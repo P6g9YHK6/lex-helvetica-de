@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 128](https://img.shields.io/badge/Erlasse-128-A3261F)
+![Erlasse: 129](https://img.shields.io/badge/Erlasse-129-A3261F)
 
 ## Bereiche
 
@@ -26,4 +26,4 @@
 | [UR](Uri/) | Uri | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (4)</details> |
 | [ZG](Zug/) | Zug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (2)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)</details> |
-| [ZH](Z%C3%BCrich/) | Zürich | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (5)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (2)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (1)</details> |
+| [ZH](Z%C3%BCrich/) | Zürich | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (5)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (2)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (2)</details> |
