@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Eigentum/) | Eigentum | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Eigentum/215%20Gesetz%20%C3%BCber%20das%20Hand%C3%A4nderungs-%20und%20Hypothekarwesen.md">215</a> Gesetz über das Handänderungs- und Hypothekarwesen<br>📄 <a href="1%20Eigentum/216%20Verordnung%20%C3%BCber%20die%20freiwilligen%20%C3%B6ffentlichen%20Versteigerungen.md">216</a> Verordnung über die freiwilligen öffentlichen Versteigerungen<br>📄 <a href="1%20Eigentum/217%20%C3%9Cbereinkunft%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Luzern%20betreffend%20die%20gegenseitige%E2%80%A6.md">217</a> Übereinkunft zwischen den Regierungen der Kantone Aargau und Luzern betreffend die gegenseitige Kenntnisgabe von Handänderungen an Liegenschaften</details> |
+| [1](1%20Eigentum/) | Eigentum | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Eigentum/215%20Gesetz%20%C3%BCber%20das%20Hand%C3%A4nderungs-%20und%20Hypothekarwesen.md">215</a> Gesetz über das Handänderungs- und Hypothekarwesen<br>📄 <a href="1%20Eigentum/216%20Verordnung%20%C3%BCber%20die%20freiwilligen%20%C3%B6ffentlichen%20Versteigerungen.md">216</a> Verordnung über die freiwilligen öffentlichen Versteigerungen<br>📄 <a href="1%20Eigentum/217%20%C3%9Cbereinkunft%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Luzern%20betreffend%20die%20gegenseitige%E2%80%A6.md">217</a> Übereinkunft zwischen den Regierungen der Kantone Aargau und Luzern betreffend die gegenseitige Kenntnisgabe von Handänderungen an Liegenschaften<br>📄 <a href="1%20Eigentum/218%20Gesetz%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md">218</a> Gesetz zur Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland</details> |
 | [2](2%20Pfandrecht/) | Pfandrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="2%20Pfandrecht/222%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md">222</a> Verordnung betreffend die Viehverpfändung</details> |
