@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,7 @@
 | [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (2)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (4)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht – Strafrecht – Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/">22</a> Zivilprozessrecht und verwandte Gebiete (1)</details> |
 | [4](4%20Erziehung/) | Erziehung – Wissenschaft – Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/40%20Allgemeines/">40</a> Allgemeines (1)</details> |
+| [5](5%20Gesamtverteidigung/) | Gesamtverteidigung – Polizei – Feuerwehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesamtverteidigung/58%20Feuerwehr/">58</a> Feuerwehr – Brandschutz (1)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/62%20Bundessteuern%20und%20-abgaben/">62</a> Bundessteuern und -abgaben (1)<br>📂 <a href="6%20Finanzen/63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/">63</a> Internationale und Interkantonale Steuervereinbarungen (3)<br>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Grundbuch/">72</a> Grundbuch (1)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (2)<br>📂 <a href="9%20Volkswirtschaft/95%20Wirtschaftsaufsicht/">95</a> Wirtschaftsaufsicht (1)</details> |
