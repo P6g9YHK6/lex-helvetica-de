@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2001-12-11 ([fga/1894/2_278_126_278](https://fedlex.data.admin.ch/eli/fga/1894/2_278_126_278)) |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2002-09-23 |
 | [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2002-09-23 |
+| [131.223](131.223%20Verfassung%20des%20Kantons%20Schaffhausen.md) | Verfassung des Kantons Schaffhausen, vom 17. Juni 2002 |  | 2003-01-01 | 2003-01-01 ([fga/2003/1135](https://fedlex.data.admin.ch/eli/fga/2003/1135)) |
 | [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2002-09-23 ([fga/1872/3_842_832_842](https://fedlex.data.admin.ch/eli/fga/1872/3_842_832_842)) |
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2003-01-01 ([fga/2002/258](https://fedlex.data.admin.ch/eli/fga/2002/258)) |
