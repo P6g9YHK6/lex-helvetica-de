@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [651.2](651.2%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1998-01-01 | 1998-01-01 |
 | [651.211](651.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei.md) | Ausführungsbestimmungen über die Fischerei |  | 2003-01-01 | 2003-01-01 |
 | [651.213](651.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischfangstatistik.md) | Ausführungsbestimmungen über die Fischfangstatistik |  | 1993-01-01 | 1993-01-01 |
+| [651.214](651.214%20Schonvorschriften%20%C3%BCber%20die%20Fischerei.md) | Schonvorschriften über die Fischerei |  | 2004-12-01 | 2004-12-01 |
 | [651.3](651.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-02-19 | 1979-12-12 ([OW OGS 1980, 007 - LB XVII, 029](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2237/pdf_file)) |
 | [651.31](651.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-01-26 | 1979-01-26 |
 | [651.311](651.311%20Ausf%C3%BChrungsbestimmungen%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2003-08-01 |
