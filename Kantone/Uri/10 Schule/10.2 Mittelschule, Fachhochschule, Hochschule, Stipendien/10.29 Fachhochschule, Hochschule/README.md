@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [10.2911](10.2911%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 1993-01-01 | 1993-01-01 |
 | [10.2915](10.2915%20Zentralschweizer%20Fachhochschul-Vereinbarung.md) | Zentralschweizer Fachhochschul-Vereinbarung |  | 2000-01-01 | 2000-01-01 |
 | [10.2917](10.2917%20KONKORDAT%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29%20%282002%29.md) | KONKORDAT über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
+| [10.2918](10.2918%20STATUT%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | STATUT der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [10.2919](10.2919%20VERORDNUNG%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | VERORDNUNG über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule --> 10.2931 |  | 2002-06-01 | 2002-06-01 |
 | [10.2931](10.2931%20VERORDNUNG%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | VERORDNUNG über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule |  | 2002-06-01 | 2002-06-01 |
