@@ -1,0 +1,11 @@
+# 📂 SH 813.5: Altersbetreuung und Pflege
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [813.501](813.501%20Verordnung%20zum%20Altersbetreuungs-%20und%20Pflegegesetz%20%28AbPV%29.md) | Verordnung zum Altersbetreuungs- und Pflegegesetz | AbPV | 2000-04-01 | 2000-04-01 |
