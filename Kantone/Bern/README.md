@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Gemeindewesen/">17</a> Gemeindewesen (1)</details> |
-| [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/">22</a> Ergänzungs- und Ausführungserlasse zum OR (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)</details> |
+| [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/">22</a> Ergänzungs- und Ausführungserlasse zum OR (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)</details> |
 | [4](4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/) | Kirche, Kultur, Ausbildung und Wissenschaft | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/41%20Kirche/">41</a> Kirche (8)<br>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/43%20Ausbildung%20und%20Wissenschaft/">43</a> Ausbildung und Wissenschaft (1)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Energie/">74</a> Energie (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/75%20Wasser/">75</a> Wasser (1)</details> |
