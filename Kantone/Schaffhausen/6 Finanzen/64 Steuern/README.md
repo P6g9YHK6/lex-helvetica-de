@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [643.112](643.112%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer (Verweisungen) |  | 1995-01-01 | 1995-01-01 |
 | [644.100](644.100%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden.md) | Gesetz über das Halten von Hunden |  | 1989-01-01 | 1989-01-01 |
 | [644.101](644.101%20Verordnung%20zum%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden.md) | Verordnung zum Gesetz über das Halten von Hunden |  | 1989-01-01 | 1989-01-01 |
+| [645.101](645.101%20Verordnung%20%C3%BCber%20die%20Strassenverkehrssteuern.md) | Verordnung über die Strassenverkehrssteuern |  | 2003-01-01 | 2003-01-01 |
 | [646.100](646.100%20Gesetz%20%C3%BCber%20die%20Besteuerung%20von%20Wasserfahrzeugen.md) | Gesetz über die Besteuerung von Wasserfahrzeugen |  | 2001-01-01 | 2001-01-01 |
 | [646.101](646.101%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Besteuerung%20von%20Wasserfahrzeugen.md) | Verordnung zum Gesetz über die Besteuerung von Wasserfahrzeugen |  | 1986-02-21 | 1986-02-21 |
 | [647.100](647.100%20Gesetz%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md) | Gesetz über die steuerbegünstigten Arbeitsbeschaffungsreserven |  | 1989-01-01 | 1989-01-01 |
