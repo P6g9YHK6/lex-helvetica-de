@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [212.478](212.478%20Katastersch%C3%A4tzung/) | Katasterschätzung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.42%20Verordnung%20%C3%BCber%20die%20Katastersch%C3%A4tzung.md">212.478.42</a> Verordnung über die Katasterschätzung</details> |
 
 ## Erlasse
 
