@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [188.12](188.12%20%C3%9Cbereinkunft%20zwischen%20dem%20Heiligen%20Stuhl%20und%20der%20Regierung%20des%20Kantons%20Thurgau%20betreffend%E2%80%A6.md) | Übereinkunft zwischen dem Heiligen Stuhl und der Regierung des Kantons Thurgau betreffend den Beitritt des hohen Standes Thurgau zum Bistum Basel |  | 1829-04-11 | 1829-04-11 |
 | [188.13](188.13%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Luzern%2C%20Bern%2C%20Solothurn%20und%20Zug%20betreffend%20die%20Organisation%E2%80%A6.md) | Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug betreffend die Organisation des Bistums Basel |  | 1828-03-28 | 1828-03-29 |
