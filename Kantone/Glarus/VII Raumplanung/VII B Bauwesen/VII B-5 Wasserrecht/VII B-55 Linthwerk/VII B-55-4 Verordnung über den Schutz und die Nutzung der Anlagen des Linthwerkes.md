@@ -1,0 +1,274 @@
+---
+canton: "GL"
+nr: "VII B/55/4"
+title: "Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes"
+link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-B.55.4"
+version_date: "2004-01-01"
+type: "Interkantonale Vereinbarung"
+adopted: "2003-11-20"
+in_force_since: "2004-01-01"
+source_format: "lexwork"
+---
+
+# Verordnung über den Schutz und die Nutzung der Anlagen des Linthwerkes
+
+Vom 20.11.2003 (Stand 01.01.2004)
+
+Die Linthkommission,
+
+gestützt auf Artikel 10 Buchstaben c und d der Interkantonalen Vereinbarung vom 23. November 2000 über das Linthwerk (Linthkonkordat),[^preamble-1]
+
+verordnet:
+
+[^preamble-1]: GS [VII B/55/2](https://gesetze.gl.ch/data/VII-B.55.2/de)
+
+## 1. Allgemeine Bestimmungen
+
+### Art. 1 Zweck <a id="art-1"></a>
+
+<sup>1</sup> Diese Verordnung stellt den Vollzug der Bestimmungen über den Schutz der Anlagen des Linthwerkes sowie deren Nutzung sicher.
+
+<sup>2</sup> Sie regelt das Verfahren und die Gebühren.
+
+### Art. 2 Vorbehalt besonderer Vorschriften <a id="art-2"></a>
+
+<sup>1</sup> Für die Schifffahrt auf dem Linthkanal gilt die Verordnung vom 23. November 2003 über die Schifffahrt auf dem Linthkanal[^art_2-1].
+
+<sup>2</sup> Für das Fahren und Reiten auf den Anlagen des Linthwerkes gilt die Verordnung vom 23. November 2003 über die Benutzung der Strassen des Linthwerkes[^art_2-2].
+
+<sup>3</sup> Für die Fischerei im Linthkanal gilt die Übereinkunft vom 10. September 1993 zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee[^art_2-3], soweit diese Verordnung keine Bestimmungen enthält.
+
+[^art_2-1]: GS [VII D/41/4](https://gesetze.gl.ch/data/VII-D.41.4/de)
+[^art_2-2]: GS [VII B/55/5](https://gesetze.gl.ch/data/VII-B.55.5/de)
+[^art_2-3]: GS [VI E/331/1](https://gesetze.gl.ch/data/VI-E.331.1/de)
+
+### Art. 3 Schutz der Anlagen <a id="art-3"></a>
+
+<sup>1</sup> Grundeigentümer, Bewirtschafter und Benützer von Anlagen des Linthwerkes haben alles zu unterlassen, was diese schädigen kann (Art. 23 Abs. 1 Linthkonkordat).
+
+<sup>2</sup> Im Schaden- und Katastrophenfall kann der Linthingenieur bei zeitlicher Dringlichkeit zum Schutze wichtiger Rechtsgüter die erforderlichen Massnahmen anordnen, um eine schwere und unmittelbare Gefahr abzuwenden oder eine bereits erfolgte schwere Störung zu beseitigen.
+
+### Art. 4 Haftung <a id="art-4"></a>
+
+<sup>1</sup> Das Linthwerk haftet nicht für Schäden im Zusammenhang mit der Nutzung seiner Anlagen.
+
+<sup>2</sup> Für allfällige Schäden an den Anlagen des Linthwerkes haftet der Verursacher.
+
+## 2. Bewilligungen
+
+### Art. 5 Pflichten des Bewilligungsinhabers <a id="art-5"></a>
+
+<sup>1</sup> Die Bewilligungspflicht richtet sich nach Artikel 24 Absatz 1 des Linthkonkordates.
+
+<sup>2</sup> Der Bewilligungsinhaber trägt:
+
+- a. bei Änderungen oder beim Ausbau der Anlagen des Linthwerkes die Kosten für die Anpassung der bewilligten Bauten und Anlagen an die veränderten Verhältnisse;
+- b. die Mehrkosten für den Bau und Unterhalt von Anlagen des Linthwerkes, die durch bewilligungspflichtige Tätigkeiten und Nutzungen verursacht werden.
+
+### Art. 6 Betreten und Baden <a id="art-6"></a>
+
+<sup>1</sup> Das Betreten der Anlagen des Linthwerkes und das Baden ist ohne Bewilligung gestattet.
+
+<sup>2</sup> Zum Schutz der Anlagen des Linthwerkes oder von Personen sowie aus Gründen des Naturschutzes usw. kann der Linthingenieur für bestimmte Bereiche ein Betretungs- und Badeverbot erlassen.
+
+### Art. 7 Landwirtschaftliche Nutzung <a id="art-7"></a>
+
+<sup>1</sup> Die landwirtschaftliche Nutzung der Anlagen des Linthwerkes ist gestattet.
+
+<sup>2</sup> Im Rahmen der landwirtschaftlichen Pachtverträge können Auflagen über Nutzungseinschränkungen vereinbart werden.
+
+## 3. Konzessionen
+
+### Art. 8 Voraussetzungen <a id="art-8"></a>
+
+<sup>1</sup> Die Konzession kann erteilt werden, wenn die geplante Nutzung die Anlagen des Linthwerkes nicht beeinträchtigt, einwandfrei und umweltverträglich erfolgt und ihr keine anderen überwiegenden öffentlichen Interessen entgegenstehen.
+
+### Art. 9 Wirkungen <a id="art-9"></a>
+
+<sup>1</sup> Die Konzession verleiht dem Inhaber nach Massgabe ihres Inhaltes für die Dauer der Konzession das ausschliessliche Nutzungsrecht innerhalb eines bestimmten Gebietes.
+
+<sup>2</sup> Bei der Entnahme von Kies, Sand und Steinen sind die betroffenen Grundstücke und die Abbautiefe zu bezeichnen.
+
+### Art. 10 Dauer <a id="art-10"></a>
+
+<sup>1</sup> Die Konzession wird auf eine Dauer von höchstens 50 Jahren erteilt.
+
+### Art. 11 Inhalt <a id="art-11"></a>
+
+<sup>1</sup> In der Konzession müssen folgende Punkte geregelt sein:
+
+- a. Art und Umfang des Nutzungsrechts;
+- b. Dauer der Konzession;
+- c. Konzessionsgebühren und Zahlungsmodalitäten;
+- d. Festsetzung der Entschädigung beim Heimfall;
+- e. Wiederherstellung;
+- f. Sicherheitsleistung;
+- g. allfällige Nebenbestimmungen.
+
+### Art. 12 Erlöschen des Konzessionsverhältnisses <a id="art-12"></a>
+
+<sup>1</sup> Die Konzession erlischt nach Ablauf oder durch Verzicht.
+
+<sup>2</sup> Bei einem teilweisen Verzicht bedarf es einer neuen Konzession.
+
+### Art. 13 Widerruf und Entzug der Konzession <a id="art-13"></a>
+
+<sup>1</sup> Die Konzessionsbehörde kann die Konzession teilweise oder ganz widerrufen oder abändern, wenn die Konzession mit unwahren Angaben erschlichen wurde, auf einem Irrtum der Konzessionsbehörde beruht oder an einem wesentlichen Mangel leidet, insbesondere wenn sie gegen zwingendes Bundesrecht verstösst.
+
+<sup>2</sup> Die Konzession kann von der Konzessionsbehörde entzogen oder abgeändert werden, wenn die Voraussetzungen für die Konzessionserteilung nicht mehr erfüllt sind oder der Konzessionär die Bestimmungen der Konzession trotz Mahnung grob verletzt.
+
+<sup>3</sup> Der Widerruf oder Entzug der Konzession erfolgt entschädigungslos. Ist der Konzessionsgeber für den Widerrufsgrund verantwortlich, so ist der Konzessionär für die getätigten und durch den Widerruf nutzlos gewordenen Aufwendungen zu entschädigen. Vorbehalten bleibt die Entschädigung für die Ausübung des Heimfallrechts gemäss Artikel 15.
+
+### Art. 14 Rückkauf <a id="art-14"></a>
+
+<sup>1</sup> Die Konzession kann nach zwei Dritteln der Konzessionsdauer oder aus Gründen des öffentlichen Wohls jederzeit gegen volle Entschädigung zurückgekauft werden.
+
+<sup>2</sup> Das Verfahren richtet sich nach dem Enteignungsrecht am Ort der gelegenen Sache.
+
+### Art. 15 Heimfall <a id="art-15"></a>
+
+<sup>1</sup> Nach Erlöschen oder im Fall des Widerrufs oder Entzuges der Konzession kann die Linthkommission das Heimfallrecht an der konzessionspflichtigen Anlage nebst Zugehör zu Gunsten eines neuen Konzessionärs oder für sich gegen angemessene, in der Konzession näher zu umschreibende Entschädigung beanspruchen.
+
+<sup>2</sup> Im Fall des Erlöschens der Konzession durch Ablauf muss das Heimfallrecht spätestens zwei Jahre vor Ablauf der Konzession beim Konzessionär geltend gemacht werden.
+
+### Art. 16 Wiederherstellung <a id="art-16"></a>
+
+<sup>1</sup> Macht die Linthkommission vom Heimfallrecht keinen Gebrauch, so hat der Konzessionär auf seine Kosten die konzessionierte Anlage zu beseitigen und den in der Konzession näher zu umschreibenden Zustand herzustellen.
+
+<sup>2</sup> Die Linthkommission ordnet die im Einzelnen zu treffenden Massnahmen an, soweit diese nicht bereits in der Konzession festgelegt worden sind.
+
+### Art. 17 Sicherstellung <a id="art-17"></a>
+
+<sup>1</sup> Der Konzessionär hat für die Wiederherstellung eine angemessene Sicherheitsleistung zu erbringen, deren Höhe in der Konzession festgesetzt wird.
+
+## 4. Verfahrensvorschriften
+
+### Art. 18 Gesuch <a id="art-18"></a>
+
+<sup>1</sup> Gesuche für konzessionspflichtige Nutzungen und bewilligungspflichtige Tätigkeiten sind bei der Linthverwaltung einzureichen.
+
+<sup>2</sup> Das Gesuch muss folgende Angaben enthalten:
+
+- a. Angaben zur Person des Gesuchstellers und des Grundeigentümers sowie deren Unterschriften;
+- b. aktueller Katasterplan mit Angaben über die Grundeigentumsverhältnisse;
+- c. Situationsplan mit Angaben über Art und Umfang der konzessions- oder bewilligungspflichtigen Nutzung.
+
+<sup>3</sup> Die Linthverwaltung kann bei Bedarf weitere Unterlagen verlangen.
+
+### Art. 19 Koordination <a id="art-19"></a>
+
+<sup>1</sup> Verfahren nach anderen eidgenössischen oder kantonalen Erlassen bleiben vorbehalten.
+
+<sup>2</sup> Der Gesuchsteller muss dafür besorgt sein, dass die weiteren für die konzessions- oder bewilligungspflichtige Tätigkeit erforderlichen Verfahren durchgeführt werden.
+
+<sup>3</sup> Die verschiedenen Verfahren sind zu koordinieren.
+
+### Art. 20 Koordinationsverfahren <a id="art-20"></a>
+
+<sup>1</sup> Ist für die konzessions- oder bewilligungspflichtige Tätigkeit gleichzeitig ein baurechtliches Bewilligungsverfahren notwendig, so erfolgt die Koordination nach den Bestimmungen des Bau- und Planungsrechts des Standortkantons.
+
+<sup>2</sup> Ist kein solches Verfahren erforderlich, so koordiniert die Linthverwaltung die verschiedenen Verfahren.
+
+### Art. 21 Auflage und Publikation <a id="art-21"></a>
+
+<sup>1</sup> Das Konzessions- oder Bewilligungsgesuch wird zusammen mit dem Gesuch für das baurechtliche Bewilligungsverfahren in den betroffenen Gemeinden während der im Standortkanton für das baurechtliche Bewilligungsverfahren verlangten Dauer öffentlich aufgelegt. Die Linthverwaltung veranlasst die Publikation des Konzessions- oder Bewilligungsgesuches im Amtsblatt der betroffenen Kantone.
+
+<sup>2</sup> Ist für die konzessionspflichtige Nutzung kein baurechtliches Bewilligungsverfahren erforderlich, so legt die Linthverwaltung das Konzessionsgesuch in den beteiligten Gemeinden während 30 Tagen öffentlich auf. Sie veranlasst die Publikation des Konzessionsgesuches im Amtsblatt der betroffenen Kantone.
+
+### Art. 22 Einsprache <a id="art-22"></a>
+
+<sup>1</sup> Gegen das Konzessions- oder Bewilligungsgesuch kann während der Auflagefrist bei der für das Koordinationsverfahren zuständigen Behörde Einsprache erhoben werden.
+
+<sup>2</sup> Die für das baurechtliche Bewilligungsverfahren zuständige Behörde leitet die das Konzessions- oder Bewilligungsgesuch betreffenden Einsprachen an die Linthverwaltung weiter.
+
+### Art. 23 Entscheid <a id="art-23"></a>
+
+<sup>1</sup> Die Linthkommission entscheidet nach Anhörung der Fachstellen des Standortkantons und der Standortgemeinde gleichzeitig über das Konzessionsgesuch und allfällige Einsprachen.
+
+<sup>2</sup> Der Linthingenieur entscheidet gleichzeitig über das Bewilligungsgesuch und allfällige Einsprachen.
+
+### Art. 24 Eröffnung <a id="art-24"></a>
+
+<sup>1</sup> Die Linthkommission und der Linthingenieur stellen den Konzessions- oder Bewilligungsentscheid der für das baurechtliche Bewilligungsverfahren zuständigen Behörde zur Eröffnung an die Parteien zu.
+
+<sup>2</sup> Sind sie selber für das massgebende Verfahren zuständig, so stellen sie sämtliche Entscheide den Parteien gleichzeitig zu.
+
+## 5. Gebühren
+
+### Art. 25 Verwaltungsgebühr <a id="art-25"></a>
+
+<sup>1</sup> Für Konzessionen und Bewilligungen wird eine einmalige Verwaltungsgebühr von 20 bis 20'000 Franken erhoben.
+
+<sup>2</sup> Die Gebühr ist innerhalb dieses Rahmens nach dem Wert und der Bedeutung der Amtshandlung, dem Zeit- und Arbeitsaufwand und der erforderlichen Sachkenntnis zu bemessen. Die Konzessions- oder Bewilligungsbehörde kann im Einzelfall auf die Erhebung einer Gebühr verzichten.
+
+<sup>3</sup> Für besonders aufwendige Konzessions- oder Bewilligungsverfahren kann vom Gesuchsteller ein Kostenvorschuss verlangt werden.
+
+<sup>4</sup> Der Konzessionär oder Bewilligungsnehmer trägt allfällige Auslagen.
+
+### Art. 26 Benützungsgebühr <a id="art-26"></a>
+
+<sup>1</sup> Für die in den Anlagen des Linthwerkes verlegten Leitungen sind folgende einmaligen Nutzungsgebühren geschuldet:
+
+- a. bis zu Lichtweiten von 200 mm · Fr. 13.- je Laufmeter
+- b. bei Lichtweiten von 201 bis 500 mm · Fr. 18.- je Laufmeter
+- c. bei Lichtweiten von 501 bis 800 mm · Fr. 22.- je Laufmeter
+- d. bei Lichtweiten von 801 bis 1200 mm · Fr. 27.- je Laufmeter
+- e. bei Lichtweiten über 1200 mm · Fr. 40.- je Laufmeter
+
+<sup>2</sup> Die Bewilligungsbehörde kann diese Ansätze angemessen erhöhen, reduzieren oder ganz erlassen, sofern deren Höhe in einem Missverhältnis zum Nutzen für den Bewilligungsnehmer steht.
+
+### Art. 27 Konzessionsgebühren <a id="art-27"></a>
+
+<sup>1</sup> Für Konzessionen erhebt die Konzessionsbehörde vom Konzessionär einmalige und jährlich wiederkehrende Konzessionsgebühren.
+
+### Art. 28 Festlegung der Konzessionsgebühren <a id="art-28"></a>
+
+<sup>1</sup> Die Höhe der Konzessionsgebühren wird unter Berücksichtigung der Bedeutung der Anlage, der zu erwartenden Materialentnahme oder Energiegewinnung sowie nach der Nutzungsdauer, dem Interesse und der wirtschaftlichen Bedeutung der Nutzung für den Konzessionär festgelegt.
+
+<sup>2</sup> Die Konzessionsbehörde kann die in dieser Verordnung festgelegten Ansätze für die Konzessionsgebühren angemessen erhöhen, reduzieren oder ganz erlassen, sofern deren Höhe in einem Missverhältnis zum Nutzen für den Konzessionär steht.
+
+<sup>3</sup> Die Konzessionsbehörde kann in der Konzession die periodische Neufestsetzung der Ansätze für wiederkehrende Konzessionsgebühren vorsehen.
+
+<sup>4</sup> Der Konzessionär ist verpflichtet, alle für die Festlegung der Gebühren notwendigen Auskünfte zu erteilen und, soweit erforderlich, Kontrollen der Produktion oder der Energiegewinnung zu führen.
+
+### Art. 29 Einmalige Konzessionsgebühren <a id="art-29"></a>
+
+<sup>1</sup> Die einmalige Konzessionsgebühr beträgt 1000 bis 200'000 Franken.
+
+<sup>2</sup> Mit Zustimmung der Konzessionsbehörde kann die Bezahlung der einmaligen Konzessionsgebühr auf höchstens fünf Jahre aufgeteilt werden. Die so gestundete Summe ist angemessen zu verzinsen.
+
+### Art. 30 Wiederkehrende Konzessionsgebühren <a id="art-30"></a>
+
+<sup>1</sup> Für die konzessionspflichtige Entnahme von Wasser beträgt die Grundgebühr 3 Franken pro Minutenliter. Zusätzlich ist eine Verbrauchsgebühr von 4 Rappen pro Kubikmeter des gemessenen Wasserbezuges zu entrichten. Für Wasserentnahmen zur Wärmegewinnung ist ausschliesslich Absatz 3 dieses Artikels anwendbar.
+
+<sup>2</sup> Für die Entnahme von Kies, Sand und Steinen wird eine Konzessionsgebühr von 1 bis 22 Franken pro m³ erhoben.
+
+<sup>3</sup> Für die Wärmeentnahme ist eine jährliche Konzessionsgebühr von 5.50 Franken pro kW maximal zulässiger Wärmeentnahme zu entrichten.
+
+<sup>4</sup> Für Bootsstationierungsplätze wird eine jährliche Konzessionsgebühr von 250 bis 600 Franken pro Stationierungsplatz erhoben.
+
+### Art. 31 Weitere Nutzungen <a id="art-31"></a>
+
+<sup>1</sup> Für andere Nutzungen der Anlagen des Linthwerkes (Freileitungen, Masten, Deponien usw.) wird die Entschädigung unter Berücksichtigung des wirtschaftlichen Nutzens vertraglich festgelegt.
+
+## 6. Übergangs- und Schlussbestimmungen
+
+### Art. 32 Übergangsbestimmungen <a id="art-32"></a>
+
+<sup>1</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Konzessionen zur Nutzung der Anlagen des Linthwerkes bleiben bis zum vereinbarten Beendigungszeitpunkt bestehen, unterstehen jedoch den Bestimmungen dieser Verordnung, soweit nicht wohlerworbene Rechte betroffen sind.
+
+<sup>2</sup> Liegt keine vertragliche Vereinbarung vor oder ist in dieser kein Ende der konzessionspflichtigen Tätigkeit festgelegt, so ist innerhalb von zehn Jahren seit Inkrafttreten dieser Verordnung entweder die konzessionspflichtige Tätigkeit einzustellen, sofern keine Konzession erteilt wird, oder eine bestehende Konzession den neuen Vorschriften anzupassen.
+
+<sup>3</sup> Wer bei Inkrafttreten dieser Verordnung die Anlagen des Linthwerkes ohne Konzession nutzt, hat innert Jahresfrist um die erforderliche Konzession nachzusuchen.
+
+### Art. 33 Inkrafttreten <a id="art-33"></a>
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+SBE IX/2 48
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 20.11.2003 | 01.01.2004 | Erlass | Erstfassung | SBE IX/2 48 |
