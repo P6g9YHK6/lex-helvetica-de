@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [120.1](120.1%20Verordnung%20betreffend%20die%20Ausdehnung%20der%20Auskunftspflichten%20und%20des%20Melderechts%20von%20Beh%C3%B6rden%E2%80%A6.md) | Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit |  | 2001-11-08 | 2001-11-08 ([AS 2001 3039](https://fedlex.data.admin.ch/eli/oc/2001/451)) |
 | [120.2](120.2%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28VWIS%29.md) | Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS) | VWIS | 2001-08-01 | 2001-08-01 ([AS 2001 1829](https://fedlex.data.admin.ch/eli/oc/2001/284)) |
 | [120.3](120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Staatsschutz-Informations-System (ISIS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3173](https://fedlex.data.admin.ch/eli/oc/2001/480)) |
+| [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md) | Verordnung vom 19. Dezember 2001 über die Personensicherheitsprüfungen (PSPV) | PSPV | 2002-01-01 | 2002-01-01 ([AS 2002 477](https://fedlex.data.admin.ch/eli/oc/2002/115)) |
 | [120.6](120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung) |  | 2000-01-01 | 2001-06-01 ([AS 2001 1369](https://fedlex.data.admin.ch/eli/oc/2001/189)) |
 | [120.72](120.72%20Verordnung%20%C3%BCber%20das%20Sicherheitswesen%20in%20Bundesverantwortung%20%28VSB%29.md) | Verordnung vom 27. Juni 2001 über das Sicherheitswesen in Bundesverantwortung (VSB) | VSB | 2001-08-01 | 2001-08-01 ([AS 2001 1741](https://fedlex.data.admin.ch/eli/oc/2001/271)) |
 | [122](122%20Verordnung%20%C3%BCber%20das%20Verbot%20der%20Gruppierung%20%C2%ABAl-Qa%C3%AFda%C2%BB%20und%20verwandter%20Organisationen.md) | Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen |  | 2001-11-08 | 2001-11-08 ([AS 2001 3040](https://fedlex.data.admin.ch/eli/oc/2001/452)) |
