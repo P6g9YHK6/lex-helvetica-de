@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Bereiche
 
@@ -37,5 +37,6 @@
 | [0.974.262.3](0.974.262.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Islamischen%20Republik%E2%80%A6%20%281966%29.md) | Abkommen vom 24. November 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Pakistan |  | 1967-05-25 | 1967-05-25 ([AS 1967 1121](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.263.2](0.974.263.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Paraguay%20%281971%29.md) | Abkommen vom 20. Mai 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Republik Paraguay |  | 1971-11-06 | 1971-11-06 ([AS 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
 | [0.974.264.1](0.974.264.1%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Republik%20Peru%20%281964%29.md) | Abkommen vom 9. September 1964 über die technische Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Peru |  | 1964-10-31 | 1964-10-31 ([AS 1965 992](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
+| [0.974.266.7](0.974.266.7%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20mit%20der%20Republik%20Ruanda%20%281985%29.md) | Abkommen vom 13. März 1985 über die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ruanda |  | 1986-01-20 | 1986-01-20 ([AS 1986 341](https://fedlex.data.admin.ch/eli/oc/1986/341_341_341)) |
 | [0.974.273.2](0.974.273.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%E2%80%A6%20%281966%29.md) | Abkommen vom 21. Oktober 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Republik Tansania |  | 1966-10-21 | 1966-10-21 ([AS 1967 1155](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Tunesischen%20Republik%20%281972%29.md) | Abkommen vom 27. Oktober 1972 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik |  | 1973-09-11 | 1973-09-11 ([AS 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
