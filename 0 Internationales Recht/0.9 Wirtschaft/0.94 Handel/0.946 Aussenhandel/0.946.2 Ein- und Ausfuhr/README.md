@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
 
 ## Erlasse
 
@@ -47,6 +47,7 @@
 | [0.946.293.811](0.946.293.811%20Abkommen%20%C3%BCber%20den%20Handel%2C%20die%20Investitionen%20und%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%E2%80%A6%20%281962%29.md) | Abkommen über den Handel, die Investitionen und die technische Zusammenarbeit vom 26. April 1962 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guinea |  | 1963-07-29 | 1963-07-29 ([AS 1963 739](https://fedlex.data.admin.ch/eli/oc/1963/739_731_759)) |
 | [0.946.293.941](0.946.293.941%20Vorl%C3%A4ufiges%20Handelsabkommen%20mit%20der%20Republik%20Haiti%20%281936%29.md) | Vorläufiges Handelsabkommen vom 23. Dezember 1936 zwischen der Schweiz und der Republik Haiti |  | 1936-12-23 | 1936-12-23 ([AS 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.271](0.946.294.271%20Handelsabkommen%20mit%20der%20Republik%20Indonesien%20%28mit%20Prot.%20und%20Briefwechsel%29.md) | Handelsabkommen vom 30. Dezember 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indonesien (mit Prot. und Briefwechsel) |  | 1955-01-01 | 1955-01-01 ([AS 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
+| [0.946.294.321](0.946.294.321%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20sowie%20die%20wirtschaftliche%20und%20technische%20Zusammenarbeit%E2%80%A6%20%281978%29.md) | Abkommen vom 11. Februar 1978 über den Handelsverkehr sowie die wirtschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Irak |  | 1978-11-28 | 1978-11-28 ([AS 1978 2047](https://fedlex.data.admin.ch/eli/oc/1978/2047_2047_2047)) |
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.362](0.946.294.362%20Wirtschaftliche%20Beziehungen%20mit%20Iran%2C%20Briefwechsel%20%281964%29.md) | Wirtschaftliche Beziehungen mit Iran, Briefwechsel vom 1. Februar 1964 |  | 1964-02-01 | 1964-02-01 ([AS 1964 91](https://fedlex.data.admin.ch/eli/oc/1964/91_87_87)) |
 | [0.946.294.411](0.946.294.411%20Notenaustausch%20zwischen%20der%20Regierung%20von%20Irland%20und%20der%20Regierung%20der%20Schweizerischen%E2%80%A6%20%281951%29.md) | Notenaustausch vom 26. Dezember 1951 zwischen der Regierung von Irland und der Regierung der Schweizerischen Eidgenossenschaft betreffend den Abschluss eines Handelsabkommens |  | 1951-12-26 | 1951-12-26 ([AS 1951 1367](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
