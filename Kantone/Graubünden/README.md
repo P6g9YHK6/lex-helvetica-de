@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/) | Grundlagen, Bürgerrecht, Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/17%20Organisation%20des%20Kantons/">17</a> Organisation des Kantons (3)</details> |
-| [2](2%20Zivilrecht%2C%20Vollstreckung/) | Zivilrecht, Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (1)</details> |
+| [2](2%20Zivilrecht%2C%20Vollstreckung/) | Zivilrecht, Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (1)<br>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/22%20Vollstreckung/">22</a> Vollstreckung (1)</details> |
 | [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (4)<br>📂 <a href="3%20Rechtspflege/35%20Strafrechtspflege/">35</a> Strafrechtspflege (1)</details> |
 | [4](4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/) | Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/41%20Kirche/">41</a> Kirche (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/42%20Erziehung/">42</a> Erziehung (4)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/">45</a> Hilfsinstitutionen für Schulung und Ausbildung (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/47%20Turnen%20und%20Sport/">47</a> Turnen und Sport (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/49%20Kultur%2C%20Naturschutz/">49</a> Kultur, Naturschutz (3)</details> |
 | [5](5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/50%20Sanit%C3%A4tswesen/">50</a> Sanitätswesen (3)<br>📂 <a href="5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/52%20Ruhetage/">52</a> Ruhetage (1)<br>📂 <a href="5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/">54</a> Sozialversicherung, Arbeitsvermittlung, Öffentliche Sozialhilfe, Familienschutz (2)</details> |
