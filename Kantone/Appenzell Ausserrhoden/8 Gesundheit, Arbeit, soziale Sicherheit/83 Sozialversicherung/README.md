@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -11,3 +11,4 @@
 | [831](831%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Allgemeine%20Bestimmungen/831.1%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Ausgleichskasse%20%28EG%20AHVG-IVG%29.md">831.1</a> Verordnung über die Organisation der Ausgleichskasse<br>📄 <a href="831%20Allgemeine%20Bestimmungen/831.4%20Vorl%C3%A4ufige%20Verordnung%20%C3%BCber%20die%20Anwendbarkeit%20von%20Bestimmungen%20des%20ATSG%20im%20kantonalen%E2%80%A6.md">831.4</a> Vorläufige Verordnung über die Anwendbarkeit von Bestimmungen des ATSG im kantonalen Sozialversicherungsrecht</details> |
 | [832](832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/832.1%20Alters-%20und%20Hinterlassenenversicherung/">832.1</a> Alters- und Hinterlassenenversicherung (4)<br>📂 <a href="832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/832.2%20Invalidenversicherung/">832.2</a> Invalidenversicherung (1)<br>📂 <a href="832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/832.3%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6/">832.3</a> Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (2)</details> |
 | [833](833%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="833%20Kranken-%20und%20Unfallversicherung/833.1%20Allgemeine%20Bestimmungen/">833.1</a> Allgemeine Bestimmungen (3)<br>📂 <a href="833%20Kranken-%20und%20Unfallversicherung/833.2%20Verh%C3%BCtung%20von%20Betriebsunf%C3%A4llen/">833.2</a> Verhütung von Betriebsunfällen (2)</details> |
+| [834](834%20Arbeitslosenversicherung/) | Arbeitslosenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="834%20Arbeitslosenversicherung/834.11%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20die%20tripartite%20Kommission%20des%20Kantons%20Appenzell%20A.Rh.md">834.11</a> Geschäftsreglement für die tripartite Kommission des Kantons Appenzell A.Rh.</details> |
