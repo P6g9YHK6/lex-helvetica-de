@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [941.21](941.21%20Energiegesetz.md) | Energiegesetz |  | 1992-07-01 | 1992-07-01 |
+| [941.24](941.24%20Verordnung%20zum%20Energiegesetz%20%C3%BCber%20Staatsbeitr%C3%A4ge%20%28EnGVB%29.md) | Verordnung zum Energiegesetz über Staatsbeiträge | EnGVB | 1993-07-01 | 1993-07-01 |
