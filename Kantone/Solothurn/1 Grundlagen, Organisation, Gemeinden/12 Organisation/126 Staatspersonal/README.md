@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
+| [126.353.6](126.353.6%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Dienstalterszulagen%20in%20Urlaub.md) | Verordnung über die Umwandlung von Dienstalterszulagen in Urlaub |  | 1993-08-01 | 1993-08-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
 | [126.375.31](126.375.31%20F%C3%BCrsprecherpraktikanten%20auf%20solothurnischen%20Amtsstellen.md) | Fürsprecherpraktikanten auf solothurnischen Amtsstellen |  | 1989-11-21 | 1989-11-21 |
 | [126.385.4](126.385.4%20Verordnung%20%C3%BCber%20die%20Altersentlastung%20der%20Mittelschullehrer.md) | Verordnung über die Altersentlastung der Mittelschullehrer |  | 1991-08-01 | 1991-08-01 |
