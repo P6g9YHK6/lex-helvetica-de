@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.5.91](222.5.91%20Verordnung%20%C3%BCber%20die%20Festsetzung%20eines%20Normalarbeitsvertrages%20f%C3%BCr%20die%20Mitarbeiterinnen%E2%80%A6.md) | Verordnung über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiterinnen und Mitarbeiter im Hausdienst |  | 1989-07-01 | 1995-01-01 ([FR BL/AGS 1994 f 725 / d 732](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10271/pdf_file)) |
+| [222.5.91](222.5.91%20Verordnung%20%C3%BCber%20die%20Festsetzung%20eines%20Normalarbeitsvertrages%20f%C3%BCr%20die%20Mitarbeiterinnen%E2%80%A6.md) | Verordnung über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiterinnen und Mitarbeiter im Hausdienst |  | 1989-07-01 | 1996-01-01 ([FR BL/AGS 1995 f 675 / d 673](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10241/pdf_file)) |
