@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [413.1.1](413.1.1%20Gesetz%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung.md) | Gesetz über die Berufs-, Studien- und Laufbahnberatung |  | 2003-01-01 | 2003-01-01 |
 | [413.1.11](413.1.11%20Reglement%20%C3%BCber%20die%20Berufs-%2C%20Studien-%20und%20Laufbahnberatung.md) | Reglement über die Berufs-, Studien- und Laufbahnberatung |  | 2003-01-01 | 2003-01-01 |
+| [413.1.12](413.1.12%20Verordnung%20%C3%BCber%20die%20kostenpflichtigen%20Leistungen%20des%20Amtes%20f%C3%BCr%20Berufsberatung%20und%20Erwachsenenbildung.md) | Verordnung über die kostenpflichtigen Leistungen des Amtes für Berufsberatung und Erwachsenenbildung |  | 2005-01-01 | 2005-01-01 ([FR 2004_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2615/pdf_file)) |
