@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [920.130](920.130%20Ausf%C3%BChrungsbestimmungen%20betreffend%20Waldfeststellung.md) | Ausführungsbestimmungen betreffend Waldfeststellung |  | 1998-10-27 | 1998-10-27 |
+| [920.140](920.140%20Ausf%C3%BChrungsbestimmungen%20betreffend%20Dienstverh%C3%A4ltnis%20der%20Revierf%C3%B6rster.md) | Ausführungsbestimmungen betreffend Dienstverhältnis der Revierförster |  | 1998-10-27 | 1998-10-27 |
+| [920.600](920.600%20Ausf%C3%BChrungsbestimmungen%20betreffend%20forstliche%20Planung%20%28VfP%29.md) | Ausführungsbestimmungen betreffend forstliche Planung | VfP | 1998-10-27 | 1998-10-27 |
 | [920.750](920.750%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld | IFM | 1993-01-01 | 1993-01-01 |
 | [920.760](920.760%20%C3%96ffentliche%20Urkunde%20%C3%BCber%20die%20Errichtung%20der%20Stiftung%20Interkantonale%20F%C3%B6rsterschule%20Maienfeld.md) | Öffentliche Urkunde über die Errichtung der Stiftung Interkantonale Försterschule Maienfeld |  | 1972-10-11 | 1972-10-11 |
 | [920.770](920.770%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Stiftungsrat%20und%20den%20Ausschuss%20des%20Stiftungsrates%20der%20Interkantonalen%E2%80%A6.md) | Geschäftsordnung für den Stiftungsrat und den Ausschuss des Stiftungsrates der Interkantonalen Försterschule Maienfeld |  | 1973-01-01 | 1973-01-01 |
