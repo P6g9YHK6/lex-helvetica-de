@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [851.721](851.721%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20f%C3%BCr%20H%C3%A4modialysen%2C%20Peritonealdialysen%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif für Hämodialysen, Peritonealdialysen und Nierentransplantationen |  | 1991-01-01 | 1991-01-01 |
 | [851.724](851.724%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20betreffend%20Taxpunktwert%20f%C3%BCr%20die%20Logop%C3%A4die.md) | Regierungsratsbeschluss über die Vereinbarung betreffend Taxpunktwert für die Logopädie |  | 1998-01-01 | 1998-01-01 |
 | [851.725](851.725%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20den%20f%C3%BCr%20den%20Schweizer%20Berufsverband%E2%80%A6.md) | Regierungsratsbeschluss über die Vereinbarung über den für den Schweizer Berufsverband der Krankenschwestern und Krankenpfleger in der spitalexternen Kranken- und Gesundheitspflege anwendbaren Taxpunktwert |  | 1998-01-01 | 1998-01-01 |
+| [851.726](851.726%20Regierungsratsbeschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Hebammen.md) | Regierungsratsbeschluss über die Entschädigung der Hebammen |  | 2000-01-01 | 2000-01-01 |
