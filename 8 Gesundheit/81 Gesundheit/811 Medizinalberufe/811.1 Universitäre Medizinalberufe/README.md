@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [811.11](811.11%20Bundesgesetz%20betreffend%20die%20Freiz%C3%BCgigkeit%20des%20Medizinalpersonals%20in%20der%20Schweizerischen%E2%80%A6.md) | Bundesgesetz vom 19. Dezember 1877 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft |  | 1878-04-15 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [811.112.22](811.112.22%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 25. August 1995 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf |  | 1995-10-01 | 2000-11-01 ([AS 2000 2808](https://fedlex.data.admin.ch/eli/oc/2000/475)) |
 | [811.112.52](811.112.52%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20des%20Studienganges%E2%80%A6.md) | Verordnung vom 31. Oktober 2000 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische Wissenschaften der Eidgenössischen Technischen Hochschule Zürich und des eidgenössischen Diploms für Apothekerinnen und Apotheker |  | 2000-11-01 | 2000-11-01 ([AS 2000 2810](https://fedlex.data.admin.ch/eli/oc/2000/476)) |
+| [811.112.53](811.112.53%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20des%20Studienganges%E2%80%A6.md) | Verordnung vom 31. Oktober 2000 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische Wissenschaften des Departements Pharmazie der Universität Basel und des eidgenössischen Diploms für Apothekerinnen und Apotheker |  | 2000-11-01 | 2000-11-01 ([AS 2000 2817](https://fedlex.data.admin.ch/eli/oc/2000/477)) |
