@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [19](19%20Kirchen/) | Kirchen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="19%20Kirchen/195.1%20Vereinigungs-Urkunde.md">195.1</a> Vereinigungs-Urkunde<br>📄 <a href="19%20Kirchen/195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel.md">195.2</a> Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel<br>📄 <a href="19%20Kirchen/195.3%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Lucern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md">195.3</a> Übereinkunft zwischen den hohen Ständen Lucern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel</details> |
+| [19](19%20Kirchen/) | Kirchen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="19%20Kirchen/195.1%20Vereinigungs-Urkunde.md">195.1</a> Vereinigungs-Urkunde<br>📄 <a href="19%20Kirchen/195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel.md">195.2</a> Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel<br>📄 <a href="19%20Kirchen/195.3%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Lucern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md">195.3</a> Übereinkunft zwischen den hohen Ständen Lucern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel<br>📄 <a href="19%20Kirchen/195.4%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md">195.4</a> Bulle des Papstes Leo XII. &quot;Inter praecipua&quot; vom 7. Mai 1828 betreffend Wiederherstellung und Reorganisation des Bistums Basel</details> |
