@@ -4,7 +4,7 @@ nr: "IX E/1/3"
 title: "Verordnung zum Schutz vor Naturgefahren"
 short: "Naturgefahrenverordnung, NGV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.1.3"
-version_date: "2016-06-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2016-05-10"
 in_force_since: "2016-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Naturgefahrenverordnung, NGV)
 
-Vom 10.05.2016 (Stand 01.06.2016)
+Vom 10.05.2016 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -39,7 +39,7 @@ erlässt:
 
 <sup>2</sup> Für die Gefahrenabklärung sind insbesondere der Gefahrenkataster, die Gefahrenkarten sowie die Risikokarten beizuziehen, zu erstellen oder zu ergänzen. Es können weitere Kataster und Karten beigezogen werden.
 
-<sup>3</sup> Die Abteilung Wald und Naturgefahren stellt die zu beachtenden Vollzugs- und Arbeitshilfen in geeigneter Weise zur Verfügung.
+<sup>3</sup> Die Hauptabteilung Umwelt (Hauptabteilung) stellt die zu beachtenden Vollzugs- und Arbeitshilfen in geeigneter Weise zur Verfügung.
 
 ### Art. 3 Gefahrenkataster <a id="art-3"></a>
 
@@ -57,7 +57,7 @@ erlässt:
 
 ### Art. 6 Lokale und flächendeckende Gefahrenabklärungen <a id="art-6"></a>
 
-<sup>1</sup> Ist keine Gefahrenkarte vorhanden, verlangt oder erstellt die Abteilung Wald und Naturgefahren bei Bauvorhaben, Um- und Anbauten, Überbauungsplanungen, Nutzungsänderungen, Massnahmenplanungen, Schutzmassnahmen und nach Schadenereignissen eine lokale Gefahrenabklärung (Naturgefahrennachweis).
+<sup>1</sup> Ist keine Gefahrenkarte vorhanden, verlangt oder erstellt die Hauptabteilung bei Bauvorhaben, Um- und Anbauten, Überbauungsplanungen, Nutzungsänderungen, Massnahmenplanungen, Schutzmassnahmen und nach Schadenereignissen eine lokale Gefahrenabklärung (Naturgefahrennachweis).
 
 <sup>2</sup> Bei Nutzungsplanänderungen wird eine flächendeckende Gefahrenabklärung erstellt.
 
@@ -101,7 +101,7 @@ erlässt:
 
 ### Art. 11 Risikobeurteilung <a id="art-11"></a>
 
-<sup>1</sup> Gestützt auf die Ergebnisse der Risikoanalyse und der Schutzziele entscheidet die Abteilung Wald und Naturgefahren in einer Risikobeurteilung, welche Risiken akzeptierbar sind bzw. welche Massnahmen zu treffen sind.
+<sup>1</sup> Gestützt auf die Ergebnisse der Risikoanalyse und der Schutzziele entscheidet die Hauptabteilung in einer Risikobeurteilung, welche Risiken akzeptierbar sind bzw. welche Massnahmen zu treffen sind.
 
 <sup>2</sup> Sind Objektschutzmassnahmen nötig, sind diese gestützt auf den Objektschutznachweis im Bauprojekt entsprechend einzuplanen.
 
@@ -109,7 +109,7 @@ erlässt:
 
 <sup>1</sup> Ist aufgrund der Gefahrenkarte oder der lokalen Gefahrenabklärung eine Gefährdung zu erwarten, ist bei Bauvorhaben, Überbauungsplanungen, Nutzungsänderungen sowie Um- und Anbauten in Gefahrengebieten ein Nachweis des Objektschutzes zu erbringen.
 
-<sup>2</sup> Die Abteilung Wald und Naturgefahren erteilt bei ausreichenden Objektschutzmassnahmen die Zustimmung zum Bauvorhaben in Gefahrengebieten.
+<sup>2</sup> Die Hauptabteilung erteilt bei ausreichenden Objektschutzmassnahmen die Zustimmung zum Bauvorhaben in Gefahrengebieten.
 
 <sup>3</sup> Der Bauherr bzw. die Gesuchstellenden tragen die Kosten für die Erstellung des Objektschutznachweises.
 
@@ -117,4 +117,4 @@ SBE 2016 09
 
 ## Anhänge
 
-- [Anhang SBE 2016 09: Anhang zur Verordnung zum Schutz vor Naturgefahren](https://gesetze.gl.ch/api/annex_document_dictionaries/145)
+- [Anhang SBE 2016 09: Anhang zur Verordnung zum Schutz vor Naturgefahren](https://gesetze.gl.ch/api/annex_document_dictionaries/864)
