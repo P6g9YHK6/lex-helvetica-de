@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [0.975.242.3](0.975.242.3%20Abkommen%20mit%20der%20Republik%20Indien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20Schutz%20von%20Investitionen%20%281997%29.md) | Abkommen vom 4. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indien über die Förderung und den Schutz von Investitionen |  | 2000-02-16 | 2000-02-16 ([AS 2002 2037](https://fedlex.data.admin.ch/eli/oc/2002/300)) |
 | [0.975.245.8](0.975.245.8%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281990%29.md) | Abkommen vom 11. Dezember 1990 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1991-11-21 | 1991-11-21 ([AS 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
 | [0.975.247.0](0.975.247.0%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kasachstan%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%281994%29.md) | Abkommen vom 12. Mai 1994 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1998-05-13 | 1998-05-13 ([AS 2010 4951](https://fedlex.data.admin.ch/eli/oc/2010/700)) |
+| [0.975.247.6](0.975.247.6%20Abkommen%20mit%20dem%20Staat%20Kuwait%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Protokoll%29.md) | Abkommen vom 31. Oktober 1998 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Kuwait über die Förderung und den gegenseitigen Schutz von Kapitalanlagen (mit Protokoll) |  | 2000-12-17 | 2000-12-17 ([AS 2002 1385](https://fedlex.data.admin.ch/eli/oc/2002/215)) |
 | [0.975.248.1](0.975.248.1%20Abkommen%20mit%20der%20Demokratischen%20Volksrepublik%20Laos%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%281996%29.md) | Abkommen vom 4. Dezember 1996 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Volksrepublik Laos über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1996-12-04 | 1996-12-04 ([AS 1999 643](https://fedlex.data.admin.ch/eli/oc/1999/95)) |
 | [0.975.248.7](0.975.248.7%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 22. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-04-16 | 1993-04-16 ([AS 1999 2155](https://fedlex.data.admin.ch/eli/oc/1999/336)) |
 | [0.975.251.6](0.975.251.6%20Abkommen%20mit%20der%20Republik%20Litauen%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 23. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Litauen über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-05-13 | 1993-05-13 ([AS 1999 1867](https://fedlex.data.admin.ch/eli/oc/1999/308)) |
