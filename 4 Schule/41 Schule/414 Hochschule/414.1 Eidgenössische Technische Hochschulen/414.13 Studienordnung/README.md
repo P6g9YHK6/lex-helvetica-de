@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [414.133.2](414.133.2%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6%20%28Doktoratsverordnung%20ETHL%29.md) | Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL) |  | 1998-02-01 | 2005-01-01 ([AS 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.134.2](414.134.2%20Verordnung%20%C3%BCber%20die%20Nachdiplomausbildung%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 13. Dezember 1999 über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne |  | 2000-01-01 | 2005-01-01 ([AS 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.135.1](414.135.1%20Allgemeine%20Verordnung%20%C3%BCber%20Leistungskontrollen%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28AVL%20ETHZ%2C%20AVL%20ETHZ%29.md) | Allgemeine Verordnung vom 10. September 2002 über Leistungskontrollen an der Eidgenössischen Technischen Hochschule Zürich (AVL ETHZ) | AVL  ETHZ | 2002-10-01 | 2002-10-01 ([AS 2003 3069](https://fedlex.data.admin.ch/eli/oc/2003/421)) |
+| [414.138.1](414.138.1%20Disziplinarordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%20%28Disziplinarordnung%20ETH%20Z%C3%BCrich%29.md) | Disziplinarordnung vom 2. November 2004 der Eidgenössischen Technischen Hochschule Zürich (Disziplinarordnung ETH Zürich) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5287](https://fedlex.data.admin.ch/eli/oc/2004/813)) |
