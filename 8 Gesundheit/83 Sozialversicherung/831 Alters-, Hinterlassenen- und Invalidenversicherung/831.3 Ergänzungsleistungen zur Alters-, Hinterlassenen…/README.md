@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [831.301](831.301%20Verordnung%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28ELV%29.md) | Verordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV) | ELV | 1971-01-01 | 2001-01-01 ([AS 2000 2908](https://fedlex.data.admin.ch/eli/oc/2000/508)) |
 | [831.301.1](831.301.1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV%29.md) | Verordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV) | ELKV | 1998-01-01 | 2000-02-01 ([AS 2000 81](https://fedlex.data.admin.ch/eli/oc/2000/17)) |
 | [831.307](831.307%20Verordnung%2001%20%C3%BCber%20Anpassungen%20bei%20den%20Erg%C3%A4nzungsleistungen%20zur%20AHV-IV.md) | Verordnung 01 vom 18. September 2000 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV |  | 2001-01-01 | 2001-01-01 ([AS 2000 2636](https://fedlex.data.admin.ch/eli/oc/2000/426)) |
-| [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202001%20der%20Krankenpflegeversicherung%E2%80%A6.md) | Verordnung vom 25. Oktober 2000 über die kantonalen Durchschnittsprämien 2001 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2001-01-01 | 2001-01-01 ([AS 2000 2672](https://fedlex.data.admin.ch/eli/oc/2000/436)) |
+| [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202001%20der%20Krankenpflegeversicherung%E2%80%A6%20%282000%29.md) | Verordnung vom 25. Oktober 2000 über die kantonalen Durchschnittsprämien 2001 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2001-01-01 | - |
+| [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202002%20der%20Krankenpflegeversicherung%E2%80%A6.md) | Verordnung vom 25. Oktober 2001 über die kantonalen Durchschnittsprämien 2002 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2002-01-01 | 2002-01-01 ([AS 2001 2735](https://fedlex.data.admin.ch/eli/oc/2001/411)) |
