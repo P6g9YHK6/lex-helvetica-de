@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [2.1](2.1%20Politische%20Rechte/) | Politische Rechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="2.1%20Politische%20Rechte/2.1205%20Gesetz%20%C3%BCber%20die%20Verh%C3%A4ltniswahl%20des%20Landrates%20%28Proporzgesetz%29.md">2.1205</a> Gesetz über die Verhältniswahl des Landrates<br>📄 <a href="2.1%20Politische%20Rechte/2.1302%20Gesetz%20%C3%BCber%20das%20Stimmrecht%20an%20Dorfgemeinden.md">2.1302</a> Gesetz über das Stimmrecht an Dorfgemeinden</details> |
-| [2.2](2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/) | Behörden: allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/2.2235%20Leistung%20der%20Amtseide.md">2.2235</a> Leistung der Amtseide</details> |
+| [2.2](2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/) | Behörden: allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/2.2235%20Leistung%20der%20Amtseide.md">2.2235</a> Leistung der Amtseide<br>📄 <a href="2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/2.2511%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md">2.2511</a> Gesetz über den Schutz von Personendaten</details> |
 | [2.3](2.3%20Beh%C3%B6rden%20-%20im%20Einzelnen/) | Behörden: im Einzelnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2.3%20Beh%C3%B6rden%20-%20im%20Einzelnen/2.32%20Richterliche%20Beh%C3%B6rden/">2.32</a> Richterliche Behörden (1)</details> |
