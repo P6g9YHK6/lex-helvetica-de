@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [IV G/11](IV%20G-11%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20%C2%ABLochsite%C2%BB%2C%20Gemeinde%20Sool%20--%20IV%20G-5-5.md) | Beschluss über den Schutz der «Lochsite», Gemeinde Sool --> IV G/5/5 |  | 1991-01-01 | 1991-01-01 |
 | [IV G/12](IV%20G-12%20Beschluss%20%C3%BCber%20die%20Schaffung%20eines%20kantonalen%20Heckeninventars%20--%20IV%20G-3-4.md) | Beschluss über die Schaffung eines kantonalen Heckeninventars --> IV G/3/4 |  | 1993-07-01 | 1993-07-01 |
 | [IV G/13](IV%20G-13%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Auenobjektes%20%C2%ABHinter%20Kl%C3%B6ntal%C2%BB%20--%20IV%20G-5-4.md) | Beschluss über den Schutz des Auenobjektes «Hinter Klöntal» --> IV G/5/4 |  | 2001-06-01 | 2001-06-01 |
+| [IV G/2](IV%20G-2%20Kantonale%20Natur-%20und%20Heimatschutzverordnung%20--%20IV%20G-1-2.md) | Kantonale Natur- und Heimatschutzverordnung --> IV G/1/2 |  | 2003-01-01 | 2003-01-01 |
 | [IV G/3](IV%20G-3%20Bestimmungen%20%C3%BCber%20den%20Arten-%20und%20Biotopschutz%20--%20IV%20G-3-1.md) | Bestimmungen über den Arten- und Biotopschutz --> IV G/3/1 |  | 1997-07-01 | 1997-07-01 |
 | [IV G/4](IV%20G-4%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Torfstichseen%20und%20ihrer%20Umgebung%20--%20IV%20G-5-1.md) | Beschluss über den Schutz der Torfstichseen und ihrer Umgebung --> IV G/5/1 |  | 1989-03-28 | 1989-03-28 |
 | [IV G/5](IV%20G-5%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Seeuferlandschaft%20%C2%ABH%C3%BCttenb%C3%B6schen%C2%BB%20und%20%C2%ABSeeflechsen%C2%BB%2C%20Gemeinde%20Mollis%E2%80%A6.md) | Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis --> IV G/5/2 |  | 1989-03-28 | 1989-03-28 |
