@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [423](423%20Berufsfachschule/) | Berufsfachschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="423%20Berufsfachschule/423.100%20Gesetz%20betreffend%20die%20Berufs-%20und%20Frauenfachschule.md">423.100</a> Gesetz betreffend die Berufs- und Frauenfachschule</details> |
 | [424](424%20Berufsmaturit%C3%A4ten/) | Berufsmaturitäten | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="424%20Berufsmaturit%C3%A4ten/424.100%20Pr%C3%BCfungsverordnung%20f%C3%BCr%20die%20kaufm%C3%A4nnische%20Berufsmatur%20an%20der%20Diplomabteilung%E2%80%A6%20%281996%29.md">424.100</a> Prüfungsverordnung für die kaufmännische Berufsmatur an der Diplomabteilung des Wirtschaftsgymnasiums und der Kantonalen Handelsschule<br>📄 <a href="424%20Berufsmaturit%C3%A4ten/424.100%20Pr%C3%BCfungsverordnung%20f%C3%BCr%20die%20kaufm%C3%A4nnische%20Berufsmatur%E2%80%A6%20%28Berufsmaturit%C3%A4tsverordnung%29.md">424.100</a> Prüfungsverordnung für die kaufmännische Berufsmatur an der Diplomabteilung des Wirtschaftsgymnasiums und der Kantonalen Handelsschule</details> |
 | [427](427%20Ausbildung%20in%20einzelnen%20Berufen/) | Ausbildung in einzelnen Berufen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="427%20Ausbildung%20in%20einzelnen%20Berufen/427.100%20Verordnung%20%C3%BCber%20die%20Berufsschulen%20im%20Gesundheitswesen%20%28BZG%29.md">427.100</a> Verordnung über die Berufsschulen im Gesundheitswesen<br>📄 <a href="427%20Ausbildung%20in%20einzelnen%20Berufen/427.120%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%20betreffend%20die%20berufliche%E2%80%A6.md">427.120</a> Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals</details> |
+| [428](428%20Fachhochschulen/) | Fachhochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="428%20Fachhochschulen/428.100%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Vertrages%20zwischen%20den%20Kantonen%E2%80%A6%20%28Fachhochschulvertrag%29.md">428.100</a> Grossratsbeschluss betreffend Genehmigung des Vertrages zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Fachhochschule beider Basel (Fachhochschulvertrag)</details> |
