@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.100](812.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel | Arbeitsgesetz | 2001-07-01 | 2001-07-01 |
+| [812.100](812.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel | Arbeitsgesetz | 2001-07-01 | 2004-01-01 |
 | [812.350](812.350%20Verordnung%20betreffend%20Arbeits-%20und%20Ruhezeit%20der%20Taxif%C3%BChrer%20im%20Kanton%20Basel-Stadt%20%28Taxi-ARV%29.md) | Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt | Taxi-ARV | 1985-01-01 | 1985-01-01 |
-| [812.500](812.500%20Verordnung%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 20. März 1981 |  | 1998-01-01 | 1998-01-01 |
-| [812.810](812.810%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Sicherheit%20von%20technischen%20Einrichtungen%20und%20Ger%C3%A4ten.md) | Verordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten |  | 1998-01-01 | 1998-01-01 |
+| [812.500](812.500%20Verordnung%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 20. März 1981 |  | 1998-01-01 | 2004-01-01 |
+| [812.810](812.810%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Sicherheit%20von%20technischen%20Einrichtungen%20und%20Ger%C3%A4ten.md) | Verordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten |  | 1998-01-01 | 2004-01-01 |
