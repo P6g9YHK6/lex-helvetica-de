@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [511.511](511.511%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 1980-06-10 | 1980-06-10 |
+| [511.512](511.512%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29%3B%20Ratifikation%20durch%20die%20Kantone.md) | Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL); Ratifikation durch die Kantone |  | 1981-05-28 | 1981-05-28 |
 | [511.531](511.531%20Interkantonale%20%C3%9Cbereinkunft%20zur%20Verst%C3%A4rkung%20der%20polizeilichen%20Sicherheitsmassnahmen.md) | Interkantonale Übereinkunft zur Verstärkung der polizeilichen Sicherheitsmassnahmen |  | 1969-10-22 | 1969-10-22 |
 | [511.532](511.532%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20%C2%ABInterkantonale%20Mobile%20Polizei%C2%BB.md) | Beitritt zum Konkordat über die «Interkantonale Mobile Polizei» |  | 1969-10-22 | 1969-10-22 |
 | [511.551.1](511.551.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20N1%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn über die Autobahnpolizei auf der N1 zwischen Koppigen (Kantonsgrenze) und Oensingen |  | 1966-05-01 | 1966-05-01 |
