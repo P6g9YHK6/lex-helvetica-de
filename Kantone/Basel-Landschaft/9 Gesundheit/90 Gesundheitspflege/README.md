@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [901.11](901.11%20Verordnung%20%C3%BCber%20den%20amts%C3%A4rztlichen%20Tarif%20%28Amts%C3%A4rztetarif%29.md) | Verordnung über den amtsärztlichen Tarif | Amtsärztetarif | 1995-04-01 | 1995-04-01 |
 | [901.115](901.115%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20hygienischen%20Flusswasserqualit%C3%A4t%20bei%20gut%20frequentierten%20Badepl%C3%A4tzen.md) | Reglement über die Kontrolle der hygienischen Flusswasserqualität bei gut frequentierten Badeplätzen |  | 1990-06-15 | 1990-06-15 |
 | [901.12](901.12%20Regierungsratsbeschluss%20betreffend%20Ruhegehalt%20der%20Hebammen.md) | Regierungsratsbeschluss betreffend Ruhegehalt der Hebammen |  | 1959-04-07 | 1959-04-07 |
+| [902.11](902.11%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Kinder-%20und%20Jugendzahnpflegegesetzes%20und%20von%20zwei%E2%80%A6.md) | Verordnung über die Inkraftsetzung des Kinder- und Jugendzahnpflegegesetzes vom 19. September 1996 und von zwei Dekretsänderungen |  | 1996-12-31 | 1996-12-31 |
 | [904](904%20Gesetz%20%C3%BCber%20das%20Begr%C3%A4bniswesen.md) | Gesetz über das Begräbniswesen |  | 1983-01-01 | 1983-01-01 |
 | [904.12](904.12%20Vertrag%20%C3%BCber%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag über die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel |  | 1975-01-28 | 1975-01-28 |
