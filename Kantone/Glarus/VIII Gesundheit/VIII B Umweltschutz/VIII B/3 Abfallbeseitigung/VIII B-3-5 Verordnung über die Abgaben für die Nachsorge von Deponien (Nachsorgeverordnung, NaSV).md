@@ -4,7 +4,7 @@ nr: "VIII B/3/5"
 title: "Verordnung über die Abgaben für die Nachsorge von Deponien"
 short: "Nachsorgeverordnung, NaSV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.5"
-version_date: "2024-01-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2023-12-12"
 in_force_since: "2024-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Nachsorgeverordnung, NaSV)
 
-Vom 12.12.2023 (Stand 01.01.2024)
+Vom 12.12.2023 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -102,9 +102,9 @@ erlässt:
 
 <sup>2</sup> Das Departement Bau und Umwelt kann die Ausführung mittels Vereinbarung Dritten übertragen.
 
-### Art. 10 Abteilung Umweltschutz und Energie <a id="art-10"></a>
+### Art. 10 Abteilung Umweltschutz <a id="art-10"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie:
+<sup>1</sup> Die Abteilung Umweltschutz:
 
 - a. ist Veranlagungs- und Bezugsbehörde;
 - b. verwaltet den Nachsorgefonds und entscheidet über die Ausrichtung der Beiträge.
