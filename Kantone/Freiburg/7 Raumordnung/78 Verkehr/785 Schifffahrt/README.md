@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [785.16](785.16%20Beschluss%20%C3%BCber%20die%20Schifffahrtsgeb%C3%BChren.md) | Beschluss über die Schifffahrtsgebühren |  | 1991-10-01 | 1991-10-01 ([FR BL/AGS 1991 f 343 / d 349](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10411/pdf_file)) |
 | [785.21](785.21%20Beschluss%20betreffend%20Beschr%C3%A4nkung%20bzw.%20Verbot%20der%20Schifffahrt%20auf%20gewissen%20Seen.md) | Beschluss betreffend Beschränkung bzw. Verbot der Schifffahrt auf gewissen Seen |  | 1981-04-01 | 1984-04-01 ([FR BL/AGS 1984 f 94 / d 98](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10573/pdf_file)) |
