@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -13,7 +13,7 @@
 | [725](725%20Strassen%20und%20Wege/) | Strassen und Wege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen%20und%20Wege/725.000%20Strassengesetz%20%28StrG%29.md">725.000</a> Strassengesetz<br>📄 <a href="725%20Strassen%20und%20Wege/725.300%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28EG%20FWG%29.md">725.300</a> Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege</details> |
 | [726](726%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="726%20%C3%96ffentliches%20Beschaffungswesen/726.000%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28G%C3%B6B%29.md">726.000</a> Gesetz über das öffentliche Beschaffungswesen</details> |
 | [730](730%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="730%20Energie/730.000%20Energiegesetz.md">730.000</a> Energiegesetz</details> |
-| [740](740%20Verkehr%20und%20Rohrleitungen/) | Verkehr und Rohrleitungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="740%20Verkehr%20und%20Rohrleitungen/740.300%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20%C3%B6ffentliche%20Verkehrsunternehmen%20%28G%C3%B6V%29.md">740.300</a> Gesetz über Beiträge an öffentliche Verkehrsunternehmen</details> |
+| [740](740%20Verkehr%20und%20Rohrleitungen/) | Verkehr und Rohrleitungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="740%20Verkehr%20und%20Rohrleitungen/740.300%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20%C3%B6ffentliche%20Verkehrsunternehmen%20%28G%C3%B6V%29.md">740.300</a> Gesetz über Beiträge an öffentliche Verkehrsunternehmen<br>📄 <a href="740%20Verkehr%20und%20Rohrleitungen/740.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Beteiligung%20der%20Bezirke%20an%20den%20Appenzeller%20Bahnen%20%28StKB%20BK%C3%B6V%29.md">740.301</a> Standeskommissionsbeschluss über die Beteiligung der Bezirke an den Appenzeller Bahnen</details> |
 | [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Strassenverkehr/741.000%20Einf%C3%BChrungsgesetz%20zum%20Strassenverkehrsgesetz%20%28EG%20SVG%29.md">741.000</a> Einführungsgesetz zum Strassenverkehrsgesetz</details> |
 | [743](743%20Luftseilbahnen%20und%20Skilifte/) | Luftseilbahnen und Skilifte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="743%20Luftseilbahnen%20und%20Skilifte/743.910%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md">743.910</a> Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte</details> |
 | [748](748%20Luftfahrt/) | Luftfahrt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="748%20Luftfahrt/748.010%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md">748.010</a> Verordnung zur Bundesgesetzgebung über die Luftfahrt</details> |
