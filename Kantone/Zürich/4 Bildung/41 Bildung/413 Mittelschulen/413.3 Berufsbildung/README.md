@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.311](413.311%20Berufsbildungsverordnung%20%28VEG%20BBG%29.md) | Berufsbildungsverordnung | VEG BBG | 1988-01-01 | 1988-01-01 |
 | [413.312](413.312%20Reglement%20%C3%BCber%20Kursgelder%20an%20kantonalen%20Berufsfachschulen%20sowie%20%C3%BCber%20Schulgelder%E2%80%A6%20%28Kursgeldreglement%29.md) | Reglement über Kursgelder an kantonalen Berufsfachschulen sowie über Schulgelder, Gebühren und Entschädigungen an kantonalen höheren Fachschulen mit Anbindung an Berufsfachschulen | Kursgeldreglement | 2004-08-16 | 2004-08-16 |
+| [413.322](413.322%20Reglement%20%C3%BCber%20das%20Absenzenwesen%20und%20die%20Disziplinarordnung%20an%20den%20Berufsfach%E2%80%A6%20%28Disziplinarreglement%29.md) | Reglement über das Absenzenwesen und die Disziplinarordnung an den Berufsfach- und Berufsmaturitätsschulen | Disziplinarreglement | 2004-10-04 | 2004-10-04 |
 | [413.325](413.325%20Weisungen%20f%C3%BCr%20die%20Lehrabschluss-%20und%20Zwischenpr%C3%BCfungen%20%28RQV%20BBG%29.md) | Weisungen für die Lehrabschluss- und Zwischenprüfungen | RQV BBG | 1990-01-01 | 1990-01-01 |
 | [413.326](413.326%20Reglement%20%C3%BCber%20die%20Aufnahme%20an%20die%20Berufsmittelschulen%E2%80%A6%20%28Berufsmaturit%C3%A4tsreglement%29.md) | Reglement über die Aufnahme an die Berufsmittelschulen und den Berufsmaturitätsabschluss | Berufsmaturitätsreglement | 2003-01-01 | 2003-01-01 |
 | [413.331](413.331%20Reglement%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laboranten-Biologielaboranten%20im%20Kanton%20Z%C3%BCrich.md) | Reglement über die Ausbildung von medizinischen Laboranten/Biologielaboranten im Kanton Zürich |  | 1997-08-01 | 1997-08-01 |
