@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.732.011.933.6](0.732.011.933.6%20Abkommen%20zwischen%20der%20Internationalen%20Atomenergie-Organisation%2C%20der%20Regierung%E2%80%A6%20%281972%29.md) | Abkommen vom 28. Februar 1972 zwischen der Internationalen Atomenergie-Organisation, der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Amerika über die Anwendung von Kontrollmassnahmen |  | 1972-02-28 | 1972-02-28 ([AS 1973 306](https://fedlex.data.admin.ch/eli/oc/1973/306_303_307)) |
+| [0.732.020](0.732.020%20%C3%9Cbereinkommen%20%C3%BCber%20nukleare%20Sicherheit%20%281994%29.md) | Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit |  | 1996-12-11 | 2003-08-27 ([AS 2003 3314](https://fedlex.data.admin.ch/eli/oc/2003/461)) |
 | [0.732.021](0.732.021%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%20dem%20Gebiete%20der%20Kernenergie%20%281957%29.md) | Übereinkommen vom 20. Dezember 1957 zur Einrichtung einer Sicherheitskontrolle auf dem Gebiete der Kernenergie (mit Anlage) |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.1](0.732.021.1%20Protokoll%20%C3%BCber%20das%20durch%20das%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%E2%80%A6%20%281957%29.md) | Protokoll vom 20. Dezember 1957 über das durch das Übereinkommen zur Einrichtung einer Sicherheitskontrolle auf dem Gebiet der Kernenergie errichtete Gericht |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.11](0.732.021.11%20Verfahrensordnung%20des%20europ%C3%A4ischen%20Kernenergie-Gerichts%20%281962%29.md) | Verfahrensordnung vom 11. Dezember 1962 des europäischen Kernenergie-Gerichts |  | 1962-12-11 | 1962-12-11 ([AS 1968 473](https://fedlex.data.admin.ch/eli/oc/1968/473_497_497)) |
