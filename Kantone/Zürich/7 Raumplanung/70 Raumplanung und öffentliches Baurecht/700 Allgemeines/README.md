@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [700.211](700.211%20Befreiung%20von%20l%C3%BCftungstechnischen%20Anlagen%20von%20der%20Pflicht%20zur%20Nachr%C3%BCstung%E2%80%A6%20%28WDV%29.md) | Befreiung von lüftungstechnischen Anlagen von der Pflicht zur Nachrüstung mit Wärmerückgewinnungseinrichtungen | WDV | 1997-07-22 | 1997-07-22 |
 | [700.3](700.3%20Verordnung%20%C3%BCber%20die%20private%20Inanspruchnahme%20%C3%B6ffentlichen%20staatlichen%E2%80%A6%20%28Sondergebrauchsverordnung%29.md) | Verordnung über die private Inanspruchnahme öffentlichen staatlichen Grundes | Sondergebrauchsverordnung | 1996-06-01 | 1996-06-01 |
 | [700.4](700.4%20Verordnung%20%C3%BCber%20den%20Abstand%20von%20Mauern%2C%20Einfriedigungen%20und%20Pflanzen%E2%80%A6%20%28Strassenabstandsverordnung%29.md) | Verordnung über den Abstand von Mauern, Einfriedigungen und Pflanzen von Strassen | Strassenabstandsverordnung | 1987-01-01 | 1987-01-01 |
 | [700.5](700.5%20Normalien%20%C3%BCber%20die%20Anforderungen%20an%20Zug%C3%A4nge%20%28Zugangsnormalien%29.md) | Normalien über die Anforderungen an Zugänge | Zugangsnormalien | 1988-01-01 | 1988-01-01 |
