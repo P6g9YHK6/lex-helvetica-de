@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Landesverteidigung/) | Landesverteidigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Landesverteidigung/413%20Zivilschutz/">413</a> Zivilschutz (1)</details> |
-| [45](45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/) | Öffentliche Sicherheit und Ordnung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/451%20Polizei/">451</a> Polizei (2)<br>📂 <a href="45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/453%20Niederlassung/">453</a> Niederlassung (1)</details> |
+| [45](45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/) | Öffentliche Sicherheit und Ordnung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/451%20Polizei/">451</a> Polizei (3)<br>📂 <a href="45%20%C3%96ffentliche%20Sicherheit%20und%20Ordnung/453%20Niederlassung/">453</a> Niederlassung (1)</details> |
