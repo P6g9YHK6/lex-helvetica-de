@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Erlasse
 
@@ -82,4 +82,5 @@
 | [0.946.298.181](0.946.298.181%20Handelsvertrag%20mit%20der%20f%C3%B6derativen%20Volksrepublik%20Jugoslawien%20%281948%29.md) | Handelsvertrag vom 27. September 1948 zwischen der Schweizerischen Eidgenossenschaft und der föderativen Volksrepublik Jugoslawien |  | 1948-10-01 | 1948-10-01 ([AS 1948 998](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
 | [0.946.298.181.1](0.946.298.181.1%20Notenaustausch%20mit%20Jugoslawien%20betreffend%20die%20Aufhebungen%20des%20gebundenen%20Zahlungsverkehrs%E2%80%A6%20%281968%29.md) | Notenaustausch vom 16. Dezember 1968 zwischen der Schweiz und Jugoslawien betreffend die Aufhebungen des gebundenen Zahlungsverkehrs zwischen den beiden Ländern |  | 1968-12-16 | 1968-12-16 ([AS 1969 175](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20Notenaustausch%20mit%20Jugoslawien%20betreffend%20die%20Einfuhr%20von%20jugoslawischen%20S%C3%BCssweinen%20%281965%29.md) | Notenaustausch vom 17. September/3. November 1965 zwischen der Schweiz und Jugoslawien betreffend die Einfuhr von jugoslawischen Süssweinen |  | 1966-07-01 | 1966-07-01 ([AS 1966 659](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
+| [0.946.298.183](0.946.298.183%20Protokoll%20%C3%BCber%20die%20Schaffung%20einer%20Gemischten%20Kommission%20f%C3%BCr%20die%20Zusammenarbeit%20in%20Wirtschaft%E2%80%A6%20%281977%29.md) | Protokoll vom 5. April 1977 über die Schaffung einer Gemischten Kommission für die Zusammenarbeit in Wirtschaft, Handel, Industrie, Wissenschaft und Technik zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Föderativen Republik Jugoslawien |  | 1977-09-27 | 1977-09-27 ([AS 1977 1922](https://fedlex.data.admin.ch/eli/oc/1977/1922_1922_1922)) |
 | [0.946.298.211](0.946.298.211%20Handelsabkommen%20mit%20der%20Republik%20Zaire%20%281972%29.md) | Handelsabkommen vom 10. März 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zaire |  | 1973-05-10 | 1973-05-10 ([AS 1973 979](https://fedlex.data.admin.ch/eli/oc/1973/979_979_979)) |
