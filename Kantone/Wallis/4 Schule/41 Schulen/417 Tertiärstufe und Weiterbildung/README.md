@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [417.120](417.120%20Reglement%20betreffend%20die%20kantonalen%20Zertifikate%2C%20die%20von%20der%20H%C3%B6heren%20Fachschule%E2%80%A6.md) | Reglement betreffend die kantonalen Zertifikate, die von der Höheren Fachschule für Wirtschaftsinformatik verliehen werden |  | 1999-09-01 | 1999-09-01 |
 | [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 1989-02-01 |
 | [417.23](417.23%20Gesetz%20%C3%BCber%20die%20Schaffung%20einer%20Schweizerischen%20Tourismusfachschule.md) | Gesetz über die Schaffung einer Schweizerischen Tourismusfachschule |  | 2000-04-01 | 2000-04-01 |
+| [417.230](417.230%20Reglement%20der%20Schweizerischen%20Tourismusfachschule.md) | Reglement der Schweizerischen Tourismusfachschule |  | 2004-09-01 | 2004-09-01 |
 | [417.235](417.235%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20Schweizerischen%E2%80%A6%20%28STF%29.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der Schweizerischen Tourismusfachschule (STF) |  | 1993-01-01 | 1993-01-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
 | [417.401](417.401%20Reglement%20%C3%BCber%20die%20Anerkennung%20und%20die%20Unterst%C3%BCtzung%20der%20Weiterbildung%20Erwachsener.md) | Reglement über die Anerkennung und die Unterstützung der Weiterbildung Erwachsener |  | 2002-10-25 | 2002-10-25 |
