@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [VI C/4/2](VI%20C-4-2%20Kantonaler%20Geb%C3%BChrentarif%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md) | Kantonaler Gebührentarif zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer |  | 2003-01-01 | 2003-01-01 |
 | [VI C/4/6](VI%20C-4-6%20Beschluss%20%C3%BCber%20die%20Hundetaxen.md) | Beschluss über die Hundetaxen |  | 1997-01-01 | 1997-01-01 |
+| [VI C/4/7](VI%20C-4-7%20Geb%C3%BChrentarif%20f%C3%BCr%20Verf%C3%BCgungen%20des%20Kantonalen%20Arbeitsamtes.md) | Gebührentarif für Verfügungen des Kantonalen Arbeitsamtes |  | 2003-04-01 | 2003-04-01 |
