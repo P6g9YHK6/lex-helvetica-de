@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/) | Bürgerrecht, Niederlassung, Aufenthalt, Migration | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (2)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/122%20Niederlassung%2C%20Aufenthalt%2C%20Migration/">122</a> Niederlassung, Aufenthalt, Migration (1)</details> |
-| [15](15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/) | Regierungsrat, Staatskanzlei, Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/153%20Verwaltungsorganisation/">153</a> Verwaltungsorganisation (1)</details> |
+| [15](15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/) | Regierungsrat, Staatskanzlei, Verwaltung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/151%20Regierungsrat/">151</a> Regierungsrat (1)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/153%20Verwaltungsorganisation/">153</a> Verwaltungsorganisation (1)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/154%20Beh%C3%B6rden%20und%20Beamte/">154</a> Behörden und Beamte (1)</details> |
 | [16](16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/) | Gerichtsorganisation, Verwaltungsrechtspflege, Anwaltsrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/161%20Gerichtsorganisation/">161</a> Gerichtsorganisation (1)</details> |
