@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
 | [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 1971-06-10 |
+| [10.5131](10.5131%20Reglement%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pilze.md) | Reglement über den Schutz wildwachsender Pilze |  | 1995-04-01 | 1995-04-01 |
