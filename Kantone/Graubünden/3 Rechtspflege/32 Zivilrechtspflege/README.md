@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [320.060](320.060%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1975-05-01 | 1975-05-01 |
+| [320.067](320.067%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1978-07-18 | 1978-07-18 |
 | [320.200](320.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Kartelle%20und%20%C3%A4hnliche%20Organisationen.md) | Vollziehungsverordnung zum Bundesgesetz vom 20. Dezember 1962 über Kartelle und ähnliche Organisationen |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Anlagefonds.md) | Vollziehungsverordnung zum Bundesgesetz über die Anlagefonds |  | 1968-05-30 | 1968-05-30 |
 | [320.400](320.400%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1904-03-23 | 1904-03-23 |
