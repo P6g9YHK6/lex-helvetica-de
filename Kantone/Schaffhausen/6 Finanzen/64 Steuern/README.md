@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [641.501](641.501%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20direkten%20Staats-%20und%20Gemeindesteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der direkten Staats- und Gemeindesteuer (Verweisungen) |  | 1992-06-15 | 1992-06-15 |
 | [642.111](642.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesratsbeschlusses%20%C3%BCber%20die%20Erhebung%20einer%20direkten%20Bundessteuer.md) | Verordnung über den Vollzug des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer |  | 1983-05-13 | 1983-05-13 |
 | [642.211](642.211%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Verrechnungsteuer.md) | Verordnung über den Vollzug des Bundesgesetzes über die Verrechnungsteuer |  | 2001-01-01 | 2001-01-01 |
+| [643.100](643.100%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und Schenkungssteuer |  | 2004-01-01 | 2004-01-01 |
 | [643.112](643.112%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer (Verweisungen) |  | 1995-01-01 | 1995-01-01 |
 | [644.100](644.100%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden.md) | Gesetz über das Halten von Hunden |  | 1989-01-01 | 1989-01-01 |
 | [644.101](644.101%20Verordnung%20zum%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden.md) | Verordnung zum Gesetz über das Halten von Hunden |  | 1989-01-01 | 1989-01-01 |
