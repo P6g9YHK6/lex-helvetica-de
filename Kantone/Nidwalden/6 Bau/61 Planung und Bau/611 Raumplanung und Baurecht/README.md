@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [611.11](611.11%20Verordnung%20zum%20Planungs-%20und%20Baugesetz%20%5B1%5D%20%28Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Verordnung zum Planungs- und Baugesetz [1] | Planungs- und Bauverordnung, PBV | 2002-01-01 | 2002-01-01 |
 | [611.191](611.191%20Abbaukonzept.md) | Abbaukonzept |  | 1990-11-13 | 1990-11-13 |
 | [611.192](611.192%20Seeuferkonzept.md) | Seeuferkonzept |  | 1991-10-30 | 1991-10-30 |
 | [611.11_Anhang](611.11_Anhang%20Vollzugsverordnung%20zum%20Planungs-%20und%20Baugesetz%20%28Anhang%2C%20Planungs-%20und%20Bauverordnung%2C%20PBV%29.md) | Vollzugsverordnung zum Planungs- und Baugesetz (Anhang) | Planungs- und Bauverordnung, PBV | 1996-10-01 | 1996-10-01 |
