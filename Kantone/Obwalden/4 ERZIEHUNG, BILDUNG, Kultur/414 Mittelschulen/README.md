@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [414.621](414.621%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClern%20aus%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülern aus dem Kanton Obwalden in die Stiftsschule Engelberg |  | 1979-04-26 | 1979-04-26 |
 | [414.63](414.63%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
 | [414.631](414.631%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Landsgemeindebeschluss über den Beitritt zum Vertrag betreffend das Lehrerseminar Rickenbach |  | 1977-04-24 | 1977-04-24 |
+| [414.64](414.64%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schweizerische Sportmittelschule Engelberg |  | 1997-08-01 | 1997-08-01 |
 | [414.641](414.641%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schweizerische Sportmittelschule Engelberg |  | 1997-06-06 | 1997-06-06 |
