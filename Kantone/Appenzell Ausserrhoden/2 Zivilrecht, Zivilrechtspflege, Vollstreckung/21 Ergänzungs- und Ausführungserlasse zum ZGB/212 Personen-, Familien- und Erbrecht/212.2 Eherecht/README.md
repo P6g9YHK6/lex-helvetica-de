@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.21](212.21%20Gesetz%20%C3%BCber%20das%20Familienrecht.md) | Gesetz über das Familienrecht |  | 1883-04-29 | 1883-04-29 |
+| [212.21](212.21%20Gesetz%20%C3%BCber%20das%20Familienrecht.md) | Gesetz über das Familienrecht |  | 1883-04-29 | 1912-01-01 |
