@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,9 @@
 | [426.020](426.020%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-12-24 | 2002-12-24 |
 | [426.021](426.021%20Volksbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Aargau%E2%80%A6%20%28Fachschule%2C%20Berufsschule%20und%20Technikum%29.md) | Volksbeschluss über den Beitritt des Kantons Aargau zum Konkordat über das Ausbildungszentrum für Obst-, Wein- und Gartenbau in Wädenswil ZH (Fachschule, Berufsschule und Technikum) |  | 1981-10-01 | 1981-10-01 |
 | [426.151](426.151%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Aargauischen%20Fachhochschulr%C3%A4te.md) | Verordnung über die Entschädigung der Aargauischen Fachhochschulräte |  | 1998-07-08 | 1998-07-08 |
+| [426.711](426.711%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Bauprozessmanagement%20%28AFHV%20Bauprozessmanagement%29.md) | Verordnung über den Diplomstudiengang Bauprozessmanagement | AFHV Bauprozessmanagement | 2004-05-01 | 2004-05-01 |
+| [426.713](426.713%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Wirtschaftsingenieurwesen%20%28AFHV%20Wirtschaftsingenieurwesen%29.md) | Verordnung über den Diplomstudiengang Wirtschaftsingenieurwesen | AFHV Wirtschaftsingenieurwesen | 2004-05-01 | 2004-05-01 |
+| [426.715](426.715%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Elektro-%20und%20Informationstechnik%2C%20Informatik%20sowie%E2%80%A6.md) | Verordnung über die Diplomstudiengänge Elektro- und Informationstechnik, Informatik sowie Maschinenbau | AFHV Elektro- und Informationstechnik, Informatik, Maschinenbau | 2004-05-01 | 2004-05-01 |
 | [426.716](426.716%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Information%20and%20Communications%20Technology%E2%80%A6.md) | Verordnung über den Diplomstudiengang Information and Communications Technology Management / Wirtschaftsinformatik | AFHV ICT-Management / Wirtschaftsinformatik | 2004-03-01 | 2004-03-01 |
+| [426.717](426.717%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Betriebs%C3%B6konomie%20%28AFHV%20Betriebs%C3%B6konomie%29.md) | Verordnung über den Diplomstudiengang Betriebsökonomie | AFHV Betriebsökonomie | 2004-05-01 | 2004-05-01 |
+| [426.719](426.719%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Industrial%20Design%E2%80%A6%20%28AFHV%20Industrial%20Design%20und%20Medienkunst%29.md) | Verordnung über die Diplomstudiengänge Industrial Design und Medienkunst | AFHV Industrial Design und Medienkunst | 2004-05-01 | 2004-05-01 |
