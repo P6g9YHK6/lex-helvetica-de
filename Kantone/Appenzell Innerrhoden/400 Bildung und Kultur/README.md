@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -31,6 +31,7 @@
 | [400.911](400.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20--%20411.911.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination --> 411.911 |  | 1985-01-01 | 1985-01-01 |
 | [400.920](400.920%20Interkantonale%20Fachschulvereinbarung%20--%20413.910%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung --> 413.910 | FSV | 2000-08-01 | 2000-08-01 |
 | [400.921](400.921%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung%20--%20413.911.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung --> 413.911 |  | 1999-06-14 | 1999-06-14 |
+| [400.931](400.931%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29%20%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) --> 414.911 |  | 2004-02-16 | 2004-02-16 |
 | [400.940](400.940%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.Gallen%20--%20414.920.md) | Vereinbarung über die Interkantonale Fachhochschule St.Gallen --> 414.920 |  | 2000-01-01 | 2000-01-01 |
 | [400.941](400.941%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen --> 414.921 |  | 1998-10-20 | 1998-10-20 |
 | [418](418%20Grossratsbeschluss%20betreffend%20die%20Unterzeichung%20des%20Ostschweizerischen%20Schulabkommens.md) | Grossratsbeschluss betreffend die Unterzeichung des Ostschweizerischen Schulabkommens |  | 1987-11-30 | 1987-11-30 |
