@@ -1,0 +1,11 @@
+# 📂 AG 231: Verfahren
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [231.191](231.191%20Richtlinien%20f%C3%BCr%20die%20Berechnung%20des%20betreibungsrechtlichen%20Existenzminimums%20%28Notbedarf%29%20nach%20Art.%2093%E2%80%A6.md) | Richtlinien für die Berechnung des betreibungsrechtlichen Existenzminimums (Notbedarf) nach Art. 93 SchKG |  | 2001-09-06 | 2001-09-06 |
