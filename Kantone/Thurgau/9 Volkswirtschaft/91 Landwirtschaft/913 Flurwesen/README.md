@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [913.1](913.1%20Gesetz%20%C3%BCber%20Flur%20und%20Garten.md) | Gesetz über Flur und Garten |  | 2001-05-01 | 2001-05-01 |
+| [913.2](913.2%20Gesetz%20%C3%BCber%20Bodenverbesserungen%20und%20landwirtschaftliche%20Hochbauten%20%28Meliorationsgesetz%29.md) | Gesetz über Bodenverbesserungen und landwirtschaftliche Hochbauten | Meliorationsgesetz | 2002-04-01 | 2002-04-01 |
