@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [VI E/331/1](VI%20E-331-1%20Uebereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.%20Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Uebereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
 | [VI E/331/2](VI%20E-331-2%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Walensee.md) | Vereinbarung über die Ausübung der Fischerei im Walensee |  | 1981-01-26 | 1981-01-26 |
 | [VI E/331/5](VI%20E-331-5%20Vertrag%20zwischen%20den%20Kantonen%20Uri%20und%20Glarus%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Staubecken%E2%80%A6.md) | Vertrag zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem Urnerboden |  | 1984-03-29 | 1984-03-29 |
