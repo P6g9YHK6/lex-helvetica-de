@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [925.11](925.11%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz.md) | Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz |  | 1999-01-01 | 1999-01-01 |
+| [925.161](925.161%20Verordnung%20%C3%BCber%20den%20Entsch%C3%A4digungsfonds%20f%C3%BCr%20Tierverluste.md) | Verordnung über den Entschädigungsfonds für Tierverluste |  | 1999-01-01 | 1999-01-01 |
 | [925.21](925.21%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-18 |
 | [925.11-A1](925.11-A1%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz%20%28Anhang%201%20-%20Konkordanztabelle%29.md) | Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz (Anhang 1: Konkordanztabelle) |  | 1990-01-01 | 1990-01-01 |
 | [925.11-A3](925.11-A3%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz%20%28Anhang%203%20-%20Geb%C3%BChrentarif%E2%80%A6.md) | Vollziehungsverordnung zum eidgenössischen Tierseuchengesetz (Anhang 3: Gebührentarif zum Viehhandelskonkordat vom 13. September 1943) |  | 1999-01-01 | 1999-01-01 |
