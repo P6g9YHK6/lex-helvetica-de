@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.814.284.6](0.814.284.6%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Rheins%20gegen%20Verunreinigung%20durch%20Chloride%20%281976%29.md) | Übereinkommen vom 3. Dezember 1976 zum Schutz des Rheins gegen Verunreinigung durch Chloride (mit Anhängen) |  | 1985-07-05 | 1985-07-05 ([AS 1979 91](https://fedlex.data.admin.ch/eli/oc/1979/91_91_91)) |
 | [0.814.284.61](0.814.284.61%20Briefwechsel%20mit%20Frankreich%20zur%20%C3%84nderungen%20des%20%C3%9Cbereinkommens%20zum%20Schutz%20des%20Rheins%20gegen%E2%80%A6%20%281983%29.md) | Briefwechsel vom 29. April/13. Mai 1983 zwischen der Schweiz und Frankreich zur Änderungen des Übereinkommens zum Schutz des Rheins gegen Verunreinigung durch Chloride |  | 1985-07-05 | 1985-07-05 ([AS 1985 1056](https://fedlex.data.admin.ch/eli/oc/1985/1056_1056_1056)) |
 | [0.814.285](0.814.285%20Abkommen%20mit%20Italien%20%C3%BCber%20den%20Schutz%20der%20schweizerisch-italienischen%20Gew%C3%A4sser%20gegen%E2%80%A6%20%281972%29.md) | Abkommen vom 20. April 1972 zwischen der Schweiz und Italien über den Schutz der schweizerisch-italienischen Gewässer gegen Verunreinigung |  | 1973-08-07 | 1973-08-07 ([AS 1973 1399](https://fedlex.data.admin.ch/eli/oc/1973/1399_1399_1399)) |
+| [0.814.285.1](0.814.285.1%20Abkommen%20mit%20der%20Italienischen%20Regierung%20%C3%BCber%20gemeinsame%20Massnahmen%20zum%20Schutz%20gegen%E2%80%A6%20%281985%29.md) | Abkommen vom 13. November 1985 zwischen dem Schweizerischen Bundesrat und der Italienischen Regierung über gemeinsame Massnahmen zum Schutz gegen Gewässerverunreinigung |  | 1990-12-26 | 1990-12-26 ([AS 1991 237](https://fedlex.data.admin.ch/eli/oc/1991/237_237_237)) |
