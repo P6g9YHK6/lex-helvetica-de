@@ -1,0 +1,11 @@
+# 📂 SZ 442: Kantons-, Bezirks- und Gemeindestrassen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [442.412.1](442.412.1%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schwyz%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schwyz und dem Regierungsrat des Kantons Zürich betreffend Strassen |  | 1938-06-11 | 1938-06-11 |
