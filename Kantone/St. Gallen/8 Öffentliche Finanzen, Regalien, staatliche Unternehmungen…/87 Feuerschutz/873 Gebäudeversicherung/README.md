@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [873.1](873.1%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28GVG%29.md) | Gesetz über die Gebäudeversicherung | GVG | 2001-01-01 | 2001-01-01 |
 | [873.12](873.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20zur%20Verh%C3%BCtung%20von%20Elementarsch%C3%A4den%20%28VBVE%29.md) | Verordnung über Beiträge zur Verhütung von Elementarschäden | VBVE | 1994-01-01 | 1994-01-01 |
 | [873.13](873.13%20Beschluss%20der%20Verwaltungskommission%20der%20Geb%C3%A4udeversicherungsanstalt%20%C3%BCber%20den%20Pr%C3%A4mienansatz%E2%80%A6.md) | Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über den Prämienansatz der Gebäudeversicherung |  | 1997-01-01 | 1997-01-01 |
