@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.741.10](0.741.10%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Strassenverkehr%20%281968%29.md) | Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen) |  | 1992-12-11 | 2004-06-21 ([AS 2004 4111](https://fedlex.data.admin.ch/eli/oc/2004/602)) |
+| [0.741.101](0.741.101%20Europ%C3%A4isches%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Strassenverkehr%2C%20das%20in%20Wien%20am%208.%E2%80%A6%20%281971%29.md) | Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über den Strassenverkehr, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang) |  | 1992-12-11 | 2004-06-25 ([AS 2005 1233](https://fedlex.data.admin.ch/eli/oc/2005/179)) |
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.20](0.741.20%20%C3%9Cbereinkommen%20%C3%BCber%20Strassenverkehrszeichen%20%281968%29.md) | Übereinkommen vom 8. November 1968 über Strassenverkehrszeichen (mit Anhängen) |  | 1992-12-11 | 2004-06-21 ([AS 2004 4113](https://fedlex.data.admin.ch/eli/oc/2004/603)) |
 | [0.741.201](0.741.201%20Europ%C3%A4isches%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20Strassenverkehrszeichen%2C%20das%20in%20Wien%20am%E2%80%A6%20%281971%29.md) | Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang) |  | 1992-12-11 | 2004-06-15 ([AS 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
