@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -20,6 +20,7 @@
 | [0.974.11](0.974.11%20Satzung%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20industrielle%20Entwicklung%20%281979%29.md) | Satzung der Organisation der Vereinten Nationen vom 8. April 1979  für industrielle Entwicklung (mit Anhängen) |  | 1985-06-21 | 2004-06-17 ([AS 2004 4029](https://fedlex.data.admin.ch/eli/oc/2004/587)) |
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.212.3](0.974.212.3%20Abkommen%20mit%20der%20Regierung%20von%20Albanien%20%C3%BCber%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%28Rahmenabkommen%29.md) | Abkommen vom 20. Februar 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Albanien über technische, finanzielle und humanitäre Zusammenarbeit (Rahmenabkommen) |  | 2001-06-28 | 2001-06-28 ([AS 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
+| [0.974.215.6](0.974.215.6%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20die%20technische%20und%20finanzielle%E2%80%A6%20%282004%29.md) | Abkommen vom 3. April 2004 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Armenien über die technische und finanzielle Zusammenarbeit sowie die humanitäre Hilfe |  | 2004-11-25 | 2004-11-25 ([AS 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
 | [0.974.216.7](0.974.216.7%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Bangladesch%20%281976%29.md) | Abkommen vom 7. April 1976 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch |  | 1976-04-07 | 1976-04-07 ([AS 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
 | [0.974.217.4](0.974.217.4%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Benin%20%281981%29.md) | Abkommen vom 23. Januar 1981 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Benin |  | 1981-01-23 | 1981-01-23 ([AS 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Bolivien%20%281973%29.md) | Abkommen vom 30. November 1973 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Bolivien |  | 1975-09-15 | 1975-09-15 ([AS 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
