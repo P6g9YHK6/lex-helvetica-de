@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
+| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20Diplommittelschule.md) | Reglement über die Diplomprüfungen an der Diplommittelschule |  | 2004-06-01 | 2004-06-01 |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.32](414.32%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20die%20Schweizerische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1991-08-29 | 1991-08-29 |
 | [414.321](414.321%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2002-01-15 | 2002-01-15 |
