@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV G/1](IV%20G-1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20--%20IV%20G-1-1.md) | Gesetz über den Natur- und Heimatschutz --> IV G/1/1 |  | 1991-01-01 | 1991-01-01 |
+| [IV G/11](IV%20G-11%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20%C2%ABLochsite%C2%BB%2C%20Gemeinde%20Sool%20--%20IV%20G-5-5.md) | Beschluss über den Schutz der «Lochsite», Gemeinde Sool --> IV G/5/5 |  | 1991-01-01 | 1991-01-01 |
 | [IV G/4](IV%20G-4%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Torfstichseen%20und%20ihrer%20Umgebung%20--%20IV%20G-5-1.md) | Beschluss über den Schutz der Torfstichseen und ihrer Umgebung --> IV G/5/1 |  | 1989-03-28 | 1989-03-28 |
 | [IV G/5](IV%20G-5%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Seeuferlandschaft%20%C2%ABH%C3%BCttenb%C3%B6schen%C2%BB%20und%20%C2%ABSeeflechsen%C2%BB%2C%20Gemeinde%20Mollis%E2%80%A6.md) | Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis --> IV G/5/2 |  | 1989-03-28 | 1989-03-28 |
 | [IV G/6](IV%20G-6%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Feucht-%20und%20Trockenbiotops%20%C2%ABFeldbach%C2%BB%20Mollis%20--%20IV%20G-5-3.md) | Beschluss über den Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis --> IV G/5/3 |  | 1989-03-28 | 1989-03-28 |
