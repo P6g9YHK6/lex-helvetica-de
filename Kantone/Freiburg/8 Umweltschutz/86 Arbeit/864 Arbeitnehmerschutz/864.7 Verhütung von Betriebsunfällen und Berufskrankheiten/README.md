@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [864.7.22](864.7.22%20Beschluss%20zur%20Erg%C3%A4nzung%20der%20Vorschriften%20betreffend%20die%20Druckbeh%C3%A4lter%2C%20die%20nicht%20dem%20eidgen%C3%B6ssischen%E2%80%A6.md) | Beschluss zur Ergänzung der Vorschriften betreffend die Druckbehälter, die nicht dem eidgenössischen Fabrikgesetz unterstellt sind |  | 1939-01-12 | 1939-01-12 |
+| [864.7.31](864.7.31%20Verordnung%20betreffend%20Azetylen%2C%20Sauerstoff%20und%20Kalziumkarbid.md) | Verordnung betreffend Azetylen, Sauerstoff und Kalziumkarbid |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1959 f 5 / d 5](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11193/pdf_file)) |
