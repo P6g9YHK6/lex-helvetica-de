@@ -1,0 +1,11 @@
+# 📂 SH 923: Fischerei
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [923.102](923.102%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Fischerei%20in%20den%20z%C3%BCrcherisch-schaffhausischen%20Grenzabschnitten%20des%20Rheins.md) | Übereinkunft über die Fischerei in den zürcherisch-schaffhausischen Grenzabschnitten des Rheins |  | 1999-03-03 | 1999-03-03 |
