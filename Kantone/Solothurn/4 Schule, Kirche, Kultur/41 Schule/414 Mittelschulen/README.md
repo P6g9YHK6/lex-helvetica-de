@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
 | [414.151.73](414.151.73%20Schulgelder%20von%20Mittelsch%C3%BClern%20aus%20Kantonen%2C%20welche%20nicht%20unter%20das%20Regionale%20Schulabkommen%20fallen.md) | Schulgelder von Mittelschülern aus Kantonen, welche nicht unter das Regionale Schulabkommen fallen |  | 1975-03-04 | 1975-03-04 |
 | [414.151.74](414.151.74%20Reduziertes%20Schulgeld%20f%C3%BCr%20Aargauer%20Sch%C3%BCler%20im%20neunten%20Schuljahr%20an%20solothurnischen%20Mittelschulen.md) | Reduziertes Schulgeld für Aargauer Schüler im neunten Schuljahr an solothurnischen Mittelschulen |  | 1975-04-24 | 1975-04-24 |
+| [414.151.77](414.151.77%20Schulgeld%20f%C3%BCr%20Absolventen%20des%20Lehramtskurses%20f%C3%BCr%20Sekundar-%20und%20Oberschullehrer%20mit%20ausserkantonalem%E2%80%A6.md) | Schulgeld für Absolventen des Lehramtskurses für Sekundar- und Oberschullehrer mit ausserkantonalem Wohnsitz |  | 1976-04-16 | 1976-04-16 |
