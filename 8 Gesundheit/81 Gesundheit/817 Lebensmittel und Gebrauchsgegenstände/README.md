@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2002-05-01 ([AS 2002 791](https://fedlex.data.admin.ch/eli/oc/2002/146)) |
 | [817.045.1](817.045.1%20Verordnung%20des%20EDI%20%C3%BCber%20Druckgaspackungen%20%28VDp%29.md) | Verordnung des EDI vom 26. Juni 1995 über Druckgaspackungen (VDp) | VDp | 1995-07-01 | 2002-05-01 ([AS 2002 836](https://fedlex.data.admin.ch/eli/oc/2002/147)) |
 | [817.051](817.051%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienischen%20und%20mikrobiologischen%20Anforderungen%E2%80%A6%20%28Hygieneverordnung%2C%20HyV%29.md) | Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV) | HyV | 1995-07-01 | 2002-05-01 ([AS 2002 839](https://fedlex.data.admin.ch/eli/oc/2002/148)) |
+| [817.141](817.141%20Verordnung%20%C3%BCber%20die%20Bezeichnungen%20von%20Schweizer%20K%C3%A4se.md) | Verordnung vom 10. Dezember 1981 über die Bezeichnungen von Schweizer Käse |  | 1982-01-01 | 2002-05-01 ([AS 2002 848](https://fedlex.data.admin.ch/eli/oc/2002/149)) |
 | [817.190](817.190%20Fleischhygieneverordnung%20%28FHyV%29.md) | Fleischhygieneverordnung vom 1. März 1995 (FHyV) | FHyV | 1995-07-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [817.41](817.41%20Verordnung%20%C3%BCber%20die%20Einfuhr%2C%20Durchfuhr%20und%20Ausfuhr%20von%20Lebensmitteln%20und%20Gebrauchsgegenst%C3%A4nden%20%28VEDALG%29.md) | Verordnung vom 1. März 1995 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln und Gebrauchsgegenständen (VEDALG) | VEDALG | 1995-07-01 | 2002-05-01 ([AS 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
