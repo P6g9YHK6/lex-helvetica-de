@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [122.90](122.90%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.90%20Allgemeine%20Bestimmungen/122.90.1%20Dekret%20%C3%BCber%20die%20versuchsweise%20Einf%C3%BChrung%20der%20F%C3%BChrung%20mit%20Leistungsauftrag%20in%20der%20Kantonsverwaltung.md">122.90.1</a> Dekret über die versuchsweise Einführung der Führung mit Leistungsauftrag in der Kantonsverwaltung<br>📄 <a href="122.90%20Allgemeine%20Bestimmungen/122.90.11%20Verordnung%20%C3%BCber%20die%20leistungsorientierte%20F%C3%BChrung.md">122.90.11</a> Verordnung über die leistungsorientierte Führung<br>📄 <a href="122.90%20Allgemeine%20Bestimmungen/122.90.12%20Verordnung%20%C3%BCber%20die%20Verwaltungseinheiten%20mit%20leistungsorientierter%20F%C3%BChrung.md">122.90.12</a> Verordnung über die Verwaltungseinheiten mit leistungsorientierter Führung</details> |
 | [122.91](122.91%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.91%20%C3%96ffentliches%20Beschaffungswesen/122.91.1%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28%C3%96BG%29.md">122.91.1</a> Gesetz über das öffentliche Beschaffungswesen<br>📄 <a href="122.91%20%C3%96ffentliches%20Beschaffungswesen/122.91.11%20Reglement%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28%C3%96BR%29.md">122.91.11</a> Reglement über das öffentliche Beschaffungswesen<br>📄 <a href="122.91%20%C3%96ffentliches%20Beschaffungswesen/122.91.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%201994%29.md">122.91.2</a> Interkantonale Vereinbarung über das öffentliche Beschaffungswesen</details> |
 | [122.92](122.92%20Bau%20von%20Geb%C3%A4uden/) | Bau von Gebäuden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.92%20Bau%20von%20Geb%C3%A4uden/122.92.12%20Reglement%20%C3%BCber%20die%20staatlichen%20Baukommissionen.md">122.92.12</a> Reglement über die staatlichen Baukommissionen</details> |
 | [122.93](122.93%20Grundst%C3%BCckerwerb/) | Grundstückerwerb | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.93%20Grundst%C3%BCckerwerb/122.93.12%20Reglement%20betreffend%20die%20Kommission%20f%C3%BCr%20Grundst%C3%BCckerwerb.md">122.93.12</a> Reglement betreffend die Kommission für Grundstückerwerb<br>📄 <a href="122.93%20Grundst%C3%BCckerwerb/122.93.16%20Tarif%20der%20Geb%C3%BChren%20und%20Honorare%20der%20Kommission%20f%C3%BCr%20Grundst%C3%BCckerwerb.md">122.93.16</a> Tarif der Gebühren und Honorare der Kommission für Grundstückerwerb</details> |

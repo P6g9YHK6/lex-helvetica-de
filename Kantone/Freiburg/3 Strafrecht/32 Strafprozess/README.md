@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,5 @@
 | [32.15](32.15%20Beschluss%20zur%20Bezeichnung%20der%20Offiziere%20der%20Kantonspolizei%2C%20denen%20die%20Aufgaben%20von%20Offizieren%E2%80%A6.md) | Beschluss zur Bezeichnung der Offiziere der Kantonspolizei, denen die Aufgaben von Offizieren der Gerichtspolizei übertragen werden |  | 1998-12-01 | 1998-12-01 |
 | [32.16](32.16%20Tarif%20der%20Parteientsch%C3%A4digungen%20in%20Strafsachen.md) | Tarif der Parteientschädigungen in Strafsachen |  | 1998-12-01 | 1998-12-01 |
 | [32.2](32.2%20Gesetz%20zur%20Anpassung%20der%20kantonalen%20Gesetzgebung%20an%20die%20Strafprozessordnung%20%5B%C3%9Cbergangsrecht%5D.md) | Gesetz zur Anpassung der kantonalen Gesetzgebung an die Strafprozessordnung [Übergangsrecht] |  | 1998-12-01 | 1998-12-01 |
+| [32.4](32.4%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten |  | 2005-01-01 | 2005-01-01 |
+| [32.71](32.71%20Verordnung%20%C3%BCber%20die%20verdeckte%20Ermittlung.md) | Verordnung über die verdeckte Ermittlung |  | 2005-01-01 | 2005-01-01 |
