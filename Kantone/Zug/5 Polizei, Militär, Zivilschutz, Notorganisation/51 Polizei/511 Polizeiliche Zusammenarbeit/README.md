@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [511.1](511.1%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%E2%80%A6%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 1980-02-27 |
+| [511.11](511.11%20Regierungsratsbeschluss%20betreffend%20die%20zust%C3%A4ndige%20Beh%C3%B6rde%20gem%C3%A4ss%20Konkordat%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Regierungsratsbeschluss betreffend die zuständige Behörde gemäss Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-25 | 1982-05-25 |
 | [511.13](511.13%20Vor%C3%BCbergehende%20Weitergeltung%20des%20Konkordats%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%E2%80%A6.md) | Vorübergehende Weitergeltung des Konkordats vom 25. August 1978 über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 1980-02-27 |
