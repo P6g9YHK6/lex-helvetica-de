@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2004-08-01 |
+| [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20der%20Kantonsschule%20Zug.md) | Promotionsordnung für das Gymnasium der Kantonsschule Zug |  | 2005-01-21 | 2005-01-21 |
+| [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Langzeitgymnasium%20der%20Kantonsschule%20Zug%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Langzeitgymnasium der Kantonsschule Zug | PO LZG KSZ | 2004-08-01 | 2005-01-21 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
+| [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Menzingen.md) | Disziplinarordnung für die Kantonsschule Menzingen |  | 2005-01-21 | 2005-01-21 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2004-06-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011 | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
