@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 1996-01-01 |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20der%20Staatsbediensteten.md) | Verordnung über die Bearbeitung von Personendaten der Staatsbediensteten |  | 1995-01-01 | 1995-01-01 |
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
 | [126.353.6](126.353.6%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Dienstalterszulagen%20in%20Urlaub.md) | Verordnung über die Umwandlung von Dienstalterszulagen in Urlaub |  | 1993-08-01 | 1993-08-01 |
