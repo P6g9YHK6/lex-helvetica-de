@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [784.40](784.40%20Bundesgesetz%20%C3%BCber%20Radio%20und%20Fernsehen%20%28RTVG%29.md) | Bundesgesetz vom 21. Juni 1991 über Radio und Fernsehen (RTVG) | RTVG | 1992-04-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [784.401](784.401%20Radio-%20und%20Fernsehverordnung%20%28RTVV%29.md) | Radio- und Fernsehverordnung vom 6. Oktober 1997 (RTVV) | RTVV | 1998-01-01 | 2001-08-01 ([AS 2001 1680](https://fedlex.data.admin.ch/eli/oc/2001/258)) |
