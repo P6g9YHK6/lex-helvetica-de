@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [81](81%20Steuern%20und%20Finanzausgleich/) | Steuern und Finanzausgleich | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Steuern%20und%20Finanzausgleich/811%20Staatssteuern/">811</a> Staatssteuern (15)</details> |
-| [85](85%20Regalien/) | Regalien | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Regalien/851%20Salzhandel/">851</a> Salzhandel (2)<br>📂 <a href="85%20Regalien/852%20Bergbau/">852</a> Bergbau (2)<br>📂 <a href="85%20Regalien/853%20Jagd/">853</a> Jagd (4)<br>📂 <a href="85%20Regalien/854%20Fischerei/">854</a> Fischerei (3)</details> |
+| [85](85%20Regalien/) | Regalien | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Regalien/851%20Salzhandel/">851</a> Salzhandel (3)<br>📂 <a href="85%20Regalien/852%20Bergbau/">852</a> Bergbau (2)<br>📂 <a href="85%20Regalien/853%20Jagd/">853</a> Jagd (4)<br>📂 <a href="85%20Regalien/854%20Fischerei/">854</a> Fischerei (3)</details> |
 | [86](86%20Staatliche%20Unternehmungen/) | Staatliche Unternehmungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Staatliche%20Unternehmungen/862%20St.Gallisch-Appenzellische%20Kraftwerke/">862</a> St.Gallisch-Appenzellische Kraftwerke (4)</details> |
 | [87](87%20Feuerschutz/) | Feuerschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Feuerschutz/872%20Feuerwehr/">872</a> Feuerwehr (1)</details> |
