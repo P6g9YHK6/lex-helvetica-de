@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Erlasse
 
@@ -29,6 +29,7 @@
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2002-01-01 |
 | [713](713%20Verordnung%20zum%20Schutze%20der%20Weiherlandschaft%20Ostergau%20in%20den%20Gemeinden%20Willisau-Land%20und%20Grosswangen.md) | Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen |  | 2004-04-01 | 2004-04-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2004-04-01 |
+| [715](715%20Verordnung%20betreffend%20den%20Pflanzenschutz.md) | Verordnung betreffend den Pflanzenschutz |  | 2004-04-01 | 2004-04-01 ([LU 2004-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1134/pdf_file)) |
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2004-04-01 |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2004-04-01 |
 | [160a](160a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Honau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Honau mit ihrer Einwohnergemeinde |  | 1988-01-26 | 1988-01-26 |
