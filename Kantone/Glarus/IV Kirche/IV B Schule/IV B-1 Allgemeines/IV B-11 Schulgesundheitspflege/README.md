@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV B/11/1](IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Schulgesundheitspflege.md) | Verordnung über die Schulgesundheitspflege | Schulgesundheits- und -zahnpflegeverordnung; SGZV | 1988-01-01 | 1988-01-01 |
-| [IV B/11/2](IV%20B-11-2%20Beschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Schul%C3%A4rzte.md) | Beschluss über die Entschädigung der Schulärzte |  | 2003-08-01 | 2003-08-01 |
+| [IV B/11/2](IV%20B-11-2%20Beschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Schul%C3%A4rzte.md) | Beschluss über die Entschädigung der Schulärzte |  | 2003-08-01 | 2003-12-23 |
 | [IV B/11/4](IV%20B-11-4%20Beschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md) | Beschluss über den Schulzahnpflegetarif |  | 2003-01-01 | 2003-01-01 |
