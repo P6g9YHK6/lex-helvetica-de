@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [841.3.1](841.3.1%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung |  | 1966-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [841.3.11](841.3.11%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28AVEL%29.md) | Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970 | AVEL | 1971-01-01 | 2004-01-01 ([FR 2004_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2157/pdf_file)) |
+| [841.3.22](841.3.22%20Verordnung%20%C3%BCber%20die%20Stelle%20f%C3%BCr%20die%20Festlegung%20der%20bei%20den%20Erg%C3%A4nzungsleistungen%20verg%C3%BCteten%20Pflege%E2%80%A6.md) | Verordnung über die Stelle für die Festlegung der bei den Ergänzungsleistungen vergüteten Pflege und Betreuung |  | 2004-11-01 | 2004-11-01 |
