@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [930.106](930.106%20Beschluss%20%C3%BCber%20die%20Ab%C3%A4nderung%20des%20Beschlusses%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6.md) | Beschluss über die Abänderung des Beschlusses betreffend die Beteiligung des Staates an der Gewerbehilfe durch die gewerblichen Bürgschaftsgenossenschaften |  | 1950-12-23 | 1950-12-23 |
 | [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
+| [935.702](935.702%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20von%20der%20Loterie%20romande%20zugunsten%20der%20Stiftungen%20und%20anderer%E2%80%A6.md) | Reglement über die Verteilung des von der Loterie romande zugunsten der Stiftungen und anderer Institutionen für Betagte zur Verfügung gestellten Betrages |  | 1992-06-10 | 1992-06-10 |
