@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -62,3 +62,14 @@
 | [141.1.61](141.1.61%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Les%20Ecasseys%2C%20Est%C3%A9venens%2C%20La%20Joux%2C%20Lieffrens%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Les Ecasseys, Estévenens, La Joux, Lieffrens, La Magne, Sommentier, Villariaz und Vuisternens-devant-Romont |  | 2003-01-01 | 2003-01-01 |
 | [141.1.62](141.1.62%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Estavayer-le-Gibloux%2C%20Rueyres-Saint-Laurent%2C%20Villarlod%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod und Villarsel-le-Gibloux |  | 2003-01-01 | 2003-01-01 |
 | [141.1.63](141.1.63%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Courtaman%20und%20Courtepin.md) | Dekret über den Zusammenschluss der Gemeinden Courtaman und Courtepin |  | 2003-01-01 | 2003-01-01 |
+| [141.1.64](141.1.64%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20La%20Corbaz%2C%20Cormagens%20und%20Lossy-Formangueires.md) | Dekret über den Zusammenschluss der Gemeinden La Corbaz, Cormagens und Lossy-Formangueires |  | 2004-01-01 | 2004-01-01 |
+| [141.1.65](141.1.65%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Mannens-Grandsivaz%20und%20Montagny.md) | Dekret über den Zusammenschluss der Gemeinden Mannens-Grandsivaz und Montagny |  | 2004-01-01 | 2004-01-01 |
+| [141.1.66](141.1.66%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Besencens%2C%20Fiaug%C3%A8res%20und%20Saint-Martin.md) | Dekret über den Zusammenschluss der Gemeinden Besencens, Fiaugères und Saint-Martin |  | 2004-01-01 | 2004-01-01 |
+| [141.1.67](141.1.67%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bouloz%2C%20Pont%20und%20Porsel.md) | Dekret über den Zusammenschluss der Gemeinden Bouloz, Pont und Porsel |  | 2004-01-01 | 2004-01-01 |
+| [141.1.68](141.1.68%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Enney%2C%20Estavannens%20und%20Villars-sous-Mont.md) | Dekret über den Zusammenschluss der Gemeinden Enney, Estavannens und Villars-sous-Mont |  | 2004-01-01 | 2004-01-01 |
+| [141.1.69](141.1.69%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Chavannes-les-Forts%2C%20Prez-vers-Siviriez%2C%20Siviriez%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Chavannes-les-Forts, Prez-vers-Siviriez, Siviriez und Villaraboud |  | 2004-01-01 | 2004-01-01 |
+| [141.1.70](141.1.70%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20La%20Neirigue%20und%20Vuisternens-devant-Romont.md) | Dekret über den Zusammenschluss der Gemeinden La Neirigue und Vuisternens-devant-Romont |  | 2004-01-01 | 2004-01-01 |
+| [141.1.71](141.1.71%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Le%20Cr%C3%AAt%2C%20Grattavache%20und%20Progens.md) | Dekret über den Zusammenschluss der Gemeinden Le Crêt, Grattavache und Progens |  | 2004-01-01 | 2004-01-01 |
+| [141.1.72](141.1.72%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Berlens%20und%20M%C3%A9zi%C3%A8res.md) | Dekret über den Zusammenschluss der Gemeinden Berlens und Mézières |  | 2004-01-01 | 2004-01-01 |
+| [141.1.73](141.1.73%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Middes%20und%20Torny-le-Grand.md) | Dekret über den Zusammenschluss der Gemeinden Middes und Torny-le-Grand |  | 2004-01-01 | 2004-01-01 |
+| [141.1.74](141.1.74%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Aumont%2C%20Frasses%2C%20Granges-de-Vesin%20und%20Montet%20%28Broye%29.md) | Dekret über den Zusammenschluss der Gemeinden Aumont, Frasses, Granges-de-Vesin und Montet (Broye) |  | 2004-01-01 | 2004-01-01 |
