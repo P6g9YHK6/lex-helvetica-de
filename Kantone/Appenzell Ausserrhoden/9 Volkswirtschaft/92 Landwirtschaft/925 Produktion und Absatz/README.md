@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [925.3](925.3%20Bek%C3%A4mpfung%20von%20Tierseuchen/) | Bekämpfung von Tierseuchen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="925.3%20Bek%C3%A4mpfung%20von%20Tierseuchen/925.321%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20und%20Abgaben%20im%20Veterin%C3%A4rwesen%20%28VEAV%29.md">925.321</a> Verordnung über die Entschädigungen und Abgaben im Veterinärwesen</details> |
 | [925.5](925.5%20Viehhandel/) | Viehhandel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="925.5%20Viehhandel/925.51%20Interkantonale%20Vereinbarung%20zur%20Aufhebung%E2%80%A6%20%28Vielhandelskonkordat%2C%20Viehhandelskonkordat%29.md">925.51</a> Interkantonale Vereinbarung zur Aufhebung der Interkantonalen Übereinkunft über den Viehhandel (Vielhandelskonkordat) vom 13. September 1943</details> |
