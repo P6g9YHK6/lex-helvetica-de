@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [331.539](331.539%20Verordnung%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonalem%20Spitalaufenthalt.md) | Verordnung über die Kostenübernahme bei ausserkantonalem Spitalaufenthalt |  | 1997-02-17 | 1997-02-17 |
 | [331.540](331.540%20Regierungsbeschluss%20zum%20QualiMed-Hausarztvertrag%20zwischen%20dem%20%C3%84rzteverein%20f%C3%BCr%20neue%E2%80%A6.md) | Regierungsbeschluss zum QualiMed-Hausarztvertrag zwischen dem Ärzteverein für neue Versicherungsformen St.Gallen und den Helsana Versicherungen |  | 1997-01-01 | 1997-01-01 |
 | [331.542](331.542%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Leistungen%20der%20Krankenversicherer%20an%20die%20Stiftung%20Hilfe%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Leistungen der Krankenversicherer an die Stiftung Hilfe für Drogenabhängige, St.Gallen |  | 1998-01-01 | 1998-01-01 |
+| [331.543](331.543%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20r%C3%BCckwirkende%20Abgeltung%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die rückwirkende Abgeltung der Krankenversicherer für Behandlungen im Zentrum St.Leonhard, St.Gallen, für die vertragslose Zeit in den Jahren 1997 und 1998 und zum Vertrag über die Vergütungen der Krankenversicherer für die nicht-stationäre Behandlung im Zentrum St.Leonhard, St.Gallen, ab 1. Januar 1999 |  | 1999-01-01 | 1999-01-01 |
