@@ -1,0 +1,11 @@
+# 📂 SZ 42: Energie
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [420.211](420.211%20Beschluss%20f%C3%BCr%20die%20Vollziehung%20von%20Art.%2044%20des%20Bundesgesetzes%20betreffend%20die%20elektrischen%20Schwach%E2%80%A6.md) | Beschluss für die Vollziehung von Art. 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen |  | 1903-02-01 | 1903-02-01 |
