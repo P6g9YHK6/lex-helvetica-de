@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [551.21](551.21%20Dekret%20%C3%BCber%20den%20Bestand%20der%20Kantonspolizei.md) | Dekret über den Bestand der Kantonspolizei |  | 1996-07-01 | 2000-03-28 |
 | [551.23](551.23%20Verordnung%20%C3%BCber%20die%20Hilfspolizistinnen%20und%20Hilfspolizisten%20der%20Kantonspolizei.md) | Verordnung über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei |  | 1996-07-01 | 1996-07-01 |
 | [551.24](551.24%20Reglement%20%C3%BCber%20die%20Bekleidung%2C%20die%20Ausr%C3%BCstung%20und%20die%20Bewaffnung%20der%20Beamten%20der%20Kantonspolizei.md) | Reglement über die Bekleidung, die Ausrüstung und die Bewaffnung der Beamten der Kantonspolizei |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
+| [551.32](551.32%20Verordnung%20%C3%BCber%20die%20Dienstentsch%C3%A4digung%20f%C3%BCr%20die%20Polizeibeamtinnen%20und%20-beamten.md) | Verordnung über die Dienstentschädigung für die Polizeibeamtinnen und -beamten |  | 2003-02-01 | 2003-02-01 ([FR 2003_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2743/pdf_file)) |
 | [551.38](551.38%20Verordnung%20%C3%BCber%20die%20Arbeitsmarktzulage%20f%C3%BCr%20die%20Polizeibeamtinnen%20und%20-beamten.md) | Verordnung über die Arbeitsmarktzulage für die Polizeibeamtinnen und -beamten |  | 2003-02-01 | 2003-02-01 |
 | [551.61](551.61%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Kantonspolizei.md) | Verordnung über die Kosten der Kantonspolizei |  | 2003-01-01 | 2003-01-01 |
 | [551.62](551.62%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonspolizei%20f%C3%BCr%20Dienstleistungen%20bei%20interkantonalen%E2%80%A6.md) | Beschluss über die Gebühren der Kantonspolizei für Dienstleistungen bei interkantonalen Sportveranstaltungen |  | 2003-01-01 | 2003-01-01 |
