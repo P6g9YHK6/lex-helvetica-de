@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [466](466%20Reglement%20%C3%BCber%20die%20Diplomierung%20beim%20Schweizerischen%20Musikp%C3%A4dagogischen%20Verband%20in%20Luzern.md) | Reglement über die Diplomierung beim Schweizerischen Musikpädagogischen Verband in Luzern |  | 1999-06-30 | 1999-06-30 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 1993-12-01 |
+| [821](821%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20des%20kantonalen%20Spitals%20Sursee-Wolhusen.md) | Reglement für die Aufsichtskommission des kantonalen Spitals Sursee-Wolhusen |  | 1999-07-01 | 1999-07-01 |
 | [826](826%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Luzerner%20H%C3%B6henklinik%20Montana.md) | Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana |  | 1986-10-01 | 1995-07-01 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20%C3%A4rztliche%20Behandlung%2C%20Unterkunft%20und%20Verpflegung%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die ärztliche Behandlung, Unterkunft und Verpflegung des Personals des Kantonsspitals Luzern bei Krankheit und Unfall | Patientenreglement LUKS | 1969-01-01 | 1969-01-01 |
