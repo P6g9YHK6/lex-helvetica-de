@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/900%20Allgemeine%20Bestimmungen/">900</a> Allgemeine Bestimmungen (1)</details> |
+| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/900%20Allgemeine%20Bestimmungen/">900</a> Allgemeine Bestimmungen (2)</details> |
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/911%20Bildung%20und%20Forschung/">911</a> Bildung und Forschung (1)<br>📂 <a href="91%20Landwirtschaft/913%20Tierwirtschaftliche%20Produktion/">913</a> Tierwirtschaftliche Produktion (1)<br>📂 <a href="91%20Landwirtschaft/914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/">914</a> Tierseuchen, Viehversicherung und Viehhandel (2)<br>📂 <a href="91%20Landwirtschaft/915%20Subventionen/">915</a> Subventionen (1)<br>📂 <a href="91%20Landwirtschaft/917%20Bodenverbesserungen%20%28Meliorationen%29/">917</a> Bodenverbesserungen (Meliorationen) (3)</details> |
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (3)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (3)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
