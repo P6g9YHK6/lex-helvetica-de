@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [443](443%20Filmwesen/) | Filmwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="443%20Filmwesen/443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md">443.1</a> Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)<br>📄 <a href="443%20Filmwesen/443.11%20Filmverordnung%20%28FiV%29.md">443.11</a> Filmverordnung vom 3. Juli 2002 (FiV)<br>📄 <a href="443%20Filmwesen/443.113%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Filmf%C3%B6rderung%20%28FiFV%29.md">443.113</a> Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV)</details> |
+| [443](443%20Filmwesen/) | Filmwesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="443%20Filmwesen/443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md">443.1</a> Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)<br>📄 <a href="443%20Filmwesen/443.11%20Filmverordnung%20%28FiV%29.md">443.11</a> Filmverordnung vom 3. Juli 2002 (FiV)<br>📄 <a href="443%20Filmwesen/443.113%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Filmf%C3%B6rderung%20%28FiFV%29.md">443.113</a> Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV)<br>📄 <a href="443%20Filmwesen/443.116%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Schweizer%20Filmpreis.md">443.116</a> Verordnung des EDI vom 30. September 2004 über den Schweizer Filmpreis</details> |
 | [446](446%20Ausserschulische%20Jugendarbeit/) | Ausserschulische Jugendarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="446%20Ausserschulische%20Jugendarbeit/446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Jugendarbeit%20%28Jugendf%C3%B6rderungsverordnung%2C%20JFV%29.md">446.11</a> Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV)</details> |
 
 ## Erlasse
