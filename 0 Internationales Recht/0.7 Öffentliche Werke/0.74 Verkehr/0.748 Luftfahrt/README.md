@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 126](https://img.shields.io/badge/Erlasse-126-A3261F)
+![Erlasse: 127](https://img.shields.io/badge/Erlasse-127-A3261F)
 
 ## Erlasse
 
@@ -96,6 +96,7 @@
 | [0.748.127.196.98](0.748.127.196.98%20Abkommen%20mit%20der%20Republik%20Sudan%20%C3%BCber%20Luftverkehrslinien%20zwischen%20ihren%20Gebieten%20und%20dar%C3%BCber%E2%80%A6%20%281963%29.md) | Abkommen vom 18. Februar 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Sudan über Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1964-09-21 | 1983-04-04 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.12](0.748.127.197.12%20Abkommen%20mit%20Sri%20Lanka%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281966%29.md) | Abkommen vom 19. Mai 1966 zwischen der Schweiz und Sri Lanka über den regelmässigen Luftverkehr (mit Anhang) |  | 1967-06-01 | 2001-07-27 ([AS 1967 981](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.197.14](0.748.127.197.14%20Vereinbarung%20%C3%BCber%20Luftverkehrslinien%20mit%20Schweden%20%281950%29.md) | Vereinbarung vom 18. Oktober 1950 über Luftverkehrslinien zwischen der Schweiz und Schweden (mit Anhang) |  | 1951-05-16 | 1997-02-12 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.197.32](0.748.127.197.32%20Abkommen%20mit%20der%20Regierung%20der%20Vereinigten%20Republik%20Tansania%20%C3%BCber%20den%20Luftlinienverkehr%20%282004%29.md) | Abkommen vom 24. Mai 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Republik Tansania über den Luftlinienverkehr (mit Anhang) |  | 2004-05-24 | 2004-05-24 ([AS 2006 3567](https://fedlex.data.admin.ch/eli/oc/2006/553)) |
 | [0.748.127.197.43](0.748.127.197.43%20Abkommen%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20den%20Luftverkehr%20%281996%29.md) | Abkommen vom 17. Juli 1996 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über den Luftverkehr (mit Anhang) |  | 1997-04-04 | 1997-04-04 ([AS 2000 2267](https://fedlex.data.admin.ch/eli/oc/2000/359)) |
 | [0.748.127.197.45](0.748.127.197.45%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Thailand%20%C3%BCber%20den%20Luftverkehr%20zwischen%20ihren%20Gebieten%E2%80%A6%20%281984%29.md) | Abkommen vom 22. November 1984 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Thailand über den Luftverkehr zwischen ihren Gebieten und darüber hinaus (mit Anhang) |  | 1987-11-12 | 2000-11-22 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.197.49](0.748.127.197.49%20Abkommen%20mit%20der%20Togolesischen%20Republik%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Abkommen vom 3. Dezember 1980 zwischen der Schweizerischen Eidgenossenschaft und der Togolesischen Republik über den Luftverkehr (mit Anhang) |  | 1983-04-12 | 1983-04-12 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
