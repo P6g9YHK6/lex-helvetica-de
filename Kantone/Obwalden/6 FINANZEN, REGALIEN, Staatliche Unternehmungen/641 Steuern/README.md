@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [641.413](641.413%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens |  | 2001-01-01 | 2001-01-01 |
 | [641.415](641.415%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20juristischen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei juristischen Personen |  | 1995-10-01 | 1995-10-01 ([OW OGS 1997, 013 - LB XXIV, 044](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1287/pdf_file)) |
 | [641.416](641.416%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20nat%C3%BCrlichen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei natürlichen Personen |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 029 - ABl 2001, 376](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
+| [641.418](641.418%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Errichtung%20des%20steuerlichen%20Nachlassinventars.md) | Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 031 - ABl 2001, 381](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
 | [641.511](641.511%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 |
 | [641.52](641.52%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Zug%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Obwalden und Zug über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1985-01-01 | 1985-01-01 ([OW OGS 1986, 096 - LB XIX, 284](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2055/pdf_file)) |
