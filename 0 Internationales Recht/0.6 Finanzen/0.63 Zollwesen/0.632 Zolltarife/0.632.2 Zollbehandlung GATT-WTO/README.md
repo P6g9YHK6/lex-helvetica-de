@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.632.231.7](0.632.231.7%20Vereinbarung%20%C3%BCber%20Notifizierungen%2C%20Konsultationen%2C%20Streitbeilegung%20und%20%C3%9Cberwachung%20%281979%29.md) | Vereinbarung über Notifizierungen, Konsultationen, Streitbeilegung und Überwachung (mit Anhang) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.8](0.632.231.8%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Handel%20mit%20Zivilluftfahrzeugen%20%281979%29.md) | Übereinkommen vom 12. April 1979 über den Handel mit Zivilluftfahrzeugen (mit Anhang) |  | 1985-01-01 | 1985-01-01 ([AS 1979 2607](https://fedlex.data.admin.ch/eli/oc/1979/2607_2614_2614)) |
 | [0.632.232](0.632.232%20Briefwechsel%20%28Liste%20LIX-Schweiz%29.md) | Briefwechsel vom 20. Februar 1981 (Liste LIX-Schweiz) |  | 1981-02-20 | 1981-02-20 ([AS 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
+| [0.632.251](0.632.251%20Vereinbarung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Textilien%20%281973%29.md) | Vereinbarung vom 20. Dezember 1973 über den internationalen Handel mit Textilien (mit Anlagen) |  | 1974-01-01 | 1994-07-15 ([AS 1982 2024](https://fedlex.data.admin.ch/eli/oc/1982/2024__)) |
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Abkommen%20betreffend%20die%20Erzeugnisse%20der%20Uhrenindustrie%20mit%20der%20Europ%C3%A4ischen%E2%80%A6%20%281967%29.md) | Abkommen vom 30. Juni 1967 betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten |  | 1968-01-01 | 1968-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
