@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [2](2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/) | Zivilrecht, Zivilprozess, Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (1)</details> |
-| [4](4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/) | Schule, Kultur, Natur- und Heimatschutz, Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/44%20Kirche/">44</a> Kirche (1)</details> |
+| [4](4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/) | Schule, Kultur, Natur- und Heimatschutz, Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/44%20Kirche/">44</a> Kirche (2)</details> |
