@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [714.121](714.121%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20und%20Taxen%20des%20Kantonsspitals%20%28Spitaltaxverordnung%29.md) | Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals | Spitaltaxverordnung | 1995-01-01 | 1995-01-01 |
 | [714.127](714.127%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20des%20Kantonsspitals%20Nidwalden%20betreffend%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif des Kantonsspitals Nidwalden betreffend Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten |  | 1992-01-01 | 1992-01-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20die%20Fonds%20des%20Kantonsspitals.md) | Verordnung über die Fonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
 | [714.327](714.327%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patienten%20aus%20dem%20Kanton%20Nidwalden%20im%20Kinder%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
