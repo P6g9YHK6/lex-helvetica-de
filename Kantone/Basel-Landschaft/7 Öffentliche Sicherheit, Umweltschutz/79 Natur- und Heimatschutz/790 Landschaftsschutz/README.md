@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,5 +22,7 @@
 | [790.415](790.415%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchanz-Walten%C2%BB%2C%20Eptingen%20und%20Diegten.md) | Verordnung über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten |  | 1999-05-01 | 1999-05-01 |
 | [790.421](790.421%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTenniker%20Fluh%20-%20Sangeten%C2%BB%2C%20Tenniken.md) | Verordnung über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken |  | 1998-11-01 | 1998-11-01 |
 | [790.424](790.424%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFr%C3%B6schenegg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz |  | 1999-02-01 | 1999-02-01 |
+| [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
+| [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSommerhalde%C2%BB%2C%20Tecknau.md) | Verordnung über das Naturschutzgebiet «Sommerhalde», Tecknau |  | 1997-03-01 | 1997-03-01 |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
