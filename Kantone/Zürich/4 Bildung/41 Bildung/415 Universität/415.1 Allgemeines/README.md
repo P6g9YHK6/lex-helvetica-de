@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.111.6](415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md) | Gebührenordnung für die Benützung von Universitätsräumen |  | 1986-10-01 | 1986-10-01 |
 | [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
