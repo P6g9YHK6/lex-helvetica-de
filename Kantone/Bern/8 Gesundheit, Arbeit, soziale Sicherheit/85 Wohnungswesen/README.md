@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [853](853%20Erhaltung%20von%20Wohnraum/) | Erhaltung von Wohnraum | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="853%20Erhaltung%20von%20Wohnraum/853.11%20Verordnung%20%C3%BCber%20die%20Erhaltung%20von%20Wohnraum.md">853.11</a> Verordnung über die Erhaltung von Wohnraum</details> |
-| [854](854%20Verbesserung%20des%20Wohnungsangebotes/) | Verbesserung des Wohnungsangebotes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.15%20Dekret%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%28Dekret%20IV%20zum%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes%29%20%281998%29.md">854.15</a> Dekret über die Förderung preisgünstiger Wohnbauten</details> |
+| [854](854%20Verbesserung%20des%20Wohnungsangebotes/) | Verbesserung des Wohnungsangebotes | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.13%20Dekret%20%C3%BCber%20die%20Verbesserung%E2%80%A6%20%28Dekret%20II%20zum%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes%29.md">854.13</a> Dekret über die Verbesserung der Wohnverhältnisse in Berggebieten<br>📄 <a href="854%20Verbesserung%20des%20Wohnungsangebotes/854.15%20Dekret%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%28Dekret%20IV%20zum%20Gesetz%20%C3%BCber%20die%20Verbesserung%20des%20Wohnungsangebotes%29%20%281998%29.md">854.15</a> Dekret über die Förderung preisgünstiger Wohnbauten</details> |
