@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [552.41](552.41%20Wandergewerbeverordnung.md) | Wandergewerbeverordnung |  | 1999-07-01 | 1999-07-01 |
 | [552.5](552.5%20Gesetz%20%C3%BCber%20den%20Abbau%20technischer%20Handelshemmnisse.md) | Gesetz über den Abbau technischer Handelshemmnisse |  | 2001-01-01 | 2001-01-01 |
 | [552.53](552.53%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%E2%80%A6%20%28IVTH%29.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) |  | 2001-01-01 | 2001-01-01 |
+| [552.531](552.531%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2003-02-04 | 2003-02-04 |
