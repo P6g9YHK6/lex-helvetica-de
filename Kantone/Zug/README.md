@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [4](4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/) | Schule, Kultur, Natur- und Heimatschutz, Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/44%20Kirche/">44</a> Kirche (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (1)</details> |
 | [7](7%20Raumplanung%2C%20Bauwesen%2C%20Gew%C3%A4sser%2C%20Energie%2C%20Verkehr/) | Raumplanung, Bauwesen, Gewässer, Energie, Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%2C%20Bauwesen%2C%20Gew%C3%A4sser%2C%20Energie%2C%20Verkehr/74%20Energie/">74</a> Energie (2)<br>📂 <a href="7%20Raumplanung%2C%20Bauwesen%2C%20Gew%C3%A4sser%2C%20Energie%2C%20Verkehr/75%20Verkehr/">75</a> Verkehr (1)</details> |
-| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/83%20Arbeit/">83</a> Arbeit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/86%20Sozialwesen/">86</a> Sozialwesen (1)</details> |
+| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/83%20Arbeit/">83</a> Arbeit (2)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/86%20Sozialwesen/">86</a> Sozialwesen (1)</details> |
