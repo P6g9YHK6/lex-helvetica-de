@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [614.3](614.3%20Erbschafts-%20und%20Schenkungssteuer/) | Erbschafts- und Schenkungssteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="614.3%20Erbschafts-%20und%20Schenkungssteuer/614.352.101%20Gegenrechtszusicherung%20an%20den%20Kanton%20Genf.md">614.352.101</a> Gegenrechtszusicherung an den Kanton Genf</details> |
+| [614.3](614.3%20Erbschafts-%20und%20Schenkungssteuer/) | Erbschafts- und Schenkungssteuer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="614.3%20Erbschafts-%20und%20Schenkungssteuer/614.352.101%20Gegenrechtszusicherung%20an%20den%20Kanton%20Genf.md">614.352.101</a> Gegenrechtszusicherung an den Kanton Genf<br>📄 <a href="614.3%20Erbschafts-%20und%20Schenkungssteuer/614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md">614.352.23</a> Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz</details> |
