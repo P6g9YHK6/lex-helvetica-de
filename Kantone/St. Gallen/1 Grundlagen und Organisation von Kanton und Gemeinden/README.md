@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [11](11%20Verfassung%2C%20Kantonswappen%20und%20-gebiet/) | Verfassung, Kantonswappen und -gebiet | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Verfassung%2C%20Kantonswappen%20und%20-gebiet/111%20Verfassung/">111</a> Verfassung (1)<br>📂 <a href="11%20Verfassung%2C%20Kantonswappen%20und%20-gebiet/115%20Kantonsgebiet/">115</a> Kantonsgebiet (3)</details> |
 | [14](14%20Staatsverwaltung/) | Staatsverwaltung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Staatsverwaltung/141%20Allgemein/">141</a> Allgemein (5)</details> |
 | [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (1)</details> |
-| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (9)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
+| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (10)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
