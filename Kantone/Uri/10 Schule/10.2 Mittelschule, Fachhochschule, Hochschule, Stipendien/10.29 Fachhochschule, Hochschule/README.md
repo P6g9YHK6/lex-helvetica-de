@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [10.2919](10.2919%20VERORDNUNG%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | VERORDNUNG über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule --> 10.2931 |  | 2002-06-01 | 2002-06-01 |
 | [10.2925](10.2925%20VERORDNUNG%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | VERORDNUNG über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
 | [10.2931](10.2931%20VERORDNUNG%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | VERORDNUNG über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule |  | 2002-06-01 | 2002-06-01 |
+| [10.2935](10.2935%20Verordnung%20%C3%BCber%20die%20Anerkennung%20privater%20universit%C3%A4rer%20Hochschulen.md) | Verordnung über die Anerkennung privater universitärer Hochschulen |  | 2003-09-01 | 2003-09-01 |
