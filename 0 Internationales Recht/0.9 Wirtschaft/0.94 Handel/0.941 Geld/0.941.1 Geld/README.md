@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.941.15](0.941.15%20Allgemeine%20Kreditvereinbarungen%20des%20Internationalen%20W%C3%A4hrungsfonds%20von%201962-1983%20%281983%29.md) | Allgemeine Kreditvereinbarungen des Internationalen Währungsfonds von 1962/1983 (mit Anhang und Schreiben) |  | 1984-04-10 | 1984-04-10 ([AS 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
+| [0.941.152](0.941.152%20Abkommen%20in%20Form%20eines%20Briefwechsels%20mit%20dem%20Internationalen%20W%C3%A4hrungsfonds%20%C3%BCber%20eine%20Beteiligung%E2%80%A6%20%281988%29.md) | Abkommen in Form eines Briefwechsels vom 15. April 1988 zwischen der Schweizerischen Eidgenossenschaft und dem Internationalen Währungsfonds über eine Beteiligung der Schweiz an der Erweiterten Strukturanpassungsfazilität |  | 1988-12-23 | 1988-12-23 ([AS 1989 244](https://fedlex.data.admin.ch/eli/oc/1989/244_244_244)) |
