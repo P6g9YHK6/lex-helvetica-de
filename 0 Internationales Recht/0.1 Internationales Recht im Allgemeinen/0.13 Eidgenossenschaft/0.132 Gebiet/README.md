@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.132.349.19](0.132.349.19%20Vertrag%20mit%20Frankreich%20betreffend%20eine%20Bereinigung%20der%20Grenze%20zwischen%20dem%20Kanton%20Genf%E2%80%A6%20%281973%29.md) | Vertrag vom 10. Juli 1973 zwischen der Schweiz und Frankreich betreffend eine Bereinigung der Grenze zwischen dem Kanton Genf und dem Departement Hochsavoyen |  | 1975-04-15 | 1975-04-15 ([AS 1975 893](https://fedlex.data.admin.ch/eli/oc/1975/893_893_893)) |
 | [0.132.349.20](0.132.349.20%20Abkommen%20mit%20Frankreich%20%C3%BCber%20verschiedene%20%C3%84nderungen%20der%20Grenze%20l%C3%A4ngs%20der%20franz%C3%B6sischen%E2%80%A6%20%281953%29.md) | Abkommen vom 25. Februar 1953 zwischen der Schweiz und Frankreich über verschiedene Änderungen der Grenze längs der französischen Nationalstrasse Nr. 206 |  | 1979-11-26 | 1979-11-26 ([AS 1957 855](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.27](0.132.349.27%20Abkommen%20mit%20Frankreich%20%C3%BCber%20eine%20%C3%84nderungen%20der%20Grenze%20zwischen%20dem%20Kanton%20Waadt%E2%80%A6%20%281959%29.md) | Abkommen vom 3. Dezember 1959 zwischen der Schweiz und Frankreich über eine Änderungen der Grenze zwischen dem Kanton Waadt und dem Departement Ain |  | 1967-06-01 | 1967-06-01 ([AS 1960 1490](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
+| [0.132.349.28](0.132.349.28%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20eine%20Bereinigung%20der%20schweizerisch-franz%C3%B6sischen%E2%80%A6%20%281996%29.md) | Abkommen vom 18. September 1996 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über eine Bereinigung der schweizerisch-französischen Grenze zwischen dem Kanton Waadt und dem Departement Doubs |  | 2000-03-01 | 2000-03-01 ([AS 2000 2384](https://fedlex.data.admin.ch/eli/oc/2000/378)) |
 | [0.132.349.31](0.132.349.31%20Abkommen%20mit%20Frankreich%20%C3%BCber%20eine%20Bereinigung%20der%20Grenze%20zwischen%20dem%20Kanton%20Neuenburg%E2%80%A6%20%281959%29.md) | Abkommen vom 3. Dezember 1959 zwischen der Schweiz und Frankreich über eine Bereinigung der Grenze zwischen dem Kanton Neuenburg und dem Departement Doubs |  | 1960-12-01 | 1960-12-01 ([AS 1960 1490](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.349.34](0.132.349.34%20Abkommen%20mit%20Frankreich%20%C3%BCber%20verschiedene%20%C3%84nderungen%20der%20Grenze%20%281953%29.md) | Abkommen vom 25. Februar 1953 zwischen der Schweiz und Frankreich über verschiedene Änderungen der Grenze |  | 1957-09-10 | 1957-09-10 ([AS 1957 855](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
 | [0.132.349.37](0.132.349.37%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Festlegung%20der%20Grenze%20zwischen%20dem%20Kanton%20Basel-Stadt%E2%80%A6%20%281959%29.md) | Abkommen vom 3. Dezember 1959 zwischen der Schweiz und Frankreich über die Festlegung der Grenze zwischen dem Kanton Basel-Stadt und dem Departement Hoch-Rhein |  | 1960-12-01 | 1960-12-01 ([AS 1960 1490](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
