@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.747.305.411](0.747.305.411%20Internationales%20Freibord-%C3%9Cbereinkommen%20%281966%29.md) | Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen) |  | 1968-07-23 | 2003-09-25 ([AS 2004 111](https://fedlex.data.admin.ch/eli/oc/2004/8)) |
 | [0.747.305.91](0.747.305.91%20Abkommen%20zur%20Schaffung%20einer%20Internationalen%20Seeschifffahrts-Organisation%20%281948%29.md) | Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen) |  | 1958-03-17 | 2003-08-27 ([AS 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.363.321](0.747.363.321%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationalen%20Regeln%20zur%20Verh%C3%BCtung%E2%80%A6%20%28mit%20Seestrassenordnung%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen) |  | 1977-07-15 | 1995-11-04 ([AS 2012 6273](https://fedlex.data.admin.ch/eli/oc/2012/740)) |
 | [0.747.396.54](0.747.396.54%20Abkommen%20mit%20Portugal%20%C3%BCber%20die%20Behandlung%20der%20Schifffahrtsunternehmungen%20%281958%29.md) | Abkommen vom 10. Mai 1958 zwischen der Schweiz und Portugal über die Behandlung der Schifffahrtsunternehmungen |  | 1958-07-30 | 1958-07-30 ([AS 1958 751](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
