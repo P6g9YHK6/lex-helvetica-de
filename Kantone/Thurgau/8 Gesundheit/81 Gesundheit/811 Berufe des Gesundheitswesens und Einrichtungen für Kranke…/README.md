@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [811.1](811.1%20Berufe%20des%20Gesundheitswesens/) | Berufe des Gesundheitswesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.1%20Berufe%20des%20Gesundheitswesens/811.191%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Pr%C3%BCfung%20f%C3%BCr%20Naturheilpraktikerinnen%20und%20Naturheilpraktiker.md">811.191</a> Verordnung des Regierungsrates über die Prüfung für Naturheilpraktikerinnen und Naturheilpraktiker</details> |
-| [811.2](811.2%20Ausbildung/) | Ausbildung. Schulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.2%20Ausbildung/811.24%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laborsch%C3%BClern%20zwischen%20den%20Kantonen%20Thurgau%E2%80%A6.md">811.24</a> Vereinbarung über die Ausbildung von medizinischen Laborschülern zwischen den Kantonen Thurgau und St. Gallen</details> |
+| [811.2](811.2%20Ausbildung/) | Ausbildung. Schulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.2%20Ausbildung/811.24%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laborsch%C3%BClern%20zwischen%20den%20Kantonen%20Thurgau%E2%80%A6.md">811.24</a> Vereinbarung über die Ausbildung von medizinischen Laborschülern zwischen den Kantonen Thurgau und St. Gallen<br>📄 <a href="811.2%20Ausbildung/811.27%20Vereinbarung%20%C3%BCber%20die%20Schule%20f%C3%BCr%20Gesundheits-%20und%20Krankenpflege%20Stephanshorn%20und%20die%20Schule%E2%80%A6.md">811.27</a> Vereinbarung über die Schule für Gesundheits- und Krankenpflege Stephanshorn und die Schule für technische Operationsassistenten in St. Gallen</details> |
