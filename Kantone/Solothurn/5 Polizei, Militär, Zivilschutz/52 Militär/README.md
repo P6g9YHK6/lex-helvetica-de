@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [521](521%20Milit%C3%A4rverwaltung/) | Militärverwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="521%20Milit%C3%A4rverwaltung/521.4%20Sektionschefs/">521.4</a> Sektionschefs (1)</details> |
 | [523](523%20Vor-%20und%20ausserdienstliche%20T%C3%A4tigkeit/) | Vor- und ausserdienstliche Tätigkeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="523%20Vor-%20und%20ausserdienstliche%20T%C3%A4tigkeit/523.2%20Ausserdienstliches%20Schiessen/">523.2</a> Ausserdienstliches Schiessen (2)</details> |
 | [524](524%20Milit%C3%A4rische%20Inspektionen/) | Militärische Inspektionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="524%20Milit%C3%A4rische%20Inspektionen/524.3%20Pferdestellung/">524.3</a> Pferdestellung (1)</details> |
-| [527](527%20Truppen%C3%BCbungspl%C3%A4tze/) | Truppenübungsplätze | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="527%20Truppen%C3%BCbungspl%C3%A4tze/527.1%20Truppen%C3%BCbungsplatz%20Guldenthal/">527.1</a> Truppenübungsplatz Guldenthal (1)</details> |
+| [527](527%20Truppen%C3%BCbungspl%C3%A4tze/) | Truppenübungsplätze | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="527%20Truppen%C3%BCbungspl%C3%A4tze/527.1%20Truppen%C3%BCbungsplatz%20Guldenthal/">527.1</a> Truppenübungsplatz Guldenthal (1)<br>📂 <a href="527%20Truppen%C3%BCbungspl%C3%A4tze/527.2%20Truppen%C3%BCbungsplatz%20Fasiswald-Spittelberg-Erli/">527.2</a> Truppenübungsplatz Fasiswald-Spittelberg-Erli (1)</details> |
