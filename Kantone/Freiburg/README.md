@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,6 @@
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (7)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (1)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (2)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (5)</details> |
 | [5](5%20Landesverteidigung/) | Landesverteidigung - Polizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)<br>📂 <a href="5%20Landesverteidigung/55%20Polizei/">55</a> Polizei (1)</details> |
-| [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzhaushalt%20des%20Staates/">61</a> Finanzhaushalt des Staates (1)</details> |
+| [6](6%20Finanzen/) | Finanzen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzhaushalt%20des%20Staates/">61</a> Finanzhaushalt des Staates (1)<br>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (1)</details> |
 | [7](7%20Raumordnung/) | Raumordnung - Energie - Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumordnung/77%20Energie/">77</a> Energie (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Handwerksgewerbe/">93</a> Industrie und Handwerksgewerbe (1)</details> |
