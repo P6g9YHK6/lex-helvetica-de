@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [101](101%20Bundesverfassung%20der%20Schweizerischen%20Eidgenossenschaft%20%28BV%29.md) | Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 | BV | 2000-01-01 | 2002-03-03 ([AS 2002 885](https://fedlex.data.admin.ch/eli/oc/2002/156)) |
+| [101](101%20Bundesverfassung%20der%20Schweizerischen%20Eidgenossenschaft%20%28BV%29.md) | Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 | BV | 2000-01-01 | 2003-04-01 ([AS 2002 3147](https://fedlex.data.admin.ch/eli/oc/2002/466)) |
