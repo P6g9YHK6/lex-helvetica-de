@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,9 @@
 | [854](854%20Alters-%20und%20Pflegeheime/) | Alters- und Pflegeheime | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Investitionen%20von%20Alters-%20und%20Pflegeheimen%20%28Investitionsverordnung%20APH%29.md">854.11</a> Verordnung über Beiträge an die Investitionen von Alters- und Pflegeheimen<br>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.12%20Verordnung%20%C3%BCber%20Gemeindebeitr%C3%A4ge%20an%20die%20Bewohner%20und%20Bewohnerinnen%E2%80%A6%20%28Beitragsverordnung%20Gemeinden-APH%29.md">854.12</a> Verordnung über Gemeindebeiträge an die Bewohner und Bewohnerinnen von Alters- und Pflegeheimen</details> |
 | [856](856%20Frauenh%C3%A4user/) | Frauenhäuser | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="856%20Frauenh%C3%A4user/856%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Frauenh%C3%A4user%20und%20%C3%A4hnliche%20Institutionen%20%28Frauenhausgesetz%29.md">856</a> Gesetz über Beiträge an Frauenhäuser und ähnliche Institutionen<br>📄 <a href="856%20Frauenh%C3%A4user/856.11%20Verordnung%20zum%20Frauenhausgesetz.md">856.11</a> Verordnung zum Frauenhausgesetz</details> |
 | [857](857%20Wehrlistiftung/) | Wehrlistiftung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="857%20Wehrlistiftung/857.11%20Beschluss%20betreffend%20die%20birseckische%20Steuer-Organisation.md">857.11</a> Beschluss betreffend die birseckische Steuer-Organisation<br>📄 <a href="857%20Wehrlistiftung/857.111%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md">857.111</a> Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2002-01-01 |
