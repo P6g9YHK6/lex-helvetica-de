@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [793](793%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Schiffahrt auf dem Vierwaldstättersee |  | 1998-07-01 | 1998-07-01 ([LU 1998-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1881/pdf_file)) |
 | [794](794%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Schiffahrtsvorschriften%20auf%20dem%20luzernischen%20Teil%E2%80%A6.md) | Vereinbarung über den Vollzug der Schiffahrtsvorschriften auf dem luzernischen Teil des Hallwilersees |  | 1989-04-01 | 1989-04-01 |
 | [788b](788b%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Schiffssteuer.md) | Verordnung zum Gesetz über die Schiffssteuer |  | 1998-04-01 | 1998-04-01 |
