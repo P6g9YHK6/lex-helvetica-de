@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA%29.md) | Verordnung vom 16. November 1994 über die Organisation der Armee (VOA) | VOA | 1995-01-01 | 2000-01-01 ([AS 2000 85](https://fedlex.data.admin.ch/eli/oc/2000/21)) |
+| [513.111](513.111%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA-VBS%29.md) | Verordnung des VBS vom 19. Dezember 1994 über die Organisation der Armee (VOA-VBS) | VOA-VBS | 1995-01-01 | 2000-01-01 ([AS 2000 92](https://fedlex.data.admin.ch/eli/oc/2000/22)) |
