@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [187.12](187.12%20Kirchenordnung%20der%20Evangelischen%20Landeskirche%20des%20Kantons%20Thurgau.md) | Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau |  | 1979-04-01 | 1979-04-01 |
 | [187.124](187.124%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Visitationen.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Visitationen |  | 1973-01-01 | 1973-01-01 |
+| [187.181](187.181%20Reglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20den%20Fonds%20zur%20Mitfinanzierung%E2%80%A6.md) | Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus |  | 1999-07-01 | 1999-07-01 |
