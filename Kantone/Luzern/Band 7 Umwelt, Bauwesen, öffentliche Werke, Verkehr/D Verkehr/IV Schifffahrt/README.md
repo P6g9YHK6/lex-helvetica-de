@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [787](787%20Verordnung%20%C3%BCber%20die%20Schifffahrt.md) | Verordnung über die Schifffahrt |  | 2004-04-01 | 2004-04-01 |
 | [793](793%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Schiffahrt auf dem Vierwaldstättersee |  | 1998-07-01 | 1998-07-01 ([LU 1998-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1881/pdf_file)) |
 | [794](794%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Schiffahrtsvorschriften%20auf%20dem%20luzernischen%20Teil%E2%80%A6.md) | Vereinbarung über den Vollzug der Schiffahrtsvorschriften auf dem luzernischen Teil des Hallwilersees |  | 1989-04-01 | 2003-07-01 |
+| [788a](788a%20Gesetz%20%C3%BCber%20die%20Schiffssteuer.md) | Gesetz über die Schiffssteuer |  | 2005-01-01 | 2005-01-01 ([LU 2004-116](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1218/pdf_file)) |
 | [788b](788b%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Schiffssteuer.md) | Verordnung zum Gesetz über die Schiffssteuer |  | 1998-04-01 | 2003-07-01 |
