@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [705.100](705.100%20Bauverordnung.md) | Bauverordnung | BauV | 2004-06-01 | 2004-06-01 |
 | [705.102](705.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Baukommission.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Baukommission |  | 2003-01-01 | 2003-01-01 |
 | [705.104](705.104%20Beschluss%20welcher%20die%20Geb%C3%BChren%20betreffend%20die%20vom%20kantonalen%20Bausekretariat%20behandelten%20Baugesuche%E2%80%A6.md) | Beschluss welcher die Gebühren betreffend die vom kantonalen Bausekretariat behandelten Baugesuche festsetzt |  | 2004-08-02 | 2004-08-02 |
+| [705.105](705.105%20Beschluss%20welcher%20die%20Kosten%20und%20Geb%C3%BChren%20betreffend%20die%20von%20der%20kantonalen%20Baukommission%20erteilten%E2%80%A6.md) | Beschluss welcher die Kosten und Gebühren betreffend die von der kantonalen Baukommission erteilten Baubewilligungen festsetzt |  | 2004-08-02 | 2004-08-02 |
