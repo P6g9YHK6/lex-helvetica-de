@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [61](61%20Volksschulen/) | Volksschulen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Volksschulen/611%20Organisation/">611</a> Organisation (4)<br>📂 <a href="61%20Volksschulen/612%20Lehrkr%C3%A4fte/">612</a> Lehrkräfte (1)<br>📂 <a href="61%20Volksschulen/613%20Unterricht/">613</a> Unterricht (2)<br>📂 <a href="61%20Volksschulen/614%20Schuldienste/">614</a> Schuldienste (1)</details> |
+| [61](61%20Volksschulen/) | Volksschulen | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Volksschulen/611%20Organisation/">611</a> Organisation (4)<br>📂 <a href="61%20Volksschulen/612%20Lehrkr%C3%A4fte/">612</a> Lehrkräfte (1)<br>📂 <a href="61%20Volksschulen/613%20Unterricht/">613</a> Unterricht (3)<br>📂 <a href="61%20Volksschulen/614%20Schuldienste/">614</a> Schuldienste (1)</details> |
 | [62](62%20Sekundarstufe%20ll/) | Sekundarstufe ll | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Sekundarstufe%20ll/620%20Interkantonale%20Vereinbarungen/">620</a> Interkantonale Vereinbarungen (4)<br>📂 <a href="62%20Sekundarstufe%20ll/622%20Berufsbildung%20und%20Berufsberatung/">622</a> Berufsbildung und Berufsberatung (6)<br>📂 <a href="62%20Sekundarstufe%20ll/623%20Mittelschulen/">623</a> Mittelschulen (3)<br>📂 <a href="62%20Sekundarstufe%20ll/624%20Maturit%C3%A4tsschulen%20%28Gymnasien%29%2C%20Handels%E2%80%A6/">624</a> Maturitätsschulen (Gymnasien), Handels- und Fachmittelschulen (3)<br>📂 <a href="62%20Sekundarstufe%20ll/625%20Lehrerinnen-%20und%20Lehrerbildung/">625</a> Lehrerinnen- und Lehrerbildung (8)</details> |
 | [63](63%20Terti%C3%A4rstufe/) | Tertiärstufe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Terti%C3%A4rstufe/631%20Fachhochschulen%2C%20Fachschulen/">631</a> Fachhochschulen, Fachschulen (2)</details> |
 | [67](67%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="67%20Kulturf%C3%B6rderung/671.111%20Reglement%20%C3%BCber%20den%20Fonds%20zur%20F%C3%B6rderung%20der%20Kultur.md">671.111</a> Reglement über den Fonds zur Förderung der Kultur</details> |
