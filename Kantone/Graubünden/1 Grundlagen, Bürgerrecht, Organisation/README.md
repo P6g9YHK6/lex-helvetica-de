@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [11](11%20Staatsrechtliche%20Grundlagen%20des%20Kantons/) | Staatsrechtliche Grundlagen des Kantons | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20Staatsrechtliche%20Grundlagen%20des%20Kantons/110.200%20Gesetz%20%C3%BCber%20Einteilung%20des%20Kantons%20Graub%C3%BCnden%20in%20Bezirke%20und%20Kreise.md">110.200</a> Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise</details> |
 | [13](13%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20B%C3%BCrgerrecht/130.200%20Gesetz%20%C3%BCber%20die%20Niederlassung%20der%20Schweizer.md">130.200</a> Gesetz über die Niederlassung der Schweizer</details> |
 | [15](15%20Politische%20Rechte/) | Politische Rechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="15%20Politische%20Rechte/150.300%20Verordnung%20%C3%BCber%20die%20Nationalratswahlen.md">150.300</a> Verordnung über die Nationalratswahlen</details> |
 | [17](17%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Organisation%20des%20Kantons/170%20Politische%20Beh%C3%B6rden%20und%20Mitarbeitende/">170</a> Politische Behörden und Mitarbeitende (10)<br>📂 <a href="17%20Organisation%20des%20Kantons/173%20Gerichtsbeh%C3%B6rden/">173</a> Gerichtsbehörden (3)<br>📂 <a href="17%20Organisation%20des%20Kantons/175%20Regionen%20und%20Gemeinden/">175</a> Regionen und Gemeinden (1)</details> |
