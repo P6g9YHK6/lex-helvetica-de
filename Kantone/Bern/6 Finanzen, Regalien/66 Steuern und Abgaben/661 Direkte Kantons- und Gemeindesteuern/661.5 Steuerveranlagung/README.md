@@ -1,0 +1,11 @@
+# 📂 BE 661.5: Steuerveranlagung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [661.54](661.54%20Bewertung%20von%20Grundst%C3%BCcken%20und%20Wasserkr%C3%A4ften/) | Bewertung von Grundstücken und Wasserkräften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="661.54%20Bewertung%20von%20Grundst%C3%BCcken%20und%20Wasserkr%C3%A4ften/661.543%20Dekret%20%C3%BCber%20die%20amtliche%20Bewertung%20der%20Grundst%C3%BCcke%20und%20Wasserkr%C3%A4fte%20%28AND%29.md">661.543</a> Dekret über die amtliche Bewertung der Grundstücke und Wasserkräfte</details> |
