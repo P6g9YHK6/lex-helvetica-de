@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I A](I%20A%20Grundlagen/) | Grundlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20A%20Grundlagen/I%20A-2%20Landeswappen/">I A/2</a> Landeswappen (1)<br>📂 <a href="I%20A%20Grundlagen/I%20A-3%20Patriotische%20Feste/">I A/3</a> Patriotische Feste (1)</details> |
-| [I C](I%20C%20B%C3%BCrgerrecht/) | Bürgerrecht – Niederlassung – Aufenthalt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20C%20B%C3%BCrgerrecht/I%20C-1%20B%C3%BCrgerrecht/">I C/1</a> Bürgerrecht (1)<br>📂 <a href="I%20C%20B%C3%BCrgerrecht/I%20C-2%20Niederlassung%20und%20Aufenthalt/">I C/2</a> Niederlassung und Aufenthalt (2)</details> |
+| [I C](I%20C%20B%C3%BCrgerrecht/) | Bürgerrecht – Niederlassung – Aufenthalt | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20C%20B%C3%BCrgerrecht/I%20C-1%20B%C3%BCrgerrecht/">I C/1</a> Bürgerrecht (1)<br>📂 <a href="I%20C%20B%C3%BCrgerrecht/I%20C-2%20Niederlassung%20und%20Aufenthalt/">I C/2</a> Niederlassung und Aufenthalt (3)</details> |
 | [I D](I%20D%20Politische%20Rechte/) | Politische Rechte – Gesetzgebung – Wahlen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20D%20Politische%20Rechte/I%20D-2%20Gesetzgebung%2C%20Abstimmungen%20und%20Wahlen/">I D/2</a> Gesetzgebung, Abstimmungen und Wahlen (5)</details> |
