@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [417.02](417.02%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis) |  | 2001-11-01 | 2001-11-01 |
+| [417.03](417.03%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Lehranstalten%20f%C3%BCr%20eine%20h%C3%B6here%20berufliche%20Ausbildung.md) | Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung |  | 2001-11-01 | 2001-11-01 |
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2000-04-01 |
 | [417.11](417.11%20Gesetz%20betreffend%20die%20Schaffung%20einer%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik%20%28TS%29%20in%20Siders.md) | Gesetz betreffend die Schaffung einer kantonalen Technikerschule für Informatik (TS) in Siders |  | 2000-04-01 | 2000-04-01 |
 | [417.115](417.115%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20kantonalen%20Technikerschule%E2%80%A6.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der kantonalen Technikerschule für Informatik (TS) in Siders |  | 1988-12-14 | 1988-12-14 |
