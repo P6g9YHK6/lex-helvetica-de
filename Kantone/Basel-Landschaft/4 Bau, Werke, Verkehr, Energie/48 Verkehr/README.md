@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [480](480%20Gesetz%20zur%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz zur Förderung des öffentlichen Verkehrs |  | 1998-01-01 | 1998-01-01 |
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [481.11](481.11%20Verordnung%20%C3%BCber%20die%20Fahrradkennzeichen%20%28Vignetten%29.md) | Verordnung über die Fahrradkennzeichen (Vignetten) |  | 1990-01-01 | 1990-01-01 |
 | [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
