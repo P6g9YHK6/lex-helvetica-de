@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [411.101](411.101%20Reglement%20betreffend%20Urlaube%20und%20die%20im%20Rahmen%20der%20obligatorischen%20Schulpflicht%20anwendbaren%E2%80%A6.md) | Reglement betreffend Urlaube und die im Rahmen der obligatorischen Schulpflicht anwendbaren Disziplinarmassnahmen |  | 2004-08-01 | 2004-08-01 |
 | [411.102](411.102%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Aufgabenbereich%20der%20kantonalen%20Mittelschulkommission.md) | Reglement über die Organisation und den Aufgabenbereich der kantonalen Mittelschulkommission |  | 1989-10-11 | 1989-10-11 |
 | [411.106](411.106%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Leistungen%20der%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%E2%80%A6%20%28VBeurt%29.md) | Verordnung über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit | VBeurt | 1976-09-01 | 1976-09-01 |
 | [411.108](411.108%20Beschluss%20%C3%BCber%20die%20Pensenteilung%20in%20den%20Primarschulen%20des%20Kantons%20Wallis.md) | Beschluss über die Pensenteilung in den Primarschulen des Kantons Wallis |  | 1985-02-08 | 1985-02-08 |
