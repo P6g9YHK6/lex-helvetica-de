@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [83](83%20Arbeit/) | Arbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Arbeit/836%20Arbeitsmarkt/">836</a> Arbeitsmarkt (1)</details> |
 | [84](84%20Sozialversicherung/) | Sozialversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherung/841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">841</a> Alters-, Hinterlassenen- und Invalidenversicherung (2)</details> |
 | [85](85%20Wohnungswesen/) | Wohnungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Wohnungswesen/853%20Erhaltung%20von%20Wohnraum/">853</a> Erhaltung von Wohnraum (1)</details> |
-| [87](87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/873%20Versicherung/">873</a> Versicherung (1)</details> |
+| [87](87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/873%20Versicherung/">873</a> Versicherung (2)</details> |
