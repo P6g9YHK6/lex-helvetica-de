@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.125](153.125%20Verordnung%20%C3%BCber%20die%20versuchsweise%20Einf%C3%BChrung%20der%20%C2%ABwirkungsorientierten%20Verwaltungsf%C3%BChrung%C2%BB%E2%80%A6%20%28%C2%ABPuMa%C2%BB%29.md) | Verordnung über die versuchsweise Einführung der «wirkungsorientierten Verwaltungsführung» in der kantonalen Verwaltung («PuMa») |  | 1998-01-01 | 1998-01-01 |
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
 | [153.180](153.180%20Beschluss%20des%20Regierungsrates%20betreffend%20Neuordnung%20des%20Verwaltungs-%20und%20Rekursverfahrens.md) | Beschluss des Regierungsrates betreffend Neuordnung des Verwaltungs- und Rekursverfahrens |  | 1977-07-01 | 1977-07-01 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
