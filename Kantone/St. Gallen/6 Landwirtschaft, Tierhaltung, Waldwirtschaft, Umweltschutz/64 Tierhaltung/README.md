@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [641](641%20Tierzucht/) | Tierzucht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="641%20Tierzucht/641.3%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20an%20der%20interkantonalen%20%C3%9Cbereinkunft%20betreffend%20die%20Aus%C3%BCbung%E2%80%A6.md">641.3</a> Gesetz über die Beteiligung des Kantons an der interkantonalen Übereinkunft betreffend die Ausübung des Viehhandels<br>📄 <a href="641%20Tierzucht/641.31%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md">641.31</a> Interkantonale Übereinkunft über den Viehhandel<br>📄 <a href="641%20Tierzucht/641.33%20Reglement%20%C3%BCber%20die%20Kautionen%20im%20Viehhandel.md">641.33</a> Reglement über die Kautionen im Viehhandel</details> |
-| [643](643%20Veterin%C3%A4rwesen/) | Veterinärwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="643%20Veterin%C3%A4rwesen/643.71%20Verordnung%20%C3%BCber%20den%20Tarif%20des%20Instituts%20f%C3%BCr%20klinische%20Mikrobiologie%20und%20Immunologie%E2%80%A6.md">643.71</a> Verordnung über den Tarif des Instituts für klinische Mikrobiologie und Immunologie für veterinär-medizinische Untersuchungen</details> |
+| [643](643%20Veterin%C3%A4rwesen/) | Veterinärwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="643%20Veterin%C3%A4rwesen/643.11%20Fleischhygieneverordnung.md">643.11</a> Fleischhygieneverordnung<br>📄 <a href="643%20Veterin%C3%A4rwesen/643.71%20Verordnung%20%C3%BCber%20den%20Tarif%20des%20Instituts%20f%C3%BCr%20klinische%20Mikrobiologie%20und%20Immunologie%E2%80%A6.md">643.71</a> Verordnung über den Tarif des Instituts für klinische Mikrobiologie und Immunologie für veterinär-medizinische Untersuchungen</details> |
 | [645](645%20Tierschutz/) | Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="645%20Tierschutz/645.1%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Tierschutz%20%28VTs%29.md">645.1</a> Vollzugsverordnung zur Bundesgesetzgebung über den Tierschutz</details> |
