@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [281.31](281.31%20Verordnung%20%C3%BCber%20die%20im%20Betreibungs-%20und%20Konkursverfahren%20zu%20verwendenden%20Formulare%20und%20Register%E2%80%A6%20%28VFRR%29.md) | Verordnung vom 5. Juni 1996 über die im Betreibungs- und Konkursverfahren zu verwendenden Formulare und Register sowie die Rechnungsführung (VFRR) | VFRR | 1997-01-01 | 1997-01-01 ([AS 1996 2877](https://fedlex.data.admin.ch/eli/oc/1996/2877_2877_2877)) |
 | [281.32](281.32%20Verordnung%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Konkurs%C3%A4mter%20%28KOV%29.md) | Verordnung vom 13. Juli 1911 über die Geschäftsführung der Konkursämter (KOV) | KOV | 1912-01-01 | 1997-01-01 ([AS 1996 2884](https://fedlex.data.admin.ch/eli/oc/1996/2884_2884_2884)) |
 | [281.33](281.33%20Verordnung%20%C3%BCber%20die%20Aufbewahrung%20der%20Betreibungs-%20und%20Konkursakten%20%28VABK%29.md) | Verordnung vom 5. Juni 1996 über die Aufbewahrung der Betreibungs- und Konkursakten (VABK) | VABK | 1997-01-01 | 1997-01-01 ([AS 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
+| [281.41](281.41%20Verordnung%20des%20Bundesgerichts%20%C3%BCber%20die%20Pf%C3%A4ndung%20und%20Verwertung%20von%20Anteilen%20an%20Gemeinschaftsverm%C3%B6gen%E2%80%A6.md) | Verordnung des Bundesgerichts über die Pfändung und Verwertung von Anteilen an Gemeinschaftsvermögen (VVAG |  | 1923-04-01 | 1997-01-01 ([AS 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
