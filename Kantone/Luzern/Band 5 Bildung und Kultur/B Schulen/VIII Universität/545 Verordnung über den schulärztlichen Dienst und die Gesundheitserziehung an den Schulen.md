@@ -3,19 +3,19 @@ canton: "LU"
 nr: "545"
 title: "Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen"
 link: "https://www.lexfind.ch/fe/de/tol/32898"
-version_date: "1993-08-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "1993-08-01"
 source_format: "pdf"
 ---
 
-Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen
+# Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen
 
-\* vom 17. August 1993
+vom 17. August 1993 <sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-<sup>1</sup> und auf § 56 des Gesundheitsgesetzes vom 29. gestützt auf § 142 Absatz 3 des Erziehungsgesetzes vom 28. Oktober 1953 Juni 198l[^n2] ;
+gestützt auf § 142 Absatz 3 des Erziehungsgesetzes vom 28. Oktober 1953 <sup>1</sup>    und auf § 56 des Gesundheitsgesetzes vom 29. Juni 198l <sup>2</sup>   ;
 
 auf Antrag des Erziehungsdepartementes und des Gesundheitsdepartementes,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 I. Allgemeines
 
-# § 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
+## § 1 Gegenstand und Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Die Verordnung regelt den schulärztlichen Dienst und die Gesundheitserziehung an den öffentlichen Schulen und an den privaten Schulen im Bereich der Schulpflicht.
 
@@ -43,7 +43,11 @@ Der schulärztliche Dienst und die Gesundheitserziehung haben den Zweck, die phy
 
 <sup>3</sup> Die Organe des Erziehungswesens haben bei der Gestaltung des Schulbetriebs, bei der Schaffung von Lehrplänen und Lehrmitteln sowie bei der Aus- und Fortbildung der Lehrpersonen die Gesundheitserziehung gebührend zu berücksichtigen.
 
-<sup>4</sup> Der schulärztliche Dienst unterstützt die Schulen in der Gesundheitserziehung. Der Regierungsrat setzt eine Schulärztliche Kommission ein. Ihr gehören die Kantonsärztin beziehungsweise der Kantonsarzt, eine Vertretung des Erziehungsdepartements und fünf von der kantonalen Ärztegesellschaft vorgeschlagene Schulärztinnen oder Schulärzte an.
+<sup>4</sup> Der schulärztliche Dienst unterstützt die Schulen in der Gesundheitserziehung.
+
+## § 4 Schulärztliche Kommission <a id="art-4"></a>
+
+<sup>1</sup> Der Regierungsrat setzt eine Schulärztliche Kommission ein. Ihr gehören die Kantonsärztin beziehungsweise der Kantonsarzt, eine Vertretung des Bildungs- und Kulturdepartementes <sup>2a</sup>    und fünf von der kantonalen Ärztegesellschaft vorgeschlagene Schulärztinnen oder Schulärzte an.
 
 <sup>2</sup> Die Schulärztliche Kommission koordiniert den schulischen und den fachlichen Bereich und berät die zuständigen Departemente in schulärztlichen Fragen.
 
@@ -53,7 +57,7 @@ II. Die Schulärztinnen und -ärzte
 
 ## § 5 Wahl, Ernennung <a id="art-5"></a>
 
-<sup>1</sup> Für die Wahl der Schulärztinnen und -ärzte gemäss § 142 Absatz 1 des Erziehungsgesetzes[^n3]  sind die Schulpflegen zuständig.
+<sup>1</sup> Für die Wahl der Schulärztinnen und -ärzte gemäss § 142 Absatz 1 des Erziehungsgesetzes <sup>3</sup> sind die Schulpflegen zuständig.
 
 <sup>2</sup> An den übrigen Schulen werden sie vom Schulträger ernannt.
 
@@ -67,25 +71,31 @@ II. Die Schulärztinnen und -ärzte
 
 <sup>1</sup> Die Schulärztinnen und -ärzte sind in schulischen Belangen der Schulpflege beziehungsweise der Aufsichtskommission, in fachlichen Belangen der Schulärztlichen Kommission und der Kantonsärztin beziehungsweise dem Kantonsarzt unterstellt.
 
-<sup>2</sup> Das Erziehungsdepartement bezeichnet eine für schulärztliche Fragen zuständige Stelle.
+<sup>2</sup> Das Bildungs- und Kulturdepartement bezeichnet eine für schulärztliche Fragen zuständige Stelle.
 
 ## § 8 Aufgaben <a id="art-8"></a>
 
 <sup>1</sup> Die Schulärztinnen und -ärzte haben einen Einführungskurs zu besuchen und sich fortzubilden.
 
-<sup>2</sup> Die Schulärztinnen und -ärzte d.   führen nach Anordnung der zuständigen Behörden Schutzimpfungen und andere vorbeugende Massnahmen durch,
+<sup>2</sup> Die Schulärztinnen und -ärzte
+
+a.    untersuchen periodisch alle Kinder im Kindergarten sowie Schülerinnen und Schüler im schulpflichtigen Alter gemäss den §§ 11 bis 18,
+
+b.   führen Einzeluntersuchungen durch, wenn Lehrpersonen, gestützt auf ihre Beobachtungen und nach Rücksprache mit den Eltern, diese beantragen oder wenn besondere Vorschriften diese vorsehen,
+
+c.    stehen den Schülerinnen und Schülern für eine erste Beratung zur Verfügung,
+
+d.   führen nach Anordnung der zuständigen Behörden Schutzimpfungen und andere vorbeugende Massnahmen durch,
 
 e.    sensibilisieren und beraten Lehrerschaft, Schulleitungen, Schulbehörden und Eltern in gesundheitserzieherischen Fragen wie Sexualität, Sucht, Körperhaltung, Schulhaushygiene, Schulmobiliar, Turnunterricht und Pausenverpflegung,
 
-f.    beraten insbesondere Eltern und Lehrpersonen von in ihrer Gesundheit gefährdeten Kindern in Absprache mit den Hausärztinnen und - ärzten,
+f.    beraten insbesondere Eltern und Lehrpersonen von in ihrer Gesundheit gefährdeten Kindern in Absprache mit den Hausärztinnen und -ärzten,
 
 g.    wirken nach Bedarf am Unterricht und an der Aus-, Fort- und Weiterbildung der Lehrpersonen mit,
 
 h.   beraten auf Anfrage Eltern, Schulleitungen und Schulbehörden bei der Einschulung und bei Sonderschulmassnahmen,
 
-,
-
-<sup>4</sup> i.    beurteilen Gesuche um dauernde Befreiung vom Turnunterricht gemäss § 5 der Verordnung über Turnen und Sport an den Schulen
+i.    beurteilen Gesuche um dauernde Befreiung vom Turnunterricht gemäss § 5 der Verordnung über Turnen und Sport an den Schulen <sup>4</sup>   ,
 
 k.   nehmen bei Bedarf an den Sitzungen der Schulpflege oder der Aufsichtskommissionen teil.
 
@@ -101,9 +111,7 @@ k.   nehmen bei Bedarf an den Sitzungen der Schulpflege oder der Aufsichtskommis
 
 <sup>1</sup> Die Entschädigung der Schulärztinnen und -ärzte beträgt
 
-a.    7 Taxpunkte für die Tätigkeiten gemäss § 8 Absatz 2a, b und c für jede und jeden der untersuchten Schülerinnen und Schüler,
-
-b.   30 Taxpunkte pro Stunde für Tätigkeiten gemäss § 6 Absatz 2 und § 8 Absatz 2 g.
+a.    7 Taxpunkte für die Tätigkeiten gemäss § 8 Absatz 2a, b und c für jede und jeden der untersuchten Schülerinnen und Schüler, b.   30 Taxpunkte pro Stunde für Tätigkeiten gemäss § 6 Absatz 2 und § 8 Absatz 2 g.
 
 <sup>2</sup> Der Taxpunktwert bemisst sich nach dem am 1. August des jeweiligen Jahres geltenden SUVA-Tarif und gilt bis zum 31. Juli des folgenden Jahres.
 
@@ -113,7 +121,7 @@ III. Schulärztliche Untersuchung und Beratung
 
 ## § 11 Fragebogen, Impfausweis <a id="art-11"></a>
 
-Vor der ersten Untersuchung stellt die Schulbehörde den Eltern den ärztlichen Fragebogen über die gesundheitliche Entwicklung der Kinder zu.
+<sup>1</sup> Vor der ersten Untersuchung stellt die Schulbehörde den Eltern den ärztlichen Fragebogen über die gesundheitliche Entwicklung der Kinder zu.
 
 <sup>2</sup> Der Fragebogen ist von den Eltern auszufüllen und der Kindergärtnerin, dem Kindergärtner oder der Lehrperson zusammen mit dem Impfausweis zuhanden der Schulärztin oder des Schularztes verschlossen zu übergeben. Fragebogen und Impfausweis dienen als Grundlage für die erste Untersuchung.
 
@@ -141,13 +149,17 @@ Vor der ersten Untersuchung stellt die Schulbehörde den Eltern den ärztlichen 
 
 <sup>1</sup> An der Volksschule werden im 1. Schuljahr alle Schülerinnen und Schüler, die nicht bereits im Kindergarten untersucht worden sind, von der Schulärztin oder vom Schularzt untersucht. Weitere Untersuchungen werden im vierten und achten Schuljahr durchgeführt.
 
-<sup>2</sup> Stellt die Lehrperson bei einzelnen Schülerinnen oder Schülern Anhaltspunkte für gesundheitliche Störungen oder Fehlentwicklungen fest, so überweist sie diese Schülerinnen oder Schüler im Einverständnis mit den Eltern der Schulärztin, dem Schularzt, dem schulpsychologischen oder logopädischen Dienst oder der psychomotorischen Therapiestelle zur Beurteilung. Die Untersuchungen an Sonderschulen richten sich nach den besonderen Bedürfnissen der behinderten Schülerinnen und Schüler.
+<sup>2</sup> Stellt die Lehrperson bei einzelnen Schülerinnen oder Schülern Anhaltspunkte für gesundheitliche Störungen oder Fehlentwicklungen fest, so überweist sie diese Schülerinnen oder Schüler im Einverständnis mit den Eltern der Schulärztin, dem Schularzt, dem schulpsychologischen oder logopädischen Dienst oder der psychomotorischen Therapiestelle zur Beurteilung.
+
+## § 15 Untersuchung an Sonderschulen und in Sonderschulheimen <a id="art-15"></a>
+
+<sup>1</sup> Die Untersuchungen an Sonderschulen richten sich nach den besonderen Bedürfnissen der behinderten Schülerinnen und Schüler.
 
 <sup>2</sup> Die Vorschriften über die Aufgaben der Heimärztinnen und -ärzte in Sonderschulheimen bleiben vorbehalten.
 
 ## § 16 Untersuchung und Beratung an Berufsschulen <a id="art-16"></a>
 
-<sup>1</sup> Die Untersuchung der Lehrtöchter und Lehrlinge nach Artikel 23 Absatz 1 der eidgenössischen Verordnung über die Berufsbildung[^n5]  ist Sache der Schulärztin oder des Schularztes.
+<sup>1</sup> Die Untersuchung der Lehrtöchter und Lehrlinge nach Artikel 23 Absatz 1 der eidgenössischen Verordnung über die Berufsbildung <sup>5</sup>    ist Sache der Schulärztin oder des Schularztes.
 
 <sup>2</sup> Die Schulleitung ermittelt zu Beginn des ersten Lehrjahres, welche Lehrtöchter und Lehrlinge sich der Untersuchung zu unterziehen wünschen.
 
@@ -173,48 +185,38 @@ Die Schulärztinnen und -ärzte, Kindergärtnerinnen und Kindergärtner, Lehrper
 
 <sup>1</sup> Die Schulärztliche Kommission erlässt die für den Vollzug der Verordnung notwendigen Weisungen und Formulare.
 
-<sup>2</sup> Die Weisungen an die Schulpflegen und Lehrpersonen bedürfen der Genehmigung des Erziehungsdepartementes.
+<sup>2</sup> Die Weisungen an die Schulpflegen und Lehrpersonen bedürfen der Genehmigung des Bildungs- und Kulturdepartementes.
 
 ## § 21 Kosten <a id="art-21"></a>
 
 <sup>1</sup> Die Kosten des schulärztlichen Dienstes werden von den Schulträgern getragen.
 
-Die Kosten für die Einführung, die Fortbildung und den Erfahrungsaustausch der Schulärztinnen und -ärzte trägt der Kanton.
+<sup>2</sup> Die Kosten für die Einführung, die Fortbildung und den Erfahrungsaustausch der Schulärztinnen und -ärzte trägt der Kanton.
 
 ## § 22 Aufhebung bisherigen Rechts <a id="art-22"></a>
 
-<sup>6</sup> wird Die Verordnung über den schulärztlichen Dienst und über die Gesundheitserziehung in den Schulen vom 25. April 1983 aufgehoben.
+Die Verordnung über den schulärztlichen Dienst und über die Gesundheitserziehung in den Schulen vom 25. April 1983 <sup>6</sup>    wird aufgehoben.
 
 ## § 23 Inkrafttreten <a id="art-23"></a>
 
 Die Verordnung tritt rückwirkend auf den 1. August 1993 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 17. August 1993
-
-Im Namen des Regierungsrates
+Luzern, 17. August 1993 Im Namen des Regierungsrates
 
 Der Schultheiss: Huber
 
 Der Staatsschreiber: Baumeler * G 1993 313
 
-SRL Nr. 400
+1 SRL Nr. 400
 
-[^n2]: SRL Nr. 800
+2 SRL Nr. 800
 
-[^n3]: SRL Nr. 400
+2a Departementsbezeichnung in den §§ 4, 7 und 20 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (2003 89).
 
-[^n4]: SRL Nr. 557
+3 SRL Nr. 400
 
-[^n5]: SR 412.101
+4 SRL Nr. 557
 
-[^n6]: G 1983 66 (SRL Nr. 545)
+5 SR 412.101
 
-a. untersuchen periodisch alle Kinder im Kindergarten sowie Schülerinnen und Schüler im schulpflichtigen Alter gemäss den §§ 11 bis 18,
-
-b. führen Einzeluntersuchungen durch, wenn Lehrpersonen, gestützt auf ihre Beobachtungen und nach Rücksprache mit den Eltern, diese
-
-beantragen oder wenn besondere Vorschriften diese vorsehen,
-
-c. stehen den Schülerinnen und Schülern für eine erste Beratung zur Verfügung,
-
-§ 15 Untersuchung an Sonderschulen und in Sonderschulheimen
+6 G 1983 66 (SRL Nr. 545)

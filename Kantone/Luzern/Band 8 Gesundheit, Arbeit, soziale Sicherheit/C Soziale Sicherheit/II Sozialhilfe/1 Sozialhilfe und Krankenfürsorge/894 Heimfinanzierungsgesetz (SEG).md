@@ -4,7 +4,7 @@ nr: "894"
 title: "Heimfinanzierungsgesetz"
 short: "SEG"
 link: "https://srl.lu.ch/app/de/texts_of_law/894"
-version_date: "2003-01-01"
+version_date: "2003-07-01"
 type: "Gesetz"
 adopted: "2007-03-19"
 in_force_since: "2003-01-01"
@@ -47,15 +47,15 @@ a.    den Regierungsrat,
 
 b.   das Gesundheits- und Sozialdepartement <sup>3</sup>   .
 
-<sup>2</sup> Die Einweisungsbefugnisse des Sicherheitsdepartementes beim Massnahmenvollzug, des Bildungsdepartementes im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz bleiben bestehen. <sup>4</sup>
+<sup>2</sup> Die Einweisungsbefugnisse des Justiz- und Sicherheitsdepartementes <sup>4</sup> beim Massnahmenvollzug, des Bildungs- und Kulturdepartementes <sup>4</sup>    im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz bleiben bestehen. <sup>5</sup>
 
 ## § 4 Regierungsrat <a id="art-4"></a>
 
 Der Regierungsrat
 
-a.    schliesst mit andern Kantonen Vereinbarungen über die Heimfinanzierung und die Zusammenarbeit ab,
+a.    schliesst mit andern Kantonen Vereinbarungen über die Heimfinanzierung und die Zusammenarbeit ab, b.   anerkennt die Heime im Kanton, auf die das Gesetz Anwendung findet,
 
-b.   anerkennt die Heime im Kanton, auf die das Gesetz Anwendung findet, c.    legt die Kostgeldansätze für die Heime im Kanton fest,
+c.    legt die Kostgeldansätze für die Heime im Kanton fest,
 
 d.   setzt die Beiträge für die Sonderschulung fest,
 
@@ -83,7 +83,7 @@ f.    kontrolliert die Kostengutsprachen bei Heimeinweisungen.
 
 <sup>1</sup> Die Koordinationskommission ist ein beratendes Organ des Regierungsrates.
 
-<sup>2</sup> Sie besteht aus je einem Vertreter des Bildungs- <sup>5</sup>   , des Sicherheits- <sup>5</sup>   , des Gesundheits- und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
+<sup>2</sup> Sie besteht aus je einem Vertreter des Bildungs- und Kultur-, des Justiz- und Sicherheits-, des Gesundheits- und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
 
 <sup>3</sup> Sie nimmt insbesondere Stellung zu
 
@@ -99,9 +99,9 @@ III. Anerkennung
 
 ## § 7 Voraussetzungen <a id="art-7"></a>
 
-Die Anerkennung eines Heimes setzt voraus, dass
+Die Anerkennung eines Heimes setzt voraus, dass a.    die Aufsicht gemäss den Vorschriften des Bundes und des Kantons sichergestellt ist,
 
-a.    die Aufsicht gemäss den Vorschriften des Bundes und des Kantons sichergestellt ist, b.   ein öffentliches Bedürfnis für die Art der angebotenen Hilfeleistungen besteht,
+b.   ein öffentliches Bedürfnis für die Art der angebotenen Hilfeleistungen besteht,
 
 c.    vom Träger alle Anstrengungen zu Eigenleistungen unternommen werden,
 
@@ -173,9 +173,9 @@ VI. Schlussbestimmungen
 
 ## § 14 Inkrafttreten <a id="art-14"></a>
 
-Dieses Gesetz tritt am 1. Januar 1987 in Kraft. Es unterliegt dem fakultativen Referendum <sup>9</sup>   .
+Dieses Gesetz tritt am 1. Januar 1987 in Kraft. Es unterliegt dem fakultativen Referendum <sup>9</sup>   . Luzern, 16. September 1986
 
-Luzern, 16. September 1986 Im Namen des Grossen Rates
+Im Namen des Grossen Rates
 
 Die Präsidentin: Brigitte Mürner
 
@@ -187,9 +187,9 @@ Der Staatsschreiber: Franz Schwegler * G 1986 175
 
 3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 3, 5, 6, 10 und 13 die Bezeichnung «Fürsorgedepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
-4 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 3 und 6 die Bezeichnungen «Sicherheitsdepartement» bzw. «Bildungsdepartement» durch «Justiz- und Sicherheitsdepartement» bzw. «Bildungs- und Kulturdepartement» ersetzt.
 
-5 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurden die Bezeichnungen «Erziehungsdepartement» bzw. «Justizdepartement» durch «Bildungsdepartement» bzw. «Sicherheitsdepartement» ersetzt.
+5 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
 
 6 SR 210
 
