@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [II A/1](II%20A-1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20A-1%20Allgemeines/II%20A-1-2%20Gesetz%20%C3%BCber%20die%20Beh%C3%B6rden%20des%20Kantons%20Glarus.md">II A/1/2</a> Gesetz über die Behörden des Kantons Glarus</details> |
 | [II A/2](II%20A-2%20Landrat/) | Landrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20A-2%20Landrat/II%20A-2-3%20Landratsverordnung%20%28LRV%29.md">II A/2/3</a> Landratsverordnung</details> |
 | [II A/3](II%20A-3%20Regierungsrat/) | Regierungsrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20A-3%20Regierungsrat/II%20A-3-2%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Regierungsrates%20und%20seiner%20Direktionen.md">II A/3/2</a> Verordnung über die Organisation und Geschäftsführung des Regierungsrates und seiner Direktionen</details> |
 | [II A/5](II%20A-5%20Kommissionen/) | Kommissionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20A-5%20Kommissionen/II%20A-5-1%20Gesetz%20%C3%BCber%20die%20kantonale%20Schatzungskommission.md">II A/5/1</a> Gesetz über die kantonale Schatzungskommission</details> |
