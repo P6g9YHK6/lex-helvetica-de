@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [916.112](916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/) | Anderes Getreide, Futter und Stroh | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.112%20Anderes%20Getreide%2C%20Futter%20und%20Stroh/916.112.211%20Verordnung%20%C3%BCber%20die%20Festlegung%20von%20Zollans%C3%A4tzen%20und%20die%20Einfuhr%20von%20Getreide%2C%20Futtermitteln%2C%20Stroh%E2%80%A6.md">916.112.211</a> Verordnung vom 7. Dezember 1998 über die Festlegung von Zollansätzen und die Einfuhr von Getreide, Futtermitteln, Stroh und Waren, bei deren Verarbeitung Futtermittel anfallen (Einfuhrverordnung Getreide und Futtermittel)</details> |
 | [916.116](916.116%20Tabak/) | Tabak | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.116%20Tabak/916.116.4%20Verordnung%20%C3%BCber%20die%20Produzenten-%20und%20Fabrikantenpreise%20f%C3%BCr%20Inlandtabak.md">916.116.4</a> Verordnung vom 18. Dezember 1996 über die Produzenten- und Fabrikantenpreise für Inlandtabak</details> |
 
 ## Erlasse
