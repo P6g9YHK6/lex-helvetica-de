@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
 | [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
 | [904](904%20Dekret%20betreffend%20die%20Ausf%C3%BChrung%20des%202.%20Teils%20des%20Bundesgesetzes%20%C3%BCber%20die%20Entschuldung%E2%80%A6.md) | Dekret betreffend die Ausführung des 2. Teils des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 und der dazu gehörigen Verordnung des Bundesrates vom 16. November 1945 |  | 1948-01-01 | 1948-01-01 |
+| [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
