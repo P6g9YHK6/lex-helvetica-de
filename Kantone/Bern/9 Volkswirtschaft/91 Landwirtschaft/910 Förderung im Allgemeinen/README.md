@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [910.111](910.111%20Verordnung%20%C3%BCber%20Produktion%20und%20Vermarktung%20in%20der%20Landwirtschaft%20%28PVLV%29.md) | Verordnung über Produktion und Vermarktung in der Landwirtschaft | PVLV | 2004-08-01 | 2004-08-01 |
 | [910.113](910.113%20Verordnung%20%C3%BCber%20Strukturverbesserungen%20in%20der%20Landwirtschaft%20%28SVV%29.md) | Verordnung über Strukturverbesserungen in der Landwirtschaft | SVV | 2004-01-01 | 2004-01-01 |
 | [910.115](910.115%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Feuerbrandes%20%28BFV%29.md) | Verordnung über die Bekämpfung des Feuerbrandes | BFV | 1999-04-01 | 1999-04-01 |
