@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.3%20Unfallversicherung/">832.3</a> Unfallversicherung (1)</details> |
 | [833](833%20Familienversicherung/) | Familienversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="833%20Familienversicherung/833.12%20Vollzugsverordnung%20zum%20Kinderzulagengesetz.md">833.12</a> Vollzugsverordnung zum Kinderzulagengesetz</details> |
 | [836](836%20Wohnungsbau%2C%20Hypothekar-Hilfe/) | Wohnungsbau, Hypothekar-Hilfe | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.1%20Wohnungsbau/">836.1</a> Wohnungsbau (2)<br>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.2%20Hypothekar-Hilfe/">836.2</a> Hypothekar-Hilfe (3)</details> |
 | [837.3](837.3%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="837.3%20Interkantonale%20Vereinbarungen/837.34%20%C3%9Cbernahme%20der%20Betriebsdefizite%20von%20Kinder-%20und%20Jugendheimen%20-%20Vereinbarung%E2%80%A6.md">837.34</a> Übernahme der Betriebsdefizite von Kinder- und Jugendheimen - Vereinbarung der nordwestschweizerischen Erziehungsdirektorenkonferenz<br>📄 <a href="837.3%20Interkantonale%20Vereinbarungen/837.341%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Betriebsdefizite%20von%20Kinder-%20und%20Jugendheimen.md">837.341</a> Beitritt zur Vereinbarung über die Übernahme der Betriebsdefizite von Kinder- und Jugendheimen</details> |
