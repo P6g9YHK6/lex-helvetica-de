@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [744.10](744.10%20Bundesgesetz%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20und%20die%20Zulassung%20als%E2%80%A6%20%28Personenbef%C3%B6rderungsgesetz%2C%20PBG%29.md) | Bundesgesetz vom 18. Juni 1993 über die Personenbeförderung und die Zulassung als Strassentransportunternehmung (Personenbeförderungsgesetz, PBG) | PBG | 1994-01-01 | 2001-01-01 ([AS 2000 2877](https://fedlex.data.admin.ch/eli/oc/2000/497)) |
 | [744.11](744.11%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderungskonzession%20%28VPK%29.md) | Verordnung vom 25. November 1998 über die Personenbeförderungskonzession (VPK) | VPK | 1999-01-01 | 2000-10-01 ([AS 2000 2103](https://fedlex.data.admin.ch/eli/oc/2000/320)) |
