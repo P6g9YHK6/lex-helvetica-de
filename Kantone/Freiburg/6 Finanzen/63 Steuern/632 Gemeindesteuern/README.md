@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.1](632.1%20Gesetz%20%C3%BCber%20die%20Gemeindesteuern%20%28GStG%29.md) | Gesetz über die Gemeindesteuern | GStG | 1963-01-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [632.1](632.1%20Gesetz%20%C3%BCber%20die%20Gemeindesteuern%20%28GStG%29.md) | Gesetz über die Gemeindesteuern | GStG | 1963-01-01 | 2002-01-01 ([FR BL/AGS 2000 f 665 / d 643](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9929/pdf_file)) |
