@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Bereiche
 
@@ -85,6 +85,7 @@
 | [0.142.115.772](0.142.115.772%20Notenaustausch%20mit%20Namibia%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281995%29.md) | Notenaustausch vom 31. August/18. September 1995 zwischen der Schweiz und Namibia über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-10-18 | 1995-10-18 ([AS 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
+| [0.142.116.211](0.142.116.211%20Notenaustausch%20mit%20der%20Regierung%20der%20Republik%20Usbekistan%20%C3%BCber%20die%20Reisefreiheit%20%281996%29.md) | Notenaustausch vom 31. Oktober 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Usbekistan über die Reisefreiheit |  | 1996-12-14 | 1996-12-14 ([AS 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.364](0.142.116.364%20Notenwechsel%20mit%20den%20Niederlanden%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%E2%80%A6%20%281935%29.md) | Notenwechsel vom 16. Februar 1935 zwischen der Schweiz und den Niederlanden über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im andern Staat wohnen |  | 1935-02-16 | 1935-02-16 ([AS 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
