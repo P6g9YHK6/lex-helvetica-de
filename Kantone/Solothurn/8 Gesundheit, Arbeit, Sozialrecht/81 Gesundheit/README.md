@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [811](811%20Sanit%C3%A4tswesen/) | Sanitätswesen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Sanit%C3%A4tswesen/811.1%20Organisation%20des%20Sanit%C3%A4tswesens/">811.1</a> Organisation des Sanitätswesens (3)<br>📂 <a href="811%20Sanit%C3%A4tswesen/811.2%20Medizinalpersonen%2C%20Psychotherapeuten%E2%80%A6/">811.2</a> Medizinalpersonen, Psychotherapeuten und Psychotherapeutinnen, Heilpraktiker und Heilpraktikerinnen (1)<br>📂 <a href="811%20Sanit%C3%A4tswesen/811.4%20Andere%20Berufe%20der%20Gesundheitspflege/">811.4</a> Andere Berufe der Gesundheitspflege (3)</details> |
-| [812](812%20Umweltschutz/) | Umweltschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Umweltschutz/812.4%20Schutz%20vor%20Luftverunreinigung/">812.4</a> Schutz vor Luftverunreinigung (1)<br>📂 <a href="812%20Umweltschutz/812.5%20Umweltgef%C3%A4hrdende%20Stoffe/">812.5</a> Umweltgefährdende Stoffe (2)<br>📂 <a href="812%20Umweltschutz/812.7%20Strahlenschutz/">812.7</a> Strahlenschutz (1)</details> |
+| [812](812%20Umweltschutz/) | Umweltschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Umweltschutz/812.4%20Schutz%20vor%20Luftverunreinigung/">812.4</a> Schutz vor Luftverunreinigung (1)<br>📂 <a href="812%20Umweltschutz/812.5%20Umweltgef%C3%A4hrdende%20Stoffe/">812.5</a> Umweltgefährdende Stoffe (2)<br>📂 <a href="812%20Umweltschutz/812.6%20L%C3%A4rmschutz/">812.6</a> Lärmschutz (1)<br>📂 <a href="812%20Umweltschutz/812.7%20Strahlenschutz/">812.7</a> Strahlenschutz (1)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/) | Heilmittel, Betäubungsmittel, Gifte | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.1%20Heilmittel/">813.1</a> Heilmittel (3)<br>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.3%20Gifte/">813.3</a> Gifte (1)</details> |
 | [815](815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/) | Öffentliche Gesundheitspflege und Lebensmittelpolizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/815.1%20%C3%96ffentliche%20Gesundheitspflege/">815.1</a> Öffentliche Gesundheitspflege (2)<br>📂 <a href="815%20%C3%96ffentliche%20Gesundheitspflege%20und%20Lebensmittelpolizei/815.2%20Lebensmittelpolizei/">815.2</a> Lebensmittelpolizei (1)</details> |
 | [816](816%20Krankheiten/) | Krankheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="816%20Krankheiten/816.2%20Alkohol-%20und%20Drogensuchtbek%C3%A4mpfung/">816.2</a> Alkohol- und Drogensuchtbekämpfung (1)</details> |
