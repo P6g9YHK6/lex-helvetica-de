@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Provisorisches%20Handelsabkommen%20mit%20Brasilien%20%281936%29.md) | Provisorisches Handelsabkommen vom 24. Juli 1936 zwischen der Schweiz und Brasilien |  | 1936-08-01 | 1936-08-01 ([AS 52 647](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.271](0.946.292.271%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281963%29.md) | Abkommen vom 28. Januar 1963 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Kamerun |  | 1964-04-06 | 1964-04-06 ([AS 1964 403](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
+| [0.946.292.271.1](0.946.292.271.1%20Protokoll%20betreffend%20die%20Anwendung%20des%20Abkommens%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%E2%80%A6%20%281967%29.md) | Protokoll vom 26. Januar 1967 betreffend die Anwendung des Abkommens über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweiz und Kamerun vom 28. Januar 1963 hinsichtlich der technischen Zusammenarbeit |  | 1967-01-26 | 1967-01-26 ([AS 1967 1151](https://fedlex.data.admin.ch/eli/oc/1967/1151_1191_1185)) |
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Zusatz-Handelsabkommen%20mit%20Chile%20%28mit%20Briefwechsel%29.md) | Zusatz-Handelsabkommen vom 17. Juni 1955 zwischen der Schweiz und Chile (mit Briefwechsel) |  | 1955-07-01 | 1955-07-01 ([AS 1955 687](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.292.721](0.946.292.721%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([AS 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
