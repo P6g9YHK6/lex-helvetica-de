@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [125.922](125.922%20Verordnung%20des%20Kantonsrates%20%C3%BCber%20das%20Verfahren%20vor%20dem%20Versicherungsgericht%E2%80%A6.md) | Verordnung des Kantonsrates über das Verfahren vor dem Versicherungsgericht und über die Organisation und das Verfahren der Schiedsgerichte in den Sozialversicherungen |  | 1996-01-01 | 1996-01-01 |
 | [125.932](125.932%20Gesch%C3%A4ftsreglement%20des%20kantonalen%20Steuergerichts.md) | Geschäftsreglement des kantonalen Steuergerichts |  | 1988-06-02 | 1988-06-02 |
 | [125.946.1](125.946.1%20Vereinigung%20des%20Sekretariats%20des%20Kantonalen%20Steuergerichtes%20mit%20dem%20Sekretariat%20der%20Kantonalen%E2%80%A6.md) | Vereinigung des Sekretariats des Kantonalen Steuergerichtes mit dem Sekretariat der Kantonalen Schätzungskommission |  | 1967-02-21 | 1967-02-21 |
