@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [954.400](954.400%20Bundesbeschluss%20betreffend%20Konzession%20einer%20normalspurigen%20G%C3%BCterbahn%20vom%20Rheinhafen%20Kleinh%C3%BCningen%E2%80%A6.md) | Bundesbeschluss betreffend Konzession einer normalspurigen Güterbahn vom Rheinhafen Kleinhüningen zum Badischen Verschubbahnhof in Basel |  | 1922-07-01 | 1922-07-01 |
 | [954.520](954.520%20%C3%9Cbereinkunft%20betreffend%20die%20Weiterf%C3%BChrung%20der%20Grossherzoglichen%20Badischen%20Rheinthal-Eisenbahn%20durch%E2%80%A6.md) | Übereinkunft betreffend die Weiterführung der Grossherzoglichen Badischen Rheinthal-Eisenbahn durch das Gebiet des Kantons Basel-Stadt [1] |  | 1853-04-22 | 1853-04-22 |
 | [954.530](954.530%20%C3%9Cbereinkunft%20betreffend%20die%20Herstellung%20einer%20Wiesenthaleisenbahn%20%5B1%5D.md) | Übereinkunft betreffend die Herstellung einer Wiesenthaleisenbahn [1] |  | 1860-10-31 | 1860-10-31 |
 | [954.550](954.550%20Vertrag%20%C3%BCber%20die%20Verlegung%20des%20Personenbahnhofes%20und%20den%20Umbau%20der%20%C3%BCbrigen%20Bahnhofteile%E2%80%A6.md) | Vertrag über die Verlegung des Personenbahnhofes und den Umbau der übrigen Bahnhofteile der Grossherzoglich Badischen Staatseisenbahnen in Basel, abgeschlossen zwischen dem Regierungsrat des Kantons Basel-Stadt und der Grossherzoglichen Generaldirektion der Badischen Staatseisenbahnen [1] |  | 1900-03-31 | 1900-03-31 |
