@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [32](32%20Einrichtungen%20der%20Gesundheitspflege/) | Einrichtungen der Gesundheitspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Einrichtungen%20der%20Gesundheitspflege/322%20Kantonale%20Psychiatrische%20Kliniken/">322</a> Kantonale Psychiatrische Kliniken (1)</details> |
 | [33](33%20Krankenversicherung/) | Krankenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Krankenversicherung/331%20Krankenversicherung/">331</a> Krankenversicherung (1)</details> |
 | [37](37%20Familienschutz/) | Familienschutz | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="37%20Familienschutz/371%20Kinderzulagen/">371</a> Kinderzulagen (8)</details> |
+| [38](38%20F%C3%BCrsorge%20und%20Heimaufenthalt/) | Fürsorge und Heimaufenthalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/381%20%C3%96ffentliche%20F%C3%BCrsorge/">381</a> Öffentliche Fürsorge (1)</details> |
