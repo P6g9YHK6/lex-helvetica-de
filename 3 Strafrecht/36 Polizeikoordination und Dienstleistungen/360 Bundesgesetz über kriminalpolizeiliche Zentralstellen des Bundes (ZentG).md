@@ -3,29 +3,30 @@ sr: "360"
 title: "Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20020101/de"
-version_date: "2002-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/de"
+version_date: "2004-04-01"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes
+# Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes 
 
 ## (ZentG)[^zentg_1-1]
 
-vom 7. Oktober 1994   (Stand am 18. Dezember 2001)
+vom 7. Oktober 1994  (Stand am 22. Juli 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 64<sup>bis</sup> und 85 Ziffer 7 der Bundesverfassung[^zentg_1-2],[^zentg_1-3] nach Einsicht in die Botschaft des Bundesrates vom 12. Januar 1994<sup>4</sup>,
+gestützt auf die Artikel 64<sup>bis</sup> und 85 Ziffer 7 der Bundesverfassung[^zentg_1-2],[^zentg_1-3] nach Einsicht in die Botschaft des Bundesrates vom 12. Januar 1994[^zentg_1-4],
 
 beschliesst:
 
-[^zentg_1-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367 1368; BBl 1997 IV 1293).
-[^zentg_1-2]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 123 und 173 Abs. 1 Bst. b der BV vom 18. April 1999 (SR 101). 
-[^zentg_1-3]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). BBl 1994 I 1145
+[^zentg_1-1]: Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367 1368; BBl 1997 IV 1293). 
+[^zentg_1-2]: [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 123 und 173 Abs. 1 Bst. b der BV vom 18. April 1999 (SR 101).   
+[^zentg_1-3]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). 
+[^zentg_1-4]: BBl 1994 I 1145 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -41,7 +42,7 @@ Die Zentralstellen nach diesem Gesetz:
 
 - a. bearbeiten die Informationen aus dem In- und Ausland in ihrem Zuständigkeitsbereich;
 - b. koordinieren die interkantonalen und internationalen Ermittlungen;
-- c. erstellen Lage- und Bedrohungsberichte zuhanden des Eidgenössischen Justiz-  und Polizeidepartementes (Departement) und der Strafverfolgungsbehörden;
+- c. erstellen Lage- und Bedrohungsberichte zuhanden des Eidgenössischen Justiz- und Polizeidepartementes (Departement) und der Strafverfolgungsbehörden;
 - d. stellen den nationalen und internationalen kriminalpolizeilichen Informationsaustausch sicher und wirken bei der Durchführung von Rechtshilfeersuchen des Auslandes mit;
 - e. setzen die Polizeiverbindungsleute im Ausland ein;
 - f. führen gerichtspolizeiliche Ermittlungen durch, wenn der Bund dafür zuständig ist.
@@ -67,7 +68,9 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 - d. Behörden, die für den diplomatischen und konsularischen Verkehr zuständig sind;
 - e. andere Behörden, die für Bewilligungen im Zusammenhang mit dem Verkehr mit bestimmten Gütern zuständig sind.
 
-<sup>2</sup> Über Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Anklagekammer des Bundesgerichtes.
+<sup>2</sup> Über Anstände innerhalb der Bundesverwaltung entscheidet die übergeordnete Behörde, über Anstände zwischen Organen des Bundes und der Kantone die Beschwerdekammer des Bundesstrafgerichts.[^art_4-1]
+
+[^art_4-1]: Fassung gemäss Anhang Ziff. 16 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit 1. April 2004 (SR 173.71). 
 
 ### Art. 5 Polizeiverbindungsleute <a id="art-5"></a>
 
@@ -85,7 +88,7 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 
 <sup>2</sup> Der Bundesrat kann auf dem Verordnungsweg die Einzelheiten der sinngemässen Gesetzesanwendung regeln.
 
-## 2. Abschnitt: Zentralstelle für die Bekämpfung des organisierten Verbrechens
+## 2. Abschnitt: Zentralstelle für die Bekämpfung des organisierten Verbrechens 
 
 ### Art. 7 Aufgaben <a id="art-7"></a>
 
@@ -95,35 +98,38 @@ Die Zentralstellen beschaffen die Informationen, die zur Erfüllung der Aufgaben
 
 <sup>3</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_7-3] durchführt.[^art_7-4]
 
-[^art_7-1]: SR 311.0
-[^art_7-2]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529).
-[^art_7-3]: SR 312.0
-[^art_7-4]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). SR 311.0
+[^art_7-1]: SR 311.0 
+[^art_7-2]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). 
+[^art_7-3]: SR 312.0 
+[^art_7-4]: Eingefügt durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). 
 
 ### Art. 8 Informationspflichten <a id="art-8"></a>
 
-<sup>1</sup> Die Strafverfolgungsbehörden von Bund und Kantonen erstatten der Zentralstelle die Meldungen, die schliessen lassen auf das Vorliegen einer Organisation im Sinne von Artikel 260<sup>ter</sup> Ziffer 1 Absatz 1 des Strafgesetzbuches<sup>9</sup> oder einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann. Sie melden insbesondere konkrete Verdachtsgründe sowie die Eröffnung und Einstellung von Ermittlungsverfahren, bei denen ein Verdacht besteht auf Mitwirkung krimineller Organisationen oder auf das Vorliegen einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann.[^art_8-1]
+<sup>1</sup> Die Strafverfolgungsbehörden von Bund und Kantonen erstatten der Zentralstelle die Meldungen, die schliessen lassen auf das Vorliegen einer Organisation im Sinne von Artikel 260<sup>ter</sup> Ziffer 1 Absatz 1 des Strafgesetzbuches[^art_8-1] oder einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann. Sie melden insbesondere konkrete Verdachtsgründe sowie die Eröffnung und Einstellung von Ermittlungsverfahren, bei denen ein Verdacht besteht auf Mitwirkung krimineller Organisationen oder auf das Vorliegen einer in Artikel 340<sup>bis</sup> des Strafgesetzbuches umschriebenen Straftat, bei welcher der Bundesanwalt oder die Bundesanwältin ein Ermittlungsverfahren eröffnen kann.[^art_8-2]
 
 <sup>2</sup> Die Zentralstelle informiert die Strafverfolgungsbehörden von Bund und Kantonen über alle Vorgänge, welche die gemeldeten Verfahren betreffen.
 
-[^art_8-1]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529).
+[^art_8-1]: SR 311.0 
+[^art_8-2]: Fassung gemäss Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität), in Kraft seit 1. Jan. 2002 (AS 2001 3071 3076; BBl 1998 1529). 
 
-## 3. Abschnitt: Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs
+## 3. Abschnitt: Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs 
 
 ### Art. 9 Aufgaben <a id="art-9"></a>
 
 <sup>1</sup> Die Zentralstelle für die Bekämpfung des unerlaubten Betäubungsmittelverkehrs unterstützt die Behörden des Bundes und der Kantone sowie anderer Staaten bei der Verhinderung und Bekämpfung des unerlaubten Betäubungsmittelverkehrs.
 
-<sup>2</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes[^art_9-1]  durchführt.
+<sup>2</sup> Sie kann im Rahmen von Rechtshilfeverfahren mit Beweiserhebungen betraut werden, die sie nach den Bestimmungen des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_9-1] durchführt.
 
 <sup>3</sup> …[^art_9-2]
 
-[^art_9-1]: SR 312.0
-[^art_9-2]: Aufgehoben durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität) (AS 2001 3071; BBl 1998 1529). SR 812.121
+[^art_9-1]: SR 312.0 
+[^art_9-2]: Aufgehoben durch Ziff. II 2 des BG vom 22. Dez. 1999 (Schaffung neuer Verfahrenskompetenzen des Bundes in den Bereichen organisiertes Verbrechen und Wirtschaftskriminalität) (AS 2001 3071; BBl 1998 1529). 
 
 ### Art. 10 Informationspflichten <a id="art-10"></a>
 
-Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bundesgesetz vom 3. Oktober 1951<sup>13</sup> über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
+Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bundesgesetz vom 3. Oktober 1951[^art_10-1] über die Betäubungsmittel eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen.
+
+[^art_10-1]: SR 812.121 
 
 ## 4. Abschnitt: Bearbeitung von Personendaten
 
@@ -131,13 +137,14 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 <sup>1</sup> Die kriminalpolizeilichen Zentralstellen des Bundes betreiben zur Erfüllung ihrer Aufgaben ein gemeinsames Informationssystem. Im System werden kriminologische Kategorien ausgeschieden. Bei der Ausgestaltung der Zugriffsrechte auf die einzelnen Kategorien ist dem Bedürfnis einer Zusammenarbeit zwischen den verschiedenen Zentralstellen nach diesem Gesetz Rechnung zu tragen.[^art_11-1]
 
-<sup>2</sup> In diesem System können besonders schützenswerte Daten und Persönlichkeitsprofile im Sinne des Bundesgesetzes vom 19. Juni 1992<sup>15</sup> über den Datenschutz (DSG) bearbeitet werden, wenn und solange es zur Erfüllung der Aufgaben notwendig ist.
+<sup>2</sup> In diesem System können besonders schützenswerte Daten und Persönlichkeitsprofile im Sinne des Bundesgesetzes vom 19. Juni 1992[^art_11-2] über den Datenschutz (DSG) bearbeitet werden, wenn und solange es zur Erfüllung der Aufgaben notwendig ist.
 
 <sup>3</sup> Die Daten, die vor Einleitung eines gerichtspolizeilichen Ermittlungsverfahrens beschafft werden, und die Daten der gerichtlichen Polizei des Bundes und der Kantone werden im Informationssystem getrennt bearbeitet. Dieses Informationssystem muss von anderen Informationssystemen der Polizei und der Verwaltung getrennt geführt werden.
 
 <sup>4</sup> Für Personendaten aus hängigen Strafverfahren richtet sich die Bearbeitung in der Zentralstelle nach dem Datenschutzrecht des Bundes.
 
-[^art_11-1]: Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367 1368; BBl 1997 IV 1293). SR 235.1
+[^art_11-1]: Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 15. Juni 2000 (AS 2000 1367 1368; BBl 1997 IV 1293). 
+[^art_11-2]: SR 235.1 
 
 ### Art. 12 Beteiligung der Kantone <a id="art-12"></a>
 
@@ -165,7 +172,7 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 <sup>4</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des Datenschutzgesetzes Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
 
-[^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26ff. des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. BRB vom 22. Febr. 1995 (AS 1995 880)
+[^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26ff. des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. 
 
 ## 5. Abschnitt: Schlussbestimmungen
 
@@ -183,4 +190,6 @@ Der Bundesrat regelt durch Verordnung:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199517
+Datum des Inkrafttretens: 15. März 199518
+
+<sup>18</sup> BRB vom 22. Febr. 1995 (AS 1995 880) 
