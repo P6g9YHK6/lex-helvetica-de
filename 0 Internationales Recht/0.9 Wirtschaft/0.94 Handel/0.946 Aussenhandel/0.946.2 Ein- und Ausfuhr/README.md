@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
+| [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |

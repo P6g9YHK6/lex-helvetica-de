@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.91](0.91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.91%20Landwirtschaft/0.916%20Landwirtschaftliche%20Produktion/">0.916</a> Landwirtschaftliche Produktion (1)</details> |
 | [0.92](0.92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.92%20Forstwesen/0.922%20Jagd/">0.922</a> Jagd (2)<br>📂 <a href="0.92%20Forstwesen/0.923%20Fischerei/">0.923</a> Fischerei (2)</details> |
-| [0.94](0.94%20Handel/) | Handel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.94%20Handel/0.946%20Aussenhandel/">0.946</a> Aussenhandel (2)</details> |
+| [0.94](0.94%20Handel/) | Handel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.94%20Handel/0.946%20Aussenhandel/">0.946</a> Aussenhandel (3)</details> |
