@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [102](102%20Vereinbarung%20%C3%BCber%20die%20Anpassung%20des%20Laufentalvertrages.md) | Vereinbarung über die Anpassung des Laufentalvertrages vom 10. Februar 1983 |  | 1994-01-01 | 1994-01-01 |
 | [103](103%20Gesetz%20%C3%BCber%20die%20Aufnahme%20des%20Bezirks%20Laufen.md) | Gesetz über die Aufnahme des Bezirks Laufen |  | 1994-01-01 | 1994-01-01 |
 | [105](105%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Kantons%20und%20der%20Gemeinden%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Kantons und der Gemeinden | Haftungsgesetz | 1995-01-01 | 1995-01-01 |
+| [106.11](106.11%20Verordnung%20zum%20Publikationsgesetz%20%28Vo%20PublG%29.md) | Verordnung zum Publikationsgesetz | Vo PublG | 2001-05-01 | 2001-05-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
 | [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 1999-01-01 |
 | [109.11](109.11%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6%20%281977%29.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Zusammenarbeit der Behörden --> 149.01 |  | 1977-10-18 | 1977-10-18 |
