@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (3)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/12%20Organisation/">12</a> Organisation (9)</details> |
-| [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (5)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/22%20Zivilprozessrecht/">22</a> Zivilprozessrecht (3)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (3)</details> |
+| [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (5)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/22%20Zivilprozessrecht/">22</a> Zivilprozessrecht (4)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (3)</details> |
 | [3](3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/) | Strafrecht, Strafprozessordnung, Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/32%20Strafprozessrecht/">32</a> Strafprozessrecht (1)</details> |
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (16)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/43%20Kultur/">43</a> Kultur (4)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (4)<br>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/52%20Milit%C3%A4r/">52</a> Militär (1)</details> |
