@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [366.16](366.16%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20Literatur%20in%20der%20Region%20Basel.md) | Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel |  | 1998-03-24 | 1998-03-24 |
 | [367](367%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Gesetz über Beiträge an Schiessanlagen |  | 2003-08-01 | 2003-08-01 |
 | [367.11](367.11%20Regierungsratsverordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Regierungsratsverordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
+| [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Sport-Fonds.md) | Verordnung über den Sport-Fonds |  | 2004-04-01 | 2004-04-01 |
