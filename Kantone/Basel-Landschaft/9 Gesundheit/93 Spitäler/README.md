@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [933.14](933.14%20Vertrag%20zwischen%20dem%20B%C3%BCrgerspital%20Basel%20einerseits%20und%20a%29%20dem%20Kantonalverband%20baselst%C3%A4dtischer%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Bürgerspital Basel einerseits und a) dem Kantonalverband baselstädtischer Krankenkassen, b) der Öffentlichen Krankenkasse Basel und c) dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1992-01-01 | 1992-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
 | [938](938%20Interimistische%20Vereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Basel-Landschaft%20betreffend%E2%80%A6.md) | Interimistische Vereinbarung zwischen den Kantonen Aargau und Basel-Landschaft betreffend die Hospitalisierung von Patienten |  | 1974-05-01 | 1974-05-01 |
 | [938.11](938.11%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Patienten%20aus%20den%20Spitalvertragsgemeinden%20im%20Krankenheim%E2%80%A6.md) | Vereinbarung über Beiträge an Patienten aus den Spitalvertragsgemeinden im Krankenheim des Regionalspitals Rheinfelden |  | 1991-01-01 | 1991-01-01 |
