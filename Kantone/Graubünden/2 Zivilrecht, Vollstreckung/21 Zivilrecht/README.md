@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [215](215%20Kindes-%20und%20Erwachsenenschutz/) | Kindes- und Erwachsenenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="215%20Kindes-%20und%20Erwachsenenschutz/215.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Kantonsbeitr%C3%A4gen%20an%20die%20Aufwendungen%20der%20Kreise%E2%80%A6.md">215.200</a> Verordnung über die Ausrichtung von Kantonsbeiträgen an die Aufwendungen der Kreise für das Vormundschaftswesen und die Amtsvormundschaften</details> |
 | [217](217%20Grundbuch/) | Grundbuch | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="217%20Grundbuch/217.400%20Grenzregulierung%20zwischen%20%C3%B6ffentlichen%20Gew%C3%A4ssern%20und%20Privat-%20oder%20Korporationsboden.md">217.400</a> Grenzregulierung zwischen öffentlichen Gewässern und Privat- oder Korporationsboden</details> |
