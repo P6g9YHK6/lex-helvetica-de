@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.910](414.910%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-01-01 | 1999-01-01 |
-| [414.911](414.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1997-06-16 | 1997-06-16 |
+| [414.911](414.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung%20%281997%29.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1997-06-16 | - |
+| [414.911](414.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) |  | 2004-02-16 | 2004-02-16 |
 | [414.920](414.920%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.Gallen.md) | Vereinbarung über die Interkantonale Fachhochschule St.Gallen |  | 2000-01-01 | 2000-01-01 |
 | [414.921](414.921%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen |  | 1998-10-20 | 1998-10-20 |
 | [414.930](414.930%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
