@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [361.400](361.400%20Alpfahrtsvorschriften%20des%20Kantons%20Basel-Stadt.md) | Alpfahrtsvorschriften des Kantons Basel-Stadt |  | 1997-11-02 | 1997-11-02 |
 | [361.800](361.800%20Viehversicherungsgesetz.md) | Viehversicherungsgesetz |  | 1976-04-22 | 1976-04-22 |
 | [361.810](361.810%20Verordnung%20zum%20Viehversicherungsgesetz.md) | Verordnung zum Viehversicherungsgesetz |  | 1988-12-18 | 1988-12-18 |
+| [361.850](361.850%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Pr%C3%A4mienans%C3%A4tze%20der%20Viehversicherungskasse%20pro%202005%E2%80%A6.md) | Beschluss des Regierungsrates betreffend die Prämienansätze der Viehversicherungskasse pro 2005 und der Aufstellung von Wertklassen der Kantonalen Viehversicherung für das Jahr 2005 |  | 2005-03-15 | 2005-03-15 |
