@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [213.352.2](213.352.2%20Vereinbarung%20%C3%BCber%20die%20Musikschule%20Appenzeller%20Vorderland.md) | Vereinbarung über die Musikschule Appenzeller Vorderland |  | 1981-11-10 | 1981-11-10 |
 | [213.352.3](213.352.3%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20von%20Sonderklassen%20in%20der%20Region%20Mittelrheintal.md) | Vereinbarung über die Führung von Sonderklassen in der Region Mittelrheintal |  | 1982-02-23 | 1982-02-23 |
 | [213.352.4](213.352.4%20Vereinbarung%20%C3%BCber%20die%20Sekundar-%20und%20Realschulverh%C3%A4ltnisse%20von%20Sch%C3%B6nengrund.md) | Vereinbarung über die Sekundar- und Realschulverhältnisse von Schönengrund |  | 1986-04-16 | 1986-04-16 |
+| [213.352.5](213.352.5%20Vereinbarung%20%C3%BCber%20die%20Realschulverh%C3%A4ltnisse%20von%20Grub.md) | Vereinbarung über die Realschulverhältnisse von Grub |  | 1987-04-01 | 1987-04-01 |
