@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [232.119](232.119%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schweizer%20Namens%20f%C3%BCr%20Uhren.md) | Verordnung vom 23. Dezember 1971 über die Benützung des Schweizer Namens für Uhren |  | 1972-01-01 | 1995-05-01 ([AS 1995 1218](https://fedlex.data.admin.ch/eli/oc/1995/1218_1218_1218)) |
 | [232.14](232.14%20Bundesgesetz%20%C3%BCber%20die%20Erfindungspatente%20%28Patentgesetz%2C%20PatG%29.md) | Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG) | PatG | 1956-01-01 | 1999-05-01 ([AS 1999 1363](https://fedlex.data.admin.ch/eli/oc/1999/193)) |
 | [232.141](232.141%20Verordnung%20%C3%BCber%20die%20Erfindungspatente%20%28Patentverordnung%2C%20PatV%29.md) | Verordnung vom 19. Oktober 1977 über die Erfindungspatente (Patentverordnung, PatV) | PatV | 1978-01-01 | 2000-01-01 ([AS 1999 2629](https://fedlex.data.admin.ch/eli/oc/1999/413)) |
+| [232.148](232.148%20Geb%C3%BChrenordnung%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%20Eigentum%20%28IGE-GebO%29.md) | Gebührenordnung vom 28. April 1997 des Eidgenössischen Instituts für Geistiges Eigentum (IGE-GebO) | IGE-GebO | 1998-01-01 | 2000-01-01 ([AS 1999 2632](https://fedlex.data.admin.ch/eli/oc/1999/414)) |
 | [232.149.336](232.149.336%20Bundesratsbeschluss%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2018%20des%20Bundesgesetzes%20%C3%BCber%20Erfindungspatente%E2%80%A6.md) | Bundesratsbeschluss vom 28. Januar 1908 über die Anwendung von Artikel 18 des Bundesgesetzes über Erfindungspatente (Gegenrecht mit den Vereinigten Staaten von Amerika betreffend Löschung von Patenten) |  | 1908-02-17 | 1908-02-17 ([AS 24 35](https://fedlex.data.admin.ch/eli/oc/24/35_33_33)) |
