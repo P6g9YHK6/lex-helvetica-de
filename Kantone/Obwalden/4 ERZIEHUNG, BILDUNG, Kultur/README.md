@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [410](410%20Schulen/) | Schulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410%20Schulen/410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">410.21</a> Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination</details> |
+| [416](416%20Berufsbildung%2C%20Berufsberatung%2C%20Erwachsenenbildung/) | Berufsbildung, Berufsberatung, Erwachsenenbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="416%20Berufsbildung%2C%20Berufsberatung%2C%20Erwachsenenbildung/416.721%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%E2%80%A6.md">416.721</a> Kantonsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans</details> |
 | [451](451%20Kulturpflege%20und%20Kulturf%C3%B6rderung/) | Kulturpflege und Kulturförderung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="451%20Kulturpflege%20und%20Kulturf%C3%B6rderung/451.411%20Regierungsratsbeschluss%20betreffend%20Beteiligung%20an%20der%20Innerschweizerischen%20Kulturstiftung.md">451.411</a> Regierungsratsbeschluss betreffend Beteiligung an der Innerschweizerischen Kulturstiftung</details> |
