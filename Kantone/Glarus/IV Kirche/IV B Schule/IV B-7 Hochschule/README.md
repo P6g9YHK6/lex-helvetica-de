@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B/71](IV%20B-71%20Fachhochschulen/) | Fachhochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B-71%20Fachhochschulen/IV%20B-711%20Hochschule%20Rapperswil/">IV B/711</a> Hochschule Rapperswil (1)</details> |
+| [IV B/71](IV%20B-71%20Fachhochschulen/) | Fachhochschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B-71%20Fachhochschulen/IV%20B-711%20Hochschule%20Rapperswil/">IV B/711</a> Hochschule Rapperswil (1)<br>📄 <a href="IV%20B-71%20Fachhochschulen/IV%20B-71-2%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20f%C3%BCr%20die%20Jahre%201999%20%E2%80%932005.md">IV B/71/2</a> Interkantonale Fachhochschulvereinbarung (FHV) für die Jahre 1999 –2005</details> |
 
 ## Erlasse
 
