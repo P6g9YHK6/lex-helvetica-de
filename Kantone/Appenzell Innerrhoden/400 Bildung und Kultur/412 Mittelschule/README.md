@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [412.401](412.401%20Landesschulkommissionsbeschluss%20betreffend%20die%20Fortbildung%20der%20Lehrer%20am%20Gymnasium%20Appenzell.md) | Landesschulkommissionsbeschluss betreffend die Fortbildung der Lehrer am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.503](412.503%20Landesschulkommissionsbeschluss%20betreffend%20die%20Absenzen%2C%20Dispensationen%20und%20Urlaube%20der%20Sch%C3%BCler%20am%E2%80%A6.md) | Landesschulkommissionsbeschluss betreffend die Absenzen, Dispensationen und Urlaube der Schüler am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.504](412.504%20Landesschulkommissionsbeschluss%20betreffend%20die%20Festlegung%20der%20w%C3%B6chentlichen%20Schultage%20am%20Gymnasium%E2%80%A6.md) | Landesschulkommissionsbeschluss betreffend die Festlegung der wöchentlichen Schultage am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
+| [412.901](412.901%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
