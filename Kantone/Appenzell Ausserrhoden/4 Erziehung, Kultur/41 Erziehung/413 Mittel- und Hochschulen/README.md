@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.11](413.11%20Verordnung%20%C3%BCber%20die%20Mittel-%20und%20Hochschulen%20%28MHV%29.md) | Verordnung über die Mittel- und Hochschulen | MHV | 2001-08-01 | 2001-08-01 |
 | [413.16](413.16%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md) | Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans |  | 1994-01-01 | 1994-01-01 |
