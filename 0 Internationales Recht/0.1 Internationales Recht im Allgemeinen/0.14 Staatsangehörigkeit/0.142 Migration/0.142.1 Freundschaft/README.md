@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Bereiche
 
@@ -87,6 +87,7 @@
 | [0.142.114.546](0.142.114.546%20Notenaustausch%20mit%20Italien%20betreffend%20die%20gegenseitige%20Anerkennung%20gewisser%20Maurermeisterdiplome%20%281926%29.md) | Notenaustausch vom 27./31. Mai 1926 zwischen der Schweiz und Italien betreffend die gegenseitige Anerkennung gewisser Maurermeisterdiplome |  | 1926-05-31 | 1926-05-31 ([AS 43 117](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Abrede%20mit%20Italien%20betreffend%20die%20Aus%C3%BCbung%20des%20Ingenieur-%20und%20Architektenberufes%20%281934%29.md) | Abrede vom 5. Mai 1934 zwischen der Schweiz und Italien betreffend die Ausübung des Ingenieur- und Architektenberufes |  | 1938-01-11 | 1938-01-11 ([AS 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Auswanderung%20italienischer%20Arbeitskr%C3%A4fte%20nach%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 10. August 1964 zwischen der Schweiz und Italien über die Auswanderung italienischer Arbeitskräfte nach der Schweiz (mit Schlussprotokoll) |  | 1965-04-22 | 1965-04-22 ([AS 1965 397](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
+| [0.142.114.549](0.142.114.549%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%281998%29.md) | Abkommen vom 10. September 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang und Anlagen) |  | 2000-05-01 | 2000-05-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.872](0.142.114.872%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Vereinbarung vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die gegenseitige Aufhebung der Visumspflicht |  | 1998-01-22 | 1998-01-22 ([AS 2000 2661](https://fedlex.data.admin.ch/eli/oc/2000/431)) |
 | [0.142.114.879](0.142.114.879%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-01-22 | 1998-01-22 ([AS 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
