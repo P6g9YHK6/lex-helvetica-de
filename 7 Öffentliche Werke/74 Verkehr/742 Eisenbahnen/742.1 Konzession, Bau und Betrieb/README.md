@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [742.12](742.12%20Konzession/) | Konzession | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.12%20Konzession/742.120%20Verordnung%20%C3%BCber%20die%20Unterstellung%20von%20Eisenbahninfrastrukturen%20unter%20das%20Eisenbahngesetz%20%28VUE%29.md">742.120</a> Verordnung vom 25. November 1998 über die Unterstellung von Eisenbahninfrastrukturen unter das Eisenbahngesetz (VUE)</details> |
 | [742.14](742.14%20Bau%20und%20Betrieb/) | Bau und Betrieb | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.14%20Bau%20und%20Betrieb/742.140%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Reglement%20des%20Fonds%20f%C3%BCr%20die%20Eisenbahngrossprojekte.md">742.140</a> Verordnung der Bundesversammlung vom 9. Oktober 1998 über das Reglement des Fonds für die Eisenbahngrossprojekte<br>📄 <a href="742.14%20Bau%20und%20Betrieb/742.141.3%20Verordnung%20betreffend%20die%20Technische%20Einheit%20im%20Eisenbahnwesen.md">742.141.3</a> Verordnung vom 16. Dezember 1938 betreffend die Technische Einheit im Eisenbahnwesen<br>📄 <a href="742.14%20Bau%20und%20Betrieb/742.143.6%20Verordnung%20%C3%BCber%20die%20Kontrolle%20der%20Kessel%20von%20Dampflokomotiven%20konzessionierter%20Bahnunternehmen.md">742.143.6</a> Verordnung vom 7. August 1974 über die Kontrolle der Kessel von Dampflokomotiven konzessionierter Bahnunternehmen</details> |
