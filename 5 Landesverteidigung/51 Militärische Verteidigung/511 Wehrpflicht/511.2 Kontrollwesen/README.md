@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.22](511.22%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Kontrollwesen%20%28VmK%29.md) | Verordnung vom 7. Dezember 1998 über das militärische Kontrollwesen (VmK) | VmK | 1999-02-01 | 2001-01-01 ([AS 2001 190](https://fedlex.data.admin.ch/eli/oc/2001/46)) |
+| [511.22](511.22%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Kontrollwesen%20%28VmK%29.md) | Verordnung vom 10. Dezember 2004 über das militärische Kontrollwesen (VmK) | VmK | 2005-01-01 | 2005-01-01 ([AS 2004 5299](https://fedlex.data.admin.ch/eli/oc/2004/817)) |
