@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Bereiche
 
@@ -15,7 +15,7 @@
 | [FR](Freiburg/) | Freiburg | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/1%20Staat/">1</a> Staat - Volk - Behörden (3)<br>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (4)</details> |
 | [GL](Glarus/) | Glarus | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Glarus/I%20Verfassung%20und%20Rechte%20des%20Volkes/">I</a> Verfassung und Rechte des Volkes (1)<br>📂 <a href="Glarus/IV%20Kirche/">IV</a> Kirche – Schule – Kultur (1)<br>📂 <a href="Glarus/VI%20Finanzen/">VI</a> Finanzen – Regalien (1)</details> |
 | [LU](Luzern/) | Luzern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Luzern/Band%201%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">Band 1</a> Grundlagen und Organisation von Kanton und Gemeinden (1)</details> |
-| [NW](Nidwalden/) | Nidwalden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (1)</details> |
+| [NW](Nidwalden/) | Nidwalden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/3%20Bildung/">3</a> Bildung - Kultur (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (1)</details> |
 | [OW](Obwalden/) | Obwalden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Obwalden/2%20ZIVILRECHT%2C%20Vollstreckung/">2</a> ZIVILRECHT, Vollstreckung (2)</details> |
 | [SH](Schaffhausen/) | Schaffhausen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schaffhausen/1%20Staat/">1</a> Staat - Volk - Behörden (1)</details> |
 | [SZ](Schwyz/) | Schwyz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (1)<br>📂 <a href="Schwyz/4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/">4</a> Planungs- und Baurecht, Strassen, Wege, Gewässer (1)</details> |
