@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.742.140.313.64](0.742.140.313.64%20Staatsvertrag%20mit%20dem%20Grossherzogtum%20Baden%20betreffend%20die%20Verbindung%20der%20beiderseitigen%E2%80%A6%20%281875%29.md) | Staatsvertrag vom 21. Mai 1875 zwischen der Schweiz und dem Grossherzogtum Baden betreffend die Verbindung der beiderseitigen Eisenbahnen bei Schaffhausen und bei Stühlingen |  | 1875-12-28 | 1985-10-07 ([AS 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
 | [0.742.140.313.67](0.742.140.313.67%20Vereinbarung%20%C3%BCber%20die%20deutschen%20Eisenbahnstrecken%20auf%20Schweizer%20Gebiet%20%281953%29.md) | Vereinbarung vom 25. August 1953 über die deutschen Eisenbahnstrecken auf Schweizer Gebiet |  | 1953-09-01 | 1953-09-01 ([AS 1973 907](https://fedlex.data.admin.ch/eli/oc/1973/907_907_907)) |
 | [0.742.140.313.68](0.742.140.313.68%20Vereinbarung%20%C3%BCber%20die%20schweizerischen%20Eisenbahnstrecken%20auf%20deutschem%20Gebiet%20%281967%29.md) | Vereinbarung vom 25. April 1967 über die schweizerischen Eisenbahnstrecken auf deutschem Gebiet |  | 1967-05-01 | 1967-05-01 ([AS 1989 1159](https://fedlex.data.admin.ch/eli/oc/1989/1159_1159_1159)) |
 | [0.742.140.316.32](0.742.140.316.32%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20betreffend%20die%20Finanzierung%20des%20Ausbaues%E2%80%A6%20%28Buchs-Salzburg%29.md) | Abkommen vom 22. Juli 1957 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich betreffend die Finanzierung des Ausbaues der Arlberglinie (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([AS 1957 895](https://fedlex.data.admin.ch/eli/oc/1957/895_905_929)) |
