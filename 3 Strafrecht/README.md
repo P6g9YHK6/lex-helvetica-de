@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [31](31%20B%C3%BCrgerliches%20Strafrecht/) | Bürgerliches Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20B%C3%BCrgerliches%20Strafrecht/311%20Schweizerisches%20Strafgesetzbuch/">311</a> Schweizerisches Strafgesetzbuch (1)</details> |
+| [33](33%20Strafregister/) | Strafregister | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="33%20Strafregister/331%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md">331</a> Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister</details> |
 | [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="34%20Strafvollzug/341%20Bundesgesetz%20%C3%BCber%20die%20Leistungen%20des%20Bundes%20f%C3%BCr%20den%20Straf-%20und%20Massnahmenvollzug%20%28LSMG%29.md">341</a> Bundesgesetz vom 5. Oktober 1984 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug</details> |
 | [35](35%20Rechtshilfe/) | Rechtshilfe. Auslieferung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Rechtshilfe/354%20Polizeitransporte/">354</a> Polizeitransporte (1)</details> |
