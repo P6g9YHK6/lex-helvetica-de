@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [671.512](671.512%20Regierungsratsbeschluss%20%C3%BCber%20das%20Naturschutzgebiet%20Fleuben%20in%20Altst%C3%A4tten.md) | Regierungsratsbeschluss über das Naturschutzgebiet Fleuben in Altstätten |  | 1984-05-29 | 1984-05-29 |
 | [671.513](671.513%20Regierungsratsbeschluss%20%C3%BCber%20das%20Pflanzenschutzgebiet%20Hoher%20Kasten-Kamor-Schw%C3%A4mme-Chienberg.md) | Regierungsratsbeschluss über das Pflanzenschutzgebiet Hoher Kasten-Kamor-Schwämme-Chienberg |  | 1984-05-29 | 1984-05-29 |
 | [671.514](671.514%20Regierungsratsbeschluss%20%C3%BCber%20das%20Naturschutzgebiet%20D%C3%BCrrenmoos%20in%20Hemberg%20und%20St.Peterzell.md) | Regierungsratsbeschluss über das Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell |  | 1984-05-29 | 1984-05-29 |
+| [671.71](671.71%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Abgeltung%20%C3%B6kologischer%20Leistungen.md) | Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen |  | 2002-04-22 | 2002-04-22 |
