@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
+![Erlasse: 104](https://img.shields.io/badge/Erlasse-104-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (4)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (3)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (20)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (4)</details> |
 | [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (9)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
-| [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (1)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (4)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (3)</details> |
+| [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (1)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (4)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (4)</details> |
