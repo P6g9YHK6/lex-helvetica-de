@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
@@ -82,6 +82,7 @@
 | [711g](711g%20Verordnung%20zum%20Schutze%20des%20Tutensees%20und%20seiner%20Umgebung%20in%20der%20Gemeinde%20Menznau.md) | Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau |  | 1970-12-01 | 2003-07-01 |
 | [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2004-04-01 |
 | [712b](712b%20Verordnung%20zum%20Schutz%20der%20W%C3%A4ssermatten%20an%20der%20Rot%20in%20den%20Gemeinden%20Grossdietwil%2C%20Altb%C3%BCron%E2%80%A6.md) | Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau |  | 2002-01-01 | 2004-04-01 |
+| [712c](712c%20Verordnung%20zum%20Schutz%20der%20Moore.md) | Verordnung zum Schutz der Moore |  | 2005-04-01 | 2005-04-01 |
 | [712d](712d%20Verordnung%20zum%20Schutz%20des%20Mettlenmooses%20in%20der%20Gemeinde%20Eschenbach.md) | Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach |  | 2002-01-01 | 2002-01-01 |
 | [713a](713a%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20im%20Uffikoner-Buchser%20Moos.md) | Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos |  | 2004-04-01 | 2004-04-01 |
 | [713b](713b%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Hagimoos%20in%20den%20Gemeinden%20Kottwil%20und%20Mauensee.md) | Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee |  | 2004-04-01 | 2004-04-01 |
