@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [215.142](215.142%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Liegenschaftssch%C3%A4tzungen.md) | Verordnung über die Gebühren für Liegenschaftsschätzungen |  | 2003-01-01 | 2003-01-01 |
 | [215.21](215.21%20Gesetz%20betreffend%20Abl%C3%B6sung%20von%20Dienstbarkeiten.md) | Gesetz betreffend Ablösung von Dienstbarkeiten |  | 1900-06-21 | 1900-06-21 |
 | [215.23](215.23%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1912-01-03 | 1912-01-03 |
+| [215.31](215.31%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Verordnung über die amtliche Vermessung |  | 2005-02-26 | 2005-02-26 |
 | [215.313](215.313%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Grundbuchs%20mit%20elektronischer%20Datenverarbeitung%20%28EDV-Grundbuch%29.md) | Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung | EDV-Grundbuch | 1999-01-01 | 1999-01-01 |
+| [215.315](215.315%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Bezug%20von%20Ausz%C3%BCgen%E2%80%A6%20%28Geb%C3%BChrentarif%20des%20Vermessungsamtes%29.md) | Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der amtlichen Vermessung (Gebührentarif des Vermessungsamtes) |  | 2005-02-26 | 2005-02-26 |
 | [215.32](215.32%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Anlage%20des%20Grundbuches.md) | Verordnung über die Bereinigung der dinglichen Rechte und die Anlage des Grundbuches |  | 1951-12-18 | 1951-12-18 |
 | [215.35](215.35%20Gesetz%20%C3%BCber%20den%20Geb%C3%BChrentarif%20im%20Grundbuchwesen%20%28Grundbuchgeb%C3%BChrentarif%29.md) | Gesetz über den Gebührentarif im Grundbuchwesen | Grundbuchgebührentarif | 2003-01-01 | 2003-01-01 |

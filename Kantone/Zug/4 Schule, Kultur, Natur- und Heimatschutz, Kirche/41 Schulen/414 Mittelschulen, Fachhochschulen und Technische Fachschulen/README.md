@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.11](414.11%20Gesetz%20%C3%BCber%20die%20kantonalen%20Schulen.md) | Gesetz über die kantonalen Schulen |  | 2005-02-26 | 2005-02-26 |
 | [414.13](414.13%20Promotionsordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Promotionsordnung für die Kantonsschule Zug |  | 2005-01-21 | 2005-01-21 |
 | [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Kantonale Gymnasium Menzingen | PO LZG KSZ | 2004-08-01 | 2005-01-21 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
