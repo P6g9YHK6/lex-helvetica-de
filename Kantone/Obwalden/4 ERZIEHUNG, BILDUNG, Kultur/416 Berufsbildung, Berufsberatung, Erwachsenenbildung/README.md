@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [416.411](416.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kostgelder%20an%20der%20landwirtschaftlichen%20Schule%20in%20Giswil.md) | Ausführungsbestimmungen über die Kostgelder an der landwirtschaftlichen Schule in Giswil |  | 1992-11-01 | 1992-11-01 |
 | [416.51](416.51%20Verordnung%20%C3%BCber%20die%20hauswirtschaftliche%20Weiterbildung.md) | Verordnung über die hauswirtschaftliche Weiterbildung |  | 1995-08-01 | 1995-08-01 |
 | [416.511](416.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kurs-%20und%20Schulgelder%20an%20der%20hauswirtschaftlichen%20Fachschule.md) | Ausführungsbestimmungen über Kurs- und Schulgelder an der hauswirtschaftlichen Fachschule |  | 1995-01-01 | 1995-01-01 |
+| [416.71](416.71%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-09-19 | 2002-09-19 |
+| [416.711](416.711%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Berufsfachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Berufsfachschulvereinbarung |  | 2002-09-19 | 2002-09-19 |
 | [416.72](416.72%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 ([OW OGS 1971, 103 - LB XII, 290](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3213/pdf_file)) |
 | [416.721](416.721%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zur Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
 | [416.741](416.741%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20der%20Innerschweizer%20Kantone%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung der Innerschweizer Kantone über Spitalschulen |  | 1998-09-21 | 1998-09-21 |
