@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 143](https://img.shields.io/badge/Erlasse-143-A3261F)
+![Erlasse: 144](https://img.shields.io/badge/Erlasse-144-A3261F)
 
 ## Bereiche
 
@@ -82,6 +82,7 @@
 | [0.142.113.499](0.142.113.499%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%E2%80%A6%20%28mit%20Protokoll%20und%20Anlagen%29.md) | Abkommen vom 28. Oktober 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Protokoll und Anlagen) |  | 2000-03-01 | 2000-03-01 ([AS 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Briefwechsel%20mit%20Griechenland%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281992%29.md) | Briefwechsel vom 12. März 1992 zwischen der Schweiz und Griechenland über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einem ordnungsgemässen und ununterbrochenen Aufenthalt von fünf Jahren |  | 1992-07-01 | 1992-07-01 ([AS 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
+| [0.142.113.819](0.142.113.819%20Protokoll%20des%20guineisch-schweizerischen%20technischen%20Komitees%20betreffend%20R%C3%BCckkehr%E2%80%A6%20%282004%29.md) | Protokoll des guineisch-schweizerischen technischen Komitees vom 4. November 2004 betreffend Rückkehr und Wiedereingliederung guineische Staatsangehörige mit unbefugtem Aufenthalt in der Schweiz |  | 2004-11-04 | 2004-11-04 ([AS 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
 | [0.142.114.162](0.142.114.162%20Vereinbarung%20mit%20der%20Regierung%20der%20Besonderen%20Verwaltungsregion%20Hongkong%20der%20Volksrepublik%20China%E2%80%A6%20%282000%29.md) | Vereinbarung vom 31. März 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Besonderen Verwaltungsregion Hongkong der Volksrepublik China (HKSAR) über die gegenseitige Aufhebung der Visumpflicht |  | 2000-05-01 | 2000-05-01 ([AS 2001 145](https://fedlex.data.admin.ch/eli/oc/2001/37)) |
 | [0.142.114.169](0.142.114.169%20Abkommen%20mit%20der%20Regierung%20der%20besonderen%20Verwaltungsregion%20Hongkong%20der%20Volksrepublik%20China%E2%80%A6%20%282000%29.md) | Abkommen vom 31. März 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der besonderen Verwaltungsregion Hongkong der Volksrepublik China über die Rückübernahme von Personen mit unbefugten Aufenthalt (mit Anhang) |  | 2000-05-01 | 2000-05-01 ([AS 2001 457](https://fedlex.data.admin.ch/eli/oc/2001/91)) |
 | [0.142.114.182](0.142.114.182%20Notenaustausch%20mit%20Ungarn%20%C3%BCber%20die%20gegenseitige%20Aufhebungen%20der%20Visumpflicht%20%281990%29.md) | Notenaustausch vom 7. August 1990 zwischen der Schweiz und Ungarn über die gegenseitige Aufhebungen der Visumpflicht |  | 1990-08-22 | 2000-04-08 ([AS 2003 626](https://fedlex.data.admin.ch/eli/oc/2003/126)) |
