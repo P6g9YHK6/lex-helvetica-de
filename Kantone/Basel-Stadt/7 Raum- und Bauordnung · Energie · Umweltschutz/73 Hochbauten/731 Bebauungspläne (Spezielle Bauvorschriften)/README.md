@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [731.150.078](731.150.078%20Bebauungsplan%2078%20-%20Basel%20St.%20Alban-Vorstadt-Malzgasse-Lautengartenstrasse%20%28BP%2078%29.md) | Bebauungsplan 78: Basel St. Alban-Vorstadt / Malzgasse / Lautengartenstrasse | BP 78 | 1990-08-30 | 1990-08-30 |
 | [731.150.081](731.150.081%20Bebauungsplan%2081%20-%20Basel%20Els%C3%A4sserstrasse-M%C3%BClhauserstrasse-M%C3%BClhauserweglein-Wasserstrasse%20%28BP%2081%29.md) | Bebauungsplan 81: Basel Elsässerstrasse / Mülhauserstrasse / Mülhauserweglein / Wasserstrasse | BP 81 | 1990-08-30 | 1990-08-30 |
 | [731.150.084](731.150.084%20Bebauungsplan%2084%20-%20Basel%20Kohlenberggasse-Steinenbachg%C3%A4sslein-Steinenm%C3%BChlesteg%20%28%C3%B6stlich%2C%20BP%2084%29.md) | Bebauungsplan 84: Basel Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich) | BP 84 | 1990-08-30 | 1990-08-30 |
+| [731.150.085](731.150.085%20Bebauungsplan%2085%20-%20Basel%20Engelgasse-Angensteinerstrasse-Hardstrasse-Grellingerstrasse%20%28BP%2085%29.md) | Bebauungsplan 85: Basel Engelgasse / Angensteinerstrasse / Hardstrasse / Grellingerstrasse | BP 85 | 1990-08-30 | 1990-08-30 |
 | [731.150.094](731.150.094%20Bebauungsplan%2094%20-%20Basel%20Hinterer%20Jakobsberg%20%28Areal%20der%20Christoph%20Merian%E2%80%A6%20%28BP%2094%29.md) | Bebauungsplan 94: Basel Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Giornicostrasse / Seltisbergstrasse / Im Spitzacker | BP 94 | 1987-06-25 | 1987-06-25 |
 | [731.150.128](731.150.128%20Bebauungsplan%20128%20-%20Basel%20SNCF%20Eilgut-Bahnhof%20SBB%20Masterplan%2C%20Konzept%E2%80%A6%20%28BP%20128%29.md) | Bebauungsplan 128: Basel SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse | BP 128 | 1987-12-06 | 1987-12-06 |
 | [731.150.131](731.150.131%20Bebauungsplan%20131%20-%20Basel%20Gebiet%20zwischen%20Eisenbahnweg%20und%20Rheinufer%20im%20Abschnitt%E2%80%A6%20%28BP%20131%29.md) | Bebauungsplan 131: Basel Gebiet zwischen Eisenbahnweg und Rheinufer im Abschnitt zwischen der Eisenbahnbrücke und dem Naturschutzgebiet entlang der Grenzacherpromenade | BP 131 | 1988-04-20 | 1988-04-20 |
