@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [835.1](835.1%20Gesetz%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBG%29.md) | Gesetz über die familienergänzenden Tagesbetreuungseinrichtungen | FBG | 1997-01-01 | 1997-01-01 |
+| [835.11](835.11%20Reglement%20%C3%BCber%20die%20familienerg%C3%A4nzenden%20Tagesbetreuungseinrichtungen%20%28FBR%29.md) | Reglement über die familienergänzenden Tagesbetreuungseinrichtungen | FBR | 1997-01-01 | 1997-01-01 |
