@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [12](12%20Politische%20Rechte/) | Politische Rechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="12%20Politische%20Rechte/120.310%20Kantonsratsbeschluss%20%C3%BCber%20Anbegehrung%20einer%20Volksabstimmung%20%C3%BCber%20Bundesgesetze%20und%20Bundesbeschl%C3%BCsse%E2%80%A6.md">120.310</a> Kantonsratsbeschluss über Anbegehrung einer Volksabstimmung über Bundesgesetze und Bundesbeschlüsse von seiten des Kantons</details> |
+| [15](15%20Bezirke%20und%20Gemeinden/) | Bezirke und Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Bezirke%20und%20Gemeinden/150%20Allgemeines/">150</a> Allgemeines (1)</details> |
 | [16](16%20Kirche%20und%20Staat/) | Kirche und Staat | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="16%20Kirche%20und%20Staat/160.110%20%C3%9Cbereinkunft%20betreffend%20die%20Vereinigung%20des%20Kantons%20Schwyz%20mit%20dem%20Bistum%20Chur%20und%20die%20Verwaltung%E2%80%A6.md">160.110</a> Übereinkunft betreffend die Vereinigung des Kantons Schwyz mit dem Bistum Chur und die Verwaltung des Diözesanfonds<br>📄 <a href="16%20Kirche%20und%20Staat/160.110.1%20P%C3%A4pstliche%20Bulle%20betreffend%20die%20Vereinigung%20des%20Kantons%20Schwyz%20mit%20dem%20Bistum%20Chur.md">160.110.1</a> Päpstliche Bulle betreffend die Vereinigung des Kantons Schwyz mit dem Bistum Chur<br>📄 <a href="16%20Kirche%20und%20Staat/160.110.2%20Breve%20des%20Papstes%20Gregor%20XVI.%20betreffend%20Verleihung%20eines%20Freiplatzes%20im%20Collegium%20Germanicum%20in%20Rom%E2%80%A6.md">160.110.2</a> Breve des Papstes Gregor XVI. betreffend Verleihung eines Freiplatzes im Collegium Germanicum in Rom an den Kanton Schwyz</details> |
