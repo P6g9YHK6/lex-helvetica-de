@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [423.351.1](423.351.1%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-28 | 1830-10-28 |
 | [423.351.2](423.351.2%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-29 | 1830-10-29 |
 | [423.355.1](423.355.1%20Verteilung%20der%20Unkosten%20innerhalb%20des%20Bistums%20Basel.md) | Verteilung der Unkosten innerhalb des Bistums Basel |  | 1983-01-01 | 1983-01-01 |
+| [423.373.11](423.373.11%20Mitwirkung%20der%20St%C3%A4nde%20bei%20der%20Wahl%20des%20Di%C3%B6zesanbischofs.md) | Mitwirkung der Stände bei der Wahl des Diözesanbischofs |  | 1995-06-29 | 1995-06-29 |
 | [423.373.21](423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md) | Ausschlussrecht der Stände bei der Bischofswahl |  | 1830-10-20 | 1830-10-20 |
 | [423.373.23](423.373.23%20Beeidigung%20und%20Amtseinsetzung%20des%20Bischofs.md) | Beeidigung und Amtseinsetzung des Bischofs |  | 1830-10-20 | 1830-10-25 |
 | [423.375.1](423.375.1%20Verlegung%20der%20bisch%C3%B6flichen%20Wohnung.md) | Verlegung der bischöflichen Wohnung |  | 1921-05-13 | 1921-05-13 |
