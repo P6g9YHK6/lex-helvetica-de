@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Kirche/) | Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Aufsicht%20%C3%BCber%20Klosterverwaltungen/">410</a> Aufsicht über Klosterverwaltungen (1)</details> |
-| [42](42%20Erziehung/) | Erziehung | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/420%20Allgemeine%20Bestimmungen/">420</a> Allgemeine Bestimmungen (7)<br>📂 <a href="42%20Erziehung/421%20Volksschule/">421</a> Volksschule (13)<br>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (5)<br>📂 <a href="42%20Erziehung/427%20Hochschulen/">427</a> Hochschulen (5)</details> |
+| [42](42%20Erziehung/) | Erziehung | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/420%20Allgemeine%20Bestimmungen/">420</a> Allgemeine Bestimmungen (7)<br>📂 <a href="42%20Erziehung/421%20Volksschule/">421</a> Volksschule (14)<br>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (5)<br>📂 <a href="42%20Erziehung/427%20Hochschulen/">427</a> Hochschulen (5)</details> |
 | [43](43%20Berufsbildung/) | Berufsbildung | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Berufsbildung/430%20Allgemeine%20Berufsbildung/">430</a> Allgemeine Berufsbildung (11)<br>📂 <a href="43%20Berufsbildung/433%20Fortbildung%20Jugendlicher%20und%20Erwachsener/">433</a> Fortbildung Jugendlicher und Erwachsener (3)</details> |
 | [44](44%20F%C3%B6rderung%20Behinderter/) | Förderung Behinderter | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="44%20F%C3%B6rderung%20Behinderter/440.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Menschen%20mit%20Behinderungen%20%28Behindertengesetz%29.md">440.000</a> Gesetz über die Förderung von Menschen mit Behinderungen</details> |
 | [45](45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/) | Hilfsinstitutionen für Schulung und Ausbildung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.200%20Gesetz%20%C3%BCber%20Studiendarlehen%20und%20Stipendien%20des%20Kantons%20Graub%C3%BCnden%20%28Stipendiengesetz%29.md">450.200</a> Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden<br>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.210%20Vollziehungsverordnung%20zum%20kantonalen%20Stipendiengesetz.md">450.210</a> Vollziehungsverordnung zum kantonalen Stipendiengesetz<br>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.360%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20aus%20dem%20Christian-Schmid-Fonds.md">450.360</a> Reglement über die Ausrichtung von Beiträgen aus dem Christian-Schmid-Fonds</details> |
