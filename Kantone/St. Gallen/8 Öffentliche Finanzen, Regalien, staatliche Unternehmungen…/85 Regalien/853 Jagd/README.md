@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [853.152](853.152%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Thurgau%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Thurgau über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1968-09-07 | 1968-09-07 |
 | [853.153](853.153%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1970-12-24 | 1970-12-24 |
 | [853.154](853.154%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Appenzell%20A.Rh.%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Appenzell A.Rh. über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1971-01-23 | 1971-01-23 |
+| [853.155](853.155%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Anerkennung%20von%20Jagdkarten.md) | Gegenrechtserklärung gegenüber der Republik Österreich über die Anerkennung von Jagdkarten |  | 1977-04-01 | 1977-04-01 |
