@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [172.302](172.302%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Beglaubigungen%20durch%20die%20Staatskanzlei.md) | Verordnung über die Gebühren für Beglaubigungen durch die Staatskanzlei |  | 1998-08-01 | 1998-08-01 |
 | [172.500](172.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Binnenmarkt%20%28BGBM%29.md) | Einführungsgesetz zum Bundesgesetz über den Binnenmarkt (BGBM) |  | 1998-11-01 | 1998-11-01 |
 | [172.511](172.511%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen-15.%20M%C3%A4rz%E2%80%A6%20%28ViV%C3%B6B%29.md) | Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 / 15. März 2001 | ViVöB | 1996-05-21 | 1996-05-21 |
+| [172.601](172.601%20Vereinbarung%20betreffend%20die%20gemeinsamen%20Informatik-Strategieorgane%20von%20Kanton%20und%20Stadt%20Schaffhausen.md) | Vereinbarung betreffend die gemeinsamen Informatik-Strategieorgane von Kanton und Stadt Schaffhausen |  | 2001-07-01 | 2001-07-01 |
