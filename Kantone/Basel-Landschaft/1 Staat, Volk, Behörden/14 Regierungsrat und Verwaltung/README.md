@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,5 @@
 | [145](145%20Sicherheitsdirektion/) | Sicherheitsdirektion | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="145%20Sicherheitsdirektion/145.14%20Verordnung%20%C3%BCber%20Organisation%20und%20Aus%C3%BCbung%20der%20Schutzaufsicht.md">145.14</a> Verordnung über Organisation und Ausübung der Schutzaufsicht<br>📄 <a href="145%20Sicherheitsdirektion/145.52%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rsektionen%20und%20die%20Sektionschefs%20und%20die%20Sektionschefinnen.md">145.52</a> Verordnung über die Militärsektionen und die Sektionschefs und die Sektionschefinnen<br>📄 <a href="145%20Sicherheitsdirektion/145.91%20Reglement%20f%C3%BCr%20die%20Nomenklaturkommission%20f%C3%BCr%20die%20Erhebung%20und%20die%20Schreibweise%20der%20Lokalnamen%E2%80%A6%20%28GeoNAV%29.md">145.91</a> Reglement für die Nomenklaturkommission für die Erhebung und die Schreibweise der Lokalnamen des Kantons Basel-Landschaft</details> |
 | [146](146%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion/) | Bildungs-, Kultur- und Sportdirektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="146%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion/146.91%20Verordnung%20%C3%BCber%20die%20kantonale%20Bibliothekskommission.md">146.91</a> Verordnung über die kantonale Bibliothekskommission</details> |
 | [147](147%20Landeskanzlei/) | Landeskanzlei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="147%20Landeskanzlei/147.12%20Verordnung%20%C3%BCber%20die%20Besorgung%20und%20die%20Ben%C3%BCtzung%20des%20Staatsarchivs.md">147.12</a> Verordnung über die Besorgung und die Benützung des Staatsarchivs<br>📄 <a href="147%20Landeskanzlei/147.13%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20der%20Landratsr%C3%A4umlichkeiten%20%28VRG%29.md">147.13</a> Verordnung über die Benützung der Landratsräumlichkeiten</details> |
+| [148](148%20Internationale%20Vereinbarungen/) | Internationale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="148%20Internationale%20Vereinbarungen/148.12%20Vereinbarung%20zur%20Gr%C3%BCndung%20des%20Oberrheinrates.md">148.12</a> Vereinbarung zur Gründung des Oberrheinrates</details> |
 | [149](149%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="149%20Interkantonale%20Vereinbarungen/149.21%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md">149.21</a> Vereinbarung über die Konferenz der Kantonsregierungen<br>📄 <a href="149%20Interkantonale%20Vereinbarungen/149.71%20Reglement%20der%20Umweltschutzkommission%20Nordwestschweiz.md">149.71</a> Reglement der Umweltschutzkommission Nordwestschweiz</details> |
