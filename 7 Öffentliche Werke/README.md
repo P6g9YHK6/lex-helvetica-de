@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
+![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (9)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Verkehrswege/">725</a> Verkehrswege (8)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Kernenergie/">732</a> Kernenergie (3)<br>📂 <a href="73%20Energie/734%20Elektrische%20Anlagen/">734</a> Elektrische Anlagen (8)</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>53 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (10)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (12)<br>📂 <a href="74%20Verkehr/744%20Automobilunternehmen%20und%20Trolleybusunternehmen/">744</a> Automobilunternehmen und Trolleybusunternehmen (2)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (2)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (19)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (8)</details> |
-| [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (3)</details> |
+| [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (4)</details> |
