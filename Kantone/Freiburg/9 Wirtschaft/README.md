@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (3)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (2)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (3)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (1)<br>📂 <a href="94%20Handel/941%20Werbung/">941</a> Werbung (1)<br>📂 <a href="94%20Handel/942%20Preiskontrolle/">942</a> Preiskontrolle (1)<br>📂 <a href="94%20Handel/947%20Handel%20mit%20besonderen%20Waren/">947</a> Handel mit besonderen Waren (2)</details> |
-| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (3)<br>📂 <a href="95%20Dienstleistungsgewerbe/958%20Lotterien%2C%20Wetten%20und%20Spiele/">958</a> Lotterien, Wetten und Spiele (1)</details> |
+| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (4)<br>📂 <a href="95%20Dienstleistungsgewerbe/958%20Lotterien%2C%20Wetten%20und%20Spiele/">958</a> Lotterien, Wetten und Spiele (1)</details> |
 | [96](96%20Kreditinstitute/) | Kreditinstitute | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Kreditinstitute/961%20Kantonalbank/">961</a> Kantonalbank (1)</details> |
