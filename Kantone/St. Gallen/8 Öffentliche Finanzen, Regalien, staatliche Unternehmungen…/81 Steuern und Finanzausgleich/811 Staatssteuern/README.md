@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -29,4 +29,5 @@
 | [811.726](811.726%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20St.Gallen%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St.Gallen über die Steuerbefreiung von juristischen Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken und von Personalvorsorgeeinrichtungen |  | 1981-01-01 | 1981-01-01 |
 | [811.728](811.728%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Solothurn%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1991-01-01 | 1991-01-01 |
 | [811.729](811.729%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Schaffhausen%20und%20St.Gallen%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Schaffhausen und St.Gallen über die Steuerbefreiung von juristischen Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken |  | 1992-01-01 | 1992-01-01 |
+| [811.730](811.730%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Uri%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%20von%20Zuwendungen%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Uri und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1994-07-01 | 1994-07-01 |
 | [811.81](811.81%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20steuerliche%20Behandlung%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken |  | 1982-01-05 | 1982-01-05 |
