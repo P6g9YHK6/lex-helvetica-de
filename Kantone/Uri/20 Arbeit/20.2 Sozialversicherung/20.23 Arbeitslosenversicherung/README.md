@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [20.2315](20.2315%20Reglement%20f%C3%BCr%20die%20kantonale%20Arbeitslosenkasse%20Uri.md) | Reglement für die kantonale Arbeitslosenkasse Uri |  | 1983-12-29 | 1983-12-29 |
+| [20.2315](20.2315%20Reglement%20f%C3%BCr%20die%20kantonale%20Arbeitslosenkasse%20Uri.md) | Reglement für die kantonale Arbeitslosenkasse Uri |  | 1983-12-29 | 1984-01-01 |
