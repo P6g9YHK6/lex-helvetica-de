@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII C](VII%20C/) | Erlasse ohne SR-Nummer | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C/11%20Allgemeines/">VII C/11</a> Allgemeines (5)<br>📂 <a href="VII%20C/12%20Nationalstrassen/">VII C/12</a> Nationalstrassen (1)<br>📂 <a href="VII%20C/13%20Alpenp%C3%A4sse/">VII C/13</a> Alpenpässe (1)</details> |
+| [VII C](VII%20C/) | Erlasse ohne SR-Nummer | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C/11%20Allgemeines/">VII C/11</a> Allgemeines (6)<br>📂 <a href="VII%20C/12%20Nationalstrassen/">VII C/12</a> Nationalstrassen (1)<br>📂 <a href="VII%20C/13%20Alpenp%C3%A4sse/">VII C/13</a> Alpenpässe (1)</details> |

@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2001-05-06 |
 | [VII C/11/2](VII%20C-11-2%20Strassenverzeichnis%20Kantonsstrassen.md) | Strassenverzeichnis Kantonsstrassen |  | 1972-01-01 | 1972-01-01 |
 | [VII C/11/4](VII%20C-11-4%20Beschluss%20%C3%BCber%20die%20den%20Ortsgemeinden%20zustehenden%20Anteile%20an%20die%20Unterhaltskosten%E2%80%A6.md) | Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen |  | 1974-01-01 | 1974-01-01 |
 | [VII C/11/5](VII%20C-11-5%20Mehrjahres-Strassenbauprogramm%3B%20Gew%C3%A4hrung%20von%20Krediten%20f%C3%BCr%20die%20Jahre%202010%20bis%202019.md) | Mehrjahres-Strassenbauprogramm; Gewährung von Krediten für die Jahre 2010 bis 2019 |  | 1999-05-02 | 1999-05-02 |
