@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [850.1](850.1%20Gesetz%20%C3%BCber%20die%20Eingliederung%20und%20die%20Sozialhilfe.md) | Gesetz über die Eingliederung und die Sozialhilfe | GES | 2005-01-01 | 2005-01-01 |
 | [850.110](850.110%20Beschluss%20%C3%BCber%20die%20Betreuung%20von%20Personen%20aus%20dem%20Asylbereich%20im%20Kanton%20Wallis.md) | Beschluss über die Betreuung von Personen aus dem Asylbereich im Kanton Wallis |  | 2004-04-01 | 2004-04-01 |
 | [850.2](850.2%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6%20%28HarmG%29.md) | Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung | HarmG | 2005-01-01 | 2005-01-01 |
+| [850.200](850.200%20Reglement%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6.md) | Reglement über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung |  | 2005-01-01 | 2005-01-01 |
 | [850.4](850.4%20Jugendgesetz%20%28JG%29.md) | Jugendgesetz | JG | 2001-06-01 | 2001-06-01 |
 | [850.400](850.400%20Verordnung%20betreffend%20verschiedene%20Einrichtungen%20f%C3%BCr%20die%20Jugend%20%28VJ%29.md) | Verordnung betreffend verschiedene Einrichtungen für die Jugend | VJ | 2003-06-01 | 2003-06-01 |
 | [850.402](850.402%20Reglement%20betreffend%20verschiedene%20Einrichtungen%20f%C3%BCr%20die%20Jugend%20%28R%C3%BCvEJ%29.md) | Reglement betreffend verschiedene Einrichtungen für die Jugend | RüvEJ | 2001-06-01 | 2001-06-01 |
