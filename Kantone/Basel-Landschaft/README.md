@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/10%20Grundlagen/">10</a> Grundlagen (1)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/19%20Kirchen/">19</a> Kirchen (6)</details> |
-| [2](2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/) | Rechtspflege, Vollzugserlasse zu ZGB, OR | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/22%20Zivilprozess/">22</a> Zivilprozess (1)</details> |
+| [2](2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/) | Rechtspflege, Vollzugserlasse zu ZGB, OR | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/22%20Zivilprozess/">22</a> Zivilprozess (1)<br>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (1)</details> |
 | [3](3%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Finanzen/38%20Regalien%2C%20Konzessionen/">38</a> Regalien, Konzessionen (4)</details> |
 | [4](4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/) | Bau, Werke, Verkehr, Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/49%20Energie/">49</a> Energie (1)</details> |
 | [5](5%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Volkswirtschaft/56%20Handel/">56</a> Handel (1)</details> |
