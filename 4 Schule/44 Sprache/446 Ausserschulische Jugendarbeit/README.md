@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [446.11](446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Jugendarbeit%20%28Jugendf%C3%B6rderungsverordnung%2C%20JFV%29.md) | Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV) | JFV | 1991-01-01 | 2002-01-01 ([AS 2002 179](https://fedlex.data.admin.ch/eli/oc/2002/31)) |
+| [446.11](446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Jugendarbeit%20%28Jugendf%C3%B6rderungsverordnung%2C%20JFV%29.md) | Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV) | JFV | 1991-01-01 | 2004-01-01 ([AS 2003 3993](https://fedlex.data.admin.ch/eli/oc/2003/578)) |
