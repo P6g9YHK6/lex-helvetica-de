@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [892](892%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2005-02-01 | 2005-02-01 |
 | [893](893%20Reglement%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20Lungen-%20und%20Aidskranke.md) | Reglement über den Unterstützungsfonds für Lungen- und Aidskranke |  | 1997-01-01 | 1997-01-01 |
 | [894](894%20Heimfinanzierungsgesetz%20%28SEG%29.md) | Heimfinanzierungsgesetz | SEG | 2003-01-01 | 2003-07-01 |
 | [892b](892b%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20von%20Asylsuchenden%20%28KAsylV%29.md) | Verordnung über die Unterbringung und Betreuung von Asylsuchenden | KAsylV | 2001-01-01 | 2001-01-01 |
