@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [546.211](546.211%20Regierungsratsbeschluss%20betreffend%20das%20Auff%C3%BCllen%20und%20den%20Verkauf%20von%20Kleinballonen%20%281973%29.md) | Regierungsratsbeschluss betreffend das Auffüllen und den Verkauf von Kleinballonen |  | 1973-09-10 | 1973-09-10 |
 | [546.51](546.51%20Verordnung%20betreffend%20die%20Beitragspflicht%20der%20Feuerversicherungsgesellschaften.md) | Verordnung betreffend die Beitragspflicht der Feuerversicherungsgesellschaften |  | 1935-01-01 | 1935-01-01 |
