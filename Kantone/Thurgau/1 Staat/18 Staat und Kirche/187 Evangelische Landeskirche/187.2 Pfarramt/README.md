@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [187.222](187.222%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Weiterbildung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube |  | 2001-01-01 | 2001-01-01 |
 | [187.23](187.23%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verbindung%20von%20Kirche%20und%20Mission%20%281975%29.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Verbindung von Kirche und Mission |  | 1975-12-01 | 1975-12-01 |
 | [187.25](187.25%20Verordnung%20%C3%BCber%20die%20Amts%C3%BCbergabe%20bei%20Pfarrwechseln.md) | Verordnung über die Amtsübergabe bei Pfarrwechseln |  | 1980-01-01 | 1980-01-01 |
 | [187.261](187.261%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20Archivierung.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung |  | 1980-01-01 | 1980-01-01 |
