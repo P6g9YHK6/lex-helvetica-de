@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [466](466%20Reglement%20%C3%BCber%20die%20Diplomierung%20beim%20Schweizerischen%20Musikp%C3%A4dagogischen%20Verband%20in%20Luzern.md) | Reglement über die Diplomierung beim Schweizerischen Musikpädagogischen Verband in Luzern |  | 1999-06-30 | 1999-06-30 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 1993-12-01 |
+| [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2002-04-01 |
 | [821](821%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20des%20kantonalen%20Spitals%20Sursee-Wolhusen.md) | Reglement für die Aufsichtskommission des kantonalen Spitals Sursee-Wolhusen |  | 1999-07-01 | 1999-07-01 |
 | [826](826%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Luzerner%20H%C3%B6henklinik%20Montana.md) | Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana |  | 1986-10-01 | 1995-07-01 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |
