@@ -1,0 +1,11 @@
+# 📂 SZ 110: Bürgerrecht
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [110.112](110.112%20Regierungsratsbeschluss%20betreffend%20den%20Eid%20oder%20das%20Handgel%C3%BCbde%20der%20Neub%C3%BCrger.md) | Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der Neubürger |  | 1943-06-05 | 1943-06-05 |
