@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,9 @@
 | [851.511](851.511%20Regierungsratsbeschluss%20%C3%BCber%20die%20Abgabe%20von%20Arzneimitteln%20und%20die%20Durchf%C3%BChrung%20von%20Analysen%20durch%E2%80%A6.md) | Regierungsratsbeschluss über die Abgabe von Arzneimitteln und die Durchführung von Analysen durch Apotheken |  | 1994-07-01 | 1994-07-01 |
 | [851.714](851.714%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1982-10-01 | 1982-10-01 |
 | [851.715](851.715%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20zahn%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Union%20Schweizerischer%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der zahnärztlichen Leistungen für die Union Schweizerischer Krankenkassenverbände |  | 1991-07-01 | 1991-07-01 |
+| [851.716](851.716%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Physiotherapie.md) | Regierungsratsbeschluss über den Vertrag und Tarif über die Physiotherapie |  | 1998-01-01 | 1998-01-01 |
+| [851.717](851.717%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Chiropraktik.md) | Regierungsratsbeschluss über den Vertrag und Tarif über die Chiropraktik |  | 1998-01-01 | 1998-01-01 |
 | [851.720](851.720%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Vermietung%20von%20apparativen%20Atemhilfen.md) | Regierungsratsbeschluss über den Vertrag und Tarif über die Vermietung von apparativen Atemhilfen |  | 1982-01-01 | 1982-01-01 |
 | [851.721](851.721%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20f%C3%BCr%20H%C3%A4modialysen%2C%20Peritonealdialysen%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif für Hämodialysen, Peritonealdialysen und Nierentransplantationen |  | 1991-01-01 | 1991-01-01 |
+| [851.724](851.724%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20betreffend%20Taxpunktwert%20f%C3%BCr%20die%20Logop%C3%A4die.md) | Regierungsratsbeschluss über die Vereinbarung betreffend Taxpunktwert für die Logopädie |  | 1998-01-01 | 1998-01-01 |
+| [851.725](851.725%20Regierungsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20den%20f%C3%BCr%20den%20Schweizer%20Berufsverband%E2%80%A6.md) | Regierungsratsbeschluss über die Vereinbarung über den für den Schweizer Berufsverband der Krankenschwestern und Krankenpfleger in der spitalexternen Kranken- und Gesundheitspflege anwendbaren Taxpunktwert |  | 1998-01-01 | 1998-01-01 |
