@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
+| [126.375.31](126.375.31%20F%C3%BCrsprecherpraktikanten%20auf%20solothurnischen%20Amtsstellen.md) | Fürsprecherpraktikanten auf solothurnischen Amtsstellen |  | 1989-11-21 | 1989-11-21 |
 | [126.385.5](126.385.5%20Altersentlastung%20f%C3%BCr%20die%20dem%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Erwachsenenbildung%20unterstehenden%E2%80%A6.md) | Altersentlastung für die dem Gesetz über die Berufsbildung und die Erwachsenenbildung vom 1. Dezember 1985 unterstehenden Lehrkräfte |  | 1987-10-16 | 1987-10-16 |
