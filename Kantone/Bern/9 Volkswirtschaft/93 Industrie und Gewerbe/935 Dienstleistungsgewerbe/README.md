@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [935.1](935.1%20Gastgewerbe%20und%20Handel%20mit%20geistigen%20Getr%C3%A4nken/) | Gastgewerbe und Handel mit geistigen Getränken | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.1%20Gastgewerbe%20und%20Handel%20mit%20geistigen%20Getr%C3%A4nken/935.11%20Gastgewerbegesetz%20%28GGG%29.md">935.11</a> Gastgewerbegesetz<br>📄 <a href="935.1%20Gastgewerbe%20und%20Handel%20mit%20geistigen%20Getr%C3%A4nken/935.111%20Gastgewerbeverordnung%20%28GGV%29.md">935.111</a> Gastgewerbeverordnung</details> |
 | [935.2](935.2%20Fremdenverkehr%2C%20Tourismus/) | Fremdenverkehr, Tourismus | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.2%20Fremdenverkehr%2C%20Tourismus/935.221%20Bergf%C3%BChrerverordnung%20%28BergV%29.md">935.221</a> Bergführerverordnung</details> |
+| [935.5](935.5%20Geldspiele/) | Geldspiele | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.5%20Geldspiele/935.551%20Spielapparateverordnung%20%28SpV%29.md">935.551</a> Spielapparateverordnung</details> |
 | [935.9](935.9%20Weitere%20bewilligungspflichtige%20Gewerbe/) | Weitere bewilligungspflichtige Gewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.9%20Weitere%20bewilligungspflichtige%20Gewerbe/935.911.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20in%20den%20Bereichen%20Reisendengewerbe%20und%20Konsumkredit.md">935.911.1</a> Einführungsverordnung zur Bundesgesetzgebung in den Bereichen Reisendengewerbe und Konsumkredit<br>📄 <a href="935.9%20Weitere%20bewilligungspflichtige%20Gewerbe/935.976.1%20Verordnung%20%C3%BCber%20das%20Halten%20und%20F%C3%BChren%20von%20Taxis%20%28Taxiverordnung%29.md">935.976.1</a> Verordnung über das Halten und Führen von Taxis</details> |
