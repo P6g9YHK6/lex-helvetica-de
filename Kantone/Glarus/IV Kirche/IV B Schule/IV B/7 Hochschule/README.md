@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/71%20Fachhochschulen/">IV B/71</a> Fachhochschulen (1)</details> |
+| [IV B](IV%20B/) | Erlasse ohne SR-Nummer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B/71%20Fachhochschulen/">IV B/71</a> Fachhochschulen (2)</details> |
 
 ## Erlasse
 
