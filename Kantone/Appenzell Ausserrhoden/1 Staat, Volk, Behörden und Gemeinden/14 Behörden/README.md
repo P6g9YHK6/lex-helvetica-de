@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [142](142%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="142%20Regierungsrat%20und%20Verwaltung/142.2%20Angestellte/">142.2</a> Angestellte (1)</details> |
-| [145](145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/) | Behörden der Rechtspflege, Rechtsanwälte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/145.5%20Rechtsanw%C3%A4lte/">145.5</a> Rechtsanwälte (1)</details> |
+| [145](145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/) | Behörden der Rechtspflege, Rechtsanwälte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="145%20Beh%C3%B6rden%20der%20Rechtspflege%2C%20Rechtsanw%C3%A4lte/145.5%20Rechtsanw%C3%A4lte/">145.5</a> Rechtsanwälte (2)</details> |
