@@ -4,7 +4,7 @@ nr: "VIII B/1/4/2"
 title: "Verordnung über die Meldung und Bekämpfung invasiver gebietsfremder Organismen"
 short: "Neobiotaverordnung, NBV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.2"
-version_date: "2025-01-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2022-06-14"
 in_force_since: "2022-07-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Neobiotaverordnung, NBV)
 
-Vom 14.06.2022 (Stand 01.01.2025)
+Vom 14.06.2022 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -34,7 +34,7 @@ erlässt:
 
 ### Art. 2 Zuständigkeiten <a id="art-2"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie ist zuständig für:
+<sup>1</sup> Die Abteilung Umweltschutz ist zuständig für:
 
 - a. den Vollzug der Gesetzgebung über invasive gebietsfremde Organismen, soweit nicht eine andere Behörde als zuständig bezeichnet wird;
 - b. die Genehmigung von Bekämpfungs- und Unterhaltskonzepten;
@@ -202,8 +202,8 @@ erlässt:
 
 | Organismus | Umfang der Meldepflicht | Umfang der Unterhaltspflicht | Umfang der Bekämpfungspflicht |
 |---|---|---|---|
-| Rotwangenschmuckschildkröte[^art_a1_2_tiere-1] | Meldepflicht für Tierhalterinnen und Tierhalter | nur Bekämpfungspflicht | Bekämpfung durch von der Abteilung Umweltschutz und Energie beauftragte Fachpersonen in Biotopen und Gewässern |
-| Amerikanischer Ochsenfrosch[^art_a1_2_tiere-2] | keine Meldepflicht | nur Bekämpfungspflicht | Bekämpfung durch von der Abteilung Umweltschutz und Energie beauftragte Fachpersonen in Biotopen und Gewässern |
+| Rotwangenschmuckschildkröte[^art_a1_2_tiere-1] | Meldepflicht für Tierhalterinnen und Tierhalter | nur Bekämpfungspflicht | Bekämpfung durch von der Abteilung Umweltschutz beauftragte Fachpersonen in Biotopen und Gewässern |
+| Amerikanischer Ochsenfrosch[^art_a1_2_tiere-2] | keine Meldepflicht | nur Bekämpfungspflicht | Bekämpfung durch von der Abteilung Umweltschutz beauftragte Fachpersonen in Biotopen und Gewässern |
 | Invasive gebietsfremde Ameisen[^art_a1_2_tiere-3] | ganzes Kantonsgebiet | nur Bekämpfungspflicht | Bekämpfung mit Beizug von Fachpersonen |
 | Invasive gebietsfremde Plattwürmer[^art_a1_2_tiere-4] | ganzes Kantonsgebiet | nur Bekämpfungspflicht | Bekämpfung mit Beizug von Fachpersonen |
 
