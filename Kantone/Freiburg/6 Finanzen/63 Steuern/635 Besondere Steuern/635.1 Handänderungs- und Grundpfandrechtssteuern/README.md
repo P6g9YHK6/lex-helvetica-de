@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [635.1.1](635.1.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungs-%20und%20Grundpfandrechtssteuern%20%28HGStG%29.md) | Gesetz über die Handänderungs- und Grundpfandrechtssteuern | HGStG | 1997-01-01 | 1997-01-01 ([FR BL/AGS 1996 f 185 / d 187](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10069/pdf_file)) |
 | [635.1.112](635.1.112%20Verordnung%20%C3%BCber%20den%20Zinssatz%20f%C3%BCr%20die%20R%C3%BCckerstattung%20nicht%20geschuldeter%20Hand%C3%A4nderungs%E2%80%A6.md) | Verordnung über den Zinssatz für die Rückerstattung nicht geschuldeter Handänderungs- und Grundpfandrechtssteuern |  | 1997-01-01 | 1997-01-01 |
