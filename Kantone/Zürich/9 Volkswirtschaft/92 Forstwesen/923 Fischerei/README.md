@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [923.71](923.71%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md) | Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee |  | 1887-03-11 | 1887-03-11 |
 | [923.73](923.73%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.%20Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und St. Gallen über die Fischerei in den zürcherisch-sanktgallischen Grenzgewässern |  | 1946-05-01 | 1946-05-01 |
+| [923.74](923.74%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Zug%20%C3%BCber%20die%20Fischerei%20im%20z%C3%BCrcherisch-zugerischen%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und Zug über die Fischerei im zürcherisch-zugerischen Grenzabschnitt der Sihl |  | 1947-04-29 | 1947-04-29 |
