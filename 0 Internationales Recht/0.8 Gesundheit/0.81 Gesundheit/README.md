@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.811](0.811%20Medizinalpersonen/) | Medizinalpersonen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.811%20Medizinalpersonen/0.811.1%20%C3%84rzte%2C%20Zahn%C3%A4rzte%2C%20Apotheker%2C%20Tier%C3%A4rzte/">0.811.1</a> Ärzte, Zahnärzte, Apotheker, Tierärzte (6)</details> |
 | [0.812](0.812%20Therapeutische%20Substanzen/) | Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.812%20Therapeutische%20Substanzen/0.812.1%20Therapeutische%20Substanzen/">0.812.1</a> Therapeutische Substanzen (3)</details> |
-| [0.818](0.818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.1%20%C3%9Cbertragbare%20Krankheiten/">0.818.1</a> Übertragbare Krankheiten (2)<br>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.6%20Bestattungspolizei/">0.818.6</a> Bestattungspolizei (3)</details> |
+| [0.818](0.818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.1%20%C3%9Cbertragbare%20Krankheiten/">0.818.1</a> Übertragbare Krankheiten (2)<br>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.6%20Bestattungspolizei/">0.818.6</a> Bestattungspolizei (4)</details> |
