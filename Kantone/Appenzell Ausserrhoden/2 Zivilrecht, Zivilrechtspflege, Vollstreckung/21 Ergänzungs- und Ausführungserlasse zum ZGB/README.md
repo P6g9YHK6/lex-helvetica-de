@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [211](211%20Grunds%C3%A4tzliche%20Bestimmungen/) | Grundsätzliche Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="211%20Grunds%C3%A4tzliche%20Bestimmungen/211.1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches%20%28EG%20zum%20ZGB%29.md">211.1</a> Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches</details> |
 | [212](212%20Personen-%2C%20Familien-%20und%20Erbrecht/) | Personen-, Familien- und Erbrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="212%20Personen-%2C%20Familien-%20und%20Erbrecht/212.2%20Eherecht/">212.2</a> Eherecht (1)<br>📂 <a href="212%20Personen-%2C%20Familien-%20und%20Erbrecht/212.3%20Verwandtschaft/">212.3</a> Verwandtschaft (3)</details> |
-| [213](213%20Sachenrecht/) | Sachenrecht | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="213%20Sachenrecht/213.1%20Eigentum/">213.1</a> Eigentum (1)<br>📂 <a href="213%20Sachenrecht/213.2%20Beschr%C3%A4nkte%20dingliche%20Rechte/">213.2</a> Beschränkte dingliche Rechte (1)<br>📂 <a href="213%20Sachenrecht/213.3%20Grundbuch%20und%20Grundbuchvermessung/">213.3</a> Grundbuch und Grundbuchvermessung (3)</details> |
+| [213](213%20Sachenrecht/) | Sachenrecht | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="213%20Sachenrecht/213.1%20Eigentum/">213.1</a> Eigentum (2)<br>📂 <a href="213%20Sachenrecht/213.2%20Beschr%C3%A4nkte%20dingliche%20Rechte/">213.2</a> Beschränkte dingliche Rechte (1)<br>📂 <a href="213%20Sachenrecht/213.3%20Grundbuch%20und%20Grundbuchvermessung/">213.3</a> Grundbuch und Grundbuchvermessung (3)</details> |
