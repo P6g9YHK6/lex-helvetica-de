@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [916.0](916.0%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.0%20Allgemeine%20Bestimmungen/916.052%20Landwirtschaftliches%20Hilfsstoffbuch.md">916.052</a> Landwirtschaftliches Hilfsstoffbuch vom 5. Februar 1955</details> |
-| [916.1](916.1%20Pflanzenbau/) | Pflanzenbau | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.1%20Pflanzenbau/916.11%20Ackerbau/">916.11</a> Ackerbau (3)<br>📂 <a href="916.1%20Pflanzenbau/916.15%20Vermehrungsmaterial%20und%20Pflanzgut/">916.15</a> Vermehrungsmaterial und Pflanzgut (2)</details> |
+| [916.1](916.1%20Pflanzenbau/) | Pflanzenbau | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.1%20Pflanzenbau/916.11%20Ackerbau/">916.11</a> Ackerbau (3)<br>📂 <a href="916.1%20Pflanzenbau/916.12%20Gartenbau/">916.12</a> Gartenbau (1)<br>📂 <a href="916.1%20Pflanzenbau/916.15%20Vermehrungsmaterial%20und%20Pflanzgut/">916.15</a> Vermehrungsmaterial und Pflanzgut (2)</details> |
 | [916.3](916.3%20Tierwirtschaftliche%20Produktion/) | Tierwirtschaftliche Produktion | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="916.3%20Tierwirtschaftliche%20Produktion/916.30%20Allgemeine%20Bestimmungen/">916.30</a> Allgemeine Bestimmungen (1)<br>📂 <a href="916.3%20Tierwirtschaftliche%20Produktion/916.34%20Schlachtvieh%20und%20Fleisch%20und%20Gefl%C3%BCgel/">916.34</a> Schlachtvieh und Fleisch und Geflügel (3)<br>📂 <a href="916.3%20Tierwirtschaftliche%20Produktion/916.35%20Milch%2C%20Milchprodukte%2C%20Speise%C3%B6le%20und%20Speisefette/">916.35</a> Milch, Milchprodukte, Speiseöle und Speisefette (4)<br>📂 <a href="916.3%20Tierwirtschaftliche%20Produktion/916.36%20Wolle/">916.36</a> Wolle (1)</details> |
 | [916.4](916.4%20Bek%C3%A4mpfung%20von%20Tierseuchen/) | Bekämpfung von Tierseuchen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.4%20Bek%C3%A4mpfung%20von%20Tierseuchen/916.401%20Tierseuchenverordnung%20%28TSV%29.md">916.401</a> Tierseuchenverordnung vom 27. Juni 1995 (TSV)</details> |
