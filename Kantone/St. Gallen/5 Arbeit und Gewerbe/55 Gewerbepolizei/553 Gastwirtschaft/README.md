@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [553.1](553.1%20Gastwirtschaftsgesetz%20%28GWG%29.md) | Gastwirtschaftsgesetz | GWG | 1999-01-01 | 1999-01-01 |
+| [553.11](553.11%20Gastwirtschaftsverordnung%20%28GWV%29.md) | Gastwirtschaftsverordnung | GWV | 1999-09-01 | 1999-09-01 |
 | [553.151](553.151%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1960-11-04 | 1960-11-04 |
 | [553.152](553.152%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Wallis%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Wallis über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1964-06-27 | 1964-06-27 |
 | [553.153](553.153%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Fürstentum Liechtenstein über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1974-07-01 | 1974-07-01 |
