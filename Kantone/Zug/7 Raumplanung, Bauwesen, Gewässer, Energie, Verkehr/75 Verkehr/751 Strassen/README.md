@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [751.12](751.12%20Kantonsratsbeschluss%C3%BCber%20das%20Strassenbauprogramm%202004%20%E2%80%93%202011.md) | Kantonsratsbeschlussüber das Strassenbauprogramm 2004 – 2011 |  | 2004-03-06 | 2004-03-06 |
 | [751.141](751.141%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28V%20GSW%29.md) | Verordnung zum Gesetz über Strassen und Wege | V GSW | 1999-01-01 | 1999-01-01 |
 | [751.161](751.161%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Zug%2C%20vertreten%20durch%20die%20hohe%20Regierung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Zug, vertreten durch die hohe Regierung, und der Einwohner-Gemeinde Baar, vertreten durch den Einwohnerrat Baar, betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgass-Kanalisation, sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndamm-Kanalisation und Weiterführung der Dorf- und Bahndamm-Kanalisation in die Lorze |  | 1929-09-11 | 1929-09-11 |
 | [751.162](751.162%20Vertrag%20zwischen%20dem%20Kanton%20und%20der%20Einwohnergemeinde%20Zug%20%C3%BCber%20die%20Kanalisation%20in%20der%20Baarerstrasse.md) | Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse |  | 1954-11-12 | 1954-11-12 |
