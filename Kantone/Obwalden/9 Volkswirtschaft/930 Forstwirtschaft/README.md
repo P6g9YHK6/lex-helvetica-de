@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [930.411](930.411%20Reglement%20der%20Forstkommission.md) | Reglement der Forstkommission |  | 1878-04-24 | 1878-04-24 |
 | [930.511](930.511%20Regierungsratsbeschluss%20betreffend%20Instruktion%20f%C3%BCr%20die%20Vermarkung%20der%20Waldungen.md) | Regierungsratsbeschluss betreffend Instruktion für die Vermarkung der Waldungen |  | 1880-09-22 | 1880-09-22 |
 | [930.611](930.611%20Regierungsratsbeschluss%20%C3%BCber%20den%20Eid%20der%20Forstbeamten%20und%20Forstangestellten.md) | Regierungsratsbeschluss über den Eid der Forstbeamten und Forstangestellten |  | 1878-04-23 | 1878-04-23 |
+| [930.711](930.711%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Borkenk%C3%A4fergefahr%20in%20den%20Waldungen.md) | Regierungsratsbeschluss über die Bekämpfung der Borkenkäfergefahr in den Waldungen |  | 1948-02-26 | 1948-02-26 |
