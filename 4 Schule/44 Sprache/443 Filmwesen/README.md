@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [443.1](443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md) | Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG) | FiG | 2002-08-01 | 2002-08-01 ([AS 2002 1904](https://fedlex.data.admin.ch/eli/oc/2002/283)) |
 | [443.11](443.11%20Filmverordnung%20%28FiV%29.md) | Filmverordnung vom 3. Juli 2002 (FiV) | FiV | 2002-08-01 | 2002-08-01 ([AS 2002 1915](https://fedlex.data.admin.ch/eli/oc/2002/284)) |
-| [443.113.12](443.113.12%20Reglement%20des%20EDI%20zur%20Durchf%C3%BChrung%20der%20erfolgsabh%C3%A4ngigen%20Filmf%C3%B6rderung.md) | Reglement des EDI vom 13. Dezember 1996 zur Durchführung der erfolgsabhängigen Filmförderung |  | 1997-01-01 | 2002-08-01 ([AS 2002 2766](https://fedlex.data.admin.ch/eli/oc/2002/407)) |
+| [443.113](443.113%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Filmf%C3%B6rderung%20%28FiFV%29.md) | Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV) | FiFV | 2003-01-01 | 2003-01-01 ([AS 2003 305](https://fedlex.data.admin.ch/eli/oc/2003/59)) |
