@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.20](916.20%20Verordnung%20%C3%BCber%20Pflanzenschutz%20%28Pflanzenschutzverordnung%2C%20PSV%29.md) | Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV) | PSV | 2001-07-01 | 2004-01-01 ([AS 2003 4925](https://fedlex.data.admin.ch/eli/oc/2003/728)) |
+| [916.20](916.20%20Verordnung%20%C3%BCber%20Pflanzenschutz%20%28Pflanzenschutzverordnung%2C%20PSV%29.md) | Verordnung vom 28. Februar 2001 über Pflanzenschutz (Pflanzenschutzverordnung, PSV) | PSV | 2001-07-01 | 2004-04-01 ([AS 2004 1435](https://fedlex.data.admin.ch/eli/oc/2004/183)) |
 | [916.205.1](916.205.1%20Verordnung%20des%20EVD%20%C3%BCber%20die%20verbotenen%20Pflanzen.md) | Verordnung des EVD über die verbotenen Pflanzen |  | 2002-05-01 | 2002-05-01 ([AS 2002 1098](https://fedlex.data.admin.ch/eli/oc/2002/176)) |
 | [916.225](916.225%20Verordnung%20des%20EVD%20%C3%BCber%20Bundesbeitr%C3%A4ge%20an%20Abfindungen%20infolge%20beh%C3%B6rdlich%20angeordneter%E2%80%A6.md) | Verordnung des EVD vom 22. Januar 2001 über Bundesbeiträge an Abfindungen infolge behördlich angeordneter Pflanzenschutzmassnahmen im Landesinnern |  | 2001-02-01 | 2001-02-01 ([AS 2001 454](https://fedlex.data.admin.ch/eli/oc/2001/90)) |
