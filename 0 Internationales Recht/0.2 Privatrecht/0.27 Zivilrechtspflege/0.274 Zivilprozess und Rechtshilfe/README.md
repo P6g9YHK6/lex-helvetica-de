@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.274.181.368](0.274.181.368%20Notenaustausch%20mit%20Deutschland%20%C3%BCber%20die%20Vollstreckbarerkl%C3%A4rung%20von%20Kostenentscheidungen%20%281929%29.md) | Notenaustausch vom 24. Dezember 1929 zwischen der Schweiz und Deutschland über die Vollstreckbarerklärung von Kostenentscheidungen |  | 1930-01-01 | 1930-01-01 ([AS 45 627](https://fedlex.data.admin.ch/eli/oc/45/627_653_614)) |
 | [0.274.181.721](0.274.181.721%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20den%20direkten%20gerichtlichen%20Verkehr%20%281900%29.md) | Erklärung vom 29. November 1900 zwischen der Schweiz und Belgien betreffend den direkten gerichtlichen Verkehr |  | 1900-11-29 | 1900-11-29 ([AS 18 295](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20%C3%9Cbereinkunft%20mit%20Belgien%20betreffend%20die%20gegenseitige%20Bewilligung%20des%20Armenrechts%E2%80%A6%20%281886%29.md) | Übereinkunft vom 9. September 1886 zwischen der Schweiz und Belgien betreffend die gegenseitige Bewilligung des Armenrechts im Prozessverfahren |  | 1886-12-30 | 1886-12-30 ([AS 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
+| [0.274.183.431](0.274.183.431%20Briefwechsel-27.%20M%C3%A4rz%201972%20%C3%BCber%20die%20Anwendung%2C%20mit%20den%20Fidschi%2C%20des%20Abkommens%E2%80%A6%20%281972%29.md) | Briefwechsel vom 20. Oktober 1971/27. März 1972 über die Anwendung, zwischen der Schweiz und den Fidschi, des Abkommens vom 3. Dezember 1937 zwischen der Schweiz und Grossbritannien über Zivilprozessrecht |  | 1970-10-10 | 1970-10-10 ([AS 1972 795](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
 | [0.274.183.721](0.274.183.721%20%C3%9Cbereinkunft%20mit%20Griechenland%20%C3%BCber%20die%20Regelung%20der%20Rechtshilfe%20in%20Zivil-%20und%20Handelssachen%20%281934%29.md) | Übereinkunft vom 30. März 1934 zwischen der Schweiz und Griechenland über die Regelung der Rechtshilfe in Zivil- und Handelssachen |  | 1938-01-27 | 1938-01-27 ([AS 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
 | [0.274.184.721](0.274.184.721%20vom%2019.%20Mai-21.%20September%201965%20mit%20Kenia%20betreffend%20die%20Weitergeltung%E2%80%A6%20%281965%29.md) | vom 19. Mai/21. September 1965 zwischen der Schweiz und Kenia betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Kenia |  | 1965-09-21 | 1965-09-21 ([AS 1966 932](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
 | [0.274.185.671](0.274.185.671%20Notenaustausch%20mit%20Monaco%20%C3%BCber%20die%20Regelung%20der%20Fragen%20bez%C3%BCglich%20der%20Notifikation%20gerichtlicher%E2%80%A6%20%281961%29.md) | Notenaustausch vom 24. August/28. September 1961 zwischen der Schweiz und Monaco über die Regelung der Fragen bezüglich der Notifikation gerichtlicher und aussergerichtlicher Urkunden in Zivil- und Handelssachen |  | 1961-09-28 | 1961-09-28 ([AS 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
