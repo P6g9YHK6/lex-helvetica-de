@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2001-11-01 |
 | [772.430](772.430%20Verordnung%20betreffend%20Elektrizit%C3%A4tstarife.md) | Verordnung betreffend Elektrizitätstarife |  | 2004-02-22 | 2004-02-22 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
+| [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2005-01-23 |
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 1996-01-01 |
 | [772.800](772.800%20Verordnung%20betreffend%20die%20Abgabe%20von%20Trinkwasser.md) | Verordnung betreffend die Abgabe von Trinkwasser |  | 1996-03-21 | 1996-03-21 |
 | [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 1995-01-01 |
