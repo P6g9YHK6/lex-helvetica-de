@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
@@ -21,6 +21,7 @@
 | [439.17](439.17%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Fachschulvereinbarung%20%28FSV%29.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998 |  | 2000-09-01 | 2000-09-01 |
 | [439.18](439.18%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20interkantonalen%20Vereinbarung%E2%80%A6.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung vom 18. Februar 1993 über die Anerkennung von Ausbildungsabschlüssen |  | 1994-03-17 | 1994-03-17 |
 | [439.181.1](439.181.1%20Verwaltungsvereinbarung%20mit%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren über die Anerkennung von gymnasialen Maturitätsausweisen |  | 1995-01-16 | 1995-01-16 |
+| [439.181.10](439.181.10%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003 |  | 2004-08-01 | 2004-08-01 |
 | [439.181.2](439.181.2%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
 | [439.181.3](439.181.3%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20in%20bildender%20Kunst.md) | Reglement für die Anerkennung der Diplome in bildender Kunst |  | 1997-01-01 | 1997-01-01 |
 | [439.181.4](439.181.4%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
