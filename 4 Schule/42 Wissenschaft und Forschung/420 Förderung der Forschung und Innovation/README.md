@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [420.1](420.1%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20%28Forschungsgesetz%20%5BFG%5D%29.md) | Bundesgesetz über die Forschung (Forschungsgesetz [FG]) |  | 1984-01-01 | 2000-08-01 ([AS 2000 1858](https://fedlex.data.admin.ch/eli/oc/2000/286)) |
+| [420.1](420.1%20Bundesgesetz%20%C3%BCber%20die%20Forschung%20%28Forschungsgesetz%20%5BFG%5D%29.md) | Bundesgesetz über die Forschung (Forschungsgesetz [FG]) |  | 1984-01-01 | 2004-01-01 ([AS 2003 4265](https://fedlex.data.admin.ch/eli/oc/2003/634)) |
 | [420.11](420.11%20Verordnung%20zum%20Forschungsgesetz%20%28Forschungsverordnung%29.md) | Verordnung zum Forschungsgesetz (Forschungsverordnung) | Forschungsverordnung | 1985-07-01 | 2000-08-01 ([AS 2000 1861](https://fedlex.data.admin.ch/eli/oc/2000/287)) |
 | [420.123](420.123%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Beitr%C3%A4gen%20f%C3%BCr%20die%20internationale%20Zusammenarbeit%20in%20Bildung%E2%80%A6.md) | Verordnung vom 4. Juli 2001 über die Gewährung von Beiträgen für die internationale Zusammenarbeit in Bildung und Wissenschaft |  | 2001-08-01 | 2001-08-01 ([AS 2001 1818](https://fedlex.data.admin.ch/eli/oc/2001/280)) |
 | [420.31](420.31%20Verordnung%20%C3%BCber%20das%20Informationssystem%20ARAMIS%20betreffend%20Forschungs%E2%80%A6%20%28ARAMIS-Verordnung%29.md) | Verordnung vom 14. April 1999 über das Informationssystem ARAMIS betreffend Forschungs- und Entwicklungsprojekte des Bundes (ARAMIS-Verordnung) | ARAMIS | 1999-05-01 | 1999-05-01 ([AS 1999 1621](https://fedlex.data.admin.ch/eli/oc/1999/243)) |
