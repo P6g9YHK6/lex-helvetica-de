@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (3)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/12%20Organisation/">12</a> Organisation (8)</details> |
+| [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (3)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/12%20Organisation/">12</a> Organisation (9)</details> |
 | [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (4)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/22%20Zivilprozessrecht/">22</a> Zivilprozessrecht (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (3)</details> |
 | [3](3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/) | Strafrecht, Strafprozessordnung, Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/32%20Strafprozessrecht/">32</a> Strafprozessrecht (1)</details> |
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (16)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/43%20Kultur/">43</a> Kultur (4)</details> |
