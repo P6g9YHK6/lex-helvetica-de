@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [341](341%20Allgemeine%20Bestimmungen%20%C3%BCber%20den%20Strafvollzug/) | Allgemeine Bestimmungen über den Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="341%20Allgemeine%20Bestimmungen%20%C3%BCber%20den%20Strafvollzug/341.2%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md">341.2</a> Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen</details> |
 | [343](343%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/) | Schutzaufsicht und Entlassenenfürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="343%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/343.1%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht%20%C3%BCber%20entlassene%20Str%C3%A4flinge%20und%20die%20Entlassenenf%C3%BCrsorge.md">343.1</a> Verordnung über die Schutzaufsicht über entlassene Sträflinge und die Entlassenenfürsorge</details> |
