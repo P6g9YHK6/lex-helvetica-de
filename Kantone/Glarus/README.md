@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
+![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [V](V%20Schutz%20und%20Abwehr/) | Schutz und Abwehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20Schutz%20und%20Abwehr/V%20A%20Polizei/">V A</a> Polizei (6)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20D%20Sachversicherungen/">V D</a> Sachversicherungen (1)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (3)<br>📂 <a href="VI%20Finanzen/VI%20D%20Steuerabkommen/">VI D</a> Steuerabkommen (4)<br>📂 <a href="VI%20Finanzen/VI%20E%20Regalien/">VI E</a> Regalien (9)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
 | [VII](VII%20Raumplanung/) | Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20Raumplanung/VII%20A%20Raumplanung/">VII A</a> Raumplanung (1)<br>📂 <a href="VII%20Raumplanung/VII%20B%20Bauwesen/">VII B</a> Bauwesen (6)<br>📂 <a href="VII%20Raumplanung/VII%20C%20%C3%96ffentliche%20Werke/">VII C</a> Öffentliche Werke (6)<br>📂 <a href="VII%20Raumplanung/VII%20D%20Verkehr/">VII D</a> Verkehr (6)</details> |
-| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (7)<br>📂 <a href="VIII%20Gesundheit/VIII%20B%20Umweltschutz/">VIII B</a> Umweltschutz (2)<br>📂 <a href="VIII%20Gesundheit/VIII%20D%20Sozialversicherungen/">VIII D</a> Sozialversicherungen (1)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (1)</details> |
+| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (7)<br>📂 <a href="VIII%20Gesundheit/VIII%20B%20Umweltschutz/">VIII B</a> Umweltschutz (2)<br>📂 <a href="VIII%20Gesundheit/VIII%20D%20Sozialversicherungen/">VIII D</a> Sozialversicherungen (2)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (1)</details> |
