@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [60.2113](60.2113%20Veterin%C3%A4rreglement.md) | Veterinärreglement |  | 2001-01-01 | 2001-01-01 |
 | [60.2115](60.2115%20Reglement%20%C3%BCber%20die%20Schutzimpfung%20gegen%20den%20Rauschbrand.md) | Reglement über die Schutzimpfung gegen den Rauschbrand |  | 1991-03-01 | 1991-03-01 |
