@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/">914</a> Tierseuchen, Viehversicherung und Viehhandel (1)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (1)</details> |
 | [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (1)</details> |
