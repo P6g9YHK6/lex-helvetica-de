@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [451.12](451.12%20Verordnung%20%C3%BCber%20die%20elektronische%20Datenverarbeitung%20f%C3%BCr%20kriminalpolizeiliche%20Register.md) | Verordnung über die elektronische Datenverarbeitung für kriminalpolizeiliche Register |  | 1996-03-01 | 1996-03-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 1981-01-01 |
 | [451.2](451.2%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1976-10-20 | 1976-10-20 |
 | [451.21](451.21%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | 1977-06-01 |
+| [451.22](451.22%20Vollzugsverordnung%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1996-03-01 | 1996-03-01 |
 | [451.3](451.3%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Notrufzentrale.md) | Grossratsbeschluss über die kantonale Notrufzentrale |  | 1994-04-07 | 1994-04-07 |
