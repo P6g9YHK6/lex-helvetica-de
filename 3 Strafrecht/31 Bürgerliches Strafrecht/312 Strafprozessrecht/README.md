@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -15,7 +15,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [312.0](312.0%20Bundesgesetz%20%C3%BCber%20die%20Bundesstrafrechtspflege%20%28BStP%29.md) | Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege | BStP | 1935-01-01 | 2004-04-01 ([AS 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
-| [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide%20%28Mitteilungsverordnung%29%20%281999%29.md) | Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung) |  | 2000-01-01 | - |
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide.md) | Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide |  | 2005-01-01 | 2005-01-01 ([AS 2004 4865](https://fedlex.data.admin.ch/eli/oc/2004/729)) |
 | [312.4](312.4%20Bundesgesetz%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20%28TEVG%29.md) | Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG) | TEVG | 2004-08-01 | 2004-08-01 ([AS 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [312.5](312.5%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfegesetz%2C%20OHG%29.md) | Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) | OHG | 1993-01-01 | 2002-10-01 ([AS 2002 2997](https://fedlex.data.admin.ch/eli/oc/2002/431)) |
