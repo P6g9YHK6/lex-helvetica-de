@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -46,5 +46,6 @@
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
 | [416.353.290.2](416.353.290.2%20Einf%C3%BChrungskurse%20f%C3%BCr%20Lehrlinge.md) | Einführungskurse für Lehrlinge |  | 1989-08-01 | 1989-08-01 |
 | [416.353.451](416.353.451%20Vereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Vereinbarung über die Durchführung der gewerblich-industriellen Lehrabschlussprüfungen |  | 1990-01-01 | 1990-01-01 |
+| [416.353.453](416.353.453%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Kaufm%C3%A4nnischen%20Verband%20und%20den%20zust%C3%A4ndigen%20Kantonsbeh%C3%B6rden%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Kaufmännischen Verband und den zuständigen Kantonsbehörden über die Durchführung der Lehrabschlussprüfungen der Verkäuferinnen/Verkäufer und der Detailhandelsangestellten |  | 1995-01-01 | 1995-01-01 |
 | [416.353.622](416.353.622%20Informatikunterricht%20f%C3%BCr%20Lehrt%C3%B6chter%20und%20Lehrlinge.md) | Informatikunterricht für Lehrtöchter und Lehrlinge |  | 1985-04-18 | 1985-04-18 |
 | [416.355.2](416.355.2%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20und%20die%20Ferien%20der%20Praxislehrkr%C3%A4fte%20an%20der%20kantonalen%E2%80%A6.md) | Verordnung über die Arbeitszeit und die Ferien der Praxislehrkräfte an der kantonalen Uhrmacherschule Solothurn |  | 1994-08-01 | 1994-08-01 |
