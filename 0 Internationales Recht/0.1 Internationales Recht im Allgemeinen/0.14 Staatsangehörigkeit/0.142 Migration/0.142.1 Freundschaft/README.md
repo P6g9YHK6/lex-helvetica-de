@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -36,3 +36,4 @@
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
+| [0.142.117.632](0.142.117.632%20Niederlassungsabkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 13. Dezember 1930 zwischen der Schweiz und der Türkischen Republik (mit Unterzeichnungsprotokoll) |  | 1932-04-16 | 1932-04-16 ([AS 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
