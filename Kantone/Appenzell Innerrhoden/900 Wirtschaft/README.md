@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [923](923%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Fischerei/923.911%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern.md">923.911</a> Vereinbarung über die Fischerei in den Grenzgewässern</details> |
 | [935](935%20Dienstleistungen/) | Dienstleistungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="935%20Dienstleistungen/935.5%20Lotterien%2C%20Spiel%20und%20Wetten/">935.5</a> Lotterien, Spiel und Wetten (4)</details> |
 | [941](941%20Sprengstoffe%20und%20Eichwesen/) | Sprengstoffe und Eichwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="941%20Sprengstoffe%20und%20Eichwesen/941.210%20Verordnung%20%C3%BCber%20Mass%20und%20Gewicht%20f%C3%BCr%20den%20Kanton%20Appenzell%20I.%20Rh.md">941.210</a> Verordnung über Mass und Gewicht für den Kanton Appenzell I. Rh.</details> |
+| [942](942%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="942%20Konsumentenschutz/942.010%20Verordnung%20betreffend%20die%20Preiskontrolle%20und%20die%20Bekanntgabe%20von%20Preisen.md">942.010</a> Verordnung betreffend die Preiskontrolle und die Bekanntgabe von Preisen</details> |
