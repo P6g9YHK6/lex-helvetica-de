@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1989-08-01 |
+| [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1997-07-02 |
 | [414.115.1](414.115.1%20Gesetz%20%C3%BCber%20die%20Neuregelung%20des%20Bereichs%20Handelsschulen%20an%20den%20Kantonsschulen.md) | Gesetz über die Neuregelung des Bereichs Handelsschulen an den Kantonsschulen |  | 1996-08-01 | 1996-08-01 |
 | [414.116.1](414.116.1%20Ausbau%20der%20solothurnischen%20Mittelschulen.md) | Ausbau der solothurnischen Mittelschulen |  | 1967-07-02 | 1967-07-02 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
