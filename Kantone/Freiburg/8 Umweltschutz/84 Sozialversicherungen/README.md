@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [841](841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%E2%80%A6/) | Alters-, Hinterlassenen- und Invalidenversicherung und berufliche Vorsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%E2%80%A6/841.3%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6/">841.3</a> Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (1)</details> |
+| [841](841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%E2%80%A6/) | Alters-, Hinterlassenen- und Invalidenversicherung und berufliche Vorsorge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%E2%80%A6/841.3%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6/">841.3</a> Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (2)</details> |
 | [843](843%20Milit%C3%A4rversicherung/) | Militärversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="843%20Milit%C3%A4rversicherung/843.15%20Beschluss%20betreffend%20die%20Streitigkeiten%20bez%C3%BCglich%20der%20Milit%C3%A4rversicherung.md">843.15</a> Beschluss betreffend die Streitigkeiten bezüglich der Militärversicherung</details> |
