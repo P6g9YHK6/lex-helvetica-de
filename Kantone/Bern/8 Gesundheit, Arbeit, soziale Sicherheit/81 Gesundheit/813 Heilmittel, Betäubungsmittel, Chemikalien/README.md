@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [813.1](813.1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="813.1%20Allgemeines/813.133%20Verordnung%20%C3%BCber%20die%20Kantonale%20Kommission%20zur%20Bek%C3%A4mpfung%20des%20Suchtmittelmissbrauchs%20%28GSKV%29.md">813.133</a> Verordnung über die Kantonale Kommission zur Bekämpfung des Suchtmittelmissbrauchs</details> |
+| [813.1](813.1%20Allgemeines/) | Allgemeines | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="813.1%20Allgemeines/813.11%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%E2%80%A6.md">813.11</a> Gesetz über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung vom 3. Juni 1971 über die Kontrolle der Heilmittel<br>📄 <a href="813.1%20Allgemeines/813.111%20Dekret%20%C3%BCber%20die%20Herstellung%20von%20und%20den%20Grosshandel%20mit%20Arzneimitteln.md">813.111</a> Dekret über die Herstellung von und den Grosshandel mit Arzneimitteln<br>📄 <a href="813.1%20Allgemeines/813.133%20Verordnung%20%C3%BCber%20die%20Kantonale%20Kommission%20zur%20Bek%C3%A4mpfung%20des%20Suchtmittelmissbrauchs%20%28GSKV%29.md">813.133</a> Verordnung über die Kantonale Kommission zur Bekämpfung des Suchtmittelmissbrauchs</details> |
