@@ -3,37 +3,55 @@ canton: "LU"
 nr: "547"
 title: "Vollziehungsverordnung zum Gesetz über die Schulzahnpflege"
 link: "https://www.lexfind.ch/fe/de/tol/9850"
-version_date: "2001-01-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-Vollziehungsverordnung zum Gesetz über die Schulzahnpflege
+# Vollziehungsverordnung zum Gesetz über die Schulzahnpflege
 
-\* vom 14. Februar 1947
+vom 14. Februar 1947<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-in Hinsicht auf § 9 des Gesetzes über die Schulzahnpflege vom 15. Mai 194 6 ,
-
-<sup>1</sup>
+in Hinsicht auf § 9 des Gesetzes über die Schulzahnpflege vom 15. Mai 194 6<sup>1</sup>   ,
 
 auf den Vorschlag des Erziehungsdepartementes,
 
 beschliesst:
 
-<sup>2</sup>
+## § 1 Vertrag <sup>2</sup> <a id="art-1"></a>
 
-# § 1 Vertrag <a id="art-1"></a>
-
-<sup>1</sup> Wird nicht ein Schulzahnarzt im Hauptamte gewählt, so schliesst der Gemeinderat der Einwohnergemeinde, bei Zusammenschluss mehrerer Gemeinden der als gemeinsamer Vertreter bezeichnete Gemeinderat, mit einem oder mehreren als Schulzahnärzte wählbaren Zahnärzten einen Arbeitsvertrag nach dem Tarifsystem ab, der dem Gesundheits- und Sozialdepartement<sup>3</sup>  zur Genehmigung zu unterbreiten und von dem ihm ein Doppel zu übermachen ist. Der Regierungsrat stellt einen Normalvertrag auf (Anlage I<sup>4</sup>) .
+<sup>1</sup> Wird nicht ein Schulzahnarzt im Hauptamte gewählt, so schliesst der Gemeinderat der Einwohnergemeinde, bei Zusammenschluss mehrerer Gemeinden der als gemeinsamer Vertreter bezeichnete Gemeinderat, mit einem oder mehreren als Schulzahnärzte wählbaren Zahnärzten einen Arbeitsvertrag nach dem Tarifsystem ab, der dem Gesundheits- und Sozialdepartement <sup>3</sup>    zur Genehmigung zu unterbreiten und von dem ihm ein Doppel zu übermachen ist. Der Regierungsrat stellt einen Normalvertrag auf (Anlage I) <sup>4</sup>   .
 
 <sup>2</sup> Bei Anstellung eines oder mehrerer Zahnärzte im Hauptamte bedarf der Anstellungsvertrag ebenfalls der Genehmigung durch das Gesundheits- und Sozialdepartement.
 
 ## § 2 Organisationsreglement <a id="art-2"></a>
 
-Die Gemeinderäte erlassen für die Organisation und Durchführung des Schulzahnpflegedienstes ein Reglement, das dem Gesundheits- und ). Werden in einem Kreise mehrere Schulzahnärzte im Nebenamte gewählt, so ist einer derselben als leitender Schulzahnarzt zu bestimmen, dem ausser der Behandlung eines Teiles der Schüler die Untersuchung aller Schüler des Kreises und alle Massnahmen ausser der Behandlung obliegen.
+Die Gemeinderäte erlassen für die Organisation und Durchführung des Schulzahnpflegedienstes ein Reglement, das dem Gesundheits- und Sozialdepartement zur Genehmigung zu unterbreiten ist (§ 9 des Gesetzes <sup>5</sup>   ).
+
+## § 3 Lokale und Einrichtungen <a id="art-3"></a>
+
+Die Gemeinden haben die für die Durchführung der Schulzahnpflege notwendigen Lokale zu stellen. Soweit nicht der gewählte Schulzahnarzt seine eigene stationäre oder ambulante Einrichtung zur Verfügung stellt, haben die Gemeinden die erforderlichen Einrichtungen zu beschaffen. Die Einrichtung soll den zeitgemässen und hygienischen Anforderungen entsprechen.
+
+## § 4 Zahnbürstendepot <a id="art-4"></a>
+
+Die Gemeinden haben für ein Zahnbürsten- und Zahnreinigungsmitteldepot zu sorgen.
+
+## § 5 Pflichten des Schulzahnarztes <a id="art-5"></a>
+
+Der Schulzahnarzt hat alle ihm nach Gesetz, Verordnung, Vertrag und Weisungen obliegenden Pflichten zu erfüllen und die ihm übertragenen Arbeiten sachgemäss und gewissenhaft auszuführen. Er hat insbesondere folgende Pflichten:
+
+a.    er untersucht alljährlich einmal alle im primar- und sekundarschulpflichtigen Alter stehenden Schüler seines Kreises, inbegriffen die Schüler an der Kantonsschule und an den Mittelschulen. Besonders kariesanfällige Kinder können zu einer Zwischenkontrolle aufgeboten werden;<sup>6</sup>
+
+b.   er trifft alle notwendigen vorbeugenden Massnahmen für die Gesunderhaltung der Zähne, unterrichtet die Lehrerschaft und die Schüler periodisch über die Zahnpflege, insbesondere die Zahnreinigung, und übergibt ihnen das bezügliche Merkblatt;
+
+c.    er behandelt alle behandlungsbedürftigen Gebisse nach den in den Richtlinien der Zentralstelle für soziale Schul- und Volkszahnpflege herausgegebenen Behandlungsgrundsätzen und nach den Weisungen des Vertrauenszahnarztes oder des kantonalen Schulzahnarztes, die vom Gesundheits- und Sozialdepartement zu genehmigen sind.
+
+## § 6 Pflichtenteilung bei mehreren Schulzahnärzten <a id="art-6"></a>
+
+<sup>1</sup> Werden in einem Kreise mehrere Schulzahnärzte im Nebenamte gewählt, so ist einer derselben als leitender Schulzahnarzt zu bestimmen, dem ausser der Behandlung eines Teiles der Schüler die Untersuchung aller Schüler des Kreises und alle Massnahmen ausser der Behandlung obliegen.
 
 <sup>2</sup> Die Pflichten der andern Schulzahnärzte beschränken sich in diesem Falle auf die Behandlung der ihnen zugewiesenen Schüler, die Aufstellung der bezüglichen Kostenvoranschläge und überhaupt auf die mit der Behandlung direkt im Zusammenhang stehenden Verrichtungen.
 
@@ -49,13 +67,17 @@ Die Gemeinderäte erlassen für die Organisation und Durchführung des Schulzahn
 
 <sup>1</sup> Für jeden Schüler ist ein besonderes zahnärztliches Kontrollheft (Zahnbüchlein) zu führen, das vom Gesundheits- und Sozialdepartement aufgestellt wird. Darin sind die Befunde des Untersuchs und die Behandlung einzutragen. Das Kontrollheft ist vom Schulzahnarzt aufzubewahren und einem allfälligen Nachfolger zu übergeben.
 
-<sup>2</sup> Bei Wegzug eines Schülers wird das Zahnbüchlein zusammen mit dem Schulzeugnis der Lehrperson des neuen Schulortes zuhanden des neuen Schulzahnarztes und bei Wegzug ausser Kanton dem Bildungsdepartement<sup>7</sup>  zur Weiterleitung übermacht.
+<sup>2</sup> Bei Wegzug eines Schülers wird das Zahnbüchlein zusammen mit dem Schulzeugnis der Lehrperson des neuen Schulortes zuhanden des neuen Schulzahnarztes und bei Wegzug ausser Kanton dem Bildungs- und Kulturdepartement <sup>7</sup>    zur Weiterleitung übermacht.
 
 ## § 9 Erklärung der Eltern <a id="art-9"></a>
 
 <sup>1</sup> Die Eltern sind vom Schulzahnarzt über den Zustand der Zähne ihrer Kinder durch das Kontrollheft zu benachrichtigen. Sie haben im Kontrollheft zu erklären, ob sie ihre Kinder vom Schulzahnarzt oder von einem privaten Zahnarzt behandeln lassen wollen. Im letztern Falle haben die Eltern alle Behandlungskosten selbst zu übernehmen.
 
-<sup>2</sup> Den Eltern, die ihre Kinder durch den Privatzahnarzt behandeln lassen wollen, wird für diese Behandlung eine Frist von vier Monaten eingeräumt. In diesem Falle ist das Zahnbüchlein den Schülern zuhanden des Privatzahnarztes auszuhändigen. Dieser hat im Zahnbüchlein die vorgenommene Behandlung zu bestätigen. Nach Ablauf von vier Monaten hat der Klassenlehrer zu kontrollieren, ob die Behandlung im Zahnbüchlein eingetragen ist. Wird diese Bestätigung nicht beigebracht, so hat eine Mahnung an die Eltern mit eingeschriebenem Brief unter Hinweis auf die Strafbestimmungen des § 7 des Schulzahnpflegegesetzes durch die Aufsichtsbehörde zu erfolgen<sup>9</sup>. Nach der Feststellung des Zustandes der Zähne macht der behandelnde Schulzahnarzt im Kontrollheft einen Kostenvoranschlag für die Behandlung. Er übermacht das Kontrollheft dem Gemeinderat, der anhand der Steuerregister feststellt, wie gross der Mindestanteil der Eltern ist.
+<sup>2</sup> Den Eltern, die ihre Kinder durch den Privatzahnarzt behandeln lassen wollen, wird für diese Behandlung eine Frist von vier Monaten eingeräumt. In diesem Falle ist das Zahnbüchlein den Schülern zuhanden des Privatzahnarztes auszuhändigen. Dieser hat im Zahnbüchlein die vorgenommene Behandlung zu bestätigen. Nach Ablauf von vier Monaten hat der Klassenlehrer zu kontrollieren, ob die Behandlung im Zahnbüchlein eingetragen ist. Wird diese Bestätigung nicht beigebracht, so hat eine Mahnung an die Eltern mit eingeschriebenem Brief unter Hinweis auf die Strafbestimmungen des § 7 des Schulzahnpflegegesetzes <sup>8</sup> durch die Aufsichtsbehörde zu erfolgen.<sup>9</sup>
+
+## § 10 Kostenvoranschlag <a id="art-10"></a>
+
+<sup>1</sup> Nach der Feststellung des Zustandes der Zähne macht der behandelnde Schulzahnarzt im Kontrollheft einen Kostenvoranschlag für die Behandlung. Er übermacht das Kontrollheft dem Gemeinderat, der anhand der Steuerregister feststellt, wie gross der Mindestanteil der Eltern ist.
 
 <sup>2</sup> In einem besondern Schreiben werden die Eltern vom Gemeinderat aufgefordert, innert 8 Tagen schriftlich zu erklären, ob sie die Kosten ganz übernehmen wollen oder in welchem Masse, wobei sie auf den Mindestkostenanteil hinzuweisen sind. Das Kontrollheft ist gleichzeitig mit dieser Aufforderung durch den Gemeinderat den Eltern zuzustellen.
 
@@ -87,13 +109,13 @@ c.    Zahnregulierungen;
 
 d.   Goldarbeiten.
 
-Die Gemeinderäte sind berechtigt, die Arbeit der Schulzahnärzte durch einen Sachverständigen nachprüfen zu lassen. Der Schulzahnarzt haftet persönlich für Schäden, die durch Nachlässigkeit oder fehlerhafte Arbeit entstanden sind.
+<sup>4</sup> Die Gemeinderäte sind berechtigt, die Arbeit der Schulzahnärzte durch einen Sachverständigen nachprüfen zu lassen. Der Schulzahnarzt haftet persönlich für Schäden, die durch Nachlässigkeit oder fehlerhafte Arbeit entstanden sind.
 
 ## § 14<sup>12</sup> Kostenverteilung <a id="art-14"></a>
 
 <sup>1</sup> Die Kosten des Untersuchs und der vorbeugenden Massnahmen sowie die Verwaltungskosten fallen zu Lasten der Gemeinde.
 
-<sup>2</sup> Die Kosten der Behandlung tragen die Eltern der behandelten Kinder. Der Gemeinderat kann sie entsprechend der finanziellen Leistungsfähigkeit der Eltern ganz oder teilweise zu Lasten der Gemeinde übernehmen. Gegen den Entscheid des Gemeinderates kann innert 20 Tagen an den Regierungsrat rekurriert<sup>13</sup>  werden.
+<sup>2</sup> Die Kosten der Behandlung tragen die Eltern der behandelten Kinder. Der Gemeinderat kann sie entsprechend der finanziellen Leistungsfähigkeit der Eltern ganz oder teilweise zu Lasten der Gemeinde übernehmen. Gegen den Entscheid des Gemeinderates kann innert 20 Tagen an den Regierungsrat rekurriert<sup>13</sup>    werden.
 
 ## § 15<sup>14</sup> <a id="art-15"></a>
 
@@ -111,15 +133,15 @@ Die Schulzahnärzte erstatten alljährlich dem Gesundheits- und Sozialdepartemen
 
 <sup>4</sup> An den Sitzungen der Schulpflegen, an denen schulzahnärztliche Fragen behandelt werden, und an allen Sitzungen der Schulzahnpflegekommissionen nehmen die Schulzahnärzte und Vertreter der Lehrerschaft mit beratender Stimme teil.
 
-## § 18 Kantonaler Schulzahnarzt und kantonale Schulzahnpflegekommission <a id="art-18"></a>
-
-<sup>15</sup>
+## § 18 Kantonaler Schulzahnarzt und kantonale Schulzahnpflegekommission<sup>15</sup> <a id="art-18"></a>
 
 <sup>1</sup> Der vom Gesundheits- und Sozialdepartement ernannte Vertrauenszahnarzt oder der vom Regierungsrat gewählte kantonale Schulzahnarzt beaufsichtigt den schulzahnärztlichen Dienst des Kantons nach den Weisungen des Departementes oder nach einem vom Regierungsrate zu erlassenden Reglement.
 
 <sup>2</sup> Er erlässt insbesondere die vom Gesundheits- und Sozialdepartement zu genehmigenden Weisungen an die Schulzahnärzte, kontrolliert periodisch die von den Schulzahnärzten behandelten Gebisse, begutachtet die von den Gemeinden gestellten Abrechnungen und die an das Gesundheits- und Sozialdepartement gerichteten Beschwerden.
 
-Der Regierungsrat bestellt eine kantonale Schulzahnpflegekommission zur Bearbeitung von Fragen der Schulzahnpflege und von Verbesserungsvorschlägen.<sup>15</sup> § 19<sup>16</sup> Beschwerde
+<sup>3</sup> Der Regierungsrat bestellt eine kantonale Schulzahnpflegekommission zur Bearbeitung von Fragen der Schulzahnpflege und von Verbesserungsvorschlägen.<sup>15</sup>
+
+## § 19<sup>16</sup> Beschwerde <a id="art-19"></a>
 
 Das Gesundheits- und Sozialdepartement entscheidet Beschwerden über die Durchführung des Gesetzes und der Verordnung, soweit nichts anderes bestimmt ist.
 
@@ -131,41 +153,47 @@ Die in dieser Verordnung vorgesehenen Formulare sind durch die Lehrer beim kanto
 
 <sup>1</sup> Diese Verordnung tritt am 1. April 1947 in Kraft und ist zu veröffentlichen.
 
-<sup>2</sup> Gemeinden, die nicht in der Lage sind, den schulzahnärztlichen Dienst auf Beginn des Schuljahres 1947/48 einzuführen, haben gemäss § 10 des Gesetzes<sup>17</sup>  beim Regierungsrat ein begründetes Gesuch zu stellen. * V XIV 24. Die Bestimmungen dieser Vollziehungsverordnung sind zum Teil überholt.
+<sup>2</sup> Gemeinden, die nicht in der Lage sind, den schulzahnärztlichen Dienst auf Beginn des Schuljahres 1947/48 einzuführen, haben gemäss § 10 des Gesetzes<sup>17</sup>    beim Regierungsrat ein begründetes Gesuch zu stellen. Luzern, 14. Februar 1947
 
-SRL Nr. 546
+Im Namen des Regierungsrates
 
-<sup>2</sup> Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+Der Schultheiss: Frey
 
-<sup>3</sup> Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001, wurde in den §§ 1, 2, 5, 8 und 1 <sup>6–19</sup> die Bezeichnung «Gemeinde- und Sanitätsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+Der Staatsschreiber: Düring * V XIV 24. Die Bestimmungen dieser Vollziehungsverordnung sind zum Teil überholt.
 
-<sup>4</sup> V XIV 33
+1 SRL Nr. 546
 
-<sup>5</sup> SRL Nr. 546
+2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 
-<sup>6</sup> Fassung gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718).
+3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001, wurde in den §§ 1, 2, 5, 8 und 1 <sup>6–19</sup> die Bezeichnung «Gemeinde- und Sanitätsdepartement» durch«Gesundheits- und Sozialdepartement» ersetzt.
 
-<sup>7</sup> Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001, wurde die Bezeichnung «Erziehungsdepartement» durch «Bildungsdepartement» ersetzt.
+4 V XIV 33
 
-<sup>8</sup> SRL Nr. 546
+5 SRL Nr. 546
 
-<sup>9</sup> Fassung gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718).
+6 Fassung gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718).
 
-<sup>10</sup> Dieser Tarif wurde durch den Tarif für die Zahnbehandlung der Schüler durch die Schulzahnärzte (SRL Nr. 548) ersetzt.
+7 Departementsbezeichnung gemäss Organisationsgesetz vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-<sup>11</sup> Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
+8 SRL Nr. 546
 
-<sup>12</sup> Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
+9 Fassung gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718).
 
-<sup>13</sup> Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «rekurriert» überholt; neue Bezeichnung: «kann Verwaltungsbeschwerde erhoben werden».
+10 Dieser Tarif wurde durch den Tarif für die Zahnbehandlung der Schüler durch die Schulzahnärzte (SRL Nr. 548) ersetzt.
 
-<sup>14</sup> Aufgehoben durch Änderung vom 20. September 1988, in Kraft seit dem 20. September 1988 (G 1988 153).
+11 Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
 
-<sup>15</sup> Gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718), wurde die Marginalie ergänzt sowie Absatz 3 eingefügt.
+12 Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
 
-<sup>16</sup> Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
+13 Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «rekurriert» überholt; neue Bezeichnung: «kann Verwaltungsbeschwerde erhoben werden».
 
-<sup>17</sup> SRL Nr. 546 Tabelle der Änderungen der Vollziehungsverordnung zum Gesetz über die Schulzahnpflege vom 14. Februar 1947 (V XIV 24)
+14 Aufgehoben durch Änderung vom 20. September 1988, in Kraft seit dem 20. September 1988 (G 1988 153).
+
+15 Gemäss Änderung vom 26. Juni 1958, in Kraft seit dem 1. Juli 1958 (V XV 718), wurde die Marginalie ergänzt sowie Absatz 3 eingefügt.
+
+16 Fassung gemäss Änderung vom 28. Juni 1956, in Kraft seit dem 1. Januar 1956 (V XV 270).
+
+17 SRL Nr. 546 Tabelle der Änderungen der Vollziehungsverordnung zum Gesetz über die Schulzahnpflege vom 14. Februar 1947 (V XIV 24)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -179,13 +207,3 @@ SRL Nr. 546
 | 4.  V über die Abänderung der VV zum G über die Schulzahnpflege | 3. 5. 62 | K 1962 515 | V XVI 442 | § 15 | geändert |
 |---|---|---|---|---|---|
 | 5.  Änderung | 20. 9. 88 | — | G 1988 153 | § 15 | aufgehoben |
-
-<sup>5</sup> Sozialdepartement zur Genehmigung zu unterbreiten ist (§ 9 des Gesetzes § 3 Lokale und Einrichtungen Die Gemeinden haben die für die Durchführung der Schulzahnpflege notwendigen Lokale zu stellen. Soweit nicht der gewählte Schulzahnarzt seine eigene stationäre oder ambulante Einrichtung zur Verfügung stellt, haben die Gemeinden die erforderlichen Einrichtungen zu beschaffen. Die Einrichtung soll den zeitgemässen und hygienischen Anforderungen entsprechen. § 4 Zahnbürstendepot Die Gemeinden haben für ein Zahnbürsten- und Zahnreinigungsmitteldepot zu sorgen. § 5 Pflichten des Schulzahnarztes Der Schulzahnarzt hat alle ihm nach Gesetz, Verordnung, Vertrag und Weisungen obliegenden Pflichten zu erfüllen und die ihm übertragenen Arbeiten sachgemäss und gewissenhaft auszuführen. Er hat insbesondere folgende Pflichten: a. er untersucht alljährlich einmal alle im primar- und sekundarschulpflichtigen Alter stehenden Schüler seines Kreises, inbegriffen die Schüler an der Kantonsschule und an den Mittelschulen. Besonders kariesanfällige Kinder können zu einer Zwischenkontrolle aufgeboten
-
-<sup>6</sup> werden; b. er trifft alle notwendigen vorbeugenden Massnahmen für die Gesunderhaltung der Zähne, unterrichtet die Lehrerschaft und die Schüler periodisch über die Zahnpflege, insbesondere die Zahnreinigung, und übergibt ihnen das bezügliche Merkblatt; c. er behandelt alle behandlungsbedürftigen Gebisse nach den in den Richtlinien der Zentralstelle für soziale Schul- und Volkszahnpflege herausgegebenen Behandlungsgrundsätzen und nach den Weisungen des Vertrauenszahnarztes oder des kantonalen Schulzahnarztes, die vom Gesundheits- und Sozialdepartement zu genehmigen sind. § 6 Pflichtenteilung bei mehreren Schulzahnärzten
-
-Im Namen des Regierungsrates
-
-Der Schultheiss: Frey
-
-Der Staatsschreiber: Düring

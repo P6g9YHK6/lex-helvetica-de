@@ -3,7 +3,7 @@ canton: "LU"
 nr: "631"
 title: "Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern"
 link: "https://www.lexfind.ch/fe/de/tol/9772"
-version_date: "2001-01-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -11,11 +11,11 @@ source_format: "pdf"
 
 # Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern
 
-\* vom 22. Juli 1908
+vom 22. Juli 1908 <sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-<sup>1</sup> , mit Hinsicht auf § 16 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908
+mit Hinsicht auf § 16 des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908 <sup>1</sup>   ,
 
 auf den Antrag des Justizdepartementes,
 
@@ -23,9 +23,7 @@ beschliesst:
 
 ## § 1 <a id="art-1"></a>
 
-<sup>1</sup> Das Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908<sup>2</sup>  findet auf alle Erbschaften Anwendung, bei denen der Erbgang (Art. 537 Abs. 1 des schweiz. ZGB<sup>3</sup> ) nach dem 30. September 1908 eröffnet worden ist. Ist der Erblasser vor dem 1. Oktober 1908 gestorben, so finden noch die §§ 51–53 des Finanzgesetzes vom 9. März 1859<sup>4</sup>  sowie die Verordnung über den Bezug der Erbgebühren vom 29. September 1880
-
-<sup>5</sup> Anwendung.
+<sup>1</sup> Das Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 findet auf alle Erbschaften Anwendung, bei denen der Erbgang (Art. 537 Abs. 1 des schweiz. ZGB <sup>2</sup>   ) nach dem 30. September 1908 eröffnet worden ist. Ist der Erblasser vor dem 1. Oktober 1908 gestorben, so finden noch die §§ 51–53 des Finanzgesetzes vom 9. März 1859 <sup>3</sup>    sowie die Verordnung über den Bezug der Erbgebühren vom 29.September 1880 <sup>4</sup> Anwendung.
 
 <sup>2</sup> Bei amtlichen Toterklärungen ist für die Berechnung der Erbschaftssteuer das Datum der betreffenden Schlussnahme des Regierungsrates massgebend.
 
@@ -35,19 +33,19 @@ beschliesst:
 
 <sup>2</sup> Die grundsätzliche Pflicht zur Bezahlung der Erbschaftssteuern bestimmt sich nach den §§ 2, 3, 8, 9 und 11 des Gesetzes.
 
-<sup>6</sup> Absatz 3
+Absatz 3 <sup>5</sup>
 
 ## § 3 <a id="art-3"></a>
 
-<sup>1</sup> Die in § 3 des Erbschaftssteuergesetzes<sup>9</sup>  enthaltene Bezeichnung der Erbfolge entspricht den Bestimmungen der §§ 458–465 des schweizerischen Zivilgesetzbuches<sup>10</sup> . Bis zum Inkrafttreten desselben sind unter den Erben des elterlichen Stammes die Erben II. Klasse, unter den Erben des grosselterlichen Stammes die Erben III. und IV. Klasse des kantonalen bürgerlichen Gesetzbuches zu verstehen.
+<sup>1</sup> Die in § 3 des Erbschaftssteuergesetzes enthaltene Bezeichnung der Erbfolge entspricht den Bestimmungen der §§ 458–465 des schweizerischen Zivilgesetzbuches. Bis zum Inkrafttreten desselben sind unter den Erben des elterlichen Stammes die Erben II. Klasse, unter den Erben des grosselterlichen Stammes die Erben III. und IV. Klasse des kantonalen bürgerlichen Gesetzbuches zu verstehen.
 
 <sup>2</sup> Der überlebende Ehegatte hat von dem, was ihm zu Eigentum oder Nutzniessung anfällt, keine Erbschaftssteuer zu entrichten.
 
 ## § 4 <a id="art-4"></a>
 
-Ergibt sich ein Fall von Erbschaftssteuerpflicht, so hat der Gemeinderat an Hand der amtlichen Erbteilung und, wo die Erbteilung ohne amtliche Mitwirkung stattfindet oder der Nachlass unverteilt bleibt, an Hand der aufgenommenen amtlichen Inventur den Betrag der Erbschaftssteuer festzusetzen.
+<sup>1</sup> Ergibt sich ein Fall von Erbschaftssteuerpflicht, so hat der Gemeinderat an Hand der amtlichen Erbteilung und, wo die Erbteilung ohne amtliche Mitwirkung stattfindet oder der Nachlass unverteilt bleibt, an Hand der aufgenommenen amtlichen Inventur den Betrag der Erbschaftssteuer festzusetzen.
 
-<sup>2</sup> Der Gemeinderat hat dabei auch auszumitteln, welche Veränderungen das Vermögen des Erblassers in den seinem Tode unmittelbar vorangegangenen fünf Jahren infolge von Schenkungen und Ausrichtung von Vorempfängen sowie von Erbverzichtsverträgen (Erbauskäufen, Leib- und Gutverträgen) erlitten hat (§ 6 des Gesetzes betreffend die Erbschaftssteuern<sup>11</sup> ).
+<sup>2</sup> Der Gemeinderat hat dabei auch auszumitteln, welche Veränderungen das Vermögen des Erblassers in den seinem Tode unmittelbar vorangegangenen fünf Jahren infolge von Schenkungen und Ausrichtung von Vorempfängen sowie von Erbverzichtsverträgen (Erbauskäufen, Leib- und Gutverträgen) erlitten hat (§ 6 des Gesetzes betreffend die Erbschaftssteuern).
 
 ## § 5 <a id="art-5"></a>
 
@@ -59,23 +57,21 @@ b.   die Berechnung des Steuerbetrages unter Zugrundelegung des diesem Verwandts
 
 c.    die Bezeichnung des oder der Erbschaftssteuerpflichtigen,
 
-d.   die Mitteilung, dass gegen das gemeinderätliche Erbschaftssteuererkenntnis innert 20 Tagen, von der Zustellung an, an den Regierungsrat
-
-<sup>12</sup> werden könne. rekurriert
+d.   die Mitteilung, dass gegen das gemeinderätliche Erbschaftssteuererkenntnis innert 20 Tagen, von der Zustellung an, an den Regierungsrat rekurriert <sup>6</sup>    werden könne.
 
 ## § 6 <a id="art-6"></a>
 
-<sup>1</sup> Das gemeinderätliche Erbschaftssteuererkenntnis ist den Erbschaftssteuerpflichtigen bzw. dem von ihnen bestellten Vertreter sowie einem Nutzniesser, dessen Nutzniessungsguthaben durch den Bezug der Erbschaftssteuer gekürzt wird, zuzustellen, überdies in jedem einzelnen Falle dem Finanzdepartemente und dem Amtsgehilfen<sup>13</sup> . Die Zustellung eines Erkenntnisses an die Pflichtigen unterbleibt, wenn bei der Erbverhandlung von den Pflichtigen auf die Zustellung verzichtet wird.
+<sup>1</sup> Das gemeinderätliche Erbschaftssteuererkenntnis ist den Erbschaftssteuerpflichtigen bzw. dem von ihnen bestellten Vertreter sowie einem Nutzniesser, dessen Nutzniessungsguthaben durch den Bezug der Erbschaftssteuer gekürzt wird, zuzustellen, überdies in jedem einzelnen Falle dem Finanzdepartemente und dem Amtsgehilfen <sup>7</sup>   . Die Zustellung eines Erkenntnisses an die Pflichtigen unterbleibt, wenn bei der Erbverhandlung von den Pflichtigen auf die Zustellung verzichtet wird.
 
-<sup>2</sup> Wenn der Bezug der Erbschaftssteuer erst mit Wegfall der Nutzniessung eintritt (§ 9 Abs. 2 des Gesetzes<sup>14</sup> ) und Sicherstellung des Nutzniessungsguthabens durch Einlage desselben in die Depositalkasse stattfindet, so ist ein Erbschaftssteuererkenntnis zu den betreffenden Wertpapieren zu legen.
+<sup>2</sup> Wenn der Bezug der Erbschaftssteuer erst mit Wegfall der Nutzniessung eintritt (§9 Abs. 2 des Gesetzes) und Sicherstellung des Nutzniessungsguthabens durch Einlage desselben in die Depositalkasse stattfindet, so ist ein Erbschaftssteuererkenntnis zu den betreffenden Wertpapieren zu legen.
 
-<sup>15</sup> Absatz 3
+Absatz 3 <sup>8</sup>
 
 ## § 7 <a id="art-7"></a>
 
-<sup>16</sup> gegen gemeinderätliche Erbschaftssteuererkenntnisse sind berechtigt: Zum Rekurse
+Zum Rekurse <sup>9</sup>    gegen gemeinderätliche Erbschaftssteuererkenntnisse sind berechtigt:
 
-1\.   derjenige, der erbschaftssteuerpflichtig erklärt wird,
+<sup>1.</sup> derjenige, der erbschaftssteuerpflichtig erklärt wird,
 
 2\.   der Nutzniesser, dessen Nutzniessung gekürzt werden will,
 
@@ -83,9 +79,11 @@ d.   die Mitteilung, dass gegen das gemeinderätliche Erbschaftssteuererkenntnis
 
 ## § 8 <a id="art-8"></a>
 
-<sup>1</sup> Die Vorberatung der Rekurse<sup>17</sup>  gegen gemeinderätliche Erbschaftssteuererkenntnisse ist Sache des Justizdepartementes.
+<sup>1</sup> Die Vorberatung der Rekurse <sup>10</sup> gegen gemeinderätliche Erbschaftssteuererkenntnisse ist Sache des Justiz- und Sicherheitsdepartementes <sup>11</sup>   .
 
-<sup>2</sup> Im regierungsrätlichen Rekursentscheide<sup>17</sup>  wird über die Pflicht zur Bezahlung der Erbschaftssteuer, über das Mass derselben sowie über die Tragung der Rekurskosten<sup>17</sup>  erkannt.
+<sup>2</sup> Im regierungsrätlichen Rekursentscheide <sup>10</sup> wird über die Pflicht zur Bezahlung der Erbschaftssteuer, über das Mass derselben sowie über die Tragung der Rekurskosten <sup>10</sup>    erkannt.
+
+## § 9 <a id="art-9"></a>
 
 <sup>1</sup> Ist ein Erbschaftssteuererkenntnis in Rechtskraft erwachsen, so hat der Gemeinderat sofort für den Bezug der verfallenen Erbschaftssteuer zu sorgen.
 
@@ -103,7 +101,7 @@ d.   die Mitteilung, dass gegen das gemeinderätliche Erbschaftssteuererkenntnis
 
 ## § 12 <a id="art-12"></a>
 
-<sup>18</sup> haben an Hand der amtlichen Erbteilungen und der Inventarisationen in Todesfällen Die Amtsgehilfen festzustellen, ob in allen Fällen, da eine Erbschaftssteuer hätte bezogen werden sollen, dieselbe auch wirklich bezogen wurde. Über das Ergebnis der Kontrolle erstattet der Amtsgehilfe<sup>18</sup>  alljährlich an das Finanzdepartement Bericht unter Beilage eines Totalverzeichnisses der Erbschaftssteuerfälle. Macht der Amtsgehilfe<sup>18</sup>  ausserhalb der periodischen Kontrolle die Wahrnehmung, dass in einem Falle eine Erbschaftssteuer nicht oder nur teilweise bezogen wurde, so berichtet er sofort an das Finanzdepartement, welches seinerseits den säumigen Gemeinderat zur Nachholung des Versäumten auffordert und, wenn diese Aufforderung ohne Erfolg bleibt, an den Regierungsrat Beschwerde führt.
+Die Amtsgehilfen <sup>12</sup>    haben an Hand der amtlichen Erbteilungen und der Inventarisationen in Todesfällen festzustellen, ob in allen Fällen, da eine Erbschaftssteuer hätte bezogen werden sollen, dieselbe auch wirklich bezogen wurde. Über das Ergebnis der Kontrolle erstattet der Amtsgehilfe <sup>12</sup>    alljährlich an das Finanzdepartement Bericht unter Beilage eines Totalverzeichnisses der Erbschaftssteuerfälle. Macht der Amtsgehilfe <sup>12</sup>    ausserhalb der periodischen Kontrolle die Wahrnehmung, dass in einem Falle eine Erbschaftssteuer nicht oder nur teilweise bezogen wurde, so berichtet er sofort an das Finanzdepartement, welches seinerseits den säumigen Gemeinderat zur Nachholung des Versäumten auffordert und, wenn diese Aufforderung ohne Erfolg bleibt, an den Regierungsrat Beschwerde führt.
 
 ## § 13 <a id="art-13"></a>
 
@@ -111,9 +109,15 @@ Der Regierungsrat kann den fehlbaren Gemeinderat mit einer Ordnungsbusse belegen
 
 ## § 14 <a id="art-14"></a>
 
-<sup>1</sup> Die Gemeinderäte sind berechtigt, den Bezug der Erbschaftssteuer sowie die Führung der Kontrolle einem einzelnen Mitgliede oder der Gemeinderatskanzlei zu übertragen, wogegen dem so Beauftragten auch die in § 13 des Gesetzes<sup>19</sup>  festgesetzte Bezugsentschädigung zukommt.
+<sup>1</sup> Die Gemeinderäte sind berechtigt, den Bezug der Erbschaftssteuer sowie die Führung der Kontrolle einem einzelnen Mitgliede oder der Gemeinderatskanzlei zu übertragen, wogegen dem so Beauftragten auch die in § 13 des Gesetzes festgesetzte Bezugsentschädigung zukommt.
 
-<sup>2</sup> Gegenüber dem Staate und der Gemeinde bleibt auch in diesem Falle der Gemeinderat für den richtigen Bezug und die richtige Ablieferung der Erbschaftssteuer verantwortlich. Luzern, 22. Juli 1908
+<sup>2</sup> Gegenüber dem Staate und der Gemeinde bleibt auch in diesem Falle der Gemeinderat für den richtigen Bezug und die richtige Ablieferung der Erbschaftssteuer verantwortlich.
+
+## § 15 <a id="art-15"></a>
+
+Gegenwärtige Verordnung tritt mit dem 1. Oktober 1908 in Kraft. Dieselbe ist in Urschrift ins Staatsarchiv niederzulegen, im Kantonsblatt bekanntzumachen, in die Sammlung der regierungsrätlichen Verordnungen aufzunehmen und dem Finanzdepartemente zur Vollziehung mitzuteilen.
+
+Luzern, 22. Juli 1908
 
 Im Namen des Regierungsrates
 
@@ -121,37 +125,29 @@ Der Schultheiss: Düring
 
 Der Staatsschreiber-Stellvertreter: Schnieper * V VIII 378
 
-1–2 SRL Nr. 630
+1 SRL Nr. 630. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>3</sup> SR 210
+2 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-<sup>4</sup> G III 231 und Z II 341
+3 G III 231 und Z II 341
 
-<sup>5</sup> V VI 45
+4 V VI 45
 
-<sup>6</sup> Aufgehoben durch die Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+5 Aufgehoben durch Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 
-<sup>9</sup> SRL Nr. 630
+6 Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «rekurriert» überholt; neue Bezeichnung: «beim Regierungsrat Verwaltungsbeschwerde erhoben werden kann».
 
-<sup>10</sup> SR 210
+7 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Amtsgehilfe» überholt; neue Bezeichnung: «Regierungsstatthalter».
 
-<sup>11</sup> SRL Nr. 630
+8 Aufgehoben durch V über den Gebührenbezug der Gemeindebehörden vom 18. Dezember 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 687).
 
-<sup>12</sup> Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «rekurriert» überholt; neue Bezeichnung: «beim Regierungsrat Verwaltungsbeschwerde erhoben werden kann».
+9 Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «zum Rekurse» überholt; neue Bezeichnung: «zur Verwaltungsbeschwerde».
 
-<sup>13</sup> Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Amtsgehilfe» überholt; neue Bezeichnung: «Regierungsstatthalter».
+10 Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) sind die Ausdrücke «Rekurs», «Rekursentscheide» sowie «Rekurskosten» überholt; neue Bezeichnungen: «Verwaltungsbeschwerde», «Beschwerdeentscheid» sowie «Beschwerdekosten».
 
-<sup>14</sup> SRL Nr. 630
+11 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-<sup>15</sup> Aufgehoben durch V über den Gebührenbezug der Gemeindebehörden vom 18. Dezember 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 687).
-
-<sup>16</sup> Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) ist der Ausdruck «zum Rekurse» überholt; neue Bezeichnung: «zur Verwaltungsbeschwerde».
-
-<sup>17</sup> Gemäss VRG vom 3. Juli 1972 (SRL Nr. 40) sind die Ausdrücke «Rekurs», «Rekursentscheide» sowie «Rekurskosten» überholt; neue Bezeichnungen: «Verwaltungsbeschwerde», «Beschwerdeentscheid» sowie «Beschwerdekosten».
-
-<sup>18</sup> Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Amtsgehilfe» überholt; neue Bezeichnung: «Regierungsstatthalter».
-
-<sup>19</sup> SRL Nr. 630 Tabelle der Änderungen der Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908 (V VIII 378)
+12 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Amtsgehilfe» überholt; neue Bezeichnung: «Regierungsstatthalter». Tabelle der Änderungen der Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern vom 22. Juli 1908 (V VIII 378)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -167,7 +163,3 @@ Gebührenbezug der Gemeindebehörden
 
 | 3. | Steuerverordnung 12. 12. 00 | — | G 2000 430 | § 2 | geändert |
 |---|---|---|---|---|---|
-
-Gegenwärtige Verordnung tritt mit dem 1. Oktober 1908 in Kraft. Dieselbe ist in Urschrift ins Staatsarchiv niederzulegen, im Kantonsblatt
-
-bekanntzumachen, in die Sammlung der regierungsrätlichen Verordnungen aufzunehmen und dem Finanzdepartemente zur Vollziehung

@@ -3,41 +3,35 @@ canton: "LU"
 nr: "528"
 title: "Aufnahme- und Prüfungsordnung der Musikhochschule Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9933"
-version_date: "2001-10-01"
+version_date: "2003-07-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2001-10-01"
 source_format: "pdf"
 ---
 
-Aufnahme- und Prüfungsordnung der Musikhochschule Luzern
+# Nr. 528 Aufnahme- und Prüfungsordnung der Musikhochschule Luzern 
 
-\* vom 2. November 2001
+## vom 2. November 2001 * (Stand 1. Juli 2003)
 
 Der Fachhochschulrat der Fachhochschule Zentralschweiz,
 
-, gestützt auf Art. 11 Unterabs. e des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) vom 2. Juli 1999
+gestützt auf Art. 11 Unterabs. e des Zentralschweizer Fachhochschul-Konkordats (FHZ- Konkordat) vom 2. Juli 1999[^vom_2_november_2001_stand_1_juli_2003-1] ,
 
 beschliesst:
 
-I. Allgemeine Bestimmungen
+[^vom_2_november_2001_stand_1_juli_2003-1]: SRL Nr. 520
 
-# 1
+## I. Allgemeine Bestimmungen
 
 ### Art. 1 Grundsatz <a id="art-1"></a>
 
 <sup>1</sup> Die Musikhochschule Luzern (MHS Luzern) ist eine Teilschule der Fachhochschule Zentralschweiz (FHZ) für Lehre, anwendungsorientierte Forschung und Entwicklung sowie Dienstleistungen im Bereich Musik.
 
-<sup>2</sup> Im Bereich der Lehre gliedert sich das Ausbildungsangebot in
+<sup>2</sup> Im Bereich der Lehre gliedert sich das Ausbildungsangebot in a. die Diplomstudien, b. Nachdiplomstudien (NDS) und Nachdiplomkurse (NDK) sowie c. andere Weiterbildungsveranstaltungen.
 
-a.    die Diplomstudien,
+### Art. 2 <a id="art-2"></a>
 
-b.   Nachdiplomstudien (NDS) und Nachdiplomkurse (NDK) sowie
-
-c.    andere Weiterbildungsveranstaltungen.
-
-### Art. 2 Geltungsbereich <a id="art-2"></a>
-
-Diese Verordnung regelt die Fachhochschulangebote der MHS Luzern im Bereich der Lehre und der Weiterbildung, die Voraussetzungen der Aufnahme in die entsprechenden Studien und Kurse und deren Abschluss sowie die Anerkennung ausländischer Abschlüsse und bereits erbrachter Studienleistungen.
+Geltungsbereich Diese Verordnung regelt die Fachhochschulangebote der MHS Luzern im Bereich der Lehre und der Weiterbildung, die Voraussetzungen der Aufnahme in die entsprechenden Studien und Kurse und deren Abschluss sowie die Anerkennung ausländischer Abschlüsse und bereits erbrachter Studienleistungen. 2
 
 ### Art. 3 Zulassung <a id="art-3"></a>
 
@@ -47,111 +41,90 @@ Diese Verordnung regelt die Fachhochschulangebote der MHS Luzern im Bereich der 
 
 <sup>3</sup> Bei Nachdiplomstudien und -kursen entscheidet die Studien- oder Kursleitung nach Massgabe der Eignung der Bewerberinnen und Bewerber abschliessend über die Aufnahme.
 
-### Art. 4 Anerkennung von Studienleistungen und ausländischen Abschlüssen <a id="art-4"></a>
+### Art. 4 <a id="art-4"></a>
 
-Die Studien- oder Kursleitung entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen sowie ausländischer Abschlüsse unter Berücksichtigung internationalen und nationalen Rechts.
+Anerkennung von Studienleistungen und ausländischen Abschlüssen Die Studien- oder Kursleitung entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen sowie ausländischer Abschlüsse unter Berücksichtigung internationalen und nationalen Rechts.
 
 ### Art. 5 Leistungsbewertungen <a id="art-5"></a>
 
-Die Studien- oder Kursleitung legt das Anspruchsniveau der Prüfungen, der Qualifikationsschritte und anderer Leistungsnachweise fest. Die Leistungsbewertungen bei Diplomstudien sind in den folgenden Noten und den dazwischenliegenden Zehntelspunkten auszudrücken:
+<sup>1</sup> Die Studien- oder Kursleitung legt das Anspruchsniveau der Prüfungen, der Qualifikationsschritte und anderer Leistungsnachweise fest.
 
-5,8–6      =  mit Auszeichnung
+<sup>2</sup> Die Leistungsbewertungen bei Diplomstudien sind in den folgenden Noten und den dazwischenliegenden Zehntelspunkten auszudrücken:
 
-5,3–5,7   =  sehr gut
-
-4,8–5,2   =  gut
-
-4,0–4,7   =  genügend
-
-<sup>1</sup> <sup>,</sup>–3,9    =  ungenügend
+| 5,8–6 | = | mit Auszeichnung |
+|---|---|---|
+| 5,3–5,7 | = | sehr gut |
+| 4,8–5,2 | = | gut |
+| 4,0–4,7 | = | genügend |
+| 1  ,–3,9 | = | ungenügend |
 
 <sup>3</sup> Bei Nachdiplomstudien werden die Qualifikationsschritte, die Diplomarbeit oder das Diplomprojekt sowie die Diplomprüfung und bei Nachdiplomkursen die Qualifikationsschritte mit «nicht bestanden», «bestanden» oder «mit Auszeichnung bestanden» bewertet.
 
 <sup>4</sup> Die Leistungen können gemäss dem European Credit Transfer System (ECTS) ausgewiesen werden.
 
-II. Organe
+## II. Organe
 
-### Art. 6 Fachhochschulrat <a id="art-6"></a>
+### Art. 6 <a id="art-6"></a>
 
-Der Fachhochschulrat genehmigt die Ausbildungskonzepte neuer Diplomstudiengänge, neuer Nachdiplomstudien und neuer Nachdiplomkurse.
+Fachhochschulrat Der Fachhochschulrat genehmigt die Ausbildungskonzepte neuer Diplomstudiengänge, neuer Nachdiplomstudien und neuer Nachdiplomkurse. 3
 
-### Art. 7 Studien- und Kursleitung <a id="art-7"></a>
+### Art. 7 <a id="art-7"></a>
 
-Die Leitung eines Diplomstudiengangs, eines Nachdiplomstudiums oder eines Nachdiplomkurses ist für sämtliche Belange der jeweiligen Ausbildung zuständig, soweit das Fachhochschulrecht keine anderen Zuständigkeiten vorsieht. Insbesondere
+Studien- und Kursleitung Die Leitung eines Diplomstudiengangs, eines Nachdiplomstudiums oder eines Nachdiplomkurses ist für sämtliche Belange der jeweiligen Ausbildung zuständig, soweit das Fachhochschulrecht keine anderen Zuständigkeiten vorsieht. Insbesondere a. ist sie für die Qualität der Ausbildung verantwortlich, b. entscheidet sie über die Aufnahme der Studienbewerberinnen und -bewerber, c. bestimmt sie die Prüfungsexpertinnen und -experten und organisiert die Prüfungen, d. entscheidet sie bei Nachdiplomstudien und Nachdiplomkursen über das Bestehen der Qualifikationsschritte, e. entscheidet sie bei Nachdiplomkursen über das Bestehen des Kurses und die Erteilung des Zertifikats, f. entscheidet sie bei Nachdiplomstudien und Nachdiplomkursen über Zeitpunkt und Umfang der Wiederholung von Qualifikationsschritten, Diplomarbeit oder Diplomprojekt sowie Diplomprüfung.
 
-a.    ist sie für die Qualität der Ausbildung verantwortlich,
+### Art. 8 <a id="art-8"></a>
 
-b.   entscheidet sie über die Aufnahme der Studienbewerberinnen und -bewerber,
-
-c.    bestimmt sie die Prüfungsexpertinnen und -experten und organisiert die Prüfungen,
-
-d.   entscheidet sie bei Nachdiplomstudien und Nachdiplomkursen über das Bestehen der Qualifikationsschritte,
-
-e.    entscheidet sie bei Nachdiplomkursen über das Bestehen des Kurses und die Erteilung des Zertifikats,
-
-f.    entscheidet sie bei Nachdiplomstudien und Nachdiplomkursen über Zeitpunkt und Umfang der Wiederholung von Qualifikationsschritten, Diplomarbeit oder Diplomprojekt sowie Diplomprüfung.
-
-### Art. 8 Lehrkörper <a id="art-8"></a>
-
-Der Lehrkörper setzt sich aus Professorinnen und Professoren, Dozentinnen und Dozenten sowie Assistentinnen und Assistenten im Lehrauftrag zusammen.
+Lehrkörper Der Lehrkörper setzt sich aus Professorinnen und Professoren, Dozentinnen und Dozenten sowie Assistentinnen und Assistenten im Lehrauftrag zusammen.
 
 ### Art. 9 Diplomprüfungskommission <a id="art-9"></a>
 
-<sup>1</sup> Die Diplomprüfungskommission besteht aus einer Vertreterin oder einem Vertreter der Schulleitung der MHS Luzern, einer Fachexpertin oder einem Fachexperten, einer externen Koordinationsexpertin oder einem externen Koordinationsexperten und den Dozentinnen und Dozenten des zu prüfenden Fachs mit beratender Stimme. Sie entscheidet bei den Diplomstudien und den Nachdiplomstudien über das Bestehen der einzelnen Diplomprüfungsteile, über das Bestehen der Diplomprüfung unter Einbezug der Erfahrungsnoten der Dozentinnen und Dozenten sowie über die entsprechenden Gesamtnoten und die Diplomierung.
+<sup>1</sup> Die Diplomprüfungskommission besteht aus einer Vertreterin oder einem Vertreter der Schulleitung der MHS Luzern, einer Fachexpertin oder einem Fachexperten, einer ex-ternen Koordinationsexpertin oder einem externen Koordinationsexperten und den Dozentinnen und Dozenten des zu prüfenden Fachs mit beratender Stimme.
+
+<sup>2</sup> Sie entscheidet bei den Diplomstudien und den Nachdiplomstudien über das Bestehen der einzelnen Diplomprüfungsteile, über das Bestehen der Diplomprüfung unter Einbezug der Erfahrungsnoten der Dozentinnen und Dozenten sowie über die entsprechenden Gesamtnoten und die Diplomierung.
 
 ### Art. 10 Prüfungskommission Grundstudium <a id="art-10"></a>
 
 <sup>1</sup> Die Prüfungskommission Grundstudium besteht aus einer Vertreterin oder einem Vertreter der Schulleitung der MHS Luzern, den Fachdozentinnen und -dozenten sowie einer externen Beraterin oder einem externen Berater.
 
-<sup>2</sup> Sie entscheidet über das Bestehen der Abschlussprüfung des Grundstudiums und über die entsprechende Bewertung.
+<sup>2</sup> Sie entscheidet über das Bestehen der Abschlussprüfung des Grundstudiums und über die entsprechende Bewertung. 4
 
-### Art. 11 Prüfungsleitung und Examinierende <a id="art-11"></a>
+### Art. 11 <a id="art-11"></a>
 
-Eine Vertreterin oder ein Vertreter der Schulleitung der MHS Luzern leitet die Abschlussprüfungen des Grundstudiums, die Diplomprüfungen und die Zertifikatsprüfungen. Die zuständigen Dozentinnen und Dozenten nehmen die entsprechenden Prüfungen als Examinierende ab.
+Prüfungsleitung und Examinierende Eine Vertreterin oder ein Vertreter der Schulleitung der MHS Luzern leitet die Abschlussprüfungen des Grundstudiums, die Diplomprüfungen und die Zertifikatsprüfungen. Die zuständigen Dozentinnen und Dozenten nehmen die entsprechenden Prüfungen als Examinierende ab.
 
-III. Diplomstudien
+## III. Diplomstudien
 
-1\. Allgemeine Bestimmungen
+### 1. Allgemeine Bestimmungen
 
-### Art. 12 Grundsatz <a id="art-12"></a>
+#### Art. 12 <a id="art-12"></a>
 
-Die Diplomstudien an der MHS Luzern befähigen die Studierenden durch die Vermittlung von Fach-, Methoden-, Sozial- und Selbstkompetenzen zur Berufsausübung in den entsprechenden Bereichen der Musik.
+Grundsatz Die Diplomstudien an der MHS Luzern befähigen die Studierenden durch die Vermittlung von Fach-, Methoden-, Sozial- und Selbstkompetenzen zur Berufsausübung in den entsprechenden Bereichen der Musik.
 
-### Art. 13 Zulassungsbedingungen <a id="art-13"></a>
+#### Art. 13 Zulassungsbedingungen <a id="art-13"></a>
 
-<sup>1</sup> Voraussetzungen für die Aufnahme in einen Studiengang sind
-
-a.    ein Berufsmaturitätsabschluss oder
-
-b.   ein gymnasialer Maturitätsabschluss oder
-
-c.    der Abschluss einer anerkannten dreijährigen Diplom- oder Handelsmittelschule oder
-
-d.   der Abschluss einer anderen anerkannten allgemeinbildenden Schule der Sekundarstufe II oder
-
-e.    der Nachweis einer anderweitig erworbenen gleichwertigen allgemeinbildenden Ausbildung und
-
-f.    in jedem Fall das Bestehen einer Aufnahmeprüfung.
+<sup>1</sup> Voraussetzungen für die Aufnahme in einen Studiengang sind a. ein Berufsmaturitätsabschluss oder b. ein gymnasialer Maturitätsabschluss oder c. der Abschluss einer anerkannten dreijährigen Diplom- oder Handelsmittelschule oder d. der Abschluss einer anderen anerkannten allgemeinbildenden Schule der Sekundarstufe II oder e. der Nachweis einer anderweitig erworbenen gleichwertigen allgemeinbildenden Ausbildung und f. in jedem Fall das Bestehen einer Aufnahmeprüfung.
 
 <sup>2</sup> In Ausnahmefällen kann vom Abschluss einer Ausbildung auf der Sekundarstufe II abgesehen werden, wenn eine ausserordentliche künstlerische Begabung nachgewiesen werden kann.
 
 <sup>3</sup> Bei der Zulassung zu Studiengängen, die spezifische Fähigkeiten oder Berufserfahrung erfordern, können zusätzliche Bedingungen gestellt werden.
 
-### Art. 14 Studium <a id="art-14"></a>
+#### Art. 14 Studium <a id="art-14"></a>
 
-Das Studium besteht aus Hauptfächern, weiteren obligatorischen Fächern und Wahlpflichtfächern, integralen Seminaren und Projekten sowie Ergänzungsschwerpunkten. Der Unterrichtsbesuch wird mit einem Testat bestätigt, das in der Regel an einen Leistungsnachweis gebunden ist.
+<sup>1</sup> Das Studium besteht aus Hauptfächern, weiteren obligatorischen Fächern und Wahlpflichtfächern, integralen Seminaren und Projekten sowie Ergänzungsschwerpunkten. 5
+
+<sup>2</sup> Der Unterrichtsbesuch wird mit einem Testat bestätigt, das in der Regel an einen Leistungsnachweis gebunden ist.
 
 <sup>3</sup> Die Leistungsnachweise können auch durch fächerübergreifende Arbeiten erbracht werden.
 
-2\. Aufnahmeprüfung
+### 2. Aufnahmeprüfung
 
-### Art. 15 <a id="art-15"></a>
+#### Art. 15 <a id="art-15"></a>
 
 Die Aufnahmeprüfung besteht aus einer praktischen Prüfung im Hauptfach sowie weiteren mündlichen und schriftlichen Prüfungen. Das Nähere wird in den einzelnen Studienreglementen der Fachbereiche der MHS Luzern geregelt.
 
-3\. Ausserordentliche Zwischenprüfungen
+### 3. Ausserordentliche Zwischenprüfungen
 
-### Art. 16 <a id="art-16"></a>
+#### Art. 16 <a id="art-16"></a>
 
 <sup>1</sup> Die Schulleitung kann in Einzelfällen während des Grundstudiums individuelle Zwischenprüfungen anordnen, deren Bestehen über die Weiterführung des Studiums entscheidet.
 
@@ -159,65 +132,67 @@ Die Aufnahmeprüfung besteht aus einer praktischen Prüfung im Hauptfach sowie w
 
 <sup>3</sup> Die Schulleitung entscheidet über das Bestehen der Zwischenprüfung und über die Weiterführung des Studiums.
 
-4\. Abschlussprüfung Grundstudium
+### 4. Abschlussprüfung Grundstudium
 
-### Art. 17 Zweck der Abschlussprüfung <a id="art-17"></a>
+#### Art. 17 Zweck der Abschlussprüfung <a id="art-17"></a>
 
 <sup>1</sup> Die Abschlussprüfung ist eine Selektionsprüfung, deren Bestehen Voraussetzung für den Übertritt ins Hauptstudium ist.
 
-<sup>2</sup> Prüfungsinhalte und Prüfungsform sind in den Studienreglementen der Fachbereiche der MHS Luzern geregelt. 5. Diplomprüfung
+<sup>2</sup> Prüfungsinhalte und Prüfungsform sind in den Studienreglementen der Fachbereiche der MHS Luzern geregelt.
 
-### Art. 21 Vorprüfung <a id="art-21"></a>
+#### Art. 18 <a id="art-18"></a>
 
-In bestimmten Fachbereichen ist eine Vorprüfung zu absolvieren, die über die Zulassung zur Diplomprüfung entscheidet. Inhalte und Prüfungsform sind in den Studienreglementen der einzelnen Fachbereiche der MHS Luzern geregelt.
+Zulassung zur Abschlussprüfung Zu Abschlussprüfungen wird zugelassen, wer das Grundstudium absolviert hat und die entsprechenden Testate beziehungsweise die Abschlussnoten der geprüften obligatorischen Fächer vorlegen kann. 6
 
-### Art. 22 Zulassung zur Diplomprüfung <a id="art-22"></a>
+#### Art. 19 <a id="art-19"></a>
 
-Zu Diplomprüfungen wird zugelassen, wer
+Bewertung Die Abschlussprüfung wird mit den Qualifikationen «bestanden», «fraglich» und «nicht bestanden» bewertet.
 
-a.    die vorgeschriebene Ausbildung absolviert hat und die entsprechenden Testate beziehungsweise die Abschlussnoten der geprüften obligatorischen Fächer vorlegen kann und
+#### Art. 20 <a id="art-20"></a>
 
-b.   die Abschlussprüfungen Grundstudium sowie
+Wiederholung Eine mit «fraglich» bestandene Abschlussprüfung kann nach zwei Semestern einmal wiederholt werden. Eine «nicht bestandene» Abschlussprüfung kann nicht wiederholt werden.
 
-c.    eine allfällige Vorprüfung bestanden hat.
+### 5. Diplomprüfung
 
-### Art. 23 Elemente der Diplomprüfung <a id="art-23"></a>
+#### Art. 21 <a id="art-21"></a>
 
-Die Diplomprüfung besteht aus praktischen Prüfungen sowie zusätzlichen mündlichen und schriftlichen Prüfungen. Die Prüfungsinhalte und die Prüfungsform sind für jeden Studiengang im entsprechenden Studienreglement sowie in den dazugehörenden Merkblättern festgelegt.
+Vorprüfung In bestimmten Fachbereichen ist eine Vorprüfung zu absolvieren, die über die Zulassung zur Diplomprüfung entscheidet. Inhalte und Prüfungsform sind in den Studienreglementen der einzelnen Fachbereiche der MHS Luzern geregelt.
 
-### Art. 24 Bestehen der Diplomprüfung <a id="art-24"></a>
+#### Art. 22 <a id="art-22"></a>
 
-Die Diplomprüfung hat bestanden, wer
+Zulassung zur Diplomprüfung Zu Diplomprüfungen wird zugelassen, wer a. die vorgeschriebene Ausbildung absolviert hat und die entsprechenden Testate beziehungsweise die Abschlussnoten der geprüften obligatorischen Fächer vorlegen kann und b. die Abschlussprüfungen Grundstudium sowie c. eine allfällige Vorprüfung bestanden hat.
 
-a.    in den Hauptfächern keine ungenügende Note aufweist,
+#### Art. 23 <a id="art-23"></a>
 
-b.   bei den obligatorischen Fächern einen Durchschnitt von mindestens 4,0 erreicht,
+Elemente der Diplomprüfung Die Diplomprüfung besteht aus praktischen Prüfungen sowie zusätzlichen mündlichen und schriftlichen Prüfungen. Die Prüfungsinhalte und die Prüfungsform sind für jeden Studiengang im entsprechenden Studienreglement sowie in den dazugehörenden Merkblättern festgelegt.
 
-c.    in nicht mehr als zwei Fächern ungenügende Noten erzielt und
+#### Art. 24 <a id="art-24"></a>
 
-d.   insgesamt nicht mehr als zwei Mangelpunkte aufweist.
+Bestehen der Diplomprüfung Die Diplomprüfung hat bestanden, wer a. in den Hauptfächern keine ungenügende Note aufweist, b. bei den obligatorischen Fächern einen Durchschnitt von mindestens 4,0 erreicht, c. in nicht mehr als zwei Fächern ungenügende Noten erzielt und d. insgesamt nicht mehr als zwei Mangelpunkte aufweist. 7
 
-### Art. 25 Wiederholung <a id="art-25"></a>
+#### Art. 25 Wiederholung <a id="art-25"></a>
 
 <sup>1</sup> Muss ein nicht bestandener Prüfungsteil wiederholt werden, hat dies in der Regel beim nächsten ordentlichen Prüfungstermin zu erfolgen. Eine zweite Wiederholung ist ausgeschlossen.
 
 <sup>2</sup> Bestandene Prüfungen und Prüfungsteile können nicht wiederholt werden.
 
-### Art. 26 Diplom, Diplomzeugnis und Diplomzusatz <a id="art-26"></a>
+#### Art. 26 Diplom, Diplomzeugnis und Diplomzusatz <a id="art-26"></a>
 
 <sup>1</sup> Das Diplom bestätigt das Bestehen der Diplomprüfung in einem Diplomstudiengang der MHS Luzern der Fachhochschule Zentralschweiz. Es wird vom Fachhochschulrat ausgestellt und von den Mitgliedern der Prüfungskommission sowie von der Hauptfachlehrperson unterzeichnet.
 
 <sup>2</sup> Der mit dem Diplom verliehene Titel richtet sich nach dem Reglement über die Anerkennung kantonaler Fachhochschuldiplome der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
 
-<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt: IV. Nachdiplomstudien
+<sup>3</sup> Zusätzlich zum Diplom werden folgende Dokumente ausgestellt: a. ein Diplomzeugnis, welches die Teilnoten der abgelegten Fächer sowie allfällig besuchte Wahlfächer enthält; das Zeugnis wird von der Leitung des Studiengangs ausgestellt, b. ein Diplomzusatz, welcher Art, Niveau, Kontext, Inhalt und Status des absolvierten Studiengangs beschreibt.
 
-### Art. 27 Grundsatz <a id="art-27"></a>
+## IV. Nachdiplomstudien
 
-Die Nachdiplomstudien an der MHS Luzern ermöglichen es den Studierenden, sich durch die Vermittlung von Fach-, Methoden-, Sozial- und Selbstkompetenz in ein Spezialgebiet zu vertiefen oder sich gezielt Wissen auf einem neuen Gebiet anzueignen, um anspruchsvolle Führungs- und Fachaufgaben wahrnehmen und Probleme lösen zu können.
+### Art. 27 <a id="art-27"></a>
 
-### Art. 28 Organisation und Durchführung <a id="art-28"></a>
+Grundsatz Die Nachdiplomstudien an der MHS Luzern ermöglichen es den Studierenden, sich durch die Vermittlung von Fach-, Methoden-, Sozial- und Selbstkompetenz in ein Spezialgebiet zu vertiefen oder sich gezielt Wissen auf einem neuen Gebiet anzueignen, um anspruchsvolle Führungs- und Fachaufgaben wahrnehmen und Probleme lösen zu können.
 
-Nachdiplomstudien werden von der MHS Luzern, den von der MHS Luzern beauftragten Institutionen oder von der MHS Luzern in gemeinsamer Trägerschaft mit anderen Institutionen organisiert und durchgeführt.
+### Art. 28 <a id="art-28"></a>
+
+Organisation und Durchführung Nachdiplomstudien werden von der MHS Luzern, den von der MHS Luzern beauftragten Institutionen oder von der MHS Luzern in gemeinsamer Trägerschaft mit anderen Institutionen organisiert und durchgeführt. 8
 
 ### Art. 29 Studium <a id="art-29"></a>
 
@@ -225,29 +200,17 @@ Nachdiplomstudien werden von der MHS Luzern, den von der MHS Luzern beauftragten
 
 <sup>2</sup> Sie können in modularer Form durchgeführt werden, wobei einzelne Nachdiplomkurse als Module bezeichnet werden können.
 
-### Art. 30 Zulassungsvoraussetzungen <a id="art-30"></a>
+### Art. 30 <a id="art-30"></a>
 
-Voraussetzungen für die Aufnahme in ein Nachdiplomstudium sind
+Zulassungsvoraussetzungen Voraussetzungen für die Aufnahme in ein Nachdiplomstudium sind a. der Abschluss einer Hochschule, einer höheren Fachschule oder eine gleichwertige Qualifikation und b. in der Regel zwei Jahre Berufspraxis im entsprechenden Fachbereich; die Leitung des Nachdiplomstudiums entscheidet über das Erfordernis einer längeren Berufspraxis.
 
-a.    der Abschluss einer Hochschule, einer höheren Fachschule oder eine gleichwertige Qualifikation und
+### Art. 31 <a id="art-31"></a>
 
-b.   in der Regel zwei Jahre Berufspraxis im entsprechenden Fachbereich; die Leitung des Nachdiplomstudiums entscheidet über das Erfordernis einer längeren Berufspraxis.
+Diplomvoraussetzungen Voraussetzungen zur Erlangung eines Diploms sind a. der regelmässige Studienbesuch gemäss Art. 32, b. das Bestehen der Qualifikationsschritte gemäss Art. 33, c. eine erfolgreich abgeschlossene Diplomarbeit oder ein erfolgreich abgeschlossenes Diplomprojekt gemäss Art. 34, d. eine bestandene Diplomprüfung gemäss Art. 35.
 
-### Art. 31 Diplomvoraussetzungen <a id="art-31"></a>
+### Art. 32 <a id="art-32"></a>
 
-Voraussetzungen zur Erlangung eines Diploms sind
-
-a.    der regelmässige Studienbesuch gemäss Art. 32,
-
-b.   das Bestehen der Qualifikationsschritte gemäss Art. 33,
-
-c.    eine erfolgreich abgeschlossene Diplomarbeit oder ein erfolgreich abgeschlossenes Diplomprojekt gemäss Art. 34,
-
-d.   eine bestandene Diplomprüfung gemäss Art. 35.
-
-### Art. 32 Studienbesuch <a id="art-32"></a>
-
-Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent des Präsenzunterrichts besucht wurden.
+Studienbesuch Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent des Präsenzunterrichts besucht wurden.
 
 ### Art. 33 Qualifikationsschritte <a id="art-33"></a>
 
@@ -255,7 +218,7 @@ Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent des Pr�
 
 <sup>2</sup> Die Studienleitung legt bei Studienbeginn die Art, die Zahl sowie Inhalt und Form der Qualifikationsschritte fest, die bestanden werden müssen.
 
-<sup>3</sup> Sie entscheidet auf Antrag der zuständigen Dozentinnen und Dozenten über das Bestehen der Qualifikationsschritte.
+<sup>3</sup> Sie entscheidet auf Antrag der zuständigen Dozentinnen und Dozenten über das Bestehen der Qualifikationsschritte. 9
 
 ### Art. 34 Diplomarbeit, Diplomprojekte <a id="art-34"></a>
 
@@ -283,45 +246,37 @@ Der regelmässige Studienbesuch ist erfüllt, wenn mindestens 80 Prozent des Pr�
 
 <sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss eines Nachdiplomstudiums und wird vom Fachhochschulrat ausgestellt und von der Rektorin oder dem Rektor der MHS Luzern sowie von der Studienleitung mitunterzeichnet.
 
-<sup>2</sup> Sind andere anerkannte Hochschulen an der Organisation und Durchführung eines Nachdiplomstudiums beteiligt, kann ein gemeinsames Diplom ausgestellt werden. Es wird gemeinsam vom Fachhochschulrat FHZ und dem zuständigen Organ der beteiligten Hochschule ausgestellt und von der Rektorin oder dem Rektor der MHS Luzern sowie von der Studienleitung mitunterzeichnet.
+<sup>2</sup> Sind andere anerkannte Hochschulen an der Organisation und Durchführung eines Nachdiplomstudiums beteiligt, kann ein gemeinsames Diplom ausgestellt werden. Es wird gemeinsam vom Fachhochschulrat FHZ und dem zuständigen Organ der beteiligten Hochschule ausgestellt und von der Rektorin oder dem Rektor der MHS Luzern so- wie von der Studienleitung mitunterzeichnet. 10
 
-Das Diplom enthält die Bezeichnung «Nachdiplom MH in (Bezeichnung des NDS)».
+<sup>3</sup> Das Diplom enthält die Bezeichnung «Nachdiplom MH in (Bezeichnung des NDS)».
 
 <sup>4</sup> Zusätzlich zum Diplom wird ein Diplomzeugnis erstellt, welches die Bewertung der einzelnen Qualifikationsschritte, der Diplomarbeit oder des Diplomprojekts und der Diplomprüfung enthält. Es wird von der Studienleitung ausgestellt.
 
-V. Nachdiplomkurse
+## V. Nachdiplomkurse
 
-### Art. 38 Grundsatz <a id="art-38"></a>
+### Art. 38 <a id="art-38"></a>
 
-Nachdiplomkurse an der MHS Luzern ermöglichen es den Studierenden, sich durch eine Zusatzausbildung in bestimmte Teilgebiete der Musik zu vertiefen.
+Grundsatz Nachdiplomkurse an der MHS Luzern ermöglichen es den Studierenden, sich durch eine Zusatzausbildung in bestimmte Teilgebiete der Musik zu vertiefen.
 
-### Art. 39 Organisation und Durchführung <a id="art-39"></a>
+### Art. 39 <a id="art-39"></a>
 
-Die Nachdiplomkurse werden von der MHS Luzern oder den von der MHS Luzern beauftragten Institutionen organisiert und durchgeführt.
+Organisation und Durchführung Die Nachdiplomkurse werden von der MHS Luzern oder den von der MHS Luzern beauftragten Institutionen organisiert und durchgeführt.
 
-### Art. 40 Kursdauer <a id="art-40"></a>
+### Art. 40 <a id="art-40"></a>
 
-Ein Nachdiplomkurs umfasst mindestens 100 Lektionen im Präsenz- oder Fernunterricht. Eine Lektion Einzelunterricht entspricht vier Lektionen im Klassenunterricht.
+Kursdauer Ein Nachdiplomkurs umfasst mindestens 100 Lektionen im Präsenz- oder Fernunterricht. Eine Lektion Einzelunterricht entspricht vier Lektionen im Klassenunterricht.
 
-### Art. 41 Zulassungsvoraussetzungen <a id="art-41"></a>
+### Art. 41 <a id="art-41"></a>
 
-Voraussetzungen für die Aufnahme in einen Nachdiplomkurs sind
+Zulassungsvoraussetzungen Voraussetzungen für die Aufnahme in einen Nachdiplomkurs sind a. der Abschluss einer Hochschule, einer höheren Fachschule oder eine gleichwertige Qualifikation und b. eine ausreichende Berufspraxis im entsprechenden Fachbereich.
 
-a.    der Abschluss einer Hochschule, einer höheren Fachschule oder eine gleichwertige Qualifikation und
+### Art. 42 <a id="art-42"></a>
 
-b.   eine ausreichende Berufspraxis im entsprechenden Fachbereich.
+Zertifikatsvoraussetzungen Voraussetzungen zur Erlangung eines Zertifikats sind a. der regelmässige Kursbesuch gemäss Art. 43 und b. das Bestehen der Qualifikationsschritte gemäss Art. 44.
 
-### Art. 42 Zertifikatsvoraussetzungen <a id="art-42"></a>
+### Art. 43 <a id="art-43"></a>
 
-Voraussetzungen zur Erlangung eines Zertifikats sind
-
-a.    der regelmässige Kursbesuch gemäss Art. 43 und
-
-b.   das Bestehen der Qualifikationsschritte gemäss Art. 44.
-
-### Art. 43 Kursbesuch <a id="art-43"></a>
-
-Der regelmässige Kursbesuch ist erfüllt, wenn mindestens 80 Prozent des Präsenzunterrichts besucht wurden.
+Kursbesuch Der regelmässige Kursbesuch ist erfüllt, wenn mindestens 80 Prozent des Präsenzunterrichts besucht wurden. 11
 
 ### Art. 44 Qualifikationsschritte <a id="art-44"></a>
 
@@ -329,7 +284,11 @@ Der regelmässige Kursbesuch ist erfüllt, wenn mindestens 80 Prozent des Präse
 
 <sup>2</sup> Die Kursleitung legt bei Kursbeginn die Art und die Zahl der Qualifikationsschritte fest, die bestanden werden müssen. Gleichzeitig legt sie fest, welche Qualifikationsschritte in Einzelarbeit und welche in Gruppenarbeit abzulegen sind.
 
-<sup>3</sup> Die Kursleitung entscheidet über das Bestehen der Qualifikationsschritte auf Antrag der Dozentinnen und Dozenten. Nicht bestandene Qualifikationsschritte können einmal wiederholt werden.
+<sup>3</sup> Die Kursleitung entscheidet über das Bestehen der Qualifikationsschritte auf Antrag der Dozentinnen und Dozenten.
+
+### Art. 45 Wiederholung <a id="art-45"></a>
+
+<sup>1</sup> Nicht bestandene Qualifikationsschritte können einmal wiederholt werden.
 
 <sup>2</sup> Bestandene Qualifikationsschritte können nicht wiederholt werden.
 
@@ -341,56 +300,43 @@ Der regelmässige Kursbesuch ist erfüllt, wenn mindestens 80 Prozent des Präse
 
 <sup>3</sup> Das Zertifikat enthält die Bezeichnung «Zertifikat MH in (Bezeichnung des NDK)» sowie die Ausbildungsziele und die Ausbildungsdauer.
 
-VI. Andere Weiterbildungsveranstaltungen
+## VI. Andere Weiterbildungsveranstaltungen
 
 ### Art. 47 Grundsatz <a id="art-47"></a>
 
-<sup>1</sup> An den Fakultäten der MHS Luzern werden für interessierte Personenkreise aus ihr nahe stehenden Berufsfeldern kürzere oder längere Weiterbildungsveranstaltungen, insbesondere Meisterkurse in Zusammenarbeit mit dem Lucerne Festival, Fachkurse, Fortbildungskurse, Vorbereitungskurse, musikalische Produktionen, Tagungen und Kongresse durchgeführt.
+<sup>1</sup> An den Fakultäten der MHS Luzern werden für interessierte Personenkreise aus ihr nahe stehenden Berufsfeldern kürzere oder längere Weiterbildungsveranstaltungen, insbesondere Meisterkurse in Zusammenarbeit mit dem Lucerne Festival, Fachkurse, Fortbildungskurse, Vorbereitungskurse, musikalische Produktionen, Tagungen und Kongresse durchgeführt. 12
 
 <sup>2</sup> Die Teilnahme an einer Weiterbildungsveranstaltung kann mit einem Ausweis bestätigt werden, der von der MHS Luzern ausgestellt und von der verantwortlichen Leitung der Veranstaltung unterzeichnet wird.
 
-VII. Schlussbestimmungen
+## VII. Schlussbestimmungen
 
-### Art. 48 Unredlichkeiten <a id="art-48"></a>
+### Art. 48 <a id="art-48"></a>
 
-Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Qualifikationsschritten, Abschlussprüfungen und Diplomprüfungen sowie bei Diplom- und Projektarbeiten können Prüfungen, Qualifikationsschritte und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
+Unredlichkeiten Bei Unredlichkeiten, insbesondere bei Gebrauch unerlaubter Hilfsmittel bei Qualifikationsschritten, Abschlussprüfungen und Diplomprüfungen sowie bei Diplom- und Pro-jektarbeiten können Prüfungen, Qualifikationsschritte und Arbeiten ganz oder teilweise für «nicht bestanden» erklärt werden.
 
 ### Art. 49 Verhinderung <a id="art-49"></a>
 
 <sup>1</sup> Wer eine Prüfung aus wichtigen Gründen nicht antreten oder vollenden kann, hat die Studien- oder Kursleitung umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
 
-<sup>2</sup> Der Zeitpunkt für ein allfälliges Nachholen von Prüfungen wird von der Studien- oder der Kursleitung festgelegt. Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege<sup>2</sup>  des Kantons Luzern beim Bildungsdepartement des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
+<sup>2</sup> Der Zeitpunkt für ein allfälliges Nachholen von Prüfungen wird von der Studien- oder der Kursleitung festgelegt.
 
-<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage. * G 2001 351
+### Art. 50 Rechtsmittel <a id="art-50"></a>
 
-SRL Nr. 520
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^art_50-1] des Kantons Luzern beim Bildungs- und Kulturdepartement[^art_50-2]  des Kantons Luzern schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 
-<sup>2</sup> SRL Nr. 40
+<sup>2</sup> Die Beschwerdefrist beträgt 20 Tage.
 
-Art. 18 Zulassung zur Abschlussprüfung
+[^art_50-1]: SRL Nr. 40
+[^art_50-2]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 
-Zu Abschlussprüfungen wird zugelassen, wer das Grundstudium absolviert hat und die entsprechenden Testate beziehungsweise die
+### Art. 51 <a id="art-51"></a>
 
-Die Abschlussprüfung wird mit den Qualifikationen «bestanden», «fraglich» und «nicht bestanden» bewertet.
+Übergangsbestimmungen Studierende, die ihre Diplomstudien, ihr Nachdiplomstudium oder ihren Nachdiplomkurs gestützt auf bisher geltende Ausbildungsreglemente begonnen haben, beenden ihre Ausbildung gestützt auf diese Rechtsgrundlagen. Enthält das neue Recht mildere Regelungen, werden diese angewendet. 13
 
-Eine mit «fraglich» bestandene Abschlussprüfung kann nach zwei Semestern einmal wiederholt werden. Eine «nicht bestandene»
+### Art. 52 <a id="art-52"></a>
 
-Abschlussprüfung kann nicht wiederholt werden.
+Inkrafttreten Die Aufnahme- und Prüfungsordnung tritt rückwirkend auf den 1. Oktober 2001 in Kraft. Sie ist zu veröffentlichen.
 
-a. ein Diplomzeugnis, welches die Teilnoten der abgelegten Fächer sowie allfällig besuchte Wahlfächer enthält; das Zeugnis wird von der
+Luzern, 2. November 2001
 
-Leitung des Studiengangs ausgestellt,
-
-b. ein Diplomzusatz, welcher Art, Niveau, Kontext, Inhalt und Status des absolvierten Studiengangs beschreibt.
-
-Studierende, die ihre Diplomstudien, ihr Nachdiplomstudium oder ihren Nachdiplomkurs gestützt auf bisher geltende Ausbildungsreglemente
-
-begonnen haben, beenden ihre Ausbildung gestützt auf diese Rechtsgrundlagen. Enthält das neue Recht mildere Regelungen, werden diese
-
-Die Aufnahme- und Prüfungsordnung tritt rückwirkend auf den 1. Oktober 2001 in Kraft. Sie ist zu veröffentlichen.
-
-Im Namen des Fachhochschulrates
-
-Der Präsident: Dr. Andreas Lauterburg
-
-Der Sekretär: lic. phil. Joseph Baumann
+Im Namen des Fachhochschulrates Der Präsident: Dr. Andreas Lauterburg Der Sekretär: lic. phil. Joseph Baumann

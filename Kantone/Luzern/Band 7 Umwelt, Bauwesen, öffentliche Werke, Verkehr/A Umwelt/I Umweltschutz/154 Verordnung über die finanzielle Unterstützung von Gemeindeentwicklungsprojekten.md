@@ -3,7 +3,7 @@ canton: "LU"
 nr: "154"
 title: "Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten"
 link: "https://www.lexfind.ch/fe/de/tol/10759"
-version_date: "2002-10-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "2002-10-01"
 source_format: "pdf"
@@ -47,9 +47,9 @@ Der Kanton fördert Gemeindefusionen mit dem Ziel, dass finanziell gesunde Einwo
 
 ## § 4 Beiträge <a id="art-4"></a>
 
-<sup>1</sup> Beiträge werden insbesondere ausgerichtet
+<sup>1</sup> Beiträge werden insbesondere ausgerichtet a.    zur Angleichung der Steuerfüsse der beteiligten Gemeinden,
 
-a.    zur Angleichung der Steuerfüsse der beteiligten Gemeinden, b.   zur Mitfinanzierung fusionsbedingter Mehrkosten.
+b.   zur Mitfinanzierung fusionsbedingter Mehrkosten.
 
 <sup>2</sup> Die Beiträge können einmalig oder wiederkehrend gewährt werden.
 
@@ -73,17 +73,17 @@ f.    verfügbarer Kredit gemäss § 1 Absatz 1a.
 
 ## § 6 Verfahren <a id="art-6"></a>
 
-<sup>1</sup> Die fusionierenden Gemeinden reichen ihr Gesuch um Beiträge beim Justiz-, Gemeinde- und Kulturdepartement ein.
+<sup>1</sup> Die fusionierenden Gemeinden reichen ihr Gesuch um Beiträge beim Justiz- und Sicherheitsdepartement <sup>3</sup> ein.
 
 <sup>2</sup> Die Gemeinden haben mit dem Gesuch insbesondere den Entwurf des Fusionsvertrags sowie einen Finanzplan der neuen Gemeinde über einen Zeitraum von vier Jahren einzureichen.
 
-<sup>3</sup> Das Justiz-, Gemeinde- und Kulturdepartement kann weitere Unterlagen einfordern. Es unterbreitet das Gesuch dem Finanzdepartement und der Regierungsstatthalterin oder dem Regierungsstatthalter zur Vernehmlassung und, sofern es nach § 7 nicht selbst zuständig ist, dem Regierungsrat zum Entscheid.
+<sup>3</sup> Das Justiz- und Sicherheitsdepartement <sup>3</sup> kann weitere Unterlagen einfordern. Es unterbreitet das Gesuch dem Finanzdepartement und der Regierungsstatthalterin oder dem Regierungsstatthalter zur Vernehmlassung und, sofern es nach § 7 nicht selbst zuständig ist, dem Regierungsrat zum Entscheid.
 
 ## § 7 Zuständige Behörde <a id="art-7"></a>
 
-<sup>1</sup> Über Gesuche bis zu einem Betrag von 50000 Franken entscheidet das Justiz-, Gemeinde- und Kulturdepartement.
+<sup>1</sup> Über Gesuche bis zu einem Betrag von 50000 Franken entscheidet das Justiz- und Sicherheitsdepartement.
 
-<sup>2</sup> Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich <sup>3</sup>    zu befinden, entscheidet der Regierungsrat.
+<sup>2</sup> Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich <sup>4</sup>    zu befinden, entscheidet der Regierungsrat.
 
 III. Förderung der Zusammenarbeit von Gemeinden
 
@@ -121,9 +121,7 @@ e.    Infrastrukturkosten, abzüglich der steuerlich maximal zulässigen Abschre
 
 f.    weitere Kosten, die ohne das Projekt auch auf Dauer nicht angefallen wären.
 
-<sup>3</sup> Nicht anrechenbar sind insbesondere
-
-a.    Betriebskosten,
+<sup>3</sup> Nicht anrechenbar sind insbesondere a.    Betriebskosten,
 
 b.   Projektkosten, die das unbedingt notwendige Mass überschreiten.
 
@@ -157,17 +155,17 @@ i.    verfügbarer Kredit gemäss § 1 Absatz 1b.
 
 ## § 13 Verfahren <a id="art-13"></a>
 
-<sup>1</sup> Über Gesuche um finanzielle Beiträge entscheidet das Justiz-, Gemeinde- und Kulturdepartement. Sie sind beim Amt für Gemeinden einzureichen.
+<sup>1</sup> Über Gesuche um finanzielle Beiträge entscheidet das Justiz- und Sicherheitsdepartement. Sie sind beim Amt für Gemeinden einzureichen.
 
 <sup>2</sup> Gesuche haben einen Projektbeschrieb, die Projektziele, das Vorgehen, den Zeitplan, das Konzept für die Information der Bevölkerung und die voraussichtlichen Projektkosten zu enthalten. Die anrechenbaren Kosten sind besonders zu begründen.
 
-<sup>3</sup> Die Projektleitung Gemeindereform 2000+ beurteilt die Gesuche anhand der Kriterien gemäss § 11 und stellt Antrag an das Justiz-, Gemeinde- und Kulturdepartement.
+<sup>3</sup> Die Projektleitung Gemeindereform 2000+ beurteilt die Gesuche anhand der Kriterien gemäss § 11 und stellt Antrag an das Justiz- Sicherheitsdepartement.
 
 IV. Schlussbestimmungen
 
 ## § 14 Aufhebung eines Erlasses <a id="art-14"></a>
 
-Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden vom 28. Juni 2002 <sup>4</sup> wird aufgehoben.
+Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden vom 28. Juni 2002 <sup>5</sup> wird aufgehoben.
 
 ## § 15 Inkrafttreten <a id="art-15"></a>
 
@@ -185,6 +183,8 @@ Der Staatsschreiber: Viktor Baumeler * K 2002 2318 und G 2002 277
 
 2 G 2002 257 (SRL Nr. 610); §§ 12, 13 und 23
 
-3 §§ 12, 13 (SRL Nr. 610)
+3 Departementsbezeichnung in den §§ 6, 7 und 13 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-4 G 2002 181 (SRL Nr. 154)
+4 §§ 12, 13 (SRL Nr. 610)
+
+5 G 2002 181 (SRL Nr. 154)
