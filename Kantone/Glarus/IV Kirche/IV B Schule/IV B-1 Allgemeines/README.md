@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV B/1/10](IV%20B-1-10%20Richtlinien%20%C3%BCber%20die%20Festsetzung%20von%20Blockzeiten%20im%20Kindergarten%2C%20in%20der%20Primar-%20und%20Hilfsschule.md) | Richtlinien über die Festsetzung von Blockzeiten im Kindergarten, in der Primar- und Hilfsschule |  | 1997-05-06 | 1997-05-06 |
 | [IV B/1/11](IV%20B-1-11%20Beitritt%20des%20Kantons%20Glarus%20zum%20Ostschweizerischen%20Schulabkommen%20%28Teilabkommen%20Sonderschulen%29.%E2%80%A6.md) | Beitritt des Kantons Glarus zum Ostschweizerischen Schulabkommen (Teilabkommen Sonderschulen). Vereinbarung betreffend die Uebernahme der Betriebsdefizite von Sonderschulen |  | 1988-11-29 | 1988-11-29 |
 | [IV B/1/12/1](IV%20B-1-12-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-05-01 | 1994-05-01 |
 | [IV B/1/12/2](IV%20B-1-12-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
