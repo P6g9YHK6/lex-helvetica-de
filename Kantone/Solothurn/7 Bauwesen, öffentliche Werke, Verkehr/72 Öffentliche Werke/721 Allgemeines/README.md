@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [721.5](721.5%20Submission/) | Submission | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="721.5%20Submission/721.51%20Interkantonale%20Vereinbarung%20%28Gegenrechtsvereinbarung%29%20%C3%BCber%20die%20Vergabe%20von%20Arbeiten%20und%20Lieferungen%E2%80%A6.md">721.51</a> Interkantonale Vereinbarung (Gegenrechtsvereinbarung) über die Vergabe von Arbeiten und Lieferungen des Baugewerbes für die kantonale Verwaltung<br>📄 <a href="721.5%20Submission/721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md">721.52</a> Interkantonale Vereinbarung über das öffentliche Beschaffungswesen<br>📄 <a href="721.5%20Submission/721.56%20Weisungen%20%C3%BCber%20die%20Anpassung%20von%20Honorarans%C3%A4tzen%20f%C3%BCr%20Architektur-%20und%20Ingenieurauftr%C3%A4ge%20per%201.%E2%80%A6.md">721.56</a> Weisungen über die Anpassung von Honoraransätzen für Architektur- und Ingenieuraufträge per 1. Januar 1996</details> |
+| [721.5](721.5%20Submission/) | Submission | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="721.5%20Submission/721.51%20Interkantonale%20Vereinbarung%20%28Gegenrechtsvereinbarung%29%20%C3%BCber%20die%20Vergabe%20von%20Arbeiten%20und%20Lieferungen%E2%80%A6.md">721.51</a> Interkantonale Vereinbarung (Gegenrechtsvereinbarung) über die Vergabe von Arbeiten und Lieferungen des Baugewerbes für die kantonale Verwaltung<br>📄 <a href="721.5%20Submission/721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md">721.52</a> Interkantonale Vereinbarung über das öffentliche Beschaffungswesen<br>📄 <a href="721.5%20Submission/721.53%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md">721.53</a> Beitritt zur interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994<br>📄 <a href="721.5%20Submission/721.56%20Weisungen%20%C3%BCber%20die%20Anpassung%20von%20Honorarans%C3%A4tzen%20f%C3%BCr%20Architektur-%20und%20Ingenieurauftr%C3%A4ge%20per%201.%E2%80%A6.md">721.56</a> Weisungen über die Anpassung von Honoraransätzen für Architektur- und Ingenieuraufträge per 1. Januar 1996</details> |
