@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [42](42%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Richter%20und%20Richterinnen%20sowie%E2%80%A6.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts |  | 1997-01-01 | 1997-01-01 |
 | [485](485%20Reglement%20f%C3%BCr%20die%20Sportpr%C3%BCfung%20der%20Volksschullehrer.md) | Reglement für die Sportprüfung der Volksschullehrer |  | 1986-08-01 | 1986-08-01 |
 | [795](795%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Zugersee.md) | Interkantonale Verordnung über die Schiffahrt auf dem Zugersee |  | 1951-04-01 | 1951-04-01 |
+| [42a](42a%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Verwaltungsrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter |  | 1997-01-01 | 1997-01-01 |

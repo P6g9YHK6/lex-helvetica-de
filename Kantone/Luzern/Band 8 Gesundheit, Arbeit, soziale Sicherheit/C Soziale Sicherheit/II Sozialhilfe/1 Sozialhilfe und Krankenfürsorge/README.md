@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [893](893%20Reglement%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20Lungen-%20und%20Aidskranke.md) | Reglement über den Unterstützungsfonds für Lungen- und Aidskranke |  | 1997-01-01 | 1997-01-01 |
 | [893c](893c%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten | Einführungsgesetz zum Opferhilfegesetz, EGOHG | 1993-07-01 | 1993-07-01 |
 | [894a](894a%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1986-09-23 | 1986-09-23 |
 | [894b](894b%20Beschluss%20%C3%BCber%20die%20Kostgeldans%C3%A4tze%20in%20Heimen%20nach%20%C2%A7%202%20des%20Heimfinanzierungsgesetzes%20%28SEV%29.md) | Beschluss über die Kostgeldansätze in Heimen nach § 2 des Heimfinanzierungsgesetzes | SEV | 1995-07-01 | 1995-07-01 |
