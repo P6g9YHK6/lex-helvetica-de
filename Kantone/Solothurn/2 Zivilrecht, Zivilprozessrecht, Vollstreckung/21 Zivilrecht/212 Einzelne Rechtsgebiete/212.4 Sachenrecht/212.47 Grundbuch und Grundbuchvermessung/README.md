@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [212.473.622](212.473.622%20Instruktion%20%C3%BCber%20die%20grundbuchliche%20Behandlung%20der%20G%C3%BCterzusammenlegung.md) | Instruktion über die grundbuchliche Behandlung der Güterzusammenlegung |  | 1946-04-01 | 1946-04-01 |
 | [212.473.82](212.473.82%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20des%20landwirtschaftlichen%20Ertragswertes.md) | Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes |  | 1996-01-01 | 1996-01-01 |
 | [212.473.91](212.473.91%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nachf%C3%BChrung%20der%20Vermessungswerke.md) | Gebührentarif für die Nachführung der Vermessungswerke |  | 1975-01-01 | 1975-01-01 |
+| [212.473.92](212.473.92%20Geb%C3%BChrentarif%20f%C3%BCr%20den%20Bezug%20von%20Daten%20der%20Amtlichen%20Vermessung.md) | Gebührentarif für den Bezug von Daten der Amtlichen Vermessung |  | 2004-05-01 | 2004-05-01 |
 | [212.474.1](212.474.1%20Grundbuchinspektorat%20des%20Kantons%20Solothurn.md) | Grundbuchinspektorat des Kantons Solothurn |  | 1957-10-04 | 1957-10-04 |
 | [212.477.1](212.477.1%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VaV-SO%29.md) | Verordnung über die amtliche Vermessung | VaV-SO | 1997-04-01 | 1998-11-27 |
 | [212.477.2](212.477.2%20Amtliche%20Vermessung%20-%20Unterteilung%20des%20Kantonsgebietes%20in%20Nachf%C3%BChrungskreise.md) | Amtliche Vermessung: Unterteilung des Kantonsgebietes in Nachführungskreise |  | 1997-03-04 | 1997-03-04 |
