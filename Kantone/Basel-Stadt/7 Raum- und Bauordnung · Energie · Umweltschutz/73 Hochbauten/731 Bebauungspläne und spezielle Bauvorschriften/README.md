@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [731.150.013](731.150.013%20Bebauungsplan%2013%20-%20Basel%20Dorenbachviadukt-Oberwilerstrasse-R%C3%BCmelinbach-SNCF%20-%20Bahneinschnitt%20%28BP%2013%29.md) | Bebauungsplan 13: Basel Dorenbachviadukt / Oberwilerstrasse / Rümelinbach / SNCF: Bahneinschnitt | BP 13 | 1990-08-30 | 1990-08-30 |
 | [731.150.049](731.150.049%20Bebauungsplan%2049%20-%20Basel%20St.%20Alban-Tal-St.%20Alban-Rheinweg-M%C3%BChlegraben-Weidengasse%20%28BP%2049%29.md) | Bebauungsplan 49: Basel St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse | BP 49 | 1990-08-20 | 1990-08-20 |
 | [731.150.068](731.150.068%20Bebauungsplan%2068%20-%20Basel%20Z%C3%BCrcherstrasse%20%28S%C3%A4geberg%29-Weidengasse-St.%20Alban-Teich%20%28BP%2068%29.md) | Bebauungsplan 68: Basel Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich | BP 68 | 1990-08-20 | 1990-08-20 |
 | [731.150.094](731.150.094%20Bebauungsplan%2094%20-%20Basel%20Hinterer%20Jakobsberg%20%28Areal%20der%20Christoph%20Merian%E2%80%A6%20%28BP%2094%29.md) | Bebauungsplan 94: Basel Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Giornicostrasse / Seltisbergstrasse / Im Spitzacker | BP 94 | 1987-06-25 | 1987-06-25 |
