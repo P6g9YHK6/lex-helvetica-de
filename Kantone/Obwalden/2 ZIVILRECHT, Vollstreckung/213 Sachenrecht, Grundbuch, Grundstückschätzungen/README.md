@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [213.111](213.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Abgabe%20von%20Ausz%C3%BCgen%E2%80%A6%20%28Geb%C3%BChrentarif%20AV%29.md) | Ausführungsbestimmungen über die Gebühren für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung | Gebührentarif AV | 1999-12-01 | 1999-12-01 |
 | [213.211](213.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20eines%20Grundwasserstromes%20als%20%C3%B6ffentliches%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung eines Grundwasserstromes als öffentliches Gewässer |  | 1972-02-01 | 1972-02-01 |
 | [213.212](213.212%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Grundwasservorkommen%20als%20%C3%B6ffentliche%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung der Grundwasservorkommen als öffentliche Gewässer |  | 1972-07-25 | 1972-07-25 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 1986-01-01 |
