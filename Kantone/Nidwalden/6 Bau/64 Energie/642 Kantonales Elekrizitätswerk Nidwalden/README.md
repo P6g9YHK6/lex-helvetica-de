@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [642.3](642.3%20Beteiligungen%20an%20Kraftwerken/) | Beteiligungen an Kraftwerken | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.31%20Gesetz%20betreffend%20die%20Erstellung%20von%20neuen%20Kraftwerkanlagen%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%E2%80%A6.md">642.31</a> Gesetz betreffend die Erstellung von neuen Kraftwerkanlagen des Kantonalen Elektrizitätswerkes Nidwalden<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.32%20Landratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%20Nidwalden%E2%80%A6.md">642.32</a> Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an den Centralschweizerischen Kraftwerken<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.33%20Vertrag%20zwischen%20den%20Centralschweizerischen%20Kraftwerken%2C%20Luzern%E2%80%A6%20%28Energielieferungsvertrag%20KKL%20%5B1%5D%29.md">642.33</a> Vertrag zwischen den Centralschweizerischen Kraftwerken, Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Leibstadt zu Beteiligungsbedingungen<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.34%20Vertrag%20zwischen%20den%20Centralschweizerischen%20Kraftwerken%20Luzern%E2%80%A6%20%28Energielieferungsvertrag%20KKG%20%5B1%5D%29.md">642.34</a> Vertrag zwischen den Centralschweizerischen Kraftwerken Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Gösgen-Däniken zu Beteiligungsbedingungen</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [642.12](642.12%20Reglement%20%C3%BCber%20die%20Bedingungen%20f%C3%BCr%20die%20Abgabe%20elektrischer%20Energie.md) | Reglement über die Bedingungen für die Abgabe elektrischer Energie |  | 1986-04-01 | 1986-04-01 |
