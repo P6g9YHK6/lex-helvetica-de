@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [421.010](421.010%20Vollziehungsverordnung%20zum%20Schulgesetz%20%28Volksschulverordnung%2C%20VSV%29.md) | Vollziehungsverordnung zum Schulgesetz | Volksschulverordnung, VSV | 2002-08-01 | 2002-08-01 |
 | [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
+| [421.050](421.050%20Verordnung%20%C3%BCber%20den%20Schulpsychologischen%20Dienst%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden |  | 2004-03-01 | 2004-03-01 |
 | [421.070](421.070%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeit%20von%20Lehrpersonen%20f%C3%BCr%20Kleinklassen%2C%20Realschulen%20und%20Sekundarschulen%E2%80%A6.md) | Verordnung über die Wählbarkeit von Lehrpersonen für Kleinklassen, Realschulen und Sekundarschulen sowie von Fachlehrpersonen |  | 2001-08-01 | 2001-08-01 |
 | [421.090](421.090%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bewilligung%20und%20Subventionierung%20von%20Fortbildungsurlauben%E2%80%A6.md) | Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
