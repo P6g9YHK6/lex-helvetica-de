@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,9 @@
 | [162.100](162.100%20Personalgesetz.md) | Personalgesetz |  | 2000-07-01 | 2000-07-01 |
 | [162.110](162.110%20%C3%9Cbergangsverordnung%20zum%20Personalgesetz%20%28VPG%29.md) | Übergangsverordnung zum Personalgesetz | VPG | 2000-07-01 | 2000-07-01 |
 | [162.130](162.130%20Verordnung%20betreffend%20den%20Wohnsitz%20von%20Beamten%20und%20Angestellten.md) | Verordnung betreffend den Wohnsitz von Beamten und Angestellten |  | 1969-02-04 | 1969-02-04 |
+| [162.200](162.200%20Verordnung%20zur%20Arbeitszeit%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%E2%80%A6%20%28Arbeitszeitverordnung%29.md) | Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Arbeitszeitverordnung | 2005-01-01 | 2005-01-01 |
 | [162.300](162.300%20Grossratsbeschluss%20betreffend%20Abbitte%20der%20von%20der%20Gesamtheit%20der%20Stimmberechtigten%20gew%C3%A4hlten%E2%80%A6.md) | Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen |  | 2000-07-01 | 2000-07-01 |
+| [162.410](162.410%20Verordnung%20betreffend%20Ferien%20und%20Urlaub%20der%20Mitarbeiterinnen%E2%80%A6%20%28Ferien-%20und%20Urlaubsverordnung%29.md) | Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Ferien- und Urlaubsverordnung | 2005-01-01 | 2005-01-01 |
 | [162.500](162.500%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz.md) | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz |  | 2000-07-01 | 2000-07-01 |
 | [162.800](162.800%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Hilfsassistentinnen%20bzw.%20-assistenten%20sowie%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. -assistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt |  | 2004-01-01 | 2004-01-01 |
 | [162.810](162.810%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Assistenten%20und%20Hilfsassistenten%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Assistenten und Hilfsassistenten an den Anstalten, Instituten und Seminaren der Universität Basel |  | 1997-01-14 | 1997-01-14 |
