@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.1412](10.1412%20Reglement%20%C3%BCber%20die%20Inspektorate%20der%20Volksschulen.md) | Reglement über die Inspektorate der Volksschulen |  | 1986-01-01 | 1986-01-01 |
+| [10.1421](10.1421%20Verordnung%20%C3%BCber%20den%20Schul%C3%A4rztlichen%20Dienst%20im%20Kanton%20Uri.md) | Verordnung über den Schulärztlichen Dienst im Kanton Uri |  | 1999-08-01 | 1999-08-01 |
 | [10.1425](10.1425%20Verordnung%20%C3%BCber%20den%20Schulzahn%C3%A4rztlichen%20Dienst%20im%20Kanton%20Uri.md) | Verordnung über den Schulzahnärztlichen Dienst im Kanton Uri |  | 1993-08-01 | 1993-08-01 |
 | [10.1431](10.1431%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Verpflegungs-%20und%20Unterkunftsdienst.md) | Verordnung über die Beitragsleistung des Kantons Uri an den Verpflegungs- und Unterkunftsdienst |  | 1984-08-01 | 1984-08-01 |
 | [10.1435](10.1435%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Sch%C3%BClertransportdienst.md) | Verordnung über die Beitragsleistung des Kantons Uri an den Schülertransportdienst |  | 1984-01-01 | 1984-01-01 |
