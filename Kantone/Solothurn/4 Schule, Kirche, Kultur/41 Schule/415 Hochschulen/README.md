@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.211](415.211%20Fachhochschulgesetz%20%28FHG%29.md) | Fachhochschulgesetz | FHG | 2002-04-19 | 2002-08-01 |
+| [415.211](415.211%20Fachhochschulgesetz%20%28FHG%29.md) | Fachhochschulgesetz | FHG | 2002-04-19 | 2005-01-01 |
 | [415.212](415.212%20Verordnung%20%C3%BCber%20die%20Fachhochschule%20des%20Kantons%20Solothurn%20%28Fachhochschulverordnung%29.md) | Verordnung über die Fachhochschule des Kantons Solothurn | Fachhochschulverordnung | 1998-05-01 | 1998-05-01 |
 | [415.213](415.213%20Verordnung%20%C3%BCber%20die%20Fachrichtungen%20und%20Schulstandorte%20der%20Fachhochschule.md) | Verordnung über die Fachrichtungen und Schulstandorte der Fachhochschule |  | 2002-04-19 | 2002-04-19 |
 | [415.214](415.214%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20Fachhochschulrates%20des%20Kantons%20Solothurn.md) | Verordnung über die Entschädigung des Fachhochschulrates des Kantons Solothurn |  | 1998-05-01 | 1998-05-01 |
