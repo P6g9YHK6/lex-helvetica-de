@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
+| [410.3](410.3%20Regionales%20Schulabkommen%20Innerschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Innerschweiz | RSZ | 2003-08-01 | 2003-08-01 |
 | [410.31](410.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%20Innerschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz |  | 1993-10-15 | 1993-10-15 |
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 1994-01-01 |
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 1994-10-20 |
