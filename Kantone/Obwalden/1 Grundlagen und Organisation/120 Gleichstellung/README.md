@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [120.1](120.1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Frauenstimm-%20und%20-wahlrechts.md) | Gesetz über die Einführung des Frauenstimm- und -wahlrechts |  | 1972-09-24 | 1972-09-24 |
+| [121.111](121.111%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Zusammenarbeit der Kantone Obwalden und Nidwalden zur Gleichstellung von Frau und Mann |  | 2002-04-18 | 2002-04-18 |
