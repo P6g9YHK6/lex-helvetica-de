@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [800.102](800.102%20Reglement%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat.md) | Reglement über den Gesundheits- und Ethikrat |  | 1996-12-01 | 1996-12-01 |
 | [800.200](800.200%20Verordnung%20%C3%BCber%20biomedizinische%20Forschung%20am%20Menschen.md) | Verordnung über biomedizinische Forschung am Menschen |  | 1995-07-05 | 1995-07-05 |
 | [801.10](801.10%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gesundheit%20und%20die%20Verh%C3%BCtung%20von%20Krankheiten%20und%20Unf%C3%A4llen.md) | Verordnung über die Förderung der Gesundheit und die Verhütung von Krankheiten und Unfällen |  | 1996-12-01 | 1996-12-01 |
+| [801.20](801.20%20Verordnung%20%C3%BCber%20die%20Strukturen%20der%20psychischen%20Gesundheit%20im%20Kanton%20Wallis.md) | Verordnung über die Strukturen der psychischen Gesundheit im Kanton Wallis |  | 1996-12-01 | 1996-12-01 |
