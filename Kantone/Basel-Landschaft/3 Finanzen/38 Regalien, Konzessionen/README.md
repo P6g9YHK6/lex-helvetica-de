@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [381.1](381.1%20Landratsbeschluss%20betreffend%20Bergwerkseigentum.md) | Landratsbeschluss betreffend Bergwerkseigentum |  | 1919-01-06 | 1919-01-06 |
 | [381.21](381.21%20Regierungsratsbeschluss%20betreffend%20die%20Verschmelzung%20der%20Saline%20Schweizerhalle%20mit%20den%20Aargauischen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verschmelzung der Saline Schweizerhalle mit den Aargauischen Salinen Rheinfelden und Ryburg |  | 1909-06-16 | 1909-06-16 |
 | [381.3](381.3%20Zusatzprotokoll%20zum%20Konzessionsvertrag-29.%20M%C3%A4rz%201963%20%5B1%5D.md) | Zusatzprotokoll zum Konzessionsvertrag vom 30. Oktober 1962 / 29. März 1963 [1] |  | 1963-03-29 | 1963-03-29 |
+| [381.4](381.4%20Zusatz%20zum%20Konzessionsvertrag.md) | Zusatz zum Konzessionsvertrag |  | 1976-01-01 | 1976-01-01 |
 | [381.5](381.5%20Landratsbeschluss%20betreffend%20die%20Erteilung%20einer%20Sch%C3%BCrfkonzession%20zur%20Erforschung%E2%80%A6.md) | Landratsbeschluss betreffend die Erteilung einer Schürfkonzession zur Erforschung des Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl |  | 1974-05-06 | 1974-05-06 |
 | [381.51](381.51%20Regierungsratsbeschluss%20betreffend%20Sch%C3%BCrfkonzession.md) | Regierungsratsbeschluss betreffend Schürfkonzession |  | 1974-09-03 | 1974-09-03 |
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 1972-01-01 |
