@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,8 @@
 | [446.350](446.350%20Ordnung%20f%C3%BCr%20die%20Ausstellung%20akademischer%20Zeugnisse%20an%20der%20Medizinischen%20Fakult%C3%A4t%20Basel.md) | Ordnung für die Ausstellung akademischer Zeugnisse an der Medizinischen Fakultät Basel |  | 2004-08-29 | 2004-08-29 |
 | [446.360](446.360%20Ordnung%20f%C3%BCr%20den%20Erwerb%20der%20Doktorw%C3%BCrde%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für den Erwerb der Doktorwürde an der Medizinischen Fakultät der Universität Basel |  | 2004-08-29 | 2004-08-29 |
 | [446.370](446.370%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20in%20Exercise%20and%20Sports%20Sciences%20%28Sport%20und%20Sportwissenschaften%29%E2%80%A6.md) | Ordnung für das Bachelorstudium in Exercise and Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel |  | 2003-06-15 | 2003-06-15 |
+| [446.380](446.380%20Ordnung%20f%C3%BCr%20das%20Masterstudium%20in%20Exercise%20and%20Sports%20Sciences%20%28Sport%20und%20Sportwissenschaften%29%E2%80%A6.md) | Ordnung für das Masterstudium in Exercise and Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel |  | 2005-01-01 | 2005-01-01 |
+| [446.390](446.390%20Ordnung%20f%C3%BCr%20das%20Masterstudium%20in%20Exercise%20and%20Health%20Sciences%20%28Sport%20in%20Pr%C3%A4vention%E2%80%A6.md) | Ordnung für das Masterstudium in Exercise and Health Sciences (Sport in Prävention und Rehabilitation) an der Medizinischen Fakultät der Universität Basel |  | 2005-01-01 | 2005-01-01 |
 | [446.420](446.420%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Aargau über die Zusammenarbeit zwischen der Medizinischen Fakultät der Universität Basel und den an der Ausbildung von Medizinstudenten beteiligten Spitälern im Kanton Aargau |  | 1985-06-11 | 1985-06-11 |
 | [446.540](446.540%20Ordnung%20der%20Philosophisch-Historischen%20Fakult%C3%A4t%20f%C3%BCr%20die%20Promotion%20zum%20Doktor%20der%20Philosophie.md) | Ordnung der Philosophisch-Historischen Fakultät für die Promotion zum Doktor der Philosophie |  | 2003-12-21 | 2003-12-21 |
 | [446.610](446.610%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20Wirtschaftswissenschaften%20an%20der%20Wirtschaftswissenschaftlichen%E2%80%A6.md) | Ordnung für das Bachelorstudium Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Basel |  | 2004-06-13 | 2004-06-13 |
