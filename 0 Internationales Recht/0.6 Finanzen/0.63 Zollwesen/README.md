@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.631](0.631%20Zollordnung%20im%20Allgemeinen/) | Zollordnung im Allgemeinen | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.631%20Zollordnung%20im%20Allgemeinen/0.631.2%20Zollverfahren/">0.631.2</a> Zollverfahren (14)</details> |
-| [0.632](0.632%20Zolltarife/) | Zolltarife | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.632%20Zolltarife/0.632.2%20Zollbehandlung%20GATT-WTO/">0.632.2</a> Zollbehandlung GATT/WTO (1)</details> |
+| [0.632](0.632%20Zolltarife/) | Zolltarife | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.632%20Zolltarife/0.632.2%20Zollbehandlung%20GATT-WTO/">0.632.2</a> Zollbehandlung GATT/WTO (2)</details> |
