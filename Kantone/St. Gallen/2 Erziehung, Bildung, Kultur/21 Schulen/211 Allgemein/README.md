@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [211.72](211.72%20Kantonsratsbeschluss%20%C3%BCber%20den%20Sonderkredit%20zur%20Umsetzung%20des%20Konzeptes%20Informatik-Bildungsoffensive.md) | Kantonsratsbeschluss über den Sonderkredit zur Umsetzung des Konzeptes Informatik-Bildungsoffensive |  | 2003-04-03 | 2003-04-03 |
 | [211.81](211.81%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) | Regionales Schulabkommen | 2001-08-13 | 2001-08-13 |
 | [211.82](211.82%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-08-01 | 2002-08-01 |
+| [211.83](211.83%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch%20strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
 | [211.9](211.9%20Schulbautenverordnung.md) | Schulbautenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [212.1](212.1%20Kindergartengesetz.md) | Kindergartengesetz |  | 2004-06-01 | 2004-06-01 |
 | [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
