@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [126.51.1](126.51.1%20Verordnung%20%C3%BCber%20die%20Besoldungen%20und%20die%20Arbeitszeit%20des%20Staatspersonals%20und%20der%20Lehrkr%C3%A4fte%E2%80%A6.md) | Verordnung über die Besoldungen und die Arbeitszeit des Staatspersonals und der Lehrkräfte an kantonalen Schulen |  | 1997-02-01 | 1997-02-01 |
 | [126.511.27](126.511.27%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Staatsbediensteten%20und%20der%20staatlichen%20Unfallkasse%20an%20die%20Pr%C3%A4mien%E2%80%A6.md) | Verordnung über die Beiträge der Staatsbediensteten und der staatlichen Unfallkasse an die Prämien der obligatorischen Nichtberufsunfallversicherung |  | 1994-01-01 | 1994-01-01 |
