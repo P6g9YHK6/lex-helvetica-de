@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126](126%20Geb%C3%BChren/) | Gebühren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126%20Geb%C3%BChren/126.2%20Gesetz%20betreffend%20den%20Tarif%20der%20Kanzleigeb%C3%BChren.md">126.2</a> Gesetz betreffend den Tarif der Kanzleigebühren</details> |
+| [126](126%20Geb%C3%BChren/) | Gebühren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="126%20Geb%C3%BChren/126.2%20Gesetz%20betreffend%20den%20Tarif%20der%20Kanzleigeb%C3%BChren.md">126.2</a> Gesetz betreffend den Tarif der Kanzleigebühren<br>📄 <a href="126%20Geb%C3%BChren/126.3%20Gesetz%20%C3%BCber%20Kompetenzabtretung%20an%20den%20Staatsrat%20zwecks%20Festsetzung%20von%20Abgaben%20und%20Geb%C3%BChren.md">126.3</a> Gesetz über Kompetenzabtretung an den Staatsrat zwecks Festsetzung von Abgaben und Gebühren</details> |
 | [129](129%20Verschiedene%20Bestimmungen/) | Verschiedene Bestimmungen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="129%20Verschiedene%20Bestimmungen/129.1%20Eid/">129.1</a> Eid (2)<br>📂 <a href="129%20Verschiedene%20Bestimmungen/129.2%20Siegel/">129.2</a> Siegel (1)<br>📂 <a href="129%20Verschiedene%20Bestimmungen/129.3%20Amtliche%20Feierlichkeiten/">129.3</a> Amtliche Feierlichkeiten (3)</details> |
