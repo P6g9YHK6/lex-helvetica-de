@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.822.719.7](0.822.719.7%20%C3%9Cbereinkommen%20Nr.%2087%20%C3%BCber%20die%20Vereinigungsfreiheit%20und%20den%20Schutz%20des%20Vereinigungsrechtes%20%281948%29.md) | Übereinkommen Nr. 87 vom 9. Juli 1948 über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes |  | 1976-03-25 | 2004-11-05 ([AS 2005 1747](https://fedlex.data.admin.ch/eli/oc/2005/279)) |
 | [0.822.719.9](0.822.719.9%20%C3%9Cbereinkommen%20Nr.%2098%20%C3%BCber%20die%20Anwendung%20der%20Grunds%C3%A4tze%20des%20Vereinigungsrechtes%20und%20des%20Rechtes%E2%80%A6%20%281949%29.md) | Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen |  | 2000-08-17 | 2000-08-17 ([AS 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
 | [0.822.720.0](0.822.720.0%20%C3%9Cbereinkommen%20Nr.%20100%20%C3%BCber%20die%20Gleichheit%20des%20Entgelts%20m%C3%A4nnlicher%20und%20weiblicher%20Arbeitskr%C3%A4fte%E2%80%A6%20%281951%29.md) | Übereinkommen Nr. 100 vom 29. Juni 1951 über die Gleichheit des Entgelts männlicher und weiblicher Arbeitskräfte für gleichwertige Arbeit |  | 1973-10-25 | 2004-09-23 ([AS 2005 1749](https://fedlex.data.admin.ch/eli/oc/2005/280)) |
+| [0.822.720.5](0.822.720.5%20%C3%9Cbereinkommen%20Nr.%20105%20%C3%BCber%20die%20Abschaffung%20der%20Zwangsarbeit%20%281957%29.md) | Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit |  | 1959-07-18 | 2005-03-16 ([AS 2005 1853](https://fedlex.data.admin.ch/eli/oc/2005/310)) |
 | [0.822.721.1](0.822.721.1%20%C3%9Cbereinkommen%20Nr.%20111%20%C3%BCber%20die%20Diskriminierung%20in%20Besch%C3%A4ftigung%20und%20Beruf%20%28mit%20Empfehlung%29.md) | Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung) |  | 1962-07-13 | 2005-03-14 ([AS 2005 1855](https://fedlex.data.admin.ch/eli/oc/2005/311)) |
 | [0.822.721.6](0.822.721.6%20%C3%9Cbereinkommen%20Nr.%20116%20%C3%BCber%20die%20teilweise%20Ab%C3%A4nderungen%20der%20von%20der%20Allgemeinen%20Konferenz%E2%80%A6%20%281961%29.md) | Übereinkommen Nr. 116 vom 26. Juni 1961 über die teilweise Abänderungen der von der Allgemeinen Konferenz der Internationalen Arbeitsorganisation auf ihren ersten zweiunddreissig Tagungen angenommenen Übereinkommen zur Vereinheitlichung der Bestimmungen betreffend die Ausarbeitung von Berichten über die Durchführung des Übereinkommens durch den Verwaltungsrat des Internationalen Arbeitsamtes |  | 1962-11-05 | 2002-01-25 ([AS 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.722.0](0.822.722.0%20%C3%9Cbereinkommen%20Nr.%20120%20%C3%BCber%20den%20Gesundheitsschutz%20im%20Handel%20und%20in%20B%C3%BCros%20%28mit%20Empfehlung%29.md) | Übereinkommen Nr. 120 vom 8. Juli 1964 über den Gesundheitsschutz im Handel und in Büros (mit Empfehlung) |  | 1967-02-18 | 2004-10-15 ([AS 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
