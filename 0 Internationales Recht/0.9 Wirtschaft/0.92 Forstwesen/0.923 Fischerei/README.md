@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.923.211](0.923.211%20Vollzugsverordnung%20zum%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Fischerei%E2%80%A6%20%282000%29.md) | Vollzugsverordnung vom 7. Dezember 2000 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee (mit Anhang) |  | 2001-01-01 | 2001-01-01 ([AS 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
+| [0.923.212](0.923.212%20Notenaustausch%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Fischerei%20im%20Genfersee%20%282000%29.md) | Notenaustausch vom 19./28. Dezember 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee |  | 2001-05-07 | 2001-05-07 ([AS 2003 499](https://fedlex.data.admin.ch/eli/oc/2003/108)) |
 | [0.923.22](0.923.22%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%E2%80%A6%20%281991%29.md) | Abkommen vom 29. Juli 1991 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Ausübung der Fischerei und den Schutz des aquatischen Lebensraumes im Grenzabschnitt des Doubs (mit Anhang) |  | 1993-07-01 | 1993-07-01 ([AS 1993 2445](https://fedlex.data.admin.ch/eli/oc/1993/2445_2445_2445)) |
 | [0.923.220.1](0.923.220.1%20Notenaustausch%20mit%20Frankreich%20betreffend%20die%20Auslegung%20von%20Artikel%206%20des%20Abkommens%E2%80%A6%20%281995%29.md) | Notenaustausch vom 30. Dezember 1995 zwischen der Schweiz und Frankreich betreffend die Auslegung von Artikel 6 des Abkommens vom 29. Juli 1991 über die Ausübung der Fischerei und den Schutz des aquatischen Lebensraumes im Grenzabschnitt des Doubs |  | 1996-01-01 | 1996-01-01 ([AS 1996 884](https://fedlex.data.admin.ch/eli/oc/1996/884_884_884)) |
 | [0.923.31](0.923.31%20%C3%9Cbereinkunft%20betreffend%20die%20Anwendung%20gleichartiger%20Bestimmungen%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Übereinkunft vom 5. Juli 1893 betreffend die Anwendung gleichartiger Bestimmungen für die Fischerei im Bodensee (mit Schlussprotokoll) |  | 1893-12-22 | 1967-10-01 ([AS 1967 1246](https://fedlex.data.admin.ch/eli/oc/1967/1246_1287_1280)) |
