@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [635.4.1](635.4.1%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge%20und%20Anh%C3%A4nger%20%28BMfzAG%29.md) | Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger | BMfzAG | 1968-01-01 | 2004-01-01 ([FR 2003_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2853/pdf_file)) |
+| [635.4.11](635.4.11%20Ausf%C3%BChrungsbeschluss%20zum%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge%20und%20Anh%C3%A4nger%20%28BMfzB%29.md) | Ausführungsbeschluss zum Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger | BMfzB | 2005-01-01 | 2005-01-01 |
 | [635.4.2](635.4.2%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe%20%28SStG%29.md) | Gesetz über die Besteuerung der Schiffe | SStG | 1975-01-01 | 2001-01-01 |
