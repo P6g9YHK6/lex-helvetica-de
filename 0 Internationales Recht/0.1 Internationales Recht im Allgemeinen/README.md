@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.13](0.13%20Eidgenossenschaft/) | Eidgenossenschaft. Kantone. Nachbarstaaten | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.13%20Eidgenossenschaft/0.132%20Gebiet/">0.132</a> Gebiet (6)</details> |
 | [0.14](0.14%20Staatsangeh%C3%B6rigkeit/) | Staatsangehörigkeit. Niederlassung und Aufenthalt | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.14%20Staatsangeh%C3%B6rigkeit/0.142%20Migration/">0.142</a> Migration (19)</details> |
-| [0.19](0.19%20Diplomatische%20und%20konsularische%20Beziehungen/) | Diplomatische und konsularische Beziehungen. Sondermissionen. Internationale Organisationen. Regelung von Streitigkeiten. Weitergeltung von Verträgen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.19%20Diplomatische%20und%20konsularische%20Beziehungen/0.191%20Diplomatische%20und%20konsularische%20Beziehungen/">0.191</a> Diplomatische und konsularische Beziehungen. Sondermissionen (1)<br>📂 <a href="0.19%20Diplomatische%20und%20konsularische%20Beziehungen/0.193%20Regelung%20internationaler%20Streitigkeiten/">0.193</a> Regelung internationaler Streitigkeiten (2)</details> |
+| [0.19](0.19%20Diplomatische%20und%20konsularische%20Beziehungen/) | Diplomatische und konsularische Beziehungen. Sondermissionen. Internationale Organisationen. Regelung von Streitigkeiten. Weitergeltung von Verträgen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.19%20Diplomatische%20und%20konsularische%20Beziehungen/0.191%20Diplomatische%20und%20konsularische%20Beziehungen/">0.191</a> Diplomatische und konsularische Beziehungen. Sondermissionen (1)<br>📂 <a href="0.19%20Diplomatische%20und%20konsularische%20Beziehungen/0.193%20Regelung%20internationaler%20Streitigkeiten/">0.193</a> Regelung internationaler Streitigkeiten (3)</details> |
