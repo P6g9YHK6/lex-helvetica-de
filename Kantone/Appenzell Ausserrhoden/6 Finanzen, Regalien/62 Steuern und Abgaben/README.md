@@ -1,0 +1,11 @@
+# 📂 AR 62: Steuern und Abgaben
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [622](622%20Spezielle%20Gemeindesteuern%20und%20-abgaben/) | Spezielle Gemeindesteuern und -abgaben | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="622%20Spezielle%20Gemeindesteuern%20und%20-abgaben/622.2%20Gesetz%20%C3%BCber%20die%20Berechtigung%20der%20Gemeinden%20zur%20Erhebung%20einer%20Vergn%C3%BCgungssteuer.md">622.2</a> Gesetz über die Berechtigung der Gemeinden zur Erhebung einer Vergnügungssteuer</details> |
