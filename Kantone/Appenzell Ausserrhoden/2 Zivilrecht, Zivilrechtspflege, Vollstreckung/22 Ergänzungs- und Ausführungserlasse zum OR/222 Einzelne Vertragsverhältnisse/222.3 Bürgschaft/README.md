@@ -1,0 +1,11 @@
+# 📂 AR 222.3: Bürgschaft
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [222.31](222.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Revision%20des%20XX.%20Titels%20des%20Obligationenrechts%20%28Die%20B%C3%BCrgschaft%29.md) | Verordnung zum Bundesgesetz vom 10. Dezember 1941 über die Revision des XX. Titels des Obligationenrechts (Die Bürgschaft) |  | 1957-01-01 | 1957-01-01 |
