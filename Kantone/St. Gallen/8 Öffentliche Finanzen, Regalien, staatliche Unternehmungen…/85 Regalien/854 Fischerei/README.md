@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [854.372](854.372%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Walensee.md) | Vereinbarung über die Ausübung der Fischerei im Walensee |  | 1981-03-12 | 1981-03-12 |
 | [854.373](854.373%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen Grenzgewässern |  | 1998-08-25 | 1998-08-25 |
 | [854.374](854.374%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern |  | 1981-03-12 | 1981-03-12 |
+| [854.375](854.375%20Vereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Angelfischerei%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Angelfischerei im schwyzerisch-st.gallischen Gebiet des Zürich-Obersees |  | 2004-01-01 | 2004-01-01 |
