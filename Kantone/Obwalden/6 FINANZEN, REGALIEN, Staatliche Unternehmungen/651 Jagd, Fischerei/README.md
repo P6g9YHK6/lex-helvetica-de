@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [651.1](651.1%20Gesetz%20%C3%BCber%20Jagd%2C%20Wild-%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Gesetz über Jagd, Wild- und Vogelschutz | Jagdgesetz | 1973-08-01 | 1973-08-01 |
+| [651.11](651.11%20Jagdverordnung.md) | Jagdverordnung | JagdV | 2005-03-15 | 2005-03-15 |
 | [651.111](651.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20der%20J%C3%A4ger.md) | Ausführungsbestimmungen über die Eignungsprüfung der Jäger |  | 2005-02-01 | 2005-02-01 |
 | [651.113](651.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegegemeinschaft.md) | Ausführungsbestimmungen über die Hegegemeinschaft |  | 1994-02-01 | 1994-02-01 |
 | [651.115](651.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegejagd%20auf%20Steinwild.md) | Ausführungsbestimmungen über die Hegejagd auf Steinwild |  | 1991-05-21 | 1991-05-21 |
