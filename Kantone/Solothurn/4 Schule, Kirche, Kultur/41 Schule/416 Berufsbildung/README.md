@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [416.115](416.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%E2%80%A6%20%28Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des beruflichen Unterrichts | Schulgeldvereinbarung | 1992-02-24 | 1992-02-24 |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
 | [416.161](416.161%20Verordnung%20%C3%BCber%20die%20Lehrmeisterkurse.md) | Verordnung über die Lehrmeisterkurse |  | 1991-07-01 | 1991-07-01 |
