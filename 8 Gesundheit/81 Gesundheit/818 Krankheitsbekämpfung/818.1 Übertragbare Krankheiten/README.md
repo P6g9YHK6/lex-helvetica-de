@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [818.101](818.101%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Epidemiengesetz%2C%20EpG%29.md) | Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) | EpG | 1974-07-01 | 2002-01-01 ([AS 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
-| [818.111](818.111%20Bundesbeschluss%20%C3%BCber%20die%20Kontrolle%20von%20Transplantaten.md) | Bundesbeschluss vom 22. März 1996 über die Kontrolle von Transplantaten |  | 1996-08-01 | 2002-01-01 ([AS 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [818.111](818.111%20Bundesbeschluss%20%C3%BCber%20die%20Kontrolle%20von%20Transplantaten.md) | Bundesbeschluss vom 22. März 1996 über die Kontrolle von Transplantaten |  | 1996-08-01 | 2002-10-18 ([AS 2002 3335](https://fedlex.data.admin.ch/eli/oc/2002/499)) |
 | [818.111.3](818.111.3%20Verordnung%20%C3%BCber%20die%20Kontrolle%20von%20Transplantaten.md) | Verordnung vom 26. Juni 1996 über die Kontrolle von Transplantaten |  | 1996-08-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.123.1](818.123.1%20Verordnung%20%C3%BCber%20mikrobiologische%20und%20serologische%20Laboratorien.md) | Verordnung vom 26. Juni 1996 über mikrobiologische und serologische Laboratorien |  | 1996-08-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [818.138.2](818.138.2%20Verordnung%20%C3%BCber%20Desinfektion%20und%20Entwesung.md) | Verordnung vom 4. November 1981 über Desinfektion und Entwesung |  | 1982-01-01 | 2002-05-01 ([AS 2002 573](https://fedlex.data.admin.ch/eli/oc/2002/131)) |
