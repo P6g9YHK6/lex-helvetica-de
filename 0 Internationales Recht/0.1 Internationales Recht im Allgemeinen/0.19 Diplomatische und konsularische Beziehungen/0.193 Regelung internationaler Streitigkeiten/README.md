@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.193.413.14](0.193.413.14%20Vergleichsvertrag%20mit%20D%C3%A4nemark%20%281924%29.md) | Vergleichsvertrag vom 6. Juni 1924 zwischen der Schweiz und Dänemark |  | 1925-05-18 | 1925-05-18 ([AS 41 300](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Vertrag%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20mit%20Spanien%20%281926%29.md) | Vertrag vom 20. April 1926 zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren zwischen der Schweiz und Spanien |  | 1927-01-29 | 1927-01-29 ([AS 43 56](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.45](0.193.413.45%20Vertrag%20mit%20Finnland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281927%29.md) | Vertrag vom 16. November 1927 zwischen der Schweiz und Finnland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1928-06-11 | 1928-06-11 ([AS 44 398](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
+| [0.193.413.72](0.193.413.72%20Vertrag%20mit%20Griechenland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281925%29.md) | Vertrag vom 21. September 1925 zwischen der Schweiz und Griechenland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1929-02-28 | 1929-02-28 ([AS 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.54](0.193.414.54%20Vertrag%20mit%20Italien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281924%29.md) | Vertrag vom 20. September 1924 zwischen der Schweiz und Italien zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1925-01-29 | 1925-01-29 ([AS 41 179](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Vertrag%20mit%20Japan%20zur%20gerichtlichen%20Erledigung%20von%20Streitigkeiten%20%281924%29.md) | Vertrag vom 26. Dezember 1924 zwischen der Schweiz und Japan zur gerichtlichen Erledigung von Streitigkeiten |  | 1925-12-19 | 1925-12-19 ([AS 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Vergleichsvertrag%20mit%20Norwegen%20%281925%29.md) | Vergleichsvertrag vom 21. August 1925 zwischen der Schweiz und Norwegen |  | 1926-07-08 | 1926-07-08 ([AS 42 280](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
