@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [70.1115](70.1115%20Konkordat%20betreffend%20den%20Besuch%20des%20Zentralschweizerischen%20Technikums%20Luzern%20und%20die%20Leistung%E2%80%A6.md) | Konkordat betreffend den Besuch des Zentralschweizerischen Technikums Luzern und die Leistung von Beiträgen der Kantone Uri, Schwyz, Unterwalden ob dem Wald, Unterwalden nid dem Wald, Zug und Wallis an das Zentralschweizerische Technikum Luzern. |  | 1995-01-06 | 1995-01-06 |
 | [70.1117](70.1117%20Kreditbeschluss%20zur%20%C3%9Cbernahme%20des%20Betriebsdefizits%20des%20Vereins%20%C2%ABDamenschneiderinnen-Atelier%20Uri%C2%BB.md) | Kreditbeschluss zur Übernahme des Betriebsdefizits des Vereins «Damenschneiderinnen-Atelier Uri» |  | 1995-03-24 | 1995-03-24 |
 | [70.1121](70.1121%20Vorschriften%20f%C3%BCr%20das%20Haushaltlehrwesen.md) | Vorschriften für das Haushaltlehrwesen |  | 1961-10-02 | 1961-10-02 |
+| [70.1125](70.1125%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20im%20Kanton%20Uri.md) | Reglement über die Berufsmaturität im Kanton Uri |  | 1999-10-01 | 1999-10-01 |
