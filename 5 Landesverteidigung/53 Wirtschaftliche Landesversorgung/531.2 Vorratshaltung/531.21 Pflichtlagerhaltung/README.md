@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [531.215](531.215%20Obligatorische%20Pflichtlagerhaltung/) | Obligatorische Pflichtlagerhaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.1%20Lebens-%20und%20Futtermittel/">531.215.1</a> Lebens- und Futtermittel (1)<br>📂 <a href="531.215%20Obligatorische%20Pflichtlagerhaltung/531.215.2%20D%C3%BCngemittel/">531.215.2</a> Düngemittel (1)</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [531.211](531.211%20Verordnung%20%C3%BCber%20die%20allgemeinen%20Grunds%C3%A4tze%20der%20Vorratshaltung%20%28Vorratshaltungsverordnung%29.md) | Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung) |  | 1983-09-01 | 2001-07-01 ([AS 2001 1448](https://fedlex.data.admin.ch/eli/oc/2001/207)) |
