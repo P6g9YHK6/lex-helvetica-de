@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [411](411%20Kindergarten%20und%20Volksschule/) | Kindergarten und Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Kindergarten%20und%20Volksschule/411.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.910</a> Konkordat über die Schulkoordination</details> |
+| [413](413%20Berufsbildung/) | Berufsbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413%20Berufsbildung/413.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung.md">413.911</a> Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung</details> |
 | [414](414%20Hochschule%20und%20Universit%C3%A4t/) | Hochschule und Universität | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.910%20Interkantonale%20Universit%C3%A4tsvereinbarung.md">414.910</a> Interkantonale Universitätsvereinbarung<br>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md">414.911</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung<br>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.921%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md">414.921</a> Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen<br>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.930%20Interkantonale%20Universit%C3%A4tsvereinbarung.md">414.930</a> Interkantonale Universitätsvereinbarung<br>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.931%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md">414.931</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung</details> |
 | [418](418%20Ausbildungsabschl%C3%BCsse/) | Ausbildungsabschlüsse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="418%20Ausbildungsabschl%C3%BCsse/418.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md">418.910</a> Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen</details> |
 | [442](442%20Kulturelle%20Stiftungen/) | Kulturelle Stiftungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="442%20Kulturelle%20Stiftungen/442.001%20Standeskommissionsbeschluss%20betreffend%20die%20Verwaltung%20der%20Stiftung%20Pro%20Innerrhoden%20%28StKB%20Pro%20I.Rh.%29.md">442.001</a> Standeskommissionsbeschluss betreffend die Verwaltung der Stiftung Pro Innerrhoden</details> |
