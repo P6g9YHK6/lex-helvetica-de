@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [242.15](242.15%20Verordnung%20%C3%BCber%20die%20Voraussetzungen%20der%20Erteilung%20der%20erweiterten%20Befugnisse%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Verordnung über die Voraussetzungen der Erteilung der erweiterten Befugnisse an Beamte und Angestellte der Notariate sowie die Durchführung der Fachprüfungen | Weiterbildungsverordnung | 1992-01-01 | 1992-01-01 |
 | [242.5](242.5%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Notariatskreise%20und%20den%20Sitz%20der%20Notariate.md) | Beschluss des Kantonsrates über die Notariatskreise und den Sitz der Notariate |  | 1989-01-01 | 1989-01-01 |
 | [244](244%20Verordnung%20%C3%BCber%20die%20Archive%20der%20Notariate%20%28Notariatsarchiv-Verordnung%29.md) | Verordnung über die Archive der Notariate | Notariatsarchiv-Verordnung | 1990-01-01 | 1990-01-01 |
 | [245](245%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20neue%20Feststellung%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn |  | 1907-11-30 | 1907-11-30 |
