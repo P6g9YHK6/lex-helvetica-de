@@ -1,0 +1,135 @@
+---
+canton: "LU"
+nr: "949"
+title: "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse"
+short: "IVTH"
+link: "https://srl.lu.ch/app/de/texts_of_law/949"
+version_date: "2003-02-04"
+type: "Interkantonale Vereinbarung"
+adopted: "1998-10-23"
+in_force_since: "2003-02-04"
+source_format: "pdf"
+---
+
+## Nr. 949 Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) 
+
+## vom 23. Oktober 1998* (Stand 4. Februar 2003)
+
+## 1. Abschnitt: Allgemeine Bestimmungen
+
+### Art. 1 <a id="art-1"></a>
+
+Zweck und Inhalt
+
+<sup>1</sup> Die vorliegende Vereinbarung wird zu dem Zwecke geschlossen, technische Handelshemmnisse, die zwischen der Schweiz und dem Ausland oder zwischen den Kantonen bestehen, abzubauen.
+
+<sup>2</sup> Die Vereinbarung regelt: a. die Zusammenarbeit der Kantone; b. die Organisation des Interkantonalen Organs Technische Handelshemmnisse (Interkantonales Organ) sowie dessen Aufgaben und Kompetenzen; c. die Finanzierung der Tätigkeit des Interkantonalen Organs.
+
+### 3
+
+#### Art. 2 <a id="art-2"></a>
+
+2
+
+b. Technische Vorschriften: Rechtsverbindliche Regeln, deren Einhaltung die Voraussetzung bildet, damit Produkte angeboten, in Verkehr gebracht, in Betrieb genommen, verwendet oder entsorgt werden dürfen, insbesondere Regeln hinsichtlich:
+
+- 1. der Beschaffenheit, der Eigenschaften, der Verpackung, der Beschriftung oder des Konformitätszeichens von Produkten;
+- 2. der Herstellung, des Transportes oder der Lagerung von Produkten;
+- 3. der Prüfung, der Konformitätsbewertung, der Anmeldung, der Zulassung oder des Verfahrens zur Erlangung des Konformitätszeichens.[^art_2-1] c. Technische Normen: Nicht rechtsverbindliche, durch normenschaffende Organisationen aufgestellte Regeln, Leitlinien oder Merkmale, welche insbesondere die Herstellung, die Beschaffenheit, die Eigenschaften, die Verpackung oder die Beschriftung von Produkten oder die Prüfung oder die Konformitätsbewertungen betreffen.
+
+[^art_2-1]: Art. 3 lit. b THG
+
+## 2. Abschnitt: Interkantonales Organ
+
+### Art. 3 <a id="art-3"></a>
+
+Organisation
+
+<sup>1</sup> Für den Vollzug der vorliegenden Vereinbarung wird ein Interkantonales Organ Technische Handelshemmnisse gebildet, das sich mittels einer Geschäftsordnung selbst organisiert.
+
+<sup>2</sup> Jede Kantonsregierung der an der Vereinbarung teilnehmenden Kantone delegiert aus ihrer Mitte ein Mitglied in dieses Interkantonale Organ.
+
+<sup>3</sup> Das Interkantonale Organ kann für die Vorbereitung und den Vollzug seiner Geschäfte a. einen leitenden Ausschuss, b. ein ständiges oder nichtständiges Sekretariat, c. ständige oder nichtständige Fachkommissionen bezeichnen. Es regelt deren Aufgaben und Kompetenzen in einem Organisationsreglement.
+
+### 3
+
+#### Art. 4 <a id="art-4"></a>
+
+#### Art. 5 <a id="art-5"></a>
+
+Beschlussfassung
+
+<sup>1</sup> Das Interkantonale Organ fasst seine Beschlüsse mit einer Mehrheit von 18 Stimmen.
+
+<sup>2</sup> Jedes Mitglied hat eine Stimme.
+
+<sup>3</sup> Das Weitere regelt das Interkantonale Organ in seiner Geschäftsordnung.
+
+## 3. Abschnitt: Interkantonale Vorschriften betreffend Anforderungen an Bauwerke 
+
+### Art. 6 <a id="art-6"></a>
+
+Grundsätze
+
+<sup>1</sup> Das Interkantonale Organ erlässt Vorschriften über Anforderungen an Bauwerke, soweit der Erlass dieser Vorschriften nicht in den Kompetenzbereich des Bundes fällt und es sich zum Abbau technischer Handelshemmnisse als notwendig erweist.
+
+<sup>2</sup> Es berücksichtigt international harmonisierte Normen. Unterschiedlichen Bedingungen der Kantone und Gemeinden geographischer, klimatischer oder lebensgewohnheitlicher Art sowie unterschiedlichen Schutzniveaus kann jedoch Rechnung getragen werden.
+
+<sup>3</sup> Diese Vorschriften sind für die Kantone verbindlich.
+
+<sup>4</sup> Vorbehalten bleiben die kantonalen oder kommunalen Vorschriften über den Orts- und Landschaftsschutz sowie die Denkmalpflege.
+
+## 4. Abschnitt: Richtlinien zum kantonalen Vollzug von Bundesvorschriften über das Inverkehrbringen von Produkten 
+
+### Art. 7 <a id="art-7"></a>
+
+Grundsätze
+
+<sup>1</sup> Das Interkantonale Organ erlässt auf Antrag eines Kantons oder des leitenden Ausschusses Richtlinien zur Harmonisierung des Vollzugs von Vorschriften über das Inverkehrbringen von Produkten, soweit der Bund diesen den Kantonen übertragen hat.
+
+<sup>2</sup> Diese Richtlinien sind für die Kantone verbindlich.
+
+### Art. 8 <a id="art-8"></a>
+
+4
+
+a. der Produkte, die in Bezug auf Gesundheit und Sicherheit nur eine untergeordnete Rolle spielen[^art_8-1] ; b. Produkten, die nur für einen einzelnen spezifischen Anwendungsfall vorgesehen sind. [^art_8-2]
+
+<sup>2</sup> Diese Vollzugsrichtlinien sind für die Kantone verbindlich.
+
+[^art_8-1]: Art. 4 Ziff. 5 der Bauprodukterichtlinie (Richtlinie 89/106/EWG des Rates vom 21. Dezember 1988 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten der EU über Bauprodukte; Abl. Nr. L 40 vom 12. 2. 1989, S. 12. Geändert durch die Richtlinie 93/68/EWG des Rates vom 22.7.1993. (Abl. Nr. L 220 vom 30.8.1993, S. 1. Der Text der Richtlinie kann bei der Eidgenössischen Drucksachen- und Materialzentrale, 3000 Bern, oder beim Schweizerischen Informationszentrum für technische Regeln, switec, Mühlebachstrasse 54, 8008 Zürich, bezogen werden.) 
+[^art_8-2]: Protokollerklärung Nr. 2 zur Bauprodukterichtlinie.
+
+## 5. Abschnitt: Interkantonale Vorschriften über das Inverkehrbringen von Produkten 
+
+### Art. 9 <a id="art-9"></a>
+
+Grundsätze
+
+<sup>1</sup> Das Interkantonale Organ erlässt Vorschriften über das Inverkehrbringen von Produkten, soweit der Bund nicht zuständig ist oder er keine Regelungen erlassen hat und es sich zum Abbau technischer Handelshemmnisse zwischen den Kantonen oder zwischen den Kantonen und dem Ausland als notwendig erweist.
+
+<sup>2</sup> Es kann dabei auf international harmonisierte technische Normen verweisen.
+
+<sup>3</sup> Diese Vorschriften sind für die Kantone verbindlich.
+
+## 6. Abschnitt: Finanzen
+
+### 5
+
+#### Art. 10 <a id="art-10"></a>
+
+## 7. Abschnitt: Schlussbestimmungen
+
+### Art. 11 <a id="art-11"></a>
+
+Publikation der Vorschriften und Richtlinien Die Kantone sorgen für die Publikation der vom Interkantonalen Organ erlassenen Vorschriften und Richtlinien gemäss ihren Bestimmungen.
+
+### Art. 12 <a id="art-12"></a>
+
+Beitritt und Austritt
+
+<sup>1</sup> Der Beitritt zur Vereinbarung oder der Austritt aus dieser ist dem Interkantonalen Organ gegenüber zu erklären, das diesen dem Bund mitteilt. Bis zum Inkrafttreten der Vereinbarung hat die Mitteilung an die Konferenz der Kantonsregierungen zu erfolgen.
+
+<sup>2</sup> Der Austritt tritt in Kraft auf Ende des dritten der Austrittserklärung folgenden Kalenderjahres.
+
+### Art. 13 <a id="art-13"></a>
