@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [410.444](410.444%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
 | [410.5](410.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%2C%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweise | Maturitäts-Anerkennungsreglement, MAR | 1995-08-01 | 1995-08-01 |
 | [410.6](410.6%20Musikschulverordnung%20%28MuSG%29.md) | Musikschulverordnung | MuSG | 1998-08-01 | 1998-08-01 |
+| [410.7](410.7%20Verordnung%20%C3%BCber%20Datenbearbeitung%20im%20Bildungsbereich%20%28Bildungsdatenverordnung%29.md) | Verordnung über Datenbearbeitung im Bildungsbereich | Bildungsdatenverordnung | 1999-08-15 | 1999-08-15 |
