@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
 
 ## Bereiche
 
@@ -26,6 +26,7 @@
 | [0.142.111.631.7](0.142.111.631.7%20Erkl%C3%A4rung%20mit%20%C3%96sterreich-Ungarn%20betreffend%20die%20Wieder%C3%BCbernahme%20ehemaliger%20Staatsangeh%C3%B6riger%20%281887%29.md) | Erklärung vom 21./28. Oktober 1887 zwischen der Schweiz und Österreich-Ungarn betreffend die Wiederübernahme ehemaliger Staatsangehöriger |  | 1887-10-28 | 1887-10-28 ([AS 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Erkl%C3%A4rung%20mit%20%C3%96sterreich%20betreffend%20das%20gegenseitige%20R%C3%BCckschubsrecht%20auf%20der%20Bahnlinie%20St.%E2%80%A6%20%281911%29.md) | Erklärung vom 15. März 1911 zwischen der Schweiz und Österreich betreffend das gegenseitige Rückschubsrecht auf der Bahnlinie St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([AS 27 135](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.636](0.142.111.636%20Provisorische%20Vereinbarung%20mit%20der%20Republik%20%C3%96sterreich%20betreffend%20die%20Berufsaus%C3%BCbung%20durch%E2%80%A6%20%281947%29.md) | Provisorische Vereinbarung vom 30. April 1947 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich betreffend die Berufsausübung durch die Handelsreisenden und die Zollbehandlung von Warenmustern |  | 1948-02-25 | 1948-02-25 ([AS 1948 216](https://fedlex.data.admin.ch/eli/oc/1948/216_204_178)) |
+| [0.142.111.637](0.142.111.637%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Gastarbeitnehmern%20%28Stagiaires%29%20mit%20der%20Republik%20%C3%96sterreich%20%281956%29.md) | Vereinbarung vom 19. März 1956 über den Austausch von Gastarbeitnehmern (Stagiaires) zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich |  | 1956-05-15 | 1979-01-01 ([AS 1979 156](https://fedlex.data.admin.ch/eli/oc/1979/156_156_156)) |
 | [0.142.111.638](0.142.111.638%20Abkommen%20mit%20der%20%C3%96sterreichischen%20Bundesregierung%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281950%29.md) | Abkommen vom 14. September 1950 zwischen dem Schweizerischen Bundesrat und der Österreichischen Bundesregierung über die gegenseitige Aufhebung der Visum-(Sichtvermerk)Pflicht |  | 1950-09-14 | 1950-09-14 ([AS 1951 644](https://fedlex.data.admin.ch/eli/oc/1951/644_642_660)) |
 | [0.142.111.638.1](0.142.111.638.1%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20besondere%20Massnahmen%20anl%C3%A4sslich%20der%20Aufhebung%E2%80%A6%20%281950%29.md) | Abkommen vom 14. September 1950 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über besondere Massnahmen anlässlich der Aufhebung der Visum-(Sichtvermerk)Pflicht |  | 1951-05-04 | 1951-05-04 ([AS 1951 645](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.638.3](0.142.111.638.3%20Briefwechsel%20mit%20%C3%96sterreich%20betreffend%20die%20gegenseitige%20Aufhebung%20des%20Passzwanges%20beim%E2%80%A6%20%281957%29.md) | Briefwechsel vom 1. Juni 1957 zwischen der Schweiz und Österreich betreffend die gegenseitige Aufhebung des Passzwanges beim Personenverkehr an der Grenze |  | 1957-06-15 | 1957-06-15 ([AS 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
