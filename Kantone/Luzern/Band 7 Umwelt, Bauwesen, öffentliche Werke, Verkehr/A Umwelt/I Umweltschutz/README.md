@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -36,3 +36,4 @@
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701b](701b%20Verordnung%20zur%20kurzfristigen%20Bek%C3%A4mpfung%20%C3%BCberm%C3%A4ssiger%20Luftschadstoffimmissionen%E2%80%A6%20%28Smog-Verordnung%29.md) | Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoffimmissionen zufolge austauscharmer Wetterlagen | Smog-Verordnung | 2004-01-01 | 2004-01-01 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
+| [775b](775b%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Verordnung über die Personenbeförderung |  | 2004-04-01 | 2004-04-01 |
