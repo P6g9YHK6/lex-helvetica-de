@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
 | [215.531.2](215.531.2%20Reglement%20%C3%BCber%20Aufnahme%20und%20Promotion%20im%20Lehramtskurs.md) | Reglement über Aufnahme und Promotion im Lehramtskurs |  | 1982-02-15 | 1982-02-15 |
+| [215.532.1](215.532.1%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20das%20kantonale%20Lehrerseminar%20und%20die%20Seminarabteilungen%E2%80%A6.md) | Reglement über die Aufnahme in das kantonale Lehrerseminar und die Seminarabteilungen der Kantonsschulen |  | 1987-04-16 | 1987-04-16 |
 | [215.532.3](215.532.3%20Reglement%20betreffend%20den%20%C3%9Cbertritt%20aus%20der%20Seminarabteilung%20Talhof%20in%20die%20kantonalen%E2%80%A6.md) | Reglement betreffend den Übertritt aus der Seminarabteilung Talhof in die kantonalen Lehrerseminarien |  | 1978-02-15 | 1978-02-15 |
 | [215.539.3](215.539.3%20Grossratsbeschluss%20%C3%BCber%20den%20Einbau%20einer%20Mensa%20und%20weitere%20Erg%C3%A4nzungs-%20und%20Restaurationsarbeiten%E2%80%A6.md) | Grossratsbeschluss über den Einbau einer Mensa und weitere Ergänzungs- und Restaurationsarbeiten im Lehrerseminar Mariaberg in Rorschach |  | 1975-04-03 | 1975-04-03 |
 | [215.552.1](215.552.1%20Aufnahmereglement%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars.md) | Aufnahmereglement des Arbeits- und Hauswirtschaftslehrerinnenseminars |  | 1983-10-16 | 1983-10-16 |
