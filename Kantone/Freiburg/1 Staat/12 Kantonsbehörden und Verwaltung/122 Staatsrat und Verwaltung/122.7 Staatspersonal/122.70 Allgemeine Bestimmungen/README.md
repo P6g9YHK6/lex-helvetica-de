@@ -2,11 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
 | [122.70.43](122.70.43%20Verordnung%20%C3%BCber%20die%20Wiedereingliederung%20von%20Menschen%20mit%20gesundheitlichen%20Einschr%C3%A4nkungen%20%28WEV%29.md) | Verordnung über die Wiedereingliederung von Menschen mit gesundheitlichen Einschränkungen | WEV | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 110 / d 114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10365/pdf_file)) |
+| [122.70.82](122.70.82%20Beschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20Programme%20zur%20F%C3%B6rderung%20der%20freiwilligen%20Pensionierung%20in%20den%20vom%20Staat%E2%80%A6.md) | Beschluss über Beiträge an Programme zur Förderung der freiwilligen Pensionierung in den vom Staat subventionierten Institutionen |  | 2003-01-01 | 2003-01-01 |
