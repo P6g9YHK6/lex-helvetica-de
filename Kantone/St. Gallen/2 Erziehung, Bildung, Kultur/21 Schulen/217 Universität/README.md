@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [217.618](217.618%20Satzung%20f%C3%BCr%20die%20Schweizerischen%20Verwaltungskurse%20an%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Satzung für die Schweizerischen Verwaltungskurse an der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-04-01 | 1998-04-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
 | [217.8](217.8%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019 |  | 1998-11-30 | 1998-11-30 |
+| [217.81](217.81%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) |  | 1998-12-23 | 1998-12-23 |
