@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [943](943%20Handel/) | Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="943%20Handel/943.11%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">943.11</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
 
 ## Erlasse
 
