@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [962.151](962.151%20Reglement%20f%C3%BCr%20die%20Unterst%C3%BCtzungskasse%20der%20Strafanstalt%20Saxerriet.md) | Reglement für die Unterstützungskasse der Strafanstalt Saxerriet |  | 1983-01-01 | 1983-01-01 |
 | [962.51](962.51%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1989-01-01 | 1989-01-01 |
+| [962.52](962.52%20Ausf%C3%BChrungsbestimmungen%20zur%20ostschweizerischen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Ausführungsbestimmungen zur ostschweizerischen Vereinbarung über den Vollzug freiheitsentziehender Strafen und Massnahmen |  | 1996-01-01 | 1996-01-01 |
 | [962.6](962.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-05-01 | 1995-05-01 |
 | [962.61](962.61%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-04-11 | 1995-04-11 |
 | [962.91](962.91%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20und%20Erweiterung%20des%20Erziehungsheims%20Platanenhof%20und%20den%20Neubau%E2%80%A6.md) | Grossratsbeschluss über die Übernahme und Erweiterung des Erziehungsheims Platanenhof und den Neubau eines Durchgangsheims in Oberuzwil |  | 1979-06-28 | 1979-06-28 |
