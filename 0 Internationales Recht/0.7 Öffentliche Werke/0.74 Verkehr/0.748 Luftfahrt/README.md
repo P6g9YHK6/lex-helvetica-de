@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Polen%20%C3%BCber%20den%20zivilen%20Luftverkehr%20%281961%29.md) | Abkommen vom 18. Mai 1961 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik Polen über den zivilen Luftverkehr |  | 1963-05-13 | 1970-07-27 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Provisorische%20Vereinbarung%20mit%20Portugal%20betreffend%20Lufttransporte%20%28mit%20Notenaustausch%29.md) | Provisorische Vereinbarung vom 9. Dezember 1946 zwischen der Schweiz und Portugal betreffend Lufttransporte (mit Notenaustausch) |  | 1946-12-09 | 1975-08-30 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.196.81](0.748.127.196.81%20Abkommen%20mit%20der%20Republik%20Senegal%20%C3%BCber%20den%20Luftverkehr%20%281963%29.md) | Abkommen vom 23. Januar 1963 zwischen der Schweiz und der Republik Senegal über den Luftverkehr |  | 1964-09-07 | 1983-10-12 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.196.98](0.748.127.196.98%20Abkommen%20mit%20der%20Republik%20Sudan%20%C3%BCber%20Luftverkehrslinien%20zwischen%20ihren%20Gebieten%20und%20dar%C3%BCber%E2%80%A6%20%281963%29.md) | Abkommen vom 18. Februar 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Sudan über Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1964-09-21 | 1983-04-04 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.197.49](0.748.127.197.49%20Abkommen%20mit%20der%20Togolesischen%20Republik%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Abkommen vom 3. Dezember 1980 zwischen der Schweizerischen Eidgenossenschaft und der Togolesischen Republik über den Luftverkehr (mit Anhang) |  | 1983-04-12 | 1983-04-12 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.54](0.748.127.197.54%20Abkommen%20mit%20Trinidad%20und%20Tobago%20%C3%BCber%20Luftverkehrslinien%20%281971%29.md) | Abkommen vom 15. Dezember 1971 zwischen der Schweizerischen Eidgenossenschaft und Trinidad und Tobago über Luftverkehrslinien |  | 1974-01-14 | 1974-01-14 ([AS 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
