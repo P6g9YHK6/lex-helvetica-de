@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [RiE 731.150.069](RiE%20731.150.069%20Bebauungsplan%2069%20-%20Riehen%20In%20den%20Weilmatten-In%E2%80%A6%20%28BP%2069%29.md) | Bebauungsplan 69: Riehen In den Weilmatten / In den Mühlematten / Mühlemattweg / Weilmattweg / Wiesendammpromenade | BP 69 | 1984-08-30 | 1984-08-30 |
 | [RiE 731.150.082.a](RiE%20731.150.082.a%20Bebauungsplan%2082a%20-%20Riehen%E2%80%A6%20%28BP%2082a%29.md) | Bebauungsplan 82a: Riehen Im Schlipf / Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg / Ritterweg / Nägeliweg / Heissensteinweg / Petrisweg | BP 82a | 1978-04-25 | 1978-04-25 |
+| [RiE 731.150.099](RiE%20731.150.099%20Bebauungsplan%2099%20-%20Riehen%20Steingrubenweg-Auf%20der%20Bischoffh%C3%B6he%20%28BP%2099%29.md) | Bebauungsplan 99: Riehen Steingrubenweg / Auf der Bischoffhöhe | BP 99 | 1990-08-21 | 1990-08-21 |
 | [RiE 731.150.126](RiE%20731.150.126%20Bebauungsplan%20126%20-%20R%C3%B6merfeldstrasse-Sch%C3%A4ferstrasse-Kohlistieg-Bluttrainweg%20%28BP%20126%29.md) | Bebauungsplan 126: Römerfeldstrasse / Schäferstrasse / Kohlistieg / Bluttrainweg | BP 126 | 1987-05-07 | 1987-05-07 |
 | [RiE 731.150.127](RiE%20731.150.127%20Bebauungsplan%20127%20-%20Riehen%E2%80%A6%20%28BP%20127%29.md) | Bebauungsplan 127: Riehen Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg / Roggenstrasse | BP 127 | 1987-05-07 | 1987-05-07 |
