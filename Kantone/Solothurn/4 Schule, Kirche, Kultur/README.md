@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 177](https://img.shields.io/badge/Erlasse-177-A3261F)
+![Erlasse: 179](https://img.shields.io/badge/Erlasse-179-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schule/) | Schule | <details><summary>120 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Allgemeines/">411</a> Allgemeines (13)<br>📂 <a href="41%20Schule/412%20Kinderg%C3%A4rten/">412</a> Kindergärten (2)<br>📂 <a href="41%20Schule/413%20Volksschule/">413</a> Volksschule (14)<br>📂 <a href="41%20Schule/414%20Mittelschulen/">414</a> Mittelschulen (24)<br>📂 <a href="41%20Schule/416%20Berufsbildung/">416</a> Berufsbildung (63)<br>📂 <a href="41%20Schule/419%20Ausbildungsbeitr%C3%A4ge/">419</a> Ausbildungsbeiträge (4)</details> |
+| [41](41%20Schule/) | Schule | <details><summary>121 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Allgemeines/">411</a> Allgemeines (13)<br>📂 <a href="41%20Schule/412%20Kinderg%C3%A4rten/">412</a> Kindergärten (2)<br>📂 <a href="41%20Schule/413%20Volksschule/">413</a> Volksschule (14)<br>📂 <a href="41%20Schule/414%20Mittelschulen/">414</a> Mittelschulen (24)<br>📂 <a href="41%20Schule/416%20Berufsbildung/">416</a> Berufsbildung (64)<br>📂 <a href="41%20Schule/419%20Ausbildungsbeitr%C3%A4ge/">419</a> Ausbildungsbeiträge (4)</details> |
 | [42](42%20Kirche/) | Kirche | <details><summary>36 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kirche/423%20R%C3%B6misch-katholische%20Kirche/">423</a> Römisch-katholische Kirche (24)<br>📂 <a href="42%20Kirche/424%20Christkatholische%20Kirche%20der%20Schweiz/">424</a> Christkatholische Kirche der Schweiz (7)<br>📂 <a href="42%20Kirche/425%20Evangelisch-Reformierte%20Kirche/">425</a> Evangelisch-Reformierte Kirche (5)</details> |
-| [43](43%20Kultur/) | Kultur | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Kultur/431%20Kulturf%C3%B6rderung/">431</a> Kulturförderung (2)<br>📂 <a href="43%20Kultur/434.2%20Druckerzeugnisse/">434.2</a> Druckerzeugnisse (2)<br>📂 <a href="43%20Kultur/434.3%20Bibliotheken/">434.3</a> Bibliotheken (2)<br>📂 <a href="43%20Kultur/434.5%20Film/">434.5</a> Film (1)<br>📂 <a href="43%20Kultur/435%20Natur-%20und%20Heimatschutz/">435</a> Natur- und Heimatschutz (3)<br>📂 <a href="43%20Kultur/436%20Altert%C3%BCmerschutz/">436</a> Altertümerschutz (11)</details> |
+| [43](43%20Kultur/) | Kultur | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Kultur/431%20Kulturf%C3%B6rderung/">431</a> Kulturförderung (2)<br>📂 <a href="43%20Kultur/434.2%20Druckerzeugnisse/">434.2</a> Druckerzeugnisse (2)<br>📂 <a href="43%20Kultur/434.3%20Bibliotheken/">434.3</a> Bibliotheken (3)<br>📂 <a href="43%20Kultur/434.5%20Film/">434.5</a> Film (1)<br>📂 <a href="43%20Kultur/435%20Natur-%20und%20Heimatschutz/">435</a> Natur- und Heimatschutz (3)<br>📂 <a href="43%20Kultur/436%20Altert%C3%BCmerschutz/">436</a> Altertümerschutz (11)</details> |
