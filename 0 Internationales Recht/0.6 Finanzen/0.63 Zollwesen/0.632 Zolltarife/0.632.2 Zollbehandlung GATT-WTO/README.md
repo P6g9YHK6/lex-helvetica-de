@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Abkommen%20betreffend%20die%20Erzeugnisse%20der%20Uhrenindustrie%20mit%20der%20Europ%C3%A4ischen%E2%80%A6%20%281967%29.md) | Abkommen vom 30. Juni 1967 betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten |  | 1968-01-01 | 1968-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.290.16](0.632.290.16%20Briefwechsel%20mit%20den%20Europ%C3%A4ischen%20Gemeinschaften%20betreffend%20Monopolgeb%C3%BChr%20auf%20den%20Einfuhren%E2%80%A6%20%281979%29.md) | Briefwechsel vom 6./14. September 1979 zwischen der Schweiz und den Europäischen Gemeinschaften betreffend Monopolgebühr auf den Einfuhren von Cognac und Armagnac mit Ursprungsbezeichnung |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.291.361](0.632.291.361%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Regelung%20allgemeiner%20Zollfragen%20%281958%29.md) | Abkommen vom 21. November 1958 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Regelung allgemeiner Zollfragen |  | 1960-05-01 | 1960-05-01 ([AS 1960 406](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Tarif%C3%BCbereinkunft%20mit%20der%20Benelux%20%281959%29.md) | Tarifübereinkunft vom 21. April 1959 mit der Benelux |  | 1960-01-01 | 1960-01-01 ([AS 1959 1891](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20Briefwechsel%20mit%20der%20Benelux%20betreffend%20die%20Aufhebungen%20des%20Einfuhrzolles%20von%20bestimmten%E2%80%A6%20%281958%29.md) | Briefwechsel vom 14. November 1958 mit der Benelux betreffend die Aufhebungen des Einfuhrzolles von bestimmten schweizerischen Maschinen |  | 1960-01-01 | 1960-01-01 ([AS 1959 1904](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
