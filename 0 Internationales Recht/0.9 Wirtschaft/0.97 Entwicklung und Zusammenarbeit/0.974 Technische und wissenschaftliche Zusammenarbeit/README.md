@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -28,6 +28,7 @@
 | [0.974.224.9](0.974.224.9%20Abkommen%20mit%20der%20Volksrepublik%20China%20%C3%BCber%20wissenschaftlich-technische%20Zusammenarbeit%20%281989%29.md) | Abkommen vom 24. Februar 1989 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China über wissenschaftlich-technische Zusammenarbeit |  | 1989-02-24 | 1989-02-24 ([AS 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
 | [0.974.226.3](0.974.226.3%20Abkommen%20%C3%BCber%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kolumbien%20%281967%29.md) | Abkommen vom 1. Februar 1967 über technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1969-11-15 | 1969-11-15 ([AS 1970 238](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
 | [0.974.228.5](0.974.228.5%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Costa%20Rica%20%281971%29.md) | Abkommen vom 17. November 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Costa Rica |  | 1972-09-04 | 1972-09-04 ([AS 1972 3101](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
+| [0.974.232.3](0.974.232.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20El%20Salvador%20%281999%29.md) | Rahmenabkommen vom 23. Juli 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik El Salvador |  | 1999-10-14 | 1999-10-14 ([AS 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Ekuador%20%281969%29.md) | Abkommen vom 4. Juli 1969 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador |  | 1970-01-02 | 1977-11-25 ([AS 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
 | [0.974.241.4](0.974.241.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Honduras%20%281978%29.md) | Abkommen vom 7. Dezember 1978 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1978-12-07 | 1978-12-07 ([AS 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
