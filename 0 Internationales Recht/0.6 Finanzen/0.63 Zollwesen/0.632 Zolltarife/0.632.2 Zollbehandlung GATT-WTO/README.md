@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.632.211](0.632.211%20Beschluss%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Beschluss vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-04-01 | 1966-04-01 ([AS 1966 963](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.1](0.632.211.1%20Protokoll%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Protokoll vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-08-01 | 1966-08-01 ([AS 1966 962](https://fedlex.data.admin.ch/eli/oc/1966/962_989_981)) |
 | [0.632.211.2](0.632.211.2%20Warenliste%20der%20Schweizerischen%20Eidgenossenschaft%20%281958%29.md) | Warenliste der Schweizerischen Eidgenossenschaft |  | 1960-01-01 | 1960-01-01 ([AS 1959 1823](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
+| [0.632.22](0.632.22%20Schlussakte%20zur%20Beglaubigung%20der%20Ergebnisse%20der%20Handelskonferenz%20von%201964-67%2C%20die%20unter%E2%80%A6%20%281967%29.md) | Schlussakte vom 30. Juni 1967 zur Beglaubigung der Ergebnisse der Handelskonferenz von 1964/67, die unter der Leitung der Vertragsparteien des Allgemeinen Zoll- und Handelsabkommens stattgefunden hat |  | 1967-06-30 | 1967-06-30 ([AS 1967 1719](https://fedlex.data.admin.ch/eli/oc/1967/1719_1767_1761)) |
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.291.361](0.632.291.361%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Regelung%20allgemeiner%20Zollfragen%20%281958%29.md) | Abkommen vom 21. November 1958 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Regelung allgemeiner Zollfragen |  | 1960-05-01 | 1960-05-01 ([AS 1960 406](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
