@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -29,6 +29,7 @@
 | [260a](260a%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2004-01-01 | 2004-01-01 |
 | [260c](260c%20Grossratsbeschluss%20%C3%BCber%20die%20Anwendung%20des%20summarischen%20Verfahrens%20bei%20bundesrechtlichen%E2%80%A6%20%28GRB%20SV%29.md) | Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten | GRB SV | 2002-02-01 | 2002-02-01 |
 | [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
+| [262a](262a%20Reglement%20%C3%BCber%20die%20Information%20durch%20die%20Zivil-%20und%20Strafgerichte.md) | Reglement über die Information durch die Zivil- und Strafgerichte |  | 2005-02-01 | 2005-02-01 |
 | [263a](263a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht.md) | Geschäftsordnung für die Schlichtungsbehörde für Miete und Pacht |  | 1997-07-01 | 2003-07-01 |
 | [266a](266a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Kriminalgericht%20des%20Kantons%20Luzern.md) | Geschäftsordnung für das Kriminalgericht des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
 | [268d](268d%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Willisau.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Willisau |  | 2000-07-01 | 2000-07-01 |
