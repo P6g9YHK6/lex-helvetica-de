@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [452.420](452.420%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Ab%C3%A4nderung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Abänderung der Wasserrechtsverleihung des Bezirkes Schwyz an die AG Elektrizitätswerk des Bezirkes Schwyz zur Ausnützung der Wasserkräfte der Muota |  | 1953-07-17 | 1953-07-17 |
 | [452.510](452.510%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Schwyz an die Aktiengesellschaft «Elektrizitätswerk des Bezirkes Schwyz» zur Ausnützung der Wasserkräfte der Muota oberhalb Sahli |  | 1958-10-27 | 1958-10-27 |
 | [452.510.1](452.510.1%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%20an%20das%20Elektrizit%C3%A4tswerk%20des%20Bezirkes%20Schwyz%20AG%E2%80%A6.md) | Wasserrechtsverleihung des Bezirkes Schwyz an das Elektrizitätswerk des Bezirkes Schwyz AG zur Ausnützung der Wasserkräfte der Muota oberhalb Sahli |  | 1958-05-04 | 1958-05-04 |
+| [452.710.1](452.710.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20an%20der%20Sihl%20bei%20Schindellegi.md) | Konzession zur Ausnützung der Wasserkräfte an der Sihl bei Schindellegi |  | 1958-11-30 | 1958-11-30 |
