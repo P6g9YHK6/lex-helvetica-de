@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.941](0.941%20Geld/) | Geld. Mass und Gewicht. Edelmetalle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.941%20Geld/0.941.3%20Edelmetalle/">0.941.3</a> Edelmetalle (1)</details> |
-| [0.946](0.946%20Aussenhandel/) | Aussenhandel | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.946%20Aussenhandel/0.946.2%20Ein-%20und%20Ausfuhr/">0.946.2</a> Ein- und Ausfuhr. Zahlungsverkehr (15)</details> |
+| [0.946](0.946%20Aussenhandel/) | Aussenhandel | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.946%20Aussenhandel/0.946.2%20Ein-%20und%20Ausfuhr/">0.946.2</a> Ein- und Ausfuhr. Zahlungsverkehr (16)</details> |
