@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [732.42](732.42%20Grossratsbeschluss%20%C3%BCber%20die%20Verkehrssanierung%20Rheineck%20%281.%20Etappe%29.md) | Grossratsbeschluss über die Verkehrssanierung Rheineck (1. Etappe) |  | 1992-01-09 | 1992-01-09 |
 | [732.43](732.43%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20Thurbr%C3%BCcke%20bei%20L%C3%BCtisburg%20samt%20Geh-%20und%20Radweg%20entlang%E2%80%A6.md) | Grossratsbeschluss über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse |  | 1994-04-07 | 1994-04-07 |
 | [732.44](732.44%20Grossratsbeschluss%20%C3%BCber%20den%20Neu-%20und%20Umbau%20des%20Autobahnpolizei-St%C3%BCtzpunktes%20Thal-Buriet.md) | Grossratsbeschluss über den Neu- und Umbau des Autobahnpolizei-Stützpunktes Thal-Buriet |  | 1996-04-11 | 1996-04-11 |
+| [732.45](732.45%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Bazenheid.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Bazenheid |  | 1997-11-06 | 1997-11-06 |
