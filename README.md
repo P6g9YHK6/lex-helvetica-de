@@ -1,0 +1,109 @@
+<p align="center">
+  <img src=".github/logo.svg" alt="Lex Helvetica" width="320">
+</p>
+
+# Lex Helvetica: Schweizer Recht auf Deutsch
+
+**Das Bundesrecht und das Recht der deutschsprachigen Kantone, jede Fassung seit 1632, als Git-Geschichte.**
+
+| | |
+|---|---|
+| **Recht** | [![laws](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Flaws.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws) [![versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fversions.json)](https://p6g9yhk6.github.io/lex-helvetica/#/versions) [![articles](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Farticles.json)](https://p6g9yhk6.github.io/lex-helvetica/#/stats) [![ending](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fending.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?ending=1) |
+| **Geschichte** | [![commits](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fcommits.json)](https://github.com/P6g9YHK6/lex-helvetica-de/commits/main) [![files](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Ffiles.json)](https://github.com/P6g9YHK6/lex-helvetica-de/graphs/code-frequency) [![lines](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Flines.json)](https://github.com/P6g9YHK6/lex-helvetica-de/graphs/code-frequency) [![tags](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Ftags.json)](https://github.com/P6g9YHK6/lex-helvetica-de/tags) [![since](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fsince.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/first) [![last](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Flast.json)](https://github.com/P6g9YHK6/lex-helvetica-de/commit/main) [![year](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fyear.json)](https://p6g9yhk6.github.io/lex-helvetica/#/go/year) |
+| **Demokratie** | [![votes](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fvotes.json)](https://p6g9yhk6.github.io/lex-helvetica/#/votes) [![bodies](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fbodies.json)](https://p6g9yhk6.github.io/lex-helvetica/#/bodies) |
+| **Kommend** | [![upcoming](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fupcoming.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) [![next](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fnext.json)](https://p6g9yhk6.github.io/lex-helvetica/#/upcoming) |
+| **Sprachen** | [![translated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Ftranslated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?has=de) [![stale](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fstale.json)](https://p6g9yhk6.github.io/lex-helvetica/#/laws?stale=de) |
+| **Daten** | [![words](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fwords.json)](https://p6g9yhk6.github.io/lex-helvetica/#/search) [![updated](https://img.shields.io/endpoint?url=https%3A%2F%2Fp6g9yhk6.github.io%2Flex-helvetica%2Fdata%2Fbadges%2Fde%2Fupdated.json)](https://p6g9yhk6.github.io/lex-helvetica/#/status) [![repo size](https://img.shields.io/github/repo-size/P6g9YHK6/lex-helvetica-de?color=555555)](https://github.com/P6g9YHK6/lex-helvetica-de) |
+| **Links** | [![Website: lex-helvetica](https://img.shields.io/badge/Website-lex--helvetica-A3261F)](https://p6g9yhk6.github.io/lex-helvetica/) [![Quelle: Fedlex](https://img.shields.io/badge/Quelle-Fedlex-555555)](https://www.fedlex.admin.ch) [![Lizenz: MPL-2.0](https://img.shields.io/badge/Lizenz-MPL--2.0-555555)](LICENSE.md) |
+
+Die Systematische Rechtssammlung (SR) mit allen Fassungen, die Fedlex bereitstellt, und unter Kantone/ die Rechtssammlungen der Kantone (LexWork, LexFind). Jeder Commit ist ein Änderungserlass der Amtlichen Sammlung (AS), datiert auf sein Inkrafttreten, mit dem erlassenden Organ als Autor. So lässt sich das Recht mit den Werkzeugen lesen, die für Quellcode gebaut wurden: Verlauf, Vergleich, Suche.
+
+| | | |
+|---|---|---|
+| 📜 | **Ganze Geschichte** | jede Fassung jedes Erlasses, vom ältesten konsolidierten Text bis heute |
+| 🔎 | **Artikel genau verfolgen** | `git blame` zeigt, welcher AS-Erlass eine Zeile eingeführt hat |
+| 📅 | **Recht an einem Stichtag** | Tags `stand/JJJJ-01-01` für den Stand am 1. Januar jedes Jahres |
+| 🏷️ | **Jeder AS-Erlass als Tag** | `as/2020/5831` zeigt genau, was ein Erlass geändert hat |
+| 🔜 | **Kommendes Recht** | veröffentlicht, aber noch nicht in Kraft: als Pull Requests in diesem Repository und im Hauptrepository |
+| 🗂️ | **Ordnung der SR** | Ordner nach der Systematik, mit einer Übersicht in jedem Ordner |
+
+## Was du damit machen kannst
+
+Verlauf eines Erlasses:
+
+```sh
+git log --format="%as %s" -- "1 Staat/10 Bundesverfassung/101 Bundesverfassung der Schweizerischen Eidgenossenschaft (BV).md"
+```
+
+Wer hat welche Zeile eingeführt:
+
+```sh
+git blame "1 Staat/10 Bundesverfassung/101 Bundesverfassung der Schweizerischen Eidgenossenschaft (BV).md"
+```
+
+Das Recht am 1. Januar 2010:
+
+```sh
+git switch --detach stand/2010-01-01
+```
+
+Was sich in einem Jahr geändert hat:
+
+```sh
+git diff --stat stand/2023-01-01 stand/2024-01-01
+```
+
+Was ein AS-Erlass geändert hat:
+
+```sh
+git tag -l "as/2024/*"
+git show as/2024/1
+```
+
+Alles, was an einem Tag in Kraft trat:
+
+```sh
+git log --oneline --grep="^In-Force: 2024-01-01"
+```
+
+Alle Erlasse eines Amtes:
+
+```sh
+git log --oneline --grep="^Office: Bundesamt für Gesundheit"
+```
+
+## Aufbau
+
+Ordner und Dateien tragen die Nummer und den Titel der SR. Jede Datei beginnt mit Metadaten (SR-Nummer, ELI, Fassung, Inkrafttreten, Quellformat), danach folgt der Text in Markdown.
+
+```
+1 Staat/
+  10 Bundesverfassung/
+    101 Bundesverfassung der Schweizerischen Eidgenossenschaft (BV).md
+```
+
+## Commits lesen
+
+Autor ist das erlassende Organ (Bundesversammlung, Bundesrat, Departement, Amt), Mitautoren sind die zuständigen Ämter. Das Autordatum ist das Inkrafttreten, das Commit-Datum die Veröffentlichung. Am Ende jeder Nachricht stehen Angaben wie `AS`, `In-Force`, `Office`, `Curia-Vista` und `BBl`, die `git log --grep` findet.
+
+## Kommendes Recht
+
+Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Requests in [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica/pulls), beschriftet mit ihrem Datum. Am Tag des Inkrafttretens landen sie auf `main`.
+
+## In Zahlen
+
+| Erlasse | Geschichte seit | Änderungserlasse |
+|---|---|---|
+| 1 | 1632 | 1 |
+
+## Lizenz und Haftung
+
+Erlasse sind nach Art. 5 URG urheberrechtlich nicht geschützt. Aufbau, Übersichten und Metadaten stehen unter der [Mozilla Public License 2.0](LICENSE.md). Inoffizielle Kopie: rechtsverbindlich ist allein die Veröffentlichung auf [fedlex.admin.ch](https://www.fedlex.admin.ch).
+
+Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sprachen als Submodule enthält.
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [Kantone](Kantone/) | Kantone | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (1)</details> |
