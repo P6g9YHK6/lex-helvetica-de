@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.161](916.161%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Pflanzenschutzmitteln%20%28Pflanzenschutzmittel-Verordnung%29.md) | Verordnung vom 23. Juni 1999 über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung) |  | 1999-08-01 | 2004-01-01 ([AS 2003 4793](https://fedlex.data.admin.ch/eli/oc/2003/703)) |
+| [916.161](916.161%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Pflanzenschutzmitteln%20%28Pflanzenschutzmittel-Verordnung%29.md) | Verordnung vom 23. Juni 1999 über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung) |  | 1999-08-01 | 2004-09-15 ([AS 2004 4089](https://fedlex.data.admin.ch/eli/oc/2004/594)) |
