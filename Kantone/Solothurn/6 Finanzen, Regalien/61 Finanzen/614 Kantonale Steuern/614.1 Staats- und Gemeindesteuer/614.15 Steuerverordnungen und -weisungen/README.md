@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [614.159.022](614.159.022%20Abrechnung%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20mit%20den%20Einwohner-%20und%20Kirchgemeinden.md) | Abrechnung über die Grundstückgewinnsteuer mit den Einwohner- und Kirchgemeinden |  | 1986-01-01 | 1986-01-01 |
 | [614.159.03](614.159.03%20Steuerverordnung%20Nr.%203%20-%20Erhebung%20der%20Quellensteuer.md) | Steuerverordnung Nr. 3: Erhebung der Quellensteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.159.06](614.159.06%20Steuerverordnung%20Nr.%206%20-%20Meldewesen%20und%20Amtshilfe%20im%20Steuerverfahren.md) | Steuerverordnung Nr. 6: Meldewesen und Amtshilfe im Steuerverfahren |  | 1986-09-25 | 1986-09-25 |
+| [614.159.07](614.159.07%20Steuerverordnung%20Nr.%207%20-%20Ausk%C3%BCnfte%20aus%20Steuerakten%20und%20Herausgabe%20von%20Steuerakten%E2%80%A6.md) | Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte |  | 1997-01-01 | 1997-01-01 |
 | [614.159.08](614.159.08%20Steuerverordnung%20Nr.%208%20-%20Ausk%C3%BCnfte%20aus%20dem%20Steuerregister.md) | Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister |  | 1993-01-01 | 1993-01-01 |
 | [614.159.10](614.159.10%20Steuerverordnung%20Nr.%2010%20%C3%BCber%20Bezug%2C%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20Hauptund%20Nebensteuern.md) | Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Hauptund Nebensteuern |  | 1996-01-01 | 1996-01-01 |
 | [614.159.11](614.159.11%20Steuerverordnung%20Nr.%2011%20-%20Zahlungserleichterungen%2C%20Erlass%20und%20Abschreibungen.md) | Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen |  | 1986-01-01 | 1986-01-01 |
