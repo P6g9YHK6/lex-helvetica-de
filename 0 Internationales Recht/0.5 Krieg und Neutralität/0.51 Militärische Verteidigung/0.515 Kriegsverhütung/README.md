@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.515.031](0.515.031%20Abkommen%20mit%20der%20internationalen%20Atomenergieorganisation%20%C3%BCber%20die%20Anwendung%E2%80%A6%20%281978%29.md) | Abkommen vom 6. September 1978 zwischen der Schweizerischen Eidgenossenschaft und der internationalen Atomenergieorganisation über die Anwendung von Sicherungsmassnahmen im Rahmen des Vertrages über die Nichtverbreitung von Kernwaffen |  | 1978-09-06 | 1978-09-06 ([AS 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
+| [0.515.091](0.515.091%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20oder%20die%20Beschr%C3%A4nkung%20des%20Einsatzes%20bestimmter%E2%80%A6%20%28mit%20Prot.%20I-IV%29.md) | Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV) |  | 1983-12-02 | 1998-09-24 ([AS 2003 4087](https://fedlex.data.admin.ch/eli/oc/2003/608)) |
+| [0.515.091.1](0.515.091.1%20Zusatzprotokoll%20zu%20dem%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20oder%20die%20Beschr%C3%A4nkung%20des%20Einsatzes%E2%80%A6%20%28Protokoll%20IV%29.md) | Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV) |  | 1998-09-24 | 1998-09-24 ([AS 2003 4087](https://fedlex.data.admin.ch/eli/oc/2003/608)) |
 | [0.515.10](0.515.10%20Abkommen%20%C3%BCber%20den%20Beginn%20der%20Feindseligkeiten%20%281907%29.md) | Abkommen vom 18. Oktober 1907 über den Beginn der Feindseligkeiten |  | 1910-07-11 | 1979-06-01 ([AS 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
 | [0.515.104](0.515.104%20Erkl%C3%A4rung%20betreffend%20das%20Verbot%20des%20Werfens%20von%20Geschossen%20und%20Sprengstoffen%20aus%20Luftschiffen%20%281907%29.md) | Erklärung vom 18. Oktober 1907 betreffend das Verbot des Werfens von Geschossen und Sprengstoffen aus Luftschiffen |  | 1910-05-12 | 1985-11-01 ([AS 1985 1604](https://fedlex.data.admin.ch/eli/oc/1985/1604_1604_1604)) |
 | [0.515.111](0.515.111%20Internationale%20%C3%9Cbereinkunft%20betreffend%20die%20Gesetze%20und%20Gebr%C3%A4uche%20des%20Landkriegs%20%28mit%20Reglement%29.md) | Internationale Übereinkunft vom 29. Juli 1899 betreffend die Gesetze und Gebräuche des Landkriegs (mit Reglement) |  | 1907-06-28 | 1979-06-01 ([AS 1972 1572](https://fedlex.data.admin.ch/eli/oc/1972/1572_1604_1776)) |
