@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/) | Grundlagen, Bürgerrecht, Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/17%20Organisation%20des%20Kantons/">17</a> Organisation des Kantons (3)</details> |
+| [1](1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/) | Grundlagen, Bürgerrecht, Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/17%20Organisation%20des%20Kantons/">17</a> Organisation des Kantons (3)<br>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/18%20Publikation%20der%20Erlasse/">18</a> Publikation der Erlasse (1)</details> |
 | [2](2%20Zivilrecht%2C%20Vollstreckung/) | Zivilrecht, Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (1)<br>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/22%20Vollstreckung/">22</a> Vollstreckung (1)</details> |
 | [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (4)<br>📂 <a href="3%20Rechtspflege/35%20Strafrechtspflege/">35</a> Strafrechtspflege (1)</details> |
 | [4](4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/) | Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/41%20Kirche/">41</a> Kirche (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/42%20Erziehung/">42</a> Erziehung (5)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/">45</a> Hilfsinstitutionen für Schulung und Ausbildung (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/47%20Turnen%20und%20Sport/">47</a> Turnen und Sport (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/49%20Kultur%2C%20Naturschutz/">49</a> Kultur, Naturschutz (3)</details> |
