@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [427.100](427.100%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beitritt des Kantons Graubünden zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-05-05 | 1998-05-05 |
 | [427.110](427.110%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-05-05 | 1998-05-05 |
 | [427.230](427.230%20Verordnung%20%C3%BCber%20den%20Fachhochschulrat%20der%20P%C3%A4dagogischen%20Fachhochschule.md) | Verordnung über den Fachhochschulrat der Pädagogischen Fachhochschule |  | 2003-08-01 | 2003-08-01 |
+| [427.240](427.240%20Verordnung%20%C3%BCber%20die%20Grundausbildung%20an%20der%20P%C3%A4dagogischen%20Fachhochschule%20%28AusbildungsVO%29.md) | Verordnung über die Grundausbildung an der Pädagogischen Fachhochschule | AusbildungsVO | 2004-06-01 | 2004-06-01 |
 | [427.700](427.700%20Verordnung%20%C3%BCber%20die%20staatliche%20Anerkennung%20der%20Hochschulausweise%20sowie%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%E2%80%A6.md) | Verordnung über die staatliche Anerkennung der Hochschulausweise sowie die Ausrichtung von Beiträgen an die Theologische Hochschule Chur |  | 2003-01-01 | 2003-01-01 |
 | [427.710](427.710%20Vollziehungsverordnung%20%C3%BCber%20die%20staatliche%20Anerkennung%20der%20Ausweise%20der%20Theologischen%20Hochschule%E2%80%A6.md) | Vollziehungsverordnung über die staatliche Anerkennung der Ausweise der Theologischen Hochschule Chur |  | 1976-03-01 | 1976-03-01 |
