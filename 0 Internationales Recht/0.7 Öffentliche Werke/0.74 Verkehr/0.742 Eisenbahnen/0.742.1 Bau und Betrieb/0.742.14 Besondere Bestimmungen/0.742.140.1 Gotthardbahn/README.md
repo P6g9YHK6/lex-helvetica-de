@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.742.140.13](0.742.140.13%20%C3%9Cbereinkunft%20mit%20Italien%20%C3%BCber%20den%20Polizeidienst%20in%20den%20internationalen%20Stationen%E2%80%A6%20%281881%29.md) | Übereinkunft vom 16. Februar 1881 zwischen der Schweiz und Italien über den Polizeidienst in den internationalen Stationen der Gotthardbahn |  | 1882-08-01 | 1882-08-01 ([AS 5 577](https://fedlex.data.admin.ch/eli/oc/5/577_522_779)) |
+| [0.742.140.131](0.742.140.131%20Erkl%C3%A4rung-12.%20Januar%201885%20mit%20Italien%20betreffend%20den%20Polizeidienst%20in%20den%20Gotthardbahnstationen%E2%80%A6%20%281884%29.md) | Erklärung vom 11. November 1884/12. Januar 1885 zwischen der Schweiz und Italien betreffend den Polizeidienst in den Gotthardbahnstationen zu Chiasso und Luino |  | 1885-02-14 | 1885-02-14 ([AS 8 65](https://fedlex.data.admin.ch/eli/oc/8/65_63_65)) |
