@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [752.511](752.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die thurgauischen Ortsgemeinden Arbon und Frasnacht, die thurgauischen Munizipalgemeinden Horn, Roggwil und Egnach sowie die st.gallischen politischen Gemeinden Berg, Mörschwil, Steinach und Tübach |  | 1967-02-07 | 1967-02-07 |
+| [752.513](752.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20Ausserrhoden%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St.Margrethen sowie die appenzell-ausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg |  | 1967-07-31 | 1967-07-31 |
 | [752.514.1](752.514.1%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Zürich und St.Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland |  | 1962-02-05 | 1962-02-05 |
