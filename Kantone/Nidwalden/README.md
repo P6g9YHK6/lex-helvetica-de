@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [5](5%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (3)</details> |
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (1)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/82%20Landwirtschaft/">82</a> Landwirtschaft (1)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (1)</details> |
+| [9](9%20Polizei/) | Polizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (1)</details> |
