@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.276.191.631](0.276.191.631%20Vertrag%20mit%20%C3%96sterreich%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20gerichtlicher%20Entscheidungen%20%281927%29.md) | Vertrag vom 15. März 1927 zwischen der Schweiz und Österreich über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen |  | 1929-03-28 | 1929-03-28 ([AS 45 29](https://fedlex.data.admin.ch/eli/oc/45/29_29_29)) |
+| [0.276.195.141](0.276.195.141%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%E2%80%A6%20%281968%29.md) | Abkommen vom 25. April 1968 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen in Zivilsachen |  | 1970-03-15 | 1995-06-25 ([AS 1995 3823](https://fedlex.data.admin.ch/eli/oc/1995/3823_3823_3823)) |
