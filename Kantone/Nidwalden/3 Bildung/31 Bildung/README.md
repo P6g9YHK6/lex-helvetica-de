@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [311](311%20Allgemeine%20Vorschriften/) | Allgemeine Vorschriften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="311%20Allgemeine%20Vorschriften/311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md">311.51</a> Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen</details> |
+| [313](313%20Berufsbildung/) | Berufsbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="313%20Berufsbildung/313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md">313.21</a> Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans</details> |
 | [315](315%20Hochschule/) | Hochschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="315%20Hochschule/315.4%20Staatsvertrag%20mit%20%C3%96sterreich%20betreffend%20das%20Kollegium%20Borrom%C3%A4um%20in%20Mailand%20%28Mail%C3%A4nderfonds%29.md">315.4</a> Staatsvertrag mit Österreich betreffend das Kollegium Borromäum in Mailand</details> |
