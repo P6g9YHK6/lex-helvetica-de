@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.103](412.103%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Schulgeld%20f%C3%BCr%20den%20Besuch%20ausserkantonaler%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 1995-08-01 |
 | [412.110](412.110%20Beschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Tr%C3%A4gerschaft%20der%20Gewerblich-Industriellen%20Berufsschule%E2%80%A6.md) | Beschluss betreffend die Übernahme der Trägerschaft der Gewerblich-Industriellen Berufsschule Schaffhausen (GIBS) durch den Kanton Schaffhausen |  | 1985-01-01 | 1985-01-01 |
 | [412.120](412.120%20Beschluss%20betreffend%20die%20Eingliederung%20der%20Berufsschule%20%2BGF%2B%20in%20die%20Gewerblich-Industrielle%E2%80%A6.md) | Beschluss betreffend die Eingliederung der Berufsschule +GF+ in die Gewerblich-Industrielle Berufsschule Schaffhausen |  | 1988-01-01 | 1988-01-01 |
 | [412.160](412.160%20Konkordat%20betreffend%20die%20Schweizerische%20Ingenieurschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1993-03-16 | 1993-03-16 |
