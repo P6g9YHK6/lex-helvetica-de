@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [813.211](813.211%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Genehmigung%20von%20Anschaffungen%20und%20Arbeitsvergebungen%E2%80%A6.md) | Beschluss des Regierungsrates über die Genehmigung von Anschaffungen und Arbeitsvergebungen in subventionierten Krankenhäusern |  | 1991-10-16 | 1991-10-16 |
 | [813.24](813.24%20Verordnung%20%C3%BCber%20die%20kantonale%20Familienpflege.md) | Verordnung über die kantonale Familienpflege |  | 1960-09-15 | 1960-09-15 |
