@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
@@ -58,3 +58,4 @@
 | [439.28-1](439.28-1%20Konkordat%20%C3%BCber%20die%20gemeinsame%20P%C3%A4dagogische%20Hochschule%20der%20Kantone%20Bern%2C%20Jura%E2%80%A6%20%28Konkordat%20HEP-BEJUNE%29.md) | Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg | Konkordat HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
 | [439.31-1](439.31-1%20Zusammenarbeitsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20mit%20dem%20Ziel%2C%20jungen%20Artistinnen%E2%80%A6.md) | Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.33-1](439.33-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Herstellung%20und%20den%20Vertrieb%20von%20Informationsmitteln%E2%80%A6.md) | Interkantonale Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
+| [439.35-1](439.35-1%20Vereinbarung%20%C3%BCber%20den%20Sprachaustausch%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20den%20Regionen%20Pays-d%27Enhaut%E2%80%A6.md) | Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen |  | 2004-08-01 | 2004-08-01 |
