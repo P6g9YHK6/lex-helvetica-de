@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX D/63](IX%20D-63%20Tierwirtschaftliche%20Produkte/) | Tierwirtschaftliche Produkte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D-63%20Tierwirtschaftliche%20Produkte/IX%20D-631%20Tierzucht%20und%20Viehhandel/">IX D/631</a> Tierzucht und Viehhandel (2)<br>📂 <a href="IX%20D-63%20Tierwirtschaftliche%20Produkte/IX%20D-633%20Bek%C3%A4mpfung%20von%20Tierseuchen/">IX D/633</a> Bekämpfung von Tierseuchen (1)</details> |
+| [IX D/63](IX%20D-63%20Tierwirtschaftliche%20Produkte/) | Tierwirtschaftliche Produkte | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D-63%20Tierwirtschaftliche%20Produkte/IX%20D-631%20Tierzucht%20und%20Viehhandel/">IX D/631</a> Tierzucht und Viehhandel (3)<br>📂 <a href="IX%20D-63%20Tierwirtschaftliche%20Produkte/IX%20D-633%20Bek%C3%A4mpfung%20von%20Tierseuchen/">IX D/633</a> Bekämpfung von Tierseuchen (1)</details> |
