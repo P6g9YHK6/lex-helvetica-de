@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Erlasse
 
@@ -71,6 +71,7 @@
 | [0.748.132.62](0.748.132.62%20Abkommen%20%C3%BCber%20die%20gemeinsame%20Finanzierung%20gewisser%20Dienste%20der%20Flugsicherung%20in%20Gr%C3%B6nland%20%281956%29.md) | Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Grönland (mit Anhängen) |  | 1958-06-06 | 1989-11-17 ([AS 2005 2065](https://fedlex.data.admin.ch/eli/oc/2005/333)) |
 | [0.748.132.63](0.748.132.63%20Abkommen%20%C3%BCber%20die%20gemeinsame%20Finanzierung%20gewisser%20Dienste%20der%20Flugsicherung%20in%20Island%20%281956%29.md) | Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Island (mit Anhängen) |  | 1958-06-06 | 1989-11-17 ([AS 2005 2075](https://fedlex.data.admin.ch/eli/oc/2005/334)) |
 | [0.748.213.11](0.748.213.11%20%C3%9Cbereinkommen%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%20Luftfahrzeuge%20%281960%29.md) | Übereinkommen vom 22. April 1960 über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1961-10-20 | 1972-06-01 ([AS 1961 911](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
+| [0.748.213.183.36](0.748.213.183.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Amerika%20zur%20F%C3%B6rderung%E2%80%A6%20%281996%29.md) | Vereinbarung vom 26. September 1996 zwischen der Regierung der Schweiz und der Regierung der Vereinigten Staaten von Amerika zur Förderung der Flugsicherheit |  | 1996-09-26 | 1996-09-26 ([AS 1997 1454](https://fedlex.data.admin.ch/eli/oc/1997/1454_1454_1454)) |
 | [0.748.213.193.36](0.748.213.193.36%20Vereinbarung%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%E2%80%A6%20%281961%29.md) | Vereinbarung vom 13. Oktober 1961 zwischen der Schweiz und den Vereinigten Staaten von Amerika über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1962-11-21 | 1977-01-07 ([AS 1962 1613](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
 | [0.748.410](0.748.410%20Abkommen%20zur%20Vereinheitlichung%20von%20Regeln%20%C3%BCber%20die%20Bef%C3%B6rderung%20im%20internationalen%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Abkommen vom 12. Oktober 1929 zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (mit Zusatzprotokoll) |  | 1934-08-07 | 1996-02-15 ([AS 2003 157](https://fedlex.data.admin.ch/eli/oc/2003/20)) |
 | [0.748.410.1](0.748.410.1%20Protokoll%20zur%20%C3%84nderung%20des%20Abkommens%20zur%20Vereinheitlichung%20von%20Regeln%20%C3%BCber%20die%20Bef%C3%B6rderung%E2%80%A6%20%281955%29.md) | Protokoll vom 28. September 1955 zur Änderung des Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr, unterzeichnet in Warschau am 12. Oktober 1929 |  | 1963-08-01 | 1996-02-15 ([AS 2003 164](https://fedlex.data.admin.ch/eli/oc/2003/21)) |
