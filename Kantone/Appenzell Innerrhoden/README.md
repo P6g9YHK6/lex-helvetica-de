@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [600](600%20Finanzen/) | Finanzen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="600%20Finanzen/648%20Erbschafts-%20und%20Verm%C3%A4chtnissteuer/">648</a> Erbschafts- und Vermächtnissteuer (2)<br>📂 <a href="600%20Finanzen/655%20Gemeinn%C3%BCtzige%20juristische%20Personen/">655</a> Gemeinnützige juristische Personen (1)<br>📂 <a href="600%20Finanzen/671%20Steuerabkommen/">671</a> Steuerabkommen (2)<br>📂 <a href="600%20Finanzen/685%20Regalien%20und%20Konzessionen/">685</a> Regalien und Konzessionen (1)</details> |
 | [700](700%20Raumplanungs-%20und%20Baurecht/) | Raumplanungs- und Baurecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="700%20Raumplanungs-%20und%20Baurecht/743%20Luftseilbahnen%20und%20Skilifte/">743</a> Luftseilbahnen und Skilifte (1)</details> |
 | [800](800%20Gesundheit/) | Gesundheit - Umwelt - Arbeit - Soziale Sicherheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="800%20Gesundheit/822%20Arbeit/">822</a> Arbeit (5)</details> |
-| [900](900%20Wirtschaft/) | Wirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="900%20Wirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="900%20Wirtschaft/922%20Jagd/">922</a> Jagd (1)<br>📂 <a href="900%20Wirtschaft/935%20Dienstleistungen/">935</a> Dienstleistungen (3)<br>📂 <a href="900%20Wirtschaft/941%20Sprengstoffe%20und%20Eichwesen/">941</a> Sprengstoffe und Eichwesen (1)</details> |
+| [900](900%20Wirtschaft/) | Wirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="900%20Wirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="900%20Wirtschaft/921%20Forstwirtschaft/">921</a> Forstwirtschaft (1)<br>📂 <a href="900%20Wirtschaft/922%20Jagd/">922</a> Jagd (1)<br>📂 <a href="900%20Wirtschaft/935%20Dienstleistungen/">935</a> Dienstleistungen (3)<br>📂 <a href="900%20Wirtschaft/941%20Sprengstoffe%20und%20Eichwesen/">941</a> Sprengstoffe und Eichwesen (1)</details> |
