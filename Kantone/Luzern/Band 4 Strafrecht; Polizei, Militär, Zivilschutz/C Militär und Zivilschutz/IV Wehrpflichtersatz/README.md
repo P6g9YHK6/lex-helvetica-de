@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [42](42%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Richter%20und%20Richterinnen%20sowie%E2%80%A6.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts |  | 1997-01-01 | 1997-01-01 |
 | [46](46%20Kostenverordnung%20f%C3%BCr%20das%20Verwaltungsgericht%20und%20die%20seiner%20Aufsicht%20unterstellten%20Instanzen.md) | Kostenverordnung für das Verwaltungsgericht und die seiner Aufsicht unterstellten Instanzen |  | 1998-01-01 | 1998-01-01 |
+| [47](47%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Aufbewahrung%20von%20Akten%20durch%20das%20Verwaltungsgericht%E2%80%A6.md) | Verordnung über die Verwaltung und Aufbewahrung von Akten durch das Verwaltungsgericht und die seiner Aufsicht unterstellten Schätzungskommissionen |  | 2005-01-01 | 2005-01-01 |
 | [211](211%20Verordnung%20%C3%BCber%20das%20Verfahren%20vor%20den%20Kommissionen%20f%C3%BCr%20b%C3%A4uerliches%20Erbrecht.md) | Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht |  | 2002-01-01 | 2002-01-01 |
 | [385](385%20Verordnung%20%C3%BCber%20den%20Milit%C3%A4rpflichtersatz.md) | Verordnung über den Militärpflichtersatz |  | 2003-07-01 | 2003-07-01 |
 | [480](480%20Reglement%20%C3%BCber%20die%20Ausbildung%20der%20Primarlehrpersonen%20an%20Seminaren.md) | Reglement über die Ausbildung der Primarlehrpersonen an Seminaren |  | 2004-05-01 | 2004-05-01 |
