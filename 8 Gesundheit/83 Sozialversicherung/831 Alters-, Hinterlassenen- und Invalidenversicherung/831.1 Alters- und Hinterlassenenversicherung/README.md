@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [831.10](831.10%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVG%29.md) | Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) | AHVG | 1948-01-01 | 2000-01-01 ([AS 1999 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)) |
 | [831.131.11](831.131.11%20Bundesbeschluss%20%C3%BCber%20die%20Rechtsstellung%20der%20Fl%C3%BCchtlinge%20und%20Staatenlosen%20in%20der%20Alters%E2%80%A6.md) | Bundesbeschluss vom 4. Oktober 1962 über die Rechtsstellung der Flüchtlinge und Staatenlosen in der Alters-, Hinterlassenen- und Invalidenversicherung |  | 1963-01-01 | 1997-01-01 ([AS 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
+| [831.143.32](831.143.32%20Verordnung%20%C3%BCber%20die%20Zentrale%20Ausgleichsstelle%2C%20die%20Eidgen%C3%B6ssische%20Ausgleichskasse%E2%80%A6%20%28ZAS-Verordnung%29.md) | Verordnung vom 1. Oktober 1999 über die Zentrale Ausgleichsstelle, die Eidgenössische Ausgleichskasse, die Schweizerische Ausgleichskasse und die IV-Stelle für Versicherte im Ausland (ZAS-Verordnung) |  | 1999-10-01 | 2000-01-01 ([AS 1999 2822](https://fedlex.data.admin.ch/eli/oc/1999/444)) |
