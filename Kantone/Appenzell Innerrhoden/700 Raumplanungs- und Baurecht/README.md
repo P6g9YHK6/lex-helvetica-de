@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -24,4 +24,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700.000](700.000%20Baugesetz.md) | Baugesetz | BauG | 2004-04-25 | 2004-04-25 |
+| [700.011](700.011%20Standeskommissionsbeschluss%20%C3%BCber%20Aussenreklamen%20und%20Anschlagstellen.md) | Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen |  | 2004-08-31 | 2004-08-31 |
 | [700.012](700.012%20Standeskommissionsbeschluss%20%C3%BCber%20Schatzung%20von%20Pistensch%C3%A4den.md) | Standeskommissionsbeschluss über Schatzung von Pistenschäden |  | 2004-08-16 | 2004-08-16 |
