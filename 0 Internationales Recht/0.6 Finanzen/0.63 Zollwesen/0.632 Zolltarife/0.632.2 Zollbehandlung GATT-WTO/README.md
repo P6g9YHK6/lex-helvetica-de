@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -58,3 +58,4 @@
 | [0.632.295.981.1](0.632.295.981.1%20Liste%20der%20Konzessionen%20die%20Norwegen%20der%20Schweiz%20gew%C3%A4hrt%20%281959%29.md) | Liste der Konzessionen die Norwegen der Schweiz gewährt |  | 1960-01-01 | 1960-01-01 ([AS 1959 1972](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20Ergebnisse%20bilateraler%20Verhandlungen%20zwischen%20den%20Delegationen%20der%20Schweiz%20und%20Neuseelands%E2%80%A6%20%281979%29.md) | Ergebnisse bilateraler Verhandlungen vom 10. Juli 1979 zwischen den Delegationen der Schweiz und Neuseelands in den multilateralen Handelsverhandlungen (mit Anhang) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.296.451](0.632.296.451%20Verhandlungen%20%C3%BCber%20den%20Beitritt%20der%20Republik%20der%20Philippinen%20im%20Rahmen%E2%80%A6%20%28mit%20Briefwechsel%20und%20Anh%C3%A4ngen%29.md) | Verhandlungen vom 31. Juli 1979 über den Beitritt der Republik der Philippinen im Rahmen der Multilateralen Handelsverhandlungen (mit Briefwechsel und Anhängen) |  | 1980-01-01 | 1980-01-01 ([AS 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
+| [0.632.297.141](0.632.297.141%20Ergebnisse%20der%20Verhandlungen%20nach%20Artikel%20XXVIII%20mit%20Schweden%E2%80%A6%20%28mit%20Beilage%20und%20Briefwechsel%29.md) | Ergebnisse der Verhandlungen vom 22. September 1981 nach Artikel XXVIII zwischen der Schweiz und Schweden über die Rücknahme von Zugeständnissen aus der Liste LIX-Schweiz (mit Beilage und Briefwechsel) |  | 1981-09-22 | 1981-09-22 ([AS 1981 1926](https://fedlex.data.admin.ch/eli/oc/1981/1926_1926_1926)) |
