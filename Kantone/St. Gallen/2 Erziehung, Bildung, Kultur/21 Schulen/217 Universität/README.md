@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [217.642](217.642%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20Media%20and%20Communication%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für das Nachdiplomstudium in Media and Communication der Universität St.Gallen |  | 2000-09-01 | 2000-09-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
+| [217.9](217.9%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Interkantonalen%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Grossratsbeschluss über den Beitritt zum Interkantonalen Konkordat über universitäre Koordination |  | 2000-11-09 | 2000-11-09 |
