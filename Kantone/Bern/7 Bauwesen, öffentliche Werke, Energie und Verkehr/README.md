@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Allgemeines/">731</a> Allgemeines (1)</details> |
 | [74](74%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Energie/742%20Elektrizit%C3%A4t/">742</a> Elektrizität (1)</details> |
 | [75](75%20Wasser/) | Wasser | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wasser/751%20Wasserbau/">751</a> Wasserbau (1)<br>📂 <a href="75%20Wasser/752%20Wasserwirtschaft/">752</a> Wasserwirtschaft (1)</details> |
-| [76](76%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (1)</details> |
+| [76](76%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/763%20Seilbahnen%20und%20Skilifte/">763</a> Seilbahnen und Skilifte (1)<br>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (1)</details> |
