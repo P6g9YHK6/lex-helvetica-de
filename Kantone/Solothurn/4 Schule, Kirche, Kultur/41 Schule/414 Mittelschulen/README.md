@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [414.116.1](414.116.1%20Ausbau%20der%20solothurnischen%20Mittelschulen.md) | Ausbau der solothurnischen Mittelschulen |  | 1967-07-02 | 1967-07-02 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
 | [414.116.22](414.116.22%20Verordnung%20%C3%BCber%20die%20Aufnahme%20ins%20Regionale%20Gymnasium%20Laufental-%20Thierstein.md) | Verordnung über die Aufnahme ins Regionale Gymnasium Laufental- Thierstein |  | 1994-10-01 | 1994-10-01 |
+| [414.116.23](414.116.23%20Zeugnis%20und%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20Laufental-Thierstein.md) | Zeugnis und Promotionsordnung für das Gymnasium Laufental-Thierstein |  | 1996-11-22 | 1996-11-22 |
 | [414.116.24](414.116.24%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20der%20Typen%20A%2C%20B%2C%20C%20und%20E%20am%20Regionalen%20Gymnasium%E2%80%A6.md) | Verordnung über die Maturitätsprüfungen der Typen A, B, C und E am Regionalen Gymnasium Laufental-Thierstein |  | 1994-08-01 | 1994-08-01 |
 | [414.116.25](414.116.25%20Stundentafel%20f%C3%BCr%20die%20Oberstufe%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Stundentafel für die Oberstufe des Regionalen Gymnasiums Laufental-Thierstein |  | 1994-08-01 | 1994-08-01 |
 | [414.117.1](414.117.1%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20des%20gymnasialen%20Unterrichts%20auf%20der%20Unterstufe.md) | Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe |  | 1990-08-01 | 1990-08-01 |
