@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [952.560](952.560%20Verordnung%20%C3%BCber%20die%20Parkraumbewirtschaftung%20%28Parkraumbewirtschaftungsverordnung%2C%20PRBV%29.md) | Verordnung über die Parkraumbewirtschaftung | Parkraumbewirtschaftungsverordnung, PRBV | 1994-03-20 | 1994-03-20 |
 | [952.600](952.600%20Verordnung%20%C3%BCber%20den%20Betrieb%20der%20Parkgaragen%20Elisabethen%2C%20Steinen%2C%20City%E2%80%A6%20%28Parkgaragenverordnung%29.md) | Verordnung über den Betrieb der Parkgaragen Elisabethen, Steinen, City, Storchen und St. Jakob sowie des Parkplatzes St. Jakob | Parkgaragenverordnung | 2001-04-01 | 2001-04-01 |
 | [952.601](952.601%20Vorschriften%20%C3%BCber%20die%20Benutzung%20der%20Parkh%C3%A4user%20City%2C%20Elisabethen%2C%20Steinen%20und%20Storchen%E2%80%A6%20%28Hausordnung%29.md) | Vorschriften über die Benutzung der Parkhäuser City, Elisabethen, Steinen und Storchen sowie St. Jakob mit Aussenparkfläche | Hausordnung | 2001-04-01 | 2001-04-01 |
+| [952.610](952.610%20Tarifordnung%20betreffend%20die%20Parkh%C3%A4user%20Basel-Stadt.md) | Tarifordnung betreffend die Parkhäuser Basel-Stadt |  | 2003-07-01 | 2003-07-01 |
 | [952.700](952.700%20Gesetz%20gegen%20den%20Bau%20von%20%C3%B6ffentlichen%20Autoparkgaragen%20in%20der%20Innerstadt.md) | Gesetz gegen den Bau von öffentlichen Autoparkgaragen in der Innerstadt |  | 1990-06-25 | 1990-06-25 |
 | [952.800](952.800%20Vereinbarung%20betreffend%20die%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel%20%5B1%5D%20%5B2%5D.md) | Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel [1] [2] |  | 1979-01-09 | 1979-01-09 |
 | [952.801](952.801%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Pr%C3%BCfstation%20in%20der%20%C2%ABUnteren%20Wanne%C2%BB%2C%20M%C3%BCnchenstein%20%5B1%5D%20%5B2%5D.md) | Vereinbarung über eine gemeinsame Prüfstation in der «Unteren Wanne», Münchenstein [1] [2] |  | 1964-04-21 | 1979-01-09 |
