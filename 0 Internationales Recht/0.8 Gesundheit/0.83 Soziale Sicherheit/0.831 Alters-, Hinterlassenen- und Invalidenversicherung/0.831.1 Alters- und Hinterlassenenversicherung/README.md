@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [0.831.109.172.1](0.831.109.172.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. September 1975 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien (mit  Schlussprotokoll) |  | 1977-05-01 | 1977-05-01 ([AS 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%C3%BCber%20Soziale%E2%80%A6%20%281978%29.md) | Verwaltungsvereinbarung vom 30. November 1978 zur Durchführung des Abkommens vom  24. September 1975 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien über Soziale Sicherheit |  | 1977-05-01 | 1977-05-01 ([AS 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.232.1](0.831.109.232.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Kanada%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. Februar 1994 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Kanada (mit Schlussprotokoll) |  | 1995-10-01 | 1995-10-01 ([AS 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
+| [0.831.109.232.12](0.831.109.232.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Kanada%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 24. Februar 1994 zur Durchführung des Abkommens vom 24. Februar 1994 zwischen der Schweizerischen Eidgenossenschaft und Kanada über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Vereinbarung%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Quebec%20%28mit%20Schlussprotokoll%29.md) | Vereinbarung vom 25. Februar 1994 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Quebec (mit Schlussprotokoll) |  | 1995-10-01 | 1995-10-01 ([AS 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.332.1](0.831.109.332.1%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Abkommen vom 21. September 1959 zwischen der Schweiz und Spanien über Soziale Sicherheit (mit Schlussprotokoll und Briefwechsel) |  | 1960-07-01 | 1970-09-01 ([AS 1960 793](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 13. Oktober 1969 zwischen der Schweizerischen Eidgenossenschaft und Spanien über Soziale Sicherheit (mit Schlussprotokoll) |  | 1970-09-01 | 1983-11-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
