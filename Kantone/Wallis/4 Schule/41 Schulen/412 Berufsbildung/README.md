@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [412.100](412.100%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20des%20Bundesgesetzes%20%C3%BCber%20die%20Berufsbildung%20%28VOEGBBG%29.md) | Verordnung zum Einführungsgesetz des Bundesgesetzes über die Berufsbildung | VOEGBBG | 1996-07-01 | 1996-07-01 |
 | [412.106](412.106%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Berufsmaturit%C3%A4t%20%28VOBM%29.md) | Verordnung über die Organisation der Berufsmaturität | VOBM | 2001-05-01 | 2001-05-01 |
 | [412.107](412.107%20Reglement%20%C3%BCber%20die%20kaufm%C3%A4nnische%20Berufsmatura%20in%20den%20Handelsmittelschulen.md) | Reglement über die kaufmännische Berufsmatura in den Handelsmittelschulen |  | 1999-09-01 | 1999-09-01 |
+| [412.112](412.112%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20installateur%20sanitaire%E2%80%A6%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Règlement concernant la formation de chef d'équipe installateur sanitaire ou ferblantier (nur auf französisch) |  | 2004-07-01 | 2004-07-01 |
 | [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Règlement concernant la formation de chef d'équipe (nur auf französisch) |  | 1997-03-01 | 1997-03-01 |
 | [412.310](412.310%20Verordnung%20betreffend%20die%20Organisation%20und%20die%20Direktionen%20der%20kantonalen%20Berufsfachschulen%E2%80%A6%20%28VODKBS%29.md) | Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II | VODKBS | 2000-09-01 | 2000-09-01 |
