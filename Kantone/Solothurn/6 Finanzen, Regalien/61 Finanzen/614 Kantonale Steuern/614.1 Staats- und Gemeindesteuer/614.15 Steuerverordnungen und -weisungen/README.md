@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [614.159.01](614.159.01%20Steuerverordnung%20Nr.%201%20-%20Organisation%20des%20kantonalen%20Steuerwesens%20f%C3%BCr%20die%20Veranlagung%20der%20Haupt%E2%80%A6.md) | Steuerverordnung Nr. 1: Organisation des kantonalen Steuerwesens für die Veranlagung der Haupt- und Nebensteuern des Staates und der direkten Bundessteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.159.022](614.159.022%20Abrechnung%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20mit%20den%20Einwohner-%20und%20Kirchgemeinden.md) | Abrechnung über die Grundstückgewinnsteuer mit den Einwohner- und Kirchgemeinden |  | 1986-01-01 | 1986-01-01 |
+| [614.159.03](614.159.03%20Steuerverordnung%20Nr.%203%20-%20Erhebung%20der%20Quellensteuer.md) | Steuerverordnung Nr. 3: Erhebung der Quellensteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.159.06](614.159.06%20Steuerverordnung%20Nr.%206%20-%20Meldewesen%20und%20Amtshilfe%20im%20Steuerverfahren.md) | Steuerverordnung Nr. 6: Meldewesen und Amtshilfe im Steuerverfahren |  | 1986-09-25 | 1986-09-25 |
 | [614.159.08](614.159.08%20Steuerverordnung%20Nr.%208%20-%20Ausk%C3%BCnfte%20aus%20dem%20Steuerregister.md) | Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister |  | 1993-01-01 | 1993-01-01 |
 | [614.159.11](614.159.11%20Steuerverordnung%20Nr.%2011%20-%20Zahlungserleichterungen%2C%20Erlass%20und%20Abschreibungen.md) | Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen |  | 1986-01-01 | 1986-01-01 |
