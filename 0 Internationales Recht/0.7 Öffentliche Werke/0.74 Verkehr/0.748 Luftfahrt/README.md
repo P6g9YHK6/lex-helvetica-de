@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -46,6 +46,7 @@
 | [0.748.131.934.91](0.748.131.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Ausbau%20des%20Flughafens%20Genf-Cointrin%20und%20die%20Errichtung%E2%80%A6%20%281956%29.md) | Abkommen vom 25. April 1956 zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin |  | 1958-03-06 | 1962-09-04 ([AS 1958 127](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
 | [0.748.131.934.92](0.748.131.934.92%20Franz%C3%B6sisch-schweizerischer%20Staatsvertrag%20%C3%BCber%20den%20Bau%20und%20Betrieb%20des%20Flughafens%E2%80%A6%20%281949%29.md) | Französisch-schweizerischer Staatsvertrag vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1950-11-25 | 1971-02-25 ([AS 1950 1297](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.922.1](0.748.131.934.922.1%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281982%29.md) | Notenaustausch vom 12. August 1982 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1982-08-12 | 1982-08-12 ([AS 1982 1649](https://fedlex.data.admin.ch/eli/oc/1982/1649_1649_1649)) |
+| [0.748.131.934.922.2](0.748.131.934.922.2%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281985%29.md) | Notenaustausch vom 16. Januar 1985 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1985-01-16 | 1985-01-16 ([AS 1985 246](https://fedlex.data.admin.ch/eli/oc/1985/246_246_246)) |
 | [0.748.131.934.923](0.748.131.934.923%20Notenwechsel%20betreffend%20Erhebung%20der%20Umsatzsteuer%20auf%20den%20Bau-%20und%20Einrichtungsarbeiten%E2%80%A6%20%281965%29.md) | Notenwechsel vom 15. Mai 1965 betreffend Erhebung der Umsatzsteuer auf den Bau- und Einrichtungsarbeiten des Flughafens Basel-Mülhausen |  | 1965-05-15 | 1965-05-15 ([AS 1965 779](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
 | [0.748.213.11](0.748.213.11%20%C3%9Cbereinkommen%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%20Luftfahrzeuge%20%281960%29.md) | Übereinkommen vom 22. April 1960 über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1961-10-20 | 1972-06-01 ([AS 1961 911](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
 | [0.748.213.193.36](0.748.213.193.36%20Vereinbarung%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%E2%80%A6%20%281961%29.md) | Vereinbarung vom 13. Oktober 1961 zwischen der Schweiz und den Vereinigten Staaten von Amerika über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1962-11-21 | 1977-01-07 ([AS 1962 1613](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
