@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [853.158](853.158%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1992-08-01 | 1992-08-01 |
 | [853.159](853.159%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Glarus und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1996-09-01 | 1996-09-01 |
 | [853.160](853.160%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Schaffhausen%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Schaffhausen und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1996-09-01 | 1996-09-01 |
+| [853.161](853.161%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1997-05-01 | 1997-05-01 |
