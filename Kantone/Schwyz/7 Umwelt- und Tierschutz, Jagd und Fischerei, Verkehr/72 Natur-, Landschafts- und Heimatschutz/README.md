@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [720.110](720.110%20Verordnung%20betreffend%20den%20Natur-%20und%20Heimatschutz%20und%20die%20Erhaltung%20von%20Altert%C3%BCmern%E2%80%A6%20%28KNHG%29.md) | Verordnung betreffend den Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern | KNHG | 1992-09-24 | 1992-09-24 |
 | [722.112](722.112%20Verordnung%20zum%20Schutze%20des%20Aahorns.md) | Verordnung zum Schutze des Aahorns |  | 1980-05-16 | 1980-05-16 |
 | [722.113](722.113%20Verordnung%20zum%20Schutze%20des%20Nuoler%20Riedes.md) | Verordnung zum Schutze des Nuoler Riedes |  | 1980-05-16 | 1980-05-16 |
 | [722.114](722.114%20Verordnung%20zum%20Schutze%20der%20B%C3%A4tzimatt.md) | Verordnung zum Schutze der Bätzimatt |  | 1983-11-11 | 1983-11-11 |
