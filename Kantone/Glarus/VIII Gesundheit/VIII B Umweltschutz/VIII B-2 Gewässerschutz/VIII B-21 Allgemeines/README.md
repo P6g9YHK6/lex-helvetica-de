@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII B/21/3](VIII%20B-21-3%20Vorschriften%20%C3%BCber%20Tankanlagen.md) | Vorschriften über Tankanlagen |  | 1994-06-20 | 1994-06-20 |
+| [VIII B/21/6](VIII%20B-21-6%20Verordnung%20%C3%BCber%20die%20zul%C3%A4ssige%20D%C3%BCngerbelastung%20in%20der%20Landwirtschaft%20%28D%C3%BCngerbelastungsverordnung%2C%20DBV%29.md) | Verordnung über die zulässige Düngerbelastung in der Landwirtschaft | Düngerbelastungsverordnung, DBV | 1996-11-01 | 1996-11-01 |
