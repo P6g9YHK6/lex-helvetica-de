@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 112](https://img.shields.io/badge/Erlasse-112-A3261F)
+![Erlasse: 113](https://img.shields.io/badge/Erlasse-113-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzordnung/">61</a> Finanzordnung (1)<br>📂 <a href="6%20Finanzen/62%20Bundessteuern%20und%20-abgaben/">62</a> Bundessteuern und -abgaben (2)<br>📂 <a href="6%20Finanzen/63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/">63</a> Internationale und Interkantonale Steuervereinbarungen (18)<br>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (4)<br>📂 <a href="6%20Finanzen/68%20Kantonalbank/">68</a> Kantonalbank (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Grundbuch/">72</a> Grundbuch (1)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/">75</a> Strassen: Bau, Benützung, Unterhalt (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/78%20Umweltschutz/">78</a> Umweltschutz (2)</details> |
 | [8](8%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)<br>📂 <a href="8%20Soziale%20Sicherheit/85%20Sozialhilfe/">85</a> Sozialhilfe (1)</details> |
-| [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (6)<br>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (4)<br>📂 <a href="9%20Volkswirtschaft/95%20Wirtschaftsaufsicht/">95</a> Wirtschaftsaufsicht (1)<br>📂 <a href="9%20Volkswirtschaft/96%20Industrie/">96</a> Industrie – Handel – Dienstleistungen (2)<br>📂 <a href="9%20Volkswirtschaft/99%20Verkehr/">99</a> Verkehr (3)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (6)<br>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (4)<br>📂 <a href="9%20Volkswirtschaft/95%20Wirtschaftsaufsicht/">95</a> Wirtschaftsaufsicht (1)<br>📂 <a href="9%20Volkswirtschaft/96%20Industrie/">96</a> Industrie – Handel – Dienstleistungen (2)<br>📂 <a href="9%20Volkswirtschaft/99%20Verkehr/">99</a> Verkehr (4)</details> |
