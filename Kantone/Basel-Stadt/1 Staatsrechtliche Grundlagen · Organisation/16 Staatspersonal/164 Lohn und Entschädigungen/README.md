@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
 | [164.360](164.360%20Verordnung%20betreffend%20Anwendbarkeit%20des%20Lohngesetzes%20auf%20nicht%20definitiv%20Besch%C3%A4ftigte%20oder%20nur%E2%80%A6.md) | Verordnung betreffend Anwendbarkeit des Lohngesetzes auf nicht definitiv Beschäftigte oder nur nebenamtlich im Staatsdienst tätige Mitarbeiterinnen und Mitarbeiter |  | 1995-07-23 | 1995-07-23 |
+| [164.540](164.540%20Verordnung%20betreffend%20Mischpensen.md) | Verordnung betreffend Mischpensen |  | 1997-08-01 | 1997-08-01 |
 | [164.560](164.560%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Kantonalen%20Lehrerseminar.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Kantonalen Lehrerseminar |  | 1974-01-01 | 1974-01-01 |
 | [164.620](164.620%20Verordnung%20betreffend%20die%20Kollegiengeldentsch%C3%A4digung%20f%C3%BCr%20ausserordentliche%20Professoren%E2%80%A6.md) | Verordnung betreffend die Kollegiengeldentschädigung für ausserordentliche Professoren, Ehrendozenten, Privatdozenten und emeritierte Dozenten ohne bezahlten Lehrauftrag |  | 1980-10-01 | 1980-10-01 |
 | [164.640](164.640%20Verordnung%20betreffend%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitwirkung%20an%20den%20kantonalen%20Pr%C3%BCfungen%E2%80%A6.md) | Verordnung betreffend die Entschädigungen für die Mitwirkung an den kantonalen Prüfungen der Universität Basel |  | 1995-07-01 | 1995-07-01 |
