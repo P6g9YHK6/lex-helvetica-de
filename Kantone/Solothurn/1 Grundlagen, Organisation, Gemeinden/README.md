@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
+![Erlasse: 123](https://img.shields.io/badge/Erlasse-123-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Grundlagen/) | Grundlagen | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Staatsrechtliche%20Erlasse/">111</a> Staatsrechtliche Erlasse (9)<br>📂 <a href="11%20Grundlagen/112%20B%C3%BCrgerrecht/">112</a> Bürgerrecht (2)</details> |
+| [11](11%20Grundlagen/) | Grundlagen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Staatsrechtliche%20Erlasse/">111</a> Staatsrechtliche Erlasse (9)<br>📂 <a href="11%20Grundlagen/112%20B%C3%BCrgerrecht/">112</a> Bürgerrecht (2)<br>📂 <a href="11%20Grundlagen/113%20Politische%20Rechte/">113</a> Politische Rechte (1)</details> |
 | [12](12%20Organisation/) | Organisation | <details><summary>107 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Organisation/121%20Kantonsrat/">121</a> Kantonsrat (10)<br>📂 <a href="12%20Organisation/122%20Regierungsrat/">122</a> Regierungsrat (4)<br>📂 <a href="12%20Organisation/123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/">123</a> Amtei- und Bezirksbehörden (6)<br>📂 <a href="12%20Organisation/124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/">124</a> Verwaltungsrechtspflege und Haftung des Gemeinwesens (3)<br>📂 <a href="12%20Organisation/125%20Gerichte/">125</a> Gerichte (14)<br>📂 <a href="12%20Organisation/126%20Staatspersonal/">126</a> Staatspersonal (63)<br>📂 <a href="12%20Organisation/128%20Staatliche%20Kurse%20und%20Pr%C3%BCfungen/">128</a> Staatliche Kurse und Prüfungen (5)<br>📂 <a href="12%20Organisation/129%20Notare/">129</a> Notare (2)</details> |
 | [13](13%20Gemeinden/) | Gemeinden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Gemeinden/131%20Grundlagen/">131</a> Grundlagen (3)<br>📂 <a href="13%20Gemeinden/136%20B%C3%BCrgergemeinden/">136</a> Bürgergemeinden (1)</details> |
