@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [661](661%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28WPEG%29.md) | Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) | WPEG | 1960-01-01 | 2000-01-01 ([AS 2000 327](https://fedlex.data.admin.ch/eli/oc/2000/64)) |
+| [661](661%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28WPEG%29.md) | Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) | WPEG | 1960-01-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
