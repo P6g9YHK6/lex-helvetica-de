@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [771.500](771.500%20Gesetz%20%C3%BCber%20die%20Nutzung%20von%20%C3%B6ffentlichem%20Fluss-%20und%20Grundwasser%20%28Wassernutzungsgesetz%29.md) | Gesetz über die Nutzung von öffentlichem Fluss- und Grundwasser | Wassernutzungsgesetz | 1984-01-29 | 1984-01-29 |
 | [771.600](771.600%20Concession%20de%20la%20Conf%C3%A9d%C3%A9ration%20Suisse%20pour%20l%E2%80%99extension%20du%20remous%20du%20Rhin%20sur%20territoire%20suisse%E2%80%A6.md) | Concession de la Confédération Suisse pour l’extension du remous du Rhin sur territoire suisse jusqu’à l’embouchure de la Birse en vue de la construction et de l’exploitation d’ouvrages sur le Rhin près de Kembs destinés à la production de force hydraulique et à la navigation |  | 1963-06-30 | 1963-06-30 |
 | [771.610](771.610%20Convention%20pour%20le%20r%C3%A8glement%20des%20rapports%20avec%20la%20France%20au%20sujet%20de%20certaines%20clauses%20du%20r%C3%A9gime%E2%80%A6.md) | Convention pour le règlement des rapports entre la Suisse et la France au sujet de certaines clauses du régime juridique de la future dérivation de Kembs |  | 1927-12-29 | 1927-12-29 |
 | [771.700](771.700%20Staatsvertrag%20%C3%BCber%20Wasserben%C3%BCtzung%20aus%20der%20Wiese%20abgeschlossen%20zwischen%20dem%20Markgrafen%20Karl%E2%80%A6.md) | Staatsvertrag über Wasserbenützung aus der Wiese abgeschlossen zwischen dem Markgrafen Karl Friedrich von Baden und Bürgermeister und Rat der Stadt Basel am 16./25. August 1756 |  | 1895-06-01 | 1895-06-01 |
