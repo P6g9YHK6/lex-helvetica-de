@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [30.2](30.2%20Gesundheitspolizei/) | Gesundheitspolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="30.2%20Gesundheitspolizei/30.23%20Lebensmittelpolizei/">30.23</a> Lebensmittelpolizei (1)</details> |
+| [30.2](30.2%20Gesundheitspolizei/) | Gesundheitspolizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="30.2%20Gesundheitspolizei/30.21%20Grundlagen/">30.21</a> Grundlagen (1)<br>📂 <a href="30.2%20Gesundheitspolizei/30.22%20Krankheitsbek%C3%A4mpfung/">30.22</a> Krankheitsbekämpfung (1)<br>📂 <a href="30.2%20Gesundheitspolizei/30.23%20Lebensmittelpolizei/">30.23</a> Lebensmittelpolizei (1)</details> |
 | [30.3](30.3%20Feuerpolizei/) | Feuerpolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="30.3%20Feuerpolizei/30.3312%20Verordnung%20%C3%BCber%20die%20Beitragspflicht%20sowie%20die%20Verwendung%20der%20L%C3%B6schsteuer%20und%20freiwilligen%20Beitr%C3%A4ge%E2%80%A6.md">30.3312</a> Verordnung über die Beitragspflicht sowie die Verwendung der Löschsteuer und freiwilligen Beiträge der im Kanton Uri arbeitenden Feuerversicherungs-Gesellschaften</details> |
 | [30.4](30.4%20Sicherheitspolizei/) | Sicherheitspolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="30.4%20Sicherheitspolizei/30.43%20Technische%20Anlagen/">30.43</a> Technische Anlagen (1)</details> |
