@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.211.112.416.3](0.211.112.416.3%20Vereinbarung%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Verzicht%20auf%20die%20Beglaubigung%E2%80%A6%20%281962%29.md) | Vereinbarung vom 26. April 1962 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Verzicht auf die Beglaubigung und über den Austausch von Zivilstandsurkunden/Personenstandsurkunden sowie über die Beschaffung von Ehefähigkeitszeugnissen (mit Anlagen) |  | 1963-02-01 | 1976-08-24 ([AS 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
 | [0.211.112.417.2](0.211.112.417.2%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20die%20Beglaubigung%20von%20Zivilstandsakten%20%281925%29.md) | Erklärung vom 3. September 1925 zwischen der Schweiz und Belgien betreffend die Beglaubigung von Zivilstandsakten |  | 1925-11-01 | 1925-11-01 ([AS 41 633](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
 | [0.211.112.417.21](0.211.112.417.21%20Zus%C3%A4tzliche%20Erkl%C3%A4rung%20zu%20derjenigen%2C%20die%20mit%20Belgien%20betreffend%20die%20Beglaubigung%E2%80%A6%20%281935%29.md) | Zusätzliche Erklärung vom 6. August 1935 zu derjenigen, die zwischen der Schweiz und Belgien betreffend die Beglaubigung von Zivilstandsakten am 3. September 1925 ausgetauscht wurde |  | 1935-11-28 | 1935-11-28 ([AS 51 608](https://fedlex.data.admin.ch/eli/oc/51/608_620_712)) |
 | [0.211.112.434.9](0.211.112.434.9%20Erkl%C3%A4rung%20mit%20Frankreich%20betreffend%20die%20Beschaffung%20von%20Zivilstandsurkunden%20%281937%29.md) | Erklärung vom 3. Dezember 1937 zwischen der Schweiz und Frankreich betreffend die Beschaffung von Zivilstandsurkunden |  | 1938-01-01 | 1938-01-01 ([AS 54 39](https://fedlex.data.admin.ch/eli/oc/54/39_39_41)) |
