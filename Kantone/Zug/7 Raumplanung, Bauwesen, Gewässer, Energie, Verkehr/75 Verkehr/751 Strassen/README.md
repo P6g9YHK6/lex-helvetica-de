@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [751.161](751.161%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Zug%2C%20vertreten%20durch%20die%20hohe%20Regierung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Zug, vertreten durch die hohe Regierung, und der Einwohner-Gemeinde Baar, vertreten durch den Einwohnerrat Baar, betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgass-Kanalisation, sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndamm-Kanalisation und Weiterführung der Dorf- und Bahndamm-Kanalisation in die Lorze |  | 1929-09-11 | 1929-09-11 |
+| [751.162](751.162%20Vertrag%20zwischen%20dem%20Kanton%20und%20der%20Einwohnergemeinde%20Zug%20%C3%BCber%20die%20Kanalisation%20in%20der%20Baarerstrasse.md) | Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse |  | 1954-11-12 | 1954-11-12 |
