@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [843](843%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%E2%80%A6%20%28Kantonale%20Lebensmittelverordnung%29.md) | Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | Kantonale Lebensmittelverordnung | 2000-01-01 | 2000-01-01 |
 | [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 1996-07-01 |
