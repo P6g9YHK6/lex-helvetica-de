@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/914%20Landwirtschaftlicher%20Kredit/">914</a> Landwirtschaftlicher Kredit (1)<br>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz%2C%20Ein-%20und%20Ausfuhr%E2%80%A6/">916</a> Produktion und Absatz, Ein- und Ausfuhr, Verwertungsmassnahmen (5)</details> |
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)</details> |
-| [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/931%20Bergbau/">931</a> Bergbau (1)</details> |
+| [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/931%20Bergbau/">931</a> Bergbau (1)<br>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (1)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="94%20Handel/941.200%20Gesetz%20betreffend%20die%20Organisation%20des%20kaufm%C3%A4nnischen%20Direktoriums.md">941.200</a> Gesetz betreffend die Organisation des kaufmännischen Direktoriums<br>📄 <a href="94%20Handel/941.292%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md">941.292</a> Verordnung zum Bundesgesetz über das Messwesen<br>📄 <a href="94%20Handel/941.293%20Kantonale%20Waagordnung.md">941.293</a> Kantonale Waagordnung</details> |
 | [95](95%20Kredit/) | Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="95%20Kredit/952.001%20Verordnung%20betreffend%20die%20Pfand-%2C%20Leih-%20und%20R%C3%BCckkaufsanstalten.md">952.001</a> Verordnung betreffend die Pfand-, Leih- und Rückkaufsanstalten</details> |
