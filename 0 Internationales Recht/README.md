@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 411](https://img.shields.io/badge/Erlasse-411-A3261F)
+![Erlasse: 412](https://img.shields.io/badge/Erlasse-412-A3261F)
 
 ## Bereiche
 
@@ -15,5 +15,5 @@
 | [0.5](0.5%20Krieg%20und%20Neutralit%C3%A4t/) | Krieg und Neutralität | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.5%20Krieg%20und%20Neutralit%C3%A4t/0.51%20Milit%C3%A4rische%20Verteidigung/">0.51</a> Militärische Verteidigung (4)<br>📂 <a href="0.5%20Krieg%20und%20Neutralit%C3%A4t/0.52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/">0.52</a> Bevölkerungs- und Zivilschutz (1)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>54 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (42)<br>📂 <a href="0.6%20Finanzen/0.64%20Steuern/">0.64</a> Steuern (3)<br>📂 <a href="0.6%20Finanzen/0.67%20Doppelbesteuerung/">0.67</a> Doppelbesteuerung (9)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>75 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (13)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.73%20Energie/">0.73</a> Energie (1)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (55)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (6)</details> |
-| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (18)<br>📂 <a href="0.8%20Gesundheit/0.83%20Soziale%20Sicherheit/">0.83</a> Soziale Sicherheit (10)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
+| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>32 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (18)<br>📂 <a href="0.8%20Gesundheit/0.83%20Soziale%20Sicherheit/">0.83</a> Soziale Sicherheit (11)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
 | [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>77 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (8)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (6)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (54)<br>📂 <a href="0.9%20Wirtschaft/0.97%20Entwicklung%20und%20Zusammenarbeit/">0.97</a> Entwicklung und Zusammenarbeit (7)<br>📂 <a href="0.9%20Wirtschaft/0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/">0.98</a> Entschädigung schweizerischer Interessen. Washingtoner Abkommen (2)</details> |
