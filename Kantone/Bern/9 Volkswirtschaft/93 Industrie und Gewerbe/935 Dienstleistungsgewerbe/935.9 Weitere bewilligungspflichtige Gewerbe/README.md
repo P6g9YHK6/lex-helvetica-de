@@ -1,0 +1,12 @@
+# 📂 BE 935.9: Weitere bewilligungspflichtige Gewerbe
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [935.911.1](935.911.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20in%20den%20Bereichen%20Reisendengewerbe%20und%20Konsumkredit.md) | Einführungsverordnung zur Bundesgesetzgebung in den Bereichen Reisendengewerbe und Konsumkredit |  | 2004-01-01 | 2004-01-01 |
+| [935.976.1](935.976.1%20Verordnung%20%C3%BCber%20das%20Halten%20und%20F%C3%BChren%20von%20Taxis%20%28Taxiverordnung%29.md) | Verordnung über das Halten und Führen von Taxis | Taxiverordnung | 2004-01-01 | 2004-01-01 |
