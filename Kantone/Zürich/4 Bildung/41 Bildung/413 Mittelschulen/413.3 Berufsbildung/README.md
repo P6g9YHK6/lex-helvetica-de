@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.311](413.311%20Berufsbildungsverordnung%20%28VEG%20BBG%29.md) | Berufsbildungsverordnung | VEG BBG | 1988-01-01 | 1988-01-01 |
 | [413.325](413.325%20Weisungen%20f%C3%BCr%20die%20Lehrabschluss-%20und%20Zwischenpr%C3%BCfungen%20%28RQV%20BBG%29.md) | Weisungen für die Lehrabschluss- und Zwischenprüfungen | RQV BBG | 1990-01-01 | 1990-01-01 |
+| [413.326](413.326%20Reglement%20%C3%BCber%20die%20Aufnahme%20an%20die%20Berufsmittelschulen%E2%80%A6%20%28Berufsmaturit%C3%A4tsreglement%29.md) | Reglement über die Aufnahme an die Berufsmittelschulen und den Berufsmaturitätsabschluss | Berufsmaturitätsreglement | 2003-01-01 | 2003-01-01 |
 | [413.331](413.331%20Reglement%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laboranten-Biologielaboranten%20im%20Kanton%20Z%C3%BCrich.md) | Reglement über die Ausbildung von medizinischen Laboranten/Biologielaboranten im Kanton Zürich |  | 1997-08-01 | 1997-08-01 |
 | [413.332](413.332%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Mechapraktikers-der%20Mechapraktikerin.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Mechapraktikers / der Mechapraktikerin |  | 1997-09-01 | 1997-09-01 |
 | [413.333](413.333%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Betriebspraktikers-der%E2%80%A6.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Betriebspraktikers/der Betriebspraktikerin |  | 1999-01-01 | 1999-01-01 |
