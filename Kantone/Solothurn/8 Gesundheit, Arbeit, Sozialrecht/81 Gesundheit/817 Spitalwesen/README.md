@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [817.4](817.4%20Vereinbarungen%20mit%20Stiftungen/) | Vereinbarungen mit Stiftungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.411%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20B%C3%BCrgerspital%20Solothurn%20sowie%E2%80%A6.md">817.411</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung Bürgerspital Solothurn sowie der Stiftung Henriettenheim des Bürgerspitals Solothurn</details> |
 
 ## Erlasse
 
