@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
+![Erlasse: 110](https://img.shields.io/badge/Erlasse-110-A3261F)
 
 ## Erlasse
 
@@ -56,6 +56,7 @@
 | [0.748.127.194.70](0.748.127.194.70%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kasachstan%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 5. August 1993 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan über den Luftlinienverkehr (mit Anhang) |  | 1997-08-12 | 1997-08-12 ([AS 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.87](0.748.127.194.87%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 21. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über den Luftlinienverkehr (mit Anhang) |  | 1997-04-16 | 1997-04-16 ([AS 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.94](0.748.127.194.94%20Abkommen%20mit%20der%20Republik%20von%20Liberia%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20von%20Luftverkehrslinien%E2%80%A6%20%281961%29.md) | Abkommen vom 31. August 1961 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Liberia über die Errichtung und den Betrieb von Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1963-07-25 | 1963-07-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.195.16](0.748.127.195.16%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Litauen%20%C3%BCber%20den%20Luftlinienverkehr%20%281994%29.md) | Abkommen vom 8. Juli 1994 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen über den Luftlinienverkehr (mit Anhang) |  | 2001-06-05 | 2001-06-05 ([AS 2006 3843](https://fedlex.data.admin.ch/eli/oc/2006/573)) |
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.19](0.748.127.195.19%20Abkommen%20mit%20Macao%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 5. September 1995 zwischen der Schweizerischen Eidgenossenschaft und Macao über den Luftlinienverkehr (mit Anhang) |  | 1997-04-21 | 1997-04-21 ([AS 2005 2631](https://fedlex.data.admin.ch/eli/oc/2005/457)) |
 | [0.748.127.195.27](0.748.127.195.27%20Abkommen%20mit%20Malaysia%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281968%29.md) | Abkommen vom 6. September 1968 zwischen der Schweiz und Malaysia über den regelmässigen Luftverkehr |  | 1970-03-04 | 1997-03-15 ([AS 1970 536](https://fedlex.data.admin.ch/eli/oc/1970/536_536_536)) |
