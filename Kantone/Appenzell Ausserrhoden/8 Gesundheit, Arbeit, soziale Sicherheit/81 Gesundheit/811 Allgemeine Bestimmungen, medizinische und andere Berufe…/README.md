@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.1](811.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen | Gesundheitsgesetz | 1987-01-01 | 1993-01-01 |
+| [811.1](811.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen | Gesundheitsgesetz | 1987-01-01 | 1995-01-01 |
 | [811.11](811.11%20Verordnung%20zum%20Gesundheitsgesetz.md) | Verordnung zum Gesundheitsgesetz |  | 1987-01-01 | 1987-01-01 |
 | [811.11.1](811.11.1%20Pr%C3%BCfungsreglement%20f%C3%BCr%20Heilpraktiker.md) | Prüfungsreglement für Heilpraktiker |  | 1987-04-07 | 1987-04-07 |
 | [811.11.2](811.11.2%20Pr%C3%BCfungsreglement%20f%C3%BCr%20kantonal%20approbierte%20Zahn%C3%A4rzte.md) | Prüfungsreglement für kantonal approbierte Zahnärzte |  | 1993-07-01 | 1993-07-01 |
