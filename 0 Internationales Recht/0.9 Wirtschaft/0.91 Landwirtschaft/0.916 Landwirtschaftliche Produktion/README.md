@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.916.026.81](0.916.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20%281999%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte) |  | 2002-06-01 | 2002-06-01 ([AS 2002 2147](https://fedlex.data.admin.ch/eli/oc/2002/323)) |
 | [0.916.111.311](0.916.111.311%20Internationales%20Getreideabkommen%20von%201995%20%281994%29.md) | Internationales Getreideabkommen von 1995 |  | 1995-07-01 | 2001-07-01 ([AS 2002 458](https://fedlex.data.admin.ch/eli/oc/2002/104)) |
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2001-06-19 ([AS 2001 2746](https://fedlex.data.admin.ch/eli/oc/2001/416)) |
 | [0.916.118.1](0.916.118.1%20Internationales%20Kakao-%C3%9Cbereinkommen%20von%201993%20%281993%29.md) | Internationales Kakao-Übereinkommen von 1993 vom 16. Juli 1993 (mit Anlagen) |  | 1994-06-17 | 2001-10-01 ([AS 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
