@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [214.221](214.221%20Regierungsratsbeschluss%20%C3%BCber%20die%20Anerkennung%20der%20neuen%20Form%20der%20amtlichen%20Vermessung%E2%80%A6.md) | Regierungsratsbeschluss über die Anerkennung der neuen Form der amtlichen Vermessung für das Siedlungs- und Berggebiet |  | 1995-07-17 | 1995-07-17 |
 | [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1987-01-01 |
