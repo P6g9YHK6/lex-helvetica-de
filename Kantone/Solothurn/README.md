@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (9)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (1)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)</details> |
-| [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (1)</details> |
+| [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/83%20Sozialrecht/">83</a> Sozialrecht (1)</details> |
