@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [762.4](762.4%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Gesetz über den öffentlichen Verkehr |  | 2002-01-01 | 2002-01-01 |
 | [762.412](762.412%20Verordnung%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Verkehr%20%28Angebotsverordnung%3B%20AGV%29.md) | Verordnung über das Angebot im öffentlichen Verkehr | Angebotsverordnung; AGV | 1997-11-01 | 1997-11-01 |
+| [762.415](762.415%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Gemeinden%20an%20die%20Kosten%20des%20%C3%B6ffentlichen%20Verkehrs%20%28KBV%29.md) | Verordnung über die Beiträge der Gemeinden an die Kosten des öffentlichen Verkehrs | KBV | 2002-01-01 | 2002-01-01 |
