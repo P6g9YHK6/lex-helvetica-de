@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,8 @@
 | [816.21](816.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
 | [816.211](816.211%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.212](816.212%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
+| [816.213](816.213%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung |  | 2004-07-01 | 2004-07-01 |
 | [816.22](816.22%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%E2%80%A6%20%28Veterin%C3%A4rdienst%29.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) |  | 2003-11-27 | 2003-11-27 |
 | [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.262](816.262%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
+| [816.263](816.263%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung |  | 2004-07-01 | 2004-07-01 |
