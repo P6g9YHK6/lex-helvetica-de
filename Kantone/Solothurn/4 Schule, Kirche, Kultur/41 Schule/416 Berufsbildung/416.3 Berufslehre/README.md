@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.323](416.323%20Verordnung%20%C3%BCber%20die%20Forstwartlehre%20%28Waldarbeiterlehre%29.md) | Verordnung über die Forstwartlehre | Waldarbeiterlehre | 1969-04-24 | 1969-04-24 |
+| [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
 | [416.353.210.5](416.353.210.5%20Interkantonale%20Fachklassen%20f%C3%BCr%20Fernseh-%20und%20Radioelektriker-%20sowie%20Fernseh%E2%80%A6.md) | Interkantonale Fachklassen für Fernseh- und Radioelektriker- sowie Fernseh- und Radioelektroniker-Lehrlinge |  | 1977-04-01 | 1977-04-01 |
@@ -17,3 +18,4 @@
 | [416.353.220.1](416.353.220.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Lehrlinge%20des%20Druckereigewerbes%20in%20Aarau.md) | Interkantonale Fachklassen für Lehrlinge des Druckereigewerbes in Aarau |  | 1976-04-01 | 1976-04-01 |
 | [416.353.225.2](416.353.225.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Schreiner-%2C%20Bauschreiner-%20und%20M%C3%B6belschreiner-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Schreiner-, Bauschreiner- und Möbelschreiner-Lehrlinge in Solothurn |  | 1976-04-01 | 1976-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
+| [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
