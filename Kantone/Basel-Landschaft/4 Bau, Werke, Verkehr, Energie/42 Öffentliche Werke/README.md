@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2000-02-01 |
+| [420.11](420.11%20Verordnung%20zum%20Beschaffungsgesetz%20%28Beschaffungsverordnung%29.md) | Verordnung zum Beschaffungsgesetz | Beschaffungsverordnung | 2005-01-01 | 2005-01-01 |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
 | [421](421%20Rheinhafengesetz.md) | Rheinhafengesetz |  | 2003-01-07 | 2003-01-07 |
 | [421.13](421.13%20Hafenordnung%20f%C3%BCr%20die%20Rheinh%C3%A4fen%20beider%20Basel.md) | Hafenordnung für die Rheinhäfen beider Basel |  | 2001-01-01 | 2001-01-01 |

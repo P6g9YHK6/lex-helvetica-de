@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [934.12](934.12%20Vereinbarung%20%C3%BCber%20Dienstleistungen%20der%20Sanit%C3%A4t%20Basel%20auf%20dem%20Gebiet%E2%80%A6%20%28Vereinbarung%20Sanit%C3%A4tsdienst%29.md) | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | Vereinbarung Sanitätsdienst | 2001-01-01 | 2001-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
 | [934.222](934.222%20Vereinbarung%20betreffend%20Fallpreispauschalen%20bei%20Lithotripsiebehandlungen%20%28Steinzertr%C3%BCmmerungen%29%E2%80%A6.md) | Vereinbarung betreffend Fallpreispauschalen bei Lithotripsiebehandlungen (Steinzertrümmerungen) im Kantonsspital Liestal |  | 1998-01-01 | 1998-01-01 |
+| [937.1](937.1%20Abkommen%20%C3%BCber%20die%20Kostenabgeltung%20f%C3%BCr%20die%20gegenseitige%20Behandlung%E2%80%A6%20%28Spitalabkommen%20BL-SO%29.md) | Abkommen über die Kostenabgeltung für die gegenseitige Behandlung von Patientinnen und Patienten zwischen den Kantonen Basel- Landschaft und Solothurn | Spitalabkommen BL/SO | 2005-01-01 | 2005-01-01 |
 | [938](938%20Interimistische%20Vereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Basel-Landschaft%20betreffend%E2%80%A6.md) | Interimistische Vereinbarung zwischen den Kantonen Aargau und Basel-Landschaft betreffend die Hospitalisierung von Patienten |  | 1974-05-01 | 1974-05-01 |
 | [938.11](938.11%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Patienten%20aus%20den%20Spitalvertragsgemeinden%20im%20Krankenheim%E2%80%A6.md) | Vereinbarung über Beiträge an Patienten aus den Spitalvertragsgemeinden im Krankenheim des Regionalspitals Rheinfelden |  | 1991-01-01 | 1991-01-01 |
 | [934a](934a%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
