@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [122.5](122.5%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder%20%28EG%20ANAG%29.md) | Einführungsgesetz zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer | EG ANAG | 1999-01-01 | 1999-01-01 |
 | [122.7](122.7%20Kantonsratsbeschluss%20betreffend%20Integrationskurse%20f%C3%BCr%20fremdsprachige%20Jugendliche.md) | Kantonsratsbeschluss betreffend Integrationskurse für fremdsprachige Jugendliche |  | 1992-08-01 | 1992-08-01 |
+| [122.72](122.72%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Integrationsfragen%20und%20gegen%20Rassismus.md) | Verordnung über die Kommission für Integrationsfragen und gegen Rassismus |  | 2001-01-01 | 2001-01-01 |
