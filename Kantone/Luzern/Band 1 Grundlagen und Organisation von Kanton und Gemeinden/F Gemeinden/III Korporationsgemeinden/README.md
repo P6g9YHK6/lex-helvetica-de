@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,5 @@
 | [180](180%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Reinen%20Korporationsgemeinde%20Ermensee%20und%20der%20Gemischten%E2%80%A6.md) | Gesetz über die Vereinigung der Reinen Korporationsgemeinde Ermensee und der Gemischten Korporationsgemeinde Ermensee |  | 1994-01-01 | 1994-01-01 |
 | [181](181%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Personalkorporationsgemeinde%20Adligenswil.md) | Gesetz über die Aufhebung der Personalkorporationsgemeinde Adligenswil |  | 2001-09-01 | 2001-09-01 |
 | [177a](177a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Korporationsgemeinden%20Wetzwil-Schlierbach.md) | Gesetz über die Vereinigung der Korporationsgemeinden Wetzwil/Schlierbach |  | 1971-02-10 | 1971-02-10 |
+| [178a](178a%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Langnau.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Langnau |  | 2005-04-01 | 2005-04-01 |
+| [178b](178b%20Gesetz%20%C3%BCber%20die%20Aufhebung%20der%20Realkorporationsgemeinde%20Ottenhusen.md) | Gesetz über die Aufhebung der Realkorporationsgemeinde Ottenhusen |  | 2005-04-01 | 2005-04-01 |
