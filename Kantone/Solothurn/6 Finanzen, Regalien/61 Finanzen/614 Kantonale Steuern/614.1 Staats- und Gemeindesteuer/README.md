@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [614.131](614.131%20Wegleitung%20zur%20Bewertung%20von%20Wertpapieren%20ohne%20Kurswert%20f%C3%BCr%20die%20Verm%C3%B6genssteuer.md) | Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer |  | 1995-01-01 | 1995-01-01 |
+| [614.136](614.136%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Staatssteuerregisterf%C3%BChrer%20und%20Staatssteuerregisterf%C3%BChrerinnen.md) | Verordnung über die Entschädigung der Staatssteuerregisterführer und Staatssteuerregisterführerinnen |  | 1996-01-01 | 1996-01-01 |
