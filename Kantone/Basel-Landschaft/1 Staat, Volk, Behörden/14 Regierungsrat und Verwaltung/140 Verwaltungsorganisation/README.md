@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [140](140%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20kantonalen%E2%80%A6%20%28Verwaltungsorganisationsgesetz%29.md) | Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung | Verwaltungsorganisationsgesetz | 2002-04-01 | 2002-04-01 |
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 1997-01-01 |

@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [790](790%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz.md) | Gesetz über den Natur- und Landschaftsschutz |  | 2002-04-01 | 2002-04-01 |
 | [790.11](790.11%20Regierungsratsverordnung%20%C3%BCber%20den%20Pflanzen-%20und%20Tierschutz%20%28Artenschutzverordnung%29.md) | Regierungsratsverordnung über den Pflanzen- und Tierschutz | Artenschutzverordnung | 1994-03-01 | 1994-03-01 |
 | [790.31](790.31%20Verordnung%20%C3%BCber%20Abgeltungsbeitr%C3%A4ge%20zur%20Schaffung%20und%20Erhaltung%20von%20%C3%B6kologischen%20Ausgleichsfl%C3%A4chen%E2%80%A6.md) | Verordnung über Abgeltungsbeiträge zur Schaffung und Erhaltung von ökologischen Ausgleichsflächen in der Landwirtschaftszone |  | 2002-01-01 | 2002-01-01 |
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
