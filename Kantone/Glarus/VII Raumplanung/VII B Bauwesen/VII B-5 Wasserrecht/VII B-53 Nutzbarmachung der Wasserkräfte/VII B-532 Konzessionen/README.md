@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [VII B/532/1](VII%20B-532-1%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%20des%20Alpstegstafels%20bei%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/10](VII%20B-532-10%20Konzession%20an%20die%20Gemeinde%20Oberurnen%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Lochbaches.md) | Konzession an die Gemeinde Oberurnen für die Ausnützung der Wasserkraft des Lochbaches |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/11](VII%20B-532-11%20Konzession%20an%20die%20Gemeinde%20Elm%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Ch%C3%BCebodenbaches%E2%80%A6.md) | Konzession an die Gemeinde Elm für die Ausnützung der Wasserkraft des Chüebodenbaches und des Bischofbaches in der Gemeinde Elm durch Zuleitung in das Wasserschloss des Kraftwerkes Güetli |  | 1989-06-28 | 1989-06-28 |
+| [VII B/532/12](VII%20B-532-12%20Erteilung%20einer%20Nachkonzession%20an%20den%20Tagwen%20N%C3%A4fels%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%E2%80%A6.md) | Erteilung einer Nachkonzession an den Tagwen Näfels für die Ausnützung der Wasserkräfte des Brändbaches (Oberseetal) im Elektrizitätswerk Näfels |  | 2003-09-24 | 2003-09-24 |
 | [VII B/532/13](VII%20B-532-13%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Niederurner%20Alpentales%20im%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/14](VII%20B-532-14%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20an%20die%20Kalkfabrik%20Netstal%20AG.md) | Konzession für die Ausnützung der Wasserkraft der Linth an die Kalkfabrik Netstal AG |  | 1989-07-01 | 1989-07-01 |
 | [VII B/532/15](VII%20B-532-15%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20M%C3%BChlebaches%20an%20die%20Weseta%20Kraftwerke%20AG%20in%20Engi.md) | Konzession für die Ausnützung der Wasserkraft des Mühlebaches an die Weseta Kraftwerke AG in Engi |  | 1998-11-11 | 1998-11-11 |
