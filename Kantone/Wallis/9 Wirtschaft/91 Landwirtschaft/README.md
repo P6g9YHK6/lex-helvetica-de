@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [916.110](916.110%20Reglement%20betreffend%20die%20Organisation%20der%20kantonalen%20Getreidezentrale.md) | Reglement betreffend die Organisation der kantonalen Getreidezentrale |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
 | [916.401](916.401%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Rinderseuche%20IBR-IPV%20%28Infekti%C3%B6se%20Bovine%20Rhinotracheitis%20%E2%80%93%E2%80%A6.md) | Verordnung über die Bekämpfung der Rinderseuche IBR/IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis) |  | 1984-01-10 | 1984-01-10 |
+| [916.402](916.402%20Verordnung%20%C3%BCber%20weitere%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20ansteckenden%20Pferdemetritis%20%28aPM%29.md) | Verordnung über weitere Massnahmen zur Bekämpfung der ansteckenden Pferdemetritis (aPM) |  | 1989-03-15 | 1989-03-15 |
 | [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 1925-01-01 |
 | [917.100](917.100%20Verordnung%20betreffend%20die%20Versicherung%20der%20Betriebsunf%C3%A4lle%20und%20die%20Unfallverh%C3%BCtung%E2%80%A6.md) | Verordnung betreffend die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft |  | 1972-01-01 | 1972-01-01 |
