@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [20.3447](20.3447%20Verordnung%20%C3%BCber%20Betriebsbeitr%C3%A4ge%20an%20die%20Stiftung%20%C2%ABUrnerische%20Eingliederungs-%20und%20Arbeitswerkst%C3%A4tte%E2%80%A6.md) | Verordnung über Betriebsbeiträge an die Stiftung «Urnerische Eingliederungs- und Arbeitswerkstätte für Behinderte» |  | 1983-01-01 | 1983-01-01 |
+| [20.3481](20.3481%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1987-01-01 | 1987-01-01 |
