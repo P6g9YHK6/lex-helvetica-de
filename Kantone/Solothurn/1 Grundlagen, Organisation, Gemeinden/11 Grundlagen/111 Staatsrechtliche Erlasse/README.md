@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [111.2](111.2%20Wappen/) | Wappen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.2%20Wappen/111.24%20Bereinigung%20der%20Gemeindewappen%20des%20Kantons%20Solothurn.md">111.24</a> Bereinigung der Gemeindewappen des Kantons Solothurn</details> |
 | [111.3](111.3%20Solothurnische%20Gesetzessammlung/) | Solothurnische Gesetzessammlung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.3%20Solothurnische%20Gesetzessammlung/111.321%20Verordnung%20%C3%BCber%20die%20amtlichen%20Bekanntmachungen.md">111.321</a> Verordnung über die amtlichen Bekanntmachungen</details> |
-| [111.4](111.4%20Bundesfeier%20und%20andere%20Gedenktage/) | Bundesfeier und andere Gedenktage | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.412.1%20Allgemeines%20Festgel%C3%A4ute%20am%201.%20August%20zur%20Erinnerung%20an%20die%20Gr%C3%BCndung%20des%20Schweizerbundes.md">111.412.1</a> Allgemeines Festgeläute am 1. August zur Erinnerung an die Gründung des Schweizerbundes<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.1%20Gesetz%20%C3%BCber%20die%20Verwendung%20der%20Bettagssteuer.md">111.423.1</a> Gesetz über die Verwendung der Bettagssteuer</details> |
+| [111.4](111.4%20Bundesfeier%20und%20andere%20Gedenktage/) | Bundesfeier und andere Gedenktage | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.412.1%20Allgemeines%20Festgel%C3%A4ute%20am%201.%20August%20zur%20Erinnerung%20an%20die%20Gr%C3%BCndung%20des%20Schweizerbundes.md">111.412.1</a> Allgemeines Festgeläute am 1. August zur Erinnerung an die Gründung des Schweizerbundes<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.1%20Gesetz%20%C3%BCber%20die%20Verwendung%20der%20Bettagssteuer.md">111.423.1</a> Gesetz über die Verwendung der Bettagssteuer<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.2%20Zuteilung%20des%20Ertrages%20der%20Bettagskollekte.md">111.423.2</a> Zuteilung des Ertrages der Bettagskollekte</details> |
