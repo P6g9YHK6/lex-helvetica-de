@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.142.305](0.142.305%20Europ%C3%A4ische%20Vereinbarung%20%C3%BCber%20den%20%C3%9Cbergang%20der%20Verantwortung%20f%C3%BCr%20Fl%C3%BCchtlinge%20%281980%29.md) | Europäische Vereinbarung vom 16. Oktober 1980 über den Übergang der Verantwortung für Flüchtlinge (mit Anhang) |  | 1986-03-01 | 2002-04-29 ([AS 2002 3984](https://fedlex.data.admin.ch/eli/oc/2002/637)) |
 | [0.142.37](0.142.37%20Abkommen%20%C3%BCber%20die%20Abgabe%20eines%20Reiseausweises%20an%20Fl%C3%BCchtlinge%2C%20die%20unter%20dem%20Schutze%E2%80%A6%20%281946%29.md) | Abkommen vom 15. Oktober 1946 über die Abgabe eines Reiseausweises an Flüchtlinge, die unter dem Schutze des Intergouvernementalen Komitees für die Flüchtlinge stehen |  | 1947-01-13 | 1971-07-01 ([AS 1971 1075](https://fedlex.data.admin.ch/eli/oc/1971/1075_1075_1075)) |
 | [0.142.391](0.142.391%20Vereinbarung%20zwischen%20dem%20Innenministerium%20der%20Bundesrepublik%20Deutschland%2C%20dem%20Innenministerium%E2%80%A6%20%281996%29.md) | Vereinbarung vom 29. Mai 1996 zwischen dem Innenministerium der Bundesrepublik Deutschland, dem Innenministerium der Republik Kroatien, der Regierung der Republik Österreich, dem Schweizerischen Bundesrat und der Regierung der Republik Slowenien über die Gestattung der Durchreise und Durchbeförderung bosnisch-herzegowinischer Kriegsflüchtlinge |  | 1996-07-01 | 1996-07-01 ([AS 1996 2957](https://fedlex.data.admin.ch/eli/oc/1996/2957_2957_2957)) |
 | [0.142.392](0.142.392%20Vereinbarung%20%C3%BCber%20die%20Gestattung%20der%20Durchreise%20ausreisepflichtiger%20jugoslawischer%E2%80%A6%20%282000%29.md) | Vereinbarung vom 21. März 2000 über die Gestattung der Durchreise ausreisepflichtiger jugoslawischer Staatsangehöriger (mit Anhang und Anlagen) |  | 2000-04-20 | 2000-04-20 ([AS 2004 667](https://fedlex.data.admin.ch/eli/oc/2004/63)) |
