@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/142%20Migration/">142</a> Migration (7)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [15](15%20Grundrechte/) | Grundrechte | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Grundrechte/151%20Rechtsgleichheit/">151</a> Rechtsgleichheit (2)<br>📂 <a href="15%20Grundrechte/152%20Meinungs-%20und%20Informationsfreiheit/">152</a> Meinungs- und Informationsfreiheit (3)</details> |
 | [16](16%20Politische%20Rechte/) | Politische Rechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="16%20Politische%20Rechte/161.1%20Bundesgesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28BPR%29.md">161.1</a> Bundesgesetz vom 17. Dezember 1976 über die politischen Rechte (BPR)</details> |
-| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>54 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/170%20Bundesbeh%C3%B6rden%20im%20Allgemeinen/">170</a> Bundesbehörden im Allgemeinen (3)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/171%20Bundesversammlung/">171</a> Bundesversammlung (4)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (40)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (7)</details> |
+| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>55 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/170%20Bundesbeh%C3%B6rden%20im%20Allgemeinen/">170</a> Bundesbehörden im Allgemeinen (3)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/171%20Bundesversammlung/">171</a> Bundesversammlung (4)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (41)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (7)</details> |
 | [19](19%20Ausw%C3%A4rtige%20Angelegenheiten/) | Auswärtige Angelegenheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Ausw%C3%A4rtige%20Angelegenheiten/191%20Diplomatische%20und%20konsularische%20Beziehungen/">191</a> Diplomatische und konsularische Beziehungen (1)</details> |
