@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [821.0.1](821.0.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.0.11](821.0.11%20Reglement%20%C3%BCber%20Gesundheitsf%C3%B6rderung%20und%20Pr%C3%A4vention%20%28GPR%29.md) | Reglement über Gesundheitsförderung und Prävention | GPR | 2004-06-01 | 2004-06-01 ([FR 2004_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2467/pdf_file)) |
 | [821.0.12](821.0.12%20Verordnung%20%C3%BCber%20die%20Pflegeleistungserbringer%20%28PLV%29.md) | Verordnung über die Pflegeleistungserbringer | PLV | 2004-01-01 | 2004-01-01 |
 | [821.0.121](821.0.121%20Reglement%20der%20%C3%84rztegesellschaft%20des%20Kantons%20Freiburg%20f%C3%BCr%20den%20%C3%A4rztlichen%20Bereitschaftsdienst%E2%80%A6.md) | Reglement der Ärztegesellschaft des Kantons Freiburg für den ärztlichen Bereitschaftsdienst im Kanton Freiburg |  | 2003-03-01 | 2003-03-01 |
 | [821.0.13](821.0.13%20Verordnung%20%C3%BCber%20den%20Gesundheitsrat.md) | Verordnung über den Gesundheitsrat |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
