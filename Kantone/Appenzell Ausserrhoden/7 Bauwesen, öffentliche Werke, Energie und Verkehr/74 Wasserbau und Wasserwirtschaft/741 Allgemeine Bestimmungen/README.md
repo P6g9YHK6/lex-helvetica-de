@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.1](741.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wasserbaupolizei.md) | Verordnung zum Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei |  | 1883-03-27 | 1883-03-27 |
+| [741.1](741.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wasserbaupolizei.md) | Verordnung zum Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei |  | 1883-03-27 | 1995-01-01 |
