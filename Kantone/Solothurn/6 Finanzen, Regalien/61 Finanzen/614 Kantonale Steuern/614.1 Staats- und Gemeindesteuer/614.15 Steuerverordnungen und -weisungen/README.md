@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [614.159.03](614.159.03%20Steuerverordnung%20Nr.%203%20-%20Erhebung%20der%20Quellensteuer.md) | Steuerverordnung Nr. 3: Erhebung der Quellensteuer |  | 1995-01-01 | 1995-01-01 |
 | [614.159.06](614.159.06%20Steuerverordnung%20Nr.%206%20-%20Meldewesen%20und%20Amtshilfe%20im%20Steuerverfahren.md) | Steuerverordnung Nr. 6: Meldewesen und Amtshilfe im Steuerverfahren |  | 1986-09-25 | 1986-09-25 |
 | [614.159.08](614.159.08%20Steuerverordnung%20Nr.%208%20-%20Ausk%C3%BCnfte%20aus%20dem%20Steuerregister.md) | Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister |  | 1993-01-01 | 1993-01-01 |
+| [614.159.10](614.159.10%20Steuerverordnung%20Nr.%2010%20%C3%BCber%20Bezug%2C%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20Hauptund%20Nebensteuern.md) | Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Hauptund Nebensteuern |  | 1996-01-01 | 1996-01-01 |
 | [614.159.11](614.159.11%20Steuerverordnung%20Nr.%2011%20-%20Zahlungserleichterungen%2C%20Erlass%20und%20Abschreibungen.md) | Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen |  | 1986-01-01 | 1986-01-01 |
 | [614.159.12](614.159.12%20Steuerverordnung%20Nr.%2012%20-%20Berufliche%20Vorsorge.md) | Steuerverordnung Nr. 12: Berufliche Vorsorge |  | 1995-01-01 | 1995-01-01 |
 | [614.159.15](614.159.15%20Steuerverordnung%20Nr.%2015%20-%20Bemessung%20des%20Mietwertes%20der%20eigenen%20Wohnung.md) | Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung |  | 1993-01-01 | 1993-01-01 |
