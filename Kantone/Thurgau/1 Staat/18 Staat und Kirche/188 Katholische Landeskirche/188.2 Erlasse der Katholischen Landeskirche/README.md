@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [188.271](188.271%20Weisung%20des%20Katholischen%20Kirchenrates%20betreffend%20Verwendung%20der%20katholischen%20Armenfonds.md) | Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds |  | 1966-11-19 | 1966-11-26 |
 | [188.272](188.272%20Verordnung%20des%20Katholischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Stiftungsaufsicht.md) | Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht |  | 1982-12-30 | 1983-01-29 |
 | [188.29](188.29%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Archivalien%2C%20Kult-%20und%20Kunstgegenst%C3%A4nde%20%28Archivverordnung%29.md) | Verordnung der Katholischen Synode über die Archivalien, Kult- und Kunstgegenstände | Archivverordnung | 1995-12-04 | 1995-12-04 |
+| [188.291](188.291%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Archivalien%2C%20Kult%E2%80%A6%20%28Archivverordnung%2C%20AV%29.md) | Verordnung der Katholischen Synode über die Archivalien, Kult- und Kunstgegenstände (Archivverordnung) | AV | 1995-12-04 | 1995-12-04 |
