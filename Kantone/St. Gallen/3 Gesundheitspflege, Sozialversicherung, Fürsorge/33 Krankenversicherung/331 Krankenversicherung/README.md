@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,5 @@
 | [331.542](331.542%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Leistungen%20der%20Krankenversicherer%20an%20die%20Stiftung%20Hilfe%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Leistungen der Krankenversicherer an die Stiftung Hilfe für Drogenabhängige, St.Gallen |  | 1998-01-01 | 1998-01-01 |
 | [331.543](331.543%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20r%C3%BCckwirkende%20Abgeltung%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die rückwirkende Abgeltung der Krankenversicherer für Behandlungen im Zentrum St.Leonhard, St.Gallen, für die vertragslose Zeit in den Jahren 1997 und 1998 und zum Vertrag über die Vergütungen der Krankenversicherer für die nicht-stationäre Behandlung im Zentrum St.Leonhard, St.Gallen, ab 1. Januar 1999 |  | 1999-01-01 | 1999-01-01 |
 | [331.545](331.545%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20ambulante%20Grund%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Vergütungen der Krankenversicherer für ambulante Grund- und Behandlungspflege während eines Kuraufenthaltes in den Kurhäusern Oberwaid, St.Gallen, und Bergruh, Amden |  | 2002-01-01 | 2002-01-01 |
+| [331.547](331.547%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20heroingest%C3%BCtzte%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über Vergütungen der Krankenversicherer für heroingestützte Behandlung drogenabhängiger Patienten |  | 2002-07-01 | 2002-07-01 |
+| [331.556](331.556%20Regierungsbeschluss%20zum%20Tarifvertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20stereotaktische%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag über die Vergütungen der Krankenversicherer für stereotaktische Brusteingriffe am Zentrum für Tumordiagnostik und Prävention, St.Gallen |  | 2002-07-01 | 2002-07-01 |
