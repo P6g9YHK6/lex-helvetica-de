@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>57 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (46)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (6)</details> |
+| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>58 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (46)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (3)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (6)</details> |
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 1996-01-01 |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20der%20Staatsbediensteten.md) | Verordnung über die Bearbeitung von Personendaten der Staatsbediensteten |  | 1995-01-01 | 1995-01-01 |
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
+| [126.342.2](126.342.2%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20des%20Personals%20des%20Kantonsspitals%20Olten%20und%20der%20Kantonalen%E2%80%A6.md) | Verordnung über die Arbeitszeit des Personals des Kantonsspitals Olten und der Kantonalen Psychiatrischen Klinik |  | 1997-02-01 | 1997-02-01 |
 | [126.353.6](126.353.6%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Dienstalterszulagen%20in%20Urlaub.md) | Verordnung über die Umwandlung von Dienstalterszulagen in Urlaub |  | 1993-08-01 | 1993-08-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
 | [126.375.31](126.375.31%20F%C3%BCrsprecherpraktikanten%20auf%20solothurnischen%20Amtsstellen.md) | Fürsprecherpraktikanten auf solothurnischen Amtsstellen |  | 1989-11-21 | 1989-11-21 |
