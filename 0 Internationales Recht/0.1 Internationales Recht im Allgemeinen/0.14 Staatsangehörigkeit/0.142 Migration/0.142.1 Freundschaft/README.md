@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 129](https://img.shields.io/badge/Erlasse-129-A3261F)
+![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
 
 ## Bereiche
 
@@ -120,6 +120,7 @@
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.451](0.142.116.451%20Freundschaftsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 30. August 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen (mit Schlussprotokoll) |  | 1957-12-09 | 1957-12-09 ([AS 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
+| [0.142.116.457](0.142.116.457%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20der%20Philippinen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%282002%29.md) | Abkommen vom 9. Juli 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik der Philippinen über den Austausch von Stagiaires |  | 2003-06-10 | 2003-06-10 ([AS 2003 3775](https://fedlex.data.admin.ch/eli/oc/2003/541)) |
 | [0.142.116.459](0.142.116.459%20Abkommen%20mit%20der%20Republik%20der%20Philippinen%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%E2%80%A6%20%282002%29.md) | Abkommen vom 9. Juli 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen über die Rückübernahme von Personen mit unbefugtem Aufenthalt |  | 2003-02-25 | 2003-02-25 ([AS 2003 1172](https://fedlex.data.admin.ch/eli/oc/2003/200)) |
 | [0.142.116.497](0.142.116.497%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Polen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 11. Juni 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Polen über den Austausch von Stagiaires |  | 1993-07-29 | 1993-07-29 ([AS 1993 2897](https://fedlex.data.admin.ch/eli/oc/1993/2897_2897_2897)) |
 | [0.142.116.545](0.142.116.545%20Notenaustausch%20mit%20Portugal%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281975%29.md) | Notenaustausch vom 1. Juli 1975 zwischen der Schweiz und Portugal über die gegenseitige Aufhebung der Visumpflicht |  | 1975-08-01 | 1986-02-01 ([AS 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
