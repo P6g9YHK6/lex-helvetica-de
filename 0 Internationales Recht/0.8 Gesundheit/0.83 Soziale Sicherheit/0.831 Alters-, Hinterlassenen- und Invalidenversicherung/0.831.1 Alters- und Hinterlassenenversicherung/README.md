@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Zusatzabkommen%20%C3%BCber%20Sozialversicherung%20mit%20der%20Bundesrepublik%20Deutschland%20%281962%29.md) | Zusatzabkommen vom 24. Dezember 1962 über Sozialversicherung zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland |  | 1963-11-17 | 1963-11-17 ([AS 1963 947](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.136.22](0.831.109.136.22%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6%20%281979%29.md) | Vereinbarung vom 28. März 1979 zur Durchführung des Übereinkommens vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit |  | 1980-11-01 | 1980-11-01 ([AS 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
 | [0.831.109.172.1](0.831.109.172.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. September 1975 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien (mit  Schlussprotokoll) |  | 1977-05-01 | 1977-05-01 ([AS 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%C3%BCber%20Soziale%E2%80%A6%20%281978%29.md) | Verwaltungsvereinbarung vom 30. November 1978 zur Durchführung des Abkommens vom  24. September 1975 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien über Soziale Sicherheit |  | 1977-05-01 | 1977-05-01 ([AS 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
 | [0.831.109.332.1](0.831.109.332.1%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Abkommen vom 21. September 1959 zwischen der Schweiz und Spanien über Soziale Sicherheit (mit Schlussprotokoll und Briefwechsel) |  | 1960-07-01 | 1970-09-01 ([AS 1960 793](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
