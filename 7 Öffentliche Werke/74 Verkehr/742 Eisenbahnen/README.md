@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [742.1](742.1%20Konzession%2C%20Bau%20und%20Betrieb/) | Konzession, Bau und Betrieb | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.14%20Bau%20und%20Betrieb/">742.14</a> Bau und Betrieb (2)</details> |
+| [742.1](742.1%20Konzession%2C%20Bau%20und%20Betrieb/) | Konzession, Bau und Betrieb | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.10%20Allgemeine%20Bestimmungen/">742.10</a> Allgemeine Bestimmungen (1)<br>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.14%20Bau%20und%20Betrieb/">742.14</a> Bau und Betrieb (2)</details> |
 | [742.22](742.22%20Rechnungswesen/) | Rechnungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.22%20Rechnungswesen/742.221%20Verordnung%20des%20EVED%20%C3%BCber%20das%20Rechnungswesen%20der%20konzessionierten%20Transportunternehmungen%20%28REVO%29.md">742.221</a> Verordnung des EVED vom 18. Dezember 1995 über das Rechnungswesen der konzessionierten Transportunternehmungen (REVO)</details> |
 | [742.3](742.3%20Schweizerische%20Bundesbahnen/) | Schweizerische Bundesbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.3%20Schweizerische%20Bundesbahnen/742.32%20Bundesgesetz%20betreffend%20die%20Ausdehnung%20des%20Netzes%20der%20Bundesbahnen%20auf%20Genfer%20Gebiet.md">742.32</a> Bundesgesetz vom 10. Juli 1912 betreffend die Ausdehnung des Netzes der Bundesbahnen auf Genfer Gebiet</details> |
