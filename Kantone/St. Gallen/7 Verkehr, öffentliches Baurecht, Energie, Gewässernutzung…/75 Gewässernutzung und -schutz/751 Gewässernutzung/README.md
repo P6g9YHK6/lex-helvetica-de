@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [751.1](751.1%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung%20%28GNG%29.md) | Gesetz über die Gewässernutzung | GNG | 1999-04-01 | 1999-04-01 |
 | [751.11](751.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung.md) | Vollzugsverordnung zum Gesetz über die Gewässernutzung |  | 1996-08-01 | 1996-08-01 |
 | [751.13](751.13%20Verordnung%20%C3%BCber%20den%20Materialbezug%20aus%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über den Materialbezug aus öffentlichen Gewässern |  | 1996-01-15 | 1996-01-15 |
 | [751.51](751.51%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd |  | 1974-08-13 | 1974-08-13 |
