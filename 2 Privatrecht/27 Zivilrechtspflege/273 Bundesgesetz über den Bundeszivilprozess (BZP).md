@@ -3,8 +3,8 @@ sr: "273"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/de"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/de"
+version_date: "2001-02-01"
 type: "Bundesgesetz"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Bundesgesetz über den Bundeszivilprozess
 
-vom 4. Dezember 1947 (Stand am 5. Dezember 2000)
+vom 4. Dezember 1947 (Stand am 23. Januar 2001)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ### Art. 1 <a id="art-1"></a>
 
-Anwendungs- [^art_1-1] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als bereich einziger Instanz zu beurteilenden Streitsachen, die in Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-2] angeführt sind.[^art_1-3]
+Anwendungsbe- [^art_1-1] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als reich einziger Instanz zu beurteilenden Streitsachen, die in Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-2] angeführt sind.[^art_1-3]
 
 <sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, neunten und zehnten Titels des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-4], soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
 
@@ -441,14 +441,17 @@ Zur Sicherung gefährdeter Beweise trifft der Instruktionsrichter die geeigneten
 
 <sup>1</sup> Das Zeugnis kann verweigert werden:
 
+a<sup>bis</sup>.[^art_42-1] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^art_42-2] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
+
 - a. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten, Verwandten oder Verschwägerten in gerader Linie und im zweiten Grad der Seitenlinie, den Adoptiveltern oder dem Adoptivkind die Gefahr strafgerichtlicher Verfolgung oder einer schweren Benachteiligung der Ehre zuziehen kann oder einen unmittelbaren vermögensrechtlichen Schaden verursachen würde;
-- b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches[^art_42-1] genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
+- b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
 
 <sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
 
 <sup>3</sup> Für die Zeugnispflicht von Beamten über Wahrnehmungen in Ausübung ihres Amtes sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.
 
-[^art_42-1]: SR 311.0
+[^art_42-1]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118 120; BBl 1999 7966).
+[^art_42-2]: SR 311.0
 
 #### Zeugenvorladung
 
@@ -868,8 +871,8 @@ Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist 
 
 <sup>2</sup> Mit seinem Inkrafttreten ist das provisorische Bundesgesetz vom 22. November 1850[^art_87-1] über das Verfahren bei dem Bundesgerichte in bürgerlichen Rechtsstreitigkeiten aufgehoben.
 
-<sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung. Datum des Inkrafttretens: 1. Juli 1948<sup>30</sup>
+<sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung. Datum des Inkrafttretens: 1. Juli 1948<sup>31</sup>
 
-<sup>30</sup> BRB vom 1. Mai 1947 (AS 1948 507)
+<sup>31</sup> BRB vom 1. Mai 1947 (AS 1948 507)
 
 [^art_87-1]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165]
