@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (1)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (1)<br>📂 <a href="1%20Staat/17%20Staatliche%20Gewalten/">17</a> Staatliche Gewalten. Behörden (1)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (20)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafrechtspflege - Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (3)</details> |
 | [5](5%20Milit%C3%A4rwesen/) | Militärwesen - Zivilschutz - Polizeiwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4rwesen/55%20Polizeiwesen/">55</a> Polizeiwesen (3)</details> |
