@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [9.31](9.31%20Personenrecht/) | Personenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.31%20Personenrecht/9.3105%20REGLEMENT%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Zivilstands%C3%A4mter.md">9.3105</a> REGLEMENT über die Gebühren der Zivilstandsämter</details> |
+| [9.31](9.31%20Personenrecht/) | Personenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.31%20Personenrecht/9.3101%20Kantonale%20Zivilstandsverordnung%20%28KZStV%29.md">9.3101</a> Kantonale Zivilstandsverordnung<br>📄 <a href="9.31%20Personenrecht/9.3105%20REGLEMENT%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Zivilstands%C3%A4mter.md">9.3105</a> REGLEMENT über die Gebühren der Zivilstandsämter</details> |
 | [9.34](9.34%20Sachenrecht/) | Sachenrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.34%20Sachenrecht/9.3431%20Verordnung%20%C3%BCber%20Geoinformation%20%28Kantonale%20Geoinformationsverordnung%2C%20kGeoIV%29.md">9.3431</a> Verordnung über Geoinformation<br>📄 <a href="9.34%20Sachenrecht/9.3441%20Reglement%20%C3%BCber%20das%20Verfahren%20vor%20der%20Zivilsch%C3%A4tzungskommission.md">9.3441</a> Reglement über das Verfahren vor der Zivilschätzungskommission<br>📄 <a href="9.34%20Sachenrecht/9.3445%20F%C3%9CHRUNG%20des%20eidgen%C3%B6ssischen%20Schiffsregisters%20--%2050.2513.md">9.3445</a> FÜHRUNG des eidgenössischen Schiffsregisters --&gt; 50.2513</details> |
 | [9.36](9.36%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.36%20Bodenverbesserung/9.3616%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlich-rechtliche%20Bodenverbesserungsgenossenschaft.md">9.3616</a> Verordnung über die öffentlich-rechtliche Bodenverbesserungsgenossenschaft</details> |
