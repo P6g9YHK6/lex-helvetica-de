@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [61](61%20Planung%20und%20Bau/) | Planung und Bau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Planung%20und%20Bau/611%20Raumplanung%20und%20Baurecht/">611</a> Raumplanung und Baurecht (1)</details> |
 | [62](62%20Strassen/) | Strassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Strassen/622%20Kantons-%2C%20Gemeinde-%20und%20Privatstrassen/">622</a> Kantons-, Gemeinde- und Privatstrassen (1)</details> |
 | [63](63%20Wasserrecht/) | Wasserrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Wasserrecht/632%20Gew%C3%A4ssernutzung/">632</a> Gewässernutzung (4)</details> |
 | [64](64%20Energie/) | Energie | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Energie/642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/">642</a> Kantonales Elekrizitätswerk Nidwalden (5)</details> |
