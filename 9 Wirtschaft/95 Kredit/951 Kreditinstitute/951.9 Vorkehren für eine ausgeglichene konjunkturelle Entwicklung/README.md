@@ -1,0 +1,11 @@
+# 📂 SR 951.9: Vorkehren für eine ausgeglichene konjunkturelle Entwicklung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [951.931.1](951.931.1%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20wirtschaftlichen%20Erneuerungsgebiete.md) | Verordnung vom 30. Juni 1997 über die Festlegung der wirtschaftlichen Erneuerungsgebiete |  | 1997-08-01 | 2000-05-01 ([AS 2000 1120](https://fedlex.data.admin.ch/eli/oc/2000/179)) |
