@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [281](281%20Ordentliches%20Verfahren%20bei%20Schuldbetreibung%20und%20Konkurs/) | Ordentliches Verfahren bei Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="281%20Ordentliches%20Verfahren%20bei%20Schuldbetreibung%20und%20Konkurs/281.31%20Verordnung%20%C3%BCber%20die%20im%20Betreibungs-%20und%20Konkursverfahren%20zu%20verwendenden%20Formulare%20und%20Register%E2%80%A6%20%28VFRR%29.md">281.31</a> Verordnung vom 5. Juni 1996 über die im Betreibungs- und Konkursverfahren zu verwendenden Formulare und Register sowie die Rechnungsführung (VFRR)</details> |
 | [282](282%20Besondere%20Verfahren%20bei%20Schuldbetreibung%20und%20Konkurs/) | Besondere Verfahren bei Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="282%20Besondere%20Verfahren%20bei%20Schuldbetreibung%20und%20Konkurs/282.111%20Ausf%C3%BChrungsbestimmung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schuldbetreibung%20gegen%20Gemeinden%20und%20andere%E2%80%A6.md">282.111</a> Ausführungsbestimmung vom 20. Oktober 1948 zum Bundesgesetz vom 4. Dezember 1947 über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts</details> |
