@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 1999-01-01 ([AS 1998 2835](https://fedlex.data.admin.ch/eli/oc/1998/2835_2835_2835)) |
+| [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
