@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,7 @@
 | [0.748.127.196.27](0.748.127.196.27%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20der%20Republik%20Panama%20%281964%29.md) | Abkommen vom 21. April 1964 über Luftverkehrslinien zwischen der Schweizerischen Eidgenossenschaft und der Republik Panama |  | 1966-03-29 | 1966-03-29 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Polen%20%C3%BCber%20den%20zivilen%20Luftverkehr%20%281961%29.md) | Abkommen vom 18. Mai 1961 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik Polen über den zivilen Luftverkehr |  | 1963-05-13 | 1970-07-27 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.196.54](0.748.127.196.54%20Provisorische%20Vereinbarung%20mit%20Portugal%20betreffend%20Lufttransporte%20%28mit%20Notenaustausch%29.md) | Provisorische Vereinbarung vom 9. Dezember 1946 zwischen der Schweiz und Portugal betreffend Lufttransporte (mit Notenaustausch) |  | 1946-12-09 | 1975-08-30 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.54](0.748.127.197.54%20Abkommen%20mit%20Trinidad%20und%20Tobago%20%C3%BCber%20Luftverkehrslinien%20%281971%29.md) | Abkommen vom 15. Dezember 1971 zwischen der Schweizerischen Eidgenossenschaft und Trinidad und Tobago über Luftverkehrslinien |  | 1974-01-14 | 1974-01-14 ([AS 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Tunesien%20%281960%29.md) | Abkommen vom 21. Mai 1960 über den Luftverkehr zwischen der Schweiz und Tunesien |  | 1962-11-22 | 1962-11-22 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Ausbau%20des%20Flughafens%20Genf-Cointrin%20und%20die%20Errichtung%E2%80%A6%20%281956%29.md) | Abkommen vom 25. April 1956 zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin |  | 1958-03-06 | 1962-09-04 ([AS 1958 127](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
