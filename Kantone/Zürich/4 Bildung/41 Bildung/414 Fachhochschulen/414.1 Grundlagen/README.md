@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.112](414.112%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschule%20%28PVF%29.md) | Personalverordnung der Zürcher Fachhochschule | PVF | 2001-12-01 | 2001-12-01 |
 | [414.112.1](414.112.1%20Reglement%20zur%20Umsetzung%20der%20Personalverordnung%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Reglement zur Umsetzung der Personalverordnung der Zürcher Fachhochschule |  | 2001-06-19 | 2001-06-19 |
+| [414.112.2](414.112.2%20Reglement%20betreffend%20den%20Titel%20des%20Professors%20oder%20der%20Professorin%20an%20der%20Z%C3%BCrcher%20Fachhochschule.md) | Reglement betreffend den Titel des Professors oder der Professorin an der Zürcher Fachhochschule |  | 2001-12-01 | 2001-12-01 |
 | [414.113](414.113%20Organisationsreglement%20des%20Fachhochschulrats.md) | Organisationsreglement des Fachhochschulrats |  | 1999-02-09 | 1999-02-09 |
 | [414.15](414.15%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-04-28 | 1999-04-28 |
