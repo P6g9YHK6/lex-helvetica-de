@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.121.2](412.121.2%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Unterrichts%20und%20die%20Stundenpl%C3%A4ne%20%28Stundenplanreglement%29.md) | Reglement über die Organisation des Unterrichts und die Stundenpläne | Stundenplanreglement | 1998-01-01 | 1998-01-01 |
+| [412.121.4](412.121.4%20Reglement%20%C3%BCber%20die%20Klassenlager%20an%20der%20Volksschule.md) | Reglement über die Klassenlager an der Volksschule |  | 1998-01-01 | 1998-01-01 |
+| [412.121.5](412.121.5%20Reglement%20%C3%BCber%20Kurs-%20und%20Projektwochen%20an%20der%20Volksschule.md) | Reglement über Kurs- und Projektwochen an der Volksschule |  | 1998-01-01 | 1998-01-01 |
 | [412.121.6](412.121.6%20Reglement%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Kursen%20in%20heimatkundlicher%20Sprache%20und%20Kultur%20%28HSK%29.md) | Reglement über die Durchführung von Kursen in heimatkundlicher Sprache und Kultur (HSK) |  | 1992-06-11 | 1992-06-11 |
 | [412.121.7](412.121.7%20Reglement%20betreffend%20die%20Dispensation%20aus%20religi%C3%B6sen%20Gr%C3%BCnden.md) | Reglement betreffend die Dispensation aus religiösen Gründen |  | 1991-10-29 | 1991-10-29 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
