@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [821.30](821.30%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="821.30%20Allgemeine%20Bestimmungen/821.30.16%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Kosten%20des%20Amts%20f%C3%BCr%20Lebensmittelsicherheit%20und%20Veterin%C3%A4rwesen%20%28KLSVWV%29.md">821.30.16</a> Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen</details> |
-| [821.32](821.32%20Trinkwasser/) | Trinkwasser | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="821.32%20Trinkwasser/821.32.11%20Reglement%20%C3%BCber%20das%20Trinkwasser%20%28TWR%29.md">821.32.11</a> Reglement über das Trinkwasser</details> |
+| [821.32](821.32%20Trinkwasser/) | Trinkwasser | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="821.32%20Trinkwasser/821.32.1%20Gesetz%20%C3%BCber%20das%20Trinkwasser%20%28TWG%29.md">821.32.1</a> Gesetz über das Trinkwasser<br>📄 <a href="821.32%20Trinkwasser/821.32.11%20Reglement%20%C3%BCber%20das%20Trinkwasser%20%28TWR%29.md">821.32.11</a> Reglement über das Trinkwasser</details> |
