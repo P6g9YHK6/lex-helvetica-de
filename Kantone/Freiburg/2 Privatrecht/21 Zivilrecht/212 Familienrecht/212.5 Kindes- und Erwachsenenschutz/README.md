@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.5.1](212.5.1%20Gesetz%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28KESG%29.md) | Gesetz über den Kindes- und Erwachsenenschutz | KESG | 1950-09-15 | 1987-01-01 |
+| [212.5.1](212.5.1%20Gesetz%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28KESG%29.md) | Gesetz über den Kindes- und Erwachsenenschutz | KESG | 1950-09-15 | 1998-12-01 |
