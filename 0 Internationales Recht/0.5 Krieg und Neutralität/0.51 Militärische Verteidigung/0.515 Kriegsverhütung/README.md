@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.515.01](0.515.01%20Abkommen%20%C3%BCber%20das%20Verbot%20von%20Kernwaffenversuchen%20in%20der%20Luft%2C%20im%20Weltraum%20und%20unter%20Wasser%20%281963%29.md) | Abkommen vom 5. August 1963 über das Verbot von Kernwaffenversuchen in der Luft, im Weltraum und unter Wasser |  | 1964-01-16 | 2004-12-21 ([AS 2005 1205](https://fedlex.data.admin.ch/eli/oc/2005/167)) |
 | [0.515.03](0.515.03%20Vertrag%20%C3%BCber%20die%20Nichtverbreitung%20von%20Kernwaffen%20%281968%29.md) | Vertrag vom 1. Juli 1968 über die Nichtverbreitung von Kernwaffen |  | 1977-03-09 | 2003-07-10 ([AS 2003 3791](https://fedlex.data.admin.ch/eli/oc/2003/546)) |
 | [0.515.031](0.515.031%20Abkommen%20mit%20der%20internationalen%20Atomenergieorganisation%20%C3%BCber%20die%20Anwendung%E2%80%A6%20%281978%29.md) | Abkommen vom 6. September 1978 zwischen der Schweizerischen Eidgenossenschaft und der internationalen Atomenergieorganisation über die Anwendung von Sicherungsmassnahmen im Rahmen des Vertrages über die Nichtverbreitung von Kernwaffen |  | 1978-09-06 | 1978-09-06 ([AS 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
+| [0.515.031.1](0.515.031.1%20Zusatzprotokoll%20zum%20Abkommen%20mit%20der%20Internationalen%20Atomenergieorganisation%20%C3%BCber%20die%20Anwendung%E2%80%A6%20%282000%29.md) | Zusatzprotokoll vom 16. Juni 2000 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Internationalen Atomenergieorganisation über die Anwendung von Sicherungsmassnahmen im Rahmen des Vertrages über die Nichtverbreitung von Kernwaffen (mit Anhängen) |  | 2005-02-01 | 2005-02-01 ([AS 2005 1461](https://fedlex.data.admin.ch/eli/oc/2005/221)) |
 | [0.515.04](0.515.04%20Vertrag%20%C3%BCber%20das%20Verbot%20der%20Anbringung%20von%20Kernwaffen%20und%20anderen%20Massenvernichtungswaffen%20auf%E2%80%A6%20%281971%29.md) | Vertrag vom 11. Februar 1971 über das Verbot der Anbringung von Kernwaffen und anderen Massenvernichtungswaffen auf dem Meeresboden und im Meeresgrund |  | 1976-05-04 | 2004-12-22 ([AS 2005 1207](https://fedlex.data.admin.ch/eli/oc/2005/168)) |
 | [0.515.06](0.515.06%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20der%20milit%C3%A4rischen%20oder%20einer%20sonstigen%20feindseligen%20Nutzung%E2%80%A6%20%281976%29.md) | Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen) |  | 1988-08-05 | 2004-02-20 ([AS 2004 2989](https://fedlex.data.admin.ch/eli/oc/2004/377)) |
 | [0.515.07](0.515.07%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20der%20Entwicklung%2C%20Herstellung%20und%20Lagerung%20bakteriologischer%E2%80%A6%20%281972%29.md) | Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen |  | 1976-05-04 | 2004-01-23 ([AS 2004 1381](https://fedlex.data.admin.ch/eli/oc/2004/170)) |
