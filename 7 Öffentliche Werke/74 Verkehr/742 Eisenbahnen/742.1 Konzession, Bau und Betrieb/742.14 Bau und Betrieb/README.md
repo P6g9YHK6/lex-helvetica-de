@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [742.142.1](742.142.1%20Verordnung%20%C3%BCber%20die%20Planvorlagen%20f%C3%BCr%20Eisenbahnbauten.md) | Verordnung vom 23. Dezember 1932 über die Planvorlagen für Eisenbahnbauten |  | 1933-01-01 | 1999-01-01 ([AS 1999 689](https://fedlex.data.admin.ch/eli/oc/1999/101)) |
 | [742.143.6](742.143.6%20Verordnung%20%C3%BCber%20die%20Kontrolle%20der%20Kessel%20von%20Dampflokomotiven%20konzessionierter%20Bahnunternehmen.md) | Verordnung vom 7. August 1974 über die Kontrolle der Kessel von Dampflokomotiven konzessionierter Bahnunternehmen |  | 1974-09-15 | 1974-09-15 ([AS 1974 1381](https://fedlex.data.admin.ch/eli/oc/1974/1381_1381_1381)) |
 | [742.149](742.149%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kombinierten%20Verkehrs%E2%80%A6%20%28Kombiverkehrsverordnung%2C%20VKV%29.md) | Verordnung vom 29. Juni 1988 über die Förderung des kombinierten Verkehrs und des Transportes begleiteter Motorfahrzeuge (Kombiverkehrsverordnung, VKV) | VKV | 1988-07-15 | 1999-01-01 ([AS 1999 694](https://fedlex.data.admin.ch/eli/oc/1999/102)) |
+| [742.149.4](742.149.4%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Bemessung%20der%20Trassenpreisverbilligung%20im%20kombinierten%20Verkehr%20%28VTPV%29.md) | Verordnung des UVEK vom 16. Februar 2000 über die Bemessung der Trassenpreisverbilligung im kombinierten Verkehr | VTPV | 2000-01-01 | 2000-01-01 ([AS 2000 1043](https://fedlex.data.admin.ch/eli/oc/2000/164)) |
