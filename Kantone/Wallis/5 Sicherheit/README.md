@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [52](52%20Zivilschutz/) | Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Zivilschutz/520.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Beamten%20die%20im%20Zivilschutz%20Dienst%20leisten.md">520.103</a> Beschluss betreffend die Entschädigung der Beamten die im Zivilschutz Dienst leisten</details> |
+| [52](52%20Zivilschutz/) | Zivilschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Zivilschutz/520.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Beamten%20die%20im%20Zivilschutz%20Dienst%20leisten.md">520.103</a> Beschluss betreffend die Entschädigung der Beamten die im Zivilschutz Dienst leisten<br>📄 <a href="52%20Zivilschutz/520.300%20Beschluss%20betreffend%20die%20Bezeichnung%20der%20Kulturg%C3%BCter%20von%20nationaler%20%28A%29%20und%20regionaler%20Bedeutung%E2%80%A6.md">520.300</a> Beschluss betreffend die Bezeichnung der Kulturgüter von nationaler (A) und regionaler Bedeutung (B), in Anwendung des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten</details> |
 | [53](53%20Kriegswirtschaft/) | Kriegswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="53%20Kriegswirtschaft/531.110%20Beschluss%20betreffend%20die%20Organisation%20der%20Kriegswirtschaft%20auf%20kantonaler%20Ebene.md">531.110</a> Beschluss betreffend die Organisation der Kriegswirtschaft auf kantonaler Ebene</details> |
