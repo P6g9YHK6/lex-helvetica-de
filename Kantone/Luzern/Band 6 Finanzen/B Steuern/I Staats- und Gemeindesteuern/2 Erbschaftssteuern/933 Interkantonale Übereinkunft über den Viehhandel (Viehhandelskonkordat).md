@@ -4,50 +4,35 @@ nr: "933"
 title: "Interkantonale Übereinkunft über den Viehhandel"
 short: "Viehhandelskonkordat"
 link: "https://www.lexfind.ch/fe/de/tol/10851"
-version_date: "1967-09-18"
+version_date: "1967-09-19"
 type: "Interkantonale Vereinbarung"
 in_force_since: "1967-09-18"
 source_format: "pdf"
 ---
 
-SRL-Nummer 933
+## Nr. 933 Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat) 
 
-Titel Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat)
+## vom 13. September 1943* (Stand 19. September 1967)
 
-Abkürzung
+Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung [^vom_13_september_1943_stand_19_september-1]  wird folgende interkantonale Übereinkunft beschlossen:
 
-Datum 13. September 1943
-
-Inkrafttreten 8. März 1944
-
-Fundstelle G XIII 97 und SR 916.438.5
-
-Änderungen
-
-| Rechtstext | HTML | PDF (134KB) |
-|---|---|---|
-
-# SRL Nr. 933
-
-## Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat) 
-
-## vom 13. September 1943*
-
-Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung[^vom_13_september_1943-1] wird folgende interkantonale Übereinkunft beschlossen:
-
-[^vom_13_september_1943-1]: SR 101
+[^vom_13_september_1943_stand_19_september-1]: SR 101
 
 ## I. Ordnung des Viehhandels
 
 ### § 1 <a id="art-1"></a>
 
+- 1. Begriff des Handels
+
+<sup>1</sup> Als Viehhandel im Sinne dieser Übereinkunft gilt der gewerbsmässige An- und Verkauf, der Tausch und die Vermittlung von Pferden, Maultieren, Eseln, Rindvieh, Schafen, Ziegen und Schweinen.
+
+<sup>2</sup> Die Kantone sind befugt, die gewerbsmässige Abgabe von Fleisch in grossen Stücken an Wiederverkäufer dem Handel gleichzustellen.
+
+<sup>3</sup> Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehstandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh, der Ankauf von Vieh zum Zwecke der Selbstversorgung sowie der Ankauf durch Metzger zum Schlachten im eigenen Betrieb fallen, unter Vorbehalt von Absatz 2 hievor, nicht unter den Begriff des Viehhandels.
+
+### § 2 <a id="art-2"></a>
+
 2
-
-### 2. Bewilligungspflicht
-
-#### § 2 <a id="art-2"></a>
-
-<sup>1</sup> Wer den Viehhandel betreiben will, sei es auf eigene Rechnung oder auf Rechnung eines andern, bedarf eines Viehhandelspatentes.
 
 <sup>2</sup> Die Bewilligungsbehörde erteilt dem selbständigen Viehhändler ein Hauptpatent, dem Angestellten oder Beauftragten ein Nebenpatent.
 
@@ -77,19 +62,17 @@ Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung[^vom_13_september_1943-1] 
 
 Die Bewilligung für einen Händlerstall wird vom Kanton erteilt, in dem die Stallung liegt. Sie kann aus sanitätspolizeilichen Gründen verweigert werden.
 
-##### 3
+### 4. Freizügigkeit
 
-###### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
-### 5. Patenterteilung
+<sup>1</sup> Patente, die vom Vorort (Vorortspatente) und von einem Konkordatskanton (Konkordatspatente) ausgestellt werden, haben in allen Konkordatskantonen Gültigkeit.
 
-#### a. Einreichung des Gesuches
+<sup>2</sup> Indessen können die Kantone in ihren Ausführungsbestimmungen ein Patent vorsehen, das nur innerhalb ihres Kantons gültig ist (Kantonspatent). In bezug auf diese Patente sind im übrigen alle Vorschriften der Übereinkunft uneingeschränkt massgebend.
+
+#### 3
 
 ##### § 7 <a id="art-7"></a>
-
-<sup>1</sup> Wer den Viehhandel betreiben will, hat der zuständigen Amtsstelle des Kantons, in welchem sich sein Hauptgeschäft befindet, ein Gesuch auf vorgeschriebenem Formular einzureichen.
-
-<sup>2</sup> Dem Gesuch sind die erforderlichen Ausweise über die in § 8 verlangten Voraussetzungen beizulegen.
 
 #### b. Voraussetzungen
 
@@ -113,17 +96,15 @@ Die Bewilligung für einen Händlerstall wird vom Kanton erteilt, in dem die Sta
 
 Auf jedem Patent sind anzugeben: a. Name, Vorname, Beruf, Geburtsjahr und Adresse des Inhabers; die Kantone können die Beifügung der Photographie vorschreiben; b. die Firma der Viehhandlung, auf deren Rechnung der Handel ausgeübt wird; c. die Tierarten, mit denen der Patentinhaber handeln darf; d. das Kalenderjahr, für welches das Patent gilt; e. Ort und Datum der Ausstellung und die Unterschrift der Bewilligungsbehörde.
 
+#### d. Geltungsdauer
+
 ##### § 10 <a id="art-10"></a>
 
-4
-
-### 6. Entzug des Patentes
-
-#### a. Voraussetzungen
+Das Patent berechtigt zum Viehhandel vom Zeitpunkt der rechtskräftigen Erteilung an bis ans Ende des Jahres.
 
 ##### § 11 <a id="art-11"></a>
 
-Die kantonale Amtsstelle, die das Patent ausgestellt hat, muss es auf bestimmte oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten Vergehens schuldig gemacht hat.
+4
 
 #### b. Beschwerderecht
 
@@ -151,24 +132,7 @@ Gegen den Entzug des Patentes kann der Betroffene nach Massgabe des kantonalen V
 
 ##### 5
 
-##### Eine Umsatzgebühr:
-
-#### a. für jedes umgesetzte, über 1 Jahr alte Pferd, Maultier oder Esel 10.–
-
-#### b. für jedes umgesetzte Fohlen bis zum Alter von 1 Jahr 5.–
-
-#### c. für jedes umgesetzte Stück Rindvieh über 3 Monate 1.–
-
-#### d. für jedes umgesetzte Stück Kleinvieh (Kälber unter 3 Monaten, –.50 Schafe, Ziegen, Zucht- und Mastschweine)
-
-#### e. für jedes umgesetzte Ferkel und Faselschwein –.25 Eine bescheidene Kanzleigebühr und eine allfällige, vom Bund vorgeschriebene
-
-##### Gebühr.
-
 ###### § 15 <a id="art-15"></a>
-
-- 2.
-- 3.
 
 <sup>2</sup> Die Gebühren sind vor Aushändigung des Patentes zu entrichten, wobei die Höhe der Umsatzgebühr provisorisch nach dem voraussichtlichen Umsatz festgelegt wird, unter Vorbehalt der definitiven Abrechnung nach Ablauf des Jahres.
 
@@ -206,12 +170,6 @@ Die Kantone melden dem Vorort, den andern Konkordatskantonen und dem Eidgenössi
 
 6
 
-der Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.[^art_19-1]
-
-<sup>2</sup> Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen einzusenden.
-
-[^art_19-1]: Fassung gemäss Beschluss der Konferenz des Viehhandelskonkordates vom 29. Mai 1967, vom Bundesrat genehmigt am 18. September 1967 (AS 1967 1643). 
-
 ##### § 20 <a id="art-20"></a>
 
 - e. Ausweis
@@ -246,19 +204,17 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 <sup>2</sup> Dem Vorstand ist ein Sekretär beigegeben.
 
-### 7
+### § 24 <a id="art-24"></a>
 
-#### § 24 <a id="art-24"></a>
+- c. Vorort
+
+<sup>1</sup> Der Vorort besteht aus dem Präsidenten, dem Sekretär und dem Kassier.
 
 <sup>2</sup> Er erledigt die laufenden und die ihm vom Vorstand und von der Konferenz übertragenen Geschäfte.
 
+### 7
+
 #### § 25 <a id="art-25"></a>
-
-- 2. Finanzierung
-
-<sup>1</sup> Die Deckung der Auslagen der Übereinkunft erfolgt aus den Gebühren für Vorortspatente und andern, von der Konferenz beschlossenen Einnahmen.
-
-<sup>2</sup> Ein allfälliges Defizit wird von den Konkordatskantonen nach Massgabe der Anzahl der ausgestellten Patente gedeckt.
 
 ## III. Straf- und Schlussbestimmungen
 
@@ -277,7 +233,7 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 <sup>1</sup> Diese Übertretungen verjähren nach einem Jahr und die Strafen in zwei Jahren.
 
-<sup>2</sup> Im übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^art_27-1] Anwendung.
+<sup>2</sup> Im übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^art_27-1]  Anwendung.
 
 [^art_27-1]: SR 311.0
 
@@ -291,22 +247,32 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 ### § 29 <a id="art-29"></a>
 
-8
+- 2. Publikationsorgan
 
-### 3. Beitritt und Austritt
+<sup>1</sup> Amtliches Publikationsorgan für die Bekanntmachungen über den Viehhandel sind die «Mitteilungen des Eidgenössischen Veterinäramtes».
 
-#### § 30 <a id="art-30"></a>
+<sup>2</sup> Der Händler ist zu deren Abonnement verpflichtet.
+
+### § 30 <a id="art-30"></a>
+
+- 3. Beitritt und Austritt
 
 Der Beitritt zur Übereinkunft steht jedem Kanton offen. Der Rücktritt ist unter Beachtung einer einjährigen Kündigungsfrist auf Ende eines Jahres zulässig.
 
-### 4. Inkrafttreten
+### § 31 <a id="art-31"></a>
 
-#### § 31 <a id="art-31"></a>
+8
 
-<sup>1</sup> Diese interkantonale Übereinkunft über den Viehhandel tritt nach Genehmigung durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kantone auf den 1. Januar 1944 in Kraft.
+<sup>2</sup> Sie ersetzt die interkantonale Übereinkunft vom 1. Juli 1927 betreffend die Ausübung des Viehhandels<sup>4</sup> .
 
-<sup>2</sup> Sie ersetzt die interkantonale Übereinkunft vom 1. Juli 1927 betreffend die Ausübung des Viehhandels[^art_31-1].
+### § 32 <a id="art-32"></a>
 
-[^art_31-1]: G XI 107
+- 5. Kantonale Ausführungsbestimmungen
 
-#### § 32 <a id="art-32"></a>
+<sup>1</sup> Die Kantone erlassen auf den Zeitpunkt ihres Beitrittes Ausführungsbestimmungen, in denen sie insbesondere die zuständigen Behörden bezeichnen.
+
+<sup>2</sup> Die Ausführungsbestimmungen der Kantone sind dem Vorort und dem Eidgenössischen Veterinäramt zur Kenntnis zu bringen.
+
+Also beschlossen durch die Konferenz der Kantone vom 13. September 1943 in Lausanne.
+
+<sup>4</sup> <sup>G XI 107</sup>
