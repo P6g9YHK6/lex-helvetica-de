@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [61](61%20Organisation%20im%20Allgemeinen/) | Organisation im Allgemeinen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Organisation%20im%20Allgemeinen/611%20Finanzhaushalt/">611</a> Finanzhaushalt (4)<br>📂 <a href="61%20Organisation%20im%20Allgemeinen/614%20Finanzkontrolle/">614</a> Finanzkontrolle (1)</details> |
+| [61](61%20Organisation%20im%20Allgemeinen/) | Organisation im Allgemeinen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Organisation%20im%20Allgemeinen/611%20Finanzhaushalt/">611</a> Finanzhaushalt (4)<br>📂 <a href="61%20Organisation%20im%20Allgemeinen/614%20Finanzkontrolle/">614</a> Finanzkontrolle (1)<br>📂 <a href="61%20Organisation%20im%20Allgemeinen/616%20Finanzhilfen%20und%20Abgeltungen/">616</a> Finanzhilfen und Abgeltungen (1)</details> |
 | [63](63%20Zollwesen/) | Zollwesen | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Zollwesen/631%20Zollordnung%20im%20Allgemeinen/">631</a> Zollordnung im Allgemeinen (8)<br>📂 <a href="63%20Zollwesen/632%20Zolltarife/">632</a> Zolltarife (9)</details> |
 | [64](64%20Steuern/) | Steuern | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Steuern/641.1%20Stempelabgaben/">641.1</a> Stempelabgaben (3)<br>📂 <a href="64%20Steuern/641.2%20Mehrwertsteuer/">641.2</a> Mehrwertsteuer (1)<br>📂 <a href="64%20Steuern/641.6%20Mineral%C3%B6lsteuer/">641.6</a> Mineralölsteuer (1)<br>📂 <a href="64%20Steuern/641.8%20Verkehrsabgaben/">641.8</a> Verkehrsabgaben (2)<br>📂 <a href="64%20Steuern/642.1%20Direkte%20Steuern/">642.1</a> Direkte Steuern (6)<br>📂 <a href="64%20Steuern/642.2%20Verrechnungssteuer/">642.2</a> Verrechnungssteuer (2)</details> |
 | [66](66%20Wehrpflichtersatz/) | Wehrpflichtersatz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="66%20Wehrpflichtersatz/661%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz%20%28WPEG%29.md">661</a> Bundesgesetz über den Wehrpflichtersatz (WPEG)</details> |
