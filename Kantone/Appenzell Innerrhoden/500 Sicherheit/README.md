@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [550](550%20Polizei/) | Polizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">550.910</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit<br>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
+| [550](550%20Polizei/) | Polizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md">550.011</a> Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei<br>📄 <a href="550%20Polizei/550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">550.910</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit<br>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
 
 ## Erlasse
 
