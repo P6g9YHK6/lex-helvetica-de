@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [870.1](870.1%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2002-01-01 | 2002-01-01 |
 | [870.11](870.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 1985-01-01 | 1985-01-01 |
 | [870.111](870.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ehe-%20und%20Familienberatungsstelle.md) | Ausführungsbestimmungen über die Ehe- und Familienberatungsstelle |  | 1988-01-01 | 1988-01-01 |
 | [870.12](870.12%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20und%20Inkassohilfe.md) | Verordnung über die Bevorschussung von Unterhaltsbeiträgen und Inkassohilfe |  | 2000-01-01 | 2000-01-01 |
