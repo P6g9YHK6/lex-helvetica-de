@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [142.11](142.11%20Datenschutzverordnung.md) | Datenschutzverordnung |  | 1996-01-01 | 1996-01-01 |
+| [142.21](142.21%20Verordnung%20%C3%BCber%20die%20Informatiksicherheit.md) | Verordnung über die Informatiksicherheit |  | 2004-03-01 | 2004-03-01 |
