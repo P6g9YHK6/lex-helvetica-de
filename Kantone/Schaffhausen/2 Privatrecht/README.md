@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [27](27%20Zivilrechtspflege/) | Zivilrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="27%20Zivilrechtspflege/279.101%20Beschluss%20des%20Regierungsrates%20betreffend%20Bezeichnung%20der%20zust%C3%A4ndigen%20Amtsstelle%E2%80%A6.md">279.101</a> Beschluss des Regierungsrates betreffend Bezeichnung der zuständigen Amtsstelle für die Bescheinigung von Schiedssprüchen gemäss Art. 9 Abs. 2 des schweizerisch-deutschen Abkommens vom 2. November 1929</details> |
 | [28](28%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="28%20Schuldbetreibung%20und%20Konkurs/281.105%20Weisung%20des%20Obergerichtes%20an%20die%20Pr%C3%A4sidenten%20der%20Bezirksgerichte%20und%20an%20die%20Konkurs%C3%A4mter%20des%20Kantons%E2%80%A6.md">281.105</a> Weisung des Obergerichtes an die Präsidenten der Bezirksgerichte und an die Konkursämter des Kantons Schaffhausen</details> |
