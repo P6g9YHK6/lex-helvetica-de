@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [446.140](446.140%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel%20f%C3%BCr%20ein%20sechssemestriges%E2%80%A6%20%28Peritia%20theologiae%29.md) | Ordnung der Theologischen Fakultät der Universität Basel für ein sechssemestriges Zertifikatsstudium der Theologie (Peritia theologiae) |  | 1995-10-01 | 1995-10-01 |
 | [446.160](446.160%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20Basel%20%C3%BCber%20die%20Erwerbung%20des%20Doktorgrades.md) | Ordnung der Theologischen Fakultät Basel über die Erwerbung des Doktorgrades |  | 1995-01-01 | 1995-01-01 |
 | [446.170](446.170%20Ordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung über die Habilitation an der Theologischen Fakultät der Universität Basel |  | 1943-10-01 | 1943-10-01 |
 | [446.230](446.230%20Magisterordnung%20%28MagO%29%20der%20Juristischen%20Fakult%C3%A4t.md) | Magisterordnung (MagO) der Juristischen Fakultät |  | 1992-10-03 | 1992-10-03 |
