@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [955.331.1](955.331.1%20Verordnung%20des%20Regierungsrates%20zur%20Verordnung%20zum%20Spiel-%20und%20Lotteriegesetz.md) | Verordnung des Regierungsrates zur Verordnung vom 9. November 1981 zum Spiel- und Lotteriegesetz vom 26. April 1981 |  | 1984-07-31 | 1984-07-31 |
 | [955.331.2](955.331.2%20Kursaalverordnung.md) | Kursaalverordnung |  | 1996-10-22 | 1996-10-22 |
 | [955.34](955.34%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Gesetz über die Spielautomaten und Spielbetriebe |  | 2001-01-01 | 2001-01-01 |
+| [955.34.1](955.34.1%20Vorl%C3%A4ufige%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Spielautomaten%20und%20Spielbetriebe.md) | Vorläufige Verordnung zum Gesetz über die Spielautomaten und Spielbetriebe |  | 2004-01-01 | 2004-01-01 |
