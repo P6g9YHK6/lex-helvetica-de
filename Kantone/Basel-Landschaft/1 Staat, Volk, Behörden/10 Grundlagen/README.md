@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [100.1](100.1%20Beschluss%20betreffend%20Bestimmung%20der%20basellandschaftlichen%20Kantonsfarbe.md) | Beschluss betreffend Bestimmung der basellandschaftlichen Kantonsfarbe |  | 1836-02-02 | 1836-02-02 |
 | [100.11](100.11%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20des%20amtlichen%20Kantonswappens.md) | Regierungsratsbeschluss betreffend die Bezeichnung des amtlichen Kantonswappens |  | 1948-03-09 | 1948-03-09 |
+| [101](101%20Vertrag%20%C3%BCber%20die%20Aufnahme%20des%20bernischen%20Amtsbezirks%20Laufen%20und%20seiner%20Gemeinden%20Blauen%2C%20Brislach%E2%80%A6.md) | Vertrag über die Aufnahme des bernischen Amtsbezirks Laufen und seiner Gemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen, Zwingen in den Kanton Basel-Landschaft |  | 1994-01-01 | 1994-01-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
 | [109.11](109.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden |  | 1977-10-18 | 1977-10-18 |
