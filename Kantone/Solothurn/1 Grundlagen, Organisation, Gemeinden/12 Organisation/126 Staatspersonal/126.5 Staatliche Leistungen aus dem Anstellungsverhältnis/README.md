@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.51](126.51%20Besoldungen/) | Besoldungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.51%20Besoldungen/126.515%20Besoldungen%2C%20Einzelregelungen/">126.515</a> Besoldungen, Einzelregelungen (3)</details> |
+| [126.51](126.51%20Besoldungen/) | Besoldungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.51%20Besoldungen/126.515%20Besoldungen%2C%20Einzelregelungen/">126.515</a> Besoldungen, Einzelregelungen (4)</details> |
