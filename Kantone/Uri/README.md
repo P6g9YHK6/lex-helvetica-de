@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | [30](30%20Polizeiliche%20Aufgaben/) | Polizeiliche Aufgaben | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="30%20Polizeiliche%20Aufgaben/30.3%20Feuerpolizei/">30.3</a> Feuerpolizei (1)<br>📂 <a href="30%20Polizeiliche%20Aufgaben/30.4%20Sicherheitspolizei/">30.4</a> Sicherheitspolizei (1)</details> |
 | [40](40%20Pflege%20der%20Umwelt/) | Pflege der Umwelt - Nutzung der Natur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Pflege%20der%20Umwelt/40.2%20Wald%2C%20Weide/">40.2</a> Wald, Weide (1)<br>📂 <a href="40%20Pflege%20der%20Umwelt/40.6%20Elektrizit%C3%A4t/">40.6</a> Elektrizität (1)</details> |
 | [50](50%20Verkehr/) | Verkehr - Transport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="50%20Verkehr/50.2%20Schifffahrt/">50.2</a> Schifffahrt (2)<br>📂 <a href="50%20Verkehr/50.3%20Bahnen%2C%20Skilifte/">50.3</a> Bahnen, Skilifte (1)</details> |
+| [70](70%20Handel/) | Handel - Gewerbe - Industrie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Handel/70.1%20Allgemeine%20Massnahmen/">70.1</a> Allgemeine Massnahmen (1)</details> |
