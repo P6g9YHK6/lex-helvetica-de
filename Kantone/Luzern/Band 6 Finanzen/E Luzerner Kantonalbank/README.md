@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [695](695%20Gesetz%20%C3%BCber%20die%20Einzinserei%20im%20Hypothekarwesen.md) | Gesetz über die Einzinserei im Hypothekarwesen |  | 1859-12-04 | 1859-12-04 |
 | [696](696%20Nachtrag%20zum%20Gesetze%20%C3%BCber%20die%20Einzinserei%20im%20Hypothekarwesen.md) | Nachtrag zum Gesetze über die Einzinserei im Hypothekarwesen |  | 1871-03-09 | 1871-03-09 |
 | [697](697%20Dekret%20%C3%BCber%20die%20Anwendung%20des%20Einzinsergesetzes%20auf%20die%20Priorit%C3%A4tsg%C3%BClten.md) | Dekret über die Anwendung des Einzinsergesetzes auf die Prioritätsgülten |  | 1860-03-07 | 1860-03-07 |
+| [596a](596a%20Reglement%20f%C3%BCr%20das%20Natur-Museum%20Luzern.md) | Reglement für das Natur-Museum Luzern |  | 2000-01-01 | 2000-01-01 |
