@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [217.51](217.51%20Reglement%20f%C3%BCr%20die%20Forschungskommission%20an%20der%20Hochschule%20St.Gallen.md) | Reglement für die Forschungskommission an der Hochschule St.Gallen |  | 1977-03-01 | 1977-03-01 |
 | [217.52](217.52%20Reglement%20der%20Forschungskommission%20f%C3%BCr%20den%20Schweizerischen%20Nationalfonds%20zur%20F%C3%B6rderung%E2%80%A6.md) | Reglement der Forschungskommission für den Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung an der Hochschule St.Gallen |  | 1977-09-24 | 1977-09-24 |
 | [217.53](217.53%20Satzung%20f%C3%BCr%20die%20Weiterbildungsseminare%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für die Weiterbildungsseminare der Universität St.Gallen |  | 1998-10-01 | 1998-10-01 |
+| [217.54](217.54%20Satzung%20f%C3%BCr%20die%20Nachdiplomstudieng%C3%A4nge%20Executive%20MBA%20HSG.md) | Satzung für die Nachdiplomstudiengänge Executive MBA HSG |  | 2003-07-05 | 2003-07-05 |
 | [217.55](217.55%20Satzung%20f%C3%BCr%20das%20Intensivstudium%20f%C3%BCr%20F%C3%BChrungskr%C3%A4fte%20in%20Klein-%20und%20Mittelunternehmen%20an%20der%20Hochschule%E2%80%A6.md) | Satzung für das Intensivstudium für Führungskräfte in Klein- und Mittelunternehmen an der Hochschule St.Gallen |  | 1995-10-01 | 1995-10-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
