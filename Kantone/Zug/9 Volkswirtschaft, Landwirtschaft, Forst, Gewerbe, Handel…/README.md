@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [92](92%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Landwirtschaft/925%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/">925</a> Tierzucht, Tierseuchen, Viehhandel (1)</details> |
-| [93](93%20Forstwesen%2C%20Jagd%2C%20Fischerei/) | Forstwesen, Jagd, Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Forstwesen%2C%20Jagd%2C%20Fischerei/933%20Fischerei/">933</a> Fischerei (3)</details> |
+| [93](93%20Forstwesen%2C%20Jagd%2C%20Fischerei/) | Forstwesen, Jagd, Fischerei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Forstwesen%2C%20Jagd%2C%20Fischerei/933%20Fischerei/">933</a> Fischerei (4)</details> |
