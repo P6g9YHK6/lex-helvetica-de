@@ -1,0 +1,11 @@
+# 📂 SR 0.52: Bevölkerungs- und Zivilschutz
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.520](0.520%20Schutz%20von%20Kulturgut/) | Schutz von Kulturgut | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.520%20Schutz%20von%20Kulturgut/0.520.31%20Ausf%C3%BChrungsbestimmungen%20des%20Haager%20Abkommens%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281954%29.md">0.520.31</a> Ausführungsbestimmungen vom 14. Mai 1954 des Haager Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten</details> |
