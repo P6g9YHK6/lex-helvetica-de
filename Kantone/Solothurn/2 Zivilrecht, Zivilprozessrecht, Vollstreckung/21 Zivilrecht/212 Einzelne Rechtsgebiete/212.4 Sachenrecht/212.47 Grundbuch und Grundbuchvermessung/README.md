@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [212.473.3](212.473.3%20Eintragung%20von%20Dienstbarkeiten%20und%20Grundlasten%20im%20Grundbuch%20Stichw%C3%B6rterverzeichnis%20mit%20Anleitung.md) | Eintragung von Dienstbarkeiten und Grundlasten im Grundbuch Stichwörterverzeichnis mit Anleitung |  | 1942-06-01 | 1942-06-01 |
+| [212.473.622](212.473.622%20Instruktion%20%C3%BCber%20die%20grundbuchliche%20Behandlung%20der%20G%C3%BCterzusammenlegung.md) | Instruktion über die grundbuchliche Behandlung der Güterzusammenlegung |  | 1946-04-01 | 1946-04-01 |
