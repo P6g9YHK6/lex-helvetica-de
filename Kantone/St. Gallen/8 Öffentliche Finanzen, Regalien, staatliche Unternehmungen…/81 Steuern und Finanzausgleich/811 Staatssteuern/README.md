@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [811.720](811.720%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Appenzell A.Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, kirchliche oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern |  | 1969-02-10 | 1969-02-10 |
 | [811.721](811.721%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%20und%20dem%20Staatsrat%20der%20Republik%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Staatsrat der Republik und des Kantons Neuenburg über die Befreiung bestimmter Zuwendungen von den Erbschafts- und Schenkungssteuern |  | 1973-10-26 | 1973-10-26 |
 | [811.722](811.722%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Schwyz über die Steuerbefreiung juristischer Personen mit öffentlichen oder gemeinnützigen Zwecken |  | 1975-01-01 | 1975-01-01 |
+| [811.723](811.723%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1975-01-01 | 1975-01-01 |
 | [811.724](811.724%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Glarus und St.Gallen über die Steuerbefreiung juristischer Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken |  | 1975-01-01 | 1975-01-01 |
