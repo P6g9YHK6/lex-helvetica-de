@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 393](https://img.shields.io/badge/Erlasse-393-A3261F)
+![Erlasse: 394](https://img.shields.io/badge/Erlasse-394-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [Band 6](Band%206%20Finanzen/) | Finanzen | <details><summary>65 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%206%20Finanzen/A%20Finanzordnung/">A</a> Finanzordnung (2)<br>📂 <a href="Band%206%20Finanzen/B%20Steuern/">B</a> Steuern (37)<br>📂 <a href="Band%206%20Finanzen/C%20Regalien/">C</a> Regalien (16)<br>📂 <a href="Band%206%20Finanzen/D%20Geb%C3%BChren%20und%20andere%20Abgaben/">D</a> Gebühren und andere Abgaben (4)<br>📂 <a href="Band%206%20Finanzen/E%20Luzerner%20Kantonalbank/">E</a> Luzerner Kantonalbank (6)</details> |
 | [Band 7](Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Umwelt, Bauwesen, öffentliche Werke, Verkehr | <details><summary>191 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/A%20Umwelt/">A</a> Umwelt (174)<br>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/B%20Bauwesen/">B</a> Bauwesen (6)<br>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/C%20Energiewirtschaft/">C</a> Energiewirtschaft (4)<br>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/D%20Verkehr/">D</a> Verkehr (7)</details> |
 | [Band 8](Band%208%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>46 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%208%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/A%20Gesundheit/">A</a> Gesundheit (11)<br>📂 <a href="Band%208%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/B%20Arbeitsrecht/">B</a> Arbeitsrecht (8)<br>📂 <a href="Band%208%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/C%20Soziale%20Sicherheit/">C</a> Soziale Sicherheit (27)</details> |
-| [Band 9](Band%209%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%209%20Volkswirtschaft/B%20Land-%20und%20Forstwirtschaft/">B</a> Land- und Forstwirtschaft (3)<br>📂 <a href="Band%209%20Volkswirtschaft/C%20Handel%2C%20Dienstleistungsgewerbe/">C</a> Handel, Dienstleistungsgewerbe (4)</details> |
+| [Band 9](Band%209%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%209%20Volkswirtschaft/B%20Land-%20und%20Forstwirtschaft/">B</a> Land- und Forstwirtschaft (3)<br>📂 <a href="Band%209%20Volkswirtschaft/C%20Handel%2C%20Dienstleistungsgewerbe/">C</a> Handel, Dienstleistungsgewerbe (5)</details> |
