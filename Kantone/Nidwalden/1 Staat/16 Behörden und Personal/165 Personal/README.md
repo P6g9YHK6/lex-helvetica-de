@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [165.113_Anhang_4](165.113_Anhang_4%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 4: Erklärungen zu den Leistungslohnbändern, zur Lohnentwicklungsmatrix und zur Lohnabrechnung) | Entlöhungsverordnung | 2004-01-01 | 2004-01-01 |
 | [165.113_Anhang_5](165.113_Anhang_5%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 5: Bezugsformen für Anerkennungsprämien) | Entlöhnungsverordnung, EntlV | 2002-01-01 | 2002-01-01 |
 | [165.113_Anhang_6](165.113_Anhang_6%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Anhang%206%20-%20Inkonvenienzzulagen%2C%20Entl%C3%B6hnungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 6: Inkonvenienzzulagen) | Entlöhnungsverordnung | 2004-01-01 | 2004-01-01 |
+| [165.117_Anhang_1](165.117_Anhang_1%20Vollzugsverordnung%E2%80%A6%20%28Anhang%201%20-%20Berufliche%20T%C3%A4tigkeiten%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 1: Berufliche Tätigkeiten) | Lehrpersonalverordnung | 2004-08-01 | 2004-08-01 |
 | [165.117_Anhang_3](165.117_Anhang_3%20Vollzugsverordnung%E2%80%A6%20%28Anhang%203%20-%20Lohnentwicklungsindex%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 3: Lohnentwicklungsindex) | Lehrpersonalverordnung | 2001-01-01 | 2001-01-01 |
