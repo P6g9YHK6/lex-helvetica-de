@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.211](641.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20eidgen%C3%B6ssischen%20Verrechnungssteuer.md) | Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
+| [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsbestimmungen über die pauschale Steueranrechnung |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
 | [641.412](641.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2002-01-01 | 2002-01-01 |
 | [641.413](641.413%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens |  | 2001-01-01 | 2001-01-01 |
 | [641.415](641.415%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20juristischen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei juristischen Personen |  | 1995-10-01 | 1995-10-01 ([OW OGS 1997, 013 - LB XXIV, 044](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1287/pdf_file)) |
