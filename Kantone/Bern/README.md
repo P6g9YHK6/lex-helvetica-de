@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Gemeindewesen/">17</a> Gemeindewesen (1)</details> |
+| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/15%20Beh%C3%B6rden/">15</a> Behörden (1)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Gemeindewesen/">17</a> Gemeindewesen (1)</details> |
 | [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (3)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/">22</a> Ergänzungs- und Ausführungserlasse zum OR (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/23%20Geistiges%20Eigentum/">23</a> Geistiges Eigentum (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (1)</details> |
 | [4](4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/) | Kirche, Kultur, Ausbildung und Wissenschaft | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/41%20Kirche/">41</a> Kirche (9)<br>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/42%20Kultur/">42</a> Kultur (1)<br>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/43%20Ausbildung%20und%20Wissenschaft/">43</a> Ausbildung und Wissenschaft (2)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/66%20Steuern%20und%20Abgaben/">66</a> Steuern und Abgaben (1)</details> |
