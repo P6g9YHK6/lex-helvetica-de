@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -16,8 +16,10 @@
 | [915.100](915.100%20Reglement%20betreffend%20die%20F%C3%A4higkeitspr%C3%BCfung%20im%20Beruf%20als%20Landwirt%20f%C3%BCr%20die%20Sch%C3%BCler%2C%20welche%E2%80%A6.md) | Reglement betreffend die Fähigkeitsprüfung im Beruf als Landwirt für die Schüler, welche die kantonale Landwirtschaftliche Schule von Châteauneuf besucht haben |  | 1983-05-18 | 1983-05-18 |
 | [915.101](915.101%20Reglement%20%C3%BCber%20die%20Berufslehre%20und%20die%20Lehrabschlusspr%C3%BCfung%20f%C3%BCr%20Landwirte%E2%80%A6.md) | Reglement über die Berufslehre und die Lehrabschlussprüfung für Landwirte in der Landwirtschaftlichen Schule in Visp |  | 1994-12-07 | 1994-12-07 |
 | [915.102](915.102%20Reglement%20betreffend%20die%20Lehrlingspr%C3%BCfung%20im%20Rebbau.md) | Reglement betreffend die Lehrlingsprüfung im Rebbau |  | 1983-05-18 | 1983-05-18 |
+| [916.100](916.100%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Produktion.md) | Verordnung über die landwirtschaftliche Produktion |  | 2004-05-01 | 2004-05-01 |
 | [916.110](916.110%20Reglement%20betreffend%20die%20Organisation%20der%20kantonalen%20Getreidezentrale.md) | Reglement betreffend die Organisation der kantonalen Getreidezentrale |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
+| [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2004-05-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
 | [916.400](916.400%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%20und%20seiner%E2%80%A6.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen und seiner Verordnung |  | 1993-01-01 | 1993-01-01 |
 | [916.401](916.401%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Rinderseuche%20IBR-IPV%20%28Infekti%C3%B6se%20Bovine%20Rhinotracheitis%20%E2%80%93%E2%80%A6.md) | Verordnung über die Bekämpfung der Rinderseuche IBR/IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis) |  | 1984-01-10 | 1984-01-10 |
