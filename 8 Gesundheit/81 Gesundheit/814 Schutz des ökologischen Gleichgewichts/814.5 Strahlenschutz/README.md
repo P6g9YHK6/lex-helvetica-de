@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2003-02-01 ([AS 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
+| [814.50](814.50%20Strahlenschutzgesetz%20%28StSG%29.md) | Strahlenschutzgesetz vom 22. März 1991 (StSG) | StSG | 1994-10-01 | 2005-02-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [814.501](814.501%20Strahlenschutzverordnung%20%28StSV%29.md) | Strahlenschutzverordnung vom 22. Juni 1994 (StSV) | StSV | 1994-10-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [814.501.1](814.501.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20Strahlenschutz%20und%20%C3%9Cberwachung%E2%80%A6%20%28KSR%29.md) | Verordnung des EDI vom 31. Oktober 2001 über die Eidgenössische Kommission für Strahlenschutz und Überwachung der Radioaktivität (KSR) | KSR | 2002-01-01 | 2002-01-01 ([AS 2002 71](https://fedlex.data.admin.ch/eli/oc/2002/14)) |
 | [814.501.43](814.501.43%20Verordnung%20%C3%BCber%20die%20Personendosimetrie%20%28Dosimetrieverordnung%29.md) | Verordnung vom 7. Oktober 1999 über die Personendosimetrie (Dosimetrieverordnung) |  | 2000-01-01 | 2000-01-01 ([AS 2000 840](https://fedlex.data.admin.ch/eli/oc/2000/136)) |
