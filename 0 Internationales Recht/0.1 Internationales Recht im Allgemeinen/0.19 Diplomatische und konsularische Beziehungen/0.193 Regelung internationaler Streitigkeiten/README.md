@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [0.193.414.54](0.193.414.54%20Vertrag%20mit%20Italien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281924%29.md) | Vertrag vom 20. September 1924 zwischen der Schweiz und Italien zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1925-01-29 | 1925-01-29 ([AS 41 179](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Vertrag%20mit%20Japan%20zur%20gerichtlichen%20Erledigung%20von%20Streitigkeiten%20%281924%29.md) | Vertrag vom 26. Dezember 1924 zwischen der Schweiz und Japan zur gerichtlichen Erledigung von Streitigkeiten |  | 1925-12-19 | 1925-12-19 ([AS 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
 | [0.193.415.98](0.193.415.98%20Vergleichsvertrag%20mit%20Norwegen%20%281925%29.md) | Vergleichsvertrag vom 21. August 1925 zwischen der Schweiz und Norwegen |  | 1926-07-08 | 1926-07-08 ([AS 42 280](https://fedlex.data.admin.ch/eli/oc/42/280_300_296)) |
+| [0.193.416.63](0.193.416.63%20Obligatorischer%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20Rum%C3%A4nien%20%281926%29.md) | Obligatorischer Vergleichs-, Gerichts- und Schiedsvertrag vom 3. Februar 1926 zwischen der Schweiz und Rumänien |  | 1926-08-27 | 1926-08-27 ([AS 42 521](https://fedlex.data.admin.ch/eli/oc/42/521_550_400)) |
 | [0.193.417.141](0.193.417.141%20Vergleichsvertrag%20mit%20Schweden%20%281924%29.md) | Vergleichsvertrag vom 2. Juni 1924 zwischen der Schweiz und Schweden |  | 1925-02-14 | 1925-02-14 ([AS 41 207](https://fedlex.data.admin.ch/eli/oc/41/207_211_207)) |
