@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [871.15](871.15%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20Feuerwehrdienst%20im%20regionalen%20St%C3%BCtzpunkt.md) | Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt |  | 1992-01-01 | 1992-01-01 |
 | [871.16](871.16%20Tarif%20f%C3%BCr%20die%20Schadenbek%C3%A4mpfung.md) | Tarif für die Schadenbekämpfung |  | 1992-01-01 | 1992-01-01 |
+| [871.3](871.3%20Geb%C3%BChrentarif%20f%C3%BCr%20den%20Feuerschutz%20%28VGTE%29.md) | Gebührentarif für den Feuerschutz | VGTE | 1992-01-01 | 1992-01-01 |
