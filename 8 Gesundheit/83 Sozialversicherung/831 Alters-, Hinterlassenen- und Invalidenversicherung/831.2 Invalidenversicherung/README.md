@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 1999-07-01 ([AS 1999 1571](https://fedlex.data.admin.ch/eli/oc/1999/237)) |
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2001-01-01 ([AS 2000 2677](https://fedlex.data.admin.ch/eli/oc/2000/439)) |
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2000-01-01 ([AS 1999 2687](https://fedlex.data.admin.ch/eli/oc/1999/422)) |
 | [831.232.51](831.232.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Invalidenversicherung%20%28HVI%29.md) | Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI) | HVI | 1977-01-01 | 2000-02-01 ([AS 2000 616](https://fedlex.data.admin.ch/eli/oc/2000/105)) |
 | [831.272.1](831.272.1%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Invalidenversicherung.md) | Verordnung vom 2. Dezember 1985 über die Beiträge der Kantone an die Invalidenversicherung |  | 1986-01-01 | 1999-01-01 ([AS 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
