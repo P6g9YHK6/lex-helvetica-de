@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -21,4 +21,5 @@
 | [435](435%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Aufnahmepr%C3%BCfung%20und%20Probezeit%20f%C3%BCr%20das%20Gymnasium%20Appenzell%E2%80%A6.md) | Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh. |  | 1982-05-05 | 1982-05-05 |
 | [457](457%20Standeskommissionsbeschluss%20betreffend%20Schulordnung%20f%C3%BCr%20die%20Landwirtschaftliche%20Berufsschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend Schulordnung für die Landwirtschaftliche Berufsschule Appenzell |  | 1978-10-30 | 1978-10-30 |
 | [459.1](459.1%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
+| [459.2.1](459.2.1%20Grossratsbeschluss%20betreffend%20Unterzeichnung%20der%20Vereinbarung%20%C3%BCber%20Schulbeitr%C3%A4ge%20an%20die%20Tr%C3%A4ger%E2%80%A6.md) | Grossratsbeschluss betreffend Unterzeichnung der Vereinbarung über Schulbeiträge an die Träger Höherer Technischer Lehranstalten |  | 1985-11-18 | 1985-11-18 |
 | [479](479%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Filmwesen%20%28Filmgesetz%29.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz vom 28. September 1962 über das Filmwesen (Filmgesetz) |  | 1963-05-30 | 1963-05-30 |
