@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -20,5 +20,6 @@
 | [212.473.3](212.473.3%20Eintragung%20von%20Dienstbarkeiten%20und%20Grundlasten%20im%20Grundbuch%20Stichw%C3%B6rterverzeichnis%20mit%20Anleitung.md) | Eintragung von Dienstbarkeiten und Grundlasten im Grundbuch Stichwörterverzeichnis mit Anleitung |  | 1942-06-01 | 1942-06-01 |
 | [212.473.621](212.473.621%20Instruktion%20%C3%BCber%20die%20grundbuchliche%20Behandlung%20der%20G%C3%BCterzusammenlegung.md) | Instruktion über die grundbuchliche Behandlung der Güterzusammenlegung |  | 1960-12-27 | 1960-12-27 |
 | [212.473.622](212.473.622%20Instruktion%20%C3%BCber%20die%20grundbuchliche%20Behandlung%20der%20G%C3%BCterzusammenlegung.md) | Instruktion über die grundbuchliche Behandlung der Güterzusammenlegung |  | 1946-04-01 | 1946-04-01 |
+| [212.473.82](212.473.82%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20des%20landwirtschaftlichen%20Ertragswertes.md) | Verordnung über die Schätzung des landwirtschaftlichen Ertragswertes |  | 1996-01-01 | 1996-01-01 |
 | [212.473.91](212.473.91%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Nachf%C3%BChrung%20der%20Vermessungswerke.md) | Gebührentarif für die Nachführung der Vermessungswerke |  | 1975-01-01 | 1975-01-01 |
 | [212.474.1](212.474.1%20Grundbuchinspektorat%20des%20Kantons%20Solothurn.md) | Grundbuchinspektorat des Kantons Solothurn |  | 1957-10-04 | 1957-10-04 |
