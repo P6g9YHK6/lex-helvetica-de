@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [73](73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/) | Schutz Gegen FEUER- und Elementarschäden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/732%20Versicherungen/">732</a> Versicherungen (1)</details> |
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (1)</details> |
 | [75](75%20%C3%96ffentliche%20Sachen/) | Öffentliche Sachen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20%C3%96ffentliche%20Sachen/750%20Allgemeine%20Bestimmungen/">750</a> Allgemeine Bestimmungen (1)</details> |
 | [76](76%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="76%20Enteignung/76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">76.61</a> Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung</details> |
