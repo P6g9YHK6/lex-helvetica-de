@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [220.21](220.21%20Versteigerungsverordnung.md) | Versteigerungsverordnung |  | 1999-01-01 | 1999-01-01 |
 | [220.31](220.31%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20neuen%20eidgen%C3%B6ssischen%20B%C3%BCrgschaftsrechts.md) | Verordnung über die Einführung des neuen eidgenössischen Bürgschaftsrechts |  | 1981-01-01 | 1981-01-01 |
 | [220.411](220.411%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Miete%20und%20Pacht%20von%20Wohn-%20und%20Gesch%C3%A4ftsr%C3%A4umen.md) | Ausführungsbestimmungen zum Bundesgesetz über die Miete und Pacht von Wohn- und Geschäftsräumen |  | 1997-02-15 | 1997-02-15 |
+| [220.414](220.414%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md) | Ausführungsbestimmungen zum Bundesgesetz über die landwirtschaftliche Pacht |  | 2005-01-01 | 2005-01-01 |
 | [220.511](220.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20berufsm%C3%A4ssige%20transnationale%20Ehe-%20oder%20Partnerschaftsvermittlung.md) | Ausführungsbestimmungen über die berufsmässige transnationale Ehe- oder Partnerschaftsvermittlung |  | 2000-01-01 | 2000-01-01 ([OW OGS 1999, 113 - LB XXV, 364](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/298/pdf_file)) |
 | [220.61](220.61%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Anlagefonds.md) | Vollzugsverordnung zum Bundesgesetz über die Anlagefonds |  | 1967-07-13 | 1967-07-13 |
