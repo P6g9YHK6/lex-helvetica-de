@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [725.1](725.1%20Tierschutzgesetz%20%28kTSchG%29.md) | Tierschutzgesetz | kTSchG | 1996-07-01 | 1996-07-01 |
+| [725.1](725.1%20Tierschutzgesetz%20%28kTSchG%29.md) | Tierschutzgesetz | kTSchG | 1996-07-01 | 1998-12-01 |
