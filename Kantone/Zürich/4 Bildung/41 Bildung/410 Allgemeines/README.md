@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [410.1](410.1%20Bildungsgesetz%20%28BiG%29.md) | Bildungsgesetz | BiG | 2004-10-01 | 2004-10-01 |
 | [410.11](410.11%20Synodalverordnung.md) | Synodalverordnung |  | 2004-06-15 | 2004-06-15 |
 | [410.13](410.13%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20R%C3%A4umlichkeiten%2C%20Anlagen%20und%20Einrichtungen%E2%80%A6%20%28Schulraumverordnung%29.md) | Verordnung über die Benützung von Räumlichkeiten, Anlagen und Einrichtungen kantonaler Schulen durch Dritte | Schulraumverordnung | 1998-08-01 | 1998-08-01 |
 | [410.21](410.21%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Schulversuche.md) | Verordnung zum Gesetz über Schulversuche |  | 1977-04-01 | 1977-04-01 |
