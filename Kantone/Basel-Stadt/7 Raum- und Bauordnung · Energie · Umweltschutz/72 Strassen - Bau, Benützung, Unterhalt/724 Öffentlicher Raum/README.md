@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [724.300](724.300%20Vorschriften%20des%20Baudepartementes%20f%C3%BCr%20die%20Ausf%C3%BChrung%20von%20Grabarbeiten%20in%20der%20Allmend.md) | Vorschriften des Baudepartementes für die Ausführung von Grabarbeiten in der Allmend |  | 1974-11-25 | 1974-11-25 |
+| [724.900](724.900%20Allmendgeb%C3%BChrengesetz.md) | Allmendgebührengesetz |  | 2001-01-01 | 2001-01-01 |
