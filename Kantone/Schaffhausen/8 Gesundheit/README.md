@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [81](81%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/814%20Umweltschutz/">814</a> Umweltschutz (2)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (1)</details> |
+| [84](84%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="84%20Wohnverh%C3%A4ltnisse/842.110%20Beschluss%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Baues%20von%20Alters-%2C%20Invaliden-%20und%20Familienwohnungen.md">842.110</a> Beschluss über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen</details> |
