@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [0.732.021](0.732.021%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%20dem%20Gebiete%20der%20Kernenergie%20%281957%29.md) | Übereinkommen vom 20. Dezember 1957 zur Einrichtung einer Sicherheitskontrolle auf dem Gebiete der Kernenergie (mit Anlage) |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.1](0.732.021.1%20Protokoll%20%C3%BCber%20das%20durch%20das%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%E2%80%A6%20%281957%29.md) | Protokoll vom 20. Dezember 1957 über das durch das Übereinkommen zur Einrichtung einer Sicherheitskontrolle auf dem Gebiet der Kernenergie errichtete Gericht |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.11](0.732.021.11%20Verfahrensordnung%20des%20europ%C3%A4ischen%20Kernenergie-Gerichts%20%281962%29.md) | Verfahrensordnung vom 11. Dezember 1962 des europäischen Kernenergie-Gerichts |  | 1962-12-11 | 1962-12-11 ([AS 1968 473](https://fedlex.data.admin.ch/eli/oc/1968/473_497_497)) |
+| [0.732.211.36](0.732.211.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%281982%29.md) | Vereinbarung vom 10. August 1982 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Bundesrepublik Deutschland über die gegenseitige Unterrichtung beim Bau und Betrieb grenznaher kerntechnischer Einrichtungen (mit Anhang) |  | 1983-09-19 | 1983-09-19 ([AS 1983 1335](https://fedlex.data.admin.ch/eli/oc/1983/1335_1335_1335)) |
