@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Bereiche
 
@@ -46,6 +46,7 @@
 | [0.142.113.494](0.142.113.494%20Vertrag%20mit%20Frankreich%20betreffend%20Fragen%20des%20Arbeitsmarktes%20%28mit%20Prot.%29.md) | Vertrag vom 1. August 1946 zwischen der Schweiz und Frankreich betreffend Fragen des Arbeitsmarktes (mit Prot.) |  | 1947-02-03 | 1947-02-03 ([AS 63 434](https://fedlex.data.admin.ch/eli/oc/63/434_436_438)) |
 | [0.142.113.495](0.142.113.495%20Abkommen%20%C3%BCber%20die%20Einwanderung%20und%20die%20Niederlassung%20schweizerischer%20Landwirte%20in%20Frankreich%20%281946%29.md) | Abkommen vom 1. August 1946 über die Einwanderung und die Niederlassung schweizerischer Landwirte in Frankreich |  | 1946-08-01 | 1946-08-01 ([AS 63 439](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
 | [0.142.113.497](0.142.113.497%20Vereinbarung%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20in%20Frankreich%20und%20in%20der%20Schweiz%20%281946%29.md) | Vereinbarung vom 1. August 1946 über die Zulassung von Stagiaires in Frankreich und in der Schweiz |  | 1946-08-01 | 1946-08-01 ([AS 63 442](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
+| [0.142.113.498](0.142.113.498%20Vereinbarung%20mit%20Frankreich%20%C3%BCber%20die%20Arbeitskr%C3%A4fte%20im%20kleinen%20Grenzverkehr%20%281958%29.md) | Vereinbarung vom 15. April 1958 zwischen der Schweiz und Frankreich über die Arbeitskräfte im kleinen Grenzverkehr |  | 1958-04-15 | 1958-04-15 ([AS 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.231](0.142.114.231%20Freundschafts-%20und%20Niederlassungsvertrag%20mit%20Seiner%20Majest%C3%A4t%2C%20dem%20K%C3%B6nig%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Niederlassungsvertrag vom 14. August 1948 zwischen der Schweizerischen Eidgenossenschaft und Seiner Majestät, dem König des Vereinigten Königreiches von Grossbritannien und Irland und der Dominien, jenseits der Meere, namens des Dominions Indien (mit  Schlussprotokoll) |  | 1949-05-05 | 1949-05-05 ([AS 1949 429](https://fedlex.data.admin.ch/eli/oc/1949/429_429_433)) |
 | [0.142.114.361](0.142.114.361%20Freundschaftsvertrag%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Schlussprotokoll) |  | 1935-06-01 | 1935-06-01 ([AS 51 410](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
