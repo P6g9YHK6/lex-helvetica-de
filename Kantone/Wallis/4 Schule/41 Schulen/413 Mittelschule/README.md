@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 1974-09-01 |
 | [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 1991-08-01 |
 | [413.114](413.114%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Einschreibegeb%C3%BChren%20f%C3%BCr%20die%20Diplom-%20und%20Maturit%C3%A4tspr%C3%BCfungen.md) | Beschluss über die Festsetzung der Einschreibegebühren für die Diplom- und Maturitätsprüfungen |  | 1991-07-12 | 1991-07-12 |
+| [413.21](413.21%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1996-06-01 | 1996-06-01 |
