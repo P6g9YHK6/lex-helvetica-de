@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [172.222.0](172.222.0%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Gesetz%29.md) | Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz) |  | 2001-03-01 | 2001-03-01 ([AS 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
 | [172.222.011](172.222.011%20Verordnung%20%C3%BCber%20die%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%E2%80%A6%20%28Verordnung%20angeschlossene%20Organisationen%29.md) | Verordnung vom 29. August 2001 über die der Pensionskasse des Bundes PUBLICA angeschlossenen Organisationen (Verordnung angeschlossene Organisationen) |  | 2001-10-01 | 2001-10-01 ([AS 2001 3044](https://fedlex.data.admin.ch/eli/oc/2001/454)) |
 | [172.222.012](172.222.012%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Kompetenzen%20an%20die%20Pensionskasse%20des%20Bundes%20PUBLICA.md) | Verordnung vom 27. Juni 2001 über die Delegation von Kompetenzen an die Pensionskasse des Bundes PUBLICA |  | 2001-08-01 | 2001-08-01 ([AS 2001 1973](https://fedlex.data.admin.ch/eli/oc/2001/298)) |
+| [172.222.021](172.222.021%20Verordnung%20%C3%BCber%20die%20Versicherung%20der%20Angestellten%20des%20ETH-Bereichs%E2%80%A6%20%28VVAP%20ETH-Bereich%29.md) | Verordnung vom 19. September 2002 über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA (VVAP ETH-Bereich) |  | 2003-06-01 | 2003-06-01 ([AS 2002 4153](https://fedlex.data.admin.ch/eli/oc/2002/669)) |
 | [172.222.032](172.222.032%20Verordnung%20%C3%BCber%20die%20Kassenkommission%20der%20Pensionskasse%20des%20Bundes%E2%80%A6%20%28Kassenkommissionsverordnung%20PUBLICA%29.md) | Verordnung vom 29. August 2001 über die Kassenkommission der Pensionskasse des Bundes PUBLICA (Kassenkommissionsverordnung PUBLICA) |  | 2001-10-01 | 2002-01-01 ([AS 2001 3048](https://fedlex.data.admin.ch/eli/oc/2001/455)) |
 | [172.222.034.1](172.222.034.1%20Verordnung%20%C3%BCber%20die%20Versicherung%20im%20Kernplan%20der%20Pensionskasse%20des%20Bundes%20%28PKBV%201%29.md) | Verordnung vom 25. April 2001 über die Versicherung im Kernplan der Pensionskasse des Bundes (PKBV 1) | PKBV 1 | 2002-01-01 | 2002-08-01 ([AS 2002 2667](https://fedlex.data.admin.ch/eli/oc/2002/371)) |
 | [172.222.034.2](172.222.034.2%20Verordnung%20%C3%BCber%20die%20Versicherung%20im%20Erg%C3%A4nzungsplan%20der%20Pensionskasse%20des%20Bundes%20%28PKBV%202%29.md) | Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) | PKBV 2 | 2002-01-01 | 2002-08-01 ([AS 2002 2669](https://fedlex.data.admin.ch/eli/oc/2002/372)) |
