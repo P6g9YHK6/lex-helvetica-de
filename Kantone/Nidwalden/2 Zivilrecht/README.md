@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -11,5 +11,6 @@
 | [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (2)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (1)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/223%20Normalarbeitsvertr%C3%A4ge/">223</a> Normalarbeitsverträge (1)</details> |
 | [23](23%20Datenschutz%20und%20Registerharmonisierung/) | Datenschutz und Registerharmonisierung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/231.1%20Vollziehungsverordnung%20zum%20Bundesgesetz%20betreffend%20das%20Urheberrecht%20an%20Werken%20der%20Literatur%E2%80%A6.md">231.1</a> Vollziehungsverordnung zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst</details> |
+| [25](25%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="25%20Strafrecht/251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28%C3%9Cbertretungsstrafgesetz%29.md">251.1</a> Gesetz über das kantonale Strafrecht</details> |
 | [26](26%20Rechtspflege/) | Rechtspflege | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Rechtspflege/262%20Zivilrechtspflege/">262</a> Zivilrechtspflege (4)<br>📂 <a href="26%20Rechtspflege/263%20Strafrechtspflege/">263</a> Strafrechtspflege (2)<br>📂 <a href="26%20Rechtspflege/265%20Verwaltungs-%20und%20Verfassungsrechtspflege/">265</a> Verwaltungs- und Verfassungsrechtspflege (1)<br>📂 <a href="26%20Rechtspflege/266%20Enteignung/">266</a> Enteignung (2)</details> |
 | [27](27%20Vollstreckung%20und%20Vollzug/) | Vollstreckung und Vollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Vollstreckung%20und%20Vollzug/271%20Schuldbetreibungs-%20und%20Konkursrecht/">271</a> Schuldbetreibungs- und Konkursrecht (1)</details> |
