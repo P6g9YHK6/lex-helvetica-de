@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [61](61%20Finanzhaushalt%20des%20Staates/) | Finanzhaushalt des Staates | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Finanzhaushalt%20des%20Staates/612%20Staatsrechnung/">612</a> Staatsrechnung (1)<br>📂 <a href="61%20Finanzhaushalt%20des%20Staates/614%20Finanzkontrolle/">614</a> Finanzkontrolle (1)</details> |
-| [63](63%20Steuern/) | Steuern | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Kantonssteuern/">631</a> Kantonssteuern (2)<br>📂 <a href="63%20Steuern/632%20Gemeindesteuern/">632</a> Gemeindesteuern (1)<br>📂 <a href="63%20Steuern/635%20Besondere%20Steuern/">635</a> Besondere Steuern (15)<br>📂 <a href="63%20Steuern/636%20Ausschluss%20von%20Steuerabkommen/">636</a> Ausschluss von Steuerabkommen (1)<br>📂 <a href="63%20Steuern/637%20Doppelbesteuerung/">637</a> Doppelbesteuerung (1)</details> |
+| [63](63%20Steuern/) | Steuern | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Kantonssteuern/">631</a> Kantonssteuern (2)<br>📂 <a href="63%20Steuern/632%20Gemeindesteuern/">632</a> Gemeindesteuern (1)<br>📂 <a href="63%20Steuern/635%20Besondere%20Steuern/">635</a> Besondere Steuern (17)<br>📂 <a href="63%20Steuern/636%20Ausschluss%20von%20Steuerabkommen/">636</a> Ausschluss von Steuerabkommen (1)<br>📂 <a href="63%20Steuern/637%20Doppelbesteuerung/">637</a> Doppelbesteuerung (1)</details> |
