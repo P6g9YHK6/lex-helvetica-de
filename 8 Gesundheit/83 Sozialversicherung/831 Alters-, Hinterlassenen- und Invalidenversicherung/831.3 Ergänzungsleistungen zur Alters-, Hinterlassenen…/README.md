@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.301.1](831.301.1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20von%20Krankheits-%20und%20Behinderungskosten%20bei%E2%80%A6%20%28ELKV%29.md) | Verordnung vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV) | ELKV | 1998-01-01 | 2000-02-01 ([AS 2000 81](https://fedlex.data.admin.ch/eli/oc/2000/17)) |
 | [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202000%20der%20Krankenpflegeversicherung%E2%80%A6.md) | Verordnung vom 8. November 1999 über die kantonalen Durchschnittsprämien 2000 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2000-01-01 | 2000-01-01 ([AS 1999 3602](https://fedlex.data.admin.ch/eli/oc/1999/519)) |
