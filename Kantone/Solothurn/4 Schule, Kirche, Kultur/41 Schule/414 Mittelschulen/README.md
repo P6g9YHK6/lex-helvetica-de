@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Bereiche
 
@@ -21,6 +21,7 @@
 | [414.114](414.114%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tsschulen%20des%20Kantons%20Solothurn%20%28Gymnasiumsverordnung%3B%20GymV%29.md) | Verordnung über die Maturitätsschulen des Kantons Solothurn | Gymnasiumsverordnung; GymV | 1998-08-01 | 2000-08-01 |
 | [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1998-08-01 |
 | [414.114.2](414.114.2%20Rahmenstundentafel%20f%C3%BCr%20das%20MAR-konforme%20Gymnasium.md) | Rahmenstundentafel für das MAR-konforme Gymnasium |  | 1998-08-01 | 1998-08-01 |
+| [414.114.3](414.114.3%20Verordnung%20%C3%BCber%20das%20Pflichtpensum%20f%C3%BCr%20Lehrpersonen%20an%20den%20Mittelschulen.md) | Verordnung über das Pflichtpensum für Lehrpersonen an den Mittelschulen |  | 2001-08-01 | 2001-08-01 |
 | [414.115.1](414.115.1%20Gesetz%20%C3%BCber%20die%20Neuregelung%20des%20Bereichs%20Handelsschulen%20an%20den%20Kantonsschulen.md) | Gesetz über die Neuregelung des Bereichs Handelsschulen an den Kantonsschulen |  | 1996-08-01 | 1996-08-01 |
 | [414.116.1](414.116.1%20Ausbau%20der%20solothurnischen%20Mittelschulen.md) | Ausbau der solothurnischen Mittelschulen |  | 1967-07-02 | 1967-07-02 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
