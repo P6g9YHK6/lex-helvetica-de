@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [510](510%20Polizei/) | Polizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="510%20Polizei/510.200%20Vereinbarung%20%C3%BCber%20die%20grenz%C3%BCberschreitenden%20polizeilichen%20T%C3%A4tigkeiten%20in%20den%20Kantonen%E2%80%A6.md">510.200</a> Vereinbarung über die grenzüberschreitenden polizeilichen Tätigkeiten in den Kantonen Basel-Landschaft und Basel-Stadt<br>📄 <a href="510%20Polizei/510.500%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md">510.500</a> Übereinkunft betreffend die Polizeitransporte<br>📄 <a href="510%20Polizei/510.900%20Grossratsbeschluss%20betreffend%20%C3%9Cbernahme%20der%20Grenzkontrolle%20durch%20den%20Kanton.md">510.900</a> Grossratsbeschluss betreffend Übernahme der Grenzkontrolle durch den Kanton</details> |
+| [519](519%20Geb%C3%BChren/) | Gebühren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="519%20Geb%C3%BChren/519.800%20Verordnung%20%C3%BCber%20den%20Geb%C3%BChrentarif%20f%C3%BCr%20Untersuchungen%20des%20Gerichtschemischen%20Laboratoriums.md">519.800</a> Verordnung über den Gebührentarif für Untersuchungen des Gerichtschemischen Laboratoriums</details> |
