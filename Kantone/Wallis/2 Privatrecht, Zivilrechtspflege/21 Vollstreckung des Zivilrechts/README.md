@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [211.607](211.607%20Beschluss%20betreffend%20den%20Austausch%20von%20Parzellen%20auf%20dem%20Verwaltungswege%2C%20der%20die%20Abrundung%E2%80%A6.md) | Beschluss betreffend den Austausch von Parzellen auf dem Verwaltungswege, der die Abrundung der Grundstücke bezweckt |  | 1923-07-05 | 1923-07-05 |
 | [211.610](211.610%20Verordnung%20betreffend%20die%20Grundbucheinf%C3%BChrung%20im%20Kanton%20Wallis.md) | Verordnung betreffend die Grundbucheinführung im Kanton Wallis |  | 1966-11-01 | 1966-11-01 |
 | [211.612](211.612%20Beschluss%20betreffend%20das%20einzuschlagende%20Verfahren%20in%20Bezug%20auf%20Bereinigung%20der%20dinglichen%20Rechte%E2%80%A6%20%281929%29.md) | Beschluss betreffend das einzuschlagende Verfahren in Bezug auf Bereinigung der dinglichen Rechte anlässlich der Einführung des Grundbuches |  | 1929-12-27 | 1929-12-27 |
+| [211.613](211.613%20Beschluss%20betreffend%20das%20Stockwerkeigentum.md) | Beschluss betreffend das Stockwerkeigentum |  | 1966-11-01 | 1966-11-01 |
