@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -24,3 +24,4 @@
 | [413.125.1](413.125.1%20Lehrmittel%2C%20die%20unentgeltlich%20ins%20Eigentum%20des%20Sch%C3%BClers%20%C3%BCbergehen.md) | Lehrmittel, die unentgeltlich ins Eigentum des Schülers übergehen |  | 1971-12-17 | 1971-12-17 |
 | [413.131](413.131%20Verordnung%20%C3%BCber%20die%20Kooperativen%20Oberstufenschulen.md) | Verordnung über die Kooperativen Oberstufenschulen |  | 1989-08-01 | 1989-08-01 |
 | [413.15](413.15%20Ausbau%20des%20kinderpsychiatrischen%20und%20schulpsychologischen%20Dienstes%20des%20Kantons%20Solothurn.md) | Ausbau des kinderpsychiatrischen und schulpsychologischen Dienstes des Kantons Solothurn |  | 1970-01-01 | 1970-01-01 |
+| [413.151](413.151%20Verordnung%20%C3%BCber%20den%20schulpsychologischen%20Dienst.md) | Verordnung über den schulpsychologischen Dienst |  | 1999-01-01 | 1999-01-01 |
