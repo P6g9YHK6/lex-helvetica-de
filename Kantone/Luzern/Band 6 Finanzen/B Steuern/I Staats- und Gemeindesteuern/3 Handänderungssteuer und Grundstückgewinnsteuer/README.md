@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2002-04-01 |
+| [121](121%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nichtvollamtlichen%20Konkursbeamtinnen%20und%20-beamten.md) | Verordnung über die Besoldung der nichtvollamtlichen Konkursbeamtinnen und -beamten |  | 2003-02-01 | 2003-02-01 |
 | [226](226%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%E2%80%A6%20%28Kantonale%20Grundbuchverordnung%29.md) | Verordnung über die Einführung des eidgenössischen Grundbuches im Kanton Luzern | Kantonale Grundbuchverordnung | 2002-01-01 | 2002-01-01 |
 | [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
