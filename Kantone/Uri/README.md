@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -18,4 +18,4 @@
 | [40](40%20Pflege%20der%20Umwelt/) | Pflege der Umwelt - Nutzung der Natur | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Pflege%20der%20Umwelt/40.1%20Boden/">40.1</a> Boden (3)<br>📂 <a href="40%20Pflege%20der%20Umwelt/40.2%20Wald%2C%20Weide/">40.2</a> Wald, Weide (1)<br>📂 <a href="40%20Pflege%20der%20Umwelt/40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/">40.3</a> Jagd, Wild- und Vogelschutz, Fischerei (2)<br>📂 <a href="40%20Pflege%20der%20Umwelt/40.4%20Wasser/">40.4</a> Wasser (1)<br>📂 <a href="40%20Pflege%20der%20Umwelt/40.6%20Elektrizit%C3%A4t/">40.6</a> Elektrizität (1)</details> |
 | [50](50%20Verkehr/) | Verkehr - Transport | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="50%20Verkehr/50.1%20Strassen%2C%20Wege/">50.1</a> Strassen, Wege (8)<br>📂 <a href="50%20Verkehr/50.2%20Schifffahrt/">50.2</a> Schifffahrt (2)<br>📂 <a href="50%20Verkehr/50.3%20Bahnen%2C%20Skilifte/">50.3</a> Bahnen, Skilifte (2)</details> |
 | [60](60%20Landwirtschaft/) | Landwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="60%20Landwirtschaft/60.1%20Grundlagen/">60.1</a> Grundlagen (1)<br>📂 <a href="60%20Landwirtschaft/60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/">60.2</a> Tierzucht, Tierseuchen, Viehhandel (2)</details> |
-| [70](70%20Handel/) | Handel - Gewerbe - Industrie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Handel/70.1%20Allgemeine%20Massnahmen/">70.1</a> Allgemeine Massnahmen (1)<br>📂 <a href="70%20Handel/70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/">70.2</a> Gastgewerbe, Ski- und Bergführerwesen, Tourismus (3)</details> |
+| [70](70%20Handel/) | Handel - Gewerbe - Industrie | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Handel/70.1%20Allgemeine%20Massnahmen/">70.1</a> Allgemeine Massnahmen (2)<br>📂 <a href="70%20Handel/70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/">70.2</a> Gastgewerbe, Ski- und Bergführerwesen, Tourismus (3)</details> |
