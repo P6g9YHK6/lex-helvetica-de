@@ -14,4 +14,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [210](210%20Schweizerisches%20Zivilgesetzbuch%20%28ZGB%29.md) | Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 | ZGB | 1912-01-01 | 2004-07-01 ([AS 2004 2911](https://fedlex.data.admin.ch/eli/oc/2004/361)) |
+| [210](210%20Schweizerisches%20Zivilgesetzbuch%20%28ZGB%29.md) | Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907 | ZGB | 1912-01-01 | 2005-01-01 ([AS 2004 1677](https://fedlex.data.admin.ch/eli/oc/2004/207)) |
