@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -53,6 +53,7 @@
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20Notenaustausch%20mit%20der%20Regierung%20von%20Neuseeland%20betreffend%20die%20schweizerisch-neuseel%C3%A4ndische%E2%80%A6%20%281957%29.md) | Notenaustausch vom 6. März 1957 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Neuseeland betreffend die schweizerisch-neuseeländische Handelsvereinbarung |  | 1957-03-22 | 1957-03-22 ([AS 1957 335](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
 | [0.946.296.411](0.946.296.411%20Handelsabkommen%20mit%20der%20Republik%20Peru%20%281953%29.md) | Handelsabkommen vom 20. Juli 1953 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 1954-10-21 | 1954-10-21 ([AS 1955 279](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
+| [0.946.296.811](0.946.296.811%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 16. August 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Senegal |  | 1964-08-13 | 1964-08-13 ([AS 1964 713](https://fedlex.data.admin.ch/eli/oc/1964/713_717_725)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.581.1](0.946.297.581.1%20Protokoll%20zum%20Handelsabkommen%20mit%20der%20Tunesischen%20Republik%20betreffend%20den%20Zahlungsverkehr%E2%80%A6%20%281963%29.md) | Protokoll vom 15. November 1963 zum Handelsabkommen vom 2. Dezember 1961 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik betreffend den Zahlungsverkehr im Versicherungs- und Rückversicherungswesen |  | 1963-11-15 | 1963-11-15 ([AS 1963 1068](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
