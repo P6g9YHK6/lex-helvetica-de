@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
+![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Grundlagen/">11</a> Grundlagen (3)<br>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (2)<br>📂 <a href="1%20Staat/13%20Politische%20Rechte/">13</a> Politische Rechte (1)<br>📂 <a href="1%20Staat/15%20Organisation%20der%20kantonalen%20Gewalten/">15</a> Organisation der kantonalen Gewalten (1)<br>📂 <a href="1%20Staat/16%20Beh%C3%B6rden%20und%20Personal/">16</a> Behörden und Personal (1)<br>📂 <a href="1%20Staat/17%20Gemeinden/">17</a> Gemeinden (1)<br>📂 <a href="1%20Staat/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
-| [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Zivilrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/25%20Strafrecht/">25</a> Strafrecht (1)<br>📂 <a href="2%20Zivilrecht/26%20Rechtspflege/">26</a> Rechtspflege (9)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (1)</details> |
+| [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Zivilrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/25%20Strafrecht/">25</a> Strafrecht (1)<br>📂 <a href="2%20Zivilrecht/26%20Rechtspflege/">26</a> Rechtspflege (9)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (2)</details> |
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (11)<br>📂 <a href="3%20Bildung/32%20Kultur/">32</a> Kultur (3)<br>📂 <a href="3%20Bildung/33%20Natur-%20und%20Landschaftsschutz/">33</a> Natur- und Landschaftsschutz (2)</details> |
 | [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
 | [5](5%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (3)</details> |
