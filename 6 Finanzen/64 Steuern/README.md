@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [641.1](641.1%20Stempelabgaben/) | Stempelabgaben | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.1%20Stempelabgaben/641.10%20Bundesgesetz%20%C3%BCber%20die%20Stempelabgaben%20%28StG%29.md">641.10</a> Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG)<br>📄 <a href="641.1%20Stempelabgaben/641.131%20Verordnung%20%C3%BCber%20die%20Aufhebung%20der%20Umsatzabgabe%20auf%20der%20Emission%20von%20Schweizerfranken-Anleihen%E2%80%A6.md">641.131</a> Verordnung vom 15. März 1993 über die Aufhebung der Umsatzabgabe auf der Emission von Schweizerfranken-Anleihen ausländischer Schuldner<br>📄 <a href="641.1%20Stempelabgaben/641.153%20Verordnung%20%C3%BCber%20die%20Verzinsung%20ausstehender%20Stempelabgaben.md">641.153</a> Verordnung vom 29. November 1996 über die Verzinsung ausstehender Stempelabgaben</details> |
 | [641.2](641.2%20Mehrwertsteuer/) | Mehrwertsteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.2%20Mehrwertsteuer/641.203%20Bundesgesetz%20%C3%BCber%20die%20Anhebung%20der%20Mehrwertsteuers%C3%A4tze%20f%C3%BCr%20die%20AHV.md">641.203</a> Bundesgesetz vom 20. März 1998 über die Anhebung der Mehrwertsteuersätze für die AHV</details> |
+| [641.3](641.3%20Tabaksteuer/) | Tabaksteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.3%20Tabaksteuer/641.31%20Bundesgesetz%20%C3%BCber%20die%20Tabakbesteuerung%20%28Tabaksteuergesetz%2C%20TStG%29.md">641.31</a> Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)</details> |
 | [641.6](641.6%20Mineral%C3%B6lsteuer/) | Mineralölsteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.6%20Mineral%C3%B6lsteuer/641.611%20Mineral%C3%B6lsteuerverordnung%20%28Min%C3%B6StV%29.md">641.611</a> Mineralölsteuerverordnung vom 20. November 1996 (MinöStV)</details> |
 | [641.7](641.7%20CO2-Abgabe/) | CO<sub>2</sub>-Abgabe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.7%20CO2-Abgabe/641.71%20Bundesgesetz%20%C3%BCber%20die%20Reduktion%20der%20CO2-Emissionen%20%28CO2-Gesetz%29.md">641.71</a> Bundesgesetz vom 8. Oktober 1999 über die Reduktion der CO&lt;sub&gt;2&lt;/sub&gt;-Emissionen (CO&lt;sub&gt;2&lt;/sub&gt;-Gesetz)</details> |
 | [641.8](641.8%20Verkehrsabgaben/) | Verkehrsabgaben | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="641.8%20Verkehrsabgaben/641.81%20Bundesgesetz%20%C3%BCber%20eine%20leistungsabh%C3%A4ngige%20Schwerverkehrsabgabe%20%28Schwerverkehrsabgabegesetz%2C%20SVAG%29.md">641.81</a> Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)<br>📄 <a href="641.8%20Verkehrsabgaben/641.814.1%20Verordnung%20%C3%BCber%20den%20Einbau%20von%20Ger%C3%A4ten%20f%C3%BCr%20den%20Vollzug%20des%20Schwerverkehrsabgabegesetzes%20im%20Jahr%202000.md">641.814.1</a> Verordnung vom 23. Dezember 1999 über den Einbau von Geräten für den Vollzug des Schwerverkehrsabgabegesetzes im Jahr 2000</details> |
