@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [821](821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/) | Gesundheitspolizeiliche Massnahmen und Gesundheitsförderung | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/821.1%20Medizinalberufe/">821.1</a> Medizinalberufe (6)<br>📂 <a href="821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/821.2%20Heilmittel/">821.2</a> Heilmittel (2)<br>📂 <a href="821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/821.3%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">821.3</a> Lebensmittel und Gebrauchsgegenstände (4)<br>📂 <a href="821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/821.4%20Krankheitsbek%C3%A4mpfung/">821.4</a> Krankheitsbekämpfung (5)</details> |
-| [822](822%20Spit%C3%A4ler/) | Spitäler | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="822%20Spit%C3%A4ler/822.1%20Freiburger%20spital/">822.1</a> Freiburger spital (1)</details> |
+| [822](822%20Spit%C3%A4ler/) | Spitäler | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="822%20Spit%C3%A4ler/822.0%20Allgemeine%20Bestimmungen/">822.0</a> Allgemeine Bestimmungen (1)<br>📂 <a href="822%20Spit%C3%A4ler/822.1%20Freiburger%20spital/">822.1</a> Freiburger spital (1)</details> |
 | [823](823%20Spitalexterne%20Krankenpflege/) | Spitalexterne Krankenpflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="823%20Spitalexterne%20Krankenpflege/823.2%20Vereinbarung%20betreffend%20die%20Organisation%20der%20spitalexternen%20Krankenpflege%20im%20Kanton%20Freiburg.md">823.2</a> Vereinbarung betreffend die Organisation der spitalexternen Krankenpflege im Kanton Freiburg</details> |
