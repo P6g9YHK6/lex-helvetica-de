@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
@@ -61,6 +61,7 @@
 | [0.142.116.364](0.142.116.364%20Notenwechsel%20mit%20den%20Niederlanden%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%E2%80%A6%20%281935%29.md) | Notenwechsel vom 16. Februar 1935 zwischen der Schweiz und den Niederlanden über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im andern Staat wohnen |  | 1935-02-16 | 1935-02-16 ([AS 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
+| [0.142.116.451](0.142.116.451%20Freundschaftsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 30. August 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen (mit Schlussprotokoll) |  | 1957-12-09 | 1957-12-09 ([AS 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.117.147](0.142.117.147%20Vereinbarung%20mit%20Schweden%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 16. März 1948 zwischen der Schweiz und Schweden über die Zulassung von Stagiaires |  | 1948-03-16 | 1948-03-16 ([AS 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
