@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [312.02](312.02%20Plattformen%20f%C3%BCr%20die%20elektronische%20Kommunikation%E2%80%A6/) | Plattformen für die elektronische Kommunikation&nbsp;in&nbsp;der&nbsp;Justiz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="312.02%20Plattformen%20f%C3%BCr%20die%20elektronische%20Kommunikation%E2%80%A6/312.025%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Bundesstrafrechtspflege.md">312.025</a> Verordnung vom 22. Oktober 2003 über die Kosten der Bundesstrafrechtspflege</details> |
 
 ## Erlasse
 
