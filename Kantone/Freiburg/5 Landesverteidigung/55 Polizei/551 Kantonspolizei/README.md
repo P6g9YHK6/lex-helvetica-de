@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 2002-01-01 ([FR BL/AGS 1999 f 314 / d 319](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10153/pdf_file)) |
+| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [551.13](551.13%20Verordnung%20%C3%BCber%20das%20Vorr%C3%BCcken%20und%20die%20Bef%C3%B6rderung%20der%20Beamtinnen%20und%20Beamten%20der%20Kantonspolizei.md) | Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [551.21](551.21%20Dekret%20%C3%BCber%20den%20Bestand%20der%20Kantonspolizei.md) | Dekret über den Bestand der Kantonspolizei |  | 1996-07-01 | 2000-03-28 |
 | [551.23](551.23%20Verordnung%20%C3%BCber%20die%20Hilfspolizistinnen%20und%20Hilfspolizisten%20der%20Kantonspolizei.md) | Verordnung über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei |  | 1996-07-01 | 1996-07-01 |
