@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Erlasse
 
@@ -52,5 +52,6 @@
 | [731.150.164](731.150.164%20Bebauungsplan%20164%20-%20Basel%20Areal%20Dornacherstrasse%20324%20%28Feldschl%C3%B6sschen-Areal%2C%20neu%20%E2%80%A6%20%28BP%20164%29.md) | Bebauungsplan 164: Basel Areal Dornacherstrasse 324 (Feldschlösschen-Areal, neu: «Falkensteinerpark») / Falkensteinerstrasse / Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse | BP 164 | 2002-07-28 | 2002-07-28 |
 | [731.150.167](731.150.167%20Bebauungsplan%20167%20-%20Basel%20Liegenschaft%20Dufourstrasse%2036%20%28Ecke%20Dufourstrasse-Brunng%C3%A4sslein%2C%20BP%20167%29.md) | Bebauungsplan 167: Basel Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein) | BP 167 | 2004-09-09 | 2004-09-09 |
 | [731.150.168](731.150.168%20Bebauungsplan%20168%20-%20Basel%20Areal%20%C2%ABGrosspeter%C2%BB-Grosspeterstrasse-M%C3%BCnchensteinerstrasse-St.%E2%80%A6%20%28BP%20168%29.md) | Bebauungsplan 168: Basel Areal «Grosspeter» / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring | BP 168 | 2004-12-05 | 2004-12-05 |
+| [731.150.169](731.150.169%20Bebauungsplan%20169%20-%20Basel%20St.%20Jakobs-Turm%20und%20Stadion-Garage-Birsstrasse-St.%E2%80%A6%20%28BP%20169%29.md) | Bebauungsplan 169: Basel St. Jakobs-Turm und Stadion-Garage / Birsstrasse / St. Jakobs-Strasse / Stadion | BP 169 | 2005-01-23 | 2005-01-23 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
