@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [292.100](292.100%20Notariatsgesetz%20%28Notariatsgesetz%2C%20NotG%29.md) | Notariatsgesetz | Notariatsgesetz, NotG | 1978-04-04 | 1978-04-04 |
 | [292.600](292.600%20Verordnung%20betreffend%20die%20Erhebung%20einer%20Spruchgeb%C3%BChr%20bei%20Entscheidungen%E2%80%A6.md) | Verordnung betreffend die Erhebung einer Spruchgebühr bei Entscheidungen über Notariatskostenrechnungen |  | 1964-07-06 | 1964-07-06 |
+| [292.900](292.900%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Notariatskandidaten.md) | Reglement über die Prüfung der Notariatskandidaten |  | 1991-02-24 | 1991-02-24 |
