@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
+| [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
 | [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
 | [904](904%20Dekret%20betreffend%20die%20Ausf%C3%BChrung%20des%202.%20Teils%20des%20Bundesgesetzes%20%C3%BCber%20die%20Entschuldung%E2%80%A6.md) | Dekret betreffend die Ausführung des 2. Teils des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 und der dazu gehörigen Verordnung des Bundesrates vom 16. November 1945 |  | 1948-01-01 | 1948-01-01 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
