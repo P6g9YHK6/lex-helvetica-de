@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [741.41](741.41%20Verordnung%20%C3%BCber%20die%20technischen%20Anforderungen%20an%20Strassenfahrzeuge%20%28VTS%29.md) | Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS) | VTS | 1995-10-01 | 2000-10-01 ([AS 2000 2290](https://fedlex.data.admin.ch/eli/oc/2000/362)) |
 | [741.412](741.412%20Verordnung%20%C3%BCber%20technische%20Anforderungen%20an%20Transportmotorwagen%20und%20deren%20Anh%C3%A4nger%20%28TAFV%201%29.md) | Verordnung vom 19. Juni 1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1) | TAFV 1 | 1995-10-01 | 2000-10-15 ([AS 2000 2389](https://fedlex.data.admin.ch/eli/oc/2000/381)) |
+| [741.413](741.413%20Verordnung%20%C3%BCber%20technische%20Anforderungen%20an%20landwirtschaftliche%20Traktoren%20und%20deren%20Anh%C3%A4nger%20%28TAFV%202%29.md) | Verordnung vom 19. Juni 1995 über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger (TAFV 2) | TAFV 2 | 1995-10-01 | 2000-10-15 ([AS 2000 2398](https://fedlex.data.admin.ch/eli/oc/2000/382)) |
 | [741.435.4](741.435.4%20Verordnung%20%C3%BCber%20die%20Abgasemissionen%20von%20Motorfahrr%C3%A4dern%20%28FAV%204%29.md) | Verordnung vom 22. Oktober 1986 über die Abgasemissionen von Motorfahrrädern (FAV 4) | FAV 4 | 1986-11-15 | 1998-01-01 ([AS 1998 1796](https://fedlex.data.admin.ch/eli/oc/1998/1796_1796_1796)) |
