@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [411.0](411.0%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411.0%20Allgemeine%20Bestimmungen/411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md">411.0.1</a> Gesetz über die obligatorische Schule</details> |
 | [411.2](411.2%20Primarschule/) | Primarschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="411.2%20Primarschule/411.21%20Allgemeiner%20Schulbetrieb/">411.21</a> Allgemeiner Schulbetrieb (2)</details> |
