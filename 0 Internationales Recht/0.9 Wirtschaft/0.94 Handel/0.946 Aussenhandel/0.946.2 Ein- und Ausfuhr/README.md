@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [0.946.292.271](0.946.292.271%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281963%29.md) | Abkommen vom 28. Januar 1963 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Kamerun |  | 1964-04-06 | 1964-04-06 ([AS 1964 403](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.292.451.1](0.946.292.451.1%20Zusatz-Handelsabkommen%20mit%20Chile%20%28mit%20Briefwechsel%29.md) | Zusatz-Handelsabkommen vom 17. Juni 1955 zwischen der Schweiz und Chile (mit Briefwechsel) |  | 1955-07-01 | 1955-07-01 ([AS 1955 687](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
+| [0.946.292.721](0.946.292.721%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville |  | 1964-07-11 | 1964-07-11 ([AS 1964 634](https://fedlex.data.admin.ch/eli/oc/1964/634_635_641)) |
 | [0.946.292.891](0.946.292.891%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 26. Juni 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Elfenbeinküste |  | 1962-12-18 | 1962-12-18 ([AS 1963 270](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Zahlungsabkommen%20zwischen%20der%20Schweizerischen%20Regierung%20und%20der%20K%C3%B6niglich%E2%80%A6%20%28mit%20Prot.%20und%20Annex%20I%2C%20II%29.md) | Zahlungsabkommen vom 6. April 1950 zwischen der Schweizerischen Regierung und der Königlich Ägyptischen Regierung (mit Prot. und Annex I, II) |  | 1950-04-01 | 1954-06-02 ([AS 1954 671](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
