@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [870.2](870.2%20Vereinbarung%20%C3%BCber%20einen%20Baubeitrag%20an%20das%20Therapie-%20und%20Bildungszentrum%20Lehn.md) | Vereinbarung über einen Baubeitrag an das Therapie- und Bildungszentrum Lehn |  | 1994-06-10 | 1994-06-10 ([OW OGS 1995, 020 - LB XXIII, 058](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1417/pdf_file)) |
 | [870.21](870.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20einen%20Baubeitrag%20an%20das%20Therapie%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Baubeitrag an das Therapie- und Bildungszentrum Lehn |  | 1994-06-10 | 1994-06-10 |
 | [870.31](870.31%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20einen%20Betriebsbeitrag%20an%20Pro%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Betriebsbeitrag an Pro Senectute |  | 1994-12-22 | 1994-12-22 ([OW OGS 1995, 053 - LB XXIII, 307](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1450/pdf_file)) |
+| [870.41](870.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20einen%20Betriebsbeitrag%20an%20Pro%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Betriebsbeitrag an Pro Infirmis |  | 1994-12-22 | 1994-12-22 ([OW OGS 1995, 054 - LB XXIII, 308](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1451/pdf_file)) |
 | [870.511](870.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung.md) | Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung |  | 1985-01-01 | 1985-01-01 |
