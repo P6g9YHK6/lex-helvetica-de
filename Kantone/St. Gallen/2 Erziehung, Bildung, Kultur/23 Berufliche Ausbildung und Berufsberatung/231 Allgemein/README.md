@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [231.111.5](231.111.5%20Beschluss%20des%20Erziehungsdepartementes%20%C3%BCber%20die%20Mindestbeitr%C3%A4ge%20f%C3%BCr%20die%20Unfallversicherung%E2%80%A6.md) | Beschluss des Erziehungsdepartementes über die Mindestbeiträge für die Unfallversicherung der Lehrlinge |  | 1977-05-01 | 1977-05-01 |
+| [231.125](231.125%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Pr%C3%BCfung%20von%20Lehrmeisterinnen%20in%20der%20allgemeinen%E2%80%A6.md) | Vereinbarung über die Ausbildung und die Prüfung von Lehrmeisterinnen in der allgemeinen Haushaltlehre |  | 1980-01-01 | 1980-01-01 |
 | [231.5](231.5%20Statut%20des%20Otto-Weber-Fondes.md) | Statut des Otto-Weber-Fondes |  | 1967-07-22 | 1967-07-22 |
 | [231.51](231.51%20Reglement%20f%C3%BCr%20die%20Erteilung%20von%20Stipendien%20aus%20dem%20Otto-Weber-Fond.md) | Reglement für die Erteilung von Stipendien aus dem Otto-Weber-Fond |  | 1973-04-01 | 1973-04-01 |
