@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [427.100](427.100%20Verordnung%20%C3%BCber%20die%20Berufsschulen%20im%20Gesundheitswesen%20%28BZG%29.md) | Verordnung über die Berufsschulen im Gesundheitswesen | BZG | 1996-01-01 | 1996-01-01 |
 | [427.120](427.120%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%20betreffend%20die%20berufliche%E2%80%A6.md) | Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals |  | 1976-05-20 | 1976-05-20 |
+| [427.610](427.610%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20berufliche%20Ausbildung%20der%20Molkeristen.md) | Beschluss des Regierungsrates betreffend die berufliche Ausbildung der Molkeristen |  | 1998-01-01 | 1998-01-01 |
+| [427.620](427.620%20Beschluss%20des%20Regierungsrates%20betreffend%20Beaufsichtigung%20der%20Lehrverh%C3%A4ltnisse%20im%20Molkeristengewerbe.md) | Beschluss des Regierungsrates betreffend Beaufsichtigung der Lehrverhältnisse im Molkeristengewerbe |  | 1998-01-01 | 1998-01-01 |
