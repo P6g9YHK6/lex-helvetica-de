@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [350.035](350.035%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1996-08-06 | 1996-08-06 |
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20das%20Strafregister%20und%20die%20Leumundszeugnisse.md) | Verordnung über das Strafregister und die Leumundszeugnisse |  | 1992-09-01 | 1992-09-01 |
 | [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 1995-02-28 |
