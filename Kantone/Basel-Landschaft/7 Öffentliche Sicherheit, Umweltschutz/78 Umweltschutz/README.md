@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2004-01-01 |
 | [781.11](781.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Vollzug%20der%20L%C3%A4rmschutz-Gesetzgebung.md) | Verordnung über die Gebühren für den Vollzug der Lärmschutz-Gesetzgebung |  | 1998-04-01 | 1998-04-01 |
 | [782.2](782.2%20Dekret%20%C3%BCber%20den%20Generellen%20Entw%C3%A4sserungsplan%20%28GEP%29.md) | Dekret über den Generellen Entwässerungsplan | GEP | 1997-01-01 | 1997-01-01 |
 | [783.21](783.21%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20des%20basellandschaftlichen%20Gebietes%20von%20Olsberg%2C%20Gemeinde%E2%80%A6.md) | Vertrag über die Ableitung der Abwässer des basellandschaftlichen Gebietes von Olsberg, Gemeinde Arisdorf, in die Abwasserreinigungsanlage Olsberg AG |  | 1971-12-17 | 1971-12-17 |
