@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Allgemeines/">731</a> Allgemeines (1)<br>📂 <a href="73%20%C3%96ffentliche%20Werke/732%20Verkehrswege/">732</a> Verkehrswege (3)</details> |
 | [74](74%20Energie/) | Energie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Energie/741%20Allgemeines/">741</a> Allgemeines (1)<br>📂 <a href="74%20Energie/742%20Elektrizit%C3%A4t/">742</a> Elektrizität (1)</details> |
 | [75](75%20Wasser/) | Wasser | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wasser/751%20Wasserbau/">751</a> Wasserbau (2)<br>📂 <a href="75%20Wasser/752%20Wasserwirtschaft/">752</a> Wasserwirtschaft (2)</details> |
-| [76](76%20Verkehr/) | Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/761%20Strassenverkehr/">761</a> Strassenverkehr (1)<br>📂 <a href="76%20Verkehr/763%20Seilbahnen%20und%20Skilifte/">763</a> Seilbahnen und Skilifte (2)<br>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (5)</details> |
+| [76](76%20Verkehr/) | Verkehr | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/761%20Strassenverkehr/">761</a> Strassenverkehr (1)<br>📂 <a href="76%20Verkehr/762%20%C3%96ffentlicher%20Verkehr/">762</a> Öffentlicher Verkehr (1)<br>📂 <a href="76%20Verkehr/763%20Seilbahnen%20und%20Skilifte/">763</a> Seilbahnen und Skilifte (2)<br>📂 <a href="76%20Verkehr/767%20Schifffahrt/">767</a> Schifffahrt (5)</details> |
