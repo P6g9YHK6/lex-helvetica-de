@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [811](811%20Sanit%C3%A4tswesen/) | Sanitätswesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Sanit%C3%A4tswesen/811.1%20Organisation%20des%20Sanit%C3%A4tswesens/">811.1</a> Organisation des Sanitätswesens (1)<br>📂 <a href="811%20Sanit%C3%A4tswesen/811.2%20Medizinalpersonen%2C%20Psychotherapeuten%E2%80%A6/">811.2</a> Medizinalpersonen, Psychotherapeuten und Psychotherapeutinnen, Heilpraktiker und Heilpraktikerinnen (1)<br>📂 <a href="811%20Sanit%C3%A4tswesen/811.4%20Andere%20Berufe%20der%20Gesundheitspflege/">811.4</a> Andere Berufe der Gesundheitspflege (3)</details> |
-| [812](812%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Umweltschutz/812.7%20Strahlenschutz/">812.7</a> Strahlenschutz (1)</details> |
+| [812](812%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Umweltschutz/812.4%20Schutz%20vor%20Luftverunreinigung/">812.4</a> Schutz vor Luftverunreinigung (1)<br>📂 <a href="812%20Umweltschutz/812.7%20Strahlenschutz/">812.7</a> Strahlenschutz (1)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/) | Heilmittel, Betäubungsmittel, Gifte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.1%20Heilmittel/">813.1</a> Heilmittel (3)</details> |
 | [817](817%20Spitalwesen/) | Spitalwesen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="817%20Spitalwesen/817.1%20Kantonales%20Spital/">817.1</a> Kantonales Spital (2)<br>📂 <a href="817%20Spitalwesen/817.2%20Interkantonale%20Vertr%C3%A4ge%20%C3%BCber%20Spitalleistungen/">817.2</a> Interkantonale Verträge über Spitalleistungen (2)<br>📂 <a href="817%20Spitalwesen/817.4%20Vereinbarungen%20mit%20Stiftungen/">817.4</a> Vereinbarungen mit Stiftungen (6)<br>📄 <a href="817%20Spitalwesen/817.315%20Freibettenreglement.md">817.315</a> Freibettenreglement<br>📄 <a href="817%20Spitalwesen/817.325%20Reglement%20f%C3%BCr%20den%20Freibetten-Fonds%20der%20kantonalen%20Psychiatrischen%20Klinik.md">817.325</a> Reglement für den Freibetten-Fonds der kantonalen Psychiatrischen Klinik</details> |
