@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Fischerei/) | Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Fischerei/722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md">722</a> Konkordat betreffend den Fischfang im Hallwyler-See<br>📄 <a href="1%20Fischerei/723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md">723</a> Konkordat über die Fischerei im Zugersee<br>📄 <a href="1%20Fischerei/911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md">911</a> Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts<br>📄 <a href="1%20Fischerei/985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md">985</a> Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962<br>📄 <a href="1%20Fischerei/724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md">724a</a> Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee</details> |
+| [2](2%20Jagd%20und%20Tierschutz/) | Jagd und Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="2%20Jagd%20und%20Tierschutz/727%20Verordnung%20%C3%BCber%20die%20Absch%C3%A4tzung%20von%20Wildschaden.md">727</a> Verordnung über die Abschätzung von Wildschaden</details> |
 
 ## Erlasse
 
