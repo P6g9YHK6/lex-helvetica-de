@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [242](242%20Gesetz%20%C3%BCber%20das%20Notariatswesen%20%28Notariatsgesetz%29.md) | Gesetz über das Notariatswesen | Notariatsgesetz | 1999-07-01 | 1999-07-01 |
+| [242.1](242.1%20Verordnung%20des%20Obergerichts%20%C3%BCber%20den%20Erwerb%20des%20Wahlf%C3%A4higkeitszeugnisses%E2%80%A6%20%28Notariatspr%C3%BCfungsverordnung%29.md) | Verordnung des Obergerichts über den Erwerb des Wahlfähigkeitszeugnisses für Notarinnen und Notare | Notariatsprüfungsverordnung | 2004-01-01 | 2004-01-01 |
 | [242.15](242.15%20Verordnung%20%C3%BCber%20die%20Voraussetzungen%20der%20Erteilung%20der%20erweiterten%20Befugnisse%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Verordnung über die Voraussetzungen der Erteilung der erweiterten Befugnisse an Beamte und Angestellte der Notariate sowie die Durchführung der Fachprüfungen | Weiterbildungsverordnung | 1992-01-01 | 1992-01-01 |
 | [242.2](242.2%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Notariate%20%28Notariatsverordnung%29.md) | Verordnung des Obergerichtes über die Geschäftsführung der Notariate | Notariatsverordnung | 1992-06-24 | 1992-06-24 |
 | [242.25](242.25%20Verordnung%20%C3%BCber%20die%20Notariatsverwaltung%20%28Notariatsverwaltungsverordnung%29.md) | Verordnung über die Notariatsverwaltung | Notariatsverwaltungsverordnung | 2001-01-01 | 2001-01-01 |
