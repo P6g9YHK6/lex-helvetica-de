@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [595](595%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20Kulturdenkm%C3%A4ler%20%28DSchG%29.md) | Gesetz über den Schutz der Kulturdenkmäler | DSchG | 2003-07-01 | 2003-07-01 |
 | [597](597%20Reglement%20f%C3%BCr%20das%20Historische%20Museum%20Luzern%20%28Museumsreglement%29.md) | Reglement für das Historische Museum Luzern | Museumsreglement | 2000-01-01 | 2000-01-01 |
+| [598](598%20Verordnung%20%C3%BCber%20die%20Kulturf%C3%B6rderungskommission%20%28Kulturf%C3%B6rderungsverordnung%29.md) | Verordnung über die Kulturförderungskommission | Kulturförderungsverordnung | 2003-07-01 | 2003-07-01 |
