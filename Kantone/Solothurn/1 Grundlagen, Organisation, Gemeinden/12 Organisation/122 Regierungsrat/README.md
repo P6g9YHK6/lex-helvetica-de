@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [122.1](122.1%20Gesch%C3%A4ftsf%C3%BChrung/) | Geschäftsführung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.1%20Gesch%C3%A4ftsf%C3%BChrung/122.151%20Gesetz%20%C3%BCber%20Massnahmen%20f%C3%BCr%20den%20Fall%20von%20Katastrophen%20und%20kriegerischen%20Ereignissen%20%28Katastrophengesetz%29.md">122.151</a> Gesetz über Massnahmen für den Fall von Katastrophen und kriegerischen Ereignissen<br>📄 <a href="122.1%20Gesch%C3%A4ftsf%C3%BChrung/122.152%20Verordnung%20zum%20Katastrophengesetz.md">122.152</a> Verordnung zum Katastrophengesetz</details> |
+| [122.2](122.2%20Departemente/) | Departemente | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.2%20Departemente/122.217%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Entscheidkompetenzen.md">122.217</a> Verordnung über die Delegation von Entscheidkompetenzen</details> |
 | [122.5](122.5%20Staatskanzlei/) | Staatskanzlei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.5%20Staatskanzlei/122.551%20Beglaubigung%20von%20Warenursprungszeugnissen%20der%20Solothurnischen%20Handelskammer%20durch%20die%20Staatskanzlei.md">122.551</a> Beglaubigung von Warenursprungszeugnissen der Solothurnischen Handelskammer durch die Staatskanzlei<br>📄 <a href="122.5%20Staatskanzlei/122.582%20Weisungen%20%C3%BCber%20die%20Schriftgutverwaltung.md">122.582</a> Weisungen über die Schriftgutverwaltung</details> |
