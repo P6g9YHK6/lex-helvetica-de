@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.5](704.5%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20beschwerdeberechtigten%20Fachorganisationen%20f%C3%BCr%20Fuss%E2%80%A6.md) | Verordnung vom 16. April 1993 über die Bezeichnung der beschwerdeberechtigten Fachorganisationen für Fuss- und Wanderwege |  | 1993-07-01 | 1993-07-01 ([AS 1993 1702](https://fedlex.data.admin.ch/eli/oc/1993/1702_1702_1702)) |
