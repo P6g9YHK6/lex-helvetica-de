@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,3 @@
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Verordnung%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Technik.md) | Verordnung vom 15. März 2001 über Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik |  | 2001-04-01 | 2001-04-01 ([AS 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
-| [412.191.04](412.191.04%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat vom 5. Februar 1999 betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-12-24 | 2002-12-24 ([AS 2002 4176](https://fedlex.data.admin.ch/eli/oc/2002/675)) |
