@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [187.21](187.21%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [187.222](187.222%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Fortbildung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Fortbildung und Studienurlaube |  | 2001-01-01 | 2001-01-01 |
 | [187.225](187.225%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pfarramtsstellvertretung.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Pfarramtsstellvertretung |  | 2003-07-01 | 2003-07-01 |
 | [187.23](187.23%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verbindung%20von%20Kirche%20und%20Mission.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Verbindung von Kirche und Mission |  | 1975-12-01 | 1975-12-01 |
