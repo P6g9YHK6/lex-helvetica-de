@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [0.632.293.361](0.632.293.361%20Zollabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281961%29.md) | Zollabkommen vom 20. November 1961 mit den Vereinigten Staaten von Amerika |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Liste%20der%20Konzessionen%2C%20welche%20die%20Schweizerische%20Eidgenossenschaft%20den%20Vereinigten%20Staaten%E2%80%A6%20%281961%29.md) | Liste der Konzessionen, welche die Schweizerische Eidgenossenschaft den Vereinigten Staaten von Amerika einräumt |  | 1963-01-01 | 1963-01-01 ([AS 1962 1641](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Liste%20der%20Konzessionen%2C%20welche%20die%20Vereinigten%20Staaten%20von%20Amerika%20der%20Schweiz%20einr%C3%A4umen%20%281961%29.md) | Liste der Konzessionen, welche die Vereinigten Staaten von Amerika der Schweiz einräumen |  | 1963-01-01 | 1963-01-01 ([AS 1962 1647](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
+| [0.632.293.362](0.632.293.362%20Vereinbarung%20mit%20den%20Vereinigten%20Staaten%20betreffend%20K%C3%A4se%20%281979%29.md) | Vereinbarung vom 12. April 1979 zwischen der Schweiz und den Vereinigten Staaten betreffend Käse (mit Anhängen) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.293.362.1](0.632.293.362.1%20Briefwechsel%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281979%29.md) | Briefwechsel vom 12. April 1979 zwischen der Schweiz und den Vereinigten Staaten von Amerika |  | 1979-04-12 | 1979-04-12 ([AS 1979 2599](https://fedlex.data.admin.ch/eli/oc/1979/2599_2604_2604)) |
 | [0.632.293.451](0.632.293.451%20Zusatzvereinbarung%20zum%20Handelsabkommen%20mit%20Finnland%20%281958%29.md) | Zusatzvereinbarung vom 14. November 1958 zum Handelsabkommen vom 24. Juni 1927 zwischen der Schweiz und Finnland |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.451.1](0.632.293.451.1%20Liste%20der%20Konzessionen%2C%20die%20Finnland%20der%20Schweiz%20gew%C3%A4hrt%20%281958%29.md) | Liste der Konzessionen, die Finnland der Schweiz gewährt |  | 1960-01-01 | 1960-01-01 ([AS 1959 1912](https://fedlex.data.admin.ch/eli/oc/1959/1912_1974_1989)) |
