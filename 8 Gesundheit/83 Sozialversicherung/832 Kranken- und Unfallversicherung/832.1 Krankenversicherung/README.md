@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2002-01-01 ([AS 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [832.10](832.10%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVG%29.md) | Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG) | KVG | 1996-01-01 | 2002-06-01 ([AS 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [832.102](832.102%20Verordnung%20%C3%BCber%20die%20Krankenversicherung%20%28KVV%29.md) | Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV) | KVV | 1996-01-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [832.102.4](832.102.4%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20Programmen%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie |  | 1999-07-01 | 1999-07-01 ([AS 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
 | [832.112.1](832.112.1%20Verordnung%20%C3%BCber%20den%20Risikoausgleich%20in%20der%20Krankenversicherung%20%28VORA%29.md) | Verordnung vom 12. April 1995 über den Risikoausgleich in der Krankenversicherung (VORA) | VORA | 1996-01-01 | 2001-01-01 ([AS 2001 140](https://fedlex.data.admin.ch/eli/oc/2001/32)) |
