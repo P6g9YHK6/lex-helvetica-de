@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
@@ -65,5 +65,6 @@
 | [0.192.122.971](0.192.122.971%20Abkommen%20%C3%BCber%20die%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%28mit%20Grundgesetz%20und%20Statuten%20der%20Bank%29.md) | Abkommen vom 20. Januar 1930 über die Bank für Internationalen Zahlungsausgleich (mit Grundgesetz und Statuten der Bank) |  | 1930-02-26 | 1969-12-10 ([AS 1970 463](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.971.4](0.192.122.971.4%20Briefwechsel%20mit%20der%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%C3%BCber%20den%20Status%E2%80%A6%20%28AHV-IV-EO%20und%20ALV%29.md) | Briefwechsel vom 26. Oktober/12. Dezember 1994 zwischen der Schweizerischen Eidgenossenschaft und der Bank für Internationalen Zahlungsausgleich über den Status der internationalen Beamten schweizerischer Nationalität hinsichtlich der schweizerischen Sozialversicherungen (AHV/IV/EO und ALV) |  | 1996-07-03 | 1996-07-03 ([AS 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
 | [0.192.122.972.11](0.192.122.972.11%20Abkommen%20mit%20dem%20Centre%20Sud%20zur%20Festlegung%20des%20rechtlichen%20Statuts%20des%20Centre%20in%20der%20Schweiz%20%281997%29.md) | Abkommen vom 20. März 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Centre Sud zur Festlegung des rechtlichen Statuts des Centre in der Schweiz |  | 1997-03-20 | 1997-03-20 ([AS 2001 2594](https://fedlex.data.admin.ch/eli/oc/2001/390)) |
+| [0.192.122.972.111](0.192.122.972.111%20Briefwechsel%20mit%20dem%20Centre%20Sud%20%C3%BCber%20den%20Status%20der%20internationalen%20Beamten%E2%80%A6%20%28AHV-IV-EO%20und%20ALV%29.md) | Briefwechsel vom 20. März 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Centre Sud über den Status der internationalen Beamten schweizerischer Nationalität hinsichtlich der schweizerischen Sozialversicherungen (AHV/IV/EO und ALV) |  | 1997-03-20 | 1997-03-20 ([AS 2001 2606](https://fedlex.data.admin.ch/eli/oc/2001/391)) |
 | [0.192.122.974](0.192.122.974%20Vereinbarung%20%C3%BCber%20die%20rechtliche%20Stellung%20der%20Europ%C3%A4ischen%20Investitionsbank%20in%20der%20Schweiz%20%281972%29.md) | Vereinbarung vom 24. März 1972 über die rechtliche Stellung der Europäischen Investitionsbank in der Schweiz |  | 1971-08-01 | 1974-07-01 ([AS 1972 2764](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
 | [0.192.122.975](0.192.122.975%20Briefwechsel%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Politischen%20Departement%20und%20der%20Asiatischen%E2%80%A6%20%281971%29.md) | Briefwechsel vom 23. Juli/11. August 1971 zwischen dem Eidgenössischen Politischen Departement und der Asiatischen Entwicklungsbank über das Büro der Bank in Zürich und die darin tätigen Mitarbeiter der Bank |  | 1971-08-11 | 1971-08-11 ([AS 1971 1360](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
