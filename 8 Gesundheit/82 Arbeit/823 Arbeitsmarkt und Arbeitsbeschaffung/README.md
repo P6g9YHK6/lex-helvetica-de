@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [823.1](823.1%20Arbeitsvermittlung/) | Arbeitsvermittlung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="823.1%20Arbeitsvermittlung/823.114%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20die%20Arbeitsvermittlung%20und%20Arbeitsmarktstatistik%20%28V-AVAM%29.md">823.114</a> Verordnung vom 14. Dezember 1992 über das Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (V-AVAM)</details> |
+| [823.1](823.1%20Arbeitsvermittlung/) | Arbeitsvermittlung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="823.1%20Arbeitsvermittlung/823.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih%20%28Arbeitsvermittlungsgesetz%2C%20AVG%29.md">823.11</a> Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih  (Arbeitsvermittlungsgesetz, AVG)<br>📄 <a href="823.1%20Arbeitsvermittlung/823.114%20Verordnung%20%C3%BCber%20das%20Informationssystem%20f%C3%BCr%20die%20Arbeitsvermittlung%20und%20Arbeitsmarktstatistik%20%28V-AVAM%29.md">823.114</a> Verordnung vom 14. Dezember 1992 über das Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik (V-AVAM)</details> |
 | [823.2](823.2%20Ausl%C3%A4ndische%20Arbeitnehmerinnen%20und%20Arbeitnehmer/) | Ausländische Arbeitnehmerinnen und Arbeitnehmer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="823.2%20Ausl%C3%A4ndische%20Arbeitnehmerinnen%20und%20Arbeitnehmer/823.21%20Verordnung%20%C3%BCber%20die%20Begrenzung%20der%20Zahl%20der%20Ausl%C3%A4nder%20%28BVO%29.md">823.21</a> Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)</details> |
 
 ## Erlasse
