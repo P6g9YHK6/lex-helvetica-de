@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [510.11](510.11%20Nationale%20Alarmzentrale/) | Nationale Alarmzentrale | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="510.11%20Nationale%20Alarmzentrale/510.110%20Verordnung%20%C3%BCber%20den%20Stab%20Bundesrat%20Nationale%20Alarmzentrale.md">510.110</a> Verordnung vom 27. November 2000 über den Stab Bundesrat Nationale Alarmzentrale</details> |
 
 ## Erlasse
 
