@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [143.1](143.1%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.22](143.22%20Arbeitszeitverordnung.md) | Arbeitszeitverordnung |  | 1997-07-01 | 1997-07-01 |
+| [143.41](143.41%20Regierungsbeschluss%20%C3%BCber%20die%20Anpassung%20der%20Besoldung%20der%20Mittelschul-Lehrkr%C3%A4fte%20und%20der%20Dozierenden%E2%80%A6.md) | Regierungsbeschluss über die Anpassung der Besoldung der Mittelschul-Lehrkräfte und der Dozierenden der Pädagogischen Hochschule auf das Jahr 2004 |  | 2004-01-01 | 2004-01-01 |
 | [143.7](143.7%20Verordnung%20%C3%BCber%20die%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal%20%28VVK%29.md) | Verordnung über die Versicherungskasse für das Staatspersonal | VVK | 2003-01-01 | 2003-01-01 |
 | [143.71](143.71%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20Rentenbez%C3%BCger%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal |  | 1994-01-01 | 1994-01-01 |
 | [143.73](143.73%20Regierungsbeschluss%20%C3%BCber%20den%20Koordinationsabzug%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Regierungsbeschluss über den Koordinationsabzug der Versicherungskasse für das Staatspersonal |  | 2001-01-01 | 2001-01-01 |
