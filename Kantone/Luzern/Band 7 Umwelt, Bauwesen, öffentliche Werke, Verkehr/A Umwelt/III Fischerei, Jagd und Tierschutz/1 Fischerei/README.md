@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
+| [801](801%20Verordnung%20%C3%BCber%20den%20Gesch%C3%A4ftskreis%20des%20Sanit%C3%A4tsrates%20und%20des%20Kantonsarztes.md) | Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes |  | 1982-01-01 | 1982-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
 | [985](985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962 |  | 1971-03-30 | 1971-03-30 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 1976-10-15 |
