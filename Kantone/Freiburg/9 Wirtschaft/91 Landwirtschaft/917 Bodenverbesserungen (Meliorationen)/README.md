@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [917.1](917.1%20Gesetz%20%C3%BCber%20die%20Bodenverbesserungen%20%28BVG%29.md) | Gesetz über die Bodenverbesserungen | BVG | 1991-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 449 / d 452](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10117/pdf_file)) |
+| [917.11](917.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Bodenverbesserungen.md) | Ausführungsreglement zum Gesetz über die Bodenverbesserungen |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 294 / d 294](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10353/pdf_file)) |
