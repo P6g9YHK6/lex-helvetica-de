@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [854.332](854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-01 | 1937-01-01 |
 | [854.350](854.350%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Fischerei%20im%20Z%C3%BCrichsee%2C%20Linthkanal%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Übereinkunft über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
 | [854.351](854.351%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
+| [854.351.2](854.351.2%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Linthkanal.md) | Ausführungsbestimmungen über die Fischerei im Linthkanal |  | 1995-01-01 | 1995-01-01 |
+| [854.351.3](854.351.3%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischerei%20im%20Z%C3%BCrichsee%20und%20Obersee.md) | Ausführungsbestimmungen über die Fischerei im Zürichsee und Obersee |  | 1995-01-01 | 1995-01-01 |
 | [854.352](854.352%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Fischzuchtanstalt%20Weesen.md) | Grossratsbeschluss über den Neubau der Fischzuchtanstalt Weesen |  | 1993-06-17 | 1993-06-17 |
 | [854.371](854.371%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Schwebnetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee |  | 1961-12-08 | 1961-12-08 |
 | [854.372](854.372%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Walensee.md) | Vereinbarung über die Ausübung der Fischerei im Walensee |  | 1981-03-12 | 1981-03-12 |

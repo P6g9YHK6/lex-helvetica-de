@@ -1,0 +1,11 @@
+# 📂 SG 383: Kantonshilfskasse
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [383.1](383.1%20Gesetz%20%C3%BCber%20die%20Kantonshilfskasse%20f%C3%BCr%20nichtversicherbare%20Elementarsch%C3%A4den.md) | Gesetz über die Kantonshilfskasse für nichtversicherbare Elementarschäden |  | 1995-01-01 | 1995-01-01 |
