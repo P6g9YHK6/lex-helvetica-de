@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [946.202.1](946.202.1%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Ein-%20und%20Durchfuhr%20zivil%20und%20milit%C3%A4risch%E2%80%A6%20%28G%C3%BCterkontrollverordnung%2C%20GKV%29.md) | Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV) | GKV | 1997-10-01 | 2000-01-01 ([AS 1999 3148](https://fedlex.data.admin.ch/eli/oc/1999/483)) |
+| [946.203](946.203%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20den%20Taliban%20%28Afghanistan%29.md) | Verordnung über Massnahmen gegenüber den Taliban (Afghanistan) | Afghanistan | 2000-10-03 | 2000-10-03 ([AS 2000 2642](https://fedlex.data.admin.ch/eli/oc/2000/429)) |
 | [946.208](946.208%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 12. Januar 1994 über Massnahmen gegenüber Libyen |  | 1994-01-13 | 1999-04-08 ([AS 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
 | [946.209](946.209%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Sierra%20Leone.md) | Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone |  | 1997-12-16 | 2000-09-01 ([AS 2000 2120](https://fedlex.data.admin.ch/eli/oc/2000/323)) |
