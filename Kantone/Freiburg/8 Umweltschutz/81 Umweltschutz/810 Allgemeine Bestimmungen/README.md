@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [810.13](810.13%20Chemikalienverordnung%20%28KChemV%29.md) | Chemikalienverordnung | KChemV | 1990-05-01 | 1990-05-01 |
+| [810.13](810.13%20Chemikalienverordnung%20%28KChemV%29.md) | Chemikalienverordnung | KChemV | 1990-05-01 | 1992-01-01 |
