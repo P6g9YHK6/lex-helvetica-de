@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [780.1](780.1%20Mobilit%C3%A4tsgesetz%20%28MobG%29.md) | Mobilitätsgesetz | MobG | 1996-07-01 | 2002-01-01 |
-| [780.11](780.11%20Mobilit%C3%A4tsreglement%20%28MobR%29.md) | Mobilitätsreglement | MobR | 1997-01-01 | 2000-01-01 |
+| [780.11](780.11%20Mobilit%C3%A4tsreglement%20%28MobR%29.md) | Mobilitätsreglement | MobR | 1997-01-01 | 2002-03-01 ([FR 2002_024](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1435/pdf_file)) |
