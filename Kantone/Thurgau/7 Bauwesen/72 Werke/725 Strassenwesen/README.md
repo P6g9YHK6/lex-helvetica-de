@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [725.16](725.16%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung des Regierungsrates über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1973-11-01 | 1973-11-01 |
 | [725.171](725.171%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20den%20betrieblichen%20Unterhalt%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über den betrieblichen Unterhalt der Strecke Matzingen–Wil der Nationalstrasse N 1 |  | 1969-09-16 | 1969-09-16 |
 | [725.172](725.172%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20%C3%BCber%20den%20betrieblichen%20Unterhalt%20der%20Strecke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Thurgau über den betrieblichen Unterhalt der Strecke Hagenbuch (Kantonsgrenze) – Anschluss Matzingen der N 1 |  | 1970-11-10 | 1970-11-10 |
+| [725.173](725.173%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20%C3%BCber%20den%20betrieblichen%20Unterhalt%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Thurgau über den betrieblichen Unterhalt und die Unterhaltsgrenzen auf der N 7 zwischen der Verzweigung N 1 / N 7 und Frauenfeld-Ost |  | 1979-09-12 | 1979-09-12 |
