@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [751](751%20Strassen/) | Strassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="751%20Strassen/751.161%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Zug%2C%20vertreten%20durch%20die%20hohe%20Regierung%E2%80%A6.md">751.161</a> Übereinkommen zwischen dem Kanton Zug, vertreten durch die hohe Regierung, und der Einwohner-Gemeinde Baar, vertreten durch den Einwohnerrat Baar, betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgass-Kanalisation, sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndamm-Kanalisation und Weiterführung der Dorf- und Bahndamm-Kanalisation in die Lorze</details> |
+| [752](752%20Bahnen%2C%20Skilifte/) | Bahnen, Skilifte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="752%20Bahnen%2C%20Skilifte/752.111%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20an%20der%20Gesamtreorganisation%20der%20Elektrischen%E2%80%A6.md">752.111</a> Kantonsratsbeschluss über die Beteiligung des Kantons an der Gesamtreorganisation der Elektrischen Strassenbahnen im Kanton Zug</details> |
