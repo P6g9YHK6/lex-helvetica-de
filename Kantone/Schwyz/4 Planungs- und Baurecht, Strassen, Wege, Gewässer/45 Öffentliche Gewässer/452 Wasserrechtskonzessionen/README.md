@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [452.110.2](452.110.2%20Vereinbarung%20zwischen%20dem%20Kanton%20Schwyz%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6%20%28Etzelwerkkonzession%29.md) | Vereinbarung zwischen dem Kanton Schwyz, vertreten durch den Regierungsrat, und den Schweizerischen Bundesbahnen, vertreten durch ihre Generaldirektion in Bern, zum Vertrag über die Ausnützung der Wasserkräfte der SihI beim Etzel | Etzelwerkkonzession | 1929-08-13 | 1929-08-13 |
 | [452.110.3](452.110.3%20Protokoll-Erkl%C3%A4rungen%2C%20welche%20zwischen%20den%20Vertretern%20des%20Kantons%20Schwyz%20und%20den%20Schweizerischen%E2%80%A6.md) | Protokoll-Erklärungen, welche zwischen den Vertretern des Kantons Schwyz und den Schweizerischen Bundesbahnen bei der Unterzeichnung des Schlussprotokolls über die Etzelwerkverhandlungen ausgetauscht worden sind |  | 1929-05-10 | 1929-05-10 |
 | [452.110.4](452.110.4%20Genehmigungsbeschluss%20der%20Regierungen%20der%20Kantone%20Z%C3%BCrich%2C%20Schwyz%20und%20Zug%20%C3%BCber%20die%20Planvorlage%E2%80%A6.md) | Genehmigungsbeschluss der Regierungen der Kantone Zürich, Schwyz und Zug über die Planvorlage für das Etzelwerk |  | 1931-02-13 | 1931-02-13 |
+| [452.120](452.120%20Kantonsratsbeschluss%20betreffend%20die%20Genehmigung%20von%20Ab%C3%A4nderungen%20der%20Etzelwerkkonzession.md) | Kantonsratsbeschluss betreffend die Genehmigung von Abänderungen der Etzelwerkkonzession |  | 1932-06-17 | 1932-06-17 |
