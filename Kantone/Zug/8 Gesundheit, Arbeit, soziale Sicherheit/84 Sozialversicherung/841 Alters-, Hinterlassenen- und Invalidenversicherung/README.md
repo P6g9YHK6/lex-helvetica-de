@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [841.11](841.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters%E2%80%A6.md) | Verordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung |  | 1993-07-06 | 1993-07-06 ([ZG 24/64](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1719/pdf_file)) |
+| [841.8](841.8%20Kantonsratsbeschluss%20betreffend%20Abgabe%20des%20Verbundabonnements%20%C2%ABZuger%20Pass%C2%BB%20an%20IV-Bez%C3%BCgerinnen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Abgabe des Verbundabonnements «Zuger Pass» an IV-Bezügerinnen und -Bezüger sowie an blinde und sehbehinderte Personen |  | 2000-12-09 | 2000-12-09 ([ZG 26/197](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1078/pdf_file)) |
