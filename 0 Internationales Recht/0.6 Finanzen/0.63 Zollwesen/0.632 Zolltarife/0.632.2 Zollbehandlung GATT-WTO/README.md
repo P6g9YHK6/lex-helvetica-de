@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [0.632.293.671](0.632.293.671%20Liste%20der%20Konzessionen%2C%20die%20das%20Vereinigte%20K%C3%B6nigreich%20von%20Grossbritannien%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die das Vereinigte Königreich von Grossbritannien der Schweiz gewährt (mit Briefwechsel) |  | 1959-03-09 | 1959-03-09 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.542](0.632.294.542%20Protokoll%20betreffend%20die%20Einfuhr%20von%20Holz%20und%20Forsterzeugnissen%20aus%20der%20Schweiz%20in%20Italien%20%281958%29.md) | Protokoll vom 22. November 1958 betreffend die Einfuhr von Holz und Forsterzeugnissen aus der Schweiz in Italien |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20Briefwechsel%20mit%20Italien%20betreffend%20Zusatzbestimmungen%20zur%20Zollbehandlung%20von%20bestimmten%20Waren%20%281958%29.md) | Briefwechsel vom 22. November 1958 zwischen der Schweiz und Italien betreffend Zusatzbestimmungen zur Zollbehandlung von bestimmten Waren |  | 1958-11-22 | 1958-11-22 ([AS 1959 1962](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
+| [0.632.295.981](0.632.295.981%20Protokoll%20betreffend%20die%20schweizerisch-norwegischen%20Zollzugest%C3%A4ndnisse%20%281959%29.md) | Protokoll vom 6. März 1959 betreffend die schweizerisch-norwegischen Zollzugeständnisse |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
