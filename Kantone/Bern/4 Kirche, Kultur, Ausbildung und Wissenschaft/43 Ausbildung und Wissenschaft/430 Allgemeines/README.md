@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [430.1](430.1%20Organisation%20des%20Schulwesens/) | Organisation des Schulwesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="430.1%20Organisation%20des%20Schulwesens/430.12%20Lehrmittel/">430.12</a> Lehrmittel (1)</details> |
+| [430.1](430.1%20Organisation%20des%20Schulwesens/) | Organisation des Schulwesens | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="430.1%20Organisation%20des%20Schulwesens/430.10%20Grundlage/">430.10</a> Grundlage (1)<br>📂 <a href="430.1%20Organisation%20des%20Schulwesens/430.12%20Lehrmittel/">430.12</a> Lehrmittel (1)</details> |
