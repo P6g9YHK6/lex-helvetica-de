@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20f%C3%BCr%20die%20Berufsmaturit%C3%A4t%20an%20Berufsschulen%20und%20Lehrwerkst%C3%A4tten.md) | Reglement über die Abschlussprüfungen für die Berufsmaturität an Berufsschulen und Lehrwerkstätten |  | 2003-01-01 | 2003-01-01 |
 | [420.16](420.16%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20offiziellen%20Formulare%20des%20Amtes%20f%C3%BCr%20Berufsbildung.md) | Beschluss über die Gebühren für die offiziellen Formulare des Amtes für Berufsbildung |  | 2003-01-01 | 2003-01-01 |
 | [420.17](420.17%20Beschluss%20%C3%BCber%20den%20Beitrag%20der%20Arbeitgeber%20an%20die%20Berufsbildung.md) | Beschluss über den Beitrag der Arbeitgeber an die Berufsbildung |  | 1996-07-01 | 1996-07-01 |
