@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [614.159.16](614.159.16%20Steuerverordnung%20Nr.%2016%20-%20Unterhalts-%2C%20Betriebs-%20und%20Verwaltungskosten%20von%20Liegenschaften%E2%80%A6.md) | Steuerverordnung Nr. 16: Unterhalts-, Betriebs- und Verwaltungskosten von Liegenschaften im Privatvermögen |  | 1995-01-01 | 1995-01-01 |
 | [614.159.17](614.159.17%20Steuerverordnung%20Nr.%2017%20-%20Bemessung%20des%20Waldertrages.md) | Steuerverordnung Nr. 17: Bemessung des Waldertrages |  | 1986-01-01 | 1986-01-01 |
 | [614.159.18](614.159.18%20Steuerverordnung%20Nr.%2018%20-%20Besteuerung%20nach%20dem%20Aufwand.md) | Steuerverordnung Nr. 18: Besteuerung nach dem Aufwand |  | 1986-07-01 | 1986-07-01 |
+| [614.159.20](614.159.20%20Steuerverordnung%20Nr.%2020%20-%20Anpassung%20von%20Tarifstufen%2C%20allgemeinen%20Abz%C3%BCgen%20und%20Sozialabz%C3%BCgen%E2%80%A6.md) | Steuerverordnung Nr. 20: Anpassung von Tarifstufen, allgemeinen Abzügen und Sozialabzügen an die Teuerung |  | 1997-01-01 | 1997-01-01 |
