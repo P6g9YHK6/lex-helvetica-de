@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [0.632.314.451](0.632.314.451%20Beitritt%20Islands%20zum%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Europ%C3%A4ischen%20Freihandels-Assoziation%20%281969%29.md) | Beitritt Islands vom 4. Dezember 1969 zum Übereinkommen zur Errichtung der Europäischen Freihandels-Assoziation |  | 1970-03-01 | 1970-03-01 ([AS 1970 243](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Abkommen%20mit%20Island%20%C3%BCber%20den%20Handel%20mit%20Agrarerzeugnissen%2C%20Fischen%20und%20anderen%20Meeresprodukten%20%281981%29.md) | Abkommen vom 26. November 1981 zwischen der Schweiz und Island über den Handel mit Agrarerzeugnissen, Fischen und anderen Meeresprodukten |  | 1982-07-21 | 1982-07-21 ([AS 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.315.14](0.632.315.14%20Protokoll%20%C3%BCber%20die%20Anwendung%20des%20%C3%9Cbereinkommens%20zur%20Errichtung%20der%20Europ%C3%A4ischen%E2%80%A6%20%281960%29.md) | Protokoll vom 4. Januar 1960 über die Anwendung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation auf das Fürstentum Liechtenstein |  | 1960-05-03 | 1960-05-03 ([AS 1960 634](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
+| [0.632.317.631.1](0.632.317.631.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20Abmachungen%20im%20Agrarbereich%20%281991%29.md) | Vereinbarung in Form eines Briefwechsels vom 10. Dezember 1991 zwischen der Schweiz und der Türkei über Abmachungen im Agrarbereich (mit Anhängen) |  | 1992-04-01 | 1992-04-01 ([AS 1993 171](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
