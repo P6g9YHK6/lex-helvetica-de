@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [431](431%20Statistik/) | Statistik | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="431%20Statistik/431.0%20Organisation/">431.0</a> Organisation (1)<br>📂 <a href="431%20Statistik/431.11%20Bev%C3%B6lkerungsstatistik/">431.11</a> Bevölkerungsstatistik (1)</details> |
+| [432](432%20Archive/) | Archive. Bibliotheken. Museen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="432%20Archive/432.51%20Bundesbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Finanzhilfe%20an%20das%20Verkehrshaus%20der%20Schweiz.md">432.51</a> Bundesbeschluss vom 18. Dezember 1998 über die Ausrichtung einer Finanzhilfe an das Verkehrshaus der Schweiz</details> |
