@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [614.159.06](614.159.06%20Steuerverordnung%20Nr.%206%20-%20Meldewesen%20und%20Amtshilfe%20im%20Steuerverfahren.md) | Steuerverordnung Nr. 6: Meldewesen und Amtshilfe im Steuerverfahren |  | 1986-09-25 | 1986-09-25 |
 | [614.159.08](614.159.08%20Steuerverordnung%20Nr.%208%20-%20Ausk%C3%BCnfte%20aus%20dem%20Steuerregister.md) | Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister |  | 1993-01-01 | 1993-01-01 |
 | [614.159.11](614.159.11%20Steuerverordnung%20Nr.%2011%20-%20Zahlungserleichterungen%2C%20Erlass%20und%20Abschreibungen.md) | Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen |  | 1986-01-01 | 1986-01-01 |
+| [614.159.15](614.159.15%20Steuerverordnung%20Nr.%2015%20-%20Bemessung%20des%20Mietwertes%20der%20eigenen%20Wohnung.md) | Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung |  | 1993-01-01 | 1993-01-01 |
 | [614.159.17](614.159.17%20Steuerverordnung%20Nr.%2017%20-%20Bemessung%20des%20Waldertrages.md) | Steuerverordnung Nr. 17: Bemessung des Waldertrages |  | 1986-01-01 | 1986-01-01 |
 | [614.159.18](614.159.18%20Steuerverordnung%20Nr.%2018%20-%20Besteuerung%20nach%20dem%20Aufwand.md) | Steuerverordnung Nr. 18: Besteuerung nach dem Aufwand |  | 1986-07-01 | 1986-07-01 |
