@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [416.353.205.1](416.353.205.1%20Zuweisung%20der%20Bahnbetriebsdisponent-%20Lehrlinge%20an%20die%20Kaufm%C3%A4nnische%20Berufsschule%20Olten.md) | Zuweisung der Bahnbetriebsdisponent- Lehrlinge an die Kaufmännische Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.205.2](416.353.205.2%20Zuweisung%20der%20Bahnbetriebssekret%C3%A4r-%20Lehrlinge%20an%20die%20Handelsschule%20des%20Kaufm%C3%A4nnischen%20Vereins%20Basel.md) | Zuweisung der Bahnbetriebssekretär- Lehrlinge an die Handelsschule des Kaufmännischen Vereins Basel |  | 1987-04-01 | 1987-04-01 |
 | [416.353.207.1](416.353.207.1%20Zuweisung%20der%20Spengler-Spengler-Sanit%C3%A4rinstallateure%20und%20Spengler-Spengler-Sanit%C3%A4rinstallateurinnen%E2%80%A6.md) | Zuweisung der Spengler/Spengler-Sanitärinstallateure und Spengler/Spengler-Sanitärinstallateurinnen an die Gewerblich-industrielle Berufsschule Bern |  | 2001-08-13 | 2001-08-13 |
+| [416.353.209.1](416.353.209.1%20Zuweisung%20der%20Dekorationsgestalter%20und%20Dekorationsgestalterinnen%20an%20die%20Allgemeine%20Berufsschule%E2%80%A6.md) | Zuweisung der Dekorationsgestalter und Dekorationsgestalterinnen an die Allgemeine Berufsschule Zürich |  | 2003-08-11 | 2003-08-11 |
 | [416.353.210.1](416.353.210.1%20Zuweisung%20der%20Schaltanlagenmonteur-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Burgdorf.md) | Zuweisung der Schaltanlagenmonteur-Lehrlinge an die Gewerblich-industrielle Berufsschule Burgdorf |  | 1987-04-01 | 1987-04-01 |
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
