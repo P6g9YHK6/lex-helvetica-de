@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [41](41%20Kirche/) | Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Aufsicht%20%C3%BCber%20Klosterverwaltungen/">410</a> Aufsicht über Klosterverwaltungen (1)</details> |
 | [42](42%20Erziehung/) | Erziehung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (1)</details> |
+| [45](45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/) | Hilfsinstitutionen für Schulung und Ausbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.200%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md">450.200</a> Gesetz über Ausbildungsbeiträge</details> |
