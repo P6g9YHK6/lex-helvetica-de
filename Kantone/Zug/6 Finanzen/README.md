@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [61](61%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzhaushalt/611.2%20Kantonsratsbeschluss%20%C3%BCber%20die%20Bewilligung%20eines%20Rahmenkredits%20zur%20Beschaffung%20von%20Landreserven.md">611.2</a> Kantonsratsbeschluss über die Bewilligung eines Rahmenkredits zur Beschaffung von Landreserven</details> |
 | [63](63%20Steuern/) | Steuern | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/632%20Kantons-%20und%20Gemeindesteuern/">632</a> Kantons- und Gemeindesteuern (3)<br>📂 <a href="63%20Steuern/633%20Steuerabkommen%2C%20Doppelbesteuerung/">633</a> Steuerabkommen, Doppelbesteuerung (3)</details> |
 | [64](64%20Geb%C3%BChren/) | Gebühren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="64%20Geb%C3%BChren/641.7%20Kantonsratsbeschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20besondere%20Inanspruchnahme%E2%80%A6%20%28Strassengeb%C3%BChrentarif%29.md">641.7</a> Kantonsratsbeschluss über die Gebühren für die besondere Inanspruchnahme von Kantonsstrassen</details> |
 | [65](65%20Unternehmungen/) | Unternehmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Unternehmungen/651%20Kantonalbank/">651</a> Kantonalbank (1)</details> |
