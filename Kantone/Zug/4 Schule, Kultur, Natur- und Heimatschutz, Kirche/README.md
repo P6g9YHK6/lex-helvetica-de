@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Schulen/) | Schulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schulen/411%20Schulkoordination/">411</a> Schulkoordination (2)</details> |
-| [42](42%20Kultur/) | Kultur | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/423%20Kulturg%C3%BCterschutz/">423</a> Kulturgüterschutz (5)</details> |
+| [42](42%20Kultur/) | Kultur | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/423%20Kulturg%C3%BCterschutz/">423</a> Kulturgüterschutz (5)<br>📂 <a href="42%20Kultur/424%20Kantonsbibliothek/">424</a> Kantonsbibliothek (1)</details> |
 | [43](43%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Natur-%20und%20Heimatschutz/432%20Natur-%2C%20Landschafts-%20und%20Heimatschutz/">432</a> Natur-, Landschafts- und Heimatschutz (1)</details> |
 | [44](44%20Kirche/) | Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="44%20Kirche/442%20R%C3%B6misch-katholische%20Kirche/">442</a> Römisch-katholische Kirche (2)</details> |
