@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [B](B%20Steuern/) | Steuern | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20Steuern/I%20Staats-%20und%20Gemeindesteuern/">I</a> Staats- und Gemeindesteuern (8)<br>📂 <a href="B%20Steuern/II%20Interkantonale%20Vereinbarungen/">II</a> Interkantonale Vereinbarungen (1)</details> |
-| [C](C%20Regalien/) | Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="C%20Regalien/299%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md">299</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche</details> |
+| [C](C%20Regalien/) | Regalien | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="C%20Regalien/293%20Dekret%20%C3%BCber%20die%20Vereinigung%20der%20Gemeinden%20Hitzkirch%20und%20Sulz%20zu%20einem%20Betreibungskreis.md">293</a> Dekret über die Vereinigung der Gemeinden Hitzkirch und Sulz zu einem Betreibungskreis<br>📄 <a href="C%20Regalien/299%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md">299</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche</details> |
 | [E](E%20Luzerner%20Kantonalbank/) | Luzerner Kantonalbank | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="E%20Luzerner%20Kantonalbank/694%20Dekret%20%C3%BCber%20die%20Eingliederung%20der%20Einzinserkasse%20des%20Kantons%20Luzern%20in%20die%20Luzerner%20Kantonalbank.md">694</a> Dekret über die Eingliederung der Einzinserkasse des Kantons Luzern in die Luzerner Kantonalbank<br>📄 <a href="E%20Luzerner%20Kantonalbank/695%20Gesetz%20%C3%BCber%20die%20Einzinserei%20im%20Hypothekarwesen.md">695</a> Gesetz über die Einzinserei im Hypothekarwesen<br>📄 <a href="E%20Luzerner%20Kantonalbank/696%20Nachtrag%20zum%20Gesetze%20%C3%BCber%20die%20Einzinserei%20im%20Hypothekarwesen.md">696</a> Nachtrag zum Gesetze über die Einzinserei im Hypothekarwesen<br>📄 <a href="E%20Luzerner%20Kantonalbank/697%20Dekret%20%C3%BCber%20die%20Anwendung%20des%20Einzinsergesetzes%20auf%20die%20Priorit%C3%A4tsg%C3%BClten.md">697</a> Dekret über die Anwendung des Einzinsergesetzes auf die Prioritätsgülten</details> |
