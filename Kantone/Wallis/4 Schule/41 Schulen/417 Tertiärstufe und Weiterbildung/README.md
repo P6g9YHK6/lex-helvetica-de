@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 1989-02-01 |
 | [417.23](417.23%20Gesetz%20%C3%BCber%20die%20Schaffung%20einer%20Schweizerischen%20Tourismusfachschule.md) | Gesetz über die Schaffung einer Schweizerischen Tourismusfachschule |  | 2000-04-01 | 2000-04-01 |
 | [417.235](417.235%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20Schweizerischen%E2%80%A6%20%28STF%29.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der Schweizerischen Tourismusfachschule (STF) |  | 1993-01-01 | 1993-01-01 |
+| [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
