@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [695.110](695.110%20Verordnung%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Verordnung zum Gebäudeversicherungsgesetz |  | 2002-01-01 | 2002-01-01 |
 | [695.300](695.300%20Schatzungs-%20und%20Abgrenzungsbestimmungen%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Schatzungs- und Abgrenzungsbestimmungen zum Gebäudeversicherungsgesetz |  | 2002-01-01 | 2002-01-01 |
 | [695.400](695.400%20Pr%C3%A4mienbestimmungen%20zum%20Geb%C3%A4udeversicherungsgesetz.md) | Prämienbestimmungen zum Gebäudeversicherungsgesetz |  | 1997-01-01 | 1997-01-01 |
+| [695.500](695.500%20Beitragsreglement%20der%20Geb%C3%A4udeversicherung.md) | Beitragsreglement der Gebäudeversicherung |  | 2002-01-01 | 2002-01-01 |
 | [695.600](695.600%20Pr%C3%A4mienerm%C3%A4ssigungsreglement%20der%20Geb%C3%A4udeversicherung.md) | Prämienermässigungsreglement der Gebäudeversicherung |  | 1991-01-01 | 1991-01-01 |
