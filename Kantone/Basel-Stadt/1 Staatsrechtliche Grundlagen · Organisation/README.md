@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Kantonsverfassung%20%C2%B7%20Staatsgebiet%20%C2%B7%20Regionale%E2%80%A6/) | Kantonsverfassung · Staatsgebiet · Regionale und grenzüberschreitende Zusammenarbeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung%20%C2%B7%20Staatsgebiet%20%C2%B7%20Regionale%E2%80%A6/117%20Kantonsgebiet%20%C2%B7%20Grenzbereinigungen/">117</a> Kantonsgebiet · Grenzbereinigungen (4)</details> |
+| [11](11%20Kantonsverfassung%20%C2%B7%20Staatsgebiet%20%C2%B7%20Regionale%E2%80%A6/) | Kantonsverfassung · Staatsgebiet · Regionale und grenzüberschreitende Zusammenarbeit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung%20%C2%B7%20Staatsgebiet%20%C2%B7%20Regionale%E2%80%A6/117%20Kantonsgebiet%20%C2%B7%20Grenzbereinigungen/">117</a> Kantonsgebiet · Grenzbereinigungen (5)</details> |
 | [13](13%20Politische%20Rechte%20und%20Pflichten/) | Politische Rechte und Pflichten | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Politische%20Rechte%20und%20Pflichten/138%20Ausstand%20und%20Unvereinbarkeit/">138</a> Ausstand und Unvereinbarkeit (1)<br>📂 <a href="13%20Politische%20Rechte%20und%20Pflichten/139%20Ausl%C3%A4ndische%20Auszeichnungen/">139</a> Ausländische Auszeichnungen (1)</details> |
 | [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/152%20Grosser%20Rat%20%C2%B7%20Ombudsfrau%20%C2%B7%20Ombudsmann/">152</a> Grosser Rat · Ombudsfrau · Ombudsmann (1)<br>📂 <a href="15%20Organisation%20des%20Kantons/154%20Gerichte%20%C2%B7%20Staatsanwaltschaft%20%C2%B7%20Strafverfolgungsbeh%C3%B6rden/">154</a> Gerichte · Staatsanwaltschaft · Strafverfolgungsbehörden (1)</details> |
 | [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/163%20Unterkunft%20%C2%B7%20Verpflegung%20%C2%B7%20Bekleidung%20%C2%B7%20Parkpl%C3%A4tze/">163</a> Unterkunft · Verpflegung · Bekleidung · Parkplätze (1)</details> |
