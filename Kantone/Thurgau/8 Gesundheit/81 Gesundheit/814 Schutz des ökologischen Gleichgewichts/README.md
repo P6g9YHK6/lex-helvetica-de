@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [814.3](814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/) | Gewässerschutz- und Abfallbeseitigungsanlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/814.311%20Regierungsratsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20gemeinsam%20ben%C3%BCtzte%20Abw%C3%A4sserkan%C3%A4le%20von%20Gemeinden.md">814.311</a> Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden</details> |
+| [814.3](814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/) | Gewässerschutz- und Abfallbeseitigungsanlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/814.311%20Regierungsratsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20gemeinsam%20ben%C3%BCtzte%20Abw%C3%A4sserkan%C3%A4le%20von%20Gemeinden.md">814.311</a> Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden<br>📄 <a href="814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/814.323%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.%20Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md">814.323</a> Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage</details> |
