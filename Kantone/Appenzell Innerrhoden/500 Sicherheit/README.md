@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -23,3 +23,4 @@
 | [561](561%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20bez%C3%BCglich%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. bezüglich des Scheibenstandes der Gemeinde Bühler |  | 1934-09-15 | 1934-09-15 |
 | [572](572%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20und%20den%20Kulturg%C3%BCterschutz.md) | Verordnung über den Zivilschutz und den Kulturgüterschutz |  | 1997-01-01 | 1997-01-01 |
 | [576](576%20Standeskommissionsbeschluss%20%C3%BCber%20die%20baulichen%20Massnahmen%20im%20Zivilschutz.md) | Standeskommissionsbeschluss über die baulichen Massnahmen im Zivilschutz |  | 1999-11-09 | 1999-11-09 |
+| [500b](500b%20Standeskommissionsbeschluss%20betreffend%20Anwendung%20von%20Zwangsmassnahmen%20beim%20Vollzug%E2%80%A6.md) | Standeskommissionsbeschluss betreffend Anwendung von Zwangsmassnahmen beim Vollzug von Ausweisungsverfügungen |  | 2003-06-10 | 2003-06-10 |
