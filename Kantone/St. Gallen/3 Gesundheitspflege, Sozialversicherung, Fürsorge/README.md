@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [31](31%20Gesundheitspflege/) | Gesundheitspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Gesundheitspflege/314%20Heilmittel%20und%20Bet%C3%A4ubungsmittel/">314</a> Heilmittel und Betäubungsmittel (1)</details> |
+| [31](31%20Gesundheitspflege/) | Gesundheitspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Gesundheitspflege/314%20Heilmittel%20und%20Bet%C3%A4ubungsmittel/">314</a> Heilmittel und Betäubungsmittel (3)</details> |
 | [32](32%20Einrichtungen%20der%20Gesundheitspflege/) | Einrichtungen der Gesundheitspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Einrichtungen%20der%20Gesundheitspflege/322%20Kantonale%20Psychiatrische%20Kliniken/">322</a> Kantonale Psychiatrische Kliniken (1)</details> |
 | [33](33%20Krankenversicherung/) | Krankenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Krankenversicherung/331%20Krankenversicherung/">331</a> Krankenversicherung (1)</details> |
 | [37](37%20Familienschutz/) | Familienschutz | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="37%20Familienschutz/371%20Kinderzulagen/">371</a> Kinderzulagen (8)</details> |
