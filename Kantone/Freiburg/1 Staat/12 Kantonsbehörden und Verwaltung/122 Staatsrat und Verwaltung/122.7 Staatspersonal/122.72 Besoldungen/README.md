@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [122.72.14](122.72.14%20Beschluss%20%C3%BCber%20die%20Gew%C3%A4hrung%20des%20dreizehnten%20Monatsgehalts%20f%C3%BCr%20das%20Personal%2C%20das%20dem%20Gesetz%E2%80%A6.md) | Beschluss über die Gewährung des dreizehnten Monatsgehalts für das Personal, das dem Gesetz vom 26. Februar 1987 über die Besoldung des Staatspersonals nicht untersteht |  | 2003-01-01 | 2003-01-01 |
 | [122.72.15](122.72.15%20Beschluss%20%C3%BCber%20die%20Vereinheitlichung%20der%20Gehaltszahlungsdaten%20f%C3%BCr%20das%20Staatspersonal.md) | Beschluss über die Vereinheitlichung der Gehaltszahlungsdaten für das Staatspersonal |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.72.16](122.72.16%20Beschluss%20%C3%BCber%20die%20Weitergew%C3%A4hrung%20der%20Zulage%20f%C3%BCr%20unterhaltspflichtige%20Mitarbeiter%20in%20H%C3%A4rtef%C3%A4llen.md) | Beschluss über die Weitergewährung der Zulage für unterhaltspflichtige Mitarbeiter in Härtefällen |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.72.18](122.72.18%20Verordnung%20%C3%BCber%20die%20Lohngarantie%20des%20Staatspersonals%20bei%20Krankheit%20und%20Unfall.md) | Verordnung über die Lohngarantie des Staatspersonals bei Krankheit und Unfall |  | 2004-01-01 | 2004-01-01 ([FR 2003_119](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2923/pdf_file)) |
 | [122.72.21](122.72.21%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Funktionen%20des%20Staatspersonals.md) | Verordnung über die Einreihung der Funktionen des Staatspersonals |  | 1992-01-01 | 2003-07-01 ([FR 2003_092](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2869/pdf_file)) |
 | [122.72.22](122.72.22%20Reglement%20%C3%BCber%20das%20Verfahren%20zur%20Bewertung%20und%20Einreihung%20der%20Funktionen%20des%20Staatspersonals%20%28BEFR%29.md) | Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals | BEFR | 1992-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.72.23](122.72.23%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Anfangsgeh%C3%A4lter%20des%20Staatspersonals.md) | Beschluss über die Festsetzung der Anfangsgehälter des Staatspersonals |  | 1994-03-01 | 1994-03-01 ([FR BL/AGS 1994 f 200 / d 204](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9941/pdf_file)) |
