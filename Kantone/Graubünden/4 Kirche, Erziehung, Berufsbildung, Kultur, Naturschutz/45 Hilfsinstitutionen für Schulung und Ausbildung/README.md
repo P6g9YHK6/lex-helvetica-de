@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [450.200](450.200%20Gesetz%20%C3%BCber%20Studiendarlehen%20und%20Stipendien%20des%20Kantons%20Graub%C3%BCnden%20%28Stipendiengesetz%29.md) | Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden | Stipendiengesetz | 1966-03-27 | 1966-03-27 |
+| [450.210](450.210%20Vollziehungsverordnung%20zum%20kantonalen%20Stipendiengesetz.md) | Vollziehungsverordnung zum kantonalen Stipendiengesetz |  | 1992-10-01 | 1992-10-01 |
