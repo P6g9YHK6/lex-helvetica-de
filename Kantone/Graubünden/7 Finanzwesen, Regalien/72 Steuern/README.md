@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [720.255](720.255%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20und%20der%20Regierung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Fürstentums Liechtenstein und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern |  | 1957-08-08 | 1957-08-08 |
 | [720.260](720.260%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Graub%C3%BCnden%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1958-05-19 | 1958-05-19 |
 | [720.265](720.265%20Gegenseitigkeitserkl%C3%A4rung%20zwischen%20der%20Bundesrepublik%20Deutschland%20und%20dem%20Kanton%20Graub%C3%BCnden%E2%80%A6.md) | Gegenseitigkeitserklärung zwischen der Bundesrepublik Deutschland und dem Kanton Graubünden über die Befreiung von Zuwendungen zu gemeinnützigen und mildtätigen (wohltätigen) Zwecken von den Erbschafts- und Schenkungssteuern |  | 1975-08-01 | 1975-08-01 |
+| [720.270](720.270%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Graub%C3%BCnden%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1976-08-10 | 1976-08-10 |
