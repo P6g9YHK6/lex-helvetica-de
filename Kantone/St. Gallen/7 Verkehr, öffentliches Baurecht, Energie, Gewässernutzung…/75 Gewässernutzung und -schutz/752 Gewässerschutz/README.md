@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [752.511](752.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die thurgauischen Ortsgemeinden Arbon und Frasnacht, die thurgauischen Munizipalgemeinden Horn, Roggwil und Egnach sowie die st.gallischen politischen Gemeinden Berg, Mörschwil, Steinach und Tübach |  | 1967-02-07 | 1967-02-07 |
+| [752.512](752.512%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Abfallverwertung%20Bazenheid.md) | Vereinbarung über den Zweckverband Abfallverwertung Bazenheid |  | 1986-04-01 | 1986-04-01 |
 | [752.513](752.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20Ausserrhoden%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St.Margrethen sowie die appenzell-ausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg |  | 1967-07-31 | 1967-07-31 |
 | [752.514.1](752.514.1%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Zürich und St.Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland |  | 1962-02-05 | 1962-02-05 |
 | [752.515](752.515%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20des%20Abwassers%E2%80%A6%20%28St.Gallen%29.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss des Abwassers aus den Ortsgemeinden Rickenbach, Wilen und Busswil (Kanton Thurgau) an das Kanalnetz und die zentrale Kläranlage der politischen Gemeinde Wil (St.Gallen) |  | 1970-06-15 | 1970-06-15 |
