@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [546.100](546.100%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20im%20Kanton%20Graub%C3%BCnden%20%28Sozialhilfegesetz%29.md) | Gesetz über die öffentliche Sozialhilfe im Kanton Graubünden | Sozialhilfegesetz | 1987-01-01 | 1987-01-01 |
+| [546.250](546.250%20Gesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20Bed%C3%BCrftiger%20%28Kantonales%20Unterst%C3%BCtzungsgesetz%29.md) | Gesetz über die Unterstützung Bedürftiger | Kantonales Unterstützungsgesetz | 1994-06-12 | 1994-06-12 |
 | [546.260](546.260%20Vollziehungsverordnung%20zum%20kantonalen%20Unterst%C3%BCtzungsgesetz.md) | Vollziehungsverordnung zum kantonalen Unterstützungsgesetz |  | 1979-01-01 | 1979-01-01 |
 | [546.380](546.380%20Verordnung%20f%C3%BCr%20den%20Winkelriedfonds%20b%C3%BCndnerischer%20Wehrm%C3%A4nner.md) | Verordnung für den Winkelriedfonds bündnerischer Wehrmänner |  | 1971-01-01 | 1971-01-01 |
 | [546.500](546.500%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollziehungsverordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1985-01-01 | 1985-01-01 |
