@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Kirche/) | Kirche | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Organisation/">410</a> Organisation (10)<br>📂 <a href="41%20Kirche/411%20Kirchgemeinden/">411</a> Kirchgemeinden (6)<br>📂 <a href="41%20Kirche/412%20Pfarrstellen/">412</a> Pfarrstellen (1)<br>📂 <a href="41%20Kirche/414%20Geistliche/">414</a> Geistliche (3)<br>📂 <a href="41%20Kirche/415%20Kirchensteuer/">415</a> Kirchensteuer (2)</details> |
+| [41](41%20Kirche/) | Kirche | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Organisation/">410</a> Organisation (10)<br>📂 <a href="41%20Kirche/411%20Kirchgemeinden/">411</a> Kirchgemeinden (7)<br>📂 <a href="41%20Kirche/412%20Pfarrstellen/">412</a> Pfarrstellen (2)<br>📂 <a href="41%20Kirche/414%20Geistliche/">414</a> Geistliche (3)<br>📂 <a href="41%20Kirche/415%20Kirchensteuer/">415</a> Kirchensteuer (2)</details> |
 | [42](42%20Kultur/) | Kultur | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/421%20Dokumentation/">421</a> Dokumentation (3)<br>📂 <a href="42%20Kultur/426%20Natur-%20und%20Heimatschutz/">426</a> Natur- und Heimatschutz (4)</details> |
-| [43](43%20Ausbildung%20und%20Wissenschaft/) | Ausbildung und Wissenschaft | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/430%20Allgemeines/">430</a> Allgemeines (2)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/">433</a> Mittelschulen, Fachmittelschulen, Diplommittelschulen (2)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/436%20Universit%C3%A4t/">436</a> Universität (4)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/438%20Staatsbeitr%C3%A4ge%2C%20Ausbildungsbeitr%C3%A4ge%2C%20Stiftungen/">438</a> Staatsbeiträge, Ausbildungsbeiträge, Stiftungen (3)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/439%20Interkantonale%20Vereinbarungen/">439</a> Interkantonale Vereinbarungen (7)</details> |
+| [43](43%20Ausbildung%20und%20Wissenschaft/) | Ausbildung und Wissenschaft | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/430%20Allgemeines/">430</a> Allgemeines (2)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/">433</a> Mittelschulen, Fachmittelschulen, Diplommittelschulen (2)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/436%20Universit%C3%A4t/">436</a> Universität (5)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/438%20Staatsbeitr%C3%A4ge%2C%20Ausbildungsbeitr%C3%A4ge%2C%20Stiftungen/">438</a> Staatsbeiträge, Ausbildungsbeiträge, Stiftungen (3)<br>📂 <a href="43%20Ausbildung%20und%20Wissenschaft/439%20Interkantonale%20Vereinbarungen/">439</a> Interkantonale Vereinbarungen (7)</details> |
