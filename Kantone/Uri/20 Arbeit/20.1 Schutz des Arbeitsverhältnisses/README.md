@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [20.1241](20.1241%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung zum Bundesgesetz über die Heimarbeit |  | 1995-06-01 | 1995-06-01 |
 | [20.1311](20.1311%20Reglement%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20hauswirtschaftliche%20Arbeitnehmer.md) | Reglement über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer |  | 1988-10-01 | 1988-10-01 |
 | [20.1321](20.1321%20Reglement%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitnehmer.md) | Reglement über den Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmer |  | 1998-05-01 | 1998-05-01 |
+| [20.1511](20.1511%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20des%20Entsendegesetzes.md) | Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes |  | 2004-01-01 | 2004-01-01 |
