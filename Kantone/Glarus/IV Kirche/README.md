@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A-1%20Allgemeines/">IV A/1</a> Allgemeines (2)</details> |
+| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A-1%20Allgemeines/">IV A/1</a> Allgemeines (3)</details> |
 | [IV B](IV%20B%20Schule/) | Schule | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B-1%20Allgemeines/">IV B/1</a> Allgemeines (5)<br>📂 <a href="IV%20B%20Schule/IV%20B-3%20Volksschule/">IV B/3</a> Volksschule (2)<br>📂 <a href="IV%20B%20Schule/IV%20B-5%20Berufsvorbereitung/">IV B/5</a> Berufsvorbereitung – Berufsbildung –Weiterbildungs- und Berufsschulen (2)<br>📂 <a href="IV%20B%20Schule/IV%20B-6%20Musikunterricht/">IV B/6</a> Musikunterricht (2)<br>📂 <a href="IV%20B%20Schule/IV%20B-7%20Hochschule/">IV B/7</a> Hochschule (1)</details> |
 | [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C-1%20Ausbildung/">IV C/1</a> Ausbildung (1)</details> |
 | [IV D](IV%20D%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20D%20Turnen%20und%20Sport/IV%20D-1%20Allgemeines/">IV D/1</a> Allgemeines (4)</details> |
