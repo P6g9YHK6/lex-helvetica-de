@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [5](5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/50%20Sanit%C3%A4tswesen/">50</a> Sanitätswesen (2)</details> |
 | [7](7%20Finanzwesen%2C%20Regalien/) | Finanzwesen, Regalien | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Finanzwesen%2C%20Regalien/72%20Steuern/">72</a> Steuern (5)<br>📂 <a href="7%20Finanzwesen%2C%20Regalien/76%20Fischereiregal/">76</a> Fischereiregal (2)</details> |
 | [8](8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/) | Planung, Bau, Wasserwirtschaft, Gewässerschutz, Umweltschutz, Gebäude- und Elementarschadenversicherung, Schätzungen, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/80%20Planung%2C%20Bau/">80</a> Planung, Bau (1)</details> |
-| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wirtschaftsf%C3%B6rderung%2C%20Handel%2C%20Industrie%2C%20Gewerbe/">93</a> Wirtschaftsförderung, Handel, Industrie, Gewerbe (1)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Volkswirtschaft/93%20Wirtschaftsf%C3%B6rderung%2C%20Handel%2C%20Industrie%2C%20Gewerbe/">93</a> Wirtschaftsförderung, Handel, Industrie, Gewerbe (1)</details> |
