@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (1)</details> |
-| [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (2)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)</details> |
+| [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (2)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (1)</details> |
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (2)</details> |
 | [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (2)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/83%20Forstwesen/">83</a> Forstwesen (1)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (1)</details> |
