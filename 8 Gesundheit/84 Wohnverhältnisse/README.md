@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [842](842%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20preisg%C3%BCnstigem%20Wohnraum%20%28Wohnraumf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) | WFG | 2003-10-01 | 2003-10-01 ([AS 2003 3083](https://fedlex.data.admin.ch/eli/oc/2003/423)) |
+| [842.1](842.1%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20preisg%C3%BCnstigem%20Wohnraum%20%28Wohnraumf%C3%B6rderungsverordnung%2C%20WFV%29.md) | Verordnung vom 26. November 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsverordnung, WFV) | WFV | 2004-02-01 | 2004-02-01 ([AS 2004 551](https://fedlex.data.admin.ch/eli/oc/2004/38)) |
 | [843](843%20Wohnbau-%20und%20Eigentumsf%C3%B6rderungsgesetz%20%28WEG%29.md) | Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG) | WEG | 1975-01-01 | 2003-10-01 ([AS 2003 3098](https://fedlex.data.admin.ch/eli/oc/2003/424)) |
 | [843.1](843.1%20Verordnung%20zum%20Wohnbau-%20und%20Eigentumsf%C3%B6rderungsgesetz%20%28VWEG%29.md) | Verordnung vom 30. November 1981 zum Wohnbau- und Eigentumsförderungsgesetz (VWEG) | VWEG | 1982-01-01 | 2001-01-01 ([AS 2000 2924](https://fedlex.data.admin.ch/eli/oc/2000/516)) |
 | [844](844%20Bundesgesetz%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten%20%28VWBG%29.md) | Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten | VWBG | 1971-01-01 | 2001-05-15 ([AS 2001 1406](https://fedlex.data.admin.ch/eli/oc/2001/197)) |
