@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [426.11](426.11%20Naturschutzgesetz%20%28NSchG%29.md) | Naturschutzgesetz | NSchG | 2003-05-01 | 2003-05-01 |
+| [426.112](426.112%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Trockenstandorte%20und%20Feuchtgebiete%20%28FTV%29.md) | Verordnung über Beiträge an Trockenstandorte und Feuchtgebiete | FTV | 2003-10-01 | 2003-10-01 |
 | [426.131.11](426.131.11%20Verordnung%20%C3%BCber%20den%20Schutz%20des%20Grossen%20Moossees%20%28Naturschutzgebiet%29.md) | Verordnung über den Schutz des Grossen Moossees (Naturschutzgebiet) |  | 1993-01-01 | 1993-01-01 |
 | [426.131.12](426.131.12%20Regierungsratsbeschluss%20betreffend%20das%20Naturschutzgebiet%20Aarelandschaft%20Thun-Bern.md) | Regierungsratsbeschluss betreffend das Naturschutzgebiet Aarelandschaft Thun-Bern |  | 1993-01-01 | 1993-01-01 |
 | [426.131.13](426.131.13%20Regierungsratsbeschluss%20betreffend%20das%20Naturschutzgebiet%20Sense%20und%20Schwarzwasser.md) | Regierungsratsbeschluss betreffend das Naturschutzgebiet Sense und Schwarzwasser |  | 1993-01-01 | 1993-01-01 |
