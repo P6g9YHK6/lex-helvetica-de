@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [170.111](170.111%20Reglement%20%C3%BCber%20die%20Justizverwaltung.md) | Reglement über die Justizverwaltung |  | 2004-05-01 | 2004-05-01 |
 | [170.21](170.21%20Verordnung%20%C3%BCber%20die%20Aufgaben%20des%20Ersten%20Staatsanwaltes.md) | Verordnung über die Aufgaben des Ersten Staatsanwaltes |  | 1989-01-01 | 1989-01-01 |
+| [170.31](170.31%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Gerichte%20und%20der%20Strafverfolgungsbeh%C3%B6rden%20%28Geb%C3%BChrentarif%2C%20GebT%29.md) | Verordnung über die Gebühren der Gerichte und der Strafverfolgungsbehörden | Gebührentarif, GebT | 2004-07-01 | 2004-07-01 |
 | [170.4](170.4%20Verordnung%20%C3%BCber%20das%20Verfahren%20im%20Bereich%20des%20Konsumentenschutzes.md) | Verordnung über das Verfahren im Bereich des Konsumentenschutzes |  | 1984-03-01 | 1984-03-01 |
 | [178](178%20Anwaltsgesetz%20Basel-Landschaft.md) | Anwaltsgesetz Basel-Landschaft |  | 2003-01-01 | 2003-01-01 |
 | [178.11](178.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Anwaltsgesetz.md) | Verordnung über die Gebühren zum Anwaltsgesetz |  | 2002-11-07 | 2002-11-07 |
