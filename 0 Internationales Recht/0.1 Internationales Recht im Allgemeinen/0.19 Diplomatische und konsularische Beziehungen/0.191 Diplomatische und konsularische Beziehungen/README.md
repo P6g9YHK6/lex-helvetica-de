@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [0.191.116.541](0.191.116.541%20Konsular-%C3%9Cbereinkunft%20mit%20Portugal%20%281883%29.md) | Konsular-Übereinkunft vom 27. August 1883 zwischen der Schweiz und Portugal |  | 1988-01-13 | 1988-01-13 ([AS 10 443](https://fedlex.data.admin.ch/eli/oc/10/443_402_443)) |
 | [0.191.116.631](0.191.116.631%20Konsularvertrag%20mit%20Rum%C3%A4nien%20%281880%29.md) | Konsularvertrag vom 14. Februar 1880 zwischen der Schweiz und Rumänien |  | 1881-01-31 | 1881-01-31 ([AS 5 282](https://fedlex.data.admin.ch/eli/oc/5/282_263_282)) |
 | [0.191.2](0.191.2%20%C3%9Cbereinkommen%20%C3%BCber%20Sondermissionen%20%281969%29.md) | Übereinkommen vom 8. Dezember 1969 über Sondermissionen |  | 1985-06-21 | 2001-04-01 ([AS 2001 1007](https://fedlex.data.admin.ch/eli/oc/2001/144)) |
+| [0.191.21](0.191.21%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20Sondermissionen%20betreffend%20die%20obligatorische%E2%80%A6%20%281969%29.md) | Fakultativprotokoll vom 8. Dezember 1969 zum Übereinkommen über Sondermissionen betreffend die obligatorische Beilegung von Streitigkeiten |  | 1985-06-21 | 2001-04-01 ([AS 2001 1008](https://fedlex.data.admin.ch/eli/oc/2001/145)) |
