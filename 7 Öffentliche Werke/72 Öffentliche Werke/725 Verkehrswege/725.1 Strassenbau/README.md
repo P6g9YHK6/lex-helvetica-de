@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [725.11](725.11%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen%20%28NSG%29.md) | Bundesgesetz vom 8. März 1960 über die Nationalstrassen (NSG) | NSG | 1960-06-21 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
-| [725.111](725.111%20Verordnung%20%C3%BCber%20die%20Nationalstrassen%20%28NSV%29.md) | Verordnung vom 18. Dezember 1995 über die Nationalstrassen (NSV) | NSV | 1996-01-01 | 2003-01-01 ([AS 2002 1177](https://fedlex.data.admin.ch/eli/oc/2002/193)) |
+| [725.111](725.111%20Verordnung%20%C3%BCber%20die%20Nationalstrassen%20%28NSV%29.md) | Verordnung vom 18. Dezember 1995 über die Nationalstrassen (NSV) | NSV | 1996-01-01 | 2005-01-01 ([AS 2004 5051](https://fedlex.data.admin.ch/eli/oc/2004/777)) |
 | [725.113.11](725.113.11%20Bundesbeschluss%20%C3%BCber%20das%20Nationalstrassennetz.md) | Bundesbeschluss vom 21. Juni 1960 über das Nationalstrassennetz |  | 1960-06-21 | 2002-01-01 ([AS 2001 3090](https://fedlex.data.admin.ch/eli/oc/2001/464)) |
 | [725.116.2](725.116.2%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20der%20zweckgebundenen%20Mineral%C3%B6lsteuer%20und%20weiterer%E2%80%A6%20%28MinVG%29.md) | Bundesgesetz vom 22. März 1985 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassen- und Luftverkehr zweckgebundener Mittel (MinVG) | MinVG | 1985-01-01 | 2005-01-01 ([AS 2004 1633](https://fedlex.data.admin.ch/eli/oc/2004/200)) |
 | [725.116.23](725.116.23%20Verordnung%20%C3%BCber%20die%20Hauptstrassen.md) | Verordnung vom 8. April 1987 über die Hauptstrassen |  | 1987-01-01 | 1999-09-01 ([AS 1999 2204](https://fedlex.data.admin.ch/eli/oc/1999/349)) |
