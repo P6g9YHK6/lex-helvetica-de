@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 1994-10-20 |
 | [410.53](410.53%20Verordnung%20%C3%BCber%20den%20schulpsychologischen%20Dienst.md) | Verordnung über den schulpsychologischen Dienst |  | 1987-08-01 | 1987-08-01 |
 | [410.6](410.6%20Vereinbarung%20betreffend%20die%20F%C3%BChrung%20einer%20Beratungsstelle%20f%C3%BCr%20Heilp%C3%A4dagogische%20Fr%C3%BCherziehung%E2%80%A6.md) | Vereinbarung betreffend die Führung einer Beratungsstelle für Heilpädagogische Früherziehung für die Kantone Obwalden und Nidwalden |  | 1994-05-10 | 1994-05-10 |
+| [410.7](410.7%20Statut%20der%20Bildungsplanung%20Zentralschweiz%20%28BPZ-Statut%29.md) | Statut der Bildungsplanung Zentralschweiz | BPZ-Statut | 2000-07-01 | 2000-07-01 |
