@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2003-01-01 ([AS 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 2004-01-01 ([AS 2003 3837](https://fedlex.data.admin.ch/eli/oc/2003/560)) |
 | [831.201](831.201%20Verordnung%20%C3%BCber%20die%20Invalidenversicherung%20%28IVV%29.md) | Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV) | IVV | 1961-01-01 | 2003-08-01 ([AS 2003 2181](https://fedlex.data.admin.ch/eli/oc/2003/321)) |
 | [831.201.813](831.201.813%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Invalidenhilfe.md) | Verordnung vom 22. Dezember 2000 über die Förderung der Invalidenhilfe |  | 2001-01-01 | 2003-05-01 ([AS 2003 729](https://fedlex.data.admin.ch/eli/oc/2003/140)) |
 | [831.232.21](831.232.21%20Verordnung%20%C3%BCber%20Geburtsgebrechen%20%28GgV%29.md) | Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV) | GgV | 1986-01-01 | 2003-01-01 ([AS 2002 4232](https://fedlex.data.admin.ch/eli/oc/2002/690)) |
