@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
+![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
 
 ## Bereiche
 
@@ -20,7 +20,7 @@
 | [SH](Schaffhausen/) | Schaffhausen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schaffhausen/1%20Staat/">1</a> Staat - Volk - Behörden (1)</details> |
 | [SZ](Schwyz/) | Schwyz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (2)<br>📂 <a href="Schwyz/4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/">4</a> Planungs- und Baurecht, Strassen, Wege, Gewässer (2)</details> |
 | [SO](Solothurn/) | Solothurn | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="Solothurn/2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozessrecht, Vollstreckung (3)<br>📂 <a href="Solothurn/4%20Schule%2C%20Kirche%2C%20Kultur/">4</a> Schule, Kirche, Kultur (10)<br>📂 <a href="Solothurn/5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/">5</a> Polizei, Militär, Zivilschutz (1)<br>📂 <a href="Solothurn/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Verkehr (1)</details> |
-| [SG](St.%20Gallen/) | St. Gallen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="St.%20Gallen/1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">1</a> Grundlagen und Organisation von Kanton und Gemeinden (3)</details> |
+| [SG](St.%20Gallen/) | St. Gallen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="St.%20Gallen/1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">1</a> Grundlagen und Organisation von Kanton und Gemeinden (4)</details> |
 | [TG](Thurgau/) | Thurgau | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (5)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)</details> |
 | [UR](Uri/) | Uri | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (4)</details> |
