@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [641.111](641.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Erhebung%20der%20direkten%20Bundessteuer.md) | Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer |  | 2005-03-01 | 2005-03-01 |
 | [641.211](641.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20eidgen%C3%B6ssischen%20Verrechnungssteuer.md) | Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsbestimmungen über die pauschale Steueranrechnung |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
 | [641.412](641.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2002-01-01 | 2002-01-01 |
@@ -15,6 +16,7 @@
 | [641.414](641.414%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Quellensteuern%20von%20nat%C3%BCrlichen%20und%20juristischen%20Personen.md) | Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen |  | 2005-03-01 | 2005-03-01 ([OW OGS 2005, 007 - ABl 2005, 73](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/753/pdf_file)) |
 | [641.415](641.415%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20juristischen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei juristischen Personen |  | 1995-10-01 | 1995-10-01 ([OW OGS 1997, 013 - LB XXIV, 044](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1287/pdf_file)) |
 | [641.416](641.416%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20nat%C3%BCrlichen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei natürlichen Personen |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 029 - ABl 2001, 376](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
+| [641.417](641.417%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand.md) | Ausführungsbestimmungen über die Besteuerung nach dem Aufwand |  | 2005-03-01 | 2005-03-01 |
 | [641.418](641.418%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Errichtung%20des%20steuerlichen%20Nachlassinventars.md) | Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 031 - ABl 2001, 381](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [641.419](641.419%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerbezug.md) | Ausführungsbestimmungen über den Steuerbezug |  | 2002-01-01 | 2002-01-01 ([OW OGS 2001, 080 - ABl 2001, 1524](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
 | [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202004%20und%202005.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2004 und 2005 |  | 2005-01-01 | 2005-01-01 |
