@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [213.121](213.121%20Beschluss%20des%20Kantonsrates%20betreffend%20die%20Bezirksanwaltschaften%20in%20Z%C3%BCrich%2C%20Winterthur%20und%20Horgen.md) | Beschluss des Kantonsrates betreffend die Bezirksanwaltschaften in Zürich, Winterthur und Horgen |  | 1906-03-12 | 1906-03-12 |
 | [213.131](213.131%20Beschluss%20des%20Kantonsrates%20betreffend%20die%20Errichtung%20besonderer%20Bezirksanwaltschaften%E2%80%A6.md) | Beschluss des Kantonsrates betreffend die Errichtung besonderer Bezirksanwaltschaften in den Bezirken Meilen, Hinwil, Uster und Bülach |  | 1961-07-01 | 1961-07-01 |
+| [213.141](213.141%20Beschluss%20des%20Kantonsrates%20betreffend%20die%20Errichtung%20besonderer%20Bezirksanwaltschaften%E2%80%A6.md) | Beschluss des Kantonsrates betreffend die Errichtung besonderer Bezirksanwaltschaften in den Bezirken Affoltern, Pfäffikon und Dielsdorf |  | 1969-12-15 | 1969-12-15 |
