@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [61](61%20Volksschulen/) | Volksschulen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Volksschulen/611%20Organisation/">611</a> Organisation (3)<br>📂 <a href="61%20Volksschulen/612%20Lehrkr%C3%A4fte/">612</a> Lehrkräfte (1)<br>📂 <a href="61%20Volksschulen/613%20Unterricht/">613</a> Unterricht (2)</details> |
-| [62](62%20Sekundarstufe%20ll/) | Sekundarstufe ll | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Sekundarstufe%20ll/622%20Berufsbildung%20und%20Berufsberatung/">622</a> Berufsbildung und Berufsberatung (4)<br>📂 <a href="62%20Sekundarstufe%20ll/623%20Mittelschulen/">623</a> Mittelschulen (1)<br>📂 <a href="62%20Sekundarstufe%20ll/624%20Maturit%C3%A4tsschulen%20%28Gymnasien%29%2C%20Handels%E2%80%A6/">624</a> Maturitätsschulen (Gymnasien), Handels- und Fachmittelschulen (1)<br>📂 <a href="62%20Sekundarstufe%20ll/625%20Lehrerinnen-%20und%20Lehrerbildung/">625</a> Lehrerinnen- und Lehrerbildung (6)</details> |
+| [62](62%20Sekundarstufe%20ll/) | Sekundarstufe ll | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Sekundarstufe%20ll/620%20Interkantonale%20Vereinbarungen/">620</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="62%20Sekundarstufe%20ll/622%20Berufsbildung%20und%20Berufsberatung/">622</a> Berufsbildung und Berufsberatung (4)<br>📂 <a href="62%20Sekundarstufe%20ll/623%20Mittelschulen/">623</a> Mittelschulen (1)<br>📂 <a href="62%20Sekundarstufe%20ll/624%20Maturit%C3%A4tsschulen%20%28Gymnasien%29%2C%20Handels%E2%80%A6/">624</a> Maturitätsschulen (Gymnasien), Handels- und Fachmittelschulen (1)<br>📂 <a href="62%20Sekundarstufe%20ll/625%20Lehrerinnen-%20und%20Lehrerbildung/">625</a> Lehrerinnen- und Lehrerbildung (6)</details> |
 | [63](63%20Terti%C3%A4rstufe/) | Tertiärstufe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Terti%C3%A4rstufe/631%20Fachhochschulen%2C%20Fachschulen/">631</a> Fachhochschulen, Fachschulen (2)</details> |
 | [68](68%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="68%20Turnen%20und%20Sport/681.111%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20Turnen%20und%20Sport.md">681.111</a> Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport<br>📄 <a href="68%20Turnen%20und%20Sport/681.311%20Weisungen%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Volks-%20und%20Mittelschule.md">681.311</a> Weisungen über Turnen und Sport in der Volks- und Mittelschule<br>📄 <a href="68%20Turnen%20und%20Sport/681.312%20Weisungen%20%C3%BCber%20die%20Organisation%20und%20die%20Finanzierung%20des%20freiwilligen%20Schulsports.md">681.312</a> Weisungen über die Organisation und die Finanzierung des freiwilligen Schulsports</details> |
