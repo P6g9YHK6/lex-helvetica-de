@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.222.0](172.222.0%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Gesetz%29.md) | Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz) |  | 2001-03-01 | 2001-03-01 ([AS 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
+| [172.222.011](172.222.011%20Verordnung%20%C3%BCber%20die%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%E2%80%A6%20%28Verordnung%20angeschlossene%20Organisationen%29.md) | Verordnung vom 29. August 2001 über die der Pensionskasse des Bundes PUBLICA angeschlossenen Organisationen (Verordnung angeschlossene Organisationen) |  | 2001-10-01 | 2001-10-01 ([AS 2001 3044](https://fedlex.data.admin.ch/eli/oc/2001/454)) |
 | [172.222.012](172.222.012%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Kompetenzen%20an%20die%20Pensionskasse%20des%20Bundes%20PUBLICA.md) | Verordnung vom 27. Juni 2001 über die Delegation von Kompetenzen an die Pensionskasse des Bundes PUBLICA |  | 2001-08-01 | 2001-08-01 ([AS 2001 1973](https://fedlex.data.admin.ch/eli/oc/2001/298)) |
 | [172.222.1](172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md) | Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten) |  | 1995-01-01 | 1999-07-01 ([AS 1999 2450](https://fedlex.data.admin.ch/eli/oc/1999/375)) |
 | [172.222.11](172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md) | Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung) |  | 1995-01-01 | 2001-01-01 ([AS 2000 2849](https://fedlex.data.admin.ch/eli/oc/2000/487)) |
