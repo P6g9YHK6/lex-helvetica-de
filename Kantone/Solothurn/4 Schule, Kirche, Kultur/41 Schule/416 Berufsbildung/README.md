@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
