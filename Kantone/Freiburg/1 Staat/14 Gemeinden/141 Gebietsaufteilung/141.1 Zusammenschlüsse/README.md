@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Erlasse
 
@@ -54,3 +54,4 @@
 | [141.1.54](141.1.54%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Maules%2C%20Romanens%2C%20Rueyres-Treyfayes%20und%20S%C3%A2les.md) | Dekret über den Zusammenschluss der Gemeinden Maules, Romanens, Rueyres-Treyfayes und Sâles |  | 2001-01-01 | 2001-01-01 |
 | [141.1.55](141.1.55%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bionnens%2C%20Mossel%2C%20Ursy%20und%20Vauderens.md) | Dekret über den Zusammenschluss der Gemeinden Bionnens, Mossel, Ursy und Vauderens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.56](141.1.56%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Gillarens%2C%20Promasens%20und%20Rue.md) | Dekret über den Zusammenschluss der Gemeinden Gillarens, Promasens und Rue |  | 2001-01-01 | 2001-01-01 |
+| [141.1.57](141.1.57%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Albeuve%2C%20Lessoc%2C%20Montbovon%20und%20Neirivue.md) | Dekret über den Zusammenschluss der Gemeinden Albeuve, Lessoc, Montbovon und Neirivue |  | 2002-01-01 | 2002-01-01 |
