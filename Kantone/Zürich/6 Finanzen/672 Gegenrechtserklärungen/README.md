@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [672.101](672.101%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Bern%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Bern und dem Regierungsrat des Kantons Zürich über die Befreiung sozialer oder gemeinnütziger Institutionen von den direkten Staatsund Gemeindesteuern |  | 1947-08-13 | 1947-08-13 |
 | [672.108](672.108%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Zug%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zug und dem Regierungsrat des Kantons Zürich über die Befreiung öffentlicher, kirchlicher oder gemeinnütziger Institutionen von den direkten Staats- und Gemeindesteuern |  | 1949-08-18 | 1949-08-18 |
 | [672.111](672.111%20Gegenrechtserkl%C3%A4rungen%20des%20Regierungsrates%20des%20Kantons%20Z%C3%BCrich%20und%20des%20Regierungsrates%20des%20Kantons%E2%80%A6.md) | Gegenrechtserklärungen des Regierungsrates des Kantons Zürich und des Regierungsrates des Kantons Basel-Stadt über Steuerbefreiungen von Personalfürsorge- Einrichtungen interkantonaler Unternehmungen |  | 1953-12-18 | 1953-12-18 |
+| [672.113](672.113%20Steuerbefreiung%20%28Gegenrechtsvereinbarung%29.md) | Steuerbefreiung (Gegenrechtsvereinbarung) |  | 1984-03-07 | 1984-03-07 |
 | [672.116](672.116%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.%20Gallen%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons St. Gallen und dem Regierungsrat des Kantons Zürich über die Befreiung öffentlicher, sozialer oder gemeinnütziger Institutionen von den direkten Staats- und Gemeindesteuern |  | 1956-01-01 | 1956-01-01 |
 | [672.601](672.601%20Gegenrechtserkl%C3%A4rungen%20zwischen%20dem%20Kanton%20Bern%20und%20dem%20Kanton%20Z%C3%BCrich%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen zwischen dem Kanton Bern und dem Kanton Zürich betreffend Befreiung von der Erbschaftssteuer |  | 1927-09-29 | 1927-09-29 |
 | [672.602](672.602%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich einerseits und dem Regierungsrat des Kantons Luzern anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1929-07-15 | 1929-07-15 |
