@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,6 @@
 | [14](14%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt%2C%20Ausweisschriften/) | Bürgerrecht, Niederlassung und Aufenthalt, Ausweisschriften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt%2C%20Ausweisschriften/142%20Niederlassung%20und%20Aufenthalt/">142</a> Niederlassung und Aufenthalt (1)</details> |
 | [15](15%20Grundrechte/) | Grundrechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="15%20Grundrechte/151.101%20Verordnung%20%C3%BCber%20die%20Schlichtungsstelle%20bei%20Diskriminierungen%20im%20Erwerbsleben.md">151.101</a> Verordnung über die Schlichtungsstelle bei Diskriminierungen im Erwerbsleben</details> |
 | [16](16%20Politische%20Rechte/) | Politische Rechte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Politische%20Rechte/160%20Allgemeines/">160</a> Allgemeines (1)<br>📂 <a href="16%20Politische%20Rechte/161%20Wahl%20des%20Kantonsrates/">161</a> Wahl des Kantonsrates (1)<br>📂 <a href="16%20Politische%20Rechte/165%20Eidgen%C3%B6ssische%20Wahlen/">165</a> Eidgenössische Wahlen (1)</details> |
-| [17](17%20Beh%C3%B6rden%20und%20Verwaltung/) | Behörden und Verwaltung | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/170%20Allgemeine%20Bestimmungen/">170</a> Allgemeine Bestimmungen (3)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/172%20Regierungsrat%20und%20Verwaltung/">172</a> Regierungsrat und Verwaltung (3)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/173%20Richterliche%20Beh%C3%B6rden/">173</a> Richterliche Behörden (7)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/174%20Datenschutz/">174</a> Datenschutz (1)</details> |
+| [17](17%20Beh%C3%B6rden%20und%20Verwaltung/) | Behörden und Verwaltung | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/170%20Allgemeine%20Bestimmungen/">170</a> Allgemeine Bestimmungen (4)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/172%20Regierungsrat%20und%20Verwaltung/">172</a> Regierungsrat und Verwaltung (4)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/173%20Richterliche%20Beh%C3%B6rden/">173</a> Richterliche Behörden (7)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/174%20Datenschutz/">174</a> Datenschutz (1)</details> |
 | [18](18%20Personalrecht/) | Personalrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Personalrecht/185%20Berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">185</a> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (1)</details> |
 | [19](19%20Internationale%20und%20interkantonale%20Beziehungen/) | Internationale und interkantonale Beziehungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="19%20Internationale%20und%20interkantonale%20Beziehungen/195.001%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md">195.001</a> Vereinbarung über die Konferenz der Kantonsregierungen</details> |
