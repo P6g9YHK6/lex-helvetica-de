@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 237](https://img.shields.io/badge/Erlasse-237-A3261F)
+![Erlasse: 238](https://img.shields.io/badge/Erlasse-238-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [V](V%20Schutz%20und%20Abwehr/) | Schutz und Abwehr | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20Schutz%20und%20Abwehr/V%20A%20Polizei/">V A</a> Polizei (10)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20D%20Sachversicherungen/">V D</a> Sachversicherungen (2)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20E%20Milit%C3%A4rwesen/">V E</a> Militärwesen (2)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20F%20Zivilschutz/">V F</a> Zivilschutz (2)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20H%20Landesversorgung/">V H</a> Landesversorgung (1)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20A%20Finanzen/">VI A</a> Finanzen (1)<br>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (4)<br>📂 <a href="VI%20Finanzen/VI%20D%20Steuerabkommen/">VI D</a> Steuerabkommen (5)<br>📂 <a href="VI%20Finanzen/VI%20E%20Regalien/">VI E</a> Regalien (13)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
 | [VII](VII%20Raumplanung/) | Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie | <details><summary>39 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20Raumplanung/VII%20A%20Raumplanung/">VII A</a> Raumplanung (2)<br>📂 <a href="VII%20Raumplanung/VII%20B%20Bauwesen/">VII B</a> Bauwesen (20)<br>📂 <a href="VII%20Raumplanung/VII%20C%20%C3%96ffentliche%20Werke/">VII C</a> Öffentliche Werke (7)<br>📂 <a href="VII%20Raumplanung/VII%20D%20Verkehr/">VII D</a> Verkehr (10)</details> |
-| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>46 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (15)<br>📂 <a href="VIII%20Gesundheit/VIII%20B%20Umweltschutz/">VIII B</a> Umweltschutz (6)<br>📂 <a href="VIII%20Gesundheit/VIII%20C%20Arbeit/">VIII C</a> Arbeit (7)<br>📂 <a href="VIII%20Gesundheit/VIII%20D%20Sozialversicherungen/">VIII D</a> Sozialversicherungen (8)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (10)</details> |
+| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>47 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (15)<br>📂 <a href="VIII%20Gesundheit/VIII%20B%20Umweltschutz/">VIII B</a> Umweltschutz (7)<br>📂 <a href="VIII%20Gesundheit/VIII%20C%20Arbeit/">VIII C</a> Arbeit (7)<br>📂 <a href="VIII%20Gesundheit/VIII%20D%20Sozialversicherungen/">VIII D</a> Sozialversicherungen (8)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (10)</details> |
