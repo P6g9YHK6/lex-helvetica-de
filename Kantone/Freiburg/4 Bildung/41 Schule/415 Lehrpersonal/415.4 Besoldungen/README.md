@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.4.42](415.4.42%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Praktikumsbetreuung%20auf%20der%20Vorschul%E2%80%A6.md) | Verordnung über die Entschädigung für die Praktikumsbetreuung auf der Vorschul- oder Primarschulstufe |  | 2002-09-01 | 2002-09-01 ([FR 2003_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2809/pdf_file)) |
 | [415.4.62](415.4.62%20Beschluss%20betreffend%20die%20Auszahlung%20der%20Besoldungen%20an%20die%20Lehrerschaft%20der%20IV-Hilfsklassen.md) | Beschluss betreffend die Auszahlung der Besoldungen an die Lehrerschaft der IV-Hilfsklassen |  | 1975-01-01 | 1975-01-01 |
