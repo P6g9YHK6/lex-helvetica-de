@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [215.1](215.1%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-08-01 | 2004-08-01 |
 | [215.10](215.10%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Mittelschulgesetzes.md) | Regierungsratsbeschluss über den Vollzug des Mittelschulgesetzes |  | 1984-08-01 | 1994-08-01 |
 | [215.11](215.11%20Mittelschulverordnung%20%28MSV%29.md) | Mittelschulverordnung | MSV | 2000-08-01 | 2000-08-01 |
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
