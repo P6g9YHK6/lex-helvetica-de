@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [40](40%20Allgemeines/) | Allgemeines | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Allgemeines/400%20Interkantonale%20Vereinbarungen/">400</a> Interkantonale Vereinbarungen – Anerkennungen (6)<br>📂 <a href="40%20Allgemeines/401%20Schule/">401</a> Schule (3)<br>📂 <a href="40%20Allgemeines/403%20Finanzielles/">403</a> Finanzielles – Versicherungen (1)</details> |
 | [41](41%20Lehrkr%C3%A4fte/) | Lehrkräfte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Lehrkr%C3%A4fte/411%20Dienstverh%C3%A4ltnis/">411</a> Dienstverhältnis – Besoldung (1)<br>📂 <a href="41%20Lehrkr%C3%A4fte/413%20Pensionen/">413</a> Pensionen – Zulagen (1)</details> |
-| [42](42%20Schulen/) | Schulen | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Schulen/420%20Schulabkommen/">420</a> Schulabkommen (4)<br>📂 <a href="42%20Schulen/421%20Volksschule/">421</a> Volksschule (3)<br>📂 <a href="42%20Schulen/422%20Berufsbildung/">422</a> Berufsbildung – Berufsschulen (1)<br>📂 <a href="42%20Schulen/425%20Lehrerbildung/">425</a> Lehrerbildung (1)<br>📂 <a href="42%20Schulen/426%20Fachhochschulen/">426</a> Fachhochschulen (3)<br>📂 <a href="42%20Schulen/427%20Hochschulen/">427</a> Hochschulen (3)<br>📂 <a href="42%20Schulen/428%20Besondere%20Betreuungsbed%C3%BCrfnisse/">428</a> Besondere Betreuungsbedürfnisse – Sonderschulung (3)</details> |
+| [42](42%20Schulen/) | Schulen | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Schulen/420%20Schulabkommen/">420</a> Schulabkommen (4)<br>📂 <a href="42%20Schulen/421%20Volksschule/">421</a> Volksschule (3)<br>📂 <a href="42%20Schulen/422%20Berufsbildung/">422</a> Berufsbildung – Berufsschulen (2)<br>📂 <a href="42%20Schulen/425%20Lehrerbildung/">425</a> Lehrerbildung (1)<br>📂 <a href="42%20Schulen/426%20Fachhochschulen/">426</a> Fachhochschulen (3)<br>📂 <a href="42%20Schulen/427%20Hochschulen/">427</a> Hochschulen (3)<br>📂 <a href="42%20Schulen/428%20Besondere%20Betreuungsbed%C3%BCrfnisse/">428</a> Besondere Betreuungsbedürfnisse – Sonderschulung (3)</details> |
 | [47](47%20Ausbildungsbeitr%C3%A4ge/) | Ausbildungsbeiträge | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/471%20Allgemeines/">471</a> Allgemeines (2)<br>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/473%20Ausserkantonale%20Ausbildungen/">473</a> Ausserkantonale Ausbildungen (1)</details> |
 | [49](49%20Wissenschaft/) | Wissenschaft – Bibliotheken – Kultur | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="49%20Wissenschaft/490%20Vereinbarungen/">490</a> Vereinbarungen (1)<br>📂 <a href="49%20Wissenschaft/493%20Bibliothek/">493</a> Bibliothek – Kunsthaus (1)<br>📂 <a href="49%20Wissenschaft/495%20Kultur/">495</a> Kultur – Reglemente (1)<br>📂 <a href="49%20Wissenschaft/497%20Kulturdenkm%C3%A4ler/">497</a> Kulturdenkmäler (1)</details> |
