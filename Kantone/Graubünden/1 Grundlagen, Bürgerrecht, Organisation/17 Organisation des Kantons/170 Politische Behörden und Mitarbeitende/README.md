@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [170.500](170.500%20Verordnung%20%C3%BCber%20den%20Einsatz%20der%20Informatik%20in%20der%20Kantonalen%20Verwaltung%E2%80%A6%20%28Informatik-Verordnung%2C%20InfV%29.md) | Verordnung über den Einsatz der Informatik in der Kantonalen Verwaltung Graubünden | Informatik-Verordnung, InfV | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Verordnung%20%C3%BCber%20die%20Unterschriftsberechtigung%20f%C3%BCr%20Verf%C3%BCgungen%20und%20Beschwerdeentscheide%E2%80%A6.md) | Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen und Ämtern |  | 1995-03-01 | 1995-03-01 |
 | [170.700](170.700%20Verordnung%20%C3%BCber%20die%20Deckung%20des%20B%C3%BCrobedarfs%20in%20der%20kantonalen%20Verwaltung.md) | Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung |  | 2002-01-01 | 2002-01-01 |
+| [170.800](170.800%20Verordnung%20%C3%BCber%20die%20Bewirtschaftung%20der%20Parkpl%C3%A4tze%20der%20kantonalen%20Verwaltung%20%28Parkplatzverordnung%2C%20PPV%29.md) | Verordnung über die Bewirtschaftung der Parkplätze der kantonalen Verwaltung | Parkplatzverordnung, PPV | 2003-07-01 | 2003-07-01 ([GR 2003-019](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/547/pdf_file)) |
