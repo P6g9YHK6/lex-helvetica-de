@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [I D/24/1](I%20D-24-1%20Publikationsgesetz%20%28PubG%29.md) | Publikationsgesetz | PubG | 1973-05-06 | 1973-05-06 ([GL SBE 2014 34](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/114/pdf_file)) |
 | [I D/24/2](I%20D-24-2%20Publikationsverordnung%20%28PubV%29.md) | Publikationsverordnung | PubV | 1974-09-25 | 1974-09-25 |
+| [I D/24/5](I%20D-24-5%20Beschluss%20%C3%BCber%20das%20Inkrafttreten%20der%20Gesetzessammlung%20und%20der%20Artikel%205-10%E2%80%A6.md) | Beschluss über das Inkrafttreten der Gesetzessammlung und der Artikel 5-10 der Publikationsverordnung |  | 1976-07-01 | 1976-07-01 |
