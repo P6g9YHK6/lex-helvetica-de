@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [500](500%20Allgemeine%20Bestimmungen%2C%20Krankheitsbek%C3%A4mpfung/) | Allgemeine Bestimmungen, Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="500%20Allgemeine%20Bestimmungen%2C%20Krankheitsbek%C3%A4mpfung/500.400%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Schutzimpfungen%20gegen%20%C3%BCbertragbare%20Krankheiten%20%28Impfgesetz%29.md">500.400</a> Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten<br>📄 <a href="500%20Allgemeine%20Bestimmungen%2C%20Krankheitsbek%C3%A4mpfung/500.710%20J%C3%A4hrlicher%20Betriebsbeitrag%20f%C3%BCr%20das%20Laboratorium%20f%C3%BCr%20experimentelle%20Chirurgie%20in%20Davos.md">500.710</a> Jährlicher Betriebsbeitrag für das Laboratorium für experimentelle Chirurgie in Davos</details> |
-| [504](504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/) | Heilmittel, Betäubungsmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/504.150%20Inkraftsetzung%20der%20Schweizerischen%20Pharmakop%C3%B6e%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md">504.150</a> Inkraftsetzung der Schweizerischen Pharmakopöe für den Kanton Graubünden</details> |
+| [504](504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/) | Heilmittel, Betäubungsmittel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/504.150%20Inkraftsetzung%20der%20Schweizerischen%20Pharmakop%C3%B6e%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md">504.150</a> Inkraftsetzung der Schweizerischen Pharmakopöe für den Kanton Graubünden<br>📄 <a href="504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/504.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md">504.300</a> Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel</details> |
