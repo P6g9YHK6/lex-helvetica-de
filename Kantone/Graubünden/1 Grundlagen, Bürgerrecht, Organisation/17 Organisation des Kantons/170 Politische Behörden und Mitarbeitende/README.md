@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [170.480](170.480%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20nichtversicherte%20Risiken%20der%20kantonalen%20Verwaltungs-%20und%20Schulbetriebe.md) | Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe |  | 1999-10-26 | 1999-10-26 |
 | [170.500](170.500%20Verordnung%20%C3%BCber%20den%20Einsatz%20der%20Informatik%20in%20der%20Kantonalen%20Verwaltung%E2%80%A6%20%28Informatik-Verordnung%2C%20InfV%29.md) | Verordnung über den Einsatz der Informatik in der Kantonalen Verwaltung Graubünden | Informatik-Verordnung, InfV | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Verordnung%20%C3%BCber%20die%20Unterschriftsberechtigung%20f%C3%BCr%20Verf%C3%BCgungen%20und%20Beschwerdeentscheide%E2%80%A6.md) | Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen und Ämtern |  | 1995-03-01 | 1995-03-01 |
+| [170.700](170.700%20Verordnung%20%C3%BCber%20die%20Deckung%20des%20B%C3%BCrobedarfs%20in%20der%20kantonalen%20Verwaltung.md) | Verordnung über die Deckung des Bürobedarfs in der kantonalen Verwaltung |  | 2002-01-01 | 2002-01-01 |
