@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [192.111](192.111%20Vereinbarung%20zwischen%20der%20Evangelisch-reformierten%2C%20der%20R%C3%B6misch-katholischen%E2%80%A6.md) | Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien |  | 2001-01-01 | 2001-01-01 |
 | [192.12](192.12%20Regierungsratsbeschluss%20betreffend%20das%20Kirchen-%20und%20Schulgut%20nach%20der%20Neuordnung%20des%20Kirchenwesens.md) | Regierungsratsbeschluss betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens |  | 1953-01-01 | 1953-01-01 |
 | [194](194%20Verfassung%20der%20Evangelisch-reformierten%20Kirche%20des%20Kantons%20Basel-Landschaft%20%28Kirchenverfassung%2C%20KiV%29.md) | Verfassung der Evangelisch-reformierten Kirche des Kantons Basel-Landschaft | Kirchenverfassung, KiV | 2001-07-01 | 2001-07-01 |
+| [194.1](194.1%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [195.1](195.1%20Vereinigungs-Urkunde.md) | Vereinigungs-Urkunde |  | 1815-11-07 | 1815-11-07 |
 | [195.2](195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel.md) | Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel |  | 1828-03-26 | 1828-03-26 |
 | [195.3](195.3%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Lucern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md) | Übereinkunft zwischen den hohen Ständen Lucern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel |  | 1828-03-26 | 1828-03-26 |
