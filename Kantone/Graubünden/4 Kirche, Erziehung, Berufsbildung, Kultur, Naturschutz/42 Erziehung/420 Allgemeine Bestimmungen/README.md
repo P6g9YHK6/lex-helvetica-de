@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [420.150](420.150%20Verordnung%20%C3%BCber%20die%20Registrierung%20von%20Ausbildungsinstitutionen%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die Registrierung von Ausbildungsinstitutionen im Kanton Graubünden |  | 2003-01-01 | 2003-01-01 |
 | [420.200](420.200%20Verordnung%20%C3%BCber%20die%20Wohnheime%20der%20kantonalen%20Schulen.md) | Verordnung über die Wohnheime der kantonalen Schulen |  | 2000-08-01 | 2000-08-01 |
 | [420.510](420.510%20Verordnung%20betreffend%20Aufnahme%20von%20vierj%C3%A4hrigen%20Kindern%20in%20den%20Kindergarten.md) | Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20W%C3%A4hlbarkeit%20von%20Kinderg%C3%A4rtnerinnen.md) | Wählbarkeit von Kindergärtnerinnen |  | 1994-03-08 | 1994-03-08 |
