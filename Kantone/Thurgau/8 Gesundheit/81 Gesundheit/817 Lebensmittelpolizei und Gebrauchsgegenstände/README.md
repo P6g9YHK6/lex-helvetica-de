@@ -1,0 +1,11 @@
+# 📂 TG 817: Lebensmittelpolizei und Gebrauchsgegenstände
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [817.21](817.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Lebensmittelkontrolle.md) | Verordnung des Regierungsrates über die Lebensmittelkontrolle |  | 1995-07-01 | 1995-07-01 |
