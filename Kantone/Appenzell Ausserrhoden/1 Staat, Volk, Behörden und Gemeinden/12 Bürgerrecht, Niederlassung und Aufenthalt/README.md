@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [121](121%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="121%20B%C3%BCrgerrecht/121.1%20Gesetz%20%C3%BCber%20das%20Landrecht%20und%20das%20Gemeindeb%C3%BCrgerrecht.md">121.1</a> Gesetz über das Landrecht und das Gemeindebürgerrecht</details> |
-| [122](122%20Niederlassung%20und%20Aufenthalt/) | Niederlassung und Aufenthalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122%20Niederlassung%20und%20Aufenthalt/122.12%20Verordnung%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20von%20Schweizern.md">122.12</a> Verordnung über die Niederlassung und den Aufenthalt von Schweizern<br>📄 <a href="122%20Niederlassung%20und%20Aufenthalt/122.21%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md">122.21</a> Verordnung zur Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer</details> |
+| [122](122%20Niederlassung%20und%20Aufenthalt/) | Niederlassung und Aufenthalt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="122%20Niederlassung%20und%20Aufenthalt/122.12%20Verordnung%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20von%20Schweizern.md">122.12</a> Verordnung über die Niederlassung und den Aufenthalt von Schweizern<br>📄 <a href="122%20Niederlassung%20und%20Aufenthalt/122.21%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md">122.21</a> Verordnung zur Bundesgesetzgebung über Aufenthalt und Niederlassung der Ausländer<br>📄 <a href="122%20Niederlassung%20und%20Aufenthalt/122.24%20Asylverordnung%20%28KR%20AsylVo%29.md">122.24</a> Asylverordnung</details> |
