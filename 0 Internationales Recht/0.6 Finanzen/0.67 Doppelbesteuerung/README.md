@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.672.933.62](0.672.933.62%20Abkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%281951%29.md) | Abkommen vom 9. Juli 1951 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbanfallsteuern |  | 1952-09-17 | 1952-09-17 ([AS 1952 643](https://fedlex.data.admin.ch/eli/oc/1952/643_659_661)) |
 | [0.672.963.62](0.672.963.62%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20zur%20Vermeidung%20der%20Doppelbesteuerung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 12. November 1951 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Erbschaftssteuern (mit Schlussprotokoll) |  | 1952-01-09 | 1952-01-09 ([AS 1952 177](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
