@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Erlasse
 
@@ -86,6 +86,7 @@
 | [0.748.131.934.911](0.748.131.934.911%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinander%20liegender%E2%80%A6%20%281994%29.md) | Notenaustausch vom 19. Dezember 1994 zwischen der Schweiz und Frankreich über die Errichtung nebeneinander liegender Grenzabfertigungsstellen auf dem Flughafen Genf-Cointrin |  | 1994-12-19 | 1994-12-19 ([AS 1995 4078](https://fedlex.data.admin.ch/eli/oc/1995/4078_4078_4078)) |
 | [0.748.131.934.92](0.748.131.934.92%20Franz%C3%B6sisch-schweizerischer%20Staatsvertrag%20%C3%BCber%20den%20Bau%20und%20Betrieb%20des%20Flughafens%E2%80%A6%20%281949%29.md) | Französisch-schweizerischer Staatsvertrag vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1950-11-25 | 1971-02-25 ([AS 1950 1297](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.920](0.748.131.934.920%20Notenaustausch%20%C3%BCber%20den%20Nachtrag%20Nr.%203%20zum%20Anhang%20II%20%28Pflichtenheft%29%E2%80%A6%20%281996%29.md) | Notenaustausch vom 12./29. Februar 1996 über den Nachtrag Nr. 3 zum Anhang II (Pflichtenheft) des französisch-schweizerischen Staatsvertrages vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1996-02-29 | 1996-02-29 ([AS 1996 1225](https://fedlex.data.admin.ch/eli/oc/1996/1225_1225_1225)) |
+| [0.748.131.934.921](0.748.131.934.921%20Notenaustausch-16.%20Januar%201998%20%C3%BCber%20den%20Nachtrag%20Nr.%204%20zum%20Anhang%20II%20%28Pflichtenheft%29%E2%80%A6%20%281997%29.md) | Notenaustausch vom 19. November 1997/16. Januar 1998 über den Nachtrag Nr. 4 zum Anhang II (Pflichtenheft) des französisch-schweizerischen Staatsvertrages vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1998-01-16 | 1998-01-16 ([AS 1998 1781](https://fedlex.data.admin.ch/eli/oc/1998/1781_1781_1781)) |
 | [0.748.131.934.922.1](0.748.131.934.922.1%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281982%29.md) | Notenaustausch vom 12. August 1982 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1982-08-12 | 1982-08-12 ([AS 1982 1649](https://fedlex.data.admin.ch/eli/oc/1982/1649_1649_1649)) |
 | [0.748.131.934.922.2](0.748.131.934.922.2%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281985%29.md) | Notenaustausch vom 16. Januar 1985 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1985-01-16 | 1985-01-16 ([AS 1985 246](https://fedlex.data.admin.ch/eli/oc/1985/246_246_246)) |
 | [0.748.131.934.923](0.748.131.934.923%20Notenwechsel%20betreffend%20Erhebung%20der%20Umsatzsteuer%20auf%20den%20Bau-%20und%20Einrichtungsarbeiten%E2%80%A6%20%281965%29.md) | Notenwechsel vom 15. Mai 1965 betreffend Erhebung der Umsatzsteuer auf den Bau- und Einrichtungsarbeiten des Flughafens Basel-Mülhausen |  | 1965-05-15 | 1965-05-15 ([AS 1965 779](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
