@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [834.1.2](834.1.2%20Gesetz%20%C3%BCber%20die%20sonder-%20und%20sozialp%C3%A4dagogischen%20Institutionen%20und%20die%20professionellen%E2%80%A6%20%28SIPG%29.md) | Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien | SIPG | 1988-01-01 | 1992-01-01 |
+| [834.1.2](834.1.2%20Gesetz%20%C3%BCber%20die%20sonder-%20und%20sozialp%C3%A4dagogischen%20Institutionen%20und%20die%20professionellen%E2%80%A6%20%28SIPG%29.md) | Gesetz über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien | SIPG | 1988-01-01 | 1995-09-01 |
 | [834.1.21](834.1.21%20Reglement%20%C3%BCber%20die%20sonder-%20und%20sozialp%C3%A4dagogischen%20Institutionen%20und%20die%20professionellen%E2%80%A6%20%28SIPR%29.md) | Reglement über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien | SIPR | 1988-01-01 | 1992-01-01 |
 | [834.1.41](834.1.41%20Beschluss%20%C3%BCber%20die%20Errichtung%20und%20die%20Organisation%20der%20%C3%B6ffentlich-rechtlichen%20Stiftung%20%C2%ABBellevue%C2%BB%E2%80%A6.md) | Beschluss über die Errichtung und die Organisation der öffentlich-rechtlichen Stiftung «Bellevue» für psychisch und geistig behinderte Personen |  | 1992-01-01 | 1992-01-01 |
 | [834.1.5](834.1.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1987-01-01 | 1987-01-01 |
