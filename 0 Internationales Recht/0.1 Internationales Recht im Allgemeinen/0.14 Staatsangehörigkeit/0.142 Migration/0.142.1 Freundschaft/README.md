@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -60,6 +60,7 @@
 | [0.142.114.547](0.142.114.547%20Abrede%20mit%20Italien%20betreffend%20die%20Aus%C3%BCbung%20des%20Ingenieur-%20und%20Architektenberufes%20%281934%29.md) | Abrede vom 5. Mai 1934 zwischen der Schweiz und Italien betreffend die Ausübung des Ingenieur- und Architektenberufes |  | 1938-01-11 | 1938-01-11 ([AS 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.891](0.142.114.891%20Notenaustausch%20betreffend%20die%20Anerkennung%20Libanons%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Libanons |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.114.941](0.142.114.941%20Freundschafts-%20und%20Handelsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Freundschafts- und Handelsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1964-09-22 | 1964-09-22 ([AS 1965 381](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Vereinbarung%20mit%20Luxemburg%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 20. Oktober 1948 zwischen der Schweiz und Luxemburg über den Austausch von Stagiaires |  | 1948-10-20 | 1948-10-20 ([AS 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
