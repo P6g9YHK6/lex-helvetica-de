@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [211.4](211.4%20Sachenrecht/) | Sachenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="211.4%20Sachenrecht/211.43%20Grundbuch/">211.43</a> Grundbuch (2)</details> |
+| [211.4](211.4%20Sachenrecht/) | Sachenrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="211.4%20Sachenrecht/211.42%20Fahrnispfand/">211.42</a> Fahrnispfand (1)<br>📂 <a href="211.4%20Sachenrecht/211.43%20Grundbuch/">211.43</a> Grundbuch (2)</details> |
 | [218](218%20Notariatswesen/) | Notariatswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="218%20Notariatswesen/218.5%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20neue%20Feststellung%E2%80%A6.md">218.5</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn</details> |
