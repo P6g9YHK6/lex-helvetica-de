@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [813.1](813.1%20Spit%C3%A4ler/) | Spitäler | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="813.1%20Spit%C3%A4ler/813.130%20Beschluss%20%C3%BCber%20die%20Einrichtung%20und%20F%C3%BChrung%20einer%20Kinderkrippe%20im%20Kantonsspital%20Schaffhausen.md">813.130</a> Beschluss über die Einrichtung und Führung einer Kinderkrippe im Kantonsspital Schaffhausen</details> |
+| [813.6](813.6%20Ausserkantonale%20Kranken-%20und%20Pflegeanstalten/) | Ausserkantonale Kranken- und Pflegeanstalten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="813.6%20Ausserkantonale%20Kranken-%20und%20Pflegeanstalten/813.610%20Dekret%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20f%C3%BCr%20Schaffhauser%20Kantonseinwohner%20in%20ausserkantonalen%E2%80%A6.md">813.610</a> Dekret über die Ausrichtung von Beiträgen für Schaffhauser Kantonseinwohner in ausserkantonalen Krankenanstalten</details> |
