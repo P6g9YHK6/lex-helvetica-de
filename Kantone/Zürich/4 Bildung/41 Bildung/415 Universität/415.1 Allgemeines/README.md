@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
 | [415.111.6](415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md) | Gebührenordnung für die Benützung von Universitätsräumen |  | 1986-10-01 | 1986-10-01 |
+| [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
 | [415.17](415.17%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28Beitritt%29.md) | Interkantonale Universitätsvereinbarung (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 1998-04-01 |
 | [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
