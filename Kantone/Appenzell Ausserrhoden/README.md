@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [5](5%20Landesverteidigung%2C%20Polizei/) | Landesverteidigung, Polizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung%2C%20Polizei/51%20Landesverteidigung/">51</a> Landesverteidigung (2)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/62%20Steuern%20und%20Abgaben/">62</a> Steuern und Abgaben (1)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/71%20Allgemeine%20Bestimmungen/">71</a> Allgemeine Bestimmungen (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Wasserbau%20und%20Wasserwirtschaft/">74</a> Wasserbau und Wasserwirtschaft (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/75%20Energie/">75</a> Energie (2)</details> |
-| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/82%20Arbeit/">82</a> Arbeit (2)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/83%20Sozialversicherung/">83</a> Sozialversicherung (3)</details> |
+| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/82%20Arbeit/">82</a> Arbeit (3)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/83%20Sozialversicherung/">83</a> Sozialversicherung (3)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/95%20Industrie%2C%20Gewerbe%20und%20Handel/">95</a> Industrie, Gewerbe und Handel (6)</details> |
