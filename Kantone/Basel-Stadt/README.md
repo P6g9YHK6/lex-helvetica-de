@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Bereiche
 
@@ -16,7 +16,7 @@
 | [6](6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/) | Finanzen · Staatliche Liegenschaften und Materiallagerplätze · Monopole | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/64%20Allgemeine%20Steuern/">64</a> Allgemeine Steuern (3)<br>📂 <a href="6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/">68</a> Staatliche Liegenschaften · Materiallagerplätze · Industriegeleise (4)</details> |
 | [7](7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/77%20Wasser%20%C2%B7%20Energie/">77</a> Wasser · Energie (7)<br>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (5)</details> |
 | [8](8%20Arbeit%20%C2%B7%20Soziale%20Sicherheit/) | Arbeit · Soziale Sicherheit | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Arbeit%20%C2%B7%20Soziale%20Sicherheit/82%20Familienzulagen%20f%C3%BCr%20Arbeitnehmende/">82</a> Familienzulagen für Arbeitnehmende (1)<br>📂 <a href="8%20Arbeit%20%C2%B7%20Soziale%20Sicherheit/86%20Soziale%20Wohnungsvorsorge%20%C2%B7%20Heime%20%C2%B7%20Behindertenhilfe/">86</a> Soziale Wohnungsvorsorge · Heime · Behindertenhilfe (5)</details> |
-| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (3)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (11)</details> |
+| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (3)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (12)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (4)</details> |
 | [BeE](BeE%20Einwohnergemeinde%20Bettingen/) | Einwohnergemeinde Bettingen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%20Einwohnergemeinde%20Bettingen/BeE%201%20Grundlagen%20%C2%B7%20Organisation/">BeE 1</a> Grundlagen · Organisation (1)</details> |
 | [RiE](RiE%20Einwohnergemeinde%20Riehen/) | Einwohnergemeinde Riehen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%201%20Grundlagen%20%C2%B7%20Organisation/">RiE 1</a> Grundlagen · Organisation (3)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%208%20Soziale%20Sicherheit/">RiE 8</a> Soziale Sicherheit (1)</details> |
