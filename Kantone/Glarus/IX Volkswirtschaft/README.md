@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [IX B](IX%20B%20Handel%2C%20Gewerbe%2C%20Industrie/) | Handel, Gewerbe, Industrie | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B%20Handel%2C%20Gewerbe%2C%20Industrie/IX%20B/">IX B</a>  (12)</details> |
 | [IX C](IX%20C%20Fremdenverkehr%20und%20Tourismus/) | Fremdenverkehr und Tourismus | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IX%20C%20Fremdenverkehr%20und%20Tourismus/IX%20C-2%20Beschluss%20%C3%BCber%20das%20Bergf%C3%BChrerwesen.md">IX C/2</a> Beschluss über das Bergführerwesen</details> |
 | [IX D](IX%20D%20Landwirtschaft/) | Landwirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D%20Landwirtschaft/IX%20D/">IX D</a>  (7)</details> |
+| [IX E](IX%20E%20Forstwesen/) | Forstwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20E%20Forstwesen/IX%20E/">IX E</a>  (1)</details> |
