@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [938](938%20Gesetz%20%C3%BCber%20die%20Viehversicherung.md) | Gesetz über die Viehversicherung |  | 1995-01-01 | 2003-07-01 |
-| [938a](938a%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Viehversicherung.md) | Vollziehungsverordnung zum Gesetz über die Viehversicherung |  | 1995-01-01 | 1995-01-01 |
+| [938a](938a%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Viehversicherung.md) | Vollziehungsverordnung zum Gesetz über die Viehversicherung |  | 1995-01-01 | 2003-07-01 |
