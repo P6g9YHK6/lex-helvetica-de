@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [712.1](712.1%20Abfallgesetz%20%28AbfG%29.md) | Abfallgesetz | AbfG | 2004-05-01 | 2004-05-01 |
 | [712.11](712.11%20Abfallverordnung%20%28AbfV%29.md) | Abfallverordnung | AbfV | 2001-01-01 | 2001-01-01 |
 | [712.12](712.12%20Deponienachsorgeverordnung%20%28DeNaV%29.md) | Deponienachsorgeverordnung | DeNaV | 2001-01-01 | 2001-01-01 |
 | [712.41](712.41%20Sonderabfall-Abgabeverordnung.md) | Sonderabfall-Abgabeverordnung |  | 2003-07-01 | 2003-07-01 |
