@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 1995-02-28 |
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen vom 29. Oktober 2004 |  | 1989-01-01 | 1989-01-01 |
+| [350.410](350.410%20Ausf%C3%BChrungsbestimmungen%20zur%20ostschweizerischen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Ausführungsbestimmungen zur ostschweizerischen Vereinbarung über den Vollzug freiheitsentziehender Strafen und Massnahmen |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20der%20Untersuchungsgefangenen.md) | Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen |  | 1995-05-01 | 1995-05-01 |
 | [350.460](350.460%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20im%20Kanton%20Graub%C3%BCnden%20--%20350.510%20%28Justizvollzugsverordnung%29.md) | Verordnung über den Justizvollzug im Kanton Graubünden --> 350.510 | Justizvollzugsverordnung | 1995-06-01 | 1995-06-01 |
