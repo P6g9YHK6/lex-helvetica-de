@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [786.350](786.350%20Beschluss%20des%20Regierungsrates%20betreffend%20Genehmigung%20des%20Vertrages%20%C3%BCber%20die%20Verbrennung%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Genehmigung des Vertrages über die Verbrennung von Haushaltabfällen und die Behandlung von Verbrennungsrückständen |  | 1992-01-01 | 1992-01-01 |
 | [786.360](786.360%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%2C%20vertreten%20durch%20den%20Regierungsrat%2C%20einerseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt, vertreten durch den Regierungsrat, einerseits, und der Stadt Weil am Rhein, vertreten durch den Bürgermeister, anderseits, betreffend die Verwertung und Vernichtung von Abfallstoffen |  | 1970-07-14 | 1970-07-14 |
+| [786.400](786.400%20Vertrag%20zwischen%20Ciba-Geigy%20AG%2C%20Basel%2C%20und%20Kanton%20Basel-Stadt%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6.md) | Vertrag zwischen Ciba-Geigy AG, Basel, und Kanton Basel-Stadt, vertreten durch den Regierungsrat, Kanton Basel-Landschaft, vertreten durch den Regierungsrat, betreffend Sonderabfallverbrennung |  | 1992-05-12 | 1992-05-12 |
