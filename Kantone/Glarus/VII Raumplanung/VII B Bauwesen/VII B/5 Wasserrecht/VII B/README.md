@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII B/53](53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/) | Nutzbarmachung der Wasserkräfte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B/">VII B</a>  (1)</details> |
+| [VII B/53](53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/) | Nutzbarmachung der Wasserkräfte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B/">VII B</a>  (2)</details> |
