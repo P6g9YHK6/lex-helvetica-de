@@ -4,7 +4,7 @@ nr: "VIII E/21/12"
 title: "Verordnung zum Gesetz zur Förderung der Selbstbestimmung und Teilhabe von Menschen mit Behinderungen"
 short: "Selbstbestimmungs- und Teilhabeförderungsverordnung, SeTeV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.12"
-version_date: "2027-01-01"
+version_date: "2027-07-01"
 type: "Verordnung"
 adopted: "2026-12-01"
 in_force_since: "2027-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Selbstbestimmungs- und Teilhabeförderungsverordnung, SeTeV)
 
-Vom 01.12.2026 (Stand 01.01.2027)
+Vom 01.12.2026 (Stand 01.07.2027)
 
 Der Regierungsrat,
 
@@ -146,6 +146,42 @@ erlässt:
 - a. des Umfangs der notwendigen Unterstützung; und
 - b. des Subsidiaritätsgrundsatzes gemäss Artikel 3 SeTeG.
 
+### Art. 14 Leistungskatalog <a id="art-14"></a>
+
+<sup>1</sup> Ambulante Begleitungsleistungen können in folgenden Bereichen anerkannt werden:
+
+- a. Wohnbegleitung durch institutionelle und private Leistungserbringende, sofern diese nicht im gleichen Haushalt wie die Leistungsnutzenden wohnen:
+  - 1. Haushaltsführung, namentlich die Strukturierung und Pflege des Haushalts, die Planung und Organisation von Einkäufen und Terminen;
+  - 2. Gesundheit und Selbstfürsorge, namentlich die Koordination und Inanspruchnahme von medizinischen und therapeutischen Leistungen, die Förderung gesundheitsbezogener Alltagskompetenzen, soweit keine medizinischen oder therapeutischen Leistungen nach dem Bundesgesetz über die Krankenversicherung (KVG)[^art_14-1] betroffen sind;
+  - 3. Alltagsgestaltung und soziale Beziehungen, namentlich die Planung und Pflege sozialer Kontakte und die Gestaltung von Freizeitaktivitäten;
+- b. Arbeitgeberrolle im Rahmen von Assistenzverhältnissen durch institutionelle und private Leistungserbringende, namentlich die Personalführung und -koordination. Die Personaladministration kann stellvertretend erbracht werden;
+- c. Pikett- und Bereitschaftsdienst durch institutionelle Leistungserbringende.
+
+<sup>2</sup> Pflegeleistungen bilden nur insoweit Bestandteil des Leistungskatalogs, als dass sie in stationären Einrichtungen erbracht werden, die auf der Pflegeheimliste sind. Im Übrigen richtet sich der Leistungskatalog im stationären Bereich nach dem Einstufungsverfahren der Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren Ost und Zürich (SODK Ost+ZH).
+
+<sup>3</sup> Für Leistungen nach Absatz 1 kann durchschnittlich höchstens ein individueller Unterstützungsbedarf anerkannt werden von:
+
+- a. vier Stunden pro Woche für Leistungen nach Buchstabe a;
+- b. einer halben Stunde pro Woche für Leistungen nach Buchstabe b. Beschäftigen Leistungsnutzende mehrere Assistenzpersonen oder private Leistungserbringende, erhöht sich das Stundendach um 15 Minuten pro Woche und Person.
+
+<sup>4</sup> Das Departement kann innerhalb des Leistungskatalogs anrechenbare Richtzeitwerte festlegen.
+
+[^art_14-1]: SR 832.10
+
+### Art. 15 Leistungskombinationen <a id="art-15"></a>
+
+<sup>1</sup> Ambulante und stationäre Leistungen nach dieser Verordnung können nicht gleichzeitig bezogen werden. Ausgenommen ist eine stationäre Tagesstruktur mit Leistungen nach Artikel 14 Absatz 1.
+
+<sup>2</sup> Für Übertritte vom stationären in den ambulanten Bereich kann die Fachstelle befristet zusätzliche Leistungen gewähren, wobei das Stundendach nach Artikel 14 Absatz 3 für diese Zeit überschritten werden darf.
+
+### Art. 16 Karenzfrist <a id="art-16"></a>
+
+<sup>1</sup> Ein Leistungsanspruch setzt voraus, dass die betroffene Person seit mindestens zwei Jahren im Kanton wohnhaft ist. Ein stationärer Aufenthalt ist nicht anrechenbar.
+
+<sup>2</sup> Ausgenommen sind Personen, die vor Heimeintritt bereits einen zivilrechtlichen Wohnsitz im Kanton begründet haben.
+
+<sup>3</sup> Ausnahmen können gewährt werden bei zugezogenen Personen, sofern sie vor dem Zuzug bereits im Herkunftskanton Leistungen bezogen haben und der vormalige Wohnkanton Gegenrecht gewährt.
+
 ### Art. 17 Abklärungsstelle <a id="art-17"></a>
 
 <sup>1</sup> Das Departement bezeichnet die mit der Durchführung der Bedarfsermittlung betraute Abklärungsstelle. Die Beauftragung Dritter bedarf der Zustimmung des Regierungsrats.
@@ -161,6 +197,32 @@ erlässt:
 <sup>3</sup> In dringenden Fällen kann die Fachstelle vorsorglich ohne individuelle Bedarfsermittlung eine Kostengutsprache oder Kostenübernahmegarantie ausstellen. Das ordentliche Verfahren wird nachgeholt.
 
 <sup>4</sup> Die Abklärungsstelle verifiziert den festgestellten Bedarf periodisch. Die Leistungserbringenden sind meldepflichtig, wenn sich der Bedarf wesentlich verändert.
+
+### Art. 19 Besonderheiten im stationären Bereich <a id="art-19"></a>
+
+<sup>1</sup> Die Bedarfsermittlung im stationären Bereich erfolgt nach dem Einstufungsverfahren der SODK Ost+ZH mithilfe des Abklärungsberichts der Abklärungsstelle innert drei Monaten nach dem Beginn der Leistung.
+
+<sup>2</sup> Die Einstufung wird von den Leistungserbringenden erstellt und von der Abklärungsstelle überprüft. Die überprüfte Einstufung ist rückwirkend ab Beginn der Leistung gültig. Bei Bedarf kann die Abklärungsstelle die Leistungsnutzenden im Sinne von Artikel 18 Absatz 2 einbeziehen.
+
+<sup>3</sup> Die Leistungserbringenden informieren die Leistungsnutzenden in geeigneter Form über die erstmalige und veränderte Einstufung.
+
+<sup>4</sup> Bei einer bedeutenden und dauernden Veränderung kann die Einstufung auf Gesuch der Leistungserbringenden hin durch die Abklärungsstelle überprüft werden. Die Fachstelle legt den Prozess fest.
+
+### Art. 20 Kostengutsprache und Kostenübernahmegarantie <a id="art-20"></a>
+
+<sup>1</sup> Die Kostengutsprache der Fachstelle berechtigt zum ambulanten Leistungsbezug bei den anerkannten Leistungserbringenden im angegebenen Zeitumfang. Der Leistungsumfang kann auf mehrere Leistungserbringende aufgeteilt werden. Nicht bezogene Leistungen verfallen nach einer von der Fachstelle bestimmten Dauer.
+
+<sup>2</sup> Die Kostenübernahmegarantie der Fachstelle berechtigt zum stationären Leistungsbezug bei den anerkannten Leistungserbringenden im angegebenen Umfang.
+
+<sup>3</sup> Kostengutsprachen und Kostenübernahmegarantien sind persönlich und unübertragbar. Sie können befristet werden.
+
+<sup>4</sup> Wer unter unrichtigen oder unvollständigen Angaben Leistungen erwirkt hat, ist zu deren Rückerstattung verpflichtet.
+
+### Art. 21 Einsatzvertrag <a id="art-21"></a>
+
+<sup>1</sup> Die zu erbringenden Leistungen werden in einem Einsatzvertrag zwischen Leistungsnutzenden und Leistungserbringenden geregelt.
+
+<sup>2</sup> Die Parteien teilen der Fachstelle wesentliche Vertragsänderungen oder Vertragskündigungen umgehend mit.
 
 ## 4. Finanzierung
 
@@ -235,9 +297,17 @@ erlässt:
 
 <sup>1</sup> Die Fachstelle legt die Kostenbeteiligung der Leistungsnutzenden im stationären Wohnen im Einzelfall gestützt auf die in der Einrichtung geltenden Tarife fest.
 
+<sup>2</sup> Die Kostenbeteiligung der Leistungsnutzenden für ambulante Leistungen bei institutionellen Leistungserbringenden nach Artikel 14 Absatz 1 Buchstabe a–c beträgt 50 Prozent der anrechenbaren Kosten.
+
 <sup>3</sup> Die Leistungserbringenden stellen den Kostenanteil der Leistungsnutzenden direkt in Rechnung.
 
 <sup>4</sup> Im Übrigen sind die Leistungen für die Leistungsnutzenden unentgeltlich.
+
+#### Art. 28 Beitrag zur Selbstverwaltung <a id="art-28"></a>
+
+<sup>1</sup> Beziehen Leistungsnutzende Leistungen bei privaten Leistungserbringenden, richtet die Fachstelle den Kantonsbeitrag zur Selbstverwaltung an die Leistungsnutzenden aus.
+
+<sup>2</sup> Auf Antrag kann die Fachstelle den Betrag zur Selbstverwaltung auch für Leistungen bei ambulanten institutionellen Leistungserbringenden gewähren.
 
 ## 5. Weitere Bestimmungen
 
@@ -284,3 +354,11 @@ SBE 2026 71
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 01.12.2026 | 01.01.2027 | Erlass | Erstfassung | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 14 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 15 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 16 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 19 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 20 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 21 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 27 Abs. 2 | eingefügt | SBE 2026 71 |
+| 01.12.2026 | 01.07.2027 | Art. 28 | eingefügt | SBE 2026 71 |
