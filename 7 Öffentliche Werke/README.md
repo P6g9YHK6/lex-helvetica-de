@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [70](70%20Landes-%2C%20Regional-%20und%20Ortsplanung/) | Landes-, Regional- und Ortsplanung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="70%20Landes-%2C%20Regional-%20und%20Ortsplanung/704.5%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20beschwerdeberechtigten%20Fachorganisationen%20f%C3%BCr%20Fuss%E2%80%A6.md">704.5</a> Verordnung vom 16. April 1993 über die Bezeichnung der beschwerdeberechtigten Fachorganisationen für Fuss- und Wanderwege</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (5)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Verkehrswege/">725</a> Verkehrswege (2)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Kernenergie/">732</a> Kernenergie (1)</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (3)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (6)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (3)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (7)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
