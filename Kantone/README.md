@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 153](https://img.shields.io/badge/Erlasse-153-A3261F)
+![Erlasse: 154](https://img.shields.io/badge/Erlasse-154-A3261F)
 
 ## Bereiche
 
@@ -23,7 +23,7 @@
 | [SZ](Schwyz/) | Schwyz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (3)<br>📂 <a href="Schwyz/4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/">4</a> Planungs- und Baurecht, Strassen, Wege, Gewässer (2)<br>📂 <a href="Schwyz/7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/">7</a> Umwelt- und Tierschutz, Jagd und Fischerei, Verkehr (1)</details> |
 | [SO](Solothurn/) | Solothurn | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="Solothurn/1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/">1</a> Grundlagen, Organisation, Gemeinden (1)<br>📂 <a href="Solothurn/2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozessrecht, Vollstreckung (3)<br>📂 <a href="Solothurn/4%20Schule%2C%20Kirche%2C%20Kultur/">4</a> Schule, Kirche, Kultur (11)<br>📂 <a href="Solothurn/5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/">5</a> Polizei, Militär, Zivilschutz (1)<br>📂 <a href="Solothurn/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Verkehr (1)<br>📂 <a href="Solothurn/8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/">8</a> Gesundheit, Arbeit, Sozialrecht (1)</details> |
 | [SG](St.%20Gallen/) | St. Gallen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="St.%20Gallen/1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">1</a> Grundlagen und Organisation von Kanton und Gemeinden (4)</details> |
-| [TG](Thurgau/) | Thurgau | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (8)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)<br>📂 <a href="Thurgau/7%20Bauwesen/">7</a> Bauwesen - Öffentliche Werke - Energie - Verkehr (1)</details> |
+| [TG](Thurgau/) | Thurgau | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (9)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)<br>📂 <a href="Thurgau/7%20Bauwesen/">7</a> Bauwesen - Öffentliche Werke - Energie - Verkehr (1)</details> |
 | [UR](Uri/) | Uri | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (5)<br>📂 <a href="Wallis/4%20Schule/">4</a> Schule - Wissenschaft - Kultur (1)</details> |
 | [ZG](Zug/) | Zug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (2)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)</details> |
