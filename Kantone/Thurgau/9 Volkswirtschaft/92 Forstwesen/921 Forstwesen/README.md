@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [921.1](921.1%20Waldgesetz.md) | Waldgesetz | WaldG | 1996-04-01 | 1996-04-01 |
+| [921.12](921.12%20Reglement%20des%20Departementes%20f%C3%BCr%20Bau%20und%20Umwelt%20%C3%BCber%20die%20rechtliche%E2%80%A6%20%28F%C3%B6rsterinnen-%20und%20F%C3%B6rsterreglement%29.md) | Reglement des Departementes für Bau und Umwelt über die rechtliche Stellung und die Aufgaben der Revierförsterinnen oder Revierförster | Försterinnen- und Försterreglement | 1996-06-15 | 1996-06-15 |
