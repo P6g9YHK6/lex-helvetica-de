@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Bereiche
 
@@ -36,6 +36,7 @@
 | [0.142.113.451](0.142.113.451%20Vertrag%20mit%20Finnland%20betreffend%20die%20Behandlung%20der%20Staatsangeh%C3%B6rigen%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Vertrag vom 7. Mai 1935 zwischen der Schweiz und Finnland betreffend die Behandlung der Staatsangehörigen und der Gesellschaften, Genossenschaften und Vereine des anderen Landes (mit Zusatzprotokoll) |  | 1936-01-28 | 1936-01-28 ([AS 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.491](0.142.113.491%20Niederlassungsvertrag%20mit%20Frankreich%20%281882%29.md) | Niederlassungsvertrag vom 23. Februar 1882 zwischen der Schweiz und Frankreich |  | 1882-05-16 | 1882-05-16 ([AS 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.113.495](0.142.113.495%20Abkommen%20%C3%BCber%20die%20Einwanderung%20und%20die%20Niederlassung%20schweizerischer%20Landwirte%20in%20Frankreich%20%281946%29.md) | Abkommen vom 1. August 1946 über die Einwanderung und die Niederlassung schweizerischer Landwirte in Frankreich |  | 1946-08-01 | 1946-08-01 ([AS 63 439](https://fedlex.data.admin.ch/eli/oc/63/439_441_443)) |
+| [0.142.113.497](0.142.113.497%20Vereinbarung%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20in%20Frankreich%20und%20in%20der%20Schweiz%20%281946%29.md) | Vereinbarung vom 1. August 1946 über die Zulassung von Stagiaires in Frankreich und in der Schweiz |  | 1946-08-01 | 1946-08-01 ([AS 63 442](https://fedlex.data.admin.ch/eli/oc/63/442_444_446)) |
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.361](0.142.114.361%20Freundschaftsvertrag%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Schlussprotokoll) |  | 1935-06-01 | 1935-06-01 ([AS 51 410](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Niederlassungsabkommen%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Beilage%29.md) | Niederlassungsabkommen vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Beilage) |  | 1935-07-02 | 1935-07-02 ([AS 51 415](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
