@@ -1,0 +1,11 @@
+# 📂 FR 914.20: Allgemeine Bestimmungen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [914.20.36](914.20.36%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20im%20Rahmen%20der%20Bek%C3%A4mpfung%20der%20Lungenerkrankungen%20der%20Schweine.md) | Verordnung über die Entschädigungen im Rahmen der Bekämpfung der Lungenerkrankungen der Schweine |  | 2003-01-01 | 2003-01-01 |
