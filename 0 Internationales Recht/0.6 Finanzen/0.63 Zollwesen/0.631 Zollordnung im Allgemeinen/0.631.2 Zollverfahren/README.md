@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
+![Erlasse: 95](https://img.shields.io/badge/Erlasse-95-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.631.242.012](0.631.242.012%20Zoll%C3%BCbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20p%C3%A4dagogischem%20Material%20%281970%29.md) | Zollübereinkommen vom 8. Juni 1970 über die vorübergehende Einfuhr von pädagogischem Material (mit Anlage) |  | 1974-02-14 | 1991-10-01 ([AS 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.031](0.631.242.031%20Beschluss%20Nr.%201-95%20des%20Gemischten%20Ausschusses%20%C3%BCber%20die%20Einladung%20an%20die%20Republik%20Polen%E2%80%A6%20%28mit%20Schreiben%29.md) | Beschluss Nr. 1/95 des Gemischten Ausschusses vom 26. Oktober 1995 über die Einladung an die Republik Polen, die Republik Ungarn, die Tschechische Republik und die Slowakische Republik dem Übereinkommen vom 20. Mai 1987 zur Vereinfachung der Förmlichkeiten im Warenverkehr beizutreten (mit Schreiben) |  | 1996-01-01 | 1996-01-01 ([AS 1996 1053](https://fedlex.data.admin.ch/eli/oc/1996/1053_1053_1053)) |
+| [0.631.242.04](0.631.242.04%20%C3%9Cbereinkommen%20%C3%BCber%20ein%20gemeinsames%20Versandverfahren%20%281987%29.md) | Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren (mit Anlagen und Zusatzprotokoll) |  | 1988-01-01 | 1999-03-31 ([AS 1999 2192](https://fedlex.data.admin.ch/eli/oc/1999/346)) |
 | [0.631.242.041](0.631.242.041%20Beschluss%20Nr.%201-95%20des%20Gemischten%20Ausschusses%20%C3%BCber%20die%20Einladung%20an%20die%20Republik%20Polen%E2%80%A6%20%28mit%20Schreiben%29.md) | Beschluss Nr. 1/95 des Gemischten Ausschusses vom 26. Oktober 1995 über die Einladung an die Republik Polen, die Republik Ungarn, die Tschechische Republik und die Slowakische Republik dem Übereinkommen vom 20. Mai 1987 über ein gemeinsames Versandverfahren beizutreten (mit Schreiben) |  | 1996-01-01 | 1996-01-01 ([AS 1996 1064](https://fedlex.data.admin.ch/eli/oc/1996/1064_1064_1064)) |
 | [0.631.242.044](0.631.242.044%20Beschluss%20Nr.%204-94%20des%20Gemischten%20Ausschusses%20mit%20%C3%9Cbergangsmassnahmen%20f%C3%BCr%20die%20Durchf%C3%BChrung%E2%80%A6%20%281994%29.md) | Beschluss Nr. 4/94 vom 8. Dezember 1994 des Gemischten Ausschusses mit Übergangsmassnahmen für die Durchführung des Übereinkommens vom 20. Mai 1987 über ein gemeinsames Versandverfahren |  | 1995-01-01 | 1995-01-01 ([AS 1995 527](https://fedlex.data.admin.ch/eli/oc/1995/527_527_527)) |
 | [0.631.242.349](0.631.242.349%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrollierung%20des%20Verkehrs%20mit%20Getr%C3%A4nken%20mit%20Frankreich%20%281877%29.md) | Übereinkunft vom 10. August 1877 betreffend die Kontrollierung des Verkehrs  mit Getränken zwischen der Schweiz und Frankreich |  | 1878-04-10 | 1878-04-10 ([AS 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
