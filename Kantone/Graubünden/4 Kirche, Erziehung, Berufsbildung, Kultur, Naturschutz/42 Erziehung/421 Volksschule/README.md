@@ -2,15 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
+| [421.070](421.070%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeit%20von%20Lehrpersonen%20f%C3%BCr%20Kleinklassen%2C%20Realschulen%20und%20Sekundarschulen%E2%80%A6.md) | Verordnung über die Wählbarkeit von Lehrpersonen für Kleinklassen, Realschulen und Sekundarschulen sowie von Fachlehrpersonen |  | 2001-08-01 | 2001-08-01 |
 | [421.090](421.090%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bewilligung%20und%20Subventionierung%20von%20Fortbildungsurlauben%E2%80%A6.md) | Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
+| [421.180](421.180%20Verordnung%20%C3%BCber%20die%20Promotion%20an%20den%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Promotionsverordnung%29.md) | Verordnung über die Promotion an den Volksschulen des Kantons Graubünden | Promotionsverordnung | 2001-08-01 | 2001-08-01 |
 | [421.210](421.210%20Verordnung%20%C3%BCber%20die%20Talschaftssekundarschulen%20mit%20m%C3%B6glicher%20gymnasialer%20Vorbildung.md) | Verordnung über die Talschaftssekundarschulen mit möglicher gymnasialer Vorbildung |  | 1999-08-01 | 1999-08-01 |
+| [421.350](421.350%20Verordnung%20%C3%BCber%20die%20Fort-%20und%20Weiterbildung%20von%20Lehrpersonen%20der%20Volksschule%20und%20des%20Kindergartens.md) | Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens |  | 2001-08-01 | 2001-08-01 |
+| [421.600](421.600%20Verordnung%20%C3%BCber%20die%20Versicherungsleistungen%20f%C3%BCr%20die%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%E2%80%A6.md) | Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen |  | 2001-08-01 | 2001-08-01 |
 | [421.900](421.900%20Verordnung%20%C3%BCber%20die%20sprachliche%20F%C3%B6rderung%20fremdsprachiger%20Kinder%20in%20den%20Kinderg%C3%A4rten%E2%80%A6.md) | Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den Kindergärten und Volksschulen des Kantons Graubünden |  | 2001-04-24 | 2001-04-24 |
