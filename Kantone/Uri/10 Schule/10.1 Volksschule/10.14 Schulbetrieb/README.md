@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [10.1431](10.1431%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Verpflegungs-%20und%20Unterkunftsdienst.md) | Verordnung über die Beitragsleistung des Kantons Uri an den Verpflegungs- und Unterkunftsdienst |  | 1984-08-01 | 1984-08-01 |
 | [10.1435](10.1435%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Sch%C3%BClertransportdienst.md) | Verordnung über die Beitragsleistung des Kantons Uri an den Schülertransportdienst |  | 1984-01-01 | 1984-01-01 |
 | [10.1441](10.1441%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20die%20obligatorischen%20Schulversicherungen.md) | Verordnung über die Beitragsleistung des Kantons Uri an die obligatorischen Schulversicherungen |  | 1972-01-01 | 1972-01-01 |
+| [10.1462](10.1462%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20den%20freiwilligen%20Musikunterricht%20w%C3%A4hrend%20der%20Volksschulzeit%20%28VMV%29.md) | Verordnung über Beiträge an den freiwilligen Musikunterricht während der Volksschulzeit | VMV | 1998-08-01 | 1998-08-01 |
 | [10.1465](10.1465%20Verordnung%20%C3%BCber%20die%20Kostenpflicht%20f%C3%BCr%20Hilfs-%20und%20Werkschulen.md) | Verordnung über die Kostenpflicht für Hilfs- und Werkschulen |  | 1992-01-01 | 1992-01-01 |
