@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
+![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.831.109.232.22](0.831.109.232.22%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20der%20Vereinbarung%20mit%20Quebec%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 25. Februar 1994 zur Durchführung der Vereinbarung zwischen der Schweizerischen Eidgenossenschaft und Quebec über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
 | [0.831.109.258.1](0.831.109.258.1%20Abkommen%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%20Sicherheit%20%281995%29.md) | Abkommen vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
 | [0.831.109.258.12](0.831.109.258.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%E2%80%A6%20%281998%29.md) | Verwaltungsvereinbarung vom 20. Mai 1998 zur Durchführung des Abkommens vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
+| [0.831.109.291.1](0.831.109.291.1%20Abkommen%20mit%20der%20Republik%20Kroatien%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 9. April 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 1998 2157](https://fedlex.data.admin.ch/eli/oc/1998/2157_2157_2157)) |
 | [0.831.109.291.12](0.831.109.291.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Kroatien%20%C3%BCber%20Soziale%E2%80%A6%20%281997%29.md) | Verwaltungsvereinbarung vom 24. November 1997 zur Durchführung des Abkommens vom 9. April 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 1998 2173](https://fedlex.data.admin.ch/eli/oc/1998/2173_2173_2172)) |
 | [0.831.109.314.1](0.831.109.314.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 5. Januar 1983 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über Soziale Sicherheit (mit Schlussprotokoll) |  | 1983-12-01 | 1997-12-01 ([AS 1983 1552](https://fedlex.data.admin.ch/eli/oc/1983/1552_1552_1552)) |
 | [0.831.109.314.111](0.831.109.314.111%20Erstes%20Zusatzabkommen%20zum%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20%C3%BCber%20Soziale%20Sicherheit%20%281985%29.md) | Erstes Zusatzabkommen vom 18. September 1985 zum Abkommen vom 5. Januar 1983 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über Soziale Sicherheit |  | 1986-10-01 | 1997-12-01 ([AS 1986 1502](https://fedlex.data.admin.ch/eli/oc/1986/1502_1502_1502)) |
