@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [610.21](610.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Alkoholzehntels.md) | Verordnung über die Verwendung des Alkoholzehntels |  | 1895-03-23 | 1895-03-23 |
+| [610.311](610.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20Kantonsbuchhalters.md) | Ausführungsbestimmungen über den Eid des Kantonsbuchhalters |  | 1987-07-01 | 1987-07-01 |
