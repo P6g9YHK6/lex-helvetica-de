@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [923](923%20Regierungsratsbeschluss%20betreffend%20die%20Tarife%20der%20%C3%A4rztlichen%20Leistungen%20und%20der%20Arzneien%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Tarife der ärztlichen Leistungen und der Arzneien für die Behandlung der bei der Schweizerischen Unfallversicherungsanstalt Versicherten |  | 1916-09-14 | 1916-09-14 |
 | [928.11](928.11%20Vertrag%20zwischen%20der%20Schweizerischen%20Zahn%C3%A4rzte-Gesellschaft%20und%20der%20Union%20Schweizerischer%E2%80%A6.md) | Vertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft und der Union Schweizerischer Krankenkassenverbände |  | 1979-01-01 | 1979-01-01 |
+| [929.11](929.11%20Vereinbarung%20%C3%BCber%20die%20Helikopterrettung%20nach%20Strassenverkehrsunf%C3%A4llen.md) | Vereinbarung über die Helikopterrettung nach Strassenverkehrsunfällen |  | 1979-03-01 | 1979-03-01 |
