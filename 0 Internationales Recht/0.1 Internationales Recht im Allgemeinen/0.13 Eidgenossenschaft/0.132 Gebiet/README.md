@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.132.136.511](0.132.136.511%20Erkl%C3%A4rung%20mit%20dem%20Grossherzogtum%20Baden%20betreffend%20Bauten%20an%20der%20schweizerisch-deutschen%20Grenze%E2%80%A6%20%281893%29.md) | Erklärung vom 8. Dezember 1893 zwischen der Schweiz und dem Grossherzogtum Baden betreffend Bauten an der schweizerisch-deutschen Grenze bei Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([AS 14 82](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Abkommen%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20die%20Verlegung%20der%20Grenze%20zwischen%20dem%20Kanton%20Thurgau%E2%80%A6%20%281938%29.md) | Abkommen vom 21. September 1938 zwischen der Schweiz und dem Deutschen Reich über die Verlegung der Grenze zwischen dem Kanton Thurgau und dem Stadtkreis Konstanz |  | 1939-06-13 | 1939-06-13 ([AS 55 462](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Grenzbereinigung%20zwischen%20dem%20Mont%20Dolent%E2%80%A6%20%28mit%20Beilage%29.md) | Übereinkunft vom 10. Juni 1891 zwischen der Schweiz und Frankreich betreffend die Grenzbereinigung zwischen dem Mont Dolent und dem Genfersee (mit Beilage) |  | 1902-11-22 | 1902-11-22 ([AS 19 439](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
+| [0.132.454.1](0.132.454.1%20Notenwechsel-5.%20August%201937%20%C3%BCber%20die%20Festlegung%20der%20schweizerisch-italienischen%20Grenze%E2%80%A6%20%281936%29.md) | Notenwechsel vom 10. Dezember 1936/5. August 1937 über die Festlegung der schweizerisch-italienischen Grenze zwischen Piz Lad und Run Do oder Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([AS 1969 1308](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
