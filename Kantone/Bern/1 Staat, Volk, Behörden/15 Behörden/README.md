@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [151](151%20Grosser%20Rat/) | Grosser Rat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="151%20Grosser%20Rat/151.4%20Zusammenarbeit%20mit%20anderen%20Kantonen/">151.4</a> Zusammenarbeit mit anderen Kantonen (2)</details> |
 | [152](152%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="152%20Regierungsrat%20und%20Verwaltung/152.0%20Allgemeine%20Organisation%2C%20Zust%C3%A4ndigkeit%2C%20Information/">152.0</a> Allgemeine Organisation, Zuständigkeit, Information (1)<br>📂 <a href="152%20Regierungsrat%20und%20Verwaltung/152.1%20Regierungsrat/">152.1</a> Regierungsrat (4)<br>📂 <a href="152%20Regierungsrat%20und%20Verwaltung/152.3%20Dezentrale%20Verwaltung/">152.3</a> Dezentrale Verwaltung (2)</details> |
 | [153](153%20Dienstrecht/) | Dienstrecht | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="153%20Dienstrecht/153.1%20Wahl%20und%20Anstellung/">153.1</a> Wahl und Anstellung (1)<br>📂 <a href="153%20Dienstrecht/153.4%20Pensionskasse/">153.4</a> Pensionskasse (4)</details> |
-| [154](154%20Geb%C3%BChren%2C%20Mehrwertsteuer/) | Gebühren, Mehrwertsteuer | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="154%20Geb%C3%BChren%2C%20Mehrwertsteuer/154.2%20Geb%C3%BChren%20der%20Kantonsverwaltung/">154.2</a> Gebühren der Kantonsverwaltung (1)<br>📂 <a href="154%20Geb%C3%BChren%2C%20Mehrwertsteuer/154.6%20Bezug%20und%20Verrechnung/">154.6</a> Bezug und Verrechnung (2)</details> |
+| [154](154%20Geb%C3%BChren%2C%20Mehrwertsteuer/) | Gebühren, Mehrwertsteuer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="154%20Geb%C3%BChren%2C%20Mehrwertsteuer/154.1%20Allgemeine%20Bestimmungen/">154.1</a> Allgemeine Bestimmungen (1)<br>📂 <a href="154%20Geb%C3%BChren%2C%20Mehrwertsteuer/154.2%20Geb%C3%BChren%20der%20Kantonsverwaltung/">154.2</a> Gebühren der Kantonsverwaltung (1)<br>📂 <a href="154%20Geb%C3%BChren%2C%20Mehrwertsteuer/154.6%20Bezug%20und%20Verrechnung/">154.6</a> Bezug und Verrechnung (2)</details> |
