@@ -4,7 +4,7 @@ nr: "627"
 title: "Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens"
 short: "Schatzungsverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/9785"
-version_date: "2001-01-01"
+version_date: "2004-01-01"
 type: "Gesetz"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -16,9 +16,7 @@ Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 9 Absatz 2, § 16 Absatz 3, § 28 Absatz 1 und § 30 Absatz 3 des Gesetzes über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 ,
-
-<sup>1</sup> <sup>2</sup>
+gestützt auf § 9 Absatz 2, § 16 Absatz 3, § 28 Absatz 1 und § 30 Absatz 3 des Gesetzes über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsgesetz) vom 27. Juni 1961 <sup>1</sup>   , <sup>2</sup>
 
 auf Antrag des Justizdepartementes,
 
@@ -28,15 +26,13 @@ I. Katasterschatzung
 
 1\. Schatzungsgegenstand
 
-# § 1 Bauten und Naturvorteile auf fremdem Boden <a id="art-1"></a>
+# § 1 Bauten und Naturvorteile auf fremdem Boden <sup>3</sup> <a id="art-1"></a>
 
-<sup>3</sup>
-
-<sup>1</sup> Dauerbauten sowie Wasserkräfte und Naturvorteile, die auf fremdem Boden gestützt auf selbständige und dauernde, als Grundstücke eingetragene Bau- und Quellenrechte errichtet oder genutzt werden, sind als selbständige Grundstücke zu schätzen<sup>4</sup>.
+<sup>1</sup> Dauerbauten sowie Wasserkräfte und Naturvorteile, die auf fremdem Boden gestützt auf selbständige und dauernde, als Grundstücke eingetragene Bau- und Quellenrechte errichtet oder genutzt werden, sind als selbständige Grundstücke zu schätzen. <sup>4</sup>
 
 <sup>2</sup> Beruhen solche Dauerbauten, Wasserkräfte und Naturvorteile auf Grunddienstbarkeiten (Überbau usw.), so sind sie in die Schatzung der berechtigten Grundstücke einzubeziehen.
 
-<sup>3</sup> Als selbständige Gegenstände sind sie zu schätzen, wenn sie sich auf persönliche, nicht als Grundstücke eingetragene Dienstbarkeiten oder auf obligatorische Vereinbarungen (§ 4 Abs. 2 SchG) abstützen. Kleinbauten werden nur auf Antrag als selbständige Gegenstände geschätzt<sup>4</sup>.
+<sup>3</sup> Als selbständige Gegenstände sind sie zu schätzen, wenn sie sich auf persönliche, nicht als Grundstücke eingetragene Dienstbarkeiten oder auf obligatorische Vereinbarungen (§ 4 Abs. 2 SchG) abstützen. Kleinbauten werden nur auf Antrag als selbständige Gegenstände geschätzt. <sup>4</sup>
 
 ## § 2 Rechte und Lasten <a id="art-2"></a>
 
@@ -46,59 +42,53 @@ I. Katasterschatzung
 
 a.    Personaldienstbarkeiten und -grundlasten wie Nutzniessungs-, Wohn- und Schleissrechte,
 
-b.   im Grundbuch vorgemerkte persönliche Rechte (Art. 959 ZGB<sup>5</sup> ),
+b.   im Grundbuch vorgemerkte persönliche Rechte (Art. 959 ZGB <sup>5</sup>   ),
 
 c.    Grundpfandrechte.
 
 <sup>2.</sup> Revisionsschatzung
 
-## § 3 Voraussetzungen der Revisionsschatzung <a id="art-3"></a>
+## § 3 Voraussetzungen der Revisionsschatzung <sup>6</sup> <a id="art-3"></a>
 
-Revisionsgründe gemäss § 9 Absatz 1 des Schatzungsgesetzes sind insbesondere<sup>6</sup>:
+<sup>1</sup> Revisionsgründe gemäss § 9 Absatz 1 des Schatzungsgesetzes sind insbesondere: <sup>6</sup>
 
-a.    Meliorationen, Güterzusammenlegungen, Entwässerungen, Aufforstungen, Rodungen, Verbauungen, natürliche Erdbewegungen<sup>6</sup>,
+a.    Meliorationen, Güterzusammenlegungen, Entwässerungen, Aufforstungen, Rodungen, Verbauungen, natürliche Erdbewegungen, <sup>6</sup>
 
-b.   Errichtung, Ausbau, Umbau oder Abbruch von Dauerbauten<sup>6</sup>,
+b.   Errichtung, Ausbau, Umbau oder Abbruch von Dauerbauten, <sup>6</sup>
 
 c.    Änderung der Erschliessung durch Strassen, Kanalisationen und Leitungen,
 
-d.   Handänderungen von landwirtschaftlichen Grundstücken gemäss § 14 des Schatzungsgesetzes zu einem nicht durch die landwirtschaftliche Nutzung bestimmten Erwerbspreis oder Anrechnungswert<sup>7</sup>,
+d.   Handänderungen von landwirtschaftlichen Grundstücken gemäss § 14 des Schatzungsgesetzes zu einem nicht durch die landwirtschaftliche Nutzung bestimmten Erwerbspreis oder Anrechnungswert, <sup>7</sup>
 
 e.    Aufgabe der land- oder forstwirtschaftlichen Nutzung; wird die landwirtschaftliche Nutzung weniger als sechs Jahre unterbrochen, ist kein Revisionsgrund gegeben, <sup>6a</sup>
 
 f.    Teilung oder Vereinigung von Grundstücken, sofern diese dadurch in ihrer Gesamtheit eine Wertveränderung erfahren,
 
-g.    Aufnahme der Ausbeutung von Naturvorteilen, Errichtung von Deponien, Rekultivierungen<sup>6</sup>,
+g.    Aufnahme der Ausbeutung von Naturvorteilen, Errichtung von Deponien, Rekultivierungen, <sup>6</sup>
 
-h.   Begründung oder Aufhebung von Baurechten, Stockwerkeigentum oder selbständigem Miteigentum<sup>6</sup>.
+h.   Begründung oder Aufhebung von Baurechten, Stockwerkeigentum oder selbständigem Miteigentum. <sup>6</sup>
 
-<sup>2</sup> Hat sich der Real- oder der Ertragswert um weniger als 5 Prozent verändert, ist in der Regel keine Revisionsschatzung vorzunehmen<sup>6</sup>.
+<sup>2</sup> Hat sich der Real- oder der Ertragswert um weniger als 5 Prozent verändert, ist in der Regel keine Revisionsschatzung vorzunehmen. <sup>6</sup>
 
 ## § 4 Umfang der Schatzung <a id="art-4"></a>
 
 <sup>1</sup> Bei der Revisionsschatzung ist der Katasterwert in der Regel von Grund auf neu zu ermitteln.
 
-<sup>2</sup> Bei nichtlandwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als möglich zu übernehmen, wenn sich der Real- oder der Ertragswert um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt<sup>8</sup>.
+<sup>2</sup> Bei nichtlandwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als möglich zu übernehmen, wenn sich der Real- oder der Ertragswert um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt. <sup>8</sup>
 
-<sup>3</sup> Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als möglich zu übernehmen, wenn sich der Ertragswert des Betriebs, zu dem sie gehören, durch den Revisionsgrund um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt<sup>8</sup>.
+<sup>3</sup> Bei landwirtschaftlichen Schatzungsgegenständen sind Wertfaktoren aus früheren Schatzungen soweit als möglich zu übernehmen, wenn sich der Ertragswert des Betriebs, zu dem sie gehören, durch den Revisionsgrund um weniger als 30 Prozent verändert hat, die bisherige Nutzungsart beibehalten wird und die letzte umfassende Neu- oder Revisionsschatzung weniger als acht Jahre zurückliegt. <sup>8</sup>
 
-<sup>4</sup> Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu zu laufen<sup>8</sup>.
+<sup>4</sup> Bei Revisionsschatzungen gemäss den Absätzen 2 und 3 beginnt die Frist von § 8 Absatz 2 SchG nicht neu zu laufen. <sup>8</sup>
 
-<sup>3.</sup> Bewertung
-
-## § 5 Stichtag <a id="art-5"></a>
-
-<sup>8a</sup>
+## § 5 <sup>8a</sup> Stichtag <a id="art-5"></a>
 
 Massgebend für die Bewertung sind die Verhältnisse (Zustand, Nutzung usw.) im Zeitpunkt, auf den der neue Katasterwert in Kraft zu setzen ist (§ 8 Abs. 3, § 9 Abs. 3, § 10 Abs. 2 SchG).
 
-## § 6 Nichtlandwirtschaftliche Grundstücke <a id="art-6"></a>
+## § 6 <sup>9</sup> Nichtlandwirtschaftliche Grundstücke <a id="art-6"></a>
 
-<sup>9</sup>
+- a. Schatzungsgrundsätze
 
-a. Schatzungsgrundsätze
-
-Der Katasterwert nichtlandwirtschaftlicher Grundstücke wird nach den anerkannten Regeln der Schatzungstechnik unter Verwendung von pauschalen Bewertungsansätzen aus Real- und Ertragswert ermittelt.
+<sup>1</sup> Der Katasterwert nichtlandwirtschaftlicher Grundstücke wird nach den anerkannten Regeln der Schatzungstechnik unter Verwendung von pauschalen Bewertungsansätzen aus Real- und Ertragswert ermittelt.
 
 <sup>2</sup> Unüberbaute Grundstücke oder Grundstücke mit öffentlichen, gewerblichen oder industriellen Bauten, deren Ertragswert nicht zuverlässig ermittelt werden kann, sind auf der Grundlage des Realwertes zu schätzen.
 
@@ -106,15 +96,13 @@ Der Katasterwert nichtlandwirtschaftlicher Grundstücke wird nach den anerkannte
 
 ## § 7 <sup>10</sup> b. Verkehrswert des Bodens <a id="art-7"></a>
 
-<sup>1</sup> Der Verkehrswert nichtlandwirtschaftlicher Grundstücke ohne Bauten ist aufgrund von Vergleichspreisen und -werten der letzten fünf Jahre vor dem Stichtag (§ 5) unter Berücksichtigung der Ortsplanung festzulegen.  <sup>10a</sup>
+<sup>1</sup> Der Verkehrswert nichtlandwirtschaftlicher Grundstücke ohne Bauten ist aufgrund von Vergleichspreisen und -werten der letzten fünf Jahre vor dem Stichtag (§ 5) unter Berücksichtigung der Ortsplanung festzulegen. <sup>10a</sup>
 
 <sup>2</sup> Der Verkehrswert des Bodens nichtlandwirtschaftlicher Grundstücke mit Bauten wird sinngemäss nach Absatz 1 geschätzt. Fehlen vergleichbare Preise und Werte, wird der Bodenwert nach der Lageklassenmethode ermittelt.
 
 <sup>3</sup> Steht der nach Absatz 2 festgestellte Bodenwert in einem offenbaren Missverhältnis zum Verkehrswert des Bodens, den das Grundstück in unüberbautem Zustand aufweisen würde (z. B. Abbruchobjekt), ist der Bodenwert nach Absatz 1 zu ermitteln, wobei die Abbruchkosten von Bauten in Abzug zu bringen sind.
 
-## § 8 <sup>11</sup> <a id="art-8"></a>
-
-- c. Kleinbauten unter Fr. 5000.–
+## § 8 <sup>11</sup> c. Kleinbauten unter Fr. 5000.– <a id="art-8"></a>
 
 Bei der Bewertung nichtlandwirtschaftlicher Grundstücke (§§ 17–20 SchG) fallen Kleinbauten, deren Neubauwert gemäss Gebäudeschatzung gesamthaft weniger als Fr. 5000.– beträgt, ausser Betracht.
 
@@ -126,9 +114,9 @@ Nichtlandwirtschaftliche Grundstücke mit Kleinbauten, deren Neubauwert gemäss 
 
 ## § 10 <sup>14</sup> Land- und forstwirtschaftliche Grundstücke <a id="art-10"></a>
 
-<sup>1</sup> Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 <sup>15</sup>  und der dazugehörigen Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. <sup>16</sup>
+<sup>1</sup> Der Ertragswert land- und forstwirtschaftlicher Grundstücke (§§ 15 und 16 SchG) wird gemäss der Verordnung des Bundesrates über das bäuerliche Bodenrecht vom 4. Oktober 1993 <sup>15</sup>    und der dazugehörigen Schätzungsanleitung des Bundesrates in der jeweils geltenden Fassung ermittelt. <sup>16</sup>
 
-Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer Personen stehen, ist zusätzlich deren Verwaltungsaufwand zu berücksichtigen; der Mindestertragswert pro Hektare beträgt Fr. 100.–.
+<sup>2</sup> Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im Eigentum juristischer Personen stehen, ist zusätzlich deren Verwaltungsaufwand zu berücksichtigen; der Mindestertragswert pro Hektare beträgt Fr. 100.–.
 
 ## § 11 <sup>17</sup> Bauten auf fremdem Boden <a id="art-11"></a>
 
@@ -136,11 +124,9 @@ Bei der Ermittlung des Ertragswertes forstwirtschaftlicher Grundstücke, die im 
 
 <sup>2</sup> Der Wert des beanspruchten Bodens ist nach § 7 Absatz 1 dieser Verordnung zu schätzen.
 
-<sup>18</sup> Zwischentitel
+Zwischentitel <sup>18</sup>
 
-## § 11 <a id="art-11-2"></a>
-
-bis <sup>19</sup>
+## § 11 <sup>bis</sup> <sup>19</sup> <a id="art-11bis"></a>
 
 II. Organisation
 
@@ -158,7 +144,7 @@ b.   die Schatzungsobmänner, <sup>20</sup>
 
 c.    die Schatzungskommissionen,<sup>20</sup>
 
-d.   das Schatzungsamt <sup>20</sup> .
+d.   das Schatzungsamt <sup>20</sup>   .
 
 ## § 14 Sachverständige der Gemeinden <a id="art-14"></a>
 
@@ -176,13 +162,11 @@ a. Ernennung, Zuteilung
 
 ## § 16 b. Zuständigkeit <a id="art-16b"></a>
 
-Der Schätzer ist zuständig für die Ermittlung des Katasterwertes bei Neuschatzungen (§ 1 Ziff. 1, § 8 SchG) und Revisionsschatzungen (§ 9 SchG), sofern nicht die Schatzungskommission oder das Schatzungsamt zuständig sind. <sup>21</sup>
+<sup>1</sup> Der Schätzer ist zuständig für die Ermittlung des Katasterwertes bei Neuschatzungen (§ 1 Ziff. 1, § 8 SchG) und Revisionsschatzungen (§ 9 SchG), sofern nicht die Schatzungskommission oder das Schatzungsamt zuständig sind. <sup>21</sup>
 
 <sup>2</sup> Dem Schätzer steht bei den Schatzungen ein Sachverständiger der Gemeinde (§ 14) beratend zur Seite.
 
-## § 16 <a id="art-16"></a>
-
-bis <sup>22</sup> Schatzungsobmänner
+## § 16 <sup>bis</sup> <sup>22</sup> Schatzungsobmänner <a id="art-16bis"></a>
 
 <sup>1</sup> Das Finanzdepartement ernennt aus dem Kreis der Schätzer die Schatzungsobmänner.
 
@@ -202,30 +186,25 @@ a. Zusammensetzung
 
 a.    des für die Erbteilung massgebenden Anrechnungswertes der Grundstücke (§ 1 Ziff. 3a SchG),
 
-b.   der Grundstückwerte und Anrechnungswerte des Betriebsinventars (§ 1 Ziff. 2 SchG) gemäss dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 <sup>24</sup>  , <sup>25</sup>
+b.   der Grundstückwerte und Anrechnungswerte des Betriebsinventars (§ 1 Ziff. 2 SchG) gemäss dem Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991 <sup>24</sup>   , <sup>25</sup>
 
-c.    des durchschnittlichen Jahresertrags eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (§ 1 Ziff. 3c SchG).  <sup>25a</sup>
+c.    des durchschnittlichen Jahresertrags eines landwirtschaftlichen Gewerbes oder Grundstücks bei Bildung einer Ertragsgemeinderschaft (§ 1 Ziff. 3c SchG). <sup>25a</sup>
 
-Unterabsatz d .
-
-<sup>25b</sup>
+Unterabsatz d <sup>25b</sup>   .
 
 <sup>2</sup> Die Schatzungskommission kann ferner im Einzelfall vom Schatzungsamt für die Ermittlung des Katasterwertes eingesetzt werden, wenn besondere Fachkenntnisse erforderlich oder Gegenstände von ausserordentlich hohem Wert zu schätzen sind.
 
 ## § 19 Schatzungsamt <a id="art-19"></a>
 
-<sup>1</sup> Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung:
-
-a.    des Katasterwertes im beschleunigten Verfahren (§ 47 Abs. 2b SchG),
+<sup>1</sup> Das Schatzungsamt ist gemäss § 30 Absatz 3 des Schatzungsgesetzes zuständig für die Ermittlung: a.    des Katasterwertes im beschleunigten Verfahren (§ 47 Abs. 2b SchG),
 
 b.   des Katasterwertes bei Neu- und Revisionsschatzungen, sofern sich der neue Katasterwert aufgrund der Akten feststellen lässt,
 
-c.    des Katasterwertes bei Berichtigungen (§ 10 SchG), Unterabsatz d
+c.    des Katasterwertes bei Berichtigungen (§ 10 SchG),
 
-| e.    der Belastungsgrenze für die Errichtung von Gülten (§ 1 Ziff. 3b SchG) | , | . |
-|---|---|---|
+Unterabsatz d <sup>26a</sup>
 
-<sup>26</sup> <sup>26a</sup>
+e.    der Belastungsgrenze für die Errichtung von Gülten (§ 1 Ziff. 3b SchG) <sup>26</sup>   , <sup>26a</sup>   .
 
 <sup>2</sup> Das Schatzungsamt kann auch Katasterwerte im ordentlichen Verfahren ermitteln. <sup>26</sup>
 
@@ -235,7 +214,7 @@ c.    des Katasterwertes bei Berichtigungen (§ 10 SchG), Unterabsatz d
 
 ## § 21 <sup>28</sup> Ausstand, Stellvertretung <a id="art-21"></a>
 
-<sup>1</sup> Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Beamte des Schatzungsamtes, Gemeindesachverständige sowie andere zu den Schatzungen beigezogene Sachverständige haben nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>29</sup>  in Ausstand zu treten.
+<sup>1</sup> Schätzer, Schatzungsobmänner, Mitglieder von Schatzungskommissionen, Angestellte des Schatzungsamtes, Gemeindesachverständige sowie andere zu den Schatzungen beigezogene Sachverständige haben nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>29</sup>    in Ausstand zu treten. <sup>29a</sup>
 
 <sup>2</sup> Bei Ausstand oder Verhinderung ordnet das Schatzungsamt oder der Schatzungsobmann die notwendige Stellvertretung an.
 
@@ -257,15 +236,13 @@ Im Schatzungsauftrag sind anzugeben:
 
 a.    die Art der vorzunehmenden Schatzung (Neuschatzung, Revisionsschatzung, Berichtigung),
 
-b.   der Schatzungsgegenstand,
-
-c.    die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu melden,
+b.   der Schatzungsgegenstand, c.    die beauftragte Schatzungsbehörde unter Hinweis auf das Recht, innert fünf Tagen seit Zustellung des Schatzungsauftrags dem Schatzungsamt Ausstands- oder Ablehnungsgründe gemäss § 21 Absatz 1 zu melden,
 
 d.   der Zeitpunkt, auf den der neue Katasterwert in Kraft tritt (§§ 8–10 SchG).
 
-## § 26 Augenschein <a id="art-26"></a>
+## § 26 Augenschein <sup>31</sup> <a id="art-26"></a>
 
-Die Schatzungsbehörde, bei Kommissionen deren Präsident, hat den Zeitpunkt eines Augenscheins den Parteien rechtzeitig mitzuteilen unter Hinweis auf ihr Recht, daran teilzunehmen.
+<sup>1</sup> Die Schatzungsbehörde, bei Kommissionen deren Präsident, hat den Zeitpunkt eines Augenscheins den Parteien rechtzeitig mitzuteilen unter Hinweis auf ihr Recht, daran teilzunehmen.
 
 Absatz 2 <sup>31</sup>
 
@@ -287,11 +264,9 @@ Absatz 2 <sup>31</sup>
 
 <sup>2</sup> Sofern das Schatzungsamt nicht selbst die Schatzung vorgenommen hat, übermittelt es die Einsprache der zuständigen Schatzungsbehörde zur Behandlung.
 
-## § 30 Einspracheverfahren <a id="art-30"></a>
+## § 30 Einspracheverfahren <sup>33</sup> <a id="art-30"></a>
 
-<sup>33</sup>
-
-<sup>1</sup> Bei der Behandlung der Einsprache wirkt ein Beamter des Schatzungsamtes oder ein Schatzungsobmann beratend mit. <sup>33</sup>
+<sup>1</sup> Bei der Behandlung der Einsprache wirkt ein Angestellter des Schatzungsamtes oder ein Schatzungsobmann beratend mit. <sup>33a</sup>
 
 <sup>2</sup> Im übrigen gelten die gleichen Bestimmungen wie für das Schatzungsverfahren (§§ 26 und 27).
 
@@ -301,11 +276,11 @@ Absatz 2 <sup>31</sup>
 
 <sup>2</sup> Im Entscheid ist auf das Recht zur Akteneinsicht (§ 32) und das Beschwerderecht hinzuweisen.
 
-Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und dem Gemeinderat Mitteilung.
+<sup>3</sup> Wenn der Einsprecher die angefochtene Schatzung unterschriftlich anerkennt, erklärt das Schatzungsamt die Einsprache als erledigt und macht hievon den Parteien und dem Gemeinderat Mitteilung.
 
 ## § 32 Akteneinsicht <a id="art-32"></a>
 
-Die Parteien können auf dem Schatzungsamt die Schatzungsakten jederzeit einsehen oder Kopien derselben verlangen. <sup>35</sup>
+<sup>1</sup> Die Parteien können auf dem Schatzungsamt die Schatzungsakten jederzeit einsehen oder Kopien derselben verlangen. <sup>35</sup>
 
 Absatz 2 <sup>35</sup>
 
@@ -327,23 +302,15 @@ IV. Nachführung der Katasterschatzungsakten
 
 a. Mutationen
 
-<sup>1</sup> Die Grundbuchämter bzw. Hypothekarkanzleien melden dem Schatzungsamt auf amtlichem Formular alle eingetragenen Handänderungen und Änderungen von Grundstücksgrenzen (Art. 85–97 Grundbuchverordnung vom 22. Februar 1910 <sup>38</sup> ) sowie die Begründung und Aufhebung von Baurechten, Stockwerkeigentum und selbständigem Miteigentum. <sup>39</sup>
+<sup>1</sup> Die Grundbuchämter bzw. Hypothekarkanzleien melden dem Schatzungsamt auf amtlichem Formular alle eingetragenen Handänderungen und Änderungen von Grundstücksgrenzen (Art. 85–97 Grundbuchverordnung vom 22. Februar 1910 <sup>38</sup>   ) sowie die Begründung und Aufhebung von Baurechten, Stockwerkeigentum und selbständigem Miteigentum. <sup>39</sup>
 
 <sup>2</sup> Die Nachführungsgeometer haben dem Schatzungsamt auf Kosten des Auftraggebers ein Doppel der Mutationspläne unter Angabe der Kulturarten und ihrer  Masse zuzustellen.
 
 ## § 37 <sup>40</sup> <a id="art-37"></a>
 
-## § 38 b. Schatzungsentscheide <a id="art-38b"></a>
+## § 38 <sup>40a</sup> b. Schatzungsentscheide <a id="art-38"></a>
 
-<sup>40a</sup>
-
-Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht .
-
-<sup>40a</sup> <sup>,</sup><sup>41</sup>
-
-## § 39 <sup>42</sup> <a id="art-39"></a>
-
-- c. Schatzungsaufteilungen
+Das Schatzungsamt meldet den Grundbuchämtern bzw. den Hypothekarkanzleien die rechtskräftigen Schatzungsentscheide von Neu- und Revisionsschatzungen, von Berichtigungen sowie von Schatzungen nach dem Bundesgesetz über das bäuerliche Bodenrecht <sup>40a</sup>  <sup>,</sup><sup>41</sup>   . § 39 <sup>42</sup>                      c. Schatzungsaufteilungen
 
 <sup>1</sup> Die Gemeinderäte melden den Grundbuchämtern bzw. den Hypothekarkanzleien die gemäss § 45 SchG vorgenommenen Schatzungsaufteilungen.
 
@@ -361,143 +328,145 @@ V. Schlussbestimmungen
 
 Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Bestimmungen aufgehoben, insbesondere:
 
-<sup>1.</sup> Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953 <sup>43</sup> ,
+<sup>1.</sup> Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953 <sup>43</sup>   ,
 
-2\.   Verordnung über die Revisionsschatzung der Grundstücke vom 21. Juni 1957 <sup>44</sup> ,
+2\.   Verordnung über die Revisionsschatzung der Grundstücke vom 21. Juni 1957 <sup>44</sup>   ,
 
-3\.   Verordnung über die amtliche Schätzung für die Errichtung von Gülten vom 20. Mai 1947 <sup>45</sup> ,
+3\.   Verordnung über die amtliche Schätzung für die Errichtung von Gülten vom 20. Mai 1947 <sup>45</sup>   ,
 
-4\.   Verordnung über die Abänderung der Katasterwerte nach § 50 des Schatzungsgesetzes vom 12. Oktober 1961 <sup>46</sup> ,
+4\.   Verordnung über die Abänderung der Katasterwerte nach § 50 des Schatzungsgesetzes vom 12. Oktober 1961 <sup>46</sup>   ,
 
-5\.   Beschluss betreffend die Vornahme der Kataster-Revisionsschatzungen und die Aufteilung der Katasterschatzungen bei Handänderungen nach Inkrafttreten der Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953, vom 30. Oktober 1953 <sup>47</sup> ,
+5\.   Beschluss betreffend die Vornahme der Kataster-Revisionsschatzungen und die Aufteilung der Katasterschatzungen bei Handänderungen nach Inkrafttreten der Verordnung über die Neuschatzung der Grundstücke vom 16. Juli 1953, vom 30. Oktober 1953 <sup>47</sup>   ,
 
-6\.   Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 , 4 8
+6\.   Beschluss über die Organisation des Schatzungswesens vom 4. Januar 1962 <sup>4 8</sup>   ,
 
-7\.   Beschluss über die Schatzung von Fahrnis- und Reversbauten vom 20. Oktober 1958 <sup>49</sup> .
+7\.   Beschluss über die Schatzung von Fahrnis- und Reversbauten vom 20. Oktober 1958 <sup>49</sup>   .
 
 ## § 42 Inkrafttreten <a id="art-42"></a>
 
 Diese Verordnung tritt am 1. August 1967 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 24. Juli 1967
+Luzern, 24. Juli 1967 Im Namen des Regierungsrates
 
-Im Namen des Regierungsrates
+Der Schultheiss: Isenschmid
 
-Der Schultheiss: Isenschmid Der Staatsschreiber: Krieger
+Der Staatsschreiber: Krieger
 
 Übergangsbestimmung der Änderung vom 30. Mai 1989 (G 1989 252).
 
 Bei Verfahren nach dem Schatzungsgesetz in der Fassung vor Inkrafttreten der Änderung vom 21. Juni 1988 gilt das bisherige Recht. * V XVII 384
 
-SRL Nr. 626, Zitiertitel: SchG.
+1 SRL Nr. 626, Zitiertitel: SchG.
 
-<sup>2</sup> Fassung des Ingresses gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+2 Fassung des Ingresses gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>3</sup> Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden alle Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+3 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden alle Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
 
-<sup>4</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+4 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>5</sup> SR 210
+5 SR 210
 
-<sup>6</sup> Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden die Sachüberschrift, der Ingress und die Unterabsätze a, b und e von Absatz 1 geändert und die Unterabsätze g und h von Absatz 1 sowie Absatz 2 eingefügt.
+6 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden die Sachüberschrift, der Ingress und die Unterabsätze a, b und e von Absatz 1 geändert und die Unterabsätze g und h von Absatz 1 sowie Absatz 2 eingefügt.
 
-<sup>6a</sup> Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
+6a Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 430).
 
-<sup>7</sup> Fassung gemäss Änderung vom 7. Mai 1973, in Kraft seit dem 1. Juni 1973 (V XVIII 655).
+7 Fassung gemäss Änderung vom 7. Mai 1973, in Kraft seit dem 1. Juni 1973 (V XVIII 655).
 
-<sup>8</sup> Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Absatz 1 geändert und die Absätze 2 und 3 eingefügt.
+8 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Absatz 1 geändert und die Absätze 2 und 3 eingefügt.
 
-<sup>8a</sup> Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+8a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
-<sup>9</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+9 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>10</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+10 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>10a</sup> Fassung gemäss Änderung vom 13. Juli 1990, in Kraft seit dem 1. August 1990 (G 1990 469).
+10a Fassung gemäss Änderung vom 13. Juli 1990, in Kraft seit dem 1. August 1990 (G 1990 469).
 
-<sup>11</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+11 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>12</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+12 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>13</sup> Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+13 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>14</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+14 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>15</sup> SR 211.412.110
+15 SR 211.412.110
 
-<sup>16</sup> Fassung gemäss Änderung vom 5.Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+16 Fassung gemäss Änderung vom 5.Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
-<sup>17</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+17 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>18</sup> Der Zwischentitel «4. Schätzungswert nach dem Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen» und § 11 <sup>bis</sup> wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), aufgehoben.
+18 Der Zwischentitel «4. Schätzungswert nach dem Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen» und § 11<sup>bis</sup> wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), aufgehoben.
 
-<sup>19</sup> Der Zwischentitel «4. Schätzungswert nach dem Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen» und § 11 <sup>bis</sup> wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), aufgehoben.
+19 Der Zwischentitel «4. Schätzungswert nach dem Bundesgesetz über die Entschuldung landwirtschaftlicher Heimwesen» und § 11<sup>bis</sup> wurden durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), aufgehoben.
 
-<sup>20</sup> Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz b eingefügt und die Unterabsätze b und c zu den Unterabsätzen c und d.
+20 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz b eingefügt und die Unterabsätze b und c zu den Unterabsätzen c und d.
 
-<sup>21</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+21 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>22</sup> Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+22 Eingefügt durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252). 23 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>23</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+24 SR 211.412.11
 
-<sup>24</sup> SR 211.412.11
+25 Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
-<sup>25</sup> Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+25a Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>25a</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+25b Aufgehoben durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
-<sup>25b</sup> Aufgehoben durch Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+26 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz e von Absatz 1 geändert, ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 zu Absatz 3.
 
-Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden der Unterabsatz e von Absatz 1 geändert, ein neuer Absatz 2 eingefügt und der bisherige Absatz 2 zu Absatz 3. Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), wurde der Unterabsatz d aufgehoben und der Unterabsatz e neu gefasst.
+26a Gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517), wurde der Unterabsatz d aufgehoben und der Unterabsatz e neu gefasst.
 
-<sup>27</sup> Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+27 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>28</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+28 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>29</sup> SRL Nr. 40
+29 SRL Nr. 40
 
-<sup>30</sup> Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+29a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 
-<sup>31</sup> Gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299), wurden die Marginalien neu gefasst und Absatz 2 aufgehoben.
+30 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>32</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+31 Gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299), wurden die Marginalien neu gefasst und Absatz 2 aufgehoben.
 
-<sup>33</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+32 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>34</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+33 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>35</sup> Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2 aufgehoben.
+33a Fassung gemäss Änderung vom 16. Januar 2004, in Kraft seit dem 1. Januar 2004 (G 2004 19).
 
-<sup>36</sup> Fassung gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299).
+34 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>37</sup> Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+35 Gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252), wurden Absatz 1 geändert und Absatz 2 aufgehoben.
 
-<sup>38</sup> SR 211.432.1
+36 Fassung gemäss Änderung vom 24. April 1972, in Kraft seit dem 1. Mai 1972 (V XVIII 299).
 
-<sup>39</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+37 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>40</sup> Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+38 SR 211.432.1
 
-<sup>40a</sup> Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
+39 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>41</sup> SR 211.412.11
+40 Aufgehoben durch Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>42</sup> Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
+40a Fassung gemäss Änderung vom 5. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 517).
 
-<sup>43</sup> V XIV 849
+41 SR 211.412.11
 
-<sup>44</sup> V XV 537
+42 Fassung gemäss Änderung vom 30. Mai 1989, in Kraft seit dem 1. Januar 1989 (G 1989 252).
 
-<sup>45</sup> V XIV 65
+43 V XIV 849 44 V XV 537
 
-<sup>46</sup> V XVI 287
+45 V XIV 65
 
-<sup>47</sup> V XIV 917
+46 V XVI 287
 
-<sup>48</sup> V XVI 357
+47 V XIV 917
 
-<sup>49</sup> V XV 759 Tabelle der Änderungen der Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 (V XVII 384)
+48 V XVI 357
+
+49 V XV 759 Tabelle der Änderungen der Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens (Schatzungsverordnung) vom 24. Juli 1967 (V XVII 384)
 
 | Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|
@@ -514,12 +483,14 @@ Titel vor § 11<sup>bis</sup><sup>, § 11</sup><sup>bis</sup> der VV zum G einge
 | 3. | V über die Abän- | 7. 5. 73 | K 1973 626 | V XVIII 655 | § 3 | geändert |
 |---|---|---|---|---|---|---|
 
-derung der VV zum G über die amtliche Schatzung des unbeweglichen Vermögens §§ 9<sup>bis</sup><sup>, 20, 23, 35, 37</sup>
+derung der VV zum G über die amtliche Schatzung des unbeweglichen Vermögens
+
+§§ 9<sup>bis</sup><sup>, 20, 23, 35, 37</sup>
 
 | 4.  Änderung | 30. 5. 89 | K 1989 1037 | G 1989 252 | Ingress, §§ 1, 3, 4, 6–11, Titel vor § 11<sup>bis</sup><sup>, §§ 11</sup><sup>bis</sup><sup>,</sup> 13, 16–19, 21, 28, 30–32, 36, 38, 39 Die Randtitel (Marginalien) werden zu Sachüberschriften | aufgehoben geändert |
 |---|---|---|---|---|---|
 
-## § 16<sup>bis</sup> eingefügt <a id="art-16bis"></a>
+## § 16<sup>bis</sup> eingefügt <a id="art-16bis-2"></a>
 
 | 5.  Änderung | 13. 7. 90 | — | G 1990 469 | § 7 Titel vor § 11<sup>bis</sup><sup>,</sup> | geändert |
 |---|---|---|---|---|---|
@@ -529,3 +500,4 @@ derung der VV zum G über die amtliche Schatzung des unbeweglichen Vermögens §
 
 | 7. | Steuerverordnung | 12. 12. 00 | — | G 2000 430 | § 3 | geändert |
 |---|---|---|---|---|---|---|
+| 8. | Änderung | 16. 1. 04 | — | G 2004 19 | §§ 21, 30 | geändert |
