@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [321.915.2](321.915.2%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20zweiten%20Transformatorenstation%20mit%20zus%C3%A4tzlicher%20Notstromanlage%E2%80%A6.md) | Grossratsbeschluss über den Bau einer zweiten Transformatorenstation mit zusätzlicher Notstromanlage im Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-01 |
 | [321.915.3](321.915.3%20Grossratsbeschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Kernspintomographie%20am%20Kantonsspital%20St.Gallen.md) | Grossratsbeschluss über die Einführung der Kernspintomographie am Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-11 |
 | [321.921.4](321.921.4%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erneuerung%20des%20kantonalen%20Spitals%20Walenstadt.md) | Grossratsbeschluss über die bauliche Erneuerung des kantonalen Spitals Walenstadt |  | 1983-06-20 | 1983-06-20 |
+| [321.931.1](321.931.1%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20des%20kantonalen%20Spitals%20Flawil.md) | Grossratsbeschluss über Ausbau und Erneuerung des kantonalen Spitals Flawil |  | 1990-09-23 | 1990-09-23 |
