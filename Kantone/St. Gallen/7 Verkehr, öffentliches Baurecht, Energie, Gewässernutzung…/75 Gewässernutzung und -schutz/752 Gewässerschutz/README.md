@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [752.527](752.527%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Kehrichtverwertung%20Rheintal.md) | Interkantonale Vereinbarung über den Zweckverband Kehrichtverwertung Rheintal |  | 1994-05-24 | 1994-05-24 |
 | [752.528](752.528%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Gruppenwasserversorgung%20BHW.md) | Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW |  | 1993-11-30 | 1993-11-30 |
 | [752.529](752.529%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20f%C3%BCr%20die%20Kehrichtbeseitigung%20im%20Linthgebiet.md) | Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet |  | 1994-09-06 | 1994-09-06 |
+| [752.530](752.530%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Abwasserverband%20Obersee.md) | Interkantonale Vereinbarung über den Zweckverband Abwasserverband Obersee |  | 2003-01-08 | 2003-01-08 |
