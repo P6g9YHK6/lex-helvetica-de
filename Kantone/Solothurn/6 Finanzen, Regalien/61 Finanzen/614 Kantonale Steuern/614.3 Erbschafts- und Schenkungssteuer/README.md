@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [614.352.101](614.352.101%20Gegenrechtszusicherung%20an%20den%20Kanton%20Genf.md) | Gegenrechtszusicherung an den Kanton Genf |  | 1899-11-25 | 1899-11-25 |
 | [614.352.103](614.352.103%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Solothurn%20und%20Waadt%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und Waadt über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1910-10-01 | 1910-10-01 |
+| [614.352.104](614.352.104%20Gegenrechtszusicherung%20an%20den%20Kanton%20Basel-Landschaft.md) | Gegenrechtszusicherung an den Kanton Basel-Landschaft |  | 1912-04-09 | 1912-04-09 |
 | [614.352.23](614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md) | Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz |  | 1903-06-19 | 1903-06-19 |
