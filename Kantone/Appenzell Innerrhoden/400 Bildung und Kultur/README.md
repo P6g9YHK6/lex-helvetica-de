@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [400.910](400.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1970-12-07 | 1970-12-07 |
+| [435](435%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Aufnahmepr%C3%BCfung%20und%20Probezeit%20f%C3%BCr%20das%20Gymnasium%20Appenzell%E2%80%A6.md) | Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh. |  | 1982-05-05 | 1982-05-05 |
 | [457](457%20Standeskommissionsbeschluss%20betreffend%20Schulordnung%20f%C3%BCr%20die%20Landwirtschaftliche%20Berufsschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend Schulordnung für die Landwirtschaftliche Berufsschule Appenzell |  | 1978-10-30 | 1978-10-30 |
 | [459.1](459.1%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
 | [479](479%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Filmwesen%20%28Filmgesetz%29.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz vom 28. September 1962 über das Filmwesen (Filmgesetz) |  | 1963-05-30 | 1963-05-30 |
