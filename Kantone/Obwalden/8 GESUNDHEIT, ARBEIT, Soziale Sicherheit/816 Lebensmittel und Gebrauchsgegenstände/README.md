@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [816.111](816.111%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelkontrolle.md) | Vereinbarung über den Vollzug der Lebensmittelkontrolle |  | 1998-01-01 | 1998-01-01 |
+| [816.211](816.211%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
+| [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
