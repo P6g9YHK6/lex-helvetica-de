@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [217.29](217.29%20Grossratsbeschluss%20%C3%BCber%20den%20Erg%C3%A4nzungsbau%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1985-09-23 | 1985-09-23 |
 | [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
 | [217.312](217.312%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1989-01-01 | 1989-01-01 |
+| [217.313](217.313%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1993-01-01 | 1993-01-01 |
 | [217.51](217.51%20Reglement%20f%C3%BCr%20die%20Forschungskommission%20an%20der%20Hochschule%20St.Gallen.md) | Reglement für die Forschungskommission an der Hochschule St.Gallen |  | 1977-03-01 | 1977-03-01 |
 | [217.52](217.52%20Reglement%20der%20Forschungskommission%20f%C3%BCr%20den%20Schweizerischen%20Nationalfonds%20zur%20F%C3%B6rderung%E2%80%A6.md) | Reglement der Forschungskommission für den Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung an der Hochschule St.Gallen |  | 1977-09-24 | 1977-09-24 |
