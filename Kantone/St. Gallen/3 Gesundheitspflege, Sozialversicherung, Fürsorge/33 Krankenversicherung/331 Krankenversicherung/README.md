@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,5 @@
 | [331.525](331.525%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über die Vergütungen der Krankenkassen an das Rehabilitationszentrum Basel für Querschnittsgelähmte und Hirnverletzte |  | 1993-10-01 | 1993-10-01 |
 | [331.531](331.531%20Regierungsratsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Abgabe%20von%20kassenpflichtigen%20Arzneimitteln%E2%80%A6.md) | Regierungsratsbeschluss zum Vertrag über die Abgabe von kassenpflichtigen Arzneimitteln und die Durchführung von Analysen durch Vertragsapotheker |  | 1994-07-01 | 1994-07-01 |
 | [331.533](331.533%20Regierungsratsbeschluss%20zur%20Tarifvereinbarung%20f%C3%BCr%20H%C3%A4modialysen%2C%20Peritonealdialysen%E2%80%A6.md) | Regierungsratsbeschluss zur Tarifvereinbarung für Hämodialysen, Peritonealdialysen und Nierentransplantationen mit Nachtrag I zu dieser Tarifvereinbarung |  | 1991-01-01 | 1991-01-01 |
+| [331.539](331.539%20Verordnung%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonalem%20Spitalaufenthalt.md) | Verordnung über die Kostenübernahme bei ausserkantonalem Spitalaufenthalt |  | 1997-02-17 | 1997-02-17 |
 | [331.540](331.540%20Regierungsbeschluss%20zum%20QualiMed-Hausarztvertrag%20zwischen%20dem%20%C3%84rzteverein%20f%C3%BCr%20neue%E2%80%A6.md) | Regierungsbeschluss zum QualiMed-Hausarztvertrag zwischen dem Ärzteverein für neue Versicherungsformen St.Gallen und den Helsana Versicherungen |  | 1997-01-01 | 1997-01-01 |
