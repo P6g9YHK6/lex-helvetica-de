@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.274.11](0.274.11%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281905%29.md) | Übereinkunft vom 17. Juli 1905 betreffend Zivilprozessrecht |  | 1909-04-27 | 2001-09-14 ([AS 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
+| [0.274.12](0.274.12%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281954%29.md) | Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht |  | 1957-07-05 | 2003-08-27 ([AS 2003 3263](https://fedlex.data.admin.ch/eli/oc/2003/450)) |
 | [0.274.131](0.274.131%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Zustellung%20gerichtlicher%20und%20aussergerichtlicher%20Schriftst%C3%BCcke%20im%20Ausland%E2%80%A6%20%281965%29.md) | Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang) |  | 1995-01-01 | 2002-12-05 ([AS 2003 733](https://fedlex.data.admin.ch/eli/oc/2003/143)) |
 | [0.274.132](0.274.132%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beweisaufnahme%20im%20Ausland%20in%20Zivil-%20oder%20Handelssachen%20%281970%29.md) | Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen |  | 1995-01-01 | 2001-06-01 ([AS 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.133](0.274.133%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Zugang%20zur%20Rechtspflege%20%281980%29.md) | Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang) |  | 1995-01-01 | 2002-07-01 ([AS 2002 2822](https://fedlex.data.admin.ch/eli/oc/2002/415)) |
