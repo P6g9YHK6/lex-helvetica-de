@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [172](172%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchs%2C%20B%C3%BCron%20und%20Gettnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Buchs, Büron und Gettnau mit ihrer Einwohnergemeinde |  | 1980-03-03 | 1980-03-03 |
 | [173](173%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfaffnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfaffnau mit ihrer Einwohnergemeinde |  | 1984-11-27 | 1984-11-27 |
 | [174](174%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Menznau%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Menznau mit ihrer Einwohnergemeinde |  | 1985-05-21 | 1985-05-21 |
+| [175](175%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Altb%C3%BCron%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Altbüron mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [176](176%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Entlebuch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Entlebuch mit ihrer Einwohnergemeinde |  | 1990-03-27 | 1990-03-27 |
 | [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
 | [171a](171a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfeffikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfeffikon mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
@@ -27,6 +28,8 @@
 | [173a](173a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Altishofen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Altishofen mit ihrer Einwohnergemeinde |  | 1986-06-24 | 1986-06-24 |
 | [173b](173b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Grossdietwil%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinden Grossdietwil und Rothenburg mit ihrer Einwohnergemeinde |  | 1989-09-12 | 1989-09-12 |
 | [174a](174a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Wauwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Wauwil mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
+| [175a](175a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ebersecken%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ebersecken mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
+| [175b](175b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Dagmersellen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Dagmersellen mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 1978-01-01 |
 | [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
