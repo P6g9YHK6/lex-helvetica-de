@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Volk%20und%20Gebiet/">11</a> Volk und Gebiet (2)<br>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (12)<br>📂 <a href="1%20Staat/13%20Rechtspflege/">13</a> Rechtspflege (1)<br>📂 <a href="1%20Staat/14%20Gemeinden/">14</a> Gemeinden (2)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (2)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Volk%20und%20Gebiet/">11</a> Volk und Gebiet (2)<br>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (13)<br>📂 <a href="1%20Staat/13%20Rechtspflege/">13</a> Rechtspflege (1)<br>📂 <a href="1%20Staat/14%20Gemeinden/">14</a> Gemeinden (2)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (2)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (5)<br>📂 <a href="2%20Privatrecht/26%20Notariat/">26</a> Notariat - Beglaubigungen (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (6)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafprozess - Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/34%20STRAF-%20und%20Massnahmenvollzug/">34</a> STRAF- und Massnahmenvollzug (1)</details> |
 | [4](4%20Bildung/) | Bildung - Kultur - Sport | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Schule/">41</a> Schule (4)<br>📂 <a href="4%20Bildung/43%20Hochschulen/">43</a> Hochschulen (2)</details> |
