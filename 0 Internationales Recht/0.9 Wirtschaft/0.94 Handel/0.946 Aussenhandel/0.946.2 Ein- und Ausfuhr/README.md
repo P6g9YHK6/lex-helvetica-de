@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.946.281](0.946.281%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20H%C3%A4uten%20und%20Fellen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Häuten und Fellen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 445](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20Knochen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Knochen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 452](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
 | [0.946.291.363](0.946.291.363%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zum%20deutschen%20Lastenausgleich%20%281952%29.md) | Abkommen vom 26. August 1952 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zum deutschen Lastenausgleich |  | 1953-03-19 | 1953-03-19 ([AS 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
+| [0.946.291.364](0.946.291.364%20Abkommen%20%C3%BCber%20deutsche%20Auslandsschulden%20%281953%29.md) | Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden |  | 1953-12-31 | 1953-12-31 ([AS 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Vereinbarung%20%C3%BCber%20die%20Regelung%20der%20Schweizerfranken-Grundschulden%20%281953%29.md) | Vereinbarung vom 23. Februar 1953 über die Regelung der Schweizerfranken-Grundschulden |  | 1953-02-23 | 1953-02-23 ([AS 1954 140](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
 | [0.946.291.364.2](0.946.291.364.2%20Schweizerisch-deutsche%20Vereinbarung%20%C3%BCber%20den%20Schuldendienst%20der%20Grenzkraftwerke%20am%20Rhein%20%281953%29.md) | Schweizerisch-deutsche Vereinbarung vom 11. Juli 1953 über den Schuldendienst der Grenzkraftwerke am Rhein |  | 1953-10-19 | 1953-10-19 ([AS 1953 915](https://fedlex.data.admin.ch/eli/oc/1953/915_935_965)) |
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
