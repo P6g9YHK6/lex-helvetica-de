@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [0.974.10](0.974.10%20Abkommen%20mit%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20Ern%C3%A4hrung%20und%20Landwirtschaft%20%C3%BCber%20ihre%E2%80%A6%20%281973%29.md) | Abkommen vom 29. Oktober 1973 zwischen dem Schweizerischen Bundesrat und der Organisation der Vereinten Nationen für Ernährung und Landwirtschaft über ihre Zusammenarbeit für die Hilfegewährung an die Entwicklungsländer |  | 1973-10-29 | 1973-10-29 ([AS 1974 185](https://fedlex.data.admin.ch/eli/oc/1974/185_185_185)) |
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.216.7](0.974.216.7%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Bangladesch%20%281976%29.md) | Abkommen vom 7. April 1976 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch |  | 1976-04-07 | 1976-04-07 ([AS 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
+| [0.974.217.4](0.974.217.4%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Benin%20%281981%29.md) | Abkommen vom 23. Januar 1981 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Benin |  | 1981-01-23 | 1981-01-23 ([AS 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Bolivien%20%281973%29.md) | Abkommen vom 30. November 1973 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Bolivien |  | 1975-09-15 | 1975-09-15 ([AS 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
 | [0.974.219.8](0.974.219.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20F%C3%B6derativen%20Republik%E2%80%A6%20%281968%29.md) | Abkommen vom 26. April 1968 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien |  | 1969-08-26 | 1969-08-26 ([AS 1969 1077](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.224.5](0.974.224.5%20Rahmenabkommen%20%C3%BCber%20die%20wissenschaftliche%20und%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Chile%20%281968%29.md) | Rahmenabkommen vom 5. Dezember 1968 über die wissenschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile |  | 1969-10-02 | 1969-10-02 ([AS 1969 1087](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
