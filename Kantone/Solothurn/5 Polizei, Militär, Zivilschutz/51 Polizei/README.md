@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [512](512%20Andere%20polizeiliche%20Aufgaben/) | Andere polizeiliche Aufgaben | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.1%20Fremdenpolizei/">512.1</a> Fremdenpolizei (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.5%20Polizeitransporte/">512.5</a> Polizeitransporte (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.6%20Bestattungswesen/">512.6</a> Bestattungswesen (1)</details> |
+| [512](512%20Andere%20polizeiliche%20Aufgaben/) | Andere polizeiliche Aufgaben | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.1%20Fremdenpolizei/">512.1</a> Fremdenpolizei (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.4%20Ruhetagspolizei/">512.4</a> Ruhetagspolizei (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.5%20Polizeitransporte/">512.5</a> Polizeitransporte (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.6%20Bestattungswesen/">512.6</a> Bestattungswesen (1)</details> |
 | [513](513%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="513%20Gewerbe-%20und%20Handelspolizei/513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/">513.6</a> Glücks- und Geschicklichkeitsspiele (2)</details> |
