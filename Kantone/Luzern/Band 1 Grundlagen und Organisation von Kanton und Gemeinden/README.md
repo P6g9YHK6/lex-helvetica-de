@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [B](B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/) | Bürgerrecht, Niederlassung, Aufenthalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt/II%20Niederlassung%20und%20Aufenthalt/">II</a> Niederlassung und Aufenthalt (1)</details> |
 | [C](C%20Volksrechte/) | Volksrechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Volksrechte/I%20Wahlen%20und%20Abstimmungen%2C%20Volksbegehren/">I</a> Wahlen und Abstimmungen, Volksbegehren (1)</details> |
-| [E](E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/) | Kantonale Behörden, Verwaltung und Verwaltungsrechtspflege | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/I%20Allgemeines/">I</a> Allgemeines (2)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/V%20Arbeitsverh%C3%A4ltnis/">V</a> Arbeitsverhältnis (1)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VI%20Besoldungen%20und%20Entsch%C3%A4digungen/">VI</a> Besoldungen und Entschädigungen (2)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VII%20Pensionsordnungen%20und%20Versicherungen/">VII</a> Pensionsordnungen und Versicherungen (5)</details> |
+| [E](E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/) | Kantonale Behörden, Verwaltung und Verwaltungsrechtspflege | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/I%20Allgemeines/">I</a> Allgemeines (2)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/V%20Arbeitsverh%C3%A4ltnis/">V</a> Arbeitsverhältnis (1)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VI%20Besoldungen%20und%20Entsch%C3%A4digungen/">VI</a> Besoldungen und Entschädigungen (2)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VII%20Pensionsordnungen%20und%20Versicherungen/">VII</a> Pensionsordnungen und Versicherungen (6)</details> |
 | [F](F%20Gemeinden/) | Gemeinden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="F%20Gemeinden/III%20Korporationsgemeinden/">III</a> Korporationsgemeinden (5)</details> |
 | [G](G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/) | Staat und Kirche, Staatskirchenrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/I%20R%C3%B6misch-katholische%20Kirche/">I</a> Römisch-katholische Kirche (2)<br>📂 <a href="G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/III%20Christkatholische%20Kirche/">III</a> Christkatholische Kirche (2)</details> |
