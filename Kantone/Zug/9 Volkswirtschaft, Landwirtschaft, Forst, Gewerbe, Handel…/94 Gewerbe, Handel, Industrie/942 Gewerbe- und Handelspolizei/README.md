@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [942.415](942.415%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1978-09-08 | 1978-09-08 |
+| [942.48](942.48%20Gesetz%20%C3%BCber%20Spielautomaten%20und%20Spiellokale.md) | Gesetz über Spielautomaten und Spiellokale |  | 1999-01-01 | 1999-01-01 |
+| [942.51](942.51%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe%20%28KSprstV%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe | KSprstV | 1999-01-01 | 1999-01-01 |
