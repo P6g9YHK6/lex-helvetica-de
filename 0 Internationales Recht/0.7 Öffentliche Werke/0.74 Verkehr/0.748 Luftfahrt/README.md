@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Italien%20%281956%29.md) | Abkommen vom 4. Juni 1956 über Luftverkehrslinien zwischen der Schweiz und Italien |  | 1958-05-31 | 1958-05-31 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.94](0.748.127.194.94%20Abkommen%20mit%20der%20Republik%20von%20Liberia%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20von%20Luftverkehrslinien%E2%80%A6%20%281961%29.md) | Abkommen vom 31. August 1961 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Liberia über die Errichtung und den Betrieb von Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1963-07-25 | 1963-07-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
+| [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.58](0.748.127.197.58%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Tunesien%20%281960%29.md) | Abkommen vom 21. Mai 1960 über den Luftverkehr zwischen der Schweiz und Tunesien |  | 1962-11-22 | 1962-11-22 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.934.91](0.748.131.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Ausbau%20des%20Flughafens%20Genf-Cointrin%20und%20die%20Errichtung%E2%80%A6%20%281956%29.md) | Abkommen vom 25. April 1956 zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin |  | 1958-03-06 | 1962-09-04 ([AS 1958 127](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
