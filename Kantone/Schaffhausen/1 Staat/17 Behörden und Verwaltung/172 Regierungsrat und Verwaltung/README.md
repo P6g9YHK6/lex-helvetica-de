@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [172.102](172.102%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Regierungsrat%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen |  | 1987-05-01 | 1987-05-01 |
 | [172.150](172.150%20Beschluss%20betreffend%20Globalbudgets.md) | Beschluss betreffend Globalbudgets |  | 1997-01-01 | 1997-01-01 |
 | [172.201](172.201%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20kantonalen%20Verwaltungsverfahren%20%28Verwaltungsgeb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren im kantonalen Verwaltungsverfahren | Verwaltungsgebührenverordnung | 1991-01-04 | 1991-01-04 |
+| [172.301](172.301%20Verordnung%20%C3%BCber%20das%20Staatsarchiv%20und%20die%20Archivierung%20der%20Verwaltungsakten%20%28Archivverordnung%29.md) | Verordnung über das Staatsarchiv und die Archivierung der Verwaltungsakten | Archivverordnung | 2001-01-01 | 2001-01-01 |
 | [172.302](172.302%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Beglaubigungen%20durch%20die%20Staatskanzlei.md) | Verordnung über die Gebühren für Beglaubigungen durch die Staatskanzlei |  | 1998-08-01 | 1998-08-01 |
 | [172.500](172.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Binnenmarkt%20%28BGBM%29.md) | Einführungsgesetz zum Bundesgesetz über den Binnenmarkt (BGBM) |  | 1998-11-01 | 1998-11-01 |
 | [172.511](172.511%20Verordnung%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen-15.%20M%C3%A4rz%E2%80%A6%20%28ViV%C3%B6B%29.md) | Verordnung zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 / 15. März 2001 | ViVöB | 1996-05-21 | 1996-05-21 |
