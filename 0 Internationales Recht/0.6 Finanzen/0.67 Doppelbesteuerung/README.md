@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
@@ -46,6 +46,7 @@
 | [0.672.947.25](0.672.947.25%20Briefwechsel%20mit%20Kenia%20%C3%BCber%20die%20Besteuerung%20von%20Luftfahrtunternehmungen%20%281973%29.md) | Briefwechsel vom 26. Februar/30. Oktober 1973 zwischen der Schweiz und Kenia über die Besteuerung von Luftfahrtunternehmungen |  | 1973-10-30 | 1973-10-30 ([AS 1974 1043](https://fedlex.data.admin.ch/eli/oc/1974/1043_1044_1044)) |
 | [0.672.947.61](0.672.947.61%20Abkommen%20mit%20dem%20Staat%20Kuwait%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%20der%20Steuern%E2%80%A6%20%281999%29.md) | Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Staat Kuwait zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 2000-05-31 | 2000-05-31 ([AS 2001 2656](https://fedlex.data.admin.ch/eli/oc/2001/396)) |
 | [0.672.948.95](0.672.948.95%20Notenwechsel%20mit%20dem%20Libanon%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%20der%20Schiff%E2%80%A6%20%281957%29.md) | Notenwechsel vom 26. Juni/11. September 1957 zwischen der Schweiz und dem Libanon betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1957-09-11 | 1957-09-11 ([AS 1957 840](https://fedlex.data.admin.ch/eli/oc/1957/840_846_871)) |
+| [0.672.952.01](0.672.952.01%20Abkommen%20mit%20der%20Mazedonischen%20Regierung%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%28mit%20Protokoll%29.md) | Abkommen vom 14. April 2000 zwischen dem Schweizerischen Bundesrat und der Mazedonischen Regierung zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Protokoll) |  | 2000-12-27 | 2000-12-27 ([AS 2001 2678](https://fedlex.data.admin.ch/eli/oc/2001/398)) |
 | [0.672.952.71](0.672.952.71%20Abkommen%20mit%20der%20Regierung%20von%20Malaysia%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281974%29.md) | Abkommen vom 30. Dezember 1974 zwischen dem Schweizerischen Bundesrat und der Regierung von Malaysia zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen |  | 1976-01-08 | 1976-01-08 ([AS 1976 558](https://fedlex.data.admin.ch/eli/oc/1976/558_559_559)) |
 | [0.672.954.91](0.672.954.91%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Marokko%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%281996%29.md) | Abkommen vom 31. März 1993 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Marokko zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Anhang) |  | 1995-07-27 | 1995-07-27 ([AS 1996 1419](https://fedlex.data.admin.ch/eli/oc/1996/1419_1419_1419)) |
 | [0.672.956.51](0.672.956.51%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 13. Januar 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Moldau zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 2000-08-22 | 2000-08-22 ([AS 2001 468](https://fedlex.data.admin.ch/eli/oc/2001/94)) |
