@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [181](181%20Evangelisch-reformierte%20Landeskirche/) | Evangelisch-reformierte Landeskirche | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.1%20Grundlagen/">181.1</a> Grundlagen (2)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.2%20Kirchliche%20Beh%C3%B6rden/">181.2</a> Kirchliche Behörden (2)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.3%20Kirchliche%20Verh%C3%A4ltnisse%20in%20Grenzgemeinden/">181.3</a> Kirchliche Verhältnisse in Grenzgemeinden (4)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.4%20Kirchliches%20Personalrecht/">181.4</a> Kirchliches Personalrecht (2)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.5%20Besondere%20Pfarr%C3%A4mter/">181.5</a> Besondere Pfarrämter (1)</details> |
+| [181](181%20Evangelisch-reformierte%20Landeskirche/) | Evangelisch-reformierte Landeskirche | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.1%20Grundlagen/">181.1</a> Grundlagen (2)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.2%20Kirchliche%20Beh%C3%B6rden/">181.2</a> Kirchliche Behörden (2)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.3%20Kirchliche%20Verh%C3%A4ltnisse%20in%20Grenzgemeinden/">181.3</a> Kirchliche Verhältnisse in Grenzgemeinden (4)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.4%20Kirchliches%20Personalrecht/">181.4</a> Kirchliches Personalrecht (3)<br>📂 <a href="181%20Evangelisch-reformierte%20Landeskirche/181.5%20Besondere%20Pfarr%C3%A4mter/">181.5</a> Besondere Pfarrämter (1)</details> |
 | [182](182%20R%C3%B6misch-katholische%20K%C3%B6rperschaft/) | Römisch-katholische Körperschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="182%20R%C3%B6misch-katholische%20K%C3%B6rperschaft/182.22%20Verordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission%20%C3%BCber%20die%20Neuwahl%20von%20Pfarrern%20%28RWPP%29.md">182.22</a> Verordnung der römisch-katholischen Zentralkommission über die Neuwahl von Pfarrern</details> |
