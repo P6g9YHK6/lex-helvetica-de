@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.831.109.367.1](0.831.109.367.1%20Abkommen%20mit%20dem%20Vereinigten%20K%C3%B6nigreich%20von%20Grossbritannien%20und%20Nordirland%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 21. Februar 1968 zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1969-04-01 | 1969-04-01 ([AS 1969 252](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.372.1](0.831.109.372.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über soziale Sicherheit (mit Schlussprotokoll) |  | 1974-12-01 | 1974-12-01 ([AS 1974 1680](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Griechenland%20%281980%29.md) | Verwaltungsvereinbarung vom 24. Oktober 1980 zur Durchführung des Abkommens vom 1. Juni 1973 zwischen der Schweiz und Griechenland (mit Anlagen) |  | 1974-12-01 | 1974-12-01 ([AS 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
+| [0.831.109.449.1](0.831.109.449.1%20Abkommen%20mit%20dem%20Staat%20Israel%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Briefwechsel%29.md) | Abkommen vom 23. März 1984 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Israel über Soziale Sicherheit (mit Briefwechsel) |  | 1985-10-01 | 1985-10-01 ([AS 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
 | [0.831.109.454.1](0.831.109.454.1%20Abkommen%20mit%20Italien%20%C3%BCber%20Sozialversicherung%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Oktober 1951 zwischen der Schweiz und Italien über Sozialversicherung (mit Schlussprotokoll) |  | 1953-12-28 | 1964-09-01 ([AS 1954 241](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
 | [0.831.109.454.2](0.831.109.454.2%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 14. Dezember 1962 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit (mit Schlussprotokoll) |  | 1964-09-01 | 1982-02-01 ([AS 1964 725](https://fedlex.data.admin.ch/eli/oc/1964/725_729_737)) |
 | [0.831.109.454.21](0.831.109.454.21%20Zusatzvereinbarung%20zum%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20Soziale%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Zusatzvereinbarung vom 4. Juli 1969 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit vom 14. Dezember 1962 (mit Schlussprotokoll) |  | 1973-07-01 | 1982-02-01 ([AS 1973 1183](https://fedlex.data.admin.ch/eli/oc/1973/1183_1183_1183)) |
