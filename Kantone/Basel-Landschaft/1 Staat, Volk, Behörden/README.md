@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [10](10%20Grundlagen/) | Grundlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Grundlagen/100.1%20Beschluss%20betreffend%20Bestimmung%20der%20basellandschaftlichen%20Kantonsfarbe.md">100.1</a> Beschluss betreffend Bestimmung der basellandschaftlichen Kantonsfarbe<br>📄 <a href="10%20Grundlagen/100.11%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20des%20amtlichen%20Kantonswappens.md">100.11</a> Regierungsratsbeschluss betreffend die Bezeichnung des amtlichen Kantonswappens</details> |
+| [10](10%20Grundlagen/) | Grundlagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Grundlagen/100.1%20Beschluss%20betreffend%20Bestimmung%20der%20basellandschaftlichen%20Kantonsfarbe.md">100.1</a> Beschluss betreffend Bestimmung der basellandschaftlichen Kantonsfarbe<br>📄 <a href="10%20Grundlagen/100.11%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20des%20amtlichen%20Kantonswappens.md">100.11</a> Regierungsratsbeschluss betreffend die Bezeichnung des amtlichen Kantonswappens<br>📄 <a href="10%20Grundlagen/109.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md">109.11</a> Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden</details> |
 | [11](11%20B%C3%BCrgerrechte/) | Bürgerrechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20B%C3%BCrgerrechte/111%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARG%29.md">111</a> Gesetz über Niederlassung und Aufenthalt<br>📄 <a href="11%20B%C3%BCrgerrechte/111.11%20Reglement%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARV%29.md">111.11</a> Reglement über Niederlassung und Aufenthalt</details> |
 | [13](13%20Landrat/) | Landrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Landrat/131.2%20Landratsbeschluss%20betreffend%20die%20Aus%C3%BCbung%20des%20Begnadigungsrechtes.md">131.2</a> Landratsbeschluss betreffend die Ausübung des Begnadigungsrechtes</details> |
 | [14](14%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Regierungsrat%20und%20Verwaltung/143%20Volkswirtschafts-%20und%20Gesundheitsdirektion/">143</a> Volkswirtschafts- und Gesundheitsdirektion (1)<br>📂 <a href="14%20Regierungsrat%20und%20Verwaltung/145%20Sicherheitsdirektion/">145</a> Sicherheitsdirektion (1)</details> |
