@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [419.950](419.950%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20in%20bildender%20Kunst.md) | Reglement für die Anerkennung der Diplome in bildender Kunst |  | 1997-01-01 | 1997-01-01 |
 | [419.960](419.960%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20h%C3%B6here%20Ausbildung%20in%20Musik.md) | Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik |  | 1997-09-01 | 1997-09-01 |
 | [419.970](419.970%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
+| [419.980](419.980%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20Erwachsenenbildner%20und%20Erwachsenenbildnerin.md) | Reglement über die Anerkennung der Diplome für Erwachsenenbildner und Erwachsenenbildnerin |  | 1998-08-01 | 1998-08-01 |
