@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [114.1](114.1%20Informations-%20und%20Datenschutzgesetz%20%28InfoDG%29.md) | Informations- und Datenschutzgesetz | InfoDG | 2003-01-01 | 2003-01-01 |
-| [114.2](114.2%20Informations-%20und%20Datenschutzverordnung%20%28InfoDV%29.md) | Informations- und Datenschutzverordnung | InfoDV | 2003-01-01 | 2003-01-01 |
+| [114.2](114.2%20Informations-%20und%20Datenschutzverordnung%20%28InfoDV%29.md) | Informations- und Datenschutzverordnung | InfoDV | 2003-01-01 | 2004-01-01 |
