@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [211.401](211.401%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20von%20Kursen%20zur%20Ausbildung%20von%20Kinderg%C3%A4rtnerinnen%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch von Kursen zur Ausbildung von Kindergärtnerinnen und Primarlehrern |  | 1991-02-12 | 1991-02-12 |
 | [211.53](211.53%20Regierungsbeschluss%20%C3%BCber%20die%20Bemessung%20der%20Stipendien%20und%20Studiendarlehen.md) | Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen |  | 1995-08-01 | 1995-08-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
+| [211.81](211.81%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) | Regionales Schulabkommen | 2001-08-13 | 2001-08-13 |
 | [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
 | [212.3](212.3%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars |  | 1991-04-01 | 1991-04-01 |
 | [212.31](212.31%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars%20f%C3%BCr%20den%20ausserordentlichen%20Lehrgang.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars für den ausserordentlichen Lehrgang |  | 1990-08-21 | 1990-08-21 |
