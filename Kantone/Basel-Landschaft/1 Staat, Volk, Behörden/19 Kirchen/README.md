@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [191.11](191.11%20Regierungsratsbeschluss%20betreffend%20die%20Zugeh%C3%B6rigkeit%20der%20Kantonseinwohner%20zu%20den%20drei%20Landeskirchen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Zugehörigkeit der Kantonseinwohner zu den drei Landeskirchen des Kantons Basel-Landschaft |  | 1950-12-01 | 1950-12-01 |
 | [191.12](191.12%20Regierungsratsbeschluss%20betreffend%20die%20Wahl%20der%20Pfarrer%20in%20den%20drei%20Landeskirchen%20des%20Kantons%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Wahl der Pfarrer in den drei Landeskirchen des Kantons Basel-Landschaft |  | 1957-07-23 | 1957-07-23 |
+| [192.111](192.111%20Vereinbarung%20zwischen%20der%20Evangelisch-reformierten%2C%20der%20R%C3%B6misch-katholischen%E2%80%A6.md) | Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien |  | 2001-01-01 | 2001-01-01 |
 | [192.12](192.12%20Regierungsratsbeschluss%20betreffend%20das%20Kirchen-%20und%20Schulgut%20nach%20der%20Neuordnung%20des%20Kirchenwesens.md) | Regierungsratsbeschluss betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens |  | 1953-01-01 | 1953-01-01 |
 | [195.1](195.1%20Vereinigungs-Urkunde.md) | Vereinigungs-Urkunde |  | 1815-11-07 | 1815-11-07 |
 | [195.2](195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel.md) | Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel |  | 1828-03-26 | 1828-03-26 |
