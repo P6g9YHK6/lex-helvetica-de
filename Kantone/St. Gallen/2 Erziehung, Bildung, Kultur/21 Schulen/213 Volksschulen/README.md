@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [213.131](213.131%20Regierungsbeschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md) | Regierungsbeschluss über den Schulzahnpflegetarif |  | 2004-08-09 | 2004-08-09 |
 | [213.31](213.31%20Gesetz%20%C3%BCber%20die%20Kr%C3%A4ftigung%20und%20Vereinigung%20von%20Schulverb%C3%A4nden.md) | Gesetz über die Kräftigung und Vereinigung von Schulverbänden |  | 1983-04-16 | 1983-04-16 |
 | [213.351.5](213.351.5%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Steinach%20auf%20der%20Oberstufe.md) | Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe |  | 1998-08-01 | 1998-08-01 |
 | [213.351.6](213.351.6%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Oberholz%20in%20Wald.md) | Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald |  | 1980-04-23 | 1980-04-23 |
