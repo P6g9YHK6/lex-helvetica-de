@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [811.3](811.3%20Konkordat%20zwischen%20den%20Kantonen%20der%20schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
+| [811.711](811.711%20Vereinbarung%20zwischen%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem Regierungsrat des Kantons St.Gallen über die Befreiung von Zuwendungen an gemeinnützige und wohltätige Zwecke von der Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1957-06-22 | 1957-06-22 |
