@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [171.21](171.21%20Bundesgesetz%20%C3%BCber%20Bez%C3%BCge%20und%20Infrastruktur%20der%20Mitglieder%E2%80%A6%20%28Parlamentsressourcengesetz%2C%20PRG%29.md) | Bundesgesetz vom 18. März 1988 über Bezüge und Infrastruktur der Mitglieder der eidgenössischen Räte und über die Beiträge an die Fraktionen (Parlamentsressourcengesetz, PRG) | PRG | 1988-07-01 | 2002-12-01 ([AS 2002 3629](https://fedlex.data.admin.ch/eli/oc/2002/548)) |
 | [171.211](171.211%20Bundesbeschluss%20zum%20Entsch%C3%A4digungsgesetz.md) | Bundesbeschluss zum Entschädigungsgesetz |  | 1988-07-01 | 2001-01-01 ([AS 2000 2481](https://fedlex.data.admin.ch/eli/oc/2000/392)) |
