@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [822.1](822.1%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel/) | Arbeit in Industrie, Gewerbe und Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="822.1%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel/822.11%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel%20%28Arbeitsgesetz%2C%20ArG%29.md">822.11</a> Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)</details> |
+| [822.2](822.2%20Arbeit%20bei%20den%20Verkehrsbetrieben/) | Arbeit bei den Verkehrsbetrieben | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="822.2%20Arbeit%20bei%20den%20Verkehrsbetrieben/822.222%20Verordnung%20%C3%BCber%20die%20Arbeits-%20und%20Ruhezeit%20der%20berufsm%C3%A4ssigen%20F%C3%BChrer%20von%20leichten%E2%80%A6%20%28ARV%202%29.md">822.222</a> Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2)</details> |
