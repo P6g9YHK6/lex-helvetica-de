@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [812](812%20Spitalwesen/) | Spitalwesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Spitalwesen/812.2%20%C3%96ffentliche%20Spit%C3%A4ler%20und%20Spitalberufsschulen/">812.2</a> Öffentliche Spitäler und Spitalberufsschulen (1)<br>📂 <a href="812%20Spitalwesen/812.5%20Psychiatrische%20Kliniken/">812.5</a> Psychiatrische Kliniken (3)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/) | Heilmittel, Betäubungsmittel, Chemikalien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/813.1%20Allgemeines/">813.1</a> Allgemeines (5)</details> |
 | [815](815%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20Krankheitsbek%C3%A4mpfung/815.1%20%C3%9Cbertragbare%20Krankheiten/">815.1</a> Übertragbare Krankheiten (2)</details> |
-| [817](817%20Lebensmittel/) | Lebensmittel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel/817.015%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Waren-%20und%20Dienstleistungsautomaten%20%28Automatenverordnung%29.md">817.015</a> Verordnung über den Betrieb von Waren- und Dienstleistungsautomaten</details> |
+| [817](817%20Lebensmittel/) | Lebensmittel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel/817.015%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Waren-%20und%20Dienstleistungsautomaten%20%28Automatenverordnung%29.md">817.015</a> Verordnung über den Betrieb von Waren- und Dienstleistungsautomaten<br>📄 <a href="817%20Lebensmittel/817.191%20Fleischkontrollverordnung%20%28FlKV%29.md">817.191</a> Fleischkontrollverordnung</details> |
