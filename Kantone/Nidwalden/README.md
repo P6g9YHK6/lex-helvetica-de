@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/62%20Strassen/">62</a> Strassen (1)<br>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (1)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (7)</details> |
 | [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (3)<br>📂 <a href="7%20Gesundheit/73%20Arbeit/">73</a> Arbeit (2)<br>📂 <a href="7%20Gesundheit/75%20Wohnverh%C3%A4ltnisse/">75</a> Wohnverhältnisse (2)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/82%20Landwirtschaft/">82</a> Landwirtschaft (4)<br>📂 <a href="8%20Wirtschaft/83%20Forstwesen/">83</a> Forstwesen (1)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (14)<br>📂 <a href="8%20Wirtschaft/85%20Industrie%20und%20Gewerbe/">85</a> Industrie und Gewerbe (2)<br>📂 <a href="8%20Wirtschaft/86%20Handel/">86</a> Handel (1)</details> |
-| [9](9%20Polizei/) | Polizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (2)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (1)</details> |
+| [9](9%20Polizei/) | Polizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (3)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (1)</details> |
