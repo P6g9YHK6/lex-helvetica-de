@@ -1,0 +1,11 @@
+# 📂 BL 838: Kinder- und Familienzulagen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [838.111](838.111%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20die%20F%C3%BChrung%20der%20Zweigstellen%20der%20kantonalen%20Ausgleichskasse%E2%80%A6.md) | Verordnung über die Entschädigung für die Führung der Zweigstellen der kantonalen Ausgleichskasse und Familienausgleichskasse |  | 1991-01-01 | 1991-01-01 |
