@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [9.31](9.31%20Personenrecht/) | Personenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.31%20Personenrecht/9.3105%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Zivilstands%C3%A4mter.md">9.3105</a> Reglement über die Gebühren der Zivilstandsämter</details> |
 | [9.34](9.34%20Sachenrecht/) | Sachenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="9.34%20Sachenrecht/9.3445%20F%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Schiffsregisters.md">9.3445</a> Führung des eidgenössischen Schiffsregisters</details> |
