@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.9%20Viehhandel/">916.9</a> Viehhandel (1)</details> |
-| [921](921%20Forstwirtschaft/) | Forstwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Forstwirtschaft/921.910%20Errichtung%20der%20Stiftung%20%C2%ABInterkantonale%20F%C3%B6rsterschule%20Maienfeld%C2%BB.md">921.910</a> Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»</details> |
+| [921](921%20Forstwirtschaft/) | Forstwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Forstwirtschaft/921.910%20Errichtung%20der%20Stiftung%20%C2%ABInterkantonale%20F%C3%B6rsterschule%20Maienfeld%C2%BB.md">921.910</a> Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»<br>📄 <a href="921%20Forstwirtschaft/921.912%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md">921.912</a> Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld</details> |
 | [922](922%20Jagd/) | Jagd | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="922%20Jagd/922.911%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20in%20der%20Gemeinde%20Reute%20und%20im%20Bezirk%20Oberegg.md">922.911</a> Vereinbarung über die Ausübung der Jagd in der Gemeinde Reute und im Bezirk Oberegg</details> |
 | [923](923%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Fischerei/923.911%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern.md">923.911</a> Vereinbarung über die Fischerei in den Grenzgewässern</details> |
 | [935](935%20Dienstleistungen/) | Dienstleistungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="935%20Dienstleistungen/935.5%20Lotterien%2C%20Spiel%20und%20Wetten/">935.5</a> Lotterien, Spiel und Wetten (4)</details> |
