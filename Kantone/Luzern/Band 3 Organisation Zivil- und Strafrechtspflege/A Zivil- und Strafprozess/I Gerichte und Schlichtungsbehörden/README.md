@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [262](262%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Aufbewahrung%20von%20gerichtlichen%20Akten%20%28Justizverordnung%2C%20JusV%29.md) | Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten | Justizverordnung, JusV | 2004-01-01 | 2004-01-01 ([LU 2004-2](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1104/pdf_file)) |
 | [265](265%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20sowie%E2%80%A6%20%28Kostenverordnung%29.md) | Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren | Kostenverordnung | 2004-01-01 | 2004-01-01 |
+| [267](267%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Richterinnen%20und%20Richter%20sowie%E2%80%A6.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts |  | 2004-11-29 | 2004-11-29 |
