@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [215.050](215.050%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20f%C3%BCr%20unterhaltsberechtigte%20Kinder.md) | Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder |  | 2005-01-01 | 2005-01-01 |
+| [215.100](215.100%20Verordnung%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20Entsch%C3%A4digung%20der%20vormundschaftlichen%20Organe.md) | Verordnung über die Geschäftsführung und Entschädigung der vormundschaftlichen Organe |  | 2005-01-01 | 2005-01-01 |
 | [215.200](215.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Kantonsbeitr%C3%A4gen%20an%20die%20Aufwendungen%20der%20Kreise%E2%80%A6.md) | Verordnung über die Ausrichtung von Kantonsbeiträgen an die Aufwendungen der Kreise für das Vormundschaftswesen und die Amtsvormundschaften |  | 1980-10-01 | 1980-10-01 |
