@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 |---|---|---|---|---|
 | [313.1](313.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Berufsbildungsgesetz | 2002-08-01 | 2002-08-01 |
 | [313.11](313.11%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Berufsbildungsverordnung%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | Berufsbildungsverordnung | 2002-08-01 | 2002-08-01 |
+| [313.112](313.112%20Reglement%20%C3%BCber%20die%20Lehrabschlusspr%C3%BCfung%20im%20Fach%20Allgemeinbildung%E2%80%A6%20%28Pr%C3%BCfungsreglement%20ABU%29.md) | Reglement über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe | Prüfungsreglement ABU | 2003-10-01 | 2003-10-01 |
 | [313.12](313.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-08-01 | 2002-08-01 |
 | [313.21](313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
 | [313.262](313.262%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Landwirtschaftlichen%20Schule%20Pf%C3%A4ffikon%20SZ%20durch%20Sch%C3%BCler%20aus%E2%80%A6.md) | Vertrag über den Besuch der Kantonalen Landwirtschaftlichen Schule Pfäffikon SZ durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
