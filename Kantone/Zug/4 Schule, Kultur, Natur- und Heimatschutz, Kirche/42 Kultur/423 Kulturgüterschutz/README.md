@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [423.311-A1](423.311-A1%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%201%20-%20Museumsgut%20des%20Kantons%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 1: Museumsgut des Kantons Zug) |  | 1976-03-11 | 1976-03-11 |
 | [423.311-A2](423.311-A2%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%202%20-%20Museumsgut%20der%20Einwohnergemeinde%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 2: Museumsgut der Einwohnergemeinde Zug) |  | 1975-08-26 | 1976-03-11 |
 | [423.311-A3](423.311-A3%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%203%20-%20Museumsgut%20der%20B%C3%BCrgergemeinde%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 3: Museumsgut der Bürgergemeinde Zug) |  | 1976-03-11 | 1976-03-11 |
+| [423.311-A4](423.311-A4%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%204%20-%20Museumsgut%20der%20Korporation%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 4: Museumsgut der Korporation Zug) |  | 1976-03-11 | 1976-03-11 |
