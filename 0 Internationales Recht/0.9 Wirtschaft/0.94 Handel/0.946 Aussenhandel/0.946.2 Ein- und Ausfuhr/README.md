@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
@@ -56,6 +56,7 @@
 | [0.946.294.541](0.946.294.541%20Handelsvertrag%20mit%20Italien%20%281923%29.md) | Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1923-02-20 | 1983-12-31 ([AS 1984 167](https://fedlex.data.admin.ch/eli/oc/1984/167_167_167)) |
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.4](0.946.294.541.4%20Abkommen%20%C3%BCber%20die%20Ausfuhr%20italienischer%20Weine%20nach%20der%20Schweiz%20%281961%29.md) | Abkommen vom 25. April 1961 über die Ausfuhr italienischer Weine nach der Schweiz |  | 1962-03-01 | 1990-08-14 ([AS 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
+| [0.946.294.541.40](0.946.294.541.40%20Sechstes%20Zusatzprotokoll%20zum%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Ausfuhr%20italienischer%20Weine%20nach%E2%80%A6%20%281990%29.md) | Sechstes Zusatzprotokoll vom 28. Juni 1990 zum Abkommen zwischen der Schweiz und Italien vom 25. April 1961 über die Ausfuhr italienischer Weine nach der Schweiz |  | 1990-08-14 | 1990-08-14 ([AS 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
 | [0.946.294.541.41](0.946.294.541.41%20Abkommen%20mit%20Italien%20betreffend%20den%20Moscato%20naturale%20d%27Asti%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend den Moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([AS 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Abkommen%20mit%20Italien%20betreffend%20einige%20Veltliner%20Weine%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend einige Veltliner Weine |  | 1970-04-10 | 1970-04-10 ([AS 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
