@@ -2,20 +2,20 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [172.220](172.220%20Arbeitsverh%C3%A4ltnis/) | Arbeitsverhältnis | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.1%20Bundespersonalgesetz%20%28BPG%29.md">172.220.1</a> Bundespersonalgesetz vom 24. März 2000 (BPG)<br>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md">172.220.11</a> Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)<br>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md">172.220.112</a> Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB)</details> |
-| [172.222](172.222%20Versicherungskassen/) | Versicherungskassen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.222%20Versicherungskassen/172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md">172.222.1</a> Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten)<br>📄 <a href="172.222%20Versicherungskassen/172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md">172.222.11</a> Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung)</details> |
+| [172.222](172.222%20Versicherungskassen/) | Versicherungskassen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.222%20Versicherungskassen/172.222.0%20Bundesgesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Gesetz%29.md">172.222.0</a> Bundesgesetz vom 23. Juni 2000 über die Pensionskasse des Bundes (PKB-Gesetz)<br>📄 <a href="172.222%20Versicherungskassen/172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md">172.222.1</a> Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten)<br>📄 <a href="172.222%20Versicherungskassen/172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md">172.222.11</a> Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung)</details> |
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2001-02-01 ([AS 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
+| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2001-03-01 ([AS 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
 | [172.221.101](172.221.101%20Beamtenordnung%20%281%29%20%28BO%201%29.md) | Beamtenordnung (1) vom 10. November 1959 (BO 1) | BO 1 | 1959-12-01 | 2001-01-01 ([AS 1973 133](https://fedlex.data.admin.ch/eli/oc/1973/133_133_135)) |
 | [172.221.102.1](172.221.102.1%20Beamtenordnung%20%282%29%20%28BO%202%29.md) | Beamtenordnung (2) vom 15. März 1993 (BO 2) | BO 2 | 1993-04-01 | 2001-01-01 ([AS 2000 2954](https://fedlex.data.admin.ch/eli/oc/2000/526)) |
 | [172.221.103](172.221.103%20Beamtenordnung%20%283%29%20%28BO%203%29.md) | Beamtenordnung (3) vom 29. Dezember 1964 (BO 3) | BO 3 | 1965-04-01 | 2001-01-01 ([AS 2000 2955](https://fedlex.data.admin.ch/eli/oc/2000/527)) |
