@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [354.110](354.110%20Beschluss%20%C3%BCber%20den%20Personalbestand%20der%20Schaffhauser%20Polizei.md) | Beschluss über den Personalbestand der Schaffhauser Polizei |  | 2004-12-13 | 2004-12-13 |
 | [354.111](354.111%20Polizeiverordnung%20%28PolV%29.md) | Polizeiverordnung | PolV | 2004-10-01 | 2004-10-01 |
 | [354.112](354.112%20Verordnung%20%C3%BCber%20die%20polizeiliche%20Datenbearbeitung%20%28PolDatV%29.md) | Verordnung über die polizeiliche Datenbearbeitung | PolDatV | 2004-04-01 | 2004-04-01 |
 | [354.113](354.113%20Verwaltungsvereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung |  | 2003-10-13 | 2003-10-13 |
