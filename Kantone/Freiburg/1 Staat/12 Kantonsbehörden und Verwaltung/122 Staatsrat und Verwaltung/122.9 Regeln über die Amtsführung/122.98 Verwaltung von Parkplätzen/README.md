@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.98.11](122.98.11%20Beschluss%20%C3%BCber%20die%20Zuteilung%20und%20die%20Verwaltung%20von%20Parkpl%C3%A4tzen%20f%C3%BCr%20Personenwagen.md) | Beschluss über die Zuteilung und die Verwaltung von Parkplätzen für Personenwagen |  | 1991-08-01 | 1996-01-01 ([FR BL/AGS 1995 f 386 / d 388](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10257/pdf_file)) |
+| [122.98.11](122.98.11%20Beschluss%20%C3%BCber%20die%20Zuteilung%20und%20die%20Verwaltung%20von%20Parkpl%C3%A4tzen%20f%C3%BCr%20Personenwagen.md) | Beschluss über die Zuteilung und die Verwaltung von Parkplätzen für Personenwagen |  | 1991-08-01 | 1999-01-01 ([FR BL/AGS 1998 f 623 / d 632](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10169/pdf_file)) |
