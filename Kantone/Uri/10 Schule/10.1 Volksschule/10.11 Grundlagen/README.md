@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [10.1111](10.1111%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulgesetz%29.md) | Gesetz über Schule und Bildung | Schulgesetz | 1999-08-01 | 1999-08-01 |
 | [10.1115](10.1115%20Verordnung%20zum%20Schulgesetz%20%28Schulverordnung%29.md) | Verordnung zum Schulgesetz | Schulverordnung | 1998-08-01 | 1998-08-01 |
 | [10.1131](10.1131%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-02-10 | 1971-02-10 |
