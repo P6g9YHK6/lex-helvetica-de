@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -47,6 +47,7 @@
 | [0.741.619.345](0.741.619.345%20Abkommen%20mit%20der%20Regierung%20Finnlands%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%20der%20Strasse%20%281980%29.md) | Abkommen vom 16. Januar 1980 zwischen dem Schweizerischen Bundesrat und der Regierung Finnlands über die internationalen Beförderungen auf der Strasse |  | 1981-05-28 | 1991-01-01 ([AS 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
 | [0.741.619.349.6](0.741.619.349.6%20Briefwechsel%20mit%20Frankreich%20betreffend%20die%20Aufhebungen%20der%20Eisenbahn%20Nyon-Crassier-Divonne%E2%80%A6%20%281965%29.md) | Briefwechsel vom 24. Juli 1965 zwischen der Schweiz und Frankreich betreffend die Aufhebungen der Eisenbahn Nyon-Crassier-Divonne und deren Ersatz durch einen Automobildienst |  | 1965-07-24 | 1965-07-24 ([AS 1965 815](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Ordnung%20des%20Verkehrs%20auf%20der%20internationalen%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 29. Januar 1937 zwischen der Schweiz und Frankreich über die Ordnung des Verkehrs auf der internationalen Strasse von Grosslützel nach Klösterli (mit Schlussprotokoll) |  | 1938-02-05 | 1938-02-05 ([AS 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
+| [0.741.619.360](0.741.619.360%20Abkommen%20mit%20der%20Regierung%20von%20Georgien%20%C3%BCber%20den%20grenz%C3%BCberschreitenden%20Personen%E2%80%A6%20%282001%29.md) | Abkommen vom 5. Juli 2001 zwischen dem Schweizerischen Bundesrat und der Regierung von Georgien über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse |  | 2003-07-09 | 2003-07-09 ([AS 2004 1161](https://fedlex.data.admin.ch/eli/oc/2004/136)) |
 | [0.741.619.372](0.741.619.372%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20den%20internationalen%20Strassenverkehr%20%281970%29.md) | Abkommen vom 8. August 1970 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über den internationalen Strassenverkehr |  | 1971-09-06 | 1971-09-06 ([AS 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.418](0.741.619.418%20Abkommen%20mit%20der%20Regierung%20der%20Ungarischen%20Volksrepublik%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%E2%80%A6%20%281980%29.md) | Abkommen vom 16. Januar 1980 zwischen dem Schweizerischen Bundesrat und der Regierung der Ungarischen Volksrepublik über die internationalen Beförderungen auf der Strasse |  | 1980-08-24 | 1992-07-30 ([AS 1999 1865](https://fedlex.data.admin.ch/eli/oc/1999/307)) |
 | [0.741.619.418.1](0.741.619.418.1%20Notenaustausch%20mit%20der%20Republik%20Ungarn%20betreffend%20die%20Vergabe%20von%20Kontingenten%E2%80%A6%20%282001%29.md) | Notenaustausch vom 5. Juli/19. November 2001 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ungarn betreffend die Vergabe von Kontingenten für Strassenfahrzeuge mit 40 Tonnen Gesamtgewicht sowie für Leer- und Leichtfahrten |  | 2001-11-19 | 2001-11-19 ([AS 2003 3801](https://fedlex.data.admin.ch/eli/oc/2003/550)) |
