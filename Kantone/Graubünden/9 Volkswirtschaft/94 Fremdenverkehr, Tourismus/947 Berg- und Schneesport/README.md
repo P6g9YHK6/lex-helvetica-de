@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [947.100](947.100%20Gesetz%20%C3%BCber%20das%20Berg-%20und%20Schneesportwesen.md) | Gesetz über das Berg- und Schneesportwesen |  | 2000-12-11 | 2000-12-11 |
+| [947.200](947.200%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20das%20Berg-%20und%20Schneesportwesen.md) | Ausführungsbestimmungen zum Gesetz über das Berg- und Schneesportwesen |  | 2004-09-09 | 2004-09-09 |
