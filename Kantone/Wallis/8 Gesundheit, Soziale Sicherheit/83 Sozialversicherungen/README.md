@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.100%20Kantonale%20Verordnung%20%C3%BCber%20die%20Familienzulagen%20%28kFamZV%29.md">836.100</a> Kantonale Verordnung über die Familienzulagen</details> |
-| [837](837%20Arbeitslosenversicherung/) | Arbeitslosenversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosenversicherung/837.101%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20%C3%B6ffentlichen%20Arbeitslosenkasse.md">837.101</a> Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse<br>📄 <a href="837%20Arbeitslosenversicherung/837.102%20Reglement%20betreffend%20die%20Aufgaben%2C%20die%20Kompetenzen%20und%20die%20Organisation%20der%20tripartiten%20Kommissionen.md">837.102</a> Reglement betreffend die Aufgaben, die Kompetenzen und die Organisation der tripartiten Kommissionen</details> |
+| [837](837%20Arbeitslosenversicherung/) | Arbeitslosenversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosenversicherung/837.101%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20%C3%B6ffentlichen%20Arbeitslosenkasse.md">837.101</a> Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse<br>📄 <a href="837%20Arbeitslosenversicherung/837.102%20Reglement%20betreffend%20die%20Aufgaben%2C%20die%20Kompetenzen%20und%20die%20Organisation%20der%20tripartiten%20Kommissionen.md">837.102</a> Reglement betreffend die Aufgaben, die Kompetenzen und die Organisation der tripartiten Kommissionen<br>📄 <a href="837%20Arbeitslosenversicherung/837.105%20Reglement%20%C3%BCber%20die%20Erkennung%20und%20Validierung%20erworbener%20F%C3%A4higkeiten.md">837.105</a> Reglement über die Erkennung und Validierung erworbener Fähigkeiten</details> |
 
 ## Erlasse
 
