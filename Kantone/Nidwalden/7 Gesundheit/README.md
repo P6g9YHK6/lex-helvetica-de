@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Gesundheit/) | Gesundheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/712%20Pflegeausbildungsf%C3%B6rderung/">712</a> Pflegeausbildungsförderung (1)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (2)</details> |
+| [71](71%20Gesundheit/) | Gesundheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/712%20Pflegeausbildungsf%C3%B6rderung/">712</a> Pflegeausbildungsförderung (1)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (1)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (2)</details> |
 | [73](73%20Arbeit/) | Arbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Arbeit/732%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">732</a> Arbeitsmarkt und Arbeitsbeschaffung (2)</details> |
 | [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (2)</details> |
