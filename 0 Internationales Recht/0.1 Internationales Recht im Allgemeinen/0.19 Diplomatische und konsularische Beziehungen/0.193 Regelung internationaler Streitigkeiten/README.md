@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.193.212](0.193.212%20Abkommen%20zur%20friedlichen%20Erledigung%20internationaler%20Streitf%C3%A4lle%20%28mit%20Schlussakte%29.md) | Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte) |  | 1910-07-11 | 2003-12-04 ([AS 2004 2009](https://fedlex.data.admin.ch/eli/oc/2004/223)) |
 | [0.193.235](0.193.235%20%C3%9Cbereinkommen%20%C3%BCber%20Vergleichs-%20und%20Schiedsverfahren%20innerhalb%20der%20KSZE%20%28mit%20Finanzprotokoll%29.md) | Übereinkommen vom 15. Dezember 1992 über Vergleichs- und Schiedsverfahren innerhalb der KSZE (mit Finanzprotokoll) |  | 1994-12-05 | 2001-09-03 ([AS 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20Briefwechsel%20mit%20dem%20Vergleichs-%20und%20Schiedsgerichtshof%20innerhalb%20der%20OSZE%20betreffend%E2%80%A6%20%281997%29.md) | Briefwechsel vom 23. Oktober/12. November 1997 zwischen der Schweiz und dem Vergleichs- und Schiedsgerichtshof innerhalb der OSZE betreffend die Aufwendungen für die Räumlichkeiten sowie die Ersteinrichtungen des Gerichtshofs (mit Anhang) |  | 1997-11-12 | 1997-11-12 ([AS 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
+| [0.193.271](0.193.271%20Fakultatives%20Protokoll%20%C3%BCber%20die%20obligatorische%20Beilegung%20von%20Streitf%C3%A4llen%2C%20die%20die%20Konstitution%E2%80%A6%20%281992%29.md) | Fakultatives Protokoll vom 22. Dezember 1992 über die obligatorische Beilegung von Streitfällen, die die Konstitution der Internationalen Fernmeldeunion, die Konvention der Internationalen Fernmeldeunion und die Vollzugsordnungen betreffen |  | 1994-09-15 | 2004-03-18 ([AS 2004 2983](https://fedlex.data.admin.ch/eli/oc/2004/375)) |
 | [0.193.311](0.193.311%20Vertrag%20%C3%BCber%20den%20Verzicht%20auf%20den%20Krieg%20%281928%29.md) | Vertrag vom 27. August 1928 über den Verzicht auf den Krieg |  | 1929-12-02 | 1988-12-01 ([AS 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Schiedsgerichts-%20und%20Vergleichsvertrag%20mit%20dem%20Deutschen%20Reich%20%28mit%20Schlussprotokoll%29.md) | Schiedsgerichts- und Vergleichsvertrag vom 3. Dezember 1921 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reich (mit Schlussprotokoll) |  | 1922-05-26 | 1922-05-26 ([AS 38 344](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.411.63](0.193.411.63%20Vergleichsvertrag%20mit%20%C3%96sterreich%20%28mit%20Schlussprotokoll%29.md) | Vergleichsvertrag vom 11. Oktober 1924 zwischen der Schweiz und Österreich (mit Schlussprotokoll) |  | 1927-05-01 | 1927-05-01 ([AS 41 279](https://fedlex.data.admin.ch/eli/oc/41/279_283_261)) |
