@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [416.751](416.751%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20praktische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1988-09-15 | 1988-09-15 |
 | [416.76](416.76%20Vereinbarung%20mit%20dem%20Schweizerischen%20Roten%20Kreuz%2C%20Sektion%20Unterwalden%2C%20%C3%BCber%20Defizitbeitr%C3%A4ge%20an%20Kurse%E2%80%A6.md) | Vereinbarung mit dem Schweizerischen Roten Kreuz, Sektion Unterwalden, über Defizitbeiträge an Kurse für die Grundpflege |  | 1994-04-21 | 1994-04-21 ([OW OGS 1995, 015 - LB XXIII, 047](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1412/pdf_file)) |
 | [416.761](416.761%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Grundpflegekurse%E2%80%A6.md) | Kantonsratsbeschluss über eine Vereinbarung über Beiträge an die Grundpflegekurse des Schweizerischen Roten Kreuzes |  | 1994-04-21 | 1994-04-21 |
+| [416.77](416.77%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20aus%20dem%20Kanton%20Obwalden%20in%20die%20Schule%E2%80%A6.md) | Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 2004-03-01 | 2004-03-01 ([OW OGS 2004, 028 - ABl 2004, 339](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/678/pdf_file)) |
 | [416.771](416.771%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 1997-12-18 | 1997-12-18 |
 | [416.781](416.781%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Biel |  | 1997-12-18 | 1997-12-18 |
 | [416.79](416.79%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschlussüber den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1998-11-03 | 1998-11-03 |
