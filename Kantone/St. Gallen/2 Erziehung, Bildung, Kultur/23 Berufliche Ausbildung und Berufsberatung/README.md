@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [231](231%20Allgemein/) | Allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="231%20Allgemein/231.5%20Statut%20des%20Otto-Weber-Fondes.md">231.5</a> Statut des Otto-Weber-Fondes</details> |
+| [231](231%20Allgemein/) | Allgemein | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="231%20Allgemein/231.5%20Statut%20des%20Otto-Weber-Fondes.md">231.5</a> Statut des Otto-Weber-Fondes<br>📄 <a href="231%20Allgemein/231.51%20Reglement%20f%C3%BCr%20die%20Erteilung%20von%20Stipendien%20aus%20dem%20Otto-Weber-Fond.md">231.51</a> Reglement für die Erteilung von Stipendien aus dem Otto-Weber-Fond</details> |
 | [232](232%20Berufliche%20Grundausbildung/) | Berufliche Grundausbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="232%20Berufliche%20Grundausbildung/232.912%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20der%20gewerblichen%20Berufsschule%20Buchs.md">232.912</a> Grossratsbeschluss über den Staatsbeitrag an den Neubau der gewerblichen Berufsschule Buchs<br>📄 <a href="232%20Berufliche%20Grundausbildung/232.913%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20der%20gewerblichen%20Berufsschule%20St.Gallen.md">232.913</a> Grossratsbeschluss über den Staatsbeitrag an den Neubau der gewerblichen Berufsschule St.Gallen</details> |
 | [234](234%20Fachhochschulen/) | Fachhochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="234%20Fachhochschulen/234.11%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md">234.11</a> Grossratsbeschluss über den Beitritt zur Vereinbarung über das Neu-Technikum Buchs</details> |
