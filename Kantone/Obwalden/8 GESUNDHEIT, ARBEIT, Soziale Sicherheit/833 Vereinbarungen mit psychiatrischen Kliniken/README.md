@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [833.121](833.121%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Psychischkranken%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Psychischkranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil |  | 1992-01-30 | 1992-01-30 |
+| [833.14](833.14%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Obwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
 | [833.141](833.141%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Obwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1992-09-10 | 1992-09-10 |
