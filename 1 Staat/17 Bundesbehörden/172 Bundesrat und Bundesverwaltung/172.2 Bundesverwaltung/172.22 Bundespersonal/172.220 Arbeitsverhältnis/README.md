@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2002-01-01 ([AS 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2002-01-01 ([AS 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Instruktionskorps%20%28IKV-VBS%29.md) | Verordnung des VBS vom 24. Oktober 2001 über das Instruktionskorps (IKV-VBS) | IKV-VBS | 2002-01-01 | 2002-01-01 ([AS 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
+| [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20zinsverg%C3%BCnstigte%20Hypothekardarlehen%20%28Hypothekardarlehensverordnung-EFD%29.md) | Verordnung des EFD über zinsvergünstigte Hypothekardarlehen (Hypothekardarlehensverordnung-EFD) |  | 2002-01-01 | 2002-01-01 ([AS 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionsbewertungsverordnung%20VBS%29.md) | Verordnung des VBS vom 14. November 2001 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS) |  | 2002-01-01 | 2002-01-01 ([AS 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personaldaten%20in%20der%20Bundesverwaltung.md) | Verordnung vom 3. Juli 2001 über den Schutz von Personaldaten in der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
