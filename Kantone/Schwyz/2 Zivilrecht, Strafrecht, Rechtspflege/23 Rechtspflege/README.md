@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [232](232%20Zivilprozess/) | Zivilprozess | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="232%20Zivilprozess/232.210%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20die%20Befreiung%E2%80%A6.md">232.210</a> Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für Prozesskosten<br>📄 <a href="232%20Zivilprozess/232.210.1%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%E2%80%A6%20%28cautio%20judicatum%20solvi%29.md">232.210.1</a> Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi)<br>📄 <a href="232%20Zivilprozess/232.220.1%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md">232.220.1</a> Konkordat über die Schiedsgerichtsbarkeit</details> |
+| [233](233%20Strafprozess/) | Strafprozess | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="233%20Strafprozess/233.411%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20Ordnungsbussen%E2%80%A6.md">233.411</a> Regierungsratsbeschluss betreffend den Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr</details> |
