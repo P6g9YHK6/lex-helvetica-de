@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [427.400](427.400%20Vereinbarung%20%C3%BCber%20den%20beruflichen%20Unterricht%20im%20Ausbildungsgang%20Kleinkinderziehung%20auf%E2%80%A6.md) | Vereinbarung über den beruflichen Unterricht im Ausbildungsgang Kleinkinderziehung auf der Sekundarstufe II an der Berufs- und Frauenfachschule Basel |  | 1998-08-01 | 1998-08-01 |
 | [427.610](427.610%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20berufliche%20Ausbildung%20der%20Molkeristen.md) | Beschluss des Regierungsrates betreffend die berufliche Ausbildung der Molkeristen |  | 1998-01-01 | 1998-01-01 |
 | [427.620](427.620%20Beschluss%20des%20Regierungsrates%20betreffend%20Beaufsichtigung%20der%20Lehrverh%C3%A4ltnisse%20im%20Molkeristengewerbe.md) | Beschluss des Regierungsrates betreffend Beaufsichtigung der Lehrverhältnisse im Molkeristengewerbe |  | 1998-01-01 | 1998-01-01 |
+| [427.800](427.800%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20Lehrabschlusspr%C3%BCfung%20f%C3%BCr%20gelernte%20Matrosen%20und%20Matrosinnen%E2%80%A6.md) | Reglement über die Ausbildung und Lehrabschlussprüfung für gelernte Matrosen und Matrosinnen der Binnenschifffahrt |  | 2000-08-01 | 2000-08-01 |
