@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [83](83%20Forstwesen/) | Forstwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="83%20Forstwesen/831.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Kantonales%20Waldgesetz%29.md">831.1</a> Einführungsgesetz zum Bundesgesetz über den Wald</details> |
 | [84](84%20Jagd%20und%20Fischerei/) | Jagd und Fischerei | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Jagd%20und%20Fischerei/841%20Jagd%20und%20Vogelschutz/">841</a> Jagd und Vogelschutz (13)<br>📂 <a href="84%20Jagd%20und%20Fischerei/842%20Fischerei/">842</a> Fischerei (8)</details> |
 | [85](85%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Industrie%20und%20Gewerbe/852%20Bergbau/">852</a> Bergbau (2)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/853%20Salz/">853</a> Salz (2)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/854%20Gastgewerbe%20und%20Handel%20mit%20alkoholischen%20Getr%C3%A4nken/">854</a> Gastgewerbe und Handel mit alkoholischen Getränken (2)</details> |
-| [86](86%20Handel/) | Handel | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Handel/862%20Mass%20und%20Gewicht/">862</a> Mass und Gewicht (1)<br>📂 <a href="86%20Handel/865%20Tourismusf%C3%B6rderung/">865</a> Tourismusförderung (2)<br>📂 <a href="86%20Handel/866%20Bankwesen/">866</a> Bankwesen (1)<br>📂 <a href="86%20Handel/867%20Versicherungen/">867</a> Versicherungen (3)</details> |
+| [86](86%20Handel/) | Handel | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Handel/862%20Mass%20und%20Gewicht/">862</a> Mass und Gewicht (1)<br>📂 <a href="86%20Handel/865%20Tourismusf%C3%B6rderung/">865</a> Tourismusförderung (2)<br>📂 <a href="86%20Handel/866%20Bankwesen/">866</a> Bankwesen (2)<br>📂 <a href="86%20Handel/867%20Versicherungen/">867</a> Versicherungen (3)</details> |
