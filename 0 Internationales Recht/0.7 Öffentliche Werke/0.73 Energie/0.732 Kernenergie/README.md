@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.732.021](0.732.021%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%20dem%20Gebiete%20der%20Kernenergie%20%281957%29.md) | Übereinkommen vom 20. Dezember 1957 zur Einrichtung einer Sicherheitskontrolle auf dem Gebiete der Kernenergie (mit Anlage) |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.1](0.732.021.1%20Protokoll%20%C3%BCber%20das%20durch%20das%20%C3%9Cbereinkommen%20zur%20Einrichtung%20einer%20Sicherheitskontrolle%20auf%E2%80%A6%20%281957%29.md) | Protokoll vom 20. Dezember 1957 über das durch das Übereinkommen zur Einrichtung einer Sicherheitskontrolle auf dem Gebiet der Kernenergie errichtete Gericht |  | 1959-07-22 | 1973-01-01 ([AS 1959 879](https://fedlex.data.admin.ch/eli/oc/1959/879_909_897)) |
 | [0.732.021.11](0.732.021.11%20Verfahrensordnung%20des%20europ%C3%A4ischen%20Kernenergie-Gerichts%20%281962%29.md) | Verfahrensordnung vom 11. Dezember 1962 des europäischen Kernenergie-Gerichts |  | 1962-12-11 | 1962-12-11 ([AS 1968 473](https://fedlex.data.admin.ch/eli/oc/1968/473_497_497)) |
+| [0.732.031](0.732.031%20%C3%9Cbereinkommen%20%C3%BCber%20den%20physischen%20Schutz%20von%20Kernmaterial%20und%20Kernanlagen%20%281979%29.md) | Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen) |  | 1987-02-08 | 2004-08-26 ([AS 2005 1225](https://fedlex.data.admin.ch/eli/oc/2005/176)) |
 | [0.732.11](0.732.11%20Gemeinsames%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Sicherheit%20der%20Behandlung%20abgebrannter%20Brennelemente%E2%80%A6%20%281997%29.md) | Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle |  | 2001-06-18 | 2001-06-18 ([AS 2005 33](https://fedlex.data.admin.ch/eli/oc/2005/12)) |
 | [0.732.211.36](0.732.211.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%281982%29.md) | Vereinbarung vom 10. August 1982 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Bundesrepublik Deutschland über die gegenseitige Unterrichtung beim Bau und Betrieb grenznaher kerntechnischer Einrichtungen (mit Anhang) |  | 1983-09-19 | 1983-09-19 ([AS 1983 1335](https://fedlex.data.admin.ch/eli/oc/1983/1335_1335_1335)) |
 | [0.732.321.36](0.732.321.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20radiologischen%E2%80%A6%20%281978%29.md) | Vereinbarung vom 31. Mai 1978 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über den radiologischen Notfallschutz |  | 1979-01-10 | 1988-03-25 ([AS 1988 779](https://fedlex.data.admin.ch/eli/oc/1988/779_779_779)) |
