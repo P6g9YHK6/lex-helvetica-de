@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
+![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [4](4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/) | Planungs- und Baurecht, Strassen, Wege, Gewässer | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/42%20Energie/">42</a> Energie (1)<br>📂 <a href="4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/44%20Strassen%20und%20Wege/">44</a> Strassen und Wege (3)<br>📂 <a href="4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/45%20%C3%96ffentliche%20Gew%C3%A4sser/">45</a> Öffentliche Gewässer (26)</details> |
 | [5](5%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%2C%20Sicherheit%20und%20Gesundheit/) | Verteidigung, Bevölkerungsschutz, Sicherheit und Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%2C%20Sicherheit%20und%20Gesundheit/54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/">54</a> Öffentliche Ordnung und Sicherheit (1)<br>📂 <a href="5%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%2C%20Sicherheit%20und%20Gesundheit/58%20Lebensmittelpolizei/">58</a> Lebensmittelpolizei (1)</details> |
 | [6](6%20Erziehung%2C%20Bildung%2C%20Kultur/) | Erziehung, Bildung, Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Erziehung%2C%20Bildung%2C%20Kultur/62%20Sekundarstufe%20ll/">62</a> Sekundarstufe ll (1)</details> |
-| [7](7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/) | Umwelt- und Tierschutz, Jagd und Fischerei, Verkehr | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/74%20Tierschutz/">74</a> Tierschutz (1)<br>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/77%20Fischerei/">77</a> Fischerei (2)<br>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/78%20Verkehr/">78</a> Verkehr (16)</details> |
+| [7](7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/) | Umwelt- und Tierschutz, Jagd und Fischerei, Verkehr | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/74%20Tierschutz/">74</a> Tierschutz (1)<br>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/77%20Fischerei/">77</a> Fischerei (3)<br>📂 <a href="7%20Umwelt-%20und%20Tierschutz%2C%20Jagd%20und%20Fischerei%2C%20Verkehr/78%20Verkehr/">78</a> Verkehr (16)</details> |
