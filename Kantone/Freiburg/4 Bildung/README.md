@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schule/) | Schule | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/410%20Allgemeine%20Bestimmungen/">410</a> Allgemeine Bestimmungen (1)<br>📂 <a href="41%20Schule/411%20Kindergarten/">411</a> Kindergarten – Primarschule – Orientierungsschule (7)<br>📂 <a href="41%20Schule/412%20Mittelschulunterricht/">412</a> Mittelschulunterricht (5)<br>📂 <a href="41%20Schule/413%20Schuldienste/">413</a> Schuldienste (2)<br>📂 <a href="41%20Schule/415%20Lehrpersonal/">415</a> Lehrpersonal (1)<br>📂 <a href="41%20Schule/416%20Schulkoordination/">416</a> Schulkoordination (1)</details> |
+| [41](41%20Schule/) | Schule | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/410%20Allgemeine%20Bestimmungen/">410</a> Allgemeine Bestimmungen (2)<br>📂 <a href="41%20Schule/411%20Kindergarten/">411</a> Kindergarten – Primarschule – Orientierungsschule (7)<br>📂 <a href="41%20Schule/412%20Mittelschulunterricht/">412</a> Mittelschulunterricht (5)<br>📂 <a href="41%20Schule/413%20Schuldienste/">413</a> Schuldienste (2)<br>📂 <a href="41%20Schule/415%20Lehrpersonal/">415</a> Lehrpersonal (1)<br>📂 <a href="41%20Schule/416%20Schulkoordination/">416</a> Schulkoordination (1)</details> |
 | [42](42%20Berufsbildung/) | Berufsbildung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Berufsbildung/420%20Allgemeine%20Bestimmungen/">420</a> Allgemeine Bestimmungen (2)<br>📂 <a href="42%20Berufsbildung/422%20Bautechnischen%20Schule/">422</a> Bautechnischen Schule (1)</details> |
 | [43](43%20Hochschulen/) | Hochschulen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Hochschulen/430%20Allgemeine%20Bestimmungen/">430</a> Allgemeine Bestimmungen (2)<br>📂 <a href="43%20Hochschulen/431%20Universit%C3%A4t/">431</a> Universität (3)</details> |
 | [48](48%20Kulturelle%20Angelegenheiten/) | Kulturelle Angelegenheiten | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="48%20Kulturelle%20Angelegenheiten/480%20Allgemeine%20Bestimmungen/">480</a> Allgemeine Bestimmungen - Kulturförderung (1)<br>📂 <a href="48%20Kulturelle%20Angelegenheiten/481%20Kulturelle%20Institutionen%20des%20Staates/">481</a> Kulturelle Institutionen des Staates (2)<br>📂 <a href="48%20Kulturelle%20Angelegenheiten/482%20Kulturg%C3%BCterschutz/">482</a> Kulturgüterschutz (5)</details> |
