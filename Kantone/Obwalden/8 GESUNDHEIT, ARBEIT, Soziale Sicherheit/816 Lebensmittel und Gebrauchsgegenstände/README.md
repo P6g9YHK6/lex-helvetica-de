@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [816.211](816.211%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.212](816.212%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
+| [816.262](816.262%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
