@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [490.13](490.13%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Bewilligungen%20nach%20dem%20Energiegesetz.md) | Verordnung über die Gebühren für Bewilligungen nach dem Energiegesetz |  | 1997-01-01 | 1997-01-01 |
 | [493](493%20Verleihung%20f%C3%BCr%20die%20Errichtung%20einer%20Wasserkraftanlage%20im%20Rhein%20bei%20Birsfelden.md) | Verleihung für die Errichtung einer Wasserkraftanlage im Rhein bei Birsfelden |  | 1951-01-01 | 1951-01-01 |
 | [493.1](493.1%20Verleihung%20f%C3%BCr%20die%20Erweiterung%20der%20Wassernutzung%20des%20Rheins%20beim%20Kraftwerk%20Birsfelden.md) | Verleihung für die Erweiterung der Wassernutzung des Rheins beim Kraftwerk Birsfelden |  | 1963-05-15 | 1963-05-15 |
 | [493.2](493.2%20Gesetz%20betreffend%20die%20Beteiligung%20des%20Kantons%20Basel-Landschaft%20an%20der%20Errichtung%20und%20am%20Betrieb%E2%80%A6.md) | Gesetz betreffend die Beteiligung des Kantons Basel-Landschaft an der Errichtung und am Betrieb des Kraftwerkes Birsfelden |  | 1950-09-01 | 1950-09-01 |

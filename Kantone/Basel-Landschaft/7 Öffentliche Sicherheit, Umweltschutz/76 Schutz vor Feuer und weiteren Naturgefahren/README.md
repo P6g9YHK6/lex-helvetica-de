@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [761.15](761.15%20Verordnung%20%C3%BCber%20das%20Normalreglement%20f%C3%BCr%20die%20Feuerwehr.md) | Verordnung über das Normalreglement für die Feuerwehr |  | 1987-03-01 | 1987-03-01 |
 | [761.30](761.30%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%E2%80%A6%20%28Hafenverwaltung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und der Basellandschaftlichen Gebäudeversicherung (BGV) betreffend Delegation von Brandschutzaufgaben von der BGV an die Rheinhäfen des Kantons Basel-Landschaft (Hafenverwaltung) |  | 1988-11-08 | 1988-11-08 |
+| [761.31](761.31%20Vereinbarung%20zwischen%20der%20Basellandschaftlichen%20Geb%C3%A4udeversicherung%20%28BGV%29%20und%20dem%20Polizei%E2%80%A6.md) | Vereinbarung zwischen der Basellandschaftlichen Gebäudeversicherung (BGV) und dem Polizei- und Militärdepartement (PMD) des Kantons Basel-Stadt betreffend Ersteinsatz der Berufsfeuerwehr Basel-Stadt (BFW) für die Brandbekämpfung in den Rheinhäfen des Kantons Basel-Landschaft |  | 1997-01-01 | 1997-01-01 |
