@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | [BeE 6](BeE%206%20Finanzen%20%C2%B7%20Gemeindegrundst%C3%BCcke/) | Finanzen · Gemeindegrundstücke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%206%20Finanzen%20%C2%B7%20Gemeindegrundst%C3%BCcke/BeE%20610.100%20Finanzreglement%20%C3%BCber%20das%20Rechnungswesen%20der%20Einwohnergemeinde%20Bettingen.md">BeE 610.100</a> Finanzreglement über das Rechnungswesen der Einwohnergemeinde Bettingen.</details> |
 | [BeE 7](BeE%207%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%207%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/BeE%20721.200%20Ordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Erstellungskosten%20von%20Gemeindestrassen.md">BeE 721.200</a> Ordnung über die Beiträge an die Erstellungskosten von Gemeindestrassen<br>📄 <a href="BeE%207%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/BeE%20784.200%20Reglement%20%C3%BCber%20die%20Ausf%C3%BChrung%20des%20Gesetzes%20betreffend%20die%20Kanalisation%20im%20Kantonsgebiet%E2%80%A6.md">BeE 784.200</a> Reglement über die Ausführung des Gesetzes betreffend die Kanalisation im Kantonsgebiet vom 28. März 1912 in der Gemeinde Bettingen</details> |
 | [BeE 8](BeE%208%20Arbeit%20%C2%B7%20Soziale%20Sicherheit/) | Arbeit · Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%208%20Arbeit%20%C2%B7%20Soziale%20Sicherheit/BeE%20832%20Sozialversicherung/">BeE 832</a> Sozialversicherung (1)</details> |
+| [BeE 9](BeE%209%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%209%20Wirtschaft%20und%20Verkehr/BeE%20970.120%20Ordnung%20%C3%BCber%20das%20Kommunikationsnetz%20%28K-Netz%29%20der%20Gemeinde%20Bettingen.md">BeE 970.120</a> Ordnung über das Kommunikationsnetz (K-Netz) der Gemeinde Bettingen</details> |
