@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [412.101.220.06](412.101.220.06%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Restaurationsfachfrau-Restaurationsfachmann.md) | Verordnung über die berufliche Grundbildung Restaurationsfachfrau/Restaurationsfachmann |  | 2005-01-01 | 2005-01-01 ([AS 2005 1035](https://fedlex.data.admin.ch/eli/oc/2005/127)) |
 | [412.101.220.07](412.101.220.07%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20K%C3%BCchenangestellte-K%C3%BCchenangestellter.md) | Verordnung über die berufliche Grundbildung Küchenangestellte/Küchenangestellter |  | 2005-01-01 | 2005-01-01 ([AS 2005 1037](https://fedlex.data.admin.ch/eli/oc/2005/128)) |
 | [412.101.220.08](412.101.220.08%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Restaurationsangestellte-Restaurationsangestellter.md) | Verordnung über die berufliche Grundbildung Restaurationsangestellte/Restaurationsangestellter |  | 2005-01-01 | 2005-01-01 ([AS 2005 1039](https://fedlex.data.admin.ch/eli/oc/2005/129)) |
+| [412.101.220.09](412.101.220.09%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20Hauswirtschaft.md) | Verordnung über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft |  | 2005-01-01 | 2005-01-01 ([AS 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Informatiker-Informatikerin.md) | Verordnung über die berufliche Grundbildung Informatiker/Informatikerin |  | 2005-01-01 | 2005-01-01 ([AS 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
