@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.631.242.012](0.631.242.012%20Zoll%C3%BCbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20p%C3%A4dagogischem%20Material%20%281970%29.md) | Zollübereinkommen vom 8. Juni 1970 über die vorübergehende Einfuhr von pädagogischem Material (mit Anlage) |  | 1974-02-14 | 1991-10-01 ([AS 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
+| [0.631.242.044](0.631.242.044%20Beschluss%20Nr.%204-94%20des%20Gemischten%20Ausschusses%20mit%20%C3%9Cbergangsmassnahmen%20f%C3%BCr%20die%20Durchf%C3%BChrung%E2%80%A6%20%281994%29.md) | Beschluss Nr. 4/94 vom 8. Dezember 1994 des Gemischten Ausschusses mit Übergangsmassnahmen für die Durchführung des Übereinkommens vom 20. Mai 1987 über ein gemeinsames Versandverfahren |  | 1995-01-01 | 1995-01-01 ([AS 1995 527](https://fedlex.data.admin.ch/eli/oc/1995/527_527_527)) |
 | [0.631.242.349](0.631.242.349%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrollierung%20des%20Verkehrs%20mit%20Getr%C3%A4nken%20mit%20Frankreich%20%281877%29.md) | Übereinkunft vom 10. August 1877 betreffend die Kontrollierung des Verkehrs  mit Getränken zwischen der Schweiz und Frankreich |  | 1878-04-10 | 1878-04-10 ([AS 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Zusatzerkl%C3%A4rung%20zur%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrolle%20des%20Getr%C3%A4nkeverkehrs%20mit%20Frankreich%20%281897%29.md) | Zusatzerklärung vom 30. Juli/18. August 1897 zur Übereinkunft  vom 10. August 1877 betreffend die Kontrolle des  Getränkeverkehrs zwischen der Schweiz und Frankreich |  | 1897-08-18 | 1897-08-18 ([AS 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.244.551](0.631.244.551%20Zusatzprotokoll%20zu%20dem%20%C3%9Cbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20zollfreie%20Einfuhr%E2%80%A6%20%281982%29.md) | Zusatzprotokoll vom 29. September 1982 zu dem Übereinkommen  über die vorübergehende zollfreie Einfuhr von medizinischem, chirurgischem und Laboratoriumsmaterial zur leihweisen  Verwendung in Krankenanstalten und anderen medizinischen Instituten für Zwecke der Diagnose oder Behandlung |  | 1985-01-01 | 1985-01-01 ([AS 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
