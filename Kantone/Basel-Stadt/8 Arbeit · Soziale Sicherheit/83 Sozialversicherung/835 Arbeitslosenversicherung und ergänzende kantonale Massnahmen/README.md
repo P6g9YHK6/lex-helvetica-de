@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [835.200](835.200%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 2003-12-23 | 2003-12-23 |
 | [835.210](835.210%20Verordnung%20zum%20Gesetz%20betreffend%20den%20Fonds%20zur%20Bek%C3%A4mpfung%20der%20Arbeitslosigkeit.md) | Verordnung zum Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit |  | 1996-01-21 | 1996-01-21 |
 | [835.350](835.350%20Beschluss%20des%20Regierungsrates%20betreffend%20den%20Erlass%20eines%20Kassenreglements%20der%20%C3%96ffentlichen%E2%80%A6.md) | Beschluss des Regierungsrates betreffend den Erlass eines Kassenreglements der Öffentlichen Arbeitslosenkasse Basel-Stadt |  | 1985-01-01 | 1985-01-01 |
+| [835.500](835.500%20Gesetz%20betreffend%20kantonale%20Arbeitslosenhilfe%20%28ALHG%29.md) | Gesetz betreffend kantonale Arbeitslosenhilfe | ALHG | 2005-01-01 | 2005-01-01 |
 | [835.510](835.510%20Verordnung%20betreffend%20kantonale%20Arbeitslosenhilfe%20%28ALHV%29.md) | Verordnung betreffend kantonale Arbeitslosenhilfe | ALHV | 2005-01-01 | 2005-01-01 |
 | [835.600](835.600%20Beschluss%20des%20Regierungsrates%20betreffend%20Errichtung%20eines%20Arbeitslosenfonds.md) | Beschluss des Regierungsrates betreffend Errichtung eines Arbeitslosenfonds |  | 1993-11-28 | 1993-11-28 |
