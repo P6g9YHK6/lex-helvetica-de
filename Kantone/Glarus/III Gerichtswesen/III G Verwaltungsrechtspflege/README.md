@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [III G/2](III%20G-2%20Verordnung%20%C3%BCber%20amtliche%20Kosten%20im%20Verwaltungsverfahren%E2%80%A6%20%28Kostenverordnung%29.md) | Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege | Kostenverordnung | 1987-10-01 | 1987-10-01 |
-| [III G/3](III%20G-3%20Beschluss%20%C3%BCber%20die%20Inkraftsetzung%20des%20Verwaltungsrechtspflegegesetzes%20und%20der%20damit%E2%80%A6.md) | Beschluss über die Inkraftsetzung des Verwaltungsrechtspflegegesetzes und der damit zusammenhängenden Anpassungen der Kantonsverfassung und von Gesetzen |  | 1987-08-25 | 1987-08-25 |
+| [III G/3](III%20G-3%20Beschluss%20%C3%BCber%20die%20Inkraftsetzung%20des%20Verwaltungsrechtspflegegesetzes%20und%20der%20damit%E2%80%A6.md) | Beschluss über die Inkraftsetzung des Verwaltungsrechtspflegegesetzes und der damit zusammenhängenden Anpassungen der Kantonsverfassung und von Gesetzen |  | 1987-08-25 | 1987-10-01 |
