@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [120.1](120.1%20Verordnung%20betreffend%20die%20Ausdehnung%20der%20Auskunftspflichten%20und%20des%20Melderechts%20von%20Beh%C3%B6rden%E2%80%A6.md) | Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit |  | 2001-11-08 | 2001-11-08 ([AS 2001 3039](https://fedlex.data.admin.ch/eli/oc/2001/451)) |
 | [120.2](120.2%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28VWIS%29.md) | Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS) | VWIS | 2001-08-01 | 2001-08-01 ([AS 2001 1829](https://fedlex.data.admin.ch/eli/oc/2001/284)) |
 | [120.3](120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md) | Verordnung vom 1. Dezember 1999 über das Staatsschutz-Informations-System (ISIS-Verordnung) |  | 2000-01-01 | 2000-09-01 ([AS 2000 2027](https://fedlex.data.admin.ch/eli/oc/2000/302)) |
 | [120.4](120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md) | Verordnung vom 20. Januar 1999 über die Personensicherheitsprüfungen (PSPV) | PSPV | 1999-02-01 | 1999-02-01 ([AS 1999 655](https://fedlex.data.admin.ch/eli/oc/1999/97)) |
