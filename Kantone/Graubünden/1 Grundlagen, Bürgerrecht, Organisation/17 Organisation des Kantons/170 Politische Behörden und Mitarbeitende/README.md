@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [170.395](170.395%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20fr%C3%BCherer%20Mitglieder%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung des Grossen Rates vom 22. November 1961 über die Ruhegehälter früherer Mitglieder der Regierung |  | 1962-01-01 | 1962-01-01 |
 | [170.420](170.420%20Verordnung%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden |  | 1992-01-01 | 1992-01-01 |
 | [170.480](170.480%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20nichtversicherte%20Risiken%20der%20kantonalen%20Verwaltungs-%20und%20Schulbetriebe.md) | Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe |  | 1999-10-26 | 1999-10-26 |
+| [170.500](170.500%20Verordnung%20%C3%BCber%20den%20Einsatz%20der%20Informatik%20in%20der%20Kantonalen%20Verwaltung%E2%80%A6%20%28Informatik-Verordnung%2C%20InfV%29.md) | Verordnung über den Einsatz der Informatik in der Kantonalen Verwaltung Graubünden | Informatik-Verordnung, InfV | 2001-07-01 | 2001-07-01 |
 | [170.600](170.600%20Verordnung%20%C3%BCber%20die%20Unterschriftsberechtigung%20f%C3%BCr%20Verf%C3%BCgungen%20und%20Beschwerdeentscheide%E2%80%A6.md) | Verordnung über die Unterschriftsberechtigung für Verfügungen und Beschwerdeentscheide in den Departementen und Ämtern |  | 1995-03-01 | 1995-03-01 |
