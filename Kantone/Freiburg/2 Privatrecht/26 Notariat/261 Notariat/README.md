@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [261.1](261.1%20Gesetz%20%C3%BCber%20das%20Notariat%20%28NG%29.md) | Gesetz über das Notariat | NG | 1968-02-01 | 1986-07-01 ([FR BL/AGS 1986 f 34 / d 34](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10527/pdf_file)) |
+| [261.11](261.11%20Reglement%20zur%20Ausf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20das%20Notariat%20%28NR%29.md) | Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat | NR | 1986-11-01 | 1986-11-01 ([FR BL/AGS 1986 f 281 / d 288](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10535/pdf_file)) |
