@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [145.112](145.112%20Personal-%20und%20Besoldungsreglement%20f%C3%BCr%20die%20Lehrpersonen%20an%20Mittel-%20und%20Berufsfachschulen.md) | Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen |  | 2005-04-01 | 2005-04-01 |
 | [145.210](145.210%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Schwyz%20%28Pensionskassengesetz%2C%20PKG%29.md) | Verordnung über die Pensionskasse des Kantons Schwyz | Pensionskassengesetz, PKG | 2005-01-01 | 2005-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [625.311](625.311%20Lektionentafel%20f%C3%BCr%20Lehrerseminare%20im%20Kanton%20Schwyz.md) | Lektionentafel für Lehrerseminare im Kanton Schwyz |  | 1990-08-01 | 1990-08-01 |
 | [625.312](625.312%20Weisungen%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Primarlehrerseminare%20im%20Kanton%20Schwyz.md) | Weisungen für die Aufnahme in die Primarlehrerseminare im Kanton Schwyz |  | 1990-01-01 | 1990-01-01 |
 | [625.313](625.313%20Weisungen%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20an%20den%20Primarlehrerseminaren%20im%20Kanton%20Schwyz.md) | Weisungen über die Notengebung und die Promotion an den Primarlehrerseminaren im Kanton Schwyz |  | 1990-08-01 | 1990-08-01 |
+| [625.314](625.314%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20f%C3%BCr%20Primarlehrer.md) | Reglement über die Diplomprüfungen für Primarlehrer |  | 2005-04-01 | 2005-04-01 |
 | [625.315](625.315%20Verordnung%20%C3%BCber%20die%20Zusatzqualifikation%20von%20Kindergartenlehrpersonen%20f%C3%BCr%20den%20Unterricht%E2%80%A6.md) | Verordnung über die Zusatzqualifikation von Kindergartenlehrpersonen für den Unterricht in der ersten und zweiten Klasse der Primarschule |  | 2002-06-01 | 2002-06-01 |
 | [625.411](625.411%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20das%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminar%20im%20Kanton%20Schwyz.md) | Reglement über die Aufnahme in das Arbeits- und Hauswirtschaftslehrerinnenseminar im Kanton Schwyz |  | 1998-08-01 | 1998-08-01 |
 | [625.412](625.412%20Reglement%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20am%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminar%E2%80%A6.md) | Reglement über die Notengebung und die Promotion am Arbeits- und Hauswirtschaftslehrerinnenseminar im Kanton Schwyz |  | 1992-08-01 | 1992-08-01 |
