@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [741.0](741.0%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="741.0%20Allgemeine%20Bestimmungen/741.01%20Strassenverkehrsgesetz%20%28SVG%29.md">741.01</a> Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)<br>📄 <a href="741.0%20Allgemeine%20Bestimmungen/741.031%20Ordnungsbussenverordnung%20%28OBV%29.md">741.031</a> Ordnungsbussenverordnung (OBV) vom 4. März 1996</details> |
+| [741.0](741.0%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="741.0%20Allgemeine%20Bestimmungen/741.01%20Strassenverkehrsgesetz%20%28SVG%29.md">741.01</a> Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)<br>📄 <a href="741.0%20Allgemeine%20Bestimmungen/741.031%20Ordnungsbussenverordnung%20%28OBV%29.md">741.031</a> Ordnungsbussenverordnung (OBV) vom 4. März 1996<br>📄 <a href="741.0%20Allgemeine%20Bestimmungen/741.091%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Strassen%20%28Geb%C3%BChrenverordnung%20ASTRA%29.md">741.091</a> Verordnung vom 19. Juni 1995 über Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA)</details> |
 | [741.1](741.1%20Verkehrsregeln/) | Verkehrsregeln | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="741.1%20Verkehrsregeln/741.11%20Verkehrsregelnverordnung%20%28VRV%29.md">741.11</a> Verkehrsregelnverordnung vom 13. November 1962 (VRV)</details> |
 | [741.2](741.2%20Signalisation/) | Signalisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="741.2%20Signalisation/741.21%20Signalisationsverordnung%20%28SSV%29.md">741.21</a> Signalisationsverordnung vom 5. September 1979 (SSV)<br>📄 <a href="741.2%20Signalisation/741.213.3%20Verordnung%20%C3%BCber%20die%20Tempo-30-Zonen%20und%20die%20Begegnungszonen.md">741.213.3</a> Verordnung über die Tempo-30-Zonen und die Begegnungszonen<br>📄 <a href="741.2%20Signalisation/741.272%20Durchgangsstrassenverordnung.md">741.272</a> Durchgangsstrassenverordnung vom 18. Dezember 1991</details> |
 | [741.3](741.3%20Haftpflicht%20und%20Versicherung/) | Haftpflicht und Versicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="741.3%20Haftpflicht%20und%20Versicherung/741.31%20Verkehrsversicherungsverordnung%20%28VVV%29.md">741.31</a> Verkehrsversicherungsverordnung vom 20. November 1959 (VVV)</details> |
