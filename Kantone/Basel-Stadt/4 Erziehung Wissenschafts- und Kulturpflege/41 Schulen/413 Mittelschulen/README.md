@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [413.710](413.710%20Verordnung%20%C3%BCber%20die%20Zeugnisse%20und%20die%20Promotionen%20und%20Remotionen%20f%C3%BCr%20die%20Kantonale%20Handelsschule%E2%80%A6.md) | Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel |  | 1998-06-26 | 1998-06-26 |
 | [413.715](413.715%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20HMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Handelsmittelschule | Promotionsverordnung HMS | 2002-08-12 | 2002-08-12 |
 | [413.720](413.720%20Verordnung%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20Handelsmittelschule%20Basel%20%28Pr%C3%BCfungsverordnung%20HMS%29.md) | Verordnung über die Diplomprüfung an der Handelsmittelschule Basel | Prüfungsverordnung HMS | 1999-08-09 | 1999-08-09 |
+| [413.730](413.730%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Informatikmittelschule%20%28Aufnahmeverordnung%20IMS%29.md) | Verordnung über die Aufnahmebedingungen der Informatikmittelschule | Aufnahmeverordnung IMS | 2003-03-23 | 2003-03-23 |
 | [413.740](413.740%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20IMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Informatikmittelschule | Promotionsverordnung IMS | 2002-08-12 | 2002-08-12 |
 | [413.760](413.760%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20KVS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Kaufmännischen Vorbereitungsschule | Promotionsverordnung KVS | 1999-08-09 | 1999-08-09 |
 | [413.770](413.770%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Kaufm%C3%A4nnischen%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20KVS%29.md) | Verordnung über die Abschlussprüfungen an der Kaufmännischen Vorbereitungsschule | Prüfungsverordnung KVS | 2001-08-13 | 2001-08-13 |
