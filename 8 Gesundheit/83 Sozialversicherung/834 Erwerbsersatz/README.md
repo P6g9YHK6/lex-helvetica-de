@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [834.1](834.1%20Bundesgesetz%20%C3%BCber%20den%20Erwerbsersatz%20%28Erwerbsersatzgesetz%2C%20EOG%29.md) | Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG) | EOG | 1953-01-01 | 1999-07-01 ([AS 1999 1571](https://fedlex.data.admin.ch/eli/oc/1999/237)) |
+| [834.11](834.11%20Verordnung%20zur%20Erwerbsersatzordnung%20%28EOV%29.md) | Verordnung vom 24. Dezember 1959 zur Erwerbsersatzordnung (EOV) | EOV | 1960-01-01 | 2000-01-01 ([AS 1999 2689](https://fedlex.data.admin.ch/eli/oc/1999/423)) |
