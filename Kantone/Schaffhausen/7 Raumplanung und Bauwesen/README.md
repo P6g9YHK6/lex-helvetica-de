@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [70](70%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung%20und%20Bauwesen/704%20Fuss-%20und%20Wanderwege/">704</a> Fuss- und Wanderwege (1)</details> |
+| [70](70%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung%20und%20Bauwesen/700%20Allgemeines/">700</a> Allgemeines (1)<br>📂 <a href="70%20Raumplanung%20und%20Bauwesen/704%20Fuss-%20und%20Wanderwege/">704</a> Fuss- und Wanderwege (1)</details> |
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/711.101%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Beurteilung%20von%20Schadenersatzanspr%C3%BCchen%20gem%C3%A4ss%20Art.%2015%E2%80%A6.md">711.101</a> Verordnung über die Zuständigkeit zur Beurteilung von Schadenersatzansprüchen gemäss Art. 15 des eidgenössischen Enteignungsgesetzes</details> |
 | [72](72%20Werke/) | Werke | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (4)<br>📂 <a href="72%20Werke/725%20Strassenbau/">725</a> Strassenbau (2)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/730.001%20Vollziehungsverordnung%20zum%20Bundesbeschluss%20f%C3%BCr%20eine%20sparsame%20und%20rationelle%20Energienutzung%20%28ENVV%29.md">730.001</a> Vollziehungsverordnung zum Bundesbeschluss für eine sparsame und rationelle Energienutzung<br>📄 <a href="73%20Energie/731.120%20Vertrag%20zwischen%20den%20Kantonen%20Aargau%2C%20Glarus%2C%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Thurgau%2C%20Schaffhausen%2C%20Schwyz%20%E2%80%A6.md">731.120</a> Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz , Appenzell A.-Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG<br>📄 <a href="73%20Energie/731.130%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Vertrages%20%C3%BCber%20Gr%C3%BCndung%20der%20Gesellschaft%E2%80%A6.md">731.130</a> Beschluss betreffend die Genehmigung des Vertrages über Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG und des Vertrages über den Ankauf der Kraftwerke Beznau-Löntsch<br>📄 <a href="73%20Energie/731.210%20Vereinbarung%20zwischen%20der%20grossherzoglich%20badischen%20Regierung%2C%20vertreten%20durch%20das%20grossherzogliche%E2%80%A6.md">731.210</a> Vereinbarung zwischen der grossherzoglich badischen Regierung, vertreten durch das grossherzogliche Ministerium des Innern, einerseits, und dem Kanton Schaffhausen, vertreten durch den Regierungsrat, anderseits, die Erstellung und den Betrieb von elektrischen Starkstromleitungen betreffend</details> |
