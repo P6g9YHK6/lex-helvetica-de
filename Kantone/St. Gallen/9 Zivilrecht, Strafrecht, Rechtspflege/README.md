@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [91](91%20Zivilrecht/) | Zivilrecht | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Zivilrecht/911%20Allgemein/">911</a> Allgemein (5)<br>📂 <a href="91%20Zivilrecht/912%20Personen-%20und%20Familienrecht/">912</a> Personen- und Familienrecht (1)<br>📂 <a href="91%20Zivilrecht/914%20Sachenrecht%20und%20Grundbuch/">914</a> Sachenrecht und Grundbuch (11)<br>📂 <a href="91%20Zivilrecht/915%20Obligationenrecht/">915</a> Obligationenrecht (1)</details> |
 | [94](94%20Gerichtsorganisation%20und%20-verfahren/) | Gerichtsorganisation und -verfahren | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Gerichtsorganisation%20und%20-verfahren/941%20Gerichtsorganisation%20und%20-verfahren/">941</a> Gerichtsorganisation und -verfahren (8)</details> |
-| [96](96%20Zivil-%20und%20Strafrechtspflege/) | Zivil- und Strafrechtspflege | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/961%20Zivilrechtspflege/">961</a> Zivilrechtspflege (7)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/962%20Strafrechtspflege/">962</a> Strafrechtspflege (13)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/963%20Rechtsanw%C3%A4lte%20und%20Rechtsagenten/">963</a> Rechtsanwälte und Rechtsagenten (2)</details> |
+| [96](96%20Zivil-%20und%20Strafrechtspflege/) | Zivil- und Strafrechtspflege | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/961%20Zivilrechtspflege/">961</a> Zivilrechtspflege (7)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/962%20Strafrechtspflege/">962</a> Strafrechtspflege (14)<br>📂 <a href="96%20Zivil-%20und%20Strafrechtspflege/963%20Rechtsanw%C3%A4lte%20und%20Rechtsagenten/">963</a> Rechtsanwälte und Rechtsagenten (2)</details> |
 | [97](97%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="97%20Schuldbetreibung%20und%20Konkurs/971%20Schuldbetreibung%20und%20Konkurs/">971</a> Schuldbetreibung und Konkurs (3)</details> |
