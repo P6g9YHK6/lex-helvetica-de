@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [430.010](430.010%20Vollziehungsverordnung%20zum%20kantonalen%20Berufsbildungsgesetz.md) | Vollziehungsverordnung zum kantonalen Berufsbildungsgesetz |  | 2000-03-27 | 2000-03-27 |
 | [430.020](430.020%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung.md) | Gebührenverordnung für das Amt für Berufsbildung |  | 1998-10-27 | 1998-10-27 |
 | [430.025](430.025%20Weisungen%20betreffend%20die%20Schulf%C3%BChrung%20der%20Institutionen%20der%20Berufsbildung%20im%20Kanton%20Graub%C3%BCnden.md) | Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
 | [430.450](430.450%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20Lehrlingsheime%20und%20Wohnheime%E2%80%A6.md) | Verordnung über die Ausrichtung von Beiträgen an Lehrlingsheime und Wohnheime von Vorlehrinstitutionen im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
