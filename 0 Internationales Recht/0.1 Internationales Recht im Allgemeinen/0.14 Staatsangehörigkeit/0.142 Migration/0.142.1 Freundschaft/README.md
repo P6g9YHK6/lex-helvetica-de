@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Bereiche
 
@@ -27,6 +27,7 @@
 | [0.142.111.638](0.142.111.638%20Abkommen%20mit%20der%20%C3%96sterreichischen%20Bundesregierung%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281950%29.md) | Abkommen vom 14. September 1950 zwischen dem Schweizerischen Bundesrat und der Österreichischen Bundesregierung über die gegenseitige Aufhebung der Visum-(Sichtvermerk)Pflicht |  | 1950-09-14 | 1950-09-14 ([AS 1951 644](https://fedlex.data.admin.ch/eli/oc/1951/644_642_660)) |
 | [0.142.111.638.1](0.142.111.638.1%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20besondere%20Massnahmen%20anl%C3%A4sslich%20der%20Aufhebung%E2%80%A6%20%281950%29.md) | Abkommen vom 14. September 1950 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über besondere Massnahmen anlässlich der Aufhebung der Visum-(Sichtvermerk)Pflicht |  | 1951-05-04 | 1951-05-04 ([AS 1951 645](https://fedlex.data.admin.ch/eli/oc/1951/645_643_662)) |
 | [0.142.111.638.3](0.142.111.638.3%20Briefwechsel%20mit%20%C3%96sterreich%20betreffend%20die%20gegenseitige%20Aufhebung%20des%20Passzwanges%20beim%E2%80%A6%20%281957%29.md) | Briefwechsel vom 1. Juni 1957 zwischen der Schweiz und Österreich betreffend die gegenseitige Aufhebung des Passzwanges beim Personenverkehr an der Grenze |  | 1957-06-15 | 1957-06-15 ([AS 1995 5029](https://fedlex.data.admin.ch/eli/oc/1995/5029_5029_5029)) |
+| [0.142.111.638.31](0.142.111.638.31%20Briefwechsel%20zur%20Erg%C3%A4nzung%20des%20Abkommens%20mit%20%C3%96sterreich%20betreffend%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281959%29.md) | Briefwechsel vom 2./10. Januar 1959 zur Ergänzung des Abkommens vom 1. Juni 1957 zwischen der Schweiz und Österreich betreffend die gegenseitige Aufhebung des Passzwanges beim Personenverkehr an der Grenze |  | 1959-06-01 | 1959-06-01 ([AS 1995 5033](https://fedlex.data.admin.ch/eli/oc/1995/5033_5033_5033)) |
 | [0.142.111.721](0.142.111.721%20Niederlassungsvertrag%20mit%20Belgien%20%281887%29.md) | Niederlassungsvertrag vom 4. Juni 1887 zwischen der Schweiz und Belgien |  | 1888-06-07 | 1888-06-07 ([AS 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Abkommen%20mit%20Belgien%20zur%20Regelung%20der%20Stellung%20der%20Schweizer%20im%20Belgischen%20Kongo%20%281923%29.md) | Abkommen vom 16. Februar 1923 zwischen der Schweiz und Belgien zur Regelung der Stellung der Schweizer im Belgischen Kongo |  | 1923-09-20 | 1923-09-20 ([AS 39 308](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20Briefwechsel%20mit%20Belgien%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%20Staaten%E2%80%A6%20%281935%29.md) | Briefwechsel vom 30. März 1935 zwischen der Schweiz und Belgien über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im anderen Staat wohnen |  | 1935-03-30 | 1935-03-30 ([AS 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
