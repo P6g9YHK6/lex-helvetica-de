@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [11](11%20Kantonsgebiet/) | Kantonsgebiet. Wappen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20Kantonsgebiet/110%20%C3%9Cbereinkunft%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20dem%20Kanton%20Thurgau%20betreffend%E2%80%A6.md">110</a> Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz<br>📄 <a href="11%20Kantonsgebiet/111%20Beschluss%20der%20Regierungs-Kommission%20betreffend%20die%20Bestimmung%20von%20Farbe%2C%20Wappen%20und%20Siegel%E2%80%A6.md">111</a> Beschluss der Regierungs-Kommission betreffend die Bestimmung von Farbe, Wappen und Siegel des Kantons</details> |
 | [13](13%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Gemeinden/132%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20Grenzgemeinde%20z%C3%BCrcherisch%E2%80%A6.md">132</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen</details> |
 | [17](17%20Staatliche%20Gewalten/) | Staatliche Gewalten. Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staatliche%20Gewalten/172%20Regierungsrat/">172</a> Regierungsrat. Verwaltung (1)</details> |
-| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (11)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (9)</details> |
+| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (11)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (10)</details> |
