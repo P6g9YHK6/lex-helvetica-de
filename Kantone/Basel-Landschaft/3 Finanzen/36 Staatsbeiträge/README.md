@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [366.14](366.14%20Verordnung%20%C3%BCber%20die%20Benutzung%20des%20K%C3%BCnstlerateliers%20des%20Kantons%20Basel-Landschaft%20in%20der%20Cit%C3%A9%E2%80%A6.md) | Verordnung über die Benutzung des Künstlerateliers des Kantons Basel-Landschaft in der Cité Internationale des Arts in Paris |  | 1987-07-01 | 1987-07-01 |
 | [366.15](366.15%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die partnerschaftliche Finanzierung von im Kanton Basel-Stadt domizilierten Kulturinstitutionen mit regionalem Angebot | Kulturvertrag | 1997-01-01 | 1997-01-01 |
 | [366.16](366.16%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20Literatur%20in%20der%20Region%20Basel.md) | Vereinbarung über den gemeinsamen Fachausschuss Literatur in der Region Basel |  | 1998-03-24 | 1998-03-24 |
+| [367](367%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Gesetz über Beiträge an Schiessanlagen |  | 2003-08-01 | 2003-08-01 |
 | [367.11](367.11%20Regierungsratsverordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Regierungsratsverordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
