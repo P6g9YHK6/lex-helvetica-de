@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schule/) | Schule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Kindergarten/">411</a> Kindergarten – Primarschule – Orientierungsschule (1)<br>📂 <a href="41%20Schule/416%20Schulkoordination/">416</a> Schulkoordination (1)</details> |
+| [41](41%20Schule/) | Schule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Kindergarten/">411</a> Kindergarten – Primarschule – Orientierungsschule (1)<br>📂 <a href="41%20Schule/415%20Lehrpersonal/">415</a> Lehrpersonal (1)<br>📂 <a href="41%20Schule/416%20Schulkoordination/">416</a> Schulkoordination (1)</details> |
 | [43](43%20Hochschulen/) | Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Hochschulen/431%20Universit%C3%A4t/">431</a> Universität (1)</details> |
