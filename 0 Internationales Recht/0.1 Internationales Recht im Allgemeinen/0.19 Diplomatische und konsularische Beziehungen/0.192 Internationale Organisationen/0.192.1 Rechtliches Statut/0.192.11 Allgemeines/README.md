@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.192.110.127.32](0.192.110.127.32%20Vereinbarung%20%C3%BCber%20die%20Privilegien%20und%20Immunit%C3%A4ten%20der%20Internationalen%20Atomenergie-Agentur%20%281959%29.md) | Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur |  | 1969-09-16 | 2004-03-18 ([AS 2004 2979](https://fedlex.data.admin.ch/eli/oc/2004/373)) |
 | [0.192.110.3](0.192.110.3%20Allgemeines%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281949%29.md) | Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2003-11-28 ([AS 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.31](0.192.110.31%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281952%29.md) | Zusatzprotokoll vom 6. November 1952 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2003-11-28 ([AS 2004 1127](https://fedlex.data.admin.ch/eli/oc/2004/129)) |
 | [0.192.110.32](0.192.110.32%20Zweites%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%281956%29.md) | Zweites Zusatzprotokoll vom 15. Dezember 1956 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2004-03-17 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
