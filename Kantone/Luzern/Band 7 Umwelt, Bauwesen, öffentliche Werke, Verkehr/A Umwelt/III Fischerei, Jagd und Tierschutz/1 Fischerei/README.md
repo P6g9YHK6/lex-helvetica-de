@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%20und%20Studienberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung |  | 2005-04-01 | 2005-04-01 |
 | [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2005-01-01 |
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz | 2001-01-01 | 2001-01-01 |
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2004-01-01 |
