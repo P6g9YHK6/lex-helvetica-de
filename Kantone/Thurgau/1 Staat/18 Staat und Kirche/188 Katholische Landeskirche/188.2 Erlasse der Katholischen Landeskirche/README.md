@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Kloster%20Fischingen.md) | Verordnung der Katholischen Synode betreffend Kloster Fischingen |  | 1979-06-25 | 1979-06-25 |
 | [188.22](188.22%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Katholische%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKG%29.md) | Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau | LKG | 1970-03-07 | 1970-03-14 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage%20%281970%29.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
+| [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6%20%28PKL%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL) |  | 1985-01-01 | 1985-01-01 |
 | [188.27](188.27%20Stipendienreglement%20der%20Katholischen%20Landeskirche.md) | Stipendienreglement der Katholischen Landeskirche |  | 1979-01-01 | 1979-01-01 |
 | [188.271](188.271%20Weisung%20des%20Katholischen%20Kirchenrates%20betreffend%20Verwendung%20der%20katholischen%20Armenfonds.md) | Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds |  | 1966-11-19 | 1966-11-26 |
 | [188.272](188.272%20Verordnung%20des%20Katholischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Stiftungsaufsicht.md) | Verordnung des Katholischen Kirchenrates des Kantons Thurgau betreffend die Stiftungsaufsicht |  | 1982-12-30 | 1983-01-29 |
