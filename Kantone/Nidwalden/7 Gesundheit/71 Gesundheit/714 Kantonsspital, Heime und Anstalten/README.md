@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [714.346](714.346%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Ennetb%C3%BCrgen%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Ennetbürgen betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.347](714.347%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Politischen%20Gemeinde%20Stans%20betreffend%20die%20Leistung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Politischen Gemeinde Stans betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.349](714.349%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Behinderten-Wohnheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Behinderten-Wohnheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für die Betreuung von Hilfebedürftigen aus Nidwalden |  | 1989-08-01 | 1989-08-01 |
+| [714.121_Anhang](714.121_Anhang%20Spitalratsbeschluss%20%C3%BCber%20die%20Taxen%20des%20Kantonsspitals%20%28Anhang%20-%20Taxtarif%20des%20Kantonsspitals%29.md) | Spitalratsbeschluss über die Taxen des Kantonsspitals (Anhang: Taxtarif des Kantonsspitals) |  | 2003-01-01 | 2003-01-01 |
