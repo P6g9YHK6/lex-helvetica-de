@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.631.252.945.44](0.631.252.945.44%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20den%20Zolldienst%20auf%20der%20Simplonlinie%20zwischen%20Brig%E2%80%A6%20%281906%29.md) | Übereinkommen vom 24. März 1906 zwischen der Schweiz und Italien  betreffend den Zolldienst auf der Simplonlinie zwischen Brig und  Domodossola |  | 1906-05-25 | 1927-09-14 ([AS 43 353](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
 | [0.631.256.934.95](0.631.256.934.95%20Schiedsordnung%20mit%20Frankreich%20bez%C3%BCglich%20der%20Freizonen%20Hochsavoyens%20und%20der%20Landschaft%20Gex%20%281924%29.md) | Schiedsordnung vom 30. Oktober 1924 zwischen der Schweiz und Frankreich bezüglich der Freizonen Hochsavoyens und der Landschaft Gex |  | 1928-03-21 | 1928-03-21 ([AS 44 33](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
 | [0.631.256.934.951](0.631.256.934.951%20Urteil%20des%20St%C3%A4ndigen%20Internationalen%20Gerichtshofes%20%281932%29.md) | Urteil des Ständigen Internationalen Gerichtshofes vom 7. Juni  1932 |  | 1932-06-07 | 1932-06-07 ([AS 11 130](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
+| [0.631.256.934.952](0.631.256.934.952%20Schiedsspruch%20betreffend%20die%20Einfuhr%20der%20Erzeugnisse%20der%20Freizonen%20Hochsavoyens%E2%80%A6%20%281933%29.md) | Schiedsspruch vom 1. Dezember 1933 betreffend die Einfuhr der Erzeugnisse der Freizonen Hochsavoyens und der Landschaft Gex in die Schweiz |  | 1933-12-01 | 1933-12-01 ([AS 49 1003](https://fedlex.data.admin.ch/eli/oc/49/1003_1028_)) |
