@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 1995-01-01 ([AS 1994 2290](https://fedlex.data.admin.ch/eli/oc/1994/2290_2290_2290)) |
+| [311.0](311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md) | Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 | StGB | 1942-01-01 | 1997-02-01 ([AS 1997 68](https://fedlex.data.admin.ch/eli/oc/1997/68_68_68)) |
