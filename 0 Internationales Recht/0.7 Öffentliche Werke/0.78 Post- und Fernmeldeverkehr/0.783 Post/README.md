@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.783.53](0.783.53%20%C3%9Cbereinkommen%20zwischen%20den%20Vereinten%20Nationen%20und%20dem%20Weltpostverein%20%281947%29.md) | Übereinkommen vom 4. Juli 1947 zwischen den Vereinten Nationen und dem Weltpostverein |  | 1948-07-01 | 1948-07-01 ([AS 1948 630](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
+| [0.783.531](0.783.531%20Zusatzvereinbarung%20zum%20%C3%9Cbereinkommen%20zwischen%20der%20Organisation%20der%20Vereinten%20Nationen%E2%80%A6%20%281949%29.md) | Zusatzvereinbarung vom 13./27. Juli 1949 zum Übereinkommen zwischen der Organisation der Vereinten Nationen und dem Weltpostverein |  | 1949-10-22 | 1949-10-22 ([AS 1953 275](https://fedlex.data.admin.ch/eli/oc/1953/275_276_284)) |
 | [0.783.593.49](0.783.593.49%20%C3%9Cbereinkommen%20mit%20Frankreich%20betreffend%20den%20Postdienst%20auf%20den%20Linien%20Frasne-Vallorbe%E2%80%A6%20%281914%29.md) | Übereinkommen vom 11. Juli 1914 zwischen der Schweiz und Frankreich betreffend den Postdienst auf den Linien Frasne-Vallorbe und Pontarlier-Vallorbe sowie im internationalen Bahnhof Vallorbe |  | 1915-04-26 | 1915-04-26 ([AS 31 116](https://fedlex.data.admin.ch/eli/oc/31/116_112_115)) |
 | [0.783.594.542](0.783.594.542%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20den%20Postdienst%20auf%20der%20Simplonlinie%20zwischen%20Brig%E2%80%A6%20%281906%29.md) | Übereinkommen vom 24. März 1906 zwischen der Schweiz und Italien betreffend den Postdienst auf der Simplonlinie zwischen Brig und Domodossola und im internationalen Bahnhof Domodossola |  | 1906-05-25 | 1906-05-25 ([AS 22 181](https://fedlex.data.admin.ch/eli/oc/22/181_193_185)) |
