@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [814.501](814.501%20Strahlenschutzverordnung%20%28StSV%29.md) | Strahlenschutzverordnung vom 22. Juni 1994 (StSV) | StSV | 1994-10-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [814.501.1](814.501.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20Strahlenschutz%20und%20%C3%9Cberwachung%E2%80%A6%20%28KSR%29.md) | Verordnung des EDI vom 31. Oktober 2001 über die Eidgenössische Kommission für Strahlenschutz und Überwachung der Radioaktivität (KSR) | KSR | 2002-01-01 | 2002-01-01 ([AS 2002 71](https://fedlex.data.admin.ch/eli/oc/2002/14)) |
 | [814.501.43](814.501.43%20Verordnung%20%C3%BCber%20die%20Personendosimetrie%20%28Dosimetrieverordnung%29.md) | Verordnung vom 7. Oktober 1999 über die Personendosimetrie (Dosimetrieverordnung) |  | 2000-01-01 | 2000-01-01 ([AS 2000 840](https://fedlex.data.admin.ch/eli/oc/2000/136)) |
 | [814.501.51](814.501.51%20Verordnung%20%C3%BCber%20den%20Strahlenschutz%20bei%20nichtmedizinischen%20Anlagen%E2%80%A6%20%28Strahlenschutz-Anlagenverordnung%29.md) | Verordnung vom 31. Januar 2001 über den Strahlenschutz bei nichtmedizinischen Anlagen zur Erzeugung ionisierender Strahlung (Strahlenschutz-Anlagenverordnung) |  | 2001-04-01 | 2001-04-01 ([AS 2001 922](https://fedlex.data.admin.ch/eli/oc/2001/126)) |
 | [814.501.512](814.501.512%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20geschlossenen%20radioaktiven%20Strahlenquellen%20in%20der%20Medizin%E2%80%A6.md) | Verordnung vom 15. November 2001 über den Umgang mit geschlossenen radioaktiven Strahlenquellen in der Medizin (Medizinische Strahlenquellen-Verordnung, MeSV) | MeSV | 2001-12-01 | 2001-12-01 ([AS 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
