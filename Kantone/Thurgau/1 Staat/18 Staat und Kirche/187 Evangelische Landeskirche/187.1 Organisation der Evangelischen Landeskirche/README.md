@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [187.121](187.121%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20zur%20Kirchenordnung.md) | Verordnung der Evangelischen Synode des Kantons Thurgau zur Kirchenordnung vom 20. Februar 1978 |  | 2000-07-01 | 2000-07-01 |
 | [187.122](187.122%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C2%ABKirche%2C%20Kind%20und%20Jugend%C2%BB.md) | Verordnung der Evangelischen Synode des Kantons Thurgau «Kirche, Kind und Jugend» |  | 2000-01-01 | 2000-01-01 |
 | [187.124](187.124%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Visitationen.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Visitationen |  | 1973-01-01 | 1973-01-01 |
+| [187.144](187.144%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Abgeltung%20von%20kirchlichen%20Diensten%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden |  | 2002-04-01 | 2002-04-01 |
 | [187.181](187.181%20Reglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20den%20Fonds%20zur%20Mitfinanzierung%E2%80%A6.md) | Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds zur Mitfinanzierung von Aufgaben der Diakonie, der kirchlichen Jugendarbeit und des Gemeindebaus |  | 1999-07-01 | 1999-07-01 |
