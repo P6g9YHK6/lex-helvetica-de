@@ -1,0 +1,511 @@
+---
+sr: "700"
+title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
+short: "RPG"
+eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/de"
+version_date: "2000-09-01"
+type: "Bundesgesetz"
+adopted: "1979-06-22"
+in_force_since: "1980-01-01"
+source_format: "pdf-a"
+---
+
+# Bundesgesetz über die Raumplanung
+
+## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
+
+vom 22. Juni 1979 (Stand am 22. August 2000)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf die Artikel 22<sup>quater</sup> und 34<sup>sexies</sup> der Bundesverfassung[^raumplanungsgesetz_rpg_1-2],[^raumplanungsgesetz_rpg_1-3] nach Einsicht in eine Botschaft des Bundesrates vom 27. Februar 1978[^raumplanungsgesetz_rpg_1-4],
+
+beschliesst:
+
+[^raumplanungsgesetz_rpg_1-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+[^raumplanungsgesetz_rpg_1-2]: [AS 1969 1249, 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 (SR 101).
+[^raumplanungsgesetz_rpg_1-3]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+[^raumplanungsgesetz_rpg_1-4]: BBl 1978 I 1006
+
+## 1. Titel: Einleitung
+
+### Art. 1 Ziele <a id="art-1"></a>
+
+<sup>1</sup> Bund, Kantone und Gemeinden sorgen dafür, dass der Boden haushälterisch genutzt wird. Sie stimmen ihre raumwirksamen Tätigkeiten aufeinander ab und verwirklichen eine auf die erwünschte Entwicklung des Landes ausgerichtete Ordnung der Besiedlung. Sie achten dabei auf die natürlichen Gegebenheiten sowie auf die Bedürfnisse von Bevölkerung und Wirtschaft.
+
+<sup>2</sup> Sie unterstützen mit Massnahmen der Raumplanung insbesondere die Bestrebungen,
+
+- a. die natürlichen Lebensgrundlagen wie Boden, Luft, Wasser, Wald und die Landschaft zu schützen;
+- b. wohnliche Siedlungen und die räumlichen Voraussetzungen für die Wirtschaft zu schaffen und zu erhalten;
+- c. das soziale, wirtschaftliche und kulturelle Leben in den einzelnen Landesteilen zu fördern und auf eine angemessene Dezentralisation der Besiedlung und der Wirtschaft hinzuwirken;
+- d. die ausreichende Versorgungsbasis des Landes zu sichern;
+- e. die Gesamtverteidigung zu gewährleisten.
+
+### Art. 2 Planungspflicht <a id="art-2"></a>
+
+<sup>1</sup> Bund, Kantone und Gemeinden erarbeiten die für ihre raumwirksamen Aufgaben nötigen Planungen und stimmen sie aufeinander ab.
+
+<sup>2</sup> Sie berücksichtigen die räumlichen Auswirkungen ihrer übrigen Tätigkeit.
+
+<sup>3</sup> Die mit Planungsaufgaben betrauten Behörden achten darauf, den ihnen nachgeordneten Behörden den zur Erfüllung ihrer Aufgaben nötigen Ermessensspielraum zu lassen.
+
+### Art. 3 Planungsgrundsätze <a id="art-3"></a>
+
+<sup>1</sup> Die mit Planungsaufgaben betrauten Behörden achten auf die nachstehenden Grundsätze:
+
+<sup>2</sup> Die Landschaft ist zu schonen. Insbesondere sollen
+
+- a. der Landwirtschaft genügende Flächen geeigneten Kulturlandes erhalten bleiben;
+- b. Siedlungen, Bauten und Anlagen sich in die Landschaft einordnen;
+- c. See- und Flussufer freigehalten und öffentlicher Zugang und Begehung erleichtert werden;
+- d. naturnahe Landschaften und Erholungsräume erhalten bleiben;
+- e. die Wälder ihre Funktionen erfüllen können.
+
+<sup>3</sup> Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Insbesondere sollen
+
+- a. Wohn- und Arbeitsgebiete einander zweckmässig zugeordnet und durch das öffentliche Verkehrsnetz hinreichend erschlossen sein;
+
+| b. | Wohngebiete | vor | schädlichen | oder | lästigen | Einwirkungen | wie |
+|---|---|---|---|---|---|---|---|
+
+Luftverschmutzung, Lärm und Erschütterungen möglichst verschont werden;
+
+- c. Rad- und Fusswege erhalten und geschaffen werden;
+- d. günstige Voraussetzungen für die Versorgung mit Gütern und Dienstleistungen sichergestellt sein;
+- e. Siedlungen viele Grünflächen und Bäume enthalten.
+
+<sup>4</sup> Für die öffentlichen oder im öffentlichen Interesse liegenden Bauten und Anlagen sind sachgerechte Standorte zu bestimmen. Insbesondere sollen
+
+- a. regionale Bedürfnisse berücksichtigt und störende Ungleichheiten abgebaut werden;
+- b. Einrichtungen wie Schulen, Freizeitanlagen oder öffentliche Dienste für die Bevölkerung gut erreichbar sein;
+- c. nachteilige Auswirkungen auf die natürlichen Lebensgrundlagen, die Bevölkerung und die Wirtschaft vermieden oder gesamthaft gering gehalten werden.
+
+### Art. 4 Information und Mitwirkung <a id="art-4"></a>
+
+<sup>1</sup> Die mit Planungsaufgaben betrauten Behörden unterrichten die Bevölkerung über Ziele und Ablauf der Planungen nach diesem Gesetz.
+
+<sup>2</sup> Sie sorgen dafür, dass die Bevölkerung bei Planungen in geeigneter Weise mitwirken kann.
+
+<sup>3</sup> Die Pläne nach diesem Gesetz sind öffentlich.
+
+### Art. 5 Ausgleich und Entschädigung <a id="art-5"></a>
+
+<sup>1</sup> Das kantonale Recht regelt einen angemessenen Ausgleich für erhebliche Vor- und Nachteile, die durch Planungen nach diesem Gesetz entstehen.
+
+<sup>2</sup> Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung gleichkommen, so wird voll entschädigt.
+
+<sup>3</sup> Die Kantone können vorschreiben, dass die Auszahlung von Entschädigungen bei Eigentumsbeschränkungen im Grundbuch anzumerken ist.
+
+## 2. Titel: Massnahmen der Raumplanung
+
+### 1. Kapitel: Richtpläne der Kantone
+
+#### Art. 6 Grundlagen <a id="art-6"></a>
+
+<sup>1</sup> Für die Erstellung ihrer Richtpläne bestimmen die Kantone in den Grundzügen, wie sich ihr Gebiet räumlich entwickeln soll.
+
+<sup>2</sup> Sie stellen fest, welche Gebiete
+
+- a. sich für die Landwirtschaft eignen;
+- b. besonders schön, wertvoll, für die Erholung oder als natürliche Lebensgrundlage bedeutsam sind;
+- c. durch Naturgefahren oder schädliche Einwirkungen erheblich bedroht sind.
+
+<sup>3</sup> Sie geben Aufschluss über den Stand und die anzustrebende Entwicklung
+
+- a. der Besiedlung;
+- b. des Verkehrs, der Versorgung sowie der öffentlichen Bauten und Anlagen.
+
+<sup>4</sup> Sie berücksichtigen die Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone sowie regionale Entwicklungskonzepte und Pläne.
+
+#### Art. 7 Zusammenarbeit der Behörden <a id="art-7"></a>
+
+<sup>1</sup> Die Kantone arbeiten mit den Behörden des Bundes und der Nachbarkantone zusammen, soweit ihre Aufgaben sich berühren.
+
+<sup>2</sup> Einigen sich Kantone untereinander oder mit dem Bund nicht darüber, wie raumwirksame Tätigkeiten aufeinander abgestimmt werden, so kann das Bereinigungsverfahren (Art. 12) verlangt werden.
+
+<sup>3</sup> Die Grenzkantone suchen die Zusammenarbeit mit den regionalen Behörden des benachbarten Auslandes, soweit sich ihre Massnahmen über die Grenzen auswirken können.
+
+#### Art. 8 Mindestinhalt der Richtpläne <a id="art-8"></a>
+
+Richtpläne zeigen mindestens
+
+- a. wie die raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende Entwicklung aufeinander abgestimmt werden;
+- b. in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben zu erfüllen.
+
+#### Art. 9 Verbindlichkeit und Anpassung <a id="art-9"></a>
+
+<sup>1</sup> Richtpläne sind für die Behörden verbindlich.
+
+<sup>2</sup> Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist eine gesamthaft bessere Lösung möglich, so werden die Richtpläne überprüft und nötigenfalls angepasst.
+
+<sup>3</sup> Richtpläne werden in der Regel alle zehn Jahre gesamthaft überprüft und nötigenfalls überarbeitet.
+
+#### Art. 10 Zuständigkeit und Verfahren <a id="art-10"></a>
+
+<sup>1</sup> Die Kantone ordnen Zuständigkeit und Verfahren.
+
+<sup>2</sup> Sie regeln, wie die Gemeinden und andere Träger raumwirksamer Aufgaben beim Erarbeiten der Richtpläne mitwirken.
+
+#### Art. 11 Genehmigung des Bundesrates <a id="art-11"></a>
+
+<sup>1</sup> Der Bundesrat genehmigt die Richtpläne und ihre Anpassungen, wenn sie diesem Gesetz entsprechen, namentlich die raumwirksamen Aufgaben des Bundes und der Nachbarkantone sachgerecht berücksichtigen.
+
+<sup>2</sup> Für den Bund und die Nachbarkantone werden Richtpläne erst mit der Genehmigung durch den Bundesrat verbindlich.
+
+#### Art. 12 Bereinigung <a id="art-12"></a>
+
+<sup>1</sup> Kann der Bundesrat Richtpläne oder Teile davon nicht genehmigen, so ordnet er nach Anhören der Beteiligten eine Einigungsverhandlung an.
+
+<sup>2</sup> Für die Dauer der Einigungsverhandlung verfügt er, dass nichts unternommen wird, was ihren Ausgang nachteilig beeinflussen könnte.
+
+<sup>3</sup> Kommt keine Einigung zustande, so entscheidet der Bundesrat, spätestens drei Jahre nachdem er die Einigungsverhandlung angeordnet hat.
+
+### 2. Kapitel: Besondere Massnahmen des Bundes
+
+#### Art. 13 Konzepte und Sachpläne <a id="art-13"></a>
+
+<sup>1</sup> Der Bund erarbeitet Grundlagen, um seine raumwirksamen Aufgaben erfüllen zu können; er erstellt die nötigen Konzepte und Sachpläne und stimmt sie aufeinander ab.
+
+<sup>2</sup> Er arbeitet mit den Kantonen zusammen und gibt ihnen seine Konzepte, Sachpläne und Bauvorhaben rechtzeitig bekannt.
+
+### 3. Kapitel: Nutzungspläne
+
+#### 1. Abschnitt: Zweck und Inhalt
+
+##### Art. 14 Begriff <a id="art-14"></a>
+
+<sup>1</sup> Nutzungspläne ordnen die zulässige Nutzung des Bodens.
+
+<sup>2</sup> Sie unterscheiden vorab Bau-, Landwirtschafts- und Schutzzonen.
+
+##### Art. 15 Bauzonen <a id="art-15"></a>
+
+Bauzonen umfassen Land, das sich für die Überbauung eignet und
+
+- a. weitgehend überbaut ist oder
+- b. voraussichtlich innert 15 Jahren benötigt und erschlossen wird.
+
+##### Art. 16[^art_16-1] <a id="art-16"></a>
+
+Landwirtschaftszonen
+
+<sup>1</sup> Landwirtschaftszonen dienen der langfristigen Sicherung der Ernährungsbasis des Landes, der Erhaltung der Landschaft und des Erholungsraums oder dem ökologischen Ausgleich und sollen entsprechend ihren verschiedenen Funktionen von Überbauungen weitgehend freigehalten werden. Sie umfassen Land, das:
+
+- a. sich für die landwirtschaftliche Bewirtschaftung oder den produzierenden Gartenbau eignet und zur Erfüllung der verschiedenen Aufgaben der Landwirtschaft benötigt wird; oder
+- b. im Gesamtinteresse landwirtschaftlich bewirtschaftet werden soll.
+
+<sup>2</sup> Soweit möglich werden grössere zusammenhängende Flächen ausgeschieden.
+
+<sup>3</sup> Die Kantone tragen in ihren Planungen den verschiedenen Funktionen der Landwirtschaftszone angemessen Rechnung.
+
+[^art_16-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 16a[^art_16a-1] <a id="art-16a"></a>
+
+Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
+
+<sup>1</sup> Zonenkonform sind Bauten und Anlagen, die zur landwirtschaftlichen Bewirtschaftung oder für den produzierenden Gartenbau nötig sind. Vorbehalten bleibt eine engere Umschreibung der Zonenkonformität im Rahmen von Artikel 16 Absatz 3.
+
+<sup>2</sup> Bauten und Anlagen, die der inneren Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebs dienen, bleiben in jedem Fall zonenkonform.
+
+<sup>3</sup> Bauten und Anlagen, die über eine innere Aufstockung hinausgehen, können als zonenkonform bewilligt werden, wenn sie in einem Gebiet der Landwirtschaftszone erstellt werden sollen, das vom Kanton in einem Planungsverfahren dafür freigegeben wird.
+
+[^art_16a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 16b[^art_16b-1] <a id="art-16b"></a>
+
+Benutzungsverbot
+
+Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die eine Nutzung im Sinne der Artikel 24–24d nicht zulässig ist, dürfen nicht mehr benutzt werden. Dieses Verbot entfällt, sobald sie wieder zonenkonform genutzt werden können.
+
+[^art_16b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 17 Schutzzonen <a id="art-17"></a>
+
+<sup>1</sup> Schutzzonen umfassen
+
+- a. Bäche, Flüsse, Seen und ihre Ufer;
+- b. besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
+- c. bedeutende Ortsbilder, geschichtliche Stätten sowie Natur- und Kulturdenkmäler;
+- d. Lebensräume für schutzwürdige Tiere und Pflanzen.
+
+<sup>2</sup> Statt Schutzzonen festzulegen, kann das kantonale Recht andere geeignete Massnahmen vorsehen.
+
+##### Art. 18 Weitere Zonen und Gebiete <a id="art-18"></a>
+
+<sup>1</sup> Das kantonale Recht kann weitere Nutzungszonen vorsehen.
+
+<sup>2</sup> Es kann Vorschriften enthalten über Gebiete, deren Nutzung noch nicht bestimmt ist oder in denen eine bestimmte Nutzung erst später zugelassen wird.
+
+<sup>3</sup> Das Waldareal ist durch die Forstgesetzgebung umschrieben und geschützt.
+
+##### Art. 19 Erschliessung <a id="art-19"></a>
+
+<sup>1</sup> Land ist erschlossen, wenn die für die betreffende Nutzung hinreichende Zufahrt besteht und die erforderlichen Wasser-, Energie- sowie Abwasserleitungen so nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich ist.
+
+<sup>2</sup> Bauzonen werden durch das Gemeinwesen innerhalb der im Erschliessungsprogramm vorgesehenen Frist erschlossen.[^art_19-1] Das kantonale Recht regelt die Beiträge der Grundeigentümer.
+
+<sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^art_19-2]
+
+[^art_19-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075).
+[^art_19-2]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075).
+
+##### Art. 20 Landumlegung <a id="art-20"></a>
+
+Die Landumlegung kann von Amtes wegen angeordnet und auch durchgeführt werden, wenn Nutzungspläne dies erfordern.
+
+#### 2. Abschnitt: Wirkungen
+
+##### Art. 21 Verbindlichkeit und Anpassung <a id="art-21"></a>
+
+<sup>1</sup> Nutzungspläne sind für jedermann verbindlich.
+
+<sup>2</sup> Haben sich die Verhältnisse erheblich geändert, so werden die Nutzungspläne überprüft und nötigenfalls angepasst.
+
+##### Art. 22 Baubewilligung <a id="art-22"></a>
+
+<sup>1</sup> Bauten und Anlagen dürfen nur mit behördlicher Bewilligung errichtet oder geändert werden.
+
+<sup>2</sup> Voraussetzung einer Bewilligung ist, dass
+
+- a. die Bauten und Anlagen dem Zweck der Nutzungszone entsprechen und
+- b. das Land erschlossen ist.
+
+<sup>3</sup> Die übrigen Voraussetzungen des Bundesrechts und des kantonalen Rechts bleiben vorbehalten.
+
+##### Art. 23 Ausnahmen innerhalb der Bauzonen <a id="art-23"></a>
+
+Ausnahmen innerhalb der Bauzonen regelt das kantonale Recht.
+
+##### Art. 24[^art_24-1] <a id="art-24"></a>
+
+Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
+
+Abweichend von Artikel 22 Absatz 2 Buchstabe a können Bewilligungen erteilt werden, Bauten und Anlagen zu errichten oder ihren Zweck zu ändern, wenn:
+
+- a. der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert; und
+- b. keine überwiegenden Interessen entgegenstehen.
+
+[^art_24-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 24a[^art_24a-1] <a id="art-24a"></a>
+
+Zweckänderungen ohne bauliche Massnahmen ausserhalb der Bauzonen
+
+<sup>1</sup> Erfordert die Änderung des Zwecks einer Baute oder Anlage ausserhalb der Bauzonen keine baulichen Massnahmen im Sinne von Artikel 22 Absatz 1, so ist die Bewilligung zu erteilen, wenn:
+
+- a. dadurch keine neuen Auswirkungen auf Raum, Erschliessung und Umwelt entstehen; und
+- b. sie nach keinem anderen Bundeserlass unzulässig ist.
+
+<sup>2</sup> Die Ausnahmebewilligung ist unter dem Vorbehalt zu erteilen, dass bei veränderten Verhältnissen von Amtes wegen neu verfügt wird.
+
+[^art_24a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 24b[^art_24b-1] <a id="art-24b"></a>
+
+Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
+
+<sup>1</sup> Können landwirtschaftliche Gewerbe ohne eine zusätzliche Einkommensquelle nicht weiterbestehen, so können bauliche Massnahmen zur Einrichtung eines betriebsnahen nichtlandwirtschaftlichen Nebenbetriebs in bestehenden Bauten und Anlagen bewilligt werden. Die Anforderung nach Artikel 24 Buchstabe a muss nicht erfüllt sein.
+
+<sup>2</sup> Der Nebenbetrieb darf nur vom Bewirtschafter des landwirtschaftlichen Gewerbes geführt werden.
+
+<sup>3</sup> Die Existenz des Nebenbetriebs ist im Grundbuch anzumerken.
+
+<sup>4</sup> Nichtlandwirtschaftliche Nebenbetriebe bilden Bestandteile des landwirtschaftlichen Gewerbes und unterstehen dem Realteilungs- und Zerstückelungsverbot nach den Artikeln 58–60 des Bundesgesetzes vom 4. Oktober 1991[^art_24b-2] über das bäuerliche Bodenrecht.
+
+<sup>5</sup> Die Bestimmungen des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht betreffend die nichtlandwirtschaftlichen Nebengewerbe finden auf die Nebenbetriebe keine Anwendung.
+
+[^art_24b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_24b-2]: SR 211.412.11
+
+##### Art. 24c[^art_24c-1] <a id="art-24c"></a>
+
+Bestehende zonenwidrige Bauten und Anlagen ausserhalb der Bauzonen
+
+<sup>1</sup> Bestimmungsgemäss nutzbare Bauten und Anlagen ausserhalb der Bauzonen, die nicht mehr zonenkonform sind, werden in ihrem Bestand grundsätzlich geschützt.
+
+<sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind. In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.
+
+[^art_24c-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 24d[^art_24d-1] <a id="art-24d"></a>
+
+Kantonalrechtliche Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
+
+<sup>1</sup> Das kantonale Recht kann in landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind, landwirtschaftsfremde Wohnnutzungen zulassen.
+
+<sup>2</sup> Das kantonale Recht kann überdies die vollständige Zweckänderung von als schützenswert anerkannten Bauten und Anlagen zulassen, wenn:
+
+- a. diese von der zuständigen Behörde unter Schutz gestellt worden sind; und
+- b. ihre dauernde Erhaltung nicht anders sichergestellt werden kann.
+
+<sup>3</sup> Bewilligungen nach den Absätzen 1 und 2 dürfen nur erteilt werden, wenn:
+
+- a. die Baute oder Anlage für den bisherigen Zweck nicht mehr benötigt wird, für die vorgesehene Nutzung geeignet ist und keine Ersatzbaute zur Folge hat, die nicht notwendig ist;
+- b. die äussere Erscheinung und die bauliche Grundstruktur im wesentlichen unverändert bleiben;
+- c. höchstens eine geringfügige Erweiterung der bestehenden Erschliessung notwendig ist und sämtliche Infrastrukturkosten, die im Zusammenhang mit der vollständigen Zweckänderung der Bauten und Anlagen anfallen, auf deren Eigentümer überwälzt werden;
+- d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
+- e. keine überwiegenden Interessen entgegenstehen.
+
+[^art_24d-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+#### 3. Abschnitt: Zuständigkeit und Verfahren
+
+##### Art. 25 Kantonale Zuständigkeiten <a id="art-25"></a>
+
+<sup>1</sup> Die Kantone ordnen Zuständigkeiten und Verfahren.
+
+<sup>1bis</sup> Sie legen für alle Verfahren zur Errichtung, Änderung oder Zweckänderung von Bauten und Anlagen Fristen und deren Wirkungen fest.[^art_25-1]
+
+<sup>2</sup> Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt werden kann.[^art_25-2]
+
+[^art_25-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_25-2]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+##### Art. 25a[^art_25a-1] <a id="art-25a"></a>
+
+Grundsätze der Koordination
+
+<sup>1</sup> Erfordert die Errichtung oder die Änderung einer Baute oder Anlage Verfügungen mehrerer Behörden, so ist eine Behörde zu bezeichnen, die für ausreichende Koordination sorgt.
+
+<sup>2</sup> Die für die Koordination verantwortliche Behörde:
+
+- a. kann die erforderlichen verfahrensleitenden Anordnungen treffen;
+- b. sorgt für eine gemeinsame öffentliche Auflage aller Gesuchsunterlagen;
+- c. holt von allen beteiligten kantonalen und eidgenössischen Behörden umfassende Stellungnahmen zum Vorhaben ein;
+- d. sorgt für eine inhaltliche Abstimmung sowie möglichst für eine gemeinsame oder gleichzeitige Eröffnung der Verfügungen.
+
+<sup>3</sup> Die Verfügungen dürfen keine Widersprüche enthalten.
+
+<sup>4</sup> Diese Grundsätze sind auf das Nutzungsplanverfahren sinngemäss anwendbar.
+
+[^art_25a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+
+##### Art. 26 Genehmigung der Nutzungspläne durch eine kantonale Behörde <a id="art-26"></a>
+
+<sup>1</sup> Eine kantonale Behörde genehmigt die Nutzungspläne und ihre Anpassungen.
+
+<sup>2</sup> Sie prüft diese auf ihre Übereinstimmung mit den vom Bundesrat genehmigten kantonalen Richtplänen.
+
+<sup>3</sup> Mit der Genehmigung durch die kantonale Behörde werden die Nutzungspläne verbindlich.
+
+##### Art. 27 Planungszonen <a id="art-27"></a>
+
+<sup>1</sup> Müssen Nutzungspläne angepasst werden oder liegen noch keine vor, so kann die zuständige Behörde für genau bezeichnete Gebiete Planungszonen bestimmen. Innerhalb der Planungszonen darf nichts unternommen werden, was die Nutzungsplanung erschweren könnte.
+
+<sup>2</sup> Planungszonen dürfen für längstens fünf Jahre bestimmt werden; das kantonale Recht kann eine Verlängerung vorsehen.
+
+## 3. Titel: Bundesbeiträge
+
+### Art. 28[^art_28-1] <a id="art-28"></a>
+
+Beiträge an Kosten von Richtplänen
+
+<sup>1</sup> Der Bund gewährt im Rahmen der bewilligten Kredite Beiträge bis zu 30 Prozent der Kosten von Richtplänen.
+
+<sup>2</sup> Die Bundesversammlung bewilligt die finanziellen Mittel mit einem mehrjährigen Verpflichtungskredit.
+
+[^art_28-1]: Fassung gemäss Anhang Ziff. 14 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen, in Kraft seit 1. April 1991 (SR 616.1).
+
+### Art. 29 Beiträge an Entschädigungen für Schutzmassnahmen <a id="art-29"></a>
+
+Der Bund kann an Entschädigungen für besonders bedeutsame Schutzmassnahmen nach Artikel 17 Beiträge leisten.
+
+### Art. 30 Voraussetzung für andere Beiträge <a id="art-30"></a>
+
+Der Bund macht die Leistung von Beiträgen an raumwirksame Massnahmen nach andern Bundesgesetzen davon abhängig, dass diese den genehmigten Richtplänen entsprechen.
+
+## 4. Titel: Organisation
+
+### Art. 31 Kantonale Fachstellen <a id="art-31"></a>
+
+Die Kantone bezeichnen eine Fachstelle für Raumplanung.
+
+### Art. 32 Fachstelle des Bundes <a id="art-32"></a>
+
+Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
+
+[^art_32-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+
+## 5. Titel: Rechtsschutz
+
+### Art. 33 Kantonales Recht <a id="art-33"></a>
+
+<sup>1</sup> Nutzungspläne werden öffentlich aufgelegt.
+
+<sup>2</sup> Das kantonale Recht sieht wenigstens ein Rechtsmittel vor gegen Verfügungen und Nutzungspläne, die sich auf dieses Gesetz und seine kantonalen und eidgenössischen Ausführungsbestimmungen stützen.
+
+<sup>3</sup> Es gewährleistet
+
+- a. die Legitimation mindestens im gleichen Umfang wie für die Verwaltungsgerichtsbeschwerde an das Bundesgericht:
+- b. die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
+
+<sup>4</sup> Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.[^art_33-1]
+
+[^art_33-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+
+### Art. 34 Bundesrecht <a id="art-34"></a>
+
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde an das Bundesgericht ist zulässig gegen Entscheide letzter kantonaler Instanzen über Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5), über die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen sowie über Bewilligungen im Sinne der Artikel 24–24d.[^art_34-1]
+
+<sup>2</sup> Kantone und Gemeinden sind zur Beschwerde berechtigt.
+
+<sup>3</sup> Andere Entscheide letzter kantonaler Instanzen sind endgültig; vorbehalten bleibt die staatsrechtliche Beschwerde an das Bundesgericht.
+
+[^art_34-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+## 6. Titel: Schlussbestimmungen
+
+### Art. 35 Fristen für Richt- und Nutzungspläne <a id="art-35"></a>
+
+<sup>1</sup> Die Kantone sorgen dafür, dass
+
+- a. die Richtpläne spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes vorliegen;
+- b. die Nutzungspläne rechtzeitig erstellt werden, spätestens jedoch acht Jahre nach Inkrafttreten dieses Gesetzes vorliegen.
+
+<sup>2</sup> Der Bundesrat kann die Frist für Richtpläne ausnahmsweise verlängern.
+
+<sup>3</sup> Kantonale Richt- und Nutzungspläne, die beim Inkrafttreten dieses Gesetzes gültig sind, bleiben nach kantonalem Recht in Kraft bis zur Genehmigung durch die zuständige Behörde.
+
+### Art. 36 Einführende Massnahmen der Kantone <a id="art-36"></a>
+
+<sup>1</sup> Die Kantone erlassen die für die Anwendung dieses Gesetzes nötigen Vorschriften.
+
+<sup>2</sup> Solange das kantonale Recht keine anderen Behörden bezeichnet, sind die Kantonsregierungen ermächtigt, vorläufige Regelungen zu treffen, insbesondere Planungszonen (Art. 27) zu bestimmen.
+
+<sup>3</sup> Solange keine Bauzonen bestehen und das kantonale Recht nichts anderes vorsieht, gilt das weitgehend überbaute Gebiet als vorläufige Bauzone.
+
+### Art. 37 Vorübergehende Nutzungszonen <a id="art-37"></a>
+
+<sup>1</sup> Sind besonders geeignete Landwirtschaftsgebiete, besonders bedeutsame Landschaften oder Stätten unmittelbar gefährdet und werden innerhalb einer vom Bundesrat festgesetzten Frist die erforderlichen Massnahmen nicht getroffen, so kann der Bundesrat vorübergehende Nutzungszonen bestimmen. Innerhalb solcher Zonen darf nichts unternommen werden, was die Nutzungsplanung nachteilig beeinflussen könnte.
+
+<sup>2</sup> Sobald Nutzungspläne vorliegen, hebt der Bundesrat vorübergehende Nutzungszonen auf.
+
+### Art. 37a[^art_37a-1] <a id="art-37a"></a>
+
+Zonenfremde gewerbliche Bauten und Anlagen ausserhalb von Bauzonen
+
+Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden sind.
+
+[^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+
+### Art. 38 Änderung des Gewässerschutzgesetzes <a id="art-38"></a>
+
+Das Gewässerschutzgesetz vom 8. Oktober 1971[^art_38-1] wird wie folgt geändert:
+
+Art. 19
+
+…
+
+Art. 20
+
+…
+
+[^art_38-1]: [AS 1972 950, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3, 1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32. AS 1992 1860 Art. 74]
+
+### Art. 39 Referendum und Inkrafttreten <a id="art-39"></a>
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
