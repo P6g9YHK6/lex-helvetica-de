@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.01](741.01%20Strassenverkehrsgesetz%20%28SVG%29.md) | Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG) | SVG | 1959-10-01 | 2005-01-01 ([AS 2004 2849](https://fedlex.data.admin.ch/eli/oc/2004/350)) |
-| [741.031](741.031%20Ordnungsbussenverordnung%20%28OBV%29.md) | Ordnungsbussenverordnung (OBV) vom 4. März 1996 | OBV | 1996-09-01 | 2003-04-01 ([AS 2002 3210](https://fedlex.data.admin.ch/eli/oc/2002/480)) |
+| [741.031](741.031%20Ordnungsbussenverordnung%20%28OBV%29.md) | Ordnungsbussenverordnung (OBV) vom 4. März 1996 | OBV | 1996-09-01 | 2005-01-01 ([AS 2004 3517](https://fedlex.data.admin.ch/eli/oc/2004/470)) |
 | [741.091](741.091%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Strassen%20%28Geb%C3%BChrenverordnung%20ASTRA%29.md) | Verordnung vom 19. Juni 1995 über Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA) |  | 1995-10-01 | 2003-10-01 ([AS 2003 3369](https://fedlex.data.admin.ch/eli/oc/2003/469)) |
