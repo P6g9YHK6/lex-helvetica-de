@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden%20und%20Gemeinden/) | Staat, Volk, Behörden und Gemeinden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden%20und%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden%20und%20Gemeinden/16%20Staat%20und%20Kirche/">16</a> Staat und Kirche (2)</details> |
 | [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (6)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/">22</a> Ergänzungs- und Ausführungserlasse zum OR (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/23%20Zivilrechtspflege/">23</a> Zivilrechtspflege (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/24%20Schuldbetreibung%20und%20Konkurs/">24</a> Schuldbetreibung und Konkurs (3)</details> |
-| [3](3%20Strafrecht%2C%20Strafrechtspflege%2C%20Strafvollzug/) | Strafrecht, Strafrechtspflege, Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafrechtspflege%2C%20Strafvollzug/34%20Strafvollzug%2C%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/">34</a> Strafvollzug, Schutzaufsicht und Entlassenenfürsorge (1)</details> |
+| [3](3%20Strafrecht%2C%20Strafrechtspflege%2C%20Strafvollzug/) | Strafrecht, Strafrechtspflege, Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafrechtspflege%2C%20Strafvollzug/34%20Strafvollzug%2C%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/">34</a> Strafvollzug, Schutzaufsicht und Entlassenenfürsorge (2)</details> |
 | [4](4%20Erziehung%2C%20Kultur/) | Erziehung, Kultur | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%2C%20Kultur/41%20Erziehung/">41</a> Erziehung (4)<br>📂 <a href="4%20Erziehung%2C%20Kultur/42%20Kultur/">42</a> Kultur (7)</details> |
 | [5](5%20Landesverteidigung%2C%20Polizei/) | Landesverteidigung, Polizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung%2C%20Polizei/51%20Landesverteidigung/">51</a> Landesverteidigung (2)<br>📂 <a href="5%20Landesverteidigung%2C%20Polizei/52%20Polizei/">52</a> Polizei (2)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/62%20Steuern%20und%20Abgaben/">62</a> Steuern und Abgaben (4)<br>📂 <a href="6%20Finanzen%2C%20Regalien/63%20Regalien/">63</a> Regalien (1)</details> |
