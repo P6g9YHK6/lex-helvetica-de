@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [61](61%20Landwirtschaft/) | Landwirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Landwirtschaft/611%20F%C3%B6rderung%20der%20Landwirtschaft/">611</a> Förderung der Landwirtschaft (7)</details> |
+| [61](61%20Landwirtschaft/) | Landwirtschaft | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Landwirtschaft/611%20F%C3%B6rderung%20der%20Landwirtschaft/">611</a> Förderung der Landwirtschaft (8)</details> |
 | [63](63%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Bodenverbesserung/633%20Bodenverbesserung/">633</a> Bodenverbesserung (9)</details> |
 | [64](64%20Tierhaltung/) | Tierhaltung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Tierhaltung/641%20Tierzucht/">641</a> Tierzucht (3)<br>📂 <a href="64%20Tierhaltung/643%20Veterin%C3%A4rwesen/">643</a> Veterinärwesen (2)<br>📂 <a href="64%20Tierhaltung/645%20Tierschutz/">645</a> Tierschutz (1)</details> |
 | [65](65%20Waldwirtschaft/) | Waldwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Waldwirtschaft/651%20Waldwirtschaft/">651</a> Waldwirtschaft (3)</details> |
