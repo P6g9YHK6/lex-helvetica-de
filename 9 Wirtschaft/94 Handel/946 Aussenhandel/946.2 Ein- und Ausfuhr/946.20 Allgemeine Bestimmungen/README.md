@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [946.208.1](946.208.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia |  | 2001-06-28 | 2001-06-28 ([AS 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar |  | 2000-10-03 | 2000-10-03 ([AS 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Sierra%20Leone.md) | Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone |  | 1997-12-16 | 2002-03-01 ([AS 2002 451](https://fedlex.data.admin.ch/eli/oc/2002/99)) |
+| [946.209.2](946.209.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Simbabwe.md) | Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe |  | 2002-03-20 | 2002-03-20 ([AS 2002 875](https://fedlex.data.admin.ch/eli/oc/2002/154)) |
