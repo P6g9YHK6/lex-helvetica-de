@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [672.602](672.602%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich einerseits und dem Regierungsrat des Kantons Luzern anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1929-07-15 | 1929-07-15 |
 | [672.607](672.607%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich einerseits und dem Regierungsrat des Kantons Glarus anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1931-04-02 | 1931-04-02 |
 | [672.608](672.608%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich einerseits und dem Regierungsrat des Kantons Zug anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1931-01-29 | 1931-01-29 |
+| [672.609](672.609%20Vereinbarung%20zwischen%20dem%20Staatsrat%20des%20Kantons%20Freiburg%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Staatsrat des Kantons Freiburg und dem Regierungsrat des Kantons Zürich betreffend Gegenrecht über Steuerbefreiungen im Schenkungs- und Erbschaftssteuerverfahren |  | 1944-10-31 | 1944-10-31 |
 | [672.611](672.611%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Stadt%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Stadt einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1926-05-26 | 1926-05-26 |
 | [672.613](672.613%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Befreiung von der Erbschafts- oder Schenkungsabgabe auf Zuwendungen für gemeinnützige Zwecke |  | 1928-12-08 | 1928-12-08 |
 | [672.619](672.619%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1926-06-10 | 1926-06-10 |
