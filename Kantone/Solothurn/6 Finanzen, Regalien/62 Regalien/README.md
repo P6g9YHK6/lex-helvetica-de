@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [624](624%20Salz/) | Salz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="624%20Salz/624.1%20Verkauf/">624.1</a> Verkauf (2)<br>📂 <a href="624%20Salz/624.5%20Produktion/">624.5</a> Produktion (2)</details> |
 | [625](625%20Fischerei/) | Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="625%20Fischerei/625.7%20Interkantonale%20Vereinbarungen/">625.7</a> Interkantonale Vereinbarungen (4)<br>📄 <a href="625%20Fischerei/625.11%20Fischereigesetz%20%28FiG%29.md">625.11</a> Fischereigesetz</details> |
-| [626](626%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="626%20Jagd%20und%20Vogelschutz/626.11%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Kantonales%20Jagdgesetz%29.md">626.11</a> Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel</details> |
+| [626](626%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="626%20Jagd%20und%20Vogelschutz/626.11%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Kantonales%20Jagdgesetz%29.md">626.11</a> Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel<br>📄 <a href="626%20Jagd%20und%20Vogelschutz/626.15%20Verordnung%20%C3%BCber%20die%20J%C3%A4gerpr%C3%BCfung%20%28JaPV%29.md">626.15</a> Verordnung über die Jägerprüfung</details> |
