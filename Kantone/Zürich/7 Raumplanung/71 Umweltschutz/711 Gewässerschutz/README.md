@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [711.511](711.511%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Schaffhausen%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Schaffhausen und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage sowie einer Kehricht- und Klärschlammbeseitigungsanlage durch die Einwohnergemeinden Schaffhausen und Neuhausen am Rheinfall und die politischen Gemeinden Feuerthalen und Flurlingen |  | 1957-05-31 | 1957-05-31 |
 | [711.521](711.521%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Aargau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage sowie gemeinsamer Zulaufkanäle durch die Einwohnergemeinden Ehrendingen und Schneisingen sowie durch die politischen Gemeinden Niederweningen, Oberweningen, Schleinikon und Schöfflisdorf |  | 1972-09-13 | 1972-09-13 |
+| [711.531](711.531%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Munizipalgemeinde Frauenfeld, die Ortsgemeinde Kefikon sowie die politischen Gemeinden Bertschikon, Ellikon an der Thur, Dinhard, Rickenbach und Wiesendangen |  | 1972-11-07 | 1972-11-07 |
