@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.351.933.6](0.351.933.6%20Staatsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20gegenseitige%20Rechtshilfe%E2%80%A6%20%28mit%20Briefwechseln%29.md) | Staatsvertrag vom 25. Mai 1973 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (mit Briefwechseln) |  | 1977-01-23 | 1977-01-23 ([AS 1977 41](https://fedlex.data.admin.ch/eli/oc/1977/41_41_41)) |
+| [0.351.942.3](0.351.942.3%20Briefwechsel%20mit%20Indien%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281989%29.md) | Briefwechsel vom 20. Februar 1989 zwischen der Schweiz und Indien über die Rechtshilfe in Strafsachen |  | 1989-02-20 | 1989-02-20 ([AS 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
