@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [752.461](752.461%20Dekret%20%C3%BCber%20die%20Wassernutzungsabgaben%20%28WAD%29.md) | Dekret über die Wassernutzungsabgaben | WAD | 1998-01-01 | 1998-01-01 |
 | [752.467](752.467%20Verordnung%20%C3%BCber%20die%20Wasserentnahmen%20aus%20Oberfl%C3%A4chengew%C3%A4ssern%20%28VWO%29.md) | Verordnung über die Wasserentnahmen aus Oberflächengewässern | VWO | 1993-01-01 | 1993-01-01 |

@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [752.4](752.4%20Wassernutzung/) | Wassernutzung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="752.4%20Wassernutzung/752.467%20Verordnung%20%C3%BCber%20die%20Wasserentnahmen%20aus%20Oberfl%C3%A4chengew%C3%A4ssern%20%28VWO%29.md">752.467</a> Verordnung über die Wasserentnahmen aus Oberflächengewässern</details> |
+| [752.4](752.4%20Wassernutzung/) | Wassernutzung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="752.4%20Wassernutzung/752.461%20Dekret%20%C3%BCber%20die%20Wassernutzungsabgaben%20%28WAD%29.md">752.461</a> Dekret über die Wassernutzungsabgaben<br>📄 <a href="752.4%20Wassernutzung/752.467%20Verordnung%20%C3%BCber%20die%20Wasserentnahmen%20aus%20Oberfl%C3%A4chengew%C3%A4ssern%20%28VWO%29.md">752.467</a> Verordnung über die Wasserentnahmen aus Oberflächengewässern</details> |
 | [752.5](752.5%20Hydrologie/) | Hydrologie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="752.5%20Hydrologie/752.511%20Beschluss%20des%20Regierungsrates%20betreffend%20Verbot%20der%20Verwendung%20von%20Tritium%20f%C3%BCr%20hydrologische%E2%80%A6.md">752.511</a> Beschluss des Regierungsrates betreffend Verbot der Verwendung von Tritium für hydrologische Untersuchungen</details> |
