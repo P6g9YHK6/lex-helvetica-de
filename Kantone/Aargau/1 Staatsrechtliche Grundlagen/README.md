@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (1)</details> |
+| [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (1)<br>📂 <a href="11%20Kantonsverfassung/117%20Kantonsgebiet/">117</a> Kantonsgebiet (1)</details> |
 | [12](12%20B%C3%BCrgerrecht/) | Bürgerrecht – Aufenthalt – Niederlassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht/122%20Aufenthalt/">122</a> Aufenthalt – Niederlassung – Ausländerrecht (1)</details> |
 | [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/150%20Allgemeines/">150</a> Allgemeines – Publikationen – Archivierung – Öffentliches Beschaffungswesen (1)<br>📂 <a href="15%20Organisation%20des%20Kantons/152%20Grosser%20Rat/">152</a> Grosser Rat (1)<br>📂 <a href="15%20Organisation%20des%20Kantons/153%20Regierung%20und%20Verwaltung/">153</a> Regierung und Verwaltung (1)</details> |
 | [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (3)<br>📂 <a href="16%20Staatspersonal/163%20Pensionen/">163</a> Pensionen – Renten (3)</details> |
