@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 1. Oktober 1925 (ZG) | ZG | 1926-10-01 | 2001-01-01 ([AS 2000 1300](https://fedlex.data.admin.ch/eli/oc/2000/212)) |
+| [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 1. Oktober 1925 (ZG) | ZG | 1926-10-01 | 2002-03-01 ([AS 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
 | [631.01](631.01%20Verordnung%20zum%20Zollgesetz%20%28ZV%29.md) | Verordnung vom 10. Juli 1926 zum Zollgesetz (ZV) | ZV | 1926-10-01 | 2001-02-01 ([AS 2001 267](https://fedlex.data.admin.ch/eli/oc/2001/56)) |
 | [631.071](631.071%20Verordnung%20%C3%BCber%20die%20Zollabfertigung%20mit%20elektronischer%20Daten%C3%BCbermittlung%20%28ZEDV%29.md) | Verordnung vom 3. Februar 1999 über die Zollabfertigung mit elektronischer Datenübermittlung (ZEDV) | ZEDV | 1999-04-01 | 1999-04-01 ([AS 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.146.31](631.146.31%20Verordnung%20%C3%BCber%20die%20Zollbeg%C3%BCnstigung%20nach%20Verwendungszweck%20%28Zollbeg%C3%BCnstigungsverordnung%2C%20ZBV%29.md) | Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV) | ZBV | 1999-10-01 | 2002-01-01 ([AS 2001 3077](https://fedlex.data.admin.ch/eli/oc/2001/460)) |
