@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [381.21](381.21%20Regierungsratsbeschluss%20betreffend%20die%20Verschmelzung%20der%20Saline%20Schweizerhalle%20mit%20den%20Aargauischen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verschmelzung der Saline Schweizerhalle mit den Aargauischen Salinen Rheinfelden und Ryburg |  | 1909-06-16 | 1909-06-16 |
 | [381.3](381.3%20Zusatzprotokoll%20zum%20Konzessionsvertrag-29.%20M%C3%A4rz%201963.md) | Zusatzprotokoll zum Konzessionsvertrag vom 30. Oktober 1962 / 29. März 1963 |  | 1963-03-29 | 1963-03-29 |
 | [381.5](381.5%20Landratsbeschluss%20betreffend%20die%20Erteilung%20einer%20Sch%C3%BCrfkonzession%20zur%20Erforschung%E2%80%A6.md) | Landratsbeschluss betreffend die Erteilung einer Schürfkonzession zur Erforschung des Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl |  | 1974-05-06 | 1974-05-06 |
+| [381.51](381.51%20Regierungsratsbeschluss%20betreffend%20Sch%C3%BCrfkonzession.md) | Regierungsratsbeschluss betreffend Schürfkonzession |  | 1974-09-03 | 1974-09-03 |
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.1](382.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Dekret zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
