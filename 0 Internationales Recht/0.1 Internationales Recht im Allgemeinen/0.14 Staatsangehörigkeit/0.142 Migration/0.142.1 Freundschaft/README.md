@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
@@ -34,6 +34,7 @@
 | [0.142.113.211](0.142.113.211%20Freundschaftsvertrag%20mit%20%C3%84gypten%20%281934%29.md) | Freundschaftsvertrag vom 7. Juni 1934 zwischen der Schweiz und Ägypten |  | 1935-03-10 | 1935-03-10 ([AS 51 243](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
+| [0.142.113.327](0.142.113.327%20Vereinbarung%20mit%20Spanien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 17. Juni 1948 zwischen der Schweiz und Spanien über den Austausch von Stagiaires |  | 1948-06-17 | 1948-06-17 ([AS 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
 | [0.142.113.411](0.142.113.411%20Freundschafts-%20und%20Handelsvertrag%20mit%20%C3%84thiopien%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Handelsvertrag vom 24. Mai 1933 zwischen der Schweiz und Äthiopien (mit Schlussprotokoll) |  | 1934-09-21 | 1934-09-21 ([AS 50 624](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Vertrag%20mit%20Finnland%20betreffend%20die%20Behandlung%20der%20Staatsangeh%C3%B6rigen%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Vertrag vom 7. Mai 1935 zwischen der Schweiz und Finnland betreffend die Behandlung der Staatsangehörigen und der Gesellschaften, Genossenschaften und Vereine des anderen Landes (mit Zusatzprotokoll) |  | 1936-01-28 | 1936-01-28 ([AS 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.491](0.142.113.491%20Niederlassungsvertrag%20mit%20Frankreich%20%281882%29.md) | Niederlassungsvertrag vom 23. Februar 1882 zwischen der Schweiz und Frankreich |  | 1882-05-16 | 1882-05-16 ([AS 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
