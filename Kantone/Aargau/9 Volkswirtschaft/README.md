@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/950%20Allgemeines/">950</a> Allgemeines – Interkantonale Vereinbarungen – Sonn- und Festtage (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/951%20Gewerbe-%20und%20Handelspolizei/">951</a> Gewerbe- und Handelspolizei – Preiskontrolle (1)<br>📂 <a href="95%20Wirtschaftsaufsicht/958%20Spiel/">958</a> Spiel (2)<br>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (2)</details> |
 | [96](96%20Industrie/) | Industrie – Handel – Dienstleistungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Industrie/961%20Allgemeines/">961</a> Allgemeines (3)<br>📂 <a href="96%20Industrie/963%20Arbeitsverh%C3%A4ltnisse/">963</a> Arbeitsverhältnisse (1)</details> |
 | [97](97%20Gastgewerbe/) | Gastgewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="97%20Gastgewerbe/970%20Allgemeines/">970</a> Allgemeines (1)</details> |
-| [99](99%20Verkehr/) | Verkehr | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/991%20Strassenverkehr/">991</a> Strassenverkehr (6)<br>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (5)<br>📂 <a href="99%20Verkehr/997%20Schifffahrt/">997</a> Schifffahrt (3)</details> |
+| [99](99%20Verkehr/) | Verkehr | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/991%20Strassenverkehr/">991</a> Strassenverkehr (6)<br>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (4)<br>📂 <a href="99%20Verkehr/997%20Schifffahrt/">997</a> Schifffahrt (3)</details> |
