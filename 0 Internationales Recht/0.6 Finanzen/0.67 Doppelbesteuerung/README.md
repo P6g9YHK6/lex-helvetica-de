@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -33,4 +33,5 @@
 | [0.672.963.62](0.672.963.62%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20zur%20Vermeidung%20der%20Doppelbesteuerung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 12. November 1951 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Erbschaftssteuern (mit Schlussprotokoll) |  | 1952-01-09 | 1952-01-09 ([AS 1952 177](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
 | [0.672.964.95](0.672.964.95%20Notenwechsel%20mit%20Polen%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%20der%20Schiff-%20und%20Luftfahrt%20%281961%29.md) | Notenwechsel vom 13. Juni 1961 zwischen der Schweiz und Polen betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1961-06-13 | 1961-06-13 ([AS 1961 564](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
 | [0.672.965.41](0.672.965.41%20Abkommen%20mit%20Portugal%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Abkommen vom 26. September 1974 zwischen der Schweiz und Portugal zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Zusatzprotokoll) |  | 1975-12-17 | 1975-12-17 ([AS 1975 2457](https://fedlex.data.admin.ch/eli/oc/1975/2457_2457_2457)) |
+| [0.672.971.21](0.672.971.21%20Abkommen%20mit%20der%20Demokratischen%20Sozialistischen%20Republik%20Sri%20Lanka%20zur%20Vermeidung%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 11. Januar 1983 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Sozialistischen Republik Sri Lanka zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 1984-09-14 | 1984-09-14 ([AS 1984 1066](https://fedlex.data.admin.ch/eli/oc/1984/1066_1066_1066)) |
 | [0.672.975.41](0.672.975.41%20Abkommen%20mit%20Trinidad%20und%20Tobago%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281973%29.md) | Abkommen vom 1. Februar 1973 zwischen der Schweiz und Trinidad und Tobago zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen |  | 1974-03-20 | 1974-03-20 ([AS 1974 921](https://fedlex.data.admin.ch/eli/oc/1974/921_922_922)) |
