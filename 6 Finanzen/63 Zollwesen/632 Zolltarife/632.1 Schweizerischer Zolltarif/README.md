@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2001-07-01 ([AS 2001 1539](https://fedlex.data.admin.ch/eli/oc/2001/227)) |
+| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2002-01-01 ([AS 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
 | [632.104](632.104%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20im%20Rahmen%20der%20WTO%20vereinbarten%20Zollans%C3%A4tze%20des%20Generaltarifs.md) | Verordnung vom 7. Dezember 1998 über die Inkraftsetzung der im Rahmen der WTO vereinbarten Zollansätze des Generaltarifs |  | 1999-01-01 | 2001-01-01 ([AS 2000 2731](https://fedlex.data.admin.ch/eli/oc/2000/456)) |
 | [632.110.411](632.110.411%20Verordnung%20%C3%BCber%20Zollans%C3%A4tze%20f%C3%BCr%20K%C3%A4se%20im%20Verkehr%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft.md) | Verordnung vom 17. Juni 1996 über Zollansätze für Käse im Verkehr mit der Europäischen Gemeinschaft |  | 1996-07-01 | 2001-01-01 ([AS 2000 2588](https://fedlex.data.admin.ch/eli/oc/2000/411)) |
 | [632.111.722](632.111.722%20Verordnung%20%C3%BCber%20die%20Berechnung%20der%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%20von%20Erzeugnissen%20aus%E2%80%A6.md) | Verordnung vom 18. Oktober 1995 über die Berechnung der beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 1995-11-01 | 2000-01-01 ([AS 1999 3579](https://fedlex.data.admin.ch/eli/oc/1999/507)) |
