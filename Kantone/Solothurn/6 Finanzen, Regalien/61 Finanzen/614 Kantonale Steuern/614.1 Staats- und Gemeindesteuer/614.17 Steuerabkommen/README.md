@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [614.171.1](614.171.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-11-03 | 1949-11-03 |
 | [614.171.2](614.171.2%20Beitritt%20des%20Kantons%20Solothurn%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Beitritt des Kantons Solothurn zum Konkordat über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 |  | 1949-11-03 | 1949-11-03 |
+| [614.175.51](614.175.51%20Vollzugsverordnung%20zum%20Bundesratsbeschluss%20%C3%BCber%20den%20zus%C3%A4tzlichen%20Steuerr%C3%BCckbehalt%20USA.md) | Vollzugsverordnung zum Bundesratsbeschluss über den zusätzlichen Steuerrückbehalt USA |  | 1952-08-01 | 1952-08-01 |
