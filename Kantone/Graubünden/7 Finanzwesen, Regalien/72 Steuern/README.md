@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [720.250](720.250%20Gegenrechtsvereinbarungen%20mit%20den%20Kantonen%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Appenzell%20A.-Rh.%2C%20Freiburg%E2%80%A6.md) | Gegenrechtsvereinbarungen mit den Kantonen Zürich, St. Gallen, Appenzell A.-Rh., Freiburg, Basel-Stadt, Zug, Waadt und Bern über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen und wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1955-10-13 | 1955-10-13 |
 | [720.255](720.255%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20und%20der%20Regierung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Fürstentums Liechtenstein und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern |  | 1957-08-08 | 1957-08-08 |
 | [720.260](720.260%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Graub%C3%BCnden%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Graubünden und dem Regierungsrat des Kantons Thurgau über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1958-05-19 | 1958-05-19 |
+| [720.265](720.265%20Gegenseitigkeitserkl%C3%A4rung%20zwischen%20der%20Bundesrepublik%20Deutschland%20und%20dem%20Kanton%20Graub%C3%BCnden%E2%80%A6.md) | Gegenseitigkeitserklärung zwischen der Bundesrepublik Deutschland und dem Kanton Graubünden über die Befreiung von Zuwendungen zu gemeinnützigen und mildtätigen (wohltätigen) Zwecken von den Erbschafts- und Schenkungssteuern |  | 1975-08-01 | 1975-08-01 |
