@@ -1,0 +1,12 @@
+# 📂 SZ 71: Umweltschutz
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [711](711%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="711%20Allgemeines/711.110%20Kantonale%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGzUSG%29.md">711.110</a> Kantonale Verordnung zum Bundesgesetz über den Umweltschutz</details> |
+| [712](712%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="712%20Gew%C3%A4sserschutz/712.110%20Kantonale%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28EGzGSchG%29.md">712.110</a> Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer</details> |
