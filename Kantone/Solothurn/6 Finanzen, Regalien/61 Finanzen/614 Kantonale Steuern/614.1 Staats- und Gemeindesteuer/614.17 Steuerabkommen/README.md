@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [614.175.1](614.175.1%20Verordnung%20%C3%BCber%20die%20pauschale%20Steueranrechnung%20f%C3%BCr%20den%20Kanton%20Solothurn.md) | Verordnung über die pauschale Steueranrechnung für den Kanton Solothurn |  | 1967-09-01 | 1967-09-01 |
 | [614.175.51](614.175.51%20Vollzugsverordnung%20zum%20Bundesratsbeschluss%20%C3%BCber%20den%20zus%C3%A4tzlichen%20Steuerr%C3%BCckbehalt%20USA.md) | Vollzugsverordnung zum Bundesratsbeschluss über den zusätzlichen Steuerrückbehalt USA |  | 1952-08-01 | 1952-08-01 |
 | [614.175.61](614.175.61%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
+| [614.175.62](614.175.62%20Genehmigung%20der%20Schweizerisch-franz%C3%B6sischen%20Vereinbarung%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Genehmigung der Schweizerisch-französischen Vereinbarung über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
