@@ -3,20 +3,20 @@ canton: "LU"
 nr: "977"
 title: "Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/977"
-version_date: "2004-01-01"
+version_date: "2004-04-01"
 type: "Verordnung"
 adopted: "1981-02-16"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz
+# Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz
 
-\* vom 16. Februar 1981
+vom 16. Februar 1981<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Art. 42 Abs. 2 und 3 des eidgenössischen Sprengstoffgesetzes vom 25. März 1977<sup>1</sup>  sowie auf § 1 Abs. 1 des kantonalen Gesetzes über den Gebührenbezug vom 15. Mai 1945<sup>2</sup> ,
+gestützt auf Art. 42 Abs. 2 und 3 des eidgenössischen Sprengstoffgesetzes vom 25. März 1977 <sup>1</sup>    sowie auf § 1 Abs. 1 des kantonalen Gesetzes über den Gebührenbezug vom 15. Mai 1945 <sup>2</sup>   ,
 
 auf Antrag des Polizeidepartementes,
 
@@ -24,19 +24,15 @@ beschliesst:
 
 I. Zuständigkeit
 
-# § 1 Regierungsrat <a id="art-1"></a>
+## § 1 Regierungsrat <a id="art-1"></a>
 
 Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen Sprengstoffgesetzgebung aus.
 
-## § 2 Justiz- und Sicherheitsdepartement <a id="art-2"></a>
+## § 2 Justiz- und Sicherheitsdepartement <sup>3</sup> <a id="art-2"></a>
 
-<sup>3</sup>
+Das Justiz- und Sicherheitsdepartement <sup>3</sup>    ist zuständig für:
 
-Das Justiz- und Sicherheitsdepartement  ist zuständig für:
-
-<sup>3</sup>
-
-a.    Verkaufsbewilligungen für Sprengmittel und pyrotechnische Gegenstände, ausgenommen Feuerwerk (Art. 10 Sprengstoffgesetz<sup>4</sup> , Art. 17 und 18 Sprengstoffverordnung<sup>5</sup> );
+a.    Verkaufsbewilligungen für Sprengmittel und pyrotechnische Gegenstände, ausgenommen Feuerwerk (Art. 10 Sprengstoffgesetz <sup>4</sup>   , Art. 17 und 18 Sprengstoffverordnung <sup>5</sup>   );
 
 b.   administrative Massnahmen gegen Verkäufer von Sprengmitteln und pyrotechnischen Gegenständen, ausgenommen Feuerwerk (Art. 35 Sprengstoffgesetz);
 
@@ -58,9 +54,9 @@ e.    Ausnahmebewilligungen für die Verwendung von Schiesspulver für historisc
 
 f.    Überwachung des Verkehrs mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Art. 32 ff. Sprengstoffverordnung); g.    administrative Massnahmen (Art. 35 Sprengstoffgesetz).
 
-## § 4 Amt für Industrie, Gewerbe und Handel <a id="art-4"></a>
+## § 4 Die Dienststelle Wirtschaft und Arbeit <sup>5a</sup> <a id="art-4"></a>
 
-Dem Amt für Industrie, Gewerbe und Handel obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
+Der Dienststelle Wirtschaft und Arbeit <sup>5a</sup>    obliegt der Vollzug der Massnahmen zum Schutze der Arbeitnehmer in Betrieben, die dem Arbeitsgesetz unterstehen (Art. 23 und 34 Sprengstoffgesetz).
 
 II. Verfahren
 
@@ -82,7 +78,7 @@ III. Gebühren
 
 <sup>1</sup> Gebühren für Bewilligungen und besondere Kontrollen werden im Rahmen von Art. 35 Sprengstoffverordnung erhoben.
 
-<sup>2</sup> Für Ausnahmebewilligungen im Sinne von § 3 Unterabsatz e dieser Verordnung wird eine Gebühr von 50 Franken erhoben<sup>6</sup>.
+<sup>2</sup> Für Ausnahmebewilligungen im Sinne von § 3 Unterabsatz e dieser Verordnung wird eine Gebühr von 50 Franken erhoben. <sup>6</sup>
 
 IV. Schlussbestimmungen
 
@@ -90,7 +86,7 @@ IV. Schlussbestimmungen
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-a.    Verordnung über das Schiessen bei Hochzeiten und andern Festlichkeiten vom 10. April 1970<sup>7</sup> ; b.   Beschluss über den Verkauf und das Abbrennen von Knallfeuerwerk vom 30. Januar 1947<sup>8</sup> .
+a.    Verordnung über das Schiessen bei Hochzeiten und andern Festlichkeiten vom 10. April 1970 <sup>7</sup>   ; b.   Beschluss über den Verkauf und das Abbrennen von Knallfeuerwerk vom 30. Januar 1947 <sup>8</sup>   .
 
 ## § 9 Inkrafttreten <a id="art-9"></a>
 
@@ -102,4 +98,27 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Kennel
 
-Der Staatsschreiber: Schwegler
+Der Staatsschreiber: Schwegler * G 1981 41. Vom Bundesrat am 30. März 1981 genehmigt.
+
+1 SR 941.41
+
+2 SRL Nr. 680
+
+3 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 2 und 3 die Bezeichnung «Polizeidepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+4 SR 941.41. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5 SR 941.411. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+5a Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+
+6 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 463).
+
+7 V XVII 846
+
+8 V XIV 18 Tabelle der Änderungen der Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz vom 16. Februar 1981 (G 1981 41)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 16. 12. 03 | — | G 2003 463 § 7 | geändert |
