@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.411.107](153.411.107%20Reglement%20Nr.%207%2C%20Hypothekardarlehen.md) | Reglement Nr. 7, Hypothekardarlehen |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20Reglement%20Nr.%208%2C%20Einkauf.md) | Reglement Nr. 8, Einkauf |  | 1995-01-01 | 1995-01-01 |
 | [153.411.110](153.411.110%20Reglement%20Nr.%2010%2C%20Saisonniers.md) | Reglement Nr. 10, Saisonniers |  | 1994-01-01 | 1994-01-01 |
 | [153.421](153.421%20Verordnung%20%C3%BCber%20die%20Aufnahme%20der%20Forstwarte%20und%20Waldarbeiter%20des%20Staates%20im%20Stundenlohn%E2%80%A6.md) | Verordnung über die Aufnahme der Forstwarte und Waldarbeiter des Staates im Stundenlohn in die Versicherungskasse der bernischen Staatsverwaltung |  | 1982-01-01 | 1982-01-01 |
