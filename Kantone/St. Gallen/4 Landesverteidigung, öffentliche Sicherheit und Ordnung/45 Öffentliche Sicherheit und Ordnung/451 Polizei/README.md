@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [451.21](451.21%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | 1977-06-01 |
 | [451.22](451.22%20Vollzugsverordnung%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1996-03-01 | 1996-03-01 |
 | [451.3](451.3%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Notrufzentrale.md) | Grossratsbeschluss über die kantonale Notrufzentrale |  | 1994-04-07 | 1994-04-07 |
+| [451.4](451.4%20Grossratsbeschluss%20%C3%BCber%20die%20kantonale%20Melde-%20und%20Alarmstelle.md) | Grossratsbeschluss über die kantonale Melde- und Alarmstelle |  | 1996-04-11 | 1996-04-11 |
