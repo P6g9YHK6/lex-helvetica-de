@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [151.100](151.100%20Gesetz%20betreffend%20Ausstattung%20der%20neuen%20Gesamtausgabe%20der%20Basler%20Gesetzessammlung%20mit%20negativer%E2%80%A6.md) | Gesetz betreffend Ausstattung der neuen Gesamtausgabe der Basler Gesetzessammlung mit negativer Rechtskraft |  | 1960-07-07 | 1960-07-07 |
+| [151.100](151.100%20Gesetz%20betreffend%20Ausstattung%20der%20neuen%20Gesamtausgabe%20der%20Basler%20Gesetzessammlung%20mit%20negativer%E2%80%A6.md) | Gesetz betreffend Ausstattung der neuen Gesamtausgabe der Basler Gesetzessammlung mit negativer Rechtskraft |  | 1960-07-07 | 1960-08-21 |
