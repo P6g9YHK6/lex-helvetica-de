@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [81](81%20Gesundheit/) | Gesundheit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/811%20Medizinalberufe/">811</a> Medizinalberufe (2)<br>📂 <a href="81%20Gesundheit/812%20Heilmittel/">812</a> Heilmittel (3)<br>📂 <a href="81%20Gesundheit/813%20Spit%C3%A4ler/">813</a> Spitäler (3)<br>📂 <a href="81%20Gesundheit/817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">817</a> Lebensmittel und Gebrauchsgegenstände (1)<br>📂 <a href="81%20Gesundheit/818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/">818</a> Krankheitsbekämpfung und Gesundheitsförderung (2)</details> |
+| [81](81%20Gesundheit/) | Gesundheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/811%20Medizinalberufe/">811</a> Medizinalberufe (2)<br>📂 <a href="81%20Gesundheit/812%20Heilmittel/">812</a> Heilmittel (3)<br>📂 <a href="81%20Gesundheit/813%20Spit%C3%A4ler/">813</a> Spitäler (3)<br>📂 <a href="81%20Gesundheit/817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">817</a> Lebensmittel und Gebrauchsgegenstände (2)<br>📂 <a href="81%20Gesundheit/818%20Krankheitsbek%C3%A4mpfung%20und%20Gesundheitsf%C3%B6rderung/">818</a> Krankheitsbekämpfung und Gesundheitsförderung (2)</details> |
 | [82](82%20Arbeit/) | Arbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (1)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (1)</details> |
 | [84](84%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="84%20Wohnverh%C3%A4ltnisse/844%20Gesetz%20%C3%BCber%20die%20Vermittlung%20von%20Wohn-%20und%20Gesch%C3%A4ftsr%C3%A4umen.md">844</a> Gesetz über die Vermittlung von Wohn- und Geschäftsräumen<br>📄 <a href="84%20Wohnverh%C3%A4ltnisse/844.1%20Tarifordnung%20der%20Direktion%20der%20Justiz%20des%20Kantons%20Z%C3%BCrich%20f%C3%BCr%20die%20Vermittlung%20von%20Wohn%E2%80%A6.md">844.1</a> Tarifordnung der Direktion der Justiz des Kantons Zürich für die Vermittlung von Wohn- und Geschäftsräumen</details> |
