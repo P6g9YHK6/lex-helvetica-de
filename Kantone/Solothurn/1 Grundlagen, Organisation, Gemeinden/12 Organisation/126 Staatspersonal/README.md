@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (10)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (1)</details> |
+| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (11)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (1)</details> |
