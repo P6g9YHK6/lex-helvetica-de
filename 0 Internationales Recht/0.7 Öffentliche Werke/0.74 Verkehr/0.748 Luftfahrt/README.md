@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Erlasse
 
@@ -46,6 +46,7 @@
 | [0.748.127.194.87](0.748.127.194.87%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 21. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über den Luftlinienverkehr (mit Anhang) |  | 1997-04-16 | 1997-04-16 ([AS 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.94](0.748.127.194.94%20Abkommen%20mit%20der%20Republik%20von%20Liberia%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20von%20Luftverkehrslinien%E2%80%A6%20%281961%29.md) | Abkommen vom 31. August 1961 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Liberia über die Errichtung und den Betrieb von Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1963-07-25 | 1963-07-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
+| [0.748.127.195.19](0.748.127.195.19%20Abkommen%20mit%20Macao%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 5. September 1995 zwischen der Schweizerischen Eidgenossenschaft und Macao über den Luftlinienverkehr (mit Anhang) |  | 1997-04-21 | 1997-04-21 ([AS 2005 2631](https://fedlex.data.admin.ch/eli/oc/2005/457)) |
 | [0.748.127.195.27](0.748.127.195.27%20Abkommen%20mit%20Malaysia%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281968%29.md) | Abkommen vom 6. September 1968 zwischen der Schweiz und Malaysia über den regelmässigen Luftverkehr |  | 1970-03-04 | 1997-03-15 ([AS 1970 536](https://fedlex.data.admin.ch/eli/oc/1970/536_536_536)) |
 | [0.748.127.195.41](0.748.127.195.41%20Abkommen%20mit%20der%20Republik%20Mali%20%C3%BCber%20den%20Luftlinienverkehr%20%281981%29.md) | Abkommen vom 27. Juni 1981 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali über den Luftlinienverkehr (mit Anhang) |  | 1989-10-04 | 1989-10-04 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
