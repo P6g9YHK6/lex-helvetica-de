@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [451.117](451.117%20Entscheid%20f%C3%BCr%20den%20Schutz%20der%20pal%C3%A4ontologischen%20Landschaft%20von%20Vieux-Emosson.md) | Entscheid für den Schutz der paläontologischen Landschaft von Vieux-Emosson |  | 1987-01-01 | 1987-01-01 |
 | [451.118](451.118%20Entscheid%20betreffend%20den%20Schutz%20der%20Landschaft%20von%20Borgne.md) | Entscheid betreffend den Schutz der Landschaft von Borgne |  | 1987-01-01 | 1987-01-01 |
 | [451.119](451.119%20Entscheid%20betreffend%20den%20Schutz%20der%20Landschaft%20von%20Mont%20d%27Orge%20in%20Sitten.md) | Entscheid betreffend den Schutz der Landschaft von Mont d'Orge in Sitten |  | 1989-06-21 | 1989-06-21 |
+| [451.120](451.120%20Entscheid%20betreffend%20den%20Schutz%20des%20Gebietes%20von%20Pfyn%20in%20Siders%2C%20Salgesch%2C%20Varen%20und%20Leuk.md) | Entscheid betreffend den Schutz des Gebietes von Pfyn in Siders, Salgesch, Varen und Leuk |  | 1998-01-09 | 1998-01-09 |
 | [451.313](451.313%20Entscheid%20womit%20das%20Pfl%C3%BCcken%20der%20Adonis%20vernalis%20%28Fr%C3%BChlingsteufelsauge%29%20auf%20Gebiet%20der%20Gemeinde%E2%80%A6.md) | Entscheid womit das Pflücken der Adonis vernalis (Frühlingsteufelsauge) auf Gebiet der Gemeinde Turtmann vollständig verboten wird |  | 1944-04-16 | 1944-04-16 |
 | [451.314](451.314%20Entscheid%20betreffend%20den%20Schutz%20der%20Schwefel-%20und%20Alpenanemonen%20sowie%20der%20Enzianpflanzen%20jeder%E2%80%A6.md) | Entscheid betreffend den Schutz der Schwefel- und Alpenanemonen sowie der Enzianpflanzen jeder Gattung in der nachstehend bezeichneten Gegend auf Gebiet der Gemeinden Lens, Chermignon, Montana, Randogne und Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.315](451.315%20Entscheid%20betreffend%20den%20Schutz%20der%20Grengjer%20Tulpe%20Tulipa%20grengiolensis%20in%20Grengiols.md) | Entscheid betreffend den Schutz der Grengjer Tulpe "Tulipa grengiolensis" in Grengiols |  | 1994-10-12 | 1994-10-12 |
