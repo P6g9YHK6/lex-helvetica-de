@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [811.112.22](811.112.22%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 25. August 1995 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Genf |  | 1995-10-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.241](811.112.241%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 1. November 1999 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern |  | 1999-11-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 24. Oktober 1996 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Lausanne |  | 1996-11-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
+| [811.112.243](811.112.243%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung des EDI vom 3. September 2003 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Zürich |  | 2003-10-01 | 2003-10-01 ([AS 2003 3388](https://fedlex.data.admin.ch/eli/oc/2003/475)) |
 | [811.112.31](811.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20am%E2%80%A6.md) | Verordnung des EDI vom 20. September 2002 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells am zahnärztlichen Institut der medizinischen Fakultät der Universität Genf |  | 2002-10-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.41](811.112.41%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung vom 1. November 1999 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der veterinär-medizinischen Fakultät der Universität Bern |  | 1999-11-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.42](811.112.42%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Basel |  | 2001-10-04 | 2001-10-04 ([AS 2001 2558](https://fedlex.data.admin.ch/eli/oc/2001/382)) |
