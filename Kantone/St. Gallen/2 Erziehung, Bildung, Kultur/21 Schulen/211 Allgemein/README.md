@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [211.3](211.3%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination |  | 1971-07-04 | 1971-07-04 |
 | [211.31](211.31%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [211.401](211.401%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20von%20Kursen%20zur%20Ausbildung%20von%20Kinderg%C3%A4rtnerinnen%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch von Kursen zur Ausbildung von Kindergärtnerinnen und Primarlehrern |  | 1991-02-12 | 1991-02-12 |
+| [211.5](211.5%20Gesetz%20%C3%BCber%20die%20staatlichen%20Stipendien%20und%20Studiendarlehen%20%28Stipendiengesetz%2C%20StipG%29.md) | Gesetz über die staatlichen Stipendien und Studiendarlehen (Stipendiengesetz) | StipG | 2002-01-10 | 2002-01-10 |
 | [211.53](211.53%20Regierungsbeschluss%20%C3%BCber%20die%20Bemessung%20der%20Stipendien%20und%20Studiendarlehen.md) | Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen |  | 1995-08-01 | 1995-08-01 |
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
