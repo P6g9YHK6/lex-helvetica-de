@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [73](73%20Hochbauten/) | Hochbauten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Hochbauten/736%20Hausnummern/">736</a> Hausnummern (1)</details> |
 | [74](74%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="74%20Enteignung/740.800%20Verordnung%20betreffend%20den%20Vollzug%20des%20eidgen%C3%B6ssischen%20Enteignungsrechts.md">740.800</a> Verordnung betreffend den Vollzug des eidgenössischen Enteignungsrechts</details> |
 | [77](77%20Wasser%20%C2%B7%20Energie/) | Wasser · Energie | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Wasser%20%C2%B7%20Energie/771%20Wasserl%C3%A4ufe%20und%20Wasserkr%C3%A4fte/">771</a> Wasserläufe und Wasserkräfte (8)</details> |
-| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/780%20Umweltschutz/">780</a> Umweltschutz (1)<br>📂 <a href="78%20Umweltschutz/782%20L%C3%A4rmschutz/">782</a> Lärmschutz (2)<br>📂 <a href="78%20Umweltschutz/784%20Kanalisation/">784</a> Kanalisation (2)<br>📂 <a href="78%20Umweltschutz/785%20Abwasserreinigung/">785</a> Abwasserreinigung (3)<br>📂 <a href="78%20Umweltschutz/786%20Abfallbeseitigung/">786</a> Abfallbeseitigung (1)<br>📂 <a href="78%20Umweltschutz/789%20Natur-%20und%20Landschaftsschutz/">789</a> Natur- und Landschaftsschutz (4)</details> |
+| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/780%20Umweltschutz/">780</a> Umweltschutz (1)<br>📂 <a href="78%20Umweltschutz/782%20L%C3%A4rmschutz/">782</a> Lärmschutz (2)<br>📂 <a href="78%20Umweltschutz/784%20Kanalisation/">784</a> Kanalisation (3)<br>📂 <a href="78%20Umweltschutz/785%20Abwasserreinigung/">785</a> Abwasserreinigung (3)<br>📂 <a href="78%20Umweltschutz/786%20Abfallbeseitigung/">786</a> Abfallbeseitigung (1)<br>📂 <a href="78%20Umweltschutz/789%20Natur-%20und%20Landschaftsschutz/">789</a> Natur- und Landschaftsschutz (4)</details> |
