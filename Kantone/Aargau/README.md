@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/15%20Organisation%20des%20Kantons/">15</a> Organisation des Kantons (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (2)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (4)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht – Strafrecht – Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/">22</a> Zivilprozessrecht und verwandte Gebiete (1)</details> |
+| [3](3%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheit/39%20Tierseuchen/">39</a> Tierseuchen – Tierhaltung – Tierhandel (1)</details> |
 | [4](4%20Erziehung/) | Erziehung – Wissenschaft – Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/40%20Allgemeines/">40</a> Allgemeines (1)<br>📂 <a href="4%20Erziehung/41%20Lehrkr%C3%A4fte/">41</a> Lehrkräfte (1)</details> |
 | [5](5%20Gesamtverteidigung/) | Gesamtverteidigung – Polizei – Feuerwehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesamtverteidigung/58%20Feuerwehr/">58</a> Feuerwehr – Brandschutz (1)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/62%20Bundessteuern%20und%20-abgaben/">62</a> Bundessteuern und -abgaben (1)<br>📂 <a href="6%20Finanzen/63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/">63</a> Internationale und Interkantonale Steuervereinbarungen (3)<br>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (1)</details> |
