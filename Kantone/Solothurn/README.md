@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 790](https://img.shields.io/badge/Erlasse-790-A3261F)
+![Erlasse: 791](https://img.shields.io/badge/Erlasse-791-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>93 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/61%20Finanzen/">61</a> Finanzen (77)<br>📂 <a href="6%20Finanzen%2C%20Regalien/62%20Regalien/">62</a> Regalien (16)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>83 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/71%20Bauwesen/">71</a> Bauwesen (32)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (18)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/73%20Verkehr/">73</a> Verkehr (33)</details> |
 | [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>78 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (36)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/82%20Arbeit/">82</a> Arbeit (12)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/83%20Sozialrecht/">83</a> Sozialrecht (30)</details> |
-| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Wirtschaftliche%20Entwicklung/">91</a> Wirtschaftliche Entwicklung (3)<br>📂 <a href="9%20Volkswirtschaft/92%20Landwirtschaft/">92</a> Landwirtschaft (15)<br>📂 <a href="9%20Volkswirtschaft/93%20Forstwirtschaft/">93</a> Forstwirtschaft (5)<br>📂 <a href="9%20Volkswirtschaft/94%20Industrie%2C%20Gewerbe%2C%20Handel/">94</a> Industrie, Gewerbe, Handel (3)<br>📂 <a href="9%20Volkswirtschaft/98%20Wirtschaftliche%20Kriegsvorsorge/">98</a> Wirtschaftliche Kriegsvorsorge (1)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Wirtschaftliche%20Entwicklung/">91</a> Wirtschaftliche Entwicklung (3)<br>📂 <a href="9%20Volkswirtschaft/92%20Landwirtschaft/">92</a> Landwirtschaft (15)<br>📂 <a href="9%20Volkswirtschaft/93%20Forstwirtschaft/">93</a> Forstwirtschaft (6)<br>📂 <a href="9%20Volkswirtschaft/94%20Industrie%2C%20Gewerbe%2C%20Handel/">94</a> Industrie, Gewerbe, Handel (3)<br>📂 <a href="9%20Volkswirtschaft/98%20Wirtschaftliche%20Kriegsvorsorge/">98</a> Wirtschaftliche Kriegsvorsorge (1)</details> |
