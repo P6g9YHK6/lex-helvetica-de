@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [421.100](421.100%20Gesetz%20betreffend%20die%20Allgemeine%20Gewerbeschule%20Basel.md) | Gesetz betreffend die Allgemeine Gewerbeschule Basel |  | 1987-10-04 | 1987-10-04 |
 | [421.300](421.300%20Gesch%C3%A4ftsordnung%20der%20Kommission%20der%20Allgemeinen%20Gewerbeschule.md) | Geschäftsordnung der Kommission der Allgemeinen Gewerbeschule |  | 2000-07-01 | 2000-07-01 |
 | [421.500](421.500%20Grossratsbeschluss%20betreffend%20Errichtung%20einer%20Berufsmittelschule.md) | Grossratsbeschluss betreffend Errichtung einer Berufsmittelschule |  | 1971-02-11 | 1971-02-11 |
+| [421.600](421.600%20Ordnung%20betreffend%20Schweizerische%20Metallbautechnikerschule%20Basel%20%28Ordnung%20SMT%29.md) | Ordnung betreffend Schweizerische Metallbautechnikerschule Basel | Ordnung SMT | 2000-08-14 | 2000-08-14 |
 | [421.670](421.670%20Ordnung%20betreffend%20Technikerschule%20%28TS%29%20Hochbau.md) | Ordnung betreffend Technikerschule (TS) Hochbau |  | 1985-04-15 | 1985-04-15 |
 | [421.680](421.680%20Reglement%20%C3%BCber%20Aufnahmebedingungen%2C%20Promotionen%20und%20Abschlusspr%C3%BCfungen%20an%20der%20Technikerschule%E2%80%A6.md) | Reglement über Aufnahmebedingungen, Promotionen und Abschlussprüfungen an der Technikerschule Hochbau der Allgemeinen Gewerbeschule Basel |  | 1985-04-15 | 1985-04-15 |
 | [421.690](421.690%20Ordnung%20betreffend%20Technikerinnen-%20und%20Technikerschule%20%28TS%29%20Tiefbau.md) | Ordnung betreffend Technikerinnen- und Technikerschule (TS) Tiefbau |  | 1991-08-01 | 1991-08-01 |
