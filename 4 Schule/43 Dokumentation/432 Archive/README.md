@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [432.2](432.2%20Bibliotheken/) | Bibliotheken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.2%20Bibliotheken/432.211%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Nationalbibliothek%20%28Nationalbibliotheksverordnung%2C%20NBibV%29.md">432.211</a> Verordnung vom 14. Januar 1998 über die Schweizerische Nationalbibliothek (Nationalbibliotheksverordnung, NBibV)</details> |
+| [432.3](432.3%20Schweizerisches%20Nationalmuseum/) | Schweizerisches Nationalmuseum | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.3%20Schweizerisches%20Nationalmuseum/432.39%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Schweizerischen%20Landesmuseums%20%28Geb%C3%BChrenverordnung%20SLM%2C%20GebV-SLM%29.md">432.39</a> Verordnung vom 11. April 2001 über die Gebühren des Schweizerischen Landesmuseums (Gebührenverordnung SLM, GebV-SLM)</details> |
 
 ## Erlasse
 
