@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [212](212%20Einzelne%20Rechtsgebiete/) | Einzelne Rechtsgebiete | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="212%20Einzelne%20Rechtsgebiete/212.2%20Familienrecht/">212.2</a> Familienrecht (1)<br>📂 <a href="212%20Einzelne%20Rechtsgebiete/212.4%20Sachenrecht/">212.4</a> Sachenrecht (1)</details> |
+| [212](212%20Einzelne%20Rechtsgebiete/) | Einzelne Rechtsgebiete | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="212%20Einzelne%20Rechtsgebiete/212.2%20Familienrecht/">212.2</a> Familienrecht (2)<br>📂 <a href="212%20Einzelne%20Rechtsgebiete/212.4%20Sachenrecht/">212.4</a> Sachenrecht (1)</details> |
