@@ -2,17 +2,20 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.210](211.210%20Verordnung%20%C3%BCber%20die%20Adoption%20und%20die%20Aufnahme%20von%20Pflegekindern.md) | Verordnung über die Adoption und die Aufnahme von Pflegekindern | Adoptions- und Pflegekinderverordnung, APfV | 2003-06-23 | 2003-06-23 |
+| [211.310](211.310%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20der%20Waisen-%20und%20Erbschaftslade.md) | Verordnung über die Führung der Waisen- und Erbschaftslade |  | 2003-06-23 | 2003-06-23 |
 | [211.400](211.400%20Gesetz%20%C3%BCber%20die%20Verpf%C3%A4ndung%20der%20Liegenschaften%20%28Zeddelgesetz%3B%20ZeG%29.md) | Gesetz über die Verpfändung der Liegenschaften | Zeddelgesetz; ZeG | 2003-04-27 | 2003-04-27 |
 | [211.410](211.410%20Grossratsbeschluss%20betreffend%20Erl%C3%A4uterung%20des%20Zeddelgesetzes.md) | Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes |  | 2002-11-18 | 2002-11-18 |
 | [211.450](211.450%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Verordnung über die Schätzung von Grundstücken |  | 1998-06-15 | 1998-06-15 |
 | [211.451](211.451%20Standeskommissionsbeschluss%20betreffend%20die%20Schatzung%20von%20Grundst%C3%BCcken%20%28Anleitung%20f%C3%BCr%20amtliche%E2%80%A6.md) | Standeskommissionsbeschluss betreffend die Schatzung von Grundstücken (Anleitung für amtliche Grundstückschatzungen) |  | 1998-03-04 | 1998-03-04 |
 | [211.500](211.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 2003-04-27 | 2003-04-27 |
 | [211.600](211.600%20Vermessungsgesetz%20%28VermG%29.md) | Vermessungsgesetz | VermG | 2003-03-27 | 2003-03-27 |
+| [211.610](211.610%20Vermessungsverordnung%20%28VermV%29.md) | Vermessungsverordnung | VermV | 2003-06-23 | 2003-06-23 |
 | [211.901](211.901%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
 | [211.920](211.920%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
