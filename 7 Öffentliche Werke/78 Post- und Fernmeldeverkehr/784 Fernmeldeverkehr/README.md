@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [784.1](784.1%20Fernmeldedienste/) | Fernmeldedienste | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="784.1%20Fernmeldedienste/784.101.113%20Verordnung%20des%20BAKOM%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md">784.101.113</a> Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente </details> |
+| [784.1](784.1%20Fernmeldedienste/) | Fernmeldedienste | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="784.1%20Fernmeldedienste/784.101.112%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Kommunikationskommission%20betreffend%20das%20Fernmeldegesetz.md">784.101.112</a> Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz <br>📄 <a href="784.1%20Fernmeldedienste/784.101.113%20Verordnung%20des%20BAKOM%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md">784.101.113</a> Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente </details> |
