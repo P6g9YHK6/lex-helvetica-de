@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [633.170](633.170%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Waadt%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Waadt betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1938-02-18 | 1938-02-18 |
 | [633.180](633.180%20Vereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Schaffhausen%20einerseits%20und%20der%20Regierung%E2%80%A6.md) | Vereinbarung zwischen der Regierung des Kantons Schaffhausen einerseits und der Regierung des Kantons Aargau anderseits betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für öffentliche oder gemeinnützige Zwecke |  | 1948-08-03 | 1948-08-03 |
 | [633.190](633.190%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Zürich über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen oder gemeinnützigen Zwecken |  | 1949-08-18 | 1949-08-18 |
+| [633.210](633.210%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Aargau und der Regierung des Kantons Graubünden betreffend Befreiung von der Erbschafts- und Schenkungssteuer |  | 1999-01-01 | 1999-01-01 |
 | [633.220](633.220%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20Aargau%20%C3%BCber%20Befreiungen%20von%20der%20Erbschafts%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Zug und Aargau über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken |  | 1956-05-18 | 1956-05-18 |
 | [633.230](633.230%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Basel-Stadt über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken |  | 1959-07-15 | 1959-07-15 |
 | [633.250](633.250%20Vereinbarung%20zwischen%20dem%20Staatsrat%20der%20Republik%20und%20des%20Kantons%20Neuenburg%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Staatsrat der Republik und des Kantons Neuenburg und dem Regierungsrat des Kantons Aargau betreffend Befreiung gewisser Zuwendungen von sämtlichen Erbschafts- und Schenkungssteuern |  | 1971-01-01 | 1971-01-01 |
