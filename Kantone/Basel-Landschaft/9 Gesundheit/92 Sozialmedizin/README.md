@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [921.14](921.14%20Regierungsratsverordnung%20%C3%BCber%20den%20Rahmentarif%20f%C3%BCr%20%C3%84rzte%20und%20Krankenkassen.md) | Regierungsratsverordnung über den Rahmentarif für Ärzte und Krankenkassen |  | 1985-05-01 | 1985-05-01 |
 | [921.91](921.91%20Vertrag%20zwischen%20der%20Rennbahnklinik%20in%20Muttenz%20und%20dem%20Verband%20Basellandschaftlicher%20Krankenkassen.md) | Vertrag zwischen der Rennbahnklinik in Muttenz und dem Verband Basellandschaftlicher Krankenkassen |  | 1981-07-01 | 1981-07-01 |
 | [923](923%20Regierungsratsbeschluss%20betreffend%20die%20Tarife%20der%20%C3%A4rztlichen%20Leistungen%20und%20der%20Arzneien%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Tarife der ärztlichen Leistungen und der Arzneien für die Behandlung der bei der Schweizerischen Unfallversicherungsanstalt Versicherten |  | 1916-09-14 | 1916-09-14 |
 | [923.11](923.11%20Vereinbarung%20%C3%BCber%20den%20Taxpunktwert%20%28%C3%84rztetarif%29.md) | Vereinbarung über den Taxpunktwert | Ärztetarif | 1982-10-01 | 1982-10-01 |
