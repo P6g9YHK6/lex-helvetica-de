@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [714.121](714.121%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20und%20Taxen%20des%20Kantonsspitals%20%28Spitaltaxverordnung%29.md) | Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals | Spitaltaxverordnung | 1995-01-01 | 1995-01-01 |
+| [714.123](714.123%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Patientinnen%20und%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für Patientinnen und Patienten der Privatabteilung |  | 1997-11-01 | 1997-11-01 |
 | [714.127](714.127%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20des%20Kantonsspitals%20Nidwalden%20betreffend%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif des Kantonsspitals Nidwalden betreffend Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten |  | 1992-01-01 | 1992-01-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20die%20Fonds%20des%20Kantonsspitals.md) | Verordnung über die Fonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
 | [714.151](714.151%20Spitalabkommen%20zwischen%20dem%20Kanton%20Luzern%20vertreten%20durch%20das%20Gesundheits-%20und%20Sozialdepartement%E2%80%A6.md) | Spitalabkommen zwischen dem Kanton Luzern vertreten durch das Gesundheits- und Sozialdepartement und dem Kanton Nidwalden vertreten durch die Gesundheitsdirektion betreffend die Kostenregelung für die Behandlung von Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Nidwalden, die im Kantonsspital Luzern (inkl. Kinderspital) Zentrumsleistungen beanspruchen |  | 1997-01-01 | 1997-01-01 |
