@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [17](17%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Organisation%20des%20Kantons/175%20Regionen%20und%20Gemeinden/">175</a> Regionen und Gemeinden (1)</details> |
+| [17](17%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Organisation%20des%20Kantons/170%20Politische%20Beh%C3%B6rden%20und%20Mitarbeitende/">170</a> Politische Behörden und Mitarbeitende (2)<br>📂 <a href="17%20Organisation%20des%20Kantons/175%20Regionen%20und%20Gemeinden/">175</a> Regionen und Gemeinden (1)</details> |
