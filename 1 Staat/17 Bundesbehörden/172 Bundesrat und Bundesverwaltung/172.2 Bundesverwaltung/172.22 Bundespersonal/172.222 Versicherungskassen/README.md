@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,4 @@
 | [172.222.034.2](172.222.034.2%20Verordnung%20%C3%BCber%20die%20Versicherung%20im%20Erg%C3%A4nzungsplan%20der%20Pensionskasse%20des%20Bundes%20%28PKBV%202%29.md) | Verordnung vom 25. April 2001 über die Versicherung im Ergänzungsplan der Pensionskasse des Bundes (PKBV 2) | PKBV 2 | 2002-01-01 | 2003-06-01 ([AS 2003 1294](https://fedlex.data.admin.ch/eli/oc/2003/222)) |
 | [172.222.034.3](172.222.034.3%20Statuten%20der%20Pensionskasse%20des%20Bundes%20PUBLICA%20%28PUBLICA-Statuten%29.md) | Statuten vom 29. August 2001 der Pensionskasse des Bundes PUBLICA (PUBLICA-Statuten) |  | 2001-10-01 | 2001-10-01 ([AS 2001 3058](https://fedlex.data.admin.ch/eli/oc/2001/456)) |
 | [172.222.044.1](172.222.044.1%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Kompetenz%20zur%20Bestimmung%20des%20Zeitpunktes%20f%C3%BCr%20den%20%C3%9Cbertritt%E2%80%A6.md) | Verordnung vom 26. Juni 2002 über die Delegation der Kompetenz zur Bestimmung des Zeitpunktes für den Übertritt der Versicherten in die Pensionskasse des Bundes PUBLICA |  | 2002-08-01 | 2002-08-01 ([AS 2002 2670](https://fedlex.data.admin.ch/eli/oc/2002/373)) |
-| [172.222.1](172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md) | Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten) |  | 1995-01-01 | 1999-07-01 ([AS 1999 2450](https://fedlex.data.admin.ch/eli/oc/1999/375)) |
 | [172.222.11](172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md) | Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung) |  | 1995-01-01 | 2001-01-01 ([AS 2000 2849](https://fedlex.data.admin.ch/eli/oc/2000/487)) |
