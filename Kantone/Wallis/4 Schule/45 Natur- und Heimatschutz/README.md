@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -34,5 +34,6 @@
 | [451.331](451.331%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20Mutt%20in%20Raron.md) | Entscheid betreffend den Schutz des Flachmoors "Mutt" in Raron |  | 1997-05-23 | 1997-05-23 |
 | [451.332](451.332%20Entscheid%20betreffend%20den%20Schutz%20des%20Moores%20von%20Champex%20in%20Orsi%C3%A8res.md) | Entscheid betreffend den Schutz des Moores von Champex in Orsières |  | 1997-07-11 | 1997-07-11 |
 | [451.333](451.333%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Grund%20von%20nationaler%20Bedeutung%20auf%20Gemeindegebiet%E2%80%A6.md) | Entscheid betreffend den Schutz des Auengebietes "Grund" von nationaler Bedeutung auf Gemeindegebiet von Ried-Brig und Brig-Glis |  | 1997-09-19 | 1997-09-19 |
+| [451.334](451.334%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Bilderne%20in%20M%C3%B6rel%20und%20Filet.md) | Entscheid betreffend den Schutz des Auengebietes "Bilderne" in Mörel und Filet |  | 1998-05-01 | 1998-05-01 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
