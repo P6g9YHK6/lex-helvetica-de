@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [561.100](561.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923 | EG BGS | 1976-04-22 | 1977-07-01 |
 | [561.110](561.110%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1937-06-12 | 1937-06-12 |
 | [561.300](561.300%20Verordnung%20betreffend%20die%20Lotterien%20zu%20gemeinn%C3%BCtzigen%20oder%20wohlt%C3%A4tigen%20Zwecken%20und%20betreffend%E2%80%A6.md) | Verordnung betreffend die Lotterien zu gemeinnützigen oder wohltätigen Zwecken und betreffend die Bewilligung zum gewerbsmässigen Prämienloshandel |  | 1934-02-16 | 1934-02-16 |
+| [561.800](561.800%20Gesetz%20%C3%BCber%20Sammlungen%20in%20der%20%C3%96ffentlichkeit%20%28Kollektiergesetz%29.md) | Gesetz über Sammlungen in der Öffentlichkeit | Kollektiergesetz | 1982-07-18 | 1982-07-18 |
