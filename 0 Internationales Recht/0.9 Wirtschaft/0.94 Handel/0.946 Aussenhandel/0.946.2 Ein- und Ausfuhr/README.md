@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20H%C3%A4uten%20und%20Fellen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Häuten und Fellen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 445](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20Knochen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Knochen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 452](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.232](0.946.291.232%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%281995%29.md) | Abkommen vom 31. Oktober 1995 über Handel und wirtschaftliche Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien (mit Anhang) |  | 1996-08-01 | 1996-08-01 ([AS 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.291.271](0.946.291.271%20Handelsabkommen%20mit%20der%20Algerischen%20demokratischen%20Volksrepublik%20%28mit%20Listen%29.md) | Handelsabkommen vom 5. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Algerischen demokratischen Volksrepublik (mit Listen) |  | 1963-07-01 | 1963-07-01 ([AS 1990 248](https://fedlex.data.admin.ch/eli/oc/1990/248_248_248)) |
 | [0.946.291.271.6](0.946.291.271.6%20Protokoll%20mit%20Algerien%20%C3%BCber%20die%20Gew%C3%A4hrung%20der%20Meistbeg%C3%BCnstigung%20%281964%29.md) | Protokoll vom 9. April 1964 zwischen der Schweiz und Algerien über die Gewährung der Meistbegünstigung |  | 1964-04-09 | 1964-04-09 ([AS 1990 252](https://fedlex.data.admin.ch/eli/oc/1990/252_252_252)) |
 | [0.946.291.361](0.946.291.361%20Briefwechsel%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Wirtschaftsbeziehungen%E2%80%A6%20%281977%29.md) | Briefwechsel vom 15. Dezember 1977 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Wirtschaftsbeziehungen zwischen den beiden Ländern |  | 1977-12-15 | 1977-12-15 ([AS 1978 757](https://fedlex.data.admin.ch/eli/oc/1978/757_757_757)) |
