@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Bereiche
 
@@ -13,6 +13,6 @@
 | [412](412%20Mittelschulunterricht/) | Mittelschulunterricht | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Mittelschulunterricht/412.0%20Allgemeine%20Bestimmungen/">412.0</a> Allgemeine Bestimmungen (5)<br>📂 <a href="412%20Mittelschulunterricht/412.1%20Gymnasien/">412.1</a> Gymnasien - Gymnasialstudien (4)<br>📂 <a href="412%20Mittelschulunterricht/412.2%20P%C3%A4dagogische%20Hochschule/">412.2</a> Pädagogische Hochschule (1)<br>📂 <a href="412%20Mittelschulunterricht/412.3%20Handelsdiplom/">412.3</a> Handelsdiplom (4)<br>📂 <a href="412%20Mittelschulunterricht/412.4%20Fachmittelschulausbildung/">412.4</a> Fachmittelschulausbildung (2)</details> |
 | [413](413%20Schuldienste/) | Schuldienste | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Schuldienste/413.1%20Schul-%20und%20Berufsberatung/">413.1</a> Schul- und Berufsberatung (2)<br>📂 <a href="413%20Schuldienste/413.4%20Lehrmittel/">413.4</a> Lehrmittel (1)<br>📂 <a href="413%20Schuldienste/413.5%20Schulzahnpflege/">413.5</a> Schulzahnpflege (3)</details> |
 | [414](414%20Schulbauten/) | Schulbauten | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="414%20Schulbauten/414.11%20Reglement%20%C3%BCber%20die%20Primar-%20und%20Sekundarschulbauten.md">414.11</a> Reglement über die Primar- und Sekundarschulbauten<br>📄 <a href="414%20Schulbauten/414.23%20Beschluss%20betreffend%20Beitragsleistung%20f%C3%BCr%20gedeckte%20Schwimmb%C3%A4der%2C%20die%20zur%20Verf%C3%BCgung%20der%20Schulen%E2%80%A6.md">414.23</a> Beschluss betreffend Beitragsleistung für gedeckte Schwimmbäder, die zur Verfügung der Schulen stehen</details> |
-| [415](415%20Lehrpersonal/) | Lehrpersonal | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Lehrpersonal/415.0%20Allgemeine%20Bestimmungen/">415.0</a> Allgemeine Bestimmungen (1)<br>📂 <a href="415%20Lehrpersonal/415.4%20Besoldungen/">415.4</a> Besoldungen (4)</details> |
+| [415](415%20Lehrpersonal/) | Lehrpersonal | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Lehrpersonal/415.0%20Allgemeine%20Bestimmungen/">415.0</a> Allgemeine Bestimmungen (2)<br>📂 <a href="415%20Lehrpersonal/415.4%20Besoldungen/">415.4</a> Besoldungen (4)</details> |
 | [416](416%20Schulkoordination/) | Schulkoordination | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="416%20Schulkoordination/416.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">416.1</a> Konkordat über die Schulkoordination</details> |
 | [417](417%20Sch%C3%BCleraustausch/) | Schüleraustausch | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="417%20Sch%C3%BCleraustausch/417.12%20Beschluss%20%C3%BCber%20die%20Einrichtung%20eines%20Koordinationsausschusses%20f%C3%BCr%20den%20Sch%C3%BCleraustausch.md">417.12</a> Beschluss über die Einrichtung eines Koordinationsausschusses für den Schüleraustausch<br>📄 <a href="417%20Sch%C3%BCleraustausch/417.16%20Reglement%20des%20Fonds%20der%20Sch%C3%BCleraustausche.md">417.16</a> Reglement des Fonds der Schüleraustausche</details> |
