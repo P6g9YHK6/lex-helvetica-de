@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [354.113](354.113%20Verwaltungsvereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Kanton Schaffhausen und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement bzw. die Oberzolldirektion über die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung |  | 2003-10-13 | 2003-10-13 |
 | [354.211](354.211%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Stadtrat Schaffhausen über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Schaffhausen (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
 | [354.212](354.212%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Gemeinderat von Neuhausen am Rheinfall über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Neuhausen am Rheinfall (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
 | [354.213](354.213%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Stadtrat von Stein am Rhein über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Stadtpolizei Stein am Rhein (Zusammenarbeitsvereinbarung) |  | 2002-07-01 | 2002-07-01 |
