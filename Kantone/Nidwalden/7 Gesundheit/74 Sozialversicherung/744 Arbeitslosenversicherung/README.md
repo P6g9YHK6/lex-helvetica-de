@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [744.1](744.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Arbeitslosenversicherungsverordnung%29.md) | Einführungsverordnung zur Bundesgesetzgebung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung | Arbeitslosenversicherungsverordnung | 1999-01-01 | 1999-01-01 |
 | [744.11](744.11%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonalen%20Arbeitslosenkasse%20%28Arbeitslosenkasse-Reglement%29.md) | Reglement über die Organisation der Kantonalen Arbeitslosenkasse | Arbeitslosenkasse-Reglement | 1989-03-28 | 1989-03-28 |

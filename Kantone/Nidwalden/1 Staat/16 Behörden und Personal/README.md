@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [161](161%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="161%20Allgemeine%20Bestimmungen/161.12%20Verordnung%20%C3%BCber%20Amtseid%20und%20Handgel%C3%BCbde.md">161.12</a> Verordnung über Amtseid und Handgelübde<br>📄 <a href="161%20Allgemeine%20Bestimmungen/161.13%20Landratsbeschluss%20%C3%BCber%20das%20Ruhegehalt%20von%20ehemaligen%20Mitgliedern%20des%20Regierungsrates.md">161.13</a> Landratsbeschluss über das Ruhegehalt von ehemaligen Mitgliedern des Regierungsrates<br>📄 <a href="161%20Allgemeine%20Bestimmungen/161.2%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Gemeinwesens%20und%20seiner%20Funktion%C3%A4re%20%28Haftungsgesetz%29.md">161.2</a> Gesetz über die Haftung des Gemeinwesens und seiner Funktionäre</details> |
+| [165](165%20Personal/) | Personal | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="165%20Personal/165.112%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Arbeitszeit%20%28Arbeitszeitverordnung%29.md">165.112</a> Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit<br>📄 <a href="165%20Personal/165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%29.md">165.115</a> Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen<br>📄 <a href="165%20Personal/165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md">165.116</a> Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen<br>📄 <a href="165%20Personal/165.111_Anhang%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Anhang%20-%20Kompetenzenregelung%2C%20Personalverordnung%29.md">165.111_Anhang</a> Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung)<br>📄 <a href="165%20Personal/165.113_Anhang_1%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md">165.113_Anhang_1</a> Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung)</details> |
