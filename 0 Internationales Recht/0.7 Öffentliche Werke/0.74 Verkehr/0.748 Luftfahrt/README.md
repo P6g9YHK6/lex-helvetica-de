@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [0.748.127.194.41](0.748.127.194.41%20Provisorische%20Vereinbarung%20mit%20Irland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 6. Mai 1948 zwischen der Schweiz und Irland betreffend Luftverkehrslinien |  | 1948-05-06 | 1957-11-07 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.194.49](0.748.127.194.49%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Israel%20%281952%29.md) | Abkommen vom 19. November 1952 über Luftverkehrslinien zwischen der Schweiz und Israel |  | 1955-05-13 | 1970-10-23 ([AS 1955 950](https://fedlex.data.admin.ch/eli/oc/1955/950_975_983)) |
 | [0.748.127.194.541](0.748.127.194.541%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Italien%20%281956%29.md) | Abkommen vom 4. Juni 1956 über Luftverkehrslinien zwischen der Schweiz und Italien |  | 1958-05-31 | 1958-05-31 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
+| [0.748.127.194.58](0.748.127.194.58%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 7. November 1974 zwischen der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über den regelmässigen Luftverkehr |  | 1976-05-03 | 1976-05-03 ([AS 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
 | [0.748.127.194.94](0.748.127.194.94%20Abkommen%20mit%20der%20Republik%20von%20Liberia%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20von%20Luftverkehrslinien%E2%80%A6%20%281961%29.md) | Abkommen vom 31. August 1961 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Liberia über die Errichtung und den Betrieb von Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1963-07-25 | 1963-07-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
