@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [172.220.111.1](172.220.111.1%20Verordnung%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20der%20nach%20dem%20Beamtengesetz%E2%80%A6%20%28%C3%9Cberf%C3%BChrungsverordnung%20BtG%20-%20BPG%29.md) | Verordnung vom 3. Juli 2001 über die Überführung der nach dem Beamtengesetz begründeten Dienstverhältnisse in Arbeitsverhältnisse nach dem Bundespersonalgesetz (Überführungsverordnung BtG - BPG) |  | 2001-07-01 | 2001-07-01 ([AS 2001 1846](https://fedlex.data.admin.ch/eli/oc/2001/285)) |
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2002-01-01 ([AS 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personaldaten%20in%20der%20Bundesverwaltung.md) | Verordnung vom 3. Juli 2001 über den Schutz von Personaldaten in der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
+| [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.112](172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md) | Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB) |  | 2001-01-01 | 2001-01-01 ([AS 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
