@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.631](0.946.297.631%20Handels%C3%BCbereinkunft%20mit%20der%20T%C3%BCrkei%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsübereinkunft vom 13. Dezember 1930 zwischen der Schweiz und der Türkei (mit Unterzeichnungsprotokoll) |  | 1932-05-12 | 1932-05-12 ([AS 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
+| [0.946.297.722](0.946.297.722%20Abkommen%20mit%20der%20Union%20der%20Sozialistischen%20Sowjet-Republiken%20%C3%BCber%20die%20Handelsvertretung%E2%80%A6%20%281948%29.md) | Abkommen vom 17. März 1948 zwischen der Schweizerischen Eidgenossenschaft und der Union der Sozialistischen Sowjet-Republiken über die Handelsvertretung der Union der Sozialistischen Sowjet-Republiken in der Schweiz |  | 1948-04-01 | 1948-04-01 ([AS 1948 368](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Handels%C3%BCbereinkunft%20mit%20Estland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 14. Oktober 1925 zwischen der Schweiz und Estland (mit Schlussprotokoll) |  | 1926-05-31 | 1926-05-31 ([AS 42 256](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Handelsabkommen%20mit%20der%20Orientalischen%20Republik%20Uruguay%20%28mit%20Zusatzprotokoll%29.md) | Handelsabkommen vom 4. März 1938 zwischen der Schweiz und der Orientalischen Republik Uruguay (mit Zusatzprotokoll) |  | 1941-10-21 | 1941-10-21 ([AS 57 1135](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
