@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldedienste (FDV) | FDV | 1998-01-01 | 2000-05-01 ([AS 2000 1044](https://fedlex.data.admin.ch/eli/oc/2000/165)) |
+| [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29%20%281997%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldedienste (FDV) | FDV | 1998-01-01 | - |
+| [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 31. Oktober 2001 über Fernmeldedienste (FDV) | FDV | 2001-11-15 | 2001-11-15 ([AS 2001 2759](https://fedlex.data.admin.ch/eli/oc/2001/421)) |
 | [784.101.112](784.101.112%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Kommunikationskommission%20betreffend%20das%20Fernmeldegesetz.md) | Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz |  | 1998-01-01 | 2001-11-01 ([AS 2001 2432](https://fedlex.data.admin.ch/eli/oc/2001/349)) |
 | [784.101.113](784.101.113%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md) | Verordnung des Bundesamtes für Kommunikation über Fernmeldedienste und Adressierungselemente |  | 1998-01-01 | 2001-10-01 ([AS 2001 2145](https://fedlex.data.admin.ch/eli/oc/2001/313)) |
 | [784.101.2](784.101.2%20Verordnung%20%C3%BCber%20Fernmeldeanlagen%20%28FAV%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldeanlagen (FAV) | FAV | 1998-01-01 | 2001-01-01 ([AS 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
