@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [0.974.10](0.974.10%20Abkommen%20mit%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20Ern%C3%A4hrung%20und%20Landwirtschaft%20%C3%BCber%20ihre%E2%80%A6%20%281973%29.md) | Abkommen vom 29. Oktober 1973 zwischen dem Schweizerischen Bundesrat und der Organisation der Vereinten Nationen für Ernährung und Landwirtschaft über ihre Zusammenarbeit für die Hilfegewährung an die Entwicklungsländer |  | 1973-10-29 | 1973-10-29 ([AS 1974 185](https://fedlex.data.admin.ch/eli/oc/1974/185_185_185)) |
 | [0.974.11](0.974.11%20Satzung%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20industrielle%20Entwicklung%20%281979%29.md) | Satzung der Organisation der Vereinten Nationen vom 8. April 1979  für industrielle Entwicklung (mit Anhängen) |  | 1985-06-21 | 2004-06-17 ([AS 2004 4029](https://fedlex.data.admin.ch/eli/oc/2004/587)) |
+| [0.974.12](0.974.12%20%C3%9Cbereinkommen%20von%20Tampere%20%C3%BCber%20die%20Bereitstellung%20von%20Telekommunikationsmitteln%E2%80%A6%20%281998%29.md) | Übereinkommen von Tampere vom 18. Juni 1998 über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze |  | 2005-01-08 | 2005-01-08 ([AS 2011 3839](https://fedlex.data.admin.ch/eli/oc/2011/546)) |
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.212.3](0.974.212.3%20Abkommen%20mit%20der%20Regierung%20von%20Albanien%20%C3%BCber%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%28Rahmenabkommen%29.md) | Abkommen vom 20. Februar 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Albanien über technische, finanzielle und humanitäre Zusammenarbeit (Rahmenabkommen) |  | 2001-06-28 | 2001-06-28 ([AS 2003 2661](https://fedlex.data.admin.ch/eli/oc/2003/407)) |
 | [0.974.215.6](0.974.215.6%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20die%20technische%20und%20finanzielle%E2%80%A6%20%282004%29.md) | Abkommen vom 3. April 2004 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Armenien über die technische und finanzielle Zusammenarbeit sowie die humanitäre Hilfe |  | 2004-11-25 | 2004-11-25 ([AS 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
