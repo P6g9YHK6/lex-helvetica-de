@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [165.112](165.112%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Arbeitszeit%20%28Arbeitszeitverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit | Arbeitszeitverordnung | 1999-01-01 | 1999-01-01 |
+| [165.113](165.113%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung | Entlöhnungsverordnung | 2003-01-01 | 2003-01-01 |
 | [165.114](165.114%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Aus-%2C%20Fort%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung | Weiterbildungsverordnung | 2001-01-01 | 2001-01-01 |
 | [165.115](165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen | Parkplatzbenützungsverordnung | 1999-01-01 | 1999-01-01 |
 | [165.116](165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen | Verordnung über das Vorschlagswesen | 1999-01-01 | 1999-01-01 |
