@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [71](71%20Raumplanung/) | Raumplanung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Raumplanung/711.7%20Gesetz%20%C3%BCber%20den%20Schutz%20und%20die%20Erhaltung%20der%20Mor%C3%A4nenlandschaft%20im%20Raume%20Menzingen%E2%80%93Neuheim%E2%80%A6.md">711.7</a> Gesetz über den Schutz und die Erhaltung der Moränenlandschaft im Raume Menzingen–Neuheim und Umgebung</details> |
 | [72](72%20Bauwesen/) | Bauwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Bauwesen/722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/">722</a> Gebäudeversicherung, Feuerschutz (2)</details> |
 | [73](73%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Kehrichtbeseitigung/) | Wasserrecht, Gewässerschutz, Kehrichtbeseitigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Wasserrecht%2C%20Gew%C3%A4sserschutz%2C%20Kehrichtbeseitigung/732%20Kehrichtbeseitigung/">732</a> Kehrichtbeseitigung (1)</details> |
 | [74](74%20Energie/) | Energie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Energie/741%20Elektrische%20Energie/">741</a> Elektrische Energie (2)<br>📂 <a href="74%20Energie/742%20Erd%C3%B6l/">742</a> Erdöl (2)</details> |
