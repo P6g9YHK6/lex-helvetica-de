@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.672.916.32](0.672.916.32%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281974%29.md) | Abkommen vom 30. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1974-12-04 | 1974-12-04 ([AS 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.917.25](0.672.917.25%20Notenwechsel%20mit%20der%20Belgischen%20Regierung%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%E2%80%A6%20%281959%29.md) | Notenwechsel vom 29. Juni 1959 zwischen dem Schweizerischen Bundesrat und der Belgischen Regierung betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt in der Schweiz und im Belgischen Kongo |  | 1959-06-29 | 1959-06-29 ([AS 1959 617](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Notenaustausch%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Brasilien%20betreffend%E2%80%A6%20%281956%29.md) | Notenaustausch vom 22. Juni 1956 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Brasilien betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1956-06-22 | 1956-06-22 ([AS 1956 1007](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
 | [0.672.931.42](0.672.931.42%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281973%29.md) | Abkommen vom 23. November 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1974-10-15 | 1974-10-15 ([AS 1974 1719](https://fedlex.data.admin.ch/eli/oc/1974/1719_1719_1719)) |
