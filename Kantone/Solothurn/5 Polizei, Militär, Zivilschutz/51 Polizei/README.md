@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [511](511%20Kantonspolizei/) | Kantonspolizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="511%20Kantonspolizei/511.5%20Interkantonale%20Zusammenarbeit/">511.5</a> Interkantonale Zusammenarbeit (5)</details> |
-| [512](512%20Andere%20polizeiliche%20Aufgaben/) | Andere polizeiliche Aufgaben | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.1%20Fremdenpolizei/">512.1</a> Fremdenpolizei (4)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.3%20Verkehrskontrolle/">512.3</a> Verkehrskontrolle (2)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.4%20Ruhetagspolizei/">512.4</a> Ruhetagspolizei (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.5%20Polizeitransporte/">512.5</a> Polizeitransporte (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.6%20Bestattungswesen/">512.6</a> Bestattungswesen (1)</details> |
+| [512](512%20Andere%20polizeiliche%20Aufgaben/) | Andere polizeiliche Aufgaben | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.1%20Fremdenpolizei/">512.1</a> Fremdenpolizei (4)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.3%20Verkehrskontrolle/">512.3</a> Verkehrskontrolle (3)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.4%20Ruhetagspolizei/">512.4</a> Ruhetagspolizei (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.5%20Polizeitransporte/">512.5</a> Polizeitransporte (1)<br>📂 <a href="512%20Andere%20polizeiliche%20Aufgaben/512.6%20Bestattungswesen/">512.6</a> Bestattungswesen (1)</details> |
 | [513](513%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="513%20Gewerbe-%20und%20Handelspolizei/513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/">513.6</a> Glücks- und Geschicklichkeitsspiele (2)</details> |
