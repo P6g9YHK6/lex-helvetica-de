@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.747.305.91](0.747.305.91%20Abkommen%20zur%20Schaffung%20einer%20Internationalen%20Seeschifffahrts-Organisation%20%281948%29.md) | Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen) |  | 1958-03-17 | 2003-08-27 ([AS 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.331.52](0.747.331.52%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%E2%80%A6%20%28mit%20Unterzeichnungsprotokoll%29.md) | Internationales Übereinkommen vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen (mit Unterzeichnungsprotokoll) |  | 1968-05-31 | 2005-02-10 ([AS 2005 1599](https://fedlex.data.admin.ch/eli/oc/2005/246)) |
 | [0.747.331.521](0.747.331.521%20Protokoll%20zur%20%C3%84nderung%20des%20Internationalen%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%E2%80%A6%20%281979%29.md) | Protokoll vom 21. Dezember 1979 zur Änderung des Internationalen Übereinkommens vom 10. Oktober 1957 über die Beschränkung der Haftung der Eigentümer von Seeschiffen |  | 1988-04-20 | 2005-02-10 ([AS 2005 1601](https://fedlex.data.admin.ch/eli/oc/2005/247)) |
+| [0.747.331.53](0.747.331.53%20%C3%9Cbereinkommen%20von%201976%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Haftung%20f%C3%BCr%20Seeforderungen%20%281976%29.md) | Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976 |  | 1988-04-01 | 2005-02-10 ([AS 2005 1603](https://fedlex.data.admin.ch/eli/oc/2005/248)) |
 | [0.747.341.2](0.747.341.2%20Internationales%20%C3%9Cbereinkommen%20von%201978%20%C3%BCber%20Normen%20f%C3%BCr%20die%20Ausbildung%2C%20die%20Erteilung%E2%80%A6%20%281978%29.md) | Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage) |  | 1988-03-15 | 2004-10-28 ([AS 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
 | [0.747.356.1](0.747.356.1%20Athener%20%C3%9Cbereinkommen%20von%201974%20%C3%BCber%20die%20Bef%C3%B6rderung%20von%20Reisenden%20und%20ihrem%20Gep%C3%A4ck%20auf%20See%20%281974%29.md) | Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974 |  | 1988-03-14 | 2004-09-03 ([AS 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.356.11](0.747.356.11%20Protokoll%20zum%20Athener%20%C3%9Cbereinkommen%20von%201974%20%C3%BCber%20die%20Bef%C3%B6rderung%20von%20Reisenden%20und%20ihrem%20Gep%C3%A4ck%E2%80%A6%20%281976%29.md) | Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See |  | 1989-04-30 | 2004-12-13 ([AS 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
