@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [126.515.831.1](126.515.831.1%20Regulativ%20%C3%BCber%20Obliegenheiten%20und%20Entsch%C3%A4digungen%20der%20Inspektoren%20und%20Inspektorinnen%E2%80%A6.md) | Regulativ über Obliegenheiten und Entschädigungen der Inspektoren und Inspektorinnen an den Fortbildungsschulen sowie der Bezirks- Schulkommissionen |  | 1964-04-01 | 1964-04-01 |
+| [126.515.833.3](126.515.833.3%20Entsch%C3%A4digung%20f%C3%BCr%20Zusatzstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20solothurnischen%20Berufsschulen.md) | Entschädigung für Zusatzstunden der Lehrkräfte an den solothurnischen Berufsschulen |  | 1974-01-01 | 1974-01-01 |
