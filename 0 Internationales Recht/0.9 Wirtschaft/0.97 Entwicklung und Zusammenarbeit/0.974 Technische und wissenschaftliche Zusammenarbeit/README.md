@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [0.974.216.7](0.974.216.7%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Bangladesch%20%281976%29.md) | Abkommen vom 7. April 1976 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch |  | 1976-04-07 | 1976-04-07 ([AS 1976 2384](https://fedlex.data.admin.ch/eli/oc/1976/2384_2384_2384)) |
 | [0.974.217.4](0.974.217.4%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Volksrepublik%20Benin%20%281981%29.md) | Abkommen vom 23. Januar 1981 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Benin |  | 1981-01-23 | 1981-01-23 ([AS 1981 252](https://fedlex.data.admin.ch/eli/oc/1981/252_252_252)) |
 | [0.974.218.9](0.974.218.9%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Bolivien%20%281973%29.md) | Abkommen vom 30. November 1973 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Bolivien |  | 1975-09-15 | 1975-09-15 ([AS 1975 2448](https://fedlex.data.admin.ch/eli/oc/1975/2448_2448_2448)) |
+| [0.974.219.1](0.974.219.1%20Abkommen%20mit%20dem%20Ministerrat%20von%20Bosnien%20und%20Herzegowina%20%C3%BCber%20technische%2C%20wirtschaftliche%E2%80%A6%20%282003%29.md) | Abkommen vom 28. März 2003 zwischen dem Schweizerischen Bundesrat und dem Ministerrat von Bosnien und Herzegowina über technische, wirtschaftliche und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2004-02-06 | 2004-02-06 ([AS 2005 473](https://fedlex.data.admin.ch/eli/oc/2005/54)) |
 | [0.974.219.8](0.974.219.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20F%C3%B6derativen%20Republik%E2%80%A6%20%281968%29.md) | Abkommen vom 26. April 1968 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien |  | 1969-08-26 | 1969-08-26 ([AS 1969 1077](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Abkommen%20%C3%BCber%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Obervolta%20%281978%29.md) | Abkommen vom 20. Juni/22. September 1978 über technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Obervolta |  | 1981-02-25 | 1981-02-25 ([AS 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
 | [0.974.223.4](0.974.223.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Kapverden%20%281987%29.md) | Abkommen vom 24. Februar 1987 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kapverden |  | 1987-02-24 | 1987-02-24 ([AS 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
