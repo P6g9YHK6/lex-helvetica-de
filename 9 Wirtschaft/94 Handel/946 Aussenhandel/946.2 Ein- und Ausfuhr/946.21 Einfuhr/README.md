@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [946.216](946.216%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Internationalen%20Kaffee-%C3%9Cbereinkommens%20von%202001.md) | Verordnung vom 21. September 2001 über die Durchführung des Internationalen Kaffee-Übereinkommens von 2001 |  | 2001-10-01 | 2001-10-01 ([AS 2001 3588](https://fedlex.data.admin.ch/eli/oc/2001/535)) |
+| [946.216](946.216%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Internationalen%20Kaffee-%C3%9Cbereinkommens%20von%202001.md) | Verordnung vom 21. September 2001 über die Durchführung des Internationalen Kaffee-Übereinkommens von 2001 |  | 2001-10-01 | 2003-08-01 ([AS 2003 2167](https://fedlex.data.admin.ch/eli/oc/2003/318)) |
