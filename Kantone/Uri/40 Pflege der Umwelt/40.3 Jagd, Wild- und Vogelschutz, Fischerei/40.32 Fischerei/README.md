@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [40.3215](40.3215%20Fischereireglement.md) | Fischereireglement |  | 2001-01-01 | 2001-01-01 |
 | [40.3217](40.3217%20Reglement%20%C3%BCber%20die%20Fischerei%20im%20Urnersee.md) | Reglement über die Fischerei im Urnersee |  | 1994-01-01 | 1994-01-01 |
 | [40.3231](40.3231%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
+| [40.3233](40.3233%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee |  | 2003-08-01 | 2003-08-01 |
 | [40.3235](40.3235%20Vertrag%20zwischen%20den%20Kantonen%20Uri%20und%20Glarus%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Staubecken%E2%80%A6.md) | Vertrag zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem Urnerboden |  | 1984-03-29 | 1984-03-29 |
