@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [211.53](211.53%20Regierungsbeschluss%20%C3%BCber%20die%20Bemessung%20der%20Stipendien%20und%20Studiendarlehen.md) | Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen |  | 1995-08-01 | 1995-08-01 |
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
+| [211.72](211.72%20Kantonsratsbeschluss%20%C3%BCber%20den%20Sonderkredit%20zur%20Umsetzung%20des%20Konzeptes%20Informatik-Bildungsoffensive.md) | Kantonsratsbeschluss über den Sonderkredit zur Umsetzung des Konzeptes Informatik-Bildungsoffensive |  | 2003-04-03 | 2003-04-03 |
 | [211.81](211.81%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) | Regionales Schulabkommen | 2001-08-13 | 2001-08-13 |
 | [211.82](211.82%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-08-01 | 2002-08-01 |
 | [211.9](211.9%20Schulbautenverordnung.md) | Schulbautenverordnung |  | 2003-01-01 | 2003-01-01 |

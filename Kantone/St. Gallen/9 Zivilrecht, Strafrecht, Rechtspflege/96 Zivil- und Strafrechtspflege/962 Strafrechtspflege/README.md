@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [962.92](962.92%20Grossratsbeschluss%20%C3%BCber%20die%20Erneuerung%20des%20Gutsbetriebes%20und%20den%20Neubau%20der%20Lagerhalle%E2%80%A6.md) | Grossratsbeschluss über die Erneuerung des Gutsbetriebes und den Neubau der Lagerhalle für die Werkstätten der kantonalen Strafanstalt Saxerriet |  | 1986-06-20 | 1986-06-20 |
 | [962.93](962.93%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20der%20Strafanstalt%20Saxerriet.md) | Grossratsbeschluss über Ausbau und Erneuerung der Strafanstalt Saxerriet |  | 1997-09-29 | 1997-09-29 |
 | [962.94](962.94%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20eines%20Regionalgef%C3%A4ngnisses%20mit%20Untersuchungsrichteramt%E2%80%A6.md) | Grossratsbeschluss über den Neubau eines Regionalgefängnisses mit Untersuchungsrichteramt in Altstätten |  | 1999-11-29 | 1999-11-29 |
+| [962.95](962.95%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umgestaltung%20der%20Anstalt%20Bitzi%20in%20eine%20Massnahmenanstalt.md) | Kantonsratsbeschluss über die Umgestaltung der Anstalt Bitzi in eine Massnahmenanstalt |  | 2003-04-03 | 2003-04-03 |
