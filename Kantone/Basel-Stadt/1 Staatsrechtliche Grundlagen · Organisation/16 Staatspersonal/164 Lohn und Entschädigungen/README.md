@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [164.150](164.150%20Verordnung%20%C3%BCber%20die%20Einreihung%20von%20Funktionen%20sowie%20die%20Einstufung%E2%80%A6%20%28Einreihungsverordnung%29.md) | Verordnung über die Einreihung von Funktionen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt | Einreihungsverordnung | 2001-01-01 | 2001-01-01 |
 | [164.160](164.160%20Verordnung%20%C3%BCber%20die%20Beschleunigung%20und%20die%20Verz%C3%B6gerung%20des%20Stufenaufstiegs%20gem%C3%A4ss%20%C2%A7%2010%E2%80%A6.md) | Verordnung über die Beschleunigung und die Verzögerung des Stufenaufstiegs gemäss § 10 des Lohngesetzes |  | 2000-11-19 | 2000-11-19 |
 | [164.200](164.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Anerkennungspr%C3%A4mien%E2%80%A6%20%28Anerkennungspr%C3%A4mien-Verordnung%29.md) | Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Anerkennungsprämien-Verordnung | 1999-12-09 | 1999-12-09 |
 | [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
