@@ -1,0 +1,11 @@
+# 📂 SO 128.1: Kurse
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [128.121](128.121%20Verordnung%20%C3%BCber%20Seminarkurse%20f%C3%BCr%20Angestellte%20der%20Amtschreibereien%20zur%20Vorbereitung%20auf%E2%80%A6.md) | Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung |  | 1970-02-01 | 1970-02-01 |
