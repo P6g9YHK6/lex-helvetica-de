@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
+![Erlasse: 134](https://img.shields.io/badge/Erlasse-134-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,6 @@
 | [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
 | [5](5%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (4)</details> |
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/61%20Planung%20und%20Bau/">61</a> Planung und Bau (2)<br>📂 <a href="6%20Bau/62%20Strassen/">62</a> Strassen (1)<br>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (5)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (9)</details> |
-| [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (10)<br>📂 <a href="7%20Gesundheit/72%20Umweltschutz/">72</a> Umweltschutz (1)<br>📂 <a href="7%20Gesundheit/73%20Arbeit/">73</a> Arbeit (3)<br>📂 <a href="7%20Gesundheit/74%20Sozialversicherung/">74</a> Sozialversicherung (1)<br>📂 <a href="7%20Gesundheit/76%20F%C3%BCrsorge/">76</a> Fürsorge (1)</details> |
+| [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (12)<br>📂 <a href="7%20Gesundheit/72%20Umweltschutz/">72</a> Umweltschutz (1)<br>📂 <a href="7%20Gesundheit/73%20Arbeit/">73</a> Arbeit (3)<br>📂 <a href="7%20Gesundheit/74%20Sozialversicherung/">74</a> Sozialversicherung (2)<br>📂 <a href="7%20Gesundheit/76%20F%C3%BCrsorge/">76</a> Fürsorge (1)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/82%20Landwirtschaft/">82</a> Landwirtschaft (4)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (13)<br>📂 <a href="8%20Wirtschaft/85%20Industrie%20und%20Gewerbe/">85</a> Industrie und Gewerbe (3)<br>📂 <a href="8%20Wirtschaft/86%20Handel/">86</a> Handel (3)</details> |
-| [9](9%20Polizei/) | Polizei | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (5)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (1)<br>📂 <a href="9%20Polizei/93%20Gewerbepolizei/">93</a> Gewerbepolizei (2)</details> |
+| [9](9%20Polizei/) | Polizei | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (6)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (1)<br>📂 <a href="9%20Polizei/93%20Gewerbepolizei/">93</a> Gewerbepolizei (2)</details> |
