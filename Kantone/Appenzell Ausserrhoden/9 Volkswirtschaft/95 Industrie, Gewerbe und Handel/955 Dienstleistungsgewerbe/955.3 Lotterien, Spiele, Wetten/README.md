@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [955.32](955.32%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20A.Rh.%20zur%20Interkantonalen%E2%80%A6%20%28IKV%202020%29.md) | Landsgemeindebeschluss über den Beitritt des Kantons Appenzell A.Rh. zur Interkantonalen Lotterie-Genossenschaft | IKV 2020 | 1939-04-30 | 1939-04-30 |
 | [955.321](955.321%20Verordnung%20%C3%BCber%20die%20Bewilligung%20von%20Lotterien%20und%20gewerbsm%C3%A4ssigen%20Wetten.md) | Verordnung über die Bewilligung von Lotterien und gewerbsmässigen Wetten |  | 1939-05-09 | 1939-05-09 |
 | [955.33](955.33%20Gesetz%20%C3%BCber%20das%20Spielen%20in%20%C3%B6ffentlichen%20Lokalen%20und%20das%20Lotteriewesen%20%28Spiel-%20und%20Lotteriegesetz%29.md) | Gesetz über das Spielen in öffentlichen Lokalen und das Lotteriewesen | Spiel- und Lotteriegesetz | 1982-01-01 | 1982-01-01 |
+| [955.331.1](955.331.1%20Verordnung%20des%20Regierungsrates%20zur%20Verordnung%20zum%20Spiel-%20und%20Lotteriegesetz.md) | Verordnung des Regierungsrates zur Verordnung vom 9. November 1981 zum Spiel- und Lotteriegesetz vom 26. April 1981 |  | 1984-07-31 | 1984-07-31 |
