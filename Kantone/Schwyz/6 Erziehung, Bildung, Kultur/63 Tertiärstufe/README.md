@@ -1,0 +1,11 @@
+# 📂 SZ 63: Tertiärstufe
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [631](631%20Fachhochschulen%2C%20Fachschulen/) | Fachhochschulen, Fachschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="631%20Fachhochschulen%2C%20Fachschulen/631.131%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md">631.131</a> Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule)</details> |
