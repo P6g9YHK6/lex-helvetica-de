@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.274.11](0.274.11%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281905%29.md) | Übereinkunft vom 17. Juli 1905 betreffend Zivilprozessrecht |  | 1909-04-27 | 2001-09-14 ([AS 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
+| [0.274.131](0.274.131%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Zustellung%20gerichtlicher%20und%20aussergerichtlicher%20Schriftst%C3%BCcke%20im%20Ausland%E2%80%A6%20%281965%29.md) | Übereinkommen vom 15. November 1965 über die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke im Ausland in Zivil- oder Handelssachen (mit Anhang) |  | 1995-01-01 | 2002-12-05 ([AS 2003 733](https://fedlex.data.admin.ch/eli/oc/2003/143)) |
 | [0.274.132](0.274.132%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beweisaufnahme%20im%20Ausland%20in%20Zivil-%20oder%20Handelssachen%20%281970%29.md) | Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen |  | 1995-01-01 | 2001-06-01 ([AS 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.133](0.274.133%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Zugang%20zur%20Rechtspflege%20%281980%29.md) | Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang) |  | 1995-01-01 | 2002-07-01 ([AS 2002 2822](https://fedlex.data.admin.ch/eli/oc/2002/415)) |
 | [0.274.161](0.274.161%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281968%29.md) | Europäisches Übereinkommen vom 7. Juni 1968 betreffend Auskünfte über ausländisches Recht |  | 1970-11-20 | 1992-12-15 ([AS 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
