@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [784.101.112](784.101.112%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Kommunikationskommission%20betreffend%20das%20Fernmeldegesetz.md) | Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz |  | 1998-01-01 | 2000-01-01 ([AS 1999 3588](https://fedlex.data.admin.ch/eli/oc/1999/511)) |
 | [784.101.113](784.101.113%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md) | Verordnung des Bundesamtes für Kommunikation über Fernmeldedienste und Adressierungselemente |  | 1998-01-01 | 2000-05-01 ([AS 2000 1056](https://fedlex.data.admin.ch/eli/oc/2000/166)) |
 | [784.101.2](784.101.2%20Verordnung%20%C3%BCber%20Fernmeldeanlagen%20%28FAV%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldeanlagen (FAV) | FAV | 1998-01-01 | 2000-05-01 ([AS 2000 1058](https://fedlex.data.admin.ch/eli/oc/2000/167)) |
+| [784.101.21](784.101.21%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Fernmeldeanlagen.md) | Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 1997 über Fernmeldeanlagen |  | 1998-01-01 | 2000-05-01 ([AS 2000 1077](https://fedlex.data.admin.ch/eli/oc/2000/168)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20Verwaltungsgeb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des UVEK vom 22. Dezember 1997 über Verwaltungsgebühren im Fernmeldebereich |  | 1998-01-01 | 2000-01-01 ([AS 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
