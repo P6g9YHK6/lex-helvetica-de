@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [941](941%20Geld/) | Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="941%20Geld/941.1%20Geld/">941.1</a> Geld (4)<br>📂 <a href="941%20Geld/941.2%20Mass%20und%20Gewicht/">941.2</a> Mass und Gewicht (2)<br>📂 <a href="941%20Geld/941.3%20Edelmetalle/">941.3</a> Edelmetalle (1)<br>📂 <a href="941%20Geld/941.4%20Sprengstoffe/">941.4</a> Sprengstoffe (3)</details> |
+| [941](941%20Geld/) | Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="941%20Geld/941.1%20Geld/">941.1</a> Geld (4)<br>📂 <a href="941%20Geld/941.2%20Mass%20und%20Gewicht/">941.2</a> Mass und Gewicht (3)<br>📂 <a href="941%20Geld/941.3%20Edelmetalle/">941.3</a> Edelmetalle (1)<br>📂 <a href="941%20Geld/941.4%20Sprengstoffe/">941.4</a> Sprengstoffe (3)</details> |
 | [942](942%20Preise/) | Preise | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="942%20Preise/942.2%20Preise%20und%20Gewinne/">942.2</a> Preise und Gewinne (1)</details> |
 | [943](943%20Aus%C3%BCbung%20des%20Handels/) | Ausübung des Handels | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="943%20Aus%C3%BCbung%20des%20Handels/943.1%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md">943.1</a> Bundesgesetz vom 23. März 2001 über das Gewerbe der Reisenden<br>📄 <a href="943%20Aus%C3%BCbung%20des%20Handels/943.11%20Verordnung%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden%20%28RGV%29.md">943.11</a> Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)</details> |
 | [944](944%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumentenschutz/944.0%20Bundesgesetz%20%C3%BCber%20die%20Information%20der%20Konsumentinnen%E2%80%A6%20%28Konsumenteninformationsgesetz%2C%20KIG%29.md">944.0</a> Bundesgesetz vom 5. Oktober 1990 über die Information der Konsumentinnen und Konsumenten (Konsumenteninformationsgesetz, KIG)<br>📄 <a href="944%20Konsumentenschutz/944.3%20Bundesgesetz%20%C3%BCber%20Pauschalreisen.md">944.3</a> Bundesgesetz vom 18. Juni 1993 über Pauschalreisen</details> |
