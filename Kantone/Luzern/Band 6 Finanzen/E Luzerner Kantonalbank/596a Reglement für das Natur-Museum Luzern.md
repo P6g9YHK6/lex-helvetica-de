@@ -3,189 +3,143 @@ canton: "LU"
 nr: "596a"
 title: "Reglement für das Natur-Museum Luzern"
 link: "https://www.lexfind.ch/fe/de/tol/9830"
-version_date: "2000-01-01"
+version_date: "2003-07-01"
 type: "Reglement"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Reglement für das Natur-Museum Luzern
+# Nr. 596a Reglement für das Natur-Museum Luzern *
 
-\*
-
-## vom 1 4. September 1 979
+## vom 14. September 1979 (Stand 1. Juli 2003)
 
 Der Regierungsrat des Kantons Luzern,
 
-1    sowie § 13 Absatz 1 des gestützt auf die §§ 3 Absatz 2 und 6 Absatz 1 des Kulturförderungsgesetzes vom 13. September 1994
-
-## Gebührengesetzes vom 14. September 19933 ,
-
-2
-
-auf Antrag des Erziehungsdepartementes,
+gestützt auf die §§ 3 Absatz 2 und 6 Absatz 1 des Kulturförderungsgesetzes vom 13. September 1994[^vom_14_september_1979_stand_1_juli_2003-1] sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993<sup>2</sup>, auf Antrag des Erziehungsdepartementes, *
 
 beschliesst:
 
+[^vom_14_september_1979_stand_1_juli_2003-1]: SRL Nr. 402 SRL Nr. 680 * Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses. G 1979 105 
+
 ### § 1 Aufgabe <a id="art-1"></a>
 
-<sup>1</sup> Das Natur-Museum Luzern hat als kantonale Sammlungs-, Bildungs- und Forschungsstätte die Aufgabe,
+<sup>1</sup> Das Natur-Museum Luzern hat als kantonale Sammlungs-, Bildungs- und Forschungsstätte die Aufgabe, Naturobjekte aus der Zentralschweiz und die archäologischen Funde aus dem Kanton Luzern zu sammeln, zu inventarisieren, fachgerecht zu konservieren und wissenschaftlich zu bearbeiten.
 
-## Naturobjekte aus der Zentralschweiz und die archäologischen Funde aus dem Kanton Luzern zu sammeln, zu inventarisieren, fachgerecht zu konservieren und wissenschaftlich zu bearbeiten.
-
-<sup>2</sup> Geeignete Teile dieser Sammlung werden nach wissenschaftlichen und didaktischen Gesichtspunkten
-
-## ausgewählt und der Öffentlichkeit zugänglich gemacht, sei es in einer ständigen Schau oder vorübergehend in Sonderausstellungen.
+<sup>2</sup> Geeignete Teile dieser Sammlung werden nach wissenschaftlichen und didaktischen Gesichtspunkten ausgewählt und der Öffentlichkeit zugänglich gemacht, sei es in einer ständigen Schau oder vorübergehend in Sonderausstellungen.
 
 ### § 2 Sammlungen <a id="art-2"></a>
 
-<sup>1</sup> Das Natur-Museum umfasst folgende Sammlungen:
+<sup>1</sup> Das Natur-Museum umfasst folgende Sammlungen: a. die geologisch-paläontologische Sammlung, b. die mineralogische Sammlung, c. die botanische Sammlung, d. die zoologische Sammlung, e. die archäologische Sammlung und das Archiv für luzernische Bodenfunde.
 
-a.    die geologisch-paläontologische Sammlung,
+<sup>2</sup> Das Museum unterhält auch eine Handbibliothek als Hilfsmittel für die Erschliessung und wissenschaftliche Bearbeitung der Sammlungen sowie für die Lehr- und Forschungstätigkeit am Museum. 2
 
-b.   die mineralogische Sammlung,
+### § 3 * <a id="art-3"></a>
 
-c.    die botanische Sammlung,
+Aufsicht
 
-d.   die zoologische Sammlung,
+<sup>1</sup> Das Natur-Museum wird durch das Bildungs- und Kulturdepartement<sup>3</sup> beaufsichtigt.
 
-e.    die archäologische Sammlung und das Archiv für luzernische Bodenfunde.
+### § 4 * <a id="art-4"></a>
 
-<sup>2</sup> Das Museum unterhält auch eine Handbibliothek als Hilfsmittel für die Erschliessung und wissenschaftliche
-
-## Bearbeitung der Sammlungen sowie für die Lehr- und Forschungstätigkeit am Museum.
-
-### § 3 4 Aufsicht <a id="art-3"></a>
-
-5    beaufsichtigt. Das Natur-Museum wird durch das Erziehungs- und Kulturdepartement
-
-### § 4 6 <a id="art-4"></a>
+…
 
 ### § 5 Direktor <a id="art-5"></a>
 
 <sup>1</sup> Das Museum wird vom Direktor geleitet.
 
-## Die Aufgaben des Direktors sind:
+<sup>2</sup> Die Aufgaben des Direktors sind: a. Leitung des Museums in fachlicher, administrativer und personeller Hinsicht, b. Planung und Verwirklichung von Ausstellungen sowie Organisation von Sonderausstellungen und Veranstaltungen im Museum (Kurse, Vorträge, Führungen usw.), c. Überwachung der Sammel- und Forschungstätigkeit am Museum, d. wissenschaftliche Tätigkeit, e. Erstellen des jährlichen Voranschlages und des Jahresberichtes, f. Verwaltung der Kredite und Entscheid über Anschaffungen und Ausgaben im Rahmen des bewilligten Budgets, g. Entscheid über Kauf und Verkauf, Ausleihe, Tausch und Ausscheidung von Sammelgut.
 
-a.    Leitung des Museums in fachlicher, administrativer und personeller Hinsicht,
-
-b.   Planung und Verwirklichung von Ausstellungen sowie Organisation von Sonderausstellungen und Veranstaltungen im Museum (Kurse, Vorträge, Führungen usw.),
-
-c.    Überwachung der Sammel- und Forschungstätigkeit am Museum,
-
-d.   wissenschaftliche Tätigkeit,
-
-e.    Erstellen des jährlichen Voranschlages und des Jahresberichtes,
-
-f.    Verwaltung der Kredite und Entscheid über Anschaffungen und Ausgaben im Rahmen des bewilligten Budgets,
-
-g.    Entscheid über Kauf und Verkauf, Ausleihe, Tausch und Ausscheidung von Sammelgut.
-
-<sup>3</sup> Zu grundsätzlichen Fragen des Museumskonzepts ist vorgängig die Zustimmung des Erziehungs- und
-
-## Kulturdepartementes einzuholen7.
+<sup>3</sup> Zu grundsätzlichen Fragen des Museumskonzepts ist vorgängig die Zustimmung des Bildungs- und Kulturdepartementes einzuholen. *
 
 ### § 6 Betreuer der Sammlungen <a id="art-6"></a>
 
-<sup>1</sup> Die einzelnen Sammlungen des Museums können von fachkundigen Mitarbeitern im Haupt-, Neben- oder
+<sup>1</sup> Die einzelnen Sammlungen des Museums können von fachkundigen Mitarbeitern im Haupt-, Neben- oder Ehrenamt betreut werden.
 
-## Ehrenamt betreut werden.
+<sup>2</sup> Die Betreuer sind verantwortlich für: a. Pflege, Mehrung und Inventarisierung der Sammlungen, b. wissenschaftliche Bearbeitung der Sammlungen.
 
-<sup>2</sup> Die Betreuer sind verantwortlich für:
-
-a.    Pflege, Mehrung und Inventarisierung der Sammlungen,
-
-b.   wissenschaftliche Bearbeitung der Sammlungen.
-
-<sup>3</sup> Sie stellen Anträge für grössere Anschaffungen an den Direktor, entscheiden aber im Rahmen einer vom
-
-## Direktor gesetzten Limite selber.
+<sup>3</sup> Sie stellen Anträge für grössere Anschaffungen an den Direktor, entscheiden aber im Rahmen einer vom Direktor gesetzten Limite selber.
 
 ### § 7 Archäologische Sammlung <a id="art-7"></a>
 
-<sup>1</sup> Die archäologische Sammlung und das Archiv für luzernische Bodenfunde werden vom
+<sup>1</sup> Die archäologische Sammlung und das Archiv für luzernische Bodenfunde werden vom Kantonsarchäologen betreut. 3
 
-## Kantonsarchäologen betreut.
+<sup>2</sup> Die archäologische Sammlung umfasst Bodenfunde aus dem Kanton Luzern. Sie dient zudem als zentrale Studiensammlung für die Kantonsarchäologie und nimmt grundsätzlich alle Neufunde und die bei Rettungs- und Plangrabungen der Kantonsarchäologie geborgenen Fundbestände auf (Archiv für luzernische Bodenfunde). Von diesem Grundsatz kann zugunsten der Schausammlungen regionaler und lokaler Museen abgewichen werden.
 
-<sup>2</sup> Die archäologische Sammlung umfasst Bodenfunde aus dem Kanton Luzern. Sie dient zudem als zentrale
+<sup>3</sup> … *
 
-## Studiensammlung für die Kantonsarchäologie und nimmt grundsätzlich alle Neufunde und die bei Rettungs- und Plangrabungen der Kantonsarchäologie geborgenen Fundbestände auf (Archiv für luzernische Bodenfunde). Von diesem Grundsatz kann zugunsten der Schausammlungen regionaler und lokaler Museen abgewichen werden.
+### § 8 * <a id="art-8"></a>
 
-8 Absatz 3
+Ausstellungen
 
-### § 8 9 Ausstellungen <a id="art-8"></a>
+<sup>1</sup> Die Ausstellungen sind öffentlich. Die Öffnungszeiten werden von der Direktion im Einvernehmen mit dem Bildungs- und Kulturdepartement festgelegt.
 
-Die Ausstellungen sind öffentlich. Die Öffnungszeiten werden von der Direktion im Einvernehmen mit dem Erziehungs- und Kulturdepartement festgelegt.
+### § 8a * <a id="art-8a"></a>
 
-### § 8a 10 Eintrittspreise <a id="art-8a"></a>
+Eintrittspreise
 
-## Die Eintrittspreise werden von der Direktion im Einvernehmen mit dem Erziehungs- und Kulturdepartement festgelegt.
+<sup>1</sup> Die Eintrittspreise werden von der Direktion im Einvernehmen mit dem Bildungs- und Kulturdepartement festgelegt.
 
 <sup>2</sup> Sie dürfen das ortsübliche Mittel nicht übersteigen und betragen maximal fünfzehn Franken.
 
-<sup>3</sup> Für Gruppen und spezielle Besucherkategorien kann die Direktion eine Reduktion auf die Einzel-
+<sup>3</sup> Für Gruppen und spezielle Besucherkategorien kann die Direktion eine Reduktion auf die Einzel-Eintrittspreise gewähren.
 
-## Eintrittspreise gewähren.
+<sup>4</sup> Für Mitglieder des Vereins Freunde des Natur-Museums, geführte Schulklassen aus dem Kanton Luzern und Kinder unter sechs Jahren ist der Eintritt gratis.
 
-<sup>4</sup> Für Mitglieder des Vereins Freunde des Natur-Museums, geführte Schulklassen aus dem Kanton Luzern
+### § 8b * <a id="art-8b"></a>
 
-## und Kinder unter sechs Jahren ist der Eintritt gratis.
+Weitere Gebühren
 
-### § 8b 11 Weitere Gebühren <a id="art-8b"></a>
-
-Für Ausleihen, Beratungen, die Kursraumbenützung und weitere Dienstleistungen können Gebühren bis zu fünftausend Franken erhoben werden. Diese werden von der Direktion des Natur-Museums festgesetzt.
+<sup>1</sup> Für Ausleihen, Beratungen, die Kursraumbenützung und weitere Dienstleistungen können Gebühren bis zu fünftausend Franken erhoben werden. Diese werden von der Direktion des Natur-Museums festgesetzt.
 
 ### § 9 Zusammenarbeit mit andern Institutionen <a id="art-9"></a>
 
-Das Natur-Museum pflegt in besonderem Masse den Kontakt und die Zusammenarbeit mit den Schulen des Kantons Luzern, den naturwissenschaftlichen Vereinen und Gesellschaften sowie mit dem Verein «Freunde des Natur-Museums».
+<sup>1</sup> Das Natur-Museum pflegt in besonderem Masse den Kontakt und die Zusammenarbeit mit den Schulen des Kantons Luzern, den naturwissenschaftlichen Vereinen und Gesellschaften sowie mit dem Verein «Freunde des Natur-Museums».
 
-### Art der Änderung
+### § 10 Schlussbestimmung <a id="art-10"></a>
 
-#### § 10 Schlussbestimmung <a id="art-10"></a>
+<sup>1</sup> Dieses Reglement ersetzt das Reglement für das naturhistorische Museum vom 6. Dezember 1924<sup>4</sup>. Es tritt am 1. Oktober 1979 in Kraft und ist zu veröffentlichen. 4
 
-12   . Es tritt am 1. Oktober 1979 in Dieses Reglement ersetzt das Reglement für das naturhistorische Museum vom 6. Dezember 192 4
+Änderungstabelle - nach Paragraf
 
-## Kraft und ist zu veröffentlichen.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 14.09.1979 | 01.10.1979 | Erstfassung | G 1979 105 |
+| Erlasstitel | 07.12.1993 | 01.01.1994 | geändert | G 1993 442 |
+| Ingress | 09.11.1999 | 01.01.2000 | geändert | G 1999 305 |
 
-Luzern, 14. September 1979
+### § 3 <sup>21.02.1992</sup> <sup>01.03.1992</sup> geändert <sup>G 1992 93</sup> <a id="art-3-2"></a>
 
-Im Namen des Regierungsrates
+### § 4 <sup>21.02.1992</sup> <sup>01.03.1992</sup> aufgehoben <sup>G 1992 93</sup> <a id="art-4-2"></a>
 
-Der Schultheiss: Knüsel
+| § 5 Abs. 3 | 21.02.1992 | 01.03.1992 | geändert | G 1992 93 |
+|---|---|---|---|---|
+| § 7 Abs. 3 | 09.11.1999 | 01.01.2000 | aufgehoben | G 1999 305 |
 
-Der Staatsschreiber: Schwegler * G 1979 105. Fassung des Titels gemäss Änderung vom 7. Dezember 1993, in Kraft seit dem 1. Januar 1994 (G 1993 442).
+### § 8 <sup>09.11.1999</sup> <sup>01.01.2000</sup> geändert <sup>G 1999 305</sup> <a id="art-8-2"></a>
 
-1 SRL Nr. 402
+### § 8a <sup>09.11.1999</sup> <sup>01.01.2000</sup> eingefügt <sup>G 1999 305</sup> <a id="art-8a-2"></a>
 
-2 SRL Nr. 680
+### § 8b <sup>09.11.1999</sup> <sup>01.01.2000</sup> eingefügt <sup>G 1999 305</sup> <a id="art-8b-2"></a>
 
-3 Fassung des Ingresses gemäss Änderung vom 9. November 1999, in Kraft seit dem 1. Januar 2000 (G 1999 305).
+5
 
-4 Fassung gemäss Änderung vom 21. Februar 1992, in Kraft seit dem 1. März 1992 (G 1992 93).
+Änderungstabelle - nach Beschlussdatum
 
-5 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde in den §§ 3 und 5 die Bezeichnung «Erziehungsdepartement» durch «Erziehungs- und Kulturdepartement» ersetzt.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.09.1979 | 01.10.1979 | Erlass | Erstfassung | G 1979 105 |
+| 21.02.1992 | 01.03.1992 | § 3 | geändert | G 1992 93 |
+| 21.02.1992 | 01.03.1992 | § 4 | aufgehoben | G 1992 93 |
+| 21.02.1992 | 01.03.1992 | § 5 Abs. 3 | geändert | G 1992 93 |
+| 07.12.1993 | 01.01.1994 | Erlasstitel | geändert | G 1993 442 |
+| 09.11.1999 | 01.01.2000 | Ingress | geändert | G 1999 305 |
+| 09.11.1999 | 01.01.2000 | § 7 Abs. 3 | aufgehoben | G 1999 305 |
+| 09.11.1999 | 01.01.2000 | § 8 | geändert | G 1999 305 |
+| 09.11.1999 | 01.01.2000 | § 8a | eingefügt | G 1999 305 |
+| 09.11.1999 | 01.01.2000 | § 8b | eingefügt | G 1999 305 |
 
-6 Aufgehoben durch Änderung vom 21. Februar 1992, in Kraft seit dem 1. März 1992 (G 1992 93).
+Departementsbezeichnung in den §§ 3, 5, 8 und 8a gemäss Änderung des Organisationsgesetzes
 
-7 Fassung gemäss Änderung vom 21. Februar 1992, in Kraft seit dem 1. März 1992 (G 1992 93).
+vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-8 Aufgehoben durch Änderung vom 9. November 1999, in Kraft seit dem 1. Januar 2000 (G 1999 305).
-
-9 Fassung gemäss Änderung vom 9. November 1999, in Kraft seit dem 1. Januar 2000 (G 1999 305).
-
-10 Eingefügt durch Änderung vom 9. November 1999, in Kraft seit dem 1. Januar 2000 (G 1999 305).
-
-11 Eingefügt durch Änderung vom 9. November 1999, in Kraft seit dem 1. Januar 2000 (G 1999 305).
-
-12 Dieses Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung
-
-publiziert. Tabelle der Änderungen des Reglements für das Natur–Museum Luzern vom 14. September 1979 (G 1979 105)
-
-| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen |  | |
-|---|---|---|---|---|---|---|
-| Änderung |  | Jahrgang Seite | Jahrgang Seite |  |  |
-| 1.  Änderung | 21. 2. 92 | K 1992 468 | G 1992 93 | § 4 | aufgehoben |
-| §§ 3, 5, 8 | geändert |
-| 2. | Änderung | 7. 12. 93 | — | G 1993 442 | Titel, Ingress, § 8 | geändert |
-| 3. | Änderung | 9. 11. 99 | — | G 1999 305 | Ingress, §§ 7, 8 | geändert |
-| §§ 8a, 8b | eingefügt |
+Dieses Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
