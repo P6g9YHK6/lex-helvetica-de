@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [730.11](730.11%20Verordnung%20%C3%BCber%20die%20Energieplanung%20und%20die%20F%C3%B6rderung%20von%20Pilotprojekten%20%28Energieverordnung%29.md) | Verordnung über die Energieplanung und die Förderung von Pilotprojekten | Energieverordnung | 2003-10-01 | 2003-10-01 |
 | [730.22](730.22%20Energiegesetz%20des%20Bundes%20%28Vollzugsregelung%29.md) | Energiegesetz des Bundes (Vollzugsregelung) |  | 1999-02-03 | 1999-02-03 |
