@@ -1,0 +1,11 @@
+# 📂 SZ 25: Strafvollzug
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [250.210](250.210%20Kantonsratsbeschluss%20betreffend%20den%20Abschluss%20eines%20Konkordats%20der%20Kantone%20Uri%2C%20Schwyz%2C%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Abschluss eines Konkordats der Kantone Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug, Bern, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau (Region Nordwest- und Innerschweiz) über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz |  | 1959-11-04 | 1959-11-04 |
