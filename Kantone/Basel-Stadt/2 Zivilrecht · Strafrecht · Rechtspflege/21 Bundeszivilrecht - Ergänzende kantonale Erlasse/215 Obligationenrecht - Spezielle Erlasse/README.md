@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [215.210](215.210%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20und%20zur%20Bundesverordnung%20zum%20Konsumkreditgesetz.md) | Verordnung zum Bundesgesetz über den Konsumkredit und zur Bundesverordnung zum Konsumkreditgesetz |  | 2004-01-01 | 2004-01-01 |
 | [215.400](215.400%20Gesetz%20%C3%BCber%20die%20Staatliche%20Schlichtungsstelle%20f%C3%BCr%20Mietstreitigkeiten%20%28Schlichtungsstellengesetz%29.md) | Gesetz über die Staatliche Schlichtungsstelle für Mietstreitigkeiten | Schlichtungsstellengesetz | 1995-06-01 | 1995-06-01 |
+| [215.500](215.500%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md) | Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht |  | 2004-11-14 | 2004-11-14 |
 | [215.600](215.600%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitsverh%C3%A4ltnisse%20im%20Kanton%20Basel-Stadt%20%28NAV%20LW%29.md) | Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt | NAV LW | 1998-01-01 | 1998-01-01 |
 | [215.700](215.700%20Normalarbeitsvertrag%20f%C3%BCr%20Hauspersonal%20im%20Kanton%20Basel-Stadt%20%28NAV%20Haushalt%20BS%29.md) | Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt | NAV Haushalt BS | 1998-01-01 | 1998-01-01 |
