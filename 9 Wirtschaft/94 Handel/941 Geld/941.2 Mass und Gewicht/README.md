@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [941.221.1](941.221.1%20Wiegeger%C3%A4teverordnung.md) | Wiegegeräteverordnung vom 15. August 1986 |  | 1987-01-01 | 2002-06-01 ([AS 2002 2136](https://fedlex.data.admin.ch/eli/oc/2002/319)) |
+| [941.298.2](941.298.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Metrologie%20%28GebV-METAS%29.md) | Verordnung vom 6. November 2002 über die Gebühren des Bundesamtes für Metrologie (GebV-METAS) | GebV-METAS | 2003-01-01 | 2003-01-01 ([AS 2002 4342](https://fedlex.data.admin.ch/eli/oc/2002/706)) |
 | [941.299.1](941.299.1%20Sommerzeitverordnung.md) | Sommerzeitverordnung vom 24. September 1984 |  | 1985-01-01 | 2001-11-01 ([AS 2001 2435](https://fedlex.data.admin.ch/eli/oc/2001/351)) |
