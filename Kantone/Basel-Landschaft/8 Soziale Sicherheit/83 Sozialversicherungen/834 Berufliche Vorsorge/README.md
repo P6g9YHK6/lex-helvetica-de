@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [834](834%20Gesetz%20%C3%BCber%20die%20Staatsgarantie%20f%C3%BCr%20die%20Basellandschaftliche%20Pensionskasse%20%28Pensionskassengesetz%29.md) | Gesetz über die Staatsgarantie für die Basellandschaftliche Pensionskasse | Pensionskassengesetz | 2004-03-01 | 2004-03-01 |
 | [834.21](834.21%20Verordnung%20%C3%BCber%20die%20Risikoversicherung.md) | Verordnung über die Risikoversicherung |  | 1990-01-01 | 1990-01-01 |
 | [834.22](834.22%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Beamtenversicherungskasse%20bei%20unbezahltem%20Urlaub.md) | Verordnung über Beiträge an die Beamtenversicherungskasse bei unbezahltem Urlaub |  | 1990-01-01 | 1990-01-01 |
 | [834.24](834.24%20Verordnung%20%C3%BCber%20den%20Teuerungsausgleich%20auf%20BVK-Renten.md) | Verordnung über den Teuerungsausgleich auf BVK-Renten |  | 1997-01-01 | 1997-01-01 |
