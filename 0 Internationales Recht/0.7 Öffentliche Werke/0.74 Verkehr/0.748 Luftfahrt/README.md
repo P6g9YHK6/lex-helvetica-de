@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [0.748.127.194.541](0.748.127.194.541%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Italien%20%281956%29.md) | Abkommen vom 4. Juni 1956 über Luftverkehrslinien zwischen der Schweiz und Italien |  | 1958-05-31 | 1958-05-31 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.194.542](0.748.127.194.542%20Abkommen%20mit%20der%20Republik%20Italien%20%C3%BCber%20gewisse%20Luftverkehrslinien%20des%20Nicht-Linienverkehrs%20%281986%29.md) | Abkommen vom 27. Oktober 1986 zwischen der Schweizerischen Eidgenossenschaft und der Republik Italien über gewisse Luftverkehrslinien des Nicht-Linienverkehrs |  | 1990-03-23 | 1990-03-23 ([AS 1991 234](https://fedlex.data.admin.ch/eli/oc/1991/234_234_234)) |
 | [0.748.127.194.58](0.748.127.194.58%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 7. November 1974 zwischen der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über den regelmässigen Luftverkehr |  | 1976-05-03 | 1976-05-03 ([AS 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
+| [0.748.127.194.70](0.748.127.194.70%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kasachstan%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 5. August 1993 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan über den Luftlinienverkehr (mit Anhang) |  | 1997-08-12 | 1997-08-12 ([AS 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
 | [0.748.127.194.87](0.748.127.194.87%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 21. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über den Luftlinienverkehr (mit Anhang) |  | 1997-04-16 | 1997-04-16 ([AS 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.94](0.748.127.194.94%20Abkommen%20mit%20der%20Republik%20von%20Liberia%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20von%20Luftverkehrslinien%E2%80%A6%20%281961%29.md) | Abkommen vom 31. August 1961 zwischen der Schweizerischen Eidgenossenschaft und der Republik von Liberia über die Errichtung und den Betrieb von Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus |  | 1963-07-25 | 1963-07-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
