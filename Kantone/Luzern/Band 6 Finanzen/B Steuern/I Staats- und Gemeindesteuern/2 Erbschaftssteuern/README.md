@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [813](813%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Berufes%20einer%20Dentalhygienikerin.md) | Verordnung über die Ausübung des Berufes einer Dentalhygienikerin |  | 1971-03-30 | 1971-03-30 |
 | [815](815%20Konkordat%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Solothurn%20betreffend%20die%20Errichtung%E2%80%A6.md) | Konkordat zwischen dem Kanton Luzern und dem Kanton Solothurn betreffend die Errichtung und den Betrieb einer Schule für Wochenpflege, Säuglings- und Kinderkrankenpflege am Kinderspital Luzern |  | 1970-07-16 | 1970-07-16 |
 | [933](933%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-19 |
+| [815a](815a%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%20%C3%BCber%20den%20Betrieb%20einer%20Schule%20f%C3%BCr%20praktische%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1983-05-26 | 1983-05-26 |
