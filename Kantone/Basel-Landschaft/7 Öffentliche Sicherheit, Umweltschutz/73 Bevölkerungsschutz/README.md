@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [731.11](731.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20im%20Kanton%E2%80%A6%20%28Vo%20BSG%20BL%29.md) | Verordnung zum Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Basel-Landschaft | Vo BSG BL | 2004-09-01 | 2004-09-01 |
 | [731.13](731.13%20Verordnung%20%C3%BCber%20das%20nebenamtliche%20Instruktionspersonal%20in%20der%20Zivilschutz-Ausbildung%20des%20Kantons%E2%80%A6.md) | Verordnung über das nebenamtliche Instruktionspersonal in der Zivilschutz-Ausbildung des Kantons Basel-Landschaft |  | 2001-01-01 | 2001-01-01 |
