@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20%C3%96ffentliche%20Bauten/">721</a> Öffentliche Bauten (1)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/724%20Wasserbau/">724</a> Wasserbau. Wasserwirtschaft (7)</details> |
+| [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20%C3%96ffentliche%20Bauten/">721</a> Öffentliche Bauten (2)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/724%20Wasserbau/">724</a> Wasserbau. Wasserwirtschaft (7)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Elektrizit%C3%A4tsversorgung/">732</a> Elektrizitätsversorgung (1)</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (2)</details> |
 | [78](78%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="78%20Enteignung/782%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20betreffend%20die%20Enteignung.md">782</a> Beschluss des Regierungsrates über den Vollzug des Bundesgesetzes betreffend die Enteignung vom 20. Juni 1930</details> |
