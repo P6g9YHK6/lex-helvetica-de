@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [923.31](923.31%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Fischerei%20im%20Bodensee-Obersee.md) | Verordnung des Regierungsrates über die Fischerei im Bodensee-Obersee |  | 2003-05-05 | 2003-05-05 |
 | [923.41](923.41%20Verordnung%20des%20Regierungsrates%20zur%20Unterseefischereiordnung.md) | Verordnung des Regierungsrates zur Unterseefischereiordnung |  | 2002-11-19 | 2002-11-19 |
 | [923.421](923.421%20Verf%C3%BCgung%20des%20Departementes%20f%C3%BCr%20Justiz%20und%20Sicherheit%20%C3%BCber%20die%20Verpachtung%E2%80%A6.md) | Verfügung des Departementes für Justiz und Sicherheit über die Verpachtung der Gemeindefischereirechte |  | 2001-09-29 | 2001-09-29 |
+| [923.711](923.711%20Verf%C3%BCgung%20des%20Departementes%20f%C3%BCr%20Justiz%20und%20Sicherheit%20betreffend%20Anerkennung%20gleichwertiger%E2%80%A6.md) | Verfügung des Departementes für Justiz und Sicherheit betreffend Anerkennung gleichwertiger Sportfischerprüfungen der Schweiz und des Auslandes |  | 2004-06-12 | 2004-06-12 |
