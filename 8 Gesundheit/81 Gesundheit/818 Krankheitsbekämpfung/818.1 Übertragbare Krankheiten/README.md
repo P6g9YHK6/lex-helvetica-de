@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [818.101](818.101%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Epidemiengesetz%2C%20EpG%29.md) | Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) | EpG | 1974-07-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [818.141.11](818.141.11%20Verordnung%20%C3%BCber%20Arzt-%20und%20Labormeldungen.md) | Verordnung über Arzt- und Labormeldungen |  | 1999-03-01 | 2001-02-01 ([AS 2001 285](https://fedlex.data.admin.ch/eli/oc/2001/58)) |
