@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [366](366%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Appenzell%20A.%20Rh.%20und%20der%20Standeskommission%20des%20Kantons%E2%80%A6.md) | Vertrag zwischen der Regierung des Kantons Appenzell A. Rh. und der Standeskommission des Kantons Appenzell I. Rh. betreffend Unterbringung von Strafgefangenen und Zwangsarbeitern |  | 1895-11-23 | 1895-11-23 |
 | [368](368%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20administrativ%E2%80%A6.md) | Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der administrativ internierten Männer des Kantons Appenzell I. Rh. in der Arbeitsanstalt St. Johannsen |  | 1925-01-01 | 1925-01-01 |
 | [369](369%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20Gefangenen%E2%80%A6.md) | Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der Gefangenen des Kantons Appenzell I. Rh. in der Strafanstalt Witzwil |  | 1925-01-01 | 1925-01-01 |
+| [370](370%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Appenzell%20I.%20Rh.%20einerseits%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md) | Vertrag zwischen der Regierung des Kantons Appenzell I. Rh. einerseits und der Regierung des Kantons Freiburg anderseits betreffend Unterbringung von administrativ Versorgten in den freiburgischen Anstalten Bellechasse |  | 1932-09-01 | 1932-09-01 |
