@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.461](415.461%20Organisationsreglement%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28OrgR%20MNF%29.md) | Organisationsreglement der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | OrgR MNF | 2003-09-01 | 2003-09-01 |
 | [415.463](415.463%20Promotionsordnung%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%E2%80%A6%20%28Promotionsverordnung%29.md) | Promotionsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | Promotionsverordnung | 2002-10-01 | 2002-10-01 |
 | [415.464](415.464%20Pr%C3%BCfungsordnung%20f%C3%BCr%20das%20Diplom%20an%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.466](415.466%20Habilitationsordnung%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6%20%28HabilO%20MNF%29.md) | Habilitationsordnung der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich | HabilO MNF | 2003-01-01 | 2003-01-01 |
