@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.142.111.361](0.142.111.361%20Niederlassungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20und%20dem%20Deutschen%20Reich%20%281909%29.md) | Niederlassungsvertrag vom 13. November 1909 zwischen der Schweizerischen  Eidgenossenschaft und dem Deutschen Reich |  | 1911-10-01 | 1911-10-01 ([AS 27 681](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
+| [0.142.111.363](0.142.111.363%20Vertrag%20mit%20dem%20Deutschen%20Reiche%20betreffend%20Regelung%20von%20Rechtsverh%C3%A4ltnissen%20der%20beiderseitigen%E2%80%A6%20%281910%29.md) | Vertrag vom 31. Oktober 1910 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reiche betreffend Regelung von Rechtsverhältnissen der beiderseitigen Staatsangehörigen im Gebiete des andern vertragschliessenden Teils |  | 1911-10-01 | 1911-10-01 ([AS 27 692](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
 | [0.142.111.631.7](0.142.111.631.7%20Erkl%C3%A4rung%20mit%20%C3%96sterreich-Ungarn%20betreffend%20die%20Wieder%C3%BCbernahme%20ehemaliger%20Staatsangeh%C3%B6riger%20%281887%29.md) | Erklärung vom 21./28. Oktober 1887 zwischen der Schweiz und Österreich-Ungarn betreffend die Wiederübernahme ehemaliger Staatsangehöriger |  | 1887-10-28 | 1887-10-28 ([AS 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.631.8](0.142.111.631.8%20Erkl%C3%A4rung%20mit%20%C3%96sterreich%20betreffend%20das%20gegenseitige%20R%C3%BCckschubsrecht%20auf%20der%20Bahnlinie%20St.%E2%80%A6%20%281911%29.md) | Erklärung vom 15. März 1911 zwischen der Schweiz und Österreich betreffend das gegenseitige Rückschubsrecht auf der Bahnlinie St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([AS 27 135](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Niederlassungsvertrag%20mit%20Belgien%20%281887%29.md) | Niederlassungsvertrag vom 4. Juni 1887 zwischen der Schweiz und Belgien |  | 1888-06-07 | 1888-06-07 ([AS 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
