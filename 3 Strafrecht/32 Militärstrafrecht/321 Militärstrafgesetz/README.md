@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [321.0](321.0%20Milit%C3%A4rstrafgesetz%20%28MStG%29.md) | Militärstrafgesetz vom 13. Juni 1927 (MStG) | MStG | 1928-01-01 | 2002-07-01 ([AS 2002 1491](https://fedlex.data.admin.ch/eli/oc/2002/236)) |
+| [321.0](321.0%20Milit%C3%A4rstrafgesetz%20%28MStG%29.md) | Militärstrafgesetz vom 13. Juni 1927 (MStG) | MStG | 1928-01-01 | 2002-10-01 ([AS 2002 2986](https://fedlex.data.admin.ch/eli/oc/2002/428)) |
