@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.111](414.111%20Gesetz%20%C3%BCber%20die%20Kantonsschule%20Solothurn.md) | Gesetz über die Kantonsschule Solothurn |  | 2005-01-01 | 2005-01-01 |
 | [414.112](414.112%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonsschule%20Solothurn.md) | Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn |  | 2002-08-01 | 2002-08-01 |
 | [414.113](414.113%20Mittelschulverordnung.md) | Mittelschulverordnung |  | 2002-08-01 | 2002-08-01 |
 | [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1989-08-01 |
