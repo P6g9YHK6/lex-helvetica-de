@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [IX](IX%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20Volkswirtschaft/IX%20B%20Handel%2C%20Gewerbe%2C%20Industrie/">IX B</a> Handel, Gewerbe, Industrie (5)<br>📂 <a href="IX%20Volkswirtschaft/IX%20D%20Landwirtschaft/">IX D</a> Landwirtschaft (2)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (1)<br>📂 <a href="VI%20Finanzen/VI%20D%20Steuerabkommen/">VI D</a> Steuerabkommen (2)<br>📂 <a href="VI%20Finanzen/VI%20E%20Regalien/">VI E</a> Regalien (1)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
 | [VII](VII%20Raumplanung/) | Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20Raumplanung/VII%20B%20Bauwesen/">VII B</a> Bauwesen (5)<br>📂 <a href="VII%20Raumplanung/VII%20C%20%C3%96ffentliche%20Werke/">VII C</a> Öffentliche Werke (3)<br>📂 <a href="VII%20Raumplanung/VII%20D%20Verkehr/">VII D</a> Verkehr (4)</details> |
-| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (2)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (1)</details> |
+| [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (3)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (1)</details> |
