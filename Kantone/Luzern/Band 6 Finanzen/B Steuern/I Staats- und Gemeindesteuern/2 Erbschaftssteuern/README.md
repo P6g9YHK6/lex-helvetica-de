@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2002-01-01 |
-| [631](631%20Verordnung%20%C3%BCber%20die%20Vollziehung%20des%20Gesetzes%20betreffend%20die%20Erbschaftssteuern.md) | Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern |  | 2001-01-01 | 2001-01-01 |
+| [631](631%20Verordnung%20%C3%BCber%20die%20Vollziehung%20des%20Gesetzes%20betreffend%20die%20Erbschaftssteuern.md) | Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern |  | 2001-01-01 | 2003-07-01 |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 1910-01-01 |
 | [811](811%20Reglement%20%C3%BCber%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20f%C3%BCr%20Pflegeassistenz%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Prüfungen und Promotion an der Schule für Pflegeassistenz am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
 | [813](813%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Berufes%20einer%20Dentalhygienikerin.md) | Verordnung über die Ausübung des Berufes einer Dentalhygienikerin |  | 1971-03-30 | 1995-07-01 |
