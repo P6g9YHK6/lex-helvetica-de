@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [811.011](811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen | Patientenrechtsverordnung, PatV | 2003-01-01 | 2003-01-01 |
 | [811.06](811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md) | Verordnung über Sterbehilfe und Todesfeststellung |  | 1997-09-01 | 1997-09-01 |
