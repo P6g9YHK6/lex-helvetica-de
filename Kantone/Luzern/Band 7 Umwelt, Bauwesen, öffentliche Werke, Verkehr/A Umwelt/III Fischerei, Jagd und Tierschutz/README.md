@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [172](172%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchs%2C%20B%C3%BCron%20und%20Gettnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Buchs, Büron und Gettnau mit ihrer Einwohnergemeinde |  | 1980-03-03 | 1980-03-03 |
 | [173](173%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfaffnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfaffnau mit ihrer Einwohnergemeinde |  | 1984-11-27 | 1984-11-27 |
 | [174](174%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Menznau%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Menznau mit ihrer Einwohnergemeinde |  | 1985-05-21 | 1985-05-21 |
+| [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
 | [171a](171a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfeffikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfeffikon mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
 | [172a](172a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ohmstal%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ohmstal mit ihrer Einwohnergemeinde |  | 1989-05-23 | 1989-05-23 |
 | [173a](173a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Altishofen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Altishofen mit ihrer Einwohnergemeinde |  | 1986-06-24 | 1986-06-24 |
