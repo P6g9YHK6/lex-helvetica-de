@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.211](747.224.211%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Schifffahrtspolizeiverordnung%20Basel-Rheinfelden.md) | Verordnung vom 2. April 1998 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden |  | 1998-07-01 | 2000-01-01 ([AS 1999 1570](https://fedlex.data.admin.ch/eli/oc/1999/236)) |
+| [747.224.211](747.224.211%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Schifffahrtspolizeiverordnung%20Basel-Rheinfelden.md) | Verordnung vom 2. April 1998 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden |  | 1998-07-01 | 2001-01-01 ([AS 2000 3008](https://fedlex.data.admin.ch/eli/oc/2000/544)) |
 | [747.224.25](747.224.25%20Bundesratsbeschluss%20%C3%BCber%20Ausnahmen%20vom%20Postregal.md) | Bundesratsbeschluss vom 29. April 1960 über Ausnahmen vom Postregal |  | 1960-05-15 | 1960-05-15 ([AS 1960 437](https://fedlex.data.admin.ch/eli/oc/1960/437_469_455)) |
