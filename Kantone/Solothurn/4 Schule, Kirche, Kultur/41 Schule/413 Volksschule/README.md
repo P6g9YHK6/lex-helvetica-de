@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.125.1](413.125.1%20Lehrmittel%2C%20die%20unentgeltlich%20ins%20Eigentum%20des%20Sch%C3%BClers%20%C3%BCbergehen.md) | Lehrmittel, die unentgeltlich ins Eigentum des Schülers übergehen |  | 1971-12-17 | 1971-12-17 |
 | [413.15](413.15%20Ausbau%20des%20kinderpsychiatrischen%20und%20schulpsychologischen%20Dienstes%20des%20Kantons%20Solothurn.md) | Ausbau des kinderpsychiatrischen und schulpsychologischen Dienstes des Kantons Solothurn |  | 1970-01-01 | 1970-01-01 |
