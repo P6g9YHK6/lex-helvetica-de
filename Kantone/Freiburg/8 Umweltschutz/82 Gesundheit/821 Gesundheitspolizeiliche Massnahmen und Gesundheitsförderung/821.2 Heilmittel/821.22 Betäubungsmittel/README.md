@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [821.22.11](821.22.11%20Verordnung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md) | Verordnung über die Betäubungsmittel |  | 1979-03-16 | 1979-03-16 |
+| [821.22.11](821.22.11%20Verordnung%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel.md) | Verordnung über die Betäubungsmittel |  | 1979-03-16 | 1981-01-01 |
