@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [439.181.8](439.181.8%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
 | [439.181.9](439.181.9%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend den Beitritt des Kantons Bern zur interkantonalen Vereinbarung vom 24.September 1998 über den Ausbildungslehrgang für französisch- sprachige Schulleiterinnen und Schulleiter |  | 1999-03-24 | 1999-03-24 |
 | [439.182.1](439.182.1%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen | Anerkennungsverordnung Ausland, AVO Ausland | 1998-01-01 | 1998-01-01 |
+| [439.182.2](439.182.2%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1999-05-20 | 1999-05-20 |
 | [439.19](439.19%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ecole%E2%80%A6%20%28ERP%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung über die Ecole romande de psychomotricité (ERP) |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-01-01 | 1998-01-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
