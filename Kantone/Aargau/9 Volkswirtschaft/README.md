@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [93](93%20Wald/) | Wald – Jagd – Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Wald/933%20Jagd/">933</a> Jagd (1)<br>📂 <a href="93%20Wald/935%20Fischerei/">935</a> Fischerei (2)</details> |
 | [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (1)</details> |
 | [96](96%20Industrie/) | Industrie – Handel – Dienstleistungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Industrie/961%20Allgemeines/">961</a> Allgemeines (2)</details> |
-| [99](99%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (1)</details> |
+| [99](99%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="99%20Verkehr/995%20%C3%96ffentlicher%20Verkehr/">995</a> Öffentlicher Verkehr (2)</details> |
