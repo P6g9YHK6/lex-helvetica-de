@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [234.23](234.23%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md) | Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1974-07-01 | 1974-08-19 |
 | [234.231](234.231%20Dienst-%20und%20Besoldungsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20die%20Angestellten%E2%80%A6%20%28Ingenieurschule%29.md) | Dienst- und Besoldungsordnung für den Lehrkörper und die Angestellten des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1991-01-01 | 1991-01-01 |
 | [234.25](234.25%20Reglement%20%C3%BCber%20die%20Finanzkontrolle%20des%20Interkantonalen%20Technikums%20Rapperswil%20%28Ingenieurschule%29.md) | Reglement über die Finanzkontrolle des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1973-07-01 | 1973-07-01 |
+| [234.50](234.50%20Grossratsbeschluss%20%C3%BCber%20die%20interstaatliche%20Tr%C3%A4gerschaft%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über die interstaatliche Trägerschaft der Höheren Wirtschafts- und Verwaltungsschule St.Gallen |  | 1994-11-30 | 1994-11-30 |
