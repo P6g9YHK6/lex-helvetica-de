@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [AG](Aargau/) | Aargau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (1)</details> |
+| [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (1)</details> |
 | [FR](Freiburg/) | Freiburg | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (1)</details> |
 | [GL](Glarus/) | Glarus | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Glarus/IV%20Kirche/">IV</a> Kirche – Schule – Kultur (1)<br>📂 <a href="Glarus/VI%20Finanzen/">VI</a> Finanzen – Regalien (1)</details> |
 | [NW](Nidwalden/) | Nidwalden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (1)</details> |
