@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [AG](Aargau/) | Aargau | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (4)</details> |
 | [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (7)</details> |
-| [BS](Basel-Stadt/) | Basel-Stadt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Stadt/1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/">1</a> Staatsrechtliche Grundlagen · Organisation (2)<br>📂 <a href="Basel-Stadt/2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/">2</a> Zivilrecht · Strafrecht · Rechtspflege (2)<br>📂 <a href="Basel-Stadt/7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/">7</a> Raum- und Bauordnung · Energie · Umweltschutz (1)</details> |
+| [BS](Basel-Stadt/) | Basel-Stadt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Stadt/1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/">1</a> Staatsrechtliche Grundlagen · Organisation (2)<br>📂 <a href="Basel-Stadt/2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/">2</a> Zivilrecht · Strafrecht · Rechtspflege (2)<br>📂 <a href="Basel-Stadt/7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/">7</a> Raum- und Bauordnung · Energie · Umweltschutz (1)<br>📂 <a href="Basel-Stadt/9%20Wirtschaft%20und%20Verkehr/">9</a> Wirtschaft und Verkehr (1)</details> |
 | [BE](Bern/) | Bern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Bern/2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilrechtspflege, Vollstreckung (1)<br>📂 <a href="Bern/4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/">4</a> Kirche, Kultur, Ausbildung und Wissenschaft (4)</details> |
 | [FR](Freiburg/) | Freiburg | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/1%20Staat/">1</a> Staat - Volk - Behörden (4)<br>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (4)<br>📂 <a href="Freiburg/9%20Wirtschaft/">9</a> Wirtschaft (1)</details> |
 | [GL](Glarus/) | Glarus | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Glarus/I%20Verfassung%20und%20Rechte%20des%20Volkes/">I</a> Verfassung und Rechte des Volkes (1)<br>📂 <a href="Glarus/IV%20Kirche/">IV</a> Kirche – Schule – Kultur (1)<br>📂 <a href="Glarus/VI%20Finanzen/">VI</a> Finanzen – Regalien (1)</details> |
