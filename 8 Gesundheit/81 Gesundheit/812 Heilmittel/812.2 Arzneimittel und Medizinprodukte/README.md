@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [812.21](812.21%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte%20%28Heilmittelgesetz%2C%20HMG%29.md) | Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) | HMG | 2002-01-01 | 2002-01-01 ([AS 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [812.21](812.21%20Bundesgesetz%20%C3%BCber%20Arzneimittel%20und%20Medizinprodukte%20%28Heilmittelgesetz%2C%20HMG%29.md) | Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) | HMG | 2002-01-01 | 2004-02-01 ([AS 2004 297](https://fedlex.data.admin.ch/eli/oc/2004/13)) |
 | [812.211](812.211%20Verordnung%20%C3%BCber%20die%20Pharmakop%C3%B6e%20%28Pharmakop%C3%B6everordnung%2C%20PhaV%29.md) | Verordnung vom 17. Oktober 2001 über die Pharmakopöe (Pharmakopöeverordnung, PhaV) | PhaV | 2002-01-01 | 2002-01-01 ([AS 2001 3005](https://fedlex.data.admin.ch/eli/oc/2001/442)) |
 | [812.212.1](812.212.1%20Verordnung%20%C3%BCber%20die%20Bewilligungen%20im%20Arzneimittelbereich%20%28Arzneimittel-Bewilligungsverordnung%2C%20AMBV%29.md) | Verordnung vom 17. Oktober 2001 über die Bewilligungen im Arzneimittelbereich (Arzneimittel-Bewilligungsverordnung, AMBV) | AMBV | 2002-01-01 | 2002-01-01 ([AS 2001 3399](https://fedlex.data.admin.ch/eli/oc/2001/515)) |
 | [812.212.21](812.212.21%20Verordnung%20%C3%BCber%20die%20Arzneimittel%20%28Arzneimittelverordnung%2C%20VAM%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM) | VAM | 2002-01-01 | 2004-01-01 ([AS 2003 4793](https://fedlex.data.admin.ch/eli/oc/2003/703)) |
