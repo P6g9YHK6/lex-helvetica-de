@@ -2,13 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [841.1](841.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Jagd%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Einführungsgesetz zur Bundesgesetzgebung über Jagd und Vogelschutz | Jagdgesetz | 1972-04-30 | 1972-04-30 |
+| [841.113](841.113%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20Jagdwaffen.md) | Reglement über die Kontrolle der Jagdwaffen |  | 1993-04-05 | 1993-04-05 |
+| [841.114](841.114%20Reglement%20%C3%BCber%20die%20Abschusskontrolle%20und%20die%20Abschussstatistik.md) | Reglement über die Abschusskontrolle und die Abschussstatistik |  | 1993-04-05 | 1993-04-05 |
+| [841.115](841.115%20Reglement%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20Schutzvorkehren%20sowie%20die%20Sch%C3%A4tzung%20und%20Verg%C3%BCtung%E2%80%A6%20%28Wildschadenreglement%29.md) | Reglement über die Beiträge an Schutzvorkehren sowie die Schätzung und Vergütung von Wildschäden | Wildschadenreglement | 1993-04-05 | 1993-04-05 |
+| [841.117](841.117%20Reglement%20%C3%BCber%20die%20Regulierung%20des%20Bestandes%20von%20Steinwild.md) | Reglement über die Regulierung des Bestandes von Steinwild |  | 1993-04-05 | 1993-04-05 |
 | [841.12](841.12%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
 | [841.121](841.121%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
 | [841.122](841.122%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Aargau%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1968-05-01 | 1968-05-01 |
