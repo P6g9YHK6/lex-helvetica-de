@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A/">IV A</a>  (3)</details> |
+| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A/">IV A</a>  (4)</details> |
 | [IV B](IV%20B%20Schule/) | Schule | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B/">IV B</a>  (15)</details> |
 | [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C/">IV C</a>  (1)</details> |
 | [IV D](IV%20D%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20D%20Turnen%20und%20Sport/IV%20D/">IV D</a>  (4)</details> |
