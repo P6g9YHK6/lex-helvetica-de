@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -55,3 +55,9 @@
 | [141.1.55](141.1.55%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bionnens%2C%20Mossel%2C%20Ursy%20und%20Vauderens.md) | Dekret über den Zusammenschluss der Gemeinden Bionnens, Mossel, Ursy und Vauderens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.56](141.1.56%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Gillarens%2C%20Promasens%20und%20Rue.md) | Dekret über den Zusammenschluss der Gemeinden Gillarens, Promasens und Rue |  | 2001-01-01 | 2001-01-01 |
 | [141.1.57](141.1.57%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Albeuve%2C%20Lessoc%2C%20Montbovon%20und%20Neirivue.md) | Dekret über den Zusammenschluss der Gemeinden Albeuve, Lessoc, Montbovon und Neirivue |  | 2002-01-01 | 2002-01-01 |
+| [141.1.58](141.1.58%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bonnefontaine%2C%20Essert%2C%20Mont%C3%A9vraz%2C%20Oberried%2C%20Praroman%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Bonnefontaine, Essert, Montévraz, Oberried, Praroman und Zénauva |  | 2003-01-01 | 2003-01-01 |
+| [141.1.59](141.1.59%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Avry-devant-Pont%2C%20Le%20Bry%20und%20Gumefens.md) | Dekret über den Zusammenschluss der Gemeinden Avry-devant-Pont, Le Bry und Gumefens |  | 2003-01-01 | 2003-01-01 |
+| [141.1.60](141.1.60%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Gurmels%2C%20Guschelmuth%2C%20Liebistorf%20und%20Wallenbuch.md) | Dekret über den Zusammenschluss der Gemeinden Gurmels, Guschelmuth, Liebistorf und Wallenbuch |  | 2003-01-01 | 2003-01-01 |
+| [141.1.61](141.1.61%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Les%20Ecasseys%2C%20Est%C3%A9venens%2C%20La%20Joux%2C%20Lieffrens%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Les Ecasseys, Estévenens, La Joux, Lieffrens, La Magne, Sommentier, Villariaz und Vuisternens-devant-Romont |  | 2003-01-01 | 2003-01-01 |
+| [141.1.62](141.1.62%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Estavayer-le-Gibloux%2C%20Rueyres-Saint-Laurent%2C%20Villarlod%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Estavayer-le-Gibloux, Rueyres-Saint-Laurent, Villarlod und Villarsel-le-Gibloux |  | 2003-01-01 | 2003-01-01 |
+| [141.1.63](141.1.63%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Courtaman%20und%20Courtepin.md) | Dekret über den Zusammenschluss der Gemeinden Courtaman und Courtepin |  | 2003-01-01 | 2003-01-01 |
