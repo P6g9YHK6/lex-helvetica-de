@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [710](710%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="710%20Enteignung/710.000%20Enteignungsgesetz%20%28EntG%29.md">710.000</a> Enteignungsgesetz</details> |
 | [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.000%20Wasserbaugesetz%20%28WBauG%29.md">721.000</a> Wasserbaugesetz</details> |
 | [725](725%20Strassen%20und%20Wege/) | Strassen und Wege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen%20und%20Wege/725.000%20Strassengesetz%20%28StrG%29.md">725.000</a> Strassengesetz<br>📄 <a href="725%20Strassen%20und%20Wege/725.300%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28EG%20FWG%29.md">725.300</a> Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege</details> |
 | [726](726%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="726%20%C3%96ffentliches%20Beschaffungswesen/726.000%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28G%C3%B6B%29.md">726.000</a> Gesetz über das öffentliche Beschaffungswesen</details> |
