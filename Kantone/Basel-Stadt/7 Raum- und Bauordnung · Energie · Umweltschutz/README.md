@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [72](72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/724%20%C3%96ffentlicher%20Raum/">724</a> Öffentlicher Raum (1)</details> |
 | [77](77%20Wasser%20%C2%B7%20Energie/) | Wasser · Energie | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Wasser%20%C2%B7%20Energie/771%20Wasserl%C3%A4ufe%20und%20Wasserkr%C3%A4fte/">771</a> Wasserläufe und Wasserkräfte (7)</details> |
 | [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/782%20L%C3%A4rmschutz/">782</a> Lärmschutz (1)<br>📂 <a href="78%20Umweltschutz/784%20Kanalisation/">784</a> Kanalisation (2)<br>📂 <a href="78%20Umweltschutz/786%20Abfallbeseitigung/">786</a> Abfallbeseitigung (1)<br>📂 <a href="78%20Umweltschutz/789%20Natur-%20und%20Landschaftsschutz/">789</a> Natur- und Landschaftsschutz (3)</details> |
