@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [33](33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/) | Spitäler · Sanitätsdienst | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/331%20%C3%96ffentliche%20Spit%C3%A4ler/">331</a> Öffentliche Spitäler (1)<br>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/332%20Nichtstaatliche%20Spit%C3%A4ler/">332</a> Nichtstaatliche Spitäler (5)</details> |
 | [34](34%20Heilmittelkontrolle%20%C2%B7%20Gifte/) | Heilmittelkontrolle · Gifte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20Heilmittelkontrolle%20%C2%B7%20Gifte/340%20Heilmittelkontrolle%20%C2%B7%20Gifte/">340</a> Heilmittelkontrolle · Gifte (2)</details> |
 | [36](36%20Tierseuchen%20%C2%B7%20Viehhandel%20%C2%B7%20Tierhaltung/) | Tierseuchen · Viehhandel · Tierhaltung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="36%20Tierseuchen%20%C2%B7%20Viehhandel%20%C2%B7%20Tierhaltung/362%20Viehhandel/">362</a> Viehhandel (2)<br>📂 <a href="36%20Tierseuchen%20%C2%B7%20Viehhandel%20%C2%B7%20Tierhaltung/369%20Tierk%C3%B6rperverwertung/">369</a> Tierkörperverwertung (1)</details> |
+| [39](39%20Bestattungen/) | Bestattungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="39%20Bestattungen/390.720%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md">390.720</a> Vertrag betreffend die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch seinen Regierungsrat, handelnd aufgrund von § 17 des Gesetzes betreffend die Bestattungen, und dem Kanton Basel-Landschaft namens dessen Gemeinden, vertreten durch den Regierungsrat, handelnd aufgrund seines Aufsichtsrechtes gemäss § 1 des Gesetzes über das Begräbniswesen [1]</details> |
