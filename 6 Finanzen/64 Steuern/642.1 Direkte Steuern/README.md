@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [642.124](642.124%20Verordnung%20%C3%BCber%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20direkten%20Bundessteuer.md) | Verordnung über Fälligkeit und Verzinsung der direkten Bundessteuer |  | 1995-01-01 | 2000-01-01 ([AS 1999 3136](https://fedlex.data.admin.ch/eli/oc/1999/478)) |
 | [642.132](642.132%20Verordnung%20%C3%BCber%20besondere%20Untersuchungsmassnahmen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 31. August 1992 über besondere Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung |  | 1995-01-01 | 1995-01-01 ([AS 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20direkten%20Steuern%E2%80%A6%20%28Steuerharmonisierungsgesetz%2C%20StHG%29.md) | Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) | StHG | 1993-01-01 | 2000-04-01 ([AS 2000 677](https://fedlex.data.admin.ch/eli/oc/2000/118)) |
+| [642.15](642.15%20Bundesgesetz%20%C3%BCber%20die%20Risikokapitalgesellschaften.md) | Bundesgesetz vom 8. Oktober 1999 über die Risikokapitalgesellschaften |  | 2000-05-01 | 2000-05-01 ([AS 2000 1019](https://fedlex.data.admin.ch/eli/oc/2000/157)) |
