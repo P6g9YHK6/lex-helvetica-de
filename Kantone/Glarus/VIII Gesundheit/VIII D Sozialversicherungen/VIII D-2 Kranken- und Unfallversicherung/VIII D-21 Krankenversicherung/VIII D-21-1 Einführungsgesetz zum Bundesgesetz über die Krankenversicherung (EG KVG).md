@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2027-01-01"
+version_date: "2028-01-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (EG KVG)
 
-Vom 03.05.2015 (Stand 01.01.2027)
+Vom 03.05.2015 (Stand 01.01.2028)
 
 ## 1. Allgemeine Bestimmungen
 
@@ -88,6 +88,20 @@ Vom 03.05.2015 (Stand 01.01.2027)
 
 ### 5.1. Grundsätze
 
+#### Art. 8a Sozialziel <a id="art-8a"></a>
+
+<sup>1</sup> Die Prämie darf höchstens 15 Prozent des verfügbaren Einkommens der Versicherten mit Wohnort im Kanton Glarus ausmachen.
+
+<sup>2</sup> Als massgebende Prämie gilt die mittlere Prämie im Kanton Glarus für die jeweilige Alterskategorie.
+
+<sup>3</sup> Als verfügbares Einkommen gilt das anrechenbare Einkommen gemäss Artikel 15.
+
+#### Art. 8b Massgabe des Budgetkredits <a id="art-8b"></a>
+
+<sup>1</sup> Der Kanton gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen nach Massgabe des vom Landrat bewilligten Budgetkredits und unter Berücksichtigung des Sozialziels Prämienverbilligungen.
+
+<sup>2</sup> Der Landrat berücksichtigt bei der Festlegung des Budgetkredits die bundesrechtliche Vorgabe, wonach die Prämienverbilligung pro Kalenderjahr gesamthaft einem bestimmten Mindestanteil der Bruttokosten der obligatorischen Krankenpflegeversicherung der Versicherten, die ihren Wohnort im Kanton haben, entsprechen muss (Art. 65 Abs. 1quater KVG).
+
 #### Art. 9 Anspruchsberechtigung <a id="art-9"></a>
 
 <sup>1</sup> Eine Prämienverbilligung wird in der Schweiz obligatorisch krankenversicherten Personen in bescheidenen wirtschaftlichen Verhältnissen gewährt, die ihren steuerrechtlichen Wohnsitz oder Aufenthalt und ihren zivilrechtlichen Wohnsitz im Kanton haben.
@@ -147,7 +161,7 @@ Vom 03.05.2015 (Stand 01.01.2027)
 
 <sup>2</sup> Die Richtprämien orientieren sich in der Regel an den vom Bund jährlich festgelegten Durchschnittsprämien der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen. Der Regierungsrat regelt die Einzelheiten. Er kann Ausnahmen festlegen.
 
-<sup>3</sup> Der Selbstbehalt entspricht einem vom Landrat nach Einkommenskategorien festgelegten prozentualen Anteil des anrechenbaren Einkommens.
+<sup>3</sup> Der Selbstbehalt wird vom Regierungsrat aufgrund des vom Landrat bewilligten Budgetkredits als prozentualer Anteil am anrechenbaren Einkommen festgelegt.
 
 #### Art. 15 Anrechenbares Einkommen <a id="art-15"></a>
 
@@ -169,9 +183,15 @@ Vom 03.05.2015 (Stand 01.01.2027)
 
 #### Art. 17 Geltendmachung des Anspruchs <a id="art-17"></a>
 
-<sup>1</sup> Der Anspruch auf Prämienverbilligung wird auf Antrag ermittelt und ausgerichtet.
+<sup>1</sup> Personen, welche Anspruch auf Prämienverbilligung haben, stellt die zuständige kantonale Verwaltungsbehörde eine Verfügung zu, in welcher die Höhe des Prämienverbilligungsbeitrages festgestellt wird.
 
-<sup>2</sup> Der Regierungsrat regelt das Verfahren.
+<sup>1a</sup> Anspruchsberechtigte, welche freiwillig auf die Prämienverbilligung ganz oder teilweise verzichten wollen, können dies der zuständigen kantonalen Verwaltungsbehörde innert der Beschwerdefrist ohne Begründung schriftlich mitteilen.
+
+<sup>1b</sup> Versicherte, die keine Verfügung erhalten haben und Anspruch auf Prämienverbilligung erheben, können den Erlass einer solchen bei der zuständigen kantonalen Verwaltungsbehörde verlangen. Entsprechende Anträge sind schriftlich einzureichen und zu begründen.
+
+<sup>1c</sup> Die rechtskräftig zugesprochenen Prämienverbilligungsbeiträge werden den Versicherern gemäss Artikel 65 KVG ausbezahlt und den Berechtigten von den Versicherern gutgeschrieben.
+
+<sup>2</sup> Der Regierungsrat regelt das weitere Verfahren.
 
 #### Art. 18 Ausserordentliche Rechnungsstellung <a id="art-18"></a>
 
@@ -217,7 +237,7 @@ Vom 03.05.2015 (Stand 01.01.2027)
 
 #### Art. 24 Kostenanteil Kanton, Leistungserbringer <a id="art-24"></a>
 
-<sup>1</sup> Der kantonale Anteil an die Leistungen der Akut- und Übergangspflege (Art. 25a Abs. 2 KVG) beträgt 55 Prozent.
+<sup>1</sup> …
 
 <sup>1a</sup> Der Kanton übernimmt über die bundesrechtliche Höchstdauer hinaus die Kosten für Leistungen der Akut- und Übergangspflege für maximal sechs Wochen.
 
@@ -332,4 +352,13 @@ SBE 2015 35
 | 05.09.2021 | 01.01.2023 | Art. 24a | eingefügt | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 25 Abs. 3 | geändert | SBE 2022 53 |
 | 03.05.2026 | 01.01.2027 | Art. 1 Abs. 1 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 8a | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 8b | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 14 Abs. 3 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 17 Abs. 1 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 17 Abs. 1a | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 17 Abs. 1b | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 17 Abs. 1c | eingefügt | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 17 Abs. 2 | geändert | SBE 2026 45 |
+| 03.05.2026 | 01.01.2028 | Art. 24 Abs. 1 | aufgehoben | SBE 2026 45 |
 | 03.05.2026 | 01.01.2027 | Art. 27 | aufgehoben | SBE 2026 45 |
