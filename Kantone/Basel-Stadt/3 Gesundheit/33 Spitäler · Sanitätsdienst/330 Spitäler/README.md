@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [330.710](330.710%20Vertrag%20%C3%BCber%20die%20Abgeltung%20von%20zentrumsmedizinischen%20Spitalleistungen%20sowie%E2%80%A6%20%28Spitalabkommen%20BS-BL%29.md) | Vertrag über die Abgeltung von zentrumsmedizinischen Spitalleistungen sowie der klinischen Lehre und Forschung des Kantons Basel-Stadt durch den Kanton Basel-Landschaft | Spitalabkommen BS/BL | 1993-01-01 | 1993-01-01 |
 | [330.755](330.755%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20einerseits%20und%20der%20F%C3%A9d%C3%A9ration%20des%20caisses-maladie%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Fédération des caisses-maladie de la République et Canton du Jura (FCMJ) anderseits betreffend Taxen für Patienten aus dem Kanton Jura in der Allgemeinen Abteilung der Basler Universitätsspitäler |  | 1987-07-01 | 1987-07-01 |
