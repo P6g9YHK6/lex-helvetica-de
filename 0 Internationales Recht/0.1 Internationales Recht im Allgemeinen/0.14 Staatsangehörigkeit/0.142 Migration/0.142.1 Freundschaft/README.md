@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Bereiche
 
@@ -87,4 +87,5 @@
 | [0.142.117.452](0.142.117.452%20Briefwechsel%20mit%20Thailand%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20von%20Diplomaten%E2%80%A6%20%281990%29.md) | Briefwechsel vom 30. Juli 1990 zwischen der Schweiz und Thailand über die Aufhebung der Visumpflicht für Inhaber von Diplomaten-, Dienst- oder Sonderpässen |  | 1990-08-29 | 1990-08-29 ([AS 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Niederlassungsabkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 13. Dezember 1930 zwischen der Schweiz und der Türkischen Republik (mit Unterzeichnungsprotokoll) |  | 1932-04-16 | 1932-04-16 ([AS 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
+| [0.142.117.635](0.142.117.635%20Briefwechsel%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281954%29.md) | Briefwechsel vom 11. Juni 1954 zwischen der Schweiz und der Türkei über die gegenseitige Aufhebung der Visumpflicht |  | 1954-07-11 | 1992-04-21 ([AS 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
 | [0.142.117.855](0.142.117.855%20Briefwechsel%20mit%20Venezuela%20betreffend%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%E2%80%A6%20%281988%29.md) | Briefwechsel vom 14. September 1988 zwischen der Schweiz und Venezuela betreffend die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1988-10-14 | 1988-10-14 ([AS 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
