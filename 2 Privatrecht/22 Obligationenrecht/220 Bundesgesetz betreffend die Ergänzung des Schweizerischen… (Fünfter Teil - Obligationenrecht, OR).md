@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/de"
-version_date: "2004-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 13. April 2004)
+vom 30. März 1911 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -224,7 +224,7 @@ Ein Schuldbekenntnis ist gültig auch ohne die Angabe eines Verpflichtungsgrunde
 
 <sup>2</sup> Betrifft aber der Mangel bloss einzelne Teile des Vertrages, so sind nur diese nichtig, sobald nicht anzunehmen ist, dass er ohne den nichtigen Teil überhaupt nicht geschlossen worden wäre.
 
-###### III. Über- vorteilung
+###### III. Übervorteilung
 
 ###### Art. 21 <a id="art-21"></a>
 
@@ -295,7 +295,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 <sup>2</sup> Die von einem Dritten verübte absichtliche Täuschung hindert die Verbindlichkeit für den Getäuschten nur, wenn der andere zur Zeit des Vertragsabschlusses die Täuschung gekannt hat oder hätte kennen sollen.
 
-###### III. Furcht- erregung
+###### III. Furchterregung
 
 ###### 1. Abschluss des Vertrages
 
@@ -399,7 +399,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 <sup>2</sup> Der andere ist berechtigt, von dem Vertretenen innerhalb einer angemessenen Frist eine Erklärung über die Genehmigung zu verlangen und ist nicht mehr gebunden, wenn der Vertretene nicht binnen dieser Frist die Genehmigung erklärt.
 
-###### 2. Nicht- genehmigung
+###### 2. Nichtgenehmigung
 
 ###### Art. 39 <a id="art-39"></a>
 
@@ -415,7 +415,7 @@ Wird beim Vertragsabschluss Antrag oder Annahme durch einen Boten oder auf ander
 
 In Bezug auf die Vollmacht der Vertreter und Organe von Gesellschaften, der Prokuristen und anderer Handlungsbevollmächtigter bleiben die besonderen Vorschriften vorbehalten.
 
-##### H. Widerruf bei Haustür- geschäften und ähnlichen Verträgen
+##### H. Widerruf bei Haustürgeschäften und ähnlichen Verträgen
 
 ###### I. Geltungsbereich
 
@@ -537,7 +537,7 @@ Der Kunde hat kein Widerrufsrecht, wenn er:
 
 [^art_43-1]: Eingefügt durch Ziff. II des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463 466; BBl 2002 4164 5806).
 
-###### IV. Herab- setzungsgründe
+###### IV. Herabsetzungsgründe
 
 ###### Art. 44 <a id="art-44"></a>
 
@@ -667,7 +667,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 <sup>2</sup> Er ist jedoch verpflichtet, ohne Verzug dem Eigentümer davon Kenntnis zu geben und, sofern ihm dieser nicht bekannt ist, zu dessen Ermittlung das Nötige vorzukehren.
 
-##### E. Haftung des Werkeigen- tümers
+##### E. Haftung des Werkeigentümers
 
 ###### I. Ersatzpflicht
 
@@ -741,7 +741,7 @@ Die Rückerstattung kann insoweit nicht gefordert werden, als der Empfänger nac
 
 <sup>2</sup> Für andere Verwendungen kann er keinen Ersatz verlangen, darf aber, wenn ihm ein solcher nicht angeboten wird, vor der Rückgabe der Sache, was er verwendet hat, wieder wegnehmen, soweit dies ohne Beschädigung der Sache selbst geschehen kann.
 
-##### C. Ausschluss der Rück- forderungen
+##### C. Ausschluss der Rückforderungen
 
 ###### Art. 66 <a id="art-66"></a>
 
@@ -795,7 +795,7 @@ Der Schuldner ist nur dann verpflichtet, persönlich zu erfüllen, wenn es bei d
 
 <sup>2</sup> Er darf jedoch nicht eine Sache unter mittlerer Qualität anbieten.
 
-###### 4. Wahl- obligation
+###### 4. Wahlobligation
 
 ###### Art. 72 <a id="art-72"></a>
 
@@ -873,7 +873,7 @@ Der Ausdruck «halber Monat» wird einem Zeitraume von 15 Tagen gleichgeachtet, 
 
 Die Erfüllung muss an dem festgesetzten Tage während der gewöhnlichen Geschäftszeit vollzogen und angenommen werden.
 
-###### IV. Frist- verlängerung
+###### IV. Fristverlängerung
 
 ###### Art. 80 <a id="art-80"></a>
 
@@ -1133,7 +1133,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 ###### 4. Rücktritt und Schadenersatz
 
-###### a. Unter Frist- ansetzung
+###### a. Unter Fristansetzung
 
 ###### Art. 107 <a id="art-107"></a>
 
@@ -1141,7 +1141,7 @@ Kann die Erfüllung der schuldigen Leistung aus einem andern in der Person des G
 
 <sup>2</sup> Wird auch bis zum Ablaufe dieser Frist nicht erfüllt, so kann der Gläubiger immer noch auf Erfüllung nebst Schadenersatz wegen Verspätung klagen, statt dessen aber auch, wenn er es unverzüglich erklärt, auf die nachträgliche Leistung verzichten und entweder Ersatz des aus der Nichterfüllung entstandenen Schadens verlangen oder vom Vertrage zurücktreten.
 
-###### b. Ohne Frist- ansetzung
+###### b. Ohne Fristansetzung
 
 ###### Art. 108 <a id="art-108"></a>
 
@@ -1394,7 +1394,7 @@ Mit dem Hauptanspruche verjähren die aus ihm entspringenden Zinse und andere Ne
 
 ##### IV. Unterbrechung der Verjährung
 
-###### 1. Unter- brechungsgründe
+###### 1. Unterbrechungsgründe
 
 ###### Art. 135 <a id="art-135"></a>
 
@@ -1529,7 +1529,7 @@ Ein Solidarschuldner kann, soweit es nicht anders bestimmt ist, durch seine pers
 
 <sup>2</sup> Der Gläubiger ist dafür verantwortlich, dass er die rechtliche Lage des einen Solidarschuldners nicht zum Schaden der übrigen besser stelle.
 
-##### B. Solidar- forderung
+##### B. Solidarforderung
 
 ###### Art. 150 <a id="art-150"></a>
 
@@ -1541,7 +1541,7 @@ Ein Solidarschuldner kann, soweit es nicht anders bestimmt ist, durch seine pers
 
 #### Zweiter Abschnitt: Die Bedingungen
 
-##### A. Auf- schiebende Bedingung
+##### A. Aufschiebende Bedingung
 
 ###### I. Im allgemeinen
 
@@ -1759,7 +1759,7 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 
 #### B. Schuldübernahme
 
-##### I. Schuldner und Schuldüber- nehmer
+##### I. Schuldner und Schuldübernehmer
 
 ###### Art. 175 <a id="art-175"></a>
 
@@ -1823,17 +1823,21 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 
 <sup>1</sup> Wer ein Vermögen oder ein Geschäft mit Aktiven und Passiven übernimmt, wird den Gläubigern aus den damit verbundenen Schulden ohne weiteres verpflichtet, sobald von dem Übernehmer die Übernahme den Gläubigern mitgeteilt oder in öffentlichen Blättern ausgekündigt worden ist.
 
-<sup>2</sup> Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen noch während zwei Jahren, die für fällige Forderungen mit der Mitteilung oder Auskündung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.
+<sup>2</sup> Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen noch während dreier Jahre, die für fällige Forderungen mit der Mitteilung oder der Auskündigung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.[^art_181-1]
 
 <sup>3</sup> Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die Übernahme einer einzelnen Schuld.
 
-##### VI. Vereinigung und Umwandlung von Geschäften
+<sup>4</sup> Die Übernahme des Vermögens oder des Geschäftes von Handelsgesellschaften, Genossenschaften, Vereinen, Stiftungen und Einzelfirmen, die im Handelsregister eingetragen sind, richtet sich nach den Vorschriften des Fusionsgesetzes vom 3. Oktober 2003[^art_181-2].[^art_181-3]
 
-###### Art. 182 <a id="art-182"></a>
+[^art_181-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+[^art_181-2]: SR 221.301
+[^art_181-3]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
-<sup>1</sup> Wird ein Geschäft mit einem andern durch Wechselseitige Übernahme von Aktiven und Passiven vereinigt, so stehen die Gläubiger der beiden Geschäfte unter den Wirkungen der Vermögensübernahme, und es wird ihnen das vereinigte Geschäft für alle Schulden haftbar.
+##### VI. ...
 
-<sup>2</sup> Das gleiche gilt für den Fall der Bildung einer Kollektiv oder Kommanditgesellschaft gegenüber den Passiven des Geschäftes, das bisher durch einen Einzelinhaber geführt worden ist.
+###### Art. 182[^art_182-1] <a id="art-182"></a>
+
+[^art_182-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### VII. Erbteilung und Grundstückkauf
 
@@ -1913,7 +1917,7 @@ Sofern nicht etwas anderes vereinbart worden oder üblich ist, trägt der Verkä
 
 <sup>2</sup> Zieht der Käufer vor, die Lieferung zu verlangen, so hat er es dem Verkäufer nach Ablauf des Termines unverzüglich anzuzeigen.
 
-###### b. Schadenersatzpflicht und Schaden- berechnung
+###### b. Schadenersatzpflicht und Schadenberechnung
 
 ###### Art. 191 <a id="art-191"></a>
 
@@ -2152,7 +2156,7 @@ Bei absichtlicher Täuschung des Käufers durch den Verkäufer findet eine Besch
 
 <sup>3</sup> Ist der Kaufgegenstand vor der Zahlung in den Besitz des Käufers übergegangen, so kann der Verkäufer nur dann wegen Verzuges des Käufers von dem Vertrage zurücktreten und die übergebene Sache zurückfordern, wenn er sich dieses Recht ausdrücklich vorbehalten hat.
 
-###### 2. Schadenersatz und Schaden- berechnung
+###### 2. Schadenersatz und Schadenberechnung
 
 ###### Art. 215 <a id="art-215"></a>
 
@@ -2453,7 +2457,7 @@ Die Artikel 227*a*–227*h* finden keine Anwendung, wenn der Käufer als Firma o
 
 [^art_227i-1]: Eingefügt durch Ziff. I des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963 (AS 1962 1047 1056; BBl 1960 I 523).
 
-###### 6. Anwendung des Konsum- kreditgesetzes
+###### 6. Anwendung des Konsumkreditgesetzes
 
 ###### Art. 228[^art_228-1] <a id="art-228"></a>
 
@@ -2801,7 +2805,7 @@ Der Mietzins ist das Entgelt, das der Mieter dem Vermieter für die Überlassung
 
 <sup>2</sup> Der Vermieter muss dem Mieter auf Verlangen Einsicht in die Belege gewähren.
 
-###### 3. Zahlungs- termine
+###### 3. Zahlungstermine
 
 ###### Art. 257*c* <a id="art-257c"></a>
 
@@ -3265,7 +3269,7 @@ Die Vereinbarung, dass sich der Mietzins periodisch um einen bestimmten Betrag e
 
 ##### E. Anfechtung des Mietzinses
 
-###### I. Herab- setzungs- begehren
+###### I. Herabsetzungsbegehren
 
 ###### 1. Anfangsmietzins
 
@@ -3288,7 +3292,7 @@ Die Vereinbarung, dass sich der Mietzins periodisch um einen bestimmten Betrag e
 
 <sup>3</sup> Absatz 2 ist nicht anwendbar, wenn der Mieter gleichzeitig mit der Anfechtung einer Mietzinserhöhung ein Herabsetzungsbegehren stellt.
 
-###### II. Anfechtung von Mietzinserhöhungen und andern ein- seitigen Vertragsänderungen
+###### II. Anfechtung von Mietzinserhöhungen und andern einseitigen Vertragsänderungen
 
 ###### Art. 270*b* <a id="art-270b"></a>
 
@@ -3308,7 +3312,7 @@ Unter Vorbehalt der Anfechtung des Anfangsmietzinses kann eine Partei vor der Sc
 
 Unter Vorbehalt der Anfechtung des Anfangsmietzinses kann der Mieter gestaffelte Mietzinse nicht anfechten.
 
-##### F. Weitergeltung des Mietvertrages während des Anfechtungs- verfahrens
+##### F. Weitergeltung des Mietvertrages während des Anfechtungsverfahrens
 
 ###### Art. 270*e* <a id="art-270e"></a>
 
@@ -3964,7 +3968,7 @@ Durch den Darlehensvertrag verpflichtet sich der Darleiher zur Übertragung des 
 
 <sup>2</sup> Im kaufmännischen Verkehre sind auch ohne Verabredung Zinse zu bezahlen.
 
-###### 2. Zinsvor- schriften
+###### 2. Zinsvorschriften
 
 ###### Art. 314 <a id="art-314"></a>
 
@@ -4156,7 +4160,7 @@ Der Arbeitnehmer hat die vertraglich übernommene Arbeit in eigener Person zu le
 
 <sup>3</sup> Ist nichts anderes verabredet oder üblich oder durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag bestimmt, so gilt der zurückbehaltene Lohn als Sicherheit für die Forderungen des Arbeitgebers aus dem Arbeitsverhältnis und nicht als Konventionalstrafe.
 
-###### 3. Lohn- sicherung
+###### 3. Lohnsicherung
 
 ###### Art. 323*b* <a id="art-323b"></a>
 
@@ -4549,7 +4553,7 @@ Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität einen Vorbeh
 [^art_333-1]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
 [^art_333-2]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
 
-###### 2. Konsultation der Arbeit- nehmer- vertretung
+###### 2. Konsultation der Arbeitnehmervertretung
 
 ###### Art. 333*a*[^art_333a-1] <a id="art-333a"></a>
 
@@ -4646,7 +4650,7 @@ Als Massenentlassung gelten Kündigungen, die der Arbeitgeber innert 30 Tagen in
 
 [^art_335e-1]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804 807; BBl 1993 I 805).
 
-###### 3. Konsultation der Arbeit- nehmer- vertretung
+###### 3. Konsultation der Arbeitnehmervertretung
 
 ###### Art. 335*f*[^art_335f-1] <a id="art-335f"></a>
 
@@ -5484,7 +5488,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_361-3]: Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 [^art_361-4]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
-##### B. Unabänderlichkeit zu- ungunsten des Arbeitnehmers
+##### B. Unabänderlichkeit zuungunsten des Arbeitnehmers
 
 ###### Art. 362 <a id="art-362"></a>
 
@@ -5493,7 +5497,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 321*e*: | (Haftung des Arbeitnehmers) |
 |---|---|
 | Artikel 322*a*: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
-| Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisions- <br>anspruchs) |
+| Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
 | Artikel 322*c*: | (Provisionsabrechnung) |
 | Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
 | Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
@@ -5528,21 +5532,21 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 338*a*: | (Tod des Arbeitgebers) |
 | Artikel 339*b*: | (Voraussetzungen der Abgangsentschädigung) |
 | Artikel 339*d*: | (Ersatzleistungen) |
-| Artikel 340: | Absatz 1 (Voraussetzungen des Konkurrenz- <br>verbotes) |
+| Artikel 340: | Absatz 1 (Voraussetzungen des Konkurrenzverbotes) |
 | Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
 | Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters) |
+| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-5]) |
 | Artikel 346*a*: | (Lehrzeugnis) |
 | Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
 | Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
 | Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
 | Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden) |
-| Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeits- <br>verhältnisses) |
+| Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
 | Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
 | Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-5] |
+| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-6] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5550,7 +5554,8 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_362-2]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
 [^art_362-3]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 [^art_362-4]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
-[^art_362-5]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_362-5]: Heute: des Arbeitgebers.
+[^art_362-6]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
 ### Elfter Titel: Der Werkvertrag
 
@@ -5668,7 +5673,7 @@ Ist der Preis zum voraus entweder gar nicht oder nur ungefähr bestimmt worden, 
 
 #### C. Beendigung
 
-##### I. Rücktritt wegen Über- schreitung des Kostenansatzes
+##### I. Rücktritt wegen Überschreitung des Kostenansatzes
 
 ###### Art. 375 <a id="art-375"></a>
 
@@ -5748,7 +5753,7 @@ Durch den Verlagsvertrag verpflichten sich der Urheber eines literarischen oder 
 
 <sup>3</sup> Wurde das Verlagsrecht für mehrere Auflagen oder für alle Auflagen übertragen und versäumt es der Verleger, eine neue Auflage zu veranstalten, nachdem die letzte vergriffen ist, so kann ihm der Verlaggeber gerichtlich eine Frist zur Herstellung einer neuen Auflage ansetzen lassen, nach deren fruchtlosem Ablauf der Verleger sein Recht verwirkt.
 
-##### IV. Verviel- fältigung und Vertrieb
+##### IV. Vervielfältigung und Vertrieb
 
 ###### Art. 384 <a id="art-384"></a>
 
@@ -5772,7 +5777,7 @@ Durch den Verlagsvertrag verpflichten sich der Urheber eines literarischen oder 
 
 <sup>2</sup> Ebenso wenig hat der Verleger, dem eine Gesamtausgabe sämtlicher Werke oder einer ganzen Gattung von Werken desselben Urhebers überlassen worden ist, das Recht, von den einzelnen Werken besondere Ausgaben zu veranstalten.
 
-##### VII. Über- setzungsrecht
+##### VII. Übersetzungsrecht
 
 ###### Art. 387 <a id="art-387"></a>
 
@@ -6080,7 +6085,7 @@ Der Auftraggeber kann dem Beauftragten nicht die Einrede entgegensetzen, der Dri
 
 Die Haftpflicht des Auftraggebers erlischt, wenn der Beauftragte dem Dritten eigenmächtig Stundung gewährt oder es versäumt hat, gemäss den Weisungen des Auftraggebers gegen ihn vorzugehen.
 
-###### IV. Kredit- nehmer und Auftraggeber
+###### IV. Kreditnehmer und Auftraggeber
 
 ###### Art. 411 <a id="art-411"></a>
 
@@ -6366,7 +6371,7 @@ Wer für einen anderen ein Geschäft besorgt, ohne von ihm beauftragt zu sein, i
 
 <sup>3</sup> Hat er die Geschäftsführung entgegen dem ausgesprochenen oder sonst erkennbaren Willen des Geschäftsherrn unternommen und war dessen Verbot nicht unsittlich oder rechtswidrig, so haftet er auch für den Zufall, sofern er nicht beweist, dass dieser auch ohne seine Einmischung eingetreten wäre.
 
-##### III. Haftung des vertrags- unfähigen Geschäftsführers
+##### III. Haftung des vertragsunfähigen Geschäftsführers
 
 ###### Art. 421 <a id="art-421"></a>
 
@@ -6402,7 +6407,7 @@ Wenn die Geschäftsbesorgung nachträglich vom Geschäftsherrn gebilligt wird, s
 
 ### Fünfzehnter Titel: Die Kommission
 
-#### A. Einkaufs- und Verkaufs- kommission
+#### A. Einkaufs- und Verkaufskommission
 
 ##### I. Begriff
 
@@ -6442,7 +6447,7 @@ Wenn die Geschäftsbesorgung nachträglich vom Geschäftsherrn gebilligt wird, s
 
 <sup>3</sup> Hat der Kommissionär wohlfeiler gekauft, als der Kommittent vorausgesetzt, oder teurer verkauft, als er ihm vorgeschrieben hatte, so darf er den Gewinn nicht für sich behalten, sondern muss ihn dem Kommittenten anrechnen.
 
-###### 4. Vorschuss- und Kredit- gewährung an Dritte
+###### 4. Vorschuss- und Kreditgewährung an Dritte
 
 ###### Art. 429 <a id="art-429"></a>
 
@@ -6478,7 +6483,7 @@ Wenn die Geschäftsbesorgung nachträglich vom Geschäftsherrn gebilligt wird, s
 
 <sup>2</sup> Für Geschäfte, die aus einem andern Grunde nicht zur Ausführung gekommen sind, hat der Kommissionär nur den ortsüblichen Anspruch auf Vergütung für seine Bemühungen.
 
-###### b. Verwirkung und Umwandlung in Eigen- geschäft
+###### b. Verwirkung und Umwandlung in Eigengeschäft
 
 ###### Art. 433 <a id="art-433"></a>
 
@@ -6643,7 +6648,7 @@ Der Frachtführer hat sofort nach Ankunft des Gutes dem Empfänger Anzeige zu ma
 
 <sup>2</sup> Dieser Betrag tritt in Bezug auf das Retentionsrecht des Frachtführers an die Stelle des Frachtgutes.
 
-###### 5. Verwirkung der Haftungs- ansprüche
+###### 5. Verwirkung der Haftungsansprüche
 
 ###### Art. 452 <a id="art-452"></a>
 
@@ -6885,7 +6890,7 @@ Die hinterlegte Sache ist auf Kosten und Gefahr des Hinterlegers da zurückzugeb
 
 Haben mehrere die Sache gemeinschaftlich zur Aufbewahrung erhalten, so haften sie solidarisch.
 
-###### 4. Eigentums- ansprüche Dritter
+###### 4. Eigentumsansprüche Dritter
 
 ###### Art. 479 <a id="art-479"></a>
 
@@ -7163,7 +7168,7 @@ Haben mehrere eine Sache, deren Rechtsverhältnisse streitig oder unklar sind, z
 
 [^art_503-1]: Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
-###### f. Anspruch auf Zahlungs- annahme
+###### f. Anspruch auf Zahlungsannahme
 
 ###### Art. 504 <a id="art-504"></a>
 
@@ -7293,7 +7298,7 @@ Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die Hauptschuld fäl
 
 <sup>2</sup> Eine freiwillig geleistete Zahlung kann nur zurückgefordert werden, wenn die planmässige Ausführung des Spieles oder der Wette durch Zufall oder durch den Empfänger vereitelt worden ist, oder wenn dieser sich einer Unredlichkeit schuldig gemacht hat.
 
-#### C. Lotterie- und Ausspiel- geschäfte
+#### C. Lotterie- und Ausspielgeschäfte
 
 ##### Art. 515 <a id="art-515"></a>
 
@@ -7477,7 +7482,7 @@ Hat der Pfründer dem Pfrundgeber ein Grundstück übertragen so steht ihm für 
 
 Jeder Gesellschafter ist verpflichtet, einen Gewinn, der seiner Natur nach der Gesellschaft zukommt, mit den andern Gesellschaftern zu teilen.
 
-###### 2. Gewinn- und Verlust- beteiligung
+###### 2. Gewinn- und Verlustbeteiligung
 
 ###### Art. 533 <a id="art-533"></a>
 
@@ -7890,7 +7895,7 @@ Die Prokura sowie eine Handlungsvollmacht zum Betriebe des ganzen Gewerbes könn
 
 ##### C. Ausscheiden von Gesellschaftern
 
-###### I. Überein- kommen
+###### I. Übereinkommen
 
 ###### Art. 576 <a id="art-576"></a>
 
@@ -8104,7 +8109,7 @@ Die Geschäftsführung der Gesellschaft wird durch den oder die unbeschränkt ha
 
 <sup>3</sup> Er ist berechtigt, eine Abschrift der Gewinn- und Verlustrechnung und der Bilanz zu verlangen und deren Richtigkeit unter Einsichtnahme in die Bücher und Papiere zu prüfen oder durch einen unbeteiligten Sachverständigen prüfen zu lassen; im Streitfalle bezeichnet der Richter den Sachverständigen.
 
-##### D. Gewinn- und Verlust- beteiligung
+##### D. Gewinn- und Verlustbeteiligung
 
 ###### Art. 601 <a id="art-601"></a>
 
@@ -8937,7 +8942,7 @@ Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Absch
 
 [^art_656b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### III. Rechts- stellung des Partizipanten
+###### III. Rechtsstellung des Partizipanten
 
 ###### 1. Im allgemeinen
 
@@ -9201,7 +9206,7 @@ Der Anhang enthält:
 
 [^art_663e-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 2. Zwischen- gesellschaften
+###### 2. Zwischengesellschaften
 
 ###### Art. 663*f*[^art_663f-1] <a id="art-663f"></a>
 
@@ -9233,7 +9238,7 @@ Der Anhang enthält:
 
 ###### IX. Bewertung
 
-###### 1. Gründungs-, Kapital- erhöhungs- und Organisationskosten
+###### 1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
 
 ###### Art. 664[^art_664-1] <a id="art-664"></a>
 
@@ -9373,7 +9378,7 @@ Die Statuten können insbesondere auch Reserven zur Gründung und Unterstützung
 
 [^art_673-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### III. Verhältnis des Gewinn- anteils zu den Reserven
+###### III. Verhältnis des Gewinnanteils zu den Reserven
 
 ###### Art. 674[^art_674-1] <a id="art-674"></a>
 
@@ -9452,7 +9457,7 @@ Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem Bilanzgewinn en
 
 <sup>2</sup> Ein Recht, den eingezahlten Betrag zurückzufordern, steht dem Aktionär nicht zu.
 
-###### II. Verzugs- folgen
+###### II. Verzugsfolgen
 
 ###### 1. Nach Gesetz und Statuten
 
@@ -9954,7 +9959,7 @@ Das Stimmrecht entsteht, sobald auf die Aktie der gesetzlich oder statutarisch f
 
 <sup>2</sup> In dieser Versammlung kann über alle in den Geschäftskreis der Generalversammlung fallenden Gegenstände gültig verhandelt und Beschluss gefasst werden, solange die Eigentümer oder Vertreter sämtlicher Aktien anwesend sind.
 
-###### III. Vor- bereitende Massnahmen; Protokoll
+###### III. Vorbereitende Massnahmen; Protokoll
 
 ###### Art. 702[^art_702-1] <a id="art-702"></a>
 
@@ -9992,13 +9997,14 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 - 5. die Kapitalerhöhung aus Eigenkapital, gegen Sacheinlage oder zwecks Sachübernahme und die Gewährung von besonderen Vorteilen;
 - 6. die Einschränkung oder Aufhebung des Bezugsrechtes;
 - 7. die Verlegung des Sitzes der Gesellschaft;
-- 8. die Auflösung der Gesellschaft ohne Liquidation.
+- 8. ...[^art_704-2]
 
 <sup>2</sup> Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten als die vom Gesetz vorgeschriebenen festlegen, können nur mit dem vorgesehenen Mehr eingeführt werden.
 
 <sup>3</sup> Namenaktionäre, die einem Beschluss über die Zweckänderung oder die Einführung von Stimmrechtsaktien nicht zugestimmt haben, sind während sechs Monaten nach dessen Veröffentlichung im Schweizerischen Handelsamtsblatt an statutarische Beschränkungen der Übertragbarkeit der Aktien nicht gebunden.
 
 [^art_704-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_704-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ###### V. Abberufung des Verwaltungsrates und der Revisionsstelle
 
@@ -10008,7 +10014,7 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 
 <sup>2</sup> Entschädigungsansprüche der Abberufenen bleiben vorbehalten.
 
-###### VI. Anfechtung von Generalversammlungs- beschlüssen
+###### VI. Anfechtung von Generalversammlungsbeschlüssen
 
 ###### 1. Legitimation und Gründe
 
@@ -10084,7 +10090,7 @@ Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
 
 [^art_708-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
 
-###### 3. Vertretung von Aktionärs- kategorien und -gruppen
+###### 3. Vertretung von Aktionärskategorien und -gruppen
 
 ###### Art. 709[^art_709-1] <a id="art-709"></a>
 
@@ -10363,11 +10369,12 @@ Die Revisoren müssen befähigt sein, ihre Aufgabe bei der zu prüfenden Gesells
 
 ###### Art. 727*c*[^art_727c-1] <a id="art-727c"></a>
 
-<sup>1</sup> Die Revisoren müssen vom Verwaltungsrat und von einem Aktionär, der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag unvereinbar sind.
+<sup>1</sup> Die Revisoren müssen vom Verwaltungsrat und von einem Aktionär, der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag unvereinbar sind. Sie dürfen keine besonderen Vorteile annehmen.[^art_727c-2]
 
 <sup>2</sup> Sie müssen auch von Gesellschaften, die dem gleichen Konzern angehören, unabhängig sein, sofern ein Aktionär oder ein Gläubiger dies verlangt.
 
 [^art_727c-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_727c-2]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ###### 4. Wahl einer Handelsgesellschaft oder Genossenschaft
 
@@ -10493,7 +10500,7 @@ Bei Gesellschaften, die von besonders befähigten Revisoren geprüft werden müs
 
 #### Vierter Abschnitt: Herabsetzung des Aktienkapitals
 
-##### A. Herab- setzungsbeschluss
+##### A. Herabsetzungsbeschluss
 
 ###### Art. 732 <a id="art-732"></a>
 
@@ -10556,9 +10563,11 @@ Erfolgt die Auflösung der Gesellschaft nicht durch Konkurs oder richterliches U
 
 ###### III. Folgen
 
-###### Art. 738 <a id="art-738"></a>
+###### Art. 738[^art_738-1] <a id="art-738"></a>
 
-Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle der Fusion, der Übernahme durch eine Körperschaft des öffentlichen Rechts und der Umwandlung in eine Gesellschaft mit beschränkter Haftung.
+Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle der Fusion, der Aufspaltung und der Übertragung ihres Vermögens auf eine Körperschaft des öffentlichen Rechts.
+
+[^art_738-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ##### B. Auflösung mit Liquidation
 
@@ -10660,45 +10669,11 @@ Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an
 
 ##### C. Auflösung ohne Liquidation
 
-###### I. Fusion
+###### I. ...
 
-###### 1. Übernahme einer Aktiengesellschaft durch eine andere
+###### Art. 748─750[^art_748-1] <a id="art-748"></a>
 
-###### Art. 748 <a id="art-748"></a>
-
-Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer andern Aktiengesellschaft übernommen wird, so kommen folgende Bestimmungen zur Anwendung:
-
-- 1. Für die Gläubiger der aufgelösten Gesellschaft hat der Verwaltungsrat der übernehmenden Gesellschaft nach den für die Liquidation geltenden Vorschriften einen Schuldenruf zu erlassen.
-- 2. Das Vermögen der aufgelösten Gesellschaft ist so lange getrennt zu verwalten, bis ihre Gläubiger befriedigt oder sichergestellt sind. Die Verwaltung ist von der übernehmenden Gesellschaft zu führen.
-- 3. Die Mitglieder des Verwaltungsrates der übernehmenden Gesellschaft sind den Gläubigern persönlich und solidarisch dafür verantwortlich, dass die Verwaltung getrennt geführt wird.
-- 4. Für die Dauer der getrennten Vermögensverwaltung bleibt der bisherige Gerichtsstand der Gesellschaft bestehen.
-- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Gesellschaft zu der übernehmenden Gesellschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Gesellschaft. Im Konkurse der übernehmenden Gesellschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur Befriedigung der Gläubiger der aufgelösten Gesellschaft zu verwenden.
-- 6. Die Vereinigung des Vermögens der beiden Gesellschaften ist erst in dem Zeitpunkte zulässig, in dem das Vermögen einer aufgelösten Gesellschaft unter die Aktionäre verteilt werden darf.
-- 7. Die Auflösung der Gesellschaft ist zur Eintragung in das Handelsregister anzumelden; nach Befriedigung oder Sicherstellung ihrer Gläubiger ist die Löschung zu veranlassen.
-- 8. Nach Eintragung der Auflösung werden die zur Abfindung bestimmten Aktien der übernehmenden Gesellschaft den Aktionären der aufgelösten Gesellschaft nach Massgabe des Fusionsvertrages ausgehändigt.
-
-###### 2. Vereinigung mehrerer Aktiengesellschaften
-
-###### Art. 749 <a id="art-749"></a>
-
-<sup>1</sup> Mehrere Aktiengesellschaften können durch eine neu zu gründende Aktiengesellschaft in der Weise übernommen werden, dass das Vermögen der bisherigen Gesellschaften ohne Liquidation in das Vermögen der neu zu gründenden Gesellschaft übergeht.
-
-<sup>2</sup> Auf eine solche Fusion kommen die Vorschriften über die Gründung der Aktiengesellschaft sowie diejenigen betreffend die Übernahme einer Aktiengesellschaft durch eine andere zur Anwendung.
-
-<sup>3</sup> Überdies gelten folgende Bestimmungen:
-
-- 1. In öffentlicher Urkunde haben die Gesellschaften den Fusionsvertrag abzuschliessen, die Statuten der neuen Gesellschaft festzusetzen, die Übernahme sämtlicher Aktien und die Einbringung der Vermögens der bisherigen Gesellschaften zu bestätigen und die notwendigen Organe der neuen Gesellschaft zu ernennen.
-- 2. Der Fusionsvertrag ist von der Generalversammlung einer je den der bisherigen Gesellschaften zu genehmigen.
-- 3. Auf Grund der Genehmigungsbeschlüsse wird in öffentlicher Urkunde die neue Gesellschaft als gegründet erklärt und in das Handelsregister eingetragen.
-- 4. Hierauf werden die Aktien der neuen Gesellschaft nach Massgabe des Fusionsvertrages gegen Ablieferung der alten Aktien ausgehändigt.
-
-###### 3. Übernahme durch eine Kommanditaktiengesellschaft
-
-###### Art. 750 <a id="art-750"></a>
-
-<sup>1</sup> Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer Kommanditaktiengesellschaft übernommen wird, so haften die Mitglieder des Verwaltungsrates der Kommanditaktiengesellschaft persönlich und solidarisch für die Verpflichtungen der aufgelösten Aktiengesellschaft.
-
-<sup>2</sup> Im übrigen finden die Vorschriften betreffend die Übernahme durch eine andere Aktiengesellschaft entsprechende Anwendung.
+[^art_748-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ###### II. Übernahme durch eine Körperschaft des öffentlichen Rechts
 
@@ -10858,7 +10833,7 @@ Alle mit der Prüfung der Jahres- und Konzernrechnung, der Gründung, der Kapita
 
 <sup>3</sup> Für Änderungen im Bestande der unbeschränkt haftenden Mitglieder bedarf es der Zustimmung der bisherigen Mitglieder und der Änderung der Statuten.
 
-##### II. Zustimmung zu General- versammlungsbeschlüssen
+##### II. Zustimmung zu Generalversammlungsbeschlüssen
 
 ###### Art. 766 <a id="art-766"></a>
 
@@ -10900,7 +10875,9 @@ Beschlüsse der Generalversammlung über Umwandlung des Gesellschaftszweckes, Er
 
 <sup>2</sup> Im übrigen gelten für die Auflösung der Kommanditaktiengesellschaft die gleichen Vorschriften wie für die Auflösung der Aktiengesellschaft; doch kann eine Auflösung durch Beschluss der Generalversammlung vor dem in den Statuten festgesetzten Termin nur mit Zustimmung der Verwaltung erfolgen.
 
-<sup>3</sup> Für die Übernahme durch eine Aktiengesellschaft oder eine andere Kommanditaktiengesellschaft gelten die Bestimmungen über die Fusion von Aktiengesellschaften.
+<sup>3</sup> …[^art_770-1]
+
+[^art_770-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 #### E. Kündigung
 
@@ -11285,7 +11262,7 @@ Die für die Aktiengesellschaft geltenden Bestimmungen über die Bilanz und die 
 
 <sup>3</sup> Der Anspruch auf Rückerstattung verjährt in fünf Jahren, bei gutgläubigem Bezug in zwei Jahren, vom Empfange der Zahlung an gerechnet.
 
-##### F. Erwerbung oder Pfand- nahme eigener Anteile
+##### F. Erwerbung oder Pfandnahme eigener Anteile
 
 ###### Art. 807 <a id="art-807"></a>
 
@@ -11460,41 +11437,11 @@ Erfolgt die Auflösung nicht durch Konkurs, so ist sie von den Geschäftsführer
 
 Für die Bestellung und Abberufung von Liquidatoren, für die Durchführung der Liquidation, die Löschung der Gesellschaft im Handelsregister und die Aufbewahrung der Geschäftsbücher gelten die Bestimmungen des Aktienrechts.
 
-##### E. Umwandlung einer Aktiengesellschaft in eine Gesellschaft mit beschränkter Haftung
-
-###### I. Voraussetzungen
-
-###### Art. 824 <a id="art-824"></a>
-
-Eine Aktiengesellschaft kann unter folgenden Voraussetzungen ohne Liquidation in eine Gesellschaft mit beschränkter Haftung umgewandelt werden:
-
-- 1. Das Stammkapital der Gesellschaft mit beschränkter Haftung darf nicht geringer sein als das Grundkapital der Aktiengesellschaft.
-- 2. Den Aktionären ist durch eine Bekanntmachung in der in den Statuten vorgeschriebenen Form Gelegenheit zu geben, sich bis zum Nominalbeträge ihrer Aktien bei der neuen Gesellschaft zu beteiligen.
-- 3. Diese Beteiligungen müssen zusammen mindestens zwei Drittteile des Grundkapitals der bisherigen Gesellschaft betragen.
-
-###### II. Rechte der Aktionäre
-
-###### Art. 825 <a id="art-825"></a>
-
-<sup>1</sup> Jeder Aktionär, der sich nicht oder nur mit einem Teile seiner Aktien bei der neuen Gesellschaft beteiligt, kann von dieser die Auszahlung seines verhältnismässigen Anteils am Vermögen der aufgelösten Gesellschaft verlangen.
-
-<sup>2</sup> Dieser Anteil wird auf Grund einer Bilanz berechnet, die der Genehmigung der Generalversammlung der Aktionäre mit einer Mehrheit von mindestens drei Vierteilen des vertretenen Grundkapitals bedarf.
-
-###### III. Rechte der Gläubiger
-
-###### Art. 826 <a id="art-826"></a>
-
-<sup>1</sup> Das Vermögen der aufgelösten Gesellschaft geht mit der Eintragung der neuen Gesellschaft ohne weiteres auf diese über.
-
-<sup>2</sup> Unverzüglich nach der Eintragung der neuen Gesellschaft in das Handelsregister sind die Gläubiger der aufgelösten Gesellschaft durch dreimalige Bekanntmachung in der in den Statuten vorgesehenen Form zur Einreichung ihrer Ansprüche binnen angemessener Frist aufzufordern mit dem Beifügen, dass die Schuld auf die neue Gesellschaft übergeht, sofern nicht ausdrücklich Widerspruch erhoben wird.
-
-<sup>3</sup> Die Gläubiger, die ihre Forderungen anmelden, ohne die neue Gesellschaft als Schuldnerin anzunehmen, sind zu befriedigen oder sicherzustellen. Auszahlungen aus dem Vermögen der aufgelösten Gesellschaft an deren Aktionäre dürfen erst stattfinden, nachdem die Rechte aller dieser Gläubiger in der angegebenen Weise gewahrt sind.
-
-<sup>4</sup> Die Geschäftsführer sind den Gläubigern der aufgelösten Gesellschaft persönlich und solidarisch für die Beobachtung dieser Vorschriften verantwortlich.
-
-<sup>5</sup> Die Auflösung der Gesellschaft ist zur Eintragung in das Handelsregister anzumelden. Nach Befriedigung oder Sicherstellung der Gläubiger, welche die neue Gesellschaft nicht als Schuldnerin annehmen, ist die Löschung der aufgelösten Gesellschaft zu veranlassen.
-
 #### Fünfter Abschnitt: Verantwortlichkeit
+
+##### Art. 824─826[^art_824-1] <a id="art-824"></a>
+
+[^art_824-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### Art. 827 <a id="art-827"></a>
 
@@ -11741,7 +11688,7 @@ Ist die Zugehörigkeit zu einer Genossenschaft mit einer Beamtung oder Anstellun
 
 <sup>3</sup> Die Bestimmung betreffend den Übergang der Mitgliedschaft bei Veräusserung des Grundstückes bedarf zu ihrer Gültigkeit gegenüber Dritten der Vormerkung im Grundbuche.
 
-##### F. Austritt des Rechtsnach- folgers
+##### F. Austritt des Rechtsnachfolgers
 
 ###### Art. 851 <a id="art-851"></a>
 
@@ -11791,7 +11738,7 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 <sup>2</sup> Die Statuten können bestimmen, dass jeder Genossenschafter berechtigt ist, auf Kosten der Genossenschaft eine Abschrift der Betriebsrechnung und der Bilanz zu verlangen.
 
-###### 2. Auskunft- erteilung
+###### 2. Auskunfterteilung
 
 ###### Art. 857 <a id="art-857"></a>
 
@@ -11969,7 +11916,7 @@ Bestimmungen der Statuten, welche die Haftung auf bestimmte Zeit oder auf besond
 
 [^art_873-1]: SR 281.1
 
-###### f. Änderung der Haftungs- bestimmungen
+###### f. Änderung der Haftungsbestimmungen
 
 ###### Art. 874 <a id="art-874"></a>
 
@@ -12109,9 +12056,9 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>1</sup> Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit absoluter Mehrheit der abgegebenen Stimmen. Dasselbe gilt für Beschlüsse und Wahlen, die auf dem Wege der Urabstimmung vorgenommen werden.
 
-<sup>2</sup> Für die Auflösung und die Fusion der Genossenschaft sowie für die Abänderung der Statuten bedarf es einer Mehrheit von zwei
+<sup>2</sup> Für die Auflösung der Genossenschaft sowie für die Abänderung der Statuten bedarf es einer Mehrheit von zwei Dritteln der abgegebenen Stimmen. Die Statuten können die Bedingungen für diese Beschlüsse noch erschweren.[^art_888-1]
 
-Dritteilen der abgegebenen Stimmen. Die Statuten können die Bedingungen für diese Beschlüsse noch erschweren.
+[^art_888-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ###### 2. Bei Erhöhung der Leistungen der Genossenschafter
 
@@ -12161,7 +12108,9 @@ Dritteilen der abgegebenen Stimmen. Die Statuten können die Bedingungen für di
 
 <sup>1</sup> Die konzessionierten Versicherungsgenossenschaften mit über 1000 Mitgliedern können durch die Statuten die Befugnisse der Generalversammlung ganz oder zum Teil der Verwaltung übertragen.
 
-<sup>2</sup> Unübertragbar sind die Befugnisse der Generalversammlung zur Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung und zur Fusion der Genossenschaft.
+<sup>2</sup> Unübertragbar sind die Befugnisse der Generalversammlung zur Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung, zur Fusion, zur Spaltung und zur Umwandlung der Rechtsform der Genossenschaft.[^art_893-1]
+
+[^art_893-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ##### B. Verwaltung
 
@@ -12361,23 +12310,11 @@ Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von de
 
 <sup>5</sup> Der Entscheid hierüber steht, wenn die Statuten es nicht anders ordnen, der Generalversammlung zu.
 
-##### D. Fusion
+##### D. ...
 
-###### Art. 914 <a id="art-914"></a>
+###### Art. 914[^art_914-1] <a id="art-914"></a>
 
-Wird eine Genossenschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer andern Genossenschaft übernommen wird, so kommen folgende Bestimmungen zur Anwendung:
-
-- 1. Für die Gläubiger der aufgelösten Genossenschaft hat die Verwaltung der übernehmenden Genossenschaft nach den für die Liquidation geltenden Vorschriften einen Schuldenruf zu erlassen.
-- 2. Das Vermögen der aufgelösten Genossenschaft ist so lange getrennt zu verwalten, bis ihre Gläubiger befriedigt oder sichergestellt sind. Die Verwaltung ist von der übernehmenden Genossenschaft zu führen.
-- 3. Die Mitglieder der Verwaltung der übernehmenden Genossenschaft sind den Gläubigern persönlich und solidarisch dafür verantwortlich, dass die Verwaltung getrennt geführt wird.
-- 4. Für die Dauer der getrennten Vermögensverwaltung bleibt der bisherige Gerichtsstand der Genossenschaft bestehen.
-- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Genossenschaft zu der übernehmenden Genossenschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Genossenschaft. Im Konkurse der übernehmenden Genossenschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur Befriedigung der Gläubiger der aufgelösten Genossenschaft zu verwenden.
-- 6. Die Vereinigung des Vermögens der beiden Genossenschaften ist erst in dem Zeitpunkte zulässig, in dem über das Vermögen einer aufgelösten Genossenschaft verfügt werden darf.
-- 7. Die Auflösung der Genossenschaft ist zur Eintragung in das Handelsregister anzumelden; nach Befriedigung oder Sicherstellung ihrer Gläubiger ist die Löschung zu veranlassen.
-- 8. Mit der Eintragung der Auflösung der Genossenschaft in das Handelsregister gelten deren Mitglieder als Genossenschafter der übernehmenden Genossenschaft mit allen Rechten und Pflichten.
-- 9. Während der Dauer der getrennten Vermögensverwaltung können die Mitglieder der aufgelösten Genossenschaft nur für deren Verbindlichkeiten und nach Massgabe der bisherigen Haftungsgrundsätze in Anspruch genommen werden.
-- 10. Während der gleichen Dauer kann, soweit die Haftung der Mitglieder der aufgelösten Genossenschaft oder ihre Nachschusspflicht durch die Vereinigung eine Minderung erfährt, diese Minderung den Gläubigern der aufgelösten Genossenschaft nicht entgegengehalten werden.
-- 11. Wenn infolge der Fusion für die Mitglieder der aufgelösten Genossenschaft die persönliche Haftung oder die Nachschusspflicht eingeführt oder vermehrt wird, so kann der Fusionsbeschluss nur mit einer Mehrheit von drei Vierteilen sämtlicher Genossenschafter gefasst werden. Die Vorschriften über die Haftung und die Nachschusspflicht sind auf die Genossenschafter nicht anwendbar, die dem Fusionsbeschluss nicht zugestimmt haben und überdies binnen drei Monaten seit der Veröffentlichung des Beschlusses den Austritt erklären.
+[^art_914-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### E. Übernahme durch eine Körperschaft des öffentlichen Rechts
 
@@ -12573,6 +12510,18 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 
 Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur Eintragung in das Handelsregister.
 
+###### Identifikationsnummer
+
+###### Art. 936*a*[^art_936a-1] <a id="art-936a"></a>
+
+<sup>1</sup> Die im Handelsregister eingetragenen Einzelfirmen, Kollektiv- und Kommanditgesellschaften, Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und Institute des öffentlichen Rechts erhalten eine Identifikationsnummer.
+
+<sup>2</sup> Die Identifikationsnummer bleibt während des Bestehens des Rechtsträgers unverändert, so insbesondere auch bei der Sitzverlegung, der Umwandlung und der Änderung des Namens oder der Firma.
+
+<sup>3</sup> Der Bundesrat erlässt Ausführungsvorschriften. Er kann vorsehen, dass die Identifikationsnummer nebst der Firma auf Briefen, Bestellscheinen und Rechnungen anzugeben ist.
+
+[^art_936a-1]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+
 ##### IV. Änderungen
 
 ###### Art. 937 <a id="art-937"></a>
@@ -12595,7 +12544,7 @@ Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf 
 
 <sup>3</sup> Nach Schluss des Konkursverfahrens ist auf die amtliche Mitteilung des Schlusserkenntnisses hin die Gesellschaft oder Genossenschaft im Handelsregister zu löschen.
 
-##### VII. Pflichten des Register- führers
+##### VII. Pflichten des Registerführers
 
 ###### 1. Prüfungspflicht
 
@@ -12727,7 +12676,7 @@ Wer zur Anmeldung einer Eintragung in das Handelsregister verpflichtet ist und d
 
 <sup>2</sup> Der Übernehmer darf jedoch mit ausdrücklicher oder stillschweigender Zustimmung der früheren Inhaber oder ihrer Erben die bisherige Firma weiterführen, sofern in einem Zusatz das Nachfolgeverhältnis zum Ausdruck gebracht und der neue Inhaber genannt wird.
 
-##### VI. Namens- änderung
+##### VI. Namensänderung
 
 ###### Art. 954 <a id="art-954"></a>
 
@@ -13107,7 +13056,7 @@ Der gezogene Wechsel enthält:
 
 Der Wechsel kann bei einem Dritten, am Wohnorte des Bezogenen oder an einem anderen Orte zahlbar gestellt werden.
 
-###### 5. Zins- versprechen
+###### 5. Zinsversprechen
 
 ###### Art. 995 <a id="art-995"></a>
 
@@ -13195,7 +13144,7 @@ II. Indossament
 - 2. den Wechsel durch ein Blankoindossament oder an eine bestimmte Person weiter indossieren;
 - 3. den Wechsel weiter begeben, ohne das Blankoindossament auszufüllen und ohne ihn zu indossieren.
 
-###### b. Garantie- funktion
+###### b. Garantiefunktion
 
 ###### Art. 1005 <a id="art-1005"></a>
 
@@ -13227,7 +13176,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>3</sup> Die in dem Vollmachtsindossament enthaltene Vollmacht erlischt weder mit dem Tod noch mit dem Eintritt der Handlungsunfähigkeit des Vollmachtgebers.
 
-###### 7. Offenes Pfand- indossament
+###### 7. Offenes Pfandindossament
 
 ###### Art. 1009 <a id="art-1009"></a>
 
@@ -13235,7 +13184,7 @@ Wer aus dem Wechsel in Anspruch genommen wird, kann dem Inhaber keine Einwendung
 
 <sup>2</sup> Die Wechselverpflichteten können dem Inhaber keine Einwendungen entgegensetzen, die sich auf ihre unmittelbaren Beziehungen zu dem Indossanten gründen, es sei denn, dass der Inhaber bei dem Erwerb des Wechsels bewusst zum Nachteil des Schuldners gehandelt hat.
 
-###### 8. Nach- indossament
+###### 8. Nachindossament
 
 ###### Art. 1010 <a id="art-1010"></a>
 
@@ -13395,7 +13344,7 @@ V. Verfall
 
 <sup>5</sup> Der Ausdruck «halber Monat» bedeutet fünfzehn Tage.
 
-###### 5. Zeit- berechnung nach altem Stil
+###### 5. Zeitberechnung nach altem Stil
 
 ###### Art. 1027 <a id="art-1027"></a>
 
@@ -13956,7 +13905,7 @@ Erachtet der Richter die Darstellung des Gesuchstellers über den frühern Besit
 
 XIV. Allgemeine Vorschriften
 
-###### 1. Frist- bestimmungen
+###### 1. Fristbestimmungen
 
 ###### a. Feiertage
 
@@ -13968,7 +13917,7 @@ XIV. Allgemeine Vorschriften
 
 [^art_1081-1]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
 
-###### b. Frist- berechnung
+###### b. Fristberechnung
 
 ###### Art. 1082 <a id="art-1082"></a>
 
@@ -14239,7 +14188,7 @@ Ein Indossament auf einem Inhabercheck macht den Indossanten nach den Vorschrift
 
 Ist der Check einem früheren Inhaber irgendwie abhanden gekommen, so ist der Inhaber, in dessen Hände der Check gelangt ist – sei es, dass es sich um einen Inhabercheck handelt, sei es, dass es sich um einen durch Indossament übertragbaren Check handelt und der Inhaber sein Recht gemäss Artikel 1110 nachweist –, zur Herausgabe des Checks nur verpflichtet, wenn er ihm in bösem Glauben erworben hat oder ihm beim Erwerb eine grobe Fahrlässigkeit zur Last fällt.
 
-###### 6. Rechte aus dem Nach- indossament
+###### 6. Rechte aus dem Nachindossament
 
 ###### Art. 1113 <a id="art-1113"></a>
 
@@ -14277,7 +14226,7 @@ Ist der Check einem früheren Inhaber irgendwie abhanden gekommen, so ist der In
 
 <sup>4</sup> Die vorstehend erwähnten Fristen beginnen an dem Tage zu laufen, der in dem Check als Ausstellungstag angegeben ist.
 
-###### 3. Zeit- berechnung nach altem Stil
+###### 3. Zeitberechnung nach altem Stil
 
 ###### Art. 1117 <a id="art-1117"></a>
 
@@ -14464,7 +14413,7 @@ In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu verstehen, 
 
 [^art_1135-1]: SR 952.0
 
-###### 2. Frist- bestimmungen
+###### 2. Fristbestimmungen
 
 ###### a. Feiertage
 
@@ -14478,7 +14427,7 @@ Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Fri
 
 [^art_1136-1]: Hinsichtlich der gesetzlichen Fristen des eidgenössischen Rechts und der kraft eidgenössischen Rechts von Behörden angesetzten Fristen wird heute der Samstag einem anerkannten Feiertag gleichgestellt (Art. 1 des BG vom 21. Juni 1963 über den Fristenlauf an Samstagen – SR 173.110.3).
 
-###### b. Frist- berechnung
+###### b. Fristberechnung
 
 ###### Art. 1137 <a id="art-1137"></a>
 
@@ -14741,7 +14690,7 @@ Warenpapiere, die von einem Lagerhalter oder Frachtführer als Wertpapier ausges
 
 <sup>3</sup> Der Vertreter ist zu solchen Verhandlungen einzuladen und hat Anspruch auf rechtzeitige Mitteilung der für die Verhandlungen massgebenden Grundlagen.
 
-###### 3. Bei pfand- gesicherten Anleihen
+###### 3. Bei pfandgesicherten Anleihen
 
 ###### Art. 1161 <a id="art-1161"></a>
 
@@ -14889,7 +14838,7 @@ Der Bundesrat erlässt die Vorschriften über die Einberufung der Gläubigervers
 
 <sup>2</sup> Zu einer Vermehrung der Gläubigerrechte ist die Gläubigergemeinschaft ohne Zustimmung des Schuldners nicht befugt.
 
-###### b. Gleich- behandlung
+###### b. Gleichbehandlung
 
 ###### Art. 1174 <a id="art-1174"></a>
 
@@ -15416,11 +15365,9 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 [^art_3-3]: Dieser Art. hat heute eine neue Fassung.
 
-#### III. Umwandlung von Genossenschaften
+##### Art. 4[^art_4-3] <a id="art-4-5"></a>
 
-##### Art. 4 <a id="art-4-5"></a>
-
-Der Bundesrat kann allgemein oder im einzelnen Fall Vorschriften über die Umwandlung einer Genossenschaft in eine Handelsgesellschaft ohne Liquidation erlassen. Er hat dabei die Interessen der Genossenschafter und der Gläubiger angemessen zu berücksichtigen.
+[^art_4-3]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ### C. Bilanzvorschriften
 
