@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [0.831.109.232.2](0.831.109.232.2%20Vereinbarung%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Quebec%20%28mit%20Schlussprotokoll%29.md) | Vereinbarung vom 25. Februar 1994 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Quebec (mit Schlussprotokoll) |  | 1995-10-01 | 1995-10-01 ([AS 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.22](0.831.109.232.22%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20der%20Vereinbarung%20mit%20Quebec%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 25. Februar 1994 zur Durchführung der Vereinbarung zwischen der Schweizerischen Eidgenossenschaft und Quebec über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
 | [0.831.109.258.1](0.831.109.258.1%20Abkommen%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%20Sicherheit%20%281995%29.md) | Abkommen vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
+| [0.831.109.258.12](0.831.109.258.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%E2%80%A6%20%281998%29.md) | Verwaltungsvereinbarung vom 20. Mai 1998 zur Durchführung des Abkommens vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
 | [0.831.109.332.1](0.831.109.332.1%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Abkommen vom 21. September 1959 zwischen der Schweiz und Spanien über Soziale Sicherheit (mit Schlussprotokoll und Briefwechsel) |  | 1960-07-01 | 1970-09-01 ([AS 1960 793](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 13. Oktober 1969 zwischen der Schweizerischen Eidgenossenschaft und Spanien über Soziale Sicherheit (mit Schlussprotokoll) |  | 1970-09-01 | 1983-11-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.332.21](0.831.109.332.21%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20%C3%BCber%20Soziale%20Sicherheit%20in%20seiner%20durch%E2%80%A6%20%281990%29.md) | Verwaltungsvereinbarung vom 19. April 1990 zur Durchführung des Abkommens über Soziale Sicherheit vom 13. Oktober 1969 in seiner durch das Zusatzabkommen vom 11. Juni 1982 geänderten Fassung zwischen der Schweiz und Spanien |  | 1990-08-01 | 1990-08-01 ([AS 1990 1273](https://fedlex.data.admin.ch/eli/oc/1990/1273_1273_1273)) |
