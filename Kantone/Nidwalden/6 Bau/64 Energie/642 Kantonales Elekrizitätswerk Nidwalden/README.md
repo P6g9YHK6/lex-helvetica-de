@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 |---|---|---|---|---|
 | [642.12](642.12%20Reglement%20%C3%BCber%20die%20Bedingungen%20f%C3%BCr%20die%20Abgabe%20elektrischer%20Energie.md) | Reglement über die Bedingungen für die Abgabe elektrischer Energie |  | 1986-04-01 | 1986-04-01 |
 | [642.121](642.121%20Reglement%20zur%20Bestimmung%20der%20Kostenbeitr%C3%A4ge%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement zur Bestimmung der Kostenbeiträge für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 1995-01-01 |
+| [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |

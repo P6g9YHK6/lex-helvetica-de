@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [714.13](714.13%20Verordnung%20%C3%BCber%20die%20Fonds%20des%20Kantonsspitals.md) | Verordnung über die Fonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
 | [714.151](714.151%20Spitalabkommen%20zwischen%20dem%20Kanton%20Luzern%20vertreten%20durch%20das%20Gesundheits-%20und%20Sozialdepartement%E2%80%A6.md) | Spitalabkommen zwischen dem Kanton Luzern vertreten durch das Gesundheits- und Sozialdepartement und dem Kanton Nidwalden vertreten durch die Gesundheitsdirektion betreffend die Kostenregelung für die Behandlung von Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Nidwalden, die im Kantonsspital Luzern (inkl. Kinderspital) Zentrumsleistungen beanspruchen |  | 1997-01-01 | 1997-01-01 |
 | [714.152](714.152%20Spitalabkommen%20zwischen%20dem%20Kanton%20Luzern%20vertreten%20durch%20das%20Gesundheits-%20und%20Sozialdepartement%E2%80%A6.md) | Spitalabkommen zwischen dem Kanton Luzern vertreten durch das Gesundheits- und Sozialdepartement und dem Kanton Basel-Stadt / Kantonsspital Basel vertreten durch das Sanitätsdepartement und dem Kanton Nidwalden vertreten durch die Gesundheitsdirektion über die Zusammenarbeit im Bereich der Herzchirurgie / interventionelle Kardiologie und die Abgeltung der Leistungen |  | 1997-01-01 | 1997-01-01 |
+| [714.3](714.3%20Gesetz%20%C3%BCber%20die%20Beitragsleistung%20an%20station%C3%A4re%20Einrichtungen%20f%C3%BCr%20Hilfebed%C3%BCrftige%E2%80%A6%20%28Heimbeitragsgesetz%29.md) | Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden | Heimbeitragsgesetz | 1999-01-01 | 1999-01-01 |
 | [714.327](714.327%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patienten%20aus%20dem%20Kanton%20Nidwalden%20im%20Kinder%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
 | [714.341](714.341%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Alters-%20und%20Pflegeheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Alters- und Pflegeheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.341.1](714.341.1%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%2C%20vertreten%20durch%20den%20Regierungsrat%2C%20und%20der%20Stiftung%20Alters%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden, vertreten durch den Regierungsrat, und der Stiftung Alters- und Pflegeheim, Stans, vertreten durch die Verwaltungskommission, betreffend Defizitbeiträge des Kantons für Patienten im Pflegeheim der Stiftung mit zivilrechtlichem Wohnsitz in Nidwalden |  | 1992-07-08 | 1992-07-08 |
