@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [VII C/12](12%20Nationalstrassen/) | Nationalstrassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="12%20Nationalstrassen/VII%20C-12-1%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen.md">VII C/12/1</a> Kantonale Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen vom 8. März 1960</details> |
 | [VII C/13](13%20Alpenp%C3%A4sse/) | Alpenpässe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Alpenp%C3%A4sse/VII%20C-13-1%20Beschluss%20betreffend%20die%20Alpenp%C3%A4sse.md">VII C/13/1</a> Beschluss betreffend die Alpenpässe</details> |
