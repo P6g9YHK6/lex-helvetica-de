@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -32,5 +32,9 @@
 | [439.22](439.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 1999-08-01 |
 | [439.23](439.23%20Reglement%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome.md) | Reglement über die Anerkennung kantonaler Fachhochschuldiplome |  | 1999-08-01 | 1999-08-01 |
 | [439.24](439.24%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
+| [439.25](439.25%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 |  | 2001-01-01 | 2001-01-01 |
+| [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-01-01 | 1998-01-01 |
+| [439.25-1](439.25-1%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2001-01-01 | 2001-01-01 |
+| [439.26-1](439.26-1%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Universit%C3%A4tskantonen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
