@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [264](264%20Sozialversicherungsrechtspflege/) | Sozialversicherungsrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="264%20Sozialversicherungsrechtspflege/264.1%20Verordnung%20%C3%BCber%20die%20Sozialversicherungsrechtspflege.md">264.1</a> Verordnung über die Sozialversicherungsrechtspflege</details> |
 | [265](265%20Verwaltungs-%20und%20Verfassungsrechtspflege/) | Verwaltungs- und Verfassungsrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="265%20Verwaltungs-%20und%20Verfassungsrechtspflege/265.2%20Verordnung%20%C3%BCber%20das%20Verfahren%20vor%20dem%20Verfassungsgericht%20%28Verfassungsgerichtsverordnung%29.md">265.2</a> Verordnung über das Verfahren vor dem Verfassungsgericht</details> |
 | [266](266%20Enteignung/) | Enteignung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="266%20Enteignung/266.1%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28Kantonales%20Enteignungsgesetz%2C%20kEntG%29.md">266.1</a> Gesetz über die Enteignung<br>📄 <a href="266%20Enteignung/266.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28Kantonale%20Enteignungsverordnung%2C%20kEntV%29.md">266.11</a> Vollzugsverordnung zum Gesetz über die Enteignung</details> |
-| [268](268%20Beurkundungsrecht/) | Beurkundungsrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="268%20Beurkundungsrecht/268.111%20Reglement%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsreglement%29.md">268.111</a> Reglement über die öffentliche Beurkundung</details> |
+| [268](268%20Beurkundungsrecht/) | Beurkundungsrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="268%20Beurkundungsrecht/268.1%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beurkundungen%20%28Beurkundungsgesetz%29.md">268.1</a> Gesetz über die öffentlichen Beurkundungen<br>📄 <a href="268%20Beurkundungsrecht/268.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsverordnung%29.md">268.11</a> Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung<br>📄 <a href="268%20Beurkundungsrecht/268.111%20Reglement%20%C3%BCber%20die%20%C3%B6ffentliche%20Beurkundung%20%28Beurkundungsreglement%29.md">268.111</a> Reglement über die öffentliche Beurkundung</details> |
