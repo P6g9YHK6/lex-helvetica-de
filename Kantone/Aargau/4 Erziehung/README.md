@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [40](40%20Allgemeines/) | Allgemeines | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Allgemeines/400%20Interkantonale%20Vereinbarungen/">400</a> Interkantonale Vereinbarungen – Anerkennungen (5)<br>📂 <a href="40%20Allgemeines/401%20Schule/">401</a> Schule (3)<br>📂 <a href="40%20Allgemeines/403%20Finanzielles/">403</a> Finanzielles – Versicherungen (1)</details> |
+| [40](40%20Allgemeines/) | Allgemeines | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Allgemeines/400%20Interkantonale%20Vereinbarungen/">400</a> Interkantonale Vereinbarungen – Anerkennungen (6)<br>📂 <a href="40%20Allgemeines/401%20Schule/">401</a> Schule (3)<br>📂 <a href="40%20Allgemeines/403%20Finanzielles/">403</a> Finanzielles – Versicherungen (1)</details> |
 | [41](41%20Lehrkr%C3%A4fte/) | Lehrkräfte | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Lehrkr%C3%A4fte/411%20Dienstverh%C3%A4ltnis/">411</a> Dienstverhältnis – Besoldung (3)<br>📂 <a href="41%20Lehrkr%C3%A4fte/413%20Pensionen/">413</a> Pensionen – Zulagen (3)</details> |
 | [42](42%20Schulen/) | Schulen | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Schulen/420%20Schulabkommen/">420</a> Schulabkommen (4)<br>📂 <a href="42%20Schulen/421%20Volksschule/">421</a> Volksschule (4)<br>📂 <a href="42%20Schulen/422%20Berufsbildung/">422</a> Berufsbildung – Berufsschulen (3)<br>📂 <a href="42%20Schulen/423%20Mittelschulen/">423</a> Mittelschulen (2)<br>📂 <a href="42%20Schulen/425%20Lehrerbildung/">425</a> Lehrerbildung (1)<br>📂 <a href="42%20Schulen/426%20Fachhochschulen/">426</a> Fachhochschulen (9)<br>📂 <a href="42%20Schulen/427%20Hochschulen/">427</a> Hochschulen (3)<br>📂 <a href="42%20Schulen/428%20Besondere%20Betreuungsbed%C3%BCrfnisse/">428</a> Besondere Betreuungsbedürfnisse – Sonderschulung (3)</details> |
 | [45](45%20Erwachsenenbildung/) | Erwachsenenbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20Erwachsenenbildung/453%20Bildungsg%C3%A4nge/">453</a> Bildungsgänge (1)</details> |
