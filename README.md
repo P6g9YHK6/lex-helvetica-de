@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 210+ | 1825 | 210+ |
+| 220+ | 1825 | 210+ |
 
 ## Lizenz und Haftung
 
@@ -113,4 +113,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 | [5](5%20Landesverteidigung/) | Landesverteidigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke/74%20Verkehr/">74</a> Verkehr (2)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)</details> |
-| [Kantone](Kantone/) | Kantone | <details><summary>61 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (18)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (43)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>62 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (18)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (44)</details> |
