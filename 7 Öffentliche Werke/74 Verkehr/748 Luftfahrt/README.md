@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2003-08-01 ([AS 2003 2179](https://fedlex.data.admin.ch/eli/oc/2003/320)) |
+| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2004-09-01 ([AS 2004 3867](https://fedlex.data.admin.ch/eli/oc/2004/534)) |
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2003-09-15 ([AS 2003 3384](https://fedlex.data.admin.ch/eli/oc/2003/473)) |
 | [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 17. Oktober 1984 über die Wahrung der Lufthoheit (VWL) | VWL | 1984-11-01 | 2003-01-20 ([AS 2003 253](https://fedlex.data.admin.ch/eli/oc/2003/42)) |
 | [748.111.11](748.111.11%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20bei%20nicht%20eingeschr%C3%A4nktem%20Luftverkehr.md) | Verordnung vom 8. November 1989 über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr |  | 1989-12-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
