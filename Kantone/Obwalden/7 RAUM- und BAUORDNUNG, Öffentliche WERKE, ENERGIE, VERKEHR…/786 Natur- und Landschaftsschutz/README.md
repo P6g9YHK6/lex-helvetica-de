@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [786.47](786.47%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Schutz-%20und%20Nutzungsplanung%20Grosses%20Melchtal%20%281998%29.md) | Regierungsratsbeschluss über die kantonale Schutz- und Nutzungsplanung Grosses Melchtal |  | 1998-05-12 | - |
 | [786.48](786.48%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonalen%20Schutz-%20und%20Nutzungspl%C3%A4ne%20zur%20Erhaltung%20der%20national%E2%80%A6.md) | Regierungsratsbeschluss über die kantonalen Schutz- und Nutzungspläne zur Erhaltung der national bedeutenden Moore im Alpwirtschaftsgebiet der Gemeinden Kerns, Alpnach und Engelberg |  | 2000-09-21 | 2000-09-21 |
 | [786.49](786.49%20Regierungsratsbeschluss%20%C3%BCber%20die%20Landschaftsschutzgebiete%20von%20regionaler%20Bedeutung%20%28Teilerlass%20II%29.md) | Regierungsratsbeschluss über die Landschaftsschutzgebiete von regionaler Bedeutung (Teilerlass II) |  | 2002-04-19 | 2002-04-19 |
+| [786.50](786.50%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonalen%20Schutz-%20und%20Nutzungspl%C3%A4ne%20zur%20Erhaltung%20der%20national%E2%80%A6.md) | Regierungsratsbeschluss über die kantonalen Schutz- und Nutzungspläne zur Erhaltung der national bedeutenden Moore im Alpwirtschaftsgebiet der Gemeinden Giswil und Sarnen |  | 2002-08-12 | 2002-08-12 |
