@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [452.310.1](452.310.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20der%20Muota%20bei%20Hinteribach.md) | Konzession zur Ausnützung der Wasserkräfte der Muota bei Hinteribach |  | 1946-04-23 | 1946-04-23 |
 | [452.410](452.410%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Schwyz an das «Elektrizitätswerk des Bezirkes Schwyz» zur Ausnützung der Wasserkräfte an der Muota im Bisisthal |  | 1952-03-13 | 1952-03-13 |
 | [452.410.1](452.410.1%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%20an%20die%20zu%20gr%C3%BCndende%20Aktiengesellschaft%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Wasserrechtsverleihung des Bezirkes Schwyz an die zu gründende Aktiengesellschaft Elektrizitätswerk des Bezirks Schwyz |  | 1951-05-06 | 1951-05-06 |
+| [452.420](452.420%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Ab%C3%A4nderung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Abänderung der Wasserrechtsverleihung des Bezirkes Schwyz an die AG Elektrizitätswerk des Bezirkes Schwyz zur Ausnützung der Wasserkräfte der Muota |  | 1953-07-17 | 1953-07-17 |
