@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [51](51%20Milit%C3%A4r/) | Militär | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Milit%C3%A4r/515%20Angeh%C3%B6rige%20der%20Armee/">515</a> Angehörige der Armee (1)</details> |
 | [52](52%20Gesamtverteidigung%20und%20Katastrophenhilfe/) | Gesamtverteidigung und Katastrophenhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="52%20Gesamtverteidigung%20und%20Katastrophenhilfe/521%20Bev%C3%B6lkerungsschutz/">521</a> Bevölkerungsschutz (2)</details> |
