@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.100%20Kantonale%20Verordnung%20%C3%BCber%20die%20Familienzulagen%20%28kFamZV%29.md">836.100</a> Kantonale Verordnung über die Familienzulagen</details> |
+| [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Familienzulagen%20%28AGFamZG%29.md">836.1</a> Ausführungsgesetz zum Bundesgesetz über die Familienzulagen<br>📄 <a href="836%20Familienzulagen/836.100%20Kantonale%20Verordnung%20%C3%BCber%20die%20Familienzulagen%20%28kFamZV%29.md">836.100</a> Kantonale Verordnung über die Familienzulagen<br>📄 <a href="836%20Familienzulagen/836.2%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20an%20die%20Arbeitnehmer%20und%20%C3%BCber%20den%20kantonalen%20Familienfonds.md">836.2</a> Gesetz über die Familienzulagen an die Arbeitnehmer und über den kantonalen Familienfonds</details> |
 | [837](837%20Arbeitslosenversicherung/) | Arbeitslosenversicherung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosenversicherung/837.101%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20%C3%B6ffentlichen%20Arbeitslosenkasse.md">837.101</a> Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse<br>📄 <a href="837%20Arbeitslosenversicherung/837.102%20Reglement%20betreffend%20die%20Aufgaben%2C%20die%20Kompetenzen%20und%20die%20Organisation%20der%20tripartiten%20Kommissionen.md">837.102</a> Reglement betreffend die Aufgaben, die Kompetenzen und die Organisation der tripartiten Kommissionen<br>📄 <a href="837%20Arbeitslosenversicherung/837.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Rekurskommission%20in%20Sachen%E2%80%A6.md">837.103</a> Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Rekurskommission in Sachen Arbeitslosigkeit<br>📄 <a href="837%20Arbeitslosenversicherung/837.105%20Reglement%20%C3%BCber%20die%20Erkennung%20und%20Validierung%20erworbener%20F%C3%A4higkeiten.md">837.105</a> Reglement über die Erkennung und Validierung erworbener Fähigkeiten<br>📄 <a href="837%20Arbeitslosenversicherung/837.106%20Reglement%20%C3%BCber%20die%20zus%C3%A4tzlichen%20kantonalen%20Massnahmen%20zur%20beruflichen%20Wiedereingliederung.md">837.106</a> Reglement über die zusätzlichen kantonalen Massnahmen zur beruflichen Wiedereingliederung</details> |
 
 ## Erlasse
