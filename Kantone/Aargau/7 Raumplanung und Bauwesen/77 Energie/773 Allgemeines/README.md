@@ -1,0 +1,14 @@
+# 📂 AG 773: Allgemeines
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [773.531](773.531%20Reglement%20f%C3%BCr%20den%20Anschluss%20an%20das%20Niederspannungsnetz%20des%20Aargauischen%20Elektrizit%C3%A4tswerkes.md) | Reglement für den Anschluss an das Niederspannungsnetz des Aargauischen Elektrizitätswerkes |  | 1995-09-01 | 1995-09-01 |
+| [773.555](773.555%20Allgemeine%20Gesch%C3%A4ftsbedingungen%20f%C3%BCr%20den%20Verkauf%20elektrischer%E2%80%A6%20%28Wiederverk%C3%A4ufer-Abgabebedingungen%29.md) | Allgemeine Geschäftsbedingungen für den Verkauf elektrischer Energie in 16-kV-Hochspannung an Wiederverkäufer | Wiederverkäufer-Abgabebedingungen | 1995-09-01 | 1995-09-01 |
+| [773.557](773.557%20Allgemeine%20Gesch%C3%A4ftsbedingungen%20f%C3%BCr%20den%20Verkauf%20elektrischer%20Energie%E2%80%A6%20%28Endverbraucher-Abgabebedingungen%29.md) | Allgemeine Geschäftsbedingungen für den Verkauf elektrischer Energie in 16-kV-Hochspannung an Endverbraucher | Endverbraucher-Abgabebedingungen | 1995-09-01 | 1995-09-01 |
+| [773.571](773.571%20Reglement%20f%C3%BCr%20Strassenbeleuchtungen%20im%20Detailversorgungsgebiet%20des%20Aargauischen%20Elektrizit%C3%A4tswerkes.md) | Reglement für Strassenbeleuchtungen im Detailversorgungsgebiet des Aargauischen Elektrizitätswerkes |  | 1995-09-01 | 1995-09-01 |
