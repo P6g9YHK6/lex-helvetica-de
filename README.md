@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 53 | 1632 | 62 |
+| 54 | 1632 | 63 |
 
 ## Lizenz und Haftung
 
@@ -106,4 +106,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>53 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a>  (4)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a>  (6)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a>  (3)<br>📂 <a href="Kantone/Bern/">Bern</a>  (3)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a>  (5)<br>📂 <a href="Kantone/Glarus/">Glarus</a>  (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (2)<br>📂 <a href="Kantone/Obwalden/">Obwalden</a>  (1)<br>📂 <a href="Kantone/Schaffhausen/">Schaffhausen</a>  (1)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a>  (1)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a>  (13)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a>  (5)<br>📂 <a href="Kantone/Wallis/">Wallis</a>  (1)<br>📂 <a href="Kantone/Zug/">Zug</a>  (4)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a>  (2)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>54 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a>  (4)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a>  (6)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a>  (3)<br>📂 <a href="Kantone/Bern/">Bern</a>  (3)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a>  (5)<br>📂 <a href="Kantone/Glarus/">Glarus</a>  (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (2)<br>📂 <a href="Kantone/Obwalden/">Obwalden</a>  (2)<br>📂 <a href="Kantone/Schaffhausen/">Schaffhausen</a>  (1)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a>  (1)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a>  (13)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a>  (5)<br>📂 <a href="Kantone/Wallis/">Wallis</a>  (1)<br>📂 <a href="Kantone/Zug/">Zug</a>  (4)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a>  (2)</details> |
