@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [910](910%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Allgemeine%20Bestimmungen/910.2%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Bewirtschaftungsbeitr%C3%A4ge%20an%20die%20Landwirtschaft.md">910.2</a> Verordnung zur Bundesgesetzgebung über Bewirtschaftungsbeiträge an die Landwirtschaft</details> |
+| [911](911%20B%C3%A4uerlicher%20Grundbesitz/) | Bäuerlicher Grundbesitz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="911%20B%C3%A4uerlicher%20Grundbesitz/911.2%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20b%C3%A4uerlichen%20Bodenrechts.md">911.2</a> Verordnung über den Vollzug des bäuerlichen Bodenrechts<br>📄 <a href="911%20B%C3%A4uerlicher%20Grundbesitz/911.3%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md">911.3</a> Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 4. Oktober 1985</details> |
 | [916](916%20Produktion%20und%20Absatz/) | Produktion und Absatz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Produktion%20und%20Absatz/916.3%20Viehhandel/">916.3</a> Viehhandel (3)<br>📂 <a href="916%20Produktion%20und%20Absatz/916.5%20Rebbau/">916.5</a> Rebbau (1)</details> |
