@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [188.23](188.23%20Weisung%20des%20Katholischen%20Kirchenrates%20an%20die%20Katholischen%20Kirchenvorsteherschaften%20betreffend%E2%80%A6%20%28KGG%29%20%281997%29.md) | Weisung des Katholischen Kirchenrates an die Katholischen Kirchenvorsteherschaften betreffend die Ausübung des Stimm- und Wahlrechtes | KGG | 1997-01-23 | 1997-03-01 |
 | [188.23](188.23%20Weisung%20des%20Katholischen%20Kirchenrates%20an%20die%20Katholischen%20Kirchenvorsteherschaften%20betreffend%E2%80%A6.md) | Weisung des Katholischen Kirchenrates an die Katholischen Kirchenvorsteherschaften betreffend die Ausübung des Stimm- und Wahlrechtes |  | 1997-01-23 | 1997-03-01 |
 | [188.24](188.24%20Reglement%20f%C3%BCr%20die%20Katholische%20Synode%20%28Synodalreglement%29.md) | Reglement für die Katholische Synode | Synodalreglement | 1997-01-01 | 1997-01-01 |
+| [188.251](188.251%20Verordnung%20des%20Katholischen%20Kirchenrates%20%C3%BCber%20das%20Rechnungswesen%20der%20katholischen%20Kirchgemeinden%20%28RWV%29.md) | Verordnung des Katholischen Kirchenrates über das Rechnungswesen der katholischen Kirchgemeinden | RWV | 2005-01-01 | 2005-01-01 |
 | [188.252](188.252%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Zentralsteuer%20und%20den%20Finanzausgleich.md) | Verordnung der Katholischen Synode über die Zentralsteuer und den Finanzausgleich |  | 2002-12-12 | 2002-12-12 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche |  | 1985-01-01 | 1985-01-01 |
 | [188.261](188.261%20Reglement%20der%20Pensionskasse%20der%20Katholischen%20Landeskirche%20des%20Kantons%20Thurgau%20%28PKL%29%20in%20Frauenfeld.md) | Reglement der Pensionskasse der Katholischen Landeskirche des Kantons Thurgau (PKL) in Frauenfeld |  | 2005-01-01 | 2005-01-01 |
