@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2005-01-01 ([AS 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
 | [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20erkennungsdienstlicher%20Daten.md) | Verordnung über die Bearbeitung erkennungsdienstlicher Daten |  | 2002-01-01 | 2005-01-01 ([AS 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
 | [363](363%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Gesetz%29.md) | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
+| [363.1](363.1%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Verordnung%29.md) | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5279](https://fedlex.data.admin.ch/eli/oc/2004/812)) |
