@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [61](61%20Tierschutz/) | Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Tierschutz/615.1%20Verordnung%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz.md">615.1</a> Verordnung zum eidgenössischen Tierschutzgesetz</details> |
 | [64](64%20Schulen/) | Schulen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Schulen/645%20Besondere%20Dienste/">645</a> Besondere Dienste (1)<br>📂 <a href="64%20Schulen/648%20Schullasten/">648</a> Schullasten (1)<br>📂 <a href="64%20Schulen/649%20Interkantonale%20Vereinbarungen/">649</a> Interkantonale Vereinbarungen (1)</details> |
-| [68](68%20Berufliche%20Ausbildung/) | Berufliche Ausbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Berufliche%20Ausbildung/687%20Berufe%20im%20Gesundheitswesen/">687</a> Berufe im Gesundheitswesen (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/">689</a> Berufe im Bereich Informations- und Kommunikationstechnik (IKT) (1)</details> |
+| [68](68%20Berufliche%20Ausbildung/) | Berufliche Ausbildung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Berufliche%20Ausbildung/682%20Lehrerausbildung/">682</a> Lehrerausbildung (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/687%20Berufe%20im%20Gesundheitswesen/">687</a> Berufe im Gesundheitswesen (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/">689</a> Berufe im Bereich Informations- und Kommunikationstechnik (IKT) (1)</details> |
