@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [731.1](731.1%20Strassen/) | Strassen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="731.1%20Strassen/731.11%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrG%29.md">731.11</a> Gesetz über die Staatsstrassen<br>📄 <a href="731.1%20Strassen/731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md">731.111</a> Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen<br>📄 <a href="731.1%20Strassen/731.111.1%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20an%20die%20Auslagen%E2%80%A6%20%28Strassenbeitragsverordnung%29.md">731.111.1</a> Verordnung über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen</details> |
+| [731.1](731.1%20Strassen/) | Strassen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="731.1%20Strassen/731.11%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrG%29.md">731.11</a> Gesetz über die Staatsstrassen<br>📄 <a href="731.1%20Strassen/731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md">731.111</a> Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen<br>📄 <a href="731.1%20Strassen/731.111.1%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20an%20die%20Auslagen%E2%80%A6%20%28Strassenbeitragsverordnung%29.md">731.111.1</a> Verordnung über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen<br>📄 <a href="731.1%20Strassen/731.111.2%20Verzeichnis%20der%20Staatsstrassen.md">731.111.2</a> Verzeichnis der Staatsstrassen</details> |
