@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [814.104](814.104%20Beschluss%20%C3%BCber%20die%20Kosten%20und%20Geb%C3%BChren%20f%C3%BCr%20Verrichtungen%20im%20Umweltbereich.md) | Beschluss über die Kosten und Gebühren für Verrichtungen im Umweltbereich |  | 1991-04-01 | 1991-04-01 |
 | [814.201](814.201%20Beschluss%20betreffend%20die%20Grundwasserschutzareale.md) | Beschluss betreffend die Grundwasserschutzareale |  | 1981-01-30 | 1981-01-30 |
 | [814.202](814.202%20Beschluss%20betreffend%20die%20Verwendung%20von%20Unkrautvernichtungsmitteln%20bei%20der%20Reinigung%20von%20Kan%C3%A4len%E2%80%A6.md) | Beschluss betreffend die Verwendung von Unkrautvernichtungsmitteln bei der Reinigung von Kanälen und Flüssen |  | 1972-02-03 | 1972-02-03 |
 | [814.203](814.203%20Beschluss%20betreffend%20die%20Ortssanierung.md) | Beschluss betreffend die Ortssanierung |  | 1964-04-02 | 1964-04-02 |
