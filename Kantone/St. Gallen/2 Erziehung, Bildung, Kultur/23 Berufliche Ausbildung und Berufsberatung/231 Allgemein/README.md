@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28EG-BB%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung | EG-BB | 2004-08-01 | 2004-08-01 |
 | [231.11](231.11%20Berufsbildungsverordnung%20%28BBV%29.md) | Berufsbildungsverordnung | BBV | 2002-01-01 | 2002-01-01 |
 | [231.111.5](231.111.5%20Beschluss%20des%20Erziehungsdepartementes%20%C3%BCber%20die%20Mindestbeitr%C3%A4ge%20f%C3%BCr%20die%20Unfallversicherung%E2%80%A6.md) | Beschluss des Erziehungsdepartementes über die Mindestbeiträge für die Unfallversicherung der Lehrlinge |  | 1977-05-01 | 1977-05-01 |
 | [231.125](231.125%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Pr%C3%BCfung%20von%20Lehrmeisterinnen%20in%20der%20allgemeinen%E2%80%A6.md) | Vereinbarung über die Ausbildung und die Prüfung von Lehrmeisterinnen in der allgemeinen Haushaltlehre |  | 1980-01-01 | 1980-01-01 |
