@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.1](0.1%20Internationales%20Recht%20im%20Allgemeinen/) | Internationales Recht im Allgemeinen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.13%20Eidgenossenschaft/">0.13</a> Eidgenossenschaft. Kantone. Nachbarstaaten (3)<br>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.14%20Staatsangeh%C3%B6rigkeit/">0.14</a> Staatsangehörigkeit. Niederlassung und Aufenthalt (8)<br>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.19%20Diplomatische%20und%20konsularische%20Beziehungen/">0.19</a> Diplomatische und konsularische Beziehungen. Sondermissionen. Internationale Organisationen. Regelung von Streitigkeiten. Weitergeltung von Verträgen (1)</details> |
-| [0.2](0.2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.2%20Privatrecht/0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/">0.21</a> Personen-, Familien-, Erb- und Sachenrecht (1)<br>📂 <a href="0.2%20Privatrecht/0.23%20Geistiges%20Eigentum/">0.23</a> Geistiges Eigentum (2)<br>📂 <a href="0.2%20Privatrecht/0.27%20Zivilrechtspflege/">0.27</a> Zivilrechtspflege (1)</details> |
+| [0.2](0.2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.2%20Privatrecht/0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/">0.21</a> Personen-, Familien-, Erb- und Sachenrecht (1)<br>📂 <a href="0.2%20Privatrecht/0.23%20Geistiges%20Eigentum/">0.23</a> Geistiges Eigentum (2)<br>📂 <a href="0.2%20Privatrecht/0.27%20Zivilrechtspflege/">0.27</a> Zivilrechtspflege (2)</details> |
 | [0.3](0.3%20Strafrecht/) | Strafrecht - Rechtshilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.3%20Strafrecht/0.35%20Rechtshilfe%20und%20Auslieferung/">0.35</a> Rechtshilfe und Auslieferung (3)</details> |
 | [0.4](0.4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.4%20Schule/0.41%20Schule/">0.41</a> Schule (1)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (2)</details> |
