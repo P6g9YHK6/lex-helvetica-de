@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Schule/) | Schule | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Primarschule/">411</a> Primarschule (1)<br>📂 <a href="41%20Schule/414%20Hochschule/">414</a> Hochschule (3)</details> |
-| [45](45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/) | Schutz von Natur, Landschaft und Tieren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md">451.41</a> Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete</details> |
+| [45](45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/) | Schutz von Natur, Landschaft und Tieren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md">451.41</a> Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete<br>📄 <a href="45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md">451.46</a> Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten</details> |
