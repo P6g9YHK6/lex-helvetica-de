@@ -1,0 +1,12 @@
+# 📂 SH 96: Gebäudeversicherung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [960.100](960.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20im%20Kanton%20Schaffhausen%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung im Kanton Schaffhausen | Gebäudeversicherungsgesetz, GebVG | 2005-01-01 | 2005-01-01 |
+| [960.111](960.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20im%20Kanton%E2%80%A6%20%28Geb%C3%A4udeversicherungsverordnung%2C%20GebVO%29.md) | Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Schaffhausen | Gebäudeversicherungsverordnung, GebVO | 2005-01-01 | 2005-01-01 |
