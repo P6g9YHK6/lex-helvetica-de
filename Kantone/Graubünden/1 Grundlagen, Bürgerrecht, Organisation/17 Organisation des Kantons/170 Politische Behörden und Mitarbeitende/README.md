@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [170.385](170.385%20Verordnung%20%C3%BCber%20die%20Sparversicherung%20und%20die%20Ruhegeh%C3%A4lter%20f%C3%BCr%20die%20Mitglieder%20der%20Regierung.md) | Verordnung über die Sparversicherung und die Ruhegehälter für die Mitglieder der Regierung |  | 1993-05-26 | 1993-05-26 |
 | [170.390](170.390%20Verordnung%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20fr%C3%BCherer%20Mitglieder%20der%20Regierung.md) | Verordnung über die Ruhegehälter früherer Mitglieder der Regierung |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20fr%C3%BCherer%20Mitglieder%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung des Grossen Rates vom 22. November 1961 über die Ruhegehälter früherer Mitglieder der Regierung |  | 1962-01-01 | 1962-01-01 |
+| [170.415](170.415%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20der%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden%20%28Arbeitszeitreglement%2C%20AzR%29.md) | Reglement über die Arbeitszeit der Mitarbeitenden des Kantons Graubünden | Arbeitszeitreglement, AzR | 2004-12-01 | 2004-12-01 |
 | [170.420](170.420%20Verordnung%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden |  | 1992-01-01 | 1992-01-01 |
 | [170.480](170.480%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20nichtversicherte%20Risiken%20der%20kantonalen%20Verwaltungs-%20und%20Schulbetriebe.md) | Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe |  | 1999-10-26 | 1999-10-26 |
 | [170.500](170.500%20Verordnung%20%C3%BCber%20den%20Einsatz%20der%20Informatik%20in%20der%20Kantonalen%20Verwaltung%E2%80%A6%20%28Informatik-Verordnung%2C%20InfV%29.md) | Verordnung über den Einsatz der Informatik in der Kantonalen Verwaltung Graubünden | Informatik-Verordnung, InfV | 2001-07-01 | 2001-07-01 |
