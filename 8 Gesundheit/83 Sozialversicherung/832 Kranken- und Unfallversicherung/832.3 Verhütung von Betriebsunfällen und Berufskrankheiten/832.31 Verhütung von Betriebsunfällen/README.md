@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [832.311.18](832.311.18%20Bundesgesetz%20%C3%BCber%20die%20Gewichtsbezeichnung%20an%20schweren%2C%20zur%20Verschiffung%20bestimmten%20Frachtst%C3%BCcken.md) | Bundesgesetz vom 28. März 1934 über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken |  | 1934-10-01 | 1934-10-01 ([AS 50 633](https://fedlex.data.admin.ch/eli/oc/50/633_653_713)) |
+| [832.312.17](832.312.17%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%20und%20Berufskrankheiten%20bei%20der%20Erstellung%20und%20dem%20Betrieb%E2%80%A6.md) | Verordnung vom 5. April 1966 über die Verhütung von Unfällen und Berufskrankheiten bei der Erstellung und dem Betrieb von Lacktrocken- und Lackeinbrennöfen |  | 1966-05-01 | 1966-05-01 ([AS 1966 582](https://fedlex.data.admin.ch/eli/oc/1966/582_602_598)) |
