@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [460](460%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Kirchenmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Kirchenmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1985-09-01 | 1985-09-01 |
 | [461](461%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Schulmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Schulmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1983-04-14 | 1983-04-14 |
+| [826](826%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Luzerner%20H%C3%B6henklinik%20Montana.md) | Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana |  | 1986-10-01 | 1986-10-01 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20%C3%A4rztliche%20Behandlung%2C%20Unterkunft%20und%20Verpflegung%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die ärztliche Behandlung, Unterkunft und Verpflegung des Personals des Kantonsspitals Luzern bei Krankheit und Unfall | Patientenreglement LUKS | 1969-01-01 | 1969-01-01 |
 | [825a](825a%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Psychiatrischen%20Klinik%20St.%20Urban.md) | Reglement für die Aufsichtskommission der Psychiatrischen Klinik St. Urban |  | 1975-07-14 | 1975-07-14 |
