@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [510](510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/) | Militärische Organisation und Verwaltung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.2%20Departement%20f%C3%BCr%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%20und%20Sport/">510.2</a> Departement für Verteidigung, Bevölkerungsschutz und Sport. Armeeleitung und Truppenkommandanten (2)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.3%20Verwaltung%20der%20Armee/">510.3</a> Verwaltung der Armee (1)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.4%20Milit%C3%A4rverwaltung/">510.4</a> Militärverwaltung (3)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.6%20Geoinformation/">510.6</a> Geoinformation (1)</details> |
+| [510](510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/) | Militärische Organisation und Verwaltung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.1%20Milit%C3%A4rorganisation/">510.1</a> Militärorganisation (1)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.2%20Departement%20f%C3%BCr%20Verteidigung%2C%20Bev%C3%B6lkerungsschutz%20und%20Sport/">510.2</a> Departement für Verteidigung, Bevölkerungsschutz und Sport. Armeeleitung und Truppenkommandanten (2)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.3%20Verwaltung%20der%20Armee/">510.3</a> Verwaltung der Armee (1)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.4%20Milit%C3%A4rverwaltung/">510.4</a> Militärverwaltung (3)<br>📂 <a href="510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/510.6%20Geoinformation/">510.6</a> Geoinformation (1)</details> |
 | [511](511%20Wehrpflicht/) | Wehrpflicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="511%20Wehrpflicht/511.2%20Kontrollwesen/">511.2</a> Kontrollwesen (1)</details> |
 | [512](512%20Milit%C3%A4rische%20Ausbildung/) | Militärische Ausbildung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="512%20Milit%C3%A4rische%20Ausbildung/512.2%20Dauer%20der%20Dienstpflicht/">512.2</a> Dauer der Dienstpflicht. Mutationen (2)<br>📂 <a href="512%20Milit%C3%A4rische%20Ausbildung/512.3%20Ausserdienstliche%20T%C3%A4tigkeit/">512.3</a> Ausserdienstliche Tätigkeit (3)</details> |
 | [513](513%20Organisation%20der%20Armee/) | Organisation der Armee | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="513%20Organisation%20der%20Armee/513.5%20Rotkreuzdienst/">513.5</a> Rotkreuzdienst (2)<br>📂 <a href="513%20Organisation%20der%20Armee/513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/">513.7</a> Einsatz der Truppen in zivilen Bereichen (3)</details> |
