@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.491](0.946.293.491%20Schweizerisch-franz%C3%B6sische%20Handels%C3%BCbereinkommen%20%28mit%20Zusatzerkl.%29.md) | Schweizerisch-französische Handelsübereinkommen vom 31. März 1937 (mit Zusatzerkl.) |  | 1937-04-15 | 1937-04-15 ([AS 14 421](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
+| [0.946.293.721.1](0.946.293.721.1%20Notenwechsel%20mit%20Griechenland%20zur%20Provisorischen%20Handels%C3%BCbereinkunft%20%281947%29.md) | Notenwechsel vom 1. April 1947 zwischen der Schweiz und Griechenland zur Provisorischen Handelsübereinkunft vom 29. November 1926 |  | 1947-04-01 | 1947-04-01 ([AS 63 367](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.941](0.946.293.941%20Vorl%C3%A4ufiges%20Handelsabkommen%20mit%20der%20Republik%20Haiti%20%281936%29.md) | Vorläufiges Handelsabkommen vom 23. Dezember 1936 zwischen der Schweiz und der Republik Haiti |  | 1936-12-23 | 1936-12-23 ([AS 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
