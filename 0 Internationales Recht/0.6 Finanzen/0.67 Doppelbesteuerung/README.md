@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.672.916.311](0.672.916.311%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Entlastung%20bei%20Dividenden%2C%20Zinsen%E2%80%A6%20%281974%29.md) | Vereinbarung vom 5./6. Dezember 1974 zwischen der Schweiz und Österreich über die Durchführung der Entlastung bei Dividenden, Zinsen und Lizenzgebühren |  | 1975-02-03 | 1975-02-03 ([AS 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281974%29.md) | Abkommen vom 30. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1974-12-04 | 1974-12-04 ([AS 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
+| [0.672.917.21](0.672.917.21%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Belgien%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%281978%29.md) | Abkommen vom 28. August 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 1980-09-26 | 1980-09-26 ([AS 1980 1456](https://fedlex.data.admin.ch/eli/oc/1980/1456_1456_1456)) |
 | [0.672.917.25](0.672.917.25%20Notenwechsel%20mit%20der%20Belgischen%20Regierung%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%E2%80%A6%20%281959%29.md) | Notenwechsel vom 29. Juni 1959 zwischen dem Schweizerischen Bundesrat und der Belgischen Regierung betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt in der Schweiz und im Belgischen Kongo |  | 1959-06-29 | 1959-06-29 ([AS 1959 617](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Notenaustausch%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Brasilien%20betreffend%E2%80%A6%20%281956%29.md) | Notenaustausch vom 22. Juni 1956 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Brasilien betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1956-06-22 | 1956-06-22 ([AS 1956 1007](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
 | [0.672.931.411](0.672.931.411%20Briefwechsel%20mit%20der%20D%C3%A4nischen%20Regierung%20%C3%BCber%20die%20Ausdehnung%20auf%20die%20F%C3%A4r%C3%B6er-Inseln%20des%20Abkommens%E2%80%A6%20%281978%29.md) | Briefwechsel vom 20. März 1978 zwischen dem Schweizerischen Bundesrat und der Dänischen Regierung über die Ausdehnung auf die Färöer-Inseln des Abkommens vom 23. November 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen |  | 1978-03-20 | 1978-03-20 ([AS 1978 457](https://fedlex.data.admin.ch/eli/oc/1978/457_457_457)) |
