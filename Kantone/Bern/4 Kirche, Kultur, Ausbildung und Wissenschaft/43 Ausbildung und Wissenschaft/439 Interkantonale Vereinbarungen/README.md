@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -49,6 +49,7 @@
 | [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.321](439.321%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20kantonalen%20Beschwerdeinstanz%20f%C3%BCr%20die%20Fachhochschule%E2%80%A6%20%28FH-GS%29.md) | Verordnung über die Bezeichnung der kantonalen Beschwerdeinstanz für die Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS) |  | 2003-10-01 | 2003-10-01 |
 | [439.33](439.33%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Herstellung%E2%80%A6.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
+| [439.34](439.34%20Grossratsbeschluss%20betreffend%20den%20Abschluss%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%E2%80%A6%20%28HfH%29.md) | Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) |  | 2004-09-01 | 2004-09-01 |
 | [439.35](439.35%20Regierungsratsbeschluss%20betreffend%20die%20Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d’Enhaut und Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.12-1](439.12-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Sekundarschule%20La%20Courtine%20in%20Bellelay.md) | Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
