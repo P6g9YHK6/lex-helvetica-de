@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [331.155](331.155%20K%C3%BCndigung%20des%20Konkordates%20%C3%BCber%20die%20Kosten%20des%20Strafvollzuges%20%28Vollzugskostenkonkordat%29.md) | Kündigung des Konkordates über die Kosten des Strafvollzuges vom 23. Juni 1944 | Vollzugskostenkonkordat | 1993-01-01 | 1993-01-01 |
 | [331.16](331.16%20Hausordnung%20f%C3%BCr%20die%20Strafanstalt%20Obersch%C3%B6ngr%C3%BCn%20%28HO%20JVA%29.md) | Hausordnung für die Strafanstalt Oberschöngrün | HO JVA | 1992-03-01 | 1992-03-01 |
 | [331.17](331.17%20Hausordnung%20f%C3%BCr%20die%20Untersuchungsgef%C3%A4ngnisse%20Solothurn%20und%20Olten%20%28HO%20G%29.md) | Hausordnung für die Untersuchungsgefängnisse Solothurn und Olten | HO G | 1992-03-01 | 1992-03-01 |
+| [331.231](331.231%20Verordnung%20%C3%BCber%20den%20Vollzug%20von%20Geldstrafen%20und%20Bussen.md) | Verordnung über den Vollzug von Geldstrafen und Bussen |  | 1993-01-18 | 1993-01-18 |
