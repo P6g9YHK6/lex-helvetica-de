@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [923.919.1](923.919.1%20Grossratsbeschluss%20betreffend%20die%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Bern%20und%20Freiburg%20betreffend%E2%80%A6.md) | Grossratsbeschluss betreffend die Übereinkunft zwischen den Kantonen Bern und Freiburg betreffend die Fischerei in den Grenzgewässern der Sense und Saane |  | 1986-01-01 | 1986-01-01 |
 | [923.921.1](923.921.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20betreffend%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn betreffend die Fischerei in den Grenzgewässern der Aare |  | 1996-01-01 | 1996-01-01 |
+| [923.933.1](923.933.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Neuenburg%20betreffend%20die%20Fischerei%20im%20Grenzgew%C3%A4sser%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Neuenburg betreffend die Fischerei im Grenzgewässer des Zihlkanals |  | 1996-01-01 | 1996-01-01 ([BE 25-062](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4831/pdf_file)) |
