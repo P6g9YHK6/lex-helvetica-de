@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.201](0.741.201%20Europ%C3%A4isches%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20Strassenverkehrszeichen%2C%20das%20in%20Wien%20am%E2%80%A6%20%281971%29.md) | Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang) |  | 1992-12-11 | 2004-06-15 ([AS 2004 3989](https://fedlex.data.admin.ch/eli/oc/2004/575)) |
+| [0.741.201.2](0.741.201.2%20Protokoll%20%C3%BCber%20Strassenmarkierungen%20zum%20Europ%C3%A4ischen%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%E2%80%A6%20%281973%29.md) | Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang) |  | 1992-12-11 | 2004-06-15 ([AS 2004 3991](https://fedlex.data.admin.ch/eli/oc/2004/576)) |
 | [0.741.21](0.741.21%20Abkommen%20%C3%BCber%20die%20Vereinheitlichung%20der%20Wegezeichen%20%281931%29.md) | Abkommen vom 30. März 1931 über die Vereinheitlichung der Wegezeichen (mit Anlage) |  | 1935-04-19 | 1935-04-19 ([AS 50 1098](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
 | [0.741.31](0.741.31%20%C3%9Cbereinkommen%20%C3%BCber%20das%20auf%20Strassenverkehrsunf%C3%A4lle%20anzuwendende%20Recht%20%281971%29.md) | Übereinkommen vom 4. Mai 1971 über das auf Strassenverkehrsunfälle anzuwendende Recht |  | 1987-01-02 | 2003-10-23 ([AS 2004 617](https://fedlex.data.admin.ch/eli/oc/2004/47)) |
 | [0.741.319.136](0.741.319.136%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281969%29.md) | Vertrag vom 30. Mai 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Schadendeckung bei Verkehrsunfällen |  | 1971-07-22 | 1971-07-22 ([AS 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
