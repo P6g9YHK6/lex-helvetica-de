@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [0.632.294.542](0.632.294.542%20Protokoll%20betreffend%20die%20Einfuhr%20von%20Holz%20und%20Forsterzeugnissen%20aus%20der%20Schweiz%20in%20Italien%20%281958%29.md) | Protokoll vom 22. November 1958 betreffend die Einfuhr von Holz und Forsterzeugnissen aus der Schweiz in Italien |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20Briefwechsel%20mit%20Italien%20betreffend%20Zusatzbestimmungen%20zur%20Zollbehandlung%20von%20bestimmten%20Waren%20%281958%29.md) | Briefwechsel vom 22. November 1958 zwischen der Schweiz und Italien betreffend Zusatzbestimmungen zur Zollbehandlung von bestimmten Waren |  | 1958-11-22 | 1958-11-22 ([AS 1959 1962](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
 | [0.632.295.981](0.632.295.981%20Protokoll%20betreffend%20die%20schweizerisch-norwegischen%20Zollzugest%C3%A4ndnisse%20%281959%29.md) | Protokoll vom 6. März 1959 betreffend die schweizerisch-norwegischen Zollzugeständnisse |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
+| [0.632.295.981.1](0.632.295.981.1%20Liste%20der%20Konzessionen%20die%20Norwegen%20der%20Schweiz%20gew%C3%A4hrt%20%281959%29.md) | Liste der Konzessionen die Norwegen der Schweiz gewährt |  | 1960-01-01 | 1960-01-01 ([AS 1959 1972](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
