@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,6 @@
 | [784.101.21](784.101.21%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Fernmeldeanlagen.md) | Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen |  | 2002-07-01 | 2004-01-01 ([AS 2003 5193](https://fedlex.data.admin.ch/eli/oc/2003/765)) |
 | [784.102.1](784.102.1%20Verordnung%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen%20%28FKV%29.md) | Verordnung vom 6. Oktober 1997 über Frequenzmanagement und Funkkonzessionen (FKV) | FKV | 1998-01-01 | 2004-01-01 ([AS 2003 4773](https://fedlex.data.admin.ch/eli/oc/2003/696)) |
 | [784.102.11](784.102.11%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Frequenzmanagement%20und%20Funkkonzessionen.md) | Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 1997 über Frequenzmanagement und Funkkonzessionen |  | 1998-01-01 | 2005-01-01 ([AS 2004 4973](https://fedlex.data.admin.ch/eli/oc/2004/751)) |
-| [784.103.1](784.103.1%20Verordnung%20des%20BAKOM%20%C3%BCber%20Dienste%20der%20elektronischen%20Zertifizierung.md) | Verordnung des BAKOM vom 15. August 2001 über Dienste der elektronischen Zertifizierung |  | 2001-09-01 | 2001-09-01 ([AS 2001 2148](https://fedlex.data.admin.ch/eli/oc/2001/314)) |
 | [784.104](784.104%20Verordnung%20%C3%BCber%20die%20Adressierungselemente%20im%20Fernmeldebereich%20%28AEFV%29.md) | Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV) | AEFV | 1998-01-01 | 2004-01-01 ([AS 2003 4775](https://fedlex.data.admin.ch/eli/oc/2003/697)) |
 | [784.106](784.106%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28GFV%29.md) | Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV) | GFV | 1998-01-01 | 2004-01-01 ([AS 2003 4777](https://fedlex.data.admin.ch/eli/oc/2003/698)) |
 | [784.106.11](784.106.11%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des Bundesamtes für Kommunikation vom 22. Dezember 1997 über Gebühren im Fernmeldebereich |  | 1998-01-01 | 2004-01-01 ([AS 2003 4779](https://fedlex.data.admin.ch/eli/oc/2003/699)) |
