@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV A](IV%20A/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A/1%20Allgemeines/">IV A/1</a> Allgemeines (3)<br>📂 <a href="IV%20A/2%20Besondere%20Vorschriften%20f%C3%BCr%20die%20Evangelische%20und%20Katholische%E2%80%A6/">IV A/2</a> Besondere Vorschriften für die Evangelische und Katholische Kirche (1)</details> |
+| [IV A](IV%20A/) | Erlasse ohne SR-Nummer | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A/1%20Allgemeines/">IV A/1</a> Allgemeines (3)<br>📂 <a href="IV%20A/2%20Besondere%20Vorschriften%20f%C3%BCr%20die%20Evangelische%20und%20Katholische%E2%80%A6/">IV A/2</a> Besondere Vorschriften für die Evangelische und Katholische Kirche (2)</details> |
