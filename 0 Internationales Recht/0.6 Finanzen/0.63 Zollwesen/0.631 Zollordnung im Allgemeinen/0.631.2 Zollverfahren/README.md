@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [0.631.256.934.952](0.631.256.934.952%20Schiedsspruch%20betreffend%20die%20Einfuhr%20der%20Erzeugnisse%20der%20Freizonen%20Hochsavoyens%E2%80%A6%20%281933%29.md) | Schiedsspruch vom 1. Dezember 1933 betreffend die Einfuhr der Erzeugnisse der Freizonen Hochsavoyens und der Landschaft Gex in die Schweiz |  | 1933-12-01 | 1962-03-23 ([AS 1962 402](https://fedlex.data.admin.ch/eli/oc/1962/402_408_418)) |
 | [0.631.256.934.953.1](0.631.256.934.953.1%20Notenwechsel%20mit%20Frankreich%20%C3%BCber%20landwirtschaftliche%20Kontingente%20aus%20den%20Freizonen%20Hochsavoyens%E2%80%A6%20%281950%29.md) | Notenwechsel vom 22./31. März 1950 zwischen der Schweiz und Frankreich über landwirtschaftliche Kontingente aus den Freizonen Hochsavoyens und der Landschaft Gex |  | 1950-03-31 | 1950-03-31 ([AS 1950 386](https://fedlex.data.admin.ch/eli/oc/1950/386_402_393)) |
 | [0.631.256.934.99](0.631.256.934.99%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20grenznachbarlichen%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Notenaustausch%29.md) | Übereinkunft vom 31. Januar 1938 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen (mit Schlussprotokoll und Notenaustausch) |  | 1938-06-01 | 1963-08-28 ([AS 1963 1070](https://fedlex.data.admin.ch/eli/oc/1963/1070_1075_1115)) |
+| [0.631.256.934.991](0.631.256.934.991%20Zusatzprotokoll%20zur%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20grenznachbarlichen%20Verh%C3%A4ltnisse%E2%80%A6%20%281963%29.md) | Zusatzprotokoll vom 26. April 1963 zur Übereinkunft zwischen der Schweiz und Frankreich vom 31. Januar 1938 betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung  der Grenzwaldungen |  | 1963-10-16 | 1963-10-16 ([AS 1963 879](https://fedlex.data.admin.ch/eli/oc/1963/879_871_907)) |
 | [0.631.256.945.41](0.631.256.945.41%20Abkommen%20mit%20Italien%20betreffend%20den%20Grenz-%20und%20Weideverkehr%20eln%20und%20Prot.%29%20%281953%29.md) | Abkommen vom 2. Juli 1953 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr (mit Anhängen, Briefwechseln und Prot.) |  | 1956-02-17 | 1956-02-17 ([AS 1956 531](https://fedlex.data.admin.ch/eli/oc/1956/531_575_579)) |
