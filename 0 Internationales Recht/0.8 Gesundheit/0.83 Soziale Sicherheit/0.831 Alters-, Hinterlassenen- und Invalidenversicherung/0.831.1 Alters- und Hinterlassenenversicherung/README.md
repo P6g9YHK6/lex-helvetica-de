@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.831.109.136.11](0.831.109.136.11%20Zusatzabkommen%20%C3%BCber%20Sozialversicherung%20mit%20der%20Bundesrepublik%20Deutschland%20%281962%29.md) | Zusatzabkommen vom 24. Dezember 1962 über Sozialversicherung zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland |  | 1963-11-17 | 1963-11-17 ([AS 1963 947](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
+| [0.831.109.136.2](0.831.109.136.2%20%C3%9Cbereinkommen%20zwischen%20der%20Bundesrepublik%20Deutschland%2C%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%281977%29.md) | Übereinkommen vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit (mit Anhängen und Schlussprotokoll) |  | 1980-11-01 | 1983-12-12 ([AS 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.22](0.831.109.136.22%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6%20%281979%29.md) | Vereinbarung vom 28. März 1979 zur Durchführung des Übereinkommens vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit |  | 1980-11-01 | 1980-11-01 ([AS 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
 | [0.831.109.172.1](0.831.109.172.1%20Abkommen%20%C3%BCber%20Soziale%20Sicherheit%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 24. September 1975 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien (mit  Schlussprotokoll) |  | 1977-05-01 | 1977-05-01 ([AS 1977 709](https://fedlex.data.admin.ch/eli/oc/1977/709_709_709)) |
 | [0.831.109.172.12](0.831.109.172.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20Belgien%20%C3%BCber%20Soziale%E2%80%A6%20%281978%29.md) | Verwaltungsvereinbarung vom 30. November 1978 zur Durchführung des Abkommens vom  24. September 1975 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien über Soziale Sicherheit |  | 1977-05-01 | 1977-05-01 ([AS 1979 721](https://fedlex.data.admin.ch/eli/oc/1979/721_721_721)) |
