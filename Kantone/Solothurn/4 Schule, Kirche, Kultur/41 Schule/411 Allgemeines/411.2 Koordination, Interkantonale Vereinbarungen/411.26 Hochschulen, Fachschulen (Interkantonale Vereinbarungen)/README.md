@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [411.261](411.261%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [411.261.1](411.261.1%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beitritt zur interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1999-01-01 | 1999-01-01 |
 | [411.262](411.262%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-12-04 | 1980-12-04 |
+| [411.263.1](411.263.1%20Beitritt%20des%20Kantons%20Solothurn%20zur%20Interkantonalen%20Fachschulvereinbarung%20%28FSV%29.md) | Beitritt des Kantons Solothurn zur Interkantonalen Fachschulvereinbarung (FSV) |  | 1999-03-09 | 1999-03-09 |
