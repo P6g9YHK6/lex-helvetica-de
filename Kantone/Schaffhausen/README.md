@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [4](4%20Erziehung/) | Erziehung - Kultur - Natur- und Heimatschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/41%20Schule%20und%20Ausbildung/">41</a> Schule und Ausbildung (1)<br>📂 <a href="4%20Erziehung/42%20Forschung/">42</a> Forschung (1)<br>📂 <a href="4%20Erziehung/44%20Sprache/">44</a> Sprache - Kunst - Kultur (1)<br>📂 <a href="4%20Erziehung/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Werke/">72</a> Werke (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/73%20Energie/">73</a> Energie (3)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
-| [8](8%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)</details> |
+| [8](8%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (2)<br>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (1)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
