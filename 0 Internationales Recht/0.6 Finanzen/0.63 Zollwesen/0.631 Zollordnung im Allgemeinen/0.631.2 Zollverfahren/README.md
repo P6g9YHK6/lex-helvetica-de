@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Erlasse
 
@@ -71,6 +71,7 @@
 | [0.631.254.163](0.631.254.163%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Grenzabfertigung%20von%20Segelflugzeugen%E2%80%A6%20%281976%29.md) | Abkommen vom 13. April 1976 zwischen dem Schweizerischen Bundesrat und der Republik Österreich über die Grenzabfertigung von Segelflugzeugen und Freiballonen im grenzüberschreitenden Luftverkehr |  | 1976-09-28 | 1976-09-28 ([AS 1976 1850](https://fedlex.data.admin.ch/eli/oc/1976/1850_1850_1850)) |
 | [0.631.256.913.61](0.631.256.913.61%20Schweizerisch-deutsches%20Abkommen%20%C3%BCber%20den%20Grenz%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Schweizerisch-deutsches Abkommen vom 5. Februar 1958 über den Grenz- und Durchgangsverkehr (mit Schlussprotokoll und Briefwechsel) |  | 1961-01-01 | 1981-06-01 ([AS 1960 1578](https://fedlex.data.admin.ch/eli/oc/1960/1578_1638_1638)) |
 | [0.631.256.913.62](0.631.256.913.62%20Schweizerisch-deutsches%20Abkommen%20%C3%BCber%20die%20mit%20der%20Einbeziehung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Schweizerisch-deutsches Abkommen vom 15. Januar 1936 über die mit der Einbeziehung des Zollausschlussgebietes um Jestetten in das deutsche Zollgebiet zusammenhängenden Fragen (mit Schlussprotokoll) |  | 1936-07-10 | 1985-10-07 ([AS 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
+| [0.631.256.913.63](0.631.256.913.63%20Abkommen%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Grenz%C3%BCbertritt%20von%20Personen%E2%80%A6%20%281970%29.md) | Abkommen vom 21. Mai 1970 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über den Grenzübertritt von Personen im kleinen Grenzverkehr |  | 1970-08-01 | 1991-11-26 ([AS 1992 971](https://fedlex.data.admin.ch/eli/oc/1992/971_971_971)) |
 | [0.631.256.913.631](0.631.256.913.631%20Briefwechsel%20%C3%BCber%20die%20%C3%84nderung%20des%20Abkommens%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%E2%80%A6%20%281975%29.md) | Briefwechsel vom 22. Dezember 1975 über die Änderung des Abkommens vom 21. Mai 1970 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über den Grenzübertritt von Personen im kleinen Grenzverkehr |  | 1976-08-22 | 1976-08-22 ([AS 1976 1732](https://fedlex.data.admin.ch/eli/oc/1976/1732_1732_1732)) |
 | [0.631.256.916.31](0.631.256.916.31%20Schweizerisch-%C3%B6sterreichisches%20Abkommen%20%C3%BCber%20den%20Grenzverkehr%20%281947%29.md) | Schweizerisch-österreichisches Abkommen vom 30. April 1947 über den Grenzverkehr |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Grenz%C3%BCbertritt%20von%20Personen%20im%20Kleinen%E2%80%A6%20%281973%29.md) | Abkommen vom 13. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Grenzübertritt von Personen im Kleinen Grenzverkehr |  | 1974-04-12 | 1974-04-12 ([AS 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
