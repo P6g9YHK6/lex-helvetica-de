@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [70](70%20Raumplanung/) | Raumplanung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung/701%20Grundlagen/">701</a> Grundlagen (2)</details> |
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/712.1%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Enteignung.md">712.1</a> Vollziehungsverordnung zum Bundesgesetz vom 20. Juni 1930 über die Enteignung</details> |
 | [72](72%20Bauwesen/) | Bauwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="72%20Bauwesen/721.119%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20der%20Fl%C3%BCsse%20nach%20Artikel%2011%20Absatz%201%E2%80%A6.md">721.119</a> Regierungsratsbeschluss betreffend die Bezeichnung der Flüsse nach Artikel 11 Absatz 1 des Baugesetzes vom 9. Juni 1985</details> |
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Allgemeines/">731</a> Allgemeines (1)<br>📂 <a href="73%20%C3%96ffentliche%20Werke/732%20Verkehrswege/">732</a> Verkehrswege (2)</details> |
