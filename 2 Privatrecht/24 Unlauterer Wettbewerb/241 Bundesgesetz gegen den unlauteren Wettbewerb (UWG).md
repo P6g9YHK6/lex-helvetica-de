@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20010101/de"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20030101/de"
+version_date: "2003-01-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986  (Stand am 3. Oktober 2000)
+vom 19. Dezember 1986  (Stand am 10. Dezember 2002)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -66,15 +66,18 @@ i. die Beschaffenheit, die Menge, den Verwendungszweck, den Nutzen oder
 
 |  | die Gefährlichkeit von Waren, Werken oder Leistungen verschleiert und dadurch den Kunden täuscht; |
 |---|---|
-| k.[^art_3-2] | es bei öffentlichen Auskündigungen über einen Abzahlungskauf oder ein diesem gleichgestelltes Rechtsgeschäft unterlässt, seine Firma eindeutig zu bezeichnen, klare Angaben über den Bar- und den Gesamtkaufpreis zu machen oder den Teilzahlungszuschlag in Franken und Jahresprozenten genau zu beziffern; |
-| l.[^art_3-3] | es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt, seine Firma eindeutig zu bezeichnen oder klare Angaben über den Nettobetrag des Kredits, die Gesamtkosten des Kredits und den effektiven Jahreszins zu machen; |
+| k.[^art_3-2] | es bei öffentlichen Auskündigungen über einen Konsumkredit unterlässt, seine Firma eindeutig zu bezeichnen oder den Nettobetrag des Kredits, die Gesamtkosten des Kredits und den effektiven Jahreszins deutlich anzugeben; |
+| l.[^art_3-3] | es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; |
 
-- m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Abzahlungskauf, einen Vorauszahlungskauf oder einen Konsumkreditvertrag anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten.
+m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
+
+- n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt.
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995 4086 4087; BBl 1994 III 442).
-[^art_3-2]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375 376; BBl 1993 I 805).
-[^art_3-3]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375 376; BBl 1993 I 805).
-[^art_3-4]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375 376; BBl 1993 I 805).
+[^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
+[^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
+[^art_3-4]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
+[^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 #### Art. 4 Verleitung zu Vertragsverletzung oder -auflösung <a id="art-4"></a>
 
@@ -83,9 +86,9 @@ Unlauter handelt insbesondere, wer:
 - a. Abnehmer zum Vertragsbruch verleitet, um selber mit ihnen einen Vertrag abschliessen zu können;
 - b. sich oder einem andern Vorteile zu verschaffen sucht, indem er Arbeitnehmern, Beauftragten oder anderen Hilfspersonen eines Dritten Vergünstigungen gewährt oder anbietet, die diesen rechtmässig nicht zustehen und die geeignet sind, diese Personen zu pflichtwidrigem Verhalten bei ihren dienstlichen oder geschäftlichen Verrichtungen zu verleiten;
 - c. Arbeitnehmer, Beauftragte oder andere Hilfspersonen zum Verrat oder zur Auskundschaftung von Fabrikations- oder Geschäftsgeheimnissen ihres Arbeitgebers oder Auftraggebers verleitet;
-- d.[^art_4-1] einen Käufer oder Kreditnehmer, der einen Abzahlungskauf, einen Vorauszahlungskauf oder einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag abzuschliessen.
+- d.[^art_4-1] einen Käufer oder Kreditnehmer, der einen Vorauszahlungskauf oder einen Konsumkreditvertrag abgeschlossen hat, veranlasst, den Vertrag zu widerrufen, oder wer einen Käufer, der einen Vorauszahlungskauf abgeschlossen hat, veranlasst, diesen zu kündigen, um selber mit ihm einen solchen Vertrag abzuschliessen.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994 (AS 1994 375 376; BBl 1993 I 805).
+[^art_4-1]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1).
 
 #### Art. 5 Verwertung fremder Leistung <a id="art-5"></a>
 
@@ -192,7 +195,7 @@ Auf vorsorgliche Massnahmen sind die Artikel 28c–28f des Zivilgesetzbuches[^ar
 
 <sup>2</sup> Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
 
-<sup>3</sup> Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Artikel 11 des Bundesgesetzes vom 9. Juni 1977<sup>17</sup> über das Messwesen.
+<sup>3</sup> Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Artikel 11 des Bundesgesetzes vom 9. Juni 1977<sup>18</sup> über das Messwesen.
 
 #### Art. 17 Preisbekanntgabe in der Werbung <a id="art-17"></a>
 
@@ -231,7 +234,7 @@ Es ist unzulässig, in irreführender Weise:
 
 ### 2. Abschnitt: Ausverkäufe und ähnliche Veranstaltungen
 
-#### Art. 21–22<sup>19</sup> <a id="art-21"></a> <a id="art-22"></a>
+#### Art. 21–22<sup>20</sup> <a id="art-21"></a> <a id="art-22"></a>
 
 ## 4. Kapitel: Strafbestimmungen
 
@@ -285,4 +288,4 @@ Das Bundesgesetz vom 30. September 1943[^art_28-1] über den unlauteren Wettbewe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198824
+Datum des Inkrafttretens: 1. März 198825
