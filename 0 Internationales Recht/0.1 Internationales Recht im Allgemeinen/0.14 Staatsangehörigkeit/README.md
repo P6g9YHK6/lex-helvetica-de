@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.141](0.141%20Staatsangeh%C3%B6rigkeit/) | Staatsangehörigkeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.141%20Staatsangeh%C3%B6rigkeit/0.141.133.6%20Vertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20die%20milit%C3%A4rischen%20Pflichten%20gewisser%E2%80%A6%20%281937%29.md">0.141.133.6</a> Vertrag vom 11. November 1937 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die militärischen Pflichten gewisser Personen, die Doppelbürger sind</details> |
-| [0.142](0.142%20Migration/) | Migration | <details><summary>48 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.142%20Migration/0.142.1%20Freundschaft/">0.142.1</a> Freundschaft. Niederlassung und Aufenthalt (48)</details> |
+| [0.142](0.142%20Migration/) | Migration | <details><summary>49 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.142%20Migration/0.142.1%20Freundschaft/">0.142.1</a> Freundschaft. Niederlassung und Aufenthalt (49)</details> |
