@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.231.0](0.231.0%20Welturheberrechts-Abkommen%20%28mit%20Zusatzprotokoll%201%20und%202%29.md) | Welturheberrechts-Abkommen vom 6. September 1952 (mit Zusatzprotokoll 1 und 2) |  | 1956-03-30 | 2004-06-29 ([AS 2004 4105](https://fedlex.data.admin.ch/eli/oc/2004/600)) |
 | [0.231.15](0.231.15%20Berner%20%C3%9Cbereinkunft%20zum%20Schutze%20von%20Werken%20der%20Literatur%20und%20Kunst%2C%20revidiert%20in%20Paris%20am%2024.%E2%80%A6%20%281971%29.md) | Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang) |  | 1993-09-25 | 2004-01-05 ([AS 2004 1291](https://fedlex.data.admin.ch/eli/oc/2004/152)) |
 | [0.231.171](0.231.171%20Internationales%20Abkommen%20%C3%BCber%20den%20Schutz%20der%20aus%C3%BCbenden%20K%C3%BCnstler%2C%20der%20Hersteller%20von%20Tontr%C3%A4gern%E2%80%A6%20%281961%29.md) | Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen |  | 1993-09-24 | 2003-11-28 ([AS 2004 2751](https://fedlex.data.admin.ch/eli/oc/2004/333)) |
 | [0.231.172](0.231.172%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Hersteller%20von%20Tontr%C3%A4gern%20gegen%20die%20unerlaubte%20Vervielf%C3%A4ltigung%E2%80%A6%20%281971%29.md) | Übereinkommen vom 29. Oktober 1971 zum Schutz der Hersteller von Tonträgern gegen die unerlaubte Vervielfältigung ihrer Tonträger |  | 1993-09-30 | 2003-02-14 ([AS 2003 2505](https://fedlex.data.admin.ch/eli/oc/2003/380)) |
