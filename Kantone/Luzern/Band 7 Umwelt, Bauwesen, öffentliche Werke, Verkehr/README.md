@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [A](A%20Umwelt/) | Umwelt | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="A%20Umwelt/I%20Umweltschutz/">I</a> Umweltschutz (5)<br>📂 <a href="A%20Umwelt/II%20Natur-%20und%20Landschaftsschutz/">II</a> Natur- und Landschaftsschutz (4)<br>📂 <a href="A%20Umwelt/III%20Fischerei%2C%20Jagd%20und%20Tierschutz/">III</a> Fischerei, Jagd und Tierschutz (9)<br>📄 <a href="A%20Umwelt/306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md">306</a> Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft<br>📄 <a href="A%20Umwelt/317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md">317</a> Beschluss über die Bekanntgabe von Wirtshausverboten</details> |
+| [A](A%20Umwelt/) | Umwelt | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="A%20Umwelt/I%20Umweltschutz/">I</a> Umweltschutz (5)<br>📂 <a href="A%20Umwelt/II%20Natur-%20und%20Landschaftsschutz/">II</a> Natur- und Landschaftsschutz (4)<br>📂 <a href="A%20Umwelt/III%20Fischerei%2C%20Jagd%20und%20Tierschutz/">III</a> Fischerei, Jagd und Tierschutz (10)<br>📄 <a href="A%20Umwelt/306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md">306</a> Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft<br>📄 <a href="A%20Umwelt/317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md">317</a> Beschluss über die Bekanntgabe von Wirtshausverboten</details> |
 | [B](B%20Bauwesen/) | Bauwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20Bauwesen/I%20Enteignung%2C%20Perimeter%2C%20%C3%B6ffentliche%20Beschaffungen/">I</a> Enteignung, Perimeter, öffentliche Beschaffungen (1)</details> |
 | [C](C%20Energiewirtschaft/) | Energiewirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Energiewirtschaft/I%20Wasserbau%20und%20Wasserwirtschaft/">I</a> Wasserbau und Wasserwirtschaft (2)<br>📂 <a href="C%20Energiewirtschaft/II%20Elektrizit%C3%A4t/">II</a> Elektrizität (1)</details> |
 | [D](D%20Verkehr/) | Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="D%20Verkehr/III%20Bahnen/">III</a> Bahnen (2)<br>📂 <a href="D%20Verkehr/V%20Luftfahrt/">V</a> Luftfahrt (1)</details> |
