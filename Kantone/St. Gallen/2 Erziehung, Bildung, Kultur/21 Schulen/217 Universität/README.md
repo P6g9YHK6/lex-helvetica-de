@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [217.55](217.55%20Satzung%20f%C3%BCr%20das%20Intensivstudium%20f%C3%BCr%20F%C3%BChrungskr%C3%A4fte%20in%20Klein-%20und%20Mittelunternehmen%20an%20der%20Hochschule%E2%80%A6.md) | Satzung für das Intensivstudium für Führungskräfte in Klein- und Mittelunternehmen an der Hochschule St.Gallen |  | 1995-10-01 | 1995-10-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
+| [217.641](217.641%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20International%20Retail%20Management%20der%20Universit%C3%A4t%20St.Gallen%E2%80%A6.md) | Satzung für das Nachdiplomstudium in International Retail Management der Universität St.Gallen und der University of Florida |  | 2002-05-01 | 2002-05-01 |
 | [217.642](217.642%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20Media%20and%20Communication%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für das Nachdiplomstudium in Media and Communication der Universität St.Gallen |  | 2000-09-01 | 2000-09-01 |
 | [217.8](217.8%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019 |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%20Hochschulen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) |  | 1998-12-23 | 1998-12-23 |
