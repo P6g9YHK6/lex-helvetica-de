@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (11)</details> |
 | [7](7%20Bauwesen/) | Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen/70%20Raumplanung/">70</a> Raumplanung. Bauwesen. Feuerschutz (1)<br>📂 <a href="7%20Bauwesen/72%20Werke/">72</a> Werke (6)<br>📂 <a href="7%20Bauwesen/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
-| [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (9)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (2)<br>📂 <a href="8%20Gesundheit/84%20Wohnverh%C3%A4ltnisse/">84</a> Wohnverhältnisse (1)</details> |
+| [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (10)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (2)<br>📂 <a href="8%20Gesundheit/84%20Wohnverh%C3%A4ltnisse/">84</a> Wohnverhältnisse (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Volkswirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (2)<br>📂 <a href="9%20Volkswirtschaft/95%20Staatliche%20Unternehmungen/">95</a> Staatliche Unternehmungen. Bankwesen (1)</details> |
