@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.353.936.72](0.353.936.72%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281909%29.md) | Notenaustausch vom 17./23. August 1909 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Schutzgebiete in Afrika |  | 1909-08-23 | 1909-08-23 ([AS 12 126](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Notenaustausch-19.%20September%201929%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%E2%80%A6%20%281929%29.md) | Notenaustausch vom 30. November 1927/19. September 1929 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Mandatsgebiete |  | 1929-09-19 | 1929-09-19 ([AS 45 619](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
 | [0.353.936.77](0.353.936.77%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281937%29.md) | Notenaustausch vom 15. Februar/16. März 1937 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf Sansibar und die Salomon-Inseln |  | 1937-03-16 | 1937-03-16 ([AS 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
+| [0.353.938.9](0.353.938.9%20Note%20der%20Kooperativen%20Republik%20Guyana%20%C3%BCber%20die%20Anwendbarkeit%20auf%20Guyana%E2%80%A6%20%281993%29.md) | Note der Kooperativen Republik Guyana vom 2. März 1993 über die Anwendbarkeit auf Guyana des Auslieferungsvertrages von 1880 und des Zusatzabkommens von 1934 zwischen der Schweiz und Grossbritannien |  | 1993-03-02 | 1993-03-02 ([AS 1993 3161](https://fedlex.data.admin.ch/eli/oc/1993/3161_3161_3161)) |
 | [0.353.942.3](0.353.942.3%20Notenaustausch-28.%20Februar%201968%20mit%20Indien%20zur%20Best%C3%A4tigung%20der%20Weitergeltung%E2%80%A6%20%281968%29.md) | Notenaustausch vom 20. Dezember 1967/28. Februar 1968 zwischen der Schweiz und Indien zur Bestätigung der Weitergeltung des Auslieferungsvertrags vom 26. November 1880 und des Zusatzabkommens vom 19. Dezember 1934 zwischen der Schweiz und Grossbritannien |  | 1968-02-28 | 1968-02-28 ([AS 2012 1147](https://fedlex.data.admin.ch/eli/oc/2012/168)) |
 | [0.353.947.2](0.353.947.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281965%29.md) | Notenwechsel vom 19. Mai/21. September 1965 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Kenia |  | 1965-09-21 | 1965-09-21 ([AS 1966 931](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.953.2](0.353.953.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281967%29.md) | Notenwechsel vom 6. Januar/19. Dezember 1967 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Malawi |  | 1967-01-06 | 1967-01-06 ([AS 1968 162](https://fedlex.data.admin.ch/eli/oc/1968/162_168_170)) |
