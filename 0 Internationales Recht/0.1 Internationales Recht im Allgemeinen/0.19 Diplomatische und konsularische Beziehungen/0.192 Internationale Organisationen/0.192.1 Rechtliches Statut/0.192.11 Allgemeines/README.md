@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.110.3](0.192.110.3%20Allgemeines%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281949%29.md) | Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2003-11-28 ([AS 2004 1125](https://fedlex.data.admin.ch/eli/oc/2004/128)) |
 | [0.192.110.31](0.192.110.31%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20des%20Europarates%20%281952%29.md) | Zusatzprotokoll vom 6. November 1952 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2003-11-28 ([AS 2004 1127](https://fedlex.data.admin.ch/eli/oc/2004/129)) |
+| [0.192.110.33](0.192.110.33%20Drittes%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Befreiungen%E2%80%A6%20%281959%29.md) | Drittes Zusatzprotokoll vom 6. März 1959 zum Allgemeinen Abkommen über die Vorrechte und Befreiungen des Europarates (mit der Satzung des Wiedereingliederungsfonds und einer Anlage) |  | 1974-01-01 | 2004-03-16 ([AS 2004 3453](https://fedlex.data.admin.ch/eli/oc/2004/461)) |
 | [0.192.110.34](0.192.110.34%20Viertes%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%281961%29.md) | Viertes Zusatzprotokoll vom 16. Dezember 1961 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1965-11-29 | 2004-03-16 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.192.110.35](0.192.110.35%20F%C3%BCnftes%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%281990%29.md) | Fünftes Zusatzprotokoll vom 18. Juni 1990 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1994-04-01 | 2001-09-10 ([AS 2001 2892](https://fedlex.data.admin.ch/eli/oc/2001/432)) |
 | [0.192.110.36](0.192.110.36%20Sechstes%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%281996%29.md) | Sechstes Zusatzprotokoll vom 5. März 1996 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1998-11-01 | 2003-07-28 ([AS 2003 2416](https://fedlex.data.admin.ch/eli/oc/2003/348)) |
