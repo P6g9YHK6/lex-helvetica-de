@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [70.1117](70.1117%20Kreditbeschluss%20zur%20%C3%9Cbernahme%20des%20Betriebsdefizits%20des%20Vereins%20%C2%ABDamenschneiderinnen-Atelier%20Uri%C2%BB.md) | Kreditbeschluss zur Übernahme des Betriebsdefizits des Vereins «Damenschneiderinnen-Atelier Uri» |  | 1995-03-24 | 1995-03-24 |
 | [70.1121](70.1121%20Vorschriften%20f%C3%BCr%20das%20Haushaltlehrwesen.md) | Vorschriften für das Haushaltlehrwesen |  | 1961-10-02 | 1961-10-02 |
 | [70.1125](70.1125%20Reglement%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20im%20Kanton%20Uri.md) | Reglement über die Berufsmaturität im Kanton Uri |  | 1999-10-01 | 1999-10-01 |
+| [70.1131](70.1131%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20die%20Berufsvorbereitungsschule.md) | Reglement über die Aufnahme in die Berufsvorbereitungsschule |  | 2004-01-01 | 2004-01-01 |
