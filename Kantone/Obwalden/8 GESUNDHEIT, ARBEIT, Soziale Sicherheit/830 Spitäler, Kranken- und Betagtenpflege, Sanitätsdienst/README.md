@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [830.11](830.11%20Spitalverordnung.md) | Spitalverordnung |  | 2005-01-01 | 2005-01-01 |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals%20als%20Regiebetrieb%20nach%20den%20Grunds%C3%A4tzen%E2%80%A6.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung |  | 2004-01-01 | 2004-01-01 |
 | [830.2](830.2%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantonsspit%C3%A4ler%20von%20Uri%2C%20Obwalden%20und%20Nidwalden.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Kantonsspitäler von Uri, Obwalden und Nidwalden |  | 1999-01-01 | 1999-01-01 |
 | [830.31](830.31%20Verordnung%20%C3%BCber%20Patientenrechte.md) | Verordnung über Patientenrechte |  | 1992-01-01 | 1992-01-01 |
 | [830.41](830.41%20Verordnung%20%C3%BCber%20Baubeitr%C3%A4ge%20an%20Betagtenheime.md) | Verordnung über Baubeiträge an Betagtenheime |  | 1992-01-01 | 1992-01-01 |
+| [830.511](830.511%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20der%20Spitalliste.md) | Regierungsratsbeschluss über den Erlass der Spitalliste |  | 2005-01-01 | 2005-01-01 |
 | [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 1999-01-01 | 1999-01-01 |
