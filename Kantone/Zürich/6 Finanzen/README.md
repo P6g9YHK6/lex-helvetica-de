@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [61](61%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzhaushalt/611%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20%28Finanzhaushaltsgesetz%29.md">611</a> Gesetz über den Finanzhaushalt des Kantons<br>📄 <a href="61%20Finanzhaushalt/612.2%20Verordnung%20%C3%BCber%20das%20Globalbudget.md">612.2</a> Verordnung über das Globalbudget<br>📄 <a href="61%20Finanzhaushalt/612.4%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Verwendung%20rechtskr%C3%A4ftig%20bewilligter%20Kredite.md">612.4</a> Beschluss des Kantonsrates über die Zuständigkeit zur Verwendung rechtskräftig bewilligter Kredite<br>📄 <a href="61%20Finanzhaushalt/614%20Finanzkontrollgesetz%20%28FKG%29.md">614</a> Finanzkontrollgesetz</details> |
+| [61](61%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzhaushalt/611%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20%28Finanzhaushaltsgesetz%29.md">611</a> Gesetz über den Finanzhaushalt des Kantons<br>📄 <a href="61%20Finanzhaushalt/612%20Verordnung%20%C3%BCber%20die%20Finanzverwaltung.md">612</a> Verordnung über die Finanzverwaltung<br>📄 <a href="61%20Finanzhaushalt/612.2%20Verordnung%20%C3%BCber%20das%20Globalbudget.md">612.2</a> Verordnung über das Globalbudget<br>📄 <a href="61%20Finanzhaushalt/612.4%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Verwendung%20rechtskr%C3%A4ftig%20bewilligter%20Kredite.md">612.4</a> Beschluss des Kantonsrates über die Zuständigkeit zur Verwendung rechtskräftig bewilligter Kredite<br>📄 <a href="61%20Finanzhaushalt/614%20Finanzkontrollgesetz%20%28FKG%29.md">614</a> Finanzkontrollgesetz</details> |
 | [63](63%20Steuern/) | Steuern | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Staats-%20und%20Gemeindesteuern/">631</a> Staats- und Gemeindesteuern (11)<br>📂 <a href="63%20Steuern/632%20Erbschafts-%20und%20Schenkungssteuer/">632</a> Erbschafts- und Schenkungssteuer (3)<br>📂 <a href="63%20Steuern/634%20Bundesabgaben/">634</a> Bundesabgaben (2)</details> |
 | [68](68%20Geb%C3%BChren/) | Gebühren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="68%20Geb%C3%BChren/682%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Verwaltungsbeh%C3%B6rden.md">682</a> Gebührenordnung für die Verwaltungsbehörden</details> |
 | [69](69%20Salzregal/) | Salzregal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Salzregal/691%20Gesetz%20%C3%BCber%20das%20Salzregal%20und%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%E2%80%A6%20%28Salzgesetz%29.md">691</a> Gesetz über das Salzregal und über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz</details> |
