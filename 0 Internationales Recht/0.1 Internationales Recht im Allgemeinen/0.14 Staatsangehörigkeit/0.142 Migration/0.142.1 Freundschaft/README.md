@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Bereiche
 
@@ -67,6 +67,7 @@
 | [0.142.114.941](0.142.114.941%20Freundschafts-%20und%20Handelsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Freundschafts- und Handelsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1964-09-22 | 1964-09-22 ([AS 1965 381](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Vereinbarung%20mit%20Luxemburg%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 20. Oktober 1948 zwischen der Schweiz und Luxemburg über den Austausch von Stagiaires |  | 1948-10-20 | 1948-10-20 ([AS 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
+| [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
 | [0.142.116.364](0.142.116.364%20Notenwechsel%20mit%20den%20Niederlanden%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%E2%80%A6%20%281935%29.md) | Notenwechsel vom 16. Februar 1935 zwischen der Schweiz und den Niederlanden über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im andern Staat wohnen |  | 1935-02-16 | 1935-02-16 ([AS 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
