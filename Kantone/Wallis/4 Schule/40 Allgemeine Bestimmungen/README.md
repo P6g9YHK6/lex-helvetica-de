@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [400.104](400.104%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Schuljahres.md) | Reglement über die Organisation des Schuljahres |  | 1973-03-14 | 1973-03-14 |
 | [400.105](400.105%20Reglement%20%C3%BCber%20die%20amtliche%20Unterzeichnung%20und%20die%20Verwendung%20von%20staatlichen%20Stempeln%20bei%20Diplomen%E2%80%A6.md) | Reglement über die amtliche Unterzeichnung und die Verwendung von staatlichen Stempeln bei Diplomen oder ähnlichen Dokumenten privater Anstalten |  | 1999-01-01 | 1999-01-01 |
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
+| [400.107](400.107%20Reglement%20%C3%BCber%20das%20Schulinspektorat%20der%20obligatorischen%20Schulzeit%20und%20des%20Unterrichts%E2%80%A6.md) | Reglement über das Schulinspektorat der obligatorischen Schulzeit und des Unterrichts der Sekundarstufe II |  | 2005-01-01 | 2005-01-01 |
 | [400.108](400.108%20Reglement%20betreffend%20das%20Statut%20der%20Schulkommission.md) | Reglement betreffend das Statut der Schulkommission |  | 1991-01-09 | 1991-01-09 |
 | [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 1985-12-27 |
 | [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
