@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [0.101.2](0.101.2%20Verfahrensordnung%20des%20Europ%C3%A4ischen%20Gerichtshofs%20f%C3%BCr%20Menschenrechte%20%281998%29.md) | Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998 |  | 1998-11-01 | 1998-11-01 ([AS 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
 | [0.101.3](0.101.3%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20Personen%2C%20welche%20an%20Verfahren%20vor%20dem%20europ%C3%A4ischen%20Gerichtshof%E2%80%A6%20%281996%29.md) | Europäisches Übereinkommen vom 5. März 1996 über Personen, welche an Verfahren vor dem europäischen Gerichtshof für Menschenrechte teilnehmen |  | 1999-01-01 | 2002-07-22 ([AS 2003 2225](https://fedlex.data.admin.ch/eli/oc/2003/330)) |
 | [0.106](0.106%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20von%20Folter%20und%20unmenschlicher%20oder%20erniedrigender%E2%80%A6%20%281987%29.md) | Europäisches Übereinkommen vom 26. November 1987 zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe (mit Anlage) |  | 1989-02-01 | 2002-03-01 ([AS 2003 2581](https://fedlex.data.admin.ch/eli/oc/2003/397)) |
+| [0.107.1](0.107.1%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechte%20des%20Kindes%20betreffend%20die%20Beteiligung%E2%80%A6%20%282000%29.md) | Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten |  | 2002-07-26 | 2002-07-26 ([AS 2002 3579](https://fedlex.data.admin.ch/eli/oc/2002/542)) |
 | [0.108](0.108%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Diskriminierung%20der%20Frau%20%281979%29.md) | Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau |  | 1997-04-26 | 1997-04-26 ([AS 1999 1579](https://fedlex.data.admin.ch/eli/oc/1999/239)) |
