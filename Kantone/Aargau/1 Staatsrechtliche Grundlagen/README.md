@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (1)<br>📂 <a href="11%20Kantonsverfassung/117%20Kantonsgebiet/">117</a> Kantonsgebiet (1)</details> |
-| [12](12%20B%C3%BCrgerrecht/) | Bürgerrecht – Aufenthalt – Niederlassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht/122%20Aufenthalt/">122</a> Aufenthalt – Niederlassung – Ausländerrecht (1)</details> |
+| [12](12%20B%C3%BCrgerrecht/) | Bürgerrecht – Aufenthalt – Niederlassung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (1)<br>📂 <a href="12%20B%C3%BCrgerrecht/122%20Aufenthalt/">122</a> Aufenthalt – Niederlassung – Ausländerrecht (1)</details> |
 | [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/150%20Allgemeines/">150</a> Allgemeines – Publikationen – Archivierung – Öffentliches Beschaffungswesen (1)<br>📂 <a href="15%20Organisation%20des%20Kantons/152%20Grosser%20Rat/">152</a> Grosser Rat (2)<br>📂 <a href="15%20Organisation%20des%20Kantons/153%20Regierung%20und%20Verwaltung/">153</a> Regierung und Verwaltung (3)<br>📂 <a href="15%20Organisation%20des%20Kantons/155%20Gerichte/">155</a> Gerichte (2)</details> |
 | [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (3)<br>📂 <a href="16%20Staatspersonal/161%20Dienstverh%C3%A4ltnis/">161</a> Dienstverhältnis – Besoldung (1)<br>📂 <a href="16%20Staatspersonal/163%20Pensionen/">163</a> Pensionen – Renten (3)</details> |
 | [17](17%20Gemeinden/) | Gemeinden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Gemeinden/171%20Allgemeines/">171</a> Allgemeines (2)</details> |
