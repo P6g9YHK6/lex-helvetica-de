@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -35,7 +35,6 @@
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2004-07-01 ([AS 2004 2995](https://fedlex.data.admin.ch/eli/oc/2004/380)) |
-| [172.220.114.1](172.220.114.1%20Verordnung%20des%20Bundesgerichts%20betreffend%20die%20Eidgen%C3%B6ssischen%E2%80%A6%20%28UR-Verordnung%20Bundesgericht%3B%20URVBger%29.md) | Verordnung des Bundesgerichts vom 10. Januar 2002 betreffend die Eidgenössischen Untersuchungsrichter (UR-Verordnung Bundesgericht; URVBger) | URVBger | 2002-01-10 | 2002-01-10 ([AS 2002 307](https://fedlex.data.admin.ch/eli/oc/2002/66)) |
 | [172.220.115](172.220.115%20Personalverordnung%20des%20Eidgen%C3%B6ssischen%20Versicherungsgerichts%20%28PVEVG%29.md) | Personalverordnung des Eidgenössischen Versicherungsgerichts vom 23. Oktober 2001 (PVEVG) | PVEVG | 2002-01-01 | 2002-01-01 ([AS 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Personals%20des%20Bundesstrafgerichts%E2%80%A6%20%28PVGer%29.md) | Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer) | PVGer | 2003-11-01 | 2004-04-01 ([AS 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
