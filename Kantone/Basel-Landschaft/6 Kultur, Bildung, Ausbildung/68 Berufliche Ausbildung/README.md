@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [681](681%20Berufsbildung%2C%20berufliche%20Grundbildung/) | Berufsbildung, berufliche Grundbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="681%20Berufsbildung%2C%20berufliche%20Grundbildung/681.13%20Verordnung%20%C3%BCber%20die%20H%C3%B6he%20der%20Beitr%C3%A4ge%20des%20Kantons%20an%20Institutionen%2C%20Einrichtungen%E2%80%A6.md">681.13</a> Verordnung über die Höhe der Beiträge des Kantons an Institutionen, Einrichtungen und Veranstaltungen der Berufsbildung</details> |
+| [681](681%20Berufsbildung%2C%20berufliche%20Grundbildung/) | Berufsbildung, berufliche Grundbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="681%20Berufsbildung%2C%20berufliche%20Grundbildung/681.13%20Verordnung%20%C3%BCber%20die%20H%C3%B6he%20der%20Beitr%C3%A4ge%20des%20Kantons%20an%20Institutionen%2C%20Einrichtungen%E2%80%A6.md">681.13</a> Verordnung über die Höhe der Beiträge des Kantons an Institutionen, Einrichtungen und Veranstaltungen der Berufsbildung<br>📄 <a href="681%20Berufsbildung%2C%20berufliche%20Grundbildung/681.22%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kostendes%E2%80%A6%20%28Schulgeldvereinbarung%29.md">681.22</a> Interkantonale Vereinbarung über Beiträge der Kantone an die Kostendes beruflichen Unterrichts</details> |
 | [682](682%20Lehrerausbildung/) | Lehrerausbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="682%20Lehrerausbildung/682.1%20Vereinbarung%20%C3%BCber%20die%20Lehrerausbildung.md">682.1</a> Vereinbarung über die Lehrerausbildung</details> |
 | [686](686%20Landwirtschaftliche%20Schule/) | Landwirtschaftliche Schule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="686%20Landwirtschaftliche%20Schule/686.5%20Konkordat%20betreffend%20die%20Schweizerische%20Ingenieurschule%20f%C3%BCr%20Landwirtschaft.md">686.5</a> Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft</details> |
 | [687](687%20Berufe%20im%20Gesundheitswesen/) | Berufe im Gesundheitswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.11%20Vereinbarung%20%C3%BCber%20die%20Dentalhygiene-Ausbildung.md">687.11</a> Vereinbarung über die Dentalhygiene-Ausbildung<br>📄 <a href="687%20Berufe%20im%20Gesundheitswesen/687.12%20Regierungsratsverordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%E2%80%A6%20%28Spital%29.md">687.12</a> Regierungsratsverordnung über die Ausbildung und die Lehrabschlussprüfung der hauswirtschaftlichen Angestellten im Kollektivhaushalt (Spital)</details> |
