@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [311.2](311.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-11 | 1971-06-01 |
+| [311.5](311.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.2_Anhang](311.2_Anhang%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Anhang%29.md) | Konkordat über die Schulkoordination (Anhang) |  | 1971-05-11 | 1971-05-11 |
+| [311.5_Anhang](311.5_Anhang%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Anhang%20-%20Anhang%20gem%C3%A4ss%20Art.%2012ter%20Abs.%201%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Anhang: Anhang gemäss Art. 12ter Abs. 1) |  | 1995-01-01 | 1995-01-01 |
