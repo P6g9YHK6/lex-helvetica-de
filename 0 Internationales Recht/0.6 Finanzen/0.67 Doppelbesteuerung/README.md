@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.672.917.25](0.672.917.25%20Notenwechsel%20mit%20der%20Belgischen%20Regierung%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%E2%80%A6%20%281959%29.md) | Notenwechsel vom 29. Juni 1959 zwischen dem Schweizerischen Bundesrat und der Belgischen Regierung betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt in der Schweiz und im Belgischen Kongo |  | 1959-06-29 | 1959-06-29 ([AS 1959 617](https://fedlex.data.admin.ch/eli/oc/1959/617_639_619)) |
 | [0.672.919.85](0.672.919.85%20Notenaustausch%20mit%20der%20Regierung%20der%20Vereinigten%20Staaten%20von%20Brasilien%20betreffend%E2%80%A6%20%281956%29.md) | Notenaustausch vom 22. Juni 1956 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Staaten von Brasilien betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1956-06-22 | 1956-06-22 ([AS 1956 1007](https://fedlex.data.admin.ch/eli/oc/1956/1007_1087_1097)) |
 | [0.672.933.62](0.672.933.62%20Abkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%281951%29.md) | Abkommen vom 9. Juli 1951 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbanfallsteuern |  | 1952-09-17 | 1952-09-17 ([AS 1952 643](https://fedlex.data.admin.ch/eli/oc/1952/643_659_661)) |
 | [0.672.934.52](0.672.934.52%20Abkommen%20mit%20der%20Republik%20Finnland%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 27. Dezember 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Erbschaftssteuern (mit Schlussprotokoll) |  | 1957-05-31 | 1957-05-31 ([AS 1957 707](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
