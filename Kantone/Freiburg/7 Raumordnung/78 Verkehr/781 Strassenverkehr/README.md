@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [781.31](781.31%20Beschluss%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Motorfahrzeugen%20ausserhalb%20der%20Strassen.md) | Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen |  | 1988-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [781.51](781.51%20Verordnung%20%C3%BCber%20die%20Haftpflichtversicherung%20f%C3%BCr%20Motorfahrr%C3%A4der.md) | Verordnung über die Haftpflichtversicherung für Motorfahrräder |  | 2000-01-01 | 2000-01-01 |
 | [781.72](781.72%20Verordnung%20%C3%BCber%20die%20Fahrlehrerinnen%20und%20Fahrlehrer%20und%20die%20Fahrschulen.md) | Verordnung über die Fahrlehrerinnen und Fahrlehrer und die Fahrschulen |  | 2003-01-01 | 2003-01-01 |
+| [781.82](781.82%20Verordnung%20%C3%BCber%20die%20auf%20Strassen%20bef%C3%B6rderten%20gef%C3%A4hrlichen%20G%C3%BCter.md) | Verordnung über die auf Strassen beförderten gefährlichen Güter |  | 2004-01-01 | 2004-01-01 ([FR 2003_176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3037/pdf_file)) |
