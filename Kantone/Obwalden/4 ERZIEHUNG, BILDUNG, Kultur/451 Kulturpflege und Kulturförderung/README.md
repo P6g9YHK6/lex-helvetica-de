@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [451.312](451.312%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20%C3%BCber%20die%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan über die Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Sachseln |  | 1993-06-07 | 2001-04-03 ([OW OGS 2001, 040a - ABl 2001, 693](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/4184/pdf_file)) |
 | [451.313](451.313%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Giswil |  | 1994-11-18 | 1994-11-18 ([OW OGS 1995, 036 - LB XXIII, 138](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
 | [451.314](451.314%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Dorfschaftsgemeinde Sarnen |  | 1999-09-03 | 1999-09-03 |
+| [451.315](451.315%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Bezirksgemeinde Schwendi |  | 2001-11-29 | 2001-11-29 |
 | [451.411](451.411%20Regierungsratsbeschluss%20betreffend%20Beteiligung%20an%20der%20Innerschweizerischen%20Kulturstiftung.md) | Regierungsratsbeschluss betreffend Beteiligung an der Innerschweizerischen Kulturstiftung |  | 1951-01-20 | 1951-01-20 ([OW OGS 1958, 004 - LB IX, 016](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2671/pdf_file)) |
