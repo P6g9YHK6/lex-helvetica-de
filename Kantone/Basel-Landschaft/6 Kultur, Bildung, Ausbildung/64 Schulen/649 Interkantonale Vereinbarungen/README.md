@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [649.1](649.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Schulkonkordat%29.md) | Konkordat über die Schulkoordination | Schulkonkordat | 1970-12-14 | 1970-12-14 |
+| [649.6](649.6%20Interregionale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20ausseruniversit%C3%A4re%E2%80%A6%20%28Fachschulvereinbarung%29.md) | Interregionale Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich | Fachschulvereinbarung | 1994-08-01 | 1994-08-01 |
