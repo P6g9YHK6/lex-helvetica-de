@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [550](550%20Polizei/) | Polizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
 
 ## Erlasse
 
