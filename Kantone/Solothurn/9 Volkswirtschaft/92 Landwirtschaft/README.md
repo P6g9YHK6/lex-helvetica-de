@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [921](921%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Allgemeine%20Bestimmungen/921.11%20Landwirtschaftsgesetz.md">921.11</a> Landwirtschaftsgesetz</details> |
 | [922](922%20B%C3%A4uerlicher%20Grundbesitz/) | Bäuerlicher Grundbesitz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="922%20B%C3%A4uerlicher%20Grundbesitz/922.1%20Erhaltung/">922.1</a> Erhaltung (1)</details> |
 | [923](923%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Bodenverbesserung/923.12%20Verordnung%20%C3%BCber%20die%20Bodenverbesserungen%20in%20der%20Landwirtschaft%20%28Bodenverbesserungsverordnung%2C%20BoVO%29.md">923.12</a> Verordnung über die Bodenverbesserungen in der Landwirtschaft</details> |
 | [924](924%20Landwirtschaftlicher%20Kredit/) | Landwirtschaftlicher Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="924%20Landwirtschaftlicher%20Kredit/924.1%20Investitionskredit%20und%20Betriebshilfe/">924.1</a> Investitionskredit und Betriebshilfe (1)</details> |
