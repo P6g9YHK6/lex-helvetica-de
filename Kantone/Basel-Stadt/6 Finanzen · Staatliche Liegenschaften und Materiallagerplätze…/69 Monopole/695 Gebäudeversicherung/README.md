@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [695.100](695.100%20Geb%C3%A4udeversicherungsgesetz.md) | Gebäudeversicherungsgesetz |  | 1976-04-22 | 1976-04-22 |
+| [695.600](695.600%20Pr%C3%A4mienerm%C3%A4ssigungsreglement%20der%20Geb%C3%A4udeversicherung.md) | Prämienermässigungsreglement der Gebäudeversicherung |  | 1991-01-01 | 1991-01-01 |
