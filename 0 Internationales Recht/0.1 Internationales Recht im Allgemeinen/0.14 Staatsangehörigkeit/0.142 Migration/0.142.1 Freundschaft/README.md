@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
@@ -58,6 +58,7 @@
 | [0.142.114.451](0.142.114.451%20Anwendung%20des%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrages%20mit%20D%C3%A4nemark%20auf%20Island.%E2%80%A6%20%281963%29.md) | Anwendung des Freundschafts-, Handels- und Niederlassungsvertrages mit Dänemark auf Island. Notenaustausch vom 3./5. April 1963 |  | 1963-04-18 | 1963-04-18 ([AS 1963 278](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
 | [0.142.114.546](0.142.114.546%20Notenaustausch%20mit%20Italien%20betreffend%20die%20gegenseitige%20Anerkennung%20gewisser%20Maurermeisterdiplome%20%281926%29.md) | Notenaustausch vom 27./31. Mai 1926 zwischen der Schweiz und Italien betreffend die gegenseitige Anerkennung gewisser Maurermeisterdiplome |  | 1926-05-31 | 1926-05-31 ([AS 43 117](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Abrede%20mit%20Italien%20betreffend%20die%20Aus%C3%BCbung%20des%20Ingenieur-%20und%20Architektenberufes%20%281934%29.md) | Abrede vom 5. Mai 1934 zwischen der Schweiz und Italien betreffend die Ausübung des Ingenieur- und Architektenberufes |  | 1938-01-11 | 1938-01-11 ([AS 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
+| [0.142.114.548](0.142.114.548%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Auswanderung%20italienischer%20Arbeitskr%C3%A4fte%20nach%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 10. August 1964 zwischen der Schweiz und Italien über die Auswanderung italienischer Arbeitskräfte nach der Schweiz (mit Schlussprotokoll) |  | 1965-04-22 | 1965-04-22 ([AS 1965 397](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.114.891](0.142.114.891%20Notenaustausch%20betreffend%20die%20Anerkennung%20Libanons%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Libanons |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Freundschafts-%20und%20Handelsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Freundschafts- und Handelsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1964-09-22 | 1964-09-22 ([AS 1965 381](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
