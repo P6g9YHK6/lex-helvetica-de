@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Erlasse
 
@@ -70,6 +70,7 @@
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.361](0.946.297.361%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281967%29.md) | Abkommen vom 21. Februar 1967 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Tschad |  | 1967-10-31 | 1967-10-31 ([AS 1968 9](https://fedlex.data.admin.ch/eli/oc/1968/9_9_9)) |
 | [0.946.297.491](0.946.297.491%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281964%29.md) | Abkommen vom 17. Januar 1964 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Togolesischen Republik |  | 1966-08-09 | 1966-08-09 ([AS 1966 1393](https://fedlex.data.admin.ch/eli/oc/1966/1393_1443_1431)) |
+| [0.946.297.581](0.946.297.581%20Handelsabkommen%20mit%20der%20Tunesischen%20Republik%20%28mit%20Listen%29.md) | Handelsabkommen vom 23. Dezember 1976 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik (mit Listen) |  | 1977-04-26 | 1977-04-26 ([AS 1977 1261](https://fedlex.data.admin.ch/eli/oc/1977/1261_1261_1261)) |
 | [0.946.297.581.1](0.946.297.581.1%20Protokoll%20zum%20Handelsabkommen%20mit%20der%20Tunesischen%20Republik%20betreffend%20den%20Zahlungsverkehr%E2%80%A6%20%281963%29.md) | Protokoll vom 15. November 1963 zum Handelsabkommen vom 2. Dezember 1961 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik betreffend den Zahlungsverkehr im Versicherungs- und Rückversicherungswesen |  | 1963-11-15 | 1963-11-15 ([AS 1963 1068](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
 | [0.946.297.631](0.946.297.631%20Handels%C3%BCbereinkunft%20mit%20der%20T%C3%BCrkei%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsübereinkunft vom 13. Dezember 1930 zwischen der Schweiz und der Türkei (mit Unterzeichnungsprotokoll) |  | 1932-05-12 | 1932-05-12 ([AS 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.722](0.946.297.722%20Abkommen%20mit%20der%20Union%20der%20Sozialistischen%20Sowjet-Republiken%20%C3%BCber%20die%20Handelsvertretung%E2%80%A6%20%281948%29.md) | Abkommen vom 17. März 1948 zwischen der Schweizerischen Eidgenossenschaft und der Union der Sozialistischen Sowjet-Republiken über die Handelsvertretung der Union der Sozialistischen Sowjet-Republiken in der Schweiz |  | 1948-04-01 | 1948-04-01 ([AS 1948 368](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
