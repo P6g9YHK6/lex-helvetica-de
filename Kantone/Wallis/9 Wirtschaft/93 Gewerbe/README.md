@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [930.100](930.100%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Verordnung betreffend das Gesetz über die Gewerbepolizei |  | 1986-01-01 | 1986-01-01 |
 | [930.101](930.101%20Reglement%20betreffend%20die%20Sonderf%C3%A4lle%20des%20Gesetzes%20%C3%BCber%20die%20Handelspolizei.md) | Reglement betreffend die Sonderfälle des Gesetzes über die Handelspolizei |  | 1991-07-03 | 1991-07-03 |
+| [930.102](930.102%20Reglement%20%C3%BCber%20den%20Betrieb%20von%20Geldspielautomaten%E2%80%A6%20%28Reglement%20%C3%BCber%20Geldspielautomaten%29.md) | Reglement über den Betrieb von Geldspielautomaten in den Spielbanken | Reglement über Geldspielautomaten | 1999-01-01 | 1999-01-01 |
 | [930.106](930.106%20Beschluss%20%C3%BCber%20die%20Ab%C3%A4nderung%20des%20Beschlusses%20betreffend%20die%20Beteiligung%20des%20Staates%E2%80%A6.md) | Beschluss über die Abänderung des Beschlusses betreffend die Beteiligung des Staates an der Gewerbehilfe durch die gewerblichen Bürgschaftsgenossenschaften |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Gesetz%20%C3%BCber%20die%20Bergwerke%20und%20Steinbr%C3%BCche.md) | Gesetz über die Bergwerke und Steinbrüche |  | 1997-01-01 | 1997-01-01 |
 | [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 1996-11-01 |
