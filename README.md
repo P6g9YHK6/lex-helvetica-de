@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 390+ | 1825 | 390+ |
+| 400+ | 1825 | 390+ |
 
 ## Lizenz und Haftung
 
@@ -115,4 +115,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 | [7](7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (3)<br>📂 <a href="7%20%C3%96ffentliche%20Werke/74%20Verkehr/">74</a> Verkehr (2)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (2)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/97%20Internationale%20wirtschaftliche%20und%20technische%20Zusammenarbeit/">97</a> Internationale wirtschaftliche und technische Zusammenarbeit (1)</details> |
-| [Kantone](Kantone/) | Kantone | <details><summary>98 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (27)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (71)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>99 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (27)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (72)</details> |
