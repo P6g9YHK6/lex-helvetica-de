@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [956.1](956.1%20Mass%20und%20Gewicht/) | Mass und Gewicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="956.1%20Mass%20und%20Gewicht/956.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Mass%20und%20Gewicht.md">956.11</a> Verordnung zum Bundesgesetz vom 24. Juni 1909 über Mass und Gewicht</details> |
-| [956.3](956.3%20Aus%C3%BCbung%20des%20Handels/) | Ausübung des Handels | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="956.3%20Aus%C3%BCbung%20des%20Handels/956.311%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Handelsreisenden%20sowie%20%C3%BCber%20die%20dazugeh%C3%B6rende%E2%80%A6.md">956.311</a> Verordnung zum Bundesgesetz vom 4. Oktober 1930 über die Handelsreisenden sowie über die dazugehörende Vollziehungsverordnung vom 5. Juni 1931</details> |
+| [956.3](956.3%20Aus%C3%BCbung%20des%20Handels/) | Ausübung des Handels | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="956.3%20Aus%C3%BCbung%20des%20Handels/956.311%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Handelsreisenden%20sowie%20%C3%BCber%20die%20dazugeh%C3%B6rende%E2%80%A6.md">956.311</a> Verordnung zum Bundesgesetz vom 4. Oktober 1930 über die Handelsreisenden sowie über die dazugehörende Vollziehungsverordnung vom 5. Juni 1931<br>📄 <a href="956.3%20Aus%C3%BCbung%20des%20Handels/956.33%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20explosionsgef%C3%A4hrliche%20Stoffe%20%28Sprengstoffgesetz%29.md">956.33</a> Verordnung zum Bundesgesetz vom 25. März 1977 über explosionsgefährliche Stoffe</details> |

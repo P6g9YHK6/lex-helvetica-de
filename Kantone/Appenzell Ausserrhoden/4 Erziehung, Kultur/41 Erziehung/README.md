@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [411](411%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Allgemeine%20Bestimmungen/411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.2</a> Konkordat über die Schulkoordination</details> |
+| [411](411%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Allgemeine%20Bestimmungen/411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.2</a> Konkordat über die Schulkoordination<br>📄 <a href="411%20Allgemeine%20Bestimmungen/411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md">411.5</a> Interkantonale Vereinbarung über Hochschulbeiträge</details> |
 | [412](412%20Volksschule/) | Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Volksschule/412.1%20Interkantonale%20Vereinbarungen%20Volksschule/">412.1</a> Interkantonale Vereinbarungen Volksschule (1)</details> |
 | [413](413%20Mittel-%20und%20Hochschulen/) | Mittel- und Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittel-%20und%20Hochschulen/413.2%20Lehrerbildungsanstalten/">413.2</a> Lehrerbildungsanstalten (1)</details> |
 | [414](414%20Berufsbildung%20und%20Berufsberatung/) | Berufsbildung und Berufsberatung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Berufsbildung%20und%20Berufsberatung/414.1%20Allgemeine%20Bestimmungen/">414.1</a> Allgemeine Bestimmungen (1)</details> |
