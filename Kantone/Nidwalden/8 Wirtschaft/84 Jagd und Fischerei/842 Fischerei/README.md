@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [842.1](842.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20betreffend%20die%20Fischerei%20%28Fischereigesetz%2C%20kFG%29.md) | Einführungsgesetz zur Bundesgesetzgebung betreffend die Fischerei | Fischereigesetz, kFG | 1969-01-01 | 1969-01-01 |
 | [842.111](842.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Abgrenzung%20der%20Patentkreise%20auf%20dem%20nidwaldnerischen%20Gebiet%E2%80%A6.md) | Regierungsratsbeschluss über die Abgrenzung der Patentkreise auf dem nidwaldnerischen Gebiet des Vierwaldstättersees |  | 1969-11-01 | 1969-11-01 |
 | [842.112](842.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Beschr%C3%A4nkung%20der%20Zahl%20der%20Berufsfischerpatente%20im%20Patentkreis%E2%80%A6.md) | Regierungsratsbeschluss über die Beschränkung der Zahl der Berufsfischerpatente im Patentkreis des Inneren Sees |  | 1969-03-10 | 1969-03-10 |
+| [842.2](842.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [842.31](842.31%20Vereinbarung%20zwischen%20Nidwalden%20und%20Obwalden%20betreffend%20die%20Fischenzen%20an%20der%20Lopp%20in%20Stansstad.md) | Vereinbarung zwischen Nidwalden und Obwalden betreffend die Fischenzen an der Lopp in Stansstad |  | 1632-06-16 | 1632-06-16 |
 | [842.311](842.311%20Regierungsratsbeschluss%20%C3%BCber%20das%20Fischereischongebiet%20an%20der%20Lopp%20in%20Stansstad.md) | Regierungsratsbeschluss über das Fischereischongebiet an der Lopp in Stansstad |  | 1969-11-24 | 1969-11-24 |
