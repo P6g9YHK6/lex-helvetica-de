@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [272](272%20Vereinbarungen/) | Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="272%20Vereinbarungen/272.52%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20%C2%ABFernsehversorgung%20Walensee%C2%BB.md">272.52</a> Vereinbarung über den Zweckverband «Fernsehversorgung Walensee»</details> |
 | [273](273%20Staatsbeitr%C3%A4ge/) | Staatsbeiträge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="273%20Staatsbeitr%C3%A4ge/273.01%20Grossratsbeschluss%20%C3%BCber%20den%20Beitrag%20aus%20dem%20Lotteriefond%20an%20die%20Sanierung%20der%20Tonhalle%20St.Gallen.md">273.01</a> Grossratsbeschluss über den Beitrag aus dem Lotteriefond an die Sanierung der Tonhalle St.Gallen<br>📄 <a href="273%20Staatsbeitr%C3%A4ge/273.02%20Grossratsbeschluss%20%C3%BCber%20den%20Beitrag%20aus%20dem%20Lotteriefond%20f%C3%BCr%20Erarbeitung%20und%20Drucklegung%20einer%20neuen%E2%80%A6.md">273.02</a> Grossratsbeschluss über den Beitrag aus dem Lotteriefond für Erarbeitung und Drucklegung einer neuen Kantonsgeschichte</details> |
 | [274](274%20Staatsbeitr%C3%A4ge/) | Staatsbeiträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="274%20Staatsbeitr%C3%A4ge/274.01%20Grossratsbeschluss%20%C3%BCber%20den%20Beitrag%20aus%20dem%20Lotteriefond%20an%20die%20Kosten%20des%20Kantonsjubil%C3%A4ums%20SG%202003.md">274.01</a> Grossratsbeschluss über den Beitrag aus dem Lotteriefond an die Kosten des Kantonsjubiläums SG 2003</details> |
-| [275](275%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="275%20Kulturf%C3%B6rderung/275.1%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md">275.1</a> Kulturförderungsgesetz<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.11%20Kulturf%C3%B6rderungsverordnung%20%28KFV%29.md">275.11</a> Kulturförderungsverordnung</details> |
+| [275](275%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="275%20Kulturf%C3%B6rderung/275.1%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md">275.1</a> Kulturförderungsgesetz<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.11%20Kulturf%C3%B6rderungsverordnung%20%28KFV%29.md">275.11</a> Kulturförderungsverordnung<br>📄 <a href="275%20Kulturf%C3%B6rderung/275.12%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Massnahmen%20der%20Denkmalpflege%20%28VKG%29.md">275.12</a> Verordnung über Staatsbeiträge an Massnahmen der Denkmalpflege</details> |
