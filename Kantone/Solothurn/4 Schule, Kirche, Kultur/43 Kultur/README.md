@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [434.2](434.2%20Druckerzeugnisse/) | Druckerzeugnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="434.2%20Druckerzeugnisse/434.212%20Beitritt%20des%20Kantons%20Solothurn%20zum%20Statut%20der%20interkantonalen%20Dokumentationsstelle%20zur%20Bek%C3%A4mpfung%E2%80%A6.md">434.212</a> Beitritt des Kantons Solothurn zum Statut der interkantonalen Dokumentationsstelle zur Bekämpfung jugend- und volksschädigender Druckerzeugnisse</details> |
+| [434.2](434.2%20Druckerzeugnisse/) | Druckerzeugnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="434.2%20Druckerzeugnisse/434.211%20Statut%20der%20Dokumentationsstelle%20zur%20Bek%C3%A4mpfung%20jugend-%20und%20volkssch%C3%A4digender%20Druckerzeugnisse.md">434.211</a> Statut der Dokumentationsstelle zur Bekämpfung jugend- und volksschädigender Druckerzeugnisse<br>📄 <a href="434.2%20Druckerzeugnisse/434.212%20Beitritt%20des%20Kantons%20Solothurn%20zum%20Statut%20der%20interkantonalen%20Dokumentationsstelle%20zur%20Bek%C3%A4mpfung%E2%80%A6.md">434.212</a> Beitritt des Kantons Solothurn zum Statut der interkantonalen Dokumentationsstelle zur Bekämpfung jugend- und volksschädigender Druckerzeugnisse</details> |
 | [434.3](434.3%20Bibliotheken/) | Bibliotheken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="434.3%20Bibliotheken/434.311%20Errichtung%20einer%20%C3%B6ffentlich-rechtlichen%20Stiftung%20f%C3%BCr%20die%20Zentralbibliothek%20Solothurn.md">434.311</a> Errichtung einer öffentlich-rechtlichen Stiftung für die Zentralbibliothek Solothurn</details> |
 | [436](436%20Altert%C3%BCmerschutz/) | Altertümerschutz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Altert%C3%BCmerschutz/436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/">436.9</a> Stiftungen zur Erhaltung von Kulturdenkmälern (6)</details> |
