@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [451.112](451.112%20Entscheid%20betreffend%20den%20Schutz%20der%20Gegend%20des%20M%C3%A4rjelensees.md) | Entscheid betreffend den Schutz der Gegend des Märjelensees |  | 1938-02-23 | 1938-02-23 |
 | [451.113](451.113%20Entscheid%20betreffend%20den%20Schutz%20der%20H%C3%BCgel%20von%20Gerunden%2C%20Plantzette%2C%20Alt-Siders%20und%20Rawyre.md) | Entscheid betreffend den Schutz der Hügel von Gerunden, Plantzette, Alt-Siders und Rawyre |  | 1959-04-07 | 1959-04-07 |
 | [451.114](451.114%20Entscheid%20betreffend%20den%20Schutz%20der%20Waldung%20und%20der%20Landschaft%20von%20Derborence.md) | Entscheid betreffend den Schutz der Waldung und der Landschaft von Derborence |  | 1961-03-30 | 1961-03-30 |
+| [451.115](451.115%20Entscheid%20betreffend%20den%20Schutz%20des%20Landschaftsbildes%20vom%20Burgh%C3%BCgel%20in%20Raron.md) | Entscheid betreffend den Schutz des Landschaftsbildes vom Burghügel in Raron |  | 1963-10-18 | 1963-10-18 |
 | [451.313](451.313%20Entscheid%20womit%20das%20Pfl%C3%BCcken%20der%20Adonis%20vernalis%20%28Fr%C3%BChlingsteufelsauge%29%20auf%20Gebiet%20der%20Gemeinde%E2%80%A6.md) | Entscheid womit das Pflücken der Adonis vernalis (Frühlingsteufelsauge) auf Gebiet der Gemeinde Turtmann vollständig verboten wird |  | 1944-04-16 | 1944-04-16 |
 | [451.314](451.314%20Entscheid%20betreffend%20den%20Schutz%20der%20Schwefel-%20und%20Alpenanemonen%20sowie%20der%20Enzianpflanzen%20jeder%E2%80%A6.md) | Entscheid betreffend den Schutz der Schwefel- und Alpenanemonen sowie der Enzianpflanzen jeder Gattung in der nachstehend bezeichneten Gegend auf Gebiet der Gemeinden Lens, Chermignon, Montana, Randogne und Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.320](451.320%20Entscheid%20betreffend%20den%20Schutz%20des%20Sumpfgebietes%20von%20Poutafontanaz.md) | Entscheid betreffend den Schutz des Sumpfgebietes von Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
