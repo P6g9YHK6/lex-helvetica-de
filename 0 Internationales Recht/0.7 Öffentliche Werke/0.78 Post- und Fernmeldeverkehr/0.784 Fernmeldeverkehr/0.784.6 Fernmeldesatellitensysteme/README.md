@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.784.601](0.784.601%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Internationale%20Fernmeldesatellitenorganisation%20%281971%29.md) | Übereinkommen vom 20. August 1971 über die Internationale Fernmeldesatellitenorganisation (mit Anhang) |  | 1973-02-12 | 2004-11-30 ([AS 2010 3593](https://fedlex.data.admin.ch/eli/oc/2010/520)) |
 | [0.784.602](0.784.602%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20der%20Europ%C3%A4ischen%20Fernmeldesatellitenorganisation%20%C2%ABEUTELSAT%C2%BB%20%281982%29.md) | Übereinkommen vom 14. Mai 1982 zur Gründung der Europäischen Fernmeldesatellitenorganisation «EUTELSAT» (mit Anhängen) |  | 1985-09-01 | 2002-11-28 ([AS 2004 2557](https://fedlex.data.admin.ch/eli/oc/2004/305)) |
 | [0.784.602.1](0.784.602.1%20Betriebsvereinbarung%20%C3%BCber%20die%20Europ%C3%A4ische%20Fernmeldesatellitenorganisation%20%C2%ABEUTELSAT%C2%BB%20%281982%29.md) | Betriebsvereinbarung vom 14. Mai 1982 über die Europäische Fernmeldesatellitenorganisation «EUTELSAT» (mit Anhängen) |  | 1985-09-01 | 1985-09-01 ([AS 1985 1492](https://fedlex.data.admin.ch/eli/oc/1985/1492_1492_1492)) |
 | [0.784.607](0.784.607%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Internationale%20Organisation%20f%C3%BCr%20mobile%20Satellitenkommunikation%20%281976%29.md) | Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang) |  | 1989-05-17 | 2002-11-08 ([AS 2003 372](https://fedlex.data.admin.ch/eli/oc/2003/77)) |
