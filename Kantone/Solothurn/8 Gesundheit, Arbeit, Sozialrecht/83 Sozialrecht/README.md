@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [831](831%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Soziale%20Sicherheit/831.25%20Verordnung%20%C3%BCber%20das%20Schiedsgericht%20in%20der%20Invalidenversicherung.md">831.25</a> Verordnung über das Schiedsgericht in der Invalidenversicherung</details> |
+| [831](831%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Soziale%20Sicherheit/831.25%20Verordnung%20%C3%BCber%20das%20Schiedsgericht%20in%20der%20Invalidenversicherung.md">831.25</a> Verordnung über das Schiedsgericht in der Invalidenversicherung<br>📄 <a href="831%20Soziale%20Sicherheit/831.32%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6.md">831.32</a> Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung</details> |
 | [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.2%20Pr%C3%A4mienverbilligung/">832.2</a> Prämienverbilligung (4)<br>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.3%20Unfallversicherung/">832.3</a> Unfallversicherung (2)</details> |
 | [833](833%20Familienversicherung/) | Familienversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="833%20Familienversicherung/833.12%20Vollzugsverordnung%20zum%20Kinderzulagengesetz.md">833.12</a> Vollzugsverordnung zum Kinderzulagengesetz<br>📄 <a href="833%20Familienversicherung/833.13%20Kinderzulagengesetz%20Erh%C3%B6hung%20des%20Beitragssatzes%20der%20Familienausgleichskasse%20des%20Kantons%20Solothurn%E2%80%A6.md">833.13</a> Kinderzulagengesetz Erhöhung des Beitragssatzes der Familienausgleichskasse des Kantons Solothurn sowie teuerungsbedingte Erhöhung der Kinderzulage für Arbeitnehmer Ausrichtung der höheren Kinderzulage für Arbeitnehmer und Arbeitnehmerinnen</details> |
 | [836](836%20Wohnungsbau%2C%20Hypothekar-Hilfe/) | Wohnungsbau, Hypothekar-Hilfe | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.1%20Wohnungsbau/">836.1</a> Wohnungsbau (3)<br>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.2%20Hypothekar-Hilfe/">836.2</a> Hypothekar-Hilfe (4)</details> |
