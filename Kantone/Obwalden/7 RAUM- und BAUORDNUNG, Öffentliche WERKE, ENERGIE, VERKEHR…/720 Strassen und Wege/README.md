@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [720.21](720.21%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20der%20Unterhaltspflicht%20der%20Engelbergerstrasse.md) | Kantonsratsbeschluss betreffend Übernahme der Unterhaltspflicht der Engelbergerstrasse |  | 1961-03-11 | 1961-03-11 ([OW OGS 1962, 068 - LB X, 327](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2929/pdf_file)) |
 | [720.3](720.3%20Gesetz%20%C3%BCber%20den%20Bau%20und%20Unterhalt%20der%20Kantonsstrassen%20%28Kantonsstrassengesetz%29.md) | Gesetz über den Bau und Unterhalt der Kantonsstrassen | Kantonsstrassengesetz | 1977-01-01 | 1977-01-01 |
 | [720.51](720.51%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen.md) | Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen |  | 1963-11-01 | 1963-11-01 |
+| [720.711](720.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Beitr%C3%A4ge%20an%20Wanderwege.md) | Ausführungsbestimmungen über Beiträge an Wanderwege |  | 1998-10-01 | 1998-10-01 |
