@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [812](812%20Spitalwesen%2C%20Krankenpflege/) | Spitalwesen, Krankenpflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Spitalwesen%2C%20Krankenpflege/812.1%20Allgemeines/">812.1</a> Allgemeines (1)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/) | Heilmittel, Betäubungsmittel, Gifte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.1%20Verkehr%20mit%20Heilmitteln/">813.1</a> Verkehr mit Heilmitteln (1)</details> |
 | [814](814%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="814%20Umweltschutz/814.12%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Appenzell%20A.Rh.%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md">814.12</a> Vereinbarung zwischen den Kantonen St. Gallen und Appenzell A.Rh. über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.-gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St. Margrethen sowie die appenzellausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg</details> |
+| [816](816%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="816%20Krankheitsbek%C3%A4mpfung/816.1%20%C3%9Cbertragbare%20Krankheiten/">816.1</a> Übertragbare Krankheiten (1)</details> |
