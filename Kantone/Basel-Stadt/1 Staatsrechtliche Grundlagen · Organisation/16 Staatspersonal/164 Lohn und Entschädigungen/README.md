@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [164.200](164.200%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Anerkennungspr%C3%A4mien%E2%80%A6%20%28Anerkennungspr%C3%A4mien-Verordnung%29.md) | Verordnung über die Ausrichtung von Anerkennungsprämien an die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Anerkennungsprämien-Verordnung | 1999-12-09 | 1999-12-09 |
 | [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
 | [164.360](164.360%20Verordnung%20betreffend%20Anwendbarkeit%20des%20Lohngesetzes%20auf%20nicht%20definitiv%20Besch%C3%A4ftigte%20oder%20nur%E2%80%A6.md) | Verordnung betreffend Anwendbarkeit des Lohngesetzes auf nicht definitiv Beschäftigte oder nur nebenamtlich im Staatsdienst tätige Mitarbeiterinnen und Mitarbeiter |  | 1995-07-23 | 1995-07-23 |
 | [164.440](164.440%20Verordnung%20betreffend%20Entsch%C3%A4digung%20der%20Stellvertretung%20bei%20Abwesenheit%E2%80%A6%20%28Stellvertretungsverordnung%29.md) | Verordnung betreffend Entschädigung der Stellvertretung bei Abwesenheit von Mitarbeitern und Mitarbeiterinnen des Kantons Basel-Stadt | Stellvertretungsverordnung | 1998-03-01 | 1998-03-01 |
