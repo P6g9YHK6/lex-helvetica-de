@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [381.4](381.4%20Zusatz%20zum%20Konzessionsvertrag.md) | Zusatz zum Konzessionsvertrag |  | 1976-01-01 | 1976-01-01 |
 | [381.5](381.5%20Landratsbeschluss%20betreffend%20die%20Erteilung%20einer%20Sch%C3%BCrfkonzession%20zur%20Erforschung%E2%80%A6.md) | Landratsbeschluss betreffend die Erteilung einer Schürfkonzession zur Erforschung des Kantonsgebietes auf das Vorkommen von Erdgas und Erdöl |  | 1974-05-06 | 1974-05-06 |
 | [381.51](381.51%20Regierungsratsbeschluss%20betreffend%20Sch%C3%BCrfkonzession.md) | Regierungsratsbeschluss betreffend Schürfkonzession |  | 1974-09-03 | 1974-09-03 |
+| [381.6](381.6%20Zusatz%20zum%20Konzessionsvertrag.md) | Zusatz zum Konzessionsvertrag |  | 1989-03-09 | 1989-03-09 |
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.1](382.1%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Vollziehungsverordnung zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
