@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [841.111](841.111%20Dienstreglement%20f%C3%BCr%20die%20Wildh%C3%BCter.md) | Dienstreglement für die Wildhüter vom 2. November 1964 |  | 1964-11-02 | 1964-11-02 |
 | [841.12](841.12%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
+| [841.121](841.121%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
