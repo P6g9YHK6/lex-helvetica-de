@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
+| [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Versorgung%20des%20Kantons%20Basel-Stadt%20mit%20Energie%20und%20Trinkwasser%20durch%E2%80%A6%20%28IWB-Gesetz%29.md) | Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die IndustriellenWerke Basel | IWB-Gesetz | 1999-04-01 | 1999-04-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 1996-03-21 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 1996-01-01 |
