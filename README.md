@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 19 | 1825 | 19 |
+| 20 | 1825 | 20 |
 
 ## Lizenz und Haftung
 
@@ -108,4 +108,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 |---|---|---|
 | [0](0%20Internationales%20Recht/) | Internationales Recht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0%20Internationales%20Recht/0.1%20Internationales%20Recht%20im%20Allgemeinen/">0.1</a> Internationales Recht im Allgemeinen (1)</details> |
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Wappen/">11</a> Wappen. Bundessitz. Bundesfeiertag (2)</details> |
-| [Kantone](Kantone/) | Kantone | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (8)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (8)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (9)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (8)</details> |
