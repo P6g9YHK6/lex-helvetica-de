@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.615](412.615%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
 | [412.634](412.634%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 1976-08-01 | 1976-08-01 |
 | [412.637](412.637%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld | IFM | 1991-10-23 | 1991-10-23 |
+| [412.638](412.638%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Kaufm%C3%A4nnischen%20Verband%20und%20der%20zust%C3%A4ndigen%20Kantonsbeh%C3%B6rden%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Kaufmännischen Verband und der zuständigen Kantonsbehörden über die Durchführung der Lehrabschlussprüfungen der Verkäuferinnen/ Verkäufer und der Detailhandelsangestellten |  | 1995-01-01 | 1995-01-01 |
