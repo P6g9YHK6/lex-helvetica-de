@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.112%20Vertrag%20%C3%BCber%20die%20Abtretung%20der%20Konzession%20f%C3%BCr%20eine%20Wasserwerksanlage%20am%20Rhein%20bei%20Eglisau.md">721.112</a> Vertrag über die Abtretung der Konzession für eine Wasserwerksanlage am Rhein bei Eglisau</details> |
+| [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.111%20Verordnung%20betreffend%20die%20Vollziehung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md">721.111</a> Verordnung betreffend die Vollziehung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.112%20Vertrag%20%C3%BCber%20die%20Abtretung%20der%20Konzession%20f%C3%BCr%20eine%20Wasserwerksanlage%20am%20Rhein%20bei%20Eglisau.md">721.112</a> Vertrag über die Abtretung der Konzession für eine Wasserwerksanlage am Rhein bei Eglisau</details> |
