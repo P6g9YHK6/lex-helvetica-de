@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [210](210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/) | Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/210.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md">210.1</a> Einführungsgesetz zum Schweizerischen Zivilgesetzbuch</details> |
 | [211](211%20Personenrecht/) | Personenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="211%20Personenrecht/211.5%20Stiftungen/">211.5</a> Stiftungen (1)</details> |
+| [212](212%20Familienrecht/) | Familienrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="212%20Familienrecht/212.5%20Kindes-%20und%20Erwachsenenschutz/">212.5</a> Kindes- und Erwachsenenschutz (1)</details> |
 | [214](214%20Sachenrecht/) | Sachenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="214%20Sachenrecht/214.3%20Beschr%C3%A4nkte%20dingliche%20Rechte/">214.3</a> Beschränkte dingliche Rechte (1)</details> |
