@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [419.100](419.100%20Schulgeldverordnun.md) | Schulgeldverordnun |  | 2000-07-01 | 2000-07-01 |
+| [419.700](419.700%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%202000%E2%80%A6%20%28RSA%202009%29.md) | Grossratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens 2000 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden | RSA 2009 | 2000-08-01 | 2000-08-01 |
 | [419.900](419.900%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Basel-Stadt%20betreffend%20Beitritt%20zur%20interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Basel-Stadt betreffend Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
 | [419.901](419.901%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Ausbildungsabschl%C3%BCsse%20im%20Gesundheitswesen%E2%80%A6.md) | Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland (AVO Inland | 1999-07-01 | 1999-07-01 |
 | [419.902](419.902%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
