@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.5.1](411.5.1%20Gesetz%20%C3%BCber%20die%20Sonderp%C3%A4dagogik%20%28SPG%29.md) | Gesetz über die Sonderpädagogik | SPG | 1996-07-01 | 1999-01-01 |
+| [411.5.1](411.5.1%20Gesetz%20%C3%BCber%20den%20Sonderschulunterricht%20%28SoSchG%29.md) | Gesetz über den Sonderschulunterricht | SoSchG | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [411.5.11](411.5.11%20Reglement%20%C3%BCber%20die%20Sonderp%C3%A4dagogik%20%28SPR%29.md) | Reglement über die Sonderpädagogik | SPR | 1997-08-01 | 1997-08-01 |
