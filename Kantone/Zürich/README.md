@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [5](5%20Milit%C3%A4r/) | Militär – Bevölkerungsschutz – Polizei – Tierschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4r/51%20Milit%C3%A4r/">51</a> Militär (2)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/672%20Gegenrechtserkl%C3%A4rungen/">672</a> Gegenrechtserklärungen (2)</details> |
 | [7](7%20Raumplanung/) | Raumplanung – Baurecht – Umwelt – Energie – Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (3)<br>📂 <a href="7%20Raumplanung/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Raumplanung/74%20Verkehr/">74</a> Verkehr (1)</details> |
-| [8](8%20Gesundheit/) | Gesundheit – Arbeit – Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/86%20Feuerpolizei%20und%20Feuerwehrwesen/">86</a> Feuerpolizei und Feuerwehrwesen. Gebäudeversicherung (1)</details> |
+| [8](8%20Gesundheit/) | Gesundheit – Arbeit – Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/86%20Feuerpolizei%20und%20Feuerwehrwesen/">86</a> Feuerpolizei und Feuerwehrwesen. Gebäudeversicherung (2)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Volkswirtschaft/92%20Forstwesen/">92</a> Forstwesen. Jagd. Fischerei (1)</details> |
