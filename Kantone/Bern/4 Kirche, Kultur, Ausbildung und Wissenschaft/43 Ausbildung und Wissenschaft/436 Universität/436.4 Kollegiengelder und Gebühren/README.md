@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [436.45](436.45%20Verordnung%20%C3%BCber%20die%20Tarife%20des%20Instituts%20f%C3%BCr%20Medizinische%20Mikrobiologie%2C%20des%20Pathologischen%E2%80%A6.md) | Verordnung über die Tarife des Instituts für Medizinische Mikrobiologie, des Pathologischen Instituts und des Instituts für Klinische Pharmakologie der Universität Bern |  | 1996-07-01 | 1996-07-01 |
 | [436.48](436.48%20Verordnung%20%C3%BCber%20die%20Tarife%20des%20Pathophysiologischen%20Instituts%20der%20Universit%C3%A4t%20Bern.md) | Verordnung über die Tarife des Pathophysiologischen Instituts der Universität Bern |  | 1992-01-01 | 1992-01-01 |
