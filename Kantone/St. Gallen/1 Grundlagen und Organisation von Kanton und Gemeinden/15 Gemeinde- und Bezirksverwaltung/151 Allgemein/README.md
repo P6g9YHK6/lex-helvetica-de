@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [151.15](151.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gemeindenamens%20Henau%20in%20Uzwil.md) | Regierungsratsbeschluss über die Änderung des Gemeindenamens Henau in Uzwil |  | 1964-03-01 | 1964-03-01 |
 | [151.16](151.16%20Regierungsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gemeindenamens%20Vilters%20in%20%C2%ABVilters-Wangs%C2%BB.md) | Regierungsbeschluss über die Änderung des Gemeindenamens Vilters in «Vilters-Wangs» |  | 1996-06-01 | 1996-06-01 |
+| [151.53](151.53%20Haushaltverordnung%20%28FHGV%29.md) | Haushaltverordnung | FHGV | 2004-01-01 | 2004-01-01 |
 | [151.55](151.55%20Verordnung%20%C3%BCber%20die%20Bewirtschaftung%20und%20Nutzung%20der%20Ortsgemeindeg%C3%BCter.md) | Verordnung über die Bewirtschaftung und Nutzung der Ortsgemeindegüter |  | 1986-10-20 | 1986-10-20 |
 | [151.57](151.57%20Verordnung%20%C3%BCber%20die%20Gemeindearchive.md) | Verordnung über die Gemeindearchive |  | 1985-01-01 | 1985-01-01 |
 | [151.81](151.81%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Bezirksgeb%C3%A4udes%20Sargans%20in%20Flums.md) | Grossratsbeschluss über den Neubau des Bezirksgebäudes Sargans in Flums |  | 1985-12-05 | 1985-12-05 |
