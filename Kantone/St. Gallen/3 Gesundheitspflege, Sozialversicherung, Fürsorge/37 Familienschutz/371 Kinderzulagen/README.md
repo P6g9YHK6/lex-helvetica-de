@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [371.15](371.15%20Reglement%20der%20kantonalen%20Familienausgleichskasse.md) | Reglement der kantonalen Familienausgleichskasse |  | 1976-01-01 | 1976-01-01 |
 | [371.151](371.151%20Regierungsratsbeschluss%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Arbeitgeber%20an%20die%20kantonale%20Familienausgleichskasse.md) | Regierungsratsbeschluss über die Beiträge der Arbeitgeber an die kantonale Familienausgleichskasse |  | 1992-01-01 | 1992-01-01 |
+| [371.17](371.17%20Regierungsbeschluss%20%C3%BCber%20die%20Abgabe%20f%C3%BCr%20den%20Lastenausgleich%20unter%20den%20Familienausgleichskassen%E2%80%A6.md) | Regierungsbeschluss über die Abgabe für den Lastenausgleich unter den Familienausgleichskassen für das Jahr 1995 |  | 1995-01-01 | 1995-01-01 |
 | [371.511](371.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20betreffend%20die%20Anwendung%20der%20Gesetzgebung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Schwyz und St.Gallen betreffend die Anwendung der Gesetzgebung über die Kinderzulagen auf die ausserhalb des Kantons des Geschäftssitzes beschäftigten Arbeitnehmer |  | 1961-01-01 | 1961-01-01 |
 | [371.512](371.512%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Solothurn%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Solothurn über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1966-01-01 | 1966-01-01 |
 | [371.513](371.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1964-04-01 | 1964-04-01 |
