@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX B/2](IX%20B-2%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (1)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-25%20Handelspolizei/">IX B/25</a> Handelspolizei (3)</details> |
+| [IX B/2](IX%20B-2%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (2)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-25%20Handelspolizei/">IX B/25</a> Handelspolizei (3)</details> |
 | [IX B/4](IX%20B-4%20Industrie/) | Industrie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-4%20Industrie/IX%20B-42%20Bergbau/">IX B/42</a> Bergbau (2)</details> |
