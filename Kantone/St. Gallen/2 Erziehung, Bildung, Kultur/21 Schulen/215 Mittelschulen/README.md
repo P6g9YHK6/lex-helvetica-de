@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [215.393.3](215.393.3%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Wattwil.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Wattwil |  | 1988-05-26 | 1988-05-26 |
 | [215.394.2](215.394.2%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Turnhalle%20der%20Kantonsschule%20Heerbrugg.md) | Grossratsbeschluss über die Erweiterung der Turnhalle der Kantonsschule Heerbrugg |  | 1982-05-06 | 1982-05-06 |
 | [215.491](215.491%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Turnhalle%20an%20der%20Volksbadstrasse%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Turnhalle an der Volksbadstrasse in St.Gallen |  | 1985-04-11 | 1985-04-11 |
+| [215.511](215.511%20Grossratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Schulhauses%20Hadwig%20in%20St.Gallen%20f%C3%BCr%20die%20P%C3%A4dagogische%E2%80%A6.md) | Grossratsbeschluss über Erwerb und Umbau des Schulhauses Hadwig in St.Gallen für die Pädagogische Hochschule |  | 1990-04-01 | 1990-04-01 |
 | [215.513](215.513%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md) | Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
