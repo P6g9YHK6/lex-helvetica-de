@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [824.0](824.0%20Bundesgesetz%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstgesetz%2C%20ZDG%29.md) | Bundesgesetz vom 6. Oktober 1995 über den zivilen Ersatzdienst (Zivildienstgesetz, ZDG) | ZDG | 1996-10-01 | 2003-01-01 ([AS 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
 | [824.01](824.01%20Verordnung%20%C3%BCber%20den%20zivilen%20Ersatzdienst%20%28Zivildienstverordnung%2C%20ZDV%29.md) | Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV) | ZDV | 1996-10-01 | 2004-01-01 ([AS 2003 5215](https://fedlex.data.admin.ch/eli/oc/2003/769)) |
 | [824.013](824.013%20Verordnung%20%C3%BCber%20die%20Kommissionen%20des%20Zivildienstes%20%28VKZD%29.md) | Verordnung vom 5. Dezember 2003 über die Kommissionen des Zivildienstes (VKZD) | VKZD | 2004-01-01 | 2004-01-01 ([AS 2003 5251](https://fedlex.data.admin.ch/eli/oc/2003/770)) |
+| [824.014](824.014%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Kommissionen%20des%20Zivildienstes.md) | Verordnung des EVD vom 22. Dezember 2003 über die Entschädigungen der Mitglieder der Kommissionen des Zivildienstes |  | 2004-01-01 | 2004-01-01 ([AS 2003 5263](https://fedlex.data.admin.ch/eli/oc/2003/771)) |
 | [824.091](824.091%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Vollzugsaufgaben%20des%20Zivildienstes%20auf%20Dritte%20%28ZDUeV%29.md) | Verordnung vom 22. Mai 1996 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes auf Dritte (ZDUeV) | ZDUeV | 1996-06-01 | 2004-01-01 ([AS 2003 4855](https://fedlex.data.admin.ch/eli/oc/2003/711)) |
