@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [172.220](172.220%20Arbeitsverh%C3%A4ltnis/) | Arbeitsverhältnis | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.1%20Bundespersonalgesetz%20%28BPG%29.md">172.220.1</a> Bundespersonalgesetz vom 24. März 2000 (BPG)<br>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md">172.220.11</a> Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)</details> |
+| [172.220](172.220%20Arbeitsverh%C3%A4ltnis/) | Arbeitsverhältnis | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.1%20Bundespersonalgesetz%20%28BPG%29.md">172.220.1</a> Bundespersonalgesetz vom 24. März 2000 (BPG)<br>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md">172.220.11</a> Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG)<br>📄 <a href="172.220%20Arbeitsverh%C3%A4ltnis/172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md">172.220.112</a> Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB)</details> |
 | [172.222](172.222%20Versicherungskassen/) | Versicherungskassen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.222%20Versicherungskassen/172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md">172.222.1</a> Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten)<br>📄 <a href="172.222%20Versicherungskassen/172.222.11%20Verordnung%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Statuten%20der%20Pensionskasse%20des%20Bundes%20%28PKB-Verordnung%29.md">172.222.11</a> Verordnung vom 21. Dezember 1994 über die Ausführung der Statuten der Pensionskasse des Bundes (PKB-Verordnung)</details> |
 
 ## Erlasse
