@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [314.1](314.1%20Gesetz%20%C3%BCber%20die%20kantonale%20Mittelschule%20%28Mittelschulgesetz%29.md) | Gesetz über die kantonale Mittelschule | Mittelschulgesetz | 2002-08-01 | 2002-08-01 |
+| [314.11](314.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20kantonale%20Mittelschule%20%28Mittelschulverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die kantonale Mittelschule | Mittelschulverordnung | 2002-08-01 | 2002-08-01 |
 | [314.111](314.111%20Reglement%20betreffend%20die%20Aufnahme%20in%20die%20kantonale%20Mittelschule%20%28Mittelschul-Aufnahmereglement%29.md) | Reglement betreffend die Aufnahme in die kantonale Mittelschule | Mittelschul-Aufnahmereglement | 1997-08-01 | 1997-08-01 |
 | [314.112](314.112%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20der%20kantonalen%20Mittelschule%20%28Maturit%C3%A4tsreglement%29.md) | Reglement für die Maturitätsprüfungen an der kantonalen Mittelschule | Maturitätsreglement | 2001-12-01 | 2001-12-01 |
 | [314.113](314.113%20Landratsbeschluss%20%C3%BCber%20die%20F%C3%BChrung%20einer%20Mensa%20an%20der%20kantonalen%20Mittelschule.md) | Landratsbeschluss über die Führung einer Mensa an der kantonalen Mittelschule |  | 1988-07-06 | 1988-07-06 |
