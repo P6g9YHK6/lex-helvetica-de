@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [415.100](415.100%20Gesetz%20betreffend%20kantonale%20Jugendhilfe%20%28Kinder-%20und%20Jugendgesetz%2C%20KJG%29.md) | Gesetz betreffend kantonale Jugendhilfe | Kinder- und Jugendgesetz, KJG | 1985-01-01 | 1985-01-01 |
 | [415.150](415.150%20Verordnung%20betreffend%20die%20Kommission%20f%C3%BCr%20Jugendfragen.md) | Verordnung betreffend die Kommission für Jugendfragen | Kinder- und Jugendkommissionsverordnung , KJKV | 1985-01-01 | 1985-01-01 |
+| [415.170](415.170%20Richtlinie%20betreffend%20die%20T%C3%A4tigkeit%20und%20Organisation%20des%20Jungen%20Rates%20Basel-Stadt.md) | Richtlinie betreffend die Tätigkeit und Organisation des Jungen Rates Basel-Stadt |  | 2004-12-12 | 2004-12-12 |
 | [415.500](415.500%20Verordnung%20%C3%BCber%20Ferienversorgung%20und%20Freizeitbesch%C3%A4ftigung%20von%20Schulkindern.md) | Verordnung über Ferienversorgung und Freizeitbeschäftigung von Schulkindern |  | 1958-10-14 | 1958-10-14 |
 | [415.800](415.800%20Verordnung%20betreffend%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Schulung%20behinderter%20Kinder.md) | Verordnung betreffend die Ausrichtung von Beiträgen an die Schulung behinderter Kinder |  | 2000-07-01 | 2000-07-01 |
 | [415.820](415.820%20Verordnung%20betreffend%20Abkl%C3%A4rung%20und%20Behandlung%20von%20Sprachgebrechen%20bei%20Kindern%20und%20Jugendlichen%20bis%E2%80%A6.md) | Verordnung betreffend Abklärung und Behandlung von Sprachgebrechen bei Kindern und Jugendlichen bis zum vollendeten 18. Lebensjahr |  | 1998-12-31 | 1998-12-31 |
