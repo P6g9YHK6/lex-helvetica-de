@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20H%C3%A4uten%20und%20Fellen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Häuten und Fellen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 445](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20Knochen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Knochen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 452](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1930-07-15 ([AS 46 324](https://fedlex.data.admin.ch/eli/oc/46/324_328_334)) |
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
