@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.294.411](0.946.294.411%20Notenaustausch%20zwischen%20der%20Regierung%20von%20Irland%20und%20der%20Regierung%20der%20Schweizerischen%E2%80%A6%20%281951%29.md) | Notenaustausch vom 26. Dezember 1951 zwischen der Regierung von Irland und der Regierung der Schweizerischen Eidgenossenschaft betreffend den Abschluss eines Handelsabkommens |  | 1951-12-26 | 1951-12-26 ([AS 1951 1367](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.491](0.946.294.491%20Gemeinsames%20Protokoll%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281956%29.md) | Gemeinsames Protokoll vom 14. September 1956 zwischen der Schweiz und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1956 1199](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
+| [0.946.294.491.1](0.946.294.491.1%20Briefwechsel%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281957%29.md) | Briefwechsel vom 28. März 1957 zwischen der Schweizerischen Eidgenossenschaft und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1959 311](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
