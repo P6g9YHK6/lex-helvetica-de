@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [831](831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/) | Gesamt- und Normalarbeitsverträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/831.1%20Vollziehungsverordnung%20zum%20Bundesbeschluss%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md">831.1</a> Vollziehungsverordnung zum Bundesbeschluss über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen</details> |
+| [831](831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/) | Gesamt- und Normalarbeitsverträge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/831.1%20Vollziehungsverordnung%20zum%20Bundesbeschluss%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md">831.1</a> Vollziehungsverordnung zum Bundesbeschluss über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen<br>📄 <a href="831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/831.521-A2%20Normalarbeitsvertrag%20Privathaushalt.md">831.521-A2</a> Normalarbeitsvertrag Privathaushalt</details> |
 | [833](833%20Arbeitnehmerschutz/) | Arbeitnehmerschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="833%20Arbeitnehmerschutz/833.32%20Vollziehungsverordnung%20%C3%BCber%20Aufstellung%20und%20Betrieb%20von%20Druckbeh%C3%A4ltern%20und%20%C3%BCber%20die%20Verwendung%E2%80%A6.md">833.32</a> Vollziehungsverordnung über Aufstellung und Betrieb von Druckbehältern und über die Verwendung von Kalziumkarbid und Azetylen</details> |
 | [834](834%20Krisenbek%C3%A4mpfung%2C%20Arbeitsmarkt/) | Krisenbekämpfung, Arbeitsmarkt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="834%20Krisenbek%C3%A4mpfung%2C%20Arbeitsmarkt/834.25%20Kantonsratsbeschluss%20%C3%BCber%20die%20Unterst%C3%BCtzung%20von%20Institutionen%20zur%20Betreuung%20ausl%C3%A4ndischer%E2%80%A6.md">834.25</a> Kantonsratsbeschluss über die Unterstützung von Institutionen zur Betreuung ausländischer Arbeitskräfte</details> |
