@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [611.183](611.183%20Reglement%20Reise-%20und%20Ausstattungsfonds%20der%20Schule%20der%20Pestalozzistiftung%20Olsberg.md) | Reglement Reise- und Ausstattungsfonds der Schule der Pestalozzistiftung Olsberg |  | 1997-12-17 | 1997-12-17 |
 | [611.184](611.184%20Reglement%20Alte%20Kantonsschule%20Aarau-Stipendienfonds.md) | Reglement Alte Kantonsschule Aarau / Stipendienfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.185](611.185%20Reglement%20Kantonsschule%20Wettingen-Stipendienfonds.md) | Reglement Kantonsschule Wettingen / Stipendienfonds |  | 1997-12-17 | 1997-12-17 |
+| [611.191](611.191%20Reglement%20Behindertenfonds.md) | Reglement Behindertenfonds |  | 1999-02-17 | 1999-02-17 |
 | [611.300](611.300%20Gesetz%20%C3%BCber%20die%20Massnahmen%201994%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Gesetz über die Massnahmen 1994 zur Sanierung des kantonalen Finanzhaushalts |  | 1996-01-01 | 1996-01-01 |
 | [611.310](611.310%20Dekret%20%C3%BCber%20die%20Massnahmen%201994%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Dekret über die Massnahmen 1994 zur Sanierung des kantonalen Finanzhaushalts |  | 1995-01-01 | 1995-01-01 |
 | [611.330](611.330%20Dekret%20%C3%BCber%20die%20Massnahmen%201996%20zur%20Sanierung%20des%20kantonalen%20Finanzhaushalts.md) | Dekret über die Massnahmen 1996 zur Sanierung des kantonalen Finanzhaushalts |  | 1997-01-01 | 1997-01-01 |
