@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [91](91%20Wirtschaft/) | Wirtschaft | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Wirtschaft/911%20Landwirtschaft%20%C2%B7%20Forstwesen%20%C2%B7%20Freizeitg%C3%A4rten/">911</a> Landwirtschaft · Forstwesen · Freizeitgärten (4)<br>📂 <a href="91%20Wirtschaft/912%20Jagd%20und%20Fischerei/">912</a> Jagd und Fischerei (3)<br>📂 <a href="91%20Wirtschaft/915%20Bank%20und%20Kredit/">915</a> Bank und Kredit (3)</details> |
-| [95](95%20Verkehr/) | Verkehr | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Verkehr/952%20Strassenverkehr/">952</a> Strassenverkehr (5)<br>📂 <a href="95%20Verkehr/953%20%C3%96ffentliche%20Verkehrsbetriebe/">953</a> Öffentliche Verkehrsbetriebe (5)<br>📂 <a href="95%20Verkehr/954%20Hafenbahn%20%C2%B7%20Deutsche%20Bundesbahn/">954</a> Hafenbahn · Deutsche Bundesbahn (9)<br>📂 <a href="95%20Verkehr/955%20Schifffahrt%20%C2%B7%20Rheinh%C3%A4fen/">955</a> Schifffahrt · Rheinhäfen (5)<br>📂 <a href="95%20Verkehr/956%20Luftverkehr/">956</a> Luftverkehr (5)</details> |
+| [95](95%20Verkehr/) | Verkehr | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Verkehr/952%20Strassenverkehr/">952</a> Strassenverkehr (5)<br>📂 <a href="95%20Verkehr/953%20%C3%96ffentliche%20Verkehrsbetriebe/">953</a> Öffentliche Verkehrsbetriebe (5)<br>📂 <a href="95%20Verkehr/954%20Hafenbahn%20%C2%B7%20Deutsche%20Bundesbahn/">954</a> Hafenbahn · Deutsche Bundesbahn (9)<br>📂 <a href="95%20Verkehr/955%20Schifffahrt%20%C2%B7%20Rheinh%C3%A4fen/">955</a> Schifffahrt · Rheinhäfen (6)<br>📂 <a href="95%20Verkehr/956%20Luftverkehr/">956</a> Luftverkehr (5)</details> |
