@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.831.107.1](0.831.107.1%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Soziale%20Sicherheit%E2%80%A6%20%281987%29.md) | Verwaltungsvereinbarung vom 26. November 1987 zur Durchführung des Übereinkommens vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer (mit Anhängen) |  | 1987-12-01 | 1987-12-01 ([AS 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.109.136.11](0.831.109.136.11%20Zusatzabkommen%20%C3%BCber%20Sozialversicherung%20mit%20der%20Bundesrepublik%20Deutschland%20%281962%29.md) | Zusatzabkommen vom 24. Dezember 1962 über Sozialversicherung zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland |  | 1963-11-17 | 1963-11-17 ([AS 1963 947](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.136.2](0.831.109.136.2%20%C3%9Cbereinkommen%20zwischen%20der%20Bundesrepublik%20Deutschland%2C%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%281977%29.md) | Übereinkommen vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit (mit Anhängen und Schlussprotokoll) |  | 1980-11-01 | 1983-12-12 ([AS 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.21](0.831.109.136.21%20Zusatz%C3%BCbereinkommen%20zum%20%C3%9Cbereinkommen%20zwischen%20der%20Bundesrepublik%20Deutschland%2C%20dem%20F%C3%BCrstentum%E2%80%A6%20%281982%29.md) | Zusatzübereinkommen vom 8. Oktober 1982 zum Übereinkommen vom 9. Dezember 1977 zwischen der Bundesrepublik Deutschland, dem Fürstentum Liechtenstein, der Republik Österreich und der Schweizerischen Eidgenossenschaft im Bereich der Sozialen Sicherheit |  | 1983-12-12 | 1983-12-12 ([AS 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
