@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [IV E/1](IV%20E-1%20Beschluss%20betreffend%20die%20Gr%C3%BCndung%20eines%20kantonalen%20Stipendienfonds.md) | Beschluss betreffend die Gründung eines kantonalen Stipendienfonds |  | 1859-05-15 | 1859-05-15 |
 | [IV E/3](IV%20E-3%20Joh.%20Rudolf%20Marty-Stiftung.md) | Joh. Rudolf Marty-Stiftung |  | 1807-12-07 | 1807-12-07 |
 | [IV E/4](IV%20E-4%20Beschluss%20des%20Landrates%20%C3%BCber%20die%20Aenderung%20einiger%20Bestimmungen.md) | Beschluss des Landrates vom 18. Mai 1927 über die Aenderung einiger Bestimmungen |  | 1927-05-18 | 1927-05-18 |
+| [IV E/6](IV%20E-6%20Reglement%20%C3%BCber%20den%20Stipendienfonds%20Friedrich%20Streiff-Thiriet.md) | Reglement über den Stipendienfonds Friedrich Streiff-Thiriet |  | 1974-10-14 | 1974-10-14 |
