@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [261.1](261.1%20Gesetz%20%C3%BCber%20das%20Notariat%20%28NG%29.md) | Gesetz über das Notariat | NG | 1968-02-01 | 1978-01-01 ([FR BL/AGS 1977 f 86 / d 88](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11111/pdf_file)) |
+| [261.1](261.1%20Gesetz%20%C3%BCber%20das%20Notariat%20%28NG%29.md) | Gesetz über das Notariat | NG | 1968-02-01 | 1986-07-01 ([FR BL/AGS 1986 f 34 / d 34](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10527/pdf_file)) |
