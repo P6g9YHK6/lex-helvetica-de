@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [410.31](410.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%20Innerschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz |  | 1993-10-15 | 1993-10-15 |
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 1994-01-01 |
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 1994-10-20 |
+| [410.411](410.411%20Verordnungen%20und%20Reglemente%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen |  | 2003-08-26 | 2003-08-26 |
 | [410.51](410.51%20Schulgesundheitsverordnung.md) | Schulgesundheitsverordnung |  | 2002-09-01 | 2002-09-01 |
 | [410.52](410.52%20Verordnung%20%C3%BCber%20den%20kantonalen%20Sprachheildienst.md) | Verordnung über den kantonalen Sprachheildienst |  | 2002-01-01 | 2002-01-01 |
 | [410.53](410.53%20Verordnung%20%C3%BCber%20den%20schulpsychologischen%20Dienst.md) | Verordnung über den schulpsychologischen Dienst |  | 1987-08-01 | 1987-08-01 |
