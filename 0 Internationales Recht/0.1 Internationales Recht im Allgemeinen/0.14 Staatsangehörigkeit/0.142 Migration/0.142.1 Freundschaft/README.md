@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -28,6 +28,7 @@
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
+| [0.142.113.411](0.142.113.411%20Freundschafts-%20und%20Handelsvertrag%20mit%20%C3%84thiopien%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Handelsvertrag vom 24. Mai 1933 zwischen der Schweiz und Äthiopien (mit Schlussprotokoll) |  | 1934-09-21 | 1934-09-21 ([AS 50 624](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.491](0.142.113.491%20Niederlassungsvertrag%20mit%20Frankreich%20%281882%29.md) | Niederlassungsvertrag vom 23. Februar 1882 zwischen der Schweiz und Frankreich |  | 1882-05-16 | 1882-05-16 ([AS 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.546](0.142.114.546%20Notenaustausch%20mit%20Italien%20betreffend%20die%20gegenseitige%20Anerkennung%20gewisser%20Maurermeisterdiplome%20%281926%29.md) | Notenaustausch vom 27./31. Mai 1926 zwischen der Schweiz und Italien betreffend die gegenseitige Anerkennung gewisser Maurermeisterdiplome |  | 1926-05-31 | 1926-05-31 ([AS 43 117](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
