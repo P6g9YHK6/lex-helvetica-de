@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule und die Vorschulstufe | Volksschulgesetz | 2000-10-01 | 2000-10-01 |
 | [412.121.2](412.121.2%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Unterrichts%20und%20die%20Stundenpl%C3%A4ne%20%28Stundenplanreglement%29.md) | Reglement über die Organisation des Unterrichts und die Stundenpläne | Stundenplanreglement | 1998-01-01 | 1998-01-01 |
 | [412.121.3](412.121.3%20Reglement%20%C3%BCber%20das%20Promotionsverfahren%20an%20der%20Primarschule%20%28Promotionsreglement%29.md) | Reglement über das Promotionsverfahren an der Primarschule | Promotionsreglement | 1998-08-01 | 1998-08-01 |
 | [412.121.4](412.121.4%20Reglement%20%C3%BCber%20die%20Klassenlager%20an%20der%20Volksschule.md) | Reglement über die Klassenlager an der Volksschule |  | 1998-01-01 | 1998-01-01 |
