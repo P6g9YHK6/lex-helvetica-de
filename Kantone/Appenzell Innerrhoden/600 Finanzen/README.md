@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [622](622%20Grossratsbeschluss%20betreffend%20die%20Festsetzung%20des%20Steuerwertes%20der%20Grundst%C3%BCcke.md) | Grossratsbeschluss betreffend die Festsetzung des Steuerwertes der Grundstücke |  | 1975-01-01 | 1975-01-01 |
 | [623](623%20Grossratsbeschluss%20betreffend%20die%20Festsetzung%20des%20Steuerwertes%20landwirtschaftlicher%20Grundst%C3%BCcke%E2%80%A6.md) | Grossratsbeschluss betreffend die Festsetzung des Steuerwertes landwirtschaftlicher Grundstücke, die nach Erwerbsgrund oder Eigentumsausübung der Kapitalanlage oder Spekulation dienen |  | 1973-11-26 | 1973-11-26 |
