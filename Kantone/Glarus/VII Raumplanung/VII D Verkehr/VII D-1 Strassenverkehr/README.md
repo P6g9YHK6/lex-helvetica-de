@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII D/11](VII%20D-11%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VII%20D-11%20Allgemeines/VII%20D-11-3%20Gesetz%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md">VII D/11/3</a> Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege</details> |
+| [VII D/11](VII%20D-11%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="VII%20D-11%20Allgemeines/VII%20D-11-3%20Gesetz%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md">VII D/11/3</a> Gesetz über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege<br>📄 <a href="VII%20D-11%20Allgemeines/VII%20D-11-4%20Vorschriften%20%C3%BCber%20Verkehrsabgaben%2C%20die%20Steuerpflicht%2C%20Kontrollschilder%2C%20die%20Zulassung%E2%80%A6.md">VII D/11/4</a> Vorschriften über Verkehrsabgaben, die Steuerpflicht, Kontrollschilder, die Zulassung der Motorfahrzeugführer zum Strassenverkehr und die Versicherungen</details> |
