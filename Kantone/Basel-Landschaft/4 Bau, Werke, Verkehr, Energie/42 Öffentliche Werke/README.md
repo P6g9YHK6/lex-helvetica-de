@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [420](420%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28EG%20IV%C3%B6B%29.md) | Gesetz über öffentliche Beschaffungen | EG IVöB | 2000-02-01 | 2000-02-01 |
 | [420.12](420.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-01 | 2003-01-01 |
+| [421](421%20Rheinhafengesetz.md) | Rheinhafengesetz |  | 2003-01-07 | 2003-01-07 |
 | [421.13](421.13%20Hafenordnung%20f%C3%BCr%20die%20Rheinh%C3%A4fen%20beider%20Basel.md) | Hafenordnung für die Rheinhäfen beider Basel |  | 2001-01-01 | 2001-01-01 |
 | [421.14](421.14%20Verordnung%20%C3%BCber%20den%20Feuerschutz%20in%20den%20Tankanlagen%20der%20Rheinh%C3%A4fen%20des%20Kantons%20Basel-Landschaft.md) | Verordnung über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft |  | 1996-08-01 | 1996-08-01 |
 | [421.15](421.15%20Verordnung%20%C3%BCber%20den%20Zust%C3%A4ndigkeitsbereich%20der%20Hafenpolizei%20im%20Ordnungsbussenverfahren%E2%80%A6.md) | Verordnung über den Zuständigkeitsbereich der Hafenpolizei im Ordnungsbussenverfahren im Strassenverkehr |  | 1995-02-01 | 1995-02-01 |
