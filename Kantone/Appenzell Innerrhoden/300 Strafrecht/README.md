@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.910</a> Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.911</a> Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.920%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md">340.920</a> Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen</details> |
+| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.910</a> Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.911</a> Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.920%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md">340.920</a> Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen<br>📄 <a href="340%20Strafvollzug/340.921%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md">340.921</a> Grossratsbeschluss über den Beitritt zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen</details> |
 
 ## Erlasse
 
