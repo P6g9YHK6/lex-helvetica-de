@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [211.223](211.223%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Zusammenarbeit%20in%20der%20Jugendhilfe.md) | Verordnung über die Förderung der Zusammenarbeit in der Jugendhilfe |  | 2003-08-01 | 2003-08-01 |
 | [211.224](211.224%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Kindern%20zur%20Pflege%20und%20Adoption%20%28Kantonale%20Pflegekinderverordnung%29.md) | Verordnung über die Aufnahme von Kindern zur Pflege und Adoption | Kantonale Pflegekinderverordnung | 2003-01-01 | 2003-01-01 |
 | [211.231](211.231%20Verordnung%20zu%20den%20vormundschaftlichen%20und%20erbrechtlichen%E2%80%A6%20%28Vormundschafts-%20und%20Erbschaftsverordnung%29.md) | Verordnung zu den vormundschaftlichen und erbrechtlichen Bestimmungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch | Vormundschafts- und Erbschaftsverordnung | 2001-01-01 | 2001-01-01 |
+| [211.232](211.232%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Erbschafts-%20und%20Vormundschaftswesen.md) | Verordnung über die Gebühren im Erbschafts- und Vormundschaftswesen |  | 2004-06-01 | 2004-06-01 |
