@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [510.30](510.30%20Bundesbeschluss%20%C3%BCber%20die%20Verwaltung%20der%20Armee%20%28BVA%29.md) | Bundesbeschluss über die Verwaltung der Armee (BVA) | BVA | 1950-01-01 | 2003-01-01 ([AS 2002 3641](https://fedlex.data.admin.ch/eli/oc/2002/552)) |
 | [510.301](510.301%20Verordnung%20%C3%BCber%20die%20Verwaltung%20der%20Armee%20%28VVA%29.md) | Verordnung vom 29. November 1995 über die Verwaltung der Armee (VVA) | VVA | 1996-01-01 | 2002-01-01 ([AS 2001 2706](https://fedlex.data.admin.ch/eli/oc/2001/402)) |
 | [510.301.1](510.301.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Verwaltung%20der%20Armee%20%28VVA-VBS%29.md) | Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS) | VVA-VBS | 1996-01-01 | 2002-01-01 ([AS 2001 2708](https://fedlex.data.admin.ch/eli/oc/2001/403)) |
 | [510.32](510.32%20Verordnung%20%C3%BCber%20die%20Polizeibefugnisse%20der%20Armee%20%28VPA%29.md) | Verordnung vom 26. Oktober 1994 über die Polizeibefugnisse der Armee (VPA) | VPA | 1995-01-01 | 1999-05-01 ([AS 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
