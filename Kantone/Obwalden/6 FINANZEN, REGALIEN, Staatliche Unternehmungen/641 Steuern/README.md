@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [641.416](641.416%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20Steuer%20bei%20nat%C3%BCrlichen%20Personen.md) | Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei natürlichen Personen |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 029 - ABl 2001, 376](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/344/pdf_file)) |
 | [641.418](641.418%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Errichtung%20des%20steuerlichen%20Nachlassinventars.md) | Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 031 - ABl 2001, 381](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [641.419](641.419%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerbezug.md) | Ausführungsbestimmungen über den Steuerbezug |  | 2002-01-01 | 2002-01-01 ([OW OGS 2001, 080 - ABl 2001, 1524](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
+| [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202004%20und%202005.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2004 und 2005 |  | 2005-01-01 | 2005-01-01 |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beseitigung%20der%20Folgen%20der%20kalten%20Progression%20%282003%29.md) | Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression |  | 2003-01-01 | - |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beseitigung%20der%20Folgen%20der%20kalten%20Progression.md) | Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression |  | 2003-01-01 | 2003-01-01 |
 | [641.51](641.51%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Konkordat über den Ausschluss von Steuerabkommen |  | 1959-06-22 | 1959-06-22 ([OW OGS 1962, 015 - LB X, 079](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2876/pdf_file)) |
