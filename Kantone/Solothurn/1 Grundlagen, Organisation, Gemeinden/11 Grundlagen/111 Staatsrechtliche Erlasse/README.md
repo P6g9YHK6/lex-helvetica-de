@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [111.2](111.2%20Wappen/) | Wappen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.2%20Wappen/111.21%20Standeswappen.md">111.21</a> Standeswappen<br>📄 <a href="111.2%20Wappen/111.22%20Bezirkswappen.md">111.22</a> Bezirkswappen<br>📄 <a href="111.2%20Wappen/111.24%20Bereinigung%20der%20Gemeindewappen%20des%20Kantons%20Solothurn.md">111.24</a> Bereinigung der Gemeindewappen des Kantons Solothurn</details> |
+| [111.2](111.2%20Wappen/) | Wappen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.2%20Wappen/111.21%20Standeswappen.md">111.21</a> Standeswappen<br>📄 <a href="111.2%20Wappen/111.22%20Bezirkswappen.md">111.22</a> Bezirkswappen<br>📄 <a href="111.2%20Wappen/111.23%20Bereinigung%20der%20Wappen%20der%20Bezirke%20des%20Kantons%20Solothurn.md">111.23</a> Bereinigung der Wappen der Bezirke des Kantons Solothurn<br>📄 <a href="111.2%20Wappen/111.24%20Bereinigung%20der%20Gemeindewappen%20des%20Kantons%20Solothurn.md">111.24</a> Bereinigung der Gemeindewappen des Kantons Solothurn</details> |
 | [111.3](111.3%20Solothurnische%20Gesetzessammlung/) | Solothurnische Gesetzessammlung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.3%20Solothurnische%20Gesetzessammlung/111.321%20Verordnung%20%C3%BCber%20die%20amtlichen%20Bekanntmachungen.md">111.321</a> Verordnung über die amtlichen Bekanntmachungen</details> |
 | [111.4](111.4%20Bundesfeier%20und%20andere%20Gedenktage/) | Bundesfeier und andere Gedenktage | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.412.1%20Allgemeines%20Festgel%C3%A4ute%20am%201.%20August%20zur%20Erinnerung%20an%20die%20Gr%C3%BCndung%20des%20Schweizerbundes.md">111.412.1</a> Allgemeines Festgeläute am 1. August zur Erinnerung an die Gründung des Schweizerbundes<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.1%20Gesetz%20%C3%BCber%20die%20Verwendung%20der%20Bettagssteuer.md">111.423.1</a> Gesetz über die Verwendung der Bettagssteuer<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.2%20Zuteilung%20des%20Ertrages%20der%20Bettagskollekte.md">111.423.2</a> Zuteilung des Ertrages der Bettagskollekte</details> |
