@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [801](801%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeiten%20im%20Gesundheitswesen.md) | Verordnung über die Zuständigkeiten im Gesundheitswesen |  | 1982-01-01 | 1982-01-01 |
+| [802](802%20Verordnung%20%C3%BCber%20die%20Gesundheitsbeh%C3%B6rden%20der%20Gemeinden.md) | Verordnung über die Gesundheitsbehörden der Gemeinden |  | 1993-07-01 | 1993-07-01 |
 | [809](809%20Psychotherapeutenverordnung%20--%20806a%20%281986%29.md) | Psychotherapeutenverordnung --> 806a |  | 1986-01-01 | 1986-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
 | [984](984%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz-%20und%20Schunderzeugnisse.md) | Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse |  | 1989-09-01 | 1989-09-01 |
