@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [731.150.044](731.150.044%20Bebauungsplan%2044%20-%20Basel%20Steinentorstrasse-Wallstrasse-Bollwerk-Promenade%20%28BP%2044%29.md) | Bebauungsplan 44: Basel Steinentorstrasse / Wallstrasse / Bollwerk-Promenade | BP 44 | 1990-08-30 | 1990-08-30 |
 | [731.150.047](731.150.047%20Bebauungsplan%2047%20-%20Basel%20Steinenvorstadt-Steinenbachg%C3%A4sslein%20-%20Ostseite%20%28BP%2047%29.md) | Bebauungsplan 47: Basel Steinenvorstadt / Steinenbachgässlein: Ostseite | BP 47 | 1990-08-30 | 1990-08-30 |
 | [731.150.049](731.150.049%20Bebauungsplan%2049%20-%20Basel%20St.%20Alban-Tal-St.%20Alban-Rheinweg-M%C3%BChlegraben-Weidengasse%20%28BP%2049%29.md) | Bebauungsplan 49: Basel St. Alban-Tal / St. Alban-Rheinweg / Mühlegraben / Weidengasse | BP 49 | 1990-08-20 | 1990-08-20 |
+| [731.150.053](731.150.053%20Bebauungsplan%2053%20-%20Basel%20Milchsuppenfeld%E2%80%A6%20%28BP%2053%29.md) | Bebauungsplan 53: Basel Milchsuppenfeld, vorderes / Luzernerring / Lachenstrasse / Flughafenstrasse / Friedmattweglein | BP 53 | 1990-08-30 | 1990-08-30 |
 | [731.150.068](731.150.068%20Bebauungsplan%2068%20-%20Basel%20Z%C3%BCrcherstrasse%20%28S%C3%A4geberg%29-Weidengasse-St.%20Alban-Teich%20%28BP%2068%29.md) | Bebauungsplan 68: Basel Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich | BP 68 | 1990-08-20 | 1990-08-20 |
 | [731.150.094](731.150.094%20Bebauungsplan%2094%20-%20Basel%20Hinterer%20Jakobsberg%20%28Areal%20der%20Christoph%20Merian%E2%80%A6%20%28BP%2094%29.md) | Bebauungsplan 94: Basel Hinterer Jakobsberg (Areal der Christoph Merian Stiftung) / Giornicostrasse / Seltisbergstrasse / Im Spitzacker | BP 94 | 1987-06-25 | 1987-06-25 |
 | [731.150.128](731.150.128%20Bebauungsplan%20128%20-%20Basel%20SNCF%20Eilgut-Bahnhof%20SBB%20Masterplan%2C%20Konzept%E2%80%A6%20%28BP%20128%29.md) | Bebauungsplan 128: Basel SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse | BP 128 | 1987-12-06 | 1987-12-06 |
