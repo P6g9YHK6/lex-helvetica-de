@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -48,5 +48,6 @@
 | [731.150.150](731.150.150%20Bebauungsplan%20150%20-%20Basel%20Wettsteinallee-R%C3%BChrbergerstrasse%20%28BP%20150%29.md) | Bebauungsplan 150: Basel Wettsteinallee / Rührbergerstrasse | BP 150 | 1996-06-03 | 1996-06-03 |
 | [731.150.156](731.150.156%20Bebauungsplan%20156%20-%20Basel%20Steinentorstrasse-Klosterberg-altes%20Ganthaus%20%28BP%20156%29.md) | Bebauungsplan 156: Basel Steinentorstrasse / Klosterberg / altes Ganthaus | BP 156 | 1999-01-21 | 1999-01-21 |
 | [731.150.160](731.150.160%20Bebauungsplan%20160%20-%20Basel%20Areal%20Bahnhof%20S%C3%BCd-Gundeldingen%E2%80%A6%20%28BP%20160%29.md) | Bebauungsplan 160: Basel Areal Bahnhof Süd / Gundeldingen zwischen Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Bahnareal | BP 160 | 2001-03-04 | 2001-03-04 |
+| [731.150.162](731.150.162%20Bebauungsplan%20-%20162%20-%20Areal%20des%20Diakonats%20Bethesda%20an%20der%20Ecke%20Gellertstrasse-Hardrain%20%28BP%20162%29.md) | Bebauungsplan: 162: Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain | BP 162 | 2002-01-20 | 2002-01-20 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
