@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [413.350](413.350%20Ordnung%20betreffend%20die%20Zusammenarbeit%20von%20Eltern%2C%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%2C%20Lehrpersonen%20sowie%E2%80%A6.md) | Ordnung betreffend die Zusammenarbeit von Eltern, Schülerinnen und Schülern, Lehrpersonen sowie Schulhausleitung und Schulleitung an der Weiterbildungsschule |  | 1997-08-11 | 1997-08-11 |
 | [413.710](413.710%20Verordnung%20%C3%BCber%20die%20Zeugnisse%20und%20die%20Promotionen%20und%20Remotionen%20f%C3%BCr%20die%20Kantonale%20Handelsschule%E2%80%A6.md) | Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel |  | 1998-06-26 | 1998-06-26 |
+| [413.720](413.720%20Verordnung%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20Handelsmittelschule%20Basel%20%28Pr%C3%BCfungsverordnung%20HMS%29.md) | Verordnung über die Diplomprüfung an der Handelsmittelschule Basel | Prüfungsverordnung HMS | 1999-08-09 | 1999-08-09 |
+| [413.760](413.760%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20KVS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Kaufmännischen Vorbereitungsschule | Promotionsverordnung KVS | 1999-08-09 | 1999-08-09 |
