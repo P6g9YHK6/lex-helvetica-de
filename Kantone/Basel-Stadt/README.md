@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [3](3%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheit/32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/">32</a> Krankheiten · Kranken- und Betagtenpflege (1)</details> |
 | [4](4%20Erziehung%20Wissenschafts-%20und%20Kulturpflege/) | Erziehung Wissenschafts- und Kulturpflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%20Wissenschafts-%20und%20Kulturpflege/44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/">44</a> Universität und Universitätsgut · Wissenschaftliche Institute (2)</details> |
 | [7](7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/77%20Wasser%20%C2%B7%20Energie/">77</a> Wasser · Energie (3)<br>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (1)</details> |
-| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (1)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (2)</details> |
+| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (1)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (3)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (2)</details> |
