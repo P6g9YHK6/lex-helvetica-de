@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [415.312](415.312%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Universitätsvereinbarung |  | 1998-01-29 | 1998-01-29 |
 | [415.32](415.32%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 ([OW OGS 2001, 052 - ABl 2001, 864](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/367/pdf_file)) |
 | [415.321](415.321%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-01-29 | 2001-01-29 |
+| [415.331](415.331%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz |  | 2001-06-29 | 2001-06-29 |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.42](415.42%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
 | [415.421](415.421%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Zentralschweizer%20Fachhochschul-Konkordat%20%28ZFHVo%29.md) | Kantonsratsbeschlussüber den Beitritt zum Zentralschweizer Fachhochschul-Konkordat | ZFHVo | 2000-11-30 | 2000-11-30 |
