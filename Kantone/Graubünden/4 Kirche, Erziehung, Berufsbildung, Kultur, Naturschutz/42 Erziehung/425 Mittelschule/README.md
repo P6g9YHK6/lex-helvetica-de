@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [425.040](425.040%20Verordnung%20%C3%BCber%20die%20Aufsichtskommission%20im%20Mittelschulwesen.md) | Verordnung über die Aufsichtskommission im Mittelschulwesen |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Verordnung%20%C3%BCber%20das%20Gymnasium%20im%20Kanton%20Graub%C3%BCnden%20%28GymVO%29.md) | Verordnung über das Gymnasium im Kanton Graubünden | GymVO | 2005-03-01 | 2005-03-01 |
 | [425.120](425.120%20Verordnung%20%C3%BCber%20das%20Schulgeld%20und%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Sch%C3%BCler%20der%20B%C3%BCndner%20Kantonsschule.md) | Verordnung über das Schulgeld und die Gebühren für die Schüler der Bündner Kantonsschule |  | 2004-08-01 | 2004-08-01 |
 | [425.130](425.130%20Verordnung%20%C3%BCber%20die%20Handelsmittelschule%20im%20Kanton%20Graub%C3%BCnden%20%28HMSVO%29.md) | Verordnung über die Handelsmittelschule im Kanton Graubünden | HMSVO | 2004-08-15 | 2004-08-15 |
