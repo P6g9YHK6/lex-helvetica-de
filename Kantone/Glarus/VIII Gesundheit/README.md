@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [VIII B](VIII%20B%20Umweltschutz/) | Umweltschutz | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-1%20Allgemeines/">VIII B/1</a> Allgemeines (2)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-2%20Gew%C3%A4sserschutz/">VIII B/2</a> Gewässerschutz (7)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-3%20Abfallbeseitigung/">VIII B/3</a> Abfallbeseitigung (3)<br>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-4%20L%C3%A4rmbek%C3%A4mpfung/">VIII B/4</a> Lärmbekämpfung (2)</details> |
 | [VIII C](VIII%20C%20Arbeit/) | Arbeit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C%20Arbeit/VIII%20C-1%20Arbeitsvertrag/">VIII C/1</a> Arbeitsvertrag (2)<br>📂 <a href="VIII%20C%20Arbeit/VIII%20C-2%20Arbeitnehmerschutz/">VIII C/2</a> Arbeitnehmerschutz (2)<br>📂 <a href="VIII%20C%20Arbeit/VIII%20C-3%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">VIII C/3</a> Arbeitsmarkt und Arbeitsbeschaffung (3)</details> |
 | [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">VIII D/1</a> Alters-, Hinterlassenen- und Invalidenversicherung (6)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-2%20Kranken-%20und%20Unfallversicherung/">VIII D/2</a> Kranken- und Unfallversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-3%20Milit%C3%A4rversicherung/">VIII D/3</a> Militärversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/">VIII D/6</a> Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Ausgesteuertenhilfe (2)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-7%20Erwerbsersatzleistungen%20f%C3%BCr%20einkommensschwache%20Eltern/">VIII D/7</a> Erwerbsersatzleistungen für einkommensschwache Eltern (1)</details> |
-| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (10)</details> |
+| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (11)</details> |
