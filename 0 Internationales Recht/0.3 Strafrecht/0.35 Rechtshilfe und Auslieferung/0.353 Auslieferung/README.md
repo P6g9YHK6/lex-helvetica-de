@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Bereiche
 
@@ -41,6 +41,7 @@
 | [0.353.962.3](0.353.962.3%20Notenaustausch-28.%20November%201955%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%E2%80%A6%20%281955%29.md) | Notenaustausch vom 11. Dezember 1954/28. November 1955 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Pakistan |  | 1955-11-28 | 1955-11-28 ([AS 1955 1146](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.0](0.353.963.0%20Briefwechsel-25.%20Februar%201977%20betreffend%20die%20Anwendung%20mit%20Papua-Neuguinea%E2%80%A6%20%281977%29.md) | Briefwechsel vom 22. September 1976/25. Februar 1977 betreffend die Anwendung zwischen der Schweiz und Papua-Neuguinea des Auslieferungsvertrags zwischen der Schweiz und dem Vereinigten Königreich Grossbritannien vom 26. November 1880, ergänzt durch die Zusatzabkommen vom 29. Juni 1904 und 19. Dezember 1934 |  | 1975-09-16 | 1975-09-16 ([AS 1977 749](https://fedlex.data.admin.ch/eli/oc/1977/749_749_749)) |
 | [0.353.963.2](0.353.963.2%20Auslieferungsvertrag%20mit%20der%20Republik%20Paraguay%20%281906%29.md) | Auslieferungsvertrag vom 30. Juni 1906 zwischen der Schweiz und der Republik Paraguay |  | 1907-10-26 | 1907-10-26 ([AS 23 751](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
+| [0.353.964.5](0.353.964.5%20Auslieferungsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%281989%29.md) | Auslieferungsvertrag vom 19. Oktober 1989 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen |  | 1997-02-23 | 1997-02-23 ([AS 1997 1312](https://fedlex.data.admin.ch/eli/oc/1997/1312_1312_1312)) |
 | [0.353.966.7](0.353.966.7%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20der%20Republik%20Rwanda%20des%20schweizerisch-belgischen%E2%80%A6%20%281971%29.md) | Notenaustausch vom 22. und 30. Juni 1971 betreffend die Anwendung zwischen der Schweiz und der Republik Rwanda des schweizerisch-belgischen Vertrages vom 13. Mai 1874 über die gegenseitige Auslieferung von Verbrechern, geändert durch die Übereinkunft vom 11. September 1882 |  | 1971-06-30 | 1971-06-30 ([AS 1971 1813](https://fedlex.data.admin.ch/eli/oc/1971/1813_1818_1818)) |
 | [0.353.967.4](0.353.967.4%20Note%20der%20Salomon-Inseln%20%C3%BCber%20die%20Anwendbarkeit%20des%20schweizerisch-britischen%E2%80%A6%20%281993%29.md) | Note der Salomon-Inseln vom 6. Dezember 1993 über die Anwendbarkeit des schweizerisch-britischen Auslieferungsvertrages von 1880 und des Zusatzabkommens von 1934 zwischen der Schweiz und den Salomon-Inseln |  | 1993-12-06 | 1993-12-06 ([AS 1994 232](https://fedlex.data.admin.ch/eli/oc/1994/232_232_232)) |
 | [0.353.968.3](0.353.968.3%20Note%20der%20Seychellen%20%C3%BCber%20die%20Anwendbarkeit%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281993%29.md) | Note der Seychellen vom 20. April 1993 über die Anwendbarkeit des schweizerisch-britischen  Auslieferungsvertrages von 1880 und des Zusatzabkommens von 1934 zwischen der Schweiz und den Seychellen |  | 1993-04-20 | 1993-04-20 ([AS 1993 1884](https://fedlex.data.admin.ch/eli/oc/1993/1884_1884_1884)) |
