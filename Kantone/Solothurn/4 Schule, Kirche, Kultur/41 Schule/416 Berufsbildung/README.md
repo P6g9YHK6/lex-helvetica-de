@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
@@ -19,3 +19,4 @@
 |---|---|---|---|---|
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
+| [416.161](416.161%20Verordnung%20%C3%BCber%20die%20Lehrmeisterkurse.md) | Verordnung über die Lehrmeisterkurse |  | 1991-07-01 | 1991-07-01 |
