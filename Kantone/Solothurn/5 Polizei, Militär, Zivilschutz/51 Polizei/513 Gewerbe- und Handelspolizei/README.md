@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [513.6](513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/) | Glücks- und Geschicklichkeitsspiele | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/513.633.2%20Vereinbarung%20%C3%BCber%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%3B%20Beitritt%20des%20Kantons%20Solothurn.md">513.633.2</a> Vereinbarung über die gemeinsame Durchführung von Lotterien; Beitritt des Kantons Solothurn<br>📄 <a href="513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/513.651%20Verordnung%20%C3%BCber%20die%20gewerbsm%C3%A4ssige%20Verwendung%20von%20Spielapparaten%20%28Spielsalon-Verordnung%29.md">513.651</a> Verordnung über die gewerbsmässige Verwendung von Spielapparaten</details> |
+| [513.6](513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/) | Glücks- und Geschicklichkeitsspiele | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/513.633.1%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md">513.633.1</a> Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien<br>📄 <a href="513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/513.633.2%20Vereinbarung%20%C3%BCber%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%3B%20Beitritt%20des%20Kantons%20Solothurn.md">513.633.2</a> Vereinbarung über die gemeinsame Durchführung von Lotterien; Beitritt des Kantons Solothurn<br>📄 <a href="513.6%20Gl%C3%BCcks-%20und%20Geschicklichkeitsspiele/513.651%20Verordnung%20%C3%BCber%20die%20gewerbsm%C3%A4ssige%20Verwendung%20von%20Spielapparaten%20%28Spielsalon-Verordnung%29.md">513.651</a> Verordnung über die gewerbsmässige Verwendung von Spielapparaten</details> |
