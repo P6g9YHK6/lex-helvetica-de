@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [789.420](789.420%20Verordnung%20zum%20Schutze%20des%20Aussichts-%20und%20Landschaftsbildes%20am%20Lenzenweg%20in%20Bettingen.md) | Verordnung zum Schutze des Aussichts- und Landschaftsbildes am Lenzenweg in Bettingen |  | 1958-08-12 | 1958-08-12 |
 | [789.430](789.430%20Verordnung%20zum%20Schutze%20des%20Aussichtsbildes%20an%20der%20Buchgasse%20in%20Bettingen.md) | Verordnung zum Schutze des Aussichtsbildes an der Buchgasse in Bettingen |  | 1972-10-31 | 1972-10-31 |
-| [789.730](789.730%20Grossratsbeschluss%20betreffend%20Erweiterung%20der%20Baumschutzgebiete%20im%20Kanton%20Basel-Stadt.md) | Grossratsbeschluss betreffend Erweiterung der Baumschutzgebiete im Kanton Basel-Stadt |  | 1980-10-16 | 1980-10-16 |
+| [789.730](789.730%20Grossratsbeschluss%20betreffend%20Erweiterung%20der%20Baumschutzgebiete%20im%20Kanton%20Basel-Stadt.md) | Grossratsbeschluss betreffend Erweiterung der Baumschutzgebiete im Kanton Basel-Stadt |  | 1980-10-16 | 1980-10-19 |
 | [789.750](789.750%20Beschluss%20des%20Regierungsrates%20betreffend%20den%20Schutz%20der%20Rheinhalde.md) | Beschluss des Regierungsrates betreffend den Schutz der Rheinhalde |  | 1919-01-03 | 1919-01-03 |
