@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV B/7/1](IV%20B-7-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung |  | 1998-05-03 | 1998-05-03 |
+| [IV B/7/2](IV%20B-7-2%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-11-29 | 1998-11-29 |
