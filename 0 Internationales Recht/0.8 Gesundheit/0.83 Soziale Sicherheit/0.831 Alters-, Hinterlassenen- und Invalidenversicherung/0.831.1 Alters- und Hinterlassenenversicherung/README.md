@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
+![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
 
 ## Erlasse
 
@@ -69,6 +69,7 @@
 | [0.831.109.514.1](0.831.109.514.1%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 8. März 1989 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit (mit Schlussprotokoll) |  | 1990-05-01 | 2002-08-14 ([AS 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Erstes%20Zusatzabkommen%20zum%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Erstes Zusatzabkommen vom 9. Februar 1996 zum Abkommen vom 8. März 1989 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit |  | 1996-11-01 | 2002-08-14 ([AS 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%281990%29.md) | Verwaltungsvereinbarung vom 16. März 1990 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit vom 8. März 1989 |  | 1990-05-01 | 1990-05-01 ([AS 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
+| [0.831.109.514.13](0.831.109.514.13%20Zweites%20Zusatzabkommen%20zum%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20Soziale%20Sicherheit%20%282000%29.md) | Zweites Zusatzabkommen vom 29. November 2000 zum Abkommen vom 8. März 1989 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über Soziale Sicherheit |  | 2002-08-14 | 2002-08-14 ([AS 2002 4105](https://fedlex.data.admin.ch/eli/oc/2002/660)) |
 | [0.831.109.518.1](0.831.109.518.1%20Abkommen%20mit%20dem%20Grossherzogtum%20Luxemburg%20%C3%BCber%20Sozialversicherung%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 14. November 1955 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Luxemburg über Sozialversicherung (mit Schlussprotokoll) |  | 1957-04-01 | 1957-04-01 ([AS 1957 281](https://fedlex.data.admin.ch/eli/oc/1957/281_281_291)) |
 | [0.831.109.518.12](0.831.109.518.12%20Verwaltungsvereinbarung%20betreffend%20die%20Durchf%C3%BChrung%20des%20mit%20dem%20Grossherzogtum%20Luxemburg%E2%80%A6%20%281957%29.md) | Verwaltungsvereinbarung vom 27. Februar 1957 betreffend die Durchführung des zwischen der Schweiz und dem Grossherzogtum Luxemburg abgeschlossenen Abkommens über Sozialversicherung |  | 1957-02-27 | 1957-02-27 ([AS 1957 295](https://fedlex.data.admin.ch/eli/oc/1957/295_294_306)) |
 | [0.831.109.518.2](0.831.109.518.2%20Abkommen%20mit%20dem%20Grossherzogtum%20Luxemburg%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 3. Juni 1967 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Luxemburg über Soziale Sicherheit (mit Schlussprotokoll) |  | 1969-05-01 | 1977-12-01 ([AS 1969 410](https://fedlex.data.admin.ch/eli/oc/1969/410_418_416)) |
