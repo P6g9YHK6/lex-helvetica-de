@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [214.5.1](214.5.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28GBG%29.md) | Gesetz über das Grundbuch | GBG | 1987-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [214.5.11](214.5.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28ARGBG%29.md) | Ausführungsreglement zum Gesetz über das Grundbuch | ARGBG | 1987-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [214.5.16](214.5.16%20Tarif%20der%20festen%20Grundbuchgeb%C3%BChren.md) | Tarif der festen Grundbuchgebühren |  | 2003-01-01 | 2003-01-01 |
