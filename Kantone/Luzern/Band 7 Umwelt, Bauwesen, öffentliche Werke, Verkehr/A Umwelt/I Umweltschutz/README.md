@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,9 @@
 | [268e](268e%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Entlebuch.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch |  | 2000-07-01 | 2000-07-01 |
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |
 | [270a](270a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
+| [271a](271a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Rickenbach%20und%20Pfeffikon%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Rickenbach und Pfeffikon zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
+| [271c](271c%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Berom%C3%BCnster-Schwarzenbach%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Beromünster-Schwarzenbach und Gunzwil zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
+| [271d](271d%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Ermensee%2C%20H%C3%A4mikon-M%C3%BCswangen%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Ermensee, Hämikon-Müswangen und Hitzkirch-Altwis zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
 | [701b](701b%20Verordnung%20zur%20kurzfristigen%20Bek%C3%A4mpfung%20%C3%BCberm%C3%A4ssiger%20Luftschadstoffimmissionen%E2%80%A6%20%28Smog-Verordnung%29.md) | Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoffimmissionen zufolge austauscharmer Wetterlagen | Smog-Verordnung | 2004-01-01 | 2004-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2004-04-01 |
