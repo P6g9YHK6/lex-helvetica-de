@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 244](https://img.shields.io/badge/Erlasse-244-A3261F)
+![Erlasse: 245](https://img.shields.io/badge/Erlasse-245-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [0.10](0.10%20Menschenrechte%20und%20Grundfreiheiten/) | Menschenrechte und Grundfreiheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.10%20Menschenrechte%20und%20Grundfreiheiten/0.108%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Diskriminierung%20der%20Frau%20%281979%29.md">0.108</a> Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau</details> |
 | [0.13](0.13%20Eidgenossenschaft/) | Eidgenossenschaft. Kantone. Nachbarstaaten | <details><summary>37 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.13%20Eidgenossenschaft/0.131%20Grenz%C3%BCberschreitende%20Zusammenarbeit/">0.131</a> Grenzüberschreitende Zusammenarbeit (3)<br>📂 <a href="0.13%20Eidgenossenschaft/0.132%20Gebiet/">0.132</a> Gebiet (34)</details> |
 | [0.14](0.14%20Staatsangeh%C3%B6rigkeit/) | Staatsangehörigkeit. Niederlassung und Aufenthalt | <details><summary>100 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.14%20Staatsangeh%C3%B6rigkeit/0.141%20Staatsangeh%C3%B6rigkeit/">0.141</a> Staatsangehörigkeit (2)<br>📂 <a href="0.14%20Staatsangeh%C3%B6rigkeit/0.142%20Migration/">0.142</a> Migration (98)</details> |
 | [0.17](0.17%20Beglaubigung/) | Beglaubigung. Staatshaftung. Öffentliches Beschaffungswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.17%20Beglaubigung/0.172.031.63%20Beglaubigungsvertrag%20mit%20%C3%96sterreich%20%28mit%20Beilage%29.md">0.172.031.63</a> Beglaubigungsvertrag vom 21. August 1916 zwischen der Schweiz und Österreich (mit Beilage)<br>📄 <a href="0.17%20Beglaubigung/0.175.031.63%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Gegenseitigkeit%20in%20Amtshaftungssachen%20%281979%29.md">0.175.031.63</a> Vertrag vom 23. Mai 1979 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Gegenseitigkeit in Amtshaftungssachen</details> |
