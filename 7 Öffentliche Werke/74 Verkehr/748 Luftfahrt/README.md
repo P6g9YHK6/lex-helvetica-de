@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [748.111.11](748.111.11%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20bei%20nicht%20eingeschr%C3%A4nktem%20Luftverkehr.md) | Verordnung vom 8. November 1989 über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr |  | 1989-12-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.112.11](748.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Zivilluftfahrt%20%28VGZ%29.md) | Verordnung vom 25. September 1989 über die Gebühren des Bundesamtes für Zivilluftfahrt (VGZ) | VGZ | 1990-01-01 | 2003-06-01 ([AS 2003 1195](https://fedlex.data.admin.ch/eli/oc/2003/206)) |
 | [748.121.11](748.121.11%20Verordnung%20%C3%BCber%20die%20Verkehrsregeln%20f%C3%BCr%20Luftfahrzeuge%20%28VVR%29.md) | Verordnung über die Verkehrsregeln für Luftfahrzeuge (VVR) | VVR | 1981-09-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.122](748.122%20Verordnung%20des%20UVEK%20%C3%BCber%20Sicherheitsmassnahmen%20im%20Luftverkehr%20%28VSL%29.md) | Verordnung des UVEK vom 31. März 1993 über Sicherheitsmassnahmen im Luftverkehr (VSL) | VSL | 1993-05-01 | 2005-02-01 ([AS 2005 1021](https://fedlex.data.admin.ch/eli/oc/2005/122)) |
 | [748.126.1](748.126.1%20Verordnung%20%C3%BCber%20den%20Such-%20und%20Rettungsdienst%20der%20zivilen%20Luftfahrt%20%28VSRL%29.md) | Verordnung vom 7. November 2001 über den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL) | VSRL | 2002-01-01 | 2002-01-01 ([AS 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
 | [748.126.11](748.126.11%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Einsatz%20des%20Such-%20und%20Rettungsdienstes%20der%20zivilen%E2%80%A6%20%28VSR%29.md) | Verordnung vom 17. März 1955 über die Organisation und den Einsatz des Such- und Rettungsdienstes der zivilen Luftfahrt (VSR) | VSR | 1955-05-01 | 2002-01-01 ([AS 2001 3094](https://fedlex.data.admin.ch/eli/oc/2001/466)) |
 | [748.126.3](748.126.3%20Verordnung%20%C3%BCber%20die%20Untersuchung%20von%20Flugunf%C3%A4llen%20und%20schweren%20Vorf%C3%A4llen%20%28VFU%29.md) | Verordnung vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen (VFU) | VFU | 1995-01-01 | 2003-12-01 ([AS 2003 4039](https://fedlex.data.admin.ch/eli/oc/2003/588)) |
