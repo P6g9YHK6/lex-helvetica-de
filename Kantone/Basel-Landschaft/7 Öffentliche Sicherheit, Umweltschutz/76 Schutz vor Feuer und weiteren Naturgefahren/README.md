@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [761](761%20Gesetz%20%C3%BCber%20den%20Feuerschutz.md) | Gesetz über den Feuerschutz | Brand- und Naturgefahrenpräventionsgesetz, BNPG | 2001-01-01 | 2001-01-01 |
+| [761.11](761.11%20Verordnung%20%C3%BCber%20den%20Feuerschutz.md) | Verordnung über den Feuerschutz | Brand- und Naturgefahrenpräventionsverordnung, BNPV | 2005-01-01 | 2005-01-01 |
 | [761.111](761.111%20Reglement%20%C3%BCber%20den%20Kaminfegedienst%20%28Beitragsreglement%2C%20BR%29.md) | Reglement über den Kaminfegedienst | Beitragsreglement, BR | 2003-01-01 | 2003-01-01 |
 | [761.15](761.15%20Verordnung%20%C3%BCber%20das%20Normalreglement%20f%C3%BCr%20die%20Feuerwehr.md) | Verordnung über das Normalreglement für die Feuerwehr |  | 1987-03-01 | 1987-03-01 |
 | [761.30](761.30%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%E2%80%A6%20%28Hafenverwaltung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und der Basellandschaftlichen Gebäudeversicherung (BGV) betreffend Delegation von Brandschutzaufgaben von der BGV an die Rheinhäfen des Kantons Basel-Landschaft (Hafenverwaltung) |  | 1988-11-08 | 1988-11-08 |
