@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [172.18](172.18%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Festsetzung%20der%20Besoldungen%20der%20Mitglieder%20des%20Regierungsrates.md) | Beschluss des Kantonsrates über die Festsetzung der Besoldungen der Mitglieder des Regierungsrates |  | 1997-01-01 | 1997-01-01 |
 | [172.311](172.311%20Verordnung%20%C3%BCber%20die%20Kantonale%20Drucksachen-%20und%20Materialzentrale%20%28KDMZ%29.md) | Verordnung über die Kantonale Drucksachen- und Materialzentrale (KDMZ) |  | 1997-01-01 | 1997-01-01 |
 | [172.6](172.6%20Verordnung%20%C3%BCber%20die%20Fachstelle%20f%C3%BCr%20Gleichberechtigungsfragen%20und%20die%20Kommission%E2%80%A6.md) | Verordnung über die Fachstelle für Gleichberechtigungsfragen und die Kommission für die Gleichstellung von Frau und Mann |  | 1993-08-01 | 1993-08-01 |
+| [172.71](172.71%20Gesetz%20%C3%BCber%20die%20Auslagerung%20von%20Informatikdienstleistungen.md) | Gesetz über die Auslagerung von Informatikdienstleistungen |  | 1999-08-23 | 1999-08-23 |
