@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [614](614%20Kantonale%20Steuern/) | Kantonale Steuern | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="614%20Kantonale%20Steuern/614.3%20Erbschafts-%20und%20Schenkungssteuer/">614.3</a> Erbschafts- und Schenkungssteuer (4)</details> |
+| [614](614%20Kantonale%20Steuern/) | Kantonale Steuern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="614%20Kantonale%20Steuern/614.3%20Erbschafts-%20und%20Schenkungssteuer/">614.3</a> Erbschafts- und Schenkungssteuer (5)</details> |
