@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [763.110](763.110%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Verordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte |  | 1996-01-01 | 1996-01-01 |
 | [763.150](763.150%20Dekret%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Nutzung%20der%20Wasserkraft.md) | Dekret über die Gebühren für die Nutzung der Wasserkraft |  | 1996-01-01 | 1996-01-01 |
+| [763.151](763.151%20Verordnung%20%C3%BCber%20den%20Wasserzins.md) | Verordnung über den Wasserzins |  | 1997-05-15 | 1997-05-15 |
 | [763.300](763.300%20Gesetz%20%C3%BCber%20die%20Benutzung%20der%20Gew%C3%A4sser%20zur%20Betreibung%20von%20Wasserwerken.md) | Gesetz über die Benutzung der Gewässer zur Betreibung von Wasserwerken |  | 1856-11-01 | 1856-11-01 |
