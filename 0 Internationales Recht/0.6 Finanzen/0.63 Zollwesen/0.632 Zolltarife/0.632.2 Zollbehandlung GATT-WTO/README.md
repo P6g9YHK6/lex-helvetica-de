@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.632.291.722](0.632.291.722%20Briefwechsel%20mit%20der%20Benelux%20betreffend%20die%20Aufhebungen%20des%20Einfuhrzolles%20von%20bestimmten%E2%80%A6%20%281958%29.md) | Briefwechsel vom 14. November 1958 mit der Benelux betreffend die Aufhebungen des Einfuhrzolles von bestimmten schweizerischen Maschinen |  | 1960-01-01 | 1960-01-01 ([AS 1959 1904](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.293.141](0.632.293.141%20Protokoll%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20betreffend%20die%20Z%C3%B6lle%20%281959%29.md) | Protokoll vom 28. Februar 1959 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark betreffend die Zölle |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20der%20Konzessionen%2C%20die%20die%20d%C3%A4nische%20Regierung%20der%20schweizerischen%20Regierung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die die dänische Regierung der schweizerischen Regierung gewährt (mit Briefwechsel) |  | 1958-10-31 | 1958-10-31 ([AS 1959 1907](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
+| [0.632.293.321](0.632.293.321%20Briefwechsel%20mit%20Spanien%20%281962%29.md) | Briefwechsel vom 29. Oktober 1962 zwischen der Schweiz und Spanien |  | 1963-08-28 | 1963-08-28 ([AS 1963 752](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
 | [0.632.293.361](0.632.293.361%20Zollabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281961%29.md) | Zollabkommen vom 20. November 1961 mit den Vereinigten Staaten von Amerika |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.293.361.1](0.632.293.361.1%20Liste%20der%20Konzessionen%2C%20welche%20die%20Schweizerische%20Eidgenossenschaft%20den%20Vereinigten%20Staaten%E2%80%A6%20%281961%29.md) | Liste der Konzessionen, welche die Schweizerische Eidgenossenschaft den Vereinigten Staaten von Amerika einräumt |  | 1963-01-01 | 1963-01-01 ([AS 1962 1641](https://fedlex.data.admin.ch/eli/oc/1962/1641_1699_1721)) |
 | [0.632.293.361.2](0.632.293.361.2%20Liste%20der%20Konzessionen%2C%20welche%20die%20Vereinigten%20Staaten%20von%20Amerika%20der%20Schweiz%20einr%C3%A4umen%20%281961%29.md) | Liste der Konzessionen, welche die Vereinigten Staaten von Amerika der Schweiz einräumen |  | 1963-01-01 | 1963-01-01 ([AS 1962 1647](https://fedlex.data.admin.ch/eli/oc/1962/1647_1705_1727)) |
