@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 1999-03-01 |
 | [414.72](414.72%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20zur%20Schaffung%20der%20Fachhochschule%20Westschweiz.md) | Gesetz über den Beitritt zum interkantonalen Konkordat zur Schaffung der Fachhochschule Westschweiz |  | 1998-10-01 | 1998-10-01 |
 | [414.734](414.734%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20Bachelorstudieng%C3%A4nge%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der Bachelorstudiengänge der HES-SO Wallis erhoben werden |  | 1998-08-01 | 1998-08-01 |
