@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [411](411%20Kindergarten/) | Kindergarten – Primarschule – Orientierungsschule | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Kindergarten/411.0%20Allgemeine%20Bestimmungen/">411.0</a> Allgemeine Bestimmungen (3)<br>📂 <a href="411%20Kindergarten/411.2%20Primarschule/">411.2</a> Primarschule (2)<br>📂 <a href="411%20Kindergarten/411.3%20Orientierungsschule/">411.3</a> Orientierungsschule (1)<br>📂 <a href="411%20Kindergarten/411.5%20Sonderschulen/">411.5</a> Sonderschulen (2)</details> |
 | [412](412%20Mittelschulunterricht/) | Mittelschulunterricht | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Mittelschulunterricht/412.0%20Allgemeine%20Bestimmungen/">412.0</a> Allgemeine Bestimmungen (5)<br>📂 <a href="412%20Mittelschulunterricht/412.1%20Gymnasien/">412.1</a> Gymnasien - Gymnasialstudien (3)<br>📂 <a href="412%20Mittelschulunterricht/412.3%20Handelsdiplom/">412.3</a> Handelsdiplom (1)</details> |
 | [413](413%20Schuldienste/) | Schuldienste | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Schuldienste/413.5%20Schulzahnpflege/">413.5</a> Schulzahnpflege (2)</details> |
-| [415](415%20Lehrpersonal/) | Lehrpersonal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Lehrpersonal/415.4%20Besoldungen/">415.4</a> Besoldungen (1)</details> |
+| [415](415%20Lehrpersonal/) | Lehrpersonal | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Lehrpersonal/415.4%20Besoldungen/">415.4</a> Besoldungen (2)</details> |
 | [416](416%20Schulkoordination/) | Schulkoordination | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="416%20Schulkoordination/416.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">416.1</a> Konkordat über die Schulkoordination</details> |
