@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [165.201](165.201%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Konolfingen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen I (Courtelary - Moutier - La Neuveville), lll (Aarberg - Büren - Erlach), IV (Aarwangen - Wangen) und Vll (Konolfingen) |  | 1997-01-01 | 1997-01-01 |
 | [165.205](165.205%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Burgdorf%20-%20Fraubrunnen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten im Gerichtskreis V (Burgdorf - Fraubrunnen) |  | 2000-04-01 | 2000-04-01 |
 | [165.206](165.206%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Obersimmental%20-%20Saanen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental) und Xlll (Obersimmental - Saanen) |  | 1997-01-01 | 1999-06-01 |
+| [165.208](165.208%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Bern%20-%20Laupen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten im Gerichtskreis VIII (Bern - Laupen) |  | 2003-01-01 | 2003-01-01 |
 | [165.215](165.215%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Jugendgerichtspr%C3%A4sidentinnen%E2%80%A6.md) | Reglement über die Obliegenheiten und Verrichtungen der Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten im Jugendgerichtskreis Bern-Mittelland |  | 1999-01-01 | 1999-01-01 |
