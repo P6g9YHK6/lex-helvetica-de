@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 128](https://img.shields.io/badge/Erlasse-128-A3261F)
+![Erlasse: 130](https://img.shields.io/badge/Erlasse-130-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>38 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (2)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (1)<br>📂 <a href="1%20Staat/14%20B%C3%BCrgerrecht/">14</a> Bürgerrecht. Niederlassung. Aufenthalt (1)<br>📂 <a href="1%20Staat/17%20Staatliche%20Gewalten/">17</a> Staatliche Gewalten. Behörden (5)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (29)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (5)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (2)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (5)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (4)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafrechtspflege - Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (1)<br>📂 <a href="3%20Strafrecht/34%20Strafvollzug/">34</a> Strafvollzug (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (8)<br>📂 <a href="4%20Schule/43%20Dokumentation/">43</a> Dokumentation (1)</details> |
 | [5](5%20Milit%C3%A4rwesen/) | Militärwesen - Zivilschutz - Polizeiwesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4rwesen/55%20Polizeiwesen/">55</a> Polizeiwesen (6)</details> |
