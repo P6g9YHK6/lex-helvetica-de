@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [955.33](955.33%20Gesetz%20%C3%BCber%20das%20Spielen%20in%20%C3%B6ffentlichen%20Lokalen%20und%20das%20Lotteriewesen%20%28Spiel-%20und%20Lotteriegesetz%29.md) | Gesetz über das Spielen in öffentlichen Lokalen und das Lotteriewesen | Spiel- und Lotteriegesetz | 1982-01-01 | 1982-01-01 |
 | [955.331](955.331%20Verordnung%20zum%20Spiel-%20und%20Lotteriegesetz.md) | Verordnung zum Spiel- und Lotteriegesetz vom 26. April 1981 |  | 1992-03-16 | 1996-06-17 |
 | [955.331.1](955.331.1%20Verordnung%20des%20Regierungsrates%20zur%20Verordnung%20zum%20Spiel-%20und%20Lotteriegesetz.md) | Verordnung des Regierungsrates zur Verordnung vom 9. November 1981 zum Spiel- und Lotteriegesetz vom 26. April 1981 |  | 1984-07-31 | 1984-07-31 |
+| [955.331.2](955.331.2%20Kursaalverordnung.md) | Kursaalverordnung |  | 1996-10-22 | 1996-10-22 |
