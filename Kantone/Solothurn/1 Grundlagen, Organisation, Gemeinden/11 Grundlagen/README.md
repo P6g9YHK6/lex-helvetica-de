@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [111](111%20Staatsrechtliche%20Erlasse/) | Staatsrechtliche Erlasse | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.2%20Wappen/">111.2</a> Wappen (4)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.3%20Solothurnische%20Gesetzessammlung/">111.3</a> Solothurnische Gesetzessammlung (1)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.4%20Bundesfeier%20und%20andere%20Gedenktage/">111.4</a> Bundesfeier und andere Gedenktage (3)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.5%20Grenz%C3%BCberschreitende%20Zusammenarbeit%E2%80%A6/">111.5</a> Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften und örtlichen öffentlichen Stellen (2)<br>📄 <a href="111%20Staatsrechtliche%20Erlasse/111.1%20Verfassung%20des%20Kantons%20Solothurn%20%28KV%29.md">111.1</a> Verfassung des Kantons Solothurn</details> |
+| [111](111%20Staatsrechtliche%20Erlasse/) | Staatsrechtliche Erlasse | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.2%20Wappen/">111.2</a> Wappen (4)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.3%20Solothurnische%20Gesetzessammlung/">111.3</a> Solothurnische Gesetzessammlung (1)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.4%20Bundesfeier%20und%20andere%20Gedenktage/">111.4</a> Bundesfeier und andere Gedenktage (3)<br>📂 <a href="111%20Staatsrechtliche%20Erlasse/111.5%20Grenz%C3%BCberschreitende%20Zusammenarbeit%E2%80%A6/">111.5</a> Grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften und örtlichen öffentlichen Stellen (3)<br>📄 <a href="111%20Staatsrechtliche%20Erlasse/111.1%20Verfassung%20des%20Kantons%20Solothurn%20%28KV%29.md">111.1</a> Verfassung des Kantons Solothurn</details> |
 | [112](112%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="112%20B%C3%BCrgerrecht/112.1%20Erwerb%2C%20Beibehaltung%2C%20Verlust/">112.1</a> Erwerb, Beibehaltung, Verlust (2)</details> |
 | [113](113%20Politische%20Rechte/) | Politische Rechte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="113%20Politische%20Rechte/113.111%20Gesetz%20%C3%BCber%20die%20politischen%20Rechte%20%28GpR%29.md">113.111</a> Gesetz über die politischen Rechte<br>📄 <a href="113%20Politische%20Rechte/113.112%20Verordnung%20%C3%BCber%20die%20politischen%20Rechte%20%28VpR%29.md">113.112</a> Verordnung über die politischen Rechte<br>📄 <a href="113%20Politische%20Rechte/113.113%20Weisungen%20%C3%BCber%20die%20Stimmrechtsausweise%20und%20Zustellkuverts.md">113.113</a> Weisungen über die Stimmrechtsausweise und Zustellkuverts</details> |
