@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [22](22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/) | Ergänzungs- und Ausführungserlasse zum OR | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20OR/225%20Wertpapiere/">225</a> Wertpapiere (1)</details> |
 | [23](23%20Geistiges%20Eigentum/) | Geistiges Eigentum | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Geistiges%20Eigentum/232%20Gewerblicher%20Rechtsschutz/">232</a> Gewerblicher Rechtsschutz (1)</details> |
 | [27](27%20Zivilrechtspflege/) | Zivilrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Zivilrechtspflege/279%20Interkantonale%20Vereinbarungen/">279</a> Interkantonale Vereinbarungen (1)</details> |
+| [28](28%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="28%20Schuldbetreibung%20und%20Konkurs/284%20Besondere%20Verfahren/">284</a> Besondere Verfahren (1)</details> |
