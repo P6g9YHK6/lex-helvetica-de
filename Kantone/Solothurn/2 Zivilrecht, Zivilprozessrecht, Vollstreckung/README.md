@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/212%20Einzelne%20Rechtsgebiete/">212</a> Einzelne Rechtsgebiete (9)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/212%20Einzelne%20Rechtsgebiete/">212</a> Einzelne Rechtsgebiete (10)</details> |
 | [22](22%20Zivilprozessrecht/) | Zivilprozessrecht | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Zivilprozessrecht/225%20Interkantonale%20Vereinbarungen/">225</a> Interkantonale Vereinbarungen (8)</details> |
 | [23](23%20Vollstreckung/) | Vollstreckung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/233%20Staatsvertr%C3%A4ge/">233</a> Staatsverträge (3)</details> |
