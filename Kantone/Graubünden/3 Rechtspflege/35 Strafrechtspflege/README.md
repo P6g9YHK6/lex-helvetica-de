@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
+| [350.400](350.400%20Vereinbarung%20der%20Kantone%20Z%C3%BCrich%2C%20Glarus%2C%20Schaffhausen%2C%20Appenzell%20AR%2C%20Appenzell%20IR%2C%20St.%20Gallen%E2%80%A6.md) | Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell AR, Appenzell IR, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht |  | 1989-01-01 | 1989-01-01 |
