@@ -3,8 +3,8 @@ sr: "680"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20040201/de"
-version_date: "2004-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20050301/de"
+version_date: "2005-03-01"
 type: "Bundesgesetz"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Alkoholgesetz)
 
-vom 21. Juni 1932  (Stand am 27. Januar 2004)
+vom 21. Juni 1932  (Stand am 15. Februar 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -528,9 +528,7 @@ Gebrannte Wasser und alkoholhaltige Erzeugnisse, die nicht zu Trink- und Genussz
 
 [^art_38-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 
-## Fünfter Abschnitt: Handel mit gebrannten Wasser zu Trinkzwecken[^fünfter_abschnitt-1] 
-
-[^fünfter_abschnitt-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 (AS 1982 694 700; BBl 1979 I 53). 
+## Fünfter Abschnitt: Handel mit gebrannten Wasser zu Trinkzwecken57 
 
 ### I. Begriffe
 
@@ -576,7 +574,7 @@ Gebrannte Wasser und alkoholhaltige Erzeugnisse, die nicht zu Trink- und Genussz
 
 <sup>3bis</sup> Die Bewilligung kann im weiteren davon abhängig gemacht werden, dass der Gesuchsteller die erforderlichen finanziellen Sicherheiten bietet.[^art_40-5]
 
-<sup>4</sup> Die Eidgenössische Alkoholverwaltung kann die Grosshandelsbewilligung verweigern, wenn der Gesuchsteller oder der als verantwortlich Bezeichnete in den letzten fünf Jahren wegen schwerer Widerhandlung oder wiederholt wegen Widerhandlungen gegen die eidgenössische Alkohol-, Absinth- oder Lebensmittelgesetzgebung, gegen die kantonalen Vorschriften über den Kleinhandel mit alkoholhaltigen Getränken oder gegen entsprechende ausländische Vorschriften bestraft worden ist.[^art_40-6]
+<sup>4</sup> Die Eidgenössische Alkoholverwaltung kann die Grosshandelsbewilligung verweigern, wenn der Gesuchsteller oder der als verantwortlich Bezeichnete in den letzten fünf Jahren wegen schwerer Widerhandlung oder wiederholt wegen Widerhandlungen gegen die eidgenössische Alkohol- oder Lebensmittelgesetzgebung, gegen die kantonalen Vorschriften über den Kleinhandel mit alkoholhaltigen Getränken oder gegen entsprechende ausländische Vorschriften bestraft worden ist.[^art_40-6]
 
 <sup>5</sup> Die Eidgenössische Alkoholverwaltung entzieht die Grosshandelsbewilligung, wenn eine der Erteilungsvoraussetzungen nicht mehr erfüllt ist. Sie kann sie entziehen, wenn ein Verweigerungsgrund eintritt.
 
@@ -584,8 +582,8 @@ Gebrannte Wasser und alkoholhaltige Erzeugnisse, die nicht zu Trink- und Genussz
 [^art_40-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_40-3]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
 [^art_40-4]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
-[^art_40-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
-[^art_40-6]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
+[^art_40-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369).  
+[^art_40-6]: Fassung gemäss Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. März 2005 (AS 2005 945 946; BBl 2004 3175). 
 
 #### 2. Gebühr
 
@@ -620,7 +618,8 @@ Gebrannte Wasser und alkoholhaltige Erzeugnisse, die nicht zu Trink- und Genussz
 
 <sup>2</sup> Die zuständige Behörde kann jedoch Ausnahmen bewilligen für
 
-- a. den Ausschank auf allgemein zugänglichen Strassen und Plätzen bei öffentlichen Veranstaltungen; b. den Verkauf zu nicht kostendeckenden Preisen bei der Aufgabe der Geschäftstätigkeit oder aus anderen wichtigen Gründen;
+- a. den Ausschank auf allgemein zugänglichen Strassen und Plätzen bei öffentlichen Veranstaltungen;
+- b. den Verkauf zu nicht kostendeckenden Preisen bei der Aufgabe der Geschäftstätigkeit oder aus anderen wichtigen Gründen;
 - c. die unentgeltliche Abgabe zu Werbezwecken an einen unbestimmten Personenkreis auf Messen und Ausstellungen, an denen der Lebensmittelhandel beteiligt ist.
 
 [^art_41-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1980, in Kraft seit 1. Jan. 1983 (AS 1982 694 700; BBl 1979 I 53). 
@@ -682,8 +681,8 @@ Wer Handel mit gebrannten Wassern betreibt, muss den zuständigen Kontrollorgane
 - a. in Radio und Fernsehen;
 - b. in und an öffentlichen Zwecken dienenden Gebäuden oder Gebäudeteilen und auf ihren Arealen;
 - c. in und an öffentlichen Verkehrsmitteln;
-- d. auf Sportplätzen sowie an Sportveranstaltungen;
-- e. an Veranstaltungen, an denen vorwiegend Kinder und Jugendliche teilnehmen oder die vorwiegend für diese bestimmt sind; f. in Betrieben, die Heilmittel verkaufen oder deren Geschäftstätigkeit vorwiegend auf die Gesundheitspflege ausgerichtet ist;
+- d. auf Sportplätzen sowie an Sportveranstaltungen; e. an Veranstaltungen, an denen vorwiegend Kinder und Jugendliche teilnehmen oder die vorwiegend für diese bestimmt sind;
+- f. in Betrieben, die Heilmittel verkaufen oder deren Geschäftstätigkeit vorwiegend auf die Gesundheitspflege ausgerichtet ist;
 - g. auf Packungen und Gebrauchsgegenständen, die keine gebrannten Wasser enthalten oder damit nicht im Zusammenhang stehen.
 
 <sup>4</sup> Es dürfen keine Wettbewerbe durchgeführt werden, bei denen gebrannte Wasser als Werbeobjekt oder Preis dienen oder ihr Erwerb Teilnahmebedingung ist.
@@ -891,11 +890,9 @@ wird mit Busse bis zu 10 000 Franken bestraft.
 
 [^art_58-1]: SR 311.0 
 
-### B. Verhältnis zum Bundesgesetz über das Verwaltungsstrafrecht
+### B. Verhältnis zum Bundes-
 
-#### I. Anwendbarkeit
-
-##### Art. 59 <a id="art-59"></a>
+#### Art. 59 <a id="art-59"></a>
 
 <sup>1</sup> Das VStrR[^art_59-1] findet Anwendung, soweit die Artikel 60–63 nicht abweichende Bestimmungen aufstellen.
 
@@ -1056,7 +1053,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 [^art_71-2]: SR 172.221.10. Siehe heute das Bundespersonalgesetz vom 24. März 2000 (SR 172.220.1). 
 [^art_71-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
 [^art_71-4]: Fassung gemäss Anhang Ziff. II 8 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (SR 171.10). 
-[^art_71-5]: Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änderung des Postverkehrsgesetzes vom 2. Okt. 1924 (SR 783.0 am Schluss, SchlB Änd. vom 21. Dez. 1966). 
+[^art_71-5]: Aufgehoben durch Ziff. III Abs. 2 Bst. a des BG vom 21. Dez. 1966 über die Änderung des Postverkehrsgesetzes vom 2. Okt. 1924 (AS 1967 1485 am Schluss, SchlB Änd. vom 21. Dez. 1966). 
 [^art_71-6]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1996 (AS 1997 379; BBl 1996 I 369). 
 
 #### 3. ...
@@ -1075,9 +1072,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 
 [^art_73-1]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1969, in Kraft seit 1. April 1970 (AS 1970 529 530; BBl 1969 I 995). 
 
-### II. ...
-
-#### Art. 74[^art_74-1] <a id="art-74"></a>
+##### Art. 74[^art_74-1] <a id="art-74"></a>
 
 [^art_74-1]: Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1). 
 
@@ -1131,6 +1126,8 @@ Mit dem Inkrafttreten dieses Gesetzes sind das Bundesgesetz vom 29. Juni 1900[^a
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
 
 <sup>38</sup> Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 (AS 1997 379, 
+
+gesetz über das
 
 Datum des Inkrafttretens: 1. Januar 1933139
 
