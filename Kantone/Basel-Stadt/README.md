@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 | [7](7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/77%20Wasser%20%C2%B7%20Energie/">77</a> Wasser · Energie (5)<br>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (3)</details> |
 | [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (1)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (5)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (3)</details> |
+| [RiE](RiE%20Einwohnergemeinde%20Riehen/) | Einwohnergemeinde Riehen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%208%20Soziale%20Sicherheit/">RiE 8</a> Soziale Sicherheit (1)</details> |
