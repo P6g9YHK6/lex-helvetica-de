@@ -1,0 +1,11 @@
+# 📂 SO 512.1: Fremdenpolizei
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [512.115.2](512.115.2%20Convention%20additionnelle%20au%20proc%C3%A8sverbal%20de%20d%C3%A9marcation%20des%20territoires%20de%20France%20et%20du%20Canton%E2%80%A6.md) | Convention additionnelle au procèsverbal de démarcation des territoires de France et du Canton de Soleure, signé à Bâle le vingt Décembre 1818, relative à un droit réciproque de transit en faveur des communes du Leymenthal. |  | 1825-01-08 | 1825-01-08 |
