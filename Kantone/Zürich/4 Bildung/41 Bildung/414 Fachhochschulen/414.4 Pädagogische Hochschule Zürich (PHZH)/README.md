@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.413](414.413%20Verordnung%20%C3%BCber%20das%20besondere%20Aufnahmeverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule |  | 2002-10-01 | 2002-10-01 |
 | [414.415](414.415%20%C3%9Cbergangsordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Übergangsordnung zum Gesetz über die Pädagogische Hochschule |  | 2002-06-12 | 2002-06-12 |
+| [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2002-10-01 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
