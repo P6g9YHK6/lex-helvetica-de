@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 |---|---|---|---|---|
 | [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 1999-01-01 |
 | [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 2001-01-01 |
+| [931.13](931.13%20Abgaben%20und%20Beitr%C3%A4ge%20an%20gemeinwirtschaftliche%20Leistungen%20nach%20%C2%A7%2027%20Waldgesetz%20-%20Festlegung%E2%80%A6.md) | Abgaben und Beiträge an gemeinwirtschaftliche Leistungen nach § 27 Waldgesetz: Festlegung der Abgabesätze für das Jahr 2002 |  | 2002-01-01 | 2002-01-01 |
