@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.193.311](0.193.311%20Vertrag%20%C3%BCber%20den%20Verzicht%20auf%20den%20Krieg%20%281928%29.md) | Vertrag vom 27. August 1928 über den Verzicht auf den Krieg |  | 1929-12-02 | 1988-12-01 ([AS 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Schiedsgerichts-%20und%20Vergleichsvertrag%20mit%20dem%20Deutschen%20Reich%20%28mit%20Schlussprotokoll%29.md) | Schiedsgerichts- und Vergleichsvertrag vom 3. Dezember 1921 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reich (mit Schlussprotokoll) |  | 1922-05-26 | 1922-05-26 ([AS 38 344](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.411.63](0.193.411.63%20Vergleichsvertrag%20mit%20%C3%96sterreich%20%28mit%20Schlussprotokoll%29.md) | Vergleichsvertrag vom 11. Oktober 1924 zwischen der Schweiz und Österreich (mit Schlussprotokoll) |  | 1927-05-01 | 1927-05-01 ([AS 41 279](https://fedlex.data.admin.ch/eli/oc/41/279_283_261)) |
 | [0.193.411.72](0.193.411.72%20Vertrag%20mit%20Belgien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281927%29.md) | Vertrag vom 5. Februar 1927 zwischen der Schweiz und Belgien zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1927-11-12 | 1927-11-12 ([AS 43 500](https://fedlex.data.admin.ch/eli/oc/43/500_520_516)) |
