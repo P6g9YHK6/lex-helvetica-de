@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
+![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
 
 ## Bereiche
 
@@ -104,6 +104,7 @@
 | [0.142.115.632](0.142.115.632%20Notenaustausch-20.%20Januar%201994%20mit%20Mexiko%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281994%29.md) | Notenaustausch vom 16. Dezember 1993/20. Januar 1994 zwischen der Schweiz und Mexiko über die gegenseitige  Aufhebung der Visumpflicht für die Inhaber von Diplomaten-, Dienst- und offiziellen Pässen |  | 1994-02-01 | 1994-02-01 ([AS 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
 | [0.142.115.677](0.142.115.677%20Abkommen%20mit%20der%20Regierung%20S.D.%20dem%20F%C3%BCrsten%20von%20Monaco%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281996%29.md) | Abkommen vom 25. März 1996 zwischen dem Schweizerischen Bundesrat und der Regierung S.D. dem Fürsten von Monaco über den Austausch von Stagiaires |  | 1996-03-25 | 1996-03-25 ([AS 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20Notenaustausch%20mit%20Namibia%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281995%29.md) | Notenaustausch vom 31. August/18. September 1995 zwischen der Schweiz und Namibia über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-10-18 | 1995-10-18 ([AS 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
+| [0.142.115.981](0.142.115.981%20Vertrag%20%C3%BCber%20Spitzbergen%20%28mit%20Beilage%29.md) | Vertrag vom 9. Februar 1920 über Spitzbergen (mit Beilage) |  | 1925-06-30 | 2001-01-26 ([AS 2001 264](https://fedlex.data.admin.ch/eli/oc/2001/54)) |
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.211](0.142.116.211%20Notenaustausch%20mit%20der%20Regierung%20der%20Republik%20Usbekistan%20%C3%BCber%20die%20Reisefreiheit%20%281996%29.md) | Notenaustausch vom 31. Oktober 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Usbekistan über die Reisefreiheit |  | 1996-12-14 | 1996-12-14 ([AS 1997 925](https://fedlex.data.admin.ch/eli/oc/1997/925_925_925)) |
