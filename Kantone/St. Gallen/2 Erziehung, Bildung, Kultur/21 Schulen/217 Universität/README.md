@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
 | [217.641](217.641%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20International%20Retail%20Management%20der%20Universit%C3%A4t%20St.Gallen%E2%80%A6.md) | Satzung für das Nachdiplomstudium in International Retail Management der Universität St.Gallen und der University of Florida |  | 2002-05-01 | 2002-05-01 |
 | [217.642](217.642%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20Media%20and%20Communication%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für das Nachdiplomstudium in Media and Communication der Universität St.Gallen |  | 2000-09-01 | 2000-09-01 |
+| [217.643](217.643%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20Master%20of%20Business%20Administration%20der%20Universit%C3%A4t%20St.Gallen%20%28MBA%20HSG%29.md) | Satzung für das Nachdiplomstudium Master of Business Administration der Universität St.Gallen (MBA HSG) |  | 2003-10-22 | 2003-10-22 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
 | [217.9](217.9%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Interkantonalen%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Grossratsbeschluss über den Beitritt zum Interkantonalen Konkordat über universitäre Koordination |  | 2000-11-09 | 2000-11-09 |
