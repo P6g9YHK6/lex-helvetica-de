@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/5/1"
 title: "Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.5.1"
-version_date: "2014-09-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "1950-12-14"
 in_force_since: "1951-02-19"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes
 
-Vom 14.12.1950 (Stand 01.09.2014)
+Vom 14.12.1950 (Stand 01.06.2027)
 
 (Erlassen vom Regierungsrat am 14. Dezember 1950)
 
@@ -34,7 +34,7 @@ Vom 14.12.1950 (Stand 01.09.2014)
 
 ## Art. 4 Flughindernisse <a id="art-4"></a>
 
-<sup>1</sup> Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die zuständige Bundesstelle ist die Abteilung Wald und Naturgefahren.
+<sup>1</sup> Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die zuständige Bundesstelle ist die Abteilung Wald und Natur.
 
 ## Art. 5–6 … <a id="art-5"></a>
 
