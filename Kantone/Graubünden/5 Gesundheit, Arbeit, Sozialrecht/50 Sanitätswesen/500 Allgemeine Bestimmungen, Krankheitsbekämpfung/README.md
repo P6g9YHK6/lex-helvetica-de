@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [500.200](500.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970 und zu den dazu erlassenen eidgenössischen Verordnungen |  | 1995-02-28 | 1995-02-28 |
 | [500.400](500.400%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Schutzimpfungen%20gegen%20%C3%BCbertragbare%20Krankheiten%20%28Impfgesetz%29.md) | Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten | Impfgesetz | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Erh%C3%B6hung%20des%20Beitrages%20des%20Kantons%20Graub%C3%BCnden%20an%20die%20Stiftung%20Schweizerisches%20Forschungsinstitut%E2%80%A6.md) | Erhöhung des Beitrages des Kantons Graubünden an die Stiftung Schweizerisches Forschungsinstitut für Hochgebirgsklima und Medizin in Davos |  | 1988-03-14 | 1988-03-14 |
+| [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 1997-07-01 |
