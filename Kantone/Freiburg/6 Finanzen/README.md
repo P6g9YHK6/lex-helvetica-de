@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [61](61%20Finanzhaushalt%20des%20Staates/) | Finanzhaushalt des Staates | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Finanzhaushalt%20des%20Staates/612%20Staatsrechnung/">612</a> Staatsrechnung (1)</details> |
-| [63](63%20Steuern/) | Steuern | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/632%20Gemeindesteuern/">632</a> Gemeindesteuern (1)<br>📂 <a href="63%20Steuern/635%20Besondere%20Steuern/">635</a> Besondere Steuern (7)<br>📂 <a href="63%20Steuern/636%20Ausschluss%20von%20Steuerabkommen/">636</a> Ausschluss von Steuerabkommen (1)</details> |
+| [63](63%20Steuern/) | Steuern | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/632%20Gemeindesteuern/">632</a> Gemeindesteuern (1)<br>📂 <a href="63%20Steuern/635%20Besondere%20Steuern/">635</a> Besondere Steuern (8)<br>📂 <a href="63%20Steuern/636%20Ausschluss%20von%20Steuerabkommen/">636</a> Ausschluss von Steuerabkommen (1)</details> |
