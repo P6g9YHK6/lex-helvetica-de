@@ -1,0 +1,51 @@
+---
+sr: "122"
+title: "Verordnung über Massnahmen gegen die Gruppierung «Al-Qaïda» und verwandte Organisationen"
+eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/de"
+version_date: "2001-11-08"
+type: "Verordnung des Bundesrates"
+adopted: "2001-11-07"
+in_force_since: "2001-11-08"
+source_format: "pdf-a"
+---
+
+# Verordnung über Massnahmen gegen die Gruppierung «Al-Qaïda» und verwandte Organisationen
+
+vom 7. November 2001 (Stand am 18. Dezember 2001)
+
+Der Schweizerische Bundesrat,
+
+gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: SR 101
+
+## Art. 1 Verbot der Gruppierung <a id="art-1"></a>
+
+<sup>1</sup> Die Gruppierung «Al-Qaïda» ist verboten.
+
+<sup>2</sup> Das Verbot bezieht sich auch auf Tarn- oder Nachfolgegruppierungen sowie Organisationen oder Gruppierungen, welche in Führung, Zielsetzung und Mitteln mit der «Al-Qaïda» übereinstimmen oder in ihrem Auftrag handeln.
+
+## Art. 2 Strafbestimmungen <a id="art-2"></a>
+
+<sup>1</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Artikel 1 verbotenen Gruppierung beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Gefängnis oder mit Busse bestraft.
+
+<sup>2</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 6 Ziffer 2 des Strafgesetzbuches[^art_2-1] ist anwendbar.
+
+[^art_2-1]: SR 311.0
+
+## Art. 3 Einziehung von Vermögenswerten <a id="art-3"></a>
+
+Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artikel 59 Ziffern 3 und 4, sind anwendbar.
+
+[^art_3-1]: SR 311.0
+
+## Art. 4 Mitteilung der Entscheide <a id="art-4"></a>
+
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit. Sicherheit der Eidgenossenschaft
+
+## Art. 5 Inkrafttreten und Geltungsdauer <a id="art-5"></a>
+
+Diese Verordnung tritt am 8. November 2001 in Kraft und gilt bis zum 31. Dezember 2003.
