@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [III F/2](III%20F-2%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht%20%282003%29.md) | Verordnung über die Schutzaufsicht |  | 2003-01-28 | 2003-01-28 |
 | [III F/3](III%20F-3%20Verordnung%20%C3%BCber%20das%20Kantonsgef%C3%A4ngnis%20%28Gef%C3%A4ngnisverordnung%29.md) | Verordnung über das Kantonsgefängnis vom 14. Mai 1996 | Gefängnisverordnung | 1997-07-01 | 1997-07-01 |
 | [III F/4](III%20F-4%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1976-07-01 | 1976-07-01 |
 | [III F/5](III%20F-5%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20%28Bew%C3%A4hrungshilfeverordnung%29.md) | Verordnung über die Bewährungshilfe | Bewährungshilfeverordnung | 1997-07-01 | 1997-07-01 |
