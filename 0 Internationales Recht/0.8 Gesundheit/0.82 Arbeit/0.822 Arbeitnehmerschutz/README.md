@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [0.822.724.1](0.822.724.1%20%C3%9Cbereinkommen%20Nr.%20141%20%C3%BCber%20die%20Verb%C3%A4nde%20l%C3%A4ndlicher%20Arbeitskr%C3%A4fte%20und%20ihre%20Rolle%E2%80%A6%20%281975%29.md) | Übereinkommen Nr. 141 vom 23. Juni 1975 über die Verbände ländlicher Arbeitskräfte und ihre Rolle in der wirtschaftlichen und sozialen Entwicklung |  | 1978-05-23 | 2004-11-30 ([AS 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
 | [0.822.724.2](0.822.724.2%20%C3%9Cbereinkommen%20Nr.%20142%20%C3%BCber%20die%20Berufsberatung%20und%20die%20Berufsbildung%20im%20Rahmen%20der%20Erschliessung%E2%80%A6%20%281975%29.md) | Übereinkommen Nr. 142 vom 23. Juni 1975 über die Berufsberatung und die Berufsbildung im Rahmen der Erschliessung des Arbeitskräftepotentials |  | 1978-05-23 | 2004-12-09 ([AS 2005 1771](https://fedlex.data.admin.ch/eli/oc/2005/289)) |
 | [0.822.724.4](0.822.724.4%20%C3%9Cbereinkommen%20Nr.%20144%20%C3%BCber%20dreigliedrige%20Beratungen%20zur%20F%C3%B6rderung%20der%20Durchf%C3%BChrung%E2%80%A6%20%281976%29.md) | Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen |  | 2001-06-28 | 2001-06-28 ([AS 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
+| [0.822.725.1](0.822.725.1%20%C3%9Cbereinkommen%20Nr.%20151%20%C3%BCber%20den%20Schutz%20des%20Vereinigungsrechtes%20und%20%C3%BCber%20Verfahren%20zur%20Festsetzung%E2%80%A6%20%281978%29.md) | Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst |  | 1982-03-03 | 2004-12-30 ([AS 2005 1775](https://fedlex.data.admin.ch/eli/oc/2005/291)) |
 | [0.822.725.22](0.822.725.22%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Arbeit%20des%20im%20internationalen%20Strassenverkehr%20besch%C3%A4ftigten%E2%80%A6%20%28AETR%29.md) | Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang) | AETR | 2000-10-04 | 2000-10-04 ([AS 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20%C3%9Cbereinkommen%20Nr.%20159%20%C3%BCber%20die%20berufliche%20Rehabilitation%20und%20die%20Besch%C3%A4ftigung%20der%20Behinderten%20%281983%29.md) | Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten |  | 1986-06-20 | 2002-04-09 ([AS 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
 | [0.822.726.2](0.822.726.2%20%C3%9Cbereinkommen%20Nr.%20162%20%C3%BCber%20Sicherheit%20bei%20der%20Verwendung%20von%20Asbest%20%281986%29.md) | Übereinkommen Nr. 162 vom 24. Juni 1986 über Sicherheit bei der Verwendung von Asbest |  | 1993-06-16 | 2004-11-12 ([AS 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
