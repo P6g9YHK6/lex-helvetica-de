@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 118](https://img.shields.io/badge/Erlasse-118-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [810](810%20Medizin%20und%20Menschenw%C3%BCrde/) | Medizin und Menschenwürde | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="810%20Medizin%20und%20Menschenw%C3%BCrde/810.1%20Fortpflanzungsmedizin%20und%20Gentechnologie%20im%20Humanbereich/">810.1</a> Fortpflanzungsmedizin und Gentechnologie im Humanbereich (3)</details> |
-| [811](811%20Medizinalberufe/) | Medizinalberufe | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Medizinalberufe/811.1%20Universit%C3%A4re%20Medizinalberufe/">811.1</a> Universitäre Medizinalberufe (19)</details> |
+| [811](811%20Medizinalberufe/) | Medizinalberufe | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Medizinalberufe/811.1%20Universit%C3%A4re%20Medizinalberufe/">811.1</a> Universitäre Medizinalberufe (18)</details> |
 | [812](812%20Heilmittel/) | Heilmittel | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Heilmittel/812.1%20Allgemeines/">812.1</a> Allgemeines. Betäubungsmittel (5)<br>📂 <a href="812%20Heilmittel/812.2%20Arzneimittel%20und%20Medizinprodukte/">812.2</a> Arzneimittel und Medizinprodukte (14)</details> |
 | [813](813%20Chemikalien/) | Chemikalien | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="813%20Chemikalien/813.01%20Giftverordnung%20%28GV%29.md">813.01</a> Giftverordnung vom 19. September 1983 (GV)<br>📄 <a href="813%20Chemikalien/813.016.5%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md">813.016.5</a> Verordnung vom 2. Februar 2000 über die Gute Laborpraxis (GLPV)</details> |
 | [814](814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>39 Erlasse, Inhalt anzeigen</summary>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.0%20Im%20Allgemeinen/">814.0</a> Im Allgemeinen (10)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.1%20Schutz%20des%20Bodens/">814.1</a> Schutz des Bodens (1)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.2%20Gew%C3%A4sserschutz/">814.2</a> Gewässerschutz (3)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.3%20Lufthygiene/">814.3</a> Lufthygiene (1)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.4%20L%C3%A4rmbek%C3%A4mpfung/">814.4</a> Lärmbekämpfung (1)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.5%20Strahlenschutz/">814.5</a> Strahlenschutz (10)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.6%20Abf%C3%A4lle/">814.6</a> Abfälle (7)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.7%20Schutz%20vor%20nichtionisierender%20Strahlung%20und%20Schall/">814.7</a> Schutz vor nichtionisierender Strahlung und Schall (1)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.9%20Gentechnologie%20im%20Ausserhumanbereich/">814.9</a> Gentechnologie im Ausserhumanbereich (5)</details> |
