@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
+| [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.725](0.946.297.725%20Handels%C3%BCbereinkunft%20mit%20Estland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 14. Oktober 1925 zwischen der Schweiz und Estland (mit Schlussprotokoll) |  | 1926-05-31 | 1926-05-31 ([AS 42 256](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
