@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII C](VII%20C/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C/1%20Strassen/">VII C/1</a> Strassen (2)<br>📂 <a href="VII%20C/2%20Gasversorgung/">VII C/2</a> Gasversorgung (2)</details> |
+| [VII C](VII%20C/) | Erlasse ohne SR-Nummer | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C/1%20Strassen/">VII C/1</a> Strassen (3)<br>📂 <a href="VII%20C/2%20Gasversorgung/">VII C/2</a> Gasversorgung (2)</details> |
