@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [817](817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/) | Lebensmittel und Gebrauchsgegenstände | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md">817.451</a> Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung</details> |
 | [818](818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="818%20Krankheitsbek%C3%A4mpfung/818.2%20Rheumatische%20Krankheiten/">818.2</a> Rheumatische Krankheiten (1)</details> |
