@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
+| [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 1996-03-21 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 1996-01-01 |
+| [772.800](772.800%20Verordnung%20betreffend%20die%20Abgabe%20von%20Trinkwasser.md) | Verordnung betreffend die Abgabe von Trinkwasser |  | 1996-03-21 | 1996-03-21 |
 | [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 1995-01-01 |
