@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [748.216.1](748.216.1%20Verordnung%20des%20BAZL%20%C3%BCber%20die%20Kennzeichen%20der%20Luftfahrzeuge%20%28VKZ%29.md) | Verordnung des BAZL vom 6. September 1984 über die Kennzeichen der Luftfahrzeuge (VKZ) | VKZ | 1984-11-01 | 2000-11-01 ([AS 2000 2488](https://fedlex.data.admin.ch/eli/oc/2000/396)) |
 | [748.222.1](748.222.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20nicht%20europaweit%20geregelten%20oder%20vereinheitlichten%20Ausweise%E2%80%A6.md) | Verordnung des UVEK vom 25. März 1975 über die nicht europaweit geregelten oder vereinheitlichten Ausweise des Flugpersonals |  | 1975-05-01 | 2000-05-01 ([AS 2000 1435](https://fedlex.data.admin.ch/eli/oc/2000/225)) |
 | [748.222.2](748.222.2%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20JAR-FCL-Lizenzen%20zum%20F%C3%BChren%20von%20Flugzeugen%20und%20Hubschraubern%20%28VJAR-FCL%29.md) | Verordnung des UVEK vom 14. April 1999 über die JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern (VJAR-FCL) | VJAR-FCL | 1999-05-01 | 2000-01-01 ([AS 2000 23](https://fedlex.data.admin.ch/eli/oc/2000/8)) |
+| [748.941](748.941%20Verordnung%20des%20UVEK%20%C3%BCber%20Luftfahrzeuge%20besonderer%20Kategorien%20%28VLK%29.md) | Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK) | VLK | 1995-01-01 | 2001-06-01 ([AS 2001 1392](https://fedlex.data.admin.ch/eli/oc/2001/195)) |
