@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
 | [217.9](217.9%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Interkantonalen%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Grossratsbeschluss über den Beitritt zum Interkantonalen Konkordat über universitäre Koordination |  | 2000-11-09 | 2000-11-09 |
+| [217.91](217.91%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2000-12-29 | 2000-12-29 |
