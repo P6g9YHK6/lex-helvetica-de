@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [VIII D/1](1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/VIII%20D/">VIII D</a>  (1)</details> |
+| [VIII D/3](3%20Milit%C3%A4rversicherung/) | Militärversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Milit%C3%A4rversicherung/VIII%20D-3-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Milit%C3%A4rversicherung.md">VIII D/3/1</a> Einführungsgesetz zum Bundesgesetz über die Militärversicherung</details> |
 | [VIII D/6](6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/) | Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Ausgesteuertenhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/VIII%20D-6-3%20Verordnung%20%C3%BCber%20die%20Arbeitslosenkasse%20des%20Kantons%20Glarus.md">VIII D/6/3</a> Verordnung über die Arbeitslosenkasse des Kantons Glarus</details> |
