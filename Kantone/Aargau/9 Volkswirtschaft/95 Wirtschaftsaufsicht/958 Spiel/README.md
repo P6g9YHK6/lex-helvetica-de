@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [958.100](958.100%20Gesetz%20%C3%BCber%20den%20Betrieb%20von%20Geschicklichkeitsspielautomaten%E2%80%A6%20%28Spielbetriebsgesetz%2C%20SpBG%29.md) | Gesetz über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe | Spielbetriebsgesetz, SpBG | 2000-09-24 | 2000-09-24 |
+| [958.100](958.100%20Gesetz%20%C3%BCber%20den%20Betrieb%20von%20Geschicklichkeitsspielautomaten%E2%80%A6%20%28Spielbetriebsgesetz%2C%20SpBG%29.md) | Gesetz über den Betrieb von Geschicklichkeitsspielautomaten und die Kursaalabgabe | Spielbetriebsgesetz, SpBG | 2000-09-24 | 2001-01-01 |
