@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [61](61%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzhaushalt/612.4%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Verwendung%20rechtskr%C3%A4ftig%20bewilligter%20Kredite.md">612.4</a> Beschluss des Kantonsrates über die Zuständigkeit zur Verwendung rechtskräftig bewilligter Kredite</details> |
 | [63](63%20Steuern/) | Steuern | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Steuern/631%20Staats-%20und%20Gemeindesteuern/">631</a> Staats- und Gemeindesteuern (3)<br>📂 <a href="63%20Steuern/632%20Erbschafts-%20und%20Schenkungssteuer/">632</a> Erbschafts- und Schenkungssteuer (1)</details> |
 | [69](69%20Salzregal/) | Salzregal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Salzregal/691%20Gesetz%20%C3%BCber%20das%20Salzregal%20und%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%E2%80%A6%20%28Salzgesetz%29.md">691</a> Gesetz über das Salzregal und über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über den Salzverkauf in der Schweiz</details> |
 | [671](671%20Konkordate/) | Konkordate | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="671%20Konkordate/671.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">671.1</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
