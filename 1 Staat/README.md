@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [12](12%20Sicherheit%20der%20Eidgenossenschaft/) | Sicherheit der Eidgenossenschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md">120.4</a> Verordnung vom 20. Januar 1999 über die Personensicherheitsprüfungen (PSPV)</details> |
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/142%20Migration/">142</a> Migration (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [15](15%20Grundrechte/) | Grundrechte | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Grundrechte/151%20Rechtsgleichheit/">151</a> Rechtsgleichheit (2)<br>📂 <a href="15%20Grundrechte/152%20Meinungs-%20und%20Informationsfreiheit/">152</a> Meinungs- und Informationsfreiheit (3)</details> |
-| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (17)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (3)</details> |
+| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (18)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (3)</details> |
