@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [143.61](143.61%20Dienstordnung%20des%20Kantonalen%20Laboratoriums.md) | Dienstordnung des Kantonalen Laboratoriums |  | 1989-07-01 | 1989-07-01 |
 | [143.71](143.71%20Dienstordnung%20des%20Vermessungs-%20und%20Meliorationsamtes.md) | Dienstordnung des Vermessungs- und Meliorationsamtes |  | 2002-05-01 | 2002-05-01 |
 | [143.77](143.77%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Inanspruchnahme%20des%20Fotoatlasses.md) | Verordnung über die Gebühren für die Inanspruchnahme des Fotoatlasses |  | 1992-06-01 | 1992-06-01 |
+| [143.81](143.81%20Verordnung%20%C3%BCber%20Arbeitssicherheit%20und%20Gesundheitsschutz.md) | Verordnung über Arbeitssicherheit und Gesundheitsschutz |  | 2003-01-01 | 2003-01-01 |
 | [143.951](143.951%20Vereinbarung%20zwischen%20dem%20Sanit%C3%A4tsdepartement%20des%20Kantons%20Basel-Stadt%20und%20der%20Sanit%C3%A4tsdirektion%E2%80%A6.md) | Vereinbarung zwischen dem Sanitätsdepartement des Kantons Basel-Stadt und der Sanitätsdirektion des Kantons Basel-Landschaft über die gemeinsame Bestellung der Fachkommission Psychologen |  | 1975-07-04 | 1975-07-04 |
