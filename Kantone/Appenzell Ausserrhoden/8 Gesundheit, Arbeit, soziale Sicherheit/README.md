@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Allgemeine%20Bestimmungen/">831</a> Allgemeine Bestimmungen (1)<br>📂 <a href="83%20Sozialversicherung/832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">832</a> Alters-, Hinterlassenen- und Invalidenversicherung (5)<br>📂 <a href="83%20Sozialversicherung/833%20Kranken-%20und%20Unfallversicherung/">833</a> Kranken- und Unfallversicherung (4)</details> |
 | [84](84%20Wohnungswesen/) | Wohnungswesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Wohnungswesen/841%20Sozialer%20Wohnungsbau/">841</a> Sozialer Wohnungsbau (3)</details> |
 | [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Allgemeine%20Bestimmungen/">851</a> Allgemeine Bestimmungen (1)<br>📂 <a href="85%20F%C3%BCrsorge/852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/">852</a> Heime und andere Fürsorgeeinrichtungen (1)</details> |
-| [86](86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/861%20Feuerverh%C3%BCtung/">861</a> Feuerverhütung (1)<br>📂 <a href="86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/862%20Versicherung/">862</a> Versicherung (2)</details> |
+| [86](86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/861%20Feuerverh%C3%BCtung/">861</a> Feuerverhütung (3)<br>📂 <a href="86%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/862%20Versicherung/">862</a> Versicherung (2)</details> |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [731.111](731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md) | Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen | StrV | 1973-02-26 | 1973-02-26 |
 | [731.111.1](731.111.1%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20an%20die%20Auslagen%E2%80%A6%20%28Strassenbeitragsverordnung%29.md) | Verordnung über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen | Strassenbeitragsverordnung | 1973-05-29 | 1973-05-29 |
 | [731.111.2](731.111.2%20Verzeichnis%20der%20Staatsstrassen.md) | Verzeichnis der Staatsstrassen |  | 1993-08-17 | 1993-08-17 |
+| [731.112](731.112%20Geb%C3%BChrentarif%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen.md) | Gebührentarif zum Gesetz vom 30. April 1972 über die Staatsstrassen |  | 1997-01-01 | 1997-01-01 |
