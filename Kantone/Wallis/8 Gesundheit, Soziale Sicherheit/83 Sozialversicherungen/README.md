@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.103](831.103%20Reglement%20betreffend%20die%20Ausgleichskasse%20des%20Kantons%20Wallis%20und%20die%20AHV-Zweigstellen.md) | Reglement betreffend die Ausgleichskasse des Kantons Wallis und die AHV-Zweigstellen |  | 2001-01-01 | 2001-01-01 |
 | [831.2](831.2%20Gesetz%20welches%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Invalidenversicherung%20regelt.md) | Gesetz welches die Anwendung des Bundesgesetzes über die Invalidenversicherung regelt |  | 1994-01-20 | 1994-01-20 |
 | [831.4](831.4%20Konkordat%20%C3%BCber%20die%20Schaffung%20und%20den%20Betrieb%20der%20Westschweizer%20BVG-%20und%20Stiftungsaufsichtsbeh%C3%B6rde.md) | Konkordat über die Schaffung und den Betrieb der Westschweizer BVG- und Stiftungsaufsichtsbehörde |  | 1988-11-14 | 1988-11-14 |
 | [832.1](832.1%20Gesetz%20%C3%BCber%20die%20Krankenversicherung.md) | Gesetz über die Krankenversicherung |  | 1996-01-01 | 1996-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
