@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [485](485%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1973-06-18 | 1973-06-18 |
 | [486.1](486.1%20Verordnung%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 1952-11-20 |
 | [486.11](486.11%20Verordnung%20betreffend%20die%20Verfahrensbestimmungen%20bei%20der%20Aufhebung%20der%20Sicherungsbeschlagnahme%E2%80%A6.md) | Verordnung betreffend die Verfahrensbestimmungen bei der Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1952-03-14 | 1952-03-14 |
+| [487.2](487.2%20Verordnung%20%C3%BCber%20das%20Wasserskifahren%20unterhalb%20Rheinfelden.md) | Verordnung über das Wasserskifahren unterhalb Rheinfelden |  | 1977-10-01 | 1977-10-01 |
