@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.975.241.8](0.975.241.8%20Abkommen%20mit%20der%20Ungarischen%20Volksrepublik%20%C3%BCber%20die%20gegenseitige%20F%C3%B6rderung%20und%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 5. Oktober 1988 zwischen der Schweizerischen Eidgenossenschaft und der Ungarischen Volksrepublik über die gegenseitige Förderung und den Schutz von Investitionen (mit Prot.) |  | 1989-05-16 | 1989-05-16 ([AS 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
+| [0.975.245.8](0.975.245.8%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281990%29.md) | Abkommen vom 11. Dezember 1990 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1991-11-21 | 1991-11-21 ([AS 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
 | [0.975.252.31](0.975.252.31%20Protokoll%20betreffend%20die%20Anwendung%20des%20Abkommens%20%C3%BCber%20den%20Handelsvertrag%2C%20den%20Investitionsschutz%E2%80%A6%20%281968%29.md) | Protokoll vom 11. Dezember 1968 betreffend die Anwendung des Abkommens vom  17. März 1964 über den Handelsvertrag, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Madagassischen Republik hinsichtlich der technischen Zusammenarbeit |  | 1971-06-30 | 1971-06-30 ([AS 1971 1197](https://fedlex.data.admin.ch/eli/oc/1971/1197_1197_1197)) |
 | [0.975.252.7](0.975.252.7%20Abkommen%20mit%20der%20Regierung%20von%20Malaysia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 1. März 1978 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Malaysia über die Förderung und den gegenseitigen Schutz von Investitionen (mit Briefwechsel) |  | 1978-06-09 | 1978-06-09 ([AS 1978 1183](https://fedlex.data.admin.ch/eli/oc/1978/1183_1183_1183)) |
 | [0.975.254.1](0.975.254.1%20Abkommen%20mit%20der%20Republik%20Mali%20betreffend%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281978%29.md) | Abkommen vom 8. März 1978 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali betreffend die Förderung und den gegenseitigen Schutz von Investitionen |  | 1978-12-08 | 1978-12-08 ([AS 1979 222](https://fedlex.data.admin.ch/eli/oc/1979/222_222_222)) |
