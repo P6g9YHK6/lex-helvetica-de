@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.22](935.22%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Innovation%20und%20Zusammenarbeit%20im%20Tourismus.md) | Bundesgesetz vom 10. Oktober 1997 über die Förderung von Innovation und Zusammenarbeit im Tourismus |  | 1998-02-01 | 2003-11-01 ([AS 2003 3747](https://fedlex.data.admin.ch/eli/oc/2003/534)) |
+| [935.221](935.221%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Innovation%20und%20Zusammenarbeit%20im%20Tourismus.md) | Verordnung vom 15. Oktober 2003 über die Förderung von Innovation und Zusammenarbeit im Tourismus |  | 2003-11-01 | 2003-11-01 ([AS 2003 3749](https://fedlex.data.admin.ch/eli/oc/2003/535)) |
