@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 134](https://img.shields.io/badge/Erlasse-134-A3261F)
+![Erlasse: 135](https://img.shields.io/badge/Erlasse-135-A3261F)
 
 ## Erlasse
 
@@ -57,6 +57,7 @@
 | [0.748.127.193.76](0.748.127.193.76%20Abkommen%20mit%20der%20Republik%20Guatemala%20%C3%BCber%20den%20regelm%C3%A4ssigen%20internationalen%20Luftverkehr%20%281974%29.md) | Abkommen vom 27. Februar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala über den regelmässigen internationalen Luftverkehr |  | 1975-04-08 | 1975-04-08 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Guinea%20%281963%29.md) | Abkommen vom 1. Februar 1963 über den Luftverkehr zwischen der Schweiz und Guinea |  | 1964-01-18 | 1964-01-18 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
 | [0.748.127.194.16](0.748.127.194.16%20Abkommen%20mit%20der%20Regierung%20von%20Hong%20Kong%20%C3%BCber%20den%20Luftlinienverkehr%20%281988%29.md) | Abkommen vom 26. Januar 1988 zwischen dem Schweizerischen Bundesrat und der Regierung von Hong Kong über den Luftlinienverkehr |  | 1993-02-01 | 2004-07-21 ([AS 2005 179](https://fedlex.data.admin.ch/eli/oc/2005/33)) |
+| [0.748.127.194.18](0.748.127.194.18%20Abkommen%20mit%20der%20Volksrepublik%20Ungarn%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281967%29.md) | Abkommen vom 19. Juli 1967 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Ungarn über den regelmässigen Luftverkehr |  | 1968-07-22 | 2004-09-30 ([AS 1968 1097](https://fedlex.data.admin.ch/eli/oc/1968/1097_1137_1053)) |
 | [0.748.127.194.23](0.748.127.194.23%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indien%20%C3%BCber%20den%20Luftlinienverkehr%20%282001%29.md) | Abkommen vom 2. Mai 2001 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über den Luftlinienverkehr (mit Anhang) |  | 2002-01-11 | 2002-01-11 ([AS 2005 59](https://fedlex.data.admin.ch/eli/oc/2005/13)) |
 | [0.748.127.194.32](0.748.127.194.32%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20K%C3%B6nigreich%20Irak%20%281952%29.md) | Abkommen vom 31. März 1952 über den Luftverkehr zwischen der Schweiz und dem Königreich Irak |  | 1956-06-30 | 1962-04-01 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.194.41](0.748.127.194.41%20Provisorische%20Vereinbarung%20mit%20Irland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 6. Mai 1948 zwischen der Schweiz und Irland betreffend Luftverkehrslinien |  | 1948-05-06 | 1957-11-07 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
