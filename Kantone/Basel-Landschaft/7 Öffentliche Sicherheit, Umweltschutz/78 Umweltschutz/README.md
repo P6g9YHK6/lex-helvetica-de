@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [783.51](783.51%20Vereinbarung%20%C3%BCber%20die%20Ableitung%20von%20Abw%C3%A4ssern%20aus%20den%20Gemeinden%20Hofstetten-Fl%C3%BCh%E2%80%A6.md) | Vereinbarung über die Ableitung von Abwässern aus den Gemeinden Hofstetten-Flüh, Metzerlen-Mariastein (nur Dorfteil Mariastein), Bättwil und Witterswil des Abwasserverbandes Leimental SO in die neue Abwasserreinigungsanlage Birsig in Therwil. |  | 1991-12-03 | 1991-12-03 |
 | [783.52](783.52%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Landschaft%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6%20%28SO%29.md) | Vertrag zwischen dem Kanton Basel-Landschaft, vertreten durch den Regierungsrat, und der Einwohnergemeinde Holderbank (SO), vertreten durch den Gemeinderat, über die gemeinsame Durchführung der Abwassersanierung für Langenbruck (BL) und Holderbank (SO) |  | 1977-10-17 | 1977-10-17 |
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
+| [784.9](784.9%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die Abfallbewirtschaftung |  | 1998-05-19 | 1998-05-19 |
 | [786.13](786.13%20Verordnung%20%C3%BCber%20die%20obligatorische%20Rauchgaskontrolle%20bei%20Industriefeuerungen.md) | Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen |  | 1992-01-01 | 1992-01-01 |
 | [786.131](786.131%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Industriefeuerungen.md) | Vereinbarung über die Kontrolle der Industriefeuerungen |  | 1988-02-24 | 1988-02-24 |
 | [786.14](786.14%20Verordnung%20%C3%BCber%20die%20Versch%C3%A4rfung%20von%20Emissionsbegrenzungen%20f%C3%BCr%20station%C3%A4re%20Anlagen%20%28VVESA%29.md) | Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen | VVESA | 1997-01-01 | 1997-01-01 |
