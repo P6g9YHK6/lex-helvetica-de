@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -46,5 +46,6 @@
 | [731.150.143](731.150.143%20Bebauungsplan%20143%20-%20Basel%20Dreirosen-Schulhaus%E2%80%A6%20%28BP%20143%29.md) | Bebauungsplan 143: Basel Dreirosen-Schulhaus (Anlage) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage | BP 143 | 1994-08-14 | 1994-08-14 |
 | [731.150.144](731.150.144%20Bebauungsplan%20144%20-%20Basel%20Coop%20Schweiz%E2%80%A6%20%28BP%20144%29.md) | Bebauungsplan 144: Basel Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse | BP 144 | 1995-01-29 | 1995-01-29 |
 | [731.150.150](731.150.150%20Bebauungsplan%20150%20-%20Basel%20Wettsteinallee-R%C3%BChrbergerstrasse%20%28BP%20150%29.md) | Bebauungsplan 150: Basel Wettsteinallee / Rührbergerstrasse | BP 150 | 1996-06-03 | 1996-06-03 |
+| [731.150.156](731.150.156%20Bebauungsplan%20156%20-%20Basel%20Steinentorstrasse-Klosterberg-altes%20Ganthaus%20%28BP%20156%29.md) | Bebauungsplan 156: Basel Steinentorstrasse / Klosterberg / altes Ganthaus | BP 156 | 1999-01-21 | 1999-01-21 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
