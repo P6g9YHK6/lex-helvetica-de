@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 141](https://img.shields.io/badge/Erlasse-141-A3261F)
+![Erlasse: 142](https://img.shields.io/badge/Erlasse-142-A3261F)
 
 ## Bereiche
 
@@ -30,5 +30,6 @@
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
 | [310b](310b%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Hochdorf.md) | Reglement über die Organisation des Amtsstatthalteramtes Hochdorf |  | 1999-01-01 | 1999-01-01 |
 | [310c](310c%20Reglement%20%C3%BCber%20die%20interne%20Organisation%20des%20kantonalen%20Untersuchungsrichteramtes.md) | Reglement über die interne Organisation des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
+| [400z](400z%20Beschluss%20%C3%BCber%20die%20Delegation%20von%20Aufgaben%20an%20das%20Erziehungs-%20und%20Kulturdepartement.md) | Beschluss über die Delegation von Aufgaben an das Erziehungs- und Kulturdepartement |  | 1999-07-01 | 1999-07-01 |
 | [401a](401a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20--%20401m.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen --> 401m |  | 1995-01-01 | 1995-01-01 |
 | [901a](901a%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Massnahmen%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete%E2%80%A6.md) | Dekret über die Finanzierung der Massnahmen zugunsten wirtschaftlicher Erneuerungsgebiete des Kantons Luzern |  | 1998-10-01 | 1998-10-01 |
