@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 20 | 1632 | 22 |
+| 21 | 1632 | 23 |
 
 ## Lizenz und Haftung
 
@@ -106,4 +106,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a> Aargau (1)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a> Basel-Landschaft (1)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a> Basel-Stadt (1)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a> Freiburg (2)<br>📂 <a href="Kantone/Glarus/">Glarus</a> Glarus (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a> Nidwalden (2)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a> Schwyz (1)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a> Solothurn (6)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a> Thurgau (1)<br>📂 <a href="Kantone/Wallis/">Wallis</a> Wallis (1)<br>📂 <a href="Kantone/Zug/">Zug</a> Zug (1)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (1)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a> Aargau (1)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a> Basel-Landschaft (1)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a> Basel-Stadt (1)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a> Freiburg (2)<br>📂 <a href="Kantone/Glarus/">Glarus</a> Glarus (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a> Nidwalden (2)<br>📂 <a href="Kantone/Obwalden/">Obwalden</a> Obwalden (1)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a> Schwyz (1)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a> Solothurn (6)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a> Thurgau (1)<br>📂 <a href="Kantone/Wallis/">Wallis</a> Wallis (1)<br>📂 <a href="Kantone/Zug/">Zug</a> Zug (1)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (1)</details> |
