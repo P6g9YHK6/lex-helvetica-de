@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,6 @@
 | [0.353.936.77](0.353.936.77%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281937%29.md) | Notenaustausch vom 15. Februar/16. März 1937 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf Sansibar und die Salomon-Inseln |  | 1937-03-16 | 1937-03-16 ([AS 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
 | [0.353.962.3](0.353.962.3%20Notenaustausch-28.%20November%201955%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%E2%80%A6%20%281955%29.md) | Notenaustausch vom 11. Dezember 1954/28. November 1955 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Pakistan |  | 1955-11-28 | 1955-11-28 ([AS 1955 1146](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.2](0.353.963.2%20Auslieferungsvertrag%20mit%20der%20Republik%20Paraguay%20%281906%29.md) | Auslieferungsvertrag vom 30. Juni 1906 zwischen der Schweiz und der Republik Paraguay |  | 1907-10-26 | 1907-10-26 ([AS 23 751](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
+| [0.353.973.2](0.353.973.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281967%29.md) | Notenwechsel vom 25. August/28. September 1967 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Tansania |  | 1963-12-09 | 1963-12-09 ([AS 1968 163](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Auslieferungsvertrag%20mit%20der%20Republik%20Uruguay%20%281923%29.md) | Auslieferungsvertrag vom 27. Februar 1923 zwischen der Schweiz und der Republik Uruguay |  | 1927-07-15 | 1927-07-15 ([AS 43 127](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Auslieferungsvertrag%20mit%20Serbien%20%28mit%20schweizerischer%20Note%29.md) | Auslieferungsvertrag vom 28. November 1887 zwischen der Schweiz und Serbien (mit schweizerischer Note) |  | 1888-07-05 | 1888-07-05 ([AS 10 677](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
