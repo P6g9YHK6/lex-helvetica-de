@@ -1,0 +1,11 @@
+# 📂 FR 634.2: Verrechnungssteuer
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [634.2.11](634.2.11%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 2001-04-25 | 2001-04-25 ([FR BL/AGS 2001 f 29 / d 29](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9505/pdf_file)) |
