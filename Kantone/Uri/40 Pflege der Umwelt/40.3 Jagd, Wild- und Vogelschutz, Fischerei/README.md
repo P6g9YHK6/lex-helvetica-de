@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [40.31](40.31%20Jagd%2C%20Wild-%20und%20Vogelschutz/) | Jagd, Wild- und Vogelschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.31%20Jagd%2C%20Wild-%20und%20Vogelschutz/40.3154%20Reglement%20%C3%BCber%20die%20Kontrolle%20und%20das%20Einschiessen%20von%20Jagdwaffen.md">40.3154</a> Reglement über die Kontrolle und das Einschiessen von Jagdwaffen<br>📄 <a href="40.31%20Jagd%2C%20Wild-%20und%20Vogelschutz/40.3156%20Reglement%20%C3%BCber%20die%20Hege%20%28Hegereglement%29.md">40.3156</a> Reglement über die Hege</details> |
-| [40.32](40.32%20Fischerei/) | Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.32%20Fischerei/40.3217%20Reglement%20%C3%BCber%20die%20Fischerei%20im%20Urnersee.md">40.3217</a> Reglement über die Fischerei im Urnersee<br>📄 <a href="40.32%20Fischerei/40.3231%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md">40.3231</a> Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee<br>📄 <a href="40.32%20Fischerei/40.3235%20Vertrag%20zwischen%20den%20Kantonen%20Uri%20und%20Glarus%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Staubecken%E2%80%A6.md">40.3235</a> Vertrag zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem Urnerboden</details> |
+| [40.32](40.32%20Fischerei/) | Fischerei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.32%20Fischerei/40.3211%20Verordnung%20%C3%BCber%20die%20Fischerei.md">40.3211</a> Verordnung über die Fischerei<br>📄 <a href="40.32%20Fischerei/40.3217%20Reglement%20%C3%BCber%20die%20Fischerei%20im%20Urnersee.md">40.3217</a> Reglement über die Fischerei im Urnersee<br>📄 <a href="40.32%20Fischerei/40.3231%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md">40.3231</a> Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee<br>📄 <a href="40.32%20Fischerei/40.3235%20Vertrag%20zwischen%20den%20Kantonen%20Uri%20und%20Glarus%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Staubecken%E2%80%A6.md">40.3235</a> Vertrag zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerkes auf dem Urnerboden</details> |
