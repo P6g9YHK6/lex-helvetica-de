@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.17](910.17%20Verordnung%20%C3%BCber%20Fl%C3%A4chen-%20und%20Verarbeitungsbeitr%C3%A4ge%20im%20Ackerbau%20%28Ackerbaubeitragsverordnung%2C%20ABBV%29.md) | Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV) | ABBV | 1999-01-01 | 1999-01-01 ([AS 1999 1698](https://fedlex.data.admin.ch/eli/oc/1999/259)) |
+| [910.181](910.181%20Verordnung%20des%20WBF%20%C3%BCber%20die%20biologische%20Landwirtschaft.md) | Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft |  | 1998-01-01 | 1999-07-01 ([AS 1999 2132](https://fedlex.data.admin.ch/eli/oc/1999/332)) |
