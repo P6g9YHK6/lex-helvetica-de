@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [411.131](411.131%20Verordnung%20%C3%BCber%20den%20Urlaub%20von%20Lehrkr%C3%A4ften%20an%20%C3%B6ffentlichen%20Schulen%20%28Urlaubsverordnung%29.md) | Verordnung über den Urlaub von Lehrkräften an öffentlichen Schulen | Urlaubsverordnung | 2005-01-01 | 2005-01-01 |
+| [411.200](411.200%20Gesetz%20%C3%BCber%20die%20Anstellung%20von%20Lehrpersonen%20%28GAL%29.md) | Gesetz über die Anstellung von Lehrpersonen | GAL | 2005-01-01 | 2005-01-01 |
+| [411.213](411.213%20Verordnung%20%C3%BCber%20die%20f%C3%BCr%20den%20Lehrberuf%20erforderliche%20Berufsaus%C3%BCbungsbewilligung%20und%20Qualifikation%20%28VBAB%29.md) | Verordnung über die für den Lehrberuf erforderliche Berufsausübungsbewilligung und Qualifikation | VBAB | 2005-01-01 | 2005-01-01 |
 | [411.351](411.351%20Verordnung%20%C3%BCber%20das%20F%C3%BChren%20des%20Professorentitels%20an%20der%20Fachhochschule%20Aargau%20Nordwestschweiz.md) | Verordnung über das Führen des Professorentitels an der Fachhochschule Aargau Nordwestschweiz |  | 2004-01-01 | 2004-01-01 |
 | [411.711](411.711%20Verordnung%20%C3%BCber%20die%20Entlastung%20und%20Entsch%C3%A4digung%20der%20Erziehungsr%C3%A4te.md) | Verordnung über die Entlastung und Entschädigung der Erziehungsräte |  | 1987-01-01 | 1987-01-01 |
 | [411.731](411.731%20Verordnung%20%C3%BCber%20die%20Mittel%20der%20Schulr%C3%A4te%20der%20Bezirke%20und%20die%20Entsch%C3%A4digung%20deren%20Mitglieder.md) | Verordnung über die Mittel der Schulräte der Bezirke und die Entschädigung deren Mitglieder |  | 2004-01-01 | 2004-01-01 |
