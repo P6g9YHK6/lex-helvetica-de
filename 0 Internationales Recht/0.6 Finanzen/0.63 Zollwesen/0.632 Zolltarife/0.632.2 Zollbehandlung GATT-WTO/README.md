@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.632.231.43](0.632.231.43%20%C3%9Cbereinkommen%20%C3%BCber%20Einfuhrlizenzverfahren%20%281979%29.md) | Übereinkommen vom 12. April 1979 über Einfuhrlizenzverfahren |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20Erkl%C3%A4rung%20betreffend%20Handelsmassnahmen%20aus%20Zahlungsbilanzgr%C3%BCnden%20%281979%29.md) | Erklärung betreffend Handelsmassnahmen aus Zahlungsbilanzgründen |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.61](0.632.231.61%20Schutzmassnahmen%20zu%20Entwicklungszwecken%20%281979%29.md) | Schutzmassnahmen  zu Entwicklungszwecken |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.62](0.632.231.62%20Differenzierte%20und%20g%C3%BCnstigere%20Behandlung.%20Gegenseitigkeit%20und%20verst%C3%A4rkte%20Teilnahme%E2%80%A6%20%281979%29.md) | Differenzierte und günstigere Behandlung. Gegenseitigkeit und verstärkte Teilnahme der Entwicklungsländer |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.7](0.632.231.7%20Vereinbarung%20%C3%BCber%20Notifizierungen%2C%20Konsultationen%2C%20Streitbeilegung%20und%20%C3%9Cberwachung%20%281979%29.md) | Vereinbarung über Notifizierungen, Konsultationen, Streitbeilegung und Überwachung (mit Anhang) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
