@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [834.800](834.800%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Verordnung zum Bundesgesetz über die Unfallversicherung (UVG) |  | 2003-06-08 | 2003-06-08 |
+| [834.800](834.800%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Verordnung zum Bundesgesetz über die Unfallversicherung (UVG) |  | 2003-06-08 | 2004-01-01 |
