@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [738.1](738.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte |  | 1973-04-18 | 1973-04-18 |
+| [738.1](738.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte |  | 1973-04-18 | 1973-06-18 |
 | [738.2](738.2%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md) | Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte |  | 1973-04-18 | 1973-04-18 |
