@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.975.212.3](0.975.212.3%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 22. September 1992 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-04-30 | 1993-04-30 ([AS 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Abkommen%20mit%20der%20Republik%20Argentinien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 12. April 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-11-06 | 1992-11-06 ([AS 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
+| [0.975.221.4](0.975.221.4%20Abkommen%20mit%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Bulgarien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-10-26 | 1993-10-26 ([AS 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.223.4](0.975.223.4%20Abkommen%20mit%20der%20Republik%20Kapverden%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kapverden über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-05-06 | 1992-05-06 ([AS 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.233.4](0.975.233.4%20Abkommen%20mit%20der%20Republik%20Estland%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 21. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-08-18 | 1993-08-18 ([AS 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
 | [0.975.236.3](0.975.236.3%20Abkommen%20mit%20der%20Republik%20Ghana%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 8. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ghana über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-06-16 | 1993-06-16 ([AS 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
