@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.11](211.11%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28GebV%20OG%29.md) | Verordnung über die Gerichtsgebühren | GebV OG | 1994-03-01 | 1994-03-01 |
 | [211.111](211.111%20Verordnung%20des%20Obergerichts%20betreffend%20Vorladungs-%2C%20Zustellungs-%20und%20Schreibgeb%C3%BChren.md) | Verordnung des Obergerichts betreffend Vorladungs-, Zustellungs- und Schreibgebühren |  | 1993-05-15 | 1993-05-15 |
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
 | [211.251](211.251%20Reglement%20der%20Verwaltungskommission%20des%20Obergerichts%20%C3%BCber%20die%20Wahl%20der%20Mitglieder%E2%80%A6.md) | Reglement der Verwaltungskommission des Obergerichts über die Wahl der Mitglieder und Ersatzmitglieder der Personalausschüsse |  | 1980-01-01 | 1980-01-01 |
