@@ -4,42 +4,16 @@ nr: "992"
 title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien"
 short: "IKV 2020"
 link: "https://srl.lu.ch/app/de/texts_of_law/992"
-version_date: "1984-03-12"
+version_date: "1984-03-13"
 type: "Interkantonale Vereinbarung"
 adopted: "2019-05-20"
 in_force_since: "1984-03-12"
 source_format: "pdf"
 ---
 
-# SRL- 992 Nummer
+## Nr. 992 Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien 
 
-## Titel Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien
-
-## Abkürzung
-
-## Datum 25. Juni 1937
-
-## Inkrafttreten 2. August 1937
-
-## Diese Vereinbarung wurde weder im Kantonsblatt noch in der Gesetzessammlung Fundstelle publiziert 
-
-## Tabelle (16KB) Änderungen
-
-## Rechtstext HTML PDF (77KB)
-
-Tabelle der Änderungen der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien vom 25. Juni 1937
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Änderung | 3. 2. 84 | — | — | Art. 8 | geändert |
-
-## SRL Nr. 992
-
-## Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien 
-
-## vom 25. Juni 1937*
+## vom 25. Juni 1937* (Stand 13. März 1984)
 
 ### Art. 1 <a id="art-1"></a>
 
