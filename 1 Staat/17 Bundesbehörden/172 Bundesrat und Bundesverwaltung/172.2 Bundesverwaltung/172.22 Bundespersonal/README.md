@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2000-08-01 ([AS 2000 1853](https://fedlex.data.admin.ch/eli/oc/2000/284)) |
+| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2001-02-01 ([AS 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
 | [172.221.101](172.221.101%20Beamtenordnung%20%281%29%20%28BO%201%29.md) | Beamtenordnung (1) vom 10. November 1959 (BO 1) | BO 1 | 1959-12-01 | 2001-01-01 ([AS 1973 133](https://fedlex.data.admin.ch/eli/oc/1973/133_133_135)) |
 | [172.221.102.1](172.221.102.1%20Beamtenordnung%20%282%29%20%28BO%202%29.md) | Beamtenordnung (2) vom 15. März 1993 (BO 2) | BO 2 | 1993-04-01 | 2001-01-01 ([AS 2000 2954](https://fedlex.data.admin.ch/eli/oc/2000/526)) |
 | [172.221.103](172.221.103%20Beamtenordnung%20%283%29%20%28BO%203%29.md) | Beamtenordnung (3) vom 29. Dezember 1964 (BO 3) | BO 3 | 1965-04-01 | 2001-01-01 ([AS 2000 2955](https://fedlex.data.admin.ch/eli/oc/2000/527)) |
