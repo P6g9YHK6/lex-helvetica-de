@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [817.1](817.1%20Kantonales%20Spital/) | Kantonales Spital | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817.1%20Kantonales%20Spital/817.11%20Spitalgesetz%20%28SpiG%29.md">817.11</a> Spitalgesetz</details> |
-| [817.4](817.4%20Vereinbarungen%20mit%20Stiftungen/) | Vereinbarungen mit Stiftungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.411%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20B%C3%BCrgerspital%20Solothurn%20sowie%E2%80%A6.md">817.411</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung Bürgerspital Solothurn sowie der Stiftung Henriettenheim des Bürgerspitals Solothurn<br>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.421%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20Spitalfonds%20Grenchen.md">817.421</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung Spitalfonds Grenchen</details> |
+| [817.4](817.4%20Vereinbarungen%20mit%20Stiftungen/) | Vereinbarungen mit Stiftungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.411%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20B%C3%BCrgerspital%20Solothurn%20sowie%E2%80%A6.md">817.411</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung Bürgerspital Solothurn sowie der Stiftung Henriettenheim des Bürgerspitals Solothurn<br>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.421%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20Spitalfonds%20Grenchen.md">817.421</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung Spitalfonds Grenchen<br>📄 <a href="817.4%20Vereinbarungen%20mit%20Stiftungen/817.441%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Stiftung%20%C2%ABBezirksspital%20Thierstein%20und%20Altersheim%E2%80%A6.md">817.441</a> Vereinbarung zwischen dem Kanton Solothurn und der Stiftung «Bezirksspital Thierstein und Altersheim Dorneck-Thierstein» in Breitenbach</details> |
 
 ## Erlasse
 
