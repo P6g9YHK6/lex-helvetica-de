@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [500](500%20Sicherheit/) | Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="500%20Sicherheit/522%20Vollziehungsverordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20mit%20Wein.md">522</a> Vollziehungsverordnung über die Ausübung des Handels mit Wein<br>📄 <a href="500%20Sicherheit/552%20Verordnung%20%C3%BCber%20die%20kantonale%20Rechtspflege%20in%20Milit%C3%A4rversicherungssachen.md">552</a> Verordnung über die kantonale Rechtspflege in Militärversicherungssachen<br>📄 <a href="500%20Sicherheit/561%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20bez%C3%BCglich%E2%80%A6.md">561</a> Übereinkommen zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. bezüglich des Scheibenstandes der Gemeinde Bühler</details> |
 | [600](600%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="600%20Finanzen/648%20Erbschafts-%20und%20Verm%C3%A4chtnissteuer/">648</a> Erbschafts- und Vermächtnissteuer (1)<br>📂 <a href="600%20Finanzen/655%20Gemeinn%C3%BCtzige%20juristische%20Personen/">655</a> Gemeinnützige juristische Personen (1)<br>📂 <a href="600%20Finanzen/671%20Steuerabkommen/">671</a> Steuerabkommen (2)</details> |
 | [800](800%20Gesundheit/) | Gesundheit - Umwelt - Arbeit - Soziale Sicherheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="800%20Gesundheit/822%20Arbeit/">822</a> Arbeit (5)</details> |
-| [900](900%20Wirtschaft/) | Wirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="900%20Wirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="900%20Wirtschaft/935%20Dienstleistungen/">935</a> Dienstleistungen (3)<br>📂 <a href="900%20Wirtschaft/941%20Sprengstoffe%20und%20Eichwesen/">941</a> Sprengstoffe und Eichwesen (1)</details> |
+| [900](900%20Wirtschaft/) | Wirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="900%20Wirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="900%20Wirtschaft/922%20Jagd/">922</a> Jagd (1)<br>📂 <a href="900%20Wirtschaft/935%20Dienstleistungen/">935</a> Dienstleistungen (3)<br>📂 <a href="900%20Wirtschaft/941%20Sprengstoffe%20und%20Eichwesen/">941</a> Sprengstoffe und Eichwesen (1)</details> |
