@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule und die Vorschulstufe | Volksschulgesetz | 2000-10-01 | 2000-10-01 |
+| [412.111](412.111%20Verordnung%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulverordnung%29.md) | Verordnung über die Volksschule und die Vorschulstufe | Volksschulverordnung | 2005-01-01 | 2005-01-01 |
 | [412.12](412.12%20Verordnung%20%C3%BCber%20den%20%C3%9Cbertritt%20in%20die%20Oberstufe%20der%20Volksschule%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung über den Übertritt in die Oberstufe der Volksschule | Übertrittsverordnung | 2004-12-01 | 2004-12-01 |
 | [412.121.2](412.121.2%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Unterrichts%20und%20die%20Stundenpl%C3%A4ne%20%28Stundenplanreglement%29.md) | Reglement über die Organisation des Unterrichts und die Stundenpläne | Stundenplanreglement | 1998-01-01 | 1998-01-01 |
 | [412.121.3](412.121.3%20Reglement%20%C3%BCber%20das%20Promotionsverfahren%20an%20der%20Primarschule%20%28Promotionsreglement%29.md) | Reglement über das Promotionsverfahren an der Primarschule | Promotionsreglement | 1998-08-01 | 1998-08-01 |
