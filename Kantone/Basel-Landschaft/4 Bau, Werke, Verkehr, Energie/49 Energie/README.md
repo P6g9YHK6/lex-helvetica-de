@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [490.10](490.10%20Verordnung%20%C3%BCber%20F%C3%B6rderungsbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnFV%20BL%29.md) | Verordnung über Förderungsbeiträge nach dem Energiegesetz | EnFV BL | 2002-01-01 | 2002-01-01 |
 | [490.13](490.13%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Bewilligungen%20nach%20dem%20Energiegesetz.md) | Verordnung über die Gebühren für Bewilligungen nach dem Energiegesetz |  | 1997-01-01 | 1997-01-01 |
 | [493](493%20Verleihung%20f%C3%BCr%20die%20Errichtung%20einer%20Wasserkraftanlage%20im%20Rhein%20bei%20Birsfelden.md) | Verleihung für die Errichtung einer Wasserkraftanlage im Rhein bei Birsfelden |  | 1951-01-01 | 1951-01-01 |
 | [493.1](493.1%20Verleihung%20f%C3%BCr%20die%20Erweiterung%20der%20Wassernutzung%20des%20Rheins%20beim%20Kraftwerk%20Birsfelden.md) | Verleihung für die Erweiterung der Wassernutzung des Rheins beim Kraftwerk Birsfelden |  | 1963-05-15 | 1963-05-15 |
