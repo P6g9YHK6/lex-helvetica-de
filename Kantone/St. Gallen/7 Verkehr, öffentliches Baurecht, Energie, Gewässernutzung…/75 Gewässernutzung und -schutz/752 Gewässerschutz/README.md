@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [752.515](752.515%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Abwasserverband%20Thurau.md) | Interkantonale Vereinbarung über den Abwasserverband Thurau |  | 1970-06-15 | 1970-06-15 |
 | [752.516](752.516%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20zentralen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal |  | 1970-09-21 | 1970-09-21 |
 | [752.517](752.517%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20zentralen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Oberes Murgtal |  | 1971-02-16 | 1971-02-16 |
+| [752.518](752.518%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20zentralen%20Abwasserreinigungsanlage%20Rosenbergsau.md) | Vereinbarung über Bau und Betrieb der zentralen Abwasserreinigungsanlage Rosenbergsau |  | 1977-02-17 | 1977-02-17 |
