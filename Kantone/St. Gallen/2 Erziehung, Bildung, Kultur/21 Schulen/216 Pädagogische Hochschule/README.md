@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [216.1](216.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Rorschach.md) | Gesetz über die Pädagogische Hochschule Rorschach |  | 2003-05-01 | 2003-05-01 |
+| [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Personalverordnung der Pädagogischen Hochschule St.Gallen |  | 2003-08-01 | 2003-08-01 |
 | [216.12](216.12%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Bewerberinnen%20und%20Bewerbern%20ohne%20eine%20gymnasiale%20Maturit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studium an der Pädagogischen Hochschule St.Gallen |  | 2002-08-01 | 2002-08-01 |
 | [216.13](216.13%20Geb%C3%BChrentarif%20der%20P%C3%A4dagogischen%20Hochschule%20St.Gallen.md) | Gebührentarif der Pädagogischen Hochschule St.Gallen |  | 2003-05-01 | 2003-05-01 |
 | [216.531](216.531%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Erneuerung%20der%20Liegenschaft%20Stella%20Maris%20in%20Rorschach.md) | Grossratsbeschluss über Erwerb, Umbau und Erneuerung der Liegenschaft Stella Maris in Rorschach |  | 2000-05-22 | 2000-05-22 |
