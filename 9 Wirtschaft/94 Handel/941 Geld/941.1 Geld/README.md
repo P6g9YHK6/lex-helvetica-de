@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [941.10](941.10%20Bundesgesetz%20%C3%BCber%20die%20W%C3%A4hrung%20und%20die%20Zahlungsmittel%20%28WZG%29.md) | Bundesgesetz vom 22. Dezember 1999 über die Währung und die Zahlungsmittel (WZG) | WZG | 2000-05-01 | 2000-05-01 ([AS 2000 1144](https://fedlex.data.admin.ch/eli/oc/2000/186)) |
 | [941.101](941.101%20M%C3%BCnzverordnung%20%28M%C3%BCnzV%29.md) | Münzverordnung vom 12. April 2000 (MünzV) | MünzV | 2000-05-01 | 2000-05-01 ([AS 2000 1203](https://fedlex.data.admin.ch/eli/oc/2000/194)) |
+| [941.102](941.102%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Gewinns%20aus%20dem%20Verkauf%20numismatischer%E2%80%A6%20%28Pr%C3%A4gegewinnverordnung%29.md) | Verordnung vom 16. März 2001 über die Verwendung des Gewinns aus dem Verkauf numismatischer Produkte der «swissmint» (Prägegewinnverordnung) |  | 2001-04-01 | 2001-04-01 ([AS 2001 1026](https://fedlex.data.admin.ch/eli/oc/2001/149)) |
 | [941.15](941.15%20Bundesbeschluss%20%C3%BCber%20den%20Beitritt%20zu%20den%20Allgemeinen%20Kreditvereinbarungen%20des%20Internationalen%E2%80%A6.md) | Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 1983-12-14 | 1983-12-14 ([AS 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
