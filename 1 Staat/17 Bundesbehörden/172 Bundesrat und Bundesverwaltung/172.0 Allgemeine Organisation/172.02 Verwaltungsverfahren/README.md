@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.021](172.021%20Bundesgesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20%28Verwaltungsverfahrensgesetz%2C%20VwVG%29.md) | Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG) | VwVG | 1969-10-01 | 2001-02-01 ([AS 2001 118](https://fedlex.data.admin.ch/eli/oc/2001/22)) |
+| [172.021](172.021%20Bundesgesetz%20%C3%BCber%20das%20Verwaltungsverfahren%20%28Verwaltungsverfahrensgesetz%2C%20VwVG%29.md) | Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz, VwVG) | VwVG | 1969-10-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
