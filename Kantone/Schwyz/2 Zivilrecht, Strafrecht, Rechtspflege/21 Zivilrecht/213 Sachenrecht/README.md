@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [213.300](213.300%20Gesetz%20%C3%BCber%20den%20Zinsfuss%20und%20%C3%BCber%20die%20Abl%C3%B6sung%20von%20Grundpfandschulden%20alten%20Rechts.md) | Gesetz über den Zinsfuss und über die Ablösung von Grundpfandschulden alten Rechts |  | 1967-04-23 | 1967-04-23 |
+| [213.310](213.310%20Verordnung%20%C3%BCber%20die%20Abl%C3%B6sung%20von%20Grunddienstbarkeiten%20alten%20Rechts.md) | Verordnung über die Ablösung von Grunddienstbarkeiten alten Rechts |  | 1978-09-14 | 1978-09-14 |
 | [213.400](213.400%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuchs.md) | Gesetz über die Einführung des eidgenössischen Grundbuchs |  | 1955-08-21 | 1955-08-21 |
+| [213.410](213.410%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%2C%20die%20Anlage%20und%20F%C3%BChrung%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Verordnung über die Bereinigung der dinglichen Rechte, die Anlage und Führung des eidgenössischen Grundbuches |  | 1978-09-14 | 1978-09-14 |
 | [213.411](213.411%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Anlage%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Gebührentarif für die Bereinigung der dinglichen Rechte und die Anlage des eidgenössischen Grundbuches |  | 1975-01-31 | 1975-01-31 |
+| [213.420](213.420%20Verordnung%20%C3%BCber%20die%20Aufnahme%20der%20Grundst%C3%BCcke%20des%20Kantons%2C%20der%20Bezirke%20und%20der%20Gemeinden%20sowie%E2%80%A6.md) | Verordnung über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch |  | 1978-09-14 | 1978-09-14 |
