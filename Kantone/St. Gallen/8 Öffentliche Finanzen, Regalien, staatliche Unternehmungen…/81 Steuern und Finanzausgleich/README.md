@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [813](813%20Finanzausgleich/) | Finanzausgleich | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="813%20Finanzausgleich/813.1%20Finanzausgleichsgesetz%20%28FAG%29.md">813.1</a> Finanzausgleichsgesetz<br>📄 <a href="813%20Finanzausgleich/813.51%20Dekret%20%C3%BCber%20die%20Ausgleichsbeitr%C3%A4ge%20an%20die%20katholischen%20Kirchgemeinden%20%28Ausgleichsdekret%29.md">813.51</a> Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden<br>📄 <a href="813%20Finanzausgleich/813.52%20Reglement%20%C3%BCber%20den%20Finanzausgleich.md">813.52</a> Reglement über den Finanzausgleich</details> |
 | [814](814%20Grundst%C3%BCcksch%C3%A4tzung/) | Grundstückschätzung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="814%20Grundst%C3%BCcksch%C3%A4tzung/814.1%20Gesetz%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Grundst%C3%BCcksch%C3%A4tzung%20%28GGS%29.md">814.1</a> Gesetz über die Durchführung der Grundstückschätzung<br>📄 <a href="814%20Grundst%C3%BCcksch%C3%A4tzung/814.11%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Grundst%C3%BCcksch%C3%A4tzung%20%28VGS%29.md">814.11</a> Verordnung über die Durchführung der Grundstückschätzung</details> |
 | [815](815%20Bundessteuern/) | Bundessteuern | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="815%20Bundessteuern/815.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md">815.1</a> Verordnung zum Bundesgesetz über die direkte Bundessteuer<br>📄 <a href="815%20Bundessteuern/815.6%20Verordnung%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md">815.6</a> Verordnung über die pauschale Steueranrechnung</details> |
+| [816](816%20Kursaalabgabe/) | Kursaalabgabe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="816%20Kursaalabgabe/816.1%20Gesetz%20%C3%BCber%20die%20Kursaalabgabe.md">816.1</a> Gesetz über die Kursaalabgabe</details> |
