@@ -17,7 +17,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2004-02-01 |
+| [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 2004-08-31 |
 | [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 2004-02-01 |
 | [416.113](416.113%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung über die Berufsmaturität | Berufsmaturitätsverordnung | 2003-01-01 | 2003-01-01 |
 | [416.114](416.114%20Verordnung%20%C3%BCber%20den%20Aufbau%20und%20Betrieb%20von%20Erwachsenenbildungs-Zentren%20an%20den%20berufsbildenden%E2%80%A6.md) | Verordnung über den Aufbau und Betrieb von Erwachsenenbildungs-Zentren an den berufsbildenden Schulen |  | 2004-02-01 | 2004-02-01 |
