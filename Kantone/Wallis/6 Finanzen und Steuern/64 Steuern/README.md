@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [642.103](642.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Kommission%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Kommission für die Einschätzung der juristischen Personen und der kantonalen Steuerkommission für die natürlichen Personen |  | 1997-01-01 | 1997-01-01 |
 | [642.105](642.105%20Beschluss%20%C3%BCber%20die%20Pauschalsteuer.md) | Beschluss über die Pauschalsteuer |  | 1993-01-01 | 1993-01-01 |
 | [642.107](642.107%20Beschluss%20betreffend%20den%20vom%20Schuldner%20im%20Rahmen%20des%20Bezugsverfahrens%20zu%20tragenden%20Anteil%E2%80%A6.md) | Beschluss betreffend den vom Schuldner im Rahmen des Bezugsverfahrens zu tragenden Anteil an den Verwaltungskosten |  | 1991-07-12 | 1991-07-12 |
+| [642.108](642.108%20Verordnung%20%C3%BCber%20die%20Mitteilung%20des%20Grundst%C3%BCckerwerbs%20an%20die%20Steuerbeh%C3%B6rden.md) | Verordnung über die Mitteilung des Grundstückerwerbs an die Steuerbehörden |  | 2001-01-01 | 2001-01-01 |
 | [642.110](642.110%20Beschluss%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Privatliegenschaften%20und%20energiesparenden%E2%80%A6.md) | Beschluss über den Abzug der Kosten von Privatliegenschaften und energiesparenden und dem Umweltschutz dienenden Investitionen |  | 1997-01-01 | 1997-01-01 |
 | [643.1](643.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HG%29.md) | Gesetz über die Handänderungssteuer | HG | 1999-01-01 | 1999-01-01 |
 | [643.100](643.100%20Ausf%C3%BChrungsreglement%20zum%20Stempelgesetz.md) | Ausführungsreglement zum Stempelgesetz |  | 1987-01-01 | 1987-01-01 |
