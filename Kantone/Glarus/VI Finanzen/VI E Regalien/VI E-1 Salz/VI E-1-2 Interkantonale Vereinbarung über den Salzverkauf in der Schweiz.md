@@ -3,68 +3,81 @@ canton: "GL"
 nr: "VI E/1/2"
 title: "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.1.2"
-version_date: "1973-11-22"
+version_date: "1975-10-01"
 type: "Interkantonale Vereinbarung"
 adopted: "1973-11-22"
 in_force_since: "1973-11-22"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VI E/1/2
+# Interkantonale Vereinbarung über den Salzverkauf in der Schweiz
 
-## Interkantonale Vereinbarung über den Salzverkauf in der Schweiz
+Vom 22.11.1973 (Stand 01.10.1975)
 
-(Vom 22. November 1973)
+## Art. 1 Zweck <a id="art-1"></a>
 
-### Art. 1 Zweck <a id="art-1"></a>
+<sup>1</sup> Diese Vereinbarung bezweckt die Schaffung einer einheitlichen Salzverkaufsordnung auf dem Gebiet der Schweiz, unter Wahrung der kantonalen Salzregale.
 
-Diese Vereinbarung bezweckt die Schaffung einer einheitlichen Salzverkaufsordnung auf dem Gebiet der Schweiz, unter Wahrung der kantonalen Salzregale.
+## Art. 2 Salzregal <a id="art-2"></a>
 
-### Art. 2 Salzregal <a id="art-2"></a>
+<sup>1</sup> Das auf die kantonale Salzregale abgestützte Recht auf Einfuhr und Verkauf von Salz sowie Salzgemischen mit einem Gehalt von 30 Prozent oder mehr an Natriumchlorid und Sole wird im Auftrag der dieser Vereinbarung angeschlossenen Kantone durch die Vereinigten Schweizerischen Rheinsalinen, Aktiengesellschaft in Schweizerhalle, nachstehend «Rheinsalinen» genannt, ausgeübt.
 
-Das auf die kantonale Salzregale abgestützte Recht auf Einfuhr und Verkauf von Salz sowie Salzgemischen mit einem Gehalt von 30 Prozent oder mehr an Natriumchlorid und Sole wird im Auftrag der dieser Vereinbarung angeschlossenen Kantone durch die Vereinigten Schweizerischen Rheinsalinen, Aktiengesellschaft in Schweizerhalle, nachstehend «Rheinsalinen» genannt, ausgeübt.
+## Art. 3 Gebühren <a id="art-3"></a>
 
-### Art. 3 Gebühren <a id="art-3"></a>
+<sup>1</sup> Die Rheinsalinen erheben für Rechnung der dieser Vereinbarung angeschlossenen Kantone einheitliche, nach Salzarten abgestufte Regalgebühren.
 
-Die Rheinsalinen erheben für Rechnung der dieser Vereinbarung angeschlossenen Kantone einheitliche, nach Salzarten abgestufte Regalgebühren.
-
-### Art. 4 Preise <a id="art-4"></a>
+## Art. 4 Preise <a id="art-4"></a>
 
 <sup>1</sup> Die Lieferpreise der Rheinsalinen für die verschiedenen Salzarten sollen einheitlich gestaltet werden.
 
 <sup>2</sup> In den Lieferpreisen sind die Regalgebühren eingeschlossen.
 
-### Art. 5 Einnahmen <a id="art-5"></a>
+## Art. 5 Einnahmen <a id="art-5"></a>
 
-Die Regalgebühren werden durch die Rheinsalinen regelmässig nach einem Verteilungsschlüssel den Kantonen ausgerichtet.
+<sup>1</sup> Die Regalgebühren werden durch die Rheinsalinen regelmässig nach einem Verteilungsschlüssel den Kantonen ausgerichtet.
 
-## VI E/1/2
+## Art. 6 Organe <a id="art-6"></a>
 
-### Art. 6 Organe <a id="art-6"></a>
+<sup>1</sup> Die Organe dieser Vereinbarung sind:
 
-Die Organe dieser Vereinbarung sind: – der Verwaltungsrat, – die Geschäftsleitung, – die Kontrollstelle der Rheinsalinen.
+- a. der Verwaltungsrat,
+- b. die Geschäftsleitung,
+- c. die Kontrollstelle
 
-### Art. 7 Verwaltungsrat <a id="art-7"></a>
+## Art. 7 Verwaltungsrat <a id="art-7"></a>
 
 <sup>1</sup> Jeder Aktionärkanton hat Anspruch auf einen Vertreter im Verwaltungsrat der Rheinsalinen.
 
-<sup>2</sup> Hinsichtlich dieser Vereinbarung hat der Verwaltungsrat neben seinen in den Statuten festgelegten Befugnissen folgende Aufgaben: a. Bestimmung der Höhe der Regalgebühren und Festlegung des Verteilungsschlüssels; b. Genehmigung der Abrechnung über die Regalgebühren; c. Entschädigung der Organe dieser Vereinbarung sowie Vergütung der den Rheinsalinen entstandenen Vertriebs- und Verwaltungskosten; d. Aufsicht über die Einhaltung der Bestimmungen vorliegender Vereinbarung.
+<sup>2</sup> Hinsichtlich dieser Vereinbarung hat der Verwaltungsrat neben seinen in den Statuten festgelegten Befugnissen folgende Aufgaben:
+
+- a. Bestimmung der Höhe der Regalgebühren und Festlegung des Verteilungsschlüssels;
+- b. Genehmigung der Abrechnung über die Regalgebühren;
+- c. Entschädigung der Organe dieser Vereinbarung sowie Vergütung der den Rheinsalinen entstandenen Vertriebs- und Verwaltungskosten;
+- d. Aufsicht über die Einhaltung der Bestimmungen vorliegender Vereinbarung.
 
 <sup>3</sup> Bei Geschäften gemäss Absatz 2 Buchstaben a–d sind nur die Verwaltungsratsmitglieder stimmberechtigt, welche Vertreter der dieser Vereinbarung angeschlossenen Kantone sind.
 
-### Art. 8 Geschäftsleitung <a id="art-8"></a>
+## Art. 8 Geschäftsleitung <a id="art-8"></a>
 
 <sup>1</sup> Die Geschäftsleitung der Rheinsalinen übernimmt alle Aufgaben, die nicht einem andern Organ übertragen sind.
 
-<sup>2</sup> Es handelt sich namentlich um folgende Aufgaben: a. lückenlose Sicherstellung und Förderung des Vertriebes aller in der Schweiz hergestellten oder aus dem Ausland bezogenen Salzarten; b. Erhebung der festgelegten Lieferpreise unter Einschluss der Regalgebühr; c. Auszahlung der Regalgebühren an die Kantone; d. Aufrechterhaltung der gesetzlich vorgeschriebenen Salzvorräte für wirtschaftliche Kriegsvorsorge, gegebenenfalls unter Mitwirkung der Kantone; e. Zusammenarbeit mit den zuständigen kantonalen und eidgenössischen Instanzen; f. Teilnahme an den Sitzungen des Verwaltungsrates mit beratender Stimme.
+<sup>2</sup> Es handelt sich namentlich um folgende Aufgaben:
 
-## VI E/1/2
+- a. lückenlose Sicherstellung und Förderung des Vertriebes aller in der Schweiz hergestellten oder aus dem Ausland bezogenen Salzarten;
+- b. Erhebung der festgelegten Lieferpreise unter Einschluss der Regalgebühr;
+- c. Auszahlung der Regalgebühren an die Kantone;
+- d. Aufrechterhaltung der gesetzlich vorgeschriebenen Salzvorräte für wirtschaftliche Kriegsvorsorge, gegebenenfalls unter Mitwirkung der Kantone;
+- e. Zusammenarbeit mit den zuständigen kantonalen und eidgenössischen Instanzen;
+- f. Teilnahme an den Sitzungen des Verwaltungsrates mit beratender Stimme.
 
-### Art. 9 Kontrollstelle <a id="art-9"></a>
+## Art. 9 Kontrollstelle <a id="art-9"></a>
 
-Die Kontrollstelle der Rheinsalinen hat folgende Aufgaben: a. Prüfung der durch die Geschäftsleitung erstellten Abrechnung der Regalgebühren; b. Ausarbeitung eines Revisionsberichtes und Erteilung aller vom Verwaltungsrat verlangten Auskünfte.
+<sup>1</sup> Die Kontrollstelle der Rheinsalinen hat folgende Aufgaben:
 
-### Art. 10 Rechtsschutz <a id="art-10"></a>
+- a. Prüfung der durch die Geschäftsleitung erstellten Abrechnung der Regalgebühren;
+- b. Ausarbeitung eines Revisionsberichtes und Erteilung aller vom Verwaltungsrat verlangten Auskünfte.
+
+## Art. 10 Rechtsschutz <a id="art-10"></a>
 
 <sup>1</sup> Bei Anständen zwischen Privaten und der Geschäftsleitung der Rheinsalinen über die Anwendung dieser Vereinbarung, insbesondere im Hinblick auf die Einfuhr und den Verkauf sowie die Erhebung der Regalgebühren, entscheidet der Verwaltungsrat, wobei Artikel 7 Absatz 3 Anwendung findet.
 
@@ -72,12 +85,14 @@ Die Kontrollstelle der Rheinsalinen hat folgende Aufgaben: a. Prüfung der durch
 
 <sup>3</sup> Streitigkeiten zwischen den dieser Vereinbarung angeschlossenen Kantonen sowie zwischen ihnen und den Organen dieser Vereinbarung werden vom Bundesgericht entschieden.
 
-### Art. 11 Inkrafttreten und Beitritt <a id="art-11"></a>
+## Art. 11 Inkrafttreten und Beitritt <a id="art-11"></a>
 
 <sup>1</sup> Wenn mindestens zwölf Kantone oder Halbkantone den Beitritt erklärt haben, ist der Verwaltungsrat ermächtigt, diese Vereinbarung in Kraft zu setzen. Für diesen Beschluss ist Artikel 7 Absatz 3 sinngemäss anwendbar.
 
 <sup>2</sup> Die Beitrittserklärungen sind an den Verwaltungsrat der Rheinsalinen zu richten. Dieser holt für die Vereinbarung die Genehmigung des Bundesrates ein.
 
-### Art. 12 Austritt <a id="art-12"></a>
+## Art. 12 Austritt <a id="art-12"></a>
 
-Der Austritt kann jederzeit, unter Berücksichtigung einer Kündigungsfrist von einem Jahr, auf Ende eines Kalenderjahres erklärt werden.
+<sup>1</sup> Der Austritt kann jederzeit, unter Berücksichtigung einer Kündigungsfrist von einem Jahr, auf Ende eines Kalenderjahres erklärt werden.
+
+N 38 2796
