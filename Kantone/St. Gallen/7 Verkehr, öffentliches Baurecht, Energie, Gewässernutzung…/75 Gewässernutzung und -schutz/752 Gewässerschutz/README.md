@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [752.522](752.522%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20gemeinsamen%20zentralen%20Abwasserreinigungsanlage%20Niederb%C3%BCren.md) | Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren |  | 1979-05-29 | 1979-05-29 |
 | [752.523](752.523%20Vereinbarung%20%C3%BCber%20den%20Abwasserverband%20M%C3%BChlehorn-Obstalden-Murg.md) | Vereinbarung über den Abwasserverband Mühlehorn-Obstalden-Murg |  | 1980-12-02 | 1980-12-02 |
 | [752.524](752.524%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20von%20Gebieten%20des%20Bezirks%20Oberegg%20an%20die%20Kanalisation%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss von Gebieten des Bezirks Oberegg an die Kanalisation und die Abwasserreinigungsanlage Altstätten |  | 1982-01-05 | 1982-01-05 |
+| [752.525](752.525%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20der%20Gemeinden%20Fl%C3%A4sch%2C%20Jenins%20und%20Maienfeld%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss der Gemeinden Fläsch, Jenins und Maienfeld an die Abwasserreinigungsanlage Bad Ragaz |  | 1985-04-01 | 1985-04-01 |
