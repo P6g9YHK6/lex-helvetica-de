@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.014](732.014%20Verordnung%20%C3%BCber%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke%20%28Entsorgungsfondsverordnung%2C%20EntsFV%29.md) | Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV) | EntsFV | 2000-04-01 | 2000-04-01 ([AS 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
+| [732.014](732.014%20Verordnung%20%C3%BCber%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke%20%28Entsorgungsfondsverordnung%2C%20EntsFV%29.md) | Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV) | EntsFV | 2000-04-01 | 2001-01-01 ([AS 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.32](732.32%20Verordnung%20%C3%BCber%20die%20Einsatzorganisation%20bei%20erh%C3%B6hter%20Radioaktivit%C3%A4t%20%28VEOR%29.md) | Verordnung vom 26. Juni 1991 über die Einsatzorganisation bei erhöhter Radioaktivität (VEOR) | VEOR | 1991-07-01 | 1999-01-01 ([AS 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
 | [732.441](732.441%20Kernenergiehaftpflichtverordnung%20%28KHV%29.md) | Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV) | KHV | 1984-01-01 | 2000-04-01 ([AS 2000 1033](https://fedlex.data.admin.ch/eli/oc/2000/160)) |
 | [732.91](732.91%20Verordnung%20%C3%BCber%20zus%C3%A4tzliche%20Vereinbarungen%20zum%20Sperrvertrags-Kontrollabkommen.md) | Verordnung vom 23. August 1978 über zusätzliche Vereinbarungen zum Sperrvertrags-Kontrollabkommen |  | 1978-10-01 | 1978-10-01 ([AS 1978 1698](https://fedlex.data.admin.ch/eli/oc/1978/1698_1698_1698)) |
