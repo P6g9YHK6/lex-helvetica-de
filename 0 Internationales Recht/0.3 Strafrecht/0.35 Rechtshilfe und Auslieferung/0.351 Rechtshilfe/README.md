@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.351.1](0.351.1%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281959%29.md) | Europäisches Übereinkommen vom 20. April 1959 über die Rechtshilfe in Strafsachen |  | 1967-03-20 | 2002-09-12 ([AS 2003 636](https://fedlex.data.admin.ch/eli/oc/2003/129)) |
+| [0.351.5](0.351.5%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verh%C3%BCtung%2C%20Verfolgung%20und%20Bestrafung%20von%20Straftaten%20gegen%20v%C3%B6lkerrechtlich%E2%80%A6%20%281973%29.md) | Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten |  | 1985-04-04 | 2004-03-05 ([AS 2004 2985](https://fedlex.data.admin.ch/eli/oc/2004/376)) |
 | [0.351.913.61](0.351.913.61%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erg%C3%A4nzung%E2%80%A6%20%28mit%20Bemerkungen%20und%20Verzeichnis%29.md) | Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Bemerkungen und Verzeichnis) |  | 1977-01-01 | 2002-03-01 ([AS 2003 1022](https://fedlex.data.admin.ch/eli/oc/2003/182)) |
 | [0.351.915.8](0.351.915.8%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Australien%20%281991%29.md) | Rechtshilfevertrag vom 25. November 1991 in Strafsachen zwischen der Schweiz und Australien |  | 1994-07-31 | 1994-07-31 ([AS 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Verzeichnis) |  | 1974-12-14 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
