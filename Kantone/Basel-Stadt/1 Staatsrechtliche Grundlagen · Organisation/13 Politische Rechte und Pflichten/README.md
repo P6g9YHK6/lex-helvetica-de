@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [138](138%20Ausstand%20und%20Unvereinbarkeit/) | Ausstand und Unvereinbarkeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="138%20Ausstand%20und%20Unvereinbarkeit/138.100%20Gesetz%20betreffend%20den%20Austritt%20in%20Beh%C3%B6rden%2C%20die%20Beschr%C3%A4nkung%20der%20Stimmgebung%20bei%20Wahlen%E2%80%A6.md">138.100</a> Gesetz betreffend den Austritt in Behörden, die Beschränkung der Stimmgebung bei Wahlen und die Ausschliessung der Wählbarkeit von Verwandten zu Mitgliedern von Behörden</details> |
+| [138](138%20Ausstand%20und%20Unvereinbarkeit/) | Ausstand und Unvereinbarkeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="138%20Ausstand%20und%20Unvereinbarkeit/138.100%20Gesetz%20betreffend%20den%20Austritt%20in%20Beh%C3%B6rden%2C%20die%20Beschr%C3%A4nkung%20der%20Stimmgebung%20bei%20Wahlen%E2%80%A6.md">138.100</a> Gesetz betreffend den Austritt in Behörden, die Beschränkung der Stimmgebung bei Wahlen und die Ausschliessung der Wählbarkeit von Verwandten zu Mitgliedern von Behörden<br>📄 <a href="138%20Ausstand%20und%20Unvereinbarkeit/138.200%20Gesetz%20betreffend%20das%20Verfahren%20bei%20Unvereinbarkeit%20von%20%C3%B6ffentlichen%20Stellungen.md">138.200</a> Gesetz betreffend das Verfahren bei Unvereinbarkeit von öffentlichen Stellungen</details> |
 | [139](139%20Ausl%C3%A4ndische%20Auszeichnungen/) | Ausländische Auszeichnungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="139%20Ausl%C3%A4ndische%20Auszeichnungen/139.100%20Gesetz%20%C3%BCber%20Annahme%20von%20Standeserh%C3%B6hungen%2C%20Pensionen%2C%20Geschenken%2C%20Orden%20und%20Titeln%20fremder%20Staaten.md">139.100</a> Gesetz über Annahme von Standeserhöhungen, Pensionen, Geschenken, Orden und Titeln fremder Staaten</details> |
