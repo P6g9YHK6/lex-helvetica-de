@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
+![Erlasse: 120](https://img.shields.io/badge/Erlasse-120-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Beh%C3%B6rden/">17</a> Behörden (7)</details> |
+| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Beh%C3%B6rden/">17</a> Behörden (8)</details> |
 | [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (9)<br>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (3)<br>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (1)</details> |
 | [3](3%20Strafrechtspflege/) | Strafrechtspflege - Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrechtspflege/34%20Strafvollzug/">34</a> Strafvollzug (3)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>36 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/40%20Allgemeine%20Bestimmungen/">40</a> Allgemeine Bestimmungen (8)<br>📂 <a href="4%20Schule/41%20Schulen/">41</a> Schulen (9)<br>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (4)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (15)</details> |
