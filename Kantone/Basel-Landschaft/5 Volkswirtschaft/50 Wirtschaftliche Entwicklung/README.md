@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [501.1](501.1%20Wirtschaftsf%C3%B6rderungsdekret.md) | Wirtschaftsförderungsdekret |  | 1999-01-01 | 1999-01-01 |
 | [501.11](501.11%20Reglement%20f%C3%BCr%20die%20Verleihung%20des%20lnnovationspreises%20beider%20Basel.md) | Reglement für die Verleihung des lnnovationspreises beider Basel |  | 2003-04-08 | 2003-04-08 |
 | [502.11](502.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Holzschnitzel-%20und%20St%C3%BCckholzfeuerungen.md) | Verordnung über Beiträge an Holzschnitzel- und Stückholzfeuerungen |  | 1993-05-01 | 1993-05-01 |
+| [503](503%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Tourismus%20%28Tourismusgesetz%29.md) | Gesetz über die Förderung des Tourismus | Tourismusgesetz | 2003-12-01 | 2003-12-01 |
