@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (1)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (1)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (16)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (11)</details> |
 | [7](7%20Bauwesen/) | Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen/70%20Raumplanung/">70</a> Raumplanung. Bauwesen. Feuerschutz (1)<br>📂 <a href="7%20Bauwesen/72%20Werke/">72</a> Werke (4)<br>📂 <a href="7%20Bauwesen/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
