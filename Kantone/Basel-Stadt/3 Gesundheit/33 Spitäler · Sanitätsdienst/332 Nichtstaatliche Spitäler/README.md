@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [332.620](332.620%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20der%20Merian-%20Iselin-Stiftung%20Basel%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und der Merian- Iselin-Stiftung Basel betreffend Hospitalisierung Chronischkranker |  | 1970-12-11 | 1970-12-11 |
 | [332.640](332.640%20Grossratsbeschluss%20betreffend%201.%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Um-%20und%20Neubauten%20der%20ersten%E2%80%A6.md) | Grossratsbeschluss betreffend 1. Gewährung eines Staatsbeitrages an die Um- und Neubauten der ersten Bauetappe des Claraspitals, 2. Übernahme einer Bürgschaft für die von der St. Claraspital AG zu beschaffende I. Hypothek, 3. Projektierungskredit für die zweite Bauetappe des Claraspitals |  | 1971-06-17 | 1971-06-17 |
 | [332.660](332.660%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Vertrages%20zwischen%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Grossratsbeschluss betreffend Genehmigung des Vertrages zwischen dem Kanton Basel-Stadt und der Adullam-Stiftung Basel zur Hospitalisierung Chronischkranker und betreffend die Erstellung einer Chronischkrankenabteilung in Verbindung mit dem Neubau der Skulpturhalle der Universität an der Mittleren Strasse 21/27 |  | 1960-07-07 | 1960-07-07 |
+| [332.690](332.690%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Basel-Stadt%20betreffend%20Genehmigung%20des%20Vertrages%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Basel-Stadt betreffend Genehmigung des Vertrages über die Betriebsbeiträge für die Chrischonaklinik in Bettingen |  | 1986-12-01 | 1986-12-01 |
