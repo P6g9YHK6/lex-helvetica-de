@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [II A](II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/) | Organisation und Aufgabe des Kantons | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/II%20A/">II A</a>  (4)</details> |
-| [II C](II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/) | Besoldungen, Entschädigungen und Teuerungszulagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/II%20C/">II C</a>  (3)</details> |
+| [II C](II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/) | Besoldungen, Entschädigungen und Teuerungszulagen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/II%20C/">II C</a>  (5)</details> |
 | [II D](II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/) | Behörden-, Personal- und Pfarrerversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D/">II D</a>  (1)</details> |
