@@ -2,25 +2,26 @@
 sr: "122"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20011108/de"
-version_date: "2001-11-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20020502/de"
+version_date: "2002-05-02"
 type: "Verordnung des Bundesrates"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
 source_format: "pdf-a"
 ---
 
-# Verordnung über Massnahmen gegen die Gruppierung «Al-Qaïda» und verwandte Organisationen
+# Verordnung über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen[^preamble-1]
 
-vom 7. November 2001 (Stand am 18. Dezember 2001)
+vom 7. November 2001 (Stand am 9. Juli 2002)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung[^preamble-1],
+gestützt auf die Artikel 184 Absatz 3 und 185 Absatz 3 der Bundesverfassung[^preamble-2],
 
 verordnet:
 
-[^preamble-1]: SR 101
+[^preamble-1]: Fassung gemäss Ziff. II der V vom 1. Mai 2002 (AS 2002 1646).
+[^preamble-2]: SR 101
 
 ## Art. 1 Verbot der Gruppierung <a id="art-1"></a>
 
