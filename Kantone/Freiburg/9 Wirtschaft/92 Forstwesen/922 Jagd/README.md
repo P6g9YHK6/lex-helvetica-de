@@ -2,18 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20sowie%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume.md) | Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | JaG | 1997-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
-| [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2003-06-01 ([FR 2003_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2813/pdf_file)) |
-| [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [922.1](922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20sowie%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20und%20ihrer%20Lebensr%C3%A4ume.md) | Gesetz über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume | JaG | 1997-07-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [922.11](922.11%20Jagdverordnung%20%28JaV%29.md) | Jagdverordnung | JaV | 2000-08-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Verordnung%20ILFD%20%C3%BCber%20die%20Teilpr%C3%BCfungen%20der%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd%20und%20die%20Bedingungen%E2%80%A6.md) | Verordnung ILFD über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg |  | 1999-06-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
-| [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2003-06-01 ([FR 2003_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2817/pdf_file)) |
+| [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.181](922.181%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Fahrzeugen%20durch%20die%20J%C3%A4ger.md) | Verordnung über die Benützung von Fahrzeugen durch die Jäger |  | 2003-01-01 | 2003-01-01 |
+| [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.4](922.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20und%20die%20Beaufsichtigung%20der%20Jagd.md) | Konkordat über die Ausübung und die Beaufsichtigung der Jagd |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [922.5](922.5%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Neuenburgersee.md) | Konkordat über die Jagd auf dem Neuenburgersee |  | 1998-03-01 | 1998-03-01 ([FR BL/AGS 1998 f 234 / d 234](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10017/pdf_file)) |
 | [922.6](922.6%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Murtensee.md) | Konkordat über die Jagd auf dem Murtensee |  | 1998-03-01 | 1998-03-01 |
