@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [853.115](853.115%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich |  | 1978-04-08 | 1978-04-08 |
 | [853.151](853.151%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Solothurn%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Solothurn über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1968-09-07 | 1968-09-07 |
 | [853.152](853.152%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Thurgau%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Thurgau über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1968-09-07 | 1968-09-07 |
 | [853.153](853.153%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St.Gallen über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1970-12-24 | 1970-12-24 |
