@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [755.110](755.110%20Dekret%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr.md) | Dekret über die Steuern im Strassenverkehr |  | 1990-01-01 | 1990-01-01 |
+| [755.111](755.111%20Verordnung%20%C3%BCber%20die%20Steuern%20und%20Abgaben%20im%20Strassenverkehr.md) | Verordnung über die Steuern und Abgaben im Strassenverkehr |  | 2003-04-01 | 2003-04-01 |
