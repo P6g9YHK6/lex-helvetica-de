@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [722.111](722.111%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28VO%20GebVG%29.md) | Vollziehungsverordnung zum Gesetz über die Gebäudeversicherung | VO GebVG | 2005-01-01 | 2005-01-01 |
 | [722.112](722.112%20Reglement%20betreffend%20Ermittlung%20der%20Versicherungswerte%20und%20die%20Schadenabsch%C3%A4tzung%20von%20Geb%C3%A4uden.md) | Reglement betreffend Ermittlung der Versicherungswerte und die Schadenabschätzung von Gebäuden |  | 1980-10-01 | 1980-10-01 |
 | [722.113](722.113%20Reglement%20%C3%BCber%20die%20Abgrenzung%20zwischen%20mitversicherten%20und%20nicht%20mitversicherten%20Einrichtungen.md) | Reglement über die Abgrenzung zwischen mitversicherten und nicht mitversicherten Einrichtungen |  | 1980-01-01 | 1980-01-01 |
 | [722.21](722.21%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzgesetz%2C%20FSG%29.md) | Gesetz über den Feuerschutz | Feuerschutzgesetz, FSG | 1999-01-01 | 1999-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [417.1](417.1%20Sportgesetz.md) | Sportgesetz |  | 2003-01-01 | 2003-01-01 |
 | [417.12](417.12%20Regierungsratsbeschluss%20betreffend%20Kantonsbeitr%C3%A4ge%20an%20die%20Durchf%C3%BChrung%20des%20freiwilligen%20Schulsports.md) | Regierungsratsbeschluss betreffend Kantonsbeiträge an die Durchführung des freiwilligen Schulsports |  | 2003-12-02 | 2003-12-02 |
+| [417.13](417.13%20Regierungsratsbeschluss%20betreffend%20Beitr%C3%A4ge%20an%20die%20ungedeckten%20Kosten%20der%20beruflichen%20Ausbildung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Beiträge an die ungedeckten Kosten der beruflichen Ausbildung von Nachwuchssportlerinnen und -sportlern |  | 2005-01-01 | 2005-01-01 |
