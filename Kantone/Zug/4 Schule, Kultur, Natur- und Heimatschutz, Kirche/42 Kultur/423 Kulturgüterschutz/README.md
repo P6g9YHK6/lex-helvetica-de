@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [423.31-A1](423.31-A1%20Kantonsratsbeschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Burgliegenschaft%20in%20Zug%E2%80%A6%20%28Anhang%20-%20Abtretungsvertrag%20%29.md) | Kantonsratsbeschluss betreffend die Übernahme der Burgliegenschaft in Zug sowie die Errichtung einer Stiftung für den Betrieb eines Museums in der Burg (Anhang: Abtretungsvertrag ) |  | 1974-11-21 | 1974-11-21 ([ZG 28/82](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
+| [423.311-A1](423.311-A1%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%201%20-%20Museumsgut%20des%20Kantons%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 1: Museumsgut des Kantons Zug) |  | 1976-03-11 | 1976-03-11 |
 | [423.311-A2](423.311-A2%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB%20%28Anhang%202%20-%20Museumsgut%20der%20Einwohnergemeinde%20Zug%29.md) | Satzungen der Stiftung «Museum in der Burg Zug» (Anhang 2: Museumsgut der Einwohnergemeinde Zug) |  | 1975-08-26 | 1975-08-26 |
