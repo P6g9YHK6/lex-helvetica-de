@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2000-06-01 ([AS 2002 3643](https://fedlex.data.admin.ch/eli/oc/2002/553)) |
 | [632.104](632.104%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20im%20Rahmen%20der%20WTO%20vereinbarten%20Zollans%C3%A4tze%20des%20Generaltarifs.md) | Verordnung vom 7. Dezember 1998 über die Inkraftsetzung der im Rahmen der WTO vereinbarten Zollansätze des Generaltarifs |  | 1999-01-01 | 2000-01-01 ([AS 1999 3551](https://fedlex.data.admin.ch/eli/oc/1999/505)) |
 | [632.111.722](632.111.722%20Verordnung%20%C3%BCber%20die%20Berechnung%20der%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%20von%20Erzeugnissen%20aus%E2%80%A6.md) | Verordnung vom 18. Oktober 1995 über die Berechnung der beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 1995-11-01 | 2000-01-01 ([AS 1999 3579](https://fedlex.data.admin.ch/eli/oc/1999/507)) |
 | [632.111.722.1](632.111.722.1%20Verordnung%20%C3%BCber%20die%20beweglichen%20Teilbetr%C3%A4ge%20und%20die%20anwendbaren%20Zollans%C3%A4tze%20bei%20der%20Einfuhr%E2%80%A6.md) | Verordnung vom 20. Februar 1978 über die beweglichen Teilbeträge und die anwendbaren Zollansätze bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 1978-03-01 | 2000-01-01 ([AS 1999 3573](https://fedlex.data.admin.ch/eli/oc/1999/506)) |
