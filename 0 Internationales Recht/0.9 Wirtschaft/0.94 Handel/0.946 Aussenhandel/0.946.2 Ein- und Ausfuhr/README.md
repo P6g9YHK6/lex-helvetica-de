@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -36,6 +36,7 @@
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
+| [0.946.295.491](0.946.295.491%20Protokoll%20mit%20Marokko%20betreffend%20die%20Gew%C3%A4hrung%20der%20Meistbeg%C3%BCnstigung%20%281957%29.md) | Protokoll vom 29. August 1957 zwischen der Schweiz und Marokko betreffend die Gewährung der Meistbegünstigung |  | 1957-08-29 | 1957-08-29 ([AS 1958 265](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.631](0.946.295.631%20Handelsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%281950%29.md) | Handelsabkommen vom 2. September 1950 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko |  | 1950-09-02 | 1950-09-02 ([AS 1950 883](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20Notenaustausch%20mit%20der%20Regierung%20von%20Neuseeland%20betreffend%20die%20schweizerisch-neuseel%C3%A4ndische%E2%80%A6%20%281957%29.md) | Notenaustausch vom 6. März 1957 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Neuseeland betreffend die schweizerisch-neuseeländische Handelsvereinbarung |  | 1957-03-22 | 1957-03-22 ([AS 1957 335](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
