@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.748.127.191.54](0.748.127.191.54%20Abkommen%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20mit%20der%20Republik%20Argentinien%20%281956%29.md) | Abkommen vom 25. Januar 1956 über den regelmässigen Luftverkehr zwischen der Schweiz und der Republik Argentinien |  | 1963-02-07 | 1987-12-03 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.66](0.748.127.191.66%20Abkommen%20mit%20dem%20Staat%20Bahrain%20%C3%BCber%20den%20Luftlinienverkehr%20%281986%29.md) | Abkommen vom 4. Februar 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Bahrain über den Luftlinienverkehr (mit Anhang) |  | 1993-12-25 | 1997-03-05 ([AS 2002 510](https://fedlex.data.admin.ch/eli/oc/2002/117)) |
+| [0.748.127.191.69](0.748.127.191.69%20Abkommen%20mit%20der%20Republik%20Belarus%20%C3%BCber%20den%20Luftlinienverkehr%20%281994%29.md) | Abkommen vom 15. März 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Belarus über den Luftlinienverkehr (mit Anhang) |  | 1997-04-01 | 1997-04-01 ([AS 2001 1761](https://fedlex.data.admin.ch/eli/oc/2001/276)) |
 | [0.748.127.191.72](0.748.127.191.72%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Belgien%20%281960%29.md) | Abkommen vom 24. März 1960 über Luftverkehrslinien zwischen der Schweiz und Belgien |  | 1961-11-27 | 1961-11-27 ([AS 1961 1067](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.191.74](0.748.127.191.74%20Abkommen%20mit%20der%20Republik%20Dahome%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281975%29.md) | Abkommen vom 6. November 1975 zwischen der Schweizerischen Eidgenossenschaft und der Republik Dahome über den regelmässigen Luftverkehr |  | 1976-11-12 | 1976-11-12 ([AS 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
 | [0.748.127.192.18](0.748.127.192.18%20Abkommen%20mit%20der%20Republik%20Burundi%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 10. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Burundi über den regelmässigen Luftverkehr |  | 1975-05-29 | 1975-05-29 ([AS 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
