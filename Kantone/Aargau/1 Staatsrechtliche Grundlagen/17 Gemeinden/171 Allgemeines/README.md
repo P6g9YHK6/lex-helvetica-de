@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [171.150](171.150%20Verwaltungsvereinbarung%20%C3%BCber%20die%20interkantonalen%20Gemeindeverb%C3%A4nde%20zwischen%20den%20Kantonen%20Aargau%E2%80%A6.md) | Verwaltungsvereinbarung über die interkantonalen Gemeindeverbände zwischen den Kantonen Aargau und Luzern |  | 1984-11-01 | 1984-11-01 |
 | [171.251](171.251%20Verordnung%20%C3%BCber%20die%20Forstreservefonds%20der%20Ortsb%C3%BCrgergemeinden%E2%80%A6%20%28Forstreserveverordnung%29.md) | Verordnung über die Forstreservefonds der Ortsbürgergemeinden, der Korporationen und der Gerechtigkeiten | Forstreserveverordnung | 1982-01-01 | 1982-01-01 |
