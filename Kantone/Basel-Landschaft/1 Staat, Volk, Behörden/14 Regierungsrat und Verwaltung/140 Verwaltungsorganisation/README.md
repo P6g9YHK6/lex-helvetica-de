@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 1997-01-01 |
+| [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
