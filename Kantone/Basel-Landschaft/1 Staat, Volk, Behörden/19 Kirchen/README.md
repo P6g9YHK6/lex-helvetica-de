@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [191.1](191.1%20Kirchendekret.md) | Kirchendekret |  | 2003-01-01 | 2003-01-01 |
 | [191.11](191.11%20Regierungsratsbeschluss%20betreffend%20die%20Zugeh%C3%B6rigkeit%20der%20Kantonseinwohner%20zu%20den%20drei%20Landeskirchen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Zugehörigkeit der Kantonseinwohner zu den drei Landeskirchen des Kantons Basel-Landschaft |  | 1950-12-01 | 1950-12-01 |
 | [191.12](191.12%20Regierungsratsbeschluss%20betreffend%20die%20Wahl%20der%20Pfarrer%20in%20den%20drei%20Landeskirchen%20des%20Kantons%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Wahl der Pfarrer in den drei Landeskirchen des Kantons Basel-Landschaft |  | 1957-07-23 | 1957-07-23 |
 | [192.111](192.111%20Vereinbarung%20zwischen%20der%20Evangelisch-reformierten%2C%20der%20R%C3%B6misch-katholischen%E2%80%A6.md) | Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien |  | 2001-01-01 | 2001-01-01 |
