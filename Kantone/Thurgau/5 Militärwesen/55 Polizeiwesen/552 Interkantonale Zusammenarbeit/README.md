@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [552.1](552.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | 1977-06-01 |
 | [552.11](552.11%20Beschluss%20des%20Grossen%20Rates%20betreffend%20den%20Beitritt%20des%20Kantons%20Thurgau%20zur%20Interkantonalen%E2%80%A6.md) | Beschluss des Grossen Rates betreffend den Beitritt des Kantons Thurgau zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1976-09-27 | 1976-09-27 |
+| [552.12](552.12%20Verordnung%20des%20Regierungsrates%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Verordnung des Regierungsrates zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit vom 21. Januar 1976 |  | 1991-01-01 | 1991-01-01 |
 | [552.2](552.2%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md) | Übereinkunft betreffend die Polizeitransporte |  | 1989-08-10 | 1989-08-10 |
 | [552.3](552.3%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N1 und der N7 |  | 1976-08-10 | 1976-08-11 |
 | [552.5](552.5%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Kosten%20interkantonaler%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Verwaltungsvereinbarung über die Kosten interkantonaler Polizeieinsätze | IKAPOL | 1983-04-12 | 1983-04-12 |
