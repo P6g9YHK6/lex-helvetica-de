@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [910.1](910.1%20Bundesgesetz%20%C3%BCber%20die%20Landwirtschaft%20%28Landwirtschaftsgesetz%2C%20LwG%29.md) | Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG) | LwG | 1999-01-01 | 2001-01-01 ([AS 2000 2232](https://fedlex.data.admin.ch/eli/oc/2000/351)) |
 | [910.12](910.12%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Ursprungsbezeichnungen%20und%20geografischen%20Angaben%E2%80%A6%20%28GUB-GGA-Verordnung%29.md) | Verordnung  vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung) |  | 1997-07-01 | 2000-01-01 ([AS 2000 379](https://fedlex.data.admin.ch/eli/oc/2000/73)) |
 | [910.124](910.124%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestanforderungen%20an%20die%20Kontrolle%20der%20gesch%C3%BCtzten%E2%80%A6.md) | Verordnung des WBF vom 11. Juni 1999 über die Mindestanforderungen an die Kontrolle der geschützten Ursprungsbezeichnungen und geografischen Angaben (Verordnung über die Kontrolle der GUB und GGA) |  | 1999-07-01 | 1999-07-01 ([AS 1999 2214](https://fedlex.data.admin.ch/eli/oc/1999/350)) |
 | [910.13](910.13%20Verordnung%20%C3%BCber%20die%20Direktzahlungen%20an%20die%20Landwirtschaft%20%28Direktzahlungsverordnung%2C%20DZV%29.md) | Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) | DZV | 1999-01-01 | 2000-05-01 ([AS 2000 1105](https://fedlex.data.admin.ch/eli/oc/2000/175)) |
