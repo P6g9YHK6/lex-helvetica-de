@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [60.1131](60.1131%20Konkordat%20%C3%BCber%20das%20Schweizerische%20Landwirtschaftliche%20Technikum.md) | Konkordat über das Schweizerische Landwirtschaftliche Technikum |  | 1975-09-01 | 1975-09-01 |
+| [60.1135](60.1135%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2000-01-01 | 2000-01-01 |
