@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-15 ([OW OGS 1997, 064 - LB XXIV, 255](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1338/pdf_file)) |
+| [134.12](134.12%20Verordnung%20%C3%BCber%20die%20Aufgabenbereiche%20der%20Kantonsgerichtspr%C3%A4sidien.md) | Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien |  | 2002-07-01 | 2002-07-01 |
 | [134.13](134.13%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeitsvoraussetzungen%20f%C3%BCr%20Gerichtsbeh%C3%B6rden%20%28VWG%29.md) | Verordnung über die Wählbarkeitsvoraussetzungen für Gerichtsbehörden | VWG | 1997-02-15 | 1997-02-15 |
 | [134.14](134.14%20Verordnung%20%C3%BCber%20das%20Verwaltungsgerichtsverfahren%20%28VGV%29.md) | Verordnung über das Verwaltungsgerichtsverfahren | VGV | 1997-02-15 | 1997-02-15 |
 | [134.311](134.311%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen.md) | Ausführungsbestimmungen zum Bundesgesetz über die Banken und Sparkassen |  | 2000-03-15 | 2000-03-15 |
+| [134.4](134.4%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Anwaltsberufes%20%28AnwG%29.md) | Gesetz über die Ausübung des Anwaltsberufes | AnwG | 2002-07-01 | 2002-07-01 |
