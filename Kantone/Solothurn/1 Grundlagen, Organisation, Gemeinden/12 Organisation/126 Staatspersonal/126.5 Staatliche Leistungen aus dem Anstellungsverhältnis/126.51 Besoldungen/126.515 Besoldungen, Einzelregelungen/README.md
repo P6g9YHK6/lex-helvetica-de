@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -22,3 +22,4 @@
 | [126.515.833.3](126.515.833.3%20Entsch%C3%A4digung%20f%C3%BCr%20Zusatzstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20solothurnischen%20Berufsschulen.md) | Entschädigung für Zusatzstunden der Lehrkräfte an den solothurnischen Berufsschulen |  | 1974-01-01 | 1974-01-01 |
 | [126.515.836.2](126.515.836.2%20Besoldung%20der%20Lehrkr%C3%A4fte%20an%20den%20kantonalen%20hauswirtschaftlichen%20Kursen.md) | Besoldung der Lehrkräfte an den kantonalen hauswirtschaftlichen Kursen |  | 1974-02-01 | 1974-02-01 |
 | [126.515.839.31](126.515.839.31%20Honorierung%20und%20Pflichtstundenzahl%20des%20Rektors%20der%20H%C3%B6hern%20Wirtschafts-%20und%20Verwaltungsschule.md) | Honorierung und Pflichtstundenzahl des Rektors der Höhern Wirtschafts- und Verwaltungsschule |  | 1980-11-04 | 1980-11-04 |
+| [126.515.839.33](126.515.839.33%20Verordnung%20%C3%BCber%20die%20Besoldungen%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20nicht%20hauptamtliche%20Dozenten%E2%80%A6.md) | Verordnung über die Besoldungen und Reiseentschädigungen für nicht hauptamtliche Dozenten für Unterricht an der HWV Aargau-Solothurn Höhere Wirtschafts- und Verwaltungsschule, Olten |  | 1994-08-01 | 1994-08-01 |
