@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [752.526](752.526%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20des%20Gebietes%20Jonenwatt%20der%20Einwohnergemeinde%20Teufen%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss des Gebietes Jonenwatt der Einwohnergemeinde Teufen an die Kanalisation und die Abwasserreinigungsanlage der politischen Gemeinde St.Gallen |  | 1986-02-11 | 1986-02-11 |
 | [752.527](752.527%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Kehrichtverwertung%20Rheintal.md) | Interkantonale Vereinbarung über den Zweckverband Kehrichtverwertung Rheintal |  | 1994-05-24 | 1994-05-24 |
 | [752.528](752.528%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Gruppenwasserversorgung%20BHW.md) | Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW |  | 1993-11-30 | 1993-11-30 |
+| [752.529](752.529%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20f%C3%BCr%20die%20Kehrichtbeseitigung%20im%20Linthgebiet.md) | Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet |  | 1994-09-06 | 1994-09-06 |
