@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [83](83%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Arbeit/831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/">831</a> Gesamt- und Normalarbeitsverträge (1)<br>📂 <a href="83%20Arbeit/833%20Arbeitnehmerschutz/">833</a> Arbeitnehmerschutz (1)<br>📂 <a href="83%20Arbeit/834%20Krisenbek%C3%A4mpfung%2C%20Arbeitsmarkt/">834</a> Krisenbekämpfung, Arbeitsmarkt (1)</details> |
 | [84](84%20Sozialversicherung/) | Sozialversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherung/843%20Erwerbsersatz/">843</a> Erwerbsersatz (1)</details> |
 | [85](85%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="85%20Wohnverh%C3%A4ltnisse/851.52%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20des%20Gesamtbetrages%20f%C3%BCr%20B%C3%BCrgschaften%20gem%C3%A4ss%E2%80%A6.md">851.52</a> Regierungsratsbeschluss betreffend die Festsetzung des Gesamtbetrages für Bürgschaften gemäss Kantonsratsbeschluss über die soziale Wohnbauhilfe</details> |
-| [86](86%20Sozialwesen/) | Sozialwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Sozialwesen/862%20Trinkerf%C3%BCrsorge/">862</a> Trinkerfürsorge (1)<br>📂 <a href="86%20Sozialwesen/868%20F%C3%BCrsorgeinstitutionen%2C%20%C3%B6ffentliche%20Sammlungen/">868</a> Fürsorgeinstitutionen, öffentliche Sammlungen (1)</details> |
+| [86](86%20Sozialwesen/) | Sozialwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Sozialwesen/862%20Trinkerf%C3%BCrsorge/">862</a> Trinkerfürsorge (1)<br>📂 <a href="86%20Sozialwesen/868%20F%C3%BCrsorgeinstitutionen%2C%20%C3%B6ffentliche%20Sammlungen/">868</a> Fürsorgeinstitutionen, öffentliche Sammlungen (2)</details> |
