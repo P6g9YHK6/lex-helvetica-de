@@ -1,0 +1,11 @@
+# 📂 GR 45: Hilfsinstitutionen für Schulung und Ausbildung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [450.200](450.200%20Gesetz%20%C3%BCber%20Studiendarlehen%20und%20Stipendien%20des%20Kantons%20Graub%C3%BCnden%20%28Stipendiengesetz%29.md) | Gesetz über Studiendarlehen und Stipendien des Kantons Graubünden | Stipendiengesetz | 1966-03-27 | 1966-03-27 |
