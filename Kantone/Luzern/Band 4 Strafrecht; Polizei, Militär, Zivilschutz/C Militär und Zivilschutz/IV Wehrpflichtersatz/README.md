@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [42](42%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Richter%20und%20Richterinnen%20sowie%E2%80%A6.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts |  | 1997-01-01 | 1997-01-01 |
 | [46](46%20Kostenverordnung%20f%C3%BCr%20das%20Verwaltungsgericht%20und%20die%20seiner%20Aufsicht%20unterstellten%20Instanzen.md) | Kostenverordnung für das Verwaltungsgericht und die seiner Aufsicht unterstellten Instanzen |  | 1998-01-01 | 1998-01-01 |
+| [211](211%20Verordnung%20%C3%BCber%20das%20Verfahren%20vor%20den%20Kommissionen%20f%C3%BCr%20b%C3%A4uerliches%20Erbrecht.md) | Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht |  | 2002-01-01 | 2002-01-01 |
 | [485](485%20Reglement%20f%C3%BCr%20die%20Sportpr%C3%BCfung%20der%20Volksschullehrer.md) | Reglement für die Sportprüfung der Volksschullehrer |  | 1986-08-01 | 1986-08-01 |
 | [795](795%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Zugersee.md) | Interkantonale Verordnung über die Schiffahrt auf dem Zugersee |  | 1951-04-01 | 1951-04-01 |
 | [42a](42a%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Verwaltungsrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter |  | 1997-01-01 | 1997-01-01 |
