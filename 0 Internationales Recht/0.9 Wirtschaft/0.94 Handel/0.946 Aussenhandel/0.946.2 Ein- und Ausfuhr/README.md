@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.946.293.231](0.946.293.231%20Handelsabkommen%20mit%20der%20Republik%20El%20Salvador%20%281954%29.md) | Handelsabkommen vom 11. Februar 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik El Salvador |  | 1954-07-15 | 1954-07-15 ([AS 1954 673](https://fedlex.data.admin.ch/eli/oc/1954/673_687_579)) |
 | [0.946.293.272](0.946.293.272%20Handelsabkommen%20mit%20der%20Republik%20Ecuador%20%28mit%20Briefwechsel%29.md) | Handelsabkommen vom 8. Oktober 1957 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ecuador (mit Briefwechsel) |  | 1958-09-19 | 1958-09-19 ([AS 1959 186](https://fedlex.data.admin.ch/eli/oc/1959/186_193_196)) |
 | [0.946.293.491](0.946.293.491%20Schweizerisch-franz%C3%B6sische%20Handels%C3%BCbereinkommen%20%28mit%20Zusatzerkl.%29.md) | Schweizerisch-französische Handelsübereinkommen vom 31. März 1937 (mit Zusatzerkl.) |  | 1937-04-15 | 1937-04-15 ([AS 14 421](https://fedlex.data.admin.ch/eli/oc/14/421_464_451)) |
+| [0.946.293.721](0.946.293.721%20Provisorische%20Handels%C3%BCbereinkunft%20mit%20Griechenland%20%28mit%20Zusatzprotokoll%29.md) | Provisorische Handelsübereinkunft vom 29. November 1926 zwischen der Schweiz und Griechenland (mit Zusatzprotokoll) |  | 1926-11-30 | 1960-01-01 ([AS 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20Notenwechsel%20mit%20Griechenland%20zur%20Provisorischen%20Handels%C3%BCbereinkunft%20%281947%29.md) | Notenwechsel vom 1. April 1947 zwischen der Schweiz und Griechenland zur Provisorischen Handelsübereinkunft vom 29. November 1926 |  | 1947-04-01 | 1947-04-01 ([AS 63 367](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Handelsabkommen%20mit%20der%20Republik%20Guatemala%20%281955%29.md) | Handelsabkommen vom 1. April 1955 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala |  | 1955-04-11 | 1955-04-11 ([AS 1955 393](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
 | [0.946.293.941](0.946.293.941%20Vorl%C3%A4ufiges%20Handelsabkommen%20mit%20der%20Republik%20Haiti%20%281936%29.md) | Vorläufiges Handelsabkommen vom 23. Dezember 1936 zwischen der Schweiz und der Republik Haiti |  | 1936-12-23 | 1936-12-23 ([AS 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
