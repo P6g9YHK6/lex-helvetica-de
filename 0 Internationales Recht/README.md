@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Bereiche
 
@@ -13,6 +13,6 @@
 | [0.3](0.3%20Strafrecht/) | Strafrecht - Rechtshilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.3%20Strafrecht/0.35%20Rechtshilfe%20und%20Auslieferung/">0.35</a> Rechtshilfe und Auslieferung (3)</details> |
 | [0.4](0.4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.4%20Schule/0.41%20Schule/">0.41</a> Schule (1)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (2)</details> |
-| [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (1)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (8)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (1)</details> |
+| [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (1)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (8)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (2)</details> |
 | [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (6)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
 | [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (3)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (1)</details> |
