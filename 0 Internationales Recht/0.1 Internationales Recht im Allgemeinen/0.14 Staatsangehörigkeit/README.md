@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.142](0.142%20Migration/) | Migration | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.142%20Migration/0.142.1%20Freundschaft/">0.142.1</a> Freundschaft. Niederlassung und Aufenthalt (31)</details> |
+| [0.142](0.142%20Migration/) | Migration | <details><summary>32 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.142%20Migration/0.142.1%20Freundschaft/">0.142.1</a> Freundschaft. Niederlassung und Aufenthalt (32)</details> |
