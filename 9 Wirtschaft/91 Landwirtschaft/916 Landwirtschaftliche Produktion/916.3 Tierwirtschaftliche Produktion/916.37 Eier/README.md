@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.371](916.371%20Verordnung%20%C3%BCber%20den%20Eiermarkt%20%28Eierverordnung%2C%20EiV%29.md) | Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV) | EiV | 2004-01-01 | 2004-07-01 ([AS 2004 3061](https://fedlex.data.admin.ch/eli/oc/2004/396)) |
+| [916.371](916.371%20Verordnung%20%C3%BCber%20den%20Eiermarkt%20%28Eierverordnung%2C%20EiV%29.md) | Verordnung vom 26. November 2003 über den Eiermarkt (Eierverordnung, EiV) | EiV | 2004-01-01 | 2005-01-01 ([AS 2004 4923](https://fedlex.data.admin.ch/eli/oc/2004/742)) |
