@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 167](https://img.shields.io/badge/Erlasse-167-A3261F)
+![Erlasse: 168](https://img.shields.io/badge/Erlasse-168-A3261F)
 
 ## Bereiche
 
@@ -19,4 +19,4 @@
 | [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (3)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (16)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (5)<br>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%203%20Gesundheit/">BaB 3</a> Gesundheit (1)</details> |
 | [BeE](BeE%20Einwohnergemeinde%20Bettingen/) | Einwohnergemeinde Bettingen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%20Einwohnergemeinde%20Bettingen/BeE%201%20Grundlagen%20%C2%B7%20Organisation/">BeE 1</a> Grundlagen · Organisation (2)</details> |
-| [RiE](RiE%20Einwohnergemeinde%20Riehen/) | Einwohnergemeinde Riehen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%201%20Grundlagen%20%C2%B7%20Organisation/">RiE 1</a> Grundlagen · Organisation (3)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%208%20Soziale%20Sicherheit/">RiE 8</a> Soziale Sicherheit (1)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%209%20Wirtschaft%20%C2%B7%20Freizeitg%C3%A4rten/">RiE 9</a> Wirtschaft · Freizeitgärten (2)</details> |
+| [RiE](RiE%20Einwohnergemeinde%20Riehen/) | Einwohnergemeinde Riehen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%201%20Grundlagen%20%C2%B7%20Organisation/">RiE 1</a> Grundlagen · Organisation (4)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%208%20Soziale%20Sicherheit/">RiE 8</a> Soziale Sicherheit (1)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%209%20Wirtschaft%20%C2%B7%20Freizeitg%C3%A4rten/">RiE 9</a> Wirtschaft · Freizeitgärten (2)</details> |
