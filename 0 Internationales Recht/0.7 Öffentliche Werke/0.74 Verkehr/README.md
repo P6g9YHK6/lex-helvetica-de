@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.740](0.740%20Allgemeine%20Bestimmungen%20und%20kombinierter%20Verkehr/) | Allgemeine Bestimmungen und kombinierter Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.740%20Allgemeine%20Bestimmungen%20und%20kombinierter%20Verkehr/0.740.41%20Statut%20%C3%BCber%20die%20Freiheit%20des%20Durchgangsverkehrs%20%281921%29.md">0.740.41</a> Statut vom 14. April 1921 über die Freiheit des Durchgangsverkehrs</details> |
-| [0.741](0.741%20Strassenverkehr/) | Strassenverkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.741%20Strassenverkehr/0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md">0.741.583.913.6</a> Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.)</details> |
+| [0.741](0.741%20Strassenverkehr/) | Strassenverkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.741%20Strassenverkehr/0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md">0.741.11</a> Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen)<br>📄 <a href="0.741%20Strassenverkehr/0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md">0.741.583.913.6</a> Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.)</details> |
 | [0.742](0.742%20Eisenbahnen/) | Eisenbahnen | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.742%20Eisenbahnen/0.742.1%20Bau%20und%20Betrieb/">0.742.1</a> Bau und Betrieb (18)</details> |
 | [0.747](0.747%20Schifffahrt/) | Schifffahrt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.747%20Schifffahrt/0.747.2%20Binnenschifffahrt/">0.747.2</a> Binnenschifffahrt (3)</details> |
