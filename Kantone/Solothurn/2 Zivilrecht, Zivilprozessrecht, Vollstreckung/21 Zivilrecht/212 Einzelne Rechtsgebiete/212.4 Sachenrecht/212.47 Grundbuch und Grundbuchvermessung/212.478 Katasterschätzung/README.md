@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [212.478.411](212.478.411%20Anhang%20zur%20Verordnung%20%C3%BCber%20die%20%C3%9Cberpr%C3%BCfung%20der%20allgemeinen%20Revision%20der%20Katastersch%C3%A4tzung.md) | Anhang zur Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung |  | 1978-07-20 | 1978-07-20 |
 | [212.478.42](212.478.42%20Verordnung%20%C3%BCber%20die%20Katastersch%C3%A4tzung.md) | Verordnung über die Katasterschätzung |  | 1953-09-11 | 1953-09-11 |
 | [212.478.451](212.478.451%20Allgemeine%20Revision%20der%20Katastersch%C3%A4tzung%20-%20Weisung%20I%20%28Bewertung%20von%20un%C3%BCberbautem%20Land%29.md) | Allgemeine Revision der Katasterschätzung: Weisung I (Bewertung von unüberbautem Land) |  | 1978-10-06 | 1978-10-06 |
+| [212.478.452](212.478.452%20Allgemeine%20Revision%20der%20Katastersch%C3%A4tzung%20-%20Weisung%20II%20%28Bewertung%20%C3%BCberbauter%20Grundst%C3%BCcke%29.md) | Allgemeine Revision der Katasterschätzung - Weisung II (Bewertung überbauter Grundstücke) |  | 1989-12-21 | 1989-12-21 |
