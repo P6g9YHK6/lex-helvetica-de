@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [451](451%20Bundesgesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHG%29.md) | Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG) | NHG | 1967-01-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [451.1](451.1%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28NHV%29.md) | Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV) | NHV | 1991-02-01 | 2000-03-01 ([AS 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20das%20Bundesinventar%20der%20sch%C3%BCtzenswerten%20Ortsbilder%20der%20Schweiz%20%28VISOS%29.md) | Verordnung vom 9. September 1981 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS) | VISOS | 1981-10-01 | 2000-06-01 ([AS 2000 1383](https://fedlex.data.admin.ch/eli/oc/2000/216)) |
+| [451.35](451.35%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Moorlandschaften%20von%20besonderer%20Sch%C3%B6nheit%E2%80%A6%20%28Moorlandschaftsverordnung%29.md) | Verordnung vom 1. Mai 1996 über den Schutz der Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) |  | 1996-07-01 | 2000-08-01 ([AS 2000 1869](https://fedlex.data.admin.ch/eli/oc/2000/288)) |
 | [451.41](451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md) | Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete |  | 1975-06-19 | 1975-06-19 ([AS 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md) | Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten |  | 1995-07-01 | 1995-07-01 ([AS 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [453](453%20Artenschutzverordnung%20%28ASchV%29.md) | Artenschutzverordnung vom 19. August 1981 (ASchV) | ASchV | 1981-09-01 | 2000-04-01 ([AS 2000 312](https://fedlex.data.admin.ch/eli/oc/2000/59)) |
