@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [171.300](171.300%20Gesetz%20betreffend%20Verschmelzung%20der%20Gemeinde%20Kleinh%C3%BCningen%20mit%20der%20Stadt%20Basel.md) | Gesetz betreffend Verschmelzung der Gemeinde Kleinhüningen mit der Stadt Basel |  | 1907-11-30 | 1907-11-30 |
 | [171.310](171.310%20Bekanntmachung%20betreffend%20das%20Inkrafttreten%20des%20Gesetzes%20%C3%BCber%20die%20Verschmelzung%20der%20Gemeinde%E2%80%A6.md) | Bekanntmachung betreffend das Inkrafttreten des Gesetzes über die Verschmelzung der Gemeinde Kleinhüningen mit der Stadt Basel |  | 1907-11-30 | 1907-11-30 |
+| [171.500](171.500%20Vertrag%20betreffend%20Verlegung%20der%20Gemeindegrenze%20zwischen%20der%20Stadt%20Basel%20und%20der%20Gemeinde%20Riehen.md) | Vertrag betreffend Verlegung der Gemeindegrenze zwischen der Stadt Basel und der Gemeinde Riehen |  | 1952-02-28 | 1952-02-28 |
 | [171.600](171.600%20Urkunde%20zur%20Sicherstellung%20des%20in%20die%20kantonale%20Verwaltung%20%C3%BCbergegangenen%20Verm%C3%B6gens%E2%80%A6.md) | Urkunde zur Sicherstellung des in die kantonale Verwaltung übergegangenen Vermögens der Stadtgemeinde Basel |  | 1876-06-26 | 1876-06-26 |
