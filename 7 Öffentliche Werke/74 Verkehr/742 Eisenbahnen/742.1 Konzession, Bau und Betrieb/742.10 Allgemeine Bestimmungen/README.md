@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.100](742.100%20Bundesgesetz%20betreffend%20das%20Konzept%20BAHN%202000.md) | Bundesgesetz vom 19. Dezember 1986 betreffend das Konzept BAHN 2000 |  | 1987-12-06 | 1999-01-01 ([AS 1999 769](https://fedlex.data.admin.ch/eli/oc/1999/117)) |
+| [742.100](742.100%20Bundesgesetz%20betreffend%20das%20Konzept%20BAHN%202000.md) | Bundesgesetz vom 19. Dezember 1986 betreffend das Konzept BAHN 2000 |  | 1987-12-06 | 2005-01-01 ([AS 2005 4773](https://fedlex.data.admin.ch/eli/oc/2005/635)) |
 | [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2003-02-01 ([AS 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [742.101.1](742.101.1%20Verordnung%20%C3%BCber%20Abgeltungen%2C%20Darlehen%20und%20Finanzhilfen%20nach%E2%80%A6%20%28Abgeltungsverordnung%2C%20ADFV%29.md) | Verordnung vom 18. Dezember 1995 über Abgeltungen, Darlehen und Finanzhilfen nach Eisenbahngesetz (Abgeltungsverordnung, ADFV) | ADFV | 1996-01-01 | 1999-01-01 ([AS 1999 1070](https://fedlex.data.admin.ch/eli/oc/1999/142)) |
 | [742.101.2](742.101.2%20Verordnung%20%C3%BCber%20die%20Anteile%20der%20Kantone%20an%20den%20Abgeltungen%20und%20Finanzhilfen%20im%20Regionalverkehr%20%28KAV%29.md) | Verordnung vom 18. Dezember 1995 über die Anteile der Kantone an den Abgeltungen und Finanzhilfen im Regionalverkehr (KAV) | KAV | 1996-01-01 | 2003-12-14 ([AS 2003 3833](https://fedlex.data.admin.ch/eli/oc/2003/558)) |
