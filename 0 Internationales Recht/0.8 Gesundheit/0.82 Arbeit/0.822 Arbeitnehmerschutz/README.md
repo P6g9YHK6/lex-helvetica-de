@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.822.712.6](0.822.712.6%20%C3%9Cbereinkommen%20Nr.%2016%20%C3%BCber%20die%20pflichtm%C3%A4ssige%20%C3%A4rztliche%20Untersuchung%20der%20in%20der%20Seeschifffahrt%E2%80%A6%20%281921%29.md) | Übereinkommen Nr. 16 vom 11. November 1921 über die pflichtmässige ärztliche Untersuchung der in der Seeschifffahrt beschäftigten Kinder und Jugendlichen |  | 1960-04-21 | 2004-11-03 ([AS 2005 1741](https://fedlex.data.admin.ch/eli/oc/2005/276)) |
 | [0.822.713.6](0.822.713.6%20%C3%9Cbereinkommen%20Nr.%2026%20%C3%BCber%20die%20Einrichtung%20von%20Verfahren%20zur%20Festsetzung%20von%20Mindestl%C3%B6hnen%20%281928%29.md) | Übereinkommen Nr. 26 vom 16. Juni 1928 über die Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen |  | 1948-05-08 | 2002-01-14 ([AS 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.713.9](0.822.713.9%20%C3%9Cbereinkommen%20Nr.%2029%20%C3%BCber%20Zwangs-%20oder%20Pflichtarbeit%20%281930%29.md) | Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit |  | 1941-05-23 | 2002-07-02 ([AS 2002 2915](https://fedlex.data.admin.ch/eli/oc/2002/426)) |
+| [0.822.715.5](0.822.715.5%20%C3%9Cbereinkommen%20Nr.%2045%20%C3%BCber%20die%20Besch%C3%A4ftigung%20von%20Frauen%20bei%20Untertagarbeiten%20in%20Bergwerken%20jeder%E2%80%A6%20%281935%29.md) | Übereinkommen Nr. 45 vom 21. Juni 1935 über die Beschäftigung von Frauen bei Untertagarbeiten in Bergwerken jeder Art |  | 1941-05-23 | 2004-11-04 ([AS 2005 1743](https://fedlex.data.admin.ch/eli/oc/2005/277)) |
 | [0.822.719.0](0.822.719.0%20%C3%9Cbereinkommen%20Nr.%2080%20%C3%BCber%20die%20teilweise%20Ab%C3%A4nderungen%20der%20von%20der%20Allgemeinen%20Konferenz%E2%80%A6%20%281946%29.md) | Übereinkommen Nr. 80 vom 9. Oktober 1946 über die teilweise Abänderungen der von der Allgemeinen Konferenz der Internationalen Arbeitsorganisation auf ihren ersten achtundzwanzig Tagungen angenommenen Übereinkommen zur Sicherstellung der künftigen Durchführung gewisser Kanzleiaufgaben, die in diesem Übereinkommen dem Generalsekretär des Völkerbundes übertragen waren, und zur Aufnahme bestimmter zusätzlicher Abänderungen, die sich durch die Auflösung des Völkerbundes und die Abänderung der Verfassung der Internationalen Arbeitsorganisation als notwendig erwiesen haben |  | 1947-05-28 | 2004-06-12 ([AS 2004 2845](https://fedlex.data.admin.ch/eli/oc/2004/348)) |
 | [0.822.719.1](0.822.719.1%20Internationales%20%C3%9Cbereinkommen%20Nr.%2081%20%C3%BCber%20die%20Arbeitsaufsicht%20in%20Gewerbe%20und%20Handel%20%281947%29.md) | Internationales Übereinkommen Nr. 81 vom 11. Juli 1947 über die Arbeitsaufsicht in Gewerbe und Handel |  | 1950-07-13 | 2004-10-22 ([AS 2005 1745](https://fedlex.data.admin.ch/eli/oc/2005/278)) |
 | [0.822.719.9](0.822.719.9%20%C3%9Cbereinkommen%20Nr.%2098%20%C3%BCber%20die%20Anwendung%20der%20Grunds%C3%A4tze%20des%20Vereinigungsrechtes%20und%20des%20Rechtes%E2%80%A6%20%281949%29.md) | Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen |  | 2000-08-17 | 2000-08-17 ([AS 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
