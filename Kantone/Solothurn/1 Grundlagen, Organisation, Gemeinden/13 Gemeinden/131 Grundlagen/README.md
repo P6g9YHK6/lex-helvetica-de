@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [131.6](131.6%20Aufsicht/) | Aufsicht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.6%20Aufsicht/131.651%20Reglement%20%C3%BCber%20die%20Amtsf%C3%BChrung%20der%20Sachwalter%20von%20B%C3%BCrgergemeinden.md">131.651</a> Reglement über die Amtsführung der Sachwalter von Bürgergemeinden<br>📄 <a href="131.6%20Aufsicht/131.654%20Gemeindesachwalter%20Verpflichtungs-%20und%20Ver%C3%A4usserungsgesch%C3%A4fte.md">131.654</a> Gemeindesachwalter Verpflichtungs- und Veräusserungsgeschäfte</details> |
+| [131.7](131.7%20Finanzausgleich/) | Finanzausgleich | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="131.7%20Finanzausgleich/131.722%20Verordnung%20%C3%BCber%20die%20Festsetzung%20von%20Kosteneinheiten%20im%20direkten%20Finanzausgleich.md">131.722</a> Verordnung über die Festsetzung von Kosteneinheiten im direkten Finanzausgleich</details> |
 
 ## Erlasse
 
