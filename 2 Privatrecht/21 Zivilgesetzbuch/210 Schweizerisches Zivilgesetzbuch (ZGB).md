@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040601/de"
-version_date: "2004-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 4. Mai 2004)
+vom 10. Dezember 1907 (Stand am 22. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -527,7 +527,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 ###### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Zur Beurkundung des Personenstandes werden Register geführt.
+<sup>1</sup> Zur Beurkundung des Personenstandes werden elektronische Regis-ter geführt.[^art_39-1]
 
 <sup>2</sup> Zum Personenstand gehören insbesondere:
 
@@ -537,7 +537,9 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 - 4. die Kantons- und Gemeindebürgerrechte;
 - 5. die Staatsangehörigkeit.
 
-###### II. Meldepflicht und Datenschutz
+[^art_39-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+###### II. Meldepflicht
 
 ###### Art. 40 <a id="art-40"></a>
 
@@ -545,7 +547,9 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Er kann vorsehen, dass Verstösse gegen die Meldepflicht mit Busse geahndet werden.
 
-<sup>3</sup> Er sorgt auf dem Gebiet der Beurkundung des Personenstandes für den Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden.
+<sup>3</sup> …[^art_40-1]
+
+[^art_40-1]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), mit Wirkung seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### III. Nachweis nicht streitiger Angaben
 
@@ -570,6 +574,28 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 ###### Art. 43 <a id="art-43"></a>
 
 Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensichtlichen Versehen oder Irrtum beruhen.
+
+###### V. Datenschutz und Bekanntgabe der Daten
+
+###### Art. 43*a*[^art_43a-1] <a id="art-43a"></a>
+
+<sup>1</sup> Der Bundesrat sorgt auf dem Gebiet der Beurkundung des Personenstandes für den Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden.
+
+<sup>2</sup> Er regelt die Bekanntgabe von Daten an Private, die ein unmittelbares schutzwürdiges Interesse nachweisen können.
+
+<sup>3</sup> Er bestimmt die Behörden ausserhalb des Zivilstandswesens, denen die zur Erfüllung ihrer gesetzlichen Aufgaben nötigen Daten regelmässig oder auf Anfrage bekannt gegeben werden. Vorbehalten bleiben die Vorschriften über die Bekanntgabe nach einem kantonalen Gesetz.
+
+<sup>4</sup> Auf Daten, die für die Überprüfung der Identität einer Person notwendig sind, haben im Abrufverfahren Zugriff:
+
+- 1. die ausstellenden Behörden nach dem Bundesgesetz vom 22. Juni 2001[^art_43a-2] über die Ausweise für Schweizer Staatsangehörige;
+- 2. die für die Führung des automatisierten Fahndungssystems nach Artikel 351bis des Strafgesetzbuches[^art_43a-3] zuständige Stelle des Bundes und die Filtrierstellen der im Fahndungssystem ausschreibenden kantonalen und städtischen Polizeikorps;
+- 3. die für die Führung des automatisierten Strafregisters nach Artikel 359 des Strafgesetzbuches zuständige Stelle des Bundes;
+- 4. die für die Nachforschungen nach vermissten Personen zuständige Stelle des Bundes[^art_43a-4].
+
+[^art_43a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+[^art_43a-2]: SR 143.1
+[^art_43a-3]: SR 311.0
+[^art_43a-4]: Zurzeit das Bundesamt für Polizei
 
 ##### B. Organisation
 
@@ -602,7 +628,26 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 - 4. Sie erlässt Verfügungen über die Anerkennung und die Eintragung im Ausland eingetretener Zivilstandstatsachen sowie ausländischer Entscheidungen, die den Personenstand betreffen.
 - 5. Sie sorgt für die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen.
 
-<sup>3</sup> Der Bund übt die Oberaufsicht aus.
+<sup>3</sup> Der Bund übt die Oberaufsicht aus. Er kann gegen Verfügungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie der Aufsichtsbehörden die kantonalen Rechtsmittel einlegen.[^art_45-1]
+
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+###### I*a*. Zentrale Datenbank
+
+###### Art. 45*a*[^art_45a-1] <a id="art-45a"></a>
+
+<sup>1</sup> Der Bund betreibt für die Kantone eine zentrale Datenbank.
+
+<sup>2</sup> Die Datenbank wird von den Kantonen finanziert. Die Kosten werden nach der Einwohnerzahl aufgeteilt.
+
+<sup>3</sup> Der Bundesrat regelt im Rahmen des Gesetzes und unter Mitwirkung der Kantone:
+
+- 1. das Verfahren der Zusammenarbeit;
+- 2. die Zugriffsrechte der Zivilstandsbehörden;
+- 3. die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen;
+- 4. die Archivierung.
+
+[^art_45a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### II. Haftung
 
@@ -612,7 +657,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>2</sup> Haftbar ist der Kanton; er kann auf die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben, Rückgriff nehmen.
 
-<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz[^art_46-1] Anwendung.
+<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz vom 14. März 1958[^art_46-1] Anwendung.
 
 [^art_46-1]: SR 170.32
 
@@ -643,6 +688,14 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 <sup>3</sup> Zur Sicherstellung eines fachlich zuverlässigen Vollzugs kann der Bundesrat Mindestanforderungen an die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen sowie an den Beschäftigungsgrad der Zivilstandsbeamtinnen und Zivilstandsbeamten erlassen.
 
 <sup>4</sup> Er legt die im Zivilstandswesen zu erhebenden Gebühren fest.
+
+<sup>5</sup> Er bestimmt, unter welchen Voraussetzungen es zulässig ist, auf elektronischem Weg:
+
+- 1. Zivilstandsfälle zu melden;
+- 2. Erklärungen zum Personenstand abzugeben;
+- 3. Mitteilungen und Registerauszüge zuzustellen.[^art_48-1]
+
+[^art_48-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
 
 ###### II. Kantonales Recht
 
@@ -1005,28 +1058,28 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 <sup>6</sup> Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^art_89bis-6] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge über:
 
 - 1. die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1),
-- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13a Abs. 8[^art_89bis-7]),
-- 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20a),
+- 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13*a* Abs. 8[^art_89bis-7]),
+- 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
 - 4. die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2 und 3),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
 - 6. die Verantwortlichkeit (Art. 52),
 - 7. die Kontrolle (Art. 53),
-- 8. die Interessenkonflikte (Art. 53a),
-- 9. die Teil- oder Gesamtliquidation (Art. 53b–53d),
-- 10. die Auflösung von Verträgen (Art. 53e),
-- 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56a, 57 und 59),
+- 8. die Interessenkonflikte (Art. 53*a*),
+- 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*),
+- 10. die Auflösung von Verträgen (Art. 53*e*),
+- 11. den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und Abs. 2–5, Art. 56*a*, 57 und 59),
 - 12. die Aufsicht (Art. 61, 62 und 64),
-- 13. die Gebühren (Art. 63a),
+- 13. die Gebühren (Art. 63*a*),
 - 14. die finanzielle Sicherheit (Art. 65 Abs. 1 und 3, Art. 66 Abs. 4, Art. 67 und 69),
-- 15. die Transparenz (Art. 65a),
-- 16. die Rückstellungen (Art. 65b),
+- 15. die Transparenz (Art. 65*a*),
+- 16. die Rückstellungen (Art. 65*b*),
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4),
 - 18. die Vermögensverwaltung (Art. 71),
 - 19. die Rechtspflege (Art. 73 und 74),
-- 20. die Strafbestimmungen (Art. 75 – 79),
-- 21. den Einkauf (Art. 79b),
-- 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79c),
-- 23. die Information der Versicherten (Art. 86b).[^art_89bis-8]
+- 20. die Strafbestimmungen (Art. 75–79),
+- 21. den Einkauf (Art. 79*b*),
+- 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-8]
 
 [^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379 381; BBl 1956 II 825).
 [^art_89bis-2]: SR 220
@@ -1659,7 +1712,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 #### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im allgemeinen
 
-[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach.
+[^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8*b* des SchlT hiernach.
 
 ##### A. Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten
 
@@ -1860,7 +1913,7 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 #### Sechster Titel:[^sechster_titel_das_güterrecht_der_ehegat-1] Das Güterrecht der Ehegatten
 
-[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach.
+[^sechster_titel_das_güterrecht_der_ehegat-1]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11*a* des SchlT hiernach.
 
 ##### Erster Abschnitt: Allgemeine Vorschriften
 
@@ -3630,7 +3683,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 [^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### VIII. Pflegekinderaufsicht
+###### VIII. Pflege-£ kinderaufsicht
 
 ###### Art. 316[^art_316-1] <a id="art-316"></a>
 
@@ -3719,7 +3772,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 [^art_323-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### E. Schutz des Kindesvermögens
+###### E. Schutz des Kindes-£ vermögens
 
 ###### I. Geeignete Massnahmen
 
@@ -10519,9 +10572,19 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Ein zur Zeit des Inkrafttretens des neuen Rechtes schwebendes Verfahren wird unter Anrechnung der abgelaufenen Zeit nach den Bestimmungen dieses Gesetzes neu begonnen oder auf Antrag der Beteiligten nach dem bisherigen Verfahren und unter Beobachtung der bisherigen Fristen zu Ende geführt.
 
-##### III. Juristische Personen
+##### II*a*. Zentrale Datenbank im Zivilstandswesen
 
 ###### Art. 6*a*[^art_6a-1] <a id="art-6a"></a>
+
+<sup>1</sup> Der Bundesrat regelt den Übergang von der bisherigen auf die elekt-ronische Registerführung.
+
+<sup>2</sup> Der Bund übernimmt die Investitionskosten bis zu 5 Millionen Franken.
+
+[^art_6a-1]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911 2913; BBl 2001 1639).
+
+##### III. Juristische Personen
+
+###### Art. 6*b*[^art_6b-1] <a id="art-6b"></a>
 
 <sup>1</sup> Personenverbände und Anstalten oder Stiftungen, die unter dem bisherigen Recht die Persönlichkeit erlangt haben, behalten sie unter dem neuen Recht bei, auch wenn sie nach dessen Bestimmungen die Persönlichkeit nicht erlangt hätten.
 
@@ -10529,7 +10592,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 <sup>3</sup> Der Inhalt der Persönlichkeit bestimmt sich für alle juristischen Personen, sobald dieses Gesetz in Kraft getreten ist, nach dem neuen Recht.
 
-[^art_6a-1]: Ursprünglich Art. 7.
+[^art_6b-1]: Ursprünglich Art. 6a. Vorher Art. 7.
 
 #### C. Familienrecht
 
@@ -11187,13 +11250,13 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### 4. Behandlung aufgehobener Rechte
 
-###### Art. 45[^art_45-1] <a id="art-45-2"></a>
+###### Art. 45[^art_45-2] <a id="art-45-2"></a>
 
 <sup>1</sup> Dingliche Rechte, die nach dem Grundbuchrecht nicht mehr begründet werden können, wie Eigentum an Bäumen auf fremdem Boden, Nutzungspfandrechte u. dgl. werden im Grundbuch nicht eingetragen, sind aber in zweckdienlicher Weise anzumerken.
 
 <sup>2</sup> Sind sie aus irgendwelchem Grunde untergegangen, so können sie nicht neu begründet werden.
 
-[^art_45-1]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
+[^art_45-2]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993 1005; BBl 1962 II 1461).
 
 ###### 5. Verschiebung der Einführung des Grundbuches
 
