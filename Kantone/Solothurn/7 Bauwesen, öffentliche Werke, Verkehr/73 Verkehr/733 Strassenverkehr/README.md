@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [733.7](733.7%20Signalisation/) | Signalisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="733.7%20Signalisation/733.73%20Signalisation%20von%20Baustellen%20im%20Strassengebiet.md">733.73</a> Signalisation von Baustellen im Strassengebiet<br>📄 <a href="733.7%20Signalisation/733.75%20Kostentragung%20f%C3%BCr%20Strassensignalisation.md">733.75</a> Kostentragung für Strassensignalisation</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [733.21](733.21%20Reglement%20der%20kantonalen%20Verkehrskommission%20%C3%BCber%20die%20Abgrenzung%20der%20Aufgaben%20der%20Gesamtkommission%E2%80%A6.md) | Reglement der kantonalen Verkehrskommission über die Abgrenzung der Aufgaben der Gesamtkommission, der Ausschüsse, und des Präsidenten oder der Präsidentin |  | 1995-07-04 | 1995-07-04 |
