@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [427.11](427.11%20Reglement%20f%C3%BCr%20die%20Hochschule%20f%C3%BCr%20Wirtschaft%20Freiburg.md) | Reglement für die Hochschule für Wirtschaft Freiburg |  | 2003-01-01 | 2003-01-01 |
 | [427.12](427.12%20Reglement%20%C3%BCber%20Zulassungsbedingungen%2C%20Promotion%20und%20Pr%C3%BCfungen%20an%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%E2%80%A6.md) | Reglement über Zulassungsbedingungen, Promotion und Prüfungen an der Hochschule für Wirtschaft Freiburg |  | 2003-01-01 | 2003-01-01 |
+| [427.2](427.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2004-06-01 | 2004-06-01 ([FR 2004_042](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2405/pdf_file)) |
