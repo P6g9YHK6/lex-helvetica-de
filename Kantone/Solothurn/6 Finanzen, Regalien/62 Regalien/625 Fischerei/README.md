@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [625.7](625.7%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.721%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Aare%2C%20soweit%20diese%20die%20Grenze%E2%80%A6.md">625.721</a> Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.731%20%C3%9Cbereinkunft%20mit%20dem%20Kanton%20Basel-%20Landschaft%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Fischfanges%E2%80%A6.md">625.731</a> Übereinkunft mit dem Kanton Basel- Landschaft über die Ausübung des Fischfanges in den interkantonalen Fischgewässern von Holderbank (Kanton Solothurn) und Langenbruck (Kanton Basel-Landschaft), dem Augstbach und dem Musbächlein</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [625.11](625.11%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1979-04-01 | 1979-04-01 |
