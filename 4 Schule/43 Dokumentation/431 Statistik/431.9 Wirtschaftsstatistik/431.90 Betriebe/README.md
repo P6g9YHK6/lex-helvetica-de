@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.903](431.903%20Verordnung%20%C3%BCber%20das%20Betriebs-%20und%20Unternehmensregister%20%28BURV%29.md) | Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV) | BURV | 1993-08-01 | 2003-10-01 ([AS 2003 3687](https://fedlex.data.admin.ch/eli/oc/2003/525)) |
+| [431.903](431.903%20Verordnung%20%C3%BCber%20das%20Betriebs-%20und%20Unternehmensregister%20%28BURV%29.md) | Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV) | BURV | 1993-08-01 | 2004-08-01 ([AS 2004 3373](https://fedlex.data.admin.ch/eli/oc/2004/433)) |
