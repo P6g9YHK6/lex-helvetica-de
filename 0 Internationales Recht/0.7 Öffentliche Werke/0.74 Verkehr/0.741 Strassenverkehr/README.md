@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Abkommen%20%C3%BCber%20die%20Vereinheitlichung%20der%20Wegezeichen%20%281931%29.md) | Abkommen vom 30. März 1931 über die Vereinheitlichung der Wegezeichen (mit Anlage) |  | 1935-04-19 | 1935-04-19 ([AS 50 1098](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.31](0.741.31%20%C3%9Cbereinkommen%20%C3%BCber%20das%20auf%20Strassenverkehrsunf%C3%A4lle%20anzuwendende%20Recht%20%281971%29.md) | Übereinkommen vom 4. Mai 1971 über das auf Strassenverkehrsunfälle anzuwendende Recht |  | 1987-01-02 | 2003-10-23 ([AS 2004 617](https://fedlex.data.admin.ch/eli/oc/2004/47)) |
 | [0.741.319.136](0.741.319.136%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281969%29.md) | Vertrag vom 30. Mai 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Schadendeckung bei Verkehrsunfällen |  | 1971-07-22 | 1971-07-22 ([AS 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.163](0.741.319.163%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281979%29.md) | Vertrag vom 23. Mai 1979 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Schadendeckung bei Verkehrsunfällen |  | 1981-06-01 | 1981-06-01 ([AS 1981 516](https://fedlex.data.admin.ch/eli/oc/1981/516_516_516)) |
 | [0.741.319.349](0.741.319.349%20Notenaustausch%20%C3%BCber%20die%20gegenseitige%20Deckung%20der%20Sch%C3%A4den%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28mit%20Begleitmemorandum%29.md) | Notenaustausch vom 16. Oktober 1958 über die gegenseitige Deckung der Schäden von Angehörigen der Schweiz und Frankreichs bei Motorfahrzeug-Unfällen (mit Begleitmemorandum) |  | 1958-07-01 | 1958-07-01 ([AS 1958 1045](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
