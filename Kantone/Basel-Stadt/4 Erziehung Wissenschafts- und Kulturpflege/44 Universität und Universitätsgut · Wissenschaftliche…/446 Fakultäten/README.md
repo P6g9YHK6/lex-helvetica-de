@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [446.630](446.630%20Ordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20f%C3%BCr%20die%20Promotion%20zum%20Doktor%E2%80%A6.md) | Ordnung der Wirtschaftswissenschaftlichen Fakultät für die Promotion zum Doktor der Staatswissenschaften |  | 2002-01-01 | 2002-01-01 |
 | [446.720](446.720%20Diplompr%C3%BCfungsordnung%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Diplomprüfungsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
 | [446.729](446.729%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
+| [446.730](446.730%20Promotionsordnung%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Promotionsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 2004-02-29 | 2004-02-29 |
 | [446.760](446.760%20Ordnung%20f%C3%BCr%20die%20pharmazeutischen%20Pr%C3%BCfungen%20ohne%20eidgen%C3%B6ssische%20G%C3%BCltigkeit.md) | Ordnung für die pharmazeutischen Prüfungen ohne eidgenössische Gültigkeit |  | 1987-04-06 | 1987-04-06 |
 | [446.770](446.770%20Gesch%C3%A4ftsordnung%20des%20Fakult%C3%A4tsausschusses%20f%C3%BCr%20pharmazeutische%20Pr%C3%BCfungen.md) | Geschäftsordnung des Fakultätsausschusses für pharmazeutische Prüfungen |  | 1951-04-01 | 1951-04-01 |
 | [446.800](446.800%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20f%C3%BCr%20Psychologie%20der%20Universit%C3%A4t%20Basel%20f%C3%BCr%20das%20Bachelor%E2%80%A6.md) | Studien- und Prüfungsordnung der Fakultät für Psychologie der Universität Basel für das Bachelor- und Masterstudium Psychologie |  | 2003-12-21 | 2003-12-21 |
