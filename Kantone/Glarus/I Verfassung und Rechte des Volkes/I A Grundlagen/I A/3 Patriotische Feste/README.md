@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [I A/3/1](I%20A-3-1%20Gesetz%20betreffend%20die%20Feier%20der%20N%C3%A4felser%20Fahrt.md) | Gesetz betreffend die Feier der Näfelser Fahrt |  | 1835-01-01 | 1835-01-01 |
+| [I A/3/1](I%20A-3-1%20Gesetz%20betreffend%20die%20Feier%20der%20N%C3%A4felser%20Fahrt.md) | Gesetz betreffend die Feier der Näfelser Fahrt |  | 1835-01-01 | 1835-05-24 |
