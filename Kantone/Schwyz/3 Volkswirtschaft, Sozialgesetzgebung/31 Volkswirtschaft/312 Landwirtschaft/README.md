@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [312.100](312.100%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20%28LG%29.md) | Gesetz über die Landwirtschaft | LG | 2005-01-01 | 2005-01-01 |
+| [312.111](312.111%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20%28LG-VV%29.md) | Vollzugsverordnung zum Gesetz über die Landwirtschaft | LG-VV | 2005-01-01 | 2005-01-01 |
+| [312.310](312.310%20Gesetz%20%C3%BCber%20land-%20und%20forstwirtschaftliche%20Flurgenossenschaften%20sowie%20Einzelmassnahmen%E2%80%A6.md) | Gesetz über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung |  | 2005-01-01 | 2005-01-01 |
 | [312.320](312.320%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20Melioration%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St.Gallen |  | 1995-10-25 | 1995-10-25 |
 | [312.320.1](312.320.1%20Interkantonale%20Vereinbarung%20betreffend%20die%20Melioration%20der%20Linthebene%20in%20den%20Kantonen%20Schwyz%20und%20St.%E2%80%A6.md) | Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen |  | 1997-01-01 | 1997-01-01 |
 | [312.420](312.420%20Kantonale%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%20%28VetG%29.md) | Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen | VetG | 2003-01-01 | 2003-01-01 |
