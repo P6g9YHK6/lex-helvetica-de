@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [28.1](28.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28AGSchKG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs | AGSchKG | 1892-01-01 | 1998-01-01 |
+| [28.1](28.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28AGSchKG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs | AGSchKG | 1892-01-01 | 1999-01-01 |
 | [28.17](28.17%20Beschluss%20betreffend%20die%20Personen%2C%20die%20bef%C3%A4higt%20sind%2C%20gegen%20die%20an%20den%20Staat%20gerichteten%E2%80%A6.md) | Beschluss betreffend die Personen, die befähigt sind, gegen die an den Staat gerichteten Zahlungsbefehle Rechtsvorschlag zu erheben, gemäss Artikel 65 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs |  | 1996-07-01 | 1996-07-01 |
 | [28.2](28.2%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1996-07-01 | 1996-07-01 |
 | [28.3](28.3%20Gesetz%20den%20Entscheidungen%20der%20Verwaltungsbeh%C3%B6rde%20die%20in%20Artikel%2080%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Gesetz den Entscheidungen der Verwaltungsbehörde die in Artikel 80 des eidgenössischen Schuldbetreibungs- und Konkursgesetzes vorgesehene exekutorische Kraft verleihend |  | 1996-07-01 | 1996-07-01 |
