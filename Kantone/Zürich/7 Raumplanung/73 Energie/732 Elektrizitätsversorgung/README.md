@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [732.2](732.2%20Beschluss%20des%20Kantonsrates%20betreffend%20Beteiligung%20des%20Kantons%20Z%C3%BCrich%20beim%20Erwerb%20der%20Kraftwerke%E2%80%A6.md) | Beschluss des Kantonsrates betreffend Beteiligung des Kantons Zürich beim Erwerb der Kraftwerke Beznau-Löntsch durch Übernahme von 38% oder 13 680 Stück der Aktien dieser Gesellschaft |  | 1914-07-06 | 1914-07-06 |
+| [732.212](732.212%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Grundkapitals%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%E2%80%A6.md) | Beschluss des Kantonsrates über die Erhöhung des Grundkapitals der Elektrizitätswerke des Kantons Zürich |  | 1975-09-29 | 1975-09-29 |
