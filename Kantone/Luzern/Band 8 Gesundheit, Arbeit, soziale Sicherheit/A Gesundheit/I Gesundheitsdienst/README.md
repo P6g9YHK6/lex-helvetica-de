@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [4](4%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Drogen/) | Heilmittel, Betäubungsmittel, Drogen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="4%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Drogen/830%20Heilmittelverordnung.md">830</a> Heilmittelverordnung<br>📄 <a href="4%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Drogen/832%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Heilmittel.md">832</a> Interkantonale Vereinbarung über die Kontrolle der Heilmittel</details> |
-| [5](5%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Krankheitsbek%C3%A4mpfung/838%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20den%20Strahlenschutz.md">838</a> Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz</details> |
+| [5](5%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Krankheitsbek%C3%A4mpfung/835%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20%C3%BCbertragbarer%E2%80%A6%20%28Tuberkulosegesetz%2C%20KEpV%29.md">835</a> Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) und zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose (Tuberkulosegesetz)<br>📄 <a href="5%20Krankheitsbek%C3%A4mpfung/838%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20den%20Strahlenschutz.md">838</a> Vollzugsverordnung zur eidgenössischen Verordnung über den Strahlenschutz</details> |
