@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [814.03](814.03%20Verordnung%20des%20Regierungsrates%20zur%20Umweltschutzgesetzgebung%20%28USGV%29.md) | Verordnung des Regierungsrates zur Umweltschutzgesetzgebung | USGV | 1998-05-26 | 1998-05-26 |
 | [814.041](814.041%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20die%20Abfallbewirtschaftung%20%28Abfallverordnung%29.md) | Verordnung des Regierungsrates zum Gesetz über die Abfallbewirtschaftung | Abfallverordnung | 1995-07-15 | 1995-07-15 |
 | [814.042](814.042%20Regierungsratsbeschluss%20betreffend%20Festlegung%20eines%20Einzugsgebietes%20nach%20Art.%2018%20TVA%20und%20%C2%A7%2010%E2%80%A6.md) | Regierungsratsbeschluss betreffend Festlegung eines Einzugsgebietes nach Art. 18 TVA und § 10 AbfallG für die Kehrichtverbrennungsanlage Weinfelden |  | 1996-10-01 | 1996-10-01 |
