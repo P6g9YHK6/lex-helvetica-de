@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [30](30%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="30%20Gesundheit/300.100%20Gesundheitsgesetz%20%28GesG%29.md">300.100</a> Gesundheitsgesetz</details> |
 | [31](31%20Medizinalpersonen%20%C2%B7%20Komplement%C3%A4rmedizin/) | Medizinalpersonen · Komplementärmedizin | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Medizinalpersonen%20%C2%B7%20Komplement%C3%A4rmedizin/310.220%20Reglement%20betreffend%20die%20Stellvertretung%20und%20Assistenz%20von%20%C3%84rzten%2C%20Zahn%C3%A4rzten%20und%20Tier%C3%A4rzten.md">310.220</a> Reglement betreffend die Stellvertretung und Assistenz von Ärzten, Zahnärzten und Tierärzten</details> |
 | [32](32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/) | Krankheiten · Kranken- und Betagtenpflege | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/321%20%C3%9Cbertragbare%20Krankheiten/">321</a> Übertragbare Krankheiten (2)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/322%20Alkohol-%20und%20Drogenmissbrauch/">322</a> Alkohol- und Drogenmissbrauch (1)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/328%20Zahnhygiene/">328</a> Zahnhygiene (1)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/329%20%C3%84rztliche%20Versorgung%20%C2%B7%20Spitalexterne%20Kranken%E2%80%A6/">329</a> Ärztliche Versorgung · Spitalexterne Kranken- und Betagtenpflege (1)</details> |
 | [33](33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/) | Spitäler · Sanitätsdienst | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/331%20%C3%96ffentliche%20Spit%C3%A4ler/">331</a> Öffentliche Spitäler (1)<br>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/332%20Nichtstaatliche%20Spit%C3%A4ler/">332</a> Nichtstaatliche Spitäler (5)</details> |
