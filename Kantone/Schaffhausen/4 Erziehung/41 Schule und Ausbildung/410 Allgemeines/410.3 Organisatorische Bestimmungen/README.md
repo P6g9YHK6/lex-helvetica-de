@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [410.301](410.301%20Gesch%C3%A4ftsordnung%20des%20Erziehungsrates%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung des Erziehungsrates des Kantons Schaffhausen |  | 1985-09-23 | 1985-09-23 |
+| [410.302](410.302%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Lehrerkonferenzen%20%28Konferenzreglement%29.md) | Verordnung des Erziehungsrates über die Lehrerkonferenzen | Konferenzreglement | 2004-09-01 | 2004-09-01 |
