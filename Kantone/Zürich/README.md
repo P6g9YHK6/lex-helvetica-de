@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
@@ -11,7 +11,7 @@
 | [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (3)</details> |
 | [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (1)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (2)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (1)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (3)<br>📂 <a href="2%20Gerichtsorganisation/27%20Zivilprozess/">27</a> Zivilprozess (1)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
 | [4](4%20Bildung/) | Bildung – Dokumentation – Kultur | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Bildung/">41</a> Bildung (2)<br>📂 <a href="4%20Bildung/43%20Dokumentation/">43</a> Dokumentation (3)</details> |
-| [5](5%20Milit%C3%A4r/) | Militär – Bevölkerungsschutz – Polizei – Tierschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4r/51%20Milit%C3%A4r/">51</a> Militär (3)<br>📂 <a href="5%20Milit%C3%A4r/55%20Polizei/">55</a> Polizei (1)</details> |
+| [5](5%20Milit%C3%A4r/) | Militär – Bevölkerungsschutz – Polizei – Tierschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4r/51%20Milit%C3%A4r/">51</a> Militär (3)<br>📂 <a href="5%20Milit%C3%A4r/55%20Polizei/">55</a> Polizei (2)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/672%20Gegenrechtserkl%C3%A4rungen/">672</a> Gegenrechtserklärungen (7)</details> |
 | [7](7%20Raumplanung/) | Raumplanung – Baurecht – Umwelt – Energie – Verkehr | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (8)<br>📂 <a href="7%20Raumplanung/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Raumplanung/74%20Verkehr/">74</a> Verkehr (2)<br>📂 <a href="7%20Raumplanung/78%20Enteignung/">78</a> Enteignung (1)</details> |
 | [8](8%20Gesundheit/) | Gesundheit – Arbeit – Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/86%20Feuerpolizei%20und%20Feuerwehrwesen/">86</a> Feuerpolizei und Feuerwehrwesen. Gebäudeversicherung (2)</details> |
