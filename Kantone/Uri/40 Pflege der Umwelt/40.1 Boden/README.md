@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [40.12](40.12%20Wasserbau/) | Wasserbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.12%20Wasserbau/40.1215%20Rahmenkredit%20f%C3%BCr%20das%20Hochwasserschutz-Mehrjahresprogramm%201983%E2%80%931992.md">40.1215</a> Rahmenkredit für das Hochwasserschutz-Mehrjahresprogramm 1983–1992<br>📄 <a href="40.12%20Wasserbau/40.1225%20Gesetz%20%C3%BCber%20das%20Reussdelta.md">40.1225</a> Gesetz über das Reussdelta</details> |
+| [40.14](40.14%20Elementarschadenhilfe%2C%20Geb%C3%A4udeversicherung/) | Elementarschadenhilfe, Gebäudeversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.14%20Elementarschadenhilfe%2C%20Geb%C3%A4udeversicherung/40.1405%20Reglement%20%C3%BCber%20die%20Bemessung%20der%20Staatshilfe%20bei%20Elementarsch%C3%A4den.md">40.1405</a> Reglement über die Bemessung der Staatshilfe bei Elementarschäden</details> |
