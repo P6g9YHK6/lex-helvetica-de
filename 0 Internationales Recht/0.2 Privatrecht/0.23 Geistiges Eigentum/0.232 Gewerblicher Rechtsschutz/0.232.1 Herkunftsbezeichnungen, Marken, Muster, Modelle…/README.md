@@ -1,0 +1,11 @@
+# 📂 SR 0.232.1: Herkunftsbezeichnungen, Marken, Muster, Modelle, Erfindungspatente, Schutz von Pflanzenzüchtungen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.232.11](0.232.11%20Herkunftsbezeichnungen%2C%20Marken/) | Herkunftsbezeichnungen, Marken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.232.11%20Herkunftsbezeichnungen%2C%20Marken/0.232.112.936.7%20Erkl%C3%A4rung%20mit%20Grossbritannien%20betreffend%20den%20gegenseitigen%20Schutz%20der%20Fabrik-%20und%20Handelsmarken%20%281880%29.md">0.232.112.936.7</a> Erklärung vom 6. November 1880 zwischen der Schweiz und Grossbritannien betreffend den gegenseitigen Schutz der Fabrik- und Handelsmarken</details> |
