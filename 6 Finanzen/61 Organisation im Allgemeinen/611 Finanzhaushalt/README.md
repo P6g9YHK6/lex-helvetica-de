@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 6. Oktober 1989 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 1990-07-01 | 2003-12-01 ([AS 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
+| [611.0](611.0%20Bundesgesetz%20%C3%BCber%20den%20eidgen%C3%B6ssischen%20Finanzhaushalt%20%28Finanzhaushaltgesetz%2C%20FHG%29.md) | Bundesgesetz vom 6. Oktober 1989 über den eidgenössischen Finanzhaushalt (Finanzhaushaltgesetz, FHG) | FHG | 1990-07-01 | 2003-12-20 ([AS 2003 5191](https://fedlex.data.admin.ch/eli/oc/2003/764)) |
 | [611.01](611.01%20Finanzhaushaltverordnung%20%28FHV%29.md) | Finanzhaushaltverordnung vom 11. Juni 1990 (FHV) | FHV | 1990-07-01 | 2003-04-01 ([AS 2003 537](https://fedlex.data.admin.ch/eli/oc/2003/115)) |
 | [611.010](611.010%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Verbesserung%20des%20Bundeshaushaltes.md) | Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes |  | 1975-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [611.014](611.014%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Abgaben%20und%20Geb%C3%BChren%20durch%E2%80%A6%20%28EBK-Geb%C3%BChrenverordnung%2C%20EBK-GebV%29.md) | Verordnung vom 2. Dezember 1996 über die Erhebung von Abgaben und Gebühren durch die Eidgenössische Bankenkommission (EBK-Gebührenverordnung, EBK-GebV) | EBK-GebV | 1997-02-01 | 2003-11-01 ([AS 2003 3701](https://fedlex.data.admin.ch/eli/oc/2003/526)) |
