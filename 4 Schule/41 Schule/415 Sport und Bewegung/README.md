@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [415.0](415.0%20Bundesgesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Turnen%20und%20Sport.md) | Bundesgesetz vom 17. März 1972 über die Förderung von Turnen und Sport |  | 1972-07-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [415.01](415.01%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Turnen%20und%20Sport%20%28Sportf%C3%B6rderungsverordnung%29.md) | Verordnung vom 21. Oktober 1987 über die Förderung von Turnen und Sport (Sportförderungsverordnung) |  | 1988-01-01 | 2001-01-01 ([AS 2000 2966](https://fedlex.data.admin.ch/eli/oc/2000/533)) |
+| [415.31](415.31%20Verordnung%20%C3%BCber%20Jugend%20und%20Sport%20%28J%2BS%20V%29.md) | Verordnung vom 10. November 1980 über Jugend und Sport (J+S V) | J+S V | 1980-12-01 | 2001-01-01 ([AS 2000 2974](https://fedlex.data.admin.ch/eli/oc/2000/534)) |
 | [415.32](415.32%20Verordnung%20%C3%BCber%20Bundesleistungen%20im%20Seniorensport.md) | Verordnung vom 15. Dezember 1998 über Bundesleistungen im Seniorensport |  | 1999-01-01 | 1999-01-01 ([AS 1999 587](https://fedlex.data.admin.ch/eli/oc/1999/79)) |
 | [415.75](415.75%20Verordnung%20%C3%BCber%20das%20Fachhochschul-Diplomstudium%20Sport%20an%20der%20Eidgen%C3%B6ssischen%20Sportschule%20Magglingen.md) | Verordnung über das Fachhochschul-Diplomstudium Sport an der Eidgenössischen Sportschule Magglingen |  | 1998-06-01 | 2000-07-01 ([AS 2000 1551](https://fedlex.data.admin.ch/eli/oc/2000/238)) |
