@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Erlasse
 
@@ -52,6 +52,7 @@
 | [0.748.127.195.94](0.748.127.195.94%20Zweiseitiges%20Abkommen%20mit%20der%20Bundesrepublik%20Nigeria%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Zweiseitiges Abkommen vom 12. September 1980 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Nigeria über den Luftverkehr (mit Anhang) |  | 1981-11-19 | 1981-11-19 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.98](0.748.127.195.98%20Abkommen%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20mit%20Norwegen%20%281954%29.md) | Abkommen vom 30. Dezember 1954 über den regelmässigen Luftverkehr zwischen der Schweiz und Norwegen |  | 1957-04-04 | 1997-02-12 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.196.16](0.748.127.196.16%20Abkommen%20mit%20dem%20Sultanat%20Oman%20%C3%BCber%20den%20Luftlinienverkehr%20%281986%29.md) | Abkommen vom 27. September 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Sultanat Oman über den Luftlinienverkehr (mit Anhang) |  | 1993-02-04 | 1993-02-04 ([AS 1993 1930](https://fedlex.data.admin.ch/eli/oc/1993/1930_1930_1930)) |
+| [0.748.127.196.21](0.748.127.196.21%20Abkommen%20mit%20der%20Republik%20Usbekistan%20%C3%BCber%20den%20Luftlinienverkehr%20%281994%29.md) | Abkommen vom 14. Juli 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Usbekistan über den Luftlinienverkehr (mit Anhang) |  | 1997-04-11 | 1997-04-11 ([AS 2002 525](https://fedlex.data.admin.ch/eli/oc/2002/119)) |
 | [0.748.127.196.27](0.748.127.196.27%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20der%20Republik%20Panama%20%281964%29.md) | Abkommen vom 21. April 1964 über Luftverkehrslinien zwischen der Schweizerischen Eidgenossenschaft und der Republik Panama |  | 1966-03-29 | 1966-03-29 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.32](0.748.127.196.32%20Abkommen%20mit%20der%20Republik%20Paraguay%20%C3%BCber%20den%20Luftlinienverkehr%20%281985%29.md) | Abkommen vom 5. Juni 1985 zwischen der Schweizerischen Eidgenossenschaft und der Republik Paraguay über den Luftlinienverkehr (mit Anhang) |  | 1987-11-06 | 1987-11-06 ([AS 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
