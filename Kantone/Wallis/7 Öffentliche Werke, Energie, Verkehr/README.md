@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [71](71%20Enteignung/) | Enteignung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/710.2%20Zusatz-Gesetz%20zum%20Gesetz%20betreffend%20Expropriation%20zum%20Zwecke%20%C3%B6ffentlichen%20Nutzens.md">710.2</a> Zusatz-Gesetz zum Gesetz betreffend Expropriation zum Zwecke öffentlichen Nutzens<br>📄 <a href="71%20Enteignung/710.200%20Beschluss%20betreffend%20Vollziehung%20des%20Artikels%2015%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">710.200</a> Beschluss betreffend Vollziehung des Artikels 15 des Bundesgesetzes über die Enteignung</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau/">721</a> Wasserbau (1)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Strassen/">725</a> Strassen (2)</details> |
+| [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/730.102%20Beschluss%20betreffend%20die%20Nutzung%20des%20Grundwassers%2C%20der%20Seen%20oder%20Wasserl%C3%A4ufe%20zur%20Gewinnung%E2%80%A6.md">730.102</a> Beschluss betreffend die Nutzung des Grundwassers, der Seen oder Wasserläufe zur Gewinnung thermischer Energie</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (1)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen%20und%20Skilifte/">743</a> Seilbahnen und Skilifte (1)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (1)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (2)</details> |
