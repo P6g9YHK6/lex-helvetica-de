@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [170.111](170.111%20Reglement%20%C3%BCber%20die%20Justizverwaltung.md) | Reglement über die Justizverwaltung |  | 2004-05-01 | 2004-05-01 |
 | [170.21](170.21%20Verordnung%20%C3%BCber%20die%20Aufgaben%20des%20Ersten%20Staatsanwaltes.md) | Verordnung über die Aufgaben des Ersten Staatsanwaltes |  | 1989-01-01 | 1989-01-01 |
 | [170.4](170.4%20Verordnung%20%C3%BCber%20das%20Verfahren%20im%20Bereich%20des%20Konsumentenschutzes.md) | Verordnung über das Verfahren im Bereich des Konsumentenschutzes |  | 1984-03-01 | 1984-03-01 |
 | [178](178%20Anwaltsgesetz%20Basel-Landschaft.md) | Anwaltsgesetz Basel-Landschaft |  | 2003-01-01 | 2003-01-01 |
