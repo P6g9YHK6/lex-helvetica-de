@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
 | [153.180](153.180%20Beschluss%20des%20Regierungsrates%20betreffend%20Neuordnung%20des%20Verwaltungs-%20und%20Rekursverfahrens.md) | Beschluss des Regierungsrates betreffend Neuordnung des Verwaltungs- und Rekursverfahrens |  | 1977-07-01 | 1977-07-01 |
 | [153.200](153.200%20Verordnung%20betreffend%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20in%20ausserordentlichen%20Lagen%20%28KKO%20VO%29.md) | Verordnung betreffend Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen | KKO VO | 1999-03-14 | 1999-03-14 |
+| [153.320](153.320%20Verordnung%20zur%20Informatiksicherheit%20%28ISV%29.md) | Verordnung zur Informatiksicherheit | ISV | 2002-04-28 | 2002-04-28 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
 | [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 1998-11-01 |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
