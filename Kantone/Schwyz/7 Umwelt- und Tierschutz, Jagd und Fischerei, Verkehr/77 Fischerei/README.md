@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [771.100](771.100%20Gesetz%20%C3%BCber%20die%20Fischerei.md) | Gesetz über die Fischerei |  | 1994-06-30 | 1994-06-30 |
+| [771.110](771.110%20Kantonale%20Fischereiverordnung%20%28KFG%29.md) | Kantonale Fischereiverordnung | KFG | 2001-01-01 | 2001-01-01 |
 | [772.111.1](772.111.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [772.310](772.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Fischerei im Zugersee |  | 1969-07-02 | 1969-07-02 |
 | [772.310.1](772.310.1%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
