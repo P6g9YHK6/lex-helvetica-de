@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 188](https://img.shields.io/badge/Erlasse-188-A3261F)
+![Erlasse: 189](https://img.shields.io/badge/Erlasse-189-A3261F)
 
 ## Bereiche
 
@@ -24,7 +24,7 @@
 | [SO](Solothurn/) | Solothurn | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="Solothurn/1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/">1</a> Grundlagen, Organisation, Gemeinden (1)<br>📂 <a href="Solothurn/2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozessrecht, Vollstreckung (3)<br>📂 <a href="Solothurn/4%20Schule%2C%20Kirche%2C%20Kultur/">4</a> Schule, Kirche, Kultur (11)<br>📂 <a href="Solothurn/5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/">5</a> Polizei, Militär, Zivilschutz (1)<br>📂 <a href="Solothurn/6%20Finanzen%2C%20Regalien/">6</a> Finanzen, Regalien (1)<br>📂 <a href="Solothurn/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Verkehr (1)<br>📂 <a href="Solothurn/8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/">8</a> Gesundheit, Arbeit, Sozialrecht (2)</details> |
 | [SG](St.%20Gallen/) | St. Gallen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="St.%20Gallen/1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">1</a> Grundlagen und Organisation von Kanton und Gemeinden (4)</details> |
 | [TG](Thurgau/) | Thurgau | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (9)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)<br>📂 <a href="Thurgau/7%20Bauwesen/">7</a> Bauwesen - Öffentliche Werke - Energie - Verkehr (2)</details> |
-| [UR](Uri/) | Uri | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)</details> |
+| [UR](Uri/) | Uri | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)<br>📂 <a href="Uri/40%20Pflege%20der%20Umwelt/">40</a> Pflege der Umwelt - Nutzung der Natur (1)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (5)<br>📂 <a href="Wallis/4%20Schule/">4</a> Schule - Wissenschaft - Kultur (1)</details> |
 | [ZG](Zug/) | Zug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (3)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)</details> |
 | [ZH](Z%C3%BCrich/) | Zürich | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (8)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (3)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (2)<br>📂 <a href="Z%C3%BCrich/9%20Volkswirtschaft/">9</a> Volkswirtschaft (1)</details> |
