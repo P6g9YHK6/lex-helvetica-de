@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [10.1](10.1%20Volksschule/) | Volksschule | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="10.1%20Volksschule/10.11%20Grundlagen/">10.11</a> Grundlagen (1)<br>📂 <a href="10.1%20Volksschule/10.12%20Lehrpersonen/">10.12</a> Lehrpersonen (3)<br>📂 <a href="10.1%20Volksschule/10.13%20Lehreinrichtungen/">10.13</a> Lehreinrichtungen (1)<br>📂 <a href="10.1%20Volksschule/10.14%20Schulbetrieb/">10.14</a> Schulbetrieb (6)<br>📂 <a href="10.1%20Volksschule/10.16%20Sonderp%C3%A4dagogik/">10.16</a> Sonderpädagogik (1)</details> |
+| [10.1](10.1%20Volksschule/) | Volksschule | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="10.1%20Volksschule/10.11%20Grundlagen/">10.11</a> Grundlagen (1)<br>📂 <a href="10.1%20Volksschule/10.12%20Lehrpersonen/">10.12</a> Lehrpersonen (3)<br>📂 <a href="10.1%20Volksschule/10.13%20Lehreinrichtungen/">10.13</a> Lehreinrichtungen (2)<br>📂 <a href="10.1%20Volksschule/10.14%20Schulbetrieb/">10.14</a> Schulbetrieb (6)<br>📂 <a href="10.1%20Volksschule/10.16%20Sonderp%C3%A4dagogik/">10.16</a> Sonderpädagogik (1)</details> |
 | [10.2](10.2%20Mittelschule%2C%20Fachhochschule%2C%20Hochschule%2C%20Stipendien/) | Mittelschule, Fachhochschule, Hochschule, Stipendien | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="10.2%20Mittelschule%2C%20Fachhochschule%2C%20Hochschule%2C%20Stipendien/10.24%20Kantonale%20Mittelschule/">10.24</a> Kantonale Mittelschule (1)<br>📂 <a href="10.2%20Mittelschule%2C%20Fachhochschule%2C%20Hochschule%2C%20Stipendien/10.25%20Lehrerseminar/">10.25</a> Lehrerseminar (1)<br>📂 <a href="10.2%20Mittelschule%2C%20Fachhochschule%2C%20Hochschule%2C%20Stipendien/10.29%20Fachhochschule%2C%20Hochschule/">10.29</a> Fachhochschule, Hochschule (1)</details> |
 | [10.3](10.3%20Ausbildungsabschl%C3%BCsse/) | Ausbildungsabschlüsse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10.3%20Ausbildungsabschl%C3%BCsse/10.3101%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md">10.3101</a> Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen</details> |
 | [10.4](10.4%20Sport/) | Sport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="10.4%20Sport/10.4111%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Turnen%20und%20Sport%20%28Sportverordnung%29.md">10.4111</a> Verordnung über die Förderung von Turnen und Sport<br>📄 <a href="10.4%20Sport/10.4114%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md">10.4114</a> Reglement über Turnen und Sport in der Schule<br>📄 <a href="10.4%20Sport/10.4115%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20an%20den%20Berufsschulen%20des%20Kantons%20Uri.md">10.4115</a> Reglement über Turnen und Sport an den Berufsschulen des Kantons Uri</details> |
