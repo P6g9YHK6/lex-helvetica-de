@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [17](17%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Organisation%20des%20Kantons/170%20Politische%20Beh%C3%B6rden%20und%20Mitarbeitende/">170</a> Politische Behörden und Mitarbeitende (2)<br>📂 <a href="17%20Organisation%20des%20Kantons/175%20Regionen%20und%20Gemeinden/">175</a> Regionen und Gemeinden (1)</details> |
+| [18](18%20Publikation%20der%20Erlasse/) | Publikation der Erlasse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="18%20Publikation%20der%20Erlasse/180.100%20Verordnung%20%C3%BCber%20die%20Herausgabe%20eines%20neuen%20B%C3%BCndner%20Rechtsbuches%E2%80%A6%20%28Publikationsgesetz%2C%20PuG%29.md">180.100</a> Verordnung über die Herausgabe eines neuen Bündner Rechtsbuches und die Weiterführung der Amtlichen Gesetzessammlung</details> |
