@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [127.10](127.10%20Gesetz%20%C3%BCber%20die%20Rechtsanw%C3%A4lte%20und%20Rechtsanw%C3%A4ltinnen%20%28Anwaltsgesetz%2C%20AnwG%29.md) | Gesetz über die Rechtsanwälte und Rechtsanwältinnen | Anwaltsgesetz, AnwG | 2001-01-01 | 2001-01-01 |
+| [127.10](127.10%20Gesetz%20%C3%BCber%20die%20Rechtsanw%C3%A4lte%20und%20Rechtsanw%C3%A4ltinnen%20%28Anwaltsgesetz%2C%20AnwG%29.md) | Gesetz über die Rechtsanwälte und Rechtsanwältinnen | Anwaltsgesetz, AnwG | 2001-01-01 | 2004-01-01 ([SO GS 98, 133](https://bgs.so.ch/api/de/change_documents/file_dictionaries/140/pdf_file)) |
 | [127.11](127.11%20Verordnung%20%C3%BCber%20das%20Anwaltsregister.md) | Verordnung über das Anwaltsregister |  | 2002-08-01 | 2003-11-01 ([SO GS 98, 167](https://bgs.so.ch/api/de/change_documents/file_dictionaries/152/pdf_file)) |
