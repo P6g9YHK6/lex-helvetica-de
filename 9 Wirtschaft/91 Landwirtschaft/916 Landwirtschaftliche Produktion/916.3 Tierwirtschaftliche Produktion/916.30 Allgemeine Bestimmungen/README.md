@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.307.11](916.307.11%20Verordnung%20des%20BLW%20%C3%BCber%20die%20GVO-Futtermittelliste.md) | Verordnung des BLW vom 16. Juni 1999 über die GVO-Futtermittelliste |  | 1999-07-01 | 1999-07-01 ([AS 1999 2102](https://fedlex.data.admin.ch/eli/oc/1999/327)) |
+| [916.307.11](916.307.11%20Verordnung%20des%20BLW%20%C3%BCber%20die%20GVO-Futtermittelliste.md) | Verordnung des BLW vom 16. Juni 1999 über die GVO-Futtermittelliste |  | 1999-07-01 | 2000-09-01 ([AS 2000 2037](https://fedlex.data.admin.ch/eli/oc/2000/306)) |
