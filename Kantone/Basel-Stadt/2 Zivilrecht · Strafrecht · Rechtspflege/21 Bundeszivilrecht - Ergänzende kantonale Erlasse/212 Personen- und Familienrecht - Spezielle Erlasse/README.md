@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [212.150](212.150%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20das%20Internationale%20Privatrecht.md) | Gesetz betreffend Einführung des Bundesgesetzes über das Internationale Privatrecht |  | 1988-01-01 | 1988-01-01 |
 | [212.300](212.300%20Verordnung%20in%20Ausf%C3%BChrung%20von%20%C2%A7%2098%20des%20Einf%C3%BChrungsgesetzes%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Verordnung in Ausführung von § 98 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch |  | 1929-04-30 | 1929-04-30 |
+| [212.400](212.400%20Kindes-%20und%20Erwachsenenschutzgesetz%20%5B1%5D%20%28KESG%29.md) | Kindes- und Erwachsenenschutzgesetz [1] | KESG | 2001-03-11 | 2001-03-11 |
