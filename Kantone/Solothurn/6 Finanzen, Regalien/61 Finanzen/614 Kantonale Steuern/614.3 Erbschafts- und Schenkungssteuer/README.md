@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [614.352.103](614.352.103%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Solothurn%20und%20Waadt%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Solothurn und Waadt über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1910-10-01 | 1910-10-01 |
 | [614.352.104](614.352.104%20Gegenrechtszusicherung%20an%20den%20Kanton%20Basel-Landschaft.md) | Gegenrechtszusicherung an den Kanton Basel-Landschaft |  | 1912-04-09 | 1912-04-09 |
 | [614.352.106](614.352.106%20Gegenrechtszusicherung%20an%20den%20Kanton%20Freiburg.md) | Gegenrechtszusicherung an den Kanton Freiburg |  | 1926-04-24 | 1926-04-24 |
+| [614.352.107](614.352.107%20Gegenrechtszusicherung%20an%20den%20Kanton%20St.%20Gallen.md) | Gegenrechtszusicherung an den Kanton St. Gallen |  | 1930-06-14 | 1930-06-14 |
 | [614.352.21](614.352.21%20Gegenrechtszusicherung%20an%20Deutschland.md) | Gegenrechtszusicherung an Deutschland |  | 1928-11-26 | 1928-11-26 |
 | [614.352.23](614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md) | Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz |  | 1903-06-19 | 1903-06-19 |
