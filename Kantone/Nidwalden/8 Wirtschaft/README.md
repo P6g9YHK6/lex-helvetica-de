@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [83](83%20Forstwesen/) | Forstwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="83%20Forstwesen/831.2%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Haurechte%20im%20Hinterberg%2C%20Ennetmoos.md">831.2</a> Übereinkunft über die Haurechte im Hinterberg, Ennetmoos vom 22. Juni 1850</details> |
 | [84](84%20Jagd%20und%20Fischerei/) | Jagd und Fischerei | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Jagd%20und%20Fischerei/841%20Jagd%20und%20Vogelschutz/">841</a> Jagd und Vogelschutz (13)<br>📂 <a href="84%20Jagd%20und%20Fischerei/842%20Fischerei/">842</a> Fischerei (6)</details> |
 | [85](85%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Industrie%20und%20Gewerbe/852%20Bergbau/">852</a> Bergbau (1)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/853%20Salz/">853</a> Salz (2)</details> |
-| [86](86%20Handel/) | Handel | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Handel/862%20Mass%20und%20Gewicht/">862</a> Mass und Gewicht (1)<br>📂 <a href="86%20Handel/865%20Tourismusf%C3%B6rderung/">865</a> Tourismusförderung (1)<br>📂 <a href="86%20Handel/867%20Versicherungen/">867</a> Versicherungen (3)</details> |
+| [86](86%20Handel/) | Handel | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Handel/862%20Mass%20und%20Gewicht/">862</a> Mass und Gewicht (2)<br>📂 <a href="86%20Handel/865%20Tourismusf%C3%B6rderung/">865</a> Tourismusförderung (1)<br>📂 <a href="86%20Handel/867%20Versicherungen/">867</a> Versicherungen (3)</details> |
