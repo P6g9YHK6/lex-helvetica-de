@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172.010.21](172.010.21%20Verordnung%20%C3%BCber%20das%20Immobilienmanagement%20und%20die%20Logistik%20des%20Bundes%20%28VILB%29.md) | Verordnung vom 14. Dezember 1998 über das Immobilienmanagement und die Logistik des Bundes (VILB) | VILB | 1999-01-01 | 1999-01-01 ([AS 1999 1167](https://fedlex.data.admin.ch/eli/oc/1999/154)) |
 | [172.010.59](172.010.59%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Informatiksysteme%20und%20-anwendungen%20in%20der%20Bundesverwaltung.md) | Verordnung vom 10. Juni 1991 über den Schutz der Informatiksysteme und -anwendungen in der Bundesverwaltung |  | 1991-06-15 | 1999-01-01 ([AS 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
