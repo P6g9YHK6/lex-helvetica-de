@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [423](423%20R%C3%B6misch-katholische%20Kirche/) | Römisch-katholische Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.3%20Bistum%20Basel/">423.3</a> Bistum Basel (3)<br>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.7%20Kl%C3%B6ster/">423.7</a> Klöster (1)</details> |
+| [423](423%20R%C3%B6misch-katholische%20Kirche/) | Römisch-katholische Kirche | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.3%20Bistum%20Basel/">423.3</a> Bistum Basel (4)<br>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.7%20Kl%C3%B6ster/">423.7</a> Klöster (1)</details> |
