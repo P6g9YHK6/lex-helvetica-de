@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/) | Grundlagen und Organisation, öffentliche Abgaben | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/16%20Kirche%20und%20Staat/">16</a> Kirche und Staat (2)</details> |
+| [1](1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/) | Grundlagen und Organisation, öffentliche Abgaben | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/12%20Politische%20Rechte/">12</a> Politische Rechte (1)<br>📂 <a href="1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/16%20Kirche%20und%20Staat/">16</a> Kirche und Staat (2)</details> |
 | [4](4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/) | Planungs- und Baurecht, Strassen, Wege, Gewässer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/45%20%C3%96ffentliche%20Gew%C3%A4sser/">45</a> Öffentliche Gewässer (2)</details> |
