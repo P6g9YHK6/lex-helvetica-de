@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [14](14%20Staatsverwaltung/) | Staatsverwaltung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Staatsverwaltung/141%20Allgemein/">141</a> Allgemein (8)</details> |
 | [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (6)</details> |
 | [16](16%20Verantwortlichkeit/) | Verantwortlichkeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Verantwortlichkeit/161%20Verantwortlichkeit/">161</a> Verantwortlichkeit (1)</details> |
-| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (1)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (18)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
+| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (1)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (19)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
