@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [126.515.3](126.515.3%20%C3%84rzteschaft%20und%20Pflegepersonal%20staatlicher%20Anstalten%E2%80%A6/) | Ärzteschaft und Pflegepersonal staatlicher Anstalten, Chefarzt des Kinderpsychiatrischen und Schulpsychologischen Dienstes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.3%20%C3%84rzteschaft%20und%20Pflegepersonal%20staatlicher%20Anstalten%E2%80%A6/126.515.351%20Richtpositionen%20f%C3%BCr%20das%20Pflegepersonal%20des%20Kantonsspitals%20Olten%20und%20der%20Kantonalen%20Psychiatrischen%E2%80%A6.md">126.515.351</a> Richtpositionen für das Pflegepersonal des Kantonsspitals Olten und der Kantonalen Psychiatrischen Klinik Solothurn</details> |
-| [126.515.82](126.515.82%20Mittelschule/) | Mittelschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.82%20Mittelschule/126.515.826.1%20Entsch%C3%A4digung%20f%C3%BCr%20%C3%9Cberstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20Kantonsschulen%20Solothurn%20und%20Olten.md">126.515.826.1</a> Entschädigung für Überstunden der Lehrkräfte an den Kantonsschulen Solothurn und Olten</details> |
+| [126.515.82](126.515.82%20Mittelschule/) | Mittelschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.82%20Mittelschule/126.515.826.1%20Entsch%C3%A4digung%20f%C3%BCr%20%C3%9Cberstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20Kantonsschulen%20Solothurn%20und%20Olten.md">126.515.826.1</a> Entschädigung für Überstunden der Lehrkräfte an den Kantonsschulen Solothurn und Olten<br>📄 <a href="126.515.82%20Mittelschule/126.515.828.5%20Reiseentsch%C3%A4digung%20an%20Hilfslehrer%20der%20Kantonsschulen.md">126.515.828.5</a> Reiseentschädigung an Hilfslehrer der Kantonsschulen</details> |
 | [126.515.85](126.515.85%20Volksschule/) | Volksschule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.85%20Volksschule/126.515.851.51%20Besoldung%20und%20Rechtsstellung%20des%20Leiters%20der%20Lehrerfortbildungskurse.md">126.515.851.51</a> Besoldung und Rechtsstellung des Leiters der Lehrerfortbildungskurse<br>📄 <a href="126.515.85%20Volksschule/126.515.851.54%20Reglement%20%C3%BCber%20Honorare%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Fortbildung%20der%20Volksschullehrer.md">126.515.851.54</a> Reglement über Honorare und Entschädigungen für die Fortbildung der Volksschullehrer<br>📄 <a href="126.515.85%20Volksschule/126.515.852.5%20Anfangsbesoldung%20von%20Lehrkr%C3%A4ften%2C%20die%20einen%20Umschulungs-%20oder%20Sonderkurs%20bestanden%20haben%E2%80%A6.md">126.515.852.5</a> Anfangsbesoldung von Lehrkräften, die einen Umschulungs- oder Sonderkurs bestanden haben, und von älteren Absolventen der Lehrerbildungsanstalt</details> |
 
 ## Erlasse
