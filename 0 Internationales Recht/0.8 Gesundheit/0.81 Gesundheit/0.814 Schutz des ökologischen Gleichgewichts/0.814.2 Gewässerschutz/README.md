@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.814.281](0.814.281%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20betreffend%20den%20Schutz%20der%20Gew%C3%A4sser%E2%80%A6%20%281962%29.md) | Abkommen vom 16. November 1962 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik betreffend den Schutz der Gewässer des Genfersees gegen Verunreinigung |  | 1963-11-01 | 1963-11-01 ([AS 1963 967](https://fedlex.data.admin.ch/eli/oc/1963/967_959_995)) |
 | [0.814.281.1](0.814.281.1%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Einsatz%20der%20mit%20der%20Bek%C3%A4mpfung%E2%80%A6%20%281977%29.md) | Abkommen vom 5. Mai 1977 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über den Einsatz der mit der Bekämpfung unfallbedingter Gewässerverunreinigung durch Kohlenwasserstoffverbindungen oder andere wassergefährdende Substanzen betrauten Organe, welche als solche im Rahmen des schweizerisch-französischen Abkommen vom 16. November 1962 betreffend den Schutz der Gewässer des Genfersees gegen Verunreinigung anerkannt werden |  | 1977-11-18 | 1977-11-18 ([AS 1977 2204](https://fedlex.data.admin.ch/eli/oc/1977/2204_2204_2204)) |
 | [0.814.283](0.814.283%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20des%20Bodensees%20gegen%20Verunreinigung%20%281960%29.md) | Übereinkommen vom 27. Oktober 1960 über den Schutz des Bodensees gegen Verunreinigung |  | 1961-11-10 | 1961-11-10 ([AS 1961 905](https://fedlex.data.admin.ch/eli/oc/1961/905_923_943)) |
+| [0.814.284](0.814.284%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Rheins%20%281999%29.md) | Übereinkommen vom 12. April 1999 zum Schutz des Rheins (mit Anhang und Unterzeichnungsprotokoll) |  | 2003-01-01 | 2003-01-01 ([AS 2003 1933](https://fedlex.data.admin.ch/eli/oc/2003/293)) |
 | [0.814.284.6](0.814.284.6%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Rheins%20gegen%20Verunreinigung%20durch%20Chloride%20%281976%29.md) | Übereinkommen vom 3. Dezember 1976 zum Schutz des Rheins gegen Verunreinigung durch Chloride (mit Anhängen) |  | 1985-07-05 | 1985-07-05 ([AS 1979 91](https://fedlex.data.admin.ch/eli/oc/1979/91_91_91)) |
 | [0.814.284.61](0.814.284.61%20Briefwechsel%20mit%20Frankreich%20zur%20%C3%84nderungen%20des%20%C3%9Cbereinkommens%20zum%20Schutz%20des%20Rheins%20gegen%E2%80%A6%20%281983%29.md) | Briefwechsel vom 29. April/13. Mai 1983 zwischen der Schweiz und Frankreich zur Änderungen des Übereinkommens zum Schutz des Rheins gegen Verunreinigung durch Chloride |  | 1985-07-05 | 1985-07-05 ([AS 1985 1056](https://fedlex.data.admin.ch/eli/oc/1985/1056_1056_1056)) |
 | [0.814.284.62](0.814.284.62%20Zusatzprotokoll%20zum%20%C3%9Cbereinkommen%20zum%20Schutz%20des%20Rheins%20gegen%20Verunreinigung%20durch%20Chloride%20%281991%29.md) | Zusatzprotokoll vom 25. September 1991 zum Übereinkommen vom 3. Dezember 1976 zum Schutz des Rheins gegen Verunreinigung durch Chloride (mit Anhängen) |  | 1994-11-01 | 1994-11-01 ([AS 1994 2276](https://fedlex.data.admin.ch/eli/oc/1994/2276_2276_2276)) |
