@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [III F/3](III%20F-3%20Verordnung%20%C3%BCber%20das%20Kantonsgef%C3%A4ngnis%20%28Gef%C3%A4ngnisverordnung%29.md) | Verordnung über das Kantonsgefängnis vom 14. Mai 1996 | Gefängnisverordnung | 1997-07-01 | 1997-07-01 |
 | [III F/4](III%20F-4%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Beschluss über den Beitritt zum Konkordat vom 29. Oktober 2004 der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1976-07-01 | 1976-07-01 |
+| [III F/5](III%20F-5%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20%28Bew%C3%A4hrungshilfeverordnung%29.md) | Verordnung über die Bewährungshilfe | Bewährungshilfeverordnung | 1997-07-01 | 1997-07-01 |
 | [III F/7](III%20F-7%20Tarif%20f%C3%BCr%20die%20Entsch%C3%A4digung%20des%20%C3%B6ffentlichen%20Verteidigers%20%281984%29.md) | Tarif für die Entschädigung des öffentlichen Verteidigers |  | 1984-01-01 | 1984-01-01 |
 | [III F/8](III%20F-8%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Verh%C3%B6ramt%20des%20Kantons%20Glarus.md) | Geschäftsreglement für das Verhöramt des Kantons Glarus |  | 1991-03-25 | 1991-03-25 |
 | [III F/9/1](III%20F-9-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-05-01 | 1994-05-01 |
