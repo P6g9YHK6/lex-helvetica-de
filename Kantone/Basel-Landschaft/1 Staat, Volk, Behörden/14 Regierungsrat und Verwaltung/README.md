@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [143](143%20Volkswirtschafts-%20und%20Gesundheitsdirektion/) | Volkswirtschafts- und Gesundheitsdirektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="143%20Volkswirtschafts-%20und%20Gesundheitsdirektion/143.951%20Vereinbarung%20zwischen%20dem%20Sanit%C3%A4tsdepartement%20des%20Kantons%20Basel-Stadt%20und%20der%20Sanit%C3%A4tsdirektion%E2%80%A6.md">143.951</a> Vereinbarung zwischen dem Sanitätsdepartement des Kantons Basel-Stadt und der Sanitätsdirektion des Kantons Basel-Landschaft über die gemeinsame Bestellung der Fachkommission Psychologen</details> |
+| [144](144%20Bau-%20und%20Umweltschutzdirektion/) | Bau- und Umweltschutzdirektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="144%20Bau-%20und%20Umweltschutzdirektion/144.221%20Weisung%20%C3%BCber%20die%20Energiesparmassnahmen%20in%20der%20kantonalen%20Verwaltung.md">144.221</a> Weisung über die Energiesparmassnahmen in der kantonalen Verwaltung</details> |
 | [145](145%20Sicherheitsdirektion/) | Sicherheitsdirektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="145%20Sicherheitsdirektion/145.91%20Verordnung%20%C3%BCber%20geografische%20Namen%20und%20Geb%C3%A4udeadressen%20%28GeoNAV%29.md">145.91</a> Verordnung über geografische Namen und Gebäudeadressen</details> |
