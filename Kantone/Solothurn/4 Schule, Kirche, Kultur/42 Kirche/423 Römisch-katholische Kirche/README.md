@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [423.3](423.3%20Bistum%20Basel/) | Bistum Basel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="423.3%20Bistum%20Basel/423.32%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Luzern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%20des%20Bisthums%E2%80%A6.md">423.32</a> Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel<br>📄 <a href="423.3%20Bistum%20Basel/423.33%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md">423.33</a> Bulle des Papstes Leo XII. &quot;Inter praecipua&quot; betreffend Wiederherstellung und Reorganisation des Bistums Basel</details> |
+| [423.3](423.3%20Bistum%20Basel/) | Bistum Basel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="423.3%20Bistum%20Basel/423.32%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Luzern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%20des%20Bisthums%E2%80%A6.md">423.32</a> Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel<br>📄 <a href="423.3%20Bistum%20Basel/423.33%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md">423.33</a> Bulle des Papstes Leo XII. &quot;Inter praecipua&quot; betreffend Wiederherstellung und Reorganisation des Bistums Basel<br>📄 <a href="423.3%20Bistum%20Basel/423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md">423.373.21</a> Ausschlussrecht der Stände bei der Bischofswahl</details> |
 | [423.7](423.7%20Kl%C3%B6ster/) | Klöster | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="423.7%20Kl%C3%B6ster/423.761%20Wiederer%C3%B6ffnung%20des%20Kapuzinernoviziats.md">423.761</a> Wiedereröffnung des Kapuzinernoviziats</details> |
