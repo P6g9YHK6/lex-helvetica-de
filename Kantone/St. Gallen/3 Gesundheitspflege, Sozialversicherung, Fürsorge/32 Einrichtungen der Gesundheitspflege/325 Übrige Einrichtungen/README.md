@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [325.916](325.916%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20der%20Klinik%20Stephanshorn.md) | Grossratsbeschluss über die Beteiligung des Staates an der Klinik Stephanshorn |  | 1976-06-17 | 1976-06-17 |
 | [325.917](325.917%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20der%20Stiftung%20Klinik%20Valens%20und%20die%20Staatsbeitr%C3%A4ge%20an%20Ausbau%E2%80%A6.md) | Grossratsbeschluss über die Errichtung der Stiftung Klinik Valens und die Staatsbeiträge an Ausbau und Betrieb der Klinik Valens |  | 1991-12-09 | 1991-12-09 |
 | [325.918](325.918%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Kantonalen%20Laboratoriums.md) | Grossratsbeschluss über den Neubau des Kantonalen Laboratoriums |  | 1996-06-10 | 1996-06-10 |
+| [325.919](325.919%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20Kinderschutzzentrum%20St.Gallen.md) | Grossratsbeschluss über den Staatsbeitrag an das Kinderschutzzentrum St.Gallen |  | 2002-01-01 | 2002-01-01 |
