@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [423](423%20R%C3%B6misch-katholische%20Kirche/) | Römisch-katholische Kirche | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.3%20Bistum%20Basel/">423.3</a> Bistum Basel (11)<br>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.5%20Geistliche/">423.5</a> Geistliche (4)<br>📂 <a href="423%20R%C3%B6misch-katholische%20Kirche/423.7%20Kl%C3%B6ster/">423.7</a> Klöster (6)</details> |
 | [424](424%20Christkatholische%20Kirche%20der%20Schweiz/) | Christkatholische Kirche der Schweiz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="424%20Christkatholische%20Kirche%20der%20Schweiz/424.3%20Bistum%20der%20christkatholischen%20Kirche%20der%20Schweiz/">424.3</a> Bistum der christkatholischen Kirche der Schweiz (2)<br>📂 <a href="424%20Christkatholische%20Kirche%20der%20Schweiz/424.5%20Geistliche/">424.5</a> Geistliche (4)<br>📄 <a href="424%20Christkatholische%20Kirche%20der%20Schweiz/424.11%20Verfassung%20des%20christkatholischen%20Synodalverbandes%20des%20Kantons%20Solothurn.md">424.11</a> Verfassung des christkatholischen Synodalverbandes des Kantons Solothurn</details> |
-| [425](425%20Evangelisch-Reformierte%20Kirche/) | Evangelisch-Reformierte Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="425%20Evangelisch-Reformierte%20Kirche/425.1%20Verband%20der%20Evangelisch-Reformierten%20Kirchgemeinden%E2%80%A6/">425.1</a> Verband der Evangelisch-Reformierten Kirchgemeinden des Kantons Solothurn (4)</details> |
+| [425](425%20Evangelisch-Reformierte%20Kirche/) | Evangelisch-Reformierte Kirche | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="425%20Evangelisch-Reformierte%20Kirche/425.1%20Verband%20der%20Evangelisch-Reformierten%20Kirchgemeinden%E2%80%A6/">425.1</a> Verband der Evangelisch-Reformierten Kirchgemeinden des Kantons Solothurn (5)</details> |
