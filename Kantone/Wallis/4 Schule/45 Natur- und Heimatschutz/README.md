@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [451.1](451.1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28kNHG%29.md) | Gesetz über den Natur- und Heimatschutz | kNHG | 2000-10-01 | 2000-10-01 |
+| [451.100](451.100%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28kNHV%29.md) | Verordnung über den Natur- und Heimatschutz | kNHV | 2000-10-01 | 2000-10-01 |
 | [451.111](451.111%20Entscheid%20betreffend%20den%20Schutz%20des%20Aletschwaldes%2C%20Gemeinde%20Riederalp.md) | Entscheid betreffend den Schutz des Aletschwaldes, Gemeinde Riederalp |  | 1933-05-05 | 1933-05-05 |
 | [451.112](451.112%20Entscheid%20betreffend%20den%20Schutz%20der%20Gegend%20des%20M%C3%A4rjelensees.md) | Entscheid betreffend den Schutz der Gegend des Märjelensees |  | 1938-02-23 | 1938-02-23 |
 | [451.113](451.113%20Entscheid%20betreffend%20den%20Schutz%20der%20H%C3%BCgel%20von%20Gerunden%2C%20Plantzette%2C%20Alt-Siders%20und%20Rawyre.md) | Entscheid betreffend den Schutz der Hügel von Gerunden, Plantzette, Alt-Siders und Rawyre |  | 1959-04-07 | 1959-04-07 |
