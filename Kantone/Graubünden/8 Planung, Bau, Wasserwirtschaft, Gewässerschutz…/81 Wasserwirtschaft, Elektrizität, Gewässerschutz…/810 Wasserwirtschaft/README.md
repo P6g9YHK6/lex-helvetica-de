@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [810.110](810.110%20Verordnung%20zum%20Wasserrechtsgesetz%20des%20Kantons%20Graub%C3%BCnden%20%28BWRV%29.md) | Verordnung zum Wasserrechtsgesetz des Kantons Graubünden | BWRV | 1995-07-01 | 1995-07-01 |
 | [810.200](810.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Vollziehungsverordnung zum Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte |  | 1969-01-01 | 1969-01-01 |
