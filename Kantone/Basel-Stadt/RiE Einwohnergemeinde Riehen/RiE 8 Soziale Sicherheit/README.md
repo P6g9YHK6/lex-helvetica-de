@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [RiE 89](RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/) | Sozialhilfe · Asyl | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.710%20Reglement%20%C3%BCber%20Verwendung%20und%20Verwaltung%20des%20Jubil%C3%A4umsfonds%20Riehen.md">RiE 890.710</a> Reglement über Verwendung und Verwaltung des Jubiläumsfonds Riehen</details> |
+| [RiE 89](RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/) | Sozialhilfe · Asyl | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.700%20Reglement%20f%C3%BCr%20den%20Hilfsfonds%20der%20Gemeinde%20Riehen.md">RiE 890.700</a> Reglement für den Hilfsfonds der Gemeinde Riehen vom 21. Juli 1965<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.710%20Reglement%20%C3%BCber%20Verwendung%20und%20Verwaltung%20des%20Jubil%C3%A4umsfonds%20Riehen.md">RiE 890.710</a> Reglement über Verwendung und Verwaltung des Jubiläumsfonds Riehen</details> |
