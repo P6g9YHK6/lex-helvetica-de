@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [651.1](651.1%20Gesetz%20%C3%BCber%20Jagd%2C%20Wild-%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Gesetz über Jagd, Wild- und Vogelschutz | Jagdgesetz | 1973-08-01 | 1973-08-01 |
+| [651.113](651.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegegemeinschaft.md) | Ausführungsbestimmungen über die Hegegemeinschaft |  | 1994-02-01 | 1994-02-01 |
 | [651.115](651.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Hegejagd%20auf%20Steinwild.md) | Ausführungsbestimmungen über die Hegejagd auf Steinwild |  | 1991-05-21 | 1991-05-21 |
 | [651.213](651.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Fischfangstatistik.md) | Ausführungsbestimmungen über die Fischfangstatistik |  | 1993-01-01 | 1993-01-01 |
 | [651.3](651.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-02-19 | 1979-12-12 ([OW OGS 1980, 007 - LB XVII, 029](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2237/pdf_file)) |
