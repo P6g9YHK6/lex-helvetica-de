@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2003-01-01 |
 | [331.19](331.19%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [331.2](331.2%20Verordnung%20%C3%BCber%20die%20Ber%C3%BCcksichtigung%20der%20Geldwertver%C3%A4nderung%20bei%20der%20Einkommenssteuer.md) | Verordnung über die Berücksichtigung der Geldwertveränderung bei der Einkommenssteuer |  | 1985-01-01 | 1985-01-01 |
+| [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2003-08-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 1994-04-12 |
 | [336.3](336.3%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Dekret zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 |  | 2002-04-01 | 2002-04-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
