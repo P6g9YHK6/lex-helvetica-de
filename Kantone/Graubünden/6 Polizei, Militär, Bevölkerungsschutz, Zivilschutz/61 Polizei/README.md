@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [610](610%20Amt%20f%C3%BCr%20Polizeiwesen/) | Amt für Polizeiwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="610%20Amt%20f%C3%BCr%20Polizeiwesen/610.100%20Verordnung%20%C3%BCber%20das%20Amt%20f%C3%BCr%20Polizeiwesen.md">610.100</a> Verordnung über das Amt für Polizeiwesen</details> |
 | [613](613%20Polizeikorps/) | Polizeikorps | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="613%20Polizeikorps/613.160%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">613.160</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit</details> |
-| [618](618%20Ausl%C3%A4nderrecht/) | Ausländerrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="618%20Ausl%C3%A4nderrecht/618.170%20Geb%C3%BChrentarif%20f%C3%BCr%20arbeitsmarktliche%20%C3%9Cberpr%C3%BCfung%20von%20Ausl%C3%A4ndergesuchen.md">618.170</a> Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen<br>📄 <a href="618%20Ausl%C3%A4nderrecht/618.200%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md">618.200</a> Verordnung über die Zulassung ausländischer Arbeitskräfte</details> |
+| [618](618%20Ausl%C3%A4nderrecht/) | Ausländerrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="618%20Ausl%C3%A4nderrecht/618.150%20Geb%C3%BChrentarif%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md">618.150</a> Gebührentarif zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer<br>📄 <a href="618%20Ausl%C3%A4nderrecht/618.170%20Geb%C3%BChrentarif%20f%C3%BCr%20arbeitsmarktliche%20%C3%9Cberpr%C3%BCfung%20von%20Ausl%C3%A4ndergesuchen.md">618.170</a> Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen<br>📄 <a href="618%20Ausl%C3%A4nderrecht/618.200%20Verordnung%20%C3%BCber%20die%20Zulassung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md">618.200</a> Verordnung über die Zulassung ausländischer Arbeitskräfte</details> |
