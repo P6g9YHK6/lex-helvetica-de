@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -36,6 +36,7 @@
 | [0.974.242.7](0.974.242.7%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20zwischen%20der%20Republik%20Indonesien%E2%80%A6%20%281971%29.md) | Abkommen vom 21. Januar 1971 über die technische Zusammenarbeit zwischen der Republik Indonesien und der Schweizerischen Eidgenossenschaft |  | 1972-07-22 | 1972-07-22 ([AS 1972 3106](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.254.12](0.974.254.12%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Mali%20%28mit%20Briefwechsel%29.md) | Abkommen vom 6. Oktober 1977 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali (mit Briefwechsel) |  | 1977-10-06 | 1977-10-06 ([AS 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
+| [0.974.256.5](0.974.256.5%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Moldau%20%C3%BCber%20die%20humanit%C3%A4re%20Hilfe%20und%20die%20technische%E2%80%A6%20%282001%29.md) | Abkommen vom 20. September 2001 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Moldau über die humanitäre Hilfe und die technische Zusammenarbeit |  | 2002-01-30 | 2002-01-30 ([AS 2003 2667](https://fedlex.data.admin.ch/eli/oc/2003/408)) |
 | [0.974.258.1](0.974.258.1%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Nepal%20%281972%29.md) | Abkommen vom 18. August 1972 über die technische Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Nepal |  | 1973-03-06 | 1973-03-06 ([AS 1973 887](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
 | [0.974.258.5](0.974.258.5%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20Nicaragua%20%281994%29.md) | Rahmenabkommen vom 12. April 1994 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Nicaragua |  | 1994-04-12 | 1994-04-12 ([AS 2002 3558](https://fedlex.data.admin.ch/eli/oc/2002/533)) |
 | [0.974.258.92](0.974.258.92%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Niger%20%281978%29.md) | Abkommen vom 7. August 1978 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Niger |  | 1978-08-07 | 1978-08-07 ([AS 1978 1573](https://fedlex.data.admin.ch/eli/oc/1978/1573_1573_1573)) |
