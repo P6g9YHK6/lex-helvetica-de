@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.5101](10.5101%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md) | Gesetz über den Natur- und Heimatschutz |  | 1995-06-01 | 1995-06-01 |
+| [10.5110](10.5110%20Reglement%20%C3%BCber%20den%20Schutz%20des%20S%C3%BCdufers%20des%20Urnersees.md) | Reglement über den Schutz des Südufers des Urnersees |  | 2000-10-01 | 2000-10-01 |
 | [10.5111](10.5111%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Region%20Maderanertal%20und%20Fellital.md) | Reglement über den Schutz der Region Maderanertal und Fellital |  | 1986-05-01 | 1986-05-01 |
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
 | [10.5113](10.5113%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Flach-%20und%20%C3%9Cbergangsmoore%20%C2%ABBrunnen%C2%BB%20und%20%C2%ABFliesmatt%C2%BB%20inkl.%20Moorlehrpfad%E2%80%A6.md) | Reglement über den Schutz der Flach- und Übergangsmoore «Brunnen» und «Fliesmatt» inkl. Moorlehrpfad in der Gemeinde Andermatt |  | 2000-03-01 | 2000-03-01 |
