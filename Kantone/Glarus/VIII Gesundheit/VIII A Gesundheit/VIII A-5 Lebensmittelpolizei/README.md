@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII A/51](VIII%20A-51%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20A-51%20Allgemeines/VIII%20A-51-3%20Vollziehungsverordnung%20zur%20Verordnung%20des%20Bundesrates%20%C3%BCber%20den%20Handel%20mit%20Wein.md">VIII A/51/3</a> Vollziehungsverordnung zur Verordnung des Bundesrates über den Handel mit Wein</details> |
+| [VIII A/51](VIII%20A-51%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20A-51%20Allgemeines/VIII%20A-51-1%20Verordnung%20zum%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%E2%80%A6.md">VIII A/51/1</a> Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften<br>📄 <a href="VIII%20A-51%20Allgemeines/VIII%20A-51-3%20Vollziehungsverordnung%20zur%20Verordnung%20des%20Bundesrates%20%C3%BCber%20den%20Handel%20mit%20Wein.md">VIII A/51/3</a> Vollziehungsverordnung zur Verordnung des Bundesrates über den Handel mit Wein</details> |
+| [VIII A/52](VIII%20A-52%20Fleisch/) | Fleisch | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20A-52%20Fleisch/VIII%20A-52-2%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Fleischkontrolle.md">VIII A/52/2</a> Gebührenordnung für die Fleischkontrolle</details> |
