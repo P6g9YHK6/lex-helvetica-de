@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [951.11](951.11%20Nationalbankgesetz%20%28NBG%29.md) | Nationalbankgesetz vom 23. Dezember 1953 (NBG) | NBG | 1954-07-01 | 2004-02-01 ([AS 2004 297](https://fedlex.data.admin.ch/eli/oc/2004/13)) |
+| [951.11](951.11%20Bundesgesetz%20%C3%BCber%20die%20Schweizerische%20Nationalbank%20%28Nationalbankgesetz%2C%20NBG%29.md) | Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG) | NBG | 2004-05-01 | 2004-05-01 ([AS 2004 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)) |
