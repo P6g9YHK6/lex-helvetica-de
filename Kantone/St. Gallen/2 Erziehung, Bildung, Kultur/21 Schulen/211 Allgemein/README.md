@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [211.6](211.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-11-01 | 2001-11-01 |
 | [211.61](211.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [211.81](211.81%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (Regionales Schulabkommen) | Regionales Schulabkommen | 2001-08-13 | 2001-08-13 |
+| [211.82](211.82%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2002-08-01 | 2002-08-01 |
 | [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
 | [212.3](212.3%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars |  | 1991-04-01 | 1991-04-01 |
 | [212.31](212.31%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars%20f%C3%BCr%20den%20ausserordentlichen%20Lehrgang.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars für den ausserordentlichen Lehrgang |  | 1990-08-21 | 1990-08-21 |
