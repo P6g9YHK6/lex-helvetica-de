@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [811.1](811.1%20Berufe%20des%20Gesundheitswesens/) | Berufe des Gesundheitswesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.1%20Berufe%20des%20Gesundheitswesens/811.191%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Pr%C3%BCfung%20f%C3%BCr%20Naturheilpraktikerinnen%20und%20Naturheilpraktiker.md">811.191</a> Verordnung des Regierungsrates über die Prüfung für Naturheilpraktikerinnen und Naturheilpraktiker</details> |
 | [811.2](811.2%20Ausbildung/) | Ausbildung. Schulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.2%20Ausbildung/811.24%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laborsch%C3%BClern%20zwischen%20den%20Kantonen%20Thurgau%E2%80%A6.md">811.24</a> Vereinbarung über die Ausbildung von medizinischen Laborschülern zwischen den Kantonen Thurgau und St. Gallen</details> |
