@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
+![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
 
 ## Bereiche
 
@@ -83,6 +83,7 @@
 | [0.142.116.367](0.142.116.367%20Vereinbarung%20mit%20den%20Niederlanden%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281952%29.md) | Vereinbarung vom 20. November 1952 zwischen der Schweiz und den Niederlanden über den Austausch von Stagiaires |  | 1952-11-20 | 1952-11-20 ([AS 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.451](0.142.116.451%20Freundschaftsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 30. August 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen (mit Schlussprotokoll) |  | 1957-12-09 | 1957-12-09 ([AS 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
+| [0.142.116.497](0.142.116.497%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Polen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 11. Juni 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Polen über den Austausch von Stagiaires |  | 1993-07-29 | 1993-07-29 ([AS 1993 2897](https://fedlex.data.admin.ch/eli/oc/1993/2897_2897_2897)) |
 | [0.142.116.545](0.142.116.545%20Notenaustausch%20mit%20Portugal%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281975%29.md) | Notenaustausch vom 1. Juli 1975 zwischen der Schweiz und Portugal über die gegenseitige Aufhebung der Visumpflicht |  | 1975-08-01 | 1986-02-01 ([AS 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20Briefwechsel%20mit%20Portugal%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281990%29.md) | Briefwechsel vom 12. April 1990 zwischen der Schweiz und Portugal über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einer ordnungsgemässen und ununterbrochenen Aufenthaltsdauer von fünf Jahren |  | 1990-07-01 | 1990-07-01 ([AS 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
