@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [0.91](0.91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.91%20Landwirtschaft/0.916%20Landwirtschaftliche%20Produktion/">0.916</a> Landwirtschaftliche Produktion (1)</details> |
 | [0.92](0.92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.92%20Forstwesen/0.922%20Jagd/">0.922</a> Jagd (3)<br>📂 <a href="0.92%20Forstwesen/0.923%20Fischerei/">0.923</a> Fischerei (2)</details> |
 | [0.94](0.94%20Handel/) | Handel | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.94%20Handel/0.941%20Geld/">0.941</a> Geld. Mass und Gewicht. Edelmetalle (1)<br>📂 <a href="0.94%20Handel/0.946%20Aussenhandel/">0.946</a> Aussenhandel (16)</details> |
-| [0.98](0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/) | Entschädigung schweizerischer Interessen. Washingtoner Abkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/0.982.1%20Abkommen%20von%20Washington%20in%20der%20Form%20eines%20Briefwechsels%20zwischen%20einer%20schweizerischen%E2%80%A6%20%28mit%20Beilage%29.md">0.982.1</a> Abkommen von Washington vom 25. Mai 1946 in der Form eines Briefwechsels zwischen einer schweizerischen Delegation und den alliierten Delegationen (mit Beilage)</details> |
+| [0.98](0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/) | Entschädigung schweizerischer Interessen. Washingtoner Abkommen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/0.982.1%20Abkommen%20von%20Washington%20in%20der%20Form%20eines%20Briefwechsels%20zwischen%20einer%20schweizerischen%E2%80%A6%20%28mit%20Beilage%29.md">0.982.1</a> Abkommen von Washington vom 25. Mai 1946 in der Form eines Briefwechsels zwischen einer schweizerischen Delegation und den alliierten Delegationen (mit Beilage)<br>📄 <a href="0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/0.982.2%20Vereinbarung%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20die%20Deblockierung%20der%20schweizerischen%E2%80%A6%20%281946%29.md">0.982.2</a> Vereinbarung vom 22. November 1946 zwischen der Schweiz und den Vereinigten Staaten von Amerika über die Deblockierung der schweizerischen Vermögenswerte in Amerika</details> |
