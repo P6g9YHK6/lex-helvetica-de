@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 2. September 1999 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2001-01-01 | 2001-01-01 ([AS 2000 1134](https://fedlex.data.admin.ch/eli/oc/2000/183)) |
+| [641.201](641.201%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28MWSTGV%29.md) | Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV) | MWSTGV | 2001-01-01 | 2001-01-01 ([AS 2000 1347](https://fedlex.data.admin.ch/eli/oc/2000/213)) |
 | [641.203](641.203%20Bundesbeschluss%20%C3%BCber%20die%20Anhebung%20der%20Mehrwertsteuers%C3%A4tze%20f%C3%BCr%20die%20AHV-IV.md) | Bundesbeschluss über die Anhebung der Mehrwertsteuersätze für die AHV/IV |  | 1999-01-01 | 1999-01-01 ([AS 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
