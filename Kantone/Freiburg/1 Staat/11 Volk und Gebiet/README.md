@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [112](112%20Gebiet/) | Gebiet | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="112%20Gebiet/112.5%20Gesetz%20%C3%BCber%20die%20Verwaltungsbezirke.md">112.5</a> Gesetz über die Verwaltungsbezirke</details> |
 | [113](113%20Wappen/) | Wappen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="113%20Wappen/113.31%20Beschluss%20zur%20amtlichen%20Anerkennung%20der%20Wappen%20der%20Bezirke%20und%20Gemeinden.md">113.31</a> Beschluss zur amtlichen Anerkennung der Wappen der Bezirke und Gemeinden</details> |
 | [114](114%20B%C3%BCrgerrecht/) | Bürgerrecht - Niederlassung und Aufenthalt | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="114%20B%C3%BCrgerrecht/114.1%20B%C3%BCrgerrecht/">114.1</a> Bürgerrecht (1)<br>📂 <a href="114%20B%C3%BCrgerrecht/114.2%20Niederlassung%20und%20Aufenthalt/">114.2</a> Niederlassung und Aufenthalt (3)</details> |
-| [115](115%20Politische%20Rechte/) | Politische Rechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="115%20Politische%20Rechte/115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md">115.1</a> Gesetz über die Ausübung der politischen Rechte<br>📄 <a href="115%20Politische%20Rechte/115.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRR%29.md">115.11</a> Reglement über die Ausübung der politischen Rechte</details> |
+| [115](115%20Politische%20Rechte/) | Politische Rechte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="115%20Politische%20Rechte/115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md">115.1</a> Gesetz über die Ausübung der politischen Rechte<br>📄 <a href="115%20Politische%20Rechte/115.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRR%29.md">115.11</a> Reglement über die Ausübung der politischen Rechte<br>📄 <a href="115%20Politische%20Rechte/115.6%20Gesetz%20%C3%BCber%20die%20finanzielle%20Beteiligung%20des%20Staates%20an%20den%20Wahlkampfkosten%20%28BWKG%29.md">115.6</a> Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten</details> |
 | [116](116%20Petitionsrecht/) | Petitionsrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="116%20Petitionsrecht/116.1%20Gesetz%20%C3%BCber%20das%20Petitionsrecht.md">116.1</a> Gesetz über das Petitionsrecht</details> |
