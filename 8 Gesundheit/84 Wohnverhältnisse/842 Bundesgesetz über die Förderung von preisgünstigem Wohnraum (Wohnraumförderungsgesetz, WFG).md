@@ -3,19 +3,19 @@ sr: "842"
 title: "Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG)"
 short: "WFG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20031001/de"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/de"
+version_date: "2005-01-01"
 type: "Bundesgesetz"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über die Förderung von preisgünstigem Wohnraum
+# Bundesgesetz über die Förderung von preisgünstigem Wohnraum 
 
 ## (Wohnraumförderungsgesetz, WFG)
 
-vom 21. März 2003 (Stand am 2. September 2003)
+vom 21. März 2003 (Stand am 6. April 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,8 +23,8 @@ gestützt auf Artikel 108 der Bundesverfassung[^wohnraumförderungsgesetz_wfg-1]
 
 beschliesst:
 
-[^wohnraumförderungsgesetz_wfg-1]: SR 101
-[^wohnraumförderungsgesetz_wfg-2]: BBl 2002 2829
+[^wohnraumförderungsgesetz_wfg-1]: SR 101 
+[^wohnraumförderungsgesetz_wfg-2]: BBl 2002 2829 
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -81,11 +81,11 @@ Der Bundesrat legt die besonderen Bedingungen fest, unter denen Bundeshilfe für
 
 ### Art. 9 Auskunftspflicht <a id="art-9"></a>
 
-<sup>1</sup> Personen, die Bundeshilfe beantragen oder empfangen, haben nach Artikel 11 Absätze 2 und 3 des Subventionsgesetzes vom 5. Oktober 1990[^art_9-1] (Subventionsgesetz) die erforderlichen Auskünfte zu erteilen.
+<sup>1</sup> Personen, die Bundeshilfe beantragen oder empfangen, haben nach Artikel 11 Absätze 2 und 3 des Subventionsgesetzes vom 5. Oktober 1990[^art_9-1] die erforderlichen Auskünfte zu erteilen.
 
 <sup>2</sup> Wird die Auskunftspflicht verletzt, so gelangen die verwaltungsrechtlichen Sanktionen nach Artikel 40 des Subventionsgesetzes zur Anwendung.
 
-[^art_9-1]: SR 616.1
+[^art_9-1]: SR 616.1 
 
 ## 2. Abschnitt: Preisgünstige Mietwohnungen
 
@@ -100,7 +100,9 @@ Zur Förderung werden eingesetzt:
 - a. zinslose oder zinsgünstige Darlehen;
 - b. Bürgschaften.
 
-### Art. 12 Zinslose oder zinsgünstige Darlehen <a id="art-12"></a>
+### Art. 12[^art_12-1] <a id="art-12"></a>
+
+Zinslose oder zinsgünstige Darlehen
 
 <sup>1</sup> Das Bundesamt kann den Eigentümerinnen und Eigentümern sowie den Baurechtsberechtigten von Mietwohnungen Darlehen ausrichten, wenn:
 
@@ -122,6 +124,8 @@ Zur Förderung werden eingesetzt:
 <sup>4</sup> Die Darlehen sind grundpfändlich sicherzustellen.
 
 <sup>5</sup> Sie sind zu amortisieren.
+
+[^art_12-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615). 
 
 ### Art. 13 Nebenkosten <a id="art-13"></a>
 
@@ -192,7 +196,9 @@ Zur Förderung werden eingesetzt:
 - a. zinslose oder zinsgünstige Darlehen;
 - b. Rückbürgschaften.
 
-### Art. 24 Zinslose oder zinsgünstige Darlehen <a id="art-24"></a>
+### Art. 24[^art_24-1] <a id="art-24"></a>
+
+Zinslose oder zinsgünstige Darlehen
 
 <sup>1</sup> Das Bundesamt kann für Wohneigentum grundpfändlich sicherzustellende Darlehen ausrichten.
 
@@ -201,6 +207,8 @@ Zur Förderung werden eingesetzt:
 <sup>3</sup> Sie sind zu amortisieren.
 
 <sup>4</sup> Das Bundesamt legt die Höhe der Pauschalbeträge fest.
+
+[^art_24-1]: Sistiert durch Ziff. I 14 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003, vom 1. Jan. 2005 bis 31. Dez. 2008 (AS 2004 1633 1647; BBl 2003 5615). 
 
 ### Art. 25 Bemessung der Zinsvergünstigung <a id="art-25"></a>
 
@@ -408,13 +416,13 @@ Der Bundesrat sorgt für die wissenschaftliche Evaluation der Massnahmen nach di
 
 <sup>2</sup> Personen, die gegen Absatz 1 oder gegen die Artikel 37 und 38 des Subventionsgesetzes vom 5. Oktober 1990[^art_51-1] verstossen, können von der Gewährung von Bundeshilfen nach diesem Gesetz oder nach anderen Erlassen des Bundes ausgeschlossen oder bei der Vergabe von Arbeiten des Bundes gesperrt werden.
 
-[^art_51-1]: SR 616.1
+[^art_51-1]: SR 616.1 
 
 ### Art. 52 Strafbestimmungen <a id="art-52"></a>
 
 Für Vergehen, für die Erschleichung eines Vorteils und für die Strafverfolgung gelten die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^art_52-1].
 
-[^art_52-1]: SR 616.1
+[^art_52-1]: SR 616.1 
 
 ### Art. 53 Ausserordentliche Massnahmen <a id="art-53"></a>
 
@@ -432,13 +440,13 @@ Ist die Empfängerin oder der Empfänger der Bundeshilfe nicht mehr in der Lage,
 
 <sup>4</sup> Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem Obligationenrecht[^art_54-1] zuständig.
 
-[^art_54-1]: SR 220
+[^art_54-1]: SR 220 
 
 ### Art. 55 Gesuchsbehandlung durch beauftragte Dritte <a id="art-55"></a>
 
 Werden Gesuche nach den Artikeln 24, 26, 36 und 37 durch beauftragte Dritte behandelt, so richtet sich das Verfahren nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^art_55-1].
 
-[^art_55-1]: SR 616.1
+[^art_55-1]: SR 616.1 
 
 ### Art. 56 Rechtsschutz <a id="art-56"></a>
 
@@ -462,8 +470,8 @@ Folgende Erlasse werden aufgehoben:
 
 <sup>2.</sup> Der Bundesbeschluss vom 11. März 1971[^art_58-2] über die zusätzliche Finanzierung des Wohnungsbaus.
 
-[^art_58-1]: [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. 2 415, 1992 288 Anhang Ziff. 40]
-[^art_58-2]: [AS 1971 347]
+[^art_58-1]: [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. 2 415, 1992 288 Anhang Ziff. 40] 
+[^art_58-2]: [AS 1971 347] 
 
 ### Art. 59 Übergangsbestimmungen <a id="art-59"></a>
 
@@ -483,13 +491,13 @@ Folgende Erlasse werden aufgehoben:
 - b. weitere beteiligte Gläubiger einen wesentlichen Forderungsverzicht leisten;
 - c. die Eigentümerin oder der Eigentümer neue Mittel zur Finanzierung einsetzt.
 
-[^art_59-1]: SR 843
+[^art_59-1]: SR 843 
 
 ### Art. 60 Altrechtlich gewährte Darlehen <a id="art-60"></a>
 
 Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gestützt auf den Bundesbeschluss vom 7. Oktober 1947[^art_60-1] über Wohnungsfürsorge für Bundespersonal gewährt wurden.
 
-[^art_60-1]: [BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
+[^art_60-1]: [BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1] 
 
 ### Art. 61 Referendum und Inkrafttreten <a id="art-61"></a>
 
@@ -497,6 +505,6 @@ Mit Inkrafttreten dieses Gesetzes verwaltet das Bundesamt die Darlehen, die gest
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2003 12
+Datum des Inkrafttretens: 1. Oktober 200314
 
-<sup>12</sup> BRB vom 19. Aug. 2003 (AS 2003 3096)
+<sup>14</sup> BRB vom 19. Aug. 2003 (AS 2003 3096) 
