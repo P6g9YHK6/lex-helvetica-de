@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Werke/">72</a> Werke (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/73%20Energie/">73</a> Energie (3)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)</details> |
-| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
+| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (1)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
