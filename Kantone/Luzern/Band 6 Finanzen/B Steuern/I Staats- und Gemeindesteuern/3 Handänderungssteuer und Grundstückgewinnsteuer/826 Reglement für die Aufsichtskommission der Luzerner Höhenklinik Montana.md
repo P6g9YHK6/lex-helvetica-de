@@ -1,0 +1,168 @@
+---
+canton: "LU"
+nr: "826"
+title: "Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana"
+link: "https://www.lexfind.ch/fe/de/tol/11125"
+version_date: "1986-10-01"
+type: "Reglement"
+in_force_since: "1986-10-01"
+source_format: "pdf"
+---
+
+# Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana
+
+\* vom 26. August 1986
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf § 63 des Gesundheitsgesetzes vom 29. Juni 1981 ,
+
+<sup>1</sup>
+
+auf Antrag des Sanitätsdepartementes,
+
+beschliesst:
+
+I. Organisation
+
+## § 1 Aufsichtskommission <a id="art-1"></a>
+
+<sup>1</sup> Die Aufsichtskommission der Luzerner Höhenklinik Montana besteht aus 7 bis 9 Mitgliedern.
+
+<sup>2</sup> Der Aufsichtskommission müssen drei Ärzte angehören.
+
+<sup>3</sup> Präsident ist von Amtes wegen der Vorsteher des Sanitätsdepartementes.
+
+<sup>4</sup> Der Protokollführer wird vom Sanitätsdepartement bestimmt.
+
+## § 2 Wahl der Aufsichtskommission <a id="art-2"></a>
+
+<sup>1</sup> Die Aufsichtskommission wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
+
+<sup>2</sup> Die Ärztegesellschaft des Kantons Luzern und die Luzerner Asthma- und Tuberkulose-Liga haben das Recht, je ein Mitglied vorzuschlagen.
+
+## § 3 Ärztliche Aufsichtskommission <a id="art-3"></a>
+
+<sup>1</sup> Die Ärzte der Aufsichtskommission bilden die ärztliche Aufsichtskommission.
+
+<sup>2</sup> Sie wählt aus ihrer Mitte einen Vorsitzenden.
+
+## § 4 Subkommissionen <a id="art-4"></a>
+
+<sup>1</sup> Die Aufsichtskommission bestellt aus ihrer Mitte eine Subkommission für Beschwerdeangelegenheiten.
+
+Die Aufsichtskommission kann weitere Subkommissionen für besondere Aufgaben einsetzen.
+
+<sup>3</sup> Die Subkommissionen wählen aus ihrer Mitte einen Vorsitzenden.
+
+II. Aufgaben der Aufsichtskommission und Verfahren
+
+## § 5 Aufgaben <a id="art-5"></a>
+
+Die Aufsichtskommission
+
+a.    kontrolliert die Leitung und den Betrieb der Höhenklinik,
+
+b.   begutachtet wichtige Änderungen der Organisation,
+
+c.    begutachtet Entwürfe von Verordnungen und Reglementen,
+
+d.   begutachtet Vorschläge für Neubauten und grössere Umbauten.
+
+## § 6 Verfahren <a id="art-6"></a>
+
+<sup>1</sup> Die Aufsichtskommission tritt auf Einladung des Präsidenten zusammen. Sie ist vom Präsidenten einzuberufen, wenn mindestens drei Mitglieder es verlangen.
+
+<sup>2</sup> Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
+
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Präsident.
+
+<sup>5</sup> Der Chefarzt, der Verwaltungsdirektor und die Leiterin des Pflegedienstes wohnen den Sitzungen der Aufsichtskommission mit beratender Stimme bei und erstatten Bericht.
+
+<sup>6</sup> Die Aufsichtskommission kann nach Bedarf weitere Berater zuziehen.
+
+III. Aufgaben der ärztlichen Aufsichtskommission und Verfahren
+
+## § 7 Aufgaben <a id="art-7"></a>
+
+Die ärztliche Aufsichtskommission
+
+a.    beaufsichtigt die ärztliche Betreuung der Patienten,
+
+b.   nimmt Stellung zu allen wichtigen Fragen des ärztlichen Dienstes sowie zu den Wahlen des Chef- und des Oberarztes,
+
+c.    entscheidet über Beschwerden, welche die ärztliche Behandlung von Patienten betreffen.
+
+## § 8 Verfahren <a id="art-8"></a>
+
+Die ärztliche Aufsichtskommission versammelt sich auf Einladung ihres Vorsitzenden. Sie ist vom Vorsitzenden einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
+
+<sup>2</sup> Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
+
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
+
+<sup>5</sup> Die ärztliche Aufsichtskommission kann nach Bedarf Berater zuziehen.
+
+IV. Aufgaben der Subkommission für Beschwerdeangelegenheiten und Verfahren der Subkommissionen
+
+## § 9 Aufgaben <a id="art-9"></a>
+
+Die Subkommission für Beschwerdeangelegenheiten behandelt Beschwerden der Patienten, soweit nicht die ärztliche Aufsichtskommission zuständig ist.
+
+## § 10 Verfahren <a id="art-10"></a>
+
+<sup>1</sup> Die Subkommissionen versammeln sich auf Einladung ihres Vorsitzenden. Sie sind einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
+
+<sup>2</sup> Sie sind bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
+
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
+
+<sup>5</sup> Die Subkommissionen können nach Bedarf Berater zuziehen.
+
+V. Gemeinsame Bestimmungen
+
+## § 11 Vergütung <a id="art-11"></a>
+
+Die Vergütung der Mitglieder der Aufsichtskommission richtet sich nach der Verordnung über die Vergütungen an die Mitglieder staatlicher Kommissionen vom 9. Mai 1986 .
+
+<sup>2</sup>
+
+## § 12 Aufsichtsbeschwerde <a id="art-12"></a>
+
+<sup>1</sup> Gegen die Kommissionen und ihre Mitglieder kann beim Regierungsrat Aufsichtsbeschwerde geführt werden.
+
+Die Vorschriften des Verwaltungsrechtspflegegesetzes<sup>3</sup>  über die Aufsichtsbeschwerde finden sinngemäss Anwendung.
+
+VI. Schlussbestimmungen
+
+## § 13 Aufhebung bisherigen Rechts <a id="art-13"></a>
+
+Das Reglement über die Aufsichtskommission des Luzerner Sanatoriums in Montana vom 6. August 1956  wird aufgehoben.
+
+<sup>4</sup>
+
+## § 14 Inkrafttreten <a id="art-14"></a>
+
+Das Reglement tritt am 1. Oktober 1986 in Kraft. Es ist zu veröffentlichen.
+
+Luzern, 26. August 1986
+
+Im Namen des Regierungsrates
+
+Der Schultheiss: Muff
+
+Der Staatsschreiber: Schwegler * G 1986 141
+
+<sup>1</sup> SRL Nr. 800
+
+<sup>2</sup> SRL Nr. 90
+
+<sup>3</sup> SRL Nr. 40
+
+<sup>4</sup> V XV 283
