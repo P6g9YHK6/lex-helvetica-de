@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [361.12](361.12%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Ausbildungszentrum%20f%C3%BCr%20das%20Strafvollzugspersonal.md) | Vereinbarung über Beiträge an das Ausbildungszentrum für das Strafvollzugspersonal |  | 1980-12-18 | 1980-12-18 |
+| [362.1](362.1%20Dekret%20%C3%BCber%20den%20Prozentanteil%20am%20massgebenden%20Jahreseinkommen%20f%C3%BCr%20die%20Pr%C3%A4mienverbilligung.md) | Dekret über den Prozentanteil am massgebenden Jahreseinkommen für die Prämienverbilligung |  | 2003-01-01 | 2003-01-01 |
 | [365](365%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 1995-07-01 |
 | [365.11](365.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Verordnung zum Gesetz über Ausbildungsbeiträge |  | 1995-07-01 | 1995-07-01 |
 | [365.21](365.21%20Verordnung%20%C3%BCber%20die%20Handschin-Stiftung.md) | Verordnung über die Handschin-Stiftung |  | 1999-09-07 | 1999-09-07 |
