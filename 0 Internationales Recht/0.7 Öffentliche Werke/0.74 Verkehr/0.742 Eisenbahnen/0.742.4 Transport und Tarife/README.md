@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.742.403.1](0.742.403.1%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Eisenbahnverkehr%20%28COTIF%201980%29%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF 1980) (mit Prot. und Anhängen) | COTIF | 1985-05-01 | 2004-07-06 ([AS 2005 1239](https://fedlex.data.admin.ch/eli/oc/2005/182)) |
+| [0.742.403.1](0.742.403.1%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Eisenbahnverkehr%20%28COTIF%201980%29%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF 1980) (mit Prot. und Anhängen) | COTIF | 1985-05-01 | 2005-01-01 ([AS 2004 3631](https://fedlex.data.admin.ch/eli/oc/2004/494)) |
 | [0.742.403.11](0.742.403.11%20Protokoll%201990%20betreffend%20die%20%C3%84nderung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20den%20internationalen%E2%80%A6%20%28COTIF%29.md) | Protokoll 1990 vom 20. Dezember 1990 betreffend die Änderung des Übereinkommens über den internationalen Eisenbahnverkehr (COTIF) vom 9. Mai 1980 |  | 1996-11-01 | 2004-07-06 ([AS 2004 4145](https://fedlex.data.admin.ch/eli/oc/2004/616)) |
