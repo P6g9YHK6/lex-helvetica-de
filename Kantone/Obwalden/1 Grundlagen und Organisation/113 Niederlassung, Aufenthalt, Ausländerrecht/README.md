@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [113.124](113.124%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20eidgen%C3%B6ssischen%20Volksz%C3%A4hlung%202000.md) | Ausführungsbestimmungen über die Durchführung der eidgenössischen Volkszählung 2000 |  | 1999-06-08 | 1999-06-08 |
 | [113.21](113.21%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%E2%80%A6%20%28Verordnung%20zum%20Ausl%C3%A4nderrecht%29.md) | Vollziehungsverordnung zum Bundesgesetz über Aufenthalt und Niederlassung von ausländischen Personen | Verordnung zum Ausländerrecht | 1997-02-01 | 1997-02-01 |
 | [113.211](113.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Zentrale%20Ausl%C3%A4nderregister.md) | Ausführungsbestimmungen über das Zentrale Ausländerregister |  | 1983-01-01 | 1983-01-01 |
+| [113.212](113.212%20Ausf%C3%BChrungsbestimmungen%C3%BCber%20die%20Geb%C3%BChren%20des%20Arbeitsamtes.md) | Ausführungsbestimmungenüber die Gebühren des Arbeitsamtes |  | 2002-07-01 | 2002-07-01 |
 | [113.51](113.51%20Vollziehungsverordnung%20zum%20eidgen%C3%B6ssischen%20Asylgesetz.md) | Vollziehungsverordnung zum eidgenössischen Asylgesetz |  | 1988-01-01 | 1988-01-01 |
