@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -68,3 +68,4 @@
 | [0.672.978.51](0.672.978.51%20Abkommen%20mit%20der%20Republik%20Venezuela%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 20. Dezember 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Venezuela zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 1997-12-23 | 1997-12-23 ([AS 2000 2156](https://fedlex.data.admin.ch/eli/oc/2000/335)) |
 | [0.672.978.55](0.672.978.55%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Venezuela%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%281985%29.md) | Vereinbarung vom 7. November 1985 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Venezuela zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Luftfahrt |  | 1986-03-17 | 1986-03-17 ([AS 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
 | [0.672.978.91](0.672.978.91%20Abkommen%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Vietnam%20zur%20Vermeidung%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 6. Mai 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Sozialistischen Republik Vietnam zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 1997-10-12 | 1997-10-12 ([AS 2000 2121](https://fedlex.data.admin.ch/eli/oc/2000/324)) |
+| [0.672.981.85](0.672.981.85%20Notenwechsel%20mit%20Jugoslawien%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%20der%20Schiff%E2%80%A6%20%281964%29.md) | Notenwechsel vom 4. November/29. Dezember 1964 zwischen der Schweiz und Jugoslawien betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1964-12-29 | 2000-12-27 ([AS 2001 2679](https://fedlex.data.admin.ch/eli/oc/2001/399)) |
