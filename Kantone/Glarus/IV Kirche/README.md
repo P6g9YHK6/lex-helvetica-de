@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A-1%20Allgemeines/">IV A/1</a> Allgemeines (3)<br>📂 <a href="IV%20A%20Kirche/IV%20A-2%20Besondere%20Vorschriften%20f%C3%BCr%20die%20Evangelische%20und%20Katholische%E2%80%A6/">IV A/2</a> Besondere Vorschriften für die Evangelische und Katholische Kirche (2)</details> |
+| [IV A](IV%20A%20Kirche/) | Kirche | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20A%20Kirche/IV%20A-1%20Allgemeines/">IV A/1</a> Allgemeines (4)<br>📂 <a href="IV%20A%20Kirche/IV%20A-2%20Besondere%20Vorschriften%20f%C3%BCr%20die%20Evangelische%20und%20Katholische%E2%80%A6/">IV A/2</a> Besondere Vorschriften für die Evangelische und Katholische Kirche (2)</details> |
 | [IV B](IV%20B%20Schule/) | Schule | <details><summary>38 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B-1%20Allgemeines/">IV B/1</a> Allgemeines (8)<br>📂 <a href="IV%20B%20Schule/IV%20B-12%20F%C3%B6rder-%20und%20Betreuungsangebote%20%28befristet%29/">IV B/12</a> Förder- und Betreuungsangebote (befristet) (3)<br>📂 <a href="IV%20B%20Schule/IV%20B-3%20Volksschule/">IV B/3</a> Volksschule (6)<br>📂 <a href="IV%20B%20Schule/IV%20B-4%20Kantonsschule/">IV B/4</a> Kantonsschule (6)<br>📂 <a href="IV%20B%20Schule/IV%20B-5%20Berufsvorbereitung/">IV B/5</a> Berufsvorbereitung – Berufsbildung –Weiterbildungs- und Berufsschulen (7)<br>📂 <a href="IV%20B%20Schule/IV%20B-6%20Musikunterricht/">IV B/6</a> Musikunterricht (2)<br>📂 <a href="IV%20B%20Schule/IV%20B-7%20Hochschule/">IV B/7</a> Hochschule (6)</details> |
 | [IV C](IV%20C%20Lehrpersonen/) | Lehrpersonen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20C%20Lehrpersonen/IV%20C-1%20Ausbildung/">IV C/1</a> Ausbildung (1)<br>📂 <a href="IV%20C%20Lehrpersonen/IV%20C-2%20Anstellung/">IV C/2</a> Anstellung – Berufsauftrag (2)</details> |
 | [IV D](IV%20D%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20D%20Turnen%20und%20Sport/IV%20D-1%20Allgemeines/">IV D/1</a> Allgemeines (4)</details> |
