@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [771.1](771.1%20Gesetz%20%C3%BCber%20die%20Entrichtung%20und%20Verwendung%20von%20Verkehrsabgaben%20%28Verkehrsabgabegesetz%29.md) | Gesetz über die Entrichtung und Verwendung von Verkehrsabgaben | Verkehrsabgabegesetz | 2003-01-01 | 2003-01-01 |
+| [771.11](771.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verkehrsabgaben%20f%C3%BCr%20Zulassung%20und%20Beseitigung%E2%80%A6%20%28Strassenverkehrsordnung%29.md) | Verordnung zum Gesetz über die Verkehrsabgaben für Zulassung und Beseitigung von Strassenfahrzeugen und betreffend den Vollzug der Bundesgesetzgebung über den Strassenverkehr | Strassenverkehrsordnung | 2005-01-01 | 2005-01-01 |
 | [771.111](771.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Besteuerung%20von%20Motorfahrzeugen%20des%20Kantons.md) | Regierungsratsbeschluss über die Besteuerung von Motorfahrzeugen des Kantons |  | 1973-01-01 | 1973-01-01 |
 | [771.112](771.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verwendung%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss über die Verwendung von Raupenfahrzeugen |  | 1973-10-31 | 1973-10-31 |
 | [771.113](771.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Haftpflichtversicherung%20f%C3%BCr%20Fahrr%C3%A4der%20und%20gleichgestellte%20Fahrzeuge.md) | Ausführungsbestimmungen über die Haftpflichtversicherung für Fahrräder und gleichgestellte Fahrzeuge |  | 1976-01-01 | 1976-01-01 |
