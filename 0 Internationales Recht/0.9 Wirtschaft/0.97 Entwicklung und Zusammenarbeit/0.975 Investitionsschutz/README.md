@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
+![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
 
 ## Erlasse
 
@@ -60,6 +60,7 @@
 | [0.975.257.7](0.975.257.7%20Abkommen%20mit%20der%20Republik%20Namibia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 1. August 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Namibia über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 2000-04-26 | 2000-04-26 ([AS 2003 1551](https://fedlex.data.admin.ch/eli/oc/2003/243)) |
 | [0.975.258.5](0.975.258.5%20Abkommen%20mit%20der%20Republik%20Nicaragua%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281998%29.md) | Abkommen vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Republik Nicaragua über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-05-02 | 2000-05-02 ([AS 2001 2317](https://fedlex.data.admin.ch/eli/oc/2001/337)) |
 | [0.975.259.4](0.975.259.4%20Abkommen%20mit%20der%20Regierung%20der%20Bundesrepublik%20Nigeria%20%C3%BCber%20die%20gegenseitige%20F%C3%B6rderung%E2%80%A6%20%282000%29.md) | Abkommen vom 30. November 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Nigeria über die gegenseitige Förderung und den Schutz von Investitionen |  | 2003-04-01 | 2003-04-01 ([AS 2004 4149](https://fedlex.data.admin.ch/eli/oc/2004/618)) |
+| [0.975.261.6](0.975.261.6%20Abkommen%20mit%20der%20Regierung%20des%20Sultanats%20Oman%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282004%29.md) | Abkommen vom 17. August 2004 zwischen dem Schweizerischen Bundesrat und der Regierung des Sultanats Oman über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2005-01-18 | 2005-01-18 ([AS 2005 929](https://fedlex.data.admin.ch/eli/oc/2005/101)) |
 | [0.975.261.8](0.975.261.8%20Abkommen%20mit%20der%20Republik%20Uganda%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Republik Uganda über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 1972-05-08 | 1972-05-08 ([AS 1972 2471](https://fedlex.data.admin.ch/eli/oc/1972/2471_2524_2301)) |
 | [0.975.262.1](0.975.262.1%20Abkommen%20mit%20der%20Republik%20Usbekistan%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281993%29.md) | Abkommen vom 16. April 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Usbekistan über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-11-05 | 1993-11-05 ([AS 1999 2111](https://fedlex.data.admin.ch/eli/oc/1999/329)) |
 | [0.975.262.3](0.975.262.3%20Abkommen%20mit%20der%20Islamischen%20Republik%20Pakistan%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281995%29.md) | Abkommen vom 11. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Pakistan über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1996-05-06 | 1996-05-06 ([AS 1998 2601](https://fedlex.data.admin.ch/eli/oc/1998/2601_2601_2601)) |
