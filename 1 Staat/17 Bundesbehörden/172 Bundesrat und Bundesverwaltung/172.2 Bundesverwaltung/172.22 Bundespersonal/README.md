@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -28,3 +28,4 @@
 | [172.221.106.2](172.221.106.2%20Angestelltenordnung%20ETH-Bereich%20%28AngO%20ETH-Bereich%29.md) | Angestelltenordnung ETH-Bereich vom 13. Dezember 1999 (AngO ETH-Bereich) |  | 2000-01-01 | 2000-01-01 ([AS 2000 457](https://fedlex.data.admin.ch/eli/oc/2000/94)) |
 | [172.221.109](172.221.109%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202001%20f%C3%BCr%20das%20Personal%20der%20allgemeinen%E2%80%A6.md) | Verordnung vom 11. Dezember 2000 über die Ausrichtung einer einmaligen Zulage 2001 für das Personal der allgemeinen Bundesverwaltung |  | 2001-01-01 | 2001-01-01 ([AS 2000 2960](https://fedlex.data.admin.ch/eli/oc/2000/530)) |
 | [172.221.111.1](172.221.111.1%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20%C3%84mter%20der%20Beamten%20%28Verordnung%20%C3%84mterklassifikation%29.md) | Verordnung vom 15. Dezember 1988 über die Einreihung der Ämter der Beamten (Verordnung Ämterklassifikation) |  | 1989-01-01 | 2000-01-01 ([AS 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
+| [172.221.185](172.221.185%20Gesch%C3%A4ftsordnung%20der%20parit%C3%A4tischen%20Beschwerdeinstanz%20nach%20dem%20Beamtengesetz.md) | Geschäftsordnung vom 3. Februar 1997 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz |  | 1997-01-01 | 2001-01-01 ([AS 2001 123](https://fedlex.data.admin.ch/eli/oc/2001/24)) |
