@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [VII A](VII%20A%20Raumplanung/) | Raumplanung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20A%20Raumplanung/VII%20A-1%20Landes-%2C%20Regional-%2C%20Ortsplanung/">VII A/1</a> Landes-, Regional-, Ortsplanung (1)</details> |
 | [VII B](VII%20B%20Bauwesen/) | Bauwesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B%20Bauwesen/VII%20B-5%20Wasserrecht/">VII B/5</a> Wasserrecht – Wasserbau – Wasserwirtschaft (5)</details> |
 | [VII C](VII%20C%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C%20%C3%96ffentliche%20Werke/VII%20C-1%20Strassen/">VII C/1</a> Strassen (4)<br>📂 <a href="VII%20C%20%C3%96ffentliche%20Werke/VII%20C-2%20Gasversorgung/">VII C/2</a> Gasversorgung (2)</details> |
 | [VII D](VII%20D%20Verkehr/) | Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D%20Verkehr/VII%20D-2%20Eisenbahnen/">VII D/2</a> Eisenbahnen (1)<br>📂 <a href="VII%20D%20Verkehr/VII%20D-3%20Luftseilbahnen/">VII D/3</a> Luftseilbahnen (1)<br>📂 <a href="VII%20D%20Verkehr/VII%20D-4%20Schifffahrt/">VII D/4</a> Schifffahrt (1)<br>📂 <a href="VII%20D%20Verkehr/VII%20D-5%20Luftfahrt/">VII D/5</a> Luftfahrt (1)</details> |
