@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [452.141.1](452.141.1%20Vereinbarung%20zwischen%20den%20Schweizerischen%20Bundesbahnen%20und%20dem%20Kanton%20Schwyz%20%C3%BCber%20die%20Entrichtung%E2%80%A6.md) | Vereinbarung zwischen den Schweizerischen Bundesbahnen und dem Kanton Schwyz über die Entrichtung eines Steuerausgleichs in analoger Anwendung von Art. 14 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte im Etzelwerk |  | 1954-10-01 | 1954-10-01 |
 | [452.210](452.210%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erteilung%20einer%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über die Erteilung einer Konzession zur Ausnützung von Zürichseewasser im Etzelwerk |  | 1969-10-28 | 1969-10-28 |
 | [452.220](452.220%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Erg%C3%A4nzung%20der%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über eine Ergänzung der Konzession vom 14. Oktober 1954 zur Ausnützung von Zürichseewasser im Etzelwerk |  | 1969-10-28 | 1969-10-28 |
+| [452.230](452.230%20Kantonsratsbeschluss%20%C3%BCber%20die%20Erneuerung%20der%20Konzession%20zur%20Ausn%C3%BCtzung%20von%20Z%C3%BCrichseewasser%E2%80%A6.md) | Kantonsratsbeschluss über die Erneuerung der Konzession zur Ausnützung von Zürichseewasser im Etzelwerk vom 14. Oktober 1954, ergänzt am 28. Oktober 1969 |  | 1987-05-13 | 1987-05-13 |
 | [452.310](452.310%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtskonzession%20der%20Spinnerei%20Ibach-Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtskonzession der Spinnerei Ibach-Schwyz zur Ausnützung der Wasserkräfte der Muota in Hinteribach |  | 1950-01-19 | 1950-01-19 |
 | [452.310.1](452.310.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20der%20Muota%20bei%20Hinteribach.md) | Konzession zur Ausnützung der Wasserkräfte der Muota bei Hinteribach |  | 1946-04-23 | 1946-04-23 |
 | [452.410](452.410%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Schwyz an das «Elektrizitätswerk des Bezirkes Schwyz» zur Ausnützung der Wasserkräfte an der Muota im Bisisthal |  | 1952-03-13 | 1952-03-13 |
