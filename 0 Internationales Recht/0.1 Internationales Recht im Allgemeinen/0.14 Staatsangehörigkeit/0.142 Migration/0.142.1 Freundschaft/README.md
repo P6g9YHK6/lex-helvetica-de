@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 146](https://img.shields.io/badge/Erlasse-146-A3261F)
+![Erlasse: 147](https://img.shields.io/badge/Erlasse-147-A3261F)
 
 ## Bereiche
 
@@ -69,6 +69,7 @@
 | [0.142.113.327](0.142.113.327%20Vereinbarung%20mit%20Spanien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 17. Juni 1948 zwischen der Schweiz und Spanien über den Austausch von Stagiaires |  | 1948-06-17 | 1948-06-17 ([AS 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
 | [0.142.113.328](0.142.113.328%20Abkommen%20mit%20Spanien%20%C3%BCber%20die%20Anwerbung%20spanischer%20Arbeitskr%C3%A4fte%20und%20deren%20Besch%C3%A4ftigung%E2%80%A6%20%281961%29.md) | Abkommen vom 2. März 1961 zwischen der Schweiz und Spanien über die Anwerbung spanischer Arbeitskräfte und deren Beschäftigung in der Schweiz |  | 1961-11-10 | 1961-11-10 ([AS 1961 981](https://fedlex.data.admin.ch/eli/oc/1961/981_1003_1023)) |
 | [0.142.113.328.1](0.142.113.328.1%20Briefwechsel%20mit%20Spanien%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281989%29.md) | Briefwechsel vom 9. August/31. Oktober 1989 zwischen der Schweiz und Spanien über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einer ordnungsgemässen und ununterbrochenen Aufenthaltsdauer von fünf Jahren |  | 1990-11-26 | 1990-11-26 ([AS 1989 2551](https://fedlex.data.admin.ch/eli/oc/1989/2551_2551_2551)) |
+| [0.142.113.329](0.142.113.329%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Spanien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 17. November 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Spanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot. und Anhängen) |  | 2005-01-12 | 2005-01-12 ([AS 2005 737](https://fedlex.data.admin.ch/eli/oc/2005/91)) |
 | [0.142.113.342](0.142.113.342%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Vereinbarung vom 29. Januar 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über die gegenseitige Aufhebung der Visumpflicht |  | 1998-02-28 | 1998-02-28 ([AS 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.349](0.142.113.349%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 29. Januar 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-03-01 | 1998-03-01 ([AS 2000 1924](https://fedlex.data.admin.ch/eli/oc/2000/296)) |
 | [0.142.113.411](0.142.113.411%20Freundschafts-%20und%20Handelsvertrag%20mit%20%C3%84thiopien%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Handelsvertrag vom 24. Mai 1933 zwischen der Schweiz und Äthiopien (mit Schlussprotokoll) |  | 1934-09-21 | 1934-09-21 ([AS 50 624](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
