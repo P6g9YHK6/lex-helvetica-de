@@ -3,46 +3,25 @@ canton: "LU"
 nr: "215"
 title: "Gesetz über das Handänderungs- und Hypothekarwesen"
 link: "https://srl.lu.ch/app/de/texts_of_law/215"
-version_date: "1910-07-05"
+version_date: "1910-08-24"
 type: "Gesetz"
 adopted: "1861-06-06"
 in_force_since: "1910-07-05"
 source_format: "pdf"
 ---
 
-SRL-Nummer 215
+# Nr. 215 Gesetz über das Handänderungs- und Hypothekarwesen 
 
-Titel Gesetz über das Handänderungs- und Hypothekarwesen
-
-Abkürzung
-
-Datum 6. Juni 1861
-
-Inkrafttreten 1. September 1861
-
-Fundstelle G III 539 und Z IV 187
-
-Änderungen
-
-| Rechtstext | HTML | PDF (192KB) |
-|---|---|---|
-
-## Anhang (51KB)
-
-## SRL Nr. 215
-
-## Gesetz über das Handänderungs- und Hypothekarwesen 
-
-## vom 6. Juni 1861*
+## vom 6. Juni 1861* (Stand 24. August 1910)
 
 Wir Präsident und Grosser Rat des Kantons Luzern,
 
-in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831[^vom_6_juni_1861-1], auf den Vorschlag des Regierungsrates[^vom_6_juni_1861-2] und das Gutachten einer von uns niedergesetzten Kommission,
+in Revision der Gesetze über Kauf- und Tauschfertigungen und die Hypothekarinstrumente vom Jahr 1831[^vom_6_juni_1861_stand_24_august_1910-1], auf den Vorschlag des Regierungsrates[^vom_6_juni_1861_stand_24_august_1910-2] und das Gutachten einer von uns niedergesetzten Kommission,
 
 beschliessen:
 
-[^vom_6_juni_1861-1]: Nullband S. 169
-[^vom_6_juni_1861-2]: GR 1860 13
+[^vom_6_juni_1861_stand_24_august_1910-1]: Nullband S. 169
+[^vom_6_juni_1861_stand_24_august_1910-2]: GR 1860 13
 
 ## I. Handänderungswesen
 
@@ -126,9 +105,7 @@ Durch die Fertigung werden die allfälligen Mängel des Vertrages nicht gehoben 
 
 #### § 13 <a id="art-13"></a>
 
-Verantwortlichkeit
-
-Der Verkäufer haftet dem Käufer für allen Nachteil, der aus Unterlassung der Überbindung der auf einer Liegenschaft haftenden Beschwerden oder Schulden für ihn entsteht.
+Verantwortlichkeit Der Verkäufer haftet dem Käufer für allen Nachteil, der aus Unterlassung der Überbindung der auf einer Liegenschaft haftenden Beschwerden oder Schulden für ihn entsteht.
 
 #### § 14 <a id="art-14"></a>
 
@@ -150,9 +127,7 @@ Erfolgt die Handänderung einer Liegenschaft nicht in Folge eines Vertrages, so 
 
 #### § 16 <a id="art-16"></a>
 
-Rechte
-
-Alle Verschreibungen, seien sie vor 1798 oder seither errichtet worden, haben die gleiche Kraft und geniessen die gleichen Rechte, sie mögen im In- oder Auslande liegen und einem Kantonsbürger oder einem andern angehören.
+Rechte Alle Verschreibungen, seien sie vor 1798 oder seither errichtet worden, haben die gleiche Kraft und geniessen die gleichen Rechte, sie mögen im In- oder Auslande liegen und einem Kantonsbürger oder einem andern angehören.
 
 #### § 17[^art_17-1] <a id="art-17"></a>
 
@@ -254,9 +229,7 @@ a. Gewöhnliche Gülten
 
 #### § 28 <a id="art-28"></a>
 
-Inhalt
-
-Eine Gült muss enthalten: a. den oder die Pfandgeber; falls sie bevormundet sind, müssen die Vormünder (Vögte oder Beistände) mitbenannt werden; b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben; die Verschreibungen sind in runden Summen auszustellen; c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf;<sup>16</sup> d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden; e. die Art der Aufkündung und Abzahlung; f. die Beschreibung der zu Pfand gegebenen Liegenschaften nach dem Erwerbstitel, mit Angabe des Masses, soweit dies aus den Protokollen ersichtlich ist, der Begrenzungen und der damit verbundenen Rechtsamen und Beschwerden (§ 6 lit. c); bei jedem Gebäude ist die Summe beizusetzen, um welche dasselbe in der Kantonal- Brandassekuranz versichert ist; g. die Bodenzins-, Zehnt- und andere dingliche Lasten; h. alle auf dem Unterpfande allgemein oder speziell vorgehenden Schulden jeglicher Art mit Angabe der Gattung, des Kapitalbetrages und des Anstellungsdatums, jedoch ohne die Namen der jeweiligen Ansprecher; i. die spezifizierte Würdigung oder Schatzung der verschriebenen Güter in Geldwert und der Ertragenheit unter Angabe der Würdiger und des Datums, wann die Würdigung erfolgt (§ 30);
+Inhalt Eine Gült muss enthalten: a. den oder die Pfandgeber; falls sie bevormundet sind, müssen die Vormünder (Vögte oder Beistände) mitbenannt werden; b. den Kapitalwert der Verschreibung in Schweizerfranken, in Zahlen und Worten ausgeschrieben; die Verschreibungen sind in runden Summen auszustellen; c. den Zinsfuss, der jedoch fünf vom Hundert nicht übersteigen darf;<sup>16</sup> d. das Datum der Anstellung der Gült und die jährliche Verfallzeit der Zinsen. Dieses Datum darf nicht auf bewegliche Feste, sondern muss auf einen bestimmten Monatstag gestellt werden; e. die Art der Aufkündung und Abzahlung; f. die Beschreibung der zu Pfand gegebenen Liegenschaften nach dem Erwerbstitel, mit Angabe des Masses, soweit dies aus den Protokollen ersichtlich ist, der Begrenzungen und der damit verbundenen Rechtsamen und Beschwerden (§ 6 lit. c); bei jedem Gebäude ist die Summe beizusetzen, um welche dasselbe in der Kantonal- Brandassekuranz versichert ist; g. die Bodenzins-, Zehnt- und andere dingliche Lasten; h. alle auf dem Unterpfande allgemein oder speziell vorgehenden Schulden jeglicher Art mit Angabe der Gattung, des Kapitalbetrages und des Anstellungsdatums, jedoch ohne die Namen der jeweiligen Ansprecher; i. die spezifizierte Würdigung oder Schatzung der verschriebenen Güter in Geldwert und der Ertragenheit unter Angabe der Würdiger und des Datums, wann die Würdigung erfolgt (§ 30);
 
 <sup>16</sup> <sup>Die Änderung vom 1. Juni 1886 (G VII 59) ist im Anhang wiedergegeben.</sup> 10
 
@@ -448,9 +421,7 @@ b. beim Auskaufe von einer solchen dem Ausgekauften, oder c. bei der Teilung in 
 
 #### § 64 <a id="art-64"></a>
 
-Pfandrecht
-
-Die Zahlungstermine dürfen mit Pfandrecht auf die Liegenschaft nicht weiter als auf fünfzehn Jahre von Nutzens- und Schadensanfang an gerechnet ausgedehnt werden.
+Pfandrecht Die Zahlungstermine dürfen mit Pfandrecht auf die Liegenschaft nicht weiter als auf fünfzehn Jahre von Nutzens- und Schadensanfang an gerechnet ausgedehnt werden.
 
 ### 17
 
@@ -518,9 +489,7 @@ Für das Kapital
 
 ### § 73 <a id="art-73"></a>
 
-Betreffend den Zins
-
-Gleiches Recht mit dem Kapital geniessen auch: a. bei gewöhnlichen Gülten drei verfallene Zinse und der Markzins; b. bei Prioritätsgülten ein verfallener Zins und der Markzins; c. bei Zahlungsbriefen ein verfallener Zins und der Markzins; d. die allfälligen gesetzlichen Betreibungskosten; ein mehreres nur dann, wenn vor dem Verfalltage bei gewöhnlichen Gülten des vierten, bei Zehntgülten und Zahlungsbriefen eines zweiten Zinses die Betreibung für einen frühern Zins bis zum gelösten Aufrechnungsbot geführt wurde und noch in Kräften sich befindet.
+Betreffend den Zins Gleiches Recht mit dem Kapital geniessen auch: a. bei gewöhnlichen Gülten drei verfallene Zinse und der Markzins; b. bei Prioritätsgülten ein verfallener Zins und der Markzins; c. bei Zahlungsbriefen ein verfallener Zins und der Markzins; d. die allfälligen gesetzlichen Betreibungskosten; ein mehreres nur dann, wenn vor dem Verfalltage bei gewöhnlichen Gülten des vierten, bei Zehntgülten und Zahlungsbriefen eines zweiten Zinses die Betreibung für einen frühern Zins bis zum gelösten Aufrechnungsbot geführt wurde und noch in Kräften sich befindet.
 
 ### 19
 
@@ -530,15 +499,11 @@ der Liegenschaft verloren, und sie ist nur noch als eine fahrende Schuld auf dem
 
 #### § 75 <a id="art-75"></a>
 
-Brandentschädigung
-
-Wenn ein in einer Hypothekarverschreibung enthaltenes Gebäude durch Brand zerstört oder beschädigt wird, so ist, sofern nicht wieder ein Gebäude, annähernd im Werte wie das abgebrannte, gebaut wird, die Assekuranzentschädigung vorerst den Hypothekargläubigern verfallen und kann nur nach deren Befriedigung an den Eigentümer verabfolgt werden.
+Brandentschädigung Wenn ein in einer Hypothekarverschreibung enthaltenes Gebäude durch Brand zerstört oder beschädigt wird, so ist, sofern nicht wieder ein Gebäude, annähernd im Werte wie das abgebrannte, gebaut wird, die Assekuranzentschädigung vorerst den Hypothekargläubigern verfallen und kann nur nach deren Befriedigung an den Eigentümer verabfolgt werden.
 
 #### § 76 <a id="art-76"></a>
 
-Expropriation
-
-Wenn aus Gründen der öffentlichen Wohlfahrt für Strassen, Eisenbahnen usw. unbeschwerte Abtretungen verpfändeter Güterteile gemacht werden müssen, so kommen hinsichtlich der Entschädigung der Hypothekargläubiger die gesetzlichen Bestimmungen über Expropriationen in Anwendung.
+Expropriation Wenn aus Gründen der öffentlichen Wohlfahrt für Strassen, Eisenbahnen usw. unbeschwerte Abtretungen verpfändeter Güterteile gemacht werden müssen, so kommen hinsichtlich der Entschädigung der Hypothekargläubiger die gesetzlichen Bestimmungen über Expropriationen in Anwendung.
 
 #### § 77 <a id="art-77"></a>
 
@@ -613,120 +578,134 @@ Durch gegenwärtiges Gesetz sind alle mit demselben im Widerspruch stehenden Vor
 [^art_86-4]: Nullband S. 200
 [^art_86-5]: Bürgerliches Gesetzbuch des Kantons Luzern. Luzern, 1840.
 
+### Anhang
+
 #### § 87 <a id="art-87"></a>
 
 22
-
-Die Sekretäre, Mitglieder desselben: A. Vonwyl, A. Willimann Anhang
 
 ## Änderungen des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 
 
 ## I.
 
-Gesetz betreffend Abänderung des über das Handänderungs- und Hypothekarwesen vom 8. März 1871 (G V 327)
+## Gesetz betreffend Abänderung des Gesetzes über das Handänderungs- und Hypothekarwesen vom 8. März 1871 (G V 327) 
 
 ### § 1 <a id="art-1"></a>
 
 Wenn ein Unterpfand, oder mehrere, welche zusammen nach Vorschrift des Hypothekargesetzes von 1861 verschrieben sind, verteilt oder von einander verkauft werden, so sollen die auf jedem Stück besonders haftenden Beschwerden und Verschreibungen auf dasselbe verlegt, die gemeinschaftlichen aber nach Verhältnis des Wertes der getrennt werdenden Güter auf diese verteilt werden, ohne dass dem Ansprecher hievon amtliche Anzeige zu machen ist. Dieser Verteilung ungeachtet bleiben die in der Verschreibung enthaltenen Unterpfande solidarisch verpflichtet, so lange nicht die Vorschriften des § 2 in Anwendung kommen.
 
-### § 2 <a id="art-2"></a>
+### 23
 
-### § 3 <a id="art-3"></a>
+#### § 2 <a id="art-2"></a>
+
+#### § 3 <a id="art-3"></a>
 
 So lange solidarische Haftbarkeit von Einzinsern besteht, hat der Ansprecher bei Einforderung von Kapital und Zins, wie bei den alten Gülten, sich nur an den Hauptzinser zu halten. Wenn kein anderer als Hauptzinser bestellt wird, so ist derjenige dafür zu halten, der die grösste Summe in die Verschreibung schuldet.
 
-### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
 Die Ansprecher und die Schuldner von Instrumenten, nach dem Gesetze von 1861 errichtet, sind von nun an berechtigt, bei der Aufkündung und Abbezahlung der Instrumente die Mitwirkung der Einzinserkasse nach Massgabe des Einzinsergesetzes in Anspruch zu nehmen.
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 <sup>1</sup> Beträgt die an die Einzinserkasse zu bezahlende Schuldrate eines einzigen Einzinsers oder diejenigen mehrerer zusammen nicht mehr als die in dem Instrumente auf den Fall der Ablösung bestimmte Terminzahlung, so ist sie auf die erste Verfallzeit ganz abzutragen.
 
 <sup>2</sup> Wenn sie dagegen den Betrag einer Terminzahlung übersteigt, so ist jeweilen der Betrag einer solchen und zuletzt der Rest abzubezahlen.
 
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Die zweite Abteilung des Gültenformulars A, welches dem Gesetze über das Handänderungs- und Hypothekarwesen vom Jahre 1861 beigefügt ist, soll inskünftig lauten: «Die Abbezahlung hat in vier jährlichen Raten von Fr. 500, und bei Instrumenten von über Fr. 2000 in vier gleichen jährlichen Zahlungen zu erfolgen. In den durch das Gesetz bezeichneten Fällen tritt die samthafte Abzahlung oder auch die Wiederanstellung des Kapitals ein. Bei einer Verteilung der verschriebenen Unterpfande wird eine verhältnismässige Verlegung des Gültenkapitals stattfinden, ohne der solidarischen Haftbarkeit der Unterpfande Eintrag zu thun. Es hört diese Solidarität nur auf, wenn mit Zustimmung des Ansprechers ein Unterpfandstück entlassen wird, oder wenn die Verteilung von ihm anerkannt wird (§ 2 des Gesetzes betreffend Abänderung des Gesetzes über das Handänderungs- und Hypothekarwesen).»
 
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
+
+24
 
 ## II.
 
-Gesetz betreffend Abänderung des Hypothekargesetzes vom 6. Juni 1861, vom 1. Juni 1886 (G VII 59)
+## Gesetz betreffend Abänderung des Hypothekargesetzes vom
 
-### § 1 <a id="art-1"></a>
+### 6. Juni 1861, vom 1. Juni 1886 (G VII 59)
+
+#### § 1 <a id="art-1"></a>
 
 <sup>1</sup> Der Zinsfuss der neu zu errichtenden Gülten und Zahlungsbriefe darf vier und ein halbes vom Hundert (4½%) nicht übersteigen.
 
 <sup>2</sup> Dieses Zinsmaximum gilt auch für alle vor diesem Gesetze errichteten Verschreibungen von der nächsten Ausdienung an, wenn dieselben nicht vorher zur Abbezahlung gekündet werden.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 <sup>1</sup> Die vor dem 1. Herbstmonat 1861 errichteten, nicht gültenmässig ausgefertigten Verschreibungen können in neue Gülten mit gleicher Rangordnung und gleicher Zinsfälligkeit umgewandelt werden.
 
 <sup>2</sup> Daherige Erbs-, Kaufs- und Auskaufszahlungen können jedoch nur für neun Zehnteile ihres Kapitalbetrages in solche Gülten umgewandelt werden; ein weiterer Zehnteil ist abzubezahlen.
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
-§ 30 Absatz 2 des Hyp.-G. soll lauten: Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei land wirt schaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an Früchten beigesetzt werden.
+§ 30 Absatz 2 des Hyp.-G. soll lauten: Dieser Geldwürdigung soll auch die revidierte Katasterschatzung und bei landwirtschaftlichen Grundstücken die Würdigung der jährlichen Ertragenheit für Vieh und an Früchten beigesetzt werden.
 
-### § 4 <a id="art-4"></a>
+#### 25
+
+##### § 4 <a id="art-4"></a>
 
 <sup>3</sup> Ebenso können Verschreibungen, welche vor Erlass des gegenwärtigen Gesetzes aufgekündet wurden und in Abbezahlung begriffen sind, vom Schuldner sechs Monate vor der Verfallzeit eines Zinses für den ausstehenden Kapitalbetrag zur samthaften Abbezahlung gekündet und für diesen Betrag unzernichtet herausverlangt werden.
 
-### § 5 <a id="art-5"></a>
+##### § 5 <a id="art-5"></a>
 
 Gegenwärtiges Gesetz, durch welches die §§ 17, 28 lit. c, 30 Abs. 2, 62 u. 80 des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Brachmonat 1861 teilweise abgeändert werden, tritt mit dem 1. Herbstmonat 1886 in Wirksamkeit und ist dem Regierungsrate zur Bekanntmachung, sowie – vorbehältlich einer allfälligen Volksabstimmung – zur Vollziehung mitzuteilen und urschriftlich in's Staatsarchiv niederzulegen.
 
 ## III.
 
-Gesetz betreffend teilweise Abänderung des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861, vom 29. Mai 1901 (G VIII 259)
+## Gesetz betreffend teilweise Abänderung des Gesetzes über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861, vom 
 
-### § 1 <a id="art-1"></a>
+### 29. Mai 1901 (G VIII 259)
+
+#### § 1 <a id="art-1"></a>
 
 Die Zufertigung bzw. die amtliche Zuschreibung ist die rechtliche Übertragung des Eigentums der erworbenen Liegenschaft mit ihren Rechten und Beschwerden.
 
-### § 2 <a id="art-2"></a>
+#### § 2 <a id="art-2"></a>
 
 <sup>1</sup> Ein Kauf oder ein Tausch um eine Liegenschaft darf nicht gefertigt, ein Auskauf- oder Teilbrief nicht ausgefertigt werden, wenn gegen den bisherigen Eigentümer oder einen Miteigentümer der Liegenschaft schon vor der Visierung des Aufsatzes ein Zahlungsbefehl erlassen worden ist.
 
 <sup>2</sup> Ebenso darf eine neuerrichtete Gült nicht ausgehändigt werden, wenn gegen den Eigentümer oder Miteigentümer des Unterpfandes vor Anschreibung der Gült ein Zahlungsbefehl erlassen worden ist.
 
-### § 3 <a id="art-3"></a>
+#### § 3 <a id="art-3"></a>
 
-### § 4 <a id="art-4"></a>
+26
+
+#### § 4 <a id="art-4"></a>
 
 <sup>1</sup> Der Eigentümer, der die Abfertigung einer Liegenschaft, die Ausfertigung eines Auskauf- oder Teilbriefes oder die Aushändigung einer Gült verlangt, hat sich bei der zuständigen Behörde durch eine Bescheinigung des Betreibungsamtes seiner Wohngemeinde und des Betreibungsamtes, in dessen Kreis das Grundstück liegt, auszuweisen, dass kein Hindernis im Sinne des § 2 dieses Gesetzes besteht.
 
 <sup>2</sup> Liegenschaftsverkäufer bezw. Gülterrichter, welche ihren Wohnsitz nicht im Kanton Luzern haben, sind nur gehalten, die Bescheinigung des Betreibungsamtes der gelegenen Sache zu erbringen, dass keine Zahlungsbefehle auf Grundpfandverwertung auf ihnen lasten.
 
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 Eine im Widerspruche mit den Bestimmungen dieses Gesetzes vorgenommene Fertigung oder Zuschreibung einer Liegenschaft ist gültig, ebenso die Aushändigung einer Gült; die fehlbaren Beamten und Behörden haften aber dem Betreibungsführer für allen Schaden.
 
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Wer durch eine offenbar grundlose, widerrechtliche Betreibung die Fertigung einer Liegenschaft, die Ausfertigung eines Auskauf- oder Teilbriefes oder die Aushändigung einer neuerrichteten Gült hindert, wird dem Geschädigten ersatzpflichtig und ist überdies nach § 36 des Polizeistrafgesetzes zu bestrafen.
 
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
-Gegen Entscheide des Betreibungsamtes sowie der Fertigungs- oder Gültaus händigungs behörde, welche auf Grundlage dieses Gesetzes erfolgen, kann innert zehn Tagen an die Justizkommission des Obergerichts rekurriert werden. Diese entscheidet endgültig.
+Gegen Entscheide des Betreibungsamtes sowie der Fertigungs- oder Gültaushändigungsbehörde, welche auf Grundlage dieses Gesetzes erfolgen, kann innert zehn Tagen an die Justizkommission des Obergerichts rekurriert werden. Diese entscheidet endgültig.
 
-### § 8 <a id="art-8"></a>
+#### 27
 
-### § 9 <a id="art-9"></a>
+##### § 8 <a id="art-8"></a>
+
+##### § 9 <a id="art-9"></a>
 
 §§ 9, 12 Abs. 2 und 38 des Gesetzes über das Handänderungswesen vom 6. Juni 1861, sowie allfällig andere widersprechende Bestimmungen kantonaler Gesetze sind aufgehoben.
 
 ## IV.
 
-Gesetz betreffend teilweise Aufhebung
+## Gesetz betreffend teilweise Aufhebung
 
-1\. des Gesetzes vom 11. Oktober 1806 betreffend den Loskauf der Grundzinsen und Zehnten;
+### 1. des Gesetzes vom 11. Oktober 1806 betreffend den Loskauf der Grundzinsen und Zehnten; 
 
-2\. des Beschlusses vom 17. Juni 1816 über Verteilung der 7% vom Zehnten zum Behufe des Primarschulwesens;
+### 2. des Beschlusses vom 17. Juni 1816 über Verteilung der 7% vom Zehnten zum Behufe des Primarschulwesens; 
 
-3\. des Gesetzes vom 1. Juni 1886 betreffend Abänderung des Hypothekargesetzes vom 6. Juni 1861;
+### 3. des Gesetzes vom 1. Juni 1886 betreffend Abänderung des Hypothekargesetzes vom 6. Juni 1861; 
 
-4\. des Armengesetzes vom 21. November 1889, vom 5. Juli 1910 (G IX 101)
+### 4. des Armengesetzes vom 21. November 1889, vom 5. Juli 1910 (G IX 101) 
