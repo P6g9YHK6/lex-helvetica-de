@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.831.109.136.11](0.831.109.136.11%20Zusatzabkommen%20%C3%BCber%20Sozialversicherung%20mit%20der%20Bundesrepublik%20Deutschland%20%281962%29.md) | Zusatzabkommen vom 24. Dezember 1962 über Sozialversicherung zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland |  | 1963-11-17 | 1963-11-17 ([AS 1963 947](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.332.1](0.831.109.332.1%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Abkommen vom 21. September 1959 zwischen der Schweiz und Spanien über Soziale Sicherheit (mit Schlussprotokoll und Briefwechsel) |  | 1960-07-01 | 1970-09-01 ([AS 1960 793](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.349.1](0.831.109.349.1%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 3. Juli 1975 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über Soziale Sicherheit (mit Schlussprotokoll) |  | 1976-11-01 | 1976-11-01 ([AS 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
+| [0.831.109.349.10](0.831.109.349.10%20Sonderprotokoll%20betreffend%20die%20beitragslosen%20Leistungen%20der%20Alters%2C%20Hinterlassenen%E2%80%A6%20%281975%29.md) | Sonderprotokoll vom 3. Juli 1975 betreffend die beitragslosen Leistungen der Alters, Hinterlassenen und Invalidenversicherungen |  | 1976-11-01 | 1976-11-01 ([AS 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
 | [0.831.109.367.1](0.831.109.367.1%20Abkommen%20mit%20dem%20Vereinigten%20K%C3%B6nigreich%20von%20Grossbritannien%20und%20Nordirland%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 21. Februar 1968 zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1969-04-01 | 1969-04-01 ([AS 1969 252](https://fedlex.data.admin.ch/eli/oc/1969/252_259_259)) |
 | [0.831.109.372.1](0.831.109.372.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über soziale Sicherheit (mit Schlussprotokoll) |  | 1974-12-01 | 1974-12-01 ([AS 1974 1680](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Griechenland%20%281980%29.md) | Verwaltungsvereinbarung vom 24. Oktober 1980 zur Durchführung des Abkommens vom 1. Juni 1973 zwischen der Schweiz und Griechenland (mit Anlagen) |  | 1974-12-01 | 1974-12-01 ([AS 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
