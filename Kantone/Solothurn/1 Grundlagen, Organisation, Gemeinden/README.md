@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [11](11%20Grundlagen/) | Grundlagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Staatsrechtliche%20Erlasse/">111</a> Staatsrechtliche Erlasse (3)</details> |
-| [12](12%20Organisation/) | Organisation | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Organisation/122%20Regierungsrat/">122</a> Regierungsrat (1)<br>📂 <a href="12%20Organisation/123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/">123</a> Amtei- und Bezirksbehörden (1)<br>📂 <a href="12%20Organisation/124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/">124</a> Verwaltungsrechtspflege und Haftung des Gemeinwesens (2)<br>📂 <a href="12%20Organisation/125%20Gerichte/">125</a> Gerichte (8)<br>📂 <a href="12%20Organisation/126%20Staatspersonal/">126</a> Staatspersonal (4)<br>📂 <a href="12%20Organisation/128%20Staatliche%20Kurse%20und%20Pr%C3%BCfungen/">128</a> Staatliche Kurse und Prüfungen (1)</details> |
+| [12](12%20Organisation/) | Organisation | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Organisation/122%20Regierungsrat/">122</a> Regierungsrat (1)<br>📂 <a href="12%20Organisation/123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/">123</a> Amtei- und Bezirksbehörden (1)<br>📂 <a href="12%20Organisation/124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/">124</a> Verwaltungsrechtspflege und Haftung des Gemeinwesens (2)<br>📂 <a href="12%20Organisation/125%20Gerichte/">125</a> Gerichte (8)<br>📂 <a href="12%20Organisation/126%20Staatspersonal/">126</a> Staatspersonal (5)<br>📂 <a href="12%20Organisation/128%20Staatliche%20Kurse%20und%20Pr%C3%BCfungen/">128</a> Staatliche Kurse und Prüfungen (2)</details> |
 | [13](13%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Gemeinden/131%20Grundlagen/">131</a> Grundlagen (1)</details> |
