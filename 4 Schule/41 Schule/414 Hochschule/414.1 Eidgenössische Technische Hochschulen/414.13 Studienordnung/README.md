@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [414.131.51](414.131.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20ungestuften%20Studieng%C3%A4ngen%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6.md) | Verordnung vom 24. März 1998 über die Zulassung zu den ungestuften Studiengängen an der Eidgenössischen Technischen Hochschule Zürich (Zulassungsverordnung ungestufte Studiengänge ETHZ) |  | 1998-04-01 | 2003-01-01 ([AS 2000 2193](https://fedlex.data.admin.ch/eli/oc/2000/340)) |
 | [414.131.52](414.131.52%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20Studien%20an%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Zulassungsverordnung%20ETHZ%29.md) | Verordnung vom 10. September 2002 über die Zulassung zu den Studien an der Eidgenössischen Technischen Hochschule Zürich (Zulassungsverordnung ETHZ) |  | 2003-01-01 | 2003-01-01 ([AS 2003 3053](https://fedlex.data.admin.ch/eli/oc/2003/419)) |
+| [414.131.7](414.131.7%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ETH-Bereich%29.md) | Verordnung über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich) |  | 1995-10-01 | 2004-09-01 ([AS 2004 3423](https://fedlex.data.admin.ch/eli/oc/2004/447)) |
 | [414.132.1](414.132.1%20Allgemeine%20Pr%C3%BCfungsverordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%20%28APrV%20ETHZ%29.md) | Allgemeine Prüfungsverordnung vom 8. Oktober 1996 der Eidgenössischen Technischen Hochschule Zürich (APrV ETHZ) | APrV ETHZ | 1996-10-21 | 2002-10-01 ([AS 2003 3067](https://fedlex.data.admin.ch/eli/oc/2003/420)) |
 | [414.132.2](414.132.2%20Allgemeine%20Verordnung%20%C3%BCber%20die%20Studienkontrolle%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6.md) | Allgemeine Verordnung vom 10. August 1999 über die Studienkontrolle an der Eidgenössischen Technischen Hochschule Lausanne (Verordnung über die Studienkontrolle an der ETHL) |  | 1999-08-15 | 2003-10-01 ([AS 2003 3237](https://fedlex.data.admin.ch/eli/oc/2003/440)) |
 | [414.133.1](414.133.1%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Doktoratsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich) |  | 2001-04-01 | 2004-06-01 ([AS 2004 2963](https://fedlex.data.admin.ch/eli/oc/2004/365)) |
