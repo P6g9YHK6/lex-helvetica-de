@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [721.3.13](721.3.13%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Souche%20auf%20dem%20Gebiet%20der%20Gemeinde%20Arconciel.md) | Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel |  | 2002-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [721.3.14](721.3.14%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Biff%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinden%20Botterens%E2%80%A6.md) | Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [721.3.15](721.3.15%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Alli%C3%A8res%20auf%20dem%20Gebiet%20der%20Gemeinde%20Hauteville.md) | Verordnung über das Waldreservat En Allières auf dem Gebiet der Gemeinde Hauteville |  | 2002-12-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [721.3.16](721.3.16%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Leyte%E2%80%93Mot%C3%A9lon%2C%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey.md) | Verordnung über das Waldreservat La Leyte–Motélon, auf dem Gebiet der Gemeinde Charmey |  | 2003-11-01 | 2003-11-01 ([FR 2003_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2949/pdf_file)) |
