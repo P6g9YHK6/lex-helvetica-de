@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [576.100](576.100%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%E2%80%A6%20%28Zivil-%20und%20Kulturg%C3%BCterschutzgesetz%2C%20ZKG%29.md) | Gesetz betreffend Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 1962 | Zivil- und Kulturgüterschutzgesetz, ZKG | 1976-04-22 | 1976-04-22 |
 | [576.400](576.400%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Instruktionspersonal%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6.md) | Beschluss des Regierungsrates betreffend das Instruktionspersonal des Zivilschutzes im Kanton Basel-Stadt |  | 1969-01-14 | 1969-01-14 |
+| [576.900](576.900%20Vereinbarung%20zwischen%20dem%20Regierungspr%C3%A4sidium%20Freiburg%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Regierungspräsidium Freiburg und dem Kanton Basel-Stadt über die gegenseitige Information bei Gefahren und Schäden, die sich auf das Hoheitsgebiet des Nachbarstaates auswirken können |  | 1990-04-09 | 1990-04-09 |
 | [576.950](576.950%20Vereinbarung%20zwischen%20dem%20Pr%C3%A4fekten%20des%20Departements%20Haut-Rhin%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Präfekten des Departements Haut-Rhin und dem Kanton Basel-Stadt über die gegenseitige Information über Gefahren und Schäden, die sich auf das Hoheitsgebiet des Nachbarstaates auswirken können |  | 1987-12-24 | 1987-12-24 |
