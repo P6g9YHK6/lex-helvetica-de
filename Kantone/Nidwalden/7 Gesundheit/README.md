@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,6 @@
 | [71](71%20Gesundheit/) | Gesundheit | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/711%20Allgemeine%20Bestimmungen/">711</a> Allgemeine Bestimmungen (1)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (20)<br>📂 <a href="71%20Gesundheit/716%20Bet%C3%A4ubungsmittel/">716</a> Betäubungsmittel (1)</details> |
 | [72](72%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Umweltschutz/721%20Allgemeine%20Bestimmungen/">721</a> Allgemeine Bestimmungen (1)<br>📂 <a href="72%20Umweltschutz/722%20Gew%C3%A4sserschutz/">722</a> Gewässerschutz (1)</details> |
 | [73](73%20Arbeit/) | Arbeit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Arbeit/731%20Arbeitnehmerschutz/">731</a> Arbeitnehmerschutz (1)<br>📂 <a href="73%20Arbeit/732%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">732</a> Arbeitsmarkt und Arbeitsbeschaffung (4)</details> |
-| [74](74%20Sozialversicherung/) | Sozialversicherung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Sozialversicherung/741%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">741</a> Alters-, Hinterlassenen- und Invalidenversicherung (4)<br>📂 <a href="74%20Sozialversicherung/742%20Krankenversicherung%20und%20Unfallversicherung/">742</a> Krankenversicherung und Unfallversicherung (5)<br>📂 <a href="74%20Sozialversicherung/744%20Arbeitslosenversicherung/">744</a> Arbeitslosenversicherung (3)</details> |
-| [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (2)</details> |
+| [74](74%20Sozialversicherung/) | Sozialversicherung | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Sozialversicherung/741%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">741</a> Alters-, Hinterlassenen- und Invalidenversicherung (4)<br>📂 <a href="74%20Sozialversicherung/742%20Krankenversicherung%20und%20Unfallversicherung/">742</a> Krankenversicherung und Unfallversicherung (5)<br>📂 <a href="74%20Sozialversicherung/744%20Arbeitslosenversicherung/">744</a> Arbeitslosenversicherung (3)<br>📂 <a href="74%20Sozialversicherung/745%20Arbeitsvermittlung/">745</a> Arbeitsvermittlung (1)</details> |
+| [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (2)<br>📂 <a href="75%20Wohnverh%C3%A4ltnisse/752%20Wohnbausanierung%20in%20Berggebieten/">752</a> Wohnbausanierung in Berggebieten (1)</details> |
 | [76](76%20F%C3%BCrsorge/) | Fürsorge | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20F%C3%BCrsorge/761%20Allgemeine%20Bestimmungen/">761</a> Allgemeine Bestimmungen (4)<br>📂 <a href="76%20F%C3%BCrsorge/762%20Familienf%C3%BCrsorge/">762</a> Familienfürsorge (1)</details> |
