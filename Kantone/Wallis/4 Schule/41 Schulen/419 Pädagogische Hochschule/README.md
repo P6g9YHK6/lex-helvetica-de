@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,5 @@
 | [419.1](419.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Wallis%20%28GPH%29.md) | Gesetz über die Pädagogische Hochschule Wallis | GPH | 2001-01-01 | 2001-01-01 |
 | [419.102](419.102%20Verordnung%20betreffend%20das%20Statut%20des%20Personals%20der%20P%C3%A4dagogischen%20Hochschule%20Wallis.md) | Verordnung betreffend das Statut des Personals der Pädagogischen Hochschule Wallis |  | 2001-03-01 | 2001-03-01 |
 | [419.105](419.105%20Reglement%20%C3%BCber%20das%20Rahmenausbildungsprogramm%20f%C3%BCr%20die%20Grundausbildung%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PH%29.md) | Reglement über das Rahmenausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis | PH | 2001-08-01 | 2001-08-01 |
+| [419.2](419.2%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Schaffung%20der%20Fachhochschule%E2%80%A6.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung zur Schaffung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit |  | 2002-10-01 | 2002-10-01 |
+| [419.20](419.20%20Gesetz%20zur%20Schaffung%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit%20%28FHW-GS%29.md) | Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2002-10-01 | 2002-10-01 |
