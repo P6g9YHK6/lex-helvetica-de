@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [381.21](381.21%20Regierungsratsbeschluss%20betreffend%20die%20Verschmelzung%20der%20Saline%20Schweizerhalle%20mit%20den%20Aargauischen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verschmelzung der Saline Schweizerhalle mit den Aargauischen Salinen Rheinfelden und Ryburg |  | 1909-06-16 | 1909-06-16 |
 | [381.3](381.3%20Zusatzprotokoll%20zum%20Konzessionsvertrag-29.%20M%C3%A4rz%201963%20%5B1%5D.md) | Zusatzprotokoll zum Konzessionsvertrag vom 30. Oktober 1962 / 29. März 1963 [1] |  | 1963-03-29 | 1963-03-29 |
 | [386.1](386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck%20%5B1%5D.md) | Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck [1] |  | 1870-04-19 | 1870-04-19 |
+| [386.6](386.6%20Landratsbeschluss%20betreffend%20Erteilung%20der%20Bewilligung%20zur%20Ben%C3%BCtzung%20%C3%B6ffentlicher%20Strassen%E2%80%A6.md) | Landratsbeschluss betreffend Erteilung der Bewilligung zur Benützung öffentlicher Strassen an den Kanton Basel-Stadt für den Betrieb von Strassenbahnen |  | 1971-07-01 | 1971-07-01 |
