@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [935.81](935.81%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Konkordat vom 18. Oktober 1996 über die Sicherheitsunternehmen |  | 1999-01-01 | 1999-01-01 ([AS 2001 2587](https://fedlex.data.admin.ch/eli/oc/2001/389)) |
+| [935.81](935.81%20Konkordat%20%C3%BCber%20die%20Sicherheitsunternehmen.md) | Konkordat vom 18. Oktober 1996 über die Sicherheitsunternehmen |  | 1999-01-01 | 2004-07-01 ([AS 2004 4303](https://fedlex.data.admin.ch/eli/oc/2004/646)) |
