@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [633.220](633.220%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20Aargau%20%C3%BCber%20Befreiungen%20von%20der%20Erbschafts%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Zug und Aargau über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken |  | 1956-05-18 | 1956-05-18 |
 | [633.230](633.230%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Basel-Stadt über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken |  | 1959-07-15 | 1959-07-15 |
 | [633.250](633.250%20Vereinbarung%20zwischen%20dem%20Staatsrat%20der%20Republik%20und%20des%20Kantons%20Neuenburg%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Staatsrat der Republik und des Kantons Neuenburg und dem Regierungsrat des Kantons Aargau betreffend Befreiung gewisser Zuwendungen von sämtlichen Erbschafts- und Schenkungssteuern |  | 1971-01-01 | 1971-01-01 |
+| [633.260](633.260%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Staatsrat%20des%20Kantons%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Staatsrat des Kantons Freiburg betreffend Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1973-11-26 | 1973-11-26 |
