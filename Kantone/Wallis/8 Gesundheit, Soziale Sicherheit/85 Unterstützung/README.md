@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [850.11](850.11%20Dekret%20betreffend%20die%20Betreuung%20%C3%BCber%20die%20Sozialhilfe%20der%20Asylanten%20mit%20Bewilligung%20C%E2%80%A6.md) | Dekret betreffend die Betreuung über die Sozialhilfe der Asylanten mit Bewilligung C und der Personen, die im Besitze einer humanitären Bewilligung B sind |  | 1999-10-01 | 1999-10-01 |
 | [850.4](850.4%20Jugendgesetz%20%28JG%29.md) | Jugendgesetz | JG | 2001-06-01 | 2001-06-01 |
+| [850.400](850.400%20Verordnung%20betreffend%20verschiedene%20Einrichtungen%20f%C3%BCr%20die%20Jugend%20%28VJ%29.md) | Verordnung betreffend verschiedene Einrichtungen für die Jugend | VJ | 2003-06-01 | 2003-06-01 |
 | [850.402](850.402%20Reglement%20betreffend%20verschiedene%20Einrichtungen%20f%C3%BCr%20die%20Jugend%20%28R%C3%BCvEJ%29.md) | Reglement betreffend verschiedene Einrichtungen für die Jugend | RüvEJ | 2001-06-01 | 2001-06-01 |
 | [850.404](850.404%20Beschluss%20%C3%BCber%20die%20Festlegung%20der%20Geb%C3%BChren%20der%20kantonalen%20Dienststelle%20f%C3%BCr%20die%20Jugend.md) | Beschluss über die Festlegung der Gebühren der kantonalen Dienststelle für die Jugend |  | 2001-06-01 | 2001-06-01 |
 | [850.6](850.6%20Gesetz%20%C3%BCber%20die%20Rechte%20und%20die%20Inklusion%20von%20Menschen%20mit%20Behinderungen%20%28GRIMB%29.md) | Gesetz über die Rechte und die Inklusion von Menschen mit Behinderungen | GRIMB | 1996-05-01 | 1996-05-01 |
