@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [737.10](737.10%20Grossratsbeschluss%20zum%20Gesetz%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Grossratsbeschluss zum Gesetz über Wohnbau- und Eigentumsförderung |  | 1993-03-01 | 1993-03-01 |
+| [737.11](737.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung%20%28VGWE%29.md) | Verordnung zum Gesetz über Wohnbau- und Eigentumsförderung | VGWE | 1993-03-01 | 1993-03-01 |
 | [737.5](737.5%20Grossratsbeschluss%20%C3%BCber%20Massnahmen%20zur%20F%C3%B6rderung%20des%20Wohnungsbaues.md) | Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues |  | 1978-12-07 | 1978-12-07 |
 | [737.51](737.51%20Vollzugsverordnung%20zum%20Grossratsbeschluss%20%C3%BCber%20Massnahmen%20zur%20F%C3%B6rderung%20des%20Wohnungsbaues.md) | Vollzugsverordnung zum Grossratsbeschluss über Massnahmen zur Förderung des Wohnungsbaues |  | 1973-01-01 | 1973-01-30 |
