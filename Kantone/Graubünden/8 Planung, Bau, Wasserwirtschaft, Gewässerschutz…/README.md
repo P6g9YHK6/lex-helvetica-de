@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [80](80%20Planung%2C%20Bau/) | Planung, Bau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="80%20Planung%2C%20Bau/807%20Strassenbau%2C%20Verbauungen/">807</a> Strassenbau, Verbauungen (1)</details> |
 | [81](81%20Wasserwirtschaft%2C%20Elektrizit%C3%A4t%2C%20Gew%C3%A4sserschutz%E2%80%A6/) | Wasserwirtschaft, Elektrizität, Gewässerschutz, Abfallbeseitigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Wasserwirtschaft%2C%20Elektrizit%C3%A4t%2C%20Gew%C3%A4sserschutz%E2%80%A6/810%20Wasserwirtschaft/">810</a> Wasserwirtschaft (1)</details> |
+| [87](87%20Verkehrswesen/) | Verkehrswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Verkehrswesen/870%20Strassenverkehr/">870</a> Strassenverkehr (1)</details> |
