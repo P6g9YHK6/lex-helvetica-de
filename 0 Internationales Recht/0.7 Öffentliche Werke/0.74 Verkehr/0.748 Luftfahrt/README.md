@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.748.126.191.36](0.748.126.191.36%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erleichterung%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Brief%29.md) | Abkommen vom 29. April 1965 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Erleichterung von Rettungseinsätzen und Rücktransporten mit Luftfahrzeugen (mit Schlussprotokoll und Brief) |  | 1968-08-03 | 1968-08-03 ([AS 1968 973](https://fedlex.data.admin.ch/eli/oc/1968/973_1013_929)) |
 | [0.748.127.191.14](0.748.127.191.14%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Afghanistan%20%C3%BCber%20Luftverkehrslinien%20%281961%29.md) | Abkommen vom 27. September 1961 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Afghanistan über Luftverkehrslinien |  | 1963-08-25 | 1963-08-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.191.27](0.748.127.191.27%20Abkommen%20mit%20Algerien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281963%29.md) | Abkommen vom 18. Juni 1963 zwischen der Schweiz und Algerien über den regelmässigen Luftverkehr |  | 1967-06-13 | 1967-06-13 ([AS 1967 1061](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
