@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [63](63%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Bodenverbesserung/633%20Bodenverbesserung/">633</a> Bodenverbesserung (7)</details> |
 | [64](64%20Tierhaltung/) | Tierhaltung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Tierhaltung/641%20Tierzucht/">641</a> Tierzucht (3)</details> |
 | [65](65%20Waldwirtschaft/) | Waldwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Waldwirtschaft/651%20Waldwirtschaft/">651</a> Waldwirtschaft (2)</details> |
-| [67](67%20Umweltschutz/) | Umweltschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Umweltschutz/671%20Naturschutz/">671</a> Naturschutz (4)<br>📂 <a href="67%20Umweltschutz/672%20%C3%9Cbriger%20Umweltschutz/">672</a> Übriger Umweltschutz (1)</details> |
+| [67](67%20Umweltschutz/) | Umweltschutz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Umweltschutz/671%20Naturschutz/">671</a> Naturschutz (4)<br>📂 <a href="67%20Umweltschutz/672%20%C3%9Cbriger%20Umweltschutz/">672</a> Übriger Umweltschutz (2)</details> |

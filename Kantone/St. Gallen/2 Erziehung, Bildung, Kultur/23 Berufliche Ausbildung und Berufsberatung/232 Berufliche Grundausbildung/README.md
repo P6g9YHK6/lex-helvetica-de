@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [232.3](232.3%20Verordnung%20%C3%BCber%20die%20kantonalen%20Abschlusspr%C3%BCfungen%20an%20nicht%20anerkannten%20Handelsmittelschulen.md) | Verordnung über die kantonalen Abschlussprüfungen an nicht anerkannten Handelsmittelschulen |  | 1990-01-01 | 1990-01-01 |
 | [232.912](232.912%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20der%20gewerblichen%20Berufsschule%20Buchs.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau der gewerblichen Berufsschule Buchs |  | 1969-12-02 | 1969-12-02 |
 | [232.913](232.913%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20der%20gewerblichen%20Berufsschule%20St.Gallen.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau der gewerblichen Berufsschule St.Gallen |  | 1971-07-04 | 1971-07-04 |
 | [232.919](232.919%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20der%20gewerblichen%20und%20der%20kaufm%C3%A4nnischen%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau der gewerblichen und der kaufmännischen Berufsschule Uzwil |  | 1982-12-03 | 1982-12-03 |
