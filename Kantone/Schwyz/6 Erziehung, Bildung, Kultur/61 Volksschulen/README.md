@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [611](611%20Organisation/) | Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="611%20Organisation/611.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">611.110</a> Kantonsratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination<br>📄 <a href="611%20Organisation/611.110.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">611.110.1</a> Konkordat über die Schulkoordination<br>📄 <a href="611%20Organisation/611.311%20Weisungen%20%C3%BCber%20den%20Bau%20und%20die%20Ausstattung%20von%20Schulanlagen.md">611.311</a> Weisungen über den Bau und die Ausstattung von Schulanlagen<br>📄 <a href="611%20Organisation/611.411%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20Kosten%20der%20Sonderschulung.md">611.411</a> Verordnung über die Verteilung der Kosten der Sonderschulung</details> |
 | [612](612%20Lehrkr%C3%A4fte/) | Lehrkräfte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="612%20Lehrkr%C3%A4fte/612.311%20Weisungen%20%C3%BCber%20die%20Stellvertretungen%20an%20den%20Volksschulen.md">612.311</a> Weisungen über die Stellvertretungen an den Volksschulen</details> |
-| [613](613%20Unterricht/) | Unterricht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="613%20Unterricht/613.131%20Weisungen%20%C3%BCber%20die%20F%C3%BChrung%20von%20Hilfsschulen.md">613.131</a> Weisungen über die Führung von Hilfsschulen<br>📄 <a href="613%20Unterricht/613.161%20Weisungen%20%C3%BCber%20die%20Lehrmittel%20an%20den%20Volksschulen.md">613.161</a> Weisungen über die Lehrmittel an den Volksschulen</details> |
+| [613](613%20Unterricht/) | Unterricht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="613%20Unterricht/613.131%20Weisungen%20%C3%BCber%20die%20F%C3%BChrung%20von%20Hilfsschulen.md">613.131</a> Weisungen über die Führung von Hilfsschulen<br>📄 <a href="613%20Unterricht/613.161%20Weisungen%20%C3%BCber%20die%20Lehrmittel%20an%20den%20Volksschulen.md">613.161</a> Weisungen über die Lehrmittel an den Volksschulen<br>📄 <a href="613%20Unterricht/613.311%20Weisungen%20zur%20Laufbahn-%20und%20Berufswahlorientierung%20in%20der%20Volksschule.md">613.311</a> Weisungen zur Laufbahn- und Berufswahlorientierung in der Volksschule</details> |
 | [614](614%20Schuldienste/) | Schuldienste | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="614%20Schuldienste/614.111%20Weisungen%20%C3%BCber%20die%20Gesundheitspflege%20an%20den%20Volksschulen.md">614.111</a> Weisungen über die Gesundheitspflege an den Volksschulen</details> |
