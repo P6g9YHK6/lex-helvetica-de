@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.112](412.112%20Vollziehungsverordnung%20des%20Erziehungsrates%20zum%20Schulgesetz%20%28Schulreglement%3B%20SchulR%29.md) | Vollziehungsverordnung des Erziehungsrates zum Schulgesetz | Schulreglement; SchulR | 2002-08-01 | 2002-08-01 |
+| [412.114](412.114%20Verordnung%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Verordnung betreffend das Übertrittsverfahren |  | 2003-03-01 | 2003-03-01 |
 | [412.116](412.116%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20den%20privaten%20Handelsmittelschulen%20im%20Kanton%20Zug.md) | Reglement über die Diplomprüfungen an den privaten Handelsmittelschulen im Kanton Zug |  | 1999-01-01 | 1999-01-01 |
 | [412.117](412.117%20Regierungsratsbeschluss%20zur%20Zuweisung%20von%20Kindern%20und%20Jugendlichen%20in%20Sonderschulen.md) | Regierungsratsbeschluss zur Zuweisung von Kindern und Jugendlichen in Sonderschulen |  | 2002-08-01 | 2002-08-01 |
 | [412.311](412.311%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Musikschullehrer.md) | Verordnung über die Besoldungen der Musikschullehrer |  | 1999-10-23 | 1999-10-23 |
