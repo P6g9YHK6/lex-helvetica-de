@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [V A/1](V%20A-1%20Grundlagen/) | Grundlagen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A-1%20Grundlagen/V%20A-11%20Allgemeines/">V A/11</a> Allgemeines (4)<br>📂 <a href="V%20A-1%20Grundlagen/V%20A-12%20Vereinbarungen%20und%20Konkordate/">V A/12</a> Vereinbarungen und Konkordate (3)</details> |
+| [V A/1](V%20A-1%20Grundlagen/) | Grundlagen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A-1%20Grundlagen/V%20A-11%20Allgemeines/">V A/11</a> Allgemeines (5)<br>📂 <a href="V%20A-1%20Grundlagen/V%20A-12%20Vereinbarungen%20und%20Konkordate/">V A/12</a> Vereinbarungen und Konkordate (3)</details> |
