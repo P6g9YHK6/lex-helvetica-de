@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2004-01-01 ([AS 2003 4557](https://fedlex.data.admin.ch/eli/oc/2003/674)) |
+| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2005-01-01 ([AS 2004 4929](https://fedlex.data.admin.ch/eli/oc/2004/745)) |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2004-01-01 ([AS 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 1999-01-01 ([AS 1999 1367](https://fedlex.data.admin.ch/eli/oc/1999/194)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
