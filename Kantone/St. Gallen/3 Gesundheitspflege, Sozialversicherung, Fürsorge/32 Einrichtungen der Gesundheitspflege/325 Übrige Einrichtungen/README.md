@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [325.31](325.31%20Verordnung%20%C3%BCber%20den%20Friedrich-Bartholme-Fond.md) | Verordnung über den Friedrich-Bartholme-Fond |  | 1976-01-01 | 1976-01-01 |
 | [325.41](325.41%20Grossratsbeschluss%20%C3%BCber%20die%20Tagesklinik%20f%C3%BCr%20psychisch%20kranke%20Erwachsene.md) | Grossratsbeschluss über die Tagesklinik für psychisch kranke Erwachsene |  | 1996-01-01 | 1996-01-01 |
 | [325.42](325.42%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Heimst%C3%A4tten%20Wil.md) | Verordnung über die Organisation der Heimstätten Wil |  | 1997-01-01 | 1997-01-01 |
+| [325.51](325.51%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Vollzugsverordnung zur Bundesgesetzgebung über die Schwangerschaftsberatungsstellen |  | 2003-11-18 | 2003-11-18 |
 | [325.71](325.71%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Ostschweizerischen%20Pleoptik-%20und%20Orthoptikschule%20durch%E2%80%A6.md) | Grossratsbeschluss über die Übernahme der Ostschweizerischen Pleoptik- und Orthoptikschule durch den Staat |  | 1988-01-01 | 1988-01-01 |
 | [325.912](325.912%20Grossratsbeschluss%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20Ausbau%20und%20Betrieb%20des%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Grossratsbeschluss über die Staatsbeiträge an Ausbau und Betrieb des Ostschweizerischen Säuglings- und Kinderspitals St.Gallen |  | 1985-09-22 | 1985-09-22 |
 | [325.916](325.916%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20der%20Klinik%20Stephanshorn.md) | Grossratsbeschluss über die Beteiligung des Staates an der Klinik Stephanshorn |  | 1976-06-17 | 1976-06-17 |
