@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [181.43](181.43%20Verordnung%20%C3%BCber%20die%20Aufsicht%20und%20die%20Visitation%20in%20den%20Kirchgemeinden.md) | Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden |  | 1993-08-01 | 1993-08-01 |
 | [181.44](181.44%20Verordnung%20%C3%BCber%20das%20Kirchgemeindearchiv%2C%20das%20Pfarrarchiv%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über das Kirchgemeindearchiv, das Pfarrarchiv und die kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 1973-10-01 |
 | [181.45](181.45%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Pfarrer.md) | Verordnung über die Besoldungen der Pfarrer |  | 1993-01-01 | 1993-01-01 |
+| [181.46](181.46%20Verordnung%20%C3%BCber%20die%20Aufteilung%20von%20Pfarrstellen.md) | Verordnung über die Aufteilung von Pfarrstellen |  | 1993-10-01 | 1993-10-01 |
