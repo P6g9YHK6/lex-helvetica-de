@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.946.282](0.946.282%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20Knochen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Knochen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 452](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
 | [0.946.291.271](0.946.291.271%20Handelsabkommen%20mit%20der%20Algerischen%20demokratischen%20Volksrepublik%20%28mit%20Listen%29.md) | Handelsabkommen vom 5. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Algerischen demokratischen Volksrepublik (mit Listen) |  | 1963-07-01 | 1963-07-01 ([AS 1990 248](https://fedlex.data.admin.ch/eli/oc/1990/248_248_248)) |
 | [0.946.291.271.6](0.946.291.271.6%20Protokoll%20mit%20Algerien%20%C3%BCber%20die%20Gew%C3%A4hrung%20der%20Meistbeg%C3%BCnstigung%20%281964%29.md) | Protokoll vom 9. April 1964 zwischen der Schweiz und Algerien über die Gewährung der Meistbegünstigung |  | 1964-04-09 | 1964-04-09 ([AS 1990 252](https://fedlex.data.admin.ch/eli/oc/1990/252_252_252)) |
+| [0.946.291.361.1](0.946.291.361.1%20Einundzwanzigstes%20Zusatzprotokoll%20zum%20Handelsabkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%281977%29.md) | Einundzwanzigstes Zusatzprotokoll vom 13. September 1977 zum Handelsabkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland vom 2. Dezember 1954 |  | 1977-09-13 | 1977-09-13 ([AS 1957 397](https://fedlex.data.admin.ch/eli/oc/1957/397_397_411)) |
 | [0.946.291.362.1](0.946.291.362.1%20Verfahrensverordnung%20der%20Schiedsstelle%20f%C3%BCr%20die%20Liquidation%20des%20fr%C3%BCheren%20schweizerisch-deutschen%E2%80%A6%20%281958%29.md) | Verfahrensverordnung vom 27. Juni 1958 der Schiedsstelle für die Liquidation des früheren schweizerisch-deutschen Verrechnungsverkehrs |  | 1958-09-01 | 1958-09-01 ([AS 1958 660](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zum%20deutschen%20Lastenausgleich%20%281952%29.md) | Abkommen vom 26. August 1952 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zum deutschen Lastenausgleich |  | 1953-03-19 | 1953-03-19 ([AS 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
 | [0.946.291.364](0.946.291.364%20Abkommen%20%C3%BCber%20deutsche%20Auslandsschulden%20%281953%29.md) | Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden |  | 1953-12-31 | 1953-12-31 ([AS 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
