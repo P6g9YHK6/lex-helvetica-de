@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [I A](I%20A%20Grundlagen/) | Grundlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20A%20Grundlagen/I%20A/">I A</a>  (2)</details> |
 | [I C](I%20C%20B%C3%BCrgerrecht/) | Bürgerrecht – Niederlassung – Aufenthalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20C%20B%C3%BCrgerrecht/I%20C/">I C</a>  (2)</details> |
-| [I D](I%20D%20Politische%20Rechte/) | Politische Rechte – Gesetzgebung – Wahlen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20D%20Politische%20Rechte/I%20D/">I D</a>  (2)</details> |
+| [I D](I%20D%20Politische%20Rechte/) | Politische Rechte – Gesetzgebung – Wahlen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20D%20Politische%20Rechte/I%20D/">I D</a>  (3)</details> |
