@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.51](414.51%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20im%20Bereich%20der%20Bildung%2C%20der%20Berufsbildung%E2%80%A6.md) | Bundesgesetz vom 8. Oktober 1999 über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung |  | 2000-01-01 | 2000-01-01 ([AS 2000 310](https://fedlex.data.admin.ch/eli/oc/2000/58)) |
+| [414.51](414.51%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20im%20Bereich%20der%20Bildung%2C%20der%20Berufsbildung%E2%80%A6.md) | Bundesgesetz vom 8. Oktober 1999 über die internationale Zusammenarbeit im Bereich der Bildung, der Berufsbildung, der Jugend und der Mobilitätsförderung |  | 2000-01-01 | 2004-01-01 ([AS 2004 445](https://fedlex.data.admin.ch/eli/oc/2004/31)) |
