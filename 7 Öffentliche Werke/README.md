@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/711.11%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssischen%20Sch%C3%A4tzungskreise.md">711.11</a> Verordnung vom 17. Mai 1972 über die eidgenössischen Schätzungskreise</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (6)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Verkehrswege/">725</a> Verkehrswege (4)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Kernenergie/">732</a> Kernenergie (1)</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (3)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (6)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (10)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (5)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (4)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (6)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (10)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (5)</details> |
 | [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (1)</details> |
