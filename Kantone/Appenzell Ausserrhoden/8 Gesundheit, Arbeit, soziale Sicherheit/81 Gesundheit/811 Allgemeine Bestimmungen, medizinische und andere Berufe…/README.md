@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [811.11.1](811.11.1%20Pr%C3%BCfungsreglement%20f%C3%BCr%20Heilpraktiker.md) | Prüfungsreglement für Heilpraktiker |  | 1987-04-07 | 1987-04-07 |
 | [811.11.2](811.11.2%20Pr%C3%BCfungsreglement%20f%C3%BCr%20kantonal%20approbierte%20Zahn%C3%A4rzte.md) | Prüfungsreglement für kantonal approbierte Zahnärzte |  | 1993-07-01 | 1993-07-01 |
 | [811.112](811.112%20Verordnung%20%C3%BCber%20die%20Gesundheitsvorsorge%20in%20Schulen%20und%20Heimen%20f%C3%BCr%20Kinder%20und%20Jugendliche.md) | Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche |  | 1994-03-08 | 1994-03-08 |
+| [811.116](811.116%20Verordnung%20%C3%BCber%20den%20Beruf%20der%20Hebamme%20%28Hebammen-Verordnung%29.md) | Verordnung über den Beruf der Hebamme | Hebammen-Verordnung | 1994-03-08 | 1994-03-08 |
 | [811.116.2](811.116.2%20Vertrag%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Appenzell%20A.Rh.%20und%20dem%20Regierungsrat%20des%20Kantons%20St.%E2%80%A6.md) | Vertrag zwischen dem Regierungsrat des Kantons Appenzell A.Rh. und dem Regierungsrat des Kantons St. Gallen über die Aufnahme von Hebammenschülerinnen des Kantons Appenzell A.Rh. in die Entbindungsanstalt des Kantons St. Gallen sowie über den Besuch des Repetitionskurses für ältere Hebammen |  | 1924-06-23 | 1924-06-23 |
