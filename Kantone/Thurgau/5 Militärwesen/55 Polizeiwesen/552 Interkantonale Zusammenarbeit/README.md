@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [552.1](552.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | 1977-06-01 |
 | [552.11](552.11%20Beschluss%20des%20Grossen%20Rates%20betreffend%20den%20Beitritt%20des%20Kantons%20Thurgau%20zur%20Interkantonalen%E2%80%A6.md) | Beschluss des Grossen Rates betreffend den Beitritt des Kantons Thurgau zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1976-09-27 | 1976-09-27 |
 | [552.3](552.3%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und Zürich über die Ausübung der Autobahnpolizei auf der N1 und der N7 |  | 1976-08-10 | 1976-08-11 |
