@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.515.03](0.515.03%20Vertrag%20%C3%BCber%20die%20Nichtverbreitung%20von%20Kernwaffen%20%281968%29.md) | Vertrag vom 1. Juli 1968 über die Nichtverbreitung von Kernwaffen |  | 1977-03-09 | 2003-07-10 ([AS 2003 3791](https://fedlex.data.admin.ch/eli/oc/2003/546)) |
 | [0.515.031](0.515.031%20Abkommen%20mit%20der%20internationalen%20Atomenergieorganisation%20%C3%BCber%20die%20Anwendung%E2%80%A6%20%281978%29.md) | Abkommen vom 6. September 1978 zwischen der Schweizerischen Eidgenossenschaft und der internationalen Atomenergieorganisation über die Anwendung von Sicherungsmassnahmen im Rahmen des Vertrages über die Nichtverbreitung von Kernwaffen |  | 1978-09-06 | 1978-09-06 ([AS 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
+| [0.515.07](0.515.07%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20der%20Entwicklung%2C%20Herstellung%20und%20Lagerung%20bakteriologischer%E2%80%A6%20%281972%29.md) | Übereinkommen vom 10. April 1972 über das Verbot der Entwicklung, Herstellung und Lagerung bakteriologischer (biologischer) Waffen und von Toxinwaffen sowie über die Vernichtung solcher Waffen |  | 1976-05-04 | 2004-01-23 ([AS 2004 1381](https://fedlex.data.admin.ch/eli/oc/2004/170)) |
 | [0.515.08](0.515.08%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20der%20Entwicklung%2C%20Herstellung%2C%20Lagerung%E2%80%A6%20%28Chemiewaffen%C3%BCbereinkommen%2C%20CW%C3%9C%29.md) | Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen (Chemiewaffenübereinkommen, CWÜ)  (mit Anhängen) | CWÜ | 1997-04-29 | 2002-04-22 ([AS 2003 854](https://fedlex.data.admin.ch/eli/oc/2003/154)) |
 | [0.515.081.514](0.515.081.514%20Notenaustausch%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20betreffend%20die%20Durchf%C3%BChrung%E2%80%A6%20%282000%29.md) | Notenaustausch vom 17. März/1. Mai 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die Durchführung des Chemiewaffenübereinkommens durch die zuständigen schweizerischen Dienststellen |  | 2000-05-01 | 2000-05-01 ([AS 2002 3127](https://fedlex.data.admin.ch/eli/oc/2002/462)) |
 | [0.515.091](0.515.091%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20oder%20die%20Beschr%C3%A4nkung%20des%20Einsatzes%20bestimmter%E2%80%A6%20%28mit%20Prot.%20I-IV%29.md) | Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV) |  | 1983-12-02 | 2003-08-28 ([AS 2003 4419](https://fedlex.data.admin.ch/eli/oc/2003/661)) |
