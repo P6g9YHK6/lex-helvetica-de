@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 120](https://img.shields.io/badge/Erlasse-120-A3261F)
+![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
 
 ## Erlasse
 
@@ -103,6 +103,7 @@
 | [0.748.127.197.85](0.748.127.197.85%20Abkommen%20mit%20der%20Republik%20Venezuela%20%C3%BCber%20den%20Luftlinienverkehr%20%281991%29.md) | Abkommen vom 9. August 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Venezuela über den Luftlinienverkehr (mit Anhang) |  | 1993-03-10 | 1993-03-10 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.197.89](0.748.127.197.89%20Abkommen%20mit%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20den%20Luftverkehr%20%281979%29.md) | Abkommen vom 6. Dezember 1979 zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Vietnam über den Luftverkehr (mit Anhang) |  | 1981-11-20 | 1999-04-30 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.98](0.748.127.197.98%20Abkommen%20mit%20der%20Republik%20Jemen%20%C3%BCber%20den%20Luftlinienverkehr%20%281991%29.md) | Abkommen vom 19. Dezember 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Jemen über den Luftlinienverkehr (mit Anhang) |  | 2000-05-31 | 2000-05-31 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
+| [0.748.127.198.18](0.748.127.198.18%20Abkommen%20mit%20der%20der%20Regierung%20der%20Republik%20Serbien%20%C3%BCber%20den%20Luftverkehr%20%282002%29.md) | Abkommen vom 31. Mai 2002 zwischen dem Schweizerischen Bundesrat und der der Regierung der Republik Serbien über den Luftverkehr (mit Anhang) |  | 2003-08-28 | 2003-08-28 ([AS 2004 1167](https://fedlex.data.admin.ch/eli/oc/2004/137)) |
 | [0.748.127.198.27](0.748.127.198.27%20Abkommen%20mit%20der%20Republik%20Simbabwe%20%C3%BCber%20den%20Luftlinienverkehr%20%281990%29.md) | Abkommen vom 22. Februar 1990 zwischen der Schweizerischen Eidgenossenschaft und der Republik Simbabwe über den Luftlinienverkehr (mit Anhang) |  | 1993-09-03 | 1993-09-03 ([AS 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.131.916.31](0.748.131.916.31%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Auswirkungen%20des%20Betriebs%20bestehender%20grenznaher%E2%80%A6%20%281991%29.md) | Vertrag vom 23. Juli 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Auswirkungen des Betriebs bestehender grenznaher Flugplätze auf das Hoheitsgebiet des andern Vertragsstaates |  | 1992-02-01 | 1992-02-01 ([AS 1992 979](https://fedlex.data.admin.ch/eli/oc/1992/979_979_979)) |
 | [0.748.131.916.313](0.748.131.916.313%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Verkehrs-%20und%20Energiewirtschaftsdepartement%E2%80%A6%20%281992%29.md) | Vereinbarung vom 19. März 1992 zwischen dem Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich zur Durchführung des Vertrags zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Auswirkungen des Betriebs bestehender grenznaher Flugplätze |  | 1992-02-01 | 1992-03-19 ([AS 1992 1712](https://fedlex.data.admin.ch/eli/oc/1992/1712_1712_1712)) |
