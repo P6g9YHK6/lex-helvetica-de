@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.742.140.313.64](0.742.140.313.64%20Staatsvertrag%20mit%20dem%20Grossherzogtum%20Baden%20betreffend%20die%20Verbindung%20der%20beiderseitigen%E2%80%A6%20%281875%29.md) | Staatsvertrag vom 21. Mai 1875 zwischen der Schweiz und dem Grossherzogtum Baden betreffend die Verbindung der beiderseitigen Eisenbahnen bei Schaffhausen und bei Stühlingen |  | 1875-12-28 | 1985-10-07 ([AS 1985 1618](https://fedlex.data.admin.ch/eli/oc/1985/1618_1618_1618)) |
 | [0.742.140.313.67](0.742.140.313.67%20Vereinbarung%20%C3%BCber%20die%20deutschen%20Eisenbahnstrecken%20auf%20Schweizer%20Gebiet%20%281953%29.md) | Vereinbarung vom 25. August 1953 über die deutschen Eisenbahnstrecken auf Schweizer Gebiet |  | 1953-09-01 | 1953-09-01 ([AS 1973 907](https://fedlex.data.admin.ch/eli/oc/1973/907_907_907)) |
 | [0.742.140.313.68](0.742.140.313.68%20Vereinbarung%20%C3%BCber%20die%20schweizerischen%20Eisenbahnstrecken%20auf%20deutschem%20Gebiet%20%281967%29.md) | Vereinbarung vom 25. April 1967 über die schweizerischen Eisenbahnstrecken auf deutschem Gebiet |  | 1967-05-01 | 1967-05-01 ([AS 1989 1159](https://fedlex.data.admin.ch/eli/oc/1989/1159_1159_1159)) |
+| [0.742.140.313.69](0.742.140.313.69%20Vereinbarung%20zwischen%20dem%20Vorsteher%20des%20Eidgen%C3%B6ssischen%20Verkehrs%E2%80%A6%20%281996%29.md) | Vereinbarung vom 6. September 1996 zwischen dem Vorsteher des Eidgenössischen Verkehrs- und Energiewirtschaftsdepartements und dem Bundesminister für Verkehr der Bundesrepublik Deutschland zur Sicherung der Leistungsfähigkeit des Zulaufes zur neuen Eisenbahn-Alpentransversale (NEAT) in der Schweiz |  | 1998-06-02 | 1998-06-02 ([AS 2000 1830](https://fedlex.data.admin.ch/eli/oc/2000/279)) |
 | [0.742.140.316.32](0.742.140.316.32%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20betreffend%20die%20Finanzierung%20des%20Ausbaues%E2%80%A6%20%28Buchs-Salzburg%29.md) | Abkommen vom 22. Juli 1957 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich betreffend die Finanzierung des Ausbaues der Arlberglinie (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([AS 1957 895](https://fedlex.data.admin.ch/eli/oc/1957/895_905_929)) |
 | [0.742.140.316.321](0.742.140.316.321%20Vereinbarung%20zwischen%20den%20Schweizerischen%20Bundesbahnen%20%28SBB%29%20und%20den%20%C3%96sterreichischen%E2%80%A6%20%28Buchs-Salzburg%29.md) | Vereinbarung vom 22. Juli 1957 zwischen den Schweizerischen Bundesbahnen (SBB) und den Österreichischen Bundesbahnen (ÖBB) betreffend den Ausbau der Arlberglinie (Buchs-Salzburg) |  | 1957-10-21 | 1957-10-21 ([AS 1957 900](https://fedlex.data.admin.ch/eli/oc/1957/900_911_935)) |
 | [0.742.140.334.91](0.742.140.334.91%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Festsetzung%20der%20Bau%E2%80%A6%20%28Departement%20Hochsavoyen%29.md) | Übereinkunft vom 16. Dezember 1908 zwischen der Schweiz und Frankreich betreffend die Festsetzung der Bau- und Betriebsbedingungen einer Eisenbahn zwischen Martigny (Kanton Wallis) und Chamonix (Departement Hochsavoyen) |  | 1909-11-12 | 1909-11-12 ([AS 25 777](https://fedlex.data.admin.ch/eli/oc/25/777_831_770)) |
