@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [832.202](832.202%20Verordnung%20%C3%BCber%20die%20Unfallversicherung%20%28UVV%29.md) | Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) | UVV | 1984-01-01 | 2000-01-01 ([AS 1998 2588](https://fedlex.data.admin.ch/eli/oc/1998/2588_2588_2588)) |
 | [832.205.12](832.205.12%20Verordnung%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Unfallversicherung%20%28HVUV%29.md) | Verordnung vom 18. Oktober 1984 über die Abgabe von Hilfsmitteln durch die Unfallversicherung (HVUV) | HVUV | 1984-01-01 | 1984-01-01 ([AS 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.206.2](832.206.2%20Verordnung%20%C3%BCber%20die%20Tarife%20der%20Heil-%20und%20Kuranstalten%20in%20der%20Unfallversicherung.md) | Verordnung vom 17. September 1986 über die Tarife der Heil- und Kuranstalten in der Unfallversicherung |  | 1986-01-01 | 1986-01-01 ([AS 1986 1525](https://fedlex.data.admin.ch/eli/oc/1986/1525_1525_1525)) |
 | [832.208](832.208%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Pr%C3%A4mienzuschl%C3%A4ge%20f%C3%BCr%20die%20Unfallverh%C3%BCtung.md) | Verordnung vom 6. Juli 1983 über die Festsetzung der Prämienzuschläge für die Unfallverhütung |  | 1984-01-01 | 1994-01-01 ([AS 1993 2071](https://fedlex.data.admin.ch/eli/oc/1993/2071_2071_2071)) |
