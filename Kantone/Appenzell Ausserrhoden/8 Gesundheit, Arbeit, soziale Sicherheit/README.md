@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [82](82%20Arbeit/) | Arbeit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (6)<br>📂 <a href="82%20Arbeit/823%20Kollektive%20Arbeitsstreitigkeiten/">823</a> Kollektive Arbeitsstreitigkeiten (1)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Allgemeine%20Bestimmungen/">831</a> Allgemeine Bestimmungen (1)<br>📂 <a href="83%20Sozialversicherung/832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">832</a> Alters-, Hinterlassenen- und Invalidenversicherung (3)<br>📂 <a href="83%20Sozialversicherung/833%20Kranken-%20und%20Unfallversicherung/">833</a> Kranken- und Unfallversicherung (2)</details> |
 | [84](84%20Wohnungswesen/) | Wohnungswesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Wohnungswesen/841%20Sozialer%20Wohnungsbau/">841</a> Sozialer Wohnungsbau (3)</details> |
-| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Allgemeine%20Bestimmungen/">851</a> Allgemeine Bestimmungen (1)</details> |
+| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Allgemeine%20Bestimmungen/">851</a> Allgemeine Bestimmungen (1)<br>📂 <a href="85%20F%C3%BCrsorge/852%20Heime%20und%20andere%20F%C3%BCrsorgeeinrichtungen/">852</a> Heime und andere Fürsorgeeinrichtungen (1)</details> |
