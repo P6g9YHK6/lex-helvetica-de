@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 |---|---|---|---|---|
 | [0.974.19](0.974.19%20Statuten%20des%20Internationalen%20Sekretariats%20f%C3%BCr%20Freiwilligendienst%20%28ISVS%29.md) | Statuten des Internationalen Sekretariats für Freiwilligendienst (ISVS) vom 19. Februar 1965 |  | 1968-06-01 | 1968-06-01 ([AS 1972 144](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
 | [0.974.219.8](0.974.219.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20F%C3%B6derativen%20Republik%E2%80%A6%20%281968%29.md) | Abkommen vom 26. April 1968 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien |  | 1969-08-26 | 1969-08-26 ([AS 1969 1077](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
+| [0.974.224.5](0.974.224.5%20Rahmenabkommen%20%C3%BCber%20die%20wissenschaftliche%20und%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Chile%20%281968%29.md) | Rahmenabkommen vom 5. Dezember 1968 über die wissenschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile |  | 1969-10-02 | 1969-10-02 ([AS 1969 1087](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.262.3](0.974.262.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Islamischen%20Republik%E2%80%A6%20%281966%29.md) | Abkommen vom 24. November 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Pakistan |  | 1967-05-25 | 1967-05-25 ([AS 1967 1121](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.264.1](0.974.264.1%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Republik%20Peru%20%281964%29.md) | Abkommen vom 9. September 1964 über die technische Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Peru |  | 1964-10-31 | 1964-10-31 ([AS 1965 992](https://fedlex.data.admin.ch/eli/oc/1965/992_1004_991)) |
