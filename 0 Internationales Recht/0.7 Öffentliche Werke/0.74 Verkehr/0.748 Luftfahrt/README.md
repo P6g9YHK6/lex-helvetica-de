@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.748.125.194.54](0.748.125.194.54%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Koordinierung%20der%20Eins%C3%A4tze%20zur%20Suche%E2%80%A6%20%281986%29.md) | Abkommen vom 27. Oktober 1986 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Koordinierung der Einsätze zur Suche und Rettung von Luftfahrzeugen |  | 1994-07-01 | 1994-07-01 ([AS 1995 3170](https://fedlex.data.admin.ch/eli/oc/1995/3170_3170_3170)) |
 | [0.748.126.191.36](0.748.126.191.36%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erleichterung%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Brief%29.md) | Abkommen vom 29. April 1965 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Erleichterung von Rettungseinsätzen und Rücktransporten mit Luftfahrzeugen (mit Schlussprotokoll und Brief) |  | 1968-08-03 | 1968-08-03 ([AS 1968 973](https://fedlex.data.admin.ch/eli/oc/1968/973_1013_929)) |
 | [0.748.127.191.14](0.748.127.191.14%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Afghanistan%20%C3%BCber%20Luftverkehrslinien%20%281961%29.md) | Abkommen vom 27. September 1961 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Afghanistan über Luftverkehrslinien |  | 1963-08-25 | 1963-08-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.191.27](0.748.127.191.27%20Abkommen%20mit%20Algerien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281963%29.md) | Abkommen vom 18. Juni 1963 zwischen der Schweiz und Algerien über den regelmässigen Luftverkehr |  | 1967-06-13 | 1967-06-13 ([AS 1967 1061](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
