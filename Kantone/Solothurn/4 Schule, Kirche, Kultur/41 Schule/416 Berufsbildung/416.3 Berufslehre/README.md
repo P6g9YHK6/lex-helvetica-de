@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.323](416.323%20Verordnung%20%C3%BCber%20die%20Forstwartlehre%20%28Waldarbeiterlehre%29.md) | Verordnung über die Forstwartlehre | Waldarbeiterlehre | 1969-04-24 | 1969-04-24 |
+| [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
 | [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
