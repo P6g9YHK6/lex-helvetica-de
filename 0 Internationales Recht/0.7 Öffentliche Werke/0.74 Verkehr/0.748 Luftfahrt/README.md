@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.748.127.192.63](0.748.127.192.63%20Abkommen%20mit%20der%20Republik%20Kolumbien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281971%29.md) | Abkommen vom 29. November 1971 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien über den regelmässigen Luftverkehr |  | 1974-11-21 | 1974-11-21 ([AS 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
 | [0.748.127.192.72](0.748.127.192.72%20Abkommen%20mit%20Kongo-Brazzaville%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281964%29.md) | Abkommen vom 24. Oktober 1964 zwischen der Schweiz und Kongo-Brazzaville über den regelmässigen Luftverkehr |  | 1968-07-30 | 1968-07-30 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Abkommen%20mit%20der%20Demokratischen%20Republik%20des%20Kongo%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281970%29.md) | Abkommen vom 21. Januar 1970 zwischen der Schweiz und der Demokratischen Republik des Kongo über den regelmässigen Luftverkehr |  | 1971-09-13 | 1975-02-03 ([AS 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
+| [0.748.127.193.27](0.748.127.193.27%20Abkommen%20mit%20der%20Republik%20Ecuador%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 6. Mai 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ecuador über den regelmässigen Luftverkehr |  | 1976-02-23 | 1976-02-23 ([AS 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
 | [0.748.127.193.72](0.748.127.193.72%20Provisorische%20Vereinbarung%20mit%20Griechenland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 26. Mai 1948 zwischen der Schweiz und Griechenland betreffend Luftverkehrslinien |  | 1948-05-26 | 1948-05-26 ([AS 1949 521](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Abkommen%20mit%20der%20Republik%20Guatemala%20%C3%BCber%20den%20regelm%C3%A4ssigen%20internationalen%20Luftverkehr%20%281974%29.md) | Abkommen vom 27. Februar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala über den regelmässigen internationalen Luftverkehr |  | 1975-04-08 | 1975-04-08 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Guinea%20%281963%29.md) | Abkommen vom 1. Februar 1963 über den Luftverkehr zwischen der Schweiz und Guinea |  | 1964-01-18 | 1964-01-18 ([AS 1963 1126](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
