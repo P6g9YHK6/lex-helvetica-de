@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [414.110.1](414.110.1%20Aussonderungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20dem%20Kanton%20Z%C3%BCrich%E2%80%A6.md) | Aussonderungsvertrag vom 28. Dezember 1905 zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Kanton Zürich und der Stadt Zürich anderseits betreffend das Polytechnikum |  | 1908-06-09 | 1908-06-09 ([AS 25 747](https://fedlex.data.admin.ch/eli/oc/25/747_801_741)) |
 | [414.110.11](414.110.11%20Bundesbeschluss%20betreffend%20den%20Aussonderungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Bundesbeschluss vom 9. Juni 1908 betreffend den Aussonderungsvertrag zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Kanton Zürich und der Stadt Zürich anderseits |  | 1908-06-09 | 1908-06-09 ([AS 24 676](https://fedlex.data.admin.ch/eli/oc/24/676_689_673)) |
 | [414.110.12](414.110.12%20%C3%9Cbereinkunft%20mit%20dem%20z%C3%BCrcherischen%20Regierungsrat%20betreffend%20die%20Ausscheidung%20der%20gemeinsamen%E2%80%A6.md) | Übereinkunft vom 1./31. März 1909 zwischen dem Schweizerischen Bundesrat und dem zürcherischen Regierungsrat betreffend die Ausscheidung der gemeinsamen paläontologischen Sammlungsobjekte |  | 1909-03-31 | 1909-03-31 ([AS 25 759](https://fedlex.data.admin.ch/eli/oc/25/759_813_752)) |
+| [414.110.3](414.110.3%20Verordnung%20%C3%BCber%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Verordnung%20ETH-Bereich%29.md) | Verordnung vom 13. Januar 1993 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich) |  | 1993-02-01 | 1999-01-01 ([AS 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
