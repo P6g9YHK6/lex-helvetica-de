@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [708.111](708.111%20Regierungsratsbeschluss%20betreffend%20die%20Verbindlicherkl%C3%A4rung%20der%20Leits%C3%A4tze%20%C3%BCber%20die%20Aufstellung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verbindlicherklärung der Leitsätze über die Aufstellung von Gasverbrauchsapparaten, Leitsätze für Blitzschutzanlagen, Carbura-Richtlinien im Kanton Thurgau |  | 1989-10-21 | 1989-10-21 |
 | [708.112](708.112%20Regierungsratsbeschluss%20betreffend%20die%20Verbindlicherkl%C3%A4rung%20von%20Reglementen%20des%20Schweizerischen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verbindlicherklärung von Reglementen des Schweizerischen Feuerwehrverbandes |  | 1981-06-27 | 1981-06-27 |
 | [708.12](708.12%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Betriebsfeuerwehren.md) | Verordnung des Regierungsrates über Betriebsfeuerwehren |  | 1978-01-01 | 1978-01-01 |
+| [708.15](708.15%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Maximaltarif%20f%C3%BCr%20Kaminfegerarbeiten.md) | Verordnung des Regierungsrates über den Maximaltarif für Kaminfegerarbeiten |  | 2002-04-01 | 2002-04-01 |
 | [708.21](708.21%20Regierungsratsbeschluss%20betreffend%20die%20F%C3%BCllung%20von%20Kinder-%20und%20anderen%20Kleinballonen.md) | Regierungsratsbeschluss betreffend die Füllung von Kinder- und anderen Kleinballonen |  | 1976-11-16 | 1976-11-20 |
 | [708.5](708.5%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitr%C3%A4ge%20der%20Feuerversicherungsgesellschaften%20f%C3%BCr%20Mobiliar%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Beiträge der Feuerversicherungsgesellschaften für Mobiliar an die Auslagen für Feuerpolizei und Löschwesen |  | 1931-06-29 | 1931-07-04 |
