@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20Hypothekardarlehen%20aus%20Mitteln%20von%20PUBLICA%20%28Hypothekardarlehensverordnung%20EFD%29.md) | Verordnung des EFD vom 10. Dezember 2001 über Hypothekardarlehen aus Mitteln von PUBLICA (Hypothekardarlehensverordnung EFD) |  | 2002-01-01 | 2002-01-01 ([AS 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionsbewertungsverordnung%20VBS%29%20%282001%29.md) | Verordnung des VBS vom 14. November 2001 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS) |  | 2002-01-01 | 2002-01-01 ([AS 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
 | [172.220.111.343.2](172.220.111.343.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionenbewertungsverordnung%20EDI%29.md) | Verordnung des EDI vom 28. März 2002 über die Bewertung der besonderen Funktionen im EDI (Funktionenbewertungsverordnung EDI) |  | 2002-04-01 | 2002-04-01 ([AS 2002 2058](https://fedlex.data.admin.ch/eli/oc/2002/305)) |
+| [172.220.111.343.3](172.220.111.343.3%20Verordnung%20des%20EDA%20zur%20Bundespersonalverordnung%20%28VBPV-EDA%29.md) | Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) | VBPV-EDA | 2002-10-01 | 2002-10-01 ([AS 2002 2917](https://fedlex.data.admin.ch/eli/oc/2002/427)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personaldaten%20in%20der%20Bundesverwaltung%20%282001%29.md) | Verordnung vom 3. Juli 2001 über den Schutz von Personaldaten in der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Unterhaltsreinigungspersonal.md) | Verordnung vom 30. November 2001 über das Unterhaltsreinigungspersonal |  | 2002-01-01 | 2002-01-01 ([AS 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
