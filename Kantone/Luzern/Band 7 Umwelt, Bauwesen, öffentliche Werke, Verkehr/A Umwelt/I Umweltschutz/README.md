@@ -37,4 +37,4 @@
 | [701b](701b%20Verordnung%20zur%20kurzfristigen%20Bek%C3%A4mpfung%20%C3%BCberm%C3%A4ssiger%20Luftschadstoffimmissionen%E2%80%A6%20%28Smog-Verordnung%29.md) | Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoffimmissionen zufolge austauscharmer Wetterlagen | Smog-Verordnung | 2004-01-01 | 2004-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2004-04-01 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
-| [775b](775b%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung.md) | Verordnung über die Personenbeförderung |  | 2004-04-01 | 2004-04-01 |
+| [775b](775b%20Verordnung%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20%282004%29.md) | Verordnung über die Personenbeförderung |  | 2004-04-01 | - |
