@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [832.12](832.12%20Spitalabkommen%20%C3%BCber%20die%20Behandlung%20von%20Engelberger%20Patientinnen%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden | Spitalabkommen Engelberg | 2004-01-01 | 2004-01-01 |
 | [832.121](832.121%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Spitalabkommens%20mit%20dem%20Kanton%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Kantonsratsbeschluss über die Genehmigung des Spitalabkommens mit dem Kanton Nidwalden über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden (Spitalabkommen Engelberg) |  | 1997-03-21 | 1997-03-21 |
 | [832.131](832.131%20Kantonsratsbeschluss%20%C3%BCber%20das%20Spitalabkommen%20mit%20dem%20Kanton%20Luzern.md) | Kantonsratsbeschluss über das Spitalabkommen mit dem Kanton Luzern |  | 1993-09-02 | 1993-09-02 |
 | [832.14](832.14%20Spitalabkommen%20mit%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%E2%80%A6.md) | Spitalabkommen mit dem Kanton Luzern und dem Kanton Basel-Stadt über die Zusammenarbeit im Bereich der Herzchirurgie/interventionelle Kardiologie |  | 1997-04-01 | 1997-04-01 |
