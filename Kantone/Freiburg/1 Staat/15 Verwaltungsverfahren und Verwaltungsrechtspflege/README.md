@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [150](150%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="150%20Allgemeine%20Bestimmungen/150.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md">150.1</a> Gesetz über die Verwaltungsrechtspflege</details> |
+| [150](150%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="150%20Allgemeine%20Bestimmungen/150.1%20Gesetz%20%C3%BCber%20die%20Verwaltungsrechtspflege%20%28VRG%29.md">150.1</a> Gesetz über die Verwaltungsrechtspflege<br>📄 <a href="150%20Allgemeine%20Bestimmungen/150.12%20Tarif%20der%20Verfahrenskosten%20und%20Entsch%C3%A4digungen%20in%20der%20Verwaltungsjustiz%20%28Tarif%20VJ%29.md">150.12</a> Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz</details> |
