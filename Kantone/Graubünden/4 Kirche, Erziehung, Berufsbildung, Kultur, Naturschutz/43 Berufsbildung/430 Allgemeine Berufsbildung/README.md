@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [430.020](430.020%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Amt%20f%C3%BCr%20Berufsbildung.md) | Gebührenverordnung für das Amt für Berufsbildung |  | 1998-10-27 | 1998-10-27 |
+| [430.025](430.025%20Weisungen%20betreffend%20die%20Schulf%C3%BChrung%20der%20Institutionen%20der%20Berufsbildung%20im%20Kanton%20Graub%C3%BCnden.md) | Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
+| [430.450](430.450%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20Lehrlingsheime%20und%20Wohnheime%E2%80%A6.md) | Verordnung über die Ausrichtung von Beiträgen an Lehrlingsheime und Wohnheime von Vorlehrinstitutionen im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Teilnehmerbeitrag%20f%C3%BCr%20Lehrmeisterkurse.md) | Teilnehmerbeitrag für Lehrmeisterkurse |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Teilnehmerinnenbeitrag%20f%C3%BCr%20Haushaltlehrmeisterinnenkurse.md) | Teilnehmerinnenbeitrag für Haushaltlehrmeisterinnenkurse |  | 1996-01-01 | 1996-01-01 |
 | [430.520](430.520%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
