@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [954.400](954.400%20Bundesbeschluss%20betreffend%20Konzession%20einer%20normalspurigen%20G%C3%BCterbahn%20vom%20Rheinhafen%20Kleinh%C3%BCningen%E2%80%A6.md) | Bundesbeschluss betreffend Konzession einer normalspurigen Güterbahn vom Rheinhafen Kleinhüningen zum Badischen Verschubbahnhof in Basel |  | 1922-07-01 | 1922-07-01 |
 | [954.420](954.420%20Vertrag%20zwischen%20dem%20Deutschen%20Reich%20%28Eisenbahnfiskus%29%2C%20vertreten%20durch%20die%20Reichsbahndirektion%E2%80%A6.md) | Vertrag zwischen dem Deutschen Reich (Eisenbahnfiskus), vertreten durch die Reichsbahndirektion in Karlsruhe, einerseits, dem Kanton Basel-Stadt, vertreten durch den Regierungsrat, und den Schweizerischen Bundesbahnen, vertreten durch die Generaldirektion in Bern, anderseits, betreffend a) den Anschluss der Hafenbahn an den Basel Badischen Verschubbahnhof, b) den Betrieb der Hafenbahn durch die Schweizerischen Bundesbahnen zwischen dem baselstädtischen Rheinhafen Kleinhüningen und dem Basel Badischen Verschubbahnhof |  | 1925-03-12 | 1925-03-12 |
 | [954.510](954.510%20Vertrag%20mit%20dem%20Grossherzogtum%20Baden%2C%20betreffend%20die%20Weiterf%C3%BChrung%20der%20badischen%20Eisenbahnen%E2%80%A6.md) | Vertrag zwischen der schweizerischen Eidgenossenschaft und dem Grossherzogtum Baden, betreffend die Weiterführung der badischen Eisenbahnen über schweizerisches Gebiet |  | 1985-10-07 | 1985-10-07 |
+| [954.511](954.511%20Vereinbarung%20betreffend%20das%20DB-G%C3%BCterbahnhofareal%20in%20Basel%E2%80%A6%20%28Herausl%C3%B6sungsvereinbarung%29.md) | Vereinbarung betreffend das DB-Güterbahnhofareal in Basel zwischen dem Kanton Basel-Stadt, vertreten durch den Regierungsrat des Kantons Basel-Stadt, und der Bundesrepublik Deutschland, vertreten durch das Bundeseisenbahnvermögen | Herauslösungsvereinbarung | 2003-09-16 | 2003-09-16 |
 | [954.520](954.520%20%C3%9Cbereinkunft%20betreffend%20die%20Weiterf%C3%BChrung%20der%20Grossherzoglichen%20Badischen%20Rheinthal-Eisenbahn%20durch%E2%80%A6.md) | Übereinkunft betreffend die Weiterführung der Grossherzoglichen Badischen Rheinthal-Eisenbahn durch das Gebiet des Kantons Basel-Stadt |  | 1853-04-22 | 1853-04-22 |
 | [954.530](954.530%20%C3%9Cbereinkunft%20betreffend%20die%20Herstellung%20einer%20Wiesenthaleisenbahn.md) | Übereinkunft betreffend die Herstellung einer Wiesenthaleisenbahn |  | 1860-10-31 | 1860-10-31 |
 | [954.540](954.540%20%C3%9Cbereinkunft%20betreffend%20die%20Erweiterung%20des%20Badischen%20Hauptbahnhofs%20und%20die%20Erstellung%20eines%E2%80%A6.md) | Übereinkunft betreffend die Erweiterung des Badischen Hauptbahnhofs und die Erstellung eines Rangier- und Werkstättenbahnhofs auf dem Gebiete des Kantons Basel-Stadt |  | 1985-10-07 | 1985-10-07 |
