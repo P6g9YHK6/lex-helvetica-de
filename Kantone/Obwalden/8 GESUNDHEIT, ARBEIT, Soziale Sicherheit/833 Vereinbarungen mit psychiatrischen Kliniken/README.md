@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,9 @@
 |---|---|---|---|---|
 | [833.11](833.11%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patientinnen%20und%20Patienten%20aus%20dem%20Kanton%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Nidwalden in der psychiatrischen Abteilung am Kantonsspital Obwalden |  | 1999-01-01 | 1999-01-01 |
 | [833.111](833.111%20Kantonsratsbeschluss%20%C3%BCber%20die%20Errichtung%20einer%20psychiatrischen%20Abteilung%20am%20Kantonsspital%E2%80%A6.md) | Kantonsratsbeschluss über die Errichtung einer psychiatrischen Abteilung am Kantonsspital und die Genehmigung der Vereinbarung über die Aufnahme von Patientinnen und Patienten aus dem Kanton Nidwalden |  | 1993-12-17 | 1993-12-17 |
+| [833.12](833.12%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20psychisch%20Kranken%20aus%20dem%20Kanton%20Obwalden%E2%80%A6%20%28PKO%29.md) | Vereinbarung über die Aufnahme von psychisch Kranken aus dem Kanton Obwalden in der Psychiatrischen Klinik Oberwil (PKO) |  | 2004-01-01 | 2004-01-01 |
 | [833.121](833.121%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Psychischkranken%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Psychischkranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil |  | 1992-01-30 | 1992-01-30 |
+| [833.13](833.13%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patientinnen%20und%20Patienten%20aus%20dem%20Kanton%20Obwalden%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privatklinik Meiringen |  | 2004-01-01 | 2004-01-01 |
 | [833.131](833.131%20Kantonsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20betreffend%20die%20Behandlung%20von%20Patientinnen%20und%20Patienten%E2%80%A6.md) | Kantonsratsbeschluss über die Vereinbarung betreffend die Behandlung von Patientinnen und Patienten aus dem Kanton Obwalden in der Privaten Nervenklinik Meiringen |  | 2001-01-01 | 2001-01-01 |
 | [833.14](833.14%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Obwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
 | [833.141](833.141%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Obwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1992-09-10 | 1992-09-10 |
