@@ -1,0 +1,11 @@
+# 📂 TG 554.5: Gastgewerbe
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [554.513](554.513%20Verordnung%20des%20Regierungsrates%20betreffend%20Pr%C3%BCfung%20f%C3%BCr%20das%20F%C3%BChren%20eines%E2%80%A6%20%28Wirtepr%C3%BCfungsverordnung%29.md) | Verordnung des Regierungsrates betreffend Prüfung für das Führen eines Gastgewerbebetriebes | Wirteprüfungsverordnung | 1997-01-01 | 1997-01-01 |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage%20%28LKG%29%20%281970%29.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage | LKG | 1970-03-07 | 1970-03-14 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
+| [188.24](188.24%20Reglement%20f%C3%BCr%20die%20Katholische%20Synode%20%28Synodalreglement%29.md) | Reglement für die Katholische Synode | Synodalreglement | 1997-01-01 | 1997-01-01 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche |  | 1985-01-01 | 1985-01-01 |
 | [188.27](188.27%20Stipendienreglement%20der%20Katholischen%20Landeskirche.md) | Stipendienreglement der Katholischen Landeskirche |  | 1979-01-01 | 1979-01-01 |
 | [188.271](188.271%20Weisung%20des%20Katholischen%20Kirchenrates%20betreffend%20Verwendung%20der%20katholischen%20Armenfonds.md) | Weisung des Katholischen Kirchenrates betreffend Verwendung der katholischen Armenfonds |  | 1966-11-19 | 1966-11-26 |
