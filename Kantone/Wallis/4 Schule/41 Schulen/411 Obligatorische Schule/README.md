@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [411.106](411.106%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Leistungen%20der%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%E2%80%A6%20%28VBeurt%29.md) | Verordnung über die Beurteilung der Leistungen der Schülerinnen und Schüler der obligatorischen Schulzeit | VBeurt | 1976-09-01 | 1976-09-01 |
 | [411.108](411.108%20Beschluss%20%C3%BCber%20die%20Pensenteilung%20in%20den%20Primarschulen%20des%20Kantons%20Wallis.md) | Beschluss über die Pensenteilung in den Primarschulen des Kantons Wallis |  | 1985-02-08 | 1985-02-08 |
 | [411.2](411.2%20Gesetz%20%C3%BCber%20die%20Orientierungsschule%20%28GOS%29.md) | Gesetz über die Orientierungsschule | GOS | 1987-07-24 | 1987-07-24 |
+| [411.301](411.301%20Beschluss%20bez%C3%BCglich%20der%20Beitr%C3%A4ge%20an%20die%20t%C3%A4glichen%20Schulgelder%2C%20die%20die%20%C3%B6ffentliche%20Hand%E2%80%A6.md) | Beschluss bezüglich der Beiträge an die täglichen Schulgelder, die die öffentliche Hand den Institutionen ausrichtet |  | 1993-01-01 | 1993-01-01 |
