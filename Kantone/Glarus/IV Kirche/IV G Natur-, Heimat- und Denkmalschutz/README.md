@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [IV G](IV%20G/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20G/3%20Pflanzen-%20und%20Tierschutz/">IV G/3</a> Pflanzen- und Tierschutz (1)</details> |
 
 ## Erlasse
 
