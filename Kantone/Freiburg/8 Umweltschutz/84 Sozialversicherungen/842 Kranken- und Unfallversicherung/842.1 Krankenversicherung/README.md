@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [842.1.19](842.1.19%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20einfachen%20und%20raschen%20Verfahrens%20f%C3%BCr%20Streitigkeiten%20aus%E2%80%A6.md) | Beschluss über die Einführung eines einfachen und raschen Verfahrens für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung |  | 1996-07-01 | 1996-07-01 |
 | [842.1.4](842.1.4%20Gesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20Sch%C3%BClerkrankenkasse%20des%20Kantons%20Freiburg.md) | Gesetz über die Auflösung der Schülerkrankenkasse des Kantons Freiburg |  | 1994-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 429 / d 432](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9943/pdf_file)) |
 | [842.1.72](842.1.72%20Verordnung%20%C3%BCber%20die%20Einziehung%20der%20Beitr%C3%A4ge%20von%20Personen%20aus%20dem%20Asylbereich%20an%20die%20Kosten%E2%80%A6.md) | Verordnung über die Einziehung der Beiträge von Personen aus dem Asylbereich an die Kosten für die obligatorische Krankenversicherungen sowie die Kosten und Nebenkosten für ihre Unterbringung |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1996 f 168 / d 170](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10071/pdf_file)) |
+| [842.1.82](842.1.82%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20komplement%C3%A4rmedizinischen%20Leistungen%20der%20Akupunktur%2C%20der%20chinesischen%E2%80%A6.md) | Verordnung über den Tarif der komplementärmedizinischen Leistungen der Akupunktur, der chinesischen Medizin und der Neuraltherapie zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2002-01-01 | 2002-01-01 |
