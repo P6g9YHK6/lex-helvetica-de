@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [933.0](933.0%20Bundesgesetz%20%C3%BCber%20Bauprodukte%20%28Bauproduktegesetz%2C%20BauPG%29.md) | Bundesgesetz vom 8. Oktober 1999 über Bauprodukte (Bauproduktegesetz, BauPG) | BauPG | 2001-01-01 | 2001-01-01 ([AS 2000 3104](https://fedlex.data.admin.ch/eli/oc/2000/565)) |
+| [933.01](933.01%20Verordnung%20%C3%BCber%20Bauprodukte%20%28Bauprodukteverordnung%2C%20BauPV%29.md) | Verordnung vom 27. November 2000 über Bauprodukte (Bauprodukteverordnung, BauPV) | BauPV | 2001-01-01 | 2001-01-01 ([AS 2001 100](https://fedlex.data.admin.ch/eli/oc/2001/18)) |
