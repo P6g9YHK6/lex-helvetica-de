@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [81](81%20Steuern%20und%20Finanzausgleich/) | Steuern und Finanzausgleich | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Steuern%20und%20Finanzausgleich/811%20Staatssteuern/">811</a> Staatssteuern (20)</details> |
+| [81](81%20Steuern%20und%20Finanzausgleich/) | Steuern und Finanzausgleich | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Steuern%20und%20Finanzausgleich/811%20Staatssteuern/">811</a> Staatssteuern (21)</details> |
 | [83](83%20Finanzhaushalt%20des%20Staates/) | Finanzhaushalt des Staates | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Finanzhaushalt%20des%20Staates/831%20Finanzhaushalt%20des%20Staates/">831</a> Finanzhaushalt des Staates (3)</details> |
 | [85](85%20Regalien/) | Regalien | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Regalien/851%20Salzhandel/">851</a> Salzhandel (3)<br>📂 <a href="85%20Regalien/852%20Bergbau/">852</a> Bergbau (2)<br>📂 <a href="85%20Regalien/853%20Jagd/">853</a> Jagd (7)<br>📂 <a href="85%20Regalien/854%20Fischerei/">854</a> Fischerei (5)</details> |
 | [86](86%20Staatliche%20Unternehmungen/) | Staatliche Unternehmungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Staatliche%20Unternehmungen/862%20St.Gallisch-Appenzellische%20Kraftwerke/">862</a> St.Gallisch-Appenzellische Kraftwerke (4)</details> |
