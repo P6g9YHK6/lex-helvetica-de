@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.232.1](0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/) | Herkunftsbezeichnungen, Marken, Muster, Modelle, Erfindungspatente, Schutz von Pflanzenzüchtungen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/0.232.11%20Herkunftsbezeichnungen%2C%20Marken/">0.232.11</a> Herkunftsbezeichnungen, Marken (6)<br>📂 <a href="0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/0.232.14%20Erfindungspatente/">0.232.14</a> Erfindungspatente (1)</details> |
+| [0.232.1](0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/) | Herkunftsbezeichnungen, Marken, Muster, Modelle, Erfindungspatente, Schutz von Pflanzenzüchtungen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/0.232.11%20Herkunftsbezeichnungen%2C%20Marken/">0.232.11</a> Herkunftsbezeichnungen, Marken (7)<br>📂 <a href="0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/0.232.14%20Erfindungspatente/">0.232.14</a> Erfindungspatente (1)</details> |
