@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [811](811%20Sanit%C3%A4tswesen/) | Sanitätswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Sanit%C3%A4tswesen/811.2%20Medizinalpersonen%2C%20Psychotherapeuten%E2%80%A6/">811.2</a> Medizinalpersonen, Psychotherapeuten und Psychotherapeutinnen, Heilpraktiker und Heilpraktikerinnen (1)<br>📂 <a href="811%20Sanit%C3%A4tswesen/811.4%20Andere%20Berufe%20der%20Gesundheitspflege/">811.4</a> Andere Berufe der Gesundheitspflege (1)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/) | Heilmittel, Betäubungsmittel, Gifte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Gifte/813.1%20Heilmittel/">813.1</a> Heilmittel (2)</details> |
-| [817](817%20Spitalwesen/) | Spitalwesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="817%20Spitalwesen/817.1%20Kantonales%20Spital/">817.1</a> Kantonales Spital (1)<br>📂 <a href="817%20Spitalwesen/817.4%20Vereinbarungen%20mit%20Stiftungen/">817.4</a> Vereinbarungen mit Stiftungen (3)<br>📄 <a href="817%20Spitalwesen/817.315%20Freibettenreglement.md">817.315</a> Freibettenreglement<br>📄 <a href="817%20Spitalwesen/817.325%20Reglement%20f%C3%BCr%20den%20Freibetten-Fonds%20der%20kantonalen%20Psychiatrischen%20Klinik.md">817.325</a> Reglement für den Freibetten-Fonds der kantonalen Psychiatrischen Klinik</details> |
+| [817](817%20Spitalwesen/) | Spitalwesen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="817%20Spitalwesen/817.1%20Kantonales%20Spital/">817.1</a> Kantonales Spital (1)<br>📂 <a href="817%20Spitalwesen/817.4%20Vereinbarungen%20mit%20Stiftungen/">817.4</a> Vereinbarungen mit Stiftungen (4)<br>📄 <a href="817%20Spitalwesen/817.315%20Freibettenreglement.md">817.315</a> Freibettenreglement<br>📄 <a href="817%20Spitalwesen/817.325%20Reglement%20f%C3%BCr%20den%20Freibetten-Fonds%20der%20kantonalen%20Psychiatrischen%20Klinik.md">817.325</a> Reglement für den Freibetten-Fonds der kantonalen Psychiatrischen Klinik</details> |
