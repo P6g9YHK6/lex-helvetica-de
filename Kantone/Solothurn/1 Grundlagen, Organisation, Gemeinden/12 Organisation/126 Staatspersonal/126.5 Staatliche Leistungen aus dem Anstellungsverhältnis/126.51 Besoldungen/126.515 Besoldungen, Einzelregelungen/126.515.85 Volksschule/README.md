@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [126.515.851.13](126.515.851.13%20Verordnung%20%C3%BCber%20Dienstauftrag%20und%20Arbeitszeit%20der%20Lehrkr%C3%A4fte%20an%20der%20Volksschule.md) | Verordnung über Dienstauftrag und Arbeitszeit der Lehrkräfte an der Volksschule |  | 1997-08-01 | 1997-08-01 |
 | [126.515.851.22](126.515.851.22%20Besoldung%20der%20Lehrkraft%20an%20der%20Bergschule%20Grossbrunnersberg.md) | Besoldung der Lehrkraft an der Bergschule Grossbrunnersberg |  | 1996-09-24 | 1996-09-24 |
+| [126.515.851.44](126.515.851.44%20Verordnung%20%C3%BCber%20Besoldung%20und%20Entsch%C3%A4digung%20f%C3%BCr%20Aufgaben%20des%20Inspektorates.md) | Verordnung über Besoldung und Entschädigung für Aufgaben des Inspektorates |  | 1999-08-01 | 1999-08-01 |
 | [126.515.851.51](126.515.851.51%20Besoldung%20und%20Rechtsstellung%20des%20Leiters%20der%20Lehrerfortbildungskurse.md) | Besoldung und Rechtsstellung des Leiters der Lehrerfortbildungskurse |  | 1961-04-19 | 1961-04-19 |
 | [126.515.851.54](126.515.851.54%20Reglement%20%C3%BCber%20Honorare%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Fortbildung%20der%20Volksschullehrer.md) | Reglement über Honorare und Entschädigungen für die Fortbildung der Volksschullehrer |  | 1971-04-01 | 1971-04-01 |
 | [126.515.851.55](126.515.851.55%20Besoldungen%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20praktische%20Ausbildung%20von%20Bezirkslehrern.md) | Besoldungen und Entschädigungen für die praktische Ausbildung von Bezirkslehrern |  | 1984-10-16 | 1984-10-16 |
