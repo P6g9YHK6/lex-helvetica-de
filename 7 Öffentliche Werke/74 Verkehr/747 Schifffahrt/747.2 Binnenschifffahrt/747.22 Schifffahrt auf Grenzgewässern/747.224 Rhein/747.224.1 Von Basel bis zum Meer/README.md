@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2003-04-01 ([AS 2002 3071](https://fedlex.data.admin.ch/eli/oc/2002/445)) |
+| [747.224.111](747.224.111%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993 |  | 1995-01-01 | 2004-01-01 ([AS 2003 468](https://fedlex.data.admin.ch/eli/oc/2003/102)) |
 | [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2003-10-01 ([AS 2003 2374](https://fedlex.data.admin.ch/eli/oc/2003/339)) |
 | [747.224.112](747.224.112%20Vorschriften%20%C3%BCber%20die%20Farbe%20und%20Lichtst%C3%A4rke%20der%20Bordlichter%20sowie%20die%20Zulassung%20von%20Signalleuchten%E2%80%A6.md) | Vorschriften vom 31. Mai 1990 über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Rheinschifffahrt |  | 1991-01-01 | 2004-01-01 ([AS 2003 375](https://fedlex.data.admin.ch/eli/oc/2003/79)) |
 | [747.224.114.1](747.224.114.1%20Vorschriften%20betreffend%20die%20Mindestanforderungen%20und%20Pr%C3%BCfbedingungen%20f%C3%BCr%20Navigationsradaranlagen%E2%80%A6.md) | Vorschriften vom 19. Mai 1989 betreffend die Mindestanforderungen und Prüfbedingungen für Navigationsradaranlagen in der Rheinschifffahrt |  | 1990-01-01 | 2004-01-01 ([AS 2003 376](https://fedlex.data.admin.ch/eli/oc/2003/80)) |
