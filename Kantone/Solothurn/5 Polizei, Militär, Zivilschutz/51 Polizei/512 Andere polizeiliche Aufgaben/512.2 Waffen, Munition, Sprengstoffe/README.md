@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [512.211](512.211%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20eidgen%C3%B6ssischen%20Waffenrechts.md) | Verordnung über den Vollzug des eidgenössischen Waffenrechts |  | 1999-01-01 | 1999-01-01 |
 | [512.251](512.251%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20explosionsgef%C3%A4hrliche%E2%80%A6%20%28Kantonale%20Sprengstoffverordnung%29.md) | Vollzugsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe | Kantonale Sprengstoffverordnung | 1984-07-05 | 1984-07-05 |
