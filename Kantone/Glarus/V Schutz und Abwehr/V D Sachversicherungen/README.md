@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [V D](V%20D/) | Erlasse ohne SR-Nummer | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20D/1%20Versicherung%20im%20Monopol%20und%20Wettbewerb/">V D/1</a> Versicherung im Monopol und Wettbewerb (5)</details> |
+| [V D](V%20D/) | Erlasse ohne SR-Nummer | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20D/1%20Versicherung%20im%20Monopol%20und%20Wettbewerb/">V D/1</a> Versicherung im Monopol und Wettbewerb (6)</details> |

@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII D](VIII%20D/) | Erlasse ohne SR-Nummer | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D/111%20Kantonale%20Versicherung/">VIII D/111</a> Kantonale Versicherung (1)<br>📂 <a href="VIII%20D/112%20Eidgen%C3%B6ssische%20Versicherung/">VIII D/112</a> Eidgenössische Versicherung (2)</details> |
+| [VIII D](VIII%20D/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D/111%20Kantonale%20Versicherung/">VIII D/111</a> Kantonale Versicherung (1)<br>📂 <a href="VIII%20D/112%20Eidgen%C3%B6ssische%20Versicherung/">VIII D/112</a> Eidgenössische Versicherung (3)</details> |
