@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [BeE 1](BeE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20117%20Gemeindegebiet/">BeE 117</a> Gemeindegebiet (3)</details> |
+| [BeE 1](BeE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20117%20Gemeindegebiet/">BeE 117</a> Gemeindegebiet (3)<br>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20152%20Gemeindeversammlung/">BeE 152</a> Gemeindeversammlung (1)</details> |
 | [BeE 2](BeE%202%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/) | Zivilrecht · Strafrecht · Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%202%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/BeE%20253.150%20Ordnung%20betreffend%20Gartenarbeiten%20mit%20motorisch%20betriebenen%20Ger%C3%A4ten.md">BeE 253.150</a> Ordnung betreffend Gartenarbeiten mit motorisch betriebenen Geräten</details> |
