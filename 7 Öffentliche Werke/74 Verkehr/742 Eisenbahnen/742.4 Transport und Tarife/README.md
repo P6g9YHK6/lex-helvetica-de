@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.401.6](742.401.6%20Verordnung%20%C3%BCber%20die%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%20G%C3%BCter%20mit%20der%20Eisenbahn%20%28RSD%29.md) | Verordnung über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD) | RSD | 1997-01-01 | 2003-02-01 ([AS 2003 392](https://fedlex.data.admin.ch/eli/oc/2003/91)) |
+| [742.401.6](742.401.6%20Verordnung%20%C3%BCber%20die%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%20G%C3%BCter%20mit%20der%20Eisenbahn%20%28RSD%29.md) | Verordnung über die Beförderung gefährlicher Güter mit der Eisenbahn (RSD) | RSD | 1997-01-01 | 2004-01-01 ([AS 2004 2967](https://fedlex.data.admin.ch/eli/oc/2004/367)) |
