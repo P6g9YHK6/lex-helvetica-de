@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [191.11](191.11%20Regierungsratsbeschluss%20betreffend%20die%20Zugeh%C3%B6rigkeit%20der%20Kantonseinwohner%20zu%20den%20drei%20Landeskirchen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Zugehörigkeit der Kantonseinwohner zu den drei Landeskirchen des Kantons Basel-Landschaft |  | 1950-12-01 | 1950-12-01 |
+| [191.12](191.12%20Regierungsratsbeschluss%20betreffend%20die%20Wahl%20der%20Pfarrer%20in%20den%20drei%20Landeskirchen%20des%20Kantons%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Wahl der Pfarrer in den drei Landeskirchen des Kantons Basel-Landschaft |  | 1957-07-23 | 1957-07-23 |
 | [192.12](192.12%20Regierungsratsbeschluss%20betreffend%20das%20Kirchen-%20und%20Schulgut%20nach%20der%20Neuordnung%20des%20Kirchenwesens.md) | Regierungsratsbeschluss betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens |  | 1953-01-01 | 1953-01-01 |
 | [195.1](195.1%20Vereinigungs-Urkunde%20%5B1%5D.md) | Vereinigungs-Urkunde [1] |  | 1815-11-07 | 1815-11-07 |
 | [195.2](195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel%20%5B1%5D.md) | Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel [1] |  | 1828-03-26 | 1828-03-26 |
