@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.40](831.40%20Bundesgesetz%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%20%28BVG%29.md) | Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) | BVG | 1985-01-01 | 2000-01-01 ([AS 1999 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)) |
+| [831.42](831.42%20Bundesgesetz%20%C3%BCber%20die%20Freiz%C3%BCgigkeit%20in%20der%20beruflichen%20Alters%E2%80%A6%20%28Freiz%C3%BCgigkeitsgesetz%2C%20FZG%29.md) | Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG) | FZG | 1995-01-01 | 2000-01-01 ([AS 1999 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)) |
 | [831.425](831.425%20Verordnung%20%C3%BCber%20die%20Freiz%C3%BCgigkeit%20in%20der%20beruflichen%20Alters%E2%80%A6%20%28Freiz%C3%BCgigkeitsverordnung%2C%20FZV%29.md) | Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV) | FZV | 1995-01-01 | 1999-05-01 ([AS 1999 1773](https://fedlex.data.admin.ch/eli/oc/1999/285)) |
 | [831.426.3](831.426.3%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20laufenden%20Hinterlassenen-%20und%20Invalidenrenten%E2%80%A6.md) | Verordnung vom 16. September 1987 über die Anpassung der laufenden Hinterlassenen- und Invalidenrenten an die Preisentwicklung |  | 1988-01-01 | 1992-01-01 ([AS 1992 1289](https://fedlex.data.admin.ch/eli/oc/1992/1289_1289_1289)) |
 | [831.432.1](831.432.1%20Verordnung%20%C3%BCber%20den%20Sicherheitsfonds%20BVG%20%28SFV%29.md) | Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV) | SFV | 1998-07-01 | 1999-05-01 ([AS 1999 1773](https://fedlex.data.admin.ch/eli/oc/1999/285)) |
