@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [41](41%20Kirche/) | Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Kirche/410%20Aufsicht%20%C3%BCber%20Klosterverwaltungen/">410</a> Aufsicht über Klosterverwaltungen (1)</details> |
 | [42](42%20Erziehung/) | Erziehung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Erziehung/421%20Volksschule/">421</a> Volksschule (2)<br>📂 <a href="42%20Erziehung/425%20Mittelschule/">425</a> Mittelschule (2)<br>📂 <a href="42%20Erziehung/427%20Hochschulen/">427</a> Hochschulen (1)</details> |
+| [43](43%20Berufsbildung/) | Berufsbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Berufsbildung/433%20Fortbildung%20Jugendlicher%20und%20Erwachsener/">433</a> Fortbildung Jugendlicher und Erwachsener (1)</details> |
 | [45](45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/) | Hilfsinstitutionen für Schulung und Ausbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Hilfsinstitutionen%20f%C3%BCr%20Schulung%20und%20Ausbildung/450.200%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20StipG%29.md">450.200</a> Gesetz über Ausbildungsbeiträge</details> |
 | [47](47%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="47%20Turnen%20und%20Sport/470.100%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Turnen%20und%20Sport.md">470.100</a> Verordnung über die Förderung von Turnen und Sport</details> |
 | [49](49%20Kultur%2C%20Naturschutz/) | Kultur, Naturschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="49%20Kultur%2C%20Naturschutz/496%20Natur-%20und%20Heimatschutz/">496</a> Natur- und Heimatschutz (2)<br>📂 <a href="49%20Kultur%2C%20Naturschutz/498%20Pflanzenschutz/">498</a> Pflanzenschutz (1)</details> |
