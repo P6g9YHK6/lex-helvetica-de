@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [901.12](901.12%20Regierungsratsbeschluss%20betreffend%20Ruhegehalt%20der%20Hebammen.md) | Regierungsratsbeschluss betreffend Ruhegehalt der Hebammen |  | 1959-04-07 | 1959-04-07 |
 | [902](902%20Kinder-%20und%20Jugendzahnpflegegesetz.md) | Kinder- und Jugendzahnpflegegesetz |  | 1997-08-11 | 1997-08-11 |
 | [902.11](902.11%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Kinder-%20und%20Jugendzahnpflegegesetzes%20und%20von%20zwei%E2%80%A6.md) | Verordnung über die Inkraftsetzung des Kinder- und Jugendzahnpflegegesetzes vom 19. September 1996 und von zwei Dekretsänderungen |  | 1996-12-31 | 1996-12-31 |
+| [902.12](902.12%20Verordnung%20%C3%BCber%20die%20subventionsw%C3%BCrdigen%20kieferorthop%C3%A4dischen%20Leistungen%E2%80%A6%20%28Verordnung%20Kieferorthop%C3%A4die%29.md) | Verordnung über die subventionswürdigen kieferorthopädischen Leistungen im Bereich der Kinder- und Jugendzahnpflege | Verordnung Kieferorthopädie | 1997-08-11 | 1997-08-11 |
 | [904](904%20Gesetz%20%C3%BCber%20das%20Begr%C3%A4bniswesen.md) | Gesetz über das Begräbniswesen |  | 1983-01-01 | 1983-01-01 |
 | [904.12](904.12%20Vertrag%20%C3%BCber%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag über die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel |  | 1975-01-28 | 1975-01-28 |
