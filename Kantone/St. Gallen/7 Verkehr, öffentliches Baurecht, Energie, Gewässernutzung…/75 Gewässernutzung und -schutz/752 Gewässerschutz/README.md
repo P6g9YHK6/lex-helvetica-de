@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [752.513](752.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20Ausserrhoden%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Appenzell Ausserrhoden über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage durch die st.gallischen politischen Gemeinden Rorschach, Rorschacherberg, Goldach, Thal, Rheineck und St.Margrethen sowie die appenzell-ausserrhodischen Einwohnergemeinden Heiden, Wolfhalden, Walzenhausen und Lutzenberg |  | 1967-07-31 | 1967-07-31 |
 | [752.514.1](752.514.1%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Zürich und St.Gallen über den Bau und Betrieb gemeinsamer Kehrichtverwertungsanlagen im Zürcher Oberland |  | 1962-02-05 | 1962-02-05 |
 | [752.515](752.515%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Abwasserverband%20Thurau.md) | Interkantonale Vereinbarung über den Abwasserverband Thurau |  | 1970-06-15 | 1970-06-15 |
+| [752.516](752.516%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20zentralen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Abwasserreinigungsanlage durch den Abwasserverband Aachtal |  | 1970-09-21 | 1970-09-21 |
