@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.113](211.113%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Amtseinf%C3%BChrung%2C%20Ausbildung%20und%20Inspektion%E2%80%A6.md) | Beschluss betreffend die Entschädigung für Amtseinführung, Ausbildung und Inspektion im Zivilstandswesen |  | 1984-01-01 | 1984-01-01 |
 | [211.603](211.603%20Verordnung%20betreffend%20die%20Organisation%20des%20kantonalen%20technischen%20Vermessungsamtes%20des%20Grundbuches.md) | Verordnung betreffend die Organisation des kantonalen technischen Vermessungsamtes des Grundbuches |  | 1912-09-17 | 1912-09-17 |
 | [211.605](211.605%20Reglement%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20Grundbuchvermessungswerke.md) | Reglement über die Nachführung der Grundbuchvermessungswerke |  | 1980-03-01 | 1980-03-01 |
 | [211.606](211.606%20Vermarkungsreglement.md) | Vermarkungsreglement |  | 1938-03-22 | 1938-03-22 |
