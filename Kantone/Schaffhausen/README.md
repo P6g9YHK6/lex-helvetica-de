@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 169](https://img.shields.io/badge/Erlasse-169-A3261F)
+![Erlasse: 170](https://img.shields.io/badge/Erlasse-170-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Finanzen/) | Finanzen | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzhaushalt/">61</a> Finanzhaushalt (1)<br>📂 <a href="6%20Finanzen/63%20Zollwesen/">63</a> Zollwesen (1)<br>📂 <a href="6%20Finanzen/64%20Steuern/">64</a> Steuern (7)<br>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (2)<br>📂 <a href="6%20Finanzen/68%20Regalrechte/">68</a> Regalrechte (2)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/70%20Raumplanung%20und%20Bauwesen/">70</a> Raumplanung und Bauwesen (1)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Werke/">72</a> Werke (6)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/73%20Energie/">73</a> Energie (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (3)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (16)<br>📂 <a href="8%20Gesundheit/82%20Arbeit/">82</a> Arbeit (2)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (7)<br>📂 <a href="8%20Gesundheit/84%20Wohnverh%C3%A4ltnisse/">84</a> Wohnverhältnisse (2)<br>📂 <a href="8%20Gesundheit/85%20Sozialhilfe/">85</a> Sozialhilfe (4)</details> |
-| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (6)<br>📂 <a href="9%20Wirtschaft/92%20Forstwesen/">92</a> Forstwesen - Jagd - Fischerei (1)<br>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (1)<br>📂 <a href="9%20Wirtschaft/94%20Handel/">94</a> Handel (3)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
+| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (6)<br>📂 <a href="9%20Wirtschaft/92%20Forstwesen/">92</a> Forstwesen - Jagd - Fischerei (1)<br>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (2)<br>📂 <a href="9%20Wirtschaft/94%20Handel/">94</a> Handel (3)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
