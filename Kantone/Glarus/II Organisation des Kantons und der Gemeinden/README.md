@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [II D](II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/) | Behörden-, Personal- und Pfarrerversicherung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D-1%20Beh%C3%B6rdenversicherung/">II D/1</a> Behördenversicherung (2)<br>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D-2%20Personalversicherung/">II D/2</a> Personalversicherung (2)<br>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D-3%20Pfarrerversicherung/">II D/3</a> Pfarrerversicherung (1)<br>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D-4%20Lehrerversicherung/">II D/4</a> Lehrerversicherung (1)</details> |
 | [II E](II%20E%20Gemeindewesen/) | Gemeindewesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20E%20Gemeindewesen/II%20E-2%20Gemeindegesetz%20%28GG%29.md">II E/2</a> Gemeindegesetz</details> |
 | [II F](II%20F%20Staatshaftung/) | Staatshaftung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20F%20Staatshaftung/II%20F-2%20Gesetz%20%C3%BCber%20die%20Haftung%20der%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4ger%20%28Staatshaftungsgesetz%29.md">II F/2</a> Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger</details> |
-| [II G](II%20G%20Beschaffungswesen/) | Beschaffungswesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20G%20Beschaffungswesen/II%20G-1%20Vereinbarungen/">II G/1</a> Vereinbarungen (3)<br>📂 <a href="II%20G%20Beschaffungswesen/II%20G-2%20Kant/">II G/2</a> Kant. Vorschriften (2)</details> |
+| [II G](II%20G%20Beschaffungswesen/) | Beschaffungswesen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20G%20Beschaffungswesen/II%20G-1%20Vereinbarungen/">II G/1</a> Vereinbarungen (4)<br>📂 <a href="II%20G%20Beschaffungswesen/II%20G-2%20Kant/">II G/2</a> Kant. Vorschriften (2)</details> |
