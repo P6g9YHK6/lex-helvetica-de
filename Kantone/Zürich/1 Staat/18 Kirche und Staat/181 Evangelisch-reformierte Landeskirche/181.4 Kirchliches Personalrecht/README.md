@@ -2,13 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
+| [181.411](181.411%20Ausbildungsordnung%20f%C3%BCr%20Pfarrerinnen%20und%20Pfarrer.md) | Ausbildungsordnung für Pfarrerinnen und Pfarrer |  | 2005-01-01 | 2005-01-01 |
+| [181.414](181.414%20Finanzordnung.md) | Finanzordnung |  | 2005-01-01 | 2005-01-01 |
+| [181.416](181.416%20Rekursverordnung.md) | Rekursverordnung |  | 2005-01-01 | 2005-01-01 |
 | [181.417](181.417%20Satzungen%20f%C3%BCr%20Kolloquien.md) | Satzungen für Kolloquien |  | 1982-08-18 | 1982-08-18 |
 | [181.42](181.42%20Verordnung%20%C3%BCber%20die%20Neuwahlen%20von%20Pfarrern.md) | Verordnung über die Neuwahlen von Pfarrern |  | 1976-12-01 | 1976-12-01 |
 | [181.421](181.421%20Verordnung%20%C3%BCber%20Errichtung%2C%20Dauer%20und%20Aufhebung%20von%20zeitlich%20befristeten%20Pfarrstellen%20%28gest%C3%BCtzt%20auf%E2%80%A6.md) | Verordnung über Errichtung, Dauer und Aufhebung von zeitlich befristeten Pfarrstellen (gestützt auf § 19 des Gesetzes über die evangelisch-reformierte Landeskirche vom 7. Juli 1963 in der Fassung vom 8. Juni 1980) |  | 1987-06-01 | 1987-06-01 |
