@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [561.110](561.110%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1937-06-12 | 1937-06-12 |
 | [561.300](561.300%20Verordnung%20betreffend%20die%20Lotterien%20zu%20gemeinn%C3%BCtzigen%20oder%20wohlt%C3%A4tigen%20Zwecken%20und%20betreffend%E2%80%A6.md) | Verordnung betreffend die Lotterien zu gemeinnützigen oder wohltätigen Zwecken und betreffend die Bewilligung zum gewerbsmässigen Prämienloshandel |  | 1934-02-16 | 1934-02-16 |
 | [561.800](561.800%20Gesetz%20%C3%BCber%20Sammlungen%20in%20der%20%C3%96ffentlichkeit%20%28Kollektiergesetz%29.md) | Gesetz über Sammlungen in der Öffentlichkeit | Kollektiergesetz | 1982-07-18 | 1982-07-18 |
+| [561.810](561.810%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20Sammlungen%20in%20der%20%C3%96ffentlichkeit%20%28Kollektierverordnung%29.md) | Vollziehungsverordnung zum Gesetz vom 3. Juni 1982 über Sammlungen in der Öffentlichkeit | Kollektierverordnung | 1982-10-10 | 1982-10-10 |
