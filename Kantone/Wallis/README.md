@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Beh%C3%B6rden/">17</a> Behörden (3)</details> |
-| [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (6)</details> |
+| [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (6)<br>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/40%20Allgemeine%20Bestimmungen/">40</a> Allgemeine Bestimmungen (4)<br>📂 <a href="4%20Schule/41%20Schulen/">41</a> Schulen (1)<br>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (2)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (9)</details> |
 | [5](5%20Sicherheit/) | Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Sicherheit/53%20Kriegswirtschaft/">53</a> Kriegswirtschaft (1)</details> |
 | [6](6%20Finanzen%20und%20Steuern/) | Finanzen und Steuern | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20und%20Steuern/62%20Kantonalbank/">62</a> Kantonalbank (1)<br>📂 <a href="6%20Finanzen%20und%20Steuern/67%20Steuerabkommen/">67</a> Steuerabkommen (1)</details> |
