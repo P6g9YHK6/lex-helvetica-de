@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [837.511](837.511%20Verordnung%20%C3%BCber%20die%20Stiftung%20All%C3%A9mandi.md) | Verordnung über die Stiftung Allémandi |  | 1893-07-18 | 1893-07-18 |
 | [837.521](837.521%20%C3%9Cbernahme%20der%20Gibelin%27schen%20Stiftung%20in%20staatliche%20Verwaltung%20als%20Gibelin-Vigier%27scher%20Fonds%E2%80%A6.md) | Übernahme der Gibelin'schen Stiftung in staatliche Verwaltung als Gibelin-Vigier'scher Fonds zur Ernährung und Bekleidung armer Schulkinder |  | 1912-09-24 | 1912-09-24 |
-| [837.531](837.531%20Verwaltungsreglement%20Adolf-Schl%C3%A4fli-Fonds.md) | Verwaltungsreglement Adolf-Schläfli-Fonds |  | 1982-04-19 | 1982-04-19 |
+| [837.531](837.531%20Verwaltungsreglement%20Adolf-Schl%C3%A4fli-Fonds.md) | Verwaltungsreglement Adolf-Schläfli-Fonds |  | 1982-04-19 | 1993-05-03 |
