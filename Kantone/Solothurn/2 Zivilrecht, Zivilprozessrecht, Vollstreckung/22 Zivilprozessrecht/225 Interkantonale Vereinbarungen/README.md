@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -20,3 +20,4 @@
 | [225.53](225.53%20Gegenrechtserkl%C3%A4rung%20mit%20Graub%C3%BCnden.md) | Gegenrechtserklärung mit Graubünden |  | 1955-12-06 | 1955-12-06 |
 | [225.54](225.54%20Gegenrechtserkl%C3%A4rung%20mit%20Z%C3%BCrich.md) | Gegenrechtserklärung mit Zürich |  | 1956-06-23 | 1956-06-23 |
 | [225.55](225.55%20Gegenrechtserkl%C3%A4rung%20mit%20Uri.md) | Gegenrechtserklärung mit Uri |  | 1960-04-08 | 1960-04-08 |
+| [225.56](225.56%20Gegenrechtserkl%C3%A4rung%20mit%20Bern.md) | Gegenrechtserklärung mit Bern |  | 1965-11-30 | 1965-11-30 |
