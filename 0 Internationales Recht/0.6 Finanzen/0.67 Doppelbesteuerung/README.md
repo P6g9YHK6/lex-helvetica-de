@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.672.912.31](0.672.912.31%20Abkommen%20mit%20der%20Republik%20Albanien%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 12. November 1999 zwischen der Schweizerischen Eidgenossenschaft und der Republik Albanien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 2000-12-21 | 2000-12-21 ([AS 2001 2518](https://fedlex.data.admin.ch/eli/oc/2001/375)) |
 | [0.672.913.61](0.672.913.61%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281978%29.md) | Abkommen vom 30. November 1978 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1980-09-28 | 1980-09-28 ([AS 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.914.95](0.672.914.95%20Abkommen%20mit%20die%20Regierung%20des%20K%C3%B6nigreichs%20von%20Saudi-Arabien%20zur%20Vermeidung%E2%80%A6%20%281999%29.md) | Abkommen vom 20. Februar 1999 zwischen dem Schweizerischen Bundesrat und die Regierung des Königreichs von Saudi-Arabien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der internationalen Luftfahrt |  | 2000-09-27 | 2000-09-27 ([AS 2001 2193](https://fedlex.data.admin.ch/eli/oc/2001/317)) |
 | [0.672.915.41](0.672.915.41%20Abkommen%20mit%20der%20Republik%20Argentinien%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.) |  | 2001-01-01 | 2000-11-23 ([AS 2007 4369](https://fedlex.data.admin.ch/eli/oc/2007/589)) |
