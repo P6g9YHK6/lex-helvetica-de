@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [514.10](514.10%20Verordnung%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA%29.md) | Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA) | VPAA | 2004-01-01 | 2004-01-01 ([AS 2003 5137](https://fedlex.data.admin.ch/eli/oc/2003/755)) |
+| [514.10](514.10%20Verordnung%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA%29.md) | Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA) | VPAA | 2004-01-01 | 2005-04-01 ([AS 2005 1413](https://fedlex.data.admin.ch/eli/oc/2005/209)) |
 | [514.101](514.101%20Verordnung%20des%20VBS%20%C3%BCber%20die%20pers%C3%B6nliche%20Ausr%C3%BCstung%20der%20Armeeangeh%C3%B6rigen%20%28VPAA-VBS%29.md) | Verordnung des VBS vom 9. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA-VBS) | VPAA-VBS | 2004-01-01 | 2004-01-01 ([AS 2004 69](https://fedlex.data.admin.ch/eli/oc/2004/4)) |
