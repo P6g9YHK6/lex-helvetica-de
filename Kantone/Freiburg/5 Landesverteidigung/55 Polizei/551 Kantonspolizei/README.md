@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1990 f 477 / d 485](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10433/pdf_file)) |
+| [551.1](551.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 1992-01-01 | 1994-01-01 ([FR BL/AGS 1994 f 56 / d 57](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10287/pdf_file)) |
 | [551.24](551.24%20Reglement%20%C3%BCber%20die%20Bekleidung%2C%20die%20Ausr%C3%BCstung%20und%20die%20Bewaffnung%20der%20Beamten%20der%20Kantonspolizei.md) | Reglement über die Bekleidung, die Ausrüstung und die Bewaffnung der Beamten der Kantonspolizei |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
