@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [650.200](650.200%20Stempelgesetz.md) | Stempelgesetz |  | 1983-10-30 | 1983-10-30 |
 | [650.210](650.210%20Verordnung%20zum%20Stempelgesetz.md) | Verordnung zum Stempelgesetz |  | 1998-01-18 | 1998-01-18 |
+| [650.400](650.400%20Gesetz%20betreffend%20die%20Erhebung%20einer%20Gasttaxe.md) | Gesetz betreffend die Erhebung einer Gasttaxe |  | 1999-01-01 | 1999-01-01 |
+| [650.500](650.500%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 1999-01-01 | 1999-01-01 |
