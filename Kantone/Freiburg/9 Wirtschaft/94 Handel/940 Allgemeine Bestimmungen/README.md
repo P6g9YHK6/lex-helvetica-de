@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [940.1](940.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAG%29.md) | Gesetz über die Ausübung des Handels | HAG | 1999-01-01 | 2003-10-01 ([FR 2003_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2855/pdf_file)) |
+| [940.1](940.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAG%29.md) | Gesetz über die Ausübung des Handels | HAG | 1999-01-01 | 2004-01-01 ([FR 2003_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2965/pdf_file)) |
 | [940.11](940.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20%28HAR%29.md) | Reglement über die Ausübung des Handels | HAR | 1999-01-01 | 2003-10-01 ([FR 2003_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2921/pdf_file)) |
 | [940.3](940.3%20Verwaltungsvereinbarung%20%C3%BCber%20reglementierte%20gewerbliche%20T%C3%A4tigkeiten%20%28Espace%20Mittelland%29.md) | Verwaltungsvereinbarung über reglementierte gewerbliche Tätigkeiten (Espace Mittelland) |  | 1999-07-01 | 1999-07-01 ([FR BL/AGS 1999 f 88 / d 90](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9931/pdf_file)) |
 | [940.72](940.72%20Beschluss%20betreffend%20die%20Kollekten.md) | Beschluss betreffend die Kollekten |  | 1946-09-20 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
