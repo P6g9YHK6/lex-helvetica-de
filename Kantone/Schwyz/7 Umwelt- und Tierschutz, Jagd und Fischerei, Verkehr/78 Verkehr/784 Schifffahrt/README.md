@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [784.100](784.100%20Gesetz%20%C3%BCber%20die%20Schiffsabgaben.md) | Gesetz über die Schiffsabgaben |  | 1996-01-01 | 1996-01-01 |
 | [784.210](784.210%20Kantonale%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschiffahrt%20%28EGzBSG%29.md) | Kantonale Vollzugsverordnung zum Bundesgesetz über die Binnenschiffahrt | EGzBSG | 1980-01-01 | 1980-01-01 |
 | [784.311](784.311%20Verordnung%20%C3%BCber%20den%20Einsatz%20sowie%20das%20Stationieren%20und%20Anlegen%20von%20Schiffen.md) | Verordnung über den Einsatz sowie das Stationieren und Anlegen von Schiffen |  | 1980-01-01 | 1980-01-01 |
 | [784.321.1](784.321.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Z%C3%BCrichsee%20und%20dem%20Walensee.md) | Interkantonale Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee |  | 1980-06-01 | 1980-06-01 |
