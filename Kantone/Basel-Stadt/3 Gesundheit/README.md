@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [30](30%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="30%20Gesundheit/300.100%20Gesetz%20%C3%BCber%20das%20Sanit%C3%A4tswesen%20und%20die%20Gesundheitspolizei%20%28GesG%29.md">300.100</a> Gesetz über das Sanitätswesen und die Gesundheitspolizei</details> |
+| [30](30%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="30%20Gesundheit/300.100%20Gesetz%20%C3%BCber%20das%20Sanit%C3%A4tswesen%20und%20die%20Gesundheitspolizei%20%28GesG%29.md">300.100</a> Gesetz über das Sanitätswesen und die Gesundheitspolizei<br>📄 <a href="30%20Gesundheit/300.200%20Gesetz%20betreffend%20die%20Reproduktionsmedizin%20beim%20Menschen.md">300.200</a> Gesetz betreffend die Reproduktionsmedizin beim Menschen</details> |
 | [31](31%20Medizinalpersonen%20%C2%B7%20Komplement%C3%A4rmedizin/) | Medizinalpersonen · Komplementärmedizin | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Medizinalpersonen%20%C2%B7%20Komplement%C3%A4rmedizin/310.220%20Reglement%20betreffend%20die%20Stellvertretung%20und%20Assistenz%20von%20%C3%84rzten%2C%20Zahn%C3%A4rzten%20und%20Tier%C3%A4rzten.md">310.220</a> Reglement betreffend die Stellvertretung und Assistenz von Ärzten, Zahnärzten und Tierärzten</details> |
 | [32](32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/) | Krankheiten · Kranken- und Betagtenpflege | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/321%20%C3%9Cbertragbare%20Krankheiten/">321</a> Übertragbare Krankheiten (2)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/322%20Alkohol-%20und%20Drogenmissbrauch/">322</a> Alkohol- und Drogenmissbrauch (2)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/328%20Zahnhygiene/">328</a> Zahnhygiene (1)<br>📂 <a href="32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/329%20%C3%84rztliche%20Versorgung%20%C2%B7%20Spitalexterne%20Kranken%E2%80%A6/">329</a> Ärztliche Versorgung · Spitalexterne Kranken- und Betagtenpflege (3)</details> |
 | [33](33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/) | Spitäler · Sanitätsdienst | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/330%20Spit%C3%A4ler/">330</a> Spitäler (1)<br>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/331%20%C3%96ffentliche%20Spit%C3%A4ler/">331</a> Öffentliche Spitäler (2)<br>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/332%20Nichtstaatliche%20Spit%C3%A4ler/">332</a> Nichtstaatliche Spitäler (6)<br>📂 <a href="33%20Spit%C3%A4ler%20%C2%B7%20Sanit%C3%A4tsdienst/339%20Sanit%C3%A4tsdienst/">339</a> Sanitätsdienst (1)</details> |
