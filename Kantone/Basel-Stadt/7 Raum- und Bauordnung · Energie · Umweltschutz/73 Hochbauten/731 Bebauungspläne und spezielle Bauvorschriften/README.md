@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [731.150.131](731.150.131%20Bebauungsplan%20131%20-%20Basel%20Gebiet%20zwischen%20Eisenbahnweg%20und%20Rheinufer%20im%20Abschnitt%E2%80%A6%20%28BP%20131%29.md) | Bebauungsplan 131: Basel Gebiet zwischen Eisenbahnweg und Rheinufer im Abschnitt zwischen der Eisenbahnbrücke und dem Naturschutzgebiet entlang der Grenzacherpromenade | BP 131 | 1988-04-20 | 1988-04-20 |
 | [731.150.132](731.150.132%20Bebauungsplan%20132%20-%20Basel%20Breite-Zentrum%20%28Areal%29-Areal%E2%80%A6%20%28BP%20132%29.md) | Bebauungsplan 132: Basel Breite-Zentrum (Areal) / Areal zwischen Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke | BP 132 | 1988-04-20 | 1988-04-20 |
 | [731.150.134](731.150.134%20Bebauungsplan%20134%20-%20Basel%20Lange%20Gasse-Engelgasse%20%28BP%20134%29.md) | Bebauungsplan 134: Basel Lange Gasse / Engelgasse | BP 134 | 1989-05-10 | 1989-05-10 |
+| [731.150.135](731.150.135%20Bebauungsplan%20135%20-%20Basel%20Bahnhof%20SBB%20Masterplan-Peter%E2%80%A6%20%28BP%20135%29.md) | Bebauungsplan 135: Basel Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal | BP 135 | 1990-06-28 | 1990-06-28 |
