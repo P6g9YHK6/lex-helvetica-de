@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [51](51%20Milit%C3%A4rwesen/) | Militärwesen. Waffen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="51%20Milit%C3%A4rwesen/512.5%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20der%20Verordnung%20des%20Bundesrates%E2%80%A6.md">512.5</a> Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung</details> |
+| [51](51%20Milit%C3%A4rwesen/) | Militärwesen. Waffen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="51%20Milit%C3%A4rwesen/512.5%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20der%20Verordnung%20des%20Bundesrates%E2%80%A6.md">512.5</a> Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung<br>📄 <a href="51%20Milit%C3%A4rwesen/512.51%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20der%20Verordnung%20des%20Bundesrates%E2%80%A6.md">512.51</a> Regierungsratsbeschluss betreffend den Vollzug der Verordnung des Bundesrates über die Arbeitsleistung infolge Militärdienstverweigerung</details> |
 | [55](55%20Polizeiwesen/) | Polizeiwesen | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="55%20Polizeiwesen/551%20Polizeikorps/">551</a> Polizeikorps (2)<br>📂 <a href="55%20Polizeiwesen/552%20Interkantonale%20Zusammenarbeit/">552</a> Interkantonale Zusammenarbeit (6)<br>📂 <a href="55%20Polizeiwesen/553%20Private%20T%C3%A4tigkeiten/">553</a> Private Tätigkeiten (1)</details> |
