@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [411](411%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Allgemeine%20Bestimmungen/411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.2</a> Konkordat über die Schulkoordination<br>📄 <a href="411%20Allgemeine%20Bestimmungen/411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md">411.5</a> Interkantonale Vereinbarung über Hochschulbeiträge</details> |
+| [411](411%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Allgemeine%20Bestimmungen/411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.2</a> Konkordat über die Schulkoordination<br>📄 <a href="411%20Allgemeine%20Bestimmungen/411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md">411.5</a> Interkantonale Vereinbarung über Hochschulbeiträge<br>📄 <a href="411%20Allgemeine%20Bestimmungen/411.6%20Vereinbarung%20%C3%BCber%20die%20Ostschweizerische%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene.md">411.6</a> Vereinbarung über die Ostschweizerische Maturitätsschule für Erwachsene</details> |
 | [412](412%20Volksschule/) | Volksschule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Volksschule/412.1%20Interkantonale%20Vereinbarungen%20Volksschule/">412.1</a> Interkantonale Vereinbarungen Volksschule (2)<br>📂 <a href="412%20Volksschule/412.3%20Musikschulen/">412.3</a> Musikschulen (1)</details> |
 | [413](413%20Mittel-%20und%20Hochschulen/) | Mittel- und Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittel-%20und%20Hochschulen/413.2%20Lehrerbildungsanstalten/">413.2</a> Lehrerbildungsanstalten (1)</details> |
 | [414](414%20Berufsbildung%20und%20Berufsberatung/) | Berufsbildung und Berufsberatung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Berufsbildung%20und%20Berufsberatung/414.1%20Allgemeine%20Bestimmungen/">414.1</a> Allgemeine Bestimmungen (3)</details> |
