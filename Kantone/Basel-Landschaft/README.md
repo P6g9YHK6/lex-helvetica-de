@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [5](5%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Volkswirtschaft/53%20Fischerei/">53</a> Fischerei (1)<br>📂 <a href="5%20Volkswirtschaft/56%20Handel/">56</a> Handel (1)</details> |
 | [7](7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/) | Öffentliche Sicherheit, Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/79%20Natur-%20und%20Heimatschutz/">79</a> Natur- und Heimatschutz (1)</details> |
 | [8](8%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Soziale%20Sicherheit/82%20Arbeitnehmerschutz/">82</a> Arbeitnehmerschutz (3)<br>📂 <a href="8%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)<br>📂 <a href="8%20Soziale%20Sicherheit/85%20Sozialhilfe/">85</a> Sozialhilfe (1)</details> |
-| [9](9%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Gesundheit/92%20Sozialmedizin/">92</a> Sozialmedizin (1)</details> |
+| [9](9%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Gesundheit/92%20Sozialmedizin/">92</a> Sozialmedizin (1)<br>📂 <a href="9%20Gesundheit/96%20Krankheitsbek%C3%A4mpfung/">96</a> Krankheitsbekämpfung (1)</details> |
