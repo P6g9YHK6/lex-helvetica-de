@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [81](81%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/811%20Allgemeine%20Bestimmungen%2C%20medizinische%20und%20andere%20Berufe%E2%80%A6/">811</a> Allgemeine Bestimmungen, medizinische und andere Berufe im Gesundheitswesen (1)</details> |
-| [82](82%20Arbeit/) | Arbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (2)</details> |
+| [82](82%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (2)<br>📂 <a href="82%20Arbeit/823%20Kollektive%20Arbeitsstreitigkeiten/">823</a> Kollektive Arbeitsstreitigkeiten (1)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">832</a> Alters-, Hinterlassenen- und Invalidenversicherung (1)<br>📂 <a href="83%20Sozialversicherung/833%20Kranken-%20und%20Unfallversicherung/">833</a> Kranken- und Unfallversicherung (2)</details> |
