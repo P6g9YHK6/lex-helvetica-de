@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [732.326](732.326%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Glarus%20%C3%BCber%20den%20Unterhalt%20der%20Br%C3%BCcke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Glarus über den Unterhalt der Brücke über den Linthkanal bei Ziegelbrücke |  | 1991-01-01 | 1991-01-01 |
 | [732.41](732.41%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20der%20Umfahrungsstrasse%20Wagen-Eschenbach-Schmerikon%20%28T%208-A%208%29.md) | Grossratsbeschluss über den Bau der Umfahrungsstrasse Wagen-Eschenbach-Schmerikon (T 8/A 8) |  | 1991-12-09 | 1991-12-09 |
 | [732.42](732.42%20Grossratsbeschluss%20%C3%BCber%20die%20Verkehrssanierung%20Rheineck%20%281.%20Etappe%29.md) | Grossratsbeschluss über die Verkehrssanierung Rheineck (1. Etappe) |  | 1992-01-09 | 1992-01-09 |
+| [732.43](732.43%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20Thurbr%C3%BCcke%20bei%20L%C3%BCtisburg%20samt%20Geh-%20und%20Radweg%20entlang%E2%80%A6.md) | Grossratsbeschluss über den Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der Toggenburger Strasse |  | 1994-04-07 | 1994-04-07 |
