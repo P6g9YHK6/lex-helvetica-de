@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [170.340](170.340%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Befugnissen%20der%20Regierung%20auf%20die%20Departemente.md) | Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente |  | 1998-10-27 | 1998-10-27 |
 | [170.360](170.360%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Standeskanzlei.md) | Gebührenverordnung für die Standeskanzlei |  | 1998-07-01 | 1998-07-01 |
 | [170.380](170.380%20Geh%C3%A4lter%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gehälter der Mitglieder der Regierung | GGVR | 1994-09-29 | 1994-09-29 |
 | [170.385](170.385%20Verordnung%20%C3%BCber%20die%20Sparversicherung%20und%20die%20Ruhegeh%C3%A4lter%20f%C3%BCr%20die%20Mitglieder%20der%20Regierung.md) | Verordnung über die Sparversicherung und die Ruhegehälter für die Mitglieder der Regierung |  | 1993-05-26 | 1993-05-26 |
