@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [0.831.109.636.12](0.831.109.636.12%20Verwaltungsvereinbarung%20betreffend%20die%20Durchf%C3%BChrung%20des%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%E2%80%A6%20%281958%29.md) | Verwaltungsvereinbarung vom 28. März/3. Juni 1958 betreffend die Durchführung des zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande unterzeichneten Abkommens über Sozialversicherung |  | 1958-12-01 | 1958-12-01 ([AS 1958 1031](https://fedlex.data.admin.ch/eli/oc/1958/1031_1074_1078)) |
 | [0.831.109.636.2](0.831.109.636.2%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 27. Mai 1970 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande über Soziale Sicherheit (mit Schlussprotokoll) |  | 1971-07-01 | 1971-07-01 ([AS 1971 1036](https://fedlex.data.admin.ch/eli/oc/1971/1036_1038_1037)) |
 | [0.831.109.654.12](0.831.109.654.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Portugal%20%C3%BCber%20Soziale%20Sicherheit%20%281976%29.md) | Verwaltungsvereinbarung vom 24. September 1976 zur Durchführung des Abkommens zwischen der Schweiz und Portugal über Soziale Sicherheit vom 11. September 1975 (mit Anlagen) |  | 1977-03-01 | 1979-07-12 ([AS 1980 215](https://fedlex.data.admin.ch/eli/oc/1980/215_215_215)) |
+| [0.831.109.672.1](0.831.109.672.1%20Briefwechsel%20%C3%BCber%20die%20Soziale%20Sicherheit%20mit%20der%20Republik%20San%20Marino%20%281981%29.md) | Briefwechsel vom 16. Dezember 1981 über die Soziale Sicherheit zwischen der Schweiz und der Republik San Marino |  | 1983-03-01 | 1983-03-01 ([AS 1983 219](https://fedlex.data.admin.ch/eli/oc/1983/219_219_219)) |
 | [0.831.109.714.1](0.831.109.714.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 20. Oktober 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Schweden über Soziale Sicherheit (mit Schlussprotokoll) |  | 1980-03-01 | 1980-03-01 ([AS 1980 223](https://fedlex.data.admin.ch/eli/oc/1980/223_223_223)) |
 | [0.831.109.763.1](0.831.109.763.1%20Abkommen%20mit%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Mai 1969 zwischen der Schweiz und der Republik Türkei über Soziale Sicherheit (mit Schlussprotokoll) |  | 1972-01-01 | 1981-06-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20Soziale%E2%80%A6%20%281970%29.md) | Verwaltungsvereinbarung vom 14. Januar 1970 über die Durchführung des Abkommens zwischen der Schweiz und der Republik Türkei über Soziale Sicherheit vom 1. Mai 1969 (mit Anlagen) |  | 1972-01-01 | 1972-01-01 ([AS 1976 590](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
