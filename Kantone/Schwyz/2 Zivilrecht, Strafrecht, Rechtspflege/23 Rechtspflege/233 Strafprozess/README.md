@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [233.110](233.110%20Verordnung%20%C3%BCber%20den%20Strafprozess%20im%20Kanton%20Schwyz%20%28Strafprozessordnung%29.md) | Verordnung über den Strafprozess im Kanton Schwyz | Strafprozessordnung | 2005-01-01 | 2005-01-01 |
 | [233.111](233.111%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Befugnisse%20der%20gerichtlichen%20Polizei.md) | Reglement über die Organisation und die Befugnisse der gerichtlichen Polizei |  | 1975-01-03 | 1975-01-03 |
 | [233.220](233.220%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung der Gerichtsordnung |  | 1994-06-07 | 1994-06-07 |
 | [233.220.1](233.220.1%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-06-07 | 1994-06-07 |
