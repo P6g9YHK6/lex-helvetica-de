@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [721.1.21](721.1.21%20Beschluss%20%C3%BCber%20den%20Schutz%20von%20Weinbergschnecken.md) | Beschluss über den Schutz von Weinbergschnecken |  | 1996-07-01 | 1998-12-01 ([FR BL/AGS 1998 f 505 / d 512](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10101/pdf_file)) |
 | [721.1.411](721.1.411%20Beschluss%20%C3%BCber%20das%20Pfl%C3%BCcken%20und%20den%20Verkauf%20von%20weissen%20Narzissen.md) | Beschluss über das Pflücken und den Verkauf von weissen Narzissen |  | 1982-05-28 | 1982-05-28 |
 | [721.1.412](721.1.412%20Beschluss%20%C3%BCber%20das%20Pfl%C3%BCcken%20und%20den%20Verkauf%20von%20grossen%20gelben%20Enzianen.md) | Beschluss über das Pflücken und den Verkauf von grossen gelben Enzianen |  | 1982-05-28 | 1982-05-28 |
+| [721.1.53](721.1.53%20Beschluss%20%C3%BCber%20das%20Pilzreservat%20Moosboden%2C%20Gemeinde%20Cerniat%2C%20Staatswald%20H%C3%B6llbach.md) | Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach |  | 2000-01-01 | 2000-01-01 ([FR BL/AGS 1999 f 389 / d 396](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9991/pdf_file)) |
