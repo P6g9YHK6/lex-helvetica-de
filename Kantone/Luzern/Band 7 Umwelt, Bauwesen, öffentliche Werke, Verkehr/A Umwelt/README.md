@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 |---|---|---|---|---|
 | [306](306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md) | Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft |  | 1958-07-15 | 1958-07-15 |
 | [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
+| [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
