@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [641.202](641.202%20Vertrag%20zwischen%20dem%20Bund%20und%20den%20b%C3%BCndnerischen%20Gemeinden%20Samnaun%20und%20Tschlin%20%C3%BCber%20die%20Kompensation%E2%80%A6.md) | Vertrag vom 26. Juni 2002 zwischen dem Bund und den bündnerischen Gemeinden Samnaun und Tschlin über die Kompensation der Mehrwertsteuerausfälle |  | 2001-01-01 | 2001-01-01 ([AS 2002 3113](https://fedlex.data.admin.ch/eli/oc/2002/456)) |
 | [641.203](641.203%20Bundesbeschluss%20%C3%BCber%20die%20Anhebung%20der%20Mehrwertsteuers%C3%A4tze%20f%C3%BCr%20die%20AHV-IV.md) | Bundesbeschluss über die Anhebung der Mehrwertsteuersätze für die AHV/IV |  | 1999-01-01 | 1999-01-01 ([AS 1998 1803](https://fedlex.data.admin.ch/eli/oc/1998/1803_1803_1803)) |
 | [641.203.2](641.203.2%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20%C3%9Cberweisung%20des%20Mehrwertsteuer-Ertragsanteils%E2%80%A6.md) | Verordnung über das Verfahren zur Überweisung des Mehrwertsteuer-Ertragsanteils an den Ausgleichsfonds der AHV |  | 1999-01-01 | 2001-01-01 ([AS 2001 1371](https://fedlex.data.admin.ch/eli/oc/2001/191)) |
+| [641.204](641.204%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Verwendung%20des%20Ertrags%20aus%20der%20Mehrwertsteuer%20ab%20dem%201.%E2%80%A6.md) | Verordnung der Bundesversammlung vom 4. Juni 2004 über die Verwendung des Ertrags aus der Mehrwertsteuer ab dem 1. Januar 2004 |  | 2004-01-01 | 2004-01-01 ([AS 2004 3009](https://fedlex.data.admin.ch/eli/oc/2004/384)) |
