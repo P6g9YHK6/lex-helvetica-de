@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [851.311](851.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonaler%20station%C3%A4rer%20Spitalbehandlung.md) | Ausführungsbestimmungen über die Kostenübernahme bei ausserkantonaler stationärer Spitalbehandlung |  | 1998-10-20 | 1998-10-20 |
 | [851.411](851.411%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Ausführungsbestimmungen zum Bundesgesetz über die Unfallversicherung |  | 1984-01-01 | 1984-01-01 |
 | [851.511](851.511%20Regierungsratsbeschluss%20%C3%BCber%20die%20Abgabe%20von%20Arzneimitteln%20und%20die%20Durchf%C3%BChrung%20von%20Analysen%20durch%E2%80%A6.md) | Regierungsratsbeschluss über die Abgabe von Arzneimitteln und die Durchführung von Analysen durch Apotheken |  | 1994-07-01 | 1994-07-01 |
 | [851.714](851.714%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1982-10-01 | 1982-10-01 |
