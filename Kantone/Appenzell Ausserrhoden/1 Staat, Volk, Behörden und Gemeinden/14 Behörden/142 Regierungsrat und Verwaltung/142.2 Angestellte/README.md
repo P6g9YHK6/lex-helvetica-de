@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [142.231](142.231%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20von%20Appenzell%20Ausserrhoden.md) | Verordnung über die Pensionskasse von Appenzell Ausserrhoden |  | 2000-01-01 | 2000-01-01 |
 | [142.251](142.251%20Verordnung%20%C3%BCber%20Taggelder%20und%20Spesen.md) | Verordnung über Taggelder und Spesen |  | 1990-07-01 | 1990-07-01 |
