@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,14 @@
 |---|---|---|---|---|
 | [211.11](211.11%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28GebV%20OG%29.md) | Verordnung über die Gerichtsgebühren | GebV OG | 1994-03-01 | 1994-03-01 |
 | [211.111](211.111%20Verordnung%20des%20Obergerichts%20betreffend%20Vorladungs-%2C%20Zustellungs-%20und%20Schreibgeb%C3%BChren.md) | Verordnung des Obergerichts betreffend Vorladungs-, Zustellungs- und Schreibgebühren |  | 1993-05-15 | 1993-05-15 |
+| [211.112](211.112%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20das%20Inkasso%E2%80%A6%20%28Inkassoverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über das Inkasso von Gebühren und Kosten durch die Gerichte | Inkassoverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
 | [211.12](211.12%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Zeugen%20und%20Zeuginnen%E2%80%A6.md) | Verordnung der obersten kantonalen Gerichte über die Entschädigung der Zeugen und Zeuginnen, Auskunftspersonen und Sachverständigen | Entschädigungsverordnung der obersten Gerichte | 2002-07-01 | 2002-07-01 |
+| [211.13](211.13%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Verwaltung%20von%20Depositen%2C%20Kautionen%20und%20Effekten.md) | Verordnung des Obergerichts über die Verwaltung von Depositen, Kautionen und Effekten |  | 2003-08-01 | 2003-08-01 |
 | [211.14](211.14%20Verordnung%20des%20Obergerichts%20%C3%BCber%20das%20Rechnungswesen%20der%20Bezirksgerichte%20und%20des%20Obergerichts%20sowie%E2%80%A6.md) | Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso |  | 2003-07-01 | 2003-07-01 |
+| [211.15](211.15%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Information%20%C3%BCber%20Gerichtsverfahren%E2%80%A6.md) | Verordnung der obersten kantonalen Gerichte über die Information über Gerichtsverfahren und die Akteneinsicht bei Gerichten durch Dritte | Akteneinsichtsverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
+| [211.16](211.16%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Archivverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Archivierung von Verfahrensakten | Archivverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
+| [211.21](211.21%20Vollzugsverordnung%20der%20obersten%20kantonalen%20Gerichte%20zum%20Personalgesetz.md) | Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz |  | 2003-08-01 | 2003-08-01 |
+| [211.23](211.23%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Gerichtsauditoren%20und%20Gerichtsauditorinnen.md) | Verordnung der obersten kantonalen Gerichte über die Gerichtsauditoren und Gerichtsauditorinnen |  | 2003-08-01 | 2003-08-01 |
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
 | [211.251](211.251%20Reglement%20der%20Verwaltungskommission%20des%20Obergerichts%20%C3%BCber%20die%20Wahl%20der%20Mitglieder%E2%80%A6.md) | Reglement der Verwaltungskommission des Obergerichts über die Wahl der Mitglieder und Ersatzmitglieder der Personalausschüsse |  | 1980-01-01 | 1980-01-01 |
 | [211.3](211.3%20Verordnung%20%C3%BCber%20die%20Parit%C3%A4tischen%20Schlichtungsbeh%C3%B6rden%20in%20Miet-%20und%20Pachtsachen.md) | Verordnung über die Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen |  | 1990-06-27 | 1990-06-27 |

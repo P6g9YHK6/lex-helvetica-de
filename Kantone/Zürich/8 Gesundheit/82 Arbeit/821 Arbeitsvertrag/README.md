@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [821.11](821.11%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md) | Verordnung über den Vollzug des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen |  | 2003-08-01 | 2003-08-01 |
 | [821.112](821.112%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20des%20Gesamtarbeitsvertrages%E2%80%A6.md) | Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für das Gipsergewerbe der Stadt Zürich |  | 2001-01-01 | 2001-01-01 |
 | [821.112.1](821.112.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20der%20Zusatzvereinbarung%E2%80%A6.md) | Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2001 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich |  | 2001-11-01 | 2001-11-01 |
 | [821.112.2](821.112.2%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20der%20Zusatzvereinbarung%E2%80%A6.md) | Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2002 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und zur Zusatzvereinbarung vom 1. April 2001 |  | 2002-12-01 | 2002-12-01 |
