@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [672.432](672.432%20Regierungsratsbeschluss%20zum%20Grossratsbeschluss%20%C3%BCber%20den%20L%C3%A4rmschutz.md) | Regierungsratsbeschluss zum Grossratsbeschluss über den Lärmschutz |  | 1994-07-01 | 1994-07-01 |
 | [672.53](672.53%20Grossratsbeschluss%20%C3%BCber%20umweltgef%C3%A4hrdende%20Stoffe%20und%20Anlagen.md) | Grossratsbeschluss über umweltgefährdende Stoffe und Anlagen |  | 1999-04-01 | 1999-04-01 |
 | [672.531](672.531%20Regierungsbeschluss%20%C3%BCber%20umweltgef%C3%A4hrdende%20Stoffe%20und%20Anlagen.md) | Regierungsbeschluss über umweltgefährdende Stoffe und Anlagen |  | 1999-04-01 | 1999-04-01 |
+| [672.533](672.533%20Regierungsbeschluss%20%C3%BCber%20Sonder-%20und%20Giftabf%C3%A4lle%20f%C3%BCr%20regionale%20Sammelstellen.md) | Regierungsbeschluss über Sonder- und Giftabfälle für regionale Sammelstellen |  | 2000-01-01 | 2000-01-01 |
 | [672.63](672.63%20Grossratsbeschluss%20%C3%BCber%20regionale%20Sammelstellen%20f%C3%BCr%20Kleinmengen%20von%20Sonder-%20und%20Giftabf%C3%A4llen%20aus%E2%80%A6.md) | Grossratsbeschluss über regionale Sammelstellen für Kleinmengen von Sonder- und Giftabfällen aus Publikumsprodukten des Kleinverkaufs |  | 1996-07-01 | 1996-07-01 |
