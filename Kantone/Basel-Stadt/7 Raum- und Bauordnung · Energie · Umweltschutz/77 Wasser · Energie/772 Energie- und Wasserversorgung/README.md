@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
+| [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 1996-01-01 |
 | [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 1995-01-01 |
