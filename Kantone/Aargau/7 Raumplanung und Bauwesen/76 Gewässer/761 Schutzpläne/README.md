@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [761.100](761.100%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Gew%C3%A4sserschutzgesetz%20%28EG%20GSchG%29.md) | Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz | EG GSchG | 2000-01-01 | 2000-01-01 |
 | [761.520](761.520%20Dekret%20%C3%BCber%20den%20Schutz%20der%20Reuss%20und%20ihrer%20Ufer%20unterhalb%20Bremgarten%20%28Reussuferschutzdekret%2C%20RUD%29.md) | Dekret über den Schutz der Reuss und ihrer Ufer unterhalb Bremgarten | Reussuferschutzdekret, RUD | 2002-05-01 | 2002-05-01 |
+| [761.530](761.530%20Dekret%20%C3%BCber%20den%20Schutz%20des%20M%C3%BCndungsgebietes%20Aare%E2%80%93Reuss%E2%80%93Limmat%20%28Wasserschlossdekret%2C%20WSD%29.md) | Dekret über den Schutz des Mündungsgebietes Aare–Reuss–Limmat | Wasserschlossdekret, WSD | 2003-08-30 | 2003-08-30 ([AG 2013/3-06](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/491/pdf_file)) |
 | [761.560](761.560%20Dekret%20%C3%BCber%20den%20Schutz%20des%20Klingnauer%20Stausees%20und%20seiner%20Umgebung.md) | Dekret über den Schutz des Klingnauer Stausees und seiner Umgebung |  | 1989-07-01 | 1989-07-01 ([AG 2023/07-02](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
 | [761.600](761.600%20Gesetz%20%C3%BCber%20den%20Hochwasserschutz%2C%20die%20Entw%C3%A4sserung%20und%20die%20Bodenverbesserungen%E2%80%A6%20%28Reusstalgesetz%29.md) | Gesetz über den Hochwasserschutz, die Entwässerung und die Bodenverbesserungen im Gebiet der Reussebene | Reusstalgesetz | 1969-12-14 | 1969-12-14 |
