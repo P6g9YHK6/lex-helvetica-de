@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [414.13](414.13%20Studienordnung/) | Studienordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.13%20Studienordnung/414.134.2%20Verordnung%20%C3%BCber%20die%20Nachdiplomausbildung%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md">414.134.2</a> Verordnung vom 13. Dezember 1999 über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne</details> |
 | [414.14](414.14%20Lehrk%C3%B6rper%20und%20Bedienstete/) | Lehrkörper und Bedienstete | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.14%20Lehrk%C3%B6rper%20und%20Bedienstete/414.142.32%20Verordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Habilitationsverordnung%20der%20ETHL%29.md">414.142.32</a> Verordnung vom 13. Dezember 1999 über die Habilitation an der Eidgenössischen Technischen Hochschule Lausanne (Habilitationsverordnung der ETHL)</details> |
 | [414.15](414.15%20Stipendien%2C%20Preise%20und%20andere%20Beitr%C3%A4ge/) | Stipendien, Preise und andere Beiträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.15%20Stipendien%2C%20Preise%20und%20andere%20Beitr%C3%A4ge/414.154%20Verordnung%20%C3%BCber%20die%20Stipendien%20und%20Darlehen%20an%20den%20Eidgen%C3%B6ssischen%E2%80%A6%20%28ETH-Stipendienverordnung%29.md">414.154</a> Verordnung vom 14. September 1995 über die Stipendien und Darlehen an den Eidgenössischen Technischen Hochschulen (ETH-Stipendienverordnung)</details> |
+| [414.16](414.16%20Angegliederte%20Anstalten/) | Angegliederte Anstalten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.16%20Angegliederte%20Anstalten/414.162.1%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%20Anstalt%E2%80%A6%20%28Organisationsverordnung%20EAWAG%29.md">414.162.1</a> Verordnung vom 11. November 1999 über die Organisation der Eidgenössischen Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (Organisationsverordnung EAWAG)</details> |
