@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [131.1](131.1%20Gesetz%20%C3%BCber%20die%20Gesetzessammlung%20und%20das%20Amtsblatt%20%28Publikationsgesetz%29.md) | Gesetz über die Gesetzessammlung und das Amtsblatt | Publikationsgesetz | 2005-03-01 | 2005-03-01 |
 | [131.111](131.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 |
 | [131.112](131.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Anzeigebedingungen%20f%C3%BCr%20das%20Amtsblatt.md) | Ausführungsbestimmungen über die Gebühren und Anzeigebedingungen für das Amtsblatt |  | 2005-01-01 | 2005-01-01 |
 | [131.3](131.3%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28KOST%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Schweizerischen Eidgenossenschaft mit den Kantonen und dem Fürstentum Liechtenstein bezüglich Errichtung und Betrieb einer Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlagen (KOST) |  | 2004-01-20 | 2004-01-20 |
