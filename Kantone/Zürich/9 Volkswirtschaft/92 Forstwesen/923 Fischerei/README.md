@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei.md) | Gesetz über die Fischerei |  | 2005-01-01 | 2005-01-01 |
 | [923.12](923.12%20Verf%C3%BCgung%20%C3%BCber%20die%20Fischerei%20%28Fischereiverf%C3%BCgung%29.md) | Verfügung über die Fischerei | Fischereiverfügung | 1999-01-01 | 1999-01-01 |
 | [923.71](923.71%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md) | Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee |  | 1887-03-11 | 1987-03-11 |
 | [923.72](923.72%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St.Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
