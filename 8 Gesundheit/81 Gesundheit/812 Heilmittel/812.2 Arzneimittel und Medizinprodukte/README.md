@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [812.211](812.211%20Verordnung%20%C3%BCber%20die%20Pharmakop%C3%B6e%20%28Pharmakop%C3%B6everordnung%2C%20PhaV%29.md) | Verordnung vom 17. Oktober 2001 über die Pharmakopöe (Pharmakopöeverordnung, PhaV) | PhaV | 2002-01-01 | 2002-01-01 ([AS 2001 3005](https://fedlex.data.admin.ch/eli/oc/2001/442)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2002-01-01 ([AS 2001 3008](https://fedlex.data.admin.ch/eli/oc/2001/443)) |
 | [812.215.4](812.215.4%20Verordnung%20%C3%BCber%20das%20Personal%20des%20Schweizerischen%20Heilmittelinstituts.md) | Verordnung vom 28. September 2001 über das Personal des Schweizerischen Heilmittelinstituts |  | 2002-01-01 | 2002-01-01 ([AS 2001 3010](https://fedlex.data.admin.ch/eli/oc/2001/444)) |
+| [812.216](812.216%20Organisationsverordnung%20f%C3%BCr%20das%20Schweizerische%20Heilmittelinstitut.md) | Organisationsverordnung vom 28. September 2001 für das Schweizerische Heilmittelinstitut |  | 2002-01-01 | 2002-01-01 ([AS 2001 3025](https://fedlex.data.admin.ch/eli/oc/2001/445)) |
