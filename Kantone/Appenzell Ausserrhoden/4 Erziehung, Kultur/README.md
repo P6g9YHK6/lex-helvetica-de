@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [42](42%20Kultur/) | Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/421%20Dokumentation/">421</a> Dokumentation (2)</details> |
+| [42](42%20Kultur/) | Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/421%20Dokumentation/">421</a> Dokumentation (2)<br>📂 <a href="42%20Kultur/422%20Natur-%20und%20Heimatschutz%2C%20Denkmalpflege/">422</a> Natur- und Heimatschutz, Denkmalpflege (1)</details> |
