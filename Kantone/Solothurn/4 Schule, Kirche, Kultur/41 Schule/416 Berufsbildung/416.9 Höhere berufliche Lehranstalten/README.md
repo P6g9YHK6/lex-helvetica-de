@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [416.932](416.932%20Abkommen%20zwischen%20den%20Kantonen%20Solothurn%20und%20Aargau%20%C3%BCber%20die%20gemeinsame%20F%C3%BChrung%20der%20H%C3%B6heren%E2%80%A6.md) | Abkommen zwischen den Kantonen Solothurn und Aargau über die gemeinsame Führung der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten |  | 1972-10-16 | 1972-10-16 |
 | [416.932.2](416.932.2%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Nachdiplomstudium%20Personalwesen%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Schweizerische Nachdiplomstudium Personalwesen an der Höheren Wirtschafts- und Verwaltungsschule Aargau-Solothurn in Olten |  | 1984-12-06 | 1984-12-06 |
 | [416.932.3](416.932.3%20Schaffung%20einer%20Wirtschaftsinformatik-Schule%20%28WIS%29%20an%20der%20H%C3%B6heren%20Wirtschafts-%20und%20Verwaltungsschule%E2%80%A6.md) | Schaffung einer Wirtschaftsinformatik-Schule (WIS) an der Höheren Wirtschafts- und Verwaltungsschule Aarau-Solothurn in Olten |  | 1989-04-01 | 1989-04-01 |
+| [416.934.1](416.934.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%2C%20die%20Vorpr%C3%BCfung%20und%20die%20Diplompr%C3%BCfung%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20HWV%29.md) | Verordnung über die Aufnahme, die Vorprüfung und die Diplomprüfung an der Höheren Wirtschafts- und Verwaltungsschule (HWV) Olten | Prüfungsverordnung HWV | 1994-06-01 | 1994-06-01 |
 | [416.951](416.951%20Staatsbeitrag%20an%20die%20Schule%20f%C3%BCr%20Sozialarbeit%20in%20Solothurn.md) | Staatsbeitrag an die Schule für Sozialarbeit in Solothurn |  | 1975-05-07 | 1975-05-07 |
 | [416.961](416.961%20Gesetz%20%C3%BCber%20die%20Beteiligung%20an%20der%20interkantonalen%20Tr%C3%A4gerschaft%20des%20Heilp%C3%A4dagogischen%20Seminars%E2%80%A6.md) | Gesetz über die Beteiligung an der interkantonalen Trägerschaft des Heilpädagogischen Seminars Zürich |  | 1985-09-26 | 1985-09-26 |
