@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.274.183.721](0.274.183.721%20%C3%9Cbereinkunft%20mit%20Griechenland%20%C3%BCber%20die%20Regelung%20der%20Rechtshilfe%20in%20Zivil-%20und%20Handelssachen%20%281934%29.md) | Übereinkunft vom 30. März 1934 zwischen der Schweiz und Griechenland über die Regelung der Rechtshilfe in Zivil- und Handelssachen |  | 1938-01-27 | 1938-01-27 ([AS 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
 | [0.274.184.721](0.274.184.721%20vom%2019.%20Mai-21.%20September%201965%20mit%20Kenia%20betreffend%20die%20Weitergeltung%E2%80%A6%20%281965%29.md) | vom 19. Mai/21. September 1965 zwischen der Schweiz und Kenia betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Kenia |  | 1965-09-21 | 1965-09-21 ([AS 1966 932](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
 | [0.274.185.671](0.274.185.671%20Notenaustausch%20mit%20Monaco%20%C3%BCber%20die%20Regelung%20der%20Fragen%20bez%C3%BCglich%20der%20Notifikation%20gerichtlicher%E2%80%A6%20%281961%29.md) | Notenaustausch vom 24. August/28. September 1961 zwischen der Schweiz und Monaco über die Regelung der Fragen bezüglich der Notifikation gerichtlicher und aussergerichtlicher Urkunden in Zivil- und Handelssachen |  | 1961-09-28 | 1961-09-28 ([AS 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
+| [0.274.185.791](0.274.185.791%20Notenaustausch-10.%20Januar%201979%20betreffend%20die%20Anwendung%20mit%20der%20Republik%20Nauru%20des%20Abkommens%E2%80%A6%20%281979%29.md) | Notenaustausch vom 23. August 1978/10. Januar 1979 betreffend die Anwendung zwischen der Schweiz und der Republik Nauru des Abkommens vom 3. Dezember 1937 zwischen der Schweiz und Grossbritannien über Zivilprozessrecht |  | 1968-01-31 | 1968-01-31 ([AS 1979 294](https://fedlex.data.admin.ch/eli/oc/1979/294_294_294)) |
 | [0.274.186.181](0.274.186.181%20Notenwechsel%20mit%20Uganda%20betreffend%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Abkommens%E2%80%A6%20%281965%29.md) | Notenwechsel vom 24. März/26. Mai 1965 zwischen der Schweiz und Uganda betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Uganda |  | 1965-01-01 | 1965-01-01 ([AS 1965 716](https://fedlex.data.admin.ch/eli/oc/1965/716_720_718)) |
 | [0.274.186.231](0.274.186.231%20Briefwechsel%20mit%20Pakistan%20%C3%BCber%20die%20Rechtshilfe%20in%20Zivilsachen%20%281960%29.md) | Briefwechsel vom 12. Mai/7. Juli 1960 zwischen der Schweiz und Pakistan über die Rechtshilfe in Zivilsachen |  | 1959-09-01 | 1959-09-01 ([AS 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
 | [0.274.186.491](0.274.186.491%20Notenaustausch%20mit%20Polen%20%C3%BCber%20die%20Anwendung%20der%20Haager%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281928%29.md) | Notenaustausch vom 15. März/18. August 1928 zwischen der Schweiz und Polen über die Anwendung der Haager Übereinkunft betreffend Zivilprozessrecht |  | 1928-08-18 | 1928-08-18 ([AS 44 726](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
