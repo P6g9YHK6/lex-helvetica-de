@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [930.1](930.1%20Spitaldekret.md) | Spitaldekret |  | 2002-04-01 | 2002-04-01 |
 | [930.131](930.131%20Vertrag%20f%C3%BCr%20halbprivatversicherte%20Patientinnen%20und%20Patienten.md) | Vertrag für halbprivatversicherte Patientinnen und Patienten |  | 1998-01-01 | 1998-01-01 |
 | [930.134](930.134%20Vertrag%20f%C3%BCr%20die%20Physio-%20und%20Ergotherapie%2C%20Logop%C3%A4die%20und%20Ern%C3%A4hrungsberatung.md) | Vertrag für die Physio- und Ergotherapie, Logopädie und Ernährungsberatung |  | 2002-01-01 | 2002-01-01 |
 | [930.15](930.15%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patienten%20in%20den%20kantonalen%E2%80%A6%20%28Patientenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Patienten in den kantonalen Krankenanstalten | Patientenverordnung | 1998-10-01 | 1998-10-01 |
