@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [841.1](841.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Jagd%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Einführungsgesetz zur Bundesgesetzgebung über Jagd und Vogelschutz | Jagdgesetz | 1972-04-30 | 1972-04-30 |
+| [841.11](841.11%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Jagdverordnung%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonale Jagdverordnung | 2000-10-01 | 2000-10-01 |
 | [841.111](841.111%20Dienstreglement%20f%C3%BCr%20die%20Wildh%C3%BCter.md) | Dienstreglement für die Wildhüter vom 2. November 1964 |  | 1964-11-02 | 1964-11-02 |
 | [841.112](841.112%20Reglement%20%C3%BCber%20den%20Jagdlehrgang%20und%20die%20Jagdpr%C3%BCfung.md) | Reglement über den Jagdlehrgang und die Jagdprüfung |  | 1993-06-21 | 1993-06-21 |
 | [841.113](841.113%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20Jagdwaffen.md) | Reglement über die Kontrolle der Jagdwaffen |  | 1993-04-05 | 1993-04-05 |

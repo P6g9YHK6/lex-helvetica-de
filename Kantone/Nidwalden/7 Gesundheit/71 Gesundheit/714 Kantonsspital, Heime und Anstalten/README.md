@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [714.121](714.121%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20und%20Taxen%20des%20Kantonsspitals%20%28Spitaltaxverordnung%29.md) | Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals | Spitaltaxverordnung | 1995-01-01 | 1995-01-01 |
+| [714.122](714.122%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20selbstzahlende%20station%C3%A4re%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für selbstzahlende stationäre und ambulante Patientinnen und Patienten |  | 2000-10-01 | 2000-10-01 |
 | [714.123](714.123%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Patientinnen%20und%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für Patientinnen und Patienten der Privatabteilung |  | 1997-11-01 | 1997-11-01 |
 | [714.127](714.127%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20des%20Kantonsspitals%20Nidwalden%20betreffend%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif des Kantonsspitals Nidwalden betreffend Patienten der Allgemeinen Abteilung, für welche die Gemeinden Kostengutsprache leisten |  | 1992-01-01 | 1992-01-01 |
 | [714.13](714.13%20Verordnung%20%C3%BCber%20die%20Fonds%20des%20Kantonsspitals.md) | Verordnung über die Fonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
