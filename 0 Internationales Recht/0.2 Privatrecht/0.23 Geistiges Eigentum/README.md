@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.232](0.232%20Gewerblicher%20Rechtsschutz/) | Gewerblicher Rechtsschutz | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.232%20Gewerblicher%20Rechtsschutz/0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/">0.232.1</a> Herkunftsbezeichnungen, Marken, Muster, Modelle, Erfindungspatente, Schutz von Pflanzenzüchtungen (17)</details> |
+| [0.232](0.232%20Gewerblicher%20Rechtsschutz/) | Gewerblicher Rechtsschutz | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.232%20Gewerblicher%20Rechtsschutz/0.232.1%20Herkunftsbezeichnungen%2C%20Marken%2C%20Muster%2C%20Modelle%E2%80%A6/">0.232.1</a> Herkunftsbezeichnungen, Marken, Muster, Modelle, Erfindungspatente, Schutz von Pflanzenzüchtungen (18)</details> |
