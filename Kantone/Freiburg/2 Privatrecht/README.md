@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (2)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (2)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (5)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (2)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (2)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (6)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/">222</a> Die einzelnen Vertragsverhältnisse (3)</details> |
 | [26](26%20Notariat/) | Notariat - Beglaubigungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Notariat/261%20Notariat/">261</a> Notariat (4)</details> |
 | [27](27%20Zivilprozess/) | Zivilprozess | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="27%20Zivilprozess/270.3%20Gesetz%20betreffend%20den%20Ablauf%20von%20Fristen.md">270.3</a> Gesetz betreffend den Ablauf von Fristen<br>📄 <a href="27%20Zivilprozess/276.1%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md">276.1</a> Konkordat über die Vollstreckung von Zivilurteilen<br>📄 <a href="27%20Zivilprozess/279.1%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md">279.1</a> Konkordat über die Schiedsgerichtsbarkeit</details> |
