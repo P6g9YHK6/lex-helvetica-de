@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IX E/2/4"
 title: "Verordnung für die forstliche Planung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-E.2.4"
-version_date: "2006-05-07"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "1999-05-18"
 in_force_since: "2000-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung für die forstliche Planung
 
-Vom 18.05.1999 (Stand 07.05.2006)
+Vom 18.05.1999 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -37,9 +37,9 @@ verordnet:
 
 <sup>1</sup> Die in diesen Vorschriften genannten Funktionen beziehen sich stets auf beide Geschlechter.
 
-### Art. 3 Zuständigkeiten der Abteilung Wald <a id="art-3"></a>
+### Art. 3 Zuständigkeiten der Abteilung Wald und Natur <a id="art-3"></a>
 
-<sup>1</sup> Die Abteilung Wald ist gemäss den Artikeln 18 und 19 EG WaG und der Vollzugsverordnung zuständig für die Erarbeitung der forstlichen Planung.
+<sup>1</sup> Die Abteilung Wald und Natur (Abteilung) ist gemäss den Artikeln 18 und 19 EG WaG und der Vollzugsverordnung zuständig für die Erarbeitung der forstlichen Planung.
 
 <sup>2</sup> Sie erlässt die technischen Ausführungsvorschriften und Anleitungen und ist zuständig für die Organisation, die Zusammenarbeit mit den Revierförstern und den Waldeigentümern sowie für die Übertragung von Aufträgen für Grundlagenbeschaffungen an ausgewiesene Fachleute. Allfällige Auftragserteilungen für die Ausarbeitung von forstlichen Betriebsplänen erfolgen in Absprache mit den jeweiligen Waldeigentümern.
 
@@ -88,7 +88,7 @@ verordnet:
 
 #### Art. 10 Weitere Erhebungen und Sachplanungen <a id="art-10"></a>
 
-<sup>1</sup> Weitere Erhebungen, wie die Erfassung des Ausmasses von Waldschäden nach Naturereignissen oder nach gravierender Verminderung der Waldvitalität, können auf Veranlassung des Departements durch die Abteilung Wald durchgeführt oder in Auftrag gegeben werden.
+<sup>1</sup> Weitere Erhebungen, wie die Erfassung des Ausmasses von Waldschäden nach Naturereignissen oder nach gravierender Verminderung der Waldvitalität, können auf Veranlassung des Departements durch die Abteilung durchgeführt oder in Auftrag gegeben werden.
 
 <sup>2</sup> Aufgrund von besonderen Zielsetzungen können weitere Sachplanungen erstellt werden.
 
@@ -96,7 +96,7 @@ verordnet:
 
 #### Art. 11 Grundlagenpläne <a id="art-11"></a>
 
-<sup>1</sup> Die Grundlagenpläne werden auf Veranlassung der Abteilung Wald erstellt und ergänzt; sie enthalten die für die Planung notwendigen Gegebenheiten über Waldfläche, Waldverhältnisse, Waldeigentum, Servitute, Standortsverhältnisse, Naturereignisse, Geschichtliches und forstliche Projekte.
+<sup>1</sup> Die Grundlagenpläne werden auf Veranlassung der Abteilung erstellt und ergänzt; sie enthalten die für die Planung notwendigen Gegebenheiten über Waldfläche, Waldverhältnisse, Waldeigentum, Servitute, Standortsverhältnisse, Naturereignisse, Geschichtliches und forstliche Projekte.
 
 #### Art. 12 Forstliche Betriebsplanung <a id="art-12"></a>
 
@@ -140,13 +140,13 @@ verordnet:
 
 #### Art. 17 Kantonaler Waldplan <a id="art-17"></a>
 
-<sup>1</sup> Die Abteilung Wald erstellt einen Auflage-Entwurf des kantonalen Waldplanes.
+<sup>1</sup> Die Abteilung erstellt einen Auflage-Entwurf des kantonalen Waldplanes.
 
 <sup>2</sup> Der Regierungsrat nimmt vom Auflage-Entwurf Kenntnis und eröffnet das Mitwirkungsverfahren gemäss Artikel 18 Absatz 1 EG WaG. Während 60 Tagen wird der kantonale Waldplan öffentlich aufgelegt.
 
-<sup>3</sup> Während der Planauflage kann jedermann Einwände und Anregungen zum kantonalen Waldplan in schriftlicher Form der Abteilung Wald einreichen.
+<sup>3</sup> Während der Planauflage kann jedermann Einwände und Anregungen zum kantonalen Waldplan in schriftlicher Form der Abteilung einreichen.
 
-<sup>4</sup> Die Abteilung Wald prüft die Eingaben zum Auflage-Entwurf, beantwortet sie in geeigneter Form und bereinigt den kantonalen Waldplan. Dabei werden Waldeigentümer, die von einer wesentlichen Änderung gegenüber dem Auflage-Entwurf betroffen sind, angehört.
+<sup>4</sup> Die Abteilung prüft die Eingaben zum Auflage-Entwurf, beantwortet sie in geeigneter Form und bereinigt den kantonalen Waldplan. Dabei werden Waldeigentümer, die von einer wesentlichen Änderung gegenüber dem Auflage-Entwurf betroffen sind, angehört.
 
 <sup>5</sup> Der Regierungsrat genehmigt den kantonalen Waldplan gemäss Artikel 18 Absatz 2 EG WaG. Der Entscheid wird im Amtsblatt veröffentlicht.
 
@@ -156,13 +156,13 @@ verordnet:
 
 <sup>1</sup> Die Überprüfung und Anpassung des kantonalen Waldplanes soll jeweils vor der Überprüfung des kantonalen Richtplanes erfolgen. Aufgrund veränderter Verhältnisse können für Teilgebiete nach Bedarf Zwischenrevisionen vorgenommen werden. Das Verfahren richtet sich nach Artikel 17.
 
-<sup>2</sup> Die Sachplanungen werden nach Bedarf durch die Abteilung Wald den veränderten Verhältnissen angepasst.
+<sup>2</sup> Die Sachplanungen werden nach Bedarf durch die Abteilung den veränderten Verhältnissen angepasst.
 
 ### 4.2. Betriebliche forstliche Planung
 
 #### Art. 19 Forstlicher Betriebsplan <a id="art-19"></a>
 
-<sup>1</sup> Die Abteilung Wald unterbreitet den planungspflichtigen Waldeigentümern das Programm und den Kostenvoranschlag für die Ausarbeitung der forstlichen Betriebsplanung zur Genehmigung.
+<sup>1</sup> Die Abteilung unterbreitet den planungspflichtigen Waldeigentümern das Programm und den Kostenvoranschlag für die Ausarbeitung der forstlichen Betriebsplanung zur Genehmigung.
 
 <sup>2</sup> Die Planungsarbeiten werden unter Mitwirkung der Revierförster und der Waldeigentümer durchgeführt.
 
@@ -214,7 +214,7 @@ verordnet:
 
 <sup>2</sup> Folgende Kosten für die forstliche Planung werden vom Kanton getragen:
 
-- a. die Arbeiten der Abteilung Wald oder beauftragter Dritter für die Ausarbeitung und Nachführung des kantonalen Waldplanes und der Sachplanungen;
+- a. die Arbeiten der Abteilung oder beauftragter Dritter für die Ausarbeitung und Nachführung des kantonalen Waldplanes und der Sachplanungen;
 - b. die Grundlagenbeschaffung für die überbetriebliche forstliche Planung;
 - c. die Arbeiten für die Grundlagenpläne;
 - d. die Hälfte der Kosten des Waldinventars.
@@ -226,7 +226,7 @@ verordnet:
 - a. die Erstellung der Betriebsplanung;
 - b. anteilsmässig die Hälfte der Kosten des Waldinventars.
 
-<sup>5</sup> Die Abteilung Wald erstellt die Kosten- und Beitragsabrechnungen.
+<sup>5</sup> Die Abteilung erstellt die Kosten- und Beitragsabrechnungen.
 
 ### Art. 26 Beiträge <a id="art-26"></a>
 
