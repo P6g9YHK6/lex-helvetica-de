@@ -1,0 +1,91 @@
+---
+canton: "LU"
+nr: "670"
+title: "Gesetz betreffend das Berg-Regal"
+link: "https://srl.lu.ch/app/de/texts_of_law/670"
+version_date: "2002-01-01"
+type: "Gesetz"
+adopted: "2013-05-06"
+in_force_since: "2002-01-01"
+source_format: "pdf"
+---
+
+Gesetz betreffend das Berg-Regal
+
+\* vom 6. März 1918
+
+Der Grosse Rat des Kantons Luzern,
+
+<sup>1</sup> und Artikel 52 des Schlusstitels gestützt auf die Artikel 5 und 664 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 dieses Gesetzes,
+
+<sup>2</sup>
+
+<sup>3</sup> und das Gutachten einer Kommission, auf den Vorschlag des Regierungsrates
+
+beschliesst:
+
+§ 1
+
+Dem Kanton steht als nutzbares Recht (Regal) die Verfügung zu über die Vorkommen von
+
+<sup>1</sup>
+
+a.    Metallen, Erzen, Kohle, Erdöl, Erdgas und andern festen, halbfesten, flüssigen oder gasförmigen Kohlenwasserstoffen,
+
+b.   Leuchtstoffen wie Schwefel,
+
+c.    Mineralien für die Erzeugung von Kernenergie, Das Bergwerk muss entsprechend den Vorschriften angelegt und betrieben werden, die in der Verleihungsurkunde aufgestellt worden sind.
+
+Der Regierungsrat ist berechtigt, die Verleihung zu entziehen, wenn der Inhaber des Bergwerkes diesen
+
+<sup>2</sup>
+
+Vorschriften zuwiderhandelt.
+
+Über den Betrieb und die bergwerkspolizeilichen Vorschriften erlässt der Regierungsrat eine Verordnung,
+
+<sup>3</sup>
+
+die vom Grossen Rat zu genehmigen ist.
+
+§ 6
+
+Falls der Kanton selbst schürft oder die Ausbeutung betreibt, ist er berechtigt, zu diesem Zweck auf dem
+
+<sup>1</sup>
+
+Enteignungsweg die erforderliche Abtretung von Grund und Boden zu verlangen. Über die Einräumung von Wegrechten entscheidet der Zivilrichter.
+
+<sup>5</sup>
+
+Bestehende Bergwerke ist der Staat berechtigt zu erwerben gemäss den in der Verleihungsurkunde
+
+<sup>2</sup>
+
+aufgestellten Bedingungen.
+
+§ 7
+
+Der Grundeigentümer, auf dessen Boden geschürft oder ein Bergwerk angebracht wird, hat Anspruch auf Ersatz des Schadens, der Finder auf Entschädigung für seine Bemühungen. Die Sekretäre: Xaver Brunner, Jos. Eberli * G X 188
+
+SR 210
+
+<sup>2</sup> Fassung des Ingresses gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+<sup>3</sup> GR 1917 148
+
+<sup>4</sup> Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+<sup>5</sup> Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+<sup>6</sup> Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+<sup>7</sup> Dieses Gesetz wurde am 8. März 1918 im Kantonsblatt veröffentlicht (K 1918 389). Die Referendumsfrist lief am 17. April 1918 unbenützt ab (K 1918 653). Tabelle der Änderungen des Gesetzes betreffend das Berg-Regal vom 6. März 1918 (G X 188)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Einführungs- | 20. 11. 00 | K 2000 2916 | G 2001 1 | Ingress; §§ 1, 6, 8 | geändert |
+
+gesetz zum Schweizerischen Zivilgesetzbuch
