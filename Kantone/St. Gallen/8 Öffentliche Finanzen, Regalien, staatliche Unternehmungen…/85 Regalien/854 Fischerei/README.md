@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [854.1](854.1%20Gesetz%20%C3%BCber%20das%20Fischereiregal%20%28Fischereigesetz%29.md) | Gesetz über das Fischereiregal | Fischereigesetz | 1927-06-13 | 1927-06-13 |
+| [854.11](854.11%20Fischereiverordnung%20%28FV%29.md) | Fischereiverordnung | FV | 2002-01-01 | 2002-01-01 |
 | [854.111](854.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Dauer%20der%20Fischereipachten.md) | Regierungsratsbeschluss über die Dauer der Fischereipachten |  | 1993-07-01 | 1993-07-01 |
 | [854.311](854.311%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St.Gallen über die Fischerei in den Grenzgewässern |  | 1995-09-26 | 1995-09-26 |
 | [854.331](854.331%20Fischereiverordnung%20f%C3%BCr%20den%20st.gallischen%20Rhein.md) | Fischereiverordnung für den st.gallischen Rhein |  | 2000-01-01 | 2000-01-01 |
