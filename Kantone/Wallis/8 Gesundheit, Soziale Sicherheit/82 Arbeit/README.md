@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [822.103](822.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20des%20Arbeitsgerichtes%20und%20der%20Kantonalen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung |  | 1997-01-01 | 1997-01-01 |
 | [822.106](822.106%20Reglement%20%C3%BCber%20die%20Verleihung%20des%20Berufsausweises%20f%C3%BCr%20Baumaschinenf%C3%BChrer%20%28RBB%29.md) | Reglement über die Verleihung des Berufsausweises für Baumaschinenführer | RBB | 2001-10-01 | 2001-10-01 |
 | [822.15](822.15%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20in%20die%20Schweiz%20entsandten%20Arbeitnehmerinnen%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer |  | 2003-06-01 | 2003-06-01 |
+| [822.151](822.151%20Reglement%20%C3%BCber%20die%20kantonale%20tripartite%20Kommission.md) | Reglement über die kantonale tripartite Kommission |  | 2004-05-01 | 2004-05-01 |
 | [822.2](822.2%20Gesetz%20%C3%BCber%20die%20Ruhe%20an%20Sonn-%20und%20Feiertagen.md) | Gesetz über die Ruhe an Sonn- und Feiertagen |  | 1996-05-01 | 1996-05-01 |
 | [822.20](822.20%20Gesetz%20betreffend%20die%20Laden%C3%B6ffnung.md) | Gesetz betreffend die Ladenöffnung |  | 2002-11-01 | 2002-11-01 |
 | [822.200](822.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetze%20%C3%BCber%20die%20Sonn-%20und%20Feiertagsruhe.md) | Ausführungsreglement zum Gesetze über die Sonn- und Feiertagsruhe |  | 1966-12-02 | 1966-12-02 |
