@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [941](941%20Geld/) | Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="941%20Geld/941.1%20Geld/">941.1</a> Geld (4)<br>📂 <a href="941%20Geld/941.2%20Mass%20und%20Gewicht/">941.2</a> Mass und Gewicht (2)<br>📂 <a href="941%20Geld/941.3%20Edelmetalle/">941.3</a> Edelmetalle (1)<br>📂 <a href="941%20Geld/941.4%20Sprengstoffe/">941.4</a> Sprengstoffe (2)</details> |
 | [942](942%20Preise/) | Preise | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="942%20Preise/942.2%20Preise%20und%20Gewinne/">942.2</a> Preise und Gewinne (1)</details> |
 | [944](944%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumentenschutz/944.0%20Bundesgesetz%20%C3%BCber%20die%20Information%20der%20Konsumentinnen%E2%80%A6%20%28Konsumenteninformationsgesetz%2C%20KIG%29.md">944.0</a> Bundesgesetz vom 5. Oktober 1990 über die Information der Konsumentinnen und Konsumenten (Konsumenteninformationsgesetz, KIG)<br>📄 <a href="944%20Konsumentenschutz/944.3%20Bundesgesetz%20%C3%BCber%20Pauschalreisen.md">944.3</a> Bundesgesetz vom 18. Juni 1993 über Pauschalreisen</details> |
-| [946](946%20Aussenhandel/) | Aussenhandel | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="946%20Aussenhandel/946.1%20F%C3%B6rderung/">946.1</a> Förderung (4)<br>📂 <a href="946%20Aussenhandel/946.2%20Ein-%20und%20Ausfuhr/">946.2</a> Ein- und Ausfuhr (12)<br>📂 <a href="946%20Aussenhandel/946.5%20Nichttarif%C3%A4re%20Handelshemmnisse/">946.5</a> Nichttarifäre Handelshemmnisse (1)</details> |
+| [946](946%20Aussenhandel/) | Aussenhandel | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="946%20Aussenhandel/946.1%20F%C3%B6rderung/">946.1</a> Förderung (4)<br>📂 <a href="946%20Aussenhandel/946.2%20Ein-%20und%20Ausfuhr/">946.2</a> Ein- und Ausfuhr (12)<br>📂 <a href="946%20Aussenhandel/946.5%20Nichttarif%C3%A4re%20Handelshemmnisse/">946.5</a> Nichttarifäre Handelshemmnisse (2)</details> |
