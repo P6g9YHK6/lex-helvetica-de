@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [527.2](527.2%20Verordnung%20%C3%BCber%20die%20Fischerei%20%28Fischereiverordnung%29.md) | Verordnung über die Fischerei | Fischereiverordnung | 1998-08-01 | 1998-08-01 |
 | [527.3](527.3%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.%20Gallen%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St. Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern |  | 1981-03-11 | 1981-03-11 |
 | [527.4](527.4%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern.md) | Vereinbarung über die Fischerei in den Grenzgewässern |  | 1981-01-01 | 1981-01-01 |
