@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [62](62%20Strassen/) | Strassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Strassen/622%20Kantons-%2C%20Gemeinde-%20und%20Privatstrassen/">622</a> Kantons-, Gemeinde- und Privatstrassen (1)</details> |
 | [63](63%20Wasserrecht/) | Wasserrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Wasserrecht/632%20Gew%C3%A4ssernutzung/">632</a> Gewässernutzung (4)</details> |
-| [64](64%20Energie/) | Energie | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Energie/642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/">642</a> Kantonales Elekrizitätswerk Nidwalden (3)</details> |
+| [64](64%20Energie/) | Energie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Energie/642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/">642</a> Kantonales Elekrizitätswerk Nidwalden (4)</details> |
 | [65](65%20Verkehr/) | Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="65%20Verkehr/651%20Strassenverkehr/">651</a> Strassenverkehr (3)<br>📂 <a href="65%20Verkehr/653%20Luftseilbahnen%20und%20Skilifte/">653</a> Luftseilbahnen und Skilifte (5)</details> |
