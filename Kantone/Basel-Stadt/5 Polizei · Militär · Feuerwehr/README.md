@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [51](51%20Polizei/) | Polizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Polizei/510%20Polizei/">510</a> Polizei (1)</details> |
+| [56](56%20Gewerbepolizei%20%C2%B7%20Waffen%20und%20Munition/) | Gewerbepolizei · Waffen und Munition | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="56%20Gewerbepolizei%20%C2%B7%20Waffen%20und%20Munition/562%20Handel%20%C2%B7%20M%C3%A4rkte%20%C2%B7%20Schaustellungen/">562</a> Handel · Märkte · Schaustellungen (1)</details> |
