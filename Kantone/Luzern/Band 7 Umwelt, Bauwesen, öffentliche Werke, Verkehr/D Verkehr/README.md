@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [III](III%20Bahnen/) | Bahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Bahnen/785%20Vertrag%20zwischen%20der%20schweizerischen%20Eidgenossenschaft%2C%20einerseits%2C%20und%201.%20dem%20Regierungsrate%E2%80%A6.md">785</a> Vertrag zwischen der schweizerischen Eidgenossenschaft, einerseits, und 1. dem Regierungsrate des Kantons Luzern, 2. dem Regierungsrate des Kantons Aargau, andererseits, betreffend die Benützung der Seetalstrasse durch die Bahn</details> |
+| [V](V%20Luftfahrt/) | Luftfahrt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20Luftfahrt/798%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Beh%C3%B6rden%20beim%20Vollzug%20des%20Bundesgesetzes%E2%80%A6.md">798</a> Verordnung über die Bezeichnung der zuständigen Behörden beim Vollzug des Bundesgesetzes über die Luftfahrt vom 21. Dezember 1948 und der eidgenössischen Vollziehungsverordnung vom 5. Juni 1950</details> |
