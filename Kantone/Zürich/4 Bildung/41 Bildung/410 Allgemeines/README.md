@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [410.3](410.3%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Schulkoordination |  | 1971-06-06 | 1971-06-06 |
 | [410.4](410.4%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Zürich zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1997-04-01 | 1997-04-01 |
 | [410.411](410.411%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20f%C3%BCr%20Maturit%C3%A4tsschulen.md) | Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen |  | 1998-08-01 | 1998-08-01 |
+| [410.412](410.412%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
 | [410.441](410.441%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20in%20bildender%20Kunst.md) | Reglement für die Anerkennung der Diplome in bildender Kunst |  | 1997-01-01 | 1997-01-01 |
 | [410.442](410.442%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20h%C3%B6here%20Ausbildung%20in%20Musik.md) | Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik |  | 1997-09-01 | 1997-09-01 |
 | [410.443](410.443%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
