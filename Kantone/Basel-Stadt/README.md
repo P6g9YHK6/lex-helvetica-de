@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -11,5 +11,5 @@
 | [1](1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/) | Staatsrechtliche Grundlagen · Organisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/13%20Politische%20Rechte%20und%20Pflichten/">13</a> Politische Rechte und Pflichten (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (1)</details> |
 | [2](2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/) | Zivilrecht · Strafrecht · Rechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/23%20Vollstreckung%20%C2%B7%20Schuldbetreibung%20und%20Konkurs%20%C2%B7%20Gant/">23</a> Vollstreckung · Schuldbetreibung und Konkurs · Gant (2)</details> |
 | [7](7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (1)</details> |
-| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (1)</details> |
+| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (2)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (1)</details> |
