@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [172.222](172.222%20Versicherungskassen/) | Versicherungskassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.222%20Versicherungskassen/172.222.1%20Verordnung%20%C3%BCber%20die%20Pensionskasse%20des%20Bundes%20%28PKB-Statuten%29.md">172.222.1</a> Verordnung vom 24. August 1994 über die Pensionskasse des Bundes (PKB-Statuten)</details> |
 
 ## Erlasse
 
