@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (2)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (4)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (9)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/210%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Schweizerischen%E2%80%A6/">210</a> Allgemeine Ausführungsbestimmungen zum Schweizerischen Zivilgesetzbuch (2)<br>📂 <a href="21%20Zivilrecht/211%20Personenrecht/">211</a> Personenrecht (3)<br>📂 <a href="21%20Zivilrecht/212%20Familienrecht/">212</a> Familienrecht (4)<br>📂 <a href="21%20Zivilrecht/214%20Sachenrecht/">214</a> Sachenrecht (9)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/220%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Obligationenrecht/">220</a> Allgemeine Ausführungsbestimmungen zum Obligationenrecht (2)<br>📂 <a href="22%20Obligationenrecht/222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/">222</a> Die einzelnen Vertragsverhältnisse (8)</details> |
 | [26](26%20Notariat/) | Notariat - Beglaubigungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Notariat/261%20Notariat/">261</a> Notariat (4)</details> |
 | [27](27%20Zivilprozess/) | Zivilprozess | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="27%20Zivilprozess/270.1%20Zivilprozessordnung.md">270.1</a> Zivilprozessordnung<br>📄 <a href="27%20Zivilprozess/270.3%20Gesetz%20betreffend%20den%20Ablauf%20von%20Fristen.md">270.3</a> Gesetz betreffend den Ablauf von Fristen<br>📄 <a href="27%20Zivilprozess/274.1%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md">274.1</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen<br>📄 <a href="27%20Zivilprozess/276.1%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md">276.1</a> Konkordat über die Vollstreckung von Zivilurteilen<br>📄 <a href="27%20Zivilprozess/279.1%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md">279.1</a> Konkordat über die Schiedsgerichtsbarkeit<br>📄 <a href="27%20Zivilprozess/279.2%20Gesetz%20zur%20%C3%84nderung%20der%20Zivilprozessordnung%20%28Anwendung%20des%20Konkordates%E2%80%A6.md">279.2</a> Gesetz zur Änderung der Zivilprozessordnung vom 28. April 1953 (Anwendung des Konkordates über die Schiedsgerichtsbarkeit)</details> |
