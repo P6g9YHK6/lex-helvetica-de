@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -20,3 +20,4 @@
 | [172.221.104.1](172.221.104.1%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20von%20Generalsekret%C3%A4ren%20und%20Informationschefs%20der%20Departemente.md) | Verordnung vom 30. Januar 1991 über das Dienstverhältnis von Generalsekretären und Informationschefs der Departemente |  | 1991-02-01 | 1999-01-01 ([AS 1999 744](https://fedlex.data.admin.ch/eli/oc/1999/112)) |
 | [172.221.104.2](172.221.104.2%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20pers%C3%B6nlichen%20Mitarbeiter%20der%20Departementsvorsteher.md) | Verordnung vom 25. Februar 1980 über das Dienstverhältnis der persönlichen Mitarbeiter der Departementsvorsteher |  | 1981-03-15 | 1999-02-01 ([AS 1999 1408](https://fedlex.data.admin.ch/eli/oc/1999/207)) |
 | [172.221.104.4](172.221.104.4%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20Personal%20bei%20friedenserhaltenden%20Aktionen%20und%20Guten%20Diensten.md) | Verordnung vom 24. April 1996 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten |  | 1996-05-01 | 1999-09-01 ([AS 1999 2449](https://fedlex.data.admin.ch/eli/oc/1999/374)) |
+| [172.221.105](172.221.105%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Beamten%20in%20der%20%C3%9Cberklasse.md) | Verordnung vom 18. Dezember 1996 über die Besoldung der Beamten in der Überklasse |  | 1997-01-01 | 2000-01-01 ([AS 2000 267](https://fedlex.data.admin.ch/eli/oc/2000/50)) |
