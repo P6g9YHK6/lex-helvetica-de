@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.72](0.748.127.191.72%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Belgien%20%281960%29.md) | Abkommen vom 24. März 1960 über Luftverkehrslinien zwischen der Schweiz und Belgien |  | 1961-11-27 | 1961-11-27 ([AS 1961 1067](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.192.18](0.748.127.192.18%20Abkommen%20mit%20der%20Republik%20Burundi%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 10. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Burundi über den regelmässigen Luftverkehr |  | 1975-05-29 | 1975-05-29 ([AS 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
+| [0.748.127.192.36](0.748.127.192.36%20Abkommen%20mit%20der%20Zentralafrikanischen%20Republik%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281973%29.md) | Abkommen vom 9. März 1973 zwischen der Schweizerischen Eidgenossenschaft und der Zentralafrikanischen Republik über den regelmässigen Luftverkehr |  | 1976-07-20 | 1976-07-20 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.192.63](0.748.127.192.63%20Abkommen%20mit%20der%20Republik%20Kolumbien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281971%29.md) | Abkommen vom 29. November 1971 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien über den regelmässigen Luftverkehr |  | 1974-11-21 | 1974-11-21 ([AS 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
 | [0.748.127.192.72](0.748.127.192.72%20Abkommen%20mit%20Kongo-Brazzaville%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281964%29.md) | Abkommen vom 24. Oktober 1964 zwischen der Schweiz und Kongo-Brazzaville über den regelmässigen Luftverkehr |  | 1968-07-30 | 1968-07-30 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Abkommen%20mit%20der%20Demokratischen%20Republik%20des%20Kongo%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281970%29.md) | Abkommen vom 21. Januar 1970 zwischen der Schweiz und der Demokratischen Republik des Kongo über den regelmässigen Luftverkehr |  | 1971-09-13 | 1975-02-03 ([AS 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
