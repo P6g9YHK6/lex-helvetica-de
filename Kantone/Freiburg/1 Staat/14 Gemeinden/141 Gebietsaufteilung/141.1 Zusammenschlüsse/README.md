@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -40,3 +40,4 @@
 | [141.1.40](141.1.40%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Blessens%20und%20Rue.md) | Dekret über den Zusammenschluss der Gemeinden Blessens und Rue |  | 1996-07-01 | 1996-07-01 |
 | [141.1.41](141.1.41%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Chandon%20und%20L%C3%A9chelles.md) | Dekret über den Zusammenschluss der Gemeinden Chandon und Léchelles |  | 1996-07-01 | 1996-07-01 |
 | [141.1.42](141.1.42%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Farvagny-le-Grand%2C%20Farvagny-le-Petit%2C%20Grenilles%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Farvagny-le-Grand, Farvagny-le-Petit, Grenilles und Posat |  | 1996-07-01 | 1996-07-01 |
+| [141.1.43](141.1.43%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Corm%C3%A9rod%2C%20Cournillens%2C%20Courtion%20und%20Misery.md) | Dekret über den Zusammenschluss der Gemeinden Cormérod, Cournillens, Courtion und Misery |  | 1997-07-01 | 1997-07-01 |
