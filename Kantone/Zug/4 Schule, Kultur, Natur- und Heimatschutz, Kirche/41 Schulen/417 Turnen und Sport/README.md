@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [417.1](417.1%20Sportgesetz.md) | Sportgesetz |  | 2003-01-01 | 2003-01-01 |
+| [417.12](417.12%20Regierungsratsbeschluss%20betreffend%20Kantonsbeitr%C3%A4ge%20an%20die%20Durchf%C3%BChrung%20des%20freiwilligen%20Schulsports.md) | Regierungsratsbeschluss betreffend Kantonsbeiträge an die Durchführung des freiwilligen Schulsports |  | 2003-12-02 | 2003-12-02 |
