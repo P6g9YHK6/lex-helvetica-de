@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [916.350.1](916.350.1%20Verordnung%20%C3%BCber%20die%20Kontingentierung%20der%20Milchproduktion%20%28Milchkontingentierungsverordnung%2C%20MKV%29.md) | Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV) | MKV | 1999-05-01 | 2000-01-01 ([AS 2000 404](https://fedlex.data.admin.ch/eli/oc/2000/86)) |
 | [916.350.2](916.350.2%20Verordnung%20%C3%BCber%20Zielpreis%2C%20Zulagen%20und%20Beihilfen%20im%20Milchbereich%20%28Milchpreisst%C3%BCtzungsverordnung%2C%20MSV%29.md) | Verordnung über Zielpreis, Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV) | MSV | 1999-05-01 | 2000-01-01 ([AS 2000 406](https://fedlex.data.admin.ch/eli/oc/2000/87)) |
+| [916.350.3](916.350.3%20Verordnung%20f%C3%BCr%20den%20%C3%9Cbergang%20zur%20neuen%20Milchmarktordnung%20%28%C3%9Cbergangsverordnung%20Milch%29.md) | Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch) |  | 1999-05-01 | 2000-01-01 ([AS 2000 408](https://fedlex.data.admin.ch/eli/oc/2000/88)) |
 | [916.357.1](916.357.1%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Buttereinfuhr.md) | Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr |  | 1999-05-01 | 2000-01-01 ([AS 2000 180](https://fedlex.data.admin.ch/eli/oc/2000/30)) |
