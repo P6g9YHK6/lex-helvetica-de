@@ -1,0 +1,11 @@
+# 📂 FR 821.30: Allgemeine Bestimmungen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [821.30.16](821.30.16%20Verordnung%20%C3%BCber%20den%20Tarif%20der%20Kosten%20des%20Amts%20f%C3%BCr%20Lebensmittelsicherheit%20und%20Veterin%C3%A4rwesen%20%28KLSVWV%29.md) | Verordnung über den Tarif der Kosten des Amts für Lebensmittelsicherheit und Veterinärwesen | KLSVWV | 1996-01-01 | 1996-01-01 |
