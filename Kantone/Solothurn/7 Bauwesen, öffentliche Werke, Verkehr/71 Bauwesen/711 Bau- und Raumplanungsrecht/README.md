@@ -18,6 +18,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 1997-07-01 |
+| [711.1](711.1%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 1997-07-01 | 1999-01-01 |
 | [711.15](711.15%20Verordnung%20%C3%BCber%20Verfahrenskoordination%20und%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28VVK%29.md) | Verordnung über Verfahrenskoordination und Umweltverträglichkeitsprüfung | VVK | 1994-01-01 | 1994-01-01 |
 | [711.17](711.17%20Verordnung%20%C3%BCber%20die%20Delegation%20von%20Kompetenzen%20im%20Bereich%20des%20Bau-%20und%20Planungsrechtes.md) | Verordnung über die Delegation von Kompetenzen im Bereich des Bau- und Planungsrechtes |  | 1997-01-01 | 1997-01-01 |
