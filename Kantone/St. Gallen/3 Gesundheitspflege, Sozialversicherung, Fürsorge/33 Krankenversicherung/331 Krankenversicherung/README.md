@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -33,4 +33,8 @@
 | [331.543](331.543%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20r%C3%BCckwirkende%20Abgeltung%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die rückwirkende Abgeltung der Krankenversicherer für Behandlungen im Zentrum St.Leonhard, St.Gallen, für die vertragslose Zeit in den Jahren 1997 und 1998 und zum Vertrag über die Vergütungen der Krankenversicherer für die nicht-stationäre Behandlung im Zentrum St.Leonhard, St.Gallen, ab 1. Januar 1999 |  | 1999-01-01 | 1999-01-01 |
 | [331.545](331.545%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20ambulante%20Grund%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Vergütungen der Krankenversicherer für ambulante Grund- und Behandlungspflege während eines Kuraufenthaltes in den Kurhäusern Oberwaid, St.Gallen, und Bergruh, Amden |  | 2002-01-01 | 2002-01-01 |
 | [331.547](331.547%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20heroingest%C3%BCtzte%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über Vergütungen der Krankenversicherer für heroingestützte Behandlung drogenabhängiger Patienten |  | 2002-07-01 | 2002-07-01 |
+| [331.548](331.548%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über den Taxpunktwert für Vergütungen der Krankenversicherer für physiotherapeutische Leistungen in der Klinik Stephanshorn, St.Gallen |  | 2003-01-01 | 2003-01-01 |
+| [331.549](331.549%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe in der Klinik Valens |  | 2003-01-01 | 2003-01-01 |
+| [331.550](331.550%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe in der Reha-Klinik Walenstadtberg |  | 2003-01-01 | 2003-01-01 |
+| [331.551](331.551%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20der%20Stiftung%20Ostschweizer%20Kinderspital%20und%20sant%C3%A9suisse%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen der Stiftung Ostschweizer Kinderspital und santésuisse betreffend stationäre Behandlungen am Kinderschutzzentrum St.Gallen |  | 2003-01-01 | 2003-01-01 |
 | [331.556](331.556%20Regierungsbeschluss%20zum%20Tarifvertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20stereotaktische%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag über die Vergütungen der Krankenversicherer für stereotaktische Brusteingriffe am Zentrum für Tumordiagnostik und Prävention, St.Gallen |  | 2002-07-01 | 2002-07-01 |
