@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Allgemeine%20Bestimmungen/711%20Enteignung/">711</a> Enteignung (1)</details> |
+| [71](71%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Allgemeine%20Bestimmungen/711%20Enteignung/">711</a> Enteignung (1)<br>📂 <a href="71%20Allgemeine%20Bestimmungen/713%20Kantonale%20Bauverwaltung/">713</a> Kantonale Bauverwaltung (1)</details> |
 | [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Verkehrswege/">731</a> Verkehrswege (3)</details> |
 | [74](74%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/741%20Allgemeine%20Bestimmungen/">741</a> Allgemeine Bestimmungen (1)<br>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/742%20Gew%C3%A4sserunterhalt%20und%20Verbauung/">742</a> Gewässerunterhalt und Verbauung (1)</details> |
 | [75](75%20Energie/) | Energie | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Energie/751%20Elektrizit%C3%A4t/">751</a> Elektrizität (6)</details> |
