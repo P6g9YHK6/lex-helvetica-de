@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [975.44](975.44%20Kantonsratsbeschluss%20%C3%BCber%20die%20Verwendung%20des%20Lotteriefonds.md) | Kantonsratsbeschluss über die Verwendung des Lotteriefonds |  | 1968-04-25 | 1968-04-25 |
 | [975.5](975.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Spielbanken%20in%20der%20Region.md) | Interkantonale Vereinbarung über Spielbanken in der Region |  | 2001-01-23 | 2001-01-23 |
 | [975.51](975.51%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Spielbanken%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über Spielbanken in der Region |  | 2001-01-26 | 2001-01-26 |
+| [975.61](975.61%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2003-01-28 | 2003-01-28 |
 | [975.71](975.71%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%E2%80%A6.md) | Kantonsratsbeschluss über einen Beitritt zur Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse |  | 2000-10-27 | 2000-10-27 |
