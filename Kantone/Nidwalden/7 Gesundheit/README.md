@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [71](71%20Gesundheit/) | Gesundheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/712%20Pflegeausbildungsf%C3%B6rderung/">712</a> Pflegeausbildungsförderung (1)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (2)</details> |
+| [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (1)</details> |
