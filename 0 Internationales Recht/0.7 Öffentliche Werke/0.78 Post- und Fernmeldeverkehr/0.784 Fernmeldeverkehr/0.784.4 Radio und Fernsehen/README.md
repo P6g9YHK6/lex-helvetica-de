@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.784.409.514](0.784.409.514%20Zusammenarbeit%20mit%20Liechtenstein%20im%20Bereich%20Radio-Fernsehen/) | Zusammenarbeit mit Liechtenstein im Bereich Radio/Fernsehen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.784.409.514%20Zusammenarbeit%20mit%20Liechtenstein%20im%20Bereich%20Radio-Fernsehen/0.784.409.514.1%20Notenaustausch%20mit%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20bez%C3%BCglich%20der%20Anwendung%E2%80%A6%20%281999%29.md">0.784.409.514.1</a> Notenaustausch vom 15. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein bezüglich der Anwendung von Werbe- und Sponsoringregelungen im Bereich Radio/Fernsehen</details> |
 
 ## Erlasse
 
