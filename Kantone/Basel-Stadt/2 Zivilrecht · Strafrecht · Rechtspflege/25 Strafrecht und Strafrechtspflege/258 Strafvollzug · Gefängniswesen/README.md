@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [258.100](258.100%20Gesetz%20%C3%BCber%20Strafvollzug%20und%20Begnadigung%20%28Begnadigungsgesetz%29.md) | Gesetz über Strafvollzug und Begnadigung | Begnadigungsgesetz | 2005-01-01 | 2005-01-01 |
 | [258.170](258.170%20Verordnung%20betreffend%20die%20Strafvollzugskommission.md) | Verordnung betreffend die Strafvollzugskommission |  | 1942-01-01 | 1942-01-01 |
 | [258.300](258.300%20Grossratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt zum Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959 |  | 1960-07-01 | 1960-07-01 |
 | [258.340](258.340%20Verordnung%20%C3%BCber%20den%20Vollzug%20kurzer%20Freiheitsstrafen%20in%20der%20Form%20der%20gemeinn%C3%BCtzigen%20Arbeit.md) | Verordnung über den Vollzug kurzer Freiheitsstrafen in der Form der gemeinnützigen Arbeit |  | 1996-10-13 | 1996-10-13 |

@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [810.140](810.140%20Verordnung%20%C3%BCber%20die%20vom%20Amt%20f%C3%BCr%20Wirtschaft%20und%20Arbeit%20zu%20erhebenden%20Geb%C3%BChren%20%28Geb%C3%BChrenverordnung%20AWA%29.md) | Verordnung über die vom Amt für Wirtschaft und Arbeit zu erhebenden Gebühren | Gebührenverordnung AWA | 2003-11-01 | 2004-01-01 |
+| [810.150](810.150%20Verordnung%20%C3%BCber%20die%20vom%20Amt%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ABBE%29.md) | Verordnung über die vom Amt für Berufsbildung und Berufsberatung zu erhebenden Gebühren | Gebührenverordnung ABBE | 2005-01-01 | 2005-01-01 |
