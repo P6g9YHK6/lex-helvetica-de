@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [103](103%20Gesetz%20%C3%BCber%20die%20Aufnahme%20des%20Bezirks%20Laufen.md) | Gesetz über die Aufnahme des Bezirks Laufen |  | 1994-01-01 | 1994-01-01 |
 | [105](105%20Gesetz%20f%C3%BCr%20Verantwortlichkeit%20der%20Beh%C3%B6rden%20und%20Beamten%20%28Haftungsgesetz%29.md) | Gesetz für Verantwortlichkeit der Behörden und Beamten | Haftungsgesetz | 1995-01-01 | 1995-01-01 |
 | [106.51](106.51%20Regierungsratsverordnung%20%C3%BCber%20die%20Information.md) | Regierungsratsverordnung über die Information |  | 1978-03-01 | 1978-03-01 |
+| [108.11](108.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz%20%28Gleichstellungsverordnung%29.md) | Verordnung zum Einführungsgesetz zum Gleichstellungsgesetz | Gleichstellungsverordnung | 1999-01-01 | 1999-01-01 |
 | [109.11](109.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden |  | 1977-10-18 | 1977-10-18 |
