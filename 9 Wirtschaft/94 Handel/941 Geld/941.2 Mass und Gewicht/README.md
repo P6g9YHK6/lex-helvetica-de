@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2004-05-01 ([AS 2004 2093](https://fedlex.data.admin.ch/eli/oc/2004/243)) |
 | [941.221.1](941.221.1%20Wiegeger%C3%A4teverordnung.md) | Wiegegeräteverordnung vom 15. August 1986 |  | 1987-01-01 | 2002-06-01 ([AS 2002 2136](https://fedlex.data.admin.ch/eli/oc/2002/319)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.298.1](941.298.1%20Eichgeb%C3%BChren-Verordnung.md) | Eichgebühren-Verordnung vom 30. Oktober 1985 |  | 1986-01-01 | 2004-01-01 ([AS 2003 3531](https://fedlex.data.admin.ch/eli/oc/2003/504)) |
