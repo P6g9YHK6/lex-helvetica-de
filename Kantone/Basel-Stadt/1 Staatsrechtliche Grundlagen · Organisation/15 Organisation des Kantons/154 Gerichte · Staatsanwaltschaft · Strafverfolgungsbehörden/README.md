@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [154.210](154.210%20Verordnung%20%C3%BCber%20die%20schrittweise%20Aufnahme%20der%20Rechtsprechungst%C3%A4tigkeit%E2%80%A6.md) | Verordnung über die schrittweise Aufnahme der Rechtsprechungstätigkeit des Sozialversicherungsgerichtes des Kantons Basel-Stadt |  | 2001-11-04 | 2001-11-04 |
 | [154.300](154.300%20Verordnung%20betreffend%20Richterentsch%C3%A4digungen.md) | Verordnung betreffend Richterentschädigungen |  | 2003-07-01 | 2003-07-01 |
 | [154.800](154.800%20Gesetz%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren.md) | Gesetz über die Gerichtsgebühren |  | 1975-01-16 | 1975-01-16 |
+| [154.810](154.810%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28Gerichtsgeb%C3%BChrenreglement%2C%20GGR%29.md) | Verordnung über die Gerichtsgebühren | Gerichtsgebührenreglement, GGR | 2005-03-10 | 2005-03-10 |
 | [154.850](154.850%20Verordnung%20%C3%BCber%20die%20Einzelrichter%20in%20den%20Landgemeinden.md) | Verordnung über die Einzelrichter in den Landgemeinden |  | 1993-10-17 | 1993-10-17 |
 | [154.940](154.940%20Reglement%20betreffend%20Beaufsichtigung%20der%20Staatsanwaltschaft%20durch%20den%20Regierungsrat%20unter%20Mitwirkung%E2%80%A6.md) | Reglement betreffend Beaufsichtigung der Staatsanwaltschaft durch den Regierungsrat unter Mitwirkung der Justizkommission |  | 1969-09-22 | 1969-09-22 |
 | [154.980](154.980%20Verordnung%20betreffend%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Strafverfolgungsbeh%C3%B6rden.md) | Verordnung betreffend die Gebühren für die Strafverfolgungsbehörden | Gebührenverordnung für die Strafverfolgungsbehörden | 2004-05-01 | 2004-05-01 |
