@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [725.118.1](725.118.1%20Suppl%C3%A9ment%20de%20Convention.md) | Supplément de Convention |  | 1782-08-15 | 1782-08-15 |
 | [725.124.31](725.124.31%20Route%20Grand-Lucelle-Kl%C3%B6sterl%C3%A9.md) | Route Grand-Lucelle-Klösterlé |  | 1926-11-04 | 1926-11-04 |
 | [725.124.32](725.124.32%20Route%20Grand-Lucelle-Kl%C3%B6sterl%C3%A9.md) | Route Grand-Lucelle-Klösterlé |  | 1930-09-18 | 1930-09-18 |
+| [725.126](725.126%20Verordnung%20%C3%BCber%20den%20Unterhalt%20und%20den%20Ausbau%20von%20Strassen%20im%20Berggebiet%20sowie%20von%20einfachen%E2%80%A6.md) | Verordnung über den Unterhalt und den Ausbau von Strassen im Berggebiet sowie von einfachen Parkplätzen im Erholungsgebiet aus den zweckgebundenen Mitteln der Motorfahrzeugsteuer |  | 1984-05-24 | 1984-05-24 |
