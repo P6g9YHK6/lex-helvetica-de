@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,3 @@
 | [514](514%20Milit%C3%A4rische%20Ausr%C3%BCstung/) | Militärische Ausrüstung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="514%20Milit%C3%A4rische%20Ausr%C3%BCstung/514.1%20Bewaffnung/">514.1</a> Bewaffnung. Persönliche Ausrüstung. Inspektion (2)<br>📂 <a href="514%20Milit%C3%A4rische%20Ausr%C3%BCstung/514.2%20Armeematerial/">514.2</a> Armeematerial (1)<br>📂 <a href="514%20Milit%C3%A4rische%20Ausr%C3%BCstung/514.4%20Armeetiere/">514.4</a> Armeetiere (2)<br>📂 <a href="514%20Milit%C3%A4rische%20Ausr%C3%BCstung/514.5%20Kriegsmaterial%2C%20Waffen%20und%20Munition/">514.5</a> Kriegsmaterial, Waffen und Munition (7)</details> |
 | [515](515%20Verbot%20bestimmter%20Waffen/) | Verbot bestimmter Waffen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="515%20Verbot%20bestimmter%20Waffen/515.08%20Bundesgesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Abr%C3%BCstung%20und%20Nonproliferation%20von%20Chemiewaffen.md">515.08</a> Bundesgesetz vom 21. März 2003 über die Unterstützung der Abrüstung und Nonproliferation von Chemiewaffen</details> |
 | [518](518%20Schutz%20der%20Kriegsopfer/) | Schutz der Kriegsopfer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="518%20Schutz%20der%20Kriegsopfer/518.0%20Bundesratsbeschluss%20%C3%BCber%20die%20Anwendung%20der%20Genfer%20Abkommen%20in%20der%20Armee.md">518.0</a> Bundesratsbeschluss vom 29. August 1952 über die Anwendung der Genfer Abkommen in der Armee<br>📄 <a href="518%20Schutz%20der%20Kriegsopfer/518.52%20Bundesbeschluss%20%C3%BCber%20die%20Zusatzprotokolle%20zu%20den%20Genfer%20Abkommen.md">518.52</a> Bundesbeschluss vom 9. Oktober 1981 über die Zusatzprotokolle zu den Genfer Abkommen</details> |
-| [519](519%20Einsatz%20der%20Armee/) | Einsatz der Armee | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="519%20Einsatz%20der%20Armee/519.2%20Verordnung%20%C3%BCber%20die%20Dispensation%20und%20die%20Beurlaubung%20vom%20Assistenz-%20und%20vom%20Aktivdienst%20%28VDBA%29.md">519.2</a> Verordnung vom 18. Oktober 1995 über die Dispensation und die Beurlaubung vom Assistenz- und vom Aktivdienst (VDBA)</details> |
