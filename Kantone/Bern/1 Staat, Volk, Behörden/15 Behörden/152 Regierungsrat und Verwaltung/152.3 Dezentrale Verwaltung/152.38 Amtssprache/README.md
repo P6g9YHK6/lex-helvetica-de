@@ -1,0 +1,11 @@
+# 📂 BE 152.38: Amtssprache
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [152.381](152.381%20Verordnung%20%C3%BCber%20die%20Sprachenregelung%20in%20der%20Gerichts-%20und%20Justizverwaltung%20des%20Amtsbezirks%20Biel%20%28SRV%29.md) | Verordnung über die Sprachenregelung in der Gerichts- und Justizverwaltung des Amtsbezirks Biel | SRV | 1997-01-01 | 1997-01-01 |
