@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [711.0](711.0%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28KEntG%29.md) | Gesetz über die Enteignung | KEntG | 2003-08-01 | 2003-08-01 |
+| [711.1](711.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28EntV%29.md) | Verordnung zum Gesetz vom 3. Oktober 1965 über die Enteignung | EntV | 2005-03-01 | 2005-03-01 |
 | [712.1](712.1%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Enteignung.md) | Vollziehungsverordnung zum Bundesgesetz vom 20. Juni 1930 über die Enteignung |  | 1931-07-17 | 1931-07-17 |
