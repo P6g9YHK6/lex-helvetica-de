@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/) | Grundlagen, Bürgerrecht, Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/17%20Organisation%20des%20Kantons/">17</a> Organisation des Kantons (3)</details> |
 | [2](2%20Zivilrecht%2C%20Vollstreckung/) | Zivilrecht, Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (1)</details> |
-| [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (1)</details> |
+| [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (2)</details> |
 | [4](4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/) | Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/41%20Kirche/">41</a> Kirche (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/42%20Erziehung/">42</a> Erziehung (1)</details> |
 | [5](5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/50%20Sanit%C3%A4tswesen/">50</a> Sanitätswesen (2)</details> |
 | [7](7%20Finanzwesen%2C%20Regalien/) | Finanzwesen, Regalien | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Finanzwesen%2C%20Regalien/72%20Steuern/">72</a> Steuern (5)<br>📂 <a href="7%20Finanzwesen%2C%20Regalien/76%20Fischereiregal/">76</a> Fischereiregal (2)</details> |
