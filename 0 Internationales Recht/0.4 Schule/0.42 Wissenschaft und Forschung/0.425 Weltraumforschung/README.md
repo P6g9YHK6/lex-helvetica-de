@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.425.12](0.425.12%20Vereinbarung%20zwischen%20bestimmten%20europ%C3%A4ischen%20Regierungen%20und%20der%20Europ%C3%A4ischen%E2%80%A6%20%281973%29.md) | Vereinbarung vom 21. September 1973 zwischen bestimmten europäischen Regierungen und der Europäischen Weltraumforschungsorganisation über die Durchführung des Raumfahrzeugträger-Programms ARIANE (mit Anlagen A, B) |  | 1975-04-29 | 1980-06-01 ([AS 1975 2125](https://fedlex.data.admin.ch/eli/oc/1975/2125_2125_2125)) |
+| [0.425.71](0.425.71%20Vereinbarung%20zwischen%20bestimmten%20Mitgliedstaaten%20der%20Europ%C3%A4ischen%20Weltraumforschungsorganisation%E2%80%A6%20%281973%29.md) | Vereinbarung vom 12. April 1973 zwischen bestimmten Mitgliedstaaten der Europäischen Weltraumforschungsorganisation und der Europäischen Weltraumforschungsorganisation über die Durchführung eines Fernmeldesatelliten-Programms (mit Anlagen A, B) |  | 1975-04-29 | 1980-10-15 ([AS 1975 2078](https://fedlex.data.admin.ch/eli/oc/1975/2078_2077_2077)) |
