@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [635.4.1](635.4.1%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge%20und%20Anh%C3%A4nger%20%28BMfzAG%29.md) | Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger | BMfzAG | 1968-01-01 | 1994-01-01 |
-| [635.4.2](635.4.2%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe%20%28SStG%29.md) | Gesetz über die Besteuerung der Schiffe | SStG | 1975-01-01 | 1994-01-01 |
+| [635.4.2](635.4.2%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe%20%28SStG%29.md) | Gesetz über die Besteuerung der Schiffe | SStG | 1975-01-01 | 1998-12-01 |
