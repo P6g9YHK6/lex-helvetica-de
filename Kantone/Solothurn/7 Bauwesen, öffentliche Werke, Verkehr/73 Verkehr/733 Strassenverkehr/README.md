@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [733.11](733.11%20Verordnung%20%C3%BCber%20den%20Strassenverkehr.md) | Verordnung über den Strassenverkehr |  | 1996-09-27 | 1996-09-27 |
 | [733.21](733.21%20Reglement%20der%20kantonalen%20Verkehrskommission%20%C3%BCber%20die%20Abgrenzung%20der%20Aufgaben%20der%20Gesamtkommission%E2%80%A6.md) | Reglement der kantonalen Verkehrskommission über die Abgrenzung der Aufgaben der Gesamtkommission, der Ausschüsse, und des Präsidenten oder der Präsidentin |  | 1995-07-04 | 1995-07-04 |
