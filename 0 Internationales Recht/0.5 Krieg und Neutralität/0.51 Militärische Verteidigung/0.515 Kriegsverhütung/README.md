@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.515.122](0.515.122%20Abkommen%20%C3%BCber%20die%20Behandlung%20der%20feindlichen%20Kauffahrteischiffe%20beim%20Ausbruche%E2%80%A6%20%281907%29.md) | Abkommen vom 18. Oktober 1907 über die Behandlung der feindlichen Kauffahrteischiffe beim Ausbruche der Feindseligkeiten |  | 1910-07-11 | 1910-07-11 ([AS 26 545](https://fedlex.data.admin.ch/eli/oc/26/545_401_527)) |
 | [0.515.21](0.515.21%20Abkommen%20betreffend%20die%20Rechte%20und%20Pflichten%20der%20neutralen%20M%C3%A4chte%20und%20Personen%20im%20Falle%20eines%E2%80%A6%20%281907%29.md) | Abkommen vom 18. Oktober 1907 betreffend die Rechte und Pflichten der neutralen Mächte und Personen im Falle eines Landkriegs |  | 1910-07-11 | 1910-07-11 ([AS 26 499](https://fedlex.data.admin.ch/eli/oc/26/499_376_481)) |
+| [0.515.22](0.515.22%20Abkommen%20betreffend%20die%20Rechte%20und%20Pflichten%20der%20neutralen%20M%C3%A4chte%20im%20Falle%20eines%20Seekriegs%20%281907%29.md) | Abkommen vom 18. Oktober 1907 betreffend die Rechte und Pflichten der neutralen Mächte im Falle eines Seekriegs |  | 1910-07-11 | 1910-07-11 ([AS 26 793](https://fedlex.data.admin.ch/eli/oc/26/793_530_775)) |
