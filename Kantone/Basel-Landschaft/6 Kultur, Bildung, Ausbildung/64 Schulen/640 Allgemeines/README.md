@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.44](640.44%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Staatsbeitr%C3%A4gen%20an%20die%20Kosten%E2%80%A6%20%281.-10.%20Schuljahr%29.md) | Verordnung über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs (1.-10. Schuljahr) |  | 2003-08-01 | 2003-08-01 |
+| [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2004-08-01 |
+| [640.81](640.81%20Verordnung%20%C3%BCber%20den%20F%C3%B6rderunterricht%20in%20Sprachentwicklung%20und%20Kommunikation.md) | Verordnung über den Förderunterricht in Sprachentwicklung und Kommunikation |  | 2004-08-01 | 2004-08-01 |
