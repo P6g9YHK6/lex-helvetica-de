@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Unterhaltsreinigungspersonal.md) | Verordnung vom 30. November 2001 über das Unterhaltsreinigungspersonal |  | 2002-01-01 | 2002-01-01 ([AS 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20der%20Bundesverwaltung.md) | Verordnung vom 7. Dezember 2001 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
 | [172.220.112](172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md) | Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB) |  | 2001-01-01 | 2001-01-01 ([AS 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
+| [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 4. Dezember 2001 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2002-01-01 | 2002-01-01 ([AS 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2002-01-01 ([AS 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [172.220.115](172.220.115%20Personalverordnung%20des%20Eidgen%C3%B6ssischen%20Versicherungsgerichts%20%28PVEVG%29.md) | Personalverordnung des Eidgenössischen Versicherungsgerichts vom 23. Oktober 2001 (PVEVG) | PVEVG | 2002-01-01 | 2002-01-01 ([AS 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
