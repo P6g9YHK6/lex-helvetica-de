@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
+![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
 
 ## Erlasse
 
@@ -97,6 +97,7 @@
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
 | [0.946.297.271](0.946.297.271%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Arabischen%E2%80%A6%20%281976%29.md) | Abkommen vom 29. November 1976 über den Handelsverkehr und die wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Arabischen Republik Syrien |  | 1977-09-30 | 1977-09-30 ([AS 1977 1890](https://fedlex.data.admin.ch/eli/oc/1977/1890_1889_1889)) |
 | [0.946.297.361](0.946.297.361%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281967%29.md) | Abkommen vom 21. Februar 1967 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Tschad |  | 1967-10-31 | 1967-10-31 ([AS 1968 9](https://fedlex.data.admin.ch/eli/oc/1968/9_9_9)) |
+| [0.946.297.411](0.946.297.411%20Handelsvertrag%20mit%20der%20Tschechoslowakischen%20Republik%20%28mit%20Schlussprotokoll%29.md) | Handelsvertrag vom 24. November 1953 zwischen der Schweizerischen Eidgenossenschaft und der Tschechoslowakischen Republik (mit Schlussprotokoll) |  | 1954-08-28 | 2004-05-01 ([AS 1954 729](https://fedlex.data.admin.ch/eli/oc/1954/729_743_639)) |
 | [0.946.297.412](0.946.297.412%20Abkommen%20%C3%BCber%20den%20Wirtschaftsverkehr%20mit%20der%20Tschechoslowakischen%20Sozialistischen%20Republik%20%28mit%20Prot.%29.md) | Abkommen vom 7. Mai 1971 über den Wirtschaftsverkehr zwischen der Schweizerischen Eidgenossenschaft und der Tschechoslowakischen Sozialistischen Republik (mit Prot.) |  | 1971-07-01 | 2003-12-31 ([AS 2004 2445](https://fedlex.data.admin.ch/eli/oc/2004/293)) |
 | [0.946.297.491](0.946.297.491%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281964%29.md) | Abkommen vom 17. Januar 1964 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Togolesischen Republik |  | 1966-08-09 | 1966-08-09 ([AS 1966 1393](https://fedlex.data.admin.ch/eli/oc/1966/1393_1443_1431)) |
 | [0.946.297.581](0.946.297.581%20Handelsabkommen%20mit%20der%20Tunesischen%20Republik%20%28mit%20Listen%29.md) | Handelsabkommen vom 23. Dezember 1976 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik (mit Listen) |  | 1977-04-26 | 1977-04-26 ([AS 1977 1261](https://fedlex.data.admin.ch/eli/oc/1977/1261_1261_1261)) |
