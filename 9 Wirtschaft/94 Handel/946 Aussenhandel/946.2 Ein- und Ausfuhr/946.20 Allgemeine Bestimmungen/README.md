@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [946.203](946.203%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Personen%20und%20Organisationen%20mit%20Verbindungen%20zu%20Usama%20bin%E2%80%A6.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban |  | 2000-10-03 | 2004-06-10 ([AS 2004 2761](https://fedlex.data.admin.ch/eli/oc/2004/338)) |
 | [946.204](946.204%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20UNITA.md) | Verordnung vom 25. November 1998 über Massnahmen gegenüber der UNITA |  | 1998-11-26 | 2003-01-01 ([AS 2002 3957](https://fedlex.data.admin.ch/eli/oc/2002/627)) |
 | [946.206](946.206%20Verordnung%20%C3%BCber%20Wirtschaftsmassnahmen%20gegen%C3%BCber%20der%20Republik%20Irak.md) | Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak |  | 1990-08-07 | 2004-06-30 ([AS 2004 3125](https://fedlex.data.admin.ch/eli/oc/2004/402)) |
+| [946.206.1](946.206.1%20Verordnung%20%C3%BCber%20die%20Einziehung%20eingefrorener%20irakischer%20Gelder%20und%20wirtschaftlicher%20Ressourcen%E2%80%A6.md) | Verordnung vom 18. Mai 2004 über die Einziehung eingefrorener irakischer Gelder und wirtschaftlicher Ressourcen und deren Überweisung an den Development Fund for Iraq |  | 2004-07-01 | 2004-07-01 ([AS 2004 2873](https://fedlex.data.admin.ch/eli/oc/2004/354)) |
 | [946.207](946.207%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20aus%20der%20ehemaligen%20Bundesrepublik%E2%80%A6.md) | Verordnung vom 23. Juni 1999 über Massnahmen gegenüber bestimmten Personen aus der ehemaligen Bundesrepublik Jugoslawien |  | 1999-07-16 | 2003-01-01 ([AS 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
 | [946.208.1](946.208.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia |  | 2001-06-28 | 2003-07-09 ([AS 2003 2185](https://fedlex.data.admin.ch/eli/oc/2003/323)) |
 | [946.208.2](946.208.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar |  | 2000-10-03 | 2003-10-16 ([AS 2003 3755](https://fedlex.data.admin.ch/eli/oc/2003/537)) |
