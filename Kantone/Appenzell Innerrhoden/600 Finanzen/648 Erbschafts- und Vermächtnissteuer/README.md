@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [648.910](648.910%20Grossratsbeschluss%20%C3%BCber%20eine%20Gegenrechtserkl%C3%A4rung%20an%20den%20Kanton%20Bern%20betreffend%20die%20Befreiung%E2%80%A6.md) | Grossratsbeschluss über eine Gegenrechtserklärung an den Kanton Bern betreffend die Befreiung von der Erbschafts- und Vermächtnissteuer |  | 1946-05-29 | 1946-05-29 |
+| [648.910](648.910%20Grossratsbeschluss%20%C3%BCber%20eine%20Gegenrechtserkl%C3%A4rung%20an%20den%20Kanton%20Bern%20betreffend%20die%20Befreiung%E2%80%A6.md) | Grossratsbeschluss über eine Gegenrechtserklärung an den Kanton Bern betreffend die Befreiung von der Erbschafts- und Vermächtnissteuer |  | 1946-05-29 | 1979-01-16 |
 | [648.921](648.921%20Gegenrechtsvereinbarung%20zwischen%20der%20Standeskommission%20des%20Kantons%20Appenzell%20I.Rh.%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Standeskommission des Kantons Appenzell I.Rh. und dem Regierungsrat des Kantons Appenzell A.Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, religiöse oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern |  | 1969-01-28 | 1969-01-28 |
