@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [413.720](413.720%20Verordnung%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20Handelsmittelschule%20Basel%20%28Pr%C3%BCfungsverordnung%20HMS%29.md) | Verordnung über die Diplomprüfung an der Handelsmittelschule Basel | Prüfungsverordnung HMS | 1999-08-09 | 1999-08-09 |
 | [413.730](413.730%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Informatikmittelschule%20%28Aufnahmeverordnung%20IMS%29.md) | Verordnung über die Aufnahmebedingungen der Informatikmittelschule | Aufnahmeverordnung IMS | 2003-03-23 | 2003-03-23 |
 | [413.740](413.740%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20IMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Informatikmittelschule | Promotionsverordnung IMS | 2002-08-12 | 2002-08-12 |
+| [413.750](413.750%20Verordnung%20%C3%BCber%20die%20Bestehensnormen%20des%20Eidgen%C3%B6ssischen%20F%C3%A4higkeitszeugnisses%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20IMS%29.md) | Verordnung über die Bestehensnormen des Eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität an der Informatikmittelschule Basel | Prüfungsverordnung IMS | 2004-08-09 | 2004-08-09 |
 | [413.760](413.760%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20KVS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Kaufmännischen Vorbereitungsschule | Promotionsverordnung KVS | 1999-08-09 | 1999-08-09 |
 | [413.770](413.770%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Kaufm%C3%A4nnischen%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20KVS%29.md) | Verordnung über die Abschlussprüfungen an der Kaufmännischen Vorbereitungsschule | Prüfungsverordnung KVS | 2001-08-13 | 2001-08-13 |
 | [413.800](413.800%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Gymnasien%20%28Aufnahmeverordnung%20Gymnasien%29.md) | Verordnung über die Aufnahmebedingungen der Gymnasien | Aufnahmeverordnung Gymnasien | 2003-12-14 | 2003-12-14 |
