@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 131](https://img.shields.io/badge/Erlasse-131-A3261F)
+![Erlasse: 132](https://img.shields.io/badge/Erlasse-132-A3261F)
 
 ## Bereiche
 
@@ -23,6 +23,7 @@
 | [312](312%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Pikettdienst%20der%20Jugendanwaltschaft%20des%20Kantons%20Luzern.md) | Reglement über die Organisation und den Pikettdienst der Jugendanwaltschaft des Kantons Luzern |  | 1995-07-01 | 1995-07-01 |
 | [313](313%20Verordnung%20betreffend%20die%20Kontrolle%20der%20Jugendanwaltschaft%20durch%20die%20Staatsanwaltschaft.md) | Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft |  | 1987-02-21 | 1987-02-21 |
 | [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
+| [318](318%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Untersuchungsrichteramtes.md) | Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes |  | 1998-07-01 | 1998-07-01 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
