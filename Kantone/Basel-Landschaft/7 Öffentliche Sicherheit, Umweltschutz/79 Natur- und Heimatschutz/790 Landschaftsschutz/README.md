@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -29,5 +29,6 @@
 | [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.457](790.457%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWidenh%C3%B6lzli%C2%BB%2C%20Gemeinde%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.458](790.458%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRifenstein-Horniflue%C2%BB%2C%20Gemeinden%20Reigoldswil%20und%20Titterten.md) | Verordnung über das Naturschutzgebiet «Rifenstein-Horniflue», Gemeinden Reigoldswil und Titterten |  | 2003-01-13 | 2003-01-13 |
+| [790.459](790.459%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGillen%C2%BB%2C%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Gillen», Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSommerhalde%C2%BB%2C%20Tecknau.md) | Verordnung über das Naturschutzgebiet «Sommerhalde», Tecknau |  | 1997-03-01 | 1997-03-01 |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
