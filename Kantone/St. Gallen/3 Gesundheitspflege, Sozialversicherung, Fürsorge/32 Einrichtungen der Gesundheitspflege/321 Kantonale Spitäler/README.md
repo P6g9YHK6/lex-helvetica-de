@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [321.21](321.21%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Rorschach%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Rorschach durch den Staat |  | 1989-01-01 | 1989-01-01 |
 | [321.24](321.24%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Flawil%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Flawil durch den Staat |  | 1987-01-01 | 1987-01-01 |
 | [321.915.1](321.915.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Schulen%20f%C3%BCr%20Spitalberufe%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Schulen für Spitalberufe in St.Gallen |  | 1988-01-07 | 1988-01-07 |
 | [321.921.4](321.921.4%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erneuerung%20des%20kantonalen%20Spitals%20Walenstadt.md) | Grossratsbeschluss über die bauliche Erneuerung des kantonalen Spitals Walenstadt |  | 1983-06-20 | 1983-06-20 |
