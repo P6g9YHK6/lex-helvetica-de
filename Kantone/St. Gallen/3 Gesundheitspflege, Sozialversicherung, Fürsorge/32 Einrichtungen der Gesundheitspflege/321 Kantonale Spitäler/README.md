@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [321.915.2](321.915.2%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20zweiten%20Transformatorenstation%20mit%20zus%C3%A4tzlicher%20Notstromanlage%E2%80%A6.md) | Grossratsbeschluss über den Bau einer zweiten Transformatorenstation mit zusätzlicher Notstromanlage im Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-01 |
 | [321.915.3](321.915.3%20Grossratsbeschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Kernspintomographie%20am%20Kantonsspital%20St.Gallen.md) | Grossratsbeschluss über die Einführung der Kernspintomographie am Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-11 |
 | [321.915.4](321.915.4%20Grossratsbeschluss%20%C3%BCber%20den%20Nordanbau%20des%20Hauses%2001%20des%20Kantonsspitals%20St.Gallen.md) | Grossratsbeschluss über den Nordanbau des Hauses 01 des Kantonsspitals St.Gallen |  | 1990-11-08 | 1990-11-08 |
+| [321.915.5](321.915.5%20Grossratsbeschluss%20%C3%BCber%20die%20Einrichtung%20eines%20zentralen%20Untersuchungsbereichs%20mit%20Tagesstation%E2%80%A6.md) | Grossratsbeschluss über die Einrichtung eines zentralen Untersuchungsbereichs mit Tagesstation für das Chirurgische Departement des Kantonsspitals St.Gallen |  | 1992-01-09 | 1992-01-09 |
 | [321.921.4](321.921.4%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erneuerung%20des%20kantonalen%20Spitals%20Walenstadt.md) | Grossratsbeschluss über die bauliche Erneuerung des kantonalen Spitals Walenstadt |  | 1983-06-20 | 1983-06-20 |
 | [321.931.1](321.931.1%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20des%20kantonalen%20Spitals%20Flawil.md) | Grossratsbeschluss über Ausbau und Erneuerung des kantonalen Spitals Flawil |  | 1990-09-23 | 1990-09-23 |
 | [321.941.1](321.941.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Altst%C3%A4tten.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Altstätten |  | 1991-01-10 | 1991-01-10 |
