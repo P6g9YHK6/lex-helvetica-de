@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [77](77%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="77%20Fischerei/772.411.1%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md">772.411.1</a> Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee</details> |
+| [77](77%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="77%20Fischerei/772.411.1%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md">772.411.1</a> Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee<br>📄 <a href="77%20Fischerei/772.511.1%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.%20Gallen%20%C3%BCber%20die%20Schwebenetzfischerei%20im%20Z%C3%BCrich-Obersee.md">772.511.1</a> Vertrag zwischen den Kantonen Schwyz und St. Gallen über die Schwebenetzfischerei im Zürich-Obersee</details> |
 | [78](78%20Verkehr/) | Verkehr | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20%C3%96ffentlicher%20Verkehr/">781</a> Öffentlicher Verkehr (7)<br>📂 <a href="78%20Verkehr/783%20Luftseilbahnen%2C%20Ski-%20und%20Schr%C3%A4glifte/">783</a> Luftseilbahnen, Ski- und Schräglifte (4)<br>📂 <a href="78%20Verkehr/784%20Schifffahrt/">784</a> Schifffahrt (3)<br>📂 <a href="78%20Verkehr/785%20Luftfahrt/">785</a> Luftfahrt (2)</details> |
