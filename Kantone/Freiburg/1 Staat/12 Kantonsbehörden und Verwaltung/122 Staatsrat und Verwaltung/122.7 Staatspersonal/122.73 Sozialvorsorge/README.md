@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [122.73.23](122.73.23%20Beschluss%20%C3%BCber%20die%20Berechnung%20des%20Einkaufs%20und%20dessen%20Amortisation%20bei%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Berechnung des Einkaufs und dessen Amortisation bei der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
 | [122.73.24](122.73.24%20Beschluss%20%C3%BCber%20die%20Berechnung%20der%20Summe%20der%20koordinierten%20L%C3%B6hne%20f%C3%BCr%20die%20Versicherten%E2%80%A6.md) | Beschluss über die Berechnung der Summe der koordinierten Löhne für die Versicherten der Pensions-Vorsorgeregelung der Pensionskasse des Staatspersonals auf den 31. Dezember 1993 |  | 1994-01-01 | 1994-01-01 |
 | [122.73.25](122.73.25%20Beschluss%20%C3%BCber%20die%20Amortisationskoeffizienten%20des%20AHV-Vorschusses%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Amortisationskoeffizienten des AHV-Vorschusses der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
+| [122.73.33](122.73.33%20Verordnung%20%C3%BCber%20die%20Umwandlungss%C3%A4tze%20zur%20Berechnung%20der%20Altersrente%20in%20der%20BVG-Vorsorgeregelung%E2%80%A6.md) | Verordnung über die Umwandlungssätze zur Berechnung der Altersrente in der BVG-Vorsorgeregelung der Pensionskasse des Staatspersonals |  | 2005-04-01 | 2005-04-01 |
 | [122.73.61](122.73.61%20Reglement%20%C3%BCber%20den%20Sozialfonds.md) | Reglement über den Sozialfonds |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
