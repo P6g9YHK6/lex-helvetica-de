@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
@@ -17,4 +17,4 @@
 | [50](50%20Verkehr/) | Verkehr - Transport | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="50%20Verkehr/50.1%20Strassen%2C%20Wege/">50.1</a> Strassen, Wege (2)<br>📂 <a href="50%20Verkehr/50.2%20Schifffahrt/">50.2</a> Schifffahrt (2)<br>📂 <a href="50%20Verkehr/50.3%20Bahnen%2C%20Skilifte/">50.3</a> Bahnen, Skilifte (2)</details> |
 | [60](60%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="60%20Landwirtschaft/60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/">60.2</a> Tierzucht, Tierseuchen, Viehhandel (1)</details> |
 | [70](70%20Handel/) | Handel - Gewerbe - Industrie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Handel/70.1%20Allgemeine%20Massnahmen/">70.1</a> Allgemeine Massnahmen (1)<br>📂 <a href="70%20Handel/70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/">70.2</a> Gastgewerbe, Ski- und Bergführerwesen, Tourismus (1)</details> |
-| [9](9%20Privatrecht/) | Privatrecht - Zivilprozess - Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Privatrecht/9.3%20Zivilrecht/">9.3</a> Zivilrecht (1)</details> |
+| [9](9%20Privatrecht/) | Privatrecht - Zivilprozess - Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Privatrecht/9.2%20Grundlagen%20der%20Zivilrechtspflege/">9.2</a> Grundlagen der Zivilrechtspflege (1)<br>📂 <a href="9%20Privatrecht/9.3%20Zivilrecht/">9.3</a> Zivilrecht (1)</details> |
