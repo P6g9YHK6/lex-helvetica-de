@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.51](721.51%20Interkantonale%20Vereinbarung%20%28Gegenrechtsvereinbarung%29%20%C3%BCber%20die%20Vergabe%20von%20Arbeiten%20und%20Lieferungen%E2%80%A6.md) | Interkantonale Vereinbarung (Gegenrechtsvereinbarung) über die Vergabe von Arbeiten und Lieferungen des Baugewerbes für die kantonale Verwaltung |  | 1994-04-08 | 1994-04-08 |
+| [721.56](721.56%20Weisungen%20%C3%BCber%20die%20Anpassung%20von%20Honorarans%C3%A4tzen%20f%C3%BCr%20Architektur-%20und%20Ingenieurauftr%C3%A4ge%20per%201.%E2%80%A6.md) | Weisungen über die Anpassung von Honoraransätzen für Architektur- und Ingenieuraufträge per 1. Januar 1996 |  | 1996-03-05 | 1996-03-05 |
