@@ -3,8 +3,8 @@ sr: "843"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000901/de"
-version_date: "2000-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20031001/de"
+version_date: "2003-10-01"
 type: "Bundesgesetz"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,17 +15,18 @@ source_format: "pdf-a"
 
 ## (WEG)[^weg_1-1]
 
-vom 4. Oktober 1974 (Stand am 2. August 2000)
+vom 4. Oktober 1974 (Stand am 2. September 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 34<sup>sexies</sup> der Bundesverfassung[^weg_1-2],[^weg_1-3] nach Einsicht in die Botschaft des Bundesrates vom 17. September 1973<sup>4</sup>,
+gestützt auf Artikel 34<sup>sexies</sup> der Bundesverfassung[^weg_1-2],[^weg_1-3] nach Einsicht in die Botschaft des Bundesrates vom 17. September 1973[^weg_1-4],
 
 beschliesst:
 
 [^weg_1-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
 [^weg_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht heute Art. 108 der BV vom 18. April 1999 (SR 101).
-[^weg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). BBl 1973 II 679
+[^weg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
+[^weg_1-4]: BBl 1973 II 679
 
 ## Einleitung
 
@@ -344,11 +345,20 @@ Die Restfinanzierungshilfe wird dem Eigentümer gewährt, der sich zur Rückzahl
 
 <sup>1</sup> Entstehen infolge besonderer Umstände Mietzinsausfälle oder wird der Mietzinsplan zuungunsten des Eigentümers geändert, so kann ihm der Bund zur Erfüllung der Verpflichtungen aus dem Finanzierungs- und Tilgungsplan zusätzliche Vorschüsse oder, wenn es die Umstände rechtfertigen, nicht rückzahlbare Zuschüsse gewähren. Nötigenfalls können die Rückzahlungen von Vorschüssen gestundet werden.
 
-<sup>2</sup> Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse kann der Bund erlassen. Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können oder bei der Zwangsverwertung von Liegenschaften.[^art_40-1]
+<sup>2</sup> Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse werden vom Bund erlassen, soweit:
+
+- a. sie nach dem Finanzierungs- und Tilgungsplan bis zu diesem Zeitpunkt nicht zur Rückzahlung fällig geworden sind; und
+
+die fälligen Vorschüsse und Zinsbetreffnisse bezahlt sind.[^art_40-1]
+
+- b.
+
+<sup>2bis</sup> Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können, oder bei der Zwangsverwertung von Liegenschaften.[^art_40-2]
 
 <sup>3</sup> Der Bundesrat ordnet die Einzelheiten.
 
-[^art_40-1]: Satz eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
+[^art_40-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
+[^art_40-2]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
 
 #### Art. 41 Sicherung des Aufschubs der Eigenkapitalverzinsung <a id="art-41"></a>
 
@@ -376,13 +386,19 @@ Der Bundesrat ordnet die Voraussetzungen, unter denen Bundeshilfe an die Erneuer
 
 Die Bauvorhaben müssen den Anforderungen der Landes-, Regional- und Ortsplanung, den Mindestvorschriften über Grösse und Ausstattung sowie den Anforderungen der Baurationalisierung entsprechen, sich in bezug auf Land- und Baukosten an die jeweils geltenden Grenzen halten und den in der betreffenden Region bestehenden Wohnbedürfnissen Rechnung tragen, insbesondere durch Einbezug von Wohnungen für Betagte, Invalide, kinderreiche Familien und Personen mit beschränkten Erwerbsmöglichkeiten.
 
-#### Art. 45 Mietzinsüberwachung <a id="art-45"></a>
+#### Art. 45[^art_45-1] <a id="art-45"></a>
 
-Die auf Grund dieses Gesetzes verbilligten Mietzinse unterliegen bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbeträge, mindestens aber während 25 Jahren bzw. bis zum Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) einer amtlichen Mietzinsüberwachung. Die von den zuständigen Behörden festgelegten Mietzinse dürfen während dieser Zeit nur im Rahmen der vom Bundesrat zu ordnenden Mietzinsanpassungen geändert werden.
+Mietzinsüberwachung
+
+<sup>1</sup> Die auf Grund dieses Gesetzes verbilligten Mietzinse unterliegen bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbeträge, mindestens aber während 25 Jahren, einer amtlichen Mietzinsüberwachung. Diese kann vorzeitig beendet werden beim Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) oder nach Vorliegen eines öffentlich-rechtlichen Aufhebungsvertrages.
+
+<sup>2</sup> Die von den zuständigen Behörden festgelegten Mietzinse dürfen während der Dauer der Mietzinsüberwachung nur im Rahmen der vom Bundesrat zu ordnenden Mietzinsanpassungen geändert werden.
+
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
 
 #### Art. 46 Zweckerhaltung <a id="art-46"></a>
 
-<sup>1</sup> Die mit Hilfe der besonderen Massnahmen zur Verbilligung der Mietzinse erstellten oder erneuerten Wohnungen dürfen bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbetreffnisse, mindestens aber während 25 Jahren bzw. bis zum Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) nur für Wohnzwecke verwendet werden.
+<sup>1</sup> Die mit Hilfe der besonderen Massnahmen zur Verbilligung der Mietzinse erstellten oder erneuerten Wohnungen dürfen bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbetreffnisse, mindestens aber während 25 Jahren bzw. bis zum Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) nur für Wohnzwecke verwendet werden. Eine vorzeitige Beendigung der Bundeshilfe und des Zweckerhaltungsgebots ist durch öffentlich-rechtlichen Aufhebungsvertrag frühestens nach Ablauf von 15 Jahren seit Beginn der Bundeshilfe möglich. Voraussetzung ist, dass zu diesem Zeitpunkt kein Haushalt mehr Anspruch auf die Zusatzverbilligung II nach der Verordnung zum Wohnbau- und Eigentumsförderungsgesetz vom 30. November 1981[^art_46-1] hat, die Vorschüsse und Zinsbetreffnisse zurückbezahlt sind und der Bund aus der Bürgschaft entlassen worden ist.[^art_46-2]
 
 <sup>2</sup> Zur Sicherung des Zweckentfremdungsverbots steht dem Bund bis zur vollständigen Tilgung der Bundesvorschüsse und Zinsbetreffnisse, mindestens aber während 25 Jahren bzw. bis zum Erlass der Vorschüsse und Zinsbetreffnisse (Art. 40) ein gesetzliches Kaufs- und Vorkaufsrecht in der Höhe der Selbstkosten zu.
 
@@ -391,6 +407,9 @@ Die auf Grund dieses Gesetzes verbilligten Mietzinse unterliegen bis zur vollst�
 <sup>4</sup> Vorkaufs- und Kaufsrecht können den Kantonen, Gemeinden sowie Organisationen und Trägern des gemeinnützigen Wohnungsbaus abgetreten werden. Die zuständige Bundesstelle kann unter den in den Ausführungsvorschriften zu umschreibenden Voraussetzungen auf das Kaufsrecht verzichten.
 
 <sup>5</sup> Die weiteren Einzelheiten ordnet der Bundesrat.
+
+[^art_46-1]: SR 843.1
+[^art_46-2]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
 
 ## 3. Teil: Förderung des Erwerbs von Wohnungs- und Hauseigentum
 
@@ -507,9 +526,10 @@ Verfügungen des Bundesamtes unterliegen der Beschwerde an die Rekurskommission 
 
 ### Art. 60 Ergänzendes Recht <a id="art-60"></a>
 
-Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des Zivilrechts (ZGB[^art_60-1] und OR<sup>21</sup>) Anwendung.
+Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des Zivilrechts (ZGB[^art_60-1]und OR[^art_60-2] Anwendung.
 
-[^art_60-1]: SR 210 SR 220
+[^art_60-1]: SR 210
+[^art_60-2]: SR 220
 
 ## 6. Teil: Schlussbestimmungen
 
@@ -567,9 +587,13 @@ Datenbearbeitung
 
 <sup>4</sup> Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember 1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem Zweck werden für Beiträge nach Artikel 7 Absätze 1–3[^art_65-3] und Artikel 9 Absatz 3 des genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 
+<sup>5</sup> Mit Inkrafttreten des Wohnraumförderungsgesetzes vom 21. März 2003[^art_65-4] wird Bundeshilfe nur noch nach neuem Recht zugesichert.[^art_65-5]
+
 [^art_65-1]: SR 842
 [^art_65-2]: SR 700
 [^art_65-3]: Abs. 3 ist aufgehoben.
+[^art_65-4]: SR 842
+[^art_65-5]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
 
 ### Art. 66 Mitwirkung der Kantone <a id="art-66"></a>
 
@@ -587,6 +611,8 @@ Der Bundesrat ist mit dem Vollzug beauftragt. Er erlässt die nötigen Ausführu
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Datum des Inkrafttretens: 1. Januar 1975<sup>28</sup>
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-BRB vom 10. März 1975 (AS 1975 518)
+Datum des Inkrafttretens: 1. Januar 197534
+
+<sup>34</sup> BRB vom 10. März 1975 (AS 1975 518)
