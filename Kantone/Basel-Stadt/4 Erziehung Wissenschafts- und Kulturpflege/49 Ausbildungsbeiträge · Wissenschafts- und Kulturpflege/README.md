@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [491](491%20Ausbildungsbeitr%C3%A4ge/) | Ausbildungsbeiträge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="491%20Ausbildungsbeitr%C3%A4ge/491.800%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Kredites%20zur%20Ausbildung%20und%20Betreuung%20von%20Studentinnen%E2%80%A6.md">491.800</a> Reglement über die Verwendung des Kredites zur Ausbildung und Betreuung von Studentinnen und Studenten sowie anderen Nachwuchskräften aus Entwicklungsländern</details> |
 | [494](494%20F%C3%B6rderung%20von%20Wissenschaft%2C%20Kunst%20und%20Kultur/) | Förderung von Wissenschaft, Kunst und Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="494%20F%C3%B6rderung%20von%20Wissenschaft%2C%20Kunst%20und%20Kultur/494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%28Amerbach-Preis%29.md">494.400</a> Ordnung für den Preis der Universität Basel</details> |
