@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 96](https://img.shields.io/badge/Erlasse-96-A3261F)
+![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
 
 ## Bereiche
 
@@ -102,6 +102,7 @@
 | [0.142.116.912](0.142.116.912%20Notenaustausch%20mit%20Slowenien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281992%29.md) | Notenaustausch vom 3./5. August 1992 zwischen der Schweiz und Slowenien über die gegenseitige Aufhebung der Visumpflicht |  | 1992-09-04 | 1992-09-04 ([AS 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.117.147](0.142.117.147%20Vereinbarung%20mit%20Schweden%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 16. März 1948 zwischen der Schweiz und Schweden über die Zulassung von Stagiaires |  | 1948-03-16 | 1948-03-16 ([AS 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.117.437](0.142.117.437%20Abkommen%20mit%20der%20Regierung%20der%20Tschechischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281997%29.md) | Abkommen vom 19. Mai 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik über den Austausch von Stagiaires |  | 1997-06-06 | 1997-06-06 ([AS 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
 | [0.142.117.452](0.142.117.452%20Briefwechsel%20mit%20Thailand%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20von%20Diplomaten%E2%80%A6%20%281990%29.md) | Briefwechsel vom 30. Juli 1990 zwischen der Schweiz und Thailand über die Aufhebung der Visumpflicht für Inhaber von Diplomaten-, Dienst- oder Sonderpässen |  | 1990-08-29 | 1990-08-29 ([AS 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Niederlassungsabkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 13. Dezember 1930 zwischen der Schweiz und der Türkischen Republik (mit Unterzeichnungsprotokoll) |  | 1932-04-16 | 1932-04-16 ([AS 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
