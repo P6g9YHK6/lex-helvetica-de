@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.747.305.11](0.747.305.11%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20das%20K%C3%BCstenmeer%20und%20die%20Anschlusszone%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über das Küstenmeer und die Anschlusszone |  | 1966-06-17 | 2004-04-26 ([AS 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
 | [0.747.305.411](0.747.305.411%20Internationales%20Freibord-%C3%9Cbereinkommen%20%281966%29.md) | Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen) |  | 1968-07-23 | 2003-09-25 ([AS 2004 111](https://fedlex.data.admin.ch/eli/oc/2004/8)) |
 | [0.747.305.91](0.747.305.91%20Abkommen%20zur%20Schaffung%20einer%20Internationalen%20Seeschifffahrts-Organisation%20%281948%29.md) | Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen) |  | 1958-03-17 | 2003-08-27 ([AS 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
 | [0.747.363.321](0.747.363.321%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationalen%20Regeln%20zur%20Verh%C3%BCtung%E2%80%A6%20%28mit%20Seestrassenordnung%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen) |  | 1977-07-15 | 2003-11-29 ([AS 2025 322](https://fedlex.data.admin.ch/eli/oc/2025/322)) |
