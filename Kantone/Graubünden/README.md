@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -11,7 +11,7 @@
 | [1](1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/) | Grundlagen, Bürgerrecht, Organisation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20B%C3%BCrgerrecht%2C%20Organisation/17%20Organisation%20des%20Kantons/">17</a> Organisation des Kantons (1)</details> |
 | [2](2%20Zivilrecht%2C%20Vollstreckung/) | Zivilrecht, Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (1)</details> |
 | [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (1)</details> |
-| [4](4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/) | Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/42%20Erziehung/">42</a> Erziehung (1)</details> |
+| [4](4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/) | Kirche, Erziehung, Berufsbildung, Kultur, Naturschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/41%20Kirche/">41</a> Kirche (1)<br>📂 <a href="4%20Kirche%2C%20Erziehung%2C%20Berufsbildung%2C%20Kultur%2C%20Naturschutz/42%20Erziehung/">42</a> Erziehung (1)</details> |
 | [7](7%20Finanzwesen%2C%20Regalien/) | Finanzwesen, Regalien | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Finanzwesen%2C%20Regalien/72%20Steuern/">72</a> Steuern (1)<br>📂 <a href="7%20Finanzwesen%2C%20Regalien/76%20Fischereiregal/">76</a> Fischereiregal (2)</details> |
 | [8](8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/) | Planung, Bau, Wasserwirtschaft, Gewässerschutz, Umweltschutz, Gebäude- und Elementarschadenversicherung, Schätzungen, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/80%20Planung%2C%20Bau/">80</a> Planung, Bau (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wirtschaftsf%C3%B6rderung%2C%20Handel%2C%20Industrie%2C%20Gewerbe/">93</a> Wirtschaftsförderung, Handel, Industrie, Gewerbe (1)</details> |
