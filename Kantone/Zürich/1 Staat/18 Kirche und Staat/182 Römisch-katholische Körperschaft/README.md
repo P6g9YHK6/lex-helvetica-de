@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [182.11](182.11%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Festlegung%20der%20Grenzen%20der%20r%C3%B6misch-katholischen%E2%80%A6.md) | Beschluss des Regierungsrates über die Festlegung der Grenzen der römisch-katholischen Kirchgemeinden im Gebiete der Stadt Zürich |  | 1984-01-01 | 1984-01-01 |
+| [182.2](182.2%20Gesch%C3%A4ftsordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission.md) | Geschäftsordnung der römisch-katholischen Zentralkommission |  | 1990-12-10 | 1990-12-10 |
 | [182.22](182.22%20Verordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission%20%C3%BCber%20die%20Neuwahl%20von%20Pfarrern%20%28RWPP%29.md) | Verordnung der römisch-katholischen Zentralkommission über die Neuwahl von Pfarrern | RWPP | 1964-09-09 | 1964-09-09 |
 | [182.33](182.33%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Beiträge an die Finanzierung regionaler Jugendseelsorger |  | 1987-06-12 | 1987-06-12 |
