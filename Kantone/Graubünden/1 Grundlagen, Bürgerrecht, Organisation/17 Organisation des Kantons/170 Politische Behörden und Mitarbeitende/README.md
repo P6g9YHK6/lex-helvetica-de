@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [170.380](170.380%20Geh%C3%A4lter%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gehälter der Mitglieder der Regierung | GGVR | 1994-09-29 | 1994-09-29 |
 | [170.385](170.385%20Verordnung%20%C3%BCber%20die%20Sparversicherung%20und%20die%20Ruhegeh%C3%A4lter%20f%C3%BCr%20die%20Mitglieder%20der%20Regierung.md) | Verordnung über die Sparversicherung und die Ruhegehälter für die Mitglieder der Regierung |  | 1993-05-26 | 1993-05-26 |
 | [170.390](170.390%20Verordnung%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20fr%C3%BCherer%20Mitglieder%20der%20Regierung.md) | Verordnung über die Ruhegehälter früherer Mitglieder der Regierung |  | 1962-01-01 | 1962-01-01 |
 | [170.395](170.395%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20des%20Grossen%20Rates%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20fr%C3%BCherer%20Mitglieder%E2%80%A6.md) | Ausführungsbestimmungen zur Verordnung des Grossen Rates vom 22. November 1961 über die Ruhegehälter früherer Mitglieder der Regierung |  | 1962-01-01 | 1962-01-01 |
