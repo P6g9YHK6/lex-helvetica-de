@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [714.1](714.1%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalgesetz%29.md) | Gesetz über das Kantonsspital | Spitalgesetz | 2004-07-01 | 2004-07-01 |
 | [714.11](714.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Kantonsspital | Spitalverordnung | 2001-01-01 | 2001-01-01 |
 | [714.111](714.111%20Landratsbeschluss%20%C3%BCber%20das%20Dotationskapital%20des%20Kantonsspitals%20Nidwalden.md) | Landratsbeschluss über das Dotationskapital des Kantonsspitals Nidwalden |  | 2001-01-01 | 2001-01-01 |
 | [714.121](714.121%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20und%20Taxen%20des%20Kantonsspitals%20%28Spitaltaxverordnung%29.md) | Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals | Spitaltaxverordnung | 1995-01-01 | 1995-01-01 |
