@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.946](0.946%20Aussenhandel/) | Aussenhandel | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.946%20Aussenhandel/0.946.2%20Ein-%20und%20Ausfuhr/">0.946.2</a> Ein- und Ausfuhr. Zahlungsverkehr (6)</details> |
+| [0.946](0.946%20Aussenhandel/) | Aussenhandel | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.946%20Aussenhandel/0.946.2%20Ein-%20und%20Ausfuhr/">0.946.2</a> Ein- und Ausfuhr. Zahlungsverkehr (7)</details> |
