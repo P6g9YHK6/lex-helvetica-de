@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [415.311](415.311%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Landsgemeindebeschluss über den Beitritt zur interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-04-27 | 1980-04-27 |
 | [415.312](415.312%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Universitätsvereinbarung |  | 1998-01-29 | 1998-01-29 |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
+| [415.511](415.511%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-11-25 | 1999-11-25 |
