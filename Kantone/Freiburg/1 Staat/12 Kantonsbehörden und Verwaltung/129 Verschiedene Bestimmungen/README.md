@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [129.2](129.2%20Siegel/) | Siegel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="129.2%20Siegel/129.2.1%20Dekret%20bestimmend%20die%20Siegel%20der%20obern%20Beh%C3%B6rden.md">129.2.1</a> Dekret bestimmend die Siegel der obern Behörden</details> |
+| [129.3](129.3%20Amtliche%20Feierlichkeiten/) | Amtliche Feierlichkeiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="129.3%20Amtliche%20Feierlichkeiten/129.3.21%20Beschluss%20betreffend%20die%20Festsetzung%20des%20Rangs%20der%20untergeordneten%20Beh%C3%B6rden%20bei%20den%20%C3%B6ffentlichen%E2%80%A6.md">129.3.21</a> Beschluss betreffend die Festsetzung des Rangs der untergeordneten Behörden bei den öffentlichen Feierlichkeiten</details> |
