@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 1999-07-01 ([AS 1999 1523](https://fedlex.data.admin.ch/eli/oc/1999/229)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 1999-10-01 ([AS 1999 2622](https://fedlex.data.admin.ch/eli/oc/1999/412)) |
