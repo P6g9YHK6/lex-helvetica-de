@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [922.1](922.1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="922.1%20Allgemeines/922.11%20Gesetz%20%C3%BCber%20Jagd%20und%20Wildtierschutz%20%28JWG%29.md">922.11</a> Gesetz über Jagd und Wildtierschutz</details> |
+| [922.1](922.1%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="922.1%20Allgemeines/922.11%20Gesetz%20%C3%BCber%20Jagd%20und%20Wildtierschutz%20%28JWG%29.md">922.11</a> Gesetz über Jagd und Wildtierschutz<br>📄 <a href="922.1%20Allgemeines/922.111.1%20Direktionsverordnung%20%C3%BCber%20die%20Jagd%20%28JaDV%29.md">922.111.1</a> Direktionsverordnung über die Jagd</details> |
 | [922.5](922.5%20Wildsch%C3%A4den/) | Wildschäden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="922.5%20Wildsch%C3%A4den/922.51%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Entsch%C3%A4digung%20von%20Wildsch%C3%A4den%20%28Wildschadenverordnung%2C%20WSV%29.md">922.51</a> Verordnung über die Verhütung und Entschädigung von Wildschäden</details> |
