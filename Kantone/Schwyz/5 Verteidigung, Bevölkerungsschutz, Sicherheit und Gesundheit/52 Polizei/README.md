@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [520.110](520.110%20Verordnung%20%C3%BCber%20die%20Kantonspolizei%20%28Polizeiverordnung%29.md) | Verordnung über die Kantonspolizei | Polizeiverordnung | 2003-01-01 | 2003-01-01 |
+| [520.111](520.111%20Dienstreglement%20der%20Kantonspolizei%20%28DR%29.md) | Dienstreglement der Kantonspolizei | DR | 2004-09-01 | 2004-09-01 |
 | [520.210](520.210%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt des Kantons Schwyz zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1979-02-08 | 1979-02-08 |
 | [520.210.1](520.210.1%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1980-02-27 | 1980-02-27 |
 | [520.311.1](520.311.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schwyz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%20der%20N%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schwyz über die Ausübung der Autobahnpolizei auf der N 3 |  | 1994-11-29 | 1994-11-29 |
