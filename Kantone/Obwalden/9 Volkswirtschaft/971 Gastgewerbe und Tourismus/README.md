@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [971.11](971.11%20Gastgewerbeverordnung%20%28GGV%29.md) | Gastgewerbeverordnung | GGV | 1997-11-01 | 1997-11-01 |
 | [971.211](971.211%20Regierungsratsbeschluss%20%C3%BCber%20bauliche%20Richtlinien%20f%C3%BCr%20Gastwirtschaftsbetriebe.md) | Regierungsratsbeschluss über bauliche Richtlinien für Gastwirtschaftsbetriebe |  | 1981-01-01 | 1981-01-01 |
 | [971.41](971.41%20Verordnung%20%C3%BCber%20das%20Kampieren.md) | Verordnung über das Kampieren |  | 1977-05-01 | 1977-05-01 |
