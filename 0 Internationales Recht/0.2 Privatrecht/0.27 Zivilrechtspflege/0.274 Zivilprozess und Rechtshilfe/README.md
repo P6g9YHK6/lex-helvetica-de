@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.274.181.362](0.274.181.362%20Erkl%C3%A4rung%20mit%20Deutschland%20betreffend%20Vereinfachung%20des%20Rechtshilfeverkehrs%20%281910%29.md) | Erklärung vom 30. April 1910 zwischen der Schweiz und Deutschland betreffend Vereinfachung des Rechtshilfeverkehrs |  | 1910-06-01 | 1910-06-01 ([AS 26 164](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reiche%20betreffend%20den%20unmittelbaren%20Gesch%C3%A4ftsverkehr%E2%80%A6%20%281899%29.md) | Erklärung vom 8./28. November 1899 zwischen der Schweiz und dem Deutschen Reiche betreffend den unmittelbaren Geschäftsverkehr zwischen den beiderseitigen Gerichtsbehörden und den Administrativbehörden für gewerbliches Eigentum |  | 1900-01-01 | 1900-01-01 ([AS 17 619](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
 | [0.274.181.368](0.274.181.368%20Notenaustausch%20mit%20Deutschland%20%C3%BCber%20die%20Vollstreckbarerkl%C3%A4rung%20von%20Kostenentscheidungen%20%281929%29.md) | Notenaustausch vom 24. Dezember 1929 zwischen der Schweiz und Deutschland über die Vollstreckbarerklärung von Kostenentscheidungen |  | 1930-01-01 | 1930-01-01 ([AS 45 627](https://fedlex.data.admin.ch/eli/oc/45/627_653_614)) |
+| [0.274.181.651](0.274.181.651%20Briefwechsel%20%C3%BCber%20die%20Anwendung%2C%20mit%20den%20Bahamas%2C%20des%20schweizerisch-britischen%20Abkommens%E2%80%A6%20%281977%29.md) | Briefwechsel vom 3. März/3. Mai 1977 über die Anwendung, zwischen der Schweiz und den Bahamas, des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht |  | 1977-05-03 | 1977-05-03 ([AS 1977 905](https://fedlex.data.admin.ch/eli/oc/1977/905_905_905)) |
 | [0.274.181.721](0.274.181.721%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20den%20direkten%20gerichtlichen%20Verkehr%20%281900%29.md) | Erklärung vom 29. November 1900 zwischen der Schweiz und Belgien betreffend den direkten gerichtlichen Verkehr |  | 1900-11-29 | 1900-11-29 ([AS 18 295](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20%C3%9Cbereinkunft%20mit%20Belgien%20betreffend%20die%20gegenseitige%20Bewilligung%20des%20Armenrechts%E2%80%A6%20%281886%29.md) | Übereinkunft vom 9. September 1886 zwischen der Schweiz und Belgien betreffend die gegenseitige Bewilligung des Armenrechts im Prozessverfahren |  | 1886-12-30 | 1886-12-30 ([AS 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.431](0.274.183.431%20Briefwechsel-27.%20M%C3%A4rz%201972%20%C3%BCber%20die%20Anwendung%2C%20mit%20den%20Fidschi%2C%20des%20Abkommens%E2%80%A6%20%281972%29.md) | Briefwechsel vom 20. Oktober 1971/27. März 1972 über die Anwendung, zwischen der Schweiz und den Fidschi, des Abkommens vom 3. Dezember 1937 zwischen der Schweiz und Grossbritannien über Zivilprozessrecht |  | 1970-10-10 | 1970-10-10 ([AS 1972 795](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
