@@ -1,0 +1,11 @@
+# 📂 BE 432.2: Volksschule
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [432.27](432.27%20Einfache%20Sonderp%C3%A4dagogische%20Massnahmen/) | Einfache Sonderpädagogische Massnahmen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.27%20Einfache%20Sonderp%C3%A4dagogische%20Massnahmen/432.271%20Dekret%20%C3%BCber%20die%20besonderen%20Klassen%20und%20den%20Spezialunterricht%20der%20Volksschule.md">432.271</a> Dekret über die besonderen Klassen und den Spezialunterricht der Volksschule<br>📄 <a href="432.27%20Einfache%20Sonderp%C3%A4dagogische%20Massnahmen/432.271.1%20Verordnung%20%C3%BCber%20die%20besonderen%20Klassen%20und%20den%20Spezialunterricht%20der%20Volksschule%20%28VMR%29.md">432.271.1</a> Verordnung über die besonderen Klassen und den Spezialunterricht der Volksschule</details> |
