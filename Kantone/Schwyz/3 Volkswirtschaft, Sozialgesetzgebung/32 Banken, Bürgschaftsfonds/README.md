@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [320](320%20Nationalbank/) | Nationalbank | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="320%20Nationalbank/320.110%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20Schwyz%20am%20Kapital%20der%20Schweizerischen%E2%80%A6.md">320.110</a> Kantonsratsbeschluss betreffend Beteiligung des Kantons Schwyz am Kapital der Schweizerischen Nationalbank</details> |
+| [321](321%20Kantonalbank/) | Kantonalbank | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="321%20Kantonalbank/321.120%20Kantonsratsbeschluss%20%C3%BCber%20eine%20Erh%C3%B6hung%20des%20Dotationskapitals%20der%20Kantonalbank%20Schwyz.md">321.120</a> Kantonsratsbeschluss über eine Erhöhung des Dotationskapitals der Kantonalbank Schwyz</details> |
 | [323](323%20Banken%20und%20Sparkassen/) | Banken und Sparkassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="323%20Banken%20und%20Sparkassen/323.111%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Banken%20und%20Sparkassen.md">323.111</a> Regierungsratsbeschluss betreffend den Vollzug des Bundesgesetzes über die Banken und Sparkassen</details> |
