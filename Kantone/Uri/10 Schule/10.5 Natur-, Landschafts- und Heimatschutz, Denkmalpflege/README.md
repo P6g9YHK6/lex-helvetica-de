@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
-| [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 1971-05-10 |
+| [10.5121](10.5121%20Vollzugsbestimmungen%20betreffend%20Pflanzenschutz%20und%20Alpenblumenverkauf.md) | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf |  | 1971-05-10 | 1971-06-10 |
