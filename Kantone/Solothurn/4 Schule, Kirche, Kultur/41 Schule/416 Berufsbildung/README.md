@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.111](416.111%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28GBB%29.md) | Gesetz über die Berufsbildung | GBB | 1996-08-01 | 1996-08-01 |
+| [416.112](416.112%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 1997-08-01 | 1997-08-01 |
 | [416.115](416.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%E2%80%A6%20%28Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des beruflichen Unterrichts | Schulgeldvereinbarung | 1992-02-24 | 1992-02-24 |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
 | [416.142](416.142%20Notengebung%20an%20den%20Berufsschulen.md) | Notengebung an den Berufsschulen |  | 1993-04-30 | 1993-04-30 |
