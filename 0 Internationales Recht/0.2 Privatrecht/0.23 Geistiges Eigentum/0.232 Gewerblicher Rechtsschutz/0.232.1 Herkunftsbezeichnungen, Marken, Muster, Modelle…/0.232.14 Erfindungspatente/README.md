@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [0.232.142.22](0.232.142.22%20Protokoll%20%C3%BCber%20die%20gerichtliche%20Zust%C3%A4ndigkeit%20und%20die%20Anerkennung%E2%80%A6%20%28Anerkennungsprotokoll%29.md) | Protokoll vom 5. Oktober 1973 über die gerichtliche Zuständigkeit und die Anerkennung von Entscheidungen über den Anspruch auf Erteilung eines europäischen Patents (Anerkennungsprotokoll) |  | 1977-10-07 | 1977-10-07 ([AS 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.149.136](0.232.149.136%20%C3%9Cbereinkommen%20mit%20Deutschland%20betreffend%20den%20gegenseitigen%20Patent-%2C%20Muster-%20und%20Markenschutz%20%281892%29.md) | Übereinkommen vom 13. April 1892 zwischen der Schweiz und Deutschland betreffend den gegenseitigen Patent-, Muster- und Markenschutz |  | 1894-08-16 | 1894-08-16 ([AS 14 375](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
 | [0.232.149.281](0.232.149.281%20Briefwechsel%20mit%20der%20Republik%20Korea%20%C3%BCber%20die%20gegenseitige%20Gew%C3%A4hrleistung%20und%20den%20gegenseitigen%E2%80%A6%20%281977%29.md) | Briefwechsel vom 12. Dezember 1977 zwischen der Schweiz und der Republik Korea über die gegenseitige Gewährleistung und den gegenseitigen Schutz der Rechte aus Erfindungspatenten und Marken |  | 1977-12-12 | 1977-12-12 ([AS 1977 2431](https://fedlex.data.admin.ch/eli/oc/1977/2431_2431_2431)) |
+| [0.232.149.514.1](0.232.149.514.1%20Ausf%C3%BChrungsvereinbarung%20zum%20schweizerisch-liechtensteinischen%20Patentschutzvertrag%20%281979%29.md) | Ausführungsvereinbarung vom 10. Dezember 1979 zum schweizerisch-liechtensteinischen Patentschutzvertrag |  | 1980-04-01 | 1980-04-01 ([AS 1980 293](https://fedlex.data.admin.ch/eli/oc/1980/293_293_293)) |
