@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [531.1](531.1%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.1%20Allgemeine%20Bestimmungen/531.11%20Verordnung%20%C3%BCber%20Organisation%20und%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20Landesversorgung%29.md">531.11</a> Verordnung über Organisation und Aufgaben der wirtschaftlichen Landesversorgung (Organisationsverordnung Landesversorgung)</details> |
-| [531.2](531.2%20Vorratshaltung/) | Vorratshaltung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.2%20Vorratshaltung/531.21%20Pflichtlagerhaltung/">531.21</a> Pflichtlagerhaltung (9)</details> |
+| [531.1](531.1%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.1%20Allgemeine%20Bestimmungen/531.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20wirtschaftlichen%E2%80%A6%20%28Organisationsverordnung%20Landesversorgung%29.md">531.11</a> Verordnung vom 6. Juli 1983 über die Organisation der wirtschaftlichen Landesversorgung (Organisationsverordnung Landesversorgung)<br>📄 <a href="531.1%20Allgemeine%20Bestimmungen/531.12%20Verordnung%20%C3%BCber%20die%20Vorbereitungsmassnahmen%20der%20wirtschaftlichen%20Landesversorgung.md">531.12</a> Verordnung vom 2. Juli 2003 über die Vorbereitungsmassnahmen der wirtschaftlichen Landesversorgung</details> |
+| [531.2](531.2%20Vorratshaltung/) | Vorratshaltung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="531.2%20Vorratshaltung/531.21%20Pflichtlagerhaltung/">531.21</a> Pflichtlagerhaltung (11)</details> |
+| [531.3](531.3%20Nutzung%20einheimischer%20Ressourcen/) | Nutzung einheimischer Ressourcen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.3%20Nutzung%20einheimischer%20Ressourcen/531.35%20Verordnung%20%C3%BCber%20die%20Vollzugsorganisation%20der%20wirtschaftlichen%20Landesversorgung%20im%20Bereiche%E2%80%A6%20%28VOEW%29.md">531.35</a> Verordnung vom 17. Februar 1993 über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft (VOEW)</details> |
 | [531.4](531.4%20Transporte/) | Transporte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="531.4%20Transporte/531.44%20Verordnung%20%C3%BCber%20die%20Verb%C3%BCrgung%20von%20Darlehen%20zur%20Finanzierung%20schweizerischer%20Hochseeschiffe.md">531.44</a> Verordnung vom 14. Juni 2002 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe</details> |
 
 ## Erlasse
@@ -17,3 +18,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [531](531%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28Landesversorgungsgesetz%2C%20LVG%29.md) | Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG) | LVG | 1983-09-01 | 2001-07-01 ([AS 2001 1439](https://fedlex.data.admin.ch/eli/oc/2001/205)) |
+| [531.711](531.711%20Verordnung%20%C3%BCber%20die%20Bundeskriegstransportversicherung%20%28VBKV%29.md) | Verordnung vom 7. Mai 1986 über die Bundeskriegstransportversicherung (VBKV) | VBKV | 1986-06-01 | 2003-08-01 ([AS 2003 2167](https://fedlex.data.admin.ch/eli/oc/2003/318)) |
