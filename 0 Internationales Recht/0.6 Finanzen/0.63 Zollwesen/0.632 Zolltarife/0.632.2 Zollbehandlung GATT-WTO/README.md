@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.632.211.2](0.632.211.2%20Warenliste%20der%20Schweizerischen%20Eidgenossenschaft%20%281958%29.md) | Warenliste der Schweizerischen Eidgenossenschaft |  | 1960-01-01 | 1960-01-01 ([AS 1959 1823](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
+| [0.632.291.361](0.632.291.361%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Regelung%20allgemeiner%20Zollfragen%20%281958%29.md) | Abkommen vom 21. November 1958 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Regelung allgemeiner Zollfragen |  | 1960-05-01 | 1960-05-01 ([AS 1960 406](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Tarif%C3%BCbereinkunft%20mit%20der%20Benelux%20%281959%29.md) | Tarifübereinkunft vom 21. April 1959 mit der Benelux |  | 1960-01-01 | 1960-01-01 ([AS 1959 1891](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20Briefwechsel%20mit%20der%20Benelux%20betreffend%20die%20Aufhebungen%20des%20Einfuhrzolles%20von%20bestimmten%E2%80%A6%20%281958%29.md) | Briefwechsel vom 14. November 1958 mit der Benelux betreffend die Aufhebungen des Einfuhrzolles von bestimmten schweizerischen Maschinen |  | 1960-01-01 | 1960-01-01 ([AS 1959 1904](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
 | [0.632.293.141](0.632.293.141%20Protokoll%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20betreffend%20die%20Z%C3%B6lle%20%281959%29.md) | Protokoll vom 28. Februar 1959 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark betreffend die Zölle |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
