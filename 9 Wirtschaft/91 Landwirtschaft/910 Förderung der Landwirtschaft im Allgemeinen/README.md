@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [910.124](910.124%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Mindestanforderungen%20an%20die%20Kontrolle%20der%20gesch%C3%BCtzten%E2%80%A6.md) | Verordnung des WBF vom 11. Juni 1999 über die Mindestanforderungen an die Kontrolle der geschützten Ursprungsbezeichnungen und geografischen Angaben (Verordnung über die Kontrolle der GUB und GGA) |  | 1999-07-01 | 1999-07-01 ([AS 1999 2214](https://fedlex.data.admin.ch/eli/oc/1999/350)) |
 | [910.13](910.13%20Verordnung%20%C3%BCber%20die%20Direktzahlungen%20an%20die%20Landwirtschaft%20%28Direktzahlungsverordnung%2C%20DZV%29.md) | Verordnung vom 7. Dezember 1998 über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) | DZV | 1999-01-01 | 2001-01-01 ([AS 2001 232](https://fedlex.data.admin.ch/eli/oc/2001/48)) |
 | [910.132.4](910.132.4%20Verordnung%20des%20EVD%20%C3%BCber%20besonders%20tierfreundliche%20Stallhaltungssysteme%20%28BTS-Verordnung%29.md) | Verordnung des EVD vom 7. Dezember 1998 über besonders tierfreundliche Stallhaltungssysteme (BTS-Verordnung) | BTS | 1999-01-01 | 2001-01-01 ([AS 2001 237](https://fedlex.data.admin.ch/eli/oc/2001/49)) |
+| [910.132.5](910.132.5%20Verordnung%20des%20EVD%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Auslauf%20von%20Nutztieren%20im%20Freien%20%28RAUS-Verordnung%29.md) | Verordnung des EVD vom 7. Dezember 1998 über den regelmässigen Auslauf von Nutztieren im Freien (RAUS-Verordnung) | RAUS | 1999-01-01 | 2001-01-01 ([AS 2001 242](https://fedlex.data.admin.ch/eli/oc/2001/50)) |
 | [910.133](910.133%20Verordnung%20%C3%BCber%20S%C3%B6mmerungsbeitr%C3%A4ge%20%28S%C3%B6mmerungsbeitragsverordnung%2C%20S%C3%B6BV%29.md) | Verordnung vom 29. März 2000 über Sömmerungsbeiträge (Sömmerungsbeitragsverordnung, SöBV) | SöBV | 2000-05-01 | 2000-05-01 ([AS 2000 1105](https://fedlex.data.admin.ch/eli/oc/2000/175)) |
 | [910.133.2](910.133.2%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Bewirtschaftung%20von%20S%C3%B6mmerungsbetrieben.md) | Verordnung des BLW vom 29. März 2000 über die Bewirtschaftung von Sömmerungsbetrieben |  | 2000-05-01 | 2000-05-01 ([AS 2000 1113](https://fedlex.data.admin.ch/eli/oc/2000/176)) |
 | [910.17](910.17%20Verordnung%20%C3%BCber%20Fl%C3%A4chen-%20und%20Verarbeitungsbeitr%C3%A4ge%20im%20Ackerbau%20%28Ackerbaubeitragsverordnung%2C%20ABBV%29.md) | Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV) | ABBV | 1999-01-01 | 2000-01-01 ([AS 2000 380](https://fedlex.data.admin.ch/eli/oc/2000/74)) |
