@@ -2,13 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2000-04-01 |
+| [417.11](417.11%20Gesetz%20betreffend%20die%20Schaffung%20einer%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik%20%28TS%29%20in%20Siders.md) | Gesetz betreffend die Schaffung einer kantonalen Technikerschule für Informatik (TS) in Siders |  | 2000-04-01 | 2000-04-01 |
 | [417.115](417.115%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20kantonalen%20Technikerschule%E2%80%A6.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der kantonalen Technikerschule für Informatik (TS) in Siders |  | 1988-12-14 | 1988-12-14 |
 | [417.120](417.120%20Reglement%20betreffend%20die%20kantonalen%20Zertifikate%2C%20die%20von%20der%20H%C3%B6heren%20Fachschule%E2%80%A6.md) | Reglement betreffend die kantonalen Zertifikate, die von der Höheren Fachschule für Wirtschaftsinformatik verliehen werden |  | 1999-09-01 | 1999-09-01 |
 | [417.22](417.22%20Gesetz%20%C3%BCber%20die%20Schaffung%20eines%20sozialp%C3%A4dagogischen%20Ausbildungszentrums.md) | Gesetz über die Schaffung eines sozialpädagogischen Ausbildungszentrums |  | 1989-02-01 | 1989-02-01 |
+| [417.23](417.23%20Gesetz%20%C3%BCber%20die%20Schaffung%20einer%20Schweizerischen%20Tourismusfachschule.md) | Gesetz über die Schaffung einer Schweizerischen Tourismusfachschule |  | 2000-04-01 | 2000-04-01 |
 | [417.235](417.235%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20Schweizerischen%E2%80%A6%20%28STF%29.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der Schweizerischen Tourismusfachschule (STF) |  | 1993-01-01 | 1993-01-01 |
