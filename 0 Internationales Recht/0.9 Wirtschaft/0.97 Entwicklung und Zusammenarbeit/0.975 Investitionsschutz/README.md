@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [0.975.276.3](0.975.276.3%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20die%20gegenseitige%20F%C3%B6rderung%20und%20den%20Schutz%E2%80%A6%20%281988%29.md) | Abkommen vom 3. März 1988 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die gegenseitige Förderung und den Schutz von Investitionen |  | 1990-02-21 | 1990-02-21 ([AS 1990 551](https://fedlex.data.admin.ch/eli/oc/1990/551_551_551)) |
 | [0.975.277.2](0.975.277.2%20Abkommen%20mit%20der%20Regierung%20der%20Union%20der%20Sozialistischen%20Sowjetrepubliken%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%281990%29.md) | Abkommen vom 1. Dezember 1990 zwischen dem Schweizerischen Bundesrat und der Regierung der Union der Sozialistischen Sowjetrepubliken über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1991-08-26 | 1991-08-26 ([AS 1991 2196](https://fedlex.data.admin.ch/eli/oc/1991/2196_2196_2196)) |
 | [0.975.277.6](0.975.277.6%20Abkommen%20mit%20der%20Republik%20%C3%96stlich%20des%20Uruguay%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 7. Oktober 1988 zwischen der Schweizerischen Eidgenossenschaft und der Republik Östlich des Uruguay über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 1991-04-22 | 1991-04-22 ([AS 1992 1810](https://fedlex.data.admin.ch/eli/oc/1992/1810_1810_1810)) |
+| [0.975.278.9](0.975.278.9%20Abkommen%20mit%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%281992%29.md) | Abkommen vom 3. Juli 1992 zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Vietnam über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-12-03 | 1992-12-03 ([AS 1999 1646](https://fedlex.data.admin.ch/eli/oc/1999/250)) |
 | [0.975.282.1](0.975.282.1%20Abkommen%20mit%20der%20Republik%20Zaire%20betreffend%20den%20Schutz%20und%20die%20F%C3%B6rderung%20von%20Investitionen%20%281972%29.md) | Abkommen vom 10. März 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zaire betreffend den Schutz und die Förderung von Investitionen |  | 1973-05-10 | 1973-05-10 ([AS 1973 982](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
