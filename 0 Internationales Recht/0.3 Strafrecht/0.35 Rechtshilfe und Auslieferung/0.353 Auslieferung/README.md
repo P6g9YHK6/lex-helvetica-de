@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
@@ -42,3 +42,4 @@
 | [0.353.973.2](0.353.973.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281967%29.md) | Notenwechsel vom 25. August/28. September 1967 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Tansania |  | 1963-12-09 | 1963-12-09 ([AS 1968 163](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Auslieferungsvertrag%20mit%20der%20Republik%20Uruguay%20%281923%29.md) | Auslieferungsvertrag vom 27. Februar 1923 zwischen der Schweiz und der Republik Uruguay |  | 1927-07-15 | 1927-07-15 ([AS 43 127](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Auslieferungsvertrag%20mit%20Serbien%20%28mit%20schweizerischer%20Note%29.md) | Auslieferungsvertrag vom 28. November 1887 zwischen der Schweiz und Serbien (mit schweizerischer Note) |  | 1888-07-05 | 1888-07-05 ([AS 10 677](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
+| [0.353.982.3](0.353.982.3%20Note%20Sambias%20%C3%BCber%20die%20Anwendbarkeit%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20von%201880%E2%80%A6%20%281994%29.md) | Note Sambias vom 31. Januar 1994 über die Anwendbarkeit des schweizerisch-britischen Auslieferungsvertrages von 1880 und des Zusatzabkommens von 1934 zwischen der Schweiz und Sambia |  | 1994-01-31 | 1994-01-31 ([AS 1994 1119](https://fedlex.data.admin.ch/eli/oc/1994/1119_1119_1119)) |
