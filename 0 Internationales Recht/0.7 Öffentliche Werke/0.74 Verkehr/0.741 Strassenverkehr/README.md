@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [0.741.619.332](0.741.619.332%20Abkommen%20mit%20Spanien%20%C3%BCber%20die%20internationalen%20Transporte%20auf%20der%20Strasse%20%281963%29.md) | Abkommen vom 23. Januar 1963 zwischen der Schweizerischen Eidgenossenschaft und Spanien über die internationalen Transporte auf der Strasse |  | 1963-08-21 | 1963-08-21 ([AS 1963 763](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.349.6](0.741.619.349.6%20Briefwechsel%20mit%20Frankreich%20betreffend%20die%20Aufhebungen%20der%20Eisenbahn%20Nyon-Crassier-Divonne%E2%80%A6%20%281965%29.md) | Briefwechsel vom 24. Juli 1965 zwischen der Schweiz und Frankreich betreffend die Aufhebungen der Eisenbahn Nyon-Crassier-Divonne und deren Ersatz durch einen Automobildienst |  | 1965-07-24 | 1965-07-24 ([AS 1965 815](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Ordnung%20des%20Verkehrs%20auf%20der%20internationalen%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 29. Januar 1937 zwischen der Schweiz und Frankreich über die Ordnung des Verkehrs auf der internationalen Strasse von Grosslützel nach Klösterli (mit Schlussprotokoll) |  | 1938-02-05 | 1938-02-05 ([AS 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
+| [0.741.619.372](0.741.619.372%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20den%20internationalen%20Strassenverkehr%20%281970%29.md) | Abkommen vom 8. August 1970 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über den internationalen Strassenverkehr |  | 1971-09-06 | 1971-09-06 ([AS 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.636](0.741.619.636%20Vereinbarung%20mit%20der%20Regierung%20der%20Niederlande%20%C3%BCber%20den%20internationalen%20Strassenpersonenverkehr%20%281952%29.md) | Vereinbarung vom 20. Mai 1952 zwischen dem Schweizerischen Bundesrat und der Regierung der Niederlande über den internationalen Strassenpersonenverkehr |  | 1952-06-15 | 1952-06-15 ([AS 1952 583](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
