@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [421.750](421.750%20Ordnung%20betreffend%20Technikerschule%20Elektronik.md) | Ordnung betreffend Technikerschule Elektronik |  | 1998-03-12 | 1998-03-12 |
 | [421.800](421.800%20Ordnung%20betreffend%20die%20H%C3%B6here%20Schule%20f%C3%BCr%20Gestaltung.md) | Ordnung betreffend die Höhere Schule für Gestaltung |  | 1989-04-09 | 1989-04-09 |
 | [421.810](421.810%20Reglement%20f%C3%BCr%20den%20Fachbereich%20Visuelle%20Kommunikation.md) | Reglement für den Fachbereich Visuelle Kommunikation |  | 1989-04-02 | 1989-04-02 |
+| [421.900](421.900%20Ordnung%20betreffend%20das%20Nachdiplomstudium%20in%20Betrieblichem%20Management%20der%20H%C3%B6heren%E2%80%A6%20%28Ordnung%20HF%20NDS%20BM%29.md) | Ordnung betreffend das Nachdiplomstudium in Betrieblichem Management der Höheren Fachschulen an der Allgemeinen Gewerbeschule Basel | Ordnung HF NDS BM | 2001-01-01 | 2001-01-01 |
