@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [101](101%20Verfassung%2C%20Kantonsgebiet/) | Verfassung, Kantonsgebiet | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.1%20Interpretation%20des%20Artikels%2046%20der%20Kantonsverfassung.md">101.1</a> Interpretation des Artikels 46 der Kantonsverfassung<br>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.2%20Interpretation%20des%20Artikels%2045%20der%20Kantonsverfassung.md">101.2</a> Interpretation des Artikels 45 der Kantonsverfassung vom 13. April 1973<br>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.411%20Regierungsratsbeschluss%20betreffend%20die%20amtliche%20Schreibweise%20von%20Lokalnamen.md">101.411</a> Regierungsratsbeschluss betreffend die amtliche Schreibweise von Lokalnamen</details> |
+| [101](101%20Verfassung%2C%20Kantonsgebiet/) | Verfassung, Kantonsgebiet | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.1%20Interpretation%20des%20Artikels%2046%20der%20Kantonsverfassung.md">101.1</a> Interpretation des Artikels 46 der Kantonsverfassung<br>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.2%20Interpretation%20des%20Artikels%2045%20der%20Kantonsverfassung.md">101.2</a> Interpretation des Artikels 45 der Kantonsverfassung vom 13. April 1973<br>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Interpretation%20von%20Artikel%2066%E2%80%A6%20%28W%C3%A4hlbarkeit%20als%20Kantonsrat%29.md">101.3</a> Kantonsratsbeschluss über die Interpretation von Artikel 66 der Kantonsverfassung (Wählbarkeit als Kantonsrat)<br>📄 <a href="101%20Verfassung%2C%20Kantonsgebiet/101.411%20Regierungsratsbeschluss%20betreffend%20die%20amtliche%20Schreibweise%20von%20Lokalnamen.md">101.411</a> Regierungsratsbeschluss betreffend die amtliche Schreibweise von Lokalnamen</details> |
 | [111](111%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111%20B%C3%BCrgerrecht/111.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C2%ABalten%20Landleute%C2%BB%20von%20Nidwalden.md">111.1</a> Kantonsratsbeschluss über die «alten Landleute» von Nidwalden</details> |
 | [113](113%20Niederlassung%2C%20Aufenthalt%2C%20Ausl%C3%A4nderrecht/) | Niederlassung, Aufenthalt, Ausländerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="113%20Niederlassung%2C%20Aufenthalt%2C%20Ausl%C3%A4nderrecht/113.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Zentrale%20Ausl%C3%A4nderregister.md">113.211</a> Ausführungsbestimmungen über das Zentrale Ausländerregister</details> |
 | [120](120%20Gleichstellung/) | Gleichstellung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="120%20Gleichstellung/120.1%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Frauenstimm-%20und%20-wahlrechts.md">120.1</a> Gesetz über die Einführung des Frauenstimm- und -wahlrechts</details> |
