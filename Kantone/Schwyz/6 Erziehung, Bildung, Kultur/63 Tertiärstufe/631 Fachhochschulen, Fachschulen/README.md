@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [631.120](631.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Konkordat.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Konkordat |  | 2000-01-01 | 2000-01-01 |
 | [631.131](631.131%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%E2%80%A6%20%28Ingenieurschule%29.md) | Interkantonale Verordnung über die Entschädigungen an die Mitglieder des Technikumsrates und der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1974-08-19 | 1974-08-19 |
 | [631.132](631.132%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20des%20Interkantonalen%E2%80%A6%20%28Ingenieurschule%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission des Interkantonalen Technikums Rapperswil (Ingenieurschule) |  | 1980-06-11 | 1980-06-11 |
+| [631.220](631.220%20Kantonsratbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20betreffend%20Hochschule%E2%80%A6.md) | Kantonsratbeschluss über den Beitritt des Kantons Schwyz zum Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2000-01-01 | 2000-01-01 |
