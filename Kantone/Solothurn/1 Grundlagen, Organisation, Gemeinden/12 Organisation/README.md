@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [123](123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/) | Amtei- und Bezirksbehörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/123.2%20Amtschreibereien/">123.2</a> Amtschreibereien (1)</details> |
 | [124](124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/) | Verwaltungsrechtspflege und Haftung des Gemeinwesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/124.1%20Verwaltungsrechtspflege/">124.1</a> Verwaltungsrechtspflege (1)</details> |
 | [125](125%20Gerichte/) | Gerichte | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="125%20Gerichte/125.7%20Obergericht/">125.7</a> Obergericht (7)</details> |
-| [126](126%20Staatspersonal/) | Staatspersonal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="126%20Staatspersonal/126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/">126.5</a> Staatliche Leistungen aus dem Anstellungsverhältnis (1)</details> |
+| [126](126%20Staatspersonal/) | Staatspersonal | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="126%20Staatspersonal/126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/">126.5</a> Staatliche Leistungen aus dem Anstellungsverhältnis (2)</details> |
