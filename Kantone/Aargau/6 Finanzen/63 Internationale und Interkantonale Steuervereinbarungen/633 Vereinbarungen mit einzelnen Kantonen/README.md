@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [633.010](633.010%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Appenzell%20A.%20Rh.%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Appenzell A. Rh. und dem Regierungsrat des Kantons Aargau betreffend die Befreiung von der Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1969-05-14 | 1969-05-14 |
 | [633.020](633.020%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20St.%20Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St. Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1975-01-01 | 1975-01-01 |
+| [633.030](633.030%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Wallis%20und%20Aargau%20%C3%BCber%20die%20Befreiung%20von%20Zuwendungen%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Wallis und Aargau über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1978-01-01 | 1978-01-01 |
 | [633.150](633.150%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Glarus%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Glarus betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1930-12-31 | 1930-12-31 |
 | [633.160](633.160%20Vereinbarung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Aargau%20und%20Thurgau%20betreffend%20Befreiung%E2%80%A6.md) | Vereinbarung zwischen den Regierungsräten der Kantone Aargau und Thurgau betreffend Befreiung von der Erbschaftssteuer |  | 1932-01-01 | 1932-01-01 |
 | [633.170](633.170%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Waadt%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Waadt betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1938-02-18 | 1938-02-18 |
