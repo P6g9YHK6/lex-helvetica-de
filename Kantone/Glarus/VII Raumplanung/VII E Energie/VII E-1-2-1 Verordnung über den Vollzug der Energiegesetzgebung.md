@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/1/2/1"
 title: "Verordnung über den Vollzug der Energiegesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-E.1.2.1"
-version_date: "2026-01-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2001-09-04"
 in_force_since: "2010-01-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Energiegesetzgebung
 
-Vom 04.09.2001 (Stand 01.01.2026)
+Vom 04.09.2001 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -34,11 +34,11 @@ verordnet:
 
 ### Art. 1b Abteilung Umweltschutz und Energie <a id="art-1b"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die im Energiegesetz und der Verordnung zum Energiegesetz der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes vorgesehen ist.
+<sup>1</sup> Die Hauptabteilung Hochbau und Energie nimmt alle Aufgaben wahr, die im Energiegesetz und der Verordnung zum Energiegesetz der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes vorgesehen ist.
 
 ### Art. 1c Energiefachstelle; Energieberatung <a id="art-1c"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie führt die Energiefachstelle.
+<sup>1</sup> Die Hauptabteilung Hochbau und Energie führt die Energiefachstelle.
 
 <sup>2</sup> Die Energiefachstelle sorgt für die Information und Beratung über den sparsamen, rationellen und umweltschonenden Einsatz von Energie sowie die Nutzung erneuerbarer Energien. Das Departement kann diese Aufgabe durch Leistungsvereinbarung auf Dritte übertragen.
 
@@ -405,11 +405,11 @@ SBE VIII/3 131
 ## Anhänge
 
 - [Anhang 1: Ausser Kraft](#)
-- [Anhang 2: Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/524)
-- [Anhang 3: Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/525)
-- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (Artikel 2 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/526)
-- [Anhang 4a: Grenzwerte für den gewichteten Energiebedarf in Neubauten (Artikel 5a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/527)
-- [Anhang 4b: Standardlösungskombinationen (Artikel 5c Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/528)
-- [Anhang 5: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen (Artikel 7a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/529)
-- [Anhang 6: Minimale UR-Werte für erdverlegte Leitungen (Artikel 7a Absatz 3)](https://gesetze.gl.ch/api/annex_document_dictionaries/530)
+- [Anhang 2: Einzelbauteilgrenzwerte bei Neubauten und neuen Bauteilen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/866)
+- [Anhang 3: Einzelbauteilgrenzwerte bei Umbauten und Umnutzungen (Artikel 3 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/867)
+- [Anhang 4: Grenzwerte für den Heizwärmebedarf pro Jahr von Neubauten, Umbauten und Umnutzungen (Artikel 2 Absatz 2)](https://gesetze.gl.ch/api/annex_document_dictionaries/868)
+- [Anhang 4a: Grenzwerte für den gewichteten Energiebedarf in Neubauten (Artikel 5a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/869)
+- [Anhang 4b: Standardlösungskombinationen (Artikel 5c Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/870)
+- [Anhang 5: Minimale Dämmstärken bei Verteilleitungen der Heizung sowie bei Warmwasserleitungen (Artikel 7a Absatz 1)](https://gesetze.gl.ch/api/annex_document_dictionaries/871)
+- [Anhang 6: Minimale UR-Werte für erdverlegte Leitungen (Artikel 7a Absatz 3)](https://gesetze.gl.ch/api/annex_document_dictionaries/872)
 - [Anhang 7: Ausser Kraft](#)
