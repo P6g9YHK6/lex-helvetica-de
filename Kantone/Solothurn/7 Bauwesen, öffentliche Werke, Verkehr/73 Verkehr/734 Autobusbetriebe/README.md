@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [734.411](734.411%20Ausbau%20des%20Autokurses%20Solothurn-Wasseramt%20%28ASW%29%20mit%20neuer%20staatlicher%20Kapitalbeteiligung.md) | Ausbau des Autokurses Solothurn-Wasseramt (ASW) mit neuer staatlicher Kapitalbeteiligung |  | 1963-12-13 | 1963-12-13 |
 | [734.421](734.421%20Staatliche%20Beteiligung%20an%20der%20Automobilverbindung%20Olten-Lostorf-St%C3%BCsslingen.md) | Staatliche Beteiligung an der Automobilverbindung Olten-Lostorf-Stüsslingen |  | 1923-03-08 | 1923-03-08 |
 | [734.431](734.431%20Staatliche%20Beteiligung%20an%20der%20Stadtomnibus%20Olten%20AG.md) | Staatliche Beteiligung an der Stadtomnibus Olten AG |  | 1973-03-08 | 1973-03-08 |
+| [734.441](734.441%20Staatliche%20Beteiligung%20am%20Busbetrieb%20Grenchen%20und%20Umgebung.md) | Staatliche Beteiligung am Busbetrieb Grenchen und Umgebung |  | 1975-01-21 | 1975-01-21 |
