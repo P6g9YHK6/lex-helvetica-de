@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [436.9](436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/) | Stiftungen zur Erhaltung von Kulturdenkmälern | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/436.91%20Schl%C3%B6sser/">436.91</a> Schlösser (4)<br>📂 <a href="436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/436.93%20Denkm%C3%A4ler/">436.93</a> Denkmäler (2)</details> |
+| [436.9](436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/) | Stiftungen zur Erhaltung von Kulturdenkmälern | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/436.91%20Schl%C3%B6sser/">436.91</a> Schlösser (5)<br>📂 <a href="436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/436.93%20Denkm%C3%A4ler/">436.93</a> Denkmäler (2)</details> |
