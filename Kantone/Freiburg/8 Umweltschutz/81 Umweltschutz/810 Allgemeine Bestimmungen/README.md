@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [810.13](810.13%20Chemikalienverordnung%20%28KChemV%29.md) | Chemikalienverordnung | KChemV | 1990-05-01 | 1992-01-01 |
+| [810.14](810.14%20Ausf%C3%BChrungsbeschluss%20zur%20St%C3%B6rfallverordnung%20des%20Bundes.md) | Ausführungsbeschluss zur Störfallverordnung des Bundes |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 265 / d 265](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10355/pdf_file)) |
 | [810.16](810.16%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Amtes%20f%C3%BCr%20Umwelt.md) | Verordnung über die Gebühren des Amtes für Umwelt |  | 1996-07-01 | 1996-07-01 |
 | [810.44](810.44%20Beschluss%20%C3%BCber%20die%20Bezeichnung%20der%20St%C3%BCtzpunkte%20f%C3%BCr%20den%20Fall%20atomarer%20oder%20chemischer%20Katastrophen%E2%80%A6.md) | Beschluss über die Bezeichnung der Stützpunkte für den Fall atomarer oder chemischer Katastrophen und die Verteilung der Kosten |  | 1996-07-01 | 1996-07-01 |
