@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
+| [416.353.201.72](416.353.201.72%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungsmonteur-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Heizungsmonteur-Lehrlinge in Bern |  | 1980-04-21 | 1980-04-21 |
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
 | [416.353.210.5](416.353.210.5%20Interkantonale%20Fachklassen%20f%C3%BCr%20Fernseh-%20und%20Radioelektriker-%20sowie%20Fernseh%E2%80%A6.md) | Interkantonale Fachklassen für Fernseh- und Radioelektriker- sowie Fernseh- und Radioelektroniker-Lehrlinge |  | 1977-04-01 | 1977-04-01 |
