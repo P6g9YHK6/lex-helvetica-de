@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [146.12](146.12%20Dienstordnung%20des%20Generalsekretariates%20der%20Bildungs-%2C%20Kultur-%20und%20Sportdirektion.md) | Dienstordnung des Generalsekretariates der Bildungs-, Kultur- und Sportdirektion |  | 2003-08-01 | 2003-08-01 |
+| [146.13](146.13%20Dienstordnung%20des%20Sportamtes.md) | Dienstordnung des Sportamtes |  | 2004-04-01 | 2004-04-01 |
 | [146.14](146.14%20Dienstordnung%20der%20Dienststelle%20Gymnasien.md) | Dienstordnung der Dienststelle Gymnasien |  | 2003-08-01 | 2003-08-01 |
 | [146.41](146.41%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Volksschulen.md) | Dienstordnung des Amtes für Volksschulen |  | 2003-08-01 | 2003-08-01 |
 | [146.54](146.54%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung.md) | Dienstordnung des Amtes für Berufsbildung und Berufsberatung |  | 2003-08-01 | 2003-08-01 |
