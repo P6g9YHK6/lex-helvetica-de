@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/">VII B/53</a> Nutzbarmachung der Wasserkräfte (16)</details> |
+| [VII B](VII%20B/) | Erlasse ohne SR-Nummer | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B/53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/">VII B/53</a> Nutzbarmachung der Wasserkräfte (17)</details> |
