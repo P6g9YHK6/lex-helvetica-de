@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Gesundheit/) | Gesundheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/712%20Pflegeausbildungsf%C3%B6rderung/">712</a> Pflegeausbildungsförderung (1)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (9)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (2)</details> |
+| [71](71%20Gesundheit/) | Gesundheit | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Gesundheit/712%20Pflegeausbildungsf%C3%B6rderung/">712</a> Pflegeausbildungsförderung (1)<br>📂 <a href="71%20Gesundheit/714%20Kantonsspital%2C%20Heime%20und%20Anstalten/">714</a> Kantonsspital, Heime und Anstalten (10)<br>📂 <a href="71%20Gesundheit/715%20Krankheitsbek%C3%A4mpfung/">715</a> Krankheitsbekämpfung (2)</details> |
 | [72](72%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Umweltschutz/722%20Gew%C3%A4sserschutz/">722</a> Gewässerschutz (1)</details> |
 | [73](73%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Arbeit/731%20Arbeitnehmerschutz/">731</a> Arbeitnehmerschutz (1)<br>📂 <a href="73%20Arbeit/732%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">732</a> Arbeitsmarkt und Arbeitsbeschaffung (2)</details> |
 | [74](74%20Sozialversicherung/) | Sozialversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Sozialversicherung/744%20Arbeitslosenversicherung/">744</a> Arbeitslosenversicherung (1)</details> |
