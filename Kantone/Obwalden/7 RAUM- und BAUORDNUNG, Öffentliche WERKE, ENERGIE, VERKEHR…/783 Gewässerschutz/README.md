@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [783.111](783.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausscheidung%20einer%20Trinkwasserschutzzone%20in%20der%20Gemeinde%20Sarnen.md) | Regierungsratsbeschluss über die Ausscheidung einer Trinkwasserschutzzone in der Gemeinde Sarnen |  | 1982-02-16 | 1982-02-16 |
 | [783.112](783.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Schutzzonen%20bei%20Grund-%20und%20Quellwasserfassungen.md) | Ausführungsbestimmungen über die Ausscheidung von Schutzzonen bei Grund- und Quellwasserfassungen |  | 1990-07-01 | 1990-07-01 |
+| [783.113](783.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Grundwasserschutzarealen.md) | Ausführungsbestimmungen über die Ausscheidung von Grundwasserschutzarealen |  | 1992-04-01 | 1992-04-01 |
 | [783.21](783.21%20%C3%96lwehrverordnung.md) | Ölwehrverordnung |  | 1976-05-01 | 1976-05-01 |
 | [783.3](783.3%20Vereinbarung%20betreffend%20Abwassersanierung%20Tr%C3%BCbsee%20%E2%80%93%20Jochpass%20%E2%80%93%20Gerschnialp.md) | Vereinbarung betreffend Abwassersanierung Trübsee – Jochpass – Gerschnialp |  | 1984-09-24 | 1984-09-24 ([OW OGS 1986, 024 - LB XIX, 055](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1983/pdf_file)) |
 | [783.5](783.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20einer%20Studie%20%C2%ABGew%C3%A4sserschutz%20im%20Einzugsgebiet%E2%80%A6.md) | Kantonsratsbeschluss über die Beteiligung an einer Studie «Gewässerschutz im Einzugsgebiet des Vierwaldstättersees» |  | 1987-09-04 | 1987-09-04 ([OW OGS 1989, 032 - LB XX, 070](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1846/pdf_file)) |
