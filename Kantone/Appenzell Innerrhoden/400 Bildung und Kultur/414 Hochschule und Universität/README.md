@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [414.910](414.910%20Interkantonale%20Universit%C3%A4tsvereinbarung%20--%20414.930%20%281999%29.md) | Interkantonale Universitätsvereinbarung --> 414.930 |  | 1999-01-01 | 1999-01-01 |
 | [414.911](414.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung%20--%20414.931%20%281997%29.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung --> 414.931 |  | 1997-06-16 | 1997-06-16 |
 | [414.921](414.921%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen |  | 1998-10-20 | 1998-10-20 |
+| [414.930](414.930%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [414.931](414.931%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1997-06-16 | 1997-06-16 |
