@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [51](51%20Arbeitsrecht/) | Arbeitsrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Arbeitsrecht/513%20Normalarbeitsvertr%C3%A4ge/">513</a> Normalarbeitsverträge (2)<br>📂 <a href="51%20Arbeitsrecht/515%20Einigungsamt/">515</a> Einigungsamt (1)</details> |
 | [53](53%20Arbeitsbeschaffung/) | Arbeitsbeschaffung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="53%20Arbeitsbeschaffung/532%20Arbeitsbeschaffung/">532</a> Arbeitsbeschaffung (2)</details> |
-| [55](55%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="55%20Gewerbepolizei/551%20Mass%20und%20Gewicht/">551</a> Mass und Gewicht (2)<br>📂 <a href="55%20Gewerbepolizei/552%20Handel/">552</a> Handel (1)<br>📂 <a href="55%20Gewerbepolizei/553%20Gastwirtschaft/">553</a> Gastwirtschaft (6)<br>📂 <a href="55%20Gewerbepolizei/554%20Unterhaltungsgewerbe/">554</a> Unterhaltungsgewerbe (2)</details> |
+| [55](55%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="55%20Gewerbepolizei/551%20Mass%20und%20Gewicht/">551</a> Mass und Gewicht (2)<br>📂 <a href="55%20Gewerbepolizei/552%20Handel/">552</a> Handel (1)<br>📂 <a href="55%20Gewerbepolizei/553%20Gastwirtschaft/">553</a> Gastwirtschaft (7)<br>📂 <a href="55%20Gewerbepolizei/554%20Unterhaltungsgewerbe/">554</a> Unterhaltungsgewerbe (2)</details> |
 | [57](57%20Wirtschaftsf%C3%B6rderung/) | Wirtschaftsförderung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="57%20Wirtschaftsf%C3%B6rderung/573%20Standortf%C3%B6rderung/">573</a> Standortförderung (1)<br>📂 <a href="57%20Wirtschaftsf%C3%B6rderung/575%20Tourismus/">575</a> Tourismus (2)</details> |
