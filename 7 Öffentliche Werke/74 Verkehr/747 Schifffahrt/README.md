@@ -1,0 +1,11 @@
+# 📂 SR 747: Schifffahrt
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [747.2](747.2%20Binnenschifffahrt/) | Binnenschifffahrt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="747.2%20Binnenschifffahrt/747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/">747.22</a> Schifffahrt auf Grenzgewässern (1)</details> |
