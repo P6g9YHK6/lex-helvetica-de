@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [0.2](0.2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.2%20Privatrecht/0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/">0.21</a> Personen-, Familien-, Erb- und Sachenrecht (1)<br>📂 <a href="0.2%20Privatrecht/0.23%20Geistiges%20Eigentum/">0.23</a> Geistiges Eigentum (1)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (1)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (5)</details> |
-| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (1)</details> |
+| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (1)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (1)</details> |
