@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 | [NW](Nidwalden/) | Nidwalden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (1)</details> |
 | [SZ](Schwyz/) | Schwyz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (1)</details> |
 | [SO](Solothurn/) | Solothurn | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Solothurn/4%20Schule%2C%20Kirche%2C%20Kultur/">4</a> Schule, Kirche, Kultur (3)<br>📂 <a href="Solothurn/5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/">5</a> Polizei, Militär, Zivilschutz (1)<br>📂 <a href="Solothurn/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Verkehr (1)</details> |
+| [TG](Thurgau/) | Thurgau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (1)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (1)</details> |
