@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [747.224.122](747.224.122%20Lotsenordnung%20f%C3%BCr%20den%20Rhein%20zwischen%20Basel%20und%20Mannheim-Ludwigshafen.md) | Lotsenordnung vom 24. April 1968 für den Rhein zwischen Basel und Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([AS 1968 1254](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
 | [747.224.123](747.224.123%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Radarpatenten.md) | Verordnung vom 4. März 1999 über die Erteilung von Radarpatenten |  | 2000-01-01 | 2000-01-01 ([AS 1999 1568](https://fedlex.data.admin.ch/eli/oc/1999/235)) |
 | [747.224.123.1](747.224.123.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Radarpatenten.md) | Verordnung vom 4. März 1999 über die Inkraftsetzung der Verordnung über die Erteilung von Radarpatenten |  | 2000-01-01 | 2000-01-01 ([AS 1999 1568](https://fedlex.data.admin.ch/eli/oc/1999/235)) |
+| [747.224.131](747.224.131%20Rheinschiffsuntersuchungsordnung%20%28RheinSchUO%29.md) | Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 | RheinSchUO | 1995-01-01 | 2001-04-01 ([AS 2000 2213](https://fedlex.data.admin.ch/eli/oc/2000/344)) |
 | [747.224.131.2](747.224.131.2%20Rheinschiffuntersuchungsordnung.md) | Rheinschiffuntersuchungsordnung |  | 1995-10-01 | 2000-10-01 ([AS 2000 2150](https://fedlex.data.admin.ch/eli/oc/2000/332)) |
 | [747.224.141](747.224.141%20Verordnung%20%C3%BCber%20die%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%20G%C3%BCter%20auf%20dem%20Rhein%20%28ADNR%29.md) | Verordnung vom 15. Februar 1994 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) | ADNR | 1995-01-01 | 2000-01-01 ([AS 1999 2747](https://fedlex.data.admin.ch/eli/oc/1999/441)) |
