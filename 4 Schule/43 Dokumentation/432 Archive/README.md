@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -16,5 +16,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.41](432.41%20Bundesgesetz%20%C3%BCber%20die%20Beteiligung%20und%20Finanzhilfe%20betreffend%20die%20Stiftung%20des%20Internationalen%E2%80%A6.md) | Bundesgesetz vom 5. Oktober 2001 über die Beteiligung und Finanzhilfe betreffend die Stiftung des Internationalen Rotkreuz- und Rothalbmondmuseums |  | 2002-08-01 | 2002-08-01 ([AS 2002 1902](https://fedlex.data.admin.ch/eli/oc/2002/282)) |
-| [432.51](432.51%20Bundesbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Finanzhilfe%20an%20das%20Verkehrshaus%20der%20Schweiz%20%281998%29.md) | Bundesbeschluss vom 18. Dezember 1998 über die Ausrichtung einer Finanzhilfe an das Verkehrshaus der Schweiz |  | 1999-07-01 | - |
 | [432.51](432.51%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20das%20Verkehrshaus%20der%20Schweiz.md) | Bundesgesetz vom 19. Dezember 2003 über die Ausrichtung von Finanzhilfen an das Verkehrshaus der Schweiz |  | 2004-05-01 | 2004-05-01 ([AS 2004 2017](https://fedlex.data.admin.ch/eli/oc/2004/227)) |
