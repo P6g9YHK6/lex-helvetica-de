@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -44,6 +44,7 @@
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.114.361](0.142.114.361%20Freundschaftsvertrag%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Schlussprotokoll) |  | 1935-06-01 | 1935-06-01 ([AS 51 410](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Niederlassungsabkommen%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Beilage%29.md) | Niederlassungsabkommen vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Beilage) |  | 1935-07-02 | 1935-07-02 ([AS 51 415](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
+| [0.142.114.417](0.142.114.417%20Vereinbarung%20mit%20Irland%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281949%29.md) | Vereinbarung vom 14. März 1949 zwischen der Schweiz und Irland über den Austausch von Stagiaires |  | 1949-03-14 | 1949-03-14 ([AS 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
 | [0.142.114.546](0.142.114.546%20Notenaustausch%20mit%20Italien%20betreffend%20die%20gegenseitige%20Anerkennung%20gewisser%20Maurermeisterdiplome%20%281926%29.md) | Notenaustausch vom 27./31. Mai 1926 zwischen der Schweiz und Italien betreffend die gegenseitige Anerkennung gewisser Maurermeisterdiplome |  | 1926-05-31 | 1926-05-31 ([AS 43 117](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Abrede%20mit%20Italien%20betreffend%20die%20Aus%C3%BCbung%20des%20Ingenieur-%20und%20Architektenberufes%20%281934%29.md) | Abrede vom 5. Mai 1934 zwischen der Schweiz und Italien betreffend die Ausübung des Ingenieur- und Architektenberufes |  | 1938-01-11 | 1938-01-11 ([AS 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
