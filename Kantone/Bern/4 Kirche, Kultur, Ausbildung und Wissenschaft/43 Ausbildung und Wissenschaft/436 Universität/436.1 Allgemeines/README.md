@@ -1,0 +1,11 @@
+# 📂 BE 436.1: Allgemeines
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [436.111](436.111%20Dekret%20%C3%BCber%20die%20Grunds%C3%A4tze%20der%20Gehaltsordnung%20und%20weiterer%20Leistungen%20f%C3%BCr%20die%20Mitarbeiterinnen%E2%80%A6%20%28UniD%29.md) | Dekret über die Grundsätze der Gehaltsordnung und weiterer Leistungen für die Mitarbeiterinnen und Mitarbeiter der Universität | UniD | 2002-01-01 | 2002-01-01 |
