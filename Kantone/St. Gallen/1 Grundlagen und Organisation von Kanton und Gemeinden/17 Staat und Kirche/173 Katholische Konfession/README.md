@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [173.76](173.76%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Beschl%C3%BCssen%20des%20Katholischen%20Administrationsrates%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung von Beschlüssen des Katholischen Administrationsrates betreffend die Grenzbereinigung der Kirchgemeinden Lenggenwil und Niederhelfenschwil sowie die Aufhebung der Kapellgenossenschaft Lienz |  | 1972-04-25 | 1972-04-25 |
 | [173.77](173.77%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Aufhebung%20der%20Kapellgenossenschaft%20Dietschwil%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Aufhebung der Kapellgenossenschaft Dietschwil in der katholischen Kirchgemeinde Kirchberg |  | 1975-06-30 | 1975-06-30 |
 | [173.78](173.78%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20%C3%84nderung%20der%20Kirchgemeindegrenzen%20Gams%20und%20Buchs%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Änderung der Kirchgemeindegrenzen Gams und Buchs hinsichtlich der Kapellgenossenschaft Grabs |  | 1977-09-01 | 1977-09-01 |
+| [173.79](173.79%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Aufhebung%20der%20Kapellgenossenschaft%20M%C3%BCselbach%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Aufhebung der Kapellgenossenschaft Müselbach in der Kirchgemeinde Kirchberg |  | 1980-06-23 | 1980-06-23 |
