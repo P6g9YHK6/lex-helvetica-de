@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [215.552.2](215.552.2%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Vereinbarung über den Besuch des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars St.Gallen durch Schülerinnen aus dem Kanton Appenzell A.Rh. |  | 1973-01-01 | 1973-01-01 |
 | [215.552.3](215.552.3%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%20durch%20Sch%C3%BClerinnen%E2%80%A6.md) | Vereinbarung über den Besuch des Arbeits- und Hauswirtschaftslehrerinnenseminars durch Schülerinnen aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
 | [215.559](215.559%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Grossratsbeschluss über den Neubau des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars in Gossau |  | 1981-01-01 | 1981-01-01 |
+| [215.65](215.65%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md) | Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans |  | 1994-01-01 | 1994-01-01 |
