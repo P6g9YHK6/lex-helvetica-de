@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [173.3](173.3%20Grossratsbeschluss%20%C3%BCber%20den%20Staatseid%20des%20Bischofs%20von%20St.Gallen.md) | Grossratsbeschluss über den Staatseid des Bischofs von St.Gallen |  | 1959-11-13 | 1959-11-13 |
 | [173.5](173.5%20Verfassung%20des%20Katholischen%20Konfessionsteils%20des%20Kantons%20St.Gallen%20%28VKK%29.md) | Verfassung des Katholischen Konfessionsteils des Kantons St.Gallen | VKK | 1981-07-01 | 1981-07-01 |
 | [173.50](173.50%20Dekret%20%C3%BCber%20zustimmungsbed%C3%BCrftige%20Beschl%C3%BCsse%20konfessioneller%20und%20kirchlicher%20Organe.md) | Dekret über zustimmungsbedürftige Beschlüsse konfessioneller und kirchlicher Organe |  | 1980-07-01 | 1980-07-01 |
+| [173.51](173.51%20Dekret%20%C3%BCber%20den%20Finanzhaushalt%20des%20Katholischen%20Konfessionsteils%20%28Finanzdekret%29.md) | Dekret über den Finanzhaushalt des Katholischen Konfessionsteils | Finanzdekret | 1983-01-25 | 1983-01-25 |
 | [173.52](173.52%20Dekret%20%C3%BCber%20die%20Verwaltung%20und%20die%20Revision%20der%20katholischen%20Kirchgemeinden%20%28Verwaltungsdekret%29.md) | Dekret über die Verwaltung und die Revision der katholischen Kirchgemeinden | Verwaltungsdekret | 1982-01-01 | 1982-01-01 |
 | [173.71](173.71%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Thal SG über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinden Wolfhalden und Lutzenberg |  | 1966-01-01 | 1966-01-01 |
 | [173.72](173.72%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Marbach über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinde Reute |  | 1966-01-01 | 1966-01-01 |
