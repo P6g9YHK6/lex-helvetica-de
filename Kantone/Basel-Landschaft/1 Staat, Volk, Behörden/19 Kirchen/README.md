@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [195.3](195.3%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Lucern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md) | Übereinkunft zwischen den hohen Ständen Lucern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel [1] |  | 1828-03-26 | 1828-03-26 |
 | [195.4](195.4%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md) | Bulle des Papstes Leo XII. "Inter praecipua" vom 7. Mai 1828 betreffend Wiederherstellung und Reorganisation des Bistums Basel [1] |  | 1828-05-07 | 1828-05-07 |
 | [195.5](195.5%20Beitritts-Erkl%C3%A4rung%20zu%20dem%20neu%20organisirten%20Bisthum%20Basel%20%5B1%5D.md) | Beitritts-Erklärung zu dem neu organisirten Bisthum Basel [1] |  | 1829-10-06 | 1829-10-06 |
+| [195.6](195.6%20Konkordat%20betreffend%20die%20Verh%C3%A4ltnisse%20und%20Rechte%20des%20Staates%20in%20Kirchensachen.md) | Konkordat betreffend die Verhältnisse und Rechte des Staates in Kirchensachen |  | 1834-05-30 | 1834-05-30 |
