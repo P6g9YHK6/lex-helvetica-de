@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [634.1.11](634.1.11%20Ausf%C3%BChrungsbeschluss%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Ausführungsbeschluss zum Bundesgesetz über die direkte Bundessteuer |  | 1996-07-01 | 2001-01-01 ([FR BL/AGS 2001 f 106 / d 107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9553/pdf_file)) |
+| [634.1.11](634.1.11%20Ausf%C3%BChrungsbeschluss%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Ausführungsbeschluss zum Bundesgesetz über die direkte Bundessteuer |  | 1996-07-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |
