@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.721.193.496](0.721.193.496%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Korrektion%20des%20Baches%20%C2%ABLe%20Boiron%C2%BB%20%281959%29.md) | Abkommen vom 3. Dezember 1959 zwischen der Schweiz und Frankreich über die Korrektion des Baches «Le Boiron» |  | 1960-12-01 | 1960-12-01 ([AS 1960 1490](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.721.194.545](0.721.194.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20betreffend%20die%20Korrektion%E2%80%A6%20%28Gemeinden%20Chiasso%20und%20Como%29.md) | Abkommen vom 5. April 1951 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik betreffend die Korrektion der Roggia Molinara (Gemeinden Chiasso und Como) |  | 1953-04-18 | 1953-04-18 ([AS 1953 401](https://fedlex.data.admin.ch/eli/oc/1953/401_401_413)) |
 | [0.721.194.546.1](0.721.194.546.1%20Briefwechsel%20mit%20Italien%20%C3%BCber%20die%20Regulierung%20der%20Breggia%20entlang%E2%80%A6%20%28mit%20Beilagen%29.md) | Briefwechsel vom 15. Juni 1970 zwischen der Schweiz und Italien über die Regulierung der Breggia entlang der italienisch-schweizerischen Grenze (mit Beilagen) |  | 1970-06-15 | 1970-06-15 ([AS 1970 1377](https://fedlex.data.admin.ch/eli/oc/1970/1377_1373_1373)) |
+| [0.721.194.546.2](0.721.194.546.2%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Regulierung%20des%20Breggia-Baches%20an%20der%20italienisch-schweizerischen%E2%80%A6%20%281972%29.md) | Abkommen vom 23. Juni 1972 zwischen der Schweiz und Italien über die Regulierung des Breggia-Baches an der italienisch-schweizerischen Grenze (mit Anlagen) |  | 1976-10-05 | 1976-10-05 ([AS 1976 2017](https://fedlex.data.admin.ch/eli/oc/1976/2017_2017_2017)) |
