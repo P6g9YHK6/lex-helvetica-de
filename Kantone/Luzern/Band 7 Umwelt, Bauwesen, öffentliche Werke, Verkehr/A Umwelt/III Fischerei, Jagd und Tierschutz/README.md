@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Bereiche
 
@@ -48,6 +48,7 @@
 | [176d](176d%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Werthenstein%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Werthenstein mit ihrer Einwohnergemeinde |  | 1994-03-21 | 1994-03-21 |
 | [176e](176e%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Fl%C3%BChli%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Flühli mit ihrer Einwohnergemeinde |  | 1995-10-24 | 1995-10-24 |
 | [176f](176f%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Romoos%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Romoos mit ihrer Einwohnergemeinde |  | 1995-11-21 | 1995-11-21 |
+| [39b](39b%20Verordnung%20%C3%BCber%20die%20Sicherheitsgrunds%C3%A4tze%20und%20das%20Bewilligungsverfahren%20im%20Bereich%E2%80%A6.md) | Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches |  | 1996-05-15 | 1996-05-15 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 1978-01-01 |
 | [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
