@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [49](49%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="49%20Energie/495%20Regierungsratsbeschluss%20betreffend%20Vollzug%20des%20Artikels%2044%20des%20Bundesgesetzes%20betreffend%E2%80%A6.md">495</a> Regierungsratsbeschluss betreffend Vollzug des Artikels 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen</details> |
+| [49](49%20Energie/) | Energie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="49%20Energie/493.2%20Gesetz%20betreffend%20die%20Beteiligung%20des%20Kantons%20Basel-Landschaft%20an%20der%20Errichtung%20und%20am%20Betrieb%E2%80%A6.md">493.2</a> Gesetz betreffend die Beteiligung des Kantons Basel-Landschaft an der Errichtung und am Betrieb des Kraftwerkes Birsfelden<br>📄 <a href="49%20Energie/495%20Regierungsratsbeschluss%20betreffend%20Vollzug%20des%20Artikels%2044%20des%20Bundesgesetzes%20betreffend%E2%80%A6.md">495</a> Regierungsratsbeschluss betreffend Vollzug des Artikels 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen</details> |
