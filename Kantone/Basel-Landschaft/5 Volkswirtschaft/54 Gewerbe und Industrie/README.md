@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
+| [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
 | [542.31](542.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zum Bundesgesetz über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
 | [543.1](543.1%20Verordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Verordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1995-08-01 | 1995-08-01 |
 | [543.2](543.2%20Landratsbeschluss%20betreffend%20die%20Genehmigung%20und%20den%20Vollzug%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Landratsbeschluss betreffend die Genehmigung und den Vollzug der Interkantonalen Vereinbarung vom 26. Mai 1937 betreffend die gemeinsame Durchführung von Lotterien |  | 1985-07-01 | 1985-07-01 |
