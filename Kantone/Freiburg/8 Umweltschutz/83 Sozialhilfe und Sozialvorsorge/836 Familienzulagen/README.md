@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28FZG%29.md) | Gesetz über die Familienzulagen | FZG | 1991-03-01 | 1998-03-01 ([FR BL/AGS 1997 f 522 / d 530](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10197/pdf_file)) |
+| [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28FZG%29.md) | Gesetz über die Familienzulagen | FZG | 1991-03-01 | 1999-01-01 ([FR BL/AGS 1998 f 452 / d 459](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10179/pdf_file)) |
 | [836.11](836.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28ARFZG%29.md) | Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen | ARFZG | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1991 f 79 / d 79](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10377/pdf_file)) |
 | [836.52](836.52%20Beschluss%20betreffend%20die%20Beteiligung%20der%20Gemeinden%20an%20der%20Finanzierung%E2%80%A6%20%28eidgen%C3%B6ssische%20Regelung%29.md) | Beschluss betreffend die Beteiligung der Gemeinden an der Finanzierung der Familienzulagen an landwirtschaftliche Arbeitnehmer und Bergbauern (eidgenössische Regelung) |  | 1996-07-01 | 1996-07-01 |
