@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [1](1%20Grundlagen%20und%20Organisation/) | Grundlagen und Organisation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%20und%20Organisation/133%20Regierungsrat%20und%20Staatsverwaltung/">133</a> Regierungsrat und Staatsverwaltung (1)</details> |
 | [2](2%20ZIVILRECHT%2C%20Vollstreckung/) | ZIVILRECHT, Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20ZIVILRECHT%2C%20Vollstreckung/250%20Schuldbetreibung%20und%20Konkurs/">250</a> Schuldbetreibung und Konkurs (2)</details> |

@@ -1,0 +1,11 @@
+# 📂 OW 133: Regierungsrat und Staatsverwaltung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [133.3](133.3%20Landratsbeschluss%20%C3%BCber%20den%20Eid%20des%20Landammanns%2C%20des%20Landstatthalters%20und%20der%20Mitglieder%E2%80%A6.md) | Landratsbeschluss über den Eid des Landammanns, des Landstatthalters und der Mitglieder des Regierungsrates |  | 1850-05-11 | 1850-05-11 |
