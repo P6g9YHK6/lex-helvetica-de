@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [277](277%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20die%20Zusammensetzung%20der%20Berufsgruppen%20des%20Arbeitsgerichtes%E2%80%A6.md) | Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter |  | 1981-07-01 | 1981-07-01 |
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | 1972-01-03 |
 | [9](9%20Verordnung%20%C3%BCber%20die%20Ausfertigung%20von%20Heimatscheinen%20%281982%29.md) | Verordnung über die Ausfertigung von Heimatscheinen |  | 1982-01-01 | 1982-01-01 |
+| [160a](160a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Honau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Honau mit ihrer Einwohnergemeinde |  | 1988-01-26 | 1988-01-26 |
 | [162a](162a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Aesch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Aesch mit ihrer Einwohnergemeinde |  | 1987-09-15 | 1987-09-15 |
 | [163a](163a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Retschwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Retschwil mit ihrer Einwohnergemeinde |  | 1986-09-16 | 1986-09-16 |
 | [164a](164a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Sulz%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Sulz mit ihrer Einwohnergemeinde |  | 1987-02-02 | 1987-02-02 |
