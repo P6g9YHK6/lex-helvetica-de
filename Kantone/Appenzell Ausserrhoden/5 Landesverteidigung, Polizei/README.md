@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [51](51%20Landesverteidigung/) | Landesverteidigung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Landesverteidigung/512%20Milit%C3%A4r/">512</a> Militär (3)</details> |
-| [52](52%20Polizei/) | Polizei | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="52%20Polizei/522%20Polizeiliche%20Zusammenarbeit/">522</a> Polizeiliche Zusammenarbeit (1)<br>📂 <a href="52%20Polizei/525%20Hundepolizei/">525</a> Hundepolizei (3)<br>📂 <a href="52%20Polizei/527%20Fischerei/">527</a> Fischerei (2)</details> |
+| [52](52%20Polizei/) | Polizei | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="52%20Polizei/522%20Polizeiliche%20Zusammenarbeit/">522</a> Polizeiliche Zusammenarbeit (1)<br>📂 <a href="52%20Polizei/525%20Hundepolizei/">525</a> Hundepolizei (3)<br>📂 <a href="52%20Polizei/527%20Fischerei/">527</a> Fischerei (3)</details> |
