@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [162.500](162.500%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz.md) | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz |  | 2000-07-01 | 2000-07-01 |
 | [162.810](162.810%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Assistenten%20und%20Hilfsassistenten%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Assistenten und Hilfsassistenten an den Anstalten, Instituten und Seminaren der Universität Basel |  | 1997-01-14 | 1997-01-14 |
 | [162.840](162.840%20Verordnung%20betreffend%20Praktikumsstellen%20f%C3%BCr%20postgraduierte%20klinische%20Psychologinnen%20und%20Psychologen%E2%80%A6.md) | Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt |  | 2000-07-01 | 2000-07-01 |
+| [162.890](162.890%20Personalverordnung%20f%C3%BCr%20die%20Mitarbeiterinnen%20und%20Mitarbeiter%20der%20Strafanstalt%20Bostadel.md) | Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel |  | 2001-01-01 | 2001-01-01 |
