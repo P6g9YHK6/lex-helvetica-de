@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [381](381%20Gesetz%20betreffend%20das%20Bergbau-Regal.md) | Gesetz betreffend das Bergbau-Regal |  | 1876-05-28 | 1876-05-28 |
 | [381.1](381.1%20Landratsbeschluss%20betreffend%20Bergwerkseigentum.md) | Landratsbeschluss betreffend Bergwerkseigentum |  | 1919-01-06 | 1919-01-06 |
+| [381.2](381.2%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20den%20Vereinigten%20Schweizerischen%E2%80%A6%20%28Konzessionsvertrag%29.md) | Vertrag zwischen dem Kanton Basel-Landschaft und den Vereinigten Schweizerischen Rheinsalinen über die Rechte an den Salzlagern und Solen im Kanton Basel-Landschaft | Konzessionsvertrag | 1999-01-01 | 1999-01-01 |
 | [381.21](381.21%20Regierungsratsbeschluss%20betreffend%20die%20Verschmelzung%20der%20Saline%20Schweizerhalle%20mit%20den%20Aargauischen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Verschmelzung der Saline Schweizerhalle mit den Aargauischen Salinen Rheinfelden und Ryburg |  | 1909-06-16 | 1909-06-16 |
 | [381.3](381.3%20Zusatzprotokoll%20zum%20Konzessionsvertrag-29.%20M%C3%A4rz%201963.md) | Zusatzprotokoll zum Konzessionsvertrag vom 30. Oktober 1962 / 29. März 1963 |  | 1963-03-29 | 1963-03-29 |
 | [381.4](381.4%20Zusatz%20zum%20Konzessionsvertrag.md) | Zusatz zum Konzessionsvertrag |  | 1976-01-01 | 1976-01-01 |
