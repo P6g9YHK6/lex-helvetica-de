@@ -1,0 +1,12 @@
+# 📂 LU C: Stipendien und Studiendarlehen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [575](575%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%29.md) | Gesetz über Ausbildungsbeiträge | Stipendiengesetz | 2003-08-01 | 2003-08-01 |
+| [575a](575a%20Verordnung%20zum%20Stipendiengesetz%20%28Stipendienverordnung%29.md) | Verordnung zum Stipendiengesetz | Stipendienverordnung | 2003-08-01 | 2003-08-01 |
