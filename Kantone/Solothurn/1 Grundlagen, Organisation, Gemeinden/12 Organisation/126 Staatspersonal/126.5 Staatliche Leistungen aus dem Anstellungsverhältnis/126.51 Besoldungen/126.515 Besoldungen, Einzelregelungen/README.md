@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [126.515.82](126.515.82%20Mittelschule/) | Mittelschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.82%20Mittelschule/126.515.826.1%20Entsch%C3%A4digung%20f%C3%BCr%20%C3%9Cberstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20Kantonsschulen%20Solothurn%20und%20Olten.md">126.515.826.1</a> Entschädigung für Überstunden der Lehrkräfte an den Kantonsschulen Solothurn und Olten</details> |
-| [126.515.85](126.515.85%20Volksschule/) | Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.85%20Volksschule/126.515.851.51%20Besoldung%20und%20Rechtsstellung%20des%20Leiters%20der%20Lehrerfortbildungskurse.md">126.515.851.51</a> Besoldung und Rechtsstellung des Leiters der Lehrerfortbildungskurse</details> |
+| [126.515.85](126.515.85%20Volksschule/) | Volksschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.515.85%20Volksschule/126.515.851.51%20Besoldung%20und%20Rechtsstellung%20des%20Leiters%20der%20Lehrerfortbildungskurse.md">126.515.851.51</a> Besoldung und Rechtsstellung des Leiters der Lehrerfortbildungskurse<br>📄 <a href="126.515.85%20Volksschule/126.515.852.5%20Anfangsbesoldung%20von%20Lehrkr%C3%A4ften%2C%20die%20einen%20Umschulungs-%20oder%20Sonderkurs%20bestanden%20haben%E2%80%A6.md">126.515.852.5</a> Anfangsbesoldung von Lehrkräften, die einen Umschulungs- oder Sonderkurs bestanden haben, und von älteren Absolventen der Lehrerbildungsanstalt</details> |
