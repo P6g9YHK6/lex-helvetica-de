@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -47,6 +47,7 @@
 | [439.29](439.29%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20BEJUNE-Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der BEJUNE-Vereinbarung über die Mobilität der Schülerinnen und Schüler von allgemein bildenden Schulen der Sekundarstufe II in den Kantonen Bern, Jura und Neuenburg |  | 2001-08-01 | 2001-08-01 |
 | [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
+| [439.32](439.32%20Gesetz%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20ARC%20Bern-Jura%E2%80%A6.md) | Gesetz betreffend den Beitritt des Kantons Bern zur Vereinbarung über die Hochschule ARC Bern-Jura- Neuenburg, zum interkantonalen Konkordat über die Errichtung einer Fachhochschule Westschweiz und zur interkantonalen Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit |  | 2004-10-01 | 2004-10-01 |
 | [439.321](439.321%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20kantonalen%20Beschwerdeinstanz%20f%C3%BCr%20die%20Fachhochschule%E2%80%A6%20%28FH-GS%29.md) | Verordnung über die Bezeichnung der kantonalen Beschwerdeinstanz für die Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS) |  | 2003-10-01 | 2003-10-01 |
 | [439.33](439.33%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Herstellung%E2%80%A6.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
 | [439.34](439.34%20Grossratsbeschluss%20betreffend%20den%20Abschluss%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%E2%80%A6%20%28HfH%29.md) | Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) |  | 2004-09-01 | 2004-09-01 |
