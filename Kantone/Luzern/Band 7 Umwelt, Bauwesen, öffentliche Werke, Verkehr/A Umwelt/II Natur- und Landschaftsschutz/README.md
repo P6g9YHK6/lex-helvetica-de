@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [157](157%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Berom%C3%BCnster%20und%20Schwarzenbach.md) | Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach |  | 2004-01-01 | 2004-01-01 |
 | [160](160%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Malters%20mit%20der%20Einwohnergemeinde%20%281980%29.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Malters mit der Einwohnergemeinde |  | 1980-12-01 | 1980-12-01 |
 | [161](161%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Hitzkirch%20und%20Sempach%20mit%20ihrer%E2%80%A6%20%281982%29.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Hitzkirch und Sempach mit ihrer Einwohnergemeinde |  | 1982-02-01 | 1982-02-01 |
 | [162](162%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Emmen%2C%20Knutwil%20und%20R%C3%B6merswil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Emmen, Knutwil und Römerswil mit ihrer Einwohnergemeinde |  | 1982-11-22 | 1982-11-22 |
