@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%E2%80%A6.md">340.911</a> Grossratsbeschluss über den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Kosten des Strafvollzugs</details> |
 
 ## Erlasse
 
