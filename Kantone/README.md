@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [AG](Aargau/) | Aargau | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (4)</details> |
-| [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (6)</details> |
+| [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (7)</details> |
 | [BS](Basel-Stadt/) | Basel-Stadt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Stadt/1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/">1</a> Staatsrechtliche Grundlagen · Organisation (1)<br>📂 <a href="Basel-Stadt/2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/">2</a> Zivilrecht · Strafrecht · Rechtspflege (2)</details> |
 | [BE](Bern/) | Bern | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Bern/4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/">4</a> Kirche, Kultur, Ausbildung und Wissenschaft (3)</details> |
 | [FR](Freiburg/) | Freiburg | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/1%20Staat/">1</a> Staat - Volk - Behörden (2)<br>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (3)</details> |
