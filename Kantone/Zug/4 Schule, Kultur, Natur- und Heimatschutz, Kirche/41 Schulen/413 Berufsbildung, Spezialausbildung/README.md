@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [413.11](413.11%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Berufsbildung%E2%80%A6%20%28EG%20Berufsbildung%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen | EG Berufsbildung | 2002-01-01 | 2002-01-01 |
 | [413.111](413.111%20Ausf%C3%BChrungsbestimmungen%201%20zum%20Einf%C3%BChrungsgesetz%20Berufsbildung.md) | Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung |  | 2003-01-01 | 2003-01-01 |
+| [413.115](413.115%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Anerkennungsverfahren%20von%20nicht%20eidgen%C3%B6ssisch%E2%80%A6%20%28H%C3%B6here%20Fachschulen%29.md) | Verordnung über die Durchführung von Anerkennungsverfahren von nicht eidgenössisch geregelten höheren Bildungsgängen und höheren Bildungseinrichtungen (Höhere Fachschulen) |  | 2003-02-01 | 2003-02-01 ([ZG 27/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/906/pdf_file)) |
 | [413.13](413.13%20Schulordnung%20des%20Gewerblich-industriellen%20Bildungszentrums%E2%80%A6%20%28Schulordnung%20Bildungszentren%29.md) | Schulordnung des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums | Schulordnung Bildungszentren | 2002-08-01 | 2002-08-01 |
 | [413.14](413.14%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft | Reglement HFW | 2002-01-01 | 2002-01-01 |
 | [413.142](413.142%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20H%C3%B6heren%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Pr%C3%BCfungsreglement%20HFW%29.md) | Reglement über die Diplomprüfung an der Höheren Fachschule für Wirtschaft | Prüfungsreglement HFW | 2002-08-21 | 2002-08-21 |
