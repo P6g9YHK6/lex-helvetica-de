@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [211.16](211.16%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Archivverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Archivierung von Verfahrensakten | Archivverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
 | [211.17](211.17%20Dolmetscherverordnung%20%28SDV%29.md) | Dolmetscherverordnung | SDV | 2004-01-01 | 2004-01-01 |
 | [211.21](211.21%20Vollzugsverordnung%20der%20obersten%20kantonalen%20Gerichte%20zum%20Personalgesetz.md) | Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz |  | 2003-08-01 | 2003-08-01 |
+| [211.22](211.22%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Nutzung%20von%20Internet%20und%20E-Mail.md) | Verordnung der obersten kantonalen Gerichte über die Nutzung von Internet und E-Mail |  | 2004-07-01 | 2004-07-01 |
 | [211.23](211.23%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Gerichtsauditoren%20und%20Gerichtsauditorinnen.md) | Verordnung der obersten kantonalen Gerichte über die Gerichtsauditoren und Gerichtsauditorinnen |  | 2003-08-01 | 2003-08-01 |
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
 | [211.251](211.251%20Reglement%20der%20Verwaltungskommission%20des%20Obergerichts%20%C3%BCber%20die%20Wahl%20der%20Mitglieder%E2%80%A6.md) | Reglement der Verwaltungskommission des Obergerichts über die Wahl der Mitglieder und Ersatzmitglieder der Personalausschüsse |  | 1980-01-01 | 1980-01-01 |
