@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [783.21](783.21%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20des%20basellandschaftlichen%20Gebietes%20von%20Olsberg%2C%20Gemeinde%E2%80%A6.md) | Vertrag über die Ableitung der Abwässer des basellandschaftlichen Gebietes von Olsberg, Gemeinde Arisdorf, in die Abwasserreinigungsanlage Olsberg AG |  | 1971-12-17 | 1971-12-17 |
 | [783.31](783.31%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend die gemeinsame Durchführung von Gewässerschutzmassnahmen |  | 1975-09-02 | 1975-09-02 |
+| [783.32](783.32%20Vertrag%20zwischen%201.%20Kanton%20Basel-Stadt%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6%20%28Konsortialvertrag%29.md) | Vertrag zwischen 1. Kanton Basel-Stadt, vertreten durch den Regierungsrat, der Regierungsrat gleichzeitig handelnd für die Einwohnergemeinde der Stadt Basel; 2. Kanton Basel-Landschaft, vertreten durch den Regierungsrat; 3. Ciba-Geigy AG, in Basel; 4. F. Hoffmann-La Roche & Co. AG, in Basel; 5. Sandoz AG, in Basel; betreffend gemeinsame Durchführung von Gewässerschutzmassnahmen | Konsortialvertrag | 1980-09-01 | 1980-09-01 |
 | [783.33](783.33%20Vertrag%20betreffend%20den%20gemeinsamen%20Betrieb%20von%20Abwasserreinigungsanlagen%20%28Konsortialbetriebsvertrag%29.md) | Vertrag betreffend den gemeinsamen Betrieb von Abwasserreinigungsanlagen | Konsortialbetriebsvertrag | 1980-09-01 | 1980-09-01 |
 | [783.52](783.52%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Landschaft%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6%20%28SO%29.md) | Vertrag zwischen dem Kanton Basel-Landschaft, vertreten durch den Regierungsrat, und der Einwohnergemeinde Holderbank (SO), vertreten durch den Gemeinderat, über die gemeinsame Durchführung der Abwassersanierung für Langenbruck (BL) und Holderbank (SO) |  | 1977-10-17 | 1977-10-17 |
 | [788](788%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20Bev%C3%B6lkerung%20vor%20Atomkraftwerken.md) | Gesetz über den Schutz der Bevölkerung vor Atomkraftwerken |  | 1980-05-01 | 1980-05-01 |
