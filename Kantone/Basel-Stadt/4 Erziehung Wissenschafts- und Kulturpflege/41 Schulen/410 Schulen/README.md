@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.300](410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen.md) | Ordnung über die Überschreitung der gesetzlichen Klassengrössen |  | 1978-10-25 | 1978-10-25 |
+| [410.400](410.400%20Verordnung%20%C3%BCber%20Anmeldefristen%20bei%20Sch%C3%BCleraufnahmen.md) | Verordnung über Anmeldefristen bei Schüleraufnahmen |  | 2000-07-01 | 2000-07-01 |
+| [410.800](410.800%20Ordnung%20des%20Instituts%20f%C3%BCr%20Unterrichtsfragen%20und%20Lehrkr%C3%A4ftefortbildung%20des%20Kantons%20Basel-Stadt%20%28ULEF%29.md) | Ordnung des Instituts für Unterrichtsfragen und Lehrkräftefortbildung des Kantons Basel-Stadt (ULEF) |  | 2000-07-01 | 2000-07-01 |
