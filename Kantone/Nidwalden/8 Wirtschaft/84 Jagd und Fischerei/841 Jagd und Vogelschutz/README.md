@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [841.121](841.121%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1967-01-01 | 1967-01-01 |
 | [841.122](841.122%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Aargau%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1968-05-01 | 1968-05-01 |
 | [841.13](841.13%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Aargau%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung der Kantonsregierungen von Aargau und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1968-05-01 | 1968-05-01 |
+| [841.14](841.14%20Gegenrechtserkl%C3%A4rung%20der%20Jagdverwaltung%20des%20Kantons%20Bern%20und%20der%20Kantonsregierung%20von%20Nidwalden%E2%80%A6.md) | Gegenrechtserklärung der Jagdverwaltung des Kantons Bern und der Kantonsregierung von Nidwalden über die Anerkennung der Jagdfähigkeitsausweise |  | 1979-01-01 | 1979-01-01 |
