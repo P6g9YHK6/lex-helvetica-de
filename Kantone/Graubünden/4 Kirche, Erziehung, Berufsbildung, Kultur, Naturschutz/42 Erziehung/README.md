@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [421](421%20Volksschule/) | Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="421%20Volksschule/421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">421.160</a> Konkordat über die Schulkoordination</details> |
+| [421](421%20Volksschule/) | Volksschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="421%20Volksschule/421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">421.150</a> Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination<br>📄 <a href="421%20Volksschule/421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">421.160</a> Konkordat über die Schulkoordination</details> |
 | [425](425%20Mittelschule/) | Mittelschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="425%20Mittelschule/425.400%20Romanischkurse%20f%C3%BCr%20die%20Nichtromanen%20an%20der%20B%C3%BCndner%20Kantonsschule.md">425.400</a> Romanischkurse für die Nichtromanen an der Bündner Kantonsschule<br>📄 <a href="425%20Mittelschule/425.560%20Reglement%20f%C3%BCr%20die%20Sch%C3%BClerbibliotheken%20der%20B%C3%BCndner%20Kantonsschule.md">425.560</a> Reglement für die Schülerbibliotheken der Bündner Kantonsschule</details> |
