@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
@@ -22,3 +22,4 @@
 |---|---|---|---|---|
 | [837.12](837.12%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindebeitr%C3%A4ge%20an%20den%20Bau%E2%80%A6%20%28Jugendheimgesetz%29.md) | Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten (Jugendheimgesetz) |  | 1971-07-01 | 1971-07-01 |
 | [837.23](837.23%20Verordnung%20%C3%BCber%20die%20Jugendf%C3%B6rderung%20%28Jugendhilfe%2C%20Jugendarbeit%20und%20Jugendkultur%29.md) | Verordnung über die Jugendförderung (Jugendhilfe, Jugendarbeit und Jugendkultur) |  | 1992-07-01 | 1992-07-01 |
+| [837.41](837.41%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20kantonalen%20Behindertendienste%20%28Kantonales%20Wohnheim%E2%80%A6.md) | Verordnung über die Organisation der kantonalen Behindertendienste (Kantonales Wohnheim und Kantonale Beschäftigungsstätte) |  | 1997-04-01 | 1997-04-01 |
