@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [423.32](423.32%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Luzern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%20des%20Bisthums%E2%80%A6.md) | Übereinkunft zwischen den Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel | Langenthal-Luzerner Vertrag, Grundvertrag | 1828-03-29 | 1828-03-29 |
 | [423.33](423.33%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md) | Bulle des Papstes Leo XII. "Inter praecipua" betreffend Wiederherstellung und Reorganisation des Bistums Basel |  | 1828-05-07 | 1828-05-07 |
+| [423.331](423.331%20Verzicht%20auf%20die%20Aus%C3%BCbung%20des%20Placetrechts.md) | Verzicht auf die Ausübung des Placetrechts |  | 1951-02-20 | 1951-02-20 |
 | [423.351.1](423.351.1%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-28 | 1830-10-28 |
 | [423.351.2](423.351.2%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-29 | 1830-10-29 |
 | [423.373.21](423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md) | Ausschlussrecht der Stände bei der Bischofswahl |  | 1830-10-20 | 1830-10-20 |
