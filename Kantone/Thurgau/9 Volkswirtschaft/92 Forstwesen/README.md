@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [922](922%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="922%20Jagd%20und%20Vogelschutz/922.14%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md">922.14</a> Vereinbarung zwischen den Kantonen Zürich und Thurgau über die Ausübung der Jagd im Grenzbereich<br>📄 <a href="922%20Jagd%20und%20Vogelschutz/922.15%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md">922.15</a> Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich</details> |
+| [922](922%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="922%20Jagd%20und%20Vogelschutz/922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28JG%29.md">922.1</a> Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel<br>📄 <a href="922%20Jagd%20und%20Vogelschutz/922.14%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md">922.14</a> Vereinbarung zwischen den Kantonen Zürich und Thurgau über die Ausübung der Jagd im Grenzbereich<br>📄 <a href="922%20Jagd%20und%20Vogelschutz/922.15%20Vereinbarung%20zwischen%20den%20Kantonen%20St.%20Gallen%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md">922.15</a> Vereinbarung zwischen den Kantonen St. Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich</details> |
