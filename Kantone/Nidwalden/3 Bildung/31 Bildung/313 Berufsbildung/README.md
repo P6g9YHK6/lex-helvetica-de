@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -20,7 +20,9 @@
 | [313.263](313.263%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Bauernschule%20in%20Seedorf%20durch%20Sch%C3%BCler%20aus%20Nidwalden.md) | Vertrag über den Besuch der Kantonalen Bauernschule in Seedorf durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
 | [313.264](313.264%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
 | [313.41](313.41%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
+| [313.72](313.72%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%20der%20Hebammen-Grundausbildungen.md) | Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1999-02-03 | 1999-02-03 |
 | [313.75](313.75%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%20%C3%BCber%20den%20Betrieb%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1995-03-22 | 1995-03-22 |
 | [313.11_Anhang](313.11_Anhang%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Anhang%2C%20Berufsbildungsverordnung%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung (Anhang) | Berufsbildungsverordnung | 1989-07-05 | 1989-07-05 |
 | [313.22_Anhang](313.22_Anhang%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%E2%80%A6%20%28Anhang%20-%20Anhang%20zu%20Ziff.%201.1%29.md) | Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals (Anhang: Anhang zu Ziff. 1.1) |  | 1976-05-20 | 1976-05-20 |
 | [313.264_Anhang](313.264_Anhang%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung (Anhang: Liste der Vereinbarungskantone zur Landwirtschaftlichen Schulgeldvereinbarung) | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
+| [313.72_Anhang](313.72_Anhang%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%20der%20Hebammen-Grundausbildungen%20%28Anhang%29.md) | Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen (Anhang) |  | 1999-02-03 | 1999-02-03 |
