@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [273.100](273.100%20Zivilprozessordnung%20f%C3%BCr%20den%20Kanton%20Schaffhausen.md) | Zivilprozessordnung für den Kanton Schaffhausen |  | 2005-01-01 | 2005-01-01 |
 | [273.210](273.210%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1964-01-01 | 1964-01-01 |
 | [274.010](274.010%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-02-06 | 1979-02-06 |
 | [274.020](274.020%20Beschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Beschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-02-06 | 1979-02-06 |

@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [160.100](160.100%20Gesetz%20%C3%BCber%20die%20vom%20Volke%20vorzunehmenden%20Abstimmungen%20und%20Wahlen%20sowie%20%C3%BCber%20die%20Aus%C3%BCbung%E2%80%A6%20%28Wahlgesetz%29.md) | Gesetz über die vom Volke vorzunehmenden Abstimmungen und Wahlen sowie über die Ausübung der Volksrechte | Wahlgesetz | 2005-01-01 | 2005-01-01 |
 | [160.112](160.112%20Verordnung%20%C3%BCber%20die%20Zustellung%20der%20eidgen%C3%B6ssischen%20und%20kantonalen%20Abstimmungsvorlagen%E2%80%A6.md) | Verordnung über die Zustellung der eidgenössischen und kantonalen Abstimmungsvorlagen und Erläuterungen |  | 1995-08-01 | 1995-08-01 |
 | [160.200](160.200%20Gesetz%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Wahlen%20ohne%20Wahlgang%20%28stille%20Wahlen%29.md) | Gesetz über die Durchführung von Wahlen ohne Wahlgang (stille Wahlen) |  | 2000-02-01 | 2000-02-01 |
