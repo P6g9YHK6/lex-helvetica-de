@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [41](41%20Schule/) | Schule | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/411%20Primarschule/">411</a> Primarschule (1)<br>📂 <a href="41%20Schule/414%20Hochschule/">414</a> Hochschule (4)<br>📂 <a href="41%20Schule/418%20Vermittlung%20schweizerischer%20Bildung%20im%20Ausland/">418</a> Vermittlung schweizerischer Bildung im Ausland (1)</details> |
 | [42](42%20Wissenschaft%20und%20Forschung/) | Wissenschaft und Forschung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Wissenschaft%20und%20Forschung/424%20Kernforschung/">424</a> Kernforschung (1)</details> |
+| [44](44%20Sprache/) | Sprache. Kunst. Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="44%20Sprache/447.11%20Gesch%C3%A4ftsordnung%20der%20Stiftung%20Pro%20Helvetia.md">447.11</a> Geschäftsordnung der Stiftung Pro Helvetia vom 20. November 1997</details> |
 | [45](45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/) | Schutz von Natur, Landschaft und Tieren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md">451.41</a> Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete<br>📄 <a href="45%20Schutz%20von%20Natur%2C%20Landschaft%20und%20Tieren/451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md">451.46</a> Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten</details> |
