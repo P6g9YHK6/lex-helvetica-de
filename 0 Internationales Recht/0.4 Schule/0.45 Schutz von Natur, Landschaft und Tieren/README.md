@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.451.46](0.451.46%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten%20%281979%29.md) | Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten (mit Anhängen) |  | 1995-07-01 | 2004-02-10 ([AS 2004 1039](https://fedlex.data.admin.ch/eli/oc/2004/113)) |
 | [0.451.47](0.451.47%20Abkommen%20zur%20Erhaltung%20der%20afrikanisch-eurasischen%20wandernden%20Wasserv%C3%B6gel%20%281996%29.md) | Abkommen vom 15. August 1996 zur Erhaltung der afrikanisch-eurasischen wandernden Wasservögel (mit Anhängen) |  | 1999-11-01 | 1999-11-01 ([AS 2004 3249](https://fedlex.data.admin.ch/eli/oc/2004/420)) |
 | [0.452](0.452%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20von%20Tieren%20auf%20internationalen%20Transporten%20%281968%29.md) | Europäisches Übereinkommen vom 13. Dezember 1968 über den Schutz von Tieren auf internationalen Transporten |  | 1971-02-20 | 2004-08-09 ([AS 1970 1209](https://fedlex.data.admin.ch/eli/oc/1970/1209_1205_1205)) |
+| [0.452.1](0.452.1%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20von%20Tieren%20auf%20internationalen%E2%80%A6%20%281979%29.md) | Zusatzprotokoll vom 10. Mai 1979 zum Europäischen Übereinkommen über den Schutz von Tieren auf internationalen Transporten |  | 1989-11-07 | 2004-09-03 ([AS 2005 1159](https://fedlex.data.admin.ch/eli/oc/2005/159)) |
 | [0.453](0.453%20%C3%9Cbereinkommen%20%C3%BCber%20den%20internationalen%20Handel%20mit%20gef%C3%A4hrdeten%20Arten%20frei%20lebender%20Tiere%E2%80%A6%20%281973%29.md) | Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (mit Anhängen I-IV) |  | 1975-07-01 | 2000-07-19 ([AS 2001 1978](https://fedlex.data.admin.ch/eli/oc/2001/302)) |
 | [0.454](0.454%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zum%20Schutze%20von%20Tieren%20in%20landwirtschaftlichen%20Tierhaltungen%20%281976%29.md) | Europäisches Übereinkommen vom 10. März 1976 zum Schutze von Tieren in landwirtschaftlichen Tierhaltungen |  | 1981-03-25 | 2004-08-06 ([AS 2004 4997](https://fedlex.data.admin.ch/eli/oc/2004/758)) |
 | [0.455](0.455%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Erhaltung%20der%20europ%C3%A4ischen%20wildlebenden%20Pflanzen%20und%20Tiere%20und%20ihrer%E2%80%A6%20%281979%29.md) | Übereinkommen vom 19. September 1979 über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (mit Anhängen) |  | 1982-06-01 | 2004-08-06 ([AS 2004 4999](https://fedlex.data.admin.ch/eli/oc/2004/759)) |
