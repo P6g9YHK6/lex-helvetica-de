@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 280](https://img.shields.io/badge/Erlasse-280-A3261F)
+![Erlasse: 281](https://img.shields.io/badge/Erlasse-281-A3261F)
 
 ## Bereiche
 
@@ -28,4 +28,4 @@
 | [UR](Uri/) | Uri | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)<br>📂 <a href="Uri/3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/">3</a> Allgemeine Funktionen im Gemeinwesen (1)<br>📂 <a href="Uri/40%20Pflege%20der%20Umwelt/">40</a> Pflege der Umwelt - Nutzung der Natur (1)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (5)<br>📂 <a href="Wallis/2%20Privatrecht%2C%20Zivilrechtspflege/">2</a> Privatrecht, Zivilrechtspflege (1)<br>📂 <a href="Wallis/4%20Schule/">4</a> Schule - Wissenschaft - Kultur (1)</details> |
 | [ZG](Zug/) | Zug | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (5)<br>📂 <a href="Zug/3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/">3</a> Strafrecht, Strafprozess, Strafvollzug (1)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)<br>📂 <a href="Zug/7%20Raumplanung%2C%20Bauwesen%2C%20Gew%C3%A4sser%2C%20Energie%2C%20Verkehr/">7</a> Raumplanung, Bauwesen, Gewässer, Energie, Verkehr (1)</details> |
-| [ZH](Z%C3%BCrich/) | Zürich | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (8)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (7)<br>📂 <a href="Z%C3%BCrich/4%20Bildung/">4</a> Bildung – Dokumentation – Kultur (2)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (4)<br>📂 <a href="Z%C3%BCrich/9%20Volkswirtschaft/">9</a> Volkswirtschaft (1)</details> |
+| [ZH](Z%C3%BCrich/) | Zürich | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (8)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (7)<br>📂 <a href="Z%C3%BCrich/4%20Bildung/">4</a> Bildung – Dokumentation – Kultur (3)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (4)<br>📂 <a href="Z%C3%BCrich/9%20Volkswirtschaft/">9</a> Volkswirtschaft (1)</details> |
