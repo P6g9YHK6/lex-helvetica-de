@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Kloster%20Fischingen.md) | Verordnung der Katholischen Synode betreffend Kloster Fischingen |  | 1979-06-25 | 1979-06-25 |
+| [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
 | [188.22](188.22%20Gesetz%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Katholische%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKG%29.md) | Gesetz der Katholischen Synode über die Katholische Landeskirche des Kantons Thurgau | LKG | 1970-03-07 | 1970-03-14 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage%20%281970%29.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
 | [188.26](188.26%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Pensionskasse%20der%20Katholischen%E2%80%A6%20%28PKL%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Pensionskasse der Katholischen Landeskirche (PKL) |  | 1985-01-01 | 1985-01-01 |
