@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [410](410%20Allgemein/) | Allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410%20Allgemein/410.4%20Beschluss%20des%20Grossen%20Rates%20betreffend%20die%20Einf%C3%BChrung%20der%20F%C3%BCnftagewoche%20an%20den%20Schulen%E2%80%A6.md">410.4</a> Beschluss des Grossen Rates betreffend die Einführung der Fünftagewoche an den Schulen und Kindergärten</details> |
 | [411](411%20Volksschule/) | Volksschule. Kindergarten | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Volksschule/411.4%20Sonderschule/">411.4</a> Sonderschule (1)<br>📂 <a href="411%20Volksschule/411.7%20Interkantonale%20Vereinbarungen/">411.7</a> Interkantonale Vereinbarungen (5)</details> |
 | [412](412%20Berufliches%20Bildungswesen/) | Berufliches Bildungswesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Berufliches%20Bildungswesen/412.2%20Berufsbildung/">412.2</a> Berufsbildung (1)<br>📂 <a href="412%20Berufliches%20Bildungswesen/412.6%20Interkantonale%20Vereinbarungen/">412.6</a> Interkantonale Vereinbarungen (4)</details> |
 | [413](413%20Mittelschulen/) | Mittelschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittelschulen/413.2%20Kantonsschulen/">413.2</a> Kantonsschulen. Maturitätsschule für Erwachsene (1)<br>📂 <a href="413%20Mittelschulen/413.3%20Interkantonale%20Vereinbarungen/">413.3</a> Interkantonale Vereinbarungen (1)</details> |
