@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [481.11](481.11%20Verordnung%20%C3%BCber%20die%20Fahrradkennzeichen%20%28Vignetten%29.md) | Verordnung über die Fahrradkennzeichen (Vignetten) |  | 1990-01-01 | 1990-01-01 |
+| [481.12](481.12%20Verordnung%20%C3%BCber%20Reklamen.md) | Verordnung über Reklamen |  | 1997-01-01 | 1997-01-01 |
 | [481.14](481.14%20Regierungsratsbeschluss%20betreffend%20den%20Transport%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss betreffend den Transport von Raupenfahrzeugen |  | 1963-12-04 | 1963-12-04 |
 | [481.15](481.15%20Regierungsratsverordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Regierungsratsverordnung über Ordnungsbussen im Strassenverkehr |  | 1980-10-01 | 1980-10-01 |
 | [481.16](481.16%20Verordnung%20%C3%BCber%20Betriebswegweiser%2C%20andere%20besondere%20Wegweiser%20und%20Hinweissignal.md) | Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignal |  | 1997-01-01 | 1997-01-01 |
