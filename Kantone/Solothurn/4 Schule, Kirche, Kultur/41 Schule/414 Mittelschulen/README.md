@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
@@ -41,6 +41,7 @@
 | [414.131](414.131%20Gesetz%20%C3%BCber%20die%20Fachmittelschule.md) | Gesetz über die Fachmittelschule |  | 1990-11-01 | 1990-11-01 |
 | [414.132](414.132%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20des%20Kantons%20Solothurn%20%28Fachmittelschulverordnung%29.md) | Verordnung über die Fachmittelschule des Kantons Solothurn | Fachmittelschulverordnung | 1998-08-01 | 1998-08-01 |
 | [414.133](414.133%20Promotionsreglement%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsreglement für die Fachmittelschule |  | 1995-08-01 | 1995-08-01 |
+| [414.134](414.134%20Verordnung%20%C3%BCber%20die%20Erteilung%20des%20Fachmittelschulausweises%20an%20kantonalen%20Fachmittelschulen.md) | Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen | Prüfungsverordnung für die Abschlussprüfungen der Fachmittelschule FMS | 2004-08-01 | 2004-08-01 ([SO GS 99, 116](https://bgs.so.ch/api/de/change_documents/file_dictionaries/231/pdf_file)) |
 | [414.151.2](414.151.2%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Schulgeldern%20und%20Einschreibegeb%C3%BChren%20an%20den%20Kantonsschulen.md) | Verordnung über die Erhebung von Schulgeldern und Einschreibegebühren an den Kantonsschulen |  | 1994-08-01 | 2002-08-01 |
 | [414.151.73](414.151.73%20Schulgelder%20von%20Mittelsch%C3%BClern%20aus%20Kantonen%2C%20welche%20nicht%20unter%20das%20Regionale%20Schulabkommen%20fallen.md) | Schulgelder von Mittelschülern aus Kantonen, welche nicht unter das Regionale Schulabkommen fallen |  | 1975-03-04 | 1975-03-04 |
 | [414.151.74](414.151.74%20Reduziertes%20Schulgeld%20f%C3%BCr%20Aargauer%20Sch%C3%BCler%20im%20neunten%20Schuljahr%20an%20solothurnischen%20Mittelschulen.md) | Reduziertes Schulgeld für Aargauer Schüler im neunten Schuljahr an solothurnischen Mittelschulen |  | 1975-04-24 | 1975-04-24 |
