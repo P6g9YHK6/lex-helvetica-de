@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Erlasse
 
@@ -42,6 +42,7 @@
 | [416.353.225.2](416.353.225.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Schreiner-%2C%20Bauschreiner-%20und%20M%C3%B6belschreiner-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Schreiner-, Bauschreiner- und Möbelschreiner-Lehrlinge in Solothurn |  | 1976-04-01 | 1976-04-01 |
 | [416.353.225.3](416.353.225.3%20Zuweisung%20der%20Drechsler-Lehrlinge%20an%20die%20Gewerbeschule%20Langenthal.md) | Zuweisung der Drechsler-Lehrlinge an die Gewerbeschule Langenthal |  | 1988-04-01 | 1988-04-01 |
 | [416.353.225.5](416.353.225.5%20Zuweisung%20der%20Zimmerleute%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Grenchen.md) | Zuweisung der Zimmerleute an die Gewerblich-industrielle Berufsschule Grenchen |  | 2001-08-13 | 2001-08-13 |
+| [416.353.225.6](416.353.225.6%20Zuweisung%20der%20Zimmerleute%20Zusatzlehre%20an%20das%20Berufs-%20und%20Weiterbildungszentrum%20Lyss.md) | Zuweisung der Zimmerleute Zusatzlehre an das Berufs- und Weiterbildungszentrum Lyss |  | 2002-07-26 | 2002-07-26 |
 | [416.353.227.1](416.353.227.1%20Zuweisung%20der%20Kunststofftechnologen%20und%20Kunststofftechnologinnen%20an%20die%20Berufsschule%20Aarau.md) | Zuweisung der Kunststofftechnologen und Kunststofftechnologinnen an die Berufsschule Aarau |  | 2000-08-16 | 2000-08-16 |
 | [416.353.230.1](416.353.230.1%20Zuweisung%20der%20Lageristen-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Lageristen-Lehrlinge an die Gewerblich-industrielle Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
