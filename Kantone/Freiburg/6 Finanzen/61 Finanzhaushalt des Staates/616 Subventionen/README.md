@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 2001-01-01 | 2001-01-01 ([FR BL/AGS 1999 f 467 / d 478](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9987/pdf_file)) |
-| [616.11](616.11%20Subventionsreglement%20%28SubR%29.md) | Subventionsreglement | SubR | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [616.11](616.11%20Subventionsreglement%20%28SubR%29.md) | Subventionsreglement | SubR | 2001-01-01 | 2005-01-01 ([FR 2005_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1939/pdf_file)) |
