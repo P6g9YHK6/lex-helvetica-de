@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [366](366%20Gesetz%20%C3%BCber%20die%20Leistung%20von%20Beitr%C3%A4gen%20zur%20F%C3%B6rderung%20kultureller%20Bestrebungen.md) | Gesetz über die Leistung von Beiträgen zur Förderung kultureller Bestrebungen |  | 1980-04-14 | 1980-04-14 |
 | [366.13](366.13%20Verordnung%20%C3%BCber%20den%20Kulturrat%20und%20die%20Fachgruppen%20im%20Kulturf%C3%B6rderungsbereich.md) | Verordnung über den Kulturrat und die Fachgruppen im Kulturförderungsbereich |  | 1990-04-01 | 1990-04-01 |
 | [366.14](366.14%20Verordnung%20%C3%BCber%20die%20Benutzung%20des%20K%C3%BCnstlerateliers%20des%20Kantons%20Basel-Landschaft%20in%20der%20Cit%C3%A9%E2%80%A6.md) | Verordnung über die Benutzung des Künstlerateliers des Kantons Basel-Landschaft in der Cité Internationale des Arts in Paris |  | 1987-07-01 | 1987-07-01 |
+| [366.15](366.15%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die partnerschaftliche Finanzierung von im Kanton Basel-Stadt domizilierten Kulturinstitutionen mit regionalem Angebot | Kulturvertrag | 1997-01-01 | 1997-01-01 |
 | [367.11](367.11%20Regierungsratsverordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Regierungsratsverordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
