@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [350.410](350.410%20Ausf%C3%BChrungsbestimmungen%20zur%20ostschweizerischen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Ausführungsbestimmungen zur ostschweizerischen Vereinbarung über den Vollzug freiheitsentziehender Strafen und Massnahmen |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20der%20Untersuchungsgefangenen.md) | Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen |  | 1995-05-01 | 1995-05-01 |
 | [350.460](350.460%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20im%20Kanton%20Graub%C3%BCnden%20%28VSM%29.md) | Verordnung über den Straf- und Massnahmenvollzug im Kanton Graubünden | VSM | 1995-06-01 | 1995-06-01 |
+| [350.480](350.480%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht%20und%20die%20Betreuung%20w%C3%A4hrend%20des%20Straf-%20und%20Massnahmenvollzuges.md) | Verordnung über die Schutzaufsicht und die Betreuung während des Straf- und Massnahmenvollzuges |  | 2005-01-01 | 2005-01-01 |
 | [350.490](350.490%20Verordnung%20%C3%BCber%20das%20Verwaltungsstrafverfahren%20%28VStV%29.md) | Verordnung über das Verwaltungsstrafverfahren | VStV | 2000-04-01 | 2000-04-01 |
