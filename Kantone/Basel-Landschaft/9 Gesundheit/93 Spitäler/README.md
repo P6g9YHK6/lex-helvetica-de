@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [932.3](932.3%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Augenspitalvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Hospitalisation von Patientinnen und Patienten in der Universitäts-Augenklinik Basel bzw. in der Augenabteilung des Kantonsspitals Liestal | Augenspitalvertrag | 2000-01-01 | 2000-01-01 |
 | [933.14](933.14%20Vertrag%20zwischen%20dem%20B%C3%BCrgerspital%20Basel%20einerseits%20und%20a%29%20dem%20Kantonalverband%20baselst%C3%A4dtischer%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Bürgerspital Basel einerseits und a) dem Kantonalverband baselstädtischer Krankenkassen, b) der Öffentlichen Krankenkasse Basel und c) dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1992-01-01 | 1992-01-01 |
 | [934.11](934.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kranken-%2C%20Rettungs-%20und%20Leichentransports.md) | Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports |  | 2000-03-01 | 2000-03-01 |
+| [934.12](934.12%20Vereinbarung%20%C3%BCber%20Dienstleistungen%20der%20Sanit%C3%A4t%20Basel%20auf%20dem%20Gebiet%E2%80%A6%20%28Vereinbarung%20Sanit%C3%A4tsdienst%29.md) | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | Vereinbarung Sanitätsdienst | 2001-01-01 | 2001-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
 | [934.222](934.222%20Vereinbarung%20betreffend%20Fallpreispauschalen%20bei%20Lithotripsiebehandlungen%20%28Steinzertr%C3%BCmmerungen%29%E2%80%A6.md) | Vereinbarung betreffend Fallpreispauschalen bei Lithotripsiebehandlungen (Steinzertrümmerungen) im Kantonsspital Liestal |  | 1998-01-01 | 1998-01-01 |
 | [938](938%20Interimistische%20Vereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Basel-Landschaft%20betreffend%E2%80%A6.md) | Interimistische Vereinbarung zwischen den Kantonen Aargau und Basel-Landschaft betreffend die Hospitalisierung von Patienten |  | 1974-05-01 | 1974-05-01 |
