@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/19%20Kirchen/">19</a> Kirchen (6)</details> |
+| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/10%20Grundlagen/">10</a> Grundlagen (1)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/19%20Kirchen/">19</a> Kirchen (6)</details> |
