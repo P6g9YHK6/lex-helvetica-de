@@ -101,7 +101,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 1 | 1632 | 1 |
+| 2 | 1632 | 2 |
 
 ## Lizenz und Haftung
 
@@ -113,4 +113,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (1)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (1)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a>  (1)</details> |
