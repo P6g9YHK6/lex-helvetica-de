@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,5 @@
 | [452](452%20Waffen%20und%20Sprengstoff/) | Waffen und Sprengstoff | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="452%20Waffen%20und%20Sprengstoff/452.15%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Waffengesetzgebung.md">452.15</a> Verordnung zur eidgenössischen Waffengesetzgebung<br>📄 <a href="452%20Waffen%20und%20Sprengstoff/452.4%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Sprengstoffgesetzgebung.md">452.4</a> Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung</details> |
 | [453](453%20Niederlassung/) | Niederlassung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="453%20Niederlassung/453.1%20Gesetz%20%C3%BCber%20die%20Niederlassung%20der%20Schweizer%20%28NAG%29.md">453.1</a> Gesetz über die Niederlassung der Schweizer<br>📄 <a href="453%20Niederlassung/453.31%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md">453.31</a> Verordnung zur Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige</details> |
 | [455](455%20Geldspiele/) | Geldspiele | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="455%20Geldspiele/455.1%20Gesetz%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28EG-BGS%29.md">455.1</a> Gesetz über die Lotterien und die gewerbsmässigen Wetten<br>📄 <a href="455%20Geldspiele/455.11%20Vollzugsverordnung%20zur%20Gesetzgebung%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md">455.11</a> Vollzugsverordnung zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten<br>📄 <a href="455%20Geldspiele/455.15%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md">455.15</a> Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien</details> |
+| [456](456%20Hundepolizei/) | Hundepolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="456%20Hundepolizei/456.1%20Hundegesetz%20%28HG%29.md">456.1</a> Hundegesetz</details> |
 | [458](458%20Begr%C3%A4bnisordnung/) | Begräbnisordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="458%20Begr%C3%A4bnisordnung/458.1%20Gesetz%20%C3%BCber%20die%20Friedh%C3%B6fe%20und%20die%20Bestattungen.md">458.1</a> Gesetz über die Friedhöfe und die Bestattungen</details> |
