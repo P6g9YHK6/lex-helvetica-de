@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [154.226](154.226%20Entsch%C3%A4digung%20f%C3%BCr%20Sp%C3%A4t-%2C%20Samstags-%2C%20Sonntags-%20und%20Pikettdienst%20beim%20Betriebspersonal%E2%80%A6.md) | Entschädigung für Spät-, Samstags-, Sonntags- und Pikettdienst beim Betriebspersonal der Liegenschaften |  | 1997-07-01 | 1997-07-01 |
 | [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
+| [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
