@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [831](831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters%E2%80%A6%20%28Einf%C3%BChrungsgesetz%20AHVG-IVG%29.md">831.1</a> Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung</details> |
+| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="832%20Kranken-%20und%20Unfallversicherung/832.13%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Bezeichnung%20der%20kantonalen%20Meldestelle%20f%C3%BCr%20Leistungserbringer%E2%80%A6.md">832.13</a> Beschluss des Regierungsrates über die Bezeichnung der kantonalen Meldestelle für Leistungserbringer gemäss Art. 44 Abs. 2 KVG</details> |
