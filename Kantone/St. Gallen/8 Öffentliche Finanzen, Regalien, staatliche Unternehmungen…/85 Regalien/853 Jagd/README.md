@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [853.160](853.160%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Schaffhausen%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Schaffhausen und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1996-09-01 | 1996-09-01 |
 | [853.161](853.161%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Schwyz und St.Gallen über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1997-05-01 | 1997-05-01 |
 | [853.162](853.162%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20St.Gallen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Zug und St.Gallen über die Anerkennung der Jägerprüfung |  | 1998-09-01 | 1998-09-01 |
+| [853.163](853.163%20Gegenrechtsvereinbarung%20zwischen%20dem%20%C3%B6sterreichischen%20Bundesland%20Nieder%C3%B6sterreich%20und%20dem%20Kanton%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem österreichischen Bundesland Niederösterreich und dem Kanton St.Gallen über die Anerkennung der Jägerprüfung |  | 1999-05-01 | 1999-05-01 |
