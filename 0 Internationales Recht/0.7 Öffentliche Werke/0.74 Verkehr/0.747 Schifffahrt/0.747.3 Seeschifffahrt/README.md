@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [0.747.341.2](0.747.341.2%20Internationales%20%C3%9Cbereinkommen%20von%201978%20%C3%BCber%20Normen%20f%C3%BCr%20die%20Ausbildung%2C%20die%20Erteilung%E2%80%A6%20%281978%29.md) | Internationales Übereinkommen von 1978 über Normen für die Ausbildung, die Erteilung von Fähigkeitsausweisen und den Wachdienst von Seeleuten, vom 7. Juli 1978 (mit Anlage) |  | 1988-03-15 | 2004-10-28 ([AS 2005 1303](https://fedlex.data.admin.ch/eli/oc/2005/195)) |
 | [0.747.356.1](0.747.356.1%20Athener%20%C3%9Cbereinkommen%20von%201974%20%C3%BCber%20die%20Bef%C3%B6rderung%20von%20Reisenden%20und%20ihrem%20Gep%C3%A4ck%20auf%20See%20%281974%29.md) | Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974 |  | 1988-03-14 | 2004-09-03 ([AS 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.363.321](0.747.363.321%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationalen%20Regeln%20zur%20Verh%C3%BCtung%E2%80%A6%20%28mit%20Seestrassenordnung%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen) |  | 1977-07-15 | 2004-10-28 ([AS 2005 1311](https://fedlex.data.admin.ch/eli/oc/2005/198)) |
+| [0.747.363.331](0.747.363.331%20Protokoll%20von%201978%20zu%20dem%20Internationalen%20%C3%9Cbereinkommen%20vom%201974%20zum%20Schutz%20des%20menschlichen%E2%80%A6%20%281978%29.md) | Protokoll von 1978 vom 17. Februar 1978 zu dem Internationalen Übereinkommen vom 1974 zum Schutz des menschlichen Lebens auf See |  | 1982-07-01 | 2004-11-17 ([AS 2005 1315](https://fedlex.data.admin.ch/eli/oc/2005/200)) |
 | [0.747.363.4](0.747.363.4%20Internationales%20%C3%9Cbereinkommen%20von%201989%20%C3%BCber%20Bergung%20%281989%29.md) | Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989 |  | 1996-07-14 | 2004-11-16 ([AS 2005 1317](https://fedlex.data.admin.ch/eli/oc/2005/201)) |
 | [0.747.396.54](0.747.396.54%20Abkommen%20mit%20Portugal%20%C3%BCber%20die%20Behandlung%20der%20Schifffahrtsunternehmungen%20%281958%29.md) | Abkommen vom 10. Mai 1958 zwischen der Schweiz und Portugal über die Behandlung der Schifffahrtsunternehmungen |  | 1958-07-30 | 1958-07-30 ([AS 1958 751](https://fedlex.data.admin.ch/eli/oc/1958/751_781_785)) |
