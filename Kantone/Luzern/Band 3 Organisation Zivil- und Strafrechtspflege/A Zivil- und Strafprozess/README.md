@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [I](I%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden/) | Gerichte und Schlichtungsbehörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden/265%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20sowie%E2%80%A6%20%28Kostenverordnung%29.md">265</a> Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren</details> |
+| [I](I%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden/) | Gerichte und Schlichtungsbehörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden/262%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Aufbewahrung%20von%20gerichtlichen%20Akten%20%28Justizverordnung%2C%20JusV%29.md">262</a> Verordnung über die Verwaltung und Aufbewahrung von gerichtlichen Akten<br>📄 <a href="I%20Gerichte%20und%20Schlichtungsbeh%C3%B6rden/265%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20sowie%E2%80%A6%20%28Kostenverordnung%29.md">265</a> Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren</details> |
