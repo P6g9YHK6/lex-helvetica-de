@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.100%20Kantonale%20Verordnung%20%C3%BCber%20die%20Familienzulagen%20%28kFamZV%29.md">836.100</a> Kantonale Verordnung über die Familienzulagen</details> |
 
 ## Erlasse
 
