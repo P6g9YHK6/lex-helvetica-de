@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Schule/) | Schule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule/413%20Volksschule/">413</a> Volksschule (2)</details> |
-| [42](42%20Kirche/) | Kirche | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kirche/423%20R%C3%B6misch-katholische%20Kirche/">423</a> Römisch-katholische Kirche (9)<br>📂 <a href="42%20Kirche/424%20Christkatholische%20Kirche%20der%20Schweiz/">424</a> Christkatholische Kirche der Schweiz (3)<br>📂 <a href="42%20Kirche/425%20Evangelisch-Reformierte%20Kirche/">425</a> Evangelisch-Reformierte Kirche (1)</details> |
+| [42](42%20Kirche/) | Kirche | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kirche/423%20R%C3%B6misch-katholische%20Kirche/">423</a> Römisch-katholische Kirche (10)<br>📂 <a href="42%20Kirche/424%20Christkatholische%20Kirche%20der%20Schweiz/">424</a> Christkatholische Kirche der Schweiz (3)<br>📂 <a href="42%20Kirche/425%20Evangelisch-Reformierte%20Kirche/">425</a> Evangelisch-Reformierte Kirche (1)</details> |
 | [43](43%20Kultur/) | Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Kultur/434.3%20Bibliotheken/">434.3</a> Bibliotheken (1)</details> |
