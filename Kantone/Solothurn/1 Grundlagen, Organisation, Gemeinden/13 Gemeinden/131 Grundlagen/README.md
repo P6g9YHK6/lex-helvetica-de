@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [131.1](131.1%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 1997-07-01 | 1997-07-01 |
 | [131.45](131.45%20Verordnung%20%C3%BCber%20das%20Leumundszeugnis.md) | Verordnung über das Leumundszeugnis |  | 1988-01-01 | 1988-01-01 |
