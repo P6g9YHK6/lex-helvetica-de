@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.711.5](414.711.5%20Verordnung%20%C3%BCber%20den%20nachtr%C3%A4glichen%20Erwerb%20des%20Fachhochschultitels.md) | Verordnung über den nachträglichen Erwerb des Fachhochschultitels |  | 2000-10-01 | 2000-10-01 ([AS 2000 2287](https://fedlex.data.admin.ch/eli/oc/2000/361)) |
 | [414.718.1](414.718.1%20Interkantonales%20Konkordat%20zur%20Schaffung%20einer%20Fachhochschule%20der%20Westschweiz%20%28HES-SO%29.md) | Interkantonales Konkordat vom 9. Januar 1997 zur Schaffung einer Fachhochschule der Westschweiz (HES-SO) | HES-SO | 1999-05-27 | 1999-05-27 ([AS 1999 2512](https://fedlex.data.admin.ch/eli/oc/1999/394)) |
