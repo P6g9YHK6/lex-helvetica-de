@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.353.936.72](0.353.936.72%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281909%29.md) | Notenaustausch vom 17./23. August 1909 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Schutzgebiete in Afrika |  | 1909-08-23 | 1909-08-23 ([AS 12 126](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Notenaustausch-19.%20September%201929%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%E2%80%A6%20%281929%29.md) | Notenaustausch vom 30. November 1927/19. September 1929 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Mandatsgebiete |  | 1929-09-19 | 1929-09-19 ([AS 45 619](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
 | [0.353.936.77](0.353.936.77%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281937%29.md) | Notenaustausch vom 15. Februar/16. März 1937 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf Sansibar und die Salomon-Inseln |  | 1937-03-16 | 1937-03-16 ([AS 53 179](https://fedlex.data.admin.ch/eli/oc/53/179_179_)) |
+| [0.353.947.2](0.353.947.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281965%29.md) | Notenwechsel vom 19. Mai/21. September 1965 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Kenia |  | 1965-09-21 | 1965-09-21 ([AS 1966 931](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.961.8](0.353.961.8%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281965%29.md) | Notenwechsel vom 14. Januar/21. September 1965 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Uganda |  | 1965-01-01 | 1965-01-01 ([AS 1966 931](https://fedlex.data.admin.ch/eli/oc/1966/931_957_949)) |
 | [0.353.962.3](0.353.962.3%20Notenaustausch-28.%20November%201955%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%E2%80%A6%20%281955%29.md) | Notenaustausch vom 11. Dezember 1954/28. November 1955 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Pakistan |  | 1955-11-28 | 1955-11-28 ([AS 1955 1146](https://fedlex.data.admin.ch/eli/oc/1955/1146_1168_1176)) |
 | [0.353.963.2](0.353.963.2%20Auslieferungsvertrag%20mit%20der%20Republik%20Paraguay%20%281906%29.md) | Auslieferungsvertrag vom 30. Juni 1906 zwischen der Schweiz und der Republik Paraguay |  | 1907-10-26 | 1907-10-26 ([AS 23 751](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
