@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [452.131.1](452.131.1%20Genehmigungsbeschluss%20der%20Regierungen%20der%20Kantone%20Z%C3%BCrich%2C%20Schwyz%20und%20Zug%20%C3%BCber%20die%20Werkanlagen%E2%80%A6.md) | Genehmigungsbeschluss der Regierungen der Kantone Zürich, Schwyz und Zug über die Werkanlagen des Etzelwerkes |  | 1936-11-17 | 1936-11-17 |
 | [452.310](452.310%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtskonzession%20der%20Spinnerei%20Ibach-Schwyz%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtskonzession der Spinnerei Ibach-Schwyz zur Ausnützung der Wasserkräfte der Muota in Hinteribach |  | 1950-01-19 | 1950-01-19 |
 | [452.310.1](452.310.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20der%20Muota%20bei%20Hinteribach.md) | Konzession zur Ausnützung der Wasserkräfte der Muota bei Hinteribach |  | 1946-04-23 | 1946-04-23 |
+| [452.410.1](452.410.1%20Wasserrechtsverleihung%20des%20Bezirkes%20Schwyz%20an%20die%20zu%20gr%C3%BCndende%20Aktiengesellschaft%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Wasserrechtsverleihung des Bezirkes Schwyz an die zu gründende Aktiengesellschaft Elektrizitätswerk des Bezirks Schwyz |  | 1951-05-06 | 1951-05-06 |
