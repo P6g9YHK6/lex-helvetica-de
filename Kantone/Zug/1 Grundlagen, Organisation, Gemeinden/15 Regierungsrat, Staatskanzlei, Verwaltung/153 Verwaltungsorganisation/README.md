@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidbefugnisse der Direktion des Innern an das Direktionssekretariat und an den Zivilstands- und Bürgerrechtsdienst in den Bereichen Zivilstandsrecht, Bürgerrecht sowie Namensänderungen | DelV ZiBü | 2000-03-20 | 2000-03-20 ([ZG 2016/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2438/pdf_file)) |
 | [153.714](153.714%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Direktion%20des%20Innern%20an%20das%20Amt%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild |  | 2003-04-30 | 2003-04-30 |
 | [153.741](153.741%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Delegationsverf%C3%BCgung%20der%20Baudirektion%29.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raum und Verkehr; Baurecht an das Amt für Raum und Verkehr bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung, Schutz des ökologischen Gleichgewichts, Energiebeiträge an das Amt für Umwelt; Bewilligungen zur Personenbeförderung und zur Abgabe von Stellungnahmen zu Konzessionsgesuchen des Bundesamts für Verkehr an das Amt für Raum und Verkehr | Delegationsverfügung der Baudirektion | 2003-06-01 | 2003-06-01 |
+| [153.761](153.761%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt |  | 2003-07-28 | 2003-07-28 |
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2001-04-30 |
 | [153.77](153.77%20Verf%C3%BCgung%20%C3%BCber%20die%20Zeichnungsberechtigung%20und%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6.md) | Verfügung über die Zeichnungsberechtigung und die Delegation von Zuständigkeiten in der Finanzdirektion |  | 2000-04-01 | 2000-04-01 |
