@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [381.925](381.925%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Alters-%20und%20Pflegeheims%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Alters- und Pflegeheims Lindenhof in St.Gallen |  | 1990-11-08 | 1990-11-08 |
 | [381.926](381.926%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Altersheims%20Feldhof%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Altersheims Feldhof in Oberriet |  | 1991-11-14 | 1991-11-14 |
 | [381.927](381.927%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Eschenbach.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Eschenbach |  | 1994-01-13 | 1994-01-13 |
+| [381.928](381.928%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Umbau%20und%20Erneuerung%20des%20B%C3%BCrgerspitals%20St.Gallen.md) | Grossratsbeschluss über Staatsbeiträge an Umbau und Erneuerung des Bürgerspitals St.Gallen |  | 1996-01-11 | 1996-01-11 |
