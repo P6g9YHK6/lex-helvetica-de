@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Interkantonale%20Harmonisierung%20technischer%20Vorschriften/) | Interkantonale Harmonisierung technischer Vorschriften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Interkantonale%20Harmonisierung%20technischer%20Vorschriften/949%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">949</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
-| [5](5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/) | Handel mit Waffen, Munition und Sprengstoff | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/976%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28WaVo%29.md">976</a> Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition<br>📄 <a href="5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/836a%20Verordnung%20%C3%BCber%20die%20Tuberkuloseschutzimpfung.md">836a</a> Verordnung über die Tuberkuloseschutzimpfung</details> |
+| [5](5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/) | Handel mit Waffen, Munition und Sprengstoff | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/976%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28WaVo%29.md">976</a> Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition<br>📄 <a href="5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/977%20Vollzugsverordnung%20zum%20eidgen%C3%B6ssischen%20Sprengstoffgesetz.md">977</a> Vollzugsverordnung zum eidgenössischen Sprengstoffgesetz<br>📄 <a href="5%20Handel%20mit%20Waffen%2C%20Munition%20und%20Sprengstoff/836a%20Verordnung%20%C3%BCber%20die%20Tuberkuloseschutzimpfung.md">836a</a> Verordnung über die Tuberkuloseschutzimpfung</details> |

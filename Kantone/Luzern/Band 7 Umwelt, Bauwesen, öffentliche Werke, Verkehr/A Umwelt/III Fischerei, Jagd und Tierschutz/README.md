@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
+![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [174](174%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Menznau%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Menznau mit ihrer Einwohnergemeinde |  | 1985-05-21 | 1985-05-21 |
 | [175](175%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Altb%C3%BCron%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Altbüron mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [176](176%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Entlebuch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Entlebuch mit ihrer Einwohnergemeinde |  | 1990-03-27 | 1990-03-27 |
+| [207](207%20Verordnung%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung%20%28VoFFE%29.md) | Verordnung über die fürsorgerische Freiheitsentziehung | VoFFE | 2004-01-01 | 2004-01-01 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2002-01-01 |
 | [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 1994-01-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 1996-03-01 |
