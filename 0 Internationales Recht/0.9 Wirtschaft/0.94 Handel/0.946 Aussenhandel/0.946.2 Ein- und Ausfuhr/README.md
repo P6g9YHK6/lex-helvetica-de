@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
 
 ## Erlasse
 
@@ -62,6 +62,7 @@
 | [0.946.294.541.40](0.946.294.541.40%20Sechstes%20Zusatzprotokoll%20zum%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Ausfuhr%20italienischer%20Weine%20nach%E2%80%A6%20%281990%29.md) | Sechstes Zusatzprotokoll vom 28. Juni 1990 zum Abkommen zwischen der Schweiz und Italien vom 25. April 1961 über die Ausfuhr italienischer Weine nach der Schweiz |  | 1990-08-14 | 1990-08-14 ([AS 1990 1305](https://fedlex.data.admin.ch/eli/oc/1990/1305_1305_1305)) |
 | [0.946.294.541.41](0.946.294.541.41%20Abkommen%20mit%20Italien%20betreffend%20den%20Moscato%20naturale%20d%27Asti%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend den Moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([AS 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Abkommen%20mit%20Italien%20betreffend%20einige%20Veltliner%20Weine%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend einige Veltliner Weine |  | 1970-04-10 | 1970-04-10 ([AS 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
+| [0.946.294.541.43](0.946.294.541.43%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Abf%C3%BCllung%20italienischer%20DOCG-Weine%20auf%E2%80%A6%20%281994%29.md) | Abkommen vom 28. September 1994 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Abfüllung italienischer DOCG-Weine auf dem Gebiet der Schweizerischen Eidgenossenschaft |  | 1995-01-01 | 1995-01-01 ([AS 1995 143](https://fedlex.data.admin.ch/eli/oc/1995/143_143_143)) |
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.542.1](0.946.294.542.1%20Briefwechsel%20mit%20Italien%20betreffend%20die%20Erh%C3%B6hung%20des%20vertraglichen%20Kontingents%20f%C3%BCr%20Veltliner%E2%80%A6%20%281969%29.md) | Briefwechsel vom 18. Juli 1969 zwischen der Schweiz und Italien betreffend die Erhöhung des vertraglichen Kontingents für Veltliner Weine |  | 1968-11-01 | 1968-11-01 ([AS 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
