@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 72](https://img.shields.io/badge/Erlasse-72-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,6 @@
 | [5](5%20Polizei%20%C2%B7%20Milit%C3%A4r%20%C2%B7%20Feuerwehr/) | Polizei · Militär · Feuerwehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%20%C2%B7%20Milit%C3%A4r%20%C2%B7%20Feuerwehr/51%20Polizei/">51</a> Polizei (1)<br>📂 <a href="5%20Polizei%20%C2%B7%20Milit%C3%A4r%20%C2%B7%20Feuerwehr/56%20Gewerbepolizei%20%C2%B7%20Waffen%20und%20Munition/">56</a> Gewerbepolizei · Waffen und Munition (3)</details> |
 | [6](6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/) | Finanzen · Staatliche Liegenschaften und Materiallagerplätze · Monopole | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/64%20Allgemeine%20Steuern/">64</a> Allgemeine Steuern (2)<br>📂 <a href="6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/">68</a> Staatliche Liegenschaften · Materiallagerplätze · Industriegeleise (4)</details> |
 | [7](7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/) | Raum- und Bauordnung · Energie · Umweltschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/77%20Wasser%20%C2%B7%20Energie/">77</a> Wasser · Energie (6)<br>📂 <a href="7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (4)</details> |
-| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (3)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (7)</details> |
+| [9](9%20Wirtschaft%20und%20Verkehr/) | Wirtschaft und Verkehr | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft%20und%20Verkehr/91%20Wirtschaft/">91</a> Wirtschaft (3)<br>📂 <a href="9%20Wirtschaft%20und%20Verkehr/95%20Verkehr/">95</a> Verkehr (8)</details> |
 | [BaB](BaB%20B%C3%BCrgergemeinde%20Basel/) | Bürgergemeinde Basel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="BaB%20B%C3%BCrgergemeinde%20Basel/BaB%201%20Grundlagen%20%C2%B7%20Organisation/">BaB 1</a> Grundlagen · Organisation (3)</details> |
 | [RiE](RiE%20Einwohnergemeinde%20Riehen/) | Einwohnergemeinde Riehen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%201%20Grundlagen%20%C2%B7%20Organisation/">RiE 1</a> Grundlagen · Organisation (1)<br>📂 <a href="RiE%20Einwohnergemeinde%20Riehen/RiE%208%20Soziale%20Sicherheit/">RiE 8</a> Soziale Sicherheit (1)</details> |
