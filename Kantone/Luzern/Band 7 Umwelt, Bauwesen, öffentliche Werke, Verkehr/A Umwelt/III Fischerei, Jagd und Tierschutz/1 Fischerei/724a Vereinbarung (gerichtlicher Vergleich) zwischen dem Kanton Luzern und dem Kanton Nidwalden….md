@@ -1,0 +1,103 @@
+---
+canton: "LU"
+nr: "724a"
+title: "Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee"
+link: "https://srl.lu.ch/app/de/texts_of_law/724a"
+version_date: "1968-01-01"
+type: "Interkantonale Vereinbarung"
+adopted: "1967-03-20"
+in_force_since: "1968-01-01"
+source_format: "pdf"
+---
+
+## Nr. 724a Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee 
+
+## vom 20. März 1967* (Stand 1. Januar 1968)
+
+Der Kanton Luzern,
+
+vertreten durch Schultheiss und Regierungsrat, und
+
+der Kanton Nidwalden,
+
+vertreten durch Landammann und Regierungsrat,
+
+sind übereingekommen, den Prozess über die Hoheits- und Fischereigrenzen im Vierwaldstättersee, der seit 1934 zwischen ihnen vor dem Schweizerischen Bundesgericht anhängig ist, durch Vereinbarung zu erledigen und die Fischerei für die Zukunft zu ordnen, mit dem Zwecke, im Interesse der Allgemeinheit und zur Vermeidung von Anständen unter den Fischern der beiden Kantone eine zweckmässige Ausübung der Fischerei zu gewährleisten.
+
+## I. Die Hoheitsgrenze
+
+### § 1 <a id="art-1"></a>
+
+2
+
+## II. Die Fischerei
+
+### § 2 <a id="art-2"></a>
+
+Im Stansstader-, Kreuz- und Matt-Trichter wird unter Vorbehalt von § 3 innerhalb der folgenden Grenzen die Fischereigemeinschaft eingeführt: a. gegen den östlichen Teil des Matt-Trichters: Linie Wispelen/Unternas nach Horlaui/Riedsort; b. gegen den Küssnachterarm: Linie Zinnen/Hertenstein nach Altstatt/Meggenhorn; c. gegen den Luzernerarm: Linie Altstatt/Meggenhorn nach St. Niklausen-Horn; d. gegen die Horwerbucht: Südgrenze der Fischereipacht Winkler- und Horwersee.
+
+### § 3 <a id="art-3"></a>
+
+Die beidseitigen Privatfischenzen, mindestens aber ein Ufersaum von 200 m Breite auf Nidwaldnerseite, sind von der gemeinsamen Fischerei ausgenommen.
+
+### § 4 <a id="art-4"></a>
+
+An der Fischereigemeinschaft ist der Kanton Luzern mit zehn, der Kanton Nidwalden mit sechs Berufsfischerpatenten beteiligt.
+
+### § 5 <a id="art-5"></a>
+
+<sup>1</sup> Die beiden Kantone erteilen für das Gebiet der gemeinsamen Fischerei keine zusätzlichen Berufsfischerpatente.
+
+<sup>2</sup> Dem Kanton Nidwalden ist anheimgestellt, für das östlich der Linie Landmark Obermatt/Weggis gelegene Gebiet der Fischereigemeinschaft die Bewilligung sechs Patentinhabern zu erteilen, die mit den im Gebiet westlich dieser Linie zugelassenen Patentinhabern nicht identisch sind.
+
+### § 6 <a id="art-6"></a>
+
+Der Fischereivertrag vom Jahre 1655 ist aufgehoben.
+
+### 3
+
+#### § 7 <a id="art-7"></a>
+
+## III. Anwendbares Recht, Fischereiaufsicht und Strafgerichtsbarkeit 
+
+### § 8 <a id="art-8"></a>
+
+<sup>1</sup> Jeder Kanton übt die ihm mit Bezug auf die Fischerei zustehende Hoheit innerhalb seiner Kantonsgrenze aus. Es stehen ihm die Befugnisse und Pflichten zu, die sich aus dem Konkordat über die Fischerei im Vierwaldstättersee ergeben.
+
+<sup>2</sup> Jeder Kanton wendet, vorbehältlich des Bundesrechts und des erwähnten Konkordates, sein eigenes Recht an.
+
+## IV. Vermarkung und topographische Karten
+
+### § 9 <a id="art-9"></a>
+
+<sup>1</sup> Die im Jahre 1921 durch den luzernischen Kantonsgeometer vorgenommene Vermarkung wird für die festgelegten Hoheitsgrenzen als rechtsverbindlich anerkannt.
+
+<sup>2</sup> Soweit sich die Vermarkung der Fischereihoheitsgrenzen als notwendig erweist, wird sie von den beiden Kantonen gemeinsam und auf gemeinsame Kosten vorgenommen.
+
+<sup>3</sup> Die Kosten der im Jahre 1921/22 ausgeführten Vermarkungsarbeiten werden von den beiden Kantonen je zur Hälfte getragen. Der Kanton Nidwalden bezahlt dem Kanton Luzern unter diesem Titel den Betrag von Fr. 750.–.
+
+### § 10 <a id="art-10"></a>
+
+Die Hoheits- und Fischereigrenzen sind in der dieser Vereinbarung angehefteten Karte 1:25000 dargestellt. Die Karte bildet einen Bestandteil dieser Vereinbarung.
+
+## V. Genehmigung und Inkrafttreten
+
+### § 11 <a id="art-11"></a>
+
+4
+
+der beiden Kantone auf den gleichen Zeitpunkt in Kraft<sup>1</sup>  erklärt und dem Schweizerischen Bundesrat mitgeteilt werden.
+
+<sup>2</sup> Nach ihrem Inkrafttreten ist die Vereinbarung auf alle durch die beiden Kantone bereits erteilten und noch zu erteilenden Fischereipatente anzuwenden.
+
+## VI. Abschreibung des Prozesses
+
+### § 12 <a id="art-12"></a>
+
+<sup>1</sup> Nach der Genehmigung der Vereinbarung entscheidet das Bundesgericht über die Abschreibung des Prozesses und setzt die Gerichtskosten fest.
+
+<sup>2</sup> Die Gerichtskosten werden von den Parteien je zur Hälfte getragen.
+
+<sup>3</sup> Die Partei- und Anwaltskosten werden wettgeschlagen.
+
+<sup>1</sup> <sup>Der Regierungsrat des Kantons Luzern erklärte am 2. Februar 1968 die Vereinbarung auf den</sup> 1. Januar 1968 in Kraft (K 1968 194).
