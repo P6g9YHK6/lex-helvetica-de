@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [440.1](440.1%20Kulturf%C3%B6rderungsgesetz%20%28KFG%29.md) | Kulturförderungsgesetz | KFG | 1997-07-01 | 1997-07-01 |
+| [440.100](440.100%20Reglement%20zur%20Kulturf%C3%B6rderung%20%28RKF%29.md) | Reglement zur Kulturförderung | RKF | 1999-07-07 | 1999-07-07 |
 | [440.102](440.102%20Reglement%20betreffend%20die%20Archive%20der%20Staatsverwaltung.md) | Reglement betreffend die Archive der Staatsverwaltung |  | 1982-12-03 | 1982-12-03 |
 | [440.103](440.103%20Beschluss%20betreffend%20die%20Reorganisation%20der%20Gemeinde-%20und%20Burgerarchive.md) | Beschluss betreffend die Reorganisation der Gemeinde- und Burgerarchive |  | 1991-01-01 | 1991-01-01 |
 | [440.106](440.106%20Reglement%20betreffend%20die%20Archive%20der%20Staatsverwaltung.md) | Reglement betreffend die Archive der Staatsverwaltung |  | 1982-12-03 | 1982-12-03 |
