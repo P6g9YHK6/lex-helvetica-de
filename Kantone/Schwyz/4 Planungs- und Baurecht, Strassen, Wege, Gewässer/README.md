@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [42](42%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="42%20Energie/420.211%20Beschluss%20f%C3%BCr%20die%20Vollziehung%20von%20Art.%2044%20des%20Bundesgesetzes%20betreffend%20die%20elektrischen%20Schwach%E2%80%A6.md">420.211</a> Beschluss für die Vollziehung von Art. 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen</details> |
-| [45](45%20%C3%96ffentliche%20Gew%C3%A4sser/) | Öffentliche Gewässer | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20%C3%96ffentliche%20Gew%C3%A4sser/452%20Wasserrechtskonzessionen/">452</a> Wasserrechtskonzessionen (3)<br>📂 <a href="45%20%C3%96ffentliche%20Gew%C3%A4sser/453%20Hochwasserschutz/">453</a> Hochwasserschutz (3)</details> |
+| [45](45%20%C3%96ffentliche%20Gew%C3%A4sser/) | Öffentliche Gewässer | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20%C3%96ffentliche%20Gew%C3%A4sser/452%20Wasserrechtskonzessionen/">452</a> Wasserrechtskonzessionen (4)<br>📂 <a href="45%20%C3%96ffentliche%20Gew%C3%A4sser/453%20Hochwasserschutz/">453</a> Hochwasserschutz (3)</details> |
