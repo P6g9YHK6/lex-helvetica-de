@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [225.5](225.5%20Gegenrechtserkl%C3%A4rungen%20f%C3%BCr%20die%20Zulassung%20ausserkantonaler%20Anw%C3%A4lte%20in%20der%20unentgeltlichen%E2%80%A6.md) | Gegenrechtserklärungen für die Zulassung ausserkantonaler Anwälte in der unentgeltlichen Rechtspflege |  | 1948-05-14 | 1948-05-14 |
+| [225.51](225.51%20Gegenrechtserkl%C3%A4rung%20mit%20St.%20Gallen.md) | Gegenrechtserklärung mit St. Gallen |  | 1948-05-14 | 1948-05-14 |
