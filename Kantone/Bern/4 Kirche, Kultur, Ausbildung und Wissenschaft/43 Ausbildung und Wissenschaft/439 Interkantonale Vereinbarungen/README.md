@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [439.4](439.4%20Landwirtschaftliche%20Hochschulen/) | Landwirtschaftliche Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="439.4%20Landwirtschaftliche%20Hochschulen/439.41%20Gesetz%20%C3%BCber%20die%20Konkordate%20zu%20den%20landwirtschaftlichen%20Hochschulen%20%28KLwHG%29.md">439.41</a> Gesetz über die Konkordate zu den landwirtschaftlichen Hochschulen</details> |
 
 ## Erlasse
 
