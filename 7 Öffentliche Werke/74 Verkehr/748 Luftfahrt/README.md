@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [748.121.11](748.121.11%20Verordnung%20%C3%BCber%20die%20Verkehrsregeln%20f%C3%BCr%20Luftfahrzeuge%20%28VVR%29.md) | Verordnung über die Verkehrsregeln für Luftfahrzeuge (VVR) | VVR | 1981-09-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.126.1](748.126.1%20Verordnung%20%C3%BCber%20den%20Such-%20und%20Rettungsdienst%20der%20zivilen%20Luftfahrt%20%28VSRL%29.md) | Verordnung vom 7. November 2001 über den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL) | VSRL | 2002-01-01 | 2002-01-01 ([AS 2001 3092](https://fedlex.data.admin.ch/eli/oc/2001/465)) |
 | [748.126.11](748.126.11%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Einsatz%20des%20Such-%20und%20Rettungsdienstes%20der%20zivilen%E2%80%A6%20%28VSR%29.md) | Verordnung vom 17. März 1955 über die Organisation und den Einsatz des Such- und Rettungsdienstes der zivilen Luftfahrt (VSR) | VSR | 1955-05-01 | 2002-01-01 ([AS 2001 3094](https://fedlex.data.admin.ch/eli/oc/2001/466)) |
+| [748.126.3](748.126.3%20Verordnung%20%C3%BCber%20die%20Untersuchung%20von%20Flugunf%C3%A4llen%20und%20schweren%20Vorf%C3%A4llen%20%28VFU%29.md) | Verordnung vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen (VFU) | VFU | 1995-01-01 | 2003-12-01 ([AS 2003 4039](https://fedlex.data.admin.ch/eli/oc/2003/588)) |
 | [748.127.2](748.127.2%20Verordnung%20%C3%BCber%20das%20Luftfahrzeug-Unterhaltspersonal%20%28VUP%29.md) | Verordnung über das Luftfahrzeug-Unterhaltspersonal (VUP) | VUP | 2000-10-01 | 2000-10-01 ([AS 2000 2412](https://fedlex.data.admin.ch/eli/oc/2000/385)) |
 | [748.127.23](748.127.23%20Verordnung%20%C3%BCber%20Ausbildungsbetriebe%20f%C3%BCr%20Luftfahrzeug-Unterhaltspersonal%20%28VJAR-147%29.md) | Verordnung vom 25. August 2000 über Ausbildungsbetriebe für Luftfahrzeug-Unterhaltspersonal (VJAR-147) | VJAR-147 | 2000-10-01 | 2000-10-01 ([AS 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Verordnung%20%C3%BCber%20die%20Luftfahrzeug-Unterhaltsbetriebe%20%28VJAR-145%29.md) | Verordnung über die Luftfahrzeug-Unterhaltsbetriebe (VJAR-145) | VJAR-145 | 1996-01-01 | 2000-10-01 ([AS 2000 2407](https://fedlex.data.admin.ch/eli/oc/2000/384)) |
