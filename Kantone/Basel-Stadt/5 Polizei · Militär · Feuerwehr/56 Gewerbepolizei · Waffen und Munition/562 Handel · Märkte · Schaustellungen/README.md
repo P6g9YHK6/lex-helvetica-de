@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [562.320](562.320%20Verordnung%20betreffend%20die%20M%C3%A4rkte%20in%20Basel.md) | Verordnung betreffend die Märkte in Basel |  | 2003-06-22 | 2003-06-22 |
+| [562.320](562.320%20Verordnung%20betreffend%20die%20M%C3%A4rkte%20in%20Basel.md) | Verordnung betreffend die Märkte in Basel |  | 2003-06-22 | 2005-01-01 |
 | [562.340](562.340%20Mess-%20und%20Fronfastenmarktordnung%20f%C3%BCr%20die%20Stadt%20Basel.md) | Mess- und Fronfastenmarktordnung für die Stadt Basel |  | 2003-06-22 | 2003-06-22 |
 | [562.350](562.350%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Standpl%C3%A4tzen%20im%20Bereich%20Messen%20und%20M%C3%A4rkte.md) | Verordnung über die Zuteilung von Standplätzen im Bereich Messen und Märkte |  | 2000-04-02 | 2000-04-02 |
 | [562.355](562.355%20Geb%C3%BChrenverordnung%20im%20Bereich%20Messen%20und%20M%C3%A4rkte.md) | Gebührenverordnung im Bereich Messen und Märkte |  | 2003-06-22 | 2003-06-22 |
