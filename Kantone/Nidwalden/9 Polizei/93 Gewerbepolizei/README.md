@@ -1,0 +1,11 @@
+# 📂 NW 93: Gewerbepolizei
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [931](931%20Waffen%2C%20Munition%20und%20Sprengstoffe/) | Waffen, Munition und Sprengstoffe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="931%20Waffen%2C%20Munition%20und%20Sprengstoffe/931.2%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonale%20Sprengstoffverordnung%29.md">931.2</a> Einführungsverordnung zur Bundesgesetzgebung über explosionsgefährliche Stoffe</details> |
