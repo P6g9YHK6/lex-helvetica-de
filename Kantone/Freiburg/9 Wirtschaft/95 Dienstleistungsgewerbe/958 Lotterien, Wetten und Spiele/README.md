@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [958.31](958.31%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20Nettogewinne%20der%20Gesellschaft%20der%20Loterie%20Romande.md) | Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande |  | 1996-07-01 | 1996-07-01 |
+| [958.31](958.31%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20Nettogewinne%20der%20Gesellschaft%20der%20Loterie%20Romande.md) | Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande |  | 1996-07-01 | 2000-01-01 |
