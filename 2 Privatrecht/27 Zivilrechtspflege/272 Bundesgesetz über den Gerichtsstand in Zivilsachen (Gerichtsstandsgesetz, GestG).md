@@ -1,0 +1,693 @@
+---
+sr: "272"
+title: "Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG)"
+short: "GestG"
+eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20010101/de"
+version_date: "2001-01-01"
+type: "Bundesgesetz"
+adopted: "2000-03-24"
+in_force_since: "2001-01-01"
+source_format: "pdf-a"
+---
+
+# Bundesgesetz über den Gerichtsstand in Zivilsachen
+
+## (Gerichtsstandsgesetz, GestG)
+
+vom 24. März 2000 (Stand am 3. Oktober 2000)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf die Artikel 30 und 122 der Bundesverfassung[^gerichtsstandsgesetz_gestg-1], nach Einsicht in die Botschaft des Bundesrates vom 18. November 1998[^gerichtsstandsgesetz_gestg-2],
+
+beschliesst:
+
+[^gerichtsstandsgesetz_gestg-1]: SR 101
+[^gerichtsstandsgesetz_gestg-2]: BBl 1999 2829
+
+## 1. Kapitel: Gegenstand und Geltungsbereich
+
+### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz regelt die örtliche Zuständigkeit in Zivilsachen, wenn kein internationales Verhältnis vorliegt.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Zuständigkeit:
+
+- a. auf dem Gebiet des Kindesschutzes und des Vormundschaftsrechts;
+- b. nach dem Bundesgesetz vom 11. April 1889[^art_1-1] über Schuldbetreibung und Konkurs;
+- c. auf dem Gebiet der Binnen- und Seeschifffahrt sowie der Luftfahrt.
+
+[^art_1-1]: SR 281.1
+
+## 2. Kapitel: Allgemeine Gerichtsstandsvorschriften
+
+### Art. 2 Zwingende Zuständigkeit <a id="art-2"></a>
+
+<sup>1</sup> Ein Gerichtsstand ist nur dann zwingend, wenn das Gesetz es ausdrücklich vorsieht.
+
+<sup>2</sup> Von einem zwingenden Gerichtsstand können die Parteien nicht abweichen.
+
+### Art. 3 Wohnsitz und Sitz <a id="art-3"></a>
+
+<sup>1</sup> Sieht dieses Gesetz nichts anderes vor, so ist zuständig:
+
+- a. für Klagen gegen eine natürliche Person das Gericht an deren Wohnsitz;
+- b. für Klagen gegen eine juristische Person das Gericht an deren Sitz;
+- c. für Klagen gegen den Bund ein Gericht in der Stadt Bern;
+- d. für Klagen gegen öffentlich-rechtliche Anstalten oder Körperschaften des Bundes ein Gericht an deren Sitz.
+
+<sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch[^art_3-1] (ZGB). Artikel 24 ZGB ist nicht anwendbar.
+
+[^art_3-1]: SR 210
+
+### Art. 4 Aufenthaltsort <a id="art-4"></a>
+
+<sup>1</sup> Hat die beklagte Partei keinen Wohnsitz, so ist das Gericht an ihrem gewöhnlichen Aufenthaltsort zuständig.
+
+<sup>2</sup> Gewöhnlicher Aufenthaltsort ist der Ort, an dem eine Person während längerer Zeit lebt, selbst wenn diese Zeit von vornherein befristet ist.
+
+### Art. 5 Niederlassung <a id="art-5"></a>
+
+Für Klagen aus dem Betrieb einer geschäftlichen oder beruflichen Niederlassung oder einer Zweigniederlassung ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort der Niederlassung zuständig.
+
+### Art. 6 Widerklage <a id="art-6"></a>
+
+<sup>1</sup> Beim Gericht der Hauptklage kann Widerklage erhoben werden, wenn die Widerklage mit der Hauptklage in einem sachlichen Zusammenhang steht.
+
+<sup>2</sup> Der Gerichtsstand bleibt bestehen, auch wenn die Hauptklage aus irgendeinem Grund dahinfällt.
+
+### Art. 7 Klagenhäufung <a id="art-7"></a>
+
+<sup>1</sup> Richtet sich die Klage gegen mehrere Streitgenossen, so ist das für eine beklagte Partei zuständige Gericht für alle beklagten Parteien zuständig.
+
+<sup>2</sup> Für mehrere Ansprüche gegen eine beklagte Partei, welche in einem sachlichen Zusammenhang stehen, ist jedes Gericht zuständig, das für einen der Ansprüche zuständig ist.
+
+### Art. 8 Interventions- und Gewährleistungklage <a id="art-8"></a>
+
+Das kantonale Recht kann für eine Interventions- und Gewährleistungsklage, insbesondere auf Grund eines Regresses des Beklagten, die Zuständigkeit des Gerichtes des Hauptprozesses vorsehen.
+
+### Art. 9 Gerichtsstandsvereinbarung <a id="art-9"></a>
+
+<sup>1</sup> Soweit das Gesetz nichts anderes vorsieht, können die Parteien für einen bestehenden oder für einen künftigen Rechtsstreit über Ansprüche aus einem bestimmten Rechtsverhältnis einen Gerichtsstand vereinbaren. Geht aus der Vereinbarung nichts anderes hervor, so kann die Klage nur am vereinbarten Gerichtsstand angehoben werden.
+
+<sup>2</sup> Die Vereinbarung muss schriftlich erfolgen. Einer schriftlichen Vereinbarung gleichgestellt sind:
+
+- a. Formen der Übermittlung, die den Nachweis durch Text ermöglichen, wie namentlich Telex, Telefax und E-Mail;
+- b. eine mündliche Vereinbarung mit schriftlicher Bestätigung der Parteien.
+
+<sup>3</sup> Das bezeichnete Gericht kann seine Zuständigkeit ablehnen, wenn die Streitigkeit keinen genügenden örtlichen oder sachlichen Bezug zum vereinbarten Gerichtsstand aufweist.
+
+### Art. 10 Einlassung <a id="art-10"></a>
+
+<sup>1</sup> Soweit das Gesetz nichts anderes vorsieht, wird das angerufene Gericht zuständig, wenn sich die beklagte Partei zur Sache äussert, ohne die Einrede der Unzuständigkeit zu erheben.
+
+<sup>2</sup> Artikel 9 Absatz 3 gilt sinngemäss.
+
+### Art. 11 Freiwillige Gerichtsbarkeit <a id="art-11"></a>
+
+In Angelegenheiten der freiwilligen Gerichtsbarkeit ist das Gericht am Wohnsitz oder Sitz der gesuchstellenden Partei zuständig, sofern das Gesetz nichts anderes bestimmt.
+
+## 3. Kapitel: Besondere Gerichtsstände
+
+### 1. Abschnitt: Personenrecht
+
+#### Art. 12 Persönlichkeits- und Datenschutz <a id="art-12"></a>
+
+Das Gericht am Wohnsitz oder Sitz einer der Parteien ist zuständig für:
+
+- a. Klagen aus Persönlichkeitsverletzung;
+- b. Begehren um Gegendarstellung;
+- c. Klagen auf Namensschutz und auf Anfechtung einer Namensänderung;
+- d. Klagen und Begehren nach Artikel 15 des Bundesgesetzes vom 19. Juni 1992[^art_12-1] über den Datenschutz.
+
+[^art_12-1]: SR 235.1
+
+#### Art. 13 Verschollenerklärung <a id="art-13"></a>
+
+Für Begehren um Verschollenerklärung ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
+
+#### Art. 14 Berichtigung des Zivilstandsregisters <a id="art-14"></a>
+
+Für Begehren auf Berichtigung des Zivilstandsregisters ist das Gericht am Ort des Registers zwingend zuständig.
+
+### 2. Abschnitt: Familienrecht
+
+#### Art. 15 Eherechtliche Begehren und Klagen <a id="art-15"></a>
+
+<sup>1</sup> Das Gericht am Wohnsitz einer Partei ist zwingend zuständig für:
+
+- a. Eheschutzmassnahmen sowie für Gesuche um Änderung, Ergänzung oder Aufhebung der angeordneten Massnahmen;
+- b. Klagen auf Ungültigerklärung, Scheidung oder Trennung der Ehe;
+- c. Klagen über die güterrechtliche Auseinandersetzung, unter Vorbehalt von Artikel 18;
+- d. Klagen auf Ergänzung oder Abänderung eines Scheidungs- oder Trennungsurteils.
+
+<sup>2</sup> Für Begehren der Aufsichtsbehörde in Betreibungssachen um Anordnung der Gütertrennung ist das Gericht am Wohnsitz des Schuldners oder der Schuldnerin zwingend zuständig.
+
+#### Art. 16 Feststellung und Anfechtung des Kindsverhältnisses <a id="art-16"></a>
+
+Für Klagen auf Feststellung oder Anfechtung des Kindsverhältnisses ist das Gericht am Wohnsitz einer Partei zurzeit der Geburt beziehungsweise der Adoption oder der Klage zwingend zuständig.
+
+#### Art. 17 Unterhalts- und Unterstützungsklagen <a id="art-17"></a>
+
+Das Gericht am Wohnsitz einer Partei ist zwingend zuständig für:
+
+- a. Unterhaltsklagen der Kinder gegen ihre Eltern; vorbehalten bleibt die Festlegung des Unterhaltes im Rahmen der Artikel 15 und 16;
+- b. Klagen gegen unterstützungspflichtige Verwandte.
+
+### 3. Abschnitt: Erbrecht
+
+#### Art. 18 <a id="art-18"></a>
+
+<sup>1</sup> Für erbrechtliche Klagen sowie für Klagen über die güterrechtliche Auseinandersetzung bei Tod eines Ehegatten ist das Gericht am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig. Klagen über die erbrechtliche Zuweisung eines landwirtschaftlichen Gewerbes oder Grundstückes (Art. 11 ff. des Bundesgesetzes vom 4. Oktober 1991[^art_18-1] über das bäuerliche Bodenrecht) können auch am Ort der gelegenen Sache erhoben werden.
+
+<sup>2</sup> Für Massnahmen im Zusammenhang mit dem Erbgang ist die Behörde am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig; ist der Tod nicht am Wohnsitz eingetreten, so macht die Behörde des Sterbeortes derjenigen des Wohnortes Mitteilung und trifft die nötigen Massnahmen zur Sicherung der Vermögenswerte am Sterbeort.
+
+[^art_18-1]: SR 211.412.11
+
+### 4. Abschnitt: Sachenrecht
+
+#### Art. 19 Grundstücke <a id="art-19"></a>
+
+<sup>1</sup> Das Gericht am Ort, an dem das Grundstück im Grundbuch aufgenommen ist oder aufzunehmen wäre, ist zuständig für:
+
+- a. dingliche Klagen;
+- b. Klagen gegen die Gemeinschaft der Stockwerkeigentümer und -eigentümerinnen;
+- c. andere Klagen, die sich auf das Grundstück beziehen, wie solche auf Übertragung von Grundeigentum oder auf Einräumung beschränkter dinglicher Rechte an Grundstücken; diese Klagen können auch beim Gericht am Wohnsitz oder Sitz der beklagten Partei erhoben werden.
+
+<sup>2</sup> Bezieht sich eine Klage auf mehrere Grundstücke, so ist das Gericht am Ort zuständig, an dem das flächenmässig grösste Grundstück liegt.
+
+#### Art. 20 Bewegliche Sachen <a id="art-20"></a>
+
+Für Klagen über dingliche Rechte oder über den Besitz an beweglichen Sachen und über Forderungen, die durch Faustpfand oder Retentionsrecht gesichert sind, ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem die Sache liegt, zuständig.
+
+### 5. Abschnitt: Klagen aus besonderen Verträgen
+
+#### Art. 21 Grundsatz <a id="art-21"></a>
+
+<sup>1</sup> Auf die Gerichtsstände dieses Abschnittes können nicht zum Voraus oder durch Einlassung verzichten:
+
+- a. der Konsument oder die Konsumentin;
+- b. die mietende oder pachtende Partei von Wohn- oder Geschäftsräumen;
+- c. die pachtende Partei bei landwirtschaftlichen Pachtverhältnissen;
+- d. die stellensuchende oder arbeitnehmende Partei.
+
+<sup>2</sup> Vorbehalten bleibt der Abschluss einer Gerichtsstandsvereinbarung nach Entstehung der Streitigkeit.
+
+#### Art. 22 Verträge mit Konsumenten <a id="art-22"></a>
+
+<sup>1</sup> Bei Streitigkeiten aus Konsumentenverträgen ist zuständig:
+
+- a. für Klagen des Konsumenten oder der Konsumentin das Gericht am Wohnsitz oder Sitz einer der Parteien;
+
+b für Klagen des Anbieters oder der Anbieterin das Gericht am Wohnsitz der beklagten Partei.
+
+<sup>2</sup> Als Konsumentenverträge gelten Verträge über Leistungen des üblichen Verbrauchs, die für die persönlichen oder familiären Bedürfnisse des Konsumenten oder der Konsumentin bestimmt sind und von der anderen Partei im Rahmen ihrer beruflichen oder gewerblichen Tätigkeit angeboten werden.
+
+#### Art. 23 Miete und Pacht unbeweglicher Sachen <a id="art-23"></a>
+
+<sup>1</sup> Für Klagen aus Miete und Pacht unbeweglicher Sachen sind die Schlichtungsbehörde und das Gericht am Ort der Sache zuständig.
+
+<sup>2</sup> Für Klagen aus landwirtschaftlicher Pacht ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort der gepachteten Sache zuständig.
+
+#### Art. 24 Arbeitsrecht <a id="art-24"></a>
+
+<sup>1</sup> Für arbeitsrechtliche Klagen ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem der Arbeitnehmer oder die Arbeitnehmerin gewöhnlich die Arbeit verrichtet, zuständig.
+
+<sup>2</sup> Für Klagen einer stellensuchenden Person, eines Arbeitnehmers oder einer Arbeitnehmerin, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^art_24-1] stützen, ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
+
+<sup>3</sup> Bei vorübergehend entsandten Arbeitnehmern und Arbeitnehmerinnen ist zusätzlich zum Gericht nach den Absätzen 1 und 2 das Gericht am Entsendeort zuständig, soweit die Klage Ansprüche aus der Zeit der Entsendung betrifft.
+
+[^art_24-1]: SR 823.11
+
+#### 6. Abschitt: Klagen aus unerlaubter Handlung
+
+##### Art. 25 Grundsatz <a id="art-25"></a>
+
+Für Klagen aus unerlaubter Handlung ist das Gericht am Wohnsitz oder Sitz der geschädigten Person oder der beklagten Partei oder am Handlungs- oder am Erfolgsort zuständig.
+
+##### Art. 26 Motorfahrzeug- und Fahrradunfälle <a id="art-26"></a>
+
+<sup>1</sup> Für Klagen aus Motorfahrzeug- und Fahrradunfällen ist das Gericht am Unfallort oder am Wohnsitz oder Sitz der beklagten Partei zuständig.
+
+<sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^art_26-1]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
+
+[^art_26-1]: SR 741.01
+
+##### Art. 27 Massenschäden <a id="art-27"></a>
+
+Bei Massenschäden ist das Gericht am Handlungsort zwingend zuständig; bei unbekanntem Handlungsort ist das Gericht am Wohnsitz oder Sitz der beklagten Partei zuständig.
+
+##### Art. 28 Adhäsionsklage <a id="art-28"></a>
+
+Die Zuständigkeit des Strafgerichts für die Beurteilung der Zivilansprüche bleibt vorbehalten.
+
+### 7. Abschnitt: Handelsrecht
+
+#### Art. 29 Gesellschaftsrecht <a id="art-29"></a>
+
+Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
+
+#### Art. 30 Kraftloserklärung von Wertpapieren und Zahlungsverbot <a id="art-30"></a>
+
+<sup>1</sup> Für die Kraftloserklärung von Aktien ist das Gericht am Sitz der Aktiengesellschaft und für die Kraftloserklärung der übrigen Wertpapiere das Gericht am Wohnsitz oder Sitz des Schuldners oder der Schuldnerin zuständig.
+
+<sup>2</sup> Für Zahlungsverbote aus Wechsel und Check und für deren Kraftloserklärung ist das Gericht am Zahlungsort zuständig.
+
+#### Art. 31 Anleihensobligationen <a id="art-31"></a>
+
+Für die Ermächtigung zur Einberufung der Gläubigerversammlung bei Anleihensobligationen ist das Gericht des gegenwärtigen oder des letzten Wohnsitzes oder der geschäftlichen Niederlassung des Schuldners oder der Schuldnerin zuständig.
+
+#### Art. 32 Anlagefonds <a id="art-32"></a>
+
+Für Klagen der Anleger[^art_32-1] gegen die Fondsleitung, die Depotbank, den Vertriebsträger, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die Vertretung der Anlegergemeinschaft, den Beobachter sowie gegen den Sachwalter eines Anlagefonds ist das Gericht am Sitz der Fondsleitung zwingend zuständig.
+
+[^art_32-1]: Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet.
+
+## 4. Kapitel: Vorsorgliche Massnahmen
+
+### Art. 33 <a id="art-33"></a>
+
+Für den Erlass vorsorglicher Massnahmen ist das Gericht am Ort, an dem die Zuständigkeit für die Hauptsache gegeben ist, oder am Ort, an dem die Massnahme vollstreckt werden soll, zwingend zuständig.
+
+## 5. Kapitel: Prüfung der örtlichen Zuständigkeit
+
+### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> Das Gericht prüft die örtliche Zuständigkeit von Amtes wegen.
+
+<sup>2</sup> Wird eine mangels örtlicher Zuständigkeit zurückgezogene oder zurückgewiesene Klage binnen 30 Tagen beim zuständigen Gericht neu angebracht, so gilt als Zeitpunkt der Klageanhebung das Datum der ersten Einreichung.
+
+## 6. Kapitel: Identische und in Zusammenhang stehende Klagen
+
+### Art. 35 Identische Klagen <a id="art-35"></a>
+
+<sup>1</sup> Werden bei mehreren Gerichten Klagen über denselben Streitgegenstand zwischen denselben Parteien rechtshängig gemacht, so setzt jedes später angerufene Gericht das Verfahren aus, bis das zuerst angerufene Gericht über seine Zuständigkeit entschieden hat.
+
+<sup>2</sup> Ein später angerufenes Gericht tritt auf die Klage nicht ein, sobald die Zuständigkeit des zuerst angerufenen Gerichts feststeht.
+
+### Art. 36 In Zusammenhang stehende Klagen <a id="art-36"></a>
+
+<sup>1</sup> Werden bei mehreren Gerichten Klagen rechtshängig gemacht, die miteinander in sachlichem Zusammenhang stehen, so kann jedes später angerufene Gericht das Verfahren aussetzen, bis das zuerst angerufene entschieden hat.
+
+<sup>2</sup> Das später angerufene Gericht kann die Klage an das zuerst angerufene Gericht überweisen, wenn dieses mit der Übernahme einverstanden ist.
+
+## 7. Kapitel: Anerkennung und Vollstreckung
+
+### Art. 37 <a id="art-37"></a>
+
+Bei der Anerkennung und Vollstreckung eines Entscheides darf die Zuständigkeit des Gerichts, das den Entscheid gefällt hat, nicht mehr geprüft werden.
+
+## 8. Kapitel: Schlussbestimmungen
+
+### Art. 38 Hängige Verfahren <a id="art-38"></a>
+
+Für Klagen, die bei Inkrafttreten dieses Gesetzes hängig sind, bleibt der Gerichtsstand bestehen.
+
+### Art. 39 Gerichtsstandsvereinbarung <a id="art-39"></a>
+
+Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach bisherigem Recht, wenn sie vor dem Inkrafttreten dieses Gesetzes getroffen worden ist.
+
+### Art. 40 Referendum und Inkrafttreten <a id="art-40"></a>
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang
+
+### Änderung von Bundesgesetzen
+
+#### 1. Bundesrechtspflegegesetz[^1_bundesrechtspflegegesetz11-1]
+
+Ingress ...
+
+Art. 41 Abs. 2 ...
+
+[^1_bundesrechtspflegegesetz11-1]: SR 173.110.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 2. Zivilgesetzbuch[^2_zivilgesetzbuch12-1]
+
+Ingress ...
+
+Art. 28b, 28f Abs. 2, 28l Abs. 2 und 35 Abs. 2 Aufgehoben
+
+Art. 135 Abs. 1 ...
+
+Art. 180, 186 Aufgehoben
+
+Art. 190 Randtitel und Abs. 2
+
+…
+
+<sup>2</sup> Aufgehoben
+
+Art. 194 Aufgehoben
+
+Art. 220 Abs. 3 ...
+
+Art. 253 Aufgehoben Art. 279 Randtitel sowie Abs. 2 und 3 ...
+
+<sup>2</sup> und <sup>3</sup> Aufgehoben
+
+Art. 538 Randtitel und Abs. 2 ...
+
+<sup>2</sup> Aufgehoben
+
+Art. 551 Abs. 1 und 3 ...
+
+<sup>3</sup> Aufgehoben
+
+Art. 712l Abs. 2 ...
+
+[^2_zivilgesetzbuch12-1]: SR 210.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 3. Bundesgesetz vom 4. Oktober 1991[^3_bundesgesetz_vom_4_oktober_199113_über-1] über das bäuerliche Bodenrecht
+
+Ingress ...
+
+Art. 82
+
+Aufgehoben
+
+[^3_bundesgesetz_vom_4_oktober_199113_über-1]: SR 211.412.11.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 4. Bundesgesetz vom 16. Dezember 1983[^4_bundesgesetz_vom_16_dezember_198314_üb-1] über den Erwerb von Grundstücken
+
+[^4_bundesgesetz_vom_16_dezember_198314_üb-1]: SR 211.412.41.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+### durch Personen im Ausland
+
+Ingress ...
+
+Art. 27 Abs. 1 Einleitungssatz
+
+…
+
+#### 5. Obligationenrecht[^5_obligationenrecht15-1]
+
+Art. 40g
+
+Aufgehoben
+
+Art. 92 Abs. 2
+
+…
+
+Art. 226l, 274b, 343 Abs. 1
+
+Aufgehoben
+
+Art. 361
+
+Hinweis auf Artikel 343 Absatz 1 (Wahl des Gerichtsstandes) aufheben
+
+Art. 642 Abs. 3, 761, 782 Abs. 3, 837 Abs. 3
+
+Aufgehoben
+
+Art. 981 Randtitel und Abs. 2
+
+…
+
+<sup>2</sup> Aufgehoben
+
+Art. 1072 Abs. 1
+
+…
+
+Art. 1165 Abs. 4
+
+Aufgehoben
+
+[^5_obligationenrecht15-1]: SR 220.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 6. Bundesgesetz vom 28. März 1905[^6_bundesgesetz_vom_28_märz_190516_über_d-1] über die Haftpflicht der Eisenbahn- und
+
+[^6_bundesgesetz_vom_28_märz_190516_über_d-1]: SR 221.112.742
+
+### Dampfschifffahrtsunternehmungen und der Schweizerischen Post
+
+Art. 19
+
+Aufgehoben
+
+#### 7. Bundesgesetz vom 4. Oktober 1985[^7_bundesgesetz_vom_4_oktober_198517_über-1] über die landwirtschaftliche Pacht
+
+Ingress ...
+
+Art. 48 Sachüberschrift und Abs. 2
+
+…
+
+<sup>2</sup> Aufgehoben
+
+[^7_bundesgesetz_vom_4_oktober_198517_über-1]: SR 221.213.2.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 8. Bundesgesetz vom 2. April 1908[^8_bundesgesetz_vom_2_april_190818_über_d-1] über den Versicherungsvertrag
+
+Ingress ...
+
+Art. 46a
+
+…
+
+[^8_bundesgesetz_vom_2_april_190818_über_d-1]: SR 221.229.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 9. Urheberrechtsgesetz vom 9. Oktober 1992[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]
+
+Ingress ...
+
+Art. 64 Sachüberschrift sowie Abs. 1 und 2
+
+…
+
+<sup>1</sup> und <sup>2</sup>
+
+Aufgehoben
+
+Art. 65 Abs. 3
+
+Aufgehoben
+
+[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]: SR 231.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 10. Markenschutzgesetz vom 28. August 1992[^10_markenschutzgesetz_vom_28_august_1992-1]
+
+Ingress ...
+
+Art. 58 Sachüberschrift sowie Abs. 1 und 2
+
+…
+
+<sup>1</sup> und <sup>2</sup>
+
+Aufgehoben
+
+Art. 59 Abs. 3
+
+Aufgehoben
+
+[^10_markenschutzgesetz_vom_28_august_1992-1]: SR 232.11.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 11. Patentgesetz vom 25. Juni 1954[^11_patentgesetz_vom_25_juni_195421-1]
+
+Ingress ...
+
+Art. 75, 78, 86 Abs. 3
+
+Aufgehoben
+
+[^11_patentgesetz_vom_25_juni_195421-1]: SR 232.14.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 12. Sortenschutzgesetz vom 20. März 1975[^12_sortenschutzgesetz_vom_20_märz_197522-1]
+
+Ingress ...
+
+Art. 41 und 47
+
+Aufgehoben
+
+[^12_sortenschutzgesetz_vom_20_märz_197522-1]: SR 232.16.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 13. Bundesgesetz vom 19. Juni 1992[^13_bundesgesetz_vom_19_juni_199223_über_-1] über den Datenschutz
+
+Ingress ... Art. 15 Abs. 4
+
+…
+
+[^13_bundesgesetz_vom_19_juni_199223_über_-1]: SR 235.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 14. Bundesgesetz vom 19. Dezember 1986[^14_bundesgesetz_vom_19_dezember_198624_g-1] gegen den unlauteren Wettbewerb
+
+Ingress ...
+
+Art. 12 Sachüberschrift und Abs. 1
+
+…
+
+<sup>1</sup> Aufgehoben
+
+[^14_bundesgesetz_vom_19_dezember_198624_g-1]: SR 241.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 15. Kartellgesetz vom 6. Oktober 1995[^15_kartellgesetz_vom_6_oktober_199525-1]
+
+Ingress ...
+
+Art. 14 Abs. 2
+
+Aufgehoben
+
+[^15_kartellgesetz_vom_6_oktober_199525-1]: SR 251.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 16. Kernenergiehaftpflichtgesetz vom 18. März 1983[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]
+
+Ingress ...
+
+Art. 24
+
+Aufgehoben
+
+[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]: SR 732.44.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 17. Strassenverkehrsgesetz vom 19. Dezember 1958[^17_strassenverkehrsgesetz_vom_19_dezembe-1]
+
+Ingress ... Art. 84
+
+Aufgehoben
+
+[^17_strassenverkehrsgesetz_vom_19_dezembe-1]: SR 741.01.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 18. Eisenbahngesetz vom 20. Dezember 1957[^18_eisenbahngesetz_vom_20_dezember_19572-1]
+
+Ingress ...
+
+Art. 4
+
+Aufgehoben
+
+Art. 95 Abs. 1 erster Satzteil
+
+…
+
+[^18_eisenbahngesetz_vom_20_dezember_19572-1]: SR 742.101.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 19. Bundesgesetz vom 5. Oktober 1990[^19_bundesgesetz_vom_5_oktober_199029_übe-1] über die Anschlussgleise
+
+Ingress ...
+
+Art. 21 Abs. 4
+
+…
+
+[^19_bundesgesetz_vom_5_oktober_199029_übe-1]: SR 742.141.5.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 20. Bundesgesetz vom 29. März 1950[^20_bundesgesetz_vom_29_märz_195030_über_-1] über die Trolleybusunternehmungen
+
+Ingress ...
+
+Art. 15 Abs. 3
+
+Aufgehoben
+
+[^20_bundesgesetz_vom_29_märz_195030_über_-1]: SR 744.21.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 21. Rohrleitungsgesetz vom 4. Oktober 1963[^21_rohrleitungsgesetz_vom_4_oktober_1963-1]
+
+Ingress ... Art. 40
+
+Aufgehoben
+
+[^21_rohrleitungsgesetz_vom_4_oktober_1963-1]: SR 746.1.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 22. Postorganisationsgesetz vom 30. April 1997[^22_postorganisationsgesetz_vom_30_april_-1]
+
+Ingress ...
+
+Gliederungstitel vor Art. 16
+
+…
+
+Sachüberschrift zu Art. 16
+
+Aufgehoben
+
+Art. 17
+
+Aufgehoben
+
+[^22_postorganisationsgesetz_vom_30_april_-1]: SR 783.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 23. Postgesetz vom 30. April 1997[^23_postgesetz_vom_30_april_199733-1]
+
+Ingress ...
+
+Art. 17 Abs. 2
+
+Aufgehoben
+
+[^23_postgesetz_vom_30_april_199733-1]: SR 783.0.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 24. Telekommunikationsunternehmungsgesetz vom 30. April 1997 [^24_telekommunikationsunternehmungsgesetz-1]
+
+Ingress ...
+
+Art. 19 Abs. 2 und 3
+
+Aufgehoben
+
+[^24_telekommunikationsunternehmungsgesetz-1]: SR 784.11.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 25. Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]
+
+Ingress ...
+
+Gliederungstitel vor Art. 10
+
+…
+
+Art. 10 Abs.1
+
+Aufgehoben
+
+Gliederungstitel vor Art. 23
+
+…
+
+Art. 23 Abs. 1
+
+Aufgehoben
+
+[^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]: SR 823.11.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+
+#### 26. Bundesgesetz vom 4. Oktober 1930[^26_bundesgesetz_vom_4_oktober_193036_übe-1] über die Handelsreisenden
+
+Ingress ...
+
+Art. 11
+
+Aufgehoben
+
+[^26_bundesgesetz_vom_4_oktober_193036_übe-1]: SR 943.1.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 27. Anlagefondsgesetz vom 18. März 1994[^27_anlagefondsgesetz_vom_18_märz_199437-1]
+
+Ingress ...
+
+9\. Kapitel (Art. 68)
+
+Aufgehoben
+
+[^27_anlagefondsgesetz_vom_18_märz_199437-1]: SR 951.31.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+#### 28. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^28_versicherungsaufsichtsgesetz_vom_23_j-1]
+
+Ingress ...
+
+Gliederungstitel vor Art. 26
+
+…
+
+Art. 28 und 29
+
+Aufgehoben
+
+[^28_versicherungsaufsichtsgesetz_vom_23_j-1]: SR 961.01.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
