@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [830.1](830.1%20Bundesgesetz%20%C3%BCber%20den%20Allgemeinen%20Teil%20des%20Sozialversicherungsrechts%20%28ATSG%29.md) | Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) | ATSG | 2003-01-01 | 2003-01-01 ([AS 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
+| [830.1](830.1%20Bundesgesetz%20%C3%BCber%20den%20Allgemeinen%20Teil%20des%20Sozialversicherungsrechts%20%28ATSG%29.md) | Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) | ATSG | 2003-01-01 | 2004-01-01 ([AS 2003 3837](https://fedlex.data.admin.ch/eli/oc/2003/560)) |
 | [830.11](830.11%20Verordnung%20%C3%BCber%20den%20Allgemeinen%20Teil%20des%20Sozialversicherungsrechts%20%28ATSV%29.md) | Verordnung vom 11. September 2002 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSV) | ATSV | 2003-01-01 | 2003-01-01 ([AS 2002 3703](https://fedlex.data.admin.ch/eli/oc/2002/569)) |
