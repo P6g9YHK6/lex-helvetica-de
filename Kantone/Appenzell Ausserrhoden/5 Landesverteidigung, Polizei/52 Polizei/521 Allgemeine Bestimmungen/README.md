@@ -1,0 +1,13 @@
+# 📂 AR 521: Allgemeine Bestimmungen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [521.1](521.1%20Polizeigesetz.md) | Polizeigesetz |  | 2003-01-01 | 2003-01-01 |
+| [521.11](521.11%20Verordnung%20zum%20Polizeigesetz%20%28Polizeiverordnung%2C%20PolV%29.md) | Verordnung zum Polizeigesetz | Polizeiverordnung, PolV | 2003-01-01 | 2003-01-01 |
+| [521.13](521.13%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Kantonspolizei%20%28Geb%C3%BChrentarif%20der%20Kantonspolizei%29.md) | Verordnung über die Gebühren der Kantonspolizei | Gebührentarif der Kantonspolizei | 2003-01-01 | 2003-01-01 |
