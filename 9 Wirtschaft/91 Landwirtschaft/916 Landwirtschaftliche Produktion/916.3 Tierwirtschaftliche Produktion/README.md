@@ -19,4 +19,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.322.1](916.322.1%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Tieren%20der%20Pferdegattung%20%28Pferdeeinfuhrverordnung%2C%20PfEV%29.md) | Verordnung vom 7. Dezember 1998 über die Einfuhr von Tieren der Pferdegattung (Pferdeeinfuhrverordnung, PfEV) | PfEV | 1999-01-01 | 2002-01-01 ([AS 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
+| [916.322.1](916.322.1%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Tieren%20der%20Pferdegattung%20%28Pferdeeinfuhrverordnung%2C%20PfEV%29.md) | Verordnung vom 7. Dezember 1998 über die Einfuhr von Tieren der Pferdegattung (Pferdeeinfuhrverordnung, PfEV) | PfEV | 1999-01-01 | 2004-01-01 ([AS 2003 5471](https://fedlex.data.admin.ch/eli/oc/2003/790)) |
