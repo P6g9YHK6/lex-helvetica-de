@@ -4,7 +4,7 @@ nr: "VIII B/3/4"
 title: "Verordnung über die Erhebung einer Abgabe auf die Deponierung von Abfällen"
 short: "Deponieabgabeverordnung, DAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.4"
-version_date: "2019-01-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2003-04-01"
 in_force_since: "2004-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Deponieabgabeverordnung, DAV)
 
-Vom 01.04.2003 (Stand 01.01.2019)
+Vom 01.04.2003 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ## Art. 4a Veranlagung und Bezug <a id="art-4a"></a>
 
-<sup>1</sup> Veranlagungs- und Bezugsbehörde ist die Abteilung Umweltschutz und Energie.
+<sup>1</sup> Veranlagungs- und Bezugsbehörde ist die Abteilung Umweltschutz.
 
 ## Art. 5 Inkrafttreten <a id="art-5"></a>
 
