@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.1](631.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1974-06-17 | 1974-06-17 |
+| [631.1](631.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1974-06-17 | 1975-10-01 |
