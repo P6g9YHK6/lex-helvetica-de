@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [RiE 731.150.152](RiE%20731.150.152%20Bebauungsplan%20152%20-%20Riehen%20Gehrhalde-Mohrhaldenstrasse-Sandreuterweg-Untere%20Weid-Obere%20Weid%20%28BP%20152%29.md) | Bebauungsplan 152: Riehen Gehrhalde / Mohrhaldenstrasse / Sandreuterweg / Untere Weid / Obere Weid | BP 152 | 1997-04-27 | 1997-04-27 |
 | [RiE 731.150.153](RiE%20731.150.153%20Bebauungsplan%20153%20-%20Riehen%20Zur%20Hoffnung%20%28Areal%29-Wenkenstrasse-Sandreuterweg-Gehrhalde%20%28BP%20153%29.md) | Bebauungsplan 153: Riehen Zur Hoffnung (Areal) / Wenkenstrasse / Sandreuterweg / Gehrhalde | BP 153 | 1997-04-27 | 1997-04-27 |
 | [RiE 731.150.158](RiE%20731.150.158%20Bebauungsplan%20158%20-%20Riehen%20Gartengasse-R%C3%B6ssligasse-Baselstrasse-Inzlingerstrasse-Im%E2%80%A6%20%28BP%20158%29.md) | Bebauungsplan 158: Riehen Gartengasse / Rössligasse / Baselstrasse / Inzlingerstrasse / Im Singeisenhof | BP 158 | 2000-06-25 | 2000-06-25 |
+| [RiE 731.150.159](RiE%20731.150.159%20Bebauungsplan%20159%20-%20Riehen%20Hellring%20%28Abschnitt%20der%20Parzelle%202180%20in%20Sektion%20E%20des%20Grundbuches%E2%80%A6%20%28BP%20159%29.md) | Bebauungsplan 159: Riehen Hellring (Abschnitt der Parzelle 2180 in Sektion E des Grundbuches Riehen) | BP 159 | 2001-01-21 | 2001-01-21 |
