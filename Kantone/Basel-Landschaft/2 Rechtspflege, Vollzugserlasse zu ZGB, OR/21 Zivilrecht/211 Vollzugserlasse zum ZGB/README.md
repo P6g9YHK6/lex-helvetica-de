@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211](211%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20Zivilgesetzbuches%20%28EG%20ZGB%29.md) | Gesetz über die Einführung des Zivilgesetzbuches | EG ZGB | 2005-01-01 | 2005-01-01 |
 | [211.1](211.1%20Dekret%20%C3%BCber%20das%20Zivilstandswesen.md) | Dekret über das Zivilstandswesen |  | 1995-04-01 | 1995-04-01 |
+| [211.22](211.22%20Verordnung%20%C3%BCber%20die%20Beaufsichtigung%20der%20Stiftungen%20und%20der%20Vorsorgeeinrichtungen%20%28VBSV%29.md) | Verordnung über die Beaufsichtigung der Stiftungen und der Vorsorgeeinrichtungen | VBSV | 2005-01-01 | 2005-01-01 |
 | [211.52](211.52%20Vermessungs-%20und%20Kataster-Instruktion.md) | Vermessungs- und Kataster-Instruktion |  | 1995-01-01 | 1995-01-01 |
 | [211.53](211.53%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 1997-01-01 | 1997-01-01 |
 | [211.54](211.54%20Verordnung%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20amtlichen%20Vermessung%20durch%20eine%E2%80%A6%20%28Nachf%C3%BChrungsverordnung%29.md) | Verordnung über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer | Nachführungsverordnung | 1984-01-01 | 1984-01-01 |

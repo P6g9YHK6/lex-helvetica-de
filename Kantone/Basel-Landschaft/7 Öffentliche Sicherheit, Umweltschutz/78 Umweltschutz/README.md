@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [783.54](783.54%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Gempen%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Gempen und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 (ARA Birs 1 und ARA Birs 2) |  | 2004-01-01 | 2004-01-01 |
 | [783.55](783.55%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Hochwald%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Hochwald und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 | ARA Birs 1 und ARA Birs 2 | 2004-01-01 | 2004-01-01 |
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
+| [784.22](784.22%20Verordnung%20%C3%BCber%20Preise%20f%C3%BCr%20die%20Entsorgung%20von%20Abf%C3%A4llen%20und%20speziellen%20Abw%C3%A4ssern.md) | Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern |  | 2005-01-01 | 2005-01-01 |
 | [784.9](784.9%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Annahme%20von%20Abf%C3%A4llen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Annahme von Abfällen in der Kehrichtverwertungsanlage Basel und der Deponie Elbisgraben |  | 1998-05-19 | 1998-05-19 |
 | [786.13](786.13%20Verordnung%20%C3%BCber%20die%20obligatorische%20Rauchgaskontrolle%20bei%20Industriefeuerungen.md) | Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen |  | 1992-01-01 | 1992-01-01 |
 | [786.131](786.131%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Industriefeuerungen.md) | Vereinbarung über die Kontrolle der Industriefeuerungen |  | 1988-02-24 | 1988-02-24 |
