@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [211.1](211.1%20Personenrecht/) | Personenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="211.1%20Personenrecht/211.15%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20Stiftungsaufsicht.md">211.15</a> Verordnung des Regierungsrates betreffend die Stiftungsaufsicht</details> |
 | [211.3](211.3%20Erbrecht/) | Erbrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="211.3%20Erbrecht/211.34%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Errichtung%20des%20%C3%B6ffentlichen%20Inventars%20%28Inventarverordnung%29.md">211.34</a> Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars</details> |
-| [211.4](211.4%20Sachenrecht/) | Sachenrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="211.4%20Sachenrecht/211.42%20Fahrnispfand/">211.42</a> Fahrnispfand (1)<br>📂 <a href="211.4%20Sachenrecht/211.43%20Grundbuch/">211.43</a> Grundbuch (2)</details> |
+| [211.4](211.4%20Sachenrecht/) | Sachenrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="211.4%20Sachenrecht/211.41%20Grundbesitz/">211.41</a> Grundbesitz (1)<br>📂 <a href="211.4%20Sachenrecht/211.42%20Fahrnispfand/">211.42</a> Fahrnispfand (1)<br>📂 <a href="211.4%20Sachenrecht/211.43%20Grundbuch/">211.43</a> Grundbuch (2)</details> |
 | [218](218%20Notariatswesen/) | Notariatswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="218%20Notariatswesen/218.5%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20neue%20Feststellung%E2%80%A6.md">218.5</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn</details> |
