@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [416.911.21](416.911.21%20Verordnung%20%C3%BCber%20das%20Studium%20an%20der%20Kantonalen%20Ingenieurschule%20HTL%20Oensingen%20%28Studienordnung%20HTL%29.md) | Verordnung über das Studium an der Kantonalen Ingenieurschule HTL Oensingen | Studienordnung HTL | 1995-08-01 | 1995-08-01 |
 | [416.911.22](416.911.22%20Schulordnung%20der%20Kantonalen%20Ingenieurschule%20HTL%20Oensingen%20%28Schulordnung%20HTL%29.md) | Schulordnung der Kantonalen Ingenieurschule HTL Oensingen | Schulordnung HTL | 1994-11-01 | 1994-11-01 |
 | [416.911.31](416.911.31%20Verordnung%20%C3%BCber%20den%20Vorkurs%20f%C3%BCr%20den%20Eintritt%20in%20die%20kantonale%20Ingenieurschule%20HTL%20Oensingen.md) | Verordnung über den Vorkurs für den Eintritt in die kantonale Ingenieurschule HTL Oensingen |  | 1993-10-01 | 1993-10-01 |
 | [416.915.2](416.915.2%20Organisation%20der%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik.md) | Organisation der kantonalen Technikerschule für Informatik |  | 1984-03-06 | 1984-03-06 |
