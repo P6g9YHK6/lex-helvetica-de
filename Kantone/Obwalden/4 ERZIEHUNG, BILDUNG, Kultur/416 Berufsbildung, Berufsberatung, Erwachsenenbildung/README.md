@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [416.771](416.771%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Zürich |  | 1997-12-18 | 1997-12-18 |
 | [416.781](416.781%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Schülerinnen und Schülern aus dem Kanton Obwalden in die Schule für Ergotherapie, Biel |  | 1997-12-18 | 1997-12-18 |
 | [416.79](416.79%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschlussüber den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1998-11-03 | 1998-11-03 |
+| [416.791](416.791%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1999-01-01 | 1999-01-01 |
 | [416.871](416.871%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20landwirtschaftlichen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen landwirtschaftlichen Schulgeldvereinbarung |  | 1997-09-11 | 1997-09-11 |
 | [416.88](416.88%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld |  | 1993-01-01 | 1993-01-01 ([OW OGS 1991, 071 - LB XXI, 231](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1721/pdf_file)) |
 | [416.881](416.881%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%E2%80%A6.md) | Kantonsratsbeschluss über einen Beitritt zur Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld sowie einen Beitrag an den Erweiterungsbau |  | 1991-09-20 | 1991-09-20 |
