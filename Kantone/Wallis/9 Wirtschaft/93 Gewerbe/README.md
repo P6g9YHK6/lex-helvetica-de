@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [935.101](935.101%20Verordnung%20betreffend%20eine%20Befreiung%20von%20der%20Kurtaxe.md) | Verordnung betreffend eine Befreiung von der Kurtaxe |  | 1996-11-01 | 1996-11-01 |
 | [935.104](935.104%20Beschluss%20%C3%BCber%20die%20Patentgeb%C3%BChren%20im%20Bergf%C3%BChrer-%20und%20Skilehrerwesen.md) | Beschluss über die Patentgebühren im Bergführer- und Skilehrerwesen |  | 1997-08-27 | 1997-08-27 |
 | [935.105](935.105%20Verordnung%20betreffend%20die%20Bergf%C3%BChrer%20und%20Skilehrer.md) | Verordnung betreffend die Bergführer und Skilehrer |  | 2001-12-03 | 2001-12-03 |
+| [935.3](935.3%20Gesetz%20%C3%BCber%20die%20Beherbergung%2C%20die%20Bewirtung%20und%20den%20Kleinhandel%20mit%20alkoholischen%20Getr%C3%A4nken%20%28GBB%29.md) | Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken | GBB | 2005-01-01 | 2005-01-01 |
 | [935.5](935.5%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 2001-07-01 | 2001-07-01 |
 | [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
