@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.000](413.000%20Berufsbildungsgesetz%20%28GBB%29.md) | Berufsbildungsgesetz | GBB | 2005-02-08 | 2005-02-08 |
+| [413.010](413.010%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28VBB%29.md) | Verordnung über die Berufsbildung | VBB | 2005-02-08 | 2005-02-08 |
 | [413.011](413.011%20Standeskommissionsbeschluss%20betreffend%20Berufsbildung.md) | Standeskommissionsbeschluss betreffend Berufsbildung |  | 1999-08-01 | 1999-08-01 |
 | [413.910](413.910%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [413.911](413.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung |  | 1999-06-14 | 1999-06-14 |
