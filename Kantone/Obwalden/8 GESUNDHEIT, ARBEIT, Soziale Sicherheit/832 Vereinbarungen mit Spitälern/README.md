@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [832.151](832.151%20Kantonsratsbeschluss%20%C3%BCber%20den%20Vertrag%20mit%20der%20Klinik%20St.%20Anna%2C%20Luzern%2C%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über den Vertrag mit der Klinik St. Anna, Luzern, über die Zusammenarbeit im Bereich der Neurochirurgie |  | 1997-03-21 | 1997-03-21 |
 | [832.16](832.16%20Spitalabkommen%20mit%20dem%20Kanton%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Neurochirurgie.md) | Spitalabkommen mit dem Kanton Aargau über die Zusammenarbeit im Bereich der Neurochirurgie |  | 1997-04-01 | 1997-04-01 |
 | [832.161](832.161%20Kantonsratsbeschluss%20%C3%BCber%20das%20Spitalabkommen%20mit%20dem%20Kanton%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über das Spitalabkommen mit dem Kanton Aargau über die Zusammenarbeit im Bereich der Neurochirurgie |  | 1997-03-21 | 1997-03-21 |
+| [832.171](832.171%20Kantonsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20mit%20dem%20Inselspital%20Bern.md) | Kantonsratsbeschluss über die Vereinbarung mit dem Inselspital Bern |  | 2003-06-27 | 2003-06-27 |
