@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [523.2](523.2%20Ausserdienstliches%20Schiessen/) | Ausserdienstliches Schiessen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="523.2%20Ausserdienstliches%20Schiessen/523.25%20Abnahme%20von%20Schiessanlagen%20f%C3%BCr%20Kleinkaliberwaffen.md">523.25</a> Abnahme von Schiessanlagen für Kleinkaliberwaffen</details> |
+| [523.2](523.2%20Ausserdienstliches%20Schiessen/) | Ausserdienstliches Schiessen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="523.2%20Ausserdienstliches%20Schiessen/523.21%20Kantonale%20Schiesskreise.md">523.21</a> Kantonale Schiesskreise<br>📄 <a href="523.2%20Ausserdienstliches%20Schiessen/523.25%20Abnahme%20von%20Schiessanlagen%20f%C3%BCr%20Kleinkaliberwaffen.md">523.25</a> Abnahme von Schiessanlagen für Kleinkaliberwaffen</details> |
