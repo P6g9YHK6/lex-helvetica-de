@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [841](841%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="841%20Jagd%20und%20Vogelschutz/841.12%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md">841.12</a> Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise</details> |
+| [841](841%20Jagd%20und%20Vogelschutz/) | Jagd und Vogelschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="841%20Jagd%20und%20Vogelschutz/841.12%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md">841.12</a> Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise<br>📄 <a href="841%20Jagd%20und%20Vogelschutz/841.121%20Gegenrechtserkl%C3%A4rung%20der%20Kantonsregierungen%20von%20Luzern%20und%20Nidwalden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md">841.121</a> Gegenrechtserklärung der Kantonsregierungen von Luzern und Nidwalden über die Anerkennung der Jagdfähigkeitsausweise</details> |
 | [842](842%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="842%20Fischerei/842.31%20Vereinbarung%20zwischen%20Nidwalden%20und%20Obwalden%20betreffend%20die%20Fischenzen%20an%20der%20Lopp%20in%20Stansstad.md">842.31</a> Vereinbarung zwischen Nidwalden und Obwalden betreffend die Fischenzen an der Lopp in Stansstad</details> |
