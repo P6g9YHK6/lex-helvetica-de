@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -47,6 +47,7 @@
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
+| [0.946.295.231](0.946.295.231%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 17. März 1964 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Madagassischen Republik (mit Briefwechsel) |  | 1966-03-31 | 1966-03-31 ([AS 1966 1405](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.491](0.946.295.491%20Protokoll%20mit%20Marokko%20betreffend%20die%20Gew%C3%A4hrung%20der%20Meistbeg%C3%BCnstigung%20%281957%29.md) | Protokoll vom 29. August 1957 zwischen der Schweiz und Marokko betreffend die Gewährung der Meistbegünstigung |  | 1957-08-29 | 1957-08-29 ([AS 1958 265](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.631](0.946.295.631%20Handelsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%281950%29.md) | Handelsabkommen vom 2. September 1950 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko |  | 1950-09-02 | 1950-09-02 ([AS 1950 883](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.295.891](0.946.295.891%20Abkommen%20%C3%BCber%20den%20Handel%2C%20die%20Investitionen%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 28. März 1962 über den Handel, die Investitionen und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Niger (mit Briefwechsel) |  | 1962-11-17 | 1962-11-17 ([AS 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
