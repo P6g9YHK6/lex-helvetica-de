@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [451.41](451.41%20Bundesbeschluss%20%C3%BCber%20zwei%20%C3%9Cbereinkommen%20der%20UNESCO%20betreffend%20Schutz%20des%20Kultur-%20und%20Naturgutes%E2%80%A6.md) | Bundesbeschluss vom 19. Juni 1975 über zwei Übereinkommen der UNESCO betreffend Schutz des Kultur- und Naturgutes und Erhaltung der Feuchtgebiete |  | 1975-06-19 | 1975-06-19 ([AS 1975 2221](https://fedlex.data.admin.ch/eli/oc/1975/2221_2221_2221)) |
 | [451.46](451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md) | Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten |  | 1995-07-01 | 1995-07-01 ([AS 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [453](453%20Artenschutzverordnung%20%28ASchV%29.md) | Artenschutzverordnung vom 19. August 1981 (ASchV) | ASchV | 1981-09-01 | 2000-04-01 ([AS 2000 312](https://fedlex.data.admin.ch/eli/oc/2000/59)) |
+| [453.1](453.1%20Kontrollverordnung%20im%20Rahmen%20des%20Artenschutz-%C3%9Cbereinkommens.md) | Kontrollverordnung vom 16. Juni 1975 im Rahmen des Artenschutz-Übereinkommens |  | 1975-07-01 | 2000-04-01 ([AS 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
