@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [VIII B/2](2%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gew%C3%A4sserschutz/VIII%20B/">VIII B</a>  (8)</details> |
 | [VIII B/3](3%20Abfallbeseitigung/) | Abfallbeseitigung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Abfallbeseitigung/VIII%20B-3-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20f%C3%BCr%20die%20Kehrichtbeseitigung%20im%20Linthgebiet.md">VIII B/3/1</a> Interkantonale Vereinbarung über den Zweckverband für die Kehrichtbeseitigung im Linthgebiet<br>📄 <a href="3%20Abfallbeseitigung/VIII%20B-3-2%20Statuten%20des%20Zweckverbandes%20f%C3%BCr%20die%20Kehrichtverwertung%20im%20Linthgebiet.md">VIII B/3/2</a> Statuten des Zweckverbandes für die Kehrichtverwertung im Linthgebiet<br>📄 <a href="3%20Abfallbeseitigung/VIII%20B-3-3%20Statuten%20des%20Zweckverbandes%20Abfallentsorgung%20Glarnerland%20%28ZAG%29.md">VIII B/3/3</a> Statuten des Zweckverbandes Abfallentsorgung Glarnerland</details> |
 | [VIII B/4](4%20L%C3%A4rmbek%C3%A4mpfung/) | Lärmbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20L%C3%A4rmbek%C3%A4mpfung/VIII%20B/">VIII B</a>  (2)</details> |
+| [VIII B/6](6%20Schadendienst/) | Schadendienst | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="6%20Schadendienst/VIII%20B-6-1%20Verordnung%20%C3%BCber%20die%20%C3%96l-%2C%20Chemie-%20und%20Strahlenwehr.md">VIII B/6/1</a> Verordnung über die Öl-, Chemie- und Strahlenwehr</details> |
