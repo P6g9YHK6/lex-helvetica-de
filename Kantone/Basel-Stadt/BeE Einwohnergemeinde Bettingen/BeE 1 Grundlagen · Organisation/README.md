@@ -1,0 +1,11 @@
+# 📂 BS BeE 1: Grundlagen · Organisation
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [BeE 117](BeE%20117%20Gemeindegebiet/) | Gemeindegebiet | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%20117%20Gemeindegebiet/BeE%20117.200%20Vertrag%20betreffend%20Verlegung%20der%20Gemeindegrenze%20zwischen%20den%20Gemeinden%20Riehen%20und%20Bettingen.md">BeE 117.200</a> Vertrag betreffend Verlegung der Gemeindegrenze zwischen den Gemeinden Riehen und Bettingen</details> |
