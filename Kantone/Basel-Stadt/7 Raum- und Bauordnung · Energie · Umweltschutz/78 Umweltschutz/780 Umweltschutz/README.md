@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [780.400](780.400%20Gesetz%20betreffend%20den%20Schutz%20der%20Bev%C3%B6lkerung%20vor%20Atomkraftwerken.md) | Gesetz betreffend den Schutz der Bevölkerung vor Atomkraftwerken |  | 1988-08-01 | 1988-08-01 |
 | [780.500](780.500%20Verordnung%20betreffend%20die%20Einf%C3%BChrung%20des%20Kernenergiehaftpflichtgesetzes%20des%20Bundes.md) | Verordnung betreffend die Einführung des Kernenergiehaftpflichtgesetzes des Bundes |  | 1984-01-01 | 1984-01-01 |
 | [780.700](780.700%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Amtes%20f%C3%BCr%20Umwelt%20und%20Energie.md) | Verordnung über die Gebühren des Amtes für Umwelt und Energie |  | 2002-01-27 | 2002-01-27 |
+| [780.900](780.900%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Kantonalen%20Laboratoriums%20im%20Bereich%20der%20Umweltschutzgesetzgebung.md) | Verordnung über die Gebühren des Kantonalen Laboratoriums im Bereich der Umweltschutzgesetzgebung |  | 2004-03-14 | 2004-03-14 |
