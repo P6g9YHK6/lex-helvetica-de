@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [930.1](930.1%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Gesetz über die Gewerbepolizei |  | 2002-11-01 | 2002-11-01 |
 | [930.100](930.100%20Verordnung%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Gewerbepolizei.md) | Verordnung betreffend das Gesetz über die Gewerbepolizei |  | 1986-01-01 | 1986-01-01 |
 | [930.101](930.101%20Reglement%20betreffend%20die%20Sonderf%C3%A4lle%20des%20Gesetzes%20%C3%BCber%20die%20Handelspolizei.md) | Reglement betreffend die Sonderfälle des Gesetzes über die Handelspolizei |  | 1991-07-03 | 1991-07-03 |
 | [930.102](930.102%20Reglement%20%C3%BCber%20den%20Betrieb%20von%20Geldspielautomaten%E2%80%A6%20%28Reglement%20%C3%BCber%20Geldspielautomaten%29.md) | Reglement über den Betrieb von Geldspielautomaten in den Spielbanken | Reglement über Geldspielautomaten | 1999-01-01 | 1999-01-01 |
