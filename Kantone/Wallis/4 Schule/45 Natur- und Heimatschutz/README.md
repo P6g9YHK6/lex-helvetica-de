@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -42,5 +42,6 @@
 | [451.339](451.339%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20Zwisched%20B%C3%A4ch%20in%20Obergesteln.md) | Entscheid betreffend den Schutz des Flachmoors "Zwisched Bäch" in Obergesteln |  | 1999-12-17 | 1999-12-17 |
 | [451.340](451.340%20Entscheid%20betreffend%20den%20Schutz%20der%20Moorlandschaft%20Albrun%2C%20des%20Flachmoors%20Oxefeld%20und%20des%20Flachmoors%E2%80%A6.md) | Entscheid betreffend den Schutz der Moorlandschaft "Albrun", des Flachmoors "Oxefeld" und des Flachmoors "Blatt" in Binn |  | 1999-12-17 | 1999-12-17 |
 | [451.341](451.341%20Entscheid%20betreffend%20den%20Schutz%20des%20Gebietes%20Les%20Epines%20in%20Conthey.md) | Entscheid betreffend den Schutz des Gebietes "Les Epines" in Conthey |  | 2000-01-21 | 2000-01-21 |
+| [451.342](451.342%20Entscheid%20betreffend%20den%20Schutz%20der%20Ersatzbiotope%20Cleuson-Dixence%20auf%20Territorium%20der%20Gemeinde%E2%80%A6.md) | Entscheid betreffend den Schutz der Ersatzbiotope Cleuson-Dixence auf Territorium der Gemeinde Nendaz, erste Serie |  | 2000-07-28 | 2000-07-28 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
