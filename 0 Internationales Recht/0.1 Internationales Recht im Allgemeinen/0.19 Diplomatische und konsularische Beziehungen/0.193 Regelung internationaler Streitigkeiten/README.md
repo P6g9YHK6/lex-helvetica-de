@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.193.414.49](0.193.414.49%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20Israel%20%281965%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 2. August 1965 zwischen der Schweiz und Israel |  | 1966-12-14 | 1966-12-14 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Vertrag%20mit%20Italien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281924%29.md) | Vertrag vom 20. September 1924 zwischen der Schweiz und Italien zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1925-01-29 | 1925-01-29 ([AS 41 179](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
 | [0.193.414.63](0.193.414.63%20Vertrag%20mit%20Japan%20zur%20gerichtlichen%20Erledigung%20von%20Streitigkeiten%20%281924%29.md) | Vertrag vom 26. Dezember 1924 zwischen der Schweiz und Japan zur gerichtlichen Erledigung von Streitigkeiten |  | 1925-12-19 | 1925-12-19 ([AS 42 26](https://fedlex.data.admin.ch/eli/oc/42/26_26_24)) |
+| [0.193.414.94](0.193.414.94%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1969-09-16 | 1969-09-16 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.18](0.193.415.18%20Vertrag%20mit%20Luxemburg%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281929%29.md) | Vertrag vom 16. September 1929 zwischen der Schweiz und Luxemburg zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1930-09-15 | 1930-09-15 ([AS 46 520](https://fedlex.data.admin.ch/eli/oc/46/520_528_534)) |
 | [0.193.415.23](0.193.415.23%20Vergleichs-%2C%20Schieds-%20und%20Gerichtsvertrag%20mit%20Madagaskar%20%281965%29.md) | Vergleichs-, Schieds- und Gerichtsvertrag vom 11. Mai 1965 zwischen der Schweiz und Madagaskar |  | 1967-02-04 | 1967-02-04 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.415.89](0.193.415.89%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20Niger%20%281963%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 2. August 1963 zwischen der Schweizerischen Eidgenossenschaft und Niger |  | 1967-12-15 | 1967-12-15 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
