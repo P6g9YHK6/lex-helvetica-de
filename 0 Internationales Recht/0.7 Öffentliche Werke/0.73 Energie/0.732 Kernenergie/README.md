@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [0.732.211.36](0.732.211.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%281982%29.md) | Vereinbarung vom 10. August 1982 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Bundesrepublik Deutschland über die gegenseitige Unterrichtung beim Bau und Betrieb grenznaher kerntechnischer Einrichtungen (mit Anhang) |  | 1983-09-19 | 1983-09-19 ([AS 1983 1335](https://fedlex.data.admin.ch/eli/oc/1983/1335_1335_1335)) |
 | [0.732.321.36](0.732.321.36%20Vereinbarung%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20radiologischen%E2%80%A6%20%281978%29.md) | Vereinbarung vom 31. Mai 1978 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über den radiologischen Notfallschutz |  | 1979-01-10 | 1988-03-25 ([AS 1988 779](https://fedlex.data.admin.ch/eli/oc/1988/779_779_779)) |
 | [0.732.321.361](0.732.321.361%20Notenaustausch%20mit%20der%20Bundesrepublik%20Deutschland%20betreffend%20die%20Durchf%C3%BChrung%E2%80%A6%20%281986%29.md) | Notenaustausch vom 25. Juli 1986 zwischen der Schweiz und der Bundesrepublik Deutschland betreffend die Durchführung der Vereinbarung vom 31. Mai 1978/15. Februar 1980/25. Juli 1986 über den radiologischen Notfallschutz |  | 1988-03-25 | 1988-03-25 ([AS 1988 781](https://fedlex.data.admin.ch/eli/oc/1988/781_781_781)) |
+| [0.732.441.36](0.732.441.36%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Haftung%20gegen%C3%BCber%20Dritten%20auf%20dem%20Gebiet%E2%80%A6%20%281986%29.md) | Abkommen vom 22. Oktober 1986 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie |  | 1988-09-21 | 1988-09-21 ([AS 1988 1610](https://fedlex.data.admin.ch/eli/oc/1988/1610_1610_1610)) |
 | [0.732.915.8](0.732.915.8%20Abkommen%20mit%20der%20Regierung%20Australiens%20%C3%BCber%20die%20friedliche%20Verwendung%E2%80%A6%20%28mit%20Beilagen%20und%20Briefwechseln%29.md) | Abkommen vom 28. Januar 1986 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Australiens über die friedliche Verwendung der Kernenergie (mit Beilagen und Briefwechseln) |  | 1988-07-27 | 1988-07-27 ([AS 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
 | [0.732.924.9](0.732.924.9%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Volksrepublik%20China%20auf%E2%80%A6%20%28mit%20Beilagen%29.md) | Abkommen vom 12. November 1986 über die Zusammenarbeit zwischen der Regierung der Schweiz und der Regierung der Volksrepublik China auf dem Gebiet der friedlichen Verwendung der Kernenergie (mit Beilagen) |  | 1988-08-15 | 1988-08-15 ([AS 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
