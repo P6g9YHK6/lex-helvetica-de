@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/7"
 title: "Verordnung über die Naturschutzbewirtschaftungsbeiträge"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.7"
-version_date: "2014-12-23"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2014-12-23"
 in_force_since: "2014-12-23"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über die Naturschutzbewirtschaftungsbeiträge
 
-Vom 23.12.2014 (Stand 23.12.2014)
+Vom 23.12.2014 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -64,7 +64,7 @@ verordnet:
 
 ## Art. 5 Vorgaben Bewirtschaftungsverträge <a id="art-5"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie legt die Vorgaben für den Abschluss von Bewirtschaftungsverträgen fest. Diese gelten jeweils während der Laufzeit des Vertrages.
+<sup>1</sup> Die Abteilung Wald und Natur legt die Vorgaben für den Abschluss von Bewirtschaftungsverträgen fest. Diese gelten jeweils während der Laufzeit des Vertrages.
 
 ## Art. 6 Vertragsdauer <a id="art-6"></a>
 
