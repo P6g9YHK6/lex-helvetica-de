@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [951.93](951.93%20Bundesbeschluss%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete |  | 1996-07-01 | 2001-07-01 ([AS 2001 1911](https://fedlex.data.admin.ch/eli/oc/2001/293)) |
-| [951.931](951.931%20Verordnung%20%C3%BCber%20die%20Hilfe%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Verordnung vom 10. Juni 1996 über die Hilfe zugunsten wirtschaftlicher Erneuerungsgebiete |  | 1996-07-01 | 2001-12-08 ([AS 2001 3033](https://fedlex.data.admin.ch/eli/oc/2001/448)) |
+| [951.931](951.931%20Verordnung%20%C3%BCber%20die%20Hilfe%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Verordnung vom 10. Juni 1996 über die Hilfe zugunsten wirtschaftlicher Erneuerungsgebiete |  | 1996-07-01 | 2005-02-01 ([AS 2004 5113](https://fedlex.data.admin.ch/eli/oc/2004/792)) |
 | [951.931.1](951.931.1%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20wirtschaftlichen%20Erneuerungsgebiete.md) | Verordnung vom 12. Juni 2002 über die Festlegung der wirtschaftlichen Erneuerungsgebiete |  | 2002-07-01 | 2002-07-01 ([AS 2002 1521](https://fedlex.data.admin.ch/eli/oc/2002/241)) |
