@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.975.215.4](0.975.215.4%20Abkommen%20mit%20der%20Republik%20Argentinien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 12. April 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-11-06 | 1992-11-06 ([AS 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.223.4](0.975.223.4%20Abkommen%20mit%20der%20Republik%20Kapverden%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kapverden über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-05-06 | 1992-05-06 ([AS 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
 | [0.975.241.8](0.975.241.8%20Abkommen%20mit%20der%20Ungarischen%20Volksrepublik%20%C3%BCber%20die%20gegenseitige%20F%C3%B6rderung%20und%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 5. Oktober 1988 zwischen der Schweizerischen Eidgenossenschaft und der Ungarischen Volksrepublik über die gegenseitige Förderung und den Schutz von Investitionen (mit Prot.) |  | 1989-05-16 | 1989-05-16 ([AS 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
 | [0.975.245.8](0.975.245.8%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281990%29.md) | Abkommen vom 11. Dezember 1990 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1991-11-21 | 1991-11-21 ([AS 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
