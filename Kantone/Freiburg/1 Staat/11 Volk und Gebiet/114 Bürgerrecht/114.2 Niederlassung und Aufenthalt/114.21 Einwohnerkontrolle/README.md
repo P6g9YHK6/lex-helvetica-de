@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [114.21.1](114.21.1%20Gesetz%20%C3%BCber%20die%20Einwohnerkontrolle%20%28EKG%29.md) | Gesetz über die Einwohnerkontrolle | EKG | 1987-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [114.21.1](114.21.1%20Gesetz%20%C3%BCber%20die%20Einwohnerkontrolle%20%28EKG%29.md) | Gesetz über die Einwohnerkontrolle | EKG | 1987-01-01 | 2004-01-01 ([FR 2003_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2853/pdf_file)) |
 | [114.21.16](114.21.16%20Beschluss%20zur%20Festsetzung%20der%20Geb%C3%BChren%20in%20Angelegenheiten%20der%20Einwohnerkontrolle.md) | Beschluss zur Festsetzung der Gebühren in Angelegenheiten der Einwohnerkontrolle |  | 1987-01-01 | 1995-01-01 ([FR BL/AGS 1994 f 630 / d 637](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10281/pdf_file)) |
