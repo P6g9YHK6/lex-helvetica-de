@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [332.320](332.320%20Vertrag%20betreffend%20den%20Umbau%20und%20den%20Betrieb%20der%20Augenheilanstalt%20in%20Basel.md) | Vertrag betreffend den Umbau und den Betrieb der Augenheilanstalt in Basel |  | 1949-11-10 | 1949-11-10 |
 | [332.340](332.340%20%C3%9Cbereinkunft%20zwischen%20dem%20Erziehungsdepartement%20von%20Basel-Stadt%20und%20der%20Kommission%E2%80%A6.md) | Übereinkunft zwischen dem Erziehungsdepartement von Basel-Stadt und der Kommission der Augenheilanstalt in Basel betreffend die ophthalmologische Klinik und Poliklinik in der Augenheilanstalt Basel |  | 1956-01-15 | 1956-01-15 |
+| [332.660](332.660%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Vertrages%20zwischen%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Grossratsbeschluss betreffend Genehmigung des Vertrages zwischen dem Kanton Basel-Stadt und der Adullam-Stiftung Basel zur Hospitalisierung Chronischkranker und betreffend die Erstellung einer Chronischkrankenabteilung in Verbindung mit dem Neubau der Skulpturhalle der Universität an der Mittleren Strasse 21/27 |  | 1960-07-07 | 1960-07-07 |
