@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [430.030](430.030%20Verordnung%20%C3%BCber%20die%20Anerkennung%20von%20Vorlehrinstitutionen.md) | Verordnung über die Anerkennung von Vorlehrinstitutionen |  | 2001-07-03 | 2001-07-03 |
 | [430.040](430.040%20Reglement%20%C3%BCber%20Beitr%C3%A4ge%20an%20Lehrlingswettbewerbe.md) | Reglement über Beiträge an Lehrlingswettbewerbe |  | 2004-07-01 | 2004-07-01 |
 | [430.050](430.050%20Verordnung%20%C3%BCber%20die%20kantonale%20Berufsbildungskommission.md) | Verordnung über die kantonale Berufsbildungskommission |  | 2004-07-01 | 2004-07-01 |
+| [430.100](430.100%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Berufsberatung%20%28BwBGV%29.md) | Verordnung über die Organisation der Berufsberatung | BwBGV | 2005-01-01 | 2005-01-01 |
 | [430.150](430.150%20Reglement%20%C3%BCber%20die%20Lehrabschlusspr%C3%BCfungen%20in%20den%20gewerblich-industriellen%20Berufen.md) | Reglement über die Lehrabschlussprüfungen in den gewerblich-industriellen Berufen |  | 2004-08-15 | 2004-08-15 |
 | [430.450](430.450%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20Lehrlingsheime%20und%20Wohnheime%E2%80%A6.md) | Verordnung über die Ausrichtung von Beiträgen an Lehrlingsheime und Wohnheime von Vorlehrinstitutionen im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Teilnehmerbeitrag%20f%C3%BCr%20Lehrmeisterkurse.md) | Teilnehmerbeitrag für Lehrmeisterkurse |  | 1996-01-01 | 1996-01-01 |
