@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.20](831.20%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung%20%28IVG%29.md) | Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG) | IVG | 1959-10-15 | 1999-07-01 ([AS 1999 1571](https://fedlex.data.admin.ch/eli/oc/1999/237)) |
 | [831.272.1](831.272.1%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Invalidenversicherung.md) | Verordnung vom 2. Dezember 1985 über die Beiträge der Kantone an die Invalidenversicherung |  | 1986-01-01 | 1999-01-01 ([AS 1999 2387](https://fedlex.data.admin.ch/eli/oc/1999/364)) |
