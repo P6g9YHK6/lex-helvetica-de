@@ -16,5 +16,5 @@
 | [618.112.23](618.112.23%20Anpassung%20der%20Geb%C3%A4ude-Versicherungswerte%20an%20die%20Baukosten%20-%20Index%20f%C3%BCr%202009.md) | Anpassung der Gebäude-Versicherungswerte an die Baukosten: Index für 2009 |  | 1997-01-01 | 1997-01-01 |
 | [618.115](618.115%20Statuten%20des%20Schweizerischen%20Pools%20f%C3%BCr%20Erdbebendeckung.md) | Statuten des Schweizerischen Pools für Erdbebendeckung |  | 1994-01-01 | 1994-01-01 |
 | [618.115.1](618.115.1%20Beitritt%20der%20Solothurnischen%20Geb%C3%A4udeversicherung%20zum%20Schweizerischen%20Pool%20f%C3%BCr%20Erdbebenversicherung.md) | Beitritt der Solothurnischen Gebäudeversicherung zum Schweizerischen Pool für Erdbebenversicherung |  | 1978-10-25 | 1978-10-25 |
-| [618.181](618.181%20Pr%C3%A4mientarif%20der%20Solothurnischen%20Geb%C3%A4udeversicherung.md) | Prämientarif der Solothurnischen Gebäudeversicherung |  | 1998-01-01 | 1998-01-01 |
+| [618.181](618.181%20Pr%C3%A4mientarif%20der%20Solothurnischen%20Geb%C3%A4udeversicherung.md) | Prämientarif der Solothurnischen Gebäudeversicherung |  | 1998-01-01 | 1999-01-01 |
 | [618.182](618.182%20Reglement%20%C3%BCber%20die%20Einzelrisikobewertung.md) | Reglement über die Einzelrisikobewertung |  | 1987-01-01 | 1987-01-01 |
