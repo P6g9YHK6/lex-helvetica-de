@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [425.120](425.120%20Verordnung%20%C3%BCber%20das%20Schulgeld%20und%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Sch%C3%BCler%20der%20B%C3%BCndner%20Kantonsschule.md) | Verordnung über das Schulgeld und die Gebühren für die Schüler der Bündner Kantonsschule |  | 2004-08-01 | 2004-08-01 |
+| [425.130](425.130%20Verordnung%20%C3%BCber%20die%20Handelsmittelschule%20im%20Kanton%20Graub%C3%BCnden%20%28HMSVO%29.md) | Verordnung über die Handelsmittelschule im Kanton Graubünden | HMSVO | 2004-08-15 | 2004-08-15 |
 | [425.135](425.135%20F%C3%BChrung%20einer%20Diplommittelschule%20an%20der%20B%C3%BCndner%20Kantonsschule.md) | Führung einer Diplommittelschule an der Bündner Kantonsschule |  | 1997-08-01 | 1997-08-01 |
 | [425.180](425.180%20Vereinbarung%20zwischen%20dem%20Kanton%20St.%20Gallen%20und%20dem%20Kanton%20Graub%C3%BCnden%20%C3%BCber%20die%20Ausbildung%E2%80%A6.md) | Vereinbarung zwischen dem Kanton St. Gallen und dem Kanton Graubünden über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [425.185](425.185%20Anerkennung%20der%20F%C3%A4higkeitspr%C3%BCfungen%20f%C3%BCr%20Sekundarlehrer%20und%20Fachlehrer%20auf%20Sekundarschulstufe%E2%80%A6.md) | Anerkennung der Fähigkeitsprüfungen für Sekundarlehrer und Fachlehrer auf Sekundarschulstufe an der Universität Zürich |  | 1983-02-07 | 1983-02-07 |
