@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [823.16](823.16%20Beschluss%20%C3%BCber%20die%20Tarife%20der%20Familienhilfe.md) | Beschluss über die Tarife der Familienhilfe |  | 2001-07-01 | 2001-07-01 ([FR BL/AGS 2001 f 130 / d 132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9571/pdf_file)) |
 | [823.2](823.2%20Vereinbarung%20betreffend%20die%20Organisation%20der%20spitalexternen%20Krankenpflege%20im%20Kanton%20Freiburg.md) | Vereinbarung betreffend die Organisation der spitalexternen Krankenpflege im Kanton Freiburg |  | 1980-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [823.42](823.42%20Reglement%20%C3%BCber%20die%20Bef%C3%B6rderung%20im%20gemeinsamen%201.%20Ausbildungsjahr%20der%20Hauspflegerinnen%E2%80%A6.md) | Reglement über die Beförderung im gemeinsamen 1. Ausbildungsjahr der Hauspflegerinnen und Hauspfleger, der Fachangestellten Gesundheit und der Hauswirtschafterinnen und Hauswirtschafter |  | 2003-06-03 | 2003-06-03 |
