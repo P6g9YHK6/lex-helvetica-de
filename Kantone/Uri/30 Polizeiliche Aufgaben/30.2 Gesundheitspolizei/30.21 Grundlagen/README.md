@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [30.2115](30.2115%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen.md) | Vollziehungsverordnung zum Gesetz über das Gesundheitswesen |  | 1983-03-01 | 1983-03-01 |
+| [30.2116](30.2116%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Hilfe%20und%20Pflege%20zuhause%20%28Spitex-Verordnung%29.md) | Verordnung über die Unterstützung der Hilfe und Pflege zuhause | Spitex-Verordnung | 1996-01-01 | 1996-01-01 |
