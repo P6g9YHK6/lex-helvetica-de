@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [71](71%20Enteignung/) | Enteignung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/711%20Bundesgesetz%20%C3%BCber%20die%20Enteignung%20%28EntG%29.md">711</a> Bundesgesetz vom 20. Juni 1930 über die Enteignung (EntG)<br>📄 <a href="71%20Enteignung/711.11%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssischen%20Sch%C3%A4tzungskreise.md">711.11</a> Verordnung vom 17. Mai 1972 über die eidgenössischen Schätzungskreise</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau%20und%20Wasserwirtschaft/">721</a> Wasserbau und Wasserwirtschaft (9)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Verkehrswege/">725</a> Verkehrswege (8)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Kernenergie/">732</a> Kernenergie (3)<br>📂 <a href="73%20Energie/734%20Elektrische%20Anlagen/">734</a> Elektrische Anlagen (8)</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>56 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (10)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (14)<br>📂 <a href="74%20Verkehr/744%20Automobilunternehmen%20und%20Trolleybusunternehmen/">744</a> Automobilunternehmen und Trolleybusunternehmen (2)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (2)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (19)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (9)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>57 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (10)<br>📂 <a href="74%20Verkehr/742%20Eisenbahnen/">742</a> Eisenbahnen (14)<br>📂 <a href="74%20Verkehr/744%20Automobilunternehmen%20und%20Trolleybusunternehmen/">744</a> Automobilunternehmen und Trolleybusunternehmen (2)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (2)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (19)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (10)</details> |
 | [78](78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Post-%20und%20Fernmeldeverkehr/784%20Fernmeldeverkehr/">784</a> Fernmeldeverkehr (12)</details> |
