@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [486.1](486.1%20Verordnung%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 1952-11-20 |
 | [486.11](486.11%20Verordnung%20betreffend%20die%20Verfahrensbestimmungen%20bei%20der%20Aufhebung%20der%20Sicherungsbeschlagnahme%E2%80%A6.md) | Verordnung betreffend die Verfahrensbestimmungen bei der Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1952-03-14 | 1952-03-14 |
 | [487.2](487.2%20Verordnung%20%C3%BCber%20das%20Wasserskifahren%20unterhalb%20Rheinfelden.md) | Verordnung über das Wasserskifahren unterhalb Rheinfelden |  | 1977-10-01 | 1977-10-01 |
+| [489.11](489.11%20Verordnung%20%C3%BCber%20den%20Leitungskataster%20%28LKV%29.md) | Verordnung über den Leitungskataster | LKV | 1993-05-15 | 1993-05-15 |
