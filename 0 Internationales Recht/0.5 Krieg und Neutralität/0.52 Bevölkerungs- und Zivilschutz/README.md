@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.520](0.520%20Schutz%20von%20Kulturgut/) | Schutz von Kulturgut | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.520%20Schutz%20von%20Kulturgut/0.520.31%20Ausf%C3%BChrungsbestimmungen%20des%20Haager%20Abkommens%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281954%29.md">0.520.31</a> Ausführungsbestimmungen vom 14. Mai 1954 des Haager Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten</details> |
+| [0.520](0.520%20Schutz%20von%20Kulturgut/) | Schutz von Kulturgut | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.520%20Schutz%20von%20Kulturgut/0.520.31%20Ausf%C3%BChrungsbestimmungen%20des%20Haager%20Abkommens%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281954%29.md">0.520.31</a> Ausführungsbestimmungen vom 14. Mai 1954 des Haager Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten<br>📄 <a href="0.520%20Schutz%20von%20Kulturgut/0.520.33%20Zweites%20Protokoll%20zum%20Haager%20Abkommen%20von%201954%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281999%29.md">0.520.33</a> Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten</details> |
