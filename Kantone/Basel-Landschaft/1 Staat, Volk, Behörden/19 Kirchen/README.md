@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -22,4 +22,5 @@
 | [195.4](195.4%20Bulle%20des%20Papstes%20Leo%20XII.%20Inter%20praecipua%20betreffend%20Wiederherstellung%20und%20Reorganisation%E2%80%A6.md) | Bulle des Papstes Leo XII. "Inter praecipua" vom 7. Mai 1828 betreffend Wiederherstellung und Reorganisation des Bistums Basel |  | 1828-05-07 | 1828-05-07 |
 | [195.5](195.5%20Beitritts-Erkl%C3%A4rung%20zu%20dem%20neu%20organisirten%20Bisthum%20Basel.md) | Beitritts-Erklärung zu dem neu organisirten Bisthum Basel |  | 1829-10-06 | 1829-10-06 |
 | [195.6](195.6%20Konkordat%20betreffend%20die%20Verh%C3%A4ltnisse%20und%20Rechte%20des%20Staates%20in%20Kirchensachen.md) | Konkordat betreffend die Verhältnisse und Rechte des Staates in Kirchensachen |  | 1834-05-30 | 1834-05-30 |
+| [196](196%20Verfassung%20der%20R%C3%B6misch-katholischen%20Landeskirche%20des%20Kantons%20Basel-Landschaft.md) | Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft |  | 2005-01-01 | 2005-01-01 |
 | [197](197%20Verfassung%20der%20Christkatholischen%20Landeskirche%20des%20Kantons%20Basel-Landschaft.md) | Verfassung der Christkatholischen Landeskirche des Kantons Basel-Landschaft |  | 1984-01-01 | 1984-01-01 |
