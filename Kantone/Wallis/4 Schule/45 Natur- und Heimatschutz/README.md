@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,6 @@
 | [451.314](451.314%20Entscheid%20betreffend%20den%20Schutz%20der%20Schwefel-%20und%20Alpenanemonen%20sowie%20der%20Enzianpflanzen%20jeder%E2%80%A6.md) | Entscheid betreffend den Schutz der Schwefel- und Alpenanemonen sowie der Enzianpflanzen jeder Gattung in der nachstehend bezeichneten Gegend auf Gebiet der Gemeinden Lens, Chermignon, Montana, Randogne und Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.320](451.320%20Entscheid%20betreffend%20den%20Schutz%20des%20Sumpfgebietes%20von%20Poutafontanaz.md) | Entscheid betreffend den Schutz des Sumpfgebietes von Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
 | [451.321](451.321%20Entscheid%20betreffend%20den%20Schutz%20des%20Gebietes%20des%20Sees%20von%20Morgins%2C%20auf%20Territorium%20der%20Gemeinde%E2%80%A6.md) | Entscheid betreffend den Schutz des Gebietes des Sees von Morgins, auf Territorium der Gemeinde Troistorrents |  | 1978-01-18 | 1978-01-18 |
+| [451.323](451.323%20Entscheid%20betreffend%20den%20Schutz%20des%20Moors%20Les%20Rigoles%20in%20Vionnaz.md) | Entscheid betreffend den Schutz des Moors "Les Rigoles" in Vionnaz |  | 1991-09-11 | 1991-09-11 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
