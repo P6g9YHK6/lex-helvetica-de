@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [0.632.293.141](0.632.293.141%20Protokoll%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20betreffend%20die%20Z%C3%B6lle%20%281959%29.md) | Protokoll vom 28. Februar 1959 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark betreffend die Zölle |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20der%20Konzessionen%2C%20die%20die%20d%C3%A4nische%20Regierung%20der%20schweizerischen%20Regierung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die die dänische Regierung der schweizerischen Regierung gewährt (mit Briefwechsel) |  | 1958-10-31 | 1958-10-31 ([AS 1959 1907](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
+| [0.632.293.451](0.632.293.451%20Zusatzvereinbarung%20zum%20Handelsabkommen%20mit%20Finnland%20%281958%29.md) | Zusatzvereinbarung vom 14. November 1958 zum Handelsabkommen vom 24. Juni 1927 zwischen der Schweiz und Finnland |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.671](0.632.293.671%20Liste%20der%20Konzessionen%2C%20die%20das%20Vereinigte%20K%C3%B6nigreich%20von%20Grossbritannien%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die das Vereinigte Königreich von Grossbritannien der Schweiz gewährt (mit Briefwechsel) |  | 1959-03-09 | 1959-03-09 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.294.543](0.632.294.543%20Briefwechsel%20mit%20Italien%20betreffend%20Zusatzbestimmungen%20zur%20Zollbehandlung%20von%20bestimmten%20Waren%20%281958%29.md) | Briefwechsel vom 22. November 1958 zwischen der Schweiz und Italien betreffend Zusatzbestimmungen zur Zollbehandlung von bestimmten Waren |  | 1958-11-22 | 1958-11-22 ([AS 1959 1962](https://fedlex.data.admin.ch/eli/oc/1959/1962_2026_2049)) |
