@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.73.10](122.73.10%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Gesetzes%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%E2%80%A6.md) | Verordnung über die Anpassung des Gesetzes über die Pensionskasse des Staatspersonals an die Änderungen des BVG und des FZG sowie deren Verordnungen |  | 2005-01-01 | 2005-01-01 |
+| [122.73.12](122.73.12%20Verordnung%20%C3%BCber%20den%20Anschluss%20von%20ausw%C3%A4rtigen%20Institutionen%20an%20die%20Pensionskasse%20des%20Staatspersonals.md) | Verordnung über den Anschluss von auswärtigen Institutionen an die Pensionskasse des Staatspersonals |  | 2005-01-01 | 2005-01-01 |
 | [122.73.13](122.73.13%20Beschluss%20%C3%BCber%20die%20Arbeitsweise%20des%20Vorstands%20der%20Pensionskasse%20des%20Staatspersonals.md) | Beschluss über die Arbeitsweise des Vorstands der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
 | [122.73.14](122.73.14%20Beschluss%20%C3%BCber%20die%20Rundungsmethoden%20bei%20der%20Berechnung%20der%20Beitr%C3%A4ge%20und%20Leistungen%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Rundungsmethoden bei der Berechnung der Beiträge und Leistungen der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
 | [122.73.16](122.73.16%20Beschluss%20%C3%BCber%20die%20Wohneigentumsf%C3%B6rderung%20mit%20Mitteln%20der%20beruflichen%20Vorsorge%20f%C3%BCr%20die%20Versicherten%E2%80%A6.md) | Beschluss über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge für die Versicherten der Pensionskasse des Staatspersonals |  | 1997-01-01 | 1997-01-01 |
