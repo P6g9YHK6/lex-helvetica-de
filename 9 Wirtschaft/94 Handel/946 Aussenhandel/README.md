@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [946.1](946.1%20F%C3%B6rderung/) | Förderung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="946.1%20F%C3%B6rderung/946.111.6%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Zuteilung%20von%20Importl%C3%A4ndern%20zu%20den%20L%C3%A4nderkategorien%E2%80%A6.md">946.111.6</a> Verordnung des EVD vom 8. März 1999 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien<br>📄 <a href="946.1%20F%C3%B6rderung/946.112%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20f%C3%BCr%20Exportrisikogarantien%20durch%20Organisationen%E2%80%A6.md">946.112</a> Verordnung des EVD vom 8. März 1999 über die Erhebung von Gebühren für Exportrisikogarantien durch Organisationen der Wirtschaft</details> |
+| [946.1](946.1%20F%C3%B6rderung/) | Förderung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="946.1%20F%C3%B6rderung/946.111.6%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Zuteilung%20von%20Importl%C3%A4ndern%20zu%20den%20L%C3%A4nderkategorien%E2%80%A6.md">946.111.6</a> Verordnung des EVD vom 8. März 1999 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien<br>📄 <a href="946.1%20F%C3%B6rderung/946.112%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20f%C3%BCr%20Exportrisikogarantien%20durch%20Organisationen%E2%80%A6.md">946.112</a> Verordnung des EVD vom 8. März 1999 über die Erhebung von Gebühren für Exportrisikogarantien durch Organisationen der Wirtschaft<br>📄 <a href="946.1%20F%C3%B6rderung/946.112.1%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Erhebung%20einer%20Mindestgeb%C3%BChr%20f%C3%BCr%20Exportrisikogarantien.md">946.112.1</a> Verordnung des EVD vom 8. März 1999 über die Erhebung einer Mindestgebühr für Exportrisikogarantien</details> |
