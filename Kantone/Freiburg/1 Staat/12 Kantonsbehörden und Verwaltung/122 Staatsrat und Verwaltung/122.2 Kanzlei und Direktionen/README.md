@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [122.21](122.21%20Kanzlei/) | Kanzlei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.21%20Kanzlei/122.21.61%20Beschluss%20%C3%BCber%20die%20Stellung%20und%20die%20Aufgaben%20des%20Amtes%20f%C3%BCr%20Drucksachen%20und%20Material.md">122.21.61</a> Beschluss über die Stellung und die Aufgaben des Amtes für Drucksachen und Material</details> |
 | [122.23](122.23%20Sicherheits-%20und%20Justizdirektion/) | Sicherheits- und Justizdirektion | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.23%20Sicherheits-%20und%20Justizdirektion/122.23.7%20Gesetz%20%C3%BCber%20das%20Amt%20f%C3%BCr%20Strassenverkehr%20und%20Schifffahrt%20%28ASSG%29.md">122.23.7</a> Gesetz über das Amt für Strassenverkehr und Schifffahrt</details> |

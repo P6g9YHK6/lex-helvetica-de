@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [341.1.1](341.1.1%20Gesetz%20%C3%BCber%20die%20Anstalten%20von%20Bellechasse.md) | Gesetz über die Anstalten von Bellechasse |  | 2003-01-01 | 2003-01-01 |
 | [341.1.121](341.1.121%20Hausreglement%20f%C3%BCr%20das%20Heim%20Tannenhof.md) | Hausreglement für das Heim Tannenhof |  | 1999-12-02 | 1999-12-02 |
 | [341.1.13](341.1.13%20Verordnung%20%C3%BCber%20die%20Arbeitsdauer%20und%20die%20Arbeitszeiten%20bestimmter%20Kategorien%20von%20Mitarbeitenden%E2%80%A6.md) | Verordnung über die Arbeitsdauer und die Arbeitszeiten bestimmter Kategorien von Mitarbeitenden der Freiburger Strafanstalt |  | 1996-01-01 | 1996-01-01 |
 | [341.1.16](341.1.16%20Verordnung%20%C3%BCber%20den%20Pensionspreis%20der%20Personen%2C%20f%C3%BCr%20die%20eine%20f%C3%BCrsorgerische%20Unterbringung%E2%80%A6.md) | Verordnung über den Pensionspreis der Personen, für die eine fürsorgerische Unterbringung in den Anstalten von Bellechasse angeordnet wurde |  | 2001-01-01 | 2001-01-01 |

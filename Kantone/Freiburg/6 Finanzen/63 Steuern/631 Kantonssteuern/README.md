@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [631.34](631.34%20Beschluss%20%C3%BCber%20die%20Besteuerung%20der%20landwirtschaftlichen%20Liegenschaften.md) | Beschluss über die Besteuerung der landwirtschaftlichen Liegenschaften |  | 1987-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
 | [631.36](631.36%20Beschluss%20%C3%BCber%20die%20Besteuerung%20der%20Mietwerte%20von%20landwirtschaftlichen%20Wohnungen.md) | Beschluss über die Besteuerung der Mietwerte von landwirtschaftlichen Wohnungen |  | 1996-07-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
 | [631.38](631.38%20Beschluss%20%C3%BCber%20das%20Steuerinventar%20im%20Todesfall.md) | Beschluss über das Steuerinventar im Todesfall |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 104 / d 105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9551/pdf_file)) |
+| [631.39](631.39%20Beschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Friedensrichter%20und%20Friedensgerichtsschreiber%20f%C3%BCr%20die%20Errichtung%E2%80%A6.md) | Beschluss über die Vergütungen der Friedensrichter und Friedensgerichtsschreiber für die Errichtung des Steuerinventars bei Todesfall |  | 2003-01-01 | 2003-01-01 |
 | [631.411](631.411%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%20Erwerbst%C3%A4tigkeit.md) | Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2001-01-01 | 2001-01-01 |
 | [631.421](631.421%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%20des%20Privatverm%C3%B6gens%E2%80%A6.md) | Verordnung FIND über den Abzug der Kosten von Liegenschaften des Privatvermögens und der dem Energiesparen und dem Umweltschutz dienenden Investitionen |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 112 / d 114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9557/pdf_file)) |
