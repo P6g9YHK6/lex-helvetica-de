@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [664](664%20Universit%C3%A4t%20Basel/) | Universität Basel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="664%20Universit%C3%A4t%20Basel/664.2%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%E2%80%A6.md">664.2</a> Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Beteiligung des Kantons Basel-Landschaft an der Studien- und Studentenberatung Basel-Stadt<br>📄 <a href="664%20Universit%C3%A4t%20Basel/664.3%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md">664.3</a> Interkantonale Universitätsvereinbarung</details> |
+| [664](664%20Universit%C3%A4t%20Basel/) | Universität Basel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="664%20Universit%C3%A4t%20Basel/664.1%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-%20Landschaft%E2%80%A6%20%28Universit%C3%A4tsvertrag%29.md">664.1</a> Vertrag zwischen den Kantonen Basel-Stadt und Basel- Landschaft über die Beteiligung des Kantons Basel- Landschaft an der Universität Basel<br>📄 <a href="664%20Universit%C3%A4t%20Basel/664.2%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%E2%80%A6.md">664.2</a> Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Beteiligung des Kantons Basel-Landschaft an der Studien- und Studentenberatung Basel-Stadt<br>📄 <a href="664%20Universit%C3%A4t%20Basel/664.3%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md">664.3</a> Interkantonale Universitätsvereinbarung</details> |
