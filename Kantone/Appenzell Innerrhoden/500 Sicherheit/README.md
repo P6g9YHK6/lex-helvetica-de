@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -10,12 +10,13 @@
 |---|---|---|
 | [501](501%20Verteidigung/) | Verteidigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="501%20Verteidigung/501.001%20Standeskommissionsbeschluss%20betreffend%20die%20Organisation%20in%20ausserordentlichen%20Lagen%20im%20Kanton%E2%80%A6.md">501.001</a> Standeskommissionsbeschluss betreffend die Organisation in ausserordentlichen Lagen im Kanton Appenzell I.Rh.</details> |
 | [502](502%20Waffen/) | Waffen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="502%20Waffen/502.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28EV%20WAG%29.md">502.010</a> Verordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition</details> |
-| [550](550%20Polizei/) | Polizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md">550.011</a> Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei<br>📄 <a href="550%20Polizei/550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">550.910</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit<br>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
+| [550](550%20Polizei/) | Polizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.010%20Verordnung%20zum%20Polizeigesetz%20%28PolV%29.md">550.010</a> Verordnung zum Polizeigesetz<br>📄 <a href="550%20Polizei/550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md">550.011</a> Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei<br>📄 <a href="550%20Polizei/550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">550.910</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit<br>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [501](501%20Polizei-Verordnung%20f%C3%BCr%20den%20Kanton%20Appenzell%20I.%20Rh.md) | Polizei-Verordnung für den Kanton Appenzell I. Rh. |  | 2001-10-01 | 2001-10-01 |
 | [505](505%20Standeskommissionsbeschluss%20betreffend%20den%20Gebrauch%20der%20Schusswaffe%20durch%20die%20Polizei.md) | Standeskommissionsbeschluss betreffend den Gebrauch der Schusswaffe durch die Polizei |  | 1979-02-12 | 1979-02-12 |
 | [522](522%20Vollziehungsverordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Handels%20mit%20Wein.md) | Vollziehungsverordnung über die Ausübung des Handels mit Wein |  | 1945-12-12 | 1945-12-12 |
 | [552](552%20Verordnung%20%C3%BCber%20die%20kantonale%20Rechtspflege%20in%20Milit%C3%A4rversicherungssachen.md) | Verordnung über die kantonale Rechtspflege in Militärversicherungssachen |  | 1950-04-27 | 1950-04-27 |
