@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [814.20](814.20%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28Gew%C3%A4sserschutzgesetz%2C%20GSchG%29.md) | Bundesgesetz vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) | GSchG | 1992-11-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [814.201](814.201%20Gew%C3%A4sserschutzverordnung%20%28GSchV%29.md) | Gewässerschutzverordnung vom 28. Oktober 1998 (GSchV) | GSchV | 1999-01-01 | 2000-03-01 ([AS 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
+| [814.201.81](814.201.81%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Genehmigung%20internationaler%20Beschl%C3%BCsse%20und%20Empfehlungen.md) | Verordnung des UVEK vom 10. Januar 2000 über die Genehmigung internationaler Beschlüsse und Empfehlungen |  | 2000-03-01 | 2000-03-01 ([AS 2000 1136](https://fedlex.data.admin.ch/eli/oc/2000/184)) |
