@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (1)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (2)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
