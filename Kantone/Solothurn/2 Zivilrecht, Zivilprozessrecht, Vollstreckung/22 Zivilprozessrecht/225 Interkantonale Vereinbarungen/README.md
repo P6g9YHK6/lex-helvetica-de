@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -22,3 +22,4 @@
 | [225.55](225.55%20Gegenrechtserkl%C3%A4rung%20mit%20Uri.md) | Gegenrechtserklärung mit Uri |  | 1960-04-08 | 1960-04-08 |
 | [225.56](225.56%20Gegenrechtserkl%C3%A4rung%20mit%20Bern.md) | Gegenrechtserklärung mit Bern |  | 1965-11-30 | 1965-11-30 |
 | [225.57](225.57%20Gegenrechtserkl%C3%A4rung%20mit%20Basel-Stadt.md) | Gegenrechtserklärung mit Basel-Stadt |  | 1968-11-29 | 1968-11-29 |
+| [225.58](225.58%20Gegenrechtserkl%C3%A4rung%20mit%20Basel-%20Landschaft.md) | Gegenrechtserklärung mit Basel- Landschaft |  | 1968-12-31 | 1968-12-31 |
