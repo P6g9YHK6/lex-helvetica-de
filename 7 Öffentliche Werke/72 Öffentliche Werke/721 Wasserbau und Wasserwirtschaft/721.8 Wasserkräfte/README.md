@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.80](721.80%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28Wasserrechtsgesetz%2C%20WRG%29.md) | Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG) | WRG | 1918-01-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [721.80](721.80%20Bundesgesetz%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28Wasserrechtsgesetz%2C%20WRG%29.md) | Bundesgesetz vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG) | WRG | 1918-01-01 | 2003-02-01 ([AS 2003 187](https://fedlex.data.admin.ch/eli/oc/2003/24)) |
 | [721.801](721.801%20Verordnung%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte%20%28Wasserrechtsverordnung%2C%20WRV%29.md) | Verordnung vom 2. Februar 2000 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsverordnung, WRV) | WRV | 2000-03-01 | 2000-03-01 ([AS 2000 732](https://fedlex.data.admin.ch/eli/oc/2000/122)) |
 | [721.803](721.803%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Wasser%20und%20Geologie.md) | Verordnung vom 3. Juli 2001 über die Gebühren des Bundesamtes für Wasser und Geologie |  | 2002-01-01 | 2002-01-01 ([AS 2001 2133](https://fedlex.data.admin.ch/eli/oc/2001/309)) |
 | [721.821](721.821%20Verordnung%20%C3%BCber%20die%20Abgeltung%20von%20Einbussen%20bei%20der%20Wasserkraftnutzung%20%28VAEW%29.md) | Verordnung vom 25. Oktober 1995 über die Abgeltung von Einbussen bei der Wasserkraftnutzung (VAEW) | VAEW | 1995-11-15 | 2000-07-15 ([AS 2000 1753](https://fedlex.data.admin.ch/eli/oc/2000/264)) |
