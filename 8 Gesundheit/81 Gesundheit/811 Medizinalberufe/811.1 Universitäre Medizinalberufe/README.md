@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [811.112.55](811.112.55%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20des%20Studienganges%E2%80%A6.md) | Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Studienganges Pharmazeutische Wissenschaften des pharmazeutischen Instituts der Universität Genf |  | 2001-10-04 | 2001-10-04 ([AS 2001 2567](https://fedlex.data.admin.ch/eli/oc/2001/384)) |
 | [811.112.56](811.112.56%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Bern |  | 2001-10-04 | 2001-10-04 ([AS 2001 2569](https://fedlex.data.admin.ch/eli/oc/2001/385)) |
 | [811.112.57](811.112.57%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung vom 4. Oktober 2001 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells des Teilstudienganges Pharmazeutische Wissenschaften an der Universität Freiburg |  | 2001-10-04 | 2001-10-04 ([AS 2001 2574](https://fedlex.data.admin.ch/eli/oc/2001/386)) |
+| [811.113](811.113%20Verordnung%20%C3%BCber%20die%20Weiterbildung%20und%20die%20Anerkennung%20der%20Diplome%20und%20Weiterbildungstitel%E2%80%A6.md) | Verordnung vom 17. Oktober 2001 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe |  | 2002-06-01 | 2002-06-01 ([AS 2002 1189](https://fedlex.data.admin.ch/eli/oc/2002/198)) |
