@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -23,5 +23,6 @@
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.491](0.142.113.491%20Niederlassungsvertrag%20mit%20Frankreich%20%281882%29.md) | Niederlassungsvertrag vom 23. Februar 1882 zwischen der Schweiz und Frankreich |  | 1882-05-16 | 1882-05-16 ([AS 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
+| [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
