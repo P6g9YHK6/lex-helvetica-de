@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [611.01](611.01%20Finanzhaushaltverordnung%20%28FHV%29.md) | Finanzhaushaltverordnung vom 11. Juni 1990 (FHV) | FHV | 1990-07-01 | 2001-02-01 ([AS 2001 267](https://fedlex.data.admin.ch/eli/oc/2001/56)) |
 | [611.010](611.010%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Verbesserung%20des%20Bundeshaushaltes.md) | Bundesgesetz vom 4. Oktober 1974 über Massnahmen zur Verbesserung des Bundeshaushaltes |  | 1975-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [611.021](611.021%20Verordnung%20%C3%BCber%20den%20Sozialfonds%20f%C3%BCr%20Verteidigung%20und%20Bev%C3%B6lkerungsschutz.md) | Verordnung vom 5. Mai 1999 über den Sozialfonds für Verteidigung und Bevölkerungsschutz |  | 1999-06-01 | 1999-10-12 ([AS 1999 2514](https://fedlex.data.admin.ch/eli/oc/1999/396)) |
+| [611.1](611.1%20Bundesgesetz%20%C3%BCber%20die%20Sperrung%20und%20die%20Freigabe%20von%20Krediten%E2%80%A6%20%28Kreditsperrungsgesetz%2C%20KSFG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Sperrung und die Freigabe von Krediten im Voranschlag der Schweizerischen Eidgenossenschaft (Kreditsperrungsgesetz, KSFG) | KSFG | 2002-12-14 | 2002-12-14 ([AS 2002 4205](https://fedlex.data.admin.ch/eli/oc/2002/681)) |
