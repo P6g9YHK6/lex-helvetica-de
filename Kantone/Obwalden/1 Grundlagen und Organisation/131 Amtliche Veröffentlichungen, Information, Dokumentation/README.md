@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [131.111](131.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 |
+| [131.3](131.3%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6%20%28KOST%29.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Schweizerischen Eidgenossenschaft mit den Kantonen und dem Fürstentum Liechtenstein bezüglich Errichtung und Betrieb einer Koordinationsstelle für die dauerhafte Archivierung elektronischer Unterlagen (KOST) |  | 2004-01-20 | 2004-01-20 |
 | [131.314](131.314%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%E2%80%A6%20%28Informationsrichtlinien%29.md) | Ausführungsbestimmungen über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung | Informationsrichtlinien | 1992-02-01 | 1992-02-01 ([OW OGS 1993, 002 - LB XXII, 005](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1502/pdf_file)) |
