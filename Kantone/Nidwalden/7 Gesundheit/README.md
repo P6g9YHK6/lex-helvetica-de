@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [72](72%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Umweltschutz/722%20Gew%C3%A4sserschutz/">722</a> Gewässerschutz (1)</details> |
 | [73](73%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Arbeit/731%20Arbeitnehmerschutz/">731</a> Arbeitnehmerschutz (1)<br>📂 <a href="73%20Arbeit/732%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">732</a> Arbeitsmarkt und Arbeitsbeschaffung (2)</details> |
 | [74](74%20Sozialversicherung/) | Sozialversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Sozialversicherung/741%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">741</a> Alters-, Hinterlassenen- und Invalidenversicherung (2)<br>📂 <a href="74%20Sozialversicherung/744%20Arbeitslosenversicherung/">744</a> Arbeitslosenversicherung (1)</details> |
-| [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (1)</details> |
+| [75](75%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Wohnverh%C3%A4ltnisse/751%20F%C3%B6rderung%20des%20Wohnungsbaues/">751</a> Förderung des Wohnungsbaues (2)</details> |
 | [76](76%20F%C3%BCrsorge/) | Fürsorge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20F%C3%BCrsorge/761%20Allgemeine%20Bestimmungen/">761</a> Allgemeine Bestimmungen (2)</details> |
