@@ -2,11 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
+| [154.222](154.222%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Strassenunterhaltspersonals.md) | Reglement über die Nebenbezüge des Strassenunterhaltspersonals |  | 1997-07-01 | 1997-07-01 |
+| [154.226](154.226%20Entsch%C3%A4digung%20f%C3%BCr%20Sp%C3%A4t-%2C%20Samstags-%2C%20Sonntags-%20und%20Pikettdienst%20beim%20Betriebspersonal%E2%80%A6.md) | Entschädigung für Spät-, Samstags-, Sonntags- und Pikettdienst beim Betriebspersonal der Liegenschaften |  | 1997-07-01 | 1997-07-01 |
+| [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
