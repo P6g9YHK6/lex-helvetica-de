@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
+| [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (1)</details> |
