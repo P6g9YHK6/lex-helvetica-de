@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [672.612](672.612%20Gegenrechtserkl%C3%A4rung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtserklärung zwischen dem Regierungsrat des Kantons Basel-Landschaft und dem Regierungsrat des Kantons Zürich über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1952-02-07 | 1952-02-07 |
 | [672.613](672.613%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Befreiung von der Erbschafts- oder Schenkungsabgabe auf Zuwendungen für gemeinnützige Zwecke |  | 1928-12-08 | 1928-12-08 |
 | [672.614](672.614%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons Appenzell AR über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, religiöse oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern |  | 1969-01-20 | 1969-01-20 |
+| [672.615](672.615%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Z%C3%BCrich%20und%20dem%20Kanton%20Appenzell%20I.%20Rh.%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Zürich und dem Kanton Appenzell I. Rh. über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1997-03-17 | 1997-03-17 |
 | [672.616](672.616%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Regierungsrat%20des%20Kantons%20St.%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Regierungsrat des Kantons St. Gallen betreffend Steuerbefreiung für Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke |  | 1964-07-23 | 1964-07-23 |
 | [672.617](672.617%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kleinen%20Rat%20des%20Kantons%20Graub%C3%BCnden%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kleinen Rat des Kantons Graubünden und dem Regierungsrat des Kantons Zürich über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1955-10-27 | 1955-10-27 |
 | [672.618](672.618%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Zürich über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen oder gemeinnützigen Zwecken |  | 1949-08-18 | 1949-08-18 |
