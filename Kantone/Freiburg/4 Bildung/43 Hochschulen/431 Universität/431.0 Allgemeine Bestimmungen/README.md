@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [431.0.18](431.0.18%20Abkommen%20zwischen%20den%20schweizerischen%20Bisch%C3%B6fen%20einerseits%20und%20dem%20Staatsrat%20des%20Kantons%20Freiburg%E2%80%A6.md) | Abkommen zwischen den schweizerischen Bischöfen einerseits und dem Staatsrat des Kantons Freiburg anderseits über die Förderung und finanzielle Sicherstellung der Universität Freiburg |  | 1949-09-02 | 1949-09-02 ([FR BL/AGS 1949 f 77 / d 69](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11293/pdf_file)) |
+| [431.0.18](431.0.18%20Abkommen%20zwischen%20den%20schweizerischen%20Bisch%C3%B6fen%20einerseits%20und%20dem%20Staatsrat%20des%20Kantons%20Freiburg%E2%80%A6.md) | Abkommen zwischen den schweizerischen Bischöfen einerseits und dem Staatsrat des Kantons Freiburg anderseits über die Förderung und finanzielle Sicherstellung der Universität Freiburg |  | 1949-09-02 | 1978-06-20 |
