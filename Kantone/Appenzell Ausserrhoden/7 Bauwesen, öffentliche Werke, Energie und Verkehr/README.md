@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [71](71%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Allgemeine%20Bestimmungen/711%20Enteignung/">711</a> Enteignung (1)<br>📂 <a href="71%20Allgemeine%20Bestimmungen/713%20Kantonale%20Bauverwaltung/">713</a> Kantonale Bauverwaltung (1)</details> |
 | [72](72%20Raumplanung%20und%20Baupolizei/) | Raumplanung und Baupolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Raumplanung%20und%20Baupolizei/721%20Grundlagen/">721</a> Grundlagen (1)</details> |
-| [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Verkehrswege/">731</a> Verkehrswege (3)</details> |
+| [73](73%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20%C3%96ffentliche%20Werke/731%20Verkehrswege/">731</a> Verkehrswege (4)</details> |
 | [74](74%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/741%20Allgemeine%20Bestimmungen/">741</a> Allgemeine Bestimmungen (1)<br>📂 <a href="74%20Wasserbau%20und%20Wasserwirtschaft/742%20Gew%C3%A4sserunterhalt%20und%20Verbauung/">742</a> Gewässerunterhalt und Verbauung (1)</details> |
 | [75](75%20Energie/) | Energie | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Energie/751%20Elektrizit%C3%A4t/">751</a> Elektrizität (6)</details> |
 | [76](76%20Verkehr/) | Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Verkehr/760%20Allgemeines/">760</a> Allgemeines (2)<br>📂 <a href="76%20Verkehr/763%20Luftseilbahnen%20und%20Skilifte/">763</a> Luftseilbahnen und Skilifte (3)<br>📂 <a href="76%20Verkehr/764%20Luftfahrt/">764</a> Luftfahrt (1)</details> |
