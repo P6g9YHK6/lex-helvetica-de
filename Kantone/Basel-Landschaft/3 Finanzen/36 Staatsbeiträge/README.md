@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -31,3 +31,4 @@
 | [367](367%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Gesetz über Beiträge an Schiessanlagen |  | 2003-08-01 | 2003-08-01 |
 | [367.11](367.11%20Regierungsratsverordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Schiessanlagen.md) | Regierungsratsverordnung über Beiträge an Schiessanlagen |  | 1983-01-01 | 1983-01-01 |
 | [369.11](369.11%20Verordnung%20%C3%BCber%20den%20Sport-Fonds.md) | Verordnung über den Sport-Fonds |  | 2004-04-01 | 2004-04-01 |
+| [369.12](369.12%20Verordnung%20%C3%BCber%20den%20Baselbieter%20Sportpreis%20und%20die%20Anerkennungs%E2%80%A6%20%28Sportpreisverordnung%29.md) | Verordnung über den Baselbieter Sportpreis und die Anerkennungs- und Förderpreise für den Leistungs-, Breiten-, Gesundheits- und Vereinssport | Sportpreisverordnung | 2004-04-01 | 2004-04-01 |
