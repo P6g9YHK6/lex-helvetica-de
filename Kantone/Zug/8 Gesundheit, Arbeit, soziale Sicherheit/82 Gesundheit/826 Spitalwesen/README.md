@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [826.11](826.11%20Spitalgesetz.md) | Spitalgesetz |  | 1999-01-01 | 1999-01-01 |
 | [826.111](826.111%20%C3%9Cbergangsrechtliche%20Weitergeltung%20von%20Bestimmungen%20des%20Gesetzes%20%C3%BCber%20das%20Spitalwesen.md) | Übergangsrechtliche Weitergeltung von Bestimmungen des Gesetzes über das Spitalwesen |  | 1995-04-01 | 1995-04-01 |
+| [826.113](826.113%20Verordnung%20%C3%BCber%20die%20station%C3%A4re%20und%20ambulante%20Langzeitpflege%20%28Langzeitpflege-Verordnung%2C%20LpfV%29.md) | Verordnung über die stationäre und ambulante Langzeitpflege | Langzeitpflege-Verordnung, LpfV | 2004-06-05 | 2004-06-05 |
 | [826.115](826.115%20Kantonsratsbeschluss%20betreffend%20Anerkennung%20%C3%B6ffentlich%20subventionierter%20Spit%C3%A4ler.md) | Kantonsratsbeschluss betreffend Anerkennung öffentlich subventionierter Spitäler |  | 1999-01-01 | 1999-01-01 |
 | [826.116](826.116%20Kantonsratsbeschluss%20betreffend%20Anerkennung%20von%20Pflegeheimen%20mit%20regionalem%20Leistungsprogramm.md) | Kantonsratsbeschluss betreffend Anerkennung von Pflegeheimen mit regionalem Leistungsprogramm |  | 1999-01-01 | 1999-01-01 |
 | [826.117](826.117%20Verordnung%20%C3%BCber%20Investitionsbeitr%C3%A4ge%20an%20die%20%C3%B6ffentlich%20subventionierten%20Spit%C3%A4ler%20und%20die%20Pflegeheime%E2%80%A6.md) | Verordnung über Investitionsbeiträge an die öffentlich subventionierten Spitäler und die Pflegeheime mit regionalem Leistungsprogramm |  | 2000-08-26 | 2000-08-26 |
