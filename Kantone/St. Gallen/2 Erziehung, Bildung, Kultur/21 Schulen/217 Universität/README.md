@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [217.313](217.313%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen |  | 1993-01-01 | 1993-01-01 |
 | [217.51](217.51%20Reglement%20f%C3%BCr%20die%20Forschungskommission%20an%20der%20Hochschule%20St.Gallen.md) | Reglement für die Forschungskommission an der Hochschule St.Gallen |  | 1977-03-01 | 1977-03-01 |
 | [217.52](217.52%20Reglement%20der%20Forschungskommission%20f%C3%BCr%20den%20Schweizerischen%20Nationalfonds%20zur%20F%C3%B6rderung%E2%80%A6.md) | Reglement der Forschungskommission für den Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung an der Hochschule St.Gallen |  | 1977-09-24 | 1977-09-24 |
+| [217.53](217.53%20Satzung%20f%C3%BCr%20die%20Weiterbildungsseminare%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für die Weiterbildungsseminare der Universität St.Gallen |  | 1998-10-01 | 1998-10-01 |
 | [217.55](217.55%20Satzung%20f%C3%BCr%20das%20Intensivstudium%20f%C3%BCr%20F%C3%BChrungskr%C3%A4fte%20in%20Klein-%20und%20Mittelunternehmen%20an%20der%20Hochschule%E2%80%A6.md) | Satzung für das Intensivstudium für Führungskräfte in Klein- und Mittelunternehmen an der Hochschule St.Gallen |  | 1995-10-01 | 1995-10-01 |
 | [217.618](217.618%20Satzung%20f%C3%BCr%20die%20Schweizerischen%20Verwaltungskurse%20an%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Satzung für die Schweizerischen Verwaltungskurse an der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-04-01 | 1998-04-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
