@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.725.121](0.725.121%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Autobahnzusammenschluss%20im%20Raum%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Vertrag vom 9. Juni 1978 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Autobahnzusammenschluss im Raum Basel und Weil am Rhein (mit Briefwechsel) |  | 1980-06-10 | 1980-06-10 ([AS 1980 970](https://fedlex.data.admin.ch/eli/oc/1980/970_970_970)) |
 | [0.725.121.1](0.725.121.1%20Briefwechsel%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20Befreiungen%20und%20Erleichterungen%20bez%C3%BCglich%E2%80%A6%20%281978%29.md) | Briefwechsel vom 9. Juni 1978 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über Befreiungen und Erleichterungen bezüglich Eingangsabgaben beim Bau, bei der Unterhaltung, bei der Änderungen und beim Betrieb von Grenzübergängen und Grenzbrücken |  | 1980-06-10 | 1980-06-10 ([AS 1980 960](https://fedlex.data.admin.ch/eli/oc/1980/960_960_960)) |
 | [0.725.151](0.725.151%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%20und%20Betrieb%20eines%20Strassentunnels%20unter%E2%80%A6%20%281958%29.md) | Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1331](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
