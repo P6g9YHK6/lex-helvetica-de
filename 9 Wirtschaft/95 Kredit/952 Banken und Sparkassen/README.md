@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2004-05-01 ([AS 2004 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)) |
+| [952.0](952.0%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankengesetz%2C%20BankG%29.md) | Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG) | BankG | 1935-03-01 | 2004-07-01 ([AS 2004 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)) |
 | [952.02](952.02%20Verordnung%20%C3%BCber%20die%20Banken%20und%20Sparkassen%20%28Bankenverordnung%2C%20BankV%29.md) | Verordnung vom 17. Mai 1972 über die Banken und Sparkassen (Bankenverordnung, BankV) | BankV | 1972-07-01 | 2003-12-01 ([AS 2003 4077](https://fedlex.data.admin.ch/eli/oc/2003/603)) |
 | [952.721](952.721%20Reglement%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Bankenkommission%20%28R-EBK%29.md) | Reglement vom 20. November 1997 über die Eidgenössische Bankenkommission (R-EBK) | R-EBK | 1998-01-01 | 2003-07-01 ([AS 2003 2223](https://fedlex.data.admin.ch/eli/oc/2003/329)) |
