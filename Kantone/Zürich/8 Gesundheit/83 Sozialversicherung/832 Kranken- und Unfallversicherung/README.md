@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [832.13](832.13%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Bezeichnung%20der%20kantonalen%20Meldestelle%20f%C3%BCr%20Leistungserbringer%E2%80%A6.md) | Beschluss des Regierungsrates über die Bezeichnung der kantonalen Meldestelle für Leistungserbringer gemäss Art. 44 Abs. 2 KVG |  | 1996-06-25 | 1996-06-25 |
+| [832.21](832.21%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20die%20Unfallversicherung%20%28VV%20UVG%29.md) | Verordnung über den Vollzug der Bundesgesetzgebung über die Unfallversicherung | VV UVG | 1997-10-01 | 1997-10-01 |
