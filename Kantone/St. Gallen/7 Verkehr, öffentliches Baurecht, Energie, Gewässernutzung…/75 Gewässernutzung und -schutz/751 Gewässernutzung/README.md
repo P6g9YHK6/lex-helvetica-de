@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [751.13](751.13%20Verordnung%20%C3%BCber%20den%20Materialbezug%20aus%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über den Materialbezug aus öffentlichen Gewässern |  | 1996-01-15 | 1996-01-15 |
 | [751.51](751.51%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd |  | 1974-08-13 | 1974-08-13 |
 | [751.52](751.52%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone St.Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben |  | 1975-02-11 | 1975-02-11 |
 | [751.53](751.53%20Vereinbarung%20%C3%BCber%20den%20Betrieb%20der%20Wasserversorgung%20durch%20den%20Zweckverband%20Gruppenwasserversorgung%E2%80%A6.md) | Vereinbarung über den Betrieb der Wasserversorgung durch den Zweckverband Gruppenwasserversorgung Oberes Neckertal |  | 1979-03-23 | 1979-03-23 |
