@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2004-05-01 ([AS 2004 2093](https://fedlex.data.admin.ch/eli/oc/2004/243)) |
-| [941.221.1](941.221.1%20Wiegeger%C3%A4teverordnung.md) | Wiegegeräteverordnung vom 15. August 1986 |  | 1987-01-01 | 2002-06-01 ([AS 2002 2136](https://fedlex.data.admin.ch/eli/oc/2002/319)) |
+| [941.221.1](941.221.1%20Wiegeger%C3%A4teverordnung.md) | Wiegegeräteverordnung vom 15. August 1986 |  | 1987-01-01 | 2004-05-01 ([AS 2004 2119](https://fedlex.data.admin.ch/eli/oc/2004/244)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.298.1](941.298.1%20Eichgeb%C3%BChren-Verordnung.md) | Eichgebühren-Verordnung vom 30. Oktober 1985 |  | 1986-01-01 | 2004-01-01 ([AS 2003 3531](https://fedlex.data.admin.ch/eli/oc/2003/504)) |
 | [941.298.2](941.298.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Metrologie%20%28GebV-METAS%29.md) | Verordnung vom 6. November 2002 über die Gebühren des Bundesamtes für Metrologie (GebV-METAS) | GebV-METAS | 2003-01-01 | 2003-01-01 ([AS 2002 4342](https://fedlex.data.admin.ch/eli/oc/2002/706)) |
