@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Vereinbarung%20der%20Kantone%20Z%C3%BCrich%2C%20Glarus%2C%20Schaffhausen%2C%20Appenzell%20AR%2C%20Appenzell%20IR%2C%20St.%20Gallen%E2%80%A6.md) | Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell AR, Appenzell IR, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht |  | 1989-01-01 | 1989-01-01 |
 | [350.450](350.450%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20der%20Untersuchungsgefangenen.md) | Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen |  | 1995-05-01 | 1995-05-01 |
+| [350.460](350.460%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20im%20Kanton%20Graub%C3%BCnden%20%28VSM%29.md) | Verordnung über den Straf- und Massnahmenvollzug im Kanton Graubünden | VSM | 1995-06-01 | 1995-06-01 |
