@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [742.1](742.1%20Konzession%2C%20Bau%20und%20Betrieb/) | Konzession, Bau und Betrieb | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.10%20Allgemeine%20Bestimmungen/">742.10</a> Allgemeine Bestimmungen (1)<br>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.12%20Konzession/">742.12</a> Konzession (1)<br>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.14%20Bau%20und%20Betrieb/">742.14</a> Bau und Betrieb (3)</details> |
+| [742.1](742.1%20Konzession%2C%20Bau%20und%20Betrieb/) | Konzession, Bau und Betrieb | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.10%20Allgemeine%20Bestimmungen/">742.10</a> Allgemeine Bestimmungen (2)<br>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.12%20Konzession/">742.12</a> Konzession (1)<br>📂 <a href="742.1%20Konzession%2C%20Bau%20und%20Betrieb/742.14%20Bau%20und%20Betrieb/">742.14</a> Bau und Betrieb (5)</details> |
 | [742.21](742.21%20Verpf%C3%A4ndung%20und%20Zwangsliquidation/) | Verpfändung und Zwangsliquidation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.21%20Verpf%C3%A4ndung%20und%20Zwangsliquidation/742.211.1%20Verordnung%20%C3%BCber%20das%20Pfandbuch%20betreffend%20Eisenbahn-%20und%20Schifffahrtsunternehmen.md">742.211.1</a> Verordnung vom 11. Januar 1918 über das Pfandbuch betreffend Eisenbahn- und Schifffahrtsunternehmen</details> |
 | [742.22](742.22%20Rechnungswesen/) | Rechnungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.22%20Rechnungswesen/742.221%20Verordnung%20des%20EVED%20%C3%BCber%20das%20Rechnungswesen%20der%20konzessionierten%20Transportunternehmungen%20%28REVO%29.md">742.221</a> Verordnung des EVED vom 18. Dezember 1995 über das Rechnungswesen der konzessionierten Transportunternehmungen (REVO)</details> |
 | [742.3](742.3%20Schweizerische%20Bundesbahnen/) | Schweizerische Bundesbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="742.3%20Schweizerische%20Bundesbahnen/742.32%20Bundesgesetz%20betreffend%20die%20Ausdehnung%20des%20Netzes%20der%20Bundesbahnen%20auf%20Genfer%20Gebiet.md">742.32</a> Bundesgesetz vom 10. Juli 1912 betreffend die Ausdehnung des Netzes der Bundesbahnen auf Genfer Gebiet</details> |
