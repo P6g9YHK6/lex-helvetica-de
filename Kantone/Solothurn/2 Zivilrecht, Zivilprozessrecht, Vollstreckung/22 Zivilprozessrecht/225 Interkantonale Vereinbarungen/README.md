@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [225.41](225.41%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1971-07-01 | 1971-07-01 |
+| [225.42](225.42%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Beitritt zum Konkordat über die Schiedsgerichtsbarkeit |  | 1971-07-01 | 1971-07-01 |
 | [225.5](225.5%20Gegenrechtserkl%C3%A4rungen%20f%C3%BCr%20die%20Zulassung%20ausserkantonaler%20Anw%C3%A4lte%20in%20der%20unentgeltlichen%E2%80%A6.md) | Gegenrechtserklärungen für die Zulassung ausserkantonaler Anwälte in der unentgeltlichen Rechtspflege |  | 1948-05-14 | 1948-05-14 |
 | [225.51](225.51%20Gegenrechtserkl%C3%A4rung%20mit%20St.%20Gallen.md) | Gegenrechtserklärung mit St. Gallen |  | 1948-05-14 | 1948-05-14 |
 | [225.52](225.52%20Gegenrechtserkl%C3%A4rung%20mit%20Aargau.md) | Gegenrechtserklärung mit Aargau |  | 1951-05-01 | 1951-06-22 |
