@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [1](1%20Sozialhilfe%20und%20Krankenf%C3%BCrsorge/) | Sozialhilfe und Krankenfürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Sozialhilfe%20und%20Krankenf%C3%BCrsorge/894a%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md">894a</a> Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen</details> |
 | [2](2%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20und%20Mieterschutz/) | Verbesserung der Wohnverhältnisse und Mieterschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="2%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20und%20Mieterschutz/897m%20Dekret%20%C3%BCber%20Massnahmen%20zur%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">897m</a> Dekret über Massnahmen zur Wohnbau- und Eigentumsförderung<br>📄 <a href="2%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20und%20Mieterschutz/897n%20Dekret%20%C3%BCber%20die%20Bewilligung%20finanzieller%20Mittel%20zur%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">897n</a> Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung</details> |
