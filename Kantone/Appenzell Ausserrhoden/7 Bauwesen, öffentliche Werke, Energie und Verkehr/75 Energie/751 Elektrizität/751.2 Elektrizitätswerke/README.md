@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [751.211](751.211%20Gesetz%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Elektrizit%C3%A4tswerkes.md) | Gesetz über die Errichtung eines kantonalen Elektrizitätswerkes |  | 1913-04-27 | 1913-04-27 |
+| [751.212](751.212%20Vertrag%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Appenzell%20A.Rh.%20betreffend%20die%20Gr%C3%BCndung%20einer%E2%80%A6.md) | Vertrag zwischen den Kantonen St.Gallen und Appenzell A.Rh. betreffend die Gründung einer Gesellschaft «St. Gallisch-Appenzellische Kraftwerke AG» |  | 1914-08-29 | 1914-08-29 |
