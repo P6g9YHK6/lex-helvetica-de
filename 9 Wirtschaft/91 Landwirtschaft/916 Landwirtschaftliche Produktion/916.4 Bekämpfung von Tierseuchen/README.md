@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,4 @@
 | [916.406](916.406%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%20Abf%C3%A4llen%E2%80%A6.md) | Verordnung vom 20. November 2002 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Abfällen im Jahre 2003 |  | 2003-01-01 | 2003-01-01 ([AS 2002 4325](https://fedlex.data.admin.ch/eli/oc/2002/702)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle%20%28VETA%29.md) | Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA) | VETA | 1993-03-01 | 2003-01-01 ([AS 2002 4325](https://fedlex.data.admin.ch/eli/oc/2002/702)) |
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 1988-06-01 | 2003-07-01 ([AS 2003 1598](https://fedlex.data.admin.ch/eli/oc/2003/247)) |
-| [916.443.40](916.443.40%20Verordnung%20des%20BVET%20%281-03%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20an%20der%20Grenze%20zur%20Bek%C3%A4mpfung%E2%80%A6.md) | Verordnung des BVET (1/03) vom 23. April 2003 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest |  | 2003-04-24 | 2003-04-24 ([AS 2003 1147](https://fedlex.data.admin.ch/eli/oc/2003/198)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Veterin%C3%A4rwesen%20%28BVET-GebV%29.md) | Verordnung über Gebühren des Bundesamtes für Veterinärwesen (BVET-GebV) | BVET-GebV | 1986-01-01 | 2003-07-01 ([AS 2003 1598](https://fedlex.data.admin.ch/eli/oc/2003/247)) |
