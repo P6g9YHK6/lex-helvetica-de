@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2005-01-01 ([AS 2004 4929](https://fedlex.data.admin.ch/eli/oc/2004/745)) |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2004-01-01 ([AS 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.101.220.01](412.101.220.01%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fotofachfrau-Fotofachmann.md) | Verordnung über die berufliche Grundbildung Fotofachfrau / Fotofachmann |  | 2005-01-01 | 2005-01-01 ([AS 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
+| [412.101.220.02](412.101.220.02%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Detailhandelsassistentin-Detailhandelsassistent.md) | Verordnung über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent |  | 2005-01-01 | 2005-01-01 ([AS 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Verordnung%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Technik.md) | Verordnung vom 15. März 2001 über Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik |  | 2001-04-01 | 2001-04-01 ([AS 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
