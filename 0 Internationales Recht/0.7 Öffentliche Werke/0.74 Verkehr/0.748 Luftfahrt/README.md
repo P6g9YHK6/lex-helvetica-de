@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.748.0](0.748.0%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationale%20Zivilluftfahrt%20%281944%29.md) | Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt |  | 1947-04-04 | 1997-06-20 ([AS 2004 3999](https://fedlex.data.admin.ch/eli/oc/2004/580)) |
 | [0.748.125.194.54](0.748.125.194.54%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Koordinierung%20der%20Eins%C3%A4tze%20zur%20Suche%E2%80%A6%20%281986%29.md) | Abkommen vom 27. Oktober 1986 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Koordinierung der Einsätze zur Suche und Rettung von Luftfahrzeugen |  | 1994-07-01 | 1994-07-01 ([AS 1995 3170](https://fedlex.data.admin.ch/eli/oc/1995/3170_3170_3170)) |
 | [0.748.125.194.541](0.748.125.194.541%20Zusatzprotokoll%20zum%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Koordinierung%20der%20Eins%C3%A4tze%E2%80%A6%20%281986%29.md) | Zusatzprotokoll vom 27. Oktober 1986 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Koordinierung der Einsätze zur Suche und Rettung von Luftfahrzeugen |  | 1994-07-01 | 1994-07-01 ([AS 1995 3176](https://fedlex.data.admin.ch/eli/oc/1995/3176_3176_3176)) |
 | [0.748.125.194.542](0.748.125.194.542%20Zusatzprotokoll%20zum%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Koordinierung%20der%20Eins%C3%A4tze%E2%80%A6%20%281989%29.md) | Zusatzprotokoll vom 11. Oktober 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Koordinierung der Einsätze zur Suche und Rettung von Luftfahrzeugen |  | 1994-07-01 | 1994-07-01 ([AS 1995 3178](https://fedlex.data.admin.ch/eli/oc/1995/3178_3178_3178)) |
