@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [642.112](642.112%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke%20bei%20der%20direkten%20Bundessteuer.md) | Verordnung vom 31. Juli 1986 über die Bewertung der Grundstücke bei der direkten Bundessteuer |  | 1987-01-01 | 1987-01-01 ([AS 1986 1432](https://fedlex.data.admin.ch/eli/oc/1986/1432_1432_1432)) |
 | [642.113](642.113%20Verordnung%20%C3%BCber%20die%20Errichtung%20des%20Nachlassinventars%20f%C3%BCr%20die%20direkte%20Bundessteuer%20%28InvV%29.md) | Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) | InvV | 1995-01-01 | 1995-01-01 ([AS 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.116.1](642.116.1%20Verordnung%20%C3%BCber%20die%20Massnahmen%20zur%20rationellen%20Energieverwendung%20und%20zur%20Nutzung%20erneuerbarer%E2%80%A6.md) | Verordnung vom 24. August 1992 über die Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien |  | 1995-01-01 | 1995-01-01 ([AS 1992 1795](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.118](642.118%20Verordnung%20%C3%BCber%20Kompetenzzuweisungen%20bei%20der%20direkten%20Bundessteuer%20an%20das%20Finanzdepartement.md) | Verordnung vom 18. Dezember 1991 über Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement |  | 1995-01-01 | 1995-01-01 ([AS 1992 468](https://fedlex.data.admin.ch/eli/oc/1992/468_468_468)) |
