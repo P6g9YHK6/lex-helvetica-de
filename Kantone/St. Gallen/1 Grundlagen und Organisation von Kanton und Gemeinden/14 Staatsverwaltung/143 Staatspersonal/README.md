@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [143.71](143.71%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20Rentenbez%C3%BCger%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal |  | 1994-01-01 | 1994-01-01 |
 | [143.73](143.73%20Regierungsbeschluss%20%C3%BCber%20den%20Koordinationsabzug%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Regierungsbeschluss über den Koordinationsabzug der Versicherungskasse für das Staatspersonal |  | 2001-01-01 | 2001-01-01 |
 | [143.74](143.74%20Regierungsbeschluss%20%C3%BCber%20den%20Jahresbeitrag%20an%20die%20Risikoversicherung%20der%20Versicherungskasse%E2%80%A6.md) | Regierungsbeschluss über den Jahresbeitrag an die Risikoversicherung der Versicherungskasse für das Staatspersonal |  | 1998-01-01 | 1998-01-01 |
+| [143.75](143.75%20Regierungsbeschluss%20%C3%BCber%20die%20Verzinsung%20der%20Sparguthaben%20in%20der%20Sparversicherung%E2%80%A6.md) | Regierungsbeschluss über die Verzinsung der Sparguthaben in der Sparversicherung der Versicherungskasse für das Staatspersonal |  | 2003-01-01 | 2003-01-01 |
