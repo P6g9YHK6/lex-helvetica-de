@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [33](33%20Spitalwesen/) | Spitalwesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Spitalwesen/331%20Allgemeines/">331</a> Allgemeines (2)<br>📂 <a href="33%20Spitalwesen/333%20Patientinnen%20und%20Patienten/">333</a> Patientinnen und Patienten (2)</details> |
 | [35](35%20Heilmittel/) | Heilmittel – Betäubungsmittel – Gifte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Heilmittel/350%20Interkantonale%20Vereinbarungen/">350</a> Interkantonale Vereinbarungen (1)</details> |
 | [37](37%20Bestattungswesen/) | Bestattungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="37%20Bestattungswesen/371%20Todesf%C3%A4lle/">371</a> Todesfälle – Bestattung – Interkantonale Vereinbarungen (1)</details> |
-| [39](39%20Tierseuchen/) | Tierseuchen – Tierhaltung – Tierhandel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="39%20Tierseuchen/391%20Tierseuchenbek%C3%A4mpfung/">391</a> Tierseuchenbekämpfung – Spezielles (1)<br>📂 <a href="39%20Tierseuchen/396%20Viehhandel/">396</a> Viehhandel (2)</details> |
+| [39](39%20Tierseuchen/) | Tierseuchen – Tierhaltung – Tierhandel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="39%20Tierseuchen/391%20Tierseuchenbek%C3%A4mpfung/">391</a> Tierseuchenbekämpfung – Spezielles (1)<br>📂 <a href="39%20Tierseuchen/393%20Tierschutz/">393</a> Tierschutz – Tierhaltung (1)<br>📂 <a href="39%20Tierseuchen/396%20Viehhandel/">396</a> Viehhandel (2)</details> |
