@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [0.741.619.372](0.741.619.372%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20den%20internationalen%20Strassenverkehr%20%281970%29.md) | Abkommen vom 8. August 1970 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über den internationalen Strassenverkehr |  | 1971-09-06 | 1971-09-06 ([AS 1971 1628](https://fedlex.data.admin.ch/eli/oc/1971/1628_1628_1628)) |
 | [0.741.619.518](0.741.619.518%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Verkehrs%E2%80%A6%20%28mit%20Verhandlungsprotokoll%29.md) | Vereinbarung vom 17. Mai 1972 zwischen dem Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement und dem Ministerium für Verkehr und Energiewirtschaft des Grossherzogtums Luxemburg über die gewerbsmässige Personenbeförderung auf der Strasse (mit Verhandlungsprotokoll) |  | 1972-06-01 | 1972-06-01 ([AS 1972 2369](https://fedlex.data.admin.ch/eli/oc/1972/2369_2424_2199)) |
 | [0.741.619.636](0.741.619.636%20Vereinbarung%20mit%20der%20Regierung%20der%20Niederlande%20%C3%BCber%20den%20internationalen%20Strassenpersonenverkehr%20%281952%29.md) | Vereinbarung vom 20. Mai 1952 zwischen dem Schweizerischen Bundesrat und der Regierung der Niederlande über den internationalen Strassenpersonenverkehr |  | 1952-06-15 | 1952-06-15 ([AS 1952 583](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
+| [0.741.619.714](0.741.619.714%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281973%29.md) | Abkommen vom 12. Dezember 1973 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die internationalen Beförderungen auf der Strasse |  | 1974-04-22 | 1974-04-22 ([AS 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
