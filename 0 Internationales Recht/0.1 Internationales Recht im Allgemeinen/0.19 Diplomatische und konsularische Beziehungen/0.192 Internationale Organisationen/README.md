@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.192.0](0.192.0%20Satzungen/) | Satzungen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.192.0%20Satzungen/0.192.03%20Europarat/">0.192.03</a> Europarat (6)</details> |
-| [0.192.1](0.192.1%20Rechtliches%20Statut/) | Rechtliches Statut | <details><summary>85 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.192.1%20Rechtliches%20Statut/0.192.11%20Allgemeines/">0.192.11</a> Allgemeines (12)<br>📂 <a href="0.192.1%20Rechtliches%20Statut/0.192.12%20In%20der%20Schweiz/">0.192.12</a> In der Schweiz (73)</details> |
+| [0.192.1](0.192.1%20Rechtliches%20Statut/) | Rechtliches Statut | <details><summary>86 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.192.1%20Rechtliches%20Statut/0.192.11%20Allgemeines/">0.192.11</a> Allgemeines (12)<br>📂 <a href="0.192.1%20Rechtliches%20Statut/0.192.12%20In%20der%20Schweiz/">0.192.12</a> In der Schweiz (74)</details> |
