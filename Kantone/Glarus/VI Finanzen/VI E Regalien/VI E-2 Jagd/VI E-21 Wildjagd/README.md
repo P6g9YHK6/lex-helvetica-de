@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [VI E/211](VI%20E-211%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VI%20E-211%20Allgemeines/VI%20E-211-5%20Beschluss%20%C3%BCber%20die%20Auszahlung%20von%20Pr%C3%A4mien%20f%C3%BCr%20erlegte%20F%C3%BCchse%20und%20Steinmarder.md">VI E/211/5</a> Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder</details> |
 
 ## Erlasse
 
@@ -10,4 +16,5 @@
 |---|---|---|---|---|
 | [VI E/21/2](VI%20E-21-2%20Reglement%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20f%C3%BCr%20J%C3%A4ger%20--%20VI%20E-212-1.md) | Reglement über die Eignungsprüfung für Jäger --> VI E/212/1 |  | 1997-03-01 | 1997-03-01 |
 | [VI E/21/4](VI%20E-21-4%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildsch%C3%A4den%20--%20VI%20E-211-3%20%28Wildschadenverordnung%29.md) | Verordnung über die Verhütung und Vergütung von Wildschäden --> VI E/211/3 | Wildschadenverordnung | 1993-03-01 | 1993-03-01 |
+| [VI E/21/6](VI%20E-21-6%20Beschluss%20%C3%BCber%20die%20Auszahlung%20von%20Pr%C3%A4mien%20f%C3%BCr%20erlegte%20F%C3%BCchse%20und%20Steinmarder%20--%20VI%20E-211-5.md) | Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder --> VI E/211/5 |  | 1998-08-01 | 1998-08-01 |
 | [VI E/21/7](VI%20E-21-7%20Reglement%20%C3%BCber%20den%20Jagdlehrgang%20--%20VI%20E-212-2.md) | Reglement über den Jagdlehrgang --> VI E/212/2 |  | 1997-03-01 | 1997-03-01 |
