@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [414.2](414.2%20Beh%C3%B6rden/) | Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.2%20Beh%C3%B6rden/414.251%20Verordnung%20%C3%BCber%20die%20Pflichten%20der%20Inspektoren%20der%20Kantonsschulen.md">414.251</a> Verordnung über die Pflichten der Inspektoren der Kantonsschulen</details> |
-| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (1)</details> |
+| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (2)</details> |
 
 ## Erlasse
 
