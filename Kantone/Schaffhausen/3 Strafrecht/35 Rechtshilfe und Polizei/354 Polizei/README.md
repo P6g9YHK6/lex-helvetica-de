@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [354.211](354.211%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Stadtrat Schaffhausen über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Schaffhausen (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
+| [354.212](354.212%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Gemeinderat von Neuhausen am Rheinfall über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Neuhausen am Rheinfall (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
 | [354.310](354.310%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1976-10-25 | 1976-10-25 |
 | [354.311](354.311%20Beschluss%20des%20Regierungsrates%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Beschluss des Regierungsrates zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 2000-01-01 | 2000-01-01 |
