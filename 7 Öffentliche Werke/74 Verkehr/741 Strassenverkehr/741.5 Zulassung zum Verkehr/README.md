@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.51](741.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Personen%20und%20Fahrzeugen%E2%80%A6%20%28Verkehrszulassungsverordnung%2C%20VZV%29.md) | Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV) | VZV | 1977-01-01 | 2000-01-01 ([AS 1999 3509](https://fedlex.data.admin.ch/eli/oc/1999/495)) |
+| [741.511](741.511%20Verordnung%20%C3%BCber%20die%20Typengenehmigung%20von%20Strassenfahrzeugen%20%28TGV%29.md) | Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV) | TGV | 1995-10-01 | 2000-01-01 ([AS 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
