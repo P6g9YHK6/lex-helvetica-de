@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [160k](160k%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Meierskappel%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Meierskappel mit ihrer Einwohnergemeinde |  | 1996-05-21 | 1996-05-21 |
 | [160l](160l%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Gisikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Gisikon mit ihrer Einwohnergemeinde |  | 1997-01-21 | 1997-01-21 |
 | [160m](160m%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ebikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ebikon mit ihrer Einwohnergemeinde |  | 1997-09-16 | 1997-09-16 |
+| [160n](160n%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Dierikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Dierikon mit ihrer Einwohnergemeinde |  | 1998-03-24 | 1998-03-24 |
 | [161b](161b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Lieli%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Lieli mit ihrer Einwohnergemeinde |  | 1991-09-10 | 1991-09-10 |
 | [161c](161c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20H%C3%A4mikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Hämikon mit ihrer Einwohnergemeinde |  | 1996-11-26 | 1996-11-26 |
 | [162a](162a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Aesch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Aesch mit ihrer Einwohnergemeinde |  | 1987-09-15 | 1987-09-15 |
