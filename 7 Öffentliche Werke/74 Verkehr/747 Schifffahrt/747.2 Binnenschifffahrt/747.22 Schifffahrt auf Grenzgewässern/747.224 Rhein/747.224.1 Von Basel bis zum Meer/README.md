@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2002-04-01 ([AS 2002 366](https://fedlex.data.admin.ch/eli/oc/2002/82)) |
+| [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2002-10-01 ([AS 2002 2721](https://fedlex.data.admin.ch/eli/oc/2002/392)) |
 | [747.224.112](747.224.112%20Vorschriften%20%C3%BCber%20die%20Farbe%20und%20Lichtst%C3%A4rke%20der%20Bordlichter%20sowie%20die%20Zulassung%20von%20Signalleuchten%E2%80%A6.md) | Vorschriften vom 31. Mai 1990 über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Rheinschifffahrt |  | 1991-01-01 | 2001-10-01 ([AS 2001 449](https://fedlex.data.admin.ch/eli/oc/2001/86)) |
 | [747.224.121](747.224.121%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Patenten%20f%C3%BCr%20den%20Rhein%20%28Rheinpatentverordnung%2C%20RheinPatV%29.md) | Verordnung vom 28. November 1996 über die Erteilung von Patenten für den Rhein (Rheinpatentverordnung, RheinPatV) | RheinPatV | 1998-01-01 | 2002-10-01 ([AS 2002 370](https://fedlex.data.admin.ch/eli/oc/2002/85)) |
 | [747.224.122](747.224.122%20Lotsenordnung%20f%C3%BCr%20den%20Rhein%20zwischen%20Basel%20und%20Mannheim-Ludwigshafen.md) | Lotsenordnung vom 24. April 1968 für den Rhein zwischen Basel und Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([AS 1968 1254](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
