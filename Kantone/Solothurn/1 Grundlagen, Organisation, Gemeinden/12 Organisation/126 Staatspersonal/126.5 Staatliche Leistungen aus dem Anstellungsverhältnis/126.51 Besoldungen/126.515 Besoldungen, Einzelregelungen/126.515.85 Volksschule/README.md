@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,7 @@
 | [126.515.852.5](126.515.852.5%20Anfangsbesoldung%20von%20Lehrkr%C3%A4ften%2C%20die%20einen%20Umschulungs-%20oder%20Sonderkurs%20bestanden%20haben%E2%80%A6.md) | Anfangsbesoldung von Lehrkräften, die einen Umschulungs- oder Sonderkurs bestanden haben, und von älteren Absolventen der Lehrerbildungsanstalt |  | 1964-01-01 | 1964-01-01 |
 | [126.515.855.11](126.515.855.11%20Verteilungsschl%C3%BCssel%20f%C3%BCr%20die%20Klassifikation%20der%20Einwohnergemeinden%20zur%20Berechnung%20des%20staatlichen%E2%80%A6.md) | Verteilungsschlüssel für die Klassifikation der Einwohnergemeinden zur Berechnung des staatlichen Anteils an den Lehrerbesoldungskosten | Verteilungsschlüssel für die Lehrerbesoldungskosten | 1989-01-01 | 1989-01-01 |
 | [126.515.855.12](126.515.855.12%20Vollzugsverordnung%20zum%20Verteilungsschl%C3%BCssel%20f%C3%BCr%20die%20Lehrerbesoldungen.md) | Vollzugsverordnung zum Verteilungsschlüssel für die Lehrerbesoldungen |  | 1994-01-01 | 1994-01-01 |
+| [126.515.855.15](126.515.855.15%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Musikunterricht.md) | Verordnung über Staatsbeiträge an Musikunterricht |  | 1996-01-01 | 1996-01-01 |
+| [126.515.855.151](126.515.855.151%20Vom%20Kanton%20entrichtete%20Beitr%C3%A4ge%20f%C3%BCr%20Sch%C3%BCler%20der%20Berufs-%20und%20der%20Mittelschulen%2C%20die%20den%20freiwilligen%E2%80%A6.md) | Vom Kanton entrichtete Beiträge für Schüler der Berufs- und der Mittelschulen, die den freiwilligen Musikunterricht der Gemeinden besuchen |  | 1996-01-01 | 1996-01-01 |
+| [126.515.855.31](126.515.855.31%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Subventionsgrenze%20f%C3%BCr%20die%20Besoldungen%20der%20Kinderg%C3%A4rtnerinnen.md) | Verordnung über die Festsetzung der Subventionsgrenze für die Besoldungen der Kindergärtnerinnen |  | 1996-01-01 | 1996-01-01 |
 | [126.515.856.1](126.515.856.1%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20von%20Kursleitern%20und%20Referenten%20an%20Jungb%C3%BCrger-%20und%20Neub%C3%BCrgerkursen.md) | Verordnung über die Entschädigung von Kursleitern und Referenten an Jungbürger- und Neubürgerkursen |  | 1991-08-01 | 1991-08-01 |
