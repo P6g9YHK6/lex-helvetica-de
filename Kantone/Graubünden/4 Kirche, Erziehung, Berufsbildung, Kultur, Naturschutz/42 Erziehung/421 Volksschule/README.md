@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [421.090](421.090%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bewilligung%20und%20Subventionierung%20von%20Fortbildungsurlauben%E2%80%A6.md) | Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
