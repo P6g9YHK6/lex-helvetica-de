@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [512.2](512.2%20Dauer%20der%20Dienstpflicht/) | Dauer der Dienstpflicht. Mutationen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.2%20Dauer%20der%20Dienstpflicht/512.21%20Verordnung%20%C3%BCber%20die%20Ausbildungsdienste%20%28VAD%29.md">512.21</a> Verordnung vom 31. August 1994 über die Ausbildungsdienste (VAD)</details> |
+| [512.2](512.2%20Dauer%20der%20Dienstpflicht/) | Dauer der Dienstpflicht. Mutationen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.2%20Dauer%20der%20Dienstpflicht/512.21%20Verordnung%20%C3%BCber%20die%20Ausbildungsdienste%20%28VAD%29.md">512.21</a> Verordnung vom 31. August 1994 über die Ausbildungsdienste (VAD)<br>📄 <a href="512.2%20Dauer%20der%20Dienstpflicht/512.22%20Verordnung%20%C3%BCber%20das%20Bestehen%20der%20Ausbildungsdienste%20%28VBA%29.md">512.22</a> Verordnung vom 24. August 1994 über das Bestehen der Ausbildungsdienste (VBA)</details> |
 | [512.3](512.3%20Ausserdienstliche%20T%C3%A4tigkeit/) | Ausserdienstliche Tätigkeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="512.3%20Ausserdienstliche%20T%C3%A4tigkeit/512.30%20Verordnung%20%C3%BCber%20die%20ausserdienstliche%20Ausbildung%20in%20den%20milit%C3%A4rischen%20Gesellschaften%E2%80%A6%20%28VAAV%29.md">512.30</a> Verordnung vom 7. Dezember 1998 über die ausserdienstliche Ausbildung in den militärischen Gesellschaften und Dachverbänden (VAAV)<br>📄 <a href="512.3%20Ausserdienstliche%20T%C3%A4tigkeit/512.38%20Verordnung%20%C3%BCber%20die%20ausserdienstliche%20T%C3%A4tigkeit%20der%20Truppe%20%28VATT%29.md">512.38</a> Verordnung vom 28. Februar 1996 über die ausserdienstliche Tätigkeit der Truppe (VATT)</details> |
