@@ -1,0 +1,13 @@
+# 📂 GL VIII D/5: Familien- und Kinderzulagen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [VIII D/5/1](VIII%20D-5-1%20Gesetz%20%C3%BCber%20Kinderzulagen%20f%C3%BCr%20Arbeitnehmer.md) | Gesetz über Kinderzulagen für Arbeitnehmer |  | 2004-01-01 | 2004-01-01 |
+| [VIII D/5/2](VIII%20D-5-2%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20Kinderzulagen%20f%C3%BCr%20Arbeitnehmer%20%28VVO%20EG%20FamZG%29.md) | Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer | VVO EG FamZG | 2004-01-01 | 2004-01-01 |
+| [VIII D/5/3](VIII%20D-5-3%20Beschluss%20%C3%BCber%20die%20H%C3%B6he%20der%20Kinderzulage%20f%C3%BCr%20Arbeitnehmer.md) | Beschluss über die Höhe der Kinderzulage für Arbeitnehmer |  | 2004-01-01 | 2004-01-01 |
