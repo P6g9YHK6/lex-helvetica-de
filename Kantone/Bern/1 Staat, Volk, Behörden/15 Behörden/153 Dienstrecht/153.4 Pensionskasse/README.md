@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.411.104](153.411.104%20Teilliquidationsreglement.md) | Teilliquidationsreglement |  | 2000-01-01 | 2000-01-01 |
 | [153.411.107](153.411.107%20Reglement%20Nr.%207%2C%20Hypothekardarlehen.md) | Reglement Nr. 7, Hypothekardarlehen |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20Reglement%20Nr.%208%2C%20Einkauf.md) | Reglement Nr. 8, Einkauf |  | 1995-01-01 | 1995-01-01 |
 | [153.411.110](153.411.110%20Reglement%20Nr.%2010%2C%20Saisonniers.md) | Reglement Nr. 10, Saisonniers |  | 1994-01-01 | 1994-01-01 |
