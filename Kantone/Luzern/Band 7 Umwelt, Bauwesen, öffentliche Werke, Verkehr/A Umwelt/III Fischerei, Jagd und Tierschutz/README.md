@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [175](175%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Altb%C3%BCron%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Altbüron mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [176](176%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Entlebuch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Entlebuch mit ihrer Einwohnergemeinde |  | 1990-03-27 | 1990-03-27 |
 | [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 1994-01-01 |
+| [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 1996-03-01 |
 | [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
 | [171a](171a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfeffikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfeffikon mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
 | [171b](171b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Winikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Winikon mit ihrer Einwohnergemeinde |  | 1990-03-27 | 1990-03-27 |
