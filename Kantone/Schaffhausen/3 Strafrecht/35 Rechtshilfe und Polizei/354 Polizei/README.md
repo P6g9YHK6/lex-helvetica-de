@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [354.112](354.112%20Verordnung%20%C3%BCber%20Registraturen%20und%20elektronische%20Datenverarbeitung%20bei%20der%20Schaffhauser%20Polizei%20%28RegVO%29.md) | Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei | RegVO | 2004-04-01 | 2004-04-01 |
 | [354.113](354.113%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20und%20der%20Eidgen%C3%B6ssischen%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und der Eidgenössischen Oberzolldirektion betreffend die Zusammenarbeit zwischen der Schaffhauser Polizei und dem Grenzwachtkorps II |  | 2003-10-13 | 2003-10-13 |
 | [354.211](354.211%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Stadtrat Schaffhausen über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Schaffhausen (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
 | [354.212](354.212%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Schaffhausen und dem Gemeinderat von Neuhausen am Rheinfall über die Zusammenarbeit zwischen der Schaffhauser Polizei und der Verwaltungspolizei Neuhausen am Rheinfall (Zusammenarbeitsvereinbarung) |  | 2001-01-01 | 2001-01-01 |
