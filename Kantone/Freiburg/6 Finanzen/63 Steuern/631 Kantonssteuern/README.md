@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [631.33](631.33%20Beschluss%20%C3%BCber%20die%20Besteuerung%20der%20nichtlandwirtschaftlichen%20Liegenschaften.md) | Beschluss über die Besteuerung der nichtlandwirtschaftlichen Liegenschaften |  | 1993-01-01 | 1993-01-01 ([FR BL/AGS 1992 f 164 / d 169](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10361/pdf_file)) |
 | [631.34](631.34%20Beschluss%20%C3%BCber%20die%20Besteuerung%20der%20landwirtschaftlichen%20Liegenschaften.md) | Beschluss über die Besteuerung der landwirtschaftlichen Liegenschaften |  | 1987-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
 | [631.36](631.36%20Beschluss%20%C3%BCber%20die%20Besteuerung%20der%20Mietwerte%20von%20landwirtschaftlichen%20Wohnungen.md) | Beschluss über die Besteuerung der Mietwerte von landwirtschaftlichen Wohnungen |  | 1996-07-01 | 2001-01-01 ([FR BL/AGS 2001 f 102 / d 103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9549/pdf_file)) |
+| [631.38](631.38%20Beschluss%20%C3%BCber%20das%20Steuerinventar%20im%20Todesfall.md) | Beschluss über das Steuerinventar im Todesfall |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 104 / d 105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9551/pdf_file)) |
 | [631.411](631.411%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%20Erwerbst%C3%A4tigkeit.md) | Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2001-01-01 | 2001-01-01 |
