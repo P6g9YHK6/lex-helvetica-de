@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [451.46](451.46%20Bundesbeschluss%20betreffend%20das%20%C3%9Cbereinkommen%20zur%20Erhaltung%20der%20wandernden%20wildlebenden%20Tierarten.md) | Bundesbeschluss vom 14. Dezember 1994 betreffend das Übereinkommen zur Erhaltung der wandernden wildlebenden Tierarten |  | 1995-07-01 | 1995-07-01 ([AS 1996 2353](https://fedlex.data.admin.ch/eli/oc/1996/2353_2353_2353)) |
 | [453](453%20Artenschutzverordnung%20%28ASchV%29.md) | Artenschutzverordnung vom 19. August 1981 (ASchV) | ASchV | 1981-09-01 | 2000-04-01 ([AS 2000 312](https://fedlex.data.admin.ch/eli/oc/2000/59)) |
 | [453.1](453.1%20Kontrollverordnung%20im%20Rahmen%20des%20Artenschutz-%C3%9Cbereinkommens.md) | Kontrollverordnung vom 16. Juni 1975 im Rahmen des Artenschutz-Übereinkommens |  | 1975-07-01 | 2000-04-01 ([AS 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
+| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
