@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [762](762%20Dekret%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Kosten%20der%20Korrektion%20der%20Luthern%20und%20der%20Wigger%20mit%20ihren%E2%80%A6.md) | Dekret über einen Staatsbeitrag an die Kosten der Korrektion der Luthern und der Wigger mit ihren Zuflüssen |  | 1974-09-22 | 1974-09-22 |
 | [764](764%20Reglement%20%C3%BCber%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern%20%28Wehrreglement%29.md) | Reglement über das Öffnen und Schliessen des Reusswehres in Luzern | Wehrreglement | 1867-11-22 | 1867-11-22 |
 | [768](768%20Beschluss%20%C3%BCber%20Sicherheitsmassnahmen%20auf%20zugefrorenen%20Seen.md) | Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen |  | 1977-01-01 | 1977-01-01 |
+| [771](771%20Wassernutzungs-%20und%20Wasserversorgungsverordnung%20%28WNVV%29.md) | Wassernutzungs- und Wasserversorgungsverordnung | WNVV | 2004-04-01 | 2004-04-01 ([LU 2004-38](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1140/pdf_file)) |
 | [760a](760a%20Wasserbauverordnung%20%28WBV%29.md) | Wasserbauverordnung | WBV | 2004-04-01 | 2004-04-01 |
