@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [946.231](946.231%20Bundesgesetz%20%C3%BCber%20die%20Durchsetzung%20von%20internationalen%20Sanktionen%20%28Embargogesetz%2C%20EmbG%29.md) | Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG) | EmbG | 2003-01-01 | 2003-01-01 ([AS 2002 3673](https://fedlex.data.admin.ch/eli/oc/2002/564)) |
-| [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2003-10-21 ([AS 2003 3771](https://fedlex.data.admin.ch/eli/oc/2003/539)) |
+| [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2003-11-30 ([AS 2003 4075](https://fedlex.data.admin.ch/eli/oc/2003/602)) |
