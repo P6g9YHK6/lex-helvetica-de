@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [956.300](956.300%20Notenwechsel%20betreffend%20Erhebung%20der%20Umsatzsteuer%20auf%20den%20Bau-%20und%20Einrichtungsarbeiten%E2%80%A6.md) | Notenwechsel vom 15. Mai 1965 betreffend Erhebung der Umsatzsteuer auf den Bau- und Einrichtungsarbeiten des Flughafens Basel-Mülhausen |  | 1965-05-15 | 1965-05-15 |
 | [956.500](956.500%20Grossratsbeschluss%20betreffend%20Ausbau%20des%20Flughafens%20Basel-M%C3%BClhausen%20%5B1%5D%20%28II.%20Etappe%20des%20Erstausbaus%29.md) | Grossratsbeschluss betreffend Ausbau des Flughafens Basel-Mülhausen [1] (II. Etappe des Erstausbaus) |  | 1962-04-12 | 1962-04-12 |
 | [956.800](956.800%20Verordnung%20betreffend%20Aufhebung%20der%20Sicherheitsbeschlagnahme%20von%20Luftfahrzeugen.md) | Verordnung betreffend Aufhebung der Sicherheitsbeschlagnahme von Luftfahrzeugen |  | 1951-02-19 | 1951-02-19 |
