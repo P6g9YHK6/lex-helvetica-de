@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,9 @@
 |---|---|---|
 | [175](175%20Bezirke%20und%20Gemeinden/) | Bezirke und Gemeinden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="175%20Bezirke%20und%20Gemeinden/175.220%20Grossratsbeschluss%20%C3%BCber%20die%20Grenzbeschriebe%20der%20Bezirke%20des%20inneren%20Landesteiles%20des%20Kantons%E2%80%A6.md">175.220</a> Grossratsbeschluss über die Grenzbeschriebe der Bezirke des inneren Landesteiles des Kantons Appenzell I. Rh.<br>📄 <a href="175%20Bezirke%20und%20Gemeinden/175.240%20Grossratsbeschluss%20%C3%BCber%20Grenzbeschriebe%20der%20Kirchgemeinden%20des%20Kantons%20Appenzell%20I.%20Rh.md">175.240</a> Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh.<br>📄 <a href="175%20Bezirke%20und%20Gemeinden/175.250%20Grossratsbeschluss%20%C3%BCber%20den%20Grenzbeschrieb%20der%20Feuerschaugemeinde%20Appenzell.md">175.250</a> Grossratsbeschluss über den Grenzbeschrieb der Feuerschaugemeinde Appenzell</details> |
 | [180](180%20Kirche%20und%20Staat/) | Kirche und Staat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="180%20Kirche%20und%20Staat/180.101%20Konkordat%20%C3%BCber%20die%20Pastoration%20und%20Besteuerung%20von%20in%20Appenzell%20A.Rh.%20wohnhaften%20Katholiken.md">180.101</a> Konkordat über die Pastoration und Besteuerung von in Appenzell A.Rh. wohnhaften Katholiken<br>📄 <a href="180%20Kirche%20und%20Staat/180.301%20Konkordat%20%C3%BCber%20die%20Pastoration%20und%20Besteuerung%20der%20in%20Appenzell%20I.%20Rh.%20wohnhaften%20Angeh%C3%B6rigen%E2%80%A6.md">180.301</a> Konkordat über die Pastoration und Besteuerung der in Appenzell I. Rh. wohnhaften Angehörigen der evangelischen Konfession</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [160](160%20Standeskommissionsbeschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Preisrichter%20an%20Viehschauen.md) | Standeskommissionsbeschluss betreffend die Entschädigung der Preisrichter an Viehschauen |  | 1977-09-05 | 1977-09-05 |
