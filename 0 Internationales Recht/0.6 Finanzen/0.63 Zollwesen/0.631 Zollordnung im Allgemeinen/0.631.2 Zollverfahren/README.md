@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -43,6 +43,7 @@
 | [0.631.252.934.952.5](0.631.252.934.952.5%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%E2%80%A6%20%281975%29.md) | Notenaustausch vom 1. November 1975 zwischen der Schweiz und Frankreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen in La Cure |  | 1975-11-01 | 1975-11-01 ([AS 1976 189](https://fedlex.data.admin.ch/eli/oc/1976/189_189_189)) |
 | [0.631.252.934.953.8](0.631.252.934.953.8%20Vereinbarung%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%20Grenzabfertigungsstellen%E2%80%A6%20%281967%29.md) | Vereinbarung vom 16. Juni 1967 zwischen der Schweiz und Frankreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen im Bahnhof Delle |  | 1967-06-16 | 1967-11-09 ([AS 1967 1587](https://fedlex.data.admin.ch/eli/oc/1967/1587_1635_1629)) |
 | [0.631.252.934.953.9](0.631.252.934.953.9%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%E2%80%A6%20%281975%29.md) | Notenaustausch vom 1. November 1975 zwischen der Schweiz und Frankreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen an der Strasse Allschwil-Neuwiller |  | 1975-11-01 | 1975-11-01 ([AS 1976 194](https://fedlex.data.admin.ch/eli/oc/1976/194_194_194)) |
+| [0.631.252.934.954.1](0.631.252.934.954.1%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%E2%80%A6%20%281981%29.md) | Notenaustausch vom 23. Juni/25. September 1981 zwischen der Schweiz und Frankreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen an der  Strasse Allschwil-Hegenheim |  | 1981-09-25 | 1981-09-25 ([AS 1981 1756](https://fedlex.data.admin.ch/eli/oc/1981/1756_1756_1756)) |
 | [0.631.252.934.954.2](0.631.252.934.954.2%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%E2%80%A6%20%281973%29.md) | Notenaustausch vom 9. April 1973 zwischen der Schweiz und  Frankreich über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen am Grenzübergang Hegenheim-Croix Blanche |  | 1973-04-09 | 1973-04-09 ([AS 1973 1036](https://fedlex.data.admin.ch/eli/oc/1973/1036_1036_1034)) |
 | [0.631.252.934.96](0.631.252.934.96%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Zusammenlegung%20der%20Grenzabfertigung%20im%20Weideverkehr%E2%80%A6%20%281975%29.md) | Notenaustausch vom 1. November 1975 zwischen der Schweiz und Frankreich über die Zusammenlegung der Grenzabfertigung im Weideverkehr an der schweizerisch-französischen Grenze |  | 1975-11-01 | 1975-11-01 ([AS 1976 186](https://fedlex.data.admin.ch/eli/oc/1976/186_186_186)) |
 | [0.631.252.945.43](0.631.252.945.43%20%C3%9Cbereinkunft%20mit%20Italien%20%C3%BCber%20den%20Zolldienst%20in%20den%20internationalen%20Bahnh%C3%B6fen%20Chiasso%20und%20Luino%20%281882%29.md) | Übereinkunft vom 15. Dezember 1882 zwischen der Schweiz und Italien über den Zolldienst in den internationalen Bahnhöfen Chiasso und Luino |  | 1883-07-09 | 1925-03-18 ([AS 41 215](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
