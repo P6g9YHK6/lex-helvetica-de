@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [502.1](502.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28AGWG%29.md) | Ausführungsgesetz zum Bundesgesetz über Waffen, Waffenzubehör und Munition | AGWG | 1999-11-01 | 1999-11-01 |
 | [503.100](503.100%20Verordnung%20%C3%BCber%20die%20Aufsicht%20des%20Schiesswesens%2C%20die%20Schiessanlagen%20und%20die%20zust%C3%A4ndigen%E2%80%A6%20%28VASDS%29.md) | Verordnung über die Aufsicht des Schiesswesens, die Schiessanlagen und die zuständigen Behörden, die für die Anordnung der disziplinarischen Sanktionen zuständig sind | VASDS | 1999-01-01 | 1999-01-01 |
