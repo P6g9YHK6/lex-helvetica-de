@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [850.100](850.100%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz | 1996-01-01 | 1996-01-01 |
+| [850.110](850.110%20Dekret%20%C3%BCber%20die%20Verteilung%20der%20Sozialhilfekosten%20zwischen%20Kanton%20und%20Gemeinden.md) | Dekret über die Verteilung der Sozialhilfekosten zwischen Kanton und Gemeinden |  | 1996-01-01 | 1996-01-01 |
 | [850.300](850.300%20Beschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20den%20Verein%20f%C3%BCr%20Jugendprobleme%20und%20Suchtmittelfragen%E2%80%A6.md) | Beschluss über einen Staatsbeitrag an den Verein für Jugendprobleme und Suchtmittelfragen für den Betrieb einer Auffangstelle |  | 1985-06-01 | 1985-06-01 |
 | [857.501](857.501%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Verordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1987-01-01 | 1987-01-01 |
