@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [191.11](191.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20diplomatischen%20und%20konsularischen%20Vertretungen%20der%20Schweiz.md) | Verordnung vom 30. Januar 1985 über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz |  | 1985-04-01 | 2000-07-01 ([AS 2000 1480](https://fedlex.data.admin.ch/eli/oc/2000/230)) |
+| [191.11](191.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20diplomatischen%20und%20konsularischen%20Vertretungen%20der%20Schweiz.md) | Verordnung vom 30. Januar 1985 über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz |  | 1985-04-01 | 2001-03-01 ([AS 2001 1370](https://fedlex.data.admin.ch/eli/oc/2001/190)) |
