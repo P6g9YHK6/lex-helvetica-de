@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [143.21](143.21%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Industrie%2C%20Gewerbe%20und%20Arbeit.md) | Dienstordnung des Amtes für Industrie, Gewerbe und Arbeit |  | 1996-12-01 | 1996-12-01 |
 | [143.22](143.22%20Dienstordnung%20des%20Forstamtes%20beider%20Basel.md) | Dienstordnung des Forstamtes beider Basel |  | 1996-06-11 | 1996-06-11 |
 | [143.49](143.49%20Verordnung%20%C3%BCber%20das%20Forum%20Gesundheitsf%C3%B6rderung%20Basel-Landschaft.md) | Verordnung über das Forum Gesundheitsförderung Basel-Landschaft |  | 1990-09-01 | 1990-09-01 |
+| [143.51](143.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Volkswirtschafts-%20und%20Sanit%C3%A4tsdirektion%20im%20Gesundheitsbereich.md) | Verordnung über die Gebühren der Volkswirtschafts- und Sanitätsdirektion im Gesundheitsbereich |  | 1998-01-01 | 1998-01-01 |
 | [143.57](143.57%20Dienstordnung%20der%20Berufsschule%20f%C3%BCr%20Pflege.md) | Dienstordnung der Berufsschule für Pflege |  | 1996-05-01 | 1996-05-01 |
 | [143.61](143.61%20Dienstordnung%20des%20Kantonalen%20Laboratoriums.md) | Dienstordnung des Kantonalen Laboratoriums |  | 1989-07-01 | 1989-07-01 |
 | [143.77](143.77%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Inanspruchnahme%20des%20Fotoatlasses.md) | Verordnung über die Gebühren für die Inanspruchnahme des Fotoatlasses |  | 1992-06-01 | 1992-06-01 |
