@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (3)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (5)</details> |
+| [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (4)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (5)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/221%20Allgemeines/">221</a> Allgemeines (1)<br>📂 <a href="22%20Obligationenrecht/223%20Normalarbeitsvertr%C3%A4ge/">223</a> Normalarbeitsverträge (2)</details> |
 | [23](23%20Datenschutz%20und%20Registerharmonisierung/) | Datenschutz und Registerharmonisierung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/231.1%20Vollziehungsverordnung%20zum%20Bundesgesetz%20betreffend%20das%20Urheberrecht%20an%20Werken%20der%20Literatur%E2%80%A6.md">231.1</a> Vollziehungsverordnung zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst</details> |
 | [24](24%20Unlauterer%20Wettbewerb%20und%20Kartelle/) | Unlauterer Wettbewerb und Kartelle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="24%20Unlauterer%20Wettbewerb%20und%20Kartelle/241.1%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb.md">241.1</a> Einführungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb</details> |
