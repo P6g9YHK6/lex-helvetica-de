@@ -15,7 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2001-03-01 ([AS 2001 707](https://fedlex.data.admin.ch/eli/oc/2001/107)) |
+| [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2002-01-01 ([AS 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.221.102.1](172.221.102.1%20Beamtenordnung%20%282%29%20%28BO%202%29.md) | Beamtenordnung (2) vom 15. März 1993 (BO 2) | BO 2 | 1993-04-01 | 2001-01-01 ([AS 2000 2954](https://fedlex.data.admin.ch/eli/oc/2000/526)) |
 | [172.221.104.4](172.221.104.4%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20Personal%20bei%20friedenserhaltenden%20Aktionen%20und%20Guten%20Diensten.md) | Verordnung vom 24. April 1996 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten |  | 1996-05-01 | 2001-02-01 ([AS 2001 121](https://fedlex.data.admin.ch/eli/oc/2001/23)) |
 | [172.221.185](172.221.185%20Gesch%C3%A4ftsordnung%20der%20parit%C3%A4tischen%20Beschwerdeinstanz%20nach%20dem%20Beamtengesetz.md) | Geschäftsordnung vom 3. Februar 1997 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz |  | 1997-01-01 | 2001-01-01 ([AS 2001 123](https://fedlex.data.admin.ch/eli/oc/2001/24)) |
