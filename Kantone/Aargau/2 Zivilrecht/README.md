@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [23](23%20Vollstreckung/) | Vollstreckung – Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/230%20Interkantonale%20Vereinbarungen/">230</a> Interkantonale Vereinbarungen (1)</details> |
 | [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (2)</details> |
 | [27](27%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Verwaltungsrechtspflege/271%20Verwaltungsrechtspflege/">271</a> Verwaltungsrechtspflege (3)</details> |
+| [29](29%20Advokatur/) | Advokatur – Notariat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="29%20Advokatur/295%20Notariat/">295</a> Notariat (1)</details> |
