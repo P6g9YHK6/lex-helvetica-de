@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [122.72.22](122.72.22%20Reglement%20%C3%BCber%20das%20Verfahren%20zur%20Bewertung%20und%20Einreihung%20der%20Funktionen%20des%20Staatspersonals%20%28BEFR%29.md) | Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals | BEFR | 1992-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.72.23](122.72.23%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Anfangsgeh%C3%A4lter%20des%20Staatspersonals.md) | Beschluss über die Festsetzung der Anfangsgehälter des Staatspersonals |  | 1994-03-01 | 1994-03-01 ([FR BL/AGS 1994 f 200 / d 204](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9941/pdf_file)) |
 | [122.72.24](122.72.24%20Beschluss%20%C3%BCber%20das%20System%20zur%20Bewertung%20der%20Funktionen%20des%20Staatspersonals.md) | Beschluss über das System zur Bewertung der Funktionen des Staatspersonals |  | 1999-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.72.25](122.72.25%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20Funktionen%20in%20die%20Sondergehaltsskala.md) | Verordnung über die Einreihung der Funktionen in die Sondergehaltsskala |  | 2004-01-01 | 2004-01-01 ([FR 2003_185](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3055/pdf_file)) |
 | [122.72.52](122.72.52%20Beschluss%20%C3%BCber%20die%20R%C3%BCckforderung%20von%20Entsch%C3%A4digungen%20an%20Mitarbeiter%20des%20Staates%2C%20die%20diesen%E2%80%A6.md) | Beschluss über die Rückforderung von Entschädigungen an Mitarbeiter des Staates, die diesen in Verwaltungsräten, Stiftungsräten oder anderen Exekutivorganen von juristischen Personen des Privatrechts oder des öffentlichen Rechts vertreten |  | 2003-01-01 | 2003-01-01 |
