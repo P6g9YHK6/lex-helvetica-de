@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [632.411.3](632.411.3%20Verordnung%20%C3%BCber%20die%20Ausstellung%20von%20Ursprungsnachweisen.md) | Verordnung vom 28. Mai 1997 über die Ausstellung von Ursprungsnachweisen |  | 1997-07-01 | 2002-05-01 ([AS 2002 740](https://fedlex.data.admin.ch/eli/oc/2002/142)) |
-| [632.421.0](632.421.0%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20der%20EFTA%20und%20den%20EG%20%28Freihandelsverordnung%29.md) | Verordnung vom 18. Oktober 1989 über die Zollansätze für Waren im Verkehr mit der EFTA und den EG (Freihandelsverordnung) |  | 1990-01-01 | 2001-07-01 ([AS 2001 1577](https://fedlex.data.admin.ch/eli/oc/2001/230)) |
+| [632.421.0](632.421.0%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20der%20EFTA%20und%20der%20EG%20%28Freihandelsverordnung%29.md) | Verordnung vom 8. März 2002 über die Zollansätze für Waren im Verkehr mit der EFTA und der EG (Freihandelsverordnung) |  | 2002-06-01 | 2002-06-01 ([AS 2002 1158](https://fedlex.data.admin.ch/eli/oc/2002/192)) |
