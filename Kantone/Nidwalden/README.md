@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (1)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (1)<br>📂 <a href="1%20Staat/16%20Beh%C3%B6rden%20und%20Personal/">16</a> Behörden und Personal (1)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (2)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/26%20Rechtspflege/">26</a> Rechtspflege (1)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (1)</details> |
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (2)</details> |
 | [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
