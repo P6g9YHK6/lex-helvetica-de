@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [614.352.101](614.352.101%20Gegenrechtszusicherung%20an%20den%20Kanton%20Genf.md) | Gegenrechtszusicherung an den Kanton Genf |  | 1899-11-25 | 1899-11-25 |
+| [614.352.103](614.352.103%20Gegenrechtszusicherung%20an%20den%20Kanton%20Waadt.md) | Gegenrechtszusicherung an den Kanton Waadt |  | 1910-10-01 | 1910-10-01 |
 | [614.352.23](614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md) | Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz |  | 1903-06-19 | 1903-06-19 |
