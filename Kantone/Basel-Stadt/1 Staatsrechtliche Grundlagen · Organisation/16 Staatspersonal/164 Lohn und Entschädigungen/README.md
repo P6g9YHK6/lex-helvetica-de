@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
 | [164.560](164.560%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Kantonalen%20Lehrerseminar.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Kantonalen Lehrerseminar |  | 1974-01-01 | 1974-01-01 |
 | [164.620](164.620%20Verordnung%20betreffend%20die%20Kollegiengeldentsch%C3%A4digung%20f%C3%BCr%20ausserordentliche%20Professoren%E2%80%A6.md) | Verordnung betreffend die Kollegiengeldentschädigung für ausserordentliche Professoren, Ehrendozenten, Privatdozenten und emeritierte Dozenten ohne bezahlten Lehrauftrag |  | 1980-10-01 | 1980-10-01 |
+| [164.640](164.640%20Verordnung%20betreffend%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitwirkung%20an%20den%20kantonalen%20Pr%C3%BCfungen%E2%80%A6.md) | Verordnung betreffend die Entschädigungen für die Mitwirkung an den kantonalen Prüfungen der Universität Basel |  | 1995-07-01 | 1995-07-01 |
 | [164.680](164.680%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Institut%20f%C3%BCr%20Spezielle%20P%C3%A4dagogik%E2%80%A6%20%28ISP%29.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Institut für Spezielle Pädagogik und Psychologie (ISP) |  | 1972-12-12 | 1972-12-12 |
 | [164.700](164.700%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Turnlehrerkurs%20der%20Universit%C3%A4t%20Basel.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Turnlehrerkurs der Universität Basel |  | 1973-01-16 | 1973-01-16 |
 | [164.720](164.720%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Trainingsleiter%20am%20Hochschulsport%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung betreffend die Entschädigung für die Trainingsleiter am Hochschulsport der Universität Basel |  | 1973-01-16 | 1973-01-16 |
