@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [360](360%20Bundesgesetz%20%C3%BCber%20die%20kriminalpolizeilichen%20Zentralstellen%20des%20Bundes%20und%20gemeinsame%20Zentren%E2%80%A6%20%28ZentG%29.md) | Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG) | ZentG | 1995-03-15 | 2002-01-01 ([AS 2001 3071](https://fedlex.data.admin.ch/eli/oc/2001/459)) |
+| [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Bundeskriminalpolizei%20%28JANUS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2002 96](https://fedlex.data.admin.ch/eli/oc/2002/19)) |
 | [361.1](361.1%20Verordnung%20%C3%BCber%20das%20DNA-Profil-Informationssystem%20%28EDNA-Verordnung%29.md) | Verordnung vom 31. Mai 2000 über das DNA-Profil-Informationssystem (EDNA-Verordnung) |  | 2000-07-01 | 2002-01-01 ([AS 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
