@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/913%20Boden-%20und%20Waldverbesserung/">913</a> Boden- und Waldverbesserung (1)<br>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz/">916</a> Produktion und Absatz (7)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/913%20Boden-%20und%20Waldverbesserung/">913</a> Boden- und Waldverbesserung (1)<br>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz/">916</a> Produktion und Absatz (8)</details> |
 | [92](92%20Forstwesen%2C%20Jagd%2C%20Fischerei/) | Forstwesen, Jagd, Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen%2C%20Jagd%2C%20Fischerei/923%20Fischerei/">923</a> Fischerei (3)</details> |
 | [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/931%20Bergbau/">931</a> Bergbau (1)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/943%20Aus%C3%BCbung%20des%20Handels/">943</a> Ausübung des Handels (1)</details> |
