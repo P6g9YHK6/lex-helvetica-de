@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [837.5](837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/) | Stiftungen unter staatlicher Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/837.511%20Verordnung%20%C3%BCber%20die%20Stiftung%20All%C3%A9mandi.md">837.511</a> Verordnung über die Stiftung Allémandi</details> |
+| [837.5](837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/) | Stiftungen unter staatlicher Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/837.511%20Verordnung%20%C3%BCber%20die%20Stiftung%20All%C3%A9mandi.md">837.511</a> Verordnung über die Stiftung Allémandi<br>📄 <a href="837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/837.521%20%C3%9Cbernahme%20der%20Gibelin%27schen%20Stiftung%20in%20staatliche%20Verwaltung%20als%20Gibelin-Vigier%27scher%20Fonds%E2%80%A6.md">837.521</a> Übernahme der Gibelin&#x27;schen Stiftung in staatliche Verwaltung als Gibelin-Vigier&#x27;scher Fonds zur Ernährung und Bekleidung armer Schulkinder</details> |
