@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -21,3 +21,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [160](160%20Standeskommissionsbeschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Preisrichter%20an%20Viehschauen.md) | Standeskommissionsbeschluss betreffend die Entschädigung der Preisrichter an Viehschauen |  | 1977-09-05 | 1977-09-05 |
+| [105a](105a%20Grossratsbeschluss%20betreffend%20Genehmigung%20der%20Grenzverlegung%20zwischen%20den%20Schulgemeinden%20Appenzell%E2%80%A6.md) | Grossratsbeschluss betreffend Genehmigung der Grenzverlegung zwischen den Schulgemeinden Appenzell und Enggenhütten |  | 2002-11-18 | 2002-11-18 |
