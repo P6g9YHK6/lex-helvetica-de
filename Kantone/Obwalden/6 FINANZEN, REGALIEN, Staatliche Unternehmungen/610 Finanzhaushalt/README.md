@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [610.21](610.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Alkoholzehntels.md) | Verordnung über die Verwendung des Alkoholzehntels |  | 1895-03-23 | 1895-03-23 |
 | [610.311](610.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20Kantonsbuchhalters.md) | Ausführungsbestimmungen über den Eid des Kantonsbuchhalters |  | 1987-07-01 | 1987-07-01 |
 | [610.411](610.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20kantonalen%20Finanzkontrolleurs.md) | Ausführungsbestimmungen über den Eid des kantonalen Finanzkontrolleurs |  | 1987-08-01 | 1987-08-01 |
+| [610.511](610.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Beitr%C3%A4ge%20aus%20dem%20kantonalen%20Sport-Toto-Fonds.md) | Ausführungsbestimmungen über Beiträge aus dem kantonalen Sport-Toto-Fonds |  | 2003-01-01 | 2003-01-01 |
