@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.1](211.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2003-09-01 | 2003-09-01 |
 | [211.113](211.113%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Amtseinf%C3%BChrung%2C%20Ausbildung%20und%20Inspektion%E2%80%A6.md) | Beschluss betreffend die Entschädigung für Amtseinführung, Ausbildung und Inspektion im Zivilstandswesen |  | 1984-01-01 | 1984-01-01 |
 | [211.250](211.250%20Verordnung%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28VKES%29.md) | Verordnung über den Kindes- und Erwachsenenschutz | VKES | 2000-01-01 | 2000-01-01 |
 | [211.41](211.41%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6%20%28GABewG%29.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland | GABewG | 1991-08-01 | 1991-08-01 |
