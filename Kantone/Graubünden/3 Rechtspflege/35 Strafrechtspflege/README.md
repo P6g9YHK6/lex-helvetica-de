@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [350.035](350.035%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1996-08-06 | 1996-08-06 |
-| [350.050](350.050%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Staatsanwaltschaft%20%28OV%29.md) | Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft | OV | 1998-10-27 | 1998-10-27 |
+| [350.050](350.050%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20der%20Staatsanwaltschaft%20%28OV%29.md) | Verordnung über die Organisation und Geschäftsführung der Staatsanwaltschaft | OV | 1998-10-27 | 2000-03-27 |
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
 | [350.100](350.100%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20auf%20der%20Stelle.md) | Verordnung über die Erhebung von Ordnungsbussen auf der Stelle |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20das%20Strafregister%20und%20die%20Leumundszeugnisse.md) | Verordnung über das Strafregister und die Leumundszeugnisse |  | 1992-09-01 | 1992-09-01 |
