@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [752.524](752.524%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20von%20Gebieten%20des%20Bezirks%20Oberegg%20an%20die%20Kanalisation%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss von Gebieten des Bezirks Oberegg an die Kanalisation und die Abwasserreinigungsanlage Altstätten |  | 1982-01-05 | 1982-01-05 |
 | [752.525](752.525%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20der%20Gemeinden%20Fl%C3%A4sch%2C%20Jenins%20und%20Maienfeld%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss der Gemeinden Fläsch, Jenins und Maienfeld an die Abwasserreinigungsanlage Bad Ragaz |  | 1985-04-01 | 1985-04-01 |
 | [752.526](752.526%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Anschluss%20des%20Gebietes%20Jonenwatt%20der%20Einwohnergemeinde%20Teufen%E2%80%A6.md) | Interkantonale Vereinbarung über den Anschluss des Gebietes Jonenwatt der Einwohnergemeinde Teufen an die Kanalisation und die Abwasserreinigungsanlage der politischen Gemeinde St.Gallen |  | 1986-02-11 | 1986-02-11 |
+| [752.528](752.528%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Gruppenwasserversorgung%20BHW.md) | Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW |  | 1993-11-30 | 1993-11-30 |
