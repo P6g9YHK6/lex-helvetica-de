@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
 | [215.532.3](215.532.3%20Reglement%20betreffend%20den%20%C3%9Cbertritt%20aus%20der%20Seminarabteilung%20Talhof%20in%20die%20kantonalen%E2%80%A6.md) | Reglement betreffend den Übertritt aus der Seminarabteilung Talhof in die kantonalen Lehrerseminarien |  | 1978-02-15 | 1978-02-15 |
