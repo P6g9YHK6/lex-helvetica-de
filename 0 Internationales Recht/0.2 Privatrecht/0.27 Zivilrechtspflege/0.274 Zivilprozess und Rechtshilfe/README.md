@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.274.181.721](0.274.181.721%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20den%20direkten%20gerichtlichen%20Verkehr%20%281900%29.md) | Erklärung vom 29. November 1900 zwischen der Schweiz und Belgien betreffend den direkten gerichtlichen Verkehr |  | 1900-11-29 | 1900-11-29 ([AS 18 295](https://fedlex.data.admin.ch/eli/oc/18/295_271_289)) |
 | [0.274.181.722](0.274.181.722%20%C3%9Cbereinkunft%20mit%20Belgien%20betreffend%20die%20gegenseitige%20Bewilligung%20des%20Armenrechts%E2%80%A6%20%281886%29.md) | Übereinkunft vom 9. September 1886 zwischen der Schweiz und Belgien betreffend die gegenseitige Bewilligung des Armenrechts im Prozessverfahren |  | 1886-12-30 | 1886-12-30 ([AS 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.721](0.274.183.721%20%C3%9Cbereinkunft%20mit%20Griechenland%20%C3%BCber%20die%20Regelung%20der%20Rechtshilfe%20in%20Zivil-%20und%20Handelssachen%20%281934%29.md) | Übereinkunft vom 30. März 1934 zwischen der Schweiz und Griechenland über die Regelung der Rechtshilfe in Zivil- und Handelssachen |  | 1938-01-27 | 1938-01-27 ([AS 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
+| [0.274.185.671](0.274.185.671%20Notenaustausch%20mit%20Monaco%20%C3%BCber%20die%20Regelung%20der%20Fragen%20bez%C3%BCglich%20der%20Notifikation%20gerichtlicher%E2%80%A6%20%281961%29.md) | Notenaustausch vom 24. August/28. September 1961 zwischen der Schweiz und Monaco über die Regelung der Fragen bezüglich der Notifikation gerichtlicher und aussergerichtlicher Urkunden in Zivil- und Handelssachen |  | 1961-09-28 | 1961-09-28 ([AS 1993 3108](https://fedlex.data.admin.ch/eli/oc/1993/3108_3108_3108)) |
 | [0.274.186.231](0.274.186.231%20Briefwechsel%20mit%20Pakistan%20%C3%BCber%20die%20Rechtshilfe%20in%20Zivilsachen%20%281960%29.md) | Briefwechsel vom 12. Mai/7. Juli 1960 zwischen der Schweiz und Pakistan über die Rechtshilfe in Zivilsachen |  | 1959-09-01 | 1959-09-01 ([AS 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
 | [0.274.186.491](0.274.186.491%20Notenaustausch%20mit%20Polen%20%C3%BCber%20die%20Anwendung%20der%20Haager%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281928%29.md) | Notenaustausch vom 15. März/18. August 1928 zwischen der Schweiz und Polen über die Anwendung der Haager Übereinkunft betreffend Zivilprozessrecht |  | 1928-08-18 | 1928-08-18 ([AS 44 726](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
 | [0.274.187.631](0.274.187.631%20Vertrag%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20den%20Rechtsverkehr%20in%20Zivil-%20und%20Handelssachen%20%281933%29.md) | Vertrag vom 1. Juni 1933 zwischen der Schweiz und der Türkei über den Rechtsverkehr in Zivil- und Handelssachen |  | 1935-06-08 | 1935-06-08 ([AS 51 305](https://fedlex.data.admin.ch/eli/oc/51/305_315_470)) |
