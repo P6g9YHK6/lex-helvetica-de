@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Grundlagen/) | Grundlagen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Kantonsverfassung/">111</a> Kantonsverfassung (1)<br>📂 <a href="11%20Grundlagen/112%20Kantonsgebiet/">112</a> Kantonsgebiet (2)<br>📂 <a href="11%20Grundlagen/113%20Kantonswappen/">113</a> Kantonswappen (1)</details> |
+| [11](11%20Grundlagen/) | Grundlagen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Kantonsverfassung/">111</a> Kantonsverfassung (2)<br>📂 <a href="11%20Grundlagen/112%20Kantonsgebiet/">112</a> Kantonsgebiet (2)<br>📂 <a href="11%20Grundlagen/113%20Kantonswappen/">113</a> Kantonswappen (1)</details> |
 | [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/) | Bürgerrecht, Niederlassung und Aufenthalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (1)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/122%20Niederlassung%20und%20Aufenthalt/">122</a> Niederlassung und Aufenthalt (1)</details> |
 | [13](13%20Politische%20Rechte/) | Politische Rechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Politische%20Rechte/132%20Kantonale%20Wahlen%20und%20Abstimmungen/">132</a> Kantonale Wahlen und Abstimmungen (2)</details> |
 | [14](14%20Ver%C3%B6ffentlichung%20der%20Erlasse/) | Veröffentlichung der Erlasse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="14%20Ver%C3%B6ffentlichung%20der%20Erlasse/141.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Feststellung%20der%20negativen%20Rechtskraft%20der%20Nidwaldner%E2%80%A6.md">141.111</a> Regierungsratsbeschluss über die Feststellung der negativen Rechtskraft der Nidwaldner Gesetzessammlung</details> |
