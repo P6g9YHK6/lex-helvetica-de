@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [511.511](511.511%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 1980-06-10 | 1980-06-10 |
 | [511.512](511.512%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29%3B%20Ratifikation%20durch%20die%20Kantone.md) | Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL); Ratifikation durch die Kantone |  | 1981-05-28 | 1981-05-28 |
+| [511.513](511.513%20Verwaltungsvereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Verwaltungsvereinbarung zwischen dem Kanton Solothurn und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung |  | 2001-12-14 | 2001-12-14 |
 | [511.531](511.531%20Interkantonale%20%C3%9Cbereinkunft%20zur%20Verst%C3%A4rkung%20der%20polizeilichen%20Sicherheitsmassnahmen.md) | Interkantonale Übereinkunft zur Verstärkung der polizeilichen Sicherheitsmassnahmen |  | 1969-10-22 | 1969-10-22 |
 | [511.532](511.532%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20%C2%ABInterkantonale%20Mobile%20Polizei%C2%BB.md) | Beitritt zum Konkordat über die «Interkantonale Mobile Polizei» |  | 1969-10-22 | 1969-10-22 |
 | [511.541](511.541%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
