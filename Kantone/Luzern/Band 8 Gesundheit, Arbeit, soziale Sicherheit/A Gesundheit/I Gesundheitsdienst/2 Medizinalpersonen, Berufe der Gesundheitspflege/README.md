@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [805](805%20Verordnung%20%C3%BCber%20die%20Medizinalpersonen%20%28MbV%29.md) | Verordnung über die Medizinalpersonen | MbV | 1995-07-01 | 1995-07-01 |
+| [806](806%20Verordnung%20%C3%BCber%20die%20Berufe%20der%20Gesundheitspflege%20%28GbV%29.md) | Verordnung über die Berufe der Gesundheitspflege | GbV | 2005-01-01 | 2005-01-01 |
