@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
 | [153.180](153.180%20Beschluss%20des%20Regierungsrates%20betreffend%20Neuordnung%20des%20Verwaltungs-%20und%20Rekursverfahrens.md) | Beschluss des Regierungsrates betreffend Neuordnung des Verwaltungs- und Rekursverfahrens |  | 1977-07-01 | 1977-07-01 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
+| [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 1998-11-01 |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.810](153.810%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Verordnung zum Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.840](153.840%20Verordnung%20betreffend%20die%20Beglaubigungsgeb%C3%BChren%20der%20Staatskanzlei.md) | Verordnung betreffend die Beglaubigungsgebühren der Staatskanzlei |  | 1996-01-01 | 1996-01-01 |
