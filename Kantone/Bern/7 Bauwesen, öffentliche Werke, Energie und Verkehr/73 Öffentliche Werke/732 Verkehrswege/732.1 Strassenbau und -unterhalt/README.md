@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [732.120.1](732.120.1%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Ausgabenbefugnis%20f%C3%BCr%20die%20Projektierung%20von%20Strassenbauten.md) | Verordnung über die Delegation der Ausgabenbefugnis für die Projektierung von Strassenbauten |  | 1996-01-01 | 1996-01-01 |
 | [732.123.31](732.123.31%20Verordnung%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md) | Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte |  | 1993-01-01 | 1993-01-01 |
 | [732.123.44](732.123.44%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Grundeigent%C3%BCmer%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsdekret-GBD%29.md) | Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen | Grundeigentümerbeitragsdekret / GBD | 1992-12-15 | 1992-12-15 |
