@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -55,6 +55,7 @@
 | [331.549](331.549%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe in der Klinik Valens |  | 2003-01-01 | 2003-01-01 |
 | [331.550](331.550%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe in der Reha-Klinik Walenstadtberg |  | 2003-01-01 | 2003-01-01 |
 | [331.551](331.551%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20der%20Stiftung%20Ostschweizer%20Kinderspital%20und%20sant%C3%A9suisse%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen der Stiftung Ostschweizer Kinderspital und santésuisse betreffend stationäre Behandlungen am Kinderschutzzentrum St.Gallen |  | 2003-01-01 | 2003-01-01 |
+| [331.552](331.552%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Gesundheitsdepartement%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse – Die Schweizer Krankenversicherer betreffend stationäre Behandlungen in der allgemeinen Abteilung der Geriatrischen Klinik des Bürgerspitals St.Gallen |  | 2005-01-01 | 2005-01-01 |
 | [331.553](331.553%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Gesundheitsdepartement%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse - Die Schweizer Krankenversicherer betreffend Taxpunktwerte für paramedizinische Leistungen und Medikamentenabgabe an der Geriatrischen Klinik des Bürgerspitals St.Gallen |  | 2003-07-01 | 2003-07-01 |
 | [331.554](331.554%20Regierungsbeschluss%20%C3%BCber%20den%20Vertrag%20zwischen%20dem%20Gesundheitsdepartement%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss über den Vertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse – Die Schweizer Krankenversicherer betreffend ambulante Behandlungen in den Tageskliniken der Psychiatrischen Dienste des Kantons St.Gallen |  | 2003-07-01 | 2003-07-01 |
 | [331.555](331.555%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Gesundheitsdepartement%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse - Die Schweizer Krankenversicherer betreffend Taxpunktwerte für paramedizinische Leistungen und Medikamentenabgabe an den Psychiatrischen Dienst |  | 2003-07-01 | 2003-07-01 |
