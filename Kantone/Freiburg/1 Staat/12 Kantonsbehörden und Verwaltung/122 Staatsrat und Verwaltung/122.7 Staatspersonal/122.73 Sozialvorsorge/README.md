@@ -2,10 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 1994-01-01 |
+| [122.73.13](122.73.13%20Beschluss%20%C3%BCber%20die%20Arbeitsweise%20des%20Vorstands%20der%20Pensionskasse%20des%20Staatspersonals.md) | Beschluss über die Arbeitsweise des Vorstands der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
+| [122.73.14](122.73.14%20Beschluss%20%C3%BCber%20die%20Rundungsmethoden%20bei%20der%20Berechnung%20der%20Beitr%C3%A4ge%20und%20Leistungen%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Rundungsmethoden bei der Berechnung der Beiträge und Leistungen der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
+| [122.73.23](122.73.23%20Beschluss%20%C3%BCber%20die%20Berechnung%20des%20Einkaufs%20und%20dessen%20Amortisation%20bei%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Berechnung des Einkaufs und dessen Amortisation bei der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
+| [122.73.24](122.73.24%20Beschluss%20%C3%BCber%20die%20Berechnung%20der%20Summe%20der%20koordinierten%20L%C3%B6hne%20f%C3%BCr%20die%20Versicherten%E2%80%A6.md) | Beschluss über die Berechnung der Summe der koordinierten Löhne für die Versicherten der Pensions-Vorsorgeregelung der Pensionskasse des Staatspersonals auf den 31. Dezember 1993 |  | 1994-01-01 | 1994-01-01 |
+| [122.73.25](122.73.25%20Beschluss%20%C3%BCber%20die%20Amortisationskoeffizienten%20des%20AHV-Vorschusses%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Amortisationskoeffizienten des AHV-Vorschusses der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
