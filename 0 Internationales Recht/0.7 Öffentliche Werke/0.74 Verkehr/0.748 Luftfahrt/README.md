@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 118](https://img.shields.io/badge/Erlasse-118-A3261F)
+![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
 
 ## Erlasse
 
@@ -114,6 +114,7 @@
 | [0.748.131.934.922.1](0.748.131.934.922.1%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281982%29.md) | Notenaustausch vom 12. August 1982 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1982-08-12 | 1982-08-12 ([AS 1982 1649](https://fedlex.data.admin.ch/eli/oc/1982/1649_1649_1649)) |
 | [0.748.131.934.922.2](0.748.131.934.922.2%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281985%29.md) | Notenaustausch vom 16. Januar 1985 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1985-01-16 | 1985-01-16 ([AS 1985 246](https://fedlex.data.admin.ch/eli/oc/1985/246_246_246)) |
 | [0.748.131.934.923](0.748.131.934.923%20Notenwechsel%20betreffend%20Erhebung%20der%20Umsatzsteuer%20auf%20den%20Bau-%20und%20Einrichtungsarbeiten%E2%80%A6%20%281965%29.md) | Notenwechsel vom 15. Mai 1965 betreffend Erhebung der Umsatzsteuer auf den Bau- und Einrichtungsarbeiten des Flughafens Basel-Mülhausen |  | 1965-05-15 | 1965-05-15 ([AS 1965 779](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
+| [0.748.131.934.923.1](0.748.131.934.923.1%20Notenaustausch%20mit%20Frankreich%20betreffend%20Erhebung%20der%20Mehrwertsteuer%20im%20Flughafen%E2%80%A6%20%282003%29.md) | Notenaustausch vom 6./16. Mai 2003 zwischen der Schweiz und Frankreich betreffend Erhebung der Mehrwertsteuer im Flughafen Basel-Mülhausen |  | 2003-05-16 | 2003-05-16 ([AS 2003 3825](https://fedlex.data.admin.ch/eli/oc/2003/555)) |
 | [0.748.131.945.4](0.748.131.945.4%20Abkommen%20zwischen%20dem%20Bundesrat%20der%20Schweizerischen%20Eidgenossenschaft%20und%20der%20Regierung%E2%80%A6%20%281985%29.md) | Abkommen vom 11. November 1985 zwischen dem Bundesrat der Schweizerischen Eidgenossenschaft und der Regierung der Italienischen Republik über die Instrumentenflugverfahren für Anflüge zum und Abflüge vom Flugplatz Lugano-Agno |  | 1985-11-11 | 1985-11-11 ([AS 1986 484](https://fedlex.data.admin.ch/eli/oc/1986/484_484_484)) |
 | [0.748.132.62](0.748.132.62%20Abkommen%20%C3%BCber%20die%20gemeinsame%20Finanzierung%20gewisser%20Dienste%20der%20Flugsicherung%20in%20Gr%C3%B6nland%20%281956%29.md) | Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Grönland (mit Anhängen) |  | 1958-06-06 | 1989-11-17 ([AS 2005 2065](https://fedlex.data.admin.ch/eli/oc/2005/333)) |
 | [0.748.132.63](0.748.132.63%20Abkommen%20%C3%BCber%20die%20gemeinsame%20Finanzierung%20gewisser%20Dienste%20der%20Flugsicherung%20in%20Island%20%281956%29.md) | Abkommen vom 25. September 1956 über die gemeinsame Finanzierung gewisser Dienste der Flugsicherung in Island (mit Anhängen) |  | 1958-06-06 | 1989-11-17 ([AS 2005 2075](https://fedlex.data.admin.ch/eli/oc/2005/334)) |
