@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/913%20Produktionsgrundlage/">913</a> Produktionsgrundlage – Grund und Boden (2)<br>📂 <a href="91%20Landwirtschaft/915%20Pflanzenbau/">915</a> Pflanzenbau (1)<br>📂 <a href="91%20Landwirtschaft/917%20Viehwirtschaft/">917</a> Viehwirtschaft (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/913%20Produktionsgrundlage/">913</a> Produktionsgrundlage – Grund und Boden (4)<br>📂 <a href="91%20Landwirtschaft/915%20Pflanzenbau/">915</a> Pflanzenbau (1)<br>📂 <a href="91%20Landwirtschaft/917%20Viehwirtschaft/">917</a> Viehwirtschaft (1)</details> |
 | [93](93%20Wald/) | Wald – Jagd – Fischerei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Wald/933%20Jagd/">933</a> Jagd (1)<br>📂 <a href="93%20Wald/935%20Fischerei/">935</a> Fischerei (3)</details> |
 | [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (1)</details> |
 | [96](96%20Industrie/) | Industrie – Handel – Dienstleistungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Industrie/961%20Allgemeines/">961</a> Allgemeines (2)</details> |
