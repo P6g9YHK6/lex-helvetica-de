@@ -3,7 +3,7 @@ canton: "LU"
 nr: "802"
 title: "Verordnung über die Gesundheitsbehörden der Gemeinden"
 link: "https://www.lexfind.ch/fe/de/tol/11182"
-version_date: "1993-07-01"
+version_date: "2004-04-01"
 type: "Verordnung"
 in_force_since: "1993-07-01"
 source_format: "pdf"
@@ -11,13 +11,11 @@ source_format: "pdf"
 
 # Verordnung über die Gesundheitsbehörden der Gemeinden
 
-\* vom 25. Juni 1993
+vom 25. Juni 1993<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 13 Absatz 3 des Gesetzes über das Gesundheitswesen vom 29. Juni 1981 ,
-
-<sup>1</sup>
+gestützt auf § 13 Absatz 3 des Gesetzes über das Gesundheitswesen vom 29. Juni 1981 <sup>1</sup>   ,
 
 auf Antrag des Gesundheitsdepartementes,
 
@@ -27,11 +25,7 @@ I. Organisation
 
 ## § 1 Gesundheitsbehörde der Gemeinde <a id="art-1"></a>
 
-Gesundheitsbehörde der Gemeinde ist gemäss § 13 Absatz 1 des Gesundheitsgesetzes  der Gemeinderat oder, wo eine solche
-
-<sup>2</sup>
-
-besteht, die Ortsgesundheitskommission.
+Gesundheitsbehörde der Gemeinde ist gemäss § 13 Absatz 1 des Gesundheitsgesetzes <sup>2</sup>    der Gemeinderat oder, wo eine solche besteht, die Ortsgesundheitskommission.
 
 ## § 2 Zusammensetzung der Ortsgesundheitskommission <a id="art-2"></a>
 
@@ -55,7 +49,7 @@ II. Aufgaben und Befugnisse der Gesundheitsbehörde
 
 <sup>1</sup> Die Gesundheitsbehörde der Gemeinde überwacht die Wohnhygiene.
 
-Besteht begründeter Verdacht, dass eine Wohnung den hygienischen Anforderungen nicht genügt, hat die Gesundheitsbehörde der Gemeinde das Recht, diese zu inspizieren. Eigentümer und Eigentümerinnen, Mieter und Mieterinnen, Pächter und Pächterinnen sowie Verwalter und Verwalterinnen haben ihr Zutritt zu gewähren und auf Verlangen wahrheitsgetreue Auskunft zu erteilen.
+<sup>2</sup> Besteht begründeter Verdacht, dass eine Wohnung den hygienischen Anforderungen nicht genügt, hat die Gesundheitsbehörde der Gemeinde das Recht, diese zu inspizieren. Eigentümer und Eigentümerinnen, Mieter und Mieterinnen, Pächter und Pächterinnen sowie Verwalter und Verwalterinnen haben ihr Zutritt zu gewähren und auf Verlangen wahrheitsgetreue Auskunft zu erteilen.
 
 <sup>3</sup> Werden Missstände bekannt, sucht die Gesundheitsbehörde der Gemeinde durch Aufklärung und Mahnung darauf hinzuwirken, dass die gesundheitsgefährdenden Einflüsse möglichst rasch und gründlich beseitigt und die erforderlichen Verbesserungen vorgenommen werden. Gegebenenfalls beantragt sie bei der zuständigen Stelle, die geeigneten Massnahmen zu treffen, soweit sie nicht selber zuständig ist (persönliche Sozialhilfe, baupolizeiliche Massnahmen, fürsorgerische Freiheitsentziehung, Bevormundung usw.).
 
@@ -63,7 +57,7 @@ Besteht begründeter Verdacht, dass eine Wohnung den hygienischen Anforderungen 
 
 <sup>1</sup> Die Gesundheitsbehörde der Gemeinde überwacht die Umwelthygiene.
 
-<sup>2</sup> Treten Missstände auf, sucht die Gesundheitsbehörde der Gemeinde durch Aufklärung und Mahnung darauf hinzuwirken, dass die gesundheitsgefährdenden Einflüsse möglichst rasch und gründlich beseitigt und die erforderlichen Verbesserungen vorgenommen werden. Nötigenfalls ordnet sie die erforderlichen Massnahmen an. Ist sie nicht selber zuständig, beantragt sie bei der zuständigen Stelle (Umweltschutzstelle, kantonales Amt für Umweltschutz usw.), die geeigneten Massnahmen zu treffen.
+<sup>2</sup> Treten Missstände auf, sucht die Gesundheitsbehörde der Gemeinde durch Aufklärung und Mahnung darauf hinzuwirken, dass die gesundheitsgefährdenden Einflüsse möglichst rasch und gründlich beseitigt und die erforderlichen Verbesserungen vorgenommen werden. Nötigenfalls ordnet sie die erforderlichen Massnahmen an. Ist sie nicht selber zuständig, beantragt sie bei der zuständigen Stelle (Umweltschutzstelle, Dienststelle Umwelt und Energie <sup>3</sup>    usw.), die geeigneten Massnahmen zu treffen.
 
 ## § 7 Gesundheitserziehung und -förderung <a id="art-7"></a>
 
@@ -71,8 +65,26 @@ Die Gesundheitsbehörde der Gemeinde befasst sich mit der Gesundheitserziehung, 
 
 III. Schlussbestimmungen
 
-§ 8 Aufhebung eines Erlasses
+## § 8 Aufhebung eines Erlasses <a id="art-8"></a>
 
-Die Verordnung betreffend die Rechte und Pflichten der Ortsgesundheitskommissionen vom 22. Januar 1930 wird aufgehoben.
+Die Verordnung betreffend die Rechte und Pflichten der Ortsgesundheitskommissionen vom 22. Januar 1930
 
-<sup>3</sup> § 9 Inkrafttreten Die Verordnung tritt am 1. Juli 1993 in Kraft. Sie ist zu veröffentlichen. Luzern, 25. Juni 1993 Im Namen des Regierungsrates Der Schultheiss: Huber Der Staatsschreiber: Baumeler
+<sup>4</sup> wird aufgehoben.
+
+## § 9 Inkrafttreten <a id="art-9"></a>
+
+Die Verordnung tritt am 1. Juli 1993 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 25. Juni 1993 Im Namen des Regierungsrates
+
+Der Schultheiss: Huber
+
+Der Staatsschreiber: Baumeler * G 1993 266
+
+1 SRL Nr. 800
+
+2 SRL Nr. 800
+
+3 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde die Bezeichnung «kantonales Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+4 V X 473 (SRL Nr. 802)
