@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Meldewesen. Niederlassung. Aufenthalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [15](15%20Gleichstellung%20Mann%20und%20Frau/) | Gleichstellung Mann und Frau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="15%20Gleichstellung%20Mann%20und%20Frau/151%20Einf%C3%BChrungsgesetz%20zum%20Gleichstellungsgesetz.md">151</a> Einführungsgesetz zum Gleichstellungsgesetz</details> |
 | [17](17%20Beh%C3%B6rden%20und%20Verwaltung/) | Behörden und Verwaltung | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/170%20Allgemeine%20Bestimmungen/">170</a> Allgemeine Bestimmungen (3)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/171%20Kantonsrat/">171</a> Kantonsrat (3)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/172%20Regierungsrat%20und%20kantonale%20Verwaltung/">172</a> Regierungsrat und kantonale Verwaltung (8)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/173%20Bezirksverwaltung/">173</a> Bezirksverwaltung (4)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/175%20Verwaltungsrechtspflege/">175</a> Verwaltungsrechtspflege (4)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/176%20Kantonaler%20Ombudsmann/">176</a> Kantonaler Ombudsmann (1)<br>📂 <a href="17%20Beh%C3%B6rden%20und%20Verwaltung/177%20Staatspersonal/">177</a> Staatspersonal (6)</details> |
-| [18](18%20Kirche%20und%20Staat/) | Kirche und Staat. Religionsgemeinschaften | <details><summary>41 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Kirche%20und%20Staat/181%20Evangelisch-reformierte%20Landeskirche/">181</a> Evangelisch-reformierte Landeskirche (33)<br>📂 <a href="18%20Kirche%20und%20Staat/182%20R%C3%B6misch-katholische%20K%C3%B6rperschaft/">182</a> Römisch-katholische Körperschaft (7)<br>📄 <a href="18%20Kirche%20und%20Staat/180.7%20Kirchliches%20Datenschutz-Reglement.md">180.7</a> Kirchliches Datenschutz-Reglement</details> |
+| [18](18%20Kirche%20und%20Staat/) | Kirche und Staat. Religionsgemeinschaften | <details><summary>42 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Kirche%20und%20Staat/181%20Evangelisch-reformierte%20Landeskirche/">181</a> Evangelisch-reformierte Landeskirche (34)<br>📂 <a href="18%20Kirche%20und%20Staat/182%20R%C3%B6misch-katholische%20K%C3%B6rperschaft/">182</a> Römisch-katholische Körperschaft (7)<br>📄 <a href="18%20Kirche%20und%20Staat/180.7%20Kirchliches%20Datenschutz-Reglement.md">180.7</a> Kirchliches Datenschutz-Reglement</details> |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [412.121.6](412.121.6%20Reglement%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Kursen%20in%20heimatkundlicher%20Sprache%20und%20Kultur%20%28HSK%29.md) | Reglement über die Durchführung von Kursen in heimatkundlicher Sprache und Kultur (HSK) |  | 1992-06-11 | 1992-06-11 |
 | [412.121.7](412.121.7%20Reglement%20betreffend%20die%20Dispensation%20aus%20religi%C3%B6sen%20Gr%C3%BCnden.md) | Reglement betreffend die Dispensation aus religiösen Gründen |  | 1991-10-29 | 1991-10-29 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
+| [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2004-01-01 |
 | [412.14](412.14%20Lehrmittelverordnung%20f%C3%BCr%20die%20Volksschule.md) | Lehrmittelverordnung für die Volksschule |  | 2003-08-18 | 2003-08-18 |
 | [412.141](412.141%20Verordnung%20%C3%BCber%20den%20Lehrmittelverlag.md) | Verordnung über den Lehrmittelverlag |  | 1998-09-01 | 1998-09-01 |
