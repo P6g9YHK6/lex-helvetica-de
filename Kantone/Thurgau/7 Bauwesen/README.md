@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [70](70%20Raumplanung/) | Raumplanung. Bauwesen. Feuerschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung/708%20Feuerschutz/">708</a> Feuerschutz. Feuerpolizei (5)</details> |
-| [72](72%20Werke/) | Werke | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Werke/720%20Allgemein/">720</a> Allgemein. Submission (1)<br>📂 <a href="72%20Werke/721%20Wasserwirtschaft/">721</a> Wasserwirtschaft. Wasserbau. Gewässer (4)<br>📂 <a href="72%20Werke/725%20Strassenwesen/">725</a> Strassenwesen (6)</details> |
+| [72](72%20Werke/) | Werke | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Werke/720%20Allgemein/">720</a> Allgemein. Submission (1)<br>📂 <a href="72%20Werke/721%20Wasserwirtschaft/">721</a> Wasserwirtschaft. Wasserbau. Gewässer (5)<br>📂 <a href="72%20Werke/725%20Strassenwesen/">725</a> Strassenwesen (6)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/734.0%20Regierungsbeschluss%20betreffend%20die%20Bezeichnung%20der%20Lokalbeh%C3%B6rden%20gem%C3%A4ss%20Artikel%2044%E2%80%A6.md">734.0</a> Regierungsbeschluss betreffend die Bezeichnung der Lokalbehörden gemäss Artikel 44 des Bundesgesetzes über die elektrischen Schwach- und Starkstromanlagen</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (3)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen (1)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (1)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/741%20Strassenverkehr/">741</a> Strassenverkehr (3)<br>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen (1)<br>📂 <a href="74%20Verkehr/746%20Rohrleitungsanlagen/">746</a> Rohrleitungsanlagen (1)<br>📂 <a href="74%20Verkehr/747%20Schiffahrt/">747</a> Schiffahrt (1)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
