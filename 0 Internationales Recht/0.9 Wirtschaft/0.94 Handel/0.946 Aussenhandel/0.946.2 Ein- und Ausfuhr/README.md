@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [0.946.297.725](0.946.297.725%20Handels%C3%BCbereinkunft%20mit%20Estland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 14. Oktober 1925 zwischen der Schweiz und Estland (mit Schlussprotokoll) |  | 1926-05-31 | 1926-05-31 ([AS 42 256](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Handelsabkommen%20mit%20der%20Orientalischen%20Republik%20Uruguay%20%28mit%20Zusatzprotokoll%29.md) | Handelsabkommen vom 4. März 1938 zwischen der Schweiz und der Orientalischen Republik Uruguay (mit Zusatzprotokoll) |  | 1941-10-21 | 1941-10-21 ([AS 57 1135](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
+| [0.946.298.181](0.946.298.181%20Handelsvertrag%20mit%20der%20f%C3%B6derativen%20Volksrepublik%20Jugoslawien%20%281948%29.md) | Handelsvertrag vom 27. September 1948 zwischen der Schweizerischen Eidgenossenschaft und der föderativen Volksrepublik Jugoslawien |  | 1948-10-01 | 1948-10-01 ([AS 1948 998](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
