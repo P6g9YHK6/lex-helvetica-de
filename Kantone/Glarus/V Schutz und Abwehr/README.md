@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [V A](V%20A%20Polizei/) | Polizei | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20A%20Polizei/V%20A-1%20Grundlagen/">V A/1</a> Grundlagen (9)<br>📂 <a href="V%20A%20Polizei/V%20A-2%20Polizeivorsteher/">V A/2</a> Polizeivorsteher (1)</details> |
 | [V D](V%20D%20Sachversicherungen/) | Sachversicherungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20D%20Sachversicherungen/V%20D-1%20Versicherung%20im%20Monopol%20und%20Wettbewerb/">V D/1</a> Versicherung im Monopol und Wettbewerb (2)</details> |
-| [V E](V%20E%20Milit%C3%A4rwesen/) | Militärwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20E%20Milit%C3%A4rwesen/V%20E-2%20Verordnung%20%C3%BCber%20das%20Milit%C3%A4rwesen%20und%20die%20weiteren%20Aufgaben%E2%80%A6%20%28Milit%C3%A4rverordnung%2C%20MV%29.md">V E/2</a> Verordnung über das Militärwesen und die weiteren Aufgaben der Landesverteidigung</details> |
+| [V E](V%20E%20Milit%C3%A4rwesen/) | Militärwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20E%20Milit%C3%A4rwesen/V%20E-2%20Verordnung%20%C3%BCber%20das%20Milit%C3%A4rwesen%20und%20die%20weiteren%20Aufgaben%E2%80%A6%20%28Milit%C3%A4rverordnung%2C%20MV%29.md">V E/2</a> Verordnung über das Militärwesen und die weiteren Aufgaben der Landesverteidigung<br>📄 <a href="V%20E%20Milit%C3%A4rwesen/V%20E-3%20Reglement%20%C3%BCber%20den%20Milit%C3%A4runterst%C3%BCtzungsfonds.md">V E/3</a> Reglement über den Militärunterstützungsfonds</details> |
 | [V F](V%20F%20Zivilschutz/) | Zivilschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20F%20Zivilschutz/V%20F-1-2%20Reglement%20%C3%BCber%20Organisation%20und%20Kostentragung%20der%20gemeinsamen%20Anlagen%20und%20Einrichtungen%E2%80%A6.md">V F/1/2</a> Reglement über Organisation und Kostentragung der gemeinsamen Anlagen und Einrichtungen des Zivilschutzes<br>📄 <a href="V%20F%20Zivilschutz/V%20F-1-3%20Reglement%20%C3%BCber%20Organisation%20und%20Kostentragung%20der%20Anlagen%20und%20Einrichtungen%E2%80%A6.md">V F/1/3</a> Reglement über Organisation und Kostentragung der Anlagen und Einrichtungen des Zivilschutz-Sanitätsdienstes</details> |
 | [V H](V%20H%20Landesversorgung/) | Landesversorgung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="V%20H%20Landesversorgung/V%20H-2%20Gesetz%20%C3%BCber%20vorsorgliche%20Massnahmen%20bei%20St%C3%B6rungen%20der%20wirtschaftlichen%E2%80%A6%20%28Notrechtsgesetz%29.md">V H/2</a> Gesetz über vorsorgliche Massnahmen bei Störungen der wirtschaftlichen Landesversorgung, bei Katastrophen und kriegerischen Ereignissen</details> |
