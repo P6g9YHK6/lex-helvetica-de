@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [721](721%20Baurecht/) | Baurecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Baurecht/721.252%20Kantonsratsbeschluss%20betreffend%20Rahmenkredit%20und%20Verfahren%20f%C3%BCr%20die%20Planung%20von%20kantonalen%20Hochbauten.md">721.252</a> Kantonsratsbeschluss betreffend Rahmenkredit und Verfahren für die Planung von kantonalen Hochbauten</details> |
-| [722](722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/) | Gebäudeversicherung, Feuerschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/722.112%20Reglement%20betreffend%20Ermittlung%20der%20Versicherungswerte%20und%20die%20Schadenabsch%C3%A4tzung%20von%20Geb%C3%A4uden.md">722.112</a> Reglement betreffend Ermittlung der Versicherungswerte und die Schadenabschätzung von Gebäuden<br>📄 <a href="722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/722.113%20Reglement%20%C3%BCber%20die%20Abgrenzung%20zwischen%20mitversicherten%20und%20nicht%20mitversicherten%20Einrichtungen.md">722.113</a> Reglement über die Abgrenzung zwischen mitversicherten und nicht mitversicherten Einrichtungen</details> |
+| [722](722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/) | Gebäudeversicherung, Feuerschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/722.112%20Reglement%20betreffend%20Ermittlung%20der%20Versicherungswerte%20und%20die%20Schadenabsch%C3%A4tzung%20von%20Geb%C3%A4uden.md">722.112</a> Reglement betreffend Ermittlung der Versicherungswerte und die Schadenabschätzung von Gebäuden<br>📄 <a href="722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/722.113%20Reglement%20%C3%BCber%20die%20Abgrenzung%20zwischen%20mitversicherten%20und%20nicht%20mitversicherten%20Einrichtungen.md">722.113</a> Reglement über die Abgrenzung zwischen mitversicherten und nicht mitversicherten Einrichtungen<br>📄 <a href="722%20Geb%C3%A4udeversicherung%2C%20Feuerschutz/722.21%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzgesetz%2C%20FSG%29.md">722.21</a> Gesetz über den Feuerschutz</details> |
