@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [165.112](165.112%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Arbeitszeit%20%28Arbeitszeitverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit | Arbeitszeitverordnung | 1999-01-01 | 1999-01-01 |
+| [165.114](165.114%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Aus-%2C%20Fort%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung | Weiterbildungsverordnung | 2001-01-01 | 2001-01-01 |
 | [165.115](165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen | Parkplatzbenützungsverordnung | 1999-01-01 | 1999-01-01 |
 | [165.116](165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen | Verordnung über das Vorschlagswesen | 1999-01-01 | 1999-01-01 |
 | [165.111_Anhang](165.111_Anhang%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Anhang%20-%20Kompetenzenregelung%2C%20Personalverordnung%29.md) | Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung) | Personalverordnung | 1999-01-01 | 1999-01-01 |
 | [165.113_Anhang_1](165.113_Anhang_1%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung) | Entlöhnungsverordnung, EntlV | 1999-01-01 | 1999-01-01 |
+| [165.117_Anhang_3](165.117_Anhang_3%20Vollzugsverordnung%E2%80%A6%20%28Anhang%203%20-%20Lohnentwicklungsindex%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 3: Lohnentwicklungsindex) | Lehrpersonalverordnung | 2001-01-01 | 2001-01-01 |
