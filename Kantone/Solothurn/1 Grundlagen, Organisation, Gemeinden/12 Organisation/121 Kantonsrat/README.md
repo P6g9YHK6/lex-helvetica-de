@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [121.211](121.211%20Pflichtenheft%20f%C3%BCr%20die%20Sachkommissionen%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Sachkommissionen des Kantonsrates von Solothurn |  | 1992-01-01 | 1992-01-01 |
+| [121.212](121.212%20Pflichtenheft%20f%C3%BCr%20die%20Gesch%C3%A4ftspr%C3%BCfungskommission%20%28GPK%29%20des%20Kantonsrates%20von%20Solothurn.md) | Pflichtenheft für die Geschäftsprüfungskommission (GPK) des Kantonsrates von Solothurn |  | 1992-01-01 | 1992-01-01 |
 | [121.219](121.219%20Pflichtenheft%20des%20Ratssekret%C3%A4rs.md) | Pflichtenheft des Ratssekretärs |  | 1990-10-11 | 1990-10-11 |
 | [121.251](121.251%20Verordnung%20%C3%BCber%20die%20Fraktionsbeitr%C3%A4ge.md) | Verordnung über die Fraktionsbeiträge |  | 1990-10-11 | 1990-10-11 |
 | [121.27](121.27%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz%20%28IPK%29.md) | Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz | IPK | 1978-12-07 | 1978-12-07 |
