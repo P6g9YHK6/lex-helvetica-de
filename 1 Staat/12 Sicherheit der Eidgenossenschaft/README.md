@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [120](120%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28BWIS%29.md) | Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) | BWIS | 1998-07-01 | 2004-04-01 ([AS 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
 | [120.1](120.1%20Verordnung%20betreffend%20die%20Ausdehnung%20der%20Auskunftspflichten%20und%20des%20Melderechts%20von%20Beh%C3%B6rden%E2%80%A6.md) | Verordnung vom 7. November 2001 betreffend die Ausdehnung der Auskunftspflichten und des Melderechts von Behörden, Amtsstellen und Organisationen zur Gewährleistung der inneren und äusseren Sicherheit |  | 2001-11-08 | 2004-01-01 ([AS 2003 4483](https://fedlex.data.admin.ch/eli/oc/2003/665)) |
 | [120.2](120.2%20Verordnung%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%20%28VWIS%29.md) | Verordnung vom 27. Juni 2001 über Massnahmen zur Wahrung der inneren Sicherheit (VWIS) | VWIS | 2001-08-01 | 2003-11-01 ([AS 2003 3971](https://fedlex.data.admin.ch/eli/oc/2003/571)) |
 | [120.3](120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Staatsschutz-Informations-System (ISIS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3173](https://fedlex.data.admin.ch/eli/oc/2001/480)) |
