@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 324](https://img.shields.io/badge/Erlasse-324-A3261F)
+![Erlasse: 325](https://img.shields.io/badge/Erlasse-325-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (17)<br>📂 <a href="0.6%20Finanzen/0.64%20Steuern/">0.64</a> Steuern (2)<br>📂 <a href="0.6%20Finanzen/0.67%20Doppelbesteuerung/">0.67</a> Doppelbesteuerung (7)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>61 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (10)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (45)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (6)</details> |
 | [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (16)<br>📂 <a href="0.8%20Gesundheit/0.83%20Soziale%20Sicherheit/">0.83</a> Soziale Sicherheit (5)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
-| [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>58 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (5)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (5)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (45)<br>📂 <a href="0.9%20Wirtschaft/0.97%20Entwicklung%20und%20Zusammenarbeit/">0.97</a> Entwicklung und Zusammenarbeit (1)<br>📂 <a href="0.9%20Wirtschaft/0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/">0.98</a> Entschädigung schweizerischer Interessen. Washingtoner Abkommen (2)</details> |
+| [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>59 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (5)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (6)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (45)<br>📂 <a href="0.9%20Wirtschaft/0.97%20Entwicklung%20und%20Zusammenarbeit/">0.97</a> Entwicklung und Zusammenarbeit (1)<br>📂 <a href="0.9%20Wirtschaft/0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/">0.98</a> Entschädigung schweizerischer Interessen. Washingtoner Abkommen (2)</details> |
