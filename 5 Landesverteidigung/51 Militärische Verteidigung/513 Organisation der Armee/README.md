@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [513.5](513.5%20Rotkreuzdienst/) | Rotkreuzdienst | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="513.5%20Rotkreuzdienst/513.511%20Bundesbeschluss%20betreffend%20die%20Unterst%C3%BCtzung%20des%20schweizerischen%20Zentralvereins%20vom%20Roten%20Kreuz.md">513.511</a> Bundesbeschluss vom 19. Dezember 1913 betreffend die Unterstützung des schweizerischen Zentralvereins vom Roten Kreuz</details> |
-| [513.7](513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/) | Einsatz der Truppen in zivilen Bereichen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/513.71%20Verordnung%20%C3%BCber%20den%20Truppeneinsatz%20f%C3%BCr%20den%20Ordnungsdienst%20%28VOD%29.md">513.71</a> Verordnung vom 3. September 1997 über den Truppeneinsatz für den Ordnungsdienst (VOD)<br>📄 <a href="513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/513.72%20Verordnung%20%C3%BCber%20den%20Truppeneinsatz%20f%C3%BCr%20den%20Grenzpolizeidienst%20%28VGD%29.md">513.72</a> Verordnung vom 3. September 1997 über den Truppeneinsatz für den Grenzpolizeidienst (VGD)</details> |
+| [513.7](513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/) | Einsatz der Truppen in zivilen Bereichen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/513.71%20Verordnung%20%C3%BCber%20den%20Truppeneinsatz%20f%C3%BCr%20den%20Ordnungsdienst%20%28VOD%29.md">513.71</a> Verordnung vom 3. September 1997 über den Truppeneinsatz für den Ordnungsdienst (VOD)<br>📄 <a href="513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/513.72%20Verordnung%20%C3%BCber%20den%20Truppeneinsatz%20f%C3%BCr%20den%20Grenzpolizeidienst%20%28VGD%29.md">513.72</a> Verordnung vom 3. September 1997 über den Truppeneinsatz für den Grenzpolizeidienst (VGD)<br>📄 <a href="513.7%20Einsatz%20der%20Truppen%20in%20zivilen%20Bereichen/513.73%20Verordnung%20%C3%BCber%20den%20Truppeneinsatz%20zum%20Schutz%20von%20Personen%20und%20Sachen%20%28VSPS%29.md">513.73</a> Verordnung vom 3. September 1997 über den Truppeneinsatz zum Schutz von Personen und Sachen (VSPS)</details> |
