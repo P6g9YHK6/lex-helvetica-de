@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | - |
 | [160](160%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Malters%20mit%20der%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Malters mit der Einwohnergemeinde |  | 1980-12-01 | 1980-12-01 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
+| [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
 | [711g](711g%20Verordnung%20zum%20Schutze%20des%20Tutensees%20und%20seiner%20Umgebung%20in%20der%20Gemeinde%20Menznau.md) | Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau |  | 1970-12-01 | 1970-12-01 |
