@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [38](38%20Regalien%2C%20Konzessionen/) | Regalien, Konzessionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="38%20Regalien%2C%20Konzessionen/386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck%20%5B1%5D.md">386.1</a> Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck [1]</details> |
+| [38](38%20Regalien%2C%20Konzessionen/) | Regalien, Konzessionen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="38%20Regalien%2C%20Konzessionen/381%20Gesetz%20betreffend%20das%20Bergbau-Regal.md">381</a> Gesetz betreffend das Bergbau-Regal<br>📄 <a href="38%20Regalien%2C%20Konzessionen/386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck%20%5B1%5D.md">386.1</a> Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck [1]</details> |
