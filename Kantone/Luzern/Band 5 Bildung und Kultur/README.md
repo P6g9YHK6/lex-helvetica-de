@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [A](A%20Grundlagen/) | Grundlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="A%20Grundlagen/401%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">401</a> Konkordat über die Schulkoordination</details> |
-| [B](B%20Schulen/) | Schulen | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20Schulen/IX%20Schulgelder/">IX</a> Schulgelder (2)<br>📂 <a href="B%20Schulen/V%20Kantons-%20und%20Maturit%C3%A4tsschulen/">V</a> Kantons- und Maturitätsschulen (5)<br>📂 <a href="B%20Schulen/VI%20P%C3%A4dagogische%20Hochschule%20Luzern/">VI</a> Pädagogische Hochschule Luzern (4)<br>📂 <a href="B%20Schulen/VII%20Fachhochschule%20Zentralschweiz/">VII</a> Fachhochschule Zentralschweiz (5)<br>📂 <a href="B%20Schulen/VIII%20Universit%C3%A4t/">VIII</a> Universität (8)</details> |
+| [B](B%20Schulen/) | Schulen | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20Schulen/I%20Kinderg%C3%A4rten%2C%20Volksschulen%2C%20Sonderschulen/">I</a> Kindergärten, Volksschulen, Sonderschulen (1)<br>📂 <a href="B%20Schulen/IX%20Schulgelder/">IX</a> Schulgelder (2)<br>📂 <a href="B%20Schulen/V%20Kantons-%20und%20Maturit%C3%A4tsschulen/">V</a> Kantons- und Maturitätsschulen (5)<br>📂 <a href="B%20Schulen/VI%20P%C3%A4dagogische%20Hochschule%20Luzern/">VI</a> Pädagogische Hochschule Luzern (4)<br>📂 <a href="B%20Schulen/VII%20Fachhochschule%20Zentralschweiz/">VII</a> Fachhochschule Zentralschweiz (5)<br>📂 <a href="B%20Schulen/VIII%20Universit%C3%A4t/">VIII</a> Universität (8)</details> |
 | [C](C/) | Erlasse ohne SR-Nummer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="C/1%20Lehrmittel%20und%20B%C3%BCromaterial/">C/1</a> Lehrmittel und Büromaterial (2)</details> |
 | [E](E%20Denkmalpflege%2C%20Museen%2C%20Kulturf%C3%B6rderung/) | Denkmalpflege, Museen, Kulturförderung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="E%20Denkmalpflege%2C%20Museen%2C%20Kulturf%C3%B6rderung/597%20Reglement%20f%C3%BCr%20das%20Museum%20Luzern%20%28Museumsreglement%29.md">597</a> Reglement für das Museum Luzern</details> |

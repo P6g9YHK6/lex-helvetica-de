@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
+![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
 
 ## Bereiche
 
@@ -23,6 +23,7 @@
 | [176](176%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Entlebuch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Entlebuch mit ihrer Einwohnergemeinde |  | 1990-03-27 | 1990-03-27 |
 | [209](209%20Gesetz%20%C3%BCber%20die%20Betreuung%20Erwachsener%20%28BetrG%29.md) | Gesetz über die Betreuung Erwachsener | BetrG | 2002-01-01 | 2002-01-01 |
 | [374](374%20Verordnung%20%C3%BCber%20die%20Bestellung%20und%20die%20T%C3%A4tigkeit%20der%20Vertrauens%C3%A4rzte%20im%20Zivilschutz.md) | Verordnung über die Bestellung und die Tätigkeit der Vertrauensärzte im Zivilschutz |  | 1994-01-01 | 1994-01-01 |
+| [39](39%20Informatikverordnung%20--%2026a%20%282003%29.md) | Informatikverordnung --> 26a |  | 2003-01-01 | 2003-01-01 |
 | [746](746%20Kaminfegertarif.md) | Kaminfegertarif |  | 1996-03-01 | 1996-03-01 |
 | [170b](170b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mauensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Mauensee mit ihrer Einwohnergemeinde |  | 1989-11-28 | 1989-11-28 |
 | [171a](171a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Pfeffikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Pfeffikon mit ihrer Einwohnergemeinde |  | 1988-09-13 | 1988-09-13 |
@@ -53,9 +54,11 @@
 | [176e](176e%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Fl%C3%BChli%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Flühli mit ihrer Einwohnergemeinde |  | 1995-10-24 | 1995-10-24 |
 | [176f](176f%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Romoos%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Romoos mit ihrer Einwohnergemeinde |  | 1995-11-21 | 1995-11-21 |
 | [176g](176g%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Marbach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Marbach mit ihrer Einwohnergemeinde |  | 1997-06-24 | 1997-06-24 |
+| [38c](38c%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20Informatikmitteln%20am%20Arbeitsplatz%20--%2026c.md) | Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz --> 26c |  | 2003-01-01 | 2003-01-01 |
 | [39b](39b%20Verordnung%20%C3%BCber%20die%20Sicherheitsgrunds%C3%A4tze%20und%20das%20Bewilligungsverfahren%20im%20Bereich%E2%80%A6.md) | Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren im Bereich des elektronischen Datenaustausches |  | 1996-05-15 | 1996-05-15 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 1978-01-01 |
 | [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
 | [744b](744b%20Beschluss%20%C3%BCber%20den%20Vollzug%20der%20bundesr%C3%A4tlichen%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%E2%80%A6.md) | Beschluss über den Vollzug der bundesrätlichen Verordnung betreffend Aufstellung und Betrieb von Druckbehältern vom 19. März 1938 |  | 1947-01-27 | 1947-01-27 |
 | [846a](846a%20Beschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Rinderseuche%20IBR-IPV%20%28Infekti%C3%B6se%20Bovine%20Rhinotracheitis%20%E2%80%93%E2%80%A6.md) | Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis) |  | 1983-01-01 | 1983-01-01 |
+| [9a](9a%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20die%20Ausweise%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige |  | 2003-01-01 | 2003-01-01 |
