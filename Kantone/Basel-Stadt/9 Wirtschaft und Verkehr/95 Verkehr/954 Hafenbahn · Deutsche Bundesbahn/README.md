@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [954.530](954.530%20%C3%9Cbereinkunft%20betreffend%20die%20Herstellung%20einer%20Wiesenthaleisenbahn.md) | Übereinkunft betreffend die Herstellung einer Wiesenthaleisenbahn |  | 1860-10-31 | 1860-10-31 |
 | [954.550](954.550%20Vertrag%20%C3%BCber%20die%20Verlegung%20des%20Personenbahnhofes%20und%20den%20Umbau%20der%20%C3%BCbrigen%20Bahnhofteile%E2%80%A6.md) | Vertrag über die Verlegung des Personenbahnhofes und den Umbau der übrigen Bahnhofteile der Grossherzoglich Badischen Staatseisenbahnen in Basel, abgeschlossen zwischen dem Regierungsrat des Kantons Basel-Stadt und der Grossherzoglichen Generaldirektion der Badischen Staatseisenbahnen |  | 1900-03-31 | 1900-03-31 |
 | [954.551](954.551%20Nachtrags-Vertrag%20zum%20Vertrag%20%C3%BCber%20die%20Verlegung%20des%20Personenbahnhofes%20und%20den%20Umbau%20der%20%C3%BCbrigen%E2%80%A6.md) | Nachtrags-Vertrag zum Vertrag vom 24./31. März 1900 über die Verlegung des Personenbahnhofes und den Umbau der übrigen Bahnhofteile der Grossherzoglichen Badischen Staatseisenbahnen in Basel, abgeschlossen zwischen dem Regierungsrat des Kantons Basel-Stadt und der Grossherzoglichen Generaldirektion der Badischen Staatseisenbahnen |  | 1911-01-20 | 1911-01-20 |
+| [954.560](954.560%20Vereinbarung%20%C3%BCber%20die%20deutschen%20Eisenbahnstrecken%20auf%20Schweizer%20Gebiet.md) | Vereinbarung über die deutschen Eisenbahnstrecken auf Schweizer Gebiet |  | 1953-09-01 | 1953-09-01 |
