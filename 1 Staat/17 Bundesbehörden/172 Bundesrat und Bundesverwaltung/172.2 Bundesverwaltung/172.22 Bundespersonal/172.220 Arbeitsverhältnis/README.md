@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [172.220.111.2](172.220.111.2%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Bundesverwaltung%E2%80%A6.md) | Verordnung vom 3. Juli 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Bundesverwaltung, das Bundesgericht und die Parlamentsdienste sowie über die Weitergeltung und Aufhebung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Bundesverwaltung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2002-01-01 ([AS 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2002-01-01 ([AS 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
+| [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Instruktionskorps%20%28IKV-VBS%29.md) | Verordnung des VBS vom 24. Oktober 2001 über das Instruktionskorps (IKV-VBS) | IKV-VBS | 2002-01-01 | 2002-01-01 ([AS 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personaldaten%20in%20der%20Bundesverwaltung.md) | Verordnung vom 3. Juli 2001 über den Schutz von Personaldaten in der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Reinigungsdienste.md) | Verordnung über das Personal der Reinigungsdienste |  | 2002-01-01 | 2002-01-01 ([AS 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
