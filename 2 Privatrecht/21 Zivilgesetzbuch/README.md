@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [211](211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/) | Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.1%20Personenrecht/">211.1</a> Personenrecht (2)<br>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.2%20Familienrecht/">211.2</a> Familienrecht (4)<br>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.4%20Sachenrecht/">211.4</a> Sachenrecht (7)</details> |
+| [211](211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/) | Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.1%20Personenrecht/">211.1</a> Personenrecht (2)<br>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.2%20Familienrecht/">211.2</a> Familienrecht (4)<br>📂 <a href="211%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20Zivilgesetzbuch/211.4%20Sachenrecht/">211.4</a> Sachenrecht (8)</details> |
 
 ## Erlasse
 
