@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.946.291.364.2](0.946.291.364.2%20Schweizerisch-deutsche%20Vereinbarung%20%C3%BCber%20den%20Schuldendienst%20der%20Grenzkraftwerke%20am%20Rhein%20%281953%29.md) | Schweizerisch-deutsche Vereinbarung vom 11. Juli 1953 über den Schuldendienst der Grenzkraftwerke am Rhein |  | 1953-10-19 | 1953-10-19 ([AS 1953 915](https://fedlex.data.admin.ch/eli/oc/1953/915_935_965)) |
 | [0.946.291.541](0.946.291.541%20Handels-%20und%20Zahlungsabkommen%20mit%20der%20Republik%20Argentinien%20%281957%29.md) | Handels- und Zahlungsabkommen vom 25. November 1957 zwischen der Schweiz und der Republik Argentinien |  | 1957-11-26 | 1957-11-26 ([AS 1958 38](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.631](0.946.291.631%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Warenaustausch%20und%20den%20Zahlungsverkehr%20%281954%29.md) | Abkommen vom 15. September 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Warenaustausch und den Zahlungsverkehr |  | 1954-09-15 | 1954-09-15 ([AS 1954 981](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
+| [0.946.291.691](0.946.291.691%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Belarus%20%281993%29.md) | Abkommen vom 28. Mai 1993 über Handel und wirtschaftliche  Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Belarus |  | 1994-08-01 | 1994-08-01 ([AS 1995 1192](https://fedlex.data.admin.ch/eli/oc/1995/1192_1192_1192)) |
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.722](0.946.291.722%20Handelsabkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20dem%20K%C3%B6nigreich%E2%80%A6%20%281957%29.md) | Handelsabkommen vom 21. Juni 1957 zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Königreich der Niederlande und der Belgisch-Luxemburgischen Wirtschaftsunion anderseits |  | 1957-04-01 | 1993-04-01 ([AS 1992 2070](https://fedlex.data.admin.ch/eli/oc/1992/2070_2070_2070)) |
 | [0.946.291.741](0.946.291.741%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281966%29.md) | Abkommen vom 20. April 1966 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Dahome |  | 1973-10-06 | 1973-10-06 ([AS 1973 1540](https://fedlex.data.admin.ch/eli/oc/1973/1540_1540_1540)) |
