@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [725.1](725.1%20Strassenbau/) | Strassenbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="725.1%20Strassenbau/725.151%20Bundesbeschluss%20betreffend%20die%20Genehmigung%20des%20Abkommens%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%E2%80%A6.md">725.151</a> Bundesbeschluss vom 17. Dezember 1958 betreffend die Genehmigung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard<br>📄 <a href="725.1%20Strassenbau/725.151.1%20Abkommen%20mit%20den%20Kantonen%20Waadt%20und%20Wallis%20%C3%BCber%20den%20Strassentunnel%20unter%20dem%20Grossen%20St.%20Bernhard.md">725.151.1</a> Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und den Kantonen Waadt und Wallis über den Strassentunnel unter dem Grossen St. Bernhard</details> |
+| [725.1](725.1%20Strassenbau/) | Strassenbau | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="725.1%20Strassenbau/725.14%20Bundesgesetz%20%C3%BCber%20den%20Strassentransitverkehr%20im%20Alpengebiet%20%28STVG%29.md">725.14</a> Bundesgesetz vom 17. Juni 1994 über den Strassentransitverkehr im Alpengebiet (STVG)<br>📄 <a href="725.1%20Strassenbau/725.151%20Bundesbeschluss%20betreffend%20die%20Genehmigung%20des%20Abkommens%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%E2%80%A6.md">725.151</a> Bundesbeschluss vom 17. Dezember 1958 betreffend die Genehmigung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard<br>📄 <a href="725.1%20Strassenbau/725.151.1%20Abkommen%20mit%20den%20Kantonen%20Waadt%20und%20Wallis%20%C3%BCber%20den%20Strassentunnel%20unter%20dem%20Grossen%20St.%20Bernhard.md">725.151.1</a> Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und den Kantonen Waadt und Wallis über den Strassentunnel unter dem Grossen St. Bernhard</details> |
