@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz | 2001-01-01 | 2001-01-01 |
+| [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2001-01-01 |
 | [628](628%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1977-01-01 | 1977-01-01 |
 | [629](629%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1991-01-01 | 1991-01-01 |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
@@ -16,6 +18,7 @@
 | [801](801%20Verordnung%20%C3%BCber%20den%20Gesch%C3%A4ftskreis%20des%20Sanit%C3%A4tsrates%20und%20des%20Kantonsarztes.md) | Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes |  | 1982-01-01 | 1995-07-01 |
 | [802](802%20Verordnung%20%C3%BCber%20die%20Gesundheitsbeh%C3%B6rden%20der%20Gemeinden.md) | Verordnung über die Gesundheitsbehörden der Gemeinden |  | 1993-07-01 | 1993-07-01 |
 | [809](809%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 1986-01-01 | 1986-01-01 |
+| [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
 | [984](984%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz-%20und%20Schunderzeugnisse.md) | Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse |  | 1989-09-01 | 1989-09-01 |
 | [985](985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962 |  | 1971-03-30 | 1971-03-30 |

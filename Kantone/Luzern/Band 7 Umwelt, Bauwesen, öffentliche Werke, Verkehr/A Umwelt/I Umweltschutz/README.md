@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [904](904%20Dekret%20betreffend%20die%20Ausf%C3%BChrung%20des%202.%20Teils%20des%20Bundesgesetzes%20%C3%BCber%20die%20Entschuldung%E2%80%A6.md) | Dekret betreffend die Ausführung des 2. Teils des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 und der dazu gehörigen Verordnung des Bundesrates vom 16. November 1945 |  | 1948-01-01 | 1948-01-01 |
 | [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
 | [263a](263a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht.md) | Geschäftsordnung für die Schlichtungsbehörde für Miete und Pacht |  | 1997-07-01 | 1997-07-01 |
+| [266a](266a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Kriminalgericht%20des%20Kantons%20Luzern.md) | Geschäftsordnung für das Kriminalgericht des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
 | [268d](268d%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Willisau.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Willisau |  | 2000-07-01 | 2000-07-01 |
 | [268e](268e%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Entlebuch.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch |  | 2000-07-01 | 2000-07-01 |
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |
