@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.464](415.464%20Pr%C3%BCfungsordnung%20f%C3%BCr%20das%20Diplom%20an%20der%20Mathematisch-naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Prüfungsordnung für das Diplom an der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.467](415.467%20Reglement%20f%C3%BCr%20das%20Zoologische%20und%20das%20Pal%C3%A4ontologische%20Museum%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement für das Zoologische und das Paläontologische Museum der Universität Zürich |  | 1960-03-01 | 1960-03-01 |
 | [415.468](415.468%20Regulativ%20%C3%BCber%20die%20Verwendung%20des%20Meyer-Keyser-Legates.md) | Regulativ über die Verwendung des Meyer-Keyser-Legates |  | 1917-01-01 | 1917-01-01 |
