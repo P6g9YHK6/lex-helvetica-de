@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B](IV%20B%20Schule/) | Schule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B-1%20Allgemeines/">IV B/1</a> Allgemeines (1)</details> |
+| [IV B](IV%20B%20Schule/) | Schule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B%20Schule/IV%20B-1%20Allgemeines/">IV B/1</a> Allgemeines (1)<br>📂 <a href="IV%20B%20Schule/IV%20B-6%20Musikunterricht/">IV B/6</a> Musikunterricht (2)</details> |
 | [IV E](IV%20E%20Stipendien/) | Stipendien | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20E%20Stipendien/IV%20E-1%20Beschluss%20betreffend%20die%20Gr%C3%BCndung%20eines%20kantonalen%20Stipendienfonds.md">IV E/1</a> Beschluss betreffend die Gründung eines kantonalen Stipendienfonds<br>📄 <a href="IV%20E%20Stipendien/IV%20E-3%20Joh.%20Rudolf%20Marty-Stiftung.md">IV E/3</a> Joh. Rudolf Marty-Stiftung<br>📄 <a href="IV%20E%20Stipendien/IV%20E-4%20Beschluss%20des%20Landrates%20%C3%BCber%20die%20Aenderung%20einiger%20Bestimmungen.md">IV E/4</a> Beschluss des Landrates vom 18. Mai 1927 über die Aenderung einiger Bestimmungen</details> |
 | [IV F](IV%20F%20Wissenschaft%20und%20Kultur/) | Wissenschaft und Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20F%20Wissenschaft%20und%20Kultur/IV%20F-1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md">IV F/1</a> Gesetz über die Förderung des kulturellen Lebens</details> |
