@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [752.518](752.518%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20zentralen%20Abwasserreinigungsanlage%20Rosenbergsau.md) | Vereinbarung über Bau und Betrieb der zentralen Abwasserreinigungsanlage Rosenbergsau |  | 1977-02-17 | 1977-02-17 |
 | [752.519](752.519%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20gemeinsamen%20zentralen%20Abwasserreinigungsanlage%20Bilten.md) | Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Bilten |  | 1977-07-19 | 1977-07-19 |
 | [752.520](752.520%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20einer%20zentralen%20Abwasserreinigungsanlage%20Wald-Sch%C3%B6nengrund.md) | Vereinbarung über Bau und Betrieb einer zentralen Abwasserreinigungsanlage Wald-Schönengrund |  | 1977-08-10 | 1977-08-10 |
+| [752.522](752.522%20Vereinbarung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20gemeinsamen%20zentralen%20Abwasserreinigungsanlage%20Niederb%C3%BCren.md) | Vereinbarung über Bau und Betrieb der gemeinsamen zentralen Abwasserreinigungsanlage Niederbüren |  | 1979-05-29 | 1979-05-29 |
