@@ -3,7 +3,7 @@ canton: "LU"
 nr: "590"
 title: "Verordnung über die Gemeinde- und Regionalbibliotheken"
 link: "https://www.lexfind.ch/fe/de/tol/9835"
-version_date: "1989-01-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "1989-01-01"
 source_format: "pdf"
@@ -11,191 +11,121 @@ source_format: "pdf"
 
 # Verordnung über die Gemeinde- und Regionalbibliotheken
 
-\*
+## vom 23. Juni 1978*
 
-## vom 23. Juni 1978
+## Der Regierungsrat des Kantons Luzern,
 
-Der Regierungsrat des Kantons Luzern,
+## gestützt auf die §§ 57 bis, 124 und 129 des Erziehungsgesetzes vom 28. Oktober 1953 1 ,
 
-## , 124 und 129 des Erziehungsgesetzes vom 28. Oktober 1953 ,
-
-1 gestützt auf die §§ 57  <sup>bis</sup>
-
-beschliesst:
+## beschliesst:
 
 ### § 1 Begriff <a id="art-1"></a>
 
-Gemeinde- und Regionalbibliotheken sind allgemeine öffentliche Bibliotheken, in denen Bücher, Zeitschriften und audiovisuelle Materialien aus allen Wissensgebieten für Jugendliche und Erwachsene bereitgestellt, erschlossen und ausgeliehen werden.
+## Gemeinde- und Regionalbibliotheken sind allgemeine öffentliche Bibliotheken, in denen Bücher, Zeitschriften und audiovisuelle Materialien aus allen Wissensgebieten für Jugendliche und Erwachsene bereitgestellt, erschlossen und ausgeliehen werden.
 
 ### § 2 Organisation <a id="art-2"></a>
 
-## Grössere Gemeinden mit über 5000 Einwohnern führen ihre Bibliotheken selbständig oder im Rahmen einer
+### 1 Grössere Gemeinden mit über 5000 Einwohnern führen ihre Bibliotheken selbständig oder im Rahmen einer Regionalbibliothek.
 
-<sup>1</sup>
+### 2 Kleinere Gemeinden können ihre Bibliotheken selbständig, gemeinsam mit andern Gemeinden oder durch Anschluss an eine Regionalbibliothek führen.
 
-## Regionalbibliothek.
+### 3 Die Gemeindebibliotheken können in Schulbibliotheken integriert werden.
 
-## Kleinere Gemeinden können ihre Bibliotheken selbständig, gemeinsam mit andern Gemeinden oder durch
+#### § 3 Regionalbibliotheken <a id="art-3"></a>
 
-<sup>2</sup>
+### 1 Gemeindebibliotheken grösserer Gemeinden können zu Regionalbibliotheken erklärt werden, wenn sie die Aufgabe übernehmen, den Bibliotheken anderer Gemeinden des Umkreises Leihbestände zur Verfügung zu stellen.
 
-## Anschluss an eine Regionalbibliothek führen.
+### 2 Träger der Regionalbibliothek ist die Standortgemeinde oder eine Vereinigung der angeschlossenen Gemeinden.
 
-## Die Gemeindebibliotheken können in Schulbibliotheken integriert werden.
+#### § 4 Bibliotheksbetrieb <a id="art-4"></a>
 
-<sup>3</sup>
+### 1 Die Gemeinderäte vollziehen diese Verordnung und organisieren die Bibliotheken in ihren Gemeinden; sie können eine Kommission oder eine Vereinigung mit der Führung der Bibliothek beauftragen.
 
-### § 3 Regionalbibliotheken <a id="art-3"></a>
+### 2 Die Bibliotheken werden als Freihandbibliotheken geführt.
 
-## Gemeindebibliotheken grösserer Gemeinden können zu Regionalbibliotheken erklärt werden, wenn sie die
+### 3 Für Lokale, Einrichtung und Führung der Bibliotheken und für die Bücheranschaffungen sind die von der kantonalen Kommission für Schul- und Gemeindebibliotheken aufgestellten Empfehlungen zu berücksichtigen.
 
-<sup>1</sup>
+#### § 5 Bibliothekare <a id="art-5"></a>
 
-## Aufgabe übernehmen, den Bibliotheken anderer Gemeinden des Umkreises Leihbestände zur Verfügung zu stellen.
+### 1 Vollamtliche Bibliothekare sollen im Besitz des Diploms für den Mittleren Dienst der Vereinigung Schweizerischer Bibliothekare oder eines gleichwertigen Ausweises sein.
 
-## Träger der Regionalbibliothek ist die Standortgemeinde oder eine Vereinigung der angeschlossenen
+### 2 Nebenamtliche Bibliothekare werden in Kursen der kantonalen Kommission für Schul- und Gemeindebibliotheken oder in erweiterten Kursen anderer Kantone ausgebildet.
 
-<sup>2</sup>
+### 3 Periodisch stattfindende Kurse dienen der Fortbildung.
 
-## Gemeinden.
+#### § 6 Staatsbeiträge an die Betriebskosten 2 <a id="art-6"></a>
 
-### § 4 Bibliotheksbetrieb <a id="art-4"></a>
+### 1 Der Staat richtet Betriebsbeiträge nach Massgabe der bewilligten Budgetkredite aus.
 
-## Die Gemeinderäte vollziehen diese Verordnung und organisieren die Bibliotheken in ihren Gemeinden; sie
+### 2 Beitragsberechtigt sind die Träger der Bibliotheken, welche die in § 4 dieser Verordnung festgelegten Voraussetzungen erfüllen. Der Staatsbeitrag wird nur ausgerichtet, sofern der Träger der Bibliothek bzw. die der Bibliothek angeschlossene Gemeinde für die Anschaffung und Betreuung der Bücher und übrigen Medien jährlich mindestens Fr.4.– pro Kopf der Bevölkerung aufwendet. 2 
 
-<sup>1</sup>
+### 3 Die Gesuche um Staatsbeiträge sind zusammen mit dem Ausweis über die Mindestleistung nach Abs. 2 dem Bildungs- und Kulturdepartement 2a einzureichen.
 
-## können eine Kommission oder eine Vereinigung mit der Führung der Bibliothek beauftragen.
+#### § 7 Staatsbeitrag für Bau und Ausstattung <a id="art-7"></a>
 
-## Die Bibliotheken werden als Freihandbibliotheken geführt.
+### 1 An die Aufwendungen für den Bau und die Ausstattung neuer Bibliotheken sowie die Erweiterung oder Umgestaltung bestehender Bibliotheken leistet der Kanton einen Beitrag. Die Höhe des Beitrags richtet sich nach § 129 Abs. 4 des Erziehungsgesetzes 3 . Das Departement holt den Antrag der Kommission für Schul- und Gemeindebibliotheken und der Kommission zur Begutachtung von Schulbauprojekten ein.
 
-<sup>2</sup>
+### 2 Der Staatsbeitrag für Bau und Ausstattung von Bibliotheken, die von den Schulen wesentlich mitbenützt werden, richtet sich nach § 129 Abs. 3–5 des Erziehungsgesetzes 3 .
 
-## Für Lokale, Einrichtung und Führung der Bibliotheken und für die Bücheranschaffungen sind die von der
+#### § 8 <a id="art-8"></a>
 
-<sup>3</sup>
+Kantonale Aufsichts- und Beratungsorgane      a. Kommission für Schul- und Gemeindebibliotheken
 
-## kantonalen Kommission für Schul- und Gemeindebibliotheken aufgestellten Empfehlungen zu berücksichtigen.
+## Der kantonalen Kommission für Schul- und Gemeindebibliotheken obliegen, zum Zwecke der Förderung und der Koordination der Gemeinde- und Regionalbibliotheken, im besonderen die folgenden Aufgaben:
 
-### § 5 Bibliothekare <a id="art-5"></a>
+## a. Beratung der Behörden in grundsätzlichen Fragen;
 
-## Vollamtliche Bibliothekare sollen im Besitz des Diploms für den Mittleren Dienst der Vereinigung Schweizerischer Bibliothekare oder eines gleichwertigen Ausweises sein.
+## b. Erlass von Richtlinien für die Einrichtung und den Betrieb der Gemeinde- und Regionalbibliotheken;
 
-## Nebenamtliche Bibliothekare werden in Kursen der kantonalen Kommission für Schul- und
+## c. Veranstaltung von Aus- und Fortbildungskursen;
 
-<sup>2</sup>
+## d. Antragsstellung über die Verwendung des Kredites für Gemeinde- und Regionalbibliotheken;
 
-## Gemeindebibliotheken oder in erweiterten Kursen anderer Kantone ausgebildet.
-
-## Periodisch stattfindende Kurse dienen der Fortbildung.
-
-<sup>3</sup>
-
-2
-
-### § 6 Staatsbeiträge an die Betriebskosten <a id="art-6"></a>
-
-## Der Staat richtet Betriebsbeiträge nach Massgabe der bewilligten Budgetkredite aus.
-
-<sup>1</sup>
-
-## Beitragsberechtigt sind die Träger der Bibliotheken, welche die in § 4 dieser Verordnung festgelegten
-
-<sup>2</sup>
-
-## Voraussetzungen erfüllen. Der Staatsbeitrag wird nur ausgerichtet, sofern der Träger der Bibliothek bzw. die der Bibliothek angeschlossene Gemeinde für die Anschaffung und Betreuung der Bücher und übrigen Medien jährlich mindestens Fr. 4.– pro Kopf der Bevölkerung aufwendet. 2
-
-## Die Gesuche um Staatsbeiträge sind zusammen mit dem Ausweis über die Mindestleistung nach Abs. 2 dem
-
-<sup>3</sup>
-
-## Erziehungsdepartement einzureichen.
-
-### § 7 Staatsbeitrag für Bau und Ausstattung <a id="art-7"></a>
-
-## An die Aufwendungen für den Bau und die Ausstattung neuer Bibliotheken sowie die Erweiterung oder
-
-<sup>1</sup>
-
-## Umgestaltung bestehender Bibliotheken leistet der Kanton einen Beitrag. Die Höhe des Beitrags richtet sich nach § 129 Abs. 4 des Erziehungsgesetzes . Das Departement holt den Antrag der Kommission für Schul-
-
-3
-
-## und Gemeindebibliotheken und der Kommission zur Begutachtung von Schulbauprojekten ein.
-
-## Der Staatsbeitrag für Bau und Ausstattung von Bibliotheken, die von den Schulen wesentlich mitbenützt
-
-<sup>2</sup>
-
-## werden, richtet sich nach § 129 Abs. 3–5 des Erziehungsgesetzes .
-
-3
-
-### § 8 <a id="art-8"></a>
-
-Kantonale Aufsichts- und Beratungsorgane a. Kommission für Schul- und Gemeindebibliotheken
-
-Der kantonalen Kommission für Schul- und Gemeindebibliotheken obliegen, zum Zwecke der Förderung und der Koordination der Gemeinde- und Regionalbibliotheken, im besonderen die folgenden Aufgaben:
-
-a.    Beratung der Behörden in grundsätzlichen Fragen;
-
-b.   Erlass von Richtlinien für die Einrichtung und den Betrieb der Gemeinde- und Regionalbibliotheken;
-
-c.    Veranstaltung von Aus- und Fortbildungskursen;
-
-d.   Antragsstellung über die Verwendung des Kredites für Gemeinde- und Regionalbibliotheken;
-
-e.    Visitation von Gemeinde- und Regionalbibliotheken . 4
+## e. Visitation von Gemeinde- und Regionalbibliotheken 4 .
 
 ### § 9 <a id="art-9"></a>
 
 b. Beauftragter für Schul- und Gemeindebibliotheken
 
-## Der Beauftragte für Schul- und Gemeindebibliotheken fördert und beaufsichtigt die Gemeinde- und
+### 1 Der Beauftragte für Schul- und Gemeindebibliotheken fördert und beaufsichtigt die Gemeinde- und Regionalbibliotheken. Er führt die kantonale Beratungs- und Dokumentationsstelle für Bibliotheksfragen.
 
-<sup>1</sup>
+### 2 Ihm obliegen im besonderen die folgenden Aufgaben:
 
-## Regionalbibliotheken. Er führt die kantonale Beratungs- und Dokumentationsstelle für Bibliotheksfragen.
+## a. Beratung der Behörden und Bibliothekare bei Errichtung und Führung von Bibliotheken;
 
-## Ihm obliegen im besonderen die folgenden Aufgaben:
+## b. Planung der Organisation und des Ausbaus des allgemeinen öffentlichen Bibliothekswesens;
 
-<sup>2</sup>
+## c. Förderung der Zusammenarbeit unter den Bibliotheken;
 
-a.    Beratung der Behörden und Bibliothekare bei Errichtung und Führung von Bibliotheken;
+## d. Mithilfe bei der Aus- und Weiterbildung der Bibliothekare;
 
-b.   Planung der Organisation und des Ausbaus des allgemeinen öffentlichen Bibliothekswesens;
+## e. Begutachtung von Bibliotheksbauten und -einrichtungen;
 
-c.    Förderung der Zusammenarbeit unter den Bibliotheken;
+## f. Mitarbeit bei der Behandlung von Subventionsgesuchen;
 
-d.   Mithilfe bei der Aus- und Weiterbildung der Bibliothekare;
+## g. Führung einer kantonalen Bibliotheksstatistik und Berichterstattung.
 
-e.    Begutachtung von Bibliotheksbauten und -einrichtungen;
+### 3 Der Beauftragte ist von Amtes wegen Mitglied der kantonalen Kommission für Schul- und Gemeindebibliotheken.
 
-f.    Mitarbeit bei der Behandlung von Subventionsgesuchen;
+#### Art der Änderung
 
-g.    Führung einer kantonalen Bibliotheksstatistik und Berichterstattung.
+##### § 10 Schlussbestimmung <a id="art-10"></a>
 
-## Der Beauftragte ist von Amtes wegen Mitglied der kantonalen Kommission für Schul- und
+## Diese Verordnung tritt am 1. Januar 1979 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>3</sup>
+## Luzern, 23. Juni 1978
 
-## Gemeindebibliotheken.
+## Im Namen des Regierungsrates
 
-### Art der Änderung
+## Der Schultheiss: Wili
 
-#### § 10 Schlussbestimmung <a id="art-10"></a>
+## Der Staatsschreiber: Schwegler
 
-Diese Verordnung tritt am 1. Januar 1979 in Kraft. Sie ist zu veröffentlichen.
+\* G 1978 71
 
-Luzern, 23. Juni 1978
+1 SRL Nr. 400
 
-Im Namen des Regierungsrates
-
-Der Schultheiss: Wili
-
-Der Staatsschreiber: Schwegler * G 1978 71
-
-SRL Nr. 400
+2a Departementsbezeichnung 6 gemäss Organisationsgesetz vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 2 Fassung gemäss Änderung vom 10. Januar 1989, in Kraft seit dem 1. Januar 1989 (G 1989 7).
 
