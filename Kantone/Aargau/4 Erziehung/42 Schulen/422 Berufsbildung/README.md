@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [422.125](422.125%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20der%20beruflichen%20Bildung.md) | Verordnung über die Gebühren in der beruflichen Bildung |  | 2005-03-01 | 2005-03-01 |
 | [422.151](422.151%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Aufwendungen%20f%C3%BCr%20Lehrabschlusspr%C3%BCfungen%20im%20Rahmen%E2%80%A6.md) | Verordnung über die Entschädigung der Aufwendungen für Lehrabschlussprüfungen im Rahmen der Berufsbildungsgesetzgebung |  | 2001-04-01 | 2001-04-01 |
 | [422.320](422.320%20Dekret%20%C3%BCber%20die%20Kantonale%20Schule%20f%C3%BCr%20Berufsbildung.md) | Dekret über die Kantonale Schule für Berufsbildung |  | 2005-01-01 | 2005-01-01 |
 | [422.321](422.321%20Verordnung%20%C3%BCber%20die%20Kantonale%20Schule%20f%C3%BCr%20Berufsbildung.md) | Verordnung über die Kantonale Schule für Berufsbildung |  | 2005-01-01 | 2005-01-01 |
