@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [142.311](142.311%20Asylverordnung%201%20%C3%BCber%20Verfahrensfragen%20%28Asylverordnung%201%2C%20AsylV%201%29.md) | Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1) | AsylV 1 | 1999-10-01 | 2000-01-01 ([AS 1999 2302](https://fedlex.data.admin.ch/eli/oc/1999/359)) |
 | [142.312](142.312%20Asylverordnung%202%20%C3%BCber%20Finanzierungsfragen%20%28Asylverordnung%202%2C%20AsylV%202%29.md) | Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) | AsylV 2 | 1999-10-01 | 1999-10-01 ([AS 1999 2318](https://fedlex.data.admin.ch/eli/oc/1999/360)) |
 | [142.314](142.314%20Asylverordnung%203%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20%28Asylverordnung%203%2C%20AsylV%203%29.md) | Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3) | AsylV 3 | 1999-10-01 | 1999-10-01 ([AS 1999 2351](https://fedlex.data.admin.ch/eli/oc/1999/361)) |
+| [142.317](142.317%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Asylrekurskommission%20%28VOARK%29.md) | Verordnung vom 11. August 1999 über die Schweizerische Asylrekurskommission (VOARK) | VOARK | 1999-10-01 | 2000-01-01 ([AS 2000 291](https://fedlex.data.admin.ch/eli/oc/2000/57)) |
