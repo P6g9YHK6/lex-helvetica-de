@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.784.403.1](0.784.403.1%20Radioreglement%20%282005%29.md) | Radioreglement vom 17. November 1995 |  | 1998-06-01 | 1998-06-01 ([AS 2005 5673](https://fedlex.data.admin.ch/eli/oc/2005/778)) |
 | [0.784.403.198](0.784.403.198%20Briefwechsel%20mit%20Brasilien%20betreffend%20das%20Erteilen%20von%20Konzessionen%20f%C3%BCr%20Funkamateure%20%281971%29.md) | Briefwechsel vom 17. Februar/30. Juni 1971 zwischen der Schweiz und Brasilien betreffend das Erteilen von Konzessionen für Funkamateure |  | 1971-06-30 | 1971-06-30 ([AS 1991 1347](https://fedlex.data.admin.ch/eli/oc/1991/1347_1347_1347)) |
 | [0.784.403.245](0.784.403.245%20Notenaustausch-21.%20M%C3%A4rz%201990%20mit%20Chile%20betreffend%20das%20Erteilen%20von%20Konzessionen%20f%C3%BCr%20Funkamateure%20%281989%29.md) | Notenaustausch vom 19. Dezember 1989/21. März 1990 zwischen der Schweiz und Chile betreffend das Erteilen von Konzessionen für Funkamateure |  | 1990-03-21 | 1990-03-21 ([AS 1990 1990](https://fedlex.data.admin.ch/eli/oc/1990/1990_1990_1990)) |
 | [0.784.403.332](0.784.403.332%20Briefwechsel-10.%20Januar%201980%20mit%20Spanien%20betreffend%20das%20Erteilen%20von%20Konzessionen%E2%80%A6%20%281979%29.md) | Briefwechsel vom 18. April 1979/10. Januar 1980 zwischen der Schweiz und Spanien betreffend das Erteilen von Konzessionen für Funkamateure |  | 1980-01-25 | 1980-01-25 ([AS 1990 1992](https://fedlex.data.admin.ch/eli/oc/1990/1992_1992_1992)) |
