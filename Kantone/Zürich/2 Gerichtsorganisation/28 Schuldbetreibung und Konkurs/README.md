@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [281](281%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20zum%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG zum SchKG | 1999-07-01 | 1999-07-01 |
 | [281.1](281.1%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20die%20Gemeindeammann-%20und%20Betreibungs%C3%A4mter%20%28VBG%29.md) | Verordnung des Obergerichtes über die Gemeindeammann- und Betreibungsämter | VBG | 1999-01-01 | 1999-01-01 |
 | [282](282%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1973-12-03 | 1973-12-03 |
 | [283.1](283.1%20%C3%9Cbereinkunft%20mit%20der%20Krone%20W%C3%BCrttemberg%20betreffend%20die%20Konkursverh%C3%A4ltnisse%20und%20gleiche%20Behandlung%E2%80%A6.md) | Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen |  | 1825-12-12 | 1825-12-12 |
