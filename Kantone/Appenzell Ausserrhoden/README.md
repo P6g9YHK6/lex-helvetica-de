@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -11,5 +11,5 @@
 | [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/23%20Zivilrechtspflege/">23</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/24%20Schuldbetreibung%20und%20Konkurs/">24</a> Schuldbetreibung und Konkurs (1)</details> |
 | [4](4%20Erziehung%2C%20Kultur/) | Erziehung, Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%2C%20Kultur/42%20Kultur/">42</a> Kultur (2)</details> |
 | [5](5%20Landesverteidigung%2C%20Polizei/) | Landesverteidigung, Polizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung%2C%20Polizei/51%20Landesverteidigung/">51</a> Landesverteidigung (1)</details> |
-| [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/71%20Allgemeine%20Bestimmungen/">71</a> Allgemeine Bestimmungen (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Wasserbau%20und%20Wasserwirtschaft/">74</a> Wasserbau und Wasserwirtschaft (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/75%20Energie/">75</a> Energie (1)</details> |
+| [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/71%20Allgemeine%20Bestimmungen/">71</a> Allgemeine Bestimmungen (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Wasserbau%20und%20Wasserwirtschaft/">74</a> Wasserbau und Wasserwirtschaft (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/75%20Energie/">75</a> Energie (2)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/95%20Industrie%2C%20Gewerbe%20und%20Handel/">95</a> Industrie, Gewerbe und Handel (1)</details> |
