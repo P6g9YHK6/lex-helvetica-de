@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [510.413](510.413%20Verordnung%20%C3%BCber%20das%20Geheimschutzverfahren%20bei%20Auftr%C3%A4gen%20mit%20milit%C3%A4risch%E2%80%A6%20%28Geheimschutzverordnung%29.md) | Verordnung vom 29. August 1990 über das Geheimschutzverfahren bei Aufträgen mit militärisch klassifiziertem Inhalt (Geheimschutzverordnung) |  | 1991-01-01 | 1991-01-01 ([AS 1990 1774](https://fedlex.data.admin.ch/eli/oc/1990/1774_1774_1774)) |
+| [510.419](510.419%20Verordnung%20%C3%BCber%20die%20Abgabe%20von%20technischem%20Material%20und%20von%20besonderen%20Fahrzeugen%E2%80%A6.md) | Verordnung vom 1. Juni 1994 über die Abgabe von technischem Material und von besonderen Fahrzeugen des Sicherheitsdienstes der Armee an Dritte |  | 1994-07-01 | 1994-07-01 ([AS 1994 1664](https://fedlex.data.admin.ch/eli/oc/1994/1664_1664_1664)) |
