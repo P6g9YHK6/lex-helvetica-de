@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [711.55](711.55%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Schwyz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Schwyz über die Ausübung der Autobahnpolizei auf der im Kanton Schwyz liegenden Teilstrecke der N 3, Zubringer Schmerikon, zwischen der Verzweigung Doggen und der Kantonsgrenze St.Gallen–Schwyz |  | 1977-12-15 | 1977-12-15 |
 | [711.74](711.74%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Vorschriften%E2%80%A6.md) | Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften über die Schwerverkehrsabgabe und die Nationalstrassenabgabe |  | 1985-01-01 | 1985-01-01 |
 | [711.93](711.93%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20einer%20Motorfahrzeugpr%C3%BCfhalle%20in%20Mels.md) | Grossratsbeschluss über den Neubau einer Motorfahrzeugprüfhalle in Mels |  | 1978-12-07 | 1978-12-07 |
+| [711.96](711.96%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Motorfahrzeug-Pr%C3%BCfhalle%20Oberb%C3%BCren.md) | Grossratsbeschluss über die Erweiterung der Motorfahrzeug-Prüfhalle Oberbüren |  | 1990-07-01 | 1990-07-01 |
