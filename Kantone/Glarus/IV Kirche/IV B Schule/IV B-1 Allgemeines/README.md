@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV B/1/11](IV%20B-1-11%20Beitritt%20des%20Kantons%20Glarus%20zum%20Ostschweizerischen%20Schulabkommen%20%28Teilabkommen%20Sonderschulen%29.%E2%80%A6.md) | Beitritt des Kantons Glarus zum Ostschweizerischen Schulabkommen (Teilabkommen Sonderschulen). Vereinbarung betreffend die Uebernahme der Betriebsdefizite von Sonderschulen |  | 1988-11-29 | 1988-11-29 |
 | [IV B/1/4](IV%20B-1-4%20Beschluss%20%C3%BCber%20den%20Beginn%20der%20Schulpflicht%20und%20des%20Schuljahres.md) | Beschluss über den Beginn der Schulpflicht und des Schuljahres |  | 1986-12-17 | 1986-12-17 |
 | [IV B/1/8](IV%20B-1-8%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Glarus zum Konkordat über die Schulkoordination |  | 1971-04-28 | 1971-04-28 |
 | [IV B/1/9](IV%20B-1-9%20Richtlinien%20%C3%BCber%20Bau%2C%20Einrichtung%20und%20Betrieb%20der%20Sch%C3%BClerbibliotheken.md) | Richtlinien über Bau, Einrichtung und Betrieb der Schülerbibliotheken |  | 1988-01-26 | 1988-01-26 |
