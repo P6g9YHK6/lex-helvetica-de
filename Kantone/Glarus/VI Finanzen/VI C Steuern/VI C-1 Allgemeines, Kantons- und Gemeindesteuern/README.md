@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [VI C/1/5/2](VI%20C-1-5-2%20Quellensteuertarife.md) | Quellensteuertarife |  | 1800-01-01 | 1998-07-01 |
 | [VI C/1/7](VI%20C-1-7%20Verordnung%20%C3%BCber%20den%20Steuerbezug%20%28Steuerbezugsverordnung%2C%20StBV%29.md) | Verordnung über den Steuerbezug | Steuerbezugsverordnung, StBV | 2001-01-01 | 2001-01-01 |
 | [VI C/1/8](VI%20C-1-8%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Domizilgesellschaften.md) | Verordnung über die Besteuerung der Domizilgesellschaften |  | 1974-01-01 | 1974-01-01 |
+| [VI C/1/9](VI%20C-1-9%20Reglement%20%C3%BCber%20Beitr%C3%A4ge%20aus%20dem%20Ausgleichsfonds%20f%C3%BCr%20Effizienzverbesserungen.md) | Reglement über Beiträge aus dem Ausgleichsfonds für Effizienzverbesserungen |  | 2001-04-01 | 2001-04-01 |
