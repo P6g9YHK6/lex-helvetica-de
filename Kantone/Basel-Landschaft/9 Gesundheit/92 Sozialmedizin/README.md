@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [921.91](921.91%20Vertrag%20zwischen%20der%20Rennbahnklinik%20in%20Muttenz%20und%20dem%20Verband%20Basellandschaftlicher%20Krankenkassen.md) | Vertrag zwischen der Rennbahnklinik in Muttenz und dem Verband Basellandschaftlicher Krankenkassen |  | 1981-07-01 | 1981-07-01 |
 | [923](923%20Regierungsratsbeschluss%20betreffend%20die%20Tarife%20der%20%C3%A4rztlichen%20Leistungen%20und%20der%20Arzneien%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Tarife der ärztlichen Leistungen und der Arzneien für die Behandlung der bei der Schweizerischen Unfallversicherungsanstalt Versicherten |  | 1916-09-14 | 1916-09-14 |
 | [923.11](923.11%20Vereinbarung%20%C3%BCber%20den%20Taxpunktwert%20%28%C3%84rztetarif%29.md) | Vereinbarung über den Taxpunktwert | Ärztetarif | 1982-10-01 | 1982-10-01 |
+| [924.15](924.15%20Tarifvereinbarung%20inklusive%20Nachtrag%20I%20zwischen%20der%20Vereinigung%20Schweizerischer%20Krankenh%C3%A4user%E2%80%A6%20%28SVK%29.md) | Tarifvereinbarung inklusive Nachtrag I zwischen der Vereinigung Schweizerischer Krankenhäuser (VESKA) und dem Schweizerischen Verband für Gemeinschaftsaufgaben der Krankenkassen (SVK) |  | 1985-07-01 | 1985-07-01 |
 | [928.11](928.11%20Vertrag%20zwischen%20der%20Schweizerischen%20Zahn%C3%A4rzte-Gesellschaft%20und%20der%20Union%20Schweizerischer%E2%80%A6.md) | Vertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft und der Union Schweizerischer Krankenkassenverbände |  | 1979-01-01 | 1979-01-01 |
 | [929.11](929.11%20Vereinbarung%20%C3%BCber%20die%20Helikopterrettung%20nach%20Strassenverkehrsunf%C3%A4llen.md) | Vereinbarung über die Helikopterrettung nach Strassenverkehrsunfällen |  | 1979-03-01 | 1979-03-01 |
