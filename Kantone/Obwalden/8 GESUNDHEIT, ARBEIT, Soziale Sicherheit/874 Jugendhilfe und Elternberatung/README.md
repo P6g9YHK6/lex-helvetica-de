@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [874.1](874.1%20Gesetz%20%C3%BCber%20die%20Jugendhilfe%20%28KJFG%29.md) | Gesetz über die Jugendhilfe | KJFG | 1973-12-02 | 1973-12-02 |
+| [874.11](874.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Jugendhilfe.md) | Verordnung zum Gesetz über die Jugendhilfe |  | 1989-01-01 | 1989-01-01 |
+| [874.41](874.41%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Kinder-%20und%20Jugendheime%20sowie%20an%20Behinderteneinrichtungen.md) | Verordnung über Beiträge an Kinder- und Jugendheime sowie an Behinderteneinrichtungen |  | 1989-01-01 | 1989-01-01 |
