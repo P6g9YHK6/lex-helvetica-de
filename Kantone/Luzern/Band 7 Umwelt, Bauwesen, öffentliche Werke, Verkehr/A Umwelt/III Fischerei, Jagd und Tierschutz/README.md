@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -39,6 +39,7 @@
 | [175a](175a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ebersecken%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ebersecken mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [175b](175b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Dagmersellen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Dagmersellen mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [175c](175c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Nebikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Nebikon mit ihrer Einwohnergemeinde |  | 1993-09-14 | 1993-09-14 |
+| [175d](175d%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Willisau-Land%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Willisau-Land mit ihrer Einwohnergemeinde |  | 1994-01-31 | 1994-01-31 |
 | [176a](176a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Sch%C3%BCpfheim%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Schüpfheim mit ihrer Einwohnergemeinde |  | 1990-10-23 | 1990-10-23 |
 | [176b](176b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Escholzmatt%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Escholzmatt mit ihrer Einwohnergemeinde |  | 1992-10-20 | 1992-10-20 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
