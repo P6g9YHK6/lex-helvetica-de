@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 2005-01-01 ([FR 2005_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1977/pdf_file)) |
 | [122.73.10](122.73.10%20Verordnung%20%C3%BCber%20die%20Anpassung%20des%20Gesetzes%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%E2%80%A6.md) | Verordnung über die Anpassung des Gesetzes über die Pensionskasse des Staatspersonals an die Änderungen des BVG und des FZG sowie deren Verordnungen |  | 2005-01-01 | 2005-01-01 |
 | [122.73.12](122.73.12%20Verordnung%20%C3%BCber%20den%20Anschluss%20von%20ausw%C3%A4rtigen%20Institutionen%20an%20die%20Pensionskasse%20des%20Staatspersonals.md) | Verordnung über den Anschluss von auswärtigen Institutionen an die Pensionskasse des Staatspersonals |  | 2005-01-01 | 2005-01-01 |
 | [122.73.13](122.73.13%20Beschluss%20%C3%BCber%20die%20Arbeitsweise%20des%20Vorstands%20der%20Pensionskasse%20des%20Staatspersonals.md) | Beschluss über die Arbeitsweise des Vorstands der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
