@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [790.424](790.424%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFr%C3%B6schenegg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz |  | 1999-02-01 | 1999-02-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
+| [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSommerhalde%C2%BB%2C%20Tecknau.md) | Verordnung über das Naturschutzgebiet «Sommerhalde», Tecknau |  | 1997-03-01 | 1997-03-01 |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
