@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.300](410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen.md) | Ordnung über die Überschreitung der gesetzlichen Klassengrössen |  | 1978-10-25 | 1978-10-25 |
 | [410.400](410.400%20Verordnung%20%C3%BCber%20Anmeldefristen%20bei%20Sch%C3%BCleraufnahmen.md) | Verordnung über Anmeldefristen bei Schüleraufnahmen |  | 2000-07-01 | 2000-07-01 |
+| [410.500](410.500%20Ordnung%20f%C3%BCr%20den%20Religionsunterricht.md) | Ordnung für den Religionsunterricht |  | 2003-08-11 | 2003-08-11 |
 | [410.600](410.600%20Verordnung%20betreffend%20Verwaltung%20und%20Verwendung%20der%20Schulfonds%20in%20Riehen%20und%20Bettingen%20sowie%E2%80%A6.md) | Verordnung betreffend Verwaltung und Verwendung der Schulfonds in Riehen und Bettingen sowie des Schulfonds der Primarschule Kleinbasel |  | 2001-09-09 | 2001-09-09 |
 | [410.800](410.800%20Ordnung%20des%20Instituts%20f%C3%BCr%20Unterrichtsfragen%20und%20Lehrkr%C3%A4ftefortbildung%20des%20Kantons%20Basel-Stadt%20%28ULEF%29.md) | Ordnung des Instituts für Unterrichtsfragen und Lehrkräftefortbildung des Kantons Basel-Stadt (ULEF) |  | 2000-07-01 | 2000-07-01 |
