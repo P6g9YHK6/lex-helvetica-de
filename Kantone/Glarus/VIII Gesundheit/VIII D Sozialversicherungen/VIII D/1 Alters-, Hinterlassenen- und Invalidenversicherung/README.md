@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII D](VIII%20D/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D/13%20Erg%C3%A4nzungsleistungen%20zu%20Alters-%2C%20Hinterlassenen%E2%80%A6/">VIII D/13</a> Ergänzungsleistungen zu Alters-, Hinterlassenen- und Invalidenversicherung (1)</details> |
+| [VIII D](VIII%20D/) | Erlasse ohne SR-Nummer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D/11%20Alters-%20und%20Hinterlassenenversicherung/">VIII D/11</a> Alters- und Hinterlassenenversicherung (1)<br>📂 <a href="VIII%20D/13%20Erg%C3%A4nzungsleistungen%20zu%20Alters-%2C%20Hinterlassenen%E2%80%A6/">VIII D/13</a> Ergänzungsleistungen zu Alters-, Hinterlassenen- und Invalidenversicherung (1)</details> |
