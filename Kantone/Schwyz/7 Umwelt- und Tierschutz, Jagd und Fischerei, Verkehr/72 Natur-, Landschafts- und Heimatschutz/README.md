@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [722.113](722.113%20Verordnung%20zum%20Schutze%20des%20Nuoler%20Riedes.md) | Verordnung zum Schutze des Nuoler Riedes |  | 1980-05-16 | 1980-05-16 |
 | [722.114](722.114%20Verordnung%20zum%20Schutze%20der%20B%C3%A4tzimatt.md) | Verordnung zum Schutze der Bätzimatt |  | 1983-11-11 | 1983-11-11 |
 | [722.211](722.211%20Verordnung%20zum%20Schutze%20der%20Gebiete%20S%C3%A4gel%20und%20Schutt%20sowie%20des%20Lauerzersees.md) | Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees |  | 1987-01-01 | 1987-01-01 |
+| [722.311](722.311%20Verordnung%20zum%20Schutze%20der%20Hochmoorebene%20Biberbrugg-Rothenthurm.md) | Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm |  | 1988-04-01 | 1988-04-01 |
 | [722.411](722.411%20Verordnung%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pflanzen.md) | Verordnung über den Schutz wildwachsender Pflanzen |  | 1979-08-20 | 1979-08-20 |
 | [722.412](722.412%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20wildwachsenden%20Pilze.md) | Verordnung über den Schutz der wildwachsenden Pilze |  | 1979-08-20 | 1979-08-20 |
