@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [195.1](195.1%20Vereinigungs-Urkunde.md) | Vereinigungs-Urkunde |  | 1815-11-07 | 1815-11-07 |
 | [195.2](195.2%20%C3%9Cbereinkunft%20wegen%20der%20Wiederherstellung%20und%20neuen%20Umschreibung%20des%20Bisthums%20Basel.md) | Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel |  | 1828-03-26 | 1828-03-26 |
+| [195.3](195.3%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Lucern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md) | Übereinkunft zwischen den hohen Ständen Lucern, Bern, Solothurn und Zug für die Organisation des Bisthums Basel |  | 1828-03-26 | 1828-03-26 |
