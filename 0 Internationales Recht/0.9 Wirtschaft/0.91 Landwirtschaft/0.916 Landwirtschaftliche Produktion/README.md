@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.916.443.916.31](0.916.443.916.31%20Tierseuchen%C3%BCbereinkommen%20mit%20%C3%96sterreich%20%281947%29.md) | Tierseuchenübereinkommen vom 30. April 1947 zwischen der Schweiz und Österreich |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20%C3%9Cbereinkommen%20mit%20Frankreich%20betreffend%20den%20Veterin%C3%A4rpolizeidienst%20%28Viehseuchen%29%E2%80%A6%20%281914%29.md) | Übereinkommen vom 11. Juli 1914 zwischen der Schweiz und Frankreich betreffend den Veterinärpolizeidienst (Viehseuchen) im internationalen Bahnhof Vallorbe |  | 1915-04-26 | 1915-04-26 ([AS 31 135](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
