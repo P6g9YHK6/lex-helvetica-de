@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20das%20Strafregister%20und%20die%20Leumundszeugnisse.md) | Verordnung über das Strafregister und die Leumundszeugnisse |  | 1992-09-01 | 1992-09-01 |
+| [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 1995-02-28 |
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
 | [350.400](350.400%20Vereinbarung%20der%20Kantone%20Z%C3%BCrich%2C%20Glarus%2C%20Schaffhausen%2C%20Appenzell%20AR%2C%20Appenzell%20IR%2C%20St.%20Gallen%E2%80%A6.md) | Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell AR, Appenzell IR, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht |  | 1989-01-01 | 1989-01-01 |
