@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [831.1](831.1%20Vollziehungsverordnung%20zum%20Bundesbeschluss%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%E2%80%A6.md) | Vollziehungsverordnung zum Bundesbeschluss über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen |  | 1941-11-19 | 1941-11-19 |
+| [831.52](831.52%20Regierungsratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20Privathaushalt.md) | Regierungsratsbeschluss über den Normalarbeitsvertrag Privathaushalt |  | 1985-01-01 | 1985-01-01 ([ZG 22/107](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2082/pdf_file)) |
 | [831.521-A2](831.521-A2%20Normalarbeitsvertrag%20Privathaushalt.md) | Normalarbeitsvertrag Privathaushalt |  | 1985-01-01 | 1985-01-01 |
