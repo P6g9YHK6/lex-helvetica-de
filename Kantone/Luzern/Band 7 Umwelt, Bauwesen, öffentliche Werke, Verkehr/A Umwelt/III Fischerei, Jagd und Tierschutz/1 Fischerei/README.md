@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [985](985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962 |  | 1971-03-30 | 1971-03-30 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 1976-10-15 |
 | [628b](628b%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20land-%20und%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der land- und forstwirtschaftlichen Grundstücke |  | 1982-12-18 | 1982-12-18 |
+| [628c](628c%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der forstwirtschaftlichen Grundstücke |  | 1987-01-01 | 1987-01-01 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
