@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [76.1](76.1%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28EntG%29.md) | Gesetz über die Enteignung | EntG | 1984-07-01 | 1984-07-01 ([FR BL/AGS 1984 f 28 / d 30](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10577/pdf_file)) |
 | [76.61](76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md) | Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung |  | 1931-08-29 | 1931-08-29 |
