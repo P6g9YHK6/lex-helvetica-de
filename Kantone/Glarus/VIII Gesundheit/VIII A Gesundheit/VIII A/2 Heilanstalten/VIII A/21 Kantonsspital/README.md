@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII A](VIII%20A/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A/211%20Allgemeines/">VIII A/211</a> Allgemeines (1)<br>📂 <a href="VIII%20A/212%20Ausbildung/">VIII A/212</a> Ausbildung (2)<br>📂 <a href="VIII%20A/215%20Fonds/">VIII A/215</a> Fonds (1)</details> |
+| [VIII A](VIII%20A/) | Erlasse ohne SR-Nummer | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A/211%20Allgemeines/">VIII A/211</a> Allgemeines (1)<br>📂 <a href="VIII%20A/212%20Ausbildung/">VIII A/212</a> Ausbildung (2)<br>📂 <a href="VIII%20A/214%20Personal/">VIII A/214</a> Personal (1)<br>📂 <a href="VIII%20A/215%20Fonds/">VIII A/215</a> Fonds (1)</details> |
