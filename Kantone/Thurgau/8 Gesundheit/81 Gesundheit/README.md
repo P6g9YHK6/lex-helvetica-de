@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [814](814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/">814.3</a> Gewässerschutz- und Abfallbeseitigungsanlagen (5)</details> |
+| [814](814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/">814.3</a> Gewässerschutz- und Abfallbeseitigungsanlagen (6)</details> |
