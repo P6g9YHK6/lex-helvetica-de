@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [III F/7](III%20F-7%20Tarif%20f%C3%BCr%20die%20Entsch%C3%A4digung%20des%20%C3%B6ffentlichen%20Verteidigers.md) | Tarif für die Entschädigung des öffentlichen Verteidigers |  | 1984-01-01 | 1984-01-01 |
 | [III F/8](III%20F-8%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Verh%C3%B6ramt%20des%20Kantons%20Glarus.md) | Geschäftsreglement für das Verhöramt des Kantons Glarus |  | 1991-03-25 | 1991-03-25 |
 | [III F/9/1](III%20F-9-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Glarus zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-05-01 | 1994-05-01 |
+| [III F/9/2](III%20F-9-2%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-08-23 | 1994-08-23 |
