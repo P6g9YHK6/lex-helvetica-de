@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.51](0.51%20Milit%C3%A4rische%20Verteidigung/) | Militärische Verteidigung | <details><summary>39 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.510%20Status%20von%20Angeh%C3%B6rigen%20der%20Armee/">0.510</a> Status von Angehörigen der Armee (3)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.512%20Zusammenarbeit%20bei%20der%20milit%C3%A4rischen%20Ausbildung/">0.512</a> Zusammenarbeit bei der militärischen Ausbildung (6)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.515%20Kriegsverh%C3%BCtung/">0.515</a> Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität (26)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.518%20Schutz%20der%20Kriegsopfer/">0.518</a> Schutz der Kriegsopfer (4)</details> |
+| [0.51](0.51%20Milit%C3%A4rische%20Verteidigung/) | Militärische Verteidigung | <details><summary>40 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.510%20Status%20von%20Angeh%C3%B6rigen%20der%20Armee/">0.510</a> Status von Angehörigen der Armee (3)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.512%20Zusammenarbeit%20bei%20der%20milit%C3%A4rischen%20Ausbildung/">0.512</a> Zusammenarbeit bei der militärischen Ausbildung (7)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.515%20Kriegsverh%C3%BCtung/">0.515</a> Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität (26)<br>📂 <a href="0.51%20Milit%C3%A4rische%20Verteidigung/0.518%20Schutz%20der%20Kriegsopfer/">0.518</a> Schutz der Kriegsopfer (4)</details> |
 | [0.52](0.52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/) | Bevölkerungs- und Zivilschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/0.520%20Schutz%20von%20Kulturgut/">0.520</a> Schutz von Kulturgut (3)</details> |
