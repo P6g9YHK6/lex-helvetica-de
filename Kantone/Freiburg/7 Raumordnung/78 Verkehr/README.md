@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [780](780%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="780%20Allgemeine%20Bestimmungen/780.1%20Mobilit%C3%A4tsgesetz%20%28MobG%29.md">780.1</a> Mobilitätsgesetz</details> |
 | [781](781%20Strassenverkehr/) | Strassenverkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="781%20Strassenverkehr/781.1%20Gesetz%20zur%20Ausf%C3%BChrung%20der%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr%20%28AGSVG%29.md">781.1</a> Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr<br>📄 <a href="781%20Strassenverkehr/781.16%20Beschluss%20%C3%BCber%20die%20Strassenverkehrsgeb%C3%BChren.md">781.16</a> Beschluss über die Strassenverkehrsgebühren<br>📄 <a href="781%20Strassenverkehr/781.31%20Beschluss%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Motorfahrzeugen%20ausserhalb%20der%20Strassen.md">781.31</a> Beschluss über die Benützung von Motorfahrzeugen ausserhalb der Strassen</details> |
 | [782](782%20Eisenbahnen/) | Eisenbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="782%20Eisenbahnen/782.5%20Dekret%20betreffend%20die%20Errichtung%20der%20Gesellschaft%20der%20Freiburgischen%20Eisenbahnen.md">782.5</a> Dekret betreffend die Errichtung der Gesellschaft der Freiburgischen Eisenbahnen</details> |
 | [784](784%20Seilbahnen/) | Seilbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="784%20Seilbahnen/784.2%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md">784.2</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte</details> |
