@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [II A/6/1](II%20A-6-1%20Gesetz%20%C3%BCber%20das%20Personalwesen%20%28Personalgesetz%29.md) | Gesetz über das Personalwesen | Personalgesetz | 2002-07-01 | 2002-07-01 |
 | [II A/6/5](II%20A-6-5%20Reglement%20%C3%BCber%20die%20Anstellungsbedingungen%20des%20Strassenunterhaltspersonals%20der%20Baudirektion.md) | Reglement über die Anstellungsbedingungen des Strassenunterhaltspersonals der Baudirektion |  | 1999-01-01 | 1999-01-01 |
 | [II A/6/6](II%20A-6-6%20Verordnung%20%C3%BCber%20Arbeitszeit%2C%20Ferien%20und%20Urlaube%20der%20Staatsbediensteten.md) | Verordnung über Arbeitszeit, Ferien und Urlaube der Staatsbediensteten |  | 1996-01-01 | 1996-01-01 |
 | [II A/6/7](II%20A-6-7%20Reglement%20%C3%BCber%20die%20gleitende%20Arbeitszeit%20%28Arbeitszeitverordnung%2C%20AZV%29.md) | Reglement über die gleitende Arbeitszeit | Arbeitszeitverordnung, AZV | 1999-01-01 | 1999-01-01 |
