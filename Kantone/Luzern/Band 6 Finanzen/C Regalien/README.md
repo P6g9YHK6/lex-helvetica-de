@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [293](293%20Dekret%20%C3%BCber%20die%20Vereinigung%20der%20Gemeinden%20Hitzkirch%20und%20Sulz%20zu%20einem%20Betreibungskreis.md) | Dekret über die Vereinigung der Gemeinden Hitzkirch und Sulz zu einem Betreibungskreis |  | 1975-01-01 | 1975-01-01 |
 | [299](299%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1972-07-16 | 1972-07-16 |
+| [676](676%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
