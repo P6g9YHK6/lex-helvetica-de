@@ -1,0 +1,11 @@
+# 📂 AR 222.2: Arbeitsvertrag
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [222.215](222.215%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen.md) | Verordnung zum Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen |  | 1957-03-25 | 1957-03-25 |
