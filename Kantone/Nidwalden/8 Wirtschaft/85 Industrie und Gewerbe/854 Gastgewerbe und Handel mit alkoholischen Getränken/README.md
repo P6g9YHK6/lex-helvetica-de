@@ -1,0 +1,11 @@
+# 📂 NW 854: Gastgewerbe und Handel mit alkoholischen Getränken
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [854.11](854.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Handel%E2%80%A6%20%28Gastgewerbeverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken | Gastgewerbeverordnung | 1997-01-01 | 1997-01-01 |
