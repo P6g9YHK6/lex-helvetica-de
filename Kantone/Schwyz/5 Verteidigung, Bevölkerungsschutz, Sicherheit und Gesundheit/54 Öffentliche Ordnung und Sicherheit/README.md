@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [541.211](541.211%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition |  | 1999-01-01 | 1999-01-01 |
 | [542.210](542.210%20Kantonale%20Vollzugsverordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%E2%80%A6.md) | Kantonale Vollzugsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1998-10-01 | 1998-10-01 |
 | [543.110](543.110%20Verordnung%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20%C3%B6ffentlicher%20Zeltpl%C3%A4tze.md) | Verordnung über die Errichtung und den Betrieb öffentlicher Zeltplätze |  | 1974-03-01 | 1974-03-01 |
 | [544.110](544.110%20Verordnung%20betreffend%20Sammlungen%20zu%20wohlt%C3%A4tigen%20und%20gemeinn%C3%BCtzigen%20Zwecken.md) | Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken |  | 1946-01-25 | 1946-01-25 |
