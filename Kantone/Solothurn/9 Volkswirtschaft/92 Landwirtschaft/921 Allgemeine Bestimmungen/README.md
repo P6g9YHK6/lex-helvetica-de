@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [921.11](921.11%20Landwirtschaftsgesetz.md) | Landwirtschaftsgesetz |  | 1997-07-01 | 2004-03-01 ([SO GS 98, 312](https://bgs.so.ch/api/de/change_documents/file_dictionaries/183/pdf_file)) |
-| [921.12](921.12%20Allgemeine%20Landwirtschaftsverordnung%20%28ALV%29.md) | Allgemeine Landwirtschaftsverordnung | ALV | 1997-08-01 | 1997-08-01 |
+| [921.12](921.12%20Allgemeine%20Landwirtschaftsverordnung%20%28ALV%29.md) | Allgemeine Landwirtschaftsverordnung | ALV | 1997-08-01 | 2005-01-01 ([SO GS 99, 221](https://bgs.so.ch/api/de/change_documents/file_dictionaries/268/pdf_file)) |
