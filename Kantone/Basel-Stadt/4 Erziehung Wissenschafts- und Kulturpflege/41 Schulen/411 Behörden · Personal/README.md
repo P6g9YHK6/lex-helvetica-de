@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 1989-02-05 |
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrkr%C3%A4fte.md) | Ordnung über Auftrag und Arbeitszeit der Lehrkräfte |  | 2000-07-01 | 2000-07-01 |
+| [411.520](411.520%20Verordnung%20betreffend%20den%20%C3%9Cbertritt%20von%20Lehrkr%C3%A4ften%20an%20die%20Orientierungsschule%E2%80%A6%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung betreffend den Übertritt von Lehrkräften an die Orientierungsschule und an die Weiterbildungsschule | Übertrittsverordnung | 2000-07-01 | 2000-07-01 |
 | [411.690](411.690%20Ordnung%20f%C3%BCr%20die%20Rektoren.md) | Ordnung für die Rektoren |  | 2000-07-01 | 2000-07-01 |
 | [411.700](411.700%20Ordnung%20f%C3%BCr%20die%20Konrektoren%20der%20oberen%20Schulen.md) | Ordnung für die Konrektoren der oberen Schulen |  | 2000-07-01 | 2000-07-01 |
