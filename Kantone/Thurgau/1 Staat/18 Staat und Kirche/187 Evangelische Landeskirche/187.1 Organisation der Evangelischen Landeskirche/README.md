@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [187.121](187.121%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20zur%20Kirchenordnung.md) | Verordnung der Evangelischen Synode des Kantons Thurgau zur Kirchenordnung vom 20. Februar 1978 |  | 2000-07-01 | 2000-07-01 |
 | [187.122](187.122%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C2%ABKirche%2C%20Kind%20und%20Jugend%C2%BB.md) | Verordnung der Evangelischen Synode des Kantons Thurgau «Kirche, Kind und Jugend» |  | 2000-01-01 | 2000-01-01 |
 | [187.124](187.124%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Visitationen.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Visitationen |  | 1973-01-01 | 1973-01-01 |
+| [187.14](187.14%20Gesch%C3%A4ftsreglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau.md) | Geschäftsreglement der Evangelischen Synode des Kantons Thurgau |  | 2003-11-24 | 2003-11-24 |
 | [187.144](187.144%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Abgeltung%20von%20kirchlichen%20Diensten%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Abgeltung von kirchlichen Diensten zwischen Kirchgemeinden |  | 2002-04-01 | 2002-04-01 |
 | [187.153](187.153%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20zum%20kirchlichen%20Stimm-%20und%20Wahlrecht.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht |  | 2003-08-20 | 2003-08-20 |
 | [187.16](187.16%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20zum%20kirchlichen%20Stimm-%20und%20Wahlrecht%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht --> 187.153 |  | 2003-08-20 | 2003-08-20 |
