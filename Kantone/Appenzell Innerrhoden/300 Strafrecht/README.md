@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [331](331%20Verordnung%20%C3%BCber%20das%20Jugendstrafrecht%20%28Jugendlichen-Verordnung%29.md) | Verordnung über das Jugendstrafrecht | Jugendlichen-Verordnung | 1997-01-01 | 1997-01-01 |
 | [366](366%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Appenzell%20A.%20Rh.%20und%20der%20Standeskommission%20des%20Kantons%E2%80%A6.md) | Vertrag zwischen der Regierung des Kantons Appenzell A. Rh. und der Standeskommission des Kantons Appenzell I. Rh. betreffend Unterbringung von Strafgefangenen und Zwangsarbeitern |  | 1895-11-23 | 1895-11-23 |
 | [368](368%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20administrativ%E2%80%A6.md) | Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der administrativ internierten Männer des Kantons Appenzell I. Rh. in der Arbeitsanstalt St. Johannsen |  | 1925-01-01 | 1925-01-01 |
 | [369](369%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20Gefangenen%E2%80%A6.md) | Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der Gefangenen des Kantons Appenzell I. Rh. in der Strafanstalt Witzwil |  | 1925-01-01 | 1925-01-01 |
