@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [439.29](439.29%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20BEJUNE-Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der BEJUNE-Vereinbarung über die Mobilität der Schülerinnen und Schüler von allgemein bildenden Schulen der Sekundarstufe II in den Kantonen Bern, Jura und Neuenburg |  | 2001-08-01 | 2001-08-01 |
+| [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-01-01 | 1998-01-01 |
 | [439.25-1](439.25-1%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2001-01-01 | 2001-01-01 |
