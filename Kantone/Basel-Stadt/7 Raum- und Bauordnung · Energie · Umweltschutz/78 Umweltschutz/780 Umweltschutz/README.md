@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [780.200](780.200%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20im%20Kanton%20Basel-Stadt%20%28UVPV%20BS%29.md) | Verordnung über die Umweltverträglichkeitsprüfung im Kanton Basel-Stadt | UVPV BS | 2001-01-01 | 2001-01-01 |
 | [780.400](780.400%20Gesetz%20betreffend%20den%20Schutz%20der%20Bev%C3%B6lkerung%20vor%20Atomkraftwerken.md) | Gesetz betreffend den Schutz der Bevölkerung vor Atomkraftwerken |  | 1988-08-01 | 1988-08-01 |
 | [780.500](780.500%20Verordnung%20betreffend%20die%20Einf%C3%BChrung%20des%20Kernenergiehaftpflichtgesetzes%20des%20Bundes.md) | Verordnung betreffend die Einführung des Kernenergiehaftpflichtgesetzes des Bundes |  | 1984-01-01 | 1984-01-01 |
