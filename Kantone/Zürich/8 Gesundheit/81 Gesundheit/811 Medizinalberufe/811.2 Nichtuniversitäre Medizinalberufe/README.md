@@ -1,0 +1,12 @@
+# 📂 ZH 811.2: Nichtuniversitäre Medizinalberufe
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [811.35](811.35%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
+| [811.351](811.351%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%E2%80%A6.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
