@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.632.291.361](0.632.291.361%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Regelung%20allgemeiner%20Zollfragen%20%281958%29.md) | Abkommen vom 21. November 1958 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Regelung allgemeiner Zollfragen |  | 1960-05-01 | 1960-05-01 ([AS 1960 406](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
 | [0.632.291.721](0.632.291.721%20Tarif%C3%BCbereinkunft%20mit%20der%20Benelux%20%281959%29.md) | Tarifübereinkunft vom 21. April 1959 mit der Benelux |  | 1960-01-01 | 1960-01-01 ([AS 1959 1891](https://fedlex.data.admin.ch/eli/oc/1959/1891_1954_1967)) |
 | [0.632.291.722](0.632.291.722%20Briefwechsel%20mit%20der%20Benelux%20betreffend%20die%20Aufhebungen%20des%20Einfuhrzolles%20von%20bestimmten%E2%80%A6%20%281958%29.md) | Briefwechsel vom 14. November 1958 mit der Benelux betreffend die Aufhebungen des Einfuhrzolles von bestimmten schweizerischen Maschinen |  | 1960-01-01 | 1960-01-01 ([AS 1959 1904](https://fedlex.data.admin.ch/eli/oc/1959/1904_1966_1981)) |
+| [0.632.292.321](0.632.292.321%20Briefwechsel%20mit%20Kanada%20betreffend%20K%C3%A4seexporte%20%281979%29.md) | Briefwechsel vom 10./11. Juli 1979 zwischen der Schweiz und Kanada betreffend Käseexporte |  | 1979-07-11 | 1979-07-11 ([AS 1979 2604](https://fedlex.data.admin.ch/eli/oc/1979/2604_2611_2611)) |
 | [0.632.293.141](0.632.293.141%20Protokoll%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20betreffend%20die%20Z%C3%B6lle%20%281959%29.md) | Protokoll vom 28. Februar 1959 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark betreffend die Zölle |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20der%20Konzessionen%2C%20die%20die%20d%C3%A4nische%20Regierung%20der%20schweizerischen%20Regierung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die die dänische Regierung der schweizerischen Regierung gewährt (mit Briefwechsel) |  | 1958-10-31 | 1958-10-31 ([AS 1959 1907](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.321](0.632.293.321%20Briefwechsel%20mit%20Spanien%20%281962%29.md) | Briefwechsel vom 29. Oktober 1962 zwischen der Schweiz und Spanien |  | 1963-08-28 | 1963-08-28 ([AS 1963 752](https://fedlex.data.admin.ch/eli/oc/1963/752_746_774)) |
