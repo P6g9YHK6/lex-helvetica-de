@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [419.100](419.100%20Schulgeldverordnun.md) | Schulgeldverordnun |  | 2000-07-01 | 2000-07-01 |
 | [419.300](419.300%20Kursgeldverordnung%20f%C3%BCr%20Berufsschulen%20%28Geb%C3%BChrenverordnung%20Berufsbildung%29.md) | Kursgeldverordnung für Berufsschulen | Gebührenverordnung Berufsbildung | 2001-08-13 | 2001-08-13 |
+| [419.510](419.510%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Beitritt zur interkantonalen Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 2001-09-01 | 2001-09-01 |
 | [419.550](419.550%20Regierungsratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2001-01-01 |
 | [419.700](419.700%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%202000%E2%80%A6%20%28RSA%202009%29.md) | Grossratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens 2000 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden | RSA 2009 | 2000-08-01 | 2000-08-01 |
 | [419.800](419.800%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2001-05-24 | 2001-05-24 |
