@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [521.4](521.4%20Sektionschefs/) | Sektionschefs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="521.4%20Sektionschefs/521.47%20Wiederholungskurse%20f%C3%BCr%20stellungspflichtige%20J%C3%BCnglinge-Erstellen%20der%20Verzeichnisse%E2%80%A6.md">521.47</a> Wiederholungskurse für stellungspflichtige Jünglinge / Erstellen der Verzeichnisse der stellungspflichtigen Jünglinge durch die Sektionschefs</details> |
+| [521.4](521.4%20Sektionschefs/) | Sektionschefs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="521.4%20Sektionschefs/521.41%20Verordnung%20%C3%BCber%20die%20Sektionskreise.md">521.41</a> Verordnung über die Sektionskreise<br>📄 <a href="521.4%20Sektionschefs/521.47%20Wiederholungskurse%20f%C3%BCr%20stellungspflichtige%20J%C3%BCnglinge-Erstellen%20der%20Verzeichnisse%E2%80%A6.md">521.47</a> Wiederholungskurse für stellungspflichtige Jünglinge / Erstellen der Verzeichnisse der stellungspflichtigen Jünglinge durch die Sektionschefs</details> |
