@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [633.150](633.150%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Glarus%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Glarus betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1930-12-31 | 1930-12-31 |
 | [633.160](633.160%20Vereinbarung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Aargau%20und%20Thurgau%20betreffend%20Befreiung%E2%80%A6.md) | Vereinbarung zwischen den Regierungsräten der Kantone Aargau und Thurgau betreffend Befreiung von der Erbschaftssteuer |  | 1932-01-01 | 1932-01-01 |
 | [633.170](633.170%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Waadt%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Waadt betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1938-02-18 | 1938-02-18 |
+| [633.180](633.180%20Vereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Schaffhausen%20einerseits%20und%20der%20Regierung%E2%80%A6.md) | Vereinbarung zwischen der Regierung des Kantons Schaffhausen einerseits und der Regierung des Kantons Aargau anderseits betreffend Befreiung von der Erbschafts- oder Schenkungssteuer auf Zuwendungen für öffentliche oder gemeinnützige Zwecke |  | 1948-08-03 | 1948-08-03 |
