@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [921.0](921.0%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Waldgesetz%2C%20WaG%29.md) | Bundesgesetz vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) | WaG | 1993-01-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [921.552.1](921.552.1%20Verordnung%20%C3%BCber%20forstliches%20Vermehrungsgut.md) | Verordnung vom 29. November 1994 über forstliches Vermehrungsgut |  | 1995-01-01 | 1995-01-01 ([AS 1995 231](https://fedlex.data.admin.ch/eli/oc/1995/231_231_231)) |
