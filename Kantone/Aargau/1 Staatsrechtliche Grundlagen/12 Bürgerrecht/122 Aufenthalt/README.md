@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.100](122.100%20Gesetz%20%C3%BCber%20die%20Niederlassung%20und%20den%20Aufenthalt%20der%20Schweizer.md) | Gesetz über die Niederlassung und den Aufenthalt der Schweizer |  | 1984-05-01 | 1984-05-01 |
+| [122.511](122.511%20Verordnung%20zu%20den%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht%20%28VZwAR%29.md) | Verordnung zu den Zwangsmassnahmen im Ausländerrecht | VZwAR | 2003-07-01 | 2003-07-01 |
