@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.191.116.541](0.191.116.541%20Konsular-%C3%9Cbereinkunft%20mit%20Portugal%20%281883%29.md) | Konsular-Übereinkunft vom 27. August 1883 zwischen der Schweiz und Portugal |  | 1988-01-13 | 1988-01-13 ([AS 10 443](https://fedlex.data.admin.ch/eli/oc/10/443_402_443)) |
 | [0.191.116.631](0.191.116.631%20Konsularvertrag%20mit%20Rum%C3%A4nien%20%281880%29.md) | Konsularvertrag vom 14. Februar 1880 zwischen der Schweiz und Rumänien |  | 1881-01-31 | 1881-01-31 ([AS 5 282](https://fedlex.data.admin.ch/eli/oc/5/282_263_282)) |
