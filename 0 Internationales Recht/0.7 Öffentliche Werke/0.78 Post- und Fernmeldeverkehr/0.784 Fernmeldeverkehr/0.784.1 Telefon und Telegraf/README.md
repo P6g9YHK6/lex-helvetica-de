@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.784.16](0.784.16%20Internationaler%20Fernmeldevertrag%20%281982%29.md) | Internationaler Fernmeldevertrag vom 6. November 1982 (mit Anlagen, Schlussprotokoll und Zusatzprotokoll) |  | 1985-04-01 | 2004-12-27 ([AS 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.161](0.784.161%20Fakultatives%20Zusatzprotokoll%20zum%20Internationalen%20Fernmeldevertrag%20%281982%29.md) | Fakultatives Zusatzprotokoll vom 6. November 1982 zum Internationalen Fernmeldevertrag |  | 1985-05-01 | 1985-05-01 ([AS 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.162](0.784.162%20Internationales%20Telegrafenreglement%20%281973%29.md) | Internationales Telegrafenreglement vom 11. April 1973 |  | 1974-09-01 | 1974-09-01 ([AS 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.163](0.784.163%20Internationales%20Telefonreglement%20%281973%29.md) | Internationales Telefonreglement vom 11. April 1973 |  | 1974-09-01 | 1974-09-01 ([AS 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
