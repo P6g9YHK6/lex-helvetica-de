@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.01](813.01%20Giftverordnung%20%28GV%29.md) | Giftverordnung vom 19. September 1983 (GV) | GV | 1983-12-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [813.01](813.01%20Giftverordnung%20%28GV%29.md) | Giftverordnung vom 19. September 1983 (GV) | GV | 1983-12-01 | 2002-06-01 ([AS 2002 1406](https://fedlex.data.admin.ch/eli/oc/2002/218)) |
 | [813.016.5](813.016.5%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md) | Verordnung vom 2. Februar 2000 über die Gute Laborpraxis (GLPV) | GLPV | 2000-03-01 | 2000-03-01 ([AS 2000 548](https://fedlex.data.admin.ch/eli/oc/2000/99)) |
