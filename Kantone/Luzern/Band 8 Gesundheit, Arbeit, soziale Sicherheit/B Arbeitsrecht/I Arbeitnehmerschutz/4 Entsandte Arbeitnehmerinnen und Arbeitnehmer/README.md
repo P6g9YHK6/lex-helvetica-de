@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [857](857%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20in%20die%20Schweiz%20entsandten%20Arbeitnehmerinnen%E2%80%A6.md) | Vollzugsverordnung zur Bundesgesetzgebung über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer |  | 2004-06-01 | 2004-06-01 |
 | [857a](857a%20Gesch%C3%A4ftsreglement%20der%20tripartiten%20Arbeitsmarktkommission.md) | Geschäftsreglement der tripartiten Arbeitsmarktkommission |  | 2004-06-01 | 2004-06-01 ([LU 2004-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1169/pdf_file)) |
