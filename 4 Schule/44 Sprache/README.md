@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [446](446%20Ausserschulische%20Jugendarbeit/) | Ausserschulische Jugendarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="446%20Ausserschulische%20Jugendarbeit/446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Jugendarbeit%20%28Jugendf%C3%B6rderungsverordnung%2C%20JFV%29.md">446.11</a> Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV)</details> |
 
 ## Erlasse
 
