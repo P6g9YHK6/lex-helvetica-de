@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,6 @@
 | [790.412](790.412%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingruebe%C2%BB%2C%20Wittinsburg.md) | Verordnung über das Naturschutzgebiet «Steingruebe», Wittinsburg |  | 1994-02-01 | 1994-02-01 |
 | [790.413](790.413%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntal-Weiher%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck |  | 1994-05-01 | 1994-05-01 |
 | [790.414](790.414%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFirmach-Heidengr%C3%A4bern%C2%BB%2C%20Wintersingen.md) | Verordnung über das Naturschutzgebiet «Firmach-Heidengräbern», Wintersingen |  | 1994-11-01 | 1994-11-01 |
+| [790.421](790.421%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTenniker%20Fluh%20-%20Sangeten%C2%BB%2C%20Tenniken.md) | Verordnung über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken |  | 1998-11-01 | 1998-11-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSommerhalde%C2%BB%2C%20Tecknau.md) | Verordnung über das Naturschutzgebiet «Sommerhalde», Tecknau |  | 1997-03-01 | 1997-03-01 |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
