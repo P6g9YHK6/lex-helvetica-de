@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [420.510](420.510%20Verordnung%20betreffend%20Aufnahme%20von%20vierj%C3%A4hrigen%20Kindern%20in%20den%20Kindergarten.md) | Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20W%C3%A4hlbarkeit%20von%20Kinderg%C3%A4rtnerinnen.md) | Wählbarkeit von Kindergärtnerinnen |  | 1994-03-08 | 1994-03-08 |
 | [420.525](420.525%20Verordnung%20%C3%BCber%20die%20Kindergartenaufsicht%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die Kindergartenaufsicht im Kanton Graubünden |  | 1999-08-01 | 1999-08-01 |
+| [420.540](420.540%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Kindern%20mit%20Behinderungen%20in%20den%20Kinderg%C3%A4rten%20des%20Kantons%E2%80%A6.md) | Verordnung über die Förderung von Kindern mit Behinderungen in den Kindergärten des Kantons Graubünden |  | 2004-08-01 | 2004-08-01 |
 | [420.550](420.550%20Versicherungsleistungen%20f%C3%BCr%20Kinderg%C3%A4rtnerinnen%20und%20Kinder%20im%20Kindergarten.md) | Versicherungsleistungen für Kindergärtnerinnen und Kinder im Kindergarten |  | 1992-08-01 | 1992-08-01 |
 | [420.575](420.575%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-07-04 | 1995-07-04 |
