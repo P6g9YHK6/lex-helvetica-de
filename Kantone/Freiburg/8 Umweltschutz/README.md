@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [82](82%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Gesundheit/821%20Gesundheitspolizeiliche%20Massnahmen%20und%20Gesundheitsf%C3%B6rderung/">821</a> Gesundheitspolizeiliche Massnahmen und Gesundheitsförderung (2)</details> |
 | [84](84%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherungen/841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%E2%80%A6/">841</a> Alters-, Hinterlassenen- und Invalidenversicherung und berufliche Vorsorge (3)<br>📂 <a href="84%20Sozialversicherungen/843%20Milit%C3%A4rversicherung/">843</a> Militärversicherung (1)</details> |
-| [86](86%20Arbeit/) | Arbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Arbeit/864%20Arbeitnehmerschutz/">864</a> Arbeitnehmerschutz (1)<br>📂 <a href="86%20Arbeit/865%20Feiertage/">865</a> Feiertage (1)</details> |
+| [86](86%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Arbeit/864%20Arbeitnehmerschutz/">864</a> Arbeitnehmerschutz (2)<br>📂 <a href="86%20Arbeit/865%20Feiertage/">865</a> Feiertage (1)</details> |
