@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [413.710](413.710%20Verordnung%20%C3%BCber%20die%20Zeugnisse%20und%20die%20Promotionen%20und%20Remotionen%20f%C3%BCr%20die%20Kantonale%20Handelsschule%E2%80%A6.md) | Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel |  | 1998-06-26 | 1998-06-26 |
 | [413.720](413.720%20Verordnung%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20Handelsmittelschule%20Basel%20%28Pr%C3%BCfungsverordnung%20HMS%29.md) | Verordnung über die Diplomprüfung an der Handelsmittelschule Basel | Prüfungsverordnung HMS | 1999-08-09 | 1999-08-09 |
 | [413.760](413.760%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20KVS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Kaufmännischen Vorbereitungsschule | Promotionsverordnung KVS | 1999-08-09 | 1999-08-09 |
+| [413.825](413.825%20Reglement%20f%C3%BCr%20die%20Maturaarbeit%20an%20den%20Gymnasien%20im%20Kanton%20Basel-Stadt.md) | Reglement für die Maturaarbeit an den Gymnasien im Kanton Basel-Stadt | Reglement für die Maturaarbeit | 2001-02-08 | 2001-02-08 |
 | [413.880](413.880%20Ordnung%20f%C3%BCr%20die%20Durchf%C3%BChrung%20von%20Abschlussreisen%20in%20den%20Gymnasien%2C%20der%20Wirtschaftsmittelschule%E2%80%A6.md) | Ordnung für die Durchführung von Abschlussreisen in den Gymnasien, der Wirtschaftsmittelschule und der Diplommittelschule |  | 2000-07-01 | 2000-07-01 |
