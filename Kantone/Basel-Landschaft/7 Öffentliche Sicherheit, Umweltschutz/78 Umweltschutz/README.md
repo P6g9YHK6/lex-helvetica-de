@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [783.52](783.52%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Landschaft%2C%20vertreten%20durch%20den%20Regierungsrat%E2%80%A6%20%28SO%29.md) | Vertrag zwischen dem Kanton Basel-Landschaft, vertreten durch den Regierungsrat, und der Einwohnergemeinde Holderbank (SO), vertreten durch den Gemeinderat, über die gemeinsame Durchführung der Abwassersanierung für Langenbruck (BL) und Holderbank (SO) |  | 1977-10-17 | 1977-10-17 |
 | [783.53](783.53%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Dornach%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Dornach und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 (ARA Birs 1 und ARA Birs 2) |  | 2004-01-01 | 2004-01-01 |
 | [783.54](783.54%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Gempen%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Gempen und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 (ARA Birs 1 und ARA Birs 2) |  | 2004-01-01 | 2004-01-01 |
+| [783.55](783.55%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Hochwald%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Hochwald und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 | ARA Birs 1 und ARA Birs 2 | 2004-01-01 | 2004-01-01 |
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
 | [784.9](784.9%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die Abfallbewirtschaftung |  | 1998-05-19 | 1998-05-19 |
 | [786.13](786.13%20Verordnung%20%C3%BCber%20die%20obligatorische%20Rauchgaskontrolle%20bei%20Industriefeuerungen.md) | Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen |  | 1992-01-01 | 1992-01-01 |
