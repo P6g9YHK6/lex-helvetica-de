@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [413.2](413.2%20Kantonsschulen/) | Kantonsschulen. Maturitätsschule für Erwachsene | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.2%20Kantonsschulen/413.284%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md">413.284</a> Reglement über die Anerkennung von gymnasialen Maturitätsausweisen</details> |
 | [413.3](413.3%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.3%20Interkantonale%20Vereinbarungen/413.35%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%20durch%20Sch%C3%BClerinnen%E2%80%A6.md">413.35</a> Vereinbarung über den Besuch des Arbeits- und Hauswirtschaftslehrerinnenseminars durch Schülerinnen aus dem Kanton Thurgau</details> |
