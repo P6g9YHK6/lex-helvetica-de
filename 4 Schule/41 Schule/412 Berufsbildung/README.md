@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 246](https://img.shields.io/badge/Erlasse-246-A3261F)
+![Erlasse: 245](https://img.shields.io/badge/Erlasse-245-A3261F)
 
 ## Erlasse
 
@@ -228,7 +228,6 @@
 | [412.101.222.32](412.101.222.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Apparateglasbl%C3%A4serin-Apparateglasbl%C3%A4ser%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Dezember 2018 über die berufliche Grundbildung Apparateglasbläserin/Apparateglasbläser mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2019-03-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.33](412.101.222.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Raumausstatterin-Raumausstatter%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 30. August 2019 über die berufliche Grundbildung Raumausstatterin/Raumausstatter mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2020-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.34](412.101.222.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 22. März 2021 über die berufliche Grundbildung Carrosseriereparateurin/Carrosseriereparateur mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.222.35](412.101.222.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Betriebsinformatikerin-Betriebsinformatiker%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Mai 2021 über die berufliche Grundbildung Betriebsinformatikerin/Betriebsinformatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2021-07-01 | 2024-01-01 ([AS 2023 741](https://fedlex.data.admin.ch/eli/oc/2023/741)) |
 | [412.101.222.36](412.101.222.36%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Druckausr%C3%BCsterin-Druckausr%C3%BCster%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Druckausrüsterin/Druckausrüster mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.37](412.101.222.37%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Bindetechnologin-Bindetechnologe%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 14. Juli 2021 über die berufliche Grundbildung Bindetechnologin/Bindetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-01-01 | 2026-01-01 ([AS 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.38](412.101.222.38%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Kapit%C3%A4nin%20der%20Binnenschifffahrt-Kapit%C3%A4n%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 15. Juli 2022 über die berufliche Grundbildung Kapitänin der Binnenschifffahrt / Kapitän der Binnenschifffahrt mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2022-08-01 | 2024-04-01 ([AS 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
