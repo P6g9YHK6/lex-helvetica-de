@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [792.1](792.1%20Vertrag%20%C3%BCber%20die%20R%C3%B6merstadt%20Augusta%20Raurica%20%28R%C3%B6mervertrag%29.md) | Vertrag über die Römerstadt Augusta Raurica | Römervertrag | 1999-01-01 | 1999-01-01 |
+| [793](793%20Gesetz%20%C3%BCber%20den%20Schutz%20und%20die%20Erforschung%20von%20arch%C3%A4ologischen%20St%C3%A4tten%E2%80%A6%20%28Arch%C3%A4ologiegesetz%2C%20ArchG%29.md) | Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten | Archäologiegesetz, ArchG | 2003-03-01 | 2003-03-01 |
