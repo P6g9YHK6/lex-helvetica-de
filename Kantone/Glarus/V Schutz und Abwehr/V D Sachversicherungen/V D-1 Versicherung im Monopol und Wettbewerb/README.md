@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [V D/1](V%20D-1%20Sachversicherungsgesetz%20%28Sachversicherungsgesetz%2C%20SachVG%29.md) | Sachversicherungsgesetz | Sachversicherungsgesetz, SachVG | 2002-07-01 | 2002-07-01 |
 | [V D/1/2](V%20D-1-2%20Verordnung%20zum%20Sachversicherungsgesetz.md) | Verordnung zum Sachversicherungsgesetz |  | 1995-01-01 | 1995-01-01 |
 | [V D/1/3](V%20D-1-3%20Pr%C3%A4mientarif%20f%C3%BCr%20die%20Geb%C3%A4udeversicherung.md) | Prämientarif für die Gebäudeversicherung |  | 1997-01-01 | 1997-01-01 |
 | [V D/1/4](V%20D-1-4%20Gesch%C3%A4ftsreglement%20der%20kantonalen%20Sachversicherung%20%28Gesch%C3%A4ftsreglement%20KSV%29.md) | Geschäftsreglement der kantonalen Sachversicherung | Geschäftsreglement KSV | 1989-03-28 | 1989-03-28 |
