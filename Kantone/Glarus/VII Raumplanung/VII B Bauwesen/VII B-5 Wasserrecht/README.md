@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII B/53](VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/) | Nutzbarmachung der Wasserkräfte | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B-531%20Allgemeines/">VII B/531</a> Allgemeines (4)<br>📂 <a href="VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B-532%20Konzessionen/">VII B/532</a> Konzessionen (13)</details> |
+| [VII B/53](VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/) | Nutzbarmachung der Wasserkräfte | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B-531%20Allgemeines/">VII B/531</a> Allgemeines (4)<br>📂 <a href="VII%20B-53%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte/VII%20B-532%20Konzessionen/">VII B/532</a> Konzessionen (14)</details> |
 | [VII B/55](VII%20B-55%20Linthwerk/) | Linthwerk | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VII%20B-55%20Linthwerk/VII%20B-55-1%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Interkantonalen%20Vereinbarung%20zwischen%20den%20Kantonen%20Glarus%E2%80%A6.md">VII B/55/1</a> Beschluss über die Genehmigung der Interkantonalen Vereinbarung zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk</details> |
