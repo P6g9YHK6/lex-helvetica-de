@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [732.1](732.1%20Strassenbau%20und%20-unterhalt/) | Strassenbau und -unterhalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="732.1%20Strassenbau%20und%20-unterhalt/732.123.44%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Grundeigent%C3%BCmer%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsdekret-GBD%29.md">732.123.44</a> Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen</details> |
+| [732.1](732.1%20Strassenbau%20und%20-unterhalt/) | Strassenbau und -unterhalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="732.1%20Strassenbau%20und%20-unterhalt/732.123.31%20Verordnung%20%C3%BCber%20die%20Offenhaltung%20der%20Versorgungsrouten%20f%C3%BCr%20Ausnahmetransporte.md">732.123.31</a> Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte<br>📄 <a href="732.1%20Strassenbau%20und%20-unterhalt/732.123.44%20Dekret%20%C3%BCber%20die%20Beitr%C3%A4ge%20der%20Grundeigent%C3%BCmer%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsdekret-GBD%29.md">732.123.44</a> Dekret über die Beiträge der Grundeigentümer an Erschliessungsanlagen und an weitere öffentliche Werke und Massnahmen</details> |
