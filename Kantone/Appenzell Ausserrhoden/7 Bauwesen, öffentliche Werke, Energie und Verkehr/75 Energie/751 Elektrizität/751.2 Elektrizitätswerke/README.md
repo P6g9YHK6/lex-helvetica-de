@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [751.22](751.22%20Wasserrechtskonzessionen/) | Wasserrechtskonzessionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="751.22%20Wasserrechtskonzessionen/751.223%20Wasserrechtskonzession%20f%C3%BCr%20die%20Elektrizit%C3%A4tswerk%20Urn%C3%A4sch%20AG.md">751.223</a> Wasserrechtskonzession für die Elektrizitätswerk Urnäsch AG</details> |
 
 ## Erlasse
 
