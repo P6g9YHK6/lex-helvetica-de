@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [821.0.121](821.0.121%20Reglement%20der%20%C3%84rztegesellschaft%20des%20Kantons%20Freiburg%20f%C3%BCr%20den%20%C3%A4rztlichen%20Bereitschaftsdienst%E2%80%A6.md) | Reglement der Ärztegesellschaft des Kantons Freiburg für den ärztlichen Bereitschaftsdienst im Kanton Freiburg |  | 2003-03-01 | 2003-03-01 |
 | [821.0.13](821.0.13%20Verordnung%20%C3%BCber%20den%20Gesundheitsrat.md) | Verordnung über den Gesundheitsrat |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.14](821.0.14%20Verordnung%20%C3%BCber%20das%20Verfahren%20bei%20straflosem%20Schwangerschaftsabbruch.md) | Verordnung über das Verfahren bei straflosem Schwangerschaftsabbruch |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [821.0.142](821.0.142%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Arzneimittels%20Mifegyne%20%28RU%20486%29.md) | Verordnung über die Verwendung des Arzneimittels Mifegyne (RU 486) |  | 2004-05-01 | 2004-05-01 |
 | [821.0.17](821.0.17%20Reglement%20%C3%BCber%20die%20Ambulanzdienste%20und%20Patiententransporte.md) | Reglement über die Ambulanzdienste und Patiententransporte |  | 2001-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.18](821.0.18%20Verordnung%20%C3%BCber%20die%20in%20den%20Spit%C3%A4lern%20des%20Kantons%20Freiburg%20anzuwendenden%20sanit%C3%A4tsdienstlichen%E2%80%A6%20%28ORKAF%20B%29.md) | Verordnung über die in den Spitälern des Kantons Freiburg anzuwendenden sanitätsdienstlichen Notmassnahmen im begrenzten Katastrophenfall (ORKAF B) |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.22](821.0.22%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20das%20kantonale%20Programm%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie |  | 2003-11-01 | 2003-11-01 |
