@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [975.21](975.21%20Kantonale%20Feiertagsverordnung.md) | Kantonale Feiertagsverordnung |  | 1970-04-26 | 1970-04-26 |
+| [975.31](975.31%20Verordnung%20%C3%BCber%20Lotterien%2C%20gewerbsm%C3%A4ssige%20Wetten%20und%20Spiele.md) | Verordnung über Lotterien, gewerbsmässige Wetten und Spiele |  | 1997-11-01 | 1997-11-01 |
 | [975.41](975.41%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-03-12 | 1984-03-12 ([OW OGS 2000, 050 - ABl 2000, 1371](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/175/pdf_file)) |
 | [975.411](975.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-07-05 | 1937-07-05 |
 | [975.43](975.43%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20H%C3%B6he%20des%20Lotteriefonds.md) | Kantonsratsbeschluss betreffend Festsetzung der Höhe des Lotteriefonds |  | 1968-04-25 | 1968-04-25 |
