@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [2](2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/) | Zivilrecht, Zivilprozess, Vollstreckung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/22%20Zivilprozess%2C%20Beurkundung%2C%20Beglaubigung/">22</a> Zivilprozess, Beurkundung, Beglaubigung (1)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (2)</details> |
+| [2](2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/) | Zivilrecht, Zivilprozess, Vollstreckung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/22%20Zivilprozess%2C%20Beurkundung%2C%20Beglaubigung/">22</a> Zivilprozess, Beurkundung, Beglaubigung (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (2)</details> |
 | [3](3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/) | Strafrecht, Strafprozess, Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/33%20Strafvollzug/">33</a> Strafvollzug (1)</details> |
 | [4](4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/) | Schule, Kultur, Natur- und Heimatschutz, Kirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/44%20Kirche/">44</a> Kirche (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (1)</details> |
