@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [842.1.1](842.1.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVGG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung | KVGG | 1997-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [842.1.1](842.1.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVGG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung | KVGG | 1997-01-01 | 2005-01-01 ([FR 2004_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2567/pdf_file)) |
 | [842.1.11](842.1.11%20Beschluss%20%C3%BCber%20die%20Kontrolle%20der%20Krankenversicherung%20und%20die%20Zahlung%20der%20Pr%C3%A4mien.md) | Beschluss über die Kontrolle der Krankenversicherung und die Zahlung der Prämien |  | 2003-01-01 | 2003-01-01 |
 | [842.1.12](842.1.12%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20die%20Krankenversicherung.md) | Vereinbarung zur Durchführung des Gesetzes über die Krankenversicherung |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Nachtrag%20I%20zur%20Vereinbarung%20%C3%BCber%20die%20Krankenversicherung%20%28Anschluss%20von%20Amtes%20wegen%29.md) | Nachtrag I zur Vereinbarung über die Krankenversicherung (Anschluss von Amtes wegen) |  | 1985-11-01 | 1985-11-01 |
