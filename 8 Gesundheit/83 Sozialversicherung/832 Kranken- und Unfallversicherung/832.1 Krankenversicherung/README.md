@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202002%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6%20%282002-493%29.md) | Verordnung des EDI vom 4. September 2002 über die Preisniveauindizes und die Minimalprämien 2002 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und Norwegen |  | 2002-06-01 | 2002-06-01 ([AS 2002 3325](https://fedlex.data.admin.ch/eli/oc/2002/493)) |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202003%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6%20%282003-9%29.md) | Verordnung des EDI vom 16. Dezember 2002 über die Preisniveauindizes und die Minimalprämien 2003 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2003-01-01 | 2003-01-01 ([AS 2003 125](https://fedlex.data.admin.ch/eli/oc/2003/9)) |
 | [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202004%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6%20%282003%29.md) | Verordnung des EDI vom 17. November 2003 über die Preisniveauindizes und die Minimalprämien 2004 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4859](https://fedlex.data.admin.ch/eli/oc/2003/713)) |
+| [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202005%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6%20%282004%29.md) | Verordnung des EDI vom 22. Dezember 2004 über die Preisniveauindizes und die Minimalprämien 2005 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2005-01-01 | 2005-01-01 ([AS 2004 5441](https://fedlex.data.admin.ch/eli/oc/2004/828)) |
 | [832.14](832.14%20Bundesgesetz%20%C3%BCber%20die%20Anpassung%20der%20kantonalen%20Beitr%C3%A4ge%20f%C3%BCr%20die%20innerkantonalen%20station%C3%A4ren%E2%80%A6.md) | Bundesgesetz vom 21. Juni 2002 über die Anpassung der kantonalen Beiträge für die innerkantonalen stationären Behandlungen nach dem Bundesgesetz über die Krankenversicherung |  | 2002-01-01 | 2005-01-01 ([AS 2004 4373](https://fedlex.data.admin.ch/eli/oc/2004/665)) |
