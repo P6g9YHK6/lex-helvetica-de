@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [811.3](811.3%20Konkordat%20zwischen%20den%20Kantonen%20der%20schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
+| [811.4](811.4%20Gesetz%20%C3%BCber%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven%20der%20privaten%20Wirtschaft.md) | Gesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft |  | 1971-01-01 | 1971-01-01 |
 | [811.711](811.711%20Vereinbarung%20zwischen%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Vereinbarung zwischen der Regierung des Fürstentums Liechtenstein und dem Regierungsrat des Kantons St.Gallen über die Befreiung von Zuwendungen an gemeinnützige und wohltätige Zwecke von der Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1957-06-22 | 1957-06-22 |
 | [811.712](811.712%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Zug%20und%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zug und dem Regierungsrat des Kantons St.Gallen über die Steuerbefreiung juristischer Personen mit öffentlichen oder gemeinnützigen Zwecken |  | 1958-12-22 | 1958-12-22 |
 | [811.714](811.714%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und dem Regierungsrat des Kantons St.Gallen betreffend die Erbschafts-, Vermächtnis- und Schenkungssteuer |  | 1960-12-05 | 1960-12-05 |
