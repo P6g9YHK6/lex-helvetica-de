@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.979.1](0.979.1%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Internationalen%20W%C3%A4hrungsfonds%20%281944%29.md) | Übereinkommen vom 22. Juli 1944 über den Internationalen Währungsfonds (mit Anhängen) |  | 1992-05-29 | 2004-09-14 ([AS 2005 2109](https://fedlex.data.admin.ch/eli/oc/2005/340)) |
 | [0.979.2](0.979.2%20Abkommen%20%C3%BCber%20die%20Internationale%20Bank%20f%C3%BCr%20Wiederaufbau%20und%20Entwicklung%20%281944%29.md) | Abkommen vom 22. Juli 1944 über die Internationale Bank für Wiederaufbau und Entwicklung (mit Anhängen) |  | 1992-05-29 | 2004-09-20 ([AS 2005 2111](https://fedlex.data.admin.ch/eli/oc/2005/341)) |
+| [0.979.3](0.979.3%20Abkommen%20%C3%BCber%20die%20Internationale%20Entwicklungsorganisation%20%28mit%20Verzeichnis%29.md) | Abkommen vom 26. Januar 1960 über die Internationale Entwicklungsorganisation (mit Verzeichnis) |  | 1992-05-29 | 2004-09-20 ([AS 2005 2113](https://fedlex.data.admin.ch/eli/oc/2005/342)) |
