@@ -3,19 +3,19 @@ sr: "272"
 title: "Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG)"
 short: "GestG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20010101/de"
-version_date: "2001-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über den Gerichtsstand in Zivilsachen
+# Bundesgesetz über den Gerichtsstand in Zivilsachen 
 
 ## (Gerichtsstandsgesetz, GestG)
 
-vom 24. März 2000 (Stand am 3. Oktober 2000)
+vom 24. März 2000 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,8 +23,8 @@ gestützt auf die Artikel 30 und 122 der Bundesverfassung[^gerichtsstandsgesetz_
 
 beschliesst:
 
-[^gerichtsstandsgesetz_gestg-1]: SR 101
-[^gerichtsstandsgesetz_gestg-2]: BBl 1999 2829
+[^gerichtsstandsgesetz_gestg-1]: SR 101 
+[^gerichtsstandsgesetz_gestg-2]: BBl 1999 2829 
 
 ## 1. Kapitel: Gegenstand und Geltungsbereich
 
@@ -38,7 +38,7 @@ beschliesst:
 - b. nach dem Bundesgesetz vom 11. April 1889[^art_1-1] über Schuldbetreibung und Konkurs;
 - c. auf dem Gebiet der Binnen- und Seeschifffahrt sowie der Luftfahrt.
 
-[^art_1-1]: SR 281.1
+[^art_1-1]: SR 281.1 
 
 ## 2. Kapitel: Allgemeine Gerichtsstandsvorschriften
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch[^art_3-1] (ZGB). Artikel 24 ZGB ist nicht anwendbar.
 
-[^art_3-1]: SR 210
+[^art_3-1]: SR 210 
 
 ### Art. 4 Aufenthaltsort <a id="art-4"></a>
 
@@ -121,7 +121,7 @@ Das Gericht am Wohnsitz oder Sitz einer der Parteien ist zuständig für:
 - c. Klagen auf Namensschutz und auf Anfechtung einer Namensänderung;
 - d. Klagen und Begehren nach Artikel 15 des Bundesgesetzes vom 19. Juni 1992[^art_12-1] über den Datenschutz.
 
-[^art_12-1]: SR 235.1
+[^art_12-1]: SR 235.1 
 
 #### Art. 13 Verschollenerklärung <a id="art-13"></a>
 
@@ -163,7 +163,7 @@ Das Gericht am Wohnsitz einer Partei ist zwingend zuständig für:
 
 <sup>2</sup> Für Massnahmen im Zusammenhang mit dem Erbgang ist die Behörde am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig; ist der Tod nicht am Wohnsitz eingetreten, so macht die Behörde des Sterbeortes derjenigen des Wohnortes Mitteilung und trifft die nötigen Massnahmen zur Sicherung der Vermögenswerte am Sterbeort.
 
-[^art_18-1]: SR 211.412.11
+[^art_18-1]: SR 211.412.11 
 
 ### 4. Abschnitt: Sachenrecht
 
@@ -218,7 +218,7 @@ b für Klagen des Anbieters oder der Anbieterin das Gericht am Wohnsitz der bekl
 
 <sup>3</sup> Bei vorübergehend entsandten Arbeitnehmern und Arbeitnehmerinnen ist zusätzlich zum Gericht nach den Absätzen 1 und 2 das Gericht am Entsendeort zuständig, soweit die Klage Ansprüche aus der Zeit der Entsendung betrifft.
 
-[^art_24-1]: SR 823.11
+[^art_24-1]: SR 823.11 
 
 #### 6. Abschitt: Klagen aus unerlaubter Handlung
 
@@ -232,7 +232,7 @@ Für Klagen aus unerlaubter Handlung ist das Gericht am Wohnsitz oder Sitz der g
 
 <sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^art_26-1]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich zum Gericht nach Absatz 1 das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
 
-[^art_26-1]: SR 741.01
+[^art_26-1]: SR 741.01 
 
 ##### Art. 27 Massenschäden <a id="art-27"></a>
 
@@ -248,6 +248,15 @@ Die Zuständigkeit des Strafgerichts für die Beurteilung der Zivilansprüche bl
 
 Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
 
+#### Art. 29a[^art_29a-1] <a id="art-29a"></a>
+
+Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen
+
+Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^art_29a-2] stützen, ist das Gericht am Sitz eines der beteiligten Rechtsträger zuständig.
+
+[^art_29a-1]: Eingefügt durch Anhang Ziff. 3 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_29a-2]: SR 221.301  
+
 #### Art. 30 Kraftloserklärung von Wertpapieren und Zahlungsverbot <a id="art-30"></a>
 
 <sup>1</sup> Für die Kraftloserklärung von Aktien ist das Gericht am Sitz der Aktiengesellschaft und für die Kraftloserklärung der übrigen Wertpapiere das Gericht am Wohnsitz oder Sitz des Schuldners oder der Schuldnerin zuständig.
@@ -262,7 +271,7 @@ Für die Ermächtigung zur Einberufung der Gläubigerversammlung bei Anleihensob
 
 Für Klagen der Anleger[^art_32-1] gegen die Fondsleitung, die Depotbank, den Vertriebsträger, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die Vertretung der Anlegergemeinschaft, den Beobachter sowie gegen den Sachwalter eines Anlagefonds ist das Gericht am Sitz der Fondsleitung zwingend zuständig.
 
-[^art_32-1]: Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet.
+[^art_32-1]: Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet. 
 
 ## 4. Kapitel: Vorsorgliche Massnahmen
 
@@ -278,7 +287,7 @@ Für den Erlass vorsorglicher Massnahmen ist das Gericht am Ort, an dem die Zust
 
 <sup>2</sup> Wird eine mangels örtlicher Zuständigkeit zurückgezogene oder zurückgewiesene Klage binnen 30 Tagen beim zuständigen Gericht neu angebracht, so gilt als Zeitpunkt der Klageanhebung das Datum der ersten Einreichung.
 
-## 6. Kapitel: Identische und in Zusammenhang stehende Klagen
+## 6. Kapitel: Identische und in Zusammenhang stehende Klagen 
 
 ### Art. 35 Identische Klagen <a id="art-35"></a>
 
@@ -316,21 +325,25 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach bisherigem R
 
 ### Änderung von Bundesgesetzen
 
-#### 1. Bundesrechtspflegegesetz[^1_bundesrechtspflegegesetz11-1]
+#### 1. Bundesrechtspflegegesetz[^1_bundesrechtspflegegesetz13-1]
 
-Ingress ...
+Ingress
 
-[^1_bundesrechtspflegegesetz11-1]: SR 173.110.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^1_bundesrechtspflegegesetz13-1]: SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 41 Abs. 2 <a id="art-41"></a>
 
 …
 
-#### 2. Zivilgesetzbuch[^2_zivilgesetzbuch12-1]
+#### 2. Zivilgesetzbuch[^2_zivilgesetzbuch14-1]
 
-Ingress ...
+Ingress
 
-[^2_zivilgesetzbuch12-1]: SR 210.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^2_zivilgesetzbuch14-1]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 28b, 28f Abs. 2, 28l Abs. 2 und 35 Abs. 2 <a id="art-28b"></a>
 
@@ -340,7 +353,7 @@ Aufgehoben
 
 …
 
-##### Art. 180, 186 <a id="art-180"></a>
+##### Art. 180 und 186 <a id="art-180"></a>
 
 Aufgehoben
 
@@ -350,15 +363,15 @@ Aufgehoben
 
 <sup>2</sup> Aufgehoben
 
-##### Art. 194 Aufgehoben <a id="art-194"></a>
-
-##### Art. 220 Abs. 3 <a id="art-220"></a>
+##### Art. 194 Aufgehoben Art. 220 Abs. 3 <a id="art-194"></a>
 
 …
 
-##### Art. 253 <a id="art-253"></a>
+##### Art. 253 Aufgehoben <a id="art-253"></a>
 
-Aufgehoben Art. 279 Randtitel sowie Abs. 2 und 3 ...
+##### Art. 279 Randtitel sowie Abs. 2 und 3 <a id="art-279"></a>
+
+…
 
 <sup>2</sup> und <sup>3</sup> Aufgehoben
 
@@ -378,29 +391,31 @@ Aufgehoben Art. 279 Randtitel sowie Abs. 2 und 3 ...
 
 …
 
-#### 3. Bundesgesetz vom 4. Oktober 1991[^3_bundesgesetz_vom_4_oktober_199113_über-1] über das bäuerliche Bodenrecht
+#### 3. Bundesgesetz vom 4. Oktober 1991[^3_bundesgesetz_vom_4_oktober_199115_über-1] über das bäuerliche Bodenrecht
 
-Ingress ...
-
-[^3_bundesgesetz_vom_4_oktober_199113_über-1]: SR 211.412.11.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-##### Art. 82 Aufgehoben <a id="art-82"></a>
-
-#### 4. Bundesgesetz vom 16. Dezember 1983[^4_bundesgesetz_vom_16_dezember_198314_üb-1] über den Erwerb von Grundstücken
-
-[^4_bundesgesetz_vom_16_dezember_198314_üb-1]: SR 211.412.41.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-### durch Personen im Ausland
-
-Ingress ...
-
-#### Art. 27 Abs. 1 Einleitungssatz <a id="art-27-2"></a>
+Ingress
 
 …
 
-#### 5. Obligationenrecht[^5_obligationenrecht15-1]
+[^3_bundesgesetz_vom_4_oktober_199115_über-1]: SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-[^5_obligationenrecht15-1]: SR 220.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+##### Art. 82 Aufgehoben <a id="art-82"></a>
+
+#### 4. Bundesgesetz vom 16. Dezember 1983[^4_bundesgesetz_vom_16_dezember_198316_üb-1] über den Erwerb
+
+[^4_bundesgesetz_vom_16_dezember_198316_üb-1]: SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+
+### von Grundstücken durch Personen im Ausland
+
+Ingress
+
+... Art. 27 Abs. 1 Einleitungssatz
+
+…
+
+#### 5. Obligationenrecht[^5_obligationenrecht17-1]
+
+[^5_obligationenrecht17-1]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 40g Aufgehoben <a id="art-40g"></a>
 
@@ -432,31 +447,37 @@ Aufgehoben
 
 Aufgehoben
 
-#### 6. Bundesgesetz vom 28. März 1905[^6_bundesgesetz_vom_28_märz_190516_über_d-1] über die Haftpflicht der Eisenbahn- und
+#### 6. Bundesgesetz vom 28. März 1905[^6_bundesgesetz_vom_28_märz_190518_über_d-1] über die Haftpflicht
 
-[^6_bundesgesetz_vom_28_märz_190516_über_d-1]: SR 221.112.742
+[^6_bundesgesetz_vom_28_märz_190518_über_d-1]: SR 221.112.742 
 
-### Dampfschifffahrtsunternehmungen und der Schweizerischen Post
+### der Eisenbahn- und Dampfschifffahrtsunternehmungen und der Schweizerischen Post 
 
 #### Art. 19 Aufgehoben <a id="art-19-2"></a>
 
-#### 7. Bundesgesetz vom 4. Oktober 1985[^7_bundesgesetz_vom_4_oktober_198517_über-1] über die landwirtschaftliche Pacht
+#### 7. Bundesgesetz vom 4. Oktober 1985[^7_bundesgesetz_vom_4_oktober_198519_über-1] über die landwirtschaftliche
 
-Ingress ...
+[^7_bundesgesetz_vom_4_oktober_198519_über-1]: SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-[^7_bundesgesetz_vom_4_oktober_198517_über-1]: SR 221.213.2.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+### Pacht
 
-##### Art. 48 Sachüberschrift und Abs. 2 <a id="art-48"></a>
+Ingress
+
+…
+
+#### Art. 48 Sachüberschrift und Abs. 2 <a id="art-48"></a>
 
 …
 
 <sup>2</sup> Aufgehoben
 
-#### 8. Bundesgesetz vom 2. April 1908[^8_bundesgesetz_vom_2_april_190818_über_d-1] über den Versicherungsvertrag
+#### 8. Bundesgesetz vom 2. April 1908[^8_bundesgesetz_vom_2_april_190820_über_d-1] über den Versicherungsvertrag
 
-Ingress ...
+Ingress
 
-[^8_bundesgesetz_vom_2_april_190818_über_d-1]: SR 221.229.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^8_bundesgesetz_vom_2_april_190820_über_d-1]: SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 46a <a id="art-46a"></a>
 
@@ -464,85 +485,97 @@ Ingress ...
 
 #### 9. Urheberrechtsgesetz vom 9. Oktober 1992[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]
 
-Ingress ...
+Ingress
 
-[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]: SR 231.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]: SR 231.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 64 Sachüberschrift sowie Abs. 1 und 2 <a id="art-64"></a>
 
 …
 
-<sup>1</sup> und <sup>2</sup>
-
-Aufgehoben
-
-##### Art. 65 Abs. 3 <a id="art-65"></a>
+<sup>1</sup> und <sup>2</sup> Aufgehoben Art. 65 Abs. 3
 
 Aufgehoben
 
 #### 10. Markenschutzgesetz vom 28. August 1992[^10_markenschutzgesetz_vom_28_august_1992-1]
 
-Ingress ...
+Ingress
 
-[^10_markenschutzgesetz_vom_28_august_1992-1]: SR 232.11.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^10_markenschutzgesetz_vom_28_august_1992-1]: SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 58 Sachüberschrift sowie Abs. 1 und 2 <a id="art-58"></a>
 
 …
 
-<sup>1</sup> und <sup>2</sup>
-
-Aufgehoben
+<sup>1</sup> und <sup>2</sup> Aufgehoben
 
 ##### Art. 59 Abs. 3 <a id="art-59"></a>
 
 Aufgehoben
 
-#### 11. Patentgesetz vom 25. Juni 1954[^11_patentgesetz_vom_25_juni_195421-1]
+#### 11. Patentgesetz vom 25. Juni 1954[^11_patentgesetz_vom_25_juni_195423-1]
 
-Ingress ...
+Ingress
 
-[^11_patentgesetz_vom_25_juni_195421-1]: SR 232.14.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^11_patentgesetz_vom_25_juni_195423-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 75, 78, 86 Abs. 3 <a id="art-75"></a>
 
 Aufgehoben
 
-#### 12. Sortenschutzgesetz vom 20. März 1975[^12_sortenschutzgesetz_vom_20_märz_197522-1]
+#### 12. Sortenschutzgesetz vom 20. März 1975[^12_sortenschutzgesetz_vom_20_märz_197524-1]
 
-Ingress ...
+Ingress
 
-[^12_sortenschutzgesetz_vom_20_märz_197522-1]: SR 232.16.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^12_sortenschutzgesetz_vom_20_märz_197524-1]: SR 232.16. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 41 und 47 <a id="art-41-2"></a>
 
 Aufgehoben
 
-#### 13. Bundesgesetz vom 19. Juni 1992[^13_bundesgesetz_vom_19_juni_199223_über_-1] über den Datenschutz
+#### 13. Bundesgesetz vom 19. Juni 1992[^13_bundesgesetz_vom_19_juni_199225_über_-1] über den Datenschutz
 
-Ingress ... Art. 15 Abs. 4
+Ingress
 
 …
 
-[^13_bundesgesetz_vom_19_juni_199223_über_-1]: SR 235.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[^13_bundesgesetz_vom_19_juni_199225_über_-1]: SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 14. Bundesgesetz vom 19. Dezember 1986[^14_bundesgesetz_vom_19_dezember_198624_g-1] gegen den unlauteren Wettbewerb
+##### Art. 15 Abs. 4 <a id="art-15-2"></a>
 
-Ingress ...
+…
 
-[^14_bundesgesetz_vom_19_dezember_198624_g-1]: SR 241.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+#### 14. Bundesgesetz vom 19. Dezember 1986[^14_bundesgesetz_vom_19_dezember_198626_g-1] gegen den
 
-##### Art. 12 Sachüberschrift und Abs. 1 <a id="art-12-2"></a>
+[^14_bundesgesetz_vom_19_dezember_198626_g-1]: SR 241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+
+### unlauteren Wettbewerb
+
+Ingress
+
+…
+
+#### Art. 12 Sachüberschrift und Abs. 1 <a id="art-12-2"></a>
 
 …
 
 <sup>1</sup> Aufgehoben
 
-#### 15. Kartellgesetz vom 6. Oktober 1995[^15_kartellgesetz_vom_6_oktober_199525-1]
+#### 15. Kartellgesetz vom 6. Oktober 1995[^15_kartellgesetz_vom_6_oktober_199527-1]
 
-Ingress ...
+Ingress
 
-[^15_kartellgesetz_vom_6_oktober_199525-1]: SR 251.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^15_kartellgesetz_vom_6_oktober_199527-1]: SR 251. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 14 Abs. 2 <a id="art-14-2"></a>
 
@@ -550,25 +583,31 @@ Aufgehoben
 
 #### 16. Kernenergiehaftpflichtgesetz vom 18. März 1983[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]
 
-Ingress ...
+Ingress
 
-[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]: SR 732.44.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]: SR 732.44. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 24 Aufgehoben <a id="art-24-2"></a>
 
 #### 17. Strassenverkehrsgesetz vom 19. Dezember 1958[^17_strassenverkehrsgesetz_vom_19_dezembe-1]
 
-Ingress ... Art. 84
+Ingress
 
-Aufgehoben
+…
 
-[^17_strassenverkehrsgesetz_vom_19_dezembe-1]: SR 741.01.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^17_strassenverkehrsgesetz_vom_19_dezembe-1]: SR 741.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-#### 18. Eisenbahngesetz vom 20. Dezember 1957[^18_eisenbahngesetz_vom_20_dezember_19572-1]
+##### Art. 84 Aufgehoben <a id="art-84"></a>
 
-Ingress ...
+#### 18. Eisenbahngesetz vom 20. Dezember 1957[^18_eisenbahngesetz_vom_20_dezember_19573-1]
 
-[^18_eisenbahngesetz_vom_20_dezember_19572-1]: SR 742.101.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Ingress
+
+…
+
+[^18_eisenbahngesetz_vom_20_dezember_19573-1]: SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 4 Aufgehoben <a id="art-4-2"></a>
 
@@ -576,37 +615,47 @@ Ingress ...
 
 …
 
-#### 19. Bundesgesetz vom 5. Oktober 1990[^19_bundesgesetz_vom_5_oktober_199029_übe-1] über die Anschlussgleise
+#### 19. Bundesgesetz vom 5. Oktober 1990[^19_bundesgesetz_vom_5_oktober_199031_übe-1] über die Anschlussgleise
 
-Ingress ...
+Ingress
 
-[^19_bundesgesetz_vom_5_oktober_199029_übe-1]: SR 742.141.5.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+…
+
+[^19_bundesgesetz_vom_5_oktober_199031_übe-1]: SR 742.141.5. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 21 Abs. 4 <a id="art-21-2"></a>
 
 …
 
-#### 20. Bundesgesetz vom 29. März 1950[^20_bundesgesetz_vom_29_märz_195030_über_-1] über die Trolleybusunternehmungen
+#### 20. Bundesgesetz vom 29. März 1950[^20_bundesgesetz_vom_29_märz_195032_über-1] über
 
-Ingress ...
+[^20_bundesgesetz_vom_29_märz_195032_über-1]: SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-[^20_bundesgesetz_vom_29_märz_195030_über_-1]: SR 744.21.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+### die Trolleybusunternehmungen
 
-##### Art. 15 Abs. 3 <a id="art-15-2"></a>
+Ingress
+
+…
+
+#### Art. 15 Abs. 3 <a id="art-15-3"></a>
 
 Aufgehoben
 
 #### 21. Rohrleitungsgesetz vom 4. Oktober 1963[^21_rohrleitungsgesetz_vom_4_oktober_1963-1]
 
-Ingress ... Art. 40
+Ingress
 
-Aufgehoben
+…
 
-[^21_rohrleitungsgesetz_vom_4_oktober_1963-1]: SR 746.1.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^21_rohrleitungsgesetz_vom_4_oktober_1963-1]: SR 746.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+
+##### Art. 40 Aufgehoben <a id="art-40-2"></a>
 
 #### 22. Postorganisationsgesetz vom 30. April 1997[^22_postorganisationsgesetz_vom_30_april_-1]
 
-Ingress ...
+Ingress
+
+…
 
 Gliederungstitel vor Art. 16
 
@@ -616,25 +665,29 @@ Sachüberschrift zu Art. 16
 
 Aufgehoben
 
-[^22_postorganisationsgesetz_vom_30_april_-1]: SR 783.1.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[^22_postorganisationsgesetz_vom_30_april_-1]: SR 783.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 17 Aufgehoben <a id="art-17-2"></a>
 
-#### 23. Postgesetz vom 30. April 1997[^23_postgesetz_vom_30_april_199733-1]
+#### 23. Postgesetz vom 30. April 1997[^23_postgesetz_vom_30_april_199735-1]
 
-Ingress ...
+Ingress
 
-[^23_postgesetz_vom_30_april_199733-1]: SR 783.0.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^23_postgesetz_vom_30_april_199735-1]: SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 17 Abs. 2 <a id="art-17-3"></a>
 
 Aufgehoben
 
-#### 24. Telekommunikationsunternehmungsgesetz vom 30. April 1997 [^24_telekommunikationsunternehmungsgesetz-1]
+#### 24. Telekommunikationsunternehmungsgesetz vom 30. April 1997[^24_telekommunikationsunternehmungsgesetz-1]
 
-Ingress ...
+Ingress
 
-[^24_telekommunikationsunternehmungsgesetz-1]: SR 784.11.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^24_telekommunikationsunternehmungsgesetz-1]: SR 784.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ##### Art. 19 Abs. 2 und 3 <a id="art-19-3"></a>
 
@@ -642,15 +695,17 @@ Aufgehoben
 
 #### 25. Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]
 
-Ingress ...
+Ingress
+
+…
 
 Gliederungstitel vor Art. 10
 
 …
 
-[^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]: SR 823.11.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]: SR 823.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-##### Art. 10 Abs.1 <a id="art-10-2"></a>
+##### Art. 10 Abs. 1 <a id="art-10-2"></a>
 
 Aufgehoben
 
@@ -662,38 +717,44 @@ Gliederungstitel vor Art. 23
 
 Aufgehoben
 
-#### 26. Bundesgesetz vom 4. Oktober 1930[^26_bundesgesetz_vom_4_oktober_193036_übe-1] über die Handelsreisenden
+#### 26. Bundesgesetz vom 4. Oktober 1930[^26_bundesgesetz_vom_4_oktober_193038_übe-1] über die Handelsreisenden
 
-Ingress ...
+Ingress
 
-[^26_bundesgesetz_vom_4_oktober_193036_übe-1]: SR 943.1.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+…
+
+[^26_bundesgesetz_vom_4_oktober_193038_übe-1]: [AS 10 219, 2000 2355 Anhang Ziff. 26. AS 2002 3080 Art. 20]. Siehe heute: das BG vom 23. März 2001 über das Gewerbe der Reisenden (SR 943.1). 
 
 ##### Art. 11 Aufgehoben <a id="art-11-2"></a>
 
-#### 27. Anlagefondsgesetz vom 18. März 1994[^27_anlagefondsgesetz_vom_18_märz_199437-1]
+#### 27. Anlagefondsgesetz vom 18. März 1994[^27_anlagefondsgesetz_vom_18_märz_199439-1]
 
-Ingress ...
+Ingress
+
+…
 
 9\. Kapitel (Art. 68)
 
 Aufgehoben
 
-[^27_anlagefondsgesetz_vom_18_märz_199437-1]: SR 951.31.  Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^27_anlagefondsgesetz_vom_18_märz_199439-1]: SR 951.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 #### 28. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^28_versicherungsaufsichtsgesetz_vom_23_j-1]
 
-Ingress ...
+Ingress
+
+…
 
 Gliederungstitel vor Art. 26
 
 …
 
-[^28_versicherungsaufsichtsgesetz_vom_23_j-1]: SR 961.01.  Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+[^28_versicherungsaufsichtsgesetz_vom_23_j-1]: SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ##### Art. 28 und 29 <a id="art-28-2"></a>
 
 Aufgehoben
 
-Datum des Inkrafttretens: 1. Januar 200110
+Datum des Inkrafttretens: 1. Januar 200112
 
-<sup>10</sup> BRB vom 7. Sept. 2000 (AS 2000 2364)
+<sup>12</sup> BRB vom 7. Sept. 2000 (AS 2000 2364) 
