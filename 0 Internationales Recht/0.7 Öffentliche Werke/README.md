@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 264](https://img.shields.io/badge/Erlasse-264-A3261F)
+![Erlasse: 265](https://img.shields.io/badge/Erlasse-265-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [0.72](0.72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.72%20%C3%96ffentliche%20Werke/0.721%20Wasserbau%20und%20Wasserwirtschaft/">0.721</a> Wasserbau und Wasserwirtschaft (16)<br>📂 <a href="0.72%20%C3%96ffentliche%20Werke/0.725%20Verkehrswege/">0.725</a> Verkehrswege (6)</details> |
 | [0.73](0.73%20Energie/) | Energie | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.73%20Energie/0.732%20Kernenergie/">0.732</a> Kernenergie (16)</details> |
-| [0.74](0.74%20Verkehr/) | Verkehr | <details><summary>202 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.74%20Verkehr/0.740%20Allgemeine%20Bestimmungen%20und%20kombinierter%20Verkehr/">0.740</a> Allgemeine Bestimmungen und kombinierter Verkehr (2)<br>📂 <a href="0.74%20Verkehr/0.741%20Strassenverkehr/">0.741</a> Strassenverkehr (51)<br>📂 <a href="0.74%20Verkehr/0.742%20Eisenbahnen/">0.742</a> Eisenbahnen (30)<br>📂 <a href="0.74%20Verkehr/0.747%20Schifffahrt/">0.747</a> Schifffahrt (19)<br>📂 <a href="0.74%20Verkehr/0.748%20Luftfahrt/">0.748</a> Luftfahrt (100)</details> |
+| [0.74](0.74%20Verkehr/) | Verkehr | <details><summary>203 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.74%20Verkehr/0.740%20Allgemeine%20Bestimmungen%20und%20kombinierter%20Verkehr/">0.740</a> Allgemeine Bestimmungen und kombinierter Verkehr (2)<br>📂 <a href="0.74%20Verkehr/0.741%20Strassenverkehr/">0.741</a> Strassenverkehr (52)<br>📂 <a href="0.74%20Verkehr/0.742%20Eisenbahnen/">0.742</a> Eisenbahnen (30)<br>📂 <a href="0.74%20Verkehr/0.747%20Schifffahrt/">0.747</a> Schifffahrt (19)<br>📂 <a href="0.74%20Verkehr/0.748%20Luftfahrt/">0.748</a> Luftfahrt (100)</details> |
 | [0.78](0.78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.78%20Post-%20und%20Fernmeldeverkehr/0.783%20Post/">0.783</a> Post (5)<br>📂 <a href="0.78%20Post-%20und%20Fernmeldeverkehr/0.784%20Fernmeldeverkehr/">0.784</a> Fernmeldeverkehr (19)</details> |
