@@ -1,0 +1,246 @@
+---
+canton: "LU"
+nr: "773"
+title: "Kantonales Energiegesetz"
+short: "KEnG"
+link: "https://srl.lu.ch/app/de/texts_of_law/773"
+version_date: "2005-01-01"
+type: "Gesetz"
+adopted: "2017-12-04"
+in_force_since: "2005-01-01"
+source_format: "pdf"
+---
+
+# Energiegesetz
+
+## vom 7. März 1989*
+
+## Der Grosse Rat des Kantons Luzern,
+
+## nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 1987 1 ,
+
+## beschliesst:
+
+## I. Allgemeine Bestimmungen
+
+### § 1 <a id="art-1"></a>
+
+Zweck
+
+## Das Gesetz bezweckt die Einsparung von Energie, die Verminderung der Umweltbelastung bei der Anwendung von Energie und die Förderung des Einsatzes von erneuerbaren Energien.
+
+### § 2 <a id="art-2"></a>
+
+Pflichten von Kanton, Gemeindeverbänden und Gemeinden
+
+## Kanton, Gemeindeverbände und Gemeinden berücksichtigen in ihrer Rechtsetzungs-, Regierungs- und Verwaltungstätigkeit die Ziele dieses Gesetzes.
+
+### § 3 <a id="art-3"></a>
+
+Begriff
+
+## Als erneuerbare Energien im Sinne des Gesetzes gelten die Wasserkraft, die Energie aus Biomasse einschliesslich Holz, die Energie aus Müll, die Sonnenenergie einschliesslich die Umgebungswärme, die geothermische Energie und die Windenergie.
+
+### § 4 <a id="art-4"></a>
+
+Auskunftspflicht
+
+### 1 Wer energieverbrauchende Anlagen und Geräte herstellt, in Verkehr bringt oder betreibt, muss den Behörden die für den Vollzug dieses Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zutritt zu den Anlagen ermöglichen.
+
+### 2 Die Geheimhaltungsinteressen der Betroffenen sind zu wahren.
+
+## II. Zuständigkeiten
+
+§ 5 2         Regierungsrat
+
+### 1 Der Regierungsrat kann Richtlinien des Bundes oder von Fachgremien, die den Zielsetzungen des Gesetzes entsprechen, für verbindlich erklären.
+
+### 2 Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
+
+§ 6 3         Zuständiges Departement
+
+## Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
+
+§ 7 4         Zuständige Dienststellen
+
+## Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen bearbeiten energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen Verwaltung. Sie koordinieren die Tätigkeiten des Kantons im Bereich der Energie. Sie sind Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden, Fachschulen, privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft.
+
+### § 8 <a id="art-8"></a>
+
+Einwohnergemeinden
+
+### 1 Die Einwohnergemeinden sind zuständig für Bewilligungen, soweit nicht kantonale Dienststellen damit beauftragt sind. 5 
+
+### 2 Sie bestimmen einen Energiebeauftragten, der die Tätigkeiten in der Gemeinde im Bereich der Energie koordiniert.
+
+## III. Energiesparmassnahmen
+
+### § 9 <a id="art-9"></a>
+
+Wärmeisolation von Gebäuden, Ausnützung der Energie
+
+## Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützung der Energie in Gesamtüberbauungen und Einzelbauten richten sich nach dem Planungs- und Baugesetz 6 .
+
+### § 10 <a id="art-10"></a>
+
+Erstellen einer Grobanalyse
+
+### 1 Alle vor 1982 erstellten, nicht ausschliesslich mit erneuerbarer Energie beheizten Gebäude sind innert acht Jahren nach Inkrafttreten dieses Gesetzes bezüglich des Energieverbrauchs einer Grobanalyse zu unterziehen.
+
+### 2 Die Grobanalyse umfasst die Ermittlung der Energiekennzahl und der installierten spezifischen Heizleistung.
+
+### 3 Der Kanton kann den Eigentümern finanzielle Beiträge an die Erstellung der Grobanalysen leisten, sofern die Gebäude tatsächlich saniert werden.
+
+#### § 11 <a id="art-11"></a>
+
+Heizungs-, Kühl- und Warmwasserbereitungsanlagen
+
+### 1 Heizungen, Kühlanlagen und Anlagen zur Warmwasserbereitung sind so auszulegen, zu betreiben und zu unterhalten, dass Energieverbrauch und Umweltbelastung möglichst gering bleiben.
+
+### 2 Der Regierungsrat erlässt weitere Vorschriften, insbesondere über Auslegung, Dimensionierung, Wirkungsgrad, Steuerung, Unterhalt und Betrieb der Anlagen.
+
+### 3 Die Vorschriften gelten für Neuanlagen und, soweit technisch möglich, für bestehende Anlagen, die wesentlich geändert oder erneuert werden.
+
+#### § 12 <a id="art-12"></a>
+
+Klima- und Lüftungsanlagen
+
+### 1 Der Einbau von Klima- und Lüftungsanlagen bedarf einer Bewilligung des Gemeinderates.
+
+### 2 Die Bewilligung wird nur erteilt, wenn ein Gebäude wegen seines Verwendungszwecks oder Standorts auf eine solche Anlage angewiesen und die Anlage mit Einrichtungen zur Wärmerückgewinnung versehen ist.
+
+### 3 Bestehende Klima- und Lüftungsanlagen sind bei wesentlichen Änderungen oder Erneuerungen mit Einrichtungen zur Wärmerückgewinnung auszustatten.
+
+### 4 Der Regierungsrat erlässt Vorschriften über technische Anforderungen an solche Anlagen.
+
+### 5 Anlagen mit geringer Leistung werden von der Bewilligungspflicht befreit und benötigen keine Einrichtungen zur Wärmerückgewinnung. Sie sind vor ihrer Ausführung dem Gemeinderat zu melden.
+
+#### § 13 <a id="art-13"></a>
+
+Beheizte Schwimmbäder
+
+### 1 Die Erstellung und der Ersatz von Heizungen in Freiluft- und Hallenbädern bedürfen einer Bewilligung des Gemeinderates.
+
+### 2 Heizungen für Freiluftbäder werden nur bewilligt, wenn die Anlagen mit Sonnenenergie oder nicht anders nutzbarer Abwärme beheizt werden.
+
+### 3 Heizungen für neue Hallenbäder werden nur bewilligt, wenn die Anlagen mit Einrichtungen zur Nutzung der Abwärme ausgestattet sind.
+
+### 4 Bestehende Hallenbäder sind innert fünf Jahren nach Inkrafttreten dieses Gesetzes mit Einrichtungen zur Nutzung der Abwärme auszustatten.
+
+#### § 14 <a id="art-14"></a>
+
+Heizungen im Freien
+
+### 1 Das Heizen offener baulicher Anlagen, wie Rampen, Passagen, Brücken und dergleichen, bedarf einer Bewilligung des Gemeinderates.
+
+### 2 Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass die Sicherheit einer offenen Anlage mit baulichen Massnahmen nicht erreicht und ohne Heizung nicht gewährleistet ist. Dabei sind zumutbare Massnahmen für eine sparsame Energieverwendung, wie automatische Regelung und dergleichen, vorzusehen.
+
+#### § 15 <a id="art-15"></a>
+
+Beschneiungsanlagen
+
+### 1 Bau und Betrieb von Beschneiungsanlagen bedürfen einer Bewilligung des Gemeinderates.
+
+## Absätze 2 und 3 7
+
+## § 16 <a id="art-16"></a>
+
+Verbrauchsabhängige Wärmekostenverteilung
+
+### 1 Der Regierungsrat erlässt für zentral beheizte Neubauten mit mehr als sechs Wärmebezügern Vorschriften für den Einbau von Einrichtungen zur Ermittlung und Regulierung des Wärmeverbrauchs für Heizung und Warmwasser der einzelnen Bezüger. 8 
+
+### 2 Die Wärmekosten sind zu einem angemessenen Teil nach dem tatsächlichen Verbrauch der einzelnen Bezüger abzurechnen. 8 
+
+#### § 17 <a id="art-17"></a>
+
+Abwärmenutzung
+
+### 1 Beim Bau oder bei der Erneuerung von Anlagen in Industrie-, Gewerbe- und Dienstleistungsbetrieben sind die nach dem Stand der Technik möglichen Einrichtungen zur Rückgewinnung von Abwärme, soweit sie nutzbar ist, zu installieren.
+
+### 2 Eine dezentrale Nutzung der Abwärme ist anzustreben.
+
+#### § 18 <a id="art-18"></a>
+
+Pflicht zur Abnahme dezentral erzeugter Energie
+
+### 1 Die Elektrizitätsverteilwerke sind zur Abnahme von überschüssiger, dezentral erzeugter Elektrizität, insbesondere solcher aus Kleinwasserkraftwerken oder andern Anlagen, verpflichtet.
+
+### 2 Die Elektrizitätsverteilwerke vergüten dem Erzeuger die gelieferte Energie. Die Vergütung richtet sich nach dem Preis für qualitativ gleichwertige elektrische Energie, die das Werk anderweitig aus neueren einheimischen Anlagen beschaffen müsste.
+
+### 3 Um die Betriebssicherheit der elektrischen Versorgungsnetze zu gewährleisten, hat der Eigentümer der Energieerzeugungsanlage die Vorschriften des Bundes und der Elektrizitätsverteilwerke einzuhalten.
+
+#### § 19 <a id="art-19"></a>
+
+Öffentliche Gebäude
+
+### 1 Neubauten und grössere Renovationen von Gebäuden des Kantons und der Gemeinden sind so auszulegen, dass eine sparsame und rationelle Energieverwendung gewährleistet ist. Dabei sind nach Möglichkeit erneuerbare Energien zu verwenden.
+
+### 2 Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. 9
+
+§ 20 10     Ausnahmen
+
+## Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis oder einem sinnwidrigen Ergebnis führt.
+
+## IV. Förderungsmassnahmen
+
+### § 21 <a id="art-21"></a>
+
+Information, Beratung, Aus- und Weiterbildung
+
+### 1 Der Kanton fördert in Zusammenarbeit mit den Einwohnergemeinden und Fachverbänden die Information, Beratung und Ausbildung über eine sparsame und umweltschonende Energienutzung und die berufliche Weiterbildung von Fachleuten auf dem Gebiet des Energiewesens.
+
+### 2 Der Regierungsrat kann zu diesem Zweck, soweit nötig, neutrale Auskunftsstellen für Energiefragen unterstützen.
+
+## § 22 11 <a id="art-22"></a>
+
+### § 23 <a id="art-23"></a>
+
+Gebührenreduktion
+
+## Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren und weiteren Abgaben befreit werden.
+
+§ 24 12     Energieforschung, Energienutzung
+
+### 1 Der Kanton fördert im Rahmen der verfügbaren Mittel in Zusammenarbeit mit den Fachverbänden und der Fachhochschule Zentralschweiz die angewandte Energieforschung.
+
+### 2 Neben der Erstellung von Pilot- und Demonstrationsanlagen kann er dabei insbesondere Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung von erneuerbaren Energien und Abwärme finanziell unterstützen.
+
+## Absatz 3 12a
+
+### 4 Ausgaben für Massnahmen gemäss Absatz 2 setzen in der Regel die Gewährung finanzieller Mittel durch den Bund voraus.
+
+## V. Schlussbestimmungen
+
+### § 25 <a id="art-25"></a>
+
+Strafbestimmungen
+
+### 1 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken oder mit Haft bestraft.
+
+13
+
+### 2 Anstiftung und Gehilfenschaft sind strafbar.
+
+#### § 26 <a id="art-26"></a>
+
+Herstellung des rechtmässigen Zustandes
+
+## Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den Vorschriften des Verwaltungsrechtspflegegesetzes 14 für die Herstellung des rechtmässigen Zustandes zu sorgen.
+
+§ 27 15     Rechtsmittel
+
+## Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
+
+### § 28 <a id="art-28"></a>
+
+Inkrafttreten
+
+## Dieses Gesetz tritt am 1. Januar 1990 in Kraft. Es unterliegt dem fakultativen Referendum 16 .
+
+## Luzern, 7. März 1989
+
+## Im Namen des Grossen Rates
+
+## Der Präsident: Martin Senn
+
+## Der Staatsschreiber: Viktor Baumeler

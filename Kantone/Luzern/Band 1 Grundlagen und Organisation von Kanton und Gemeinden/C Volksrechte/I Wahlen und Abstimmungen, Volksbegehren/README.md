@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [10](10%20Stimmrechtsgesetz%20%28StRG%29.md) | Stimmrechtsgesetz | StRG | 2005-01-01 | 2005-01-01 |
 | [11](11%20Kantonsratsbeschluss%20%C3%BCber%20die%20Verteilung%20der%20Sitze%20auf%20die%20sechs%20Kantonsratswahlkreise.md) | Kantonsratsbeschluss über die Verteilung der Sitze auf die sechs Kantonsratswahlkreise |  | 2002-09-09 | 2002-09-09 |
