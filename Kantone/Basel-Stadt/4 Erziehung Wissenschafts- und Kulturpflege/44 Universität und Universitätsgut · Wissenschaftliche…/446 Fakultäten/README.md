@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [446.325](446.325%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20Studium%20der%20Pflegewissenschaft%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung zum Studium der Pflegewissenschaft an der Universität Basel |  | 2001-10-28 | 2001-10-28 |
 | [446.330](446.330%20Ordnung%20f%C3%BCr%20die%20Ausbildung%20und%20Diplomierung%20akademisch-technischer%20Assistenten%20und%20Assistentinnen%20%28ATA%29.md) | Ordnung für die Ausbildung und Diplomierung akademisch-technischer Assistenten und Assistentinnen (ATA) |  | 1991-01-17 | 1991-01-17 |
 | [446.420](446.420%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Aargau über die Zusammenarbeit zwischen der Medizinischen Fakultät der Universität Basel und den an der Ausbildung von Medizinstudenten beteiligten Spitälern im Kanton Aargau |  | 1985-06-11 | 1985-06-11 |
+| [446.630](446.630%20Ordnung%20der%20Wirtschaftswissenschaftlichen%20Fakult%C3%A4t%20f%C3%BCr%20die%20Promotion%20zum%20Doktor%E2%80%A6.md) | Ordnung der Wirtschaftswissenschaftlichen Fakultät für die Promotion zum Doktor der Staatswissenschaften |  | 2002-01-01 | 2002-01-01 |
 | [446.720](446.720%20Diplompr%C3%BCfungsordnung%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Diplomprüfungsordnung der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
 | [446.721](446.721%20Studienordnung%20f%C3%BCr%20das%20Diplomstudium%20in%20Biologie%20-%20Molekularbiologie%2C%20Organismische%20Biologie%E2%80%A6.md) | Studienordnung für das Diplomstudium in Biologie: Molekularbiologie, Organismische Biologie und Integrative Biologie |  | 2000-10-01 | 2000-10-01 |
 | [446.729](446.729%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Philosophisch-Naturwissenschaftlichen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel |  | 1999-09-16 | 1999-09-16 |
