@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.910</a> Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%E2%80%A6.md">340.911</a> Grossratsbeschluss über den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Kosten des Strafvollzugs</details> |
+| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.910</a> Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%E2%80%A6.md">340.911</a> Grossratsbeschluss über den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.920%20Vereinbarung%20der%20Kantone%20ZH%2C%20GL%2C%20SH%2C%20AR%2C%20AI%2C%20SG%2C%20GR%20und%20TG%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md">340.920</a> Vereinbarung der Kantone ZH, GL, SH, AR, AI, SG, GR und TG über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht</details> |
 
 ## Erlasse
 
