@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [822.1](822.1%20Kantonales%20Arbeitsgesetz%20%28kArG%29.md) | Kantonales Arbeitsgesetz | kArG | 1999-01-01 | 1999-01-01 |
 | [822.101](822.101%20Beschluss%20betreffend%20Organisation%20der%20Arbeit%20und%20den%20Arbeitnehmerschutz%20auf%20grossen%20Baupl%C3%A4tzen.md) | Beschluss betreffend Organisation der Arbeit und den Arbeitnehmerschutz auf grossen Bauplätzen |  | 1973-07-25 | 1973-07-25 |
 | [822.102](822.102%20Beschluss%20betreffend%20Unterkunft%20der%20Arbeitnehmer.md) | Beschluss betreffend Unterkunft der Arbeitnehmer |  | 1969-01-01 | 1969-01-01 |
 | [822.103](822.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20des%20Arbeitsgerichtes%20und%20der%20Kantonalen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung |  | 1997-01-01 | 1997-01-01 |

@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.1](910.1%20Gesetz%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28Landwirtschaftsgesetz%2C%20kLwG%29.md) | Gesetz über die Landwirtschaft und die Entwicklung des ländlichen Raumes | Landwirtschaftsgesetz, kLwG | 1996-01-01 | 1996-01-01 |
+| [910.100](910.100%20Verordnung%20%C3%BCber%20die%20Landwirtschaft%20und%20die%20Entwicklung%20des%20l%C3%A4ndlichen%20Raumes%20%28kVLw%29.md) | Verordnung über die Landwirtschaft und die Entwicklung des ländlichen Raumes | kVLw | 1999-01-01 | 1999-01-01 |
 | [913.100](913.100%20Verordnung%20%C3%BCber%20die%20landwirtschaftlichen%20Strukturen.md) | Verordnung über die landwirtschaftlichen Strukturen |  | 1997-01-01 | 1997-01-01 |
 | [913.106](913.106%20Grund-Reglement%20betreffend%20die%20Berechnung%20der%20abgestuften%20Subventionierung.md) | Grund-Reglement betreffend die Berechnung der abgestuften Subventionierung |  | 1993-01-01 | 1993-01-01 |
 | [913.107](913.107%20Reglement%20betreffend%20die%20Berechnung%20der%20abgestuften%20Subventionierung%20f%C3%BCr%20landwirtschaftliche%E2%80%A6.md) | Reglement betreffend die Berechnung der abgestuften Subventionierung für landwirtschaftliche Strukturen |  | 1997-03-05 | 1997-03-05 |
