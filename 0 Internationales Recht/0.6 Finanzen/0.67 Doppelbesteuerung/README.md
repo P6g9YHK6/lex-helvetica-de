@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.672.948.95](0.672.948.95%20Notenwechsel%20mit%20dem%20Libanon%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%20der%20Schiff%E2%80%A6%20%281957%29.md) | Notenwechsel vom 26. Juni/11. September 1957 zwischen der Schweiz und dem Libanon betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1957-09-11 | 1957-09-11 ([AS 1957 840](https://fedlex.data.admin.ch/eli/oc/1957/840_846_871)) |
 | [0.672.959.82](0.672.959.82%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Norwegen%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 7. Dezember 1956 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Norwegen zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Erbschaftssteuern (mit Schlussprotokoll) |  | 1957-07-03 | 1957-07-03 ([AS 1957 707](https://fedlex.data.admin.ch/eli/oc/1957/707_713_733)) |
 | [0.672.963.62](0.672.963.62%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20zur%20Vermeidung%20der%20Doppelbesteuerung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 12. November 1951 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Erbschaftssteuern (mit Schlussprotokoll) |  | 1952-01-09 | 1952-01-09 ([AS 1952 177](https://fedlex.data.admin.ch/eli/oc/1952/177_177_181)) |
+| [0.672.964.95](0.672.964.95%20Notenwechsel%20mit%20Polen%20betreffend%20die%20Besteuerung%20von%20Unternehmungen%20der%20Schiff-%20und%20Luftfahrt%20%281961%29.md) | Notenwechsel vom 13. Juni 1961 zwischen der Schweiz und Polen betreffend die Besteuerung von Unternehmungen der Schiff- und Luftfahrt |  | 1961-06-13 | 1961-06-13 ([AS 1961 564](https://fedlex.data.admin.ch/eli/oc/1961/564_570_586)) |
