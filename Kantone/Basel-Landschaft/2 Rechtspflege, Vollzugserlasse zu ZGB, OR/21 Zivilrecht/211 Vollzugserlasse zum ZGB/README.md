@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [211.53](211.53%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 1997-01-01 | 1997-01-01 |
 | [211.54](211.54%20Verordnung%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20amtlichen%20Vermessung%20durch%20eine%E2%80%A6%20%28Nachf%C3%BChrungsverordnung%29.md) | Verordnung über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer | Nachführungsverordnung | 1984-01-01 | 1984-01-01 |
 | [211.62](211.62%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Eigentums%C3%BCbertragungen.md) | Verordnung über die Veröffentlichung von Eigentumsübertragungen |  | 1994-01-01 | 1994-01-01 |
+| [211.1A](211.1A%20Dekret%20%C3%BCber%20das%20Zivilstandswesen%20--%20211.1.md) | Dekret über das Zivilstandswesen --> 211.1 |  | 2003-04-01 | 2003-04-01 |
