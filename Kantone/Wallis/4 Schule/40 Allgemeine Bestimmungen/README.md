@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [400.109](400.109%20Reglement%20betreffend%20den%20Erziehungsrat.md) | Reglement betreffend den Erziehungsrat |  | 1985-12-27 | 1985-12-27 |
 | [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-12 | 1972-05-01 |
+| [400.90](400.90%20Gesetz%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über die Schulkoordination |  | 1991-09-01 | 1991-09-01 |
 | [405.200](405.200%20Reglement%20%C3%BCber%20die%20Anstellungsbedingungen%20des%20Lehrpersonals%20der%20Primar-%2C%20der%20Sekundar%E2%80%A6.md) | Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen |  | 1963-09-01 | 1963-09-01 |
