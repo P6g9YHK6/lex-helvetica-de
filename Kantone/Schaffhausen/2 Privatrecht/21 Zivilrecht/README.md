@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [211](211%20Besonderes%20Zivilrecht/) | Besonderes Zivilrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="211%20Besonderes%20Zivilrecht/211.4%20Sachenrecht/">211.4</a> Sachenrecht (1)</details> |
+| [211](211%20Besonderes%20Zivilrecht/) | Besonderes Zivilrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="211%20Besonderes%20Zivilrecht/211.1%20Personenrecht/">211.1</a> Personenrecht (1)<br>📂 <a href="211%20Besonderes%20Zivilrecht/211.4%20Sachenrecht/">211.4</a> Sachenrecht (1)</details> |
