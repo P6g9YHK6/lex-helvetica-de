@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [632.2](632.2%20Zollbehandlung%20GATT-WTO/) | Zollbehandlung GATT/WTO | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="632.2%20Zollbehandlung%20GATT-WTO/632.249.163%20Verordnung%20%C3%BCber%20die%20Anwendung%20der%20WTO-Sonderschutzklausel%20im%20Bereich%20Schweinefleisch.md">632.249.163</a> Verordnung vom 30. April 1999 über die Anwendung der WTO-Sonderschutzklausel im Bereich Schweinefleisch</details> |
+| [632.3](632.3%20Zollbehandlung%20EFTA/) | Zollbehandlung EFTA | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="632.3%20Zollbehandlung%20EFTA/632.319%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20Freihandelspartnern%E2%80%A6%20%28Freihandelsverordnung%202%29.md">632.319</a> Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)</details> |
