@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [Band 1](Band%201%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/) | Grundlagen und Organisation von Kanton und Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%201%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/">E</a> Kantonale Behörden, Verwaltung und Verwaltungsrechtspflege (1)</details> |
 | [Band 6](Band%206%20Finanzen/) | Finanzen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%206%20Finanzen/E%20Luzerner%20Kantonalbank/">E</a> Luzerner Kantonalbank (2)</details> |
-| [Band 7](Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Umwelt, Bauwesen, öffentliche Werke, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/C%20Energiewirtschaft/">C</a> Energiewirtschaft (1)</details> |
+| [Band 7](Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Umwelt, Bauwesen, öffentliche Werke, Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/A%20Umwelt/">A</a> Umwelt (1)<br>📂 <a href="Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/C%20Energiewirtschaft/">C</a> Energiewirtschaft (1)</details> |
