@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 101](https://img.shields.io/badge/Erlasse-101-A3261F)
+![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [0.946.292.491](0.946.292.491%20Handelsabkommen%20mit%20der%20Volksrepublik%20China%20%281974%29.md) | Handelsabkommen vom 20. Dezember 1974 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China |  | 1975-04-30 | 1975-04-30 ([AS 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.721](0.946.292.721%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([AS 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 26. Juni 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Elfenbeinküste |  | 1962-12-18 | 1962-12-18 ([AS 1963 270](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
+| [0.946.292.911](0.946.292.911%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Kroatischen%20Republik%20%281999%29.md) | Abkommen vom 12. März 1999 über Handel und wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Kroatischen Republik (mit Anhang) |  | 2000-06-01 | 2000-06-01 ([AS 2002 2809](https://fedlex.data.admin.ch/eli/oc/2002/413)) |
 | [0.946.292.941](0.946.292.941%20Handelsabkommen%20mit%20der%20Republik%20Kuba%20%281954%29.md) | Handelsabkommen vom 30. März 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba |  | 1954-04-14 | 2000-01-01 ([AS 2001 890](https://fedlex.data.admin.ch/eli/oc/2001/121)) |
 | [0.946.293.141](0.946.293.141%20Zusatzprotokoll%20zum%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrag%20mit%20D%C3%A4nemark%20%281991%29.md) | Zusatzprotokoll vom 28. August 1991 zum Freundschafts-, Handels- und Niederlassungsvertrag zwischen der Schweiz und Dänemark vom 10. Februar 1875 |  | 1991-08-28 | 1991-08-28 ([AS 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.946.293.142](0.946.293.142%20Abkommen%20zwischen%20der%20Schweizerischen%20Regierung%20einerseits%20und%20der%20Regierung%E2%80%A6%20%28mit%20Prot.%20und%20Anh%C3%A4ngen%29.md) | Abkommen vom 12. Januar 1994 zwischen der Schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der Schweiz und den Färöern (mit Prot. und Anhängen) |  | 1995-03-01 | 1995-03-01 ([AS 1995 3924](https://fedlex.data.admin.ch/eli/oc/1995/3924_3924_3924)) |
