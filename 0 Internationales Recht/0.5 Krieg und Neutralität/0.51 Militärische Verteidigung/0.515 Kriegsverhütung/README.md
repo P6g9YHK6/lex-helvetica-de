@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.515.01](0.515.01%20Abkommen%20%C3%BCber%20das%20Verbot%20von%20Kernwaffenversuchen%20in%20der%20Luft%2C%20im%20Weltraum%20und%20unter%20Wasser%20%281963%29.md) | Abkommen vom 5. August 1963 über das Verbot von Kernwaffenversuchen in der Luft, im Weltraum und unter Wasser |  | 1964-01-16 | 2004-12-21 ([AS 2005 1205](https://fedlex.data.admin.ch/eli/oc/2005/167)) |
 | [0.515.03](0.515.03%20Vertrag%20%C3%BCber%20die%20Nichtverbreitung%20von%20Kernwaffen%20%281968%29.md) | Vertrag vom 1. Juli 1968 über die Nichtverbreitung von Kernwaffen |  | 1977-03-09 | 2003-07-10 ([AS 2003 3791](https://fedlex.data.admin.ch/eli/oc/2003/546)) |
 | [0.515.031](0.515.031%20Abkommen%20mit%20der%20internationalen%20Atomenergieorganisation%20%C3%BCber%20die%20Anwendung%E2%80%A6%20%281978%29.md) | Abkommen vom 6. September 1978 zwischen der Schweizerischen Eidgenossenschaft und der internationalen Atomenergieorganisation über die Anwendung von Sicherungsmassnahmen im Rahmen des Vertrages über die Nichtverbreitung von Kernwaffen |  | 1978-09-06 | 1978-09-06 ([AS 1978 1720](https://fedlex.data.admin.ch/eli/oc/1978/1720_1720_1720)) |
 | [0.515.06](0.515.06%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verbot%20der%20milit%C3%A4rischen%20oder%20einer%20sonstigen%20feindseligen%20Nutzung%E2%80%A6%20%281976%29.md) | Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen) |  | 1988-08-05 | 2004-02-20 ([AS 2004 2989](https://fedlex.data.admin.ch/eli/oc/2004/377)) |
