@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.631.252.913.65](0.631.252.913.65%20%C3%9Cbereinkunft-3.%20Januar%201909%20zwischen%20der%20Grossherzoglichen%20Generaldirektion%20der%20Badischen%E2%80%A6%20%281908%29.md) | Übereinkunft vom 3. Dezember 1908/3. Januar 1909 zwischen der  Grossherzoglichen Generaldirektion der Badischen  Staatseisenbahnen in Karlsruhe und der Direktion des II.  schweizerischen Zollgebietes in Schaffhausen betreffend die  schweizerische Zollabfertigung der Züge in Erzingen,  Schaffhausen-Bahnhof und Thayngen in Bezug auf den  Güterverkehr |  | 1909-01-01 | 1909-01-01 ([AS 32 711](https://fedlex.data.admin.ch/eli/oc/32/711_719_726)) |
 | [0.631.252.945.43](0.631.252.945.43%20%C3%9Cbereinkunft%20mit%20Italien%20%C3%BCber%20den%20Zolldienst%20in%20den%20internationalen%20Bahnh%C3%B6fen%20Chiasso%20und%20Luino%20%281882%29.md) | Übereinkunft vom 15. Dezember 1882 zwischen der Schweiz und Italien über den Zolldienst in den internationalen Bahnhöfen Chiasso und Luino |  | 1883-07-09 | 1925-03-18 ([AS 41 215](https://fedlex.data.admin.ch/eli/oc/41/215_219_214)) |
 | [0.631.252.945.44](0.631.252.945.44%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20den%20Zolldienst%20auf%20der%20Simplonlinie%20zwischen%20Brig%E2%80%A6%20%281906%29.md) | Übereinkommen vom 24. März 1906 zwischen der Schweiz und Italien  betreffend den Zolldienst auf der Simplonlinie zwischen Brig und  Domodossola |  | 1906-05-25 | 1927-09-14 ([AS 43 353](https://fedlex.data.admin.ch/eli/oc/43/353_369_363)) |
+| [0.631.256.916.31](0.631.256.916.31%20Schweizerisch-%C3%B6sterreichisches%20Abkommen%20%C3%BCber%20den%20Grenzverkehr%20%281947%29.md) | Schweizerisch-österreichisches Abkommen vom 30. April 1947 über den Grenzverkehr |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.934.91](0.631.256.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Grenzverkehr%20%281946%29.md) | Abkommen vom 1. August 1946 zwischen der Schweiz und Frankreich betreffend  den Grenzverkehr |  | 1946-09-01 | 1946-09-01 ([AS 63 446](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
 | [0.631.256.934.95](0.631.256.934.95%20Schiedsordnung%20mit%20Frankreich%20bez%C3%BCglich%20der%20Freizonen%20Hochsavoyens%20und%20der%20Landschaft%20Gex%20%281924%29.md) | Schiedsordnung vom 30. Oktober 1924 zwischen der Schweiz und Frankreich bezüglich der Freizonen Hochsavoyens und der Landschaft Gex |  | 1928-03-21 | 1928-03-21 ([AS 44 33](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
 | [0.631.256.934.951](0.631.256.934.951%20Urteil%20des%20St%C3%A4ndigen%20Internationalen%20Gerichtshofes%20%281932%29.md) | Urteil des Ständigen Internationalen Gerichtshofes vom 7. Juni  1932 |  | 1932-06-07 | 1932-06-07 ([AS 11 130](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
