@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [410.53](410.53%20Verordnung%20%C3%BCber%20den%20schulpsychologischen%20Dienst.md) | Verordnung über den schulpsychologischen Dienst |  | 1987-08-01 | 1987-08-01 |
 | [410.6](410.6%20Vereinbarung%20betreffend%20die%20F%C3%BChrung%20einer%20Beratungsstelle%20f%C3%BCr%20Heilp%C3%A4dagogische%20Fr%C3%BCherziehung%E2%80%A6.md) | Vereinbarung betreffend die Führung einer Beratungsstelle für Heilpädagogische Früherziehung für die Kantone Obwalden und Nidwalden |  | 1994-05-10 | 1994-05-10 |
 | [410.7](410.7%20Statut%20der%20Bildungsplanung%20Zentralschweiz%20%28BPZ-Statut%29.md) | Statut der Bildungsplanung Zentralschweiz | BPZ-Statut | 2000-07-01 | 2000-07-01 |
+| [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [410.81](410.81%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2003-10-23 | 2003-10-23 |
