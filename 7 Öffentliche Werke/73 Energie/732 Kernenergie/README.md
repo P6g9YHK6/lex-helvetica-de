@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [732.0](732.0%20Bundesgesetz%20%C3%BCber%20die%20friedliche%20Verwendung%20der%20Atomenergie%20%28Atomgesetz%2C%20AtG%29.md) | Bundesgesetz vom 23. Dezember 1959 über die friedliche Verwendung der Atomenergie (Atomgesetz, AtG) | AtG | 1960-07-01 | 2004-08-01 ([AS 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [732.013](732.013%20Verordnung%20%C3%BCber%20den%20Stilllegungsfonds%20f%C3%BCr%20Kernanlagen%20%28Stilllegungsfondsverordnung%2C%20StiFV%29.md) | Verordnung vom 5. Dezember 1983 über den Stilllegungsfonds für Kernanlagen (Stilllegungsfondsverordnung, StiFV) | StiFV | 1984-01-01 | 2001-01-01 ([AS 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.013.3](732.013.3%20Reglement%20des%20UVEK%20f%C3%BCr%20den%20Stilllegungsfonds%20f%C3%BCr%20Kernanlagen.md) | Reglement des UVEK vom 21. Februar 1985 für den Stilllegungsfonds für Kernanlagen |  | 1984-01-01 | 2004-01-01 ([AS 1985 586](https://fedlex.data.admin.ch/eli/oc/1985/586_586_586)) |
 | [732.014](732.014%20Verordnung%20%C3%BCber%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke%20%28Entsorgungsfondsverordnung%2C%20EntsFV%29.md) | Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV) | EntsFV | 2000-04-01 | 2001-01-01 ([AS 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
