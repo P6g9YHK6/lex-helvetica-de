@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [320.200](320.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Kartelle%20und%20%C3%A4hnliche%20Organisationen.md) | Vollziehungsverordnung zum Bundesgesetz vom 20. Dezember 1962 über Kartelle und ähnliche Organisationen |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Anlagefonds.md) | Vollziehungsverordnung zum Bundesgesetz über die Anlagefonds |  | 1968-05-30 | 1968-05-30 |
 | [320.400](320.400%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1904-03-23 | 1904-03-23 |
+| [320.500](320.500%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Kernenergiehaftpflicht.md) | Vollziehungsverordnung zum Bundesgesetz vom 18. März 1983 über die Kernenergiehaftpflicht |  | 1985-11-01 | 1985-11-01 |
