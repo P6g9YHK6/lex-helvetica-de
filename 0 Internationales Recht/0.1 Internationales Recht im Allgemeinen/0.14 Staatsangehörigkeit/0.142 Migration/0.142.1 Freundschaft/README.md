@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Bereiche
 
@@ -110,6 +110,7 @@
 | [0.142.116.547](0.142.116.547%20Abkommen%20mit%20Portugal%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 7. Juli 1993 zwischen der Schweiz und Portugal über den Austausch von Stagiaires |  | 1994-01-01 | 1994-01-01 ([AS 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.657](0.142.116.657%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 2. September 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über den Austausch von Stagiaires |  | 1993-09-02 | 1993-09-02 ([AS 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.902](0.142.116.902%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Abkommen vom 2. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik über die gegenseitige Aufhebung der Visumpflicht |  | 1998-07-02 | 1998-07-02 ([AS 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.912](0.142.116.912%20Notenaustausch%20mit%20Slowenien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281992%29.md) | Notenaustausch vom 3./5. August 1992 zwischen der Schweiz und Slowenien über die gegenseitige Aufhebung der Visumpflicht |  | 1992-09-04 | 1992-09-04 ([AS 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
 | [0.142.117.147](0.142.117.147%20Vereinbarung%20mit%20Schweden%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 16. März 1948 zwischen der Schweiz und Schweden über die Zulassung von Stagiaires |  | 1948-03-16 | 1948-03-16 ([AS 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
