@@ -2,10 +2,8 @@
 sr: "331"
 title: "Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040101/de"
-version_date: "2004-01-01"
-stale: true
-current_version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20050101/de"
+version_date: "2005-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -14,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das automatisierte Strafregister 
 
-vom 1. Dezember 1999  (Stand am 30. Dezember 2003)
+vom 1. Dezember 1999  (Stand am 7. Dezember 2004)
 
 Der Schweizerische Bundesrat,
 
@@ -47,7 +45,7 @@ Das Register dient der Unterstützung von Behörden des Bundes und der Kantone b
 - c. Straf- und Massnahmenvollzug, insbesondere Änderung oder Aufhebung der Massnahme, und Vollzugsplanung;
 - d. Durchführung von zivilen und militärischen Sicherheitsprüfungen;
 - e. Verhängung oder Aufhebung von Fernhaltemassnahmen gegenüber ausländischen Staatsangehörigen nach dem Bundesgesetz vom 26. März 1931[^art_2-1] über Aufenthalt und Niederlassung der Ausländer sowie von übrigen Ausweisungen und Landesverweisungen, insbesondere von richterlichen Landesverweisungen und politischen Fernhaltemassnahmen;
-- f. Prüfung der Asylwürdigkeit nach dem Asylgesetz vom 28. Juni 1998[^art_2-2];
+- f. Prüfung der Asylwürdigkeit nach dem Asylgesetz vom 26. Juni 1998[^art_2-2];
 - g. Durchführung von Einbürgerungsverfahren;
 - h. Erteilung und Entzug von Führer- oder Lernfahrausweisen nach dem Strassenverkehrsgesetz vom 18. Dezember 1958[^art_2-3];
 - i. Durchführung des konsularischen Schutzes;
@@ -84,12 +82,12 @@ Das Register dient der Unterstützung von Behörden des Bundes und der Kantone b
 - b. die Bundesanwaltschaft;
 - c.[^art_3-2] das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren sowie zur Verhängung oder Aufhebung von Fernhaltemassnahmen;
 - d. die Untergruppe Personelles der Armee für Aufgaben des Ausschluss-, Beförderungs- und Mutationswesens;
-- e. das Bundesamt für Flüchtlinge;
-- f. das Bundesamt für Zuwanderung, Integration und Auswanderung[^art_3-3];
+- e.[^art_3-3] das Bundesamt für Migration;
+- f. ...[^art_3-4]
 - g. die kantonalen Fremdenpolizeibehörden;
 - h. die für den Strassenverkehr zuständigen Behörden der Kantone;
-- i. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^art_3-4] über Massnahmen zur Wahrung der inneren Sicherheit;
-- j.[^art_3-5] die Vollzugsstelle für den Zivildienst.
+- i. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^art_3-5] über Massnahmen zur Wahrung der inneren Sicherheit;
+- j.[^art_3-6] die Vollzugsstelle für den Zivildienst.
 
 <sup>4</sup> Folgende am Register nicht angeschlossene Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben beim Bundesamt oder der kantonalen Koordinationsstelle einen Auszug aus dem Register einholen:
 
@@ -100,14 +98,15 @@ Das Register dient der Unterstützung von Behörden des Bundes und der Kantone b
 - e. die für die Durchführung von Personensicherheitsprüfungen zuständigen kantonalen Behörden;
 - f. die für die Begnadigung zuständigen Behörden des Bundes und der Kantone;
 - g. die für die Einbürgerungsverfahren zuständigen kantonalen Behörden;
-- h.[^art_3-6] die für den Vollzug des 5. Abschnittes des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit zuständige Stelle des Bundes
+- h.[^art_3-7] die für den Vollzug des 5. Abschnittes des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit zuständige Stelle des Bundes
 
 [^art_3-1]: Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
 [^art_3-2]: Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
-[^art_3-3]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
-[^art_3-4]: SR 120 
-[^art_3-5]: Eingefügt durch Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der Zulassung zum Zivildienst (SR 824.016).  
-[^art_3-6]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
+[^art_3-3]: Fassung gemäss Anhang Ziff. 9 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813). 
+[^art_3-4]: Aufgehoben durch Anhang Ziff. 9 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4813). 
+[^art_3-5]: SR 120 
+[^art_3-6]: Eingefügt durch Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der Zulassung zum Zivildienst (SR 824.016).  
+[^art_3-7]: Eingefügt durch Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
 
 ### Art. 4 Oberaufsicht und Koordination durch das Bundesamt <a id="art-4"></a>
 
@@ -162,7 +161,8 @@ In das Register sind einzutragen:
 - c. die Verurteilungen zu einer Busse von mehr als 500 Franken wegen Übertretungen des StGB oder anderer Bundesgesetze in den Fällen, in denen die urteilende Behörde ermächtigt oder verpflichtet ist, bei einer erneuten Widerhandlung eine Busse mit einer bestimmten Mindestgrenze oder neben einer Busse eine Haft- oder Gefängnisstrafe auszusprechen;
 - d. die aus dem Ausland eingehenden Mitteilungen über dort erfolgte, nach dem StGB und dieser Verordnung eintragungspflichtige Verurteilungen;
 - e. die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug oder einer vorzeitig löschbaren Busse ausgesprochen worden ist (Art. 41, 49 und 96 StGB sowie Art. 32 und 34 MStG[^art_9-1];
-- f. die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen: 1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB so- wie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
+- f. die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen:
+- 1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
 - 2. der Widerruf oder Nichtwiderruf des bedingten Strafvollzuges, die Verwarnung und Verlängerung der Probezeit (Art. 41 und 96 StGB sowie Art. 32 MStG),
 - 3. die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt oder in die Fähigkeit, Vormund zu sein, sowie die Aufhebung des Verbotes, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben (Art. 77 bis 79 StGB sowie Art. 58 MStG);
 - g. die Tatsachen, die den Vollzug der Strafen oder Massnahmen betreffen: 1. die Entscheide der urteilenden Behörde nach den Artikeln 42 Ziffer 5, 43 Ziffern 3 und 5, 44 Ziffern 3 und 5, 45 Ziffern 3 und 6, 93 und 100<sup>ter</sup> Ziffern 3 und 4 StGB,
@@ -440,22 +440,21 @@ Aufgehoben
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft. Automatisierte
 
-Anhang[^art_35-1] (Art. 17 Abs. 2)
+Anhang[^art_35-1] (Ziff. II / 9)
 
-[^art_35-1]: Fassung gemäss Anhang Ziff. 1 der V vom 5. Dez. 2003 über das Verfahren der Zulassung zum Zivildienst (SR 824.016).  
+[^art_35-1]: Fassung gemäss Anhang Ziff. 9 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813). 
 
 ### Berechtigung zur Bearbeitung von Registerdaten
 
-A = Abfrage E = Eintragung (Ersteintragung oder Mutation)
-
 | Datenfeldnamen | Bund | Kantone | | | | | | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BJ- | BAP- | IMES- | MJ | BA | BUPO | UGPA | BFF | IMES | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
-|  | SR | IP | BÜR |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| BJ- | BAP- | BFM- | MJ | BA | BUPO | UGPA  BFM- | BFM- | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
+|  | SR | IP | BÜR |  |  |  |  | ASYL | AUSL |  |  |  |  |  |  |  |
+| Angabe, ob hängiges | A | A | A | A | A | A | A | A |  | – A |  | – A | A | A |  | – – |
+| Strafverfahren |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Angabe, ob Bearbeitungsvermerk | E |  | – – |  | – – |  | – – |  | – – |  | – – |  | – – |  | – – | – |
 | Angabe, ob pendentes | A | A | A | A | A | A |  | – A | A | A |  | – A | A | A | A | – |
-| Ersuchen an ausländisches |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Strafregister |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ersuchen an ausländisches Strafregister |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Aufenthaltsstatus ausländischer Staatsangehöriger | E | A | A | A | A | A |  | – A | A | A |  | – E | A | E | A | – |
 | Mutationsdatum | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 
@@ -475,22 +474,20 @@ A = Abfrage E = Eintragung (Ersteintragung oder Mutation)
 | Behörde verwendete Referenzzeichen |  |  |  |  |  |  |  |  |  |  |  |  |
 | Beschuldigung | A | A | – E | A | A | A | A | – – | – E | A | E | – – |
 
+Automatisierte
+
+| Datenfeldnamen | Bund | Kantone | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BJ- | BAP- | BFM- | MJ | BA | BUPO | UGPA  BFM- | BFM- | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
+| SR | IP | BÜR | ASYL | AUSL |
+
 4\. Verurteilungen
 
 | Nummer des Urteils | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | (fortlaufende Systemnummer) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Urteils- und Eröffnungsdatum und verurteilende Behörde | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-
-Automatisierte
-
-| Datenfeldnamen | Bund | Kantone | | | | | | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BJ- | BAP- | IMES- | MJ | BA | BUPO | UGPA | BFF | IMES | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
-|  | SR | IP | BÜR |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum des vorinstanzlichen | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-| Urteils und vorinstanzliche |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Behörde |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Datum des vorinstanzlichen Urteils und vorinstanzliche Behörde | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Das von der urteilenden | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Behörde verwendete Referenzzeichen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Vollzugskanton | E | A | A | E | A | A | A | A | A | A | A | A | A | A | A | A |
@@ -504,13 +501,13 @@ Automatisierte
 | Bussenbetrag, -währung | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Dauer der Probezeit | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Massnahme | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
+| Datenfeldnamen | Bund | Kantone |
+| BJ- | BAP- | BFM- | MJ | BA | BUPO | UGPA  BFM- | BFM- | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
+|  | SR | IP | BÜR |  |  |  |  | ASYL | AUSL |  |  |  |  |  |  |  |
 | Dauer der Untersuchungshaft | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Angabe, ob Weisung | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Art und Dauer der Nebenstrafe, bedingt oder unbedingt vollziehbar | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
 | Strafzumessungsregeln | E | A | A | E | A | A | A | A | A | A | A | E | A | E | A | A |
-| Datenfeldnamen | Bund | Kantone |
-| BJ- | BAP- | IMES- | MJ | BA | BUPO | UGPA | BFF | IMES | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
-| SR | IP | BÜR |
 
 5\. Nachträgliche Entscheide
 
@@ -529,6 +526,13 @@ Automatisierte
 | Angabe, ob Weisung | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Angerechnete Dauer | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 | Begnadigung | E | A | A | E | A | A | A | A | A | A | A | A | A | E | A | A |
+
+Automatisierte
+
+| Datenfeldnamen | Bund | Kantone | | | | | | | | | | | | | | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| BJ- | BAP- | BFM- | MJ | BA | BUPO | UGPA  BFM- | BFM- | AIOS | ZIVI | SJ | SV | KOST | FREPO SVA |
+| SR | IP | BÜR | ASYL | AUSL |
 | Nachträgliche Strafe nach | E | A | A | E | A | A | A | A | A | A | A | E | E | E | A | A |
 
 Artikel 100<sup>ter</sup> StGB
@@ -538,11 +542,6 @@ Artikel 100<sup>ter</sup> StGB
 | Grund des Ersuchens | E | A | A | E | A | A | – E | E | A | – E | E | E | E | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Angabe, ob Haftsache | E | A | A | E | A | A | – E | E | A | – E | E | E | E | – |
-
-Automatisierte
-
-| Datenfeldnamen | Bund BJ- SR | BAP- IP | IMES- BÜR | MJ | BA | BUPO UGPA | BFF | IMES | AIOS ZIVI | Kantone SJ | SV | KOST | FREPO SVA | |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Ersuchende Behörde und | E | A | A | E | A | A | – E | E | A | – E | E | E | E | – |
 
 Datum des Ersuchens
@@ -554,4 +553,6 @@ Behörde
 
 Abkürzungen:
 
-AIOS Abteilung Informations- und Objektsicherheit / Personensicherheitsprüfungen BA Bundesanwaltschaft BAP-IP Bundesamt für Polizei Interpol BFF Bundesamt für Flüchtlinge BJ-SR: Bundesamt für Justiz Strafregister BUPO Bundespolizei FREPO Kantonale Fremdenpolizei IMES Bundesamt für Zuwanderung, Integration und Auswanderung IMES-BÜR Bundesamt für Zuwanderung, Integration und Auswanderung Bürgerrecht KOST Kantonale Koordinationsstelle MJ Militärjustiz SJ Kantonale Strafjustizbehörde SV Kantonale Strafvollzugsbehörde SVA Kantonales Strassenverkehrsamt UGPA Untergruppe Personelles der Armee ZIVI Vollzugsstelle für den Zivildienst
+AIOS Abteilung Informations- und Objektsicherheit / Personensicherheitsprüfungen BA Bundesanwaltschaft BAP-IP Bundesamt für Polizei Interpol BFM-ASYL Bundesamt für Migration Asylbereich BJ-SR: Bundesamt für Justiz Strafregister BUPO Bundespolizei FREPO Kantonale Fremdenpolizei BFM-AUSL Bundesamt für Migration Ausländerbereich BFM-BÜR Bundesamt für Migration Bürgerrecht KOST Kantonale Koordinationsstelle MJ Militärjustiz SJ Kantonale Strafjustizbehörde SV Kantonale Strafvollzugsbehörde SVA Kantonales Strassenverkehrsamt UGPA Untergruppe Personelles der Armee ZIVI Vollzugsstelle für den Zivildienst
+
+\= Eintragung (Ersteintragung oder Mutation)
