@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [28](28%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="28%20Schuldbetreibung%20und%20Konkurs/28.81%20Gegenseitiges%20Konkurs-Recht%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20der%20schweizerischen%E2%80%A6.md">28.81</a> Gegenseitiges Konkurs-Recht zwischen dem Grossherzogtum Baden und der schweizerischen Eidgenossenschaft</details> |
+| [28](28%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="28%20Schuldbetreibung%20und%20Konkurs/28.81%20Gegenseitiges%20Konkurs-Recht%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20der%20schweizerischen%E2%80%A6.md">28.81</a> Gegenseitiges Konkurs-Recht zwischen dem Grossherzogtum Baden und der schweizerischen Eidgenossenschaft<br>📄 <a href="28%20Schuldbetreibung%20und%20Konkurs/28.82%20%C3%9Cbereinkunft%20mit%20der%20Krone%20W%C3%BCrttemberg%20betreffend%20die%20Konkursverh%C3%A4ltnisse%20und%20gleiche%20Behandlung%E2%80%A6.md">28.82</a> Übereinkunft zwischen der schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen</details> |
