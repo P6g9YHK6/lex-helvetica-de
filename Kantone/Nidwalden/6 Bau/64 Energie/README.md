@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [641](641%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="641%20Allgemeine%20Bestimmungen/641.1%20Gesetz%20%C3%BCber%20das%20Energiewesen%20%28Energiegesetz%29.md">641.1</a> Gesetz über das Energiewesen</details> |
 | [642](642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/) | Kantonales Elekrizitätswerk Nidwalden | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/642.3%20Beteiligungen%20an%20Kraftwerken/">642.3</a> Beteiligungen an Kraftwerken (4)<br>📄 <a href="642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/642.12%20Reglement%20%C3%BCber%20die%20Bedingungen%20f%C3%BCr%20die%20Abgabe%20elektrischer%20Energie.md">642.12</a> Reglement über die Bedingungen für die Abgabe elektrischer Energie<br>📄 <a href="642%20Kantonales%20Elekrizit%C3%A4tswerk%20Nidwalden/642.121%20Reglement%20zur%20Bestimmung%20der%20Kostenbeitr%C3%A4ge%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md">642.121</a> Reglement zur Bestimmung der Kostenbeiträge für Anschlüsse an das Verteilnetz des EWN</details> |
