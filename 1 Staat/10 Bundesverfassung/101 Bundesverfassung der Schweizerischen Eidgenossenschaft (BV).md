@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20260308/de"
-version_date: "2026-03-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/de"
+version_date: "2029-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 8. März 2026)
+vom 18. April 1999 (Stand am 1. Januar 2029)
 
 **Präambel**
 
@@ -1073,18 +1073,11 @@ Die Gesetzgebung auf dem Gebiet der Kernenergie ist Sache des Bundes.
 
 <sup>1</sup> Das Geld- und Währungswesen ist Sache des Bundes; diesem allein steht das Recht zur Ausgabe von Münzen und Banknoten zu.
 
-<sup>1bis</sup> Die schweizerische Währung ist der Franken.[^art_99-1]
-
 <sup>2</sup> Die Schweizerische Nationalbank führt als unabhängige Zentralbank eine Geld- und Währungspolitik, die dem Gesamtinteresse des Landes dient; sie wird unter Mitwirkung und Aufsicht des Bundes verwaltet.
-
-<sup>2bis</sup> Die Schweizerische Nationalbank gewährleistet die Bargeldversorgung.[^art_99-2]
 
 <sup>3</sup> Die Schweizerische Nationalbank bildet aus ihren Erträgen ausreichende Währungsreserven; ein Teil dieser Reserven wird in Gold gehalten.
 
 <sup>4</sup> Der Reingewinn der Schweizerischen Nationalbank geht zu mindestens zwei Dritteln an die Kantone.
-
-[^art_99-1]: Angenommen in der [Volksabstimmung vom 8. März 2026](http://www.bk.admin.ch/ch/d/pore/va/20260308/index.html), in Kraft seit 8. März 2026 (BB vom 17. Sept. 2025, BRB vom 7. Dez. 2026 – [AS **2026** 738](https://fedlex.data.admin.ch/eli/oc/2026/738); [BBl **2023** 602](https://fedlex.data.admin.ch/eli/fga/2023/602); [BBl **2024** 1679](https://fedlex.data.admin.ch/eli/fga/2024/1679); [**2026** 3252](https://fedlex.data.admin.ch/eli/fga/2026/3252)).
-[^art_99-2]: Angenommen in der [Volksabstimmung vom 8. März 2026](http://www.bk.admin.ch/ch/d/pore/va/20260308/index.html), in Kraft seit 8. März 2026 (BB vom 17. Sept. 2025, BRB vom 7. Dez. 2026 – [AS **2026** 738](https://fedlex.data.admin.ch/eli/oc/2026/738); [BBl **2023** 602](https://fedlex.data.admin.ch/eli/fga/2023/602); [BBl **2024** 1679](https://fedlex.data.admin.ch/eli/fga/2024/1679); [**2026** 3252](https://fedlex.data.admin.ch/eli/fga/2026/3252)).
 
 ##### Art. 100 Konjunkturpolitik <a id="art-100"></a>
 
@@ -1544,7 +1537,11 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>2</sup> Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit zu beachten.
 
+<sup>2bis</sup> Die Kantone können bei Liegenschaftssteuern auf überwiegend selbstgenutzten Zweitliegenschaften in den Schranken der Bundesgesetzgebung von den Grundsätzen nach Absatz 2 abweichen, sofern der Mietwert von selbstgenutzten Zweitliegenschaften vom Bund und von den Kantonen nicht besteuert wird.[^art_127-1]
+
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
+
+[^art_127-1]: Angenommen in der [Volksabstimmung vom 28. Sept. 2025](http://www.bk.admin.ch/ch/d/pore/va/20250928/index.html), in Kraft seit 1. Jan. 2029 (BB vom 20. Dez. 2024, BRB vom 1. und 30. April 2026 – [AS **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [BBl **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Direkte Steuern[^art_128-1]* <a id="art-128"></a>
 
@@ -2833,8 +2830,6 @@ Autonomie
 
 **Banknoten** 99
 
-Bargeldversorgung 99
-
 Basel
 
 - – Landschaft 1
@@ -3380,8 +3375,6 @@ Fraktion
 
 - – Initiativrecht 160
 - – Institution 154
-
-**Franken** 99
 
 **Französisch** 4, 70
 
@@ -3954,6 +3947,8 @@ Land
 **Leitung** von Schulen 62
 
 **Lieferung** von Energie 91
+
+**Liegenschaftssteuern** 127
 
 **Lohn** 8
 
@@ -5177,5 +5172,7 @@ Zuständigkeiten
 **Zweck** 2
 
 **Zweikammersystem** 148
+
+**Zweitliegenschaften** 127
 
 **Zweitwohnungen** 75*b*, 197 Ziff. 9
