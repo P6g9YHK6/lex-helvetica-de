@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [390.100](390.100%20Gesetz%20betreffend%20die%20Bestattungen%20%28BestG%29.md) | Gesetz betreffend die Bestattungen | BestG | 1997-01-05 | 1997-01-05 |
 | [390.110](390.110%20Verordnung%20%C3%BCber%20das%20Bestattungs-%20und%20Friedhofwesen%20%28Friedhofordnung%29.md) | Verordnung über das Bestattungs- und Friedhofwesen | Friedhofordnung | 2000-11-28 | 2000-11-28 |
+| [390.500](390.500%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20im%20Bestattungswesen.md) | Verordnung über Gebühren im Bestattungswesen |  | 2004-12-19 | 2004-12-19 |
 | [390.720](390.720%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag betreffend die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch seinen Regierungsrat, handelnd aufgrund von § 17 des Gesetzes betreffend die Bestattungen, und dem Kanton Basel-Landschaft namens dessen Gemeinden, vertreten durch den Regierungsrat, handelnd aufgrund seines Aufsichtsrechtes gemäss § 1 des Gesetzes über das Begräbniswesen |  | 1975-01-29 | 1975-01-29 |
 | [390.740](390.740%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20der%20Gemeinde%20Dornach%20im%20Krematorium%20der%20Stadt%20Basel%E2%80%A6.md) | Vertrag betreffend die Kremation von Leichen aus der Gemeinde Dornach im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch das Sanitätsdepartement , und der Gemeinde Dornach (Kanton Solothurn), vertreten durch ihren Gemeinderat |  | 1992-04-01 | 1992-04-01 |
 | [390.760](390.760%20Vertrag%20betreffend%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Aargau%20im%20Krematorium%20der%20Stadt%20Basel%E2%80%A6.md) | Vertrag betreffend die Kremation von Leichen aus dem Kanton Aargau im Krematorium der Stadt Basel zwischen dem Kanton Basel-Stadt, vertreten durch seinen Regierungsrat, handelnd aufgrund von § 17 des Gesetzes betreffend die Bestattungen, und dem Kanton Aargau namens dessen Gemeinden, vertreten durch den Regierungsrat, handelnd aufgrund seines Aufsichtsrechts gemäss § 1 der Vollziehungsverordnung vom 26. Februar 1946 zum Gesetz über das öffentliche Gesundheitswesen des Kantons Aargau vom 28. November 1919 |  | 1975-02-18 | 1975-02-18 |
