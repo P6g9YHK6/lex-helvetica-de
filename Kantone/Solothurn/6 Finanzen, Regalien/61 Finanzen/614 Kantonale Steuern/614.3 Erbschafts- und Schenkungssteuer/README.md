@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [614.352.1](614.352.1%20Gegenrechtsvereinbarungen%20betreffend%20die%20Befreiung%20von%20den%20Erbschafts%2C%20und%20Schenkungssteuern.md) | Gegenrechtsvereinbarungen betreffend die Befreiung von den Erbschafts, und Schenkungssteuern |  | 1991-03-19 | 1991-03-19 |
 | [614.352.101](614.352.101%20Gegenrechtszusicherung%20an%20den%20Kanton%20Genf.md) | Gegenrechtszusicherung an den Kanton Genf |  | 1899-11-25 | 1899-11-25 |
 | [614.352.103](614.352.103%20Gegenrechtszusicherung%20an%20den%20Kanton%20Waadt.md) | Gegenrechtszusicherung an den Kanton Waadt |  | 1910-10-01 | 1910-10-01 |
 | [614.352.104](614.352.104%20Gegenrechtszusicherung%20an%20den%20Kanton%20Basel-Landschaft.md) | Gegenrechtszusicherung an den Kanton Basel-Landschaft |  | 1912-04-09 | 1912-04-09 |
