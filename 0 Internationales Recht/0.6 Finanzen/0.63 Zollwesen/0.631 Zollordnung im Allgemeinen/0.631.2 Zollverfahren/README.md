@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
+![Erlasse: 107](https://img.shields.io/badge/Erlasse-107-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.631.242.349](0.631.242.349%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrollierung%20des%20Verkehrs%20mit%20Getr%C3%A4nken%20mit%20Frankreich%20%281877%29.md) | Übereinkunft vom 10. August 1877 betreffend die Kontrollierung des Verkehrs  mit Getränken zwischen der Schweiz und Frankreich |  | 1878-04-10 | 1878-04-10 ([AS 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Zusatzerkl%C3%A4rung%20zur%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrolle%20des%20Getr%C3%A4nkeverkehrs%20mit%20Frankreich%20%281897%29.md) | Zusatzerklärung vom 30. Juli/18. August 1897 zur Übereinkunft  vom 10. August 1877 betreffend die Kontrolle des  Getränkeverkehrs zwischen der Schweiz und Frankreich |  | 1897-08-18 | 1897-08-18 ([AS 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.244.551](0.631.244.551%20Zusatzprotokoll%20zu%20dem%20%C3%9Cbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20zollfreie%20Einfuhr%E2%80%A6%20%281982%29.md) | Zusatzprotokoll vom 29. September 1982 zu dem Übereinkommen  über die vorübergehende zollfreie Einfuhr von medizinischem, chirurgischem und Laboratoriumsmaterial zur leihweisen  Verwendung in Krankenanstalten und anderen medizinischen Instituten für Zwecke der Diagnose oder Behandlung |  | 1985-01-01 | 1985-01-01 ([AS 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
+| [0.631.244.57](0.631.244.57%20Zollabkommen%20%C3%BCber%20das%20Carnet%20A.T.A%20f%C3%BCr%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20Waren%20%28A.T.A.-Abkommen%29.md) | Zollabkommen vom 6. Dezember 1961 über das Carnet A.T.A für die vorübergehende Einfuhr von Waren (A.T.A.-Abkommen) (mit Anlage) |  | 1963-07-30 | 2002-12-18 ([AS 2003 2428](https://fedlex.data.admin.ch/eli/oc/2003/351)) |
 | [0.631.251.4](0.631.251.4%20Zollabkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20privater%20Strassenfahrzeuge%20%28mit%20Schlussakte%29.md) | Zollabkommen vom 4. Juni 1954 über die vorübergehende Einfuhr privater Strassenfahrzeuge (mit Schlussakte) |  | 1957-12-15 | 1958-06-05 ([AS 2004 3669](https://fedlex.data.admin.ch/eli/oc/2004/503)) |
 | [0.631.251.7](0.631.251.7%20Zollabkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20Wasserfahrzeugen%20und%20Luftfahrzeugen%20zum%20eigenen%E2%80%A6%20%281956%29.md) | Zollabkommen vom 18. Mai 1956 über die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch (mit Anlagen und Unterzeichnungsprotokoll) |  | 1960-10-05 | 1960-10-25 ([AS 2004 3671](https://fedlex.data.admin.ch/eli/oc/2004/504)) |
 | [0.631.252.512](0.631.252.512%20Zollabkommen%20%C3%BCber%20den%20internationalen%20Warentransport%20mit%20Carnets%20TIR%20%28TIR-Abkommen%29.md) | Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen) |  | 1978-08-03 | 2002-05-12 ([AS 2003 915](https://fedlex.data.admin.ch/eli/oc/2003/165)) |
