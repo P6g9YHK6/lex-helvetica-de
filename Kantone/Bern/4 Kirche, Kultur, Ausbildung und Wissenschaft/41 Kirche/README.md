@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [410](410%20Organisation/) | Organisation | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="410%20Organisation/410.2%20Evangelisch-reformierte%20Landeskirche/">410.2</a> Evangelisch-reformierte Landeskirche (2)<br>📂 <a href="410%20Organisation/410.3%20R%C3%B6misch-katholische%20Landeskirche/">410.3</a> Römisch-katholische Landeskirche (4)<br>📂 <a href="410%20Organisation/410.4%20Christkatholische%20Landeskirche/">410.4</a> Christkatholische Landeskirche (1)</details> |
-| [411](411%20Kirchgemeinden/) | Kirchgemeinden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Kirchgemeinden/411.2%20Evangelisch-reformierte/">411.2</a> Evangelisch-reformierte (4)</details> |
+| [410](410%20Organisation/) | Organisation | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="410%20Organisation/410.2%20Evangelisch-reformierte%20Landeskirche/">410.2</a> Evangelisch-reformierte Landeskirche (4)<br>📂 <a href="410%20Organisation/410.3%20R%C3%B6misch-katholische%20Landeskirche/">410.3</a> Römisch-katholische Landeskirche (4)<br>📂 <a href="410%20Organisation/410.4%20Christkatholische%20Landeskirche/">410.4</a> Christkatholische Landeskirche (1)</details> |
+| [411](411%20Kirchgemeinden/) | Kirchgemeinden | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Kirchgemeinden/411.2%20Evangelisch-reformierte/">411.2</a> Evangelisch-reformierte (5)<br>📂 <a href="411%20Kirchgemeinden/411.3%20R%C3%B6misch-katholische/">411.3</a> Römisch-katholische (1)</details> |
 | [412](412%20Pfarrstellen/) | Pfarrstellen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="412%20Pfarrstellen/412.211%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20eines%20Taubstummenpfarrers.md">412.211</a> Reglement über die Obliegenheiten eines Taubstummenpfarrers</details> |
-| [414](414%20Geistliche/) | Geistliche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Geistliche/414.5%20Besoldung%20und%20Pensionierung/">414.5</a> Besoldung und Pensionierung (2)</details> |
+| [414](414%20Geistliche/) | Geistliche | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Geistliche/414.5%20Besoldung%20und%20Pensionierung/">414.5</a> Besoldung und Pensionierung (2)<br>📂 <a href="414%20Geistliche/414.6%20Pfrundkauf/">414.6</a> Pfrundkauf (1)</details> |
+| [415](415%20Kirchensteuer/) | Kirchensteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="415%20Kirchensteuer/415.2%20Dekret%20%C3%BCber%20den%20Finanzausgleich%20unter%20den%20evangelisch-reformierten%20Kirchgemeinden%20des%20Kantons%20Bern.md">415.2</a> Dekret über den Finanzausgleich unter den evangelisch-reformierten Kirchgemeinden des Kantons Bern</details> |
