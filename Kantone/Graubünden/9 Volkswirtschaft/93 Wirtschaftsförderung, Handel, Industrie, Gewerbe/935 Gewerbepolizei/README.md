@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [935.300](935.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Messwesen.md) | Vollziehungsverordnung zum Bundesgesetz über das Messwesen |  | 1994-07-01 | 1994-07-01 |
 | [935.480](935.480%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-07-01 | 1937-07-01 |
