@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [736.56](736.56%20Gegenrechtserkl%C3%A4rung%20im%20Submissionswesen%20gegen%C3%BCber%20dem%20Kanton%20Aargau.md) | Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Aargau |  | 1994-11-01 | 1994-11-01 |
 | [736.57](736.57%20Gegenrechtserkl%C3%A4rung%20im%20Submissionswesen%20gegen%C3%BCber%20dem%20Kanton%20Zug.md) | Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Zug |  | 1995-02-01 | 1995-02-01 |
 | [736.58](736.58%20Gegenrechtserkl%C3%A4rung%20im%20Submissionswesen%20gegen%C3%BCber%20dem%20Kanton%20Basel-Stadt.md) | Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Basel-Stadt |  | 1995-03-01 | 1995-03-01 |
+| [736.59](736.59%20Gegenrechtserkl%C3%A4rung%20im%20Submissionswesen%20gegen%C3%BCber%20dem%20Kanton%20Appenzell%20I.Rh.md) | Gegenrechtserklärung im Submissionswesen gegenüber dem Kanton Appenzell I.Rh. |  | 1995-03-01 | 1995-03-01 |
