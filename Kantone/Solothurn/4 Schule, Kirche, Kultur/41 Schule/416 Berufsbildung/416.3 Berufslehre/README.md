@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [416.326.3](416.326.3%20Entsch%C3%A4digungen%20f%C3%BCr%20Kursleiterinnen%20und%20Kursreferentinnen%20im%20allgemeinen%20und%20im%20b%C3%A4uerlichen%E2%80%A6.md) | Entschädigungen für Kursleiterinnen und Kursreferentinnen im allgemeinen und im bäuerlichen Haushaltlehrwesen |  | 1989-02-01 | 1989-02-01 |
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
 | [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
+| [416.353.201.10](416.353.201.10%20Zuweisung%20der%20Industrielackierer%20und%20Industrielackiererinnen%20an%20die%20Allgemeine%20Berufsschule%20Z%C3%BCrich.md) | Zuweisung der Industrielackierer und Industrielackiererinnen an die Allgemeine Berufsschule Zürich |  | 2002-08-11 | 2002-08-11 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
 | [416.353.201.3](416.353.201.3%20Zuweisung%20der%20Pfl%C3%A4sterer-Lehrlinge%20an%20die%20Berufsschule%20f%C3%BCr%20Strassenbauer%20in%20Sursee-LU.md) | Zuweisung der Pflästerer-Lehrlinge an die Berufsschule für Strassenbauer in Sursee/LU |  | 1987-04-01 | 1987-04-01 |
 | [416.353.201.5](416.353.201.5%20Zuweisung%20der%20Anlehrlinge%20aus%20dem%20Bauhauptgewerbe%20an%20die%20Gewerbeschule%20Sursee-LU.md) | Zuweisung der Anlehrlinge aus dem Bauhauptgewerbe an die Gewerbeschule Sursee/LU |  | 1984-04-01 | 1984-04-01 |
@@ -28,6 +29,7 @@
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
 | [416.353.210.5](416.353.210.5%20Interkantonale%20Fachklassen%20f%C3%BCr%20Fernseh-%20und%20Radioelektriker-%20sowie%20Fernseh%E2%80%A6.md) | Interkantonale Fachklassen für Fernseh- und Radioelektriker- sowie Fernseh- und Radioelektroniker-Lehrlinge |  | 1977-04-01 | 1977-04-01 |
+| [416.353.210.6](416.353.210.6%20Zuweisung%20der%20Fahrzeugelektriker%20und%20-elektrikerinnen%20sowie%20Fahrzeugelektroniker%E2%80%A6.md) | Zuweisung der Fahrzeugelektriker und -elektrikerinnen sowie Fahrzeugelektroniker und -elektronikerinnen an die Gewerbeschule Thun |  | 2002-08-11 | 2002-08-11 |
 | [416.353.211.1](416.353.211.1%20Ausbildung%20zum%20Informatik-Fachmann%3B%20Erlass%20eines%20kantonalen%2C%20vorl%C3%A4ufigen%20Ausbildungsreglements.md) | Ausbildung zum Informatik-Fachmann; Erlass eines kantonalen, vorläufigen Ausbildungsreglements |  | 1989-03-15 | 1989-03-15 |
 | [416.353.211.2](416.353.211.2%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Informatik%20Fachmanns.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Informatik Fachmanns |  | 1995-05-01 | 1995-05-01 |
 | [416.353.211.3](416.353.211.3%20Zuweisung%20der%20Informations-%20und%20Dokumentationsassistenten%20und%20-assistentinnen%E2%80%A6%20%28GIBB%29.md) | Zuweisung der Informations- und Dokumentationsassistenten und -assistentinnen an die Gewerblich-industrielle Berufsschule Bern (GIBB) |  | 2000-08-16 | 2000-08-16 |
@@ -51,6 +53,7 @@
 | [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
+| [416.353.280.1](416.353.280.1%20Zuweisung%20der%20Forstwarte%20und%20Forstwartinnen%20an%20das%20Berufs-%20und%20Weiterbildungszentrum%20Lyss%E2%80%A6.md) | Zuweisung der Forstwarte und Forstwartinnen an das Berufs- und Weiterbildungszentrum Lyss und an die Gewerblich-industrielle Berufsschule Liestal |  | 2002-08-11 | 2002-08-11 |
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
 | [416.353.290.2](416.353.290.2%20Einf%C3%BChrungskurse%20f%C3%BCr%20Lehrlinge.md) | Einführungskurse für Lehrlinge |  | 1989-08-01 | 1989-08-01 |
 | [416.353.34](416.353.34%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Berufsschulen.md) | Dienstauftrag für Lehrkräfte an den Berufsschulen |  | 1995-02-01 | 1995-02-01 |
