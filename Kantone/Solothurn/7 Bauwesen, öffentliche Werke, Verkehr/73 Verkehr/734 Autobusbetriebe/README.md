@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [734.411](734.411%20Ausbau%20des%20Autokurses%20Solothurn-Wasseramt%20%28ASW%29%20mit%20neuer%20staatlicher%20Kapitalbeteiligung.md) | Ausbau des Autokurses Solothurn-Wasseramt (ASW) mit neuer staatlicher Kapitalbeteiligung |  | 1963-12-13 | 1963-12-13 |
 | [734.421](734.421%20Staatliche%20Beteiligung%20an%20der%20Automobilverbindung%20Olten-Lostorf-St%C3%BCsslingen.md) | Staatliche Beteiligung an der Automobilverbindung Olten-Lostorf-Stüsslingen |  | 1923-03-08 | 1923-03-08 |
