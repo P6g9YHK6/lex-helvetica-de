@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [866.1.14](866.1.14%20Statuten%20der%20Kantonalen%20Vereinigung%20zur%20Koordination%20von%20Berufsberatung%2C%20Berufsbildung%E2%80%A6%20%28BBB%29.md) | Statuten der Kantonalen Vereinigung zur Koordination von Berufsberatung, Berufsbildung und Beschäftigung (BBB) |  | 1993-11-30 | 1993-11-30 |
+| [866.1.4](866.1.4%20Dekret%20%C3%BCber%20die%20berufliche%20Eingliederung%20von%20Jugendlichen%20nach%20der%20Ausbildung.md) | Dekret über die berufliche Eingliederung von Jugendlichen nach der Ausbildung |  | 1998-07-01 | 1998-07-01 |
+| [866.1.41](866.1.41%20Ausf%C3%BChrungsreglement%20zum%20Dekret%20%C3%BCber%20die%20berufliche%20Eingliederung%20von%20Jugendlichen%20nach%E2%80%A6.md) | Ausführungsreglement zum Dekret über die berufliche Eingliederung von Jugendlichen nach der Ausbildung |  | 1998-07-01 | 1998-07-01 |
