@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [313.2](313.2%20Ausserkantonale%20Berufsschulen/) | Ausserkantonale Berufsschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="313.2%20Ausserkantonale%20Berufsschulen/313.22%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%20betreffend%20die%20berufliche%E2%80%A6.md">313.22</a> Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals<br>📄 <a href="313.2%20Ausserkantonale%20Berufsschulen/313.23%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md">313.23</a> Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM)</details> |
+| [313.7](313.7%20Nicht%C3%A4rztliche%20Gesundheitsberufe/) | Nichtärztliche Gesundheitsberufe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="313.7%20Nicht%C3%A4rztliche%20Gesundheitsberufe/313.71%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens.md">313.71</a> Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens</details> |
 
 ## Erlasse
 
