@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [955.400](955.400%20Staatsvertrag%20%C3%BCber%20die%20Zusammenlegung%20der%20Rheinschifffahrtsdirektion%20Basel%E2%80%A6%20%28Rheinhafen-Vertrag%29.md) | Staatsvertrag über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen «Schweizer Rheinhäfen» («Ports Rhénans Suisses», «Swiss Rhine Ports») | Rheinhafen-Vertrag | 1936-03-12 | 1936-03-12 |
+| [955.900](955.900%20Beschluss%20des%20Regierungsrates%20betreffend%20Zust%C3%A4ndigkeit%20zur%20Verzeigung%20von%20an%20Bord%20schweizerischer%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Zuständigkeit zur Verzeigung von an Bord schweizerischer Seeschiffe begangenen Übertretungen |  | 1965-05-21 | 1965-05-21 |
