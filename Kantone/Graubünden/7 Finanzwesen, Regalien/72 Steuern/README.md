@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [720.280](720.280%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Jura%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Jura und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern |  | 1979-01-01 | 1979-01-01 |
 | [720.290](720.290%20Gegenrechtsvereinbarung%20betreffend%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer.md) | Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1994-12-19 | 1994-12-19 |
 | [720.300](720.300%20Gegenrechtsvereinbarung%20betreffend%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer.md) | Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1998-04-21 | 1998-04-21 |
+| [720.310](720.310%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20der%20Regierung%20des%20Kantons%20Graub%C3%BCnden%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und der Regierung des Kantons Graubünden betreffend Befreiung von der Erbschafts- und Schenkungssteuer |  | 1999-01-01 | 1999-01-01 |
