@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172](172%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchs%2C%20B%C3%BCron%20und%20Gettnau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Buchs, Büron und Gettnau mit ihrer Einwohnergemeinde |  | 1980-03-03 | 1980-03-03 |
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [742a](742a%20Verordnung%20%C3%BCber%20feuerpolizeiliche%20Kontrollen%20in%20Hotels%2C%20Gasth%C3%A4usern%20und%20Pensionen.md) | Verordnung über feuerpolizeiliche Kontrollen in Hotels, Gasthäusern und Pensionen |  | 1978-01-01 | 1978-01-01 |
 | [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
