@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [414.113](414.113%20Organisationsreglement%20des%20Fachhochschulrats.md) | Organisationsreglement des Fachhochschulrats |  | 1999-02-09 | 1999-02-09 |
 | [414.114](414.114%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Rekurserledigung%20im%20Fachhochschulbereich.md) | Beschluss des Regierungsrates über die Rekurserledigung im Fachhochschulbereich |  | 2004-01-01 | 2004-01-01 |
 | [414.15](414.15%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-04-28 | 1999-04-28 |
+| [414.17](414.17%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-16 | 2004-08-16 |
