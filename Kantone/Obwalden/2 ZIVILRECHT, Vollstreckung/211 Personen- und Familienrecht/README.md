@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.111](211.111%20Geb%C3%BChrentarif%20im%20Zivilstandswesen.md) | Gebührentarif im Zivilstandswesen |  | 1994-01-01 | 1994-01-01 |
+| [211.311](211.311%20Ausf%C3%BChrungsbestimmungen%20zum%20Eherecht.md) | Ausführungsbestimmungen zum Eherecht |  | 2000-01-01 | 2000-01-01 |
