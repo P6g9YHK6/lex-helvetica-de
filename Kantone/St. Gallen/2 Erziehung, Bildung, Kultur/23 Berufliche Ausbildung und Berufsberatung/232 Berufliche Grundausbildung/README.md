@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [232.920](232.920%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Kollektivtraktes%20und%20der%20Sportanlagen%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Kollektivtraktes und der Sportanlagen der gewerblichen und der kaufmännischen Berufsschule Wil |  | 1982-12-03 | 1982-12-03 |
 | [232.921](232.921%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Erweiterungsbau%20der%20gewerblichen%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an den Erweiterungsbau der gewerblichen und der kaufmännischen Berufsschule Buchs |  | 1986-06-20 | 1986-06-20 |
 | [232.922](232.922%20Kantonsratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20Sporthalle%20des%20Gewerblichen%20Berufs%E2%80%A6.md) | Kantonsratsbeschluss über den Bau einer Sporthalle des Gewerblichen Berufs- und Weiterbildungszentrums an der Demutstrasse in St.Gallen |  | 2004-01-08 | 2004-01-08 |
+| [232.923](232.923%20Kantonsratsbeschluss%20%C3%BCber%20die%20Finanzierung%20von%20Ausr%C3%BCstung%20und%20Miete%20f%C3%BCr%20das%20Berufs%E2%80%A6.md) | Kantonsratsbeschluss über die Finanzierung von Ausrüstung und Miete für das Berufs- und Weiterbildungszentrum für Gesundheitsberufe St.Gallen sowie für das Berufs- und Weiterbildungszentrum Sarganserland |  | 2004-06-29 | 2004-06-29 |
