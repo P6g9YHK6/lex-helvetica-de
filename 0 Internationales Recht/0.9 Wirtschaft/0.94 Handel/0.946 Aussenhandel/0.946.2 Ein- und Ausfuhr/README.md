@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
+![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
 
 ## Erlasse
 
@@ -70,6 +70,7 @@
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.294.671](0.946.294.671%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%20Zusammenarbeit%20mit%20dem%20Haschemitischen%E2%80%A6%20%281976%29.md) | Abkommen vom 11. November 1976 über den Handelsverkehr und die wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien |  | 1977-04-28 | 1977-04-28 ([AS 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.294.701](0.946.294.701%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Republik%E2%80%A6%20%281994%29.md) | Abkommen über Handel und wirtschaftliche Zusammenarbeit vom 12. Mai 1994 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan |  | 1997-07-01 | 1997-07-01 ([AS 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
+| [0.946.294.741](0.946.294.741%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Kirgisischen%20Republik%20%281997%29.md) | Abkommen über Handel und wirtschaftliche Zusammenarbeit vom 10. Mai 1997 zwischen der Schweizerischen Eidgenossenschaft und der Kirgisischen Republik |  | 1998-05-01 | 1998-05-01 ([AS 2001 2544](https://fedlex.data.admin.ch/eli/oc/2001/377)) |
 | [0.946.295.201](0.946.295.201%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20mazedonischen%20Regierung%20%281996%29.md) | Abkommen vom 8. Januar 1996 über Handel und wirtschaftliche Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der mazedonischen Regierung (mit Anhang) |  | 1996-09-01 | 1996-09-01 ([AS 1996 2538](https://fedlex.data.admin.ch/eli/oc/1996/2538_2538_2538)) |
 | [0.946.295.231](0.946.295.231%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 17. März 1964 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Madagassischen Republik (mit Briefwechsel) |  | 1966-03-31 | 1966-03-31 ([AS 1966 1405](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.411](0.946.295.411%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Mali%20%281978%29.md) | Abkommen vom 8. März 1978 über den Handelsverkehr und die wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali |  | 1979-04-06 | 1979-04-06 ([AS 1979 843](https://fedlex.data.admin.ch/eli/oc/1979/843_843_843)) |
