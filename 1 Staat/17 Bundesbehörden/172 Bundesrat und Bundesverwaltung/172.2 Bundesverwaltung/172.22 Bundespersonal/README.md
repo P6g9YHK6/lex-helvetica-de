@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.221.10](172.221.10%20Bundesgesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Bundesbeamten%20%28Beamtengesetz%2C%20BtG%29.md) | Bundesgesetz vom 30. Juni 1927 über das Dienstverhältnis der Bundesbeamten (Beamtengesetz, BtG) | BtG | 1928-01-01 | 2002-01-01 ([AS 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
+| [172.221.101.21](172.221.101.21%20Verordnung%20%C3%BCber%20individuelle%20Lohnerh%C3%B6hungen%20in%20der%20Bundesverwaltung%20im%20Jahr%202002.md) | Verordnung vom 7. Dezember 2001 über individuelle Lohnerhöhungen in der Bundesverwaltung im Jahr 2002 |  | 2002-01-01 | 2002-01-01 ([AS 2002 159](https://fedlex.data.admin.ch/eli/oc/2002/28)) |
 | [172.221.104.4](172.221.104.4%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20Personal%20bei%20friedenserhaltenden%20Aktionen%20und%20Guten%20Diensten.md) | Verordnung vom 24. April 1996 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten |  | 1996-05-01 | 2001-02-01 ([AS 2001 121](https://fedlex.data.admin.ch/eli/oc/2001/23)) |
