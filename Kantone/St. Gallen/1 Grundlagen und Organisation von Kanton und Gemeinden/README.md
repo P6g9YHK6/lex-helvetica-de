@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 66](https://img.shields.io/badge/Erlasse-66-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [12](12%20Volk/) | Volk | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Volk/125%20Volksrechte/">125</a> Volksrechte (1)</details> |
 | [14](14%20Staatsverwaltung/) | Staatsverwaltung | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Staatsverwaltung/141%20Allgemein/">141</a> Allgemein (13)<br>📂 <a href="14%20Staatsverwaltung/142%20Datenschutz%20und%20Informatik/">142</a> Datenschutz und Informatik (1)<br>📂 <a href="14%20Staatsverwaltung/143%20Staatspersonal/">143</a> Staatspersonal (5)</details> |
 | [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (7)<br>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/153%20Gemeinschaftliche%20Unternehmen/">153</a> Gemeinschaftliche Unternehmen (4)</details> |
-| [16](16%20Verantwortlichkeit/) | Verantwortlichkeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Verantwortlichkeit/161%20Verantwortlichkeit/">161</a> Verantwortlichkeit (2)</details> |
+| [16](16%20Verantwortlichkeit/) | Verantwortlichkeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Verantwortlichkeit/161%20Verantwortlichkeit/">161</a> Verantwortlichkeit (3)</details> |
 | [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (3)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (21)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
