@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [824.013](824.013%20Verordnung%20%C3%BCber%20die%20Kommissionen%20des%20Zivildienstes%20%28VKZD%29.md) | Verordnung vom 5. Dezember 2003 über die Kommissionen des Zivildienstes (VKZD) | VKZD | 2004-01-01 | 2004-01-01 ([AS 2003 5251](https://fedlex.data.admin.ch/eli/oc/2003/770)) |
 | [824.014](824.014%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Kommissionen%20des%20Zivildienstes.md) | Verordnung des EVD vom 22. Dezember 2003 über die Entschädigungen der Mitglieder der Kommissionen des Zivildienstes |  | 2004-01-01 | 2004-01-01 ([AS 2003 5263](https://fedlex.data.admin.ch/eli/oc/2003/771)) |
 | [824.091](824.091%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Vollzugsaufgaben%20des%20Zivildienstes%20auf%20Dritte%20%28ZDUeV%29.md) | Verordnung vom 22. Mai 1996 betreffend die Übertragung von Vollzugsaufgaben des Zivildienstes auf Dritte (ZDUeV) | ZDUeV | 1996-06-01 | 2004-01-01 ([AS 2003 4855](https://fedlex.data.admin.ch/eli/oc/2003/711)) |
+| [824.095](824.095%20Verordnung%20%C3%BCber%20das%20Informationssystem%20des%20Zivildienstes.md) | Verordnung vom 30. Juni 2004 über das Informationssystem des Zivildienstes |  | 2004-09-01 | 2004-09-01 ([AS 2004 3633](https://fedlex.data.admin.ch/eli/oc/2004/495)) |
 | [824.11](824.11%20Verordnung%20des%20EVD%20%C3%BCber%20Geldleistungen%20zugunsten%20zivildienstleistender%20Personen.md) | Verordnung des EVD über Geldleistungen zugunsten zivildienstleistender Personen |  | 2004-05-01 | 2004-05-01 ([AS 2004 2083](https://fedlex.data.admin.ch/eli/oc/2004/239)) |
