@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,7 @@
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (1)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (2)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/26%20Rechtspflege/">26</a> Rechtspflege (1)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (1)</details> |
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (2)</details> |
+| [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
 | [5](5%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (3)</details> |
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (1)</details> |
 | [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/71%20Gesundheit/">71</a> Gesundheit (3)</details> |
