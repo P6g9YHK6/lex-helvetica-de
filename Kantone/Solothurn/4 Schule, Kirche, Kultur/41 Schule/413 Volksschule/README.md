@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 1988-04-16 ([SO GS 101, 202](https://bgs.so.ch/api/de/change_documents/file_dictionaries/451/pdf_file)) |
 | [413.123.1](413.123.1%20Absolvierung%20des%20neunten%20Schuljahres%20in%20der%20privaten%20Berufswahlschule%20Limania.md) | Absolvierung des neunten Schuljahres in der privaten Berufswahlschule Limania |  | 1975-07-01 | 1975-07-01 |
 | [413.125.1](413.125.1%20Lehrmittel%2C%20die%20unentgeltlich%20ins%20Eigentum%20des%20Sch%C3%BClers%20%C3%BCbergehen.md) | Lehrmittel, die unentgeltlich ins Eigentum des Schülers übergehen |  | 1971-12-17 | 1971-12-17 |
 | [413.15](413.15%20Ausbau%20des%20kinderpsychiatrischen%20und%20schulpsychologischen%20Dienstes%20des%20Kantons%20Solothurn.md) | Ausbau des kinderpsychiatrischen und schulpsychologischen Dienstes des Kantons Solothurn |  | 1970-01-01 | 1970-01-01 |
