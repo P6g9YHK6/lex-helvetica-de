@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [215.393.2](215.393.2%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Sportanlage%20Rietstein%20in%20Wattwil.md) | Grossratsbeschluss über den Neubau der Sportanlage Rietstein in Wattwil |  | 1982-01-07 | 1982-01-07 |
 | [215.394.2](215.394.2%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Turnhalle%20der%20Kantonsschule%20Heerbrugg.md) | Grossratsbeschluss über die Erweiterung der Turnhalle der Kantonsschule Heerbrugg |  | 1982-05-06 | 1982-05-06 |
 | [215.491](215.491%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Turnhalle%20an%20der%20Volksbadstrasse%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Turnhalle an der Volksbadstrasse in St.Gallen |  | 1985-04-11 | 1985-04-11 |
+| [215.513](215.513%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md) | Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
 | [215.531.2](215.531.2%20Reglement%20%C3%BCber%20Aufnahme%20und%20Promotion%20im%20Lehramtskurs.md) | Reglement über Aufnahme und Promotion im Lehramtskurs |  | 1982-02-15 | 1982-02-15 |
@@ -22,4 +23,5 @@
 | [215.539.3](215.539.3%20Grossratsbeschluss%20%C3%BCber%20den%20Einbau%20einer%20Mensa%20und%20weitere%20Erg%C3%A4nzungs-%20und%20Restaurationsarbeiten%E2%80%A6.md) | Grossratsbeschluss über den Einbau einer Mensa und weitere Ergänzungs- und Restaurationsarbeiten im Lehrerseminar Mariaberg in Rorschach |  | 1975-04-03 | 1975-04-03 |
 | [215.552.1](215.552.1%20Aufnahmereglement%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars.md) | Aufnahmereglement des Arbeits- und Hauswirtschaftslehrerinnenseminars |  | 1983-10-16 | 1983-10-16 |
 | [215.552.2](215.552.2%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Vereinbarung über den Besuch des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars St.Gallen durch Schülerinnen aus dem Kanton Appenzell A.Rh. |  | 1973-01-01 | 1973-01-01 |
+| [215.552.3](215.552.3%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%20durch%20Sch%C3%BClerinnen%E2%80%A6.md) | Vereinbarung über den Besuch des Arbeits- und Hauswirtschaftslehrerinnenseminars durch Schülerinnen aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
 | [215.559](215.559%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Grossratsbeschluss über den Neubau des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars in Gossau |  | 1981-01-01 | 1981-01-01 |
