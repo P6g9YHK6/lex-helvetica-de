@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [941](941%20Geld/) | Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="941%20Geld/941.1%20Geld/">941.1</a> Geld (1)<br>📂 <a href="941%20Geld/941.3%20Edelmetalle/">941.3</a> Edelmetalle (1)</details> |
 | [944](944%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumentenschutz/944.3%20Bundesgesetz%20%C3%BCber%20Pauschalreisen.md">944.3</a> Bundesgesetz vom 18. Juni 1993 über Pauschalreisen</details> |
+| [946](946%20Aussenhandel/) | Aussenhandel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="946%20Aussenhandel/946.1%20F%C3%B6rderung/">946.1</a> Förderung (1)</details> |
