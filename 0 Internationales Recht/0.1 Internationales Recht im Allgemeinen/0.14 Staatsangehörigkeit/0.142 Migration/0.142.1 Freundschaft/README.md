@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.142.111.141](0.142.111.141%20Abkommen%20mit%20Afghanistan%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Februar 1928 zwischen der Schweiz und Afghanistan (mit Schlussprotokoll) |  | 1928-04-20 | 1928-04-20 ([AS 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.361](0.142.111.361%20Niederlassungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20und%20dem%20Deutschen%20Reich%20%281909%29.md) | Niederlassungsvertrag vom 13. November 1909 zwischen der Schweizerischen  Eidgenossenschaft und dem Deutschen Reich |  | 1911-10-01 | 1911-10-01 ([AS 27 681](https://fedlex.data.admin.ch/eli/oc/27/681_677_703)) |
 | [0.142.111.361.1](0.142.111.361.1%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reiche%20betreffend%20R%C3%BCck%C3%BCbernahme%20schriftenloser%20Personen%20%281916%29.md) | Erklärung vom 15. Oktober 1916 zwischen der Schweiz und dem Deutschen Reiche betreffend Rückübernahme schriftenloser Personen |  | 1916-11-01 | 1916-11-01 ([AS 32 462](https://fedlex.data.admin.ch/eli/oc/32/462_466_468)) |
 | [0.142.111.363](0.142.111.363%20Vertrag%20mit%20dem%20Deutschen%20Reiche%20betreffend%20Regelung%20von%20Rechtsverh%C3%A4ltnissen%20der%20beiderseitigen%E2%80%A6%20%281910%29.md) | Vertrag vom 31. Oktober 1910 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reiche betreffend Regelung von Rechtsverhältnissen der beiderseitigen Staatsangehörigen im Gebiete des andern vertragschliessenden Teils |  | 1911-10-01 | 1911-10-01 ([AS 27 692](https://fedlex.data.admin.ch/eli/oc/27/692_688_713)) |
