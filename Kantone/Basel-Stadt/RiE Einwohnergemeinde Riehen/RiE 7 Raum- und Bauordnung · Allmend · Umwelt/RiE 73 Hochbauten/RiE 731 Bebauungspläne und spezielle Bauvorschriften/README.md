@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [RiE 731.150.141](RiE%20731.150.141%20Bebauungsplan%20141%20-%20Riehen%20%C3%84ussere%E2%80%A6%20%28Areal%20%C2%ABIm%20Gl%C3%B6gglihof%C2%BB%2C%20BP%20141%29.md) | Bebauungsplan 141: Riehen Äussere Baselstrasse / Bettingerstrasse / Burgstrasse / Rebenstrasse (Areal «Im Glögglihof») | BP 141 | 1993-03-28 | 1993-03-28 |
 | [RiE 731.150.152](RiE%20731.150.152%20Bebauungsplan%20152%20-%20Riehen%20Gehrhalde-Mohrhaldenstrasse-Sandreuterweg-Untere%20Weid-Obere%20Weid%20%28BP%20152%29.md) | Bebauungsplan 152: Riehen Gehrhalde / Mohrhaldenstrasse / Sandreuterweg / Untere Weid / Obere Weid | BP 152 | 1997-04-27 | 1997-04-27 |
 | [RiE 731.150.153](RiE%20731.150.153%20Bebauungsplan%20153%20-%20Riehen%20Zur%20Hoffnung%20%28Areal%29-Wenkenstrasse-Sandreuterweg-Gehrhalde%20%28BP%20153%29.md) | Bebauungsplan 153: Riehen Zur Hoffnung (Areal) / Wenkenstrasse / Sandreuterweg / Gehrhalde | BP 153 | 1997-04-27 | 1997-04-27 |
+| [RiE 731.150.158](RiE%20731.150.158%20Bebauungsplan%20158%20-%20Riehen%20Gartengasse-R%C3%B6ssligasse-Baselstrasse-Inzlingerstrasse-Im%E2%80%A6%20%28BP%20158%29.md) | Bebauungsplan 158: Riehen Gartengasse / Rössligasse / Baselstrasse / Inzlingerstrasse / Im Singeisenhof | BP 158 | 2000-06-25 | 2000-06-25 |
