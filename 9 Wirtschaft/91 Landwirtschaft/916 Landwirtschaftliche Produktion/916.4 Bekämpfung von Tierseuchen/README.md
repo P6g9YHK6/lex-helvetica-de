@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank.md) | Verordnung vom 18. August 1999 über die Tierverkehr-Datenbank |  | 1999-10-01 | 2003-01-01 ([AS 2002 4321](https://fedlex.data.admin.ch/eli/oc/2002/700)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr.md) | Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr |  | 2001-04-15 | 2004-01-01 ([AS 2003 4953](https://fedlex.data.admin.ch/eli/oc/2003/736)) |
 | [916.405.4](916.405.4%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20f%C3%BCr%20Kleinwiederk%C3%A4uer%20%28BGKV%29.md) | Verordnung vom 13. Januar 1999 über die Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (BGKV) | BGKV | 1999-02-01 | 2003-05-01 ([AS 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
+| [916.407](916.407%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%E2%80%A6.md) | Verordnung vom 10. November 2004 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten |  | 2005-01-01 | 2005-01-01 ([AS 2004 4925](https://fedlex.data.admin.ch/eli/oc/2004/743)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20tierischen%20Nebenprodukten%20%28VTNP%29.md) | Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (VTNP) | VTNP | 2004-07-01 | 2004-07-01 ([AS 2004 3079](https://fedlex.data.admin.ch/eli/oc/2004/399)) |
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 1988-06-01 | 2004-07-01 ([AS 2004 3113](https://fedlex.data.admin.ch/eli/oc/2004/400)) |
 | [916.443.40](916.443.40%20Verordnung%20des%20BVET%20%282-04%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20an%20der%20Grenze%20zur%20Bek%C3%A4mpfung%E2%80%A6.md) | Verordnung des BVET (2/04) vom 16. Februar 2004 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest |  | 2004-02-17 | 2004-02-17 ([AS 2004 1035](https://fedlex.data.admin.ch/eli/oc/2004/111)) |
