@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [217.11](217.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20St.Gallen.md) | Gesetz über die Universität St.Gallen |  | 2000-11-01 | 2000-11-01 |
+| [217.11](217.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20St.Gallen.md) | Gesetz über die Universität St.Gallen |  | 2000-11-01 | 2001-01-01 |
 | [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 1999-10-01 |
 | [217.29](217.29%20Grossratsbeschluss%20%C3%BCber%20den%20Erg%C3%A4nzungsbau%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1985-09-23 | 1985-09-23 |
 | [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 1998-01-01 |
@@ -19,8 +19,8 @@
 | [217.52](217.52%20Reglement%20der%20Forschungskommission%20f%C3%BCr%20den%20Schweizerischen%20Nationalfonds%20zur%20F%C3%B6rderung%E2%80%A6.md) | Reglement der Forschungskommission für den Schweizerischen Nationalfonds zur Förderung der wissenschaftlichen Forschung an der Hochschule St.Gallen |  | 1977-09-24 | 1977-09-24 |
 | [217.53](217.53%20Satzung%20f%C3%BCr%20die%20Weiterbildungsseminare%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für die Weiterbildungsseminare der Universität St.Gallen |  | 1998-10-01 | 1998-10-01 |
 | [217.55](217.55%20Satzung%20f%C3%BCr%20das%20Intensivstudium%20f%C3%BCr%20F%C3%BChrungskr%C3%A4fte%20in%20Klein-%20und%20Mittelunternehmen%20an%20der%20Hochschule%E2%80%A6.md) | Satzung für das Intensivstudium für Führungskräfte in Klein- und Mittelunternehmen an der Hochschule St.Gallen |  | 1995-10-01 | 1995-10-01 |
-| [217.618](217.618%20Satzung%20f%C3%BCr%20die%20Schweizerischen%20Verwaltungskurse%20an%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Satzung für die Schweizerischen Verwaltungskurse an der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-04-01 | 1998-04-01 |
 | [217.637](217.637%20Satzung%20f%C3%BCr%20ein%20Aufbaustudium%20in%20Finanzmarkttheorie.md) | Satzung für ein Aufbaustudium in Finanzmarkttheorie |  | 1996-01-01 | 1996-01-01 |
+| [217.638](217.638%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20im%20Europ%C3%A4ischen%20und%20Internationalen%20Wirtschaftsrecht.md) | Satzung für das Nachdiplomstudium im Europäischen und Internationalen Wirtschaftsrecht |  | 2001-01-01 | 2001-01-01 |
 | [217.642](217.642%20Satzung%20f%C3%BCr%20das%20Nachdiplomstudium%20in%20Media%20and%20Communication%20der%20Universit%C3%A4t%20St.Gallen.md) | Satzung für das Nachdiplomstudium in Media and Communication der Universität St.Gallen |  | 2000-09-01 | 2000-09-01 |
 | [217.8](217.8%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung |  | 1998-11-30 | 1998-11-30 |
 | [217.81](217.81%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1998-12-23 | 1998-12-23 |
