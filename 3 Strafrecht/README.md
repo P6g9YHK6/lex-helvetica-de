@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [31](31%20B%C3%BCrgerliches%20Strafrecht/) | Bürgerliches Strafrecht | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20B%C3%BCrgerliches%20Strafrecht/311%20Schweizerisches%20Strafgesetzbuch/">311</a> Schweizerisches Strafgesetzbuch (2)<br>📂 <a href="31%20B%C3%BCrgerliches%20Strafrecht/312%20Strafprozessrecht/">312</a> Strafprozessrecht (3)<br>📂 <a href="31%20B%C3%BCrgerliches%20Strafrecht/313%20Verwaltungsstrafrecht/">313</a> Verwaltungsstrafrecht (2)</details> |
-| [32](32%20Milit%C3%A4rstrafrecht/) | Militärstrafrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Milit%C3%A4rstrafrecht/321%20Milit%C3%A4rstrafgesetz/">321</a> Militärstrafgesetz (1)<br>📂 <a href="32%20Milit%C3%A4rstrafrecht/322%20Milit%C3%A4rstrafrechtspflege/">322</a> Militärstrafrechtspflege (2)</details> |
+| [32](32%20Milit%C3%A4rstrafrecht/) | Militärstrafrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Milit%C3%A4rstrafrecht/321%20Milit%C3%A4rstrafgesetz/">321</a> Militärstrafgesetz (1)<br>📂 <a href="32%20Milit%C3%A4rstrafrecht/322%20Milit%C3%A4rstrafrechtspflege/">322</a> Militärstrafrechtspflege (3)</details> |
 | [33](33%20Strafregister/) | Strafregister | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="33%20Strafregister/331%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md">331</a> Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister<br>📄 <a href="33%20Strafregister/331.1%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Strafregisterausz%C3%BCge%20an%20Privatpersonen.md">331.1</a> Verordnung des EJPD vom 15. Oktober 2003 über die Gebühren für Strafregisterauszüge an Privatpersonen</details> |
 | [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="34%20Strafvollzug/341%20Bundesgesetz%20%C3%BCber%20die%20Leistungen%20des%20Bundes%20f%C3%BCr%20den%20Straf-%20und%20Massnahmenvollzug%20%28LSMG%29.md">341</a> Bundesgesetz vom 5. Oktober 1984 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug<br>📄 <a href="34%20Strafvollzug/341.1%20Verordnung%20%C3%BCber%20die%20Leistungen%20des%20Bundes%20f%C3%BCr%20den%20Straf-%20und%20Massnahmenvollzug%20%28LSMV%29.md">341.1</a> Verordnung vom 29. Oktober 1986 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug<br>📄 <a href="34%20Strafvollzug/341.14%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Leistungen%20des%20Bundes%20f%C3%BCr%20den%20Straf-%20und%20Massnahmenvollzug.md">341.14</a> Verordnung des EJPD vom 24. September 2001 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug</details> |
 | [35](35%20Rechtshilfe/) | Rechtshilfe. Auslieferung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Rechtshilfe/351%20Rechtshilfe/">351</a> Rechtshilfe (5)<br>📂 <a href="35%20Rechtshilfe/354%20Polizeitransporte/">354</a> Polizeitransporte (1)</details> |
