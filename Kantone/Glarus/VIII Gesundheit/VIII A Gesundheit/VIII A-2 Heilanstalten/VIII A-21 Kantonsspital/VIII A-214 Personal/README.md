@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII A/214/1](VIII%20A-214-1%20Personalreglement%20f%C3%BCr%20Kader-%2C%20Beleg-%20und%20Konsiliar%C3%A4rzte%20am%20Kantonsspital.md) | Personalreglement für Kader-, Beleg- und Konsiliarärzte am Kantonsspital |  | 2004-01-01 | 2004-01-01 |
-| [VIII A/214/2](VIII%20A-214-2%20Reglement%20f%C3%BCr%20die%20Assistenz%C3%A4rzte%20am%20Kantonsspital.md) | Reglement für die Assistenzärzte am Kantonsspital |  | 2002-01-01 | 2002-01-01 |
+| [VIII A/214/2](VIII%20A-214-2%20Personalreglement%20f%C3%BCr%20die%20Assistenz%C3%A4rzte%20am%20Kantonsspital%20Glarus.md) | Personalreglement für die Assistenzärzte am Kantonsspital Glarus |  | 2002-01-01 | 2005-01-01 |
 | [VIII A/214/3](VIII%20A-214-3%20Personalreglement%20des%20Kantonsspitals.md) | Personalreglement des Kantonsspitals |  | 2001-07-01 | 2001-07-01 |
