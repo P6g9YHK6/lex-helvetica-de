@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.216.1](172.216.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Departement%20f%C3%BCr%20Wirtschaft%2C%20Bildung%E2%80%A6%20%28OV-WBF%29.md) | Organisationsverordnung vom 14. Juni 1999 für das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (OV-WBF) | OV-WBF | 1999-07-01 | 1999-07-01 ([AS 1999 2179](https://fedlex.data.admin.ch/eli/oc/1999/344)) |
+| [172.216.1](172.216.1%20Organisationsverordnung%20f%C3%BCr%20das%20Eidgen%C3%B6ssische%20Volkswirtschaftsdepartement%20%28OV%E2%80%93EVD%29.md) | Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement (OV–EVD) | OV–EVD | 1999-07-01 | 2004-01-01 ([AS 2003 4537](https://fedlex.data.admin.ch/eli/oc/2003/671)) |
