@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VI E](VI%20E/) | Erlasse ohne SR-Nummer | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20E/21%20Wildjagd/">VI E/21</a> Wildjagd (1)<br>📂 <a href="VI%20E/22%20Schutz%20der%20Tiere%2C%20Wildasyle%20und%20Schongebiete/">VI E/22</a> Schutz der Tiere, Wildasyle und Schongebiete (5)</details> |
+| [VI E](VI%20E/) | Erlasse ohne SR-Nummer | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20E/21%20Wildjagd/">VI E/21</a> Wildjagd (3)<br>📂 <a href="VI%20E/22%20Schutz%20der%20Tiere%2C%20Wildasyle%20und%20Schongebiete/">VI E/22</a> Schutz der Tiere, Wildasyle und Schongebiete (5)</details> |
