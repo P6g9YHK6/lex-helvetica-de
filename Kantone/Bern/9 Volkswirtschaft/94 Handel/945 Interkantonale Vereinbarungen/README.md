@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [945.1](945.1%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20zum%20Abbau%20technischer%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse |  | 2001-11-05 | 2001-11-05 |
+| [945.3](945.3%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 2003-01-01 | 2003-01-01 |
 | [945.1-1](945.1-1%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2001-11-05 | 2001-11-05 |
