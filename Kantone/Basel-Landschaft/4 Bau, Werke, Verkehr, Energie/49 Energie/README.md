@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [493.2](493.2%20Gesetz%20betreffend%20die%20Beteiligung%20des%20Kantons%20Basel-Landschaft%20an%20der%20Errichtung%20und%20am%20Betrieb%E2%80%A6.md) | Gesetz betreffend die Beteiligung des Kantons Basel-Landschaft an der Errichtung und am Betrieb des Kraftwerkes Birsfelden |  | 1950-09-01 | 1950-09-01 |
 | [495](495%20Regierungsratsbeschluss%20betreffend%20Vollzug%20des%20Artikels%2044%20des%20Bundesgesetzes%20betreffend%E2%80%A6.md) | Regierungsratsbeschluss betreffend Vollzug des Artikels 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen |  | 1903-02-01 | 1903-02-01 |
