@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [23](23%20Haftungsgesetz%20%28HG%29.md) | Haftungsgesetz | HG | 2003-01-01 | 2003-01-01 ([LU 2002-62](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1509/pdf_file)) |
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 1995-01-01 |
 | [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz | 2003-07-01 | 2003-07-01 |
+| [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2004-04-01 |
