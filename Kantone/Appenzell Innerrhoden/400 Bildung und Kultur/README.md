@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Bereiche
 
@@ -28,6 +28,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [400.110](400.110%20Verordnung%20%C3%BCber%20die%20gesundheitlichen%20Dienste%20in%20den%20Schulen.md) | Verordnung über die gesundheitlichen Dienste in den Schulen |  | 2004-10-25 | 2004-10-25 |
 | [400.111](400.111%20Standeskommissionsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Zahnbehandlung%20der%20Schulkinder.md) | Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder |  | 2004-08-16 | 2004-08-16 |
 | [400.910](400.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1970-12-07 | 1970-12-07 |
 | [400.911](400.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Schulkoordination |  | 1985-01-01 | 1985-01-01 |
