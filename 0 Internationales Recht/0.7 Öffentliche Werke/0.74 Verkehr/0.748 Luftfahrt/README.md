@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -52,6 +52,7 @@
 | [0.748.127.197.54](0.748.127.197.54%20Abkommen%20mit%20Trinidad%20und%20Tobago%20%C3%BCber%20Luftverkehrslinien%20%281971%29.md) | Abkommen vom 15. Dezember 1971 zwischen der Schweizerischen Eidgenossenschaft und Trinidad und Tobago über Luftverkehrslinien |  | 1974-01-14 | 1974-01-14 ([AS 1974 417](https://fedlex.data.admin.ch/eli/oc/1974/417_417_417)) |
 | [0.748.127.197.58](0.748.127.197.58%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Tunesien%20%281960%29.md) | Abkommen vom 21. Mai 1960 über den Luftverkehr zwischen der Schweiz und Tunesien |  | 1962-11-22 | 1962-11-22 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.131.916.31](0.748.131.916.31%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Auswirkungen%20des%20Betriebs%20bestehender%20grenznaher%E2%80%A6%20%281991%29.md) | Vertrag vom 23. Juli 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Auswirkungen des Betriebs bestehender grenznaher Flugplätze auf das Hoheitsgebiet des andern Vertragsstaates |  | 1992-02-01 | 1992-02-01 ([AS 1992 979](https://fedlex.data.admin.ch/eli/oc/1992/979_979_979)) |
+| [0.748.131.916.313](0.748.131.916.313%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Verkehrs-%20und%20Energiewirtschaftsdepartement%E2%80%A6%20%281992%29.md) | Vereinbarung vom 19. März 1992 zwischen dem Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich zur Durchführung des Vertrags zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Auswirkungen des Betriebs bestehender grenznaher Flugplätze |  | 1992-02-01 | 1992-03-19 ([AS 1992 1712](https://fedlex.data.admin.ch/eli/oc/1992/1712_1712_1712)) |
 | [0.748.131.934.91](0.748.131.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Ausbau%20des%20Flughafens%20Genf-Cointrin%20und%20die%20Errichtung%E2%80%A6%20%281956%29.md) | Abkommen vom 25. April 1956 zwischen der Schweiz und Frankreich betreffend den Ausbau des Flughafens Genf-Cointrin und die Errichtung von nebeneinander liegenden Kontrollbüros der beiden Staaten in Ferney-Voltaire und in Genf-Cointrin |  | 1958-03-06 | 1962-09-04 ([AS 1958 127](https://fedlex.data.admin.ch/eli/oc/1958/127_133_139)) |
 | [0.748.131.934.92](0.748.131.934.92%20Franz%C3%B6sisch-schweizerischer%20Staatsvertrag%20%C3%BCber%20den%20Bau%20und%20Betrieb%20des%20Flughafens%E2%80%A6%20%281949%29.md) | Französisch-schweizerischer Staatsvertrag vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1950-11-25 | 1971-02-25 ([AS 1950 1297](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.922.1](0.748.131.934.922.1%20Notenaustausch%20mit%20Frankreich%20%C3%BCber%20die%20Rechtsstellung%20der%20Frachthalle%20im%20Flughafen%E2%80%A6%20%281982%29.md) | Notenaustausch vom 12. August 1982 zwischen der Schweiz und Frankreich über die Rechtsstellung der Frachthalle im Flughafen Basel-Mülhausen |  | 1982-08-12 | 1982-08-12 ([AS 1982 1649](https://fedlex.data.admin.ch/eli/oc/1982/1649_1649_1649)) |
