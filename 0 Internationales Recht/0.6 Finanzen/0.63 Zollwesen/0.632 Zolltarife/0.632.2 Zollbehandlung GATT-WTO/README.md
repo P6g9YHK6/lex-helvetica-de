@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.632.211.2](0.632.211.2%20Warenliste%20der%20Schweizerischen%20Eidgenossenschaft%20%281958%29.md) | Warenliste der Schweizerischen Eidgenossenschaft |  | 1960-01-01 | 1960-01-01 ([AS 1959 1823](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.293.141](0.632.293.141%20Protokoll%20mit%20dem%20K%C3%B6nigreich%20D%C3%A4nemark%20betreffend%20die%20Z%C3%B6lle%20%281959%29.md) | Protokoll vom 28. Februar 1959 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark betreffend die Zölle |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.293.141.1](0.632.293.141.1%20Liste%20der%20Konzessionen%2C%20die%20die%20d%C3%A4nische%20Regierung%20der%20schweizerischen%20Regierung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Liste der Konzessionen, die die dänische Regierung der schweizerischen Regierung gewährt (mit Briefwechsel) |  | 1958-10-31 | 1958-10-31 ([AS 1959 1907](https://fedlex.data.admin.ch/eli/oc/1959/1907_1969_1984)) |
 | [0.632.293.451](0.632.293.451%20Zusatzvereinbarung%20zum%20Handelsabkommen%20mit%20Finnland%20%281958%29.md) | Zusatzvereinbarung vom 14. November 1958 zum Handelsabkommen vom 24. Juni 1927 zwischen der Schweiz und Finnland |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
