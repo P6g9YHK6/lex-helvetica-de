@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [272](272%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-01-09 | 1979-01-09 |
+| [273](273%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1979-01-09 | 1979-01-09 |
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
 | [765](765%20Beschluss%20betreffend%20das%20%C3%96ffnen%20und%20Schliessen%20des%20Reusswehres%20in%20Luzern.md) | Beschluss betreffend das Öffnen und Schliessen des Reusswehres in Luzern |  | 1868-10-14 | 1868-10-14 |
