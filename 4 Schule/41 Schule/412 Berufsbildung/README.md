@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2004-01-01 ([AS 2003 4557](https://fedlex.data.admin.ch/eli/oc/2003/674)) |
-| [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28BBV%29.md) | Verordnung vom 7. November 1979 über die Berufsbildung (BBV) | BBV | 1980-01-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
+| [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28BBV%29%20%281979%29.md) | Verordnung vom 7. November 1979 über die Berufsbildung (BBV) | BBV | 1980-01-01 | - |
+| [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2004-01-01 ([AS 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 1999-01-01 ([AS 1999 1367](https://fedlex.data.admin.ch/eli/oc/1999/194)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
 | [412.106.0](412.106.0%20Verordnung%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Technik.md) | Verordnung vom 15. März 2001 über Mindestvorschriften für die Anerkennung von höheren Fachschulen für Technik |  | 2001-04-01 | 2001-04-01 ([AS 2001 1167](https://fedlex.data.admin.ch/eli/oc/2001/171)) |
