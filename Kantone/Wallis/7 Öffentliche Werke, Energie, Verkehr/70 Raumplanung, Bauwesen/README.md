@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [701.106](701.106%20Beschluss%20%C3%BCber%20die%20Erhaltung%20der%20Bausubstanz%20ausserhalb%20der%20Bauzonen.md) | Beschluss über die Erhaltung der Bausubstanz ausserhalb der Bauzonen |  | 1993-12-31 | 1993-12-31 |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 1991-06-19 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 1989-01-01 |
+| [705.100](705.100%20Bauverordnung.md) | Bauverordnung | BauV | 2004-06-01 | 2004-06-01 |
 | [705.102](705.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Baukommission.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Baukommission |  | 2003-01-01 | 2003-01-01 |
