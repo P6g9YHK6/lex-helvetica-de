@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [923](923%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Bodenverbesserung/923.12%20Verordnung%20%C3%BCber%20die%20Bodenverbesserungen%20in%20der%20Landwirtschaft%20%28Bodenverbesserungsverordnung%2C%20BoVO%29.md">923.12</a> Verordnung über die Bodenverbesserungen in der Landwirtschaft</details> |
 | [924](924%20Landwirtschaftlicher%20Kredit/) | Landwirtschaftlicher Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="924%20Landwirtschaftlicher%20Kredit/924.1%20Investitionskredit%20und%20Betriebshilfe/">924.1</a> Investitionskredit und Betriebshilfe (1)</details> |
 | [925](925%20Landwirtschaftliche%20Ausbildung%20und%20Beratung/) | Landwirtschaftliche Ausbildung und Beratung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="925%20Landwirtschaftliche%20Ausbildung%20und%20Beratung/925.1%20Berufsschulen/">925.1</a> Berufsschulen (5)</details> |
-| [926](926%20Produktion%20und%20Absatz/) | Produktion und Absatz. Verwertungsmassnahmen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="926%20Produktion%20und%20Absatz/926.7%20Tierseuchenbek%C3%A4mpfung%2C%20Viehversicherung%2C%20Viehhandel/">926.7</a> Tierseuchenbekämpfung, Viehversicherung, Viehhandel (7)</details> |
+| [926](926%20Produktion%20und%20Absatz/) | Produktion und Absatz. Verwertungsmassnahmen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="926%20Produktion%20und%20Absatz/926.7%20Tierseuchenbek%C3%A4mpfung%2C%20Viehversicherung%2C%20Viehhandel/">926.7</a> Tierseuchenbekämpfung, Viehversicherung, Viehhandel (8)</details> |
