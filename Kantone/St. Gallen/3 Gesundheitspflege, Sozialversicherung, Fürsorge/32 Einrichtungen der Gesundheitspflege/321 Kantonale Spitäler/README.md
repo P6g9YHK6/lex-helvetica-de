@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [321.921.4](321.921.4%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erneuerung%20des%20kantonalen%20Spitals%20Walenstadt.md) | Grossratsbeschluss über die bauliche Erneuerung des kantonalen Spitals Walenstadt |  | 1983-06-20 | 1983-06-20 |
 | [321.931.1](321.931.1%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20des%20kantonalen%20Spitals%20Flawil.md) | Grossratsbeschluss über Ausbau und Erneuerung des kantonalen Spitals Flawil |  | 1990-09-23 | 1990-09-23 |
 | [321.941.1](321.941.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Altst%C3%A4tten.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Altstätten |  | 1991-01-10 | 1991-01-10 |
+| [321.951.1](321.951.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Grabs |  | 1991-06-21 | 1991-06-21 |
