@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [77](77%20Wasser%20%C2%B7%20Energie/) | Wasser · Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Wasser%20%C2%B7%20Energie/771%20Wasserl%C3%A4ufe%20und%20Wasserkr%C3%A4fte/">771</a> Wasserläufe und Wasserkräfte (1)</details> |
+| [77](77%20Wasser%20%C2%B7%20Energie/) | Wasser · Energie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Wasser%20%C2%B7%20Energie/771%20Wasserl%C3%A4ufe%20und%20Wasserkr%C3%A4fte/">771</a> Wasserläufe und Wasserkräfte (2)</details> |
 | [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/782%20L%C3%A4rmschutz/">782</a> Lärmschutz (1)</details> |
