@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.274.181.722](0.274.181.722%20%C3%9Cbereinkunft%20mit%20Belgien%20betreffend%20die%20gegenseitige%20Bewilligung%20des%20Armenrechts%E2%80%A6%20%281886%29.md) | Übereinkunft vom 9. September 1886 zwischen der Schweiz und Belgien betreffend die gegenseitige Bewilligung des Armenrechts im Prozessverfahren |  | 1886-12-30 | 1886-12-30 ([AS 9 386](https://fedlex.data.admin.ch/eli/oc/9/386_336_386)) |
 | [0.274.183.191](0.274.183.191%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20Dominica%20des%20Abkommens%20mit%20Grossbritannien%E2%80%A6%20%281987%29.md) | Notenaustausch vom 7. Juli/26. August 1987 betreffend die Anwendung zwischen der Schweiz und Dominica des Abkommens vom 3. Dezember 1937 zwischen der Schweiz und Grossbritannien über Zivilprozessrecht |  | 1978-11-03 | 1978-11-03 ([AS 1987 1475](https://fedlex.data.admin.ch/eli/oc/1987/1475_1475_1475)) |
 | [0.274.183.431](0.274.183.431%20Briefwechsel-27.%20M%C3%A4rz%201972%20%C3%BCber%20die%20Anwendung%2C%20mit%20den%20Fidschi%2C%20des%20Abkommens%E2%80%A6%20%281972%29.md) | Briefwechsel vom 20. Oktober 1971/27. März 1972 über die Anwendung, zwischen der Schweiz und den Fidschi, des Abkommens vom 3. Dezember 1937 zwischen der Schweiz und Grossbritannien über Zivilprozessrecht |  | 1970-10-10 | 1970-10-10 ([AS 1972 795](https://fedlex.data.admin.ch/eli/oc/1972/795_803_727)) |
+| [0.274.183.671](0.274.183.671%20Schweizerisch-britisches%20Abkommen%20%C3%BCber%20Zivilprozessrecht%20%281937%29.md) | Schweizerisch-britisches Abkommen vom 3. Dezember 1937 über Zivilprozessrecht |  | 1939-03-06 | 1997-07-01 ([AS 1981 1294](https://fedlex.data.admin.ch/eli/oc/1981/1294_1294_1294)) |
 | [0.274.183.721](0.274.183.721%20%C3%9Cbereinkunft%20mit%20Griechenland%20%C3%BCber%20die%20Regelung%20der%20Rechtshilfe%20in%20Zivil-%20und%20Handelssachen%20%281934%29.md) | Übereinkunft vom 30. März 1934 zwischen der Schweiz und Griechenland über die Regelung der Rechtshilfe in Zivil- und Handelssachen |  | 1938-01-27 | 1938-01-27 ([AS 54 2](https://fedlex.data.admin.ch/eli/oc/54/2_2_2)) |
 | [0.274.184.181](0.274.184.181%20Notenaustausch%20mit%20Ungarn%20betreffend%20die%20%C3%9Cbermittlung%20von%20gerichtlichen%20und%20aussergerichtlichen%E2%80%A6%20%281972%29.md) | Notenaustausch vom 30. Oktober 1972 zwischen der Schweiz und Ungarn betreffend die Übermittlung von gerichtlichen und aussergerichtlichen Urkunden sowie von Ersuchungsschreiben |  | 1972-10-30 | 1972-10-30 ([AS 1972 2811](https://fedlex.data.admin.ch/eli/oc/1972/2811_2866_2645)) |
 | [0.274.184.721](0.274.184.721%20vom%2019.%20Mai-21.%20September%201965%20mit%20Kenia%20betreffend%20die%20Weitergeltung%E2%80%A6%20%281965%29.md) | vom 19. Mai/21. September 1965 zwischen der Schweiz und Kenia betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Kenia |  | 1965-09-21 | 1965-09-21 ([AS 1966 932](https://fedlex.data.admin.ch/eli/oc/1966/932_958_950)) |
