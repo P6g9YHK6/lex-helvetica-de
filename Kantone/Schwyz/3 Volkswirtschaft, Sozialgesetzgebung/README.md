@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [32](32%20Banken%2C%20B%C3%BCrgschaftsfonds/) | Banken, Bürgschaftsfonds | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Banken%2C%20B%C3%BCrgschaftsfonds/320%20Nationalbank/">320</a> Nationalbank (1)</details> |
 | [33](33%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Gewerbepolizei/330%20Allgemeines/">330</a> Allgemeines (1)</details> |
 | [35](35%20Arbeitnehmerschutz/) | Arbeitnehmerschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="35%20Arbeitnehmerschutz/351.210%20Verordnung%20%C3%BCber%20das%20Verfahren%20vor%20dem%20kantonalen%20Einigungsamt.md">351.210</a> Verordnung über das Verfahren vor dem kantonalen Einigungsamt<br>📄 <a href="35%20Arbeitnehmerschutz/351.520%20Vollziehungsverordnung%20zur%20bundesr%C3%A4tlichen%20Verordnung%20%C3%BCber%20Azetylen%2C%20Sauerstoff%20und%20Kalziumkarbid.md">351.520</a> Vollziehungsverordnung zur bundesrätlichen Verordnung über Azetylen, Sauerstoff und Kalziumkarbid<br>📄 <a href="35%20Arbeitnehmerschutz/351.611%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20betreffend%20die%20Gewichtsbezeichnung%E2%80%A6.md">351.611</a> Regierungsratsbeschluss über den Vollzug des Bundesgesetzes betreffend die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken</details> |
-| [36](36%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="36%20Sozialversicherungen/361%20Krankenversicherung/">361</a> Krankenversicherung (1)<br>📂 <a href="36%20Sozialversicherungen/362%20Alters-%20und%20Hinterlassenen-%2C%20Invalidenversicherung/">362</a> Alters- und Hinterlassenen-, Invalidenversicherung (1)</details> |
+| [36](36%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="36%20Sozialversicherungen/361%20Krankenversicherung/">361</a> Krankenversicherung (1)<br>📂 <a href="36%20Sozialversicherungen/362%20Alters-%20und%20Hinterlassenen-%2C%20Invalidenversicherung/">362</a> Alters- und Hinterlassenen-, Invalidenversicherung (2)</details> |
