@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1933-02-14 |
+| [214.3](214.3%20Hypothekar-Gesetz.md) | Hypothekar-Gesetz |  | 1900-04-29 | 1987-01-01 |
