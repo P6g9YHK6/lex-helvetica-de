@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -24,6 +24,7 @@
 | [0.142.111.631.8](0.142.111.631.8%20Erkl%C3%A4rung%20mit%20%C3%96sterreich%20betreffend%20das%20gegenseitige%20R%C3%BCckschubsrecht%20auf%20der%20Bahnlinie%20St.%E2%80%A6%20%281911%29.md) | Erklärung vom 15. März 1911 zwischen der Schweiz und Österreich betreffend das gegenseitige Rückschubsrecht auf der Bahnlinie St. Margrethen-Bregenz |  | 1911-03-15 | 1911-03-15 ([AS 27 135](https://fedlex.data.admin.ch/eli/oc/27/135_123_193)) |
 | [0.142.111.721](0.142.111.721%20Niederlassungsvertrag%20mit%20Belgien%20%281887%29.md) | Niederlassungsvertrag vom 4. Juni 1887 zwischen der Schweiz und Belgien |  | 1888-06-07 | 1888-06-07 ([AS 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
 | [0.142.111.722](0.142.111.722%20Abkommen%20mit%20Belgien%20zur%20Regelung%20der%20Stellung%20der%20Schweizer%20im%20Belgischen%20Kongo%20%281923%29.md) | Abkommen vom 16. Februar 1923 zwischen der Schweiz und Belgien zur Regelung der Stellung der Schweizer im Belgischen Kongo |  | 1923-09-20 | 1923-09-20 ([AS 39 308](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
+| [0.142.111.723](0.142.111.723%20Briefwechsel%20mit%20Belgien%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%20Staaten%E2%80%A6%20%281935%29.md) | Briefwechsel vom 30. März 1935 zwischen der Schweiz und Belgien über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im anderen Staat wohnen |  | 1935-03-30 | 1935-03-30 ([AS 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.211](0.142.113.211%20Freundschaftsvertrag%20mit%20%C3%84gypten%20%281934%29.md) | Freundschaftsvertrag vom 7. Juni 1934 zwischen der Schweiz und Ägypten |  | 1935-03-10 | 1935-03-10 ([AS 51 243](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
