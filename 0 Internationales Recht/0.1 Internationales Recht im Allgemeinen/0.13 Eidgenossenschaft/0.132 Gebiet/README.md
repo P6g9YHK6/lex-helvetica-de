@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [0.132.454.29](0.132.454.29%20Abkommen%20mit%20der%20Italienischen%20Republik%20betreffend%20die%20Grenzbereinigung%20am%20Kriegalppass%E2%80%A6%20%281952%29.md) | Abkommen vom 4. Juli 1952 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik betreffend die Grenzbereinigung am Kriegalppass oder Passo di Cornera |  | 1954-12-17 | 1954-12-17 ([AS 1955 537](https://fedlex.data.admin.ch/eli/oc/1955/537_555_567)) |
 | [0.132.454.3](0.132.454.3%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Italien%20betreffend%20die%20Erhaltung%20und%20Instandstellung%E2%80%A6%20%28mit%20Beilage%29.md) | Abkommen vom 24. Juli 1941 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Italien betreffend die Erhaltung und Instandstellung der Vermarkung der ganzen italienisch-schweizerischen Grenze zwischen Piz Lad oder Piz Lat und Mont Dolent (mit Beilage) |  | 1942-09-23 | 1942-09-23 ([AS 58 1016](https://fedlex.data.admin.ch/eli/oc/58/1016_1008_1062)) |
 | [0.132.514.1](0.132.514.1%20Vertrag%20zwischen%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6%20%28mit%20Beschreibung%20des%20Grenzverlaufs%29.md) | Vertrag vom 23. Dezember 1948 zwischen dem Fürstentum Liechtenstein und der Schweizerischen Eidgenossenschaft über eine allgemeine Revision der Landesgrenze im Abschnitt Rhein-Würznerhorn (mit Beschreibung des Grenzverlaufs) |  | 1949-08-15 | 1949-08-15 ([AS 1949 1061](https://fedlex.data.admin.ch/eli/oc/1949/1061_1153_1083)) |
+| [0.132.514.2](0.132.514.2%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Festlegung%20der%20Landesgrenze%20im%20Rhein%20%281955%29.md) | Abkommen vom 7. Mai 1955 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Festlegung der Landesgrenze im Rhein |  | 1956-02-10 | 1956-02-10 ([AS 1956 137](https://fedlex.data.admin.ch/eli/oc/1956/137_141_145)) |
