@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (2)</details> |
+| [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (3)</details> |
