@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [851.714](851.714%20Regierungsratsbeschluss%20%C3%BCber%20den%20Tarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%E2%80%A6.md) | Regierungsratsbeschluss über den Tarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1982-10-01 | 1982-10-01 |
 | [851.720](851.720%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Vermietung%20von%20apparativen%20Atemhilfen.md) | Regierungsratsbeschluss über den Vertrag und Tarif über die Vermietung von apparativen Atemhilfen |  | 1982-01-01 | 1982-01-01 |
