@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (1)<br>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (3)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (1)<br>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (3)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (1)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
 | [4](4%20Erziehung/) | Erziehung - Kultur - Natur- und Heimatschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/44%20Sprache/">44</a> Sprache - Kunst - Kultur (1)<br>📂 <a href="4%20Erziehung/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (1)</details> |
