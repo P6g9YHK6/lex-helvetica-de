@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,5 @@
 | [413.307](413.307%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Studieng%C3%A4nge%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates über die Studiengänge der Pädagogischen Hochschule Schaffhausen |  | 2004-01-01 | 2004-01-01 |
 | [413.308](413.308%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Konferenzen%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Konferenzen der Pädagogischen Hochschule Schaffhausen |  | 2004-07-01 | 2004-07-01 |
 | [413.309](413.309%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Schulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Schulordnung der Pädagogischen Hochschule Schaffhausen |  | 2004-07-01 | 2004-07-01 |
+| [413.310](413.310%20Verordnung%20der%20Aufsichtskommission%20%C3%BCber%20die%20Studierendenorganisation%E2%80%A6%20%28Studierendenforum%29.md) | Verordnung der Aufsichtskommission über die Studierendenorganisation der Pädagogischen Hochschule | Studierendenforum | 2004-10-01 | 2004-10-01 |
+| [413.311](413.311%20Verordnung%20betreffend%20die%20Schulleitung%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung betreffend die Schulleitung der Pädagogischen Hochschule |  | 2004-10-01 | 2004-10-01 |
