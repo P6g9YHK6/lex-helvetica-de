@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -35,6 +35,7 @@
 | [0.974.232.7](0.974.232.7%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Ekuador%20%281969%29.md) | Abkommen vom 4. Juli 1969 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador |  | 1970-01-02 | 1977-11-25 ([AS 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
 | [0.974.241.4](0.974.241.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Honduras%20%281978%29.md) | Abkommen vom 7. Dezember 1978 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1978-12-07 | 1978-12-07 ([AS 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
+| [0.974.242.31](0.974.242.31%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282003%29.md) | Abkommen vom 10. November 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über die wissenschaftliche und technologische Zusammenarbeit |  | 2004-09-08 | 2004-09-08 ([AS 2005 1009](https://fedlex.data.admin.ch/eli/oc/2005/120)) |
 | [0.974.242.7](0.974.242.7%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20zwischen%20der%20Republik%20Indonesien%E2%80%A6%20%281971%29.md) | Abkommen vom 21. Januar 1971 über die technische Zusammenarbeit zwischen der Republik Indonesien und der Schweizerischen Eidgenossenschaft |  | 1972-07-22 | 1972-07-22 ([AS 1972 3106](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Abkommen%20mit%20der%20Regierung%20der%20Kirgisischen%20Republik%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%282002%29.md) | Abkommen vom 23. Oktober 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Kirgisischen Republik über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2003-08-05 | 2003-08-05 ([AS 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
