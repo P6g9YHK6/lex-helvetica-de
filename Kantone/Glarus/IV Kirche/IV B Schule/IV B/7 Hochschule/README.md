@@ -15,4 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV B/7/1](IV%20B-7-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung |  | 1998-05-03 | 1998-05-03 |
-| [IV B/7/2](IV%20B-7-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1998-11-29 | 1998-11-29 |
+| [IV B/7/2](IV%20B-7-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1998-11-29 | 1999-01-01 |
