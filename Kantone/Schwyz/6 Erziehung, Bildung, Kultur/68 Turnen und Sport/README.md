@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [681.111](681.111%20Regierungsratsbeschluss%20betreffend%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20Turnen%20und%20Sport.md) | Regierungsratsbeschluss betreffend den Vollzug der Bundesgesetzgebung über Turnen und Sport |  | 1975-11-28 | 1975-11-28 |
 | [681.311](681.311%20Weisungen%20%C3%BCber%20Bewegungs-%20und%20Sportunterricht%20in%20der%20Volks-%20und%20Mittelschule.md) | Weisungen über Bewegungs- und Sportunterricht in der Volks- und Mittelschule |  | 1975-11-28 | 1975-11-28 |
+| [681.312](681.312%20Weisungen%20%C3%BCber%20die%20Organisation%20und%20die%20Finanzierung%20des%20freiwilligen%20Schulsports.md) | Weisungen über die Organisation und die Finanzierung des freiwilligen Schulsports |  | 1977-01-01 | 1977-01-01 |
