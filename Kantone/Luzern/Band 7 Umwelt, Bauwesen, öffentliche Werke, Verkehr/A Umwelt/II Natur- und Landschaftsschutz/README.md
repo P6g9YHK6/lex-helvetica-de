@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [169](169%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Wolhusen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Wolhusen mit ihrer Einwohnergemeinde |  | 1985-05-21 | 1985-05-21 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
+| [160a](160a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Honau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Honau mit ihrer Einwohnergemeinde |  | 1988-01-26 | 1988-01-26 |
 | [162a](162a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Aesch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Aesch mit ihrer Einwohnergemeinde |  | 1987-09-15 | 1987-09-15 |
 | [163a](163a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Retschwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Retschwil mit ihrer Einwohnergemeinde |  | 1986-09-16 | 1986-09-16 |
 | [164a](164a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Sulz%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Sulz mit ihrer Einwohnergemeinde |  | 1987-02-02 | 1987-02-02 |
