@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.946.291.364](0.946.291.364%20Abkommen%20%C3%BCber%20deutsche%20Auslandsschulden%20%281953%29.md) | Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden |  | 1953-12-31 | 1953-12-31 ([AS 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Vereinbarung%20%C3%BCber%20die%20Regelung%20der%20Schweizerfranken-Grundschulden%20%281953%29.md) | Vereinbarung vom 23. Februar 1953 über die Regelung der Schweizerfranken-Grundschulden |  | 1953-02-23 | 1953-02-23 ([AS 1954 140](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
 | [0.946.291.364.2](0.946.291.364.2%20Schweizerisch-deutsche%20Vereinbarung%20%C3%BCber%20den%20Schuldendienst%20der%20Grenzkraftwerke%20am%20Rhein%20%281953%29.md) | Schweizerisch-deutsche Vereinbarung vom 11. Juli 1953 über den Schuldendienst der Grenzkraftwerke am Rhein |  | 1953-10-19 | 1953-10-19 ([AS 1953 915](https://fedlex.data.admin.ch/eli/oc/1953/915_935_965)) |
+| [0.946.291.541](0.946.291.541%20Handels-%20und%20Zahlungsabkommen%20mit%20der%20Republik%20Argentinien%20%281957%29.md) | Handels- und Zahlungsabkommen vom 25. November 1957 zwischen der Schweiz und der Republik Argentinien |  | 1957-11-26 | 1957-11-26 ([AS 1958 38](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.631](0.946.291.631%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Warenaustausch%20und%20den%20Zahlungsverkehr%20%281954%29.md) | Abkommen vom 15. September 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Warenaustausch und den Zahlungsverkehr |  | 1954-09-15 | 1954-09-15 ([AS 1954 981](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Provisorisches%20Handelsabkommen%20mit%20Brasilien%20%281936%29.md) | Provisorisches Handelsabkommen vom 24. Juli 1936 zwischen der Schweiz und Brasilien |  | 1936-08-01 | 1936-08-01 ([AS 52 647](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
