@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [350.070](350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md) | Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle |  | 1975-01-01 | 1975-01-01 |
 | [350.100](350.100%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20auf%20der%20Stelle.md) | Verordnung über die Erhebung von Ordnungsbussen auf der Stelle |  | 1998-10-27 | 1998-10-27 |
 | [350.140](350.140%20Verordnung%20%C3%BCber%20das%20Strafregister%20und%20die%20Leumundszeugnisse.md) | Verordnung über das Strafregister und die Leumundszeugnisse |  | 1992-09-01 | 1992-09-01 |
+| [350.200](350.200%20Verordnung%20%C3%BCber%20die%20Kosten%20im%20Strafverfahren.md) | Verordnung über die Kosten im Strafverfahren |  | 2001-01-01 | 2001-01-01 |
 | [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 1995-02-28 |
 | [350.325](350.325%20Ausf%C3%BChrungsbestimmungen%20zur%20grossr%C3%A4tlichen%E2%80%A6%20%28Sprengstoffgesetz%2C%20RAB%20zum%20Sprengstoffgesetz%29.md) | Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | RAB zum Sprengstoffgesetz | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
