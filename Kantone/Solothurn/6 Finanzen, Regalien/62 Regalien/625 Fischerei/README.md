@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [625.11](625.11%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 1979-04-01 | 1979-04-01 |
+| [625.12](625.12%20Fischereiverordnung%20%28FiVO%29.md) | Fischereiverordnung | FiVO | 1996-01-01 | 1996-01-01 |
