@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [12](12%20Sicherheit%20der%20Eidgenossenschaft/) | Sicherheit der Eidgenossenschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md">120.3</a> Verordnung vom 1. Dezember 1999 über das Staatsschutz-Informations-System (ISIS-Verordnung) <br>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md">120.4</a> Verordnung vom 20. Januar 1999 über die Personensicherheitsprüfungen (PSPV)<br>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.6%20Verordnung%20%C3%BCber%20die%20finanziellen%20Leistungen%20an%20die%20Kantone%20zur%20Wahrung%E2%80%A6%20%28BWIS-Abgeltungsverordnung%29.md">120.6</a> Verordnung vom 1. Dezember 1999 über die finanziellen Leistungen an die Kantone zur Wahrung der inneren Sicherheit (BWIS-Abgeltungsverordnung)</details> |
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/142%20Migration/">142</a> Migration (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [15](15%20Grundrechte/) | Grundrechte | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Grundrechte/151%20Rechtsgleichheit/">151</a> Rechtsgleichheit (2)<br>📂 <a href="15%20Grundrechte/152%20Meinungs-%20und%20Informationsfreiheit/">152</a> Meinungs- und Informationsfreiheit (3)</details> |
-| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>33 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/171%20Bundesversammlung/">171</a> Bundesversammlung (2)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (26)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (5)</details> |
+| [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>34 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/171%20Bundesversammlung/">171</a> Bundesversammlung (2)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (27)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (5)</details> |
 | [19](19%20Ausw%C3%A4rtige%20Angelegenheiten/) | Auswärtige Angelegenheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Ausw%C3%A4rtige%20Angelegenheiten/191%20Diplomatische%20und%20konsularische%20Beziehungen/">191</a> Diplomatische und konsularische Beziehungen (1)</details> |
