@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -20,3 +20,4 @@
 | [552](552%20Verordnung%20%C3%BCber%20die%20kantonale%20Rechtspflege%20in%20Milit%C3%A4rversicherungssachen.md) | Verordnung über die kantonale Rechtspflege in Militärversicherungssachen |  | 1950-04-27 | 1950-04-27 |
 | [561](561%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20bez%C3%BCglich%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. bezüglich des Scheibenstandes der Gemeinde Bühler |  | 1934-09-15 | 1934-09-15 |
 | [572](572%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20und%20den%20Kulturg%C3%BCterschutz.md) | Verordnung über den Zivilschutz und den Kulturgüterschutz |  | 1997-01-01 | 1997-01-01 |
+| [576](576%20Standeskommissionsbeschluss%20%C3%BCber%20die%20baulichen%20Massnahmen%20im%20Zivilschutz.md) | Standeskommissionsbeschluss über die baulichen Massnahmen im Zivilschutz |  | 1999-11-09 | 1999-11-09 |
