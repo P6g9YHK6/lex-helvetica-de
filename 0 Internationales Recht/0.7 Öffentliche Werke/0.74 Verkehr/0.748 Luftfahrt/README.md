@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
+| [0.748.127.191.72](0.748.127.191.72%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Belgien%20%281960%29.md) | Abkommen vom 24. März 1960 über Luftverkehrslinien zwischen der Schweiz und Belgien |  | 1961-11-27 | 1961-11-27 ([AS 1961 1067](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.193.72](0.748.127.193.72%20Provisorische%20Vereinbarung%20mit%20Griechenland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 26. Mai 1948 zwischen der Schweiz und Griechenland betreffend Luftverkehrslinien |  | 1948-05-26 | 1948-05-26 ([AS 1949 521](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.194.41](0.748.127.194.41%20Provisorische%20Vereinbarung%20mit%20Irland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 6. Mai 1948 zwischen der Schweiz und Irland betreffend Luftverkehrslinien |  | 1948-05-06 | 1957-11-07 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.194.541](0.748.127.194.541%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Italien%20%281956%29.md) | Abkommen vom 4. Juni 1956 über Luftverkehrslinien zwischen der Schweiz und Italien |  | 1958-05-31 | 1958-05-31 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
