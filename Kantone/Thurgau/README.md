@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 169](https://img.shields.io/badge/Erlasse-169-A3261F)
+![Erlasse: 170](https://img.shields.io/badge/Erlasse-170-A3261F)
 
 ## Bereiche
 
@@ -13,7 +13,7 @@
 | [3](3%20Strafrecht/) | Strafrecht - Strafrechtspflege - Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (2)<br>📂 <a href="3%20Strafrecht/34%20Strafvollzug/">34</a> Strafvollzug (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (9)<br>📂 <a href="4%20Schule/43%20Dokumentation/">43</a> Dokumentation (1)<br>📂 <a href="4%20Schule/44%20Kultur/">44</a> Kultur. Kunst (1)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [5](5%20Milit%C3%A4rwesen/) | Militärwesen - Zivilschutz - Polizeiwesen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4rwesen/51%20Milit%C3%A4rwesen/">51</a> Militärwesen. Waffen (3)<br>📂 <a href="5%20Milit%C3%A4rwesen/55%20Polizeiwesen/">55</a> Polizeiwesen (9)</details> |
-| [6](6%20Finanzen/) | Finanzen | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (15)<br>📂 <a href="6%20Finanzen/69%20Salzregal/">69</a> Salzregal (2)</details> |
+| [6](6%20Finanzen/) | Finanzen | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (16)<br>📂 <a href="6%20Finanzen/69%20Salzregal/">69</a> Salzregal (2)</details> |
 | [7](7%20Bauwesen/) | Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen/70%20Raumplanung/">70</a> Raumplanung. Bauwesen. Feuerschutz (5)<br>📂 <a href="7%20Bauwesen/72%20Werke/">72</a> Werke (10)<br>📂 <a href="7%20Bauwesen/73%20Energie/">73</a> Energie (1)<br>📂 <a href="7%20Bauwesen/74%20Verkehr/">74</a> Verkehr (3)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (14)<br>📂 <a href="8%20Gesundheit/82%20Arbeit/">82</a> Arbeit (2)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (4)<br>📂 <a href="8%20Gesundheit/84%20Wohnverh%C3%A4ltnisse/">84</a> Wohnverhältnisse (2)<br>📂 <a href="8%20Gesundheit/85%20Sozialhilfe%20und%20soziale%20Einrichtungen/">85</a> Sozialhilfe und soziale Einrichtungen (2)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/90%20Wirtschaftliche%20Entwicklung/">90</a> Wirtschaftliche Entwicklung (1)<br>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (3)<br>📂 <a href="9%20Volkswirtschaft/92%20Forstwesen/">92</a> Forstwesen. Jagd. Fischerei (4)<br>📂 <a href="9%20Volkswirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (3)<br>📂 <a href="9%20Volkswirtschaft/94%20Handel/">94</a> Handel (2)<br>📂 <a href="9%20Volkswirtschaft/95%20Staatliche%20Unternehmungen/">95</a> Staatliche Unternehmungen. Bankwesen (4)</details> |
