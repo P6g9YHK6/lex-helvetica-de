@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [132](132%20Kantonsgebiet/) | Kantonsgebiet | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="132%20Kantonsgebiet/132.100%20Grossratsbeschluss%20%C3%BCber%20die%20Landesteile.md">132.100</a> Grossratsbeschluss über die Landesteile<br>📄 <a href="132%20Kantonsgebiet/132.200%20Vertr%C3%A4ge%20%C3%BCber%20die%20Kantonsgrenze.md">132.200</a> Verträge über die Kantonsgrenze</details> |
+| [141](141%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="141%20B%C3%BCrgerrecht/141.000%20Landsgemeindebeschluss%20%C3%BCber%20die%20Erteilung%20des%20B%C3%BCrgerrechtes.md">141.000</a> Landsgemeindebeschluss über die Erteilung des Bürgerrechtes</details> |
 | [160](160%20Politische%20Rechte/) | Politische Rechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="160%20Politische%20Rechte/160.411%20Standeskommissionsbeschluss%20betreffend%20die%20Aufrechterhaltung%20von%20Ruhe%20und%20Ordnung%E2%80%A6.md">160.411</a> Standeskommissionsbeschluss betreffend die Aufrechterhaltung von Ruhe und Ordnung an der Landsgemeinde</details> |
 | [172](172%20Regierung%20und%20Verwaltung/) | Regierung und Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="172%20Regierung%20und%20Verwaltung/172.8%20Datenschutz/">172.8</a> Datenschutz (1)</details> |
 | [173](173%20Gerichte/) | Gerichte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="173%20Gerichte/173.700%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md">173.700</a> Konkordat über die Schiedsgerichtsbarkeit</details> |
