@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.632.231](0.632.231%20Genfer%20Protokoll%20%281979%29%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%28mit%20Liste%20LIX-Schweiz%29.md) | Genfer Protokoll (1979) zum Allgemeinen Zoll- und Handelsabkommen vom 30. Juni 1979 (mit Liste LIX-Schweiz) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.1](0.632.231.1%20%C3%9Cbereinkommen%20zur%20Auslegung%20und%20Anwendung%20der%20Artikel%20VI%2C%20XVI%20und%20XXIII%20des%20Allgemeinen%20Zoll%E2%80%A6%20%281979%29.md) | Übereinkommen vom 12. April 1979 zur Auslegung und Anwendung der Artikel VI, XVI und XXIII des Allgemeinen Zoll- und Handelsabkommens (mit Anhang) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.2](0.632.231.2%20%C3%9Cbereinkommen%20zur%20Durchf%C3%BChrung%20von%20Artikel%20VI%20des%20Allgemeinen%20Zoll-%20und%20Handelsabkommens%20%281979%29.md) | Übereinkommen vom 12. April 1979 zur Durchführung von Artikel VI des Allgemeinen Zoll- und Handelsabkommens |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.231.3](0.632.231.3%20%C3%9Cbereinkommen%20zur%20Durchf%C3%BChrung%20des%20Artikels%20VII%20des%20Allgemeinen%20Zoll-%20und%20Handelsabkommens%20%281979%29.md) | Übereinkommen vom 12. April 1979 zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens (mit Anhängen) |  | 1981-01-01 | 1981-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.41](0.632.231.41%20%C3%9Cbereinkommen%20%C3%BCber%20technische%20Handelshemmnisse%20%281979%29.md) | Übereinkommen vom 12. April 1979 über technische Handelshemmnisse (mit Anhängen) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.43](0.632.231.43%20%C3%9Cbereinkommen%20%C3%BCber%20Einfuhrlizenzverfahren%20%281979%29.md) | Übereinkommen vom 12. April 1979 über Einfuhrlizenzverfahren |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.231.44](0.632.231.44%20Erkl%C3%A4rung%20betreffend%20Handelsmassnahmen%20aus%20Zahlungsbilanzgr%C3%BCnden%20%281979%29.md) | Erklärung betreffend Handelsmassnahmen aus Zahlungsbilanzgründen |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
