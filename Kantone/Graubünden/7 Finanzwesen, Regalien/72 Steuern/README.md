@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [720.275](720.275%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Wallis%20und%20dem%20Kanton%20Graub%C3%BCnden%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Wallis und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1978-06-14 | 1978-08-21 |
 | [720.280](720.280%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Jura%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Jura und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern |  | 1979-01-01 | 1979-01-01 |
 | [720.290](720.290%20Gegenrechtsvereinbarung%20betreffend%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer.md) | Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1994-12-19 | 1994-12-19 |
+| [720.300](720.300%20Gegenrechtsvereinbarung%20betreffend%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer.md) | Gegenrechtsvereinbarung betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1998-04-21 | 1998-04-21 |
