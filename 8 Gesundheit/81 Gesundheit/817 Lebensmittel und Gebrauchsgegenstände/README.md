@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [817.41](817.41%20Verordnung%20%C3%BCber%20die%20Einfuhr%2C%20Durchfuhr%20und%20Ausfuhr%20von%20Lebensmitteln%20und%20Gebrauchsgegenst%C3%A4nden%20%28VEDALG%29.md) | Verordnung vom 1. März 1995 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln und Gebrauchsgegenständen (VEDALG) | VEDALG | 1995-07-01 | 2002-05-01 ([AS 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Anforderungen%20an%20ausgewiesene%20Pilzfachleute%20%28Pilzfachleute-Verordnung%29.md) | Verordnung des EDI vom 26. Juni 1995 über die Anforderungen an ausgewiesene Pilzfachleute (Pilzfachleute-Verordnung) |  | 1995-07-01 | 2002-05-01 ([AS 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
+| [817.51](817.51%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Lebensmittelkontrolle%20%28VGLek%29.md) | Verordnung vom 1. März 1995 über die Gebühren für die Lebensmittelkontrolle (VGLek) | VGLek | 1995-07-01 | 2002-05-01 ([AS 2002 679](https://fedlex.data.admin.ch/eli/oc/2002/136)) |
