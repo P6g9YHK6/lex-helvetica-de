@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [412](412%20Volksschule/) | Volksschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Volksschule/412.1%20Interkantonale%20Vereinbarungen%20Volksschule/">412.1</a> Interkantonale Vereinbarungen Volksschule (1)<br>📂 <a href="412%20Volksschule/412.3%20Musikschulen/">412.3</a> Musikschulen (1)</details> |
 | [413](413%20Mittel-%20und%20Hochschulen/) | Mittel- und Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittel-%20und%20Hochschulen/413.2%20Lehrerbildungsanstalten/">413.2</a> Lehrerbildungsanstalten (1)</details> |
 | [414](414%20Berufsbildung%20und%20Berufsberatung/) | Berufsbildung und Berufsberatung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Berufsbildung%20und%20Berufsberatung/414.1%20Allgemeine%20Bestimmungen/">414.1</a> Allgemeine Bestimmungen (1)</details> |
+| [415](415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/) | Staatsbeiträge und Stipendien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/415.1%20Staatsbeitr%C3%A4ge/">415.1</a> Staatsbeiträge (1)</details> |
