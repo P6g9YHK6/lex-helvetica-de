@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [100.1](100.1%20Beschluss%20betreffend%20Bestimmung%20der%20basellandschaftlichen%20Kantonsfarbe.md) | Beschluss betreffend Bestimmung der basellandschaftlichen Kantonsfarbe |  | 1836-02-02 | 1836-02-02 |
 | [100.11](100.11%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20des%20amtlichen%20Kantonswappens.md) | Regierungsratsbeschluss betreffend die Bezeichnung des amtlichen Kantonswappens |  | 1948-03-09 | 1948-03-09 |
+| [109.11](109.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die Zusammenarbeit der Behörden |  | 1977-10-18 | 1977-10-18 |
