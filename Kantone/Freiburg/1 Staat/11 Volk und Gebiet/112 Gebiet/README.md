@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [112.5](112.5%20Gesetz%20%C3%BCber%20die%20Verwaltungsbezirke.md) | Gesetz über die Verwaltungsbezirke |  | 1988-07-01 | 1988-07-01 ([FR BL/AGS 1988 f 109 / d 112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10503/pdf_file)) |
+| [112.5](112.5%20Gesetz%20%C3%BCber%20die%20Verwaltungsbezirke.md) | Gesetz über die Verwaltungsbezirke |  | 1988-07-01 | 1989-09-01 ([FR BL/AGS 1989 f 177 / d 178](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10475/pdf_file)) |
