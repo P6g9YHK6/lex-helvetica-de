@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [152.1](152.1%20Regierungsrat/) | Regierungsrat | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="152.1%20Regierungsrat/152.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20%28Organisationsverordnung%20RR%3B%20OrV%20RR%29.md">152.11</a> Verordnung über die Organisation des Regierungsrates<br>📄 <a href="152.1%20Regierungsrat/152.191%20Vereinbarung%20%C3%BCber%20die%20gegenseitige%20Information%20und%20Zusammenarbeit%20der%20nordwestschweizerischen%E2%80%A6.md">152.191</a> Vereinbarung über die gegenseitige Information und Zusammenarbeit der nordwestschweizerischen Kantone<br>📄 <a href="152.1%20Regierungsrat/152.191.1%20Reglement%20%C3%BCber%20die%20gegenseitige%20Information%20der%20Kantonsregierungen%E2%80%A6%20%28Informationsreglement%29.md">152.191.1</a> Reglement über die gegenseitige Information der Kantonsregierungen der Nordwestschweiz<br>📄 <a href="152.1%20Regierungsrat/152.192%20Konferenz%20der%20Kantonsregierungen%20der%20Westschweiz.md">152.192</a> Konferenz der Kantonsregierungen der Westschweiz</details> |
-| [152.3](152.3%20Dezentrale%20Verwaltung/) | Dezentrale Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="152.3%20Dezentrale%20Verwaltung/152.37%20Einzelne%20Amtsbezirke/">152.37</a> Einzelne Amtsbezirke (1)</details> |
+| [152.3](152.3%20Dezentrale%20Verwaltung/) | Dezentrale Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="152.3%20Dezentrale%20Verwaltung/152.37%20Einzelne%20Amtsbezirke/">152.37</a> Einzelne Amtsbezirke (1)<br>📂 <a href="152.3%20Dezentrale%20Verwaltung/152.38%20Amtssprache/">152.38</a> Amtssprache (1)</details> |
