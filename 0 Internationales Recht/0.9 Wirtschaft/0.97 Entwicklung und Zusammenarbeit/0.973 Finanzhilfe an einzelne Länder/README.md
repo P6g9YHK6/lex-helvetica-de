@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.973.224.51](0.973.224.51%20Briefwechsel%20mit%20Chile%20%C3%BCber%20die%20Er%C3%B6ffnung%20von%20Krediten%20eines%20schweizerischen%20Bankenkonsortiums%E2%80%A6%20%281961%29.md) | Briefwechsel vom 24. November 1961 zwischen der Schweiz und Chile über die Eröffnung von Krediten eines schweizerischen Bankenkonsortiums an Chile zum Wiederaufbau seiner Wirtschaft |  | 1961-11-24 | 1961-11-24 ([AS 1962 75](https://fedlex.data.admin.ch/eli/oc/1962/75_77_79)) |
 | [0.973.224.52](0.973.224.52%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%281972%29.md) | Konsolidierungsabkommen vom 28. Juli 1972 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Chile |  | 1972-09-11 | 1972-09-11 ([AS 1972 2639](https://fedlex.data.admin.ch/eli/oc/1972/2639_2693_2473)) |
 | [0.973.224.53](0.973.224.53%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%281975%29.md) | Konsolidierungsabkommen vom 7. Januar 1975 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Chile |  | 1975-01-30 | 1975-01-30 ([AS 1975 315](https://fedlex.data.admin.ch/eli/oc/1975/315_315_315)) |
+| [0.973.224.54](0.973.224.54%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%281976%29.md) | Konsolidierungsabkommen vom 11. Februar 1976 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Chile |  | 1976-03-18 | 1976-03-18 ([AS 1976 808](https://fedlex.data.admin.ch/eli/oc/1976/808_808_808)) |
 | [0.973.242.31](0.973.242.31%20Abkommen%20mit%20der%20Regierung%20Indiens%20%C3%BCber%20die%20Er%C3%B6ffnung%20von%20Transferkrediten%E2%80%A6%20%281960%29.md) | Abkommen vom 30. Juli 1960 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens über die Eröffnung von Transferkrediten (mit Durchführungsprotokoll und Briefwechsel) |  | 1960-07-30 | 1960-07-30 ([AS 1960 1617](https://fedlex.data.admin.ch/eli/oc/1960/1617_1678_1678)) |
 | [0.973.242.311](0.973.242.311%20Notenaustausch%20mit%20der%20Regierung%20Indiens%20betreffend%20Freigabe%20der%202.%20Tranche%20und%20Erh%C3%B6hung%E2%80%A6%20%281962%29.md) | Notenaustausch vom 14. Mai 1962 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens betreffend Freigabe der 2. Tranche und Erhöhung der Transferkredite |  | 1962-05-14 | 1962-05-14 ([AS 1962 438](https://fedlex.data.admin.ch/eli/oc/1962/438_443_456)) |
 | [0.973.242.312](0.973.242.312%20Notenaustausch%20mit%20der%20Regierung%20Indiens%20betreffend%20Erh%C3%B6hung%20der%20Transferkredite%20%281963%29.md) | Notenaustausch vom 17. Juli 1963 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens betreffend Erhöhung der Transferkredite |  | 1963-07-17 | 1963-07-17 ([AS 1963 737](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
