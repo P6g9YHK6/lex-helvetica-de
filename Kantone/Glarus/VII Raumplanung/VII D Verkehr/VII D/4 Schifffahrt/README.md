@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII D](VII%20D/) | Erlasse ohne SR-Nummer | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D/41%20Binnenschifffahrt/">VII D/41</a> Binnenschifffahrt (2)<br>📂 <a href="VII%20D/42%20Kantonale%20Gew%C3%A4sser/">VII D/42</a> Kantonale Gewässer (1)</details> |
+| [VII D](VII%20D/) | Erlasse ohne SR-Nummer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D/41%20Binnenschifffahrt/">VII D/41</a> Binnenschifffahrt (2)<br>📂 <a href="VII%20D/42%20Kantonale%20Gew%C3%A4sser/">VII D/42</a> Kantonale Gewässer (1)<br>📂 <a href="VII%20D/43%20Steuern/">VII D/43</a> Steuern (1)</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [VII D/4/1](VII%20D-4-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kantonales%20Schifffahrtsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | Kantonales Schifffahrtsgesetz | 1987-10-01 | 1987-10-01 |
