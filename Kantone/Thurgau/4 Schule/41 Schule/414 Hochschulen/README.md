@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [414.23](414.23%20Reglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau%20f%C3%BCr%20die%20Zusatzausbildung%20f%C3%BCr%20Kindergartenlehrkr%C3%A4fte%E2%80%A6.md) | Reglement der Pädagogischen Hochschule Thurgau für die Zusatzausbildung für Kindergartenlehrkräfte zu Primarlehrkräften |  | 2003-11-22 | 2003-11-22 |
 | [414.24](414.24%20Geb%C3%BChrenreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Gebührenreglement der Pädagogischen Hochschule Thurgau |  | 2003-09-13 | 2003-09-13 |
 | [414.27](414.27%20Personalreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Personalreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2004-09-25 |
+| [414.28](414.28%20Gesch%C3%A4ftsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Geschäftsreglement der Pädagogischen Hochschule Thurgau |  | 2004-09-25 | 2004-09-25 |
 | [414.4](414.4%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md) | Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
