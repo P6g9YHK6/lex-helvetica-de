@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [854.352](854.352%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Fischzuchtanstalt%20Weesen.md) | Grossratsbeschluss über den Neubau der Fischzuchtanstalt Weesen |  | 1993-06-17 | 1993-06-17 |
 | [854.371](854.371%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Schwebnetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee |  | 1961-12-08 | 1961-12-08 |
 | [854.372](854.372%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Walensee.md) | Vereinbarung über die Ausübung der Fischerei im Walensee |  | 1981-03-12 | 1981-03-12 |
+| [854.373](854.373%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und St.Gallen über die Fischerei in den zürcherisch-st.gallischen Grenzgewässern |  | 1998-08-25 | 1998-08-25 |
 | [854.374](854.374%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern |  | 1981-03-12 | 1981-03-12 |
