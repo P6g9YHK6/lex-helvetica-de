@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [946.203](946.203%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20den%20Taliban%20%28Afghanistan%29.md) | Verordnung über Massnahmen gegenüber den Taliban (Afghanistan) | Afghanistan | 2000-10-03 | 2001-04-12 ([AS 2001 1353](https://fedlex.data.admin.ch/eli/oc/2001/186)) |
 | [946.207](946.207%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Bundesrepublik%20Jugoslawien.md) | Verordnung über Massnahmen gegenüber der Bundesrepublik Jugoslawien |  | 1999-07-16 | 2000-11-28 ([AS 2001 110](https://fedlex.data.admin.ch/eli/oc/2001/19)) |
 | [946.208](946.208%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 12. Januar 1994 über Massnahmen gegenüber Libyen |  | 1994-01-13 | 1999-04-08 ([AS 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
+| [946.208.1](946.208.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia |  | 2001-06-28 | 2001-06-28 ([AS 2001 1686](https://fedlex.data.admin.ch/eli/oc/2001/262)) |
 | [946.208.2](946.208.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar |  | 2000-10-03 | 2000-10-03 ([AS 2000 2648](https://fedlex.data.admin.ch/eli/oc/2000/430)) |
 | [946.209](946.209%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Sierra%20Leone.md) | Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone |  | 1997-12-16 | 2000-09-01 ([AS 2000 2120](https://fedlex.data.admin.ch/eli/oc/2000/323)) |
