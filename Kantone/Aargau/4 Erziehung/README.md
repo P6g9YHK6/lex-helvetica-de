@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [40](40%20Allgemeines/) | Allgemeines | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Allgemeines/400%20Interkantonale%20Vereinbarungen/">400</a> Interkantonale Vereinbarungen – Anerkennungen (2)<br>📂 <a href="40%20Allgemeines/401%20Schule/">401</a> Schule (2)</details> |
+| [40](40%20Allgemeines/) | Allgemeines | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Allgemeines/400%20Interkantonale%20Vereinbarungen/">400</a> Interkantonale Vereinbarungen – Anerkennungen (3)<br>📂 <a href="40%20Allgemeines/401%20Schule/">401</a> Schule (2)</details> |
 | [41](41%20Lehrkr%C3%A4fte/) | Lehrkräfte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Lehrkr%C3%A4fte/411%20Dienstverh%C3%A4ltnis/">411</a> Dienstverhältnis – Besoldung (1)<br>📂 <a href="41%20Lehrkr%C3%A4fte/413%20Pensionen/">413</a> Pensionen – Zulagen (1)</details> |
 | [42](42%20Schulen/) | Schulen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Schulen/420%20Schulabkommen/">420</a> Schulabkommen (2)<br>📂 <a href="42%20Schulen/421%20Volksschule/">421</a> Volksschule (1)<br>📂 <a href="42%20Schulen/426%20Fachhochschulen/">426</a> Fachhochschulen (1)<br>📂 <a href="42%20Schulen/427%20Hochschulen/">427</a> Hochschulen (1)<br>📂 <a href="42%20Schulen/428%20Besondere%20Betreuungsbed%C3%BCrfnisse/">428</a> Besondere Betreuungsbedürfnisse – Sonderschulung (3)</details> |
 | [47](47%20Ausbildungsbeitr%C3%A4ge/) | Ausbildungsbeiträge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/471%20Allgemeines/">471</a> Allgemeines (1)<br>📂 <a href="47%20Ausbildungsbeitr%C3%A4ge/473%20Ausserkantonale%20Ausbildungen/">473</a> Ausserkantonale Ausbildungen (1)</details> |
