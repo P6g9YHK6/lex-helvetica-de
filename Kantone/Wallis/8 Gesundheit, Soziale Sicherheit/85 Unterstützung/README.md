@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.1](850.1%20Gesetz%20%C3%BCber%20die%20Eingliederung%20und%20die%20Sozialhilfe.md) | Gesetz über die Eingliederung und die Sozialhilfe | GES | 2005-01-01 | 2005-01-01 |
+| [850.100](850.100%20Verordnung%20%C3%BCber%20die%20Eingliederung%20und%20die%20Sozialhilfe%20%28VES%29.md) | Verordnung über die Eingliederung und die Sozialhilfe | VES | 2005-01-07 | 2005-01-07 |
 | [850.110](850.110%20Beschluss%20%C3%BCber%20die%20Betreuung%20von%20Personen%20aus%20dem%20Asylbereich%20im%20Kanton%20Wallis.md) | Beschluss über die Betreuung von Personen aus dem Asylbereich im Kanton Wallis |  | 2004-04-01 | 2004-04-01 |
 | [850.2](850.2%20Gesetz%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6%20%28HarmG%29.md) | Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung | HarmG | 2005-01-01 | 2005-01-01 |
 | [850.200](850.200%20Reglement%20%C3%BCber%20die%20Harmonisierung%20der%20Finanzierung%20der%20Sozialsysteme%20sowie%20der%20Systeme%E2%80%A6.md) | Reglement über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung |  | 2005-01-01 | 2005-01-01 |
