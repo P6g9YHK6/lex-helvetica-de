@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 119](https://img.shields.io/badge/Erlasse-119-A3261F)
+![Erlasse: 120](https://img.shields.io/badge/Erlasse-120-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (1)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (11)</details> |
-| [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (3)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (2)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (1)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (3)<br>📂 <a href="2%20Gerichtsorganisation/27%20Zivilprozess/">27</a> Zivilprozess (1)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
+| [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (3)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (2)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (1)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (3)<br>📂 <a href="2%20Gerichtsorganisation/27%20Zivilprozess/">27</a> Zivilprozess (1)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [4](4%20Bildung/) | Bildung – Dokumentation – Kultur | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Bildung/">41</a> Bildung (9)<br>📂 <a href="4%20Bildung/43%20Dokumentation/">43</a> Dokumentation (3)</details> |
 | [5](5%20Milit%C3%A4r/) | Militär – Bevölkerungsschutz – Polizei – Tierschutz | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4r/51%20Milit%C3%A4r/">51</a> Militär (6)<br>📂 <a href="5%20Milit%C3%A4r/55%20Polizei/">55</a> Polizei (3)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (1)<br>📂 <a href="6%20Finanzen/671%20Konkordate/">671</a> Konkordate (1)<br>📂 <a href="6%20Finanzen/672%20Gegenrechtserkl%C3%A4rungen/">672</a> Gegenrechtserklärungen (18)<br>📂 <a href="6%20Finanzen/673%20Internationale%20Gegenrechtsvereinbarungen/">673</a> Internationale Gegenrechtsvereinbarungen (1)</details> |
