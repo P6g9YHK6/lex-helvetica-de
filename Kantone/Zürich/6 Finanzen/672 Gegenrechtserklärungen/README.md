@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [672.617](672.617%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kleinen%20Rat%20des%20Kantons%20Graub%C3%BCnden%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kleinen Rat des Kantons Graubünden und dem Regierungsrat des Kantons Zürich über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1955-10-27 | 1955-10-27 |
 | [672.618](672.618%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Zürich über Befreiungen von der Erbschafts- und Schenkungssteuer für Zuwendungen zu öffentlichen oder gemeinnützigen Zwecken |  | 1949-08-18 | 1949-08-18 |
 | [672.619](672.619%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1926-06-10 | 1926-06-10 |
+| [672.622](672.622%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Wallis%20und%20Z%C3%BCrich%20betreffend%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Wallis und Zürich betreffend die Befreiung von der Erbschafts- und Schenkungssteuer für Zuwendungen an gemeinnützige oder kirchliche Zwecke |  | 1978-10-05 | 1978-10-05 |
 | [672.623](672.623%20Vereinbarung%20zwischen%20dem%20Staatsrat%20der%20Republik%20und%20des%20Kantons%20Neuenburg%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Staatsrat der Republik und des Kantons Neuenburg und dem Regierungsrat des Kantons Zürich betreffend Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1960-02-01 | 1960-02-01 |
