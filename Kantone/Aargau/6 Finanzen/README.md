@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [61](61%20Finanzordnung/) | Finanzordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="61%20Finanzordnung/617%20Finanzhaushalt%20Gemeinden/">617</a> Finanzhaushalt Gemeinden (1)</details> |
 | [62](62%20Bundessteuern%20und%20-abgaben/) | Bundessteuern und -abgaben | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="62%20Bundessteuern%20und%20-abgaben/623%20Weitere%20Bundessteuern%20und%20-abgaben/">623</a> Weitere Bundessteuern und -abgaben (2)</details> |
-| [63](63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/) | Internationale und Interkantonale Steuervereinbarungen | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/630%20Internationale%20Vereinbarungen/">630</a> Internationale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/631%20Interkantonale%20Vereinbarungen/">631</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/633%20Vereinbarungen%20mit%20einzelnen%20Kantonen/">633</a> Vereinbarungen mit einzelnen Kantonen (16)</details> |
+| [63](63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/) | Internationale und Interkantonale Steuervereinbarungen | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/630%20Internationale%20Vereinbarungen/">630</a> Internationale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/631%20Interkantonale%20Vereinbarungen/">631</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/633%20Vereinbarungen%20mit%20einzelnen%20Kantonen/">633</a> Vereinbarungen mit einzelnen Kantonen (17)</details> |
 | [67](67%20Staatliche%20Monopole/) | Staatliche Monopole | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="67%20Staatliche%20Monopole/671%20Bodensch%C3%A4tze/">671</a> Bodenschätze (4)</details> |
 | [68](68%20Kantonalbank/) | Kantonalbank | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Kantonalbank/681%20Allgemeines/">681</a> Allgemeines – Organisation – Reglemente (1)</details> |
