@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="34%20Strafvollzug/340.202%20Reglement%20%C3%BCber%20den%20stufenweisen%20Vollzug%2C%20anwendbar%20auf%20in%20eine%20Arbeitserziehungsanstalt%20eingewiesene%E2%80%A6.md">340.202</a> Reglement über den stufenweisen Vollzug, anwendbar auf in eine Arbeitserziehungsanstalt eingewiesene junge Erwachsene<br>📄 <a href="34%20Strafvollzug/343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md">343.3</a> Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz<br>📄 <a href="34%20Strafvollzug/343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md">343.301</a> Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht</details> |
+| [31](31%20Strafrechtspflege/) | Strafrechtspflege - Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Strafrechtspflege/311.100%20Reglement%20%C3%BCber%20die%20Funktion%20und%20die%20Organisation%20der%20Untersuchungsrichter%20%28RUR%29.md">311.100</a> Reglement über die Funktion und die Organisation der Untersuchungsrichter</details> |
+| [34](34%20Strafvollzug/) | Strafvollzug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="34%20Strafvollzug/340.202%20Reglement%20%C3%BCber%20den%20stufenweisen%20Vollzug%2C%20anwendbar%20auf%20in%20eine%20Arbeitserziehungsanstalt%20eingewiesene%E2%80%A6.md">340.202</a> Reglement über den stufenweisen Vollzug, anwendbar auf in eine Arbeitserziehungsanstalt eingewiesene junge Erwachsene<br>📄 <a href="34%20Strafvollzug/340.212%20Reglement%20%C3%BCber%20die%20Schutzaufsicht.md">340.212</a> Reglement über die Schutzaufsicht<br>📄 <a href="34%20Strafvollzug/343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md">343.3</a> Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz<br>📄 <a href="34%20Strafvollzug/343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md">343.301</a> Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht</details> |
