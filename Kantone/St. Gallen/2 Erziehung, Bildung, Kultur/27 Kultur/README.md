@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [271](271%20Allgemein/) | Allgemein | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="271%20Allgemein/271.13%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Stadtbibliothek%20St.Gallen%20von%20der%20Ortsb%C3%BCrgergemeinde%E2%80%A6.md">271.13</a> Grossratsbeschluss über die Übertragung der Stadtbibliothek St.Gallen von der Ortsbürgergemeinde an den Kanton<br>📄 <a href="271%20Allgemein/271.3%20%C3%9Cbereinkunft%20betreffend%20das%20Eigentum%20und%20die%20Verwaltung%20des%20Stiftsarchives%20St.Gallen.md">271.3</a> Übereinkunft betreffend das Eigentum und die Verwaltung des Stiftsarchives St.Gallen<br>📄 <a href="271%20Allgemein/271.43%20Grossratsbeschluss%20%C3%BCber%20die%20Erhaltung%20des%20Alten%20Bades%20Pf%C3%A4fers.md">271.43</a> Grossratsbeschluss über die Erhaltung des Alten Bades Pfäfers</details> |
+| [271](271%20Allgemein/) | Allgemein | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="271%20Allgemein/271.1%20Verordnung%20%C3%BCber%20das%20Staatsarchiv.md">271.1</a> Verordnung über das Staatsarchiv<br>📄 <a href="271%20Allgemein/271.13%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbertragung%20der%20Stadtbibliothek%20St.Gallen%20von%20der%20Ortsb%C3%BCrgergemeinde%E2%80%A6.md">271.13</a> Grossratsbeschluss über die Übertragung der Stadtbibliothek St.Gallen von der Ortsbürgergemeinde an den Kanton<br>📄 <a href="271%20Allgemein/271.3%20%C3%9Cbereinkunft%20betreffend%20das%20Eigentum%20und%20die%20Verwaltung%20des%20Stiftsarchives%20St.Gallen.md">271.3</a> Übereinkunft betreffend das Eigentum und die Verwaltung des Stiftsarchives St.Gallen<br>📄 <a href="271%20Allgemein/271.43%20Grossratsbeschluss%20%C3%BCber%20die%20Erhaltung%20des%20Alten%20Bades%20Pf%C3%A4fers.md">271.43</a> Grossratsbeschluss über die Erhaltung des Alten Bades Pfäfers</details> |
