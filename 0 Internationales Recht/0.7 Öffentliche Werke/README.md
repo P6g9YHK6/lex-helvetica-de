@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 346](https://img.shields.io/badge/Erlasse-346-A3261F)
+![Erlasse: 347](https://img.shields.io/badge/Erlasse-347-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [0.73](0.73%20Energie/) | Energie | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.73%20Energie/0.730%20Energie%20im%20Allgemeinen/">0.730</a> Energie im Allgemeinen (3)<br>📂 <a href="0.73%20Energie/0.732%20Kernenergie/">0.732</a> Kernenergie (20)</details> |
 | [0.74](0.74%20Verkehr/) | Verkehr | <details><summary>268 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.74%20Verkehr/0.740%20Allgemeine%20Bestimmungen%20und%20kombinierter%20Verkehr/">0.740</a> Allgemeine Bestimmungen und kombinierter Verkehr (3)<br>📂 <a href="0.74%20Verkehr/0.741%20Strassenverkehr/">0.741</a> Strassenverkehr (77)<br>📂 <a href="0.74%20Verkehr/0.742%20Eisenbahnen/">0.742</a> Eisenbahnen (34)<br>📂 <a href="0.74%20Verkehr/0.747%20Schifffahrt/">0.747</a> Schifffahrt (26)<br>📂 <a href="0.74%20Verkehr/0.748%20Luftfahrt/">0.748</a> Luftfahrt (128)</details> |
 | [0.78](0.78%20Post-%20und%20Fernmeldeverkehr/) | Post- und Fernmeldeverkehr | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.78%20Post-%20und%20Fernmeldeverkehr/0.780%20%C3%9Cberwachung/">0.780</a> Überwachung (1)<br>📂 <a href="0.78%20Post-%20und%20Fernmeldeverkehr/0.783%20Post/">0.783</a> Post (6)<br>📂 <a href="0.78%20Post-%20und%20Fernmeldeverkehr/0.784%20Fernmeldeverkehr/">0.784</a> Fernmeldeverkehr (23)</details> |
+| [0.79](0.79%20Weltraumrecht/) | Weltraumrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.79%20Weltraumrecht/0.790.3%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Registrierung%20von%20in%20den%20Weltraum%20gestarteten%20Gegenst%C3%A4nden%20%281974%29.md">0.790.3</a> Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen</details> |
