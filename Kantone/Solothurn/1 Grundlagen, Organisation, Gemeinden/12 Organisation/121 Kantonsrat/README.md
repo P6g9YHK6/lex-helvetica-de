@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [121.5](121.5%20Kantonsratssaal/) | Kantonsratssaal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="121.5%20Kantonsratssaal/121.51%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Kantonsratssaales.md">121.51</a> Reglement über die Benützung des Kantonsratssaales</details> |
 
 ## Erlasse
 
