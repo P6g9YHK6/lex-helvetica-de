@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (2)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
+| [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (2)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (4)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht – Strafrecht – Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/">22</a> Zivilprozessrecht und verwandte Gebiete (1)</details> |
 | [4](4%20Erziehung/) | Erziehung – Wissenschaft – Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/40%20Allgemeines/">40</a> Allgemeines (1)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/62%20Bundessteuern%20und%20-abgaben/">62</a> Bundessteuern und -abgaben (1)<br>📂 <a href="6%20Finanzen/63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/">63</a> Internationale und Interkantonale Steuervereinbarungen (2)<br>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (1)</details> |
