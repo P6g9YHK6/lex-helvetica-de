@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 154](https://img.shields.io/badge/Erlasse-154-A3261F)
+![Erlasse: 155](https://img.shields.io/badge/Erlasse-155-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [306](306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md) | Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft |  | 1958-07-15 | 1958-07-15 |
 | [307](307%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Staatsanw%C3%A4ltinnen%20und%20-anw%C3%A4lte.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Staatsanwältinnen und -anwälte |  | 1997-06-01 | 1997-06-01 |
+| [309](309%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Amtsstatthalter%20und%20Amtsstatthalterinnen.md) | Grossratsbeschluss über die Zahl der Amtsstatthalter und Amtsstatthalterinnen |  | 2001-06-01 | 2001-06-01 |
 | [310](310%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Luzern.md) | Reglement über die Organisation des Amtsstatthalteramtes Luzern |  | 1995-07-01 | 1995-07-01 |
 | [311](311%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20den%20Besch%C3%A4ftigungsgrad%20der%20Jugendanw%C3%A4ltinnen%20und%20-anw%C3%A4lte.md) | Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Jugendanwältinnen und -anwälte |  | 1997-06-01 | 1997-06-01 |
 | [312](312%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Pikettdienst%20der%20Jugendanwaltschaft%20des%20Kantons%20Luzern.md) | Reglement über die Organisation und den Pikettdienst der Jugendanwaltschaft des Kantons Luzern |  | 1995-07-01 | 1995-07-01 |
