@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [916.30](916.30%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.30%20Allgemeine%20Bestimmungen/916.307.11%20Verordnung%20des%20BLW%20%C3%BCber%20die%20GVO-Futtermittelliste.md">916.307.11</a> Verordnung des BLW vom 16. Juni 1999 über die GVO-Futtermittelliste</details> |
+| [916.36](916.36%20Wolle/) | Wolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="916.36%20Wolle/916.361.1%20Verordnung%20%C3%BCber%20die%20Bundesbeitr%C3%A4ge%20f%C3%BCr%20inl%C3%A4ndische%20Schafwolle%20der%20Fr%C3%BChjahrsschur%201999.md">916.361.1</a> Verordnung vom 11. Juni 1999 über die Bundesbeiträge für inländische Schafwolle der Frühjahrsschur 1999</details> |
