@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [340.200](340.200%20Reglement%20%C3%BCber%20die%20Strafanstalten%20des%20Kantons%20Wallis.md) | Reglement über die Strafanstalten des Kantons Wallis |  | 1993-12-10 | 1993-12-10 |
 | [340.202](340.202%20Reglement%20%C3%BCber%20den%20stufenweisen%20Vollzug%2C%20anwendbar%20auf%20in%20eine%20Arbeitserziehungsanstalt%20eingewiesene%E2%80%A6.md) | Reglement über den stufenweisen Vollzug, anwendbar auf in eine Arbeitserziehungsanstalt eingewiesene junge Erwachsene |  | 1989-09-01 | 1989-09-01 |
 | [340.210](340.210%20Reglement%20%C3%BCber%20die%20Organisation%20und%20T%C3%A4tigkeit%20der%20Kommission%20f%C3%BCr%20bedingte%20Entlassung.md) | Reglement über die Organisation und Tätigkeit der Kommission für bedingte Entlassung |  | 1997-03-26 | 1997-03-26 |
+| [340.211](340.211%20Reglement%20zur%20Beurteilung%20der%20Gemeingef%C3%A4hrlichkeit%20von%20Straft%C3%A4tern.md) | Reglement zur Beurteilung der Gemeingefährlichkeit von Straftätern |  | 1997-04-09 | 1997-04-09 |
 | [340.212](340.212%20Reglement%20%C3%BCber%20die%20Schutzaufsicht.md) | Reglement über die Schutzaufsicht |  | 1993-01-01 | 1993-01-01 |
 | [343.3](343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md) | Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz | Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen | 1989-01-01 | 1989-01-01 |
 | [343.301](343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md) | Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht |  | 1989-01-01 | 1989-01-01 |
