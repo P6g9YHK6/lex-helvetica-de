@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,5 @@
 | [412.1.31](412.1.31%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20%28MPR%29.md) | Reglement über die Maturitätsprüfungen | MPR | 2001-09-01 | 2004-01-01 ([FR 2004_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2163/pdf_file)) |
 | [412.1.8](412.1.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schaffung%20und%20den%20Betrieb%20des%20Interkantonalen%20Gymnasiums%E2%80%A6%20%28CIGB%29.md) | Interkantonale Vereinbarung über die Schaffung und den Betrieb des Interkantonalen Gymnasiums der Region Broye | CIGB | 2003-06-01 | 2003-06-01 ([FR 2003_033](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2749/pdf_file)) |
 | [412.1.81](412.1.81%20Reglement%20%C3%BCber%20das%20Interkantonale%20Gymnasium%20der%20Region%20Broye.md) | Reglement über das Interkantonale Gymnasium der Region Broye |  | 2004-12-02 | 2004-12-02 |
+| [412.1.82](412.1.82%20Reglement%20f%C3%BCr%20das%20Personal%20und%20die%20berufliche%20Vorsorge%20am%20Interkantonalen%20Gymnasium%20der%20Broye.md) | Reglement für das Personal und die berufliche Vorsorge am Interkantonalen Gymnasium der Broye |  | 2005-03-22 | 2005-03-22 |
+| [412.1.83](412.1.83%20Reglement%20%C3%BCber%20die%20Finanzverwaltung%20und%20den%20Reservefonds%20des%20Interkantonalen%20Gymnasiums%20der%20Broye.md) | Reglement über die Finanzverwaltung und den Reservefonds des Interkantonalen Gymnasiums der Broye |  | 2005-03-22 | 2005-03-22 |
