@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [321.1](321.1%20Gesetz%20%C3%BCber%20das%20Strafverfahren%20%28StrV%29.md) | Gesetz über das Strafverfahren | StrV | 2004-07-01 | 2004-07-01 |
 | [321.211](321.211%20Verordnung%20%C3%BCber%20die%20Ausnahmen%20von%20der%20Pflicht%20zur%20Vernichtung%E2%80%A6%20%28Datenvernichtungsverordnung%2C%20DVV%29.md) | Verordnung über die Ausnahmen von der Pflicht zur Vernichtung polizeilicher Daten | Datenvernichtungsverordnung, DVV | 1998-11-01 | 1998-11-01 |
