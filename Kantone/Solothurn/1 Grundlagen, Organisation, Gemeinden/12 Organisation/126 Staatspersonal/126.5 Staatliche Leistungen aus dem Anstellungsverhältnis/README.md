@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [126.51](126.51%20Besoldungen/) | Besoldungen | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.51%20Besoldungen/126.515%20Besoldungen%2C%20Einzelregelungen/">126.515</a> Besoldungen, Einzelregelungen (12)</details> |
+| [126.54](126.54%20Unfallf%C3%BCrsorge/) | Unfallfürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.54%20Unfallf%C3%BCrsorge/126.541%20Verordnung%20%C3%BCber%20die%20Unfallf%C3%BCrsorge%20des%20Staatspersonals%20des%20Kantons%20Solothurn.md">126.541</a> Verordnung über die Unfallfürsorge des Staatspersonals des Kantons Solothurn</details> |
 | [126.55](126.55%20Dienstalterszulagen/) | Dienstalterszulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="126.55%20Dienstalterszulagen/126.551.2%20Vollzugsverordnung%20zum%20Kantonsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20von%20Dienstalterszulagen%E2%80%A6.md">126.551.2</a> Vollzugsverordnung zum Kantonsratsbeschluss vom 27. März 1974 über die Ausrichtung von Dienstalterszulagen an das Staatspersonal</details> |
