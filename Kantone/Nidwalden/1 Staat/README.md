@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [11](11%20Grundlagen/) | Grundlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Kantonsverfassung/">111</a> Kantonsverfassung (1)<br>📂 <a href="11%20Grundlagen/112%20Kantonsgebiet/">112</a> Kantonsgebiet (1)</details> |
+| [11](11%20Grundlagen/) | Grundlagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Grundlagen/111%20Kantonsverfassung/">111</a> Kantonsverfassung (1)<br>📂 <a href="11%20Grundlagen/112%20Kantonsgebiet/">112</a> Kantonsgebiet (2)</details> |
 | [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/) | Bürgerrecht, Niederlassung und Aufenthalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (1)</details> |
 | [16](16%20Beh%C3%B6rden%20und%20Personal/) | Behörden und Personal | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Beh%C3%B6rden%20und%20Personal/161%20Allgemeine%20Bestimmungen/">161</a> Allgemeine Bestimmungen (1)</details> |
 | [17](17%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="17%20Gemeinden/171.1_Anhang%20Gesetz%20%C3%BCber%20Organisation%20und%20Verwaltung%20der%20Gemeinden%20%28Anhang%20-%20Wappen%20der%20Gemeinden%2C%20Gemeindegesetz%29.md">171.1_Anhang</a> Gesetz über Organisation und Verwaltung der Gemeinden (Anhang: Wappen der Gemeinden)</details> |
