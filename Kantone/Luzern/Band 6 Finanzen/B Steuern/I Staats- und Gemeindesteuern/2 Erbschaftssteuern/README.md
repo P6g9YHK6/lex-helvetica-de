@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 1910-01-01 |
-| [813](813%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Berufes%20einer%20Dentalhygienikerin.md) | Verordnung über die Ausübung des Berufes einer Dentalhygienikerin |  | 1971-03-30 | 1971-03-30 |
+| [813](813%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Berufes%20einer%20Dentalhygienikerin.md) | Verordnung über die Ausübung des Berufes einer Dentalhygienikerin |  | 1971-03-30 | 1995-07-01 |
 | [815](815%20Konkordat%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Solothurn%20betreffend%20die%20Errichtung%E2%80%A6.md) | Konkordat zwischen dem Kanton Luzern und dem Kanton Solothurn betreffend die Errichtung und den Betrieb einer Schule für Wochenpflege, Säuglings- und Kinderkrankenpflege am Kinderspital Luzern |  | 1970-07-16 | 1970-07-16 |
 | [933](933%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-09-18 | 1967-09-19 |
 | [726a](726a%20Reglement%20%C3%BCber%20die%20Meldung%20und%20den%20Einsatz%20von%20Schweisshunden.md) | Reglement über die Meldung und den Einsatz von Schweisshunden |  | 1993-07-01 | 1993-07-01 |
