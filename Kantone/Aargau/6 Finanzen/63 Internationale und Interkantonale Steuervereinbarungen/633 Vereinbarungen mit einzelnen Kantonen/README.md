@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [633.070](633.070%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20I.Rh.%20und%20Aargau%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Appenzell I.Rh. und Aargau über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1982-01-01 | 1982-01-01 |
 | [633.080](633.080%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Schwyz%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und Schwyz über die Steuerbefreiung juristischer Personen mit ausschliesslich gemeinnützigen, Kultus- und Unterrichtszwecken sowie ideellen (Kanton Schwyz) und wohltätigen (Kanton Aargau) Zwecken |  | 1989-01-01 | 1989-01-01 |
 | [633.090](633.090%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Solothurn%20betreffend%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und Solothurn betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1991-01-01 | 1991-01-01 |
+| [633.110](633.110%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20dem%20Regierungsrat%20des%20Kantons%20Uri%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und dem Regierungsrat des Kantons Uri betreffend Befreiung von Erbschafts- und Schenkungssteuer |  | 1994-05-31 | 1994-05-31 |
 | [633.150](633.150%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Glarus%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Glarus betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1930-12-31 | 1930-12-31 |
 | [633.160](633.160%20Vereinbarung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Aargau%20und%20Thurgau%20betreffend%20Befreiung%E2%80%A6.md) | Vereinbarung zwischen den Regierungsräten der Kantone Aargau und Thurgau betreffend Befreiung von der Erbschaftssteuer |  | 1932-01-01 | 1932-01-01 |
 | [633.170](633.170%20Gegenrechtserkl%C3%A4rungen%20der%20Regierungen%20der%20Kantone%20Aargau%20und%20Waadt%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärungen der Regierungen der Kantone Aargau und Waadt betreffend Befreiung von den Erbschafts- und Schenkungssteuern |  | 1938-02-18 | 1938-02-18 |
