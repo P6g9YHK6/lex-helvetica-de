@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [735.411](735.411%20Staatliche%20Beteiligung%20an%20der%20Elektrifikation%20der%20Solothurn-M%C3%BCnster-Bahn%20und%20der%20Emmental-Bahn.md) | Staatliche Beteiligung an der Elektrifikation der Solothurn-Münster-Bahn und der Emmental-Bahn |  | 1931-06-26 | 1931-06-26 |
 | [735.421](735.421%20Staatliche%20Beteiligung%20an%20der%20Eisenbahnunternehmung%20Solothurn-%20M%C3%BCnster%20%28Weissenstein-Bahn%29.md) | Staatliche Beteiligung an der Eisenbahnunternehmung Solothurn- Münster (Weissenstein-Bahn) |  | 1909-06-02 | 1909-06-02 |
 | [735.431](735.431%20Staatliche%20Beteiligung%20an%20der%20Elektrischen%20Schmalspurbahn%20Solothurn-%20Bern.md) | Staatliche Beteiligung an der Elektrischen Schmalspurbahn Solothurn- Bern |  | 1912-04-29 | 1912-04-29 |
 | [735.432](735.432%20Ausf%C3%BChrungsbestimmungen%20zur%20staatlichen%20Beteiligung%20an%20der%20Elektrischen%20Schmalspurbahn%20Solothurn%E2%80%A6.md) | Ausführungsbestimmungen zur staatlichen Beteiligung an der Elektrischen Schmalspurbahn Solothurn- Bern |  | 1912-10-09 | 1912-10-09 |
