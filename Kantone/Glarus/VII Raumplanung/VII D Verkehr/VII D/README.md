@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [VII D/3](3%20Luftseilbahnen/) | Luftseilbahnen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Luftseilbahnen/VII%20D-3-1%20Gesetz%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Transportanlagen.md">VII D/3/1</a> Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen<br>📄 <a href="3%20Luftseilbahnen/VII%20D-3-3%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md">VII D/3/3</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte</details> |
 | [VII D/4](4%20Schifffahrt/) | Schifffahrt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schifffahrt/VII%20D/">VII D</a>  (4)<br>📄 <a href="4%20Schifffahrt/VII%20D-4-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kantonales%20Schifffahrtsgesetz%29.md">VII D/4/1</a> Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt</details> |
 | [VII D/5](5%20Luftfahrt/) | Luftfahrt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="5%20Luftfahrt/VII%20D-5-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Luftfahrtgesetzgebung%20des%20Bundes.md">VII D/5/1</a> Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes</details> |
+| [VII D/6](6%20%C3%96ffentlicher%20Verkehr/) | Öffentlicher Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="6%20%C3%96ffentlicher%20Verkehr/VII%20D-6-1%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr%20%28%C3%B6VG%29.md">VII D/6/1</a> Gesetz über den öffentlichen Verkehr</details> |
