@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,6 @@
 | [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Gesetz%20%C3%BCber%20die%20Schulkoordination.md) | Gesetz über die Schulkoordination |  | 1991-09-01 | 1991-09-01 |
+| [405.1](405.1%20Gesetz%20%C3%BCber%20den%20Gemeindeanteil%20an%20den%20Geh%C3%A4ltern%20des%20Personals%20der%20obligatorischen%20Schulzeit%E2%80%A6.md) | Gesetz über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen |  | 1996-05-01 | 1996-05-01 |
 | [405.200](405.200%20Reglement%20%C3%BCber%20die%20Anstellungsbedingungen%20des%20Lehrpersonals%20der%20Primar-%2C%20der%20Sekundar%E2%80%A6.md) | Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen |  | 1963-09-01 | 1963-09-01 |
 | [405.3](405.3%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%E2%80%A6%20%28GBOS%29.md) | Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GBOS | 1996-01-01 | 1996-01-01 |

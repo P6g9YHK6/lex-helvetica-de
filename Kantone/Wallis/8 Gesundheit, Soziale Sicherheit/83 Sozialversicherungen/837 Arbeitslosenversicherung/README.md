@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [837.101](837.101%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20%C3%B6ffentlichen%20Arbeitslosenkasse.md) | Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse |  | 1996-01-17 | 1996-01-17 |
+| [837.102](837.102%20Reglement%20betreffend%20die%20Aufgaben%2C%20die%20Kompetenzen%20und%20die%20Organisation%20der%20tripartiten%20Kommissionen.md) | Reglement betreffend die Aufgaben, die Kompetenzen und die Organisation der tripartiten Kommissionen |  | 1996-05-01 | 1996-05-01 |

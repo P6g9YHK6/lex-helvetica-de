@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [850.6](850.6%20Gesetz%20%C3%BCber%20die%20Rechte%20und%20die%20Inklusion%20von%20Menschen%20mit%20Behinderungen%20%28GRIMB%29.md) | Gesetz über die Rechte und die Inklusion von Menschen mit Behinderungen | GRIMB | 1996-05-01 | 1996-05-01 |
+| [850.60](850.60%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20die%20Inklusion%20von%20Menschen%20mit%20Behinderungen%20%28VRIMB%29.md) | Verordnung über die Rechte und die Inklusion von Menschen mit Behinderungen | VRIMB | 1996-05-01 | 1996-05-01 |
 | [850.600](850.600%20Reglement%20betreffend%20die%20Gew%C3%A4hrung%20von%20Investitionsbeitr%C3%A4gen%20aufgrund%20des%20Gesetzes%E2%80%A6.md) | Reglement betreffend die Gewährung von Investitionsbeiträgen aufgrund des Gesetzes über die Eingliederung behinderter Menschen |  | 1994-01-19 | 1994-02-11 |
 | [850.601](850.601%20Beschluss%20betreffend%20die%20Beitr%C3%A4ge%20f%C3%BCr%20die%20Beseitigung%20von%20bautechnischen%20Hindernissen%20an%20bestehenden%E2%80%A6.md) | Beschluss betreffend die Beiträge für die Beseitigung von bautechnischen Hindernissen an bestehenden Gebäuden und Anlagen |  | 1994-01-01 | 1994-01-01 |
