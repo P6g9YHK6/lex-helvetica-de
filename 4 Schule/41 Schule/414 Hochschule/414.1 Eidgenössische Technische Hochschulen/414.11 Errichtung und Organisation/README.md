@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [414.110.12](414.110.12%20%C3%9Cbereinkunft%20mit%20dem%20z%C3%BCrcherischen%20Regierungsrat%20betreffend%20die%20Ausscheidung%20der%20gemeinsamen%E2%80%A6.md) | Übereinkunft vom 1./31. März 1909 zwischen dem Schweizerischen Bundesrat und dem zürcherischen Regierungsrat betreffend die Ausscheidung der gemeinsamen paläontologischen Sammlungsobjekte |  | 1909-03-31 | 1909-03-31 ([AS 25 759](https://fedlex.data.admin.ch/eli/oc/25/759_813_752)) |
 | [414.110.2](414.110.2%20Gesch%C3%A4ftsordnung%20des%20Rates%20der%20eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Gesch%C3%A4ftsordnung%20ETH-Rat%29.md) | Geschäftsordnung des Rates der eidgenössischen Technischen Hochschulen vom 25. Januar 2001 (Geschäftsordnung ETH-Rat) |  | 2001-02-01 | 2001-02-01 ([AS 2001 1073](https://fedlex.data.admin.ch/eli/oc/2001/164)) |
 | [414.110.3](414.110.3%20Verordnung%20%C3%BCber%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Verordnung%20ETH-Bereich%29.md) | Verordnung vom 6. Dezember 1999 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich) |  | 2000-01-01 | 2000-01-01 ([AS 2000 198](https://fedlex.data.admin.ch/eli/oc/2000/35)) |
+| [414.110.371](414.110.371%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Organisationsverordnung%20ETHZ%29.md) | Verordnung des ETH-Rates vom 14. Mai 1998 über die Organisation der Eidgenössischen Technischen Hochschule Zürich (Organisationsverordnung ETHZ) |  | 1998-10-01 | 2001-10-01 ([AS 2001 2447](https://fedlex.data.admin.ch/eli/oc/2001/356)) |
 | [414.110.372](414.110.372%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Organisationsverordnung%20ETHL%29.md) | Verordnung vom 23. September 1993 über die Organisation der Eidgenössischen Technischen Hochschule Lausanne (Organisationsverordnung ETHL) |  | 1993-11-01 | 2000-04-01 ([AS 2000 1159](https://fedlex.data.admin.ch/eli/oc/2000/189)) |
 | [414.110.422.3](414.110.422.3%20Verordnung%20%C3%BCber%20die%20Zulassung%20zur%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne |  | 1995-10-01 | 2000-10-01 ([AS 2000 2855](https://fedlex.data.admin.ch/eli/oc/2000/489)) |
 | [414.119](414.119%20Verordnung%20%C3%BCber%20das%20Immobilienmanagement%20im%20Bereich%E2%80%A6%20%28Immobilienverordnung%20ETH-Bereich%29.md) | Verordnung vom 18. März 1999 über das Immobilienmanagement im Bereich der Eidgenössischen Technischen Hochschulen (Immobilienverordnung ETH-Bereich) |  | 1999-01-01 | 1999-01-01 ([AS 1999 2161](https://fedlex.data.admin.ch/eli/oc/1999/337)) |
