@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [854.1](854.1%20Gesetz%20%C3%BCber%20das%20Fischereiregal%20%28Fischereigesetz%29.md) | Gesetz über das Fischereiregal | Fischereigesetz | 1927-06-13 | 1927-06-13 |
+| [854.111](854.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Dauer%20der%20Fischereipachten.md) | Regierungsratsbeschluss über die Dauer der Fischereipachten |  | 1993-07-01 | 1993-07-01 |
 | [854.332](854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-01 | 1937-01-01 |
 | [854.352](854.352%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Fischzuchtanstalt%20Weesen.md) | Grossratsbeschluss über den Neubau der Fischzuchtanstalt Weesen |  | 1993-06-17 | 1993-06-17 |
 | [854.371](854.371%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Schwebnetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee |  | 1961-12-08 | 1961-12-08 |
