@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [784.106](784.106%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich%20%28GFV%29.md) | Verordnung vom 6. Oktober 1997 über Gebühren im Fernmeldebereich (GFV) | GFV | 1998-01-01 | 2000-05-01 ([AS 2000 1097](https://fedlex.data.admin.ch/eli/oc/2000/172)) |
 | [784.106.11](784.106.11%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Geb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des Bundesamtes für Kommunikation vom 22. Dezember 1997 über Gebühren im Fernmeldebereich |  | 1998-01-01 | 2000-05-01 ([AS 2000 1099](https://fedlex.data.admin.ch/eli/oc/2000/173)) |
 | [784.106.12](784.106.12%20Verordnung%20des%20UVEK%20%C3%BCber%20Verwaltungsgeb%C3%BChren%20im%20Fernmeldebereich.md) | Verordnung des UVEK vom 22. Dezember 1997 über Verwaltungsgebühren im Fernmeldebereich |  | 1998-01-01 | 2000-01-01 ([AS 2000 1100](https://fedlex.data.admin.ch/eli/oc/2000/174)) |
+| [784.11](784.11%20Bundesgesetz%20%C3%BCber%20die%20Organisation%20der%20Telekommunikationsunternehmung%20des%20Bundes%E2%80%A6.md) | Bundesgesetz vom 30. April 1997 über die Organisation der Telekommunikationsunternehmung des Bundes (Telekommunikationsunternehmungsgesetz, TUG) | TUG | 1998-01-01 | 2001-01-01 ([AS 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
