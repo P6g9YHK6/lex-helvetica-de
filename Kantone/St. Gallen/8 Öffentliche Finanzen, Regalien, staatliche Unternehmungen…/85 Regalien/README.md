@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [852](852%20Bergbau/) | Bergbau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="852%20Bergbau/852.5%20Grossratsbeschluss%20%C3%BCber%20den%20Abschluss%20eines%20Konkordates%20betreffend%20die%20Sch%C3%BCrfung%20und%20Ausbeutung%E2%80%A6.md">852.5</a> Grossratsbeschluss über den Abschluss eines Konkordates betreffend die Schürfung und Ausbeutung von Erdöl</details> |
+| [852](852%20Bergbau/) | Bergbau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="852%20Bergbau/852.5%20Grossratsbeschluss%20%C3%BCber%20den%20Abschluss%20eines%20Konkordates%20betreffend%20die%20Sch%C3%BCrfung%20und%20Ausbeutung%E2%80%A6.md">852.5</a> Grossratsbeschluss über den Abschluss eines Konkordates betreffend die Schürfung und Ausbeutung von Erdöl<br>📄 <a href="852%20Bergbau/852.51%20Konkordat%20%C3%BCber%20die%20Sch%C3%BCrfung%20und%20Ausbeutung%20von%20Erd%C3%B6l.md">852.51</a> Konkordat über die Schürfung und Ausbeutung von Erdöl</details> |
 | [854](854%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Fischerei/854.1%20Gesetz%20%C3%BCber%20das%20Fischereiregal%20%28Fischereigesetz%29.md">854.1</a> Gesetz über das Fischereiregal<br>📄 <a href="854%20Fischerei/854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md">854.332</a> Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein</details> |
