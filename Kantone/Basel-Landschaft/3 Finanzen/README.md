@@ -1,0 +1,11 @@
+# 📂 BL 3: Finanzen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [38](38%20Regalien%2C%20Konzessionen/) | Regalien, Konzessionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="38%20Regalien%2C%20Konzessionen/386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck.md">386.1</a> Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck</details> |
