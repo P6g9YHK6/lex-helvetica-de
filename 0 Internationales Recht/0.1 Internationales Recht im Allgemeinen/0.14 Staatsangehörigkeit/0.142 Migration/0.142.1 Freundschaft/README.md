@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Bereiche
 
@@ -80,6 +80,7 @@
 | [0.142.115.162](0.142.115.162%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Litauen%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281995%29.md) | Abkommen vom 4. Oktober 1995 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-11-03 | 1995-11-03 ([AS 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
 | [0.142.115.187](0.142.115.187%20Vereinbarung%20mit%20Luxemburg%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 20. Oktober 1948 zwischen der Schweiz und Luxemburg über den Austausch von Stagiaires |  | 1948-10-20 | 1948-10-20 ([AS 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20Notenaustausch-20.%20Januar%201994%20mit%20Mexiko%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281994%29.md) | Notenaustausch vom 16. Dezember 1993/20. Januar 1994 zwischen der Schweiz und Mexiko über die gegenseitige  Aufhebung der Visumpflicht für die Inhaber von Diplomaten-, Dienst- und offiziellen Pässen |  | 1994-02-01 | 1994-02-01 ([AS 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
+| [0.142.115.677](0.142.115.677%20Abkommen%20mit%20der%20Regierung%20S.D.%20dem%20F%C3%BCrsten%20von%20Monaco%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281996%29.md) | Abkommen vom 25. März 1996 zwischen dem Schweizerischen Bundesrat und der Regierung S.D. dem Fürsten von Monaco über den Austausch von Stagiaires |  | 1996-03-25 | 1996-03-25 ([AS 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.772](0.142.115.772%20Notenaustausch%20mit%20Namibia%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281995%29.md) | Notenaustausch vom 31. August/18. September 1995 zwischen der Schweiz und Namibia über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-10-18 | 1995-10-18 ([AS 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
