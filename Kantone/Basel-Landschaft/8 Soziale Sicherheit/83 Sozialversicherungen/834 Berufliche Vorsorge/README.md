@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [834.21](834.21%20Verordnung%20%C3%BCber%20die%20Risikoversicherung.md) | Verordnung über die Risikoversicherung |  | 1990-01-01 | 1990-01-01 |
 | [834.22](834.22%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Beamtenversicherungskasse%20bei%20unbezahltem%20Urlaub.md) | Verordnung über Beiträge an die Beamtenversicherungskasse bei unbezahltem Urlaub |  | 1990-01-01 | 1990-01-01 |
 | [834.27](834.27%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20fremde%20Vorsorgeeinrichtungen%20der%20Beamten%20und%20Angestellten.md) | Verordnung über Beiträge an fremde Vorsorgeeinrichtungen der Beamten und Angestellten |  | 1990-01-01 | 1990-01-01 |
+| [834.3](834.3%20Dekret%20%C3%BCber%20das%20Ruhegehalt%20der%20Mitglieder%20des%20Regierungsrates.md) | Dekret über das Ruhegehalt der Mitglieder des Regierungsrates |  | 1990-01-01 | 1990-01-01 ([BL 2014.112](https://bl.clex.ch/api/de/change_documents/file_dictionaries/119/pdf_file)) |
 | [834.4](834.4%20Landratsbeschluss%20betreffend%20Errichtung%20einer%20Sparkasse%20f%C3%BCr%20das%20Aushilfspersonal%E2%80%A6.md) | Landratsbeschluss betreffend Errichtung einer Sparkasse für das Aushilfspersonal der Staatsverwaltung |  | 1943-12-16 | 1943-12-16 |
 | [834.41](834.41%20Reglement%20%C3%BCber%20die%20Sparkasse%20des%20Aushilfspersonals%20der%20Staatsverwaltung.md) | Reglement über die Sparkasse des Aushilfspersonals der Staatsverwaltung |  | 1963-08-01 | 1963-08-01 |
