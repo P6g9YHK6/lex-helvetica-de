@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (1)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (2)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (1)<br>📂 <a href="94%20Handel/941%20Werbung/">941</a> Werbung (1)<br>📂 <a href="94%20Handel/947%20Handel%20mit%20besonderen%20Waren/">947</a> Handel mit besonderen Waren (2)</details> |
-| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (1)</details> |
+| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (2)</details> |
 | [96](96%20Kreditinstitute/) | Kreditinstitute | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Kreditinstitute/961%20Kantonalbank/">961</a> Kantonalbank (1)</details> |
