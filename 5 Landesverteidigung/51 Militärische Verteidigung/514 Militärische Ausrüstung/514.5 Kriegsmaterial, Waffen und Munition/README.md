@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [514.544.1](514.544.1%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfung%20f%C3%BCr%20die%20Waffenhandelsbewilligung.md) | Reglement vom 21. September 1998 über die Prüfung für die Waffenhandelsbewilligung |  | 1999-01-01 | 1999-01-01 ([AS 1998 2618](https://fedlex.data.admin.ch/eli/oc/1998/2618_2618_2618)) |
+| [514.544.2](514.544.2%20Verordnung%20%C3%BCber%20die%20Mindestanforderungen%20f%C3%BCr%20Gesch%C3%A4ftsr%C3%A4ume%20von%20Waffenhandlungen.md) | Verordnung vom 21. September 1998 über die Mindestanforderungen für Geschäftsräume von Waffenhandlungen |  | 1999-01-01 | 1999-01-01 ([AS 1998 2620](https://fedlex.data.admin.ch/eli/oc/1998/2620_2620_2620)) |
