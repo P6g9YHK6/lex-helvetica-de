@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [411.0.1](411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md) | Gesetz über die obligatorische Schule | Schulgesetz, SchG | 1986-08-01 | 1998-07-01 |
 | [411.0.11](411.0.11%20Reglement%20zum%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28SchR%29.md) | Reglement zum Gesetz über die obligatorische Schule | SchR | 1987-08-01 | 1998-07-01 |
-| [411.0.71](411.0.71%20Beschluss%20%C3%BCber%20die%20Verkehrserziehung%20in%20der%20Schule.md) | Beschluss über die Verkehrserziehung in der Schule |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1993 f 395 / d 399](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10323/pdf_file)) |
+| [411.0.71](411.0.71%20Beschluss%20%C3%BCber%20die%20Verkehrserziehung%20in%20der%20Schule.md) | Beschluss über die Verkehrserziehung in der Schule |  | 1996-07-01 | 1998-07-01 |
