@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [731.120](731.120%20Vertrag%20zwischen%20den%20Kantonen%20Aargau%2C%20Glarus%2C%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Thurgau%2C%20Schaffhausen%2C%20Schwyz%20%E2%80%A6.md) | Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz , Appenzell A.-Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG |  | 1914-07-12 | 1914-07-12 |
 | [731.130](731.130%20Beschluss%20betreffend%20die%20Genehmigung%20des%20Vertrages%20%C3%BCber%20Gr%C3%BCndung%20der%20Gesellschaft%E2%80%A6.md) | Beschluss betreffend die Genehmigung des Vertrages über Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG und des Vertrages über den Ankauf der Kraftwerke Beznau-Löntsch |  | 1914-07-12 | 1914-07-12 |
 | [731.210](731.210%20Vereinbarung%20zwischen%20der%20grossherzoglich%20badischen%20Regierung%2C%20vertreten%20durch%20das%20grossherzogliche%E2%80%A6.md) | Vereinbarung zwischen der grossherzoglich badischen Regierung, vertreten durch das grossherzogliche Ministerium des Innern, einerseits, und dem Kanton Schaffhausen, vertreten durch den Regierungsrat, anderseits, die Erstellung und den Betrieb von elektrischen Starkstromleitungen betreffend |  | 1909-06-04 | 1909-06-04 |
+| [734.001](734.001%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Bundesgesetz%20%C3%BCber%20die%20elektrischen%20Schwach%E2%80%A6.md) | Beschluss des Regierungsrates betreffend das Bundesgesetz vom 24. Juni 1902 über die elektrischen Schwach- und Starkstromanlagen |  | 2000-01-01 | 2000-01-01 |
