@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.142.114.541](0.142.114.541%20Niederlassungs-%20und%20Konsularvertrag%20vom%2022/) | Niederlassungs- und Konsularvertrag vom 22. Juli 1868 zwischen der Schweiz und Italien (mit Erkl.) | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.142.114.541%20Niederlassungs-%20und%20Konsularvertrag%20vom%2022/0.142.114.541.2%20Erkl%C3%A4rung%20mit%20Italien%20betreffend%20Verl%C3%A4ngerung%20der%20Dauer%20der%20zwischen%20beiden%20L%C3%A4ndern%20am%2022.%20Juli%E2%80%A6%20%281879%29.md">0.142.114.541.2</a> Erklärung vom 28. Januar 1879 zwischen der Schweiz und Italien betreffend Verlängerung der Dauer der zwischen beiden Ländern am 22. Juli 1868 abgeschlossenen Literarkonvention und des Niederlassungs- und Konsularvertrages</details> |
+| [0.142.114.541](0.142.114.541%20Niederlassungs-%20und%20Konsularvertrag%20vom%2022/) | Niederlassungs- und Konsularvertrag vom 22. Juli 1868 zwischen der Schweiz und Italien (mit Erkl.) | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.142.114.541%20Niederlassungs-%20und%20Konsularvertrag%20vom%2022/0.142.114.541.2%20Erkl%C3%A4rung%20mit%20Italien%20betreffend%20Verl%C3%A4ngerung%20der%20Dauer%20der%20zwischen%20beiden%20L%C3%A4ndern%20am%2022.%20Juli%E2%80%A6%20%281879%29.md">0.142.114.541.2</a> Erklärung vom 28. Januar 1879 zwischen der Schweiz und Italien betreffend Verlängerung der Dauer der zwischen beiden Ländern am 22. Juli 1868 abgeschlossenen Literarkonvention und des Niederlassungs- und Konsularvertrages<br>📄 <a href="0.142.114.541%20Niederlassungs-%20und%20Konsularvertrag%20vom%2022/0.142.114.541.4%20Erkl%C3%A4rung%20mit%20Italien%20betreffend%20die%20gegenseitige%20Wiederaufnahme%20der%20B%C3%BCrger%20und%20Angeh%C3%B6rigen%E2%80%A6%20%281890%29.md">0.142.114.541.4</a> Erklärung vom 2./11. Mai 1890 zwischen der Schweiz und Italien betreffend die gegenseitige Wiederaufnahme der Bürger und Angehörigen eines jeden der Vertragsstaaten im Falle ihrer Ausweisung aus dem Gebiete des andern Teiles</details> |
 
 ## Erlasse
 
