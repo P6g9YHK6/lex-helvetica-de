@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.353.917.21](0.353.917.21%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-belgischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281938%29.md) | Notenaustausch vom 13./14. Mai 1938 über die Ausdehnung des schweizerisch-belgischen Auslieferungsvertrages auf den belgischen Kongo und die Territorien von Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([AS 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
 | [0.353.932.3](0.353.932.3%20%C3%9Cbereinkunft%20mit%20Salvador%20betreffend%20die%20gegenseitige%20Auslieferung%20von%20Verbrechern%20%281883%29.md) | Übereinkunft vom 30. Oktober 1883 zwischen der Schweiz und Salvador betreffend die gegenseitige Auslieferung von Verbrechern |  | 1885-07-01 | 1885-07-01 ([AS 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
 | [0.353.932.7](0.353.932.7%20Provisorisches%20%C3%9Cbereinkommen%20mit%20der%20Republik%20Ecuador%20%C3%BCber%20die%20gegenseitige%20Auslieferung%E2%80%A6%20%281888%29.md) | Provisorisches Übereinkommen vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador über die gegenseitige Auslieferung von Verbrechern und den Vollzug von Requisitorien |  | 1889-10-21 | 1889-10-21 ([AS 11 219](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
 | [0.353.936.72](0.353.936.72%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281909%29.md) | Notenaustausch vom 17./23. August 1909 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Schutzgebiete in Afrika |  | 1909-08-23 | 1909-08-23 ([AS 12 126](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
