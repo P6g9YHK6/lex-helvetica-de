@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,7 @@
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Beh%C3%B6rden/">17</a> Behörden (3)</details> |
 | [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (4)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (1)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (5)</details> |
+| [6](6%20Finanzen%20und%20Steuern/) | Finanzen und Steuern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20und%20Steuern/67%20Steuerabkommen/">67</a> Steuerabkommen (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/) | Öffentliche Werke, Energie, Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/71%20Enteignung/">71</a> Enteignung (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/74%20Verkehr/">74</a> Verkehr (4)</details> |
 | [8](8%20Gesundheit%2C%20Soziale%20Sicherheit/) | Gesundheit, Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (2)<br>📂 <a href="9%20Wirtschaft/92%20Forstwesen/">92</a> Forstwesen (1)<br>📂 <a href="9%20Wirtschaft/93%20Gewerbe/">93</a> Gewerbe (2)</details> |
