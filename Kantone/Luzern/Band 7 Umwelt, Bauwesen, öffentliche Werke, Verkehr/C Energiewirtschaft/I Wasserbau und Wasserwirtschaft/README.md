@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [762](762%20Dekret%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Kosten%20der%20Korrektion%20der%20Luthern%20und%20der%20Wigger%20mit%20ihren%E2%80%A6.md) | Dekret über einen Staatsbeitrag an die Kosten der Korrektion der Luthern und der Wigger mit ihren Zuflüssen |  | 1974-09-22 | 1974-09-22 |
 | [764](764%20Reglement%20f%C3%BCr%20die%20Regulierung%20des%20Vierwaldst%C3%A4ttersees%20an%20der%20Reusswehranlage%20in%20Luzern%20%28Wehrreglement%29.md) | Reglement für die Regulierung des Vierwaldstättersees an der Reusswehranlage in Luzern | Wehrreglement | 1867-11-22 | 1867-11-22 |
