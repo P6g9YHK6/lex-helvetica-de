@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [651.113](651.113%20Reglement%20%C3%BCber%20die%20Nachpr%C3%BCfung%20der%20Motorfahrr%C3%A4der.md) | Reglement über die Nachprüfung der Motorfahrräder |  | 1983-04-18 | 1983-04-18 |
 | [651.114](651.114%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md) | Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege |  | 1972-02-07 | 1972-02-07 |
 | [651.11_Anhang_1](651.11_Anhang_1%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%E2%80%A6%20%28Anhang%201%20-%20Tarif%20der%20Verkehrssteuer%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Anhang 1: Tarif der Verkehrssteuer) |  | 1997-01-01 | 1997-01-01 |
+| [651.11_Anhang_2](651.11_Anhang_2%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Anhang%202%20-%20Geb%C3%BChrentarif%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr (Anhang 2: Gebührentarif) |  | 2002-01-01 | 2002-01-01 |
