@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [RiE 332.350](RiE%20332.350%20Beschluss%20des%20Weiteren%20Gemeinderates%20betreffend%20Genehmigung%20des%20Baurechts-%20und%20des%20Mietvertrages%E2%80%A6.md) | Beschluss des Weiteren Gemeinderates betreffend Genehmigung des Baurechts- und des Mietvertrages sowie des Bewirtschaftungsvertrages für die gesicherte Weiterführung des Gemeindespitals |  | 1979-03-14 | 1979-03-14 |
 | [RiE 390.880](RiE%20390.880%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20einerseits%20und%20der%20Einwohnergemeinde%20Riehen%20anderseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Riehen anderseits betreffend den Gottesacker Riehen |  | 1982-07-01 | 1982-07-01 |
+| [RiE 390.890](RiE%20390.890%20Reglement%20%C3%BCber%20die%20Bestattungen%20%28Bestattungsreglement%29.md) | Reglement über die Bestattungen. | Bestattungsreglement | 1997-05-18 | 1997-05-18 |
