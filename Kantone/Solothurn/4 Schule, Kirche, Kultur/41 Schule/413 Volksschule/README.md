@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [413.6](413.6%20Unterricht/) | Unterricht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.6%20Unterricht/413.613%20Bewilligung%20zur%20F%C3%BChrung%20progymnasialer%20Klassen%20in%20Balsthal%20und%20Grenchen.md">413.613</a> Bewilligung zur Führung progymnasialer Klassen in Balsthal und Grenchen</details> |
 | [413.8](413.8%20Einzelne%20Schulen/) | Einzelne Schulen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.8%20Einzelne%20Schulen/413.811%20Vertrag%20zwischen%20dem%20Staat%20Solothurn%20und%20der%20Einwohnergemeinde%20der%20Stadt%20Solothurn%E2%80%A6.md">413.811</a> Vertrag zwischen dem Staat Solothurn und der Einwohnergemeinde der Stadt Solothurn über die Übungsschulen der Lehrerbildungsanstalt<br>📄 <a href="413.8%20Einzelne%20Schulen/413.813.1%20Beschluss%20des%20Kleinen%20Rathes%20der%20Helvetischen%20Republik.md">413.813.1</a> Beschluss des Kleinen Rathes der Helvetischen Republik vom 16. Jenner 1802<br>📄 <a href="413.8%20Einzelne%20Schulen/413.813.2%20Klosterschule%20Nominis%20Jesu%3B%20Bewilligung%20zur%20F%C3%BChrung%20einer%20eigenen%20Schule.md">413.813.2</a> Klosterschule Nominis Jesu; Bewilligung zur Führung einer eigenen Schule</details> |
 
 ## Erlasse
