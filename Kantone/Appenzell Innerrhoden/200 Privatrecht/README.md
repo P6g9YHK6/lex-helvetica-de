@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [211](211%20Zivilgesetzbuch%20und%20Nebenerlasse/) | Zivilgesetzbuch und Nebenerlasse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="211%20Zivilgesetzbuch%20und%20Nebenerlasse/211.901%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md">211.901</a> Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen --&gt; 211.920<br>📄 <a href="211%20Zivilgesetzbuch%20und%20Nebenerlasse/211.920%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md">211.920</a> Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen</details> |
+| [280](280%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="280%20Schuldbetreibung%20und%20Konkurs/280.910%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md">280.910</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche</details> |
