@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.742.140.334.95](0.742.140.334.95%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Erstellung%20einer%20Eisenbahn%20von%20Besan%C3%A7on%20nach%20Locle%E2%80%A6%20%281881%29.md) | Übereinkunft vom 14. Juni 1881 zwischen der Schweiz und Frankreich betreffend die Erstellung einer Eisenbahn von Besançon nach Locle, über Morteau und den Col-des-Roches |  | 1882-06-12 | 1882-06-12 ([AS 6 541](https://fedlex.data.admin.ch/eli/oc/6/541_470_541)) |
 | [0.742.140.334.96](0.742.140.334.96%20Abkommen%20mit%20der%20Republik%20Frankreich%20betreffend%20die%20Elektrifikation%20gewisser%20Zufahrtslinien%E2%80%A6%20%281954%29.md) | Abkommen vom 11. Mai 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Frankreich betreffend die Elektrifikation gewisser Zufahrtslinien der französischen Bahnen nach der Schweiz |  | 1954-10-22 | 1954-10-22 ([AS 1954 1121](https://fedlex.data.admin.ch/eli/oc/1954/1121_1147_1043)) |
 | [0.742.140.345.41](0.742.140.345.41%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20eine%20elektrische%20Schmalspurbahn%20von%20Locarno%20nach%E2%80%A6%20%281918%29.md) | Übereinkommen vom 12. November 1918 zwischen der Schweiz und Italien betreffend eine elektrische Schmalspurbahn von Locarno nach Domodossola |  | 1924-05-03 | 1924-05-03 ([AS 40 277](https://fedlex.data.admin.ch/eli/oc/40/277_267_271)) |
+| [0.742.140.345.42](0.742.140.345.42%20Abkommen%20mit%20der%20Italienischen%20Republik%20betreffend%20die%20Finanzierung%20des%20Ausbaues%E2%80%A6%20%281955%29.md) | Abkommen vom 23. Juli 1955 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik betreffend die Finanzierung des Ausbaues und der Elektrifikation gewisser Zufahrtslinien der Italienischen Staatsbahnen nach der Schweiz |  | 1957-03-05 | 1957-03-05 ([AS 1957 193](https://fedlex.data.admin.ch/eli/oc/1957/193_197_207)) |
