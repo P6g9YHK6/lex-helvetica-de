@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [415.214](415.214%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20des%20Fachhochschulrates%20des%20Kantons%20Solothurn.md) | Verordnung über die Entschädigung des Fachhochschulrates des Kantons Solothurn |  | 1998-05-01 | 1998-05-01 |
 | [415.216](415.216%20Reglement%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome.md) | Reglement über die Anerkennung kantonaler Fachhochschuldiplome |  | 1999-08-01 | 1999-08-01 |
 | [415.217](415.217%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 1999-08-01 |
+| [415.218](415.218%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
