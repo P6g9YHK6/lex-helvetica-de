@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [231.13](231.13%20Vereinbarung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Aargau%20und%20Z%C3%BCrich%20betreffend%20Zivilstandsdienst%E2%80%A6.md) | Vereinbarung zwischen den Regierungsräten der Kantone Aargau und Zürich betreffend Zivilstandsdienst der Gemeinde Bergdietikon |  | 2004-09-01 | 2004-09-01 |
 | [231.2](231.2%20Gesetz%20%C3%BCber%20die%20Registrierung%20gleichgeschlechtlicher%20Paare.md) | Gesetz über die Registrierung gleichgeschlechtlicher Paare |  | 2003-07-01 | 2003-07-01 |
