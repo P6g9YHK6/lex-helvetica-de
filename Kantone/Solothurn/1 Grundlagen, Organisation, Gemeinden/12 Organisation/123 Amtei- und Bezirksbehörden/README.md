@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [123.2](123.2%20Amtschreibereien/) | Amtschreibereien | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="123.2%20Amtschreibereien/123.215%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Bereinigung%20des%20Verlaufes%E2%80%A6.md">123.215</a> Übereinkunft zwischen den Kantonen Bern und Solothurn über die Bereinigung des Verlaufes der Kantonsgrenze<br>📄 <a href="123.2%20Amtschreibereien/123.215.1%20Vereinbarung%20%C3%BCber%20den%20Eintritt%20des%20Kantons%20Jura%20in%20die%20Rechte%20und%20Pflichten%20des%20Kantons%20Bern%20aus%E2%80%A6.md">123.215.1</a> Vereinbarung über den Eintritt des Kantons Jura in die Rechte und Pflichten des Kantons Bern aus dem bernischsolothurnischen Vertrag zur Bestimmung des gemeinsamen Grenzverlaufs</details> |
-| [123.4](123.4%20Bezirksweibel/) | Bezirksweibel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="123.4%20Bezirksweibel/123.422%20Weibelbezirke%20im%20Kanton%20Solothurn.md">123.422</a> Weibelbezirke im Kanton Solothurn</details> |
+| [123.4](123.4%20Bezirksweibel/) | Bezirksweibel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="123.4%20Bezirksweibel/123.41%20Gesetz%20%C3%BCber%20den%20Weibeldienst.md">123.41</a> Gesetz über den Weibeldienst<br>📄 <a href="123.4%20Bezirksweibel/123.422%20Weibelbezirke%20im%20Kanton%20Solothurn.md">123.422</a> Weibelbezirke im Kanton Solothurn</details> |
