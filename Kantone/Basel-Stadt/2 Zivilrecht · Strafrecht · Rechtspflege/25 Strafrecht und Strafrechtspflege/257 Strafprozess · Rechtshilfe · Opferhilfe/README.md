@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [257.100](257.100%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md) | Gesetz über die Einführung der Schweizerischen Strafprozessordnung | EG StPO | 2003-06-29 | 2003-06-29 |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Zusammensetzung%2C%20Organisation%20und%20Befugnisse%20der%20Staatsanwaltschaft.md) | Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft |  | 1998-01-01 | 1998-01-01 |
 | [257.130](257.130%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20gem%C3%A4ss%20%C2%A7%2076%20der%20Strafprozessordnung.md) | Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung |  | 1998-01-01 | 1998-01-01 |
 | [257.500](257.500%20Gesetz%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Schweizerischen%20Jugendstrafprozessordnung%20%28EG%20JStPO%29.md) | Gesetz über die Einführung der Schweizerischen Jugendstrafprozessordnung | EG JStPO | 1999-10-01 | 1999-10-01 |
