@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [411.71](411.71%20Vereinbarung%20%C3%BCber%20die%20Schul-%20und%20Steuerverh%C3%A4ltnisse%20in%20Grenzgebieten%20des%20Kantons%20St.%20Gallen%E2%80%A6.md) | Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St. Gallen zum Kanton Thurgau |  | 1987-09-01 | 1987-09-01 |
 | [411.75](411.75%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%281970%29.md) | Konkordat über die Schulkoordination |  | 1970-12-14 | - |
 | [411.75](411.75%20Vertrag%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20Neuordnung%E2%80%A6.md) | Vertrag zwischen den Kantonen Zürich und Thurgau betreffend die Neuordnung der Primarschulverhältnisse von Wilen bei Neunforn |  | 1970-12-14 | 1970-12-14 |
