@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [614.352.112](614.352.112%20Gegenrechtszusicherung%20an%20den%20Kanton%20Appenzell%20A.%20Rh.md) | Gegenrechtszusicherung an den Kanton Appenzell A. Rh. |  | 1969-01-01 | 1969-01-01 |
 | [614.352.113](614.352.113%20Gegenrechtszusicherung%20an%20den%20Kanton%20Wallis.md) | Gegenrechtszusicherung an den Kanton Wallis |  | 1978-01-01 | 1978-01-01 |
 | [614.352.114](614.352.114%20Gegenrechtszusicherung%20an%20den%20Kanton%20Jura.md) | Gegenrechtszusicherung an den Kanton Jura |  | 1978-12-28 | 1978-12-28 |
+| [614.352.115](614.352.115%20Erbschafts-%20und%20Schenkungssteuer%3B%20Gegenrechtsvereinbarung%20mit%20dem%20Kanton%20Thurgau.md) | Erbschafts- und Schenkungssteuer; Gegenrechtsvereinbarung mit dem Kanton Thurgau |  | 1989-07-01 | 1989-07-01 |
 | [614.352.21](614.352.21%20Gegenrechtszusicherung%20an%20Deutschland.md) | Gegenrechtszusicherung an Deutschland |  | 1928-11-26 | 1928-11-26 |
 | [614.352.22](614.352.22%20Gegenrechtszusicherung%20an%20Frankreich%20bez%C3%BCglich%20Erbschaftssteuer%20auf%20Vergabungen%20und%20Schenkungen%E2%80%A6.md) | Gegenrechtszusicherung an Frankreich bezüglich Erbschaftssteuer auf Vergabungen und Schenkungen von Todes wegen von Gemälden, Miniaturen usw. an öffentliche Museen |  | 1947-01-31 | 1947-01-31 |
 | [614.352.23](614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md) | Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz |  | 1903-06-19 | 1903-06-19 |
