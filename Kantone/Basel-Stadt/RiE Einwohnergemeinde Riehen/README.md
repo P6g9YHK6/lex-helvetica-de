@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [RiE 1](RiE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%201%20Grundlagen%20%C2%B7%20Organisation/RiE%2011%20Grundlagen/">RiE 11</a> Grundlagen (2)</details> |
+| [RiE 1](RiE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%201%20Grundlagen%20%C2%B7%20Organisation/RiE%2011%20Grundlagen/">RiE 11</a> Grundlagen (3)</details> |
 | [RiE 8](RiE%208%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%208%20Soziale%20Sicherheit/RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/">RiE 89</a> Sozialhilfe · Asyl (1)</details> |
