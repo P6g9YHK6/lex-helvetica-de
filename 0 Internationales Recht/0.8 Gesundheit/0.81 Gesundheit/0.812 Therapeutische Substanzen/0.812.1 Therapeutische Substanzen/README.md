@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [0.812.121.6](0.812.121.6%20Abkommen%20zur%20Unterdr%C3%BCckung%20des%20unerlaubten%20Verkehrs%E2%80%A6%20%28mit%20Zeichnungsprotokoll%20und%20Schlussakte%29.md) | Abkommen vom 26. Juni 1936 zur Unterdrückung des unerlaubten Verkehrs mit Betäubungsmitteln (mit Zeichnungsprotokoll und Schlussakte) |  | 1953-03-31 | 1983-04-01 ([AS 1953 185](https://fedlex.data.admin.ch/eli/oc/1953/185_185_189)) |
 | [0.812.121.925.4](0.812.121.925.4%20Vereinbarung%20mit%20China%20betreffend%20den%20Handel%20mit%20Bet%C3%A4ubungsmitteln%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281927%29.md) | Vereinbarung vom 12. April 1927 zwischen der Schweiz und China betreffend den Handel mit Betäubungsmitteln zwischen den beiden Ländern |  | 1927-04-12 | 1927-04-12 ([AS 43 355](https://fedlex.data.admin.ch/eli/oc/43/355_371_365)) |
 | [0.812.121.933.6](0.812.121.933.6%20Notenaustausch%20zwischen%20der%20schweizerischen%20und%20der%20amerikanischen%20Regierung%E2%80%A6%20%281929%29.md) | Notenaustausch vom 15./16. November 1929 zwischen der schweizerischen und der amerikanischen Regierung über den unmittelbaren Austausch von Nachrichten und Beweismaterial zwischen den für die Durchführung der Betäubungsmittelgesetzgebung zuständigen schweizerischen und amerikanischen Behörden |  | 1929-11-16 | 1929-11-16 ([AS 46 64](https://fedlex.data.admin.ch/eli/oc/46/64_64_68)) |
+| [0.812.161.1](0.812.161.1%20Zusatzprotokoll%20zu%20dem%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Austausch%20therapeutischer%20Substanzen%E2%80%A6%20%281982%29.md) | Zusatzprotokoll vom 29. September 1982 zu dem Europäischen Übereinkommen über den Austausch therapeutischer Substanzen menschlichen Ursprungs |  | 1985-01-01 | 1985-01-01 ([AS 1985 1041](https://fedlex.data.admin.ch/eli/oc/1985/1041_1041_1041)) |
