@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/731.210%20Vereinbarung%20zwischen%20der%20grossherzoglich%20badischen%20Regierung%2C%20vertreten%20durch%20das%20grossherzogliche%E2%80%A6.md">731.210</a> Vereinbarung zwischen der grossherzoglich badischen Regierung, vertreten durch das grossherzogliche Ministerium des Innern, einerseits, und dem Kanton Schaffhausen, vertreten durch den Regierungsrat, anderseits, die Erstellung und den Betrieb von elektrischen Starkstromleitungen betreffend</details> |
+| [73](73%20Energie/) | Energie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="73%20Energie/731.120%20Vertrag%20zwischen%20den%20Kantonen%20Aargau%2C%20Glarus%2C%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Thurgau%2C%20Schaffhausen%2C%20Schwyz%20%5B1%5D%E2%80%A6.md">731.120</a> Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz [1] , Appenzell A.-Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke AG<br>📄 <a href="73%20Energie/731.210%20Vereinbarung%20zwischen%20der%20grossherzoglich%20badischen%20Regierung%2C%20vertreten%20durch%20das%20grossherzogliche%E2%80%A6.md">731.210</a> Vereinbarung zwischen der grossherzoglich badischen Regierung, vertreten durch das grossherzogliche Ministerium des Innern, einerseits, und dem Kanton Schaffhausen, vertreten durch den Regierungsrat, anderseits, die Erstellung und den Betrieb von elektrischen Starkstromleitungen betreffend</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="74%20Verkehr/747.301%20%C3%9Cbereinkunft%20betreffend%20die%20Verbaakung%20der%20Wasserstrassen%20von%20Konstanz%20bis%20Schaffhausen.md">747.301</a> Übereinkunft betreffend die Verbaakung der Wasserstrassen von Konstanz bis Schaffhausen</details> |
