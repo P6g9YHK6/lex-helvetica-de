@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [520](520%20Zentralschweizer%20Fachhochschul-Vereinbarung%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Vereinbarung | FHZ-Konkordat | 2001-01-01 | 2001-01-01 ([LU 2000-74](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1725/pdf_file)) |
-| [522](522%20Studienordnung%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz.md) | Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz |  | 2001-10-01 | 2001-10-01 |
+| [522](522%20Studienordnung%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz.md) | Studienordnung für die Weiterbildung an der Hochschule Luzern, FH Zentralschweiz |  | 2001-10-01 | 2003-07-01 |
 | [520a](520a%20Zentralschweizer%20Fachhochschul-Verordnung%20%28ZFHVo%29.md) | Zentralschweizer Fachhochschul-Verordnung | ZFHVo | 2001-01-01 | 2001-01-01 ([LU 2000-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1726/pdf_file)) |
 | [520b](520b%20Statut%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28FHZ-Statut%29.md) | Statut der Hochschule Luzern, FH Zentralschweiz | FHZ-Statut | 2001-01-01 | 2001-01-01 ([LU 2001-19](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1580/pdf_file)) |
 | [520c](520c%20Personalverordnung%20der%20Hochschule%20Luzern%2C%20FH%20Zentralschweiz%20%28PVo-HSLU%29.md) | Personalverordnung der Hochschule Luzern, FH Zentralschweiz | PVo-HSLU | 2002-05-01 | 2002-05-01 ([LU 2002-28](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1475/pdf_file)) |
