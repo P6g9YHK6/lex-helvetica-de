@@ -1,0 +1,11 @@
+# 📂 BS 83: Sozialversicherung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [831](831%20Ausgleichskassen/) | Ausgleichskassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Ausgleichskassen/831.300%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Sondergeb%C3%BChren%20durch%20die%20Kantonale%20Ausgleichskasse-AHV.md">831.300</a> Verordnung über die Erhebung von Sondergebühren durch die Kantonale Ausgleichskasse/AHV</details> |
