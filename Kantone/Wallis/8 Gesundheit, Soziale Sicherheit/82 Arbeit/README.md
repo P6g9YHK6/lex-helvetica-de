@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [822.101](822.101%20Beschluss%20betreffend%20Organisation%20der%20Arbeit%20und%20den%20Arbeitnehmerschutz%20auf%20grossen%20Baupl%C3%A4tzen.md) | Beschluss betreffend Organisation der Arbeit und den Arbeitnehmerschutz auf grossen Bauplätzen |  | 1973-07-25 | 1973-07-25 |
 | [822.102](822.102%20Beschluss%20betreffend%20Unterkunft%20der%20Arbeitnehmer.md) | Beschluss betreffend Unterkunft der Arbeitnehmer |  | 1969-01-01 | 1969-01-01 |
+| [822.103](822.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20des%20Arbeitsgerichtes%20und%20der%20Kantonalen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung |  | 1997-01-01 | 1997-01-01 |
 | [822.2](822.2%20Gesetz%20%C3%BCber%20die%20Ruhe%20an%20Sonn-%20und%20Feiertagen.md) | Gesetz über die Ruhe an Sonn- und Feiertagen |  | 1996-05-01 | 1996-05-01 |
 | [822.200](822.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetze%20%C3%BCber%20die%20Sonn-%20und%20Feiertagsruhe.md) | Ausführungsreglement zum Gesetze über die Sonn- und Feiertagsruhe |  | 1966-12-02 | 1966-12-02 |
 | [822.3](822.3%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Heimarbeit.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über die Heimarbeit |  | 1996-05-01 | 1996-05-01 |
