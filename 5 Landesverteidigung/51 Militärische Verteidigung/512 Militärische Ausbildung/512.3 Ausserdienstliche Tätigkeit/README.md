@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [512.30](512.30%20Verordnung%20%C3%BCber%20die%20ausserdienstliche%20Ausbildung%20in%20den%20milit%C3%A4rischen%20Gesellschaften%E2%80%A6%20%28VAAV%29.md) | Verordnung vom 7. Dezember 1998 über die ausserdienstliche Ausbildung in den militärischen Gesellschaften und Dachverbänden (VAAV) | VAAV | 1999-01-01 | 1999-01-01 ([AS 1999 1323](https://fedlex.data.admin.ch/eli/oc/1999/182)) |
 | [512.38](512.38%20Verordnung%20%C3%BCber%20die%20ausserdienstliche%20T%C3%A4tigkeit%20der%20Truppe%20%28VATT%29.md) | Verordnung vom 28. Februar 1996 über die ausserdienstliche Tätigkeit der Truppe (VATT) | VATT | 1996-03-15 | 1999-01-01 ([AS 1999 1295](https://fedlex.data.admin.ch/eli/oc/1999/174)) |
