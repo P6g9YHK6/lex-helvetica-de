@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/142%20Migration/">142</a> Migration (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
 | [15](15%20Grundrechte/) | Grundrechte | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Grundrechte/151%20Rechtsgleichheit/">151</a> Rechtsgleichheit (2)<br>📂 <a href="15%20Grundrechte/152%20Meinungs-%20und%20Informationsfreiheit/">152</a> Meinungs- und Informationsfreiheit (3)</details> |
 | [17](17%20Bundesbeh%C3%B6rden/) | Bundesbehörden | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Bundesbeh%C3%B6rden/172%20Bundesrat%20und%20Bundesverwaltung/">172</a> Bundesrat und Bundesverwaltung (18)<br>📂 <a href="17%20Bundesbeh%C3%B6rden/173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/">173</a> Eidgenössische richterliche Behörden (3)</details> |
+| [19](19%20Ausw%C3%A4rtige%20Angelegenheiten/) | Auswärtige Angelegenheiten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Ausw%C3%A4rtige%20Angelegenheiten/191%20Diplomatische%20und%20konsularische%20Beziehungen/">191</a> Diplomatische und konsularische Beziehungen (1)</details> |
