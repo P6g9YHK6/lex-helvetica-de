@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [446.110](446.110%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20Theologie%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für das Bachelorstudium Theologie an der Theologischen Fakultät der Universität Basel |  | 2004-05-27 | 2004-05-27 |
+| [446.120](446.120%20Ordnung%20f%C3%BCr%20das%20Masterstudium%20Theologie%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung für das Masterstudium Theologie an der Theologischen Fakultät der Universität Basel |  | 2004-05-27 | 2004-05-27 |
 | [446.140](446.140%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel%20f%C3%BCr%20ein%20sechssemestriges%E2%80%A6%20%28Peritia%20theologiae%29.md) | Ordnung der Theologischen Fakultät der Universität Basel für ein sechssemestriges Zertifikatsstudium der Theologie (Peritia theologiae) |  | 1995-10-01 | 1995-10-01 |
 | [446.160](446.160%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20Basel%20%C3%BCber%20die%20Erwerbung%20des%20Doktorgrades.md) | Ordnung der Theologischen Fakultät Basel über die Erwerbung des Doktorgrades |  | 1995-01-01 | 1995-01-01 |
 | [446.170](446.170%20Ordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung über die Habilitation an der Theologischen Fakultät der Universität Basel |  | 1943-10-01 | 1943-10-01 |
@@ -15,6 +17,7 @@
 | [446.315](446.315%20Studien-%20und%20Pr%C3%BCfungsordnung%20im%20Fach%20Pflegewissenschaft%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung im Fach Pflegewissenschaft an der Medizinischen Fakultät der Universität Basel |  | 2000-10-01 | 2000-10-01 |
 | [446.320](446.320%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20Studium%20der%20Medizin%20an%20der%20Universit%C3%A4t%20Basel.md) | Verordnung über die Zulassungsbeschränkung zum Studium der Medizin an der Universität Basel |  | 2001-01-14 | 2001-01-14 |
 | [446.325](446.325%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20Studium%20der%20Pflegewissenschaft%20an%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung zum Studium der Pflegewissenschaft an der Universität Basel |  | 2001-10-28 | 2001-10-28 |
+| [446.328](446.328%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20Bachelorstudium%20in%20Sport%20und%20Sportwissenschaften%E2%80%A6.md) | Verordnung über die Zulassungsbeschränkung zum Bachelorstudium in Sport und Sportwissenschaften an der Medizinischen Fakultät der Universität Basel |  | 2004-05-27 | 2004-05-27 |
 | [446.330](446.330%20Ordnung%20f%C3%BCr%20die%20Ausbildung%20und%20Diplomierung%20akademisch-technischer%20Assistenten%20und%20Assistentinnen%20%28ATA%29.md) | Ordnung für die Ausbildung und Diplomierung akademisch-technischer Assistenten und Assistentinnen (ATA) |  | 1991-01-17 | 1991-01-17 |
 | [446.370](446.370%20Ordnung%20f%C3%BCr%20das%20Bachelorstudium%20in%20Exercise%20and%20Sports%20Sciences%20%28Sport%20und%20Sportwissenschaften%29%E2%80%A6.md) | Ordnung für das Bachelorstudium in Exercise and Sports Sciences (Sport und Sportwissenschaften) an der Medizinischen Fakultät der Universität Basel |  | 2003-06-15 | 2003-06-15 |
 | [446.420](446.420%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Aargau über die Zusammenarbeit zwischen der Medizinischen Fakultät der Universität Basel und den an der Ausbildung von Medizinstudenten beteiligten Spitälern im Kanton Aargau |  | 1985-06-11 | 1985-06-11 |
