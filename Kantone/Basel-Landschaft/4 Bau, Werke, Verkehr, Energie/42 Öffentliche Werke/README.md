@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [421.16](421.16%20Verordnung%20%C3%BCber%20Entw%C3%A4sserungs-%20und%20Abwasseranlagen%20des%20Rheinhafens%20Au%2C%20Muttenz.md) | Verordnung über Entwässerungs- und Abwasseranlagen des Rheinhafens Au, Muttenz |  | 2003-01-15 | 2003-01-22 |
 | [421.2](421.2%20Landratsbeschluss%20betreffend%20die%20Verwaltung%20der%20basellandschaftlichen%20Rheinhafenanlagen.md) | Landratsbeschluss betreffend die Verwaltung der basellandschaftlichen Rheinhafenanlagen |  | 1971-07-01 | 1971-07-01 |
 | [421.21](421.21%20Regierungsratsbeschluss%20%C3%BCber%20das%20Verfahren%20beim%20Ausgleich%20von%20Mehrkosten%20der%20Schiffahrt%20nach%E2%80%A6.md) | Regierungsratsbeschluss über das Verfahren beim Ausgleich von Mehrkosten der Schiffahrt nach den basellandschaftlichen Rheinhäfen |  | 1965-11-23 | 1965-11-23 |
+| [425.11](425.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Baubewilligungen.md) | Verordnung über die Gebühren für Baubewilligungen |  | 2004-10-01 | 2004-10-01 |
 | [427.11](427.11%20Verordnung%20%C3%BCber%20Bewilligungsgeb%C3%BChren%20f%C3%BCr%20Abfallanlagen.md) | Verordnung über Bewilligungsgebühren für Abfallanlagen |  | 1997-01-01 | 1997-01-01 |
