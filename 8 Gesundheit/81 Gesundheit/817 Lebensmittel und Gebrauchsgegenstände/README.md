@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [817.021.22](817.021.22%20Verordnung%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung vom 26. Juni 1995 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 1995-07-01 | 1998-02-15 ([AS 1998 530](https://fedlex.data.admin.ch/eli/oc/1998/530_530_530)) |
 | [817.021.23](817.021.23%20Verordnung%20%C3%BCber%20Fremd-%20und%20Inhaltsstoffe%20in%20Lebensmitteln%20%28Fremd-%20und%20Inhaltsstoffverordnung%2C%20FIV%29.md) | Verordnung über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) | FIV | 1995-07-01 | 2000-03-01 ([AS 2000 352](https://fedlex.data.admin.ch/eli/oc/2000/70)) |
+| [817.021.24](817.021.24%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Tierarzneimitteln%20bei%20Tieren%2C%20die%20der%20Lebensmittelgewinnung%E2%80%A6.md) | Verordnung vom 22. Dezember 2000 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen |  | 2001-01-15 | 2001-01-15 ([AS 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
 | [817.042.1](817.042.1%20Verordnung%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2000-03-01 ([AS 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
 | [817.051](817.051%20Verordnung%20%C3%BCber%20die%20hygienischen%20und%20mikrobiologischen%20Anforderungen%E2%80%A6%20%28Hygieneverordnung%2C%20HyV%29.md) | Verordnung über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV) | HyV | 1995-07-01 | 2000-07-01 ([AS 2000 1764](https://fedlex.data.admin.ch/eli/oc/2000/267)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
