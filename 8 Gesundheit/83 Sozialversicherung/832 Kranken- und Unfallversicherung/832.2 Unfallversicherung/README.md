@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.20](832.20%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) | UVG | 1984-01-01 | 2004-01-01 ([AS 2003 3837](https://fedlex.data.admin.ch/eli/oc/2003/560)) |
+| [832.20](832.20%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) | UVG | 1984-01-01 | 2004-02-01 ([AS 2004 297](https://fedlex.data.admin.ch/eli/oc/2004/13)) |
 | [832.202](832.202%20Verordnung%20%C3%BCber%20die%20Unfallversicherung%20%28UVV%29.md) | Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV) | UVV | 1984-01-01 | 2004-01-01 ([AS 2003 3255](https://fedlex.data.admin.ch/eli/oc/2003/446)) |
 | [832.205.12](832.205.12%20Verordnung%20%C3%BCber%20die%20Abgabe%20von%20Hilfsmitteln%20durch%20die%20Unfallversicherung%20%28HVUV%29.md) | Verordnung vom 18. Oktober 1984 über die Abgabe von Hilfsmitteln durch die Unfallversicherung (HVUV) | HVUV | 1984-01-01 | 1984-01-01 ([AS 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.205.27](832.205.27%20Verordnung%2003%20%C3%BCber%20Teuerungszulagen%20an%20Rentner%20der%20obligatorischen%20Unfallversicherung.md) | Verordnung 03 vom 6. November 2002 über Teuerungszulagen an Rentner der obligatorischen Unfallversicherung |  | 2003-01-01 | 2003-01-01 ([AS 2002 3919](https://fedlex.data.admin.ch/eli/oc/2002/608)) |
