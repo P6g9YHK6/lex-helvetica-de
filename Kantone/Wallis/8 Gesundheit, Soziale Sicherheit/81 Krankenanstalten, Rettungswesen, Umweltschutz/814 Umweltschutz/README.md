@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [814.202](814.202%20Beschluss%20betreffend%20die%20Verwendung%20von%20Unkrautvernichtungsmitteln%20bei%20der%20Reinigung%20von%20Kan%C3%A4len%E2%80%A6.md) | Beschluss betreffend die Verwendung von Unkrautvernichtungsmitteln bei der Reinigung von Kanälen und Flüssen |  | 1972-02-03 | 1972-02-03 |
 | [814.203](814.203%20Beschluss%20betreffend%20die%20Ortssanierung.md) | Beschluss betreffend die Ortssanierung |  | 1964-04-02 | 1964-04-02 |
+| [814.204](814.204%20Beschluss%20betreffend%20die%20Beseitigung%20von%20ausgedienten%20Motorfahrzeugen%20und%20die%20Errichtung%20ihrer%E2%80%A6.md) | Beschluss betreffend die Beseitigung von ausgedienten Motorfahrzeugen und die Errichtung ihrer Abstellplätze |  | 1976-09-15 | 1976-09-15 |
 | [814.206](814.206%20Beschluss%20betreffend%20die%20Kies-%20und%20Sandausbeutung.md) | Beschluss betreffend die Kies- und Sandausbeutung |  | 1964-05-08 | 1964-05-08 |
