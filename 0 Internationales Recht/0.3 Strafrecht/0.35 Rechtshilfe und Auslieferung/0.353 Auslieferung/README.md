@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Bereiche
 
@@ -25,6 +25,7 @@
 | [0.353.928.9](0.353.928.9%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20der%20C%C3%B4te%20d%27Ivoire%20des%20Vertrags%20mit%20Frankreich%E2%80%A6%20%281988%29.md) | Notenaustausch vom 24. Mai/6. Juni 1988 betreffend die Anwendung zwischen der Schweiz und der Côte d'Ivoire des Vertrags vom 9. Juli 1869 zwischen der Schweiz und Frankreich über gegenseitige  Auslieferung von Verbrechern |  | 1960-08-07 | 1960-08-07 ([AS 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20%C3%9Cbereinkunft%20mit%20Salvador%20betreffend%20die%20gegenseitige%20Auslieferung%20von%20Verbrechern%20%281883%29.md) | Übereinkunft vom 30. Oktober 1883 zwischen der Schweiz und Salvador betreffend die gegenseitige Auslieferung von Verbrechern |  | 1885-07-01 | 1885-07-01 ([AS 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
 | [0.353.932.7](0.353.932.7%20Provisorisches%20%C3%9Cbereinkommen%20mit%20der%20Republik%20Ecuador%20%C3%BCber%20die%20gegenseitige%20Auslieferung%E2%80%A6%20%281888%29.md) | Provisorisches Übereinkommen vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador über die gegenseitige Auslieferung von Verbrechern und den Vollzug von Requisitorien |  | 1889-10-21 | 1889-10-21 ([AS 11 219](https://fedlex.data.admin.ch/eli/oc/11/219_201_219)) |
+| [0.353.933.6](0.353.933.6%20Auslieferungsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281990%29.md) | Auslieferungsvertrag vom 14. November 1990 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika |  | 1997-09-10 | 1997-09-10 ([AS 1997 2763](https://fedlex.data.admin.ch/eli/oc/1997/2763_2763_2763)) |
 | [0.353.934.3](0.353.934.3%20Briefwechsel-31.%20Januar%201974%20%C3%BCber%20die%20Anwendung%20des%20schweizerisch-britischen%E2%80%A6%20%281974%29.md) | Briefwechsel vom 14. Juli 1972/31. Januar 1974 über die Anwendung des schweizerisch-britischen Auslieferungsvertrags vom 26. November 1880, zwischen der Schweiz und den Fidschi |  | 1970-10-10 | 1970-10-10 ([AS 1974 603](https://fedlex.data.admin.ch/eli/oc/1974/603_604_604)) |
 | [0.353.936.72](0.353.936.72%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281909%29.md) | Notenaustausch vom 17./23. August 1909 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Schutzgebiete in Afrika |  | 1909-08-23 | 1909-08-23 ([AS 12 126](https://fedlex.data.admin.ch/eli/oc/12/126_137_127)) |
 | [0.353.936.74](0.353.936.74%20Notenaustausch-19.%20September%201929%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-britischen%E2%80%A6%20%281929%29.md) | Notenaustausch vom 30. November 1927/19. September 1929 über die Ausdehnung des schweizerisch-britischen Auslieferungsvertrages auf britische Mandatsgebiete |  | 1929-09-19 | 1929-09-19 ([AS 45 619](https://fedlex.data.admin.ch/eli/oc/45/619_645_607)) |
