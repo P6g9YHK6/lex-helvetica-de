@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX D/5](IX%20D-5%20Bildungs-%20und%20Forschungswesen/) | Bildungs- und Forschungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IX%20D-5%20Bildungs-%20und%20Forschungswesen/IX%20D-5-2%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20betreffend%20das%20Landwirtschaftliche%E2%80%A6.md">IX D/5/2</a> Beschluss über den Beitritt des Kantons Glarus zum Konkordat vom 30. Juni 1964 betreffend das Landwirtschaftliche Technikum</details> |
+| [IX D/5](IX%20D-5%20Bildungs-%20und%20Forschungswesen/) | Bildungs- und Forschungswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IX%20D-5%20Bildungs-%20und%20Forschungswesen/IX%20D-5-1%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Ausbildung%20und%20Beratung.md">IX D/5/1</a> Verordnung über die landwirtschaftliche Ausbildung und Beratung<br>📄 <a href="IX%20D-5%20Bildungs-%20und%20Forschungswesen/IX%20D-5-2%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zum%20Konkordat%20betreffend%20das%20Landwirtschaftliche%E2%80%A6.md">IX D/5/2</a> Beschluss über den Beitritt des Kantons Glarus zum Konkordat vom 30. Juni 1964 betreffend das Landwirtschaftliche Technikum</details> |
 | [IX D/6](IX%20D-6%20Produktion%20und%20Absatz/) | Produktion und Absatz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D-6%20Produktion%20und%20Absatz/IX%20D-63%20Tierwirtschaftliche%20Produkte/">IX D/63</a> Tierwirtschaftliche Produkte (6)</details> |
 | [IX D/7](IX%20D-7%20Arbeit%20und%20soziale%20Sicherheit/) | Arbeit und soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IX%20D-7%20Arbeit%20und%20soziale%20Sicherheit/IX%20D-7-1%20Normalarbeitsvertrag%20f%C3%BCr%20m%C3%A4nnliche%20und%20weibliche%20Arbeitnehmer%20in%20der%20Landwirtschaft.md">IX D/7/1</a> Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft</details> |
