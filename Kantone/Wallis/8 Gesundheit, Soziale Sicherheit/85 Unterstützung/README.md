@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [850.600](850.600%20Reglement%20betreffend%20die%20Gew%C3%A4hrung%20von%20Investitionsbeitr%C3%A4gen%20aufgrund%20des%20Gesetzes%E2%80%A6.md) | Reglement betreffend die Gewährung von Investitionsbeiträgen aufgrund des Gesetzes über die Eingliederung behinderter Menschen |  | 1994-01-19 | 1994-02-11 |
 | [850.601](850.601%20Beschluss%20betreffend%20die%20Beitr%C3%A4ge%20f%C3%BCr%20die%20Beseitigung%20von%20bautechnischen%20Hindernissen%20an%20bestehenden%E2%80%A6.md) | Beschluss betreffend die Beiträge für die Beseitigung von bautechnischen Hindernissen an bestehenden Gebäuden und Anlagen |  | 1994-01-01 | 1994-01-01 |
 | [857.1](857.1%20Gesetz%20%C3%BCber%20die%20Vollziehung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Gesetz über die Vollziehung des Bundesgesetzes über die Schwangerschaftsberatungsstellen |  | 1996-05-01 | 1996-05-01 |
+| [857.100](857.100%20Reglement%20%C3%BCber%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20und%20kantonalen%20Gesetzgebung%E2%80%A6.md) | Reglement über den Vollzug der eidgenössischen und kantonalen Gesetzgebung über die Schwangerschaftsberatungsstellen |  | 2001-10-01 | 2001-10-01 |
