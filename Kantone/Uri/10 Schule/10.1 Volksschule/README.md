@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [10.11](10.11%20Grundlagen/) | Grundlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10.11%20Grundlagen/10.1131%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">10.1131</a> Konkordat über die Schulkoordination</details> |
+| [10.12](10.12%20Lehrpersonen/) | Lehrpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10.12%20Lehrpersonen/10.1225%20Vereinbarung%20zwischen%20dem%20Kanton%20Luzern%20und%20den%20Kantonen%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%E2%80%A6.md">10.1225</a> Vereinbarung zwischen dem Kanton Luzern und den Kantonen Uri, Schwyz, Obwalden, Nidwalden und Zug betreffend die Ausbildung der Reallehrer</details> |
 | [10.14](10.14%20Schulbetrieb/) | Schulbetrieb | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10.14%20Schulbetrieb/10.1441%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20die%20obligatorischen%20Schulversicherungen.md">10.1441</a> Verordnung über die Beitragsleistung des Kantons Uri an die obligatorischen Schulversicherungen</details> |
