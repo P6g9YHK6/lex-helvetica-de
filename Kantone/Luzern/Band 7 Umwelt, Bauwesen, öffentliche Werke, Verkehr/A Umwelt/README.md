@@ -31,7 +31,7 @@
 | [328](328%20Verordnung%20%C3%BCber%20den%20Strafvollzug%20in%20Halbfreiheit.md) | Verordnung über den Strafvollzug in Halbfreiheit |  | 2003-07-01 | 2003-07-01 |
 | [331](331%20Beschluss%20%C3%BCber%20die%20Aufsichtskommission%20Haft-%20und%20Untersuchungsgef%C3%A4ngnis%20Grosshof.md) | Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof |  | 2001-01-01 | 2001-01-01 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
-| [404](404%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Jugendfragen.md) | Verordnung über die Kommission für Jugendfragen |  | 2002-01-01 | 2003-07-01 |
+| [404](404%20Verordnung%20%C3%BCber%20die%20Kommission%20f%C3%BCr%20Jugendfragen%20%282002%29.md) | Verordnung über die Kommission für Jugendfragen |  | 2002-01-01 | - |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [309a](309a%20Reglement%20%C3%BCber%20den%20Pikettdienst%20der%20Amtsstatthalter%C3%A4mter%20und%20des%20kantonalen%E2%80%A6.md) | Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
