@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [851.1](851.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20F%C3%B6rderung%20des%20Wohnungsbaues.md) | Einführungsgesetz zum Bundesgesetz über Massnahmen zur Förderung des Wohnungsbaues |  | 1979-02-01 | 1979-02-01 |
 | [851.211](851.211%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20von%20preisg%C3%BCnstigem%20Wohnraum%20%28Wohnraumf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Gesetz über die Förderung von preisgünstigem Wohnraum | Wohnraumförderungsgesetz, WFG | 2003-01-01 | 2003-01-01 |
+| [851.212](851.212%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20preisg%C3%BCnstigem%20Wohnraum%20%28Wohnraumf%C3%B6rderungsverordnung%2C%20WFV%29.md) | Verordnung über die Förderung von preisgünstigem Wohnraum | Wohnraumförderungsverordnung, WFV | 2005-03-01 | 2005-03-01 |
 | [851.4](851.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderung%20des%20sozialen%20Wohnungsbaues.md) | Kantonsratsbeschluss über die Förderung des sozialen Wohnungsbaues |  | 1979-02-01 | 1979-02-01 |
 | [851.5](851.5%20Kantonsratsbeschluss%20%C3%BCber%20die%20soziale%20Wohnbauhilfe.md) | Kantonsratsbeschluss über die soziale Wohnbauhilfe |  | 1975-10-23 | 1975-10-23 |
 | [851.51](851.51%20Vollziehungsverordnung%20zum%20Kantonsratsbeschluss%20%C3%BCber%20die%20soziale%20Wohnbauhilfe.md) | Vollziehungsverordnung zum Kantonsratsbeschluss über die soziale Wohnbauhilfe |  | 1976-01-06 | 1976-01-06 |
