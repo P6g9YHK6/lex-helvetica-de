@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [413.250](413.250%20Aufnahmereglemente/) | Aufnahmereglemente | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.250%20Aufnahmereglemente/413.250.4%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Diplommittelschulen.md">413.250.4</a> Reglement für die Aufnahme in die Diplommittelschulen<br>📄 <a href="413.250%20Aufnahmereglemente/413.250.8%20Reglement%20f%C3%BCr%20die%20Aufnahme%20ins%20schweizerisch-italienische%20Liceo%20artistico%20%28Kunstgymnasium%29%20Z%C3%BCrich.md">413.250.8</a> Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich</details> |
 | [413.251](413.251%20Promotionsreglemente/) | Promotionsreglemente | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.251%20Promotionsreglemente/413.251.1%20Promotionsreglement%20f%C3%BCr%20die%20Gymnasien%20des%20Kantons%20Z%C3%BCrich.md">413.251.1</a> Promotionsreglement für die Gymnasien des Kantons Zürich<br>📄 <a href="413.251%20Promotionsreglemente/413.251.8%20Promotionsreglement%20f%C3%BCr%20das%20schweizerisch-italienische%20Liceo%20artistico%20%28Kunstgymnasium%29%20Z%C3%BCrich.md">413.251.8</a> Promotionsreglement für das schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich</details> |
 | [413.252](413.252%20Pr%C3%BCfungsreglemente/) | Prüfungsreglemente | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.252%20Pr%C3%BCfungsreglemente/413.252.1%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20Gymnasien%20des%20Kantons%20Z%C3%BCrich.md">413.252.1</a> Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich<br>📄 <a href="413.252%20Pr%C3%BCfungsreglemente/413.252.8%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20des%20schweizerisch-italienischen%20Liceo%20artistico%E2%80%A6.md">413.252.8</a> Reglement für die Maturitätsprüfungen des schweizerisch-italienischen Liceo artistico (Kunstgymnasium) Zürich</details> |
 
