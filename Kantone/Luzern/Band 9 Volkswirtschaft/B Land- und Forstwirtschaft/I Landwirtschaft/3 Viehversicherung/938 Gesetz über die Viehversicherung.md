@@ -3,327 +3,177 @@ canton: "LU"
 nr: "938"
 title: "Gesetz über die Viehversicherung"
 link: "https://srl.lu.ch/app/de/texts_of_law/938"
-version_date: "1995-01-01"
+version_date: "2003-07-01"
 type: "Gesetz"
 adopted: "1946-05-15"
 in_force_since: "1995-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Gesetz
+# Gesetz über die Viehversicherung
 
-über die Viehversicherung
-
-\* vom 15. Mai 1946
+vom 15.05.1946 (Stand 01.07.2003)
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Antrag des Regierungsrates  und den Bericht einer Kommission,
-
-<sup>1</sup>
+auf den Antrag des Regierungsrates[^preamble-1] und den Bericht einer Kommission,
 
 beschliesst:
 
-I. Gründung von Versicherungskassen, Zweck, Organisation
+[^preamble-1]: GR 1946 126
 
-§ 1
+## 1 Gründung von Versicherungskassen, Zweck, Organisation
 
-Durch die Viehversicherung soll den Eigentümern von Rindvieh, Schafen und Ziegen der Schaden
+### § 1 <a id="art-1"></a>
 
-<sup>1</sup>
+<sup>1</sup> Durch die Viehversicherung soll den Eigentümern von Rindvieh, Schafen und Ziegen der Schaden weitgehend ersetzt werden, den sie durch Krankheit und Unfall mit nachfolgendem Tod oder notwendig gewordener Schlachtung sowie durch Umstehen von versicherten Tieren erleiden.
 
-weitgehend ersetzt werden, den sie durch Krankheit und Unfall mit nachfolgendem Tod oder notwendig gewordener Schlachtung sowie durch Umstehen von versicherten Tieren erleiden.
+<sup>2</sup> Die einzelnen Genossenschaften können in die Statuten die Bestimmung aufnehmen, dass auch Zuchtschweine unter die Viehversicherung fallen.
 
-Die einzelnen Genossenschaften können in die Statuten die Bestimmung aufnehmen, dass auch
+<sup>3</sup> Die Bekämpfung der Rindertuberkulose hat in Verbindung mit dem kantonalen Tuberkulose-Bekämpfungsverfahren zu erfolgen.
 
-<sup>2</sup>
+### § 2 <a id="art-2"></a>
 
-Zuchtschweine unter die Viehversicherung fallen.
+<sup>1</sup> Wenn die Viehversicherung in einer Gemeinde oder einem Kreise eingeführt wird, ist sie für alle Eigentümer der verschiedenen Tiergattungen der betreffenden Gemeinde oder des Kreises obligatorisch. § 11 Abs. 2 bleibt vorbehalten.
 
-Die Bekämpfung der Rindertuberkulose hat in Verbindung mit dem kantonalen Tuberkulose-
+### § 3 <a id="art-3"></a>
 
-<sup>3</sup>
+<sup>1</sup> Der Versicherungskreis besteht in der Regel aus einer politischen Gemeinde.
 
-Bekämpfungsverfahren zu erfolgen.
+<sup>2</sup> Ausgedehnte Gemeinden mit grossem Viehbestand können vom Regierungsrate in zwei oder mehrere Versicherungskreise aufgeteilt werden.
 
-§ 2
+<sup>3</sup> Um die Existenzfähigkeit einer Versicherungskasse sicherzustellen, kann der Regierungsrat die Vereinigung von mehreren kleinen politischen Gemeinden zu einem Versicherungskreis verfügen.
 
-<sup>2</sup>
+### § 4 <a id="art-4"></a>
 
-Wenn die Viehversicherung in einer Gemeinde oder einem Kreise eingeführt wird, ist sie für alle Eigentümer der verschiedenen Tiergattungen der betreffenden Gemeinde oder des Kreises obligatorisch. § 11 Abs. 2 bleibt vorbehalten.
+<sup>1</sup> Sofern wenigstens zehn ständig in einer Gemeinde bzw. einem Versicherungskreise wohnende Rindviehbesitzer beim Gemeinderate schriftlich die Errichtung einer Versicherungskasse verlangen, so hat der Gemeinderat
 
-§ 3
+- a. ein Verzeichnis aller Rindvieh-, Schafe- und Ziegeneigentümer der Gemeinde bzw. des Versicherungskreises anzufertigen (mit Ausnahme der gewerbsmässigen Viehhändler);
+- b. diese Vieheigentümer brieflich und durch öffentliche Bekanntmachung, unter Angabe von Ort, Zeit und Gegenstand der Beschlussfassung, zu einer Versammlung einzuladen. Die Einladung hat mindestens 10 Tage vor der Versammlung zu erfolgen.
 
-Der Versicherungskreis besteht in der Regel aus einer politischen Gemeinde.
+### § 5 <a id="art-5"></a>
 
-<sup>1</sup>
+<sup>1</sup> Der Gemeindepräsident eröffnet und leitet die Versammlung. Der Gemeindeschreiber führt das Protokoll der Verhandlungen.
 
-Ausgedehnte Gemeinden mit grossem Viehbestand können vom Regierungsrate in zwei oder mehrere
+### § 6 <a id="art-6"></a>
 
-<sup>2</sup>
+<sup>1</sup> Wenn an dieser Versammlung wenigstens zwei Drittel der Anwesenden für die Gründung einer Versicherungskasse stimmen, so ist dieser Beschluss für sämtliche Rindvieh-, Schafe- und Ziegeneigentümer der Gemeinde bzw. des Versicherungskreises verbindlich. § 11 Abs. 2 bleibt vorbehalten.
 
-Versicherungskreise aufgeteilt werden.
+<sup>2</sup> Gegen den Versammlungsbeschluss kann innert 10 Tagen beim Regierungsrat Verwaltungsbeschwerde geführt werden.
 
-Um die Existenzfähigkeit einer Versicherungskasse sicherzustellen, kann der Regierungsrat die Vereinigung
+### § 7 <a id="art-7"></a>
 
-<sup>3</sup>
+<sup>1</sup> Hat sich die erforderliche Mehrheit für die Gründung einer Viehversicherungskasse ausgesprochen, so bestellt die Versammlung eine Kommission zur Ausarbeitung von Statuten. Diese Kommission hat innert zwei Monaten eine neue Versammlung der Rindvieh-, Schafe- und Ziegeneigentümer einzuberufen und ihr den Statutenentwurf zur Beratung und Beschlussfassung vorzulegen.
 
-von mehreren kleinen politischen Gemeinden zu einem Versicherungskreis verfügen. zu einer Versammlung einzuladen. Die Einladung hat mindestens 10 Tage vor der Versammlung zu erfolgen.
+<sup>2</sup> In dieser Versammlung entscheidet die absolute Mehrheit der anwesenden Eigentümer.
 
-§ 5
+### § 8 <a id="art-8"></a>
 
-Der Gemeindepräsident eröffnet und leitet die Versammlung. Der Gemeindeschreiber führt das Protokoll der Verhandlungen.
+<sup>1</sup> Die Versicherungskassen sind als Genossenschaften des öffentlichen Rechts zu errichten. Mit der Genehmigung der Statuten durch das Bau-, Umwelt- und Wirtschaftsdepartement[^art_8-1] sind sie als solche konstituiert und nehmen die Tätigkeit auf.
 
-§ 6
+<sup>2</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement[^art_8-2] stellt Normalstatuten auf, nach welchen die Viehversicherungsgenossenschaften ihre den örtlichen Verhältnissen angepassten Statuten ausarbeiten.
 
-Wenn an dieser Versammlung wenigstens zwei Drittel der Anwesenden für die Gründung einer
+[^art_8-1]: Departementsbezeichnung in den §§ 8 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+[^art_8-2]: Departementsbezeichnung in den §§ 8 und 19 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-<sup>1</sup>
+### § 9 <a id="art-9"></a>
 
-Versicherungskasse stimmen, so ist dieser Beschluss für sämtliche Rindvieh-, Schafe- und Ziegeneigentümer der Gemeinde bzw. des Versicherungskreises verbindlich. § 11 Abs. 2 bleibt vorbehalten.
+<sup>1</sup> Für die Verbindlichkeit der Genossenschaft haftet nur ihr Vermögen. Eine persönliche Haftbarkeit der Mitglieder ist ausgeschlossen.
 
-Gegen den Versammlungsbeschluss kann innert 10 Tagen beim Regierungsrat Verwaltungsbeschwerde
+### § 10 <a id="art-10"></a>
 
-<sup>2</sup>
+<sup>1</sup> Organe der Versicherungsgenossenschaft sind:
 
-geführt werden.  <sup>4</sup>
+- a. die Generalversammlung,
+- b. der Vorstand,
+- c. die Schatzungskommission,
+- d. die Rechnungsrevisoren.
 
-§ 7
+<sup>2</sup> Im übrigen wird die Organisation der Genossenschaft durch die Statuten festgelegt.
 
-Hat sich die erforderliche Mehrheit für die Gründung einer Viehversicherungskasse ausgesprochen, so
+## 2 Umfang der Viehversicherung
 
-<sup>1</sup>
+### § 11 <a id="art-11"></a>
 
-bestellt die Versammlung eine Kommission zur Ausarbeitung von Statuten. Diese Kommission hat innert zwei Monaten eine neue Versammlung der Rindvieh-, Schafe- und Ziegeneigentümer einzuberufen und ihr den Statutenentwurf zur Beratung und Beschlussfassung vorzulegen.
+<sup>1</sup> Die Versicherung umfasst alle mehr als zwei Monate alten Tiere der Rindviehgattung und alle mehr als sechs Monate alten Tiere der Schaf- und Ziegengattung, welche in einem Versicherungskreis bleibend eingestellt sind.
 
-In dieser Versammlung entscheidet die absolute Mehrheit der anwesenden Eigentümer.
+<sup>2</sup> Für Tiere, die zu einem auf Viehmast spezialisierten Landwirtschaftsbetrieb gehören, und für Tiere der Schaf- und Ziegengattung ist die Aufnahme in eine Versicherungskasse freigestellt.
 
-<sup>2</sup>
+<sup>3</sup> Zur Sömmerung, Winterung oder Auffütterung verstelltes Vieh ist am Wohnsitz des Eigentümers versicherungspflichtig.
 
-§ 8
+### § 12 <a id="art-12"></a>
 
-Die Versicherungskassen sind als Genossenschaften des öffentlichen Rechts zu errichten. Mit der
+<sup>1</sup> Von der Aufnahme in die Versicherung sind ausgeschlossen:
 
-<sup>1</sup>
+- a. kranke oder krankheitsverdächtige Tiere,
+- b. Rindvieh im Alter von weniger als zwei Monaten,
+- c. Schafe und Ziegen im Alter von weniger als sechs Monaten,
+- d. das Handels- und Verstellvieh,
+- e. schlecht genährte und mangelhaft gepflegte Tiere.
 
-Genehmigung der Statuten durch das Volkswirtschaftsdepartement  sind sie als solche konstituiert und
+### § 13 <a id="art-13"></a>
 
-<sup>5</sup>
+<sup>1</sup> Der Vorstand kann Mitglieder, die ihre Viehhabe vernachlässigen oder die bestehenden Vorschriften fortgesetzt missachten, vorübergehend oder dauernd von der Versicherung ausschliessen.
 
-nehmen die Tätigkeit auf.
+### § 14 <a id="art-14"></a>
 
-Das Volkswirtschaftsdepartement  stellt Normalstatuten auf, nach welchen die
+<sup>1</sup> Die gemäss diesem Gesetz in die Versicherung aufgenommenen Tiere dürfen nicht bei anderen Versicherungsanstalten gegen die gleichen Gefahren versichert sein.
 
-<sup>5</sup>
+<sup>2</sup> Wenn die Versicherungskassen einen Maximalbetrag für die Versicherung des einzelnen Tieres festsetzen, so können sie dem Eigentümer die anderweitige Versicherung des Mehrwertes bewilligen (Doppel- und Überversicherung).
 
-<sup>2</sup>
+<sup>3</sup> Das Risiko des Brand- und Elementarschadens ist von allen Versicherungskassen auszuschliessen und der Mobiliarversicherung zu überlassen.
 
-Viehversicherungsgenossenschaften ihre den örtlichen Verhältnissen angepassten Statuten ausarbeiten.
+<sup>4</sup> Für Tiere, die einer Viehversicherungskasse angehören und zugleich dem staatlichen Bekämpfungsverfahren gegen die Rindertuberkulose angeschlossen sind, hat die Regelung betreffend die Gebühren und die Entschädigung durch die beiden zuständigen Organe zu erfolgen.
 
-§ 9
+## 3 Einschätzung, Beiträge und Schadenvergütung
 
-Für die Verbindlichkeit der Genossenschaft haftet nur ihr Vermögen. Eine persönliche Haftbarkeit der Mitglieder ist ausgeschlossen.
+### § 15 <a id="art-15"></a>
 
-§ 10
+<sup>1</sup> Die Beitragsleistung der Versicherten wird durch die Statuten geordnet. Sie wird je nach dem Ermessen der Generalversammlung entweder nach der Stückzahl oder nach dem Schatzungswerte der versicherten Tiere entrichtet.
 
-Organe der Versicherungsgenossenschaft sind:
+### § 16 <a id="art-16"></a>
 
-<sup>1</sup>
+<sup>1</sup> Die Versicherungskassen leisten nach § 1 des Gesetzes und entsprechend den Statuten den Vieheigentümern Ersatz für den erlittenen Schaden. Für blosse Wertverminderung der Tiere sind die Versicherungskassen nicht entschädigungspflichtig.
 
-a.    die Generalversammlung,
+<sup>2</sup> Viehverluste infolge von nachweisbarem Verschulden des Eigentümers werden nicht oder nur in herabgesetztem Masse entschädigt.
 
-b.   der Vorstand,
+### § 17 <a id="art-17"></a>
 
-c.    die Schatzungskommission,
+<sup>1</sup> Für Schadenfälle im Sinne von Art. 140 der eidgenössischen Vollziehungsverordnung vom 30. August 1920[^art_17-1] zum Bundesgesetz betreffend die Bekämpfung von Tierseuchen darf keine Entschädigung ausgerichtet werden. Solche Fälle werden nach Massgabe des Gesetzes über die Tierseuchenkasse vom 26. Juni 1923[^art_17-2] entschädigt.
 
-d.   die Rechnungsrevisoren.
+[^art_17-1]: BS 9 273. Aufgehoben durch Tierseuchenverordnung vom 15. Dezember 1967 (SR [916.401](https://db.clex.ch/link/Bund/916.401/de)).
+[^art_17-2]: G X 545. Aufgehoben durch G über die Tierseuchenkasse vom 26. November 1968 (SRL Nr. [847](https://srl.lu.ch/data/847/de)).
 
-Im übrigen wird die Organisation der Genossenschaft durch die Statuten festgelegt.
+### § 18 <a id="art-18"></a>
 
-<sup>2</sup>
+<sup>1</sup> Die nähern Ausführungsbestimmungen unter diesem Titel, namentlich über die obere Altersgrenze der zu versichernden Tiere, das Einschätzungsverfahren, die Festsetzung des Schadens, die Fleischverwertung und die Art der Schadenvergütung sind in den Statuten festzulegen.
 
-II. Umfang der Viehversicherung § 11
+## 4 Aufsicht und Beitragsleistung des Staates
 
-<sup>6</sup>
+### § 19 <a id="art-19"></a>
 
-Die Versicherung umfasst alle mehr als zwei Monate alten Tiere der Rindviehgattung und alle mehr als sechs Monate alten Tiere der Schaf- und Ziegengattung, welche in einem Versicherungskreis bleibend eingestellt sind.
+<sup>1</sup> Die Genossenschaften und ihre Organe stehen unter der Aufsicht des Bau-, Umwelt- und Wirtschaftsdepartements.
 
-Für Tiere, die zu einem auf Viehmast spezialisierten Landwirtschaftsbetrieb gehören, und für Tiere der
+<sup>2</sup> Gegen Entscheide des Vorstandes ist die Verwaltungsbeschwerde an das Bau-, Umwelt- und Wirtschaftsdepartement und gegen dessen Beschwerdeentscheide die Verwaltungsgerichtsbeschwerde zulässig.
 
-<sup>2</sup>
+### § 20 … <a id="art-20"></a>
 
-Schaf- und Ziegengattung ist die Aufnahme in eine Versicherungskasse freigestellt.
+## 5 Auflösung und Liquidation
 
-Zur Sömmerung, Winterung oder Auffütterung verstelltes Vieh ist am Wohnsitz des Eigentümers
+### § 21 <a id="art-21"></a>
 
-<sup>3</sup>
+<sup>1</sup> Zur Auflösung einer Genossenschaft bedarf es der Zustimmung von zwei Dritteln sämtlicher Mitglieder.
 
-versicherungspflichtig.
+<sup>2</sup> Das bei der Auflösung einer Genossenschaft vorhandene Vermögen wird vom Staate in Verwaltung genommen.
 
-§ 12
+<sup>3</sup> Wird innert fünf Jahren vom Tage des Auflösungsbeschlusses an gerechnet im betreffenden Versicherungskreis eine neue Genossenschaft gegründet, so fällt dieser das hinterlegte Vermögen nebst Zinsen zwecks Bildung eines Betriebsfonds zu, andernfalls wird das Vermögen der kantonalen Viehentschädigungskasse überwiesen.
 
-<sup>7</sup>
+## 6 Schlussbestimmung
 
-Von der Aufnahme in die Versicherung sind ausgeschlossen:
+### § 22 <a id="art-22"></a>
 
-a.    kranke oder krankheitsverdächtige Tiere,
+<sup>1</sup> Das Gesetz tritt auf den 1. Januar 1947 in Kraft. Es ist vom Regierungsrat zu veröffentlichen[^art_22-1] und zu vollziehen.
 
-b.   Rindvieh im Alter von weniger als zwei Monaten,
+[^art_22-1]: Dieses Gesetz wurde am 18. Mai 1946 im Kantonsblatt veröffentlicht (K 1946 447). Die Referendumsfrist lief am 27. Juni 1946 unbenützt ab (K 1946 687).
 
-c.    Schafe und Ziegen im Alter von weniger als sechs Monaten,
-
-d.   das Handels- und Verstellvieh,
-
-e.    schlecht genährte und mangelhaft gepflegte Tiere.
-
-§ 13
-
-<sup>8</sup>
-
-Der Vorstand kann Mitglieder, die ihre Viehhabe vernachlässigen oder die bestehenden Vorschriften fortgesetzt missachten, vorübergehend oder dauernd von der Versicherung ausschliessen.
-
-§ 14
-
-Die gemäss diesem Gesetz in die Versicherung aufgenommenen Tiere dürfen nicht bei anderen
-
-<sup>1</sup>
-
-Versicherungsanstalten gegen die gleichen Gefahren versichert sein.
-
-Wenn die Versicherungskassen einen Maximalbetrag für die Versicherung des einzelnen Tieres festsetzen,
-
-<sup>2</sup>
-
-so können sie dem Eigentümer die anderweitige Versicherung des Mehrwertes bewilligen (Doppel- und Überversicherung).
-
-Das Risiko des Brand- und Elementarschadens ist von allen Versicherungskassen auszuschliessen und der
-
-<sup>3</sup>
-
-Mobiliarversicherung zu überlassen.
-
-Für Tiere, die einer Viehversicherungskasse angehören und zugleich dem staatlichen
-
-<sup>4</sup>
-
-Bekämpfungsverfahren gegen die Rindertuberkulose angeschlossen sind, hat die Regelung betreffend die Gebühren und die Entschädigung durch die beiden zuständigen Organe zu erfolgen.
-
-III. Einschätzung, Beiträge und Schadenvergütung Die Beitragsleistung der Versicherten wird durch die Statuten geordnet. Sie wird je nach dem Ermessen der Generalversammlung entweder nach der Stückzahl oder nach dem Schatzungswerte der versicherten Tiere entrichtet.
-
-§ 16
-
-Die Versicherungskassen leisten nach § 1 des Gesetzes und entsprechend den Statuten den Vieheigentümern
-
-<sup>1</sup>
-
-Ersatz für den erlittenen Schaden. Für blosse Wertverminderung der Tiere sind die Versicherungskassen nicht entschädigungspflichtig.
-
-Viehverluste infolge von nachweisbarem Verschulden des Eigentümers werden nicht oder nur in
-
-<sup>2</sup>
-
-herabgesetztem Masse entschädigt.
-
-§ 17
-
-Für Schadenfälle im Sinne von Art. 140 der eidgenössischen Vollziehungsverordnung vom 30. August 1920  zum Bundesgesetz
-
-<sup>9</sup>
-
-betreffend die Bekämpfung von Tierseuchen darf keine Entschädigung ausgerichtet werden. Solche Fälle werden nach Massgabe des Gesetzes über die Tierseuchenkasse vom 26. Juni 1923  entschädigt.
-
-<sup>10</sup>
-
-§ 18
-
-Die nähern Ausführungsbestimmungen unter diesem Titel, namentlich über die obere Altersgrenze der zu versichernden Tiere, das Einschätzungsverfahren, die Festsetzung des Schadens, die Fleischverwertung und die Art der Schadenvergütung sind in den Statuten festzulegen.
-
-IV. Aufsicht und Beitragsleistung des Staates
-
-<sup>11</sup> § 19
-
-Die Genossenschaften und ihre Organe stehen unter der Aufsicht des Volkswirtschaftsdepartements.
-
-<sup>1</sup>
-
-Gegen Entscheide des Vorstandes ist die Verwaltungsbeschwerde an das Volkswirtschaftsdepartement und
-
-<sup>2</sup>
-
-gegen dessen Beschwerdeentscheide die Verwaltungsgerichtsbeschwerde zulässig.
-
-<sup>12</sup> § 20
-
-V. Auflösung und Liquidation
-
-§ 21
-
-Zur Auflösung einer Genossenschaft bedarf es der Zustimmung von zwei Dritteln sämtlicher Mitglieder.
-
-<sup>1</sup>
-
-Das bei der Auflösung einer Genossenschaft vorhandene Vermögen wird vom Staate in Verwaltung
-
-<sup>2</sup>
-
-genommen.
-
-Wird innert fünf Jahren vom Tage des Auflösungsbeschlusses an gerechnet im betreffenden
-
-<sup>3</sup>
-
-Versicherungskreis eine neue Genossenschaft gegründet, so fällt dieser das hinterlegte Vermögen nebst Zinsen zwecks Bildung eines Betriebsfonds zu, andernfalls wird das Vermögen der kantonalen Viehentschädigungskasse überwiesen. VI. Schlussbestimmung
-
-§ 22
-
-und zu vollziehen.
-
-<sup>13</sup> Das Gesetz tritt auf den 1. Januar 1947 in Kraft. Es ist vom Regierungsrat zu veröffentlichen
-
-Luzern, 15. Mai 1946
-
-Im Namen des Grossen Rates
-
-Der Präsident: Dr. Fischer
-
-Die Sekretäre: J. Niffeler, H. Moser * G XIII 236
-
-GR 1946 126
-
-2–3 Fassung gemäss Änderung vom 13. Dezember 1971, in Kraft seit dem 1. März 1972 (G XVIII 150).
-
-<sup>4</sup> Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-
-<sup>5</sup> Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Regierungsrat» durch «Volkswirtschaftsdepartement» ersetzt.
-
-6–7 Fassung gemäss Änderung vom 13. Dezember 1971, in Kraft seit dem 1. März 1972 (G XVIII 150).
-
-<sup>8</sup> Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
-
-<sup>9</sup> BS 9 273. Aufgehoben durch Tierseuchenverordnung vom 15. Dezember 1967 (SR 916.401).
-
-<sup>10</sup> G X 545. Aufgehoben durch G über die Tierseuchenkasse vom 26. November 1968 (SRL Nr. 847).
-
-<sup>11</sup> Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Juni 1973 (SRL Nr. 40).
-
-<sup>12</sup> Aufgehoben durch Änderung vom 24. Oktober 1994, in Kraft seit dem 1. Januar 1995 (G 1995 11).
-
-<sup>13</sup> Dieses Gesetz wurde am 18. Mai 1946 im Kantonsblatt veröffentlicht (K 1946 447). Die Referendumsfrist lief am 27. Juni 1946 unbenützt ab (K 1946 687). Tabelle der Änderungen des Gesetzes über die Viehversicherung vom 15. Mai 1946 (G XIII 236)
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Band/Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | G zur Abände- | 13. 12. 71 | K 1971 2002 | G XVIII 150 | §§ 2, 6, 11, 12 | geändert |
-
-rung des G über die Viehversicherung
-
-| 2. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | §§ 6, 8, 13, 19, 20 | geändert |
-|---|---|---|---|---|---|---|
-
-Anhang
-
-| 3. | Änderung | 24. 10. 94 | K 1994 3001 | G 1995 11 | § 20 | aufgehoben |
-|---|---|---|---|---|---|---|
-
-## 3
+G XIII 236
