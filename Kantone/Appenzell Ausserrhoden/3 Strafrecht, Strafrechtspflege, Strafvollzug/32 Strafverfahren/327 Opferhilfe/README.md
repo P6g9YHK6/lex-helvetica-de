@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [327.1](327.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfeverordnung%29.md) | Verordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten | Opferhilfeverordnung | 1993-01-01 | 1993-01-01 |
+| [327.1](327.1%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfeverordnung%29.md) | Verordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten | Opferhilfeverordnung | 1993-01-01 | 1995-01-01 |
