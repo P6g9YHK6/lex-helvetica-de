@@ -3,7 +3,7 @@ canton: "LU"
 nr: "506"
 title: "Reglement für die Maturitätsprüfungen im Kanton Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/506"
-version_date: "2026-08-01"
+version_date: "2027-08-01"
 type: "Reglement"
 adopted: "2008-04-15"
 in_force_since: "2006-10-01"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Reglement für die Maturitätsprüfungen im Kanton Luzern
 
-vom 15.04.2008 (Stand 01.08.2026)
+vom 15.04.2008 (Stand 01.08.2027)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -236,7 +236,7 @@ beschliesst:
 - f. das Thema der Maturaarbeit,
 - g. die Maturitätsnote in den Fächern Sport, Wirtschaft und Recht sowie Informatik,
 - h. die Freifachnoten mit Angabe der besuchten Semesterstunden,
-- i. gegebenenfalls den Hinweis auf die Zweisprachigkeit der Matur mit Angabe der zweiten Sprache.
+- i. gegebenenfalls den Vermerk «mehrsprachige Maturität» mit Angabe der zweiten Sprache.
 
 ### § 24 Wiederholung <a id="art-24"></a>
 
@@ -288,6 +288,8 @@ beschliesst:
 [^art_27-1]: G 1999 158 (SRL Nr. 506)
 
 ### § 28 … <a id="art-28"></a>
+
+### § 28a Übergangsbestimmung zur Änderung vom 21. April 2026 <a id="art-28a"></a>
 
 ### § 29 Inkrafttreten <a id="art-29"></a>
 
