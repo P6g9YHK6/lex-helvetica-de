@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [129](129%20Verschiedene%20Bestimmungen/) | Verschiedene Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="129%20Verschiedene%20Bestimmungen/129.2%20Siegel/">129.2</a> Siegel (1)</details> |
+| [129](129%20Verschiedene%20Bestimmungen/) | Verschiedene Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="129%20Verschiedene%20Bestimmungen/129.2%20Siegel/">129.2</a> Siegel (1)<br>📂 <a href="129%20Verschiedene%20Bestimmungen/129.3%20Amtliche%20Feierlichkeiten/">129.3</a> Amtliche Feierlichkeiten (1)</details> |
