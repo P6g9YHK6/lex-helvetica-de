@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [77](77%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="77%20Fischerei/772.411.1%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md">772.411.1</a> Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee</details> |
-| [78](78%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20%C3%96ffentlicher%20Verkehr/">781</a> Öffentlicher Verkehr (1)</details> |
+| [78](78%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20%C3%96ffentlicher%20Verkehr/">781</a> Öffentlicher Verkehr (2)</details> |
