@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [51](51%20Polizei/) | Polizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Polizei/512%20Andere%20polizeiliche%20Aufgaben/">512</a> Andere polizeiliche Aufgaben (3)<br>📂 <a href="51%20Polizei/513%20Gewerbe-%20und%20Handelspolizei/">513</a> Gewerbe- und Handelspolizei (2)</details> |
+| [51](51%20Polizei/) | Polizei | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Polizei/512%20Andere%20polizeiliche%20Aufgaben/">512</a> Andere polizeiliche Aufgaben (4)<br>📂 <a href="51%20Polizei/513%20Gewerbe-%20und%20Handelspolizei/">513</a> Gewerbe- und Handelspolizei (2)</details> |
 | [52](52%20Milit%C3%A4r/) | Militär | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="52%20Milit%C3%A4r/521%20Milit%C3%A4rverwaltung/">521</a> Militärverwaltung (1)<br>📂 <a href="52%20Milit%C3%A4r/523%20Vor-%20und%20ausserdienstliche%20T%C3%A4tigkeit/">523</a> Vor- und ausserdienstliche Tätigkeit (2)<br>📂 <a href="52%20Milit%C3%A4r/524%20Milit%C3%A4rische%20Inspektionen/">524</a> Militärische Inspektionen (1)</details> |
