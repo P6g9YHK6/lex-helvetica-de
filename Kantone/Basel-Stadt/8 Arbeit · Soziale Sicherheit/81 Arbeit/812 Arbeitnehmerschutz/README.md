@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [812.350](812.350%20Verordnung%20betreffend%20Arbeits-%20und%20Ruhezeit%20der%20Taxif%C3%BChrer%20im%20Kanton%20Basel-Stadt%20%28Taxi-ARV%29.md) | Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt | Taxi-ARV | 1985-01-01 | 1985-01-01 |
 | [812.500](812.500%20Verordnung%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung betreffend den Vollzug des Bundesgesetzes über die Heimarbeit vom 20. März 1981 |  | 1998-01-01 | 2004-01-01 |
 | [812.810](812.810%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Sicherheit%20von%20technischen%20Einrichtungen%20und%20Ger%C3%A4ten.md) | Verordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten |  | 1998-01-01 | 2004-01-01 |
+| [812.900](812.900%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20in%20die%20Schweiz%20entsandten%20Arbeitnehmerinnen%20und%20Arbeitnehmer.md) | Verordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer |  | 2005-01-30 | 2005-01-30 |
