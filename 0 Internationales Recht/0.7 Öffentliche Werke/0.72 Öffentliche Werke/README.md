@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.721](0.721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.721%20Wasserbau%20und%20Wasserwirtschaft/0.721.1%20Gew%C3%A4sserkorrektionen/">0.721.1</a> Gewässerkorrektionen (3)<br>📂 <a href="0.721%20Wasserbau%20und%20Wasserwirtschaft/0.721.8%20Wasserkr%C3%A4fte/">0.721.8</a> Wasserkräfte (3)</details> |
+| [0.721](0.721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.721%20Wasserbau%20und%20Wasserwirtschaft/0.721.1%20Gew%C3%A4sserkorrektionen/">0.721.1</a> Gewässerkorrektionen (3)<br>📂 <a href="0.721%20Wasserbau%20und%20Wasserwirtschaft/0.721.8%20Wasserkr%C3%A4fte/">0.721.8</a> Wasserkräfte (4)</details> |
