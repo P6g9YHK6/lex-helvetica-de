@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.632.211](0.632.211%20Beschluss%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Beschluss vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-04-01 | 1966-04-01 ([AS 1966 963](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
+| [0.632.211.1](0.632.211.1%20Protokoll%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Protokoll vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-08-01 | 1966-08-01 ([AS 1966 962](https://fedlex.data.admin.ch/eli/oc/1966/962_989_981)) |
 | [0.632.211.2](0.632.211.2%20Warenliste%20der%20Schweizerischen%20Eidgenossenschaft%20%281958%29.md) | Warenliste der Schweizerischen Eidgenossenschaft |  | 1960-01-01 | 1960-01-01 ([AS 1959 1823](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
