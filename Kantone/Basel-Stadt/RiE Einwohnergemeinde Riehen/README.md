@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [RiE 1](RiE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%201%20Grundlagen%20%C2%B7%20Organisation/RiE%2011%20Grundlagen/">RiE 11</a> Grundlagen (5)<br>📂 <a href="RiE%201%20Grundlagen%20%C2%B7%20Organisation/RiE%2015%20Organisation%20der%20Gemeinde/">RiE 15</a> Organisation der Gemeinde (1)</details> |
+| [RiE 2](RiE%202%20%C3%96ffentliche%20Ordnung/) | Öffentliche Ordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%202%20%C3%96ffentliche%20Ordnung/RiE%2025%20Schutz%20von%20Ort%2C%20Feld%2C%20Wald%20und%20Flur/">RiE 25</a> Schutz von Ort, Feld, Wald und Flur (1)</details> |
 | [RiE 3](RiE%203%20Gesundheit%20%C2%B7%20Bestattungswesen/) | Gesundheit · Bestattungswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%203%20Gesundheit%20%C2%B7%20Bestattungswesen/RiE%20332.350%20Beschluss%20des%20Weiteren%20Gemeinderates%20betreffend%20Genehmigung%20des%20Baurechts-%20und%20des%20Mietvertrages%E2%80%A6.md">RiE 332.350</a> Beschluss des Weiteren Gemeinderates betreffend Genehmigung des Baurechts- und des Mietvertrages sowie des Bewirtschaftungsvertrages für die gesicherte Weiterführung des Gemeindespitals<br>📄 <a href="RiE%203%20Gesundheit%20%C2%B7%20Bestattungswesen/RiE%20390.880%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20einerseits%20und%20der%20Einwohnergemeinde%20Riehen%20anderseits%E2%80%A6.md">RiE 390.880</a> Vertrag zwischen dem Kanton Basel-Stadt einerseits und der Einwohnergemeinde Riehen anderseits betreffend den Gottesacker Riehen</details> |
 | [RiE 4](RiE%204%20Erziehung%20%C2%B7%20Museen%20%C2%B7%20Kultur%20%C2%B7%20Kulturpflege/) | Erziehung · Museen · Kultur · Kulturpflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%204%20Erziehung%20%C2%B7%20Museen%20%C2%B7%20Kultur%20%C2%B7%20Kulturpflege/RiE%2049%20Bildende%20Kunst%20und%20Denkmalschutz/">RiE 49</a> Bildende Kunst und Denkmalschutz (1)</details> |
 | [RiE 6](RiE%206%20Finanzen%20%C2%B7%20Gemeindegrundst%C3%BCcke/) | Finanzen · Gemeindegrundstücke | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="RiE%206%20Finanzen%20%C2%B7%20Gemeindegrundst%C3%BCcke/RiE%2068%20Grundst%C3%BCcke/">RiE 68</a> Grundstücke (2)</details> |
