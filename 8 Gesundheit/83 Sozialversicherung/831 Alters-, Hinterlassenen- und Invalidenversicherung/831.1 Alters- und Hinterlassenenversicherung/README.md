@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [831.10](831.10%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVG%29.md) | Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) | AHVG | 1948-01-01 | 2003-01-01 ([AS 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
+| [831.10](831.10%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVG%29.md) | Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) | AHVG | 1948-01-01 | 2004-01-01 ([AS 2003 3837](https://fedlex.data.admin.ch/eli/oc/2003/560)) |
 | [831.101](831.101%20Verordnung%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%20%28AHVV%29.md) | Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV) | AHVV | 1947-11-01 | 2004-01-01 ([AS 2003 3683](https://fedlex.data.admin.ch/eli/oc/2003/523)) |
 | [831.108](831.108%20Verordnung%2003%20%C3%BCber%20Anpassungen%20an%20die%20Lohn%20und%20Preisentwicklung%20bei%20der%20AHV-IV-EO.md) | Verordnung 03 vom 20. September 2002 über Anpassungen an die Lohn und Preisentwicklung bei der AHV/IV/EO |  | 2003-01-01 | 2003-01-01 ([AS 2002 3340](https://fedlex.data.admin.ch/eli/oc/2002/501)) |
 | [831.111](831.111%20Verordnung%20%C3%BCber%20die%20freiwillige%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20%28VFV%29.md) | Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV) | VFV | 1961-06-01 | 2003-01-01 ([AS 2002 3343](https://fedlex.data.admin.ch/eli/oc/2002/502)) |
