@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -18,4 +18,5 @@
 | [313.262](313.262%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Landwirtschaftlichen%20Schule%20Pf%C3%A4ffikon%20SZ%20durch%20Sch%C3%BCler%20aus%E2%80%A6.md) | Vertrag über den Besuch der Kantonalen Landwirtschaftlichen Schule Pfäffikon SZ durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
 | [313.263](313.263%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Bauernschule%20in%20Seedorf%20durch%20Sch%C3%BCler%20aus%20Nidwalden.md) | Vertrag über den Besuch der Kantonalen Bauernschule in Seedorf durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
 | [313.41](313.41%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
+| [313.11_Anhang](313.11_Anhang%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Anhang%2C%20Berufsbildungsverordnung%29.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung (Anhang) | Berufsbildungsverordnung | 1989-07-05 | 1989-07-05 |
 | [313.22_Anhang](313.22_Anhang%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%E2%80%A6%20%28Anhang%20-%20Anhang%20zu%20Ziff.%201.1%29.md) | Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals (Anhang: Anhang zu Ziff. 1.1) |  | 1976-05-20 | 1976-05-20 |
