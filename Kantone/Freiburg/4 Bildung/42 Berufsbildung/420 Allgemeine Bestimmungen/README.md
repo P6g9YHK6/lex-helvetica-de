@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [420.1](420.1%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20%28BBiG%29.md) | Gesetz über die Berufsbildung | BBiG | 2005-01-01 | 2005-01-01 |
 | [420.11](420.11%20Reglement%20%C3%BCber%20die%20Berufsbildung%20%28BBiR%29.md) | Reglement über die Berufsbildung | BBiR | 2004-01-01 | 2004-01-01 |
 | [420.13](420.13%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20f%C3%BCr%20die%20Berufsmaturit%C3%A4t%20an%20Berufsschulen%20und%20Lehrwerkst%C3%A4tten.md) | Reglement über die Abschlussprüfungen für die Berufsmaturität an Berufsschulen und Lehrwerkstätten |  | 2003-01-01 | 2003-01-01 |
 | [420.15](420.15%20Verordnung%20%C3%BCber%20die%20Schulgelder%20und%20Ausbildungskosten%20in%20der%20Berufslehre.md) | Verordnung über die Schulgelder und Ausbildungskosten in der Berufslehre |  | 2004-09-01 | 2004-09-01 |

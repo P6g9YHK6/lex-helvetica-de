@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [131.5.21](131.5.21%20Beschluss%20die%20Haupt%C3%B6rter%20der%20Friedensgerichte%20bestimmend.md) | Beschluss die Hauptörter der Friedensgerichte bestimmend |  | 1996-07-01 | 1996-07-01 |
 | [131.5.22](131.5.22%20Verordnung%20%C3%BCber%20die%20Zuteilung%20der%20Gemeinde%20Courtepin%20zum%205.%20Friedensgerichtskreis%20des%20Seebezirks.md) | Verordnung über die Zuteilung der Gemeinde Courtepin zum 5. Friedensgerichtskreis des Seebezirks |  | 2003-01-01 | 2003-01-01 |
 | [131.5.23](131.5.23%20Verordnung%20%C3%BCber%20die%20provisorische%20%C3%84nderung%20der%20Friedensgerichtskreise%20des%20Greyerzbezirks.md) | Verordnung über die provisorische Änderung der Friedensgerichtskreise des Greyerzbezirks |  | 2004-01-01 | 2004-01-01 |
+| [131.5.24](131.5.24%20Verordnung%20%C3%BCber%20die%20provisorische%20%C3%84nderung%20der%20Friedensgerichtskreise%20des%20Glanebezirks.md) | Verordnung über die provisorische Änderung der Friedensgerichtskreise des Glanebezirks |  | 2005-01-01 | 2005-01-01 |
 | [131.5.31](131.5.31%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Friedensrichter%2C%20der%20Beisitzer%20und%20der%20Friedensgerichtsschreiber.md) | Verordnung über die Besoldungen der Friedensrichter, der Beisitzer und der Friedensgerichtsschreiber |  | 2004-01-01 | 2004-01-01 |

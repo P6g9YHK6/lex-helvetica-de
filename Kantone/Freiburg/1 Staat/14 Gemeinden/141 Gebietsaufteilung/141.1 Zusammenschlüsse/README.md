@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Erlasse
 
@@ -73,3 +73,9 @@
 | [141.1.72](141.1.72%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Berlens%20und%20M%C3%A9zi%C3%A8res.md) | Dekret über den Zusammenschluss der Gemeinden Berlens und Mézières |  | 2004-01-01 | 2004-01-01 |
 | [141.1.73](141.1.73%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Middes%20und%20Torny-le-Grand.md) | Dekret über den Zusammenschluss der Gemeinden Middes und Torny-le-Grand |  | 2004-01-01 | 2004-01-01 |
 | [141.1.74](141.1.74%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Aumont%2C%20Frasses%2C%20Granges-de-Vesin%20und%20Montet%20%28Broye%29.md) | Dekret über den Zusammenschluss der Gemeinden Aumont, Frasses, Granges-de-Vesin und Montet (Broye) |  | 2004-01-01 | 2004-01-01 |
+| [141.1.75](141.1.75%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Cugy%20und%20Vesin.md) | Dekret über den Zusammenschluss der Gemeinden Cugy und Vesin |  | 2005-01-01 | 2005-01-01 |
+| [141.1.76](141.1.76%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Lussy%20und%20Villarimboud.md) | Dekret über den Zusammenschluss der Gemeinden Lussy und Villarimboud |  | 2005-01-01 | 2005-01-01 |
+| [141.1.79](141.1.79%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Cordast%20und%20Gurmels.md) | Dekret über den Zusammenschluss der Gemeinden Cordast und Gurmels |  | 2005-01-01 | 2005-01-01 |
+| [141.1.80](141.1.80%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Delley%20und%20Portalban.md) | Dekret über den Zusammenschluss der Gemeinden Delley und Portalban |  | 2005-01-01 | 2005-01-01 |
+| [141.1.81](141.1.81%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Chapelle%20%28Broye%29%20und%20Cheiry.md) | Dekret über den Zusammenschluss der Gemeinden Chapelle (Broye) und Cheiry |  | 2005-01-01 | 2005-01-01 |
+| [141.1.82](141.1.82%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Praratoud%20und%20Surpierre.md) | Dekret über den Zusammenschluss der Gemeinden Praratoud und Surpierre |  | 2005-01-01 | 2005-01-01 |
