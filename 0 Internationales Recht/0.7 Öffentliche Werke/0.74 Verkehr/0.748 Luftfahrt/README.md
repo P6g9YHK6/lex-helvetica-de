@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,7 @@
 | [0.748.127.195.18](0.748.127.195.18%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20dem%20Grossherzogtum%20Luxemburg%20%281951%29.md) | Abkommen vom 9. April 1951 über den Luftverkehr zwischen der Schweiz und dem Grossherzogtum Luxemburg |  | 1953-02-27 | 1953-02-27 ([AS 1953 1207](https://fedlex.data.admin.ch/eli/oc/1953/1207_1233_1275)) |
 | [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Abkommen%20mit%20der%20Islamischen%20Republik%20Mauretanien%20%C3%BCber%20den%20Luftlinienverkehr%20%281979%29.md) | Abkommen vom 13. März 1979 zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Mauretanien über den Luftlinienverkehr (mit Anhang) |  | 1980-04-10 | 1980-04-10 ([AS 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
+| [0.748.127.195.94](0.748.127.195.94%20Zweiseitiges%20Abkommen%20mit%20der%20Bundesrepublik%20Nigeria%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Zweiseitiges Abkommen vom 12. September 1980 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Nigeria über den Luftverkehr (mit Anhang) |  | 1981-11-19 | 1981-11-19 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.196.27](0.748.127.196.27%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20der%20Republik%20Panama%20%281964%29.md) | Abkommen vom 21. April 1964 über Luftverkehrslinien zwischen der Schweizerischen Eidgenossenschaft und der Republik Panama |  | 1966-03-29 | 1966-03-29 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.196.36](0.748.127.196.36%20Provisorische%20Vereinbarung%20mit%20den%20Niederlanden%20betreffend%20Luftverkehrslinien%20%281949%29.md) | Provisorische Vereinbarung vom 7. März 1949 zwischen der Schweiz und den Niederlanden betreffend Luftverkehrslinien |  | 1949-03-07 | 1962-11-01 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.49](0.748.127.196.49%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Polen%20%C3%BCber%20den%20zivilen%20Luftverkehr%20%281961%29.md) | Abkommen vom 18. Mai 1961 zwischen dem Schweizerischen Bundesrat und der Regierung der Volksrepublik Polen über den zivilen Luftverkehr |  | 1963-05-13 | 1970-07-27 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
