@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [466](466%20Reglement%20%C3%BCber%20die%20Diplomierung%20beim%20Schweizerischen%20Musikp%C3%A4dagogischen%20Verband%20in%20Luzern.md) | Reglement über die Diplomierung beim Schweizerischen Musikpädagogischen Verband in Luzern |  | 1999-06-30 | 1999-06-30 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 1993-12-01 |
+| [62](62%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20der%20Amtsgerichtsschreiber.md) | Verordnung über die Prüfung der Amtsgerichtsschreiber |  | 2005-03-01 | 2005-03-01 |
 | [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2003-07-01 |
 | [645](645%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HStG%29.md) | Gesetz über die Handänderungssteuer | HStG | 2005-01-01 | 2005-01-01 |
 | [647](647%20Gesetz%20%C3%BCber%20die%20Grundst%C3%BCckgewinnsteuer%20%28GGStG%29.md) | Gesetz über die Grundstückgewinnsteuer | GGStG | 2005-01-01 | 2005-01-01 |
