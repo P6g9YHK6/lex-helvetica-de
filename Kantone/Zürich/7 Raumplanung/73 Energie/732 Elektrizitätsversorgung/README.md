@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [732.1](732.1%20Gesetz%20betreffend%20die%20Elektrizit%C3%A4tswerke%20des%20Kantons%20Z%C3%BCrich%20%28EKZ-Gesetz%29.md) | Gesetz betreffend die Elektrizitätswerke des Kantons Zürich | EKZ-Gesetz | 1992-07-26 | 1992-07-26 |
 | [732.11](732.11%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Verwaltung%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%E2%80%A6%20%28EKZ-Verordnung%29.md) | Verordnung über die Organisation und Verwaltung der Elektrizitätswerke des Kantons Zürich | EKZ-Verordnung | 1985-10-01 | 1985-10-01 |
 | [732.2](732.2%20Beschluss%20des%20Kantonsrates%20betreffend%20Beteiligung%20des%20Kantons%20Z%C3%BCrich%20beim%20Erwerb%20der%20Kraftwerke%E2%80%A6.md) | Beschluss des Kantonsrates betreffend Beteiligung des Kantons Zürich beim Erwerb der Kraftwerke Beznau-Löntsch durch Übernahme von 38% oder 13 680 Stück der Aktien dieser Gesellschaft |  | 1914-07-06 | 1914-07-06 |
 | [732.212](732.212%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Grundkapitals%20der%20Elektrizit%C3%A4tswerke%20des%20Kantons%E2%80%A6.md) | Beschluss des Kantonsrates über die Erhöhung des Grundkapitals der Elektrizitätswerke des Kantons Zürich |  | 1975-09-29 | 1975-09-29 |
