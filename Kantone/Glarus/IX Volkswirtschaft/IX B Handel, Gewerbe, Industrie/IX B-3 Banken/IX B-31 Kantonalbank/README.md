@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IX B/31/1](IX%20B-31-1%20Gesetz%20%C3%BCber%20die%20Glarner%20Kantonalbank%20%28Kantonalbankgesetz%29.md) | Gesetz über die Glarner Kantonalbank | Kantonalbankgesetz | 2004-01-01 | 2004-01-01 |
 | [IX B/31/3](IX%20B-31-3%20Beschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20des%20Dotationskapitals%20der%20Glarner%20Kantonalbank.md) | Beschluss über die Erhöhung des Dotationskapitals der Glarner Kantonalbank |  | 1992-11-18 | 1992-11-18 |
 | [IX B/31/4](IX%20B-31-4%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Jahresentsch%C3%A4digung%20der%20Bankkommissionsmitglieder.md) | Beschluss über die Festsetzung der Jahresentschädigung der Bankkommissionsmitglieder | Entschädigungsreglement Glarner Kantonalbank | 1999-01-01 | 1999-01-01 |
