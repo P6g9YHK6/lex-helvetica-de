@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [4](4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/) | Kirche, Kultur, Ausbildung und Wissenschaft | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/41%20Kirche/">41</a> Kirche (11)<br>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/42%20Kultur/">42</a> Kultur (1)<br>📂 <a href="4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/43%20Ausbildung%20und%20Wissenschaft/">43</a> Ausbildung und Wissenschaft (3)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/66%20Steuern%20und%20Abgaben/">66</a> Steuern und Abgaben (1)<br>📂 <a href="6%20Finanzen%2C%20Regalien/68%20Regalien/">68</a> Regalien (3)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/71%20Enteignung/">71</a> Enteignung (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/73%20%C3%96ffentliche%20Werke/">73</a> Öffentliche Werke (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Energie/">74</a> Energie (1)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/75%20Wasser/">75</a> Wasser (2)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/76%20Verkehr/">76</a> Verkehr (2)</details> |
-| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/84%20Sozialversicherung/">84</a> Sozialversicherung (2)</details> |
+| [8](8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/) | Gesundheit, Arbeit, soziale Sicherheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/81%20Gesundheit/">81</a> Gesundheit (1)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/84%20Sozialversicherung/">84</a> Sozialversicherung (2)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20soziale%20Sicherheit/85%20Wohnungswesen/">85</a> Wohnungswesen (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)<br>📂 <a href="9%20Volkswirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
