@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.831.109.232.12](0.831.109.232.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Kanada%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 24. Februar 1994 zur Durchführung des Abkommens vom 24. Februar 1994 zwischen der Schweizerischen Eidgenossenschaft und Kanada über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4296](https://fedlex.data.admin.ch/eli/oc/1995/4296_4296_4296)) |
 | [0.831.109.232.2](0.831.109.232.2%20Vereinbarung%20%C3%BCber%20Soziale%20Sicherheit%20mit%20Quebec%20%28mit%20Schlussprotokoll%29.md) | Vereinbarung vom 25. Februar 1994 über Soziale Sicherheit zwischen der Schweizerischen Eidgenossenschaft und Quebec (mit Schlussprotokoll) |  | 1995-10-01 | 1995-10-01 ([AS 1995 4282](https://fedlex.data.admin.ch/eli/oc/1995/4282_4282_4282)) |
 | [0.831.109.232.22](0.831.109.232.22%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20der%20Vereinbarung%20mit%20Quebec%20%C3%BCber%20Soziale%20Sicherheit%20%281994%29.md) | Verwaltungsvereinbarung vom 25. Februar 1994 zur Durchführung der Vereinbarung zwischen der Schweizerischen Eidgenossenschaft und Quebec über Soziale Sicherheit |  | 1995-10-01 | 1995-10-01 ([AS 1995 4311](https://fedlex.data.admin.ch/eli/oc/1995/4311_4311_4311)) |
+| [0.831.109.245.1](0.831.109.245.1%20Abkommen%20mit%20der%20Republik%20Chile%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 20. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile über Soziale Sicherheit |  | 1998-03-01 | 1998-03-01 ([AS 2000 2077](https://fedlex.data.admin.ch/eli/oc/2000/315)) |
 | [0.831.109.258.1](0.831.109.258.1%20Abkommen%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%20Sicherheit%20%281995%29.md) | Abkommen vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 1997 1458](https://fedlex.data.admin.ch/eli/oc/1997/1458_1458_1458)) |
 | [0.831.109.258.12](0.831.109.258.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Zypern%20%C3%BCber%20Soziale%E2%80%A6%20%281998%29.md) | Verwaltungsvereinbarung vom 20. Mai 1998 zur Durchführung des Abkommens vom 30. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über Soziale Sicherheit |  | 1997-01-01 | 1997-01-01 ([AS 2001 2537](https://fedlex.data.admin.ch/eli/oc/2001/376)) |
 | [0.831.109.291.1](0.831.109.291.1%20Abkommen%20mit%20der%20Republik%20Kroatien%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 9. April 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 1998 2157](https://fedlex.data.admin.ch/eli/oc/1998/2157_2157_2157)) |
