@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [74](74%20Tierschutz/) | Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="74%20Tierschutz/741.111%20Regierungsratsbeschluss%20betreffend%20den%20Schutz%20der%20Weinbergschnecke.md">741.111</a> Regierungsratsbeschluss betreffend den Schutz der Weinbergschnecke</details> |
 | [76](76%20Jagd/) | Jagd | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="76%20Jagd/761.100%20Gesetz%20%C3%BCber%20die%20Jagd%20%28JWG%29.md">761.100</a> Gesetz über die Jagd</details> |
 | [77](77%20Fischerei/) | Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="77%20Fischerei/772.111.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md">772.111.1</a> Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee<br>📄 <a href="77%20Fischerei/772.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md">772.310</a> Kantonsratsbeschluss über den Beitritt zum Konkordat über die Fischerei im Zugersee<br>📄 <a href="77%20Fischerei/772.310.1%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md">772.310.1</a> Konkordat über die Fischerei im Zugersee<br>📄 <a href="77%20Fischerei/772.411.1%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md">772.411.1</a> Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee<br>📄 <a href="77%20Fischerei/772.511.1%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.%20Gallen%20%C3%BCber%20die%20Schwebenetzfischerei%20im%20Z%C3%BCrich-Obersee.md">772.511.1</a> Vertrag zwischen den Kantonen Schwyz und St. Gallen über die Schwebenetzfischerei im Zürich-Obersee</details> |
-| [78](78%20Verkehr/) | Verkehr | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20%C3%96ffentlicher%20Verkehr/">781</a> Öffentlicher Verkehr (7)<br>📂 <a href="78%20Verkehr/783%20Luftseilbahnen%2C%20Ski-%20und%20Schr%C3%A4glifte/">783</a> Luftseilbahnen, Ski- und Schräglifte (4)<br>📂 <a href="78%20Verkehr/784%20Schifffahrt/">784</a> Schifffahrt (6)<br>📂 <a href="78%20Verkehr/785%20Luftfahrt/">785</a> Luftfahrt (2)</details> |
+| [78](78%20Verkehr/) | Verkehr | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20%C3%96ffentlicher%20Verkehr/">781</a> Öffentlicher Verkehr (8)<br>📂 <a href="78%20Verkehr/783%20Luftseilbahnen%2C%20Ski-%20und%20Schr%C3%A4glifte/">783</a> Luftseilbahnen, Ski- und Schräglifte (4)<br>📂 <a href="78%20Verkehr/784%20Schifffahrt/">784</a> Schifffahrt (6)<br>📂 <a href="78%20Verkehr/785%20Luftfahrt/">785</a> Luftfahrt (2)</details> |
