@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX D](IX%20D/) | Erlasse ohne SR-Nummer | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D/63%20Tierwirtschaftliche%20Produkte/">IX D/63</a> Tierwirtschaftliche Produkte (7)</details> |
+| [IX D](IX%20D/) | Erlasse ohne SR-Nummer | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20D/63%20Tierwirtschaftliche%20Produkte/">IX D/63</a> Tierwirtschaftliche Produkte (8)</details> |
