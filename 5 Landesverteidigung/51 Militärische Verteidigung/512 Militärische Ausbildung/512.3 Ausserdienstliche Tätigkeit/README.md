@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [512.31](512.31%20Verordnung%20%C3%BCber%20das%20Schiesswesen%20ausser%20Dienst%20%28Schiessverordnung%29.md) | Verordnung vom 5. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung) |  | 2004-01-01 | 2004-01-01 ([AS 2003 5119](https://fedlex.data.admin.ch/eli/oc/2003/754)) |
 | [512.311](512.311%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Schiesswesen%20ausser%20Dienst%20%28Schiessverordnung%20des%20VBS%29.md) | Verordnung des VBS vom 11. Dezember 2003 über das Schiesswesen ausser Dienst (Schiessverordnung des VBS) |  | 2004-01-01 | 2004-01-01 ([AS 2004 1](https://fedlex.data.admin.ch/eli/oc/2004/1)) |
 | [512.312](512.312%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Schiesskurse%20%28Schiesskursverordnung%29.md) | Verordnung des VBS vom 11. Dezember 2003 über die Schiesskurse (Schiesskursverordnung) |  | 2004-01-01 | 2004-01-01 ([AS 2004 45](https://fedlex.data.admin.ch/eli/oc/2004/2)) |
+| [512.313](512.313%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Schiesskommissionsverordnung%29.md) | Verordnung des VBS über die Organisation und die Aufgaben der Schiesskommissionen (Schiesskommissionsverordnung) |  | 2004-01-01 | 2004-01-01 ([AS 2004 55](https://fedlex.data.admin.ch/eli/oc/2004/3)) |
 | [512.318](512.318%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Munitionspreise%20im%20Schiesswesen%20ausser%20Dienst.md) | Verordnung des VBS vom 11. Dezember 2002 über die Munitionspreise im Schiesswesen ausser Dienst |  | 2003-01-01 | 2003-01-01 ([AS 2002 4204](https://fedlex.data.admin.ch/eli/oc/2002/680)) |
 | [512.38](512.38%20Verordnung%20%C3%BCber%20die%20ausserdienstliche%20T%C3%A4tigkeit%20der%20Truppe%20%28VATT%29.md) | Verordnung über die ausserdienstliche Tätigkeit der Truppe (VATT) | VATT | 2004-01-01 | 2004-01-01 ([AS 2003 4019](https://fedlex.data.admin.ch/eli/oc/2003/584)) |
