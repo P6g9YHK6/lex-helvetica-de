@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [20.1103](20.1103%20Regierungsratsbeschluss%20betreffend%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen.md) | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen |  | 1942-04-18 | 1942-04-30 |
 | [20.1241](20.1241%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Verordnung zum Bundesgesetz über die Heimarbeit |  | 1995-06-01 | 1995-06-01 |
 | [20.1311](20.1311%20Reglement%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20hauswirtschaftliche%20Arbeitnehmer.md) | Reglement über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer |  | 1988-10-01 | 1988-10-01 |
+| [20.1321](20.1321%20Reglement%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitnehmer.md) | Reglement über den Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmer |  | 1998-05-01 | 1998-05-01 |
