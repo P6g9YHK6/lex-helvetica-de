@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [0.631.242.349](0.631.242.349%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrollierung%20des%20Verkehrs%20mit%20Getr%C3%A4nken%20mit%20Frankreich%20%281877%29.md) | Übereinkunft vom 10. August 1877 betreffend die Kontrollierung des Verkehrs  mit Getränken zwischen der Schweiz und Frankreich |  | 1878-04-10 | 1878-04-10 ([AS 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Zusatzerkl%C3%A4rung%20zur%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrolle%20des%20Getr%C3%A4nkeverkehrs%20mit%20Frankreich%20%281897%29.md) | Zusatzerklärung vom 30. Juli/18. August 1897 zur Übereinkunft  vom 10. August 1877 betreffend die Kontrolle des  Getränkeverkehrs zwischen der Schweiz und Frankreich |  | 1897-08-18 | 1897-08-18 ([AS 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
+| [0.631.252.913.65](0.631.252.913.65%20%C3%9Cbereinkunft-3.%20Januar%201909%20zwischen%20der%20Grossherzoglichen%20Generaldirektion%20der%20Badischen%E2%80%A6%20%281908%29.md) | Übereinkunft vom 3. Dezember 1908/3. Januar 1909 zwischen der  Grossherzoglichen Generaldirektion der Badischen  Staatseisenbahnen in Karlsruhe und der Direktion des II.  schweizerischen Zollgebietes in Schaffhausen betreffend die  schweizerische Zollabfertigung der Züge in Erzingen,  Schaffhausen-Bahnhof und Thayngen in Bezug auf den  Güterverkehr |  | 1909-01-01 | 1909-01-01 ([AS 32 711](https://fedlex.data.admin.ch/eli/oc/32/711_719_726)) |
