@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.931](416.931%20Errichtung%20einer%20H%C3%B6heren%20Wirtschafts-%20und%20Verwaltungsschule.md) | Errichtung einer Höheren Wirtschafts- und Verwaltungsschule |  | 1972-05-31 | 1972-05-31 |
+| [416.932](416.932%20Abkommen%20zwischen%20den%20Kantonen%20Solothurn%20und%20Aargau%20%C3%BCber%20die%20gemeinsame%20F%C3%BChrung%20der%20H%C3%B6heren%E2%80%A6.md) | Abkommen zwischen den Kantonen Solothurn und Aargau über die gemeinsame Führung der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten |  | 1972-10-16 | 1972-10-16 |
