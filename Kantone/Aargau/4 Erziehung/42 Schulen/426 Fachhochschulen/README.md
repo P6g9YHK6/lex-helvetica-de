@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,5 @@
 | [426.716](426.716%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Information%20and%20Communications%20Technology%E2%80%A6.md) | Verordnung über den Diplomstudiengang Information and Communications Technology Management / Wirtschaftsinformatik | AFHV ICT-Management / Wirtschaftsinformatik | 2004-03-01 | 2004-03-01 |
 | [426.717](426.717%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Betriebs%C3%B6konomie%20%28AFHV%20Betriebs%C3%B6konomie%29.md) | Verordnung über den Diplomstudiengang Betriebsökonomie | AFHV Betriebsökonomie | 2004-05-01 | 2004-05-01 |
 | [426.719](426.719%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Industrial%20Design%E2%80%A6%20%28AFHV%20Industrial%20Design%20und%20Medienkunst%29.md) | Verordnung über die Diplomstudiengänge Industrial Design und Medienkunst | AFHV Industrial Design und Medienkunst | 2004-05-01 | 2004-05-01 |
+| [426.721](426.721%20Verordnung%20%C3%BCber%20die%20Nachdiplomstudieng%C3%A4nge%20und%20Nachdiplomkurse%20%28AFHV%20NDS-NDK%29.md) | Verordnung über die Nachdiplomstudiengänge und Nachdiplomkurse | AFHV NDS/NDK | 2005-01-01 | 2005-01-01 |
+| [426.731](426.731%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Sozialarbeit%E2%80%A6%20%28AFHV%20Sozialarbeit%20und%20Sozialp%C3%A4dagogik%29.md) | Verordnung über die Diplomstudiengänge Sozialarbeit und Sozialpädagogik | AFHV Sozialarbeit und Sozialpädagogik | 2005-01-01 | 2005-01-01 |
