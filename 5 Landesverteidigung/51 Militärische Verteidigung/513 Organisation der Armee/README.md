@@ -18,5 +18,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [513.1](513.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28Armeeorganisation%2C%20AO%29.md) | Verordnung der Bundesversammlung vom 4. Oktober 2002 über die Organisation der Armee (Armeeorganisation, AO) | AO | 2004-01-01 | 2004-01-01 ([AS 2003 4027](https://fedlex.data.admin.ch/eli/oc/2003/585)) |
-| [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA%29.md) | Verordnung vom 16. November 1994 über die Organisation der Armee (VOA) | VOA | 1995-01-01 | 2002-05-01 ([AS 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |
+| [513.11](513.11%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA%29.md) | Verordnung vom 26. November 2003 über die Organisation der Armee (VOA) | VOA | 2004-01-01 | 2004-01-01 ([AS 2003 4731](https://fedlex.data.admin.ch/eli/oc/2003/685)) |
 | [513.111](513.111%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Organisation%20der%20Armee%20%28VOA-VBS%29.md) | Verordnung des VBS vom 19. Dezember 1994 über die Organisation der Armee (VOA-VBS) | VOA-VBS | 1995-01-01 | 2002-05-01 ([AS 2002 892](https://fedlex.data.admin.ch/eli/oc/2002/158)) |
