@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.981](0.946.291.981%20Provisorisches%20Handelsabkommen%20mit%20Brasilien%20%281936%29.md) | Provisorisches Handelsabkommen vom 24. Juli 1936 zwischen der Schweiz und Brasilien |  | 1936-08-01 | 1936-08-01 ([AS 52 647](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.451](0.946.292.451%20Handelsvertrag%20mit%20Chile%20%281897%29.md) | Handelsvertrag vom 31. Oktober 1897 zwischen der Schweiz und Chile |  | 1899-01-31 | 1899-01-31 ([AS 17 70](https://fedlex.data.admin.ch/eli/oc/17/70_51_55)) |
+| [0.946.292.451.1](0.946.292.451.1%20Zusatz-Handelsabkommen%20mit%20Chile%20%28mit%20Briefwechsel%29.md) | Zusatz-Handelsabkommen vom 17. Juni 1955 zwischen der Schweiz und Chile (mit Briefwechsel) |  | 1955-07-01 | 1955-07-01 ([AS 1955 687](https://fedlex.data.admin.ch/eli/oc/1955/687_705_713)) |
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Zahlungsabkommen%20zwischen%20der%20Schweizerischen%20Regierung%20und%20der%20K%C3%B6niglich%E2%80%A6%20%28mit%20Prot.%20und%20Annex%20I%2C%20II%29.md) | Zahlungsabkommen vom 6. April 1950 zwischen der Schweizerischen Regierung und der Königlich Ägyptischen Regierung (mit Prot. und Annex I, II) |  | 1950-04-01 | 1954-06-02 ([AS 1954 671](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protokoll%20zum%20Zahlungsabkommen%20zwischen%20der%20schweizerischen%20Regierung%20und%20der%20K%C3%B6niglich%E2%80%A6%20%281951%29.md) | Protokoll vom 26. Dezember 1951 zum Zahlungsabkommen vom 6. April 1950 zwischen der schweizerischen Regierung und der Königlich Ägyptischen Regierung |  | 1952-01-01 | 1952-01-01 ([AS 1951 1364](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
