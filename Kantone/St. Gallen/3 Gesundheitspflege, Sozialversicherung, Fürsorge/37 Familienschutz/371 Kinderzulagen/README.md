@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [371.519](371.519%20Vereinbarung%20%C3%BCber%20die%20Abrechnung%20mit%20der%20Familienausgleichskasse.md) | Vereinbarung über die Abrechnung mit der Familienausgleichskasse |  | 1980-08-19 | 1980-08-19 |
 | [371.520](371.520%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Familienausgleichskassen.md) | Interkantonale Vereinbarung über die Zuständigkeit der Familienausgleichskassen |  | 1989-02-20 | 1989-02-20 |
 | [371.521](371.521%20Vereinbarung%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20Kanton%20Zug%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%E2%80%A6.md) | Vereinbarung zwischen dem Kanton St.Gallen und dem Kanton Zug über die Zuständigkeit der Familienausgleichskassen |  | 1999-12-18 | 1999-12-18 |
+| [371.522](371.522%20Vereinbarung%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20Kanton%20Glarus%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%E2%80%A6.md) | Vereinbarung zwischen dem Kanton St.Gallen und dem Kanton Glarus über die Zuständigkeit der Familienausgleichskassen |  | 2002-01-28 | 2002-01-28 |
