@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -17,5 +17,6 @@
 | [215.531.2](215.531.2%20Reglement%20%C3%BCber%20Aufnahme%20und%20Promotion%20im%20Lehramtskurs.md) | Reglement über Aufnahme und Promotion im Lehramtskurs |  | 1982-02-15 | 1982-02-15 |
 | [215.532.3](215.532.3%20Reglement%20betreffend%20den%20%C3%9Cbertritt%20aus%20der%20Seminarabteilung%20Talhof%20in%20die%20kantonalen%E2%80%A6.md) | Reglement betreffend den Übertritt aus der Seminarabteilung Talhof in die kantonalen Lehrerseminarien |  | 1978-02-15 | 1978-02-15 |
 | [215.539.3](215.539.3%20Grossratsbeschluss%20%C3%BCber%20den%20Einbau%20einer%20Mensa%20und%20weitere%20Erg%C3%A4nzungs-%20und%20Restaurationsarbeiten%E2%80%A6.md) | Grossratsbeschluss über den Einbau einer Mensa und weitere Ergänzungs- und Restaurationsarbeiten im Lehrerseminar Mariaberg in Rorschach |  | 1975-04-03 | 1975-04-03 |
+| [215.552.1](215.552.1%20Aufnahmereglement%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars.md) | Aufnahmereglement des Arbeits- und Hauswirtschaftslehrerinnenseminars |  | 1983-10-16 | 1983-10-16 |
 | [215.552.2](215.552.2%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Vereinbarung über den Besuch des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars St.Gallen durch Schülerinnen aus dem Kanton Appenzell A.Rh. |  | 1973-01-01 | 1973-01-01 |
 | [215.559](215.559%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Grossratsbeschluss über den Neubau des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars in Gossau |  | 1981-01-01 | 1981-01-01 |
