@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 164](https://img.shields.io/badge/Erlasse-164-A3261F)
+![Erlasse: 165](https://img.shields.io/badge/Erlasse-165-A3261F)
 
 ## Bereiche
 
@@ -12,7 +12,7 @@
 | [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (11)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (2)<br>📂 <a href="2%20Privatrecht/26%20Notariat/">26</a> Notariat - Beglaubigungen (4)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (6)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafprozess - Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/34%20STRAF-%20und%20Massnahmenvollzug/">34</a> STRAF- und Massnahmenvollzug (2)</details> |
 | [4](4%20Bildung/) | Bildung - Kultur - Sport | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Schule/">41</a> Schule (10)<br>📂 <a href="4%20Bildung/43%20Hochschulen/">43</a> Hochschulen (4)<br>📂 <a href="4%20Bildung/48%20Kulturelle%20Angelegenheiten/">48</a> Kulturelle Angelegenheiten (3)</details> |
-| [5](5%20Landesverteidigung/) | Landesverteidigung - Polizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)<br>📂 <a href="5%20Landesverteidigung/55%20Polizei/">55</a> Polizei (2)</details> |
+| [5](5%20Landesverteidigung/) | Landesverteidigung - Polizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)<br>📂 <a href="5%20Landesverteidigung/55%20Polizei/">55</a> Polizei (3)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzhaushalt%20des%20Staates/">61</a> Finanzhaushalt des Staates (1)<br>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (18)</details> |
 | [7](7%20Raumordnung/) | Raumordnung - Energie - Verkehr | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumordnung/72%20NATUR-%20und%20Heimatschutz/">72</a> NATUR- und Heimatschutz - Tierschutz (5)<br>📂 <a href="7%20Raumordnung/73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/">73</a> Schutz Gegen FEUER- und Elementarschäden (2)<br>📂 <a href="7%20Raumordnung/74%20%C3%96ffentliche%20Werke/">74</a> Öffentliche Werke (3)<br>📂 <a href="7%20Raumordnung/75%20%C3%96ffentliche%20Sachen/">75</a> Öffentliche Sachen (3)<br>📂 <a href="7%20Raumordnung/76%20Enteignung/">76</a> Enteignung (4)<br>📂 <a href="7%20Raumordnung/77%20Energie/">77</a> Energie (3)<br>📂 <a href="7%20Raumordnung/78%20Verkehr/">78</a> Verkehr (7)</details> |
 | [8](8%20Umweltschutz/) | Umweltschutz - Gesundheit - Sozialwesen | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Umweltschutz/81%20Umweltschutz/">81</a> Umweltschutz (1)<br>📂 <a href="8%20Umweltschutz/82%20Gesundheit/">82</a> Gesundheit (6)<br>📂 <a href="8%20Umweltschutz/83%20Sozialhilfe%20und%20Sozialvorsorge/">83</a> Sozialhilfe und Sozialvorsorge (7)<br>📂 <a href="8%20Umweltschutz/84%20Sozialversicherungen/">84</a> Sozialversicherungen (8)<br>📂 <a href="8%20Umweltschutz/86%20Arbeit/">86</a> Arbeit (4)<br>📂 <a href="8%20Umweltschutz/87%20Wohnverh%C3%A4ltnisse/">87</a> Wohnverhältnisse (1)</details> |
