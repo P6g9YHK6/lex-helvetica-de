@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | [312.3](312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide%20%28Mitteilungsverordnung%29.md) | Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung) |  | 2000-01-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [312.4](312.4%20Bundesgesetz%20%C3%BCber%20die%20Teilung%20eingezogener%20Verm%C3%B6genswerte%20%28TEVG%29.md) | Bundesgesetz vom 19. März 2004 über die Teilung eingezogener Vermögenswerte (TEVG) | TEVG | 2004-08-01 | 2004-08-01 ([AS 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [312.5](312.5%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28Opferhilfegesetz%2C%20OHG%29.md) | Bundesgesetz vom 4. Oktober 1991 über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) | OHG | 1993-01-01 | 2002-10-01 ([AS 2002 2997](https://fedlex.data.admin.ch/eli/oc/2002/431)) |
+| [312.8](312.8%20Bundesgesetz%20%C3%BCber%20die%20verdeckte%20Ermittlung%20%28BVE%29.md) | Bundesgesetz vom 20. Juni 2003 über die verdeckte Ermittlung (BVE) | BVE | 2005-01-01 | 2005-01-01 ([AS 2004 1409](https://fedlex.data.admin.ch/eli/oc/2004/177)) |
