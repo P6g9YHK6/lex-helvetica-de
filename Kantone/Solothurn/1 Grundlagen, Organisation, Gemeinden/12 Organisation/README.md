@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -14,3 +14,4 @@
 | [125](125%20Gerichte/) | Gerichte | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="125%20Gerichte/125.7%20Obergericht/">125.7</a> Obergericht (7)<br>📂 <a href="125%20Gerichte/125.9%20Verwaltungsgerichtsbarkeit/">125.9</a> Verwaltungsgerichtsbarkeit (1)</details> |
 | [126](126%20Staatspersonal/) | Staatspersonal | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="126%20Staatspersonal/126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/">126.5</a> Staatliche Leistungen aus dem Anstellungsverhältnis (8)</details> |
 | [128](128%20Staatliche%20Kurse%20und%20Pr%C3%BCfungen/) | Staatliche Kurse und Prüfungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="128%20Staatliche%20Kurse%20und%20Pr%C3%BCfungen/128.1%20Kurse/">128.1</a> Kurse (2)</details> |
+| [129](129%20Notare/) | Notare | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="129%20Notare/129.12%20Notariats-Geb%C3%BChrentarif.md">129.12</a> Notariats-Gebührentarif</details> |
