@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [410](410%20Schulen/) | Schulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410%20Schulen/410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen.md">410.300</a> Ordnung über die Überschreitung der gesetzlichen Klassengrössen</details> |
 | [412](412%20Kinderg%C3%A4rten%20%C2%B7%20Primarschulen%20%C2%B7%20F%C3%B6rderangebote/) | Kindergärten · Primarschulen · Förderangebote | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="412%20Kinderg%C3%A4rten%20%C2%B7%20Primarschulen%20%C2%B7%20F%C3%B6rderangebote/412.210%20Beschluss%20des%20Regierungsrates%20betreffend%20Einschreibegeb%C3%BChr%20f%C3%BCr%20versp%C3%A4tete%20Anmeldungen%E2%80%A6.md">412.210</a> Beschluss des Regierungsrates betreffend Einschreibegebühr für verspätete Anmeldungen für die staatlichen Kindergärten</details> |
 | [414](414%20Lehrmittel%20%C2%B7%20Schulmaterial%20%C2%B7%20Schulbibliotheken/) | Lehrmittel · Schulmaterial · Schulbibliotheken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414%20Lehrmittel%20%C2%B7%20Schulmaterial%20%C2%B7%20Schulbibliotheken/414.300%20Ordnung%20f%C3%BCr%20das%20Verfahren%20bei%20der%20Beschaffung%20von%20Lehrmitteln.md">414.300</a> Ordnung für das Verfahren bei der Beschaffung von Lehrmitteln</details> |
 | [415](415%20Jugendhilfe%20%C2%B7%20Schulf%C3%BCrsorge/) | Jugendhilfe · Schulfürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="415%20Jugendhilfe%20%C2%B7%20Schulf%C3%BCrsorge/415.500%20Verordnung%20%C3%BCber%20Ferienversorgung%20und%20Freizeitbesch%C3%A4ftigung%20von%20Schulkindern.md">415.500</a> Verordnung über Ferienversorgung und Freizeitbeschäftigung von Schulkindern</details> |
