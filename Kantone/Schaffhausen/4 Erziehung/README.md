@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schule%20und%20Ausbildung/) | Schule und Ausbildung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule%20und%20Ausbildung/410%20Allgemeines/">410</a> Allgemeines (4)<br>📂 <a href="41%20Schule%20und%20Ausbildung/411%20Kindergarten%2C%20Primar-%20und%20Orientierungsschule%2C%20Sonderschule/">411</a> Kindergarten, Primar- und Orientierungsschule, Sonderschule (1)<br>📂 <a href="41%20Schule%20und%20Ausbildung/412%20Berufsbildung/">412</a> Berufsbildung (1)<br>📂 <a href="41%20Schule%20und%20Ausbildung/415%20Turnen%20und%20Sport/">415</a> Turnen und Sport (2)</details> |
+| [41](41%20Schule%20und%20Ausbildung/) | Schule und Ausbildung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schule%20und%20Ausbildung/410%20Allgemeines/">410</a> Allgemeines (6)<br>📂 <a href="41%20Schule%20und%20Ausbildung/411%20Kindergarten%2C%20Primar-%20und%20Orientierungsschule%2C%20Sonderschule/">411</a> Kindergarten, Primar- und Orientierungsschule, Sonderschule (1)<br>📂 <a href="41%20Schule%20und%20Ausbildung/412%20Berufsbildung/">412</a> Berufsbildung (1)<br>📂 <a href="41%20Schule%20und%20Ausbildung/415%20Turnen%20und%20Sport/">415</a> Turnen und Sport (2)</details> |
 | [42](42%20Forschung/) | Forschung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="42%20Forschung/420.001%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kredites%20zur%20F%C3%B6rderung%20der%20wissenschaftlichen%20Forschung.md">420.001</a> Verordnung über die Verwendung des Kredites zur Förderung der wissenschaftlichen Forschung</details> |
 | [44](44%20Sprache/) | Sprache - Kunst - Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="44%20Sprache/442%20Kunst%20und%20Literatur/">442</a> Kunst und Literatur (1)</details> |
 | [45](45%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="45%20Natur-%20und%20Heimatschutz/452%20Denkmalpflege/">452</a> Denkmalpflege (1)</details> |
