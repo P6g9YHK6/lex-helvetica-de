@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [75](75%20%C3%96ffentliche%20Sachen/) | Öffentliche Sachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20%C3%96ffentliche%20Sachen/750%20Allgemeine%20Bestimmungen/">750</a> Allgemeine Bestimmungen (2)</details> |
 | [76](76%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="76%20Enteignung/76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">76.61</a> Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung</details> |
 | [77](77%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Energie/773%20Wasserkr%C3%A4fte/">773</a> Wasserkräfte (1)</details> |
-| [78](78%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/782%20Eisenbahnen/">782</a> Eisenbahnen (1)</details> |
+| [78](78%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/782%20Eisenbahnen/">782</a> Eisenbahnen (1)<br>📂 <a href="78%20Verkehr/784%20Seilbahnen/">784</a> Seilbahnen (1)</details> |
