@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [611.102](611.102%20Verordnung%20betreffend%20die%20F%C3%BChrung%20des%20Finanzhaushaltes%20der%20Gemeinden%20%28VFFHGem%29.md) | Verordnung betreffend die Führung des Finanzhaushaltes der Gemeinden | VFFHGem | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20Reglement%20betreffend%20die%20Vertretung%20des%20Staates%20vor%20den%20Gerichten.md) | Reglement betreffend die Vertretung des Staates vor den Gerichten |  | 1989-06-09 | 1989-06-09 |
+| [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
 | [613.10](613.10%20Dekret%20betreffend%20die%20Gew%C3%A4hrung%20von%20Finanzhilfen%20zur%20Sanierung%20von%20Gemeinden%20mit%20prek%C3%A4ren%20Finanzen.md) | Dekret betreffend die Gewährung von Finanzhilfen zur Sanierung von Gemeinden mit prekären Finanzen |  | 2003-09-26 | 2003-09-26 |
 | [614.100](614.100%20Reglement%20betreffend%20das%20kantonale%20Finanzinspektorat%20%28RKFI%29.md) | Reglement betreffend das kantonale Finanzinspektorat | RKFI | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Subventionsgesetz%20%28SubG%29.md) | Subventionsgesetz | SubG | 1996-05-01 | 1996-05-01 |
