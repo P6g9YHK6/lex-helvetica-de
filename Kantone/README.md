@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,4 @@
 | [TG](Thurgau/) | Thurgau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (1)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (1)</details> |
 | [ZG](Zug/) | Zug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (1)</details> |
+| [ZH](Z%C3%BCrich/) | Zürich | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (1)</details> |
