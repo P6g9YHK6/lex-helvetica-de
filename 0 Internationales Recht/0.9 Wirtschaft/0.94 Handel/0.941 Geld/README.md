@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.941.3](0.941.3%20Edelmetalle/) | Edelmetalle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.941.3%20Edelmetalle/0.941.333.2%20Briefwechsel%20mit%20Spanien%20betreffend%20die%20Punzierung%20der%20Edelmetalle%20%281935%29.md">0.941.333.2</a> Briefwechsel vom 30. Oktober 1935 zwischen der Schweiz und Spanien betreffend die Punzierung der Edelmetalle</details> |
+| [0.941.3](0.941.3%20Edelmetalle/) | Edelmetalle | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.941.3%20Edelmetalle/0.941.316.3%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20amtlichen%20Punzen%20auf%E2%80%A6%20%281972%29.md">0.941.316.3</a> Abkommen vom 14. Februar 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die gegenseitige Anerkennung der amtlichen Punzen auf Uhrgehäusen aus Edelmetall<br>📄 <a href="0.941.3%20Edelmetalle/0.941.333.2%20Briefwechsel%20mit%20Spanien%20betreffend%20die%20Punzierung%20der%20Edelmetalle%20%281935%29.md">0.941.333.2</a> Briefwechsel vom 30. Oktober 1935 zwischen der Schweiz und Spanien betreffend die Punzierung der Edelmetalle</details> |
