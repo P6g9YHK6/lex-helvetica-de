@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [122](122%20Regierungsrat/) | Regierungsrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="122%20Regierungsrat/122.5%20Staatskanzlei/">122.5</a> Staatskanzlei (1)</details> |
 | [125](125%20Gerichte/) | Gerichte | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="125%20Gerichte/125.7%20Obergericht/">125.7</a> Obergericht (3)</details> |
