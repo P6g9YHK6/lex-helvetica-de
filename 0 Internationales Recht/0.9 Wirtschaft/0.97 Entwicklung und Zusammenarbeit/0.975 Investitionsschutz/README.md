@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [0.975.233.4](0.975.233.4%20Abkommen%20mit%20der%20Republik%20Estland%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 21. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-08-18 | 1993-08-18 ([AS 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
 | [0.975.235.8](0.975.235.8%20Abkommen%20mit%20der%20Republik%20Gambia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281993%29.md) | Abkommen vom 22. November 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Gambia über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1994-03-30 | 1994-03-30 ([AS 1999 2173](https://fedlex.data.admin.ch/eli/oc/1999/343)) |
 | [0.975.236.3](0.975.236.3%20Abkommen%20mit%20der%20Republik%20Ghana%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 8. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ghana über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-06-16 | 1993-06-16 ([AS 1999 1640](https://fedlex.data.admin.ch/eli/oc/1999/249)) |
+| [0.975.241.4](0.975.241.4%20Abkommen%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20mit%20der%20Republik%E2%80%A6%20%281993%29.md) | Abkommen vom 14. Oktober 1993 über die Förderung und den gegenseitigen Schutz von Investitionen zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1998-08-31 | 1998-08-31 ([AS 2004 4117](https://fedlex.data.admin.ch/eli/oc/2004/605)) |
 | [0.975.241.6](0.975.241.6%20Abkommen%20mit%20der%20Regierung%20von%20Hongkong%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281994%29.md) | Abkommen vom 22. September 1994 zwischen dem Schweizerischen Bundesrat und der Regierung von Hongkong über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1994-10-22 | 1994-10-22 ([AS 1999 2104](https://fedlex.data.admin.ch/eli/oc/1999/328)) |
 | [0.975.241.8](0.975.241.8%20Abkommen%20mit%20der%20Ungarischen%20Volksrepublik%20%C3%BCber%20die%20gegenseitige%20F%C3%B6rderung%20und%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 5. Oktober 1988 zwischen der Schweizerischen Eidgenossenschaft und der Ungarischen Volksrepublik über die gegenseitige Förderung und den Schutz von Investitionen (mit Prot.) |  | 1989-05-16 | 1989-05-16 ([AS 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
 | [0.975.245.8](0.975.245.8%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281990%29.md) | Abkommen vom 11. Dezember 1990 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1991-11-21 | 1991-11-21 ([AS 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
