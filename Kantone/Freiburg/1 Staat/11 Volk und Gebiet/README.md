@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [111](111%20Bev%C3%B6lkerung/) | Bevölkerung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111%20Bev%C3%B6lkerung/111.11%20Verordnung%20%C3%BCber%20die%20zivilrechtliche%20Bev%C3%B6lkerung.md">111.11</a> Verordnung über die zivilrechtliche Bevölkerung</details> |
+| [112](112%20Gebiet/) | Gebiet | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="112%20Gebiet/112.5%20Gesetz%20%C3%BCber%20die%20Verwaltungsbezirke.md">112.5</a> Gesetz über die Verwaltungsbezirke</details> |
 | [113](113%20Wappen/) | Wappen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="113%20Wappen/113.31%20Beschluss%20zur%20amtlichen%20Anerkennung%20der%20Wappen%20der%20Bezirke%20und%20Gemeinden.md">113.31</a> Beschluss zur amtlichen Anerkennung der Wappen der Bezirke und Gemeinden</details> |
 | [114](114%20B%C3%BCrgerrecht/) | Bürgerrecht - Niederlassung und Aufenthalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="114%20B%C3%BCrgerrecht/114.2%20Niederlassung%20und%20Aufenthalt/">114.2</a> Niederlassung und Aufenthalt (2)</details> |
 | [116](116%20Petitionsrecht/) | Petitionsrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="116%20Petitionsrecht/116.1%20Gesetz%20%C3%BCber%20das%20Petitionsrecht.md">116.1</a> Gesetz über das Petitionsrecht</details> |
