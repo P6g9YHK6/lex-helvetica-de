@@ -1,0 +1,875 @@
+---
+sr: "273"
+title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
+short: "BZP"
+eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010101/de"
+version_date: "2001-01-01"
+type: "Bundesgesetz"
+adopted: "1947-12-04"
+in_force_since: "1948-07-01"
+source_format: "pdf-a"
+---
+
+# Bundesgesetz über den Bundeszivilprozess
+
+vom 4. Dezember 1947 (Stand am 5. Dezember 2000)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf die Artikel 106–114 der Bundesverfassung[^preamble-1],[^preamble-2] nach Einsicht in eine Botschaft des Bundesrates vom 14. März 1947[^preamble-3]
+
+beschliesst:
+
+[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
+[^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
+[^preamble-3]: BBl 1947 I 989
+
+## Erster Titel: Anwendungsbereich des Gesetzes und Zuständigkeit
+
+### Art. 1 <a id="art-1"></a>
+
+Anwendungs- [^art_1-1] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als bereich einziger Instanz zu beurteilenden Streitsachen, die in Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-2] angeführt sind.[^art_1-3]
+
+<sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, neunten und zehnten Titels des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-4], soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
+
+[^art_1-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
+[^art_1-2]: SR 173.110
+[^art_1-3]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
+[^art_1-4]: Dem neunten und zehnten Titel des OG, in der Fassung vom 16. Dez. 1943, entsprechen heute die siebenten und achten Titel in der Fassung vom 20. Dez. 1968.
+
+### Art. 2 <a id="art-2"></a>
+
+Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach eidgenössischem oder kantonalem Recht ein Gerichtsstand in der Schweiz begründet ist.
+
+<sup>2</sup> Die Vereinbarung eines Gerichtsstandes in der Schweiz bindet das Bundesgericht nicht; es kann die Klage von Amtes wegen zurückweisen. Hat jedoch eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung in der Schweiz oder ist nach dem Bundesgesetz vom 18. Dezember 1987[^art_2-2] über das Internationale Privatrecht auf den Streitgegenstand schweizerisches Recht anzuwenden, so ist das Bundesgericht zur Annahme der Klage verpflichtet.[^art_2-3]
+
+[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
+[^art_2-2]: SR 291
+[^art_2-3]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 (SR 291).
+
+## Zweiter Titel: Allgemeine Grundsätze des Verfahrens
+
+### Richterpflicht
+
+#### Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Der Richter prüft von Amtes wegen die Zulässigkeit der Klage und aller weiteren Prozesshandlungen.
+
+<sup>2</sup> Der Richter darf über die Rechtsbegehren der Parteien nicht hinausgehen und sein Urteil nur auf Tatsachen gründen, die im Verfahren geltend gemacht worden sind. Er soll jedoch die Parteien auf unzulängliche Rechtsbegehren aufmerksam machen und darauf hinwirken, dass sie Tatsachen und Beweismittel, die für die Feststellung des wahren Tatbestandes notwendig erscheinen, vollständig angeben. Zu diesem Instruktionszwecke kann er jederzeit die Parteien persönlich einvernehmen.
+
+### Sprache der Verhandlungen
+
+#### Art. 4 <a id="art-4"></a>
+
+<sup>1</sup> Der Richter und die Parteien haben sich einer der Nationalsprachen des Bundes zu bedienen.
+
+<sup>2</sup> Nötigenfalls ordnet der Richter Übersetzung an.
+
+### Instruktionsrichter
+
+#### Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Ein Instruktionsrichter leitet den Schriftenwechsel und bereitet den Rechtsstreit für die Hauptverhandlung vor.
+
+<sup>2</sup> Er bestimmt die von den Parteien für Gerichtskosten und Entschädigung zu leistenden Sicherstellungen und Vorschüsse gemäss den Artikeln 150 und 151 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_5-1]. Er entscheidet über die Gerichtskosten bei Streitbeendigung vor der Hauptverhandlung durch gerichtlichen Vergleich oder Abstand und bestimmt bei Abstand die Höhe der Parteientschädigung.
+
+<sup>3</sup> Zu Zeugeneinvernahmen, Augenschein und Parteiverhör ist ein zweiter Richter beizuziehen.
+
+[^art_5-1]: SR 173.110
+
+### Aussetzen und Ruhen des Verfahrens
+
+#### Art. 6 <a id="art-6"></a>
+
+<sup>1</sup> Der Richter kann aus Gründen der Zweckmässigkeit das Verfahren aussetzen, insbesondere wenn das Urteil von der Entscheidung in einem anderen Rechtsstreit beeinflusst werden kann.
+
+<sup>2</sup> Von Gesetzes wegen ruht das Verfahren in den besonders bestimmten Fällen und bei Tod einer Partei.
+
+<sup>3</sup> Im letzteren Falle ist die Fortsetzung zu verfügen, sobald die Erbschaft nicht mehr ausgeschlagen werden kann oder die amtliche Liquidation angeordnet ist. Vorbehalten bleibt die vorherige Fortsetzung dringlicher Prozesse durch Erbschaftsvertreter.
+
+<sup>4</sup> Sind die für die Verfügung der Fortsetzung erforderlichen Angaben über die Rechtsnachfolge weder von der Erbengemeinschaft noch von der Gegenseite erhältlich, so wird der Prozess abgeschrieben.
+
+### Protokoll
+
+#### Art. 7 <a id="art-7"></a>
+
+<sup>1</sup> Das Protokoll ist während der Verhandlungen niederzuschreiben. Aufzunehmen sind die Anträge der Parteien und die Verfügungen des Richters. Dem wesentlichen Inhalte nach sind zu protokollieren die in den Schriftsätzen der Parteien nicht enthaltenen Ausführungen tatsächlicher Natur, die Ergebnisse des Augenscheins und des Parteiverhörs sowie die Aussagen der Zeugen und Sachverständigen.
+
+<sup>2</sup> Den Parteien, Zeugen und Sachverständigen sind ihre Aussagen vom Gerichtsschreiber vorzulesen oder zu lesen zu geben; sie sind von ihnen zu unterzeichnen. Das übrige Protokoll liest er zur allfälligen Berichtigung den Parteien auf Verlangen am Schlusse der Verhandlung vor und merkt dies an.
+
+<sup>3</sup> Stenographischen Protokollen sind vom Gerichtsschreiber beglaubigte Übertragungen beizufügen.
+
+### Rückgabe und Aufbewahrung von Akten
+
+#### Art. 8 <a id="art-8"></a>
+
+<sup>1</sup> Nach Beendigung des Rechtsstreites sind die Beweisurkunden den Personen, die sie vorgelegt haben, gegen Empfangschein zurückzugeben.
+
+<sup>2</sup> Das gerichtliche Aktenheft mit den Schriftsätzen der Parteien, den Vollmachten ihrer Vertreter, den richterlichen Verfügungen und Mitteilungen, den Protokollen und der Urteilsausfertigung ist zu archivieren.
+
+## Dritter Titel: Zeitbestimmung, Zustellung, Säumnis und Wiederherstellung
+
+### Fristen und Vorladungen
+
+#### Art. 9 <a id="art-9"></a>
+
+Der Richter bestimmt die Fristen, soweit nicht das Gesetz sie festlegt, und erlässt die Vorladungen.
+
+### Form der Zustellung
+
+#### Art. 10 <a id="art-10"></a>
+
+<sup>1</sup> Gerichtliche Mitteilungen werden der Partei zugestellt; hat die Partei einen bevollmächtigten Vertreter, so erfolgt die Zustellung an diesen. Wird das persönliche Erscheinen einer Partei verlangt, so ist dies in die Vorladung aufzunehmen.
+
+<sup>2</sup> Verfügungen und Urteile werden in der Regel durch die Post auf dem für die Übermittlung gerichtlicher Urkunden vorgesehenen Wege zugestellt; sie können in anderer Weise gegen Empfangsbescheinigung zugestellt werden.
+
+<sup>3</sup> Im Ausland vorzunehmende Zustellungen sind nach den zwischenstaatlichen Vereinbarungen oder, wo solche fehlen, durch Vermittlung des Eidgenössischen Justiz- und Polizeidepartements vorzunehmen.
+
+### Öffentliche Zustellung
+
+#### Art. 11 <a id="art-11"></a>
+
+<sup>1</sup> Ist die Adresse des Empfängers unbekannt, so erfolgt die Zustellung durch öffentliche Bekanntmachung. Die Zustellung der Klage durch öffentliche Bekanntmachung setzt voraus, dass der Kläger die ihm zumutbaren Nachforschungen nach der Adresse des Beklagten gemacht hat.
+
+<sup>2</sup> Die öffentliche Bekanntmachung ist auch zulässig, wenn eine im Auslande notwendige Zustellung voraussichtlich unausführbar ist.
+
+<sup>3</sup> Die öffentliche Bekanntmachung geschieht durch Auskündung im Bundesblatt und, nach Ermessen des Richters, in weitern Blättern. Der Erscheinungstag des Bundesblattes gilt als Tag der Zustellung.
+
+### Säumnisfolgen
+
+#### Art. 12 <a id="art-12"></a>
+
+<sup>1</sup> Sofern das Gesetz nichts anderes vorsieht, hat die Versäumung einer Prozesshandlung nur zur Folge, dass das Verfahren ohne diese weitergeht.
+
+<sup>2</sup> Bleibt eine Partei von einem Rechtstag aus, so wird dieser gleichwohl durchgeführt. Bisheriges Anbringen der ausgebliebenen Partei wird berücksichtigt.
+
+<sup>3</sup> Sind infolge Versäumung einer Prozessschrift oder Ausbleibens einer Partei vom Rechtstage tatsächliche Behauptungen der Gegenpartei unbestritten geblieben, so ist darüber Beweis zu erheben, wenn Gründe vorliegen, an ihrer Richtigkeit zu zweifeln.
+
+<sup>4</sup> Der ausgebliebenen Partei wird eine Abschrift des Protokolls der Verhandlung zugestellt. Die Zustellung unterbleibt, wenn sie nach Artikel 11 durch öffentliche Bekanntmachung zu geschehen hätte.
+
+<sup>5</sup> Bleiben beide Parteien von einem Rechtstag aus, so fordert sie der Richter zur Rechtfertigung auf. Erweist sich, dass das Ausbleiben nicht gerechtfertigt war, so kann er den Rechtsstreit abschreiben und den Parteien die Kosten zu gleichen Teilen auferlegen.
+
+### Wiederherstellung
+
+#### Art. 13 <a id="art-13"></a>
+
+<sup>1</sup> Gegen die Folgen der Versäumung einer Frist oder eines Rechtstages wird Wiederherstellung gewährt, wenn der Säumige oder sein Vertreter durch ein unverschuldetes Hindernis abgehalten war. Dabei muss er innert zehn Tagen nach Wegfall des Hindernisses die Wiederherstellung verlangt und, im Falle der Fristversäumnis, die versäumte Prozesshandlung nachgeholt haben. Das Hindernis ist glaubhaft zu machen.
+
+<sup>2</sup> Die Wiederherstellung ist zu versagen, wenn sie für den Prozessausgang offenbar unerheblich wäre.
+
+<sup>3</sup> Über das Gesuch entscheidet der Instruktionsrichter, wenn er die versäumte Prozesshandlung verfügt hat, sonst das Gericht.
+
+## Vierter Titel: Parteien und am Rechtsstreite beteiligte Dritte
+
+### Prozessfähigkeit
+
+#### Art. 14 <a id="art-14"></a>
+
+Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig ist.
+
+### Intervention
+
+#### Art. 15 <a id="art-15"></a>
+
+<sup>1</sup> Wer ein eigenes rechtliches Interesse glaubhaft zu machen vermag, dass in einem zwischen andern Personen hängigen Rechtsstreite die eine Partei obsiege, kann ihr als Gehilfe beitreten. Über die Zulassung entscheidet der Instruktionsrichter, im Falle des Beitritts in der Hauptverhandlung das Gericht. Den Entscheid des Instruktionsrichters können die Beteiligten innert zehn Tagen an das Gericht weiterziehen.
+
+<sup>2</sup> Der Intervenient ist berechtigt, entsprechend der Lage des Verfahrens bei seinem Beitritt Angriffs- und Verteidigungsmittel geltend zu machen und alle übrigen Prozesshandlungen vorzunehmen, soweit sie nicht im Widerspruch zu Prozesshandlungen der unterstützten Partei stehen.
+
+<sup>3</sup> Wird jedoch das Urteil kraft materiellen Rechts unmittelbar auch für die Rechtsbeziehungen des Intervenienten zur gegnerischen Partei wirksam sein, so ist dieser in seinen Prozesshandlungen von der unterstützten Partei unabhängig.
+
+<sup>4</sup> Der Richter soll von seinen Verfügungen dem Intervenienten ebenfalls Kenntnis geben. Dem unabhängigen Intervenienten sind alle Zustellungen zu machen wie der unterstützten Partei.
+
+### Streitverkündung
+
+#### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Wenn eine Partei einem Dritten, gegen den sie im Falle des Unterliegens im Rechtsstreite einen Anspruch auf Gewährleistung oder Schadloshaltung zu haben oder dem sie für den Ausgang desselben haftbar zu sein glaubt, Anzeige vom Rechtsstreit macht, kann der Dritte der anzeigenden Partei als Intervenient beitreten, ohne sein Interesse glaubhaft machen zu müssen.
+
+<sup>2</sup> Das gleiche Recht steht weitern Dritten zu, denen der Empfänger der Streitverkündung unter den gleichen Voraussetzungen seinerseits Anzeige macht.
+
+<sup>3</sup> Wird die Anzeige durch den Richter zugestellt, so hat sie die Gründe der Benachrichtigung und die Lage des Verfahrens anzugeben.
+
+### Parteiwechsel
+
+#### Art. 17 <a id="art-17"></a>
+
+<sup>1</sup> Wechsel der Partei ist nur mit Zustimmung der Gegenpartei gestattet.
+
+<sup>2</sup> Die ausscheidende Partei haftet für die bisher entstandenen Gerichtskosten solidarisch mit der eintretenden.
+
+<sup>3</sup> Die Rechtsnachfolge auf Grund von Gesamtnachfolge sowie kraft besonderer gesetzlicher Bestimmungen gilt nicht als Parteiwechsel.
+
+### Vertretung der Parteien
+
+#### Art. 18 <a id="art-18"></a>
+
+<sup>1</sup> Unter Vorbehalt von Artikel 29 Absatz 5 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_18-1] kann die Partei ihren Prozess selbst oder durch einen bevollmächtigten Vertreter führen.
+
+<sup>2</sup> Die Vorschriften des Obligationenrechts[^art_18-2] über Umfang und Erlöschen der Ermächtigung gelten auch für die Vollmacht dem Gerichte gegenüber.
+
+<sup>3</sup> Prozesshandlungen, die von einem nicht bevollmächtigten Vertreter vorgenommen wurden und vom Vertretenen nicht genehmigt werden, sind von Amtes wegen nichtig zu erklären. Die Kosten des Verfahrens sind dem Vertreter aufzuerlegen.
+
+[^art_18-1]: SR 173.110
+[^art_18-2]: SR 220
+
+## Fünfter Titel: Schriftenwechsel
+
+### Vorbringen der Angriffs- und Verteidigungsmittel
+
+#### Art. 19 <a id="art-19"></a>
+
+<sup>1</sup> Die Parteien sollen sämtliche Angriffs- oder Verteidigungsmittel auf einmal vorbringen. Vorbehalten bleibt Artikel 30 Absatz 1.
+
+<sup>2</sup> Tatsachen und Beweismittel können zur Ergänzung noch im allfälligen weiteren Schriftenwechsel und mündlich in der Vorbereitungsverhandlung bis zum Beginn der Beweisführung vorgebracht werden; später nur, wenn die Verspätung entschuldbar ist sowie wenn das Vorbringen im Sinne von Artikel 3 Absatz 2 Satz 2 von Amtes wegen berücksichtigt werden kann. Die gleiche Beschränkung gilt, wenn eine Partei die Frist zur Einreichung einer Rechtsschrift versäumt hat.
+
+<sup>3</sup> Die durch nachträgliche Ergänzung entstehenden Mehrkosten des Verfahrens sind von der Partei zu tragen, sofern sie zu rechtzeitigem Vorbringen in der Lage war.
+
+### Zahl der Rechtsschriften
+
+#### Art. 20 <a id="art-20"></a>
+
+<sup>1</sup> Die Rechtsschriften sind in je einer Ausfertigung für das Gericht und für jede Gegenpartei einzureichen. Haben mehrere Kläger oder mehrere Beklagte den gleichen Vertreter bestellt, so genügt eine Ausfertigung für sie.
+
+<sup>2</sup> Fehlen notwendige Ausfertigungen oder schriftliche Vollmacht des Vertreters, so ist nach Artikel 30 Absatz 2 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_20-1], und wenn die Rechtsschrift formwidrig oder unschicklich ist, nach Absatz 3 der nämlichen Bestimmung zu verfahren.
+
+[^art_20-1]: SR 173.110
+
+### Rechtshängigkeit
+
+#### Art. 21 <a id="art-21"></a>
+
+<sup>1</sup> Die Klage wird angehoben durch Einreichung der Klageschrift beim Bundesgericht.
+
+<sup>2</sup> Die Zuständigkeit des Gerichts wird durch nachherige Änderung der sie begründenden Tatsachen nicht berührt. Die Veräusserung der im Streite liegenden Sache oder die Abtretung des streitigen Anspruchs während der Rechtshängigkeit bleibt ohne Einfluss auf die Legitimation zur Sache.
+
+<sup>3</sup> Im übrigen bewirkt die Rechtshängigkeit nicht die Festlegung des Sachverhalts auf den Zeitpunkt der Klageeinreichung.
+
+### Unzulässigkeitsgrund
+
+#### Art. 22 <a id="art-22"></a>
+
+Die Klage ist unzulässig, wenn der Anspruch bereits rechtshängig oder rechtskräftig beurteilt ist.
+
+### Klageschrift
+
+#### Art. 23 <a id="art-23"></a>
+
+Die Klageschrift hat zu enthalten:
+
+- a. den Namen, den Wohnort und die genaue Bezeichnung der Parteien;
+- b. das Rechtsbegehren des Klägers;
+- c. die Angaben, die für die Zuständigkeit des Bundesgerichts erheblich sind;
+- d. die klar gefasste Darstellung der Tatsachen, die das Rechtsbegehren begründen (Art. 19);
+- e. die genaue Angabe der Beweismittel für jede Tatsache, unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f);
+- f. das numerierte Verzeichnis der Beilagen;
+- g. das Datum und die Unterschrift des Verfassers.
+
+### Klagenhäufung
+
+### 1. objektive
+
+### 2. subjektive (Streitgenossen)
+
+#### Art. 24 <a id="art-24"></a>
+
+<sup>1</sup> Mehrere Ansprüche des Klägers gegen denselben Beklagten können in der gleichen Klage geltend gemacht werden, wenn das Bundesgericht für jeden einzelnen Anspruch zuständig ist. Dieses Erfordernis gilt nicht für Nebenansprüche.
+
+<sup>2</sup> Mehrere Personen können in der gleichen Klage als Kläger auftreten oder als Beklagte belangt werden:
+
+- a. wenn sie mit Rücksicht auf den Streitgegenstand in Rechtsgemeinschaft stehen oder aus dem gleichen tatsächlichen und rechtlichen Grunde berechtigt oder verpflichtet sind. Der Richter kann einen Dritten, der in der Rechtsgemeinschaft steht, zum Streite beiladen. Der Beigeladene wird Partei.
+- b. wenn gleichartige, auf einem im wesentlichen gleichartigen tatsächlichen und rechtlichen Grunde beruhende Ansprüche den Streitgegenstand bilden und die Zuständigkeit des Bundesgerichts für jeden einzelnen Anspruch begründet ist.
+
+<sup>3</sup> Der Richter kann jederzeit verbundene Klagen trennen, wenn er es für zweckmässig hält.
+
+#### Feststellungsklage
+
+##### Art. 25 <a id="art-25"></a>
+
+Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses kann geklagt werden, wenn der Kläger ein rechtliches Inter-esse an sofortiger Feststellung hat.
+
+#### Klageänderung
+
+##### Art. 26 <a id="art-26"></a>
+
+<sup>1</sup> Das Rechtsbegehren kann in der Weise geändert werden, dass ein anderer oder weiterer Anspruch erhoben wird, der mit dem bisher geltendgemachten im Zusammenhang steht.
+
+<sup>2</sup> Neues tatsächliches Vorbringen zur Begründung der geänderten Klage unterliegt den Beschränkungen des Artikels 19 Absätze 2 und 3.
+
+#### Rücknahme der Klage
+
+##### Art. 27 <a id="art-27"></a>
+
+<sup>1</sup> Der Kläger kann die Klage vor Zustellung an den Beklagten zurücknehmen. Der Instruktionsrichter macht ihn darauf aufmerksam, wenn sich die Klage infolge Prozessmangels als unzulässig erweist.
+
+<sup>2</sup> Wird sie innert 20 Tagen unter Hebung des Prozessmangels wieder eingereicht, so wird die Rechtshängigkeit auf die erste Einreichung zurückbezogen. Dasselbe gilt, wenn die Klage wegen eines Prozessmangels vom Gericht zurückgewiesen wird.
+
+<sup>3</sup> Nach der Zustellung bedarf die Rücknahme der Klage der Zustimmung des Beklagten; ohne diese ist sie als Abstand auszulegen. Vorbehalten bleibt Artikel 73 Absatz 3.
+
+#### Zustellung der Klage
+
+##### Art. 28 <a id="art-28"></a>
+
+<sup>1</sup> Die Klage wird dem Beklagten unter Ansetzung einer Frist zur Beantwortung zugestellt.
+
+<sup>2</sup> Stellt der Beklagte das Begehren um Sicherstellung der Parteikosten gemäss Artikel 150 Absatz 2 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_28-1], so wird der Lauf der Antwortfrist unterbrochen. Wird das Begehren abgewiesen oder die Sicherheit geleistet, so setzt der Richter eine neue Antwortfrist an.
+
+[^art_28-1]: SR 173.110
+
+#### Klageantwort
+
+##### Art. 29 <a id="art-29"></a>
+
+Die Klageantwort hat zu enthalten:
+
+- a. alle Einwendungen gegen die prozessuale Zulässigkeit der Klage mit Begründung;
+- b. die Anträge in der Sache;
+- c. die Widerklage, wenn der Beklagte eine solche erheben will (Art. 31);
+- d. die Antwort auf das Klageanbringen und die tatsächliche Begründung der Anträge in klar gefasster Darstellung (Art. 19). Die Begründung der Widerklage kann mit der Antwort verbunden oder gesondert angeschlossen werden;
+- e. die genaue Angabe der Beweis- und Gegenbeweismittel für jede Tatsache unter Beifügung der Verzeichnisnummern der Beilagen (Buchst. f), sowie die Einwendungen gegen die vom Kläger angerufenen Beweismittel;
+- f. das numerierte Verzeichnis der Beilagen;
+- g. das Datum und die Unterschrift des Verfassers.
+
+#### Beschränkung der Antwort
+
+##### Art. 30 <a id="art-30"></a>
+
+<sup>1</sup> Der Instruktionsrichter kann verfügen, dass die Antwort sich auf Einwendungen gegen die prozessuale Zulässigkeit der Klage beschränke, wenn erhebliche Zweifel gegen diese bestehen oder der Beklagte ohne Verzug nach Zustellung der Klage ernsthafte Gründe dagegen vorbringt.
+
+<sup>2</sup> Erweist sich nachträglich die Voraussetzung der Beschränkung als unbegründet, so ist der Schriftenwechsel zu vervollständigen.
+
+#### Widerklage
+
+##### Art. 31 <a id="art-31"></a>
+
+<sup>1</sup> Widerklage ist zulässig für Ansprüche gemäss Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_31-1].[^art_31-2] Der Gegenanspruch muss mit dem Klageanspruch in rechtlichem Zusammenhang stehen oder beide Ansprüche müssen verrechenbar sein.
+
+<sup>2</sup> Die Widerklage bleibt bestehen, auch wenn die Klage dahinfällt.
+
+[^art_31-1]: SR 173.110
+[^art_31-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
+
+#### Weiterer Schriftenwechsel
+
+##### Art. 32 <a id="art-32"></a>
+
+<sup>1</sup> Die Antwort wird dem Kläger zugestellt unter Ansetzung einer Frist zur Beantwortung der Widerklage, wenn eine solche erhoben worden ist. Die Artikel 28 und 29 Buchstaben a, b, d-g sind entsprechend anwendbar.
+
+<sup>2</sup> Eine schriftliche Replik ist einzuholen, wenn sie zur Erklärung des Klägers über das Vorbringen der Antwort geboten erscheint. Unter entsprechender Voraussetzung kann dem Beklagten Frist zur Duplik angesetzt werden.
+
+#### Urkundenbeilage, Bezeichnung der Beweismittel
+
+##### Art. 33 <a id="art-33"></a>
+
+<sup>1</sup> Die Partei hat die Urkunden, auf die sie sich zum Beweise beruft, und bei Berufung auf öffentliche Register beglaubigte Auszüge daraus geheftet und numeriert der Rechtsschrift beizulegen. Vorbehalten bleibt Erlass der Vorlage gemäss Artikel 53. In umfangreichen Beilagen sind die angerufenen Stellen kenntlich zu machen.
+
+<sup>2</sup> Befinden sich die Urkunden nicht in Händen der Partei, so sind die Inhaber mit Namen und Adresse zu bezeichnen. In gleicher Weise sind die angerufenen Zeugen zu bezeichnen.
+
+## Sechster Titel: Vorbereitungsverfahren
+
+### Anwendung
+
+#### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> Nach Abschluss des Schriftenwechsels führt der Instruktionsrichter das Vorbereitungsverfahren durch.
+
+<sup>2</sup> Das Vorbereitungsverfahren ist entsprechend zu beschränken, wenn eine Beschränkung der Antwort gemäss Artikel 30 stattgefunden hat oder eine solche Anordnung nunmehr zweckmässig erscheint. Es kann auch auf eine einzelne materielle Frage beschränkt werden, durch deren Beurteilung der Rechtsstreit voraussichtlich seinen Abschluss finden wird.
+
+### Mündliche Verhandlung
+
+#### Art. 35 <a id="art-35"></a>
+
+<sup>1</sup> In mündlicher Vorbereitungsverhandlung erörtert der Instruktionsrichter mit den Parteien den Streitfall und veranlasst sie nötigenfalls ihre Ausführungen zu verdeutlichen, zu berichtigen, zu vereinfachen oder zu ergänzen. Die Parteien sind dazu in der Regel persönlich vorzuladen.
+
+<sup>2</sup> Der Instruktionsrichter führt darauf das Beweisverfahren durch.
+
+<sup>3</sup> Die Beweisführung wird auf die Hauptverhandlung verschoben, wenn die unmittelbare Wahrnehmung durch das Gericht aus besondern Gründen geboten ist.
+
+<sup>4</sup> Im Einverständnis mit den Parteien kann die mündliche Vorbereitungsverhandlung unterbleiben.
+
+## Siebenter Titel: Beweis
+
+### 1. Allgemeine Bestimmungen
+
+#### Beweisbedürftige Tatsachen; Geständnis
+
+##### Art. 36 <a id="art-36"></a>
+
+<sup>1</sup> Beweis wird nur über erhebliche und soweit nicht der Sachverhalt von Amtes wegen zu erforschen ist oder ein Fall nach Artikel 12 Absatz 3 vorliegt, nur über bestrittene Tatsachen geführt.
+
+<sup>2</sup> Ob mangels eines ausdrücklichen Geständnisses eine Tatsache als bestritten anzusehen sei, hat der Richter unter Berücksichtigung des gesamten Inhalts des Vorbringens und des Verhaltens der Partei im Prozesse zu beurteilen.
+
+<sup>3</sup> Inwiefern das Geständnis durch beigefügte Zusätze und Einschränkungen oder durch Widerruf unwirksam wird, beurteilt der Richter nach freiem Ermessen.
+
+<sup>4</sup> In gleicher Weise beurteilt er, inwiefern infolge eines aussergerichtlichen Geständnisses der Beweis unnötig wird.
+
+#### Bestimmung der Beweismittel durch den Richter
+
+##### Art. 37 <a id="art-37"></a>
+
+Der Richter ist an die von den Parteien angebotenen Beweismittel nicht gebunden; er berücksichtigt nur die notwendigen. Er kann auch von den Parteien nicht angebotene Beweismittel beiziehen.
+
+#### Beweiserhebung in Anwesenheit der Parteien und Urkundeneinsicht
+
+##### Art. 38 <a id="art-38"></a>
+
+Die Parteien sind berechtigt, der Beweiserhebung beizuwohnen und in die vorgelegten Urkunden Einsicht zu nehmen. Wo es zur Wahrung von Geschäftsgeheimnissen einer Partei oder eines Dritten nötig ist, hat der Richter von einem Beweismittel unter Ausschluss der Gegenpartei oder der Parteien Kenntnis zu nehmen.
+
+#### Beweismassnahmen im Ausland
+
+##### Art. 39 <a id="art-39"></a>
+
+Im Ausland notwendige Beweisaufnahmen sind im Wege der Rechtshilfe herbeizuführen. Kann der Beweis durch einen schweizerischen diplomatischen oder konsularischen Vertreter aufgenommen werden, so ist das Ersuchen an diesen zu richten.
+
+#### Freie Beweiswürdigung
+
+##### Art. 40 <a id="art-40"></a>
+
+Der Richter würdigt die Beweise nach freier Überzeugung. Er wägt mit das Verhalten der Parteien im Prozesse, wie das Nichtbefolgen einer persönlichen Vorladung, das Verweigern der Beantwortung richterlicher Fragen und das Vorenthalten angeforderter Beweismittel.
+
+#### Beweissicherung
+
+##### Art. 41 <a id="art-41"></a>
+
+Zur Sicherung gefährdeter Beweise trifft der Instruktionsrichter die geeigneten Vorkehren. Beweissicherung vor Einreichung der Klage ist Sache der kantonalen Gerichtsbarkeit.
+
+### 2. Beweismittel a. Zeugen
+
+#### Zeugnisverweigerungsrecht
+
+##### Art. 42 <a id="art-42"></a>
+
+<sup>1</sup> Das Zeugnis kann verweigert werden:
+
+- a. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten, Verwandten oder Verschwägerten in gerader Linie und im zweiten Grad der Seitenlinie, den Adoptiveltern oder dem Adoptivkind die Gefahr strafgerichtlicher Verfolgung oder einer schweren Benachteiligung der Ehre zuziehen kann oder einen unmittelbaren vermögensrechtlichen Schaden verursachen würde;
+- b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches[^art_42-1] genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
+
+<sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
+
+<sup>3</sup> Für die Zeugnispflicht von Beamten über Wahrnehmungen in Ausübung ihres Amtes sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.
+
+[^art_42-1]: SR 311.0
+
+#### Zeugenvorladung
+
+##### Art. 43 <a id="art-43"></a>
+
+In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichnen. Auf den Entschädigungsanspruch des Zeugen und die Folgen unentschuldigten Ausbleibens ist hinzuweisen.
+
+#### Ausbleiben des Zeugen
+
+##### Art. 44 <a id="art-44"></a>
+
+<sup>1</sup> Beruft sich der Zeuge auf das Recht der Zeugnisverweigerung, so hat er gleichwohl der Vorladung zu folgen, sofern diese nicht ausdrücklich widerrufen worden ist.
+
+<sup>2</sup> Der ohne genügende Entschuldigung ausbleibende Zeuge ist zu den durch sein Ausbleiben entstehenden Kosten zu verurteilen. Er kann zwangsweise vorgeführt werden.
+
+<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.
+
+<sup>4</sup> Über das Recht zur Verweigerung des Zeugnisses und die Ungehorsamsstrafe befindet der Instruktionsrichter, in der Hauptverhandlung das Gericht.
+
+#### Einvernahme
+
+##### Art. 45 <a id="art-45"></a>
+
+<sup>1</sup> Jeder Zeuge wird in Abwesenheit der später abzuhörenden einvernommen. Bei Widerspruch der Aussagen kann er andern Zeugen gegenübergestellt werden.
+
+<sup>2</sup> Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweigerung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches[^art_45-1] hingewiesen werden.
+
+[^art_45-1]: SR 311.0
+
+#### Fragerecht
+
+##### Art. 46 <a id="art-46"></a>
+
+Der Zeuge wird durch den Richter einvernommen. Die Parteien erhalten Gelegenheit, Erläuterungs- und Ergänzungsfragen zu beantragen, über deren Zulässigkeit der Richter entscheidet.
+
+#### Rogatorische Einvernahme
+
+##### Art. 47 <a id="art-47"></a>
+
+Zur Vermeidung unverhältnismässig hoher Kosten kann die Einvernahme des Zeugen dem Richter des Wohnortes übertragen werden. Er führt sie in den Formen des kantonalen Prozessrechts durch.
+
+#### Zeugengeld
+
+##### Art. 48 <a id="art-48"></a>
+
+Der Zeuge hat Anspruch auf Ersatz der notwendigen Reiseauslagen. Erleidet er durch die Zeitversäumnis eine Einbusse an seinem Arbeitserwerb, so ist er auch hierfür zu entschädigen, und zwar vollständig, wenn er darauf angewiesen ist, sonst nach billigem Ermessen des Richters.
+
+#### Schriftliche Auskunft
+
+##### Art. 49 <a id="art-49"></a>
+
+Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schriftliche Auskunft einziehen. Er befindet nach freiem Ermessen, ob sie zum Beweise tauglich ist oder der Bekräftigung durch gerichtliches Zeugnis bedarf.
+
+### b. Urkunden
+
+#### Editionspflicht der Partei
+
+##### Art. 50 <a id="art-50"></a>
+
+<sup>1</sup> Die Partei ist verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Bestreitet sie den Besitz einer Urkunde, so kann sie gemäss Artikel 64 über ihren Verbleib zur Aussage unter Straffolge verhalten werden.
+
+<sup>2</sup> Weigert sich die Partei, die Urkunde vorzulegen oder über deren Verbleib Auskunft zu geben, oder hat sie die Urkunde absichtlich beseitigt oder untauglich gemacht, so würdigt der Richter dieses Verhalten nach Artikel 40.
+
+#### Editionspflicht Dritter
+
+##### Art. 51 <a id="art-51"></a>
+
+<sup>1</sup> Dritte sind verpflichtet, die in ihren Händen befindlichen Urkunden dem Richter vorzulegen. Sie sind dieser Verpflichtung enthoben, wenn die Urkunden sich auf Tatsachen beziehen, über die sie als Zeugen gemäss Artikel 42 die Aussage verweigern könnten. Ist die Verweigerung nur in bezug auf einzelne Teile einer Urkunde begründet, die durch Versiegelung oder auf andere Weise der Einsicht entzogen werden können, so besteht die Verpflichtung zur Vorlegung unter dieser Sicherung.
+
+<sup>2</sup> Bestreitet der Dritte den Besitz der Urkunde, so kann er über ihren Verbleib als Zeuge einvernommen werden.
+
+<sup>3</sup> Bei Nichtbefolgen der Aufforderung zur Vorlegung und bei Verweigerung der Vorlegung findet Artikel 44 Absätze 3 und 4 entsprechende Anwendung.
+
+<sup>4</sup> Für die Vorlegung der Urkunden öffentlicher Verwaltungen des Bundes und der Kantone bleiben deren besondere Vorschriften vorbehalten.
+
+#### Art und Weise der Edition
+
+##### Art. 52 <a id="art-52"></a>
+
+<sup>1</sup> Die Urkunde ist im Original oder in beglaubigter Abschrift oder in Photokopie vorzulegen. Der Richter kann das Original verlangen.
+
+<sup>2</sup> Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung des Richters durch Versiegeln oder auf andere Weise der Einsicht des Richters und der Parteien entzogen werden.
+
+#### Besichtigung an Ort und Stelle
+
+##### Art. 53 <a id="art-53"></a>
+
+In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunlich ist oder deren Herausgabe berechtigte Interessen verletzen würde, kann an Ort und Stelle Einsicht genommen werden.
+
+#### Bestreitung der Echtheit
+
+##### Art. 54 <a id="art-54"></a>
+
+<sup>1</sup> Ist die Echtheit einer Urkunde bestritten und sind Zweifel daran begründet, so ist darüber Beweis anzuordnen.
+
+<sup>2</sup> Ist die Fälschung einer Urkunde Gegenstand eines Strafverfahrens, so kann der Richter bis zu dessen Erledigung den Rechtsstreit einstellen.
+
+### c. Augenschein
+
+#### Verpflichtung zur Duldung
+
+##### Art. 55 <a id="art-55"></a>
+
+<sup>1</sup> Die Partei ist verpflichtet, an ihrer Person und an den in ihrem Gewahrsam stehenden Sachen den Augenschein zu dulden. Ihre Weigerung würdigt der Richter nach Artikel 40.
+
+<sup>2</sup> Dritte sind verpflichtet, an den in ihrem Gewahrsam stehenden Sachen den Augenschein zu dulden, soweit sie nicht in sinngemässer Anwendung von Artikel 42 zur Weigerung berechtigt sind. Unbefugte Weigerung zieht Bestrafung gemäss Artikel 44 Absätze 3 und 4 nach sich. Der Einlass in Liegenschaften zur Besichtigung kann überdies polizeilich erzwungen werden.
+
+<sup>3</sup> Kann die zu besichtigende Sache vor Gericht gebracht werden, so ist sie wie eine Urkunde vorzulegen.
+
+#### Durchführung
+
+##### Art. 56 <a id="art-56"></a>
+
+<sup>1</sup> Der Richter zieht nach Bedürfnis die Zeugen und Sachverständigen zum Augenschein bei.
+
+<sup>2</sup> Ist die eigene Wahrnehmung des Richters unnötig oder unangemessen, so kann er anordnen, dass der Sachverständige den Augenschein ohne seine Anwesenheit vornehme.
+
+<sup>3</sup> Die Parteien sind von der Teilnahme ausgeschlossen, wenn die Geheimniswahrung gemäss Artikel 38 Satz 2 oder die Natur der Besichtigung es verlangen.
+
+### d. Sachverständige
+
+#### Aufgabe
+
+##### Art. 57 <a id="art-57"></a>
+
+<sup>1</sup> Sind zur Aufklärung des Sachverhaltes Fachkenntnisse erforderlich, so zieht der Richter einen oder mehrere Sachverständige als Gehilfen bei. Sie beteiligen sich nach seiner Anordnung an der Instruktion des Prozesses und begutachten die ihnen vom Richter vorgelegten Fragen.
+
+<sup>2</sup> Der Richter gibt den Parteien Gelegenheit, sich zu den Fragen an die Sachverständigen zu äussern und Abänderungs- und Ergänzungsanträge zu stellen.
+
+#### Ernennung
+
+##### Art. 58 <a id="art-58"></a>
+
+<sup>1</sup> Für Sachverständige gelten die gleichen Ausstandsgründe, die für die Richter in den Artikeln 22 und 23 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_58-1] vorgesehen sind.
+
+<sup>2</sup> Die Parteien erhalten Gelegenheit, vor der Ernennung von Sachverständigen Einwendungen gegen die in Aussicht Genommenen vorzubringen.
+
+[^art_58-1]: SR 173.110
+
+#### Pflichten
+
+##### Art. 59 <a id="art-59"></a>
+
+<sup>1</sup> Der Sachverständige hat nach bestem Wissen und Gewissen zu amten und sich der strengsten Unparteilichkeit zu befleissen. Auf diese Pflicht ist er bei der Ernennung aufmerksam zu machen.
+
+<sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 31 Absatz 1 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_59-1] nach sich.
+
+[^art_59-1]: SR 173.110
+
+#### Gutachten
+
+##### Art. 60 <a id="art-60"></a>
+
+<sup>1</sup> Der Sachverständige erstattet sein Gutachten mit Begründung entweder schriftlich innert zu bestimmender Frist oder in mündlicher Verhandlung zu Protokoll. Mehrere Sachverständige verfassen das schriftliche Gutachten gemeinsam, wenn ihre Ansichten übereinstimmen, sonst gesondert. Entspricht das Gutachten den Anforderungen, so ist den Parteien eine Abschrift zuzustellen. Sie erhalten Gelegenheit, Erläuterung und Ergänzung oder eine neue Begutachtung zu beantragen.
+
+<sup>2</sup> Der Richter stellt die ihm notwendig erscheinenden Erläuterungs- und Ergänzungsfragen in mündlicher Verhandlung oder zu schriftlicher Beantwortung. Er kann andere Sachverständige beiziehen, wenn er das Gutachten für ungenügend hält. Artikel 58 ist anwendbar.
+
+#### Entschädigung
+
+##### Art. 61 <a id="art-61"></a>
+
+Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen so- wie auf ein Honorar nach freiem Ermessen des Richters.
+
+### e. Parteiverhör
+
+#### Durchführung
+
+##### Art. 62 <a id="art-62"></a>
+
+<sup>1</sup> Die Partei kann zum Beweise einer Tatsache dem Verhör unterzogen werden. Kommt eine Wahrnehmung beider Parteien in Betracht, so sollen beide verhört werden.
+
+<sup>2</sup> Die Parteien sind vor dem Verhör zur Wahrheit zu ermahnen und darauf aufmerksam zu machen, dass sie zur Beweisaussage unter Straffolge angehalten werden können. Artikel 46 ist entsprechend anwendbar.
+
+#### Parteistellung im Verhör
+
+##### Art. 63 <a id="art-63"></a>
+
+<sup>1</sup> Führt die Partei den Prozess durch ihren gesetzlichen Vertreter, so ist sie selbst zu verhören, wenn sie urteilsfähig ist und eigene Wahrnehmungen gemacht hat, sonst der Vertreter.
+
+<sup>2</sup> Ist die Partei eine juristische Person, so bestimmt der Richter, welches von den Mitgliedern mit Organeigenschaft, und ist sie eine Kollektiv- oder Kommanditgesellschaft, welcher von den Gesellschaftern zu verhören ist.
+
+<sup>3</sup> Im Prozess der Konkursmasse kann sowohl der Konkursverwalter als auch der Gemeinschuldner als Partei verhört werden.
+
+#### Beweisaussage unter Straffolge
+
+##### Art. 64 <a id="art-64"></a>
+
+<sup>1</sup> Der Richter kann eine Partei zur Beweisaussage unter Straffolge über bestimmte Tatsachen verhalten, wenn er es nach dem Ergebnis des einfachen Parteiverhörs für geboten erachtet.
+
+<sup>2</sup> Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel 306 des Strafgesetzbuches[^art_64-1] sind ihr bekanntzugeben.
+
+[^art_64-1]: SR 311.0
+
+#### Würdigung
+
+##### Art. 65 <a id="art-65"></a>
+
+<sup>1</sup> Der Richter würdigt den Beweiswert der Parteiaussage nach freiem Ermessen.
+
+<sup>2</sup> Bleibt eine Partei ohne genügende Entschuldigung aus, obschon sie persönlich vorgeladen war, oder verweigert sie die Antwort, so würdigt der Richter dieses Verhalten nach Artikel 40.
+
+## Achter Titel: Hauptverhandlung
+
+### Ansetzung
+
+#### Art. 66 <a id="art-66"></a>
+
+<sup>1</sup> Der Abschluss des Vorbereitungsverfahrens wird den Parteien mitgeteilt.
+
+<sup>2</sup> Der Abteilungspräsident erlässt die Vorladungen zur Hauptverhandlung vor dem Gericht.
+
+<sup>3</sup> Artikel 34 Absatz 2 ist entsprechend anwendbar.
+
+### Beweismassnahmen
+
+#### Art. 67 <a id="art-67"></a>
+
+<sup>1</sup> Das Gericht erhebt gemäss Artikel 35 Absatz 3 auf die Hauptverhandlung verschobene Beweise.
+
+<sup>2</sup> Beweiserhebungen des Instruktionsrichters kann das Gericht auf Antrag, der innert zehn Tagen seit dem Abschluss des Vorbereitungsverfahrens zu stellen ist, oder von Amtes wegen bis zum Schluss der Hauptverhandlung ergänzen. Es kann auch vom Instruktionsrichter erhobene Beweise wiederholen, wenn besondere Gründe hierfür sprechen, insbesondere wenn ihm die unmittelbare Wahrnehmung geboten erscheint.
+
+<sup>3</sup> Das Gericht kann auf Antrag oder von Amtes wegen die Sache zur Ergänzung der Instruktion an den Instruktionsrichter zurückweisen.
+
+### Parteivorträge, Urteilsfällung
+
+#### Art. 68 <a id="art-68"></a>
+
+<sup>1</sup> Hält das Gericht die Beweiserhebungen für vollständig, so erhalten die Parteien das Wort zur Begründung ihrer Anträge, zu Replik und Duplik.
+
+<sup>2</sup> Werden nachträglich noch Beweise aufgenommen, so kann das Gericht einen weiteren Vortrag gestatten.
+
+<sup>3</sup> Soweit tunlich, finden Beratung und Abstimmung anschliessend an die mündliche Verhandlung statt.
+
+### Prozesskosten
+
+#### Art. 69 <a id="art-69"></a>
+
+<sup>1</sup> Über die Prozesskosten entscheidet das Gericht von Amtes wegen nach den Artikeln 153, 153a, 156 und 159 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_69-1].[^art_69-2]
+
+<sup>2</sup> Es bestimmt nach seinem Ermessen, ob mehrere Kläger oder Beklagte solidarisch und in welchem Verhältnis unter sich oder ob sie nach Kopfteilen oder entsprechend ihrer Beteiligung am Rechtsstreit kostenpflichtig oder ersatzberechtigt sind. Ebenso bestimmt es, inwieweit der Intervenient am die Gerichtskosten und die Entschädigung des Gegners der unterstützten Partei beitragspflichtig oder diesem gegenüber ersatzberechtigt ist.
+
+<sup>3</sup> Die Parteien sollen vor dem Urteil ein spezifiziertes Verzeichnis ihrer Kostenforderung einreichen.
+
+[^art_69-1]: SR 173.110
+[^art_69-2]: Fassung gemäss Anhang Ziff. 13 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. f; BBl 1991 II 465).
+
+### Urteilseröffnung
+
+#### Art. 70 <a id="art-70"></a>
+
+<sup>1</sup> Das Urteil wird sogleich mündlich eröffnet. Mit Einwilligung der Parteien kann es schriftlich eröffnet werden.
+
+<sup>2</sup> Jeder Partei wird eine Ausfertigung mit den vollständigen Entscheidungsgründen zugestellt.
+
+<sup>3</sup> Der abwesenden Partei ist das Dispositiv des Urteils sogleich schriftlich mitzuteilen. Die Zustellung der vollständigen Urteilsausfertigung an sie unterbleibt, wenn sie nach Artikel 11 durch öffentliche Bekanntmachung zu geschehen hätte. An ihre Stelle tritt die Aufnahme in das gerichtliche Aktenheft; das Datum ist anzumerken.
+
+### Rechtskraft des Urteils
+
+#### Art. 71 <a id="art-71"></a>
+
+<sup>1</sup> Das Urteil wird mit der Ausfällung rechtskräftig.
+
+<sup>2</sup> Die Rechtskraft erstreckt sich auf die Entscheidung über das Bestehen oder Nichtbestehen der einredeweise geltend gemachten Gegenforderung bis zur Höhe des Betrages, mit dem verrechnet werden soll.
+
+## Neunter Titel: Erledigung des Rechtsstreites ohne Urteil
+
+### Gegenstandslos gewordener Rechtsstreit
+
+#### Art. 72 <a id="art-72"></a>
+
+Wird ein Rechtsstreit gegenstandslos oder fällt er mangels rechtlichen Interesses dahin, so erklärt ihn das Gericht nach Vernehmlassung der Parteien ohne weitere Parteiverhandlung als erledigt und entscheidet mit summarischer Begründung über die Prozesskosten auf Grund der Sachlage vor Eintritt des Erledigungsgrundes.
+
+### Gerichtlicher Vergleich und Abstand
+
+#### Art. 73 <a id="art-73"></a>
+
+<sup>1</sup> Der vor dem Richter erklärte oder dem Richter zur Verurkundung im Protokoll eingereichte Vergleich der Parteien und der Abstand einer Partei beenden den Rechtsstreit.
+
+<sup>2</sup> In den gerichtlichen Vergleich können ausserhalb des Prozesses liegende Streitfragen zwischen den Parteien und einer Partei mit Dritten einbezogen werden, sofern es der Beilegung des Prozesses dient.
+
+<sup>3</sup> Ist die Einrede erhoben worden, der Anspruch sei nicht fällig oder er sei von einer Bedingung abhängig, oder ist ein Prozessmangel gerügt worden, so kann der Kläger die Klage unter dem Vorbehalt zurücknehmen, sie nach Eintritt der Fälligkeit oder der Bedingung oder nach Behebung des Prozessmangels wieder einzureichen.
+
+<sup>4</sup> Gerichtlicher Vergleich und Abstand sind wie das Urteil vollstreckbar.
+
+## Zehnter Titel: Vollstreckung
+
+### Vollstreckbarkeit
+
+#### Art. 74 <a id="art-74"></a>
+
+<sup>1</sup> Das Urteil ist sofort vollstreckbar.
+
+<sup>2</sup> Macht das Urteil die einer Partei auferlegte Leistung von einer Bedingung oder Gegenleistung abhängig, so ist es vollstreckbar, sobald das Bundesgericht festgestellt hat, dass die Bedingung eingetreten oder die Gegenleistung erbracht ist. Die Feststellung erfolgt auf Antrag des Berechtigten nach Anhörung des Pflichtigen und amtlicher Erhebung des Sachverhalts ohne Parteiverhandlung.
+
+### Urteile auf Geldzahlung
+
+#### Art. 75 <a id="art-75"></a>
+
+Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April 1889[^art_75-1] über Schuldbetreibung- und Konkurs vollstreckt.
+
+[^art_75-1]: SR 281.1
+
+### Urteile auf Tun und Unterlassen
+
+#### Art. 76 <a id="art-76"></a>
+
+<sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^art_76-1] von Amtes wegen anzudrohen.
+
+<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31 des Strafgesetzbuches[^art_76-2] statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+
+<sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
+
+[^art_76-1]: SR 311.0
+[^art_76-2]: SR 311.0
+
+### Realvollstreckung
+
+#### Art. 77 <a id="art-77"></a>
+
+<sup>1</sup> Die Vollstreckung des Urteils liegt dem Bundesrat ob.
+
+<sup>2</sup> Auf Gesuch der berechtigten Partei trifft er durch Vermittlung der kantonalen Behörde oder unmittelbar alle hierzu erforderlichen Massnahmen, wie polizeiliche Wegnahme der herauszugebenden Sache, Vornahme anderer, nicht notwendig persönlich auszuführender Handlungen und Beseitigung des der Unterlassungspflicht widersprechenden Zustandes durch einen Dritten, nötigenfalls unter polizeilichem Schutz, sowie Beiordnung solchen Schutzes gegen den zur Duldung Verpflichteten.
+
+<sup>3</sup> Die berechtigte Partei hat die Kosten dieser Massnahmen vorzuschiessen; nach deren Durchführung ist der Pflichtige durch den Bundesrat zum Ersatz dieser Kosten zu verurteilen.
+
+### Abgabe einer Willenserklärung
+
+#### Art. 78 <a id="art-78"></a>
+
+<sup>1</sup> Ist der Beklagte zur Abgabe einer Willenserklärung verurteilt, so wird die Erklärung durch das Urteil ersetzt. Ist sie von einer Bedingung oder Gegenleistung abhängig, so tritt diese Wirkung mit der Feststellung gemäss Artikel 74 Absatz 2 ein.
+
+<sup>2</sup> Betrifft die Willenserklärung ein im Grundbuch einzutragendes Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar 1910[^art_78-1] betreffend das Grundbuch.
+
+[^art_78-1]: SR 211.432.1
+
+## Elfter Titel: Vorsorgliche Verfügungen
+
+### Art. 79 <a id="art-79"></a>
+
+<sup>1</sup> Vorsorgliche Verfügungen können getroffen werden: a. zum Schutze des Besitzes gegen verbotene Eigenmacht und widerrechtliche Vorenthaltung;
+
+- b. zur Abwehr eines drohenden, nicht leicht wieder gutzumachenden Nachteils, insbesondere durch Veränderung des bestehenden Zustandes vor oder während der Rechtshängigkeit des Anspruchs.
+
+<sup>2</sup> Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von Forderungen, die dem Bundesgesetz vom 11. April 1889[^art_79-1] über Schuldbetreibung- und Konkurs unterliegen.
+
+[^art_79-1]: SR 281.1
+
+### Zuständigkeit
+
+#### Art. 80 <a id="art-80"></a>
+
+<sup>1</sup> Zuständig zur vorsorglichen Verfügung vor rechtshängiger Klage ist der Abteilungspräsident, nachher der Instruktionsrichter, in der Hauptverhandlung das Gericht.
+
+<sup>2</sup> Der Entscheid kann innert zehn Tagen an das Gericht weitergezogen werden. Die Beschwerde hat keine aufschiebende Wirkung, soweit diese nicht ausdrücklich erteilt wird.
+
+### Gesuch
+
+#### Art. 81 <a id="art-81"></a>
+
+<sup>1</sup> Das Gesuch um vorsorgliche Verfügung ist schriftlich einzureichen. In der Vorbereitungs- und in der Hauptverhandlung kann es mündlich gestellt werden.
+
+<sup>2</sup> Die begründenden Tatsachen sind glaubhaft zu machen.
+
+<sup>3</sup> Der Gesuchsgegner erhält Gelegenheit zur Vernehmlassung. In Fällen dringender Gefahr können vorläufige Massnahmen schon auf Einreichung des Gesuches hin getroffen werden.
+
+### Klagefrist und Sicherheitsleistung
+
+#### Art. 82 <a id="art-82"></a>
+
+<sup>1</sup> Wird die vorsorgliche Verfügung vor rechtshängiger Klage getroffen, so kann dem Gesuchsteller Frist zur Einreichung der Klage gesetzt werden.
+
+<sup>2</sup> Die vorsorgliche Verfügung wie die vorläufigen Massnahmen sind von Sicherheitsleistung abhängig zu machen, wenn dem Gesuchsgegner durch sie Schaden entstehen kann.
+
+### Vollstreckung, Abänderung,
+
+#### Art. 83 <a id="art-83"></a>
+
+<sup>1</sup> Vorsorgliche Verfügungen und vorläufige Massnahmen werden wie Urteile vollstreckt.
+
+<sup>2</sup> Der Richter kann von sich aus oder auf Antrag der Parteien auf seinen Entscheid zurückkommen, wenn die Umstände sich geändert haben.
+
+<sup>3</sup> Er hebt die vorsorgliche Verfügung auf, wenn sie sich nachträglich als ungerechtfertigt erweist oder wenn die zur Einreichung der Klage gesetzte Frist unbenützt verstrichen ist.
+
+<sup>4</sup> Bei einem Entscheid über Abänderung oder Aufhebung einer Verfügung ist Artikel 80 Absatz 2 entsprechend anwendbar.
+
+### Schadenersatz
+
+#### Art. 84 <a id="art-84"></a>
+
+<sup>1</sup> Der durch vorsorgliche Verfügung oder durch vorläufige Massnahmen entstandene Schaden ist zu ersetzen, wenn der Anspruch, für den sie bewilligt wurden, nicht zu Recht bestand oder nicht fällig war.
+
+<sup>2</sup> Zuständig für die Schadenersatzklage ist das Bundesgericht.
+
+<sup>3</sup> Eine bestellte Sicherheit ist erst freizugeben, wenn feststeht, dass eine Schadenersatzklage nicht erhoben wird. Bei Ungewissheit kann der Richter Frist zur Klage setzen.
+
+### Vorbehalt besonderer Vorschriften
+
+#### Art. 85 <a id="art-85"></a>
+
+Die besondern Vorschriften anderer Bundesgesetze über vorsorgliche Verfügungen bleiben vorbehalten.
+
+## Zwölfter Titel: Schluss- und Übergangsbstimmungen
+
+### Revision
+
+#### Art. 86 <a id="art-86"></a>
+
+Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
+
+[^art_86-1]: SR 173.110
+
+### Inkrafttreten
+
+#### Art. 87 <a id="art-87"></a>
+
+<sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
+
+<sup>2</sup> Mit seinem Inkrafttreten ist das provisorische Bundesgesetz vom 22. November 1850[^art_87-1] über das Verfahren bei dem Bundesgerichte in bürgerlichen Rechtsstreitigkeiten aufgehoben.
+
+<sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung. Datum des Inkrafttretens: 1. Juli 1948<sup>30</sup>
+
+<sup>30</sup> BRB vom 1. Mai 1947 (AS 1948 507)
+
+[^art_87-1]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165]
