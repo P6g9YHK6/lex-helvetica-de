@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/213%20Sachenrecht/">213</a> Sachenrecht (9)<br>📂 <a href="21%20Zivilrecht/214%20Geoinformation-Amtliche%20Vermessung/">214</a> Geoinformation / Amtliche Vermessung (1)<br>📂 <a href="21%20Zivilrecht/215%20Bergregal/">215</a> Bergregal (2)<br>📂 <a href="21%20Zivilrecht/217%20Obligationenrecht/">217</a> Obligationenrecht (1)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/213%20Sachenrecht/">213</a> Sachenrecht (10)<br>📂 <a href="21%20Zivilrecht/214%20Geoinformation-Amtliche%20Vermessung/">214</a> Geoinformation / Amtliche Vermessung (1)<br>📂 <a href="21%20Zivilrecht/215%20Bergregal/">215</a> Bergregal (2)<br>📂 <a href="21%20Zivilrecht/217%20Obligationenrecht/">217</a> Obligationenrecht (1)</details> |
 | [22](22%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="22%20Strafrecht/220.100%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28StrafG%29.md">220.100</a> Gesetz über das kantonale Strafrecht</details> |
 | [23](23%20Rechtspflege/) | Rechtspflege | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Rechtspflege/232%20Zivilprozess/">232</a> Zivilprozess (6)<br>📂 <a href="23%20Rechtspflege/233%20Strafprozess/">233</a> Strafprozess (4)</details> |
 | [25](25%20Strafvollzug/) | Strafvollzug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="25%20Strafvollzug/250.210%20Kantonsratsbeschluss%20betreffend%20den%20Abschluss%20eines%20Konkordats%20der%20Kantone%20Uri%2C%20Schwyz%2C%20Obwalden%E2%80%A6.md">250.210</a> Kantonsratsbeschluss betreffend den Abschluss eines Konkordats der Kantone Uri, Schwyz, Obwalden, Nidwalden, Luzern, Zug, Bern, Solothurn, Basel-Stadt, Basel-Landschaft und Aargau (Region Nordwest- und Innerschweiz) über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz<br>📄 <a href="25%20Strafvollzug/250.210.1%20Konkordat%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20nach%20dem%20schweizerischen%20Strafgesetzbuch%E2%80%A6.md">250.210.1</a> Konkordat über den Vollzug von Strafen und Massnahmen nach dem schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz<br>📄 <a href="25%20Strafvollzug/250.311%20Gef%C3%A4ngnisordnung%20%28HSMV%29.md">250.311</a> Gefängnisordnung<br>📄 <a href="25%20Strafvollzug/250.411%20Verordnung%20%C3%BCber%20den%20Vollzug%20kurzer%20Freiheitsstrafen.md">250.411</a> Verordnung über den Vollzug kurzer Freiheitsstrafen<br>📄 <a href="25%20Strafvollzug/250.511%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20im%20Kanton%20Schwyz.md">250.511</a> Verordnung über die Bewährungshilfe im Kanton Schwyz</details> |
