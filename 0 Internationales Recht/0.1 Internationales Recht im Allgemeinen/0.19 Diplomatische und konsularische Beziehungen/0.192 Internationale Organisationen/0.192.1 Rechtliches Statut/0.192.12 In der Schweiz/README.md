@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -22,4 +22,5 @@
 | [0.192.122.42](0.192.122.42%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Organisation%20f%C3%BCr%20Kernphysikalische%20Forschung%20zur%20Festlegung%E2%80%A6%20%281955%29.md) | Abkommen vom 11. Juni 1955 zwischen dem Schweizerischen Bundesrat und der Europäischen Organisation für Kernphysikalische Forschung zur Festlegung des rechtlichen Statuts dieser Organisation in der  Schweiz |  | 1955-05-03 | 1955-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.421](0.192.122.421%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Organisation%20f%C3%BCr%20Kernphysikalische%20Forschung%E2%80%A6%20%281955%29.md) | Briefwechsel vom 11. Juni 1955 zwischen der Schweiz und der Europäischen Organisation für Kernphysikalische Forschung über die Auslegung des Abkommens vom 11. Juni 1955 zwischen denselben Vertragsparteien zur Festlegung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1955-06-11 | 1955-06-11 ([AS 1956 1087](https://fedlex.data.admin.ch/eli/oc/1956/1087_1167_1179)) |
 | [0.192.122.632.3](0.192.122.632.3%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20zur%20Festlegung%20des%20rechtlichen%20Statuts%E2%80%A6%20%281961%29.md) | Abkommen vom 10. August 1961 zwischen dem Schweizerischen Bundesrat und der Europäischen Freihandelsassoziation zur Festlegung des rechtlichen Statuts dieser Assoziation in der Schweiz |  | 1961-08-10 | 1961-08-10 ([AS 1961 749](https://fedlex.data.admin.ch/eli/oc/1961/749_763_779)) |
+| [0.192.122.632.31](0.192.122.632.31%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20%C3%BCber%20das%20steuerliche%20Statut%E2%80%A6%20%281961%29.md) | Briefwechsel vom 10. August 1961 zwischen der Schweiz und der Europäischen Freihandelsassoziation über das steuerliche Statut schweizerischer Beamter im Dienste dieser Assoziation |  | 1961-08-10 | 1961-08-10 ([AS 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
 | [0.192.122.935](0.192.122.935%20Briefwechsel%20betreffend%20das%20rechtliche%20Statut%20in%20der%20Schweiz%20des%20Zwischenstaatlichen%20Komitees%E2%80%A6%20%281954%29.md) | Briefwechsel vom 7. April/3. Mai 1954 betreffend das rechtliche Statut in der Schweiz des Zwischenstaatlichen Komitees für Europäische Auswanderung |  | 1954-05-03 | 1954-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
