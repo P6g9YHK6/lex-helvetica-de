@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.51](741.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Personen%20und%20Fahrzeugen%E2%80%A6%20%28Verkehrszulassungsverordnung%2C%20VZV%29.md) | Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV) | VZV | 1977-01-01 | 2005-01-01 ([AS 2004 2853](https://fedlex.data.admin.ch/eli/oc/2004/352)) |
+| [741.51](741.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Personen%20und%20Fahrzeugen%E2%80%A6%20%28Verkehrszulassungsverordnung%2C%20VZV%29.md) | Verordnung vom 27. Oktober 1976 über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr (Verkehrszulassungsverordnung, VZV) | VZV | 1977-01-01 | 2005-02-01 ([AS 2004 5057](https://fedlex.data.admin.ch/eli/oc/2004/780)) |
 | [741.511](741.511%20Verordnung%20%C3%BCber%20die%20Typengenehmigung%20von%20Strassenfahrzeugen%20%28TGV%29.md) | Verordnung vom 19. Juni 1995 über die Typengenehmigung von Strassenfahrzeugen (TGV) | TGV | 1995-10-01 | 2003-04-01 ([AS 2002 3309](https://fedlex.data.admin.ch/eli/oc/2002/487)) |
 | [741.53](741.53%20Verordnung%20%C3%BCber%20das%20Fahrberechtigungsregister.md) | Verordnung vom 23. August 2000 über das Fahrberechtigungsregister |  | 2000-10-01 | 2003-10-01 ([AS 2003 3375](https://fedlex.data.admin.ch/eli/oc/2003/471)) |
 | [741.55](741.55%20Verordnung%20%C3%BCber%20das%20automatisierte%20Administrativmassnahmen-Register%20%28ADMAS-Register-Verordnung%29.md) | Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung) |  | 2001-01-01 | 2005-01-01 ([AS 2004 2871](https://fedlex.data.admin.ch/eli/oc/2004/353)) |
