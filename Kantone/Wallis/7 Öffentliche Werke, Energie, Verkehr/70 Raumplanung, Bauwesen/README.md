@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [701.101](701.101%20Reglement%20betreffend%20die%20F%C3%B6rderungsmassnahmen%20in%20Sachen%20Raumplanung.md) | Reglement betreffend die Förderungsmassnahmen in Sachen Raumplanung |  | 1990-06-20 | 1990-06-20 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 1989-01-01 |
