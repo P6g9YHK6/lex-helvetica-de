@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [446.170](446.170%20Ordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung über die Habilitation an der Theologischen Fakultät der Universität Basel |  | 1943-10-01 | 1943-10-01 |
 | [446.420](446.420%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Aargau%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt und Aargau über die Zusammenarbeit zwischen der Medizinischen Fakultät der Universität Basel und den an der Ausbildung von Medizinstudenten beteiligten Spitälern im Kanton Aargau |  | 1985-06-11 | 1985-06-11 |
+| [446.760](446.760%20Ordnung%20f%C3%BCr%20die%20pharmazeutischen%20Pr%C3%BCfungen%20ohne%20eidgen%C3%B6ssische%20G%C3%BCltigkeit.md) | Ordnung für die pharmazeutischen Prüfungen ohne eidgenössische Gültigkeit |  | 1987-04-06 | 1987-04-06 |
 | [446.770](446.770%20Gesch%C3%A4ftsordnung%20des%20Fakult%C3%A4tsausschusses%20f%C3%BCr%20pharmazeutische%20Pr%C3%BCfungen.md) | Geschäftsordnung des Fakultätsausschusses für pharmazeutische Prüfungen |  | 1951-04-01 | 1951-04-01 |
