@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Erziehung/) | Erziehung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Erziehung/411%20Allgemeine%20Bestimmungen/">411</a> Allgemeine Bestimmungen (1)<br>📂 <a href="41%20Erziehung/412%20Volksschule/">412</a> Volksschule (1)<br>📂 <a href="41%20Erziehung/413%20Mittel-%20und%20Hochschulen/">413</a> Mittel- und Hochschulen (1)<br>📂 <a href="41%20Erziehung/414%20Berufsbildung%20und%20Berufsberatung/">414</a> Berufsbildung und Berufsberatung (1)</details> |
+| [41](41%20Erziehung/) | Erziehung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Erziehung/411%20Allgemeine%20Bestimmungen/">411</a> Allgemeine Bestimmungen (2)<br>📂 <a href="41%20Erziehung/412%20Volksschule/">412</a> Volksschule (1)<br>📂 <a href="41%20Erziehung/413%20Mittel-%20und%20Hochschulen/">413</a> Mittel- und Hochschulen (1)<br>📂 <a href="41%20Erziehung/414%20Berufsbildung%20und%20Berufsberatung/">414</a> Berufsbildung und Berufsberatung (1)</details> |
 | [42](42%20Kultur/) | Kultur | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/421%20Dokumentation/">421</a> Dokumentation (2)<br>📂 <a href="42%20Kultur/422%20Natur-%20und%20Heimatschutz%2C%20Denkmalpflege/">422</a> Natur- und Heimatschutz, Denkmalpflege (5)</details> |
