@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrkr%C3%A4fte.md) | Ordnung über Auftrag und Arbeitszeit der Lehrkräfte |  | 2000-07-01 | 2000-07-01 |
 | [411.500](411.500%20Verordnung%20betreffend%20die%20Pflichtlektionenzahl%20und%20die%20Lektionenzuteilung%20der%20Lehrpersonen.md) | Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen |  | 2004-08-01 | 2004-08-01 |
 | [411.520](411.520%20Verordnung%20betreffend%20den%20%C3%9Cbertritt%20von%20Lehrkr%C3%A4ften%20an%20die%20Orientierungsschule%E2%80%A6%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung betreffend den Übertritt von Lehrkräften an die Orientierungsschule und an die Weiterbildungsschule | Übertrittsverordnung | 2000-07-01 | 2000-07-01 |
+| [411.600](411.600%20Verordnung%20betreffend%20Ferien%20und%20Urlaub%2C%20die%20ausserordentliche%20Entlastung%20und%20die%20Stellvertretung%E2%80%A6.md) | Verordnung betreffend Ferien und Urlaub, die ausserordentliche Entlastung und die Stellvertretung von Lehrkräften der öffentlichen Schulen des Kantons Basel-Stadt |  | 2005-01-01 | 2005-01-01 |
 | [411.690](411.690%20Ordnung%20f%C3%BCr%20die%20Rektoren.md) | Ordnung für die Rektoren |  | 2000-07-01 | 2000-07-01 |
 | [411.700](411.700%20Ordnung%20f%C3%BCr%20die%20Konrektoren%20der%20oberen%20Schulen.md) | Ordnung für die Konrektoren der oberen Schulen |  | 2000-07-01 | 2000-07-01 |
