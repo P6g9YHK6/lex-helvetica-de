@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -12,5 +12,5 @@
 | [2](2%20Zivilrecht/) | Zivilrecht – Strafrecht – Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/">22</a> Zivilprozessrecht und verwandte Gebiete (1)</details> |
 | [4](4%20Erziehung/) | Erziehung – Wissenschaft – Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/40%20Allgemeines/">40</a> Allgemeines (1)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (1)</details> |
-| [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (1)</details> |
+| [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Grundbuch/">72</a> Grundbuch (1)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (1)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (2)</details> |
