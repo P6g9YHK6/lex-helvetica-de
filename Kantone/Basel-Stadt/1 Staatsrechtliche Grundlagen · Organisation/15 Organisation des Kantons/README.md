@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [152](152%20Grosser%20Rat%20%C2%B7%20Ombudsfrau%20%C2%B7%20Ombudsmann/) | Grosser Rat · Ombudsfrau · Ombudsmann | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="152%20Grosser%20Rat%20%C2%B7%20Ombudsfrau%20%C2%B7%20Ombudsmann/152.300%20Grossratsbeschluss%20betreffend%20Ausrichtung%20von%20Reiseentsch%C3%A4digungen%20an%20im%20Milit%C3%A4rdienst%20befindliche%E2%80%A6.md">152.300</a> Grossratsbeschluss betreffend Ausrichtung von Reiseentschädigungen an im Militärdienst befindliche Mitglieder des Grossen Rates</details> |
 | [154](154%20Gerichte%20%C2%B7%20Staatsanwaltschaft%20%C2%B7%20Strafverfolgungsbeh%C3%B6rden/) | Gerichte · Staatsanwaltschaft · Strafverfolgungsbehörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="154%20Gerichte%20%C2%B7%20Staatsanwaltschaft%20%C2%B7%20Strafverfolgungsbeh%C3%B6rden/154.150%20Verordnung%20betreffend%20W%C3%A4hlbarkeit%20zu%20Gerichtsstellen%20aufgrund%20kantonaler%20Anwaltspr%C3%BCfungen%20%281913%29.md">154.150</a> Verordnung betreffend Wählbarkeit zu Gerichtsstellen aufgrund kantonaler Anwaltsprüfungen</details> |
