@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [412.102](412.102%20Weisung%20des%20Erziehungsdepartements%20betreffend%20die%20Anstellung%20des%20Assistenzpersonals%20am%20Gymnasium%E2%80%A6.md) | Weisung des Erziehungsdepartements betreffend die Anstellung des Assistenzpersonals am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.401](412.401%20Landesschulkommissionsbeschluss%20betreffend%20die%20Fortbildung%20der%20Lehrer%20am%20Gymnasium%20Appenzell.md) | Landesschulkommissionsbeschluss betreffend die Fortbildung der Lehrer am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.501](412.501%20Landesschulkommissionsbeschluss%20betreffend%20die%20Aufnahme%20von%20Sch%C3%BClern%20in%20das%20Gymnasium%20Appenzell.md) | Landesschulkommissionsbeschluss betreffend die Aufnahme von Schülern in das Gymnasium Appenzell |  | 2002-06-25 | 2002-06-25 |
+| [412.502](412.502%20Landesschulkommissionsbeschluss%20betreffend%20die%20Promotionsordnung%20am%20Gymnasium%20Appenzell.md) | Landesschulkommissionsbeschluss betreffend die Promotionsordnung am Gymnasium Appenzell |  | 2004-06-23 | 2004-06-23 |
 | [412.503](412.503%20Landesschulkommissionsbeschluss%20betreffend%20die%20Absenzen%2C%20Dispensationen%20und%20Urlaube%20der%20Sch%C3%BCler%20am%E2%80%A6.md) | Landesschulkommissionsbeschluss betreffend die Absenzen, Dispensationen und Urlaube der Schüler am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.504](412.504%20Landesschulkommissionsbeschluss%20betreffend%20die%20Festlegung%20der%20w%C3%B6chentlichen%20Schultage%20am%20Gymnasium%E2%80%A6.md) | Landesschulkommissionsbeschluss betreffend die Festlegung der wöchentlichen Schultage am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.601](412.601%20Landesschulkommissionsbeschluss%20betreffend%20die%20Maturit%C3%A4tsordnung%20am%20Gymnasium%20Appenzell.md) | Landesschulkommissionsbeschluss betreffend die Maturitätsordnung am Gymnasium Appenzell |  | 2003-04-02 | 2003-04-02 |
