@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [814.323](814.323%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.%20Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage |  | 1967-02-07 | 1967-02-07 |
 | [814.324](814.324%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Abwasserverband%20Thurau.md) | Interkantonale Vereinbarung über den Abwasserverband Thurau |  | 1970-06-15 | 1970-06-15 |
 | [814.331](814.331%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Schaffhausen%20und%20Thurgau%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Schaffhausen und Thurgau über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage |  | 1969-08-12 | 1969-11-03 |
+| [814.341](814.341%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Munizipalgemeinde Frauenfeld, die Ortsgemeinde Kefikon sowie die politischen Gemeinden Bertschikon, Ellikon an der Thur, Dinhard, Rickenbach und Wiesendangen |  | 1972-11-07 | 1972-11-07 |
 | [814.37](814.37%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Abfallverwertung%20Bazenheid.md) | Vereinbarung über den Zweckverband Abfallverwertung Bazenheid |  | 1967-02-07 | 1967-02-07 |
