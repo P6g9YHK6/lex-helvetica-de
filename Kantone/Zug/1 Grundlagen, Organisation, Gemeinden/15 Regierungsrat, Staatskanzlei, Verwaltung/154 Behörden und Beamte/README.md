@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Personals%20des%20Kantonsforstamtes%20und%20des%20Amtes%20f%C3%BCr%20Fischerei%E2%80%A6.md) | Reglement über die Nebenbezüge des Personals des Kantonsforstamtes und des Amtes für Fischerei und Jagd |  | 1999-01-01 | 1999-01-01 |
 | [154.226](154.226%20Entsch%C3%A4digung%20f%C3%BCr%20Sp%C3%A4t-%2C%20Samstags-%2C%20Sonntags-%20und%20Pikettdienst%20beim%20Betriebspersonal%E2%80%A6.md) | Entschädigung für Spät-, Samstags-, Sonntags- und Pikettdienst beim Betriebspersonal der Liegenschaften |  | 1997-07-01 | 1997-07-01 |
 | [154.227](154.227%20Kleiderentsch%C3%A4digung%20f%C3%BCr%20das%20Personal%20mit%20regelm%C3%A4ssiger%20Feldarbeit.md) | Kleiderentschädigung für das Personal mit regelmässiger Feldarbeit |  | 1999-01-01 | 1999-01-01 |
+| [154.228](154.228%20Nebenzulagen%20f%C3%BCr%20das%20Aufsichts-Personal%20der%20Strafanstalt%20Zug.md) | Nebenzulagen für das Aufsichts-Personal der Strafanstalt Zug |  | 2003-05-01 | 2003-05-01 |
 | [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.230](154.230%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20hauptamtlichen%20Personals%20des%20Zivilschutzes.md) | Reglement über die Nebenbezüge des hauptamtlichen Personals des Zivilschutzes |  | 2003-01-01 | 2003-01-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
