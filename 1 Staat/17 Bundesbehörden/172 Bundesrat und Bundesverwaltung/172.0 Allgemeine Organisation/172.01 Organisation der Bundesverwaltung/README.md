@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.010](172.010%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG) | RVOG | 1997-10-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [172.010](172.010%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG) | RVOG | 1997-10-01 | 2001-02-01 ([AS 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
 | [172.010.1](172.010.1%20Regierungs-%20und%20Verwaltungsorganisationsverordnung%20%28RVOV%29.md) | Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV) | RVOV | 1999-01-01 | 2001-01-01 ([AS 2001 124](https://fedlex.data.admin.ch/eli/oc/2001/25)) |
 | [172.010.14](172.010.14%20Verordnung%20%C3%BCber%20Ordnungsfristen%20f%C3%BCr%20die%20Behandlung%20von%20Gesuchen%20in%20erstinstanzlichen%E2%80%A6.md) | Verordnung vom 17. November 1999 über Ordnungsfristen für die Behandlung von Gesuchen in erstinstanzlichen wirtschaftsrechtlichen Verfahren |  | 2000-01-01 | 2000-01-01 ([AS 1999 3472](https://fedlex.data.admin.ch/eli/oc/1999/488)) |
 | [172.010.15](172.010.15%20Verordnung%20%C3%BCber%20die%20Aufgaben%20der%20Departemente%2C%20Gruppen%20und%20%C3%84mter.md) | Verordnung vom 9. Mai 1979 über die Aufgaben der Departemente, Gruppen und Ämter |  | 1979-06-01 | 2000-08-01 ([AS 2000 1239](https://fedlex.data.admin.ch/eli/oc/2000/199)) |
