@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.91](0.91%20Landwirtschaft/) | Landwirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.91%20Landwirtschaft/0.916%20Landwirtschaftliche%20Produktion/">0.916</a> Landwirtschaftliche Produktion (4)</details> |
+| [0.91](0.91%20Landwirtschaft/) | Landwirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.91%20Landwirtschaft/0.916%20Landwirtschaftliche%20Produktion/">0.916</a> Landwirtschaftliche Produktion (5)</details> |
 | [0.92](0.92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.92%20Forstwesen/0.922%20Jagd/">0.922</a> Jagd (3)<br>📂 <a href="0.92%20Forstwesen/0.923%20Fischerei/">0.923</a> Fischerei (2)</details> |
 | [0.94](0.94%20Handel/) | Handel | <details><summary>43 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.94%20Handel/0.941%20Geld/">0.941</a> Geld. Mass und Gewicht. Edelmetalle (1)<br>📂 <a href="0.94%20Handel/0.946%20Aussenhandel/">0.946</a> Aussenhandel (42)</details> |
 | [0.97](0.97%20Entwicklung%20und%20Zusammenarbeit/) | Entwicklung und Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.97%20Entwicklung%20und%20Zusammenarbeit/0.970%20Entwicklung%20und%20Zusammenarbeit%20im%20Allgemeinen/">0.970</a> Entwicklung und Zusammenarbeit im Allgemeinen (1)</details> |
