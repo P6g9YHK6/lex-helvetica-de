@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,7 @@
 |---|---|---|---|---|
 | [182.11](182.11%20Beschluss%20des%20Synodalrates%20%C3%BCber%20die%20Festlegung%20der%20Grenzen%20der%20r%C3%B6misch-katholischen%20Kirchgemeinden%E2%80%A6.md) | Beschluss des Synodalrates über die Festlegung der Grenzen der römisch-katholischen Kirchgemeinden im Gebiete der Stadt Zürich |  | 1984-01-01 | 1984-01-01 |
 | [182.2](182.2%20Gesch%C3%A4ftsordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission.md) | Geschäftsordnung der römisch-katholischen Zentralkommission |  | 1990-12-10 | 1990-12-10 |
+| [182.21](182.21%20Reglement%C3%BCber%20den%20Finanzausgleich%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%E2%80%A6%20%28Finanzausgleichsreglement%29%20%281995%29.md) | Reglementüber den Finanzausgleich der römisch-katholischen Körperschaft des Kantons Zürich | Finanzausgleichsreglement | 1995-03-09 | 1995-03-09 |
 | [182.22](182.22%20Reglement%20%C3%BCber%20die%20Wahl%20der%20Pfarrer%20und%20Pfarreibeauftragten%20%28RWPP%29.md) | Reglement über die Wahl der Pfarrer und Pfarreibeauftragten | RWPP | 1964-09-09 | 1964-09-09 |
+| [182.25](182.25%20Finanzordnung%20%C3%BCber%20den%20Finanzhaushalt%20und%20den%20Finanzausgleich%20der%20R%C3%B6misch-katholischen%E2%80%A6%20%28FO%29.md) | Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft des Kantons Zürich (FO) |  | 1995-03-09 | 1995-03-09 |
 | [182.33](182.33%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Beiträge an die Finanzierung regionaler Jugendseelsorger |  | 1987-06-12 | 1987-06-12 |
