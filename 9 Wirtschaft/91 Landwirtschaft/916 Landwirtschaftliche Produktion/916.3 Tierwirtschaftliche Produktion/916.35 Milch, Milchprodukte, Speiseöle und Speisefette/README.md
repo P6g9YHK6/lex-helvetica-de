@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [916.351.021.2](916.351.021.2%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20industriellen%20Milchverarbeitung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der industriellen Milchverarbeitung |  | 1999-05-01 | 2000-11-01 ([AS 2000 2708](https://fedlex.data.admin.ch/eli/oc/2000/449)) |
 | [916.351.021.3](916.351.021.3%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20gewerblichen%20Milchverarbeitung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der gewerblichen Milchverarbeitung |  | 1999-05-01 | 2000-11-01 ([AS 2000 2710](https://fedlex.data.admin.ch/eli/oc/2000/450)) |
 | [916.351.021.4](916.351.021.4%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20K%C3%A4sereifung%20und%20K%C3%A4sevorverpackung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der Käsereifung und Käsevorverpackung |  | 1999-05-01 | 2000-11-01 ([AS 2000 2712](https://fedlex.data.admin.ch/eli/oc/2000/451)) |
+| [916.355.1](916.355.1%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Milch%20und%20Milchprodukten%2C%20Speise%C3%B6l%20und%20Speisefetten%20sowie%E2%80%A6.md) | Verordnung vom 7. Dezember 1998 über die Einfuhr von Milch und Milchprodukten, Speiseöl und Speisefetten sowie von Kaseinen und Kaseinaten (Milch- und Speiseöleinfuhrverordnung, VEMSK) | VEMSK | 1999-01-01 | 2002-06-01 ([AS 2002 902](https://fedlex.data.admin.ch/eli/oc/2002/160)) |
 | [916.357.1](916.357.1%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Buttereinfuhr.md) | Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr |  | 1999-05-01 | 2000-11-01 ([AS 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
