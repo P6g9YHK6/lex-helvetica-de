@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [371.515](371.515%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Schaffhausen%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Schaffhausen über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
 | [371.516](371.516%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Basel-Stadt%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Basel-Stadt über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
 | [371.517](371.517%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
+| [371.518](371.518%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Zürich über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse eines im anderen Kanton gelegenen Hauptsitzes |  | 1969-11-01 | 1969-11-01 |
