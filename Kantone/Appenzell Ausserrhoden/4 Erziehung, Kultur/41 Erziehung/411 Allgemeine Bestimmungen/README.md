@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [411.2](411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-12-06 | 1971-12-10 |
 | [411.5](411.5%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md) | Interkantonale Universitätsvereinbarung | IUV | 1999-01-01 | 1999-01-01 |
 | [411.5](411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge%20%281981%29.md) | Interkantonale Vereinbarung über Hochschulbeiträge |  | 1981-06-15 | - |
+| [411.7](411.7%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
