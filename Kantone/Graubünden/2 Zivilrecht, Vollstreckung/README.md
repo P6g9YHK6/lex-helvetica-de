@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/215%20Kindes-%20und%20Erwachsenenschutz/">215</a> Kindes- und Erwachsenenschutz (1)<br>📂 <a href="21%20Zivilrecht/217%20Grundbuch/">217</a> Grundbuch (2)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/215%20Kindes-%20und%20Erwachsenenschutz/">215</a> Kindes- und Erwachsenenschutz (1)<br>📂 <a href="21%20Zivilrecht/217%20Grundbuch/">217</a> Grundbuch (2)<br>📂 <a href="21%20Zivilrecht/219%20Weitere%20Ausf%C3%BChrungen%20zum%20Zivilgesetzbuch%E2%80%A6/">219</a> Weitere Ausführungen zum Zivilgesetzbuch und zum Obligationenrecht (1)</details> |
 | [22](22%20Vollstreckung/) | Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="22%20Vollstreckung/220.310%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md">220.310</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche</details> |
