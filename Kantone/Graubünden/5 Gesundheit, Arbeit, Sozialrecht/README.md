@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [50](50%20Sanit%C3%A4tswesen/) | Sanitätswesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="50%20Sanit%C3%A4tswesen/500%20Allgemeine%20Bestimmungen%2C%20Krankheitsbek%C3%A4mpfung/">500</a> Allgemeine Bestimmungen, Krankheitsbekämpfung (2)<br>📂 <a href="50%20Sanit%C3%A4tswesen/504%20Heilmittel%2C%20Bet%C3%A4ubungsmittel/">504</a> Heilmittel, Betäubungsmittel (2)</details> |
-| [52](52%20Ruhetage/) | Ruhetage | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Ruhetage/520.200%20Verordnung%20%C3%BCber%20das%20Bettagsmandat%20und%20die%20Bettagskollekte.md">520.200</a> Verordnung über das Bettagsmandat und die Bettagskollekte</details> |
+| [52](52%20Ruhetage/) | Ruhetage | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Ruhetage/520.100%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%29.md">520.100</a> Gesetz über die öffentlichen Ruhetage<br>📄 <a href="52%20Ruhetage/520.200%20Verordnung%20%C3%BCber%20das%20Bettagsmandat%20und%20die%20Bettagskollekte.md">520.200</a> Verordnung über das Bettagsmandat und die Bettagskollekte</details> |
 | [54](54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/) | Sozialversicherung, Arbeitsvermittlung, Öffentliche Sozialhilfe, Familienschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/544%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6/">544</a> Alters- und Hinterlassenenversicherung, Invalidenversicherung (1)<br>📂 <a href="54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/545%20Arbeitslosenversicherung%2C%20Arbeitsvermittlung/">545</a> Arbeitslosenversicherung, Arbeitsvermittlung (1)<br>📂 <a href="54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/546%20%C3%96ffentliche%20Sozialhilfe/">546</a> Öffentliche Sozialhilfe (3)</details> |
