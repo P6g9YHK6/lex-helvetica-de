@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [417.02](417.02%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis) |  | 2001-11-01 | 2001-11-01 |
 | [417.03](417.03%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Lehranstalten%20f%C3%BCr%20eine%20h%C3%B6here%20berufliche%20Ausbildung.md) | Gesetz über die Besoldung des Lehrpersonals der Lehranstalten für eine höhere berufliche Ausbildung |  | 2001-11-01 | 2001-11-01 |
+| [417.030](417.030%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Lehranstalten%20des%20Kantons%20Wallis%20f%C3%BCr%20eine%20h%C3%B6here%E2%80%A6.md) | Verordnung über die Besoldung des Personals der Lehranstalten des Kantons Wallis für eine höhere Berufsausbildung |  | 2005-01-01 | 2005-01-01 |
 | [417.10](417.10%20Gesetz%20%C3%BCber%20den%20Beitrag%20der%20Standortgemeinden%20an%20die%20Bildungs-%20und%20Forschungsinstitutionen%E2%80%A6%20%28GBSG%29.md) | Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe | GBSG | 2000-04-01 | 2000-04-01 |
 | [417.104](417.104%20Beschluss%20%C3%BCber%20die%20Schulgelder%2C%20welche%20von%20Studenten%20der%20h%C3%B6heren%20Berufsfachschulen%20erhoben%20werden.md) | Beschluss über die Schulgelder, welche von Studenten der höheren Berufsfachschulen erhoben werden |  | 2003-09-01 | 2003-09-01 |
 | [417.11](417.11%20Gesetz%20betreffend%20die%20Schaffung%20einer%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik%20%28TS%29%20in%20Siders.md) | Gesetz betreffend die Schaffung einer kantonalen Technikerschule für Informatik (TS) in Siders |  | 2000-04-01 | 2000-04-01 |
