@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.400](211.400%20Gesetz%20%C3%BCber%20die%20Verpf%C3%A4ndung%20der%20Liegenschaften%20%28Zeddelgesetz%3B%20ZeG%29.md) | Gesetz über die Verpfändung der Liegenschaften | Zeddelgesetz; ZeG | 2003-04-27 | 2003-04-27 |
 | [211.410](211.410%20Grossratsbeschluss%20betreffend%20Erl%C3%A4uterung%20des%20Zeddelgesetzes.md) | Grossratsbeschluss betreffend Erläuterung des Zeddelgesetzes |  | 2002-11-18 | 2002-11-18 |
 | [211.450](211.450%20Verordnung%20%C3%BCber%20die%20Sch%C3%A4tzung%20von%20Grundst%C3%BCcken.md) | Verordnung über die Schätzung von Grundstücken |  | 1998-06-15 | 1998-06-15 |
 | [211.451](211.451%20Standeskommissionsbeschluss%20betreffend%20die%20Schatzung%20von%20Grundst%C3%BCcken%20%28Anleitung%20f%C3%BCr%20amtliche%E2%80%A6.md) | Standeskommissionsbeschluss betreffend die Schatzung von Grundstücken (Anleitung für amtliche Grundstückschatzungen) |  | 1998-03-04 | 1998-03-04 |
