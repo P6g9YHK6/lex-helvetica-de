@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [0.40](0.40%20Allgemeine%20Abkommen/) | Allgemeine Abkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.40%20Allgemeine%20Abkommen/0.401%20Verfassung%20der%20Organisation%20der%20Vereinten%20Nationen%20f%C3%BCr%20Erziehung%2C%20Wissenschaft%20und%20Kultur%20%281945%29.md">0.401</a> Verfassung der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur vom 16. November 1945</details> |
 | [0.41](0.41%20Schule/) | Schule | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.41%20Schule/0.411%20Primarschule/">0.411</a> Primarschule (1)<br>📂 <a href="0.41%20Schule/0.413%20Mittelschule/">0.413</a> Mittelschule (1)<br>📂 <a href="0.41%20Schule/0.414%20Hochschule/">0.414</a> Hochschule (11)<br>📂 <a href="0.41%20Schule/0.415%20Turnen%20und%20Sport/">0.415</a> Turnen und Sport (1)</details> |
 | [0.42](0.42%20Wissenschaft%20und%20Forschung/) | Wissenschaft und Forschung | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.420%20Bilaterale%20wisschenschaftliche%20Zusammenarbeit/">0.420</a> Bilaterale wisschenschaftliche Zusammenarbeit (8)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.423%20Europ%C3%A4ische%20wissenschaftliche%20Zusammenarbeit/">0.423</a> Europäische wissenschaftliche Zusammenarbeit (7)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.424%20Kernforschung/">0.424</a> Kernforschung (3)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.425%20Weltraumforschung/">0.425</a> Weltraumforschung (8)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.426%20Landwirtschaftliche%20Forschung/">0.426</a> Landwirtschaftliche Forschung (1)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.427%20Astronomische%20Forschung/">0.427</a> Astronomische Forschung (1)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.429%20Meteorologie%20und%20Klimatologie/">0.429</a> Meteorologie und Klimatologie (1)</details> |
 | [0.43](0.43%20Dokumentation/) | Dokumentation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.43%20Dokumentation/0.434%20Austausch%20von%20Publikationen/">0.434</a> Austausch von Publikationen (1)</details> |
