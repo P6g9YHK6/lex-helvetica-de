@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.632.205](0.632.205%20F%C3%BCnftes%20Protokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20den%20Handel%20mit%20Dienstleistungen%20%281998%29.md) | Fünftes Protokoll vom 27. Februar 1998 zum Allgemeinen Abkommen über den Handel mit Dienstleistungen |  | 1999-03-01 | 1999-03-01 ([AS 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
 | [0.632.211](0.632.211%20Beschluss%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Beschluss vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-04-01 | 1966-04-01 ([AS 1966 963](https://fedlex.data.admin.ch/eli/oc/1966/963_990_982)) |
 | [0.632.211.1](0.632.211.1%20Protokoll%20%C3%BCber%20den%20Beitritt%20der%20Schweiz%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%281966%29.md) | Protokoll vom 1. April 1966 über den Beitritt der Schweiz zum Allgemeinen Zoll- und Handelsabkommen |  | 1966-08-01 | 1966-08-01 ([AS 1966 962](https://fedlex.data.admin.ch/eli/oc/1966/962_989_981)) |
 | [0.632.211.2](0.632.211.2%20Warenliste%20der%20Schweizerischen%20Eidgenossenschaft%20%281958%29.md) | Warenliste der Schweizerischen Eidgenossenschaft |  | 1960-01-01 | 1960-01-01 ([AS 1959 1823](https://fedlex.data.admin.ch/eli/oc/1959/1823_1885_1889)) |
