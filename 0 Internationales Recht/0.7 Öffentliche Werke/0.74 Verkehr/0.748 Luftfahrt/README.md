@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
+![Erlasse: 100](https://img.shields.io/badge/Erlasse-100-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [0.748.127.193.25](0.748.127.193.25%20Abkommen%20mit%20den%20Vereinigten%20Arabischen%20Emiraten%20%C3%BCber%20die%20Errichtung%20regelm%C3%A4ssiger%E2%80%A6%20%281989%29.md) | Abkommen vom 13. März 1989 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus (mit Anhang) |  | 1993-02-09 | 1993-02-09 ([AS 1993 1526](https://fedlex.data.admin.ch/eli/oc/1993/1526_1526_1526)) |
 | [0.748.127.193.27](0.748.127.193.27%20Abkommen%20mit%20der%20Republik%20Ecuador%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 6. Mai 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ecuador über den regelmässigen Luftverkehr |  | 1976-02-23 | 1976-02-23 ([AS 1976 757](https://fedlex.data.admin.ch/eli/oc/1976/757_757_757)) |
 | [0.748.127.193.32](0.748.127.193.32%20Vereinbarung%20%C3%BCber%20Luftverkehrslinien%20mit%20Spanien%20%281950%29.md) | Vereinbarung vom 3. August 1950 über Luftverkehrslinien zwischen der Schweiz und Spanien |  | 1950-08-03 | 1990-01-17 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
+| [0.748.127.193.34](0.748.127.193.34%20Abkommen%20mit%20der%20Republik%20Estland%20%C3%BCber%20den%20Luftlinienverkehr%20%281998%29.md) | Abkommen vom 20. Oktober 1998 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland über den Luftlinienverkehr (mit Anhang) |  | 1999-04-21 | 1999-04-21 ([AS 2001 2051](https://fedlex.data.admin.ch/eli/oc/2001/303)) |
 | [0.748.127.193.45](0.748.127.193.45%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20Finnland%20%281959%29.md) | Abkommen vom 7. Januar 1959 über den Luftverkehr zwischen der Schweiz und Finnland |  | 1961-09-13 | 1979-11-19 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.193.72](0.748.127.193.72%20Provisorische%20Vereinbarung%20mit%20Griechenland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 26. Mai 1948 zwischen der Schweiz und Griechenland betreffend Luftverkehrslinien |  | 1948-05-26 | 1948-05-26 ([AS 1949 521](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Abkommen%20mit%20der%20Republik%20Guatemala%20%C3%BCber%20den%20regelm%C3%A4ssigen%20internationalen%20Luftverkehr%20%281974%29.md) | Abkommen vom 27. Februar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Guatemala über den regelmässigen internationalen Luftverkehr |  | 1975-04-08 | 1975-04-08 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
