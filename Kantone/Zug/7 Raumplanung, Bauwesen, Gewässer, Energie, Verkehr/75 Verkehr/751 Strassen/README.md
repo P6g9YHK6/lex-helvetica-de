@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [751.141](751.141%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Strassen%20und%20Wege%20%28V%20GSW%29.md) | Verordnung zum Gesetz über Strassen und Wege | V GSW | 1999-01-01 | 1999-01-01 |
 | [751.161](751.161%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Zug%2C%20vertreten%20durch%20die%20hohe%20Regierung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Zug, vertreten durch die hohe Regierung, und der Einwohner-Gemeinde Baar, vertreten durch den Einwohnerrat Baar, betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgass-Kanalisation, sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndamm-Kanalisation und Weiterführung der Dorf- und Bahndamm-Kanalisation in die Lorze |  | 1929-09-11 | 1929-09-11 |
 | [751.162](751.162%20Vertrag%20zwischen%20dem%20Kanton%20und%20der%20Einwohnergemeinde%20Zug%20%C3%BCber%20die%20Kanalisation%20in%20der%20Baarerstrasse.md) | Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse |  | 1954-11-12 | 1954-11-12 |
+| [751.22](751.22%20Gesetz%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr%20%28Strassenverkehrssteuergesetz%3B%20SVStG%29.md) | Gesetz über die Steuern im Strassenverkehr | Strassenverkehrssteuergesetz; SVStG | 1999-01-01 | 1999-01-01 |
 | [751.315](751.315%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20und%20der%20Gemeinden%20an%20der%20Erh%C3%B6hung%E2%80%A6%20%28ZVB%29.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden an der Erhöhung des Aktienkapitals der Zugerland Verkehrsbetriebe AG (ZVB) |  | 1990-05-31 | 1990-05-31 |
