@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [122.0](122.0%20Allgemeine%20Organisation/) | Allgemeine Organisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md">122.0.17</a> Verordnung über die Staatsratssitzungen<br>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md">122.0.31</a> Reglement der Konferenz der Generalsekretäre</details> |
+| [122.0](122.0%20Allgemeine%20Organisation/) | Allgemeine Organisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Staatsrates%20und%20der%20Verwaltung%20%28SVOG%29.md">122.0.1</a> Gesetz über die Organisation des Staatsrates und der Verwaltung<br>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md">122.0.17</a> Verordnung über die Staatsratssitzungen<br>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md">122.0.31</a> Reglement der Konferenz der Generalsekretäre</details> |
 | [122.2](122.2%20Kanzlei%20und%20Direktionen/) | Kanzlei und Direktionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="122.2%20Kanzlei%20und%20Direktionen/122.23%20Sicherheits-%20und%20Justizdirektion/">122.23</a> Sicherheits- und Justizdirektion (1)</details> |
 | [122.3](122.3%20Oberamtm%C3%A4nner/) | Oberamtmänner | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.3%20Oberamtm%C3%A4nner/122.3.1%20Gesetz%20%C3%BCber%20die%20Oberamtm%C3%A4nner.md">122.3.1</a> Gesetz über die Oberamtmänner<br>📄 <a href="122.3%20Oberamtm%C3%A4nner/122.3.21%20Verordnung%20%C3%BCber%20die%20Repr%C3%A4sentations-%20und%20Reiseentsch%C3%A4digungen%20der%20Oberamtspersonen.md">122.3.21</a> Verordnung über die Repräsentations- und Reiseentschädigungen der Oberamtspersonen<br>📄 <a href="122.3%20Oberamtm%C3%A4nner/122.3.61%20Tarif%20der%20Oberamtsgeb%C3%BChren.md">122.3.61</a> Tarif der Oberamtsgebühren</details> |
 | [122.7](122.7%20Staatspersonal/) | Staatspersonal | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="122.7%20Staatspersonal/122.70%20Allgemeine%20Bestimmungen/">122.70</a> Allgemeine Bestimmungen (1)<br>📂 <a href="122.7%20Staatspersonal/122.72%20Besoldungen/">122.72</a> Besoldungen (6)<br>📂 <a href="122.7%20Staatspersonal/122.73%20Sozialvorsorge/">122.73</a> Sozialvorsorge (8)</details> |
