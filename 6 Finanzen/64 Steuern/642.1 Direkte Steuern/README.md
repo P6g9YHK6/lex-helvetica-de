@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [642.11](642.11%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer%20%28DBG%29.md) | Bundesgesetz vom 14. Dezember 1990 über die direkte Bundessteuer (DBG) | DBG | 1995-01-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
 | [642.113](642.113%20Verordnung%20%C3%BCber%20die%20Errichtung%20des%20Nachlassinventars%20f%C3%BCr%20die%20direkte%20Bundessteuer%20%28InvV%29.md) | Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV) | InvV | 1995-01-01 | 1995-01-01 ([AS 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.116.1](642.116.1%20Verordnung%20%C3%BCber%20die%20Massnahmen%20zur%20rationellen%20Energieverwendung%20und%20zur%20Nutzung%20erneuerbarer%E2%80%A6.md) | Verordnung vom 24. August 1992 über die Massnahmen zur rationellen Energieverwendung und zur Nutzung erneuerbarer Energien |  | 1995-01-01 | 1995-01-01 ([AS 1992 1795](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
+| [642.117.1](642.117.1%20Verordnung%20%C3%BCber%20die%20zeitliche%20Bemessung%20der%20direkten%20Bundessteuer%20bei%20nat%C3%BCrlichen%20Personen.md) | Verordnung vom 16. September 1992 über die zeitliche Bemessung der direkten Bundessteuer bei natürlichen Personen |  | 1995-01-01 | 2001-01-01 ([AS 2001 1022](https://fedlex.data.admin.ch/eli/oc/2001/147)) |
 | [642.118](642.118%20Verordnung%20%C3%BCber%20Kompetenzzuweisungen%20bei%20der%20direkten%20Bundessteuer%20an%20das%20Finanzdepartement.md) | Verordnung vom 18. Dezember 1991 über Kompetenzzuweisungen bei der direkten Bundessteuer an das Finanzdepartement |  | 1995-01-01 | 1995-01-01 ([AS 1992 468](https://fedlex.data.admin.ch/eli/oc/1992/468_468_468)) |
 | [642.118.1](642.118.1%20Verordnung%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20der%20unselbst%C3%A4ndigen%20Erwerbst%C3%A4tigkeit%20bei%20der%20direkten%E2%80%A6.md) | Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer |  | 1995-01-01 | 2001-01-01 ([AS 2000 1566](https://fedlex.data.admin.ch/eli/oc/2000/240)) |
 | [642.118.3](642.118.3%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Abzug%20besonderer%20Berufskosten%E2%80%A6%20%28Expatriates-Verordnung%2C%20ExpaV%29.md) | Verordnung des EFD vom 3. Oktober 2000 über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer (Expatriates-Verordnung, ExpaV) | ExpaV | 2001-01-01 | 2001-01-01 ([AS 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
