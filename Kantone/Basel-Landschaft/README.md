@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
+![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
 
 ## Bereiche
 
@@ -16,4 +16,4 @@
 | [6](6%20Kultur%2C%20Bildung%2C%20Ausbildung/) | Kultur, Bildung, Ausbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Kultur%2C%20Bildung%2C%20Ausbildung/64%20Schulen/">64</a> Schulen (1)<br>📂 <a href="6%20Kultur%2C%20Bildung%2C%20Ausbildung/68%20Berufliche%20Ausbildung/">68</a> Berufliche Ausbildung (1)</details> |
 | [7](7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/) | Öffentliche Sicherheit, Umweltschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/78%20Umweltschutz/">78</a> Umweltschutz (3)<br>📂 <a href="7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/79%20Natur-%20und%20Heimatschutz/">79</a> Natur- und Heimatschutz (4)</details> |
 | [8](8%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Soziale%20Sicherheit/82%20Arbeitnehmerschutz/">82</a> Arbeitnehmerschutz (4)<br>📂 <a href="8%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (2)<br>📂 <a href="8%20Soziale%20Sicherheit/85%20Sozialhilfe/">85</a> Sozialhilfe (1)</details> |
-| [9](9%20Gesundheit/) | Gesundheit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Gesundheit/90%20Gesundheitspflege/">90</a> Gesundheitspflege (2)<br>📂 <a href="9%20Gesundheit/92%20Sozialmedizin/">92</a> Sozialmedizin (1)<br>📂 <a href="9%20Gesundheit/93%20Spit%C3%A4ler/">93</a> Spitäler (2)<br>📂 <a href="9%20Gesundheit/94%20Alter%20und%20Pflege/">94</a> Alter und Pflege (2)<br>📂 <a href="9%20Gesundheit/95%20Heil-%20und%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/">95</a> Heil- und Betäubungsmittel, Chemikalien (1)<br>📂 <a href="9%20Gesundheit/96%20Krankheitsbek%C3%A4mpfung/">96</a> Krankheitsbekämpfung (1)<br>📂 <a href="9%20Gesundheit/98%20Tierseuchen/">98</a> Tierseuchen (2)</details> |
+| [9](9%20Gesundheit/) | Gesundheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Gesundheit/90%20Gesundheitspflege/">90</a> Gesundheitspflege (2)<br>📂 <a href="9%20Gesundheit/92%20Sozialmedizin/">92</a> Sozialmedizin (1)<br>📂 <a href="9%20Gesundheit/93%20Spit%C3%A4ler/">93</a> Spitäler (3)<br>📂 <a href="9%20Gesundheit/94%20Alter%20und%20Pflege/">94</a> Alter und Pflege (2)<br>📂 <a href="9%20Gesundheit/95%20Heil-%20und%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/">95</a> Heil- und Betäubungsmittel, Chemikalien (1)<br>📂 <a href="9%20Gesundheit/96%20Krankheitsbek%C3%A4mpfung/">96</a> Krankheitsbekämpfung (1)<br>📂 <a href="9%20Gesundheit/98%20Tierseuchen/">98</a> Tierseuchen (2)</details> |
