@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [0.631.256.934.95](0.631.256.934.95%20Schiedsordnung%20mit%20Frankreich%20bez%C3%BCglich%20der%20Freizonen%20Hochsavoyens%20und%20der%20Landschaft%20Gex%20%281924%29.md) | Schiedsordnung vom 30. Oktober 1924 zwischen der Schweiz und Frankreich bezüglich der Freizonen Hochsavoyens und der Landschaft Gex |  | 1928-03-21 | 1928-03-21 ([AS 44 33](https://fedlex.data.admin.ch/eli/oc/44/33_37_33)) |
 | [0.631.256.934.951](0.631.256.934.951%20Urteil%20des%20St%C3%A4ndigen%20Internationalen%20Gerichtshofes%20%281932%29.md) | Urteil des Ständigen Internationalen Gerichtshofes vom 7. Juni  1932 |  | 1932-06-07 | 1932-06-07 ([AS 11 130](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
 | [0.631.256.934.952](0.631.256.934.952%20Schiedsspruch%20betreffend%20die%20Einfuhr%20der%20Erzeugnisse%20der%20Freizonen%20Hochsavoyens%E2%80%A6%20%281933%29.md) | Schiedsspruch vom 1. Dezember 1933 betreffend die Einfuhr der Erzeugnisse der Freizonen Hochsavoyens und der Landschaft Gex in die Schweiz |  | 1933-12-01 | 1933-12-01 ([AS 49 1003](https://fedlex.data.admin.ch/eli/oc/49/1003_1028_)) |
+| [0.631.256.934.953.1](0.631.256.934.953.1%20Notenwechsel%20mit%20Frankreich%20%C3%BCber%20landwirtschaftliche%20Kontingente%20aus%20den%20Freizonen%20Hochsavoyens%E2%80%A6%20%281950%29.md) | Notenwechsel vom 22./31. März 1950 zwischen der Schweiz und Frankreich über landwirtschaftliche Kontingente aus den Freizonen Hochsavoyens und der Landschaft Gex |  | 1950-03-31 | 1950-03-31 ([AS 1950 386](https://fedlex.data.admin.ch/eli/oc/1950/386_402_393)) |
 | [0.631.256.934.99](0.631.256.934.99%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20grenznachbarlichen%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Notenaustausch%29.md) | Übereinkunft vom 31. Januar 1938 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen (mit Schlussprotokoll und Notenaustausch) |  | 1938-06-01 | 1938-06-01 ([AS 54 207](https://fedlex.data.admin.ch/eli/oc/54/207_207_204)) |
