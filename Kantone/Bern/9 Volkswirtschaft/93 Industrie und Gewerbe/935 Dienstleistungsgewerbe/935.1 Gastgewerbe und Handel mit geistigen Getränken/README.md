@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.11](935.11%20Gastgewerbegesetz%20%28GGG%29.md) | Gastgewerbegesetz | GGG | 2000-12-01 | 2000-12-01 |
+| [935.111](935.111%20Gastgewerbeverordnung%20%28GGV%29.md) | Gastgewerbeverordnung | GGV | 2003-05-01 | 2003-05-01 |
