@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [60.1](60.1%20Grundlagen/) | Grundlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="60.1%20Grundlagen/60.1131%20Konkordat%20%C3%BCber%20das%20Schweizerische%20Landwirtschaftliche%20Technikum.md">60.1131</a> Konkordat über das Schweizerische Landwirtschaftliche Technikum</details> |
-| [60.2](60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/) | Tierzucht, Tierseuchen, Viehhandel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.21%20Tierzucht%2C%20Tierseuchen/">60.21</a> Tierzucht, Tierseuchen (1)<br>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.22%20Viehversicherung/">60.22</a> Viehversicherung (1)<br>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.24%20Viehhandel/">60.24</a> Viehhandel (2)</details> |
+| [60.2](60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/) | Tierzucht, Tierseuchen, Viehhandel | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.21%20Tierzucht%2C%20Tierseuchen/">60.21</a> Tierzucht, Tierseuchen (1)<br>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.22%20Viehversicherung/">60.22</a> Viehversicherung (2)<br>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.24%20Viehhandel/">60.24</a> Viehhandel (2)</details> |
 | [60.3](60.3%20%C3%9Cbrige%20Landwirtschaftszweige/) | Übrige Landwirtschaftszweige | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="60.3%20%C3%9Cbrige%20Landwirtschaftszweige/60.3112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Kartoffelnematoden.md">60.3112</a> Regierungsratsbeschluss über die Bekämpfung des Kartoffelnematoden</details> |
