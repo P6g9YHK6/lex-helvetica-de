@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.131.1](414.131.1%20Verordnung%20%C3%BCber%20die%20Milit%C3%A4rakademie%20an%20der%20ETH%20Z%C3%BCrich%20%28VMilAk%29.md) | Verordnung vom 24. September 2004 über die Militärakademie an der ETH Zürich (VMilAk) | VMilAk | 2004-10-01 | 2004-10-01 ([AS 2004 4319](https://fedlex.data.admin.ch/eli/oc/2004/651)) |
 | [414.131.51](414.131.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20ungestuften%20Studieng%C3%A4ngen%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6.md) | Verordnung vom 24. März 1998 über die Zulassung zu den ungestuften Studiengängen an der Eidgenössischen Technischen Hochschule Zürich (Zulassungsverordnung ungestufte Studiengänge ETHZ) |  | 1998-04-01 | 2003-01-01 ([AS 2000 2193](https://fedlex.data.admin.ch/eli/oc/2000/340)) |
 | [414.131.52](414.131.52%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20Studien%20an%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Zulassungsverordnung%20ETHZ%29.md) | Verordnung vom 10. September 2002 über die Zulassung zu den Studien an der Eidgenössischen Technischen Hochschule Zürich (Zulassungsverordnung ETHZ) |  | 2003-01-01 | 2003-01-01 ([AS 2003 3053](https://fedlex.data.admin.ch/eli/oc/2003/419)) |
 | [414.131.7](414.131.7%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ETH-Bereich%29.md) | Verordnung über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich) |  | 1995-10-01 | 2004-09-01 ([AS 2004 3423](https://fedlex.data.admin.ch/eli/oc/2004/447)) |
