@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [IV B/11](IV%20B-11%20Schulgesundheitspflege/) | Schulgesundheitspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Schulgesundheitspflege.md">IV B/11/1</a> Verordnung über die Schulgesundheitspflege</details> |
 
 ## Erlasse
 
