@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [131.212](131.212%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern, vom 6. Juni 1993 (KV) | KV | 1995-01-01 | 2003-03-12 ([fga/1994/1_401_401_361](https://fedlex.data.admin.ch/eli/fga/1994/1_401_401_361)) |
 | [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2003-03-12 ([fga/1985/2_621_625_589](https://fedlex.data.admin.ch/eli/fga/1985/2_621_625_589)) |
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Unterwalden%20nid%20dem%20Wald.md) | Verfassung des Kantons Unterwalden nid dem Wald |  | 1965-10-10 | 2001-12-11 ([fga/1965/3_619_631_611](https://fedlex.data.admin.ch/eli/fga/1965/3_619_631_611)) |
 | [131.217](131.217%20Verfassung%20des%20Kantons%20Glarus.md) | Verfassung des Kantons Glarus, vom 1. Mai 1988 |  | 1988-05-01 | 2002-09-23 ([fga/1989/3_730_706_654](https://fedlex.data.admin.ch/eli/fga/1989/3_730_706_654)) |
