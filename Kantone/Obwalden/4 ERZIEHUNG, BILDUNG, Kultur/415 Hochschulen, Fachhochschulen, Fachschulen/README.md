@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [415.311](415.311%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Landsgemeindebeschluss über den Beitritt zur interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-04-27 | 1980-04-27 |
 | [415.312](415.312%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Universitätsvereinbarung |  | 1998-01-29 | 1998-01-29 |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
+| [415.42](415.42%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
 | [415.421](415.421%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Zentralschweizer%20Fachhochschul-Konkordat%20%28ZFHVo%29.md) | Kantonsratsbeschlussüber den Beitritt zum Zentralschweizer Fachhochschul-Konkordat | ZFHVo | 2000-11-30 | 2000-11-30 |
 | [415.51](415.51%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [415.511](415.511%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachschulvereinbarung |  | 1999-11-25 | 1999-11-25 |
