@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [214.5.1](214.5.1%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28GBG%29.md) | Gesetz über das Grundbuch | GBG | 1987-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 448 / d 455](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10399/pdf_file)) |
-| [214.5.11](214.5.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28ARGBG%29.md) | Ausführungsreglement zum Gesetz über das Grundbuch | ARGBG | 1987-01-01 | 1987-01-01 ([FR BL/AGS 1986 f 531 / d 547](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10525/pdf_file)) |
+| [214.5.11](214.5.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20das%20Grundbuch%20%28ARGBG%29.md) | Ausführungsreglement zum Gesetz über das Grundbuch | ARGBG | 1987-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 753 / d 767](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10381/pdf_file)) |
