@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 | [740](740%20Verkehr%20und%20Rohrleitungen/) | Verkehr und Rohrleitungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="740%20Verkehr%20und%20Rohrleitungen/740.300%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20%C3%B6ffentliche%20Verkehrsunternehmen%20%28G%C3%B6V%29.md">740.300</a> Gesetz über Beiträge an öffentliche Verkehrsunternehmen<br>📄 <a href="740%20Verkehr%20und%20Rohrleitungen/740.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Beteiligung%20der%20Bezirke%20an%20den%20Appenzeller%20Bahnen%20%28StKB%20BK%C3%B6V%29.md">740.301</a> Standeskommissionsbeschluss über die Beteiligung der Bezirke an den Appenzeller Bahnen</details> |
 | [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="741%20Strassenverkehr/741.000%20Einf%C3%BChrungsgesetz%20zum%20Strassenverkehrsgesetz%20%28EG%20SVG%29.md">741.000</a> Einführungsgesetz zum Strassenverkehrsgesetz</details> |
 | [743](743%20Luftseilbahnen%20und%20Skilifte/) | Luftseilbahnen und Skilifte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="743%20Luftseilbahnen%20und%20Skilifte/743.910%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md">743.910</a> Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte</details> |
+| [744](744%20Automobilkonzession/) | Automobilkonzession | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="744%20Automobilkonzession/744.301%20Standeskommissionsbeschluss%20zur%20eidg.%20Automobilkonzessionsverordnung.md">744.301</a> Standeskommissionsbeschluss zur eidg. Automobilkonzessionsverordnung</details> |
 | [748](748%20Luftfahrt/) | Luftfahrt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="748%20Luftfahrt/748.010%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md">748.010</a> Verordnung zur Bundesgesetzgebung über die Luftfahrt</details> |
 
 ## Erlasse
