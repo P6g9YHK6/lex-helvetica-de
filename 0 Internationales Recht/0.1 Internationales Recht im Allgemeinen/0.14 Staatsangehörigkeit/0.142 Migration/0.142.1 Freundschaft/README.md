@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 142](https://img.shields.io/badge/Erlasse-142-A3261F)
+![Erlasse: 143](https://img.shields.io/badge/Erlasse-143-A3261F)
 
 ## Bereiche
 
@@ -138,6 +138,7 @@
 | [0.142.116.632.1](0.142.116.632.1%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%282003%29.md) | Abkommen vom 15. Dezember 2003 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2004-02-22 | 2004-02-22 ([AS 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.637](0.142.116.637%20Abkommen%20mit%20der%20Regierung%20von%20Rum%C3%A4nien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281999%29.md) | Abkommen vom 25. November 1999 zwischen dem Schweizerischen Bundesrat und der Regierung von Rumänien über den Austausch von Stagiaires |  | 2000-07-25 | 2000-07-25 ([AS 2004 571](https://fedlex.data.admin.ch/eli/oc/2004/41)) |
 | [0.142.116.657](0.142.116.657%20Abkommen%20mit%20der%20Regierung%20der%20Russischen%20F%C3%B6deration%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281993%29.md) | Abkommen vom 2. September 1993 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Russischen Föderation über den Austausch von Stagiaires |  | 1993-09-02 | 1993-09-02 ([AS 1993 2900](https://fedlex.data.admin.ch/eli/oc/1993/2900_2900_2900)) |
+| [0.142.116.859](0.142.116.859%20Protokoll%20des%20Migrationstreffens%20zwischen%20Vertretern%20der%20Schweiz%20und%20Sierra%20Leones%20in%20Freetown%20%282004%29.md) | Protokoll vom 28. Oktober 2004 des Migrationstreffens zwischen Vertretern der Schweiz und Sierra Leones vom 26.-28. Oktober 2004 in Freetown |  | 2004-10-28 | 2004-10-28 ([AS 2006 1153](https://fedlex.data.admin.ch/eli/oc/2006/207)) |
 | [0.142.116.902](0.142.116.902%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Abkommen vom 2. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik über die gegenseitige Aufhebung der Visumpflicht |  | 1998-07-02 | 1998-07-02 ([AS 2002 1146](https://fedlex.data.admin.ch/eli/oc/2002/189)) |
 | [0.142.116.907](0.142.116.907%20Abkommen%20mit%20der%20Regierung%20der%20Slowakischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 8. Dezember 1995 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik über den Austausch von Stagiaires |  | 1996-02-06 | 2000-09-18 ([AS 2004 665](https://fedlex.data.admin.ch/eli/oc/2004/62)) |
 | [0.142.116.912](0.142.116.912%20Notenaustausch%20mit%20Slowenien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281992%29.md) | Notenaustausch vom 3./5. August 1992 zwischen der Schweiz und Slowenien über die gegenseitige Aufhebung der Visumpflicht |  | 1992-09-04 | 1992-09-04 ([AS 1992 2006](https://fedlex.data.admin.ch/eli/oc/1992/2006_2006_2006)) |
