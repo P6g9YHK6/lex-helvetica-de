@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [714.13](714.13%20Verordnung%20%C3%BCber%20die%20Fonds%20des%20Kantonsspitals.md) | Verordnung über die Fonds des Kantonsspitals |  | 1983-10-10 | 1983-10-10 |
 | [714.341](714.341%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Alters-%20und%20Pflegeheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Alters- und Pflegeheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.342](714.342%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Hergiswil%20NW%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Hergiswil NW betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
+| [714.343](714.343%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Beckenried%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Beckenried betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-07-01 | 1992-07-01 |
 | [714.345](714.345%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Buochs%20betreffend%20die%20Leistung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Buochs betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.346](714.346%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Altersf%C3%BCrsorge%20Ennetb%C3%BCrgen%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Altersfürsorge Ennetbürgen betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
 | [714.347](714.347%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Politischen%20Gemeinde%20Stans%20betreffend%20die%20Leistung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Politischen Gemeinde Stans betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
