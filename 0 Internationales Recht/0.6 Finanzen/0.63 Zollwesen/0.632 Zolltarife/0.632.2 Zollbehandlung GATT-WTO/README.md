@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Abkommen%20betreffend%20die%20Erzeugnisse%20der%20Uhrenindustrie%20mit%20der%20Europ%C3%A4ischen%E2%80%A6%20%281967%29.md) | Abkommen vom 30. Juni 1967 betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten |  | 1968-01-01 | 1968-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.290.14](0.632.290.14%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%C3%BCber%20verschiedene%20Zollkonzessionen%20%281967%29.md) | Briefwechsel vom 29. und 30. Juni 1967 zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft über verschiedene Zollkonzessionen |  | 1967-06-30 | 1987-11-25 ([AS 1967 1911](https://fedlex.data.admin.ch/eli/oc/1967/1911_1962_1956)) |
 | [0.632.290.15](0.632.290.15%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%E2%80%A6%20%28Agrarverhandlungen%201980%29.md) | Briefwechsel vom 5. Februar 1981 zwischen der Schweiz und der Europäischen Wirtschaftsgemeinschaft über den gegenseitigen Handel mit gewissen Landwirtschaftsprodukten und Erzeugnissen aus Landwirtschaftsprodukten (Agrarverhandlungen 1980) |  | 1981-05-01 | 1981-05-01 ([AS 1981 366](https://fedlex.data.admin.ch/eli/oc/1981/366_366_366)) |
 | [0.632.290.16](0.632.290.16%20Briefwechsel%20mit%20den%20Europ%C3%A4ischen%20Gemeinschaften%20betreffend%20Monopolgeb%C3%BChr%20auf%20den%20Einfuhren%E2%80%A6%20%281979%29.md) | Briefwechsel vom 6./14. September 1979 zwischen der Schweiz und den Europäischen Gemeinschaften betreffend Monopolgebühr auf den Einfuhren von Cognac und Armagnac mit Ursprungsbezeichnung |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.291.361](0.632.291.361%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Regelung%20allgemeiner%20Zollfragen%20%281958%29.md) | Abkommen vom 21. November 1958 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Regelung allgemeiner Zollfragen |  | 1960-05-01 | 1960-05-01 ([AS 1960 406](https://fedlex.data.admin.ch/eli/oc/1960/406_434_421)) |
