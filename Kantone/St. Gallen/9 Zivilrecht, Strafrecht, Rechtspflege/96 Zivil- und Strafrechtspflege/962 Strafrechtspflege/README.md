@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [962.151](962.151%20Reglement%20f%C3%BCr%20die%20Unterst%C3%BCtzungskasse%20der%20Strafanstalt%20Saxerriet.md) | Reglement für die Unterstützungskasse der Strafanstalt Saxerriet |  | 1983-01-01 | 1983-01-01 |
+| [962.17](962.17%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe.md) | Verordnung über die Bewährungshilfe |  | 2003-01-01 | 2003-01-01 |
 | [962.51](962.51%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1989-01-01 | 1989-01-01 |
 | [962.52](962.52%20Ausf%C3%BChrungsbestimmungen%20zur%20ostschweizerischen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Ausführungsbestimmungen zur ostschweizerischen Vereinbarung über den Vollzug freiheitsentziehender Strafen und Massnahmen |  | 1996-01-01 | 1996-01-01 |
 | [962.6](962.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-05-01 | 1995-05-01 |

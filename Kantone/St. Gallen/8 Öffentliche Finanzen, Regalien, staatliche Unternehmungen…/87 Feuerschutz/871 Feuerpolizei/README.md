@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [871.11](871.11%20Feuerschutzverordnung%20%28FSV%29.md) | Feuerschutzverordnung | FSV | 2003-01-01 | 2003-01-01 |
 | [871.12](871.12%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Kaminfeger.md) | Verordnung über die Entschädigungen der Kaminfeger |  | 2002-05-01 | 2002-05-01 |
 | [871.13](871.13%20Verordnung%20%C3%BCber%20die%20Blitzschutzkontrolle.md) | Verordnung über die Blitzschutzkontrolle |  | 2002-01-01 | 2002-01-01 |
 | [871.15](871.15%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20Feuerwehrdienst%20im%20regionalen%20St%C3%BCtzpunkt.md) | Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt |  | 1992-01-01 | 1992-01-01 |
