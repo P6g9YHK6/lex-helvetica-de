@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-05-10 | 1984-05-10 |
 | [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 1980-07-01 |
 | [545.11](545.11%20Regierungsratsverordnung%20zum%20Filmgesetz.md) | Regierungsratsverordnung zum Filmgesetz |  | 1980-09-01 | 1980-09-01 |
+| [545.91](545.91%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20f%C3%BCr%20Film%2C%20Video%20und%20Photographie.md) | Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie |  | 1987-11-24 | 1987-11-24 |
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |
