@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [423.751](423.751%20Novizenaufnahme%20f%C3%BCr%20Frauenkl%C3%B6ster.md) | Novizenaufnahme für Frauenklöster |  | 1970-09-08 | 1970-09-08 |
 | [423.761](423.761%20Wiederer%C3%B6ffnung%20des%20Kapuzinernoviziats.md) | Wiedereröffnung des Kapuzinernoviziats |  | 1803-10-29 | 1803-10-29 |
 | [423.771](423.771%20Kloster%20Mariastein%20und%20Stifte%20St.%20Urs%20und%20Viktor%20zu%20Solothurn%20und%20St.%20Leodegar%20zu%20Sch%C3%B6nenwerd.md) | Kloster Mariastein und Stifte St. Urs und Viktor zu Solothurn und St. Leodegar zu Schönenwerd |  | 1970-06-07 | 1970-06-07 |
+| [423.772](423.772%20Volksbeschluss%20%C3%BCber%20das%20Kloster%20Mariastein.md) | Volksbeschluss über das Kloster Mariastein |  | 1971-01-01 | 1971-01-01 |
