@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [842.2.1](842.2.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Ausführungsgesetz zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung | UVG | 1984-01-01 | 1984-01-01 ([FR BL/AGS 1983 f 365 / d 370](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10603/pdf_file)) |
+| [842.2.1](842.2.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung%20%28UVG%29.md) | Ausführungsgesetz zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung | UVG | 1984-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 448 / d 455](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10399/pdf_file)) |
