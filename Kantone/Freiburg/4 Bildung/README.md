@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 96](https://img.shields.io/badge/Erlasse-96-A3261F)
+![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [43](43%20Hochschulen/) | Hochschulen | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Hochschulen/430%20Allgemeine%20Bestimmungen/">430</a> Allgemeine Bestimmungen (6)<br>📂 <a href="43%20Hochschulen/431%20Universit%C3%A4t/">431</a> Universität (7)<br>📂 <a href="43%20Hochschulen/432%20Fachhochschulen/">432</a> Fachhochschulen (2)<br>📂 <a href="43%20Hochschulen/435%20Interkantonale%20Zusammenarbeit/">435</a> Interkantonale Zusammenarbeit (4)</details> |
 | [44](44%20Stipendien/) | Stipendien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="44%20Stipendien/44.1%20Gesetz%20%C3%BCber%20die%20Stipendien%20und%20Studiendarlehen%20%28StiG%29.md">44.1</a> Gesetz über die Stipendien und Studiendarlehen</details> |
 | [45](45%20Erwachsenenbildung/) | Erwachsenenbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Erwachsenenbildung/45.1%20Gesetz%20%C3%BCber%20die%20Erwachsenenbildung%20%28ErBG%29.md">45.1</a> Gesetz über die Erwachsenenbildung<br>📄 <a href="45%20Erwachsenenbildung/45.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Erwachsenenbildung%20%28ErBR%29.md">45.11</a> Ausführungsreglement zum Gesetz über die Erwachsenenbildung</details> |
-| [46](46%20Sport/) | Sport | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="46%20Sport/460%20Allgemeine%20Bestimmungen/">460</a> Allgemeine Bestimmungen (2)<br>📂 <a href="46%20Sport/461%20Turnen%20und%20Sport%20in%20den%20Schulen/">461</a> Turnen und Sport in den Schulen (1)<br>📂 <a href="46%20Sport/462%20Jugend%20und%20Sport/">462</a> Jugend und Sport (1)</details> |
+| [46](46%20Sport/) | Sport | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="46%20Sport/460%20Allgemeine%20Bestimmungen/">460</a> Allgemeine Bestimmungen (3)<br>📂 <a href="46%20Sport/461%20Turnen%20und%20Sport%20in%20den%20Schulen/">461</a> Turnen und Sport in den Schulen (1)<br>📂 <a href="46%20Sport/462%20Jugend%20und%20Sport/">462</a> Jugend und Sport (1)</details> |
 | [48](48%20Kulturelle%20Angelegenheiten/) | Kulturelle Angelegenheiten | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="48%20Kulturelle%20Angelegenheiten/480%20Allgemeine%20Bestimmungen/">480</a> Allgemeine Bestimmungen - Kulturförderung (2)<br>📂 <a href="48%20Kulturelle%20Angelegenheiten/481%20Kulturelle%20Institutionen%20des%20Staates/">481</a> Kulturelle Institutionen des Staates (7)<br>📂 <a href="48%20Kulturelle%20Angelegenheiten/482%20Kulturg%C3%BCterschutz/">482</a> Kulturgüterschutz (5)</details> |
