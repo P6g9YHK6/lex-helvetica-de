@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [481.14](481.14%20Regierungsratsbeschluss%20betreffend%20den%20Transport%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss betreffend den Transport von Raupenfahrzeugen |  | 1963-12-04 | 1963-12-04 |
+| [481.5](481.5%20Vereinbarung%20betreffend%20die%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel |  | 1979-01-09 | 1979-01-09 |
 | [485](485%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1973-06-18 | 1973-06-18 |
 | [486.1](486.1%20Verordnung%20betreffend%20die%20kantonale%20Zust%C3%A4ndigkeitsordnung%20zum%20Eidg.%20Luftfahrtgesetz.md) | Verordnung betreffend die kantonale Zuständigkeitsordnung zum Eidg. Luftfahrtgesetz |  | 1952-11-20 | 1952-11-20 |
 | [486.11](486.11%20Verordnung%20betreffend%20die%20Verfahrensbestimmungen%20bei%20der%20Aufhebung%20der%20Sicherungsbeschlagnahme%E2%80%A6.md) | Verordnung betreffend die Verfahrensbestimmungen bei der Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen |  | 1952-03-14 | 1952-03-14 |
