@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII C](VIII%20C/) | Erlasse ohne SR-Nummer | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C/1%20Arbeitsvertrag/">VIII C/1</a> Arbeitsvertrag (2)<br>📂 <a href="VIII%20C/2%20Arbeitnehmerschutz/">VIII C/2</a> Arbeitnehmerschutz (1)<br>📂 <a href="VIII%20C/3%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">VIII C/3</a> Arbeitsmarkt und Arbeitsbeschaffung (3)</details> |
+| [VIII C](VIII%20C/) | Erlasse ohne SR-Nummer | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C/1%20Arbeitsvertrag/">VIII C/1</a> Arbeitsvertrag (2)<br>📂 <a href="VIII%20C/2%20Arbeitnehmerschutz/">VIII C/2</a> Arbeitnehmerschutz (2)<br>📂 <a href="VIII%20C/3%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">VIII C/3</a> Arbeitsmarkt und Arbeitsbeschaffung (3)</details> |
