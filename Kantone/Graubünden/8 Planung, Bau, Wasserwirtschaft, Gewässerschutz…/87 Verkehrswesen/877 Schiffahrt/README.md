@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [877.100](877.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28EGzumBSG%29.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | EGzumBSG | 2001-01-01 | 2001-01-01 |
 | [877.110](877.110%20Ausf%C3%BChrungsbestimmungen%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28RABzEGzumBSG%29.md) | Ausführungsbestimmungen zum Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | RABzEGzumBSG | 2001-01-01 | 2001-01-01 |
+| [877.120](877.120%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Binnenschifffahrt%20%28Binnenschifffahrtsgeb%C3%BChrenverordnung%2C%20BSGebV%29.md) | Verordnung über die Gebühren für die Binnenschifffahrt | Binnenschifffahrtsgebührenverordnung, BSGebV | 2003-04-01 | 2003-04-01 ([GR 2003-009](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/517/pdf_file)) |
