@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (1)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (2)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (1)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (3)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
 | [92](92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (1)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)</details> |
 | [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (1)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (2)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (5)</details> |
