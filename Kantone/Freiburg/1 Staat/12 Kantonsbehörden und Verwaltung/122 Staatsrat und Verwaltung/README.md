@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [122.0](122.0%20Allgemeine%20Organisation/) | Allgemeine Organisation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.0%20Allgemeine%20Organisation/122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md">122.0.31</a> Reglement der Konferenz der Generalsekretäre</details> |
 | [122.3](122.3%20Oberamtm%C3%A4nner/) | Oberamtmänner | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.3%20Oberamtm%C3%A4nner/122.3.1%20Gesetz%20%C3%BCber%20die%20Oberamtm%C3%A4nner.md">122.3.1</a> Gesetz über die Oberamtmänner<br>📄 <a href="122.3%20Oberamtm%C3%A4nner/122.3.21%20Verordnung%20%C3%BCber%20die%20Repr%C3%A4sentations-%20und%20Reiseentsch%C3%A4digungen%20der%20Oberamtspersonen.md">122.3.21</a> Verordnung über die Repräsentations- und Reiseentschädigungen der Oberamtspersonen</details> |
 | [122.8](122.8%20%C3%96ffentliche%20Neben%C3%A4mter/) | Öffentliche Nebenämter | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="122.8%20%C3%96ffentliche%20Neben%C3%A4mter/122.8.2%20Gesetz%20betreffend%20die%20Dauer%20der%20%C3%B6ffentlichen%20Neben%C3%A4mter.md">122.8.2</a> Gesetz betreffend die Dauer der öffentlichen Nebenämter<br>📄 <a href="122.8%20%C3%96ffentliche%20Neben%C3%A4mter/122.8.41%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20der%20Kommissionen%20des%20Staates.md">122.8.41</a> Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates</details> |
 | [122.9](122.9%20Regeln%20%C3%BCber%20die%20Amtsf%C3%BChrung/) | Regeln über die Amtsführung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="122.9%20Regeln%20%C3%BCber%20die%20Amtsf%C3%BChrung/122.96%20Informatik/">122.96</a> Informatik (1)</details> |
