@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Schulen/) | Schulen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schulen/412%20Kinderg%C3%A4rten%20%C2%B7%20Primarschulen%20%C2%B7%20F%C3%B6rderangebote/">412</a> Kindergärten · Primarschulen · Förderangebote (1)<br>📂 <a href="41%20Schulen/414%20Lehrmittel%20%C2%B7%20Schulmaterial%20%C2%B7%20Schulbibliotheken/">414</a> Lehrmittel · Schulmaterial · Schulbibliotheken (1)<br>📂 <a href="41%20Schulen/415%20Jugendhilfe%20%C2%B7%20Schulf%C3%BCrsorge/">415</a> Jugendhilfe · Schulfürsorge (1)</details> |
+| [41](41%20Schulen/) | Schulen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Schulen/410%20Schulen/">410</a> Schulen (1)<br>📂 <a href="41%20Schulen/412%20Kinderg%C3%A4rten%20%C2%B7%20Primarschulen%20%C2%B7%20F%C3%B6rderangebote/">412</a> Kindergärten · Primarschulen · Förderangebote (1)<br>📂 <a href="41%20Schulen/414%20Lehrmittel%20%C2%B7%20Schulmaterial%20%C2%B7%20Schulbibliotheken/">414</a> Lehrmittel · Schulmaterial · Schulbibliotheken (1)<br>📂 <a href="41%20Schulen/415%20Jugendhilfe%20%C2%B7%20Schulf%C3%BCrsorge/">415</a> Jugendhilfe · Schulfürsorge (1)</details> |
 | [42](42%20Berufsbildung%20%C2%B7%20Berufsschulen%20%C2%B7%20Fachhochschule/) | Berufsbildung · Berufsschulen · Fachhochschule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Berufsbildung%20%C2%B7%20Berufsschulen%20%C2%B7%20Fachhochschule/421%20Allgemeine%20Gewerbeschule%20und%20angegliederte%20Schulen/">421</a> Allgemeine Gewerbeschule und angegliederte Schulen (1)<br>📂 <a href="42%20Berufsbildung%20%C2%B7%20Berufsschulen%20%C2%B7%20Fachhochschule/423%20Berufsfachschule/">423</a> Berufsfachschule (1)<br>📂 <a href="42%20Berufsbildung%20%C2%B7%20Berufsschulen%20%C2%B7%20Fachhochschule/427%20Ausbildung%20in%20einzelnen%20Berufen/">427</a> Ausbildung in einzelnen Berufen (1)</details> |
 | [43](43%20Lehrerbildung/) | Lehrerbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Lehrerbildung/439%20Lehrerpr%C3%BCfungen/">439</a> Lehrerprüfungen (1)</details> |
 | [44](44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/) | Universität und Universitätsgut · Wissenschaftliche Institute | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/440%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut/">440</a> Universität und Universitätsgut (1)<br>📂 <a href="44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/446%20Fakult%C3%A4ten/">446</a> Fakultäten (2)<br>📂 <a href="44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/447%20Wissenschaftliche%20Institute%20und%20spezielle%20Forschungsbereiche/">447</a> Wissenschaftliche Institute und spezielle Forschungsbereiche (6)</details> |
