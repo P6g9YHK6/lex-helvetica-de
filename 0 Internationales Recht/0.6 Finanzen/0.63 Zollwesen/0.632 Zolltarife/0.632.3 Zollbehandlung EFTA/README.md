@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.632.315.14](0.632.315.14%20Protokoll%20%C3%BCber%20die%20Anwendung%20des%20%C3%9Cbereinkommens%20zur%20Errichtung%20der%20Europ%C3%A4ischen%E2%80%A6%20%281960%29.md) | Protokoll vom 4. Januar 1960 über die Anwendung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation auf das Fürstentum Liechtenstein |  | 1960-05-03 | 1960-05-03 ([AS 1960 634](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
 | [0.632.315.491](0.632.315.491%20Abkommen%20zwischen%20den%20EFTA-Staaten%20und%20dem%20K%C3%B6nigreich%20Marokko%20%28mit%20Verst%C3%A4ndigungsprotokoll%E2%80%A6%20%281997%29.md) | Abkommen vom 19. Juni 1997 zwischen den EFTA-Staaten und dem Königreich Marokko (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 1999-12-01 | 1999-12-01 ([AS 2003 3153](https://fedlex.data.admin.ch/eli/oc/2003/433)) |
 | [0.632.315.491.1](0.632.315.491.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%C3%BCber%20Abmachungen%E2%80%A6%20%281997%29.md) | Vereinbarung in Form eines Briefwechsels vom 19. Juni 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-12-01 | 1999-12-01 ([AS 2003 3152](https://fedlex.data.admin.ch/eli/oc/2003/432)) |
+| [0.632.315.631.1](0.632.315.631.1%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20Vereinigten%20mexikanischen%20Staaten%E2%80%A6%20%282000%29.md) | Freihandelsabkommen vom 27. November 2000 zwischen den EFTA-Staaten und den Vereinigten mexikanischen Staaten (mit Schlussakte, Verständigungsprotokoll und Anhängen) |  | 2001-07-01 | 2001-07-01 ([AS 2003 2231](https://fedlex.data.admin.ch/eli/oc/2003/333)) |
 | [0.632.316.251](0.632.316.251%20Interimsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20PLO%20handelnd%20zu%20Gunsten%20der%20Pal%C3%A4stinensischen%E2%80%A6%20%281998%29.md) | Interimsabkommen vom 30. November 1998 zwischen den EFTA-Staaten und der PLO handelnd zu Gunsten der Palästinensischen Behörde (mit Prot., Verständigungsprotokoll und Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3731](https://fedlex.data.admin.ch/eli/oc/2004/525)) |
 | [0.632.316.251.1](0.632.316.251.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Pal%C3%A4stinensischen%20Beh%C3%B6rde%20%C3%BCber%20Abmachungen%E2%80%A6%20%281998%29.md) | Vereinbarung in Form eines Briefwechsels vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.317.631.1](0.632.317.631.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20Abmachungen%20im%20Agrarbereich%20%281991%29.md) | Vereinbarung in Form eines Briefwechsels vom 10. Dezember 1991 zwischen der Schweiz und der Türkei über Abmachungen im Agrarbereich (mit Anhängen) |  | 1992-04-01 | 1992-04-01 ([AS 1993 171](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
