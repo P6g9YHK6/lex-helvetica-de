@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [935.5](935.5%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 2001-07-01 | 2001-07-01 |
 | [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
+| [935.505](935.505%20Verordnung%20betreffend%20der%20Verteilung%20der%20Gewinne%20aus%20Lotterien%20%28VGL%29.md) | Verordnung betreffend der Verteilung der Gewinne aus Lotterien | VGL | 2001-07-01 | 2001-07-01 |
 | [935.52](935.52%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28AGSBG%29.md) | Ausführungsgesetz zum Bundesgesetz über Glücksspiele und Spielbanken | AGSBG | 2001-04-01 | 2001-04-01 |
 | [935.700](935.700%20Reglement%20%C3%BCber%20den%20Sport-Fonds%20%28RSF%29.md) | Reglement über den Sport-Fonds | RSF | 1998-06-10 | 1998-06-10 |
 | [935.702](935.702%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20von%20der%20Loterie%20romande%20zugunsten%20der%20Stiftungen%20und%20anderer%E2%80%A6.md) | Reglement über die Verteilung des von der Loterie romande zugunsten der Stiftungen und anderer Institutionen für Betagte zur Verfügung gestellten Betrages |  | 1992-06-10 | 1992-06-10 |
