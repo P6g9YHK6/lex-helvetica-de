@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [190.1](190.1%20Gesetz%20%C3%BCber%20die%20Beziehungen%20zwischen%20den%20Konfessionsgemeinschaften%20und%20dem%20Staat%20%28BKGSG%29.md) | Gesetz über die Beziehungen zwischen den Konfessionsgemeinschaften und dem Staat | BKGSG | 1992-03-01 | 2001-01-01 ([FR BL/AGS 2000 f 267 / d 259](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9981/pdf_file)) |
+| [190.1](190.1%20Gesetz%20%C3%BCber%20die%20Beziehungen%20zwischen%20den%20Konfessionsgemeinschaften%20und%20dem%20Staat%20%28BKGSG%29.md) | Gesetz über die Beziehungen zwischen den Konfessionsgemeinschaften und dem Staat | BKGSG | 1992-03-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
