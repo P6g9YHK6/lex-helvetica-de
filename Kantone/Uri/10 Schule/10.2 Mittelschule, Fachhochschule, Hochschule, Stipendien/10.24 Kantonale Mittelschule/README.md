@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [10.2401](10.2401%20Verordnung%20%C3%BCber%20die%20Kantonale%20Mittelschule%20Uri%20%28Mittelschulverordnung%29.md) | Verordnung über die Kantonale Mittelschule Uri | Mittelschulverordnung | 2001-01-01 | 2001-01-01 |
 | [10.2403](10.2403%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 1995-08-01 |
+| [10.2421](10.2421%20DIENST-%20UND%20BESOLDUNGSVERORDNUNG%20f%C3%BCr%20die%20Lehrerschaft%20an%20der%20Kantonalen%20Mittelschule%20Uri.md) | DIENST- UND BESOLDUNGSVERORDNUNG für die Lehrerschaft an der Kantonalen Mittelschule Uri |  | 2001-01-01 | 2001-01-01 |
