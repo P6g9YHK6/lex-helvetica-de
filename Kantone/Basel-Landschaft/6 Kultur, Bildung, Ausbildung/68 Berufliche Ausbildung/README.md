@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -19,3 +19,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [688.11](688.11%20Verordnung%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Verordnung über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
+| [688.111](688.111%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1999-05-20 | 1999-05-20 |
