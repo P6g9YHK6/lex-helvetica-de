@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.360.163.1](0.360.163.1%20Vertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%2C%20der%20Republik%20%C3%96sterreich%E2%80%A6%20%281999%29.md) | Vertrag vom 27. April 1999 zwischen der Schweizerischen Eidgenossenschaft, der Republik Österreich und dem Fürstentum Liechtenstein über die grenzüberschreitende Zusammenarbeit der Sicherheits- und Zollbehörden |  | 2001-07-01 | 2001-07-01 ([AS 2002 2730](https://fedlex.data.admin.ch/eli/oc/2002/400)) |
 | [0.360.349.1](0.360.349.1%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%E2%80%A6%20%28mit%20Gemeinsamer%20Erkl%C3%A4rung%29.md) | Abkommen vom 11. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (mit Gemeinsamer Erklärung) |  | 2000-09-01 | 2000-09-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.360.454.1](0.360.454.1%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Zusammenarbeit%20der%20Polizei-%20und%20Zollbeh%C3%B6rden%20%281998%29.md) | Abkommen vom 10. September 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden |  | 2000-05-01 | 2000-05-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
