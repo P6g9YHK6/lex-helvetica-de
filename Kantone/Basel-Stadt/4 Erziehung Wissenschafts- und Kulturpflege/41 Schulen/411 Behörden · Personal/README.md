@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [411.100](411.100%20Verordnung%20%C3%BCber%20die%20Staatliche%20Schulsynode%20des%20Kantons%20Basel-Stadt.md) | Verordnung über die Staatliche Schulsynode des Kantons Basel-Stadt |  | 1989-02-05 | 1989-02-05 |
 | [411.200](411.200%20Verordnung%20%C3%BCber%20die%20Schulkommissionen%20der%20weiterf%C3%BChrenden%20Schulen.md) | Verordnung über die Schulkommissionen der weiterführenden Schulen |  | 2001-07-01 | 2001-07-01 |
+| [411.310](411.310%20Ordnung%20f%C3%BCr%20die%20Quartierleitungen%20des%20Kindergartens%20und%20die%20Schulhausleitungen%20der%20Primarschule%E2%80%A6.md) | Ordnung für die Quartierleitungen des Kindergartens und die Schulhausleitungen der Primarschule in der Stadt Basel |  | 2003-08-11 | 2003-08-11 |
 | [411.450](411.450%20Ordnung%20%C3%BCber%20Auftrag%20und%20Arbeitszeit%20der%20Lehrpersonen%20%5B1%5D.md) | Ordnung über Auftrag und Arbeitszeit der Lehrpersonen [1] |  | 2000-07-01 | 2000-07-01 |
 | [411.520](411.520%20Verordnung%20betreffend%20den%20%C3%9Cbertritt%20von%20Lehrkr%C3%A4ften%20an%20die%20Orientierungsschule%E2%80%A6%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung betreffend den Übertritt von Lehrkräften an die Orientierungsschule und an die Weiterbildungsschule | Übertrittsverordnung | 2000-07-01 | 2000-07-01 |
 | [411.690](411.690%20Ordnung%20f%C3%BCr%20die%20Rektoren.md) | Ordnung für die Rektoren |  | 2000-07-01 | 2000-07-01 |
