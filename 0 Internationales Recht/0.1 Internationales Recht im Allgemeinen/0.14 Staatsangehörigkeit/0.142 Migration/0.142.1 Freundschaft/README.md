@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 140](https://img.shields.io/badge/Erlasse-140-A3261F)
+![Erlasse: 141](https://img.shields.io/badge/Erlasse-141-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.142.103](0.142.103%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Regelung%20des%20Personenverkehrs%20zwischen%20den%20Mitgliedstaaten%E2%80%A6%20%281957%29.md) | Europäisches Übereinkommen vom 13. Dezember 1957 über die Regelung des Personenverkehrs zwischen den Mitgliedstaaten des Europarates (mit Anlage) |  | 1967-01-01 | 1999-08-25 ([AS 2004 3215](https://fedlex.data.admin.ch/eli/oc/2004/413)) |
+| [0.142.104](0.142.104%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Reiseverkehr%20von%20Jugendlichen%20mit%20Kollektivpass%E2%80%A6%20%28mit%20Muster%29.md) | Europäisches Übereinkommen vom 16. Dezember 1961 über den Reiseverkehr von Jugendlichen mit Kollektivpass zwischen den Mitgliedstaaten des Europarates (mit Muster) |  | 1967-01-21 | 2004-07-19 ([AS 1967 805](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.142.111.141](0.142.111.141%20Abkommen%20mit%20Afghanistan%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Februar 1928 zwischen der Schweiz und Afghanistan (mit Schlussprotokoll) |  | 1928-04-20 | 1928-04-20 ([AS 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.187](0.142.111.187%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281998%29.md) | Abkommen vom 15. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über den Austausch von Stagiaires |  | 1998-06-15 | 1998-06-15 ([AS 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Niederlassungs-%20und%20Handelsabkommen%20mit%20Albanien%20%28mit%20Schlussprotokoll%29.md) | Niederlassungs- und Handelsabkommen vom 10. Juni 1929 zwischen der Schweiz und Albanien (mit Schlussprotokoll) |  | 1930-03-03 | 1930-03-03 ([AS 46 82](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
