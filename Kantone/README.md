@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
+![Erlasse: 95](https://img.shields.io/badge/Erlasse-95-A3261F)
 
 ## Bereiche
 
@@ -14,7 +14,7 @@
 | [BE](Bern/) | Bern | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Bern/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (1)<br>📂 <a href="Bern/2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilrechtspflege, Vollstreckung (2)<br>📂 <a href="Bern/4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/">4</a> Kirche, Kultur, Ausbildung und Wissenschaft (5)</details> |
 | [FR](Freiburg/) | Freiburg | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/1%20Staat/">1</a> Staat - Volk - Behörden (4)<br>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (4)<br>📂 <a href="Freiburg/9%20Wirtschaft/">9</a> Wirtschaft (1)</details> |
 | [GL](Glarus/) | Glarus | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Glarus/I%20Verfassung%20und%20Rechte%20des%20Volkes/">I</a> Verfassung und Rechte des Volkes (1)<br>📂 <a href="Glarus/IV%20Kirche/">IV</a> Kirche – Schule – Kultur (2)<br>📂 <a href="Glarus/VI%20Finanzen/">VI</a> Finanzen – Regalien (1)</details> |
-| [LU](Luzern/) | Luzern | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Luzern/Band%201%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">Band 1</a> Grundlagen und Organisation von Kanton und Gemeinden (1)<br>📂 <a href="Luzern/Band%206%20Finanzen/">Band 6</a> Finanzen (2)<br>📂 <a href="Luzern/Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">Band 7</a> Umwelt, Bauwesen, öffentliche Werke, Verkehr (1)</details> |
+| [LU](Luzern/) | Luzern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Luzern/Band%201%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">Band 1</a> Grundlagen und Organisation von Kanton und Gemeinden (1)<br>📂 <a href="Luzern/Band%206%20Finanzen/">Band 6</a> Finanzen (2)<br>📂 <a href="Luzern/Band%207%20Umwelt%2C%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">Band 7</a> Umwelt, Bauwesen, öffentliche Werke, Verkehr (2)</details> |
 | [NW](Nidwalden/) | Nidwalden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/3%20Bildung/">3</a> Bildung - Kultur (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (1)</details> |
 | [OW](Obwalden/) | Obwalden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Obwalden/1%20Grundlagen%20und%20Organisation/">1</a> Grundlagen und Organisation (1)<br>📂 <a href="Obwalden/2%20ZIVILRECHT%2C%20Vollstreckung/">2</a> ZIVILRECHT, Vollstreckung (2)</details> |
 | [SH](Schaffhausen/) | Schaffhausen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schaffhausen/1%20Staat/">1</a> Staat - Volk - Behörden (1)</details> |
