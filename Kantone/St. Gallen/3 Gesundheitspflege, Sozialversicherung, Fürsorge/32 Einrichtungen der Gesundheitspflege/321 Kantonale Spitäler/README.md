@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [321.21](321.21%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Rorschach%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Rorschach durch den Staat |  | 1989-01-01 | 1989-01-01 |
 | [321.22](321.22%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Altst%C3%A4tten%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Altstätten durch den Staat |  | 1991-01-01 | 1991-01-01 |
 | [321.24](321.24%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20des%20Gemeindespitals%20Flawil%20durch%20den%20Staat.md) | Grossratsbeschluss über die Übernahme des Gemeindespitals Flawil durch den Staat |  | 1987-01-01 | 1987-01-01 |
+| [321.67](321.67%20Verordnung%20%C3%BCber%20die%20Tarife%20des%20Instituts%20f%C3%BCr%20klinische%20Mikrobiologie%20und%20Immunologie%20sowie%E2%80%A6.md) | Verordnung über die Tarife des Instituts für klinische Mikrobiologie und Immunologie sowie des Instituts für klinische Chemie und Hämatologie |  | 1991-09-01 | 1991-09-01 |
 | [321.915.1](321.915.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Schulen%20f%C3%BCr%20Spitalberufe%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Schulen für Spitalberufe in St.Gallen |  | 1988-01-07 | 1988-01-07 |
 | [321.915.2](321.915.2%20Grossratsbeschluss%20%C3%BCber%20den%20Bau%20einer%20zweiten%20Transformatorenstation%20mit%20zus%C3%A4tzlicher%20Notstromanlage%E2%80%A6.md) | Grossratsbeschluss über den Bau einer zweiten Transformatorenstation mit zusätzlicher Notstromanlage im Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-01 |
 | [321.915.3](321.915.3%20Grossratsbeschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20der%20Kernspintomographie%20am%20Kantonsspital%20St.Gallen.md) | Grossratsbeschluss über die Einführung der Kernspintomographie am Kantonsspital St.Gallen |  | 1990-01-01 | 1990-01-11 |
