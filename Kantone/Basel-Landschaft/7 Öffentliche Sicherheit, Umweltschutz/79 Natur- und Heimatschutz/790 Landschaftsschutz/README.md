@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [790.406](790.406%20Regierungsratsverordnung%20%C3%BCber%20den%20Naturschutzweiher%20Brunnmatt%20in%20Bubendorf.md) | Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf |  | 1979-09-18 | 1979-09-18 |
 | [790.408](790.408%20Regierungsratsverordnung%20%C3%BCber%202%20Naturschutzgebiete%20in%20Buus.md) | Regierungsratsverordnung über 2 Naturschutzgebiete in Buus |  | 1980-04-01 | 1980-04-01 |
 | [790.409](790.409%20Regierungsratsverordnung%20%C3%BCber%20das%20Naturschutzgebiet%20Herzogenmatt%20in%20Binningen.md) | Regierungsratsverordnung über das Naturschutzgebiet Herzogenmatt in Binningen |  | 1981-02-17 | 1981-02-17 |
+| [790.411](790.411%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSulzgrube%C2%BB%20in%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Sulzgrube» in Muttenz |  | 1993-02-01 | 1993-02-01 |
