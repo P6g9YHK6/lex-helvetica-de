@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -15,6 +15,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1987-11-12 |
 | [414.116.1](414.116.1%20Ausbau%20der%20solothurnischen%20Mittelschulen.md) | Ausbau der solothurnischen Mittelschulen |  | 1967-07-02 | 1967-07-02 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |
 | [414.151.73](414.151.73%20Schulgelder%20von%20Mittelsch%C3%BClern%20aus%20Kantonen%2C%20welche%20nicht%20unter%20das%20Regionale%20Schulabkommen%20fallen.md) | Schulgelder von Mittelschülern aus Kantonen, welche nicht unter das Regionale Schulabkommen fallen |  | 1975-03-04 | 1975-03-04 |
