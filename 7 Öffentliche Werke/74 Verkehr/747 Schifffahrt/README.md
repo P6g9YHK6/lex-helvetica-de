@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [747.1](747.1%20Schiffsregister/) | Schiffsregister | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="747.1%20Schiffsregister/747.111%20Schiffsregisterverordnung.md">747.111</a> Schiffsregisterverordnung vom 16. Juni 1986</details> |
-| [747.2](747.2%20Binnenschifffahrt/) | Binnenschifffahrt | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="747.2%20Binnenschifffahrt/747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/">747.22</a> Schifffahrt auf Grenzgewässern (4)</details> |
+| [747.2](747.2%20Binnenschifffahrt/) | Binnenschifffahrt | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="747.2%20Binnenschifffahrt/747.21%20Schifffahrt%20auf%20schweizerischen%20Gew%C3%A4ssern/">747.21</a> Schifffahrt auf schweizerischen Gewässern (1)<br>📂 <a href="747.2%20Binnenschifffahrt/747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/">747.22</a> Schifffahrt auf Grenzgewässern (4)</details> |
