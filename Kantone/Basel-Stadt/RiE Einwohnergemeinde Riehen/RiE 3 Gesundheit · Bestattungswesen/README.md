@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [RiE 328.600](RiE%20328.600%20Ordnung%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahpflegeordnung%29.md) | Ordnung betreffend die Zahnpflege bei Kindern | Zahpflegeordnung | 2002-01-01 | 2002-01-01 |
 | [RiE 329.320](RiE%20329.320%20Reglement%20betreffend%20die%20Beitr%C3%A4ge%20an%20die%20Pflege%20zu%20Hause%20%28Pflegebeitragsreglement%29.md) | Reglement betreffend die Beiträge an die Pflege zu Hause | Pflegebeitragsreglement | 2001-01-01 | 2001-01-01 |
 | [RiE 332.350](RiE%20332.350%20Beschluss%20des%20Weiteren%20Gemeinderates%20betreffend%20Genehmigung%20des%20Baurechts-%20und%20des%20Mietvertrages%E2%80%A6.md) | Beschluss des Weiteren Gemeinderates betreffend Genehmigung des Baurechts- und des Mietvertrages sowie des Bewirtschaftungsvertrages für die gesicherte Weiterführung des Gemeindespitals |  | 1979-03-14 | 1979-03-14 |
 | [RiE 365.100](RiE%20365.100%20Beschluss%20des%20Einwohnerrates%20betreffend%20Festsetzung%20der%20Hundesteuer.md) | Beschluss des Einwohnerrates betreffend Festsetzung der Hundesteuer |  | 1998-04-01 | 1998-04-01 |
