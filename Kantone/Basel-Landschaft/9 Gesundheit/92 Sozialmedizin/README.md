@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [923.11](923.11%20Vereinbarung%20%C3%BCber%20den%20Taxpunktwert%20%28%C3%84rztetarif%29.md) | Vereinbarung über den Taxpunktwert | Ärztetarif | 1982-10-01 | 1982-10-01 |
 | [924.14](924.14%20Vertrag%20zwischen%20dem%20Schweizerischen%20Roten%20Kreuz%20%28SRK%29%20und%20dem%20Konkordat%20der%20Schweizerischen%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Schweizerischen Roten Kreuz (SRK) und dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1989-01-01 | 1989-01-01 |
 | [924.15](924.15%20Tarifvereinbarung%20inklusive%20Nachtrag%20I%20zwischen%20der%20Vereinigung%20Schweizerischer%20Krankenh%C3%A4user%E2%80%A6%20%28SVK%29.md) | Tarifvereinbarung inklusive Nachtrag I zwischen der Vereinigung Schweizerischer Krankenhäuser (VESKA) und dem Schweizerischen Verband für Gemeinschaftsaufgaben der Krankenkassen (SVK) |  | 1985-07-01 | 1985-07-01 |
+| [924.16](924.16%20Vertrag%20zwischen%20der%20Schweizerischen%20Diabetes-Gesellschaft%20%28SDG%29%20und%20dem%20Konkordat%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen der Schweizerischen Diabetes-Gesellschaft (SDG) und dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1991-01-01 | 1991-01-01 |
 | [928.11](928.11%20Vertrag%20zwischen%20der%20Schweizerischen%20Zahn%C3%A4rzte-Gesellschaft%20und%20der%20Union%20Schweizerischer%E2%80%A6.md) | Vertrag zwischen der Schweizerischen Zahnärzte-Gesellschaft und der Union Schweizerischer Krankenkassenverbände |  | 1979-01-01 | 1979-01-01 |
 | [929.11](929.11%20Vereinbarung%20%C3%BCber%20die%20Helikopterrettung%20nach%20Strassenverkehrsunf%C3%A4llen.md) | Vereinbarung über die Helikopterrettung nach Strassenverkehrsunfällen |  | 1979-03-01 | 1979-03-01 |
