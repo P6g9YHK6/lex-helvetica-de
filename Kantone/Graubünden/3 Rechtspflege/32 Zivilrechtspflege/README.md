@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [320.035](320.035%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1988-01-26 | 1988-01-26 |
 | [320.060](320.060%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1978-07-18 | 1978-07-18 |
 | [320.200](320.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Kartelle%20und%20%C3%A4hnliche%20Organisationen.md) | Vollziehungsverordnung zum Bundesgesetz vom 20. Dezember 1962 über Kartelle und ähnliche Organisationen |  | 1964-05-26 | 1964-05-26 |
