@@ -14,7 +14,7 @@
 | [423.331](423.331%20Verzicht%20auf%20die%20Aus%C3%BCbung%20des%20Placetrechts.md) | Verzicht auf die Ausübung des Placetrechts |  | 1951-02-20 | 1951-02-20 |
 | [423.351.1](423.351.1%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-28 | 1830-10-28 |
 | [423.351.2](423.351.2%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-29 | 1830-10-29 |
-| [423.355.1](423.355.1%20Verteilung%20der%20Unkosten%20innerhalb%20des%20Bistums%20Basel.md) | Verteilung der Unkosten innerhalb des Bistums Basel |  | 1983-01-01 | 1983-01-01 |
+| [423.355.1](423.355.1%20Verteilung%20der%20Unkosten%20innerhalb%20des%20Bistums%20Basel.md) | Verteilung der Unkosten innerhalb des Bistums Basel |  | 1983-01-01 | 2004-01-01 |
 | [423.373.11](423.373.11%20Mitwirkung%20der%20St%C3%A4nde%20bei%20der%20Wahl%20des%20Di%C3%B6zesanbischofs.md) | Mitwirkung der Stände bei der Wahl des Diözesanbischofs |  | 1995-06-29 | 1995-06-29 |
 | [423.373.21](423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md) | Ausschlussrecht der Stände bei der Bischofswahl |  | 1830-10-20 | 1830-10-20 |
 | [423.373.23](423.373.23%20Beeidigung%20und%20Amtseinsetzung%20des%20Bischofs.md) | Beeidigung und Amtseinsetzung des Bischofs |  | 1830-10-20 | 1830-10-25 |
