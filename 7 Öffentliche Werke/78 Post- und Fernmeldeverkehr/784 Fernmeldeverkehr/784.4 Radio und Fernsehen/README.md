@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [784.40](784.40%20Bundesgesetz%20%C3%BCber%20Radio%20und%20Fernsehen%20%28RTVG%29.md) | Bundesgesetz vom 21. Juni 1991 über Radio und Fernsehen (RTVG) | RTVG | 1992-04-01 | 2002-08-01 ([AS 2002 1904](https://fedlex.data.admin.ch/eli/oc/2002/283)) |
-| [784.401](784.401%20Radio-%20und%20Fernsehverordnung%20%28RTVV%29.md) | Radio- und Fernsehverordnung vom 6. Oktober 1997 (RTVV) | RTVV | 1998-01-01 | 2001-08-01 ([AS 2001 1680](https://fedlex.data.admin.ch/eli/oc/2001/258)) |
+| [784.401](784.401%20Radio-%20und%20Fernsehverordnung%20%28RTVV%29.md) | Radio- und Fernsehverordnung vom 6. Oktober 1997 (RTVV) | RTVV | 1998-01-01 | 2002-08-01 ([AS 2002 1915](https://fedlex.data.admin.ch/eli/oc/2002/284)) |
