@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [747.224.111.2](747.224.111.2%20Rheinschifffahrtspolizeiverordnung.md) | Rheinschifffahrtspolizeiverordnung |  | 1995-10-01 | 2003-10-01 ([AS 2003 2374](https://fedlex.data.admin.ch/eli/oc/2003/339)) |
 | [747.224.112](747.224.112%20Vorschriften%20%C3%BCber%20die%20Farbe%20und%20Lichtst%C3%A4rke%20der%20Bordlichter%20sowie%20die%20Zulassung%20von%20Signalleuchten%E2%80%A6.md) | Vorschriften vom 31. Mai 1990 über die Farbe und Lichtstärke der Bordlichter sowie die Zulassung von Signalleuchten in der Rheinschifffahrt |  | 1991-01-01 | 2004-01-01 ([AS 2003 375](https://fedlex.data.admin.ch/eli/oc/2003/79)) |
 | [747.224.114.1](747.224.114.1%20Vorschriften%20betreffend%20die%20Mindestanforderungen%20und%20Pr%C3%BCfbedingungen%20f%C3%BCr%20Navigationsradaranlagen%E2%80%A6.md) | Vorschriften vom 19. Mai 1989 betreffend die Mindestanforderungen und Prüfbedingungen für Navigationsradaranlagen in der Rheinschifffahrt |  | 1990-01-01 | 2004-01-01 ([AS 2003 376](https://fedlex.data.admin.ch/eli/oc/2003/80)) |
+| [747.224.114.2](747.224.114.2%20Vorschriften%20betreffend%20die%20Mindestanforderungen%20und%20Pr%C3%BCfbedingungen%20f%C3%BCr%20Wendeanzeiger%E2%80%A6.md) | Vorschriften vom 19. Mai 1989 betreffend die Mindestanforderungen und Prüfbedingungen für Wendeanzeiger in der Rheinschifffahrt |  | 1990-01-01 | 2004-01-01 ([AS 2003 377](https://fedlex.data.admin.ch/eli/oc/2003/81)) |
 | [747.224.114.3](747.224.114.3%20Vorschriften%20f%C3%BCr%20den%20Einbau%20und%20die%20Funktionspr%C3%BCfung%20von%20Navigationsradaranlagen%20und%20Wendeanzeigern%E2%80%A6.md) | Vorschriften vom 19. Mai 1989 für den Einbau und die Funktionsprüfung von Navigationsradaranlagen und Wendeanzeigern in der Rheinschifffahrt |  | 1990-01-01 | 2003-04-01 ([AS 2002 2476](https://fedlex.data.admin.ch/eli/oc/2002/329)) |
 | [747.224.121](747.224.121%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Patenten%20f%C3%BCr%20den%20Rhein%20%28Rheinpatentverordnung%2C%20RheinPatV%29.md) | Verordnung vom 28. November 1996 über die Erteilung von Patenten für den Rhein (Rheinpatentverordnung, RheinPatV) | RheinPatV | 1998-01-01 | 2002-10-01 ([AS 2002 370](https://fedlex.data.admin.ch/eli/oc/2002/85)) |
 | [747.224.122](747.224.122%20Lotsenordnung%20f%C3%BCr%20den%20Rhein%20zwischen%20Basel%20und%20Mannheim-Ludwigshafen.md) | Lotsenordnung vom 24. April 1968 für den Rhein zwischen Basel und Mannheim/Ludwigshafen |  | 1968-10-01 | 1968-10-01 ([AS 1968 1254](https://fedlex.data.admin.ch/eli/oc/1968/1254_1301_1216)) |
