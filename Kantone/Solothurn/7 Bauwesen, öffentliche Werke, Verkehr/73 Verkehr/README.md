@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [732](732%20Verkehrsunternehmen/) | Verkehrsunternehmen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="732%20Verkehrsunternehmen/732.2%20Verordnung%20%C3%BCber%20die%20%C3%9Cbergangsbestimmungen%20des%20Gesetzes%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md">732.2</a> Verordnung über die Übergangsbestimmungen des Gesetzes über den öffentlichen Verkehr<br>📄 <a href="732%20Verkehrsunternehmen/732.21%20Verordnung%20zur%20Festsetzung%20der%20Leistungen%20der%20Einwohnergemeinden%E2%80%A6%20%28Kostenverteil-Verordnung%29.md">732.21</a> Verordnung zur Festsetzung der Leistungen der Einwohnergemeinden an den öffentlichen Verkehr</details> |
 | [733](733%20Strassenverkehr/) | Strassenverkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="733%20Strassenverkehr/733.7%20Signalisation/">733.7</a> Signalisation (2)</details> |
 | [734](734%20Autobusbetriebe/) | Autobusbetriebe | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="734%20Autobusbetriebe/734.411%20Ausbau%20des%20Autokurses%20Solothurn-Wasseramt%20%28ASW%29%20mit%20neuer%20staatlicher%20Kapitalbeteiligung.md">734.411</a> Ausbau des Autokurses Solothurn-Wasseramt (ASW) mit neuer staatlicher Kapitalbeteiligung<br>📄 <a href="734%20Autobusbetriebe/734.421%20Staatliche%20Beteiligung%20an%20der%20Automobilverbindung%20Olten-Lostorf-St%C3%BCsslingen.md">734.421</a> Staatliche Beteiligung an der Automobilverbindung Olten-Lostorf-Stüsslingen<br>📄 <a href="734%20Autobusbetriebe/734.431%20Staatliche%20Beteiligung%20an%20der%20Stadtomnibus%20Olten%20AG.md">734.431</a> Staatliche Beteiligung an der Stadtomnibus Olten AG<br>📄 <a href="734%20Autobusbetriebe/734.441%20Staatliche%20Beteiligung%20am%20Busbetrieb%20Grenchen%20und%20Umgebung.md">734.441</a> Staatliche Beteiligung am Busbetrieb Grenchen und Umgebung<br>📄 <a href="734%20Autobusbetriebe/734.451%20Staatliche%20Beteiligung%20am%20Busbetrieb%20Aarau%20%28BBA%29.md">734.451</a> Staatliche Beteiligung am Busbetrieb Aarau (BBA)</details> |
 | [735](735%20Bahnverkehr/) | Bahnverkehr | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="735%20Bahnverkehr/735.2%20Interkantonale%20Vereinbarungen%20%C3%BCber%20den%20Bahnverkehr/">735.2</a> Interkantonale Vereinbarungen über den Bahnverkehr (2)<br>📂 <a href="735%20Bahnverkehr/735.4%20Staatliche%20Beteiligungen/">735.4</a> Staatliche Beteiligungen (10)</details> |

@@ -1,0 +1,12 @@
+# 📂 SO 732: Verkehrsunternehmen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [732.2](732.2%20Verordnung%20%C3%BCber%20die%20%C3%9Cbergangsbestimmungen%20des%20Gesetzes%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Verordnung über die Übergangsbestimmungen des Gesetzes über den öffentlichen Verkehr |  | 1993-01-01 | 1993-01-01 |
+| [732.21](732.21%20Verordnung%20zur%20Festsetzung%20der%20Leistungen%20der%20Einwohnergemeinden%E2%80%A6%20%28Kostenverteil-Verordnung%29.md) | Verordnung zur Festsetzung der Leistungen der Einwohnergemeinden an den öffentlichen Verkehr | Kostenverteil-Verordnung | 1993-01-01 | 1993-01-01 |
