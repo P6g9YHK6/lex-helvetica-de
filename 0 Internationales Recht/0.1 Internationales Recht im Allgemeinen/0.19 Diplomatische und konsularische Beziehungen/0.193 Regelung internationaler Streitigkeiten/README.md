@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.193.212](0.193.212%20Abkommen%20zur%20friedlichen%20Erledigung%20internationaler%20Streitf%C3%A4lle%20%28mit%20Schlussakte%29.md) | Abkommen vom 18. Oktober 1907 zur friedlichen Erledigung internationaler Streitfälle (mit Schlussakte) |  | 1910-07-11 | 2003-12-04 ([AS 2004 2009](https://fedlex.data.admin.ch/eli/oc/2004/223)) |
 | [0.193.235](0.193.235%20%C3%9Cbereinkommen%20%C3%BCber%20Vergleichs-%20und%20Schiedsverfahren%20innerhalb%20der%20KSZE%20%28mit%20Finanzprotokoll%29.md) | Übereinkommen vom 15. Dezember 1992 über Vergleichs- und Schiedsverfahren innerhalb der KSZE (mit Finanzprotokoll) |  | 1994-12-05 | 2001-09-03 ([AS 2002 3682](https://fedlex.data.admin.ch/eli/oc/2002/566)) |
 | [0.193.235.1](0.193.235.1%20Briefwechsel%20mit%20dem%20Vergleichs-%20und%20Schiedsgerichtshof%20innerhalb%20der%20OSZE%20betreffend%E2%80%A6%20%281997%29.md) | Briefwechsel vom 23. Oktober/12. November 1997 zwischen der Schweiz und dem Vergleichs- und Schiedsgerichtshof innerhalb der OSZE betreffend die Aufwendungen für die Räumlichkeiten sowie die Ersteinrichtungen des Gerichtshofs (mit Anhang) |  | 1997-11-12 | 1997-11-12 ([AS 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
 | [0.193.311](0.193.311%20Vertrag%20%C3%BCber%20den%20Verzicht%20auf%20den%20Krieg%20%281928%29.md) | Vertrag vom 27. August 1928 über den Verzicht auf den Krieg |  | 1929-12-02 | 1988-12-01 ([AS 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
