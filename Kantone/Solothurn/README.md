@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 324](https://img.shields.io/badge/Erlasse-324-A3261F)
+![Erlasse: 325](https://img.shields.io/badge/Erlasse-325-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>35 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (5)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/12%20Organisation/">12</a> Organisation (29)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/13%20Gemeinden/">13</a> Gemeinden (1)</details> |
+| [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>36 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (5)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/12%20Organisation/">12</a> Organisation (30)<br>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/13%20Gemeinden/">13</a> Gemeinden (1)</details> |
 | [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>44 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (22)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/22%20Zivilprozessrecht/">22</a> Zivilprozessrecht (15)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (7)</details> |
 | [3](3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/) | Strafrecht, Strafprozessordnung, Strafvollzug | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/32%20Strafprozessrecht/">32</a> Strafprozessrecht (3)<br>📂 <a href="3%20Strafrecht%2C%20Strafprozessordnung%2C%20Strafvollzug/33%20Strafvollzug/">33</a> Strafvollzug (3)</details> |
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>91 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (46)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (28)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/43%20Kultur/">43</a> Kultur (17)</details> |
