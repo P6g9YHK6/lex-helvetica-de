@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [0.831.109.372.1](0.831.109.372.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über soziale Sicherheit (mit Schlussprotokoll) |  | 1974-12-01 | 1974-12-01 ([AS 1974 1680](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Griechenland%20%281980%29.md) | Verwaltungsvereinbarung vom 24. Oktober 1980 zur Durchführung des Abkommens vom 1. Juni 1973 zwischen der Schweiz und Griechenland (mit Anlagen) |  | 1974-12-01 | 1974-12-01 ([AS 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
 | [0.831.109.418.1](0.831.109.418.1%20Abkommen%20mit%20der%20Republik%20Ungarn%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 4. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ungarn über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 2000 1207](https://fedlex.data.admin.ch/eli/oc/2000/195)) |
+| [0.831.109.418.11](0.831.109.418.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Ungarn%20%C3%BCber%20Soziale%E2%80%A6%20%281998%29.md) | Verwaltungsvereinbarung vom 20. Februar 1998 zur Durchführung des Abkommens vom 4. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ungarn über Soziale Sicherheit |  | 1998-01-01 | 1998-01-01 ([AS 2000 1221](https://fedlex.data.admin.ch/eli/oc/2000/197)) |
 | [0.831.109.449.1](0.831.109.449.1%20Abkommen%20mit%20dem%20Staat%20Israel%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Briefwechsel%29.md) | Abkommen vom 23. März 1984 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Israel über Soziale Sicherheit (mit Briefwechsel) |  | 1985-10-01 | 1985-10-01 ([AS 1985 1350](https://fedlex.data.admin.ch/eli/oc/1985/1350_1350_1350)) |
 | [0.831.109.449.11](0.831.109.449.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20Staat%20Israel%20%C3%BCber%20Soziale%E2%80%A6%20%281985%29.md) | Verwaltungsvereinbarung vom 18. September 1985 zur Durchführung des Abkommens vom 23. März 1984 zwischen der Schweizerischen Eidgenossenschaft und dem Staat Israel über Soziale Sicherheit |  | 1985-10-01 | 1985-10-01 ([AS 1985 1795](https://fedlex.data.admin.ch/eli/oc/1985/1795_1795_1795)) |
 | [0.831.109.454.1](0.831.109.454.1%20Abkommen%20mit%20Italien%20%C3%BCber%20Sozialversicherung%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Oktober 1951 zwischen der Schweiz und Italien über Sozialversicherung (mit Schlussprotokoll) |  | 1953-12-28 | 1964-09-01 ([AS 1954 241](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
