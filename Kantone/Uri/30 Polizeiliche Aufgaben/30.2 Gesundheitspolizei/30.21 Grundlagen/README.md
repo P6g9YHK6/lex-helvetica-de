@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [30.2111](30.2111%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28GG%29.md) | Gesetz über das Gesundheitswesen | GG | 2000-06-01 | 2000-06-01 |
 | [30.2115](30.2115%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen.md) | Vollziehungsverordnung zum Gesetz über das Gesundheitswesen |  | 1983-03-01 | 1983-03-01 |
 | [30.2116](30.2116%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20Hilfe%20und%20Pflege%20zuhause%20%28Spitex-Verordnung%29.md) | Verordnung über die Unterstützung der Hilfe und Pflege zuhause | Spitex-Verordnung | 1996-01-01 | 1996-01-01 |
 | [30.2120](30.2120%20Reglement%20zur%20Liste%20der%20medizinischen%20und%20pharmazeutischen%20Hilfsberufe.md) | Reglement zur Liste der medizinischen und pharmazeutischen Hilfsberufe |  | 1996-09-01 | 1996-09-01 |
