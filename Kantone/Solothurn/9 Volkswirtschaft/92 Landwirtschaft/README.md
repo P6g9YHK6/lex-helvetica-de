@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [922](922%20B%C3%A4uerlicher%20Grundbesitz/) | Bäuerlicher Grundbesitz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="922%20B%C3%A4uerlicher%20Grundbesitz/922.1%20Erhaltung/">922.1</a> Erhaltung (1)</details> |
 | [923](923%20Bodenverbesserung/) | Bodenverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Bodenverbesserung/923.12%20Verordnung%20%C3%BCber%20die%20Bodenverbesserungen%20in%20der%20Landwirtschaft%20%28Bodenverbesserungsverordnung%2C%20BoVO%29.md">923.12</a> Verordnung über die Bodenverbesserungen in der Landwirtschaft</details> |
 | [924](924%20Landwirtschaftlicher%20Kredit/) | Landwirtschaftlicher Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="924%20Landwirtschaftlicher%20Kredit/924.1%20Investitionskredit%20und%20Betriebshilfe/">924.1</a> Investitionskredit und Betriebshilfe (1)</details> |
 | [925](925%20Landwirtschaftliche%20Ausbildung%20und%20Beratung/) | Landwirtschaftliche Ausbildung und Beratung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="925%20Landwirtschaftliche%20Ausbildung%20und%20Beratung/925.1%20Berufsschulen/">925.1</a> Berufsschulen (2)</details> |
