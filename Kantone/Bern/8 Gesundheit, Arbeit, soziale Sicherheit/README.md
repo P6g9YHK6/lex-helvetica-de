@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -12,6 +12,6 @@
 | [82](82%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Umweltschutz/821%20Gew%C3%A4sserschutz%2C%20Kanalisation%2C%20Abfallbeseitigung/">821</a> Gewässerschutz, Kanalisation, Abfallbeseitigung (1)</details> |
 | [83](83%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Arbeit/832%20Arbeitnehmerschutz/">832</a> Arbeitnehmerschutz (2)<br>📂 <a href="83%20Arbeit/836%20Arbeitsmarkt/">836</a> Arbeitsmarkt (1)</details> |
 | [84](84%20Sozialversicherung/) | Sozialversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherung/841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">841</a> Alters-, Hinterlassenen- und Invalidenversicherung (2)</details> |
-| [85](85%20Wohnungswesen/) | Wohnungswesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Wohnungswesen/853%20Erhaltung%20von%20Wohnraum/">853</a> Erhaltung von Wohnraum (1)<br>📂 <a href="85%20Wohnungswesen/854%20Verbesserung%20des%20Wohnungsangebotes/">854</a> Verbesserung des Wohnungsangebotes (2)</details> |
+| [85](85%20Wohnungswesen/) | Wohnungswesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Wohnungswesen/853%20Erhaltung%20von%20Wohnraum/">853</a> Erhaltung von Wohnraum (2)<br>📂 <a href="85%20Wohnungswesen/854%20Verbesserung%20des%20Wohnungsangebotes/">854</a> Verbesserung des Wohnungsangebotes (2)</details> |
 | [86](86%20Sozialhilfe/) | Sozialhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Sozialhilfe/866%20Beihilfen%2C%20Stiftungen/">866</a> Beihilfen, Stiftungen (1)</details> |
-| [87](87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/873%20Versicherung/">873</a> Versicherung (2)</details> |
+| [87](87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/873%20Versicherung/">873</a> Versicherung (3)</details> |
