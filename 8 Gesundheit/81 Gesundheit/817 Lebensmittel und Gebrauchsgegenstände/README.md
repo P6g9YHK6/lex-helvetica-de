@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [817.0](817.0%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28Lebensmittelgesetz%2C%20LMG%29.md) | Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) | LMG | 1995-07-01 | 2002-06-01 ([AS 2002 775](https://fedlex.data.admin.ch/eli/oc/2002/143)) |
+| [817.0](817.0%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28Lebensmittelgesetz%2C%20LMG%29.md) | Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG) | LMG | 1995-07-01 | 2004-01-01 ([AS 2003 4803](https://fedlex.data.admin.ch/eli/oc/2003/705)) |
 | [817.02](817.02%20Lebensmittelverordnung%20%28LMV%29.md) | Lebensmittelverordnung vom 1. März 1995 (LMV) | LMV | 1995-07-01 | 2004-01-01 ([AS 2003 4793](https://fedlex.data.admin.ch/eli/oc/2003/703)) |
 | [817.021.22](817.021.22%20Verordnung%20des%20EDI%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 27. März 2002 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 2002-05-01 | 2002-05-01 ([AS 2002 1201](https://fedlex.data.admin.ch/eli/oc/2002/199)) |
 | [817.021.23](817.021.23%20Verordnung%20des%20EDI%20%C3%BCber%20Fremd-%20und%20Inhaltsstoffe%E2%80%A6%20%28Fremd-%20und%20Inhaltsstoffverordnung%2C%20FIV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) | FIV | 1995-07-01 | 2002-05-01 ([AS 2002 955](https://fedlex.data.admin.ch/eli/oc/2002/172)) |
