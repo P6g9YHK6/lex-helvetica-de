@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [711.61](711.61%20Kantonale%20Bauverordnung%20%28KBV%29.md) | Kantonale Bauverordnung | KBV | 1997-01-01 | 1997-01-01 |
 | [711.611.1](711.611.1%20Geschosszahl%20und%20Geb%C3%A4udeh%C3%B6he%20%28Anhang%201%29.md) | Geschosszahl und Gebäudehöhe (Anhang 1) |  | 1979-07-01 | 1979-07-01 |
 | [711.611.2](711.611.2%20Grenz-%20und%20Geb%C3%A4udeabst%C3%A4nde%20%28Anhang%20II%29.md) | Grenz- und Gebäudeabstände (Anhang II) |  | 1979-07-01 | 1979-07-01 |
 | [711.611.3](711.611.3%20Ausn%C3%BCtzungsziffer%20%28Anhang%20III%29.md) | Ausnützungsziffer (Anhang III) |  | 1979-07-01 | 1979-07-01 |
