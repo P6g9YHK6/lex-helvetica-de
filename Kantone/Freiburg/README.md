@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
+![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Volk%20und%20Gebiet/">11</a> Volk und Gebiet (1)<br>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (9)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (2)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Volk%20und%20Gebiet/">11</a> Volk und Gebiet (1)<br>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (10)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (2)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (4)<br>📂 <a href="2%20Privatrecht/26%20Notariat/">26</a> Notariat - Beglaubigungen (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (6)</details> |
 | [4](4%20Bildung/) | Bildung - Kultur - Sport | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Bildung/43%20Hochschulen/">43</a> Hochschulen (1)</details> |
 | [5](5%20Landesverteidigung/) | Landesverteidigung - Polizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)<br>📂 <a href="5%20Landesverteidigung/55%20Polizei/">55</a> Polizei (1)</details> |
