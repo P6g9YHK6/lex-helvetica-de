@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Kommunikationsmitteln%E2%80%A6%20%28E-Mail%20und%20Abruf%20von%20Webseiten%29.md) | Verordnung über die Benutzung von elektronischen Kommunikationsmitteln im Arbeitsverhältnis (E-Mail und Abruf von Webseiten) |  | 2003-05-24 | 2003-05-24 |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
+| [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2003-06-28 |
 | [154.53](154.53%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtebeitr%C3%A4ge%20an%20Betroffene%20des%20Attentates.md) | Kantonsratsbeschluss betreffend Härtebeiträge an Betroffene des Attentates vom 27. September 2001 |  | 2002-06-08 | 2002-06-08 |
