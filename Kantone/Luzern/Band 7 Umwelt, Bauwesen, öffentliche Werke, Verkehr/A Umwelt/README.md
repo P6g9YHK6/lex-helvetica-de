@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 133](https://img.shields.io/badge/Erlasse-133-A3261F)
+![Erlasse: 134](https://img.shields.io/badge/Erlasse-134-A3261F)
 
 ## Bereiche
 
@@ -28,3 +28,4 @@
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
 | [401a](401a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20--%20401m.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen --> 401m |  | 1995-01-01 | 1995-01-01 |
+| [901a](901a%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Massnahmen%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete%E2%80%A6.md) | Dekret über die Finanzierung der Massnahmen zugunsten wirtschaftlicher Erneuerungsgebiete des Kantons Luzern |  | 1998-10-01 | 1998-10-01 |
