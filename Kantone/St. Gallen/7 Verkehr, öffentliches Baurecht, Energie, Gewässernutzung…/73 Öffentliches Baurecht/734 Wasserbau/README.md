@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [734.211](734.211%20Wasserwehrverordnung.md) | Wasserwehrverordnung |  | 1994-01-01 | 1994-01-01 |
 | [734.31](734.31%20Linthgesetz.md) | Linthgesetz |  | 2004-01-01 | 2004-01-01 |
 | [734.33](734.33%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20Linthwerk.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das Linthwerk |  | 2002-09-23 | 2002-09-23 |
+| [734.331](734.331%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Glarus%2C%20Schwyz%2C%20St.Gallen%20und%20Z%C3%BCrich%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Glarus, Schwyz, St.Gallen und Zürich über das Linthwerk |  | 2004-01-01 | 2004-01-01 |
