@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [916.350.1](916.350.1%20Verordnung%20%C3%BCber%20die%20Kontingentierung%20der%20Milchproduktion%20%28Milchkontingentierungsverordnung%2C%20MKV%29.md) | Verordnung vom 7. Dezember 1998 über die Kontingentierung der Milchproduktion (Milchkontingentierungsverordnung, MKV) | MKV | 1999-05-01 | 2004-05-01 ([AS 2004 2091](https://fedlex.data.admin.ch/eli/oc/2004/242)) |
 | [916.350.2](916.350.2%20Verordnung%20%C3%BCber%20Zulagen%20und%20Beihilfen%20im%20Milchbereich%20%28Milchpreisst%C3%BCtzungsverordnung%2C%20MSV%29.md) | Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV) | MSV | 1999-05-01 | 2004-05-01 ([AS 2003 5491](https://fedlex.data.admin.ch/eli/oc/2003/792)) |
 | [916.350.21](916.350.21%20Verordnung%20des%20EVD%20%C3%BCber%20die%20H%C3%B6he%20der%20Beihilfen%20f%C3%BCr%20Milchprodukte%20und%20Vorschriften%20f%C3%BCr%20die%20Einfuhr%E2%80%A6.md) | Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver |  | 1999-05-01 | 2004-01-01 ([AS 2003 5495](https://fedlex.data.admin.ch/eli/oc/2003/793)) |
+| [916.350.4](916.350.4%20Verordnung%20%C3%BCber%20den%20Ausstieg%20aus%20der%20Milchkontingentierung%20%28VAMK%29.md) | Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK) | VAMK | 2005-01-01 | 2005-01-01 ([AS 2004 4915](https://fedlex.data.admin.ch/eli/oc/2004/741)) |
 | [916.351.0](916.351.0%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20und%20Qualit%C3%A4tskontrolle%E2%80%A6%20%28Milchqualit%C3%A4tsverordnung%2C%20MQV%29.md) | Verordnung vom 7. Dezember 1998 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft (Milchqualitätsverordnung, MQV) | MQV | 1999-05-01 | 2002-06-01 ([AS 2002 1409](https://fedlex.data.admin.ch/eli/oc/2002/220)) |
 | [916.351.021.1](916.351.021.1%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20Milchproduktion.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der Milchproduktion |  | 1999-05-01 | 2004-09-01 ([AS 2004 4093](https://fedlex.data.admin.ch/eli/oc/2004/595)) |
 | [916.351.021.2](916.351.021.2%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20industriellen%20Milchverarbeitung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der industriellen Milchverarbeitung |  | 1999-05-01 | 2003-02-01 ([AS 2003 346](https://fedlex.data.admin.ch/eli/oc/2003/66)) |
