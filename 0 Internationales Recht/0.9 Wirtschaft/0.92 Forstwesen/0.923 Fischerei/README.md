@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.923.05](0.923.05%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Fischerei%20und%20die%20Erhaltung%20der%20biologischen%20Reicht%C3%BCmer%20der%20Hohen%20See%20%281958%29.md) | Übereinkommen vom 29. April 1958 über die Fischerei und die Erhaltung der biologischen Reichtümer der Hohen See |  | 1966-06-17 | 2001-12-04 ([AS 2002 2662](https://fedlex.data.admin.ch/eli/oc/2002/368)) |
 | [0.923.21](0.923.21%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Fischerei%20im%20Genfersee%20%281980%29.md) | Abkommen vom 20. November 1980 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee (mit Anhang) |  | 1980-09-01 | 2001-05-07 ([AS 2003 501](https://fedlex.data.admin.ch/eli/oc/2003/109)) |
 | [0.923.211](0.923.211%20Vollzugsverordnung%20zum%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Fischerei%E2%80%A6%20%282000%29.md) | Vollzugsverordnung vom 7. Dezember 2000 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee (mit Anhang) |  | 2001-01-01 | 2001-01-01 ([AS 2003 477](https://fedlex.data.admin.ch/eli/oc/2003/107)) |
 | [0.923.212](0.923.212%20Notenaustausch%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Fischerei%20im%20Genfersee%20%282000%29.md) | Notenaustausch vom 19./28. Dezember 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Fischerei im Genfersee |  | 2001-05-07 | 2001-05-07 ([AS 2003 499](https://fedlex.data.admin.ch/eli/oc/2003/108)) |
