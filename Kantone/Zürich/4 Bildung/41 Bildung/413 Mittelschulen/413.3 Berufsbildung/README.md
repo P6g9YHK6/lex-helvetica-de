@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.311](413.311%20Berufsbildungsverordnung%20%28VEG%20BBG%29.md) | Berufsbildungsverordnung | VEG BBG | 1988-01-01 | 1988-01-01 |
 | [413.325](413.325%20Weisungen%20f%C3%BCr%20die%20Lehrabschluss-%20und%20Zwischenpr%C3%BCfungen%20%28RQV%20BBG%29.md) | Weisungen für die Lehrabschluss- und Zwischenprüfungen | RQV BBG | 1990-01-01 | 1990-01-01 |
 | [413.331](413.331%20Reglement%20%C3%BCber%20die%20Ausbildung%20von%20medizinischen%20Laboranten-Biologielaboranten%20im%20Kanton%20Z%C3%BCrich.md) | Reglement über die Ausbildung von medizinischen Laboranten/Biologielaboranten im Kanton Zürich |  | 1997-08-01 | 1997-08-01 |
+| [413.332](413.332%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Mechapraktikers-der%20Mechapraktikerin.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Mechapraktikers / der Mechapraktikerin |  | 1997-09-01 | 1997-09-01 |
 | [413.351](413.351%20Reglement%20%C3%BCber%20die%20Aufgaben%20und%20Befugnisse%20der%20Inspektoren%20f%C3%BCr%20die%20Beaufsichtigung%E2%80%A6.md) | Reglement über die Aufgaben und Befugnisse der Inspektoren für die Beaufsichtigung der Lehrverhältnisse und der Berufs- und Fachschulen |  | 1968-01-19 | 1968-01-19 |
