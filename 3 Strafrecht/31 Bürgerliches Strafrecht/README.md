@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [311](311%20Schweizerisches%20Strafgesetzbuch/) | Schweizerisches Strafgesetzbuch | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="311%20Schweizerisches%20Strafgesetzbuch/311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md">311.0</a> Schweizerisches Strafgesetzbuch vom 21. Dezember 1937</details> |
+| [311](311%20Schweizerisches%20Strafgesetzbuch/) | Schweizerisches Strafgesetzbuch | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="311%20Schweizerisches%20Strafgesetzbuch/311.0%20Schweizerisches%20Strafgesetzbuch%20%28StGB%29.md">311.0</a> Schweizerisches Strafgesetzbuch vom 21. Dezember 1937<br>📄 <a href="311%20Schweizerisches%20Strafgesetzbuch/311.03%20Verordnung%203%20zum%20Schweizerischen%20Strafgesetzbuch%20%28VStGB%203%29.md">311.03</a> Verordnung 3 vom 16. Dezember 1985 zum Schweizerischen Strafgesetzbuch (VStGB 3)</details> |
 | [312](312%20Strafprozessrecht/) | Strafprozessrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="312%20Strafprozessrecht/312.0%20Bundesgesetz%20%C3%BCber%20die%20Bundesstrafrechtspflege%20%28BStP%29.md">312.0</a> Bundesgesetz vom 15. Juni 1934 über die Bundesstrafrechtspflege <br>📄 <a href="312%20Strafprozessrecht/312.3%20Verordnung%20%C3%BCber%20die%20Mitteilung%20kantonaler%20Strafentscheide%20%28Mitteilungsverordnung%29.md">312.3</a> Verordnung vom 1. Dezember 1999 über die Mitteilung kantonaler Strafentscheide (Mitteilungsverordnung)</details> |
 | [313](313%20Verwaltungsstrafrecht/) | Verwaltungsstrafrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="313%20Verwaltungsstrafrecht/313.0%20Bundesgesetz%20%C3%BCber%20das%20Verwaltungsstrafrecht%20%28VStrR%29.md">313.0</a> Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht (VStrR)<br>📄 <a href="313%20Verwaltungsstrafrecht/313.041%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Eidgen%C3%B6ssischen%20Zollverwaltung%20f%C3%BCr%20Strafsachen.md">313.041</a> Verordnung vom 6. März 2000 über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen</details> |
