@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -19,9 +19,11 @@
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
 | [416.353.201.72](416.353.201.72%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungsmonteur-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Heizungsmonteur-Lehrlinge in Bern |  | 1980-04-21 | 1980-04-21 |
 | [416.353.201.8](416.353.201.8%20Zuweisung%20der%20Tiefbauzeichner%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Tiefbauzeichner an die Gewerblich-industrielle Berufsschule Olten |  | 1989-08-16 | 1989-08-16 |
+| [416.353.201.9](416.353.201.9%20Zuweisung%20der%20Plattenlegerinnen%20und%20Plattenleger%20an%20die%20Gewerblich-industrielle%20Berufsschule%E2%80%A6.md) | Zuweisung der Plattenlegerinnen und Plattenleger an die Gewerblich-industrielle Berufsschule Zofingen |  | 2001-08-13 | 2001-08-13 |
 | [416.353.204.3](416.353.204.3%20Zuweisung%20der%20Technischen%20Modellbauer%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Technischen Modellbauer an die Gewerblich-industrielle Berufsschule Olten |  | 1988-10-01 | 1988-10-01 |
 | [416.353.205.1](416.353.205.1%20Zuweisung%20der%20Bahnbetriebsdisponent-%20Lehrlinge%20an%20die%20Kaufm%C3%A4nnische%20Berufsschule%20Olten.md) | Zuweisung der Bahnbetriebsdisponent- Lehrlinge an die Kaufmännische Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.205.2](416.353.205.2%20Zuweisung%20der%20Bahnbetriebssekret%C3%A4r-%20Lehrlinge%20an%20die%20Handelsschule%20des%20Kaufm%C3%A4nnischen%20Vereins%20Basel.md) | Zuweisung der Bahnbetriebssekretär- Lehrlinge an die Handelsschule des Kaufmännischen Vereins Basel |  | 1987-04-01 | 1987-04-01 |
+| [416.353.207.1](416.353.207.1%20Zuweisung%20der%20Spengler-Spengler-Sanit%C3%A4rinstallateure%20und%20Spengler-Spengler-Sanit%C3%A4rinstallateurinnen%E2%80%A6.md) | Zuweisung der Spengler/Spengler-Sanitärinstallateure und Spengler/Spengler-Sanitärinstallateurinnen an die Gewerblich-industrielle Berufsschule Bern |  | 2001-08-13 | 2001-08-13 |
 | [416.353.210.1](416.353.210.1%20Zuweisung%20der%20Schaltanlagenmonteur-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Burgdorf.md) | Zuweisung der Schaltanlagenmonteur-Lehrlinge an die Gewerblich-industrielle Berufsschule Burgdorf |  | 1987-04-01 | 1987-04-01 |
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
@@ -39,6 +41,7 @@
 | [416.353.225.1](416.353.225.1%20Zuweisung%20der%20Holzbildhauer-Lehrlinge%20an%20die%20kantonale%20Schnitzlerschule%20in%20Brienz-BE.md) | Zuweisung der Holzbildhauer-Lehrlinge an die kantonale Schnitzlerschule in Brienz/BE |  | 1987-04-01 | 1987-04-01 |
 | [416.353.225.2](416.353.225.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Schreiner-%2C%20Bauschreiner-%20und%20M%C3%B6belschreiner-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Schreiner-, Bauschreiner- und Möbelschreiner-Lehrlinge in Solothurn |  | 1976-04-01 | 1976-04-01 |
 | [416.353.225.3](416.353.225.3%20Zuweisung%20der%20Drechsler-Lehrlinge%20an%20die%20Gewerbeschule%20Langenthal.md) | Zuweisung der Drechsler-Lehrlinge an die Gewerbeschule Langenthal |  | 1988-04-01 | 1988-04-01 |
+| [416.353.225.5](416.353.225.5%20Zuweisung%20der%20Zimmerleute%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Grenchen.md) | Zuweisung der Zimmerleute an die Gewerblich-industrielle Berufsschule Grenchen |  | 2001-08-13 | 2001-08-13 |
 | [416.353.227.1](416.353.227.1%20Zuweisung%20der%20Kunststofftechnologen%20und%20Kunststofftechnologinnen%20an%20die%20Berufsschule%20Aarau.md) | Zuweisung der Kunststofftechnologen und Kunststofftechnologinnen an die Berufsschule Aarau |  | 2000-08-16 | 2000-08-16 |
 | [416.353.230.1](416.353.230.1%20Zuweisung%20der%20Lageristen-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Lageristen-Lehrlinge an die Gewerblich-industrielle Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
