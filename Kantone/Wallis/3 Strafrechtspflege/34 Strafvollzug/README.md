@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [340.202](340.202%20Reglement%20%C3%BCber%20den%20stufenweisen%20Vollzug%2C%20anwendbar%20auf%20in%20eine%20Arbeitserziehungsanstalt%20eingewiesene%E2%80%A6.md) | Reglement über den stufenweisen Vollzug, anwendbar auf in eine Arbeitserziehungsanstalt eingewiesene junge Erwachsene |  | 1989-09-01 | 1989-09-01 |
 | [343.3](343.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20der%20Freiheitsstrafen%20und%20Massnahmen%20an%20Erwachsenen%20und%20jungen%20Erwachsenen%E2%80%A6.md) | Konkordat über den Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen Erwachsenen in den Kantonen der lateinischen Schweiz | Konkordat über den strafrechtlichen Freiheitsentzug an Erwachsenen | 1989-01-01 | 1989-01-01 |
 | [343.301](343.301%20Reglement%20%C3%BCber%20die%20Stiftung%20der%20lateinischen%20Schweiz%20Pilotprojekte%20-%20Sucht.md) | Reglement über die Stiftung der lateinischen Schweiz Pilotprojekte - Sucht |  | 1989-01-01 | 1989-01-01 |
