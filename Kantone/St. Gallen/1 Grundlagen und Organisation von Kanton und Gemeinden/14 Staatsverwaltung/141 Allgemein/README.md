@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [141.36](141.36%20Regierungsratsbeschluss%20%C3%BCber%20das%20Gesundheitsdepartement.md) | Regierungsratsbeschluss über das Gesundheitsdepartement |  | 1980-07-01 | 1980-07-01 |
 | [141.5](141.5%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6%20%28Delegationsgesetz%29.md) | Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente | Delegationsgesetz | 1971-06-15 | 1971-06-15 |
 | [141.51](141.51%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%E2%80%A6%20%28Delegationsgesetz%29.md) | Vollzugsverordnung zum Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente (Delegationsgesetz) |  | 1971-06-15 | 1971-06-15 |
+| [141.91](141.91%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Ausstattung%20von%20Liegenschaften%E2%80%A6.md) | Grossratsbeschluss über Erwerb, Umbau und Ausstattung von Liegenschaften an der Davidstrasse/Unterstrasse in St.Gallen |  | 1991-09-22 | 1991-09-22 |
 | [141.94](141.94%20Grossratsbeschluss%20%C3%BCber%20die%20Renovation%20des%20Nordfl%C3%BCgels%20des%20Regierungsgeb%C3%A4udes%20%28bauliche%20Erhaltung%E2%80%A6.md) | Grossratsbeschluss über die Renovation des Nordflügels des Regierungsgebäudes (bauliche Erhaltung des historischen Klosterhofes) |  | 1975-03-03 | 1975-03-03 |
 | [141.96](141.96%20Grossratsbeschluss%20%C3%BCber%20die%20Miete%20des%20Kantonalbankgeb%C3%A4udes%20an%20der%20Sch%C3%BCtzengasse%20in%20St.Gallen.md) | Grossratsbeschluss über die Miete des Kantonalbankgebäudes an der Schützengasse in St.Gallen |  | 1982-01-07 | 1982-01-07 |
