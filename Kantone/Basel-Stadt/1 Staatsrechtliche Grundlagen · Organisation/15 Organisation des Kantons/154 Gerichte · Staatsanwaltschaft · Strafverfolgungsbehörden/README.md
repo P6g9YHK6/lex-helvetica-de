@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [154.130](154.130%20Verordnung%20betreffend%20die%20Gewerblichen%20Schiedsgerichte.md) | Verordnung betreffend die Gewerblichen Schiedsgerichte |  | 2003-07-01 | 2003-07-01 |
 | [154.150](154.150%20Verordnung%20betreffend%20W%C3%A4hlbarkeit%20zu%20Gerichtsstellen%20aufgrund%20kantonaler%20Anwaltspr%C3%BCfungen.md) | Verordnung betreffend Wählbarkeit zu Gerichtsstellen aufgrund kantonaler Anwaltsprüfungen |  | 1913-08-20 | 1913-08-20 |
 | [154.200](154.200%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20des%20Kantons%E2%80%A6%20%28Sozialversicherungsgerichtsgesetz%2C%20SVGG%29.md) | Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen | Sozialversicherungsgerichtsgesetz, SVGG | 2002-04-01 | 2002-04-01 |
 | [154.210](154.210%20Verordnung%20%C3%BCber%20die%20schrittweise%20Aufnahme%20der%20Rechtsprechungst%C3%A4tigkeit%E2%80%A6.md) | Verordnung über die schrittweise Aufnahme der Rechtsprechungstätigkeit des Sozialversicherungsgerichtes des Kantons Basel-Stadt |  | 2001-11-04 | 2001-11-04 |
