@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [414.2](414.2%20Beh%C3%B6rden/) | Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.2%20Beh%C3%B6rden/414.251%20Verordnung%20%C3%BCber%20die%20Pflichten%20der%20Inspektoren%20der%20Kantonsschulen.md">414.251</a> Verordnung über die Pflichten der Inspektoren der Kantonsschulen</details> |
 | [414.3](414.3%20Lehrer/) | Lehrer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.3%20Lehrer/414.312%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Mittelschulen.md">414.312</a> Dienstauftrag für Lehrkräfte an den Mittelschulen</details> |
-| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (2)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (3)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (2)</details> |
+| [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (2)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (3)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (3)</details> |
 | [414.6](414.6%20Unterricht/) | Unterricht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.6%20Unterricht/414.616.1%20Lehrplan%20f%C3%BCr%20den%20allgemeinen%20und%20beruflichen%20Unterricht%20am%20Kantonalen%20Lehrerseminar%20Solothurn.md">414.616.1</a> Lehrplan für den allgemeinen und beruflichen Unterricht am Kantonalen Lehrerseminar Solothurn<br>📄 <a href="414.6%20Unterricht/414.619.2%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Solothurn.md">414.619.2</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Solothurn<br>📄 <a href="414.6%20Unterricht/414.619.3%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Olten.md">414.619.3</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Olten<br>📄 <a href="414.6%20Unterricht/414.694.2%20Verordnung%20%C3%BCber%20die%20Abschlussreisen%20der%20Klassen%20der%20Kantonsschulen%20Olten%20und%20Solothurn.md">414.694.2</a> Verordnung über die Abschlussreisen der Klassen der Kantonsschulen Olten und Solothurn</details> |
 
 ## Erlasse
