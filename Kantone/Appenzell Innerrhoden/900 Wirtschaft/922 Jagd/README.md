@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [922.000](922.000%20Jagdgesetz.md) | Jagdgesetz | JaG | 2004-04-25 | 2004-04-25 |
 | [922.011](922.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Hege%20des%20Wildes%20%28Hegereglement%29.md) | Standeskommissionsbeschluss über die Hege des Wildes | Hegereglement | 2004-08-16 | 2004-08-16 |
 | [922.101](922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md) | Standeskommissionsbeschluss über die Jagdprüfung |  | 2004-08-16 | 2004-08-16 |
+| [922.301](922.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildschaden%20%28Wildschadenreglement%29.md) | Standeskommissionsbeschluss über die Verhütung und Vergütung von Wildschaden | Wildschadenreglement | 2004-08-16 | 2004-08-16 |
 | [922.911](922.911%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20in%20der%20Gemeinde%20Reute%20und%20im%20Bezirk%20Oberegg.md) | Vereinbarung über die Ausübung der Jagd in der Gemeinde Reute und im Bezirk Oberegg |  | 1955-09-26 | 1955-09-26 |
