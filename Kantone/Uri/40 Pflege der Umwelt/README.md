@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [40.1](40.1%20Boden/) | Boden | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.1%20Boden/40.11%20Bau-%20und%20Raumplanungsrecht/">40.11</a> Bau- und Raumplanungsrecht (1)<br>📂 <a href="40.1%20Boden/40.12%20Wasserbau/">40.12</a> Wasserbau (4)<br>📂 <a href="40.1%20Boden/40.14%20Elementarschadenhilfe%2C%20Geb%C3%A4udeversicherung/">40.14</a> Elementarschadenhilfe, Gebäudeversicherung (3)</details> |
-| [40.2](40.2%20Wald%2C%20Weide/) | Wald, Weide | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.2%20Wald%2C%20Weide/40.2211%20Verordnung%20%C3%BCber%20das%20Beerensammeln.md">40.2211</a> Verordnung über das Beerensammeln</details> |
+| [40.2](40.2%20Wald%2C%20Weide/) | Wald, Weide | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.2%20Wald%2C%20Weide/40.2111%20Kantonale%20Waldverordnung%20%28KWV%29.md">40.2111</a> Kantonale Waldverordnung<br>📄 <a href="40.2%20Wald%2C%20Weide/40.2211%20Verordnung%20%C3%BCber%20das%20Beerensammeln.md">40.2211</a> Verordnung über das Beerensammeln</details> |
 | [40.3](40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/) | Jagd, Wild- und Vogelschutz, Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.3%20Jagd%2C%20Wild-%20und%20Vogelschutz%2C%20Fischerei/40.32%20Fischerei/">40.32</a> Fischerei (3)</details> |
 | [40.4](40.4%20Wasser/) | Wasser | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="40.4%20Wasser/40.41%20Gew%C3%A4ssernutzung/">40.41</a> Gewässernutzung (3)<br>📂 <a href="40.4%20Wasser/40.43%20Gew%C3%A4sserschutz%2C%20Schadenwehr/">40.43</a> Gewässerschutz, Schadenwehr (4)</details> |
 | [40.5](40.5%20Bergregal%2C%20Untergrund/) | Bergregal, Untergrund | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="40.5%20Bergregal%2C%20Untergrund/40.5111%20Gesetz%20%C3%BCber%20das%20Bergregal%20und%20die%20Nutzung%20des%20Untergrundes%20%28BUG%29.md">40.5111</a> Gesetz über das Bergregal und die Nutzung des Untergrundes</details> |
