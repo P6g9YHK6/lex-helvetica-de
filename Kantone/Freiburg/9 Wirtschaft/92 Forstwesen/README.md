@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [921](921%20Forstwesen/) | Forstwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Forstwesen/921.4%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20in%20Lyss.md">921.4</a> Vereinbarung über die Errichtung und den Betrieb der Interkantonalen Försterschule in Lyss</details> |
-| [923](923%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Fischerei/923.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei.md">923.4</a> Konkordat über die Ausübung der Fischerei</details> |
+| [923](923%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Fischerei/923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FischG%29.md">923.1</a> Gesetz über die Fischerei<br>📄 <a href="923%20Fischerei/923.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei.md">923.4</a> Konkordat über die Ausübung der Fischerei</details> |
