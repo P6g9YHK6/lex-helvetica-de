@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.131.1](0.131.1%20Europ%C3%A4isches%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20grenz%C3%BCberschreitende%20Zusammenarbeit%E2%80%A6%20%281980%29.md) | Europäisches Rahmenübereinkommen vom 21. Mai 1980 über die grenzüberschreitende  Zusammenarbeit zwischen Gebietskörperschaften (mit Anlage) |  | 1982-06-04 | 2003-08-27 ([AS 2003 3312](https://fedlex.data.admin.ch/eli/oc/2003/460)) |
 | [0.131.11](0.131.11%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20grenz%C3%BCberschreitende%E2%80%A6%20%281995%29.md) | Zusatzprotokoll vom 9. November 1995 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften |  | 1998-12-01 | 1998-12-01 ([AS 2002 3497](https://fedlex.data.admin.ch/eli/oc/2002/523)) |
 | [0.131.12](0.131.12%20Protokoll%20Nr.%202%20zum%20Europ%C3%A4ischen%20Rahmen%C3%BCbereinkommen%20%C3%BCber%20die%20grenz%C3%BCberschreitende%E2%80%A6%20%281998%29.md) | Protokoll Nr. 2 vom 5. Mai 1998 zum Europäischen Rahmenübereinkommen über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften oder Behörden betreffend die interterritoriale Zusammenarbeit |  | 2003-05-27 | 2003-05-27 ([AS 2004 833](https://fedlex.data.admin.ch/eli/oc/2004/96)) |
 | [0.131.21](0.131.21%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20Regierung%20der%20Bundesrepublik%E2%80%A6%20%282000%29.md) | Vereinbarung vom 21. September 2000 zwischen dem Schweizerischen Bundesrat, der Regierung der Bundesrepublik Deutschland und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit am Oberrhein |  | 2001-06-01 | 2001-06-01 ([AS 2001 2483](https://fedlex.data.admin.ch/eli/oc/2001/366)) |
