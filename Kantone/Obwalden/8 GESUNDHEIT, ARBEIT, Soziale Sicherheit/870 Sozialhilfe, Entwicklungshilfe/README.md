@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [870.11](870.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 1985-01-01 | 1985-01-01 |
 | [870.111](870.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ehe-%20und%20Familienberatungsstelle.md) | Ausführungsbestimmungen über die Ehe- und Familienberatungsstelle |  | 1988-01-01 | 1988-01-01 |
+| [870.2](870.2%20Vereinbarung%20%C3%BCber%20einen%20Baubeitrag%20an%20das%20Therapie-%20und%20Bildungszentrum%20Lehn.md) | Vereinbarung über einen Baubeitrag an das Therapie- und Bildungszentrum Lehn |  | 1994-06-10 | 1994-06-10 ([OW OGS 1995, 020 - LB XXIII, 058](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1417/pdf_file)) |
 | [870.21](870.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20einen%20Baubeitrag%20an%20das%20Therapie%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über einen Baubeitrag an das Therapie- und Bildungszentrum Lehn |  | 1994-06-10 | 1994-06-10 |
 | [870.511](870.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCrsorgerische%20Freiheitsentziehung.md) | Ausführungsbestimmungen über die fürsorgerische Freiheitsentziehung |  | 1985-01-01 | 1985-01-01 |
