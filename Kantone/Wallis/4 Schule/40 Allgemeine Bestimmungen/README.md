@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [400.102](400.102%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md) | Reglement über Turnen und Sport in der Schule |  | 1977-04-27 | 1977-04-27 |
 | [400.104](400.104%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Schuljahres.md) | Reglement über die Organisation des Schuljahres |  | 1973-03-14 | 1973-03-14 |
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
+| [400.110](400.110%20Reglement%20f%C3%BCr%20die%20Studien-%20und%20Berufsberatung.md) | Reglement für die Studien- und Berufsberatung |  | 1985-03-08 | 1985-03-08 |
 | [400.9](400.9%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-05-12 | 1972-05-01 |
 | [405.200](405.200%20Reglement%20%C3%BCber%20die%20Anstellungsbedingungen%20des%20Lehrpersonals%20der%20Primar-%2C%20der%20Sekundar%E2%80%A6.md) | Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen |  | 1963-09-01 | 1963-09-01 |
