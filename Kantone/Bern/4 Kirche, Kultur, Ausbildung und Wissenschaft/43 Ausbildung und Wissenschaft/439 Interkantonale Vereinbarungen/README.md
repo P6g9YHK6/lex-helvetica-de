@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -40,3 +40,4 @@
 | [439.20-1](439.20-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Interkantonale%20Universit%C3%A4tsvereinbarung%2C%20IUV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen | Interkantonale Universitätsvereinbarung, IUV | 1998-01-01 | 1998-01-01 |
 | [439.25-1](439.25-1%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2001-01-01 | 2001-01-01 |
 | [439.26-1](439.26-1%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Universit%C3%A4tskantonen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
+| [439.28-1](439.28-1%20Konkordat%20%C3%BCber%20die%20gemeinsame%20P%C3%A4dagogische%20Hochschule%20der%20Kantone%20Bern%2C%20Jura%E2%80%A6%20%28Konkordat%20HEP-BEJUNE%29.md) | Konkordat über die gemeinsame Pädagogische Hochschule der Kantone Bern, Jura und Neuenburg | Konkordat HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
