@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 320](https://img.shields.io/badge/Erlasse-320-A3261F)
+![Erlasse: 321](https://img.shields.io/badge/Erlasse-321-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>94 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Volk%20und%20Gebiet/">11</a> Volk und Gebiet (8)<br>📂 <a href="1%20Staat/12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/">12</a> Kantonsbehörden und Verwaltung (34)<br>📂 <a href="1%20Staat/13%20Rechtspflege/">13</a> Rechtspflege (5)<br>📂 <a href="1%20Staat/14%20Gemeinden/">14</a> Gemeinden (38)<br>📂 <a href="1%20Staat/15%20Verwaltungsverfahren%20und%20Verwaltungsrechtspflege/">15</a> Verwaltungsverfahren und Verwaltungsrechtspflege (2)<br>📂 <a href="1%20Staat/16%20Haftung%20der%20Gemeinwesen/">16</a> Haftung der Gemeinwesen (1)<br>📂 <a href="1%20Staat/17%20Datenschutz/">17</a> Datenschutz - Information der Öffentlichkeit - Archivierung (1)<br>📂 <a href="1%20Staat/19%20Beziehungen%20Kirchen/">19</a> Beziehungen Kirchen - Staat (5)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (11)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (3)<br>📂 <a href="2%20Privatrecht/26%20Notariat/">26</a> Notariat - Beglaubigungen (4)<br>📂 <a href="2%20Privatrecht/27%20Zivilprozess/">27</a> Zivilprozess (3)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (9)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilprozess - Zwangsvollstreckung | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (12)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (3)<br>📂 <a href="2%20Privatrecht/26%20Notariat/">26</a> Notariat - Beglaubigungen (4)<br>📂 <a href="2%20Privatrecht/27%20Zivilprozess/">27</a> Zivilprozess (3)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (9)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafprozess - Strafvollzug | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (1)<br>📂 <a href="3%20Strafrecht/34%20STRAF-%20und%20Massnahmenvollzug/">34</a> STRAF- und Massnahmenvollzug (6)</details> |
 | [4](4%20Bildung/) | Bildung - Kultur - Sport | <details><summary>33 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Schule/">41</a> Schule (17)<br>📂 <a href="4%20Bildung/42%20Berufsbildung/">42</a> Berufsbildung (3)<br>📂 <a href="4%20Bildung/43%20Hochschulen/">43</a> Hochschulen (5)<br>📂 <a href="4%20Bildung/48%20Kulturelle%20Angelegenheiten/">48</a> Kulturelle Angelegenheiten (8)</details> |
 | [5](5%20Landesverteidigung/) | Landesverteidigung - Polizei | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/50%20Gesamtverteidigung/">50</a> Gesamtverteidigung (1)<br>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (3)<br>📂 <a href="5%20Landesverteidigung/55%20Polizei/">55</a> Polizei (8)</details> |
