@@ -1,0 +1,11 @@
+# 📂 GL VI A: Finanzen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [VI A/1](VI%20A-1%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VI%20A-1%20Finanzhaushalt/VI%20A-1-2%20Gesetz%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Glarus%20%28Finanzhaushaltgesetz%29.md">VI A/1/2</a> Gesetz über den Finanzhaushalt des Kantons Glarus</details> |
