@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.431](415.431%20Organisationsreglement%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20MeF%29.md) | Organisationsreglement der Medizinischen Fakultät der Universität Zürich | OrgR MeF | 2005-01-26 | 2005-01-26 |
 | [415.432](415.432%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkungen%20zum%20Medizinstudium%20%28VZMS%29.md) | Verordnung über die Zulassungsbeschränkungen zum Medizinstudium | VZMS | 2000-01-01 | 2000-01-01 |
 | [415.433.1](415.433.1%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Medizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2001-10-01 |
 | [415.433.2](415.433.2%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Zahnmedizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
