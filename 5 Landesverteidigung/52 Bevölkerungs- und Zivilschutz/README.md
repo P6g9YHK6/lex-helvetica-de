@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [520.1](520.1%20Bundesgesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20%28Bev%C3%B6lkerungs-%20und%20Zivilschutzgesetz%2C%20BZG%29.md) | Bundesgesetz vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) | BZG | 2004-01-01 | 2004-01-01 ([AS 2003 4187](https://fedlex.data.admin.ch/eli/oc/2003/620)) |
 | [520.11](520.11%20Verordnung%20%C3%BCber%20den%20Zivilschutz%20%28Zivilschutzverordnung%2C%20ZSV%29.md) | Verordnung vom 5. Dezember 2003 über den Zivilschutz (Zivilschutzverordnung, ZSV) | ZSV | 2004-01-01 | 2004-01-01 ([AS 2003 5147](https://fedlex.data.admin.ch/eli/oc/2003/758)) |
 | [520.112](520.112%20Verordnung%20%C3%BCber%20die%20Funktionen%2C%20die%20Grade%20und%20den%20Sold%20im%20Zivilschutz%20%28FGSV%29.md) | Verordnung über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) | FGSV | 2004-01-01 | 2004-01-01 ([AS 2003 5161](https://fedlex.data.admin.ch/eli/oc/2003/759)) |
+| [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20Verbreitung%E2%80%A6%20%28Alarmierungsverordnung%2C%20AV%29.md) | Verordnung vom 5. Dezember 2003 über die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevölkerung (Alarmierungsverordnung, AV) | AV | 2004-01-01 | 2004-01-01 ([AS 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [523.51](523.51%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Zivilschutz%20%C3%BCber%20die%20Ausbildung%20des%20Lehrpersonals.md) | Verordnung des Bundesamtes für Zivilschutz über die Ausbildung des Lehrpersonals |  | 2003-01-01 | 2003-01-01 ([AS 2003 213](https://fedlex.data.admin.ch/eli/oc/2003/29)) |
