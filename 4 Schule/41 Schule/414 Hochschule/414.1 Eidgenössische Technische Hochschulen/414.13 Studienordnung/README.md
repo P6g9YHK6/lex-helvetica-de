@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [414.131.7](414.131.7%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Bereich%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Geb%C3%BChrenverordnung%20ETH-Bereich%29.md) | Verordnung über die Gebühren im Bereich der Eidgenössischen Technischen Hochschulen (Gebührenverordnung ETH-Bereich) |  | 1995-10-01 | 2004-09-01 ([AS 2004 3423](https://fedlex.data.admin.ch/eli/oc/2004/447)) |
 | [414.132.1](414.132.1%20Allgemeine%20Pr%C3%BCfungsverordnung%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich%20%28APrV%20ETHZ%29.md) | Allgemeine Prüfungsverordnung vom 8. Oktober 1996 der Eidgenössischen Technischen Hochschule Zürich (APrV ETHZ) | APrV ETHZ | 1996-10-21 | 2002-10-01 ([AS 2003 3067](https://fedlex.data.admin.ch/eli/oc/2003/420)) |
 | [414.132.2](414.132.2%20Verordnung%20der%20ETH%20Lausanne%20%C3%BCber%20die%20Kontrolle%20des%20Bachelor%E2%80%A6%20%28Studienkontrollverordnung%20ETHL%29.md) | Verordnung der ETH Lausanne vom 14. Juni 2004 über die Kontrolle des Bachelor- und Masterstudiums (Studienkontrollverordnung ETHL) |  | 2004-10-18 | 2004-10-18 ([AS 2004 4323](https://fedlex.data.admin.ch/eli/oc/2004/652)) |
+| [414.132.3](414.132.3%20Verordnung%20der%20ETH%20Lausanne%20%C3%BCber%20das%20Bachelor-%20und%20das%20Masterstudium%20%28Ausbildungsverordnung%20ETHL%29.md) | Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL) |  | 2004-10-18 | 2004-10-18 ([AS 2004 4335](https://fedlex.data.admin.ch/eli/oc/2004/653)) |
 | [414.133.1](414.133.1%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Doktoratsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich) |  | 2001-04-01 | 2004-06-01 ([AS 2004 2963](https://fedlex.data.admin.ch/eli/oc/2004/365)) |
 | [414.133.2](414.133.2%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6%20%28Doktoratsverordnung%20ETHL%29.md) | Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL) |  | 1998-02-01 | 2002-07-01 ([AS 2002 2540](https://fedlex.data.admin.ch/eli/oc/2002/343)) |
 | [414.134.2](414.134.2%20Verordnung%20%C3%BCber%20die%20Nachdiplomausbildung%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 13. Dezember 1999 über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne |  | 2000-01-01 | 2002-07-01 ([AS 2002 2764](https://fedlex.data.admin.ch/eli/oc/2002/406)) |
