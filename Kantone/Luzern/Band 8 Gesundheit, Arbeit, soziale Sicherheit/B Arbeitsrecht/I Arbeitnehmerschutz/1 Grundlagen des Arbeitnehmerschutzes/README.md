@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [850](850%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel.md) | Vollzugsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel |  | 2002-12-01 | 2002-12-01 |
+| [850](850%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeit%20in%20Industrie%2C%20Gewerbe%20und%20Handel.md) | Vollzugsverordnung zum Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel |  | 2002-12-01 | 2004-04-01 |
 | [851](851%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Fabrikgesetzes%20%28Verfahren%E2%80%A6.md) | Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) |  | 1977-07-01 | 1977-07-01 |
