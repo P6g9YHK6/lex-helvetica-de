@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [0.916.202](0.916.202%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20der%20Pflanzenschutzorganisation%20f%C3%BCr%20Europa%20und%20den%20Mittelmeerraum%20%281951%29.md) | Übereinkommen vom 18. April 1951 zur Gründung der Pflanzenschutzorganisation für Europa und den Mittelmeerraum (mit Anhängen) |  | 1951-04-18 | 1951-04-18 ([AS 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.443.916.31](0.916.443.916.31%20Tierseuchen%C3%BCbereinkommen%20mit%20%C3%96sterreich%20%281947%29.md) | Tierseuchenübereinkommen vom 30. April 1947 zwischen der Schweiz und Österreich |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20%C3%9Cbereinkommen%20mit%20Frankreich%20betreffend%20den%20Veterin%C3%A4rpolizeidienst%20%28Viehseuchen%29%E2%80%A6%20%281914%29.md) | Übereinkommen vom 11. Juli 1914 zwischen der Schweiz und Frankreich betreffend den Veterinärpolizeidienst (Viehseuchen) im internationalen Bahnhof Vallorbe |  | 1915-04-26 | 1915-04-26 ([AS 31 135](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
+| [0.916.443.945.42](0.916.443.945.42%20Briefaustausch%20betreffend%20tierseuchenpolizeiliche%20Vorschriften%20%C3%BCber%20den%20Tierverkehr%E2%80%A6%20%28mit%20Beilage%29.md) | Briefaustausch vom 20. Oktober 1954 betreffend tierseuchenpolizeiliche Vorschriften über den Tierverkehr an der italienisch-schweizerischen Grenze und den Weidgang von langer Dauer (mit Beilage) |  | 1956-02-17 | 1956-02-17 ([AS 1956 554](https://fedlex.data.admin.ch/eli/oc/1956/554_600_604)) |
