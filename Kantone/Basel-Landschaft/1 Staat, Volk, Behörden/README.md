@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [10](10%20Grundlagen/) | Grundlagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Grundlagen/100.1%20Beschluss%20betreffend%20Bestimmung%20der%20basellandschaftlichen%20Kantonsfarbe.md">100.1</a> Beschluss betreffend Bestimmung der basellandschaftlichen Kantonsfarbe<br>📄 <a href="10%20Grundlagen/100.11%20Regierungsratsbeschluss%20betreffend%20die%20Bezeichnung%20des%20amtlichen%20Kantonswappens.md">100.11</a> Regierungsratsbeschluss betreffend die Bezeichnung des amtlichen Kantonswappens</details> |
-| [11](11%20B%C3%BCrgerrechte/) | Bürgerrechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20B%C3%BCrgerrechte/111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md">111</a> Anmeldungs- und Registergesetz</details> |
+| [11](11%20B%C3%BCrgerrechte/) | Bürgerrechte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20B%C3%BCrgerrechte/111%20Anmeldungs-%20und%20Registergesetz%20%28ARG%29.md">111</a> Anmeldungs- und Registergesetz<br>📄 <a href="11%20B%C3%BCrgerrechte/111.11%20Anmeldungs-%20und%20Registerverordnung%20%28ARV%29.md">111.11</a> Anmeldungs- und Registerverordnung</details> |
 | [13](13%20Landrat/) | Landrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Landrat/131.2%20Landratsbeschluss%20betreffend%20die%20Aus%C3%BCbung%20des%20Begnadigungsrechtes.md">131.2</a> Landratsbeschluss betreffend die Ausübung des Begnadigungsrechtes</details> |
 | [14](14%20Regierungsrat%20und%20Verwaltung/) | Regierungsrat und Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Regierungsrat%20und%20Verwaltung/145%20Sicherheitsdirektion/">145</a> Sicherheitsdirektion (1)</details> |
 | [18](18%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="18%20Gemeinden/180.12%20Regierungsratsbeschluss%20betreffend%20die%20Wappen%20der%20basellandschaftlichen%20Gemeinden.md">180.12</a> Regierungsratsbeschluss betreffend die Wappen der basellandschaftlichen Gemeinden</details> |
