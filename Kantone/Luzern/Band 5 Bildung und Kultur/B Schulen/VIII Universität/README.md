@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [542](542%20Reglement%20der%20Fakult%C3%A4t%20II%20f%C3%BCr%20Geisteswissenschaften%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern | Fakultätsreglement | 2002-11-01 | 2002-11-01 |
 | [543](543%20Dekret%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20klinischen%20Unterrichts%20am%20Kantonsspital%20Luzern.md) | Dekret über die Durchführung des klinischen Unterrichts am Kantonsspital Luzern |  | 1973-06-25 | 1973-09-09 |
 | [545](545%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Gesundheitserziehung%20an%20den%20Schulen.md) | Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen |  | 1993-08-01 | 2003-07-01 |
+| [546](546%20Gesetz%20%C3%BCber%20die%20Schulzahnpflege.md) | Gesetz über die Schulzahnpflege |  | 2005-01-01 | 2005-01-01 |
 | [539e](539e%20Rahmenreglement%20f%C3%BCr%20die%20Institute%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Institute der Universität Luzern |  | 2003-07-01 | 2003-07-01 |
 | [539f](539f%20Habilitationsordnung%20der%20Universit%C3%A4t%20Luzern.md) | Habilitationsordnung der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2004-10-01 |
