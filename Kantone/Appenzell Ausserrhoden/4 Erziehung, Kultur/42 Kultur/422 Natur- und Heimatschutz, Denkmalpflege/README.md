@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [422.111.2](422.111.2%20Regierungsratsbeschluss%20%C3%BCber%20die%20gesch%C3%BCtzten%20Pflanzen%20im%20Kanton%20Appenzell%20A.Rh.md) | Regierungsratsbeschluss über die geschützten Pflanzen im Kanton Appenzell A.Rh. |  | 1959-07-07 | 1959-07-07 |
 | [422.16](422.16%20Gesetz%20%C3%BCber%20die%20Errichtung%20der%20Stiftung%20Pro%20Appenzell.md) | Gesetz über die Errichtung der Stiftung Pro Appenzell |  | 1963-04-28 | 1963-04-28 |
 | [422.161](422.161%20Verordnung%20%C3%BCber%20die%20Verwaltung%20der%20Stiftung%20Pro%20Appenzell.md) | Verordnung über die Verwaltung der Stiftung Pro Appenzell |  | 1963-06-05 | 1963-06-05 |
+| [422.2](422.2%20Tierschutzverordnung.md) | Tierschutzverordnung |  | 1983-09-06 | 1983-09-06 |
