@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [91](91%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Wirtschaft/912%20Jagd%20und%20Fischerei/">912</a> Jagd und Fischerei (1)</details> |
 | [95](95%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Verkehr/954%20Hafenbahn%20%C2%B7%20Deutsche%20Bundesbahn/">954</a> Hafenbahn · Deutsche Bundesbahn (2)</details> |
