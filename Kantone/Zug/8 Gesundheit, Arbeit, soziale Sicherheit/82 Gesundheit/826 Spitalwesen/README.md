@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [826.14](826.14%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
 | [826.14-A1](826.14-A1%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20des%20B%C3%BCrgerspitals%20und%20der%20Schwesternschule%20am%20B%C3%BCrgerspital%E2%80%A6.md) | Kantonsratsbeschluss betreffend Übernahme des Bürgerspitals und der Schwesternschule am Bürgerspital Zug (Anhang: Vertrag betreffend Abtretung des Bürgerspitals und der Schwesternschule am Bürgerspital Zug) |  | 1981-01-01 | 1981-01-01 ([ZG 22/4](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2187/pdf_file)) |
+| [826.162-A1](826.162-A1%20Kantonsratsbeschluss%20betreffend%20Konkordat%20der%20Kantone%20Uri%2C%20Schwyz%20und%20Zug%E2%80%A6%20%28Psychiatriekonkordat%29.md) | Kantonsratsbeschluss betreffend Konkordat der Kantone Uri, Schwyz und Zug betreffend die Psychiatrische Klinik Oberwil-Zug (Psychiatriekonkordat) | Psychiatriekonkordat | 1982-12-16 | 1982-12-16 |
