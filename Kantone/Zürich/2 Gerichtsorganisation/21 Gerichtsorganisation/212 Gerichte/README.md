@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [212.1](212.1%20Friedensrichter/) | Friedensrichter | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="212.1%20Friedensrichter/212.126%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Neuaufteilung%20der%20Friedensrichterkreise%203%2C%204%E2%80%A6%20%28der%20Stadt%20Z%C3%BCrich%29.md">212.126</a> Beschluss des Regierungsrates über die Neuaufteilung der Friedensrichterkreise 3, 4, 5, 6, 9, 10, 11 und 12 (der Stadt Zürich)</details> |
 | [212.7](212.7%20Kassationsgericht/) | Kassationsgericht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="212.7%20Kassationsgericht/212.721%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Zahl%20der%20Ersatzm%C3%A4nner%20des%20Kassationsgerichts.md">212.721</a> Beschluss des Kantonsrates über die Erhöhung der Zahl der Ersatzmänner des Kassationsgerichts<br>📄 <a href="212.7%20Kassationsgericht/212.722%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20Zahl%20der%20ordentlichen%20Richter%20am%20Kassationsgericht.md">212.722</a> Beschluss des Kantonsrates über die Zahl der ordentlichen Richter am Kassationsgericht</details> |
