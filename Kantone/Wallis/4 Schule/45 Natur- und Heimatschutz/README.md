@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -30,5 +30,6 @@
 | [451.328](451.328%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20Simplon-Hopschusee%20und%20Umfeld.md) | Entscheid betreffend den Schutz des Hochmoors Simplon-Hopschusee und Umfeld |  | 1996-07-05 | 1996-07-05 |
 | [451.329](451.329%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20Flesch%2C%20Gemeinde%20Goppisberg.md) | Entscheid betreffend den Schutz des Hochmoors "Flesch", Gemeinde Goppisberg |  | 1997-01-17 | 1997-01-17 |
 | [451.330](451.330%20Entscheid%20betreffend%20den%20Schutz%20der%20Auengebiete%20%C2%ABZeiterbode%C2%BB%20in%20Biel%20und%20Selkingen%20und%20%C2%ABMatte%C2%BB%E2%80%A6.md) | Entscheid betreffend den Schutz der Auengebiete «Zeiterbode» in Biel und Selkingen und «Matte» in Gluringen und Reckingen |  | 1997-05-16 | 1997-05-16 |
+| [451.331](451.331%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20Mutt%20in%20Raron.md) | Entscheid betreffend den Schutz des Flachmoors "Mutt" in Raron |  | 1997-05-23 | 1997-05-23 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
