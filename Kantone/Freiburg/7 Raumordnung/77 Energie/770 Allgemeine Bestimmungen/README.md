@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [770.32](770.32%20Verordnung%20%C3%BCber%20die%20obligatorische%20Kontrolle%20der%20Feuerungsanlagen%20%28KFAV%29.md) | Verordnung über die obligatorische Kontrolle der Feuerungsanlagen | KFAV | 1986-04-01 | 1992-07-01 |
+| [770.32](770.32%20Verordnung%20%C3%BCber%20die%20obligatorische%20Kontrolle%20der%20Feuerungsanlagen%20%28KFAV%29.md) | Verordnung über die obligatorische Kontrolle der Feuerungsanlagen | KFAV | 1986-04-01 | 1998-01-01 |
