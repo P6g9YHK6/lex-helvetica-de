@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [VIII B/1](VIII%20B-1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20B-1%20Allgemeines/VIII%20B-1-6%20Beschluss%20%C3%BCber%20die%20Mindesth%C3%B6he%20von%20Kaminen.md">VIII B/1/6</a> Beschluss über die Mindesthöhe von Kaminen</details> |
 | [VIII B/2](VIII%20B-2%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B-2%20Gew%C3%A4sserschutz/VIII%20B-22%20Abwasserreinigung/">VIII B/22</a> Abwasserreinigung (2)</details> |
