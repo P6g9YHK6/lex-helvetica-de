@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [933.11](933.11%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [933.14](933.14%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Zug%20%C3%BCber%20die%20Fischerei%20im%20z%C3%BCrcherisch-zugerischen%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich und Zug über die Fischerei im zürcherisch-zugerischen Grenzabschnitt der Sihl |  | 1947-08-07 | 1947-08-07 |
 | [933.15](933.15%20%C3%9Cbereinkommen%20betreffend%20die%20Fischerei%20im%20luzernisch-zugerischen%20Grenzabschnitt%20des%20Aabaches.md) | Übereinkommen betreffend die Fischerei im luzernisch-zugerischen Grenzabschnitt des Aabaches |  | 1959-01-01 | 1959-01-01 |
 | [933.11-A1](933.11-A1%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Fischerei im Zugersee |  | 1969-11-20 | 1969-11-20 |
