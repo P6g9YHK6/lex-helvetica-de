@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 1997-02-01 |
+| [914.10.11](914.10.11%20Tierseuchenverordnung%20%28TiersV%29.md) | Tierseuchenverordnung | TiersV | 1971-01-01 | 1998-12-01 |
 | [914.10.6](914.10.6%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Entsorgung tierischer Abfälle |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1997 f 250 / d 253](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10037/pdf_file)) |
