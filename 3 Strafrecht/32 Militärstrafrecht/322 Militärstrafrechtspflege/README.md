@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [322.1](322.1%20Milit%C3%A4rstrafprozess%20%28MStP%29.md) | Militärstrafprozess vom 23. März 1979 (MStP) | MStP | 1980-01-01 | 2003-12-01 ([AS 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
+| [322.1](322.1%20Milit%C3%A4rstrafprozess%20%28MStP%29.md) | Militärstrafprozess vom 23. März 1979 (MStP) | MStP | 1980-01-01 | 2004-01-01 ([AS 2003 3957](https://fedlex.data.admin.ch/eli/oc/2003/570)) |
 | [322.21](322.21%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Milit%C3%A4rstrafrechtspflege%20%28MStV-VBS%2C%20MStV-EMD%29.md) | Verordnung des VBS vom 12. Februar 1991 über die Militärstrafrechtspflege (MStV-VBS) | MStV-EMD | 1990-01-01 | 2002-05-01 ([AS 2002 892](https://fedlex.data.admin.ch/eli/oc/2002/158)) |
