@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>69 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (57)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (3)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (6)</details> |
+| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>71 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (59)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (3)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (6)</details> |
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
 | [126.342.2](126.342.2%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20des%20Personals%20des%20Kantonsspitals%20Olten%20und%20der%20Kantonalen%E2%80%A6.md) | Verordnung über die Arbeitszeit des Personals des Kantonsspitals Olten und der Kantonalen Psychiatrischen Klinik |  | 1997-02-01 | 1997-02-01 |
 | [126.345](126.345%20Verordnung%20%C3%BCber%20die%20gleitende%20Arbeitszeit.md) | Verordnung über die gleitende Arbeitszeit |  | 2000-01-01 | 2000-01-01 |
+| [126.353.5](126.353.5%20Verordnung%20%C3%BCber%20die%20Urlaube%20des%20Staatspersonals.md) | Verordnung über die Urlaube des Staatspersonals |  | 2001-08-01 | 2001-08-01 |
 | [126.353.6](126.353.6%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Dienstalterszulagen%20in%20Urlaub.md) | Verordnung über die Umwandlung von Dienstalterszulagen in Urlaub |  | 1993-08-01 | 1993-08-01 |
 | [126.372.1](126.372.1%20Verordnung%20%C3%BCber%20die%20Anstellungsbedingungen%20f%C3%BCr%20Raumpfleger%20und%20Raumpflegerinnen.md) | Verordnung über die Anstellungsbedingungen für Raumpfleger und Raumpflegerinnen |  | 1998-01-01 | 1998-01-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
