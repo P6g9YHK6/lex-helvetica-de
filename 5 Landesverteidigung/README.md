@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [50](50%20Landesverteidigung%20in%20Allgemein/) | Landesverteidigung in Allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="50%20Landesverteidigung%20in%20Allgemein/501.1%20Bundesratsbeschluss%20%C3%BCber%20die%20Leitungsorganisation%20und%20den%20Rat%20f%C3%BCr%20Gesamtverteidigung.md">501.1</a> Bundesratsbeschluss vom 25. Februar 1970 über die Leitungsorganisation und den Rat für Gesamtverteidigung</details> |
-| [51](51%20Milit%C3%A4rische%20Verteidigung/) | Militärische Verteidigung | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/">510</a> Militärische Organisation und Verwaltung (8)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/511%20Wehrpflicht/">511</a> Wehrpflicht (1)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/512%20Milit%C3%A4rische%20Ausbildung/">512</a> Militärische Ausbildung (5)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/513%20Organisation%20der%20Armee/">513</a> Organisation der Armee (5)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/514%20Milit%C3%A4rische%20Ausr%C3%BCstung/">514</a> Militärische Ausrüstung (3)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/518%20Schutz%20der%20Kriegsopfer/">518</a> Schutz der Kriegsopfer (2)</details> |
+| [51](51%20Milit%C3%A4rische%20Verteidigung/) | Militärische Verteidigung | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/510%20Milit%C3%A4rische%20Organisation%20und%20Verwaltung/">510</a> Militärische Organisation und Verwaltung (8)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/511%20Wehrpflicht/">511</a> Wehrpflicht (1)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/512%20Milit%C3%A4rische%20Ausbildung/">512</a> Militärische Ausbildung (5)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/513%20Organisation%20der%20Armee/">513</a> Organisation der Armee (5)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/514%20Milit%C3%A4rische%20Ausr%C3%BCstung/">514</a> Militärische Ausrüstung (4)<br>📂 <a href="51%20Milit%C3%A4rische%20Verteidigung/518%20Schutz%20der%20Kriegsopfer/">518</a> Schutz der Kriegsopfer (2)</details> |
 | [52](52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/) | Bevölkerungs- und Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/520.13%20Verordnung%20%C3%BCber%20die%20Personalreserve%20im%20Zivilschutz.md">520.13</a> Verordnung vom 29. November 1996 über die Personalreserve im Zivilschutz</details> |
 | [53](53%20Wirtschaftliche%20Landesversorgung/) | Wirtschaftliche Landesversorgung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="53%20Wirtschaftliche%20Landesversorgung/531.2%20Vorratshaltung/">531.2</a> Vorratshaltung (1)</details> |
