@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [702.311](702.311%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Schaffung%20eines%20Pflanzenschutzgebietes%20am%20%C3%9Cetliberg.md) | Beschluss des Regierungsrates über die Schaffung eines Pflanzenschutzgebietes am Üetliberg |  | 1959-04-16 | 1959-04-16 |
 | [702.315](702.315%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20das%20Naturschutzreservat%20Dietikon.md) | Beschluss des Regierungsrates über das Naturschutzreservat Dietikon |  | 1958-09-25 | 1958-09-25 |
