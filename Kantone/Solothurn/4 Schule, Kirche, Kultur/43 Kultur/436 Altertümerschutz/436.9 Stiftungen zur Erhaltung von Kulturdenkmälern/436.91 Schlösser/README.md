@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [436.914.1](436.914.1%20Stiftung%20Schloss%20Waldegg.md) | Stiftung Schloss Waldegg |  | 1963-12-11 | 1963-12-11 |
 | [436.914.2](436.914.2%20Schenkungs-%20und%20Kaufvertrag.md) | Schenkungs- und Kaufvertrag |  | 1963-05-29 | 1963-05-29 |
 | [436.915](436.915%20Stiftung%20Schloss%20Neu-Bechburg.md) | Stiftung Schloss Neu-Bechburg |  | 1977-05-02 | 1977-05-02 |
+| [436.916](436.916%20Stiftung%20Schloss%20Wartenfels.md) | Stiftung Schloss Wartenfels |  | 1983-04-06 | 1983-04-06 |
