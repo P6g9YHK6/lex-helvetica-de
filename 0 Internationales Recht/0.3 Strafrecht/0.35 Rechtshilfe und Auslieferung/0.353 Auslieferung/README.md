@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [0.353.963.0](0.353.963.0%20Briefwechsel-25.%20Februar%201977%20betreffend%20die%20Anwendung%20mit%20Papua-Neuguinea%E2%80%A6%20%281977%29.md) | Briefwechsel vom 22. September 1976/25. Februar 1977 betreffend die Anwendung zwischen der Schweiz und Papua-Neuguinea des Auslieferungsvertrags zwischen der Schweiz und dem Vereinigten Königreich Grossbritannien vom 26. November 1880, ergänzt durch die Zusatzabkommen vom 29. Juni 1904 und 19. Dezember 1934 |  | 1975-09-16 | 1975-09-16 ([AS 1977 749](https://fedlex.data.admin.ch/eli/oc/1977/749_749_749)) |
 | [0.353.963.2](0.353.963.2%20Auslieferungsvertrag%20mit%20der%20Republik%20Paraguay%20%281906%29.md) | Auslieferungsvertrag vom 30. Juni 1906 zwischen der Schweiz und der Republik Paraguay |  | 1907-10-26 | 1907-10-26 ([AS 23 751](https://fedlex.data.admin.ch/eli/oc/23/751_676_718)) |
 | [0.353.966.7](0.353.966.7%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20der%20Republik%20Rwanda%20des%20schweizerisch-belgischen%E2%80%A6%20%281971%29.md) | Notenaustausch vom 22. und 30. Juni 1971 betreffend die Anwendung zwischen der Schweiz und der Republik Rwanda des schweizerisch-belgischen Vertrages vom 13. Mai 1874 über die gegenseitige Auslieferung von Verbrechern, geändert durch die Übereinkunft vom 11. September 1882 |  | 1971-06-30 | 1971-06-30 ([AS 1971 1813](https://fedlex.data.admin.ch/eli/oc/1971/1813_1818_1818)) |
+| [0.353.968.3](0.353.968.3%20Note%20der%20Seychellen%20%C3%BCber%20die%20Anwendbarkeit%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281993%29.md) | Note der Seychellen vom 20. April 1993 über die Anwendbarkeit des schweizerisch-britischen  Auslieferungsvertrages von 1880 und des Zusatzabkommens von 1934 zwischen der Schweiz und den Seychellen |  | 1993-04-20 | 1993-04-20 ([AS 1993 1884](https://fedlex.data.admin.ch/eli/oc/1993/1884_1884_1884)) |
 | [0.353.973.2](0.353.973.2%20Notenwechsel%20%C3%BCber%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Auslieferungsvertrages%E2%80%A6%20%281967%29.md) | Notenwechsel vom 25. August/28. September 1967 über die Weitergeltung des schweizerisch-britischen Auslieferungsvertrages vom 26. November 1880 zwischen der Schweiz und Tansania |  | 1963-12-09 | 1963-12-09 ([AS 1968 163](https://fedlex.data.admin.ch/eli/oc/1968/163_169_171)) |
 | [0.353.977.6](0.353.977.6%20Auslieferungsvertrag%20mit%20der%20Republik%20Uruguay%20%281923%29.md) | Auslieferungsvertrag vom 27. Februar 1923 zwischen der Schweiz und der Republik Uruguay |  | 1927-07-15 | 1927-07-15 ([AS 43 127](https://fedlex.data.admin.ch/eli/oc/43/127_135_132)) |
 | [0.353.981.8](0.353.981.8%20Auslieferungsvertrag%20mit%20Serbien%20%28mit%20schweizerischer%20Note%29.md) | Auslieferungsvertrag vom 28. November 1887 zwischen der Schweiz und Serbien (mit schweizerischer Note) |  | 1888-07-05 | 1888-07-05 ([AS 10 677](https://fedlex.data.admin.ch/eli/oc/10/677_619_677)) |
