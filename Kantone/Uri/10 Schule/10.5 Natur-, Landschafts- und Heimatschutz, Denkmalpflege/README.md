@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [10.5101](10.5101%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md) | Gesetz über den Natur- und Heimatschutz |  | 1995-06-01 | 1995-06-01 |
 | [10.5111](10.5111%20Reglement%20%C3%BCber%20den%20Schutz%20der%20Region%20Maderanertal%20und%20Fellital.md) | Reglement über den Schutz der Region Maderanertal und Fellital |  | 1986-05-01 | 1986-05-01 |
 | [10.5112](10.5112%20Reglement%20%C3%BCber%20den%20Schutz%20von%20Hoch-%20und%20Flachmooren%20und%20von%20Quellen%20auf%20dem%20Urnerboden.md) | Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden |  | 1988-06-01 | 1988-06-01 |
 | [10.5120](10.5120%20Reservat%20f%C3%BCr%20alpine%20Flora%20im%20Gebiet%20Waldnacht-Surenen.md) | Reservat für alpine Flora im Gebiet Waldnacht-Surenen |  | 1968-05-30 | 1968-05-30 |
