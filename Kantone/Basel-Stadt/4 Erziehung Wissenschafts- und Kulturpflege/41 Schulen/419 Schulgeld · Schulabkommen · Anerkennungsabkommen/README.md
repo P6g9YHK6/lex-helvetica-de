@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [419.900](419.900%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Basel-Stadt%20betreffend%20Beitritt%20zur%20interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Basel-Stadt betreffend Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
+| [419.901](419.901%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Ausbildungsabschl%C3%BCsse%20im%20Gesundheitswesen%E2%80%A6.md) | Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland (AVO Inland | 1999-07-01 | 1999-07-01 |
 | [419.903](419.903%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Verordnung der SDK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
 | [419.904](419.904%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
 | [419.910](419.910%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 1995-08-01 |
