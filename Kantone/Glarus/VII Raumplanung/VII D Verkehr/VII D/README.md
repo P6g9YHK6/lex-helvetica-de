@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VII D/1](1%20Strassenverkehr/) | Strassenverkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Strassenverkehr/VII%20D/">VII D</a>  (6)</details> |
+| [VII D/1](1%20Strassenverkehr/) | Strassenverkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Strassenverkehr/VII%20D/">VII D</a>  (7)</details> |
 | [VII D/2](2%20Eisenbahnen/) | Eisenbahnen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="2%20Eisenbahnen/VII%20D-2-1%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20betreffend%20die%20Handhabung%20der%20Bahnpolizei.md">VII D/2/1</a> Kantonale Vollziehungsverordnung zum Bundesgesetz betreffend die Handhabung der Bahnpolizei vom 18. Februar 1878</details> |
 | [VII D/3](3%20Luftseilbahnen/) | Luftseilbahnen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Luftseilbahnen/VII%20D-3-1%20Gesetz%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Transportanlagen.md">VII D/3/1</a> Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen<br>📄 <a href="3%20Luftseilbahnen/VII%20D-3-3%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md">VII D/3/3</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte</details> |
 | [VII D/4](4%20Schifffahrt/) | Schifffahrt | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schifffahrt/VII%20D/">VII D</a>  (6)<br>📄 <a href="4%20Schifffahrt/VII%20D-4-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kantonales%20Schifffahrtsgesetz%29.md">VII D/4/1</a> Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt</details> |
