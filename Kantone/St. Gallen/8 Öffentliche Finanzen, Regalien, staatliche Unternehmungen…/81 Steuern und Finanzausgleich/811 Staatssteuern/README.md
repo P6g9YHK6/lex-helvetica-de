@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [811.723](811.723%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1975-01-01 | 1975-01-01 |
 | [811.724](811.724%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Glarus%20und%20St.Gallen%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Glarus und St.Gallen über die Steuerbefreiung juristischer Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken |  | 1975-01-01 | 1975-01-01 |
 | [811.725](811.725%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Wallis%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Wallis und St.Gallen über die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1978-01-01 | 1978-01-01 |
+| [811.726](811.726%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20St.Gallen%20%C3%BCber%20die%20Steuerbefreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Aargau und St.Gallen über die Steuerbefreiung von juristischen Personen mit öffentlichen oder ausschliesslich gemeinnützigen Zwecken und von Personalvorsorgeeinrichtungen |  | 1981-01-01 | 1981-01-01 |
