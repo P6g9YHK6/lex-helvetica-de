@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV G/4](IV%20G-4%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Torfstichseen%20und%20ihrer%20Umgebung%20--%20IV%20G-5-1.md) | Beschluss über den Schutz der Torfstichseen und ihrer Umgebung --> IV G/5/1 |  | 1989-03-28 | 1989-03-28 |
+| [IV G/5](IV%20G-5%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Seeuferlandschaft%20%C2%ABH%C3%BCttenb%C3%B6schen%C2%BB%20und%20%C2%ABSeeflechsen%C2%BB%2C%20Gemeinde%20Mollis%E2%80%A6.md) | Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis --> IV G/5/2 |  | 1989-03-28 | 1989-03-28 |
+| [IV G/6](IV%20G-6%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Feucht-%20und%20Trockenbiotops%20%C2%ABFeldbach%C2%BB%20Mollis%20--%20IV%20G-5-3.md) | Beschluss über den Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis --> IV G/5/3 |  | 1989-03-28 | 1989-03-28 |
+| [IV G/8](IV%20G-8%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Aeschensees%20in%20Elm%20--%20IV%20G-5-6.md) | Beschluss über den Schutz des Aeschensees in Elm --> IV G/5/6 |  | 1989-03-28 | 1989-03-28 |
 | [IV G/9](IV%20G-9%20Bestimmungen%20%C3%BCber%20Ausgrabungen%20und%20Funde%20--%20IV%20G-4-1.md) | Bestimmungen über Ausgrabungen und Funde --> IV G/4/1 |  | 1987-01-01 | 1987-01-01 |
