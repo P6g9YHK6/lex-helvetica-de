@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [71](71%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="71%20Enteignung/710.200%20Beschluss%20betreffend%20Vollziehung%20des%20Artikels%2015%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">710.200</a> Beschluss betreffend Vollziehung des Artikels 15 des Bundesgesetzes über die Enteignung</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20Wasserbau/">721</a> Wasserbau (1)</details> |
-| [74](74%20Verkehr/) | Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (1)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (1)</details> |
+| [74](74%20Verkehr/) | Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (1)<br>📂 <a href="74%20Verkehr/748%20Luftfahrt/">748</a> Luftfahrt (2)</details> |
