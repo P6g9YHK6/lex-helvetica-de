@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [IV B/4](IV%20B-4%20Kantonsschule/) | Kantonsschule | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-4%20Kantonsschule/IV%20B-4-3%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Schulgelder%20an%20der%20Kantonsschule.md">IV B/4/3</a> Beschluss über die Festsetzung der Schulgelder an der Kantonsschule<br>📄 <a href="IV%20B-4%20Kantonsschule/IV%20B-4-5%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20der%20Kantonsschule%20Glarus%20%28Maturit%C3%A4tsreglement%29.md">IV B/4/5</a> Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus<br>📄 <a href="IV%20B-4%20Kantonsschule/IV%20B-4-5-1%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%3B%20MAR%29.md">IV B/4/5/1</a> Reglement über die Anerkennung von gymnasialen Maturitätsausweisen</details> |
 | [IV B/5](IV%20B-5%20Berufsvorbereitung/) | Berufsvorbereitung – Berufsbildung –Weiterbildungs- und Berufsschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B-5%20Berufsvorbereitung/IV%20B-51%20Berufsbildung/">IV B/51</a> Berufsbildung (2)</details> |
 | [IV B/6](IV%20B-6%20Musikunterricht/) | Musikunterricht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-6%20Musikunterricht/IV%20B-6-1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Musikunterrichts%20schulpflichtiger%20Kinder%20%28Musikschulgesetz%2C%20MSG%29.md">IV B/6/1</a> Gesetz über die Förderung des Musikunterrichts schulpflichtiger Kinder<br>📄 <a href="IV%20B-6%20Musikunterricht/IV%20B-6-2%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20den%20Musikunterricht%20schulpflichtiger%20Kinder.md">IV B/6/2</a> Reglement über die Ausrichtung von Beiträgen an den Musikunterricht schulpflichtiger Kinder</details> |
-| [IV B/7](IV%20B-7%20Hochschule/) | Hochschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B-7%20Hochschule/IV%20B-71%20Fachhochschulen/">IV B/71</a> Fachhochschulen (1)</details> |
+| [IV B/7](IV%20B-7%20Hochschule/) | Hochschule | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20B-7%20Hochschule/IV%20B-71%20Fachhochschulen/">IV B/71</a> Fachhochschulen (1)<br>📄 <a href="IV%20B-7%20Hochschule/IV%20B-7-1%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Glarus%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md">IV B/7/1</a> Beschluss über den Beitritt des Kantons Glarus zur Interkantonalen Universitätsvereinbarung</details> |
