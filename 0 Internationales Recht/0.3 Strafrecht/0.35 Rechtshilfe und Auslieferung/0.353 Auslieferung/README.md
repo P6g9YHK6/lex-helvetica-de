@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.353.1](0.353.1%20Europ%C3%A4isches%20Auslieferungs%C3%BCbereinkommen%20%281957%29.md) | Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957 |  | 1967-03-20 | 2004-06-16 ([AS 2004 3949](https://fedlex.data.admin.ch/eli/oc/2004/563)) |
 | [0.353.21](0.353.21%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20terroristischer%20Bombenanschl%C3%A4ge%20%281997%29.md) | Internationales Übereinkommen vom 15. Dezember 1997 zur Bekämpfung terroristischer Bombenanschläge |  | 2003-10-23 | 2003-10-23 ([AS 2004 2521](https://fedlex.data.admin.ch/eli/oc/2004/302)) |
 | [0.353.22](0.353.22%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20der%20Finanzierung%20des%20Terrorismus%20%281999%29.md) | Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage) |  | 2003-10-23 | 2003-10-23 ([AS 2004 2535](https://fedlex.data.admin.ch/eli/oc/2004/303)) |
 | [0.353.3](0.353.3%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20des%20Terrorismus%20%281977%29.md) | Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus |  | 1983-08-20 | 1983-08-20 ([AS 1983 1041](https://fedlex.data.admin.ch/eli/oc/1983/1041_1041_1041)) |
