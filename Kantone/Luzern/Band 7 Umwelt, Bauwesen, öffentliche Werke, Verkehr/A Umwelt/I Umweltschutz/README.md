@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [269](269%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Oberrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und -richter |  | 1997-01-01 | 1997-01-01 |
+| [270](270%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Escholzmatt%20und%20Marbach%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und Marbach zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
 | [272](272%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-01-09 | 1979-01-09 |
 | [273](273%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1979-01-09 | 1979-01-09 |
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
@@ -18,5 +19,8 @@
 | [904](904%20Dekret%20betreffend%20die%20Ausf%C3%BChrung%20des%202.%20Teils%20des%20Bundesgesetzes%20%C3%BCber%20die%20Entschuldung%E2%80%A6.md) | Dekret betreffend die Ausführung des 2. Teils des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen vom 12. Dezember 1940 und der dazu gehörigen Verordnung des Bundesrates vom 16. November 1945 |  | 1948-01-01 | 1948-01-01 |
 | [260d](260d%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1995-01-10 | 1995-01-10 |
 | [263a](263a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht.md) | Geschäftsordnung für die Schlichtungsbehörde für Miete und Pacht |  | 1997-07-01 | 1997-07-01 |
+| [268d](268d%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Willisau.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Willisau |  | 2000-07-01 | 2000-07-01 |
+| [268e](268e%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Entlebuch.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch |  | 2000-07-01 | 2000-07-01 |
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |
+| [270a](270a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Pfaffnau und Roggliswil zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
