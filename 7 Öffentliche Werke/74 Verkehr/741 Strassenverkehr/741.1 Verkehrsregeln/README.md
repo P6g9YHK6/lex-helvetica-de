@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.11](741.11%20Verkehrsregelnverordnung%20%28VRV%29.md) | Verkehrsregelnverordnung vom 13. November 1962 (VRV) | VRV | 1963-01-01 | 2002-08-01 ([AS 2002 1931](https://fedlex.data.admin.ch/eli/oc/2002/288)) |
+| [741.11](741.11%20Verkehrsregelnverordnung%20%28VRV%29.md) | Verkehrsregelnverordnung vom 13. November 1962 (VRV) | VRV | 1963-01-01 | 2002-12-01 ([AS 2002 3565](https://fedlex.data.admin.ch/eli/oc/2002/534)) |
