@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,5 @@
 | [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (3)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (1)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/) | Öffentliche Werke, Energie, Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/71%20Enteignung/">71</a> Enteignung (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/74%20Verkehr/">74</a> Verkehr (1)</details> |
+| [8](8%20Gesundheit%2C%20Soziale%20Sicherheit/) | Gesundheit, Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)</details> |
