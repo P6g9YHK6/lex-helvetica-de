@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [3](3%20Rechtspflege/) | Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Rechtspflege/32%20Zivilrechtspflege/">32</a> Zivilrechtspflege (1)</details> |
 | [7](7%20Finanzwesen%2C%20Regalien/) | Finanzwesen, Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Finanzwesen%2C%20Regalien/76%20Fischereiregal/">76</a> Fischereiregal (1)</details> |
 | [8](8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/) | Planung, Bau, Wasserwirtschaft, Gewässerschutz, Umweltschutz, Gebäude- und Elementarschadenversicherung, Schätzungen, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Planung%2C%20Bau%2C%20Wasserwirtschaft%2C%20Gew%C3%A4sserschutz%E2%80%A6/80%20Planung%2C%20Bau/">80</a> Planung, Bau (1)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wirtschaftsf%C3%B6rderung%2C%20Handel%2C%20Industrie%2C%20Gewerbe/">93</a> Wirtschaftsförderung, Handel, Industrie, Gewerbe (1)</details> |
