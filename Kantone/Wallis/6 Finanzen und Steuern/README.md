@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [62](62%20Kantonalbank/) | Kantonalbank | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="62%20Kantonalbank/620.3%20Interkantonales%20Konkordat%20%C3%BCber%20Massnahmen%20zu%20Bek%C3%A4mpfung%20von%20Missbr%C3%A4uchen%20im%20Zinswesen.md">620.3</a> Interkantonales Konkordat über Massnahmen zu Bekämpfung von Missbräuchen im Zinswesen</details> |
 | [67](67%20Steuerabkommen/) | Steuerabkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="67%20Steuerabkommen/671.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">671.1</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen [1]</details> |
+| [69](69%20Salz/) | Salz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Salz/691.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz%20%5B1%5D.md">691.1</a> Interkantonale Vereinbarung über den Salzverkauf in der Schweiz [1]</details> |
