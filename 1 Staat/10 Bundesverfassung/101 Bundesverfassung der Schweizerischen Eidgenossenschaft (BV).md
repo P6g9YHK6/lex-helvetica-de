@@ -3,8 +3,8 @@ sr: "101"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 short: "BV"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20260308/de"
-version_date: "2026-03-08"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/404/20290101/de"
+version_date: "2029-01-01"
 type: "Bundesbeschluss der dem obligatorschen Referendum untersteht"
 adopted: "1999-04-18"
 in_force_since: "2000-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Bundesverfassung der Schweizerischen Eidgenossenschaft
 
-vom 18. April 1999 (Stand am 8. März 2026)
+vom 18. April 1999 (Stand am 1. Januar 2029)
 
 **Präambel**
 
@@ -1544,7 +1544,11 @@ Die Gesetzgebung über das Messwesen ist Sache des Bundes.
 
 <sup>2</sup> Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit zu beachten.
 
+<sup>2bis</sup> Die Kantone können bei Liegenschaftssteuern auf überwiegend selbstgenutzten Zweitliegenschaften in den Schranken der Bundesgesetzgebung von den Grundsätzen nach Absatz 2 abweichen, sofern der Mietwert von selbstgenutzten Zweitliegenschaften vom Bund und von den Kantonen nicht besteuert wird.[^art_127-1]
+
 <sup>3</sup> Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.
+
+[^art_127-1]: Angenommen in der [Volksabstimmung vom 28. Sept. 2025](http://www.bk.admin.ch/ch/d/pore/va/20250928/index.html), in Kraft seit 1. Jan. 2029 (BB vom 20. Dez. 2024, BRB vom 1. und 30. April 2026 – [AS **2026** 212](https://fedlex.data.admin.ch/eli/oc/2026/212); [BBl **2024** 1773](https://fedlex.data.admin.ch/eli/fga/2024/1773), [2101](https://fedlex.data.admin.ch/eli/fga/2024/2101); [**2025** 17](https://fedlex.data.admin.ch/eli/fga/2025/17); [**2026** 1165](https://fedlex.data.admin.ch/eli/fga/2026/1165)).
 
 #### Art. 128 Direkte Steuern[^art_128-1]* <a id="art-128"></a>
 
@@ -3955,6 +3959,8 @@ Land
 
 **Lieferung** von Energie 91
 
+**Liegenschaftssteuern** 127
+
 **Lohn** 8
 
 **Lotteriegewinne** 132
@@ -5177,5 +5183,7 @@ Zuständigkeiten
 **Zweck** 2
 
 **Zweikammersystem** 148
+
+**Zweitliegenschaften** 127
 
 **Zweitwohnungen** 75*b*, 197 Ziff. 9
