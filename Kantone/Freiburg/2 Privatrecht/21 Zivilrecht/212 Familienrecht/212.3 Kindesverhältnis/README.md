@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [212.3.85](212.3.85%20Verordnung%20%C3%BCber%20die%20Pflegekinderaufsicht.md) | Verordnung über die Pflegekinderaufsicht |  | 1989-09-01 | 1989-09-01 |
+| [212.3.85](212.3.85%20Verordnung%20%C3%BCber%20die%20Pflegekinderaufsicht.md) | Verordnung über die Pflegekinderaufsicht |  | 1989-09-01 | 1992-01-01 |
