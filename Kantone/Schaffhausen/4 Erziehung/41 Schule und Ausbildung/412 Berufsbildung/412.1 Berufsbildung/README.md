@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [412.110](412.110%20Beschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Tr%C3%A4gerschaft%20der%20Gewerblich-Industriellen%20Berufsschule%E2%80%A6.md) | Beschluss betreffend die Übernahme der Trägerschaft der Gewerblich-Industriellen Berufsschule Schaffhausen (GIBS) durch den Kanton Schaffhausen |  | 1985-01-01 | 1985-01-01 |
 | [412.120](412.120%20Beschluss%20betreffend%20die%20Eingliederung%20der%20Berufsschule%20%2BGF%2B%20in%20die%20Gewerblich-Industrielle%E2%80%A6.md) | Beschluss betreffend die Eingliederung der Berufsschule +GF+ in die Gewerblich-Industrielle Berufsschule Schaffhausen |  | 1988-01-01 | 1988-01-01 |
+| [412.160](412.160%20Konkordat%20betreffend%20die%20Schweizerische%20Ingenieurschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1993-03-16 | 1993-03-16 |
 | [412.170](412.170%20Konkordat%20betreffend%20Technikum%20f%C3%BCr%20Obst-%2C%20Wein-%20und%20Gartenbau%20in%20W%C3%A4denswil%20%28Ausbildungszentrum%E2%80%A6.md) | Konkordat betreffend Technikum für Obst-, Wein- und Gartenbau in Wädenswil (Ausbildungszentrum mit Stufen Technikum, Fachschule und Berufsschule) |  | 1976-08-10 | 1976-08-10 |
 | [412.190](412.190%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md) | Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld (IFM) |  | 1991-11-13 | 1991-11-13 |
