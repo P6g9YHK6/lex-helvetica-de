@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -34,4 +34,5 @@
 | [0.192.122.632.31](0.192.122.632.31%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20%C3%BCber%20das%20steuerliche%20Statut%E2%80%A6%20%281961%29.md) | Briefwechsel vom 10. August 1961 zwischen der Schweiz und der Europäischen Freihandelsassoziation über das steuerliche Statut schweizerischer Beamter im Dienste dieser Assoziation |  | 1961-08-10 | 1961-08-10 ([AS 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
 | [0.192.122.935](0.192.122.935%20Briefwechsel%20betreffend%20das%20rechtliche%20Statut%20in%20der%20Schweiz%20des%20Zwischenstaatlichen%20Komitees%E2%80%A6%20%281954%29.md) | Briefwechsel vom 7. April/3. Mai 1954 betreffend das rechtliche Statut in der Schweiz des Zwischenstaatlichen Komitees für Europäische Auswanderung |  | 1954-05-03 | 1954-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.971](0.192.122.971%20Abkommen%20%C3%BCber%20die%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%28mit%20Grundgesetz%20und%20Statuten%20der%20Bank%29.md) | Abkommen vom 20. Januar 1930 über die Bank für Internationalen Zahlungsausgleich (mit Grundgesetz und Statuten der Bank) |  | 1930-02-26 | 1969-12-10 ([AS 1970 463](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
+| [0.192.122.974](0.192.122.974%20Vereinbarung%20%C3%BCber%20die%20rechtliche%20Stellung%20der%20Europ%C3%A4ischen%20Investitionsbank%20in%20der%20Schweiz%20%281972%29.md) | Vereinbarung vom 24. März 1972 über die rechtliche Stellung der Europäischen Investitionsbank in der Schweiz |  | 1971-08-01 | 1974-07-01 ([AS 1972 2764](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
 | [0.192.122.975](0.192.122.975%20Briefwechsel%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Politischen%20Departement%20und%20der%20Asiatischen%E2%80%A6%20%281971%29.md) | Briefwechsel vom 23. Juli/11. August 1971 zwischen dem Eidgenössischen Politischen Departement und der Asiatischen Entwicklungsbank über das Büro der Bank in Zürich und die darin tätigen Mitarbeiter der Bank |  | 1971-08-11 | 1971-08-11 ([AS 1971 1360](https://fedlex.data.admin.ch/eli/oc/1971/1360_1355_1355)) |
