@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.822.713.6](0.822.713.6%20%C3%9Cbereinkommen%20Nr.%2026%20%C3%BCber%20die%20Einrichtung%20von%20Verfahren%20zur%20Festsetzung%20von%20Mindestl%C3%B6hnen%20%281928%29.md) | Übereinkommen Nr. 26 vom 16. Juni 1928 über die Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen |  | 1948-05-08 | 2002-01-14 ([AS 2002 475](https://fedlex.data.admin.ch/eli/oc/2002/113)) |
 | [0.822.719.9](0.822.719.9%20%C3%9Cbereinkommen%20Nr.%2098%20%C3%BCber%20die%20Anwendung%20der%20Grunds%C3%A4tze%20des%20Vereinigungsrechtes%20und%20des%20Rechtes%E2%80%A6%20%281949%29.md) | Übereinkommen Nr. 98 vom 1. Juli 1949 über die Anwendung der Grundsätze des Vereinigungsrechtes und des Rechtes zu Kollektivverhandlungen |  | 2000-08-17 | 2000-08-17 ([AS 2001 1360](https://fedlex.data.admin.ch/eli/oc/2001/188)) |
+| [0.822.721.6](0.822.721.6%20%C3%9Cbereinkommen%20Nr.%20116%20%C3%BCber%20die%20teilweise%20Ab%C3%A4nderungen%20der%20von%20der%20Allgemeinen%20Konferenz%E2%80%A6%20%281961%29.md) | Übereinkommen Nr. 116 vom 26. Juni 1961 über die teilweise Abänderungen der von der Allgemeinen Konferenz der Internationalen Arbeitsorganisation auf ihren ersten zweiunddreissig Tagungen angenommenen Übereinkommen zur Vereinheitlichung der Bestimmungen betreffend die Ausarbeitung von Berichten über die Durchführung des Übereinkommens durch den Verwaltungsrat des Internationalen Arbeitsamtes |  | 1962-11-05 | 2002-01-25 ([AS 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.723.8](0.822.723.8%20%C3%9Cbereinkommen%20Nr.%20138%20%C3%BCber%20das%20Mindestalter%20f%C3%BCr%20die%20Zulassung%20zur%20Besch%C3%A4ftigung%20%281973%29.md) | Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung |  | 2000-08-17 | 2000-08-17 ([AS 2001 1427](https://fedlex.data.admin.ch/eli/oc/2001/204)) |
 | [0.822.724.4](0.822.724.4%20%C3%9Cbereinkommen%20Nr.%20144%20%C3%BCber%20dreigliedrige%20Beratungen%20zur%20F%C3%B6rderung%20der%20Durchf%C3%BChrung%E2%80%A6%20%281976%29.md) | Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen |  | 2001-06-28 | 2001-06-28 ([AS 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
 | [0.822.725.22](0.822.725.22%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Arbeit%20des%20im%20internationalen%20Strassenverkehr%20besch%C3%A4ftigten%E2%80%A6%20%28AETR%29.md) | Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang) | AETR | 2000-10-04 | 2000-10-04 ([AS 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
