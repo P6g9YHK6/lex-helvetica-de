@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
+![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
 
 ## Erlasse
 
@@ -81,6 +81,7 @@
 | [0.946.296.321](0.946.296.321%20Handelsabkommen%20mit%20der%20Republik%20Paraguay%20%281969%29.md) | Handelsabkommen vom 2. April 1969 zwischen der Schweizerischen Eidgenossenschaft und der Republik Paraguay |  | 1969-12-12 | 1969-12-12 ([AS 1970 38](https://fedlex.data.admin.ch/eli/oc/1970/38_40_41)) |
 | [0.946.296.411](0.946.296.411%20Handelsabkommen%20mit%20der%20Republik%20Peru%20%281953%29.md) | Handelsabkommen vom 20. Juli 1953 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 1954-10-21 | 1954-10-21 ([AS 1955 279](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.296.631](0.946.296.631%20Abkommen%20%C3%BCber%20den%20Wirtschaftsverkehr%20mit%20der%20Sozialistischen%20Republik%E2%80%A6%20%28mit%20Prot.%20und%20Briefwechsel%29.md) | Abkommen vom 13. Dezember 1972 über den Wirtschaftsverkehr zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Rumänien (mit Prot. und Briefwechsel) |  | 1973-04-15 | 1973-04-15 ([AS 1973 605](https://fedlex.data.admin.ch/eli/oc/1973/605_605_605)) |
+| [0.946.296.651](0.946.296.651%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20der%20Russischen%20F%C3%B6deration%20%281994%29.md) | Abkommen vom 12. Mai 1994 über Handel und wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Russischen Föderation (mit Anhang und Protokoll) |  | 1995-07-01 | 1995-07-01 ([AS 1995 3973](https://fedlex.data.admin.ch/eli/oc/1995/3973_3973_3973)) |
 | [0.946.296.811](0.946.296.811%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 16. August 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Senegal |  | 1964-08-13 | 1964-08-13 ([AS 1964 713](https://fedlex.data.admin.ch/eli/oc/1964/713_717_725)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
