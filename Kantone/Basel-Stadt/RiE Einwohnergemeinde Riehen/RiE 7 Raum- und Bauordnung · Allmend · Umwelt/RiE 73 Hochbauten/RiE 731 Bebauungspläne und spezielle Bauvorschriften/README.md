@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [RiE 731.150.126](RiE%20731.150.126%20Bebauungsplan%20126%20-%20R%C3%B6merfeldstrasse-Sch%C3%A4ferstrasse-Kohlistieg-Bluttrainweg%20%28BP%20126%29.md) | Bebauungsplan 126: Römerfeldstrasse / Schäferstrasse / Kohlistieg / Bluttrainweg | BP 126 | 1987-05-07 | 1987-05-07 |
 | [RiE 731.150.127](RiE%20731.150.127%20Bebauungsplan%20127%20-%20Riehen%E2%80%A6%20%28BP%20127%29.md) | Bebauungsplan 127: Riehen Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg / Roggenstrasse | BP 127 | 1987-05-07 | 1987-05-07 |
 | [RiE 731.150.141](RiE%20731.150.141%20Bebauungsplan%20141%20-%20Riehen%20%C3%84ussere%E2%80%A6%20%28Areal%20%C2%ABIm%20Gl%C3%B6gglihof%C2%BB%2C%20BP%20141%29.md) | Bebauungsplan 141: Riehen Äussere Baselstrasse / Bettingerstrasse / Burgstrasse / Rebenstrasse (Areal «Im Glögglihof») | BP 141 | 1993-03-28 | 1993-03-28 |
+| [RiE 731.150.152](RiE%20731.150.152%20Bebauungsplan%20152%20-%20Riehen%20Gehrhalde-Mohrhaldenstrasse-Sandreuterweg-Untere%20Weid-Obere%20Weid%20%28BP%20152%29.md) | Bebauungsplan 152: Riehen Gehrhalde / Mohrhaldenstrasse / Sandreuterweg / Untere Weid / Obere Weid | BP 152 | 1997-04-27 | 1997-04-27 |
