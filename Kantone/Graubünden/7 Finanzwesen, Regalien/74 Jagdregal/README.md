@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2004-09-01 |
 | [740.040](740.040%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20in%20der%20Landwirtschaft%20%28VWL%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft | VWL | 1999-04-01 | 1999-04-01 |
 | [740.050](740.050%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20im%20Wald%20%28VWW%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald | VWW | 1999-04-01 | 1999-04-01 |
+| [740.100](740.100%20Verordnung%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20f%C3%BCr%20J%C3%A4ger%20%28KJPV%29.md) | Verordnung über die Eignungsprüfung für Jäger | KJPV | 2005-02-01 | 2005-02-01 |
 | [740.300](740.300%20Hegereglement%20%28KHV%29.md) | Hegereglement | KHV | 1998-10-27 | 1998-10-27 |
 | [740.330](740.330%20Kantonale%20Verordnung%20%C3%BCber%20die%20Regulierung%20der%20Steinwildbest%C3%A4nde%20%28KVRS%29.md) | Kantonale Verordnung über die Regulierung der Steinwildbestände | KVRS | 2005-01-01 | 2005-01-01 |
 | [740.350](740.350%20Kantonale%20Jagdhundeverordnung%20%28JHV%29.md) | Kantonale Jagdhundeverordnung | JHV | 2004-02-15 | 2004-02-15 |
