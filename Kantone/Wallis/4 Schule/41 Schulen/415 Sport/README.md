@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.1](415.1%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Kantonsbeitr%C3%A4gen%20an%20den%20Bau%20und%20die%20Erweiterung%20von%20Turn%E2%80%A6.md) | Gesetz über die Gewährung von Kantonsbeiträgen an den Bau und die Erweiterung von Turn- und Sportplätzen |  | 1996-05-01 | 1996-05-01 |
 | [415.100](415.100%20Vollziehungsreglement%20betreffend%20das%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Kantonsbeitr%C3%A4gen%20an%20den%20Bau%E2%80%A6.md) | Vollziehungsreglement betreffend das Gesetz über die Gewährung von Kantonsbeiträgen an den Bau und die Erweiterung von Turn und Sportstätten |  | 1975-05-16 | 1975-05-16 |
