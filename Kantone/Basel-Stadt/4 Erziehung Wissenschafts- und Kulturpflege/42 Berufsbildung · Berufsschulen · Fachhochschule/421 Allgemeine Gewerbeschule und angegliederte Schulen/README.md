@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [421.710](421.710%20Reglement%20%C3%BCber%20Pr%C3%BCfungen%2C%20Promotionen%20und%20Diplomarbeiten%20an%20der%20Technikerschule%20Grafische%E2%80%A6%20%28TSGB%29.md) | Reglement über Prüfungen, Promotionen und Diplomarbeiten an der Technikerschule Grafische Branche Basel (TSGB) |  | 2000-07-01 | 2000-07-01 |
 | [421.720](421.720%20Ordnung%20betreffend%20Technikerschule%20%28TS%29%20Maschinenbau.md) | Ordnung betreffend Technikerschule (TS) Maschinenbau |  | 1988-05-08 | 1988-05-08 |
 | [421.750](421.750%20Ordnung%20betreffend%20Technikerschule%20Elektronik.md) | Ordnung betreffend Technikerschule Elektronik |  | 1998-03-12 | 1998-03-12 |
+| [421.760](421.760%20Ordnung%20f%C3%BCr%20den%20Lehrgang%20%C2%ABLink%20zum%20Beruf%C2%BB%20an%20der%20Allgemeinen%20Gewerbeschule%20Basel%20%28Ordnung%20AGS%20LzB%29.md) | Ordnung für den Lehrgang «Link zum Beruf» an der Allgemeinen Gewerbeschule Basel | Ordnung AGS LzB | 2003-08-11 | 2003-08-11 |
 | [421.770](421.770%20Verordnung%20betreffend%20den%20Ausbildungsgang%20Gestalter%20oder%20Gestalterin%20an%20der%20Schule%20f%C3%BCr%20Gestaltung.md) | Verordnung betreffend den Ausbildungsgang Gestalter oder Gestalterin an der Schule für Gestaltung |  | 2003-08-11 | 2003-08-11 |
 | [421.800](421.800%20Ordnung%20betreffend%20die%20H%C3%B6here%20Schule%20f%C3%BCr%20Gestaltung.md) | Ordnung betreffend die Höhere Schule für Gestaltung |  | 1989-04-09 | 1989-04-09 |
 | [421.810](421.810%20Reglement%20f%C3%BCr%20den%20Fachbereich%20Visuelle%20Kommunikation.md) | Reglement für den Fachbereich Visuelle Kommunikation |  | 1989-04-02 | 1989-04-02 |
