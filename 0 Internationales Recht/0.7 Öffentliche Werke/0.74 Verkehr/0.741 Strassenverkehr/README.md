@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -39,3 +39,4 @@
 | [0.741.619.636](0.741.619.636%20Vereinbarung%20mit%20der%20Regierung%20der%20Niederlande%20%C3%BCber%20den%20internationalen%20Strassenpersonenverkehr%20%281952%29.md) | Vereinbarung vom 20. Mai 1952 zwischen dem Schweizerischen Bundesrat und der Regierung der Niederlande über den internationalen Strassenpersonenverkehr |  | 1952-06-15 | 1952-06-15 ([AS 1952 583](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
 | [0.741.619.663](0.741.619.663%20Abkommen%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Rum%C3%A4nien%20%C3%BCber%20die%20internationalen%E2%80%A6%20%281977%29.md) | Abkommen vom 2. September 1977 zwischen dem Schweizerischen Bundesrat und der Regierung der Sozialistischen Republik Rumänien über die internationalen Beförderungen auf der Strasse |  | 1978-03-30 | 1978-03-30 ([AS 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
 | [0.741.619.714](0.741.619.714%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281973%29.md) | Abkommen vom 12. Dezember 1973 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die internationalen Beförderungen auf der Strasse |  | 1974-04-22 | 1974-04-22 ([AS 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
+| [0.741.619.758](0.741.619.758%20Abkommen%20mit%20der%20Regierung%20der%20Tunesischen%20Republik%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281981%29.md) | Abkommen vom 12. Januar 1981 zwischen dem Schweizerischen Bundesrat und der Regierung der Tunesischen Republik über die internationalen Beförderungen auf der Strasse |  | 1981-09-11 | 1981-09-11 ([AS 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
