@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 1997-07-01 |
 | [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 1996-07-12 |
