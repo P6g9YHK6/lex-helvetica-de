@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -35,6 +35,7 @@
 | [439.24](439.24%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
 | [439.25](439.25%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
+| [439.29](439.29%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20BEJUNE-Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der BEJUNE-Vereinbarung über die Mobilität der Schülerinnen und Schüler von allgemein bildenden Schulen der Sekundarstufe II in den Kantonen Bern, Jura und Neuenburg |  | 2001-08-01 | 2001-08-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
 | [439.20-1](439.20-1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-01-01 | 1998-01-01 |
