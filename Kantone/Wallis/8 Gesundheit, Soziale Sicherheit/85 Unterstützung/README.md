@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [850.600](850.600%20Reglement%20betreffend%20die%20Gew%C3%A4hrung%20von%20Investitionsbeitr%C3%A4gen%20aufgrund%20des%20Gesetzes%E2%80%A6.md) | Reglement betreffend die Gewährung von Investitionsbeiträgen aufgrund des Gesetzes über die Eingliederung behinderter Menschen |  | 1994-01-19 | 1994-01-19 |
+| [850.600](850.600%20Reglement%20betreffend%20die%20Gew%C3%A4hrung%20von%20Investitionsbeitr%C3%A4gen%20aufgrund%20des%20Gesetzes%E2%80%A6.md) | Reglement betreffend die Gewährung von Investitionsbeiträgen aufgrund des Gesetzes über die Eingliederung behinderter Menschen |  | 1994-01-19 | 1994-02-11 |
 | [850.601](850.601%20Beschluss%20betreffend%20die%20Beitr%C3%A4ge%20f%C3%BCr%20die%20Beseitigung%20von%20bautechnischen%20Hindernissen%20an%20bestehenden%E2%80%A6.md) | Beschluss betreffend die Beiträge für die Beseitigung von bautechnischen Hindernissen an bestehenden Gebäuden und Anlagen |  | 1994-01-01 | 1994-01-01 |
