@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [811](811%20Medizinalberufe/) | Medizinalberufe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Medizinalberufe/811.4%20Apotheker-Krankenpflegepersonal/">811.4</a> Apotheker / Krankenpflegepersonal (1)</details> |
+| [811](811%20Medizinalberufe/) | Medizinalberufe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Medizinalberufe/811.1%20Universit%C3%A4re%20Medizinalberufe/">811.1</a> Universitäre Medizinalberufe (1)<br>📂 <a href="811%20Medizinalberufe/811.4%20Apotheker-Krankenpflegepersonal/">811.4</a> Apotheker / Krankenpflegepersonal (1)</details> |
 | [812](812%20Heilmittel/) | Heilmittel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="812%20Heilmittel/812.3%20Verf%C3%BCgung%20der%20Direktion%20des%20Gesundheitswesens%20%C3%BCber%20die%20Abgabeerschwerung%20von%20Optalidon%2C%20Tonopan%E2%80%A6.md">812.3</a> Verfügung der Direktion des Gesundheitswesens über die Abgabeerschwerung von Optalidon, Tonopan und Paracodin an Jugendliche<br>📄 <a href="812%20Heilmittel/812.5%20Vollzugsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Gifte.md">812.5</a> Vollzugsverordnung zur Bundesgesetzgebung über die Gifte</details> |
 | [813](813%20Spit%C3%A4ler/) | Spitäler | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Spit%C3%A4ler/813.1%20Kantonale%20Spit%C3%A4ler/">813.1</a> Kantonale Spitäler (1)<br>📂 <a href="813%20Spit%C3%A4ler/813.2%20Spitalplanung%20und%20-finanzierung/">813.2</a> Spitalplanung und -finanzierung (1)</details> |
 | [817](817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/) | Lebensmittel und Gebrauchsgegenstände | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/817.21%20Reglement%20f%C3%BCr%20die%20Milch-%20und%20K%C3%A4serei-Inspektoren%20des%20Kantons%20Z%C3%BCrich.md">817.21</a> Reglement für die Milch- und Käserei-Inspektoren des Kantons Zürich</details> |
