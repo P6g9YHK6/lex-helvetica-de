@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [154](154%20Verordnung%20%C3%BCber%20die%20finanzielle%20Unterst%C3%BCtzung%20von%20Gemeindeentwicklungsprojekten.md) | Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten |  | 2002-10-01 | 2002-10-01 |
 | [269](269%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Oberrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Oberrichterinnen und -richter |  | 1997-01-01 | 1997-01-01 |
 | [270](270%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Escholzmatt%20und%20Marbach%20zu%20einem%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Escholzmatt und Marbach zu einem Friedensrichterkreis |  | 2000-07-01 | 2000-07-01 |
 | [272](272%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1979-01-09 | 1979-01-09 |
