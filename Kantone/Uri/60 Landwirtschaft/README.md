@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [60.1](60.1%20Grundlagen/) | Grundlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="60.1%20Grundlagen/60.1131%20Konkordat%20%C3%BCber%20das%20Schweizerische%20Landwirtschaftliche%20Technikum.md">60.1131</a> Konkordat über das Schweizerische Landwirtschaftliche Technikum</details> |
-| [60.2](60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/) | Tierzucht, Tierseuchen, Viehhandel | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.24%20Viehhandel/">60.24</a> Viehhandel (2)</details> |
+| [60.2](60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/) | Tierzucht, Tierseuchen, Viehhandel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.21%20Tierzucht%2C%20Tierseuchen/">60.21</a> Tierzucht, Tierseuchen (1)<br>📂 <a href="60.2%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/60.24%20Viehhandel/">60.24</a> Viehhandel (2)</details> |
