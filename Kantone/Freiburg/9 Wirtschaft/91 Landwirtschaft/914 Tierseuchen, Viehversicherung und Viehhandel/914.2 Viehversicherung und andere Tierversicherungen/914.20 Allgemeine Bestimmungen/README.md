@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [914.20.1](914.20.1%20Gesetz%20%C3%BCber%20die%20Nutztierversicherung%20%28NTVG%29.md) | Gesetz über die Nutztierversicherung | NTVG | 2004-01-01 | 2004-01-01 ([FR 2003_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2761/pdf_file)) |
 | [914.20.36](914.20.36%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20im%20Rahmen%20der%20Bek%C3%A4mpfung%20der%20Lungenerkrankungen%20der%20Schweine.md) | Verordnung über die Entschädigungen im Rahmen der Bekämpfung der Lungenerkrankungen der Schweine |  | 2003-01-01 | 2003-01-01 |
