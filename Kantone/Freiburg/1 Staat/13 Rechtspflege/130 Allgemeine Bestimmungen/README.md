@@ -1,0 +1,11 @@
+# 📂 FR 130: Allgemeine Bestimmungen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [130.5](130.5%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28AGOHG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten | AGOHG | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1992 f 421 / d 422](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10349/pdf_file)) |
