@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [332.1](332.1%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md) | Übereinkunft betreffend die Polizeitransporte |  | 1910-01-01 | 1910-01-01 |
 | [332.33](332.33%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Vollzug%E2%80%A6%20%28Strafvollzugskonkordat%29.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959 | Strafvollzugskonkordat | 1959-10-08 | 1959-10-08 |
+| [332.31-A1](332.31-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20einer%20interkantonalen%20Strafanstalt%E2%80%A6.md) | Kantonsratsbeschluss über die Errichtung und den Betrieb einer interkantonalen Strafanstalt im Bostadel |  | 1990-12-07 | 1990-12-07 |
