@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [340.910](340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md) | Konkordat über die Kosten des Strafvollzugs |  | 1948-02-11 | 1948-02-11 |
 | [340.911](340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%E2%80%A6.md) | Grossratsbeschluss über den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Kosten des Strafvollzugs |  | 1944-07-01 | 1944-07-01 |
+| [340.920](340.920%20Vereinbarung%20der%20Kantone%20ZH%2C%20GL%2C%20SH%2C%20AR%2C%20AI%2C%20SG%2C%20GR%20und%20TG%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Vereinbarung der Kantone ZH, GL, SH, AR, AI, SG, GR und TG über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht |  | 1989-01-01 | 1989-01-01 |
