@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [814.341](814.341%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Munizipalgemeinde Frauenfeld, die Ortsgemeinde Kefikon sowie die politischen Gemeinden Bertschikon, Ellikon an der Thur, Dinhard, Rickenbach und Wiesendangen |  | 1972-11-07 | 1972-11-07 |
 | [814.342](814.342%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Oberneunforn sowie die politischen Gemeinden Ossingen und Truttikon |  | 1974-08-27 | 1974-08-27 |
 | [814.343](814.343%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Kläranlage durch die Ortsgemeinde Niederneunforn sowie die politische Gemeinde Altikon |  | 1978-08-22 | 1978-08-22 |
+| [814.344](814.344%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Thurgau und Zürich über den Bau und Betrieb einer gemeinsamen Abwasserreinigungsanlage durch die Politischen Gemeinden Aadorf, Eschlikon, Bichselsee-Balterswil sowie der Gemeinde Hagenbuch |  | 1999-02-03 | 1999-02-03 |
 | [814.36](814.36%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Gruppenwasserversorgung%20BHW.md) | Interkantonale Vereinbarung über den Zweckverband Gruppenwasserversorgung BHW |  | 1993-11-30 | 1993-11-30 |
 | [814.37](814.37%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Abfallverwertung%20Bazenheid.md) | Vereinbarung über den Zweckverband Abfallverwertung Bazenheid |  | 1967-02-07 | 1986-04-01 |
