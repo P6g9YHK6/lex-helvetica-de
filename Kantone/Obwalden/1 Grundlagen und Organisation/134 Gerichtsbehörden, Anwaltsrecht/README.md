@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [134.14](134.14%20Verordnung%20%C3%BCber%20das%20Verwaltungsgerichtsverfahren%20%28VGV%29.md) | Verordnung über das Verwaltungsgerichtsverfahren | VGV | 1997-02-15 | 1997-02-15 |
 | [134.311](134.311%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Banken%20und%20Sparkassen.md) | Ausführungsbestimmungen zum Bundesgesetz über die Banken und Sparkassen |  | 2000-03-15 | 2000-03-15 |
 | [134.4](134.4%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Anwaltsberufes%20%28AnwG%29.md) | Gesetz über die Ausübung des Anwaltsberufes | AnwG | 2002-07-01 | 2002-07-01 |
+| [134.411](134.411%20Reglement%20betreffend%20die%20Anwaltspr%C3%BCfung%20und%20das%20Rechtspraktikum.md) | Reglement betreffend die Anwaltsprüfung und das Rechtspraktikum |  | 2002-08-23 | 2002-08-23 |
