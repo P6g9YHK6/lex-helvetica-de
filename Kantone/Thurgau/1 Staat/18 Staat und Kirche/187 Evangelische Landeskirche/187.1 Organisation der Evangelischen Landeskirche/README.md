@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [187.11](187.11%20Verfassung%20der%20Evangelischen%20Landeskirche%20des%20Kantons%20Thurgau.md) | Verfassung der Evangelischen Landeskirche des Kantons Thurgau |  | 2002-01-01 | 2002-01-01 |
+| [187.11](187.11%20Verfassung%20der%20Evangelischen%20Landeskirche%20des%20Kantons%20Thurgau.md) | Verfassung der Evangelischen Landeskirche des Kantons Thurgau |  | 2002-01-01 | 2004-06-01 |
 | [187.12](187.12%20Kirchenordnung%20der%20Evangelischen%20Landeskirche%20des%20Kantons%20Thurgau.md) | Kirchenordnung der Evangelischen Landeskirche des Kantons Thurgau |  | 1979-04-01 | 1979-04-01 |
 | [187.121](187.121%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20zur%20Kirchenordnung.md) | Verordnung der Evangelischen Synode des Kantons Thurgau zur Kirchenordnung vom 20. Februar 1978 |  | 2000-07-01 | 2000-07-01 |
 | [187.122](187.122%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20Kirche%2C%20Kind%20und%20Jugend.md) | Verordnung der Evangelischen Synode des Kantons Thurgau "Kirche, Kind und Jugend" |  | 2000-01-01 | 2000-01-01 |
