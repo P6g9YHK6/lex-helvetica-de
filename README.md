@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 9800+ | 1632 | 8500+ |
+| 9800+ | 1632 | 8600+ |
 
 ## Lizenz und Haftung
 
