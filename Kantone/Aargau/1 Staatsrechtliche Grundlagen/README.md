@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,6 @@
 | [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (1)<br>📂 <a href="11%20Kantonsverfassung/117%20Kantonsgebiet/">117</a> Kantonsgebiet (1)</details> |
 | [12](12%20B%C3%BCrgerrecht/) | Bürgerrecht – Aufenthalt – Niederlassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht/122%20Aufenthalt/">122</a> Aufenthalt – Niederlassung – Ausländerrecht (1)</details> |
 | [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/150%20Allgemeines/">150</a> Allgemeines – Publikationen – Archivierung – Öffentliches Beschaffungswesen (1)<br>📂 <a href="15%20Organisation%20des%20Kantons/152%20Grosser%20Rat/">152</a> Grosser Rat (2)<br>📂 <a href="15%20Organisation%20des%20Kantons/153%20Regierung%20und%20Verwaltung/">153</a> Regierung und Verwaltung (2)</details> |
-| [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (3)<br>📂 <a href="16%20Staatspersonal/163%20Pensionen/">163</a> Pensionen – Renten (3)</details> |
+| [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (3)<br>📂 <a href="16%20Staatspersonal/161%20Dienstverh%C3%A4ltnis/">161</a> Dienstverhältnis – Besoldung (1)<br>📂 <a href="16%20Staatspersonal/163%20Pensionen/">163</a> Pensionen – Renten (3)</details> |
 | [17](17%20Gemeinden/) | Gemeinden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Gemeinden/171%20Allgemeines/">171</a> Allgemeines (2)</details> |
 | [19](19%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Staat%20und%20Kirche/191%20Bistum%20Basel/">191</a> Bistum Basel (2)<br>📂 <a href="19%20Staat%20und%20Kirche/195%20Kloster%20Fahr/">195</a> Kloster Fahr (1)<br>📂 <a href="19%20Staat%20und%20Kirche/197%20Eidgen%C3%B6ssischer%20Bettag/">197</a> Eidgenössischer Bettag (1)</details> |
