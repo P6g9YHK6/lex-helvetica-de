@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,10 @@
 |---|---|---|---|---|
 | [411.0](411.0%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulgesetz%29.md) | Gesetz über Schule und Bildung | Schulgesetz | 2001-08-01 | 2001-08-01 |
 | [411.1](411.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulverordnung%29.md) | Verordnung zum Gesetz über Schule und Bildung | Schulverordnung | 2001-08-01 | 2001-08-01 |
+| [411.11](411.11%20Verordnung%20zu%20den%20Disziplinarmassnahmen%20%28Disziplinarverordnung%29.md) | Verordnung zu den Disziplinarmassnahmen | Disziplinarverordnung | 2003-08-01 | 2003-08-01 |
+| [411.12](411.12%20Verordnung%20zu%20den%20F%C3%B6rderangeboten%20in%20den%20Gemeinden.md) | Verordnung zu den Förderangeboten in den Gemeinden |  | 2003-08-01 | 2003-08-01 |
 | [411.2](411.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-12-06 | 1971-12-10 |
 | [411.5](411.5%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md) | Interkantonale Universitätsvereinbarung | IUV | 1999-01-01 | 1999-01-01 |
 | [411.5](411.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge%20%281981%29.md) | Interkantonale Vereinbarung über Hochschulbeiträge |  | 1981-06-15 | - |
 | [411.7](411.7%20Vereinbarung%20%C3%BCber%20die%20Leistung%20von%20Schulbeitr%C3%A4gen%20f%C3%BCr%20Auszubildende%E2%80%A6%20%28Regionales%20Schulabkommen%29.md) | Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II | Regionales Schulabkommen | 2001-08-01 | 2001-08-01 |
+| [411.8](411.8%20Verordnung%20%C3%BCber%20Beitragsleistungen%20des%20Kantons%20an%20den%20Besuch%20von%20Schulen%20auf%20der%20Sekundarstufe%20II%E2%80%A6.md) | Verordnung über Beitragsleistungen des Kantons an den Besuch von Schulen auf der Sekundarstufe II, mit denen keine Vereinbarungen bestehen |  | 2003-08-01 | 2003-08-01 |
