@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.011](413.011%20Standeskommissionsbeschluss%20betreffend%20Berufsbildung.md) | Standeskommissionsbeschluss betreffend Berufsbildung |  | 1999-08-01 | 1999-08-01 |
+| [413.910](413.910%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [413.911](413.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung |  | 1999-06-14 | 1999-06-14 |
