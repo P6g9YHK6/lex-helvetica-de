@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.232.141.1](0.232.141.1%20Vertrag%20%C3%BCber%20die%20internationale%20Zusammenarbeit%20auf%20dem%20Gebiet%20des%20Patentwesens%20%28PCT%29.md) | Vertrag vom 19. Juni 1970 über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (PCT) | PCT | 1978-01-24 | 2002-04-01 ([AS 2005 1507](https://fedlex.data.admin.ch/eli/oc/2005/228)) |
 | [0.232.142.21](0.232.142.21%20Ausf%C3%BChrungsordnung%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Erteilung%20europ%C3%A4ischer%20Patente%20%281973%29.md) | Ausführungsordnung vom 5. Oktober 1973 zum Übereinkommen über die Erteilung europäischer Patente |  | 1977-10-07 | 2002-01-02 ([AS 2007 3847](https://fedlex.data.admin.ch/eli/oc/2007/501)) |
 | [0.232.142.22](0.232.142.22%20Protokoll%20%C3%BCber%20die%20gerichtliche%20Zust%C3%A4ndigkeit%20und%20die%20Anerkennung%E2%80%A6%20%28Anerkennungsprotokoll%29.md) | Protokoll vom 5. Oktober 1973 über die gerichtliche Zuständigkeit und die Anerkennung von Entscheidungen über den Anspruch auf Erteilung eines europäischen Patents (Anerkennungsprotokoll) |  | 1977-10-07 | 1977-10-07 ([AS 1977 1831](https://fedlex.data.admin.ch/eli/oc/1977/1831_1831_1832)) |
 | [0.232.149.136](0.232.149.136%20%C3%9Cbereinkommen%20mit%20Deutschland%20betreffend%20den%20gegenseitigen%20Patent-%2C%20Muster-%20und%20Markenschutz%20%281892%29.md) | Übereinkommen vom 13. April 1892 zwischen der Schweiz und Deutschland betreffend den gegenseitigen Patent-, Muster- und Markenschutz |  | 1894-08-16 | 1894-08-16 ([AS 14 375](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
