@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
 
 ## Bereiche
 
@@ -13,6 +13,6 @@
 | [IV](IV%20Kirche/) | Kirche – Schule – Kultur | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20Kirche/IV%20B%20Schule/">IV B</a> Schule (4)<br>📂 <a href="IV%20Kirche/IV%20D%20Turnen%20und%20Sport/">IV D</a> Turnen und Sport (1)<br>📂 <a href="IV%20Kirche/IV%20E%20Stipendien/">IV E</a> Stipendien (4)<br>📂 <a href="IV%20Kirche/IV%20F%20Wissenschaft%20und%20Kultur/">IV F</a> Wissenschaft und Kultur (1)</details> |
 | [IX](IX%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20Volkswirtschaft/IX%20A%20Allgemeines/">IX A</a> Allgemeines (1)<br>📂 <a href="IX%20Volkswirtschaft/IX%20B%20Handel%2C%20Gewerbe%2C%20Industrie/">IX B</a> Handel, Gewerbe, Industrie (7)<br>📂 <a href="IX%20Volkswirtschaft/IX%20C%20Fremdenverkehr%20und%20Tourismus/">IX C</a> Fremdenverkehr und Tourismus (1)<br>📂 <a href="IX%20Volkswirtschaft/IX%20D%20Landwirtschaft/">IX D</a> Landwirtschaft (6)</details> |
 | [V](V%20Schutz%20und%20Abwehr/) | Schutz und Abwehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="V%20Schutz%20und%20Abwehr/V%20A%20Polizei/">V A</a> Polizei (6)<br>📂 <a href="V%20Schutz%20und%20Abwehr/V%20D%20Sachversicherungen/">V D</a> Sachversicherungen (1)</details> |
-| [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (3)<br>📂 <a href="VI%20Finanzen/VI%20D%20Steuerabkommen/">VI D</a> Steuerabkommen (4)<br>📂 <a href="VI%20Finanzen/VI%20E%20Regalien/">VI E</a> Regalien (4)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
+| [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (3)<br>📂 <a href="VI%20Finanzen/VI%20D%20Steuerabkommen/">VI D</a> Steuerabkommen (4)<br>📂 <a href="VI%20Finanzen/VI%20E%20Regalien/">VI E</a> Regalien (5)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
 | [VII](VII%20Raumplanung/) | Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20Raumplanung/VII%20A%20Raumplanung/">VII A</a> Raumplanung (1)<br>📂 <a href="VII%20Raumplanung/VII%20B%20Bauwesen/">VII B</a> Bauwesen (6)<br>📂 <a href="VII%20Raumplanung/VII%20C%20%C3%96ffentliche%20Werke/">VII C</a> Öffentliche Werke (6)<br>📂 <a href="VII%20Raumplanung/VII%20D%20Verkehr/">VII D</a> Verkehr (6)</details> |
 | [VIII](VIII%20Gesundheit/) | Gesundheit – Umweltschutz – Arbeit – Soziale Sicherheit | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20Gesundheit/VIII%20A%20Gesundheit/">VIII A</a> Gesundheit (5)<br>📂 <a href="VIII%20Gesundheit/VIII%20B%20Umweltschutz/">VIII B</a> Umweltschutz (1)<br>📂 <a href="VIII%20Gesundheit/VIII%20D%20Sozialversicherungen/">VIII D</a> Sozialversicherungen (1)<br>📂 <a href="VIII%20Gesundheit/VIII%20E%20F%C3%BCrsorge/">VIII E</a> Fürsorge (1)</details> |
