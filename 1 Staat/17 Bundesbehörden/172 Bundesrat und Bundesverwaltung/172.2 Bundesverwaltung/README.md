@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [172.21](172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/) | Bundeskanzlei und eidgenössische Departemente | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/172.213%20Eidgen%C3%B6ssisches%20Justiz-%20und%20Polizeidepartement/">172.213</a> Eidgenössisches Justiz- und Polizeidepartement (1)</details> |
+| [172.21](172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/) | Bundeskanzlei und eidgenössische Departemente | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/172.213%20Eidgen%C3%B6ssisches%20Justiz-%20und%20Polizeidepartement/">172.213</a> Eidgenössisches Justiz- und Polizeidepartement (1)<br>📂 <a href="172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/172.214%20Eidgen%C3%B6ssisches%20Departement%20f%C3%BCr%20Verteidigung%E2%80%A6/">172.214</a> Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport (1)</details> |
 | [172.22](172.22%20Bundespersonal/) | Bundespersonal | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.22%20Bundespersonal/172.221.104.0%20Verordnung%20%C3%BCber%20Personalmassnahmen%20bei%20Umstrukturierungen%20in%20der%20allgemeinen%20Bundesverwaltung.md">172.221.104.0</a> Verordnung vom 18. Oktober 1995 über Personalmassnahmen bei Umstrukturierungen in der allgemeinen Bundesverwaltung<br>📄 <a href="172.22%20Bundespersonal/172.221.104.1%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20von%20Generalsekret%C3%A4ren%20und%20Informationschefs%20der%20Departemente.md">172.221.104.1</a> Verordnung vom 30. Januar 1991 über das Dienstverhältnis von Generalsekretären und Informationschefs der Departemente</details> |

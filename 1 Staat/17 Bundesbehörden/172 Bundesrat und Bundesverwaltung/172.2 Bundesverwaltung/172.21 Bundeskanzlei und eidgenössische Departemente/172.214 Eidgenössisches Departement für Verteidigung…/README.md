@@ -1,0 +1,11 @@
+# 📂 SR 172.214: Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [172.214.3](172.214.3%20Verordnung%20%C3%BCber%20die%20Aufhebung%20der%20Zentralstelle%20f%C3%BCr%20Gesamtverteidigung.md) | Verordnung vom 25. November 1998 über die Aufhebung der Zentralstelle für Gesamtverteidigung |  | 1999-01-01 | 1999-01-01 ([AS 1999 915](https://fedlex.data.admin.ch/eli/oc/1999/136)) |
