@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
@@ -12,7 +12,7 @@
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (1)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (2)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [4](4%20Erziehung/) | Erziehung - Kultur - Natur- und Heimatschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/41%20Schule%20und%20Ausbildung/">41</a> Schule und Ausbildung (7)<br>📂 <a href="4%20Erziehung/42%20Forschung/">42</a> Forschung (1)<br>📂 <a href="4%20Erziehung/44%20Sprache/">44</a> Sprache - Kunst - Kultur (1)<br>📂 <a href="4%20Erziehung/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [5](5%20Gesamtverteidigung/) | Gesamtverteidigung - Wehrdienste | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesamtverteidigung/51%20Milit%C3%A4rische%20Verteidigung%20und%20Waffen/">51</a> Militärische Verteidigung und Waffen (1)</details> |
-| [6](6%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/63%20Zollwesen/">63</a> Zollwesen (1)<br>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (2)</details> |
+| [6](6%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/63%20Zollwesen/">63</a> Zollwesen (1)<br>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen%20und%20Doppelbesteuerung/">67</a> Ausschluss von Steuerabkommen und Doppelbesteuerung (2)<br>📂 <a href="6%20Finanzen/68%20Regalrechte/">68</a> Regalrechte (1)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Werke/">72</a> Werke (4)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/73%20Energie/">73</a> Energie (3)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (3)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)<br>📂 <a href="8%20Gesundheit/84%20Wohnverh%C3%A4ltnisse/">84</a> Wohnverhältnisse (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (3)<br>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Gewerbe/">93</a> Industrie und Gewerbe (1)<br>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
