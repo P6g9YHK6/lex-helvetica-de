@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [144.28](144.28%20Verordnung%20%C3%BCber%20das%20Parkieren%20auf%20Staatsareal.md) | Verordnung über das Parkieren auf Staatsareal |  | 1996-08-01 | 1996-08-01 |
 | [144.33](144.33%20Verordnung%20%C3%BCber%20die%20Kommission%20zur%20Beurteilung%20von%20Risikoermittlungen.md) | Verordnung über die Kommission zur Beurteilung von Risikoermittlungen |  | 1990-08-01 | 1990-08-01 |
 | [144.6](144.6%20Vereinbarung%20%C3%BCber%20das%20Lufthygieneamt%20beider%20Basel.md) | Vereinbarung über das Lufthygieneamt beider Basel |  | 1985-10-01 | 1985-10-01 |
+| [144.611](144.611%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Lufthygieneamtes%20beider%20Basel.md) | Verordnung über die Gebühren des Lufthygieneamtes beider Basel |  | 2004-09-01 | 2004-09-01 |
