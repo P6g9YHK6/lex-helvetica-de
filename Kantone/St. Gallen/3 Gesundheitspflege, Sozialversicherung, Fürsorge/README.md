@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [33](33%20Krankenversicherung/) | Krankenversicherung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Krankenversicherung/331%20Krankenversicherung/">331</a> Krankenversicherung (8)</details> |
 | [35](35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/) | Alters-, Hinterlassenen- und Invalidenversicherung sowie -hilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/351%20Allgemein/">351</a> Allgemein (1)<br>📂 <a href="35%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung%20sowie%E2%80%A6/353%20Invalidenhilfe/">353</a> Invalidenhilfe (2)</details> |
 | [37](37%20Familienschutz/) | Familienschutz | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="37%20Familienschutz/371%20Kinderzulagen/">371</a> Kinderzulagen (12)</details> |
-| [38](38%20F%C3%BCrsorge%20und%20Heimaufenthalt/) | Fürsorge und Heimaufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/381%20%C3%96ffentliche%20F%C3%BCrsorge/">381</a> Öffentliche Fürsorge (4)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/387%20Heimaufenthalt/">387</a> Heimaufenthalt (2)</details> |
+| [38](38%20F%C3%BCrsorge%20und%20Heimaufenthalt/) | Fürsorge und Heimaufenthalt | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/381%20%C3%96ffentliche%20F%C3%BCrsorge/">381</a> Öffentliche Fürsorge (5)<br>📂 <a href="38%20F%C3%BCrsorge%20und%20Heimaufenthalt/387%20Heimaufenthalt/">387</a> Heimaufenthalt (2)</details> |
