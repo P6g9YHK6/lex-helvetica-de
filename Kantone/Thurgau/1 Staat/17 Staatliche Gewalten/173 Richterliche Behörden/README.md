@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [173.1](173.1%20Gerichtsorganisation/) | Gerichtsorganisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="173.1%20Gerichtsorganisation/173.121%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang.md">173.121</a> Verordnung des Obergerichts über die Organisation und den Geschäftsgang<br>📄 <a href="173.1%20Gerichtsorganisation/173.151%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Organisation%20und%20das%20Verfahren%20der%20Schlichtungsstelle%20nach%E2%80%A6.md">173.151</a> Verordnung des Obergerichts über die Organisation und das Verfahren der Schlichtungsstelle nach Gleichstellungsgesetz</details> |
 | [173.2](173.2%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="173.2%20Verwaltungsrechtspflege/173.21%20Verordnung%20des%20Verwaltungsgerichtes%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20%28VVOG%29.md">173.21</a> Verordnung des Verwaltungsgerichtes über die Organisation und den Geschäftsgang</details> |
 | [173.3](173.3%20Rekurskommissionen%2C%20Organisation%2C%20Gesch%C3%A4ftsgang/) | Rekurskommissionen, Organisation, Geschäftsgang | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="173.3%20Rekurskommissionen%2C%20Organisation%2C%20Gesch%C3%A4ftsgang/173.31%20Verordnung%20des%20Verwaltungsgerichtes%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%E2%80%A6.md">173.31</a> Verordnung des Verwaltungsgerichtes über die Organisation und den Geschäftsgang der Rekurskommissionen</details> |
