@@ -4,7 +4,7 @@ nr: "VIII E/21/11"
 title: "Gesetz zur Förderung der Selbstbestimmung und Teilhabe von Menschen mit Behinderungen"
 short: "Selbstbestimmungs- und Teilhabeförderungsgesetz, SeTeG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.11"
-version_date: "2028-01-01"
+version_date: "2029-01-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2027-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Selbstbestimmungs- und Teilhabeförderungsgesetz, SeTeG)
 
-Vom 04.05.2025 (Stand 01.01.2028)
+Vom 04.05.2025 (Stand 01.01.2029)
 
 Die Landsgemeinde,
 
@@ -258,6 +258,17 @@ erlässt:
 
 ## 4. Weitere Bestimmungen
 
+### Art. 22 Förderung der Inklusion in den ersten Arbeitsmarkt <a id="art-22"></a>
+
+<sup>1</sup> Der Regierungsrat fördert die Inklusion in den ersten Arbeitsmarkt auf Gesuch der Arbeitgebenden hin durch Ausrichtung von Anerkennungsbeiträgen an Arbeitgebende, welche Personen gemäss Artikel 16 Absatz 1 beschäftigen.
+
+<sup>2</sup> Vorausgesetzt ist, dass:
+
+- a. Arbeitgebende die arbeitsrechtlichen Vorschriften einhalten; und
+- b. durch das Arbeitsverhältnis ein behinderungsbedingter Mehraufwand ausgewiesen ist.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
 ### Art. 23 Sensibilisierung <a id="art-23"></a>
 
 <sup>1</sup> Der Regierungsrat sensibilisiert die Gesellschaft mit geeigneten Massnahmen für die Inklusion von Menschen mit Behinderungen und die Umsetzung der UN-BRK.
@@ -322,3 +333,4 @@ SBE 2026 67
 |---|---|---|---|---|
 | 04.05.2025 | 01.01.2027 | Erlass | Erstfassung | SBE 2026 67 |
 | 04.05.2025 | 01.01.2028 | Art. 20 | eingefügt | SBE 2026 67 |
+| 04.05.2025 | 01.01.2029 | Art. 22 | eingefügt | SBE 2026 67 |
