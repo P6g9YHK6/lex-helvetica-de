@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [832.1](832.1%20Krankenversicherung/) | Krankenversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="832.1%20Krankenversicherung/832.100%20Krankenversicherungsgesetz.md">832.100</a> Krankenversicherungsgesetz<br>📄 <a href="832.1%20Krankenversicherung/832.152%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Spitalbereich%E2%80%A6%20%28Ostschweizer%20Krankenhausvereinbarung%29.md">832.152</a> Vereinbarung über die Zusammenarbeit im Spitalbereich und die Abgeltung von Spitalleistungen<br>📄 <a href="832.1%20Krankenversicherung/832.201%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md">832.201</a> Verordnung zum Bundesgesetz über die Unfallversicherung</details> |
+| [832.1](832.1%20Krankenversicherung/) | Krankenversicherung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="832.1%20Krankenversicherung/832.100%20Krankenversicherungsgesetz.md">832.100</a> Krankenversicherungsgesetz<br>📄 <a href="832.1%20Krankenversicherung/832.152%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20im%20Spitalbereich%E2%80%A6%20%28Ostschweizer%20Krankenhausvereinbarung%29.md">832.152</a> Vereinbarung über die Zusammenarbeit im Spitalbereich und die Abgeltung von Spitalleistungen<br>📄 <a href="832.1%20Krankenversicherung/832.153%20Spitalabkommen%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schaffhausen.md">832.153</a> Spitalabkommen zwischen den Kantonen Zürich und Schaffhausen<br>📄 <a href="832.1%20Krankenversicherung/832.201%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md">832.201</a> Verordnung zum Bundesgesetz über die Unfallversicherung</details> |
