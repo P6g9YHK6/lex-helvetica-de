@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [975](975%20Konkordat%20%C3%BCber%20den%20Handel%20mit%20Waffen%20und%20Munition.md) | Konkordat über den Handel mit Waffen und Munition |  | 1970-05-12 | 1970-05-12 |
+| [976](976%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28WaVo%29.md) | Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition | WaVo | 1999-01-01 | 1999-01-01 |
 | [836a](836a%20Verordnung%20%C3%BCber%20die%20Tuberkuloseschutzimpfung.md) | Verordnung über die Tuberkuloseschutzimpfung |  | 1986-01-01 | 1995-07-01 |
