@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [783.110](783.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zum%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte |  | 1953-12-15 | 1953-12-15 |
+| [783.110.1](783.110.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Luftseilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte |  | 1953-12-15 | 1953-12-15 |
 | [783.211](783.211%20Verordnung%20%C3%BCber%20Seilbahnen%20und%20Skilifte.md) | Verordnung über Seilbahnen und Skilifte |  | 1944-05-22 | 1944-05-22 |
