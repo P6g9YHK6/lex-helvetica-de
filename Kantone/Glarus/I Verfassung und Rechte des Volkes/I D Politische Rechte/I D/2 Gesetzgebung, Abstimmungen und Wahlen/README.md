@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [I D](I%20D/) | Erlasse ohne SR-Nummer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20D/21%20Landsgemeinde/">I D/21</a> Landsgemeinde (1)</details> |
+| [I D](I%20D/) | Erlasse ohne SR-Nummer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20D/21%20Landsgemeinde/">I D/21</a> Landsgemeinde (1)<br>📂 <a href="I%20D/24%20Gesetzessammlung%20und%20Ver%C3%B6ffentlichung%20der%20Erlasse/">I D/24</a> Gesetzessammlung und Veröffentlichung der Erlasse (1)</details> |
