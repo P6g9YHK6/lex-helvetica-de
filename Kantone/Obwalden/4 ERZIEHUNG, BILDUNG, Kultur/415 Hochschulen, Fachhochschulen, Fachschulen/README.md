@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [415.31](415.31%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 ([OW OGS 1999, 008 - LB XXV, 039](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/193/pdf_file)) |
 | [415.311](415.311%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Landsgemeindebeschluss über den Beitritt zur interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-04-27 | 1980-04-27 |
 | [415.312](415.312%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Universitätsvereinbarung |  | 1998-01-29 | 1998-01-29 |
+| [415.321](415.321%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-01-29 | 2001-01-29 |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.42](415.42%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
 | [415.421](415.421%20Kantonsratsbeschluss%C3%BCber%20den%20Beitritt%20zum%20Zentralschweizer%20Fachhochschul-Konkordat%20%28ZFHVo%29.md) | Kantonsratsbeschlussüber den Beitritt zum Zentralschweizer Fachhochschul-Konkordat | ZFHVo | 2000-11-30 | 2000-11-30 |
