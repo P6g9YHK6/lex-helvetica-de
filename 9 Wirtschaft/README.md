@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Bereiche
 
@@ -11,7 +11,7 @@
 | [90](90%20Regionalpolitik/) | Regionalpolitik | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="90%20Regionalpolitik/901.1%20Bundesgesetz%20%C3%BCber%20Investitionshilfe%20f%C3%BCr%20Berggebiete%20%28IHG%29.md">901.1</a> Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)<br>📄 <a href="90%20Regionalpolitik/901.21%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20und%20Zinskostenbeitr%C3%A4gen%20in%20Berggebieten.md">901.21</a> Verordnung vom 22. Dezember 1976 über die Gewährung von Bürgschaften und Zinskostenbeiträgen in Berggebieten</details> |
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>46 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (11)<br>📂 <a href="91%20Landwirtschaft/913%20Landwirtschaftliche%20Strukturverbesserungen/">913</a> Landwirtschaftliche Strukturverbesserungen (2)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (30)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (3)</details> |
 | [92](92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (3)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (5)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (3)</details> |
-| [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/933%20Baugewerbe/">933</a> Baugewerbe (1)<br>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (4)</details> |
+| [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/933%20Baugewerbe/">933</a> Baugewerbe (2)<br>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (4)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (5)<br>📂 <a href="94%20Handel/942%20Preise/">942</a> Preise (1)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (9)</details> |
 | [95](95%20Kredit/) | Kredit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Kredit/951%20Kreditinstitute/">951</a> Kreditinstitute (4)<br>📂 <a href="95%20Kredit/955%20Geldw%C3%A4scherei/">955</a> Geldwäscherei (3)</details> |
 | [96](96%20Versicherung/) | Versicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Versicherung/961%20Privatversicherung/">961</a> Privatversicherung (1)</details> |
