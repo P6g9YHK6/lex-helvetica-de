@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [231.3](231.3%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1973-12-28 | 1973-12-28 |
+| [231.4](231.4%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Kantonsratsbeschluss betreffend Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen |  | 1981-08-04 | 1981-08-04 |
+| [231.5](231.5%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1981-08-04 | 1981-08-04 |
 | [231.7](231.7%20V%C3%B6lkerrechtliche%20Erkl%C3%A4rung%20betreffend%20Gleichbehandlung%20von%20Staatsangeh%C3%B6rigen%20im%20Konkursverfahren.md) | Völkerrechtliche Erklärung betreffend Gleichbehandlung von Staatsangehörigen im Konkursverfahren |  | 1834-05-11 | 1834-05-11 |
 | [231.8](231.8%20%C3%9Cbereinkunft%20mit%20der%20Krone%20W%C3%BCrttemberg%20betreffend%20die%20Konkursverh%C3%A4ltnisse%20und%20gleiche%20Behandlung%E2%80%A6.md) | Übereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg betreffend die Konkursverhältnisse und gleiche Behandlung der beiderseitigen Staatsangehörigen in Konkursfällen |  | 1825-12-12 | 1826-05-13 |
