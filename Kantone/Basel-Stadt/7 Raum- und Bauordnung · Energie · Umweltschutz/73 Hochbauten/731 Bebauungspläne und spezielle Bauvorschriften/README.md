@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -44,5 +44,6 @@
 | [731.150.140](731.150.140%20Bebauungsplan%20140%20-%20Basel%20Burgfelderstrasse-Waldighoferstrasse-Theodor%20Herzl-Strasse%20%28BP%20140%29.md) | Bebauungsplan 140: Basel Burgfelderstrasse / Waldighoferstrasse / Theodor Herzl-Strasse | BP 140 | 1993-02-21 | 1993-02-21 |
 | [731.150.142](731.150.142%20Bebauungsplan%20142%20-%20Basel%20Grenzacherstrasse-Burgweg-Alemannengasse%E2%80%A6%20%28ehemalige%20Brauerei%20Warteck%2C%20BP%20142%29.md) | Bebauungsplan 142: Basel Grenzacherstrasse / Burgweg / Alemannengasse und Fischerweg (ehemalige Brauerei Warteck) | BP 142 | 1993-07-25 | 1993-07-25 |
 | [731.150.143](731.150.143%20Bebauungsplan%20143%20-%20Basel%20Dreirosen-Schulhaus%E2%80%A6%20%28BP%20143%29.md) | Bebauungsplan 143: Basel Dreirosen-Schulhaus (Anlage) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage | BP 143 | 1994-08-14 | 1994-08-14 |
+| [731.150.144](731.150.144%20Bebauungsplan%20144%20-%20Basel%20Coop%20Schweiz%E2%80%A6%20%28BP%20144%29.md) | Bebauungsplan 144: Basel Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse / Tellstrasse | BP 144 | 1995-01-29 | 1995-01-29 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
