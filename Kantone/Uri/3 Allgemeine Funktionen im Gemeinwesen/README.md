@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [3.1](3.1%20Amtliche%20Ver%C3%B6ffentlichungen/) | Amtliche Veröffentlichungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1295%20Reglement%20%C3%BCber%20die%20Zusammensetzung%20und%20Aufgaben%20des%20zivilen%20kantonalen%20F%C3%BChrungsstabes.md">3.1295</a> Reglement über die Zusammensetzung und Aufgaben des zivilen kantonalen Führungsstabes</details> |
+| [3.1](3.1%20Amtliche%20Ver%C3%B6ffentlichungen/) | Amtliche Veröffentlichungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1295%20Reglement%20%C3%BCber%20die%20Zusammensetzung%20und%20Aufgaben%20des%20zivilen%20kantonalen%20F%C3%BChrungsstabes.md">3.1295</a> Reglement über die Zusammensetzung und Aufgaben des zivilen kantonalen Führungsstabes<br>📄 <a href="3.1%20Amtliche%20Ver%C3%B6ffentlichungen/3.1311%20Reglement%20%C3%BCber%20das%20Amtsblatt%20und%20das%20Rechtsbuch%20%28Publikationsreglement%2C%20PuR%29.md">3.1311</a> Reglement über das Amtsblatt und das Rechtsbuch</details> |
 | [3.2](3.2%20Finanzen/) | Finanzen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3.2%20Finanzen/3.22%20Kantons-%20und%20Gemeindesteuern/">3.22</a> Kantons- und Gemeindesteuern (1)<br>📂 <a href="3.2%20Finanzen/3.26%20Regalien%2C%20%C3%B6ffentliche%20Sachen/">3.26</a> Regalien, öffentliche Sachen (1)</details> |
 | [3.3](3.3%20%C3%96ffentliche%20Unternehmung/) | Öffentliche Unternehmung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3.3%20%C3%96ffentliche%20Unternehmung/3.32%20Enteignung/">3.32</a> Enteignung (1)</details> |
 | [3.8](3.8%20Polizei%2C%20polizeiliche%20Zusammenarbeit/) | Polizei, polizeiliche Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3.8%20Polizei%2C%20polizeiliche%20Zusammenarbeit/3.8314%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md">3.8314</a> Übereinkunft betreffend die Polizeitransporte</details> |
