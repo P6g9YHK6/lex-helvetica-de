@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [722.114](722.114%20Verordnung%20zum%20Schutze%20der%20B%C3%A4tzimatt.md) | Verordnung zum Schutze der Bätzimatt |  | 1983-11-11 | 1983-11-11 |
 | [722.211](722.211%20Verordnung%20zum%20Schutze%20der%20Gebiete%20S%C3%A4gel%20und%20Schutt%20sowie%20des%20Lauerzersees.md) | Verordnung zum Schutze der Gebiete Sägel und Schutt sowie des Lauerzersees |  | 1987-01-01 | 1987-01-01 |
 | [722.311](722.311%20Verordnung%20zum%20Schutze%20der%20Hochmoorebene%20Biberbrugg-Rothenthurm.md) | Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm |  | 1988-04-01 | 1988-04-01 |
+| [722.313](722.313%20Verordnung%20zum%20Schutze%20der%20Gebiete%20Schwantenau%2C%20Roblosen%2C%20Breitried%2C%20Sch%C3%BCtzenried%2C%20Oberer%20Sihlsee%E2%80%A6.md) | Verordnung zum Schutze der Gebiete Schwantenau, Roblosen, Breitried, Schützenried, Oberer Sihlsee und Allmig |  | 1994-08-29 | 1994-08-29 |
 | [722.411](722.411%20Verordnung%20%C3%BCber%20den%20Schutz%20wildwachsender%20Pflanzen.md) | Verordnung über den Schutz wildwachsender Pflanzen |  | 1979-08-20 | 1979-08-20 |
 | [722.412](722.412%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20wildwachsenden%20Pilze.md) | Verordnung über den Schutz der wildwachsenden Pilze |  | 1979-08-20 | 1979-08-20 |
