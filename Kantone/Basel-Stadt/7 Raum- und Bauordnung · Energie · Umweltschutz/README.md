@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [72](72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/721%20Strassenbau/">721</a> Strassenbau (1)<br>📂 <a href="72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/724%20%C3%96ffentlicher%20Raum/">724</a> Öffentlicher Raum (1)</details> |
+| [72](72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/721%20Strassenbau/">721</a> Strassenbau (2)<br>📂 <a href="72%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/724%20%C3%96ffentlicher%20Raum/">724</a> Öffentlicher Raum (1)</details> |
 | [73](73%20Hochbauten/) | Hochbauten | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Hochbauten/736%20Hausnummern/">736</a> Hausnummern (1)</details> |
 | [74](74%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="74%20Enteignung/740.800%20Verordnung%20betreffend%20den%20Vollzug%20des%20eidgen%C3%B6ssischen%20Enteignungsrechts.md">740.800</a> Verordnung betreffend den Vollzug des eidgenössischen Enteignungsrechts</details> |
 | [77](77%20Wasser%20%C2%B7%20Energie/) | Wasser · Energie | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Wasser%20%C2%B7%20Energie/771%20Wasserl%C3%A4ufe%20und%20Wasserkr%C3%A4fte/">771</a> Wasserläufe und Wasserkräfte (7)</details> |
