@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [30.3](30.3%20Feuerpolizei/) | Feuerpolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="30.3%20Feuerpolizei/30.3312%20Verordnung%20%C3%BCber%20die%20Beitragspflicht%20sowie%20die%20Verwendung%20der%20L%C3%B6schsteuer%20und%20freiwilligen%20Beitr%C3%A4ge%E2%80%A6.md">30.3312</a> Verordnung über die Beitragspflicht sowie die Verwendung der Löschsteuer und freiwilligen Beiträge der im Kanton Uri arbeitenden Feuerversicherungs-Gesellschaften</details> |
 | [30.4](30.4%20Sicherheitspolizei/) | Sicherheitspolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="30.4%20Sicherheitspolizei/30.43%20Technische%20Anlagen/">30.43</a> Technische Anlagen (1)</details> |
