@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [772.310](772.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Fischerei im Zugersee |  | 1969-07-02 | 1969-07-02 |
 | [772.310.1](772.310.1%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [772.411.1](772.411.1%20%C3%9Cbereinkunft%20zwischen%20den%20St%C3%A4nden%20Z%C3%BCrich%20und%20Schwyz%20betreffend%20die%20Fischereiverh%C3%A4ltnisse%E2%80%A6.md) | Übereinkunft zwischen den Ständen Zürich und Schwyz betreffend die Fischereiverhältnisse im Zürichsee |  | 1887-03-11 | 1887-03-11 |
+| [772.421.1](772.421.1%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%2C%20Schwyz%2C%20Glarus%20und%20St.%20Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Übereinkunft zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee, Linthkanal und Walensee |  | 1994-01-01 | 1994-01-01 |
 | [772.511.1](772.511.1%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.%20Gallen%20%C3%BCber%20die%20Schwebenetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St. Gallen über die Schwebenetzfischerei im Zürich-Obersee |  | 1962-07-11 | 1962-07-11 |
