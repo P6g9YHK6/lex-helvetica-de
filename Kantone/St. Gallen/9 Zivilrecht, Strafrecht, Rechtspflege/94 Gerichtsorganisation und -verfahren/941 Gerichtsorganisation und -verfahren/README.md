@@ -2,12 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [941.111](941.111%20Verordnung%20%C3%BCber%20die%20Arbeitsgerichte.md) | Verordnung über die Arbeitsgerichte |  | 2003-07-01 | 2003-07-01 |
+| [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsstellen%20f%C3%BCr%20Miet-%20und%20Pachtverh%C3%A4ltnisse.md) | Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse |  | 2003-07-01 | 2003-07-01 |
 | [941.115](941.115%20Regierungsbeschluss%20%C3%BCber%20das%20Schlichtungsverfahren%20bei%20Klagen%20nach%20dem%20Gleichstellungsgesetz.md) | Regierungsbeschluss über das Schlichtungsverfahren bei Klagen nach dem Gleichstellungsgesetz |  | 1996-07-01 | 1996-07-01 |
+| [941.12](941.12%20Gerichtskostentarif%20%28GKV%29.md) | Gerichtskostentarif | GKV | 2003-07-01 | 2003-07-01 |
+| [941.13](941.13%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20nebenamtlicher%20Richter.md) | Verordnung über die Entschädigung nebenamtlicher Richter |  | 2003-07-01 | 2003-07-01 |
+| [941.21](941.21%20Gerichtsordnung%20%28GO%29.md) | Gerichtsordnung | GO | 2003-07-01 | 2003-07-01 |
 | [941.22](941.22%20Reglement%20%C3%BCber%20Organisation%20und%20Gesch%C3%A4ftsgang%20des%20Verwaltungsgerichtes%20sowie%20%C3%BCber%20die%20Aufsicht%E2%80%A6.md) | Reglement über Organisation und Geschäftsgang des Verwaltungsgerichtes sowie über die Aufsicht über das Versicherungsgericht und die Verwaltungsrekurskommission |  | 1988-04-27 | 1988-04-27 |
 | [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2001-03-01 |
