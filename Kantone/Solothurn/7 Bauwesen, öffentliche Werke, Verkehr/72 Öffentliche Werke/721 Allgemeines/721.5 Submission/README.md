@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.51](721.51%20Interkantonale%20Vereinbarung%20%28Gegenrechtsvereinbarung%29%20%C3%BCber%20die%20Vergabe%20von%20Arbeiten%20und%20Lieferungen%E2%80%A6.md) | Interkantonale Vereinbarung (Gegenrechtsvereinbarung) über die Vergabe von Arbeiten und Lieferungen des Baugewerbes für die kantonale Verwaltung |  | 1994-04-08 | 1994-04-08 |
-| [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen |  | 1996-12-24 | 1996-12-24 |
+| [721.521](721.521%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2004-04-27 | 2004-04-27 |
 | [721.53](721.53%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Beitritt zur interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994 |  | 1996-12-24 | 1996-12-24 |
 | [721.54](721.54%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28Submissionsgesetz%29.md) | Gesetz über öffentliche Beschaffungen | Submissionsgesetz | 1997-04-01 | 1997-04-01 |
 | [721.55](721.55%20Verordnung%20%C3%BCber%20%C3%B6ffentliche%20Beschaffungen%20%28Submissionsverordnung%29.md) | Verordnung über öffentliche Beschaffungen | Submissionsverordnung | 1997-04-01 | 1997-04-01 |
