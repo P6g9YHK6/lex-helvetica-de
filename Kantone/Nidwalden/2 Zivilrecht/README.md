@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,7 @@
 | [21](21%20Zivilgesetzbuch/) | Zivilgesetzbuch | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilgesetzbuch/211%20Allgemeines/">211</a> Allgemeines (3)<br>📂 <a href="21%20Zivilgesetzbuch/214%20Grundbuch%20und%20Hypothekarwesen/">214</a> Grundbuch und Hypothekarwesen (1)</details> |
 | [22](22%20Obligationenrecht/) | Obligationenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Obligationenrecht/221%20Allgemeines/">221</a> Allgemeines (1)<br>📂 <a href="22%20Obligationenrecht/223%20Normalarbeitsvertr%C3%A4ge/">223</a> Normalarbeitsverträge (1)</details> |
 | [23](23%20Datenschutz%20und%20Registerharmonisierung/) | Datenschutz und Registerharmonisierung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Datenschutz%20und%20Registerharmonisierung/231.1%20Vollziehungsverordnung%20zum%20Bundesgesetz%20betreffend%20das%20Urheberrecht%20an%20Werken%20der%20Literatur%E2%80%A6.md">231.1</a> Vollziehungsverordnung zum Bundesgesetz betreffend das Urheberrecht an Werken der Literatur und Kunst</details> |
+| [24](24%20Unlauterer%20Wettbewerb%20und%20Kartelle/) | Unlauterer Wettbewerb und Kartelle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="24%20Unlauterer%20Wettbewerb%20und%20Kartelle/241.1%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb.md">241.1</a> Einführungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb</details> |
 | [25](25%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="25%20Strafrecht/251.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20%28%C3%9Cbertretungsstrafgesetz%29.md">251.1</a> Gesetz über das kantonale Strafrecht</details> |
 | [26](26%20Rechtspflege/) | Rechtspflege | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="26%20Rechtspflege/262%20Zivilrechtspflege/">262</a> Zivilrechtspflege (4)<br>📂 <a href="26%20Rechtspflege/263%20Strafrechtspflege/">263</a> Strafrechtspflege (2)<br>📂 <a href="26%20Rechtspflege/265%20Verwaltungs-%20und%20Verfassungsrechtspflege/">265</a> Verwaltungs- und Verfassungsrechtspflege (1)<br>📂 <a href="26%20Rechtspflege/266%20Enteignung/">266</a> Enteignung (2)</details> |
 | [27](27%20Vollstreckung%20und%20Vollzug/) | Vollstreckung und Vollzug | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="27%20Vollstreckung%20und%20Vollzug/271%20Schuldbetreibungs-%20und%20Konkursrecht/">271</a> Schuldbetreibungs- und Konkursrecht (2)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/272%20Rechtshilfe/">272</a> Rechtshilfe (3)<br>📂 <a href="27%20Vollstreckung%20und%20Vollzug/273%20Vollzug%20von%20Strafen%20und%20Massnahmen/">273</a> Vollzug von Strafen und Massnahmen (1)</details> |
