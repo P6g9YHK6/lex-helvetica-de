@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [325.1](325.1%20Verordnung%20%C3%BCber%20das%20kantonale%20Untersuchungsgef%C3%A4ngnis.md) | Verordnung über das kantonale Untersuchungsgefängnis |  | 1981-03-31 | 1981-03-31 |
+| [325.1](325.1%20Verordnung%20%C3%BCber%20das%20kantonale%20Untersuchungsgef%C3%A4ngnis.md) | Verordnung über das kantonale Untersuchungsgefängnis |  | 1981-03-31 | 1994-06-14 |
