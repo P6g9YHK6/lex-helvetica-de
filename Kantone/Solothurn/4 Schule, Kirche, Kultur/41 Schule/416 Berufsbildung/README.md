@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
+![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
 
 ## Bereiche
 
@@ -22,6 +22,7 @@
 | [416.115](416.115%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%E2%80%A6%20%28Schulgeldvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des beruflichen Unterrichts | Schulgeldvereinbarung | 1992-02-24 | 1992-02-24 |
 | [416.116](416.116%20Einf%C3%BChrung%20neuer%20Formen%20der%20Berufsbildung%20im%20Kanton%20Solothurn.md) | Einführung neuer Formen der Berufsbildung im Kanton Solothurn |  | 1997-07-02 | 1997-07-02 |
 | [416.117](416.117%20Verordnung%20%C3%BCber%20Konzentration%20im%20Bereich%20der%20Berufsbildung.md) | Verordnung über Konzentration im Bereich der Berufsbildung |  | 1998-08-01 | 1998-08-01 |
+| [416.118](416.118%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20in%20der%20beruflichen%E2%80%A6.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV); Beitritt des Kantons Solothurn | Berufsfachschulvereinbarung, BFSV | 2002-09-10 | 2002-09-10 |
 | [416.142](416.142%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20Berufsfachschulen.md) | Reglement über die Notengebung an den Berufsfachschulen |  | 1993-04-30 | 1993-04-30 |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
