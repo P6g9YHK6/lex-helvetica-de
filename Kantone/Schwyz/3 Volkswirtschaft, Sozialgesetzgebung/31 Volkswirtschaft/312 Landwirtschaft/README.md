@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [312.421](312.421%20Verordnung%20zur%20Kantonalen%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%E2%80%A6%20%28VetV%29.md) | Verordnung zur Kantonalen Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen | VetV | 1992-01-01 | 1992-01-01 |
 | [312.610](312.610%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zur%20interkantonalen%20%C3%9Cbereinkunft%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur interkantonalen Übereinkunft betreffend den Viehhandel |  | 1944-01-01 | 1944-01-01 |
 | [312.610.1](312.610.1%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1944-01-01 | 1967-05-29 |
 | [312.611](312.611%20Vollziehungsverordnung%20zum%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Viehhandels.md) | Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels |  | 1989-02-01 | 1989-02-01 |
