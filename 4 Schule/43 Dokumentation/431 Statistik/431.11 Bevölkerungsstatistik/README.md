@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [431.112](431.112%20Bundesgesetz%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Volksz%C3%A4hlung.md) | Bundesgesetz vom 26. Juni 1998 über die eidgenössische Volkszählung |  | 1999-03-01 | 1999-03-01 ([AS 1999 917](https://fedlex.data.admin.ch/eli/oc/1999/137)) |
+| [431.112.1](431.112.1%20Verordnung%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Volksz%C3%A4hlung%202000.md) | Verordnung vom 13. Januar 1999 über die eidgenössische Volkszählung 2000 |  | 1999-03-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
