@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [IX D/631/2](IX%20D-631-2%20Verordnung%20betreffend%20die%20Aus%C3%BCbung%20des%20Viehhandels.md) | Verordnung betreffend die Ausübung des Viehhandels |  | 1944-01-01 | 1944-01-01 |
 | [IX D/631/3](IX%20D-631-3%20Interkantonale%20Uebereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Uebereinkunft über den Viehhandel | Viehhandelskonkordat | 1943-09-13 | 1967-09-18 |
 | [IX D/631/5](IX%20D-631-5%20Gesetz%20%C3%BCber%20die%20Bienenzucht%20und%20Bienenhaltung.md) | Gesetz über die Bienenzucht und Bienenhaltung |  | 1977-05-01 | 1977-05-01 |
+| [IX D/631/6](IX%20D-631-6%20Vorschriften%20%C3%BCber%20die%20Bienenzucht%20und%20die%20Bienenhaltung.md) | Vorschriften über die Bienenzucht und die Bienenhaltung |  | 1989-06-28 | 1989-06-28 |
