@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [0.831.109.372.1](0.831.109.372.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Griechenland%20%C3%BCber%20soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Griechenland über soziale Sicherheit (mit Schlussprotokoll) |  | 1974-12-01 | 1974-12-01 ([AS 1974 1680](https://fedlex.data.admin.ch/eli/oc/1974/1680_1681_1681)) |
 | [0.831.109.372.11](0.831.109.372.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20Griechenland%20%281980%29.md) | Verwaltungsvereinbarung vom 24. Oktober 1980 zur Durchführung des Abkommens vom 1. Juni 1973 zwischen der Schweiz und Griechenland (mit Anlagen) |  | 1974-12-01 | 1974-12-01 ([AS 1981 184](https://fedlex.data.admin.ch/eli/oc/1981/184_184_184)) |
 | [0.831.109.454.1](0.831.109.454.1%20Abkommen%20mit%20Italien%20%C3%BCber%20Sozialversicherung%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Oktober 1951 zwischen der Schweiz und Italien über Sozialversicherung (mit Schlussprotokoll) |  | 1953-12-28 | 1964-09-01 ([AS 1954 241](https://fedlex.data.admin.ch/eli/oc/1954/241_249_133)) |
+| [0.831.109.454.2](0.831.109.454.2%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 14. Dezember 1962 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit (mit Schlussprotokoll) |  | 1964-09-01 | 1982-02-01 ([AS 1964 725](https://fedlex.data.admin.ch/eli/oc/1964/725_729_737)) |
 | [0.831.109.454.211](0.831.109.454.211%20Zusatzprotokoll%20zur%20Zusatzvereinbarung%20zum%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20Soziale%E2%80%A6%20%281974%29.md) | Zusatzprotokoll vom 25. Februar 1974 zur Zusatzvereinbarung vom 4. Juli 1969 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit vom 14. Dezember 1962 |  | 1974-02-25 | 1974-02-25 ([AS 1974 945](https://fedlex.data.admin.ch/eli/oc/1974/945_945_945)) |
 | [0.831.109.454.212](0.831.109.454.212%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Zusatzvereinbarung%20zum%20Abkommen%E2%80%A6%20%281974%29.md) | Verwaltungsvereinbarung vom 25. Februar 1974 über die Durchführung der Zusatzvereinbarung vom 4. Juli 1969 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit sowie die Ergänzung und Änderung der Verwaltungsvereinbarung vom 18. Dezember 1963 |  | 1973-07-01 | 1973-07-01 ([AS 1975 1463](https://fedlex.data.admin.ch/eli/oc/1975/1463_1463_1463)) |
 | [0.831.109.454.22](0.831.109.454.22%20Zusatzabkommen%20zum%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%281963%29.md) | Zusatzabkommen vom 18. Dezember 1963 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über Soziale Sicherheit vom 14. Dezember 1962 |  | 1964-09-01 | 1964-09-01 ([AS 1964 743](https://fedlex.data.admin.ch/eli/oc/1964/743_745_756)) |
