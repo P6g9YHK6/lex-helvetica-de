@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [642.3](642.3%20Beteiligungen%20an%20Kraftwerken/) | Beteiligungen an Kraftwerken | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.31%20Gesetz%20betreffend%20die%20Erstellung%20von%20neuen%20Kraftwerkanlagen%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%E2%80%A6.md">642.31</a> Gesetz betreffend die Erstellung von neuen Kraftwerkanlagen des Kantonalen Elektrizitätswerkes Nidwalden<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.32%20Landratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%20Nidwalden%E2%80%A6.md">642.32</a> Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an den Centralschweizerischen Kraftwerken<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.33%20Vertrag%20zwischen%20den%20Centralschweizerischen%20Kraftwerken%2C%20Luzern%E2%80%A6%20%28Energielieferungsvertrag%20KKL%20%5B1%5D%29.md">642.33</a> Vertrag zwischen den Centralschweizerischen Kraftwerken, Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Leibstadt zu Beteiligungsbedingungen<br>📄 <a href="642.3%20Beteiligungen%20an%20Kraftwerken/642.34%20Vertrag%20zwischen%20den%20Centralschweizerischen%20Kraftwerken%20Luzern%E2%80%A6%20%28Energielieferungsvertrag%20KKG%20%5B1%5D%29.md">642.34</a> Vertrag zwischen den Centralschweizerischen Kraftwerken Luzern (CKW), und dem Kantonalen Elektrizitätswerk Nidwalden, Stans (EWN), über die Lieferung von elektrischer Energie aus dem Kernkraftwerk Gösgen-Däniken zu Beteiligungsbedingungen</details> |
-| [642.4](642.4%20Versorgung%20und%20Entsorgung/) | Versorgung und Entsorgung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="642.4%20Versorgung%20und%20Entsorgung/642.41%20Landratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%20Nidwalden%20an%20der%20DIAX%E2%80%A6.md">642.41</a> Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an der DIAX Holding</details> |
+| [642.4](642.4%20Versorgung%20und%20Entsorgung/) | Versorgung und Entsorgung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="642.4%20Versorgung%20und%20Entsorgung/642.41%20Landratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%20Nidwalden%20an%20der%20DIAX%E2%80%A6.md">642.41</a> Landratsbeschluss über die Beteiligung des Kantonalen Elektrizitätswerkes Nidwalden an der DIAX Holding<br>📄 <a href="642.4%20Versorgung%20und%20Entsorgung/642.42%20Landratsbeschluss%20%C3%BCber%20die%20T%C3%A4tigkeit%20des%20Kantonalen%20Elektrizit%C3%A4tswerkes%20Nidwalden%20auf%20dem%20Gebiet%E2%80%A6.md">642.42</a> Landratsbeschluss über die Tätigkeit des Kantonalen Elektrizitätswerkes Nidwalden auf dem Gebiet der Versorgung mit Audio- und Videosignalen</details> |
 
 ## Erlasse
 
