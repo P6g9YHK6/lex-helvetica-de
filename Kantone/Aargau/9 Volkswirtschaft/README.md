@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/917%20Viehwirtschaft/">917</a> Viehwirtschaft (1)</details> |
 | [93](93%20Wald/) | Wald – Jagd – Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Wald/935%20Fischerei/">935</a> Fischerei (2)</details> |
+| [95](95%20Wirtschaftsaufsicht/) | Wirtschaftsaufsicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Wirtschaftsaufsicht/959%20Lotterien%20und%20Wetten/">959</a> Lotterien und Wetten (1)</details> |
