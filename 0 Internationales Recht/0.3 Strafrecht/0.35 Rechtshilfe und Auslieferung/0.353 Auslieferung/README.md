@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.353.934.9](0.353.934.9%20Vertrag%20vom%209/) | Vertrag vom 9. Juli 1869 zwischen der Schweiz und Frankreich über die gegenseitige Auslieferung von Verbrechern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.353.934.9%20Vertrag%20vom%209/0.353.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Anwendung%20des%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommens%20auf%E2%80%A6%20%281993%29.md">0.353.934.93</a> Briefwechsel vom 24. Februar/11. März 1993 zwischen der Schweiz und Frankreich über die Anwendung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 auf die französischen Überseegebiete Französisch-Polynesien, Neukaledonien und Wallis-et-Futuna sowie auf die Gebietskörperschaften Mayotte und Saint-Pierre-et-Miquelon</details> |
 
 ## Erlasse
 
