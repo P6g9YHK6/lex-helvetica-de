@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [111.12](111.12%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Niederlassung%20und%20Aufenthalt.md) | Verordnung über Gebühren für Niederlassung und Aufenthalt |  | 2001-10-01 | 2001-10-01 |
 | [112.10](112.10%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md) | Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer |  | 2003-06-01 | 2003-06-01 |
 | [113.11](113.11%20Verordnung%20%C3%BCber%20das%20Ausstellen%20von%20Ausweisen%20f%C3%BCr%20Schweizer%20Staatsangeh%C3%B6rige.md) | Verordnung über das Ausstellen von Ausweisen für Schweizer Staatsangehörige |  | 2003-02-01 | 2003-02-01 |
+| [113.12](113.12%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20Frankreich%20und%20dem%20Kanton%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen Frankreich und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2003-06-01 |
 | [113.13](113.13%20Verordnung%20betreffend%20die%20Regelung%20des%20Kleingrenzverkehrs%20zwischen%20der%20Bundesrepublik%20Deutschland%E2%80%A6.md) | Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft |  | 2003-06-01 | 2003-06-01 |
 | [113.14](113.14%20Verordnung%20%C3%BCber%20den%20Heimatschein.md) | Verordnung über den Heimatschein |  | 2000-01-01 | 2000-01-01 |
