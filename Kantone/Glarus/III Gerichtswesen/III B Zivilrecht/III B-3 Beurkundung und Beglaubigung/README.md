@@ -1,0 +1,11 @@
+# 📂 GL III B/3: Beurkundung und Beglaubigung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [III B/3/1](III%20B-3-1%20Verordnung%20mit%20Geb%C3%BChrentarif%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20zum%20Schweizerischen%E2%80%A6.md) | Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht |  | 2003-07-01 | 2003-07-01 |
