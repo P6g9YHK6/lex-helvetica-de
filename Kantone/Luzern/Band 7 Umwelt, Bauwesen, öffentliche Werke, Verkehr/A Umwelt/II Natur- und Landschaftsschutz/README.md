@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,9 @@
 | [160b](160b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchrain%2C%20Grosswangen%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinden Buchrain, Grosswangen, Gunzwil, Schlierbach, Triengen und Vitznau mit ihrer Einwohnergemeinde |  | 1989-07-03 | 1989-07-03 |
 | [160c](160c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Greppen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Greppen mit ihrer Einwohnergemeinde |  | 1991-06-25 | 1991-06-25 |
 | [160d](160d%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Kriens%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Kriens mit ihrer Einwohnergemeinde |  | 1991-06-25 | 1991-06-25 |
+| [160e](160e%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Weggis%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Weggis mit ihrer Einwohnergemeinde |  | 1991-09-10 | 1991-09-10 |
+| [160f](160f%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Adligenswil%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinden Adligenswil, Doppleschwand, Langnau und Reiden mit ihrer Einwohnergemeinde |  | 1991-09-10 | 1991-09-10 |
+| [161b](161b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Lieli%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Lieli mit ihrer Einwohnergemeinde |  | 1991-09-10 | 1991-09-10 |
 | [162a](162a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Aesch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Aesch mit ihrer Einwohnergemeinde |  | 1987-09-15 | 1987-09-15 |
 | [163a](163a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Retschwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Retschwil mit ihrer Einwohnergemeinde |  | 1986-09-16 | 1986-09-16 |
 | [164a](164a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Sulz%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Sulz mit ihrer Einwohnergemeinde |  | 1987-02-02 | 1987-02-02 |
