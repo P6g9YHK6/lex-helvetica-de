@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [100](100%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="100%20Staat/175%20Bezirke%20und%20Gemeinden/">175</a> Bezirke und Gemeinden (1)</details> |
+| [100](100%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="100%20Staat/175%20Bezirke%20und%20Gemeinden/">175</a> Bezirke und Gemeinden (1)<br>📂 <a href="100%20Staat/180%20Kirche%20und%20Staat/">180</a> Kirche und Staat (1)</details> |
 | [200](200%20Privatrecht/) | Privatrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="200%20Privatrecht/211%20Zivilgesetzbuch%20und%20Nebenerlasse/">211</a> Zivilgesetzbuch und Nebenerlasse (2)</details> |
 | [300](300%20Strafrecht/) | Strafrecht | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="300%20Strafrecht/340%20Strafvollzug/">340</a> Strafvollzug (2)<br>📄 <a href="300%20Strafrecht/366%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Appenzell%20A.%20Rh.%20und%20der%20Standeskommission%20des%20Kantons%E2%80%A6.md">366</a> Vertrag zwischen der Regierung des Kantons Appenzell A. Rh. und der Standeskommission des Kantons Appenzell I. Rh. betreffend Unterbringung von Strafgefangenen und Zwangsarbeitern<br>📄 <a href="300%20Strafrecht/368%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20administrativ%E2%80%A6.md">368</a> Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der administrativ internierten Männer des Kantons Appenzell I. Rh. in der Arbeitsanstalt St. Johannsen<br>📄 <a href="300%20Strafrecht/369%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Appenzell%20I.%20Rh.%20betreffend%20Unterbringung%20der%20Gefangenen%E2%80%A6.md">369</a> Vertrag zwischen den Kantonen Bern und Appenzell I. Rh. betreffend Unterbringung der Gefangenen des Kantons Appenzell I. Rh. in der Strafanstalt Witzwil<br>📄 <a href="300%20Strafrecht/370%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Appenzell%20I.%20Rh.%20einerseits%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md">370</a> Vertrag zwischen der Regierung des Kantons Appenzell I. Rh. einerseits und der Regierung des Kantons Freiburg anderseits betreffend Unterbringung von administrativ Versorgten in den freiburgischen Anstalten Bellechasse</details> |
 | [400](400%20Bildung%20und%20Kultur/) | Bildung und Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="400%20Bildung%20und%20Kultur/450%20Natur-%2C%20Tier-%20und%20Heimatschutz/">450</a> Natur-, Tier- und Heimatschutz (1)<br>📄 <a href="400%20Bildung%20und%20Kultur/479%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Filmwesen%20%28Filmgesetz%29.md">479</a> Kantonale Vollziehungsverordnung zum Bundesgesetz vom 28. September 1962 über das Filmwesen (Filmgesetz)</details> |
