@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [215.341](215.341%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVG%29.md) | Gesetz über die amtliche Vermessung | AVG | 1996-09-01 | 1996-09-01 |
+| [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2005-04-01 |
