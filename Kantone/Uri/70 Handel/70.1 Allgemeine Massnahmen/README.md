@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [70.12](70.12%20Mass%2C%20Gewicht/) | Mass, Gewicht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="70.12%20Mass%2C%20Gewicht/70.1211%20Reglement%20%C3%BCber%20das%20Messwesen.md">70.1211</a> Reglement über das Messwesen<br>📄 <a href="70.12%20Mass%2C%20Gewicht/70.1221%20Reglement%20%C3%BCber%20die%20Auslagen-Ans%C3%A4tze%20und%20Geb%C3%BChren%20im%20Messwesen.md">70.1221</a> Reglement über die Auslagen-Ansätze und Gebühren im Messwesen</details> |
 | [70.14](70.14%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="70.14%20Gewerbepolizei/70.1411%20Verordnung%20%C3%BCber%20das%20Reklamewesen.md">70.1411</a> Verordnung über das Reklamewesen<br>📄 <a href="70.14%20Gewerbepolizei/70.1421%20Gesetz%20%C3%BCber%20den%20Ladenschluss%20und%20die%20Sonntagsruhe%20%28LSG%29.md">70.1421</a> Gesetz über den Ladenschluss und die Sonntagsruhe</details> |
 | [70.16](70.16%20Wirtschaftsf%C3%B6rderung/) | Wirtschaftsförderung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="70.16%20Wirtschaftsf%C3%B6rderung/70.1611%20Wirtschaftsf%C3%B6rderungsgesetz%20%28WFG%29.md">70.1611</a> Wirtschaftsförderungsgesetz<br>📄 <a href="70.16%20Wirtschaftsf%C3%B6rderung/70.1621%20Verordnung%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md">70.1621</a> Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven<br>📄 <a href="70.16%20Wirtschaftsf%C3%B6rderung/70.1625%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Tourismus%20%28TFV%29.md">70.1625</a> Verordnung über die Förderung des Tourismus</details> |
+| [70.18](70.18%20Technische%20Handelshemmnisse/) | Technische Handelshemmnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="70.18%20Technische%20Handelshemmnisse/70.1811%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">70.1811</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
