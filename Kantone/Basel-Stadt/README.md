@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/) | Staatsrechtliche Grundlagen · Organisation | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/11%20Kantonsverfassung%20%C2%B7%20Staatsgebiet%20%C2%B7%20Regionale%E2%80%A6/">11</a> Kantonsverfassung · Staatsgebiet · Regionale und grenzüberschreitende Zusammenarbeit (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/13%20Politische%20Rechte%20und%20Pflichten/">13</a> Politische Rechte und Pflichten (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/17%20Gemeinden/">17</a> Gemeinden (3)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (1)</details> |
-| [2](2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/) | Zivilrecht · Strafrecht · Rechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/23%20Vollstreckung%20%C2%B7%20Schuldbetreibung%20und%20Konkurs%20%C2%B7%20Gant/">23</a> Vollstreckung · Schuldbetreibung und Konkurs · Gant (2)</details> |
+| [2](2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/) | Zivilrecht · Strafrecht · Rechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/22%20Zivilprozess%20und%20verwandte%20Gebiete/">22</a> Zivilprozess und verwandte Gebiete (1)<br>📂 <a href="2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/23%20Vollstreckung%20%C2%B7%20Schuldbetreibung%20und%20Konkurs%20%C2%B7%20Gant/">23</a> Vollstreckung · Schuldbetreibung und Konkurs · Gant (2)</details> |
 | [3](3%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheit/32%20Krankheiten%20%C2%B7%20Kranken-%20und%20Betagtenpflege/">32</a> Krankheiten · Kranken- und Betagtenpflege (1)</details> |
 | [4](4%20Erziehung%20Wissenschafts-%20und%20Kulturpflege/) | Erziehung Wissenschafts- und Kulturpflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%20Wissenschafts-%20und%20Kulturpflege/44%20Universit%C3%A4t%20und%20Universit%C3%A4tsgut%20%C2%B7%20Wissenschaftliche%E2%80%A6/">44</a> Universität und Universitätsgut · Wissenschaftliche Institute (2)</details> |
 | [6](6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/) | Finanzen · Staatliche Liegenschaften und Materiallagerplätze · Monopole | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20%C2%B7%20Staatliche%20Liegenschaften%20und%20Materiallagerpl%C3%A4tze%E2%80%A6/68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/">68</a> Staatliche Liegenschaften · Materiallagerplätze · Industriegeleise (2)</details> |
