@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [0.741.583.913.6](0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.) |  | 1928-07-15 | 1928-07-15 ([AS 13 596](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20%C3%9Cbereinkunft%20zwischen%20der%20schweizerischen%20und%20der%20belgischen%20Regierung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Übereinkunft vom 30. August 1935 zwischen der schweizerischen und der belgischen Regierung über die Besteuerung der Motorfahrzeuge (mit Schlussprotokoll) |  | 1935-10-01 | 1935-10-01 ([AS 13 594](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.619.349.7](0.741.619.349.7%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Ordnung%20des%20Verkehrs%20auf%20der%20internationalen%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 29. Januar 1937 zwischen der Schweiz und Frankreich über die Ordnung des Verkehrs auf der internationalen Strasse von Grosslützel nach Klösterli (mit Schlussprotokoll) |  | 1938-02-05 | 1938-02-05 ([AS 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
+| [0.741.619.636](0.741.619.636%20Vereinbarung%20mit%20der%20Regierung%20der%20Niederlande%20%C3%BCber%20den%20internationalen%20Strassenpersonenverkehr%20%281952%29.md) | Vereinbarung vom 20. Mai 1952 zwischen dem Schweizerischen Bundesrat und der Regierung der Niederlande über den internationalen Strassenpersonenverkehr |  | 1952-06-15 | 1952-06-15 ([AS 1952 583](https://fedlex.data.admin.ch/eli/oc/1952/583_603_607)) |
