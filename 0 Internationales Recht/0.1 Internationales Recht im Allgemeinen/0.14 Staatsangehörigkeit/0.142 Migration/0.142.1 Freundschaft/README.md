@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 144](https://img.shields.io/badge/Erlasse-144-A3261F)
+![Erlasse: 145](https://img.shields.io/badge/Erlasse-145-A3261F)
 
 ## Bereiche
 
@@ -146,6 +146,7 @@
 | [0.142.117.147](0.142.117.147%20Vereinbarung%20mit%20Schweden%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 16. März 1948 zwischen der Schweiz und Schweden über die Zulassung von Stagiaires |  | 1948-03-16 | 1948-03-16 ([AS 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.149](0.142.117.149%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20%282002%29.md) | Abkommen vom 10. Dezember 2002 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die Rückübernahme von Personen |  | 2003-01-09 | 2003-01-09 ([AS 2003 1178](https://fedlex.data.admin.ch/eli/oc/2003/201)) |
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.117.432](0.142.117.432%20Notenaustausch-9.%20M%C3%A4rz%202004%20mit%20der%20Regierung%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20gegenseitige%E2%80%A6%20%282004%29.md) | Notenaustausch vom 31. Juli 2003/9. März 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik über die gegenseitige Aufhebung der Visumpflicht |  | 2004-12-23 | 2004-12-23 ([AS 2005 89](https://fedlex.data.admin.ch/eli/oc/2005/19)) |
 | [0.142.117.437](0.142.117.437%20Abkommen%20mit%20der%20Regierung%20der%20Tschechischen%20Republik%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281997%29.md) | Abkommen vom 19. Mai 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik über den Austausch von Stagiaires |  | 1997-06-06 | 1997-06-06 ([AS 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
 | [0.142.117.452](0.142.117.452%20Briefwechsel%20mit%20Thailand%20%C3%BCber%20die%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20von%20Diplomaten%E2%80%A6%20%281990%29.md) | Briefwechsel vom 30. Juli 1990 zwischen der Schweiz und Thailand über die Aufhebung der Visumpflicht für Inhaber von Diplomaten-, Dienst- oder Sonderpässen |  | 1990-08-29 | 1990-08-29 ([AS 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
