@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I](I%20Sozialversicherung/) | Sozialversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Sozialversicherung/1%20Kranken-%20und%20Unfallversicherung/">1</a> Kranken- und Unfallversicherung (1)<br>📂 <a href="I%20Sozialversicherung/4%20Familienzulagen%2C%20Familienausgleichskassen/">4</a> Familienzulagen, Familienausgleichskassen (1)</details> |
-| [II](II%20Sozialhilfe/) | Sozialhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20Sozialhilfe/2%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20und%20Mieterschutz/">2</a> Verbesserung der Wohnverhältnisse und Mieterschutz (2)</details> |
+| [II](II%20Sozialhilfe/) | Sozialhilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20Sozialhilfe/1%20Sozialhilfe%20und%20Krankenf%C3%BCrsorge/">1</a> Sozialhilfe und Krankenfürsorge (1)<br>📂 <a href="II%20Sozialhilfe/2%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20und%20Mieterschutz/">2</a> Verbesserung der Wohnverhältnisse und Mieterschutz (2)</details> |
