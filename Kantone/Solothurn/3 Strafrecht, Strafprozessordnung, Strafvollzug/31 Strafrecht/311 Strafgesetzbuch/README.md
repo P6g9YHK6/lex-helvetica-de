@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311.1](311.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20und%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches%20%28EG%20StGB%29.md) | Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches | EG StGB | 1992-07-01 | 1992-07-01 |
+| [311.1](311.1%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht%20und%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches%20%28EG%20StGB%29.md) | Gesetz über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches | EG StGB | 1992-07-01 | 1999-08-01 |
 | [311.3](311.3%20Vollzugsverordnung%20zu%20Artikel%20120%20StGB%20%C3%BCber%20die%20straflose%20Unterbrechung%20der%20Schwangerschaft.md) | Vollzugsverordnung zu Artikel 120 StGB über die straflose Unterbrechung der Schwangerschaft |  | 1995-01-01 | 1995-01-01 |
