@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.532](311.532%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 1999-08-26 | 1999-08-26 |
 | [311.533](311.533%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-06-10 | 1999-06-10 |
+| [311.562](311.562%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-06-01 | 2001-06-01 |
 | [311.112_Anhang_1](311.112_Anhang_1%20Vereinbarung%20%C3%BCber%20die%20Entl%C3%B6hnung%20der%20Lehrpersonen%E2%80%A6%20%28Anhang%201%20-%20Einreihung%2C%20Entl%C3%B6hnungsvereinbarung%29.md) | Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 1: Einreihung) | Entlöhnungsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [311.112_Anhang_2](311.112_Anhang_2%20Vereinbarung%20%C3%BCber%20die%20Entl%C3%B6hnung%E2%80%A6%20%28Anhang%202%20-%20Definition%20der%20Lohnb%C3%A4nder%2C%20Entl%C3%B6hnungsvereinbarung%29.md) | Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 2: Definition der Lohnbänder) | Entlöhnungsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [311.112_Anhang_3](311.112_Anhang_3%20Vereinbarung%20%C3%BCber%20die%20Entl%C3%B6hnung%E2%80%A6%20%28Anhang%203%20-%20Lohnenwicklungsindex%2C%20Entl%C3%B6hnungsvereinbarung%29.md) | Vereinbarung über die Entlöhnung der Lehrpersonen der Gemeindeschulen (Anhang 3: Lohnenwicklungsindex) | Entlöhnungsvereinbarung | 2001-01-01 | 2001-01-01 |
