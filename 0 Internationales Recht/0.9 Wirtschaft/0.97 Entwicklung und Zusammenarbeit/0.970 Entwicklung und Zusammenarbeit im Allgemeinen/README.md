@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.970.41](0.970.41%20Protokoll%20zur%20Revision%20des%20Abkommens%20%C3%BCber%20die%20Europ%C3%A4ische%20Wirtschaftliche%20Zusammenarbeit%20%281960%29.md) | Protokoll vom 14. Dezember 1960 zur Revision des Abkommens über die Europäische Wirtschaftliche Zusammenarbeit vom 16. April 1948 |  | 1961-09-30 | 1961-09-30 ([AS 1961 879](https://fedlex.data.admin.ch/eli/oc/1961/879_892_911)) |
 | [0.970.44](0.970.44%20Zusatzprotokoll%20Nr.%20I%20zum%20Abkommen%20%C3%BCber%20die%20europ%C3%A4ische%20wirtschaftliche%20Zusammenarbeit%E2%80%A6%20%281948%29.md) | Zusatzprotokoll Nr. I vom 16. April 1948 zum Abkommen über die europäische wirtschaftliche Zusammenarbeit, über die Rechtsfähigkeit, die Privilegien und Immunitäten der Organisation |  | 1948-11-26 | 1948-11-26 ([AS 1949 35](https://fedlex.data.admin.ch/eli/oc/1949/35_35_35)) |
