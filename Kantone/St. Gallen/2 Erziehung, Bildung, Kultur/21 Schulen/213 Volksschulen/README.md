@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [213.352.4](213.352.4%20Vereinbarung%20%C3%BCber%20die%20Sekundar-%20und%20Realschulverh%C3%A4ltnisse%20von%20Sch%C3%B6nengrund.md) | Vereinbarung über die Sekundar- und Realschulverhältnisse von Schönengrund |  | 1986-04-16 | 1986-04-16 |
 | [213.352.5](213.352.5%20Vereinbarung%20%C3%BCber%20die%20Realschulverh%C3%A4ltnisse%20von%20Grub.md) | Vereinbarung über die Realschulverhältnisse von Grub |  | 1987-04-01 | 1987-04-01 |
 | [213.352.6](213.352.6%20Vereinbarung%20%C3%BCber%20die%20Schul-%20und%20Steuerverh%C3%A4ltnisse%20in%20Grenzgebieten%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St.Gallen zum Kanton Thurgau |  | 1987-08-01 | 1987-09-01 |
+| [213.352.7](213.352.7%20Vereinbarung%20%C3%BCber%20die%20Volksschulverh%C3%A4ltnisse%20des%20Weilers%20Kapf%20%28Gemeinde%20Oberegg%20AI%29.md) | Vereinbarung über die Volksschulverhältnisse des Weilers Kapf (Gemeinde Oberegg AI) |  | 2003-12-17 | 2003-12-17 |
 | [213.352.8](213.352.8%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20aus%20dem%20Raum%20Kubel%20%28Gemeinde%20Stein%20A.Rh.%29%20in%20der%20Stadt%E2%80%A6.md) | Vereinbarung über den Schulbesuch der Kinder aus dem Raum Kubel (Gemeinde Stein A.Rh.) in der Stadt St.Gallen |  | 1990-08-01 | 1990-08-20 |
 | [213.551](213.551%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20die%20Rentenbez%C3%BCger%20der%20kantonalen%20Lehrerversicherungskasse.md) | Verordnung über die Teuerungszulagen an die Rentenbezüger der kantonalen Lehrerversicherungskasse |  | 1994-12-20 | 1994-12-20 |
 | [213.951](213.951%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20private%20Sonderschulen%20%28Sonderschulverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Staatsbeiträge an private Sonderschulen | Sonderschulverordnung | 2000-01-01 | 2000-01-01 |
