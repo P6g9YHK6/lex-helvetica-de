@@ -1,0 +1,11 @@
+# 📂 SR 0.2: Privatrecht - Zivilrechtspflege - Vollstreckung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.21](0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/) | Personen-, Familien-, Erb- und Sachenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/0.211.112.491.1%20%C3%9Cbereinkommen%20mit%20den%20Bodensee-Uferstaaten%20betreffend%20das%20Verfahren%20bei%20Beurkundung%20von%20Geburts%E2%80%A6%20%281878%29.md">0.211.112.491.1</a> Übereinkommen vom 29. November 1878 zwischen der Schweiz und den Bodensee-Uferstaaten  betreffend das Verfahren bei Beurkundung von Geburts- und Sterbefällen auf dem Bodensee oder wenn eine Leiche aus dem See aufgenommen wird</details> |
