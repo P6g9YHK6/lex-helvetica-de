@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [822.103](822.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20des%20Arbeitsgerichtes%20und%20der%20Kantonalen%E2%80%A6.md) | Beschluss betreffend die Entschädigungen an die Mitglieder des Arbeitsgerichtes und der Kantonalen Schlichtungskommission für Streitigkeiten nach dem Bundesgesetz über die Gleichstellung |  | 1997-01-01 | 1997-01-01 |
 | [822.106](822.106%20Reglement%20%C3%BCber%20die%20Verleihung%20des%20Berufsausweises%20f%C3%BCr%20Baumaschinenf%C3%BChrer%20%28RBB%29.md) | Reglement über die Verleihung des Berufsausweises für Baumaschinenführer | RBB | 2001-10-01 | 2001-10-01 |
 | [822.2](822.2%20Gesetz%20%C3%BCber%20die%20Ruhe%20an%20Sonn-%20und%20Feiertagen.md) | Gesetz über die Ruhe an Sonn- und Feiertagen |  | 1996-05-01 | 1996-05-01 |
+| [822.20](822.20%20Gesetz%20betreffend%20die%20Laden%C3%B6ffnung.md) | Gesetz betreffend die Ladenöffnung |  | 2002-11-01 | 2002-11-01 |
 | [822.200](822.200%20Ausf%C3%BChrungsreglement%20zum%20Gesetze%20%C3%BCber%20die%20Sonn-%20und%20Feiertagsruhe.md) | Ausführungsreglement zum Gesetze über die Sonn- und Feiertagsruhe |  | 1966-12-02 | 1966-12-02 |
 | [822.3](822.3%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Heimarbeit.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über die Heimarbeit |  | 1996-05-01 | 1996-05-01 |
 | [823.210](823.210%20Beschluss%20betreffend%20Zuteilung%20ausl%C3%A4ndischer%20Arbeitskr%C3%A4fte.md) | Beschluss betreffend Zuteilung ausländischer Arbeitskräfte |  | 1982-11-01 | 1982-11-01 |
