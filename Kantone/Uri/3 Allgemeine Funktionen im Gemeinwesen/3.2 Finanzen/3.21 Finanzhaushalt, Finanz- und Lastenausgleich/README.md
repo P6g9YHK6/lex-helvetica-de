@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanz-%20und%20Lastenausgleich%20zwischen%20dem%20Kanton%20und%20den%20Gemeinden%20%28FiLaG%29.md) | Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden | FiLaG | 1996-01-01 | 1996-01-01 |
+| [3.2134](3.2134%20VERORDNUNG%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | VERORDNUNG über den Finanzausgleich | FAV | 2002-08-01 | 2002-08-01 |
 | [3.2136](3.2136%20REGLEMENT%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | REGLEMENT über das Rechnungswesen der Gemeinden |  | 1999-01-01 | 1999-01-01 |
