@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [162](162%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Emmen%2C%20Knutwil%20und%20R%C3%B6merswil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Emmen, Knutwil und Römerswil mit ihrer Einwohnergemeinde |  | 1982-11-22 | 1982-11-22 |
 | [163](163%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mosen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Mosen mit ihrer Einwohnergemeinde |  | 1983-01-31 | 1983-01-31 |
 | [164](164%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ballwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ballwil mit ihrer Einwohnergemeinde |  | 1983-12-06 | 1983-12-06 |
+| [165](165%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Rain%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Rain mit ihrer Einwohnergemeinde |  | 1984-06-26 | 1984-06-26 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
 | [277](277%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20die%20Zusammensetzung%20der%20Berufsgruppen%20des%20Arbeitsgerichtes%E2%80%A6.md) | Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter |  | 1981-07-01 | 1981-07-01 |
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | 1972-01-03 |
