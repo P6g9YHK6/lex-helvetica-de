@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [330.11](330.11%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20sowie%20die%20Schutzaufsicht%20%28Strafvollzugsverordnung%29.md) | Verordnung über den Straf- und Massnahmenvollzug sowie die Schutzaufsicht | Strafvollzugsverordnung | 2000-09-01 | 2000-09-01 |
 | [330.111](330.111%20Ausf%C3%BChrungsbestimmungen%C3%BCber%20die%20Schutzaufsicht.md) | Ausführungsbestimmungenüber die Schutzaufsicht |  | 1992-01-01 | 1992-01-01 |
 | [330.21](330.21%20Gef%C3%A4ngnisordnung.md) | Gefängnisordnung |  | 1985-04-01 | 1985-04-01 |
 | [330.3](330.3%20Konkordat%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen%20nach%20dem%20Schweizerischen%20Strafgesetzbuch%E2%80%A6.md) | Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz |  | 1960-01-01 | 1960-01-01 |
