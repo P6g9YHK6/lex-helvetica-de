@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [700.3](700.3%20Verordnung%20%C3%BCber%20die%20private%20Inanspruchnahme%20%C3%B6ffentlichen%20staatlichen%E2%80%A6%20%28Sondergebrauchsverordnung%29.md) | Verordnung über die private Inanspruchnahme öffentlichen staatlichen Grundes | Sondergebrauchsverordnung | 1996-06-01 | 1996-06-01 |
 | [700.4](700.4%20Verordnung%20%C3%BCber%20den%20Abstand%20von%20Mauern%2C%20Einfriedigungen%20und%20Pflanzen%E2%80%A6%20%28Strassenabstandsverordnung%29.md) | Verordnung über den Abstand von Mauern, Einfriedigungen und Pflanzen von Strassen | Strassenabstandsverordnung | 1987-01-01 | 1987-01-01 |
 | [700.5](700.5%20Normalien%20%C3%BCber%20die%20Anforderungen%20an%20Zug%C3%A4nge%20%28Zugangsnormalien%29.md) | Normalien über die Anforderungen an Zugänge | Zugangsnormalien | 1988-01-01 | 1988-01-01 |
+| [700.7](700.7%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20der%20Baurekurskommissionen%20%28OV%20BRG%29.md) | Verordnung über die Organisation und den Geschäftsgang der Baurekurskommissionen | OV BRG | 1998-01-01 | 1998-01-01 |
