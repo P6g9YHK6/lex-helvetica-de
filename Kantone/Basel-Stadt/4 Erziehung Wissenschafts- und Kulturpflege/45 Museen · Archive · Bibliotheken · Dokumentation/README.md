@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [451](451%20Museen%20und%20Sammlungen/) | Museen und Sammlungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="451%20Museen%20und%20Sammlungen/451.800%20Eintritts-%20und%20Verwaltungs-Ordnung%20des%20Anatomischen%20Museums%20Basel.md">451.800</a> Eintritts- und Verwaltungs-Ordnung des Anatomischen Museums Basel</details> |
 | [452](452%20Archive%20und%20Bibliotheken/) | Archive und Bibliotheken | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="452%20Archive%20und%20Bibliotheken/452.500%20Ordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20des%20Schweizerischen%20Wirtschaftsarchivs%20in%20Basel.md">452.500</a> Ordnung für die Benützung des Schweizerischen Wirtschaftsarchivs in Basel<br>📄 <a href="452%20Archive%20und%20Bibliotheken/452.600%20Ordnung%20f%C3%BCr%20das%20Archiv%20f%C3%BCr%20schweizerische%20Kunstgeschichte.md">452.600</a> Ordnung für das Archiv für schweizerische Kunstgeschichte</details> |
