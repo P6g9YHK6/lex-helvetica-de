@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040601/de"
-version_date: "2004-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 3. Juni 2003)
+vom 18. Dezember 1987  (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^iprg-1] und auf Artikel 64 der Bundesverfassung[^iprg-2], nach Einsicht in eine Botschaft des Bundesrates vom 10. November 1982[^iprg-3],[^iprg-4]
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^iprg-1] und auf Artikel 64 der Bundesverfassung[^iprg-2], nach Einsicht in eine Botschaft des Bundesrates vom 10. November 1982[^iprg-3], [^iprg-4]
 
 beschliesst:
 
@@ -327,7 +327,7 @@ Die Artikel 25–29 gelten sinngemäss für die Anerkennung und Vollstreckung ei
 
 <sup>1</sup> Sieht dieses Gesetz nichts anderes vor, so sind für personenrechtliche Verhältnisse die schweizerischen Gerichte oder Behörden am Wohnsitz zuständig; sie wenden das Recht am Wohnsitz an.
 
-<sup>2</sup> Für Ansprüche aus Persönlichkeitsverletzung gelten die Bestimmungen dieses Gesetzes über unerlaubte Handlungen (Art. 129ff.).
+<sup>2</sup> Für Ansprüche aus Persönlichkeitsverletzung gelten die Bestimmungen dieses Gesetzes über unerlaubte Handlungen (Art. 129 ff.).
 
 ### II. Rechtsfähigkeit
 
@@ -911,13 +911,12 @@ Eine Person kann von Todes wegen verfügen, wenn sie im Zeitpunkt der Verfügung
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Form und die Verfügungsfähigkeit (Art. 93 und 94).
 
-### III. Ausländische Entscheidungen, Massnahmen, Urkunden und Rechte
+### III. Ausländische Entscheidungen, Massnahmen,
 
 #### Art. 96 <a id="art-96"></a>
 
-<sup>1</sup> Ausländische Entscheidungen, Massnahmen und Urkunden, die den Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneten Nachlass werden in der Schweiz anerkannt:
+<sup>1</sup> Ausländische Entscheidungen, Massnahmen und Urkunden, die den Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneten Nachlass werden in der Schweiz anerkannt: a. wenn sie im Staat des letzten Wohnsitzes des Erblassers oder im Staat, dessen Recht er gewählt hat, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie in einem dieser Staaten anerkannt werden, oder
 
-- a. wenn sie im Staat des letzten Wohnsitzes des Erblassers oder im Staat, dessen Recht er gewählt hat, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie in einem dieser Staaten anerkannt werden, oder
 - b. wenn sie Grundstücke betreffen und in dem Staat, in dem sie liegen, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie dort anerkannt werden.
 
 <sup>2</sup> Beansprucht ein Staat für die in seinem Gebiet liegenden Grundstücke des Erblassers die ausschliessliche Zuständigkeit, so werden nur dessen Entscheidungen, Massnahmen und Urkunden anerkannt.
@@ -994,7 +993,7 @@ Der Eigentumsvorbehalt an einer zur Ausfuhr bestimmten beweglichen Sache unterst
 
 #### 3. Besondere Regeln
 
-##### a. Verpfändung
+##### a. Verpfändung von Forderungen, Wertpapieren und anderen Rechten
 
 ###### Art. 105 <a id="art-105"></a>
 
@@ -1281,11 +1280,15 @@ Für Klagen aufgrund eines unmittelbaren Forderungsrechts gegen den Haftpflichtv
 
 #### II. Anwendbares Recht
 
-##### Art. 132 <a id="art-132"></a>
+##### 1. Im allgemeinen
+
+###### a. Rechtswahl
+
+###### Art. 132 <a id="art-132"></a>
 
 Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbaren, dass das Recht am Gerichtsort anzuwenden ist.
 
-##### b. Fehlen einer Rechtswahl
+###### b. Fehlen einer Rechtswahl
 
 ###### Art. 133 <a id="art-133"></a>
 
@@ -1430,7 +1433,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>3</sup> In welcher Währung zu zahlen ist, richtet sich nach dem Recht des Staates, in dem die Zahlung zu erfolgen hat.
 
-#### IV. Verjährung und Erlöschen
+#### IV. Verjährung und Erlöschen einer Forderung
 
 ##### Art. 148 <a id="art-148"></a>
 
@@ -1438,7 +1441,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>2</sup> Bei der Verrechnung untersteht das Erlöschen dem Recht der Forderung, deren Tilgung mit der Verrechnung bezweckt ist.
 
-<sup>3</sup> Die Neuerung, der Erlass- und der Verrechnungsvertrag richten sich nach den Bestimmungen dieses Gesetzes über das auf Verträge anwendbare Recht (Art. 116ff.).
+<sup>3</sup> Die Neuerung, der Erlass- und der Verrechnungsvertrag richten sich nach den Bestimmungen dieses Gesetzes über das auf Verträge anwendbare Recht (Art. 116 ff.).
 
 ### 5. Abschnitt: Ausländische Entscheidungen
 
@@ -1466,7 +1469,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>1</sup> Als Gesellschaften im Sinne dieses Gesetzes gelten organisierte Personenzusammenschlüsse und organisierte Vermögenseinheiten.
 
-<sup>2</sup> Für einfache Gesellschaften, die sich keine Organisation gegeben haben, gilt das auf Verträge anwendbare Recht (Art. 116ff.).
+<sup>2</sup> Für einfache Gesellschaften, die sich keine Organisation gegeben haben, gilt das auf Verträge anwendbare Recht (Art. 116 ff.).
 
 ### II. Zuständigkeit
 
@@ -1517,8 +1520,7 @@ Unter Vorbehalt der Artikel 156–161 bestimmt das auf die Gesellschaft anwendba
 - d. den Namen oder die Firma;
 - e. die Organisation;
 - f. die internen Beziehungen, namentlich diejenigen zwischen der Gesellschaft und ihren Mitgliedern;
-- g. die Haftung aus Verletzung gesellschaftsrechtlicher Vorschriften;
-- h. die Haftung für ihre Schulden;
+- g. die Haftung aus Verletzung gesellschaftsrechtlicher Vorschriften; h. die Haftung für ihre Schulden;
 - i. die Vertretung der aufgrund ihrer Organisation handelnden Personen.
 
 ### IV. Sonderanknüpfungen
@@ -1559,51 +1561,136 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>3</sup> Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur Eintragung in das Handelsregister.
 
-### VI. Verlegung der Gesellschaft vom Ausland in die Schweiz
+### VI. Verlegung, Fusion, Spaltung und Vermögensübertragung
 
-#### 1. Grundsatz
+#### 1. Verlegung der Gesellschaft vom Ausland in die Schweiz
 
-##### Art. 161 <a id="art-161"></a>
+##### a. Grundsatz[^a_grundsatz-1]
+
+[^a_grundsatz-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+###### Art. 161 <a id="art-161"></a>
 
 <sup>1</sup> Eine ausländische Gesellschaft kann sich ohne Liquidation und Neugründung dem schweizerischen Recht unterstellen, wenn das ausländische Recht es gestattet, die Gesellschaft die Voraussetzungen des ausländischen Rechts erfüllt und die Anpassung an eine schweizerische Rechtsform möglich ist.
 
 <sup>2</sup> Der Bundesrat kann die Unterstellung unter das schweizerische Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es erfordern.
 
-#### 2. Massgeblicher Zeitpunkt
+##### b. Massgeblicher Zeitpunkt[^b_massgeblicher_zeitpunkt-1]
 
-##### Art. 162 <a id="art-162"></a>
+[^b_massgeblicher_zeitpunkt-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+###### Art. 162 <a id="art-162"></a>
 
 <sup>1</sup> Eine Gesellschaft, die nach schweizerischem Recht eintragungspflichtig ist, untersteht schweizerischem Recht, sobald sie nachweist, dass sie den Mittelpunkt der Geschäftstätigkeit in die Schweiz verlegt und sich dem schweizerischen Recht angepasst hat.
 
 <sup>2</sup> Eine Gesellschaft, die nach schweizerischem Recht nicht eintragungspflichtig ist, untersteht dem schweizerischen Recht, sobald der Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar ist, eine genügende Beziehung zur Schweiz besteht und die Anpassung an das schweizerische Recht erfolgt ist.
 
-<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch einen Revisionsbericht einer vom Bundesrat hierzu ermächtigten Revisionsstelle nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.
+<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht eines besonders befähigten Revisors im Sinne von Artikel 727b des Obligationenrechts[^art_162-1] nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.[^art_162-2]
 
-### VII. Verlegung der Gesellschaft von der Schweiz ins Ausland
+[^art_162-1]: SR 220 
+[^art_162-2]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
 
-#### 1. Grundsatz
+#### 2. Verlegung der Gesellschaft von der Schweiz ins Ausland
 
-##### Art. 163 <a id="art-163"></a>
+##### Art. 163[^art_163-1] <a id="art-163"></a>
 
-<sup>1</sup> Eine schweizerische Gesellschaft kann sich ohne Liquidation und Neugründung ausländischem Recht unterstellen, wenn sie nachweist:
+<sup>1</sup> Eine schweizerische Gesellschaft kann sich ohne Liquidation und Neugründung dem ausländischen Recht unterstellen, wenn die Voraussetzungen nach schweizerischem Recht erfüllt sind und sie nach dem ausländischen Recht fortbesteht.
 
-- a. dass die Voraussetzungen nach schweizerischem Recht erfüllt sind;
-- b. dass sie nach ausländischem Recht fortbesteht, und
-- c. dass sie unter Hinweis auf die bevorstehende Änderung des Gesellschaftsstatuts ihre Gläubiger öffentlich zur Anmeldung bestehender Ansprüche aufgefordert hat.
+<sup>2</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Änderung des Gesellschaftsstatuts öffentlich zur Anmeldung ihrer Forderungen aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^art_163-2] findet sinngemäss Anwendung.
 
-<sup>2</sup> Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes[^art_163-1] sind vorbehalten.
+<sup>3</sup> Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 1982[^art_163-3] sind vorbehalten.
 
-[^art_163-1]: SR 531 
+[^art_163-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_163-2]: SR 221.301  
+[^art_163-3]: SR 531 
 
-#### 2. Schulden der Gesellschaft
+#### 3. Fusion
 
-##### Art. 164 <a id="art-164"></a>
+##### a. Fusion vom Ausland in die Schweiz
 
-<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn glaubhaft gemacht wird, dass die Gläubiger befriedigt oder ihre Forderungen sichergestellt sind, oder wenn die Gläubiger mit der Löschung einverstanden sind.
+###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
 
-<sup>2</sup> Bis die Gläubiger befriedigt oder ihre Forderungen sichergestellt sind, kann die Gesellschaft für diese in der Schweiz betrieben werden.
+<sup>1</sup> Eine schweizerische Gesellschaft kann eine ausländische Gesellschaft übernehmen (Immigrationsabsorption) oder sich mit ihr zu einer neuen schweizerischen Gesellschaft zusammenschliessen (Immigrationskombination), wenn das auf die ausländische Gesellschaft anwendbare Recht dies gestattet und dessen Voraussetzungen erfüllt sind.
 
-### VIII. Ausländische Entscheidungen
+<sup>2</sup> Im Übrigen untersteht die Fusion dem schweizerischen Recht.
+
+[^art_163a-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+##### b. Fusion von der Schweiz ins Ausland
+
+###### Art. 163b[^art_163b-1] <a id="art-163b"></a>
+
+<sup>1</sup> Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehmen (Emigrationsabsorption) oder sich mit ihr zu einer neuen ausländischen Gesellschaft zusammenschliessen (Emigrationskombination), wenn die schweizerische Gesellschaft nachweist, dass:
+
+- a. mit der Fusion ihre Aktiven und Passiven auf die ausländische Gesellschaft übergehen; und
+- b. die Anteils- oder Mitgliedschaftsrechte in der ausländischen Gesellschaft angemessen gewahrt bleiben.
+
+<sup>2</sup> Die schweizerische Gesellschaft hat alle Vorschriften des schweizerischen Rechts zu erfüllen, die für die übertragende Gesellschaft gelten.
+
+<sup>3</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Fusion in der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^art_163b-2] findet sinngemäss Anwendung.
+
+<sup>4</sup> Im Übrigen untersteht die Fusion dem Recht der übernehmenden ausländischen Gesellschaft.
+
+[^art_163b-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_163b-2]: SR 221.301  
+
+##### c. Fusionsvertrag
+
+###### Art. 163c[^art_163c-1] <a id="art-163c"></a>
+
+<sup>1</sup> Der Fusionsvertrag hat den zwingenden gesellschaftsrechtlichen Vorschriften der auf die beteiligten Gesellschaften anwendbaren Rechte mit Einschluss der Formvorschriften zu entsprechen.
+
+<sup>2</sup> Im Übrigen untersteht der Fusionsvertrag dem von den Parteien gewählten Recht. Bei Fehlen einer Rechtswahl untersteht der Fusionsvertrag dem Recht des Staates, mit dem er am engsten zusammenhängt. Es wird vermutet, der engste Zusammenhang bestehe mit dem Staat, dessen Rechtsordnung die übernehmende Gesellschaft untersteht.
+
+[^art_163c-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+#### 4. Spaltung und Vermögensübertragung
+
+##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
+
+<sup>1</sup> Auf die Spaltung und die Vermögensübertragung, an welchen eine schweizerische und eine ausländische Gesellschaft beteiligt sind, finden die Vorschriften dieses Gesetzes über die Fusion sinngemäss Anwendung. Artikel 163b Absatz 3 findet keine Anwendung auf die Vermögensübertragung.
+
+<sup>2</sup> Im Übrigen unterstehen die Spaltung und die Vermögensübertragung dem Recht der sich spaltenden oder der ihr Vermögen auf einen anderen Rechtsträger übertragenden Gesellschaft.
+
+[^art_163d-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+#### 5. Gemeinsame Bestimmungen
+
+##### a. Löschung im Handelsregister
+
+###### Art. 164[^art_164-1] <a id="art-164"></a>
+
+<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn durch einen Bericht eines besonders befähigten Revisors bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^art_164-2] sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.
+
+<sup>2</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so muss überdies:
+
+- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und b. ein besonders befähigter Revisor bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
+
+[^art_164-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_164-2]: SR 221.301  
+
+##### b. Betreibungsort und Gerichtsstand
+
+###### Art. 164a[^art_164a-1] <a id="art-164a"></a>
+
+<sup>1</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so kann die Klage auf Überprüfung der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des Fusionsgesetzes vom 3. Oktober 2003[^art_164a-2] auch am schweizerischen Sitz des übertragenden Rechtsträgers erhoben werden.
+
+<sup>2</sup> Der bisherige Betreibungsort und Gerichtsstand in der Schweiz bleibt bestehen, bis die Forderungen der Gläubiger oder Anteilsinhaber sichergestellt oder befriedigt sind.
+
+[^art_164a-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+[^art_164a-2]: SR 221.301 
+
+##### c. Verlegung, Fusion, Spaltung und Vermögensübertragung im Ausland
+
+###### Art. 164b[^art_164b-1] <a id="art-164b"></a>
+
+Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländische Rechtsordnung und die Fusion, Spaltung und Vermögensübertragung zwischen ausländischen Gesellschaften werden in der Schweiz als gültig anerkannt, wenn sie nach den beteiligten Rechtsordnungen gültig sind.
+
+[^art_164b-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
+
+### VII. Ausländische Entscheidungen[^vii_ausländische_entscheidungen-1]
+
+[^vii_ausländische_entscheidungen-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
 
 #### Art. 165 <a id="art-165"></a>
 
@@ -1961,9 +2048,7 @@ Für Begehren auf Anerkennung oder Vollstreckung ausländischer Entscheide, die 
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Datum des Inkrafttretens: 1. Januar 1989<sup>31</sup>
-
-<sup>31</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) Anhang
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Anhang
 
 #### Aufhebung und Änderung des geltenden Bundesrechts
 
@@ -1974,7 +2059,7 @@ Es werden aufgehoben:
 - a. das Bundesgesetz vom 25. Juni 1891[^i_aufhebung_des_geltenden_bundesrechts-1] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
 - b. Artikel 418b Absatz 2 des Obligationenrechts[^i_aufhebung_des_geltenden_bundesrechts-2];
 - c. Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
-- d. Artikel 85 des Strassenverkehrsgesetzes[^i_aufhebung_des_geltenden_bundesrechts-3];
+- d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
 - g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975[^i_aufhebung_des_geltenden_bundesrechts-6] über den Schutz von Pflanzenzüchtungen.
@@ -1983,65 +2068,69 @@ Es werden aufgehoben:
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
 [^i_aufhebung_des_geltenden_bundesrechts-3]: SR 741.01 
 [^i_aufhebung_des_geltenden_bundesrechts-4]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74]. 
-[^i_aufhebung_des_geltenden_bundesrechts-5]: SR 232.12 
+[^i_aufhebung_des_geltenden_bundesrechts-5]: [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]. 
 [^i_aufhebung_des_geltenden_bundesrechts-6]: SR 232.16 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG. 
 
 #### II. Änderung des geltenden Bundesrechts
 
-1\. Bundesrechtspflegegesetz<sup>38</sup>
+##### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943<sup>55</sup>
 
-##### Art. 43 Randtitel und Abs. 1 <a id="art-43-2"></a>
-
-…
-
-##### Art. 43a <a id="art-43a"></a>
+###### Art. 43 Randtitel und Abs. 1 <a id="art-43-2"></a>
 
 …
 
-##### Art. 48 Abs. 1<sup>bis</sup> <a id="art-48-2"></a>
+###### Art. 43a <a id="art-43a"></a>
 
-... Art. 49
-
-…
-
-##### Art. 50 Abs. 1<sup>bis</sup> <a id="art-50-2"></a>
+... Art. 48 Abs. 1<sup>bis</sup>
 
 …
 
-##### Art. 55 Abs. 1 Bst. c <a id="art-55-2"></a>
+###### Art. 49 <a id="art-49-2"></a>
 
 …
 
-##### Art. 60 Abs. 1 Bst. c[^art_60-1] <a id="art-60-2"></a>
+###### Art. 50 Abs. 1<sup>bis</sup> <a id="art-50-2"></a>
+
+…
+
+###### Art. 55 Abs. 1 Bst. c <a id="art-55-2"></a>
+
+…
+
+###### Art. 60 Abs. 1 Bst. c[^art_60-1] <a id="art-60-2"></a>
 
 …
 
 [^art_60-1]: Dieser Art. ist heute aufgehoben. 
 
-##### Art. 61 Abs. 1[^art_61-1] <a id="art-61-2"></a>
+###### Art. 61 Abs. 1[^art_61-1] <a id="art-61-2"></a>
 
 …
 
 [^art_61-1]: Dieser Art. ist heute aufgehoben. 
 
-##### Art. 68 Abs. 1 und 1<sup>bis</sup> <a id="art-68-2"></a>
+###### Art. 68 Abs. 1 und 1<sup>bis</sup> <a id="art-68-2"></a>
 
 …
 
-##### Art. 85 Bst. c <a id="art-85-2"></a>
+###### Art. 85 Bst. c <a id="art-85-2"></a>
 
 …
 
-<sup>2.</sup> Bundesgesetz vom 25. Juni 1954[^art_85-2] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195458_betref-1] betreffend die Erfindungspatente
 
-[^art_85-2]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195458_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-##### Art. 75 Abs. 1 Bst. b <a id="art-75-2"></a>
+###### Art. 75 Abs. 1 Bst. b <a id="art-75-2"></a>
+
+…
+
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>59</sup>
+
+###### Art. 2 Abs. 2 <a id="art-2-2"></a>
 
 …
 
-<sup>3.</sup> Bundeszivilprozess<sup>42</sup>
+Datum des Inkrafttretens: 1. Januar 198948
 
-##### Art. 2 Abs. 2 <a id="art-2-2"></a>
-
-…
+<sup>48</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
