@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [170.5](170.5%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Bekanntmachungen.md) | Gesetz über die öffentlichen Bekanntmachungen |  | 1991-01-01 | 1991-01-01 |
 | [170.7](170.7%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28TG%20DSG%29.md) | Gesetz über den Datenschutz | TG DSG | 1989-01-01 | 1989-01-01 |
 | [170.71](170.71%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20den%20Datenschutz%20%28Datenschutzverordnung%2C%20TG%20DSV%29.md) | Verordnung des Regierungsrates über den Datenschutz | Datenschutzverordnung, TG DSV | 1989-01-01 | 1989-01-01 |
