@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [869.205](869.205%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%20einer%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten einer Alterssiedlung der Christoph Merian Stiftung auf dem Sesselacker |  | 1963-04-18 | 1963-04-18 |
 | [869.209](869.209%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten von Alterswohnungen des Vereins für Kranken- und Hauspflege St. Matthäus am Bläsiring 98 |  | 1964-10-08 | 1964-10-08 |
 | [869.301](869.301%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%20eines%20Wohn%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten eines Wohn- und Freizeitheimes des Christlichen Vereins junger Frauen Basel am Spalentorweg 10 |  | 1964-01-31 | 1964-01-31 |
+| [869.560](869.560%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten eines Lehrlingsheimes der Stiftung zugunsten eines Lehrlingsheimes und CVJM-Hauses an der Gempenstrasse 64 in Basel |  | 1965-01-29 | 1965-01-29 |
