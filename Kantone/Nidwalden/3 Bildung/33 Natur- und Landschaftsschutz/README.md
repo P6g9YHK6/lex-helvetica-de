@@ -1,0 +1,11 @@
+# 📂 NW 33: Natur- und Landschaftsschutz
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [333](333%20Tierschutz/) | Tierschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="333%20Tierschutz/333.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Tierschutz%20%28Tierschutzverordnung%29.md">333.1</a> Einführungsverordnung zur Bundesgesetzgebung über den Tierschutz<br>📄 <a href="333%20Tierschutz/333.1_Anhang%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Anhang%20-%20Geb%C3%BChrentarif%2C%20Tierschutzverordnung%29.md">333.1_Anhang</a> Einführungsverordnung zur Bundesgesetzgebung über den Tierschutz (Anhang: Gebührentarif)</details> |
