@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [871](871%20Feuerpolizei/) | Feuerpolizei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="871%20Feuerpolizei/871.15%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungen%20f%C3%BCr%20Feuerwehrdienst%20im%20regionalen%20St%C3%BCtzpunkt.md">871.15</a> Verordnung über die Entschädigungen für Feuerwehrdienst im regionalen Stützpunkt<br>📄 <a href="871%20Feuerpolizei/871.16%20Tarif%20f%C3%BCr%20die%20Schadenbek%C3%A4mpfung.md">871.16</a> Tarif für die Schadenbekämpfung<br>📄 <a href="871%20Feuerpolizei/871.3%20Geb%C3%BChrentarif%20f%C3%BCr%20den%20Feuerschutz%20%28VGTE%29.md">871.3</a> Gebührentarif für den Feuerschutz</details> |
 | [872](872%20Feuerwehr/) | Feuerwehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="872%20Feuerwehr/872.1%20Gesetz%20%C3%BCber%20Beitragsleistung%20von%20Feuerversicherungsgesellschaften%20zu%20Feuerl%C3%B6schzwecken.md">872.1</a> Gesetz über Beitragsleistung von Feuerversicherungsgesellschaften zu Feuerlöschzwecken</details> |
-| [873](873%20Geb%C3%A4udeversicherung/) | Gebäudeversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="873%20Geb%C3%A4udeversicherung/873.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20zur%20Verh%C3%BCtung%20von%20Elementarsch%C3%A4den%20%28VBVE%29.md">873.12</a> Verordnung über Beiträge zur Verhütung von Elementarschäden</details> |
+| [873](873%20Geb%C3%A4udeversicherung/) | Gebäudeversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="873%20Geb%C3%A4udeversicherung/873.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20zur%20Verh%C3%BCtung%20von%20Elementarsch%C3%A4den%20%28VBVE%29.md">873.12</a> Verordnung über Beiträge zur Verhütung von Elementarschäden<br>📄 <a href="873%20Geb%C3%A4udeversicherung/873.13%20Beschluss%20der%20Verwaltungskommission%20der%20Geb%C3%A4udeversicherungsanstalt%20%C3%BCber%20den%20Pr%C3%A4mienansatz%E2%80%A6.md">873.13</a> Beschluss der Verwaltungskommission der Gebäudeversicherungsanstalt über den Prämienansatz der Gebäudeversicherung</details> |
