@@ -3,195 +3,147 @@ canton: "LU"
 nr: "801"
 title: "Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes"
 link: "https://www.lexfind.ch/fe/de/tol/11185"
-version_date: "1982-01-01"
+version_date: "1995-07-01"
 type: "Verordnung"
 in_force_since: "1982-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes
+Verordnung über den Geschäftskreis des Sanitätsratesund des Kantonsarztes
 
-\* vom 10. November 1923
+vom 10. November 1923<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-in Ausführung des § 4 lit. a und b des Gesetzes über das Gesundheitswesen vom 25. Juni 1923 ,
-
-<sup>1</sup>
+in Ausführung des § 4 lit. a und b des Gesetzes über das Gesundheitswesen vom 25.Juni 1923 <sup>1</sup>  ,
 
 beschliesst:
 
-## A. Der Sanitätsrat
+A. Der Sanitätsrat
 
-### § 1 <a id="art-1"></a>
+# § 1 <a id="art-1"></a>
 
-## Die Mitglieder und Stellvertreter des Sanitätsrates müssen diplomierte Ärzte sein.
+<sup>1</sup> Die Mitglieder und Stellvertreter des Sanitätsrates müssen diplomierte Ärzte sein.
 
-<sup>1</sup>
+<sup>2</sup> Der Regierungsrat wählt auf Vorschlag des Gesundheits- und Sozialdepartementes <sup>2</sup>   den Präsidenten und den Vizepräsidenten. Der Kantonsarzt ist von Amtes wegen Sekretär des Sanitätsrates <sup>3</sup>  .
 
-## Der Regierungsrat wählt auf Vorschlag des Gemeinde- und Sanitätsdepartementes<sup>2</sup> den Präsidenten und
+## § 2 <a id="art-2"></a>
 
-<sup>2</sup>
+<sup>1</sup> Der Sanitätsrat erstellt die medizinischen Obergutachten. Der Präsident ist befugt, wenn die Wichtigkeit der Sache es als angezeigt erscheinen lässt, die Stellvertreter mitwirken zu lassen.
 
-## den Vizepräsidenten. Der Kantonsarzt ist von Amtes wegen Sekretär des Sanitätsrates<sup>3</sup> .
+<sup>2</sup> Bei Beurteilung streitiger Geisteszustände kann der Direktor der kantonalen Irrenanstalt <sup>4</sup>   mit beratender Stimme beigezogen werden. Wenn es zur Abklärung des Sachverhaltes nötig erscheint, sind die zu beurteilenden Personen zur Beobachtung in die Irrenanstalt <sup>4</sup>   zu versetzen.
 
-### § 2 <a id="art-2"></a>
+<sup>3</sup> Die Behörden, welche Obergutachten verlangen, haben die betreffenden Untersuchungsakten sowie bestimmte Fragen, welche beantwortet werden sollen, vorzulegen.
 
-## Der Sanitätsrat erstellt die medizinischen Obergutachten. Der Präsident ist befugt, wenn die Wichtigkeit der
+## § 3 <a id="art-3"></a>
 
-<sup>1</sup>
+Der Sanitätsrat kann vom Gesundheits- und Sozialdepartement bei der Vorbereitung von gesetzlichen Erlassen, Verordnungen, Reglementen und andern wichtigen Verfügungen betreffend das Gesundheitswesen beigezogen werden.
 
-## Sache es als angezeigt erscheinen lässt, die Stellvertreter mitwirken zu lassen.
-
-## Bei Beurteilung streitiger Geisteszustände kann der Direktor der kantonalen Irrenanstalt<sup>4</sup> mit beratender
-
-<sup>2</sup>
-
-## Stimme beigezogen werden. Wenn es zur Abklärung des Sachverhaltes nötig erscheint, sind die zu beurteilenden Personen zur Beobachtung in die Irrenanstalt<sup>4</sup> zu versetzen.
-
-## Die Behörden, welche Obergutachten verlangen, haben die betreffenden Untersuchungsakten sowie
-
-<sup>3</sup>
-
-## bestimmte Fragen, welche beantwortet werden sollen, vorzulegen.
-
-### § 3 <a id="art-3"></a>
-
-Der Sanitätsrat kann vom Gemeinde- und Sanitätsdepartement bei der Vorbereitung von gesetzlichen Erlassen, Verordnungen, Reglementen und andern wichtigen Verfügungen betreffend das Gesundheitswesen beigezogen werden.
-
-### § 4 <a id="art-4"></a>
+## § 4 <a id="art-4"></a>
 
 Er hat bei der Festsetzung des Tarifes betreffend die ärztliche Behandlung armer Kranker und der Hebammengebühren bei armen Gebärenden und Wöchnerinnen mitzuwirken und den kantonalen Tarif der ärztlichen Leistungen und der Arzneien für die vom Bunde anerkannten Krankenkassen zu begutachten.
 
-### § 5 <a id="art-5"></a>
+## § 5 <a id="art-5"></a>
 
 Er entscheidet über das Mass streitiger Forderungen von Ärzten und Hebammen und stellt seine Anträge betreffend die vom Kantonsarzte beanstandeten armenärztlichen Rechnungen.
 
-### § 6 <a id="art-6"></a>
+## § 6 <a id="art-6"></a>
 
-Er begutachtet Fälle von Entzug der Bewilligung zur Ausübung des Berufes von Ärzten, Apothekern und Hebammen. § 7
+Er begutachtet Fälle von Entzug der Bewilligung zur Ausübung des Berufes von Ärzten, Apothekern und Hebammen.
 
-## Der Sanitätsrat hat überdies alle andern Fragen und Geschäfte auf dem Gebiete des Gesundheitswesens zu begutachten, die ihm vom Gemeinde- und Sanitätsdepartement zugewiesen werden.
+## § 7 <a id="art-7"></a>
 
-## Der Chef des Gemeinde- und Sanitätsdepartementes kann an den Sitzungen des Sanitätsrates teilnehmen.
+<sup>1</sup> Der Sanitätsrat hat überdies alle andern Fragen und Geschäfte auf dem Gebiete des Gesundheitswesens zu begutachten, die ihm vom Gesundheits- und Sozialdepartement zugewiesen werden.
 
-<sup>2</sup>
+<sup>2</sup> Der Chef des Gesundheits- und Sozialdepartementes kann an den Sitzungen des Sanitätsrates teilnehmen.
 
-## Der Präsident ist befugt, den Kantonsarzt zu den Verhandlungen des Kollegiums mit beratender Stimme
+<sup>3</sup> Der Präsident ist befugt, den Kantonsarzt zu den Verhandlungen des Kollegiums mit beratender Stimme beizuziehen.
 
-<sup>3</sup>
+## § 8 <a id="art-8"></a>
 
-## beizuziehen.
+Alle Aufträge und Anfragen an den Sanitätsrat, mit Ausnahme jener der medizinischen Obergutachten, sind an das Gesundheits- und Sozialdepartement zu richten.
 
-### § 8 <a id="art-8"></a>
+B. Der Kantonsarzt
 
-Alle Aufträge und Anfragen an den Sanitätsrat, mit Ausnahme jener der medizinischen Obergutachten, sind an das Gemeinde- und Sanitätsdepartement zu richten.
+## § 9 <a id="art-9"></a>
 
-## B. Der Kantonsarzt
+<sup>1</sup> Der Kantonsarzt steht unmittelbar unter dem Chef des Gesundheits- und Sozialdepartementes und hat alle ihm von demselben zugewiesenen Geschäfte vorzubereiten und zu besorgen.
 
-### § 9 <a id="art-9"></a>
+<sup>2</sup> Er ist verpflichtet, die Lehren und Fortschritte der Hygiene sich zu eigen zu machen, diesen im Gebiete des Kantons nach Möglichkeit Nachachtung zu verschaffen und die Tätigkeit von Behörden, Vereinen und Privaten zur Hebung der Volksgesundheit zu unterstützen.
 
-## Der Kantonsarzt steht unmittelbar unter dem Chef des Gemeinde- und Sanitätsdepartementes und hat alle
-
-<sup>1</sup>
-
-## ihm von demselben zugewiesenen Geschäfte vorzubereiten und zu besorgen.
-
-## Er ist verpflichtet, die Lehren und Fortschritte der Hygiene sich zu eigen zu machen, diesen im Gebiete des
-
-<sup>2</sup>
-
-## Kantons nach Möglichkeit Nachachtung zu verschaffen und die Tätigkeit von Behörden, Vereinen und Privaten zur Hebung der Volksgesundheit zu unterstützen.
-
-### § 10<sup>5</sup> <a id="art-10"></a>
+## § 10 <sup>5</sup> <a id="art-10"></a>
 
 Der Kantonsarzt überwacht das gesamte Gesundheitswesen, mit Ausnahme der Lebensmittelpolizei und des Veterinärwesens.
 
-### § 11<sup>6</sup> <a id="art-11"></a>
+## § 11 <sup>6</sup> <a id="art-11"></a>
 
 Er erstellt die Entwürfe von gesetzlichen Erlassen, Verordnungen, Verfügungen, Kreisschreiben, Beschwerde- und Rekursentscheiden und sonstigen Korrespondenzen betreffend das Gesundheitswesen.
 
-### § 12 <a id="art-12"></a>
+## § 12 <a id="art-12"></a>
 
-## Er prüft die Fähigkeitsausweise der Ärzte, Zahnärzte, Apotheker, Hebammen, des medizinischen
+<sup>1</sup> Er prüft die Fähigkeitsausweise der Ärzte, Zahnärzte, Apotheker, Hebammen, des medizinischen Hilfspersonals und der Drogisten und führt die bezüglichen Verzeichnisse, über deren Anlage das Gesundheits- und Sozialdepartement besondere Vorschriften erlässt.
 
-<sup>1</sup>
+<sup>2</sup> Er überwacht mit den Amtsärzten die Berufsausübung der obgenannten Personen.
 
-## Hilfspersonals und der Drogisten und führt die bezüglichen Verzeichnisse, über deren Anlage das Gemeinde- und Sanitätsdepartement besondere Vorschriften erlässt.
-
-## Er überwacht mit den Amtsärzten die Berufsausübung der obgenannten Personen.
-
-<sup>2</sup>
-
-### § 13 <a id="art-13"></a>
+## § 13 <a id="art-13"></a>
 
 Er überwacht und sorgt für den Vollzug der eidgenössischen und kantonalen gesetzlichen Vorschriften betreffend die öffentliche Gesundheitspflege und die Gesundheitspolizei.
 
-### § 14 <a id="art-14"></a>
+## § 14 <a id="art-14"></a>
 
-Er besorgt mit den Amtsärzten die Verhütung und Bekämpfung der übertragbaren Krankheiten, überwacht mit ihnen die Erfüllung der Anzeigepflicht der Ärzte und arbeitet alljährlich den Entwurf für die Anordnung der öffentlichen Schutzpockenimpfung aus. § 15
+Er besorgt mit den Amtsärzten die Verhütung und Bekämpfung der übertragbaren Krankheiten, überwacht mit ihnen die Erfüllung der Anzeigepflicht der Ärzte und arbeitet alljährlich den Entwurf für die Anordnung der öffentlichen Schutzpockenimpfung aus.
+
+## § 15 <a id="art-15"></a>
 
 Er leitet die Massnahmen gegen das Kurpfuschertum, überwacht die Ankündigung und den Verkauf von Geheimmitteln, medizinischen Spezialitäten und Apparaten und stellt Anträge betreffend die Erteilung oder Verweigerung daheriger Bewilligungen.
 
-### § 16 <a id="art-16"></a>
+## § 16 <a id="art-16"></a>
 
-## Er arbeitet alljährlich den Entwurf zum Beschluss des Regierungsrates betreffend die Ausübung der
+<sup>1</sup> Er arbeitet alljährlich den Entwurf zum Beschluss des Regierungsrates betreffend die Ausübung der armenärztlichen Praxis im kommenden Jahre aus.
 
-<sup>1</sup>
+<sup>2</sup> Er besorgt die Kontrolle der Armenarztrechnungen und leitet die zu beanstandenden Rechnungen an den Sanitätsrat.
 
-## armenärztlichen Praxis im kommenden Jahre aus.
-
-## Er besorgt die Kontrolle der Armenarztrechnungen und leitet die zu beanstandenden Rechnungen an den
-
-<sup>2</sup>
-
-## Sanitätsrat.
-
-### § 17 <a id="art-17"></a>
+## § 17 <a id="art-17"></a>
 
 Er ordnet die alljährlichen Hebammenwiederholungsprüfungen an, führt an Hand der daherigen Berichterstattungen der Amtsärzte die Hebammenkontrolle, stellt nach Einvernahme des betreffenden Amtsarztes seine Anträge für die Einberufung zu Wiederholungskursen an Hebammenschulen und bereitet die Zuteilung der Hebammenwartgelder vor.
 
-### § 18 <a id="art-18"></a>
+## § 18 <a id="art-18"></a>
 
 Er begutachtet mit dem betreffenden Amtsarzte die Neuanlage und die Erweiterung öffentlicher Friedhöfe und führt mit ihm die Aufsicht über das Friedhof- und das Bestattungswesen.
 
-### 7
+## § 19 <a id="art-19"></a>
 
-#### § 19 <a id="art-19"></a>
+Er kann mit dem Untersuche der gesundheitlichen Einrichtungen und des Gesundheitsdienstes in Schulhäusern, Armenanstalten <sup>7</sup>   und Kinderasylen <sup>7</sup>   beauftragt werden.
 
-Er kann mit dem Untersuche der gesundheitlichen Einrichtungen und des Gesundheitsdienstes in Schulhäusern, Armenanstalten  und
+## § 20 <sup>8</sup> <a id="art-20"></a>
 
-## Kinderasylen<sup>7</sup> beauftragt werden.
-
-### § 20 <sup>8</sup> <a id="art-20"></a>
-
-### § 21 <a id="art-21"></a>
+## § 21 <a id="art-21"></a>
 
 Er erstellt die Statistik der übertragbaren Krankheiten und die Geburtsstatistik nach den Hebammentabellen.
 
-### § 22 <a id="art-22"></a>
+## § 22 <a id="art-22"></a>
 
 Er erstellt alljährlich einen Bericht über die Betätigung des Sanitätsrates sowie über seine eigenen amtlichen Verrichtungen, in welchen die eidgenössische Sterbestatistik, soweit sie den Kanton betrifft, aufzunehmen ist.
 
-### § 23 <a id="art-23"></a>
+## § 23 <a id="art-23"></a>
 
-Dem Kantonsarzte können durch das Gemeinde- und Sanitätsdepartement auch weitere Aufgaben auf dem Gebiete des Gesundheitswesens zugewiesen werden. Wenn seine Anstellung im Nebenamte erfolgt, so ist er berechtigt, die ärztliche Praxis auszuüben, soweit seine Amtspflichten dadurch nicht Schaden nehmen.
+Dem Kantonsarzte können durch das Gesundheits- und Sozialdepartement auch weitere Aufgaben auf dem Gebiete des Gesundheitswesens zugewiesen werden. Wenn seine Anstellung im Nebenamte erfolgt, so ist er berechtigt, die ärztliche Praxis auszuüben, soweit seine Amtspflichten dadurch nicht Schaden nehmen.
 
-### Nr. der Art der Änderung Änderung
-
-#### § 24 <a id="art-24"></a>
+## § 24 <a id="art-24"></a>
 
 Diese Verordnung ist durch das Kantonsblatt bekannt zu machen, in die Sammlung der Verordnungen aufzunehmen und urschriftlich ins Staatsarchiv niederzulegen.
 
 Luzern, 10. November 1923
 
-Namens des Regierungsrates Der Schultheiss: Zust
+Namens des Regierungsrates
+
+Der Schultheiss: Zust
 
 Der Staatsschreiber: Segesser * V X 24
 
-G X 532. Aufgehoben durch das Gesundheitsgesetz vom 29. Juni 1981 (SRL Nr. 800).
+1 G X 532. Aufgehoben durch das Gesundheitsgesetz vom 29. Juni 1981 (SRL Nr. 800).
 
-2 Gemäss Änderung vom 11. Dezember 1961 (V XVI 318) wurde die Bezeichnung «Polizeidepartement» durch «Gemeinde- und Sanitätsdepartement» ersetzt. Durch Änderung vom 30. März 1971 von § 77 des Organisationsgesetzes (G XVIII 64) wurde dieses Doppeldepartement aufgehoben und das Sanitätswesen dem Sanitätsdepartement übertragen. In den §§ 1, 3, 7, 8, 9, 12 und 23 tritt daher die Bezeichnung «Sanitätsdepartement» anstelle von «Gemeinde- und Sanitätsdepartement».
+2 Departementsbezeichnung in den §§ 1, 3, 7–9, 12 und 23 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
 3 Nach § 5 Abs. 1 des Gesundheitsgesetzes vom 29. Juni 1981 (SRL Nr. 800) wird dem Sanitätsrat ein rechtskundiger Sekretär beigegeben.
 
@@ -205,9 +157,9 @@ G X 532. Aufgehoben durch das Gesundheitsgesetz vom 29. Juni 1981 (SRL Nr. 800).
 
 8 Aufgehoben durch VV zum BG betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen vom 26. Juli 1968 (SRL Nr. 843). Tabelle der Änderungen der Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes vom 10. November 1923 (V X 24)
 
-| Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | | |
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
 |---|---|---|---|---|---|---|
-| Jahrgang | Band |
+| Änderung | Jahrgang | Band | Änderung |
 | Seite | Seite |
 | 1. | V über die Ab- | 11. 12. 61 | K 1961 1276 | V XVI 318 | §§ 1, 3, 7, 8, 9, 12, 23 | geändert |
 

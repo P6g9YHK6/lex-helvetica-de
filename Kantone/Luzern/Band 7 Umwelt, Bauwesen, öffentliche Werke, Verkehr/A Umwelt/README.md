@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Bereiche
 
@@ -17,8 +17,11 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [306](306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md) | Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft |  | 1958-07-15 | 1958-07-15 |
+| [310](310%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Luzern.md) | Reglement über die Organisation des Amtsstatthalteramtes Luzern |  | 1995-07-01 | 1995-07-01 |
+| [312](312%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Pikettdienst%20der%20Jugendanwaltschaft%20des%20Kantons%20Luzern.md) | Reglement über die Organisation und den Pikettdienst der Jugendanwaltschaft des Kantons Luzern |  | 1995-07-01 | 1995-07-01 |
 | [313](313%20Verordnung%20betreffend%20die%20Kontrolle%20der%20Jugendanwaltschaft%20durch%20die%20Staatsanwaltschaft.md) | Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft |  | 1987-02-21 | 1987-02-21 |
 | [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
+| [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
 | [401a](401a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20--%20401m.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen --> 401m |  | 1995-01-01 | 1995-01-01 |
