@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [31](31%20Strafrecht/) | Strafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="31%20Strafrecht/315.1%20Verordnung%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten%20%28VOHG%29.md">315.1</a> Verordnung betreffend Einführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten</details> |
 | [32](32%20Strafprozess/) | Strafprozess | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="32%20Strafprozess/321.3%20Vollziehungsverordnung%20zu%20Art.%2057%20StGB%20betreffend%20die%20Friedensb%C3%BCrgschaft.md">321.3</a> Vollziehungsverordnung zu Art. 57 StGB betreffend die Friedensbürgschaft</details> |
 | [33](33%20Strafvollzug/) | Strafvollzug | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Strafvollzug/332%20Vereinbarungen%2C%20Konkordate/">332</a> Vereinbarungen, Konkordate (6)</details> |
