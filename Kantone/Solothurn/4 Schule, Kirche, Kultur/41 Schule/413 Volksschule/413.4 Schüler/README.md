@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.451](413.451%20Reglement%20zum%20%C3%9Cbertritt%20von%20der%20Primarstufe%20in%20die%20Sekundarstufe%20I.md) | Reglement zum Übertritt von der Primarstufe in die Sekundarstufe I |  | 1995-08-01 | 1995-08-01 |
+| [413.461](413.461%20Weisungen%20%C3%BCber%20die%20Begutachtung%20und%20Bewilligung%20von%20Dispensationsgesuchen%20vom%20Schulbesuch%E2%80%A6.md) | Weisungen über die Begutachtung und Bewilligung von Dispensationsgesuchen vom Schulbesuch an Volksschulen |  | 1997-08-14 | 1997-08-14 |
