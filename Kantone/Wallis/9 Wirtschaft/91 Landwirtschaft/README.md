@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [915.100](915.100%20Reglement%20betreffend%20die%20F%C3%A4higkeitspr%C3%BCfung%20im%20Beruf%20als%20Landwirt%20f%C3%BCr%20die%20Sch%C3%BCler%2C%20welche%E2%80%A6.md) | Reglement betreffend die Fähigkeitsprüfung im Beruf als Landwirt für die Schüler, welche die kantonale Landwirtschaftliche Schule von Châteauneuf besucht haben |  | 1983-05-18 | 1983-05-18 |
+| [915.102](915.102%20Reglement%20betreffend%20die%20Lehrlingspr%C3%BCfung%20im%20Rebbau.md) | Reglement betreffend die Lehrlingsprüfung im Rebbau |  | 1983-05-18 | 1983-05-18 |
 | [916.110](916.110%20Reglement%20betreffend%20die%20Organisation%20der%20kantonalen%20Getreidezentrale.md) | Reglement betreffend die Organisation der kantonalen Getreidezentrale |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
 | [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 1925-01-01 |
