@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [522](522%20Polizeiliche%20Zusammenarbeit/) | Polizeiliche Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="522%20Polizeiliche%20Zusammenarbeit/522.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">522.1</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit</details> |
 | [525](525%20Hundepolizei/) | Hundepolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="525%20Hundepolizei/525.1%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20%28Hundegesetz%29.md">525.1</a> Gesetz über das Halten von Hunden<br>📄 <a href="525%20Hundepolizei/525.11%20Verordnung%20zum%20Hundegesetz%20%28HuV%29.md">525.11</a> Verordnung zum Hundegesetz vom 27. April 1969</details> |
-| [527](527%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="527%20Fischerei/527.4%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern.md">527.4</a> Vereinbarung über die Fischerei in den Grenzgewässern</details> |
+| [527](527%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="527%20Fischerei/527.3%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.%20Gallen%E2%80%A6.md">527.3</a> Interkantonale Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St. Gallen über die fischereiliche Zuständigkeit in den Grenzgewässern<br>📄 <a href="527%20Fischerei/527.4%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern.md">527.4</a> Vereinbarung über die Fischerei in den Grenzgewässern</details> |
