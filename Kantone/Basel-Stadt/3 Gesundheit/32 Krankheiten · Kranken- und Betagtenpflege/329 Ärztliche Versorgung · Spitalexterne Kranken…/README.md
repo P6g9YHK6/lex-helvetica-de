@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [329.200](329.200%20Grossratsbeschluss%20betreffend%20die%20%C3%A4rztliche%20Versorgung%20der%20Bev%C3%B6lkerung%20in%20den%20Aussenquartieren%E2%80%A6.md) | Grossratsbeschluss betreffend die ärztliche Versorgung der Bevölkerung in den Aussenquartieren der Stadt und in Riehen |  | 1973-09-23 | 1973-09-23 |
+| [329.201](329.201%20Grossratsbeschluss%20betreffend%20Initiativbegehren%20betreffend%20Verbesserung%E2%80%A6.md) | Grossratsbeschluss betreffend Initiativbegehren betreffend Verbesserung der medizinisch-pflegerischen und sozialen Betreuung durch Gesundheitszentren im Quartier |  | 1988-11-20 | 1988-11-20 |
 | [329.220](329.220%20Beschluss%20des%20Regierungsrates%20betreffend%20Genehmigung%20des%20Vertrages%20%C3%BCber%20den%20%C3%A4rztlichen%20Notfalldienst%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Genehmigung des Vertrages über den ärztlichen Notfalldienst und über Beiträge an den Betrieb einer Telephonnotrufzentrale |  | 1985-06-18 | 1985-06-18 |
