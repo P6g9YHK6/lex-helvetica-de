@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="741%20Strassenverkehr/741.4%20Bau%20und%20Ausr%C3%BCstung%20der%20Fahrzeuge/">741.4</a> Bau und Ausrüstung der Fahrzeuge (2)<br>📂 <a href="741%20Strassenverkehr/741.7%20Abgaben/">741.7</a> Abgaben (1)<br>📂 <a href="741%20Strassenverkehr/741.8%20Unfallverh%C3%BCtung/">741.8</a> Unfallverhütung (1)</details> |
+| [741](741%20Strassenverkehr/) | Strassenverkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="741%20Strassenverkehr/741.4%20Bau%20und%20Ausr%C3%BCstung%20der%20Fahrzeuge/">741.4</a> Bau und Ausrüstung der Fahrzeuge (2)<br>📂 <a href="741%20Strassenverkehr/741.5%20Zulassung%20zum%20Verkehr/">741.5</a> Zulassung zum Verkehr (1)<br>📂 <a href="741%20Strassenverkehr/741.7%20Abgaben/">741.7</a> Abgaben (1)<br>📂 <a href="741%20Strassenverkehr/741.8%20Unfallverh%C3%BCtung/">741.8</a> Unfallverhütung (1)</details> |
 | [742](742%20Eisenbahnen/) | Eisenbahnen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="742%20Eisenbahnen/742.1%20Konzession%2C%20Bau%20und%20Betrieb/">742.1</a> Konzession, Bau und Betrieb (4)<br>📂 <a href="742%20Eisenbahnen/742.22%20Rechnungswesen/">742.22</a> Rechnungswesen (1)<br>📂 <a href="742%20Eisenbahnen/742.3%20Schweizerische%20Bundesbahnen/">742.3</a> Schweizerische Bundesbahnen (1)</details> |
 | [744](744%20Automobilunternehmen%20und%20Trolleybusunternehmen/) | Automobilunternehmen und Trolleybusunternehmen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="744%20Automobilunternehmen%20und%20Trolleybusunternehmen/744.2%20Trolleybusunternehmen/">744.2</a> Trolleybusunternehmen (1)</details> |
 | [747](747%20Schifffahrt/) | Schifffahrt | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="747%20Schifffahrt/747.1%20Schiffsregister/">747.1</a> Schiffsregister (1)<br>📂 <a href="747%20Schifffahrt/747.2%20Binnenschifffahrt/">747.2</a> Binnenschifffahrt (15)</details> |
