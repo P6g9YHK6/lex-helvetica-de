@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [742.122](742.122%20Eisenbahn-Netzzugangsverordnung%20%28NZV%29.md) | Eisenbahn-Netzzugangsverordnung vom 25. November 1998 (NZV) | NZV | 1999-01-01 | 2004-01-01 ([AS 2003 2479](https://fedlex.data.admin.ch/eli/oc/2003/368)) |
 | [742.122.4](742.122.4%20Ausf%C3%BChrungsbestimmungen%20zur%20Eisenbahn-Netzzugangsverordnung%20%28AB-NZV%29.md) | Ausführungsbestimmungen vom 7. Juni 1999 zur Eisenbahn-Netzzugangsverordnung (AB-NZV) | AB-NZV | 1999-01-01 | 2002-01-01 ([AS 2002 196](https://fedlex.data.admin.ch/eli/oc/2002/33)) |
