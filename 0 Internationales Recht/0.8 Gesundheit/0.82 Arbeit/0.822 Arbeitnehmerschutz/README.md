@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.822.725.0](0.822.725.0%20%C3%9Cbereinkommen%20Nr.%20150%20%C3%BCber%20die%20Arbeitsverwaltung%20-%20Rolle%2C%20Aufgaben%2C%20Aufbau%20%281978%29.md) | Übereinkommen Nr. 150 vom 26. Juni 1978 über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau |  | 1982-03-03 | 2005-02-16 ([AS 2005 1773](https://fedlex.data.admin.ch/eli/oc/2005/290)) |
 | [0.822.725.1](0.822.725.1%20%C3%9Cbereinkommen%20Nr.%20151%20%C3%BCber%20den%20Schutz%20des%20Vereinigungsrechtes%20und%20%C3%BCber%20Verfahren%20zur%20Festsetzung%E2%80%A6%20%281978%29.md) | Übereinkommen Nr. 151 vom 27. Juni 1978 über den Schutz des Vereinigungsrechtes und über Verfahren zur Festsetzung der Beschäftigungsbedingungen im öffentlichen Dienst |  | 1982-03-03 | 2004-12-30 ([AS 2005 1775](https://fedlex.data.admin.ch/eli/oc/2005/291)) |
 | [0.822.725.22](0.822.725.22%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Arbeit%20des%20im%20internationalen%20Strassenverkehr%20besch%C3%A4ftigten%E2%80%A6%20%28AETR%29.md) | Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang) | AETR | 2000-10-04 | 2000-10-04 ([AS 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
+| [0.822.725.4](0.822.725.4%20%C3%9Cbereinkommen%20Nr.%20154%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kollektivverhandlungen%20%281981%29.md) | Übereinkommen Nr. 154 vom 19. Juni 1981 über die Förderung der Kollektivverhandlungen |  | 1984-11-16 | 2005-02-16 ([AS 2005 1777](https://fedlex.data.admin.ch/eli/oc/2005/292)) |
 | [0.822.725.9](0.822.725.9%20%C3%9Cbereinkommen%20Nr.%20159%20%C3%BCber%20die%20berufliche%20Rehabilitation%20und%20die%20Besch%C3%A4ftigung%20der%20Behinderten%20%281983%29.md) | Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten |  | 1986-06-20 | 2002-04-09 ([AS 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
 | [0.822.726.2](0.822.726.2%20%C3%9Cbereinkommen%20Nr.%20162%20%C3%BCber%20Sicherheit%20bei%20der%20Verwendung%20von%20Asbest%20%281986%29.md) | Übereinkommen Nr. 162 vom 24. Juni 1986 über Sicherheit bei der Verwendung von Asbest |  | 1993-06-16 | 2004-11-12 ([AS 2005 1779](https://fedlex.data.admin.ch/eli/oc/2005/293)) |
 | [0.822.727.3](0.822.727.3%20%C3%9Cbereinkommen%20Nr.%20173%20%C3%BCber%20den%20Schutz%20der%20Forderungen%20der%20Arbeitnehmer%20bei%20Zahlungsunf%C3%A4higkeit%E2%80%A6%20%281992%29.md) | Übereinkommen Nr. 173 vom 25. Juni 1992 über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers |  | 1996-06-16 | 2001-09-27 ([AS 2002 456](https://fedlex.data.admin.ch/eli/oc/2002/103)) |
