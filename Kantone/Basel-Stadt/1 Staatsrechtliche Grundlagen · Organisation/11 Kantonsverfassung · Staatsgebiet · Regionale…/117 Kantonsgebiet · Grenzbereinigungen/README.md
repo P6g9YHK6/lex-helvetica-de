@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [117.430](117.430%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Bereinigung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Bereinigung der Kantonsgrenze beim Dorenbachviadukt |  | 1940-02-07 | 1940-02-07 |
 | [117.440](117.440%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20Verlegung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die Verlegung der Kantonsgrenze bei St. Jakob |  | 1949-04-28 | 1949-04-28 |
 | [117.450](117.450%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20eine%20Verlegung%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über eine Verlegung der Kantonsgrenze an der Reinacherstrasse |  | 1949-03-29 | 1949-03-29 |
+| [117.460](117.460%20%C3%9Cbereinkommen%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Verlegung%E2%80%A6.md) | Übereinkommen zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Verlegung der Kantonsgrenze bei der Batterie |  | 1954-06-03 | 1954-06-03 |
