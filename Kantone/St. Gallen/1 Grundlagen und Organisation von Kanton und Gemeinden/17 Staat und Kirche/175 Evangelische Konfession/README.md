@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [175.1](175.1%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20St.Gallen%20%28VERK%29.md) | Verfassung der evangelisch-reformierten Kirche des Kantons St.Gallen | VERK | 1974-02-13 | 1974-02-13 |
 | [175.13](175.13%20Reglement%20der%20evangelischen%20Kirche%20%C3%BCber%20die%20Ausrichtung%20von%20Stipendien%20und%20Studiendarlehen.md) | Reglement der evangelischen Kirche über die Ausrichtung von Stipendien und Studiendarlehen |  | 1971-02-02 | 1971-02-02 |
