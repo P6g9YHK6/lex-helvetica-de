@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [187.124](187.124%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Visitationen%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Visitationen in den evangelischen Kirchgemeinden |  | 1973-01-01 | 1973-01-01 |
 | [187.144](187.144%20Empfehlungen%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Abgeltung%E2%80%A6.md) | Empfehlungen des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Abgeltung von Leistungen zwischen Kirchgemeinden |  | 2002-04-01 | 2002-04-01 |
 | [187.153](187.153%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20zum%20kirchlichen%20Stimm-%20und%20Wahlrecht.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht |  | 2003-08-20 | 2003-08-20 |
+| [187.16](187.16%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20zum%20kirchlichen%20Stimm-%20und%20Wahlrecht.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zum kirchlichen Stimm- und Wahlrecht |  | 2003-08-20 | 2003-08-20 |
 | [187.17](187.17%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Leistungen%20aus%20dem%20Zentralfonds%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden |  | 2003-01-01 | 2003-01-01 |
 | [187.171](187.171%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Leistungen%E2%80%A6%20%28Finanzausgleichsverordnung%29.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden | Finanzausgleichsverordnung | 2003-01-01 | 2003-01-01 |
 | [187.181](187.181%20Reglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20diakonische%20Aufgaben.md) | Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds für diakonische Aufgaben |  | 1999-07-01 | 1999-07-01 |
