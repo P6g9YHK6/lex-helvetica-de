@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [911.350](911.350%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20den%20Unterhalt%20eines%20regionalen%20milchwirtschaftlichen%E2%80%A6.md) | Vereinbarung über die Organisation und den Unterhalt eines regionalen milchwirtschaftlichen Kontroll- und Beratungsdienstes |  | 1979-01-01 | 1979-01-01 |
 | [911.400](911.400%20Verordnung%20betreffend%20den%20kantonalen%20Pflanzenschutzdienst.md) | Verordnung betreffend den kantonalen Pflanzenschutzdienst |  | 1979-09-11 | 1979-09-11 |
 | [911.700](911.700%20Vereinbarung%20%C3%BCber%20das%20Forstamt%20beider%20Basel%20%28AfWW%20beider%20Basel%29.md) | Vereinbarung über das Forstamt beider Basel | AfWW beider Basel | 1994-10-31 | 1994-10-31 |
+| [911.900](911.900%20Grossratsbeschluss%20betreffend%20Verpachtung%20von%20Familieng%C3%A4rten.md) | Grossratsbeschluss betreffend Verpachtung von Familiengärten |  | 1995-01-11 | 1995-01-11 |
