@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [170.100](170.100%20Gesetz%20%C3%BCber%20die%20Gewaltentrennung.md) | Gesetz über die Gewaltentrennung |  | 1969-01-01 | 1969-01-01 |
 | [170.300](170.300%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Staates%20und%20der%20Gemeinden%20sowie%20ihrer%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Haftungsgesetz%29.md) | Gesetz über die Haftung des Staates und der Gemeinden sowie ihrer Behördemitglieder und Arbeitnehmer | Haftungsgesetz | 1987-03-01 | 1987-03-01 |
 | [170.501](170.501%20Verordnung%20betreffend%20die%20Einsichtnahme%20in%20die%20Sammlungen%20des%20Bundesrechts.md) | Verordnung betreffend die Einsichtnahme in die Sammlungen des Bundesrechts |  | 1988-01-01 | 1988-01-01 |
+| [170.502](170.502%20Verordnung%20betreffend%20die%20Bekanntmachungen%20im%20Amtsblatt.md) | Verordnung betreffend die Bekanntmachungen im Amtsblatt |  | 1997-01-01 | 1997-01-01 |
