@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [514.51](514.51%20Bundesgesetz%20%C3%BCber%20das%20Kriegsmaterial%20%28Kriegsmaterialgesetz%2C%20KMG%29.md) | Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG) | KMG | 1998-04-01 | 2003-01-01 ([AS 2002 3673](https://fedlex.data.admin.ch/eli/oc/2002/564)) |
+| [514.51](514.51%20Bundesgesetz%20%C3%BCber%20das%20Kriegsmaterial%20%28Kriegsmaterialgesetz%2C%20KMG%29.md) | Bundesgesetz vom 13. Dezember 1996 über das Kriegsmaterial (Kriegsmaterialgesetz, KMG) | KMG | 1998-04-01 | 2004-06-01 ([AS 2004 2451](https://fedlex.data.admin.ch/eli/oc/2004/295)) |
 | [514.511](514.511%20Verordnung%20%C3%BCber%20das%20Kriegsmaterial%20%28Kriegsmaterialverordnung%2C%20KMV%29.md) | Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV) | KMV | 1998-04-01 | 2002-03-01 ([AS 2002 312](https://fedlex.data.admin.ch/eli/oc/2002/68)) |
 | [514.54](514.54%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28Waffengesetz%2C%20WG%29.md) | Bundesgesetz vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) | WG | 1999-01-01 | 2002-03-01 ([AS 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
 | [514.541](514.541%20Verordnung%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28Waffenverordnung%2C%20WV%29.md) | Verordnung vom 21. September 1998 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV) | WV | 1999-01-01 | 2004-01-01 ([AS 2003 5143](https://fedlex.data.admin.ch/eli/oc/2003/756)) |
