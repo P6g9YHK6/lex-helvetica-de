@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [614.352.106](614.352.106%20Gegenrechtszusicherung%20an%20den%20Kanton%20Freiburg.md) | Gegenrechtszusicherung an den Kanton Freiburg |  | 1926-04-24 | 1926-04-24 |
 | [614.352.107](614.352.107%20Gegenrechtszusicherung%20an%20den%20Kanton%20St.%20Gallen.md) | Gegenrechtszusicherung an den Kanton St. Gallen |  | 1930-06-14 | 1930-06-14 |
 | [614.352.109](614.352.109%20Gegenrechtszusicherung%20an%20den%20Kanton%20Aargau.md) | Gegenrechtszusicherung an den Kanton Aargau |  | 1931-11-20 | 1931-11-20 |
+| [614.352.110](614.352.110%20Gegenrechtszusicherung%20an%20denKanton%20Zug.md) | Gegenrechtszusicherung an denKanton Zug |  | 1944-09-15 | 1944-09-15 |
 | [614.352.21](614.352.21%20Gegenrechtszusicherung%20an%20Deutschland.md) | Gegenrechtszusicherung an Deutschland |  | 1928-11-26 | 1928-11-26 |
 | [614.352.23](614.352.23%20Erbschaftssteuer%20von%20Verlassenschaften%20der%20Schweizer%20in%20Oesterreich-Ungarn%20und%20der%20%C3%B6sterreichischen%E2%80%A6.md) | Erbschaftssteuer von Verlassenschaften der Schweizer in Oesterreich-Ungarn und der österreichischen und ungarischen Staatsangehörigen in den Kantonen der Schweiz |  | 1903-06-19 | 1903-06-19 |
