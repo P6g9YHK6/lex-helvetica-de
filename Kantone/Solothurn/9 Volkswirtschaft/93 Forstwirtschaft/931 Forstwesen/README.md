@@ -15,5 +15,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 1997-07-01 |
+| [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 1999-01-01 |
 | [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 1998-12-01 |
