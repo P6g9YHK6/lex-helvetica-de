@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -40,6 +40,7 @@
 | [0.631.252.945.460](0.631.252.945.460%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20nebeneinanderliegenden%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 11. März 1961 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die nebeneinanderliegenden Grenzabfertigungsstellen und die Grenzabfertigung während der Fahrt  (mit Schlussprotokoll) |  | 1963-07-10 | 1963-07-10 ([AS 1961 567](https://fedlex.data.admin.ch/eli/oc/1961/567_573_589)) |
 | [0.631.252.945.461.3](0.631.252.945.461.3%20Vereinbarung%20mit%20Italien%20%C3%BCber%20die%20Errichtung%20nebeneinander%20liegender%20Grenzabfertigungsstellen%20am%E2%80%A6%20%281974%29.md) | Vereinbarung vom 28. Februar 1974 zwischen der Schweiz und Italien über die Errichtung nebeneinander liegender Grenzabfertigungsstellen am Grenzübergang Chiasso-Strasse/Ponte Chiasso |  | 1974-07-01 | 1974-07-01 ([AS 1974 1241](https://fedlex.data.admin.ch/eli/oc/1974/1241_1241_1241)) |
 | [0.631.252.945.462.5](0.631.252.945.462.5%20Vereinbarung%20mit%20Italien%20%C3%BCber%20die%20Errichtung%20nebeneinanderliegender%20Grenzabfertigungsstellen%20am%E2%80%A6%20%281963%29.md) | Vereinbarung vom 31. Mai 1963 zwischen der Schweiz und Italien über die Errichtung nebeneinanderliegender Grenzabfertigungsstellen am Strassentunnel unter dem Grossen St. Bernhard |  | 1963-11-30 | 1963-11-30 ([AS 1964 92](https://fedlex.data.admin.ch/eli/oc/1964/92_88_88)) |
+| [0.631.253.224.1](0.631.253.224.1%20Abkommen%20%C3%BCber%20die%20zoll-%20und%20abgabenrechtliche%20Behandlung%20des%20Gas%C3%B6ls%2C%20das%20als%20Schiffsbedarf%E2%80%A6%20%281952%29.md) | Abkommen vom 16. Mai 1952 über die zoll- und abgabenrechtliche Behandlung  des Gasöls, das als Schiffsbedarf in der Rheinschifffahrt verwendet wird |  | 1954-01-28 | 1975-02-15 ([AS 1975 474](https://fedlex.data.admin.ch/eli/oc/1975/474_474_474)) |
 | [0.631.256.916.31](0.631.256.916.31%20Schweizerisch-%C3%B6sterreichisches%20Abkommen%20%C3%BCber%20den%20Grenzverkehr%20%281947%29.md) | Schweizerisch-österreichisches Abkommen vom 30. April 1947 über den Grenzverkehr |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.631.256.916.33](0.631.256.916.33%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Grenz%C3%BCbertritt%20von%20Personen%20im%20Kleinen%E2%80%A6%20%281973%29.md) | Abkommen vom 13. Juni 1973 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Grenzübertritt von Personen im Kleinen Grenzverkehr |  | 1974-04-12 | 1974-04-12 ([AS 1974 693](https://fedlex.data.admin.ch/eli/oc/1974/693_693_693)) |
 | [0.631.256.934.91](0.631.256.934.91%20Abkommen%20mit%20Frankreich%20betreffend%20den%20Grenzverkehr%20%281946%29.md) | Abkommen vom 1. August 1946 zwischen der Schweiz und Frankreich betreffend  den Grenzverkehr |  | 1946-09-01 | 1946-09-01 ([AS 63 446](https://fedlex.data.admin.ch/eli/oc/63/446_448_450)) |
