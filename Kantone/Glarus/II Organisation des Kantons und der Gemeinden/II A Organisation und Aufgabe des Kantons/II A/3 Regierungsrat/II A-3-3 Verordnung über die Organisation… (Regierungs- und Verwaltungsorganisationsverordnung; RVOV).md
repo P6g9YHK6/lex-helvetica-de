@@ -4,7 +4,7 @@ nr: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 short: "Regierungs- und Verwaltungsorganisationsverordnung; RVOV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-A.3.3"
-version_date: "2027-01-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2027)
+Vom 21.03.2006 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -616,20 +616,21 @@ verordnet:
   - 2.1. Tiefbauten
   - 2.2. Wasserbau
   - 3. Abteilung Strassenunterhaltsdienst
-- c. Hauptabteilung Hochbau
+- c. Hauptabteilung Hochbau und Energie
+  - 0.1. Energie und Klima
   - 1. Abteilung Hochbau
   - 1.1. Hochbauten
   - 1.2. Hauswartung
   - 2.–2.3. …
-- d. Hauptabteilung Umwelt, Wald und Energie
-  - 1. Abteilung Umweltschutz und Energie
+- d. Hauptabteilung Umwelt
+  - 0.1. Naturgefahren
+  - 1. Abteilung Umweltschutz
   - 1.1. Umweltschutz
   - 1.2. Gewässerschutz
-  - 1.3. Natur- und Landschaftsschutz
-  - 1.4. Energie
-  - 2. Abteilung Wald und Naturgefahren
+  - 1.3.–1.4. …
+  - 2. Abteilung Wald und Natur
   - 2.1. Wald
-  - 2.2. Naturgefahren
+  - 2.2. Natur- und Landschaftsschutz
   - 3. Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
   - 3.1. Kantonale Jägerprüfungskommission (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 - e. Hauptabteilung Raumentwicklung und Geoinformation
