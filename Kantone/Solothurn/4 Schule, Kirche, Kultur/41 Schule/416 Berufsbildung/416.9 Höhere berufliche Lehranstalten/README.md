@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [416.932](416.932%20Abkommen%20zwischen%20den%20Kantonen%20Solothurn%20und%20Aargau%20%C3%BCber%20die%20gemeinsame%20F%C3%BChrung%20der%20H%C3%B6heren%E2%80%A6.md) | Abkommen zwischen den Kantonen Solothurn und Aargau über die gemeinsame Führung der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten |  | 1972-10-16 | 1972-10-16 |
 | [416.932.2](416.932.2%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Nachdiplomstudium%20Personalwesen%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Schweizerische Nachdiplomstudium Personalwesen an der Höheren Wirtschafts- und Verwaltungsschule Aargau-Solothurn in Olten |  | 1984-12-06 | 1984-12-06 |
 | [416.951](416.951%20Staatsbeitrag%20an%20die%20Schule%20f%C3%BCr%20Sozialarbeit%20in%20Solothurn.md) | Staatsbeitrag an die Schule für Sozialarbeit in Solothurn |  | 1975-05-07 | 1975-05-07 |
+| [416.961](416.961%20Gesetz%20%C3%BCber%20die%20Beteiligung%20an%20der%20interkantonalen%20Tr%C3%A4gerschaft%20des%20Heilp%C3%A4dagogischen%20Seminars%E2%80%A6.md) | Gesetz über die Beteiligung an der interkantonalen Trägerschaft des Heilpädagogischen Seminars Zürich |  | 1985-09-26 | 1985-09-26 |
