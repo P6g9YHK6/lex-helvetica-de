@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [641.5](641.5%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 2005-01-01 | 2005-01-01 |
 | [641.52](641.52%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe.md) | Gesetz über die Besteuerung der Schiffe |  | 1996-01-01 | 1996-01-01 |
 | [642.034](642.034%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-06-24 | 1986-06-24 |
 | [642.100](642.100%20Ausf%C3%BChrungsreglement%20zum%20Steuergesetz%20%28ARStG%29.md) | Ausführungsreglement zum Steuergesetz | ARStG | 2001-01-01 | 2001-01-01 |
