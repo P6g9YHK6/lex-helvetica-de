@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [213.211](213.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20eines%20Grundwasserstromes%20als%20%C3%B6ffentliches%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung eines Grundwasserstromes als öffentliches Gewässer |  | 1972-02-01 | 1972-02-01 |
 | [213.212](213.212%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Grundwasservorkommen%20als%20%C3%B6ffentliche%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung der Grundwasservorkommen als öffentliche Gewässer |  | 1972-07-25 | 1972-07-25 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 1986-01-01 |
+| [213.411](213.411%20Stichwortverzeichnis%20der%20Dienstbarkeiten%2C%20Grundlasten%2C%20Vormerkungen%20und%20Anmerkungen%E2%80%A6.md) | Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen |  | 1986-12-09 | 1986-12-09 |
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
