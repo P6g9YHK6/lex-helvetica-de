@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.351.2](0.351.2%20Europ%C3%A4isches%20%C3%9Cbereink/) | Europäisches Übereink. betreffend Auskünfte über ausländisches Recht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.351.2%20Europ%C3%A4isches%20%C3%9Cbereink/0.351.21%20Zusatzprotokoll%20zum%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281978%29.md">0.351.21</a> Zusatzprotokoll vom 15. März 1978 zum Europäischen Übereinkommen betreffend Auskünfte über ausländisches Recht</details> |
 
 ## Erlasse
 
