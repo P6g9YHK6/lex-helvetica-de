@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.351.941.8](0.351.941.8%20Auslieferungsvertrag%20mit%20%C3%96sterreich-Ungarn%20%28mit%20Schlussprotokoll%29.md) | Auslieferungsvertrag vom 10. März 1896 zwischen der Schweiz und Österreich-Ungarn (mit Schlussprotokoll) |  | 1897-02-28 | 1995-06-12 ([AS 1970 340](https://fedlex.data.admin.ch/eli/oc/1970/340_344_344)) |
 | [0.351.942.3](0.351.942.3%20Briefwechsel%20mit%20Indien%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281989%29.md) | Briefwechsel vom 20. Februar 1989 zwischen der Schweiz und Indien über die Rechtshilfe in Strafsachen |  | 1989-02-20 | 1989-02-20 ([AS 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
+| [0.351.964.1](0.351.964.1%20Vertrag%20mit%20der%20Republik%20Peru%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%281997%29.md) | Vertrag vom 21. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru über Rechtshilfe in Strafsachen |  | 1998-12-02 | 1998-12-02 ([AS 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
