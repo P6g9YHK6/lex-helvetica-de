@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank.md) | Verordnung vom 18. August 1999 über die Tierverkehr-Datenbank |  | 1999-10-01 | 2003-01-01 ([AS 2002 4321](https://fedlex.data.admin.ch/eli/oc/2002/700)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr.md) | Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr |  | 2001-04-15 | 2003-01-01 ([AS 2002 4323](https://fedlex.data.admin.ch/eli/oc/2002/701)) |
-| [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle%20%28VETA%29.md) | Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA) | VETA | 1993-03-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
+| [916.406](916.406%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20die%20Kosten%20der%20Entsorgung%20von%20tierischen%20Abf%C3%A4llen%E2%80%A6.md) | Verordnung vom 20. November 2002 über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Abfällen im Jahre 2003 |  | 2003-01-01 | 2003-01-01 ([AS 2002 4325](https://fedlex.data.admin.ch/eli/oc/2002/702)) |
+| [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle%20%28VETA%29.md) | Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA) | VETA | 1993-03-01 | 2003-01-01 ([AS 2002 4325](https://fedlex.data.admin.ch/eli/oc/2002/702)) |
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 1988-06-01 | 2003-01-01 ([AS 2002 4065](https://fedlex.data.admin.ch/eli/oc/2002/653)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Veterin%C3%A4rwesen%20%28BVET-GebV%29.md) | Verordnung über Gebühren des Bundesamtes für Veterinärwesen (BVET-GebV) | BVET-GebV | 1986-01-01 | 2002-06-01 ([AS 2002 1422](https://fedlex.data.admin.ch/eli/oc/2002/222)) |
