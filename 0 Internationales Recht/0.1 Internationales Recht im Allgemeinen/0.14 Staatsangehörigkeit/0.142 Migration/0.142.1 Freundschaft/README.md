@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 131](https://img.shields.io/badge/Erlasse-131-A3261F)
+![Erlasse: 133](https://img.shields.io/badge/Erlasse-133-A3261F)
 
 ## Bereiche
 
@@ -46,6 +46,8 @@
 | [0.142.111.722](0.142.111.722%20Abkommen%20mit%20Belgien%20zur%20Regelung%20der%20Stellung%20der%20Schweizer%20im%20Belgischen%20Kongo%20%281923%29.md) | Abkommen vom 16. Februar 1923 zwischen der Schweiz und Belgien zur Regelung der Stellung der Schweizer im Belgischen Kongo |  | 1923-09-20 | 1923-09-20 ([AS 39 308](https://fedlex.data.admin.ch/eli/oc/39/308_316_318)) |
 | [0.142.111.723](0.142.111.723%20Briefwechsel%20mit%20Belgien%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%20Staaten%E2%80%A6%20%281935%29.md) | Briefwechsel vom 30. März 1935 zwischen der Schweiz und Belgien über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im anderen Staat wohnen |  | 1935-03-30 | 1935-03-30 ([AS 1983 1080](https://fedlex.data.admin.ch/eli/oc/1983/1080_1080_1080)) |
 | [0.142.111.727](0.142.111.727%20Vereinbarung%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20mit%20Belgien%20%281935%29.md) | Vereinbarung vom 30. März 1935 über die Zulassung von Stagiaires zwischen der Schweiz und Belgien |  | 1935-03-30 | 1935-03-30 ([AS 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
+| [0.142.112.142](0.142.112.142%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282003%29.md) | Abkommen vom 30. Oktober 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2003-11-29 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
+| [0.142.112.142.1](0.142.112.142.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281994%29.md) | Abkommen vom 18. Juli 1994 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1994-09-01 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 5. April 1995 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über den Austausch von Stagiaires |  | 1995-07-10 | 2002-01-07 ([AS 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
 | [0.142.112.452](0.142.112.452%20Briefwechsel%20mit%20Chile%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281948%29.md) | Briefwechsel vom 17. November 1948 zwischen der Schweiz und Chile über die gegenseitige Aufhebung der Visumpflicht |  | 1949-01-01 | 1990-07-01 ([AS 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
