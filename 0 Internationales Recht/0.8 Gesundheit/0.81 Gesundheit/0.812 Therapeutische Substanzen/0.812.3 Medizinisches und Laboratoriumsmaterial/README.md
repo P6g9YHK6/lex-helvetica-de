@@ -1,0 +1,11 @@
+# 📂 SR 0.812.3: Medizinisches und Laboratoriumsmaterial
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [0.812.311](0.812.311%20Zusatzprotokoll%20zu%20dem%20Europ%C3%A4ischen%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Austausch%20von%20Reagenzien%E2%80%A6%20%281982%29.md) | Zusatzprotokoll vom 29. September 1982 zu dem Europäischen Übereinkommen über den Austausch von Reagenzien zur Blutgruppenbestimmung |  | 1985-01-01 | 1985-01-01 ([AS 1985 1043](https://fedlex.data.admin.ch/eli/oc/1985/1043_1043_1043)) |
