@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [751.51](751.51%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd |  | 1974-08-13 | 1974-08-13 |
 | [751.52](751.52%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone St.Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben |  | 1975-02-11 | 1975-02-11 |
 | [751.53](751.53%20Vereinbarung%20%C3%BCber%20den%20Betrieb%20der%20Wasserversorgung%20durch%20den%20Zweckverband%20Gruppenwasserversorgung%E2%80%A6.md) | Vereinbarung über den Betrieb der Wasserversorgung durch den Zweckverband Gruppenwasserversorgung Oberes Neckertal |  | 1979-03-23 | 1979-03-23 |
+| [751.54](751.54%20Interkantonale%20Vereinbarung%20%C3%BCber%20%C3%B6rtliche%20Korporationen%20im%20Grenzgebiet%20der%20Kantone%20St.Gallen%E2%80%A6.md) | Interkantonale Vereinbarung über örtliche Korporationen im Grenzgebiet der Kantone St.Gallen und Thurgau |  | 1991-01-01 | 1991-01-01 |
