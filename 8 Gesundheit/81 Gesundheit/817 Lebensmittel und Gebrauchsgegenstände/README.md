@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [817.021.24](817.021.24%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Tierarzneimitteln%20bei%20Tieren%2C%20die%20der%20Lebensmittelgewinnung%E2%80%A6.md) | Verordnung vom 22. Dezember 2000 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen |  | 2001-01-15 | 2001-01-15 ([AS 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2000-03-01 ([AS 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
 | [817.051](817.051%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienischen%20und%20mikrobiologischen%20Anforderungen%E2%80%A6%20%28Hygieneverordnung%2C%20HyV%29.md) | Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV) | HyV | 1995-07-01 | 2000-07-01 ([AS 2000 1764](https://fedlex.data.admin.ch/eli/oc/2000/267)) |
+| [817.190](817.190%20Fleischhygieneverordnung%20%28FHyV%29.md) | Fleischhygieneverordnung vom 1. März 1995 (FHyV) | FHyV | 1995-07-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
