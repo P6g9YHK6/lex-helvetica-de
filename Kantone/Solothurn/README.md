@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 220](https://img.shields.io/badge/Erlasse-220-A3261F)
+![Erlasse: 221](https://img.shields.io/badge/Erlasse-221-A3261F)
 
 ## Bereiche
 
@@ -15,5 +15,5 @@
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (10)<br>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/52%20Milit%C3%A4r/">52</a> Militär (5)<br>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/53%20Bev%C3%B6lkerungsschutz-Zivilschutz/">53</a> Bevölkerungsschutz / Zivilschutz (1)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/61%20Finanzen/">61</a> Finanzen (21)<br>📂 <a href="6%20Finanzen%2C%20Regalien/62%20Regalien/">62</a> Regalien (2)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/71%20Bauwesen/">71</a> Bauwesen (8)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (6)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/73%20Verkehr/">73</a> Verkehr (17)</details> |
-| [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (5)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/82%20Arbeit/">82</a> Arbeit (5)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/83%20Sozialrecht/">83</a> Sozialrecht (8)</details> |
+| [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (6)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/82%20Arbeit/">82</a> Arbeit (5)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/83%20Sozialrecht/">83</a> Sozialrecht (8)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/92%20Landwirtschaft/">92</a> Landwirtschaft (4)<br>📂 <a href="9%20Volkswirtschaft/93%20Forstwirtschaft/">93</a> Forstwirtschaft (2)<br>📂 <a href="9%20Volkswirtschaft/98%20Wirtschaftliche%20Kriegsvorsorge/">98</a> Wirtschaftliche Kriegsvorsorge (1)</details> |
