@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -11,9 +11,11 @@
 | [154.11](154.11%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Gemeinwesen%2C%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten | Verantwortlichkeitsgesetz | 1999-10-30 | 1999-10-30 |
 | [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
+| [154.221](154.221%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20der%20Zuger%20Polizei.md) | Reglement über die Nebenbezüge der Zuger Polizei |  | 2004-07-01 | 2004-07-01 |
 | [154.222](154.222%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Strassenunterhaltspersonals.md) | Reglement über die Nebenbezüge des Strassenunterhaltspersonals |  | 1997-07-01 | 1997-07-01 |
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Personals%20des%20Kantonsforstamtes%20und%20des%20Amtes%20f%C3%BCr%20Fischerei%E2%80%A6.md) | Reglement über die Nebenbezüge des Personals des Kantonsforstamtes und des Amtes für Fischerei und Jagd |  | 1999-01-01 | 1999-01-01 |
 | [154.224](154.224%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20besondere%20Aufgaben%20von%20Lehrerinnen%20und%20Lehrern%20sowie%E2%80%A6%20%28KBZ%29.md) | Reglement über die Entschädigung für besondere Aufgaben von Lehrerinnen und Lehrern sowie von externen Beauftragten des Gewerblich-industriellen Bildungszentrums Zug (GIBZ) und des Kaufmännischen Bildungszentrums Zug (KBZ) |  | 2003-08-01 | 2003-08-01 |
+| [154.225](154.225%20Unterstellung%20des%20Rettungsdienstes%20unter%20das%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20der%20Zuger%20Polizei.md) | Unterstellung des Rettungsdienstes unter das Reglement über die Nebenbezüge der Zuger Polizei |  | 2004-07-01 | 2004-07-01 |
 | [154.226](154.226%20Entsch%C3%A4digung%20f%C3%BCr%20Sp%C3%A4t-%2C%20Samstags-%2C%20Sonntags-%20und%20Pikettdienst%20beim%20Betriebspersonal%E2%80%A6.md) | Entschädigung für Spät-, Samstags-, Sonntags- und Pikettdienst beim Betriebspersonal der Liegenschaften |  | 1997-07-01 | 1997-07-01 |
 | [154.227](154.227%20Kleiderentsch%C3%A4digung%20f%C3%BCr%20das%20Personal%20mit%20regelm%C3%A4ssiger%20Feldarbeit.md) | Kleiderentschädigung für das Personal mit regelmässiger Feldarbeit |  | 1999-01-01 | 1999-01-01 |
 | [154.228](154.228%20Nebenzulagen%20f%C3%BCr%20das%20Aufsichts-Personal%20der%20Strafanstalt%20Zug.md) | Nebenzulagen für das Aufsichts-Personal der Strafanstalt Zug |  | 2003-05-01 | 2003-05-01 |
