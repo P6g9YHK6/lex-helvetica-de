@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [232](232%20Familienrecht/) | Familienrecht. Kindes- und Erwachsenenschutzrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="232%20Familienrecht/232.2%20Verordnung%20betreffend%20Aufbewahrung%20von%20M%C3%BCndelverm%C3%B6gen%20bei%20Banken.md">232.2</a> Verordnung betreffend Aufbewahrung von Mündelvermögen bei Banken</details> |
-| [234](234%20Sachenrecht/) | Sachenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="234%20Sachenrecht/234.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6%20%28BewG%2C%20EG%20BewG%29.md">234.1</a> Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG)</details> |
+| [234](234%20Sachenrecht/) | Sachenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="234%20Sachenrecht/234.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6%20%28BewG%2C%20EG%20BewG%29.md">234.1</a> Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland (BewG)<br>📄 <a href="234%20Sachenrecht/234.12%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6%20%28VBewG%29.md">234.12</a> Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland</details> |
 | [235](235%20Obligationenrecht/) | Obligationenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="235%20Obligationenrecht/235.15%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20das%20Verfahren%20bei%20freiwilligen%20%C3%B6ffentlichen%20Versteigerungen.md">235.15</a> Verordnung des Obergerichtes über das Verfahren bei freiwilligen öffentlichen Versteigerungen<br>📄 <a href="235%20Obligationenrecht/235.52%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Bewilligung%20zur%20Ausgabe%E2%80%A6.md">235.52</a> Beschluss des Regierungsrates über die Zuständigkeit für die Bewilligung zur Ausgabe von Warenpapieren</details> |
