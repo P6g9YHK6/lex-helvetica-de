@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [421.015](421.015%20Verordnung%20f%C3%BCr%20die%20F%C3%BChrung%20und%20Organisation%20der%20Volksschul-Oberstufe.md) | Verordnung für die Führung und Organisation der Volksschul-Oberstufe |  | 1998-12-01 | 1998-12-01 |
 | [421.090](421.090%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bewilligung%20und%20Subventionierung%20von%20Fortbildungsurlauben%E2%80%A6.md) | Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |

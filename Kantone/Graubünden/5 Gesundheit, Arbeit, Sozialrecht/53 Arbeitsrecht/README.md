@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [535](535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/) | Gesamtarbeitsverträge, Normalarbeitsverträge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/535.100%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen.md">535.100</a> Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen<br>📄 <a href="535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/535.200%20Normalarbeitsvertrag%20f%C3%BCr%20das%20hauswirtschaftliche%20Arbeitsverh%C3%A4ltnis.md">535.200</a> Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis</details> |
+| [535](535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/) | Gesamtarbeitsverträge, Normalarbeitsverträge | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/535.100%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Gesamtarbeitsvertr%C3%A4gen.md">535.100</a> Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen<br>📄 <a href="535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/535.200%20Normalarbeitsvertrag%20f%C3%BCr%20das%20hauswirtschaftliche%20Arbeitsverh%C3%A4ltnis.md">535.200</a> Normalarbeitsvertrag für das hauswirtschaftliche Arbeitsverhältnis<br>📄 <a href="535%20Gesamtarbeitsvertr%C3%A4ge%2C%20Normalarbeitsvertr%C3%A4ge/535.230%20Normalarbeitsvertrag%20f%C3%BCr%20das%20landwirtschaftliche%20Arbeitsverh%C3%A4ltnis%20%28NAV%20LW%29.md">535.230</a> Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis</details> |
 | [538](538%20Einigungswesen/) | Einigungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="538%20Einigungswesen/538.100%20Gesetz%20%C3%BCber%20die%20Beilegung%20von%20kollektiven%20Arbeitsstreitigkeiten.md">538.100</a> Gesetz über die Beilegung von kollektiven Arbeitsstreitigkeiten</details> |
