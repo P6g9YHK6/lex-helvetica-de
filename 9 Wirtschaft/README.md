@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -11,6 +11,6 @@
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (1)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
 | [92](92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (1)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)</details> |
 | [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (1)</details> |
-| [94](94%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (2)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (1)</details> |
+| [94](94%20Handel/) | Handel | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (2)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (2)</details> |
 | [97](97%20Internationale%20wirtschaftliche%20und%20technische%20Zusammenarbeit/) | Internationale wirtschaftliche und technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="97%20Internationale%20wirtschaftliche%20und%20technische%20Zusammenarbeit/971.119%20Bundesbeschluss%20betreffend%20den%20Beitritt%20der%20Schweiz%20zum%20Internationalen%20konsultativen%E2%80%A6.md">971.119</a> Bundesbeschluss vom 26. April 1951 betreffend den Beitritt der Schweiz zum Internationalen konsultativen Baumwollkomitee</details> |
 | [98](98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/) | Entschädigung schweizerischer Interessen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/981.1%20Verordnung%20%C3%BCber%20Entsch%C3%A4digungsanspr%C3%BCche%20gegen%C3%BCber%20dem%20Ausland.md">981.1</a> Verordnung vom 1. Dezember 1980 über Entschädigungsansprüche gegenüber dem Ausland</details> |
