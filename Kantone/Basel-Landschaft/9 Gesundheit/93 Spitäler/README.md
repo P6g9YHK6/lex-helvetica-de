@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [930.131](930.131%20Vertrag%20f%C3%BCr%20halbprivatversicherte%20Patientinnen%20und%20Patienten.md) | Vertrag für halbprivatversicherte Patientinnen und Patienten |  | 1998-01-01 | 1998-01-01 |
 | [933.14](933.14%20Vertrag%20zwischen%20dem%20B%C3%BCrgerspital%20Basel%20einerseits%20und%20a%29%20dem%20Kantonalverband%20baselst%C3%A4dtischer%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Bürgerspital Basel einerseits und a) dem Kantonalverband baselstädtischer Krankenkassen, b) der Öffentlichen Krankenkasse Basel und c) dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1992-01-01 | 1992-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
 | [934.222](934.222%20Vereinbarung%20betreffend%20Fallpreispauschalen%20bei%20Lithotripsiebehandlungen%20%28Steinzertr%C3%BCmmerungen%29%E2%80%A6.md) | Vereinbarung betreffend Fallpreispauschalen bei Lithotripsiebehandlungen (Steinzertrümmerungen) im Kantonsspital Liestal |  | 1998-01-01 | 1998-01-01 |
