@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [0.784.403.332](0.784.403.332%20Briefwechsel-10.%20Januar%201980%20mit%20Spanien%20betreffend%20das%20Erteilen%20von%20Konzessionen%E2%80%A6%20%281979%29.md) | Briefwechsel vom 18. April 1979/10. Januar 1980 zwischen der Schweiz und Spanien betreffend das Erteilen von Konzessionen für Funkamateure |  | 1980-01-25 | 1980-01-25 ([AS 1990 1992](https://fedlex.data.admin.ch/eli/oc/1990/1992_1992_1992)) |
 | [0.784.403.336](0.784.403.336%20Briefwechsel%20mit%20den%20Vereinigten%20Staaten%20betreffend%20das%20Erteilen%20von%20Konzessionen%E2%80%A6%20%281967%29.md) | Briefwechsel vom 12. Januar/16. Mai 1967 zwischen der Schweiz und den Vereinigten Staaten betreffend das Erteilen von Konzessionen für Funkamateure |  | 1967-05-16 | 1967-05-16 ([AS 1991 797](https://fedlex.data.admin.ch/eli/oc/1991/797_797_797)) |
 | [0.784.403.367](0.784.403.367%20Briefwechsel%20mit%20Grossbritannien%20betreffend%20das%20Erteilen%20von%20Konzessionen%20f%C3%BCr%20Funkamateure%20%281967%29.md) | Briefwechsel vom 27./29. Juni 1967 zwischen der Schweiz und Grossbritannien betreffend das Erteilen von Konzessionen für Funkamateure |  | 1967-06-29 | 1967-06-29 ([AS 1991 1349](https://fedlex.data.admin.ch/eli/oc/1991/1349_1349_1349)) |
+| [0.784.403.372](0.784.403.372%20Briefwechsel%20mit%20Griechenland%20betreffend%20den%20Amateurfunk%20%281994%29.md) | Briefwechsel vom 10. Juni/13. Juli 1994 zwischen der Schweiz und Griechenland betreffend den Amateurfunk |  | 1994-08-27 | 1994-08-27 ([AS 1995 4837](https://fedlex.data.admin.ch/eli/oc/1995/4837_4837_4837)) |
 | [0.784.403.745](0.784.403.745%20Briefwechsel%20mit%20Thailand%20betreffend%20den%20Amateurfunk%20%281993%29.md) | Briefwechsel vom 19. Juli/26. Oktober 1993 zwischen der Schweiz und Thailand betreffend den Amateurfunk |  | 1993-12-10 | 1993-12-10 ([AS 1994 131](https://fedlex.data.admin.ch/eli/oc/1994/131_131_131)) |
