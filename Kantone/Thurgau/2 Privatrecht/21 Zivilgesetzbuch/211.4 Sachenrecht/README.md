@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [211.42](211.42%20Fahrnispfand/) | Fahrnispfand | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="211.42%20Fahrnispfand/211.423%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20Organisation%20der%20Verschreibungs%C3%A4mter%E2%80%A6.md">211.423</a> Verordnung des Regierungsrates betreffend die Organisation der Verschreibungsämter und Aufsichtsbehörden über die Viehverpfändung</details> |
 | [211.43](211.43%20Grundbuch/) | Grundbuch | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="211.43%20Grundbuch/211.435%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20Beurkundung%E2%80%A6.md">211.435</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über Grundstücke, die in den beiden Kantonen liegen<br>📄 <a href="211.43%20Grundbuch/211.436%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20St.%20Gallen%20und%20Thurgau%20betreffend%20die%20Beurkundung%E2%80%A6.md">211.436</a> Übereinkommen zwischen den Regierungen der Kantone St. Gallen und Thurgau betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen</details> |
