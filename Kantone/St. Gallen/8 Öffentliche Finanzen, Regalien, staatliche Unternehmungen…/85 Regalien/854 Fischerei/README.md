@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [854.1](854.1%20Gesetz%20%C3%BCber%20das%20Fischereiregal%20%28Fischereigesetz%29.md) | Gesetz über das Fischereiregal | Fischereigesetz | 1927-06-13 | 1927-06-13 |
 | [854.332](854.332%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Graub%C3%BCnden%20und%20St.Gallen%20betreffend%20Aus%C3%BCbung%20der%20Fischerei%20auf%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Graubünden und St.Gallen betreffend Ausübung der Fischerei auf der Grenzstrecke im Rhein |  | 1937-01-01 | 1937-01-01 |
 | [854.371](854.371%20Vertrag%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20%C3%BCber%20die%20Schwebnetzfischerei%20im%20Z%C3%BCrich-Obersee.md) | Vertrag zwischen den Kantonen Schwyz und St.Gallen über die Schwebnetzfischerei im Zürich-Obersee |  | 1961-12-08 | 1961-12-08 |
+| [854.372](854.372%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Walensee.md) | Vereinbarung über die Ausübung der Fischerei im Walensee |  | 1981-03-12 | 1981-03-12 |
