@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [V D/1/2](V%20D-1-2%20Verordnung%20zum%20Sachversicherungsgesetz.md) | Verordnung zum Sachversicherungsgesetz |  | 1995-01-01 | 1995-01-01 |
 | [V D/1/4](V%20D-1-4%20Gesch%C3%A4ftsreglement%20der%20kantonalen%20Sachversicherung%20%28Gesch%C3%A4ftsreglement%20KSV%29.md) | Geschäftsreglement der kantonalen Sachversicherung | Geschäftsreglement KSV | 1989-03-28 | 1989-03-28 |
 | [V D/1/6](V%20D-1-6%20Beschluss%20%C3%BCber%20den%20Beitritt%20der%20Kantonalen%20Sachversicherung%20zum%20Schweizerischen%20Pool%E2%80%A6.md) | Beschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung |  | 1978-12-20 | 1978-12-20 |
