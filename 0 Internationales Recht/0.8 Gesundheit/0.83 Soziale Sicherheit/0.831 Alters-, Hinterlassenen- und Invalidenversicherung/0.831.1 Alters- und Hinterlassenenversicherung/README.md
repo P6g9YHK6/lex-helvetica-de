@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -69,6 +69,7 @@
 | [0.831.109.691.12](0.831.109.691.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20Soziale%E2%80%A6%20%281997%29.md) | Verwaltungsvereinbarung vom 4. September 1997 zur Durchführung des Abkommens vom 10. April 1996 zwischen der Schweizerischen Eidgenossenschaft und der <i>Republik Slowenien</i> über Soziale Sicherheit |  | 1997-08-01 | 1997-08-01 ([AS 1998 2253](https://fedlex.data.admin.ch/eli/oc/1998/2253_2252_2252)) |
 | [0.831.109.714.1](0.831.109.714.1%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 20. Oktober 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Schweden über Soziale Sicherheit (mit Schlussprotokoll) |  | 1980-03-01 | 1980-03-01 ([AS 1980 223](https://fedlex.data.admin.ch/eli/oc/1980/223_223_223)) |
 | [0.831.109.714.12](0.831.109.714.12%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20dem%20K%C3%B6nigreich%20Schweden%E2%80%A6%20%281978%29.md) | Verwaltungsvereinbarung vom 20. Oktober 1978 über die Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Schweden über Soziale Sicherheit vom 20. Oktober 1978 |  | 1980-03-01 | 1986-06-01 ([AS 1986 1390](https://fedlex.data.admin.ch/eli/oc/1986/1390_1390_1390)) |
+| [0.831.109.743.1](0.831.109.743.1%20Abkommen%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%281996%29.md) | Abkommen vom 10. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über Soziale Sicherheit |  | 1997-11-01 | 1997-11-01 ([AS 1998 2201](https://fedlex.data.admin.ch/eli/oc/1998/2201_2201_2201)) |
 | [0.831.109.743.12](0.831.109.743.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Tschechischen%20Republik%E2%80%A6%20%281997%29.md) | Verwaltungsvereinbarung vom 20. Oktober 1997 zur Durchführung des Abkommens vom 10. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über Soziale Sicherheit |  | 1997-11-01 | 1997-11-01 ([AS 1998 2215](https://fedlex.data.admin.ch/eli/oc/1998/2215_2214_2214)) |
 | [0.831.109.763.1](0.831.109.763.1%20Abkommen%20mit%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 1. Mai 1969 zwischen der Schweiz und der Republik Türkei über Soziale Sicherheit (mit Schlussprotokoll) |  | 1972-01-01 | 1981-06-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.763.11](0.831.109.763.11%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20Soziale%E2%80%A6%20%281970%29.md) | Verwaltungsvereinbarung vom 14. Januar 1970 über die Durchführung des Abkommens zwischen der Schweiz und der Republik Türkei über Soziale Sicherheit vom 1. Mai 1969 (mit Anlagen) |  | 1972-01-01 | 1972-01-01 ([AS 1976 590](https://fedlex.data.admin.ch/eli/oc/1976/590_591_591)) |
