@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.784.195.14](0.784.195.14%20Zusammenarbeit%20mit%20Liechtenstein%20im%20Bereich%E2%80%A6/) | Zusammenarbeit mit Liechtenstein im Bereich der Fernmeldedienste | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.784.195.14%20Zusammenarbeit%20mit%20Liechtenstein%20im%20Bereich%E2%80%A6/0.784.195.141%20Vereinbarung%20mit%20der%20Regierung%20des%20F%C3%BCrstentums%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6%20%28mit%20Prot.%29.md">0.784.195.141</a> Vereinbarung vom 4. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit in regulatorischen Fragen des Fernmeldebereiches (mit Prot.)</details> |
 
 ## Erlasse
 
