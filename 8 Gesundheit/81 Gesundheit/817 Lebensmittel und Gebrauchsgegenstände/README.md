@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [817.021.22](817.021.22%20Verordnung%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung vom 26. Juni 1995 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 1995-07-01 | 1998-02-15 ([AS 1998 530](https://fedlex.data.admin.ch/eli/oc/1998/530_530_530)) |
 | [817.021.23](817.021.23%20Verordnung%20des%20EDI%20%C3%BCber%20Fremd-%20und%20Inhaltsstoffe%E2%80%A6%20%28Fremd-%20und%20Inhaltsstoffverordnung%2C%20FIV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) | FIV | 1995-07-01 | 2000-03-01 ([AS 2000 352](https://fedlex.data.admin.ch/eli/oc/2000/70)) |
 | [817.021.24](817.021.24%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Tierarzneimitteln%20bei%20Tieren%2C%20die%20der%20Lebensmittelgewinnung%E2%80%A6.md) | Verordnung vom 22. Dezember 2000 über die Verwendung von Tierarzneimitteln bei Tieren, die der Lebensmittelgewinnung dienen |  | 2001-01-15 | 2001-01-15 ([AS 2001 17](https://fedlex.data.admin.ch/eli/oc/2001/4)) |
+| [817.021.55](817.021.55%20N%C3%A4hrwertverordnung%20des%20EDI%20%28NwV%29.md) | Nährwertverordnung des EDI vom 26. Juni 1995 (NwV) | NwV | 1995-07-01 | 2002-05-01 ([AS 2002 777](https://fedlex.data.admin.ch/eli/oc/2002/144)) |
 | [817.022.361](817.022.361%20Verordnung%20des%20EDI%20%C3%BCber%20die%20zul%C3%A4ssigen%20%C3%B6nologischen%20Verfahren%20und%20Behandlungen.md) | Verordnung des EDI vom 27. März 2002 über die zulässigen önologischen Verfahren und Behandlungen |  | 2002-05-01 | 2002-05-01 ([AS 2002 665](https://fedlex.data.admin.ch/eli/oc/2002/132)) |
 | [817.04](817.04%20Verordnung%20%C3%BCber%20Gebrauchsgegenst%C3%A4nde%20%28GebrV%29.md) | Verordnung vom 1. März 1995 über Gebrauchsgegenstände (GebrV) | GebrV | 1995-07-01 | 2002-05-01 ([AS 2002 669](https://fedlex.data.admin.ch/eli/oc/2002/133)) |
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2000-03-01 ([AS 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
