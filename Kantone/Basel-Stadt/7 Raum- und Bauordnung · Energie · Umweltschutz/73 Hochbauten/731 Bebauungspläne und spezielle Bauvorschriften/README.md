@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -37,3 +37,4 @@
 | [731.150.134](731.150.134%20Bebauungsplan%20134%20-%20Basel%20Lange%20Gasse-Engelgasse%20%28BP%20134%29.md) | Bebauungsplan 134: Basel Lange Gasse / Engelgasse | BP 134 | 1989-05-10 | 1989-05-10 |
 | [731.150.135](731.150.135%20Bebauungsplan%20135%20-%20Basel%20Bahnhof%20SBB%20Masterplan-Peter%E2%80%A6%20%28BP%20135%29.md) | Bebauungsplan 135: Basel Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal | BP 135 | 1990-06-28 | 1990-06-28 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
+| [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
