@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2003-06-24 ([AS 2003 2451](https://fedlex.data.admin.ch/eli/oc/2003/357)) |
 | [0.916.118.1](0.916.118.1%20Internationales%20Kakao-%C3%9Cbereinkommen%20von%201993%20%281993%29.md) | Internationales Kakao-Übereinkommen von 1993 vom 16. Juli 1993 (mit Anlagen) |  | 1994-06-17 | 2001-10-01 ([AS 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Aufgaben%20der%20Internationalen%20Studiengruppe%20f%C3%BCr%20Jute%20von%202001%20%282001%29.md) | Übereinkommen vom 13. März 2001 über die Aufgaben der Internationalen Studiengruppe für Jute von 2001 (mit Anhang) |  | 2002-01-01 | 2002-01-01 ([AS 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
+| [0.916.148](0.916.148%20Abkommen%20zur%20Errichtung%20der%20Internationalen%20Weinorganisation%20%282001%29.md) | Abkommen vom 3. April 2001 zur Errichtung der Internationalen Weinorganisation (mit Anhängen) |  | 2004-01-01 | 2004-01-01 ([AS 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
 | [0.916.202](0.916.202%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20der%20Pflanzenschutzorganisation%20f%C3%BCr%20Europa%20und%20den%20Mittelmeerraum%20%281951%29.md) | Übereinkommen vom 18. April 1951 zur Gründung der Pflanzenschutzorganisation für Europa und den Mittelmeerraum (mit Anhängen) |  | 1951-04-18 | 1951-04-18 ([AS 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.443.916.31](0.916.443.916.31%20Tierseuchen%C3%BCbereinkommen%20mit%20%C3%96sterreich%20%281947%29.md) | Tierseuchenübereinkommen vom 30. April 1947 zwischen der Schweiz und Österreich |  | 1948-02-25 | 1948-02-25 ([AS 1948 193](https://fedlex.data.admin.ch/eli/oc/1948/193_181_153)) |
 | [0.916.443.934.92](0.916.443.934.92%20%C3%9Cbereinkommen%20mit%20Frankreich%20betreffend%20den%20Veterin%C3%A4rpolizeidienst%20%28Viehseuchen%29%E2%80%A6%20%281914%29.md) | Übereinkommen vom 11. Juli 1914 zwischen der Schweiz und Frankreich betreffend den Veterinärpolizeidienst (Viehseuchen) im internationalen Bahnhof Vallorbe |  | 1915-04-26 | 1915-04-26 ([AS 31 135](https://fedlex.data.admin.ch/eli/oc/31/135_134_134)) |
