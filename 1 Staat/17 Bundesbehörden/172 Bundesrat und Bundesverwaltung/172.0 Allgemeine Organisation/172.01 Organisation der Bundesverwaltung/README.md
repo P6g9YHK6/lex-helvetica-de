@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [172.010.321](172.010.321%20Verordnung%20%C3%BCber%20das%20Statut%20des%20Personals%20des%20Eidgen%C3%B6ssischen%20Instituts%20f%C3%BCr%20Geistiges%E2%80%A6%20%28IGE-PersV%29.md) | Verordnung vom 30. September 1996 über das Statut des Personals des Eidgenössischen Instituts für Geistiges Eigentum (IGE-PersV) | IGE-PersV | 1997-01-01 | 2002-10-01 ([AS 2002 1889](https://fedlex.data.admin.ch/eli/oc/2002/277)) |
 | [172.010.331](172.010.331%20Verordnung%20%C3%BCber%20die%20Lufttransportdienste%20des%20Bundes.md) | Verordnung vom 19. Dezember 2001 über die Lufttransportdienste des Bundes |  | 2002-01-01 | 2002-01-01 ([AS 2002 215](https://fedlex.data.admin.ch/eli/oc/2002/45)) |
 | [172.010.421](172.010.421%20Verordnung%20%C3%BCber%20die%20interne%20Beratung%20durch%20erfahrene%20Kader%20der%20Bundesverwaltung.md) | Verordnung vom 28. Mai 2003 über die interne Beratung durch erfahrene Kader der Bundesverwaltung |  | 2003-07-01 | 2003-07-01 ([AS 2003 1801](https://fedlex.data.admin.ch/eli/oc/2003/269)) |
+| [172.010.58](172.010.58%20Verordnung%20%C3%BCber%20die%20Informatik%20und%20Telekommunikation%E2%80%A6%20%28Bundesinformatikverordnung%2C%20BinfV%29.md) | Verordnung vom 26. September 2003 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV) | BinfV | 2003-10-01 | 2003-10-01 ([AS 2003 3687](https://fedlex.data.admin.ch/eli/oc/2003/525)) |
 | [172.015](172.015%20Verordnung%20%C3%BCber%20die%20Klassifizierung%20und%20Behandlung%20von%20Informationen%20im%20zivilen%20Verwaltungsbereich.md) | Verordnung vom 10. Dezember 1990 über die Klassifizierung und Behandlung von Informationen im zivilen Verwaltungsbereich |  | 1991-01-01 | 1999-10-01 ([AS 1999 2424](https://fedlex.data.admin.ch/eli/oc/1999/371)) |
 | [172.018](172.018%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Umweltprogrammen%20und%20-projekten%20von%20globaler%20Bedeutung%E2%80%A6.md) | Verordnung vom 14. August 1991 über die Durchführung von Umweltprogrammen und -projekten von globaler Bedeutung in Entwicklungsländern |  | 1991-08-15 | 1999-07-01 ([AS 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
