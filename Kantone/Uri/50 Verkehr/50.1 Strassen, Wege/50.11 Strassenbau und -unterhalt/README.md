@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [50.1131](50.1131%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz über die Nationalstrassen |  | 1983-03-01 | 1983-03-01 |
 | [50.1132](50.1132%20Massnahmen%20gegen%20die%20Landzerst%C3%BCckelung%20im%20Zusammenhang%20mit%20dem%20Nationalstrassenbau.md) | Massnahmen gegen die Landzerstückelung im Zusammenhang mit dem Nationalstrassenbau |  | 1962-07-02 | 1962-08-27 |
 | [50.1133](50.1133%20Reglement%20%C3%BCber%20das%20Verfahren%20zum%20freih%C3%A4ndigen%20Landerwerb%20f%C3%BCr%20den%20Nationalstrassenbau.md) | Reglement über das Verfahren zum freihändigen Landerwerb für den Nationalstrassenbau |  | 1969-06-16 | 1969-06-16 |
+| [50.1151](50.1151%20Klasseneinteilung%20der%20Strassen.md) | Klasseneinteilung der Strassen |  | 1983-11-25 | 1983-11-25 |
