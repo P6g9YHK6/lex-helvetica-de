@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [VIII C/32](32%20Ausl%C3%A4ndische%20Arbeiter/) | Ausländische Arbeiter | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="32%20Ausl%C3%A4ndische%20Arbeiter/VIII%20C-32-2%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundesgesetzgebung%20%C3%BCber%20Zulassung%20und%20Erwerbst%C3%A4tigkeit%E2%80%A6%20%28VOAA%29.md">VIII C/32/2</a> Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte</details> |
 | [VIII C/33](33%20Krisenbek%C3%A4mpfung%20und%20Arbeitsbeschaffung/) | Krisenbekämpfung und Arbeitsbeschaffung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="33%20Krisenbek%C3%A4mpfung%20und%20Arbeitsbeschaffung/VIII%20C-33-1%20Gesetz%20%C3%BCber%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven%20der%20privaten%20Wirtschaft.md">VIII C/33/1</a> Gesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft</details> |
