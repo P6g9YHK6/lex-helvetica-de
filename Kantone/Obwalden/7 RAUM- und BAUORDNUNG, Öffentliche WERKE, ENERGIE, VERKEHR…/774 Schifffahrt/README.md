@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [774.111](774.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Richtplan%20%C3%BCber%20Anlagen%20f%C3%BCr%20die%20Schiffahrt.md) | Ausführungsbestimmungen zum Richtplan über Anlagen für die Schiffahrt |  | 1983-07-01 | 1983-07-01 |
+| [774.31](774.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Schifffahrt%20auf%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee |  | 1998-02-27 | 1998-02-27 |
 | [774.4](774.4%20Landsgemeindebeschluss%20%C3%BCber%20eine%20Beteiligung%20an%20der%20Finanzierung%20des%20Werftneubaus%E2%80%A6.md) | Landsgemeindebeschluss über eine Beteiligung an der Finanzierung des Werftneubaus der Schiffahrtsgesellschaft des Vierwaldstättersees |  | 1977-04-24 | 1977-04-24 ([OW OGS 1978, 014 - LB XVI, 043](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3478/pdf_file)) |
