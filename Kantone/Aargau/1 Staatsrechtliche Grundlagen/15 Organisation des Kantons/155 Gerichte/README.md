@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [155.110](155.110%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Obergerichts%2C%20des%20Handelsgerichts%E2%80%A6%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts | Gerichtsorganisationsdekret, GOD | 2001-04-01 | 2001-04-01 |
 | [155.320](155.320%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Bezirksgerichts%20Baden.md) | Dekret über die Organisation des Bezirksgerichts Baden |  | 1998-03-01 | 1998-03-01 |
+| [155.350](155.350%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Bezirksgerichte%20Aarau%2C%20Bremgarten%2C%20Lenzburg%20und%20Zofingen.md) | Dekret über die Organisation der Bezirksgerichte Aarau, Bremgarten, Lenzburg und Zofingen |  | 2003-10-31 | 2003-10-31 |
 | [155.381](155.381%20Verordnung%20%C3%BCber%20die%20Stellvertretung%20bei%20den%20Arbeitsgerichtspr%C3%A4sidien.md) | Verordnung über die Stellvertretung bei den Arbeitsgerichtspräsidien |  | 2002-12-01 | 2002-12-01 |
 | [155.510](155.510%20Dekret%20%C3%BCber%20die%20Besoldung%20der%20Mitglieder%20des%20Obergerichts.md) | Dekret über die Besoldung der Mitglieder des Obergerichts |  | 1991-01-01 | 1991-01-01 |
 | [155.550](155.550%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Richter.md) | Dekret über die Entschädigung der nebenamtlichen Richter |  | 1990-01-01 | 1990-01-01 |
