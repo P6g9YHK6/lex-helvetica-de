@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [493](493%20Verleihung%20f%C3%BCr%20die%20Errichtung%20einer%20Wasserkraftanlage%20im%20Rhein%20bei%20Birsfelden.md) | Verleihung für die Errichtung einer Wasserkraftanlage im Rhein bei Birsfelden |  | 1951-01-01 | 1951-01-01 |
 | [493.2](493.2%20Gesetz%20betreffend%20die%20Beteiligung%20des%20Kantons%20Basel-Landschaft%20an%20der%20Errichtung%20und%20am%20Betrieb%E2%80%A6.md) | Gesetz betreffend die Beteiligung des Kantons Basel-Landschaft an der Errichtung und am Betrieb des Kraftwerkes Birsfelden |  | 1950-09-01 | 1950-09-01 |
 | [493.21](493.21%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20betreffend%20Gr%C3%BCndung%20einer%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt betreffend Gründung einer Aktiengesellschaft zum Bau und Betrieb einer Wasserkraftanlage bei Birsfelden |  | 1950-09-01 | 1950-09-01 |
 | [495](495%20Regierungsratsbeschluss%20betreffend%20Vollzug%20des%20Artikels%2044%20des%20Bundesgesetzes%20betreffend%E2%80%A6.md) | Regierungsratsbeschluss betreffend Vollzug des Artikels 44 des Bundesgesetzes betreffend die elektrischen Schwach- und Starkstromanlagen |  | 1903-02-01 | 1903-02-01 |
