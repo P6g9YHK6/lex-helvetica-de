@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [822.111](822.111%20Verordnung%201%20zum%20Arbeitsgesetz%20%28ArGV%201%29.md) | Verordnung 1 vom 10. Mai 2000 zum Arbeitsgesetz (ArGV 1) | ArGV 1 | 2000-08-01 | 2000-08-01 ([AS 2000 1581](https://fedlex.data.admin.ch/eli/oc/2000/243)) |
 | [822.111.52](822.111.52%20Verordnung%20des%20WBF%20%C3%BCber%20gef%C3%A4hrliche%20und%20beschwerliche%20Arbeiten%20bei%E2%80%A6%20%28Mutterschutzverordnung%29.md) | Verordnung des WBF vom 20. März 2001 über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft (Mutterschutzverordnung) |  | 2001-04-01 | 2001-04-01 ([AS 2001 935](https://fedlex.data.admin.ch/eli/oc/2001/127)) |
 | [822.114](822.114%20Verordnung%204%20zum%20Arbeitsgesetz%20%28ArGV%204%29%20%28Industrielle%20Betriebe%2C%20Plangenehmigung%E2%80%A6.md) | Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4) (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung) | ArGV 4 | 1993-10-01 | 2000-08-01 ([AS 2000 1636](https://fedlex.data.admin.ch/eli/oc/2000/245)) |
+| [822.116](822.116%20Verordnung%20%C3%BCber%20die%20Eignung%20der%20Spezialistinnen%20und%20Spezialisten%20der%20Arbeitssicherheit.md) | Verordnung vom 25. November 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit |  | 1997-01-01 | 2002-06-01 ([AS 2002 1189](https://fedlex.data.admin.ch/eli/oc/2002/198)) |
 | [822.14](822.14%20Bundesgesetz%20%C3%BCber%20die%20Information%20und%20Mitsprache%20der%20Arbeitnehmerinnen%E2%80%A6%20%28Mitwirkungsgesetz%29.md) | Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) |  | 1994-05-01 | 2000-08-01 ([AS 2000 1569](https://fedlex.data.admin.ch/eli/oc/2000/242)) |
