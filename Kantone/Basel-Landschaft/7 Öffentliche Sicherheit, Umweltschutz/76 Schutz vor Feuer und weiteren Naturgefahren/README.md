@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [761](761%20Gesetz%20%C3%BCber%20die%20Pr%C3%A4vention%20vor%20Sch%C3%A4den%20durch%20Brand%E2%80%A6%20%28Brand-%20und%20Naturgefahrenpr%C3%A4ventionsgesetz%2C%20BNPG%29.md) | Gesetz über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren | Brand- und Naturgefahrenpräventionsgesetz, BNPG | 2001-01-01 | 2001-01-01 |
+| [761.11](761.11%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4vention%20vor%20Sch%C3%A4den%20durch%E2%80%A6%20%28Brand-%20und%20Naturgefahrenpr%C3%A4ventionsverordnung%2C%20BNPV%29.md) | Verordnung über die Prävention vor Schäden durch Brand- und gravitative Naturgefahren | Brand- und Naturgefahrenpräventionsverordnung, BNPV | 2005-01-01 | 2005-01-01 |
 | [761.111](761.111%20Reglement%20%C3%BCber%20Beitr%C3%A4ge%20an%20freiwillige%20Schutzmassnahmen%20%28Beitragsreglement%2C%20BR%29.md) | Reglement über Beiträge an freiwillige Schutzmassnahmen | Beitragsreglement, BR | 2003-01-01 | 2003-01-01 |
 | [761.15](761.15%20Verordnung%20%C3%BCber%20das%20Normalreglement%20f%C3%BCr%20die%20Feuerwehr.md) | Verordnung über das Normalreglement für die Feuerwehr |  | 1987-03-01 | 1987-03-01 |
 | [761.30](761.30%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Basel-Landschaft%E2%80%A6%20%28Hafenverwaltung%29.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Basel-Landschaft und der Basellandschaftlichen Gebäudeversicherung (BGV) betreffend Delegation von Brandschutzaufgaben von der BGV an die Rheinhäfen des Kantons Basel-Landschaft (Hafenverwaltung) |  | 1988-11-08 | 1988-11-08 |
