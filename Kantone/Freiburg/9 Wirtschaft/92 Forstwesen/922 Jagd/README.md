@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [922.17](922.17%20Verordnung%20%C3%BCber%20die%20Wildschutzgebiete.md) | Verordnung über die Wildschutzgebiete |  | 2004-07-01 | 2004-07-01 |
 | [922.181](922.181%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Fahrzeugen%20durch%20die%20J%C3%A4ger.md) | Verordnung über die Benützung von Fahrzeugen durch die Jäger |  | 2003-01-01 | 2003-01-01 |
 | [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
+| [922.212](922.212%20Verordnung%20ILFD%20%C3%BCber%20die%20Aufsichtsregionen%20f%C3%BCr%20die%20Tier-%20und%20Pflanzenwelt%2C%20die%20Jagd%E2%80%A6.md) | Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei |  | 2005-01-01 | 2005-01-01 |
 | [922.4](922.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20und%20die%20Beaufsichtigung%20der%20Jagd.md) | Konkordat über die Ausübung und die Beaufsichtigung der Jagd |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [922.5](922.5%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Neuenburgersee.md) | Konkordat über die Jagd auf dem Neuenburgersee |  | 1998-03-01 | 1998-03-01 ([FR BL/AGS 1998 f 234 / d 234](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10017/pdf_file)) |
 | [922.6](922.6%20Konkordat%20%C3%BCber%20die%20Jagd%20auf%20dem%20Murtensee.md) | Konkordat über die Jagd auf dem Murtensee |  | 1998-03-01 | 1998-03-01 |
