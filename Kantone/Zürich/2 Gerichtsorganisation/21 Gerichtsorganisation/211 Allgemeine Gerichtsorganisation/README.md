@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
 | [211.251](211.251%20Reglement%20der%20Verwaltungskommission%20des%20Obergerichts%20%C3%BCber%20die%20Wahl%20der%20Mitglieder%E2%80%A6.md) | Reglement der Verwaltungskommission des Obergerichts über die Wahl der Mitglieder und Ersatzmitglieder der Personalausschüsse |  | 1980-01-01 | 1980-01-01 |
 | [211.3](211.3%20Verordnung%20%C3%BCber%20die%20Parit%C3%A4tischen%20Schlichtungsbeh%C3%B6rden%20in%20Miet-%20und%20Pachtsachen.md) | Verordnung über die Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen |  | 1990-06-27 | 1990-06-27 |
+| [211.56](211.56%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht%20%28VVZMA%29.md) | Verordnung zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht | VVZMA | 2001-09-01 | 2001-09-01 |
