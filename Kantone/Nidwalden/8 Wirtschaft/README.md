@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [82](82%20Landwirtschaft/) | Landwirtschaft | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Landwirtschaft/826%20Tierseuchen%20und%20Viehversicherung/">826</a> Tierseuchen und Viehversicherung (1)<br>📂 <a href="82%20Landwirtschaft/827%20Viehzucht%20und%20Viehhandel/">827</a> Viehzucht und Viehhandel (2)<br>📂 <a href="82%20Landwirtschaft/828%20Milchwirtschaft/">828</a> Milchwirtschaft (1)</details> |
-| [84](84%20Jagd%20und%20Fischerei/) | Jagd und Fischerei | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Jagd%20und%20Fischerei/841%20Jagd%20und%20Vogelschutz/">841</a> Jagd und Vogelschutz (11)<br>📂 <a href="84%20Jagd%20und%20Fischerei/842%20Fischerei/">842</a> Fischerei (6)</details> |
+| [84](84%20Jagd%20und%20Fischerei/) | Jagd und Fischerei | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Jagd%20und%20Fischerei/841%20Jagd%20und%20Vogelschutz/">841</a> Jagd und Vogelschutz (12)<br>📂 <a href="84%20Jagd%20und%20Fischerei/842%20Fischerei/">842</a> Fischerei (6)</details> |
 | [85](85%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Industrie%20und%20Gewerbe/852%20Bergbau/">852</a> Bergbau (1)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/853%20Salz/">853</a> Salz (2)</details> |
 | [86](86%20Handel/) | Handel | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Handel/867%20Versicherungen/">867</a> Versicherungen (3)</details> |
