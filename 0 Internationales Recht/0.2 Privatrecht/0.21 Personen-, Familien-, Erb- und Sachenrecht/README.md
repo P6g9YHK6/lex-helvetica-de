@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.211.112.13](0.211.112.13%20%C3%9Cbereinkommen%20betreffend%20die%20Erweiterung%20der%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%2C%20die%20zur%20Entgegennahme%E2%80%A6%20%281961%29.md) | Übereinkommen vom 14. September 1961 betreffend die Erweiterung der Zuständigkeit der Behörden, die zur Entgegennahme von Anerkennungen ausserehelicher Kinder befugt sind |  | 1964-05-29 | 1990-04-01 ([AS 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.413.6](0.211.112.413.6%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Verzicht%20auf%E2%80%A6%20%28mit%20Protokoll%20und%20Anlage%29.md) | Abkommen vom 4. November 1985 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Verzicht auf die Beglaubigung und über den Austausch von Zivilstandsurkunden/Personenstandsurkunden sowie über die Beschaffung von Ehefähigkeitszeugnissen (mit Protokoll und Anlage) |  | 1988-07-01 | 1988-07-01 ([AS 1988 1179](https://fedlex.data.admin.ch/eli/oc/1988/1179_1179_1179)) |
 | [0.211.112.416.3](0.211.112.416.3%20Vereinbarung%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Verzicht%20auf%20die%20Beglaubigung%E2%80%A6%20%281962%29.md) | Vereinbarung vom 26. April 1962 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Verzicht auf die Beglaubigung und über den Austausch von Zivilstandsurkunden/Personenstandsurkunden sowie über die Beschaffung von Ehefähigkeitszeugnissen (mit Anlagen) |  | 1963-02-01 | 1976-08-24 ([AS 1976 1705](https://fedlex.data.admin.ch/eli/oc/1976/1705_1705_1705)) |
 | [0.211.112.417.2](0.211.112.417.2%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20die%20Beglaubigung%20von%20Zivilstandsakten%20%281925%29.md) | Erklärung vom 3. September 1925 zwischen der Schweiz und Belgien betreffend die Beglaubigung von Zivilstandsakten |  | 1925-11-01 | 1925-11-01 ([AS 41 633](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
