@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [935.1](935.1%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Gesetz über den Tourismus |  | 1996-11-01 | 1996-11-01 |
 | [935.100](935.100%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Tourismus.md) | Verordnung zum Gesetz über den Tourismus |  | 1996-11-01 | 1996-11-01 |
 | [935.101](935.101%20Verordnung%20betreffend%20eine%20Befreiung%20von%20der%20Kurtaxe.md) | Verordnung betreffend eine Befreiung von der Kurtaxe |  | 1996-11-01 | 1996-11-01 |
+| [935.104](935.104%20Beschluss%20%C3%BCber%20die%20Patentgeb%C3%BChren%20im%20Bergf%C3%BChrer-%20und%20Skilehrerwesen.md) | Beschluss über die Patentgebühren im Bergführer- und Skilehrerwesen |  | 1997-08-27 | 1997-08-27 |
 | [935.500](935.500%20Vollziehungsreglement%20zum%20Gesetz%20zur%20Vollziehung%20des%20Bundesgesetzes%20betreffend%20die%20Lotterien%E2%80%A6.md) | Vollziehungsreglement zum Gesetz zur Vollziehung des Bundesgesetzes betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1990-08-22 | 1990-08-22 |
 | [935.501](935.501%20Beschluss%20betreffend%20Organisation%20und%20Betrieb%20der%20Lotterien.md) | Beschluss betreffend Organisation und Betrieb der Lotterien |  | 1937-10-01 | 1937-10-01 |
 | [935.702](935.702%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20von%20der%20Loterie%20romande%20zugunsten%20der%20Stiftungen%20und%20anderer%E2%80%A6.md) | Reglement über die Verteilung des von der Loterie romande zugunsten der Stiftungen und anderer Institutionen für Betagte zur Verfügung gestellten Betrages |  | 1992-06-10 | 1992-06-10 |
