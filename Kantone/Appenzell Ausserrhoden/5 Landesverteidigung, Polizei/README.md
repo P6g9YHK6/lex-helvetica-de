@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [51](51%20Landesverteidigung/) | Landesverteidigung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Landesverteidigung/512%20Milit%C3%A4r/">512</a> Militär (3)</details> |
+| [51](51%20Landesverteidigung/) | Landesverteidigung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Landesverteidigung/511%20Allgemeine%20Bestimmungen/">511</a> Allgemeine Bestimmungen (1)<br>📂 <a href="51%20Landesverteidigung/512%20Milit%C3%A4r/">512</a> Militär (3)</details> |
 | [52](52%20Polizei/) | Polizei | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="52%20Polizei/521%20Allgemeine%20Bestimmungen/">521</a> Allgemeine Bestimmungen (5)<br>📂 <a href="52%20Polizei/522%20Polizeiliche%20Zusammenarbeit/">522</a> Polizeiliche Zusammenarbeit (1)<br>📂 <a href="52%20Polizei/524%20Waffenhandel/">524</a> Waffenhandel (1)<br>📂 <a href="52%20Polizei/525%20Hundepolizei/">525</a> Hundepolizei (3)<br>📂 <a href="52%20Polizei/526%20Jagd%2C%20Wild-%20und%20Vogelschutz/">526</a> Jagd, Wild- und Vogelschutz (2)<br>📂 <a href="52%20Polizei/527%20Fischerei/">527</a> Fischerei (3)</details> |
