@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [20.3423](20.3423%20REGLEMENT%20%C3%BCber%20die%20Sonderbeitr%C3%A4ge%20des%20Kantons%20an%20die%20%C3%BCberdurchschnittlich%E2%80%A6%20%28Sonderbeitragsreglement%29.md) | REGLEMENT über die Sonderbeiträge des Kantons an die überdurchschnittlich belasteten unterstützungspflichtigen Einwohnergemeinden | Sonderbeitragsreglement | 2002-01-01 | 2002-01-01 |
 | [20.3447](20.3447%20Verordnung%20%C3%BCber%20die%20Institutionen%20der%20Behindertenhilfe.md) | Verordnung über die Institutionen der Behindertenhilfe |  | 1983-01-01 | 1983-01-01 |
 | [20.3455](20.3455%20Reglement%20%C3%BCber%20die%20Schwangerschafts-%2C%20Ehe-%20und%20Familienberatungsstellen.md) | Reglement über die Schwangerschafts-, Ehe- und Familienberatungsstellen |  | 1990-01-01 | 1990-01-01 |
+| [20.3456](20.3456%20Opferhilfereglement%20%28OHR%29.md) | Opferhilfereglement | OHR | 2003-07-01 | 2003-07-01 |
 | [20.3461](20.3461%20Gesetz%20%C3%BCber%20die%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20%28Alimentenbevorschussungsgesetz%29.md) | Gesetz über die Bevorschussung von Unterhaltsbeiträgen | Alimentenbevorschussungsgesetz | 1996-01-01 | 1996-01-01 |
 | [20.3481](20.3481%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md) | Interkantonale Vereinbarung für soziale Einrichtungen | IVSE | 1987-01-01 | 1987-01-01 |
