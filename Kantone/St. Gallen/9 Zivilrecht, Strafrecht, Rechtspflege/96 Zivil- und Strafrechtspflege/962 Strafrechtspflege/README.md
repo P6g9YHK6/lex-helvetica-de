@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [962.6](962.6%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-05-01 | 1995-05-01 |
 | [962.61](962.61%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-04-11 | 1995-04-11 |
 | [962.91](962.91%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20und%20Erweiterung%20des%20Erziehungsheims%20Platanenhof%20und%20den%20Neubau%E2%80%A6.md) | Grossratsbeschluss über die Übernahme und Erweiterung des Erziehungsheims Platanenhof und den Neubau eines Durchgangsheims in Oberuzwil |  | 1979-06-28 | 1979-06-28 |
+| [962.911](962.911%20Kantonsratsbeschluss%20%C3%BCber%20Umbau%20und%20Erweiterung%20der%20Geb%C3%A4ude%20der%20Durchgangsabteilung%20der%20geschlossen%E2%80%A6.md) | Kantonsratsbeschluss über Umbau und Erweiterung der Gebäude der Durchgangsabteilung der geschlossen geführten Wohngruppen im Jugendheim Platanenhof, Oberuzwil |  | 2003-11-06 | 2003-11-06 |
 | [962.92](962.92%20Grossratsbeschluss%20%C3%BCber%20die%20Erneuerung%20des%20Gutsbetriebes%20und%20den%20Neubau%20der%20Lagerhalle%E2%80%A6.md) | Grossratsbeschluss über die Erneuerung des Gutsbetriebes und den Neubau der Lagerhalle für die Werkstätten der kantonalen Strafanstalt Saxerriet |  | 1986-06-20 | 1986-06-20 |
 | [962.93](962.93%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20der%20Strafanstalt%20Saxerriet.md) | Grossratsbeschluss über Ausbau und Erneuerung der Strafanstalt Saxerriet |  | 1997-09-29 | 1997-09-29 |
 | [962.94](962.94%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20eines%20Regionalgef%C3%A4ngnisses%20mit%20Untersuchungsrichteramt%E2%80%A6.md) | Grossratsbeschluss über den Neubau eines Regionalgefängnisses mit Untersuchungsrichteramt in Altstätten |  | 1999-11-29 | 1999-11-29 |
