@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [513.633.1](513.633.1%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-03-04 | 1984-03-04 |
 | [513.633.2](513.633.2%20Vereinbarung%20%C3%BCber%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%3B%20Beitritt%20des%20Kantons%20Solothurn.md) | Vereinbarung über die gemeinsame Durchführung von Lotterien; Beitritt des Kantons Solothurn |  | 1937-06-04 | 1937-06-04 |
 | [513.651](513.651%20Verordnung%20%C3%BCber%20die%20gewerbsm%C3%A4ssige%20Verwendung%20von%20Spielapparaten%20%28Spielsalon-Verordnung%29.md) | Verordnung über die gewerbsmässige Verwendung von Spielapparaten | Spielsalon-Verordnung | 1955-11-11 | 1955-11-11 |
