@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.515](126.515%20Besoldungen%2C%20Einzelregelungen/) | Besoldungen, Einzelregelungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.82%20Mittelschule/">126.515.82</a> Mittelschule (1)<br>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.85%20Volksschule/">126.515.85</a> Volksschule (1)</details> |
+| [126.515](126.515%20Besoldungen%2C%20Einzelregelungen/) | Besoldungen, Einzelregelungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.82%20Mittelschule/">126.515.82</a> Mittelschule (1)<br>📂 <a href="126.515%20Besoldungen%2C%20Einzelregelungen/126.515.85%20Volksschule/">126.515.85</a> Volksschule (2)</details> |
