@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -31,6 +31,7 @@
 | [0.973.264.11](0.973.264.11%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Peru%20%C3%BCber%20ein%20Finanzhilfedarlehen%E2%80%A6%20%28mit%20Anwendungsprotokoll%29.md) | Abkommen vom 29. Januar 1976 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Peru über ein Finanzhilfedarlehen von 10 Millionen Schweizer Franken (mit Anwendungsprotokoll) |  | 1977-05-26 | 1977-05-26 ([AS 1977 1387](https://fedlex.data.admin.ch/eli/oc/1977/1387_1387_1387)) |
 | [0.973.264.51](0.973.264.51%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20der%20Philippinen%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Transferkrediten%E2%80%A6%20%281978%29.md) | Abkommen vom 11. August 1978 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik der Philippinen über die Gewährung von Transferkrediten (mit Durchführungsprotokoll und Briefwechsel) |  | 1978-08-11 | 1978-12-01 ([AS 1979 161](https://fedlex.data.admin.ch/eli/oc/1979/161_160_161)) |
 | [0.973.264.91](0.973.264.91%20Abkommen%20mit%20der%20Regierung%20der%20Volksrepublik%20Polen%20%C3%BCber%20die%20Aussenschuld%20Polens%20%281981%29.md) | Abkommen vom 24. Juli 1981 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Volksrepublik Polen über die Aussenschuld Polens |  | 1981-08-18 | 1981-08-18 ([AS 1981 1595](https://fedlex.data.admin.ch/eli/oc/1981/1595_1595_1595)) |
+| [0.973.265.4](0.973.265.4%20Ratsbeschluss%20Nr.%204-1976.%20EFTA-Industrieentwicklungsfonds%20f%C3%BCr%20Portugal%20%28mit%20Statut%29.md) | Ratsbeschluss Nr. 4/1976 vom 7. April 1976. EFTA-Industrieentwicklungsfonds für Portugal (mit Statut) |  | 1977-02-01 | 1986-01-01 ([AS 1990 1999](https://fedlex.data.admin.ch/eli/oc/1990/1999_1999_1999)) |
 | [0.973.269.81](0.973.269.81%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Republik%20Sudan%20%281980%29.md) | Konsolidierungsabkommen vom 1. April 1980 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Demokratischen Republik Sudan |  | 1980-06-28 | 1980-06-28 ([AS 1980 1025](https://fedlex.data.admin.ch/eli/oc/1980/1025_1025_1025)) |
 | [0.973.269.82](0.973.269.82%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Republik%20Sudan%20%C3%BCber%20den%20Zahlungsaufschub%E2%80%A6%20%281982%29.md) | Abkommen vom 19. Oktober 1982 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Demokratischen Republik Sudan über den Zahlungsaufschub sudanesischer Schulden |  | 1982-10-19 | 1982-10-19 ([AS 1982 2094](https://fedlex.data.admin.ch/eli/oc/1982/2094_2094_2094)) |
 | [0.973.274.91](0.973.274.91%20Konsolidierungsabkommen%20mit%20der%20Regierung%20der%20Togolesischen%20Republik%20%281979%29.md) | Konsolidierungsabkommen vom 27. September 1979 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Togolesischen Republik |  | 1979-11-01 | 1979-11-01 ([AS 1979 2136](https://fedlex.data.admin.ch/eli/oc/1979/2136_2140_2140)) |
