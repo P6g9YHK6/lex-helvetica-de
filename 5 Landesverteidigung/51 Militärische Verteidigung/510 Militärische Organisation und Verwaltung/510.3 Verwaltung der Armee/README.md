@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [510.301](510.301%20Verordnung%20%C3%BCber%20die%20Verwaltung%20der%20Armee%20%28VVA%29.md) | Verordnung vom 29. November 1995 über die Verwaltung der Armee (VVA) | VVA | 1996-01-01 | 2000-01-01 ([AS 1999 3532](https://fedlex.data.admin.ch/eli/oc/1999/498)) |
 | [510.32](510.32%20Verordnung%20%C3%BCber%20die%20Polizeibefugnisse%20der%20Armee%20%28VPA%29.md) | Verordnung vom 26. Oktober 1994 über die Polizeibefugnisse der Armee (VPA) | VPA | 1995-01-01 | 1999-05-01 ([AS 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [510.35](510.35%20Verordnung%20%C3%BCber%20seuchenpolizeiliche%20Massnahmen%20der%20Armee.md) | Verordnung vom 25. Oktober 1955 über seuchenpolizeiliche Massnahmen der Armee |  | 1955-11-15 | 1990-01-01 ([AS 1990 3](https://fedlex.data.admin.ch/eli/oc/1990/3_3_3)) |
