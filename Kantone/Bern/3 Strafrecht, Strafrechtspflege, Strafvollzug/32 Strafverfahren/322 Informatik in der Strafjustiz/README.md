@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [322.11](322.11%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Jugendrechtspflege%20%28JRPD%29.md) | Dekret über die Organisation der Jugendrechtspflege | JRPD | 2001-01-01 | 2001-01-01 |
 | [322.111](322.111%20Jugendrechtspflegeverordnung%20%28Jugendrechtspflegeverordnung%2C%20JRPV%29.md) | Jugendrechtspflegeverordnung | Jugendrechtspflegeverordnung, JRPV | 1998-01-01 | 1998-01-01 |
