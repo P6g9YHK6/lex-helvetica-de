@@ -9,5 +9,5 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.61](641.61%20Mineral%C3%B6lsteuergesetz%20%28Min%C3%B6StG%29.md) | Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG) | MinöStG | 1997-01-01 | 2002-01-01 ([AS 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
-| [641.611](641.611%20Mineral%C3%B6lsteuerverordnung%20%28Min%C3%B6StV%29.md) | Mineralölsteuerverordnung vom 20. November 1996 (MinöStV) | MinöStV | 1997-01-01 | 2003-07-01 ([AS 2003 3521](https://fedlex.data.admin.ch/eli/oc/2003/500)) |
+| [641.611](641.611%20Mineral%C3%B6lsteuerverordnung%20%28Min%C3%B6StV%29.md) | Mineralölsteuerverordnung vom 20. November 1996 (MinöStV) | MinöStV | 1997-01-01 | 2005-01-01 ([AS 2004 4565](https://fedlex.data.admin.ch/eli/oc/2004/696)) |
 | [641.612](641.612%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Steuerbeg%C3%BCnstigungen%20und%20den%20Verzugszins%20bei%20der%20Mineral%C3%B6lsteuer.md) | Verordnung des EFD vom 28. November 1996 über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer |  | 1997-01-01 | 2002-10-26 ([AS 2002 3647](https://fedlex.data.admin.ch/eli/oc/2002/556)) |
