@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [543.1](543.1%20Verordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Verordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1995-08-01 | 1995-08-01 |
 | [543.2](543.2%20Landratsbeschluss%20betreffend%20die%20Genehmigung%20und%20den%20Vollzug%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Landratsbeschluss betreffend die Genehmigung und den Vollzug der Interkantonalen Vereinbarung vom 26. Mai 1937 betreffend die gemeinsame Durchführung von Lotterien |  | 1985-07-01 | 1985-07-01 |
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-05-10 | 1984-05-10 |
 | [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 1980-07-01 |
