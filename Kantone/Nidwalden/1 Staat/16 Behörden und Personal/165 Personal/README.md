@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [165.114](165.114%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Aus-%2C%20Fort%E2%80%A6%20%28Weiterbildungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung | Weiterbildungsverordnung | 2001-01-01 | 2001-01-01 |
 | [165.115](165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen | Parkplatzbenützungsverordnung | 1999-01-01 | 1999-01-01 |
 | [165.116](165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen | Verordnung über das Vorschlagswesen | 1999-01-01 | 1999-01-01 |
+| [165.12](165.12%20Landratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anstellungsinstanz%20im%20Sinne%20der%20Personalgesetzgebung.md) | Landratsbeschluss über die Festlegung der Anstellungsinstanz im Sinne der Personalgesetzgebung |  | 2002-07-01 | 2002-07-01 |
 | [165.111_Anhang](165.111_Anhang%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Anhang%20-%20Kompetenzenregelung%2C%20Personalverordnung%29.md) | Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung) | Personalverordnung | 1999-01-01 | 1999-01-01 |
 | [165.113_Anhang_1](165.113_Anhang_1%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung) | Entlöhnungsverordnung, EntlV | 1999-01-01 | 1999-01-01 |
 | [165.113_Anhang_5](165.113_Anhang_5%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 5: Bezugsformen für Anerkennungsprämien) | Entlöhnungsverordnung, EntlV | 2002-01-01 | 2002-01-01 |
