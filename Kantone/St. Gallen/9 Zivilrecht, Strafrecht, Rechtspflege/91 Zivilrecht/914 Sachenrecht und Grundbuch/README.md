@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,8 @@
 | [914.372](914.372%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.Rh.%20und%20St.Gallen%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A.Rh. und St.Gallen betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1940-09-17 | 1941-03-24 |
 | [914.41](914.41%20Verordnung%20%C3%BCber%20das%20Alpbuch%20%28VSAA%29.md) | Verordnung über das Alpbuch | VSAA | 1994-01-01 | 1994-01-01 |
 | [914.45](914.45%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20und%20den%20F%C3%A4higkeitsausweis%20der%20Grundbuchverwalter.md) | Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter |  | 1976-05-01 | 1976-05-01 |
+| [914.5](914.5%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Grundbuch%C3%A4mter%20und%20f%C3%BCr%20die%20Durchf%C3%BChrung%20der%20Grundst%C3%BCcksch%C3%A4tzung%20%28GB-GebV%29.md) | Gebührentarif für die Grundbuchämter und für die Durchführung der Grundstückschätzung | GB-GebV | 2004-10-01 | 2004-10-01 |
 | [914.7](914.7%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VermG%29.md) | Gesetz über die amtliche Vermessung | VermG | 1996-03-01 | 1996-03-01 |
+| [914.711](914.711%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20amtliche%20Vermessung.md) | Gebührentarif für die amtliche Vermessung |  | 2004-10-01 | 2004-10-01 |
 | [914.715](914.715%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ermittlung%20der%20landwirtschaftlich%20genutzten%20Fl%C3%A4chen%E2%80%A6.md) | Regierungsratsbeschluss über die Ermittlung der landwirtschaftlich genutzten Flächen in den unvermessenen Gemeinden |  | 1977-12-01 | 1977-12-01 |
 | [914.75](914.75%20Verordnung%20%C3%BCber%20die%20Erhebung%20und%20Schreibweise%20der%20Lokalnamen.md) | Verordnung über die Erhebung und Schreibweise der Lokalnamen |  | 2000-05-01 | 2000-05-01 |
