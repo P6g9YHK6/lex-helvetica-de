@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [701](701%20Richtplan/) | Richtplan | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="701%20Richtplan/701.010%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20kantonalen%20Richtplanes.md">701.010</a> Grossratsbeschluss betreffend Genehmigung des kantonalen Richtplanes</details> |
 | [710](710%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="710%20Enteignung/710.000%20Enteignungsgesetz%20%28EntG%29.md">710.000</a> Enteignungsgesetz</details> |
-| [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.000%20Wasserbaugesetz%20%28WBauG%29.md">721.000</a> Wasserbaugesetz<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.301%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20der%20Wasserversorgungen.md">721.301</a> Standeskommissionsbeschluss über den Fonds für die Unterstützung der Wasserversorgungen</details> |
+| [721](721%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.000%20Wasserbaugesetz%20%28WBauG%29.md">721.000</a> Wasserbaugesetz<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.010%20Wasserbauverordnung%20%28WBauV%29.md">721.010</a> Wasserbauverordnung<br>📄 <a href="721%20Wasserbau%20und%20Wasserwirtschaft/721.301%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20die%20Unterst%C3%BCtzung%20der%20Wasserversorgungen.md">721.301</a> Standeskommissionsbeschluss über den Fonds für die Unterstützung der Wasserversorgungen</details> |
 | [725](725%20Strassen%20und%20Wege/) | Strassen und Wege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen%20und%20Wege/725.000%20Strassengesetz%20%28StrG%29.md">725.000</a> Strassengesetz<br>📄 <a href="725%20Strassen%20und%20Wege/725.300%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28EG%20FWG%29.md">725.300</a> Einführungsgesetz zum Bundesgesetz über Fuss- und Wanderwege</details> |
 | [726](726%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="726%20%C3%96ffentliches%20Beschaffungswesen/726.000%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28G%C3%B6B%29.md">726.000</a> Gesetz über das öffentliche Beschaffungswesen<br>📄 <a href="726%20%C3%96ffentliches%20Beschaffungswesen/726.010%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28V%C3%B6B%29.md">726.010</a> Verordnung über das öffentliche Beschaffungswesen</details> |
 | [730](730%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="730%20Energie/730.000%20Energiegesetz.md">730.000</a> Energiegesetz</details> |
