@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Erlasse
 
@@ -51,6 +51,7 @@
 | [0.946.296.411](0.946.296.411%20Handelsabkommen%20mit%20der%20Republik%20Peru%20%281953%29.md) | Handelsabkommen vom 20. Juli 1953 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 1954-10-21 | 1954-10-21 ([AS 1955 279](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
+| [0.946.297.581.1](0.946.297.581.1%20Protokoll%20zum%20Handelsabkommen%20mit%20der%20Tunesischen%20Republik%20betreffend%20den%20Zahlungsverkehr%E2%80%A6%20%281963%29.md) | Protokoll vom 15. November 1963 zum Handelsabkommen vom 2. Dezember 1961 zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik betreffend den Zahlungsverkehr im Versicherungs- und Rückversicherungswesen |  | 1963-11-15 | 1963-11-15 ([AS 1963 1068](https://fedlex.data.admin.ch/eli/oc/1963/1068_1073_1113)) |
 | [0.946.297.631](0.946.297.631%20Handels%C3%BCbereinkunft%20mit%20der%20T%C3%BCrkei%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsübereinkunft vom 13. Dezember 1930 zwischen der Schweiz und der Türkei (mit Unterzeichnungsprotokoll) |  | 1932-05-12 | 1932-05-12 ([AS 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.722](0.946.297.722%20Abkommen%20mit%20der%20Union%20der%20Sozialistischen%20Sowjet-Republiken%20%C3%BCber%20die%20Handelsvertretung%E2%80%A6%20%281948%29.md) | Abkommen vom 17. März 1948 zwischen der Schweizerischen Eidgenossenschaft und der Union der Sozialistischen Sowjet-Republiken über die Handelsvertretung der Union der Sozialistischen Sowjet-Republiken in der Schweiz |  | 1948-04-01 | 1948-04-01 ([AS 1948 368](https://fedlex.data.admin.ch/eli/oc/1948/368_360_306)) |
 | [0.946.297.725](0.946.297.725%20Handels%C3%BCbereinkunft%20mit%20Estland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 14. Oktober 1925 zwischen der Schweiz und Estland (mit Schlussprotokoll) |  | 1926-05-31 | 1926-05-31 ([AS 42 256](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
