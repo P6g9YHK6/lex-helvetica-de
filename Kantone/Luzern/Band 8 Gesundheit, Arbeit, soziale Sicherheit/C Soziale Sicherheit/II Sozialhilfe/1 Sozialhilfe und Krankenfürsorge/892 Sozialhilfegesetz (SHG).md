@@ -1,0 +1,560 @@
+---
+canton: "LU"
+nr: "892"
+title: "Sozialhilfegesetz"
+short: "SHG"
+link: "https://srl.lu.ch/app/de/texts_of_law/892"
+version_date: "2005-02-01"
+type: "Gesetz"
+adopted: "2015-03-16"
+in_force_since: "2005-02-01"
+source_format: "pdf"
+---
+
+Sozialhilfegesetz
+
+vom 24. Oktober 1989<sup>*</sup>
+
+Der Grosse Rat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988 <sup>1</sup>  ,
+
+beschliesst:
+
+I. Allgemeine Bestimmungen
+
+# § 1 <sup>Geltungsbereich</sup> <a id="art-1"></a>
+
+Das Gesetz gilt für die Sozialhilfe von Kanton, Bürger- und Einwohnergemeinden und für deren Verhältnis zu den andern Trägern der Sozialhilfe.
+
+## § 2 <sup>Zweck der Sozialhilfe</sup> <a id="art-2"></a>
+
+Die Sozialhilfe bezweckt, der Hilfebedürftigkeit vorzubeugen, deren Folgen nach Möglichkeit zu beseitigen oder zu mildern und die Selbsthilfe der Hilfebedürftigen zu fördern.
+
+## § 3 <sup>Arten der Sozialhilfe</sup> <a id="art-3"></a>
+
+Die Sozialhilfe umfasst die generelle Sozialhilfe, die persönliche Sozialhilfe, die wirtschaftliche Sozialhilfe und die Sonderhilfen.
+
+## § 4 <sup>Träger der Sozialhilfe</sup> <a id="art-4"></a>
+
+<sup>1</sup> Die Sozialhilfe ist Sache der Einwohnergemeinde. Wo eine Bürgergemeinde besteht, ist sie Sache der Bürgergemeinde. In diesem Fall haben die Bürgergemeinde und ihre Organe die Rechte und Pflichten der Einwohnergemeinde und ihrer Organe. Vorbehalten bleibt die Inkassohilfe durch die Einwohnergemeinde nach den §§ 44 und 49 Absatz 1. <sup>2</sup>
+
+<sup>2</sup> Der Kanton erfüllt die Aufgaben der Sozialhilfe, die ihm dieses Gesetz überträgt.
+
+## § 5 <sup>Örtliche Zuständigkeit</sup> <a id="art-5"></a>
+
+<sup>1</sup> Zuständig für die Sozialhilfe ist die Einwohnergemeinde <sup>3</sup>   am Wohnsitz des Hilfebedürftigen nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 <sup>4</sup>  .
+
+<sup>2</sup> In Notfällen ist die Einwohnergemeinde zuständig, in der sich der Hilfebedürftige aufhält. Als Aufenthalt gilt die tatsächliche Anwesenheit in einer Gemeinde. Diese wird als Aufenthaltsgemeinde bezeichnet. <sup>5</sup>
+
+<sup>3</sup> Ist ein offensichtlich Hilfebedürftiger, insbesondere wegen einer Erkrankung oder eines Unfalls, auf ärztliche oder behördliche Anordnung in eine andere Gemeinde verbracht worden, gilt diejenige Gemeinde als Aufenthaltsgemeinde, von der aus die Zuweisung erfolgte. <sup>5</sup>
+
+## § 6 <sup>Berücksichtigung des Einzelfalls</sup> <a id="art-6"></a>
+
+Die Organe der Sozialhilfe haben bei der Gewährung der Sozialhilfe den Besonderheiten und Bedürfnissen des Einzelfalls angemessen Rechnung zu tragen.
+
+## § 7 <sup>Menschenwürde und Mitspracherecht</sup> <a id="art-7"></a>
+
+Die Menschenwürde des Hilfebedürftigen ist zu achten. Insbesondere ist ihm ein angemessenes Mitspracherecht zu gewähren.
+
+## § 8 <sup>Subsidiarität der Sozialhilfe</sup> <a id="art-8"></a>
+
+<sup>1</sup> Die Organe der Sozialhilfe haben bei ihrer Tätigkeit vorrangig die Sozialhilfe anderer Träger zu berücksichtigen, sie zu vermitteln und nötigenfalls anzuregen und zu fördern.
+
+<sup>2</sup> Sie sind verpflichtet, die erforderliche Hilfe zu gewähren, sofern sie nicht rechtzeitig oder ausreichend auf andere Weise geleistet werden kann.
+
+## § 9 <sup>Übergang des Unterhaltsanspruchs</sup> <a id="art-9"></a>
+
+Soweit die Einwohnergemeinde unter dem Titel der wirtschaftlichen Sozialhilfe, der Bevorschussung und der Mutterschaftsbeihilfe für den Unterhalt eines Kindes aufkommt, geht gemäss Artikel 289 Absatz 2 des Schweizerischen Zivilgesetzbuches (ZGB) <sup>6</sup>   der Unterhaltsanspruch mit allen Rechten auf sie über.
+
+## § 10 <sup>Verbot der Abschiebung</sup> <a id="art-10"></a>
+
+Die Organe der Sozialhilfe dürfen einen Hilfebedürftigen und seine Familienangehörigen nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger nicht veranlassen, aus der Gemeinde wegzuziehen, auch nicht durch Umzugsunterstützung oder andere Begünstigungen, sofern es nicht im Interesse der Hilfebedürftigen liegt.
+
+## § 11 <sup>Auskunfts- und Meldepflicht</sup> <a id="art-11"></a>
+
+<sup>1</sup> Der Hilfebedürftige hat bei der wirtschaftlichen Sozialhilfe, der Inkassohilfe, der Bevorschussung und der Mutterschaftsbeihilfe über seine wirtschaftlichen Verhältnisse vollständig und wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen beizubringen.
+
+<sup>2</sup> Der Hilfebedürftige hat Änderungen seiner wirtschaftlichen Verhältnisse sofort zu melden.
+
+## § 12 <sup>Einholung von Auskünften</sup> <a id="art-12"></a>
+
+Die zuständigen Organe der Sozialhilfe sind berechtigt, in den Fällen von § 11 die erforderlichen Auskünfte einzuholen. Der Hilfebedürftige ist zu informieren.
+
+## § 13 <sup>Anpassung</sup> <a id="art-13"></a>
+
+Ändern sich die Verhältnisse, werden die wirtschaftliche Sozialhilfe, die Bevorschussung und die Mutterschaftsbeihilfe angepasst.
+
+## § 14 <sup>7</sup> <sup>Geheimhaltungspflicht</sup> <a id="art-14"></a>
+
+Die mit dem Vollzug dieses Gesetzes betrauten Behörden und Personen halten Tatsachen, die sie bei der Erfüllung ihrer Aufgaben wahrnehmen, gemäss den Bestimmungen des Personalgesetzes <sup>8</sup>   geheim.
+
+II. Organisation der Sozialhilfe
+
+1\. Gemeinde
+
+## § 15 <sup>9</sup> <sup>Gemeinderat und Bürgerrat</sup> <a id="art-15"></a>
+
+<sup>1</sup> Der Gemeinderat entscheidet über die Sozialhilfe, die der Einwohnergemeinde übertragen ist. Besteht eine Bürgergemeinde mit einer eigenen Behördenorganisation, entscheidet der Bürgerrat. Gemeinderat oder Bürgerrat können die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt delegieren.
+
+<sup>2</sup> Der Gemeinderat entscheidet über Ansprüche auf Inkassohilfe im Sinn von § 44. Er kann die Befugnis zum Entscheid ganz oder teilweise an das Sozialamt delegieren.
+
+## § 16 <sup>10</sup> <sup>Sozialamt</sup> <a id="art-16"></a>
+
+<sup>1</sup> Jede Einwohnergemeinde führt ein Sozialamt. Es wird vom zuständigen Mitglied des Gemeinderates geleitet. <sup>11</sup>
+
+<sup>2</sup> Das Sozialamt steht unter der Aufsicht des Gemeinderates.
+
+<sup>3</sup> Die Einwohnergemeinde kann die Erfüllung von Aufgaben des Sozialamtes durch Gemeindevertrag regeln oder einem Gemeindeverband oder privaten Trägern der Sozialhilfe übertragen.
+
+<sup>2.</sup> Kanton
+
+## § 17 <sup>Gesundheits- und Sozialdepartement</sup><sup>12</sup> <a id="art-17"></a>
+
+Das Gesundheits- und Sozialdepartement leitet und beaufsichtigt die Sozialhilfe des Kantons.
+
+## § 18 <sup>Kantonales Sozialamt</sup> <a id="art-18"></a>
+
+<sup>1</sup> Der Kanton führt das Kantonale Sozialamt.
+
+<sup>2</sup> Das Kantonale Sozialamt ist zuständig für die Sozialhilfe, die dem Kanton übertragen ist.
+
+<sup>3</sup> Es koordiniert die Sozialhilfe.
+
+## § 19 <sup>Regierungsstatthalter</sup> <a id="art-19"></a>
+
+Die Regierungsstatthalter beaufsichtigen die Alters- und Pflegeheime der Gemeinden und der Gemeindeverbände. III. Arten und Finanzierung der Sozialhilfe <sup>13</sup>
+
+1\. Generelle Sozialhilfe
+
+## § 20 <sup>Arten</sup> <a id="art-20"></a>
+
+Die generelle Sozialhilfe umfasst vorsorgende und fördernde Hilfe.
+
+a. Vorsorgende Hilfe
+
+## § 21 <sup>Generelle Vorsorge</sup> <a id="art-21"></a>
+
+<sup>1</sup> Einwohnergemeinden und Kanton klären die allgemeinen Ursachen der Hilfebedürftigkeit ab und betreiben Sozialplanung.
+
+<sup>2</sup> Sie informieren die Öffentlichkeit über Sozialhilfemöglichkeiten und -angebote.
+
+<sup>3</sup> Sie stimmen ihre Tätigkeiten auf dem Gebiet der generellen Vorsorge untereinander und, wenn möglich, mit den andern Trägern der Sozialhilfe ab und arbeiten mit ihnen zusammen.
+
+## § 22 <sup>Massnahmen zur Sicherstellung von Mitarbeitern</sup> <a id="art-22"></a>
+
+<sup>1</sup> Einwohnergemeinden und Kanton regen die Tätigkeit freiwilliger Helfer und von Selbsthilfeorganisationen in der Sozialhilfe an.
+
+<sup>2</sup> Sie fördern die Aus-, Fort- und Weiterbildung von Mitarbeitern der Sozialhilfe.
+
+b. Fördernde Hilfe
+
+## § 23 <sup>Arten</sup> <a id="art-23"></a>
+
+Einwohnergemeinden und Kanton können andere Träger der Sozialhilfe fördern durch
+
+a.    einmalige oder wiederkehrende Beiträge,
+
+b.   Sachhilfen und Überlassung von Sachnutzungen,
+
+c.    sonstige Dienstleistungen.
+
+## § 24 <sup>Voraussetzungen</sup> <a id="art-24"></a>
+
+<sup>1</sup> Andere Träger der Sozialhilfe dürfen nur gefördert werden, wenn ihre Leistungen im öffentlichen Interesse liegen.
+
+<sup>2</sup> Sie haben nachzuweisen, dass
+
+a.    ihre Tätigkeit Sozialhilfe im Sinn dieses Gesetzes ist,
+
+b.   sie alle Anstrengungen zur Eigenleistung unternehmen,
+
+c.    ihre Tätigkeit ohne öffentliche Hilfe nicht im notwendigen Mass möglich ist und
+
+d.   die zweckentsprechende und wirtschaftliche Verwendung der Mittel gesichert ist.
+
+<sup>3</sup> Sie müssen zur Zusammenarbeit mit öffentlichen und privaten Trägern der Sozialhilfe bereit sein.
+
+<sup>2.</sup> Persönliche Sozialhilfe
+
+## § 25 <sup>Anspruch</sup> <a id="art-25"></a>
+
+Wer sich in persönlichen Schwierigkeiten befindet, hat Anspruch auf persönliche Sozialhilfe.
+
+## § 26 <sup>Arten</sup> <a id="art-26"></a>
+
+Die persönliche Sozialhilfe wird geleistet durch
+
+a.    Beratung und Betreuung,
+
+b.   Vermittlung an Institutionen der Sozialhilfe, wie jene der Kinder- und Jugendhilfe, der Behindertenhilfe, der Familienberatung und Familienhilfe, der Betagtenhilfe, der Suchtkrankenhilfe und an Selbsthilfegruppen,
+
+c.    sonstige Dienstleistungen.
+
+## § 27 <sup>Kostenpflicht</sup> <a id="art-27"></a>
+
+Die Einwohnergemeinde, welche die persönliche Sozialhilfe leistet, trägt deren Kosten.
+
+<sup>3.</sup> Wirtschaftliche Sozialhilfe
+
+a. Anspruch, Arten und Umfang
+
+## § 28 <sup>Anspruch</sup> <a id="art-28"></a>
+
+<sup>1</sup> Wer seinen Lebensbedarf und den seiner Familienangehörigen nach den Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger nicht rechtzeitig oder nicht hinreichend mit eigenen Mitteln, Arbeit oder Leistungen Dritter bestreiten kann, hat Anspruch auf wirtschaftliche Sozialhilfe.
+
+<sup>2</sup> Bevorschusste Unterhaltsbeiträge und Mutterschaftsbeihilfen sind anzurechnen.
+
+## § 29 <sup>Arten</sup> <a id="art-29"></a>
+
+<sup>1</sup> Die wirtschaftliche Sozialhilfe wird geleistet durch
+
+a.    Auszahlung von Bargeld, b.   Erteilung von Gutsprachen,
+
+c.    Gewährung von Sachhilfen.
+
+<sup>2</sup> Sie ist in Absprache mit dem Hilfebedürftigen mit der persönlichen Sozialhilfe zu verbinden.
+
+<sup>3</sup> Sie kann mit Auflagen und Weisungen verbunden werden, die sich auf die zweckmässige Verwendung der Leistungen beziehen oder sonstwie geeignet sind, die Lage des Hilfebedürftigen und seiner Familienangehörigen zu verbessern.
+
+<sup>4</sup> Werden Auflagen und Weisungen nicht befolgt, kann die wirtschaftliche Sozialhilfe in angemessenem Verhältnis zum Fehlverhalten gekürzt oder aufgehoben werden. <sup>14</sup>
+
+## § 30 <sup>Umfang</sup> <a id="art-30"></a>
+
+<sup>1</sup> Die wirtschaftliche Sozialhilfe deckt das soziale Existenzminimum ab.
+
+<sup>2</sup> Für dessen Bemessung sind die Empfehlungen der Schweizerischen Konferenz für Sozialhilfe wegleitend. Der Regierungsrat kann durch Verordnung Abweichungen beschliessen. <sup>15</sup>
+
+b. Kostenpflicht und Kostenersatzpflicht
+
+## § 31 <sup>Kostenpflicht</sup> <a id="art-31"></a>
+
+Die Einwohnergemeinde am Wohnsitz des Hilfebedürftigen trägt die Kosten der wirtschaftlichen Sozialhilfe.
+
+## § 32 <sup>16</sup> <a id="art-32"></a>
+
+## § 33 <sup>17</sup> <sup>Kostenersatzpflicht des Kantons</sup> <a id="art-33"></a>
+
+Der Kanton ersetzt dem kostenpflichtigen Gemeinwesen die Kosten der wirtschaftlichen Sozialhilfe, die er gestützt auf das  Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen vergütet erhält.
+
+## § 33a <sup>18</sup> <sup>Kostenersatzpflicht der Wohnsitzgemeinde</sup> <a id="art-33a"></a>
+
+<sup>1</sup> Die Einwohnergemeinde am Luzerner Wohnsitz des Hilfebedürftigen ersetzt dem Kanton jene Kosten der wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu vergüten hat.
+
+<sup>2</sup> Sie ersetzt der Luzerner Aufenthaltsgemeinde jene Kosten der Notfallhilfe, welche diese gestützt auf § 5 Absätze 2 und 3 dieses Gesetzes zu tragen hat.
+
+## § 34 <sup>19</sup> <sup>Kostenersatzpflicht der Heimatgemeinde</sup> <a id="art-34"></a>
+
+<sup>1</sup> Wenn der Hilfebedürftige keinen Unterstützungswohnsitz im Kanton Luzern hat, ersetzt die Einwohnergemeinde am Luzerner Heimatort des Hilfebedürftigen
+
+a.    dem Kanton jene Kosten der wirtschaftlichen Sozialhilfe, welche dieser gestützt auf das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger oder aufgrund von internationalen Abkommen zu tragen hat,
+
+b.   der Luzerner Aufenthaltsgemeinde die Kosten der wirtschaftlichen Sozialhilfe.
+
+<sup>2</sup> Hat der Hilfebedürftige das Bürgerrecht mehrerer luzernischer Gemeinden, ist jene Gemeinde kostenersatzpflichtig, deren Bürgerrecht er oder seine Vorfahren zuletzt erworben haben.
+
+## § 35 <sup>Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung</sup> <a id="art-35"></a>
+
+Bei Verstoss gegen das Verbot der Abschiebung bleibt die Einwohnergemeinde der fehlbaren Organe für die Kosten der gewährten wirtschaftlichen Sozialhilfe der kostenpflichtigen Bürgergemeinde so lange ersatzpflichtig, als der Hilfebedürftige den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+
+c. Verwandtenunterstützung und Rückerstattung
+
+## § 36 <sup>Verwandtenunterstützung</sup> <a id="art-36"></a>
+
+Die Verwandtenunterstützungspflicht richtet sich nach den Artikeln 328 und 329 ZGB.
+
+## § 37 <sup>Rückerstattung bei rechtmässigem Bezug</sup> <a id="art-37"></a>
+
+<sup>1</sup> Rechtmässig bezogene wirtschaftliche Sozialhilfe ist der Einwohnergemeinde, die sie gewährt hat, so weit zurückzuerstatten, als sich die finanzielle Lage des Hilfebedürftigen gebessert hat und ihm die Rückerstattung zumutbar ist. Hat ein Gemeinwesen Kostenersatz geleistet, ist ihm die wirtschaftliche Sozialhilfe zurückzuerstatten.
+
+<sup>2</sup> Wirtschaftliche Sozialhilfe, die einem Jugendlichen vor dem vollendeten 18. Altersjahr oder für seine Ausbildung über diesen Zeitpunkt hinaus, längstens aber bis zur Vollendung des 25. Altersjahres, gewährt wurde, ist nicht zurückzuerstatten. <sup>20</sup>
+
+<sup>3</sup> Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. <sup>21</sup>
+
+## § 38 <sup>Rückerstattung bei unrechtmässigem Bezug</sup> <a id="art-38"></a>
+
+<sup>1</sup> Wer infolge unwahrer oder unvollständiger Angaben oder infolge Verletzung der Meldepflicht wirtschaftliche Sozialhilfe erhalten hat, ist dem anspruchsberechtigten Gemeinwesen zur Rückerstattung verpflichtet.
+
+<sup>2</sup> Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
+
+## § 39 <sup>Rückerstattung aus dem Nachlass</sup> <a id="art-39"></a>
+
+Erben sind dem anspruchsberechtigten Gemeinwesen so weit zur Rückerstattung der vom Erblasser bezogenen wirtschaftlichen Sozialhilfe verpflichtet, als sie aus dem Nachlass bereichert sind.
+
+## § 40 <sup>Unverzinslichkeit</sup> <a id="art-40"></a>
+
+Die Rückerstattungsforderung ist unverzinslich, sofern die wirtschaftliche Sozialhilfe rechtmässig bezogen wurde. Andernfalls ist sie ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
+
+## § 41 <sup>Verwirkung</sup> <a id="art-41"></a>
+
+<sup>1</sup> Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe erlischt, wenn er nicht innert einem Jahr seit Kenntnis vom anspruchsberechtigten Gemeinwesen geltend gemacht wird, jedoch spätestens zehn Jahre nach Gewährung der wirtschaftlichen Sozialhilfe.
+
+<sup>2</sup> Das anspruchsberechtigte Gemeinwesen hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter des Sozialamtes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat.
+
+## § 41a <sup>22</sup> <sup>Grundpfandgesicherte Rückerstattungsansprüche</sup> <a id="art-41a"></a>
+
+Der Anspruch auf Rückerstattung der bezogenen wirtschaftlichen Sozialhilfe, der durch ein Grundpfand sichergestellt ist, unterliegt weder der Verwirkung noch der Verjährung.
+
+<sup>4.</sup> Sonderhilfen
+
+## § 42 <sup>Begriff</sup> <a id="art-42"></a>
+
+Sonderhilfen sind insbesondere Leistungen für einzelne Personengruppen, Heime und sonstige Einrichtungen.
+
+## § 43 <sup>Arten</sup> <a id="art-43"></a>
+
+Die Sonderhilfen sind
+
+a.    Inkassohilfe und Bevorschussung,
+
+b.   Mutterschaftsbeihilfe,
+
+c.    Sozialhilfe für Asylbewerber und Flüchtlinge,
+
+d.   Beiträge an die Baukosten von Justizheimen, <sup>23</sup>
+
+Unterabsatz e <sup>24</sup>
+
+f.    Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen.
+
+a. Inkassohilfe und Bevorschussung
+
+## § 44 <sup>Anspruch auf Inkassohilfe</sup> <a id="art-44"></a>
+
+<sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen der Eltern (Artikel 276 und 290 ZGB).
+
+<sup>2</sup> Der unterhaltsberechtigte Ehegatte hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf unentgeltliche Hilfe bei der Vollstreckung von Unterhaltsbeiträgen des anderen Ehegatten (Artikel 125, 131 Absatz 1, 137, 173 und 176 ZGB). <sup>25</sup>
+
+## § 45 <sup>Anspruch auf Bevorschussung</sup> <a id="art-45"></a>
+
+<sup>1</sup> Das unterhaltsberechtigte Kind hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf Bevorschussung, wenn die Eltern ihrer Unterhaltspflicht nicht, nur teilweise oder nicht rechtzeitig nachkommen.
+
+<sup>2</sup> Die Bevorschussung setzt einen Rechtstitel voraus.
+
+<sup>3</sup> Bevorschusst werden Unterhaltsbeiträge, die nach der Gesuchstellung fällig werden.
+
+## § 46 <sup>Ausschluss der Bevorschussung</sup> <a id="art-46"></a>
+
+Kein Anspruch auf Bevorschussung besteht, wenn
+
+a.    der Unterhalt des Kindes anderweitig gesichert ist,
+
+b.   das Kind sich dauernd im Ausland aufhält,
+
+c.    die Eltern zusammenwohnen,
+
+d.   der Elternteil oder Stiefelternteil, in dessen Haushalt das Kind lebt, die vom Regierungsrat festzusetzende Einkommens- und Vermögensgrenze überschreitet,
+
+e.    das Kind oder der gesetzliche Vertreter, der die Bevorschussung geltend macht, die erforderlichen Auskünfte oder Unterlagen vorenthält,
+
+f.    den unterstützungspflichtigen Verwandten die Bestreitung des Unterhalts des Kindes ganz oder teilweise zugemutet werden kann, der gesetzliche Vertreter des Kindes den Unterstützungsanspruch aber weder selber geltend macht noch ihn zur Geltendmachung der Einwohnergemeinde abtritt.
+
+## § 47 <sup>Umfang der Bevorschussung</sup> <a id="art-47"></a>
+
+<sup>1</sup> Der Umfang der Bevorschussung richtet sich nach dem im Rechtstitel genannten und nicht geleisteten Unterhaltsbeitrag.
+
+<sup>2</sup> Die Bevorschussung darf den Betrag der maximalen Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung nicht übersteigen.
+
+## § 48 <sup>26</sup> <a id="art-48"></a>
+
+## § 49 <sup>Kostenpflicht</sup> <a id="art-49"></a>
+
+<sup>1</sup> Die Einwohnergemeinde trägt die Kosten der Inkassohilfe.
+
+<sup>2</sup> Die Einwohnergemeinde trägt die Kosten der Bevorschussung, soweit sie nicht vom unterhaltspflichtigen Elternteil zurückgefordert werden kann.
+
+<sup>3</sup> Die Gemeinden können eine abweichende Regelung treffen.
+
+## § 50 <sup>Kostenersatzpflicht bei Verstoss gegen das Verbot der Abschiebung</sup> <a id="art-50"></a>
+
+Bei Verstoss gegen das Verbot der Abschiebung bleibt die Gemeinde der fehlbaren Organe für die Kosten der gewährten Inkassohilfe und der Bevorschussung der kostenpflichtigen Gemeinde so lange ersatzpflichtig, als das unterhaltsberechtigte Kind den Wohnsitz ohne behördliche Beeinflussung nicht gewechselt hätte, längstens aber während fünf Jahren.
+
+## § 51 <sup>Rückerstattung der Bevorschussung</sup> <a id="art-51"></a>
+
+<sup>1</sup> Ein Kind, das Vorschüsse bezieht, ist der kostenpflichtigen und im Fall des § 50 der kostenersatzpflichtigen Gemeinde so weit zur Rückerstattung verpflichtet, als ihm der unterhaltspflichtige Elternteil die bevorschussten Unterhaltsbeiträge direkt bezahlt.
+
+<sup>2</sup> Ein Kind, das unrechtmässig Vorschüsse erhalten hat oder den unterhaltspflichtigen Elternteil beerbt und dadurch zu Vermögen kommt, hat die Vorschüsse der kostenpflichtigen und im Fall des § 50 der kostenersatzpflichtigen Gemeinde zurückzuerstatten.
+
+<sup>3</sup> Auf die Rückerstattung kann in Härtefällen auf Gesuch hin ganz oder teilweise verzichtet werden.
+
+<sup>4</sup> Bevorschussungen, die im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt werden, für die rückwirkende Leistungen entrichtet werden, sind zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. <sup>27</sup>
+
+## § 52 <sup>Unverzinslichkeit</sup> <a id="art-52"></a>
+
+Die Rückerstattungsforderung ist unverzinslich, sofern die Bevorschussung rechtmässig bezogen wurde. Andernfalls ist sie ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
+
+## § 53 <sup>Verwirkung</sup> <a id="art-53"></a>
+
+<sup>1</sup> Der Anspruch auf Rückerstattung der bevorschussten Unterhaltsbeiträge erlischt, wenn er nicht innert einem Jahr seit Kenntnis von der anspruchsberechtigten Gemeinde geltend gemacht wird, jedoch spätestens zehn Jahre nach Gewährung der Vorschüsse.
+
+<sup>2</sup> Die anspruchsberechtigte Gemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter des Sozialamtes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat. b. Mutterschaftsbeihilfe
+
+## § 54 <sup>Anspruch</sup> <a id="art-54"></a>
+
+Eine Mutter hat gegenüber der Einwohnergemeinde des zivilrechtlichen Wohnsitzes Anspruch auf Mutterschaftsbeihilfe, wenn
+
+a.    vor oder nach der Geburt das soziale Existenzminimum nicht gedeckt ist,
+
+b.   sie sich überwiegend der Pflege und Erziehung des Kindes widmet und
+
+c.    sie ihren zivilrechtlichen Wohnsitz zur Zeit der Gesuchstellung im Kanton Luzern hatte.
+
+## § 55 <sup>Ausschluss</sup> <a id="art-55"></a>
+
+Kein Anspruch auf Mutterschaftsbeihilfe besteht, wenn die Mutter die zur Prüfung des Anspruchs erforderlichen Auskünfte oder Unterlagen vorenthält.
+
+## § 56 <sup>Umfang</sup> <a id="art-56"></a>
+
+<sup>1</sup> Die Mutterschaftsbeihilfe sichert das soziale Existenzminimum der Familie, soweit es nicht durch anrechenbares Einkommen und Reinvermögen gedeckt ist.
+
+<sup>2</sup> Der Regierungsrat legt die Ansätze für die Berechnung der Mutterschaftsbeihilfe durch Verordnung fest.
+
+## § 57 <sup>Anspruchsdauer</sup> <a id="art-57"></a>
+
+<sup>1</sup> Die Mutterschaftsbeihilfe wird während zwölf Monaten ausgerichtet, davon maximal drei Monate vor der Geburt.
+
+<sup>2</sup> Mit der Aufgabe des zivilrechtlichen Wohnsitzes im Kanton Luzern entfällt der Anspruch auf Mutterschaftsbeihilfe.
+
+## § 58 <sup>28</sup> <a id="art-58"></a>
+
+## § 59 <sup>Rückerstattung</sup> <a id="art-59"></a>
+
+<sup>1</sup> Wer infolge unwahrer oder unvollständiger Angaben oder infolge Verletzung der Meldepflicht Mutterschaftsbeihilfe erhalten hat, ist der Einwohnergemeinde zur Rückerstattung verpflichtet. Die Rückerstattungsforderung ist ab Bezug mit fünf Prozent pro Jahr zu verzinsen.
+
+<sup>2</sup> Mutterschaftsbeihilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung, einer Privatversicherung, haftpflichtiger Dritter und anderer Dritter während einer Zeitspanne gewährt wird, für die rückwirkende Leistungen entrichtet werden, ist zurückzuerstatten. Das vorschussleistende Gemeinwesen kann beim Dritten die direkte Auszahlung der Nachzahlung verlangen. <sup>29</sup>
+
+Absatz 3 <sup>30</sup>
+
+<sup>4</sup> Der Anspruch auf Rückerstattung der bezogenen Mutterschaftsbeihilfe erlischt, wenn er nicht innert einem Jahr seit Kenntnis von der anspruchsberechtigten Einwohnergemeinde geltend gemacht wird, jedoch spätestens zehn Jahre nach Gewährung der Mutterschaftsbeihilfe. <sup>29</sup>
+
+<sup>5</sup> Die anspruchsberechtigte Einwohnergemeinde hat Kenntnis vom Rückerstattungsanspruch, sobald ein Mitarbeiter des Sozialamtes oder ein Mitglied der Sozialbehörde in Ausübung amtlicher Verrichtungen von den Voraussetzungen des Rückerstattungsanspruchs Kenntnis erhalten hat. <sup>29</sup>
+
+c. Sozialhilfe für Asylbewerber und Flüchtlinge
+
+## § 60 <sup>Sozialhilfe für Asylbewerber</sup> <a id="art-60"></a>
+
+<sup>1</sup> Der Kanton gewährleistet Asylbewerbern persönliche Sozialhilfe.
+
+<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände es erfordern, ganz oder teilweise den Einwohnergemeinden übertragen.
+
+<sup>3</sup> Er trägt die Kosten, soweit sie nicht vom Bund übernommen werden.
+
+## § 61 <sup>Sozialhilfe für Flüchtlinge</sup> <a id="art-61"></a>
+
+<sup>1</sup> Der Kanton gewährleistet in der Schweiz anerkannten Flüchtlingen mit Niederlassungsbewilligung, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
+
+<sup>2</sup> Er kann die Aufgabe Hilfswerken oder, wenn die Umstände es erfordern, ganz oder teilweise den Einwohnergemeinden übertragen.
+
+<sup>3</sup> Er trägt die Kosten der persönlichen und wirtschaftlichen Sozialhilfe.
+
+d. Beiträge an die Baukosten von Justizheimen <sup>31</sup>
+
+## § 62 <sup>32</sup> <a id="art-62"></a>
+
+Der Kanton kann Baukostenbeiträge an Justizheime leisten, wenn der Bund seine Subvention von einer direkten kantonalen Beitragsleistung abhängig macht. Der Kantonsbeitrag entspricht der im Bundesrecht verlangten kantonalen Minimalleistung.
+
+§§ 63–68 <sup>33</sup>
+
+Zwischentitel <sup>34</sup>
+
+## § 69 <sup>34</sup> <a id="art-69"></a>
+
+f. Aufnahme von Personen in Privathaushalte, Heime und sonstige Einrichtungen
+
+## § 70 <sup>Aufnahme von Betagten, Behinderten oder Betreuungsbedürftigen</sup> <a id="art-70"></a>
+
+<sup>1</sup> Wer gewerbsmässig nicht mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung des Gemeinderates der Gemeinde, in der er diese Tätigkeit ausübt, und untersteht seiner Aufsicht. <sup>35</sup>
+
+<sup>2</sup> Wer gewerbsmässig mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung des Gesundheits- und Sozialdepartementes und untersteht seiner Aufsicht.
+
+<sup>3</sup> Die Bewilligung wird erteilt, wenn das Wohlergehen der Betagten, Behinderten oder Betreuungsbedürftigen gewährleistet ist. Insbesondere müssen eine angemessene ärztliche, pflegerische und soziale Betreuung sichergestellt und die notwendigen Einrichtungen vorhanden sein.
+
+<sup>4</sup> Die Bewilligung wird entzogen, wenn das Wohlergehen der Betagten, Behinderten oder Betreuungsbedürftigen nicht mehr gewährleistet ist.
+
+## § 71 <sup>Bewilligungsfreie Aufnahme und Aufnahmeverbot</sup> <a id="art-71"></a>
+
+<sup>1</sup> Von der Bewilligungspflicht sind ausgenommen:
+
+a.    die Pflege von Verwandten in gerader Linie, von Geschwistern oder Ehegatten,
+
+b.   die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime und sonstige Einrichtungen, die nach dem Gesundheitsrecht einer besonderen Aufsicht unterstehen, im Rahmen der Invalidenversicherung vom Bundesamt für Sozialversicherungen zugelassen oder für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz anerkannt sind <sup>36</sup>  .
+
+<sup>2</sup> Die Aufnahme wird untersagt, wenn das Wohlergehen der betreuten Personen nicht gewährleistet ist, insbesondere, wenn eine angemessene ärztliche, pflegerische und soziale Betreuung oder die notwendigen Einrichtungen fehlen.
+
+## § 72 <sup>Aufnahme von Kindern und Jugendlichen</sup> <a id="art-72"></a>
+
+Die Aufnahme von Kindern und Jugendlichen in Familien-, Tages- und Heimpflege richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Pflegekindern.
+
+<sup>5.</sup> Lastenausgleich <sup>37</sup>
+
+## § 72a <sup>38</sup> <a id="art-72a"></a>
+
+<sup>1</sup> Gemeinden werden durch einen Beitrag aus einem Pool anteilmässig entlastet, wenn ihre Sozialhilfelasten im Durchschnitt der drei dem Abrechnungsjahr vorangehenden Jahre netto und pro Kopf der Bevölkerung über dem kantonalen Durchschnitt liegen. Die Entlastung richtet sich nach den Nettoaufwendungen der Gemeinden gemäss den §§ 28–41 und 54–59. Aus dem Pool werden zwei Drittel der überdurchschnittlichen Lasten finanziert.
+
+<sup>2</sup> Jene Gemeinden, deren Sozialhilfelasten im Durchschnitt der drei dem Abrechnungsjahr vorangehenden Jahre netto und pro Kopf der Bevölkerung den kantonalen Durchschnitt unterschreiten, bezahlen pro Einwohner zwei Drittel der Differenz zum Kantonsdurchschnitt in einen Pool. Die Belastung richtet sich nach den Nettoaufwendungen der Gemeinden gemäss den §§ 28–41a und 54–59. <sup>39</sup>
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere.
+
+IV. Verfahren
+
+## § 73 <sup>Vermittlungspflicht</sup> <a id="art-73"></a>
+
+<sup>1</sup> Jede kantonale oder kommunale Behörde, bei der ein Gesuch um Sozialhilfe gestellt wird, ist verpflichtet, es unverzüglich an das zuständige Sozialamt weiterzuleiten.
+
+<sup>2</sup> Jede kantonale oder kommunale Behörde, die von der Hilfebedürftigkeit einer Person oder Familie Kenntnis erhält, ist verpflichtet, sie auf die Möglichkeit hinzuweisen, sich mit einem Gesuch um Hilfe an das zuständige Sozialamt zu wenden.
+
+## § 74 <sup>Meldepflicht bei Kostenersatz</sup> <a id="art-74"></a>
+
+Das Gemeinwesen, das Kostenersatz beansprucht, hat die wirtschaftliche Sozialhilfe innert 20 Tagen seit der Gewährung dem kostenersatzpflichtigen Gemeinwesen anzuzeigen. Nichtbeachtung der Frist bewirkt den Verlust des Kostenersatzes für die weiter als 20 Tage zurückliegende Hilfe.
+
+## § 74a <sup>40</sup> <sup>Verwirkung</sup> <a id="art-74a"></a>
+
+Ansprüche auf Kostenersatz verwirken innert zweier Jahre seit Ablauf der Frist zur Rechnungsstellung.
+
+## § 75 <sup>Rechtsmittel</sup> <a id="art-75"></a>
+
+<sup>1</sup> Gegen Entscheide über die wirtschaftliche Sozialhilfe, die Bevorschussung, die Mutterschaftsbeihilfe und die Rückerstattung ist die Einsprache an den Gemeinderat zulässig. <sup>41</sup>
+
+<sup>2</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>42</sup>  .
+
+V. Übergangs- und Schlussbestimmungen
+
+## § 76 <sup>Beitragszusicherung nach neuem Recht</sup> <a id="art-76"></a>
+
+Sind zugesicherte Baukostenbeiträge im Zeitpunkt des Inkrafttretens des Gesetzes noch nicht ausbezahlt worden, können Zusicherungen nach neuem Recht verlangt werden, sofern die Objekte nicht mehr in den Genuss der entsprechenden Bundesleistungen gelangen.
+
+## § 77 <sup>Kostenersatzpflicht nach altem und neuem Recht</sup> <a id="art-77"></a>
+
+<sup>1</sup> Bei hängigen Fällen der wirtschaftlichen Sozialhilfe beginnt die einjährige Wohnsitzfrist für die Kostenersatzpflicht gemäss den §§ 32 und 33 Absatz 1a und b im Zeitpunkt des Inkrafttretens des Gesetzes zu laufen.
+
+<sup>2</sup> Die vor dem Inkrafttreten des Gesetzes bestehenden Wohnsitzverhältnisse gelten nur insoweit, als sie gemäss den Bestimmungen des Armengesetzes zu einer früheren Änderung der Kostenersatzpflicht führen.
+
+## § 78 <sup>Vollzugsbestimmungen</sup> <a id="art-78"></a>
+
+Bis zum Erlass neuer Verordnungen des Regierungsrates bleiben die bisherigen Verordnungen in Kraft, soweit sie mit diesem Gesetz nicht in Widerspruch stehen.
+
+## § 78a <sup>43</sup> <a id="art-78a"></a>
+
+## § 79 <sup>Aufhebung von Erlassen</sup> <a id="art-79"></a>
+
+Es werden aufgehoben
+
+a.    das Armengesetz vom 1. Oktober 1935 <sup>44</sup>  ,
+
+b.   § 6 des Bürgerrechts-Gesetzes vom 29. Dezember 1922 <sup>45</sup>  .
+
+## § 80 <sup>Gesetzesänderungen</sup> <a id="art-80"></a>
+
+Verschiedene Gesetze werden gemäss Anhang <sup>46</sup>  , der Bestandteil dieses Gesetzes ist, geändert.
+
+## § 81 <sup>Inkrafttreten</sup> <a id="art-81"></a>
+
+Dieses Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum <sup>47</sup>  .
+
+Luzern, 24. Oktober 1989
+
+Im Namen des Grossen Rates
+
+Der Präsident: Martin Senn
+
+Der Staatsschreiber: Viktor Baumeler
