@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.102](412.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Berufsbildungswesen.md) | Verordnung über die Gebühren im Berufsbildungswesen |  | 2002-01-01 | 2002-01-01 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Schulgeld%20f%C3%BCr%20den%20Besuch%20ausserkantonaler%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 1995-08-01 |
 | [412.105](412.105%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [412.106](412.106%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
