@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Erlasse
 
@@ -69,4 +69,5 @@
 | [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
 | [0.946.297.761](0.946.297.761%20Handelsabkommen%20mit%20der%20Orientalischen%20Republik%20Uruguay%20%28mit%20Zusatzprotokoll%29.md) | Handelsabkommen vom 4. März 1938 zwischen der Schweiz und der Orientalischen Republik Uruguay (mit Zusatzprotokoll) |  | 1941-10-21 | 1941-10-21 ([AS 57 1135](https://fedlex.data.admin.ch/eli/oc/57/1135_1171_1199)) |
 | [0.946.298.181](0.946.298.181%20Handelsvertrag%20mit%20der%20f%C3%B6derativen%20Volksrepublik%20Jugoslawien%20%281948%29.md) | Handelsvertrag vom 27. September 1948 zwischen der Schweizerischen Eidgenossenschaft und der föderativen Volksrepublik Jugoslawien |  | 1948-10-01 | 1948-10-01 ([AS 1948 998](https://fedlex.data.admin.ch/eli/oc/1948/998_986_960)) |
+| [0.946.298.181.1](0.946.298.181.1%20Notenaustausch%20mit%20Jugoslawien%20betreffend%20die%20Aufhebungen%20des%20gebundenen%20Zahlungsverkehrs%E2%80%A6%20%281968%29.md) | Notenaustausch vom 16. Dezember 1968 zwischen der Schweiz und Jugoslawien betreffend die Aufhebungen des gebundenen Zahlungsverkehrs zwischen den beiden Ländern |  | 1968-12-16 | 1968-12-16 ([AS 1969 175](https://fedlex.data.admin.ch/eli/oc/1969/175_187_187)) |
 | [0.946.298.182](0.946.298.182%20Notenaustausch%20mit%20Jugoslawien%20betreffend%20die%20Einfuhr%20von%20jugoslawischen%20S%C3%BCssweinen%20%281965%29.md) | Notenaustausch vom 17. September/3. November 1965 zwischen der Schweiz und Jugoslawien betreffend die Einfuhr von jugoslawischen Süssweinen |  | 1966-07-01 | 1966-07-01 ([AS 1966 659](https://fedlex.data.admin.ch/eli/oc/1966/659_683_679)) |
