@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [142.20](142.20%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder%20%28ANAG%29.md) | Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG) | ANAG | 1934-01-01 | 2000-09-01 ([AS 2000 1891](https://fedlex.data.admin.ch/eli/oc/2000/293)) |
+| [142.20](142.20%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder%20%28ANAG%29.md) | Bundesgesetz vom 26. März 1931 über Aufenthalt und Niederlassung der Ausländer (ANAG) | ANAG | 1934-01-01 | 2002-06-01 ([AS 2002 685](https://fedlex.data.admin.ch/eli/oc/2002/139)) |
 | [142.205](142.205%20Verordnung%20%C3%BCber%20die%20Integration%20von%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4ndern%20%28VIntA%29.md) | Verordnung vom 13. September 2000 über die Integration von Ausländerinnen und Ausländern (VIntA) | VIntA | 2000-10-01 | 2000-10-01 ([AS 2000 2281](https://fedlex.data.admin.ch/eli/oc/2000/360)) |
 | [142.211](142.211%20Verordnung%20%C3%BCber%20Einreise%20und%20Anmeldung%20von%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4ndern%20%28VEA%29.md) | Verordnung vom 14. Januar 1998 über Einreise und Anmeldung von Ausländerinnen und Ausländern (VEA) | VEA | 1998-02-01 | 2002-01-01 ([AS 2002 171](https://fedlex.data.admin.ch/eli/oc/2002/30)) |
 | [142.215](142.215%20Verordnung%20%C3%BCber%20das%20Zentrale%20Ausl%C3%A4nderregister%20%28ZAR-Verordnung%29.md) | Verordnung vom 23. November 1994 über das Zentrale Ausländerregister (ZAR-Verordnung) |  | 1995-01-01 | 2002-01-01 ([AS 2001 3184](https://fedlex.data.admin.ch/eli/oc/2001/481)) |
