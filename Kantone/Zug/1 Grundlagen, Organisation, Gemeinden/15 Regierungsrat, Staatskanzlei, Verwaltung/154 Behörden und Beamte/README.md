@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
+| [154.53](154.53%20Kantonsratsbeschluss%20betreffend%20H%C3%A4rtebeitr%C3%A4ge%20an%20Betroffene%20des%20Attentates.md) | Kantonsratsbeschluss betreffend Härtebeiträge an Betroffene des Attentates vom 27. September 2001 |  | 2002-06-08 | 2002-06-08 |
