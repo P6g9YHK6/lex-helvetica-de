@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [941.1](941.1%20Geld/) | Geld | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="941.1%20Geld/941.15%20Bundesbeschluss%20%C3%BCber%20den%20Beitritt%20zu%20den%20Allgemeinen%20Kreditvereinbarungen%20des%20Internationalen%E2%80%A6.md">941.15</a> Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds</details> |
+| [941.3](941.3%20Edelmetalle/) | Edelmetalle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="941.3%20Edelmetalle/941.311.1%20Instruktionen%20%C3%BCber%20die%20Anwendung%20der%20Edelmetallgesetzgebung%20%28EMKI%29%20-%20D.243.md">941.311.1</a> Instruktionen vom 1. Mai 1998 über die Anwendung der Edelmetallgesetzgebung (EMKI) - D.243 </details> |
