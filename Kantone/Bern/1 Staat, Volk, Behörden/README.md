@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [15](15%20Beh%C3%B6rden/) | Behörden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Beh%C3%B6rden/151%20Grosser%20Rat/">151</a> Grosser Rat (1)<br>📂 <a href="15%20Beh%C3%B6rden/152%20Regierungsrat%20und%20Verwaltung/">152</a> Regierungsrat und Verwaltung (3)</details> |
+| [15](15%20Beh%C3%B6rden/) | Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Beh%C3%B6rden/151%20Grosser%20Rat/">151</a> Grosser Rat (2)<br>📂 <a href="15%20Beh%C3%B6rden/152%20Regierungsrat%20und%20Verwaltung/">152</a> Regierungsrat und Verwaltung (3)</details> |
 | [17](17%20Gemeindewesen/) | Gemeindewesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Gemeindewesen/170%20Allgemeine%20Bestimmungen/">170</a> Allgemeine Bestimmungen (1)</details> |
