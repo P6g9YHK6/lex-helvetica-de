@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [434.3](434.3%20Bibliotheken/) | Bibliotheken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="434.3%20Bibliotheken/434.311%20Errichtung%20einer%20%C3%B6ffentlich-rechtlichen%20Stiftung%20f%C3%BCr%20die%20Zentralbibliothek%20Solothurn.md">434.311</a> Errichtung einer öffentlich-rechtlichen Stiftung für die Zentralbibliothek Solothurn</details> |
 | [434.5](434.5%20Film/) | Film | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="434.5%20Film/434.54%20Verordnung%20%C3%BCber%20das%20Filmwesen.md">434.54</a> Verordnung über das Filmwesen</details> |
 | [435](435%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="435%20Natur-%20und%20Heimatschutz/435.1%20Allgemeines/">435.1</a> Allgemeines (3)</details> |
-| [436](436%20Altert%C3%BCmerschutz/) | Altertümerschutz | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Altert%C3%BCmerschutz/436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/">436.9</a> Stiftungen zur Erhaltung von Kulturdenkmälern (10)</details> |
+| [436](436%20Altert%C3%BCmerschutz/) | Altertümerschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Altert%C3%BCmerschutz/436.9%20Stiftungen%20zur%20Erhaltung%20von%20Kulturdenkm%C3%A4lern/">436.9</a> Stiftungen zur Erhaltung von Kulturdenkmälern (11)</details> |
