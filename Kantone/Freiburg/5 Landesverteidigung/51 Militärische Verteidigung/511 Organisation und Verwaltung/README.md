@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [511.24](511.24%20Beschluss%20betreffend%20%C3%84nderung%20der%20Umschreibung%20von%20zwei%20Milit%C3%A4rbezirken.md) | Beschluss betreffend Änderung der Umschreibung von zwei Militärbezirken |  | 1996-07-01 | 1996-07-01 |
+| [511.52](511.52%20Beschluss%20%C3%BCber%20die%20Zuweisung%20der%20Kompetenzen%20f%C3%BCr%20milit%C3%A4rische%20Disziplinarstrafen.md) | Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen |  | 1996-07-01 | 1996-07-01 ([FR BL/AGS 1991 f 787 / d 802](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10379/pdf_file)) |
