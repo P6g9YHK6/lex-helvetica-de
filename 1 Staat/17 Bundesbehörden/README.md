@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [170](170%20Bundesbeh%C3%B6rden%20im%20Allgemeinen/) | Bundesbehörden im Allgemeinen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="170%20Bundesbeh%C3%B6rden%20im%20Allgemeinen/170.3%20Verantwortlichkeit/">170.3</a> Verantwortlichkeit (2)</details> |
 | [171](171%20Bundesversammlung/) | Bundesversammlung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="171%20Bundesversammlung/171.1%20Organisation%20und%20Verfahren/">171.1</a> Organisation und Verfahren (3)<br>📂 <a href="171%20Bundesversammlung/171.2%20Entsch%C3%A4digungen/">171.2</a> Entschädigungen (1)</details> |
-| [172](172%20Bundesrat%20und%20Bundesverwaltung/) | Bundesrat und Bundesverwaltung | <details><summary>32 Erlasse, Inhalt anzeigen</summary>📂 <a href="172%20Bundesrat%20und%20Bundesverwaltung/172.0%20Allgemeine%20Organisation/">172.0</a> Allgemeine Organisation. Verwaltungsverfahren. Gebühren und Kosten. Weisungen an die Verwaltung. Gesetzgebung (15)<br>📂 <a href="172%20Bundesrat%20und%20Bundesverwaltung/172.2%20Bundesverwaltung/">172.2</a> Bundesverwaltung (17)</details> |
+| [172](172%20Bundesrat%20und%20Bundesverwaltung/) | Bundesrat und Bundesverwaltung | <details><summary>33 Erlasse, Inhalt anzeigen</summary>📂 <a href="172%20Bundesrat%20und%20Bundesverwaltung/172.0%20Allgemeine%20Organisation/">172.0</a> Allgemeine Organisation. Verwaltungsverfahren. Gebühren und Kosten. Weisungen an die Verwaltung. Gesetzgebung (15)<br>📂 <a href="172%20Bundesrat%20und%20Bundesverwaltung/172.2%20Bundesverwaltung/">172.2</a> Bundesverwaltung (18)</details> |
 | [173](173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/) | Eidgenössische richterliche Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/173.1%20Bundesgericht/">173.1</a> Bundesgericht (4)<br>📂 <a href="173%20Eidgen%C3%B6ssische%20richterliche%20Beh%C3%B6rden/173.3%20Bundesverwaltungsgericht/">173.3</a> Bundesverwaltungsgericht (1)</details> |
