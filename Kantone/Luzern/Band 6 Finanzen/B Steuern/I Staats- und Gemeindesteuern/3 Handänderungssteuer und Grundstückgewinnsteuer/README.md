@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
 | [460](460%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Kirchenmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Kirchenmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1985-09-01 | 1985-09-01 |
 | [461](461%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20an%20der%20Schulmusikabteilung%20der%20Akademie%20f%C3%BCr%20Schul%E2%80%A6.md) | Reglement für die Diplomprüfungen an der Schulmusikabteilung der Akademie für Schul- und Kirchenmusik Luzern |  | 1983-04-14 | 1983-04-14 |
+| [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [826](826%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Luzerner%20H%C3%B6henklinik%20Montana.md) | Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana |  | 1986-10-01 | 1986-10-01 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20%C3%A4rztliche%20Behandlung%2C%20Unterkunft%20und%20Verpflegung%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die ärztliche Behandlung, Unterkunft und Verpflegung des Personals des Kantonsspitals Luzern bei Krankheit und Unfall | Patientenreglement LUKS | 1969-01-01 | 1969-01-01 |
