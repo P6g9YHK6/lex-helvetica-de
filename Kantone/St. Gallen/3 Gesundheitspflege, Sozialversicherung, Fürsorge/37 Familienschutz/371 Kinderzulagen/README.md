@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [371.518](371.518%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Z%C3%BCrich%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Zürich über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse eines im anderen Kanton gelegenen Hauptsitzes |  | 1969-11-01 | 1969-11-01 |
 | [371.519](371.519%20Vereinbarung%20%C3%BCber%20die%20Abrechnung%20mit%20der%20Familienausgleichskasse.md) | Vereinbarung über die Abrechnung mit der Familienausgleichskasse |  | 1980-08-19 | 1980-08-19 |
 | [371.520](371.520%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Familienausgleichskassen.md) | Interkantonale Vereinbarung über die Zuständigkeit der Familienausgleichskassen |  | 1989-02-20 | 1989-02-20 |
+| [371.521](371.521%20Vereinbarung%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20Kanton%20Zug%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%E2%80%A6.md) | Vereinbarung zwischen dem Kanton St.Gallen und dem Kanton Zug über die Zuständigkeit der Familienausgleichskassen |  | 1999-12-18 | 1999-12-18 |
