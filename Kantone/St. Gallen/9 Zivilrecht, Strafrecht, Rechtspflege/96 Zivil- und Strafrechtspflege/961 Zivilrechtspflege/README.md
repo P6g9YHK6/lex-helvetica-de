@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [961.2](961.2%20Zivilprozessgesetz%20%28EG-ZPO%29.md) | Zivilprozessgesetz | EG-ZPO | 2004-05-01 | 2004-05-01 |
 | [961.21](961.21%20Zivilprozessverordnung.md) | Zivilprozessverordnung |  | 2003-07-01 | 2003-07-01 |
 | [961.22](961.22%20Verordnung%20%C3%BCber%20das%20Scheidungsverfahren.md) | Verordnung über das Scheidungsverfahren |  | 2003-07-01 | 2003-07-01 |
 | [961.51](961.51%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1903-11-20 | 1903-11-20 |
