@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [414.3](414.3%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung |  | 1999-03-01 | 1999-03-01 |
 | [414.72](414.72%20Gesetz%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20zur%20Schaffung%20der%20Fachhochschule%20Westschweiz.md) | Gesetz über den Beitritt zum interkantonalen Konkordat zur Schaffung der Fachhochschule Westschweiz |  | 1998-10-01 | 1998-10-01 |
+| [414.73](414.73%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20Fachhochschule%20Wallis%20%28FH-Wallis%29.md) | Ausführungsgesetz über die Fachhochschule Wallis (FH-Wallis) |  | 2000-02-01 | 2000-02-01 |
 | [414.734](414.734%20Beschluss%20betreffend%20die%20Studiengeb%C3%BChren%2C%20die%20von%20den%20Studierenden%20der%20Bachelorstudieng%C3%A4nge%E2%80%A6.md) | Beschluss betreffend die Studiengebühren, die von den Studierenden der Bachelorstudiengänge der HES-SO Wallis erhoben werden |  | 1998-08-01 | 1998-08-01 |
 | [414.735](414.735%20Reglement%20betreffend%20das%20Nachdiplomstudium%20%C2%ABQuality%20Manager%C2%BB.md) | Reglement betreffend das Nachdiplomstudium «Quality Manager» |  | 2000-01-01 | 2000-01-01 |
