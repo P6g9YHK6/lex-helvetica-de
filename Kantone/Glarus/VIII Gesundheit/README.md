@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [VIII A](VIII%20A%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A%20Gesundheit/VIII%20A-6%20Krankheitsbek%C3%A4mpfung/">VIII A/6</a> Krankheitsbekämpfung (1)</details> |
+| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (1)</details> |
