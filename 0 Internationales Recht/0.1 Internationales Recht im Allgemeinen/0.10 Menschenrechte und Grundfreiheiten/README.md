@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.103.2](0.103.2%20Internationaler%20Pakt%20%C3%BCber%20b%C3%BCrgerliche%20und%20politische%20Rechte%20%281966%29.md) | Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte |  | 1992-09-18 | 2003-11-05 ([AS 2003 4079](https://fedlex.data.admin.ch/eli/oc/2003/604)) |
 | [0.103.22](0.103.22%20Zweites%20Fakultativprotokoll%20zum%20Internationalen%20Pakt%20%C3%BCber%20b%C3%BCrgerliche%20und%20politische%20Rechte%E2%80%A6%20%281989%29.md) | Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe |  | 1994-09-16 | 2003-08-21 ([AS 2003 3985](https://fedlex.data.admin.ch/eli/oc/2003/574)) |
 | [0.104](0.104%20Internationales%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Rassendiskriminierung%20%281965%29.md) | Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung |  | 1994-12-29 | 2003-06-19 ([AS 2005 87](https://fedlex.data.admin.ch/eli/oc/2005/18)) |
+| [0.105](0.105%20%C3%9Cbereinkommen%20gegen%20Folter%20und%20andere%20grausame%2C%20unmenschliche%20oder%20erniedrigende%20Behandlung%E2%80%A6%20%281984%29.md) | Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe |  | 1987-06-26 | 2004-01-08 ([AS 2004 2735](https://fedlex.data.admin.ch/eli/oc/2004/329)) |
 | [0.106](0.106%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20von%20Folter%20und%20unmenschlicher%20oder%20erniedrigender%E2%80%A6%20%281987%29.md) | Europäisches Übereinkommen vom 26. November 1987 zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe (mit Anlage) |  | 1989-02-01 | 2002-09-20 ([AS 2003 370](https://fedlex.data.admin.ch/eli/oc/2003/76)) |
 | [0.107.1](0.107.1%20Fakultativprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechte%20des%20Kindes%20betreffend%20die%20Beteiligung%E2%80%A6%20%282000%29.md) | Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten |  | 2002-07-26 | 2003-03-31 ([AS 2003 2494](https://fedlex.data.admin.ch/eli/oc/2003/375)) |
 | [0.108](0.108%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Diskriminierung%20der%20Frau%20%281979%29.md) | Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau |  | 1997-04-26 | 2003-11-20 ([AS 2004 2739](https://fedlex.data.admin.ch/eli/oc/2004/330)) |
