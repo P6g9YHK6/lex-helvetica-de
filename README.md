@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 9 | 1825 | 9 |
+| 10 | 1825 | 10 |
 
 ## Lizenz und Haftung
 
@@ -106,4 +106,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (4)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (5)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (5)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (5)</details> |
