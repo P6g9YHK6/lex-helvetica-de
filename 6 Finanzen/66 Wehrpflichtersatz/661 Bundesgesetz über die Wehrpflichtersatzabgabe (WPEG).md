@@ -3,19 +3,19 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20000901/de"
-version_date: "2000-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20040101/de"
+version_date: "2004-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über den Wehrpflichtersatz
+# Bundesgesetz über die Wehrpflichtersatzabgabe 
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959  (Stand am 2. August 2000)
+vom 12. Juni 1959 (Stand am 4. November 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,10 +23,10 @@ gestützt auf die Artikel 18 Absatz 4 und 45<sup>bis</sup> Absatz 2 der Bundesve
 
 beschliesst:
 
-[^wpeg_1-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^wpeg_1-2]: [BS 1 3; AS 1958 362, 1966 1672]. Den genannten Bestimmungen entsprechen heute Art.  40 Abs. 2 und 59 Abs. 3 der BV vom 18. April 1999 (SR 101). 
-[^wpeg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 327; BBl 1999 7922).
-[^wpeg_1-4]: BBl 1958 II 333
+[^wpeg_1-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^wpeg_1-2]: [BS 1 3; AS 1958 362, 1966 1672]. Diesen Bestimmungen entsprechen die Art. 40 Abs. 2 und 59 Abs. 3 der BV vom 18. April 1999 (SR 101). 
+[^wpeg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 327; BBl 1999 7922). 
+[^wpeg_1-4]: BBl 1958 II 333 
 
 ## Erster Abschnitt: Die Ersatzpflicht
 
@@ -36,8 +36,8 @@ Grundsatz[^art_1-2]
 
 Schweizer Bürger, die ihre Wehrpflicht nicht oder nur teilweise durch persönliche Dienstleistung (Militär- oder Zivildienst) erfüllen, haben einen Ersatz in Geld zu leisten.
 
-[^art_1-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_1-2]: Gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913) wurden die Randtit. zu Sachüberschriften.
+[^art_1-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_1-2]: Gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913) wurden die Randtit. zu Sachüberschriften. 
 
 ### Art. 2[^art_2-1] <a id="art-2"></a>
 
@@ -51,15 +51,15 @@ Ersatzpflichtige
 
 <sup>2</sup> Nicht ersatzpflichtig ist, wer seine Dienstpflicht im Ersatzjahr tatsächlich erfüllt hat, obwohl er nicht während des ganzen Jahres als Dienstpflichtiger eingeteilt war.
 
-[^art_2-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_2-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_2-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_2-4]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194).
-[^art_2-5]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_2-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).  
+[^art_2-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_2-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_2-4]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194). 
+[^art_2-5]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 3[^art_3-1] <a id="art-3"></a>
 
-[^art_3-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
+[^art_3-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 4 <a id="art-4"></a>
 
@@ -67,14 +67,14 @@ Befreiung von der Ersatzpflicht[^art_4-1]
 
 <sup>1</sup> Von der Ersatzpflicht ist befreit, wer im Ersatzjahr:[^art_4-2]
 
-- a.[^art_4-3] wegen erheblicher körperlicher oder geistiger Behinderung ein taxpflichtiges Einkommen erzielt, das nach nochmaligem Abzug von Versicherungsleistungen gemäss Artikel 12 Absatz 1 Buchstabe c sowie von behinderungsbedingten Lebenshaltungskosten sein betreibungsrechtliches Existenzminimum um nicht mehr als 100 Prozent übersteigt;
+- a.[^art_4-3] wegen erheblicher körperlicher, geistiger oder psychischer Behinderung ein taxpflichtiges Einkommen erzielt, das nach nochmaligem Abzug von Versicherungsleistungen gemäss Artikel 12 Absatz 1 Buchstabe c sowie von behinderungsbedingten Lebenshaltungskosten sein betreibungsrechtliches Existenzminimum um nicht mehr als 100 Prozent übersteigt;
 
 a<sup>bis</sup>.[^art_4-4] wegen einer erheblichen Behinderung als dienstuntauglich gilt sowie eine Rente oder eine Hilflosenentschädigung der Eidgenössischen Invalidenversicherung oder der Unfallversicherung bezieht;
 
 a<sup>ter</sup>.[^art_4-5] wegen einer erheblichen Behinderung als dienstuntauglich gilt und keine Hilflosenentschädigung bezieht, aber dennoch eine der zwei mindestens erforderlichen Voraussetzungen für eine Hilflosenentschädigung erfüllt;
 
 - b.[^art_4-6] dienstuntauglich erklärt oder vom Dienst dispensiert worden ist, weil seine Gesundheit durch den Militär- oder Zivildienst geschädigt wurde;
-- c.[^art_4-7] als Mitglied der Bundesversammlung wegen Teilnahme an deren Sitzungen seinen Militär- oder Zivildienst nicht leisten konnte, dem Lehrpersonal der Armee, dem Festungswachtkorps oder dem Überwachungsgeschwader angehört oder nach der Militär- oder Zivildienstgesetzgebung von der persönlichen Dienstleistung befreit ist; d.[^art_4-8] das Altersjahr vollendet hat, bis zu welchem die Militärdienstpflicht für Unteroffiziere, Gefreite und Soldaten dauert;
+- c.[^art_4-7] als Mitglied der Bundesversammlung wegen Teilnahme an deren Sitzungen seinen Militär- oder Zivildienst nicht leisten konnte, zum militärischen Personal gehört oder nach der Militär- oder Zivildienstgesetzgebung von der persönlichen Dienstleistung befreit ist; d.[^art_4-8] das Altersjahr vollendet hat, bis zu dem die Militärdienstpflicht für Angehörige der Mannschaft und Unteroffiziere mit Ausnahme der höheren Unteroffiziere dauert;
 - e. das Schweizer Bürgerrecht erworben oder verloren hat.[^art_4-9]
 
 <sup>2</sup> Von der Ersatzpflicht ist ferner, unter Vorbehalt von Artikel 21 Absatz 2 befreit, wer im Ersatzjahr als Angehöriger eines im Kriegsbetrieb stehenden Betriebes während mindestens 30 Tagen dem Militärstrafrecht unterstellt ist.
@@ -83,17 +83,17 @@ a<sup>ter</sup>.[^art_4-5] wegen einer erheblichen Behinderung als dienstuntaugl
 
 <sup>3</sup> Stirbt der Ersatzpflichtige, so entfällt die Abgabe für das Todesjahr.[^art_4-11]
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_4-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4-3]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4-4]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4-5]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4-6]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_4-7]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_4-8]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4-9]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_4-10]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_4-11]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_4-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_4-3]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205). 
+[^art_4-4]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_4-5]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_4-6]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_4-7]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_4-8]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_4-9]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_4-10]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_4-11]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
 ### Art. 4a[^art_4a-1] <a id="art-4a"></a>
 
@@ -102,21 +102,22 @@ Befreiung der Auslandschweizer von der Ersatzpflicht
 <sup>1</sup> Von der Ersatzpflicht ist der Auslandschweizer befreit, der im Ersatzjahr wenigstens sechs Monate lang im Ausland Wohnsitz hat, sofern er:
 
 - a. bei Beginn des Ersatzjahres seit mehr als drei Jahren ununterbrochen im Ausland wohnt;
-- b.[^art_4a-2] im Ersatzjahr Militär- oder Zivildienst in seinem ausländischen Wohnsitzstaat zu leisten oder eine dem Wehrpflichtersatz entsprechende Abgabe zu zahlen hat;
-- c.[^art_4a-3] im Ersatzjahr als Bürger seines ausländischen Wohnsitzstaates der Armee oder dem Zivildienst dieses Staates zur Verfügung steht, nachdem er dort die ordentlichen Dienste geleistet hat.
+- b.[^art_4a-2] im Ersatzjahr Militär- oder Zivildienst in seinem ausländischen Wohnsitzstaat zu leisten oder eine der Wehrpflichtersatzabgabe entsprechende Abgabe zu zahlen hat;
+- c.[^art_4a-3]  im Ersatzjahr als Bürger seines ausländischen Wohnsitzstaates der Armee oder dem Zivildienst dieses Staates zur Verfügung steht, nachdem er dort die ordentlichen Dienste geleistet hat.
 
-<sup>2</sup> War der Wehrpflichtige schon früher im Ausland wohnhaft, so werden die früheren Auslandjahre auf die Frist von drei Jahren angerechnet.
+<sup>2</sup> War der Wehrpflichtige schon früher im Ausland wohnhaft, so werden diese Auslandaufenthalte auf die Frist von drei Jahren angerechnet, sofern die Aufenthalte jeweils mindestens zwölf Monate gedauert haben.[^art_4a-4]
 
-<sup>3</sup> Ausgenommen von der Befreiung sind wehrpflichtige Schweizer, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.[^art_4a-4]
+<sup>3</sup> Ausgenommen von der Befreiung sind wehrpflichtige Schweizer, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.[^art_4a-5]
 
-[^art_4a-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_4a-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_4a-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_4a-4]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_4a-1]: Eingefügt durch Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_4a-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_4a-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_4a-4]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_4a-5]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 5[^art_5-1] <a id="art-5"></a>
 
-[^art_5-1]: Aufgehoben durch Art. 3 Abs. 1 des BG vom 14. Dez. 1973 über den Militärpflichtersatz der Auslandschweizer [AS 1974 795].
+[^art_5-1]: Aufgehoben durch Art. 3 Abs. 1 des BG vom 14. Dez. 1973 über den Militärpflichtersatz der Auslandschweizer [AS 1974 795]. 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -126,8 +127,8 @@ Nachfolge in der Ersatzpflicht[^art_6-1]
 
 <sup>2</sup> …[^art_6-2]
 
-[^art_6-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_6-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
+[^art_6-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_6-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 7 <a id="art-7"></a>
 
@@ -137,23 +138,23 @@ Militär- und Zivildienst[^art_7-1]
 
 <sup>1bis</sup> Der Zivildienst umfasst die anrechenbaren Diensttage gemäss Zivildienstgesetzgebung.[^art_7-3]
 
-<sup>2</sup> Bei der Herabsetzung der Ersatzabgabe auf Grund des geleisteten Militär- oder Zivildienstes werden überdies die Spital- und Sanatoriumspflegetage, die im Dienstbüchlein einzutragen sind, berücksichtigt.[^art_7-4]
+<sup>2</sup> …[^art_7-4]
 
 <sup>3</sup> Nicht als Militär- oder Zivildienst im Sinne dieses Gesetzes gelten:[^art_7-5]
 
-- a.[^art_7-6] die Teilnahme an Kursen im Rahmen der militärtechnischen Vorbildung, an der Aushebung, an der gemeindeweisen Inspektion von Bewaffnung und Ausrüstung, an der Nachinspektion, an der obligatorischen ausserdienstlichen Schiessübung sowie an einem Nachschiesskurs oder Verbliebenenkurs;
-- b.[^art_7-7] die Teilnahme an Übungen oder Kursen von militärischen Vereinen und von «Jugend + Sport»;
-- c. der Dienst, der gegen Taggeld oder in einem Beamten-, Angestellten- oder andern Arbeitsverhältnis geleistet wird.
+- a.[^art_7-6] die Teilnahme an Kursen im Rahmen der militärtechnischen Vorbildung, an der Rekrutierung, an der gemeindeweisen Inspektion von Bewaffnung und Ausrüstung, an der Nachinspektion, an der obligatorischen ausserdienstlichen Schiessübung sowie an einem Nachschiesskurs oder Verbliebenenkurs; b.[^art_7-7] die Teilnahme an Übungen oder Kursen von militärischen Vereinen und von «Jugend + Sport»;
+- c.[^art_7-8] der Dienst, der gegen Taggeld oder in einem vertraglichen Arbeitsverhältnis geleistet wird.
 
 <sup>4</sup> Ist der Wehrpflichtige durch einen Unfall, den er bei einer Veranstaltung gemäss Absatz 3 Buchstabe a erlitten hat, in seiner Gesundheit geschädigt worden, so findet Artikel 4 Absatz 1 Buchstabe b Anwendung.
 
-[^art_7-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_7-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_7-3]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_7-4]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_7-5]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_7-6]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_7-7]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_7-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_7-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_7-3]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_7-4]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_7-5]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_7-6]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_7-7]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_7-8]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 8[^art_8-1] <a id="art-8"></a>
 
@@ -170,9 +171,9 @@ Nicht geleisteter Militär- und Zivildienst[^art_8-2]
 
 <sup>3</sup> Leistet ein Dienstpflichtiger einen Nachholungsdienst nicht, so schuldet er keine Ersatzabgabe, wenn er für das Jahr, in dem er den Dienst ordnungsgemäss hätte leisten sollen, bereits eine solche bezahlt hat.
 
-[^art_8-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_8-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_8-3]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_8-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_8-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_8-3]: Eingefügt durch Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 9 <a id="art-9"></a>
 
@@ -180,17 +181,13 @@ Einheit des Ersatzjahres
 
 <sup>1</sup> Sind die Voraussetzungen der Ersatzpflicht in einem Ersatzjahr erfüllt, so besteht die Ersatzpflicht für das ganze Jahr.
 
-<sup>2</sup> …[^art_9-1]
-
-[^art_9-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
-
 ## Zweiter Abschnitt: Taxpflichtiges Einkommen[^zweiter_abschnitt_taxpflichtiges_einkomm-1]
 
-[^zweiter_abschnitt_taxpflichtiges_einkomm-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^zweiter_abschnitt_taxpflichtiges_einkomm-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ### Art. 10[^art_10-1] <a id="art-10"></a>
 
-[^art_10-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+[^art_10-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). 
 
 ### Art. 11[^art_11-1] <a id="art-11"></a>
 
@@ -198,7 +195,7 @@ Gegenstand der Ersatzabgabe
 
 Die Ersatzabgabe wird nach der Gesetzgebung über die direkte Bundessteuer auf dem gesamten Reineinkommen erhoben, das der Ersatzpflichtige im In- und Ausland erzielt.
 
-[^art_11-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_11-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ### Art. 12[^art_12-1] <a id="art-12"></a>
 
@@ -213,7 +210,7 @@ Abzüge
 
 <sup>2</sup> Massgebend sind die Verhältnisse des Ersatzpflichtigen in der Veranlagungsperiode der Steuer, nach deren Grundlagen die Ersatzabgabe veranlagt wird. Wird die Ersatzabgabe aufgrund einer besonderen Ersatzabgabeerklärung veranlagt, so sind die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 
-[^art_12-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_12-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ## Dritter Abschnitt: Berechnung der Ersatzabgabe
 
@@ -221,15 +218,16 @@ Abzüge
 
 Ansatz
 
-<sup>1</sup> Die Ersatzabgabe beträgt 2 Franken je 100 Franken des taxpflichtigen Einkommens, mindestens aber 150 Franken.
+<sup>1</sup> Die Ersatzabgabe beträgt 3 Franken je 100 Franken des taxpflichtigen Einkommens, mindestens aber 200 Franken.[^art_13-2]
 
 <sup>2</sup> Für ersatzpflichtige Behinderte, die nach Artikel 4 Absatz 1 Buchstabe a nicht von der Ersatzpflicht befreit sind, wird die Ersatzabgabe um die Hälfte herabgesetzt.
 
-[^art_13-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_13-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_13-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+[^art_14-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). 
 
 ### Art. 15[^art_15-1] <a id="art-15"></a>
 
@@ -239,19 +237,19 @@ Abstufung bei teilweiser Dienstleistung
 
 <sup>2</sup> Wer im Ersatzjahr als Zivildienstpflichtiger weniger als 30, mindestens aber fünf anrechenbare Diensttage geleistet hat, schuldet die halbe Ersatzabgabe.
 
-[^art_15-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_15-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 16[^art_16-1] <a id="art-16"></a>
 
-[^art_16-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
+[^art_16-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 17[^art_17-1] <a id="art-17"></a>
 
-[^art_17-1]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194).
+[^art_17-1]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194). 
 
 ### Art. 18[^art_18-1] <a id="art-18"></a>
 
-[^art_18-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
+[^art_18-1]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
@@ -261,12 +259,12 @@ Abstufung nach Diensttagen
 
 <sup>2</sup> Die Ermässigung beträgt einen Zehntel für 50–99 Militärdiensttage (75–149 Zivildiensttage) und einen weiteren Zehntel für je 50 weitere Militärdiensttage (75 Zivildiensttage) oder Bruchteile davon.[^art_19-2]
 
-[^art_19-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_19-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_19-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_19-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 20[^art_20-1] <a id="art-20"></a>
 
-[^art_20-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+[^art_20-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). 
 
 ### Art. 21 <a id="art-21"></a>
 
@@ -274,10 +272,10 @@ Erhöhung der Ersatzabgabe für Jahre aktiven Dienstes
 
 <sup>1</sup> Die Bundesversammlung kann die Ersatzabgabe für Jahre, in denen der grössere Teil der Truppen durch Aktivdienst beansprucht wird, bis auf das Doppelte erhöhen.[^art_21-1]
 
-<sup>2</sup> Macht die Bundesversammlung von dieser Ermächtigung Gebrauch, so schulden die in Artikel 4 Absatz 2 genannten Wehrpflichtigen den Wehrpflichtersatz nur im Ausmass der verfügten Erhöhung.[^art_21-2]
+<sup>2</sup> Macht die Bundesversammlung von dieser Ermächtigung Gebrauch, so schulden die Wehrpflichtigen nach Artikel 4 Absatz 2 die Ersatzabgabe nur im Ausmass der verfügten Erhöhung.[^art_21-2]
 
-[^art_21-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_21-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_21-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_21-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ## Vierter Abschnitt: Behörden
 
@@ -287,30 +285,26 @@ Organisation
 
 <sup>1</sup> Die Ersatzabgabe wird unter Aufsicht des Bundes von den Kantonen erhoben.
 
-<sup>2</sup> Zuständig für die Abgabeerhebung ist die kantonale Wehrpflichtersatzverwaltung.[^art_22-1]
+<sup>2</sup> …[^art_22-1]
 
 <sup>3</sup> Jeder Kanton bestellt eine von der Verwaltung unabhängige Rekurskommission.
 
 <sup>4</sup> Organisation und Amtsführung der kantonalen Behörden werden, soweit das Bundesrecht nichts anderes bestimmt, durch das kantonale Recht geregelt. Können die notwendigen Anordnungen von einem Kanton nicht rechtzeitig getroffen werden, so erlässt der Bundesrat vorläufig die erforderlichen Bestimmungen.
 
-[^art_22-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+<sup>5</sup> Mehrere Kantone können vereinbaren, die Abgabe gemeinsam zu erheben. Sie regeln Verfahren und Organisation der Abgabeerhebung sowie die Zusammensetzung der Rekurskommission. Fehlt eine solche Regelung, so gilt das Verfahren des Kantons, der nach Artikel 23 zuständig ist.[^art_22-2]
 
-### Art. 23 <a id="art-23"></a>
+[^art_22-1]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_22-2]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-Zuständigkeit[^art_23-1]
+### Art. 23[^art_23-1] <a id="art-23"></a>
 
-<sup>1</sup> Zuständig zur Erhebung der Ersatzabgabe ist der Kanton, in welchem der Ersatzpflichtige militärisch oder zivildienstlich angemeldet ist.[^art_23-2]
+Zuständigkeit
 
-<sup>2</sup> …[^art_23-3]
+<sup>1</sup> Zuständig für die Abgabeerhebung ist die Behörde für die Wehrpflichtersatzabgabe des Kantons, in welchem der Ersatzpflichtige am 31. Dezember des Ersatzjahres militärisch oder zivildienstlich angemeldet ist oder wohnt.
 
-<sup>3</sup> Die Zuständigkeit richtet sich nach dem Ort, wo der Ersatzpflichtige am 31. Dezember des Ersatzjahres wohnt oder gemeldet ist.[^art_23-4]
+<sup>2</sup> Der Bundesrat kann die Zuständigkeit für besondere Fälle abweichend von Absatz 1 ordnen, sofern dadurch die Erhebung der Ersatzabgabe vereinfacht wird.
 
-<sup>4</sup> Der Bundesrat kann die Zuständigkeit der Kantone für besondere Fälle abweichend von den Absätzen 1–3 ordnen, sofern dadurch die Erhebung der Ersatzabgabe vereinfacht wird.
-
-[^art_23-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_23-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_23-3]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
-[^art_23-4]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+[^art_23-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 24 <a id="art-24"></a>
 
@@ -339,13 +333,13 @@ Amtshilfepflicht[^art_24-1]
 
 <sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.[^art_24-7]
 
-[^art_24-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_24-2]: SR 832.20
-[^art_24-3]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-[^art_24-4]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-[^art_24-5]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-[^art_24-6]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-[^art_24-7]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+[^art_24-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_24-2]: SR 832.20 
+[^art_24-3]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-4]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-5]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-6]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-7]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ## Fünfter Abschnitt: Veranlagung und Rechtsmittel
 
@@ -360,12 +354,13 @@ Veranlagungsjahr
 
 <sup>2</sup> Veranlagungsjahr ist in der Regel das auf das Ersatzjahr folgende Kalenderjahr.
 
-<sup>3</sup> Die Ersatzabgabe von Wehrpflichtigen, die ins Ausland verreisen wollen, wird vor Antritt des Auslandurlaubes veranlagt. Artikel 28 Absatz 2 ist anwendbar.
+<sup>3</sup> Die Ersatzabgabe von Wehrpflichtigen, die ins Ausland verreisen wollen, wird vor Antritt des Auslandurlaubes veranlagt.[^art_25-3]
 
 <sup>4</sup> Die Ersatzabgabe von Wehrpflichtigen, die im Ausland Wohnsitz haben, wird bei der Rückkehr in die Schweiz veranlagt. Artikel 38 ist anwendbar.
 
-[^art_25-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_25-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_25-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_25-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_25-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 26 <a id="art-26"></a>
 
@@ -379,9 +374,9 @@ Veranlagungsgrundlagen
 
 <sup>4</sup> Lässt sich die Ersatzabgabe nicht nach den Absätzen 2 oder 3 festsetzen, so wird sie aufgrund einer besonderen Ersatzabgabe-Erklärung veranlagt.[^art_26-3]
 
-[^art_26-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_26-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_26-3]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_26-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_26-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_26-3]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ### Art. 27 <a id="art-27"></a>
 
@@ -396,16 +391,17 @@ Veranlagungspflichten
 
 ### Art. 28 <a id="art-28"></a>
 
-Veranlagungsverfügung
+Eröffnung der Veranlagungsverfügung[^art_28-1]
 
 <sup>1</sup> Die Veranlagungsverfügung ist dem Ersatzpflichtigen schriftlich zu eröffnen. Sie hat den Rechtsgrund der Ersatzpflicht, die Bemessungsgrundlagen, den Abgabebetrag und den Zahlungstermin anzugeben und auf das Einspracherecht hinzuweisen.
 
-<sup>2</sup> Sind Umstände ungewiss, welche die Ersatzpflicht oder die Bemessung der Ersatzabgabe beeinflussen, ist jedoch zu erwarten, dass die Zweifel später behoben werden können, so wird die Veranlagungsverfügung provisorisch unter Vorbehalt späterer definitiver Veranlagung eröffnet. Artikel 38 ist anwendbar.[^art_28-1]
+<sup>2</sup> Ist der Aufenthalt eines Ersatzpflichtigen unbekannt oder befindet er sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.[^art_28-2]
 
-<sup>3</sup> …[^art_28-2]
+<sup>3</sup> …[^art_28-3]
 
-[^art_28-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_28-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913).
+[^art_28-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_28-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_28-3]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 29 <a id="art-29"></a>
 
@@ -415,7 +411,7 @@ Verfügungen über Ersatzbefreiung oder Ermässigung
 
 <sup>2</sup> Erwächst eine solche Verfügung in Rechtskraft, so bleibt sie gültig, solange keine neuen wesentlichen Tatsachen eintreten.
 
-[^art_29-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+[^art_29-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
 ### Art. 30 <a id="art-30"></a>
 
@@ -431,7 +427,7 @@ Einsprache[^art_30-1]
 
 <sup>5</sup> Das Einspracheverfahren ist kostenfrei; dem Einsprecher können jedoch ohne Rücksicht auf den Ausgang des Verfahrens die Kosten der Untersuchungsmassnahmen auferlegt werden, die er missbräuchlich veranlasst hat.
 
-[^art_30-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+[^art_30-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
 ### Art. 31 <a id="art-31"></a>
 
@@ -445,43 +441,101 @@ Beschwerde
 
 <sup>3</sup> Die Entscheidungen der kantonalen Rekurskommissionen können gemäss Bundesrechtspflegegesetz[^art_31-3] innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
 
-[^art_31-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_31-2]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_31-3]: SR 173.110
+[^art_31-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_31-2]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_31-3]: SR 173.110 
 
 ## Sechster Abschnitt: Bezug der Ersatzabgabe
 
-### Art. 32 <a id="art-32"></a>
+### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Fälligkeit[^art_32-1]
+Fälligkeit
 
-Die Ersatzabgabe wird fällig mit Ablauf der in der Veranlagungsverfügung oder im Einsprache- oder Beschwerdeentscheid gesetzten Zahlungsfrist; diese soll in der Regel nicht weniger als 45 Tage betragen.
+<sup>1</sup> Die Ersatzabgabe wird in der Regel am 1. Mai des auf das Ersatzjahr folgenden Kalenderjahres fällig (allgemeiner Fälligkeitstermin).
 
-[^art_32-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+<sup>2</sup> Mit der Zustellung der Veranlagungsverfügung werden fällig:
 
-### Art. 33 <a id="art-33"></a>
+- a. die Ersatzabgabe auf Kapitalleistungen aus Vorsorge;
+- b. die Ersatzabgabe bei Nachforderungen.
 
-Mahnung und Verwarnung[^art_33-1]
+<sup>3</sup> In jedem Falle wird die Ersatzabgabe fällig:
 
-<sup>1</sup> Steht eine rechtskräftig festgesetzte Ersatzabgabe nach Eintritt der Fälligkeit noch aus, so wird der Ersatzpflichtige unter Ansetzung einer 15tägigen Nachfrist gemahnt. Hält er die Nachfrist nicht ein, so wird er unter Hinweis auf die Folgen schuldhafter Nichtbezahlung der Ersatzabgabe schriftlich verwarnt.
+- a. am Tag, an dem der Ersatzpflichtige, der das Land dauernd verlassen will, Anstalten zur Ausreise trifft;
+- b. bei der Konkurseröffnung über den Ersatzpflichtigen;
+- c. beim Tode des Ersatzpflichtigen.
 
-<sup>2</sup> Der Ersatzpflichtige muss für die Verwarnung eine Gebühr bezahlen.[^art_33-2]
+<sup>4</sup> Der Fälligkeitstermin bleibt unverändert, auch wenn zu diesem Zeitpunkt dem Ersatzpflichtigen lediglich eine provisorische Rechnung zugestellt worden ist oder wenn er gegen die Veranlagung Einsprache oder Beschwerde erhoben hat.
 
-<sup>3</sup> …[^art_33-3]
+[^art_32-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-[^art_33-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_33-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_33-3]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+### Art. 32a[^art_32a-1] <a id="art-32a"></a>
 
-### Art. 34 <a id="art-34"></a>
+Provisorischer und definitiver Bezug
 
-Betreibung
+<sup>1</sup> Die Ersatzabgabe wird gemäss Veranlagung bezogen. Ist die Veranlagung im Zeitpunkt der Fälligkeit noch nicht vorgenommen, so wird die Ersatzabgabe provisorisch bezogen. Grundlage dafür ist die Steuererklärung für die direkte Bundessteuer, die letzte Veranlagung der direkten Bundessteuer, die letzte Ersatzabgabeveranlagung oder der mutmasslich geschuldete Betrag.
 
-<sup>1</sup> Für rechtskräftig festgesetzte Ersatzabgaben kann Betreibung angehoben werden, wenn trotz Mahnung keine Zahlung geleistet wird.
+<sup>2</sup> Provisorisch bezogene Abgaben werden auf die gemäss definitiver Veranlagung geschuldeten Abgaben angerechnet.
 
-<sup>2</sup> Rechtskräftige Veranlagungsverfügungen, Einspracheentscheide und Beschwerdeentscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^art_34-1] gleich.
+<sup>3</sup> Zu wenig bezahlte Beträge werden nachgefordert, zu viel bezahlte Beträge zurückbezahlt. Für die Verzinsung gelten die Bestimmungen über die direkte Bundessteuer.
 
-[^art_34-1]: SR 281.1
+[^art_32a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+
+### Art. 32b[^art_32b-1] <a id="art-32b"></a>
+
+Zahlung
+
+<sup>1</sup> Die Ersatzabgabe muss innert 30 Tagen nach Fälligkeit entrichtet werden.
+
+<sup>2</sup> Auf Vorauszahlungen, die vor Eintritt der Fälligkeit geleistet werden, wird ein Vergütungszins nach den Bestimmungen über die direkte Bundessteuer entrichtet.
+
+[^art_32b-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+
+### Art. 32c[^art_32c-1] <a id="art-32c"></a>
+
+Verzugszins
+
+<sup>1</sup> Der Zahlungspflichtige muss für die Beträge, die er nicht fristgemäss entrichtet, einen Verzugszins bezahlen. Die Verzinsung richtet sich nach den Bestimmungen über die direkte Bundessteuer.
+
+<sup>2</sup> Hat der Zahlungspflichtige bei Eintritt der Fälligkeit aus Gründen, die er nicht zu vertreten hat, noch keine Rechnung erhalten, so beginnt die Zinspflicht 30 Tage nach deren Zustellung.
+
+[^art_32c-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+
+### Art. 33[^art_33-1] <a id="art-33"></a>
+
+Mahnung
+
+<sup>1</sup> Wird die rechtskräftig festgesetzte Ersatzabgabe nach Eintritt der Fälligkeit nicht bezahlt, so wird der Ersatzpflichtige unter Ansetzung einer 15-tägigen Nachfrist gemahnt. Hält er die Nachfrist nicht ein, so erfolgt eine zweite Mahnung.
+
+<sup>2</sup> Die Behörde für die Wehrpflichtersatzabgabe kann für die zweite Mahnung eine Gebühr erheben.
+
+[^art_33-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+
+### Art. 34[^art_34-1] <a id="art-34"></a>
+
+Zwangsvollstreckung
+
+<sup>1</sup> Wird eine rechtskräftig festgesetzte Ersatzabgabe auf die zweite Mahnung hin nicht bezahlt, so wird gegen den Zahlungspflichtigen die Betreibung eingeleitet.
+
+<sup>2</sup> Hat der Zahlungspflichtige keinen Wohnsitz in der Schweiz oder sind ihm gehörende Vermögenswerte mit Arrest belegt, so kann die Betreibung ohne vorherige Mahnung eingeleitet werden.
+
+<sup>3</sup> Rechtskräftige Veranlagungsverfügungen, Einspracheentscheide und Beschwerdeentscheide sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889[^art_34-2] über Schuldbetreibung und Konkurs gleichgestellt.
+
+<sup>4</sup> Eine Eingabe der Abgabeforderung in öffentliche Inventare und auf Rechnungsrufe ist nicht erforderlich.
+
+[^art_34-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_34-2]: SR 281.1 
+
+### Art. 34a[^art_34a-1] <a id="art-34a"></a>
+
+Rückforderung irrtümlich bezahlter Ersatzabgaben
+
+<sup>1</sup> Der Ersatzpflichtige kann einen von ihm bezahlten Ersatzabgabebetrag zurückfordern, wenn er irrtümlicherweise eine ganz oder teilweise nicht geschuldete Abgabe bezahlt hat.
+
+<sup>2</sup> Zurückzuzahlende Ersatzabgabebeträge werden, wenn seit der Zahlung mehr als 30 Tage verflossen sind, vom Zeitpunkt der Zahlung an verzinst; es gilt der für die direkte Bundessteuer anwendbare Ansatz.
+
+<sup>3</sup> Der Rückforderungsanspruch muss innert fünf Jahren nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist, bei der kantonalen Behörde für die Wehrpflichtersatzabgabe geltend gemacht werden. Weist diese den Antrag ab, so stehen dem Betroffenen die gleichen Rechtsmittel zu wie gegen eine Veranlagungsverfügung. Der Anspruch erlischt zehn Jahre nach Ablauf des Zahlungsjahres.
+
+[^art_34a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 35 <a id="art-35"></a>
 
@@ -491,8 +545,8 @@ Sicherung der Ersatzabgabe[^art_35-1]
 
 <sup>2</sup> Der Bundesrat stellt die Grundsätze auf, nach welchen die Sicherungsmassnahmen zu treffen sind. Er sorgt dafür, dass die persönlichen Interessen der Ersatzpflichtigen nicht unverhältnismässig beeinträchtigt werden.
 
-[^art_35-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_35-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_35-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_35-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
 ### Art. 36 <a id="art-36"></a>
 
@@ -501,25 +555,26 @@ Sicherstellungsverfügung
 <sup>1</sup> Die Bezugsbehörde kann die Ersatzabgaben des laufenden Jahres und früherer Ersatzjahre, auch wenn sie weder rechtskräftig festgesetzt noch fällig sind, sicherstellen lassen:
 
 - a. wenn der Bezug als gefährdet erscheint;
-- b.[^art_36-1] wenn der Ersatzpflichtige keinen Wohnsitz im Inland hat und den militärischen und zivildienstlichen oder ersatzrechtlichen Vorschriften für Landesabwesende zuwiderhandelt;
+- b.[^art_36-1]  wenn der Ersatzpflichtige keinen Wohnsitz im Inland hat und den militärischen und zivildienstlichen oder ersatzrechtlichen Vorschriften für Landesabwesende zuwiderhandelt;
 - c. wenn der Ersatzpflichtige Anstalten trifft, seinen Wohnsitz im Inland aufzugeben.
 
 <sup>2</sup> Die Sicherstellungsverfügung hat anzugeben: den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 und steht einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^art_36-2] gleich. Die Arrestaufhebungsklage ist nicht gegeben.
 
 <sup>3</sup> Die Sicherstellungsverfügung kann innert 30 Tagen nach der Eröffnung mit der Verwaltungsgerichtsbeschwerde an das Bundesgericht weitergezogen werden. Die Beschwerde hemmt die Vollstreckung nicht.
 
-[^art_36-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_36-2]: SR 281.1
+[^art_36-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_36-2]: SR 281.1 
 
 ### Art. 37[^art_37-1] <a id="art-37"></a>
 
 Stundung und Erlass
 
-<sup>1</sup> Wäre die Bezahlung der Ersatzabgaben und Kosten innert der vorgeschriebenen Frist für den Zahlungspflichtigen mit einer erheblichen Härte verbunden, so kann die Zahlungsfrist verlängert oder eine Zahlung in Raten bewilligt werden.
+<sup>1</sup> Wäre die Bezahlung der Ersatzabgaben und Kosten innert der vorgeschriebenen Frist für den Zahlungspflichtigen mit einer erheblichen Härte verbunden, so kann die Zahlungsfrist verlängert oder eine Zahlung in Raten bewilligt werden. In solchen Fällen kann auf die Erhebung von Zinsen verzichtet werden.[^art_37-2]
 
 <sup>2</sup> Ersatzabgaben und Kosten können auf schriftliches Gesuch hin ganz oder teilweise erlassen werden, wenn sich ihr Bezug als stossende Härte auswirken würde, insbesondere wenn der Zahlungspflichtige sich in einer Notlage befindet oder durch die Zahlung in eine solche geriete.
 
-[^art_37-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_37-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_37-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ### Art. 38 <a id="art-38"></a>
 
@@ -529,8 +584,9 @@ Verjährung[^art_38-1]
 
 <sup>2</sup> Die Verjährung beginnt nicht und steht stille während der Dauer eines Einsprache- oder Beschwerdeverfahrens und solange keiner der Zahlungspflichtigen im Inland Wohnsitz hat.
 
-<sup>3</sup> Die Verjährung wird unterbrochen: a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat;
+<sup>3</sup> Die Verjährung wird unterbrochen:
 
+- a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat;
 - b. durch jede einem Zahlungspflichtigen zur Kenntnis gebrachte Amtshandlung, die auf Feststellung oder Geltendmachung des Abgabeanspruchs gerichtet ist;
 - c. durch jede ausdrückliche Anerkennung der Abgabeforderung durch einen Zahlungspflichtigen.
 
@@ -538,10 +594,10 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 <sup>4</sup> Durch Stillstand und Unterbrechung kann die Verjährung um nicht mehr als fünf Jahre hinausgeschoben werden.
 
-[^art_38-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_38-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_38-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_38-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 
-## Siebenter Abschnitt: Rückerstattung der Ersatzabgabe bei Dienstnachholung
+## Siebenter Abschnitt: Rückerstattung der Ersatzabgabe bei Dienstnachholung 
 
 ### Art. 39 <a id="art-39"></a>
 
@@ -549,14 +605,17 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 <sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.[^art_39-2]
 
-<sup>3</sup> Der Anspruch ist bei der Militärpflichtersatzverwaltung[^art_39-3] des Kantons geltend zu machen, für welchen die Ersatzabgabe bezogen wurde. Diese Behörde entscheidet unter Vorbehalt von Einsprache und Beschwerde.
+<sup>3</sup> Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.[^art_39-3]
 
 <sup>4</sup> Der Anspruch verjährt fünf Jahre nach Ablauf der Wehrpflicht.[^art_39-4]
 
-[^art_39-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_39-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_39-3]: Heute: Wehrpflichtersatzverwaltung
-[^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+<sup>5</sup> Auf Rückerstattungsbeträgen wird kein Zins vergütet.[^art_39-5]
+
+[^art_39-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_39-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_39-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ## Achter Abschnitt: Strafbestimmungen
 
@@ -566,7 +625,7 @@ Abgabebetrug[^art_40-1]
 
 Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit Gefängnis oder mit Busse bestraft.
 
-[^art_40-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
+[^art_40-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
 ### Art. 41 <a id="art-41"></a>
 
@@ -584,7 +643,7 @@ Hinterziehung
 
 ### Art. 42[^art_42-1] <a id="art-42"></a>
 
-[^art_42-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+[^art_42-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). 
 
 ### Art. 43 <a id="art-43"></a>
 
@@ -598,28 +657,29 @@ Verfolgung und Beurteilung
 
 <sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247– 253 und 258–278<sup>bis</sup> des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_44-1].[^art_44-2]
 
-<sup>2</sup> Für die Beurteilung ist die kantonale Wehrpflichtersatzverwaltung zuständig, wenn die Voraussetzungen der Verhängung einer Freiheitsstrafe nicht erfüllt sind.[^art_44-3] Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten der ordentlichen Strafverfolgungsbehörde.
+<sup>2</sup> Für die Beurteilung ist die kantonale Behörde für die Wehrpflichtersatzabgabe zuständig, wenn die Voraussetzungen für die Verhängung einer Freiheitsstrafe nicht erfüllt sind. Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten der ordentlichen Strafverfolgungsbehörde.[^art_44-3]
 
 <sup>3</sup> Die Verwaltung hat die Strafverfügung dem Beschuldigten schriftlich zu eröffnen und ihn darauf hinzuweisen, dass er innert 30 Tagen nach der Eröffnung bei ihr die gerichtliche Beurteilung verlangen kann.
 
 <sup>4</sup> Wird die gerichtliche Beurteilung rechtzeitig verlangt, so überweist die Verwaltung die Akten dem Strafrichter. Wird die gerichtliche Beurteilung nicht rechtzeitig verlangt, so steht die Strafverfügung einem rechtskräftigen Urteil gleich.
 
-[^art_44-1]: SR 312.0
-[^art_44-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_44-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+[^art_44-1]: SR 312.0 
+[^art_44-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_44-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ## Neunter Abschnitt: Abrechnung mit dem Bund
 
 ### Art. 45 <a id="art-45"></a>
 
-<sup>1</sup> Die Kantone liefern dem Bund den Rohertrag des Wehrpflichtersatzes nach Abzug einer Bezugsprovision innert 30 Tagen nach Ablauf des Kalenderjahres ab, in welchem die Ersatzabgaben bei ihnen eingegangen sind.[^art_45-1]
+<sup>1</sup> Die Kantone liefern dem Bund den Rohertrag der Wehrpflichtersatzabgabe nach Abzug einer Bezugsprovision innert 30 Tagen nach Ablauf des Kalenderjahres ab, in dem die Ersatzabgaben eingegangen sind.[^art_45-1]
 
-<sup>2</sup> Als Rohertrag gilt die Summe der von den Kantonen kraft eigener Veranlagungszuständigkeit vereinnahmten Ersatzabgaben nach Abzug der Rückerstattungen.
+<sup>2</sup> Als Rohertrag gilt die Summe der von den Kantonen kraft eigener Veranlagungszuständigkeit vereinnahmten Ersatzabgaben sowie Zinsen, nach Abzug der Rückerstattungen im Sinne von Artikel 39.[^art_45-2]
 
-<sup>3</sup> Die Bezugsprovision beträgt 20 Prozent des Rohertrages.[^art_45-2]
+<sup>3</sup> Die Bezugsprovision beträgt 20 Prozent des Rohertrages.[^art_45-3]
 
-[^art_45-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 327; BBl 1999 7922).
-[^art_45-2]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 327; BBl 1999 7922).
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_45-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_45-3]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 327; BBl 1999 7922). 
 
 ## Zehnter Abschnitt: Schluss- und Übergangsbestimmungen
 
@@ -639,10 +699,10 @@ Zuständigkeiten des Bundesrates[^art_47-1]
 
 <sup>3</sup> Der Bundesrat passt den Abzug für verheiratete Ersatzpflichtige nach Artikel 12 Absatz 1 Buchstabe a jeweils nach den für die direkte Bundessteuer geltenden Grundsätzen der Teuerung an.[^art_47-4]
 
-[^art_47-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
-[^art_47-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-[^art_47-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-[^art_47-4]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+[^art_47-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
+[^art_47-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_47-3]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_47-4]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -657,10 +717,10 @@ Aufhebung bisherigen Rechts
 - c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
 - d. Artikel 166 der Militärorganisation[^art_48-4].
 
-[^art_48-1]: [BS 5 157]
-[^art_48-2]: [BS 5 162]
-[^art_48-3]: [BS 5 193]
-[^art_48-4]: [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 909 Art. 15 Ziff. 3, 1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 501 Anhang Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7] BRB vom 14. Dez. 1959 (AS 1959 2051)
+[^art_48-1]: [BS 5 157] 
+[^art_48-2]: [BS 5 162] 
+[^art_48-3]: [BS 5 193] 
+[^art_48-4]: [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 909 Art. 15 Ziff. 3, 1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412, 1992 288 Anhang Ziff. 20 2392 Ziff. I 2 2521 Art. 55 Ziff. 3, 1993 501 Anhang Ziff. 5 3043 Anhang Ziff. 2, 1994 1622 Art. 22 Abs. 2. AS 1995 4093 Anhang Ziff. 7] 
 
 ### Art. 49 <a id="art-49"></a>
 
@@ -686,10 +746,10 @@ III
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf das es erstmals anzuwenden[^schlussbestimmungen_der_änderung_vom_22_-4] ist.
 
-[^schlussbestimmungen_der_änderung_vom_22_-1]: AS 1979 1733; BBl 1978 II 913
-[^schlussbestimmungen_der_änderung_vom_22_-2]: [AS 1964 898]
-[^schlussbestimmungen_der_änderung_vom_22_-3]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194).
-[^schlussbestimmungen_der_änderung_vom_22_-4]: Anwendbar erstmals auf das Jahr 1979 (Abs. 2 des BRB vom 7. Nov. 1979 – AS 1979 1739).
+[^schlussbestimmungen_der_änderung_vom_22_-1]: AS 1979 1733; BBl 1978 II 913 
+[^schlussbestimmungen_der_änderung_vom_22_-2]: [AS 1964 898] 
+[^schlussbestimmungen_der_änderung_vom_22_-3]: Aufgehoben durch Ziff. 8 des Anhangs zum BG vom 22. Juni 1990 (AS 1990 1882; BBl 1989 II 1194). 
+[^schlussbestimmungen_der_änderung_vom_22_-4]: Anwendbar erstmals auf das Jahr 1979 (Abs. 2 des BRB vom 7. Nov. 1979 – AS 1979 1739). 
 
 ### Schlussbestimmungen der Änderung vom 17. Juni 1994[^schlussbestimmungen_der_änderung_vom_17_-1]
 
@@ -703,6 +763,7 @@ IV
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf das es erstmals anzuwenden<sup>118</sup> ist.
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes und das Ersatzjahr, auf das es erstmals anzuwenden[^schlussbestimmungen_der_änderung_vom_17_-2] ist.
 
-[^schlussbestimmungen_der_änderung_vom_17_-1]: AS 1994 2777; BBl 1993 II 730 Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – SR 661.0).
+[^schlussbestimmungen_der_änderung_vom_17_-1]: AS 1994 2777; BBl 1993 II 730 
+[^schlussbestimmungen_der_änderung_vom_17_-2]: Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – SR 661.0). 
