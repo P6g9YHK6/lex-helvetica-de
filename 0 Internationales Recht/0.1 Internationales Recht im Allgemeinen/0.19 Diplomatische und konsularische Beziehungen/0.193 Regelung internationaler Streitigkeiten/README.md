@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.193.411.63](0.193.411.63%20Vergleichsvertrag%20mit%20%C3%96sterreich%20%28mit%20Schlussprotokoll%29.md) | Vergleichsvertrag vom 11. Oktober 1924 zwischen der Schweiz und Österreich (mit Schlussprotokoll) |  | 1927-05-01 | 1927-05-01 ([AS 41 279](https://fedlex.data.admin.ch/eli/oc/41/279_283_261)) |
 | [0.193.411.72](0.193.411.72%20Vertrag%20mit%20Belgien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281927%29.md) | Vertrag vom 5. Februar 1927 zwischen der Schweiz und Belgien zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1927-11-12 | 1927-11-12 ([AS 43 500](https://fedlex.data.admin.ch/eli/oc/43/500_520_516)) |
 | [0.193.411.98](0.193.411.98%20Vertrag%20zur%20gerichtlichen%20Erledigung%20der%20Streitigkeiten%2C%20die%20mit%20der%20Republik%20der%20Vereinigten%E2%80%A6%20%281924%29.md) | Vertrag vom 23. Juni 1924 zur gerichtlichen Erledigung der Streitigkeiten,  die zwischen der Schweizerischen Eidgenossenschaft und der Republik der Vereinigten Staaten von Brasilien entstehen sollten |  | 1925-04-07 | 1925-04-07 ([AS 41 285](https://fedlex.data.admin.ch/eli/oc/41/285_289_267)) |
+| [0.193.412.63](0.193.412.63%20Vertrag%20mit%20Kolumbien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281927%29.md) | Vertrag vom 20. August 1927 zwischen der Schweiz und Kolumbien zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1930-12-29 | 1930-12-29 ([AS 47 2](https://fedlex.data.admin.ch/eli/oc/47/2_2_2)) |
 | [0.193.413.14](0.193.413.14%20Vergleichsvertrag%20mit%20D%C3%A4nemark%20%281924%29.md) | Vergleichsvertrag vom 6. Juni 1924 zwischen der Schweiz und Dänemark |  | 1925-05-18 | 1925-05-18 ([AS 41 300](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Vertrag%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20mit%20Spanien%20%281926%29.md) | Vertrag vom 20. April 1926 zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren zwischen der Schweiz und Spanien |  | 1927-01-29 | 1927-01-29 ([AS 43 56](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.45](0.193.413.45%20Vertrag%20mit%20Finnland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281927%29.md) | Vertrag vom 16. November 1927 zwischen der Schweiz und Finnland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1928-06-11 | 1928-06-11 ([AS 44 398](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
