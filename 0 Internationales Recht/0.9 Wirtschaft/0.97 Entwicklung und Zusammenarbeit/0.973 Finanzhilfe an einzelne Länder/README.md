@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -38,3 +38,4 @@
 | [0.973.276.322](0.973.276.322%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Darlehens%20von%204%20Millionen%E2%80%A6%20%281965%29.md) | Abkommen vom 5. Februar 1965 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die Gewährung eines Darlehens von 4 Millionen Schweizerfranken an die Türkei |  | 1965-02-26 | 1965-02-26 ([AS 1965 218](https://fedlex.data.admin.ch/eli/oc/1965/218_218_218)) |
 | [0.973.276.323](0.973.276.323%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Kredites%20von%207%20Millionen%E2%80%A6%20%281965%29.md) | Abkommen vom 3. Dezember 1965 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die Gewährung eines Kredites von 7 Millionen Schweizerfranken an die Türkei |  | 1966-01-29 | 1966-01-29 ([AS 1966 405](https://fedlex.data.admin.ch/eli/oc/1966/405_421_421)) |
 | [0.973.276.338](0.973.276.338%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20einen%20Wirtschaftshilfekredit%20von%2035%20Millionen%20Franken%E2%80%A6%20%281980%29.md) | Abkommen vom 17. Oktober 1980 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über einen Wirtschaftshilfekredit von 35 Millionen Franken an die Türkei |  | 1981-09-23 | 1981-09-23 ([AS 1981 1597](https://fedlex.data.admin.ch/eli/oc/1981/1597_1597_1597)) |
+| [0.973.276.338.1](0.973.276.338.1%20Briefwechsel%20betreffend%20das%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20einen%E2%80%A6%20%281982%29.md) | Briefwechsel vom 10. Mai/28. Juni 1982 betreffend das Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über einen Wirtschaftshilfekredit von 35 Millionen Franken an die Türkei |  | 1982-06-28 | 1982-06-28 ([AS 1982 1296](https://fedlex.data.admin.ch/eli/oc/1982/1296_1296_1296)) |
