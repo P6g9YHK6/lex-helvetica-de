@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [831](831%20Ausgleichskassen/) | Ausgleichskassen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Ausgleichskassen/831.290%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Verwaltungskostenbeitr%C3%A4gen%20durch%20die%20Kantonale%20Ausgleichskasse-AHV.md">831.290</a> Verordnung über die Erhebung von Verwaltungskostenbeiträgen durch die Kantonale Ausgleichskasse/AHV<br>📄 <a href="831%20Ausgleichskassen/831.300%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Sondergeb%C3%BChren%20durch%20die%20Kantonale%20Ausgleichskasse-AHV.md">831.300</a> Verordnung über die Erhebung von Sondergebühren durch die Kantonale Ausgleichskasse/AHV</details> |
+| [835](835%20Arbeitslosenversicherung%20und%20erg%C3%A4nzende%20kantonale%20Massnahmen/) | Arbeitslosenversicherung und ergänzende kantonale Massnahmen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="835%20Arbeitslosenversicherung%20und%20erg%C3%A4nzende%20kantonale%20Massnahmen/835.350%20Beschluss%20des%20Regierungsrates%20betreffend%20den%20Erlass%20eines%20Kassenreglements%20der%20%C3%96ffentlichen%E2%80%A6.md">835.350</a> Beschluss des Regierungsrates betreffend den Erlass eines Kassenreglements der Öffentlichen Arbeitslosenkasse Basel-Stadt</details> |
