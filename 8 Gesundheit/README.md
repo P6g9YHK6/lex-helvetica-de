@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [81](81%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/818%20Krankheitsbek%C3%A4mpfung/">818</a> Krankheitsbekämpfung (1)</details> |
 | [82](82%20Arbeit/) | Arbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/821%20Arbeitsvertrag/">821</a> Arbeitsvertrag (1)</details> |
-| [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (2)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (7)</details> |
+| [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (2)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (8)</details> |
 | [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/857%20Schwangerschaftsberatung/">857</a> Schwangerschaftsberatung (1)</details> |
