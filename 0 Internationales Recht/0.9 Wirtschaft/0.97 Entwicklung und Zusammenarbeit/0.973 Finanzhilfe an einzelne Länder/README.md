@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [0.973.242.312](0.973.242.312%20Notenaustausch%20mit%20der%20Regierung%20Indiens%20betreffend%20Erh%C3%B6hung%20der%20Transferkredite%20%281963%29.md) | Notenaustausch vom 17. Juli 1963 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Indiens betreffend Erhöhung der Transferkredite |  | 1963-07-17 | 1963-07-17 ([AS 1963 737](https://fedlex.data.admin.ch/eli/oc/1963/737_729_756)) |
 | [0.973.262.31](0.973.262.31%20Abkommen%20mit%20der%20Regierung%20Pakistans%20%C3%BCber%20die%20Er%C3%B6ffnung%20von%20Transferkrediten%E2%80%A6%20%281964%29.md) | Abkommen vom 22. Juni 1964 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Pakistans über die Eröffnung von Transferkrediten (mit Durchführungsprotokoll und Briefwechsel) |  | 1964-06-22 | 1964-06-22 ([AS 1965 61](https://fedlex.data.admin.ch/eli/oc/1965/61_65_65)) |
 | [0.973.276.321](0.973.276.321%20Abkommen%20mit%20der%20T%C3%BCrkischen%20Republik%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Kredites%20von%207%20Millionen%E2%80%A6%20%281965%29.md) | Abkommen vom 5. Februar 1965 zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die Gewährung eines Kredites von 7 Millionen Schweizerfranken an die Türkei |  | 1965-02-26 | 1965-02-26 ([AS 1965 211](https://fedlex.data.admin.ch/eli/oc/1965/211_211_211)) |
+| [0.973.276.321.1](0.973.276.321.1%20Protokoll%20betreffend%20die%20Anwendung%20des%20Abkommens%20mit%20der%20T%C3%BCrkischen%20Republik%E2%80%A6%20%28mit%20Beilage%29.md) | Protokoll vom 5. Februar 1965 betreffend die Anwendung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Türkischen Republik über die Gewährung eines Kredites von 7 Millionen Schweizerfranken an die Türkei (mit Beilage) |  | 1965-02-26 | 1965-02-26 ([AS 1965 214](https://fedlex.data.admin.ch/eli/oc/1965/214_214_214)) |
