@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [423.373.21](423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md) | Ausschlussrecht der Stände bei der Bischofswahl |  | 1830-10-20 | 1830-10-20 |
 | [423.373.23](423.373.23%20Beeidigung%20und%20Amtseinsetzung%20des%20Bischofs.md) | Beeidigung und Amtseinsetzung des Bischofs |  | 1830-10-20 | 1830-10-25 |
 | [423.375.1](423.375.1%20Verlegung%20der%20bisch%C3%B6flichen%20Wohnung.md) | Verlegung der bischöflichen Wohnung |  | 1921-05-13 | 1921-05-13 |
+| [423.378.1](423.378.1%20Regelung%20der%20beruflichen%20Vorsorge%20f%C3%BCr%20den%20Di%C3%B6zesanbischofs%20des%20Bistums%20Basel.md) | Regelung der beruflichen Vorsorge für den Diözesanbischofs des Bistums Basel |  | 1994-04-01 | 1994-04-01 |
 | [423.378.21](423.378.21%20Verwaltungszuschuss%20zur%20Erg%C3%A4nzung%20der%20Bischofsbesoldung.md) | Verwaltungszuschuss zur Ergänzung der Bischofsbesoldung |  | 1931-10-05 | 1932-01-01 |
