@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [0.747.221](0.747.221%20Genfersee/) | Genfersee | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.747.221%20Genfersee/0.747.221.1%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20betreffend%20die%20Schifffahrt%20auf%E2%80%A6%20%281976%29.md">0.747.221.1</a> Abkommen vom 7. Dezember 1976 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik betreffend die Schifffahrt auf dem Genfersee (mit Anhang)</details> |
 | [0.747.223](0.747.223%20Bodensee/) | Bodensee | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.747.223%20Bodensee/0.747.223.11%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Schifffahrt%20auf%20dem%20Bodensee%20%281973%29.md">0.747.223.11</a> Übereinkommen vom 1. Juni 1973 über die Schifffahrt auf dem Bodensee (mit Anlage und Zusatzprotokoll)</details> |
-| [0.747.224](0.747.224%20Rhein/) | Rhein | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.747.224%20Rhein/0.747.224.0%20Im%20Allgemeinen/">0.747.224.0</a> Im Allgemeinen (5)<br>📂 <a href="0.747.224%20Rhein/0.747.224.1%20Von%20Basel%20zum%20Meer/">0.747.224.1</a> Von Basel zum Meer (4)<br>📂 <a href="0.747.224%20Rhein/0.747.224.3%20Von%20Basel%20zum%20Bodensee/">0.747.224.3</a> Von Basel zum Bodensee (3)<br>📂 <a href="0.747.224%20Rhein/0.747.224.4%20Alter%20Rhein/">0.747.224.4</a> Alter Rhein (1)</details> |
+| [0.747.224](0.747.224%20Rhein/) | Rhein | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.747.224%20Rhein/0.747.224.0%20Im%20Allgemeinen/">0.747.224.0</a> Im Allgemeinen (6)<br>📂 <a href="0.747.224%20Rhein/0.747.224.1%20Von%20Basel%20zum%20Meer/">0.747.224.1</a> Von Basel zum Meer (4)<br>📂 <a href="0.747.224%20Rhein/0.747.224.3%20Von%20Basel%20zum%20Bodensee/">0.747.224.3</a> Von Basel zum Bodensee (3)<br>📂 <a href="0.747.224%20Rhein/0.747.224.4%20Alter%20Rhein/">0.747.224.4</a> Alter Rhein (1)</details> |
