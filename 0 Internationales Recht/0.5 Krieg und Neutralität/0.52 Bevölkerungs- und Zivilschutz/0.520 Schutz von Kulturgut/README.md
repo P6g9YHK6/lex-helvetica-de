@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.520.31](0.520.31%20Ausf%C3%BChrungsbestimmungen%20des%20Haager%20Abkommens%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281954%29.md) | Ausführungsbestimmungen vom 14. Mai 1954 des Haager Abkommens für den Schutz von Kulturgut bei bewaffneten Konflikten |  | 1962-08-15 | 1962-08-15 ([AS 1962 1022](https://fedlex.data.admin.ch/eli/oc/1962/1022_1057_1061)) |
+| [0.520.33](0.520.33%20Zweites%20Protokoll%20zum%20Haager%20Abkommen%20von%201954%20f%C3%BCr%20den%20Schutz%20von%20Kulturgut%20bei%20bewaffneten%E2%80%A6%20%281999%29.md) | Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten |  | 2004-10-09 | 2004-10-09 ([AS 2005 149](https://fedlex.data.admin.ch/eli/oc/2005/29)) |
