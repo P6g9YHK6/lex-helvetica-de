@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [921](921%20B%C3%A4uerliches%20Bodenrecht/) | Bäuerliches Bodenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20B%C3%A4uerliches%20Bodenrecht/921.3%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20landwirtschaftliche%20Pacht.md">921.3</a> Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht</details> |
-| [924](924%20Landwirtschaftliche%20Berufsbildung/) | Landwirtschaftliche Berufsbildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="924%20Landwirtschaftliche%20Berufsbildung/924.3%20Konkordat%20betreffend%20Technikum%20f%C3%BCr%20Obst-%2C%20Wein-%20und%20Gartenbau%20in%20W%C3%A4denswil.md">924.3</a> Konkordat betreffend Technikum für Obst-, Wein- und Gartenbau in Wädenswil<br>📄 <a href="924%20Landwirtschaftliche%20Berufsbildung/924.4%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md">924.4</a> Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft</details> |
+| [924](924%20Landwirtschaftliche%20Berufsbildung/) | Landwirtschaftliche Berufsbildung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="924%20Landwirtschaftliche%20Berufsbildung/924.1%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Berufsbildung.md">924.1</a> Verordnung über die landwirtschaftliche Berufsbildung<br>📄 <a href="924%20Landwirtschaftliche%20Berufsbildung/924.3%20Konkordat%20betreffend%20Technikum%20f%C3%BCr%20Obst-%2C%20Wein-%20und%20Gartenbau%20in%20W%C3%A4denswil.md">924.3</a> Konkordat betreffend Technikum für Obst-, Wein- und Gartenbau in Wädenswil<br>📄 <a href="924%20Landwirtschaftliche%20Berufsbildung/924.4%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md">924.4</a> Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft</details> |
 | [925](925%20Produktion%20und%20Absatz/) | Produktion und Absatz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="925%20Produktion%20und%20Absatz/925.5%20Viehhandel/">925.5</a> Viehhandel (1)</details> |
