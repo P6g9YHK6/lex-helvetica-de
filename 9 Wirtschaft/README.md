@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [90](90%20Regionalpolitik/) | Regionalpolitik | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="90%20Regionalpolitik/901.1%20Bundesgesetz%20%C3%BCber%20Investitionshilfe%20f%C3%BCr%20Berggebiete%20%28IHG%29.md">901.1</a> Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)</details> |
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (6)<br>📂 <a href="91%20Landwirtschaft/913%20Landwirtschaftliche%20Strukturverbesserungen/">913</a> Landwirtschaftliche Strukturverbesserungen (2)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (18)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>28 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">910</a> Förderung der Landwirtschaft im Allgemeinen (6)<br>📂 <a href="91%20Landwirtschaft/913%20Landwirtschaftliche%20Strukturverbesserungen/">913</a> Landwirtschaftliche Strukturverbesserungen (2)<br>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (19)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
 | [92](92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (2)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (2)</details> |
 | [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (1)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (3)<br>📂 <a href="94%20Handel/942%20Preise/">942</a> Preise (1)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (5)</details> |
