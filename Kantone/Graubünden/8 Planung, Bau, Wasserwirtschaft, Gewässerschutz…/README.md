@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [80](80%20Planung%2C%20Bau/) | Planung, Bau | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="80%20Planung%2C%20Bau/803%20Enteignungen%2C%20Perimeter%2C%20Beschaffungen/">803</a> Enteignungen, Perimeter, Beschaffungen (1)<br>📂 <a href="80%20Planung%2C%20Bau/807%20Strassenbau%2C%20Verbauungen/">807</a> Strassenbau, Verbauungen (1)</details> |
+| [80](80%20Planung%2C%20Bau/) | Planung, Bau | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="80%20Planung%2C%20Bau/803%20Enteignungen%2C%20Perimeter%2C%20Beschaffungen/">803</a> Enteignungen, Perimeter, Beschaffungen (1)<br>📂 <a href="80%20Planung%2C%20Bau/807%20Strassenbau%2C%20Verbauungen/">807</a> Strassenbau, Verbauungen (2)</details> |
 | [81](81%20Wasserwirtschaft%2C%20Elektrizit%C3%A4t%2C%20Gew%C3%A4sserschutz%E2%80%A6/) | Wasserwirtschaft, Elektrizität, Gewässerschutz, Abfallbeseitigung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Wasserwirtschaft%2C%20Elektrizit%C3%A4t%2C%20Gew%C3%A4sserschutz%E2%80%A6/810%20Wasserwirtschaft/">810</a> Wasserwirtschaft (1)<br>📂 <a href="81%20Wasserwirtschaft%2C%20Elektrizit%C3%A4t%2C%20Gew%C3%A4sserschutz%E2%80%A6/815%20Gew%C3%A4sserschutz%2C%20Abfallbeseitigung/">815</a> Gewässerschutz, Abfallbeseitigung (2)</details> |
 | [83](83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/) | Gebäude- und Elementarschadenversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/830%20Geb%C3%A4udeversicherung/">830</a> Gebäudeversicherung (1)<br>📂 <a href="83%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/835%20Nicht%20versicherbare%20Elementarsch%C3%A4den/">835</a> Nicht versicherbare Elementarschäden (2)</details> |
 | [87](87%20Verkehrswesen/) | Verkehrswesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Verkehrswesen/870%20Strassenverkehr/">870</a> Strassenverkehr (1)<br>📂 <a href="87%20Verkehrswesen/872%20%C3%96ffentlicher%20Verkehr/">872</a> Öffentlicher Verkehr (1)<br>📂 <a href="87%20Verkehrswesen/873%20Bahnen/">873</a> Bahnen (3)</details> |
