@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [916.403](916.403%20Beschluss%20%C3%BCber%20die%20Interventionsmannschaft%20in%20F%C3%A4llen%20hochansteckender%20Seuchen.md) | Beschluss über die Interventionsmannschaft in Fällen hochansteckender Seuchen |  | 2001-05-18 | 2001-05-18 |
 | [916.406](916.406%20Gesetz%20zur%20Aufhebung%20des%20Gesetzes%20betreffend%20die%20Aus%C3%BCbung%20des%20interkantonalen%20Viehhandels.md) | Gesetz zur Aufhebung des Gesetzes betreffend die Ausübung des interkantonalen Viehhandels |  | 1925-01-01 | 1925-01-01 |
 | [916.407](916.407%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20die%20unsch%C3%A4dliche%20Beseitigung%20von%20Tierk%C3%B6rpern.md) | Ausführungsgesetz über die unschädliche Beseitigung von Tierkörpern |  | 1996-05-01 | 1996-05-01 |
+| [916.471](916.471%20Beschluss%20betreffend%20die%20Bek%C3%A4mpfung%20von%20seuchenhaften%20Lungenkrankheiten.md) | Beschluss betreffend die Bekämpfung von seuchenhaften Lungenkrankheiten |  | 2003-04-01 | 2003-04-01 |
 | [916.6](916.6%20Gesetz%20zur%20Aufhebung%20des%20es%20%C3%BCber%20die%20Viehversicherung.md) | Gesetz zur Aufhebung des es über die Viehversicherung |  | 1996-03-15 | 1996-03-15 |
 | [917.100](917.100%20Verordnung%20betreffend%20die%20Versicherung%20der%20Betriebsunf%C3%A4lle%20und%20die%20Unfallverh%C3%BCtung%E2%80%A6.md) | Verordnung betreffend die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft |  | 1972-01-01 | 1972-01-01 |
