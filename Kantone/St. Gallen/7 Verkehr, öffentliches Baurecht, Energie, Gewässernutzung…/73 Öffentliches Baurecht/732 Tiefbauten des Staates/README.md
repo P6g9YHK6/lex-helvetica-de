@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [732.15](732.15%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsstrassenplan.md) | Kantonsratsbeschluss über den Kantonsstrassenplan |  | 2002-07-01 | 2002-07-01 |
 | [732.21](732.21%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Fuss-%20und%20Wanderwegnetze.md) | Regierungsratsbeschluss über die Bezeichnung der Fuss- und Wanderwegnetze |  | 1988-10-18 | 1988-10-18 |
 | [732.321](732.321%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20betrieblichen%20Unterhalt%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den betrieblichen Unterhalt der Strecke Matzingen-Wil der Nationalstrasse N 1 |  | 1969-09-18 | 1969-09-18 |
 | [732.322](732.322%20Vereinbarung%20zwischen%20den%20Kantonen%20Glarus%20und%20St.Gallen%20%C3%BCber%20den%20betrieblichen%20Unterhalt%20der%20Strecke%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Glarus und St.Gallen über den betrieblichen Unterhalt der Strecke ABW Doggen - Kantonsgrenze Glarus der Nationalstrasse N 3 |  | 1973-11-30 | 1973-11-30 |
