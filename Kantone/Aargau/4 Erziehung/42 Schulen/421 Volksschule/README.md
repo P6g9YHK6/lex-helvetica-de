@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [421.330](421.330%20Dekret%20%C3%BCber%20die%20Errichtung%20von%20%C3%9Cbergangsklassen.md) | Dekret über die Errichtung von Übergangsklassen |  | 1974-05-01 | 1974-05-01 |
 | [421.331](421.331%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20von%20Kindern%20und%20Jugendlichen%20mit%20besonderen%20schulischen%20Bed%C3%BCrfnissen.md) | Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen | V Förderung bei besonderen schulischen Bedürfnissen | 2002-08-01 | 2002-08-01 |
+| [421.351](421.351%20Promotionsordnung%20f%C3%BCr%20die%20Volksschule.md) | Promotionsordnung für die Volksschule |  | 2004-08-01 | 2004-08-01 |
 | [421.391](421.391%20Verordnung%20%C3%BCber%20den%20Instrumentalunterricht.md) | Verordnung über den Instrumentalunterricht |  | 2001-10-01 | 2001-10-01 |
