@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [0.211.221.131](0.211.221.131%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20unehelichen%20Kinder%20%281975%29.md) | Europäisches Übereinkommen vom 15. Oktober 1975 über die Rechtsstellung der unehelichen Kinder |  | 1978-08-11 | 2003-06-20 ([AS 2003 2504](https://fedlex.data.admin.ch/eli/oc/2003/379)) |
 | [0.211.221.311](0.211.221.311%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20von%20Kindern%20und%20die%20Zusammenarbeit%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis) |  | 2003-01-01 | 2003-12-08 ([AS 2004 2583](https://fedlex.data.admin.ch/eli/oc/2004/310)) |
 | [0.211.221.431](0.211.221.431%20%C3%9Cbereinkommen%20%C3%BCber%20das%20auf%20Unterhaltsverpflichtungen%20gegen%C3%BCber%20Kindern%20anzuwendende%20Recht%20%281956%29.md) | Übereinkommen vom 24. Oktober 1956 über das auf Unterhaltsverpflichtungen gegenüber Kindern anzuwendende Recht |  | 1965-01-17 | 2001-10-01 ([AS 1964 1277](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
+| [0.211.221.432](0.211.221.432%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20von%20Entscheidungen%20auf%20dem%20Gebiet%E2%80%A6%20%281958%29.md) | Übereinkommen vom 15. April 1958 über die Anerkennung und Vollstreckung von Entscheidungen auf dem Gebiet der Unterhaltspflicht gegenüber Kindern |  | 1965-01-17 | 2004-11-02 ([AS 2005 1003](https://fedlex.data.admin.ch/eli/oc/2005/117)) |
 | [0.211.222.1](0.211.222.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Feststellung%20der%20m%C3%BCtterlichen%20Abstammung%20ausserhalb%20der%20Ehe%20geborener%E2%80%A6%20%281962%29.md) | Übereinkommen vom 12. September 1962 über die Feststellung der mütterlichen Abstammung ausserhalb der Ehe geborener Kinder |  | 1964-04-23 | 1964-04-23 ([AS 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
 | [0.211.230.01](0.211.230.01%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20von%20Entscheidungen%E2%80%A6%20%281980%29.md) | Europäisches Übereinkommen vom 20. Mai 1980 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechtes |  | 1984-01-01 | 1994-08-01 ([AS 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.230.02](0.211.230.02%20%C3%9Cbereinkommen%20%C3%BCber%20die%20zivilrechtlichen%20Aspekte%20internationaler%E2%80%A6%20%28mit%20Beilage%20und%20Verzeichnis%29.md) | Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis) |  | 1984-01-01 | 2004-04-28 ([AS 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
