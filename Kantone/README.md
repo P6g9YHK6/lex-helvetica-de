@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Bereiche
 
@@ -18,7 +18,7 @@
 | [NW](Nidwalden/) | Nidwalden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Nidwalden/1%20Staat/">1</a> Staat - Volk - Behörden (1)<br>📂 <a href="Nidwalden/3%20Bildung/">3</a> Bildung - Kultur (1)<br>📂 <a href="Nidwalden/8%20Wirtschaft/">8</a> Wirtschaft (2)</details> |
 | [OW](Obwalden/) | Obwalden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Obwalden/1%20Grundlagen%20und%20Organisation/">1</a> Grundlagen und Organisation (1)<br>📂 <a href="Obwalden/2%20ZIVILRECHT%2C%20Vollstreckung/">2</a> ZIVILRECHT, Vollstreckung (2)</details> |
 | [SH](Schaffhausen/) | Schaffhausen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schaffhausen/1%20Staat/">1</a> Staat - Volk - Behörden (1)</details> |
-| [SZ](Schwyz/) | Schwyz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (2)<br>📂 <a href="Schwyz/4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/">4</a> Planungs- und Baurecht, Strassen, Wege, Gewässer (1)</details> |
+| [SZ](Schwyz/) | Schwyz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Schwyz/1%20Grundlagen%20und%20Organisation%2C%20%C3%B6ffentliche%20Abgaben/">1</a> Grundlagen und Organisation, öffentliche Abgaben (2)<br>📂 <a href="Schwyz/4%20Planungs-%20und%20Baurecht%2C%20Strassen%2C%20Wege%2C%20Gew%C3%A4sser/">4</a> Planungs- und Baurecht, Strassen, Wege, Gewässer (2)</details> |
 | [SO](Solothurn/) | Solothurn | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="Solothurn/2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozessrecht, Vollstreckung (3)<br>📂 <a href="Solothurn/4%20Schule%2C%20Kirche%2C%20Kultur/">4</a> Schule, Kirche, Kultur (10)<br>📂 <a href="Solothurn/5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/">5</a> Polizei, Militär, Zivilschutz (1)<br>📂 <a href="Solothurn/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Verkehr (1)</details> |
 | [SG](St.%20Gallen/) | St. Gallen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="St.%20Gallen/1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/">1</a> Grundlagen und Organisation von Kanton und Gemeinden (1)</details> |
 | [TG](Thurgau/) | Thurgau | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (4)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)</details> |
