@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [632.319](632.319%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20Staaten%2C%20mit%20denen%E2%80%A6%20%28ausgenommen%20EG%20und%20EFTA%29.md) | Verordnung über die Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen bestehen (ausgenommen EG und EFTA) |  | 1995-07-01 | 2001-10-01 ([AS 2001 2130](https://fedlex.data.admin.ch/eli/oc/2001/307)) |
+| [632.319](632.319%20Verordnung%20%C3%BCber%20die%20Zollans%C3%A4tze%20f%C3%BCr%20Waren%20im%20Verkehr%20mit%20Staaten%2C%20mit%20denen%E2%80%A6%20%28ausgenommen%20EG%20und%20EFTA%29.md) | Verordnung über die Zollansätze für Waren im Verkehr mit Staaten, mit denen Freihandelsabkommen bestehen (ausgenommen EG und EFTA) |  | 1995-07-01 | 2002-01-01 ([AS 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
