@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
+![Erlasse: 104](https://img.shields.io/badge/Erlasse-104-A3261F)
 
 ## Bereiche
 
@@ -15,4 +15,4 @@
 | [15](15%20Verwaltungsverfahren%20und%20Verwaltungsrechtspflege/) | Verwaltungsverfahren und Verwaltungsrechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Verwaltungsverfahren%20und%20Verwaltungsrechtspflege/150%20Allgemeine%20Bestimmungen/">150</a> Allgemeine Bestimmungen (2)</details> |
 | [16](16%20Haftung%20der%20Gemeinwesen/) | Haftung der Gemeinwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="16%20Haftung%20der%20Gemeinwesen/16.1%20Gesetz%20%C3%BCber%20die%20Haftung%20der%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4gerinnen%20und%20Amtstr%C3%A4ger%20%28HGG%29.md">16.1</a> Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträgerinnen und Amtsträger</details> |
 | [17](17%20Datenschutz/) | Datenschutz - Information der Öffentlichkeit - Archivierung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="17%20Datenschutz/17.1%20Gesetz%20%C3%BCber%20den%20Datenschutz%20%28DSchG%29.md">17.1</a> Gesetz über den Datenschutz</details> |
-| [19](19%20Beziehungen%20Kirchen/) | Beziehungen Kirchen - Staat | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Beziehungen%20Kirchen/190%20Allgemeine%20Bestimmungen/">190</a> Allgemeine Bestimmungen (1)<br>📂 <a href="19%20Beziehungen%20Kirchen/191%20R%C3%B6misch-katholische%20Kirche/">191</a> Römisch-katholische Kirche (2)<br>📂 <a href="19%20Beziehungen%20Kirchen/192%20Evangelisch-reformierte%20Kirche/">192</a> Evangelisch-reformierte Kirche (1)<br>📂 <a href="19%20Beziehungen%20Kirchen/193%20Israelitische%20Kultusgemeinde/">193</a> Israelitische Kultusgemeinde (1)</details> |
+| [19](19%20Beziehungen%20Kirchen/) | Beziehungen Kirchen - Staat | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Beziehungen%20Kirchen/190%20Allgemeine%20Bestimmungen/">190</a> Allgemeine Bestimmungen (1)<br>📂 <a href="19%20Beziehungen%20Kirchen/191%20R%C3%B6misch-katholische%20Kirche/">191</a> Römisch-katholische Kirche (3)<br>📂 <a href="19%20Beziehungen%20Kirchen/192%20Evangelisch-reformierte%20Kirche/">192</a> Evangelisch-reformierte Kirche (1)<br>📂 <a href="19%20Beziehungen%20Kirchen/193%20Israelitische%20Kultusgemeinde/">193</a> Israelitische Kultusgemeinde (1)</details> |
