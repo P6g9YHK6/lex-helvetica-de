@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [420.200](420.200%20Verordnung%20%C3%BCber%20die%20Wohnheime%20der%20kantonalen%20Schulen.md) | Verordnung über die Wohnheime der kantonalen Schulen |  | 2000-08-01 | 2000-08-01 |
+| [420.510](420.510%20Verordnung%20betreffend%20Aufnahme%20von%20vierj%C3%A4hrigen%20Kindern%20in%20den%20Kindergarten.md) | Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten |  | 2000-08-01 | 2000-08-01 |
 | [420.520](420.520%20W%C3%A4hlbarkeit%20von%20Kinderg%C3%A4rtnerinnen.md) | Wählbarkeit von Kindergärtnerinnen |  | 1994-03-08 | 1994-03-08 |
 | [420.525](420.525%20Verordnung%20%C3%BCber%20die%20Kindergartenaufsicht%20im%20Kanton%20Graub%C3%BCnden.md) | Verordnung über die Kindergartenaufsicht im Kanton Graubünden |  | 1999-08-01 | 1999-08-01 |
 | [420.550](420.550%20Versicherungsleistungen%20f%C3%BCr%20Kinderg%C3%A4rtnerinnen%20und%20Kinder%20im%20Kindergarten.md) | Versicherungsleistungen für Kindergärtnerinnen und Kinder im Kindergarten |  | 1992-08-01 | 1992-08-01 |
