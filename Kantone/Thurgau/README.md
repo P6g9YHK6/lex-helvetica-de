@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (1)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (3)</details> |
+| [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (1)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (4)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
