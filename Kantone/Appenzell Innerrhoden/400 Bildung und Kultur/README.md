@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | [400.910](400.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1970-12-07 | 1970-12-07 |
 | [400.911](400.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Schulkoordination |  | 1985-01-01 | 1985-01-01 |
+| [418](418%20Grossratsbeschluss%20betreffend%20die%20Unterzeichung%20des%20Ostschweizerischen%20Schulabkommens.md) | Grossratsbeschluss betreffend die Unterzeichung des Ostschweizerischen Schulabkommens |  | 1987-11-30 | 1987-11-30 |
 | [435](435%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Aufnahmepr%C3%BCfung%20und%20Probezeit%20f%C3%BCr%20das%20Gymnasium%20Appenzell%E2%80%A6.md) | Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh. |  | 1982-05-05 | 1982-05-05 |
 | [457](457%20Standeskommissionsbeschluss%20betreffend%20Schulordnung%20f%C3%BCr%20die%20Landwirtschaftliche%20Berufsschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend Schulordnung für die Landwirtschaftliche Berufsschule Appenzell |  | 1978-10-30 | 1978-10-30 |
 | [459.1](459.1%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
