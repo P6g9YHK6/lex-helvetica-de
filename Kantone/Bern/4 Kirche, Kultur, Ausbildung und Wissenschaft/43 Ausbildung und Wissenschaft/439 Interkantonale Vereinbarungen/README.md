@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [439.181.512](439.181.512%20Rahmenstudienplan%20f%C3%BCr%20das%20instrumentale%20und%20vokale%20Lehrdiplom%20in%20Klassik%20%28musikp%C3%A4dagogisches%20Diplom%29.md) | Rahmenstudienplan für das instrumentale und vokale Lehrdiplom in Klassik (musikpädagogisches Diplom) |  | 1997-09-01 | 1997-09-01 |
 | [439.182.1](439.182.1%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen | Anerkennungsverordnung Ausland, AVO Ausland | 1998-01-01 | 1998-01-01 |
 | [439.19](439.19%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ecole%E2%80%A6%20%28ERP%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung über die Ecole romande de psychomotricité (ERP) |  | 1995-08-01 | 1995-08-01 |
+| [439.20](439.20%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-01-01 | 1998-01-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
