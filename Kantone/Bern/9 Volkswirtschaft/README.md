@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz/">916</a> Produktion und Absatz (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz/">916</a> Produktion und Absatz (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/943%20Aus%C3%BCbung%20des%20Handels/">943</a> Ausübung des Handels (1)</details> |
 | [95](95%20Kredit/) | Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Kredit/952%20Aufsicht%20%C3%BCber%20die%20Banken%20und%20Sparkassen/">952</a> Aufsicht über die Banken und Sparkassen (1)</details> |
