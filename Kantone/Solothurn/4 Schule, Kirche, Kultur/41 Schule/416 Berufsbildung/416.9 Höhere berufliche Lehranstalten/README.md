@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -33,3 +33,4 @@
 | [416.934.3](416.934.3%20Verordnung%20%C3%BCber%20pers%C3%B6nliche%20Schulgelder%20und%20Studiengeb%C3%BChren%20an%20den%20H%C3%B6heren%20Fachschulen.md) | Verordnung über persönliche Schulgelder und Studiengebühren an den Höheren Fachschulen |  | 1996-08-01 | 1996-08-01 |
 | [416.951](416.951%20Staatsbeitrag%20an%20die%20Schule%20f%C3%BCr%20Sozialarbeit%20in%20Solothurn.md) | Staatsbeitrag an die Schule für Sozialarbeit in Solothurn |  | 1975-05-07 | 1975-05-07 |
 | [416.961](416.961%20Gesetz%20%C3%BCber%20die%20Beteiligung%20an%20der%20interkantonalen%20Tr%C3%A4gerschaft%20des%20Heilp%C3%A4dagogischen%20Seminars%E2%80%A6.md) | Gesetz über die Beteiligung an der interkantonalen Trägerschaft des Heilpädagogischen Seminars Zürich |  | 1985-09-26 | 1985-09-26 |
+| [416.962](416.962%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Beitritt zur revidierten Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
