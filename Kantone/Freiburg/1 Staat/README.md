@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (5)</details> |
+| [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (6)</details> |
 | [19](19%20Beziehungen%20Kirchen/) | Beziehungen Kirchen - Staat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Beziehungen%20Kirchen/191%20R%C3%B6misch-katholische%20Kirche/">191</a> Römisch-katholische Kirche (1)</details> |
