@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.193.412.63](0.193.412.63%20Vertrag%20mit%20Kolumbien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281927%29.md) | Vertrag vom 20. August 1927 zwischen der Schweiz und Kolumbien zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1930-12-29 | 1930-12-29 ([AS 47 2](https://fedlex.data.admin.ch/eli/oc/47/2_2_2)) |
 | [0.193.413.14](0.193.413.14%20Vergleichsvertrag%20mit%20D%C3%A4nemark%20%281924%29.md) | Vergleichsvertrag vom 6. Juni 1924 zwischen der Schweiz und Dänemark |  | 1925-05-18 | 1925-05-18 ([AS 41 300](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Vertrag%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20mit%20Spanien%20%281926%29.md) | Vertrag vom 20. April 1926 zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren zwischen der Schweiz und Spanien |  | 1927-01-29 | 1927-01-29 ([AS 43 56](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
+| [0.193.413.36](0.193.413.36%20Schieds-%20und%20Vergleichsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281931%29.md) | Schieds- und Vergleichsvertrag vom 16. Februar 1931 zwischen der Schweiz und den Vereinigten Staaten von Amerika |  | 1932-05-23 | 1932-05-23 ([AS 48 290](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Vertrag%20mit%20Finnland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281927%29.md) | Vertrag vom 16. November 1927 zwischen der Schweiz und Finnland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1928-06-11 | 1928-06-11 ([AS 44 398](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.72](0.193.413.72%20Vertrag%20mit%20Griechenland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281925%29.md) | Vertrag vom 21. September 1925 zwischen der Schweiz und Griechenland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1929-02-28 | 1929-02-28 ([AS 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.54](0.193.414.54%20Vertrag%20mit%20Italien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281924%29.md) | Vertrag vom 20. September 1924 zwischen der Schweiz und Italien zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1925-01-29 | 1925-01-29 ([AS 41 179](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
