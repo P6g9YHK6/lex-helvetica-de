@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [416.932.2](416.932.2%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Nachdiplomstudium%20Personalwesen%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Schweizerische Nachdiplomstudium Personalwesen an der Höheren Wirtschafts- und Verwaltungsschule Aargau-Solothurn in Olten |  | 1984-12-06 | 1984-12-06 |
 | [416.932.21](416.932.21%20Verordnung%20%C3%BCber%20das%20Nachdiplomstudium%20Logistik%20an%20der%20H%C3%B6heren%E2%80%A6%20%28Verordnung%20Nachdiplomstudium%20Logistik%29.md) | Verordnung über das Nachdiplomstudium Logistik an der Höheren Wirtschafts- und Verwaltungsschule in Olten | Verordnung Nachdiplomstudium Logistik | 1994-11-01 | 1994-11-01 |
 | [416.932.22](416.932.22%20Verordnung%20%C3%BCber%20das%20Nachdiplomstudium%20Unternehmensentwicklung%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Nachdiplomstudium Unternehmensentwicklung an der Höheren Wirtschafts- und Verwaltungsschule (HWV) Olten | Verordnung Nachdiplomstudium Unternehmensentwicklung | 1996-08-01 | 1996-08-01 |
+| [416.932.23](416.932.23%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Nachdiplomstudium%20Personal-Management%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Schweizerische Nachdiplomstudium Personal-Management an der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten | Verordnung Nachdiplomstudium Personal-Management | 1996-11-01 | 1996-11-01 |
 | [416.932.3](416.932.3%20Schaffung%20einer%20Wirtschaftsinformatik-Schule%20%28WIS%29%20an%20der%20H%C3%B6heren%20Wirtschafts-%20und%20Verwaltungsschule%E2%80%A6.md) | Schaffung einer Wirtschaftsinformatik-Schule (WIS) an der Höheren Wirtschafts- und Verwaltungsschule Aarau-Solothurn in Olten |  | 1989-04-01 | 1989-04-01 |
 | [416.934.1](416.934.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%2C%20die%20Vorpr%C3%BCfung%20und%20die%20Diplompr%C3%BCfung%E2%80%A6%20%28Pr%C3%BCfungsverordnung%20HWV%29.md) | Verordnung über die Aufnahme, die Vorprüfung und die Diplomprüfung an der Höheren Wirtschafts- und Verwaltungsschule (HWV) Olten | Prüfungsverordnung HWV | 1994-06-01 | 1994-06-01 |
 | [416.934.3](416.934.3%20Verordnung%20%C3%BCber%20pers%C3%B6nliche%20Schulgelder%20und%20Studiengeb%C3%BChren%20an%20den%20H%C3%B6heren%20Fachschulen.md) | Verordnung über persönliche Schulgelder und Studiengebühren an den Höheren Fachschulen |  | 1996-08-01 | 1996-08-01 |
