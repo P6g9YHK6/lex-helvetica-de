@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 1975-01-01 |
+| [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
 | [338.11](338.11%20Gegenrechtsvereinbarungen%20%C3%BCber%20die%20Steuerbefreiung%20f%C3%BCr%20Zuwendungen%20an%20gemeinn%C3%BCtzige%20und%20wohlt%C3%A4tige%E2%80%A6.md) | Gegenrechtsvereinbarungen über die Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Einrichtungen |  | 1979-08-28 | 1979-08-28 |
