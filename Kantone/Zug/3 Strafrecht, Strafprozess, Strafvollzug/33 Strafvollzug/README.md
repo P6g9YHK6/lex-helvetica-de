@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [332](332%20Vereinbarungen%2C%20Konkordate/) | Vereinbarungen, Konkordate | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="332%20Vereinbarungen%2C%20Konkordate/332.1%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md">332.1</a> Übereinkunft betreffend die Polizeitransporte</details> |
+| [332](332%20Vereinbarungen%2C%20Konkordate/) | Vereinbarungen, Konkordate | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="332%20Vereinbarungen%2C%20Konkordate/332.1%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md">332.1</a> Übereinkunft betreffend die Polizeitransporte<br>📄 <a href="332%20Vereinbarungen%2C%20Konkordate/332.33%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20den%20Vollzug%E2%80%A6%20%28Strafvollzugskonkordat%29.md">332.33</a> Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959</details> |
