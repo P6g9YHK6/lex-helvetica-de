@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [868.7](868.7%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20an%20der%20%C2%ABStiftung%20M%C3%A4nnerheim%20Zug%C2%BB.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons an der «Stiftung Männerheim Zug» |  | 1968-08-29 | 1968-08-29 |
+| [868.72](868.72%20Kantonsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20eines%20Kantonsbeitrages%20an%20den%20Verein%20Zugerische%20Werkst%C3%A4tte%E2%80%A6.md) | Kantonsratsbeschluss über die Ausrichtung eines Kantonsbeitrages an den Verein Zugerische Werkstätte für Behinderte für den Neubau einer Werkstätte und eines Wohnheimes in Baar |  | 1973-06-18 | 1973-06-18 |
