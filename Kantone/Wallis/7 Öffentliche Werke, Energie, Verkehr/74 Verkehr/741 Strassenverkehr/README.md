@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [741.108](741.108%20Beschluss%20betreffend%20die%20Verkehrsbeschr%C3%A4nkungen%20von%20Motorfahrzeugen%20auf%20gewissen%20Strassen%20und%20Wegen%E2%80%A6.md) | Beschluss betreffend die Verkehrsbeschränkungen von Motorfahrzeugen auf gewissen Strassen und Wegen des Kantons |  | 1991-03-29 | 1991-03-29 |
 | [741.109](741.109%20Beschluss%20betreffend%20die%20Beschr%C3%A4nkungen%20des%20Motorfahrzeugverkehrs%20auf%20der%20Strasse%20T%C3%A4sch%20-%20Zermatt.md) | Beschluss betreffend die Beschränkungen des Motorfahrzeugverkehrs auf der Strasse Täsch - Zermatt |  | 1983-03-30 | 1983-03-30 ([VS 2020-055](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/872/pdf_file)) |
 | [741.110](741.110%20Reglement%20%C3%BCber%20Karting-%2C%20Motocross-%20oder%20%C3%A4hnliche%20Bahnen.md) | Reglement über Karting-, Motocross- oder ähnliche Bahnen |  | 1999-07-01 | 1999-07-01 |
+| [741.111](741.111%20Reglement%20%C3%BCber%20die%20Benutzung%20von%20Raupenfahrzeugen.md) | Reglement über die Benutzung von Raupenfahrzeugen |  | 2003-02-01 | 2003-02-01 |
