@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [0.974.219.8](0.974.219.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20F%C3%B6derativen%20Republik%E2%80%A6%20%281968%29.md) | Abkommen vom 26. April 1968 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Republik Brasilien |  | 1969-08-26 | 1969-08-26 ([AS 1969 1077](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.224.5](0.974.224.5%20Rahmenabkommen%20%C3%BCber%20die%20wissenschaftliche%20und%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Chile%20%281968%29.md) | Rahmenabkommen vom 5. Dezember 1968 über die wissenschaftliche und technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile |  | 1969-10-02 | 1969-10-02 ([AS 1969 1087](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.226.3](0.974.226.3%20Abkommen%20%C3%BCber%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kolumbien%20%281967%29.md) | Abkommen vom 1. Februar 1967 über technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1969-11-15 | 1969-11-15 ([AS 1970 238](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
+| [0.974.228.5](0.974.228.5%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Costa%20Rica%20%281971%29.md) | Abkommen vom 17. November 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Costa Rica |  | 1972-09-04 | 1972-09-04 ([AS 1972 3101](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.7](0.974.242.7%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20zwischen%20der%20Republik%20Indonesien%E2%80%A6%20%281971%29.md) | Abkommen vom 21. Januar 1971 über die technische Zusammenarbeit zwischen der Republik Indonesien und der Schweizerischen Eidgenossenschaft |  | 1972-07-22 | 1972-07-22 ([AS 1972 3106](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
