@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [221.215.324.1](221.215.324.1%20Verordnung%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20die%20Erzieher%20in%20Heimen%20und%20Internaten.md) | Verordnung vom 16. Januar 1985 über den Normalarbeitsvertrag für die Erzieher in Heimen und Internaten |  | 1985-02-01 | 1985-02-01 ([AS 1985 185](https://fedlex.data.admin.ch/eli/oc/1985/185_185_185)) |
 | [221.215.328.1](221.215.328.1%20Bundesratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Assistenz%C3%A4rzte.md) | Bundesratsbeschluss vom 5. Mai 1971 über den Normalarbeitsvertrag für Assistenzärzte |  | 1971-07-01 | 1973-01-01 ([AS 1973 337](https://fedlex.data.admin.ch/eli/oc/1973/337_335_337)) |
 | [221.215.328.4](221.215.328.4%20Bundesratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20das%20Pflegepersonal.md) | Bundesratsbeschluss vom 23. Dezember 1971 über den Normalarbeitsvertrag für das Pflegepersonal |  | 1972-01-01 | 1972-01-01 ([AS 1971 1832](https://fedlex.data.admin.ch/eli/oc/1971/1832_1837_1837)) |
 | [221.215.328.6](221.215.328.6%20Bundesratsbeschluss%20betreffend%20den%20Normalarbeitsvertrag%20%C3%BCber%20Versicherungsleistungen%E2%80%A6.md) | Bundesratsbeschluss vom 22. April 1966 betreffend den Normalarbeitsvertrag über Versicherungsleistungen für das beruflich strahlenexponierte Personal |  | 1966-05-01 | 1973-01-01 ([AS 1973 337](https://fedlex.data.admin.ch/eli/oc/1973/337_335_337)) |
