@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [921](921%20Wald/) | Wald | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Wald/921.1%20Gesetz%20%C3%BCber%20den%20Wald%20%28kWaG%29.md">921.1</a> Gesetz über den Wald<br>📄 <a href="921%20Wald/921.101%20Verordnung%20%C3%BCber%20den%20Waldbegriff.md">921.101</a> Verordnung über den Waldbegriff<br>📄 <a href="921%20Wald/921.105%20Dienstreglement%20f%C3%BCr%20Revierf%C3%B6rster.md">921.105</a> Dienstreglement für Revierförster<br>📄 <a href="921%20Wald/921.106%20Reglement%20betreffend%20die%20Benutzung%20des%20kantonalen%20Aufforstungsfonds.md">921.106</a> Reglement betreffend die Benutzung des kantonalen Aufforstungsfonds</details> |
+| [921](921%20Wald/) | Wald | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Wald/921.1%20Gesetz%20%C3%BCber%20den%20Wald%20%28kWaG%29.md">921.1</a> Gesetz über den Wald<br>📄 <a href="921%20Wald/921.100%20Verordnung%20%C3%BCber%20den%20Wald%20%28kWaV%29.md">921.100</a> Verordnung über den Wald<br>📄 <a href="921%20Wald/921.101%20Verordnung%20%C3%BCber%20den%20Waldbegriff.md">921.101</a> Verordnung über den Waldbegriff<br>📄 <a href="921%20Wald/921.105%20Dienstreglement%20f%C3%BCr%20Revierf%C3%B6rster.md">921.105</a> Dienstreglement für Revierförster<br>📄 <a href="921%20Wald/921.106%20Reglement%20betreffend%20die%20Benutzung%20des%20kantonalen%20Aufforstungsfonds.md">921.106</a> Reglement betreffend die Benutzung des kantonalen Aufforstungsfonds</details> |
 | [922](922%20Jagd/) | Jagd | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="922%20Jagd/922.1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%2C%20kJSG%29.md">922.1</a> Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel</details> |
 | [923](923%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="923%20Fischerei/923.1%20Kantonales%20Fischereigesetz%20%28kFG%29.md">923.1</a> Kantonales Fischereigesetz<br>📄 <a href="923%20Fischerei/923.901%20R%C3%A8glement%20d%27application%20de%20l%27accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20concernant%E2%80%A6.md">923.901</a> Règlement d&#x27;application de l&#x27;accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la pêche dans le lac Léman</details> |
