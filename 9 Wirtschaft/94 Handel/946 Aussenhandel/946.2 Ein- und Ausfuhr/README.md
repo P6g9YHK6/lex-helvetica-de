@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [946.20](946.20%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="946.20%20Allgemeine%20Bestimmungen/946.208%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md">946.208</a> Verordnung vom 12. Januar 1994 über Massnahmen gegenüber Libyen</details> |
+| [946.20](946.20%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="946.20%20Allgemeine%20Bestimmungen/946.202.1%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Ein-%20und%20Durchfuhr%20zivil%20und%20milit%C3%A4risch%E2%80%A6%20%28G%C3%BCterkontrollverordnung%2C%20GKV%29.md">946.202.1</a> Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV) <br>📄 <a href="946.20%20Allgemeine%20Bestimmungen/946.208%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md">946.208</a> Verordnung vom 12. Januar 1994 über Massnahmen gegenüber Libyen</details> |
