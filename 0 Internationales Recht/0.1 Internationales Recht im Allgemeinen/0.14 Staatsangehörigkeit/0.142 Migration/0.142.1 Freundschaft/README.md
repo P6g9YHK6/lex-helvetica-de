@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Bereiche
 
@@ -67,6 +67,7 @@
 | [0.142.114.362](0.142.114.362%20Niederlassungsabkommen%20mit%20dem%20Kaiserreich%20Persien%20%28mit%20Beilage%29.md) | Niederlassungsabkommen vom 25. April 1934 zwischen der Schweizerischen Eidgenossenschaft und dem Kaiserreich Persien (mit Beilage) |  | 1935-07-02 | 1935-07-02 ([AS 51 415](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Vereinbarung%20mit%20Irland%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281949%29.md) | Vereinbarung vom 14. März 1949 zwischen der Schweiz und Irland über den Austausch von Stagiaires |  | 1949-03-14 | 1949-03-14 ([AS 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
 | [0.142.114.451](0.142.114.451%20Anwendung%20des%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrages%20mit%20D%C3%A4nemark%20auf%20Island.%E2%80%A6%20%281963%29.md) | Anwendung des Freundschafts-, Handels- und Niederlassungsvertrages mit Dänemark auf Island. Notenaustausch vom 3./5. April 1963 |  | 1963-04-18 | 1963-04-18 ([AS 1963 278](https://fedlex.data.admin.ch/eli/oc/1963/278_274_292)) |
+| [0.142.114.544](0.142.114.544%20Abkommen%20mit%20Italien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281991%29.md) | Abkommen vom 23. Oktober 1991 zwischen der Schweiz und Italien über den Austausch von Stagiaires |  | 1993-03-23 | 1993-03-23 ([AS 1993 1724](https://fedlex.data.admin.ch/eli/oc/1993/1724_1724_1724)) |
 | [0.142.114.546](0.142.114.546%20Notenaustausch%20mit%20Italien%20betreffend%20die%20gegenseitige%20Anerkennung%20gewisser%20Maurermeisterdiplome%20%281926%29.md) | Notenaustausch vom 27./31. Mai 1926 zwischen der Schweiz und Italien betreffend die gegenseitige Anerkennung gewisser Maurermeisterdiplome |  | 1926-05-31 | 1926-05-31 ([AS 43 117](https://fedlex.data.admin.ch/eli/oc/43/117_125_121)) |
 | [0.142.114.547](0.142.114.547%20Abrede%20mit%20Italien%20betreffend%20die%20Aus%C3%BCbung%20des%20Ingenieur-%20und%20Architektenberufes%20%281934%29.md) | Abrede vom 5. Mai 1934 zwischen der Schweiz und Italien betreffend die Ausübung des Ingenieur- und Architektenberufes |  | 1938-01-11 | 1938-01-11 ([AS 54 31](https://fedlex.data.admin.ch/eli/oc/54/31_31_23)) |
 | [0.142.114.548](0.142.114.548%20Abkommen%20mit%20Italien%20%C3%BCber%20die%20Auswanderung%20italienischer%20Arbeitskr%C3%A4fte%20nach%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 10. August 1964 zwischen der Schweiz und Italien über die Auswanderung italienischer Arbeitskräfte nach der Schweiz (mit Schlussprotokoll) |  | 1965-04-22 | 1965-04-22 ([AS 1965 397](https://fedlex.data.admin.ch/eli/oc/1965/397_405_399)) |
