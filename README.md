@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 10 | 1632 | 10 |
+| 11 | 1632 | 11 |
 
 ## Lizenz und Haftung
 
@@ -106,4 +106,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a> Aargau (1)<br>📂 <a href="Kantone/Glarus/">Glarus</a> Glarus (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a> Nidwalden (2)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a> Solothurn (4)<br>📂 <a href="Kantone/Wallis/">Wallis</a> Wallis (1)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a> Aargau (1)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a> Freiburg (1)<br>📂 <a href="Kantone/Glarus/">Glarus</a> Glarus (2)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a> Nidwalden (2)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a> Solothurn (4)<br>📂 <a href="Kantone/Wallis/">Wallis</a> Wallis (1)</details> |
