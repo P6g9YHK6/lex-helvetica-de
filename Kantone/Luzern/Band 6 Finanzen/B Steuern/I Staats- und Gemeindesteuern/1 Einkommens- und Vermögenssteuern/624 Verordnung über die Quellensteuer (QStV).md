@@ -1,0 +1,192 @@
+---
+canton: "LU"
+nr: "624"
+title: "Verordnung über die Quellensteuer"
+short: "QStV"
+link: "https://srl.lu.ch/app/de/texts_of_law/624"
+version_date: "2001-01-01"
+type: "Verordnung"
+adopted: "2020-06-30"
+in_force_since: "2001-01-01"
+source_format: "pdf"
+---
+
+Verordnung über die Quellensteuer
+
+\* vom 8. November 1 <sup>994</sup>
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf die §§ 103 Absatz 1, 108 Absatz 3, 114 Absatz 4, 121 Absatz 1, 122 Absatz 2, 123 und 137 Absatz 2 des Steuergesetzes (StG) vom
+
+<sup>1</sup> , <sup>2</sup> , 22. November 1999
+
+auf Antrag des Finanzdepartementes,
+
+beschliesst:
+
+I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton Luzern
+
+# § 1<sup>3</sup> Tarifarten <a id="art-1"></a>
+
+<sup>1</sup> Der Steuerabzug wird vorgenommen für
+
+a.    alleinstehende Steuerpflichtige (Tarif A),
+
+b.   verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende und ihnen nach § 57 Absatz 2 StG gleichgestellte Steuerpflichtige (Tarif B),
+
+c.    verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind (Tarif C),
+
+d.   Steuerpflichtige mit Nebenerwerbseinkünften gemäss § 103 Absatz 2 StG (Tarif D).
+
+<sup>2</sup> Die Steuerabzüge gemäss Absatz 1a –c werden je nach den Verhältnissen entweder mit der Kirchensteuer oder ohne die Kirchensteuer vorgenommen.
+
+<sup>3</sup> Für die Steuerabzüge gemäss Absatz 1 sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung massgebend.
+
+## § 2<sup>4</sup> Tarifberechnung <a id="art-2"></a>
+
+<sup>1</sup> Tarife gemäss § 1 Absatz 1a –c werden unter Berücksichtigung der Abzüge nach den §§ 33 Absatz 1a und c, 40 Absatz 1d, f und g sowie 42 Absatz 1a StG berechnet.
+
+<sup>2</sup> Beim Tarif gemäss § 1 Absatz 1b wird zusätzlich § 57 Absatz 2 StG berücksichtigt.
+
+<sup>3</sup> Beim Tarif gemäss § 1 Absatz 1c werden zusätzlich die Abzüge nach den §§ 40 Absatz 2 und 57 Absatz 2 StG berücksichtigt.
+
+## § 3 Ersatzeinkünfte <a id="art-3"></a>
+
+Als Ersatzeinkünfte im Sinn von § 102 Absatz 2b StG gelten insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung sowie beruflicher Vorsorge<sup>5</sup>.
+
+<sup>2</sup> Taggelder und übrige Ersatzeinkünfte, die der Arbeitgeber ausbezahlt, werden zusammen mit allfälligen Arbeitseinkünften nach dem entsprechenden Tarif gemäss § 1 Absatz 1 besteuert.
+
+<sup>3</sup> Kapitalleistungen werden gemäss § 58 StG besteuert<sup>5</sup>.
+
+## § 4<sup>6</sup> Nebenerwerb <a id="art-4"></a>
+
+Als Nebenerwerb im Sinn von § 103 Absatz 2 StG gilt eine Tätigkeit, bei der die wöchentliche Arbeitszeit weniger als 15 Stunden und das monatliche Bruttoeinkommen weniger als 2000 Franken beträgt.
+
+## § 5 Nachträgliche ordentliche Veranlagung <a id="art-5"></a>
+
+<sup>1</sup> Betragen die an der Quelle besteuerten Bruttoeinkünfte einer steuerpflichtigen Person mehr als 120000 Franken im Kalenderjahr, wird eine nachträgliche ordentliche Veranlagung für das gesamte Einkommen und Vermögen gemäss § 122 Absatz 2 StG durchgeführt<sup>7</sup>.
+
+<sup>2</sup> Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
+
+<sup>3</sup> Auf die Erhebung der Quellensteuer nach Absatz 1 kann verzichtet werden, wenn der Schuldner der steuerbaren Leistung oder die quellensteuerpflichtige Person hinreichend Sicherheit leistet<sup>8</sup>.
+
+## § 6 Wechsel von der Quellenbesteuerung zur ordentlichen Veranlagung <a id="art-6"></a>
+
+Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung oder heiratet sie eine Person mit Schweizer Bürgerrecht oder Niederlassungsbewilligung, unterliegt sie ab Beginn des folgenden Monats der ordentlichen Veranlagung.
+
+## § 7<sup>9</sup> Wechsel von der ordentlichen Veranlagung zur Quellenbesteuerung <a id="art-7"></a>
+
+Bei tatsächlicher oder rechtlicher Trennung oder Scheidung von einem Ehegatten, der das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt, unterliegen Personen, welche die Niederlassungsbewilligung nicht besitzen, ab Beginn des folgenden Monats wieder dem Steuerabzug an der Quelle.
+
+## § 8 Vergütungen aus dem Ausland <a id="art-8"></a>
+
+Erhält eine steuerpflichtige Person Vergütungen von einem Leistungsschuldner im Ausland und werden diese nicht von einer Betriebsstätte oder festen Einrichtung in der Schweiz getragen, wird sie dafür im ordentlichen Verfahren veranlagt.
+
+II. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+
+## § 9 Künstler, Sportler und Referenten <a id="art-9"></a>
+
+<sup>1</sup> Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von 20 Prozent der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
+
+Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte insgesamt weniger als 300 Franken betragen.
+
+## § 10 Organe juristischer Personen <a id="art-10"></a>
+
+Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen.
+
+## § 11 Hypothekargläubiger <a id="art-11"></a>
+
+Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 300 Franken betragen.
+
+## § 12 Periodische Vorsorgeleistungen <a id="art-12"></a>
+
+<sup>1</sup> Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen Vorsorgeleistungen gemäss § 111 Absatz 1 StG, die nicht in Form von Kapitalzahlungen ausgerichtet werden, der Quellensteuer.<sup>10</sup>
+
+<sup>2</sup> Die Steuer wird nicht erhoben, wenn die steuerbaren Einkünfte im Kalenderjahr weniger als 1000 Franken betragen.
+
+<sup>3</sup> Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, hat sich der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der steuerpflichtigen Person schriftlich bestätigen zu lassen und diesen periodisch zu überprüfen.
+
+## § 13 Kapitalleistungen aus Vorsorge <a id="art-13"></a>
+
+<sup>1</sup> Kapitalleistungen aus Vorsorge gemäss § 111 Absatz 1 StG unterliegen ungeachtet der staatsvertraglichen Regelung der Quellensteuer.<sup>11</sup>
+
+<sup>2</sup> Die Steuer wird nicht erhoben, wenn die Kapitalleistung weniger als 5000 Franken beträgt.
+
+<sup>3</sup> Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die steuerpflichtige Person
+
+a.    innerhalb von drei Jahren seit deren Fälligkeit bei der Veranlagungsbehörde einen entsprechenden Antrag stellt und
+
+b.   dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
+
+III. Gemeinsame Bestimmungen
+
+## § 14 Meldepflichten <a id="art-14"></a>
+
+<sup>1</sup> Verheiratete, in rechtlich und tatsächlich ungetrennter Ehe lebende Ehegatten, die beide hauptberuflich in der Schweiz erwerbstätig sind, sind verpflichtet, ihren Arbeitgebern Kenntnis von der Erwerbstätigkeit ihres Ehegatten zu geben.
+
+<sup>2</sup> Das Amt für Migration hat der Steuerverwaltung neu zugezogene erwerbstätige ausländische Personen zu melden.<sup>12</sup>
+
+Die Gemeindekanzleien haben der Steuerverwaltung An- und Abmeldung sowie Zivilstandsänderungen erwerbstätiger ausländischer Personen ohne Niederlassungsbewilligung zu melden.<sup>12</sup>
+
+## § 15 Veranlagungsbehörde <a id="art-15"></a>
+
+Die Durchführung der Quellenbesteuerung obliegt unter Vorbehalt von Absatz 2 der kantonalen Steuerverwaltung in Zusammenarbeit mit dem Schuldner der steuerbaren Leistung.
+
+<sup>2</sup> Die Veranlagung der Quellensteuer gemäss § 110 StG obliegt der ordentlichen Veranlagungsbehörde.<sup>13</sup>
+
+<sup>3</sup> Die Veranlagung gemäss § 122 Absatz 1 StG wird von der kantonalen Steuerverwaltung vorgenommen.<sup>13</sup>
+
+## § 16 Steuerbezug <a id="art-16"></a>
+
+<sup>1</sup> Die kantonale Steuerverwaltung bezieht die von ihr gemäss § 15 Absätze 1 und 3 veranlagten Steuern.
+
+<sup>2</sup> Die Bezugsbehörde gemäss § 189 StG bezieht die Quellensteuer gemäss § 110 StG.<sup>14</sup>
+
+## § 17 Erlass <a id="art-17"></a>
+
+Die Steuerverwaltung kann Schuldnern der steuerbaren Leistung, die den Steuerabzug gutgläubig nicht oder nicht richtig vorgenommen haben, die Nachzahlung der Steuer ganz oder teilweise erlassen, wenn deren Überwälzung auf die Steuerpflichtigen nicht mehr möglich ist.
+
+## § 18<sup>15</sup> Rückerstattung der Kirchensteuer <a id="art-18"></a>
+
+<sup>1</sup> Gehört die steuerpflichtige Person keiner staatlich anerkannten Kirchgemeinde an und erfolgte der Steuerabzug versehentlich mit der Kirchensteuer, erstattet die kantonale Steuerverwaltung auf Gesuch hin die im Steuerabzug enthaltene Kirchensteuer zurück. § 118 Absatz 1 StG gilt sinngemäss.
+
+<sup>2</sup> Die Rückerstattung bei Familien, deren Mitglieder verschiedenen Konfessionen angehören, richtet sich nach § 240 Absatz 2 StG.
+
+<sup>3</sup> Die Rückerstattung bei Austritten aus der Religionsgemeinschaft richtet sich nach § 240 Absatz 3 StG.
+
+## § 19 Bezugsprovision <a id="art-19"></a>
+
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 4 Prozent des abgelieferten Steuerbetrags.
+
+<sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung von der kantonalen Steuerverwaltung eine Schätzung vorgenommen werden, entfällt die Bezugsprovision. Erhebt ein ausserkantonaler Schuldner der steuerbaren Leistung die Steuer gemäss dieser Verordnung und überweist er die Steuer direkt der kantonalen Steuerverwaltung, kann er eine Bezugsprovision gemäss dem Ansatz des betreffenden Kantons geltend machen.
+
+<sup>2</sup> Verletzt er seine Verfahrenspflichten, kann die kantonale Steuerverwaltung die Bezugsprovision herabsetzen.
+
+## § 22<sup>18</sup> Abrechnung <a id="art-22"></a>
+
+<sup>1</sup> Die kantonale Steuerverwaltung erstellt auf das Ende jedes Kalenderjahres eine Abrechnung über die Quellensteuererträge und setzt die Höhe des Anteils jedes anspruchsberechtigten Gemeinwesens gemäss den folgenden Richtlinien fest:
+
+1\.   Für die Ausscheidung der Gemeindesteueranteile ist die jeweilige Wohnsitzdauer des Arbeitnehmers massgebend.
+
+2\.   Vom Rohertrag werden vorab die Verwaltungskosten in Abzug gebracht.
+
+3\.   Vom Reinertrag wird vorerst der auf die volle Personalsteuer entfallende Betrag ausgesondert und nach den Vorschriften der §§ 23 0ff. StG verteilt.
+
+4\.   Der Fehlbetrag derjenigen Gemeinden, deren Gesamtsteuerfuss für Staatssteuer, Einwohner-, Bürger- und Kirchgemeindesteuer über dem für die Tarife berechneten Durchschnitt liegt, wird aus dem Überschuss derjenigen Gemeinden gedeckt, deren Gesamtsteuerfuss unter der mittleren Belastung durch die Staatssteuer sowie die Einwohner-, Bürger- und Kirchgemeindesteuer liegt. Die Deckung des Fehlbetrags erfolgt im gleichen Verhältnis, wie die Gemeinden am Überschuss beteiligt sind.
+
+5\.   Im Übrigen werden die Anteile der einzelnen Gemeinwesen untereinander im Verhältnis der beschlossenen Steuereinheiten festgelegt.
+
+<sup>2</sup> Die kantonale Steuerverwaltung leistet quartalsweise provisorische Akontozahlungen an die anspruchsberechtigten Gemeinwesen.
+
+IV. Schlussbestimmungen
+
+## § 23 Aufhebung eines Erlasses <a id="art-23"></a>
+
+Die Verordnung über das an der Quelle besteuerte Erwerbseinkommen ausländischer Aufenthalter (Quellensteuerverordnung) vom 29. wird aufgehoben.
+
+<sup>20</sup> Anhang zur Quellensteuerverordnung
+
+<sup>16</sup> Absatz 3 § 2017 Ausserkantonale Steuerpflicht Die kantonale Steuerverwaltung kann dem Schuldner oder der Schuldnerin der steuerbaren Leistung im Einvernehmen mit dem gemäss § 116 StG berechtigten Kanton gestatten, für nicht im Kanton Luzern steuerpflichtige Personen die Steuer nach den Bestimmungen des berechtigten Kantons zu erheben und sie diesem direkt zu überweisen. § 21 Ausserkantonale Steuerschuldner
+
+<sup>19</sup> Dezember 1956 § 24 Inkrafttreten Die Verordnung tritt am 1. Januar 1995 in Kraft. Sie ist zu veröffentlichen. Luzern, 8. November 1994 Im Namen des Regierungsrates Der Schultheiss: Egli Der Staatsschreiber: Baumeler
