@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 74](https://img.shields.io/badge/Erlasse-74-A3261F)
 
 ## Erlasse
 
@@ -56,6 +56,7 @@
 | [0.946.294.542](0.946.294.542%20Handelsabkommen%20mit%20Italien%20%28mit%20Zeichnungsprotokoll%29.md) | Handelsabkommen vom 21. Oktober 1950 zwischen der Schweiz und Italien (mit Zeichnungsprotokoll) |  | 1950-11-01 | 1950-11-01 ([AS 1950 1169](https://fedlex.data.admin.ch/eli/oc/1950/1169_1201_1175)) |
 | [0.946.294.542.1](0.946.294.542.1%20Briefwechsel%20mit%20Italien%20betreffend%20die%20Erh%C3%B6hung%20des%20vertraglichen%20Kontingents%20f%C3%BCr%20Veltliner%E2%80%A6%20%281969%29.md) | Briefwechsel vom 18. Juli 1969 zwischen der Schweiz und Italien betreffend die Erhöhung des vertraglichen Kontingents für Veltliner Weine |  | 1968-11-01 | 1968-11-01 ([AS 1970 475](https://fedlex.data.admin.ch/eli/oc/1970/475_475_475)) |
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
+| [0.946.294.671](0.946.294.671%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%20und%20die%20wirtschaftliche%20Zusammenarbeit%20mit%20dem%20Haschemitischen%E2%80%A6%20%281976%29.md) | Abkommen vom 11. November 1976 über den Handelsverkehr und die wirtschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und dem Haschemitischen Königreich Jordanien |  | 1977-04-28 | 1977-04-28 ([AS 1977 804](https://fedlex.data.admin.ch/eli/oc/1977/804_804_804)) |
 | [0.946.295.231](0.946.295.231%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 17. März 1964 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Madagassischen Republik (mit Briefwechsel) |  | 1966-03-31 | 1966-03-31 ([AS 1966 1405](https://fedlex.data.admin.ch/eli/oc/1966/1405_1455_1443)) |
 | [0.946.295.491](0.946.295.491%20Protokoll%20mit%20Marokko%20betreffend%20die%20Gew%C3%A4hrung%20der%20Meistbeg%C3%BCnstigung%20%281957%29.md) | Protokoll vom 29. August 1957 zwischen der Schweiz und Marokko betreffend die Gewährung der Meistbegünstigung |  | 1957-08-29 | 1957-08-29 ([AS 1958 265](https://fedlex.data.admin.ch/eli/oc/1958/265_271_277)) |
 | [0.946.295.631](0.946.295.631%20Handelsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%281950%29.md) | Handelsabkommen vom 2. September 1950 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko |  | 1950-09-02 | 1950-09-02 ([AS 1950 883](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
