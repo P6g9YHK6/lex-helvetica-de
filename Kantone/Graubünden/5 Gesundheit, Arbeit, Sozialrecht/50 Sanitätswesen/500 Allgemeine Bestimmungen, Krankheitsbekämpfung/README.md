@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [500.330](500.330%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentlichen%20B%C3%A4der%20und%20Whirlpools.md) | Verordnung über die öffentlichen Bäder und Whirlpools |  | 1998-12-01 | 1998-12-01 |
 | [500.400](500.400%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Schutzimpfungen%20gegen%20%C3%BCbertragbare%20Krankheiten%20%28Impfgesetz%29.md) | Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten | Impfgesetz | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Erh%C3%B6hung%20des%20Beitrages%20des%20Kantons%20Graub%C3%BCnden%20an%20die%20Stiftung%20Schweizerisches%20Forschungsinstitut%E2%80%A6.md) | Erhöhung des Beitrages des Kantons Graubünden an die Stiftung Schweizerisches Forschungsinstitut für Hochgebirgsklima und Medizin in Davos |  | 1988-03-14 | 1988-03-14 |
+| [500.800](500.800%20Gesetz%20%C3%BCber%20die%20Suchthilfe%20im%20Kanton%20Graub%C3%BCnden%20%28Suchthilfegesetz%29.md) | Gesetz über die Suchthilfe im Kanton Graubünden | Suchthilfegesetz | 2003-11-15 | 2003-11-15 |
 | [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 1997-07-01 |
 | [500.900](500.900%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Kantonalen%20Psychiatrischen%20Dienste%E2%80%A6%20%28Psychiatrie-Organisationsgesetz%29.md) | Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden | Psychiatrie-Organisationsgesetz | 2002-01-01 | 2002-01-01 |
