@@ -1,0 +1,11 @@
+# 📂 GL IV B/11: Schulgesundheitspflege
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [IV B/11/1](IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Gesundheitspflege%E2%80%A6%20%28Schulgesundheits-%20und%20-zahnpflegeverordnung%3B%20SGZV%29.md) | Verordnung über die Gesundheitspflege und die Zahnpflege während der obligatorischen Schulzeit | Schulgesundheits- und -zahnpflegeverordnung; SGZV | 1988-01-01 | 1988-01-01 |
