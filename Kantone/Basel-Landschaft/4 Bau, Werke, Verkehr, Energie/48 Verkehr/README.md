@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [480.1](480.1%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [481.11](481.11%20Verordnung%20%C3%BCber%20die%20Fahrradkennzeichen%20%28Vignetten%29.md) | Verordnung über die Fahrradkennzeichen (Vignetten) |  | 1990-01-01 | 1990-01-01 |
 | [481.14](481.14%20Regierungsratsbeschluss%20betreffend%20den%20Transport%20von%20Raupenfahrzeugen.md) | Regierungsratsbeschluss betreffend den Transport von Raupenfahrzeugen |  | 1963-12-04 | 1963-12-04 |
 | [481.15](481.15%20Regierungsratsverordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Regierungsratsverordnung über Ordnungsbussen im Strassenverkehr |  | 1980-10-01 | 1980-10-01 |
