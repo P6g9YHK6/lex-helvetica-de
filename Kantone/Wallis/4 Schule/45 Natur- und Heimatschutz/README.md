@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -39,5 +39,6 @@
 | [451.335](451.335%20Entscheid%20betreffend%20den%20Schutz%20der%20vier%20Auengebiete%20von%20nationaler%20Bedeutung%E2%80%A6.md) | Entscheid betreffend den Schutz der vier Auengebiete von nationaler Bedeutung und der Gletschervorfelder des Jegi- und des Langgletschers im Lötschental |  | 1998-06-05 | 1998-06-05 |
 | [451.336](451.336%20Entscheid%20betreffend%20den%20Schutz%20der%20Moore%20La%20Gouille%20Verte%2C%20Gemeinde%20Martinach-Combe.md) | Entscheid betreffend den Schutz der Moore "La Gouille Verte", Gemeinde Martinach-Combe |  | 1998-06-19 | 1998-06-19 |
 | [451.337](451.337%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Gletschboden%20sowie%20des%20Gletschervorfeldes%E2%80%A6.md) | Entscheid betreffend den Schutz des Auengebietes Gletschboden sowie des Gletschervorfeldes des Rhonegletschers in Oberwald |  | 1999-03-26 | 1999-03-26 |
+| [451.339](451.339%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20Zwisched%20B%C3%A4ch%20in%20Obergesteln.md) | Entscheid betreffend den Schutz des Flachmoors "Zwisched Bäch" in Obergesteln |  | 1999-12-17 | 1999-12-17 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
