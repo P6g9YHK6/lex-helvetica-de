@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [22](22%20Zivilprozess/) | Zivilprozess | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="22%20Zivilprozess/221.1%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md">221.1</a> Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten</details> |
 | [23](23%20Vollstreckung%2C%20Rechtshilfe/) | Vollstreckung, Rechtshilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Vollstreckung%2C%20Rechtshilfe/231.21%20Regierungsratsbeschluss%20zum%20Schweizerischen-Deutschen%20Abkommen%20%C3%BCber%20die%20gegenseitige%20Anerkennung%E2%80%A6.md">231.21</a> Regierungsratsbeschluss zum Schweizerischen-Deutschen Abkommen vom 2. November 1929 über die gegenseitige Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen</details> |
+| [26](26%20Vollzug%2C%20Rechtshilfe/) | Vollzug, Rechtshilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="26%20Vollzug%2C%20Rechtshilfe/261.51%20Reglement%20%C3%BCber%20den%20Einzug%20gerichtlich%20erkannter%20Bussen%20und%20Prozesskosten%20in%20Strafsachen%20%281934%29.md">261.51</a> Reglement über den Einzug gerichtlich erkannter Bussen und Prozesskosten in Strafsachen</details> |
