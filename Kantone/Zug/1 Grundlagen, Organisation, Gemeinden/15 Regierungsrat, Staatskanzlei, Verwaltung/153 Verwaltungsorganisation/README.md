@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 1999-03-16 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
+| [153.712](153.712%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Aufsichts-%20und%20Entscheidungsbefugnisse%20der%20Direktion%E2%80%A6%20%28DelV%20ZiB%C3%BC%29.md) | Verfügung über die Delegation der Aufsichts- und Entscheidungsbefugnisse der Direktion des Innern im Bereich des Zivilstandswesens (inkl. Namensänderungen) und des Bürgerrechtswesens an das Direktionssekretariat sowie Unterstellung des Zivilstands- und Bürgerrechtsdienstes | DelV ZiBü | 2000-03-20 | 2000-03-20 ([ZG 2016/016](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/2438/pdf_file)) |
