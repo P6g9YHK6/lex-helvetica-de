@@ -1,0 +1,11 @@
+# 📂 AI 500: Sicherheit
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [561](561%20%C3%9Cbereinkommen%20zwischen%20den%20Kantonen%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20bez%C3%BCglich%E2%80%A6.md) | Übereinkommen zwischen den Kantonen Appenzell A. Rh. und Appenzell I. Rh. bezüglich des Scheibenstandes der Gemeinde Bühler |  | 1934-09-15 | 1934-09-15 |
