@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (1)</details> |
 | [7](7%20Bauwesen/) | Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen/72%20Werke/">72</a> Werke (1)<br>📂 <a href="7%20Bauwesen/73%20Energie/">73</a> Energie (1)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/95%20Staatliche%20Unternehmungen/">95</a> Staatliche Unternehmungen. Bankwesen (1)</details> |

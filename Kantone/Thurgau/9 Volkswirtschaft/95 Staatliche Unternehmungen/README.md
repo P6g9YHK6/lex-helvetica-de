@@ -1,0 +1,11 @@
+# 📂 TG 95: Staatliche Unternehmungen. Bankwesen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [954](954%20Elektrizit%C3%A4tsversorgung/) | Elektrizitätsversorgung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="954%20Elektrizit%C3%A4tsversorgung/954.4%20Vertrag%20zwischen%20den%20Kantonen%20Aargau%2C%20Glarus%2C%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Thurgau%2C%20Schaffhausen%2C%20Schwyz%E2%80%A6.md">954.4</a> Vertrag zwischen den Kantonen Aargau, Glarus, Zürich, St. Gallen, Thurgau, Schaffhausen, Schwyz, Appenzell A. Rh. und Zug betreffend Gründung der Gesellschaft der Nordostschweizerischen Kraftwerke A.G.</details> |
