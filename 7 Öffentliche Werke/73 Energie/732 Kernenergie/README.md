@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [732.013](732.013%20Verordnung%20%C3%BCber%20den%20Stilllegungsfonds%20f%C3%BCr%20Kernanlagen%20%28Stilllegungsfondsverordnung%2C%20StiFV%29.md) | Verordnung vom 5. Dezember 1983 über den Stilllegungsfonds für Kernanlagen (Stilllegungsfondsverordnung, StiFV) | StiFV | 1984-01-01 | 2001-01-01 ([AS 2001 78](https://fedlex.data.admin.ch/eli/oc/2001/14)) |
 | [732.014](732.014%20Verordnung%20%C3%BCber%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke%20%28Entsorgungsfondsverordnung%2C%20EntsFV%29.md) | Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV) | EntsFV | 2000-04-01 | 2001-01-01 ([AS 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29.md) | Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG) | KHG | 1984-01-01 | 2001-01-01 ([AS 2000 2355](https://fedlex.data.admin.ch/eli/oc/2000/374)) |
 | [732.441](732.441%20Kernenergiehaftpflichtverordnung%20%28KHV%29.md) | Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV) | KHV | 1984-01-01 | 2000-04-01 ([AS 2000 1033](https://fedlex.data.admin.ch/eli/oc/2000/160)) |
