@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [0.274.186.181](0.274.186.181%20Notenwechsel%20mit%20Uganda%20betreffend%20die%20Weitergeltung%20des%20schweizerisch-britischen%20Abkommens%E2%80%A6%20%281965%29.md) | Notenwechsel vom 24. März/26. Mai 1965 zwischen der Schweiz und Uganda betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Uganda |  | 1965-01-01 | 1965-01-01 ([AS 1965 716](https://fedlex.data.admin.ch/eli/oc/1965/716_720_718)) |
 | [0.274.186.231](0.274.186.231%20Briefwechsel%20mit%20Pakistan%20%C3%BCber%20die%20Rechtshilfe%20in%20Zivilsachen%20%281960%29.md) | Briefwechsel vom 12. Mai/7. Juli 1960 zwischen der Schweiz und Pakistan über die Rechtshilfe in Zivilsachen |  | 1959-09-01 | 1959-09-01 ([AS 1982 1548](https://fedlex.data.admin.ch/eli/oc/1982/1548_1548_1548)) |
 | [0.274.186.491](0.274.186.491%20Notenaustausch%20mit%20Polen%20%C3%BCber%20die%20Anwendung%20der%20Haager%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281928%29.md) | Notenaustausch vom 15. März/18. August 1928 zwischen der Schweiz und Polen über die Anwendung der Haager Übereinkunft betreffend Zivilprozessrecht |  | 1928-08-18 | 1928-08-18 ([AS 44 726](https://fedlex.data.admin.ch/eli/oc/44/726_780_764)) |
+| [0.274.187.231](0.274.187.231%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20dem%20K%C3%B6nigreich%20Swasiland%E2%80%A6%20%281971%29.md) | Notenaustausch vom 20. Juli/24. September 1971 betreffend die Anwendung zwischen der Schweiz und dem Königreich Swasiland des schweizerisch-britischen Abkommen vom 3. Dezember 1937 über Zivilprozessrecht |  | 1968-09-06 | 1968-09-06 ([AS 1971 1595](https://fedlex.data.admin.ch/eli/oc/1971/1595_1595_1595)) |
 | [0.274.187.321](0.274.187.321%20Notenwechsel-30.%20Januar%201964%20mit%20Tanganyika%20betreffend%20die%20Weitergeltung%E2%80%A6%20%281964%29.md) | Notenwechsel vom 2. Dezember 1963/30. Januar 1964 zwischen der Schweiz und Tanganyika betreffend die Weitergeltung des schweizerisch-britischen Abkommens vom 3. Dezember 1937 über Zivilprozessrecht im Verhältnis zwischen der Schweiz und Tanganyika |  | 1964-01-30 | 1964-01-30 ([AS 1964 283](https://fedlex.data.admin.ch/eli/oc/1964/283_276_275)) |
 | [0.274.187.631](0.274.187.631%20Vertrag%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20den%20Rechtsverkehr%20in%20Zivil-%20und%20Handelssachen%20%281933%29.md) | Vertrag vom 1. Juni 1933 zwischen der Schweiz und der Türkei über den Rechtsverkehr in Zivil- und Handelssachen |  | 1935-06-08 | 1935-06-08 ([AS 51 305](https://fedlex.data.admin.ch/eli/oc/51/305_315_470)) |
 | [0.274.187.721](0.274.187.721%20Erkl%C3%A4rung%20mit%20Estland%20%C3%BCber%20die%20gegenseitige%20Anwendung%20der%20Haager%20%C3%9Cbereinkunft%20betreffend%E2%80%A6%20%281926%29.md) | Erklärung vom 29. Oktober 1926 zwischen der Schweiz und Estland über die gegenseitige Anwendung der Haager Übereinkunft betreffend Zivilprozessrecht |  | 1927-05-24 | 1927-05-24 ([AS 43 110](https://fedlex.data.admin.ch/eli/oc/43/110_118_114)) |
