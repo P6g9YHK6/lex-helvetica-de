@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [340.200](340.200%20Reglement%20%C3%BCber%20die%20Strafanstalten%20des%20Kantons%20Wallis.md) | Reglement über die Strafanstalten des Kantons Wallis |  | 1993-12-10 | 1993-12-10 |
+| [340.201](340.201%20Reglement%20%C3%BCber%20den%20stufenweisen%20Strafvollzug%20sowie%20den%20Massnahmenvollzug%E2%80%A6%20%28Nr.%20R-2-1%29.md) | Reglement über den stufenweisen Strafvollzug sowie den Massnahmenvollzug an Gewohnheitsverbrechern (Nr. R-2/1) |  | 2003-10-27 | 2003-10-27 |
 | [340.202](340.202%20Reglement%20%C3%BCber%20den%20stufenweisen%20Vollzug%2C%20anwendbar%20auf%20in%20eine%20Arbeitserziehungsanstalt%20eingewiesene%E2%80%A6.md) | Reglement über den stufenweisen Vollzug, anwendbar auf in eine Arbeitserziehungsanstalt eingewiesene junge Erwachsene |  | 1989-09-01 | 1989-09-01 |
+| [340.205](340.205%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20Ausgangbewilligungen%20f%C3%BCr%20Erstmalige%20und%20R%C3%BCckf%C3%A4llige%E2%80%A6%20%28Nr.%20R-5-1%29.md) | Reglement über die Gewährung von Ausgangbewilligungen für Erstmalige und Rückfällige, erwachsene Verurteilte (Nr. R-5/1) |  | 2003-10-27 | 2003-10-27 |
 | [340.210](340.210%20Reglement%20%C3%BCber%20die%20Organisation%20und%20T%C3%A4tigkeit%20der%20Kommission%20f%C3%BCr%20bedingte%20Entlassung.md) | Reglement über die Organisation und Tätigkeit der Kommission für bedingte Entlassung |  | 1997-03-26 | 1997-03-26 |
 | [340.211](340.211%20Reglement%20zur%20Beurteilung%20der%20Gemeingef%C3%A4hrlichkeit%20von%20Straft%C3%A4tern.md) | Reglement zur Beurteilung der Gemeingefährlichkeit von Straftätern |  | 1997-04-09 | 1997-04-09 |
 | [340.212](340.212%20Reglement%20%C3%BCber%20die%20Schutzaufsicht.md) | Reglement über die Schutzaufsicht |  | 1993-01-01 | 1993-01-01 |
