@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
+![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
 
 ## Bereiche
 
@@ -43,6 +43,7 @@
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Notenaustausch%20%C3%BCber%20den%20Verzicht%20auf%20die%20Exterritorialit%C3%A4t%20in%20China%20%281946%29.md) | Notenaustausch vom 13. März 1946 über den Verzicht auf die Exterritorialität in China |  | 1946-03-13 | 1946-03-13 ([AS 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.112.911](0.142.112.911%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kroatien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Abkommen vom 13. Mai 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kroatien über die gegenseitige Aufhebung der Visumpflicht |  | 1997-06-12 | 1997-06-12 ([AS 1997 2448](https://fedlex.data.admin.ch/eli/oc/1997/2448_2448_2448)) |
 | [0.142.112.912](0.142.112.912%20Notenaustausch%20mit%20Kroatien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281993%29.md) | Notenaustausch vom 8./9. Februar 1993 zwischen der Schweiz und Kroatien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1993-03-11 | 1993-03-11 ([AS 1993 1720](https://fedlex.data.admin.ch/eli/oc/1993/1720_1720_1720)) |
 | [0.142.113.141](0.142.113.141%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrag%20mit%20D%C3%A4nemark%20%28mit%20Zusatzart.%29.md) | Freundschafts-, Handels- und Niederlassungsvertrag vom 10. Februar 1875 zwischen der Schweiz und Dänemark (mit Zusatzart.) |  | 1875-07-10 | 1991-08-28 ([AS 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.142.113.141.1](0.142.113.141.1%20Briefwechsel%20mit%20D%C3%A4nemark%20%C3%BCber%20die%20fremdenpolizeiliche%20Behandlung%20der%20beiderseitigen%E2%80%A6%20%281962%29.md) | Briefwechsel vom 6. September 1962 zwischen der Schweiz und Dänemark über die fremdenpolizeiliche Behandlung der beiderseitigen Staatsangehörigen |  | 1962-09-06 | 1962-09-06 ([AS 1983 1083](https://fedlex.data.admin.ch/eli/oc/1983/1083_1083_1083)) |
