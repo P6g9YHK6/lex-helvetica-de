@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [173.77](173.77%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Aufhebung%20der%20Kapellgenossenschaft%20Dietschwil%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Aufhebung der Kapellgenossenschaft Dietschwil in der katholischen Kirchgemeinde Kirchberg |  | 1975-06-30 | 1975-06-30 |
 | [173.78](173.78%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20%C3%84nderung%20der%20Kirchgemeindegrenzen%20Gams%20und%20Buchs%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Änderung der Kirchgemeindegrenzen Gams und Buchs hinsichtlich der Kapellgenossenschaft Grabs |  | 1977-09-01 | 1977-09-01 |
 | [173.79](173.79%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Aufhebung%20der%20Kapellgenossenschaft%20M%C3%BCselbach%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung der Aufhebung der Kapellgenossenschaft Müselbach in der Kirchgemeinde Kirchberg |  | 1980-06-23 | 1980-06-23 |
+| [173.80](173.80%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Aufhebung%20der%20Kapellgenossenschaft%20Grabs.md) | Regierungsratsbeschluss über die Genehmigung der Aufhebung der Kapellgenossenschaft Grabs |  | 1984-06-19 | 1984-06-19 |
