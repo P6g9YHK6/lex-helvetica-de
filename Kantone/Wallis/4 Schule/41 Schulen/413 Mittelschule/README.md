@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.10](413.10%20Gesetz%20betreffend%20die%20Festsetzung%20des%20Beitrages%20der%20Gemeinden%2C%20die%20Sitz%20von%20Kollegien%20und%20kantonalen%E2%80%A6.md) | Gesetz betreffend die Festsetzung des Beitrages der Gemeinden, die Sitz von Kollegien und kantonalen Bildungsanstalten sind |  | 1965-11-12 | 1965-11-12 |
+| [413.100](413.100%20Allgemeines%20Reglement%20%C3%BCber%20die%20Mittelschulen.md) | Allgemeines Reglement über die Mittelschulen |  | 2003-01-01 | 2003-01-01 |
 | [413.101](413.101%20Verordnung%20%C3%BCber%20die%20Direktionen%20der%20allgemeinen%20Mittelschulen.md) | Verordnung über die Direktionen der allgemeinen Mittelschulen |  | 1974-09-01 | 1974-09-01 |
 | [413.106](413.106%20Reglement%20der%20Handelsmittelschulen%20%28RHMS%29.md) | Reglement der Handelsmittelschulen | RHMS | 1991-08-01 | 1991-08-01 |
 | [413.108](413.108%20Reglement%20%C3%BCber%20die%20Fachmittelschulen.md) | Reglement über die Fachmittelschulen |  | 2002-01-30 | 2002-01-30 |
