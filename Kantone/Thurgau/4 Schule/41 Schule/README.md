@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [411](411%20Volksschule/) | Volksschule. Kindergarten | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Volksschule/411.4%20Sonderschule/">411.4</a> Sonderschule (1)<br>📂 <a href="411%20Volksschule/411.7%20Interkantonale%20Vereinbarungen/">411.7</a> Interkantonale Vereinbarungen (4)</details> |
 | [412](412%20Berufliches%20Bildungswesen/) | Berufliches Bildungswesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Berufliches%20Bildungswesen/412.2%20Berufsbildung/">412.2</a> Berufsbildung (1)<br>📂 <a href="412%20Berufliches%20Bildungswesen/412.6%20Interkantonale%20Vereinbarungen/">412.6</a> Interkantonale Vereinbarungen (4)</details> |
-| [413](413%20Mittelschulen/) | Mittelschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittelschulen/413.3%20Interkantonale%20Vereinbarungen/">413.3</a> Interkantonale Vereinbarungen (1)</details> |
+| [413](413%20Mittelschulen/) | Mittelschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittelschulen/413.2%20Kantonsschulen/">413.2</a> Kantonsschulen. Maturitätsschule für Erwachsene (1)<br>📂 <a href="413%20Mittelschulen/413.3%20Interkantonale%20Vereinbarungen/">413.3</a> Interkantonale Vereinbarungen (1)</details> |
 | [414](414%20Hochschulen/) | Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414%20Hochschulen/414.4%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md">414.4</a> Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau</details> |
