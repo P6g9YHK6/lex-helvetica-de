@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [761.611](761.611%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Strassenfahrzeuge%20%28BSFG%29.md) | Gesetz über die Besteuerung der Strassenfahrzeuge | BSFG | 1999-01-01 | 1999-01-01 |
 | [761.611.1](761.611.1%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Strassenfahrzeuge%20%28BSFV%29.md) | Verordnung über die Besteuerung der Strassenfahrzeuge | BSFV | 2005-01-01 | 2005-01-01 |
+| [761.612.1](761.612.1%20Verordnung%20%C3%BCber%20die%20Bewirtschaftung%20der%20Parkpl%C3%A4tze%20des%20Kantons%20%28BPV%29.md) | Verordnung über die Bewirtschaftung der Parkplätze des Kantons | BPV | 2005-01-01 | 2005-01-01 |
