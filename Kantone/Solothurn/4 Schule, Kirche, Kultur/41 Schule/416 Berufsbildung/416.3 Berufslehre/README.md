@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [416.323](416.323%20Verordnung%20%C3%BCber%20die%20Forstwartlehre%20%28Waldarbeiterlehre%29.md) | Verordnung über die Forstwartlehre | Waldarbeiterlehre | 1969-04-24 | 1969-04-24 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
+| [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
 | [416.353.215.1](416.353.215.1%20Kantonale%20Fachklassen%20f%C3%BCr%20Koch-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Koch-Lehrlinge in Solothurn |  | 1974-04-01 | 1974-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
