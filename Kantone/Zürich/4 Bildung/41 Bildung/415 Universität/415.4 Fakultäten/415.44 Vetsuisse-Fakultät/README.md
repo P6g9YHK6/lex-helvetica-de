@@ -2,15 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [415.441](415.441%20Organisationsreglement%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20VSF%29.md) | Organisationsreglement der Veterinärmedizinischen Fakultät der Universität Zürich | OrgR VSF | 1999-10-27 | 1999-10-27 |
+| [415.443](415.443%20Promotionsordnung%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Promotionsordnung der Veterinärmedizinischen Fakultät der Universität Zürich |  | 2003-01-01 | 2003-01-01 |
 | [415.444](415.444%20Reglement%20%C3%BCber%20die%20Fakult%C3%A4tspr%C3%BCfungen%20an%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%E2%80%A6.md) | Reglement über die Fakultätsprüfungen an der Veterinärmedizinischen Fakultät der Universität Zürich für Ausländer |  | 2001-10-01 | 2001-10-01 |
 | [415.447](415.447%20Verordnung%20%C3%BCber%20das%20Tierspital%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%E2%80%A6%20%28Tierspitalverordnung%29.md) | Verordnung über das Tierspital der Veterinärmedizinischen Fakultät der Universität Zürich | Tierspitalverordnung | 2002-01-01 | 2002-01-01 |
+| [415.448](415.448%20Habilitationsordnung%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Habilitationsordnung der Veterinärmedizinischen Fakultät der Universität Zürich |  | 2003-01-01 | 2003-01-01 |
 | [415.449.1](415.449.1%20Geb%C3%BChrenordnung%20der%20Institute%20der%20Veterin%C3%A4r-medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28GIVIP%20UZH%29.md) | Gebührenordnung der Institute der Veterinär-medizinischen Fakultät der Universität Zürich | GIVIP UZH | 1991-01-01 | 1991-01-01 |
 | [415.449.2](415.449.2%20Geb%C3%BChrenordnung%20des%20Instituts%20f%C3%BCr%20Parasitologie.md) | Gebührenordnung des Instituts für Parasitologie |  | 1997-07-01 | 1997-07-01 |
 | [415.449.3](415.449.3%20Geb%C3%BChrenordnung%20des%20Tierspitals%20der%20Universit%C3%A4t.md) | Gebührenordnung des Tierspitals der Universität |  | 1992-06-01 | 1992-06-01 |
