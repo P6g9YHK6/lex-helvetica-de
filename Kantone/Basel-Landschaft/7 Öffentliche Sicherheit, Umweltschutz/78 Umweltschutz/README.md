@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -29,5 +29,6 @@
 | [786.14](786.14%20Verordnung%20%C3%BCber%20die%20Versch%C3%A4rfung%20von%20Emissionsbegrenzungen%20f%C3%BCr%20station%C3%A4re%20Anlagen%20%28VVESA%29.md) | Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre Anlagen | VVESA | 1997-01-01 | 1997-01-01 |
 | [786.2](786.2%20Verordnung%20%C3%BCber%20die%20obligatorische%20Abgasverlustkontrolle%20von%20Feuerungsanlagen.md) | Verordnung über die obligatorische Abgasverlustkontrolle von Feuerungsanlagen |  | 1986-01-01 | 1986-01-01 |
 | [786.211](786.211%20Verordnung%20%C3%BCber%20die%20%C3%96l-%20und%20Gasfeuerungskontrolle%20der%20Gemeinden%20%28VFkG%29.md) | Verordnung über die Öl- und Gasfeuerungskontrolle der Gemeinden | VFkG | 1999-06-01 | 1999-06-01 |
+| [787.11](787.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Chemiewehr-St%C3%BCtzpunkts%20des%20Kantons%20Basel-Landschaft.md) | Verordnung über die Gebühren des Chemiewehr-Stützpunkts des Kantons Basel-Landschaft |  | 2004-10-01 | 2004-10-01 |
 | [788](788%20Gesetz%20%C3%BCber%20den%20Schutz%20der%20Bev%C3%B6lkerung%20vor%20Atomkraftwerken.md) | Gesetz über den Schutz der Bevölkerung vor Atomkraftwerken |  | 1980-05-01 | 1980-05-01 |
 | [788.1](788.1%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20beim%20Strahlenschutz.md) | Verordnung über die Zuständigkeit beim Strahlenschutz |  | 1979-02-08 | 1979-02-08 |
