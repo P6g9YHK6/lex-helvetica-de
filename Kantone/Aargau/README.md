@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/15%20Organisation%20des%20Kantons/">15</a> Organisation des Kantons (2)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/16%20Staatspersonal/">16</a> Staatspersonal (4)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (4)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht – Strafrecht – Rechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/">22</a> Zivilprozessrecht und verwandte Gebiete (1)<br>📂 <a href="2%20Zivilrecht/25%20Strafrecht/">25</a> Strafrecht – Strafrechtspflege – Opferhilfe (1)</details> |
-| [3](3%20Gesundheit/) | Gesundheit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheit/32%20%C3%96ffentliche%20Gesundheitspflege/">32</a> Öffentliche Gesundheitspflege – Krankheiten (1)<br>📂 <a href="3%20Gesundheit/39%20Tierseuchen/">39</a> Tierseuchen – Tierhaltung – Tierhandel (2)</details> |
+| [3](3%20Gesundheit/) | Gesundheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheit/31%20Medizinalpersonen/">31</a> Medizinalpersonen (1)<br>📂 <a href="3%20Gesundheit/32%20%C3%96ffentliche%20Gesundheitspflege/">32</a> Öffentliche Gesundheitspflege – Krankheiten (1)<br>📂 <a href="3%20Gesundheit/39%20Tierseuchen/">39</a> Tierseuchen – Tierhaltung – Tierhandel (2)</details> |
 | [4](4%20Erziehung/) | Erziehung – Wissenschaft – Kultur | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/40%20Allgemeines/">40</a> Allgemeines (1)<br>📂 <a href="4%20Erziehung/41%20Lehrkr%C3%A4fte/">41</a> Lehrkräfte (1)<br>📂 <a href="4%20Erziehung/42%20Schulen/">42</a> Schulen (2)<br>📂 <a href="4%20Erziehung/49%20Wissenschaft/">49</a> Wissenschaft – Bibliotheken – Kultur (1)</details> |
 | [5](5%20Gesamtverteidigung/) | Gesamtverteidigung – Polizei – Feuerwehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesamtverteidigung/58%20Feuerwehr/">58</a> Feuerwehr – Brandschutz (1)</details> |
 | [6](6%20Finanzen/) | Finanzen – Steuern – Staatliche Monopole | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/62%20Bundessteuern%20und%20-abgaben/">62</a> Bundessteuern und -abgaben (2)<br>📂 <a href="6%20Finanzen/63%20Internationale%20und%20Interkantonale%20Steuervereinbarungen/">63</a> Internationale und Interkantonale Steuervereinbarungen (10)<br>📂 <a href="6%20Finanzen/67%20Staatliche%20Monopole/">67</a> Staatliche Monopole (2)</details> |
