@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz | 2001-01-01 | 2001-01-01 |
-| [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2001-01-01 |
+| [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2004-01-01 |
 | [628](628%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1977-01-01 | 1977-01-01 |
 | [629](629%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1991-01-01 | 1991-01-01 |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
