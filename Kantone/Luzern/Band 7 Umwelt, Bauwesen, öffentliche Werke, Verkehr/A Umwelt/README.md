@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [306](306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md) | Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft |  | 1958-07-15 | 1958-07-15 |
+| [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
