@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [182.21](182.21%20Reglement%C3%BCber%20den%20Finanzausgleich%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%E2%80%A6%20%28Finanzausgleichsreglement%29.md) | Reglementüber den Finanzausgleich der römisch-katholischen Körperschaft des Kantons Zürich | Finanzausgleichsreglement | 1995-03-09 | 1995-03-09 |
 | [182.22](182.22%20Verordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission%20%C3%BCber%20die%20Neuwahl%20von%20Pfarrern%20%28RWPP%29.md) | Verordnung der römisch-katholischen Zentralkommission über die Neuwahl von Pfarrern | RWPP | 1964-09-09 | 1964-09-09 |
 | [182.25](182.25%20Reglement%20%C3%BCber%20das%20Finanzwesen%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%E2%80%A6%20%28Finanzreglement%29.md) | Reglement über das Finanzwesen der römisch-katholischen Körperschaft des Kantons Zürich (Finanzreglement) |  | 1995-03-09 | 1995-03-09 |
+| [182.32](182.32%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Beh%C3%B6rden%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft.md) | Verordnung über die Entschädigung der Behörden der römisch-katholischen Körperschaft |  | 2002-01-01 | 2002-01-01 |
 | [182.33](182.33%20Verordnung%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%20des%20Kantons%20Z%C3%BCrich%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6.md) | Verordnung der römisch-katholischen Körperschaft des Kantons Zürich über die Beiträge an die Finanzierung regionaler Jugendseelsorger |  | 1987-06-12 | 1987-06-12 |
