@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [421.800](421.800%20Ordnung%20betreffend%20die%20H%C3%B6here%20Schule%20f%C3%BCr%20Gestaltung.md) | Ordnung betreffend die Höhere Schule für Gestaltung |  | 1989-04-09 | 1989-04-09 |
 | [421.810](421.810%20Reglement%20f%C3%BCr%20den%20Fachbereich%20Visuelle%20Kommunikation.md) | Reglement für den Fachbereich Visuelle Kommunikation |  | 1989-04-02 | 1989-04-02 |
 | [421.900](421.900%20Ordnung%20betreffend%20das%20Nachdiplomstudium%20in%20Betrieblichem%20Management%20der%20H%C3%B6heren%E2%80%A6%20%28Ordnung%20HF%20NDS%20BM%29.md) | Ordnung betreffend das Nachdiplomstudium in Betrieblichem Management der Höheren Fachschulen an der Allgemeinen Gewerbeschule Basel | Ordnung HF NDS BM | 2001-01-01 | 2001-01-01 |
+| [421.910](421.910%20Ordnung%20betreffend%20den%20Studiengang%20Betriebliches%20Management%20der%20H%C3%B6heren%20Fachschule%E2%80%A6%20%28Ordnung%20HF%20BM%29.md) | Ordnung betreffend den Studiengang Betriebliches Management der Höheren Fachschule für Technik an der Allgemeinen Gewerbeschule Basel | Ordnung HF BM | 2004-01-01 | 2004-01-01 |
