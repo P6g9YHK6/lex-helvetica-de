@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 159](https://img.shields.io/badge/Erlasse-159-A3261F)
+![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [AG](Aargau/) | Aargau | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (5)<br>📂 <a href="Aargau/6%20Finanzen/">6</a> Finanzen – Steuern – Staatliche Monopole (1)<br>📂 <a href="Aargau/7%20Raumplanung%20und%20Bauwesen/">7</a> Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz (1)<br>📂 <a href="Aargau/9%20Volkswirtschaft/">9</a> Volkswirtschaft – Verkehr (1)</details> |
+| [AG](Aargau/) | Aargau | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (5)<br>📂 <a href="Aargau/6%20Finanzen/">6</a> Finanzen – Steuern – Staatliche Monopole (1)<br>📂 <a href="Aargau/7%20Raumplanung%20und%20Bauwesen/">7</a> Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz (1)<br>📂 <a href="Aargau/9%20Volkswirtschaft/">9</a> Volkswirtschaft – Verkehr (2)</details> |
 | [AR](Appenzell%20Ausserrhoden/) | Appenzell Ausserrhoden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Appenzell%20Ausserrhoden/2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilrechtspflege, Vollstreckung (2)<br>📂 <a href="Appenzell%20Ausserrhoden/5%20Landesverteidigung%2C%20Polizei/">5</a> Landesverteidigung, Polizei (1)<br>📂 <a href="Appenzell%20Ausserrhoden/7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/">7</a> Bauwesen, öffentliche Werke, Energie und Verkehr (1)</details> |
 | [AI](Appenzell%20Innerrhoden/) | Appenzell Innerrhoden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Appenzell%20Innerrhoden/900%20Wirtschaft/">900</a> Wirtschaft (1)</details> |
 | [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (7)<br>📂 <a href="Basel-Landschaft/3%20Finanzen/">3</a> Finanzen (2)<br>📂 <a href="Basel-Landschaft/8%20Soziale%20Sicherheit/">8</a> Soziale Sicherheit (1)</details> |
