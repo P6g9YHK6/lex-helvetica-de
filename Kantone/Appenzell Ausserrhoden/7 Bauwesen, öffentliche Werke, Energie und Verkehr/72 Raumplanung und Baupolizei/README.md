@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [721](721%20Grundlagen/) | Grundlagen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Grundlagen/721.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20Baurecht%20%28Baugesetz%29.md">721.1</a> Gesetz über die Raumplanung und das Baurecht<br>📄 <a href="721%20Grundlagen/721.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Denkmalpflege-%2C%20Natur-%20und%20Heimatschutzmassnahmen%20%28Beitragsverordnung%29.md">721.12</a> Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen<br>📄 <a href="721%20Grundlagen/721.122%20Richtlinien%20%C3%BCber%20die%20Bemessung%20der%20Beitragss%C3%A4tze%20gem%C3%A4ss%20Art.%2034%20und%2035%E2%80%A6%20%28Beitragsverordnung%29.md">721.122</a> Richtlinien über die Bemessung der Beitragssätze gemäss Art. 34 und 35 der Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung)</details> |
+| [721](721%20Grundlagen/) | Grundlagen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Grundlagen/721.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20Baurecht%20%28Baugesetz%29.md">721.1</a> Gesetz über die Raumplanung und das Baurecht<br>📄 <a href="721%20Grundlagen/721.11%20Bauverordnung.md">721.11</a> Bauverordnung<br>📄 <a href="721%20Grundlagen/721.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Denkmalpflege-%2C%20Natur-%20und%20Heimatschutzmassnahmen%20%28Beitragsverordnung%29.md">721.12</a> Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen<br>📄 <a href="721%20Grundlagen/721.122%20Richtlinien%20%C3%BCber%20die%20Bemessung%20der%20Beitragss%C3%A4tze%20gem%C3%A4ss%20Art.%2034%20und%2035%E2%80%A6%20%28Beitragsverordnung%29.md">721.122</a> Richtlinien über die Bemessung der Beitragssätze gemäss Art. 34 und 35 der Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung)</details> |
