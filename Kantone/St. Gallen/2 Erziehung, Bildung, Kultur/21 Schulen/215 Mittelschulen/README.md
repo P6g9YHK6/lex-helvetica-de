@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.393.2](215.393.2%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Sportanlage%20Rietstein%20in%20Wattwil.md) | Grossratsbeschluss über den Neubau der Sportanlage Rietstein in Wattwil |  | 1982-01-07 | 1982-01-07 |
 | [215.394.2](215.394.2%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Turnhalle%20der%20Kantonsschule%20Heerbrugg.md) | Grossratsbeschluss über die Erweiterung der Turnhalle der Kantonsschule Heerbrugg |  | 1982-05-06 | 1982-05-06 |
+| [215.491](215.491%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Turnhalle%20an%20der%20Volksbadstrasse%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Turnhalle an der Volksbadstrasse in St.Gallen |  | 1985-04-11 | 1985-04-11 |
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
 | [215.531.2](215.531.2%20Reglement%20%C3%BCber%20Aufnahme%20und%20Promotion%20im%20Lehramtskurs.md) | Reglement über Aufnahme und Promotion im Lehramtskurs |  | 1982-02-15 | 1982-02-15 |
