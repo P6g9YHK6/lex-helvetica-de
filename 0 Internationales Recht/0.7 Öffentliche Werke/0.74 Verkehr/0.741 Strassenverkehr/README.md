@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
+![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
 
 ## Erlasse
 
@@ -65,3 +65,4 @@
 | [0.741.619.741](0.741.619.741%20Vereinbarung%20mit%20der%20Regierung%20der%20Tschechoslowakischen%20Sozialistischen%E2%80%A6%20%28mit%20Durchf%C3%BChrungsprotokoll%29.md) | Vereinbarung vom 17. Dezember 1975 zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechoslowakischen Sozialistischen Republik über den internationalen Personen- und Güterverkehr auf der Strasse (mit Durchführungsprotokoll) |  | 1976-01-15 | 1998-01-26 ([AS 2000 2072](https://fedlex.data.admin.ch/eli/oc/2000/314)) |
 | [0.741.619.758](0.741.619.758%20Abkommen%20mit%20der%20Regierung%20der%20Tunesischen%20Republik%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281981%29.md) | Abkommen vom 12. Januar 1981 zwischen dem Schweizerischen Bundesrat und der Regierung der Tunesischen Republik über die internationalen Beförderungen auf der Strasse |  | 1981-09-11 | 1981-09-11 ([AS 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
 | [0.741.619.763](0.741.619.763%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 18. August 1977 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Türkei über die internationalen Beförderungen auf der Strasse (mit Prot.) |  | 1978-08-04 | 1985-11-07 ([AS 1985 1937](https://fedlex.data.admin.ch/eli/oc/1985/1937_1937_1937)) |
+| [0.741.751.4](0.741.751.4%20Notenaustausch-19.%20Februar%201996%20mit%20Liechtenstein%20%C3%BCber%20die%20Erhebung%20einer%20Schwerverkehrsabgabe%E2%80%A6%20%281996%29.md) | Notenaustausch vom 22. Dezember 1995 /19. Februar 1996 zwischen der Schweiz und Liechtenstein über die Erhebung einer Schwerverkehrsabgabe und die Abgabe für die Benützung der Nationalstrassen |  | 1996-02-19 | 2001-01-01 ([AS 2001 826](https://fedlex.data.admin.ch/eli/oc/2001/112)) |
