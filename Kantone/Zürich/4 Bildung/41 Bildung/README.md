@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [412](412%20Volksschule/) | Volksschule | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Volksschule/412.1%20Grundlagen/">412.1</a> Grundlagen (8)<br>📂 <a href="412%20Volksschule/412.2%20Interkantonale%20Vereinbarungen/">412.2</a> Interkantonale Vereinbarungen (2)<br>📂 <a href="412%20Volksschule/412.3%20Lehrpersonen%20an%20der%20Volksschule/">412.3</a> Lehrpersonen an der Volksschule. Staatsbeiträge (1)<br>📂 <a href="412%20Volksschule/412.4%20Zentrum%20f%C3%BCr%20Geh%C3%B6r%20und%20Sprache/">412.4</a> Zentrum für Gehör und Sprache (3)</details> |
 | [413](413%20Mittelschulen/) | Mittelschulen. Berufsbildung | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittelschulen/413.1%20Gemeinsame%20Bestimmungen/">413.1</a> Gemeinsame Bestimmungen (1)<br>📂 <a href="413%20Mittelschulen/413.2%20Mittelschulen/">413.2</a> Mittelschulen (5)<br>📂 <a href="413%20Mittelschulen/413.3%20Berufsbildung/">413.3</a> Berufsbildung (6)<br>📂 <a href="413%20Mittelschulen/413.4%20Hauswirtschaft/">413.4</a> Hauswirtschaft (2)</details> |
 | [414](414%20Fachhochschulen/) | Fachhochschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="414%20Fachhochschulen/414.2%20Hochschulen%20der%20Z%C3%BCrcher%20Fachhochschule/">414.2</a> Hochschulen der Zürcher Fachhochschule (2)</details> |
-| [415](415%20Universit%C3%A4t/) | Universität | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Universit%C3%A4t/415.1%20Allgemeines/">415.1</a> Allgemeines (5)<br>📂 <a href="415%20Universit%C3%A4t/415.3%20Studierende/">415.3</a> Studierende (3)<br>📂 <a href="415%20Universit%C3%A4t/415.4%20Fakult%C3%A4ten/">415.4</a> Fakultäten. Kliniken. Institute und Sammlungen (8)</details> |
+| [415](415%20Universit%C3%A4t/) | Universität | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="415%20Universit%C3%A4t/415.1%20Allgemeines/">415.1</a> Allgemeines (6)<br>📂 <a href="415%20Universit%C3%A4t/415.3%20Studierende/">415.3</a> Studierende (3)<br>📂 <a href="415%20Universit%C3%A4t/415.4%20Fakult%C3%A4ten/">415.4</a> Fakultäten. Kliniken. Institute und Sammlungen (8)</details> |
