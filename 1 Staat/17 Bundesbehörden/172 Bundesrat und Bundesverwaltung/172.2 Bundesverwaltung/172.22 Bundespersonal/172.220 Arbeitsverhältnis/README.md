@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [172.220.113](172.220.113%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Personal%20im%20Bereich%E2%80%A6%20%28Personalverordnung%20ETH-Bereich%2C%20PVO-ETH%29.md) | Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH) | PVO-ETH | 2002-01-01 | 2002-01-01 ([AS 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 4. Dezember 2001 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2002-01-01 | 2002-01-01 ([AS 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
+| [172.220.113.43](172.220.113.43%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung des ETH-Rates vom 11. April 2002 über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2002-01-01 ([AS 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
 | [172.220.114.1](172.220.114.1%20Verordnung%20des%20Bundesgerichts%20betreffend%20die%20Eidgen%C3%B6ssischen%E2%80%A6%20%28UR-Verordnung%20Bundesgericht%3B%20URVBger%29.md) | Verordnung des Bundesgerichts vom 10. Januar 2002 betreffend die Eidgenössischen Untersuchungsrichter (UR-Verordnung Bundesgericht; URVBger) | URVBger | 2002-01-10 | 2002-01-10 ([AS 2002 307](https://fedlex.data.admin.ch/eli/oc/2002/66)) |
 | [172.220.115](172.220.115%20Personalverordnung%20des%20Eidgen%C3%B6ssischen%20Versicherungsgerichts%20%28PVEVG%29.md) | Personalverordnung des Eidgenössischen Versicherungsgerichts vom 23. Oktober 2001 (PVEVG) | PVEVG | 2002-01-01 | 2002-01-01 ([AS 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
