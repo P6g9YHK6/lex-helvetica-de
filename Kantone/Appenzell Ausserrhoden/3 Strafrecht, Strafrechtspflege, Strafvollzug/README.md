@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [32](32%20Strafverfahren/) | Strafverfahren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Strafverfahren/325%20Untersuchungsgef%C3%A4ngnis/">325</a> Untersuchungsgefängnis (1)</details> |
 | [34](34%20Strafvollzug%2C%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/) | Strafvollzug, Schutzaufsicht und Entlassenenfürsorge | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="34%20Strafvollzug%2C%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/341%20Allgemeine%20Bestimmungen%20%C3%BCber%20den%20Strafvollzug/">341</a> Allgemeine Bestimmungen über den Strafvollzug (1)<br>📂 <a href="34%20Strafvollzug%2C%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/343%20Schutzaufsicht%20und%20Entlassenenf%C3%BCrsorge/">343</a> Schutzaufsicht und Entlassenenfürsorge (1)</details> |
