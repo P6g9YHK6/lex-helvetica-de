@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [320.060](320.060%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1975-05-01 | 1975-05-01 |
 | [320.067](320.067%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Verordnung%20%C3%BCber%20die%20Verfahrenskosten%20und%20Entsch%C3%A4digung%20im%20Zivilverfahren.md) | Verordnung über die Verfahrenskosten und Entschädigung im Zivilverfahren |  | 1999-10-05 | 1999-10-05 |
+| [320.075](320.075%20Kostentarif%20im%20Zivilverfahren.md) | Kostentarif im Zivilverfahren |  | 2002-08-13 | 2002-08-13 |
 | [320.100](320.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20gegen%20den%20unlauteren%20Wettbewerb%20%28UWG%29.md) | Vollziehungsverordnung zum Bundesgesetz gegen den unlauteren Wettbewerb | UWG | 1999-10-05 | 1999-10-05 |
 | [320.200](320.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Kartelle%20und%20%C3%A4hnliche%20Organisationen.md) | Vollziehungsverordnung zum Bundesgesetz vom 20. Dezember 1962 über Kartelle und ähnliche Organisationen |  | 1964-05-26 | 1964-05-26 |
 | [320.300](320.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Anlagefonds.md) | Vollziehungsverordnung zum Bundesgesetz über die Anlagefonds |  | 1968-05-30 | 1968-05-30 |
