@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -27,3 +27,4 @@
 | [672.619](672.619%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1926-06-10 | 1926-06-10 |
 | [672.622](672.622%20Gegenrechtsvereinbarung%20zwischen%20den%20Kantonen%20Wallis%20und%20Z%C3%BCrich%20betreffend%20die%20Befreiung%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Kantonen Wallis und Zürich betreffend die Befreiung von der Erbschafts- und Schenkungssteuer für Zuwendungen an gemeinnützige oder kirchliche Zwecke |  | 1978-10-05 | 1978-10-05 |
 | [672.623](672.623%20Vereinbarung%20zwischen%20dem%20Staatsrat%20der%20Republik%20und%20des%20Kantons%20Neuenburg%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Staatsrat der Republik und des Kantons Neuenburg und dem Regierungsrat des Kantons Zürich betreffend Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1960-02-01 | 1960-02-01 |
+| [672.625](672.625%20Gegenrechtserkl%C3%A4rung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Jura%20und%20dem%20Regierungsrat%20des%20Kantons%E2%80%A6.md) | Gegenrechtserklärung zwischen dem Regierungsrat des Kantons Jura und dem Regierungsrat des Kantons Zürich betreffend Befreiung von der Erbschaftssteuer |  | 1979-04-25 | 1979-04-25 |
