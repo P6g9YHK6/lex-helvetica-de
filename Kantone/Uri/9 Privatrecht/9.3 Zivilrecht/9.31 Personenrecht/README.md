@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [9.3101](9.3101%20Kantonale%20Zivilstandsverordnung%20%28KZStV%29.md) | Kantonale Zivilstandsverordnung | KZStV | 2004-01-01 | 2004-01-01 |
 | [9.3102](9.3102%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-04-01 | 2005-04-01 |
+| [9.3104](9.3104%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2005-04-01 | 2005-04-01 |
 | [9.3105](9.3105%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Zivilstands%C3%A4mter.md) | Reglement über die Gebühren der Zivilstandsämter |  | 1993-01-01 | 1993-01-01 |
