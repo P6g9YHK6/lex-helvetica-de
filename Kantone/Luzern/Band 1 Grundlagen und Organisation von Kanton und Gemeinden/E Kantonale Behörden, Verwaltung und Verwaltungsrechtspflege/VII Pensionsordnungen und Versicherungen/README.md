@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [148](148%20Verordnung%20%C3%BCber%20die%20Versicherung%20des%20Staatspersonals%20bei%20Betriebsunfall.md) | Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall |  | 1979-08-01 | 1979-08-01 |
 | [528](528%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Musikhochschule%20Luzern.md) | Aufnahme- und Prüfungsordnung der Musikhochschule Luzern |  | 2001-10-01 | 2001-10-01 |
+| [538](538%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-12-24 | 2002-12-24 |
 | [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282001%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2001-01-01 | - |
 | [520c](520c%20Verordnung%20%C3%BCber%20die%20Beir%C3%A4te%20der%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282002%29.md) | Verordnung über die Beiräte der Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2002-05-01 | - |
 | [520d](520d%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz.md) | Verordnung zum Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2002-10-01 | 2002-10-01 |
