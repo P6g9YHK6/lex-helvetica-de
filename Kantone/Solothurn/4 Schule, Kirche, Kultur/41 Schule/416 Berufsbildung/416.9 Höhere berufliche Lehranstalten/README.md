@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,8 @@
 | [416.915](416.915%20Technikerschule%20des%20Kantons%20Solothurn.md) | Technikerschule des Kantons Solothurn |  | 1996-04-16 | 1996-04-16 |
 | [416.915.1](416.915.1%20Festlegung%20der%20Studieng%C3%A4nge%20an%20der%20Technikerschule%20des%20Kantons%20Solothurn%20%28TS-SO%29.md) | Festlegung der Studiengänge an der Technikerschule des Kantons Solothurn (TS-SO) |  | 1996-04-16 | 1996-04-16 |
 | [416.915.2](416.915.2%20Organisation%20der%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik.md) | Organisation der kantonalen Technikerschule für Informatik |  | 1984-03-06 | 1984-03-06 |
+| [416.915.3](416.915.3%20Schulreglement%20der%20Technikerschule%20des%20Kantons%20Solothurn.md) | Schulreglement der Technikerschule des Kantons Solothurn |  | 1996-10-01 | 1996-10-01 |
+| [416.915.4](416.915.4%20Diplomreglement%20der%20Technikerschule%20des%20Kantons%20Solothurn.md) | Diplomreglement der Technikerschule des Kantons Solothurn |  | 1996-10-01 | 1996-10-01 |
 | [416.931](416.931%20Errichtung%20einer%20H%C3%B6heren%20Wirtschafts-%20und%20Verwaltungsschule.md) | Errichtung einer Höheren Wirtschafts- und Verwaltungsschule |  | 1972-05-31 | 1972-05-31 |
 | [416.932](416.932%20Abkommen%20zwischen%20den%20Kantonen%20Solothurn%20und%20Aargau%20%C3%BCber%20die%20gemeinsame%20F%C3%BChrung%20der%20H%C3%B6heren%E2%80%A6.md) | Abkommen zwischen den Kantonen Solothurn und Aargau über die gemeinsame Führung der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten |  | 1972-10-16 | 1972-10-16 |
 | [416.932.1](416.932.1%20Verordnung%20%C3%BCber%20die%20H%C3%B6here%20Wirtschafts-%20und%20Verwaltungsschule%20%28HWV-Verordnung%29.md) | Verordnung über die Höhere Wirtschafts- und Verwaltungsschule | HWV-Verordnung | 1996-08-01 | 1996-08-01 |
