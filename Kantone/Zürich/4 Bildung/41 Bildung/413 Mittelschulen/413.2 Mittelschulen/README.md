@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.21](413.21%20Mittelschulgesetz%20%28MSG%29.md) | Mittelschulgesetz | MSG | 2004-01-01 | 2004-01-01 |
 | [413.212](413.212%20Verordnung%20%C3%BCber%20Subventionen%20an%20nichtstaatliche%20Mittelschulen.md) | Verordnung über Subventionen an nichtstaatliche Mittelschulen |  | 2003-08-18 | 2003-08-18 |
 | [413.228](413.228%20Reglement%20%C3%BCber%20das%20schweizerisch-italienische%20Liceo%20artistico%20%28Kunstgymnasium%29%20Z%C3%BCrich.md) | Reglement über das schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich |  | 1998-09-02 | 1998-09-02 |
 | [413.231](413.231%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Einf%C3%BChrung%20von%20Gymnasialklassen%20f%C3%BCr%20musisch%20und%20sportlich%E2%80%A6.md) | Beschluss des Regierungsrates über die Einführung von Gymnasialklassen für musisch und sportlich besonders begabte Jugendliche |  | 1999-10-20 | 1999-10-20 |
