@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [851](851%20Allgemeine%20F%C3%BCrsorge/) | Allgemeine Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="851%20Allgemeine%20F%C3%BCrsorge/851.7%20Verordnung%20%C3%BCber%20Schwangerschaftsberatungsstellen.md">851.7</a> Verordnung über Schwangerschaftsberatungsstellen</details> |
 | [853](853%20Behindertenangebote/) | Behindertenangebote | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="853%20Behindertenangebote/853.1%20Verordnung%20zum%20Pflegekindergesetz.md">853.1</a> Verordnung zum Pflegekindergesetz<br>📄 <a href="853%20Behindertenangebote/853.11%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20zur%20Anerkennung%20als%20Fachstelle%20im%20Pflegekinderwesen.md">853.11</a> Regierungsratsverordnung über das Verfahren zur Anerkennung als Fachstelle im Pflegekinderwesen</details> |
-| [854](854%20Alters-%20und%20Pflegeheime/) | Alters- und Pflegeheime | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Investitionen%20von%20Alters-%20und%20Pflegeheimen%20%28Investitionsverordnung%20APH%29.md">854.11</a> Verordnung über Beiträge an die Investitionen von Alters- und Pflegeheimen</details> |
+| [854](854%20Alters-%20und%20Pflegeheime/) | Alters- und Pflegeheime | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.11%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Investitionen%20von%20Alters-%20und%20Pflegeheimen%20%28Investitionsverordnung%20APH%29.md">854.11</a> Verordnung über Beiträge an die Investitionen von Alters- und Pflegeheimen<br>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.12%20Verordnung%20%C3%BCber%20Gemeindebeitr%C3%A4ge%20an%20die%20Bewohner%20und%20Bewohnerinnen%E2%80%A6%20%28Beitragsverordnung%20Gemeinden-APH%29.md">854.12</a> Verordnung über Gemeindebeiträge an die Bewohner und Bewohnerinnen von Alters- und Pflegeheimen</details> |
 | [856](856%20Frauenh%C3%A4user/) | Frauenhäuser | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="856%20Frauenh%C3%A4user/856%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Frauenh%C3%A4user%20und%20%C3%A4hnliche%20Institutionen%20%28Frauenhausgesetz%29.md">856</a> Gesetz über Beiträge an Frauenhäuser und ähnliche Institutionen</details> |
 | [857](857%20Wehrlistiftung/) | Wehrlistiftung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="857%20Wehrlistiftung/857.11%20Beschluss%20betreffend%20die%20birseckische%20Steuer-Organisation.md">857.11</a> Beschluss betreffend die birseckische Steuer-Organisation<br>📄 <a href="857%20Wehrlistiftung/857.111%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md">857.111</a> Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks</details> |
