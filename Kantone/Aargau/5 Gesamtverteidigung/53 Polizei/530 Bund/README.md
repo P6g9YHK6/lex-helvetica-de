@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [530.031](530.031%20Vereinbarung%20zwischen%20dem%20Kanton%20Aargau%20und%20dem%20Grenzwachtkorps%20%28GWK%20I%20und%20II%29.md) | Vereinbarung zwischen dem Kanton Aargau und dem Grenzwachtkorps (GWK I und II) |  | 2004-04-19 | 2004-04-19 |
 | [530.100](530.100%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-02-13 | 1996-02-13 |
+| [530.200](530.200%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-12-08 | 2004-12-08 |
