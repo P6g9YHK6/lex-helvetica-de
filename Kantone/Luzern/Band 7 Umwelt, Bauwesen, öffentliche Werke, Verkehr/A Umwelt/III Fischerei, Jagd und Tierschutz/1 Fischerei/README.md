@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 1976-10-15 |
 | [628b](628b%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20land-%20und%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der land- und forstwirtschaftlichen Grundstücke |  | 1982-12-18 | 1982-12-18 |
 | [628c](628c%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der forstwirtschaftlichen Grundstücke |  | 1987-01-01 | 1987-01-01 |
+| [629a](629a%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1998-12-01 | 1998-12-01 |
 | [723a](723a%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 1996-06-01 | 1996-06-01 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
 | [894c](894c%20Verordnung%20zum%20Heimfinanzierungsgesetz%20%28Beitragsbeschluss%29.md) | Verordnung zum Heimfinanzierungsgesetz | Beitragsbeschluss | 1996-11-01 | 1996-11-01 |
