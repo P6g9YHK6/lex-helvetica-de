@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [I](I%20Staats-%20und%20Gemeindesteuern/) | Staats- und Gemeindesteuern | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/2%20Erbschaftssteuern/">2</a> Erbschaftssteuern (7)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/3%20Hand%C3%A4nderungssteuer%20und%20Grundst%C3%BCckgewinnsteuer/">3</a> Handänderungssteuer und Grundstückgewinnsteuer (13)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/4%20Abgaben%20im%20Tourismus%2C%20Nachkommenerbschaftssteuer%E2%80%A6/">4</a> Abgaben im Tourismus, Nachkommenerbschaftssteuer und Billettsteuer (1)</details> |
+| [I](I%20Staats-%20und%20Gemeindesteuern/) | Staats- und Gemeindesteuern | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/2%20Erbschaftssteuern/">2</a> Erbschaftssteuern (7)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/3%20Hand%C3%A4nderungssteuer%20und%20Grundst%C3%BCckgewinnsteuer/">3</a> Handänderungssteuer und Grundstückgewinnsteuer (14)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/4%20Abgaben%20im%20Tourismus%2C%20Nachkommenerbschaftssteuer%E2%80%A6/">4</a> Abgaben im Tourismus, Nachkommenerbschaftssteuer und Billettsteuer (1)</details> |
 | [II](II%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Interkantonale%20Vereinbarungen/660%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">660</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
 
 ## Erlasse
