@@ -1,0 +1,11 @@
+# 📂 SR 0.79: Weltraumrecht
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [0.790.3](0.790.3%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Registrierung%20von%20in%20den%20Weltraum%20gestarteten%20Gegenst%C3%A4nden%20%281974%29.md) | Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen |  | 1978-02-15 | 2004-06-24 ([AS 2004 4115](https://fedlex.data.admin.ch/eli/oc/2004/604)) |
