@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI E/211/4"
 title: "Verordnung über den Vollzug der Jagdgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VI-E.211.4"
-version_date: "2014-09-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Jagdgesetzgebung
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -33,11 +33,11 @@ verordnet:
 
 <sup>1</sup> Die Jagd- und Fischereiverwaltung ist die kantonale Jagdbehörde im Sinne des kantonalen Jagdgesetzes, der Jagdverordnung und der Wildschadenverordnung und die kantonale Jagdverwaltung im Sinne der eidgenössischen Gesetzgebung.
 
-## Art. 3 Abteilung Wald und Naturgefahren; Abteilung Umweltschutz und Energie <a id="art-3"></a>
+## Art. 3 Abteilung Wald und Natur <a id="art-3"></a>
 
-<sup>1</sup> Die Abteilung Wald und Naturgefahren ist die zuständige kantonale Forstbehörde im Sinne von Artikel 39 der Jagdverordnung und Artikel 11 Absatz 3 der Wildschadenverordnung.
+<sup>1</sup> Die Abteilung Wald und Natur ist die zuständige kantonale Forstbehörde im Sinne von Artikel 39 der Jagdverordnung und Artikel 11 Absatz 3 der Wildschadenverordnung.
 
-<sup>2</sup> Die Abteilung Umweltschutz und Energie ist die zuständige kantonale Naturschutzbehörde im Sinne von Artikel 3 der Wildschadenverordnung.
+<sup>2</sup> Die Abteilung Wald und Natur ist die zuständige kantonale Naturschutzbehörde im Sinne von Artikel 3 der Wildschadenverordnung.
 
 ## Art. 4 Inkrafttreten <a id="art-4"></a>
 
@@ -51,3 +51,6 @@ SBE IX/7 366
 |---|---|---|---|---|
 | 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 366 |
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
+| 01.12.2026 | 01.06.2027 | Art. 3 | Sachüberschrift geänd. | SBE 2026 66 |
+| 01.12.2026 | 01.06.2027 | Art. 3 Abs. 1 | geändert | SBE 2026 66 |
+| 01.12.2026 | 01.06.2027 | Art. 3 Abs. 2 | geändert | SBE 2026 66 |
