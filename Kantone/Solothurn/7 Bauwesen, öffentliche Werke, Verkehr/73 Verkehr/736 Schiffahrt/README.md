@@ -1,0 +1,11 @@
+# 📂 SO 736: Schiffahrt
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [736.12](736.12%20Verordnung%20%C3%BCber%20die%20Schiffahrt.md) | Verordnung über die Schiffahrt |  | 1995-01-01 | 1995-01-01 |
