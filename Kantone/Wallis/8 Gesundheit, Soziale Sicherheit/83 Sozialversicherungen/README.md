@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.100%20Kantonale%20Verordnung%20%C3%BCber%20die%20Familienzulagen%20%28kFamZV%29.md">836.100</a> Kantonale Verordnung über die Familienzulagen</details> |
+| [837](837%20Arbeitslosenversicherung/) | Arbeitslosenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosenversicherung/837.101%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20%C3%B6ffentlichen%20Arbeitslosenkasse.md">837.101</a> Reglement über die Organisation und die Führung der öffentlichen Arbeitslosenkasse</details> |
 
 ## Erlasse
 
