@@ -3,83 +3,59 @@ canton: "LU"
 nr: "826"
 title: "Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana"
 link: "https://www.lexfind.ch/fe/de/tol/11125"
-version_date: "1986-10-01"
+version_date: "1995-07-01"
 type: "Reglement"
 in_force_since: "1986-10-01"
 source_format: "pdf"
 ---
 
-# Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana
+Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana
 
-\*
-
-## vom 26. August 1986
+vom 26. August 1986<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 63 des Gesundheitsgesetzes vom 29. Juni 1981 , 1
+gestützt auf § 63 des Gesundheitsgesetzes vom 29. Juni 1981 <sup>1</sup>   ,
 
 auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
-## I. Organisation
+I. Organisation
 
-### § 1 Aufsichtskommission <a id="art-1"></a>
+# § 1 <sup>Aufsichtskommission</sup> <a id="art-1"></a>
 
-## Die Aufsichtskommission der Luzerner Höhenklinik Montana besteht aus 7 bis 9 Mitgliedern.
+<sup>1</sup> Die Aufsichtskommission der Luzerner Höhenklinik Montana besteht aus 7 bis 9 Mitgliedern.
 
-<sup>1</sup>
+<sup>2</sup> Der Aufsichtskommission müssen drei Ärzte angehören.
 
-## Der Aufsichtskommission müssen drei Ärzte angehören.
+<sup>3</sup> Präsident ist von Amtes wegen der Vorsteher des Gesundheits- und Sozialdepartementes <sup>1a</sup> .
 
-<sup>2</sup>
+<sup>4</sup> Der Protokollführer wird vom Gesundheits- und Sozialdepartement <sup>1a</sup> bestimmt.
 
-## Präsident ist von Amtes wegen der Vorsteher des Sanitätsdepartementes.
+## § 2 <sup>Wahl der Aufsichtskommission</sup> <a id="art-2"></a>
 
-<sup>3</sup>
+<sup>1</sup> Die Aufsichtskommission wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
 
-## Der Protokollführer wird vom Sanitätsdepartement bestimmt.
+<sup>2</sup> Die Ärztegesellschaft des Kantons Luzern und die Luzerner Asthma- und Tuberkulose-Liga haben das Recht, je ein Mitglied vorzuschlagen.
 
-<sup>4</sup>
+## § 3 <sup>Ärztliche Aufsichtskommission</sup> <a id="art-3"></a>
 
-### § 2 Wahl der Aufsichtskommission <a id="art-2"></a>
+<sup>1</sup> Die Ärzte der Aufsichtskommission bilden die ärztliche Aufsichtskommission.
 
-## Die Aufsichtskommission wird vom Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
+<sup>2</sup> Sie wählt aus ihrer Mitte einen Vorsitzenden.
 
-<sup>1</sup>
+## § 4 <sup>Subkommissionen</sup> <a id="art-4"></a>
 
-## Die Ärztegesellschaft des Kantons Luzern und die Luzerner Asthma- und Tuberkulose-Liga haben das
+<sup>1</sup> Die Aufsichtskommission bestellt aus ihrer Mitte eine Subkommission für Beschwerdeangelegenheiten.
 
-<sup>2</sup>
+<sup>2</sup> Die Aufsichtskommission kann weitere Subkommissionen für besondere Aufgaben einsetzen.
 
-## Recht, je ein Mitglied vorzuschlagen.
+<sup>3</sup> Die Subkommissionen wählen aus ihrer Mitte einen Vorsitzenden.
 
-### § 3 Ärztliche Aufsichtskommission <a id="art-3"></a>
+II. Aufgaben der Aufsichtskommission und Verfahren
 
-## Die Ärzte der Aufsichtskommission bilden die ärztliche Aufsichtskommission.
-
-<sup>1</sup>
-
-## Sie wählt aus ihrer Mitte einen Vorsitzenden.
-
-<sup>2</sup>
-
-### § 4 Subkommissionen <a id="art-4"></a>
-
-## Die Aufsichtskommission bestellt aus ihrer Mitte eine Subkommission für Beschwerdeangelegenheiten.
-
-<sup>1</sup>
-
-## Die Aufsichtskommission kann weitere Subkommissionen für besondere Aufgaben einsetzen.
-
-## Die Subkommissionen wählen aus ihrer Mitte einen Vorsitzenden.
-
-<sup>3</sup>
-
-## II. Aufgaben der Aufsichtskommission und Verfahren
-
-### § 5 Aufgaben <a id="art-5"></a>
+## § 5 <sup>Aufgaben</sup> <a id="art-5"></a>
 
 Die Aufsichtskommission
 
@@ -91,125 +67,77 @@ c.    begutachtet Entwürfe von Verordnungen und Reglementen,
 
 d.   begutachtet Vorschläge für Neubauten und grössere Umbauten.
 
-### § 6 Verfahren <a id="art-6"></a>
+## § 6 <sup>Verfahren</sup> <a id="art-6"></a>
 
-## Die Aufsichtskommission tritt auf Einladung des Präsidenten zusammen. Sie ist vom Präsidenten
+<sup>1</sup> Die Aufsichtskommission tritt auf Einladung des Präsidenten zusammen. Sie ist vom Präsidenten einzuberufen, wenn mindestens drei Mitglieder es verlangen.
 
-<sup>1</sup>
+<sup>2</sup> Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-## einzuberufen, wenn mindestens drei Mitglieder es verlangen.
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
 
-## Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Präsident.
 
-<sup>2</sup>
+<sup>5</sup> Der Chefarzt, der Verwaltungsdirektor und die Leiterin des Pflegedienstes wohnen den Sitzungen der Aufsichtskommission mit beratender Stimme bei und erstatten Bericht.
 
-## Bei Abstimmungen entscheidet das einfache Mehr.
+<sup>6</sup> Die Aufsichtskommission kann nach Bedarf weitere Berater zuziehen.
 
-<sup>3</sup>
+III. Aufgaben der ärztlichen Aufsichtskommission und Verfahren
 
-## Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Präsident.
+## § 7 <sup>Aufgaben</sup> <a id="art-7"></a>
 
-<sup>4</sup>
-
-## Der Chefarzt, der Verwaltungsdirektor und die Leiterin des Pflegedienstes wohnen den Sitzungen der
-
-<sup>5</sup>
-
-## Aufsichtskommission mit beratender Stimme bei und erstatten Bericht.
-
-## Die Aufsichtskommission kann nach Bedarf weitere Berater zuziehen.
-
-<sup>6</sup>
-
-## III. Aufgaben der ärztlichen Aufsichtskommission und Verfahren
-
-### § 7 Aufgaben <a id="art-7"></a>
-
-Die ärztliche Aufsichtskommission
-
-a.    beaufsichtigt die ärztliche Betreuung der Patienten,
+Die ärztliche Aufsichtskommission a.    beaufsichtigt die ärztliche Betreuung der Patienten,
 
 b.   nimmt Stellung zu allen wichtigen Fragen des ärztlichen Dienstes sowie zu den Wahlen des Chef- und des Oberarztes,
 
 c.    entscheidet über Beschwerden, welche die ärztliche Behandlung von Patienten betreffen.
 
-### § 8 Verfahren <a id="art-8"></a>
+## § 8 <sup>Verfahren</sup> <a id="art-8"></a>
 
-## Die ärztliche Aufsichtskommission versammelt sich auf Einladung ihres Vorsitzenden. Sie ist vom Vorsitzenden einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
+<sup>1</sup> Die ärztliche Aufsichtskommission versammelt sich auf Einladung ihres Vorsitzenden. Sie ist vom Vorsitzenden einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
 
-## Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+<sup>2</sup> Sie ist bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-<sup>2</sup>
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
 
-## Bei Abstimmungen entscheidet das einfache Mehr.
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
 
-<sup>3</sup>
+<sup>5</sup> Die ärztliche Aufsichtskommission kann nach Bedarf Berater zuziehen.
 
-## Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
+IV. Aufgaben der Subkommission für Beschwerdeangelegenheiten und Verfahren der Subkommissionen
 
-<sup>4</sup>
-
-## Die ärztliche Aufsichtskommission kann nach Bedarf Berater zuziehen.
-
-<sup>5</sup>
-
-## IV. Aufgaben der Subkommission für Beschwerdeangelegenheiten und Verfahren der Subkommissionen
-
-### § 9 Aufgaben <a id="art-9"></a>
+## § 9 <sup>Aufgaben</sup> <a id="art-9"></a>
 
 Die Subkommission für Beschwerdeangelegenheiten behandelt Beschwerden der Patienten, soweit nicht die ärztliche Aufsichtskommission zuständig ist.
 
-### § 10 Verfahren <a id="art-10"></a>
+## § 10 <sup>Verfahren</sup> <a id="art-10"></a>
 
-## Die Subkommissionen versammeln sich auf Einladung ihres Vorsitzenden. Sie sind einzuberufen, wenn
+<sup>1</sup> Die Subkommissionen versammeln sich auf Einladung ihres Vorsitzenden. Sie sind einzuberufen, wenn mindestens zwei Mitglieder es verlangen.
 
-<sup>1</sup>
+<sup>2</sup> Sie sind bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
 
-## mindestens zwei Mitglieder es verlangen.
+<sup>3</sup> Bei Abstimmungen entscheidet das einfache Mehr.
 
-## Sie sind bei Anwesenheit der Mehrheit der Mitglieder beschlussfähig.
+<sup>4</sup> Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
 
-<sup>2</sup>
+<sup>5</sup> Die Subkommissionen können nach Bedarf Berater zuziehen. V. Gemeinsame Bestimmungen
 
-## Bei Abstimmungen entscheidet das einfache Mehr.
+## § 11 <sup>Vergütung</sup> <a id="art-11"></a>
 
-<sup>3</sup>
+Die Vergütung der Mitglieder der Aufsichtskommission richtet sich nach der Verordnung über die Vergütungen an die Mitglieder staatlicher Kommissionen vom 9. Mai 1986 <sup>2</sup>   .
 
-## Bei Stimmengleichheit nach zweimaliger Abstimmung entscheidet der Vorsitzende.
+## § 12 <sup>Aufsichtsbeschwerde</sup> <a id="art-12"></a>
 
-<sup>4</sup>
+<sup>1</sup> Gegen die Kommissionen und ihre Mitglieder kann beim Regierungsrat Aufsichtsbeschwerde geführt werden.
 
-## Die Subkommissionen können nach Bedarf Berater zuziehen.
+<sup>2</sup> Die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>3</sup> über die Aufsichtsbeschwerde finden sinngemäss Anwendung.
 
-<sup>5</sup>
+VI. Schlussbestimmungen
 
-## V. Gemeinsame Bestimmungen
+## § 13 <sup>Aufhebung bisherigen Rechts</sup> <a id="art-13"></a>
 
-### § 11 Vergütung <a id="art-11"></a>
+Das Reglement über die Aufsichtskommission des Luzerner Sanatoriums in Montana vom 6. August 1956 <sup>4</sup> wird aufgehoben.
 
-Die Vergütung der Mitglieder der Aufsichtskommission richtet sich nach der Verordnung über die Vergütungen an die Mitglieder staatlicher Kommissionen vom 9. Mai 1986 . 2
-
-### § 12 Aufsichtsbeschwerde <a id="art-12"></a>
-
-## Gegen die Kommissionen und ihre Mitglieder kann beim Regierungsrat Aufsichtsbeschwerde geführt
-
-<sup>1</sup>
-
-## werden.
-
-## Die Vorschriften des Verwaltungsrechtspflegegesetzes3 über die Aufsichtsbeschwerde finden sinngemäss
-
-## Anwendung.
-
-## VI. Schlussbestimmungen
-
-### 4
-
-#### § 13 Aufhebung bisherigen Rechts <a id="art-13"></a>
-
-Das Reglement über die Aufsichtskommission des Luzerner Sanatoriums in Montana vom 6. August 1956  wird aufgehoben.
-
-#### § 14 Inkrafttreten <a id="art-14"></a>
+## § 14 <sup>Inkrafttreten</sup> <a id="art-14"></a>
 
 Das Reglement tritt am 1. Oktober 1986 in Kraft. Es ist zu veröffentlichen.
 
@@ -222,6 +150,8 @@ Der Schultheiss: Muff
 Der Staatsschreiber: Schwegler * G 1986 141
 
 1 SRL Nr. 800
+
+1a Departementsbezeichnung gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263).
 
 2 SRL Nr. 90
 
