@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172.220.111.343.2](172.220.111.343.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionenbewertungsverordnung%20EDI%29.md) | Verordnung des EDI vom 28. März 2002 über die Bewertung der besonderen Funktionen im EDI (Funktionenbewertungsverordnung EDI) |  | 2002-04-01 | 2003-07-01 ([AS 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Verordnung%20des%20EDA%20zur%20Bundespersonalverordnung%20%28VBPV-EDA%29.md) | Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) | VBPV-EDA | 2002-10-01 | 2003-07-01 ([AS 2003 1019](https://fedlex.data.admin.ch/eli/oc/2003/179)) |
 | [172.220.111.4](172.220.111.4%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Personaldaten%20in%20der%20Bundesverwaltung.md) | Verordnung vom 3. Juli 2001 über den Schutz von Personaldaten in der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2001 2251](https://fedlex.data.admin.ch/eli/oc/2001/320)) |
+| [172.220.111.5](172.220.111.5%20Verordnung%20%C3%BCber%20die%20Stellen-%20und%20Personalbewirtschaftung%20im%20Rahmen%20von%20Entlastungsprogrammen%E2%80%A6.md) | Verordnung vom 10. Juni 2004 über die Stellen- und Personalbewirtschaftung im Rahmen von Entlastungsprogrammen und Reorganisationen |  | 2004-07-01 | 2004-07-01 ([AS 2004 3193](https://fedlex.data.admin.ch/eli/oc/2004/408)) |
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2003-11-01 ([AS 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Reinigungsdienste.md) | Verordnung über das Personal der Reinigungsdienste |  | 2002-01-01 | 2002-01-01 ([AS 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.71](172.220.111.71%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Personalbeurteilung%20und%20den%20Lohn%E2%80%A6%20%28Reinigungspersonalverordnung%20%E2%80%93%20EFD%29.md) | Verordnung des EFD über die Personalbeurteilung und den Lohn des Personals der Reinigungsdienste (Reinigungspersonalverordnung – EFD) |  | 2002-07-01 | 2002-07-01 ([AS 2002 1760](https://fedlex.data.admin.ch/eli/oc/2002/265)) |
