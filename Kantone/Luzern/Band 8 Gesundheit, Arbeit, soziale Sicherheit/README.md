@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [A](A%20Gesundheit/) | Gesundheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="A%20Gesundheit/I%20Gesundheitsdienst/">I</a> Gesundheitsdienst (4)<br>📂 <a href="A%20Gesundheit/III%20Tierseuchenbek%C3%A4mpfung/">III</a> Tierseuchenbekämpfung (1)</details> |
+| [A](A%20Gesundheit/) | Gesundheit | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="A%20Gesundheit/I%20Gesundheitsdienst/">I</a> Gesundheitsdienst (4)<br>📂 <a href="A%20Gesundheit/III%20Tierseuchenbek%C3%A4mpfung/">III</a> Tierseuchenbekämpfung (1)<br>📂 <a href="A%20Gesundheit/IV%20Hundekontrolle/">IV</a> Hundekontrolle (1)</details> |
 | [B](B%20Arbeitsrecht/) | Arbeitsrecht | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="B%20Arbeitsrecht/I%20Arbeitnehmerschutz/">I</a> Arbeitnehmerschutz (3)<br>📂 <a href="B%20Arbeitsrecht/II%20Arbeitsvermittlung%20und%20Arbeitsbeschaffung/">II</a> Arbeitsvermittlung und Arbeitsbeschaffung (2)</details> |
-| [C](C%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Soziale%20Sicherheit/I%20Sozialversicherung/">I</a> Sozialversicherung (3)<br>📂 <a href="C%20Soziale%20Sicherheit/II%20Sozialhilfe/">II</a> Sozialhilfe (9)</details> |
+| [C](C%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Soziale%20Sicherheit/I%20Sozialversicherung/">I</a> Sozialversicherung (4)<br>📂 <a href="C%20Soziale%20Sicherheit/II%20Sozialhilfe/">II</a> Sozialhilfe (9)</details> |
