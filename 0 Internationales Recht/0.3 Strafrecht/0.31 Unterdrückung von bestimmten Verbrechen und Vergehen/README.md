@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [0.311.51](0.311.51%20Internationales%20Abkommen%20zur%20Bek%C3%A4mpfung%20der%20Falschm%C3%BCnzerei%20%28mit%20Prot.%29.md) | Internationales Abkommen vom 20. April 1929 zur Bekämpfung der Falschmünzerei (mit Prot.) |  | 1949-04-01 | 2004-07-01 ([AS 2004 4135](https://fedlex.data.admin.ch/eli/oc/2004/611)) |
 | [0.311.53](0.311.53%20%C3%9Cbereinkommen%20%C3%BCber%20Geldw%C3%A4scherei%20sowie%20Ermittlung%2C%20Beschlagnahme%20und%20Einziehung%20von%20Ertr%C3%A4gen%20aus%E2%80%A6%20%281990%29.md) | Übereinkommen vom 8. November 1990 über Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus Straftaten |  | 1993-09-01 | 2002-11-20 ([AS 2003 1508](https://fedlex.data.admin.ch/eli/oc/2003/241)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2004-06-07 ([AS 2004 3891](https://fedlex.data.admin.ch/eli/oc/2004/543)) |
+| [0.312.5](0.312.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Opfer%20von%20Gewalttaten%20%281983%29.md) | Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten |  | 1993-01-01 | 2004-08-17 ([AS 2005 1149](https://fedlex.data.admin.ch/eli/oc/2005/154)) |
