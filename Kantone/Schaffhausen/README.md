@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (1)<br>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (3)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (1)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/72%20Werke/">72</a> Werke (2)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/73%20Energie/">73</a> Energie (3)<br>📂 <a href="7%20Raumplanung%20und%20Bauwesen/74%20Verkehr/">74</a> Verkehr (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/95%20Kredit/">95</a> Kredit (1)</details> |
