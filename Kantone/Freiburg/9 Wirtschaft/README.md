@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (1)<br>📂 <a href="94%20Handel/941%20Werbung/">941</a> Werbung (1)<br>📂 <a href="94%20Handel/947%20Handel%20mit%20besonderen%20Waren/">947</a> Handel mit besonderen Waren (2)</details> |
 | [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (1)</details> |
+| [96](96%20Kreditinstitute/) | Kreditinstitute | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Kreditinstitute/961%20Kantonalbank/">961</a> Kantonalbank (1)</details> |
