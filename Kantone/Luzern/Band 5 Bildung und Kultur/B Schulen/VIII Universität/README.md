@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [541d](541d%20Promotionsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2005-03-15 | 2005-03-15 |
 | [541e](541e%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20Lebensweltorientierte%20Seelsorge%20an%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang Lebensweltorientierte Seelsorge an der Theologischen Fakultät der Universität Luzern |  | 2005-04-01 | 2005-04-01 |
 | [542b](542b%20Studien-%20und%20Pr%C3%BCfungsordnung%20des%20Religionsp%C3%A4dagogischen%20Instituts%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
+| [542c](542c%20Promotionsordnung%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2005-04-01 ([LU 2005-28](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1002/pdf_file)) |
 | [542d](542d%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20Interkulturelle%20Kommunikation%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern |  | 2003-04-09 | 2003-04-09 |
 | [542e](542e%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20E-Learning%20und%20Wissensmanagement%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern |  | 2004-01-01 | 2004-01-01 |
 | [542f](542f%20Reglement%20%C3%BCber%20den%20Master%20of%20Advanced%20Studies%20in%20Philosophy%20%2B%E2%80%A6%20%28WBR%20UniLU%20MAS%20Philosophy%20%2B%20Management%29.md) | Reglement über den Master of Advanced Studies in Philosophy + Management an der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern | WBR UniLU MAS Philosophy + Management | 2005-04-01 | 2005-04-01 |
