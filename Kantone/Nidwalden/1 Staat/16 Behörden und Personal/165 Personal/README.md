@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,8 @@
 | [165.115](165.115%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20die%20Ben%C3%BCtzung%E2%80%A6%20%28Parkplatzben%C3%BCtzungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend die Benützung von Parkplätzen | Parkplatzbenützungsverordnung | 1999-01-01 | 1999-01-01 |
 | [165.116](165.116%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Verordnung%20%C3%BCber%20das%20Vorschlagswesen%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Vorschlagswesen | Verordnung über das Vorschlagswesen | 1999-01-01 | 1999-01-01 |
 | [165.12](165.12%20Landratsbeschluss%20%C3%BCber%20die%20Festlegung%20der%20Anstellungsinstanz%20im%20Sinne%20der%20Personalgesetzgebung.md) | Landratsbeschluss über die Festlegung der Anstellungsinstanz im Sinne der Personalgesetzgebung |  | 2002-07-01 | 2002-07-01 |
+| [165.2](165.2%20Gesetz%20%C3%BCber%20die%20kantonale%20Pensionskasse%20%28Pensionskassengesetz%29.md) | Gesetz über die kantonale Pensionskasse | Pensionskassengesetz | 2005-01-01 | 2005-01-01 |
+| [165.21](165.21%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20kantonale%20Pensionskasse%20%28Pensionskassenverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die kantonale Pensionskasse | Pensionskassenverordnung | 2005-01-01 | 2005-01-01 |
 | [165.211](165.211%20Landratsbeschluss%20%C3%BCber%20die%20Teuerungszulage%20an%20Rentenbez%C3%BCgerinnen%20und%20Rentenbez%C3%BCger%20der%20kantonalen%E2%80%A6.md) | Landratsbeschluss über die Teuerungszulage an Rentenbezügerinnen und Rentenbezüger der kantonalen Pensionskasse |  | 2004-01-01 | 2004-01-01 |
 | [165.212](165.212%20Beschluss%20%C3%BCber%20den%20Umwandlungssatz%20f%C3%BCr%20die%20Altersrente.md) | Beschluss über den Umwandlungssatz für die Altersrente |  | 2004-08-25 | 2004-08-25 |
 | [165.111_Anhang](165.111_Anhang%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Anhang%20-%20Kompetenzenregelung%2C%20Personalverordnung%29.md) | Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung) | Personalverordnung | 1999-01-01 | 1999-01-01 |
