@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [700](700%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28Raumplanungsgesetz%2C%20RPG%29.md) | Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG) | RPG | 1980-01-01 | 2000-09-01 ([AS 2000 2042](https://fedlex.data.admin.ch/eli/oc/2000/309)) |
 | [700.1](700.1%20Raumplanungsverordnung%20%28RPV%29.md) | Raumplanungsverordnung vom 28. Juni 2000 (RPV) | RPV | 2000-09-01 | 2000-09-01 ([AS 2000 2047](https://fedlex.data.admin.ch/eli/oc/2000/310)) |
 | [704](704%20Bundesgesetz%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWG%29.md) | Bundesgesetz vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG) | FWG | 1987-01-01 | 1996-02-01 ([AS 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.1](704.1%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege%20%28FWV%29.md) | Verordnung vom 26. November 1986 über Fuss- und Wanderwege (FWV) | FWV | 1987-01-01 | 2000-03-01 ([AS 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
