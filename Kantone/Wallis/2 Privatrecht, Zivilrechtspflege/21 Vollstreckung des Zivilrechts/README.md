@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [211.410](211.410%20Reglement%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28REwG%29.md) | Reglement über den Erwerb von Grundstücken durch Personen im Ausland | REwG | 1991-08-01 | 1991-08-01 |
 | [211.412](211.412%20Gesetz%20betreffend%20die%20Anwendung%20des%20b%C3%A4uerlichen%20Bodenrechts%20%28GABGBB%29.md) | Gesetz betreffend die Anwendung des bäuerlichen Bodenrechts | GABGBB | 1996-01-01 | 1996-01-01 |
 | [211.6](211.6%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung.md) | Gesetz über die amtliche Vermessung |  | 1996-05-01 | 1996-05-01 |
+| [211.601](211.601%20Verordnung%20%C3%BCber%20die%20Abgabe%20und%20Nutzung%20von%20Ausz%C3%BCgen%20und%20Auswertungen%20der%20amtlichen%20Vermessung.md) | Verordnung über die Abgabe und Nutzung von Auszügen und Auswertungen der amtlichen Vermessung |  | 2000-10-06 | 2000-10-06 |
 | [211.603](211.603%20Verordnung%20betreffend%20die%20Organisation%20des%20kantonalen%20technischen%20Vermessungsamtes%20des%20Grundbuches.md) | Verordnung betreffend die Organisation des kantonalen technischen Vermessungsamtes des Grundbuches |  | 1912-09-17 | 1912-09-17 |
 | [211.604](211.604%20Beschluss%20betreffend%20die%20Erhebung%20von%20Geb%C3%BChren%20bei%20der%20Abgabe%20von%20Protokollausz%C3%BCgen%E2%80%A6.md) | Beschluss betreffend die Erhebung von Gebühren bei der Abgabe von Protokollauszügen der trigonometrischen Punkte mit Koordinaten sowie der Nivellementspunkte |  | 1989-09-18 | 1989-09-18 |
 | [211.605](211.605%20Reglement%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20Grundbuchvermessungswerke.md) | Reglement über die Nachführung der Grundbuchvermessungswerke |  | 1980-03-01 | 1980-03-01 |
