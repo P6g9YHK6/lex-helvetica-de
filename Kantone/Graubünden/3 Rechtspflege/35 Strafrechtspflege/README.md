@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,8 @@
 | [350.320](350.320%20Vollziehungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28Sprengstoffgesetz%2C%20GVV%20zum%20Sprengstoffgesetz%29.md) | Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | GVV zum Sprengstoffgesetz | 1995-02-28 | 1995-02-28 |
 | [350.325](350.325%20Ausf%C3%BChrungsbestimmungen%20zur%20grossr%C3%A4tlichen%E2%80%A6%20%28Sprengstoffgesetz%2C%20RAB%20zum%20Sprengstoffgesetz%29.md) | Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe (Sprengstoffgesetz) vom 25. März 1977 | RAB zum Sprengstoffgesetz | 1998-10-27 | 1998-10-27 |
 | [350.330](350.330%20Verordnung%20%C3%BCber%20die%20Lagerung%20von%20Waffen%2C%20Sprengstoffen%20und%20Z%C3%BCndmitteln.md) | Verordnung über die Lagerung von Waffen, Sprengstoffen und Zündmitteln |  | 1983-03-24 | 1983-03-24 |
+| [350.340](350.340%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%E2%80%A6%20%28Waffengesetz%2C%20WG%2C%20GVV%20zum%20WG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 | GVV zum WG | 1999-01-01 | 1999-01-01 |
+| [350.345](350.345%20Ausf%C3%BChrungsbestimmungen%20zur%20grossr%C3%A4tlichen%E2%80%A6%20%28Waffengesetz%2C%20WG%2C%20RAB%20zur%20GVV%20zum%20WG%29.md) | Ausführungsbestimmungen zur grossrätlichen Vollziehungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition (Waffengesetz, WG) vom 20. Juni 1997 | RAB zur GVV zum WG | 1999-01-01 | 1999-01-01 |
 | [350.400](350.400%20Vereinbarung%20der%20Kantone%20Z%C3%BCrich%2C%20Glarus%2C%20Schaffhausen%2C%20Appenzell%20AR%2C%20Appenzell%20IR%2C%20St.%20Gallen%E2%80%A6.md) | Vereinbarung der Kantone Zürich, Glarus, Schaffhausen, Appenzell AR, Appenzell IR, St. Gallen, Graubünden und Thurgau über den Vollzug freiheitsentziehender Strafen und Massnahmen gemäss Schweizerischem Strafgesetzbuch und Versorgungen gemäss eidgenössischem und kantonalem Recht |  | 1989-01-01 | 1989-01-01 |
 | [350.410](350.410%20Ausf%C3%BChrungsbestimmungen%20zur%20ostschweizerischen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20freiheitsentziehender%E2%80%A6.md) | Ausführungsbestimmungen zur ostschweizerischen Vereinbarung über den Vollzug freiheitsentziehender Strafen und Massnahmen |  | 1995-11-17 | 1995-11-17 |
 | [350.450](350.450%20Verordnung%20%C3%BCber%20die%20Unterbringung%20und%20Betreuung%20der%20Untersuchungsgefangenen.md) | Verordnung über die Unterbringung und Betreuung der Untersuchungsgefangenen |  | 1995-05-01 | 1995-05-01 |
