@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -24,6 +24,7 @@
 | [126.515.21](126.515.21%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20f%C3%BCr%20Kost%20und%20Dienstwohnungen%20der%20Verwalter%20staatlicher%20Anstalten%E2%80%A6.md) | Verordnung über die Vergütung für Kost und Dienstwohnungen der Verwalter staatlicher Anstalten und der Verwalter- Ehepaare staatlicher Anstalten und Kosthäuser |  | 1996-01-01 | 1996-01-01 |
 | [126.515.813](126.515.813%20Verordnung%20%C3%BCber%20die%20Besoldung%20von%20Lehrkr%C3%A4ften%20mit%20Unterricht%20an%20verschiedenen%20kantonalen%20Schulen.md) | Verordnung über die Besoldung von Lehrkräften mit Unterricht an verschiedenen kantonalen Schulen |  | 1996-01-01 | 1996-01-01 |
 | [126.515.831.1](126.515.831.1%20Regulativ%20%C3%BCber%20Obliegenheiten%20und%20Entsch%C3%A4digungen%20der%20Inspektoren%20und%20Inspektorinnen%E2%80%A6.md) | Regulativ über Obliegenheiten und Entschädigungen der Inspektoren und Inspektorinnen an den Fortbildungsschulen sowie der Bezirks- Schulkommissionen |  | 1964-04-01 | 1964-04-01 |
+| [126.515.833.2](126.515.833.2%20Verordnung%20%C3%BCber%20Besoldung%20und%20Pflichtpensum%20der%20Rektoren%20und%20Prorektoren%20an%20Berufsschulen.md) | Verordnung über Besoldung und Pflichtpensum der Rektoren und Prorektoren an Berufsschulen |  | 1998-08-01 | 1998-08-01 |
 | [126.515.833.3](126.515.833.3%20Entsch%C3%A4digung%20f%C3%BCr%20Zusatzstunden%20der%20Lehrkr%C3%A4fte%20an%20den%20solothurnischen%20Berufsschulen.md) | Entschädigung für Zusatzstunden der Lehrkräfte an den solothurnischen Berufsschulen |  | 1974-01-01 | 1974-01-01 |
 | [126.515.833.31](126.515.833.31%20Verordnung%20%C3%BCber%20das%20Pflichtpensum%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Berufsschulen.md) | Verordnung über das Pflichtpensum für Lehrkräfte an den Berufsschulen |  | 1996-01-01 | 1996-01-01 |
 | [126.515.836.2](126.515.836.2%20Besoldung%20der%20Lehrkr%C3%A4fte%20an%20den%20kantonalen%20hauswirtschaftlichen%20Kursen.md) | Besoldung der Lehrkräfte an den kantonalen hauswirtschaftlichen Kursen |  | 1974-02-01 | 1974-02-01 |
