@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,5 @@
 | [152.1](152.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%20%28Regierungsratsgesetz%29.md) | Gesetz über die Organisation des Regierungsrates und der Verwaltung | Regierungsratsgesetz | 1998-07-01 | 1998-07-01 |
 | [152.12](152.12%20Reglement%20%C3%BCber%20die%20Information%20der%20%C3%96ffentlichkeit%20durch%20den%20Regierungsrat%E2%80%A6%20%28Informationsreglement%29.md) | Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die Verwaltung | Informationsreglement | 1980-05-01 | 1980-05-01 |
 | [152.3](152.3%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantone%20Obwalden%20und%20Nidwalden%E2%80%A6%20%28Gleichstellungsvereinbarung%29.md) | Vereinbarung über die Zusammenarbeit der Kantone Obwalden und Nidwalden zur Gleichstellung von Frau und Mann | Gleichstellungsvereinbarung | 2002-05-01 | 2002-05-01 |
+| [152.5](152.5%20Gesetz%20f%C3%BCr%20den%20Fall%20von%20Katastrophen%20und%20kriegerischen%20Ereignissen%20%28Notstandsgesetz%29.md) | Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen | Notstandsgesetz | 2004-01-01 | 2004-01-01 |
+| [152.51](152.51%20Verordnung%20zum%20Gesetz%20f%C3%BCr%20den%20Fall%20von%20Katastrophen%20und%20kriegerischen%20Ereignissen%20%28Notstandsverordnung%29.md) | Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen | Notstandsverordnung | 2004-01-01 | 2004-01-01 |
