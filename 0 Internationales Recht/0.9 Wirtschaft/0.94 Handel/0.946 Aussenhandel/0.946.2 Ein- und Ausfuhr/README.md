@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Erlasse
 
@@ -53,6 +53,7 @@
 | [0.946.294.411](0.946.294.411%20Notenaustausch%20zwischen%20der%20Regierung%20von%20Irland%20und%20der%20Regierung%20der%20Schweizerischen%E2%80%A6%20%281951%29.md) | Notenaustausch vom 26. Dezember 1951 zwischen der Regierung von Irland und der Regierung der Schweizerischen Eidgenossenschaft betreffend den Abschluss eines Handelsabkommens |  | 1951-12-26 | 1951-12-26 ([AS 1951 1367](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.491](0.946.294.491%20Gemeinsames%20Protokoll%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281956%29.md) | Gemeinsames Protokoll vom 14. September 1956 zwischen der Schweiz und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1956 1199](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
 | [0.946.294.491.1](0.946.294.491.1%20Briefwechsel%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281957%29.md) | Briefwechsel vom 28. März 1957 zwischen der Schweizerischen Eidgenossenschaft und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1959 311](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
+| [0.946.294.541](0.946.294.541%20Handelsvertrag%20mit%20Italien%20%281923%29.md) | Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1923-02-20 | 1983-12-31 ([AS 1984 167](https://fedlex.data.admin.ch/eli/oc/1984/167_167_167)) |
 | [0.946.294.541.1](0.946.294.541.1%20Zusatzprotokoll%20zum%20Handelsvertrag%20mit%20Italien%20%281933%29.md) | Zusatzprotokoll vom 30. Dezember 1933 zum Handelsvertrag vom 27. Januar 1923 zwischen der Schweiz und Italien |  | 1934-01-26 | 1934-01-26 ([AS 50 611](https://fedlex.data.admin.ch/eli/oc/50/611_631_691)) |
 | [0.946.294.541.41](0.946.294.541.41%20Abkommen%20mit%20Italien%20betreffend%20den%20Moscato%20naturale%20d%27Asti%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend den Moscato naturale d'Asti |  | 1970-04-10 | 1970-04-10 ([AS 1970 470](https://fedlex.data.admin.ch/eli/oc/1970/470_470_470)) |
 | [0.946.294.541.42](0.946.294.541.42%20Abkommen%20mit%20Italien%20betreffend%20einige%20Veltliner%20Weine%20%281969%29.md) | Abkommen vom 17. Juli 1969 zwischen der Schweiz und Italien betreffend einige Veltliner Weine |  | 1970-04-10 | 1970-04-10 ([AS 1970 472](https://fedlex.data.admin.ch/eli/oc/1970/472_472_472)) |
