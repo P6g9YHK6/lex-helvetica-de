@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -43,6 +43,14 @@
 | [141.1.43](141.1.43%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Corm%C3%A9rod%2C%20Cournillens%2C%20Courtion%20und%20Misery.md) | Dekret über den Zusammenschluss der Gemeinden Cormérod, Cournillens, Courtion und Misery |  | 1997-07-01 | 1997-07-01 |
 | [141.1.44](141.1.44%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Billens%20und%20Hennens.md) | Dekret über den Zusammenschluss der Gemeinden Billens und Hennens |  | 1998-07-01 | 1998-07-01 |
 | [141.1.45](141.1.45%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Corpataux%20und%20Magnedens.md) | Dekret über den Zusammenschluss der Gemeinden Corpataux und Magnedens |  | 1999-07-01 | 1999-07-01 |
+| [141.1.46](141.1.46%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Marsens%20und%20Vuippens.md) | Dekret über den Zusammenschluss der Gemeinden Marsens und Vuippens |  | 2001-01-01 | 2001-01-01 |
 | [141.1.47](141.1.47%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Gurmels%20und%20Kleingurmels.md) | Dekret über den Zusammenschluss der Gemeinden Gurmels und Kleingurmels |  | 2000-01-01 | 2000-01-01 |
 | [141.1.48](141.1.48%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Montagny-la-Ville%20und%20Montagny-les-Monts.md) | Dekret über den Zusammenschluss der Gemeinden Montagny-la-Ville und Montagny-les-Monts |  | 2000-01-01 | 2000-01-01 |
 | [141.1.49](141.1.49%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Grolley%20und%20Corsalettes.md) | Dekret über den Zusammenschluss der Gemeinden Grolley und Corsalettes |  | 2000-01-01 | 2000-01-01 |
+| [141.1.50](141.1.50%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Ecuvillens%20und%20Posieux.md) | Dekret über den Zusammenschluss der Gemeinden Ecuvillens und Posieux |  | 2001-01-01 | 2001-01-01 |
+| [141.1.51](141.1.51%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Avry-sur-Matran%20und%20Corjolens.md) | Dekret über den Zusammenschluss der Gemeinden Avry-sur-Matran und Corjolens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.52](141.1.52%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Lentigny%2C%20Lovens%20und%20Onnens.md) | Dekret über den Zusammenschluss der Gemeinden Lentigny, Lovens und Onnens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.53](141.1.53%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Chavannessous-Orsonnens%2C%20Orsonnens%2C%20Villargiroud%E2%80%A6.md) | Dekret über den Zusammenschluss der Gemeinden Chavannessous-Orsonnens, Orsonnens, Villargiroud und Villarsiviriaux |  | 2001-01-01 | 2001-01-01 |
+| [141.1.54](141.1.54%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Maules%2C%20Romanens%2C%20Rueyres-Treyfayes%20und%20S%C3%A2les.md) | Dekret über den Zusammenschluss der Gemeinden Maules, Romanens, Rueyres-Treyfayes und Sâles |  | 2001-01-01 | 2001-01-01 |
+| [141.1.55](141.1.55%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Bionnens%2C%20Mossel%2C%20Ursy%20und%20Vauderens.md) | Dekret über den Zusammenschluss der Gemeinden Bionnens, Mossel, Ursy und Vauderens |  | 2001-01-01 | 2001-01-01 |
+| [141.1.56](141.1.56%20Dekret%20%C3%BCber%20den%20Zusammenschluss%20der%20Gemeinden%20Gillarens%2C%20Promasens%20und%20Rue.md) | Dekret über den Zusammenschluss der Gemeinden Gillarens, Promasens und Rue |  | 2001-01-01 | 2001-01-01 |
