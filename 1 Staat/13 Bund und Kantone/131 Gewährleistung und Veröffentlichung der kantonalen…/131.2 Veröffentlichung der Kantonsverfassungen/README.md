@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2001-12-11 ([fga/1894/2_278_126_278](https://fedlex.data.admin.ch/eli/fga/1894/2_278_126_278)) |
 | [131.221](131.221%20Verfassung%20des%20Kantons%20Solothurn.md) | Verfassung des Kantons Solothurn, vom 8. Juni 1986 |  | 1988-01-01 | 2001-12-11 ([fga/1987/2_642_626_526](https://fedlex.data.admin.ch/eli/fga/1987/2_642_626_526)) |
 | [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2001-12-11 ([fga/1985/2_1157_1173_1041](https://fedlex.data.admin.ch/eli/fga/1985/2_1157_1173_1041)) |
+| [131.224.2](131.224.2%20Verfassung%20f%C3%BCr%20den%20Eidgen%C3%B6ssischen%20Stand%20Appenzell%20I.%20Rh.md) | Verfassung für den Eidgenössischen Stand Appenzell I. Rh., vom 24. November 1872 |  | 1873-04-27 | 2002-09-23 ([fga/1872/3_842_832_842](https://fedlex.data.admin.ch/eli/fga/1872/3_842_832_842)) |
