@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [188.21](188.21%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Katholischen%20Landeskirche%20des%20Kantons%20Thurgau%20%28LKV%29.md) | Gesetz über die Organisation der Katholischen Landeskirche des Kantons Thurgau | LKV | 1993-12-01 | 1993-12-01 |
 | [188.211](188.211%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Besoldungen%2C%20Taggelder%E2%80%A6%20%28Besoldungsverordnung%29.md) | Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen | Besoldungsverordnung | 2002-01-01 | 2002-01-01 |
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Errichtung%20des%20Pfarreibildungshauses%20in%20Fischingen.md) | Verordnung der Katholischen Synode betreffend die Errichtung des Pfarreibildungshauses in Fischingen |  | 1979-06-25 | 1979-06-25 |
+| [188.213](188.213%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20Schlichtungsstelle%E2%80%A6%20%28Personalombudsstelle%29.md) | Verordnung der Katholischen Synode betreffend Schlichtungsstelle für Personalfragen (Personalombudsstelle) |  | 2004-10-01 | 2004-10-01 |
 | [188.215](188.215%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Gemeindeseelsorge%20und%20die%20caritative%20Diakonie.md) | Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie |  | 1996-06-24 | 1996-08-17 |
 | [188.216](188.216%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Fremdsprachigenseelsorge%E2%80%A6%20%28FSS%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Fremdsprachigenseelsorge und die Organisation deren Verwaltung | FSS | 2004-01-01 | 2004-01-01 |
 | [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
