@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [614.159.11](614.159.11%20Steuerverordnung%20Nr.%2011%20-%20Zahlungserleichterungen%2C%20Erlass%20und%20Abschreibungen.md) | Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen |  | 1986-01-01 | 1986-01-01 |
 | [614.159.12](614.159.12%20Steuerverordnung%20Nr.%2012%20-%20Berufliche%20Vorsorge.md) | Steuerverordnung Nr. 12: Berufliche Vorsorge |  | 1995-01-01 | 1995-01-01 |
 | [614.159.15](614.159.15%20Steuerverordnung%20Nr.%2015%20-%20Bemessung%20des%20Mietwertes%20der%20eigenen%20Wohnung.md) | Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung |  | 1993-01-01 | 1993-01-01 |
+| [614.159.16](614.159.16%20Steuerverordnung%20Nr.%2016%20-%20Unterhalts-%2C%20Betriebs-%20und%20Verwaltungskosten%20von%20Liegenschaften%E2%80%A6.md) | Steuerverordnung Nr. 16: Unterhalts-, Betriebs- und Verwaltungskosten von Liegenschaften im Privatvermögen |  | 1995-01-01 | 1995-01-01 |
 | [614.159.17](614.159.17%20Steuerverordnung%20Nr.%2017%20-%20Bemessung%20des%20Waldertrages.md) | Steuerverordnung Nr. 17: Bemessung des Waldertrages |  | 1986-01-01 | 1986-01-01 |
 | [614.159.18](614.159.18%20Steuerverordnung%20Nr.%2018%20-%20Besteuerung%20nach%20dem%20Aufwand.md) | Steuerverordnung Nr. 18: Besteuerung nach dem Aufwand |  | 1986-07-01 | 1986-07-01 |
