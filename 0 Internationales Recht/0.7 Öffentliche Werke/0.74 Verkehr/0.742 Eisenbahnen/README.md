@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.742.1](0.742.1%20Bau%20und%20Betrieb/) | Bau und Betrieb | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.742.1%20Bau%20und%20Betrieb/0.742.14%20Besondere%20Bestimmungen/">0.742.14</a> Besondere Bestimmungen (13)</details> |
+| [0.742.1](0.742.1%20Bau%20und%20Betrieb/) | Bau und Betrieb | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.742.1%20Bau%20und%20Betrieb/0.742.14%20Besondere%20Bestimmungen/">0.742.14</a> Besondere Bestimmungen (14)</details> |
