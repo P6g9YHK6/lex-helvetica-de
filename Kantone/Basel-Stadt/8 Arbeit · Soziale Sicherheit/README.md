@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,5 @@
 |---|---|---|
 | [81](81%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Arbeit/819%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">819</a> Arbeitsmarkt und Arbeitsbeschaffung (3)</details> |
 | [82](82%20Familienzulagen%20f%C3%BCr%20Arbeitnehmende/) | Familienzulagen für Arbeitnehmende | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="82%20Familienzulagen%20f%C3%BCr%20Arbeitnehmende/820.500%20Reglement%20%C3%BCber%20die%20Familienausgleichskasse%20Basel-Stadt.md">820.500</a> Reglement über die Familienausgleichskasse Basel-Stadt</details> |
+| [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Ausgleichskassen/">831</a> Ausgleichskassen (1)</details> |
 | [86](86%20Soziale%20Wohnungsvorsorge%20%C2%B7%20Heime%20%C2%B7%20Behindertenhilfe/) | Soziale Wohnungsvorsorge · Heime · Behindertenhilfe | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Soziale%20Wohnungsvorsorge%20%C2%B7%20Heime%20%C2%B7%20Behindertenhilfe/869%20Heime%20%C2%B7%20Alterswohnungen%20%C2%B7%20Behindertenhilfe/">869</a> Heime · Alterswohnungen · Behindertenhilfe (7)</details> |
