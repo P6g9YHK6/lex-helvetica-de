@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [625.413](625.413%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20f%C3%BCr%20Arbeits-%20und%20Hauswirtschaftslehrerinnen.md) | Reglement über die Diplomprüfungen für Arbeits- und Hauswirtschaftslehrerinnen |  | 1990-07-04 | 1990-07-04 |
 | [625.511](625.511%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20das%20Kinderg%C3%A4rtnerinnenseminar%20im%20Kanton%20Schwyz.md) | Reglement über die Aufnahme in das Kindergärtnerinnenseminar im Kanton Schwyz |  | 1999-08-01 | 1999-08-01 |
 | [625.512](625.512%20Reglement%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20am%20Kinderg%C3%A4rtnerinnenseminar%20im%20Kanton%20Schwyz.md) | Reglement über die Notengebung und die Promotion am Kindergärtnerinnenseminar im Kanton Schwyz |  | 1999-08-01 | 1999-08-01 |
+| [625.513](625.513%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20f%C3%BCr%20Kinderg%C3%A4rtnerinnen.md) | Reglement über die Diplomprüfungen für Kindergärtnerinnen |  | 2001-12-13 | 2001-12-13 |
