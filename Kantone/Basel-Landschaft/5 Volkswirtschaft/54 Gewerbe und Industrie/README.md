@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2001-09-01 |
+| [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz, RTG | 2005-01-31 | 2005-01-31 |
 | [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |
