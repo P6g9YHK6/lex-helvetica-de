@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.1](382.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Dekret zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
+| [382.2](382.2%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [386.1](386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck.md) | Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck |  | 1870-04-19 | 1870-04-19 |
 | [386.2](386.2%20Landratsbeschluss%20betreffend%20die%20Ben%C3%BCtzung%20von%20Strassenterrain%20zum%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Landratsbeschluss betreffend die Benützung von Strassenterrain zum Bau und Betrieb einer Birsigtalbahn |  | 1975-01-01 | 1975-01-01 |
 | [386.5](386.5%20Landratsbeschluss%20betreffend%20Ben%C3%BCtzung%20von%20Strassenterrain%20zum%20Bau%20und%20Betrieb%E2%80%A6.md) | Landratsbeschluss betreffend Benützung von Strassenterrain zum Bau und Betrieb der basellandschaftlichen Überlandbahn Strecke St. Jakob–Muttenz |  | 1975-01-01 | 1975-01-01 |
