@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-04 |
+| [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-15 ([OW OGS 1997, 064 - LB XXIV, 255](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1338/pdf_file)) |
 | [134.13](134.13%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeitsvoraussetzungen%20f%C3%BCr%20Gerichtsbeh%C3%B6rden%20%28VWG%29.md) | Verordnung über die Wählbarkeitsvoraussetzungen für Gerichtsbehörden | VWG | 1997-02-15 | 1997-02-15 |
 | [134.14](134.14%20Verordnung%20%C3%BCber%20das%20Verwaltungsgerichtsverfahren%20%28VGV%29.md) | Verordnung über das Verwaltungsgerichtsverfahren | VGV | 1997-02-15 | 1997-02-15 |
