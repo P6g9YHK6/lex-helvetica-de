@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [836.1](836.1%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28FZG%29.md) | Gesetz über die Familienzulagen | FZG | 1991-03-01 | 2004-04-01 ([FR 2004_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2363/pdf_file)) |
 | [836.11](836.11%20Ausf%C3%BChrungsreglement%20zum%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28ARFZG%29.md) | Ausführungsreglement zum Gesetz vom 26. September 1990 über die Familienzulagen | ARFZG | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [836.14](836.14%20Verordnung%20%C3%BCber%20die%20H%C3%B6he%20der%20Familienzulagen.md) | Verordnung über die Höhe der Familienzulagen |  | 2005-01-01 | 2005-01-01 |
 | [836.3](836.3%20Gesetz%20%C3%BCber%20die%20Mutterschaftsbeitr%C3%A4ge%20%28MBG%29.md) | Gesetz über die Mutterschaftsbeiträge | MBG | 2003-01-01 | 2003-01-01 |
 | [836.31](836.31%20Reglement%20%C3%BCber%20die%20Mutterschaftsbeitr%C3%A4ge%20%28MBR%29.md) | Reglement über die Mutterschaftsbeiträge | MBR | 2003-01-01 | 2003-01-01 |
 | [836.52](836.52%20Beschluss%20betreffend%20die%20Beteiligung%20der%20Gemeinden%20an%20der%20Finanzierung%E2%80%A6%20%28eidgen%C3%B6ssische%20Regelung%29.md) | Beschluss betreffend die Beteiligung der Gemeinden an der Finanzierung der Familienzulagen an landwirtschaftliche Arbeitnehmer und Bergbauern (eidgenössische Regelung) |  | 1996-07-01 | 1996-07-01 |
