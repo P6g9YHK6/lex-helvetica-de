@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -35,6 +35,7 @@
 | [0.142.114.631](0.142.114.631%20Niederlassungs-%20und%20Handelsvertrag%20mit%20Japan%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungs- und Handelsvertrag vom 21. Juni 1911 zwischen der Schweiz und Japan (mit Unterzeichnungsprotokoll) |  | 1911-12-21 | 1911-12-21 ([AS 28 63](https://fedlex.data.admin.ch/eli/oc/28/63_65_63)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
+| [0.142.116.364](0.142.116.364%20Notenwechsel%20mit%20den%20Niederlanden%20%C3%BCber%20die%20Niederlassungsbewilligung%20f%C3%BCr%20Angeh%C3%B6rige%20der%20beiden%E2%80%A6%20%281935%29.md) | Notenwechsel vom 16. Februar 1935 zwischen der Schweiz und den Niederlanden über die Niederlassungsbewilligung für Angehörige der beiden Staaten, die seit fünf Jahren ununterbrochen im andern Staat wohnen |  | 1935-02-16 | 1935-02-16 ([AS 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.117.631](0.142.117.631%20Freundschaftsvertrag%20mit%20der%20T%C3%BCrkei%20%281925%29.md) | Freundschaftsvertrag vom 19. September 1925 zwischen der Schweiz und der Türkei |  | 1927-04-23 | 1927-04-23 ([AS 43 98](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
