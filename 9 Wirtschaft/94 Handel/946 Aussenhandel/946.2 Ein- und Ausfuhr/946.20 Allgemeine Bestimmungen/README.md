@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,7 +15,6 @@
 | [946.203](946.203%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Personen%20und%20Organisationen%20mit%20Verbindungen%20zu%20Usama%20bin%E2%80%A6.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban |  | 2000-10-03 | 2003-03-27 ([AS 2003 731](https://fedlex.data.admin.ch/eli/oc/2003/142)) |
 | [946.206](946.206%20Verordnung%20%C3%BCber%20Wirtschaftsmassnahmen%20gegen%C3%BCber%20der%20Republik%20Irak.md) | Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak |  | 1990-08-07 | 2003-07-03 ([AS 2003 2207](https://fedlex.data.admin.ch/eli/oc/2003/327)) |
 | [946.207](946.207%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Bundesrepublik%20Jugoslawien.md) | Verordnung über Massnahmen gegenüber der Bundesrepublik Jugoslawien |  | 1999-07-16 | 2003-01-01 ([AS 2002 3961](https://fedlex.data.admin.ch/eli/oc/2002/629)) |
-| [946.208](946.208%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Libyen.md) | Verordnung vom 12. Januar 1994 über Massnahmen gegenüber Libyen |  | 1994-01-13 | 1999-04-08 ([AS 1999 1544](https://fedlex.data.admin.ch/eli/oc/1999/233)) |
 | [946.208.1](946.208.1%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 27. Juni 2001 über Massnahmen gegenüber Liberia |  | 2001-06-28 | 2003-07-09 ([AS 2003 2185](https://fedlex.data.admin.ch/eli/oc/2003/323)) |
 | [946.208.2](946.208.2%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Myanmar |  | 2000-10-03 | 2003-01-01 ([AS 2002 3966](https://fedlex.data.admin.ch/eli/oc/2002/632)) |
 | [946.209](946.209%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Sierra%20Leone.md) | Verordnung vom 8. Dezember 1997 über Massnahmen gegenüber Sierra Leone |  | 1997-12-16 | 2003-01-01 ([AS 2002 3968](https://fedlex.data.admin.ch/eli/oc/2002/633)) |
