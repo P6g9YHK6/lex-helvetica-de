@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [612.0](612.0%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2003-01-01 | 2003-01-01 |
-| [612.3](612.3%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20kantonalen%20Anteils%20am%20Gewinn%E2%80%A6%20%28Sportfondsverordnung%29.md) | Verordnung über die Verwendung des kantonalen Anteils am Gewinn der Sport-Toto-Gesellschaft | Sportfondsverordnung | 1994-06-28 | 1994-06-28 |
+| [612.3](612.3%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20kantonalen%20Sport-Toto-Gelder%20%28Sportfondsverordnung%29.md) | Verordnung über die Verwendung der kantonalen Sport-Toto-Gelder | Sportfondsverordnung | 1994-06-28 | 2004-11-16 |
