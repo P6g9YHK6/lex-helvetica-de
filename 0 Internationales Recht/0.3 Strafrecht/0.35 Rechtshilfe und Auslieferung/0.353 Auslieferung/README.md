@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.353.3](0.353.3%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20des%20Terrorismus%20%281977%29.md) | Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus |  | 1983-08-20 | 1983-08-20 ([AS 1983 1041](https://fedlex.data.admin.ch/eli/oc/1983/1041_1041_1041)) |
 | [0.353.916.31](0.353.916.31%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%281972%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung |  | 1974-12-14 | 1974-12-14 ([AS 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
+| [0.353.917.2](0.353.917.2%20Vertrag%20mit%20Belgien%20%C3%BCber%20die%20gegenseitige%20Auslieferung%20von%20Verbrechern%20%281874%29.md) | Vertrag vom 13. Mai 1874 zwischen der Schweiz und Belgien über die gegenseitige Auslieferung von Verbrechern |  | 1874-07-20 | 1984-11-01 ([AS 1984 1231](https://fedlex.data.admin.ch/eli/oc/1984/1231_1231_1231)) |
 | [0.353.917.21](0.353.917.21%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-belgischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281938%29.md) | Notenaustausch vom 13./14. Mai 1938 über die Ausdehnung des schweizerisch-belgischen Auslieferungsvertrages auf den belgischen Kongo und die Territorien von Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([AS 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
 | [0.353.928.9](0.353.928.9%20Notenaustausch%20betreffend%20die%20Anwendung%20mit%20der%20C%C3%B4te%20d%27Ivoire%20des%20Vertrags%20mit%20Frankreich%E2%80%A6%20%281988%29.md) | Notenaustausch vom 24. Mai/6. Juni 1988 betreffend die Anwendung zwischen der Schweiz und der Côte d'Ivoire des Vertrags vom 9. Juli 1869 zwischen der Schweiz und Frankreich über gegenseitige  Auslieferung von Verbrechern |  | 1960-08-07 | 1960-08-07 ([AS 1988 1297](https://fedlex.data.admin.ch/eli/oc/1988/1297_1297_1297)) |
 | [0.353.932.3](0.353.932.3%20%C3%9Cbereinkunft%20mit%20Salvador%20betreffend%20die%20gegenseitige%20Auslieferung%20von%20Verbrechern%20%281883%29.md) | Übereinkunft vom 30. Oktober 1883 zwischen der Schweiz und Salvador betreffend die gegenseitige Auslieferung von Verbrechern |  | 1885-07-01 | 1885-07-01 ([AS 7 694](https://fedlex.data.admin.ch/eli/oc/7/694_637_694)) |
