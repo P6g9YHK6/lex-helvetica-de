@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,4 @@
 | [172.056.11](172.056.11%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28V%C3%B6B%29.md) | Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB) | VöB | 1996-01-01 | 2002-06-01 ([AS 2002 886](https://fedlex.data.admin.ch/eli/oc/2002/157)) |
 | [172.056.111](172.056.111%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Nichtunterstellung%20unter%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Verordnung des UVEK vom 18. Juli 2002 über die Nichtunterstellung unter das öffentliche Beschaffungswesen |  | 2002-09-01 | 2002-09-01 ([AS 2002 2663](https://fedlex.data.admin.ch/eli/oc/2002/369)) |
 | [172.056.12](172.056.12%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20Schwellenwerte%20im%20%C3%B6ffentlichen%20Beschaffungswesen%20f%C3%BCr%20das%20Jahr%202005.md) | Verordnung vom 2. November 2004 über die Anpassung der Schwellenwerte im öffentlichen Beschaffungswesen für das Jahr 2005 |  | 2005-01-01 | 2005-01-01 ([AS 2005 1](https://fedlex.data.admin.ch/eli/oc/2005/1)) |
-| [172.057.31](172.057.31%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Leih-%20und%20Repr%C3%A4sentationsfahrzeugen%20durch%20Bedienstete%20des%20Bundes.md) | Verordnung vom 21. November 1990 über die Benützung von Leih- und Repräsentationsfahrzeugen durch Bedienstete des Bundes |  | 1990-12-01 | 2000-01-01 ([AS 2000 198](https://fedlex.data.admin.ch/eli/oc/2000/35)) |
 | [172.058.41](172.058.41%20Verordnung%20%C3%BCber%20die%20Zuteilung%20von%20Parkpl%C3%A4tzen%20in%20der%20Bundesverwaltung.md) | Verordnung vom 20. Mai 1992 über die Zuteilung von Parkplätzen in der Bundesverwaltung |  | 1992-09-01 | 2003-01-01 ([AS 2002 4149](https://fedlex.data.admin.ch/eli/oc/2002/667)) |
