@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [312.320](312.320%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20ge%C3%A4nderten%20Interkantonalen%20Vereinbarung%20betreffend%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen |  | 1995-10-25 | 1995-10-25 |
 | [312.421](312.421%20Veterin%C3%A4rverordnung%20%28VetV%29.md) | Veterinärverordnung | VetV | 1992-01-01 | 1992-01-01 |
 | [312.610](312.610%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schwyz%20zur%20interkantonalen%20%C3%9Cbereinkunft%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zur interkantonalen Übereinkunft betreffend den Viehhandel |  | 1944-01-01 | 1944-01-01 |
 | [312.610.1](312.610.1%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1944-01-01 | 1967-05-29 |
