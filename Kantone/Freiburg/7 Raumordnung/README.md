@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [75](75%20%C3%96ffentliche%20Sachen/) | Öffentliche Sachen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20%C3%96ffentliche%20Sachen/750%20Allgemeine%20Bestimmungen/">750</a> Allgemeine Bestimmungen (2)<br>📂 <a href="75%20%C3%96ffentliche%20Sachen/753%20Seen%20und%20Fl%C3%BCsse/">753</a> Seen und Flüsse (1)</details> |
 | [76](76%20Enteignung/) | Enteignung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="76%20Enteignung/76.1%20Gesetz%20%C3%BCber%20die%20Enteignung%20%28EntG%29.md">76.1</a> Gesetz über die Enteignung<br>📄 <a href="76%20Enteignung/76.16%20Tarif%20betreffend%20die%20Verfahrenskosten%20im%20Enteignungsverfahren.md">76.16</a> Tarif betreffend die Verfahrenskosten im Enteignungsverfahren<br>📄 <a href="76%20Enteignung/76.17%20Tarif%20betreffend%20die%20Parteikosten%20im%20Enteignungsverfahren.md">76.17</a> Tarif betreffend die Parteikosten im Enteignungsverfahren<br>📄 <a href="76%20Enteignung/76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">76.61</a> Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung</details> |
 | [77](77%20Energie/) | Energie | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Energie/770%20Allgemeine%20Bestimmungen/">770</a> Allgemeine Bestimmungen (1)<br>📂 <a href="77%20Energie/773%20Wasserkr%C3%A4fte/">773</a> Wasserkräfte (1)<br>📂 <a href="77%20Energie/775%20Fl%C3%BCssige%20und%20gasf%C3%B6rmige%20Brennstoffe/">775</a> Flüssige und gasförmige Brennstoffe (1)</details> |
-| [78](78%20Verkehr/) | Verkehr | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20Strassenverkehr/">781</a> Strassenverkehr (3)<br>📂 <a href="78%20Verkehr/782%20Eisenbahnen/">782</a> Eisenbahnen (1)<br>📂 <a href="78%20Verkehr/784%20Seilbahnen/">784</a> Seilbahnen (1)<br>📂 <a href="78%20Verkehr/785%20Schifffahrt/">785</a> Schifffahrt (2)</details> |
+| [78](78%20Verkehr/) | Verkehr | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/781%20Strassenverkehr/">781</a> Strassenverkehr (3)<br>📂 <a href="78%20Verkehr/782%20Eisenbahnen/">782</a> Eisenbahnen (1)<br>📂 <a href="78%20Verkehr/784%20Seilbahnen/">784</a> Seilbahnen (1)<br>📂 <a href="78%20Verkehr/785%20Schifffahrt/">785</a> Schifffahrt (3)</details> |
