@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [164.320](164.320%20Verordnung%20betreffend%20Lohnzahlung%20an%20definitiv%20angestellte%20Mitarbeiter%20des%20Kantons%20Basel-Stadt%E2%80%A6.md) | Verordnung betreffend Lohnzahlung an definitiv angestellte Mitarbeiter des Kantons Basel-Stadt während des Militärdienstes |  | 1976-02-03 | 1976-02-03 |
 | [164.360](164.360%20Verordnung%20betreffend%20Anwendbarkeit%20des%20Lohngesetzes%20auf%20nicht%20definitiv%20Besch%C3%A4ftigte%20oder%20nur%E2%80%A6.md) | Verordnung betreffend Anwendbarkeit des Lohngesetzes auf nicht definitiv Beschäftigte oder nur nebenamtlich im Staatsdienst tätige Mitarbeiterinnen und Mitarbeiter |  | 1995-07-23 | 1995-07-23 |
 | [164.440](164.440%20Verordnung%20betreffend%20Entsch%C3%A4digung%20der%20Stellvertretung%20bei%20Abwesenheit%E2%80%A6%20%28Stellvertretungsverordnung%29.md) | Verordnung betreffend Entschädigung der Stellvertretung bei Abwesenheit von Mitarbeitern und Mitarbeiterinnen des Kantons Basel-Stadt | Stellvertretungsverordnung | 1998-03-01 | 1998-03-01 |
+| [164.520](164.520%20Verordnung%20betreffend%20Festlegung%20der%20L%C3%B6hne%20von%20Lehrpersonen%20als%20Aushilfen%20sowie%E2%80%A6.md) | Verordnung betreffend Festlegung der Löhne von Lehrpersonen als Aushilfen sowie für Stellvertretungen |  | 2003-08-01 | 2003-08-01 |
 | [164.540](164.540%20Verordnung%20betreffend%20Mischpensen.md) | Verordnung betreffend Mischpensen |  | 1997-08-01 | 1997-08-01 |
 | [164.560](164.560%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Kantonalen%20Lehrerseminar.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Kantonalen Lehrerseminar |  | 1974-01-01 | 1974-01-01 |
 | [164.620](164.620%20Verordnung%20betreffend%20die%20Kollegiengeldentsch%C3%A4digung%20f%C3%BCr%20ausserordentliche%20Professoren%E2%80%A6.md) | Verordnung betreffend die Kollegiengeldentschädigung für ausserordentliche Professoren, Ehrendozenten, Privatdozenten und emeritierte Dozenten ohne bezahlten Lehrauftrag |  | 1980-10-01 | 1980-10-01 |
