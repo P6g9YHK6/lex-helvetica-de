@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Erlasse
 
@@ -69,3 +69,4 @@
 | [0.975.278.9](0.975.278.9%20Abkommen%20mit%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%281992%29.md) | Abkommen vom 3. Juli 1992 zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Vietnam über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-12-03 | 1992-12-03 ([AS 1999 1646](https://fedlex.data.admin.ch/eli/oc/1999/250)) |
 | [0.975.282.1](0.975.282.1%20Abkommen%20mit%20der%20Republik%20Zaire%20betreffend%20den%20Schutz%20und%20die%20F%C3%B6rderung%20von%20Investitionen%20%281972%29.md) | Abkommen vom 10. März 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zaire betreffend den Schutz und die Förderung von Investitionen |  | 1973-05-10 | 1973-05-10 ([AS 1973 982](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
 | [0.975.282.3](0.975.282.3%20Abkommen%20mit%20der%20Republik%20Sambia%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281994%29.md) | Abkommen vom 3. August 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Sambia über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1995-03-07 | 1995-03-07 ([AS 1998 2607](https://fedlex.data.admin.ch/eli/oc/1998/2607_2607_2607)) |
+| [0.975.282.7](0.975.282.7%20Abkommen%20mit%20der%20Republik%20Simbabwe%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 15. August 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Simbabwe über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 2001-02-09 | 2001-02-09 ([AS 2003 291](https://fedlex.data.admin.ch/eli/oc/2003/57)) |
