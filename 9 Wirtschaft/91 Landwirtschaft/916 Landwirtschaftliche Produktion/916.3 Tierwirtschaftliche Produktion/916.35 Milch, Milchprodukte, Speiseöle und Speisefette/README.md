@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [916.350.21](916.350.21%20Verordnung%20des%20EVD%20%C3%BCber%20die%20H%C3%B6he%20der%20Beihilfen%20f%C3%BCr%20Milchprodukte%20sowie%20%C3%BCber%20Vorschriften%E2%80%A6.md) | Verordnung des EVD über die Höhe der Beihilfen für Milchprodukte sowie über Vorschriften für den Buttersektor und die Einfuhr von Vollmilchpulver |  | 1999-05-01 | 2000-05-01 ([AS 2000 1140](https://fedlex.data.admin.ch/eli/oc/2000/185)) |
 | [916.350.3](916.350.3%20Verordnung%20f%C3%BCr%20den%20%C3%9Cbergang%20zur%20neuen%20Milchmarktordnung%20%28%C3%9Cbergangsverordnung%20Milch%29.md) | Verordnung vom 7. Dezember 1998 für den Übergang zur neuen Milchmarktordnung (Übergangsverordnung Milch) |  | 1999-05-01 | 2000-01-01 ([AS 2000 408](https://fedlex.data.admin.ch/eli/oc/2000/88)) |
 | [916.351.021.1](916.351.021.1%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20Milchproduktion.md) | Verordnung über die Qualitätssicherung bei der Milchproduktion |  | 1999-05-01 | 2000-11-01 ([AS 2000 2707](https://fedlex.data.admin.ch/eli/oc/2000/448)) |
+| [916.351.021.2](916.351.021.2%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20industriellen%20Milchverarbeitung.md) | Verordnung über die Qualitätssicherung bei der industriellen Milchverarbeitung |  | 1999-05-01 | 2000-11-01 ([AS 2000 2708](https://fedlex.data.admin.ch/eli/oc/2000/449)) |
 | [916.357.1](916.357.1%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Buttereinfuhr.md) | Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr |  | 1999-05-01 | 2000-11-01 ([AS 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
