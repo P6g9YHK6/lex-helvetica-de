@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.2.11](211.2.11%20Zivilstandsreglement%20%28ZStR%29.md) | Zivilstandsreglement | ZStR | 1987-01-01 | 1990-01-01 |
+| [211.2.11](211.2.11%20Zivilstandsreglement%20%28ZStR%29.md) | Zivilstandsreglement | ZStR | 1987-01-01 | 1990-10-02 |
