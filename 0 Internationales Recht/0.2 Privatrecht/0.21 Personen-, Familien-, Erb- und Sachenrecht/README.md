@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [0.211.112.445.4](0.211.112.445.4%20Vereinbarung%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Verzicht%20auf%20die%20Beglaubigung%E2%80%A6%20%281966%29.md) | Vereinbarung vom 16. November 1966 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Verzicht auf die Beglaubigung, den Austausch von Zivilstandsurkunden und die Vorlage der zur Eheschliessung erforderlichen Zeugnisse |  | 1968-10-01 | 1968-10-01 ([AS 1968 937](https://fedlex.data.admin.ch/eli/oc/1968/937_977_893)) |
 | [0.211.112.491.1](0.211.112.491.1%20%C3%9Cbereinkommen%20mit%20den%20Bodensee-Uferstaaten%20betreffend%20das%20Verfahren%20bei%20Beurkundung%20von%20Geburts%E2%80%A6%20%281878%29.md) | Übereinkommen vom 29. November 1878 zwischen der Schweiz und den Bodensee-Uferstaaten  betreffend das Verfahren bei Beurkundung von Geburts- und Sterbefällen auf dem Bodensee oder wenn eine Leiche aus dem See aufgenommen wird |  | 1880-03-16 | 1880-03-16 ([AS 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
 | [0.211.222.1](0.211.222.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Feststellung%20der%20m%C3%BCtterlichen%20Abstammung%20ausserhalb%20der%20Ehe%20geborener%E2%80%A6%20%281962%29.md) | Übereinkommen vom 12. September 1962 über die Feststellung der mütterlichen Abstammung ausserhalb der Ehe geborener Kinder |  | 1964-04-23 | 1964-04-23 ([AS 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
+| [0.211.230.01](0.211.230.01%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20von%20Entscheidungen%E2%80%A6%20%281980%29.md) | Europäisches Übereinkommen vom 20. Mai 1980 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechtes |  | 1984-01-01 | 1994-08-01 ([AS 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.231.022](0.211.231.022%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20in%20Vormundschaftssachen%20%281914%29.md) | Erklärung vom 26. Juni 1914 zwischen der Schweiz und dem Deutschen Reich über den Geschäftsverkehr in Vormundschaftssachen |  | 1914-10-01 | 1914-10-01 ([AS 30 277](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
