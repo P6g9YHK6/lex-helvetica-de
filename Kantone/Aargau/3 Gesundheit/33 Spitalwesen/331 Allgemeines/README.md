@@ -1,0 +1,12 @@
+# 📂 AG 331: Allgemeines
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [331.100](331.100%20Gesetz%20%C3%BCber%20den%20Bau%2C%20Ausbau%20und%20Betrieb%20sowie%20die%20Finanzierung%20der%20Spit%C3%A4ler%E2%80%A6%20%28Spitalgesetz%29.md) | Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime | Spitalgesetz | 2004-01-01 | 2004-01-01 |
+| [331.210](331.210%20Dekret%20%C3%BCber%20das%20Verfahren%20gem%C3%A4ss%20%C2%A7%2018%20Spitalgesetz%20%28VD-SpiG%29.md) | Dekret über das Verfahren gemäss § 18 Spitalgesetz | VD-SpiG | 2004-01-01 | 2004-01-01 |
