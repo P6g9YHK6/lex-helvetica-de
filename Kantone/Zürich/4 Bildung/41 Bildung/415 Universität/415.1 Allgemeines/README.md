@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
 | [415.165](415.165%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Forschungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Verwendung des Forschungskredits der Universität Zürich |  | 2001-06-11 | 2001-06-11 |
+| [415.166](415.166%20Richtlinien%20%C3%BCber%20die%20Verwendung%20des%20Nachwuchsf%C3%B6rderungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Richtlinien über die Verwendung des Nachwuchsförderungskredits der Universität Zürich |  | 2003-02-24 | 2003-02-24 |
 | [415.17](415.17%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Ausbildungskosten%20von%20universit%C3%A4ren%E2%80%A6%20%28Beitritt%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung, IUV) (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 1998-04-01 |
 | [415.171](415.171%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20schweizerischen%E2%80%A6%20%28Hochschulkonkordat%29.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über den schweizerischen Hochschulbereich (Hochschulkonkordat) |  | 2000-07-26 | 2000-07-26 |
 | [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
