@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [0.946.291.541](0.946.291.541%20Handels-%20und%20Zahlungsabkommen%20mit%20der%20Republik%20Argentinien%20%281957%29.md) | Handels- und Zahlungsabkommen vom 25. November 1957 zwischen der Schweiz und der Republik Argentinien |  | 1957-11-26 | 1957-11-26 ([AS 1958 38](https://fedlex.data.admin.ch/eli/oc/1958/38_38_42)) |
 | [0.946.291.631](0.946.291.631%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Warenaustausch%20und%20den%20Zahlungsverkehr%20%281954%29.md) | Abkommen vom 15. September 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Warenaustausch und den Zahlungsverkehr |  | 1954-09-15 | 1954-09-15 ([AS 1954 981](https://fedlex.data.admin.ch/eli/oc/1954/981_1005_901)) |
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
+| [0.946.291.741](0.946.291.741%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281966%29.md) | Abkommen vom 20. April 1966 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Dahome |  | 1973-10-06 | 1973-10-06 ([AS 1973 1540](https://fedlex.data.admin.ch/eli/oc/1973/1540_1540_1540)) |
 | [0.946.291.981](0.946.291.981%20Provisorisches%20Handelsabkommen%20mit%20Brasilien%20%281936%29.md) | Provisorisches Handelsabkommen vom 24. Juli 1936 zwischen der Schweiz und Brasilien |  | 1936-08-01 | 1936-08-01 ([AS 52 647](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.161](0.946.292.161%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281969%29.md) | Abkommen vom 6. Mai 1969 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Obervolta |  | 1969-09-15 | 1969-09-15 ([AS 1969 1060](https://fedlex.data.admin.ch/eli/oc/1969/1060_1084_1082)) |
 | [0.946.292.271](0.946.292.271%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281963%29.md) | Abkommen vom 28. Januar 1963 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Kamerun |  | 1964-04-06 | 1964-04-06 ([AS 1964 403](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
