@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [897c](897c%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Erwerbs%20und%20der%20Erschliessung%20von%20Land%20f%C3%BCr%20den%20Wohnungsbau.md) | Verordnung über die Förderung des Erwerbs und der Erschliessung von Land für den Wohnungsbau | Verordnung III zum Gesetz über Wohnbau- und Eigentumsförderung | 1989-04-01 | 1989-04-01 |
 | [897m](897m%20Dekret%20%C3%BCber%20Massnahmen%20zur%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Dekret über Massnahmen zur Wohnbau- und Eigentumsförderung |  | 1984-02-02 | 1984-02-02 |
 | [897n](897n%20Dekret%20%C3%BCber%20die%20Bewilligung%20finanzieller%20Mittel%20zur%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md) | Dekret über die Bewilligung finanzieller Mittel zur Wohnbau- und Eigentumsförderung |  | 1986-08-31 | 1986-08-31 |
