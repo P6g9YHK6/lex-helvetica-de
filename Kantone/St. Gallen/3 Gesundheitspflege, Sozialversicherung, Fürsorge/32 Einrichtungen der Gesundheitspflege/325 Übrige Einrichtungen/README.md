@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [325.211](325.211%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%20f%C3%BCr%20Drogenabh%C3%A4ngige%20Lutzenberg%20%28Drogenheim%29.md) | Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1982-07-01 | 1982-07-01 |
 | [325.211.1](325.211.1%20Ausf%C3%BChrungsbestimmungen%20zur%20Vereinbarung%20%C3%BCber%20das%20Rehabilitationszentrum%E2%80%A6%20%28Drogenheim%29.md) | Ausführungsbestimmungen zur Vereinbarung über das Rehabilitationszentrum für Drogenabhängige Lutzenberg (Drogenheim) |  | 1983-05-01 | 1983-05-01 |
 | [325.31](325.31%20Verordnung%20%C3%BCber%20den%20Friedrich-Bartholme-Fond.md) | Verordnung über den Friedrich-Bartholme-Fond |  | 1976-01-01 | 1976-01-01 |
+| [325.41](325.41%20Grossratsbeschluss%20%C3%BCber%20die%20Tagesklinik%20f%C3%BCr%20psychisch%20kranke%20Erwachsene.md) | Grossratsbeschluss über die Tagesklinik für psychisch kranke Erwachsene |  | 1996-01-01 | 1996-01-01 |
 | [325.71](325.71%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Ostschweizerischen%20Pleoptik-%20und%20Orthoptikschule%20durch%E2%80%A6.md) | Grossratsbeschluss über die Übernahme der Ostschweizerischen Pleoptik- und Orthoptikschule durch den Staat |  | 1988-01-01 | 1988-01-01 |
 | [325.912](325.912%20Grossratsbeschluss%20%C3%BCber%20die%20Staatsbeitr%C3%A4ge%20an%20Ausbau%20und%20Betrieb%20des%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Grossratsbeschluss über die Staatsbeiträge an Ausbau und Betrieb des Ostschweizerischen Säuglings- und Kinderspitals St.Gallen |  | 1985-09-22 | 1985-09-22 |
 | [325.916](325.916%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Staates%20an%20der%20Klinik%20Stephanshorn.md) | Grossratsbeschluss über die Beteiligung des Staates an der Klinik Stephanshorn |  | 1976-06-17 | 1976-06-17 |
