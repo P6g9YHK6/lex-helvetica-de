@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.351](215.351%20Vereinbarung%20zwischen%20dem%20F%C3%BCrstentum%20Liechtenstein%20und%20dem%20Kanton%20St.Gallen%20%C3%BCber%20den%20Besuch%E2%80%A6.md) | Vereinbarung zwischen dem Fürstentum Liechtenstein und dem Kanton St.Gallen über den Besuch der Kantonsschule Sargans durch Schüler aus dem Fürstentum Liechtenstein |  | 1985-04-16 | 1985-04-16 |
 | [215.352](215.352%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20Kantonsschule%20Pf%C3%A4ffikon%20durch%20Sch%C3%BCler%20aus%20dem%20Kanton%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch der Kantonsschule Pfäffikon durch Schüler aus dem Kanton St.Gallen |  | 1989-05-02 | 1989-05-02 |
+| [215.353](215.353%20Vereinbarung%20betreffend%20%C3%9Cbernahme%20der%20st%C3%A4dtischen%20Mittelschule%20Talhof%20durch%20den%20Staat.md) | Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat |  | 1992-01-01 | 1992-01-01 |
 | [215.392.1](215.392.1%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Sargans.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Sargans |  | 1988-06-09 | 1988-06-09 |
 | [215.393.2](215.393.2%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Sportanlage%20Rietstein%20in%20Wattwil.md) | Grossratsbeschluss über den Neubau der Sportanlage Rietstein in Wattwil |  | 1982-01-07 | 1982-01-07 |
 | [215.393.3](215.393.3%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Wattwil.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Wattwil |  | 1988-05-26 | 1988-05-26 |
