@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [11](11%20Kantonsverfassung/) | Kantonsverfassung – Staatsgebiet | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="11%20Kantonsverfassung/110%20Kantonsverfassung/">110</a> Kantonsverfassung – Wappen (1)</details> |
+| [15](15%20Organisation%20des%20Kantons/) | Organisation des Kantons | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Organisation%20des%20Kantons/150%20Allgemeines/">150</a> Allgemeines – Publikationen – Archivierung – Öffentliches Beschaffungswesen (1)</details> |
 | [16](16%20Staatspersonal/) | Staatspersonal | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Staatspersonal/160%20Allgemeines/">160</a> Allgemeines (2)</details> |
 | [19](19%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Staat%20und%20Kirche/191%20Bistum%20Basel/">191</a> Bistum Basel (2)<br>📂 <a href="19%20Staat%20und%20Kirche/195%20Kloster%20Fahr/">195</a> Kloster Fahr (1)<br>📂 <a href="19%20Staat%20und%20Kirche/197%20Eidgen%C3%B6ssischer%20Bettag/">197</a> Eidgenössischer Bettag (1)</details> |
