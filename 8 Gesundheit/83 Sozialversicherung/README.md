@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [831](831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.1%20Alters-%20und%20Hinterlassenenversicherung/">831.1</a> Alters- und Hinterlassenenversicherung (1)<br>📂 <a href="831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.2%20Invalidenversicherung/">831.2</a> Invalidenversicherung (1)<br>📂 <a href="831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.3%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6/">831.3</a> Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (1)<br>📂 <a href="831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/831.4%20Berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">831.4</a> Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (4)</details> |
-| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.2%20Unfallversicherung/">832.2</a> Unfallversicherung (4)<br>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.3%20Verh%C3%BCtung%20von%20Betriebsunf%C3%A4llen%20und%20Berufskrankheiten/">832.3</a> Verhütung von Betriebsunfällen und Berufskrankheiten (4)</details> |
+| [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.2%20Unfallversicherung/">832.2</a> Unfallversicherung (4)<br>📂 <a href="832%20Kranken-%20und%20Unfallversicherung/832.3%20Verh%C3%BCtung%20von%20Betriebsunf%C3%A4llen%20und%20Berufskrankheiten/">832.3</a> Verhütung von Betriebsunfällen und Berufskrankheiten (5)</details> |
