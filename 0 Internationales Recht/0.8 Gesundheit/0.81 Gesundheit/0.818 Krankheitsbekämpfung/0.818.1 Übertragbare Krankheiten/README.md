@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.818.101](0.818.101%20Internationales%20Sanit%C3%A4tsreglement%20%28Reglement%20Nr.%202%20der%20Weltgesundheitsorganisation%29%20%281951%29.md) | Internationales Sanitätsreglement vom 25. Mai 1951 (Reglement Nr. 2 der Weltgesundheitsorganisation) |  | 1952-10-28 | 1966-01-01 ([AS 1965 782](https://fedlex.data.admin.ch/eli/oc/1965/782_786_782)) |
 | [0.818.109.136](0.818.109.136%20%C3%9Cbereinkunft%20mit%20dem%20Grossherzogtum%20Baden%20betreffend%20die%20sanit%C3%A4re%20%C3%9Cberwachung%E2%80%A6%20%281886%29.md) | Übereinkunft vom 3. Juni 1886 zwischen der Schweiz und dem Grossherzogtum Baden betreffend die sanitäre Überwachung des von der Schweiz nach Baden gerichteten Reiseverkehrs auf dem badischen Bahnhof zu Basel bei drohenden oder ausgebrochenen Seuchen |  | 1886-06-03 | 1886-06-03 ([AS 9 96](https://fedlex.data.admin.ch/eli/oc/9/96_94_96)) |
 | [0.818.109.454](0.818.109.454%20%C3%9Cbereinkommen%20mit%20Italien%20betreffend%20den%20Dienst%20der%20Gesundheits-%20%28Epidemien%E2%80%A6%20%281906%29.md) | Übereinkommen vom 24. März 1906 zwischen der Schweiz und Italien betreffend den Dienst der Gesundheits- (Epidemien- und Viehseuchen-)Polizei im internationalen Bahnhof Domodossola |  | 1906-05-25 | 1906-05-25 ([AS 22 208](https://fedlex.data.admin.ch/eli/oc/22/208_222_214)) |
