@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [212](212%20Personenrecht/) | Personenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="212%20Personenrecht/212.2%20Juristische%20Personen/">212.2</a> Juristische Personen (1)</details> |
+| [215](215%20Sachenrecht/) | Sachenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="215%20Sachenrecht/215.2%20Beschr%C3%A4nkte%20dingliche%20Rechte/">215.2</a> Beschränkte dingliche Rechte (1)</details> |
