@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [171.10](171.10%20Bundesgesetz%20%C3%BCber%20die%20Bundesversammlung%20%28Parlamentsgesetz%2C%20ParlG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG) | ParlG | 2003-12-01 | 2003-12-01 ([AS 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
 | [171.105](171.105%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Redaktionskommission.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 über die Redaktionskommission |  | 2003-12-01 | 2003-12-01 ([AS 2003 3601](https://fedlex.data.admin.ch/eli/oc/2003/511)) |
 | [171.11](171.11%20Bundesgesetz%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20der%20Bundesversammlung%20sowie%E2%80%A6%20%28Gesch%C3%A4ftsverkehrsgesetz%2C%20GVG%29.md) | Bundesgesetz vom 23. März 1962 über den Geschäftsverkehr der Bundesversammlung sowie über die Form, die Bekanntmachung und das Inkrafttreten ihrer Erlasse (Geschäftsverkehrsgesetz) | GVG | 1962-12-01 | 2003-12-01 ([AS 2003 3543](https://fedlex.data.admin.ch/eli/oc/2003/510)) |
+| [171.117](171.117%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20ihre%20Delegationen%20in%20internationalen%20parlamentarischen%E2%80%A6.md) | Verordnung der Bundesversammlung vom 3. Oktober 2003 über ihre Delegationen in internationalen parlamentarischen Versammlungen und zur Pflege der Beziehungen mit Parlamenten anderer Staaten (Verordnung über parlamentarische Delegationen, VpDel) | VpDel | 2003-12-01 | 2003-12-01 ([AS 2003 3617](https://fedlex.data.admin.ch/eli/oc/2003/513)) |
 | [171.14](171.14%20Gesch%C3%A4ftsreglement%20des%20St%C3%A4nderates%20%28GRS%29.md) | Geschäftsreglement des Ständerates vom 24. September 1986 | GRS | 1986-12-01 | 2000-01-01 ([AS 1987 222](https://fedlex.data.admin.ch/eli/oc/1987/222_222_222)) |
