@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [273](273%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1979-01-09 | 1979-01-09 |
 | [274](274%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md) | Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten |  | 1902-09-20 | 1902-09-20 |
 | [360](360%20Beschluss%20%C3%BCber%20die%20Neuumschreibung%20der%20Rekrutierungskreise%20des%20Kantons%20Luzern.md) | Beschluss über die Neuumschreibung der Rekrutierungskreise des Kantons Luzern |  | 1952-07-01 | 1952-07-01 |
+| [603](603%20Verordnung%20%C3%BCber%20die%20Berechtigung%20zur%20Verf%C3%BCgung%20%C3%BCber%20Kredite%20und%20zu%20Kreditbeschl%C3%BCssen%20%28KVO%29.md) | Verordnung über die Berechtigung zur Verfügung über Kredite und zu Kreditbeschlüssen | KVO | 2004-11-30 | 2004-11-30 |
 | [700](700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28EGUSG%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | EGUSG | 2002-01-01 | 2002-01-01 |
 | [702](702%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20%28EGGSchG%29.md) | Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer | EGGSchG | 2003-07-01 | 2003-07-01 |
 | [704](704%20Vereinbarung%20%C3%BCber%20gemeinsame%20Gew%C3%A4sserschutzvorkehren%20f%C3%BCr%20den%20Vierwaldst%C3%A4ttersee.md) | Vereinbarung über gemeinsame Gewässerschutzvorkehren für den Vierwaldstättersee |  | 1987-02-10 | 1987-02-10 |
