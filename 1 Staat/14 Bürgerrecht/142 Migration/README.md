@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [142.2](142.2%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder/) | Ausländerinnen und Ausländer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="142.2%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder/142.281%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Weg-%20und%20Ausweisung%20sowie%20der%20Landesverweisung%E2%80%A6%20%28VVWAL%29.md">142.281</a> Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)</details> |
+| [142.3](142.3%20Fl%C3%BCchtlinge/) | Flüchtlinge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="142.3%20Fl%C3%BCchtlinge/142.31%20Asylgesetz%20%28AsylG%29.md">142.31</a> Asylgesetz vom 26. Juni 1998 (AsylG)</details> |
