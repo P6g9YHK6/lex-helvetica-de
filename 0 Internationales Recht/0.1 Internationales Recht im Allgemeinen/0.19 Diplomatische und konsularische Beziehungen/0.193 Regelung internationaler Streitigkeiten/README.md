@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.193.413.36](0.193.413.36%20Schieds-%20und%20Vergleichsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281931%29.md) | Schieds- und Vergleichsvertrag vom 16. Februar 1931 zwischen der Schweiz und den Vereinigten Staaten von Amerika |  | 1932-05-23 | 1932-05-23 ([AS 48 290](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
 | [0.193.413.45](0.193.413.45%20Vertrag%20mit%20Finnland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281927%29.md) | Vertrag vom 16. November 1927 zwischen der Schweiz und Finnland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1928-06-11 | 1928-06-11 ([AS 44 398](https://fedlex.data.admin.ch/eli/oc/44/398_418_412)) |
 | [0.193.413.49](0.193.413.49%20Obligatorischer%20Vergleichs-%20und%20Schiedsvertrag%20mit%20Frankreich%20%281925%29.md) | Obligatorischer Vergleichs- und Schiedsvertrag vom 6. April 1925 zwischen der Schweiz und Frankreich |  | 1934-03-23 | 1934-03-23 ([AS 50 266](https://fedlex.data.admin.ch/eli/oc/50/266_275_314)) |
+| [0.193.413.67](0.193.413.67%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20dem%20Vereinigten%20K%C3%B6nigreich%20von%20Grossbritannien%E2%80%A6%20%281965%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 7. Juli 1965 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland (mit Anlagen und Briefwechsel) |  | 1967-02-09 | 1967-02-09 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.413.72](0.193.413.72%20Vertrag%20mit%20Griechenland%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281925%29.md) | Vertrag vom 21. September 1925 zwischen der Schweiz und Griechenland zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1929-02-28 | 1929-02-28 ([AS 45 58](https://fedlex.data.admin.ch/eli/oc/45/58_60_58)) |
 | [0.193.414.49](0.193.414.49%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20Israel%20%281965%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 2. August 1965 zwischen der Schweiz und Israel |  | 1966-12-14 | 1966-12-14 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.414.54](0.193.414.54%20Vertrag%20mit%20Italien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20%281924%29.md) | Vertrag vom 20. September 1924 zwischen der Schweiz und Italien zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren |  | 1925-01-29 | 1925-01-29 ([AS 41 179](https://fedlex.data.admin.ch/eli/oc/41/179_183_181)) |
