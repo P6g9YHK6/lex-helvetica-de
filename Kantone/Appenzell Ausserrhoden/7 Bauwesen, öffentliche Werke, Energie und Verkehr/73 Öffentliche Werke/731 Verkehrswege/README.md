@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [731.1](731.1%20Strassen/) | Strassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="731.1%20Strassen/731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md">731.111</a> Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen</details> |
+| [731.1](731.1%20Strassen/) | Strassen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="731.1%20Strassen/731.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Staatsstrassen%20%28StrV%29.md">731.111</a> Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen<br>📄 <a href="731.1%20Strassen/731.111.1%20Verordnung%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20an%20die%20Auslagen%E2%80%A6%20%28Strassenbeitragsverordnung%29.md">731.111.1</a> Verordnung über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen</details> |
