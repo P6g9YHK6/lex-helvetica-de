@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [VII B/1/1](VII%20B-1-1%20Raumplanungs-%20und%20Baugesetz%20%28RBG%29.md) | Raumplanungs- und Baugesetz | RBG | 2004-07-01 | 2004-07-01 |
 | [VII B/1/2](VII%20B-1-2%20Bauverordnung.md) | Bauverordnung |  | 2000-09-01 | 2000-09-01 |
 | [VII B/1/3](VII%20B-1-3%20Verordnung%20%C3%BCber%20die%20Landumlegung.md) | Verordnung über die Landumlegung |  | 1989-10-01 | 1989-10-01 |
 | [VII B/1/4](VII%20B-1-4%20Verordnung%20%C3%BCber%20Bauten%20ausserhalb%20der%20Bauzone.md) | Verordnung über Bauten ausserhalb der Bauzone | Raumentwicklungs- und Baugesetzgebungsvollzugsverordnung, RBGVV | 1989-10-01 | 1989-10-01 |
+| [VII B/1/5](VII%20B-1-5%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Bearbeitung%20der%20Baugesuche%20durch%20die%20kantonalen%20Instanzen.md) | Gebührentarif für die Bearbeitung der Baugesuche durch die kantonalen Instanzen |  | 2004-07-01 | 2004-07-01 |
