@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172.100](172.100%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Regierungs- und Verwaltungstätigkeit | Organisationsgesetz | 2004-09-01 | 2004-09-01 |
 | [172.102](172.102%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Regierungsrat%20des%20Kantons%20Schaffhausen.md) | Geschäftsordnung für den Regierungsrat des Kantons Schaffhausen |  | 1987-05-01 | 1987-05-01 |
 | [172.150](172.150%20Beschluss%20betreffend%20Globalbudgets.md) | Beschluss betreffend Globalbudgets |  | 1997-01-01 | 1997-01-01 |
 | [172.200](172.200%20Gesetz%20%C3%BCber%20den%20Rechtsschutz%20in%20Verwaltungssachen%20%28Verwaltungsrechtspflegegesetz%29.md) | Gesetz über den Rechtsschutz in Verwaltungssachen | Verwaltungsrechtspflegegesetz | 2004-09-01 | 2004-09-01 |
