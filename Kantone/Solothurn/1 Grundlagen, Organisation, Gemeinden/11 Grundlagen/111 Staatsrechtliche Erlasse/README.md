@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [111.2](111.2%20Wappen/) | Wappen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.2%20Wappen/111.24%20Bereinigung%20der%20Gemeindewappen%20des%20Kantons%20Solothurn.md">111.24</a> Bereinigung der Gemeindewappen des Kantons Solothurn</details> |
 | [111.4](111.4%20Bundesfeier%20und%20andere%20Gedenktage/) | Bundesfeier und andere Gedenktage | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.412.1%20Allgemeines%20Festgel%C3%A4ute%20am%201.%20August%20zur%20Erinnerung%20an%20die%20Gr%C3%BCndung%20des%20Schweizerbundes.md">111.412.1</a> Allgemeines Festgeläute am 1. August zur Erinnerung an die Gründung des Schweizerbundes<br>📄 <a href="111.4%20Bundesfeier%20und%20andere%20Gedenktage/111.423.1%20Gesetz%20%C3%BCber%20die%20Verwendung%20der%20Bettagssteuer.md">111.423.1</a> Gesetz über die Verwendung der Bettagssteuer</details> |
