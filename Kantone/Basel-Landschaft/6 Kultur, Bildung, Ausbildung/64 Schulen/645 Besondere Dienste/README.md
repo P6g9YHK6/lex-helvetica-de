@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [645](645%20Schulgesundheitsgesetz.md) | Schulgesundheitsgesetz |  | 1997-08-11 | 1997-08-11 |
 | [645.21](645.21%20Verordnung%20%C3%BCber%20die%20T%C3%A4tigkeit%20des%20Schulpsychologischen%20Dienstes.md) | Verordnung über die Tätigkeit des Schulpsychologischen Dienstes |  | 1991-04-01 | 1991-04-01 |
 | [645.61](645.61%20Verordnung%20%C3%BCber%20Lehrmittel%2C%20Schulmaterialien%20und%20Unterrichtshilfen%E2%80%A6%20%28Lehrmittelverordnung%29.md) | Verordnung über Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen und den Kindergarten | Lehrmittelverordnung | 1996-08-12 | 1996-08-12 |
 | [645.62](645.62%20Regierungsratsverordnung%20%C3%BCber%20die%20Sprachlehranlagen%20in%20den%20Schulen.md) | Regierungsratsverordnung über die Sprachlehranlagen in den Schulen |  | 1984-01-01 | 1984-01-01 |
