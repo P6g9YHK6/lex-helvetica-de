@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [32](32%20Zivilrechtspflege/) | Zivilrechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="32%20Zivilrechtspflege/320.200%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Kartelle%20und%20%C3%A4hnliche%20Organisationen.md">320.200</a> Vollziehungsverordnung zum Bundesgesetz vom 20. Dezember 1962 über Kartelle und ähnliche Organisationen<br>📄 <a href="32%20Zivilrechtspflege/320.300%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Anlagefonds.md">320.300</a> Vollziehungsverordnung zum Bundesgesetz über die Anlagefonds<br>📄 <a href="32%20Zivilrechtspflege/320.400%20Konkordat%20betreffend%20Befreiung%20von%20der%20Verpflichtung%20zur%20Sicherheitsleistung%20f%C3%BCr%20die%20Prozesskosten.md">320.400</a> Konkordat betreffend Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten</details> |
+| [35](35%20Strafrechtspflege/) | Strafrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="35%20Strafrechtspflege/350.070%20Verordnung%20%C3%BCber%20die%20Mitwirkung%20der%20Medizinalpersonen%20im%20Strafverfahren%20und%20%C3%BCber%20die%20Abkl%C3%A4rung%E2%80%A6.md">350.070</a> Verordnung über die Mitwirkung der Medizinalpersonen im Strafverfahren und über die Abklärung aussergewöhnlicher Todesfälle</details> |
