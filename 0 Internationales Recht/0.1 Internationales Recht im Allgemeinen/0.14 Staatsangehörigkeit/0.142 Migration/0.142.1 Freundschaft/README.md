@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Bereiche
 
@@ -78,6 +78,7 @@
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.187](0.142.115.187%20Vereinbarung%20mit%20Luxemburg%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 20. Oktober 1948 zwischen der Schweiz und Luxemburg über den Austausch von Stagiaires |  | 1948-10-20 | 1948-10-20 ([AS 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
 | [0.142.115.632](0.142.115.632%20Notenaustausch-20.%20Januar%201994%20mit%20Mexiko%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281994%29.md) | Notenaustausch vom 16. Dezember 1993/20. Januar 1994 zwischen der Schweiz und Mexiko über die gegenseitige  Aufhebung der Visumpflicht für die Inhaber von Diplomaten-, Dienst- und offiziellen Pässen |  | 1994-02-01 | 1994-02-01 ([AS 2001 2436](https://fedlex.data.admin.ch/eli/oc/2001/352)) |
+| [0.142.115.772](0.142.115.772%20Notenaustausch%20mit%20Namibia%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281995%29.md) | Notenaustausch vom 31. August/18. September 1995 zwischen der Schweiz und Namibia über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-10-18 | 1995-10-18 ([AS 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.987](0.142.115.987%20Vereinbarung%20mit%20Norwegen%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281986%29.md) | Vereinbarung vom 14. August 1986 zwischen der Schweiz und Norwegen über den Austausch von Stagiaires |  | 1986-08-14 | 1986-08-14 ([AS 1986 2242](https://fedlex.data.admin.ch/eli/oc/1986/2242_2242_2242)) |
 | [0.142.116.147](0.142.116.147%20Vereinbarung%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20mit%20Neuseeland%20%281984%29.md) | Vereinbarung vom 28. Juni 1984 über den Austausch von Stagiaires zwischen der Schweiz und Neuseeland |  | 1984-05-01 | 1984-05-01 ([AS 1985 1642](https://fedlex.data.admin.ch/eli/oc/1985/1642_1642_1642)) |
 | [0.142.116.363](0.142.116.363%20Erkl%C3%A4rung%20mit%20dem%20K%C3%B6nigreich%20der%20Niederlande%20betreffend%20die%20gegenseitige%20Mitteilung%20der%20Aufnahme%E2%80%A6%20%281909%29.md) | Erklärung vom 25. März/17. April 1909 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande betreffend die gegenseitige Mitteilung der Aufnahme von geisteskranken Angehörigen des einen Landes in eine Anstalt des andern Landes und der Entlassung aus einer solchen |  | 1909-04-17 | 1909-04-17 ([AS 25 414](https://fedlex.data.admin.ch/eli/oc/25/414_475_414)) |
