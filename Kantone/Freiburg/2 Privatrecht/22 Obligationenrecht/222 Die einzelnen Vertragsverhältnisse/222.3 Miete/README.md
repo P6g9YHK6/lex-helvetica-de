@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [222.3.1](222.3.1%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20den%20Mietvertrag%20und%20den%20nichtlandwirtschaftlichen%20Pachtvertrag%20%28MPVG%29.md) | Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag | MPVG | 1997-01-01 | 1997-01-01 |
+| [222.3.1](222.3.1%20Ausf%C3%BChrungsgesetz%20%C3%BCber%20den%20Mietvertrag%20und%20den%20nichtlandwirtschaftlichen%20Pachtvertrag%20%28MPVG%29.md) | Ausführungsgesetz über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag | MPVG | 1997-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [222.3.11](222.3.11%20Verordnung%20%C3%BCber%20den%20Mietvertrag%20und%20den%20nichtlandwirtschaftlichen%20Pachtvertrag%20%28MPVV%29.md) | Verordnung über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag | MPVV | 1997-06-01 | 1997-06-01 |
