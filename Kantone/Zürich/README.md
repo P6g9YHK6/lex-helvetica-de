@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 166](https://img.shields.io/badge/Erlasse-166-A3261F)
+![Erlasse: 167](https://img.shields.io/badge/Erlasse-167-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (3)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (17)</details> |
+| [1](1%20Staat/) | Staat – Volk – Behörden | <details><summary>27 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (6)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (3)<br>📂 <a href="1%20Staat/18%20Kirche%20und%20Staat/">18</a> Kirche und Staat. Religionsgemeinschaften (18)</details> |
 | [2](2%20Gerichtsorganisation/) | Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gerichtsorganisation/21%20Gerichtsorganisation/">21</a> Gerichtsorganisation (6)<br>📂 <a href="2%20Gerichtsorganisation/23%20Zivilrecht/">23</a> Zivilrecht (3)<br>📂 <a href="2%20Gerichtsorganisation/24%20Notariatswesen/">24</a> Notariatswesen (1)<br>📂 <a href="2%20Gerichtsorganisation/25%20Grundbuch/">25</a> Grundbuch (4)<br>📂 <a href="2%20Gerichtsorganisation/27%20Zivilprozess/">27</a> Zivilprozess (2)<br>📂 <a href="2%20Gerichtsorganisation/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [3](3%20Strafrecht/) | Strafrecht – Strafvollzug – Opferhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/33%20Strafvollzug/">33</a> Strafvollzug (1)</details> |
 | [4](4%20Bildung/) | Bildung – Dokumentation – Kultur | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bildung/41%20Bildung/">41</a> Bildung (12)<br>📂 <a href="4%20Bildung/43%20Dokumentation/">43</a> Dokumentation (3)</details> |
