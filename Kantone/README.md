@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 172](https://img.shields.io/badge/Erlasse-172-A3261F)
+![Erlasse: 173](https://img.shields.io/badge/Erlasse-173-A3261F)
 
 ## Bereiche
 
@@ -26,5 +26,5 @@
 | [TG](Thurgau/) | Thurgau | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="Thurgau/1%20Staat/">1</a> Staat - Volk - Behörden (9)<br>📂 <a href="Thurgau/2%20Privatrecht/">2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)<br>📂 <a href="Thurgau/7%20Bauwesen/">7</a> Bauwesen - Öffentliche Werke - Energie - Verkehr (1)</details> |
 | [UR](Uri/) | Uri | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="Uri/2%20Politische%20Rechte/">2</a> Politische Rechte - Behörden (2)</details> |
 | [VS](Wallis/) | Wallis | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="Wallis/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (5)<br>📂 <a href="Wallis/4%20Schule/">4</a> Schule - Wissenschaft - Kultur (1)</details> |
-| [ZG](Zug/) | Zug | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (2)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)</details> |
+| [ZG](Zug/) | Zug | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="Zug/2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilprozess, Vollstreckung (3)<br>📂 <a href="Zug/4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/">4</a> Schule, Kultur, Natur- und Heimatschutz, Kirche (2)</details> |
 | [ZH](Z%C3%BCrich/) | Zürich | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/1%20Staat/">1</a> Staat – Volk – Behörden (6)<br>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (2)<br>📂 <a href="Z%C3%BCrich/7%20Raumplanung/">7</a> Raumplanung – Baurecht – Umwelt – Energie – Verkehr (2)<br>📂 <a href="Z%C3%BCrich/9%20Volkswirtschaft/">9</a> Volkswirtschaft (1)</details> |
