@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [61](61%20Finanzordnung/) | Finanzordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzordnung/610.500%20Subventionsgesetz%20%28StBG%29.md">610.500</a> Subventionsgesetz</details> |
 | [64](64%20Allgemeine%20Steuern/) | Allgemeine Steuern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Allgemeine%20Steuern/649%20Steuerabkommen/">649</a> Steuerabkommen (5)</details> |
-| [65](65%20Spezielle%20Steuern%20und%20Abgaben/) | Spezielle Steuern und Abgaben | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.200%20Stempelgesetz.md">650.200</a> Stempelgesetz<br>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.210%20Verordnung%20zum%20Stempelgesetz.md">650.210</a> Verordnung zum Stempelgesetz</details> |
+| [65](65%20Spezielle%20Steuern%20und%20Abgaben/) | Spezielle Steuern und Abgaben | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.200%20Stempelgesetz.md">650.200</a> Stempelgesetz<br>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.210%20Verordnung%20zum%20Stempelgesetz.md">650.210</a> Verordnung zum Stempelgesetz<br>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.400%20Gesetz%20betreffend%20die%20Erhebung%20einer%20Gasttaxe.md">650.400</a> Gesetz betreffend die Erhebung einer Gasttaxe<br>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.500%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md">650.500</a> Gesetz über die Besteuerung der Motorfahrzeuge</details> |
 | [68](68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/) | Staatliche Liegenschaften · Materiallagerplätze · Industriegeleise | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/681%20Staatliche%20Liegenschaften/">681</a> Staatliche Liegenschaften (1)<br>📂 <a href="68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/685%20%C3%96ffentliche%20Materiallagerpl%C3%A4tze%20%28Dreispitz%29%20%C2%B7%E2%80%A6/">685</a> Öffentliche Materiallagerplätze (Dreispitz) · Industriegeleise St. Johann (5)</details> |
 | [69](69%20Monopole/) | Monopole | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="69%20Monopole/691%20Salzregal/">691</a> Salzregal (1)<br>📂 <a href="69%20Monopole/695%20Geb%C3%A4udeversicherung/">695</a> Gebäudeversicherung (3)</details> |
