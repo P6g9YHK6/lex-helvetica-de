@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [411.2](411.2%20Verordnung%20%C3%BCber%20den%20Winkelriedfonds.md) | Verordnung über den Winkelriedfonds |  | 1998-01-01 | 1998-01-01 |
 | [412.1](412.1%20Verordnung%20%C3%BCber%20das%20ausserdienstliche%20Schiesswesen.md) | Verordnung über das ausserdienstliche Schiesswesen |  | 1966-01-01 | 1966-01-01 |
+| [413.1](413.1%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28Wehrpflichtersatzverordnung%29.md) | Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe | Wehrpflichtersatzverordnung | 2004-01-01 | 2004-01-01 |
