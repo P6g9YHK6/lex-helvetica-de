@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [63](63%20Sport/) | Sport | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="63%20Sport/630%20Gesetz%20%C3%BCber%20die%20Sportf%C3%B6rderung.md">630</a> Gesetz über die Sportförderung</details> |
 | [64](64%20Schulen/) | Schulen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Schulen/643%20Weiterf%C3%BChrende%20Schulen/">643</a> Weiterführende Schulen (1)<br>📂 <a href="64%20Schulen/645%20Besondere%20Dienste/">645</a> Besondere Dienste (2)<br>📂 <a href="64%20Schulen/648%20Schullasten/">648</a> Schullasten (1)<br>📂 <a href="64%20Schulen/649%20Interkantonale%20Vereinbarungen/">649</a> Interkantonale Vereinbarungen (1)</details> |
 | [66](66%20Hochschulen/) | Hochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="66%20Hochschulen/664%20Universit%C3%A4t%20Basel/">664</a> Universität Basel (1)</details> |
-| [68](68%20Berufliche%20Ausbildung/) | Berufliche Ausbildung | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Berufliche%20Ausbildung/681%20Berufsbildung%2C%20berufliche%20Grundbildung/">681</a> Berufsbildung, berufliche Grundbildung (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/682%20Lehrerausbildung/">682</a> Lehrerausbildung (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/687%20Berufe%20im%20Gesundheitswesen/">687</a> Berufe im Gesundheitswesen (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/">689</a> Berufe im Bereich Informations- und Kommunikationstechnik (IKT) (2)</details> |
+| [68](68%20Berufliche%20Ausbildung/) | Berufliche Ausbildung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Berufliche%20Ausbildung/681%20Berufsbildung%2C%20berufliche%20Grundbildung/">681</a> Berufsbildung, berufliche Grundbildung (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/682%20Lehrerausbildung/">682</a> Lehrerausbildung (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/686%20Landwirtschaftliche%20Schule/">686</a> Landwirtschaftliche Schule (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/687%20Berufe%20im%20Gesundheitswesen/">687</a> Berufe im Gesundheitswesen (1)<br>📂 <a href="68%20Berufliche%20Ausbildung/689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/">689</a> Berufe im Bereich Informations- und Kommunikationstechnik (IKT) (2)</details> |
