@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V F/1/4"
 title: "Reglement über den Bau von Pflichtschutzräumen"
 link: "https://www.lexfind.ch/fe/de/tol/7206"
-version_date: "1997-01-01"
+version_date: "2003-08-26"
 type: "Reglement"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -11,70 +11,86 @@ source_format: "pdf"
 
 # V F/1/4
 
-## Reglement über den privaten Schutzraumbau
+## Reglement über den Bau von Pflichtschutzräumen
 
-(Vom 2. September 1996)
+Vom 26. August 2003 (Stand 26. August 2003)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 18 des Bundesgesetzes vom 4. Oktober 1963 über die baulichen Massnahmen im Zivilschutz (Schutzbautengesetz) und auf die Artikel 1 und 2 des kantonalen Einführungsgesetzes vom 5. Mai 1996 zur Zivilschutzgesetzgebung des Bundes[^reglement_über_den_privaten_schutzraumba-1],
+gestützt auf Artikel 18 des Bundesgesetzes vom 4. Oktober 1963 über die baulichen Massnahmen im Zivilschutz (Schutzbautengesetz) und auf die Artikel 1 – 3 des kantonalen Einführungsgesetzes vom 5. Mai 1996 zur Zivilschutzgesetzgebung des Bundes (EG)[^reglement_über_den_bau_von_pflichtschutz-1],
 
 beschliesst:
 
-[^reglement_über_den_privaten_schutzraumba-1]: GS V F/1
+[^reglement_über_den_bau_von_pflichtschutz-1]: GS V F/1; nun vom 2. Mai 2004, insbesondere Art. 14f.
 
-### Art. 1 Zuständigkeit der Baudirektion <a id="art-1"></a>
+### Art. 1 Zuständigkeiten <a id="art-1"></a>
 
-Der Vollzug des Bundesgesetzes vom 4. Oktober 1963 über die baulichen Massnahmen im Zivilschutz ist in bezug auf die Pflichtschutzräume Sache der Baudirektion; diese kann einzelne oder alle Vollzugsmassnahmen dem Hochbauamt übertragen.
+<sup>1</sup> Soweit dieses Reglement nichts anderes vorsieht, obliegt der Vollzug des Schutzbautengesetzes in Bezug auf die Pflichtschutzräume dem Departement Sicherheit und Justiz.
 
-### Art. 2 Baupflichtsbereich <a id="art-2"></a>
+### Art. 2 Verfahren <a id="art-2"></a>
 
-Alle Gemeinden des Kantons sind vollständig der Baupflicht unterstellt.
+<sup>1</sup> Das Departement Bau und Umwelt prüft die Baueingaben bezüglich Bauprojekten für Pflichtschutzräume.
 
-### Art. 3 Verfahren <a id="art-3"></a>
+<sup>2</sup> Die Feststellung der Baupflicht sowie die Festsetzung der Anzahl Schutzraumplätze bzw. die Höhe des Ersatzbeitrages erfolgen im Baubewilligungsverfahren gemäss den Artikeln 32 ff. des Raumplanungs- und Baugesetzes vom 1. Mai 1988[^art_2-1].
 
-Die Feststellung der Baupflicht sowie die Festsetzung der Anzahl Schutzraumplätze bzw. die Höhe des Ersatzbeitrages erfolgen im Baubewilligungsverfahren gemäss den Artikeln 32ff. des Raumplanungs- und Baugesetzes vom 1. Mai 1988[^art_3-1].
+<sup>3</sup> Das Departement Bau und Umwelt ist zuständig zum Erlass der entsprechenden Verfügung, welche zusammen mit der Baubewilligung zu eröffnen ist.
 
-[^art_3-1]: GS VII B/1/1 1.7.1997–22
+[^art_2-1]: GS VII B/1/1; nun vom 2. Mai 2010 SBE IX/1 12
 
-### Art. 4 Zusammenlegen von Schutzräumen <a id="art-4"></a>
+### Art. 3 Zusammenlegen von Schutzräumen <a id="art-3"></a>
 
-Die Baudirektion oder der zuständige Gemeinderat kann anordnen, dass Pflichtschutzräume zu einem oder zu mehreren Schutzräumen zusammengelegt werden.
+<sup>1</sup> Das Departement Bau und Umwelt kann in Absprache mit dem Gemeinderat anordnen, dass Pflichtschutzräume zu einem oder zu mehreren Schutzräumen zusammengelegt werden.
+
+### Art. 4 Ersatzbeiträge anstelle von Schutzräumen <a id="art-4"></a>
+
+<sup>1</sup> Im Einverständnis mit dem Departement Sicherheit und Justiz kann das Departement Bau und Umwelt gestatten, dass in besonderen Fällen keine Schutzräume erstellt werden. Dies gilt insbesondere für: a. abgelegene Gebäude, in denen sich nur zeitweise Menschen aufhalten;
 
 ## V F/1/4
 
-### Art. 5 Ersatzbeiträge anstelle von Schutzräumen <a id="art-5"></a>
-
-<sup>1</sup> Im Einverständnis mit dem Kantonalen Amt für Zivilschutz kann die Baudirektion gestatten, dass in besonderen Fällen keine Schutzräume erstellt werden. Dies gilt insbesondere für: a. abgelegene Gebäude, in denen sich nur zeitweise Menschen aufhalten; b. Gebäude in besonders stark gefährdeten Gebieten sowie in Gebieten, die einen besonderen ausserordentlichen baulichen Aufwand für die Erstellung der Schutzräume erfordern.
+b. Gebäude in besonders stark gefährdeten Gebieten sowie in Gebieten, die einen ausserordentlichen baulichen Aufwand für die Erstellung der Schutzräume erforderten.
 
 <sup>2</sup> In Gebäuden mit weniger als fünf Pflichtschutzplätzen, in Ferienhäusern und in Bauten ohne Kellergeschoss muss kein Schutzraum erstellt werden.
 
-<sup>3</sup> In Gebieten mit einem gedeckten Schutzplatzbedarf müssen keine Schutzräume erstellt werden. Diese Gebiete werden durch das Kantonale Amt für Zivilschutz nach Rücksprache mit der Baudirektion und den Gemeinden bezeichnet und im Amtsblatt publiziert.
+<sup>3</sup> In Gebieten mit einem gedeckten Schutzplatzbedarf müssen keine Schutzräume erstellt werden. Diese Gebiete werden durch das Departement Sicherheit und Justiz nach Rücksprache mit dem Departement Bau und Umwelt und dem Gemeinderat bezeichnet und im Amtsblatt publiziert.
 
-<sup>4</sup> Für nichterstellte Schutzräume sind Ersatzbeiträge gemäss Artikel 6 der Verordnung über die baulichen Massnahmen im Zivilschutz zu leisten.
+<sup>4</sup> Für nichterstellte Schutzräume sind Ersatzbeiträge gemäss Artikel 6 der eidgenössischen Verordnung über die baulichen Massnahmen im Zivilschutz zu leisten.
 
-### Art. 6 Befreiung von der Leistung eines Ersatzbeitrages <a id="art-6"></a>
+### Art. 5 Befreiung von der Leistung eines Ersatzbeitrages <a id="art-5"></a>
 
-Die Baudirektion kann im Einverständnis mit dem Kantonalen Amt für Zivilschutz die Eigentümer von abgelegenen Gebäuden, in denen sich nur zeitweise Menschen aufhalten, vom Ersatzbeitrag befreien. Gesuche sind schriftlich und begründet der Baudirektion einzureichen.
+<sup>1</sup> Das Departement Bau und Umwelt kann im Einverständnis mit dem Departement Sicherheit und Justiz Eigentümer von abgelegenen Gebäuden, in denen sich nur zeitweise Menschen aufhalten, vom Ersatzbeitrag befreien. Gesuche sind schriftlich und begründet dem Departement Bau und Umwelt einzureichen.
 
-### Art. 7 Mehrkostenbeträge <a id="art-7"></a>
+### Art. 6 Mehrkostenbeträge <a id="art-6"></a>
 
-Die Baudirektion ermittelt jährlich die Mehrkosten pro Schutzraumplatz für die verschiedenen Schutzraumgrössen; sie werden jeweils im Amtsblatt veröffentlicht.
+<sup>1</sup> Das Departement Bau und Umwelt ermittelt jährlich die Mehrkosten pro Schutzraumplatz für die verschiedenen Schutzraumgrössen; diese werden jeweils im Amtsblatt veröffentlicht.
 
-### Art. 8 Sicherheitsleistungen <a id="art-8"></a>
+### Art. 7 Sicherheitsleistungen <a id="art-7"></a>
 
-Um die ordnungsgemässe Ausführung der Schutzräume zu gewährleisten, können die Gemeinden vom Bauherrn im Rahmen des Baubewilligungsverfahrens Sicherheitsleistungen bis zu 3 Prozent der voraussichtlichen Baukosten verlangen. Die Sicherheitsleistungen sind freizugeben, sobald der Schutzraum den technischen Vorschriften gemäss erstellt und von den Kontrollorganen abgenommen worden ist.
+<sup>1</sup> Um die ordnungsgemässe Ausführung der Schutzräume zu gewährleisten, können die Gemeinden vom Bauherrn im Rahmen des Baubewilligungsverfahrens Sicherheitsleistungen bis zu 3 Prozent der voraussichtlichen Baukosten verlangen. Die Sicherheitsleistungen sind freizugeben, sobald der Schutzraum den technischen Vorschriften gemäss erstellt und von den Kontrollorganen abgenommen worden ist.
+
+### Art. 8 Bau-, Schluss- und Nachkontrollen <a id="art-8"></a>
+
+<sup>1</sup> Das Departement Bau und Umwelt führt die vorgeschriebenen Baukontrollen durch und ordnet die nötige Verbesserung an.
+
+<sup>2</sup> Das Departement Bau und Umwelt leitet die entsprechenden Baugesuchsunterlagen des Schutzraumes dem Departement Sicherheit und Justiz weiter. Die Hauptabteilung Militär und Zivilschutz führt die Schlusskontrolle durch und ordnet die nötige Fertigstellung an.
 
 ## V F/1/4
 
-### Art. 9 Baukontrollen <a id="art-9"></a>
+<sup>3</sup> Die Hauptabteilung Militär und Zivilschutz führt die Nachkontrollen durch. Sind bei der Schlusskontrolle nur kleine Mängel feststellbar, kann sie die Nachkontrolle den Gemeinden bzw. den Zivilschutzorganisationen übertragen.
 
-Die Baudirektion führt die vorgeschriebenen Baukontrollen, mit Ausnahme der Ventile, Belüftungsgeräte, Gasfilter und Befestigungen, durch. Der Abschluss der Baukontrollen wird dem Kantonalen Amt für Zivilschutz gemeldet.
+### Art. 9 Kostenfolgen <a id="art-9"></a>
 
-### Art. 10 Abnahmekontrollen <a id="art-10"></a>
+<sup>1</sup> Die Schlusskontrolle und die erste Nachkontrolle sind für die Bauherrschaft unentgeltlich.
 
-Die Gemeinden führen nach Abschluss der Bauarbeiten die Abnahmekontrollen durch; diese Kontrollen können den Zivilschutzorganisationen übertragen werden.
+<sup>2</sup> Alle weiteren Kontrollen, die infolge Missachtung von Anordnungen seitens der Bauherrschaft durchgeführt werden müssen, werden dieser in Rechnung gestellt.
+
+### Art. 10 Rechtsschutz <a id="art-10"></a>
+
+<sup>1</sup> Soweit die Bundesgesetzgebung nichts anderes bestimmt, richtet sich der Rechtsschutz nach dem kantonalen Verwaltungsrechtspflegegesetz[^art_10-1].
+
+[^art_10-1]: GS III G/1
 
 ### Art. 11 Inkrafttreten <a id="art-11"></a>
 
-Dieses Reglement tritt am 1. Januar 1997 in Kraft; das gleichlautende Reglement vom 22. März 1983 wird damit aufgehoben.
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
+
+<sup>2</sup> Mit seinem Inkrafttreten wird das Reglement vom 2. September 1996 über den privaten Schutzraumbau aufgehoben.
