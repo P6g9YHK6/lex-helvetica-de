@@ -4,7 +4,7 @@ nr: "VIII E/21/11"
 title: "Gesetz zur Förderung der Selbstbestimmung und Teilhabe von Menschen mit Behinderungen"
 short: "Selbstbestimmungs- und Teilhabeförderungsgesetz, SeTeG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.11"
-version_date: "2027-01-01"
+version_date: "2028-01-01"
 type: "Gesetz"
 adopted: "2025-05-04"
 in_force_since: "2027-01-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Selbstbestimmungs- und Teilhabeförderungsgesetz, SeTeG)
 
-Vom 04.05.2025 (Stand 01.01.2027)
+Vom 04.05.2025 (Stand 01.01.2028)
 
 Die Landsgemeinde,
 
@@ -242,6 +242,10 @@ erlässt:
 
 <sup>3</sup> Die Abgeltung der privaten Leistungserbringenden orientiert sich an den Ansätzen des IV-Assistenzbeitrags. Der Regierungsrat legt den Abgeltungsrahmen fest.
 
+#### Art. 20 Infrastrukturvorhaben <a id="art-20"></a>
+
+<sup>1</sup> Der Kanton kann Infrastrukturvorhaben der stationären Leistungserbringenden mittels Bürgschaften oder Darlehen fördern.
+
 #### Art. 21 Kostenbeteiligung und Abrechnung <a id="art-21"></a>
 
 <sup>1</sup> Beratungsleistungen sind für Menschen mit Behinderungen und ihre Angehörigen kostenlos.
@@ -317,3 +321,4 @@ SBE 2026 67
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 04.05.2025 | 01.01.2027 | Erlass | Erstfassung | SBE 2026 67 |
+| 04.05.2025 | 01.01.2028 | Art. 20 | eingefügt | SBE 2026 67 |
