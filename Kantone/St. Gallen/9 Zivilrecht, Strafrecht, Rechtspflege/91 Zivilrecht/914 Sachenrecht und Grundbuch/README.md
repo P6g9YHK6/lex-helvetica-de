@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [914.45](914.45%20Verordnung%20%C3%BCber%20die%20Pr%C3%BCfung%20und%20den%20F%C3%A4higkeitsausweis%20der%20Grundbuchverwalter.md) | Verordnung über die Prüfung und den Fähigkeitsausweis der Grundbuchverwalter |  | 1976-05-01 | 1976-05-01 |
 | [914.7](914.7%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VermG%29.md) | Gesetz über die amtliche Vermessung | VermG | 1996-03-01 | 1996-03-01 |
 | [914.715](914.715%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ermittlung%20der%20landwirtschaftlich%20genutzten%20Fl%C3%A4chen%E2%80%A6.md) | Regierungsratsbeschluss über die Ermittlung der landwirtschaftlich genutzten Flächen in den unvermessenen Gemeinden |  | 1977-12-01 | 1977-12-01 |
+| [914.75](914.75%20Verordnung%20%C3%BCber%20die%20Erhebung%20und%20Schreibweise%20der%20Lokalnamen.md) | Verordnung über die Erhebung und Schreibweise der Lokalnamen |  | 2000-05-01 | 2000-05-01 |
