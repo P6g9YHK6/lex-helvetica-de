@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 125](https://img.shields.io/badge/Erlasse-125-A3261F)
+![Erlasse: 126](https://img.shields.io/badge/Erlasse-126-A3261F)
 
 ## Bereiche
 
@@ -51,6 +51,7 @@
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Notenaustausch%20%C3%BCber%20den%20Verzicht%20auf%20die%20Exterritorialit%C3%A4t%20in%20China%20%281946%29.md) | Notenaustausch vom 13. März 1946 über den Verzicht auf die Exterritorialität in China |  | 1946-03-13 | 1946-03-13 ([AS 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
 | [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
+| [0.142.112.681](0.142.112.681%20Abkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20der%20Europ%C3%A4ischen%E2%80%A6%20%28FZA%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte) | FZA | 2002-06-01 | 2002-06-01 ([AS 2002 1529](https://fedlex.data.admin.ch/eli/oc/2002/243)) |
 | [0.142.112.911](0.142.112.911%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kroatien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Abkommen vom 13. Mai 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kroatien über die gegenseitige Aufhebung der Visumpflicht |  | 1997-06-12 | 1997-06-12 ([AS 1997 2448](https://fedlex.data.admin.ch/eli/oc/1997/2448_2448_2448)) |
 | [0.142.112.912](0.142.112.912%20Notenaustausch%20mit%20Kroatien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%20eines%E2%80%A6%20%281993%29.md) | Notenaustausch vom 8./9. Februar 1993 zwischen der Schweiz und Kroatien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1993-03-11 | 1993-03-11 ([AS 1993 1720](https://fedlex.data.admin.ch/eli/oc/1993/1720_1720_1720)) |
 | [0.142.112.912.1](0.142.112.912.1%20Protokoll%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20R%C3%BCck%C3%BCbernahme%20von%20Personen%20mit%20unbefugtem%20Aufenthalt%20gem%C3%A4ss%E2%80%A6%20%281997%29.md) | Protokoll vom 21. Februar 1997 über die Durchführung der Rückübernahme von Personen mit unbefugtem Aufenthalt gemäss dem Notenaustausch vom 8/9. Februar 1993 zwischen der Schweiz und Kroatien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1997-09-01 | 1997-09-01 ([AS 2001 1620](https://fedlex.data.admin.ch/eli/oc/2001/239)) |
