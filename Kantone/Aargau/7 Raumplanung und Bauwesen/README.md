@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [72](72%20Grundbuch/) | Grundbuch | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20Grundbuch/720%20Allgemeines/">720</a> Allgemeines (1)</details> |
 | [75](75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/751%20National-%20und%20Kantonsstrassen/">751</a> National- und Kantonsstrassen (3)</details> |
 | [76](76%20Gew%C3%A4sser/) | Gewässer | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Gew%C3%A4sser/760%20Interkantonale%20Vereinbarungen/">760</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="76%20Gew%C3%A4sser/761%20Schutzpl%C3%A4ne/">761</a> Schutzpläne – Hochwasserschutz (1)<br>📂 <a href="76%20Gew%C3%A4sser/763%20Wasserkraft/">763</a> Wasserkraft (1)<br>📂 <a href="76%20Gew%C3%A4sser/767%20B%C3%A4che/">767</a> Bäche (1)</details> |
-| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/787%20Naturschutzgebiete/">787</a> Naturschutzgebiete (1)</details> |
+| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/787%20Naturschutzgebiete/">787</a> Naturschutzgebiete (2)</details> |
