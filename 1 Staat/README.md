@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [10](10%20Bundesverfassung/) | Bundesverfassung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Bundesverfassung/101%20Bundesverfassung%20der%20Schweizerischen%20Eidgenossenschaft%20%28BV%29.md">101</a> Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999<br>📄 <a href="10%20Bundesverfassung/101%20Bundesverfassung%20der%20Schweizerischen%20Eidgenossenschaft%20%28BV1874%29.md">101</a> Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874</details> |
+| [10](10%20Bundesverfassung/) | Bundesverfassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Bundesverfassung/101%20Bundesverfassung%20der%20Schweizerischen%20Eidgenossenschaft%20%28BV%29.md">101</a> Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999</details> |
 | [11](11%20Wappen/) | Wappen. Bundessitz. Bundesfeiertag | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20Wappen/112%20%C3%9Cbereinkunft%20zwischen%20dem%20Schweizerischen%20Bundesrate%20und%20dem%20Einwohnergemeinderate%20der%20Stadt%20Bern%E2%80%A6.md">112</a> Übereinkunft vom 22. Juni 1875 zwischen dem Schweizerischen Bundesrate und dem Einwohnergemeinderate der Stadt Bern betreffend die Leistungen der Stadt Bern an den Bundessitz<br>📄 <a href="11%20Wappen/112.1%20Bundesbeschluss%20betreffend%20die%20Leistungen%20der%20Stadt%20Bern%20an%20den%20Bundessitz.md">112.1</a> Bundesbeschluss vom 2. Juli 1875 betreffend die Leistungen der Stadt Bern an den Bundessitz<br>📄 <a href="11%20Wappen/116%20Verordnung%20%C3%BCber%20den%20Bundesfeiertag.md">116</a> Verordnung vom 30. Mai 1994 über den Bundesfeiertag</details> |
 | [12](12%20Sicherheit%20der%20Eidgenossenschaft/) | Sicherheit der Eidgenossenschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.3%20Verordnung%20%C3%BCber%20das%20Staatsschutz-Informations-System%20%28ISIS-Verordnung%29.md">120.3</a> Verordnung vom 1. Dezember 1999 über das Staatsschutz-Informations-System (ISIS-Verordnung) <br>📄 <a href="12%20Sicherheit%20der%20Eidgenossenschaft/120.4%20Verordnung%20%C3%BCber%20die%20Personensicherheitspr%C3%BCfungen%20%28PSPV%29.md">120.4</a> Verordnung vom 20. Januar 1999 über die Personensicherheitsprüfungen (PSPV)</details> |
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/142%20Migration/">142</a> Migration (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
