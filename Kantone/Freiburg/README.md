@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,4 @@
 | [6](6%20Finanzen/) | Finanzen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/61%20Finanzhaushalt%20des%20Staates/">61</a> Finanzhaushalt des Staates (1)<br>📂 <a href="6%20Finanzen/63%20Steuern/">63</a> Steuern (4)</details> |
 | [7](7%20Raumordnung/) | Raumordnung - Energie - Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumordnung/74%20%C3%96ffentliche%20Werke/">74</a> Öffentliche Werke (1)<br>📂 <a href="7%20Raumordnung/76%20Enteignung/">76</a> Enteignung (1)<br>📂 <a href="7%20Raumordnung/77%20Energie/">77</a> Energie (1)<br>📂 <a href="7%20Raumordnung/78%20Verkehr/">78</a> Verkehr (1)</details> |
 | [8](8%20Umweltschutz/) | Umweltschutz - Gesundheit - Sozialwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Umweltschutz/86%20Arbeit/">86</a> Arbeit (2)</details> |
-| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Handwerksgewerbe/">93</a> Industrie und Handwerksgewerbe (1)<br>📂 <a href="9%20Wirtschaft/95%20Dienstleistungsgewerbe/">95</a> Dienstleistungsgewerbe (1)</details> |
+| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/93%20Industrie%20und%20Handwerksgewerbe/">93</a> Industrie und Handwerksgewerbe (1)<br>📂 <a href="9%20Wirtschaft/94%20Handel/">94</a> Handel (1)<br>📂 <a href="9%20Wirtschaft/95%20Dienstleistungsgewerbe/">95</a> Dienstleistungsgewerbe (1)</details> |
