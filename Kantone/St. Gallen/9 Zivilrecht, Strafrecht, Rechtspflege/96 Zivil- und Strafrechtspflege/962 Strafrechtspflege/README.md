@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [962.91](962.91%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20und%20Erweiterung%20des%20Erziehungsheims%20Platanenhof%20und%20den%20Neubau%E2%80%A6.md) | Grossratsbeschluss über die Übernahme und Erweiterung des Erziehungsheims Platanenhof und den Neubau eines Durchgangsheims in Oberuzwil |  | 1979-06-28 | 1979-06-28 |
 | [962.92](962.92%20Grossratsbeschluss%20%C3%BCber%20die%20Erneuerung%20des%20Gutsbetriebes%20und%20den%20Neubau%20der%20Lagerhalle%E2%80%A6.md) | Grossratsbeschluss über die Erneuerung des Gutsbetriebes und den Neubau der Lagerhalle für die Werkstätten der kantonalen Strafanstalt Saxerriet |  | 1986-06-20 | 1986-06-20 |
 | [962.93](962.93%20Grossratsbeschluss%20%C3%BCber%20Ausbau%20und%20Erneuerung%20der%20Strafanstalt%20Saxerriet.md) | Grossratsbeschluss über Ausbau und Erneuerung der Strafanstalt Saxerriet |  | 1997-09-29 | 1997-09-29 |
+| [962.94](962.94%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20eines%20Regionalgef%C3%A4ngnisses%20mit%20Untersuchungsrichteramt%E2%80%A6.md) | Grossratsbeschluss über den Neubau eines Regionalgefängnisses mit Untersuchungsrichteramt in Altstätten |  | 1999-11-29 | 1999-11-29 |
