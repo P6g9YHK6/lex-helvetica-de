@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,4 @@
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr.md) | Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr |  | 2001-04-15 | 2001-04-15 ([AS 2001 1349](https://fedlex.data.admin.ch/eli/oc/2001/185)) |
 | [916.441.22](916.441.22%20Verordnung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle%20%28VETA%29.md) | Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle (VETA) | VETA | 1993-03-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29.md) | Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 1988-06-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
-| [916.443.47](916.443.47%20Verordnung%20des%20BVET%20%281-01%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20an%20der%20Grenze%20zur%20Bek%C3%A4mpfung%20der%20Maul%E2%80%A6.md) | Verordnung des BVET (1/01) vom 28. März 2001 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Maul- und Klauenseuche |  | 2001-04-02 | 2001-08-26 ([AS 2001 2739](https://fedlex.data.admin.ch/eli/oc/2001/414)) |
 | [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2002-01-01 ([AS 2001 2091](https://fedlex.data.admin.ch/eli/oc/2001/305)) |
