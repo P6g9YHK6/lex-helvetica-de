@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.911</a> Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs</details> |
+| [340](340%20Strafvollzug/) | Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="340%20Strafvollzug/340.910%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.910</a> Konkordat über die Kosten des Strafvollzugs<br>📄 <a href="340%20Strafvollzug/340.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Kosten%20des%20Strafvollzugs.md">340.911</a> Grossratsbeschluss über den Beitritt zum Konkordat über die Kosten des Strafvollzugs</details> |
 
 ## Erlasse
 
