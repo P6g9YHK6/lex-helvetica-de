@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [545.100](545.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%E2%80%A6%20%28EGzAVG-AVIG%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih | EGzAVG/AVIG | 1996-01-01 | 1996-01-01 |
 | [545.280](545.280%20Reglement%20der%20Arbeitslosenkasse%20Graub%C3%BCnden.md) | Reglement der Arbeitslosenkasse Graubünden |  | 1984-01-01 | 1984-01-01 |
