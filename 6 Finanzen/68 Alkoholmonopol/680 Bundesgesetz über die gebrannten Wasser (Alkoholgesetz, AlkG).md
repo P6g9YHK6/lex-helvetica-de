@@ -3,8 +3,8 @@ sr: "680"
 title: "Bundesgesetz vom 21. Juni 1932 über die gebrannten Wasser (Alkoholgesetz, AlkG)"
 short: "AlkG"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20031201/de"
-version_date: "2003-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/48/425_437_457/20040201/de"
+version_date: "2004-02-01"
 type: "Bundesgesetz"
 adopted: "1932-06-21"
 in_force_since: "1933-01-01"
@@ -15,34 +15,36 @@ source_format: "pdf-a"
 
 ## (Alkoholgesetz)
 
-vom 21. Juni 1932 (Stand am 14. Oktober 2003)
+vom 21. Juni 1932  (Stand am 27. Januar 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-in Anwendung des Artikels 32<sup>bis</sup> der Bundesverfassung[^alkoholgesetz-1], nach Einsicht in eine Botschaft des Bundesrates vom 1. Juni 1931[^alkoholgesetz-2],
+gestützt auf Artikel 32<sup>bis</sup> der Bundesverfassung[^alkoholgesetz-1],[^alkoholgesetz-2] nach Einsicht in eine Botschaft des Bundesrates vom 1. Juni 1931[^alkoholgesetz-3],
 
 beschliesst:
 
-[^alkoholgesetz-1]: SR 101 
-[^alkoholgesetz-2]: BBl 1931 I 697 
+[^alkoholgesetz-1]: [BS 1 3; AS 1985 1025, 1996 1490]. Den genannten Bestimmungen entsprechen heute die Art. 105 und 131 Abs. 1 Bst. b und Abs. 3 der BV vom 18. April 1999 (SR 101). 
+[^alkoholgesetz-2]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 455 456; BBl 2003 2170). 
+[^alkoholgesetz-3]: BBl 1931 I 697 
 
 ## Erster Abschnitt: Allgemeine Bestimmungen
 
 ### Art. 1 <a id="art-1"></a>
 
-Den Vorschriften dieses Gesetzes sind unterstellt die Herstellung I. Geltungsbereich des gebrannter Wasser, ihre Reinigung, ihre Einfuhr, Ausfuhr und Durch- Gesetzes fuhr, ihr Verkauf und ihre fiskalische Belastung. Vorbehalten bleibt die Gesetzgebung über das Zollwesen und den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, soweit nicht dieses Gesetz davon abweichende Bestimmungen aufstellt.
+I. Geltungs- Den Vorschriften dieses Gesetzes sind unterstellt die Herstellung bereich des gebrannter Wasser, ihre Reinigung, ihre Einfuhr, Ausfuhr und Durch- Gesetzes fuhr, ihr Verkauf und ihre fiskalische Belastung. Vorbehalten bleibt die Gesetzgebung über das Zollwesen und den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, soweit nicht dieses Gesetz davon abweichende Bestimmungen aufstellt.
 
 ### Art. 2 <a id="art-2"></a>
 
-<sup>1</sup> Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Äthyl- II. Begriffsumschreibung alkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
+II. Begriffs- [^art_2-1] Als «gebrannte Wasser» im Sinne dieses Gesetzes gilt der Äthylumschreibung alkohol in jeder Form und ohne Rücksicht auf die Art seiner Herstellung.
 
-<sup>2</sup> Die ausschliesslich durch Vergärung gewonnenen alkoholischen Erzeugnisse sind, unter Vorbehalt der Vorschrift in Absatz 3, den Bestimmungen dieses Gesetzes nicht unterworfen, sofern ihr Alkoholgehalt 15 Volumenprozente nicht übersteigt.[^art_2-1]
+<sup>2</sup> Die ausschliesslich durch Vergärung gewonnenen alkoholischen Erzeugnisse sind, unter Vorbehalt der Vorschrift in Absatz 3, den Bestimmungen dieses Gesetzes nicht unterworfen, sofern ihr Alkoholgehalt 15 Volumenprozente nicht übersteigt.[^art_2-2]
 
 <sup>3</sup> Auf Erzeugnisse, die neben andern Stoffen gebrannte Wasser enthalten, werden die Bestimmungen dieses Gesetzes entsprechend angewendet.
 
 <sup>4</sup> Jede andere Alkoholart, die zu Trinkzwecken dienen kann und den Äthylalkohol zu ersetzen vermag, wird durch Verordnung des Bundesrates diesem Gesetz unterstellt.
 
-[^art_2-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 (AS 1997 379, 1999 1730; BBl 1996 I 369). 
+[^art_2-1]: [BS 1 3; AS 1985 1025, 1996 1490]. Den genannten Bestimmungen entsprechen heute die Art. 105 und 131 Abs. 1 Bst. b und Abs. 3 der BV vom 18. April 1999 (SR 101). 
+[^art_2-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 (AS 1997 379, 1999 1730; BBl 1996 I 369). 
 
 ## Zweiter Abschnitt: Herstellung gebrannter Wasser im Inland 
 
@@ -368,7 +370,7 @@ Der Hausbrenner kann lediglich die in seinem Haushalt und Landwirtschaftsbetrieb
 
 ##### Va. Besteuerung von alkoholhaltigen Erzeugnissen zu Trink- und Genusszwecken
 
-###### Art. 23<sup>bis</sup>[^art_23-1] <a id="art-23bis"></a>
+###### Art. 23<sup>bis 38</sup> <a id="art-23bis"></a>
 
 <sup>1</sup> Der Besteuerung für Spezialitätenbrand unterliegen:
 
@@ -382,9 +384,11 @@ Der Hausbrenner kann lediglich die in seinem Haushalt und Landwirtschaftsbetrieb
 - b. Weinspezialitäten, Süssweine und Mistellen, mit einem Alkoholgehalt von höchstens 22 Volumenprozenten;
 - c. Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen oder anderen Stoffen aromatisiert, mit einem Alkoholgehalt von höchstens 22 Volumenprozenten.
 
+<sup>2bis</sup> Die Steuer wird um 300 Prozent erhöht für süsse gebrannte Wasser mit einem Alkoholgehalt von weniger als 15 Volumenprozenten, die mindestens 50 Gramm Zucker pro Liter, ausgedrückt als Invertzucker, oder eine entsprechende Süssung enthalten und konsumfertig gemischt in Flaschen oder anderen Behältnissen in den Handel gelangen.[^art_23-1]
+
 <sup>3</sup> Der Bundesrat regelt die Steuerpflicht sowie die Rückerstattung oder Anrechnung der fiskalischen Belastung, die aufgrund dieses Gesetzes auf den Ausgangsstoffen erhoben worden ist.
 
-[^art_23-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 (AS 1997 379, 
+[^art_23-1]: Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Febr. 2004 (AS 2004 455 456; BBl 2003 2170). 
 
 ### VI. ...
 
@@ -772,7 +776,7 @@ Die Einnahmen aus den Jahresgebühren für die eidgenössischen Kleinhandelsbewi
 
 <sup>1</sup> Verfügungen der Eidgenössischen Alkoholverwaltung, gegen welche die Verwaltungsgerichtsbeschwerde ausgeschlossen ist, unterliegen der Beschwerde an das Eidgenössische Finanzdepartement.[^art_49-2]
 
-<sup>2</sup> Strafverfügungen der Zollverwaltung nach Artikel 59 Absatz 3 unterliegen dem Beschwerdeverfahren des Zollgesetzes[^art_49-3] (Art. 109). Im übrigen kann gegen Verfügungen, welche die Zollorgane nach dem Alkoholgesetz treffen, bei der Alkoholverwaltung Beschwerde geführt werden.
+<sup>2</sup> Strafverfügungen der Zollverwaltung nach Artikel 59 Absatz 3 unterliegen dem Beschwerdeverfahren des Zollgesetzes vom 1. Oktober 1925[^art_49-3] (Art. 109). Im übrigen kann gegen Verfügungen, welche die Zollorgane nach dem Alkoholgesetz treffen, bei der Alkoholverwaltung Beschwerde geführt werden.
 
 [^art_49-1]: Fassung gemäss Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit 1. Mai 1978 (AS 1978 391 419; BBl 1976 III 1). 
 [^art_49-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Febr. 1997 (AS 1997 379 389; BBl 1996 I 369). 
@@ -782,9 +786,9 @@ Die Einnahmen aus den Jahresgebühren für die eidgenössischen Kleinhandelsbewi
 
 [^art_50-1]: Aufgehoben durch Ziff. II 4 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391; BBl 1976 III 1). 
 
-## Achter Abschnitt:[^achter_abschnitt_90_strafbestimmungen-1] Strafbestimmungen
+## Achter Abschnitt:[^achter_abschnitt_92_strafbestimmungen-1] Strafbestimmungen
 
-[^achter_abschnitt_90_strafbestimmungen-1]: Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0). 
+[^achter_abschnitt_92_strafbestimmungen-1]: Fassung gemäss Anhang Ziff. 11 VStrR, in Kraft seit 1. Jan. 1975 (SR 313.0). 
 
 ### A. Widerhandlungen
 
@@ -801,7 +805,7 @@ Die Einnahmen aus den Jahresgebühren für die eidgenössischen Kleinhandelsbewi
 - c. sich auf unrechtmässige Weise eine Konzession, eine Ermächtigung zum Brennen oder eine andere Bewilligung verschafft,
 - d. in anderer Weise die Hoheitsrechte des Bundes verletzt,
 
-wird, sofern nicht die Strafbestimmungen von Artikel 14 des Bundesgesetzes über das Verwaltungsstrafrecht[^art_52-2] zutreffen, mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 20 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Fünffachen des entstandenen Fiskalausfalles bestraft.
+wird, sofern nicht die Strafbestimmungen von Artikel 14 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974[^art_52-2] (VStrR) zutreffen, mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 20 000 Franken oder, sofern dies einen höheren Betrag ergibt, bis zum Fünffachen des entstandenen Fiskalausfalles bestraft.
 
 <sup>2</sup> Wird die Widerhandlung gewerbs- oder gewohnheitsmässig begangen, so wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zugleich kann auf Gefängnis erkannt werden.
 
@@ -1036,7 +1040,7 @@ Wer der Eidgenössischen Alkoholverwaltung durch eine Widerhandlung in anderer W
 
 <sup>1bis</sup> Die aus der brennlosen Verwendung von Brennereirohstoffen sich ergebenden Geschäfte werden durch das Bundesamt für Landwirtschaft besorgt.[^art_71-1]
 
-<sup>2</sup> Die Beamten und Angestellten der Eidgenössischen Alkoholverwaltung unterstehen dem Beamtengesetz[^art_71-2].[^art_71-3]
+<sup>2</sup> Die Beamten und Angestellten der Eidgenössischen Alkoholverwaltung unterstehen dem Beamtengesetz vom 30. Juni 1927[^art_71-2].[^art_71-3]
 
 <sup>3</sup> Die Eidgenössische Alkoholverwaltung hat eine eigene Rechnung zu führen. Der Bund hat der Eidgenössischen Alkoholverwaltung die zur Durchführung dieses Gesetzes erforderlichen Summen vorzuschiessen.[^art_71-4]
 
@@ -1126,6 +1130,8 @@ Mit dem Inkrafttreten dieses Gesetzes sind das Bundesgesetz vom 29. Juni 1900[^a
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die zum Vollzug erforderlichen Vorschriften.
 
-Datum des Inkrafttretens: 1. Januar 1933137
+<sup>38</sup> Eingefügt durch Ziff. I des BG vom 4. Okt. 1996, in Kraft seit 1. Juli 1999 (AS 1997 379, 
 
-<sup>137</sup> Art. 160 der VV vom 19. Dez. 1932 [BS 6 887] 
+Datum des Inkrafttretens: 1. Januar 1933139
+
+<sup>139</sup> Art. 160 der VV vom 19. Dez. 1932 [BS 6 887] 
