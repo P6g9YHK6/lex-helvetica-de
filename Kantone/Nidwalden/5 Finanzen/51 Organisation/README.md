@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [511](511%20Finanzhaushalt/) | Finanzhaushalt | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="511%20Finanzhaushalt/511.2%20Verordnung%20%C3%BCber%20das%20Kassen-%20und%20Rechnungswesen%20des%20Kantons.md">511.2</a> Verordnung über das Kassen- und Rechnungswesen des Kantons vom 10. Oktober 1964</details> |
+| [512](512%20Finanzausgleich/) | Finanzausgleich | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="512%20Finanzausgleich/512.1%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Finanzausgleichsgesetz%29.md">512.1</a> Gesetz über den direkten Finanzausgleich<br>📄 <a href="512%20Finanzausgleich/512.1_Anhang%20Gesetz%20%C3%BCber%20den%20direkten%20Finanzausgleich%20%28Anhang%20-%20Abgabetarif%2C%20Finanzausgleichsgesetz%29.md">512.1_Anhang</a> Gesetz über den direkten Finanzausgleich (Anhang: Abgabetarif)</details> |
