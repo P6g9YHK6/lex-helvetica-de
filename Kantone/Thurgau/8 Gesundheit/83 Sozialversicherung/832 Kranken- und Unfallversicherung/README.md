@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [832.1](832.1%20Krankenversicherungsgesetz%20%28TG%20KVG%29.md) | Krankenversicherungsgesetz | TG KVG | 2005-01-01 | 2005-01-01 |
 | [832.20](832.20%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung des Regierungsrates zum Bundesgesetz vom 20. März 1981 über die Unfallversicherung |  | 1997-11-18 | 1997-11-18 |
 | [832.40](832.40%20Ostschweizer%20Spitalvereinbarung.md) | Ostschweizer Spitalvereinbarung |  | 1996-01-01 | 1996-01-01 |
