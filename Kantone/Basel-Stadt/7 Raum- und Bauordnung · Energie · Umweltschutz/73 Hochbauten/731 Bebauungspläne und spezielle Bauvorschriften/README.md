@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [731.150.096](731.150.096%20Basel%20Im%20Sesselacker-Spiegelbergstrasse-Sch%C3%B6nenbergstrasse-L%C3%B6wenbergstrasse-Hauensteinstrasse%20%28BP%2096%29.md) | Basel Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse / Hauensteinstrasse | BP 96 | 1990-08-30 | 1990-08-30 |
 | [731.150.098](731.150.098%20Bebauungsplan%2098%20-%20Basel%20Holbeinstrasse-Schertlingasse-R%C3%BCmelinbachweg%20%28BP%2098%29.md) | Bebauungsplan 98: Basel Holbeinstrasse / Schertlingasse / Rümelinbachweg | BP 98 | 1990-08-30 | 1990-08-30 |
 | [731.150.104](731.150.104%20Bebauungsplan%20104%20-%20Basel%20Gartenstrasse%20%28S%C3%BCdostseite%29-Engelgasse-St.%E2%80%A6%20%28BP%20104%29.md) | Bebauungsplan 104: Basel Gartenstrasse (Südostseite) / Engelgasse / St. Jakobs-Strasse / Schweizerischer Bankverein: Verwaltungsgebäude an der Gartenstrasse | BP 104 | 1990-08-30 | 1990-08-30 |
+| [731.150.114](731.150.114%20Bebauungsplan%20114%20-%20Basel%20Schlachthof%20%28altes%20Areal%29-Stadtg%C3%A4rtnerei%20%28altes%E2%80%A6%20%28BP%20114%29.md) | Bebauungsplan 114: Basel Schlachthof (altes Areal) / Stadtgärtnerei (altes Areal) / Elsässerstrasse / Rheinufer / Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg | BP 114 | 1990-08-30 | 1990-08-30 |
 | [731.150.128](731.150.128%20Bebauungsplan%20128%20-%20Basel%20SNCF%20Eilgut-Bahnhof%20SBB%20Masterplan%2C%20Konzept%E2%80%A6%20%28BP%20128%29.md) | Bebauungsplan 128: Basel SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 / Viaduktstrasse / Centralbahnstrasse / Margarethenstrasse | BP 128 | 1987-12-06 | 1987-12-06 |
 | [731.150.131](731.150.131%20Bebauungsplan%20131%20-%20Basel%20Gebiet%20zwischen%20Eisenbahnweg%20und%20Rheinufer%20im%20Abschnitt%E2%80%A6%20%28BP%20131%29.md) | Bebauungsplan 131: Basel Gebiet zwischen Eisenbahnweg und Rheinufer im Abschnitt zwischen der Eisenbahnbrücke und dem Naturschutzgebiet entlang der Grenzacherpromenade | BP 131 | 1988-04-20 | 1988-04-20 |
 | [731.150.132](731.150.132%20Bebauungsplan%20132%20-%20Basel%20Breite-Zentrum%20%28Areal%29-Areal%E2%80%A6%20%28BP%20132%29.md) | Bebauungsplan 132: Basel Breite-Zentrum (Areal) / Areal zwischen Zürcherstrasse / Farnsburgerstrasse / St. Alban-Rheinweg / Nationalstrasse N2 (Breitebrücken) / Schwarzwaldbrücke | BP 132 | 1988-04-20 | 1988-04-20 |
