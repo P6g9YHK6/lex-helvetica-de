@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [645](645%20Schulgesundheitsgesetz.md) | Schulgesundheitsgesetz |  | 1997-08-11 | 1997-08-11 |
 | [645.1](645.1%20Dekret%20%C3%BCber%20die%20Unterstellung%20der%20nicht%20mehr%20schulpflichtigen%20Sch%C3%BCler%20und%20Lehrlinge%20unter%E2%80%A6.md) | Dekret über die Unterstellung der nicht mehr schulpflichtigen Schüler und Lehrlinge unter den gesundheitlichen Dienst |  | 1997-08-11 | 1997-08-11 |
+| [645.11](645.11%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20%28Schulgesundheitsverordnung%29.md) | Verordnung über den schulärztlichen Dienst | Schulgesundheitsverordnung | 2000-01-01 | 2000-01-01 |
 | [645.21](645.21%20Verordnung%20%C3%BCber%20die%20T%C3%A4tigkeit%20des%20Schulpsychologischen%20Dienstes.md) | Verordnung über die Tätigkeit des Schulpsychologischen Dienstes |  | 1991-04-01 | 1991-04-01 |
 | [645.61](645.61%20Verordnung%20%C3%BCber%20Lehrmittel%2C%20Schulmaterialien%20und%20Unterrichtshilfen%E2%80%A6%20%28Lehrmittelverordnung%29.md) | Verordnung über Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen und den Kindergarten | Lehrmittelverordnung | 1996-08-12 | 1996-08-12 |
 | [645.62](645.62%20Regierungsratsverordnung%20%C3%BCber%20die%20Sprachlehranlagen%20in%20den%20Schulen.md) | Regierungsratsverordnung über die Sprachlehranlagen in den Schulen |  | 1984-01-01 | 1984-01-01 |
