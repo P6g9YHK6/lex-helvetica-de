@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [VI C](VI%20C%20Steuern/) | Steuern – Gebühren – Abgaben | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20C%20Steuern/VI%20C/">VI C</a>  (1)</details> |
+| [VI D](VI%20D%20Steuerabkommen/) | Steuerabkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VI%20D%20Steuerabkommen/VI%20D-1%20Abkommen%20%C3%BCber%20Befreiung%20von%20Erbschafts-%20und%20Schenkungssteuern%20bei%20Verm%C3%A4chtnissen%20zu%20%C3%B6ffentlichen%E2%80%A6.md">VI D/1</a> Abkommen über Befreiung von Erbschafts- und Schenkungssteuern bei Vermächtnissen zu öffentlichen, gemeinnützigen, wohltätigen und religiösen Zwecken</details> |
 | [VI F](VI%20F%20Beteiligungen/) | Beteiligungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VI%20F%20Beteiligungen/VI%20F-1%20Beschluss%20betreffend%20Beteiligung%20des%20Kantons%20Glarus%20bei%20der%20Schweizerischen%20Nationalbank.md">VI F/1</a> Beschluss betreffend Beteiligung des Kantons Glarus bei der Schweizerischen Nationalbank</details> |
