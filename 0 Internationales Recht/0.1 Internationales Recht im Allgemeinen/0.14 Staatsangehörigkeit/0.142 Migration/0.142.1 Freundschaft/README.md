@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 137](https://img.shields.io/badge/Erlasse-137-A3261F)
+![Erlasse: 138](https://img.shields.io/badge/Erlasse-138-A3261F)
 
 ## Bereiche
 
@@ -148,3 +148,4 @@
 | [0.142.117.635](0.142.117.635%20Briefwechsel%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281954%29.md) | Briefwechsel vom 11. Juni 1954 zwischen der Schweiz und der Türkei über die gegenseitige Aufhebung der Visumpflicht |  | 1954-07-11 | 1992-04-21 ([AS 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
 | [0.142.117.672](0.142.117.672%20Abkommen%20mit%20dem%20Ministerkabinett%20der%20Ukraine%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%282003%29.md) | Abkommen vom 11. Juli 2003 zwischen dem Schweizerischen Bundesrat und dem Ministerkabinett der Ukraine über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 2004-01-01 | 2004-01-01 ([AS 2004 2417](https://fedlex.data.admin.ch/eli/oc/2004/280)) |
 | [0.142.117.855](0.142.117.855%20Briefwechsel%20mit%20Venezuela%20betreffend%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20f%C3%BCr%20Inhaber%E2%80%A6%20%281988%29.md) | Briefwechsel vom 14. September 1988 zwischen der Schweiz und Venezuela betreffend die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1988-10-14 | 1988-10-14 ([AS 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
+| [0.142.118.189](0.142.118.189%20Abkommen%20mit%20der%20Bundesregierung%20der%20Bundesrepublik%20Jugoslawien%E2%80%A6%20%28mit%20Protokoll%20und%20Anlagen%29.md) | Abkommen vom 3. Juli 1997 zwischen dem Schweizerischen Bundesrat und der Bundesregierung der Bundesrepublik Jugoslawien über die Rückführung und Rückübernahme von ausreisepflichtigen schweizerischen und jugoslawischen Staatsangehörigen (mit Protokoll und Anlagen) |  | 2004-04-29 | 2004-04-29 ([AS 2004 3579](https://fedlex.data.admin.ch/eli/oc/2004/487)) |
