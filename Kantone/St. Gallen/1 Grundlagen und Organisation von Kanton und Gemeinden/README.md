@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [14](14%20Staatsverwaltung/) | Staatsverwaltung | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Staatsverwaltung/141%20Allgemein/">141</a> Allgemein (10)<br>📂 <a href="14%20Staatsverwaltung/142%20Datenschutz%20und%20Informatik/">142</a> Datenschutz und Informatik (1)<br>📂 <a href="14%20Staatsverwaltung/143%20Staatspersonal/">143</a> Staatspersonal (3)</details> |
 | [15](15%20Gemeinde-%20und%20Bezirksverwaltung/) | Gemeinde- und Bezirksverwaltung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/151%20Allgemein/">151</a> Allgemein (6)<br>📂 <a href="15%20Gemeinde-%20und%20Bezirksverwaltung/153%20Gemeinschaftliche%20Unternehmen/">153</a> Gemeinschaftliche Unternehmen (1)</details> |
 | [16](16%20Verantwortlichkeit/) | Verantwortlichkeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Verantwortlichkeit/161%20Verantwortlichkeit/">161</a> Verantwortlichkeit (1)</details> |
-| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>23 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (2)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (19)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
+| [17](17%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staat%20und%20Kirche/171%20Allgemein/">171</a> Allgemein (3)<br>📂 <a href="17%20Staat%20und%20Kirche/173%20Katholische%20Konfession/">173</a> Katholische Konfession (19)<br>📂 <a href="17%20Staat%20und%20Kirche/175%20Evangelische%20Konfession/">175</a> Evangelische Konfession (2)</details> |
