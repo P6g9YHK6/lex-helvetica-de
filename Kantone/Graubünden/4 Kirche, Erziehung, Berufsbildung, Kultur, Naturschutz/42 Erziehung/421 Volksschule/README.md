@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [421.210](421.210%20Verordnung%20%C3%BCber%20die%20Talschaftssekundarschulen%20mit%20m%C3%B6glicher%20gymnasialer%20Vorbildung.md) | Verordnung über die Talschaftssekundarschulen mit möglicher gymnasialer Vorbildung |  | 1999-08-01 | 1999-08-01 |
+| [421.900](421.900%20Verordnung%20%C3%BCber%20die%20sprachliche%20F%C3%B6rderung%20fremdsprachiger%20Kinder%20in%20den%20Kinderg%C3%A4rten%E2%80%A6.md) | Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den Kindergärten und Volksschulen des Kantons Graubünden |  | 2001-04-24 | 2001-04-24 |
