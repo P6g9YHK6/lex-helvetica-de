@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 121](https://img.shields.io/badge/Erlasse-121-A3261F)
+![Erlasse: 122](https://img.shields.io/badge/Erlasse-122-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [810](810%20Medizin%20und%20Menschenw%C3%BCrde/) | Medizin und Menschenwürde | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="810%20Medizin%20und%20Menschenw%C3%BCrde/810.1%20Fortpflanzungsmedizin%20und%20Gentechnologie%20im%20Humanbereich/">810.1</a> Fortpflanzungsmedizin und Gentechnologie im Humanbereich (3)<br>📂 <a href="810%20Medizin%20und%20Menschenw%C3%BCrde/810.3%20Humanforschung/">810.3</a> Humanforschung (1)</details> |
+| [810](810%20Medizin%20und%20Menschenw%C3%BCrde/) | Medizin und Menschenwürde | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="810%20Medizin%20und%20Menschenw%C3%BCrde/810.1%20Fortpflanzungsmedizin%20und%20Gentechnologie%20im%20Humanbereich/">810.1</a> Fortpflanzungsmedizin und Gentechnologie im Humanbereich (3)<br>📂 <a href="810%20Medizin%20und%20Menschenw%C3%BCrde/810.3%20Humanforschung/">810.3</a> Humanforschung (2)</details> |
 | [811](811%20Medizinalberufe/) | Medizinalberufe | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Medizinalberufe/811.1%20Universit%C3%A4re%20Medizinalberufe/">811.1</a> Universitäre Medizinalberufe (16)</details> |
 | [812](812%20Heilmittel/) | Heilmittel | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Heilmittel/812.1%20Allgemeines/">812.1</a> Allgemeines. Betäubungsmittel (5)<br>📂 <a href="812%20Heilmittel/812.2%20Arzneimittel%20und%20Medizinprodukte/">812.2</a> Arzneimittel und Medizinprodukte (14)</details> |
 | [813](813%20Chemikalien/) | Chemikalien | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="813%20Chemikalien/813.01%20Giftverordnung%20%28GV%29.md">813.01</a> Giftverordnung vom 19. September 1983 (GV)<br>📄 <a href="813%20Chemikalien/813.016.5%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md">813.016.5</a> Verordnung vom 2. Februar 2000 über die Gute Laborpraxis (GLPV)<br>📄 <a href="813%20Chemikalien/813.1%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikaliengesetz%2C%20ChemG%29.md">813.1</a> Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG)</details> |
