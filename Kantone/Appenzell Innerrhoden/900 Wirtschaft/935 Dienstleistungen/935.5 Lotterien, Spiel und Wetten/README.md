@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.510](935.510%20Vollziehungsverordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Vollziehungsverordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1925-03-30 | 1925-03-30 |
+| [935.521](935.521%20Standeskommissionsbeschluss%20betreffend%20Spielautomaten%20und%20Spiellokale.md) | Standeskommissionsbeschluss betreffend Spielautomaten und Spiellokale |  | 1979-04-23 | 1979-04-23 |
 | [935.533](935.533%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-12-02 | 1937-12-02 |
 | [935.534](935.534%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-12-02 | 1937-12-02 |
