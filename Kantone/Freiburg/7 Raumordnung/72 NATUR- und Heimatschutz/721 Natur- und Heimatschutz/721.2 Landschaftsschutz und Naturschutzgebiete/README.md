@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [721.2.93](721.2.93%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Souche%20auf%20dem%20Gebiet%20der%20Gemeinde%20Arconciel.md) | Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel |  | 2003-01-01 | 2003-01-01 |
 | [721.2.94](721.2.94%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Biff%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinden%20Botterens%E2%80%A6.md) | Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney |  | 2003-01-01 | 2003-01-01 |
 | [721.2.95](721.2.95%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Alli%C3%A8res%20auf%20dem%20Gebiet%20der%20Gemeinde%20Hauteville.md) | Verordnung über das Waldreservat En Allières auf dem Gebiet der Gemeinde Hauteville |  | 2003-01-01 | 2003-01-01 |
+| [721.2.96](721.2.96%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Leyte-Mot%C3%A9lon%2C%20auf%20dem%20Gebiet%20der%20Gemeinde%20Charmey.md) | Verordnung über das Waldreservat La Leyte-Motélon, auf dem Gebiet der Gemeinde Charmey |  | 2003-11-01 | 2003-11-01 |
