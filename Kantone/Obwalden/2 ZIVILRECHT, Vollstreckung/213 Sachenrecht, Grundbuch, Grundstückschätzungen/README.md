@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [213.212](213.212%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Grundwasservorkommen%20als%20%C3%B6ffentliche%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung der Grundwasservorkommen als öffentliche Gewässer |  | 1972-07-25 | 1972-07-25 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 1986-01-01 |
 | [213.411](213.411%20Stichwortverzeichnis%20der%20Dienstbarkeiten%2C%20Grundlasten%2C%20Vormerkungen%20und%20Anmerkungen%E2%80%A6.md) | Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen |  | 1986-12-09 | 1986-12-09 |
+| [213.51](213.51%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Einf%C3%BChrung%E2%80%A6%20%28Bereinigungsverordnung%29.md) | Verordnung über die Bereinigung der dinglichen Rechte und die Einführung des eidgenössischen Grundbuches | Bereinigungsverordnung | 1998-01-01 | 1998-01-01 |
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
 | [213.71](213.71%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandverordnung%29.md) | Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandverordnung | 1989-01-01 | 1989-01-01 |
 | [213.711](213.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Sch%C3%A4tzungsreglement.md) | Ausführungsbestimmungen über das Schätzungsreglement |  | 1989-01-01 | 1989-01-01 |
