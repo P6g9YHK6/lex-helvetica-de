@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.351.913.61](0.351.913.61%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Erg%C3%A4nzung%E2%80%A6%20%28mit%20Bemerkungen%20und%20Verzeichnis%29.md) | Vertrag vom 13. November 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Bemerkungen und Verzeichnis) |  | 1977-01-01 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.915.8](0.351.915.8%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Australien%20%281991%29.md) | Rechtshilfevertrag vom 25. November 1991 in Strafsachen zwischen der Schweiz und Australien |  | 1994-07-31 | 1994-07-31 ([AS 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
+| [0.351.916.32](0.351.916.32%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Verzeichnis) |  | 1974-12-14 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.923.2](0.351.923.2%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Kanada%20%281993%29.md) | Rechtshilfevertrag in Strafsachen vom 7. Oktober 1993 zwischen der Schweiz und Kanada |  | 1995-11-17 | 1995-11-17 ([AS 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
 | [0.351.932.7](0.351.932.7%20Vertrag%20mit%20der%20Republik%20Ekuador%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%281997%29.md) | Vertrag vom 4. Juli 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador über Rechtshilfe in Strafsachen |  | 1999-01-19 | 1999-01-19 ([AS 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.933.6](0.351.933.6%20Staatsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20gegenseitige%20Rechtshilfe%E2%80%A6%20%28mit%20Briefwechseln%29.md) | Staatsvertrag vom 25. Mai 1973 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (mit Briefwechseln) |  | 1977-01-23 | 1977-01-23 ([AS 1977 41](https://fedlex.data.admin.ch/eli/oc/1977/41_41_41)) |
