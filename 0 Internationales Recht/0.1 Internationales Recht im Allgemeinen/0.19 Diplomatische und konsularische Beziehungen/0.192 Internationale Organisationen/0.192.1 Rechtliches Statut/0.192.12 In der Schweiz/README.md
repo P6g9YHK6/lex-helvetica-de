@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,7 @@
 | [0.192.122.52](0.192.122.52%20Abkommen%20mit%20der%20Internationalen%20Organisation%20f%C3%BCr%20Zivilschutz%20zur%20Regelung%20des%20rechtlichen%E2%80%A6%20%281976%29.md) | Abkommen vom 10. März 1976 zwischen dem Schweizerischen Bundesrat und der Internationalen Organisation für Zivilschutz zur Regelung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1976-03-16 | 1976-03-16 ([AS 1977 1571](https://fedlex.data.admin.ch/eli/oc/1977/1571_1571_1571)) |
 | [0.192.122.632.3](0.192.122.632.3%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20zur%20Festlegung%20des%20rechtlichen%20Statuts%E2%80%A6%20%281961%29.md) | Abkommen vom 10. August 1961 zwischen dem Schweizerischen Bundesrat und der Europäischen Freihandelsassoziation zur Festlegung des rechtlichen Statuts dieser Assoziation in der Schweiz |  | 1961-08-10 | 1961-08-10 ([AS 1961 749](https://fedlex.data.admin.ch/eli/oc/1961/749_763_779)) |
 | [0.192.122.632.31](0.192.122.632.31%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Freihandelsassoziation%20%C3%BCber%20das%20steuerliche%20Statut%E2%80%A6%20%281961%29.md) | Briefwechsel vom 10. August 1961 zwischen der Schweiz und der Europäischen Freihandelsassoziation über das steuerliche Statut schweizerischer Beamter im Dienste dieser Assoziation |  | 1961-08-10 | 1961-08-10 ([AS 1992 2382](https://fedlex.data.admin.ch/eli/oc/1992/2382_2382_2382)) |
+| [0.192.122.931](0.192.122.931%20Abkommen%20mit%20der%20Vereinigung%20Eisenerz%20exportierender%20Staaten%20zur%20Regelung%20des%20rechtlichen%E2%80%A6%20%281976%29.md) | Abkommen vom 9. Dezember 1976 zwischen dem Schweizerischen Bundesrat und der Vereinigung Eisenerz exportierender Staaten zur Regelung des rechtlichen Statuts dieser Vereinigung in der Schweiz |  | 1976-12-28 | 1976-12-28 ([AS 1977 1580](https://fedlex.data.admin.ch/eli/oc/1977/1580_1580_1580)) |
 | [0.192.122.935](0.192.122.935%20Briefwechsel%20betreffend%20das%20rechtliche%20Statut%20in%20der%20Schweiz%20des%20Zwischenstaatlichen%20Komitees%E2%80%A6%20%281954%29.md) | Briefwechsel vom 7. April/3. Mai 1954 betreffend das rechtliche Statut in der Schweiz des Zwischenstaatlichen Komitees für Europäische Auswanderung |  | 1954-05-03 | 1954-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.971](0.192.122.971%20Abkommen%20%C3%BCber%20die%20Bank%20f%C3%BCr%20Internationalen%20Zahlungsausgleich%20%28mit%20Grundgesetz%20und%20Statuten%20der%20Bank%29.md) | Abkommen vom 20. Januar 1930 über die Bank für Internationalen Zahlungsausgleich (mit Grundgesetz und Statuten der Bank) |  | 1930-02-26 | 1969-12-10 ([AS 1970 463](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.974](0.192.122.974%20Vereinbarung%20%C3%BCber%20die%20rechtliche%20Stellung%20der%20Europ%C3%A4ischen%20Investitionsbank%20in%20der%20Schweiz%20%281972%29.md) | Vereinbarung vom 24. März 1972 über die rechtliche Stellung der Europäischen Investitionsbank in der Schweiz |  | 1971-08-01 | 1974-07-01 ([AS 1972 2764](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
