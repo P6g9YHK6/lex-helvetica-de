@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
 | [386.1](386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck%20%5B1%5D.md) | Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck [1] |  | 1870-04-19 | 1870-04-19 |
 | [386.2](386.2%20Landratsbeschluss%20betreffend%20die%20Ben%C3%BCtzung%20von%20Strassenterrain%20zum%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Landratsbeschluss betreffend die Benützung von Strassenterrain zum Bau und Betrieb einer Birsigtalbahn |  | 1975-01-01 | 1975-01-01 |
+| [386.5](386.5%20Landratsbeschluss%20betreffend%20Ben%C3%BCtzung%20von%20Strassenterrain%20zum%20Bau%20und%20Betrieb%E2%80%A6.md) | Landratsbeschluss betreffend Benützung von Strassenterrain zum Bau und Betrieb der basellandschaftlichen Überlandbahn Strecke St. Jakob–Muttenz [1] |  | 1975-01-01 | 1975-01-01 |
 | [386.6](386.6%20Landratsbeschluss%20betreffend%20Erteilung%20der%20Bewilligung%20zur%20Ben%C3%BCtzung%20%C3%B6ffentlicher%20Strassen%E2%80%A6.md) | Landratsbeschluss betreffend Erteilung der Bewilligung zur Benützung öffentlicher Strassen an den Kanton Basel-Stadt für den Betrieb von Strassenbahnen |  | 1971-07-01 | 1971-07-01 |
