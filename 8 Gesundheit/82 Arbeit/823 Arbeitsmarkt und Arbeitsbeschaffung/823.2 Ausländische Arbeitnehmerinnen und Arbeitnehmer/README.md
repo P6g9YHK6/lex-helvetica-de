@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [823.21](823.21%20Verordnung%20%C3%BCber%20die%20Begrenzung%20der%20Zahl%20der%20Ausl%C3%A4nder%20%28BVO%29.md) | Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO) | BVO | 1986-11-01 | 2000-11-01 ([AS 2000 2625](https://fedlex.data.admin.ch/eli/oc/2000/422)) |
+| [823.21](823.21%20Verordnung%20%C3%BCber%20die%20Begrenzung%20der%20Zahl%20der%20Ausl%C3%A4nder%20%28BVO%29.md) | Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO) | BVO | 1986-11-01 | 2001-06-15 ([AS 2001 1472](https://fedlex.data.admin.ch/eli/oc/2001/209)) |
