@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.972.0](0.972.0%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20des%20Internationalen%20Fonds%20f%C3%BCr%20landwirtschaftliche%20Entwicklung%20%281976%29.md) | Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen) |  | 1977-11-30 | 1997-02-20 ([AS 2008 3765](https://fedlex.data.admin.ch/eli/oc/2008/510)) |
 | [0.972.32](0.972.32%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Errichtung%20des%20Afrikanischen%20Entwicklungsfonds%20%281972%29.md) | Übereinkommen vom 29. November 1972 über die Errichtung des Afrikanischen Entwicklungsfonds (mit Anhängen) |  | 1973-06-30 | 1973-06-30 ([AS 1973 1138](https://fedlex.data.admin.ch/eli/oc/1973/1138_1138_1138)) |
 | [0.972.321](0.972.321%20Abkommen%20mit%20dem%20Afrikanischen%20Entwicklungsfonds%20%C3%BCber%20die%20Errichtung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 17. September 1974 zwischen der Regierung der Schweizerischen Eidgenossenschaft und dem Afrikanischen Entwicklungsfonds über die  Errichtung des Schweizerischen Spezialfonds für Afrika (mit Briefwechsel) |  | 1975-10-03 | 1975-10-03 ([AS 1975 1978](https://fedlex.data.admin.ch/eli/oc/1975/1978_1978_1978)) |
 | [0.972.4](0.972.4%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Interamerikanischen%20Entwicklungsbank%20%281959%29.md) | Übereinkommen vom 8. April 1959 zur Errichtung der Interamerikanischen Entwicklungsbank (mit Anhängen) |  | 1976-07-09 | 1989-08-01 ([AS 1977 395](https://fedlex.data.admin.ch/eli/oc/1977/395_395_395)) |
