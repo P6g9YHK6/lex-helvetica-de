@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.1](721.1%20Gesetz%20%C3%BCber%20die%20Raumplanung%20und%20das%20Baurecht%20%28Baugesetz%29.md) | Gesetz über die Raumplanung und das Baurecht | Baugesetz | 2003-05-12 | 2003-05-12 |
+| [721.11](721.11%20Bauverordnung.md) | Bauverordnung | BauV | 2004-01-01 | 2004-01-01 |
 | [721.12](721.12%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Denkmalpflege-%2C%20Natur-%20und%20Heimatschutzmassnahmen%20%28Beitragsverordnung%29.md) | Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen | Beitragsverordnung | 1991-05-06 | 1996-09-09 |
 | [721.122](721.122%20Richtlinien%20%C3%BCber%20die%20Bemessung%20der%20Beitragss%C3%A4tze%20gem%C3%A4ss%20Art.%2034%20und%2035%E2%80%A6%20%28Beitragsverordnung%29.md) | Richtlinien über die Bemessung der Beitragssätze gemäss Art. 34 und 35 der Verordnung über Beiträge an Denkmalpflege-, Natur- und Heimatschutzmassnahmen (Beitragsverordnung) |  | 1994-06-21 | 1994-06-21 |
