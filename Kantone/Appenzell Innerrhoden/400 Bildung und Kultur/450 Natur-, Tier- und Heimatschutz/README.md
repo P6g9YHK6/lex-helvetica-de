@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [450.011](450.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Denkmalpflegekommission%20%28StKB%20Denkmalpflege%29.md) | Standeskommissionsbeschluss über die Denkmalpflegekommission | StKB Denkmalpflege | 2000-10-10 | 2000-10-10 |
 | [450.012](450.012%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Errichtung%20von%20Pflanzenschutzgebieten.md) | Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten |  | 1958-12-22 | 1958-12-22 |
