@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [410.331](410.331%20%C3%9Cbereinkunft%20wegen%20der%20Herstellung%20und%20neuen%20Umschreibung%20des%20Bistums%20Basel.md) | Übereinkunft wegen der Herstellung und neuen Umschreibung des Bistums Basel |  | 1828-03-26 | 1828-03-26 |
+| [410.332](410.332%20%C3%9Cbereinkunft%20zwischen%20den%20hohen%20St%C3%A4nden%20Luzern%2C%20Bern%2C%20Solothurn%20und%20Zug%20f%C3%BCr%20die%20Organisation%E2%80%A6.md) | Übereinkunft zwischen den hohen Ständen Luzern, Bern, Solothurn und Zug für die Organisation des Bistums Basel |  | 1828-03-28 | 1828-03-28 |
