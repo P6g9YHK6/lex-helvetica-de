@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -33,4 +33,5 @@
 | [452.710.1](452.710.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20an%20der%20Sihl%20bei%20Schindellegi.md) | Konzession zur Ausnützung der Wasserkräfte an der Sihl bei Schindellegi |  | 1958-11-30 | 1958-11-30 |
 | [452.810](452.810%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20March%20an%20die%20AG%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes March an die AG Kraftwerk Wäggital zur Ausnützung der Wasserkräfte der Wägitaleraa und des Trebsenbaches |  | 1961-07-18 | 1961-07-18 |
 | [452.810.1](452.810.1%20Wasserrechtsverleihung%20des%20Bezirkes%20March%20an%20die%20AG%20Kraftwerk%20W%C3%A4ggital.md) | Wasserrechtsverleihung des Bezirkes March an die AG Kraftwerk Wäggital |  | 1961-05-07 | 1961-05-07 |
+| [452.910](452.910%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Wasserrechtsverleihung%20des%20Bezirkes%20H%C3%B6fe%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Wasserrechtsverleihung des Bezirkes Höfe zur Ausnützung der Wasserkräfte der Sihl oberhalb Schindellegi |  | 1983-09-21 | 1983-09-21 |
 | [452.910.1](452.910.1%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20an%20der%20Sihl%20oberhalb%20der%20Strassenbr%C3%BCcke%20bei%20Schindellegi.md) | Konzession zur Ausnützung der Wasserkräfte an der Sihl oberhalb der Strassenbrücke bei Schindellegi |  | 1983-05-15 | 1983-05-15 |
