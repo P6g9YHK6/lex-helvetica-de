@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2004-10-01 |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 1999-03-01 |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
+| [541d](541d%20Promotionsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2005-03-15 | 2005-03-15 |
 | [542b](542b%20Studien-%20und%20Pr%C3%BCfungsordnung%20des%20Religionsp%C3%A4dagogischen%20Instituts%20Luzern%20der%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung des Religionspädagogischen Instituts Luzern der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
 | [542d](542d%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20Interkulturelle%20Kommunikation%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern |  | 2003-04-09 | 2003-04-09 |
 | [542e](542e%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20E-Learning%20und%20Wissensmanagement%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern |  | 2004-01-01 | 2004-01-01 |
