@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.35](0.35%20Rechtshilfe%20und%20Auslieferung/) | Rechtshilfe und Auslieferung | <details><summary>30 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.35%20Rechtshilfe%20und%20Auslieferung/0.351%20Rechtshilfe/">0.351</a> Rechtshilfe (3)<br>📂 <a href="0.35%20Rechtshilfe%20und%20Auslieferung/0.353%20Auslieferung/">0.353</a> Auslieferung (27)</details> |
+| [0.35](0.35%20Rechtshilfe%20und%20Auslieferung/) | Rechtshilfe und Auslieferung | <details><summary>31 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.35%20Rechtshilfe%20und%20Auslieferung/0.351%20Rechtshilfe/">0.351</a> Rechtshilfe (4)<br>📂 <a href="0.35%20Rechtshilfe%20und%20Auslieferung/0.353%20Auslieferung/">0.353</a> Auslieferung (27)</details> |
