@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [154.100](154.100%20Gesetz%20betreffend%20Wahl%20und%20Organisation%20der%20Gerichte%20sowie%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz betreffend Wahl und Organisation der Gerichte sowie der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft | Gerichtsorganisationsgesetz, GOG | 2004-01-04 | 2004-01-04 |
 | [154.130](154.130%20Verordnung%20betreffend%20die%20Gewerblichen%20Schiedsgerichte.md) | Verordnung betreffend die Gewerblichen Schiedsgerichte |  | 2003-07-01 | 2003-07-01 |
 | [154.150](154.150%20Verordnung%20betreffend%20W%C3%A4hlbarkeit%20zu%20Gerichtsstellen%20aufgrund%20kantonaler%20Anwaltspr%C3%BCfungen.md) | Verordnung betreffend Wählbarkeit zu Gerichtsstellen aufgrund kantonaler Anwaltsprüfungen |  | 1913-08-20 | 1913-08-20 |
 | [154.200](154.200%20Gesetz%20%C3%BCber%20das%20Sozialversicherungsgericht%20des%20Kantons%E2%80%A6%20%28Sozialversicherungsgerichtsgesetz%2C%20SVGG%29.md) | Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen | Sozialversicherungsgerichtsgesetz, SVGG | 2002-04-01 | 2002-04-01 |
