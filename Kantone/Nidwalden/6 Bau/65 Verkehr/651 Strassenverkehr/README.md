@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [651.1](651.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonales%20Strassenverkehrsgesetz%2C%20kSVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr | Kantonales Strassenverkehrsgesetz, kSVG | 1990-05-01 | 1990-05-01 |
+| [651.11](651.11%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Strassenverkehr.md) | Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr |  | 2003-01-01 | 2003-01-01 |
 | [651.111](651.111%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Einführungsverordnung zur Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr |  | 1973-01-29 | 1973-01-29 |
 | [651.112](651.112%20Reglement%20betreffend%20das%20Parkieren%20von%20Motorfahrzeugen%20auf%20kantonseigenen%E2%80%A6%20%28Parkplatzreglement%29.md) | Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften | Parkplatzreglement | 1999-07-01 | 1999-07-01 |
 | [651.113](651.113%20Reglement%20%C3%BCber%20die%20Nachpr%C3%BCfung%20der%20Motorfahrr%C3%A4der.md) | Reglement über die Nachprüfung der Motorfahrräder |  | 1983-04-18 | 1983-04-18 |
