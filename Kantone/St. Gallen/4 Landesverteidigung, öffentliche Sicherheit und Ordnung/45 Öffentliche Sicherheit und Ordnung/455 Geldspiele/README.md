@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [455.1](455.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Geldspiele%20%28EG-BGS%29.md) | Einführungsgesetz zur Bundesgesetzgebung über Geldspiele | EG-BGS | 1995-11-09 | 1995-11-09 |
+| [455.11](455.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Geldspiele.md) | Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über Geldspiele |  | 2000-12-05 | 2000-12-05 |
 | [455.15](455.15%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1984-01-01 | 1984-02-03 |
