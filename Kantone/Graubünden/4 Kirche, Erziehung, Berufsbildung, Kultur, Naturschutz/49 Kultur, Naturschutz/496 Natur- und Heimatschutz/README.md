@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [496.100](496.100%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28KNHV%29.md) | Verordnung über den Natur- und Heimatschutz | KNHV | 1966-11-29 | 1966-11-29 |
 | [496.110](496.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md) | Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz |  | 1986-01-01 | 1986-01-01 |
 | [496.150](496.150%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Oberengadiner%20Seelandschaft.md) | Verordnung über den Schutz der Oberengadiner Seelandschaft |  | 1972-06-02 | 1972-06-02 |
+| [496.200](496.200%20Reglement%20f%C3%BCr%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20Massnahmen%20des%20Natur-%20und%20Heimatschutzes.md) | Reglement für die Ausrichtung von Beiträgen an Massnahmen des Natur- und Heimatschutzes |  | 2004-01-01 | 2004-01-01 |

@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [502.100](502.100%20Dienstreglement%20f%C3%BCr%20Bezirks%C3%A4rzte.md) | Dienstreglement für Bezirksärzte |  | 1991-01-01 | 1991-01-01 |
+| [502.120](502.120%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Bezirks%C3%A4rzte%20f%C3%BCr%20die%20Aus%C3%BCbung%20amtlicher%20Funktionen.md) | Verordnung über die Entschädigung der Bezirksärzte für die Ausübung amtlicher Funktionen |  | 2004-01-01 | 2004-01-01 |

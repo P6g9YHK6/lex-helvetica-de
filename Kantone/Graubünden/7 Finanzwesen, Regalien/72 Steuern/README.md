@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -23,5 +23,6 @@
 | [720.310](720.310%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Aargau%20und%20der%20Regierung%20des%20Kantons%20Graub%C3%BCnden%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Aargau und der Regierung des Kantons Graubünden betreffend Befreiung von der Erbschafts- und Schenkungssteuer |  | 1999-01-01 | 1999-01-01 |
 | [720.350](720.350%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28FAG%29.md) | Gesetz über den interkommunalen Finanzausgleich | FAG | 1999-02-07 | 1999-02-07 |
 | [720.360](720.360%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VVzFAG%29.md) | Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich | VVzFAG | 1999-06-13 | 1999-06-13 |
+| [720.400](720.400%20Gesetz%20%C3%BCber%20die%20Erhebung%20einer%20Kultussteuer%20von%20den%20juristischen%20Personen.md) | Gesetz über die Erhebung einer Kultussteuer von den juristischen Personen |  | 2004-01-01 | 2004-01-01 |
 | [720.430](720.430%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Vollziehungsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [720.550](720.550%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer.md) | Vollziehungsverordnung zum Bundesgesetz über die direkte Bundessteuer |  | 2001-01-01 | 2001-01-01 |
