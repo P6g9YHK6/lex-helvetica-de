@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 159](https://img.shields.io/badge/Erlasse-159-A3261F)
+![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/11%20Grundlagen/">11</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/17%20Beh%C3%B6rden/">17</a> Behörden (10)</details> |
 | [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (11)<br>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (4)<br>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (1)</details> |
-| [3](3%20Strafrechtspflege/) | Strafrechtspflege - Strafvollzug | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrechtspflege/31%20Strafrechtspflege/">31</a> Strafrechtspflege - Strafvollzug (1)<br>📂 <a href="3%20Strafrechtspflege/34%20Strafvollzug/">34</a> Strafvollzug (4)<br>📂 <a href="3%20Strafrechtspflege/35%20Rechtshilfe/">35</a> Rechtshilfe (1)</details> |
+| [3](3%20Strafrechtspflege/) | Strafrechtspflege - Strafvollzug | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrechtspflege/31%20Strafrechtspflege/">31</a> Strafrechtspflege - Strafvollzug (1)<br>📂 <a href="3%20Strafrechtspflege/34%20Strafvollzug/">34</a> Strafvollzug (5)<br>📂 <a href="3%20Strafrechtspflege/35%20Rechtshilfe/">35</a> Rechtshilfe (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>45 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/40%20Allgemeine%20Bestimmungen/">40</a> Allgemeine Bestimmungen (10)<br>📂 <a href="4%20Schule/41%20Schulen/">41</a> Schulen (13)<br>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (6)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (16)</details> |
 | [5](5%20Sicherheit/) | Sicherheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Sicherheit/52%20Zivilschutz/">52</a> Zivilschutz (2)<br>📂 <a href="5%20Sicherheit/53%20Kriegswirtschaft/">53</a> Kriegswirtschaft (1)<br>📂 <a href="5%20Sicherheit/55%20Kantonspolizei/">55</a> Kantonspolizei (1)</details> |
 | [6](6%20Finanzen%20und%20Steuern/) | Finanzen und Steuern | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20und%20Steuern/61%20Finanzhaushalt/">61</a> Finanzhaushalt (1)<br>📂 <a href="6%20Finanzen%20und%20Steuern/62%20Kantonalbank/">62</a> Kantonalbank (2)<br>📂 <a href="6%20Finanzen%20und%20Steuern/64%20Steuern/">64</a> Steuern (4)<br>📂 <a href="6%20Finanzen%20und%20Steuern/67%20Steuerabkommen/">67</a> Steuerabkommen (1)<br>📂 <a href="6%20Finanzen%20und%20Steuern/69%20Salz/">69</a> Salz (1)</details> |
