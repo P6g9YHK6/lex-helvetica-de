@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.822.720.5](0.822.720.5%20%C3%9Cbereinkommen%20Nr.%20105%20%C3%BCber%20die%20Abschaffung%20der%20Zwangsarbeit%20%281957%29.md) | Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit |  | 1959-07-18 | 2005-03-16 ([AS 2005 1853](https://fedlex.data.admin.ch/eli/oc/2005/310)) |
 | [0.822.721.1](0.822.721.1%20%C3%9Cbereinkommen%20Nr.%20111%20%C3%BCber%20die%20Diskriminierung%20in%20Besch%C3%A4ftigung%20und%20Beruf%20%28mit%20Empfehlung%29.md) | Übereinkommen Nr. 111 vom 25. Juni 1958 über die Diskriminierung in Beschäftigung und Beruf (mit Empfehlung) |  | 1962-07-13 | 2005-03-14 ([AS 2005 1855](https://fedlex.data.admin.ch/eli/oc/2005/311)) |
 | [0.822.721.6](0.822.721.6%20%C3%9Cbereinkommen%20Nr.%20116%20%C3%BCber%20die%20teilweise%20Ab%C3%A4nderungen%20der%20von%20der%20Allgemeinen%20Konferenz%E2%80%A6%20%281961%29.md) | Übereinkommen Nr. 116 vom 26. Juni 1961 über die teilweise Abänderungen der von der Allgemeinen Konferenz der Internationalen Arbeitsorganisation auf ihren ersten zweiunddreissig Tagungen angenommenen Übereinkommen zur Vereinheitlichung der Bestimmungen betreffend die Ausarbeitung von Berichten über die Durchführung des Übereinkommens durch den Verwaltungsrat des Internationalen Arbeitsamtes |  | 1962-11-05 | 2002-01-25 ([AS 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
+| [0.822.721.9](0.822.721.9%20%C3%9Cbereinkommen%20Nr.%20119%20%C3%BCber%20den%20Maschinenschutz%20%281963%29.md) | Übereinkommen Nr. 119 vom 25. Juni 1963 über den Maschinenschutz |  | 1993-06-16 | 2005-03-29 ([AS 2005 2197](https://fedlex.data.admin.ch/eli/oc/2005/364)) |
 | [0.822.722.0](0.822.722.0%20%C3%9Cbereinkommen%20Nr.%20120%20%C3%BCber%20den%20Gesundheitsschutz%20im%20Handel%20und%20in%20B%C3%BCros%20%28mit%20Empfehlung%29.md) | Übereinkommen Nr. 120 vom 8. Juli 1964 über den Gesundheitsschutz im Handel und in Büros (mit Empfehlung) |  | 1967-02-18 | 2004-10-15 ([AS 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20%C3%9Cbereinkommen%20Nr.%20138%20%C3%BCber%20das%20Mindestalter%20f%C3%BCr%20die%20Zulassung%20zur%20Besch%C3%A4ftigung%20%281973%29.md) | Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung |  | 2000-08-17 | 2004-11-23 ([AS 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
 | [0.822.724.1](0.822.724.1%20%C3%9Cbereinkommen%20Nr.%20141%20%C3%BCber%20die%20Verb%C3%A4nde%20l%C3%A4ndlicher%20Arbeitskr%C3%A4fte%20und%20ihre%20Rolle%E2%80%A6%20%281975%29.md) | Übereinkommen Nr. 141 vom 23. Juni 1975 über die Verbände ländlicher Arbeitskräfte und ihre Rolle in der wirtschaftlichen und sozialen Entwicklung |  | 1978-05-23 | 2004-11-30 ([AS 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
