@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.975.1](0.975.1%20%C3%9Cbereinkommen%20zur%20Schaffung%20der%20Multilateralen%20Investitionsgarantieagentur%20%28mit%20Beilagen%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 11. Oktober 1985 zur Schaffung der Multilateralen Investitionsgarantieagentur (mit Beilagen und Anhängen) |  | 1988-04-12 | 2004-10-08 ([AS 2005 2103](https://fedlex.data.admin.ch/eli/oc/2005/339)) |
 | [0.975.2](0.975.2%20%C3%9Cbereinkommen%20zur%20Beilegung%20von%20Investitionsstreitigkeiten%20zwischen%20Staaten%20und%20Angeh%C3%B6rigen%E2%80%A6%20%281965%29.md) | Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten |  | 1968-06-14 | 2003-08-27 ([AS 2003 3365](https://fedlex.data.admin.ch/eli/oc/2003/466)) |
 | [0.975.212.3](0.975.212.3%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 22. September 1992 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-04-30 | 1993-04-30 ([AS 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
 | [0.975.215.4](0.975.215.4%20Abkommen%20mit%20der%20Republik%20Argentinien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 12. April 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-11-06 | 1992-11-06 ([AS 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
