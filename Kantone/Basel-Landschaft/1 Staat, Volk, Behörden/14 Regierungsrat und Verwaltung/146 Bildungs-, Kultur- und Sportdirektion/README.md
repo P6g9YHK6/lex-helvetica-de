@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [146.551](146.551%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung%20%28Geb%C3%BChrenverordnung%20BMH%29.md) | Verordnung über die Gebühren des Amtes für Berufsbildung und Berufsberatung | Gebührenverordnung BMH | 2003-01-01 | 2003-01-01 |
 | [146.91](146.91%20Verordnung%20%C3%BCber%20die%20kantonale%20Bibliothekskommission.md) | Verordnung über die kantonale Bibliothekskommission |  | 1991-12-01 | 1991-12-01 |
 | [146.96](146.96%20Verordnung%20%C3%BCber%20den%20Jugendrat%20Baselland.md) | Verordnung über den Jugendrat Baselland |  | 1998-04-01 | 1998-04-01 |
