@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [416.41](416.41%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20des%20Landwirts%20und%20der%20B%C3%A4uerin.md) | Verordnung über die Berufsbildung des Landwirts und der Bäuerin |  | 2001-03-01 | 2001-03-01 |
 | [416.411](416.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kostgelder%20an%20der%20landwirtschaftlichen%20Schule%20in%20Giswil.md) | Ausführungsbestimmungen über die Kostgelder an der landwirtschaftlichen Schule in Giswil |  | 1992-11-01 | 1992-11-01 |
 | [416.51](416.51%20Verordnung%20%C3%BCber%20die%20hauswirtschaftliche%20Weiterbildung.md) | Verordnung über die hauswirtschaftliche Weiterbildung |  | 1995-08-01 | 1995-08-01 |
 | [416.511](416.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kurs-%20und%20Schulgelder%20an%20der%20hauswirtschaftlichen%20Fachschule.md) | Ausführungsbestimmungen über Kurs- und Schulgelder an der hauswirtschaftlichen Fachschule |  | 1995-01-01 | 1995-01-01 |
