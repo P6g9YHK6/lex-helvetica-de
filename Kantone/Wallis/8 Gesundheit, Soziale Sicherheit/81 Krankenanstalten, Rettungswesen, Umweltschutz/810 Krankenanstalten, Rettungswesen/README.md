@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [810.12](810.12%20Verordnung%20%C3%BCber%20die%20Betriebsbewilligungen%20f%C3%BCr%20Krankenanstalten%20und%20-institutionen.md) | Verordnung über die Betriebsbewilligungen für Krankenanstalten und -institutionen |  | 1996-12-01 | 1996-12-01 |
+| [810.13](810.13%20Verordnung%20%C3%BCber%20die%20ausserkantonalen%20Hospitalisierungen.md) | Verordnung über die ausserkantonalen Hospitalisierungen |  | 1998-01-01 | 1998-01-01 |
 | [810.8](810.8%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20sanit%C3%A4tsdienstlichen%20Rettungswesens%20%28GOSR%29.md) | Gesetz über die Organisation des sanitätsdienstlichen Rettungswesens | GOSR | 1996-12-01 | 1996-12-01 |
 | [810.800](810.800%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Rettungswesens.md) | Verordnung über die Organisation des Rettungswesens |  | 1996-12-01 | 1996-12-01 |
