@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [71](71%20Bauwesen/) | Bauwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Bauwesen/712%20Wasserrecht/">712</a> Wasserrecht (1)</details> |
+| [71](71%20Bauwesen/) | Bauwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Bauwesen/712%20Wasserrecht/">712</a> Wasserrecht (2)</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/725%20Tiefbau/">725</a> Tiefbau (3)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/728%20Wasserbau%20und%20Unterhalt/">728</a> Wasserbau und Unterhalt (1)</details> |
 | [73](73%20Verkehr/) | Verkehr | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Verkehr/734%20Autobusbetriebe/">734</a> Autobusbetriebe (1)<br>📂 <a href="73%20Verkehr/735%20Bahnverkehr/">735</a> Bahnverkehr (8)</details> |
