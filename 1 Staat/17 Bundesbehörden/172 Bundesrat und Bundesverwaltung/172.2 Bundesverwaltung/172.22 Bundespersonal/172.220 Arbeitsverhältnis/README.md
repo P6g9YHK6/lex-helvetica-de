@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172.220.111.6](172.220.111.6%20Verordnung%20%C3%BCber%20die%20auf%20Amtsdauer%20gew%C3%A4hlten%20Angestellten%20%28Amtsdauerverordnung%29.md) | Verordnung vom 17. Oktober 2001 über die auf Amtsdauer gewählten Angestellten (Amtsdauerverordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3042](https://fedlex.data.admin.ch/eli/oc/2001/453)) |
 | [172.220.111.7](172.220.111.7%20Verordnung%20%C3%BCber%20das%20Personal%20der%20Reinigungsdienste.md) | Verordnung über das Personal der Reinigungsdienste |  | 2002-01-01 | 2002-01-01 ([AS 2001 3256](https://fedlex.data.admin.ch/eli/oc/2001/486)) |
 | [172.220.111.8](172.220.111.8%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20der%20Bundesverwaltung.md) | Verordnung vom 7. Dezember 2001 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal der Bundesverwaltung |  | 2002-01-01 | 2002-01-01 ([AS 2002 58](https://fedlex.data.admin.ch/eli/oc/2002/11)) |
+| [172.220.111.82](172.220.111.82%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20einer%20einmaligen%20Zulage%202002%20f%C3%BCr%20das%20Personal%20des%20ETH-Bereichs.md) | Verordnung vom 24. Januar 2002 über die Ausrichtung einer einmaligen Zulage 2002 für das Personal des ETH-Bereichs |  | 2002-03-01 | 2002-03-01 ([AS 2002 361](https://fedlex.data.admin.ch/eli/oc/2002/80)) |
 | [172.220.112](172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md) | Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB) |  | 2001-01-01 | 2001-01-01 ([AS 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Personalverordnung%20f%C3%BCr%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Personalverordnung%20ETH-Bereich%29.md) | Personalverordnung für den Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich) |  | 2002-01-01 | 2002-01-01 ([AS 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 4. Dezember 2001 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2002-01-01 | 2002-01-01 ([AS 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
