@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [212.478](212.478%20Katastersch%C3%A4tzung/) | Katasterschätzung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.3%20Allgemeine%20Revision%20der%20Katastersch%C3%A4tzung.md">212.478.3</a> Allgemeine Revision der Katasterschätzung<br>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.41%20Verordnung%20%C3%BCber%20die%20%C3%9Cberpr%C3%BCfung%20der%20allgemeinen%20Revision%20der%20Katastersch%C3%A4tzung.md">212.478.41</a> Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung<br>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.42%20Verordnung%20%C3%BCber%20die%20Katastersch%C3%A4tzung.md">212.478.42</a> Verordnung über die Katasterschätzung</details> |
+| [212.478](212.478%20Katastersch%C3%A4tzung/) | Katasterschätzung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.3%20Allgemeine%20Revision%20der%20Katastersch%C3%A4tzung.md">212.478.3</a> Allgemeine Revision der Katasterschätzung<br>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.41%20Verordnung%20%C3%BCber%20die%20%C3%9Cberpr%C3%BCfung%20der%20allgemeinen%20Revision%20der%20Katastersch%C3%A4tzung.md">212.478.41</a> Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung<br>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.411%20Anhang%20zur%20Verordnung%20%C3%BCber%20die%20%C3%9Cberpr%C3%BCfung%20der%20allgemeinen%20Revision%20der%20Katastersch%C3%A4tzung.md">212.478.411</a> Anhang zur Verordnung über die Überprüfung der allgemeinen Revision der Katasterschätzung<br>📄 <a href="212.478%20Katastersch%C3%A4tzung/212.478.42%20Verordnung%20%C3%BCber%20die%20Katastersch%C3%A4tzung.md">212.478.42</a> Verordnung über die Katasterschätzung</details> |
 
 ## Erlasse
 
