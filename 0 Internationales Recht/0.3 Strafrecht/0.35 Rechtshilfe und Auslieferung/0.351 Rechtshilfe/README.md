@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.351.915.8](0.351.915.8%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Australien%20%281991%29.md) | Rechtshilfevertrag vom 25. November 1991 in Strafsachen zwischen der Schweiz und Australien |  | 1994-07-31 | 1994-07-31 ([AS 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung (mit Verzeichnis) |  | 1974-12-14 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
 | [0.351.923.2](0.351.923.2%20Rechtshilfevertrag%20in%20Strafsachen%20mit%20Kanada%20%281993%29.md) | Rechtshilfevertrag in Strafsachen vom 7. Oktober 1993 zwischen der Schweiz und Kanada |  | 1995-11-17 | 1995-11-17 ([AS 1996 317](https://fedlex.data.admin.ch/eli/oc/1996/317_317_317)) |
+| [0.351.932.1](0.351.932.1%20Vertrag%20mit%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282000%29.md) | Vertrag vom 7. Oktober 2000 zwischen der Schweizerischen Eidgenossenschaft und der Arabischen Republik Ägypten über Rechtshilfe in Strafsachen |  | 2002-09-23 | 2002-09-23 ([AS 2003 903](https://fedlex.data.admin.ch/eli/oc/2003/163)) |
 | [0.351.932.7](0.351.932.7%20Vertrag%20mit%20der%20Republik%20Ekuador%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%281997%29.md) | Vertrag vom 4. Juli 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador über Rechtshilfe in Strafsachen |  | 1999-01-19 | 1999-01-19 ([AS 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.933.6](0.351.933.6%20Staatsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20gegenseitige%20Rechtshilfe%E2%80%A6%20%28mit%20Briefwechseln%29.md) | Staatsvertrag vom 25. Mai 1973 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über gegenseitige Rechtshilfe in Strafsachen (mit Briefwechseln) |  | 1977-01-23 | 1977-01-23 ([AS 1977 41](https://fedlex.data.admin.ch/eli/oc/1977/41_41_41)) |
 | [0.351.933.66](0.351.933.66%20Briefwechsel%20mit%20den%20Vereinigten%20Staaten%20betreffend%20Rechtshilfe%E2%80%A6%20%28%C2%ABfutures%C2%BB%20und%20%C2%ABoptions%C2%BB%29.md) | Briefwechsel vom 3. November 1993 zwischen der Schweiz und den Vereinigten Staaten betreffend Rechtshilfe in ergänzenden Verwaltungsverfahren bei strafbaren Handlungen im Zusammenhang mit dem Angebot, dem Kauf und Verkauf von Effekten und derivativen Finanzprodukten («futures» und «options») |  | 1993-11-03 | 1993-11-03 ([AS 1994 197](https://fedlex.data.admin.ch/eli/oc/1994/197_197_197)) |
