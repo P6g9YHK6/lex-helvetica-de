@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [330](330%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="330%20Allgemeines/330.311%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Handelsreisenden.md">330.311</a> Kantonale Vollziehungsverordnung zum Bundesgesetz über die Handelsreisenden</details> |
+| [330](330%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="330%20Allgemeines/330.211%20Kantonale%20Vollzugsverordnung%20zum%20Messgesetz.md">330.211</a> Kantonale Vollzugsverordnung zum Messgesetz<br>📄 <a href="330%20Allgemeines/330.311%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Handelsreisenden.md">330.311</a> Kantonale Vollziehungsverordnung zum Bundesgesetz über die Handelsreisenden</details> |
