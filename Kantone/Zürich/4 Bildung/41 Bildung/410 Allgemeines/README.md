@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [410.11](410.11%20Synodalverordnung.md) | Synodalverordnung |  | 2004-06-15 | 2004-06-15 |
 | [410.13](410.13%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20R%C3%A4umlichkeiten%2C%20Anlagen%20und%20Einrichtungen%E2%80%A6%20%28Schulraumverordnung%29.md) | Verordnung über die Benützung von Räumlichkeiten, Anlagen und Einrichtungen kantonaler Schulen durch Dritte | Schulraumverordnung | 1998-08-01 | 1998-08-01 |
 | [410.21](410.21%20Verordnung%20zum%20Gesetz%20%C3%BCber%20Schulversuche.md) | Verordnung zum Gesetz über Schulversuche |  | 1977-04-01 | 1977-04-01 |
 | [410.211](410.211%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Besoldung%20der%20Lehrkr%C3%A4fte%20an%20internen%20hauswirtschaftlichen%E2%80%A6.md) | Beschluss des Regierungsrates über die Besoldung der Lehrkräfte an internen hauswirtschaftlichen Versuchskursen für Mittelschülerinnen und Mittelschüler |  | 1991-07-01 | 1991-07-01 |
