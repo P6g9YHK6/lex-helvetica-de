@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
 | [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
+| [416.353.201.5](416.353.201.5%20Zuweisung%20der%20Anlehrlinge%20aus%20dem%20Bauhauptgewerbe%20an%20die%20Gewerbeschule%20Sursee-LU.md) | Zuweisung der Anlehrlinge aus dem Bauhauptgewerbe an die Gewerbeschule Sursee/LU |  | 1984-04-01 | 1984-04-01 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
 | [416.353.201.72](416.353.201.72%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungsmonteur-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Heizungsmonteur-Lehrlinge in Bern |  | 1980-04-21 | 1980-04-21 |
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
