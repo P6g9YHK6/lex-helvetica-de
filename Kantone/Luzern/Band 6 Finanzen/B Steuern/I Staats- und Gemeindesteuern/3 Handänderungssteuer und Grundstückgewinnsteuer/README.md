@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |
 | [820b](820b%20Reglement%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%20und%20Patienten%E2%80%A6%20%28Patientenreglement%20LUKS%29.md) | Reglement über die Rechte und Pflichten der Patientinnen und Patienten des Luzerner Kantonsspitals | Patientenreglement LUKS | 1969-01-01 | 1969-01-01 |
 | [828a](828a%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20des%20Kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Reglement für die Aufsichtskommission des Kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1969-11-10 | 1969-11-10 |
