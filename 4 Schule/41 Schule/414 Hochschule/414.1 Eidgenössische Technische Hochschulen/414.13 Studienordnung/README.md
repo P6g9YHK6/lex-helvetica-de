@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [414.132.2](414.132.2%20Allgemeine%20Verordnung%20%C3%BCber%20die%20Studienkontrolle%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6.md) | Allgemeine Verordnung vom 10. August 1999 über die Studienkontrolle an der Eidgenössischen Technischen Hochschule Lausanne (Verordnung über die Studienkontrolle an der ETHL) |  | 1999-08-15 | 2001-11-01 ([AS 2002 310](https://fedlex.data.admin.ch/eli/oc/2002/67)) |
 | [414.133.1](414.133.1%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Doktoratsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich) |  | 2001-04-01 | 2001-04-01 ([AS 2001 1665](https://fedlex.data.admin.ch/eli/oc/2001/253)) |
+| [414.133.2](414.133.2%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6%20%28Doktoratsverordnung%20ETHL%29.md) | Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL) |  | 1998-02-01 | 2002-04-01 ([AS 2002 2541](https://fedlex.data.admin.ch/eli/oc/2002/344)) |
 | [414.134.2](414.134.2%20Verordnung%20%C3%BCber%20die%20Nachdiplomausbildung%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Lausanne.md) | Verordnung vom 13. Dezember 1999 über die Nachdiplomausbildung an der Eidgenössischen Technischen Hochschule Lausanne |  | 2000-01-01 | 2000-01-01 ([AS 2001 1499](https://fedlex.data.admin.ch/eli/oc/2001/219)) |
