@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [632](632%20Gemeindesteuern/) | Gemeindesteuern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="632%20Gemeindesteuern/632.1%20Gesetz%20%C3%BCber%20die%20Gemeindesteuern%20%28GStG%29.md">632.1</a> Gesetz über die Gemeindesteuern</details> |
 | [635](635%20Besondere%20Steuern/) | Besondere Steuern | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="635%20Besondere%20Steuern/635.2%20Erbschafts-%20und%20Schenkungssteuern/">635.2</a> Erbschafts- und Schenkungssteuern (6)</details> |
 | [636](636%20Ausschluss%20von%20Steuerabkommen/) | Ausschluss von Steuerabkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="636%20Ausschluss%20von%20Steuerabkommen/636.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">636.1</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
