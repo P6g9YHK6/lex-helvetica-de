@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [672.523](672.523%20Gegenrechtserkl%C3%A4rung%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Wallis%20betreffend%E2%80%A6.md) | Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Wallis betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1977-01-01 | 1978-08-15 |
 | [672.524](672.524%20Convention%20de%20r%C3%A9ciprocit%C3%A9%20entre%20le%20Conseil%20d%27Etat%20du%20canton%20de%20Thurgovie%20et%20le%20Conseil%20d%27Etat%E2%80%A6.md) | Convention de réciprocité entre le Conseil d&#x27;Etat du canton de Thurgovie et le Conseil d&#x27;Etat du canton de Neuchâtel en matière d&#x27;exonération de l&#x27;impôt sur les successions et sur les donations |  | 1971-05-28 | 1971-05-28 |
 | [672.525](672.525%20Gegenrechtsvereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Solothurn%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Thurgau und Solothurn betreffend Befreiung von der Erbschafts- und Schenkungssteuer |  | 1989-07-01 | 1990-03-13 |
+| [672.526](672.526%20Gegenrechtsvereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Uri%20und%20Thurgau%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Uri und Thurgau betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1994-05-31 | 1994-05-31 |
 | [672.528](672.528%20Gegenrechtserkl%C3%A4rungen%20mit%20den%20Kantonen%20Bern%2C%20Freiburg%2C%20Glarus%2C%20Basel-Stadt%2C%20St.%20Gallen%2C%20Aargau%E2%80%A6.md) | Gegenrechtserklärungen mit den Kantonen Bern, Freiburg, Glarus, Basel-Stadt, St. Gallen, Aargau und Jura |  | 1906-10-01 | 1906-10-01 |
