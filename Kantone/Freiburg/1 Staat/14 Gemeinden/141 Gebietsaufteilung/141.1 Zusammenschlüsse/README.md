@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [141.1.1](141.1.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gemeindezusammenschl%C3%BCsse%20%28GZG%29.md) | Gesetz über die Förderung der Gemeindezusammenschlüsse | GZG | 2003-10-01 | 2003-10-01 |
 | [141.1.11](141.1.11%20Beschluss%20betreffend%20die%20Vereinigung%20der%20Gemeinden%20von%20Granges-%20La-Batiaz%E2%80%A6.md) | Beschluss betreffend die Vereinigung der Gemeinden von Granges- La-Batiaz und Chavannes-sous-Orsonnens in eine Gemeinde |  | 1996-07-01 | 1996-07-01 |
 | [141.1.12](141.1.12%20Beschluss%20betreffend%20die%20Vereinigung%20der%20Gemeinden%20Remund%20und%20Arr%C3%BCffing.md) | Beschluss betreffend die Vereinigung der Gemeinden Remund und Arrüffing |  | 1996-07-01 | 1996-07-01 |
 | [141.1.13](141.1.13%20Dekret%20betreffend%20Verschmelzung%20der%20Gemeinden%20Remund%20und%20Arr%C3%BCffing.md) | Dekret betreffend Verschmelzung der Gemeinden Remund und Arrüffing |  | 1996-07-01 | 1996-07-01 |
