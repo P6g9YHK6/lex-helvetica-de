@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [50](50%20Sanit%C3%A4tswesen/) | Sanitätswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="50%20Sanit%C3%A4tswesen/500%20Allgemeine%20Bestimmungen%2C%20Krankheitsbek%C3%A4mpfung/">500</a> Allgemeine Bestimmungen, Krankheitsbekämpfung (2)</details> |
+| [54](54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/) | Sozialversicherung, Arbeitsvermittlung, Öffentliche Sozialhilfe, Familienschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/544%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6/">544</a> Alters- und Hinterlassenenversicherung, Invalidenversicherung (1)<br>📂 <a href="54%20Sozialversicherung%2C%20Arbeitsvermittlung%2C%20%C3%96ffentliche%E2%80%A6/546%20%C3%96ffentliche%20Sozialhilfe/">546</a> Öffentliche Sozialhilfe (1)</details> |
