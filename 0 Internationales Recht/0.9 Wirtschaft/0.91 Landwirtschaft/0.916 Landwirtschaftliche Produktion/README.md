@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.916.026.81](0.916.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20%281999%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte) |  | 2002-06-01 | 2003-11-25 ([AS 2004 2255](https://fedlex.data.admin.ch/eli/oc/2004/265)) |
+| [0.916.051.41](0.916.051.41%20Vereinbarung%20in%20Form%20eines%20Notenaustauschs%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20zur%20Regelung%E2%80%A6%20%282003%29.md) | Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen) |  | 2003-12-23 | 2003-12-23 ([AS 2004 905](https://fedlex.data.admin.ch/eli/oc/2004/103)) |
 | [0.916.111.311](0.916.111.311%20Internationales%20Getreideabkommen%20von%201995%20%281994%29.md) | Internationales Getreideabkommen von 1995 |  | 1995-07-01 | 2003-07-01 ([AS 2003 3232](https://fedlex.data.admin.ch/eli/oc/2003/438)) |
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2003-06-24 ([AS 2003 2451](https://fedlex.data.admin.ch/eli/oc/2003/357)) |
 | [0.916.118.1](0.916.118.1%20Internationales%20Kakao-%C3%9Cbereinkommen%20von%201993%20%281993%29.md) | Internationales Kakao-Übereinkommen von 1993 vom 16. Juli 1993 (mit Anlagen) |  | 1994-06-17 | 2001-10-01 ([AS 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
