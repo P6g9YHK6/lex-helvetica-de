@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -41,5 +41,6 @@
 | [731.150.135](731.150.135%20Bebauungsplan%20135%20-%20Basel%20Bahnhof%20SBB%20Masterplan-Peter%E2%80%A6%20%28BP%20135%29.md) | Bebauungsplan 135: Basel Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal | BP 135 | 1990-06-28 | 1990-06-28 |
 | [731.150.136](731.150.136%20Bebauungsplan%20136%20-%20Basel%20Pax-Areal-St.%20Alban-Anlage-Malzgasse-Aeschenplatz%20%28BP%20136%29.md) | Bebauungsplan 136: Basel Pax-Areal / St. Alban-Anlage / Malzgasse / Aeschenplatz | BP 136 | 1991-12-08 | 1991-12-08 |
 | [731.150.138](731.150.138%20Bebauungsplan%20138%20-%20Basel%20Peter%E2%80%A6%20%28BP%20138%29.md) | Bebauungsplan 138: Basel Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof SBB Masterplan / Gundeli-Passerelle / Lindenhofstrasse | BP 138 | 1992-01-19 | 1992-01-19 |
+| [731.150.140](731.150.140%20Bebauungsplan%20140%20-%20Basel%20Burgfelderstrasse-Waldighoferstrasse-Theodor%20Herzl-Strasse%20%28BP%20140%29.md) | Bebauungsplan 140: Basel Burgfelderstrasse / Waldighoferstrasse / Theodor Herzl-Strasse | BP 140 | 1993-02-21 | 1993-02-21 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
