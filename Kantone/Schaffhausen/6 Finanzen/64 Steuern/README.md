@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [641.120](641.120%20Dekret%20%C3%BCber%20die%20Festsetzung%20des%20Eigenmietwertes.md) | Dekret über die Festsetzung des Eigenmietwertes |  | 1999-01-01 | 1999-01-01 |
+| [641.210](641.210%20Beschluss%20%C3%BCber%20einen%20Kredit%20f%C3%BCr%20Ersatz-%20und%20Umbauten%20des%20kantonalen%20Psychiatriezentrums.md) | Beschluss über einen Kredit für Ersatz- und Umbauten des kantonalen Psychiatriezentrums |  | 1999-04-18 | 1999-04-18 |
 | [641.501](641.501%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20direkten%20Staats-%20und%20Gemeindesteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der direkten Staats- und Gemeindesteuer (Verweisungen) |  | 1992-06-15 | 1992-06-15 |
 | [642.111](642.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesratsbeschlusses%20%C3%BCber%20die%20Erhebung%20einer%20direkten%20Bundessteuer.md) | Verordnung über den Vollzug des Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer direkten Bundessteuer |  | 1983-05-13 | 1983-05-13 |
 | [643.112](643.112%20Vereinbarungen%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer%20%28Verweisungen%29.md) | Vereinbarungen über die Befreiung von der Erbschafts- und Schenkungssteuer (Verweisungen) |  | 1995-01-01 | 1995-01-01 |
