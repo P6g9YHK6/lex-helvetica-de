@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [931.1](931.1%20Gesetz%20%C3%BCber%20den%20Betrieb%20der%20Minen.md) | Gesetz über den Betrieb der Minen |  | 1850-10-05 | 1850-10-05 |
+| [931.1](931.1%20Gesetz%20%C3%BCber%20den%20Betrieb%20der%20Minen.md) | Gesetz über den Betrieb der Minen |  | 1850-10-05 | 1960-02-27 |
