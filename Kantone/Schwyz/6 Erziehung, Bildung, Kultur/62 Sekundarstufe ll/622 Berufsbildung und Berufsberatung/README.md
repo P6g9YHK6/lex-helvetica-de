@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [622.112](622.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Schulgelder%20f%C3%BCr%20den%20Besuch%20ausserkantonaler%20Berufsschulen.md) | Regierungsratsbeschluss über die Schulgelder für den Besuch ausserkantonaler Berufsschulen |  | 1971-01-01 | 1971-01-01 |
+| [622.310](622.310%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Schwyz%20und%20Zug%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat zwischen den Kantonen Luzern, Schwyz und Zug über den Betrieb einer Schule für Praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1982-12-01 | 1982-12-01 |
