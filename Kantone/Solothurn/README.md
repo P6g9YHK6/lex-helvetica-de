@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/11%20Grundlagen/">11</a> Grundlagen (1)</details> |
 | [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (3)</details> |
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (8)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (1)</details> |
