@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [812.212.21](812.212.21%20Verordnung%20%C3%BCber%20die%20Arzneimittel%20%28Arzneimittelverordnung%2C%20VAM%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittel (Arzneimittelverordnung, VAM) | VAM | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.212.22](812.212.22%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%E2%80%A6%20%28Arzneimittel-Zulassungsverordnung%2C%20AMZV%29.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV) | AMZV | 2002-01-01 | 2002-11-01 ([AS 2002 3660](https://fedlex.data.admin.ch/eli/oc/2002/559)) |
 | [812.212.23](812.212.23%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20die%20vereinfachte%20Zulassung%E2%80%A6%20%28VAZV%29.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die vereinfachte Zulassung und die Meldepflicht von Arzneimitteln (VAZV) | VAZV | 2002-01-01 | 2002-01-01 ([AS 2001 3469](https://fedlex.data.admin.ch/eli/oc/2001/518)) |
+| [812.212.27](812.212.27%20Verordnung%20%C3%BCber%20die%20Tierarzneimittel%20%28Tierarzneimittelverordnung%2C%20TAMV%29.md) | Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) | TAMV | 2004-09-01 | 2004-09-01 ([AS 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
 | [812.212.5](812.212.5%20Verordnung%20%C3%BCber%20die%20Arzneimittelwerbung%20%28Arzneimittel-Werbeverordnung%2C%20AWV%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) | AWV | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29.md) | Medizinprodukteverordnung vom 17. Oktober 2001 (MepV) | MepV | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2004-07-01 ([AS 2004 2759](https://fedlex.data.admin.ch/eli/oc/2004/337)) |
