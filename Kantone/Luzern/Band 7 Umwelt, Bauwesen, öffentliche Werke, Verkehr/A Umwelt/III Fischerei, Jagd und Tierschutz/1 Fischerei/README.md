@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -12,11 +12,13 @@
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2004-01-01 |
 | [628](628%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1977-01-01 | 1977-01-01 |
 | [629](629%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1991-01-01 | 1991-01-01 |
+| [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2004-04-01 |
+| [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2004-04-01 |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [801](801%20Verordnung%20%C3%BCber%20den%20Gesch%C3%A4ftskreis%20des%20Sanit%C3%A4tsrates%20und%20des%20Kantonsarztes.md) | Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes |  | 1982-01-01 | 1995-07-01 |
-| [802](802%20Verordnung%20%C3%BCber%20die%20Gesundheitsbeh%C3%B6rden%20der%20Gemeinden.md) | Verordnung über die Gesundheitsbehörden der Gemeinden |  | 1993-07-01 | 1993-07-01 |
+| [802](802%20Verordnung%20%C3%BCber%20die%20Gesundheitsbeh%C3%B6rden%20der%20Gemeinden.md) | Verordnung über die Gesundheitsbehörden der Gemeinden |  | 1993-07-01 | 2004-04-01 |
 | [809](809%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 1986-01-01 | 1986-01-01 |
 | [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |

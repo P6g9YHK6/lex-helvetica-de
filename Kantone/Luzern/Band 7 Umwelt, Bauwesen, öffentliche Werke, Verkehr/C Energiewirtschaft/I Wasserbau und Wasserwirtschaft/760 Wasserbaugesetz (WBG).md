@@ -1,0 +1,632 @@
+---
+canton: "LU"
+nr: "760"
+title: "Wasserbaugesetz"
+short: "WBG"
+link: "https://srl.lu.ch/app/de/texts_of_law/760"
+version_date: "2004-04-01"
+type: "Gesetz"
+adopted: "2019-06-17"
+in_force_since: "2004-04-01"
+source_format: "pdf"
+---
+
+Wasserbaugesetz
+
+vom 30. Januar 1979<sup>*</sup>
+
+Der Grosse Rat des Kantons Luzern,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 22. Mai 1978 <sup>1</sup>  ,
+
+beschliesst:
+
+I. Allgemeine Bestimmungen
+
+# § 1 <sup>Geltungsbereich</sup> <a id="art-1"></a>
+
+<sup>1</sup> Das Gesetz regelt den Wasserbau, den Gewässerunterhalt und die Inanspruchnahme der Gewässer durch Bauten und Anlagen. <sup>2</sup>
+
+<sup>2</sup> Die Vorschriften des Gesetzes sind auf die oberirdischen öffentlichen und privaten Gewässer anwendbar, sofern sie sich nicht ausdrücklich nur auf die eine oder die andere Gewässerkategorie beziehen.
+
+## § 2 <sup>3</sup> <sup>Vorbehalt der eidgenössischen und kantonalen Vorschriften</sup> <a id="art-2"></a>
+
+Vorbehalten bleiben die Vorschriften des eidgenössischen und kantonalen Rechts, insbesondere über den Wasserbau, die Wassernutzung und Wasserversorgung, den Gewässerschutz, die Schifffahrt, die Fischerei, die Quellen, den Natur-, Landschafts- und Heimatschutz, die Raumplanung, den Wald sowie die Vorschriften über die landwirtschaftlichen Strukturverbesserungen.
+
+## § 2a <sup>4</sup> <sup>Zuständige Behörden</sup> <a id="art-2a"></a>
+
+Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die wasserbaurechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+
+## § 3 <sup>Rechtsnatur der Gewässer</sup> <a id="art-3"></a>
+
+<sup>1</sup> Öffentliche Gewässer im Sinne dieses Gesetzes sind die dauernd oder periodisch Wasser führenden, fliessenden oder stehenden Gewässer, an denen nicht private dingliche Rechte nachgewiesen sind.
+
+<sup>2</sup> Natürliche oder künstliche Veränderungen des Laufes, insbesondere das Eindecken, sind ohne Einfluss auf die Rechtsnatur eines Gewässers. <sup>5</sup>
+
+<sup>3</sup> Die Rechtsnatur der beim Inkrafttreten dieses Gesetzes bestehenden Privatgewässer bleibt gewährleistet.
+
+<sup>4</sup> Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entscheidet der Zivilrichter.
+
+## § 4 <sup>6</sup> <sup>Gewässergrenze</sup> <a id="art-4"></a>
+
+<sup>1</sup> Als Gewässergrenze im Sinne dieses Gesetzes gilt bei den vermessenen Gewässern die Grenze gemäss Grundbuchplan.
+
+<sup>2</sup> Bei nicht vermessenen offenen Gewässern liegt die Gewässergrenze in der Regel auf der Böschungsoberkante. Bei nicht vermessenen eingedeckten Gewässern bildet die äussere Begrenzung der Durchlaufkonstruktion die Gewässergrenze.
+
+<sup>3</sup> Bei Fluss- und Bachkorrektionen ist die Grenze in der Regel 2 m hinter der Böschungsoberkante festzulegen.
+
+<sup>4</sup> Der Regierungsrat regelt in der Wasserbauverordnung die Festlegung der Böschungsoberkante bei besondern Verhältnissen.
+
+## § 5 <sup>Gewässerabstand bei neuen Bauten und Anlagen</sup> <a id="art-5"></a>
+
+<sup>1</sup> Bei offenen Gewässern haben Bauten und Anlagen aller Art, mit Ausnahme von Ufer- und Bewirtschaftungswegen, folgende Mindestabstände ab Böschungsoberkante einzuhalten:
+
+a.    bei Seen 10 m innerhalb der Bauzonen und 20 m ausserhalb der Bauzonen,
+
+b.   bei andern Gewässern 6 m innerhalb der Bauzonen und 10 m ausserhalb der Bauzonen. <sup>7</sup>
+
+<sup>2</sup> Bei eingedeckten Gewässern beträgt der Mindestabstand für Bauten und Anlagen 6 m ab Gewässergrenze. <sup>7</sup>
+
+<sup>3</sup> Innerhalb des Hochwasserabflussprofils dürfen keine Hochbauten erstellt werden.
+
+<sup>4</sup> Die gesetzlichen Gewässerabstände können im Bau- und Zonenreglement, in einem vom Regierungsrat zu genehmigenden Nutzungsplan oder in einer Schutzverordnung nach dem Gesetz über den Natur- und Landschaftsschutz erhöht oder herabgesetzt werden
+
+a.    bei besondern Verhältnissen, wie in überbauten Gebieten,
+
+b.   zum Schutz des Ortsbildes,
+
+c.    zur Erstellung von Bauten und Anlagen im öffentlichen Interesse,
+
+d.   zur Erhaltung oder Herstellung eines naturnahen Gewässers oder einer naturnahen Uferlandschaft,
+
+e.    wenn die Bedeutung des Gewässers es rechtfertigt. <sup>7</sup>
+
+<sup>5</sup> Die Herabsetzung der Gewässerabstände setzt voraus, dass der Hochwasserabfluss, der Gewässerunterhalt, eine beabsichtigte Gewässerkorrektion, der Zugang zum Gewässer und die ungeschmälerte Erhaltung der bestehenden Bestockung gewährleistet sind. <sup>7</sup>
+
+<sup>6</sup> Die zuständige Dienststelle kann nach Anhören des Gemeinderates Ausnahmen von den gesetzlichen Gewässerabständen bewilligen <sup>8</sup>
+
+a.    für Bauten unter Niveau, Tiefbauten und Anlagen wie Aufschüttungen, Abgrabungen, Stützmauern, feste Einfriedungen, Leitungen, Abschrankungen, Ablagerungen und dergleichen,
+
+b.   in Härtefällen für andere Bauten und Anlagen, sofern der Hochwasserabfluss, der Gewässerunterhalt, eine beabsichtigte Gewässerkorrektion und der Zugang zum Gewässer gewährleistet sind,
+
+c.    bei eingedeckten Gewässern. <sup>9</sup>
+
+<sup>7</sup> Bei der Bewilligung von Ausnahmen sind die örtlichen Verhältnisse, die Interessen des Gewässerschutzes, des Natur- und Landschaftsschutzes und der Fischerei sowie die ausgewiesenen Bedürfnisse des Gesuchstellers zu berücksichtigen. <sup>9</sup>
+
+<sup>8</sup> Hochbauten in oder über öffentlichen Gewässern unterliegen den Bestimmungen der §§ 32–45, Hochbauten in oder über privaten Gewässern dem § 46.
+
+## § 6 <sup>Gewässerabstand bei Veränderung bestehender Bauten und Anlagen</sup> <a id="art-6"></a>
+
+<sup>1</sup> An Bauten und Anlagen, die den Gewässerabstand gemäss § 5 nicht einhalten, dürfen keine Veränderungen (An-, Um-, Aus- und Aufbauten) vorgenommen werden. Der ordentliche Unterhalt ist gestattet.
+
+<sup>2</sup> Die zuständige Dienststelle kann nach Anhören des Gemeinderates bauliche Veränderungen bewilligen <sup>10</sup>
+
+a.    bei besondern Verhältnissen, wie in überbauten Gebieten,
+
+b.   bei kleinern und eingedeckten Gewässern,
+
+c.    im Interesse des Ortsbildes,
+
+d.   in Härtefällen. <sup>11</sup>
+
+<sup>3</sup> Die Bewilligung baulicher Veränderungen setzt voraus, dass der Hochwasserabfluss, der Gewässerunterhalt, eine beabsichtigte Gewässerkorrektion und der Zugang zum Gewässer gewährleistet sind. Ausserdem sind die örtlichen Verhältnisse, die Interessen des Gewässerschutzes, des Natur- und Landschaftsschutzes und der Fischerei sowie die ausgewiesenen Bedürfnisse des Gesuchstellers zu berücksichtigen. <sup>12</sup>
+
+<sup>4</sup> Wird die Baute oder Anlage durch das Gewässer gefährdet oder ist eine Korrektion des Gewässers notwendig, kann die Bewilligung auf Kosten des Grundeigentümers an einen im Grundbuch anzumerkenden Revers geknüpft werden, wonach der Mehrwert, der durch solche bauliche Veränderungen entsteht, bei einem späteren Erwerb der Baute oder Anlage oder eines Teils davon für öffentliche Zwecke nicht mitberechnet werden darf. <sup>10</sup>
+
+<sup>5</sup> Spezielle Vorschriften, insbesondere solche über den Ortsbildschutz, werden vorbehalten. <sup>11</sup>
+
+## § 7 <sup>Schutz von Natur und Landschaft</sup> <a id="art-7"></a>
+
+<sup>1</sup> Bei den Massnahmen des Wasserbaus und des Gewässerunterhalts sowie bei der Inanspruchnahme der Gewässer durch Bauten und Anlagen ist Rücksicht zu nehmen auf <sup>13</sup>
+
+a.    Tiere und Pflanzen, ihre Lebensräume und deren Umgebung,
+
+b.   das Orts- und Landschaftsbild,
+
+c.    die Pflege und Nutzung der Bestockungen,
+
+d.   die Land- und Waldwirtschaft. <sup>14</sup>
+
+<sup>2</sup> Naturschönheiten sind zu schonen und, wo das allgemeine Interesse überwiegt, ungeschmälert zu erhalten.
+
+## § 8 <sup>Zugänglichkeit der Gewässer</sup> <a id="art-8"></a>
+
+Die zum Vollzug dieses Gesetzes erforderlichen Zufahrten und Zugänge zu den Gewässern müssen geduldet werden.
+
+## § 9 <sup>Uferwege</sup> <a id="art-9"></a>
+
+<sup>1</sup> Die Gemeinden können entlang offenen Gewässern öffentliche Fuss- und Wanderwege anlegen und unterhalten, wenn ein Bedürfnis der Öffentlichkeit besteht und weder Rücksichtnahmen auf die Natur noch überwiegende private Interessen entgegenstehen. <sup>15</sup>
+
+<sup>2</sup> Für die Planung, Anlage und Erhaltung von Uferwegen gelten die eidgenössischen und kantonalen Vorschriften über Fuss- und Wanderwege. <sup>15</sup>
+
+<sup>3</sup> Für die Erstellung von Unterhaltswegen bei Gewässerkorrektionen gilt § 15 Absatz 2. <sup>15</sup>
+
+Absatz 4 <sup>15</sup>
+
+## § 10 <sup>16</sup> <sup>Schutz und Pflege der Uferbestockungen</sup> <a id="art-10"></a>
+
+<sup>1</sup> An den Gewässern bestehende Bestockungen sind geschützt. Sie sind von den Anstössern beziehungsweise Wuhrgenossenschaften zu erhalten, zu pflegen und zu nutzen. Als Bestockung gelten Bäume und Sträucher in gruppenweise geschlossenem Bestand sowie Einzelbäume.
+
+<sup>2</sup> Die Pflege und die Nutzung haben Rücksicht zu nehmen auf
+
+a.    den ungehinderten Abfluss des Hochwassers,
+
+b.   die Sicherung der Böschung,
+
+c.    die Bestockung als Lebensraum für Tiere und Pflanzen, d.   den landschaftstypischen Charakter der Bäume und Sträucher,
+
+e.    die landwirtschaftliche Nutzung des anstossenden Kulturlandes.
+
+<sup>3</sup> Die vorübergehende oder dauernde Beseitigung der Bestockungen ist untersagt. Vorbehalten bleiben Ausnahmebewilligungen.
+
+<sup>4</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten über die Nutzung und Pflege der Uferbestockungen sowie die Zuständigkeit und das Verfahren für die Erteilung von Ausnahmebewilligungen für die Beseitigung von Uferbestockungen. <sup>17</sup>
+
+<sup>5</sup> Soweit es sich bei den Bestockungen an den Gewässern um Wald handelt, sind die waldrechtlichen Bestimmungen anzuwenden. <sup>17</sup>
+
+II. Wasserbau und Gewässerunterhalt
+
+1\. Gemeinsame Vorschriften
+
+## § 11 <sup>18</sup> <sup>Begriffsbestimmungen</sup> <a id="art-11"></a>
+
+<sup>1</sup> Der Wasserbau umfasst die Anlage neuer und die Korrektion bestehender Gewässer.
+
+<sup>2</sup> Eine Korrektion liegt vor, wenn
+
+a.    das bisherige Bett ganz oder teilweise neu angelegt oder wesentlich verändert wird,
+
+b.   umfangreiche Uferverbauungen oder grössere Sohlensicherungsarbeiten ausgeführt werden,
+
+c.    Gewässer und Uferlandschaften naturnah hergestellt werden.
+
+<sup>3</sup> Die Herstellung von naturnahen Gewässern und Uferlandschaften umfasst insbesondere
+
+a.    die Offenlegung eingedeckter Gewässer,
+
+b.   die Umgestaltung künstlicher sowie die Rückführung verbauter oder stark veränderter öffentlicher Gewässer und ihrer Ufer in einen naturnahen Zustand,
+
+c.    die Wiederbelebung der Uferlandschaften.
+
+<sup>4</sup> Zum Gewässerunterhalt gehören die regelmässig erforderlichen Räumungs- und Reinigungsarbeiten (einschliesslich Beseitigung von angeschwemmtem Treibgut) sowie die Instandstellung der Uferverbauungen, die provisorischen Sicherungen und der Unterhalt der Wuhrwege. Für die Uferpflege gilt § 10. § 12 <sup>19</sup>   <sup>Ziele</sup>
+
+<sup>1</sup> Der Wasserbau dient dem Schutz der interessierten Grundstücke, Bauten und Anlagen vor den schädigenden Wirkungen des Hochwassers sowie den Interessen des Natur- und Landschaftsschutzes.
+
+<sup>2</sup> Bei den Massnahmen des Wasserbaus zum Schutz vor Hochwasser sind die Gewässer soweit als möglich in ihrem natürlichen Zustand zu erhalten.
+
+<sup>3</sup> Der Kanton fördert zusammen mit den Gemeinden das Offenlegen eingedeckter öffentlicher Gewässer sowie die Rückführung künstlicher, verbauter oder stark veränderter öffentlicher Gewässer in einen naturnahen Zustand. Die zonenkonforme Nutzung darf durch solche Massnahmen nicht wesentlich erschwert werden.
+
+## § 13 <sup>Wasserbauverordnung</sup> <a id="art-13"></a>
+
+Der Regierungsrat legt die technischen Einzelheiten für den Wasserbau und den Gewässerunterhalt in einer Verordnung fest, soweit hiefür nicht Bestimmungen oder Richtlinien des Bundes massgebend sind.
+
+## § 14 <sup>Duldungspflichten der Grundeigentümer</sup> <a id="art-14"></a>
+
+<sup>1</sup> Anstösser und hinterliegende Grundeigentümer haben die Inanspruchnahme ihres Grundeigentums für Massnahmen zu gestatten, die zur Abwendung von Gefahren notwendig sind.
+
+<sup>2</sup> Anstossende und weitere Grundstücke dürfen für Massnahmen des Wasserbaus und des Gewässerunterhaltes in Anspruch genommen werden.
+
+<sup>3</sup> Soweit es die vorgesehenen Massnahmen erlauben, ist auf den Stand der Vegetation und der Kulturen Rücksicht zu nehmen.
+
+<sup>4</sup> Die Massnahmen im Sinne der Absätze 1 und 2 sind, von dringlichen Fällen abgesehen, den Grundeigentümern mindestens 10 Tage vor der Ausführung anzuzeigen und dürfen nicht länger als notwendig dauern.
+
+<sup>5</sup> Ist durch die Inanspruchnahme von Grundeigentum für solche Massnahmen ein Schaden entstanden, ist dieser zu ersetzen. Im Streitfalle wird die Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. Allfällige Schadenersatzforderungen sind bei der Schätzungskommission einzureichen. Solche Forderungen verjähren innert Jahresfrist seit Kenntnis des Schadens, spätestens aber nach Ablauf von 5 Jahren seit dem schädigenden Ereignis.
+
+## § 15 <sup>Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern</sup> <a id="art-15"></a>
+
+<sup>1</sup> Längs den zu korrektionierenden Gewässern sind zu Lasten des Werkes die Böschungen in der Regel bis 2 m hinter die Böschungsoberkante mit standortgerechten Bäumen und Sträuchern locker zu bepflanzen, soweit es die örtlichen Verhältnisse zulassen. <sup>20</sup>
+
+<sup>2</sup> Wo es notwendig ist, sind zu Lasten des Werkes die erforderlichen Wege für den künftigen Unterhalt anzulegen. Diese dürfen auch für die landwirtschaftliche Nutzung befahren werden. Überdies ist zu Lasten der betroffenen Grundstücke ein öffentliches Fusswegrecht im Grundbuch einzutragen.
+
+## § 16 <sup>Überwachung</sup> <a id="art-16"></a>
+
+<sup>1</sup> Der Gemeinderat hat den Zustand der Gewässer und die Besorgung der Uferpflege im Sinne von § 10 zu überwachen. Vorbehalten bleibt die Überwachung durch Wuhrgenossenschaften, Korporationen, Inhaber von Wassernutzungsrechten und privatrechtlich Pflichtige.
+
+<sup>2</sup> Besondere Vorkommnisse, insbesondere Schäden, sind der zuständigen Dienststelle zu melden. <sup>21</sup>
+
+## § 17 <sup>22</sup> <sup>Massnahmen bei Hochwasser</sup> <a id="art-17"></a>
+
+Bei Hochwasser bzw. Überschwemmungsgefahr hat der Gemeinderat die nötigen Schutzmassnahmen anzuordnen und unverzüglich die zuständige Dienststelle zu benachrichtigen.
+
+## § 18 <sup>Schutz der Fischerei</sup> <a id="art-18"></a>
+
+Beim Wasserbau und Gewässerunterhalt sind die zum Schutze der Fischerei notwendigen Massnahmen zu treffen.
+
+<sup>2.</sup> Wasserbau
+
+## § 19 <sup>23</sup> <sup>Öffentliche Gewässer</sup> <a id="art-19"></a>
+
+Planung, Projektierung und Ausführung des Wasserbaus an den öffentlichen Gewässern sind Sache des Staates. Bei Vorliegen besonderer Umstände und bei kleineren Gewässern kann die Projektbewilligungsbehörde diese Aufgaben den Gemeinden, Interessierten oder Wuhrgenossenschaften übertragen. Diese sind vorher anzuhören.
+
+## § 20 <sup>24</sup> <sup>Kostentragung</sup> <a id="art-20"></a>
+
+<sup>1</sup> Die Projektbewilligungsbehörde teilt die Kosten des Wasserbaus nach Abzug allfälliger Bundesbeiträge unter dem Staat, den Gemeinden und den Interessierten oder Wuhrgenossenschaften auf. Die Gemeinden und die Wuhrgenossenschaften sind vorher anzuhören.
+
+<sup>2</sup> Die Projektbewilligungsbehörde hat bei der Kostenaufteilung auf die Belastung und die Finanzlage der Gemeinden und der Interessierten angemessen Rücksicht zu nehmen.
+
+<sup>3</sup> Bringt der Wasserbau ausschliesslich oder vorwiegend den Anstössern und einem beschränkten Kreis von weiteren Interessierten Vorteile, insbesondere an kleineren Gewässern und Seen, kann die Projektbewilligungsbehörde davon absehen, Staats- und Gemeindebeiträge festzusetzen.
+
+<sup>4</sup> Dient der Wasserbau ausschliesslich oder vorwiegend den Interessen des Natur- und Landschaftsschutzes, können die Kosten von der Projektbewilligungsbehörde nur unter dem Staat und den Gemeinden aufgeteilt werden. Die Gemeinden sind vorher anzuhören.
+
+<sup>5</sup> Besondere Regelungen wie die bei der Konzessionierung von Nutzungsrechten für den Wasserbau festgelegten Pflichten und privatrechtliche Verpflichtungen bleiben vorbehalten.
+
+<sup>6</sup> Die Verwaltungsgerichtsbeschwerde gegen die Aufteilung der Kosten des Wasserbaus ist ausgeschlossen.
+
+## § 21 <sup>Interessiertenbeiträge</sup><sup>25</sup> <a id="art-21"></a>
+
+<sup>1</sup> Der Gemeinderat setzt die Beiträge der Interessierten an die Kosten des Wasserbaus nach den §§ 109–112 des Planungs- und Baugesetzes <sup>26</sup>   im Perimeterverfahren fest. In die Beitragspflicht können auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden. <sup>25</sup>
+
+<sup>2</sup> Der Gemeinderat erhebt die Beiträge und liefert diese dem Kanton ab. Wo Wuhrgenossenschaften bestehen oder gegründet werden, erfolgen Erhebung und Ablieferung der Beiträge durch die Genossenschaften.
+
+<sup>3</sup> Die Gemeinde haftet dem Staat für die nicht erhobenen Beiträge der Interessierten in ihrem Gebiet.
+
+## § 22 <sup>27</sup> <sup>Projektauflage und Aussteckung</sup> <a id="art-22"></a>
+
+<sup>1</sup> Das Wasserbauprojekt für ein öffentliches Gewässer ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsbehörde für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
+
+<sup>2</sup> Das Projekt ist während 20 Tagen öffentlich aufzulegen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
+
+<sup>3</sup> Den Anstössern ist das Projekt mit eingeschriebenem Brief und dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist bekannt zu geben. Gleichzeitig ist den interessierten kantonalen Stellen Gelegenheit zu geben, zum Projekt innert der gesetzten Frist Stellung zu nehmen.
+
+<sup>4</sup> Spätestens mit Beginn der öffentlichen Auflage und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Projekt auf erkennbare Weise auszustecken oder zu markieren. Die Instruktions- oder, während des Beschwerdeverfahrens, die Beschwerdeinstanz kann die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
+
+## § 22a <sup>28</sup> <sup>Einsprachen</sup> <a id="art-22a"></a>
+
+<sup>1</sup> Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich und im Doppel beim Gemeinderat einzureichen.
+
+<sup>2</sup> Nach Ablauf der Einsprachefrist leitet der Gemeinderat die Einsprachen mit seiner Vernehmlassung an die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz weiter. Diese prüft die Einsprachen und versucht sie gütlich zu erledigen.
+
+§ 22b <sup>29</sup>   <sup>Projektbewilligung</sup>
+
+<sup>1</sup> Der Regierungsrat entscheidet über das Wasserbauprojekt und die öffentlich-rechtlichen Einsprachen.
+
+<sup>2</sup> Er erlässt
+
+a.    mit seinem Entscheid zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen kantonaler Behörden,
+
+b.   die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
+
+## § 22c <sup>30</sup> <sup>Vereinfachtes Projektbewilligungsverfahren</sup> <a id="art-22c"></a>
+
+Für die vom Regierungsrat in der Verordnung bezeichneten Projekte, über die in einem vereinfachten Projektbewilligungsverfahren entschieden werden kann, gilt abweichend von den Bestimmungen in den §§ 20 und 22 ff., dass
+
+a.    das Projekt nicht auszustecken ist,
+
+b.   das Projekt weder öffentlich bekannt zu machen noch öffentlich aufzulegen ist,
+
+c.    das Projekt den Anstössern gemäss § 22 Absatz 3 und weiteren betroffenen Grundeigentümern, die dem Vorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können,
+
+d.   der Regierungsrat oder das zuständige Departement die Kosten des Wasserbauprojekts aufteilt und über das Projekt und die Einsprachen entscheidet.
+
+## § 23 <sup>31</sup> <sup>Planungszone</sup> <a id="art-23"></a>
+
+<sup>1</sup> Der Regierungsrat kann zur Sicherstellung des Wasserbaus für ein genau bezeichnetes Gebiet eine Planungszone bestimmen. Diese wird mit ihrer öffentlichen Auflage wirksam.
+
+<sup>2</sup> Innerhalb des von der Planungszone erfassten Gebietes dürfen keine Handlungen vorgenommen werden, die seiner künftigen wasserbaulichen Verwendung widersprechen oder diese beeinträchtigen könnten.
+
+<sup>3</sup> Die Vorschriften in den §§ 83 und 84 des Planungs- und Baugesetzes zur Geltungsdauer der Planungszone und zum Verfahren finden sinngemäss Anwendung.
+
+<sup>4</sup> Wasserbauprojekte gelten ab dem Zeitpunkt ihrer öffentlichen Auflage als Planungszone.
+
+## § 24 <sup>32</sup> <sup>Landerwerb und Entschädigung</sup> <a id="art-24"></a>
+
+Land, das für Korrektionen, Unterhalts- und Uferwege sowie für andere feste Anlagen erworben werden muss, ist im Rahmen des Enteignungsrechts zu entschädigen. Dasselbe gilt für notwendige Durchgangsrechte. § 25 <sup>33</sup>     <sup>Enteignung</sup>
+
+<sup>1</sup> Bei Korrektionen, auf die das Bundesgesetz über den Wasserbau <sup>34</sup>   Anwendung findet, richtet sich die Enteignung nach dem Bundesgesetz über die Enteignung <sup>35</sup>  .
+
+<sup>2</sup> In den übrigen Fällen wird mit der Bewilligung des Wasserbauprojekts dem Träger des Wasserbaus für die Ausführung das Enteignungsrecht erteilt. Die für den Erwerb der erforderlichen Rechte zu leistende Entschädigung wird, sofern keine gütliche Einigung zustande kommt, im Schätzungsverfahren nach kantonalem Enteignungsgesetz <sup>36</sup>   festgesetzt.
+
+## § 26 <sup>Private Gewässer</sup> <a id="art-26"></a>
+
+<sup>1</sup> Planung, Projektierung und Ausführung des Wasserbaus an den privaten Gewässern sind von den Interessierten auf ihre Kosten vorzunehmen. Besondere Rechtsverhältnisse bleiben vorbehalten.
+
+<sup>2</sup> Dient der Wasserbau ausschliesslich oder vorwiegend den Interessen des Natur- und Landschaftsschutzes, können Staat und Gemeinden Beiträge leisten. <sup>37</sup>
+
+<sup>3</sup> Das Projekt bedarf einer Bewilligung des Regierungsrates. Diese darf nur verweigert werden, wenn zwingende Gründe des öffentlichen Interesses gegenüber den privaten Interessen überwiegen. <sup>37</sup>
+
+<sup>4</sup> Streitigkeiten über die Kostentragung für den Wasserbau entscheidet der Zivilrichter. <sup>37</sup>
+
+<sup>5</sup> Im übrigen gelten sinngemäss die §§ 22–25. <sup>37</sup>
+
+3\. Gewässerunterhalt
+
+## § 27 <sup>Öffentliche Gewässer</sup> <a id="art-27"></a>
+
+<sup>1</sup> Der Unterhalt der öffentlichen Gewässer ist Sache der Gemeinden, soweit er nicht andern Organisationen wie Wuhrgenossenschaften und Korporationen, Inhabern von Wassernutzungsrechten oder privatrechtlich Pflichtigen obliegt.
+
+<sup>2</sup> Bilden Eigentümer bisher unterhaltspflichtiger Grundstücke eine Wuhrgenossenschaft, haben sie und ihre Rechtsnachfolger dieser weiterhin anzugehören.
+
+<sup>3</sup> Wo der Unterhalt Aufgabe der Gemeinden ist, können diese die Pflicht den Interessierten überbinden.
+
+<sup>4</sup> Der Gemeinderat hat darüber zu wachen, dass Wuhrgenossenschaften und Korporationen usw., Inhaber von Wassernutzungsrechten, privatrechtlich Pflichtige oder die Interessierten die Unterhaltspflicht ordnungsgemäss erfüllen.
+
+§ 28 <sup>38</sup>     <sup>Interessiertenbeiträge</sup>
+
+Besorgt die Gemeinde den Unterhalt, kann der Gemeinderat die Unterhaltskosten den Interessierten nach den §§ 109–112 des Planungs- und Baugesetzes im Perimeterverfahren ganz oder teilweise überbinden. In die Beitragspflicht können auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden.
+
+## § 29 <sup>Gemeindebeiträge</sup> <a id="art-29"></a>
+
+Die Gemeinden können den Wuhrgenossenschaften und in Härtefällen auch andern Pflichtigen an den Gewässerunterhalt Beiträge ausrichten.
+
+## § 30 <sup>Private Gewässer</sup> <a id="art-30"></a>
+
+<sup>1</sup> Für den Unterhalt der privaten Gewässer haben die Interessierten aufzukommen. Besondere Rechtsverhältnisse bleiben vorbehalten.
+
+<sup>2</sup> Streitigkeiten entscheidet der Zivilrichter.
+
+<sup>4.</sup> Wuhrgenossenschaften
+
+## § 31 <sup>Gründung</sup> <a id="art-31"></a>
+
+<sup>1</sup> Die beitragspflichtig erklärten Interessierten haben sich auf Anordnung des zuständigen Gemeinderates für den Wasserbau und den Gewässerunterhalt zu Wuhrgenossenschaften gemäss den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>39</sup>   zusammenzuschliessen. Ist ein freiwilliger Zusammenschluss nicht möglich, erfolgt die Genossenschaftsgründung durch Beschluss des Gemeinderates.
+
+<sup>40</sup>
+
+<sup>2</sup> Bis sich die Genossenschaft konstituiert hat, tritt der Gemeinderat die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen.
+
+<sup>3</sup> Auf die Gründung von Wuhrgenossenschaften kann verzichtet werden, wenn die Gemeinden oder die Interessierten selber die Gewässer ordnungsgemäss unterhalten.
+
+III. Die Inanspruchnahme der Gewässer durch Bauten und Anlagen
+
+1\. Öffentliche Gewässer
+
+## § 32 <sup>41</sup> <sup>Bewilligungspflicht</sup> <a id="art-32"></a>
+
+<sup>1</sup> Wer eine Baute oder Anlage unter Inanspruchnahme eines öffentlichen Gewässers erstellen oder baulich oder in ihrer Nutzung ändern will, hat dafür eine Bewilligung der zuständigen Dienststelle einzuholen.
+
+<sup>2</sup> Die Bewilligung umfasst auch
+
+a.    die Baubewilligung im Sinn von § 196 des Planungs- und Baugesetzes, ausser das Gewässer wird durch Teile der Baute oder Anlage nur geringfügig in Anspruch genommen,
+
+b.   den bei allen Bauvorhaben ausserhalb der Bauzonen erforderlichen Entscheid der zuständigen kantonalen Behörde im Sinn von § 182 Absatz 1 des Planungs- und Baugesetzes.
+
+<sup>3</sup> Der Regierungsrat bestimmt in der Verordnung jene Bauten und Anlagen und jene Änderungen derselben, die
+
+a.    bewilligungspflichtig sind,
+
+b.   in einem vereinfachten Verfahren nach § 37a bewilligt werden können.
+
+<sup>4</sup> Eine Bewilligung gemäss Absatz 1 ist auch für die Verlegung, Erweiterung und Korrektion eines öffentlichen Gewässers einzuholen.
+
+## § 33 <sup>42</sup> <a id="art-33"></a>
+
+## § 34 <sup>43</sup> <sup>Gesuch, Beilagen</sup> <a id="art-34"></a>
+
+<sup>1</sup> Das Gesuch mit den für eine Prüfung und Beurteilung des Vorhabens erforderlichen, vom Regierungsrat in der Verordnung angeführten Beilagen ist in der jeweils notwendigen Anzahl, mindestens aber dreifach, bei der Bewilligungsbehörde einzureichen.
+
+<sup>2</sup> Es ist von der Bauherrschaft und gegebenenfalls den Eigentümern der durch das Vorhaben beanspruchten Ufergrundstücke zu unterzeichnen. Bei gemeinschaftlichem Eigentum bedarf es der nach Massgabe des Zivilrechts erforderlichen Zustimmung durch die Gesamt-, Mit- oder Stockwerkeigentümer.
+
+## § 35 <sup>44</sup> <sup>Bewilligungsverfahren</sup> <a id="art-35"></a>
+
+<sup>1</sup> Die Vorschriften in den §§ 191, 192 und 193–195 des Planungs- und Baugesetzes zum Baubewilligungsverfahren finden sinngemäss Anwendung.
+
+<sup>2</sup> Als Leitbehörde gilt dabei die Bewilligungsbehörde nach § 32 Absatz 1, sofern keine Baubewilligung erforderlich ist und auch kein Projektbewilligungsverfahren nach diesem Gesetz oder dem Strassengesetz <sup>45</sup> durchzuführen ist.
+
+<sup>3</sup> Der Gemeinderat ist anzuhören.
+
+## § 36 <sup>46</sup> <a id="art-36"></a>
+
+## § 37 <sup>47</sup> <sup>Bewilligung</sup> <a id="art-37"></a>
+
+<sup>1</sup> Die Bewilligungsbehörde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Gesuch und die öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen und des Gemeinderates vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.
+
+<sup>2</sup> Die Bewilligung kann mit Bedingungen und Auflagen verbunden, namentlich befristet oder als widerrufbar erklärt werden. Für die Erfüllung wichtiger Auflagen und Bedingungen kann die Leistung einer angemessenen Sicherheit verlangt werden.
+
+<sup>3</sup> Die Bewilligung darf nur erteilt werden, wenn die Bauten oder Anlagen am vorgesehenen Standort erforderlich sind, die Inanspruchnahme des Gewässers im öffentlichen Interesse liegt und ihr keine überwiegenden Interessen, insbesondere keine nachteiligen Auswirkungen auf den Wasserkreislauf und die Wasserlebensräume, entgegenstehen.
+
+<sup>4</sup> Bei Bauten und Anlagen für industrielle und gewerbliche Zwecke kann ausnahmsweise vom Erfordernis, dass die Inanspruchnahme des Gewässers im öffentlichen Interesse liegt, abgesehen werden.
+
+<sup>5</sup> Ist die Bewilligung mit weiteren Bewilligungen oder Verfügungen zu koordinieren, gelten die Bestimmungen der §§ 192a und 196 des Planungs- und Baugesetzes. Wenn keine Baubewilligung erforderlich ist, entscheidet anstelle der Behörde nach Absatz 1
+
+a.    der Regierungsrat, wenn in der gleichen Sache auch ein Entscheid des Regierungsrates erforderlich ist, sonst
+
+b.   die vom Regierungsrat in der Verordnung bezeichnete Behörde.
+
+<sup>6</sup> Der Regierungsrat oder die Behörde nach Absatz 5b erlassen in einem Entscheid zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen kantonaler Behörden und sorgen für die inhaltliche Abstimmung der notwendigen Auflagen und Bedingungen.
+
+## § 37a <sup>48</sup> <sup>Vereinfachtes Bewilligungsverfahren</sup> <a id="art-37a"></a>
+
+Für die vom Regierungsrat in der Verordnung bezeichneten Gesuche, über die in einem vereinfachten Bewilligungsverfahren entschieden werden kann, gilt abweichend von den Bestimmungen in den §§ 34 ff., dass dem Gesuch nur ein Situationsplan und die weiteren erforderlichen Unterlagen beizulegen sind,
+
+a.    das Projekt nicht auszustecken ist,
+
+b.   das Baugesuch weder öffentlich bekannt zu machen noch öffentlich aufzulegen ist,
+
+c.    das Baugesuch den betroffenen Grundeigentümern, die dem Bauvorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können.
+
+## § 38 <sup>49</sup> <sup>Ausführung</sup> <a id="art-38"></a>
+
+Die Bauten und Anlagen sind nach den bewilligten Plänen und den in der Bewilligung enthaltenen Auflagen und Bedingungen zu erstellen.
+
+## § 39 <sup>Gebühren</sup> <a id="art-39"></a>
+
+<sup>1</sup> Die Gesuchsteller haben die amtlichen Kosten für Entscheide nach dem Verwaltungsrechtspflegegesetz <sup>50</sup> zu tragen.
+
+<sup>2</sup> Wird Fläche eines öffentlichen Gewässers zu Eigentum oder im Baurecht abgetreten, hat der Gesuchsteller in der Regel pro Quadratmeter der abzutretenden Fläche eine einmalige Entschädigung entsprechend dem Verkehrswert des anstossenden Landes oder einen frei zu vereinbarenden Baurechtszins zu zahlen. Ein Anspruch auf Eigentumsabtretung oder Gewährung eines Baurechts besteht nicht.
+
+<sup>3</sup> Im übrigen werden die Gebühren für die Sondernutzung der öffentlichen Gewässer mit Grossratsbeschluss geregelt.
+
+<sup>4</sup> Dient die Inanspruchnahme eines öffentlichen Gewässers vorwiegend öffentlichen Interessen, können die Gebühren ganz oder teilweise erlassen werden.
+
+## § 40 <sup>Anmerkung im Grundbuch</sup> <a id="art-40"></a>
+
+Die Bewilligungen für im Gewässergrund oder am Ufer fest verankerte Bauten und Anlagen sind im Grundbuch anzumerken.
+
+## § 41 <sup>Unterhalt</sup> <a id="art-41"></a>
+
+Die bewilligten Bauten und Anlagen sind von den Eigentümern ordnungsgemäss zu unterhalten. Treibgut im Bereich der Bauten und Anlagen ist laufend zu entfernen.
+
+## § 42 <sup>Haftung</sup> <a id="art-42"></a>
+
+Der Bewilligungsinhaber haftet für jeden Schaden, der durch die Erstellung, den Bestand oder die Benützung der Baute oder Anlage entsteht, nach den Bestimmungen des Zivilrechts. Er hat den Schaden und nach Möglichkeit die Ursachen unverzüglich zu beheben.
+
+## § 43 <sup>Übertragung auf Dritte</sup> <a id="art-43"></a>
+
+Die Übertragung einer Bewilligung auf einen Dritten bedarf der Zustimmung der zuständigen Behörde. Sie darf nur verweigert werden, wenn Gründe des öffentlichen Interesses entgegenstehen oder der Dritte keine genügende Gewähr für die Erfüllung der mit der Bewilligung verbundenen Pflichten bietet.
+
+## § 44 <sup>51</sup> <sup>Erneuerung der Bewilligung</sup> <a id="art-44"></a>
+
+<sup>1</sup> Abgelaufene Bewilligungen dürfen erneuert werden, sofern die Voraussetzungen gemäss § 37 Absätze 3 und 4 erfüllt sind. Die Vorschriften des § 37 Absätze 5 und 6 zur Koordination finden sinngemäss Anwendung.
+
+<sup>2</sup> Die Erneuerung einer Bewilligung kann ebenfalls mit Bedingungen und Auflagen verbunden, namentlich befristet oder als widerrufbar erklärt werden.
+
+<sup>3</sup> Bauten und Anlagen, deren Bewilligung nicht erneuert werden kann, werden auf Zusehen hin geduldet. Sie dürfen bloss unterhalten werden.
+
+<sup>4</sup> Die zuständige Dienststelle kann die Beseitigung solcher Bauten und Anlagen verfügen, wenn wichtige Anliegen der Raumplanung oder andere überwiegende öffentliche Interessen es erfordern.
+
+<sup>5</sup> Die Beseitigung von Bootshäusern, Bauten und Anlagen für Bootsstandplätze und dergleichen kann überdies verfügt werden, wenn die Ersatzbeschaffung in einer zentralen Bootsanlage möglich und zumutbar ist. Stege und Anlegevorrichtungen für die zeitlich begrenzte Landung von Wasserfahrzeugen sind davon ausgenommen.
+
+## § 45 <sup>Erlöschen der Bewilligung</sup> <a id="art-45"></a>
+
+<sup>1</sup> Die Bewilligung erlischt durch Ablauf ihrer Dauer, ausdrücklichen Verzicht, Verwirkung und beim Untergang der Baute oder Anlage sowie durch Widerruf, sofern dieser in der Bewilligung vorbehalten wurde.
+
+<sup>2</sup> Sie kann von der zuständigen Dienststelle entschädigungslos als verwirkt erklärt werden, wenn: <sup>52</sup>
+
+a.    der Bewilligungsinhaber wesentliche Bedingungen und Auflagen der Bewilligung trotz schriftlicher Mahnung nicht erfüllt,
+
+b.   die Bewilligung während 2 Jahren nicht ausgenützt oder binnen einer anzusetzenden angemessenen Frist davon nicht wieder Gebrauch gemacht wird,
+
+c.    der Bewilligungsinhaber wichtige Pflichten trotz schriftlicher Mahnung verletzt, insbesondere den Unterhalt erheblich vernachlässigt oder die Gebühren nicht bezahlt.
+
+<sup>3</sup> Der Bewilligungsinhaber, dessen Baute oder Anlage nach Erlöschen der Bewilligung nicht mehr benützt wird, ist verpflichtet, diese auf seine Kosten zu beseitigen und die von der zuständigen Dienststelle nach Anhören des Gemeinderates anzuordnenden Sicherstellungs- und Wiederherstellungsarbeiten vorzunehmen.
+
+<sup>52</sup>
+
+2\. Private Gewässer
+
+## § 46 <sup>53</sup> <a id="art-46"></a>
+
+<sup>1</sup> Wer eine Baute oder Anlage unter Inanspruchnahme eines privaten Gewässers erstellen oder baulich oder in ihrer Nutzung ändern will, hat dafür eine Bewilligung der zuständigen Dienststelle einzuholen, wenn dies in einer kantonalen Schutzverordnung oder in einem anderen kantonalen Erlass vorgeschrieben ist.
+
+<sup>2</sup> Die Bewilligung umfasst in diesem Fall auch
+
+a.    die Baubewilligung im Sinn von § 196 des Planungs- und Baugesetzes,
+
+b.   den bei allen Bauvorhaben ausserhalb der Bauzonen erforderlichen Entscheid der zuständigen kantonalen Behörde im Sinn von § 182 Absatz 1 des Planungs- und Baugesetzes.
+
+Teil IV <sup>54</sup> V. Pfandrecht, Wasserbaupolizei, Strafen und Rechtsmittel <sup>55</sup>
+
+§ 68a <sup>56</sup>   <sup>Pfandrecht</sup>
+
+Für die Gebühren gemäss § 39 besteht an den betreffenden Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit.
+
+## § 69 <sup>57</sup> <sup>Wasserbaupolizei</sup> <a id="art-69"></a>
+
+Vorbehältlich der Befugnisse des Bundes obliegt die Wasserbaupolizei der zuständigen Dienststelle. Diese hat insbesondere darüber zu wachen, dass die erforderlichen wasserbaulichen Massnahmen getroffen und die Gewässer ordnungsgemäss unterhalten werden.
+
+## § 70 <sup>Wiederherstellung des gesetzmässigen Zustandes</sup> <a id="art-70"></a>
+
+<sup>1</sup> Wer einer gestützt auf dieses Gesetz erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
+
+<sup>2</sup> Die zuständige Dienststelle hat nach den Vorschriften des Verwaltungsrechtspflegegesetzes für die Wiederherstellung des gesetzmässigen Zustands zu sorgen. <sup>58</sup>
+
+<sup>3</sup> Wenn der Unterhalt der öffentlichen Gewässer Wuhrgenossenschaften und Korporationen usw., Inhabern von Wassernutzungsrechten, privatrechtlich Pflichtigen oder den Interessierten obliegt und diese ihrer Pflicht nicht nachkommen oder wenn die Anstösser bzw. Wuhrgenossenschaften die Uferpflege im Sinne von § 10 nicht besorgen, erlässt der Gemeinderat die erforderlichen Verfügungen und sorgt für die Wiederherstellung des gesetzmässigen Zustandes nach den Vorschriften des Verwaltungsrechtspflegegesetzes.
+
+<sup>4</sup> Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde an der Liegenschaft ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch zu, und zwar für die Dauer von zwei Jahren seit Fälligkeit. <sup>59</sup>
+
+## § 71 <sup>60</sup> <sup>Strafen</sup> <a id="art-71"></a>
+
+<sup>1</sup> Mit Busse bis zu 20000 Franken wird bestraft:
+
+a.    wer an einem offenen Gewässer Bauten und Anlagen innerhalb des in § 5 Absätze 1 und 2 vorgeschriebenen Mindestabstands erstellt, ohne eine Bewilligung nach § 5 Absatz 6 zu besitzen,
+
+b.   wer an Bauten und Anlagen, die den minimalen Gewässerabstand gemäss § 5 Absatz 1 oder 2 nicht einhalten, Veränderungen (An-, Um-, Aus- oder Aufbauten) vornimmt, ohne eine Bewilligung nach § 6 Absätze 2–4 zu besitzen,
+
+c.    wer die zum Vollzug des Gesetzes erforderlichen Zufahrten und Zugänge zu den Gewässern nicht duldet (§ 8),
+
+d.   wer sich weigert, sein Grundeigentum für Massnahmen beanspruchen zu lassen, die zur Abwendung von Gefahren notwendig sind (§ 14 Abs. 1),
+
+e.    wer sein Grundeigentum für Massnahmen des Wasserbaus und des Gewässerunterhalts nicht im Sinn von § 14 Absatz 2 in Anspruch nehmen lässt, f.    wer ohne Ermächtigung wasserbauliche Massnahmen an öffentlichen Gewässern ausführt (§ 19),
+
+g.    wer innerhalb des von einer Planungszone erfassten Gebietes Handlungen vornimmt, die seiner künftigen wasserbaulichen Verwendung widersprechen oder diese beeinträchtigen könnten (§ 23 Abs. 2),
+
+h.   wer ohne Bewilligung ein neues privates Gewässer anlegt oder ein bestehendes privates Gewässer korrektioniert (§ 26 Abs. 3),
+
+i.    wer ohne Bewilligung Bauten oder Anlagen unter Inanspruchnahme eines öffentlichen Gewässers erstellt oder baulich oder in ihrer Nutzung ändert (§ 32 Abs. 1),
+
+j.    wer ohne Bewilligung ein öffentliches Gewässer verlegt, erweitert oder korrektioniert (§ 32 Abs. 4),
+
+k.   wer Bauten und Anlagen, die ein öffentliches Gewässer in Anspruch nehmen, nicht nach den bewilligten Plänen erstellt oder die an eine Bewilligung geknüpften Auflagen und Bedingungen missachtet (§ 38).
+
+<sup>2</sup> In schweren Fällen und bei Rückfall kann auf Haft oder auf Busse bis zu 40000 Franken erkannt werden. Beide Strafen können miteinander verbunden werden.
+
+<sup>3</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, kann dies als Strafschärfungsgrund berücksichtigt werden. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
+
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+
+<sup>5</sup> Anstiftung und Gehilfenschaft sind strafbar.
+
+## § 72 <sup>61</sup> <sup>Rechtsmittel</sup> <a id="art-72"></a>
+
+<sup>1</sup> Gegen Entscheide des Gemeinderates über Interessiertenbeiträge (§§ 21 und 28) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
+
+<sup>2</sup> Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
+
+## § 72a <sup>62</sup> <sup>Einsprache- und Beschwerdebefugnis</sup> <a id="art-72a"></a>
+
+<sup>1</sup> Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
+
+a.    Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
+
+b.   kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c.    die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+
+d.   andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes berührt werden,
+
+e.    andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
+
+<sup>2</sup> Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
+
+a.    wer sich am Einspracheverfahren als Partei beteiligt hat oder
+
+b.   wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdigen Interessen betroffen ist.
+
+VI. Übergangsbestimmungen
+
+## § 73 <sup>63</sup> <sup>Wohlerworbene Rechte</sup> <a id="art-73"></a>
+
+<sup>1</sup> Die Befugnis zur Inanspruchnahme öffentlicher Gewässer durch Bauten und Anlagen gilt als wohlerworbenes Recht, wenn
+
+a.    sich ein ehehaftes Recht aus der Zeit vor dem 25. April 1875, d. h. vor dem Inkrafttreten des Gesetzes über die Wasserrechte vom 2. März 1875 <sup>64</sup>  , herleiten lässt, im Umfang und in der Nutzungsart, wie es bis zu diesem Zeitpunkt ausgenützt wurde,
+
+b.   vor dem 25. April 1875 unbefristete Konzessionen erteilt wurden, in denen die zukünftige Gesetzgebung nicht vorbehalten ist, im Umfang und in der Nutzungsart, wie sie bis zum erwähnten Zeitpunkt ausgenützt wurden,
+
+c.    unbefristete Konzessionen aufgrund des Gesetzes über Wasserrechte vom 2. März 1875 <sup>64</sup>   erteilt wurden, in denen die zukünftige Gesetzgebung nicht vorbehalten ist, im Umfang und in der Nutzungsart, wie sie konzessioniert wurden.
+
+<sup>2</sup> Bezieht sich in den Fällen von Absatz 1b und c ein Vorbehalt bloss auf einzelne Teile der Konzessionen (z.B. Bezug einer Gebühr), so gilt das Recht hinsichtlich des übrigen Inhalts der Konzession, namentlich was den Umfang und die Nutzungsart anbelangt, als wohlerworben.
+
+<sup>3</sup> Werden Konzessionen nach Absatz 1b und c während 10 Jahren nicht ausgenützt, fallen sie dahin.
+
+## § 74 <sup>65</sup> <sup>Anpassung der Gebühren</sup> <a id="art-74"></a>
+
+Die Gebühren gemäss § 39 und gemäss dem entsprechenden Grossratsbeschluss sind auch für die vor dem Inkrafttreten dieses Gesetzes und des Grossratsbeschlusses erteilten Sondernutzungsbewilligungen zu erheben.
+
+## § 75 <sup>66</sup> <sup>Aufhebung bisherigen Rechts</sup> <a id="art-75"></a>
+
+Die in Bau- und Zonenreglementen, Nutzungsplänen und Schutzverordnungen enthaltenen Vorschriften über Gewässerabstände und Baulinien entlang Gewässern werden aufgehoben, soweit sie diesem Gesetz widersprechen.
+
+Teil VII <sup>67</sup>
+
+VIII. Aufhebung geltenden Rechts
+
+Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere:
+
+a.    das Gesetz über Wasserrechte vom 2. März 1875 mit Ausnahme von § 2 <sup>68</sup>  ,
+
+b.   die Vollziehungs-Verordnung vom 13. Dezember 1878 zu § 6 Al. 2 des Gesetzes über Wasserrechte vom 2. März 1875 <sup>69</sup>  ,
+
+c.    die Verordnung über Fixierung und Beaufsichtigung bestehender Wasserrechte an öffentlichen und privaten Gewässern vom 24. Februar 1890 <sup>70</sup>  ,
+
+d.   der Beschluss betreffend das Verbot der Erstellung von Ufermauern längs öffentlicher Flüsse vom 10. Dezember 1910 <sup>71</sup>  ,
+
+e.    die Verordnung vom 6. Oktober 1917 betreffend die Ausführungsbestimmungen zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916 <sup>72</sup>  .
+
+IX. Inkrafttreten
+
+Das Gesetz tritt am 1. Januar 1980 in Kraft. Es unterliegt dem fakultativen Referendum <sup>73</sup>  .
+
+Luzern, 30. Januar 1979
+
+Im Namen des Grossen Rates
+
+Der Präsident: Walter Lieb
+
+Der Staatsschreiber: Franz Schwegler Auf die bei Inkrafttreten der Änderung des § 44 am 1. Januar 1993 hängigen Verfahren betreffend die Erneuerung von Bewilligungen für die Inanspruchnahme eines öffentlichen Gewässers durch Bauten und Anlagen ist das neue Recht anzuwenden.
