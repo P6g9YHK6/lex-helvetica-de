@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [649.1](649.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Schulkonkordat%29.md) | Konkordat über die Schulkoordination | Schulkonkordat | 1970-12-14 | 1970-12-14 |
+| [649.212](649.212%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
+| [649.221](649.221%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
 | [649.5](649.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
 | [649.6](649.6%20Interregionale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20ausseruniversit%C3%A4re%E2%80%A6%20%28Fachschulvereinbarung%29.md) | Interregionale Vereinbarung über Beiträge an ausseruniversitäre Bildungsanstalten im tertiären Bereich | Fachschulvereinbarung | 1994-08-01 | 1994-08-01 |
 | [649.7](649.7%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | Diplomanerkennungsvereinbarung | 1995-01-01 | 1995-01-01 |
