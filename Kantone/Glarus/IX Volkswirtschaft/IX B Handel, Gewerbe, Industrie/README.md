@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IX B/2](IX%20B-2%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-23%20Kinogewerbe/">IX B/23</a> Kinogewerbe (1)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (2)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-25%20Handelspolizei/">IX B/25</a> Handelspolizei (4)</details> |
+| [IX B/2](IX%20B-2%20Gewerbe-%20und%20Handelspolizei/) | Gewerbe- und Handelspolizei | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-23%20Kinogewerbe/">IX B/23</a> Kinogewerbe (2)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-24%20Lotterien%20und%20Wetten/">IX B/24</a> Lotterien und Wetten (2)<br>📂 <a href="IX%20B-2%20Gewerbe-%20und%20Handelspolizei/IX%20B-25%20Handelspolizei/">IX B/25</a> Handelspolizei (5)</details> |
 | [IX B/3](IX%20B-3%20Banken/) | Banken | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-3%20Banken/IX%20B-32%20Banken%20und%20Sparkassen/">IX B/32</a> Banken und Sparkassen (1)</details> |
 | [IX B/4](IX%20B-4%20Industrie/) | Industrie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20B-4%20Industrie/IX%20B-42%20Bergbau/">IX B/42</a> Bergbau (2)</details> |
