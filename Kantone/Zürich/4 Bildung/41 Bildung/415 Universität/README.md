@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [415.1](415.1%20Allgemeines/) | Allgemeines | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="415.1%20Allgemeines/415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md">415.111.42</a> Verordnung über die Parkanlage der Universität Zürich-Irchel<br>📄 <a href="415.1%20Allgemeines/415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md">415.111.6</a> Gebührenordnung für die Benützung von Universitätsräumen<br>📄 <a href="415.1%20Allgemeines/415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md">415.19</a> Gesetz über die Teilverlegung der Universität</details> |
+| [415.1](415.1%20Allgemeines/) | Allgemeines | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="415.1%20Allgemeines/415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md">415.111.42</a> Verordnung über die Parkanlage der Universität Zürich-Irchel<br>📄 <a href="415.1%20Allgemeines/415.111.6%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20Universit%C3%A4tsr%C3%A4umen.md">415.111.6</a> Gebührenordnung für die Benützung von Universitätsräumen<br>📄 <a href="415.1%20Allgemeines/415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md">415.119</a> Verordnung über die Senioren-Universität<br>📄 <a href="415.1%20Allgemeines/415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md">415.19</a> Gesetz über die Teilverlegung der Universität</details> |
 | [415.4](415.4%20Fakult%C3%A4ten/) | Fakultäten. Kliniken. Institute und Sammlungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="415.4%20Fakult%C3%A4ten/415.44%20Vetsuisse-Fakult%C3%A4t/">415.44</a> Vetsuisse-Fakultät (1)<br>📂 <a href="415.4%20Fakult%C3%A4ten/415.46%20Mathematisch-naturwissenschaftliche%20Fakult%C3%A4t/">415.46</a> Mathematisch-naturwissenschaftliche Fakultät (2)</details> |
