@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [440.2](440.2%20Vertrag%20zwischen%20dem%20Staate%20Wallis%20und%20dem%20ehrw%C3%BCrdigen%20Domkapitel%20von%20Sitten%20betreffend%20Unterhalt%E2%80%A6.md) | Vertrag zwischen dem Staate Wallis und dem ehrwürdigen Domkapitel von Sitten betreffend Unterhalt der Gebäulichkeiten von Valeria |  | 1891-05-24 | 1891-05-24 |
+| [440.2](440.2%20Vertrag%20zwischen%20dem%20Staate%20Wallis%20und%20dem%20ehrw%C3%BCrdigen%20Domkapitel%20von%20Sitten%20betreffend%20Unterhalt%E2%80%A6.md) | Vertrag zwischen dem Staate Wallis und dem ehrwürdigen Domkapitel von Sitten betreffend Unterhalt der Gebäulichkeiten von Valeria |  | 1891-05-24 | 1891-06-01 |
