@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [148](148%20Verordnung%20%C3%BCber%20die%20Versicherung%20des%20Staatspersonals%20bei%20Betriebsunfall.md) | Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall |  | 1979-08-01 | 1979-08-01 |
-| [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2001-01-01 | 2001-01-01 |
+| [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282001%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2001-01-01 | - |
