@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -38,6 +38,7 @@
 | [0.946.294.545](0.946.294.545%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Regelung%20des%20Versicherungs%E2%80%A6%20%281947%29.md) | Abkommen vom 9. Juli 1947 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Regelung des Versicherungs- und Rückversicherungsverkehrs zwischen den beiden Staaten |  | 1947-07-09 | 1947-07-09 ([AS 63 816](https://fedlex.data.admin.ch/eli/oc/63/816_822_822)) |
 | [0.946.295.631](0.946.295.631%20Handelsabkommen%20mit%20den%20Vereinigten%20Staaten%20von%20Mexiko%20%281950%29.md) | Handelsabkommen vom 2. September 1950 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Mexiko |  | 1950-09-02 | 1950-09-02 ([AS 1950 883](https://fedlex.data.admin.ch/eli/oc/1950/883_915_877)) |
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
+| [0.946.296.142.1](0.946.296.142.1%20Notenaustausch%20mit%20der%20Regierung%20von%20Neuseeland%20betreffend%20die%20schweizerisch-neuseel%C3%A4ndische%E2%80%A6%20%281957%29.md) | Notenaustausch vom 6. März 1957 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Neuseeland betreffend die schweizerisch-neuseeländische Handelsvereinbarung |  | 1957-03-22 | 1957-03-22 ([AS 1957 335](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
 | [0.946.296.411](0.946.296.411%20Handelsabkommen%20mit%20der%20Republik%20Peru%20%281953%29.md) | Handelsabkommen vom 20. Juli 1953 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 1954-10-21 | 1954-10-21 ([AS 1955 279](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
 | [0.946.297.142](0.946.297.142%20Abkommen%20%C3%BCber%20den%20Warenaustausch%20mit%20dem%20K%C3%B6nigreich%20Schweden%20%281951%29.md) | Abkommen vom 20. Juni 1951 über den Warenaustausch zwischen der Schweiz und dem Königreich Schweden |  | 1951-06-01 | 1951-06-01 ([AS 1951 621](https://fedlex.data.admin.ch/eli/oc/1951/621_619_635)) |
