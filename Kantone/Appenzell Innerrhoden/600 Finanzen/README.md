@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -19,5 +19,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [600.000](600.000%20Landsgemeindebeschluss%20betreffend%20den%20%C3%9Cbergang%20des%20Verm%C3%B6gens%20des%20Inneren%20Landes%20und%20des%20%C3%84usseren%E2%80%A6.md) | Landsgemeindebeschluss betreffend den Übergang des Vermögens des Inneren Landes und des Äusseren Landes |  | 1997-01-01 | 1997-01-01 |
 | [622](622%20Grossratsbeschluss%20betreffend%20die%20Festsetzung%20des%20Steuerwertes%20der%20Grundst%C3%BCcke.md) | Grossratsbeschluss betreffend die Festsetzung des Steuerwertes der Grundstücke |  | 1975-01-01 | 1975-01-01 |
 | [623](623%20Grossratsbeschluss%20betreffend%20die%20Festsetzung%20des%20Steuerwertes%20landwirtschaftlicher%20Grundst%C3%BCcke%E2%80%A6.md) | Grossratsbeschluss betreffend die Festsetzung des Steuerwertes landwirtschaftlicher Grundstücke, die nach Erwerbsgrund oder Eigentumsausübung der Kapitalanlage oder Spekulation dienen |  | 1973-11-26 | 1973-11-26 |
