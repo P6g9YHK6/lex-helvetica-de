@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [781.310.2](781.310.2%20I.%20Nachtrag%20zur%20Vereinbarung%20%C3%BCber%20die%20Gew%C3%A4hrung%20eines%20Elektrifikationsdarlehens%E2%80%A6.md) | I. Nachtrag zur Vereinbarung vom 5. Juli 1938 über die Gewährung eines Elektrifikationsdarlehens an die Schweizerische Südostbahn |  | 1943-01-01 | 1943-01-01 |
 | [781.321](781.321%20Vertrag%20zwischen%20der%20Regierung%20des%20Kantons%20Schwyz%20in%20Schwyz%20%28Kanton%29%20und%20der%20Schweizerischen%E2%80%A6.md) | Vertrag zwischen der Regierung des Kantons Schwyz in Schwyz (Kanton) und der Schweizerischen Südostbahn in Wädenswil (SOB) betreffend die Energielieferung für den elektrischen Betrieb der Schweizerischen Südostbahn |  | 1944-01-31 | 1944-01-31 |
 | [781.330](781.330%20Kantonsratsbeschluss%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Schwyz%20an%20der%20finanziellen%E2%80%A6%20%28Privatbahnhilfe%29.md) | Kantonsratsbeschluss über die Beteiligung des Kantons Schwyz an der finanziellen Wiederaufrichtung der Schweizerischen Südostbahn (Privatbahnhilfe) |  | 1945-01-21 | 1945-01-21 |
+| [781.330.1](781.330.1%20Vereinbarung%20mit%20den%20Kantonen%20Schwyz%2C%20Z%C3%BCrich%20und%20St.%20Gallen%20einerseits%20und%20der%20Schweizerischen%E2%80%A6.md) | Vereinbarung zwischen der Schweizerischen Eidgenossenschaft und den Kantonen Schwyz, Zürich und St. Gallen einerseits und der Schweizerischen Südostbahn anderseits über die finanzielle Wiederaufrichtung dieser Unternehmung auf Grund des Bundesgesetzes vom 6. April 1939 über die Hilfeleistung an private Eisenbahn- und Schiffahrts-Unternehmungen |  | 1945-02-16 | 1945-02-16 |
