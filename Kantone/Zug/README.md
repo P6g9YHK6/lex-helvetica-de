@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/) | Grundlagen, Organisation, Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%2C%20Organisation%2C%20Gemeinden/16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/">16</a> Gerichtsorganisation, Verwaltungsrechtspflege, Anwaltsrecht (1)</details> |
-| [2](2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/) | Zivilrecht, Zivilprozess, Vollstreckung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (4)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/22%20Zivilprozess%2C%20Beurkundung%2C%20Beglaubigung/">22</a> Zivilprozess, Beurkundung, Beglaubigung (2)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (3)</details> |
+| [2](2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/) | Zivilrecht, Zivilprozess, Vollstreckung | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/21%20Zivilrecht/">21</a> Zivilrecht (4)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/22%20Zivilprozess%2C%20Beurkundung%2C%20Beglaubigung/">22</a> Zivilprozess, Beurkundung, Beglaubigung (3)<br>📂 <a href="2%20Zivilrecht%2C%20Zivilprozess%2C%20Vollstreckung/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (5)</details> |
 | [3](3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/) | Strafrecht, Strafprozess, Strafvollzug | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/32%20Strafprozess/">32</a> Strafprozess (1)<br>📂 <a href="3%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/33%20Strafvollzug/">33</a> Strafvollzug (2)</details> |
 | [4](4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/) | Schule, Kultur, Natur- und Heimatschutz, Kirche | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/41%20Schulen/">41</a> Schulen (2)<br>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/42%20Kultur/">42</a> Kultur (5)<br>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/43%20Natur-%20und%20Heimatschutz/">43</a> Natur- und Heimatschutz (1)<br>📂 <a href="4%20Schule%2C%20Kultur%2C%20Natur-%20und%20Heimatschutz%2C%20Kirche/44%20Kirche/">44</a> Kirche (2)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz%2C%20Notorganisation/) | Polizei, Militär, Zivilschutz, Notorganisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz%2C%20Notorganisation/51%20Polizei/">51</a> Polizei (2)<br>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz%2C%20Notorganisation/53%20Zivilschutz/">53</a> Zivilschutz (1)</details> |
