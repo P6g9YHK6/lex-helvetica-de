@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 93](https://img.shields.io/badge/Erlasse-93-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Erlasse
 
@@ -57,6 +57,7 @@
 | [0.748.127.195.45](0.748.127.195.45%20Abkommen%20mit%20der%20Republik%20Malta%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%28mit%20Anhang%29.md) | Abkommen vom 4. Oktober 1977 zwischen der Schweizerischen Eidgenossenschaft und der Republik Malta über den regelmässigen Luftverkehr (mit  Anhang) |  | 1978-12-28 | 1997-05-08 ([AS 1978 2034](https://fedlex.data.admin.ch/eli/oc/1978/2034_2034_2034)) |
 | [0.748.127.195.492](0.748.127.195.492%20Abkommen%20mit%20Marokko%20%C3%BCber%20den%20nicht%20regelm%C3%A4ssigen%20Luftverkehr%20%281962%29.md) | Abkommen vom 5. Juli 1962 zwischen der Schweiz und Marokko über den nicht regelmässigen Luftverkehr |  | 1964-03-19 | 1964-03-19 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.195.58](0.748.127.195.58%20Abkommen%20mit%20der%20Islamischen%20Republik%20Mauretanien%20%C3%BCber%20den%20Luftlinienverkehr%20%281979%29.md) | Abkommen vom 13. März 1979 zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Mauretanien über den Luftlinienverkehr (mit Anhang) |  | 1980-04-10 | 1980-04-10 ([AS 1980 613](https://fedlex.data.admin.ch/eli/oc/1980/613_613_613)) |
+| [0.748.127.195.75](0.748.127.195.75%20Luftverkehrsabkommen%20mit%20der%20Union%20von%20Birma%20%281960%29.md) | Luftverkehrsabkommen vom 31. Oktober 1960 zwischen der Schweiz und der Union von Birma (mit Anhang) |  | 1962-08-20 | 1998-06-05 ([AS 1961 885](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.195.94](0.748.127.195.94%20Zweiseitiges%20Abkommen%20mit%20der%20Bundesrepublik%20Nigeria%20%C3%BCber%20den%20Luftverkehr%20%281980%29.md) | Zweiseitiges Abkommen vom 12. September 1980 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Nigeria über den Luftverkehr (mit Anhang) |  | 1981-11-19 | 1981-11-19 ([AS 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.195.98](0.748.127.195.98%20Abkommen%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20mit%20Norwegen%20%281954%29.md) | Abkommen vom 30. Dezember 1954 über den regelmässigen Luftverkehr zwischen der Schweiz und Norwegen |  | 1957-04-04 | 1997-02-12 ([AS 1957 425](https://fedlex.data.admin.ch/eli/oc/1957/425_425_443)) |
 | [0.748.127.196.16](0.748.127.196.16%20Abkommen%20mit%20dem%20Sultanat%20Oman%20%C3%BCber%20den%20Luftlinienverkehr%20%281986%29.md) | Abkommen vom 27. September 1986 zwischen der Schweizerischen Eidgenossenschaft und dem Sultanat Oman über den Luftlinienverkehr (mit Anhang) |  | 1993-02-04 | 1993-02-04 ([AS 1993 1930](https://fedlex.data.admin.ch/eli/oc/1993/1930_1930_1930)) |
