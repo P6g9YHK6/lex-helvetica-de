@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [721.20](721.20%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Glarus%2C%20Schwyz%2C%20St.%20Gallen%20und%20Z%C3%BCrich%E2%80%A6.md) | Interkantonale Vereinbarung vom 23. November 2000 zwischen den Kantonen Glarus, Schwyz, St. Gallen und Zürich über das Linthwerk |  | 2004-01-01 | 2004-01-01 ([AS 2003 2467](https://fedlex.data.admin.ch/eli/oc/2003/364)) |
+| [721.21](721.21%20Bundesgesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20Linthunternehmung.md) | Bundesgesetz vom 5. Oktober 2001 über die Auflösung der Linthunternehmung |  | 2004-01-01 | 2004-01-01 ([AS 2003 2475](https://fedlex.data.admin.ch/eli/oc/2003/365)) |
