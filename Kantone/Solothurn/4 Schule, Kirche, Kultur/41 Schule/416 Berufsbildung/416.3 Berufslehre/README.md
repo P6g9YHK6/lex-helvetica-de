@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [416.353.210.3](416.353.210.3%20Interkantonale%20Fachklassen%20f%C3%BCr%20Netzelektriker-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Netzelektriker-Lehrlinge in Bern |  | 1979-04-01 | 1979-04-01 |
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
 | [416.353.210.5](416.353.210.5%20Interkantonale%20Fachklassen%20f%C3%BCr%20Fernseh-%20und%20Radioelektriker-%20sowie%20Fernseh%E2%80%A6.md) | Interkantonale Fachklassen für Fernseh- und Radioelektriker- sowie Fernseh- und Radioelektroniker-Lehrlinge |  | 1977-04-01 | 1977-04-01 |
+| [416.353.211.1](416.353.211.1%20Ausbildung%20zum%20Informatik-Fachmann%3B%20Erlass%20eines%20kantonalen%2C%20vorl%C3%A4ufigen%20Ausbildungsreglements.md) | Ausbildung zum Informatik-Fachmann; Erlass eines kantonalen, vorläufigen Ausbildungsreglements |  | 1989-03-15 | 1989-03-15 |
 | [416.353.212.1](416.353.212.1%20Zuweisung%20der%20G%C3%A4rtner-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%E2%80%A6.md) | Zuweisung der Gärtner-Lehrlinge an die Gewerblich-industrielle Berufsschule Solothurn-Balsthal-Gerlafingen, die Gewerblich-industrielle Berufsschule Lyss und an die Ingenieurschule Wädenswil |  | 1987-04-01 | 1987-04-01 |
 | [416.353.212.4](416.353.212.4%20Zuweisung%20der%20Landschaftsbauzeichner%20an%20die%20Ingenieurschule%20W%C3%A4denswil.md) | Zuweisung der Landschaftsbauzeichner an die Ingenieurschule Wädenswil |  | 1988-04-01 | 1988-04-01 |
 | [416.353.215.1](416.353.215.1%20Kantonale%20Fachklassen%20f%C3%BCr%20Koch-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Koch-Lehrlinge in Solothurn |  | 1974-04-01 | 1974-04-01 |
