@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [400.100](400.100%20Reglement%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20diversen%20Beitr%C3%A4gen%20aufgrund%20des%20Gesetzes%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Reglement über die Gewährung von diversen Beiträgen aufgrund des Gesetzes über das öffentliche Unterrichtswesen |  | 1988-01-01 | 1988-01-01 |
 | [400.102](400.102%20Reglement%20%C3%BCber%20Turnen%20und%20Sport%20in%20der%20Schule.md) | Reglement über Turnen und Sport in der Schule |  | 1977-04-27 | 1977-04-27 |
 | [400.104](400.104%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Schuljahres.md) | Reglement über die Organisation des Schuljahres |  | 1973-03-14 | 1973-03-14 |
 | [400.106](400.106%20Reglement%20%C3%BCber%20die%20Anerkennung%20einer%20privaten%20Sekundar-%20oder%20Mittelschule.md) | Reglement über die Anerkennung einer privaten Sekundar- oder Mittelschule |  | 1965-11-01 | 1965-11-01 |
