@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1989-08-01 |
+| [414.114](414.114%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tsschulen%20des%20Kantons%20Solothurn%20%28Gymnasiumsverordnung%3B%20GymV%29.md) | Verordnung über die Maturitätsschulen des Kantons Solothurn | Gymnasiumsverordnung; GymV | 1998-08-01 | 1998-08-01 |
 | [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1998-08-01 |
 | [414.114.2](414.114.2%20Rahmenstundentafel%20f%C3%BCr%20das%20MAR-konforme%20Gymnasium.md) | Rahmenstundentafel für das MAR-konforme Gymnasium |  | 1998-08-01 | 1998-08-01 |
 | [414.115.1](414.115.1%20Gesetz%20%C3%BCber%20die%20Neuregelung%20des%20Bereichs%20Handelsschulen%20an%20den%20Kantonsschulen.md) | Gesetz über die Neuregelung des Bereichs Handelsschulen an den Kantonsschulen |  | 1996-08-01 | 1996-08-01 |
