@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [748.128](748.128%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20des%20Linienverkehrs%20vom%20%C3%BCbrigen%20gewerbsm%C3%A4ssigen%20Luftverkehr.md) | Verordnung vom 11. August 1993 über die Abgrenzung des Linienverkehrs vom übrigen gewerbsmässigen Luftverkehr |  | 1993-09-01 | 1993-09-01 ([AS 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.132.1](748.132.1%20Verordnung%20%C3%BCber%20den%20Flugsicherungsdienst%20%28VFSD%29.md) | Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD) | VFSD | 1996-01-01 | 1999-06-01 ([AS 1999 1722](https://fedlex.data.admin.ch/eli/oc/1999/270)) |
+| [748.132.13](748.132.13%20Verordnung%20%C3%BCber%20den%20zivilen%20Flugwetterdienst.md) | Verordnung vom 26. Mai 1999 über den zivilen Flugwetterdienst |  | 1999-06-01 | 1999-06-01 ([AS 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
 | [748.134.4](748.134.4%20Vereinbarung-14.%20Januar%201998%20zwischen%20der%20Schweizerischen%E2%80%A6%20%28Zusammenarbeits-Vereinbarung%29.md) | Vereinbarung vom 25. November 1997/14. Januar 1998 zwischen der Schweizerischen Eidgenossenschaft, vertreten durch den Schweizerischen Bundesrat, und den Kantonen Basel-Stadt und Basel-Landschaft, jeweils vertreten durch den Regierungsrat, betreffend Zusammenarbeit bei der Wahrung der schweizerischen Interessen auf dem binationalen Flughafen Basel-Mülhausen (Zusammenarbeits-Vereinbarung) |  | 1998-01-14 | 1998-01-14 ([AS 1998 2302](https://fedlex.data.admin.ch/eli/oc/1998/2302_2302_2302)) |
 | [748.222.2](748.222.2%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20JAR-FCL-Lizenzen%20zum%20F%C3%BChren%20von%20Flugzeugen%20und%20Hubschraubern%20%28VJAR-FCL%29.md) | Verordnung des UVEK vom 14. April 1999 über die JAR-FCL-Lizenzen zum Führen von Flugzeugen und Hubschraubern (VJAR-FCL) | VJAR-FCL | 1999-05-01 | 1999-05-01 ([AS 1999 1449](https://fedlex.data.admin.ch/eli/oc/1999/218)) |
