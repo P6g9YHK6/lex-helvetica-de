@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 77](https://img.shields.io/badge/Erlasse-77-A3261F)
 
 ## Erlasse
 
@@ -45,7 +45,6 @@
 | [0.741.619.314](0.741.619.314%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20D%C3%A4nemark%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281981%29.md) | Abkommen vom 27. August 1981 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Dänemark über die internationalen Beförderungen auf der Strasse |  | 1982-03-25 | 1982-03-25 ([AS 1982 921](https://fedlex.data.admin.ch/eli/oc/1982/921_921_921)) |
 | [0.741.619.332](0.741.619.332%20Abkommen%20mit%20Spanien%20%C3%BCber%20die%20internationalen%20Transporte%20auf%20der%20Strasse%20%281963%29.md) | Abkommen vom 23. Januar 1963 zwischen der Schweizerischen Eidgenossenschaft und Spanien über die internationalen Transporte auf der Strasse |  | 1963-08-21 | 1963-08-21 ([AS 1963 763](https://fedlex.data.admin.ch/eli/oc/1963/763_759_787)) |
 | [0.741.619.334](0.741.619.334%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20den%20grenz%C3%BCberschreitenden%20Personen%E2%80%A6%20%281997%29.md) | Abkommen vom 25. Juni 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über den grenzüberschreitenden Personen- und Güterverkehr auf der Strasse |  | 1997-08-27 | 1997-08-27 ([AS 2003 2429](https://fedlex.data.admin.ch/eli/oc/2003/352)) |
-| [0.741.619.334.1](0.741.619.334.1%20Notenaustausch%20mit%20der%20Republik%20Estland%20betreffend%20die%20Vergabe%20von%20Kontingenten%E2%80%A6%20%282001%29.md) | Notenaustausch vom 27. September/23. Oktober 2001 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland betreffend die Vergabe von Kontingenten für Strassenfahrzeuge mit 40 Tonnen Gesamtgewicht |  | 2001-10-23 | 2001-10-23 ([AS 2003 3797](https://fedlex.data.admin.ch/eli/oc/2003/549)) |
 | [0.741.619.345](0.741.619.345%20Abkommen%20mit%20der%20Regierung%20Finnlands%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%20der%20Strasse%20%281980%29.md) | Abkommen vom 16. Januar 1980 zwischen dem Schweizerischen Bundesrat und der Regierung Finnlands über die internationalen Beförderungen auf der Strasse |  | 1981-05-28 | 1991-01-01 ([AS 1991 620](https://fedlex.data.admin.ch/eli/oc/1991/620_620_620)) |
 | [0.741.619.349.6](0.741.619.349.6%20Briefwechsel%20mit%20Frankreich%20betreffend%20die%20Aufhebungen%20der%20Eisenbahn%20Nyon-Crassier-Divonne%E2%80%A6%20%281965%29.md) | Briefwechsel vom 24. Juli 1965 zwischen der Schweiz und Frankreich betreffend die Aufhebungen der Eisenbahn Nyon-Crassier-Divonne und deren Ersatz durch einen Automobildienst |  | 1965-07-24 | 1965-07-24 ([AS 1965 815](https://fedlex.data.admin.ch/eli/oc/1965/815_819_813)) |
 | [0.741.619.349.7](0.741.619.349.7%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Ordnung%20des%20Verkehrs%20auf%20der%20internationalen%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 29. Januar 1937 zwischen der Schweiz und Frankreich über die Ordnung des Verkehrs auf der internationalen Strasse von Grosslützel nach Klösterli (mit Schlussprotokoll) |  | 1938-02-05 | 1938-02-05 ([AS 54 82](https://fedlex.data.admin.ch/eli/oc/54/82_82_86)) |
