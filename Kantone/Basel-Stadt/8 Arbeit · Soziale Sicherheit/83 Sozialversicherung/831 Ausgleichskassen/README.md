@@ -1,0 +1,11 @@
+# 📂 BS 831: Ausgleichskassen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [831.300](831.300%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Sondergeb%C3%BChren%20durch%20die%20Kantonale%20Ausgleichskasse-AHV.md) | Verordnung über die Erhebung von Sondergebühren durch die Kantonale Ausgleichskasse/AHV |  | 1983-01-01 | 1983-01-01 |
