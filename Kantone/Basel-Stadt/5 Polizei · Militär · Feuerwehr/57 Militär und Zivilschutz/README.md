@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [576](576%20Zivilschutz%20%C2%B7%20Katastrophenhilfe/) | Zivilschutz · Katastrophenhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="576%20Zivilschutz%20%C2%B7%20Katastrophenhilfe/576.400%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Instruktionspersonal%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6.md">576.400</a> Beschluss des Regierungsrates betreffend das Instruktionspersonal des Zivilschutzes im Kanton Basel-Stadt</details> |
+| [576](576%20Zivilschutz%20%C2%B7%20Katastrophenhilfe/) | Zivilschutz · Katastrophenhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="576%20Zivilschutz%20%C2%B7%20Katastrophenhilfe/576.100%20Gesetz%20%C3%BCber%20den%20Zivilschutz%20und%20den%20Kulturg%C3%BCterschutz%20%28Zivil-%20und%20Kulturg%C3%BCterschutzgesetz%2C%20ZKG%29.md">576.100</a> Gesetz über den Zivilschutz und den Kulturgüterschutz<br>📄 <a href="576%20Zivilschutz%20%C2%B7%20Katastrophenhilfe/576.400%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Instruktionspersonal%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6.md">576.400</a> Beschluss des Regierungsrates betreffend das Instruktionspersonal des Zivilschutzes im Kanton Basel-Stadt</details> |
