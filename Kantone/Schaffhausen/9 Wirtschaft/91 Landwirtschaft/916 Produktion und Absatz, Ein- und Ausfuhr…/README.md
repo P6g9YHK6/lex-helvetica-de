@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [916.400](916.400%20Gesetz%20betreffend%20die%20Betreibung%20des%20Viehhandels%20%28Viehhandelsgesetz%29.md) | Gesetz betreffend die Betreibung des Viehhandels | Viehhandelsgesetz | 1987-01-01 | 1987-01-01 |
 | [916.410](916.410%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-12-05 | 1967-12-05 |
 | [916.420](916.420%20Dekret%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zur%20neuen%20interkantonalen%E2%80%A6%20%28Viehhandelskonkordat%29.md) | Dekret über den Beitritt des Kantons Schaffhausen zur neuen interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943 |  | 1944-02-14 | 1944-02-14 |
+| [916.421](916.421%20Verordnung%20%C3%BCber%20die%20Viehandelsgeb%C3%BChren.md) | Verordnung über die Viehandelsgebühren |  | 1994-01-01 | 1994-01-01 |
