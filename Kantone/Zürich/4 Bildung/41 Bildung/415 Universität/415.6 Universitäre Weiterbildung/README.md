@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.611](415.611%20Verordnung%20%C3%BCber%20die%20Weiterbildungsstudieng%C3%A4nge%20CAS%2C%20DAS%20und%20MAS%20in%20Applied%20Ethics%E2%80%A6.md) | Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied Ethics an der Philosophischen, der Theologischen und der Medizinischen Fakultät der Universität Zürich |  | 2005-01-01 | 2005-01-01 |
 | [415.612](415.612%20Verordnung%20%C3%BCber%20das%20Weiterbildungsprogramm%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über das Weiterbildungsprogramm und die Organisation des Master of Advanced Studies in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich und dem Departement Mathematik der ETH Zürich |  | 2003-11-01 | 2003-11-01 |
 | [415.613](415.613%20Verordnung%20%C3%BCber%20den%20Weiterbildungsstudiengang%20MAS%20in%20Kognitiver%20Verhaltenstherapie%E2%80%A6.md) | Verordnung über den Weiterbildungsstudiengang MAS in Kognitiver Verhaltenstherapie und Verhaltensmedizin an der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2004-04-01 |
 | [415.614](415.614%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Master of Advanced Studies in psychoanalytic Psychotherapy der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2004-04-01 |
