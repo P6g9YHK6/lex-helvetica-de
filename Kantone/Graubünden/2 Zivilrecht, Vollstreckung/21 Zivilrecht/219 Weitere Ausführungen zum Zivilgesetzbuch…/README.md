@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [219.400](219.400%20Ausf%C3%BChrungsbestimmungen%20zur%20eidgen%C3%B6ssischen%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Ausführungsbestimmungen zur eidgenössischen Verordnung vom 30. Oktober 1917 betreffend die Viehverpfändung |  | 1994-10-01 | 1994-10-01 |
+| [219.600](219.600%20Vollziehungsverordnung%20%C3%BCber%20das%20Handelsregister.md) | Vollziehungsverordnung über das Handelsregister |  | 1995-02-28 | 1995-02-28 |
