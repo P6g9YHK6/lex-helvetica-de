@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -34,3 +34,4 @@
 | [416.951](416.951%20Staatsbeitrag%20an%20die%20Schule%20f%C3%BCr%20Sozialarbeit%20in%20Solothurn.md) | Staatsbeitrag an die Schule für Sozialarbeit in Solothurn |  | 1975-05-07 | 1975-05-07 |
 | [416.961](416.961%20Gesetz%20%C3%BCber%20die%20Beteiligung%20an%20der%20interkantonalen%20Tr%C3%A4gerschaft%20des%20Heilp%C3%A4dagogischen%20Seminars%E2%80%A6.md) | Gesetz über die Beteiligung an der interkantonalen Trägerschaft des Heilpädagogischen Seminars Zürich |  | 1985-09-26 | 1985-09-26 |
 | [416.962](416.962%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Beitritt zur revidierten Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
+| [416.963](416.963%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
