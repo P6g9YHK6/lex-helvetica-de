@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [613.111](613.111%20Weisungen%20%C3%BCber%20die%20F%C3%BChrung%20von%20Kinderg%C3%A4rten.md) | Weisungen über die Führung von Kindergärten |  | 2004-08-01 | 2004-08-01 |
 | [613.131](613.131%20Weisungen%20%C3%BCber%20die%20F%C3%BChrung%20von%20Hilfsschulen.md) | Weisungen über die Führung von Hilfsschulen |  | 1978-04-01 | 1978-04-01 |
 | [613.132](613.132%20Weisungen%20zur%20F%C3%BChrung%20und%20Verwaltung%20der%20kantonalen%20Sonderschulen%20Schwyz%20und%20Freienbach.md) | Weisungen zur Führung und Verwaltung der kantonalen Sonderschulen Schwyz und Freienbach |  | 2002-08-01 | 2002-08-01 |
 | [613.142](613.142%20Weisungen%20zur%20Orientierungsschule.md) | Weisungen zur Orientierungsschule |  | 2003-08-01 | 2003-08-01 |
