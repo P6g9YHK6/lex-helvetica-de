@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Bereiche
 
@@ -24,5 +24,6 @@
 | [126.372.1](126.372.1%20Verordnung%20%C3%BCber%20die%20Anstellungsbedingungen%20f%C3%BCr%20Raumpfleger%20und%20Raumpflegerinnen.md) | Verordnung über die Anstellungsbedingungen für Raumpfleger und Raumpflegerinnen |  | 1998-01-01 | 1998-01-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
 | [126.375.31](126.375.31%20F%C3%BCrsprecherpraktikanten%20auf%20solothurnischen%20Amtsstellen.md) | Fürsprecherpraktikanten auf solothurnischen Amtsstellen |  | 1989-11-21 | 1989-11-21 |
+| [126.381](126.381%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Altersgrenze%20f%C3%BCr%20das%20Staatspersonal%20und%20die%20Lehrkr%C3%A4fte%E2%80%A6.md) | Verordnung über die Festsetzung der Altersgrenze für das Staatspersonal und die Lehrkräfte an den Kantons-, Berufs- und Volksschulen |  | 2002-02-01 | 2002-02-01 |
 | [126.385.4](126.385.4%20Verordnung%20%C3%BCber%20die%20Altersentlastung%20der%20Mittelschullehrer.md) | Verordnung über die Altersentlastung der Mittelschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [126.385.5](126.385.5%20Altersentlastung%20f%C3%BCr%20die%20dem%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Erwachsenenbildung%20unterstehenden%E2%80%A6.md) | Altersentlastung für die dem Gesetz über die Berufsbildung und die Erwachsenenbildung vom 1. Dezember 1985 unterstehenden Lehrkräfte |  | 1987-10-16 | 1987-10-16 |
