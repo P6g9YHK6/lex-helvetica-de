@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.01](916.01%20Allgemeine%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20landwirtschaftlichen%E2%80%A6%20%28Agrareinfuhrverordnung%2C%20AEV%29.md) | Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV) | AEV | 1999-01-01 | 2001-06-01 ([AS 2001 1493](https://fedlex.data.admin.ch/eli/oc/2001/216)) |
+| [916.013](916.013%20Verordnung%20%C3%BCber%20Finanzhilfen%20an%20Verg%C3%BCtungen%20nach%E2%80%A6%20%28Landwirtschaftliche%20Verg%C3%BCtungsverordnung%29.md) | Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung) |  | 1995-01-01 | 2001-07-01 ([AS 2001 1191](https://fedlex.data.admin.ch/eli/oc/2001/174)) |
 | [916.052](916.052%20Landwirtschaftliches%20Hilfsstoffbuch.md) | Landwirtschaftliches Hilfsstoffbuch vom 5. Februar 1955 |  | 1955-02-15 | 2000-02-01 ([AS 2000 513](https://fedlex.data.admin.ch/eli/oc/2000/97)) |
