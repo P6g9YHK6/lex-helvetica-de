@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [443](443%20Filmwesen/) | Filmwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="443%20Filmwesen/443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md">443.1</a> Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)<br>📄 <a href="443%20Filmwesen/443.11%20Filmverordnung%20%28FiV%29.md">443.11</a> Filmverordnung vom 3. Juli 2002 (FiV)</details> |
+| [443](443%20Filmwesen/) | Filmwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="443%20Filmwesen/443.1%20Bundesgesetz%20%C3%BCber%20Filmproduktion%20und%20Filmkultur%20%28Filmgesetz%2C%20FiG%29.md">443.1</a> Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)<br>📄 <a href="443%20Filmwesen/443.11%20Filmverordnung%20%28FiV%29.md">443.11</a> Filmverordnung vom 3. Juli 2002 (FiV)<br>📄 <a href="443%20Filmwesen/443.113.12%20Reglement%20des%20EDI%20zur%20Durchf%C3%BChrung%20der%20erfolgsabh%C3%A4ngigen%20Filmf%C3%B6rderung.md">443.113.12</a> Reglement des EDI vom 13. Dezember 1996 zur Durchführung der erfolgsabhängigen Filmförderung </details> |
 | [446](446%20Ausserschulische%20Jugendarbeit/) | Ausserschulische Jugendarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="446%20Ausserschulische%20Jugendarbeit/446.11%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20ausserschulischen%20Jugendarbeit%20%28Jugendf%C3%B6rderungsverordnung%2C%20JFV%29.md">446.11</a> Verordnung vom 10. Dezember 1990 über die Förderung der ausserschulischen Jugendarbeit (Jugendförderungsverordnung, JFV)</details> |
 
 ## Erlasse
