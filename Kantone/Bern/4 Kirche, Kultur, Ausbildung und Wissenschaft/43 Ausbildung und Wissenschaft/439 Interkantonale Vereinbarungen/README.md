@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,8 @@
 | [439.181.2](439.181.2%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
 | [439.181.3](439.181.3%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20in%20bildender%20Kunst.md) | Reglement für die Anerkennung der Diplome in bildender Kunst |  | 1997-01-01 | 1997-01-01 |
 | [439.181.4](439.181.4%20Reglement%20f%C3%BCr%20die%20Anerkennung%20der%20Diplome%20der%20h%C3%B6heren%20Fachschulen%20f%C3%BCr%20Soziale%20Arbeit.md) | Reglement für die Anerkennung der Diplome der höheren Fachschulen für Soziale Arbeit |  | 1997-07-01 | 1997-07-01 |
+| [439.181.5](439.181.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Diplome%20f%C3%BCr%20h%C3%B6here%20Ausbildung%20in%20Musik.md) | Reglement über die Anerkennung der Diplome für höhere Ausbildung in Musik |  | 1997-09-01 | 1997-09-01 |
 | [439.181.511](439.181.511%20Rahmenstudienplan%20f%C3%BCr%20das%20musikp%C3%A4dagogisch-k%C3%BCnstlerische%20Diplom%20%28Jazz%29.md) | Rahmenstudienplan für das musikpädagogisch-künstlerische Diplom (Jazz) |  | 1997-08-28 | 1997-08-28 |
+| [439.181.512](439.181.512%20Rahmenstudienplan%20f%C3%BCr%20das%20instrumentale%20und%20vokale%20Lehrdiplom%20in%20Klassik%20%28musikp%C3%A4dagogisches%20Diplom%29.md) | Rahmenstudienplan für das instrumentale und vokale Lehrdiplom in Klassik (musikpädagogisches Diplom) |  | 1997-09-01 | 1997-09-01 |
 | [439.19](439.19%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ecole%E2%80%A6%20%28ERP%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung über die Ecole romande de psychomotricité (ERP) |  | 1995-08-01 | 1995-08-01 |
 | [439.13-1](439.13-1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
