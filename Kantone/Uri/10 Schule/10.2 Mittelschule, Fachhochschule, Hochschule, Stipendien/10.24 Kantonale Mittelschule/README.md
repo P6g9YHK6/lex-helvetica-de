@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [10.2401](10.2401%20Verordnung%20%C3%BCber%20die%20Kantonale%20Mittelschule%20Uri%20%28Mittelschulverordnung%29.md) | Verordnung über die Kantonale Mittelschule Uri | Mittelschulverordnung | 2001-01-01 | 2001-01-01 |
 | [10.2403](10.2403%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 1995-08-01 |
+| [10.2418](10.2418%20Reglement%20%C3%BCber%20die%20Beurteilung%20und%20die%20Promotion%20an%20der%20Kantonalen%E2%80%A6%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Beurteilung und die Promotion an der Kantonalen Mittelschule Uri | Promotionsreglement, PromR | 2004-08-01 | 2004-08-01 |
 | [10.2421](10.2421%20DIENST-%20UND%20BESOLDUNGSVERORDNUNG%20f%C3%BCr%20die%20Lehrerschaft%20an%20der%20Kantonalen%20Mittelschule%20Uri.md) | DIENST- UND BESOLDUNGSVERORDNUNG für die Lehrerschaft an der Kantonalen Mittelschule Uri |  | 2001-01-01 | 2001-01-01 |
 | [10.2425](10.2425%20Reglement%20%C3%BCber%20die%20Aufnahme%20in%20die%20Fachmittelschule%20%28FMS-Aufnahmereglement%29.md) | Reglement über die Aufnahme in die Fachmittelschule | FMS-Aufnahmereglement | 2004-01-01 | 2004-01-01 |
