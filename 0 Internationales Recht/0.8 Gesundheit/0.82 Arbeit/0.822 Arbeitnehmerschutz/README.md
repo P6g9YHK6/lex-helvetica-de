@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.822.721.6](0.822.721.6%20%C3%9Cbereinkommen%20Nr.%20116%20%C3%BCber%20die%20teilweise%20Ab%C3%A4nderungen%20der%20von%20der%20Allgemeinen%20Konferenz%E2%80%A6%20%281961%29.md) | Übereinkommen Nr. 116 vom 26. Juni 1961 über die teilweise Abänderungen der von der Allgemeinen Konferenz der Internationalen Arbeitsorganisation auf ihren ersten zweiunddreissig Tagungen angenommenen Übereinkommen zur Vereinheitlichung der Bestimmungen betreffend die Ausarbeitung von Berichten über die Durchführung des Übereinkommens durch den Verwaltungsrat des Internationalen Arbeitsamtes |  | 1962-11-05 | 2002-01-25 ([AS 2002 476](https://fedlex.data.admin.ch/eli/oc/2002/114)) |
 | [0.822.722.0](0.822.722.0%20%C3%9Cbereinkommen%20Nr.%20120%20%C3%BCber%20den%20Gesundheitsschutz%20im%20Handel%20und%20in%20B%C3%BCros%20%28mit%20Empfehlung%29.md) | Übereinkommen Nr. 120 vom 8. Juli 1964 über den Gesundheitsschutz im Handel und in Büros (mit Empfehlung) |  | 1967-02-18 | 2004-10-15 ([AS 2005 1767](https://fedlex.data.admin.ch/eli/oc/2005/287)) |
 | [0.822.723.8](0.822.723.8%20%C3%9Cbereinkommen%20Nr.%20138%20%C3%BCber%20das%20Mindestalter%20f%C3%BCr%20die%20Zulassung%20zur%20Besch%C3%A4ftigung%20%281973%29.md) | Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung |  | 2000-08-17 | 2004-11-23 ([AS 2005 1751](https://fedlex.data.admin.ch/eli/oc/2005/281)) |
+| [0.822.724.1](0.822.724.1%20%C3%9Cbereinkommen%20Nr.%20141%20%C3%BCber%20die%20Verb%C3%A4nde%20l%C3%A4ndlicher%20Arbeitskr%C3%A4fte%20und%20ihre%20Rolle%E2%80%A6%20%281975%29.md) | Übereinkommen Nr. 141 vom 23. Juni 1975 über die Verbände ländlicher Arbeitskräfte und ihre Rolle in der wirtschaftlichen und sozialen Entwicklung |  | 1978-05-23 | 2004-11-30 ([AS 2005 1769](https://fedlex.data.admin.ch/eli/oc/2005/288)) |
 | [0.822.724.4](0.822.724.4%20%C3%9Cbereinkommen%20Nr.%20144%20%C3%BCber%20dreigliedrige%20Beratungen%20zur%20F%C3%B6rderung%20der%20Durchf%C3%BChrung%E2%80%A6%20%281976%29.md) | Übereinkommen Nr. 144 vom 21. Juni 1976 über dreigliedrige Beratungen zur Förderung der Durchführung internationaler Arbeitsnormen |  | 2001-06-28 | 2001-06-28 ([AS 2003 1620](https://fedlex.data.admin.ch/eli/oc/2003/253)) |
 | [0.822.725.22](0.822.725.22%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Arbeit%20des%20im%20internationalen%20Strassenverkehr%20besch%C3%A4ftigten%E2%80%A6%20%28AETR%29.md) | Europäisches Übereinkommen vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) (mit Anhang) | AETR | 2000-10-04 | 2000-10-04 ([AS 2003 1765](https://fedlex.data.admin.ch/eli/oc/2003/268)) |
 | [0.822.725.9](0.822.725.9%20%C3%9Cbereinkommen%20Nr.%20159%20%C3%BCber%20die%20berufliche%20Rehabilitation%20und%20die%20Besch%C3%A4ftigung%20der%20Behinderten%20%281983%29.md) | Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten |  | 1986-06-20 | 2002-04-09 ([AS 2002 2757](https://fedlex.data.admin.ch/eli/oc/2002/404)) |
