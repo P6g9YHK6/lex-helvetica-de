@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [784.10](784.10%20Fernmeldegesetz%20%28FMG%29.md) | Fernmeldegesetz vom 30. April 1997 (FMG) | FMG | 1997-10-20 | 2002-01-01 ([AS 2001 3096](https://fedlex.data.admin.ch/eli/oc/2001/467)) |
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29%20%281997%29.md) | Verordnung vom 6. Oktober 1997 über Fernmeldedienste (FDV) | FDV | 1998-01-01 | - |
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 31. Oktober 2001 über Fernmeldedienste (FDV) | FDV | 2001-11-15 | 2001-11-15 ([AS 2001 2759](https://fedlex.data.admin.ch/eli/oc/2001/421)) |
 | [784.101.112](784.101.112%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Kommunikationskommission%20betreffend%20das%20Fernmeldegesetz.md) | Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz |  | 1998-01-01 | 2001-11-01 ([AS 2001 2432](https://fedlex.data.admin.ch/eli/oc/2001/349)) |
