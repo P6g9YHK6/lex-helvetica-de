@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [211.603](211.603%20Verordnung%20betreffend%20die%20Organisation%20des%20kantonalen%20technischen%20Vermessungsamtes%20des%20Grundbuches.md) | Verordnung betreffend die Organisation des kantonalen technischen Vermessungsamtes des Grundbuches |  | 1912-09-17 | 1912-09-17 |
 | [211.607](211.607%20Beschluss%20betreffend%20den%20Austausch%20von%20Parzellen%20auf%20dem%20Verwaltungswege%2C%20der%20die%20Abrundung%E2%80%A6.md) | Beschluss betreffend den Austausch von Parzellen auf dem Verwaltungswege, der die Abrundung der Grundstücke bezweckt |  | 1923-07-05 | 1923-07-05 |
+| [211.612](211.612%20Beschluss%20betreffend%20das%20einzuschlagende%20Verfahren%20in%20Bezug%20auf%20Bereinigung%20der%20dinglichen%20Rechte%E2%80%A6%20%281929%29.md) | Beschluss betreffend das einzuschlagende Verfahren in Bezug auf Bereinigung der dinglichen Rechte anlässlich der Einführung des Grundbuches |  | 1929-12-27 | 1929-12-27 |
