@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.632.221](0.632.221%20Genfer%20Protokoll%20%281967%29%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%28mit%20Liste%20LIX-Schweiz%29.md) | Genfer Protokoll (1967) zum Allgemeinen Zoll- und Handelsabkommen vom 30. Juni 1967 (mit Liste LIX-Schweiz) |  | 1968-01-01 | 1969-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
 | [0.632.222](0.632.222%20Zusatzabkommen%20zum%20Genfer%20Prot.%20%281967%29%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20betreffend%E2%80%A6%20%281967%29.md) | Zusatzabkommen vom 30. Juni 1967 zum Genfer Prot. (1967) zum Allgemeinen Zoll- und Handelsabkommen betreffend hauptsächlich chemische Erzeugnisse |  | 1969-01-01 | 1969-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
 | [0.632.223](0.632.223%20Abkommen%20%C3%BCber%20die%20Anwendung%20von%20Artikel%20VI%20des%20Allgemeinen%20Zoll-%20und%20Handelsabkommens%20%281967%29.md) | Abkommen vom 30. Juni 1967 über die Anwendung von Artikel VI des Allgemeinen Zoll- und Handelsabkommens |  | 1968-07-01 | 1968-07-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
+| [0.632.231](0.632.231%20Genfer%20Protokoll%20%281979%29%20zum%20Allgemeinen%20Zoll-%20und%20Handelsabkommen%20%28mit%20Liste%20LIX-Schweiz%29.md) | Genfer Protokoll (1979) zum Allgemeinen Zoll- und Handelsabkommen vom 30. Juni 1979 (mit Liste LIX-Schweiz) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
 | [0.632.290.11](0.632.290.11%20Kompensationsabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20gest%C3%BCtzt%20auf%20Ziffer%206%E2%80%A6%20%28GATT%29.md) | Kompensationsabkommen vom 2. Juni 1961 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft gestützt auf Ziffer 6 von Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (GATT) |  | 1961-06-02 | 1962-06-26 ([AS 1962 1685](https://fedlex.data.admin.ch/eli/oc/1962/1685_1743_1769)) |
 | [0.632.290.12](0.632.290.12%20Zollabkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%20%281962%29.md) | Zollabkommen vom 26. Juni 1962 mit der Europäischen Wirtschaftsgemeinschaft |  | 1963-01-01 | 1963-01-01 ([AS 1962 1639](https://fedlex.data.admin.ch/eli/oc/1962/1639_1697_1719)) |
 | [0.632.290.13](0.632.290.13%20Abkommen%20betreffend%20die%20Erzeugnisse%20der%20Uhrenindustrie%20mit%20der%20Europ%C3%A4ischen%E2%80%A6%20%281967%29.md) | Abkommen vom 30. Juni 1967 betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten |  | 1968-01-01 | 1968-01-01 ([AS 1967 1717](https://fedlex.data.admin.ch/eli/oc/1967/1717_1765_1759)) |
