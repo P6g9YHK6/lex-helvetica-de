@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [81](81%20Gesundheit/) | Gesundheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Gesundheit/814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/">814</a> Schutz des ökologischen Gleichgewichts (2)<br>📂 <a href="81%20Gesundheit/817%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde/">817</a> Lebensmittel und Gebrauchsgegenstände (2)<br>📂 <a href="81%20Gesundheit/818%20Krankheitsbek%C3%A4mpfung/">818</a> Krankheitsbekämpfung (1)</details> |
 | [82](82%20Arbeit/) | Arbeit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/821%20Arbeitsvertrag/">821</a> Arbeitsvertrag (1)<br>📂 <a href="82%20Arbeit/824%20Arbeitsleistung%20im%20%C3%B6ffentlichen%20Interesse/">824</a> Arbeitsleistung im öffentlichen Interesse (1)</details> |
-| [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (7)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (8)</details> |
+| [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (7)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (9)</details> |
 | [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/857%20Schwangerschaftsberatung/">857</a> Schwangerschaftsberatung (1)</details> |
