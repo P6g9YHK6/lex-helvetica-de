@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [BeE 1](BeE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20117%20Gemeindegebiet/">BeE 117</a> Gemeindegebiet (3)<br>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20152%20Gemeindeversammlung/">BeE 152</a> Gemeindeversammlung (1)</details> |
+| [BeE 1](BeE%201%20Grundlagen%20%C2%B7%20Organisation/) | Grundlagen · Organisation | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20117%20Gemeindegebiet/">BeE 117</a> Gemeindegebiet (3)<br>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20132%20Wahlen%20und%20Abstimmungen/">BeE 132</a> Wahlen und Abstimmungen (1)<br>📂 <a href="BeE%201%20Grundlagen%20%C2%B7%20Organisation/BeE%20152%20Gemeindeversammlung/">BeE 152</a> Gemeindeversammlung (1)</details> |
 | [BeE 2](BeE%202%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/) | Zivilrecht · Strafrecht · Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%202%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/BeE%20253.150%20Ordnung%20betreffend%20Gartenarbeiten%20mit%20motorisch%20betriebenen%20Ger%C3%A4ten.md">BeE 253.150</a> Ordnung betreffend Gartenarbeiten mit motorisch betriebenen Geräten</details> |
 | [BeE 3](BeE%203%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%203%20Gesundheit/BeE%20328.610%20Reglement%20betreffend%20die%20Zahnpflege%20bei%20Kindern%20%28Zahnpflegereglement%29.md">BeE 328.610</a> Reglement betreffend die Zahnpflege bei Kindern (Zahnpflegereglement).<br>📄 <a href="BeE%203%20Gesundheit/BeE%20365.100%20Beschluss%20der%20Einwohnergemeindeversammlung%20betreffend%20Festsetzung%20der%20Hundesteuer.md">BeE 365.100</a> Beschluss der Einwohnergemeindeversammlung betreffend Festsetzung der Hundesteuer</details> |
 | [BeE 4](BeE%204%20Erziehung%20%C2%B7%20Wissenschafts-%20und%20Kulturpflege/) | Erziehung · Wissenschafts- und Kulturpflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BeE%204%20Erziehung%20%C2%B7%20Wissenschafts-%20und%20Kulturpflege/BeE%20491.100%20Ordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Ausbildungsbeitr%C3%A4gen%20aus%20dem%20Stipendienfonds%20der%20Gemeinde%20Bettingen.md">BeE 491.100</a> Ordnung über die Ausrichtung von Ausbildungsbeiträgen aus dem Stipendienfonds der Gemeinde Bettingen.</details> |
