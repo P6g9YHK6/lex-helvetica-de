@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Erlasse
 
@@ -33,6 +33,7 @@
 | [0.946.292.491](0.946.292.491%20Handelsabkommen%20mit%20der%20Volksrepublik%20China%20%281974%29.md) | Handelsabkommen vom 20. Dezember 1974 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik China |  | 1975-04-30 | 1975-04-30 ([AS 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.721](0.946.292.721%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 18. Oktober 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kongo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([AS 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 26. Juni 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Elfenbeinküste |  | 1962-12-18 | 1962-12-18 ([AS 1963 270](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
+| [0.946.293.141](0.946.293.141%20Zusatzprotokoll%20zum%20Freundschafts-%2C%20Handels-%20und%20Niederlassungsvertrag%20mit%20D%C3%A4nemark%20%281991%29.md) | Zusatzprotokoll vom 28. August 1991 zum Freundschafts-, Handels- und Niederlassungsvertrag zwischen der Schweiz und Dänemark vom 10. Februar 1875 |  | 1991-08-28 | 1991-08-28 ([AS 1991 2224](https://fedlex.data.admin.ch/eli/oc/1991/2224_2224_2224)) |
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.293.212](0.946.293.212%20Zahlungsabkommen%20zwischen%20der%20Schweizerischen%20Regierung%20und%20der%20K%C3%B6niglich%E2%80%A6%20%28mit%20Prot.%20und%20Annex%20I%2C%20II%29.md) | Zahlungsabkommen vom 6. April 1950 zwischen der Schweizerischen Regierung und der Königlich Ägyptischen Regierung (mit Prot. und Annex I, II) |  | 1950-04-01 | 1954-06-02 ([AS 1954 671](https://fedlex.data.admin.ch/eli/oc/1954/671_685_577)) |
 | [0.946.293.212.1](0.946.293.212.1%20Protokoll%20zum%20Zahlungsabkommen%20zwischen%20der%20schweizerischen%20Regierung%20und%20der%20K%C3%B6niglich%E2%80%A6%20%281951%29.md) | Protokoll vom 26. Dezember 1951 zum Zahlungsabkommen vom 6. April 1950 zwischen der schweizerischen Regierung und der Königlich Ägyptischen Regierung |  | 1952-01-01 | 1952-01-01 ([AS 1951 1364](https://fedlex.data.admin.ch/eli/oc/1951/1364_1373_1406)) |
