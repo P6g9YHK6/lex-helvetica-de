@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [841.1](841.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20Jagd%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Einführungsgesetz zur Bundesgesetzgebung über Jagd und Vogelschutz | Jagdgesetz | 1972-04-30 | 1972-04-30 |
 | [841.111](841.111%20Dienstreglement%20f%C3%BCr%20die%20Wildh%C3%BCter.md) | Dienstreglement für die Wildhüter vom 2. November 1964 |  | 1964-11-02 | 1964-11-02 |
+| [841.112](841.112%20Reglement%20%C3%BCber%20den%20Jagdlehrgang%20und%20die%20Jagdpr%C3%BCfung.md) | Reglement über den Jagdlehrgang und die Jagdprüfung |  | 1993-06-21 | 1993-06-21 |
 | [841.113](841.113%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20Jagdwaffen.md) | Reglement über die Kontrolle der Jagdwaffen |  | 1993-04-05 | 1993-04-05 |
 | [841.114](841.114%20Reglement%20%C3%BCber%20die%20Abschusskontrolle%20und%20die%20Abschussstatistik.md) | Reglement über die Abschusskontrolle und die Abschussstatistik |  | 1993-04-05 | 1993-04-05 |
 | [841.115](841.115%20Reglement%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20Schutzvorkehren%20sowie%20die%20Sch%C3%A4tzung%20und%20Verg%C3%BCtung%E2%80%A6%20%28Wildschadenreglement%29.md) | Reglement über die Beiträge an Schutzvorkehren sowie die Schätzung und Vergütung von Wildschäden | Wildschadenreglement | 1993-04-05 | 1993-04-05 |
