@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [213.351.6](213.351.6%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Oberholz%20in%20Wald.md) | Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald |  | 1980-04-23 | 1980-04-23 |
 | [213.351.8](213.351.8%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%20%C3%BCber%20die%20Primarschulverh%C3%A4ltnisse%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die Primarschulverhältnisse von Schönengrund und St.Peterzell |  | 1973-04-03 | 1973-04-03 |
 | [213.352.1](213.352.1%20Vereinbarung%20%C3%BCber%20die%20Primarschulverh%C3%A4ltnisse%20von%20Grub.md) | Vereinbarung über die Primarschulverhältnisse von Grub |  | 1977-03-15 | 1977-03-15 |
+| [213.352.2](213.352.2%20Vereinbarung%20%C3%BCber%20die%20Musikschule%20Appenzeller%20Vorderland.md) | Vereinbarung über die Musikschule Appenzeller Vorderland |  | 1981-11-10 | 1981-11-10 |
