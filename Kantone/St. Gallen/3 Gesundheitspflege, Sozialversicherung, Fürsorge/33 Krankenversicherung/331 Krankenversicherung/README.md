@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331.30](331.30%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20%C3%B6ffentlichen%20Krankenkassen%20durch%20private%20Krankenkassen.md) | Grossratsbeschluss über die Übernahme der öffentlichen Krankenkassen durch private Krankenkassen |  | 1989-01-01 | 1989-01-01 |
+| [331.511.1](331.511.1%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20%C3%A4rztliche%20Leistungen%20f%C3%BCr%20Krankenkassen%20im%20Kanton%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über ärztliche Leistungen für Krankenkassen im Kanton St.Gallen |  | 1991-09-01 | 1991-09-01 |
+| [331.511.2](331.511.2%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20f%C3%BCr%20kassenpflichtige%20zahn%C3%A4rztliche%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen für kassenpflichtige zahnärztliche Behandlungen |  | 1991-09-01 | 1991-09-01 |
 | [331.515](331.515%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20f%C3%BCr%20die%20Behandlung%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen für die Behandlung in der Privatklinik St.Georg von Dr. med. G. Vogelsanger, Goldach |  | 1971-01-01 | 1971-01-01 |
 | [331.521](331.521%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20anerkannten%20Krankenkassen%20an%20die%20Heilst%C3%A4tte%20M%C3%BChlhof.md) | Regierungsratsbeschluss über die Vergütungen der anerkannten Krankenkassen an die Heilstätte Mühlhof |  | 1985-01-01 | 1985-01-01 |
 | [331.524](331.524%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20an%20die%20st.gallische%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen an die st.gallische Rehabilitationsstätte Bad Sonder in Teufen |  | 1990-05-29 | 1990-05-29 |
