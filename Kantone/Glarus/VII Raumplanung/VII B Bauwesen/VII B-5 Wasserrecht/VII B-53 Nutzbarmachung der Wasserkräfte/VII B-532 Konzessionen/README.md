@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [VII B/532/13](VII%20B-532-13%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Niederurner%20Alpentales%20im%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/2](VII%20B-532-2%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20zwischen%20dem%20Bahnhof%20Engi-Vorderdorf%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Sernf zwischen dem Bahnhof Engi-Vorderdorf und der Wassergerechtigkeit der Textil AG, vormals J. Paravicini, in Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/3](VII%20B-532-3%20Uebertragung%20der%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%E2%80%A6.md) | Uebertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden |  | 1929-03-13 | 1929-03-13 |
+| [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/7](VII%20B-532-7%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20der%20Linth%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/9](VII%20B-532-9%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20des%20Sernf%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet des Sernf in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
