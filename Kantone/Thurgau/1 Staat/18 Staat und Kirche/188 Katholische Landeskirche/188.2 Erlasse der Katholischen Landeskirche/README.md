@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Errichtung%20des%20Pfarreibildungshauses%20in%20Fischingen.md) | Verordnung der Katholischen Synode betreffend die Errichtung des Pfarreibildungshauses in Fischingen |  | 1979-06-25 | 1979-06-25 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage%20%28LKG%29%20%281970%29.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage | LKG | 1970-03-07 | 1970-03-14 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
 | [188.27](188.27%20Stipendienreglement%20der%20Katholischen%20Landeskirche.md) | Stipendienreglement der Katholischen Landeskirche |  | 1979-01-01 | 1979-01-01 |
