@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [520.112](520.112%20Verordnung%20%C3%BCber%20die%20Funktionen%2C%20die%20Grade%20und%20den%20Sold%20im%20Zivilschutz%20%28FGSV%29.md) | Verordnung über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) | FGSV | 2004-01-01 | 2004-01-01 ([AS 2003 5161](https://fedlex.data.admin.ch/eli/oc/2003/759)) |
 | [520.12](520.12%20Verordnung%20%C3%BCber%20die%20Warnung%2C%20Alarmierung%20und%20Verbreitung%E2%80%A6%20%28Alarmierungsverordnung%2C%20AV%29.md) | Verordnung vom 5. Dezember 2003 über die Warnung, Alarmierung und Verbreitung von Verhaltensanweisungen an die Bevölkerung (Alarmierungsverordnung, AV) | AV | 2004-01-01 | 2004-01-01 ([AS 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [520.14](520.14%20Verordnung%20%C3%BCber%20Eins%C3%A4tze%20des%20Zivilschutzes%20zu%20Gunsten%20der%20Gemeinschaft%20%28VEZG%29.md) | Verordnung vom 5. Dezember 2003 über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft (VEZG) | VEZG | 2004-01-01 | 2004-01-01 ([AS 2003 5175](https://fedlex.data.admin.ch/eli/oc/2003/761)) |
+| [520.15](520.15%20Verordnung%20%C3%BCber%20die%20%C3%A4rztliche%20Beurteilung%20der%20Schutzdienstpflichtigen%20%28VABS%29.md) | Verordnung über die ärztliche Beurteilung der Schutzdienstpflichtigen (VABS) | VABS | 2004-01-01 | 2004-01-01 ([AS 2003 5179](https://fedlex.data.admin.ch/eli/oc/2003/762)) |
 | [523.51](523.51%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Zivilschutz%20%C3%BCber%20die%20Ausbildung%20des%20Lehrpersonals.md) | Verordnung des Bundesamtes für Zivilschutz über die Ausbildung des Lehrpersonals |  | 2003-01-01 | 2003-01-01 ([AS 2003 213](https://fedlex.data.admin.ch/eli/oc/2003/29)) |
