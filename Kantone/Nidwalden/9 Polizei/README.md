@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Organisation/) | Organisation | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Organisation/911%20Allgemeine%20Bestimmungen/">911</a> Allgemeine Bestimmungen (6)<br>📂 <a href="91%20Organisation/912%20Polizeiliche%20Zusammenarbeit/">912</a> Polizeiliche Zusammenarbeit (3)</details> |
+| [91](91%20Organisation/) | Organisation | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Organisation/911%20Allgemeine%20Bestimmungen/">911</a> Allgemeine Bestimmungen (6)<br>📂 <a href="91%20Organisation/912%20Polizeiliche%20Zusammenarbeit/">912</a> Polizeiliche Zusammenarbeit (4)</details> |
 | [92](92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/) | Schutz der öffentlichen Ordnung und Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/922%20Baden/">922</a> Baden (1)</details> |
 | [93](93%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Gewerbepolizei/931%20Waffen%2C%20Munition%20und%20Sprengstoffe/">931</a> Waffen, Munition und Sprengstoffe (2)<br>📂 <a href="93%20Gewerbepolizei/932%20Lotterien%20und%20Wetten/">932</a> Lotterien und Wetten (1)<br>📂 <a href="93%20Gewerbepolizei/933%20Spielen%20mit%20Spielautomaten/">933</a> Spielen mit Spielautomaten (2)</details> |
