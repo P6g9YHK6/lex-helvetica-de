@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [161](161%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Hitzkirch%20und%20Sempach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Hitzkirch und Sempach mit ihrer Einwohnergemeinde |  | 1982-02-01 | 1982-02-01 |
 | [162](162%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Emmen%2C%20Knutwil%20und%20R%C3%B6merswil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinden Emmen, Knutwil und Römerswil mit ihrer Einwohnergemeinde |  | 1982-11-22 | 1982-11-22 |
 | [163](163%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Mosen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Mosen mit ihrer Einwohnergemeinde |  | 1983-01-31 | 1983-01-31 |
+| [164](164%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ballwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ballwil mit ihrer Einwohnergemeinde |  | 1983-12-06 | 1983-12-06 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
