@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [874.11](874.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Jugendhilfe.md) | Verordnung zum Gesetz über die Jugendhilfe |  | 1989-01-01 | 1989-01-01 |
 | [874.21](874.21%20Verordnung%20%C3%BCber%20die%20kantonale%20Jugendberatungsstelle.md) | Verordnung über die kantonale Jugendberatungsstelle |  | 2002-01-01 | 2002-01-01 |
 | [874.41](874.41%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20Kinder-%20und%20Jugendheime%20sowie%20an%20Behinderteneinrichtungen.md) | Verordnung über Beiträge an Kinder- und Jugendheime sowie an Behinderteneinrichtungen |  | 1989-01-01 | 1989-01-01 |
+| [874.511](874.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kost-%20und%20Schulgeldbeitr%C3%A4ge%20f%C3%BCr%20Kinder-%20und%20Jugendheime%20sowie%E2%80%A6.md) | Ausführungsbestimmungen über die Kost- und Schulgeldbeiträge für Kinder- und Jugendheime sowie Behinderteneinrichtungen |  | 2004-01-01 | 2004-01-01 |
 | [874.611](874.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Anerkennung%20und%20Unterst%C3%BCtzung%20sozialp%C3%A4dagogischer%20Pflegefamilien.md) | Ausführungsbestimmungen über die Anerkennung und Unterstützung sozialpädagogischer Pflegefamilien |  | 1993-01-01 | 1993-01-01 |
