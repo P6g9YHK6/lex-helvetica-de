@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
 | [985](985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962 |  | 1971-03-30 | 1971-03-30 |
+| [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 1976-10-15 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
