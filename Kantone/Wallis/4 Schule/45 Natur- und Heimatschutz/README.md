@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -25,5 +25,6 @@
 | [451.323](451.323%20Entscheid%20betreffend%20den%20Schutz%20des%20Moors%20Les%20Rigoles%20in%20Vionnaz.md) | Entscheid betreffend den Schutz des Moors "Les Rigoles" in Vionnaz |  | 1991-09-11 | 1991-09-11 |
 | [451.324](451.324%20Entscheid%20betreffend%20den%20Schutz%20der%20Moore%20auf%20der%20Moosalpe%20in%20T%C3%B6rbel.md) | Entscheid betreffend den Schutz der Moore auf der Moosalpe in Törbel |  | 1995-02-22 | 1995-02-22 |
 | [451.325](451.325%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20La%20Mara%C3%AEche%20de%20Plex%20in%20Collonges.md) | Entscheid betreffend den Schutz des Hochmoors "La Maraîche de Plex" in Collonges |  | 1995-03-22 | 1995-03-22 |
+| [451.326](451.326%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Sand%20in%20Oberwald.md) | Entscheid betreffend den Schutz des Auengebietes "Sand" in Oberwald |  | 1995-10-18 | 1995-10-18 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
