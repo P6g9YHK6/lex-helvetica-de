@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [941.101](941.101%20M%C3%BCnzverordnung%20%28M%C3%BCnzV%29.md) | Münzverordnung vom 12. April 2000 (MünzV) | MünzV | 2000-05-01 | 2000-05-01 ([AS 2000 1203](https://fedlex.data.admin.ch/eli/oc/2000/194)) |
 | [941.102](941.102%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Gewinns%20aus%20dem%20Verkauf%20numismatischer%E2%80%A6%20%28Pr%C3%A4gegewinnverordnung%29.md) | Verordnung vom 16. März 2001 über die Verwendung des Gewinns aus dem Verkauf numismatischer Produkte der «swissmint» (Prägegewinnverordnung) |  | 2001-04-01 | 2001-04-01 ([AS 2001 1026](https://fedlex.data.admin.ch/eli/oc/2001/149)) |
 | [941.15](941.15%20Bundesbeschluss%20%C3%BCber%20den%20Beitritt%20zu%20den%20Allgemeinen%20Kreditvereinbarungen%20des%20Internationalen%E2%80%A6.md) | Bundesbeschluss vom 14. Dezember 1983 über den Beitritt zu den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 1983-12-14 | 1983-12-14 ([AS 1984 845](https://fedlex.data.admin.ch/eli/oc/1984/845_845_845)) |
+| [941.151.4](941.151.4%20Bundesbeschluss%20%C3%BCber%20die%20Verl%C3%A4ngerung%20der%20Teilnahme%20der%20Schweiz%20an%20den%20Allgemeinen%E2%80%A6.md) | Bundesbeschluss vom 17. Juni 2003 über die Verlängerung der Teilnahme der Schweiz an den Allgemeinen Kreditvereinbarungen des Internationalen Währungsfonds |  | 2003-12-26 | 2003-12-26 ([AS 2004 1037](https://fedlex.data.admin.ch/eli/oc/2004/112)) |
