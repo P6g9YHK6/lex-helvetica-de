@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [413.2](413.2%20Beh%C3%B6rde/) | Behörde | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.2%20Beh%C3%B6rde/413.215.3%20Zus%C3%A4tzliche%20Kompetenzen%20des%20hauptamtlichen%20Inspektors%20f%C3%BCr%20die%20Kleinklassen%20und%20Sonderschulen.md">413.215.3</a> Zusätzliche Kompetenzen des hauptamtlichen Inspektors für die Kleinklassen und Sonderschulen</details> |
+| [413.3](413.3%20Lehrer/) | Lehrer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.3%20Lehrer/413.337%20Vereinbarung%20%C3%BCber%20den%20Kurs%20zur%20Ausbildung%20von%20Lehrkr%C3%A4ften%20f%C3%BCr%20musikalische%20Fr%C3%BCherziehung%E2%80%A6.md">413.337</a> Vereinbarung über den Kurs zur Ausbildung von Lehrkräften für musikalische Früherziehung und musikalische Grundschule</details> |
 | [413.6](413.6%20Unterricht/) | Unterricht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.6%20Unterricht/413.613%20Bewilligung%20zur%20F%C3%BChrung%20progymnasialer%20Klassen%20in%20Balsthal%20und%20Grenchen.md">413.613</a> Bewilligung zur Führung progymnasialer Klassen in Balsthal und Grenchen<br>📄 <a href="413.6%20Unterricht/413.646.11%20Erste-Hilfe-Unterricht%20an%20der%20Volksschule.md">413.646.11</a> Erste-Hilfe-Unterricht an der Volksschule</details> |
 | [413.8](413.8%20Einzelne%20Schulen/) | Einzelne Schulen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="413.8%20Einzelne%20Schulen/413.811%20Vertrag%20zwischen%20dem%20Staat%20Solothurn%20und%20der%20Einwohnergemeinde%20der%20Stadt%20Solothurn%E2%80%A6.md">413.811</a> Vertrag zwischen dem Staat Solothurn und der Einwohnergemeinde der Stadt Solothurn über die Übungsschulen der Lehrerbildungsanstalt<br>📄 <a href="413.8%20Einzelne%20Schulen/413.813.1%20Beschluss%20des%20Kleinen%20Rathes%20der%20Helvetischen%20Republik.md">413.813.1</a> Beschluss des Kleinen Rathes der Helvetischen Republik vom 16. Jenner 1802<br>📄 <a href="413.8%20Einzelne%20Schulen/413.813.2%20Klosterschule%20Nominis%20Jesu%3B%20Bewilligung%20zur%20F%C3%BChrung%20einer%20eigenen%20Schule.md">413.813.2</a> Klosterschule Nominis Jesu; Bewilligung zur Führung einer eigenen Schule<br>📄 <a href="413.8%20Einzelne%20Schulen/413.831%20Bergschule%20Grossbrunnersberg.md">413.831</a> Bergschule Grossbrunnersberg</details> |
 
