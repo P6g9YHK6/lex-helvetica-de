@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [153.151](153.151%20Weisungen%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20in%20der%20Verwaltung.md) | Weisungen über die Bearbeitung von Personendaten in der Verwaltung |  | 1987-11-09 | 1987-11-09 |
 | [153.311](153.311%20Verordnung%20%C3%BCber%20den%20Rechtsdienst%20des%20Regierungsrates.md) | Verordnung über den Rechtsdienst des Regierungsrates |  | 1972-06-01 | 1972-06-01 |
 | [153.510](153.510%20Dekret%20%C3%BCber%20die%20Besoldung%20der%20Mitglieder%20des%20Regierungsrates.md) | Dekret über die Besoldung der Mitglieder des Regierungsrates |  | 1991-01-01 | 1991-01-01 |
+| [153.550](153.550%20Dekret%20%C3%BCber%20die%20Ruhegeh%C3%A4lter%20der%20Mitglieder%20des%20Regierungsrates.md) | Dekret über die Ruhegehälter der Mitglieder des Regierungsrates |  | 2001-04-01 | 2001-04-01 |
