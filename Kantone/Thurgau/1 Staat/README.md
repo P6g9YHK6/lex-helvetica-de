@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
+![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [10](10%20Kantonsverfassung/) | Kantonsverfassung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="10%20Kantonsverfassung/101%20Verfassung%20des%20Kantons%20Thurgau%20%28KV%29.md">101</a> Verfassung des Kantons Thurgau</details> |
 | [11](11%20Kantonsgebiet/) | Kantonsgebiet. Wappen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20Kantonsgebiet/110%20%C3%9Cbereinkunft%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20dem%20Kanton%20Thurgau%20betreffend%E2%80%A6.md">110</a> Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz<br>📄 <a href="11%20Kantonsgebiet/111%20Beschluss%20der%20Regierungs-Kommission%20betreffend%20die%20Bestimmung%20von%20Farbe%2C%20Wappen%20und%20Siegel%E2%80%A6.md">111</a> Beschluss der Regierungs-Kommission betreffend die Bestimmung von Farbe, Wappen und Siegel des Kantons</details> |
 | [13](13%20Gemeinden/) | Gemeinden | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Gemeinden/131.2%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md">131.2</a> Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden<br>📄 <a href="13%20Gemeinden/131.4%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Gemeindearchive.md">131.4</a> Verordnung des Regierungsrates über die Gemeindearchive<br>📄 <a href="13%20Gemeinden/132%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20Grenzgemeinde%20z%C3%BCrcherisch%E2%80%A6.md">132</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen</details> |
 | [14](14%20B%C3%BCrgerrecht/) | Bürgerrecht. Niederlassung. Aufenthalt | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20B%C3%BCrgerrecht/141%20B%C3%BCrgerrecht/">141</a> Bürgerrecht (1)<br>📂 <a href="14%20B%C3%BCrgerrecht/142%20Niederlassung%20und%20Aufenthalt/">142</a> Niederlassung und Aufenthalt. Fremdenpolizei. Grenzverkehr (5)<br>📂 <a href="14%20B%C3%BCrgerrecht/143%20Ausweisschriften/">143</a> Ausweisschriften (1)</details> |
