@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [411](411%20Kindergarten%20und%20Volksschule/) | Kindergarten und Volksschule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="411%20Kindergarten%20und%20Volksschule/411.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">411.910</a> Konkordat über die Schulkoordination</details> |
+| [414](414%20Hochschule%20und%20Universit%C3%A4t/) | Hochschule und Universität | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md">414.911</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung<br>📄 <a href="414%20Hochschule%20und%20Universit%C3%A4t/414.931%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md">414.931</a> Grossratsbeschluss betreffend Beitritt zur Interkantonalen Universitätsvereinbarung</details> |
 | [418](418%20Ausbildungsabschl%C3%BCsse/) | Ausbildungsabschlüsse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="418%20Ausbildungsabschl%C3%BCsse/418.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md">418.910</a> Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen</details> |
 | [446](446%20Kultur/) | Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="446%20Kultur/446.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Herausgabe%20einer%20Reihe%20%E2%80%9EInnerrhoder%20Schriften%E2%80%9C.md">446.001</a> Standeskommissionsbeschluss über die Herausgabe einer Reihe „Innerrhoder Schriften“</details> |
 | [450](450%20Natur-%2C%20Tier-%20und%20Heimatschutz/) | Natur-, Tier- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="450%20Natur-%2C%20Tier-%20und%20Heimatschutz/450.012%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Errichtung%20von%20Pflanzenschutzgebieten.md">450.012</a> Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten</details> |
