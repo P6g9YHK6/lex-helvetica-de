@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [172.0](172.0%20Allgemeine%20Organisation/) | Allgemeine Organisation. Verwaltungsverfahren. Gebühren und Kosten. Weisungen an die Verwaltung. Gesetzgebung | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.0%20Allgemeine%20Organisation/172.01%20Organisation%20der%20Bundesverwaltung/">172.01</a> Organisation der Bundesverwaltung (8)<br>📂 <a href="172.0%20Allgemeine%20Organisation/172.02%20Verwaltungsverfahren/">172.02</a> Verwaltungsverfahren (1)<br>📂 <a href="172.0%20Allgemeine%20Organisation/172.04%20Gem%C3%A4ss%20Bundesgesetzgebung%20erhobene%20Geb%C3%BChren%20und%20Kosten/">172.04</a> Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten (5)<br>📂 <a href="172.0%20Allgemeine%20Organisation/172.05%20Weisungen%20an%20die%20Verwaltung/">172.05</a> Weisungen an die Verwaltung (4)</details> |
-| [172.2](172.2%20Bundesverwaltung/) | Bundesverwaltung | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.2%20Bundesverwaltung/172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/">172.21</a> Bundeskanzlei und eidgenössische Departemente (10)<br>📂 <a href="172.2%20Bundesverwaltung/172.22%20Bundespersonal/">172.22</a> Bundespersonal (15)</details> |
+| [172.2](172.2%20Bundesverwaltung/) | Bundesverwaltung | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="172.2%20Bundesverwaltung/172.21%20Bundeskanzlei%20und%20eidgen%C3%B6ssische%20Departemente/">172.21</a> Bundeskanzlei und eidgenössische Departemente (11)<br>📂 <a href="172.2%20Bundesverwaltung/172.22%20Bundespersonal/">172.22</a> Bundespersonal (15)</details> |
 | [172.3](172.3%20Ausserparlamentarische%20Kommissionen/) | Ausserparlamentarische Kommissionen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="172.3%20Ausserparlamentarische%20Kommissionen/172.31%20Verordnung%20%C3%BCber%20ausserparlamentarische%20Kommissionen%20sowie%20Leitungsorgane%E2%80%A6%20%28Kommissionenverordnung%29.md">172.31</a> Verordnung vom 3. Juni 1996 über ausserparlamentarische Kommissionen sowie Leitungsorgane und Vertretungen des Bundes (Kommissionenverordnung)</details> |
