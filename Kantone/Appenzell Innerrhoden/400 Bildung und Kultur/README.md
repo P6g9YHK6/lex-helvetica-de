@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
@@ -16,7 +16,7 @@
 | [418](418%20Ausbildungsabschl%C3%BCsse/) | Ausbildungsabschlüsse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="418%20Ausbildungsabschl%C3%BCsse/418.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md">418.910</a> Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen</details> |
 | [442](442%20Kulturelle%20Stiftungen/) | Kulturelle Stiftungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="442%20Kulturelle%20Stiftungen/442.001%20Standeskommissionsbeschluss%20betreffend%20die%20Verwaltung%20der%20Stiftung%20Pro%20Innerrhoden%20%28StKB%20Pro%20I.Rh.%29.md">442.001</a> Standeskommissionsbeschluss betreffend die Verwaltung der Stiftung Pro Innerrhoden<br>📄 <a href="442%20Kulturelle%20Stiftungen/442.101%20Standeskommissionsbeschluss%20betreffend%20die%20Verwaltung%20der%20Innerrhoder%20Kunststiftung.md">442.101</a> Standeskommissionsbeschluss betreffend die Verwaltung der Innerrhoder Kunststiftung</details> |
 | [446](446%20Kultur/) | Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="446%20Kultur/446.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Herausgabe%20einer%20Reihe%20%E2%80%9EInnerrhoder%20Schriften%E2%80%9C.md">446.001</a> Standeskommissionsbeschluss über die Herausgabe einer Reihe „Innerrhoder Schriften“<br>📄 <a href="446%20Kultur/446.002%20Standeskommissionsbeschluss%20betreffend%20Fonds%20f%C3%BCr%20kulturelle%20Zwecke.md">446.002</a> Standeskommissionsbeschluss betreffend Fonds für kulturelle Zwecke<br>📄 <a href="446%20Kultur/446.010%20Verordnung%20zum%20Kulturgesetz.md">446.010</a> Verordnung zum Kulturgesetz</details> |
-| [450](450%20Natur-%2C%20Tier-%20und%20Heimatschutz/) | Natur-, Tier- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="450%20Natur-%2C%20Tier-%20und%20Heimatschutz/450.012%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Errichtung%20von%20Pflanzenschutzgebieten.md">450.012</a> Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten</details> |
+| [450](450%20Natur-%2C%20Tier-%20und%20Heimatschutz/) | Natur-, Tier- und Heimatschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="450%20Natur-%2C%20Tier-%20und%20Heimatschutz/450.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Denkmalpflegekommission%20%28StKB%20Denkmalpflege%29.md">450.011</a> Standeskommissionsbeschluss über die Denkmalpflegekommission<br>📄 <a href="450%20Natur-%2C%20Tier-%20und%20Heimatschutz/450.012%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Errichtung%20von%20Pflanzenschutzgebieten.md">450.012</a> Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten</details> |
 | [452](452%20Tierschutz/) | Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="452%20Tierschutz/452.010%20Verordnung%20zum%20Tierschutzgesetz%20%28EV%20TSchG%29.md">452.010</a> Verordnung zum Tierschutzgesetz</details> |
 
 ## Erlasse
