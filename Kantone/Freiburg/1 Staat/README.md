@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,5 @@
 | [12](12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/) | Kantonsbehörden und Verwaltung | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/122%20Staatsrat%20und%20Verwaltung/">122</a> Staatsrat und Verwaltung (4)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/124%20Amtliche%20Ver%C3%B6ffentlichungen/">124</a> Amtliche Veröffentlichungen (1)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/126%20Geb%C3%BChren/">126</a> Gebühren (3)<br>📂 <a href="12%20Kantonsbeh%C3%B6rden%20und%20Verwaltung/129%20Verschiedene%20Bestimmungen/">129</a> Verschiedene Bestimmungen (7)</details> |
 | [13](13%20Rechtspflege/) | Rechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="13%20Rechtspflege/137%20Anw%C3%A4lte/">137</a> Anwälte (1)</details> |
 | [14](14%20Gemeinden/) | Gemeinden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="14%20Gemeinden/140%20Allgemeine%20Bestimmungen/">140</a> Allgemeine Bestimmungen (2)</details> |
+| [16](16%20Haftung%20der%20Gemeinwesen/) | Haftung der Gemeinwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="16%20Haftung%20der%20Gemeinwesen/16.1%20Gesetz%20%C3%BCber%20die%20Haftung%20der%20Gemeinwesen%20und%20ihrer%20Amtstr%C3%A4gerinnen%20und%20Amtstr%C3%A4ger%20%28HGG%29.md">16.1</a> Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträgerinnen und Amtsträger</details> |
 | [19](19%20Beziehungen%20Kirchen/) | Beziehungen Kirchen - Staat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="19%20Beziehungen%20Kirchen/191%20R%C3%B6misch-katholische%20Kirche/">191</a> Römisch-katholische Kirche (1)<br>📂 <a href="19%20Beziehungen%20Kirchen/192%20Evangelisch-reformierte%20Kirche/">192</a> Evangelisch-reformierte Kirche (1)</details> |
