@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [226](226%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%E2%80%A6%20%28Kantonale%20Grundbuchverordnung%29.md) | Verordnung über die Einführung des eidgenössischen Grundbuches im Kanton Luzern | Kantonale Grundbuchverordnung | 2002-01-01 | 2002-01-01 |
 | [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
 | [455](455%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20H%C3%B6heren%20Fachschule%20im%20Sozialbereich%20Zentralschweiz.md) | Reglement über die Diplomierung an der Höheren Fachschule im Sozialbereich Zentralschweiz |  | 2000-06-01 | 2000-06-01 |
