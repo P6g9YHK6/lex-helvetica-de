@@ -1,0 +1,11 @@
+# 📂 SH 831.1: Alters- und Hinterlassenenversicherung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [831.111](831.111%20Vereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20der%20Einwohnergemeinde%20Schaffhausen%20betreffend%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Schaffhausen und der Einwohnergemeinde Schaffhausen betreffend die Delegation der AHV-Zweigstelle an den Kanton |  | 1993-01-01 | 1993-01-01 |
