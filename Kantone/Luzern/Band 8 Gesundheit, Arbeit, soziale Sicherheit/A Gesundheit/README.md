@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I](I%20Gesundheitsdienst/) | Gesundheitsdienst | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Gesundheitsdienst/2%20Medizinalpersonen%2C%20Berufe%20der%20Gesundheitspflege/">2</a> Medizinalpersonen, Berufe der Gesundheitspflege (1)<br>📂 <a href="I%20Gesundheitsdienst/4%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Drogen/">4</a> Heilmittel, Betäubungsmittel, Drogen (2)<br>📂 <a href="I%20Gesundheitsdienst/5%20Krankheitsbek%C3%A4mpfung/">5</a> Krankheitsbekämpfung (2)</details> |
-| [II](II%20Lebensmittelpolizei/) | Lebensmittelpolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Lebensmittelpolizei/844%20Kantonale%20Fleischhygieneverordnung.md">844</a> Kantonale Fleischhygieneverordnung</details> |
+| [II](II%20Lebensmittelpolizei/) | Lebensmittelpolizei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Lebensmittelpolizei/843%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%E2%80%A6%20%28Kantonale%20Lebensmittelverordnung%29.md">843</a> Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände<br>📄 <a href="II%20Lebensmittelpolizei/844%20Kantonale%20Fleischhygieneverordnung.md">844</a> Kantonale Fleischhygieneverordnung</details> |
 | [III](III%20Tierseuchenbek%C3%A4mpfung/) | Tierseuchenbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Tierseuchenbek%C3%A4mpfung/847%20Gesetz%20%C3%BCber%20die%20Tierseuchenkasse.md">847</a> Gesetz über die Tierseuchenkasse</details> |
 | [IV](IV%20Hundekontrolle/) | Hundekontrolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20Hundekontrolle/848%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20%28HuG%29.md">848</a> Gesetz über das Halten von Hunden</details> |
