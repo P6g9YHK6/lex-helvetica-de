@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [161](161%20Gerichtsorganisation/) | Gerichtsorganisation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="161%20Gerichtsorganisation/161.2%20Gesetz%20%C3%BCber%20den%20Ablauf%20von%20Fristen%20im%20Gerichts-%20und%20Verwaltungsverfahren.md">161.2</a> Gesetz über den Ablauf von Fristen im Gerichts- und Verwaltungsverfahren<br>📄 <a href="161%20Gerichtsorganisation/161.7%20Verordnung%20betreffend%20Kosten%20und%20Entsch%C3%A4digungen%20in%20der%20Zivil%E2%80%A6%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md">161.7</a> Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege</details> |
+| [161](161%20Gerichtsorganisation/) | Gerichtsorganisation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="161%20Gerichtsorganisation/161.2%20Gesetz%20%C3%BCber%20den%20Ablauf%20von%20Fristen%20im%20Gerichts-%20und%20Verwaltungsverfahren.md">161.2</a> Gesetz über den Ablauf von Fristen im Gerichts- und Verwaltungsverfahren<br>📄 <a href="161%20Gerichtsorganisation/161.7%20Verordnung%20betreffend%20Kosten%20und%20Entsch%C3%A4digungen%20in%20der%20Zivil%E2%80%A6%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md">161.7</a> Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege<br>📄 <a href="161%20Gerichtsorganisation/161.813%20Kantonsratsbeschluss%20betreffend%20zweites%20Hauptamt%20im%20Verwaltungsgericht%20ab%20der%20Amtsperiode%201997%E2%80%932000.md">161.813</a> Kantonsratsbeschluss betreffend zweites Hauptamt im Verwaltungsgericht ab der Amtsperiode 1997–2000</details> |
