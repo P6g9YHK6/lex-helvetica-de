@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [720.265](720.265%20Gegenseitigkeitserkl%C3%A4rung%20zwischen%20der%20Bundesrepublik%20Deutschland%20und%20dem%20Kanton%20Graub%C3%BCnden%E2%80%A6.md) | Gegenseitigkeitserklärung zwischen der Bundesrepublik Deutschland und dem Kanton Graubünden über die Befreiung von Zuwendungen zu gemeinnützigen und mildtätigen (wohltätigen) Zwecken von den Erbschafts- und Schenkungssteuern |  | 1975-08-01 | 1975-08-01 |
 | [720.270](720.270%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Graub%C3%BCnden%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1976-08-10 | 1976-08-10 |
 | [720.275](720.275%20Gegenrechtsvereinbarung%20zwischen%20dem%20Kanton%20Wallis%20und%20dem%20Kanton%20Graub%C3%BCnden%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Kanton Wallis und dem Kanton Graubünden betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1978-06-14 | 1978-08-21 |
+| [720.280](720.280%20Gegenrechtsvereinbarung%20zwischen%20der%20Regierung%20des%20Kantons%20Jura%20und%20der%20Regierung%20des%20Kantons%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen der Regierung des Kantons Jura und der Regierung des Kantons Graubünden über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen oder wohltätigen Zwecken von den Erbschafts- und Schenkungssteuern |  | 1979-01-01 | 1979-01-01 |
