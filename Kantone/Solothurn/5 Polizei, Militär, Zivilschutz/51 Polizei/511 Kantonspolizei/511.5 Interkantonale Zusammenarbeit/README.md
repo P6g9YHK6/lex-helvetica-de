@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [511.541](511.541%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.541.1](511.541.1%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.551.1](511.551.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20N1%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn über die Autobahnpolizei auf der N1 zwischen Koppigen (Kantonsgrenze) und Oensingen |  | 1966-05-01 | 1966-05-01 |
+| [511.551.11](511.551.11%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20A5%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn über die Autobahnpolizei auf der A5 zwischen Biel und Luterbach |  | 2003-01-01 | 2003-01-01 |
 | [511.551.2](511.551.2%20Vereinbarung%20zwischen%20den%20Kantonen%20Aargau%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20N1.md) | Vereinbarung zwischen den Kantonen Aargau und Solothurn über die Autobahnpolizei auf der N1 |  | 1988-01-01 | 1988-01-01 |
 | [511.552.1](511.552.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Solothurn%20%C3%BCber%20die%20Polizeit%C3%A4tigkeit%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Solothurn über die Polizeitätigkeit auf der Autobahn N2 im Belchentunnel |  | 1986-01-01 | 1986-01-01 |
