@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [810.11](810.11%20Verordnung%20%C3%BCber%20%C3%B6ffentliche%20Badeanstalten%20und%20weitere%20Einrichtungen.md) | Verordnung über öffentliche Badeanstalten und weitere Einrichtungen |  | 1992-01-01 | 1992-01-01 |
+| [810.121](810.121%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinbarung%20%C3%BCber%20die%20Fachstelle%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Fachstelle für Gesundheitsförderung und Prävention für die Kantone Obwalden und Nidwalden |  | 2001-05-31 | 2001-05-31 |
