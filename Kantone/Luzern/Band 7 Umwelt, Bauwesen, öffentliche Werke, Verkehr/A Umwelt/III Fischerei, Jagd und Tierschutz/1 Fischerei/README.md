@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [801](801%20Verordnung%20%C3%BCber%20den%20Gesch%C3%A4ftskreis%20des%20Sanit%C3%A4tsrates%20und%20des%20Kantonsarztes.md) | Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes |  | 1982-01-01 | 1982-01-01 |
 | [809](809%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 1986-01-01 | 1986-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
+| [984](984%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz-%20und%20Schunderzeugnisse.md) | Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse |  | 1989-09-01 | 1989-09-01 |
 | [985](985%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Leihbibliotheken%20und%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Schmutz%E2%80%A6.md) | Vollziehungsverordnung zum Gesetz über die Leihbibliotheken und über die Bekämpfung der Schmutz- und Schunderzeugnisse vom 3. März 1942/ 13. März 1962 |  | 1971-03-30 | 1971-03-30 |
 | [628a](628a%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20allgemeinen%20Anpassung%20der%20Katasterwerte.md) | Verordnung über das Verfahren zur allgemeinen Anpassung der Katasterwerte |  | 1976-10-15 | 1976-10-15 |
 | [628b](628b%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20land-%20und%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der land- und forstwirtschaftlichen Grundstücke |  | 1982-12-18 | 1982-12-18 |
