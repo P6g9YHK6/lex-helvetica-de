@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [931.3](931.3%20Forstpersonal/) | Forstpersonal | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="931.3%20Forstpersonal/931.345%20Stiftung%20interkantonale%20F%C3%B6rsterschule%20Lyss.md">931.345</a> Stiftung interkantonale Försterschule Lyss<br>📄 <a href="931.3%20Forstpersonal/931.345.1%20Beteiligung%20des%20Kantons%20Solothurn%20an%20der%20Errichtung%20und%20am%20Betrieb%20der%20interkantonalen%20F%C3%B6rsterschule%E2%80%A6.md">931.345.1</a> Beteiligung des Kantons Solothurn an der Errichtung und am Betrieb der interkantonalen Försterschule Lyss</details> |
+| [931.7](931.7%20Forstliches%20Bauwesen/) | Forstliches Bauwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="931.7%20Forstliches%20Bauwesen/931.72%20Verordnung%20%C3%BCber%20Waldfeststellung%20und%20Waldabstand.md">931.72</a> Verordnung über Waldfeststellung und Waldabstand</details> |
 
 ## Erlasse
 
