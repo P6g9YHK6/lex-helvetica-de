@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [651.1](651.1%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%E2%80%A6%20%28Kantonales%20Strassenverkehrsgesetz%2C%20kSVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr | Kantonales Strassenverkehrsgesetz, kSVG | 1990-05-01 | 1990-05-01 |
 | [651.111](651.111%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Einführungsverordnung zur Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr |  | 1973-01-29 | 1973-01-29 |
 | [651.113](651.113%20Reglement%20%C3%BCber%20die%20Nachpr%C3%BCfung%20der%20Motorfahrr%C3%A4der.md) | Reglement über die Nachprüfung der Motorfahrräder |  | 1983-04-18 | 1983-04-18 |
 | [651.114](651.114%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20Motorfahrzeugen%20ausserhalb%20der%20%C3%B6ffentlichen%20Strassen%20und%20Wege.md) | Verordnung über die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege |  | 1972-02-07 | 1972-02-07 |
