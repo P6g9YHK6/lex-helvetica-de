@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [VIII A](VIII%20A%20Gesundheit/) | Gesundheit | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A%20Gesundheit/VIII%20A-2%20Heilanstalten/">VIII A/2</a> Heilanstalten (5)<br>📂 <a href="VIII%20A%20Gesundheit/VIII%20A-3%20Gesundheitsberufe/">VIII A/3</a> Gesundheitsberufe – Gesundheitseinrichtungen (1)<br>📂 <a href="VIII%20A%20Gesundheit/VIII%20A-4%20Heil-%20und%20Bet%C3%A4ubungsmittel/">VIII A/4</a> Heil- und Betäubungsmittel (1)<br>📂 <a href="VIII%20A%20Gesundheit/VIII%20A-6%20Krankheitsbek%C3%A4mpfung/">VIII A/6</a> Krankheitsbekämpfung (1)</details> |
 | [VIII B](VIII%20B%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B-2%20Gew%C3%A4sserschutz/">VIII B/2</a> Gewässerschutz (2)</details> |
-| [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">VIII D/1</a> Alters-, Hinterlassenen- und Invalidenversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/">VIII D/6</a> Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Ausgesteuertenhilfe (1)</details> |
-| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (1)</details> |
+| [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-1%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">VIII D/1</a> Alters-, Hinterlassenen- und Invalidenversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-3%20Milit%C3%A4rversicherung/">VIII D/3</a> Militärversicherung (1)<br>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D-6%20Arbeitsvermittlung%20und%20Personalverleih%E2%80%A6/">VIII D/6</a> Arbeitsvermittlung und Personalverleih, Arbeitslosenversicherung und Ausgesteuertenhilfe (1)</details> |
+| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E-2%20%C3%96ffentliche%20Sozialhilfe/">VIII E/2</a> Öffentliche Sozialhilfe (3)</details> |

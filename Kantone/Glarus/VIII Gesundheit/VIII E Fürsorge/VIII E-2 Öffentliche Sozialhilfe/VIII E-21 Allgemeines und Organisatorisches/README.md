@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VIII E/21/5](VIII%20E-21-5%20Beschluss%20betreffend%20Entsch%C3%A4digung%20des%20Vormundes%20eines%20bed%C3%BCrftigen%20M%C3%BCndels.md) | Beschluss betreffend Entschädigung des Vormundes eines bedürftigen Mündels |  | 1955-09-15 | 1955-09-15 |
+| [VIII E/21/8](VIII%20E-21-8%20Beschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%E2%80%A6%20%28Heimvereinbarung%2C%20IVSE%29.md) | Beschluss über den Beitritt zur Interkantonalen Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung) | IVSE | 1987-01-01 | 1987-01-01 |
+| [VIII E/21/9](VIII%20E-21-9%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1987-01-01 | 1987-01-01 |
