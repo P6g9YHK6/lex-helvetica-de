@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [822.22](822.22%20Bundesgesetz%20%C3%BCber%20die%20Erm%C3%A4chtigung%20des%20Bundesrates%20zur%20Annahme%20von%20%C3%84nderungen%20des%20Europ%C3%A4ischen%E2%80%A6.md) | Bundesgesetz vom 8. Oktober 1999 über die Ermächtigung des Bundesrates zur Annahme von Änderungen des Europäischen Übereinkommens vom 1. Juli 1970 über die Arbeit des im internationalen Strassenverkehr beschäftigten Fahrpersonals (AETR) und dessen Anhanges |  | 2001-02-01 | 2001-02-01 ([AS 2001 136](https://fedlex.data.admin.ch/eli/oc/2001/30)) |
 | [822.222](822.222%20Verordnung%20%C3%BCber%20die%20Arbeits-%20und%20Ruhezeit%20der%20berufsm%C3%A4ssigen%20F%C3%BChrer%20von%20leichten%E2%80%A6%20%28ARV%202%29.md) | Verordnung vom 6. Mai 1981 über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2) | ARV 2 | 1981-09-01 | 2000-01-01 ([AS 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
