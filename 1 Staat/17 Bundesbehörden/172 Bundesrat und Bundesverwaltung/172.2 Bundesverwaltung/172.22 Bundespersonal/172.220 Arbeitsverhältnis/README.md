@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,7 @@
 | [172.220.112](172.220.112%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20SBB%20und%20%C3%BCber%20die%20Weitergeltung%E2%80%A6.md) | Verordnung vom 20. Dezember 2000 über die Inkraftsetzung des Bundespersonalgesetzes für die SBB und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die SBB) |  | 2001-01-01 | 2001-01-01 ([AS 2001 917](https://fedlex.data.admin.ch/eli/oc/2001/125)) |
 | [172.220.113](172.220.113%20Personalverordnung%20f%C3%BCr%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Personalverordnung%20ETH-Bereich%29.md) | Personalverordnung für den Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich) |  | 2002-01-01 | 2002-01-01 ([AS 2002 1895](https://fedlex.data.admin.ch/eli/oc/2002/279)) |
 | [172.220.113.11](172.220.113.11%20Verordnung%20%C3%BCber%20das%20wissenschaftliche%20Personal%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%20Z%C3%BCrich.md) | Verordnung vom 4. Dezember 2001 über das wissenschaftliche Personal der Eidgenössischen Technischen Hochschule Zürich |  | 2002-01-01 | 2002-01-01 ([AS 2002 564](https://fedlex.data.admin.ch/eli/oc/2002/125)) |
+| [172.220.113.40](172.220.113.40%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28Professorenverordnung%20ETH%29.md) | Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH) |  | 2004-01-01 | 2004-01-01 ([AS 2004 725](https://fedlex.data.admin.ch/eli/oc/2004/70)) |
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2002-01-01 ([AS 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
