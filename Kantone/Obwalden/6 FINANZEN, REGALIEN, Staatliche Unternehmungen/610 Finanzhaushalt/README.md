@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [610.311](610.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20Kantonsbuchhalters.md) | Ausführungsbestimmungen über den Eid des Kantonsbuchhalters |  | 1987-07-01 | 1987-07-01 |
 | [610.411](610.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20kantonalen%20Finanzkontrolleurs.md) | Ausführungsbestimmungen über den Eid des kantonalen Finanzkontrolleurs |  | 1987-08-01 | 1987-08-01 |
 | [610.511](610.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Beitr%C3%A4ge%20aus%20dem%20kantonalen%20Sport-Toto-Fonds.md) | Ausführungsbestimmungen über Beiträge aus dem kantonalen Sport-Toto-Fonds |  | 2003-01-01 | 2003-01-01 |
+| [610.612](610.612%20Anhang%20zu%20den%20Ausf%C3%BChrungsbestimmungen%20zum%20Musterreglement%20%C3%BCber%20den%20Finanzhaushalt%E2%80%A6.md) | Anhang zu den Ausführungsbestimmungen zum Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004: Musterreglement über den Finanzhaushalt der Einwohnergemeinden |  | 2004-04-06 | 2004-04-06 |
