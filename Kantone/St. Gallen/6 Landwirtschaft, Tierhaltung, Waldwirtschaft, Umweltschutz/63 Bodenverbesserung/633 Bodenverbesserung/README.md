@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [633.32](633.32%20Regierungsratsbeschluss%20betreffend%20Bau-%20und%20Baumschlagsverbot%20im%20Meliorationsgebiet%20Rheintal.md) | Regierungsratsbeschluss betreffend Bau- und Baumschlagsverbot im Meliorationsgebiet Rheintal |  | 1943-03-09 | 1943-03-09 |
 | [633.33](633.33%20Regierungsratsbeschluss%20betreffend%20die%20Torfausbeutung%20im%20Meliorationsgebiet%20der%20Rheinebene.md) | Regierungsratsbeschluss betreffend die Torfausbeutung im Meliorationsgebiet der Rheinebene |  | 1955-12-24 | 1955-12-24 |
 | [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
+| [633.921](633.921%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Sennwald.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Sennwald |  | 1972-01-24 | 1972-01-24 |
