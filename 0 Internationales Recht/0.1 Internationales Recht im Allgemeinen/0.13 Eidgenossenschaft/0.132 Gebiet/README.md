@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [0.132.349.11](0.132.349.11%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Grenzbereinigung%20zwischen%20dem%20Mont%20Dolent%E2%80%A6%20%28mit%20Beilage%29.md) | Übereinkunft vom 10. Juni 1891 zwischen der Schweiz und Frankreich betreffend die Grenzbereinigung zwischen dem Mont Dolent und dem Genfersee (mit Beilage) |  | 1902-11-22 | 1902-11-22 ([AS 19 439](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.349.111](0.132.349.111%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20eine%20Bereinigung%20der%20schweizerisch-franz%C3%B6sischen%E2%80%A6%20%281963%29.md) | Abkommen vom 23. August 1963 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über eine Bereinigung der schweizerisch-französischen Grenze |  | 1967-07-11 | 1967-07-11 ([AS 1964 1245](https://fedlex.data.admin.ch/eli/oc/1964/1245_1253_1285)) |
 | [0.132.349.14](0.132.349.14%20Abkommen%20mit%20Frankreich%20%C3%BCber%20die%20Festlegung%20der%20Grenze%20im%20Genfersee%20%281953%29.md) | Abkommen vom 25. Februar 1953 zwischen der Schweiz und Frankreich über die Festlegung der Grenze im Genfersee |  | 1957-09-10 | 1957-09-10 ([AS 1957 855](https://fedlex.data.admin.ch/eli/oc/1957/855_865_889)) |
+| [0.132.349.16](0.132.349.16%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20Bereinigungen%20der%20Grenze%E2%80%A6%20%28mit%20Beilagen%29.md) | Abkommen vom 18. Januar 2002 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über Bereinigungen der Grenze zwischen dem Kanton Genf und den Departementen Ain und Haute-Savoie (mit Beilagen) |  | 2004-05-01 | 2004-05-01 ([AS 2004 3941](https://fedlex.data.admin.ch/eli/oc/2004/560)) |
 | [0.132.349.17](0.132.349.17%20Abkommen%20mit%20Frankreich%20%C3%BCber%20eine%20Bereinigung%20der%20Grenze%20in%20der%20Hermance%20%281959%29.md) | Abkommen vom 3. Dezember 1959 zwischen der Schweiz und Frankreich über eine Bereinigung der Grenze in der Hermance |  | 1960-12-01 | 1960-12-01 ([AS 1960 1490](https://fedlex.data.admin.ch/eli/oc/1960/1490_1546_1547)) |
 | [0.132.349.18](0.132.349.18%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Bereinigung%E2%80%A6%20%28Departement%20Hochsavoyen%29.md) | Abkommen vom 18. September 1996 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über die Bereinigung der schweizerisch-französischen Grenze infolge des Autobahnzusammenschlusses zwischen Bardonnex (Kanton Genf) und Saint-Julien-en-Genevois (Departement Hochsavoyen) |  | 2000-03-01 | 2000-03-01 ([AS 2000 2384](https://fedlex.data.admin.ch/eli/oc/2000/378)) |
 | [0.132.349.19](0.132.349.19%20Vertrag%20mit%20Frankreich%20betreffend%20eine%20Bereinigung%20der%20Grenze%20zwischen%20dem%20Kanton%20Genf%E2%80%A6%20%281973%29.md) | Vertrag vom 10. Juli 1973 zwischen der Schweiz und Frankreich betreffend eine Bereinigung der Grenze zwischen dem Kanton Genf und dem Departement Hochsavoyen |  | 1975-04-15 | 1975-04-15 ([AS 1975 893](https://fedlex.data.admin.ch/eli/oc/1975/893_893_893)) |
