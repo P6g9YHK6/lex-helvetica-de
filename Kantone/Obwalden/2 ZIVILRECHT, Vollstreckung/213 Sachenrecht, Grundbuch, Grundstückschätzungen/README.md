@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -21,4 +21,5 @@
 | [213.71](213.71%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandverordnung%29.md) | Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandverordnung | 1989-01-01 | 1989-01-01 |
 | [213.711](213.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Sch%C3%A4tzungsreglement.md) | Ausführungsbestimmungen über das Schätzungsreglement |  | 1989-01-01 | 1989-01-01 |
 | [213.81](213.81%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1998-07-01 | 1998-07-01 ([OW OGS 1997, 113 - LB XXIV, 443](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
+| [213.811](213.811%20Ausf%C3%BChrungsbestimmungen%20zur%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%E2%80%A6.md) | Ausführungsbestimmungen zur Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-01-01 | 2005-01-01 ([OW OGS 2005, 005 - ABl 2005, 66](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/751/pdf_file)) |
 | [213.812](213.812%20Regierungsratsbeschluss%20%C3%BCber%20die%20F%C3%B6rderungsorte%20und%20die%20Verteilung%20der%20Bewilligungen%20betreffend%E2%80%A6.md) | Regierungsratsbeschluss über die Förderungsorte und die Verteilung der Bewilligungen betreffend den Erwerb von Grundstücken durch Personen im Ausland für die Jahre 2005/2006 |  | 2005-01-01 | 2005-01-01 |
