@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV G/1/3"
 title: "Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-G.1.3"
-version_date: "2014-09-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Natur- und Heimatschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -32,9 +32,9 @@ verordnet:
 
 <sup>1</sup> Das Departement Bildung und Kultur ist das zuständige Departement in den Bereichen Ortsbildschutz, Denkmalpflege, Ausgrabungen und historische Funde. Es ist zuständige kantonale Behörde im Sinne der Bundesgesetzgebung, soweit in den kantonalen Erlassen zum Natur- und Heimatschutz nichts anderes vorgesehen ist.
 
-## Art. 3 Abteilung Umweltschutz und Energie <a id="art-3"></a>
+## Art. 3 Abteilung Wald und Natur <a id="art-3"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie führt die kantonale Fachstelle für Natur- und Landschaftsschutz. Sie ist zudem in diesen Bereichen die zuständige kantonale Verwaltungsbehörde im Sinne des Gesetzes über den Natur- und Heimatschutz und der Natur- und Heimatschutzverordnung.
+<sup>1</sup> Die Abteilung Wald und Natur führt die kantonale Fachstelle für Natur- und Landschaftsschutz. Sie ist zudem in diesen Bereichen die zuständige kantonale Verwaltungsbehörde im Sinne des Gesetzes über den Natur- und Heimatschutz und der Natur- und Heimatschutzverordnung.
 
 ## Art. 4 Hauptabteilung Kultur <a id="art-4"></a>
 
