@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [739.1](739.1%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung über Rohrleitungsanlagen |  | 1981-09-08 | 1981-09-08 |
+| [739.1](739.1%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung über Rohrleitungsanlagen |  | 1981-09-08 | 1982-01-01 |
