@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [412.350](412.350%20Vereinbarung%20betreffend%20Kindergartenzuteilung%20bei%20Wohnortwechsel%20zwischen%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung betreffend Kindergartenzuteilung bei Wohnortwechsel zwischen dem Kanton Basel-Stadt und der Gemeinde Bettingen |  | 1999-08-09 | 1999-08-09 |
 | [412.400](412.400%20Vereinbarung%20zur%20%C3%9Cbernahme%20der%20Kinderg%C3%A4rten%20durch%20die%20Gemeinde%20Riehen.md) | Vereinbarung zur Übernahme der Kindergärten durch die Gemeinde Riehen |  | 2000-08-22 | 2000-08-22 |
 | [412.450](412.450%20Vereinbarung%20betreffend%20Kindergartenzuteilung%20bei%20Wohnortwechsel%20zwischen%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung betreffend Kindergartenzuteilung bei Wohnortwechsel zwischen dem Kanton Basel-Stadt und der Gemeinde Riehen |  | 1999-08-09 | 1999-08-09 |
+| [412.500](412.500%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Klassenwiederholung%20an%20der%20Primarschule.md) | Verordnung über die Lernbeurteilung und die Klassenwiederholung an der Primarschule |  | 2004-08-09 | 2004-08-09 |
 | [412.700](412.700%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-Landschaft%20%C3%BCber%20das%20TSM%20Schulzentrum%20f%C3%BCr%20Kinder%E2%80%A6.md) | Vertrag zwischen den Kantonen Basel-Stadt und Basel-Landschaft über das TSM Schulzentrum für Kinder und Jugendliche mit Behinderungen in Münchenstein |  | 2003-01-01 | 2003-01-01 |
