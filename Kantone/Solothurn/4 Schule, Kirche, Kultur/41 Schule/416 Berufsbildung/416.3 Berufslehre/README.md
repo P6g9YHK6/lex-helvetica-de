@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [416.353.201.6](416.353.201.6%20Zuweisung%20der%20Bauisoleur-Lehrlinge%20an%20die%20Gewerbeschule%20der%20Stadt%20St.%20Gallen.md) | Zuweisung der Bauisoleur-Lehrlinge an die Gewerbeschule der Stadt St. Gallen |  | 1985-04-01 | 1985-04-01 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
 | [416.353.201.72](416.353.201.72%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungsmonteur-Lehrlinge%20in%20Bern.md) | Interkantonale Fachklassen für Heizungsmonteur-Lehrlinge in Bern |  | 1980-04-21 | 1980-04-21 |
+| [416.353.201.8](416.353.201.8%20Zuweisung%20der%20Tiefbauzeichner%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Tiefbauzeichner an die Gewerblich-industrielle Berufsschule Olten |  | 1989-08-16 | 1989-08-16 |
 | [416.353.204.3](416.353.204.3%20Zuweisung%20der%20Technischen%20Modellbauer%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Technischen Modellbauer an die Gewerblich-industrielle Berufsschule Olten |  | 1988-10-01 | 1988-10-01 |
 | [416.353.205.1](416.353.205.1%20Zuweisung%20der%20Bahnbetriebsdisponent-%20Lehrlinge%20an%20die%20Kaufm%C3%A4nnische%20Berufsschule%20Olten.md) | Zuweisung der Bahnbetriebsdisponent- Lehrlinge an die Kaufmännische Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.205.2](416.353.205.2%20Zuweisung%20der%20Bahnbetriebssekret%C3%A4r-%20Lehrlinge%20an%20die%20Handelsschule%20des%20Kaufm%C3%A4nnischen%20Vereins%20Basel.md) | Zuweisung der Bahnbetriebssekretär- Lehrlinge an die Handelsschule des Kaufmännischen Vereins Basel |  | 1987-04-01 | 1987-04-01 |
