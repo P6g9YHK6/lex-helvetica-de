@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
 | [415.17](415.17%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28Beitritt%29.md) | Interkantonale Universitätsvereinbarung (Beitritt) | Interkantonale Universitätsvereinbarung, IUV | 1998-04-01 | 1998-04-01 |
+| [415.171](415.171%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Beschluss des Regierungsrates über den Beitritt zum Konkordat über universitäre Koordination |  | 2000-07-26 | 2000-07-26 |
 | [415.19](415.19%20Gesetz%20%C3%BCber%20die%20Teilverlegung%20der%20Universit%C3%A4t.md) | Gesetz über die Teilverlegung der Universität |  | 1971-03-14 | 1971-03-14 |
