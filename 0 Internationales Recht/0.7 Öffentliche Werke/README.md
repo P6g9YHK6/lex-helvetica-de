@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.74](0.74%20Verkehr/) | Verkehr | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.74%20Verkehr/0.742%20Eisenbahnen/">0.742</a> Eisenbahnen (4)<br>📂 <a href="0.74%20Verkehr/0.747%20Schifffahrt/">0.747</a> Schifffahrt (1)</details> |
+| [0.74](0.74%20Verkehr/) | Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.74%20Verkehr/0.742%20Eisenbahnen/">0.742</a> Eisenbahnen (5)<br>📂 <a href="0.74%20Verkehr/0.747%20Schifffahrt/">0.747</a> Schifffahrt (1)</details> |
