@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -43,3 +43,4 @@
 | [439.25-1](439.25-1%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2001-01-01 | 2001-01-01 |
 | [439.26-1](439.26-1%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Universit%C3%A4tskantonen%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Vereinbarung zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [439.28-1](439.28-1%20Interkantonales%20Konkordat%20zur%20Schaffung%20einer%20gemeinsamen%E2%80%A6%20%28Haute%20Ecole%20P%C3%A9dagogique%2C%20HEP-BEJUNE%29.md) | Interkantonales Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg | Haute Ecole Pédagogique, HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
+| [439.31-1](439.31-1%20Zusammenarbeitsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20mit%20dem%20Ziel%2C%20jungen%20Artistinnen%E2%80%A6.md) | Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
