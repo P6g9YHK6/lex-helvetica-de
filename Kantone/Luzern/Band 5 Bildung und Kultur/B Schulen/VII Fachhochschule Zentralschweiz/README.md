@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [522](522%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Wirtschaft Luzern |  | 2001-10-01 | 2001-10-01 |
 | [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%28ZFHVo%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz | ZFHVo | 2001-01-01 | 2001-01-01 ([LU 2000-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1726/pdf_file)) |
 | [520b](520b%20Statut%20der%20Fachhochschule%20Zentralschweiz%20%28FHZ-Statut%29.md) | Statut der Fachhochschule Zentralschweiz | FHZ-Statut | 2001-01-01 | 2001-01-01 ([LU 2001-19](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1580/pdf_file)) |
+| [520c](520c%20Verordnung%20%C3%BCber%20die%20Beir%C3%A4te%20der%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%E2%80%A6%20%28PVo-HSLU%29.md) | Verordnung über die Beiräte der Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz | PVo-HSLU | 2002-05-01 | 2002-05-01 ([LU 2002-28](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1475/pdf_file)) |
