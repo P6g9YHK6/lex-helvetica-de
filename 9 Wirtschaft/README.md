@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/916%20Landwirtschaftliche%20Produktion/">916</a> Landwirtschaftliche Produktion (1)<br>📂 <a href="91%20Landwirtschaft/919%20Vollzug%20des%20Landwirtschaftsgesetzes/">919</a> Vollzug des Landwirtschaftsgesetzes (1)</details> |
 | [92](92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (1)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (1)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/941%20Geld/">941</a> Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe (2)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Aussenhandel/">946</a> Aussenhandel (1)</details> |
 | [97](97%20Internationale%20wirtschaftliche%20und%20technische%20Zusammenarbeit/) | Internationale wirtschaftliche und technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="97%20Internationale%20wirtschaftliche%20und%20technische%20Zusammenarbeit/971.119%20Bundesbeschluss%20betreffend%20den%20Beitritt%20der%20Schweiz%20zum%20Internationalen%20konsultativen%E2%80%A6.md">971.119</a> Bundesbeschluss vom 26. April 1951 betreffend den Beitritt der Schweiz zum Internationalen konsultativen Baumwollkomitee</details> |
