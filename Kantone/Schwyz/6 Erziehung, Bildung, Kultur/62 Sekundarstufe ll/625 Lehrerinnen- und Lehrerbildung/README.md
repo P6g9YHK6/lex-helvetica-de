@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [625.311](625.311%20Lektionentafel%20f%C3%BCr%20Lehrerseminare%20im%20Kanton%20Schwyz.md) | Lektionentafel für Lehrerseminare im Kanton Schwyz |  | 1990-08-01 | 1990-08-01 |
 | [625.312](625.312%20Weisungen%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Primarlehrerseminare%20im%20Kanton%20Schwyz.md) | Weisungen für die Aufnahme in die Primarlehrerseminare im Kanton Schwyz |  | 1990-01-01 | 1990-01-01 |
 | [625.313](625.313%20Weisungen%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20an%20den%20Primarlehrerseminaren%20im%20Kanton%20Schwyz.md) | Weisungen über die Notengebung und die Promotion an den Primarlehrerseminaren im Kanton Schwyz |  | 1990-08-01 | 1990-08-01 |
+| [625.412](625.412%20Reglement%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20am%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminar%E2%80%A6.md) | Reglement über die Notengebung und die Promotion am Arbeits- und Hauswirtschaftslehrerinnenseminar im Kanton Schwyz |  | 1992-08-01 | 1992-08-01 |
 | [625.413](625.413%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20f%C3%BCr%20Arbeits-%20und%20Hauswirtschaftslehrerinnen.md) | Reglement über die Diplomprüfungen für Arbeits- und Hauswirtschaftslehrerinnen |  | 1990-07-04 | 1990-07-04 |
