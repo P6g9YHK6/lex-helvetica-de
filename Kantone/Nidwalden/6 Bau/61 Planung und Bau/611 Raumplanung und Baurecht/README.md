@@ -1,0 +1,11 @@
+# 📂 NW 611: Raumplanung und Baurecht
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [611.12_Anhang](611.12_Anhang%20Verordnung%20%C3%BCber%20die%20Aussen%E2%80%A6%20%28Anhang%20-%20Geb%C3%BChrentarif%20f%C3%BCr%20Gemeinden%2C%20Reklameverordnung%2C%20ReklV%29.md) | Verordnung über die Aussen- und Strassenreklame (Anhang: Gebührentarif für Gemeinden) | Reklameverordnung, ReklV | 1989-07-27 | 1989-07-27 |
