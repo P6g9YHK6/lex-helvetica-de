@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [916.410](916.410%20Interkantonale%20%C3%9Cbereinkunft%20%C3%BCber%20den%20Viehhandel%20%28Viehhandelskonkordat%29.md) | Interkantonale Übereinkunft über den Viehhandel | Viehhandelskonkordat | 1967-12-05 | 1967-12-05 |
 | [916.420](916.420%20Dekret%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zur%20neuen%20interkantonalen%E2%80%A6%20%28Viehhandelskonkordat%29.md) | Dekret über den Beitritt des Kantons Schaffhausen zur neuen interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943 |  | 1944-02-14 | 1944-02-14 |
 | [916.421](916.421%20Verordnung%20%C3%BCber%20die%20Viehandelsgeb%C3%BChren.md) | Verordnung über die Viehandelsgebühren |  | 1994-01-01 | 1994-01-01 |
+| [916.441](916.441%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Beauftragten%20der%20Tierseuchenbek%C3%A4mpfung%20und%20des%20Tierschutzes.md) | Verordnung über die Entschädigung der Beauftragten der Tierseuchenbekämpfung und des Tierschutzes |  | 2001-02-01 | 2001-02-01 |
