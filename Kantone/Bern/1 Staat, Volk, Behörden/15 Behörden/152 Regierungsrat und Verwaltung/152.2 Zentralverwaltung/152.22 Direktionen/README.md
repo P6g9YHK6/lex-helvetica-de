@@ -2,10 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [152.221.111](152.221.111%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20VOL%3B%20OrV%20VOL%29.md) | Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion | Organisationsverordnung VOL; OrV VOL | 2005-01-01 | 2005-01-01 |
 | [152.221.121.1](152.221.121.1%20Verordnung%20%C3%BCber%20die%20Fachkommissionen%20%28Fachkommissionenverordnung%2C%20FKV%29.md) | Verordnung über die Fachkommissionen | Fachkommissionenverordnung, FKV | 2002-01-01 | 2002-01-01 |
+| [152.221.141](152.221.141%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Polizei%E2%80%A6%20%28Organisationsverordnung%20POM%3B%20OrV%20POM%29.md) | Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion | Organisationsverordnung POM; OrV POM | 2005-01-01 | 2005-01-01 |
+| [152.221.181.1](152.221.181.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Erziehungsdirektion%20%28DelDV%20ERZ%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Erziehungsdirektion | DelDV ERZ | 2005-01-01 | 2005-01-01 |
