@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [181.42](181.42%20Verordnung%20%C3%BCber%20die%20Neuwahlen%20von%20Pfarrern.md) | Verordnung über die Neuwahlen von Pfarrern |  | 1976-12-01 | 1976-12-01 |
 | [181.421](181.421%20Verordnung%20%C3%BCber%20Errichtung%2C%20Dauer%20und%20Aufhebung%20von%20zeitlich%20befristeten%20Pfarrstellen%20%28gest%C3%BCtzt%20auf%E2%80%A6.md) | Verordnung über Errichtung, Dauer und Aufhebung von zeitlich befristeten Pfarrstellen (gestützt auf § 19 des Gesetzes über die evangelisch-reformierte Landeskirche vom 7. Juli 1963 in der Fassung vom 8. Juni 1980) |  | 1987-06-01 | 1987-06-01 |
 | [181.422](181.422%20Reglement%20%C3%BCber%20die%20Hilfsprediger%20der%20Evangelisch-reformierten%20Landeskirche%20des%20Kantons%20Z%C3%BCrich.md) | Reglement über die Hilfsprediger der Evangelisch-reformierten Landeskirche des Kantons Zürich |  | 1961-02-01 | 1961-02-01 |
+| [181.43](181.43%20Verordnung%20betreffend%20die%20Visitation%20in%20den%20Kirchgemeinden%20%28Visitationsverordnung%29.md) | Verordnung betreffend die Visitation in den Kirchgemeinden | Visitationsverordnung | 1993-08-01 | 1993-08-01 |
 | [181.44](181.44%20Verordnung%20%C3%BCber%20die%20F%C3%BChrung%20des%20Pfarrarchivs%20und%20der%20kirchlichen%E2%80%A6%20%28Archiv-%20und%20Registerverordnung%2C%20ARVO%29.md) | Verordnung über die Führung des Pfarrarchivs und der kirchlichen Register | Archiv- und Registerverordnung, ARVO | 1973-10-01 | 1973-10-01 |
 | [181.45](181.45%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Pfarrer.md) | Verordnung über die Besoldungen der Pfarrer |  | 1993-01-01 | 1993-01-01 |
