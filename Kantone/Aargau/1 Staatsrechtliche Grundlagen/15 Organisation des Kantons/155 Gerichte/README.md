@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [155.320](155.320%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Bezirksgerichts%20Baden.md) | Dekret über die Organisation des Bezirksgerichts Baden |  | 1998-03-01 | 1998-03-01 |
 | [155.510](155.510%20Dekret%20%C3%BCber%20die%20Besoldung%20der%20Mitglieder%20des%20Obergerichts.md) | Dekret über die Besoldung der Mitglieder des Obergerichts |  | 1991-01-01 | 1991-01-01 |
 | [155.550](155.550%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Richter.md) | Dekret über die Entschädigung der nebenamtlichen Richter |  | 1990-01-01 | 1990-01-01 |
