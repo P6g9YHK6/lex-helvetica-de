@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [450](450%20Natur-%2C%20Tier-%20und%20Heimatschutz/) | Natur-, Tier- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="450%20Natur-%2C%20Tier-%20und%20Heimatschutz/450.012%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Errichtung%20von%20Pflanzenschutzgebieten.md">450.012</a> Standeskommissionsbeschluss über die Errichtung von Pflanzenschutzgebieten</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [479](479%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Filmwesen%20%28Filmgesetz%29.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz vom 28. September 1962 über das Filmwesen (Filmgesetz) |  | 1963-05-30 | 1963-05-30 |
