@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -16,3 +16,4 @@
 |---|---|---|---|---|
 | [740b](740b%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20Dienstb%C3%BCchleins%20f%C3%BCr%20die%20Feuerwehren%20des%20Kantons%20Luzern.md) | Beschluss über die Einführung eines Dienstbüchleins für die Feuerwehren des Kantons Luzern |  | 1946-05-26 | 1946-05-26 |
 | [744a](744a%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%20von%20Dampfkesseln%20und%20Dampfgef%C3%A4ssen.md) | Verordnung betreffend Aufstellung und Betrieb von Dampfkesseln und Dampfgefässen |  | 1925-09-23 | 1925-09-23 |
+| [744b](744b%20Beschluss%20%C3%BCber%20den%20Vollzug%20der%20bundesr%C3%A4tlichen%20Verordnung%20betreffend%20Aufstellung%20und%20Betrieb%E2%80%A6.md) | Beschluss über den Vollzug der bundesrätlichen Verordnung betreffend Aufstellung und Betrieb von Druckbehältern vom 19. März 1938 |  | 1947-01-27 | 1947-01-27 |
