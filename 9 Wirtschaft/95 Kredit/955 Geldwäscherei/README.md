@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [955.0](955.0%20Bundesgesetz%20zur%20Bek%C3%A4mpfung%20der%20Geldw%C3%A4scherei%20im%20Finanzsektor%20%28Geldw%C3%A4schereigesetz%2C%20GwG%29.md) | Bundesgesetz zur Bekämpfung der Geldwäscherei im Finanzsektor (Geldwäschereigesetz, GwG) | GwG | 1998-04-01 | 2000-04-01 ([AS 2000 677](https://fedlex.data.admin.ch/eli/oc/2000/118)) |
+| [955.18](955.18%20Verordnung%20%C3%BCber%20das%20Register%20der%20Kontrollstelle%20f%C3%BCr%20die%20Bek%C3%A4mpfung%20der%20Geldw%C3%A4scherei%20%28RegV-GwG%29.md) | Verordnung vom 20. August 1998 über das Register der Kontrollstelle für die Bekämpfung der Geldwäscherei (RegV-GwG) | RegV-GwG | 1998-10-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
+| [955.23](955.23%20Verordnung%20%C3%BCber%20die%20Meldestelle%20f%C3%BCr%20Geldw%C3%A4scherei%20%28MGwV%29.md) | Verordnung vom 16. März 1998 über die Meldestelle für Geldwäscherei (MGwV) | MGwV | 1998-04-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |

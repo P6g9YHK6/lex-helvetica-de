@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [431.01](431.01%20Bundesstatistikgesetz%20%28BStatG%29.md) | Bundesstatistikgesetz vom 9. Oktober 1992 (BStatG) | BStatG | 1993-08-01 | 2000-04-01 ([AS 2000 948](https://fedlex.data.admin.ch/eli/oc/2000/146)) |
+| [431.011](431.011%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Bundesstatistik.md) | Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik |  | 1993-08-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
+| [431.012.1](431.012.1%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20statistischen%20Erhebungen%20des%20Bundes%20%28Statistikerhebungsverordnung%29.md) | Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung) |  | 1993-08-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
 | [431.09](431.09%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20statistische%20Dienstleistungen%20von%20Verwaltungseinheiten%20des%20Bundes.md) | Verordnung vom 30. Juni 1993 über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes |  | 1993-08-01 | 2000-02-01 ([AS 2000 667](https://fedlex.data.admin.ch/eli/oc/2000/114)) |
