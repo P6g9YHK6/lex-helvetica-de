@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [0.974.238.11](0.974.238.11%20Abk/) | Abk. mit Guinea über die technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.974.238.11%20Abk/0.974.238.111%20Protokoll%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Guinea%20%281964%29.md">0.974.238.111</a> Protokoll vom 31. Oktober 1964 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Guinea</details> |
 | [0.974.268.1](0.974.268.1%20Abk/) | Abk. mit Senegal über die technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.974.268.1%20Abk/0.974.268.11%20Protokoll%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Senegal%20%281962%29.md">0.974.268.11</a> Protokoll vom 16. August 1962 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Senegal</details> |
+| [0.974.273.6](0.974.273.6%20Abk/) | Abk. mit Tschad über die technische Zusammenarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.974.273.6%20Abk/0.974.273.61%20Protokoll%20betreffend%20die%20Anwendung%20des%20Abkommens%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%E2%80%A6%20%281977%29.md">0.974.273.61</a> Protokoll vom 25. Juli 1977 betreffend die Anwendung des Abkommens vom 21. Februar 1967 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Tschad hinsichtlich der technischen Zusammenarbeit</details> |
 
 ## Erlasse
 
