@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [416.1](416.1%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendiengesetz%2C%20Stipendiengesetz%2C%20StipG%29.md) | Gesetz über Ausbildungsbeiträge (Stipendiengesetz) | Stipendiengesetz, StipG | 2004-08-01 | 2004-08-01 |
+| [416.21](416.21%20Verordnung%20des%20Regierungsrates%20betreffend%20die%20%C3%9Cbernahme%20von%20Schulgeldern%20%28Schulgeldverordnung%29.md) | Verordnung des Regierungsrates betreffend die Übernahme von Schulgeldern | Schulgeldverordnung | 2004-08-01 | 2004-08-01 |
