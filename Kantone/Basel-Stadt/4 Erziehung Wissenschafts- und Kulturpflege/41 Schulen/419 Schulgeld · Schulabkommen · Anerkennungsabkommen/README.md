@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [419.100](419.100%20Schulgeldverordnun.md) | Schulgeldverordnun |  | 2000-07-01 | 2000-07-01 |
+| [419.550](419.550%20Regierungsratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%20%C3%BCber%20die%20Finanzierung%E2%80%A6.md) | Regierungsratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe |  | 2001-01-01 | 2001-01-01 |
 | [419.700](419.700%20Grossratsbeschluss%20betreffend%20Genehmigung%20des%20Regionalen%20Schulabkommens%202000%E2%80%A6%20%28RSA%202009%29.md) | Grossratsbeschluss betreffend Genehmigung des Regionalen Schulabkommens 2000 zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich über die gegenseitige Aufnahme von Auszubildenden | RSA 2009 | 2000-08-01 | 2000-08-01 |
 | [419.900](419.900%20Beschluss%20des%20Regierungsrates%20des%20Kantons%20Basel-Stadt%20betreffend%20Beitritt%20zur%20interkantonalen%E2%80%A6.md) | Beschluss des Regierungsrates des Kantons Basel-Stadt betreffend Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
 | [419.901](419.901%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Ausbildungsabschl%C3%BCsse%20im%20Gesundheitswesen%E2%80%A6.md) | Verordnung der SDK über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland (AVO Inland | 1999-07-01 | 1999-07-01 |
