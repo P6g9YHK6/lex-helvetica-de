@@ -3,7 +3,7 @@ canton: "LU"
 nr: "154"
 title: "Verordnung über die finanzielle Unterstützung von Gemeindeentwicklungsprojekten"
 link: "https://www.lexfind.ch/fe/de/tol/10759"
-version_date: "2002-10-01"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "2002-10-01"
 source_format: "pdf"
@@ -87,19 +87,19 @@ Kriterien für die Bemessung der Beiträge
 
 Verfahren
 
-## 1 Die fusionierenden Gemeinden reichen ihr Gesuch um Beiträge beim Justiz-, Gemeinde- und Kulturdepartement ein.
+## 1 Die fusionierenden Gemeinden reichen ihr Gesuch um Beiträge beim Justiz- und Sicherheitsdepartement 3 ein.
 
 ## 2 Die Gemeinden haben mit dem Gesuch insbesondere den Entwurf des Fusionsvertrags sowie einen Finanzplan der neuen Gemeinde über einen Zeitraum von vier Jahren einzureichen.
 
-## 3 Das Justiz-, Gemeinde- und Kulturdepartement kann weitere Unterlagen einfordern. Es unterbreitet das Gesuch dem Finanzdepartement und der Regierungsstatthalterin oder dem Regierungsstatthalter zur Vernehmlassung und, sofern es nach § 7 nicht selbst zuständig ist, dem Regierungsrat zum Entscheid.
+## 3 Das Justiz- und Sicherheitsdepartement 3 kann weitere Unterlagen einfordern. Es unterbreitet das Gesuch dem Finanzdepartement und der Regierungsstatthalterin oder dem Regierungsstatthalter zur Vernehmlassung und, sofern es nach § 7 nicht selbst zuständig ist, dem Regierungsrat zum Entscheid.
 
 ### § 7 <a id="art-7"></a>
 
 Zuständige Behörde
 
-## 1 Über Gesuche bis zu einem Betrag von 50000 Franken entscheidet das Justiz-, Gemeinde- und Kulturdepartement.
+## 1 Über Gesuche bis zu einem Betrag von 50000 Franken entscheidet das Justiz- und Sicherheitsdepartement.
 
-## 2 Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich 3 zu befinden, entscheidet der Regierungsrat.
+## 2 Übersteigt der anbegehrte Betrag 50000 Franken oder ist gleichzeitig über Sonderbeiträge nach dem Gesetz über den Finanzausgleich 4 zu befinden, entscheidet der Regierungsrat.
 
 ## III. Förderung der Zusammenarbeit von Gemeinden
 
@@ -185,11 +185,11 @@ Begleitung durch den Kanton
 
 Verfahren
 
-## 1 Über Gesuche um finanzielle Beiträge entscheidet das Justiz-, Gemeinde- und Kulturdepartement. Sie sind beim Amt für Gemeinden einzureichen.
+## 1 Über Gesuche um finanzielle Beiträge entscheidet das Justiz- und Sicherheitsdepartement. Sie sind beim Amt für Gemeinden einzureichen.
 
 ## 2 Gesuche haben einen Projektbeschrieb, die Projektziele, das Vorgehen, den Zeitplan, das Konzept für die Information der Bevölkerung und die voraussichtlichen Projektkosten zu enthalten. Die anrechenbaren Kosten sind besonders zu begründen.
 
-## 3 Die Projektleitung Gemeindereform 2000+ beurteilt die Gesuche anhand der Kriterien gemäss § 11 und stellt Antrag an das Justiz-, Gemeinde- und Kulturdepartement.
+## 3 Die Projektleitung Gemeindereform 2000+ beurteilt die Gesuche anhand der Kriterien gemäss § 11 und stellt Antrag an das Justiz- Sicherheitsdepartement.
 
 ## IV. Schlussbestimmungen
 
@@ -197,7 +197,7 @@ Verfahren
 
 Aufhebung eines Erlasses
 
-## Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden vom 28. Juni 2002 4 wird aufgehoben.
+## Die Verordnung über die finanzielle Unterstützung der Zusammenarbeit von Gemeinden vom 28. Juni 2002 5 wird aufgehoben.
 
 ### § 15 <a id="art-15"></a>
 
@@ -219,6 +219,8 @@ Inkrafttreten
 
 2 G 2002 257 (SRL Nr. 610); §§ 12, 13 und 23
 
-3 §§ 12, 13 (SRL Nr. 610)
+3 Departementsbezeichnung in den §§ 6, 7 und 13 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
 
-4 G 2002 181 (SRL Nr. 154)
+4 §§ 12, 13 (SRL Nr. 610)
+
+5 G 2002 181 (SRL Nr. 154)

@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [121](121%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nichtvollamtlichen%20Konkursbeamtinnen%20und%20-beamten.md) | Verordnung über die Besoldung der nichtvollamtlichen Konkursbeamtinnen und -beamten |  | 2003-02-01 | 2003-02-01 |
+| [121](121%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20nichtvollamtlichen%20Konkursbeamtinnen%20und%20-beamten.md) | Verordnung über die Besoldung der nichtvollamtlichen Konkursbeamtinnen und -beamten |  | 2003-02-01 | 2003-07-01 |
 | [226](226%20Verordnung%20%C3%BCber%20die%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%E2%80%A6%20%28Kantonale%20Grundbuchverordnung%29%20%282002%29.md) | Verordnung über die Einführung des eidgenössischen Grundbuches im Kanton Luzern | Kantonale Grundbuchverordnung | 2002-01-01 | 2002-01-01 |
 | [227](227%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%20Grundbuches%20im%20Kanton%20Luzern.md) | Verordnung über die Kosten der Einführung des eidgenössischen Grundbuches im Kanton Luzern |  | 1972-12-02 | 1972-12-02 |
 | [231](231%20Reglement%20%C3%BCber%20die%20Anstellung%20des%20Hilfspersonals%20auf%20den%20Grundbuch%C3%A4mtern.md) | Reglement über die Anstellung des Hilfspersonals auf den Grundbuchämtern |  | 1990-01-01 | 1990-01-01 |
@@ -18,7 +18,7 @@
 | [463](463%20Reglement%20f%C3%BCr%20die%20Diplompr%C3%BCfungen%20am%20Rhythmikseminar%20des%20Konservatoriums%20Luzern.md) | Reglement für die Diplomprüfungen am Rhythmikseminar des Konservatoriums Luzern |  | 1992-08-01 | 1992-08-01 |
 | [466](466%20Reglement%20%C3%BCber%20die%20Diplomierung%20beim%20Schweizerischen%20Musikp%C3%A4dagogischen%20Verband%20in%20Luzern.md) | Reglement über die Diplomierung beim Schweizerischen Musikpädagogischen Verband in Luzern |  | 1999-06-30 | 1999-06-30 |
 | [467](467%20Reglement%20%C3%BCber%20die%20Diplomierung%20an%20der%20Akademie%20f%C3%BCr%20Erwachsenenbildung%20in%20Luzern.md) | Reglement über die Diplomierung an der Akademie für Erwachsenenbildung in Luzern |  | 1993-12-01 | 1993-12-01 |
-| [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2002-04-01 |
+| [63](63%20Reglement%20%C3%BCber%20die%20Erteilung%20des%20F%C3%A4higkeitszeugnisses%20f%C3%BCr%20Amtsschreiberinnen%20und%20-schreiber%20sowie%E2%80%A6.md) | Reglement über die Erteilung des Fähigkeitszeugnisses für Amtsschreiberinnen und -schreiber sowie für Untersuchungsbeamtinnen und -beamte |  | 2002-04-01 | 2003-07-01 |
 | [821](821%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20des%20kantonalen%20Spitals%20Sursee-Wolhusen.md) | Reglement für die Aufsichtskommission des kantonalen Spitals Sursee-Wolhusen |  | 1999-07-01 | 1999-07-01 |
 | [826](826%20Reglement%20f%C3%BCr%20die%20Aufsichtskommission%20der%20Luzerner%20H%C3%B6henklinik%20Montana.md) | Reglement für die Aufsichtskommission der Luzerner Höhenklinik Montana |  | 1986-10-01 | 1995-07-01 |
 | [828](828%20Dekret%20%C3%BCber%20die%20Errichtung%20eines%20kinderpsychiatrischen%20Dienstes%20des%20Kantons%20Luzern.md) | Dekret über die Errichtung eines kinderpsychiatrischen Dienstes des Kantons Luzern |  | 1968-08-15 | 1968-08-15 |

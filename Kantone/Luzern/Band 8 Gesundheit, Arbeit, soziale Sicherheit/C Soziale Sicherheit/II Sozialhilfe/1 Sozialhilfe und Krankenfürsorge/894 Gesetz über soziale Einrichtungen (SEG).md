@@ -4,7 +4,7 @@ nr: "894"
 title: "Gesetz über soziale Einrichtungen"
 short: "SEG"
 link: "https://srl.lu.ch/app/de/texts_of_law/894"
-version_date: "2003-01-01"
+version_date: "2003-07-01"
 type: "Gesetz"
 adopted: "2007-03-19"
 in_force_since: "2003-01-01"
@@ -53,7 +53,7 @@ Behörden
 
 ## b. das Gesundheits- und Sozialdepartement 3 .
 
-## 2 Die Einweisungsbefugnisse des Sicherheitsdepartementes beim Massnahmenvollzug, des Bildungsdepartementes im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz bleiben bestehen. 4 
+## 2 Die Einweisungsbefugnisse des Justiz- und Sicherheitsdepartementes 4 beim Massnahmenvollzug, des Bildungs- und Kulturdepartementes 4 im Sonderschulwesen und des Gemeinderates beim zivilrechtlichen Kindesschutz bleiben bestehen. 5 
 
 ### § 4 <a id="art-4"></a>
 
@@ -97,7 +97,7 @@ Koordinationskommission
 
 ## 1 Die Koordinationskommission ist ein beratendes Organ des Regierungsrates.
 
-## 2 Sie besteht aus je einem Vertreter des Bildungs- 5 , des Sicherheits- 5 , des Gesundheits- und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
+## 2 Sie besteht aus je einem Vertreter des Bildungs- und Kultur-, des Justiz- und Sicherheits-, des Gesundheits- und Sozial- und des Finanzdepartementes sowie aus je zwei Vertretern des Verbandes der Fürsorgebehörden und Bürgergemeinden, des Gemeindeammännerverbandes und der Heimleiterkonferenz des Kantons Luzern.
 
 ## 3 Sie nimmt insbesondere Stellung zu
 
@@ -187,7 +187,7 @@ Defizitbeiträge
 
 ## 1 Kanton und Bürgergemeinden tragen die Betriebsdefizite der Heime, wobei der Kanton und die Gesamtheit der Bürgergemeinden je die Hälfte übernehmen. Wo keine Bürgergemeinde besteht, ist die Einwohnergemeinde kostenpflichtig.
 
-## 2 Der Defizitanteil der Gemeinden ist auf die einzelnen Gemeinden wie folgt aufzuteilen: <sup>1</sup>/<sup>3</sup> nach der Einwohnerzahl und <sup>2</sup>/<sup>3</sup> nach der Einwohnerzahl geteilt durch die Summe der Steuerfüsse von Einwohner- und Bürgergemeinde.
+## 2 Der Defizitanteil der Gemeinden ist auf die einzelnen Gemeinden wie folgt aufzuteilen: 1/<sup>3</sup> nach der Einwohnerzahl und 2/<sup>3</sup> nach der Einwohnerzahl geteilt durch die Summe der Steuerfüsse von Einwohner- und Bürgergemeinde.
 
 ## V. Verfahrensrecht
 
@@ -223,9 +223,9 @@ Inkrafttreten
 
 3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 3, 5, 6, 10 und 13 die Bezeichnung «Fürsorgedepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
 
-4 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+4 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden in den §§ 3 und 6 die Bezeichnungen «Sicherheitsdepartement» bzw. «Bildungsdepartement» durch «Justiz- und Sicherheitsdepartement» bzw. «Bildungs- und Kulturdepartement» ersetzt.
 
-5 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurden die Bezeichnungen «Erziehungsdepartement» bzw. «Justizdepartement» durch «Bildungsdepartement» bzw. «Sicherheitsdepartement» ersetzt.
+5 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
 
 6 SR 210
 

@@ -3,141 +3,103 @@ canton: "LU"
 nr: "400f"
 title: "Verordnung über die Kommission für Erziehungs- und Bildungsfragen"
 link: "https://www.lexfind.ch/fe/de/tol/10155"
-version_date: "2001-11-15"
+version_date: "2003-07-01"
 type: "Verordnung"
 in_force_since: "2001-11-15"
 source_format: "pdf"
 ---
 
-# Verordnung über die Kommission für Erziehungs- und Bildungsfragen
+SRL-Nummer 400f
 
-\*
+Titel Verordnung über die Kommission für Erziehungs- und Bildungsfragen
 
-## vom 30. Oktober 2001
+Abkürzung
 
-Der Regierungsrat des Kantons Luzern,
+Datum 30. Oktober 2001
 
-1    sowie auf § 29 des Gesetzes über die gestützt auf § 43 des Gesetzes über die Volksschulbildung vom 22. März 199 9
+Inkrafttreten 15. November 2001
 
-## Gymnasialbildung vom 12. Februar 2001 ,
+Fundstelle G 2001 328
 
-2
+Änderungen
 
-auf Antrag des Bildungsdepartementes,
+| Rechtstext | HTML | PDF (92KB) |
+|---|---|---|
+
+# SRL Nr. 400f
+
+## Verordnung über die Kommission für Erziehungs- und Bildungsfragen 
+
+## vom 30. Oktober 2001*
+
+Der Regierungsrat des Kantons Luzern, gestützt auf § 43 des Gesetzes über die Volksschulbildung vom 22. März 1999[^vom_30_oktober_2001-1] sowie auf § 29 des Gesetzes über die Gymnasialbildung vom 12. Februar 2001[^vom_30_oktober_2001-2], auf Antrag des Bildungsdepartementes,
 
 beschliesst:
+
+[^vom_30_oktober_2001-1]: SRL Nr. 400a
+[^vom_30_oktober_2001-2]: SRL Nr. 501
 
 ### § 1 <a id="art-1"></a>
 
 Zweck
 
-## Die Kommission für Erziehungs- und Bildungsfragen berät den Regierungsrat und das Bildungsdepartement
+<sup>1</sup> Die Kommission für Erziehungs- und Bildungsfragen berät den Regierungsrat und das Bildungs- und Kulturdepartement[^art_1-1] im gesamten Bereich des Erziehungs- und Bildungswesens.
 
-<sup>1</sup>
+<sup>2</sup> Sie steht im Dienst einer umfassenden Bildungs- und Schulentwicklung, indem sie vor allem Neuerungen anregt und zu wichtigen erziehungs- und bildungspolitischen Fragen Stellung nimmt.
 
-## im gesamten Bereich des Erziehungs- und Bildungswesens.
-
-## Sie steht im Dienst einer umfassenden Bildungs- und Schulentwicklung, indem sie vor allem Neuerungen
-
-<sup>2</sup>
-
-## anregt und zu wichtigen erziehungs- und bildungspolitischen Fragen Stellung nimmt.
+[^art_1-1]: Departementsbezeichnung in den §§ 1, 2, 4, 5 und 7 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 
 ### § 2 <a id="art-2"></a>
 
-Aufgaben
+2
 
-## Die Kommission für Erziehungs- und Bildungsfragen berät den Regierungsrat und das Bildungsdepartement
+d. in Fragen der Weiterentwicklung aller Bildungsstufen und -bereiche, e. vor einer Bewilligung von grösseren oder grundsätzlichen Schulversuchen, f. in Fragen der bildungspolitischen Zusammenarbeit mit Wirtschaft und Gesellschaft.
 
-<sup>1</sup>
+<sup>2</sup> Die Kommission kann dem Bildungs- und Kulturdepartement Anträge an den Regierungsrat unterbreiten.
 
-## insbesondere
+<sup>3</sup> Der Regierungsrat und das Bildungs- und Kulturdepartement können der Kommission jederzeit weitere Aufträge erteilen.
 
-a.    in stufenübergreifenden Fragen,
+### Wahl und Zusammensetzung
 
-b.   in stufenspezifischen Fragen von allgemeiner Bedeutung,
+#### § 3 <a id="art-3"></a>
 
-c.    in Fragen der regionalen und gesamtschweizerischen Koordination,
+<sup>1</sup> Die Kommission für Erziehungs- und Bildungsfragen hat neun bis fünfzehn Mitglieder.
 
-d.   in Fragen der Weiterentwicklung aller Bildungsstufen und -bereiche,
+<sup>2</sup> Die Mitglieder sind Fachleute aus der Unterrichtspraxis und den Erziehungswissenschaften sowie aus den Kreisen der Aufsichtsorgane, der Erziehungsberechtigten und der abnehmenden Schulen und Institutionen.
 
-e.    vor einer Bewilligung von grösseren oder grundsätzlichen Schulversuchen,
+<sup>3</sup> Der Regierungsrat bezeichnet das Präsidium der Kommission; im Übrigen konstituiert sich die Kommission selber.
 
-f.    in Fragen der bildungspolitischen Zusammenarbeit mit Wirtschaft und Gesellschaft.
+### Arbeitsweise
 
-## Die Kommission kann dem Bildungsdepartement Anträge an den Regierungsrat unterbreiten.
+#### § 4 <a id="art-4"></a>
 
-<sup>2</sup>
+<sup>1</sup> Die Kommission ist in ihrer Arbeitsweise grundsätzlich frei.
 
-## Der Regierungsrat und das Bildungsdepartement können der Kommission jederzeit weitere Aufträge
+<sup>2</sup> Berichte und Anträge an den Regierungsrat und an das Bildungs- und Kulturdepartement sind von der gesamten Kommission zu verabschieden. Darin können auch Minderheitenmeinungen wiedergegeben werden.
 
-<sup>3</sup>
+### Zusammenarbeit mit dem Bildungs- und Kulturdepartement
 
-## erteilen.
+#### § 5 <a id="art-5"></a>
 
-### § 3 <a id="art-3"></a>
+Die Kommission arbeitet eng mit dem Bildungs- und Kulturdepartement zusammen. Der Departementsvorsteher oder die Departementsvorsteherin und/oder der Departementssekretär oder die Departementssekretärin nehmen in der Regel an den Sitzungen der Kommission teil.
 
-Wahl und Zusammensetzung
+### Beizug von Expertinnen und Experten
 
-## Die Kommission für Erziehungs- und Bildungsfragen hat neun bis fünfzehn Mitglieder.
-
-<sup>1</sup>
-
-## Die Mitglieder sind Fachleute aus der Unterrichtspraxis und den Erziehungswissenschaften sowie aus den
-
-<sup>2</sup>
-
-## Kreisen der Aufsichtsorgane, der Erziehungsberechtigten und der abnehmenden Schulen und Institutionen.
-
-## Der Regierungsrat bezeichnet das Präsidium der Kommission; im Übrigen konstituiert sich die Kommission
-
-<sup>3</sup>
-
-## selber.
-
-### § 4 <a id="art-4"></a>
-
-Arbeitsweise
-
-## Die Kommission ist in ihrer Arbeitsweise grundsätzlich frei.
-
-<sup>1</sup>
-
-## Berichte und Anträge an den Regierungsrat und an das Bildungsdepartement sind von der gesamten
-
-<sup>2</sup>
-
-## Kommission zu verabschieden. Darin können auch Minderheitenmeinungen wiedergegeben werden.
-
-### § 5 <a id="art-5"></a>
-
-Zusammenarbeit mit dem Bildungsdepartement
-
-Die Kommission arbeitet eng mit dem Bildungsdepartement zusammen. Der Departementsvorsteher oder die Departementsvorsteherin und/oder der Departementssekretär oder die Departementssekretärin nehmen in der Regel an den Sitzungen der Kommission teil.
-
-### § 6 <a id="art-6"></a>
-
-Beizug von Expertinnen und Experten
+#### § 6 <a id="art-6"></a>
 
 Die Kommission kann im Rahmen der zur Verfügung stehenden finanziellen Mittel Expertinnen und Experten beiziehen.
 
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
-Sekretariat
-
-Das Bildungsdepartement besorgt das Sekretariat.
-
-### 3
+3
 
 #### § 8 <a id="art-8"></a>
 
 Entschädigung
 
-## .
+Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Verordnung über Vergütungen im Erziehungswesen<sup>4</sup>.
 
-Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Verordnung über Vergütungen im Erziehungswese n
-
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
 Inkrafttreten
 
@@ -145,14 +107,6 @@ Die Verordnung tritt am 15. November 2001 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 30. Oktober 2001
 
-Im Namen des Regierungsrates
+Im Namen des Regierungsrates Der Schultheiss: Anton Schwingruber Der Staatsschreiber: Viktor Baumeler
 
-Der Schultheiss: Anton Schwingruber
-
-Der Staatsschreiber: Viktor Baumeler * G 2001 328
-
-1 SRL Nr. 400a
-
-2 SRL Nr. 501
-
-3 SRL Nr. 91
+<sup>4</sup> <sup>SRL Nr. 91</sup>
