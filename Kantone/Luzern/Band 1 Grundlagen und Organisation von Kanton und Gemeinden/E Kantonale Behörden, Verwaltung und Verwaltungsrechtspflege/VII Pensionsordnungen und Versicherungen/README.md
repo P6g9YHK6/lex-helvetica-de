@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [148](148%20Verordnung%20%C3%BCber%20die%20Versicherung%20des%20Staatspersonals%20bei%20Betriebsunfall.md) | Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall |  | 1979-08-01 | 1979-08-01 |
 | [528](528%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Musikhochschule%20Luzern.md) | Aufnahme- und Prüfungsordnung der Musikhochschule Luzern |  | 2001-10-01 | 2001-10-01 |
 | [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282001%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2001-01-01 | - |
+| [520c](520c%20Verordnung%20%C3%BCber%20die%20Beir%C3%A4te%20der%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz.md) | Verordnung über die Beiräte der Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2002-05-01 | 2002-05-01 |
