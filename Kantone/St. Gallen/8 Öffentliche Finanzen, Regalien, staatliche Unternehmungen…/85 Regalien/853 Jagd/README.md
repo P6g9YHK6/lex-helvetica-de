@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [853.1](853.1%20Gesetz%20%C3%BCber%20die%20Jagd%2C%20den%20Schutz%20der%20wildlebenden%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20sowie%20deren%E2%80%A6%20%28Jagdgesetz%29.md) | Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume | Jagdgesetz | 2005-01-01 | 2005-01-01 |
+| [853.11](853.11%20Jagdverordnung%20%28JV%29.md) | Jagdverordnung | JV | 2005-01-01 | 2005-01-01 |
 | [853.115](853.115%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20im%20Grenzbereich.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über die Ausübung der Jagd im Grenzbereich |  | 1978-04-08 | 1978-04-08 |
 | [853.15](853.15%20Verordnung%20%C3%BCber%20die%20Jagdpr%C3%BCfung%20%28VJP%29.md) | Verordnung über die Jagdprüfung | VJP | 2000-01-01 | 2000-01-01 |
 | [853.151](853.151%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Solothurn%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Solothurn über die Anerkennung von Fähigkeitsausweisen zur Jagdausübung |  | 1968-09-07 | 1968-09-07 |
