@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.193.412.63](0.193.412.63%20Vertrag%20mit%20Kolumbien%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%2C%20Gerichts%E2%80%A6%20%281927%29.md) | Vertrag vom 20. August 1927 zwischen der Schweiz und Kolumbien zur Erledigung von Streitigkeiten im Vergleichs-, Gerichts- und Schiedsverfahren |  | 1930-12-29 | 1930-12-29 ([AS 47 2](https://fedlex.data.admin.ch/eli/oc/47/2_2_2)) |
 | [0.193.412.85](0.193.412.85%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20Costa%20Rica%20%281965%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 15. Januar 1965 zwischen der Schweiz und Costa Rica |  | 1967-09-08 | 1967-09-08 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
 | [0.193.412.89](0.193.412.89%20Vergleichs-%2C%20Gerichts-%20und%20Schiedsvertrag%20mit%20der%20Elfenbeink%C3%BCste%20%281962%29.md) | Vergleichs-, Gerichts- und Schiedsvertrag vom 22. Oktober 1962 zwischen der Schweizerischen Eidgenossenschaft und der Elfenbeinküste |  | 1968-03-20 | 1968-03-20 ([AS 1966 1537](https://fedlex.data.admin.ch/eli/oc/1966/1537_1591_1575)) |
+| [0.193.412.91](0.193.412.91%20Vergleichs-%20und%20Schiedsvertrag%20mit%20der%20Republik%20Kroatien%20%281995%29.md) | Vergleichs- und Schiedsvertrag vom 23. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien |  | 2002-06-13 | 2002-06-13 ([AS 2002 3735](https://fedlex.data.admin.ch/eli/oc/2002/583)) |
 | [0.193.413.14](0.193.413.14%20Vergleichsvertrag%20mit%20D%C3%A4nemark%20%281924%29.md) | Vergleichsvertrag vom 6. Juni 1924 zwischen der Schweiz und Dänemark |  | 1925-05-18 | 1925-05-18 ([AS 41 300](https://fedlex.data.admin.ch/eli/oc/41/300_304_282)) |
 | [0.193.413.32](0.193.413.32%20Vertrag%20zur%20Erledigung%20von%20Streitigkeiten%20im%20Vergleichs-%20und%20Gerichtsverfahren%20mit%20Spanien%20%281926%29.md) | Vertrag vom 20. April 1926 zur Erledigung von Streitigkeiten im Vergleichs- und Gerichtsverfahren zwischen der Schweiz und Spanien |  | 1927-01-29 | 1927-01-29 ([AS 43 56](https://fedlex.data.admin.ch/eli/oc/43/56_61_60)) |
 | [0.193.413.36](0.193.413.36%20Schieds-%20und%20Vergleichsvertrag%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%281931%29.md) | Schieds- und Vergleichsvertrag vom 16. Februar 1931 zwischen der Schweiz und den Vereinigten Staaten von Amerika |  | 1932-05-23 | 1932-05-23 ([AS 48 290](https://fedlex.data.admin.ch/eli/oc/48/290_298_316)) |
