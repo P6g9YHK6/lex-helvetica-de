@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [631.510](631.510%20Verordnung%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%E2%80%A6%20%28PHZ-Verordnung%29.md) | Verordnung über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz und die Teilschule Schwyz (PHZ-Verordnung) |  | 2001-12-01 | 2001-12-01 |
 | [631.510.1](631.510.1%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [631.510.2](631.510.2%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
+| [631.510.4](631.510.4%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
