@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [BaB 153](BaB%20153%20B%C3%BCrgerrat%20%C2%B7%20Verwaltung/) | Bürgerrat · Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BaB%20153%20B%C3%BCrgerrat%20%C2%B7%20Verwaltung/BaB%20153.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgerrates%20der%20Stadt%20Basel.md">BaB 153.110</a> Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der Stadt Basel</details> |
+| [BaB 155](BaB%20155%20Z%C3%BCnfte%20und%20Gesellschaften/) | Zünfte und Gesellschaften | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="BaB%20155%20Z%C3%BCnfte%20und%20Gesellschaften/BaB%20155.200%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Vorstadtgesellschaften%20Grossbasels%20%28Vorstadtordnung%29.md">BaB 155.200</a> Reglement über die Organisation der Vorstadtgesellschaften Grossbasels</details> |
