@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [213.11](213.11%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20%C3%84nderung%E2%80%A6%20%28F%C3%BCrsorgerische%20Freiheitsentziehung%29.md) | Einführungsgesetz zum Bundesgesetz über die Änderung des Schweizerischen Zivilgesetzbuches (Fürsorgerische Freiheitsentziehung) |  | 1997-05-01 | 1997-05-01 |
 | [213.2](213.2%20Verordnung%20%C3%BCber%20das%20Vormundschaftswesen%20%28Vormundschaftsverordnung%2C%20VormV%29.md) | Verordnung über das Vormundschaftswesen | Vormundschaftsverordnung, VormV | 2002-07-06 | 2002-07-06 |
+| [213.41](213.41%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Kindern%20zur%20Pflege%20und%20zur%20Adoption.md) | Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption | Pflege- und Adoptionskinderverordnung, PAKV | 2003-01-01 | 2003-01-01 |
 | [213.51](213.51%20Verordnung%20%C3%BCber%20die%20Kosten%20von%20Kindesschutzmassnahmen%20und%20die%20Vertretung%20des%20Kindes%E2%80%A6.md) | Verordnung über die Kosten von Kindesschutzmassnahmen und die Vertretung des Kindes im Scheidungsverfahren |  | 2000-01-01 | 2000-01-01 |
 | [213.711](213.711%20Gesetz%20%C3%BCber%20Inkassohilfe%20und%20Bevorschussung%E2%80%A6%20%28Inkassohilfe-%20und%20Bevorschussungsgesetz%29.md) | Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen | Inkassohilfe- und Bevorschussungsgesetz | 1999-01-01 | 1999-01-01 |
 | [213.712](213.712%20Verordnung%20%C3%BCber%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen.md) | Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen | Inkassohilfe- und Bevorschussungsverordnung | 2000-10-01 | 2000-10-01 |
