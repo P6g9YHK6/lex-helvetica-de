@@ -1,0 +1,11 @@
+# 📂 VS 66: Wehrpflichtersatz
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [660.1](660.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz%20%28AGWPEG%29.md) | Ausführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz | AGWPEG | 2004-01-01 | 2004-01-01 |
