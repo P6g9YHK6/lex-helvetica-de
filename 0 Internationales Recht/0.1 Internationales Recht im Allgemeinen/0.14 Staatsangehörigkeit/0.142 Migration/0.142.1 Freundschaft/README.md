@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 105](https://img.shields.io/badge/Erlasse-105-A3261F)
+![Erlasse: 106](https://img.shields.io/badge/Erlasse-106-A3261F)
 
 ## Bereiche
 
@@ -57,6 +57,7 @@
 | [0.142.113.327](0.142.113.327%20Vereinbarung%20mit%20Spanien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 17. Juni 1948 zwischen der Schweiz und Spanien über den Austausch von Stagiaires |  | 1948-06-17 | 1948-06-17 ([AS 1985 1236](https://fedlex.data.admin.ch/eli/oc/1985/1236_1236_1236)) |
 | [0.142.113.328](0.142.113.328%20Abkommen%20mit%20Spanien%20%C3%BCber%20die%20Anwerbung%20spanischer%20Arbeitskr%C3%A4fte%20und%20deren%20Besch%C3%A4ftigung%E2%80%A6%20%281961%29.md) | Abkommen vom 2. März 1961 zwischen der Schweiz und Spanien über die Anwerbung spanischer Arbeitskräfte und deren Beschäftigung in der Schweiz |  | 1961-11-10 | 1961-11-10 ([AS 1961 981](https://fedlex.data.admin.ch/eli/oc/1961/981_1003_1023)) |
 | [0.142.113.328.1](0.142.113.328.1%20Briefwechsel%20mit%20Spanien%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281989%29.md) | Briefwechsel vom 9. August/31. Oktober 1989 zwischen der Schweiz und Spanien über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einer ordnungsgemässen und ununterbrochenen Aufenthaltsdauer von fünf Jahren |  | 1990-11-26 | 1990-11-26 ([AS 1989 2551](https://fedlex.data.admin.ch/eli/oc/1989/2551_2551_2551)) |
+| [0.142.113.342](0.142.113.342%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Estland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281998%29.md) | Vereinbarung vom 29. Januar 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland über die gegenseitige Aufhebung der Visumpflicht |  | 1998-02-28 | 1998-02-28 ([AS 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.411](0.142.113.411%20Freundschafts-%20und%20Handelsvertrag%20mit%20%C3%84thiopien%20%28mit%20Schlussprotokoll%29.md) | Freundschafts- und Handelsvertrag vom 24. Mai 1933 zwischen der Schweiz und Äthiopien (mit Schlussprotokoll) |  | 1934-09-21 | 1934-09-21 ([AS 50 624](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Vertrag%20mit%20Finnland%20betreffend%20die%20Behandlung%20der%20Staatsangeh%C3%B6rigen%E2%80%A6%20%28mit%20Zusatzprotokoll%29.md) | Vertrag vom 7. Mai 1935 zwischen der Schweiz und Finnland betreffend die Behandlung der Staatsangehörigen und der Gesellschaften, Genossenschaften und Vereine des anderen Landes (mit Zusatzprotokoll) |  | 1936-01-28 | 1936-01-28 ([AS 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Vereinbarung%20mit%20Finnland%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281951%29.md) | Vereinbarung vom 7. Dezember 1951 zwischen der Schweiz und Finnland über den Austausch von Stagiaires |  | 1951-12-07 | 1951-12-07 ([AS 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
