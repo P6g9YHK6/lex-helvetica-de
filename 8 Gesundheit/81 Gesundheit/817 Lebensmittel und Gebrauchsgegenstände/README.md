@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,5 @@
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2000-03-01 ([AS 2000 572](https://fedlex.data.admin.ch/eli/oc/2000/100)) |
 | [817.051](817.051%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienischen%20und%20mikrobiologischen%20Anforderungen%E2%80%A6%20%28Hygieneverordnung%2C%20HyV%29.md) | Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV) | HyV | 1995-07-01 | 2000-07-01 ([AS 2000 1764](https://fedlex.data.admin.ch/eli/oc/2000/267)) |
 | [817.190](817.190%20Fleischhygieneverordnung%20%28FHyV%29.md) | Fleischhygieneverordnung vom 1. März 1995 (FHyV) | FHyV | 1995-07-01 | 2001-04-15 ([AS 2001 1337](https://fedlex.data.admin.ch/eli/oc/2001/184)) |
+| [817.41](817.41%20Verordnung%20%C3%BCber%20die%20Einfuhr%2C%20Durchfuhr%20und%20Ausfuhr%20von%20Lebensmitteln%20und%20Gebrauchsgegenst%C3%A4nden%20%28VEDALG%29.md) | Verordnung vom 1. März 1995 über die Einfuhr, Durchfuhr und Ausfuhr von Lebensmitteln und Gebrauchsgegenständen (VEDALG) | VEDALG | 1995-07-01 | 2002-05-01 ([AS 2002 675](https://fedlex.data.admin.ch/eli/oc/2002/134)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
