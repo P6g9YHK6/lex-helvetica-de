@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [822.411](822.411%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kinderzulagen%20%28KZV%29.md) | Verordnung zum Gesetz über die Kinderzulagen | KZV | 1998-08-01 | 1998-08-01 |
 | [822.42](822.42%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.%20Gallen%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St. Gallen über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
