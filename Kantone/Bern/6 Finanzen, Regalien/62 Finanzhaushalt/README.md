@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [622](622%20Finanzkontrolle/) | Finanzkontrolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="622%20Finanzkontrolle/622.1%20Gesetz%20%C3%BCber%20die%20Finanzkontrolle%20%28Kantonales%20Finanzkontrollgesetz%2C%20KFKG%29.md">622.1</a> Gesetz über die Finanzkontrolle</details> |
 
 ## Erlasse
 
