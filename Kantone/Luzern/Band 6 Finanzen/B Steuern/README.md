@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [I](I%20Staats-%20und%20Gemeindesteuern/) | Staats- und Gemeindesteuern | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/2%20Erbschaftssteuern/">2</a> Erbschaftssteuern (5)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/3%20Hand%C3%A4nderungssteuer%20und%20Grundst%C3%BCckgewinnsteuer/">3</a> Handänderungssteuer und Grundstückgewinnsteuer (10)</details> |
+| [I](I%20Staats-%20und%20Gemeindesteuern/) | Staats- und Gemeindesteuern | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/2%20Erbschaftssteuern/">2</a> Erbschaftssteuern (6)<br>📂 <a href="I%20Staats-%20und%20Gemeindesteuern/3%20Hand%C3%A4nderungssteuer%20und%20Grundst%C3%BCckgewinnsteuer/">3</a> Handänderungssteuer und Grundstückgewinnsteuer (10)</details> |
 | [II](II%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Interkantonale%20Vereinbarungen/660%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">660</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
 
 ## Erlasse
