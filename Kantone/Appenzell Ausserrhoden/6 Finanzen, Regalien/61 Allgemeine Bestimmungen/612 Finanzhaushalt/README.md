@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [612.0](612.0%20Finanzhaushaltsgesetz%20%28FHG%29.md) | Finanzhaushaltsgesetz | FHG | 2003-01-01 | 2003-01-01 |
-| [612.3](612.3%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20kantonalen%20Sportfondsgelder%20%28Sportfondsverordnung%29.md) | Verordnung über die Verwendung der kantonalen Sportfondsgelder | Sportfondsverordnung | 1994-06-28 | 1994-06-28 |
+| [612.3](612.3%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20kantonalen%20Sportfondsgelder%20%28Sportfondsverordnung%29.md) | Verordnung über die Verwendung der kantonalen Sportfondsgelder | Sportfondsverordnung | 1994-06-28 | 2004-11-16 |
