@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [0.632.314.452](0.632.314.452%20Abkommen%20mit%20Island%20%C3%BCber%20den%20Handel%20mit%20Agrarerzeugnissen%2C%20Fischen%20und%20anderen%20Meeresprodukten%20%281981%29.md) | Abkommen vom 26. November 1981 zwischen der Schweiz und Island über den Handel mit Agrarerzeugnissen, Fischen und anderen Meeresprodukten |  | 1982-07-21 | 1982-07-21 ([AS 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491.1](0.632.314.491.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20Israel%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%E2%80%A6%20%281992%29.md) | Vereinbarung in Form eines Briefwechsels vom 17. September 1992 zwischen der Schweiz und Israel über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen) |  | 1993-07-01 | 1993-07-01 ([AS 1993 2476](https://fedlex.data.admin.ch/eli/oc/1993/2476_2476_2476)) |
 | [0.632.315.14](0.632.315.14%20Protokoll%20%C3%BCber%20die%20Anwendung%20des%20%C3%9Cbereinkommens%20zur%20Errichtung%20der%20Europ%C3%A4ischen%E2%80%A6%20%281960%29.md) | Protokoll vom 4. Januar 1960 über die Anwendung des Übereinkommens zur Errichtung der Europäischen Freihandelsassoziation auf das Fürstentum Liechtenstein |  | 1960-05-03 | 1960-05-03 ([AS 1960 634](https://fedlex.data.admin.ch/eli/oc/1960/634_678_665)) |
+| [0.632.315.201.11](0.632.315.201.11%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Republik%20Mazedonien%20%C3%BCber%20Abmachungen%E2%80%A6%20%282000%29.md) | Vereinbarung in Form eines Briefwechsels vom 19. Juni 2000 zwischen der Schweizerischen Eidgenossenschaft und der Republik Mazedonien über Abmachungen im Agrarbereich (mit Anhängen) |  | 2002-05-01 | 2002-05-01 ([AS 2004 363](https://fedlex.data.admin.ch/eli/oc/2004/24)) |
 | [0.632.315.491](0.632.315.491%20Abkommen%20zwischen%20den%20EFTA-Staaten%20und%20dem%20K%C3%B6nigreich%20Marokko%20%28mit%20Verst%C3%A4ndigungsprotokoll%E2%80%A6%20%281997%29.md) | Abkommen vom 19. Juni 1997 zwischen den EFTA-Staaten und dem Königreich Marokko (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 1999-12-01 | 1999-12-01 ([AS 2003 3153](https://fedlex.data.admin.ch/eli/oc/2003/433)) |
 | [0.632.315.491.1](0.632.315.491.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%C3%BCber%20Abmachungen%E2%80%A6%20%281997%29.md) | Vereinbarung in Form eines Briefwechsels vom 19. Juni 1997 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Marokko über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-12-01 | 1999-12-01 ([AS 2003 3152](https://fedlex.data.admin.ch/eli/oc/2003/432)) |
 | [0.632.315.631.1](0.632.315.631.1%20Freihandelsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20den%20Vereinigten%20mexikanischen%20Staaten%E2%80%A6%20%282000%29.md) | Freihandelsabkommen vom 27. November 2000 zwischen den EFTA-Staaten und den Vereinigten mexikanischen Staaten (mit Schlussakte, Verständigungsprotokoll und Anhängen) |  | 2001-07-01 | 2001-07-01 ([AS 2003 2231](https://fedlex.data.admin.ch/eli/oc/2003/333)) |
