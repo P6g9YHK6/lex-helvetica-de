@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.784.161](0.784.161%20Fakultatives%20Zusatzprotokoll%20zum%20Internationalen%20Fernmeldevertrag%20%281982%29.md) | Fakultatives Zusatzprotokoll vom 6. November 1982 zum Internationalen Fernmeldevertrag |  | 1985-05-01 | 1985-05-01 ([AS 1985 1092](https://fedlex.data.admin.ch/eli/oc/1985/1092_1092_1092)) |
 | [0.784.162](0.784.162%20Internationales%20Telegrafenreglement%20%281973%29.md) | Internationales Telegrafenreglement vom 11. April 1973 |  | 1974-09-01 | 1974-09-01 ([AS 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.163](0.784.163%20Internationales%20Telefonreglement%20%281973%29.md) | Internationales Telefonreglement vom 11. April 1973 |  | 1974-09-01 | 1974-09-01 ([AS 1980 900](https://fedlex.data.admin.ch/eli/oc/1980/900_900_900)) |
 | [0.784.181](0.784.181%20Vereinbarung%20%C3%BCber%20die%20Ausdehnung%20des%20Fernmeldenetzes%20EURONET%20auf%20das%20Gebiet%20der%20Schweizerischen%E2%80%A6%20%281979%29.md) | Vereinbarung vom 7. Mai 1979 über die Ausdehnung des Fernmeldenetzes EURONET auf das Gebiet der Schweizerischen Eidgenossenschaft |  | 1979-08-22 | 1979-08-22 ([AS 1981 1355](https://fedlex.data.admin.ch/eli/oc/1981/1355_1355_1355)) |
