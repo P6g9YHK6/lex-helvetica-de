@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [811.9](811.9%20Geb%C3%BChrentarife/) | Gebührentarife | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.9%20Geb%C3%BChrentarife/811.941%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungsans%C3%A4tze%20f%C3%BCr%20Verrichtungen%20der%20Tier%C3%A4rzte%20%28ETV%29.md">811.941</a> Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte</details> |
 
 ## Erlasse
 

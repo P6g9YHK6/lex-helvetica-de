@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [811](811%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811%20Allgemeines/811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md">811.06</a> Verordnung über Sterbehilfe und Todesfeststellung</details> |
+| [811](811%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Allgemeines/811.9%20Geb%C3%BChrentarife/">811.9</a> Gebührentarife (1)<br>📄 <a href="811%20Allgemeines/811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md">811.06</a> Verordnung über Sterbehilfe und Todesfeststellung</details> |
 | [812](812%20Spitalwesen/) | Spitalwesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Spitalwesen/812.2%20%C3%96ffentliche%20Spit%C3%A4ler%20und%20Spitalberufsschulen/">812.2</a> Öffentliche Spitäler und Spitalberufsschulen (1)<br>📂 <a href="812%20Spitalwesen/812.5%20Psychiatrische%20Kliniken/">812.5</a> Psychiatrische Kliniken (3)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/) | Heilmittel, Betäubungsmittel, Chemikalien | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/813.1%20Allgemeines/">813.1</a> Allgemeines (3)</details> |
 | [815](815%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20Krankheitsbek%C3%A4mpfung/815.1%20%C3%9Cbertragbare%20Krankheiten/">815.1</a> Übertragbare Krankheiten (2)</details> |
