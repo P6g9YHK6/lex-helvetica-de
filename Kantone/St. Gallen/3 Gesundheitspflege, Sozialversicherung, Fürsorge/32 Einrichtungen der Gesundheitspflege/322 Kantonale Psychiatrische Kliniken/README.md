@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,5 @@
 | [322.911.1](322.911.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20in%20der%20kantonalen%20Psychiatrischen%20Klinik%20Wil.md) | Grossratsbeschluss über bauliche Massnahmen in der kantonalen Psychiatrischen Klinik Wil |  | 1993-06-17 | 1993-06-17 |
 | [322.912](322.912%20Grossratsbeschluss%20%C3%BCber%20zus%C3%A4tzliche%20Wohnheime%20f%C3%BCr%20geistig%20und%20psychisch%20Behinderte%20in%20Wil.md) | Grossratsbeschluss über zusätzliche Wohnheime für geistig und psychisch Behinderte in Wil |  | 1996-05-10 | 1996-05-10 |
 | [322.913](322.913%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20in%20der%20kantonalen%20Psychiatrischen%20Klinik%20Wil.md) | Grossratsbeschluss über bauliche Massnahmen in der kantonalen Psychiatrischen Klinik Wil |  | 1998-04-02 | 1998-04-02 |
+| [322.914](322.914%20Grossratsbeschluss%20%C3%BCber%20Umbau%20und%20Erneuerung%20des%20Hauses%2015%20der%20Psychiatrischen%20Klinik%20Wil.md) | Grossratsbeschluss über Umbau und Erneuerung des Hauses 15 der Psychiatrischen Klinik Wil |  | 2002-04-04 | 2002-04-04 |
+| [322.915](322.915%20Grossratsbeschluss%20%C3%BCber%20Umbau%20und%20Erneuerung%20der%20H%C3%A4user%2004%2C%2005%20und%2013%20der%20Psychiatrischen%20Klinik%20Wil.md) | Grossratsbeschluss über Umbau und Erneuerung der Häuser 04, 05 und 13 der Psychiatrischen Klinik Wil |  | 2002-04-04 | 2002-04-04 |
