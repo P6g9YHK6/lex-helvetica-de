@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [173.71](173.71%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Thal SG über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinden Wolfhalden und Lutzenberg |  | 1966-01-01 | 1966-01-01 |
 | [173.72](173.72%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Marbach über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinde Reute |  | 1966-01-01 | 1966-01-01 |
 | [173.73](173.73%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde St.Peterzell über die Pastoration und die Steuerpflicht der Katholiken der ausserrhodischen Gemeinde Schönengrund |  | 1966-01-01 | 1966-01-01 |
+| [173.74](173.74%20Regierungsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Beschl%C3%BCssen%20des%20Katholischen%20Administrationsrates%E2%80%A6.md) | Regierungsratsbeschluss über die Genehmigung von Beschlüssen des Katholischen Administrationsrates betreffend organisatorische Änderungen bei Kirchgemeinden und Kapellgenossenschaften |  | 1969-05-27 | 1969-05-27 |
