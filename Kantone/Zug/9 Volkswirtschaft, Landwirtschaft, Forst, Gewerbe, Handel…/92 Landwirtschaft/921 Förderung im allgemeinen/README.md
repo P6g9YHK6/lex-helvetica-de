@@ -1,0 +1,12 @@
+# 📂 ZG 921: Förderung im allgemeinen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [921.1](921.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Landwirtschaft%E2%80%A6%20%28EG%20Landwirtschaft%29.md) | Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht | EG Landwirtschaft | 2001-01-01 | 2001-01-01 |
+| [921.11](921.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20Landwirtschaft.md) | Verordnung zum Einführungsgesetz Landwirtschaft |  | 2001-01-01 | 2001-01-01 |
