@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [168](168%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Geuensee%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Geuensee mit ihrer Einwohnergemeinde |  | 1984-11-27 | 1984-11-27 |
 | [169](169%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Wolhusen%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Wolhusen mit ihrer Einwohnergemeinde |  | 1985-05-21 | 1985-05-21 |
 | [192](192%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20evangelisch-reformierten%20Kirche%20des%20Kantons%20Luzern.md) | Dekret über die Genehmigung der Verfassung der evangelisch-reformierten Kirche des Kantons Luzern |  | 1969-09-16 | 1969-09-16 |
+| [275](275%20Gesetz%20%C3%BCber%20das%20Arbeitsgericht%20%28AGG%29.md) | Gesetz über das Arbeitsgericht | AGG | 2003-10-01 | 2003-10-01 |
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [278](278%20Gesetz%20%C3%BCber%20die%20Schlichtungsstelle%20nach%20dem%20eidgen%C3%B6ssischen%20Gleichstellungsgesetz.md) | Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz |  | 2003-01-01 | 2003-01-01 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2002-01-01 |
