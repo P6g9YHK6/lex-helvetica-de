@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [0.172.05](0.172.05%20WTO-Abkommen%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen/) | WTO-Abkommen über das öffentliche Beschaffungswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.172.05%20WTO-Abkommen%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen/0.172.052.68%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20bestimmte%20Aspekte%20des%20%C3%B6ffentlichen%E2%80%A6%20%281999%29.md">0.172.052.68</a> Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens (mit Anhängen und Schlussakte)</details> |
 
 ## Erlasse
 
