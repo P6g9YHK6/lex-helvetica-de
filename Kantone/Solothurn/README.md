@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [2](2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/) | Zivilrecht, Zivilprozessrecht, Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilprozessrecht%2C%20Vollstreckung/23%20Vollstreckung/">23</a> Vollstreckung (1)</details> |
-| [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (1)</details> |
+| [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (2)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (1)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)</details> |
