@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [61](61%20Finanzordnung/) | Finanzordnung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Finanzordnung/610.500%20Subventionsgesetz%20%28StBG%29.md">610.500</a> Subventionsgesetz</details> |
 | [64](64%20Allgemeine%20Steuern/) | Allgemeine Steuern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Allgemeine%20Steuern/649%20Steuerabkommen/">649</a> Steuerabkommen (5)</details> |
 | [65](65%20Spezielle%20Steuern%20und%20Abgaben/) | Spezielle Steuern und Abgaben | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="65%20Spezielle%20Steuern%20und%20Abgaben/650.200%20Stempelgesetz.md">650.200</a> Stempelgesetz</details> |
 | [68](68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/) | Staatliche Liegenschaften · Materiallagerplätze · Industriegeleise | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/681%20Staatliche%20Liegenschaften/">681</a> Staatliche Liegenschaften (1)<br>📂 <a href="68%20Staatliche%20Liegenschaften%20%C2%B7%20Materiallagerpl%C3%A4tze%20%C2%B7%E2%80%A6/685%20%C3%96ffentliche%20Materiallagerpl%C3%A4tze%20%28Dreispitz%29%20%C2%B7%E2%80%A6/">685</a> Öffentliche Materiallagerplätze (Dreispitz) · Industriegeleise St. Johann (5)</details> |
