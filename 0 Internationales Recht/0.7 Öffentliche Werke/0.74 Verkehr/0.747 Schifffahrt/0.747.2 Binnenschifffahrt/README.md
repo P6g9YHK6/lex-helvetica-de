@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.747.22](0.747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/) | Schifffahrt auf Grenzgewässern | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/0.747.224%20Rhein/">0.747.224</a> Rhein (5)</details> |
+| [0.747.22](0.747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/) | Schifffahrt auf Grenzgewässern | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.747.22%20Schifffahrt%20auf%20Grenzgew%C3%A4ssern/0.747.224%20Rhein/">0.747.224</a> Rhein (6)</details> |
