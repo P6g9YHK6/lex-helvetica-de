@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [0.742.140.334.91](0.742.140.334.91%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Festsetzung%20der%20Bau%E2%80%A6%20%28Departement%20Hochsavoyen%29.md) | Übereinkunft vom 16. Dezember 1908 zwischen der Schweiz und Frankreich betreffend die Festsetzung der Bau- und Betriebsbedingungen einer Eisenbahn zwischen Martigny (Kanton Wallis) und Chamonix (Departement Hochsavoyen) |  | 1909-11-12 | 1909-11-12 ([AS 25 777](https://fedlex.data.admin.ch/eli/oc/25/777_831_770)) |
 | [0.742.140.334.93](0.742.140.334.93%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20den%20Anschluss%20der%20Eisenbahn%20Genf-Annemasse%E2%80%A6%20%281881%29.md) | Übereinkunft vom 14. Juni 1881 zwischen der Schweiz und Frankreich betreffend den Anschluss der Eisenbahn Genf-Annemasse an das savoyische Bahnnetz bei Annemasse |  | 1882-06-12 | 1882-06-12 ([AS 6 526](https://fedlex.data.admin.ch/eli/oc/6/526_462_526)) |
+| [0.742.140.334.94](0.742.140.334.94%20Staatsvertrag%20mit%20Frankreich%20betreffend%20die%20Zufahrtslinien%20zum%20Simplon%20%281909%29.md) | Staatsvertrag vom 18. Juni 1909 zwischen der Schweiz und Frankreich betreffend die Zufahrtslinien zum Simplon |  | 1909-12-31 | 1909-12-31 ([AS 26 11](https://fedlex.data.admin.ch/eli/oc/26/11_10_11)) |
 | [0.742.140.334.95](0.742.140.334.95%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Erstellung%20einer%20Eisenbahn%20von%20Besan%C3%A7on%20nach%20Locle%E2%80%A6%20%281881%29.md) | Übereinkunft vom 14. Juni 1881 zwischen der Schweiz und Frankreich betreffend die Erstellung einer Eisenbahn von Besançon nach Locle, über Morteau und den Col-des-Roches |  | 1882-06-12 | 1882-06-12 ([AS 6 541](https://fedlex.data.admin.ch/eli/oc/6/541_470_541)) |
