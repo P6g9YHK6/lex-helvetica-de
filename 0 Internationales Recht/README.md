@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.1](0.1%20Internationales%20Recht%20im%20Allgemeinen/) | Internationales Recht im Allgemeinen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.13%20Eidgenossenschaft/">0.13</a> Eidgenossenschaft. Kantone. Nachbarstaaten (2)<br>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.14%20Staatsangeh%C3%B6rigkeit/">0.14</a> Staatsangehörigkeit. Niederlassung und Aufenthalt (2)</details> |
+| [0.1](0.1%20Internationales%20Recht%20im%20Allgemeinen/) | Internationales Recht im Allgemeinen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.13%20Eidgenossenschaft/">0.13</a> Eidgenossenschaft. Kantone. Nachbarstaaten (2)<br>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.14%20Staatsangeh%C3%B6rigkeit/">0.14</a> Staatsangehörigkeit. Niederlassung und Aufenthalt (3)</details> |
 | [0.2](0.2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.2%20Privatrecht/0.21%20Personen-%2C%20Familien-%2C%20Erb-%20und%20Sachenrecht/">0.21</a> Personen-, Familien-, Erb- und Sachenrecht (1)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (1)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (2)</details> |
