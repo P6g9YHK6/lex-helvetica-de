@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
 | [213.71](213.71%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandverordnung%29.md) | Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandverordnung | 1989-01-01 | 1989-01-01 |
 | [213.711](213.711%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Sch%C3%A4tzungsreglement.md) | Ausführungsbestimmungen über das Schätzungsreglement |  | 1989-01-01 | 1989-01-01 |
+| [213.81](213.81%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Vollziehungsverordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1998-07-01 | 1998-07-01 ([OW OGS 1997, 113 - LB XXIV, 443](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1387/pdf_file)) |
