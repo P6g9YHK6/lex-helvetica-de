@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [421.180](421.180%20Verordnung%20%C3%BCber%20die%20Promotion%20an%20den%20Volksschulen%20des%20Kantons%20Graub%C3%BCnden%20%28Promotionsverordnung%29.md) | Verordnung über die Promotion an den Volksschulen des Kantons Graubünden | Promotionsverordnung | 2001-08-01 | 2001-08-01 |
+| [421.200](421.200%20Verordnung%20%C3%BCber%20das%20%C3%9Cbertrittsverfahren%20in%20die%20Volksschul-Oberstufe%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung über das Übertrittsverfahren in die Volksschul-Oberstufe | Übertrittsverordnung | 2004-10-15 | 2004-10-15 |
 | [421.210](421.210%20Verordnung%20%C3%BCber%20die%20Talschaftssekundarschulen%20mit%20m%C3%B6glicher%20gymnasialer%20Vorbildung.md) | Verordnung über die Talschaftssekundarschulen mit möglicher gymnasialer Vorbildung |  | 1999-08-01 | 1999-08-01 |
 | [421.300](421.300%20Verordnung%20%C3%BCber%20den%20Bau%20und%20die%20Einrichtung%20von%20Schul-%20und%20Schulsportanlagen%20%28Schulbauverordnung%29.md) | Verordnung über den Bau und die Einrichtung von Schul- und Schulsportanlagen | Schulbauverordnung | 2004-04-01 | 2004-04-01 |
 | [421.350](421.350%20Verordnung%20%C3%BCber%20die%20Fort-%20und%20Weiterbildung%20von%20Lehrpersonen%20der%20Volksschule%20und%20des%20Kindergartens.md) | Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens |  | 2001-08-01 | 2001-08-01 |
