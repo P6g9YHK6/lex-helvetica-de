@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [731](731%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Entsch%C3%A4digungen%20aus%20vorbereitenden%20Enteignungshandlungen.md) | Beschluss über die Zuständigkeit für Entschädigungen aus vorbereitenden Enteignungshandlungen |  | 1971-03-18 | 1971-03-19 |
+| [733a](733a%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2004-11-30 | 2004-11-30 ([LU 2004-106](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1208/pdf_file)) |
