@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [I](I%20R%C3%B6misch-katholische%20Kirche/) | Römisch-katholische Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20R%C3%B6misch-katholische%20Kirche/189%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Verfassung%20der%20r%C3%B6misch-katholischen%20Landeskirche%20des%20Kantons%20Luzern.md">189</a> Dekret über die Genehmigung der Verfassung der römisch-katholischen Landeskirche des Kantons Luzern</details> |
 | [III](III%20Christkatholische%20Kirche/) | Christkatholische Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Christkatholische%20Kirche/195%20Dekret%20%C3%BCber%20die%20Genehmigung%20der%20Organisation%20der%20christkatholischen%20Kirchgemeinde%20Luzern.md">195</a> Dekret über die Genehmigung der Organisation der christkatholischen Kirchgemeinde Luzern vom 15. März 1953</details> |
