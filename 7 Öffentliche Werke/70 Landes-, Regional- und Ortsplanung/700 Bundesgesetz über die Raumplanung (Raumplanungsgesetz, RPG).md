@@ -3,8 +3,8 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20000901/de"
-version_date: "2000-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/de"
+version_date: "2003-06-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 22. August 2000)
+vom 22. Juni 1979 (Stand am 13. Mai 2003)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -65,12 +65,7 @@ beschliesst:
 <sup>3</sup> Die Siedlungen sind nach den Bedürfnissen der Bevölkerung zu gestalten und in ihrer Ausdehnung zu begrenzen. Insbesondere sollen
 
 - a. Wohn- und Arbeitsgebiete einander zweckmässig zugeordnet und durch das öffentliche Verkehrsnetz hinreichend erschlossen sein;
-
-| b. | Wohngebiete | vor | schädlichen | oder | lästigen | Einwirkungen | wie |
-|---|---|---|---|---|---|---|---|
-
-Luftverschmutzung, Lärm und Erschütterungen möglichst verschont werden;
-
+- b. Wohngebiete vor schädlichen oder lästigen Einwirkungen wie Luftverschmutzung, Lärm und Erschütterungen möglichst verschont werden;
 - c. Rad- und Fusswege erhalten und geschaffen werden;
 - d. günstige Voraussetzungen für die Versorgung mit Gütern und Dienstleistungen sichergestellt sein;
 - e. Siedlungen viele Grünflächen und Bäume enthalten.
@@ -400,13 +395,7 @@ Grundsätze der Koordination
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-Beiträge an Kosten von Richtplänen
-
-<sup>1</sup> Der Bund gewährt im Rahmen der bewilligten Kredite Beiträge bis zu 30 Prozent der Kosten von Richtplänen.
-
-<sup>2</sup> Die Bundesversammlung bewilligt die finanziellen Mittel mit einem mehrjährigen Verpflichtungskredit.
-
-[^art_28-1]: Fassung gemäss Anhang Ziff. 14 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_28-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965).
 
 ### Art. 29 Beiträge an Entschädigungen für Schutzmassnahmen <a id="art-29"></a>
 
@@ -426,7 +415,7 @@ Die Kantone bezeichnen eine Fachstelle für Raumplanung.
 
 Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
 
-[^art_32-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^art_32-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
 
 ## 5. Titel: Rechtsschutz
 
