@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Bundeskriminalpolizei%20%28JANUS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2002 96](https://fedlex.data.admin.ch/eli/oc/2002/19)) |
 | [361.1](361.1%20Verordnung%20%C3%BCber%20das%20DNA-Profil-Informationssystem%20%28EDNA-Verordnung%29.md) | Verordnung vom 31. Mai 2000 über das DNA-Profil-Informationssystem (EDNA-Verordnung) |  | 2000-07-01 | 2002-01-01 ([AS 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2002-01-01 ([AS 2002 111](https://fedlex.data.admin.ch/eli/oc/2002/20)) |
+| [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20erkennungsdienstlicher%20Daten.md) | Verordnung über die Bearbeitung erkennungsdienstlicher Daten |  | 2002-01-01 | 2002-01-01 ([AS 2002 171](https://fedlex.data.admin.ch/eli/oc/2002/30)) |
