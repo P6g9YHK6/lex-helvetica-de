@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.432.2](211.432.2%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28VAV%29.md) | Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV) | VAV | 1993-01-01 | 2003-04-01 ([AS 2003 507](https://fedlex.data.admin.ch/eli/oc/2003/111)) |
+| [211.432.21](211.432.21%20Technische%20Verordnung%20des%20VBS%20%C3%BCber%20die%20amtliche%20Vermessung%20%28TVAV%29.md) | Technische Verordnung des VBS vom 10. Juni 1994 über die amtliche Vermessung (TVAV) | TVAV | 1994-07-01 | 2003-04-01 ([AS 2003 514](https://fedlex.data.admin.ch/eli/oc/2003/112)) |
