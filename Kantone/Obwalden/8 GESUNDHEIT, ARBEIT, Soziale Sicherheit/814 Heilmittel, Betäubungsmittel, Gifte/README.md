@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [814.11](814.11%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Heilmittel.md) | Interkantonale Vereinbarung über die Kontrolle der Heilmittel |  | 1971-09-24 | 1971-09-24 |
 | [814.111](814.111%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20revidierten%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zur revidierten Interkantonalen Vereinbarung über die Kontrolle der Heilmittel |  | 1971-09-24 | 1971-09-24 |
+| [814.112](814.112%20Regulativ%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Heilmittel.md) | Regulativ über die Ausführung der Interkantonalen Vereinbarung über die Kontrolle der Heilmittel |  | 1990-07-01 | 1990-07-01 |
 | [814.411](814.411%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20den%20Verkehr%20mit%20Giften.md) | Ausführungsbestimmungen zum Bundesgesetz über den Verkehr mit Giften |  | 1973-11-19 | 1973-11-19 ([OW OGS 1974, 079 - LB XIV, 285](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3347/pdf_file)) |
 | [814.711](814.711%20Verf%C3%BCgung%20betreffend%20den%20Verkauf%20und%20die%20Verwendung%20von%20Sch%C3%A4dlingsbek%C3%A4mpfungsmitteln.md) | Verfügung betreffend den Verkauf und die Verwendung von Schädlingsbekämpfungsmitteln |  | 1969-03-11 | 1969-03-11 |
