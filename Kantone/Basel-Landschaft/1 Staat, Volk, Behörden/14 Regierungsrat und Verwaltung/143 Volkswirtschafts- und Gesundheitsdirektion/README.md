@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [143.12](143.12%20Dienstordnung%20des%20Direktionssekretariates%20der%20Volkswirtschafts-%20und%20Sanit%C3%A4tsdirektion.md) | Dienstordnung des Direktionssekretariates der Volkswirtschafts- und Sanitätsdirektion |  | 2002-01-01 | 2002-01-01 |
 | [143.21](143.21%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Industrie%2C%20Gewerbe%20und%20Arbeit.md) | Dienstordnung des Amtes für Industrie, Gewerbe und Arbeit |  | 1996-12-01 | 1996-12-01 |
 | [143.22](143.22%20Dienstordnung%20des%20Forstamtes%20beider%20Basel.md) | Dienstordnung des Forstamtes beider Basel |  | 1996-06-11 | 1996-06-11 |
 | [143.24](143.24%20Dienstordnung%20des%20Landwirtschaftlichen%20Zentrums%20Ebenrain.md) | Dienstordnung des Landwirtschaftlichen Zentrums Ebenrain |  | 2000-07-01 | 2000-07-01 |
