@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
+![Erlasse: 71](https://img.shields.io/badge/Erlasse-71-A3261F)
 
 ## Bereiche
 
@@ -75,6 +75,7 @@
 | [0.142.116.369](0.142.116.369%20%C3%9Cbereinkunft%20mit%20den%20Niederlanden%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20der%20beidseitigen%20Staatsangeh%C3%B6rigen%20%281910%29.md) | Übereinkunft vom 7. Mai 1910 zwischen der Schweiz und den Niederlanden über die Rückübernahme der beidseitigen Staatsangehörigen |  | 1912-01-03 | 1912-01-03 ([AS 28 35](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
 | [0.142.116.451](0.142.116.451%20Freundschaftsvertrag%20mit%20der%20Republik%20der%20Philippinen%20%28mit%20Schlussprotokoll%29.md) | Freundschaftsvertrag vom 30. August 1956 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen (mit Schlussprotokoll) |  | 1957-12-09 | 1957-12-09 ([AS 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.545](0.142.116.545%20Notenaustausch%20mit%20Portugal%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281975%29.md) | Notenaustausch vom 1. Juli 1975 zwischen der Schweiz und Portugal über die gegenseitige Aufhebung der Visumpflicht |  | 1975-08-01 | 1986-02-01 ([AS 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
+| [0.142.116.546](0.142.116.546%20Briefwechsel%20mit%20Portugal%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281990%29.md) | Briefwechsel vom 12. April 1990 zwischen der Schweiz und Portugal über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einer ordnungsgemässen und ununterbrochenen Aufenthaltsdauer von fünf Jahren |  | 1990-07-01 | 1990-07-01 ([AS 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.631](0.142.116.631%20Niederlassungsabkommen%20mit%20Rum%C3%A4nien%20%28mit%20Unterzeichnungsprotokoll%29.md) | Niederlassungsabkommen vom 19. Juli 1933 zwischen der Schweiz und Rumänien (mit Unterzeichnungsprotokoll) |  | 1934-08-25 | 1934-08-25 ([AS 50 618](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.117.147](0.142.117.147%20Vereinbarung%20mit%20Schweden%20%C3%BCber%20die%20Zulassung%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 16. März 1948 zwischen der Schweiz und Schweden über die Zulassung von Stagiaires |  | 1948-03-16 | 1948-03-16 ([AS 1985 1251](https://fedlex.data.admin.ch/eli/oc/1985/1251_1251_1251)) |
 | [0.142.117.271](0.142.117.271%20Notenaustausch%20betreffend%20die%20Anerkennung%20Syriens%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Syriens |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
