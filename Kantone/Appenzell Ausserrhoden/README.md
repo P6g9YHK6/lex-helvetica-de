@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [2](2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/) | Zivilrecht, Zivilrechtspflege, Vollstreckung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/21%20Erg%C3%A4nzungs-%20und%20Ausf%C3%BChrungserlasse%20zum%20ZGB/">21</a> Ergänzungs- und Ausführungserlasse zum ZGB (2)</details> |
-| [4](4%20Erziehung%2C%20Kultur/) | Erziehung, Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%2C%20Kultur/42%20Kultur/">42</a> Kultur (1)</details> |
+| [4](4%20Erziehung%2C%20Kultur/) | Erziehung, Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung%2C%20Kultur/42%20Kultur/">42</a> Kultur (2)</details> |
 | [5](5%20Landesverteidigung%2C%20Polizei/) | Landesverteidigung, Polizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung%2C%20Polizei/51%20Landesverteidigung/">51</a> Landesverteidigung (1)</details> |
 | [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/) | Bauwesen, öffentliche Werke, Energie und Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Energie%20und%20Verkehr/74%20Wasserbau%20und%20Wasserwirtschaft/">74</a> Wasserbau und Wasserwirtschaft (1)</details> |
