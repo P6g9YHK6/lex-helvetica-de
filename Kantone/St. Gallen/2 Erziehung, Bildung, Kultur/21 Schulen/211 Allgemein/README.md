@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [211.31](211.31%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
 | [211.401](211.401%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20von%20Kursen%20zur%20Ausbildung%20von%20Kinderg%C3%A4rtnerinnen%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch von Kursen zur Ausbildung von Kindergärtnerinnen und Primarlehrern |  | 1991-02-12 | 1991-02-12 |
 | [211.53](211.53%20Regierungsbeschluss%20%C3%BCber%20die%20Bemessung%20der%20Stipendien%20und%20Studiendarlehen.md) | Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen |  | 1995-08-01 | 1995-08-01 |
+| [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
 | [212.3](212.3%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars |  | 1991-04-01 | 1991-04-01 |
 | [212.31](212.31%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars%20f%C3%BCr%20den%20ausserordentlichen%20Lehrgang.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars für den ausserordentlichen Lehrgang |  | 1990-08-21 | 1990-08-21 |
