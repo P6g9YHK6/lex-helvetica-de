@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [442.100](442.100%20Finanzordnung%20der%20Universit%C3%A4t%20Basel.md) | Finanzordnung der Universität Basel |  | 2003-06-22 | 2003-06-22 |
 | [442.200](442.200%20Vereinbarung%20zwischen%20dem%20Bund%20und%20den%20Universit%C3%A4tskantonen%20%C3%BCber%20die%20Zusammenarbeit%20im%20universit%C3%A4ren%E2%80%A6.md) | Vereinbarung zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich |  | 2001-01-01 | 2001-01-01 |
 | [442.300](442.300%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
 | [442.350](442.350%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2000-12-31 | 2000-12-31 |
