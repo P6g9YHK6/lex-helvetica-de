@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [164.680](164.680%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Institut%20f%C3%BCr%20Spezielle%20P%C3%A4dagogik%E2%80%A6%20%28ISP%29.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Institut für Spezielle Pädagogik und Psychologie (ISP) |  | 1972-12-12 | 1972-12-12 |
+| [164.700](164.700%20Verordnung%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Lehrauftr%C3%A4ge%20am%20Turnlehrerkurs%20der%20Universit%C3%A4t%20Basel.md) | Verordnung betreffend die Entschädigung für Lehraufträge am Turnlehrerkurs der Universität Basel |  | 1973-01-16 | 1973-01-16 |
