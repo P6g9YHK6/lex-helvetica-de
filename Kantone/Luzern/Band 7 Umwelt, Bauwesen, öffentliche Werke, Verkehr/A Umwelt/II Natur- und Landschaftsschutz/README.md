@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [167a](167a%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Nottwil%20mit%20ihrer%20Einwohnergemeinde.md) | Grossratsbeschluss über die Vereinigung der Bürgergemeinde Nottwil mit ihrer Einwohnergemeinde |  | 1986-09-16 | 1986-09-16 |
 | [167b](167b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Neudorf%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Neudorf mit ihrer Einwohnergemeinde |  | 1990-10-23 | 1990-10-23 |
 | [168a](168a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Hildisrieden%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Hildisrieden mit ihrer Einwohnergemeinde |  | 1987-06-30 | 1987-06-30 |
+| [168b](168b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Oberkirch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Oberkirch mit ihrer Einwohnergemeinde |  | 1992-09-08 | 1992-09-08 |
 | [169a](169a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Rickenbach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Rickenbach mit ihrer Einwohnergemeinde |  | 1988-03-15 | 1988-03-15 |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
 | [711g](711g%20Verordnung%20zum%20Schutze%20des%20Tutensees%20und%20seiner%20Umgebung%20in%20der%20Gemeinde%20Menznau.md) | Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau |  | 1970-12-01 | 1970-12-01 |
