@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Bereiche
 
@@ -28,6 +28,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [400.111](400.111%20Standeskommissionsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Zahnbehandlung%20der%20Schulkinder%20%E2%80%A6.md) | Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder --> 411.511 |  | 2004-08-16 | 2004-08-16 |
 | [400.910](400.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20--%20411.910.md) | Konkordat über die Schulkoordination --> 411.910 |  | 1970-12-07 | 1970-12-07 |
 | [400.911](400.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20--%20411.911.md) | Grossratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination --> 411.911 |  | 1985-01-01 | 1985-01-01 |
 | [400.920](400.920%20Interkantonale%20Fachschulvereinbarung%20--%20413.910%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung --> 413.910 | FSV | 2000-08-01 | 2000-08-01 |
