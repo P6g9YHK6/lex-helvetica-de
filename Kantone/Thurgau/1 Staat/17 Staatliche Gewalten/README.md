@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [171](171%20Grosser%20Rat/) | Grosser Rat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="171%20Grosser%20Rat/171.12%20Reglement%20des%20Grossen%20Rates%20%C3%BCber%20das%20Begnadigungsverfahren.md">171.12</a> Reglement des Grossen Rates über das Begnadigungsverfahren</details> |
 | [172](172%20Regierungsrat/) | Regierungsrat. Verwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="172%20Regierungsrat/172.52%20Regierungsratsbeschluss%20betreffend%20Stellvertretungsdienst%20der%20Bezirks%C3%A4mter.md">172.52</a> Regierungsratsbeschluss betreffend Stellvertretungsdienst der Bezirksämter</details> |
 | [173](173%20Richterliche%20Beh%C3%B6rden/) | Richterliche Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="173%20Richterliche%20Beh%C3%B6rden/173.2%20Verwaltungsrechtspflege/">173.2</a> Verwaltungsrechtspflege (1)</details> |
+| [176](176%20Anwaltswesen/) | Anwaltswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="176%20Anwaltswesen/176.3%20Verordnung%20des%20Obergerichtes%20%C3%BCber%20den%20Anwaltstarif%20f%C3%BCr%20Zivil-%20und%20Strafsachen.md">176.3</a> Verordnung des Obergerichtes über den Anwaltstarif für Zivil- und Strafsachen<br>📄 <a href="176%20Anwaltswesen/176.6%20Verordnung%20des%20Verwaltungsgerichtes%20%C3%BCber%20den%20Anwaltstarif%20f%C3%BCr%20Streitigkeiten%20vor%E2%80%A6.md">176.6</a> Verordnung des Verwaltungsgerichtes über den Anwaltstarif für Streitigkeiten vor dem Verwaltungsgericht</details> |
