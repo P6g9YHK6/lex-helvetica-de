@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [751.1](751.1%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung%20%28GNG%29.md) | Gesetz über die Gewässernutzung | GNG | 1999-04-01 | 1999-04-01 |
 | [751.11](751.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gew%C3%A4ssernutzung.md) | Vollzugsverordnung zum Gesetz über die Gewässernutzung |  | 1996-08-01 | 1996-08-01 |
+| [751.12](751.12%20Verordnung%20%C3%BCber%20Nutzungsentsch%C3%A4digungen%20und%20Geb%C3%BChren%20f%C3%BCr%20Bewilligungen%20nach%20dem%20Gesetz%E2%80%A6.md) | Verordnung über Nutzungsentschädigungen und Gebühren für Bewilligungen nach dem Gesetz über die Gewässernutzung |  | 2002-01-01 | 2002-01-01 |
 | [751.13](751.13%20Verordnung%20%C3%BCber%20den%20Materialbezug%20aus%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md) | Verordnung über den Materialbezug aus öffentlichen Gewässern |  | 1996-01-15 | 1996-01-15 |
 | [751.51](751.51%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20St.Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone Thurgau und St.Gallen über den Bau und Betrieb einer zentralen Wasserversorgung durch den Zweckverband Regionalwasserversorgung Mittelthurgau-Süd |  | 1974-08-13 | 1974-08-13 |
 | [751.52](751.52%20Vertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%E2%80%A6.md) | Vertrag zwischen den Regierungen der Kantone St.Gallen und Thurgau über den Bau und Betrieb einer Wasserversorgungsanlage in der Gemeinde Niederbüren durch den Zweckverband Pumpwerk Grueben |  | 1975-02-11 | 1975-02-11 |
