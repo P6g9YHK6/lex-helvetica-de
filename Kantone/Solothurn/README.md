@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
+![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,6 @@
 | [4](4%20Schule%2C%20Kirche%2C%20Kultur/) | Schule, Kirche, Kultur | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/41%20Schule/">41</a> Schule (2)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/42%20Kirche/">42</a> Kirche (17)<br>📂 <a href="4%20Schule%2C%20Kirche%2C%20Kultur/43%20Kultur/">43</a> Kultur (5)</details> |
 | [5](5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/) | Polizei, Militär, Zivilschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/51%20Polizei/">51</a> Polizei (4)<br>📂 <a href="5%20Polizei%2C%20Milit%C3%A4r%2C%20Zivilschutz/52%20Milit%C3%A4r/">52</a> Militär (1)</details> |
 | [6](6%20Finanzen%2C%20Regalien/) | Finanzen, Regalien | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%2C%20Regalien/61%20Finanzen/">61</a> Finanzen (12)<br>📂 <a href="6%20Finanzen%2C%20Regalien/62%20Regalien/">62</a> Regalien (1)</details> |
-| [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/71%20Bauwesen/">71</a> Bauwesen (2)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (4)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/73%20Verkehr/">73</a> Verkehr (10)</details> |
+| [7](7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/) | Bauwesen, öffentliche Werke, Verkehr | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/71%20Bauwesen/">71</a> Bauwesen (2)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (4)<br>📂 <a href="7%20Bauwesen%2C%20%C3%B6ffentliche%20Werke%2C%20Verkehr/73%20Verkehr/">73</a> Verkehr (11)</details> |
 | [8](8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/) | Gesundheit, Arbeit, Sozialrecht | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/81%20Gesundheit/">81</a> Gesundheit (2)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/82%20Arbeit/">82</a> Arbeit (2)<br>📂 <a href="8%20Gesundheit%2C%20Arbeit%2C%20Sozialrecht/83%20Sozialrecht/">83</a> Sozialrecht (6)</details> |
 | [9](9%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/92%20Landwirtschaft/">92</a> Landwirtschaft (3)</details> |
