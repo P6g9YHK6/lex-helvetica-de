@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -41,3 +41,4 @@
 | [0.748.131.934.92](0.748.131.934.92%20Franz%C3%B6sisch-schweizerischer%20Staatsvertrag%20%C3%BCber%20den%20Bau%20und%20Betrieb%20des%20Flughafens%E2%80%A6%20%281949%29.md) | Französisch-schweizerischer Staatsvertrag vom 4. Juli 1949 über den Bau und Betrieb des Flughafens Basel-Mülhausen in Blotzheim |  | 1950-11-25 | 1971-02-25 ([AS 1950 1297](https://fedlex.data.admin.ch/eli/oc/1950/1297_1333_1311)) |
 | [0.748.131.934.923](0.748.131.934.923%20Notenwechsel%20betreffend%20Erhebung%20der%20Umsatzsteuer%20auf%20den%20Bau-%20und%20Einrichtungsarbeiten%E2%80%A6%20%281965%29.md) | Notenwechsel vom 15. Mai 1965 betreffend Erhebung der Umsatzsteuer auf den Bau- und Einrichtungsarbeiten des Flughafens Basel-Mülhausen |  | 1965-05-15 | 1965-05-15 ([AS 1965 779](https://fedlex.data.admin.ch/eli/oc/1965/779_784_780)) |
 | [0.748.213.11](0.748.213.11%20%C3%9Cbereinkommen%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%20Luftfahrzeuge%20%281960%29.md) | Übereinkommen vom 22. April 1960 über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1961-10-20 | 1972-06-01 ([AS 1961 911](https://fedlex.data.admin.ch/eli/oc/1961/911_928_948)) |
+| [0.748.213.193.36](0.748.213.193.36%20Vereinbarung%20mit%20den%20Vereinigten%20Staaten%20von%20Amerika%20%C3%BCber%20Luftt%C3%BCchtigkeitsausweise%20eingef%C3%BChrter%E2%80%A6%20%281961%29.md) | Vereinbarung vom 13. Oktober 1961 zwischen der Schweiz und den Vereinigten Staaten von Amerika über Lufttüchtigkeitsausweise eingeführter Luftfahrzeuge |  | 1962-11-21 | 1977-01-07 ([AS 1962 1613](https://fedlex.data.admin.ch/eli/oc/1962/1613_1671_1693)) |
