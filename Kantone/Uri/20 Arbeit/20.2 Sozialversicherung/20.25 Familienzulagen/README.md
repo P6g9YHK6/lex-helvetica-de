@@ -1,0 +1,12 @@
+# 📂 UR 20.25: Familienzulagen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [20.2511](20.2511%20Gesetz%20%C3%BCber%20die%20Familienzulagen%20%28FZG%29.md) | Gesetz über die Familienzulagen | FZG | 1995-06-01 | 1995-06-01 |
+| [20.2521](20.2521%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Familienzulagen%20in%20der%20Landwirtschaft.md) | Verordnung zum Bundesgesetz über die Familienzulagen in der Landwirtschaft |  | 1995-06-01 | 1995-06-01 |
