@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [162.110](162.110%20%C3%9Cbergangsverordnung%20zum%20Personalgesetz%20%28VPG%29.md) | Übergangsverordnung zum Personalgesetz | VPG | 2000-07-01 | 2000-07-01 |
 | [162.130](162.130%20Verordnung%20betreffend%20den%20Wohnsitz%20von%20Beamten%20und%20Angestellten.md) | Verordnung betreffend den Wohnsitz von Beamten und Angestellten |  | 1969-02-04 | 1969-02-04 |
 | [162.300](162.300%20Grossratsbeschluss%20betreffend%20Abbitte%20der%20von%20der%20Gesamtheit%20der%20Stimmberechtigten%20gew%C3%A4hlten%E2%80%A6.md) | Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen |  | 2000-07-01 | 2000-07-01 |
+| [162.500](162.500%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz.md) | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz |  | 2000-07-01 | 2000-07-01 |
 | [162.810](162.810%20Verordnung%20betreffend%20die%20Anstellungsbedingungen%20der%20Assistenten%20und%20Hilfsassistenten%E2%80%A6.md) | Verordnung betreffend die Anstellungsbedingungen der Assistenten und Hilfsassistenten an den Anstalten, Instituten und Seminaren der Universität Basel |  | 1997-01-14 | 1997-01-14 |
 | [162.840](162.840%20Verordnung%20betreffend%20Praktikumsstellen%20f%C3%BCr%20postgraduierte%20klinische%20Psychologinnen%20und%20Psychologen%E2%80%A6.md) | Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt |  | 2000-07-01 | 2000-07-01 |
