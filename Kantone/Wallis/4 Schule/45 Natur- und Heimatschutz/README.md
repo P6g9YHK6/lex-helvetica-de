@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [451.115](451.115%20Entscheid%20betreffend%20den%20Schutz%20des%20Landschaftsbildes%20vom%20Burgh%C3%BCgel%20in%20Raron.md) | Entscheid betreffend den Schutz des Landschaftsbildes vom Burghügel in Raron |  | 1963-10-18 | 1963-10-18 |
 | [451.116](451.116%20Entscheid%20betreffend%20den%20Schutz%20des%20Landschaftsbildes%20der%20Kapelle%20in%20Bettmeralp.md) | Entscheid betreffend den Schutz des Landschaftsbildes der Kapelle in Bettmeralp |  | 1970-06-17 | 1970-06-17 |
 | [451.117](451.117%20Entscheid%20f%C3%BCr%20den%20Schutz%20der%20pal%C3%A4ontologischen%20Landschaft%20von%20Vieux-Emosson.md) | Entscheid für den Schutz der paläontologischen Landschaft von Vieux-Emosson |  | 1987-01-01 | 1987-01-01 |
+| [451.118](451.118%20Entscheid%20betreffend%20den%20Schutz%20der%20Landschaft%20von%20Borgne.md) | Entscheid betreffend den Schutz der Landschaft von Borgne |  | 1987-01-01 | 1987-01-01 |
 | [451.313](451.313%20Entscheid%20womit%20das%20Pfl%C3%BCcken%20der%20Adonis%20vernalis%20%28Fr%C3%BChlingsteufelsauge%29%20auf%20Gebiet%20der%20Gemeinde%E2%80%A6.md) | Entscheid womit das Pflücken der Adonis vernalis (Frühlingsteufelsauge) auf Gebiet der Gemeinde Turtmann vollständig verboten wird |  | 1944-04-16 | 1944-04-16 |
 | [451.314](451.314%20Entscheid%20betreffend%20den%20Schutz%20der%20Schwefel-%20und%20Alpenanemonen%20sowie%20der%20Enzianpflanzen%20jeder%E2%80%A6.md) | Entscheid betreffend den Schutz der Schwefel- und Alpenanemonen sowie der Enzianpflanzen jeder Gattung in der nachstehend bezeichneten Gegend auf Gebiet der Gemeinden Lens, Chermignon, Montana, Randogne und Icogne |  | 1959-03-22 | 1959-03-22 |
 | [451.320](451.320%20Entscheid%20betreffend%20den%20Schutz%20des%20Sumpfgebietes%20von%20Poutafontanaz.md) | Entscheid betreffend den Schutz des Sumpfgebietes von Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
