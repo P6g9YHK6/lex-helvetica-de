@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [481.15](481.15%20Regierungsratsverordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Regierungsratsverordnung über Ordnungsbussen im Strassenverkehr |  | 1980-10-01 | 1980-10-01 |
 | [481.16](481.16%20Verordnung%20%C3%BCber%20Betriebswegweiser%2C%20andere%20besondere%20Wegweiser%20und%20Hinweissignal.md) | Verordnung über Betriebswegweiser, andere besondere Wegweiser und Hinweissignal |  | 1997-01-01 | 1997-01-01 |
 | [481.5](481.5%20Vereinbarung%20betreffend%20die%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung betreffend die Motorfahrzeugprüfstation beider Basel |  | 1979-01-09 | 1979-01-09 |
+| [481.51](481.51%20Vereinbarung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Motorfahrzeugpr%C3%BCfstation%20beider%20Basel.md) | Vereinbarung über die Gebühren der Motorfahrzeugprüfstation beider Basel |  | 2005-01-01 | 2005-01-01 |
 | [481.52](481.52%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
 | [483.1](483.1%20Dekret%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Personennahverkehr%20%28Angebotsdekret%29.md) | Dekret über das Angebot im öffentlichen Personennahverkehr | Angebotsdekret | 1998-01-01 | 1998-01-01 |
 | [485](485%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1973-06-18 | 1973-06-18 |
