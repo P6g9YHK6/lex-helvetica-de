@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [380.111](380.111%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Sozialhilfe%20%28Sozialhilfeverordnung%2C%20ShV%29.md) | Vollziehungsverordnung zum Gesetz über die Sozialhilfe | Sozialhilfeverordnung, ShV | 1999-01-01 | 1999-01-01 |
 | [380.200](380.200%20Gesetz%20%C3%BCber%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20f%C3%BCr%20Kinder.md) | Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder |  | 1987-01-01 | 1987-01-01 |
+| [381.111](381.111%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Hilfe%20an%20Opfer%20von%20Straftaten.md) | Vollzugsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten |  | 1999-01-01 | 1999-01-01 |
