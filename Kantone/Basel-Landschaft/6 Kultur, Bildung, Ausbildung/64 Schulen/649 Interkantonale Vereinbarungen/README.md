@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [649.1](649.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination%20%28Schulkonkordat%29.md) | Konkordat über die Schulkoordination | Schulkonkordat | 1970-12-14 | 1970-12-14 |
+| [649.211](649.211%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Neukonzeption%E2%80%A6.md) | Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft über die Neukonzeption von Brückenangeboten |  | 2000-08-14 | 2000-08-14 |
 | [649.212](649.212%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
 | [649.221](649.221%20Vertrag%20%C3%BCber%20die%20Aufnahme%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20des%20Kantons%20Aargau%20an%20basellandschaftlichen%E2%80%A6.md) | Vertrag über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien |  | 1997-08-01 | 1997-08-01 |
 | [649.5](649.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
