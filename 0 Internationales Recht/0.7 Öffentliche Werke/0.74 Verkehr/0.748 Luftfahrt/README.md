@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.748.127.191.14](0.748.127.191.14%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Afghanistan%20%C3%BCber%20Luftverkehrslinien%20%281961%29.md) | Abkommen vom 27. September 1961 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Afghanistan über Luftverkehrslinien |  | 1963-08-25 | 1963-08-25 ([AS 1963 411](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
+| [0.748.127.191.27](0.748.127.191.27%20Abkommen%20mit%20Algerien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281963%29.md) | Abkommen vom 18. Juni 1963 zwischen der Schweiz und Algerien über den regelmässigen Luftverkehr |  | 1967-06-13 | 1967-06-13 ([AS 1967 1061](https://fedlex.data.admin.ch/eli/oc/1967/1061_1101_1095)) |
 | [0.748.127.191.63](0.748.127.191.63%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20den%20Luftverkehr%20%281949%29.md) | Vereinbarung vom 19. Dezember 1949 zwischen der Schweiz und Österreich über den Luftverkehr |  | 1949-12-19 | 1949-12-19 ([AS 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.72](0.748.127.191.72%20Abkommen%20%C3%BCber%20Luftverkehrslinien%20mit%20Belgien%20%281960%29.md) | Abkommen vom 24. März 1960 über Luftverkehrslinien zwischen der Schweiz und Belgien |  | 1961-11-27 | 1961-11-27 ([AS 1961 1067](https://fedlex.data.admin.ch/eli/oc/1961/1067_1089_1115)) |
 | [0.748.127.193.72](0.748.127.193.72%20Provisorische%20Vereinbarung%20mit%20Griechenland%20betreffend%20Luftverkehrslinien%20%281948%29.md) | Provisorische Vereinbarung vom 26. Mai 1948 zwischen der Schweiz und Griechenland betreffend Luftverkehrslinien |  | 1948-05-26 | 1948-05-26 ([AS 1949 521](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
