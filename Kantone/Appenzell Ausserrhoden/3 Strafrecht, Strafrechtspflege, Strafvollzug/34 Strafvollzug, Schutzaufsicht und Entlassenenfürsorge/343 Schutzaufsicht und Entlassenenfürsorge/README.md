@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [343.1](343.1%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht%20%C3%BCber%20entlassene%20Str%C3%A4flinge%20und%20die%20Entlassenenf%C3%BCrsorge.md) | Verordnung über die Schutzaufsicht über entlassene Sträflinge und die Entlassenenfürsorge |  | 1970-05-01 | 1970-05-01 |
+| [343.1](343.1%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht%20%C3%BCber%20entlassene%20Str%C3%A4flinge%20und%20die%20Entlassenenf%C3%BCrsorge.md) | Verordnung über die Schutzaufsicht über entlassene Sträflinge und die Entlassenenfürsorge |  | 1970-05-01 | 1995-01-01 |
