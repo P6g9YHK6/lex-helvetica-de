@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [2.2221](2.2221%20Gesetz%20%C3%BCber%20den%20Amtszwang%20%28GBB%29.md) | Gesetz über den Amtszwang | GBB | 1995-06-01 | 1995-06-01 |
 | [2.2235](2.2235%20Leistung%20der%20Amtseide.md) | Leistung der Amtseide |  | 1869-05-02 | 1869-05-02 |
+| [2.2251](2.2251%20Nebenamtsverordnung.md) | Nebenamtsverordnung |  | 2004-06-01 | 2004-06-01 |
 | [2.2321](2.2321%20Gesetz%20%C3%BCber%20den%20Ausstand%20%28Ausstandsgesetz%2C%20AuG%29.md) | Gesetz über den Ausstand | Ausstandsgesetz, AuG | 1995-06-01 | 1995-06-01 |
 | [2.2347](2.2347%20Reglement%20%C3%BCber%20die%20berufsm%C3%A4ssige%20Vertretung%20in%20Steuer-%20und%20Sozialversicherungssachen%20vor%20Obergericht.md) | Reglement über die berufsmässige Vertretung in Steuer- und Sozialversicherungssachen vor Obergericht |  | 2002-07-01 | 2002-07-01 |
 | [2.2511](2.2511%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md) | Gesetz über den Schutz von Personendaten | Datenschutzgesetz | 1994-05-01 | 1994-05-01 |
