@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [831](831%20Allgemeine%20Bestimmungen/) | Allgemeine Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="831%20Allgemeine%20Bestimmungen/831.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung%E2%80%A6%20%28EG%20AHVG-IVG%29.md">831.1</a> Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung</details> |
 | [832](832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/) | Alters-, Hinterlassenen- und Invalidenversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="832%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/832.1%20Alters-%20und%20Hinterlassenenversicherung/">832.1</a> Alters- und Hinterlassenenversicherung (2)</details> |
 | [833](833%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="833%20Kranken-%20und%20Unfallversicherung/833.2%20Verh%C3%BCtung%20von%20Betriebsunf%C3%A4llen/">833.2</a> Verhütung von Betriebsunfällen (2)</details> |
