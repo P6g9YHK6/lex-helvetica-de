@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [172.220.111.2](172.220.111.2%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Bundesverwaltung%E2%80%A6.md) | Verordnung vom 3. Juli 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Bundesverwaltung, das Bundesgericht und die Parlamentsdienste sowie über die Weitergeltung und Aufhebung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Bundesverwaltung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2002-01-01 ([AS 2001 2206](https://fedlex.data.admin.ch/eli/oc/2001/319)) |
 | [172.220.111.31](172.220.111.31%20Verordnung%20des%20EFD%20zur%20Bundespersonalverordnung%20%28VBPV%29.md) | Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV) | VBPV | 2002-01-01 | 2002-01-01 ([AS 2001 3198](https://fedlex.data.admin.ch/eli/oc/2001/485)) |
+| [172.220.111.310.1](172.220.111.310.1%20Verordnung%20des%20EDA%20%C3%BCber%20die%20den%20Bundesangestellten%20bei%20ihrem%20Einsatz%20in%20internationalen%E2%80%A6.md) | Verordnung des EDA vom 8. März 2002 über die den Bundesangestellten bei ihrem Einsatz in internationalen Organisationen ausgerichteten Leistungen |  | 2002-01-01 | 2002-01-01 ([AS 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20Instruktionskorps%20%28IKV-VBS%29.md) | Verordnung des VBS vom 24. Oktober 2001 über das Instruktionskorps (IKV-VBS) | IKV-VBS | 2002-01-01 | 2002-01-01 ([AS 2002 49](https://fedlex.data.admin.ch/eli/oc/2002/10)) |
 | [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20zinsverg%C3%BCnstigte%20Hypothekardarlehen%20%28Hypothekardarlehensverordnung-EFD%29.md) | Verordnung des EFD über zinsvergünstigte Hypothekardarlehen (Hypothekardarlehensverordnung-EFD) |  | 2002-01-01 | 2002-01-01 ([AS 2002 218](https://fedlex.data.admin.ch/eli/oc/2002/46)) |
 | [172.220.111.343.1](172.220.111.343.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionsbewertungsverordnung%20VBS%29.md) | Verordnung des VBS vom 14. November 2001 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS) |  | 2002-01-01 | 2002-01-01 ([AS 2002 83](https://fedlex.data.admin.ch/eli/oc/2002/18)) |
