@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [296](296%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Adligenswil%20und%20Ebikon-Dierikon%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis |  | 1993-01-01 | 1993-01-01 |
 | [297](297%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Udligenswil%20und%20Meierskappel%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Udligenswil und Meierskappel zu einem Betreibungskreis |  | 1997-04-20 | 1997-04-20 |
 | [296a](296a%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Pfaffnau und Roggliswil zu einem Betreibungskreis |  | 1997-01-26 | 1997-01-26 |
+| [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Hochdorf%2C%20Hohenrain%2C%20Lieli%E2%80%A6%20%281998%29.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil zu einem Betreibungskreis Retschwil/Herlisberg und Römerswil zu einem Betreibungskre |  | 1998-11-27 | - |
