@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.343](0.343%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20%281983%29.md) | Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen |  | 1988-05-01 | 2004-08-06 ([AS 2004 4305](https://fedlex.data.admin.ch/eli/oc/2004/647)) |
+| [0.343.1](0.343.1%20Zusatzprotokoll%20zum%20%C3%9Cbereinkommen%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20%281997%29.md) | Zusatzprotokoll vom 18. Dezember 1997 zum Übereinkommen über die Überstellung verurteilter Personen |  | 2004-10-01 | 2004-10-01 ([AS 2004 4161](https://fedlex.data.admin.ch/eli/oc/2004/621)) |
 | [0.344.168](0.344.168%20Gegenrechtsvereinbarung%20mit%20Barbados%20betreffend%20die%20Zusammenarbeit%20auf%E2%80%A6%20%28in%20Form%20eines%20Notenaustausches%29.md) | Gegenrechtsvereinbarung vom 23. Februar 2004 zwischen der Schweiz und Barbados betreffend die Zusammenarbeit auf dem Gebiet der Überstellung verurteilter Personen (in Form eines Notenaustausches) |  | 2004-02-23 | 2004-02-23 ([AS 2004 3893](https://fedlex.data.admin.ch/eli/oc/2004/544)) |
 | [0.344.549](0.344.549%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Marokko%20%C3%BCber%20die%20%C3%9Cberstellung%20verurteilter%20Personen%20%282000%29.md) | Abkommen vom 14. Juli 2000 zwischen der Schweiz und dem Königreich Marokko über die Überstellung verurteilter Personen |  | 2002-10-01 | 2002-10-01 ([AS 2003 1184](https://fedlex.data.admin.ch/eli/oc/2003/202)) |
 | [0.344.745](0.344.745%20Vertrag%20mit%20dem%20K%C3%B6nigreich%20Thailand%20%C3%BCber%20die%20%C3%9Cberstellung%20von%20Straft%C3%A4tern%20%281997%29.md) | Vertrag vom 17. November 1997 zwischen der Schweiz und dem Königreich Thailand über die Überstellung von Straftätern |  | 2000-10-10 | 2000-10-10 ([AS 2002 1796](https://fedlex.data.admin.ch/eli/oc/2002/274)) |
