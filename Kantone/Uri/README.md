@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [2](2%20Politische%20Rechte/) | Politische Rechte - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Politische%20Rechte/2.1%20Politische%20Rechte/">2.1</a> Politische Rechte (1)<br>📂 <a href="2%20Politische%20Rechte/2.2%20Beh%C3%B6rden%20-%20allgemeine%20Bestimmungen/">2.2</a> Behörden: allgemeine Bestimmungen (1)</details> |
-| [3](3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/) | Allgemeine Funktionen im Gemeinwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.8%20Polizei%2C%20polizeiliche%20Zusammenarbeit/">3.8</a> Polizei, polizeiliche Zusammenarbeit (1)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.9%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/">3.9</a> Strafrecht, Strafprozess, Strafvollzug (1)</details> |
+| [3](3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/) | Allgemeine Funktionen im Gemeinwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.3%20%C3%96ffentliche%20Unternehmung/">3.3</a> Öffentliche Unternehmung (1)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.8%20Polizei%2C%20polizeiliche%20Zusammenarbeit/">3.8</a> Polizei, polizeiliche Zusammenarbeit (1)<br>📂 <a href="3%20Allgemeine%20Funktionen%20im%20Gemeinwesen/3.9%20Strafrecht%2C%20Strafprozess%2C%20Strafvollzug/">3.9</a> Strafrecht, Strafprozess, Strafvollzug (1)</details> |
 | [30](30%20Polizeiliche%20Aufgaben/) | Polizeiliche Aufgaben | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="30%20Polizeiliche%20Aufgaben/30.4%20Sicherheitspolizei/">30.4</a> Sicherheitspolizei (1)</details> |
 | [40](40%20Pflege%20der%20Umwelt/) | Pflege der Umwelt - Nutzung der Natur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="40%20Pflege%20der%20Umwelt/40.6%20Elektrizit%C3%A4t/">40.6</a> Elektrizität (1)</details> |
