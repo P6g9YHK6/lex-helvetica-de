@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [543.110](543.110%20Gesetz%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20%C3%B6ffentlicher%20Zeltpl%C3%A4tze.md) | Gesetz über die Errichtung und den Betrieb öffentlicher Zeltplätze |  | 1974-03-01 | 1974-03-01 |
 | [544.110](544.110%20Gesetz%20betreffend%20Sammlungen%20zu%20wohlt%C3%A4tigen%20und%20gemeinn%C3%BCtzigen%20Zwecken.md) | Gesetz betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken |  | 1946-01-25 | 1946-01-25 |
