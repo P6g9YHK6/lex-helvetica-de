@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 88 | 1875 | 88 |
+| 89 | 1875 | 89 |
 
 ## Lizenz und Haftung
 
@@ -110,4 +110,5 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Wappen/">11</a> Wappen. Bundessitz. Bundesfeiertag (2)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/23%20Geistiges%20Eigentum%20und%20Datenschutz/">23</a> Geistiges Eigentum und Datenschutz (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (3)</details> |
+| [5](5%20Landesverteidigung/) | Landesverteidigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Landesverteidigung/51%20Milit%C3%A4rische%20Verteidigung/">51</a> Militärische Verteidigung (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke/74%20Verkehr/">74</a> Verkehr (1)</details> |
