@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.831.107](0.831.107%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Soziale%20Sicherheit%20der%20Rheinschiffer%2C%20angenommen%20von%20der%20mit%20der%20Revision%E2%80%A6%20%281979%29.md) | Übereinkommen vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer, angenommen von der mit der Revision des revidierten Abkommen vom 13. Februar 1961 über die Soziale Sicherheit der Rheinschiffer beauftragten Regierungskonferenz (mit Anhängen) |  | 1987-12-01 | 1993-04-14 ([AS 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Soziale%20Sicherheit%E2%80%A6%20%281987%29.md) | Verwaltungsvereinbarung vom 26. November 1987 zur Durchführung des Übereinkommens vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer (mit Anhängen) |  | 1987-12-01 | 1987-12-01 ([AS 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20sozialen%20Schutz%20der%20Landwirte%20%281974%29.md) | Europäisches Übereinkommen vom 6. Mai 1974 über den sozialen Schutz der Landwirte (mit Anhang) |  | 1977-06-17 | 1989-07-01 ([AS 1975 2240](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
 | [0.831.109.136.1](0.831.109.136.1%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 25. Februar 1964 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1966-05-01 | 1990-04-01 ([AS 1966 601](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
