@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,9 +13,11 @@
 | [213.211](213.211%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20eines%20Grundwasserstromes%20als%20%C3%B6ffentliches%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung eines Grundwasserstromes als öffentliches Gewässer |  | 1972-02-01 | 1972-02-01 |
 | [213.212](213.212%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20Grundwasservorkommen%20als%20%C3%B6ffentliche%20Gew%C3%A4sser.md) | Regierungsratsbeschluss über die Bezeichnung der Grundwasservorkommen als öffentliche Gewässer |  | 1972-07-25 | 1972-07-25 |
 | [213.31](213.31%20Verordnung%20betreffend%20die%20Viehverpf%C3%A4ndung.md) | Verordnung betreffend die Viehverpfändung |  | 1986-01-01 | 1986-01-01 |
+| [213.410](213.410%20Verordnung%20%C3%BCber%20das%20Grundbuch%20%28AB%20GB%29.md) | Verordnung über das Grundbuch | AB GB | 2005-03-01 | 2005-03-01 |
 | [213.411](213.411%20Stichwortverzeichnis%20der%20Dienstbarkeiten%2C%20Grundlasten%2C%20Vormerkungen%20und%20Anmerkungen%E2%80%A6.md) | Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen |  | 1986-12-09 | 1986-12-09 |
 | [213.412](213.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Zugriff%20auf%20Daten%20des%20EDV-Grundbuchs.md) | Ausführungsbestimmungen über den Zugriff auf Daten des EDV-Grundbuchs |  | 2003-06-01 | 2003-06-01 ([OW OGS 2003, 019 - ABl 2003, 626](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/603/pdf_file)) |
 | [213.51](213.51%20Verordnung%20%C3%BCber%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Einf%C3%BChrung%E2%80%A6%20%28Bereinigungsverordnung%29.md) | Verordnung über die Bereinigung der dinglichen Rechte und die Einführung des eidgenössischen Grundbuches | Bereinigungsverordnung | 1998-01-01 | 1998-01-01 |
+| [213.61](213.61%20Verordnung%20%C3%BCber%20die%20Beurkundungs-%2C%20Grundbuch-%20und%20Sch%C3%A4tzungsgeb%C3%BChren%20%28Grundbuchgeb%C3%BChrentarif%29.md) | Verordnung über die Beurkundungs-, Grundbuch- und Schätzungsgebühren | Grundbuchgebührentarif | 2005-03-01 | 2005-03-01 |
 | [213.611](213.611%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Rechnungsf%C3%BChrung%20und%20Rechnungsstellung%20bez%C3%BCglich%20der%20Beurkundungs%E2%80%A6.md) | Ausführungsbestimmungen über die Rechnungsführung und Rechnungsstellung bezüglich der Beurkundungs-, Grundbuch- und Schatzungsgebühren |  | 1981-05-26 | 1981-05-26 ([OW OGS 1983, 013 - LB XVIII, 038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2116/pdf_file)) |
 | [213.7](213.7%20Gesetz%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandgesetz%29.md) | Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandgesetz | 2002-01-01 | 2002-01-01 |
 | [213.71](213.71%20Verordnung%20%C3%BCber%20die%20amtliche%20Sch%C3%A4tzung%20der%20Grundst%C3%BCcke%E2%80%A6%20%28Sch%C3%A4tzungs-%20und%20Grundpfandverordnung%29.md) | Verordnung über die amtliche Schätzung der Grundstücke und das Grundpfandrecht | Schätzungs- und Grundpfandverordnung | 1989-01-01 | 1989-01-01 |
