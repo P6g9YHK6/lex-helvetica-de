@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [628c](628c%20Beschluss%20%C3%BCber%20die%20Neuschatzung%20der%20forstwirtschaftlichen%20Grundst%C3%BCcke.md) | Beschluss über die Neuschatzung der forstwirtschaftlichen Grundstücke |  | 1987-01-01 | 1987-01-01 |
 | [723a](723a%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee |  | 1996-06-01 | 1996-06-01 |
 | [724a](724a%20Vereinbarung%20%28gerichtlicher%20Vergleich%29%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Nidwalden%E2%80%A6.md) | Vereinbarung (gerichtlicher Vergleich) zwischen dem Kanton Luzern und dem Kanton Nidwalden über die Hoheits- und Fischereigrenzen im Vierwaldstättersee |  | 1968-01-01 | 1968-01-01 |
+| [894c](894c%20Beschluss%20%C3%BCber%20die%20Beitragsans%C3%A4tze%20in%20sozialen%20Einrichtungen%20gem%C3%A4ss%20%C2%A7%202%E2%80%A6%20%28Beitragsbeschluss%29.md) | Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen | Beitragsbeschluss | 1996-11-01 | 1996-11-01 |
