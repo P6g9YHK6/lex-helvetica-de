@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -36,5 +36,6 @@
 | [451.333](451.333%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Grund%20von%20nationaler%20Bedeutung%20auf%20Gemeindegebiet%E2%80%A6.md) | Entscheid betreffend den Schutz des Auengebietes "Grund" von nationaler Bedeutung auf Gemeindegebiet von Ried-Brig und Brig-Glis |  | 1997-09-19 | 1997-09-19 |
 | [451.334](451.334%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Bilderne%20in%20M%C3%B6rel%20und%20Filet.md) | Entscheid betreffend den Schutz des Auengebietes "Bilderne" in Mörel und Filet |  | 1998-05-01 | 1998-05-01 |
 | [451.335](451.335%20Entscheid%20betreffend%20den%20Schutz%20der%20vier%20Auengebiete%20von%20nationaler%20Bedeutung%E2%80%A6.md) | Entscheid betreffend den Schutz der vier Auengebiete von nationaler Bedeutung und der Gletschervorfelder des Jegi- und des Langgletschers im Lötschental |  | 1998-06-05 | 1998-06-05 |
+| [451.336](451.336%20Entscheid%20betreffend%20den%20Schutz%20der%20Moore%20La%20Gouille%20Verte%2C%20Gemeinde%20Martinach-Combe.md) | Entscheid betreffend den Schutz der Moore "La Gouille Verte", Gemeinde Martinach-Combe |  | 1998-06-19 | 1998-06-19 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
