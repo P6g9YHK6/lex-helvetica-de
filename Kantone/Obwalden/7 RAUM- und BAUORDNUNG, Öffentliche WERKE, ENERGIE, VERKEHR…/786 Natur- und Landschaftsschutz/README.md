@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [786.42](786.42%20Regierungsratsbeschluss%20%C3%BCber%20die%20Landschaftsschutzgebiete%20von%20regionaler%20Bedeutung%20%28Teilerlass%20I%29.md) | Regierungsratsbeschluss über die Landschaftsschutzgebiete von regionaler Bedeutung (Teilerlass I) |  | 1995-06-09 | 1995-06-09 |
 | [786.43](786.43%20Regierungsratsbeschluss%20%C3%BCber%20die%20Naturschutzobjekte%20von%20regionaler%20Bedeutung.md) | Regierungsratsbeschluss über die Naturschutzobjekte von regionaler Bedeutung |  | 1995-06-09 | 1995-06-09 |
 | [786.45](786.45%20Regierungsratsbeschluss%20%C3%BCber%20die%20Naturschutzzone%20Sachsler%20Seefeld%2C%20Gemeinde%20Sachseln.md) | Regierungsratsbeschluss über die Naturschutzzone Sachsler Seefeld, Gemeinde Sachseln |  | 1996-01-25 | 1996-01-25 |
+| [786.47](786.47%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Schutz-%20und%20Nutzungsplanung%20Grosses%20Melchtal.md) | Regierungsratsbeschluss über die kantonale Schutz- und Nutzungsplanung Grosses Melchtal |  | 1998-05-12 | 1998-05-12 |
