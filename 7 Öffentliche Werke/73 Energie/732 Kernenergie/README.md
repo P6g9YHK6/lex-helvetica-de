@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,8 +13,9 @@
 | [732.014](732.014%20Verordnung%20%C3%BCber%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke%20%28Entsorgungsfondsverordnung%2C%20EntsFV%29.md) | Verordnung vom 6. März 2000 über den Entsorgungsfonds für Kernkraftwerke (Entsorgungsfondsverordnung, EntsFV) | EntsFV | 2000-04-01 | 2001-01-01 ([AS 2000 1027](https://fedlex.data.admin.ch/eli/oc/2000/159)) |
 | [732.014.1](732.014.1%20Reglement%20des%20UVEK%20f%C3%BCr%20den%20Entsorgungsfonds%20f%C3%BCr%20Kernkraftwerke.md) | Reglement des UVEK vom 15. Oktober 2001 für den Entsorgungsfonds für Kernkraftwerke |  | 2001-01-01 | 2004-01-01 ([AS 2004 645](https://fedlex.data.admin.ch/eli/oc/2004/55)) |
 | [732.1](732.1%20Kernenergiegesetz%20%28KEG%29.md) | Kernenergiegesetz vom 21. März 2003 (KEG) | KEG | 2005-01-01 | 2005-02-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
-| [732.11](732.11%20Verordnung%20%C3%BCber%20Begriffsbestimmungen%20und%20Bewilligungen%20auf%20dem%20Gebiet%E2%80%A6%20%28Atomverordnung%2C%20AtV%29.md) | Verordnung vom 18. Januar 1984 über Begriffsbestimmungen und Bewilligungen auf dem Gebiet der Atomenergie (Atomverordnung, AtV) | AtV | 1984-03-01 | 2002-03-01 ([AS 1996 2234](https://fedlex.data.admin.ch/eli/oc/1996/2234_2234_2234)) |
+| [732.11](732.11%20Kernenergieverordnung%20%28KEV%29.md) | Kernenergieverordnung vom 10. Dezember 2004 (KEV) | KEV | 2005-02-01 | 2005-02-01 ([AS 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.12](732.12%20Safeguardsverordnung.md) | Safeguardsverordnung vom 18. August 2004 |  | 2005-02-01 | 2005-02-01 ([AS 2005 267](https://fedlex.data.admin.ch/eli/oc/2005/41)) |
+| [732.21](732.21%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20die%20Sicherheit%20von%20Kernanlagen.md) | Verordnung vom 14. März 1983 über die Eidgenössische Kommission für die Sicherheit von Kernanlagen |  | 1983-04-01 | 2005-02-01 ([AS 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.33](732.33%20Verordnung%20%C3%BCber%20den%20Notfallschutz%20in%20der%20Umgebung%20von%20Kernanlagen%20%28Notfallschutzverordnung%29.md) | Verordnung vom 28. November 1983 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung) |  | 1984-01-01 | 2004-01-01 ([AS 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29.md) | Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG) | KHG | 1984-01-01 | 2005-02-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
 | [732.441](732.441%20Kernenergiehaftpflichtverordnung%20%28KHV%29.md) | Kernenergiehaftpflichtverordnung vom 5. Dezember 1983 (KHV) | KHV | 1984-01-01 | 2004-01-01 ([AS 2003 2478](https://fedlex.data.admin.ch/eli/oc/2003/367)) |
