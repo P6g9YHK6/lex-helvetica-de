@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [VIII B/1](1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Allgemeines/VIII%20B-1-6%20Verordnung%20%C3%BCber%20die%20Mindesth%C3%B6he%20von%20Kaminen.md">VIII B/1/6</a> Verordnung über die Mindesthöhe von Kaminen</details> |
-| [VIII B/2](2%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gew%C3%A4sserschutz/VIII%20B/">VIII B</a>  (2)</details> |
+| [VIII B/2](2%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Gew%C3%A4sserschutz/VIII%20B/">VIII B</a>  (3)</details> |
 | [VIII B/3](3%20Abfallbeseitigung/) | Abfallbeseitigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="3%20Abfallbeseitigung/VIII%20B-3-3%20Statuten%20des%20Zweckverbandes%20Abfallentsorgung%20Glarnerland%20%28ZAG%29.md">VIII B/3/3</a> Statuten des Zweckverbandes Abfallentsorgung Glarnerland</details> |
