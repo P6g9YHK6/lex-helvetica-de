@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Abkommen%20%C3%BCber%20die%20Vereinheitlichung%20der%20Wegezeichen%20%281931%29.md) | Abkommen vom 30. März 1931 über die Vereinheitlichung der Wegezeichen (mit Anlage) |  | 1935-04-19 | 1935-04-19 ([AS 50 1098](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.319.136](0.741.319.136%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281969%29.md) | Vertrag vom 30. Mai 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Schadendeckung bei Verkehrsunfällen |  | 1971-07-22 | 1971-07-22 ([AS 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
 | [0.741.319.349](0.741.319.349%20Notenaustausch%20%C3%BCber%20die%20gegenseitige%20Deckung%20der%20Sch%C3%A4den%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28mit%20Begleitmemorandum%29.md) | Notenaustausch vom 16. Oktober 1958 über die gegenseitige Deckung der Schäden von Angehörigen der Schweiz und Frankreichs bei Motorfahrzeug-Unfällen (mit Begleitmemorandum) |  | 1958-07-01 | 1958-07-01 ([AS 1958 1045](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
 | [0.741.531.917.2](0.741.531.917.2%20Notenaustausch%20mit%20Belgien%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Ausweise%20f%C3%BCr%20die%20F%C3%BChrung%E2%80%A6%20%281971%29.md) | Notenaustausch vom 1. Juli 1971 zwischen der Schweiz und Belgien über die gegenseitige Anerkennung der Ausweise für die Führung von Motorfahrzeugen |  | 1971-07-01 | 1971-07-01 ([AS 1972 765](https://fedlex.data.admin.ch/eli/oc/1972/765_773_697)) |
 | [0.741.531.971.4](0.741.531.971.4%20Briefwechsel%20mit%20Schweden%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Fahrzeug-%20und%20F%C3%BChrerausweise%E2%80%A6%20%281958%29.md) | Briefwechsel vom 30. April 1958 zwischen der Schweiz und Schweden über die gegenseitige Anerkennung der Fahrzeug- und Führerausweise für den Motorfahrzeugverkehr |  | 1958-06-01 | 1958-06-01 ([AS 1972 771](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
