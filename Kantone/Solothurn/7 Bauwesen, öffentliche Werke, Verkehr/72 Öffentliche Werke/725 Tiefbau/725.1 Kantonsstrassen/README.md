@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [725.11](725.11%20Strassengesetz.md) | Strassengesetz |  | 2001-01-01 | 2001-01-01 |
 | [725.116.1](725.116.1%20Verordnung%20%C3%BCber%20Landumlegungen%20f%C3%BCr%20den%20Bau%20von%20National-%20und%20Kantonsstrassen.md) | Verordnung über Landumlegungen für den Bau von National- und Kantonsstrassen |  | 1967-07-28 | 1967-07-28 |
 | [725.118.1](725.118.1%20Suppl%C3%A9ment%20de%20Convention.md) | Supplément de Convention |  | 1782-08-15 | 1782-08-15 |
 | [725.124.31](725.124.31%20Route%20Grand-Lucelle-Kl%C3%B6sterl%C3%A9.md) | Route Grand-Lucelle-Klösterlé |  | 1926-11-04 | 1926-11-04 |
