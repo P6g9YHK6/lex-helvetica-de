@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,10 @@
 |---|---|---|---|---|
 | [130](130%20Grossratsbeschluss%20%C3%BCber%20die%20Pensionsordnung%20der%20Mitglieder%20der%20obersten%E2%80%A6%20%28Magistratenpensionsordnung%29.md) | Grossratsbeschluss über die Pensionsordnung der Mitglieder der obersten Verwaltungs- und Gerichtsbehörden sowie des Staatsschreibers | Magistratenpensionsordnung | 2003-07-01 | 2003-07-01 |
 | [148](148%20Verordnung%20%C3%BCber%20die%20Versicherung%20des%20Staatspersonals%20bei%20Betriebsunfall.md) | Verordnung über die Versicherung des Staatspersonals bei Betriebsunfall |  | 1979-08-01 | 1979-08-01 |
+| [523](523%20Verordnung%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Tourismus%20an%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%20Luzern.md) | Verordnung über die Höhere Fachschule für Tourismus an der Hochschule für Wirtschaft Luzern |  | 2004-10-01 | 2004-10-01 |
+| [525](525%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Technik%2BArchitektur%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Technik+Architektur Luzern |  | 2004-10-01 | 2004-10-01 |
 | [526](526%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Soziale%20Arbeit%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern |  | 2004-04-01 | 2004-04-01 |
+| [527](527%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Gestaltung%20und%20Kunst%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Gestaltung und Kunst Luzern |  | 2004-10-01 | 2004-10-01 |
 | [528](528%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Musikhochschule%20Luzern.md) | Aufnahme- und Prüfungsordnung der Musikhochschule Luzern |  | 2001-10-01 | 2003-07-01 |
 | [537](537%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2003-01-20 | 2003-01-20 |
 | [538](538%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-12-24 | 2002-12-24 |
