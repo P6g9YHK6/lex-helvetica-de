@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [381.3](381.3%20Zusatzprotokoll%20zum%20Konzessionsvertrag-29.%20M%C3%A4rz%201963%20%5B1%5D.md) | Zusatzprotokoll zum Konzessionsvertrag vom 30. Oktober 1962 / 29. März 1963 [1] |  | 1963-03-29 | 1963-03-29 |
 | [382](382%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1972-01-01 | 1972-01-01 |
 | [382.1](382.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Dekret zum Gesetz vom 7. Juni 1971 über das Salzregal |  | 1972-01-01 | 1972-01-01 |
+| [382.11](382.11%20Regierungsratsbeschluss%20betreffend%20die%20Festsetzung%20der%20Salzverkaufspreise.md) | Regierungsratsbeschluss betreffend die Festsetzung der Salzverkaufspreise |  | 1973-05-15 | 1973-05-15 |
 | [386.1](386.1%20Konzession%20zum%20Bau%20und%20Betrieb%20einer%20Eisenbahn%20von%20Liestal%20nach%20Waldenburg%20eventuell%20Langenbruck%20%5B1%5D.md) | Konzession zum Bau und Betrieb einer Eisenbahn von Liestal nach Waldenburg eventuell Langenbruck [1] |  | 1870-04-19 | 1870-04-19 |
 | [386.6](386.6%20Landratsbeschluss%20betreffend%20Erteilung%20der%20Bewilligung%20zur%20Ben%C3%BCtzung%20%C3%B6ffentlicher%20Strassen%E2%80%A6.md) | Landratsbeschluss betreffend Erteilung der Bewilligung zur Benützung öffentlicher Strassen an den Kanton Basel-Stadt für den Betrieb von Strassenbahnen |  | 1971-07-01 | 1971-07-01 |
