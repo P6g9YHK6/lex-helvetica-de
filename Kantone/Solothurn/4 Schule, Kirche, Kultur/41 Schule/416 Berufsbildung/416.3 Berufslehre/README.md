@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [416.326.2](416.326.2%20Verordnung%20%C3%BCber%20das%20b%C3%A4uerliche%20Haushaltlehrwesen.md) | Verordnung über das bäuerliche Haushaltlehrwesen |  | 2003-01-01 | 2003-01-01 |
 | [416.326.3](416.326.3%20Entsch%C3%A4digungen%20f%C3%BCr%20Kursleiterinnen%20und%20Kursreferentinnen%20im%20allgemeinen%20und%20im%20b%C3%A4uerlichen%E2%80%A6.md) | Entschädigungen für Kursleiterinnen und Kursreferentinnen im allgemeinen und im bäuerlichen Haushaltlehrwesen |  | 1989-02-01 | 1989-02-01 |
 | [416.327](416.327%20F%C3%BChrung%20eines%20Lehrateliers%20f%C3%BCr%20Damenschneiderinnen%20im%20Neubau%20des%20Berufsbildungszentrums%20Olten.md) | Führung eines Lehrateliers für Damenschneiderinnen im Neubau des Berufsbildungszentrums Olten |  | 1980-04-01 | 1980-04-01 |
+| [416.353.12](416.353.12%20Verordnung%20%C3%BCber%20Organisation%20und%20Betrieb%20der%20Berufsschulen%20%28Berufsschulverordnung%29.md) | Verordnung über Organisation und Betrieb der Berufsschulen | Berufsschulverordnung | 2004-02-01 | 2004-02-01 |
 | [416.353.201.1](416.353.201.1%20Regionale%20Fachklassen%20f%C3%BCr%20Maurer-%20und%20Plattenleger-Lehrlinge%20in%20Grenchen.md) | Regionale Fachklassen für Maurer- und Plattenleger-Lehrlinge in Grenchen |  | 1978-04-01 | 1978-04-01 |
 | [416.353.201.10](416.353.201.10%20Zuweisung%20der%20Industrielackierer%20und%20Industrielackiererinnen%20an%20die%20Allgemeine%20Berufsschule%20Z%C3%BCrich.md) | Zuweisung der Industrielackierer und Industrielackiererinnen an die Allgemeine Berufsschule Zürich |  | 2002-08-11 | 2002-08-11 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
