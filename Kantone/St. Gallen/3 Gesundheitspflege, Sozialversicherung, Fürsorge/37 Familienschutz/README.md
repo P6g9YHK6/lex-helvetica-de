@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [371](371%20Kinderzulagen/) | Kinderzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="371%20Kinderzulagen/371.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20betreffend%20die%20Anwendung%20der%20Gesetzgebung%E2%80%A6.md">371.511</a> Vereinbarung zwischen den Kantonen Schwyz und St.Gallen betreffend die Anwendung der Gesetzgebung über die Kinderzulagen auf die ausserhalb des Kantons des Geschäftssitzes beschäftigten Arbeitnehmer</details> |
+| [371](371%20Kinderzulagen/) | Kinderzulagen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="371%20Kinderzulagen/371.511%20Vereinbarung%20zwischen%20den%20Kantonen%20Schwyz%20und%20St.Gallen%20betreffend%20die%20Anwendung%20der%20Gesetzgebung%E2%80%A6.md">371.511</a> Vereinbarung zwischen den Kantonen Schwyz und St.Gallen betreffend die Anwendung der Gesetzgebung über die Kinderzulagen auf die ausserhalb des Kantons des Geschäftssitzes beschäftigten Arbeitnehmer<br>📄 <a href="371%20Kinderzulagen/371.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md">371.513</a> Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung</details> |
