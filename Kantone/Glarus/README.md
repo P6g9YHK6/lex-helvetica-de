@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -11,3 +11,4 @@
 | [I](I%20Verfassung%20und%20Rechte%20des%20Volkes/) | Verfassung und Rechte des Volkes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Verfassung%20und%20Rechte%20des%20Volkes/I%20A%20Grundlagen/">I A</a> Grundlagen (1)</details> |
 | [IV](IV%20Kirche/) | Kirche – Schule – Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20Kirche/IV%20E%20Stipendien/">IV E</a> Stipendien (2)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (1)</details> |
+| [VII](VII%20Raumplanung/) | Raumplanung – Bauwesen – Öffentliche Werke – Verkehr – Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20Raumplanung/VII%20C%20%C3%96ffentliche%20Werke/">VII C</a> Öffentliche Werke (1)</details> |
