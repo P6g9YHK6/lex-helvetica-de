@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.2.11](211.2.11%20Zivilstandsreglement%20%28ZStR%29.md) | Zivilstandsreglement | ZStR | 1987-01-01 | 2001-03-01 ([FR BL/AGS 2001 f 76 / d 77](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9529/pdf_file)) |
+| [211.2.11](211.2.11%20Zivilstandsreglement%20%28ZStR%29.md) | Zivilstandsreglement | ZStR | 1987-01-01 | 2001-04-01 ([FR BL/AGS 2001 f 121 / d 123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9563/pdf_file)) |
