@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [126.582.521](126.582.521%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20berufliche%20Alters-%20Hinterlassenen-%20und%20Invalidenvorsorge%E2%80%A6.md) | Vollzug des Bundesgesetzes über die berufliche Alters- Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 in der kantonalen Verwaltung und in den solothurnischen Spitälern |  | 1984-12-18 | 1984-12-18 |
 | [126.582.522](126.582.522%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge%E2%80%A6.md) | Vollzug des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982; bisher nicht versicherte Lehrkräfte an der Volksschule |  | 1984-10-16 | 1984-10-16 |
 | [126.582.53](126.582.53%20Freiwillige%20Weiterf%C3%BChrung%20der%20Mitgliedschaft.md) | Freiwillige Weiterführung der Mitgliedschaft |  | 1985-12-11 | 1985-12-11 |
+| [126.582.54](126.582.54%20Regelung%20bei%20Urlaub.md) | Regelung bei Urlaub |  | 1990-01-01 | 1990-01-01 |
