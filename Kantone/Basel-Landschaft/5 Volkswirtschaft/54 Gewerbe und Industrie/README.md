@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -12,9 +12,11 @@
 | [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
 | [542.31](542.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zum Bundesgesetz über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
 | [543.1](543.1%20Dekret%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Dekret zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1995-08-01 | 1995-08-01 |
+| [543.11](543.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28Vo%20EG%20BGS%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele | Vo EG BGS | 2004-04-01 | 2004-04-01 |
 | [543.2](543.2%20Landratsbeschluss%20betreffend%20die%20Genehmigung%20und%20den%20Vollzug%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Landratsbeschluss betreffend die Genehmigung und den Vollzug der Interkantonalen Vereinbarung vom 26. Mai 1937 betreffend die gemeinsame Durchführung von Lotterien |  | 1985-07-01 | 1985-07-01 |
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 1984-05-10 | 1984-05-10 |
 | [544](544%20Gesetz%20%C3%BCber%20Spielautomaten%2C%20Spiellokale%20und%20Spielbanken.md) | Gesetz über Spielautomaten, Spiellokale und Spielbanken |  | 2001-01-01 | 2001-01-01 |
+| [544.11](544.11%20Verordnung%20%C3%BCber%20Spielautomaten.md) | Verordnung über Spielautomaten |  | 2004-04-01 | 2004-04-01 |
 | [545](545%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%20Tr%C3%A4germedien.md) | Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-07-01 | 1980-07-01 |
 | [545.11](545.11%20Verordnung%20zum%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%E2%80%A6.md) | Verordnung zum Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-09-01 | 1980-09-01 |
 | [545.91](545.91%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20f%C3%BCr%20Film%2C%20Video%20und%20Photographie.md) | Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie |  | 1987-11-24 | 1987-11-24 |
