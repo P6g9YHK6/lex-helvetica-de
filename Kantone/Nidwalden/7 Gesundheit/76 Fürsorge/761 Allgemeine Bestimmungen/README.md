@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [761.115](761.115%20Regierungsratsbeschluss%20%C3%BCber%20die%20Errichtung%20eines%20Fonds%20f%C3%BCr%20die%20Suchtpr%C3%A4vention.md) | Regierungsratsbeschluss über die Errichtung eines Fonds für die Suchtprävention |  | 1994-09-01 | 1994-09-01 |
 | [761.12](761.12%20Vollziehungsverordnung%20zum%20Sozialhilfegesetz%20betreffend%20die%20Leistung%E2%80%A6%20%28Sozialhilfeverordnung%202%29.md) | Vollziehungsverordnung zum Sozialhilfegesetz betreffend die Leistung von Investitionsbeiträgen an Heime | Sozialhilfeverordnung 2 | 1992-01-01 | 1992-01-01 |
