@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [VII B/532/2](VII%20B-532-2%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20zwischen%20dem%20Bahnhof%20Engi-Vorderdorf%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Sernf zwischen dem Bahnhof Engi-Vorderdorf und der Wassergerechtigkeit der Textil AG, vormals J. Paravicini, in Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/3](VII%20B-532-3%20Uebertragung%20der%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%E2%80%A6.md) | Uebertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden |  | 1929-03-13 | 1929-03-13 |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 1989-06-28 |
+| [VII B/532/5](VII%20B-532-5%20Erteilung%20einer%20Nachkonzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Luchsingerbaches%20%286.2.2013%29.md) | Erteilung einer Nachkonzession zur Ausnützung der Wasserkräfte des Luchsingerbaches | 6.2.2013 | 2003-09-24 | 2003-09-24 |
 | [VII B/532/6](VII%20B-532-6%20Konzession%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20F%C3%A4tschbaches%20von%20der%20Kantonsgrenze%20%28Uri%29%20bis%E2%80%A6.md) | Konzession zur Ausnützung der Wasserkraft des Fätschbaches von der Kantonsgrenze (Uri) bis zur Wasserrückgabe in die Linth |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/7](VII%20B-532-7%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20der%20Linth%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/8](VII%20B-532-8%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Oberseetales%20im%20Elektrizit%C3%A4tswerk%20N%C3%A4fels.md) | Konzession für die Ausnützung der Wasserkräfte des Oberseetales im Elektrizitätswerk Näfels |  | 1989-06-28 | 1989-06-28 |
