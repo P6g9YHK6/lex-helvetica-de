@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [732](732%20Kernenergie/) | Kernenergie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="732%20Kernenergie/732.91%20Verordnung%20%C3%BCber%20zus%C3%A4tzliche%20Vereinbarungen%20zum%20Sperrvertrags-Kontrollabkommen.md">732.91</a> Verordnung vom 23. August 1978 über zusätzliche Vereinbarungen zum Sperrvertrags-Kontrollabkommen</details> |
+| [734](734%20Elektrische%20Anlagen/) | Elektrische Anlagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="734%20Elektrische%20Anlagen/734.0%20Bundesgesetz%20betreffend%20die%20elektrischen%20Schwach-%20und%20Starkstromanlagen%20%28Elektrizit%C3%A4tsgesetz%2C%20EleG%29.md">734.0</a> Bundesgesetz vom 24. Juni 1902 betreffend die elektrischen Schwach- und Starkstromanlagen (Elektrizitätsgesetz, EleG)</details> |
