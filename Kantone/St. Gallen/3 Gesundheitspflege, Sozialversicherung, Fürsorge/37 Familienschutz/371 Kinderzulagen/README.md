@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,6 @@
 | [371.512](371.512%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Solothurn%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Solothurn über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1966-01-01 | 1966-01-01 |
 | [371.513](371.513%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Thurgau%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Thurgau über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1964-04-01 | 1964-04-01 |
 | [371.514](371.514%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Luzern%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Luzern über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1967-01-01 | 1967-01-01 |
+| [371.515](371.515%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Schaffhausen%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Schaffhausen über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
+| [371.516](371.516%20Vereinbarung%20zwischen%20den%20Kantonen%20St.Gallen%20und%20Basel-Stadt%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen St.Gallen und Basel-Stadt über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |
+| [371.517](371.517%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%20%C3%BCber%20den%20Anschluss%20von%20Filialen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über den Anschluss von Filialen und Betriebsstätten an die Familienausgleichskasse einer im anderen Kanton gelegenen Hauptniederlassung |  | 1969-01-01 | 1969-01-01 |

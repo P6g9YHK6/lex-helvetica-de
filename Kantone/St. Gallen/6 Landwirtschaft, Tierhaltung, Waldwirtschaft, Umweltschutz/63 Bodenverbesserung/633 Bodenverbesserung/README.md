@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [633.31](633.31%20Reglement%20%C3%BCber%20Organisation%20und%20Gesch%C3%A4ftsordnung%20der%20Melioration%20der%20Rheinebene.md) | Reglement über Organisation und Geschäftsordnung der Melioration der Rheinebene |  | 1962-09-01 | 1962-09-01 |
 | [633.32](633.32%20Regierungsratsbeschluss%20betreffend%20Bau-%20und%20Baumschlagsverbot%20im%20Meliorationsgebiet%20Rheintal.md) | Regierungsratsbeschluss betreffend Bau- und Baumschlagsverbot im Meliorationsgebiet Rheintal |  | 1943-03-09 | 1943-03-09 |
 | [633.33](633.33%20Regierungsratsbeschluss%20betreffend%20die%20Torfausbeutung%20im%20Meliorationsgebiet%20der%20Rheinebene.md) | Regierungsratsbeschluss betreffend die Torfausbeutung im Meliorationsgebiet der Rheinebene |  | 1955-12-24 | 1955-12-24 |
+| [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
