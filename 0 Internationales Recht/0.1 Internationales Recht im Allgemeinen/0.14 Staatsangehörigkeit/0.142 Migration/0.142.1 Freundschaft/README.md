@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 139](https://img.shields.io/badge/Erlasse-139-A3261F)
+![Erlasse: 140](https://img.shields.io/badge/Erlasse-140-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [0.142.111.141](0.142.111.141%20Abkommen%20mit%20Afghanistan%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 17. Februar 1928 zwischen der Schweiz und Afghanistan (mit Schlussprotokoll) |  | 1928-04-20 | 1928-04-20 ([AS 44 232](https://fedlex.data.admin.ch/eli/oc/44/232_236_232)) |
 | [0.142.111.187](0.142.111.187%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20S%C3%BCdafrika%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281998%29.md) | Abkommen vom 15. Juni 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Südafrika über den Austausch von Stagiaires |  | 1998-06-15 | 1998-06-15 ([AS 2001 24](https://fedlex.data.admin.ch/eli/oc/2001/7)) |
 | [0.142.111.231](0.142.111.231%20Niederlassungs-%20und%20Handelsabkommen%20mit%20Albanien%20%28mit%20Schlussprotokoll%29.md) | Niederlassungs- und Handelsabkommen vom 10. Juni 1929 zwischen der Schweiz und Albanien (mit Schlussprotokoll) |  | 1930-03-03 | 1930-03-03 ([AS 46 82](https://fedlex.data.admin.ch/eli/oc/46/82_82_88)) |
+| [0.142.111.232](0.142.111.232%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282004%29.md) | Abkommen vom 19. März 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomatenpasses |  | 2004-07-01 | 2004-07-01 ([AS 2004 3945](https://fedlex.data.admin.ch/eli/oc/2004/562)) |
 | [0.142.111.239](0.142.111.239%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 29. Februar 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot.) |  | 2000-09-01 | 2002-07-03 ([AS 2004 1275](https://fedlex.data.admin.ch/eli/oc/2004/149)) |
 | [0.142.111.272](0.142.111.272%20Notenaustausch%20mit%20Algerien%20%C3%BCber%20die%20gegenseitige%20Visumbefreiung%20bestimmter%20Angeh%C3%B6riger%E2%80%A6%20%281991%29.md) | Notenaustausch vom 15. Januar/28. Mai 1991 zwischen der Schweiz und Algerien über die gegenseitige Visumbefreiung bestimmter Angehöriger des andern Staates |  | 1991-05-28 | 1991-05-28 ([AS 1991 1890](https://fedlex.data.admin.ch/eli/oc/1991/1890_1890_1890)) |
 | [0.142.111.272.1](0.142.111.272.1%20Briefwechsel%20mit%20Algerien%20zur%20Erg%C3%A4nzung%20des%20Abkommens%20%C3%BCber%20die%20gegenseitige%20Visumbefreiung%E2%80%A6%20%281992%29.md) | Briefwechsel vom 15./21. Juni 1992 zwischen der Schweiz und Algerien zur Ergänzung des Abkommens vom 5. Januar/28. Mai 1991 über die gegenseitige Visumbefreiung bestimmter  Angehöriger des andern Staates |  | 1992-09-21 | 1992-09-21 ([AS 1993 2895](https://fedlex.data.admin.ch/eli/oc/1993/2895_2895_2895)) |
