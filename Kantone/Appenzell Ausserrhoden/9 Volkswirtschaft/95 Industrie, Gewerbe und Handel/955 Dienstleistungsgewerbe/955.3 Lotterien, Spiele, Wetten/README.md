@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [955.31](955.31%20Verordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28KGS%29.md) | Verordnung zum Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten | KGS | 1925-01-01 | 1925-01-01 |
+| [955.32](955.32%20Landsgemeindebeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Appenzell%20A.Rh.%20zur%20Interkantonalen%E2%80%A6%20%28IKV%202020%29.md) | Landsgemeindebeschluss über den Beitritt des Kantons Appenzell A.Rh. zur Interkantonalen Lotterie-Genossenschaft | IKV 2020 | 1939-04-30 | 1939-04-30 |
