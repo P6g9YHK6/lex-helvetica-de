@@ -4,6 +4,8 @@ title: "Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20040101/de"
 version_date: "2004-01-01"
+stale: true
+current_version_date: "2004-04-01"
 type: "Verordnung des Bundesrates"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
