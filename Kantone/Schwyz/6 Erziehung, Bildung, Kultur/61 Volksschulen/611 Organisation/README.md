@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [611.110](611.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Schulkoordination |  | 1971-04-22 | 1971-04-22 |
 | [611.110.1](611.110.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-04-22 | 1971-04-22 |
+| [611.311](611.311%20Weisungen%20%C3%BCber%20den%20Bau%20und%20die%20Ausstattung%20von%20Schulanlagen.md) | Weisungen über den Bau und die Ausstattung von Schulanlagen |  | 1987-04-01 | 1987-04-01 |
