@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.672.913.61](0.672.913.61%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281978%29.md) | Abkommen vom 30. November 1978 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1980-09-28 | 1980-09-28 ([AS 1980 1416](https://fedlex.data.admin.ch/eli/oc/1980/1416_1416_1416)) |
 | [0.672.916.311](0.672.916.311%20Vereinbarung%20mit%20%C3%96sterreich%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Entlastung%20bei%20Dividenden%2C%20Zinsen%E2%80%A6%20%281974%29.md) | Vereinbarung vom 5./6. Dezember 1974 zwischen der Schweiz und Österreich über die Durchführung der Entlastung bei Dividenden, Zinsen und Lizenzgebühren |  | 1975-02-03 | 1975-02-03 ([AS 1975 164](https://fedlex.data.admin.ch/eli/oc/1975/164_164_164)) |
 | [0.672.916.32](0.672.916.32%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiete%E2%80%A6%20%281974%29.md) | Abkommen vom 30. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Nachlass- und Erbschaftssteuern |  | 1974-12-04 | 1974-12-04 ([AS 1974 2083](https://fedlex.data.admin.ch/eli/oc/1974/2083_2083_2083)) |
 | [0.672.917.21](0.672.917.21%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Belgien%20zur%20Vermeidung%20der%20Doppelbesteuerung%20auf%20dem%20Gebiet%E2%80%A6%20%281978%29.md) | Abkommen vom 28. August 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Belgien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen |  | 1980-09-26 | 1980-09-26 ([AS 1980 1456](https://fedlex.data.admin.ch/eli/oc/1980/1456_1456_1456)) |
