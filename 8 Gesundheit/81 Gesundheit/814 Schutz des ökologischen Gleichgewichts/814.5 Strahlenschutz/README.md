@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -20,4 +20,5 @@
 | [814.501.51](814.501.51%20Verordnung%20%C3%BCber%20den%20Strahlenschutz%20bei%20nichtmedizinischen%20Anlagen%E2%80%A6%20%28Strahlenschutz-Anlagenverordnung%29.md) | Verordnung vom 31. Januar 2001 über den Strahlenschutz bei nichtmedizinischen Anlagen zur Erzeugung ionisierender Strahlung (Strahlenschutz-Anlagenverordnung) |  | 2001-04-01 | 2001-04-01 ([AS 2001 922](https://fedlex.data.admin.ch/eli/oc/2001/126)) |
 | [814.501.512](814.501.512%20Verordnung%20%C3%BCber%20den%20Umgang%20mit%20geschlossenen%20radioaktiven%20Strahlenquellen%20in%20der%20Medizin%E2%80%A6.md) | Verordnung vom 15. November 2001 über den Umgang mit geschlossenen radioaktiven Strahlenquellen in der Medizin (Medizinische Strahlenquellen-Verordnung, MeSV) | MeSV | 2001-12-01 | 2001-12-01 ([AS 2001 2848](https://fedlex.data.admin.ch/eli/oc/2001/424)) |
 | [814.52](814.52%20Verordnung%20%C3%BCber%20die%20Versorgung%20der%20Bev%C3%B6lkerung%20mit%20Jodtabletten%20%28Jodtabletten-Verordnung%29.md) | Verordnung vom 1. Juli 1992 über die Versorgung der Bevölkerung mit Jodtabletten (Jodtabletten-Verordnung) |  | 1992-08-01 | 2002-01-01 ([AS 2001 3294](https://fedlex.data.admin.ch/eli/oc/2001/490)) |
+| [814.557](814.557%20Verordnung%20%C3%BCber%20die%20ablieferungspflichtigen%20radioaktiven%20Abf%C3%A4lle.md) | Verordnung vom 3. September 2002 über die ablieferungspflichtigen radioaktiven Abfälle |  | 2003-01-01 | 2003-01-01 ([AS 2002 3898](https://fedlex.data.admin.ch/eli/oc/2002/601)) |
 | [814.56](814.56%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strahlenschutz%20%28GStSV%29.md) | Verordnung vom 24. März 1999 über die Gebühren im Strahlenschutz (GStSV) | GStSV | 1999-04-01 | 1999-04-01 ([AS 1999 1395](https://fedlex.data.admin.ch/eli/oc/1999/203)) |
