@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -43,4 +43,5 @@
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
+| [416.353.290.2](416.353.290.2%20Einf%C3%BChrungskurse%20f%C3%BCr%20Lehrlinge.md) | Einführungskurse für Lehrlinge |  | 1989-08-01 | 1989-08-01 |
 | [416.353.622](416.353.622%20Informatikunterricht%20f%C3%BCr%20Lehrt%C3%B6chter%20und%20Lehrlinge.md) | Informatikunterricht für Lehrtöchter und Lehrlinge |  | 1985-04-18 | 1985-04-18 |
