@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
 | [748.128](748.128%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20des%20Linienverkehrs%20vom%20%C3%BCbrigen%20gewerbsm%C3%A4ssigen%20Luftverkehr.md) | Verordnung vom 11. August 1993 über die Abgrenzung des Linienverkehrs vom übrigen gewerbsmässigen Luftverkehr |  | 1993-09-01 | 1993-09-01 ([AS 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.132.1](748.132.1%20Verordnung%20%C3%BCber%20den%20Flugsicherungsdienst%20%28VFSD%29.md) | Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD) | VFSD | 1996-01-01 | 1999-06-01 ([AS 1999 1722](https://fedlex.data.admin.ch/eli/oc/1999/270)) |
 | [748.132.13](748.132.13%20Verordnung%20%C3%BCber%20den%20zivilen%20Flugwetterdienst.md) | Verordnung vom 26. Mai 1999 über den zivilen Flugwetterdienst |  | 1999-06-01 | 1999-06-01 ([AS 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
