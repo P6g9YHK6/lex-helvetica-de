@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.121.2](412.121.2%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Unterrichts%20und%20die%20Stundenpl%C3%A4ne%20%28Stundenplanreglement%29.md) | Reglement über die Organisation des Unterrichts und die Stundenpläne | Stundenplanreglement | 1998-01-01 | 1998-01-01 |
+| [412.121.3](412.121.3%20Reglement%20%C3%BCber%20das%20Promotionsverfahren%20an%20der%20Primarschule%20%28Promotionsreglement%29.md) | Reglement über das Promotionsverfahren an der Primarschule | Promotionsreglement | 1998-08-01 | 1998-08-01 |
 | [412.121.4](412.121.4%20Reglement%20%C3%BCber%20die%20Klassenlager%20an%20der%20Volksschule.md) | Reglement über die Klassenlager an der Volksschule |  | 1998-01-01 | 1998-01-01 |
 | [412.121.5](412.121.5%20Reglement%20%C3%BCber%20Kurs-%20und%20Projektwochen%20an%20der%20Volksschule.md) | Reglement über Kurs- und Projektwochen an der Volksschule |  | 1998-01-01 | 1998-01-01 |
 | [412.121.6](412.121.6%20Reglement%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Kursen%20in%20heimatkundlicher%20Sprache%20und%20Kultur%20%28HSK%29.md) | Reglement über die Durchführung von Kursen in heimatkundlicher Sprache und Kultur (HSK) |  | 1992-06-11 | 1992-06-11 |
