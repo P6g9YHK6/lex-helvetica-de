@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [451](451%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="451%20Natur-%20und%20Heimatschutz/451.105%20Verordnung%20%C3%BCber%20den%20Schutz%20von%20Pilzen%20in%20den%20Gemeinden%20Buchberg%20und%20R%C3%BCdlingen.md">451.105</a> Verordnung über den Schutz von Pilzen in den Gemeinden Buchberg und Rüdlingen</details> |
 | [452](452%20Denkmalpflege/) | Denkmalpflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="452%20Denkmalpflege/452.001%20Verordnung%20betreffend%20den%20Schutz%20der%20Kulturdenkm%C3%A4ler.md">452.001</a> Verordnung betreffend den Schutz der Kulturdenkmäler</details> |
