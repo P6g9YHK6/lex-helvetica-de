@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [152.150](152.150%20Reglement%20zu%20den%20%C2%A7%C2%A7%2040%20und%2043%20des%20Gesetzes%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates.md) | Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen Rates |  | 2003-05-04 | 2003-05-04 |
 | [152.300](152.300%20Grossratsbeschluss%20betreffend%20Ausrichtung%20von%20Reiseentsch%C3%A4digungen%20an%20im%20Milit%C3%A4rdienst%20befindliche%E2%80%A6.md) | Grossratsbeschluss betreffend Ausrichtung von Reiseentschädigungen an im Militärdienst befindliche Mitglieder des Grossen Rates |  | 1941-06-19 | 1941-06-19 |
 | [152.500](152.500%20Reglement%20f%C3%BCr%20die%20Medien.md) | Reglement für die Medien |  | 1993-04-29 | 1993-04-29 |
 | [152.520](152.520%20Reglement%20%C3%BCber%20die%20Archivierung%20und%20Ben%C3%BCtzung%20der%20Tonbandaufzeichnungen.md) | Reglement über die Archivierung und Benützung der Tonbandaufzeichnungen |  | 1989-09-17 | 1989-09-17 |
