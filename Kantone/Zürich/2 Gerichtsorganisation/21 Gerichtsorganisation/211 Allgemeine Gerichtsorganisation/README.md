@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [211.14](211.14%20Verordnung%20des%20Obergerichts%20%C3%BCber%20das%20Rechnungswesen%20der%20Bezirksgerichte%20und%20des%20Obergerichts%20sowie%E2%80%A6.md) | Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso |  | 2003-07-01 | 2003-07-01 |
 | [211.15](211.15%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Information%20%C3%BCber%20Gerichtsverfahren%E2%80%A6.md) | Verordnung der obersten kantonalen Gerichte über die Information über Gerichtsverfahren und die Akteneinsicht bei Gerichten durch Dritte | Akteneinsichtsverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
 | [211.16](211.16%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%E2%80%A6%20%28Archivverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über die Archivierung von Verfahrensakten | Archivverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
+| [211.17](211.17%20Dolmetscherverordnung%20%28SDV%29.md) | Dolmetscherverordnung | SDV | 2004-01-01 | 2004-01-01 |
 | [211.21](211.21%20Vollzugsverordnung%20der%20obersten%20kantonalen%20Gerichte%20zum%20Personalgesetz.md) | Vollzugsverordnung der obersten kantonalen Gerichte zum Personalgesetz |  | 2003-08-01 | 2003-08-01 |
 | [211.23](211.23%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20die%20Gerichtsauditoren%20und%20Gerichtsauditorinnen.md) | Verordnung der obersten kantonalen Gerichte über die Gerichtsauditoren und Gerichtsauditorinnen |  | 2003-08-01 | 2003-08-01 |
 | [211.25](211.25%20Verordnung%20%C3%BCber%20das%20Mitspracherecht%20des%20Personals%20der%20Gerichte%20und%20Notariate.md) | Verordnung über das Mitspracherecht des Personals der Gerichte und Notariate |  | 1979-06-27 | 1979-06-27 |
