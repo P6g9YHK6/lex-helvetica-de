@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [142.1](142.1%20Schweizerinnen%20und%20Schweizer/) | Schweizerinnen und Schweizer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="142.1%20Schweizerinnen%20und%20Schweizer/142.15%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizerb%C3%BCrger%20%28ErG%29.md">142.15</a> Gesetz über Niederlassung und Aufenthalt der Schweizerbürger</details> |
+| [142.1](142.1%20Schweizerinnen%20und%20Schweizer/) | Schweizerinnen und Schweizer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="142.1%20Schweizerinnen%20und%20Schweizer/142.15%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizerb%C3%BCrger%20%28ErG%29.md">142.15</a> Gesetz über Niederlassung und Aufenthalt der Schweizerbürger<br>📄 <a href="142.1%20Schweizerinnen%20und%20Schweizer/142.16%20Verordnung%20des%20Regierungsrates%20zum%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20der%20Schweizerb%C3%BCrger.md">142.16</a> Verordnung des Regierungsrates zum Gesetz über Niederlassung und Aufenthalt der Schweizerbürger</details> |
 | [142.2](142.2%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder/) | Ausländerinnen und Ausländer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="142.2%20Ausl%C3%A4nderinnen%20und%20Ausl%C3%A4nder/142.21%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20von%20Ausl%C3%A4ndern.md">142.21</a> Verordnung des Regierungsrates zum Bundesgesetz über Aufenthalt und Niederlassung von Ausländern vom 26. März 1931</details> |
