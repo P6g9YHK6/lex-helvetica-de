@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [545.265](545.265%20Gesch%C3%A4ftsreglement%20der%20tripartiten%20Kommission.md) | Geschäftsreglement der tripartiten Kommission |  | 1998-12-01 | 1998-12-01 |
 | [545.270](545.270%20Ausf%C3%BChrungsbestimmungen%20zu%20den%20bundesrechtlichen%20und%20kantonalen%20Bestimmungen%E2%80%A6%20%28VOzEGzAVG-AVIG%29.md) | Ausführungsbestimmungen zu den bundesrechtlichen und kantonalen Bestimmungen über die Arbeitslosenversicherung und die Insolvenzentschädigung | VOzEGzAVG/AVIG | 2002-03-01 | 2002-03-01 |
 | [545.280](545.280%20Reglement%20der%20Arbeitslosenkasse%20Graub%C3%BCnden.md) | Reglement der Arbeitslosenkasse Graubünden |  | 1984-01-01 | 1984-01-01 |
+| [545.290](545.290%20Verordnung%20%C3%BCber%20den%20B%C3%BCndner%20Arbeitslosenfonds.md) | Verordnung über den "Bündner Arbeitslosenfonds" |  | 2002-11-12 | 2002-11-12 |
