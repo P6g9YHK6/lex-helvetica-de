@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [331.511](331.511%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20anerkannten%20Krankenkassen%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über die Vergütungen der anerkannten Krankenkassen für die Leistungen der Chiropraktoren |  | 1996-06-01 | 1996-06-01 |
 | [331.511.1](331.511.1%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20%C3%A4rztliche%20Leistungen%20f%C3%BCr%20Krankenkassen%20im%20Kanton%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über ärztliche Leistungen für Krankenkassen im Kanton St.Gallen |  | 1991-09-01 | 1991-09-01 |
 | [331.511.2](331.511.2%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20f%C3%BCr%20kassenpflichtige%20zahn%C3%A4rztliche%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen für kassenpflichtige zahnärztliche Behandlungen |  | 1991-09-01 | 1991-09-01 |
+| [331.511.3](331.511.3%20Regierungsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20Taxpunktwertes%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss über die Festsetzung des Taxpunktwertes für Vergütungen der Krankenversicherer für Leistungen der Physiotherapeuten |  | 1998-01-01 | 1998-01-01 |
 | [331.511.4](331.511.4%20Regierungsbeschluss%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20den%20Tarifvertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%E2%80%A6.md) | Regierungsbeschluss über den Taxpunktwert für den Tarifvertrag über die Vergütungen der Krankenversicherer für die Leistungen der Hebammen |  | 1996-01-01 | 1996-01-01 |
 | [331.511.5](331.511.5%20Regierungsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Eidgen%C3%B6ssischen%20Gesundheitskasse%E2%80%A6.md) | Regierungsbeschluss zu Vertrag und Tarif über die Vergütungen der Eidgenössischen Gesundheitskasse für die Leistungen der Hebammen |  | 1995-07-01 | 1995-07-01 |
 | [331.513](331.513%20Regierungsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20an%20die%20St.Gallische%E2%80%A6.md) | Regierungsbeschluss über die Vergütungen der Krankenversicherer an die St.Gallische Rehabilitationsklinik Walenstadtberg |  | 1996-07-01 | 1996-07-01 |
@@ -25,3 +26,4 @@
 | [331.533](331.533%20Regierungsratsbeschluss%20zur%20Tarifvereinbarung%20f%C3%BCr%20H%C3%A4modialysen%2C%20Peritonealdialysen%E2%80%A6.md) | Regierungsratsbeschluss zur Tarifvereinbarung für Hämodialysen, Peritonealdialysen und Nierentransplantationen mit Nachtrag I zu dieser Tarifvereinbarung |  | 1991-01-01 | 1991-01-01 |
 | [331.539](331.539%20Verordnung%20%C3%BCber%20die%20Kosten%C3%BCbernahme%20bei%20ausserkantonalem%20Spitalaufenthalt.md) | Verordnung über die Kostenübernahme bei ausserkantonalem Spitalaufenthalt |  | 1997-02-17 | 1997-02-17 |
 | [331.540](331.540%20Regierungsbeschluss%20zum%20QualiMed-Hausarztvertrag%20zwischen%20dem%20%C3%84rzteverein%20f%C3%BCr%20neue%E2%80%A6.md) | Regierungsbeschluss zum QualiMed-Hausarztvertrag zwischen dem Ärzteverein für neue Versicherungsformen St.Gallen und den Helsana Versicherungen |  | 1997-01-01 | 1997-01-01 |
+| [331.542](331.542%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Leistungen%20der%20Krankenversicherer%20an%20die%20Stiftung%20Hilfe%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Leistungen der Krankenversicherer an die Stiftung Hilfe für Drogenabhängige, St.Gallen |  | 1998-01-01 | 1998-01-01 |
