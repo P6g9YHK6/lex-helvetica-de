@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [490](490%20Staatsarchiv%2C%20Kantonsbibliothek/) | Staatsarchiv, Kantonsbibliothek | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="490%20Staatsarchiv%2C%20Kantonsbibliothek/490.150%20Verordnung%20%C3%BCber%20die%20Gemeinde-%2C%20Kreis-%20und%20Bezirksarchive.md">490.150</a> Verordnung über die Gemeinde-, Kreis- und Bezirksarchive</details> |
 | [491](491%20Museen/) | Museen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="491%20Museen/491.350%20Phototarif%20f%C3%BCr%20das%20R%C3%A4tische%20Museum.md">491.350</a> Phototarif für das Rätische Museum</details> |
 | [494](494%20Kulturf%C3%B6rderung/) | Kulturförderung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="494%20Kulturf%C3%B6rderung/494.300%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsgesetz%2C%20KFG%29.md">494.300</a> Gesetz über die Förderung der Kultur<br>📄 <a href="494%20Kulturf%C3%B6rderung/494.310%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Kultur%20%28Kulturf%C3%B6rderungsverordnung%2C%20KFV%29.md">494.310</a> Verordnung zum Gesetz über die Förderung der Kultur<br>📄 <a href="494%20Kulturf%C3%B6rderung/494.600%20J%C3%A4hrliche%20Kantonsbeitr%C3%A4ge%20an%20die%20Tr%C3%A4gerschaft%20einer%20romanischen%20Nachrichtenagentur.md">494.600</a> Jährliche Kantonsbeiträge an die Trägerschaft einer romanischen Nachrichtenagentur</details> |
 | [496](496%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20Natur-%20und%20Heimatschutzes%20im%20Kanton%20Graub%C3%BCnden.md">496.000</a> Gesetz über die Förderung des Natur- und Heimatschutzes im Kanton Graubünden<br>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.100%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz%20%28KNHV%29.md">496.100</a> Verordnung über den Natur- und Heimatschutz<br>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.110%20Ausf%C3%BChrungsbestimmungen%20zur%20Verordnung%20%C3%BCber%20den%20Natur-%20und%20Heimatschutz.md">496.110</a> Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz<br>📄 <a href="496%20Natur-%20und%20Heimatschutz/496.150%20Verordnung%20%C3%BCber%20den%20Schutz%20der%20Oberengadiner%20Seelandschaft.md">496.150</a> Verordnung über den Schutz der Oberengadiner Seelandschaft</details> |
