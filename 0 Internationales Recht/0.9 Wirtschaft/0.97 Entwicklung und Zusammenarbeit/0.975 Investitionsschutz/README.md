@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 67](https://img.shields.io/badge/Erlasse-67-A3261F)
+![Erlasse: 68](https://img.shields.io/badge/Erlasse-68-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.975.221.4](0.975.221.4%20Abkommen%20mit%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Bulgarien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-10-26 | 1993-10-26 ([AS 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.222.3](0.975.222.3%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Kambodscha%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281996%29.md) | Abkommen vom 12. Oktober 1996 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Kambodscha über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-03-28 | 2000-03-28 ([AS 2001 500](https://fedlex.data.admin.ch/eli/oc/2001/99)) |
 | [0.975.223.4](0.975.223.4%20Abkommen%20mit%20der%20Republik%20Kapverden%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kapverden über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-05-06 | 1992-05-06 ([AS 1993 1253](https://fedlex.data.admin.ch/eli/oc/1993/1253_1253_1253)) |
+| [0.975.224.5](0.975.224.5%20Abkommen%20mit%20der%20Republik%20Chile%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 24. September 1999 zwischen der Schweizerischen Eidgenossenschaft und der Republik Chile über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 2002-05-02 | 2002-05-02 ([AS 2003 753](https://fedlex.data.admin.ch/eli/oc/2003/146)) |
 | [0.975.227.6](0.975.227.6%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Korea%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%281998%29.md) | Abkommen vom 14. Dezember 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Volksrepublik Korea über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-11-15 | 2000-11-15 ([AS 2012 673](https://fedlex.data.admin.ch/eli/oc/2012/102)) |
 | [0.975.229.1](0.975.229.1%20Abkommen%20mit%20der%20Republik%20Kroatien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281996%29.md) | Abkommen vom 30. Oktober 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1997-06-17 | 1997-06-17 ([AS 2002 537](https://fedlex.data.admin.ch/eli/oc/2002/120)) |
 | [0.975.229.4](0.975.229.4%20Abkommen%20mit%20der%20Republik%20Kuba%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%281996%29.md) | Abkommen vom 28. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1997-11-07 | 1997-11-07 ([AS 1999 2135](https://fedlex.data.admin.ch/eli/oc/1999/333)) |
