@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [510.114](510.114%20Verwaltungsvereinbarung%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20Polizeiaufgaben%20im%20Gebiet%20der%20Luftseilbahn%E2%80%A6.md) | Verwaltungsvereinbarung über die Übernahme der Polizeiaufgaben im Gebiet der Luftseilbahn Sörenberg–Brienzer Rothorn AG |  | 1994-03-01 | 1994-03-01 ([OW OGS 1995, 008 - LB XXIII, 034](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1405/pdf_file)) |
 | [510.2](510.2%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz%20%28Polizeikonkordat%20Zentralschweiz%29.md) | Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz | Polizeikonkordat Zentralschweiz | 1980-02-27 | 1980-02-27 |
 | [510.21](510.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1979-03-01 | 1979-03-01 |
 | [510.211](510.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Zentralschweiz.md) | Ausführungsbestimmungen zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz |  | 1982-05-11 | 1982-05-11 |
