@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I](I%20Verfassung%20und%20Rechte%20des%20Volkes/) | Verfassung und Rechte des Volkes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Verfassung%20und%20Rechte%20des%20Volkes/I%20A%20Grundlagen/">I A</a> Grundlagen (1)</details> |
-| [III](III%20Gerichtswesen/) | Gerichtswesen – Zivilrecht – Strafrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="III%20Gerichtswesen/III%20C%20Zivilprozessrecht/">III C</a> Zivilprozessrecht (2)</details> |
+| [III](III%20Gerichtswesen/) | Gerichtswesen – Zivilrecht – Strafrecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="III%20Gerichtswesen/III%20B%20Zivilrecht/">III B</a> Zivilrecht (1)<br>📂 <a href="III%20Gerichtswesen/III%20C%20Zivilprozessrecht/">III C</a> Zivilprozessrecht (2)</details> |
 | [IV](IV%20Kirche/) | Kirche – Schule – Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20Kirche/IV%20E%20Stipendien/">IV E</a> Stipendien (2)</details> |
 | [IX](IX%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IX%20Volkswirtschaft/IX%20B%20Handel%2C%20Gewerbe%2C%20Industrie/">IX B</a> Handel, Gewerbe, Industrie (2)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (1)<br>📂 <a href="VI%20Finanzen/VI%20F%20Beteiligungen/">VI F</a> Beteiligungen (1)</details> |
