@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -52,4 +52,5 @@
 | [416.353.452](416.353.452%20Reglement%20%C3%BCber%20die%20gewerblich-industriellen%20Lehrabschlusspr%C3%BCfungen.md) | Reglement über die gewerblich-industriellen Lehrabschlussprüfungen |  | 1999-01-01 | 1999-01-01 |
 | [416.353.453](416.353.453%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Kaufm%C3%A4nnischen%20Verband%20und%20den%20zust%C3%A4ndigen%20Kantonsbeh%C3%B6rden%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Kaufmännischen Verband und den zuständigen Kantonsbehörden über die Durchführung der Lehrabschlussprüfungen der Verkäuferinnen/Verkäufer und der Detailhandelsangestellten |  | 1995-01-01 | 1995-01-01 |
 | [416.353.622](416.353.622%20Informatikunterricht%20f%C3%BCr%20Lehrt%C3%B6chter%20und%20Lehrlinge.md) | Informatikunterricht für Lehrtöchter und Lehrlinge |  | 1985-04-18 | 1985-04-18 |
+| [416.353.652](416.353.652%20Verordnung%20%C3%BCber%20den%20Einsatz%20und%20die%20Entsch%C3%A4digung%20von%20Expertinnen%20und%20Experten%E2%80%A6.md) | Verordnung über den Einsatz und die Entschädigung von Expertinnen und Experten an den Berufsmaturitätsprüfungen |  | 1999-07-01 | 1999-07-01 |
 | [416.355.2](416.355.2%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20und%20die%20Ferien%20der%20Praxislehrkr%C3%A4fte%20an%20der%20kantonalen%E2%80%A6.md) | Verordnung über die Arbeitszeit und die Ferien der Praxislehrkräfte an der kantonalen Uhrmacherschule Solothurn |  | 1994-08-01 | 1994-08-01 |
