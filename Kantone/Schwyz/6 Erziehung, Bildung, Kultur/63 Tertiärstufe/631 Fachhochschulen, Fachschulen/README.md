@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [631.230.1](631.230.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
 | [631.311.1](631.311.1%20Interkantonale%20Fachschulvereinbarung%20%28IFVS%29.md) | Interkantonale Fachschulvereinbarung | IFVS | 2000-08-01 | 2000-08-01 |
 | [631.510](631.510%20Verordnung%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%E2%80%A6%20%28PHZ-Verordnung%29.md) | Verordnung über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz und die Teilschule Schwyz (PHZ-Verordnung) |  | 2001-12-01 | 2001-12-01 |
+| [631.510.1](631.510.1%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
