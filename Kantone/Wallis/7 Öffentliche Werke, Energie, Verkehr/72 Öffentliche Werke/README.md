@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [721](721%20Wasserbau/) | Wasserbau | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="721%20Wasserbau/721.802%20Beschluss%20betreffend%20die%20Benutzung%20von%20Wasserleitungen%2C%20die%20ihren%20Ausgang%20von%20konzessionierten%E2%80%A6.md">721.802</a> Beschluss betreffend die Benutzung von Wasserleitungen, die ihren Ausgang von konzessionierten Flüssen nehmen</details> |
-| [725](725%20Strassen/) | Strassen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen/725.107%20Beschluss%20betreffend%20die%20Erstellung%20und%20Einrichtung%20von%20Benzin-Tankstellen%2C%20Verkaufsst%C3%A4nden%E2%80%A6.md">725.107</a> Beschluss betreffend die Erstellung und Einrichtung von Benzin-Tankstellen, Verkaufsständen und Auslagen längs der öffentlichen Strassen --&gt; 725.111</details> |
+| [725](725%20Strassen/) | Strassen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="725%20Strassen/725.107%20Beschluss%20betreffend%20die%20Erstellung%20und%20Einrichtung%20von%20Benzin-Tankstellen%2C%20Verkaufsst%C3%A4nden%E2%80%A6.md">725.107</a> Beschluss betreffend die Erstellung und Einrichtung von Benzin-Tankstellen, Verkaufsständen und Auslagen längs der öffentlichen Strassen --&gt; 725.111<br>📄 <a href="725%20Strassen/725.111%20Beschluss%20betreffend%20die%20Erstellung%20und%20Einrichtung%20von%20Benzin-Tankstellen%2C%20Verkaufsst%C3%A4nden%E2%80%A6.md">725.111</a> Beschluss betreffend die Erstellung und Einrichtung von Benzin-Tankstellen, Verkaufsständen und Auslagen längs der öffentlichen Strassen</details> |
