@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [211.113](211.113%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Amtseinf%C3%BChrung%2C%20Ausbildung%20und%20Inspektion%E2%80%A6.md) | Beschluss betreffend die Entschädigung für Amtseinführung, Ausbildung und Inspektion im Zivilstandswesen |  | 1984-01-01 | 1984-01-01 |
 | [211.603](211.603%20Verordnung%20betreffend%20die%20Organisation%20des%20kantonalen%20technischen%20Vermessungsamtes%20des%20Grundbuches.md) | Verordnung betreffend die Organisation des kantonalen technischen Vermessungsamtes des Grundbuches |  | 1912-09-17 | 1912-09-17 |
+| [211.604](211.604%20Beschluss%20betreffend%20die%20Erhebung%20von%20Geb%C3%BChren%20bei%20der%20Abgabe%20von%20Protokollausz%C3%BCgen%E2%80%A6.md) | Beschluss betreffend die Erhebung von Gebühren bei der Abgabe von Protokollauszügen der trigonometrischen Punkte mit Koordinaten sowie der Nivellementspunkte |  | 1989-09-18 | 1989-09-18 |
 | [211.605](211.605%20Reglement%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20Grundbuchvermessungswerke.md) | Reglement über die Nachführung der Grundbuchvermessungswerke |  | 1980-03-01 | 1980-03-01 |
 | [211.606](211.606%20Vermarkungsreglement.md) | Vermarkungsreglement |  | 1938-03-22 | 1938-03-22 |
 | [211.607](211.607%20Beschluss%20betreffend%20den%20Austausch%20von%20Parzellen%20auf%20dem%20Verwaltungswege%2C%20der%20die%20Abrundung%E2%80%A6.md) | Beschluss betreffend den Austausch von Parzellen auf dem Verwaltungswege, der die Abrundung der Grundstücke bezweckt |  | 1923-07-05 | 1923-07-05 |
