@@ -1,0 +1,11 @@
+# 📂 SR 414.11: Errichtung und Organisation
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [414.110.11](414.110.11%20Bundesbeschluss%20betreffend%20den%20Aussonderungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Bundesbeschluss vom 9. Juni 1908 betreffend den Aussonderungsvertrag zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Kanton Zürich und der Stadt Zürich anderseits |  | 1908-06-09 | 1908-06-09 ([AS 24 676](https://fedlex.data.admin.ch/eli/oc/24/676_689_673)) |
