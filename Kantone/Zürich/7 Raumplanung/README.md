@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [70](70%20Raumplanung%20und%20%C3%B6ffentliches%20Baurecht/) | Raumplanung und öffentliches Baurecht | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="70%20Raumplanung%20und%20%C3%B6ffentliches%20Baurecht/702%20Natur-%20und%20Heimatschutz/">702</a> Natur- und Heimatschutz (3)</details> |
-| [71](71%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Umweltschutz/711%20Gew%C3%A4sserschutz/">711</a> Gewässerschutz. Gewässerschutzanlagen (1)</details> |
+| [71](71%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="71%20Umweltschutz/711%20Gew%C3%A4sserschutz/">711</a> Gewässerschutz. Gewässerschutzanlagen (1)<br>📂 <a href="71%20Umweltschutz/712%20Abfallbeseitigung/">712</a> Abfallbeseitigung. Abfallbeseitigungsanlagen (1)</details> |
 | [72](72%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20%C3%96ffentliche%20Werke/721%20%C3%96ffentliche%20Bauten/">721</a> Öffentliche Bauten (3)<br>📂 <a href="72%20%C3%96ffentliche%20Werke/724%20Wasserbau/">724</a> Wasserbau. Wasserwirtschaft (8)</details> |
 | [73](73%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Energie/732%20Elektrizit%C3%A4tsversorgung/">732</a> Elektrizitätsversorgung (1)</details> |
 | [74](74%20Verkehr/) | Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20Verkehr/743%20Seilbahnen/">743</a> Seilbahnen. Skilifte (1)<br>📂 <a href="74%20Verkehr/747%20Schifffahrt/">747</a> Schifffahrt (2)</details> |
