@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [31](31%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Volkswirtschaft/312%20Landwirtschaft/">312</a> Landwirtschaft (2)</details> |
+| [31](31%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="31%20Volkswirtschaft/312%20Landwirtschaft/">312</a> Landwirtschaft (2)<br>📂 <a href="31%20Volkswirtschaft/313%20Forstwirtschaft/">313</a> Forstwirtschaft (1)</details> |
 | [32](32%20Banken%2C%20B%C3%BCrgschaftsfonds/) | Banken, Bürgschaftsfonds | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="32%20Banken%2C%20B%C3%BCrgschaftsfonds/320%20Nationalbank/">320</a> Nationalbank (1)</details> |
 | [33](33%20Gewerbepolizei/) | Gewerbepolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="33%20Gewerbepolizei/330%20Allgemeines/">330</a> Allgemeines (1)</details> |
 | [35](35%20Arbeitnehmerschutz/) | Arbeitnehmerschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="35%20Arbeitnehmerschutz/351.611%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20betreffend%20die%20Gewichtsbezeichnung%E2%80%A6.md">351.611</a> Regierungsratsbeschluss über den Vollzug des Bundesgesetzes betreffend die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken</details> |
