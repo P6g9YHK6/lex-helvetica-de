@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [BE](Bern/) | Bern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Bern/4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/">4</a> Kirche, Kultur, Ausbildung und Wissenschaft (1)</details> |
 | [ZH](Z%C3%BCrich/) | Zürich | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="Z%C3%BCrich/2%20Gerichtsorganisation/">2</a> Gerichtsorganisation – Zivilrecht – Notariat – Grundbuch (1)</details> |
