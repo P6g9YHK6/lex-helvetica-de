@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172.221.101](172.221.101%20Beamtenordnung%20%281%29%20%28BO%201%29.md) | Beamtenordnung (1) vom 10. November 1959 (BO 1) | BO 1 | 1959-12-01 | 2000-01-01 ([AS 2000 257](https://fedlex.data.admin.ch/eli/oc/2000/45)) |
 | [172.221.102.1](172.221.102.1%20Beamtenordnung%20%282%29%20%28BO%202%29.md) | Beamtenordnung (2) vom 15. März 1993 (BO 2) | BO 2 | 1993-04-01 | 2000-01-01 ([AS 2000 259](https://fedlex.data.admin.ch/eli/oc/2000/46)) |
 | [172.221.103](172.221.103%20Beamtenordnung%20%283%29%20%28BO%203%29.md) | Beamtenordnung (3) vom 29. Dezember 1964 (BO 3) | BO 3 | 1965-04-01 | 2000-01-01 ([AS 2000 260](https://fedlex.data.admin.ch/eli/oc/2000/47)) |
 | [172.221.104.0](172.221.104.0%20Verordnung%20%C3%BCber%20Personalmassnahmen%20bei%20Umstrukturierungen%20in%20der%20allgemeinen%20Bundesverwaltung.md) | Verordnung vom 18. Oktober 1995 über Personalmassnahmen bei Umstrukturierungen in der allgemeinen Bundesverwaltung |  | 1996-01-01 | 1999-01-01 ([AS 1999 704](https://fedlex.data.admin.ch/eli/oc/1999/104)) |
