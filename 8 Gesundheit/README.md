@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
+![Erlasse: 88](https://img.shields.io/badge/Erlasse-88-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [82](82%20Arbeit/) | Arbeit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Arbeit/821%20Arbeitsvertrag/">821</a> Arbeitsvertrag (1)<br>📂 <a href="82%20Arbeit/822%20Arbeitnehmerschutz/">822</a> Arbeitnehmerschutz (5)<br>📂 <a href="82%20Arbeit/823%20Arbeitsmarkt%20und%20Arbeitsbeschaffung/">823</a> Arbeitsmarkt und Arbeitsbeschaffung (2)<br>📂 <a href="82%20Arbeit/824%20Arbeitsleistung%20im%20%C3%B6ffentlichen%20Interesse/">824</a> Arbeitsleistung im öffentlichen Interesse (3)</details> |
 | [83](83%20Sozialversicherung/) | Sozialversicherung | <details><summary>41 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Sozialversicherung/831%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">831</a> Alters-, Hinterlassenen- und Invalidenversicherung (20)<br>📂 <a href="83%20Sozialversicherung/832%20Kranken-%20und%20Unfallversicherung/">832</a> Kranken- und Unfallversicherung (15)<br>📂 <a href="83%20Sozialversicherung/833%20Milit%C3%A4rversicherung/">833</a> Militärversicherung (1)<br>📂 <a href="83%20Sozialversicherung/834%20Erwerbsersatz/">834</a> Erwerbsersatz (2)<br>📂 <a href="83%20Sozialversicherung/837%20Arbeitslosenversicherung/">837</a> Arbeitslosenversicherung (3)</details> |
 | [84](84%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="84%20Wohnverh%C3%A4ltnisse/843%20Wohnbau-%20und%20Eigentumsf%C3%B6rderungsgesetz%20%28WEG%29.md">843</a> Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)</details> |
-| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Unterst%C3%BCtzung%20bed%C3%BCrftiger%20Personen%20in%20der%20Schweiz/">851</a> Unterstützung bedürftiger Personen in der Schweiz (1)<br>📂 <a href="85%20F%C3%BCrsorge/855%20Staatenlose/">855</a> Staatenlose (1)<br>📂 <a href="85%20F%C3%BCrsorge/857%20Schwangerschaftsberatung/">857</a> Schwangerschaftsberatung (1)</details> |
+| [85](85%20F%C3%BCrsorge/) | Fürsorge | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20F%C3%BCrsorge/851%20Unterst%C3%BCtzung%20bed%C3%BCrftiger%20Personen%20in%20der%20Schweiz/">851</a> Unterstützung bedürftiger Personen in der Schweiz (1)<br>📂 <a href="85%20F%C3%BCrsorge/852%20Sozialhilfe%20an%20Schweizer%20Personen%20im%20Ausland/">852</a> Sozialhilfe an Schweizer Personen im Ausland (1)<br>📂 <a href="85%20F%C3%BCrsorge/855%20Staatenlose/">855</a> Staatenlose (1)<br>📂 <a href="85%20F%C3%BCrsorge/857%20Schwangerschaftsberatung/">857</a> Schwangerschaftsberatung (1)</details> |

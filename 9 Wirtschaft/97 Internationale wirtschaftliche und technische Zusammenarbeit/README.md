@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,5 @@
 |---|---|---|---|---|
 | [971.119](971.119%20Bundesbeschluss%20betreffend%20den%20Beitritt%20der%20Schweiz%20zum%20Internationalen%20konsultativen%E2%80%A6.md) | Bundesbeschluss vom 26. April 1951 betreffend den Beitritt der Schweiz zum Internationalen konsultativen Baumwollkomitee |  | 1951-04-26 | 1951-04-26 ([AS 1952 204](https://fedlex.data.admin.ch/eli/oc/1952/204_205_210)) |
 | [973.20](973.20%20Bundesgesetz%20%C3%BCber%20den%20Abschluss%20von%20Schuldenkonsolidierungsabkommen.md) | Bundesgesetz vom 24. März 2000 über den Abschluss von Schuldenkonsolidierungsabkommen |  | 2000-08-01 | 2000-08-01 ([AS 2000 1889](https://fedlex.data.admin.ch/eli/oc/2000/292)) |
+| [974.0](974.0%20Bundesgesetz%20%C3%BCber%20die%20internationale%20Entwicklungszusammenarbeit%20und%20humanit%C3%A4re%20Hilfe.md) | Bundesgesetz vom 19. März 1976 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe |  | 1977-07-01 | 2000-09-01 ([AS 2000 1915](https://fedlex.data.admin.ch/eli/oc/2000/294)) |
+| [974.1](974.1%20Bundesbeschluss%20%C3%BCber%20die%20Zusammenarbeit%20mit%20den%20Staaten%20Osteuropas.md) | Bundesbeschluss vom 24. März 1995 über die Zusammenarbeit mit den Staaten Osteuropas |  | 1998-03-01 | 2000-09-01 ([AS 2000 1915](https://fedlex.data.admin.ch/eli/oc/2000/294)) |
