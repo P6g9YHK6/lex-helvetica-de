@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [310.120](310.120%20Verordnung%20betreffend%20das%20Verfahren%20bei%20Erteilung%E2%80%A6%20%28%C3%84rztliche%20Berufsaus%C3%BCbungs-Verordnung%29.md) | Verordnung betreffend das Verfahren bei Erteilung von Bewilligungen zur selbstständigen Tätigkeit als Ärztin oder Arzt | Ärztliche Berufsausübungs-Verordnung | 2004-05-09 | 2004-05-09 |
 | [310.150](310.150%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20nicht-%C3%A4rztlicher%20Medizinalberufe.md) | Verordnung über die Ausübung nicht-ärztlicher Medizinalberufe | Nicht-ärztliche Medizinalberufe-Verordnung | 2004-05-09 | 2004-05-09 |
 | [310.160](310.160%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20nicht-%C3%A4rztlichen%20Komplement%C3%A4rmedizin%20%28Komplement%C3%A4rmedizin-Verordnung%29.md) | Verordnung über die Ausübung der nicht-ärztlichen Komplementärmedizin | Komplementärmedizin-Verordnung | 2004-05-09 | 2004-05-09 |
+| [310.170](310.170%20Verordnung%20betreffend%20Geb%C3%BChren%20f%C3%BCr%20Berufsaus%C3%BCbende%E2%80%A6%20%28Geb%C3%BChrenverordnung%20Gesundheitsbereich%29.md) | Verordnung betreffend Gebühren für Berufsausübende im Gesundheitsbereich und für Bewilligungen für medizinische Institute und Spitäler sowie Alters- und Pflegeheime | Gebührenverordnung Gesundheitsbereich | 2004-09-16 | 2004-09-16 |
 | [310.220](310.220%20Reglement%20betreffend%20die%20Stellvertretung%20und%20Assistenz%20von%20%C3%84rzten%2C%20Zahn%C3%A4rzten%20und%20Tier%C3%A4rzten.md) | Reglement betreffend die Stellvertretung und Assistenz von Ärzten, Zahnärzten und Tierärzten |  | 1968-11-15 | 1968-11-15 |
 | [310.240](310.240%20Verordnung%20betreffend%20die%20Zahn%C3%A4rzte.md) | Verordnung betreffend die Zahnärzte |  | 2004-05-09 | 2004-05-09 |
 | [310.320](310.320%20Verordnung%20betreffend%20die%20Chiropraktik.md) | Verordnung betreffend die Chiropraktik |  | 2004-05-09 | 2004-05-09 |
