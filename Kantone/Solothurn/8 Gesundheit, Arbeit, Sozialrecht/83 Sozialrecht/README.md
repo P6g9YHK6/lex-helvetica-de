@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [836](836%20Wohnungsbau%2C%20Hypothekar-Hilfe/) | Wohnungsbau, Hypothekar-Hilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.2%20Hypothekar-Hilfe/">836.2</a> Hypothekar-Hilfe (3)</details> |
+| [836](836%20Wohnungsbau%2C%20Hypothekar-Hilfe/) | Wohnungsbau, Hypothekar-Hilfe | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.1%20Wohnungsbau/">836.1</a> Wohnungsbau (1)<br>📂 <a href="836%20Wohnungsbau%2C%20Hypothekar-Hilfe/836.2%20Hypothekar-Hilfe/">836.2</a> Hypothekar-Hilfe (3)</details> |
 | [837.5](837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/) | Stiftungen unter staatlicher Verwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/837.511%20Verordnung%20%C3%BCber%20die%20Stiftung%20All%C3%A9mandi.md">837.511</a> Verordnung über die Stiftung Allémandi<br>📄 <a href="837.5%20Stiftungen%20unter%20staatlicher%20Verwaltung/837.521%20%C3%9Cbernahme%20der%20Gibelin%27schen%20Stiftung%20in%20staatliche%20Verwaltung%20als%20Gibelin-Vigier%27scher%20Fonds%E2%80%A6.md">837.521</a> Übernahme der Gibelin&#x27;schen Stiftung in staatliche Verwaltung als Gibelin-Vigier&#x27;scher Fonds zur Ernährung und Bekleidung armer Schulkinder</details> |
