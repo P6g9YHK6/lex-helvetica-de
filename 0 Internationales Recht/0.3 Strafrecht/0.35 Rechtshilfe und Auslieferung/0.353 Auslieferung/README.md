@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.353.3](0.353.3%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20des%20Terrorismus%20%281977%29.md) | Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus |  | 1983-08-20 | 1983-08-20 ([AS 1983 1041](https://fedlex.data.admin.ch/eli/oc/1983/1041_1041_1041)) |
+| [0.353.915.8](0.353.915.8%20Auslieferungsvertrag%20mit%20Australien%20%281988%29.md) | Auslieferungsvertrag vom 29. Juli 1988 zwischen der Schweiz und Australien |  | 1991-01-01 | 1991-01-01 ([AS 1990 1648](https://fedlex.data.admin.ch/eli/oc/1990/1648_1648_1648)) |
 | [0.353.916.31](0.353.916.31%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%281972%29.md) | Vertrag vom 13. Juni 1972 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 und die Erleichterung seiner Anwendung |  | 1974-12-14 | 1974-12-14 ([AS 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.353.917.2](0.353.917.2%20Vertrag%20mit%20Belgien%20%C3%BCber%20die%20gegenseitige%20Auslieferung%20von%20Verbrechern%20%281874%29.md) | Vertrag vom 13. Mai 1874 zwischen der Schweiz und Belgien über die gegenseitige Auslieferung von Verbrechern |  | 1874-07-20 | 1984-11-01 ([AS 1984 1231](https://fedlex.data.admin.ch/eli/oc/1984/1231_1231_1231)) |
 | [0.353.917.21](0.353.917.21%20Notenaustausch%20%C3%BCber%20die%20Ausdehnung%20des%20schweizerisch-belgischen%20Auslieferungsvertrages%20auf%E2%80%A6%20%281938%29.md) | Notenaustausch vom 13./14. Mai 1938 über die Ausdehnung des schweizerisch-belgischen Auslieferungsvertrages auf den belgischen Kongo und die Territorien von Ruanda Urundi |  | 1938-08-13 | 1938-08-13 ([AS 54 378](https://fedlex.data.admin.ch/eli/oc/54/378_378_391)) |
