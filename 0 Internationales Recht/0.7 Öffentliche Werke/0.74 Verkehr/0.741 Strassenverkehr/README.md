@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Abkommen%20%C3%BCber%20die%20Vereinheitlichung%20der%20Wegezeichen%20%281931%29.md) | Abkommen vom 30. März 1931 über die Vereinheitlichung der Wegezeichen (mit Anlage) |  | 1935-04-19 | 1935-04-19 ([AS 50 1098](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
 | [0.741.319.136](0.741.319.136%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281969%29.md) | Vertrag vom 30. Mai 1969 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die Schadendeckung bei Verkehrsunfällen |  | 1971-07-22 | 1971-07-22 ([AS 1971 1142](https://fedlex.data.admin.ch/eli/oc/1971/1142_1142_1142)) |
+| [0.741.319.163](0.741.319.163%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281979%29.md) | Vertrag vom 23. Mai 1979 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Schadendeckung bei Verkehrsunfällen |  | 1981-06-01 | 1981-06-01 ([AS 1981 516](https://fedlex.data.admin.ch/eli/oc/1981/516_516_516)) |
 | [0.741.319.349](0.741.319.349%20Notenaustausch%20%C3%BCber%20die%20gegenseitige%20Deckung%20der%20Sch%C3%A4den%20von%20Angeh%C3%B6rigen%E2%80%A6%20%28mit%20Begleitmemorandum%29.md) | Notenaustausch vom 16. Oktober 1958 über die gegenseitige Deckung der Schäden von Angehörigen der Schweiz und Frankreichs bei Motorfahrzeug-Unfällen (mit Begleitmemorandum) |  | 1958-07-01 | 1958-07-01 ([AS 1958 1045](https://fedlex.data.admin.ch/eli/oc/1958/1045_1087_1091)) |
 | [0.741.319.454](0.741.319.454%20Vereinbarung%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Schadendeckung%20bei%20Strassenverkehrsunf%C3%A4llen%20%281978%29.md) | Vereinbarung vom 16. August 1978 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Schadendeckung bei Strassenverkehrsunfällen |  | 1979-12-15 | 1979-12-15 ([AS 1980 163](https://fedlex.data.admin.ch/eli/oc/1980/163_163_163)) |
 | [0.741.319.518](0.741.319.518%20Vereinbarung%20mit%20dem%20Grossherzogtum%20Luxemburg%20%C3%BCber%20die%20Schadendeckung%20bei%20Verkehrsunf%C3%A4llen%20%281975%29.md) | Vereinbarung vom 15. April 1975 zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum Luxemburg über die Schadendeckung bei Verkehrsunfällen |  | 1975-08-11 | 1975-08-11 ([AS 1975 1497](https://fedlex.data.admin.ch/eli/oc/1975/1497_1497_1497)) |
