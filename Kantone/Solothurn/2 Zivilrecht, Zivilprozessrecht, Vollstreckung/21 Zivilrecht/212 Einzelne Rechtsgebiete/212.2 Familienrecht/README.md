@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [212.217](212.217%20Verordnung%20%C3%BCber%20die%20Ehe-%20und%20Familienberatung.md) | Verordnung über die Ehe- und Familienberatung |  | 1992-01-01 | 1992-01-01 |
 | [212.233.12](212.233.12%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Alkoholzehntels.md) | Verordnung über die Verwendung des Alkoholzehntels |  | 1939-06-30 | 1939-06-30 |
 | [212.233.2](212.233.2%20Vollzugsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20f%C3%BCrsorgerischen%20Freiheitsentziehung%20%28EG%20f%C3%BCF%29.md) | Vollzugsverordnung zum Einführungsgesetz zur fürsorgerischen Freiheitsentziehung | EG füF | 1985-10-01 | 1985-10-01 |
 | [212.233.22](212.233.22%20Verordnung%20%C3%BCber%20die%20Organisation%2C%20den%20Betrieb%20und%20die%20Aufsicht%20der%20Anstalt%20Schachen%2C%20Deitingen.md) | Verordnung über die Organisation, den Betrieb und die Aufsicht der Anstalt Schachen, Deitingen |  | 1970-11-05 | 1970-11-05 |
