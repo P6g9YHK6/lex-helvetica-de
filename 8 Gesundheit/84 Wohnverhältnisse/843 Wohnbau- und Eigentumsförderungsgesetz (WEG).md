@@ -3,8 +3,8 @@ sr: "843"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000315/de"
-version_date: "2000-03-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20000901/de"
+version_date: "2000-09-01"
 type: "Bundesgesetz"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WEG)[^weg_1-1]
 
-vom 4. Oktober 1974 (Stand am 14. März 2000)
+vom 4. Oktober 1974 (Stand am 2. August 2000)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -24,7 +24,7 @@ gestützt auf Artikel 34<sup>sexies</sup> der Bundesverfassung[^weg_1-2],[^weg_1
 beschliesst:
 
 [^weg_1-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
-[^weg_1-2]: [AS 1972 1481]. Dieser Bestimmung entspricht Artikel 108 der BV vom 18. April 1999 (AS 1999 2556).
+[^weg_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht heute Art. 108 der BV vom 18. April 1999 (SR 101).
 [^weg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). BBl 1973 II 679
 
 ## Einleitung
@@ -85,7 +85,7 @@ Der Bund fördert die Erschliessung von Bauland nach Massgabe der Raumplanung un
 
 ###### Art. 7 Grundsatz <a id="art-7"></a>
 
-Ist die Erschliessung und die Überbauung eines Gebiets für den Wohnungsbau oder die Erneuerung von Wohnquartieren wegen ungünstiger Grundstückgrössen und - grenzen erschwert, so ist durch Umgestaltung der Grundstücke nach Form, Grösse und Gruppierung oder durch Grenzregulierung eine rationelle Überbauung zu ermöglichen.
+Ist die Erschliessung und die Überbauung eines Gebiets für den Wohnungsbau oder die Erneuerung von Wohnquartieren wegen ungünstiger Grundstückgrössen und -grenzen erschwert, so ist durch Umgestaltung der Grundstücke nach Form, Grösse und Gruppierung oder durch Grenzregulierung eine rationelle Überbauung zu ermöglichen.
 
 ###### Art. 8 Erschliessungs- und Neuordnungsumlegung <a id="art-8"></a>
 
@@ -344,7 +344,7 @@ Die Restfinanzierungshilfe wird dem Eigentümer gewährt, der sich zur Rückzahl
 
 <sup>1</sup> Entstehen infolge besonderer Umstände Mietzinsausfälle oder wird der Mietzinsplan zuungunsten des Eigentümers geändert, so kann ihm der Bund zur Erfüllung der Verpflichtungen aus dem Finanzierungs- und Tilgungsplan zusätzliche Vorschüsse oder, wenn es die Umstände rechtfertigen, nicht rückzahlbare Zuschüsse gewähren. Nötigenfalls können die Rückzahlungen von Vorschüssen gestundet werden.
 
-<sup>2</sup> Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse kann der Bund erlassen. Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können oder bei der Zwangsverwertung von Liegenschaften. [^art_40-1]
+<sup>2</sup> Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse kann der Bund erlassen. Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können oder bei der Zwangsverwertung von Liegenschaften.[^art_40-1]
 
 <sup>3</sup> Der Bundesrat ordnet die Einzelheiten.
 
@@ -446,9 +446,9 @@ Die Förderung setzt voraus, dass die Träger und Organisationen die vom Bundesr
 
 <sup>2</sup> Soweit zu Lasten der Kapitalrechnung Mittel bereitgestellt werden, setzt der Bundesrat verbindliche Grenzen fest.
 
-<sup>3</sup> Die Bundesversammlung kann mit einfachem Bundesbeschluss vorsehen, dass Leistungen des Bundes nach Artikel 37 unmittelbar der Bestandesrechnung belastet werden. [^art_53-3]
+<sup>3</sup> Die Bundesversammlung kann mit einfachem Bundesbeschluss vorsehen, dass Leistungen des Bundes nach Artikel 37 unmittelbar der Bestandesrechnung belastet werden.[^art_53-3]
 
-<sup>4</sup> Für die Ausrichtung der Vorschüsse der Grundverbilligung bewilligt die Bundesversammlung ab dem Jahr 2001 jährliche Zahlungskredite. [^art_53-4]
+<sup>4</sup> Für die Ausrichtung der Vorschüsse der Grundverbilligung bewilligt die Bundesversammlung ab dem Jahr 2001 jährliche Zahlungskredite.[^art_53-4]
 
 [^art_53-1]: Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung dieses Abs.).
 [^art_53-2]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
@@ -507,10 +507,9 @@ Verfügungen des Bundesamtes unterliegen der Beschwerde an die Rekurskommission 
 
 ### Art. 60 Ergänzendes Recht <a id="art-60"></a>
 
-Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des Zivilrechts (ZGB[^art_60-1] und OR[^art_60-2] Anwendung.
+Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des Zivilrechts (ZGB[^art_60-1] und OR<sup>21</sup>) Anwendung.
 
-[^art_60-1]: SR 210
-[^art_60-2]: SR 220 SR 311.0
+[^art_60-1]: SR 210 SR 220
 
 ## 6. Teil: Schlussbestimmungen
 
@@ -526,7 +525,23 @@ Anmerkungen im Grundbuch nach diesem Gesetz sind gebührenfrei.
 
 <sup>3</sup> Wird die Auskunftspflicht verletzt, so kann die zuständige Amtsstelle die Zusicherung oder Ausrichtung von Bundeshilfe ablehnen oder bereits erbrachte Leistungen zurückfordern.
 
-<sup>4</sup> Artikel 292 des Strafgesetzbuches<sup>22</sup> bleibt vorbehalten.
+<sup>4</sup> Artikel 292 des Strafgesetzbuches[^art_62-1] bleibt vorbehalten.
+
+[^art_62-1]: SR 311.0
+
+### Art. 62a[^art_62a-1] <a id="art-62a"></a>
+
+Datenbearbeitung
+
+<sup>1</sup> Das Bundesamt betreibt ein Informationssystem. Es kann besonders schützenswerte Personendaten über die Gesundheit oder Massnahmen der sozialen Hilfe enthalten. Die Daten dienen der Überprüfung des Anspruchs auf Bundeshilfe.
+
+<sup>2</sup> Das Bundesamt darf anderen Behörden des Bundes, der Kantone und Gemeinden sowie Hochschulen und Finanzinstitutionen nur Daten bekannt geben, wenn es für den Vollzug des Gesetzes notwendig ist und die Antragsteller den Nachweis dafür erbringen. Besonders schützenswerte Personendaten dürfen in keinem Fall bekannt gegeben werden.
+
+<sup>3</sup> Die Personendaten, die nicht besonders schützenswert sind, können auch mit einem Abrufverfahren zugänglich gemacht werden.
+
+<sup>4</sup> Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Verantwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und die Datensicherheit.
+
+[^art_62a-1]: Eingefügt durch Ziff. VII 2 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
 ### Art. 63 Irreführung <a id="art-63"></a>
 
@@ -548,7 +563,7 @@ Anmerkungen im Grundbuch nach diesem Gesetz sind gebührenfrei.
 
 <sup>2</sup> Das gleiche gilt für Wohnbauvorhaben, an die auf Grund des genannten Gesetzes Bundeshilfe zugesichert wurde.
 
-<sup>3</sup> Bis zum Inkrafttreten des Raumplanungsgesetzes[^art_65-2] gewährt der Bund auf Grund dieses Gesetzes Beiträge an die Kosten der Landesplanung und der Regional- und Ortsplanungen, soweit sie der Förderung einer auf längere Sicht zweckmässigen Besiedlung dienen.
+<sup>3</sup> Bis zum Inkrafttreten des Raumplanungsgesetzes vom 22. Juni 1979[^art_65-2] gewährt der Bund auf Grund dieses Gesetzes Beiträge an die Kosten der Landesplanung und der Regional- und Ortsplanungen, soweit sie der Förderung einer auf längere Sicht zweckmässigen Besiedlung dienen.
 
 <sup>4</sup> Solange die Kantone über Mittel zur Förderung des Wohnungsbaues nach dem Bundesgesetz vom 19. März 1965 verfügen, längstens jedoch bis 31. Dezember 1976, kann Bundeshilfe auf Grund jenes Gesetzes zugesichert werden. Zu diesem Zweck werden für Beiträge nach Artikel 7 Absätze 1–3[^art_65-3] und Artikel 9 Absatz 3 des genannten Gesetzes weitere 50 Millionen Franken zur Verfügung gestellt.
 
@@ -572,6 +587,6 @@ Der Bundesrat ist mit dem Vollzug beauftragt. Er erlässt die nötigen Ausführu
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Datum des Inkrafttretens: 1. Januar 1975<sup>27</sup>
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten. Datum des Inkrafttretens: 1. Januar 1975<sup>28</sup>
 
 BRB vom 10. März 1975 (AS 1975 518)
