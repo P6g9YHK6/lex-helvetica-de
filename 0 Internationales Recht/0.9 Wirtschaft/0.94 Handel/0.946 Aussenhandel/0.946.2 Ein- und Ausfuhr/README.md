@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.946.281](0.946.281%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20H%C3%A4uten%20und%20Fellen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Häuten und Fellen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 445](https://fedlex.data.admin.ch/eli/oc/45/445_470_431)) |
 | [0.946.282](0.946.282%20Internationale%20Vereinbarung%20betreffend%20die%20Ausfuhr%20von%20Knochen%20%28mit%20Prot.%29.md) | Internationale Vereinbarung vom 11. Juli 1928 betreffend die Ausfuhr von Knochen (mit Prot.) |  | 1929-10-01 | 1929-10-01 ([AS 45 452](https://fedlex.data.admin.ch/eli/oc/45/452_477_438)) |
+| [0.946.291.362.1](0.946.291.362.1%20Verfahrensverordnung%20der%20Schiedsstelle%20f%C3%BCr%20die%20Liquidation%20des%20fr%C3%BCheren%20schweizerisch-deutschen%E2%80%A6%20%281958%29.md) | Verfahrensverordnung vom 27. Juni 1958 der Schiedsstelle für die Liquidation des früheren schweizerisch-deutschen Verrechnungsverkehrs |  | 1958-09-01 | 1958-09-01 ([AS 1958 660](https://fedlex.data.admin.ch/eli/oc/1958/660_690_689)) |
 | [0.946.291.363](0.946.291.363%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20zum%20deutschen%20Lastenausgleich%20%281952%29.md) | Abkommen vom 26. August 1952 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zum deutschen Lastenausgleich |  | 1953-03-19 | 1953-03-19 ([AS 1953 134](https://fedlex.data.admin.ch/eli/oc/1953/134_134_134)) |
 | [0.946.291.364](0.946.291.364%20Abkommen%20%C3%BCber%20deutsche%20Auslandsschulden%20%281953%29.md) | Abkommen vom 27. Februar 1953 über deutsche Auslandsschulden |  | 1953-12-31 | 1953-12-31 ([AS 1954 1](https://fedlex.data.admin.ch/eli/oc/1954/1_1_1)) |
 | [0.946.291.364.1](0.946.291.364.1%20Vereinbarung%20%C3%BCber%20die%20Regelung%20der%20Schweizerfranken-Grundschulden%20%281953%29.md) | Vereinbarung vom 23. Februar 1953 über die Regelung der Schweizerfranken-Grundschulden |  | 1953-02-23 | 1953-02-23 ([AS 1954 140](https://fedlex.data.admin.ch/eli/oc/1954/140_142_1311)) |
