@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -50,5 +50,6 @@
 | [731.150.160](731.150.160%20Bebauungsplan%20160%20-%20Basel%20Areal%20Bahnhof%20S%C3%BCd-Gundeldingen%E2%80%A6%20%28BP%20160%29.md) | Bebauungsplan 160: Basel Areal Bahnhof Süd / Gundeldingen zwischen Margarethenstrasse / Güterstrasse / Solothurnerstrasse / Bahnareal | BP 160 | 2001-03-04 | 2001-03-04 |
 | [731.150.162](731.150.162%20Bebauungsplan%20-%20162%20-%20Areal%20des%20Diakonats%20Bethesda%20an%20der%20Ecke%20Gellertstrasse-Hardrain%20%28BP%20162%29.md) | Bebauungsplan: 162: Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain | BP 162 | 2002-01-20 | 2002-01-20 |
 | [731.150.164](731.150.164%20Bebauungsplan%20164%20-%20Basel%20Areal%20Dornacherstrasse%20324%20%28Feldschl%C3%B6sschen-Areal%2C%20neu%20%E2%80%A6%20%28BP%20164%29.md) | Bebauungsplan 164: Basel Areal Dornacherstrasse 324 (Feldschlösschen-Areal, neu: «Falkensteinerpark») / Falkensteinerstrasse / Dornacherstrasse / Gilgenbergerstrasse / Arlesheimerstrasse | BP 164 | 2002-07-28 | 2002-07-28 |
+| [731.150.167](731.150.167%20Bebauungsplan%20167%20-%20Basel%20Liegenschaft%20Dufourstrasse%2036%20%28Ecke%20Dufourstrasse-Brunng%C3%A4sslein%2C%20BP%20167%29.md) | Bebauungsplan 167: Basel Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein) | BP 167 | 2004-09-09 | 2004-09-09 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
