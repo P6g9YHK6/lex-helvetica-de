@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Fischerei/) | Fischerei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Fischerei/722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md">722</a> Konkordat betreffend den Fischfang im Hallwyler-See</details> |
+| [1](1%20Fischerei/) | Fischerei | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="1%20Fischerei/722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md">722</a> Konkordat betreffend den Fischfang im Hallwyler-See<br>📄 <a href="1%20Fischerei/911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md">911</a> Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts</details> |
 
 ## Erlasse
 
