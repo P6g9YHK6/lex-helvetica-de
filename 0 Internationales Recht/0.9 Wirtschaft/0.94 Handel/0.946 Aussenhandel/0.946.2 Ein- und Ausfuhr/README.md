@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -57,6 +57,7 @@
 | [0.946.295.891](0.946.295.891%20Abkommen%20%C3%BCber%20den%20Handel%2C%20die%20Investitionen%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 28. März 1962 über den Handel, die Investitionen und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Niger (mit Briefwechsel) |  | 1962-11-17 | 1962-11-17 ([AS 1963 45](https://fedlex.data.admin.ch/eli/oc/1963/45_45_45)) |
 | [0.946.296.142](0.946.296.142%20Handelsvereinbarung%20mit%20Neuseeland%20%281938%29.md) | Handelsvereinbarung vom 5. Mai 1938 zwischen der Schweiz und Neuseeland |  | 1938-05-05 | 1938-05-05 ([AS 54 271](https://fedlex.data.admin.ch/eli/oc/54/271_271_281)) |
 | [0.946.296.142.1](0.946.296.142.1%20Notenaustausch%20mit%20der%20Regierung%20von%20Neuseeland%20betreffend%20die%20schweizerisch-neuseel%C3%A4ndische%E2%80%A6%20%281957%29.md) | Notenaustausch vom 6. März 1957 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung von Neuseeland betreffend die schweizerisch-neuseeländische Handelsvereinbarung |  | 1957-03-22 | 1957-03-22 ([AS 1957 335](https://fedlex.data.admin.ch/eli/oc/1957/335_335_350)) |
+| [0.946.296.321](0.946.296.321%20Handelsabkommen%20mit%20der%20Republik%20Paraguay%20%281969%29.md) | Handelsabkommen vom 2. April 1969 zwischen der Schweizerischen Eidgenossenschaft und der Republik Paraguay |  | 1969-12-12 | 1969-12-12 ([AS 1970 38](https://fedlex.data.admin.ch/eli/oc/1970/38_40_41)) |
 | [0.946.296.411](0.946.296.411%20Handelsabkommen%20mit%20der%20Republik%20Peru%20%281953%29.md) | Handelsabkommen vom 20. Juli 1953 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru |  | 1954-10-21 | 1954-10-21 ([AS 1955 279](https://fedlex.data.admin.ch/eli/oc/1955/279_287_295)) |
 | [0.946.296.811](0.946.296.811%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281962%29.md) | Abkommen vom 16. August 1962 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Senegal |  | 1964-08-13 | 1964-08-13 ([AS 1964 713](https://fedlex.data.admin.ch/eli/oc/1964/713_717_725)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
