@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [635.2.68](635.2.68%20Vereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Neuenburg%20und%20Freiburg%20betreffend%20die%20Befreiung%E2%80%A6.md) | Vereinbarung zwischen den Regierungen der Kantone Neuenburg und Freiburg betreffend die Befreiung von jeder Erbschafts- und Schenkungssteuer auf gewisse Zuwendungen |  | 1969-11-11 | 1969-11-11 |
 | [635.2.69](635.2.69%20Gegenrechtsvereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Freiburg%20und%20Basel-Landschaft%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Freiburg und Basel-Landschaft betreffend die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1973-04-30 | 1973-04-30 |
 | [635.2.70](635.2.70%20Gegenrechtsvereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Freiburg%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Aargau und Freiburg betreffend die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1973-11-26 | 1973-11-26 |
+| [635.2.71](635.2.71%20Gegenrechtsvereinbarung%20zwischen%20den%20Regierungen%20der%20Kantone%20Wallis%20und%20Freiburg%20betreffend%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen den Regierungen der Kantone Wallis und Freiburg betreffend die Befreiung von Zuwendungen von der Erbschafts- und Schenkungssteuer |  | 1978-08-14 | 1978-08-14 |
