@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 224](https://img.shields.io/badge/Erlasse-224-A3261F)
+![Erlasse: 225](https://img.shields.io/badge/Erlasse-225-A3261F)
 
 ## Bereiche
 
@@ -28,6 +28,7 @@
 | [316](316%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md) | Verordnung zur eidgenössischen Verordnung über das automatisierte Strafregister |  | 2003-07-01 | 2003-07-01 |
 | [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
 | [318](318%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Untersuchungsrichteramtes.md) | Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes |  | 1998-07-01 | 1998-07-01 |
+| [319](319%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20kantonalen%20Untersuchungsrichterinnen%20und%20-richter.md) | Grossratsbeschluss über die Zahl der kantonalen Untersuchungsrichterinnen und -richter |  | 2004-12-01 | 2004-12-01 |
 | [328](328%20Verordnung%20%C3%BCber%20den%20Strafvollzug%20in%20Halbfreiheit.md) | Verordnung über den Strafvollzug in Halbfreiheit |  | 2003-07-01 | 2003-07-01 |
 | [331](331%20Beschluss%20%C3%BCber%20die%20Aufsichtskommission%20Haft-%20und%20Untersuchungsgef%C3%A4ngnis%20Grosshof.md) | Beschluss über die Aufsichtskommission Haft- und Untersuchungsgefängnis Grosshof |  | 2001-01-01 | 2001-01-01 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
