@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [165.206](165.206%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Obersimmental%20-%20Saanen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten in den Gerichtskreisen Vl (Signau - Trachselwald), IX (Schwarzenburg - Seftigen), Xl (Interlaken - Oberhasli), Xll (Frutigen - Niedersimmental) und Xlll (Obersimmental - Saanen) |  | 1997-01-01 | 1999-06-01 |
 | [165.208](165.208%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Gerichtspr%C3%A4sidentinnen%E2%80%A6%20%28Bern%20-%20Laupen%29.md) | Reglement über die Obliegenheiten und Verrichtungen der Gerichtspräsidentinnen und Gerichtspräsidenten im Gerichtskreis VIII (Bern - Laupen) |  | 2003-01-01 | 2003-01-01 |
 | [165.215](165.215%20Reglement%20%C3%BCber%20die%20Obliegenheiten%20und%20Verrichtungen%20der%20Jugendgerichtspr%C3%A4sidentinnen%E2%80%A6.md) | Reglement über die Obliegenheiten und Verrichtungen der Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten im Jugendgerichtskreis Bern-Mittelland |  | 1999-01-01 | 1999-01-01 |
+| [165.301](165.301%20Verordnung%20%C3%BCber%20die%20Kreis%C3%A4rztinnen%20und%20Kreis%C3%A4rzte.md) | Verordnung über die Kreisärztinnen und Kreisärzte |  | 2004-09-01 | 2004-09-01 |
