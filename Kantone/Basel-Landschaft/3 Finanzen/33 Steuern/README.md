@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2002-04-01 |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 1975-01-01 |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
+| [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
 | [331.16](331.16%20Verordnung%20zur%20Quellensteuer.md) | Verordnung zur Quellensteuer |  | 2003-01-01 | 2003-01-01 |
 | [331.19](331.19%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-12-18 | 1986-12-18 |
 | [331.2](331.2%20Verordnung%20%C3%BCber%20die%20Ber%C3%BCcksichtigung%20der%20Geldwertver%C3%A4nderung%20bei%20der%20Einkommenssteuer.md) | Verordnung über die Berücksichtigung der Geldwertveränderung bei der Einkommenssteuer |  | 1985-01-01 | 1985-01-01 |
