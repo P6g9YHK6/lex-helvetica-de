@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [624.111](624.111%20Weisungen%20%C3%BCber%20die%20Aufnahme%20in%20die%20Maturit%C3%A4ts-%20und%20Handelsmittelschulen.md) | Weisungen über die Aufnahme in die Maturitäts- und Handelsmittelschulen |  | 2002-10-01 | 2002-10-01 |
 | [624.112](624.112%20Weisungen%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20an%20den%20Maturit%C3%A4tsschulen.md) | Weisungen über die Notengebung und die Promotion an den Maturitätsschulen |  | 2001-10-25 | 2001-10-25 |
 | [624.211](624.211%20Weisungen%20%C3%BCber%20die%20Notengebung%20und%20die%20Promotion%20an%20den%20Handelsmittelschulen.md) | Weisungen über die Notengebung und die Promotion an den Handelsmittelschulen |  | 2001-08-01 | 2001-08-01 |
 | [624.212](624.212%20Reglement%20f%C3%BCr%20die%20Abschlusspr%C3%BCfungen%20an%20den%20Handelsmittelschulen.md) | Reglement für die Abschlussprüfungen an den Handelsmittelschulen |  | 2001-08-01 | 2001-08-01 |
