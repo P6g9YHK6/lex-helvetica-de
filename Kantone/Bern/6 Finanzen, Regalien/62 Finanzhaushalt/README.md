@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2005-01-01 |
+| [620.01](620.01%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Gerichtsbeh%C3%B6rden.md) | Dekret über die Besondere Rechnung der Gerichtsbehörden |  | 2005-01-01 | 2005-01-01 |
+| [621.12](621.12%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20dezentralen%20Justizverwaltung.md) | Verordnung über die Besondere Rechnung der dezentralen Justizverwaltung |  | 2005-01-01 | 2005-01-01 |
+| [621.15](621.15%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20Psychiatrie%20%28BR%20PsyV%29.md) | Verordnung über die Besondere Rechnung Psychiatrie | BR PsyV | 2005-01-01 | 2005-01-01 |
 | [621.4](621.4%20Dekret%20%C3%BCber%20die%20Verwaltung%20von%20Geldhinterlagen%20und%20Wertsachen%20durch%20die%20Gerichte%2C%20Kreisgrundbuch%E2%80%A6.md) | Dekret über die Verwaltung von Geldhinterlagen und Wertsachen durch die Gerichte, Kreisgrundbuch-, Betreibungs- und Konkursämter |  | 2001-01-01 | 2001-01-01 |
 | [621.5](621.5%20Verordnung%20%C3%BCber%20die%20Statistik%20%28Statistikverordnung%3B%20SV%29.md) | Verordnung über die Statistik | Statistikverordnung; SV | 1997-07-01 | 1997-07-01 |
