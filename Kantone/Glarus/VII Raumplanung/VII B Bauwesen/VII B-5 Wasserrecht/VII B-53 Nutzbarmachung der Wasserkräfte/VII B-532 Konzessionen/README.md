@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [VII B/532/11](VII%20B-532-11%20Konzession%20an%20die%20Gemeinde%20Elm%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Ch%C3%BCebodenbaches%E2%80%A6.md) | Konzession an die Gemeinde Elm für die Ausnützung der Wasserkraft des Chüebodenbaches und des Bischofbaches in der Gemeinde Elm durch Zuleitung in das Wasserschloss des Kraftwerkes Güetli |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/13](VII%20B-532-13%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Niederurner%20Alpentales%20im%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/14](VII%20B-532-14%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20der%20Linth%20an%20die%20Kalkfabrik%20Netstal%20AG.md) | Konzession für die Ausnützung der Wasserkraft der Linth an die Kalkfabrik Netstal AG |  | 1989-07-01 | 1989-07-01 |
+| [VII B/532/15](VII%20B-532-15%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20M%C3%BChlebaches%20an%20die%20Weseta%20Kraftwerke%20AG%20in%20Engi.md) | Konzession für die Ausnützung der Wasserkraft des Mühlebaches an die Weseta Kraftwerke AG in Engi |  | 1998-11-11 | 1998-11-11 |
 | [VII B/532/2](VII%20B-532-2%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Sernf%20zwischen%20dem%20Bahnhof%20Engi-Vorderdorf%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Sernf zwischen dem Bahnhof Engi-Vorderdorf und der Wassergerechtigkeit der Textil AG, vormals J. Paravicini, in Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/3](VII%20B-532-3%20Uebertragung%20der%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%E2%80%A6.md) | Uebertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden |  | 1929-03-13 | 1929-03-13 |
 | [VII B/532/4](VII%20B-532-4%20Konzessionserteilung%20zur%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Luchsingerbaches.md) | Konzessionserteilung zur Ausnützung der Wasserkraft des Luchsingerbaches |  | 1989-06-28 | 1989-06-28 |
