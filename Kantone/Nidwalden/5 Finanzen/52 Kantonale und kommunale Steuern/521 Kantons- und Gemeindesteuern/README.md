@@ -2,10 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [521.2](521.2%20Landratsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20Kantonssteuerfusses.md) | Landratsbeschluss über die Festsetzung des Kantonssteuerfusses |  | 2001-01-01 | 2001-01-01 |
 | [521.3](521.3%20Landratsbeschluss%20%C3%BCber%20die%20Kirchensteuer%20der%20juristischen%20Personen.md) | Landratsbeschluss über die Kirchensteuer der juristischen Personen |  | 1988-01-01 | 1988-01-01 |
+| [521.11_Anhang_2](521.11_Anhang_2%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Steuern%20des%20Kantons%20und%20der%20Gemeinden%20%28Anhang%E2%80%A6%20%28Steuerverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 2: Quellensteuer für ausländische Arbeitnehmer) | Steuerverordnung | 2001-01-01 | 2001-01-01 |
+| [521.11_Anhang_3](521.11_Anhang_3%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Steuern%20des%20Kantons%20und%20der%20Gemeinden%20%28Anhang%E2%80%A6%20%28Steuerverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 3: Quellensteuer für ausländische Arbeitnehmer) | Steuerverordnung | 2001-01-01 | 2001-01-01 |
+| [521.1_Anhang](521.1_Anhang%20Gesetz%20%C3%BCber%20die%20Steuern%20des%20Kantons%20und%20der%20Gemeinden%20%28Anhang%20-%20Steuertarif%E2%80%A6%20%28Steuergesetz%29.md) | Gesetz über die Steuern des Kantons und der Gemeinden (Anhang: Steuertarif für die einfache Steuer (Art. 40 Abs. 1)) | Steuergesetz | 2001-01-01 | 2001-01-01 |
