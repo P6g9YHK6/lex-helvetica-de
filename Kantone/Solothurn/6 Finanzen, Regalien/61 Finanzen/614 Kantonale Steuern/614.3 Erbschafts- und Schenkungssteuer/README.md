@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [614.352.105](614.352.105%20Gegenrechtsvereinbarung%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts-%20und%20Schenkungssteuer.md) | Gegenrechtsvereinbarung über die Befreiung von der Erbschafts- und Schenkungssteuer |  | 1991-01-01 | 1991-01-01 |
 | [614.352.106](614.352.106%20Gegenrechtszusicherung%20an%20den%20Kanton%20Freiburg.md) | Gegenrechtszusicherung an den Kanton Freiburg |  | 1926-04-24 | 1926-04-24 |
 | [614.352.107](614.352.107%20Gegenrechtszusicherung%20an%20den%20Kanton%20St.%20Gallen.md) | Gegenrechtszusicherung an den Kanton St. Gallen |  | 1930-06-14 | 1930-06-14 |
+| [614.352.108](614.352.108%20Gegenrechtsvereinbarung%20%C3%BCber%20die%20Befreiung%20von%20der%20Erbschafts%2C%20und%20Schenkungssteuer%E2%80%A6.md) | Gegenrechtsvereinbarung über die Befreiung von der Erbschafts, und Schenkungssteuer zwischen dem Regierungsrat des Kantons Glarus und dem Regierungsrat des Kantons Solothurn |  | 1991-01-01 | 1991-01-01 |
 | [614.352.109](614.352.109%20Gegenrechtszusicherung%20an%20den%20Kanton%20Aargau.md) | Gegenrechtszusicherung an den Kanton Aargau |  | 1931-11-20 | 1931-11-20 |
 | [614.352.110](614.352.110%20Gegenrechtszusicherung%20an%20denKanton%20Zug.md) | Gegenrechtszusicherung an denKanton Zug |  | 1944-09-15 | 1944-09-15 |
 | [614.352.111](614.352.111%20Gegenrechtszusicherung%20an%20den%20Kanton%20Basel-Stadt.md) | Gegenrechtszusicherung an den Kanton Basel-Stadt |  | 1964-12-01 | 1964-12-01 |
