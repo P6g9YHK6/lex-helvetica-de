@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [0.732.915.8](0.732.915.8%20Abkommen%20mit%20der%20Regierung%20Australiens%20%C3%BCber%20die%20friedliche%20Verwendung%E2%80%A6%20%28mit%20Beilagen%20und%20Briefwechseln%29.md) | Abkommen vom 28. Januar 1986 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Australiens über die friedliche Verwendung der Kernenergie (mit Beilagen und Briefwechseln) |  | 1988-07-27 | 1988-07-27 ([AS 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
 | [0.732.923.2](0.732.923.2%20Abkommen%20mit%20der%20Regierung%20Kanadas%20%C3%BCber%20die%20Zusammenarbeit%20bei%E2%80%A6%20%28mit%20Beilagen%20und%20Briefwechseln%29.md) | Abkommen vom 22. Dezember 1987 zwischen dem Schweizerischen Bundesrat und der Regierung Kanadas über die Zusammenarbeit bei der friedlichen Nutzung der Kernenergie (mit Beilagen und Briefwechseln) |  | 1989-06-13 | 1989-06-13 ([AS 1989 1547](https://fedlex.data.admin.ch/eli/oc/1989/1547_1547_1547)) |
 | [0.732.924.9](0.732.924.9%20Abkommen%20%C3%BCber%20die%20Zusammenarbeit%20mit%20der%20Regierung%20der%20Volksrepublik%20China%20auf%E2%80%A6%20%28mit%20Beilagen%29.md) | Abkommen vom 12. November 1986 über die Zusammenarbeit zwischen der Regierung der Schweiz und der Regierung der Volksrepublik China auf dem Gebiet der friedlichen Verwendung der Kernenergie (mit Beilagen) |  | 1988-08-15 | 1988-08-15 ([AS 1988 1385](https://fedlex.data.admin.ch/eli/oc/1988/1385_1385_1385)) |
+| [0.732.934.93](0.732.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Schaffung%20einer%20%C2%ABGemischten%20schweizerisch-franz%C3%B6sischen%E2%80%A6%20%281989%29.md) | Briefwechsel vom 30. November 1989 zwischen der Schweiz und Frankreich über die Schaffung einer «Gemischten schweizerisch-französischen Kommission für nukleare Sicherheit» |  | 1989-11-30 | 1989-11-30 ([AS 1990 246](https://fedlex.data.admin.ch/eli/oc/1990/246_246_246)) |
