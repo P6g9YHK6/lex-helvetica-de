@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [500.510](500.510%20Dekret%20%C3%BCber%20den%20kantonalen%20Winkelriedfonds.md) | Dekret über den kantonalen Winkelriedfonds |  | 1987-01-01 | 1987-01-01 |
+| [500.6 SR 0.131.313.6](500.6%20SR%200.131.313.6%20Abkommen%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20die%20gegenseitige%20Hilfeleistung%20bei%20Katastrophen%E2%80%A6.md) | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen |  | 1988-12-01 | 1988-12-01 |
