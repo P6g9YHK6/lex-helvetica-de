@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2002-01-01 ([AS 2001 2790](https://fedlex.data.admin.ch/eli/oc/2001/422)) |
+| [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2004-01-01 ([AS 2003 4237](https://fedlex.data.admin.ch/eli/oc/2003/627)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2003-05-01 ([AS 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank.md) | Verordnung vom 18. August 1999 über die Tierverkehr-Datenbank |  | 1999-10-01 | 2003-01-01 ([AS 2002 4321](https://fedlex.data.admin.ch/eli/oc/2002/700)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr.md) | Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr |  | 2001-04-15 | 2003-01-01 ([AS 2002 4323](https://fedlex.data.admin.ch/eli/oc/2002/701)) |
