@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [700.11](700.11%20Verordnung%20zum%20Polizeigesetz%20%28Polizeiverordnung%2C%20PolV%29.md) | Verordnung zum Polizeigesetz | Polizeiverordnung, PolV | 2000-01-01 | 2000-01-01 |
 | [700.12](700.12%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-05-15 | 1996-05-15 |
+| [700.13](700.13%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-12-08 | 2004-12-08 |
 | [702.11](702.11%20Verordnung%20%C3%BCber%20das%20Schiessen%20am%20Banntag.md) | Verordnung über das Schiessen am Banntag |  | 1999-01-01 | 1999-01-01 |
 | [703.11](703.11%20Verordnung%20%C3%BCber%20das%20Halten%20gef%C3%A4hrlicher%20Tiere.md) | Verordnung über das Halten gefährlicher Tiere |  | 2004-07-01 | 2004-07-01 |
 | [704.11](704.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition.md) | Verordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition |  | 1999-02-01 | 1999-02-01 |
