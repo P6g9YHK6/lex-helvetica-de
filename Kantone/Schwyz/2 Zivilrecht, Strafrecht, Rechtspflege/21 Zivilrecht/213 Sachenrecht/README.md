@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [213.411](213.411%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Bereinigung%20der%20dinglichen%20Rechte%20und%20die%20Anlage%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Gebührentarif für die Bereinigung der dinglichen Rechte und die Anlage des eidgenössischen Grundbuches |  | 1975-01-31 | 1975-01-31 |
 | [213.420](213.420%20Verordnung%20%C3%BCber%20die%20Aufnahme%20der%20Grundst%C3%BCcke%20des%20Kantons%2C%20der%20Bezirke%20und%20der%20Gemeinden%20sowie%E2%80%A6.md) | Verordnung über die Aufnahme der Grundstücke des Kantons, der Bezirke und der Gemeinden sowie der Kirchengüter ins Grundbuch |  | 1978-09-14 | 1978-09-14 |
 | [213.421](213.421%20Verordnung%20%C3%BCber%20die%20Anmerkung%20von%20Sondernutzungsrechten%20und%20von%20%C3%B6ffentlichrechtlichen%E2%80%A6.md) | Verordnung über die Anmerkung von Sondernutzungsrechten und von öffentlichrechtlichen Eigentumsbeschränkungen im Grundbuch |  | 1982-07-06 | 1982-07-06 |
+| [213.700](213.700%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Grundst%C3%BCckerwerb%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Grundstückerwerb durch Personen im Ausland |  | 1988-01-01 | 1988-01-01 |
