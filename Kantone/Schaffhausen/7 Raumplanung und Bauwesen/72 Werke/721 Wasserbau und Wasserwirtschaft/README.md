@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.101](721.101%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Bezeichnung%20von%20Gew%C3%A4ssern%202.%20Klasse.md) | Beschluss des Regierungsrates über die Bezeichnung von Gewässern 2. Klasse |  | 1947-05-23 | 1947-05-23 |
+| [721.101](721.101%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Bezeichnung%20von%20Gew%C3%A4ssern%202.%20Klasse.md) | Beschluss des Regierungsrates über die Bezeichnung von Gewässern 2. Klasse |  | 1947-05-23 | 1974-05-23 |
 | [721.102](721.102%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Bezeichnung%20von%20Gew%C3%A4ssern%202.%20Klasse.md) | Beschluss des Regierungsrates über die Bezeichnung von Gewässern 2. Klasse |  | 1950-01-06 | 1950-01-06 |
 | [721.111](721.111%20Verordnung%20betreffend%20die%20Vollziehung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Nutzbarmachung%20der%20Wasserkr%C3%A4fte.md) | Verordnung betreffend die Vollziehung des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916 |  | 1918-01-01 | 1918-01-01 |
 | [721.112](721.112%20Vertrag%20%C3%BCber%20die%20Abtretung%20der%20Konzession%20f%C3%BCr%20eine%20Wasserwerksanlage%20am%20Rhein%20bei%20Eglisau.md) | Vertrag über die Abtretung der Konzession für eine Wasserwerksanlage am Rhein bei Eglisau |  | 1915-04-03 | 1915-04-03 |
