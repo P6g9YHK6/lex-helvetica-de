@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [41](41%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="41%20Enteignung/414%20Verordnung%20betreffend%20den%20Vollzug%20des%20Bundesbeschlusses%20%C3%BCber%20dringliche%20Massnahmen%20auf%20dem%20Gebiete%E2%80%A6.md">414</a> Verordnung betreffend den Vollzug des Bundesbeschlusses über dringliche Massnahmen auf dem Gebiete der Raumplanung</details> |
 | [42](42%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="42%20%C3%96ffentliche%20Werke/421.2%20Landratsbeschluss%20betreffend%20die%20Verwaltung%20der%20basellandschaftlichen%20Rheinhafenanlagen.md">421.2</a> Landratsbeschluss betreffend die Verwaltung der basellandschaftlichen Rheinhafenanlagen<br>📄 <a href="42%20%C3%96ffentliche%20Werke/421.21%20Regierungsratsbeschluss%20%C3%BCber%20das%20Verfahren%20beim%20Ausgleich%20von%20Mehrkosten%20der%20Schiffahrt%20nach%E2%80%A6.md">421.21</a> Regierungsratsbeschluss über das Verfahren beim Ausgleich von Mehrkosten der Schiffahrt nach den basellandschaftlichen Rheinhäfen</details> |
 | [43](43%20Verkehrswege/) | Verkehrswege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="43%20Verkehrswege/438%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Nationalstrassen.md">438</a> Vollziehungsverordnung zum Bundesgesetz vom 8. März 1960 über die Nationalstrassen</details> |
 | [45](45%20Wasserversorgung/) | Wasserversorgung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="45%20Wasserversorgung/456%20Landratsbeschluss%20betreffend%20die%20Fortleitung%20von%20Frischwasser%20aus%20der%20Hard%20%28erste%20Etappe%29%E2%80%A6.md">456</a> Landratsbeschluss betreffend die Fortleitung von Frischwasser aus der Hard (erste Etappe) Genehmigung des generellen Projektes</details> |
