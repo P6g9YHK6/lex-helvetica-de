@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [41](41%20Bildung/) | Bildung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Bildung/412%20Volksschule/">412</a> Volksschule (1)<br>📂 <a href="41%20Bildung/415%20Universit%C3%A4t/">415</a> Universität (1)</details> |
-| [43](43%20Dokumentation/) | Dokumentation | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Dokumentation/432%20Archive/">432</a> Archive. Bibliotheken. Museen (2)</details> |
+| [43](43%20Dokumentation/) | Dokumentation | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="43%20Dokumentation/432%20Archive/">432</a> Archive. Bibliotheken. Museen (3)</details> |

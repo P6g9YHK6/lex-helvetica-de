@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [432.2](432.2%20Bibliotheken/) | Bibliotheken | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.2%20Bibliotheken/432.211%20Statuten%20der%20Zentralbibliothek%20Z%C3%BCrich.md">432.211</a> Statuten der Zentralbibliothek Zürich<br>📄 <a href="432.2%20Bibliotheken/432.212%20Bibliotheksordnung%20der%20Zentralbibliothek%20Z%C3%BCrich.md">432.212</a> Bibliotheksordnung der Zentralbibliothek Zürich</details> |
+| [432.3](432.3%20Museen/) | Museen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.3%20Museen/432.311%20Vereinbarung%20zwischen%20der%20Direktion%20des%20Schweizerischen%20Landesmuseums%20und%20dem%20Regierungsrat%E2%80%A6.md">432.311</a> Vereinbarung zwischen der Direktion des Schweizerischen Landesmuseums und dem Regierungsrat des Kantons Zürich über den gesamten Bestand der Waffensammlungen des Kantons Zürich</details> |
