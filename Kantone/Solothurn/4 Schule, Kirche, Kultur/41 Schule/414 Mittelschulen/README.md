@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Bereiche
 
@@ -11,14 +11,15 @@
 | [414.2](414.2%20Beh%C3%B6rden/) | Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.2%20Beh%C3%B6rden/414.251%20Verordnung%20%C3%BCber%20die%20Pflichten%20der%20Inspektoren%20der%20Kantonsschulen.md">414.251</a> Verordnung über die Pflichten der Inspektoren der Kantonsschulen</details> |
 | [414.3](414.3%20Lehrer/) | Lehrer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.3%20Lehrer/414.312%20Dienstauftrag%20f%C3%BCr%20Lehrkr%C3%A4fte%20an%20den%20Mittelschulen.md">414.312</a> Dienstauftrag für Lehrkräfte an den Mittelschulen</details> |
 | [414.4](414.4%20Sch%C3%BCler/) | Schüler | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="414.4%20Sch%C3%BCler/414.44%20Aufnahme%2C%20Promotion%2C%20Entlassung/">414.44</a> Aufnahme, Promotion, Entlassung (1)<br>📂 <a href="414.4%20Sch%C3%BCler/414.47%20Schlusspr%C3%BCfungen/">414.47</a> Schlussprüfungen (3)<br>📂 <a href="414.4%20Sch%C3%BCler/414.48%20Absenzen-%20und%20Disziplinarwesen/">414.48</a> Absenzen- und Disziplinarwesen (2)</details> |
-| [414.6](414.6%20Unterricht/) | Unterricht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.6%20Unterricht/414.616.1%20Lehrplan%20f%C3%BCr%20den%20allgemeinen%20und%20beruflichen%20Unterricht%20am%20Kantonalen%20Lehrerseminar%20Solothurn.md">414.616.1</a> Lehrplan für den allgemeinen und beruflichen Unterricht am Kantonalen Lehrerseminar Solothurn<br>📄 <a href="414.6%20Unterricht/414.694.2%20Verordnung%20%C3%BCber%20die%20Abschlussreisen%20der%20Klassen%20der%20Kantonsschulen%20Olten%20und%20Solothurn.md">414.694.2</a> Verordnung über die Abschlussreisen der Klassen der Kantonsschulen Olten und Solothurn</details> |
+| [414.6](414.6%20Unterricht/) | Unterricht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="414.6%20Unterricht/414.616.1%20Lehrplan%20f%C3%BCr%20den%20allgemeinen%20und%20beruflichen%20Unterricht%20am%20Kantonalen%20Lehrerseminar%20Solothurn.md">414.616.1</a> Lehrplan für den allgemeinen und beruflichen Unterricht am Kantonalen Lehrerseminar Solothurn<br>📄 <a href="414.6%20Unterricht/414.619.2%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Solothurn.md">414.619.2</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Solothurn<br>📄 <a href="414.6%20Unterricht/414.619.3%20Stundentafel%20der%201.%20bis%203.%20Gymnasialklassen%20des%20Gymnasiums%20Olten.md">414.619.3</a> Stundentafel der 1. bis 3. Gymnasialklassen des Gymnasiums Olten<br>📄 <a href="414.6%20Unterricht/414.694.2%20Verordnung%20%C3%BCber%20die%20Abschlussreisen%20der%20Klassen%20der%20Kantonsschulen%20Olten%20und%20Solothurn.md">414.694.2</a> Verordnung über die Abschlussreisen der Klassen der Kantonsschulen Olten und Solothurn</details> |
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.113.42](414.113.42%20Zahl%20der%20Parallelen%20an%20der%20Lehrerbildungsanstalt%20und%20F%C3%BChrung%20von%20Sonder-%20und%20Umschulungskursen.md) | Zahl der Parallelen an der Lehrerbildungsanstalt und Führung von Sonder- und Umschulungskursen |  | 1987-11-12 | 1989-08-01 |
-| [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1997-07-02 |
+| [414.114.1](414.114.1%20Verk%C3%BCrzung%20der%20Schuldauer%20an%20den%20Maturit%C3%A4tsschulen%20durch%20Streichung%20des%20Maturahalbjahres.md) | Verkürzung der Schuldauer an den Maturitätsschulen durch Streichung des Maturahalbjahres |  | 1997-07-02 | 1998-08-01 |
+| [414.114.2](414.114.2%20Rahmenstundentafel%20f%C3%BCr%20das%20MAR-konforme%20Gymnasium.md) | Rahmenstundentafel für das MAR-konforme Gymnasium |  | 1998-08-01 | 1998-08-01 |
 | [414.115.1](414.115.1%20Gesetz%20%C3%BCber%20die%20Neuregelung%20des%20Bereichs%20Handelsschulen%20an%20den%20Kantonsschulen.md) | Gesetz über die Neuregelung des Bereichs Handelsschulen an den Kantonsschulen |  | 1996-08-01 | 1996-08-01 |
 | [414.116.1](414.116.1%20Ausbau%20der%20solothurnischen%20Mittelschulen.md) | Ausbau der solothurnischen Mittelschulen |  | 1967-07-02 | 1967-07-02 |
 | [414.116.2](414.116.2%20Errichtung%20und%20Betrieb%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein%20in%20Laufen.md) | Errichtung und Betrieb des Regionalen Gymnasiums Laufental-Thierstein in Laufen |  | 1975-10-02 | 1975-10-02 |

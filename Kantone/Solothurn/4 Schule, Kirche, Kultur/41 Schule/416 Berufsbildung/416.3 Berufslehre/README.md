@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Erlasse
 
@@ -41,6 +41,7 @@
 | [416.353.230.1](416.353.230.1%20Zuweisung%20der%20Lageristen-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Lageristen-Lehrlinge an die Gewerblich-industrielle Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
 | [416.353.245.7](416.353.245.7%20Zuweisung%20der%20Landmaschinenmechaniker%20an%20die%20Gewerbeschule%20Langenthal.md) | Zuweisung der Landmaschinenmechaniker an die Gewerbeschule Langenthal |  | 1988-04-01 | 1988-04-01 |
+| [416.353.245.8](416.353.245.8%20Kantonales%2C%20vorl%C3%A4ufiges%20Ausbildungsreglement%20f%C3%BCr%20den%20Beruf%20des%20Mechapraktikers%E2%80%A6.md) | Kantonales, vorläufiges Ausbildungsreglement für den Beruf des Mechapraktikers und der Mechapraktikerin |  | 1998-08-01 | 1998-08-01 |
 | [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
