@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [181.113](181.113%20Verordnung%20%C3%BCber%20die%20Regelung%20des%20Synodalwahlverfahrens%20der%20franz%C3%B6sischen%20Kirchgemeinschaften%20Z%C3%BCrich%E2%80%A6.md) | Verordnung über die Regelung des Synodalwahlverfahrens der französischen Kirchgemeinschaften Zürich und Winterthur |  | 1985-01-01 | 1985-01-01 |
 | [181.13](181.13%20Reglement%20%C3%BCber%20das%20Finanzwesen%20der%20evangelisch-reformierten%20Landeskirche%20des%20Kantons%E2%80%A6%20%28Finanzreglement%29.md) | Reglement über das Finanzwesen der evangelisch-reformierten Landeskirche des Kantons Zürich | Finanzreglement | 1991-01-01 | 1991-01-01 |
 | [181.14](181.14%20Reglement%20%C3%BCber%20den%20Finanzausgleich%20der%20Evangelisch-reformierten%E2%80%A6%20%28Finanzausgleichsreglement%29.md) | Reglement über den Finanzausgleich der Evangelisch-reformierten Landeskirche des Kantons Zürich | Finanzausgleichsreglement | 1985-01-01 | 1985-01-01 |
+| [181.17](181.17%20Verordnung%20%C3%BCber%20den%20landeskirchlichen%20Unterricht%20%28rpg-Verordnung%29.md) | Verordnung über den landeskirchlichen Unterricht | rpg-Verordnung | 1995-08-16 | 1995-08-16 |
