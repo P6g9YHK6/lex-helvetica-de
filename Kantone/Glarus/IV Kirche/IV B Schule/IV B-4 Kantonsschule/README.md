@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV B/4/10](IV%20B-4-10%20Promotionsreglement%20f%C3%BCr%20die%20Unter-%2C%20Mittel-%20und%20Oberstufe%20des%20Gymnasiums%20der%20Kantonsschule.md) | Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule |  | 2002-08-01 | 2002-08-01 |
+| [IV B/4/2](IV%20B-4-2%20Schulordnung%20der%20Kantonsschule.md) | Schulordnung der Kantonsschule |  | 2002-08-01 | 2002-08-01 |
 | [IV B/4/3](IV%20B-4-3%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Schulgelder%20an%20der%20Kantonsschule.md) | Beschluss über die Festsetzung der Schulgelder an der Kantonsschule |  | 1996-08-01 | 1996-08-01 |
 | [IV B/4/5](IV%20B-4-5%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20der%20Kantonsschule%20Glarus%20%28Maturit%C3%A4tsreglement%29.md) | Reglement für die Maturitätsprüfungen an der Kantonsschule Glarus | Maturitätsreglement | 1996-08-01 | 1996-08-01 |
 | [IV B/4/5/1](IV%20B-4-5-1%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%3B%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement; MAR | 1995-08-01 | 1995-08-01 |
