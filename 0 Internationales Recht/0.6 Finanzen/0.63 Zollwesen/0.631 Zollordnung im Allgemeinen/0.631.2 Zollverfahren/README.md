@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 58](https://img.shields.io/badge/Erlasse-58-A3261F)
+![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
 
 ## Erlasse
 
@@ -63,6 +63,7 @@
 | [0.631.256.934.951](0.631.256.934.951%20Urteil%20des%20St%C3%A4ndigen%20Internationalen%20Gerichtshofes%20%281932%29.md) | Urteil des Ständigen Internationalen Gerichtshofes vom 7. Juni  1932 |  | 1932-06-07 | 1932-06-07 ([AS 11 130](https://fedlex.data.admin.ch/eli/oc/11/130_119_122)) |
 | [0.631.256.934.952](0.631.256.934.952%20Schiedsspruch%20betreffend%20die%20Einfuhr%20der%20Erzeugnisse%20der%20Freizonen%20Hochsavoyens%E2%80%A6%20%281933%29.md) | Schiedsspruch vom 1. Dezember 1933 betreffend die Einfuhr der Erzeugnisse der Freizonen Hochsavoyens und der Landschaft Gex in die Schweiz |  | 1933-12-01 | 1962-03-23 ([AS 1962 402](https://fedlex.data.admin.ch/eli/oc/1962/402_408_418)) |
 | [0.631.256.934.953.1](0.631.256.934.953.1%20Notenwechsel%20mit%20Frankreich%20%C3%BCber%20landwirtschaftliche%20Kontingente%20aus%20den%20Freizonen%20Hochsavoyens%E2%80%A6%20%281950%29.md) | Notenwechsel vom 22./31. März 1950 zwischen der Schweiz und Frankreich über landwirtschaftliche Kontingente aus den Freizonen Hochsavoyens und der Landschaft Gex |  | 1950-03-31 | 1950-03-31 ([AS 1950 386](https://fedlex.data.admin.ch/eli/oc/1950/386_402_393)) |
+| [0.631.256.934.953.2](0.631.256.934.953.2%20Notenaustausch%20und%2012.%20Januar%201983%20mit%20Frankreich%20%C3%BCber%20die%20Kontingente%20von%20Industrie%E2%80%A6%20%281983%29.md) | Notenaustausch vom 7. Oktober, 8. Dezember 1982 und 12.  Januar 1983 zwischen der Schweiz und Frankreich über die Kontingente von Industrie- und Agrarprodukten aus den  Freizonen Hochsavoyens und des Pays de Gex (mit Anhang) |  | 1981-01-01 | 1981-01-01 ([AS 1983 742](https://fedlex.data.admin.ch/eli/oc/1983/742_742_742)) |
 | [0.631.256.934.99](0.631.256.934.99%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20grenznachbarlichen%E2%80%A6%20%28mit%20Schlussprotokoll%20und%20Notenaustausch%29.md) | Übereinkunft vom 31. Januar 1938 zwischen der Schweiz und Frankreich betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung der Grenzwaldungen (mit Schlussprotokoll und Notenaustausch) |  | 1938-06-01 | 1963-10-17 ([AS 1963 990](https://fedlex.data.admin.ch/eli/oc/1963/990_982_1018)) |
 | [0.631.256.934.991](0.631.256.934.991%20Zusatzprotokoll%20zur%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20grenznachbarlichen%20Verh%C3%A4ltnisse%E2%80%A6%20%281963%29.md) | Zusatzprotokoll vom 26. April 1963 zur Übereinkunft zwischen der Schweiz und Frankreich vom 31. Januar 1938 betreffend die grenznachbarlichen Verhältnisse und die Beaufsichtigung  der Grenzwaldungen |  | 1963-10-16 | 1963-10-16 ([AS 1963 879](https://fedlex.data.admin.ch/eli/oc/1963/879_871_907)) |
 | [0.631.256.945.41](0.631.256.945.41%20Abkommen%20mit%20Italien%20betreffend%20den%20Grenz-%20und%20Weideverkehr%20%281953%29.md) | Abkommen vom 2. Juli 1953 zwischen der Schweiz und Italien betreffend den Grenz- und Weideverkehr (mit Anhängen, Briefwechseln und Prot.) |  | 1956-02-17 | 1956-02-17 ([AS 1956 531](https://fedlex.data.admin.ch/eli/oc/1956/531_575_579)) |
