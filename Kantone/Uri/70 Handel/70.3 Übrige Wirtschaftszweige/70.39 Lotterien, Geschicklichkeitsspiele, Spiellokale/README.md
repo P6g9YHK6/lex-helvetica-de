@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [70.3911](70.3911%20Verordnung%20%C3%BCber%20Lotterien%2C%20gewerbsm%C3%A4ssige%20Wetten%20und%20Spiele.md) | Verordnung über Lotterien, gewerbsmässige Wetten und Spiele |  | 2001-01-01 | 2001-01-01 |
 | [70.3921](70.3921%20Verordnung%20%C3%BCber%20Geldspielautomaten%20und%20Spiellokale.md) | Verordnung über Geldspielautomaten und Spiellokale |  | 1995-06-01 | 1995-06-01 |
