@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [941.21](941.21%20Gerichtsordnung%20%28GO%29.md) | Gerichtsordnung | GO | 2003-07-01 | 2003-07-01 |
 | [941.22](941.22%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Gesch%C3%A4ftsgang%20des%20Verwaltungsgerichtes.md) | Reglement über die Organisation und den Geschäftsgang des Verwaltungsgerichtes |  | 1988-04-27 | 1988-04-27 |
 | [941.223](941.223%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20der%20Verwaltungsrekurskommission.md) | Reglement über den Geschäftsgang der Verwaltungsrekurskommission |  | 2001-03-01 | 2001-03-01 |
+| [941.224](941.224%20Reglement%20%C3%BCber%20den%20Gesch%C3%A4ftsgang%20des%20Versicherungsgerichtes.md) | Reglement über den Geschäftsgang des Versicherungsgerichtes |  | 2004-11-01 | 2004-11-01 |
