@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [215.111](215.111%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
+| [215.2](215.2%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Gesetz über die Pädagogische Hochschule |  | 2003-05-01 | 2003-05-01 |
+| [215.20](215.20%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gesetzes%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Kantonsratsbeschluss über die Änderung des Gesetzes über die Pädagogische Hochschule |  | 2003-05-01 | 2003-05-01 |
 | [215.21](215.21%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule |  | 1996-03-01 | 1996-03-01 |
 | [215.31](215.31%20Aufnahmereglement%20des%20Gymnasiums.md) | Aufnahmereglement des Gymnasiums |  | 1998-10-01 | 1998-10-01 |
 | [215.32](215.32%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
