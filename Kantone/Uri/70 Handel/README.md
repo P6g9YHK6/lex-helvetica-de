@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [70.1](70.1%20Allgemeine%20Massnahmen/) | Allgemeine Massnahmen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.11%20Berufs-%20und%20Weiterbildung/">70.11</a> Berufs- und Weiterbildung (4)<br>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.14%20Gewerbepolizei/">70.14</a> Gewerbepolizei (1)<br>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.16%20Wirtschaftsf%C3%B6rderung/">70.16</a> Wirtschaftsförderung (1)</details> |
+| [70.1](70.1%20Allgemeine%20Massnahmen/) | Allgemeine Massnahmen | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.11%20Berufs-%20und%20Weiterbildung/">70.11</a> Berufs- und Weiterbildung (4)<br>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.14%20Gewerbepolizei/">70.14</a> Gewerbepolizei (1)<br>📂 <a href="70.1%20Allgemeine%20Massnahmen/70.16%20Wirtschaftsf%C3%B6rderung/">70.16</a> Wirtschaftsförderung (2)</details> |
 | [70.2](70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/) | Gastgewerbe, Ski- und Bergführerwesen, Tourismus | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/70.23%20Ski-%20und%20Bergf%C3%BChrerwesen/">70.23</a> Ski- und Bergführerwesen (5)<br>📂 <a href="70.2%20Gastgewerbe%2C%20Ski-%20und%20Bergf%C3%BChrerwesen%2C%20Tourismus/70.24%20Tourismus/">70.24</a> Tourismus (1)</details> |
 | [70.3](70.3%20%C3%9Cbrige%20Wirtschaftszweige/) | Übrige Wirtschaftszweige | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="70.3%20%C3%9Cbrige%20Wirtschaftszweige/70.39%20Lotterien%2C%20Geschicklichkeitsspiele%2C%20Spiellokale/">70.39</a> Lotterien, Geschicklichkeitsspiele, Spiellokale (1)</details> |
