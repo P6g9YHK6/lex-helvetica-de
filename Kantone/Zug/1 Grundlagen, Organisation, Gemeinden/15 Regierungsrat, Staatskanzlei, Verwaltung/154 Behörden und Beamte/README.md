@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [154.11](154.11%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Gemeinwesen%2C%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten | Verantwortlichkeitsgesetz | 1999-10-30 | 1999-10-30 |
 | [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
+| [154.219](154.219%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20und%20Zuteilung%20von%20Parkpl%C3%A4tzen%E2%80%A6%20%28Parkplatzverordnung%2C%20PPV%29.md) | Reglement über die Bewirtschaftung und Zuteilung von Parkplätzen in der kantonalen Verwaltung | Parkplatzverordnung, PPV | 2005-01-01 | 2005-01-01 |
 | [154.221](154.221%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20der%20Zuger%20Polizei.md) | Reglement über die Nebenbezüge der Zuger Polizei |  | 2004-07-01 | 2004-07-01 |
 | [154.222](154.222%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Strassenunterhaltspersonals.md) | Reglement über die Nebenbezüge des Strassenunterhaltspersonals |  | 1997-07-01 | 1997-07-01 |
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Personals%20des%20Kantonsforstamtes%20und%20des%20Amtes%20f%C3%BCr%20Fischerei%E2%80%A6.md) | Reglement über die Nebenbezüge des Personals des Kantonsforstamtes und des Amtes für Fischerei und Jagd |  | 1999-01-01 | 1999-01-01 |
@@ -21,7 +22,8 @@
 | [154.228](154.228%20Nebenzulagen%20f%C3%BCr%20das%20Aufsichts-Personal%20der%20Strafanstalt%20Zug.md) | Nebenzulagen für das Aufsichts-Personal der Strafanstalt Zug |  | 2003-05-01 | 2003-05-01 |
 | [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.230](154.230%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20hauptamtlichen%20Personals%20des%20Zivilschutzes.md) | Reglement über die Nebenbezüge des hauptamtlichen Personals des Zivilschutzes |  | 2003-01-01 | 2003-01-01 |
-| [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 1995-01-01 |
+| [154.231](154.231%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlich%20Beauftragten%20im%20Veterin%C3%A4rdienst.md) | Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst |  | 2005-01-01 | 2005-01-01 |
+| [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 2005-01-01 |
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Kommunikationsmitteln%E2%80%A6%20%28E-Mail%20und%20Abruf%20von%20Webseiten%29.md) | Verordnung über die Benutzung von elektronischen Kommunikationsmitteln im Arbeitsverhältnis (E-Mail und Abruf von Webseiten) |  | 2003-05-24 | 2003-05-24 |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
 | [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2003-06-28 |
