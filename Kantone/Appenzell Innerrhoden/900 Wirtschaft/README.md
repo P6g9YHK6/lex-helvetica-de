@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | [941](941%20Sprengstoffe%20und%20Eichwesen/) | Sprengstoffe und Eichwesen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="941%20Sprengstoffe%20und%20Eichwesen/941.210%20Verordnung%20%C3%BCber%20Mass%20und%20Gewicht%20f%C3%BCr%20den%20Kanton%20Appenzell%20I.%20Rh.md">941.210</a> Verordnung über Mass und Gewicht für den Kanton Appenzell I. Rh.<br>📄 <a href="941%20Sprengstoffe%20und%20Eichwesen/941.211%20Standeskommissionsbeschluss%20betreffend%20Spesenberechnung%20der%20kantonalen%20Eichst%C3%A4tte.md">941.211</a> Standeskommissionsbeschluss betreffend Spesenberechnung der kantonalen Eichstätte<br>📄 <a href="941%20Sprengstoffe%20und%20Eichwesen/941.410%20Verordnung%20betreffend%20explosionsgef%C3%A4hrliche%20Stoffe%20%28EV%20SprstG%29.md">941.410</a> Verordnung betreffend explosionsgefährliche Stoffe</details> |
 | [942](942%20Konsumentenschutz/) | Konsumentenschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="942%20Konsumentenschutz/942.010%20Verordnung%20betreffend%20die%20Preiskontrolle%20und%20die%20Bekanntgabe%20von%20Preisen.md">942.010</a> Verordnung betreffend die Preiskontrolle und die Bekanntgabe von Preisen</details> |
 | [943](943%20Handelshemmnisse/) | Handelshemmnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="943%20Handelshemmnisse/943.010%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md">943.010</a> Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse</details> |
+| [944](944%20Konsumkredit/) | Konsumkredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumkredit/944.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md">944.010</a> Verordnung zum Bundesgesetz über den Konsumkredit</details> |
