@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [0.232.111.194.18](0.232.111.194.18%20Vertrag%20mit%20der%20Ungarischen%20Volksrepublik%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%20und%20Anlagen%29.md) | Vertrag vom 14. Dezember 1979 zwischen der Schweizerischen Eidgenossenschaft und der Ungarischen Volksrepublik über den Schutz von Herkunftsangaben, Ursprungsbezeichnungen und anderen geographischen Bezeichnungen (mit  Prot. und Anlagen) |  | 1981-08-14 | 1981-08-14 ([AS 1981 1027](https://fedlex.data.admin.ch/eli/oc/1981/1027_1027_1027)) |
 | [0.232.111.196.54](0.232.111.196.54%20Vertrag%20mit%20der%20Portugiesischen%20Republik%20%C3%BCber%20den%20Schutz%20von%20Herkunftsangaben%E2%80%A6%20%28mit%20Prot.%20und%20Anlagen%29.md) | Vertrag vom 16. September 1977 zwischen der Schweizerischen Eidgenossenschaft und der Portugiesischen Republik über den Schutz von Herkunftsangaben, Ursprungsbezeichnungen und ähnlichen Bezeichnungen (mit Prot. und Anlagen) |  | 1980-05-14 | 1980-05-14 ([AS 1980 477](https://fedlex.data.admin.ch/eli/oc/1980/477_477_477)) |
 | [0.232.111.197.41](0.232.111.197.41%20Vertrag%20mit%20der%20Tschechoslowakischen%20Sozialistischen%20Republik%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%20und%20Anlagen%29.md) | Vertrag vom 16. November 1973 zwischen der Schweizerischen Eidgenossenschaft und der Tschechoslowakischen Sozialistischen Republik über den Schutz von Herkunftsangaben, Ursprungsbezeichnungen und anderen geographischen Bezeichnungen (mit Prot. und Anlagen) |  | 1976-01-14 | 1976-01-14 ([AS 1975 1657](https://fedlex.data.admin.ch/eli/oc/1975/1657_1657_1657)) |
+| [0.232.112.7](0.232.112.7%20Abkommen%20von%20Nizza%20%C3%BCber%20die%20internationale%20Klassifikation%20von%20Waren%20und%20Dienstleistungen%E2%80%A6%20%281957%29.md) | Abkommen von Nizza vom 15. Juni 1957 über die internationale Klassifikation von Waren und Dienstleistungen für Fabrik- oder Handelsmarken |  | 1962-08-20 | 1983-01-01 ([AS 1962 984](https://fedlex.data.admin.ch/eli/oc/1962/984_1018_1019)) |
 | [0.232.112.934.3](0.232.112.934.3%20Briefwechsel-31.%20Januar%201974%20%C3%BCber%20die%20Anwendung%20der%20schweizerisch-britischen%20Erkl%C3%A4rung%E2%80%A6%20%281971%29.md) | Briefwechsel vom 30. August 1971/31. Januar 1974 über die Anwendung der schweizerisch-britischen Erklärung vom 6. November 1880 betreffend den gegenseitigen Schutz von Fabrik- und Handelsmarken, zwischen der Schweiz und den Fidschi |  | 1970-10-10 | 1970-10-10 ([AS 1974 599](https://fedlex.data.admin.ch/eli/oc/1974/599_600_600)) |
 | [0.232.112.936.7](0.232.112.936.7%20Erkl%C3%A4rung%20mit%20Grossbritannien%20betreffend%20den%20gegenseitigen%20Schutz%20der%20Fabrik-%20und%20Handelsmarken%20%281880%29.md) | Erklärung vom 6. November 1880 zwischen der Schweiz und Grossbritannien betreffend den gegenseitigen Schutz der Fabrik- und Handelsmarken |  | 1880-11-06 | 1880-11-06 ([AS 5 238](https://fedlex.data.admin.ch/eli/oc/5/238_220_238)) |
