@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [500](500%20Konkordat%20betreffend%20den%20Besuch%20der%20Kantonsschulen%20und%20Seminarien%20des%20Kantons%20Luzern%20durch%20Sch%C3%BCler%E2%80%A6.md) | Konkordat betreffend den Besuch der Kantonsschulen und Seminarien des Kantons Luzern durch Schüler aus den Kantonen Obwalden und Nidwalden |  | 1986-08-12 | 1986-08-12 |
 | [501](501%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBG%29.md) | Gesetz über die Gymnasialbildung | GymBG | 2001-08-01 | 2001-08-01 |
+| [503](503%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20kantonaler%20Schulanlagen%20durch%20Dritte.md) | Verordnung über die Benützung kantonaler Schulanlagen durch Dritte |  | 2004-01-01 | 2004-01-01 |
 | [509](509%20Reglement%20f%C3%BCr%20das%20Lehrdiplom%20f%C3%BCr%20Sprachunterricht.md) | Reglement für das Lehrdiplom für Sprachunterricht |  | 1989-04-15 | 1989-04-15 |
 | [512](512%20Reglement%20%C3%BCber%20Aufnahme%2C%20Promotion%20und%20Diplompr%C3%BCfung%20an%20den%20Diplommittelschulen%20des%20Kantons%20Luzern.md) | Reglement über Aufnahme, Promotion und Diplomprüfung an den Diplommittelschulen des Kantons Luzern |  | 1997-08-01 | 1997-08-01 |
 | [506a](506a%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20am%20Gymnasium%20der%20RIS%20Swiss%20Section%2C%20Deutschsprachige%20Schule%E2%80%A6.md) | Reglement über die Maturitätsprüfungen am Gymnasium der RIS Swiss Section, Deutschsprachige Schule Bangkok |  | 2000-03-01 | 2003-07-01 |
