@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [790.11](790.11%20Regierungsratsverordnung%20%C3%BCber%20den%20Pflanzen-%20und%20Tierschutz%20%28Artenschutzverordnung%29.md) | Regierungsratsverordnung über den Pflanzen- und Tierschutz | Artenschutzverordnung | 1994-03-01 | 1994-03-01 |
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
 | [790.402](790.402%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Eimatt%2C%20R%C3%BCmlingen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Eimatt, Rümlingen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-26 | 1977-09-26 |
 | [790.406](790.406%20Regierungsratsverordnung%20%C3%BCber%20den%20Naturschutzweiher%20Brunnmatt%20in%20Bubendorf.md) | Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf |  | 1979-09-18 | 1979-09-18 |
