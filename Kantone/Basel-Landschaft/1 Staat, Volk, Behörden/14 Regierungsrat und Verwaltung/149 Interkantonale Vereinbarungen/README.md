@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [149.21](149.21%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md) | Vereinbarung über die Konferenz der Kantonsregierungen |  | 1993-10-08 | 1993-10-08 |
 | [149.41](149.41%20Vereinbarung%20%C3%BCber%20die%20Nordwestschweizer%20Regierungskonferenz.md) | Vereinbarung über die Nordwestschweizer Regierungskonferenz |  | 2004-07-01 | 2004-07-01 |
+| [149.5](149.5%20Vereinbarung%20%C3%BCber%20die%20Organisation%20und%20die%20F%C3%BChrung%20der%20Regionalplanung%20beider%20Basel.md) | Vereinbarung über die Organisation und die Führung der Regionalplanung beider Basel |  | 2004-07-01 | 2004-07-01 |
 | [149.71](149.71%20Reglement%20der%20Umweltschutzkommission%20Nordwestschweiz.md) | Reglement der Umweltschutzkommission Nordwestschweiz |  | 1991-06-14 | 1991-06-14 |
 | [149.81](149.81%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20betreffend%20MESSE%20BASEL.md) | Vereinbarung zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend MESSE BASEL |  | 1998-07-01 | 2000-12-19 |
