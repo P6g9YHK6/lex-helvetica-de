@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -15,5 +15,5 @@
 | [0.5](0.5%20Krieg%20und%20Neutralit%C3%A4t/) | Krieg und Neutralität | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.5%20Krieg%20und%20Neutralit%C3%A4t/0.51%20Milit%C3%A4rische%20Verteidigung/">0.51</a> Militärische Verteidigung (3)</details> |
 | [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (3)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (1)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (18)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (3)</details> |
-| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (8)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
+| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (9)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (3)</details> |
 | [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (4)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (1)</details> |
