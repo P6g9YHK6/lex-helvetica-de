@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [734.421](734.421%20Staatliche%20Beteiligung%20an%20der%20Automobilverbindung%20Olten-Lostorf-St%C3%BCsslingen.md) | Staatliche Beteiligung an der Automobilverbindung Olten-Lostorf-Stüsslingen |  | 1923-03-08 | 1923-03-08 |
 | [734.431](734.431%20Staatliche%20Beteiligung%20an%20der%20Stadtomnibus%20Olten%20AG.md) | Staatliche Beteiligung an der Stadtomnibus Olten AG |  | 1973-03-08 | 1973-03-08 |
 | [734.441](734.441%20Staatliche%20Beteiligung%20am%20Busbetrieb%20Grenchen%20und%20Umgebung.md) | Staatliche Beteiligung am Busbetrieb Grenchen und Umgebung |  | 1975-01-21 | 1975-01-21 |
+| [734.451](734.451%20Staatliche%20Beteiligung%20am%20Busbetrieb%20Aarau%20%28BBA%29.md) | Staatliche Beteiligung am Busbetrieb Aarau (BBA) |  | 1975-06-25 | 1975-06-25 |
