@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [842.1.12](842.1.12%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20die%20Krankenversicherung.md) | Vereinbarung zur Durchführung des Gesetzes über die Krankenversicherung |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Nachtrag%20I%20zur%20Vereinbarung%20%C3%BCber%20die%20Krankenversicherung%20%28Anschluss%20von%20Amtes%20wegen%29.md) | Nachtrag I zur Vereinbarung über die Krankenversicherung (Anschluss von Amtes wegen) |  | 1985-11-01 | 1985-11-01 |
+| [842.1.4](842.1.4%20Gesetz%20%C3%BCber%20die%20Aufl%C3%B6sung%20der%20Sch%C3%BClerkrankenkasse%20des%20Kantons%20Freiburg.md) | Gesetz über die Auflösung der Schülerkrankenkasse des Kantons Freiburg |  | 1994-01-01 | 1994-01-01 ([FR BL/AGS 1993 f 429 / d 432](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9943/pdf_file)) |
