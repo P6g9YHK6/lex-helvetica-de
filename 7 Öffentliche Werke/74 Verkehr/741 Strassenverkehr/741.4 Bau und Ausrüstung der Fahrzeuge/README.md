@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [741.41](741.41%20Verordnung%20%C3%BCber%20die%20technischen%20Anforderungen%20an%20Strassenfahrzeuge%20%28VTS%29.md) | Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS) | VTS | 1995-10-01 | 1999-10-01 ([AS 1999 2494](https://fedlex.data.admin.ch/eli/oc/1999/384)) |
+| [741.41](741.41%20Verordnung%20%C3%BCber%20die%20technischen%20Anforderungen%20an%20Strassenfahrzeuge%20%28VTS%29.md) | Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (VTS) | VTS | 1995-10-01 | 2000-04-01 ([AS 2000 1034](https://fedlex.data.admin.ch/eli/oc/2000/161)) |
 | [741.435.4](741.435.4%20Verordnung%20%C3%BCber%20die%20Abgasemissionen%20von%20Motorfahrr%C3%A4dern%20%28FAV%204%29.md) | Verordnung vom 22. Oktober 1986 über die Abgasemissionen von Motorfahrrädern (FAV 4) | FAV 4 | 1986-11-15 | 1998-01-01 ([AS 1998 1796](https://fedlex.data.admin.ch/eli/oc/1998/1796_1796_1796)) |
