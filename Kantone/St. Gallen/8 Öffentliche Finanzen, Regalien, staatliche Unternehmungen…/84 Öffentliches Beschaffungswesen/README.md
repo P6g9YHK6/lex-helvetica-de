@@ -1,0 +1,11 @@
+# 📂 SG 84: Öffentliches Beschaffungswesen
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [841](841%20%C3%96ffentliches%20Beschaffungswesen/) | Öffentliches Beschaffungswesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="841%20%C3%96ffentliches%20Beschaffungswesen/841.3%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md">841.3</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen<br>📄 <a href="841%20%C3%96ffentliches%20Beschaffungswesen/841.31%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md">841.31</a> Interkantonale Vereinbarung über das öffentliche Beschaffungswesen</details> |
