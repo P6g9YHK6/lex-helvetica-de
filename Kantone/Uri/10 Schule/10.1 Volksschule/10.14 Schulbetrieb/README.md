@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [10.1431](10.1431%20VERORDNUNG%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Verpflegungs-%20und%20Unterkunftsdienst.md) | VERORDNUNG über die Beitragsleistung des Kantons Uri an den Verpflegungs- und Unterkunftsdienst |  | 1984-08-01 | 1984-08-01 |
 | [10.1435](10.1435%20VERORDNUNG%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20den%20Sch%C3%BClertransportdienst.md) | VERORDNUNG über die Beitragsleistung des Kantons Uri an den Schülertransportdienst |  | 1984-01-01 | 1984-01-01 |
 | [10.1441](10.1441%20VERORDNUNG%20%C3%BCber%20die%20Beitragsleistung%20des%20Kantons%20Uri%20an%20die%20obligatorischen%20Schulversicherungen.md) | VERORDNUNG über die Beitragsleistung des Kantons Uri an die obligatorischen Schulversicherungen |  | 1972-01-01 | 1972-01-01 |
+| [10.1465](10.1465%20VERORDNUNG%20%C3%BCber%20die%20Kostenpflicht%20f%C3%BCr%20Hilfs-%20und%20Werkschulen.md) | VERORDNUNG über die Kostenpflicht für Hilfs- und Werkschulen |  | 1992-01-01 | 1992-01-01 |
