@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [910](910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/) | Förderung der Landwirtschaft im Allgemeinen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/910.17%20Verordnung%20%C3%BCber%20Fl%C3%A4chen-%20und%20Verarbeitungsbeitr%C3%A4ge%20im%20Ackerbau%20%28Ackerbaubeitragsverordnung%2C%20ABBV%29.md">910.17</a> Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)</details> |
-| [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.1%20Pflanzenbau/">916.1</a> Pflanzenbau (2)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.4%20Bek%C3%A4mpfung%20von%20Tierseuchen/">916.4</a> Bekämpfung von Tierseuchen (1)</details> |
+| [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.1%20Pflanzenbau/">916.1</a> Pflanzenbau (2)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.3%20Tierwirtschaftliche%20Produktion/">916.3</a> Tierwirtschaftliche Produktion (1)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.4%20Bek%C3%A4mpfung%20von%20Tierseuchen/">916.4</a> Bekämpfung von Tierseuchen (1)</details> |
 | [919](919%20Vollzug%20des%20Landwirtschaftsgesetzes/) | Vollzug des Landwirtschaftsgesetzes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="919%20Vollzug%20des%20Landwirtschaftsgesetzes/919.118%20Verordnung%20%C3%BCber%20die%20Beurteilung%20der%20Nachhaltigkeit%20in%20der%20Landwirtschaft.md">919.118</a> Verordnung vom 7. Dezember 1998 über die Beurteilung der Nachhaltigkeit in der Landwirtschaft</details> |
