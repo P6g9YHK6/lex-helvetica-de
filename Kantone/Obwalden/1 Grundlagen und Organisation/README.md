@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -11,3 +11,4 @@
 | [111](111%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="111%20B%C3%BCrgerrecht/111.1%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C2%ABalten%20Landleute%C2%BB%20von%20Nidwalden.md">111.1</a> Kantonsratsbeschluss über die «alten Landleute» von Nidwalden</details> |
 | [133](133%20Regierungsrat%20und%20Staatsverwaltung/) | Regierungsrat und Staatsverwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="133%20Regierungsrat%20und%20Staatsverwaltung/133.3%20Landratsbeschluss%20%C3%BCber%20den%20Eid%20des%20Landammanns%2C%20des%20Landstatthalters%20und%20der%20Mitglieder%E2%80%A6.md">133.3</a> Landratsbeschluss über den Eid des Landammanns, des Landstatthalters und der Mitglieder des Regierungsrates</details> |
 | [151](151%20Einwohner-%20und%20Bezirksgemeinden/) | Einwohner- und Bezirksgemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="151%20Einwohner-%20und%20Bezirksgemeinden/151.1%20Kantonsratsbeschluss%20%C3%BCber%20den%20Eid%20der%20Gemeindeweibel.md">151.1</a> Kantonsratsbeschluss über den Eid der Gemeindeweibel</details> |
+| [160](160%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="160%20Staat%20und%20Kirche/160.4%20Vereinbarung%20betreffend%20den%20Einzug%20der%20Kultussteuer%20der%20evangelisch-reformierten%20Kirchgemeinde.md">160.4</a> Vereinbarung betreffend den Einzug der Kultussteuer der evangelisch-reformierten Kirchgemeinde</details> |
