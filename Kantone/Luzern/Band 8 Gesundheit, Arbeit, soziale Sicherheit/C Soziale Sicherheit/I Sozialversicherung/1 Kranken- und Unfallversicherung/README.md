@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [865](865%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28EGKVG%29.md) | Einführungsgesetz zum Bundesgesetz über die Krankenversicherung | EGKVG | 1998-08-01 | 1998-08-01 |
 | [872](872%20Kantonaler%20Rahmentarif%20der%20%C3%A4rztlichen%20Leistungen%20in%20der%20Krankenpflegeversicherung.md) | Kantonaler Rahmentarif der ärztlichen Leistungen in der Krankenpflegeversicherung |  | 1990-12-01 | 1990-12-01 |
 | [873](873%20Kantonaler%20Rahmentarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%20Unfallversicherungsanstalt.md) | Kantonaler Rahmentarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1975-07-01 | 1975-07-01 |
+| [866a](866a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verbilligung%20von%20Pr%C3%A4mien%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%29.md) | Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung | Prämienverbilligungsverordnung | 2002-06-01 | 2002-06-01 |
