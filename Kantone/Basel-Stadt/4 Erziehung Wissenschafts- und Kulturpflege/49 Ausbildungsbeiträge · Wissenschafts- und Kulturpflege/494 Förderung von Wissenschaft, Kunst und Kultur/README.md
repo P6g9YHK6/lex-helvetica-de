@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [494.100](494.100%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Kulturvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die partnerschaftliche Finanzierung von im Kanton Basel-Stadt domizilierten Kulturinstitutionen mit regionalem Angebot | Kulturvertrag | 1997-01-01 | 1997-01-01 |
 | [494.400](494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%28Amerbach-Preis%29.md) | Ordnung für den Preis der Universität Basel | Amerbach-Preis | 1961-04-01 | 1961-04-01 |
 | [494.800](494.800%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kunstkredits.md) | Verordnung über die Verwendung des Kunstkredits |  | 1991-10-01 | 1991-10-01 |
 | [494.830](494.830%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20f%C3%BCr%20Film%2C%20Video%20und%20Photographie.md) | Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie |  | 1992-01-01 | 1992-01-01 |
