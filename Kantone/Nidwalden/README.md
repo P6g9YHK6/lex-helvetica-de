@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
+![Erlasse: 161](https://img.shields.io/badge/Erlasse-161-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Grundlagen/">11</a> Grundlagen (4)<br>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (2)<br>📂 <a href="1%20Staat/13%20Politische%20Rechte/">13</a> Politische Rechte (1)<br>📂 <a href="1%20Staat/14%20Ver%C3%B6ffentlichung%20der%20Erlasse/">14</a> Veröffentlichung der Erlasse (1)<br>📂 <a href="1%20Staat/15%20Organisation%20der%20kantonalen%20Gewalten/">15</a> Organisation der kantonalen Gewalten (1)<br>📂 <a href="1%20Staat/16%20Beh%C3%B6rden%20und%20Personal/">16</a> Behörden und Personal (2)<br>📂 <a href="1%20Staat/17%20Gemeinden/">17</a> Gemeinden (2)<br>📂 <a href="1%20Staat/18%20Korporationen/">18</a> Korporationen (1)<br>📂 <a href="1%20Staat/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
 | [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (4)<br>📂 <a href="2%20Zivilrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (2)<br>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)<br>📂 <a href="2%20Zivilrecht/24%20Unlauterer%20Wettbewerb%20und%20Kartelle/">24</a> Unlauterer Wettbewerb und Kartelle (1)<br>📂 <a href="2%20Zivilrecht/25%20Strafrecht/">25</a> Strafrecht (1)<br>📂 <a href="2%20Zivilrecht/26%20Rechtspflege/">26</a> Rechtspflege (9)<br>📂 <a href="2%20Zivilrecht/27%20Vollstreckung%20und%20Vollzug/">27</a> Vollstreckung und Vollzug (6)</details> |
-| [3](3%20Bildung/) | Bildung - Kultur | <details><summary>25 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (18)<br>📂 <a href="3%20Bildung/32%20Kultur/">32</a> Kultur (4)<br>📂 <a href="3%20Bildung/33%20Natur-%20und%20Landschaftsschutz/">33</a> Natur- und Landschaftsschutz (3)</details> |
+| [3](3%20Bildung/) | Bildung - Kultur | <details><summary>26 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (19)<br>📂 <a href="3%20Bildung/32%20Kultur/">32</a> Kultur (4)<br>📂 <a href="3%20Bildung/33%20Natur-%20und%20Landschaftsschutz/">33</a> Natur- und Landschaftsschutz (3)</details> |
 | [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
 | [5](5%20Finanzen/) | Finanzen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (4)</details> |
 | [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/61%20Planung%20und%20Bau/">61</a> Planung und Bau (2)<br>📂 <a href="6%20Bau/62%20Strassen/">62</a> Strassen (1)<br>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (6)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (9)</details> |
