@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [5](5%20Sicherheit/) | Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Sicherheit/53%20Kriegswirtschaft/">53</a> Kriegswirtschaft (1)</details> |
 | [6](6%20Finanzen%20und%20Steuern/) | Finanzen und Steuern | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen%20und%20Steuern/62%20Kantonalbank/">62</a> Kantonalbank (1)<br>📂 <a href="6%20Finanzen%20und%20Steuern/67%20Steuerabkommen/">67</a> Steuerabkommen (1)<br>📂 <a href="6%20Finanzen%20und%20Steuern/69%20Salz/">69</a> Salz (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/) | Öffentliche Werke, Energie, Verkehr | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/71%20Enteignung/">71</a> Enteignung (2)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (3)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/74%20Verkehr/">74</a> Verkehr (5)</details> |
-| [8](8%20Gesundheit%2C%20Soziale%20Sicherheit/) | Gesundheit, Soziale Sicherheit | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/81%20Krankenanstalten%2C%20Rettungswesen%2C%20Umweltschutz/">81</a> Krankenanstalten, Rettungswesen, Umweltschutz (5)<br>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/82%20Arbeit/">82</a> Arbeit (3)<br>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)</details> |
+| [8](8%20Gesundheit%2C%20Soziale%20Sicherheit/) | Gesundheit, Soziale Sicherheit | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/81%20Krankenanstalten%2C%20Rettungswesen%2C%20Umweltschutz/">81</a> Krankenanstalten, Rettungswesen, Umweltschutz (6)<br>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/82%20Arbeit/">82</a> Arbeit (3)<br>📂 <a href="8%20Gesundheit%2C%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)</details> |
 | [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (3)<br>📂 <a href="9%20Wirtschaft/92%20Forstwesen/">92</a> Forstwesen (2)<br>📂 <a href="9%20Wirtschaft/93%20Gewerbe/">93</a> Gewerbe (2)</details> |
