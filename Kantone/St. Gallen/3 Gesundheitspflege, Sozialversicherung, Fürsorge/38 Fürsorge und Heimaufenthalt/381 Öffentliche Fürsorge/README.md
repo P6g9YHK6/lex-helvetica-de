@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [381.927](381.927%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Eschenbach.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Eschenbach |  | 1994-01-13 | 1994-01-13 |
 | [381.928](381.928%20Grossratsbeschluss%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20Umbau%20und%20Erneuerung%20des%20B%C3%BCrgerspitals%20St.Gallen.md) | Grossratsbeschluss über Staatsbeiträge an Umbau und Erneuerung des Bürgerspitals St.Gallen |  | 1996-01-11 | 1996-01-11 |
 | [381.929](381.929%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Rorschacherberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Rorschacherberg |  | 1997-04-03 | 1997-04-03 |
+| [381.930](381.930%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20in%20Sennwald.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims in Sennwald |  | 1998-04-02 | 1998-04-02 |
