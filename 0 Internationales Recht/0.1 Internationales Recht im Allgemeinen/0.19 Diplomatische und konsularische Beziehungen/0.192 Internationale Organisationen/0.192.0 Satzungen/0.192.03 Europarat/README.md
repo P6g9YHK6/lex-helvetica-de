@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.192.030.12](0.192.030.12%20Statutarische%20Resolution%20%2851%29%2030%20des%20Ministerkomitees%20des%20Europarates%20%281951%29.md) | Statutarische Resolution (51) 30 des Ministerkomitees des Europarates vom 3. Mai 1951 |  | 1951-05-03 | 1951-05-03 ([AS 1995 5251](https://fedlex.data.admin.ch/eli/oc/1995/5251_5251_5251)) |
+| [0.192.030.15](0.192.030.15%20Statutarische%20Resolution%20%2893%29%2027%20des%20Ministerkomitees%20des%20Europarates%20%C3%BCber%20die%20f%C3%BCr%20Beschl%C3%BCsse%E2%80%A6%20%281993%29.md) | Statutarische Resolution (93) 27 des Ministerkomitees des Europarates vom 14. Mai 1993 über die für Beschlüsse des Ministerkomitees erforderlichen Mehrheiten |  | 1993-05-14 | 1993-05-14 ([AS 1994 3148](https://fedlex.data.admin.ch/eli/oc/1994/3148_3148_3148)) |
