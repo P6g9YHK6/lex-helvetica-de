@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>36 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/211%20Zivilgesetzbuch/">211</a> Zivilgesetzbuch (1)<br>📂 <a href="21%20Zivilrecht/212%20Einzelne%20Rechtsgebiete/">212</a> Einzelne Rechtsgebiete (34)<br>📂 <a href="21%20Zivilrecht/219%20Internationales%20Privatrecht/">219</a> Internationales Privatrecht (1)</details> |
+| [21](21%20Zivilrecht/) | Zivilrecht | <details><summary>37 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Zivilrecht/211%20Zivilgesetzbuch/">211</a> Zivilgesetzbuch (1)<br>📂 <a href="21%20Zivilrecht/212%20Einzelne%20Rechtsgebiete/">212</a> Einzelne Rechtsgebiete (35)<br>📂 <a href="21%20Zivilrecht/219%20Internationales%20Privatrecht/">219</a> Internationales Privatrecht (1)</details> |
 | [22](22%20Zivilprozessrecht/) | Zivilprozessrecht | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Zivilprozessrecht/225%20Interkantonale%20Vereinbarungen/">225</a> Interkantonale Vereinbarungen (15)<br>📂 <a href="22%20Zivilprozessrecht/227%20Internationale%20Abkommen/">227</a> Internationale Abkommen (1)</details> |
 | [23](23%20Vollstreckung/) | Vollstreckung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/232%20Verfahren/">232</a> Verfahren (4)<br>📂 <a href="23%20Vollstreckung/233%20Staatsvertr%C3%A4ge/">233</a> Staatsverträge (3)</details> |

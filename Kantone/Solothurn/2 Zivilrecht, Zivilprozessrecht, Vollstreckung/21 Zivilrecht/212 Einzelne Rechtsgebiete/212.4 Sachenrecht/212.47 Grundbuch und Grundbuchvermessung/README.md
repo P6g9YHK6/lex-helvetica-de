@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [212.471.1](212.471.1%20Verordnung%20%C3%BCber%20die%20Anlage%20des%20eidgen%C3%B6ssischen%20Grundbuches.md) | Verordnung über die Anlage des eidgenössischen Grundbuches |  | 1996-01-01 | 1996-01-01 |
 | [212.471.4](212.471.4%20Tragung%20der%20bei%20der%20Anlage%20des%20eidgen%C3%B6ssischen%20Grundbuches%20entstehenden%20Kosten.md) | Tragung der bei der Anlage des eidgenössischen Grundbuches entstehenden Kosten |  | 1972-01-07 | 1972-01-07 |
 | [212.473.3](212.473.3%20Eintragung%20von%20Dienstbarkeiten%20und%20Grundlasten%20im%20Grundbuch%20Stichw%C3%B6rterverzeichnis%20mit%20Anleitung.md) | Eintragung von Dienstbarkeiten und Grundlasten im Grundbuch Stichwörterverzeichnis mit Anleitung |  | 1942-06-01 | 1942-06-01 |
 | [212.473.621](212.473.621%20Instruktion%20%C3%BCber%20die%20grundbuchliche%20Behandlung%20der%20G%C3%BCterzusammenlegung.md) | Instruktion über die grundbuchliche Behandlung der Güterzusammenlegung |  | 1960-12-27 | 1960-12-27 |
