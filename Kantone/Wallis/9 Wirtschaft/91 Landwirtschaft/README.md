@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [913.106](913.106%20Grund-Reglement%20betreffend%20die%20Berechnung%20der%20abgestuften%20Subventionierung.md) | Grund-Reglement betreffend die Berechnung der abgestuften Subventionierung |  | 1993-01-01 | 1993-01-01 |
 | [915.100](915.100%20Reglement%20betreffend%20die%20F%C3%A4higkeitspr%C3%BCfung%20im%20Beruf%20als%20Landwirt%20f%C3%BCr%20die%20Sch%C3%BCler%2C%20welche%E2%80%A6.md) | Reglement betreffend die Fähigkeitsprüfung im Beruf als Landwirt für die Schüler, welche die kantonale Landwirtschaftliche Schule von Châteauneuf besucht haben |  | 1983-05-18 | 1983-05-18 |
+| [915.101](915.101%20Reglement%20%C3%BCber%20die%20Berufslehre%20und%20die%20Lehrabschlusspr%C3%BCfung%20f%C3%BCr%20Landwirte%E2%80%A6.md) | Reglement über die Berufslehre und die Lehrabschlussprüfung für Landwirte in der Landwirtschaftlichen Schule in Visp |  | 1994-12-07 | 1994-12-07 |
 | [915.102](915.102%20Reglement%20betreffend%20die%20Lehrlingspr%C3%BCfung%20im%20Rebbau.md) | Reglement betreffend die Lehrlingsprüfung im Rebbau |  | 1983-05-18 | 1983-05-18 |
 | [916.110](916.110%20Reglement%20betreffend%20die%20Organisation%20der%20kantonalen%20Getreidezentrale.md) | Reglement betreffend die Organisation der kantonalen Getreidezentrale |  | 1939-03-17 | 1939-03-17 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
