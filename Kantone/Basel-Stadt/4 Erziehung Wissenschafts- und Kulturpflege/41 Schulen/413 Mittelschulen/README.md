@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [413.100](413.100%20Verordnung%20betreffend%20die%20Beurteilung%20des%20Lernens%E2%80%A6%20%28Lernbeurteilungsverordnung%20OS%29.md) | Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium | Lernbeurteilungsverordnung OS | 2003-08-11 | 2003-08-11 |
 | [413.350](413.350%20Ordnung%20betreffend%20die%20Zusammenarbeit%20von%20Eltern%2C%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%2C%20Lehrpersonen%20sowie%E2%80%A6.md) | Ordnung betreffend die Zusammenarbeit von Eltern, Schülerinnen und Schülern, Lehrpersonen sowie Schulhausleitung und Schulleitung an der Weiterbildungsschule |  | 1997-08-11 | 1997-08-11 |
 | [413.410](413.410%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Berichte%20%C3%BCber%20das%20Lern%E2%80%A6%20%28Beurteilungsverordnung%20WBS%20II%29.md) | Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Weiterbildungsschule II/Brückenangebote | Beurteilungsverordnung WBS II | 2000-08-14 | 2000-08-14 |
 | [413.510](413.510%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20VS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Verkehrsschule | Promotionsverordnung VS | 2000-08-14 | 2000-08-14 |
