@@ -2,13 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [816.11](816.11%20Vollziehungsverordnung%20zum%20Lebensmittelgesetz.md) | Vollziehungsverordnung zum Lebensmittelgesetz |  | 2004-01-01 | 2004-01-01 |
 | [816.111](816.111%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelkontrolle.md) | Vereinbarung über den Vollzug der Lebensmittelkontrolle |  | 1998-01-01 | 1998-01-01 |
+| [816.2](816.2%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
+| [816.21](816.21%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20das%20Laboratorium%20der%20Urkantone.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat betreffend das Laboratorium der Urkantone |  | 2004-01-01 | 2004-01-01 |
 | [816.211](816.211%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.212](816.212%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [816.22](816.22%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zum%20Konkordat%20betreffend%20das%20Laboratorium%E2%80%A6%20%28Veterin%C3%A4rdienst%29.md) | Kantonsratsbeschluss über einen Nachtrag zum Konkordat betreffend das Laboratorium der Urkantone (Veterinärdienst) |  | 2003-11-27 | 2003-11-27 |
