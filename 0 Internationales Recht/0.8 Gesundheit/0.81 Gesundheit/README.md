@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.811](0.811%20Medizinalpersonen/) | Medizinalpersonen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.811%20Medizinalpersonen/0.811.1%20%C3%84rzte%2C%20Zahn%C3%A4rzte%2C%20Apotheker%2C%20Tier%C3%A4rzte/">0.811.1</a> Ärzte, Zahnärzte, Apotheker, Tierärzte (5)</details> |
-| [0.818](0.818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.1%20%C3%9Cbertragbare%20Krankheiten/">0.818.1</a> Übertragbare Krankheiten (1)</details> |
+| [0.818](0.818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.1%20%C3%9Cbertragbare%20Krankheiten/">0.818.1</a> Übertragbare Krankheiten (2)</details> |
