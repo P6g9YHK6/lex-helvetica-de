@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -12,4 +12,4 @@
 | [322](322%20Jugendstrafrechtspflege/) | Jugendstrafrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="322%20Jugendstrafrechtspflege/322.12%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege.md">322.12</a> Verordnung über die Jugendstrafrechtspflege</details> |
 | [326](326%20Schutzaufsicht/) | Schutzaufsicht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="326%20Schutzaufsicht/326.1%20%C3%9Cbernahme%20der%20Schutzaufsicht%20durch%20den%20Kanton.md">326.1</a> Übernahme der Schutzaufsicht durch den Kanton<br>📄 <a href="326%20Schutzaufsicht/326.2%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht.md">326.2</a> Verordnung über die Schutzaufsicht</details> |
 | [328](328%20Begnadigung/) | Begnadigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="328%20Begnadigung/328.13%20Verordnung%20%C3%BCber%20die%20Begnadigung.md">328.13</a> Verordnung über die Begnadigung</details> |
-| [329](329%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="329%20Interkantonale%20Vereinbarungen/329.11%20Gegenrechtserkl%C3%A4rung%20mit%20dem%20Kanton%20Z%C3%BCrich%20f%C3%BCr%20Delikte%20der%20Gehilfenschaft%20zu%20Steuerbetrug%E2%80%A6.md">329.11</a> Gegenrechtserklärung mit dem Kanton Zürich für Delikte der Gehilfenschaft zu Steuerbetrug oder der Begünstigung des Steuerbetruges</details> |
+| [329](329%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="329%20Interkantonale%20Vereinbarungen/329.11%20Gegenrechtserkl%C3%A4rung%20mit%20dem%20Kanton%20Z%C3%BCrich%20f%C3%BCr%20Delikte%20der%20Gehilfenschaft%20zu%20Steuerbetrug%E2%80%A6.md">329.11</a> Gegenrechtserklärung mit dem Kanton Zürich für Delikte der Gehilfenschaft zu Steuerbetrug oder der Begünstigung des Steuerbetruges<br>📄 <a href="329%20Interkantonale%20Vereinbarungen/329.22%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md">329.22</a> Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen</details> |
