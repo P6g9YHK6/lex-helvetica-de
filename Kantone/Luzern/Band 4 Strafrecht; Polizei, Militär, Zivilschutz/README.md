@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [A](A%20Strafrecht%2C%20Strafvollzug/) | Strafrecht, Strafvollzug | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="A%20Strafrecht%2C%20Strafvollzug/325%20Konkordat%20der%20Kantone%20der%20Nordwest-%20und%20Innerschweiz%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md">325</a> Konkordat der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen<br>📄 <a href="A%20Strafrecht%2C%20Strafvollzug/327%20Verordnung%20%C3%BCber%20den%20Justizvollzug%20%28JVV%29.md">327</a> Verordnung über den Justizvollzug</details> |
-| [C](C%20Milit%C3%A4r%20und%20Zivilschutz/) | Militär und Zivilschutz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Milit%C3%A4r%20und%20Zivilschutz/IV%20Wehrpflichtersatz/">IV</a> Wehrpflichtersatz (5)<br>📂 <a href="C%20Milit%C3%A4r%20und%20Zivilschutz/V%20Wehrmannsschutz/">V</a> Wehrmannsschutz (1)</details> |
+| [C](C%20Milit%C3%A4r%20und%20Zivilschutz/) | Militär und Zivilschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="C%20Milit%C3%A4r%20und%20Zivilschutz/IV%20Wehrpflichtersatz/">IV</a> Wehrpflichtersatz (6)<br>📂 <a href="C%20Milit%C3%A4r%20und%20Zivilschutz/V%20Wehrmannsschutz/">V</a> Wehrmannsschutz (1)</details> |
