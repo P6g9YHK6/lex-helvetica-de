@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.2.31](721.2.31%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20P%C3%A9rolles-Sees.md) | Reglement betreffend das Naturschutzgebiet des Pérolles-Sees |  | 1983-05-31 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [721.2.31](721.2.31%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20P%C3%A9rolles-Sees.md) | Reglement betreffend das Naturschutzgebiet des Pérolles-Sees |  | 1983-05-31 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [721.2.51](721.2.51%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement betreffend das Naturschutzgebiet des Vanil-Noir |  | 1983-01-11 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
 | [721.2.93](721.2.93%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Souche%20auf%20dem%20Gebiet%20der%20Gemeinde%20Arconciel.md) | Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel |  | 2003-01-01 | 2003-01-01 |
 | [721.2.94](721.2.94%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Biff%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinden%20Botterens%E2%80%A6.md) | Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney |  | 2003-01-01 | 2003-01-01 |
