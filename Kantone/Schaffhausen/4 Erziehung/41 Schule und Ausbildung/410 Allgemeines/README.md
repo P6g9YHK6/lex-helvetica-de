@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [410.2](410.2%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410.2%20Interkantonale%20Vereinbarungen/410.210%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md">410.210</a> Konkordat über die Schulkoordination</details> |
 | [410.3](410.3%20Organisatorische%20Bestimmungen/) | Organisatorische Bestimmungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410.3%20Organisatorische%20Bestimmungen/410.301%20Gesch%C3%A4ftsordnung%20des%20Erziehungsrates%20des%20Kantons%20Schaffhausen.md">410.301</a> Geschäftsordnung des Erziehungsrates des Kantons Schaffhausen</details> |
 | [410.5](410.5%20Schulbauten/) | Schulbauten | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="410.5%20Schulbauten/410.500%20Gesetz%20%C3%BCber%20die%20Subventionierung%20von%20Schulbauten%20sowie%20von%20Kinderg%C3%A4rten%2C%20Sch%C3%BClerhorten%E2%80%A6.md">410.500</a> Gesetz über die Subventionierung von Schulbauten sowie von Kindergärten, Schülerhorten und Kinderkrippen<br>📄 <a href="410.5%20Schulbauten/410.510%20Dekret%20betreffend%20die%20Richtlinien%20f%C3%BCr%20den%20Bau%20und%20die%20Subventionierung%20von%20Schulanlagen.md">410.510</a> Dekret betreffend die Richtlinien für den Bau und die Subventionierung von Schulanlagen<br>📄 <a href="410.5%20Schulbauten/410.511%20Verordnung%20%C3%BCber%20das%20Verfahren%20betreffend%20die%20Zusicherung%20und%20Berechnung%20der%20Subventionierung%E2%80%A6.md">410.511</a> Verordnung über das Verfahren betreffend die Zusicherung und Berechnung der Subventionierung von Schulbauten<br>📄 <a href="410.5%20Schulbauten/410.512%20Beschluss%20des%20Regierungsrates%20betreffend%20die%20Festlegung%20der%20Subventionss%C3%A4tze%20gem%C3%A4ss%20Art.%205%20lit.%20b%E2%80%A6.md">410.512</a> Beschluss des Regierungsrates betreffend die Festlegung der Subventionssätze gemäss Art. 5 lit. b des Gesetzes über die Subventionierung von Schulbauten</details> |
+| [410.6](410.6%20Schul%C3%A4rztlicher%20Dienst/) | Schulärztlicher Dienst | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="410.6%20Schul%C3%A4rztlicher%20Dienst/410.621%20Verordnung%20%C3%BCber%20den%20Betrieb%20und%20das%20Behandlungsangebot%20der%20Schulzahnklinik.md">410.621</a> Verordnung über den Betrieb und das Behandlungsangebot der Schulzahnklinik</details> |
