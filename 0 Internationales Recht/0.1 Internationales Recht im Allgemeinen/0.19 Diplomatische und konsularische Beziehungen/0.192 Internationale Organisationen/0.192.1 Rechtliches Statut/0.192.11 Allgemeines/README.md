@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [0.192.110.36](0.192.110.36%20Sechstes%20Zusatzprotokoll%20zum%20Allgemeinen%20Abkommen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%281996%29.md) | Sechstes Zusatzprotokoll vom 5. März 1996 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates |  | 1998-11-01 | 2003-07-28 ([AS 2003 2416](https://fedlex.data.admin.ch/eli/oc/2003/348)) |
 | [0.192.110.923.2](0.192.110.923.2%20Protokoll%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%E2%80%A6%20%28Protokoll%20%C3%BCber%20Vorrechte%20und%20Immunit%C3%A4ten%29.md) | Protokoll vom 5. Oktober 1973 über die Vorrechte und Immunitäten der europäischen Patentorganisation (Protokoll über Vorrechte und Immunitäten) |  | 1977-10-07 | 1977-10-07 ([AS 1977 1834](https://fedlex.data.admin.ch/eli/oc/1977/1834_1834_1835)) |
 | [0.192.110.942.6](0.192.110.942.6%20Protokoll%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20der%20Europ%C3%A4ischen%20Organisation%20f%C3%BCr%20die%20Nutzung%E2%80%A6%20%28EUMETSAT%29.md) | Protokoll vom 1. Dezember 1986 über die Vorrechte und Immunitäten der Europäischen Organisation für die Nutzung von meteorologischen Satelliten (EUMETSAT) | EUMETSAT | 1992-04-22 | 2004-01-01 ([AS 2005 107](https://fedlex.data.admin.ch/eli/oc/2005/22)) |
+| [0.192.110.978.4](0.192.110.978.4%20Protokoll%20%C3%BCber%20INTELSAT-Vorrechte%2C%20-Befreiungen%20und%20-Immunit%C3%A4ten%20%281978%29.md) | Protokoll vom 19. Mai 1978 über INTELSAT-Vorrechte, -Befreiungen und -Immunitäten |  | 1981-02-28 | 2004-09-23 ([AS 2005 989](https://fedlex.data.admin.ch/eli/oc/2005/110)) |
 | [0.192.110.978.47](0.192.110.978.47%20Protokoll%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20der%20Internationalen%20Organisation%20f%C3%BCr%20Mobile%E2%80%A6%20%281981%29.md) | Protokoll vom 1. Dezember 1981 über die Vorrechte und Immunitäten der Internationalen Organisation für Mobile Satellitenkommunikation |  | 1992-05-23 | 2001-07-31 ([AS 2007 4101](https://fedlex.data.admin.ch/eli/oc/2007/545)) |
 | [0.192.111](0.192.111%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20der%20Rechtspers%C3%B6nlichkeit%20internationaler%E2%80%A6%20%281986%29.md) | Europäisches Übereinkommen vom 24. April 1986 über die Anerkennung der Rechtspersönlichkeit internationaler nichtstaatlicher Organisationen |  | 1991-01-01 | 2003-08-27 ([AS 2003 3261](https://fedlex.data.admin.ch/eli/oc/2003/449)) |
