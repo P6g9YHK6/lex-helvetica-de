@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [188.211](188.211%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Besoldungen%2C%20Taggelder%E2%80%A6%20%28Besoldungsverordnung%29.md) | Verordnung der Katholischen Synode betreffend die Besoldungen, Taggelder und Entschädigungen | Besoldungsverordnung | 2002-01-01 | 2002-01-01 |
 | [188.212](188.212%20Verordnung%20der%20Katholischen%20Synode%20betreffend%20die%20Errichtung%20des%20Pfarreibildungshauses%20in%20Fischingen.md) | Verordnung der Katholischen Synode betreffend die Errichtung des Pfarreibildungshauses in Fischingen |  | 1979-06-25 | 1979-06-25 |
 | [188.215](188.215%20Verordnung%20der%20Katholischen%20Synode%20%C3%BCber%20die%20Gemeindeseelsorge%20und%20die%20caritative%20Diakonie.md) | Verordnung der Katholischen Synode über die Gemeindeseelsorge und die caritative Diakonie |  | 1996-06-24 | 1996-08-17 |
+| [188.216](188.216%20Verordnung%20der%20Katholischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Fremdsprachigenseelsorge%E2%80%A6%20%28FSS%29.md) | Verordnung der Katholischen Synode des Kantons Thurgau über die Fremdsprachigenseelsorge und die Organisation deren Verwaltung | FSS | 2004-01-01 | 2004-01-01 |
 | [188.217](188.217%20Reglement%20des%20Katholischen%20Kirchenrates%20betreffend%20Bau-%20und%20Strukturhilfefonds.md) | Reglement des Katholischen Kirchenrates betreffend Bau- und Strukturhilfefonds |  | 1991-04-27 | 1991-04-27 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage%20%28LKG%29%20%281970%29.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage | LKG | 1970-03-07 | 1970-03-14 |
 | [188.22](188.22%20Weisung%20des%20Katholischen%20Kirchenrates%20zur%20Neuordnung%20der%20katholischen%20Feiertage.md) | Weisung des Katholischen Kirchenrates zur Neuordnung der katholischen Feiertage |  | 1970-03-07 | 1970-03-14 |
