@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [126.515.851.11](126.515.851.11%20Kantonsr%C3%A4tliche%20Lehrerbesoldungsverordnung.md) | Kantonsrätliche Lehrerbesoldungsverordnung |  | 2001-08-01 | 2001-08-01 |
+| [126.515.851.12](126.515.851.12%20Vollzugsverordnung%20zum%20Lehrerbesoldungsgesetz.md) | Vollzugsverordnung zum Lehrerbesoldungsgesetz |  | 2004-01-01 | 2004-01-01 |
 | [126.515.851.13](126.515.851.13%20Verordnung%20%C3%BCber%20Dienstauftrag%20und%20Arbeitszeit%20der%20Lehrkr%C3%A4fte%20an%20der%20Volksschule.md) | Verordnung über Dienstauftrag und Arbeitszeit der Lehrkräfte an der Volksschule |  | 1997-08-01 | 1997-08-01 |
 | [126.515.851.22](126.515.851.22%20Besoldung%20der%20Lehrkraft%20an%20der%20Bergschule%20Grossbrunnersberg.md) | Besoldung der Lehrkraft an der Bergschule Grossbrunnersberg |  | 1996-09-24 | 1996-09-24 |
 | [126.515.851.44](126.515.851.44%20Verordnung%20%C3%BCber%20Besoldung%20und%20Entsch%C3%A4digung%20f%C3%BCr%20Aufgaben%20des%20Inspektorates.md) | Verordnung über Besoldung und Entschädigung für Aufgaben des Inspektorates |  | 1999-08-01 | 1999-08-01 |
