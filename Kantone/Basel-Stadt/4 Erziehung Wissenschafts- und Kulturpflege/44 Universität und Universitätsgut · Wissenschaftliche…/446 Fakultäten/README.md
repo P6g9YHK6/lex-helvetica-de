@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [446.140](446.140%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel%20f%C3%BCr%20ein%20sechssemestriges%E2%80%A6%20%28Peritia%20theologiae%29.md) | Ordnung der Theologischen Fakultät der Universität Basel für ein sechssemestriges Zertifikatsstudium der Theologie (Peritia theologiae) |  | 1995-10-01 | 1995-10-01 |
 | [446.160](446.160%20Ordnung%20der%20Theologischen%20Fakult%C3%A4t%20Basel%20%C3%BCber%20die%20Erwerbung%20des%20Doktorgrades.md) | Ordnung der Theologischen Fakultät Basel über die Erwerbung des Doktorgrades |  | 1995-01-01 | 1995-01-01 |
 | [446.170](446.170%20Ordnung%20%C3%BCber%20die%20Habilitation%20an%20der%20Theologischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Basel.md) | Ordnung über die Habilitation an der Theologischen Fakultät der Universität Basel |  | 1943-10-01 | 1943-10-01 |
+| [446.220](446.220%20Ordnung%20%C3%BCber%20die%20Promotion%20und%20die%20Verleihung%20der%20Ehrendoktorw%C3%BCrde%20an%20der%20Juristischen%20Fakult%C3%A4t%E2%80%A6.md) | Ordnung über die Promotion und die Verleihung der Ehrendoktorwürde an der Juristischen Fakultät der Universität Basel |  | 2004-10-01 | 2004-10-01 |
 | [446.230](446.230%20Magisterordnung%20%28MagO%29%20der%20Juristischen%20Fakult%C3%A4t.md) | Magisterordnung (MagO) der Juristischen Fakultät |  | 1992-10-03 | 1992-10-03 |
 | [446.315](446.315%20Studien-%20und%20Pr%C3%BCfungsordnung%20im%20Fach%20Pflegewissenschaft%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung im Fach Pflegewissenschaft an der Medizinischen Fakultät der Universität Basel |  | 2000-10-01 | 2000-10-01 |
 | [446.320](446.320%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20zum%20Studium%20der%20Medizin%20an%20der%20Universit%C3%A4t%20Basel.md) | Verordnung über die Zulassungsbeschränkung zum Studium der Medizin an der Universität Basel |  | 2001-01-14 | 2001-01-14 |
