@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [411.0.1](411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md) | Gesetz über die obligatorische Schule | Schulgesetz, SchG | 1986-08-01 | 1995-09-01 |
+| [411.0.1](411.0.1%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28Schulgesetz%2C%20SchG%29.md) | Gesetz über die obligatorische Schule | Schulgesetz, SchG | 1986-08-01 | 1996-03-01 |
 | [411.0.11](411.0.11%20Reglement%20zum%20Gesetz%20%C3%BCber%20die%20obligatorische%20Schule%20%28SchR%29.md) | Reglement zum Gesetz über die obligatorische Schule | SchR | 1987-08-01 | 1994-09-01 |
