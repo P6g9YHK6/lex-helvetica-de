@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [590.100](590.100%20Gesetz%20betreffend%20die%20Feuerwehr%20des%20Kantons%20Basel-Stadt%20%28Feuerwehrgesetz%29.md) | Gesetz betreffend die Feuerwehr des Kantons Basel-Stadt | Feuerwehrgesetz | 1997-02-01 | 1997-02-01 |
+| [590.200](590.200%20Verordnung%20%C3%BCber%20die%20von%20der%20Feuerwehr%20zu%20erhebenden%20Geb%C3%BChren%20%28FWGeV%29.md) | Verordnung über die von der Feuerwehr zu erhebenden Gebühren | FWGeV | 2002-05-09 | 2002-05-09 |
