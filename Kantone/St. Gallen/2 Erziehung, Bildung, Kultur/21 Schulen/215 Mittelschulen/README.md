@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [215.10](215.10%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Mittelschulgesetzes.md) | Regierungsratsbeschluss über den Vollzug des Mittelschulgesetzes |  | 1984-08-01 | 1984-08-01 |
+| [215.10](215.10%20Regierungsratsbeschluss%20%C3%BCber%20den%20Vollzug%20des%20Mittelschulgesetzes.md) | Regierungsratsbeschluss über den Vollzug des Mittelschulgesetzes |  | 1984-08-01 | 1994-08-01 |
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.351](215.351%20Vereinbarung%20zwischen%20dem%20F%C3%BCrstentum%20Liechtenstein%20und%20dem%20Kanton%20St.Gallen%20%C3%BCber%20den%20Besuch%E2%80%A6.md) | Vereinbarung zwischen dem Fürstentum Liechtenstein und dem Kanton St.Gallen über den Besuch der Kantonsschule Sargans durch Schüler aus dem Fürstentum Liechtenstein |  | 1985-04-16 | 1985-04-16 |
