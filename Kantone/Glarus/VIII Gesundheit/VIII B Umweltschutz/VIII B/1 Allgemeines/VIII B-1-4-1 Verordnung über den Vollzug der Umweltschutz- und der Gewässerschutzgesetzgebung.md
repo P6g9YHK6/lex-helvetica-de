@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/1/4/1"
 title: "Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.4.1"
-version_date: "2025-04-01"
+version_date: "2027-06-01"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-05-07"
@@ -12,7 +12,7 @@ source_format: "lexwork"
 
 # Verordnung über den Vollzug der Umweltschutz- und der Gewässerschutzgesetzgebung
 
-Vom 21.03.2006 (Stand 01.04.2025)
+Vom 21.03.2006 (Stand 01.06.2027)
 
 Der Regierungsrat,
 
@@ -32,9 +32,9 @@ verordnet:
 
 <sup>2</sup> Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über den Umwelt- und den Gewässerschutz und für alle Fragen zuständig, soweit in den kantonalen Erlassen über den Umwelt- und den Gewässerschutz keine andere Behörde bezeichnet ist.
 
-## Art. 2 Abteilung Umweltschutz und Energie; Umweltschutz- und Gewässerschutzfachstelle <a id="art-2"></a>
+## Art. 2 Abteilung Umweltschutz; Umweltschutz- und Gewässerschutzfachstelle <a id="art-2"></a>
 
-<sup>1</sup> Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die in den Erlassen gemäss Artikel 1 Absatz 1 der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes vorgesehen ist.
+<sup>1</sup> Die Abteilung Umweltschutz nimmt alle Aufgaben wahr, die in den Erlassen gemäss Artikel 1 Absatz 1 der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich etwas anderes vorgesehen ist.
 
 <sup>2</sup> Sie führt die kantonale Umweltschutzfachstelle und die kantonale Gewässerschutzfachstelle.
 
@@ -61,7 +61,7 @@ verordnet:
 
 <sup>1</sup> Im Bereich besonders gefährlicher Stoffe, Zubereitungen und Gegenstände gelten die nachfolgenden Zuständigkeiten.
 
-<sup>2</sup> Die Abteilung Umweltschutz und Energie vollzieht folgende Erlasse des Bundes:
+<sup>2</sup> Die Abteilung Umweltschutz vollzieht folgende Erlasse des Bundes:
 
 - a. die Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen;
 - b. die Verordnung über die Fachbewilligung für die allgemeine Schädlingsbekämpfung;
@@ -80,8 +80,8 @@ verordnet:
 - d. die Verordnung über die Chemikalien-Ansprechperson;
 - e. …
 - f. die Verordnung über die erforderliche Sachkenntnis zur Abgabe besonders gefährlicher Stoffe und Zubereitungen;
-- g. die Verordnung über das Inverkehrbringen von Dünger (mit Fachunterstützung der Abteilung Umweltschutz und Energie) und
-- h. die Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (mit Fachunterstützung der Abteilung Umweltschutz und Energie).
+- g. die Verordnung über das Inverkehrbringen von Dünger (mit Fachunterstützung der Abteilung Umweltschutz) und
+- h. die Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (mit Fachunterstützung der Abteilung Umweltschutz).
 
 ## Art. 8 Inkrafttreten <a id="art-8"></a>
 
