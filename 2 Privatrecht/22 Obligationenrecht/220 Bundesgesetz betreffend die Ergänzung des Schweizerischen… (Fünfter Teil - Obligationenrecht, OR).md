@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040501/de"
-version_date: "2004-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20040701/de"
+version_date: "2004-07-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 13. April 2004)
+vom 30. März 1911 (Stand am 1. Juni 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1823,17 +1823,21 @@ Wo das Gesetz für die Übertragung von Forderungen besondere Bestimmungen aufst
 
 <sup>1</sup> Wer ein Vermögen oder ein Geschäft mit Aktiven und Passiven übernimmt, wird den Gläubigern aus den damit verbundenen Schulden ohne weiteres verpflichtet, sobald von dem Übernehmer die Übernahme den Gläubigern mitgeteilt oder in öffentlichen Blättern ausgekündigt worden ist.
 
-<sup>2</sup> Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen noch während zwei Jahren, die für fällige Forderungen mit der Mitteilung oder Auskündung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.
+<sup>2</sup> Der bisherige Schuldner haftet jedoch solidarisch mit dem neuen noch während dreier Jahre, die für fällige Forderungen mit der Mitteilung oder der Auskündigung und bei später fällig werdenden Forderungen mit Eintritt der Fälligkeit zu laufen beginnen.[^art_181-1]
 
 <sup>3</sup> Im übrigen hat diese Schuldübernahme die gleiche Wirkung wie die Übernahme einer einzelnen Schuld.
 
-##### VI. Vereinigung und Umwandlung von Geschäften
+<sup>4</sup> Die Übernahme des Vermögens oder des Geschäftes von Handelsgesellschaften, Genossenschaften, Vereinen, Stiftungen und Einzelfirmen, die im Handelsregister eingetragen sind, richtet sich nach den Vorschriften des Fusionsgesetzes vom 3. Oktober 2003[^art_181-2].[^art_181-3]
 
-###### Art. 182 <a id="art-182"></a>
+[^art_181-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
+[^art_181-2]: SR 221.301
+[^art_181-3]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
-<sup>1</sup> Wird ein Geschäft mit einem andern durch Wechselseitige Übernahme von Aktiven und Passiven vereinigt, so stehen die Gläubiger der beiden Geschäfte unter den Wirkungen der Vermögensübernahme, und es wird ihnen das vereinigte Geschäft für alle Schulden haftbar.
+##### VI. ...
 
-<sup>2</sup> Das gleiche gilt für den Fall der Bildung einer Kollektiv oder Kommanditgesellschaft gegenüber den Passiven des Geschäftes, das bisher durch einen Einzelinhaber geführt worden ist.
+###### Art. 182[^art_182-1] <a id="art-182"></a>
+
+[^art_182-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### VII. Erbteilung und Grundstückkauf
 
@@ -5532,7 +5536,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
 | Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345*a*: | (Pflichten des Lehrmeisters) |
+| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-5]) |
 | Artikel 346*a*: | (Lehrzeugnis) |
 | Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
 | Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
@@ -5542,7 +5546,7 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 | Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
 | Artikel 353*a*: | (Ausrichtung des Lohnes) |
-| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-5] |
+| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-6] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5550,7 +5554,8 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 [^art_362-2]: Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
 [^art_362-3]: Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft seit 1. Jan. 1995 (SR 831.42).
 [^art_362-4]: Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993 (SR 831.42).
-[^art_362-5]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
+[^art_362-5]: Heute: des Arbeitgebers.
+[^art_362-6]: Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989 (AS 1988 1472 1479; BBl 1984 II 551).
 
 ### Elfter Titel: Der Werkvertrag
 
@@ -9233,7 +9238,7 @@ Der Anhang enthält:
 
 ###### IX. Bewertung
 
-###### 1. Gründungs-, Kapital- erhöhungs- und Organisationskosten
+###### 1. Gründungs-, Kapitalerhöhungs- und Organisationskosten
 
 ###### Art. 664[^art_664-1] <a id="art-664"></a>
 
@@ -9992,13 +9997,14 @@ Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit 
 - 5. die Kapitalerhöhung aus Eigenkapital, gegen Sacheinlage oder zwecks Sachübernahme und die Gewährung von besonderen Vorteilen;
 - 6. die Einschränkung oder Aufhebung des Bezugsrechtes;
 - 7. die Verlegung des Sitzes der Gesellschaft;
-- 8. die Auflösung der Gesellschaft ohne Liquidation.
+- 8. ...[^art_704-2]
 
 <sup>2</sup> Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse grössere Mehrheiten als die vom Gesetz vorgeschriebenen festlegen, können nur mit dem vorgesehenen Mehr eingeführt werden.
 
 <sup>3</sup> Namenaktionäre, die einem Beschluss über die Zweckänderung oder die Einführung von Stimmrechtsaktien nicht zugestimmt haben, sind während sechs Monaten nach dessen Veröffentlichung im Schweizerischen Handelsamtsblatt an statutarische Beschränkungen der Übertragbarkeit der Aktien nicht gebunden.
 
 [^art_704-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_704-2]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ###### V. Abberufung des Verwaltungsrates und der Revisionsstelle
 
@@ -10363,11 +10369,12 @@ Die Revisoren müssen befähigt sein, ihre Aufgabe bei der zu prüfenden Gesells
 
 ###### Art. 727*c*[^art_727c-1] <a id="art-727c"></a>
 
-<sup>1</sup> Die Revisoren müssen vom Verwaltungsrat und von einem Aktionär, der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag unvereinbar sind.
+<sup>1</sup> Die Revisoren müssen vom Verwaltungsrat und von einem Aktionär, der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag unvereinbar sind. Sie dürfen keine besonderen Vorteile annehmen.[^art_727c-2]
 
 <sup>2</sup> Sie müssen auch von Gesellschaften, die dem gleichen Konzern angehören, unabhängig sein, sofern ein Aktionär oder ein Gläubiger dies verlangt.
 
 [^art_727c-1]: Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_727c-2]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ###### 4. Wahl einer Handelsgesellschaft oder Genossenschaft
 
@@ -10556,9 +10563,11 @@ Erfolgt die Auflösung der Gesellschaft nicht durch Konkurs oder richterliches U
 
 ###### III. Folgen
 
-###### Art. 738 <a id="art-738"></a>
+###### Art. 738[^art_738-1] <a id="art-738"></a>
 
-Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle der Fusion, der Übernahme durch eine Körperschaft des öffentlichen Rechts und der Umwandlung in eine Gesellschaft mit beschränkter Haftung.
+Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der Fälle der Fusion, der Aufspaltung und der Übertragung ihres Vermögens auf eine Körperschaft des öffentlichen Rechts.
+
+[^art_738-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ##### B. Auflösung mit Liquidation
 
@@ -10660,45 +10669,11 @@ Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn Jahren an
 
 ##### C. Auflösung ohne Liquidation
 
-###### I. Fusion
+###### I. ...
 
-###### 1. Übernahme einer Aktiengesellschaft durch eine andere
+###### Art. 748─750[^art_748-1] <a id="art-748"></a>
 
-###### Art. 748 <a id="art-748"></a>
-
-Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer andern Aktiengesellschaft übernommen wird, so kommen folgende Bestimmungen zur Anwendung:
-
-- 1. Für die Gläubiger der aufgelösten Gesellschaft hat der Verwaltungsrat der übernehmenden Gesellschaft nach den für die Liquidation geltenden Vorschriften einen Schuldenruf zu erlassen.
-- 2. Das Vermögen der aufgelösten Gesellschaft ist so lange getrennt zu verwalten, bis ihre Gläubiger befriedigt oder sichergestellt sind. Die Verwaltung ist von der übernehmenden Gesellschaft zu führen.
-- 3. Die Mitglieder des Verwaltungsrates der übernehmenden Gesellschaft sind den Gläubigern persönlich und solidarisch dafür verantwortlich, dass die Verwaltung getrennt geführt wird.
-- 4. Für die Dauer der getrennten Vermögensverwaltung bleibt der bisherige Gerichtsstand der Gesellschaft bestehen.
-- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Gesellschaft zu der übernehmenden Gesellschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Gesellschaft. Im Konkurse der übernehmenden Gesellschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur Befriedigung der Gläubiger der aufgelösten Gesellschaft zu verwenden.
-- 6. Die Vereinigung des Vermögens der beiden Gesellschaften ist erst in dem Zeitpunkte zulässig, in dem das Vermögen einer aufgelösten Gesellschaft unter die Aktionäre verteilt werden darf.
-- 7. Die Auflösung der Gesellschaft ist zur Eintragung in das Handelsregister anzumelden; nach Befriedigung oder Sicherstellung ihrer Gläubiger ist die Löschung zu veranlassen.
-- 8. Nach Eintragung der Auflösung werden die zur Abfindung bestimmten Aktien der übernehmenden Gesellschaft den Aktionären der aufgelösten Gesellschaft nach Massgabe des Fusionsvertrages ausgehändigt.
-
-###### 2. Vereinigung mehrerer Aktiengesellschaften
-
-###### Art. 749 <a id="art-749"></a>
-
-<sup>1</sup> Mehrere Aktiengesellschaften können durch eine neu zu gründende Aktiengesellschaft in der Weise übernommen werden, dass das Vermögen der bisherigen Gesellschaften ohne Liquidation in das Vermögen der neu zu gründenden Gesellschaft übergeht.
-
-<sup>2</sup> Auf eine solche Fusion kommen die Vorschriften über die Gründung der Aktiengesellschaft sowie diejenigen betreffend die Übernahme einer Aktiengesellschaft durch eine andere zur Anwendung.
-
-<sup>3</sup> Überdies gelten folgende Bestimmungen:
-
-- 1. In öffentlicher Urkunde haben die Gesellschaften den Fusionsvertrag abzuschliessen, die Statuten der neuen Gesellschaft festzusetzen, die Übernahme sämtlicher Aktien und die Einbringung der Vermögens der bisherigen Gesellschaften zu bestätigen und die notwendigen Organe der neuen Gesellschaft zu ernennen.
-- 2. Der Fusionsvertrag ist von der Generalversammlung einer je den der bisherigen Gesellschaften zu genehmigen.
-- 3. Auf Grund der Genehmigungsbeschlüsse wird in öffentlicher Urkunde die neue Gesellschaft als gegründet erklärt und in das Handelsregister eingetragen.
-- 4. Hierauf werden die Aktien der neuen Gesellschaft nach Massgabe des Fusionsvertrages gegen Ablieferung der alten Aktien ausgehändigt.
-
-###### 3. Übernahme durch eine Kommanditaktiengesellschaft
-
-###### Art. 750 <a id="art-750"></a>
-
-<sup>1</sup> Wird eine Aktiengesellschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer Kommanditaktiengesellschaft übernommen wird, so haften die Mitglieder des Verwaltungsrates der Kommanditaktiengesellschaft persönlich und solidarisch für die Verpflichtungen der aufgelösten Aktiengesellschaft.
-
-<sup>2</sup> Im übrigen finden die Vorschriften betreffend die Übernahme durch eine andere Aktiengesellschaft entsprechende Anwendung.
+[^art_748-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ###### II. Übernahme durch eine Körperschaft des öffentlichen Rechts
 
@@ -10900,7 +10875,9 @@ Beschlüsse der Generalversammlung über Umwandlung des Gesellschaftszweckes, Er
 
 <sup>2</sup> Im übrigen gelten für die Auflösung der Kommanditaktiengesellschaft die gleichen Vorschriften wie für die Auflösung der Aktiengesellschaft; doch kann eine Auflösung durch Beschluss der Generalversammlung vor dem in den Statuten festgesetzten Termin nur mit Zustimmung der Verwaltung erfolgen.
 
-<sup>3</sup> Für die Übernahme durch eine Aktiengesellschaft oder eine andere Kommanditaktiengesellschaft gelten die Bestimmungen über die Fusion von Aktiengesellschaften.
+<sup>3</sup> …[^art_770-1]
+
+[^art_770-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 #### E. Kündigung
 
@@ -11460,41 +11437,11 @@ Erfolgt die Auflösung nicht durch Konkurs, so ist sie von den Geschäftsführer
 
 Für die Bestellung und Abberufung von Liquidatoren, für die Durchführung der Liquidation, die Löschung der Gesellschaft im Handelsregister und die Aufbewahrung der Geschäftsbücher gelten die Bestimmungen des Aktienrechts.
 
-##### E. Umwandlung einer Aktiengesellschaft in eine Gesellschaft mit beschränkter Haftung
-
-###### I. Voraussetzungen
-
-###### Art. 824 <a id="art-824"></a>
-
-Eine Aktiengesellschaft kann unter folgenden Voraussetzungen ohne Liquidation in eine Gesellschaft mit beschränkter Haftung umgewandelt werden:
-
-- 1. Das Stammkapital der Gesellschaft mit beschränkter Haftung darf nicht geringer sein als das Grundkapital der Aktiengesellschaft.
-- 2. Den Aktionären ist durch eine Bekanntmachung in der in den Statuten vorgeschriebenen Form Gelegenheit zu geben, sich bis zum Nominalbeträge ihrer Aktien bei der neuen Gesellschaft zu beteiligen.
-- 3. Diese Beteiligungen müssen zusammen mindestens zwei Drittteile des Grundkapitals der bisherigen Gesellschaft betragen.
-
-###### II. Rechte der Aktionäre
-
-###### Art. 825 <a id="art-825"></a>
-
-<sup>1</sup> Jeder Aktionär, der sich nicht oder nur mit einem Teile seiner Aktien bei der neuen Gesellschaft beteiligt, kann von dieser die Auszahlung seines verhältnismässigen Anteils am Vermögen der aufgelösten Gesellschaft verlangen.
-
-<sup>2</sup> Dieser Anteil wird auf Grund einer Bilanz berechnet, die der Genehmigung der Generalversammlung der Aktionäre mit einer Mehrheit von mindestens drei Vierteilen des vertretenen Grundkapitals bedarf.
-
-###### III. Rechte der Gläubiger
-
-###### Art. 826 <a id="art-826"></a>
-
-<sup>1</sup> Das Vermögen der aufgelösten Gesellschaft geht mit der Eintragung der neuen Gesellschaft ohne weiteres auf diese über.
-
-<sup>2</sup> Unverzüglich nach der Eintragung der neuen Gesellschaft in das Handelsregister sind die Gläubiger der aufgelösten Gesellschaft durch dreimalige Bekanntmachung in der in den Statuten vorgesehenen Form zur Einreichung ihrer Ansprüche binnen angemessener Frist aufzufordern mit dem Beifügen, dass die Schuld auf die neue Gesellschaft übergeht, sofern nicht ausdrücklich Widerspruch erhoben wird.
-
-<sup>3</sup> Die Gläubiger, die ihre Forderungen anmelden, ohne die neue Gesellschaft als Schuldnerin anzunehmen, sind zu befriedigen oder sicherzustellen. Auszahlungen aus dem Vermögen der aufgelösten Gesellschaft an deren Aktionäre dürfen erst stattfinden, nachdem die Rechte aller dieser Gläubiger in der angegebenen Weise gewahrt sind.
-
-<sup>4</sup> Die Geschäftsführer sind den Gläubigern der aufgelösten Gesellschaft persönlich und solidarisch für die Beobachtung dieser Vorschriften verantwortlich.
-
-<sup>5</sup> Die Auflösung der Gesellschaft ist zur Eintragung in das Handelsregister anzumelden. Nach Befriedigung oder Sicherstellung der Gläubiger, welche die neue Gesellschaft nicht als Schuldnerin annehmen, ist die Löschung der aufgelösten Gesellschaft zu veranlassen.
-
 #### Fünfter Abschnitt: Verantwortlichkeit
+
+##### Art. 824─826[^art_824-1] <a id="art-824"></a>
+
+[^art_824-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### Art. 827 <a id="art-827"></a>
 
@@ -12109,9 +12056,9 @@ Jeder Genossenschafter hat in der Generalversammlung oder in der Urabstimmung ei
 
 <sup>1</sup> Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit absoluter Mehrheit der abgegebenen Stimmen. Dasselbe gilt für Beschlüsse und Wahlen, die auf dem Wege der Urabstimmung vorgenommen werden.
 
-<sup>2</sup> Für die Auflösung und die Fusion der Genossenschaft sowie für die Abänderung der Statuten bedarf es einer Mehrheit von zwei
+<sup>2</sup> Für die Auflösung der Genossenschaft sowie für die Abänderung der Statuten bedarf es einer Mehrheit von zwei Dritteln der abgegebenen Stimmen. Die Statuten können die Bedingungen für diese Beschlüsse noch erschweren.[^art_888-1]
 
-Dritteilen der abgegebenen Stimmen. Die Statuten können die Bedingungen für diese Beschlüsse noch erschweren.
+[^art_888-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ###### 2. Bei Erhöhung der Leistungen der Genossenschafter
 
@@ -12161,7 +12108,9 @@ Dritteilen der abgegebenen Stimmen. Die Statuten können die Bedingungen für di
 
 <sup>1</sup> Die konzessionierten Versicherungsgenossenschaften mit über 1000 Mitgliedern können durch die Statuten die Befugnisse der Generalversammlung ganz oder zum Teil der Verwaltung übertragen.
 
-<sup>2</sup> Unübertragbar sind die Befugnisse der Generalversammlung zur Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung und zur Fusion der Genossenschaft.
+<sup>2</sup> Unübertragbar sind die Befugnisse der Generalversammlung zur Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung, zur Fusion, zur Spaltung und zur Umwandlung der Rechtsform der Genossenschaft.[^art_893-1]
+
+[^art_893-1]: Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ##### B. Verwaltung
 
@@ -12361,23 +12310,11 @@ Erfolgt die Auflösung der Genossenschaft nicht durch Konkurs, so ist sie von de
 
 <sup>5</sup> Der Entscheid hierüber steht, wenn die Statuten es nicht anders ordnen, der Generalversammlung zu.
 
-##### D. Fusion
+##### D. ...
 
-###### Art. 914 <a id="art-914"></a>
+###### Art. 914[^art_914-1] <a id="art-914"></a>
 
-Wird eine Genossenschaft in der Weise aufgelöst, dass sie mit Aktiven und Passiven von einer andern Genossenschaft übernommen wird, so kommen folgende Bestimmungen zur Anwendung:
-
-- 1. Für die Gläubiger der aufgelösten Genossenschaft hat die Verwaltung der übernehmenden Genossenschaft nach den für die Liquidation geltenden Vorschriften einen Schuldenruf zu erlassen.
-- 2. Das Vermögen der aufgelösten Genossenschaft ist so lange getrennt zu verwalten, bis ihre Gläubiger befriedigt oder sichergestellt sind. Die Verwaltung ist von der übernehmenden Genossenschaft zu führen.
-- 3. Die Mitglieder der Verwaltung der übernehmenden Genossenschaft sind den Gläubigern persönlich und solidarisch dafür verantwortlich, dass die Verwaltung getrennt geführt wird.
-- 4. Für die Dauer der getrennten Vermögensverwaltung bleibt der bisherige Gerichtsstand der Genossenschaft bestehen.
-- 5. Für die gleiche Zeit gilt im Verhältnis der Gläubiger der aufgelösten Genossenschaft zu der übernehmenden Genossenschaft und deren Gläubigern das übernommene Vermögen als Vermögen der aufgelösten Genossenschaft. Im Konkurse der übernehmenden Genossenschaft bildet dieses Vermögen eine besondere Masse und ist, soweit nötig, ausschliesslich zur Befriedigung der Gläubiger der aufgelösten Genossenschaft zu verwenden.
-- 6. Die Vereinigung des Vermögens der beiden Genossenschaften ist erst in dem Zeitpunkte zulässig, in dem über das Vermögen einer aufgelösten Genossenschaft verfügt werden darf.
-- 7. Die Auflösung der Genossenschaft ist zur Eintragung in das Handelsregister anzumelden; nach Befriedigung oder Sicherstellung ihrer Gläubiger ist die Löschung zu veranlassen.
-- 8. Mit der Eintragung der Auflösung der Genossenschaft in das Handelsregister gelten deren Mitglieder als Genossenschafter der übernehmenden Genossenschaft mit allen Rechten und Pflichten.
-- 9. Während der Dauer der getrennten Vermögensverwaltung können die Mitglieder der aufgelösten Genossenschaft nur für deren Verbindlichkeiten und nach Massgabe der bisherigen Haftungsgrundsätze in Anspruch genommen werden.
-- 10. Während der gleichen Dauer kann, soweit die Haftung der Mitglieder der aufgelösten Genossenschaft oder ihre Nachschusspflicht durch die Vereinigung eine Minderung erfährt, diese Minderung den Gläubigern der aufgelösten Genossenschaft nicht entgegengehalten werden.
-- 11. Wenn infolge der Fusion für die Mitglieder der aufgelösten Genossenschaft die persönliche Haftung oder die Nachschusspflicht eingeführt oder vermehrt wird, so kann der Fusionsbeschluss nur mit einer Mehrheit von drei Vierteilen sämtlicher Genossenschafter gefasst werden. Die Vorschriften über die Haftung und die Nachschusspflicht sind auf die Genossenschafter nicht anwendbar, die dem Fusionsbeschluss nicht zugestimmt haben und überdies binnen drei Monaten seit der Veröffentlichung des Beschlusses den Austritt erklären.
+[^art_914-1]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ##### E. Übernahme durch eine Körperschaft des öffentlichen Rechts
 
@@ -12572,6 +12509,18 @@ Das Handelsregister mit Einschluss der Anmeldungen und der Belege ist öffentlic
 ###### Art. 936 <a id="art-936"></a>
 
 Der Bundesrat erlässt die näheren Vorschriften über die Pflicht zur Eintragung in das Handelsregister.
+
+###### Identifikationsnummer
+
+###### Art. 936*a*[^art_936a-1] <a id="art-936a"></a>
+
+<sup>1</sup> Die im Handelsregister eingetragenen Einzelfirmen, Kollektiv- und Kommanditgesellschaften, Kapitalgesellschaften, Genossenschaften, Vereine, Stiftungen und Institute des öffentlichen Rechts erhalten eine Identifikationsnummer.
+
+<sup>2</sup> Die Identifikationsnummer bleibt während des Bestehens des Rechtsträgers unverändert, so insbesondere auch bei der Sitzverlegung, der Umwandlung und der Änderung des Namens oder der Firma.
+
+<sup>3</sup> Der Bundesrat erlässt Ausführungsvorschriften. Er kann vorsehen, dass die Identifikationsnummer nebst der Firma auf Briefen, Bestellscheinen und Rechnungen anzugeben ist.
+
+[^art_936a-1]: Eingefügt durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301).
 
 ##### IV. Änderungen
 
@@ -15416,11 +15365,9 @@ Haben Aktiengesellschaften, Kommanditaktiengesellschaften und Genossenschaften v
 
 [^art_3-3]: Dieser Art. hat heute eine neue Fassung.
 
-#### III. Umwandlung von Genossenschaften
+##### Art. 4[^art_4-3] <a id="art-4-5"></a>
 
-##### Art. 4 <a id="art-4-5"></a>
-
-Der Bundesrat kann allgemein oder im einzelnen Fall Vorschriften über die Umwandlung einer Genossenschaft in eine Handelsgesellschaft ohne Liquidation erlassen. Er hat dabei die Interessen der Genossenschafter und der Gläubiger angemessen zu berücksichtigen.
+[^art_4-3]: Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung seit 1. Juli 2004 (SR 221.301).
 
 ### C. Bilanzvorschriften
 
