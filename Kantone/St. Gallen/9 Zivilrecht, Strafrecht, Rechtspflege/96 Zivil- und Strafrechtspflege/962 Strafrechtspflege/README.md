@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [962.1](962.1%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Straf-%20und%20Jugendstrafprozessordnung%20%28EG-StPO%29.md) | Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung | EG-StPO | 2003-07-01 | 2003-07-01 |
+| [962.13](962.13%20Verordnung%20%C3%BCber%20das%20Zwangsmassnahmengericht.md) | Verordnung über das Zwangsmassnahmengericht |  | 2003-07-01 | 2003-07-01 |
 | [962.151](962.151%20Reglement%20f%C3%BCr%20die%20Unterst%C3%BCtzungskasse%20der%20Strafanstalt%20Saxerriet.md) | Reglement für die Unterstützungskasse der Strafanstalt Saxerriet |  | 1983-01-01 | 1983-01-01 |
 | [962.17](962.17%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe.md) | Verordnung über die Bewährungshilfe |  | 2003-01-01 | 2003-01-01 |
 | [962.51](962.51%20Konkordat%20der%20ostschweizerischen%20Kantone%20%C3%BCber%20den%20Vollzug%20von%20Strafen%20und%20Massnahmen.md) | Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen |  | 1989-01-01 | 1989-01-01 |
