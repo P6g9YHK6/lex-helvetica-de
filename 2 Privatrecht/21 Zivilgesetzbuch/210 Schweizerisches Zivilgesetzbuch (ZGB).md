@@ -3,8 +3,8 @@ sr: "210"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20040701/de"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20050101/de"
+version_date: "2005-01-01"
 type: "Bundesgesetz"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 # Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 22. Juni 2004)
+vom 10. Dezember 1907 (Stand am 21. Dezember 2004)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -44,7 +44,7 @@ Schweizerisches Zivilgesetzbuch
 
 [^art_1-1]: Ausdruck gemäss Ziff. I 1 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
-### B. Inhalt der Rechts- verhältnisse
+### B. Inhalt der Rechtsverhältnisse
 
 #### I. Handeln nach Treu und Glauben
 
@@ -62,7 +62,7 @@ Schweizerisches Zivilgesetzbuch
 
 <sup>2</sup> Wer bei der Aufmerksamkeit, wie sie nach den Umständen von ihm verlangt werden darf, nicht gutgläubig sein konnte, ist nicht berechtigt, sich auf den guten Glauben zu berufen.
 
-#### III. Gericht- liches Ermessen
+#### III. Gerichtliches Ermessen
 
 ##### Art. 4 <a id="art-4"></a>
 
@@ -122,7 +122,7 @@ Wo das Bundesrecht für die Gültigkeit eines Rechtsgeschäftes keine besondere 
 
 #### Erster Abschnitt: Das Recht der Persönlichkeit
 
-##### A. Persönlichkeit im allgemeinen
+##### A. Persönlichkeit im Allgemeinen
 
 ###### I. Rechtsfähigkeit
 
@@ -140,9 +140,9 @@ Wo das Bundesrecht für die Gültigkeit eines Rechtsgeschäftes keine besondere 
 
 Wer handlungsfähig ist, hat die Fähigkeit, durch seine Handlungen Rechte und Pflichten zu begründen.
 
-###### 2. Voraus- setzungen
+###### 2. Voraussetzungen
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 13 <a id="art-13"></a>
 
@@ -170,7 +170,7 @@ Urteilsfähig im Sinne dieses Gesetzes ist ein jeder, dem nicht wegen seines Kin
 
 ###### III. Handlungsunfähigkeit
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 17 <a id="art-17"></a>
 
@@ -216,7 +216,7 @@ Wer nicht urteilsfähig ist, vermag unter Vorbehalt der gesetzlichen Ausnahmen d
 
 ###### V. Heimat und Wohnsitz
 
-###### 1. Heimat- angehörigkeit
+###### 1. Heimatangehörigkeit
 
 ###### Art. 22 <a id="art-22"></a>
 
@@ -309,7 +309,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ###### 4. Vorsorgliche Massnahmen
 
-###### a. Voraus- setzungen
+###### a. Voraussetzungen
 
 ###### Art. 28*c*[^art_28c-1] <a id="art-28c"></a>
 
@@ -359,7 +359,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 [^art_28f-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 [^art_28f-2]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000 (SR 272).
 
-###### 5. Recht auf Gegen- darstellung
+###### 5. Recht auf Gegendarstellung
 
 ###### a. Grundsatz
 
@@ -391,7 +391,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 [^art_28i-1]: Eingefügt durch Ziff. I des BG vom 16. Dez. 1983, in Kraft seit 1. Juli 1985 (AS 1984 778 782; BBl 1982 II 636).
 
-###### d. Veröffent- lichung
+###### d. Veröffentlichung
 
 ###### Art. 28*k*[^art_28k-1] <a id="art-28k"></a>
 
@@ -428,7 +428,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 <sup>2</sup> Wird jemand dadurch beeinträchtigt, dass ein anderer sich seinen Namen anmasst, so kann er auf Unterlassung dieser Anmassung sowie bei Verschulden auf Schadenersatz und, wo die Art der Beeinträchtigung es rechtfertigt, auf Leistung einer Geldsumme als Genugtuung klagen.
 
-###### 2. Namens- änderung
+###### 2. Namensänderung
 
 ###### Art. 30 <a id="art-30"></a>
 
@@ -463,7 +463,7 @@ Der Aufenthalt an einem Orte zum Zweck des Besuches einer Lehranstalt und die Un
 
 ###### 2. Beweismittel
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 33 <a id="art-33"></a>
 
@@ -479,7 +479,7 @@ Der Tod einer Person kann, auch wenn niemand die Leiche gesehen hat, als erwiese
 
 ###### III. Verschollenerklärung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 35 <a id="art-35"></a>
 
@@ -569,7 +569,7 @@ Meldet sich innerhalb der Frist der Verschwundene oder Abwesende, oder laufen Na
 
 <sup>2</sup> Die kantonalen Aufsichtsbehörden sind ebenfalls klageberechtigt.
 
-###### 2. Durch die Zivilstands- behörden
+###### 2. Durch die Zivilstandsbehörden
 
 ###### Art. 43 <a id="art-43"></a>
 
@@ -599,9 +599,9 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 ##### B. Organisation
 
-###### I. Zivilstands- behörden
+###### I. Zivilstandsbehörden
 
-###### 1. Zivilstands- beamtinnen und Zivilstandsbeamte
+###### 1. Zivilstandsbeamtinnen und Zivilstandsbeamte
 
 ###### Art. 44 <a id="art-44"></a>
 
@@ -614,7 +614,7 @@ Die Zivilstandsbehörden beheben von Amtes wegen Fehler, die auf einem offensich
 
 <sup>2</sup> Der Bundesrat kann ausnahmsweise eine Vertreterin oder einen Vertreter der Schweiz im Ausland mit diesen Aufgaben betrauen.
 
-###### 2. Aufsichts- behörden
+###### 2. Aufsichtsbehörden
 
 ###### Art. 45 <a id="art-45"></a>
 
@@ -731,7 +731,7 @@ Aufgehoben
 
 Die juristischen Personen sind aller Rechte und Pflichten fähig, die nicht die natürlichen Eigenschaften des Menschen, wie das Geschlecht, das Alter oder die Verwandtschaft zur notwendigen Voraussetzung haben.
 
-##### C. Handlungs- fähigkeit
+##### C. Handlungsfähigkeit
 
 ###### I. Voraussetzung
 
@@ -821,7 +821,7 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 ##### B. Organisation
 
-###### I. Vereins- versammlung
+###### I. Vereinsversammlung
 
 ###### 1. Bedeutung und Einberufung
 
@@ -843,9 +843,9 @@ Vereine, denen die Persönlichkeit nicht zukommt, oder die sie noch nicht erlang
 
 <sup>3</sup> Das Recht der Abberufung besteht, wenn ein wichtiger Grund sie rechtfertigt, von Gesetzes wegen.
 
-###### 3. Vereins- beschluss
+###### 3. Vereinsbeschluss
 
-###### a. Beschluss- fassung
+###### a. Beschlussfassung
 
 ###### Art. 66 <a id="art-66"></a>
 
@@ -957,7 +957,7 @@ Ist der Verein im Handelsregister eingetragen, so hat der Vorstand oder das Geri
 
 ##### A. Errichtung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 80 <a id="art-80"></a>
 
@@ -1015,7 +1015,7 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 
 [^art_86-1]: Heute: das zuständige Dep. des BR (Art. 47 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997 – SR 172.010). Gegen die Entscheide des Dep. sowie der kantonalen Aufsichtsbehörden ist die Verwaltungsgerichtsbeschwerde an das BGer zulässig (Art. 97 ff. OG – SR 173.110).
 
-##### E. Familien- stiftungen und kirchliche Stiftungen
+##### E. Familienstiftungen und kirchliche Stiftungen
 
 ###### Art. 87 <a id="art-87"></a>
 
@@ -1060,7 +1060,7 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 - 1. die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1),
 - 2. die zusätzlichen Einkäufe für den Vorbezug der Altersleistung (Art. 13*a* Abs. 8[^art_89bis-7]),
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*),
-- 4. die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2 und 3),
+- 4. [^art_89bis-8] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4),
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41),
 - 6. die Verantwortlichkeit (Art. 52),
 - 7. die Kontrolle (Art. 53),
@@ -1079,7 +1079,7 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 - 20. die Strafbestimmungen (Art. 75–79),
 - 21. den Einkauf (Art. 79*b*),
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*),
-- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-8]
+- 23. die Information der Versicherten (Art. 86*b*).[^art_89bis-9]
 
 [^art_89bis-1]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379 381; BBl 1956 II 825).
 [^art_89bis-2]: SR 220
@@ -1088,7 +1088,8 @@ Die zuständige kantonale Behörde oder, wo die Stiftung unter der Aufsicht des 
 [^art_89bis-5]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996 (AS 1996 3067; BBl 1996 I 564 580).
 [^art_89bis-6]: SR 831.40
 [^art_89bis-7]: Art. 13*a* tritt mit einer 11. AHV-Revision in Kraft.
-[^art_89bis-8]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637).
+[^art_89bis-8]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635 4638; BBl 2003 6399).
+[^art_89bis-9]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (SR 831.40). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10-12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17-20 und 23 in Kraft seit 1. April 2004, Ziff. 3-5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677 1700; BBl 2000 2637).
 
 ## Zweiter Teil: Das Familienrecht
 
@@ -1144,7 +1145,7 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 ###### B. Ehehindernisse
 
-###### I. Verwandtschaft und Stiefkind- verhältnis
+###### I. Verwandtschaft und Stiefkindverhältnis
 
 ###### Art. 95 <a id="art-95"></a>
 
@@ -1362,7 +1363,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ##### Zweiter Abschnitt: Die Ehetrennung
 
-###### A. Voraus- setzungen und Verfahren
+###### A. Voraussetzungen und Verfahren
 
 ###### Art. 117 <a id="art-117"></a>
 
@@ -1412,7 +1413,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ###### I. Vor Eintritt eines Vorsorgefalls
 
-###### 1. Teilung der Austritts- leistungen
+###### 1. Teilung der Austrittsleistungen
 
 ###### Art. 122 <a id="art-122"></a>
 
@@ -1440,7 +1441,7 @@ Verlangt ein Ehegatte die Scheidung nach Getrenntleben oder wegen Unzumutbarkeit
 
 ###### E. Nachehelicher Unterhalt
 
-###### I. Voraus- setzungen
+###### I. Voraussetzungen
 
 ###### Art. 125 <a id="art-125"></a>
 
@@ -1505,7 +1506,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>2</sup> Vorbehältlich einer anderen Vereinbarung entfällt sie auch bei Wiederverheiratung der berechtigten Person.
 
-###### IV. Voll- streckung
+###### IV. Vollstreckung
 
 ###### 1. Inkassohilfe und Vorschüsse
 
@@ -1517,7 +1518,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
-###### 2. Anweisungen an die Schuldner und Sicher- stellung
+###### 2. Anweisungen an die Schuldner und Sicherstellung
 
 ###### Art. 132 <a id="art-132"></a>
 
@@ -1562,7 +1563,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 [^art_135-1]: SR 272
 [^art_135-2]: Eingefügt durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (SR 272).
 
-###### B. Rechts- hängigkeit
+###### B. Rechtshängigkeit
 
 ###### Art. 136 <a id="art-136"></a>
 
@@ -1596,7 +1597,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 <sup>3</sup> Wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist, kann weder Zeugnis ablegen noch Auskunftsperson sein.
 
-###### F. Genehmigung der Verein- barung
+###### F. Genehmigung der Vereinbarung
 
 ###### Art. 140 <a id="art-140"></a>
 
@@ -1664,7 +1665,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### III. Vertretung des Kindes
 
-###### 1. Voraus- setzungen
+###### 1. Voraussetzungen
 
 ###### Art. 146 <a id="art-146"></a>
 
@@ -1690,7 +1691,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 ###### K. Rechtsmittel
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 148 <a id="art-148"></a>
 
@@ -1710,7 +1711,7 @@ Werden durch Vereinbarung oder Urteil Unterhaltsbeiträge festgelegt, so ist anz
 
 *Aufgehoben*
 
-#### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im allgemeinen
+#### Fünfter Titel:[^fünfter_titel_die_wirkungen_der_ehe_im_a-1] Die Wirkungen der Ehe im Allgemeinen
 
 [^fünfter_titel_die_wirkungen_der_ehe_im_a-1]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122; SR 210.1 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8*b* des SchlT hiernach.
 
@@ -1748,7 +1749,7 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 ##### E. Unterhalt der Familie
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 163 <a id="art-163"></a>
 
@@ -1795,9 +1796,9 @@ Die Ehegatten bestimmen gemeinsam die eheliche Wohnung.
 
 Bei der Wahl und Ausübung seines Berufes oder Gewerbes nimmt jeder Ehegatte auf den andern und das Wohl der ehelichen Gemeinschaft Rücksicht.
 
-##### H. Rechts- geschäfte der Ehegatten
+##### H. Rechtsgeschäfte der Ehegatten
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 168 <a id="art-168"></a>
 
@@ -1831,7 +1832,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 ###### II. Gerichtliche Massnahmen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 172 <a id="art-172"></a>
 
@@ -1843,7 +1844,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 ###### 2. Während des Zusammenlebens
 
-###### a. Geld- leistungen
+###### a. Geldleistungen
 
 ###### Art. 173 <a id="art-173"></a>
 
@@ -1853,7 +1854,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>3</sup> Die Leistungen können für die Zukunft und für das Jahr vor Einreichung des Begehrens gefordert werden.
 
-###### b. Entzug der Vertretungs- befugnis
+###### b. Entzug der Vertretungsbefugnis
 
 ###### Art. 174 <a id="art-174"></a>
 
@@ -1891,7 +1892,7 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so kann das Gericht dessen Schuldner anweisen, ihre Zahlungen ganz oder teilweise dem andern Ehegatten zu leisten.
 
-###### 5. Beschränkungen der Ver- fügungsbefugnis
+###### 5. Beschränkungen der Verfügungsbefugnis
 
 ###### Art. 178 <a id="art-178"></a>
 
@@ -2019,7 +2020,7 @@ Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betriebe
 
 <sup>2</sup> Die Ehegatten können durch Ehevertrag Errungenschaftsbeteiligung vereinbaren.
 
-###### III. Güterrecht- liche Auseinander- setzung
+###### III. Güterrechtliche Auseinandersetzung
 
 ###### Art. 192 <a id="art-192"></a>
 
@@ -2059,7 +2060,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 ###### A. Eigentumsverhältnisse
 
-###### I. Zusammen- setzung
+###### I. Zusammensetzung
 
 ###### Art. 196 <a id="art-196"></a>
 
@@ -2144,7 +2145,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 ###### II. Rücknahme von Vermögenswerten und Regelung der Schulden
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 205 <a id="art-205"></a>
 
@@ -2154,7 +2155,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>3</sup> Die Ehegatten regeln ihre gegenseitigen Schulden.
 
-###### 2. Mehrwert- anteil des Ehe- gatten
+###### 2. Mehrwertanteil des Ehegatten
 
 ###### Art. 206 <a id="art-206"></a>
 
@@ -2174,7 +2175,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Die Kapitalleistung, die ein Ehegatte von einer Vorsorgeeinrichtung oder wegen Arbeitsunfähigkeit erhalten hat, wird im Betrag des Kapitalwertes der Rente, die dem Ehegatten bei Auflösung des Güterstandes zustünde, dem Eigengut zugerechnet.
 
-###### 2. Hinzu- rechnung
+###### 2. Hinzurechnung
 
 ###### Art. 208 <a id="art-208"></a>
 
@@ -2185,7 +2186,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Bei Streitigkeiten über solche Zuwendungen oder Entäusserungen kann das Urteil dem begünstigten Dritten entgegengehalten werden, wenn ihm der Streit verkündet worden ist.
 
-###### 3. Ersatz- forderungen zwischen Errungenschaft und Eigengut
+###### 3. Ersatzforderungen zwischen Errungenschaft und Eigengut
 
 ###### Art. 209 <a id="art-209"></a>
 
@@ -2203,7 +2204,7 @@ Jeder Ehegatte haftet für seine Schulden mit seinem gesamten Vermögen.
 
 <sup>2</sup> Ein Rückschlag wird nicht berücksichtigt.
 
-###### IV. Wert- bestimmung
+###### IV. Wertbestimmung
 
 ###### 1. Verkehrswert
 
@@ -2213,7 +2214,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 ###### 2. Ertragswert
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 212 <a id="art-212"></a>
 
@@ -2251,7 +2252,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 ###### 2. Nach Vertrag
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 216 <a id="art-216"></a>
 
@@ -2259,7 +2260,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Solche Vereinbarungen dürfen die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.
 
-###### b. Bei Scheidung, Trennung, Ungültig- erklärung der Ehe oder gerichtlicher Gütertrennung
+###### b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung
 
 ###### Art. 217 <a id="art-217"></a>
 
@@ -2530,7 +2531,7 @@ Im Übrigen gelten die Bestimmungen über die Teilung von Miteigentum und die Du
 
 ###### A. Verwaltung, Nutzung und Verfügung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 247 <a id="art-247"></a>
 
@@ -2574,7 +2575,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 [^erster_abschnitt_allgemeine_bestimmungen-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### A. Entstehung des Kindes- verhältnisses im Allgemeinen
+###### A. Entstehung des Kindesverhältnisses im Allgemeinen
 
 ###### Art. 252[^art_252-1] <a id="art-252"></a>
 
@@ -2586,7 +2587,7 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 [^art_252-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### B. Feststellung und Anfechtung des Kindes- verhältnisses
+###### B. Feststellung und Anfechtung des Kindesverhältnisses
 
 ###### I. ...
 
@@ -2837,7 +2838,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 [^art_264a-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 [^art_264a-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### III. Einzel- adoption
+###### III. Einzeladoption
 
 ###### Art. 264*b*[^art_264b-1] <a id="art-264b"></a>
 
@@ -2887,7 +2888,7 @@ Ein Kind darf adoptiert werden, wenn ihm die künftigen Adoptiveltern während w
 
 ###### 3. Absehen von der Zustimmung
 
-###### a. Voraus- setzungen
+###### a. Voraussetzungen
 
 ###### Art. 265*c*[^art_265c-1] <a id="art-265c"></a>
 
@@ -2928,7 +2929,7 @@ Von der Zustimmung eines Elternteils kann abgesehen werden,
 
 ###### C. Wirkung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 267[^art_267-1] <a id="art-267"></a>
 
@@ -2950,7 +2951,7 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 ###### D. Verfahren
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 268[^art_268-1] <a id="art-268"></a>
 
@@ -2978,7 +2979,7 @@ Das unmündige Kind erhält anstelle seines bisherigen das Kantons- und Gemeinde
 
 ###### Art. 268*b*[^art_268b-1] <a id="art-268b"></a>
 
-Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekanntgegeben werden.
+Die Adoptiveltern dürfen ohne ihre Zustimmung den Eltern des Kindes nicht bekannt gegeben werden.
 
 [^art_268b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
@@ -3026,7 +3027,7 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 [^art_269b-1]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819 2829; BBl 1971 I 1200).
 
-###### F. Adoptiv- kindervermittlung
+###### F. Adoptivkindervermittlung
 
 ###### Art. 269*c*[^art_269c-1] <a id="art-269c"></a>
 
@@ -3206,7 +3207,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ###### III. Vorsorgliche Massregeln
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 281[^art_281-1] <a id="art-281"></a>
 
@@ -3331,7 +3332,7 @@ Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das Gericht ihre 
 
 [^art_291-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### III. Sicher- stellung
+###### III. Sicherstellung
 
 ###### Art. 292[^art_292-1] <a id="art-292"></a>
 
@@ -3379,9 +3380,9 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 [^dritter_abschnitt_die_elterliche_sorge-1]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237 264; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### A. Voraus- setzungen
+###### A. Voraussetzungen
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 296[^art_296-1] <a id="art-296"></a>
 
@@ -3405,7 +3406,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ###### III. Unverheiratete Eltern
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 298[^art_298-1] <a id="art-298"></a>
 
@@ -3445,7 +3446,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### B. Inhalt
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 301[^art_301-1] <a id="art-301"></a>
 
@@ -3487,7 +3488,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### 1. Dritten gegenüber
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 304[^art_304-1] <a id="art-304"></a>
 
@@ -3501,7 +3502,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 [^art_304-2]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 [^art_304-3]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### b. Handlungs- fähigkeit des Kindes
+###### b. Handlungsfähigkeit des Kindes
 
 ###### Art. 305[^art_305-1] <a id="art-305"></a>
 
@@ -3538,7 +3539,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### II. Beistandschaft
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 308[^art_308-1] <a id="art-308"></a>
 
@@ -3576,7 +3577,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ###### IV. Entziehung der elterlichen Sorge
 
-###### 1. durch die vormundschaftliche Aufsichts- behörde
+###### 1. durch die vormundschaftliche Aufsichtsbehörde
 
 ###### Art. 311[^art_311-1] <a id="art-311"></a>
 
@@ -3614,7 +3615,7 @@ Die Vormundschaftsbehörde entzieht die elterliche Sorge:
 
 ###### VI. Verfahren
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 314[^art_314-1] <a id="art-314"></a>
 
@@ -3640,7 +3641,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 ###### VII. Zuständigkeit
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 315[^art_315-1] <a id="art-315"></a>
 
@@ -3652,7 +3653,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 [^art_315-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### 2. In eherecht- lichen Verfahren
+###### 2. In eherechtlichen Verfahren
 
 ###### a. Zuständigkeit des Gerichts
 
@@ -3683,7 +3684,7 @@ Das Verfahren wird durch das kantonale Recht geordnet unter Vorbehalt folgender 
 
 [^art_315b-1]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### VIII. Pflege-£ kinderaufsicht
+###### VIII. Pflegekinderaufsicht
 
 ###### Art. 316[^art_316-1] <a id="art-316"></a>
 
@@ -3762,7 +3763,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 [^art_322-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### III. Arbeits- erwerb, Berufs- und Gewerbevermögen
+###### III. Arbeitserwerb, Berufs- und Gewerbevermögen
 
 ###### Art. 323[^art_323-1] <a id="art-323"></a>
 
@@ -3772,7 +3773,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 [^art_323-1]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### E. Schutz des Kindes-£ vermögens
+###### E. Schutz des Kindesvermögens
 
 ###### I. Geeignete Massnahmen
 
@@ -3834,7 +3835,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 [^art_328-1]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1).
 
-###### B. Umfang und Geltend- machung des Anspruches
+###### B. Umfang und Geltendmachung des Anspruches
 
 ###### Art. 329 <a id="art-329"></a>
 
@@ -3847,7 +3848,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 [^art_329-1]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 [^art_329-2]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237 264; BBl 1974 II 1).
 
-###### C. Unterhalt von Findel- kindern
+###### C. Unterhalt von Findelkindern
 
 ###### Art. 330 <a id="art-330"></a>
 
@@ -3857,7 +3858,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Zweiter Abschnitt: Die Hausgewalt
 
-###### A. Voraus- setzung
+###### A. Voraussetzung
 
 ###### Art. 331 <a id="art-331"></a>
 
@@ -3892,7 +3893,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ###### III. Forderung der Kinder und Grosskinder
 
-###### 1. Voraus- setzungen
+###### 1. Voraussetzungen
 
 ###### Art. 334[^art_334-1] <a id="art-334"></a>
 
@@ -3902,7 +3903,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 [^art_334-1]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93 102; BBl 1970 I 805, 1971 I 737).
 
-###### 2. Geltend- machung
+###### 2. Geltendmachung
 
 ###### Art. 334bis[^art_334bis-1] <a id="art-334bis"></a>
 
@@ -3916,7 +3917,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 ##### Dritter Abschnitt: Das Familienvermögen
 
-###### A. Familien- stiftungen
+###### A. Familienstiftungen
 
 ###### Art. 335 <a id="art-335"></a>
 
@@ -3964,7 +3965,7 @@ Der Vertrag über die Begründung einer Gemeinderschaft bedarf zu seiner Gültig
 
 ###### 2. Leitung und Vertretung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 340 <a id="art-340"></a>
 
@@ -4006,7 +4007,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 - 4. wenn ein Gemeinder in Konkurs geraten ist;
 - 5. auf Verlangen eines Gemeinders aus wichtigen Gründen.
 
-###### 2. Kündigung, Zahlungs- unfähigkeit, Heirat
+###### 2. Kündigung, Zahlungsunfähigkeit, Heirat
 
 ###### Art. 344 <a id="art-344"></a>
 
@@ -4030,7 +4031,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>2</sup> Ihre Durchführung darf nicht zur Unzeit verlangt werden.
 
-###### V. Ertrags- gemeinderschaft
+###### V. Ertragsgemeinderschaft
 
 ###### 1. Inhalt
 
@@ -4064,7 +4065,7 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 [^art_359-1]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### Art. 360 <a id="art-360"></a>
 
@@ -4080,7 +4081,7 @@ Vormundschaftliche Organe sind: die vormundschaftlichen Behörden, der Vormund u
 
 <sup>2</sup> Die Kantone bestimmen diese Behörden und ordnen, wo zwei Instanzen der Aufsichtsbehörde vorgesehen sind, die Zuständigkeit dieser Instanzen.
 
-###### II. Familien- vormundschaft
+###### II. Familienvormundschaft
 
 ###### 1. Zulässigkeit und Bedeutung
 
@@ -4105,11 +4106,11 @@ Die Familienvormundschaft wird auf Antrag von zwei nahen handlungsfähigen Verwa
 
 <sup>1</sup> Der Familienrat wird von der Aufsichtsbehörde aus wenigstens drei zur Besorgung einer Vormundschaft geeigneten Verwandten[^art_364-1] des Bevormundeten auf je vier Jahre zusammengesetzt.
 
-<sup>2</sup> Der Ehegatte des Bevormundeten kann dem Familienrat an gehören.
+<sup>2</sup> Der Ehegatte des Bevormundeten kann dem Familienrat angehören.
 
 [^art_364-1]: Im französischen Text «parents ou alliés» (Verwandten oder Verschwägerten).
 
-###### 4. Sicherheits- leistung
+###### 4. Sicherheitsleistung
 
 ###### Art. 365 <a id="art-365"></a>
 
@@ -4153,7 +4154,7 @@ Die Aufsichtsbehörde kann die Familienvormundschaft jederzeit aufheben, wenn de
 
 <sup>2</sup> Die Verwaltungsbehörden und Gerichte haben der zuständigen Behörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von dem Eintritt eines solchen Bevormundungsfalles Kenntnis erhalten.
 
-###### II. Verschwendung, Trunksucht, laster- hafter Lebenswandel, Misswirtschaft
+###### II. Verschwendung, Trunksucht, lasterhafter Lebenswandel, Misswirtschaft
 
 ###### Art. 370 <a id="art-370"></a>
 
@@ -4175,7 +4176,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ###### C. Verfahren
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 373 <a id="art-373"></a>
 
@@ -4183,7 +4184,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
 
-###### II. Anhörung und Begut- achtung
+###### II. Anhörung und Begutachtung
 
 ###### Art. 374 <a id="art-374"></a>
 
@@ -4191,7 +4192,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>2</sup> Die Entmündigung wegen Geisteskrankheit oder Geistesschwäche darf nur nach Einholung des Gutachtens von Sachverständigen erfolgen, das sich auch über die Zulässigkeit einer vorgängigen Anhörung des zu Entmündigenden auszusprechen hat.
 
-###### III. Veröffent- lichung
+###### III. Veröffentlichung
 
 ###### Art. 375 <a id="art-375"></a>
 
@@ -4205,7 +4206,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ##### Dritter Abschnitt: Die Zuständigkeit
 
-###### A. Bevor- mundung am Wohnsitze
+###### A. Bevormundung am Wohnsitze
 
 ###### Art. 376 <a id="art-376"></a>
 
@@ -4223,7 +4224,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die Bevormundung ist in diesem Falle am neuen Wohnsitze zu veröffentlichen.
 
-###### C. Rechte des Heimat- kantons
+###### C. Rechte des Heimatkantons
 
 ###### Art. 378 <a id="art-378"></a>
 
@@ -4235,9 +4236,9 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 ##### Vierter Abschnitt: Die Bestellung des Vormundes
 
-###### A. Voraus- setzungen
+###### A. Voraussetzungen
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 379 <a id="art-379"></a>
 
@@ -4247,7 +4248,7 @@ Einer mündigen Person kann auf ihr Begehren ein Vormund gegeben werden, wenn si
 
 <sup>3</sup> Die gemeinsame Führung einer Vormundschaft kann jedoch mehreren Personen nur mit ihrem Einverständnis übertragen werden.
 
-###### II. Vorrecht der Verwandten und des Ehe- gatten
+###### II. Vorrecht der Verwandten und des Ehegatten
 
 ###### Art. 380 <a id="art-380"></a>
 
@@ -4329,7 +4330,7 @@ Zu dem Amte sind nicht wählbar:
 
 ###### IV. Ablehnung und Anfechtung
 
-###### 1. Geltend- machung
+###### 1. Geltendmachung
 
 ###### Art. 388 <a id="art-388"></a>
 
@@ -4437,7 +4438,7 @@ Einer mündigen Person kann auf ihr Begehren ein Beistand gegeben werden, wenn d
 
 [^sechster_abschnitt_die_fürsorgerische_fr-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
 
-###### A. Voraus- setzungen
+###### A. Voraussetzungen
 
 ###### Art. 397*a*[^art_397a-1] <a id="art-397a"></a>
 
@@ -4481,7 +4482,7 @@ Die vormundschaftliche Behörde am Aufenthaltsort und die andern vom kantonalen 
 
 ###### E. Verfahren in den Kantonen
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 397*e*[^art_397e-1] <a id="art-397e"></a>
 
@@ -4577,7 +4578,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 ###### 1. Bei Unmündigkeit
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 405 <a id="art-405"></a>
 
@@ -4609,7 +4610,7 @@ Findet sich in dem Vermögen ein Geschäft, ein Gewerbe od. dgl., so hat die Vor
 
 ###### II. Vertretung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 407 <a id="art-407"></a>
 
@@ -4705,7 +4706,7 @@ Der Vormund hat Anspruch auf eine Entschädigung, die aus dem Vermögen des Bevo
 
 Wird dem Beistand die Besorgung einer einzelnen Angelegenheit übertragen, so hat er die Anweisungen der Vormundschaftsbehörde genau zu beobachten.
 
-###### II. Für Ver- mögensver- waltung
+###### II. Für Vermögensverwaltung
 
 ###### Art. 419 <a id="art-419"></a>
 
@@ -4795,7 +4796,7 @@ Ist ein Geschäft ohne die vom Gesetze verlangte Zustimmung der zuständigen vor
 
 ##### Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### I. Vormund und Behörden
 
@@ -4811,7 +4812,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Es bleibt jedoch den Kantonen vorbehalten, hinter dem Vormund und der Vormundschaftsbehörde vorerst die beteiligten Gemeinden oder Kreise haften zu lassen.
 
-###### B. Voraus- setzung
+###### B. Voraussetzung
 
 ###### I. Betreffend die Mitglieder einer Behörde
 
@@ -4831,7 +4832,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>3</sup> Aus Arglist haften alle verantwortlichen Personen unmittelbar und solidarisch.
 
-###### C. Fürsorge- rische Freiheitsentziehung
+###### C. Fürsorgerische Freiheitsentziehung
 
 ###### Art. 429*a*[^art_429a-1] <a id="art-429a"></a>
 
@@ -4841,7 +4842,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 [^art_429a-1]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978, in Kraft seit 1. Jan. 1981 (AS 1980 31 35; BBl 1977 III 1).
 
-###### D. Geltend- machung
+###### D. Geltendmachung
 
 ###### Art. 430 <a id="art-430"></a>
 
@@ -4885,7 +4886,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 ###### II. Verfahren
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 434 <a id="art-434"></a>
 
@@ -4893,7 +4894,7 @@ Der Vormund und die Mitglieder der vormundschaftlichen Behörden haben bei der A
 
 <sup>2</sup> Die Weiterziehung an das Bundesgericht bleibt vorbehalten.
 
-###### 2. Veröffent- lichung
+###### 2. Veröffentlichung
 
 ###### Art. 435 <a id="art-435"></a>
 
@@ -4925,7 +4926,7 @@ Die Aufhebung einer auf eigenes Begehren des Bevormundeten angeordneten Vormunds
 
 ###### D. Im Falle der Beistandschaft
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 439 <a id="art-439"></a>
 
@@ -5292,7 +5293,7 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 ##### Dritter Abschnitt: Die Verfügungsarten
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### Art. 481 <a id="art-481"></a>
 
@@ -5462,7 +5463,7 @@ Ist der Erblasser zur Zeit der Eröffnung des Erbganges zahlungsunfähig, und we
 
 ###### I. Errichtung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 498 <a id="art-498"></a>
 
@@ -5671,7 +5672,7 @@ Tritt für den Erblasser nach Errichtung einer Verfügung von Todes wegen eine B
 
 ###### II. Bei Formmangel
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 520 <a id="art-520"></a>
 
@@ -5703,7 +5704,7 @@ Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr,
 
 ###### I. Voraussetzungen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 522 <a id="art-522"></a>
 
@@ -5727,7 +5728,7 @@ Enthält eine Verfügung von Todes wegen Zuwendungen an mehrere pflichtteilsbere
 
 ###### II. Wirkung
 
-###### 1. Herabsetzung im allgemeinen
+###### 1. Herabsetzung im Allgemeinen
 
 ###### Art. 525 <a id="art-525"></a>
 
@@ -5804,7 +5805,7 @@ Der Herabsetzung unterliegen in erster Linie die Verfügungen von Todes wegen un
 
 <sup>1</sup> Überträgt der Erblasser sein Vermögen bei Lebzeiten auf den Vertragserben, so kann dieser ein öffentliches Inventar aufnehmen lassen.
 
-<sup>2</sup> Hat der Erblasser nicht alles Vermögen übertragen oder nach der Übertragung Vermögen erworben, so bezieht sich der Vertrag unter Vorbehalt einer andere Anordnung nur auf das übertragene Vermögen.
+<sup>2</sup> Hat der Erblasser nicht alles Vermögen übertragen oder nach der Übertragung Vermögen erworben, so bezieht sich der Vertrag unter Vorbehalt einer anderen Anordnung nur auf das übertragene Vermögen.
 
 <sup>3</sup> Soweit die Übergabe bei Lebzeiten stattgefunden hat, gehen Rechte und Pflichten aus dem Vertrag unter Vorbehalt einer anderen Anordnung auf die Erben des eingesetzten Erben über.
 
@@ -5971,7 +5972,7 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 ##### Erster Abschnitt: Die Sicherungsmassregeln
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### Art. 551 <a id="art-551"></a>
 
@@ -6006,7 +6007,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### D. Erbschaftsverwaltung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 554 <a id="art-554"></a>
 
@@ -6137,7 +6138,7 @@ Die Siegelung der Erbschaft wird in den Fällen angeordnet, für die das kantona
 
 ###### 2. Befristung
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 567 <a id="art-567"></a>
 
@@ -6189,7 +6190,7 @@ Ist ein Inventar als Sicherungsmassregel aufgenommen worden, so beginnt die Fris
 
 ###### IV. Ausschlagung aller nächsten Erben
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 573 <a id="art-573"></a>
 
@@ -6499,7 +6500,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 ##### Zweiter Abschnitt: Die Teilungsart
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### Art. 607 <a id="art-607"></a>
 
@@ -7101,7 +7102,7 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ###### 4. Bodenverschiebung
 
-###### a. im allgemeinen
+###### a. im Allgemeinen
 
 ###### Art. 660 <a id="art-660"></a>
 
@@ -7310,7 +7311,7 @@ Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreite
 
 ###### B. Beschränkungen
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 680 <a id="art-680"></a>
 
@@ -7545,7 +7546,7 @@ An die Kosten der Vorrichtungen zur Ausübung der nachbarrechtlichen Befugnisse 
 
 ###### V. Öffentlichrechtliche Beschränkungen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 702 <a id="art-702"></a>
 
@@ -7602,7 +7603,7 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 <sup>2</sup> In den andern Fällen kann diese Wiederherstellung nur verlangt werden, wo besondere Umstände sie rechtfertigen.
 
-###### IV. Quellen- gemeinschaft
+###### IV. Quellengemeinschaft
 
 ###### Art. 708 <a id="art-708"></a>
 
@@ -7883,7 +7884,7 @@ Gegenstand des Fahrniseigentums sind die ihrer Natur nach beweglichen körperlic
 
 ###### 2. Eigentumsvorbehalt
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 715 <a id="art-715"></a>
 
@@ -8084,7 +8085,7 @@ Der Eigentümer ist befugt, auf seinem Grundstück zugunsten eines andern ihm ge
 
 ###### II. Untergang
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 734 <a id="art-734"></a>
 
@@ -8110,7 +8111,7 @@ Jede Grunddienstbarkeit geht unter mit der Löschung des Eintrages sowie mit dem
 
 ###### I. Umfang
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 737 <a id="art-737"></a>
 
@@ -8200,7 +8201,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 ###### II. Entstehung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 746 <a id="art-746"></a>
 
@@ -8280,7 +8281,7 @@ Die Ersatzansprüche des Eigentümers wegen Veränderung oder Wertverminderung d
 
 ###### 1. Rechte des Nutzniessers
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 755 <a id="art-755"></a>
 
@@ -8470,7 +8471,7 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 ###### B. Wohnrecht
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 776 <a id="art-776"></a>
 
@@ -8678,7 +8679,7 @@ Wird eine Grundlast zum Zwecke der Sicherung einer Geldforderung begründet, so 
 
 ###### II. Untergang
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 786 <a id="art-786"></a>
 
@@ -9372,7 +9373,7 @@ Die Formen des Schuldbriefes und der Gült werden durch Verordnung des Bundesrat
 
 ###### Art. 860 <a id="art-860"></a>
 
-<sup>1</sup> Bei der Errichtung eines Schuldbriefes oder einer Gült kann ein Bevollmächtigter bestellt werden, der die Zahlungen zu leisten und zu empfangen, Mitteilungen entgegenzunehmen, Pfandentlassungen zu gewähren und im allgemeinen die Rechte der Gläubiger wie des Schuldners und Eigentümers mit aller Sorgfalt und Unparteilichkeit zu wahren hat.
+<sup>1</sup> Bei der Errichtung eines Schuldbriefes oder einer Gült kann ein Bevollmächtigter bestellt werden, der die Zahlungen zu leisten und zu empfangen, Mitteilungen entgegenzunehmen, Pfandentlassungen zu gewähren und im Allgemeinen die Rechte der Gläubiger wie des Schuldners und Eigentümers mit aller Sorgfalt und Unparteilichkeit zu wahren hat.
 
 <sup>2</sup> Der Name des Bevollmächtigten ist im Grundbuch und auf den Pfandtiteln anzumerken.
 
@@ -9507,7 +9508,7 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 
 ###### B. Ausgabe von Schuldbriefen und Gülten in Serien
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 876 <a id="art-876"></a>
 
@@ -9714,7 +9715,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 ##### Zweiter Abschnitt: Das Pfandrecht an Forderungen und andern Rechten
 
-###### A. Im allgemeinen
+###### A. Im Allgemeinen
 
 ###### Art. 899 <a id="art-899"></a>
 
@@ -10086,13 +10087,20 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### I. Bestand
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 942 <a id="art-942"></a>
 
 <sup>1</sup> Über die Rechte an den Grundstücken wird ein Grundbuch geführt.
 
 <sup>2</sup> Das Grundbuch besteht aus dem Hauptbuch und den das Hauptbuch ergänzenden Plänen, Liegenschaftsverzeichnissen, Belegen, Liegenschaftsbeschreibungen und dem Tagebuche.
+
+<sup>3</sup> Das Grundbuch kann auf Papier oder mittels Informatik geführt werden.[^art_942-1]
+
+<sup>4</sup> Bei der Grundbuchführung mittels Informatik kommen die Rechtswirkungen den im System ordnungsgemäss gespeicherten und auf den Geräten des Grundbuchamtes durch technische Hilfsmittel in Schrift und Zahlen lesbaren oder in Plänen dargestellten Daten zu.[^art_942-2]
+
+[^art_942-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
+[^art_942-2]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ###### 2. Aufnahme
 
@@ -10167,21 +10175,33 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 ###### 4. Verordnungen
 
+###### a. Im Allgemeinen
+
 ###### Art. 949 <a id="art-949"></a>
 
 <sup>1</sup> Der Bundesrat stellt die Formulare für das Grundbuch auf, erlässt die nötigen Verordnungen und kann zur Regelung des Grundbuchwesens die Führung von Hilfsregistern vorschreiben.
 
 <sup>2</sup> Die Kantone sind ermächtigt, über die Eintragung der dinglichen Rechte an Grundstücken, die dem kantonalen Rechte unterstellt bleiben, besondere Vorschriften aufzustellen, die jedoch zu ihrer Gültigkeit der Genehmigung des Bundes bedürfen.
 
-###### 4bis. Andere technische Hilfsmittel
+###### b. Bei Führung des Grundbuchs mittels Informatik
 
 ###### Art. 949*a*[^art_949a-1] <a id="art-949a"></a>
 
-<sup>1</sup> Der Bundesrat kann einen Kanton ermächtigen, das Grundbuch mit elektronischer Datenverarbeitung zu führen.
+<sup>1</sup> Ein Kanton, der das Grundbuch mittels Informatik führen will, bedarf einer Ermächtigung des Eidgenössischen Justiz- und Polizeidepartements.
 
-<sup>2</sup> Der Bundesrat bestimmt die Voraussetzungen und legt die Anforderungen an eine solche Grundbuchführung fest.
+<sup>2</sup> Der Bundesrat regelt:
 
-[^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+- 1. das Ermächtigungsverfahren;
+- 2. den Umfang und die technischen Einzelheiten der Grundbuchführung mittels Informatik, insbesondere den Vorgang, durch welchen die Eintragungen rechtswirksam werden;
+- 3. ob und unter welchen Voraussetzungen der Geschäftsverkehr mit dem Grundbuchamt auf elektronischem Weg zulässig ist;
+- 4. ob und unter welchen Voraussetzungen die ohne Interessennachweis einsehbaren Daten des Hauptbuches der Öffentlichkeit zur Verfügung gestellt werden;
+- 5. den Zugriff auf die Daten, die Aufzeichnung der Abfragen sowie die Voraussetzungen für den Entzug der Zugriffsberechtigung bei missbräuchlicher Anwendung;
+- 6. den Datenschutz;
+- 7. die langfristige Sicherung und die Archivierung von Daten.
+
+<sup>3</sup> Das Eidgenössische Justiz- und Polizeidepartement sowie das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport legen für das Grundbuch und für die amtliche Vermessung Datenmodelle und einheitliche Schnittstellen fest.
+
+[^art_949a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ###### 5. Grundbuchpläne
 
@@ -10378,7 +10398,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 ###### IV. Art der Eintragung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 967 <a id="art-967"></a>
 
@@ -10408,33 +10428,31 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ###### I. Auskunftserteilung und Einsichtnahme
 
-###### Art. 970 <a id="art-970"></a>
+###### Art. 970[^art_970-1] <a id="art-970"></a>
 
-<sup>1</sup> Jedermann ist berechtigt, darüber Auskunft zu erhalten, wer als Eigentümer eines Grundstücks im Grundbuch eingetragen ist.[^art_970-1]
+<sup>1</sup> Wer ein Interesse glaubhaft macht, hat Anspruch darauf, dass ihm Einsicht in das Grundbuch gewährt oder dass ihm daraus ein Auszug erstellt wird.
 
-<sup>2</sup> Wer ein Interesse glaubhaft macht, hat Anspruch darauf, dass ihm Einsicht in das Grundbuch gewährt oder dass ihm daraus ein Auszug erstellt wird.[^art_970-2]
+<sup>2</sup> Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende Daten des Hauptbuches zu erhalten:
 
-<sup>3</sup> Die Einwendung, dass jemand eine Grundbucheintragung nicht gekannt habe, ist ausgeschlossen.
+- 1. die Bezeichnung des Grundstücks und die Grundstücksbeschreibung;
+- 2. den Namen und die Identifikation des Eigentümers;
+- 3. die Eigentumsform und das Erwerbsdatum.
 
-[^art_970-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
-[^art_970-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+<sup>3</sup> Der Bundesrat bezeichnet weitere Angaben betreffend Dienstbarkeiten, Grundlasten und Anmerkungen, die ohne das Glaubhaftmachen eines Interesses öffentlich gemacht werden dürfen. Er beachtet dabei den Schutz der Persönlichkeit.
+
+<sup>4</sup> Die Einwendung, dass jemand eine Grundbucheintragung nicht gekannt habe, ist ausgeschlossen.
+
+[^art_970-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ###### II. Veröffentlichungen
 
 ###### Art. 970*a*[^art_970a-1] <a id="art-970a"></a>
 
-<sup>1</sup> Die Kantone veröffentlichen innert angemessener Frist den Erwerb des Eigentums an Grundstücken. Der Erwerb durch Erbgang wird nicht veröffentlicht.
+<sup>1</sup> Die Kantone können die Veröffentlichung des Erwerbs des Eigentums an Grundstücken vorsehen.
 
-<sup>2</sup> Die Veröffentlichung umfasst:
+<sup>2</sup> Nicht veröffentlichen dürfen sie die Gegenleistung bei einer Erbteilung, einem Erbvorbezug, einem Ehevertrag oder einer güterrechtlichen Auseinandersetzung.
 
-- a. die Nummer, die Fläche, die Art und die Ortsbezeichnung des Grundstücks sowie die Art der in der Liegenschaftsbeschreibung aufgeführten Gebäude;
-- b. die Namen und den Wohnort oder den Sitz der Personen, die das Eigentum veräussern und derjenigen, die es erwerben;
-- c. Das Datum des Eigentumserwerbs durch den Veräusserer;
-- d. bei Miteigentum den Anteil und bei Stockwerkeigentum die Wertquote.
-
-<sup>3</sup> Die Kantone können die Veröffentlichung weiterer Angaben, namentlich der Gegenleistung, vorsehen und auf die Veröffentlichung des Erwerbs kleiner Flächen sowie geringfügiger Anteile oder Wertquoten verzichten. Im Falle einer Erbteilung, eines Erbvorbezugs, eines Ehevertrags oder einer güterrechtlichen Auseinandersetzung dürfen nur die Angaben nach Absatz 2 veröffentlicht werden.
-
-[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404 1409; BBl 1988 III 953).
+[^art_970a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivil-gesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 ##### D. Wirkung
 
@@ -10448,7 +10466,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ###### II. Bedeutung der Eintragung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 972 <a id="art-972"></a>
 
@@ -10576,7 +10594,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 ###### Art. 6*a*[^art_6a-1] <a id="art-6a"></a>
 
-<sup>1</sup> Der Bundesrat regelt den Übergang von der bisherigen auf die elekt-ronische Registerführung.
+<sup>1</sup> Der Bundesrat regelt den Übergang von der bisherigen auf die elektronische Registerführung.
 
 <sup>2</sup> Der Bund übernimmt die Investitionskosten bis zu 5 Millionen Franken.
 
@@ -10680,7 +10698,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 ##### IIbis. Güterrecht der nach 1. Januar 1912 geschlossenen Ehen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 9*a*[^art_9a-1] <a id="art-9a"></a>
 
@@ -10746,7 +10764,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ###### 5. Ehevertrag
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 10[^art_10-1] <a id="art-10-2"></a>
 
@@ -10968,7 +10986,7 @@ Unterhaltsbeiträge, die vor dem Inkrafttreten des Bundesgesetzes vom 7. Oktober
 
 #### E. Sachenrecht
 
-##### I. Dingliche Rechte im allgemeinen
+##### I. Dingliche Rechte im Allgemeinen
 
 ###### Art. 17 <a id="art-17-2"></a>
 
@@ -11078,7 +11096,7 @@ Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten blei
 
 ###### 5. Rechte und Pflichten aus dem Grundpfand
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 26 <a id="art-26-2"></a>
 
@@ -11120,7 +11138,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 ###### 8. Einschränkung nach dem Schätzungswert
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 31 <a id="art-31-2"></a>
 
@@ -11140,7 +11158,7 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 ###### Art. 33 <a id="art-33-2"></a>
 
-<sup>1</sup> Die kantonalen Einführungsgesetze können feststellen, dass im allgemeinen oder in bestimmter Beziehung eine Grundpfandart des bisherigen Rechtes einer solchen des neuen Rechtes gleichzuhalten sei.
+<sup>1</sup> Die kantonalen Einführungsgesetze können feststellen, dass im Allgemeinen oder in bestimmter Beziehung eine Grundpfandart des bisherigen Rechtes einer solchen des neuen Rechtes gleichzuhalten sei.
 
 <sup>2</sup> Soweit dies geschieht, finden die Bestimmungen dieses Gesetzes mit dessen Inkrafttreten auch Anwendung auf solche kantonale Pfandrechte.
 
@@ -11506,7 +11524,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 ###### Art. 186 <a id="art-186-2"></a>
 
-<sup>1</sup> Die Gütertrennung infolge Konkurses beginnt mit der Ausstellung der Verlustscheine, wird aber in betreff des Vermögens, das die Ehegatten seit der Konkurseröffnung durch Erbgang oder auf andere Weise erworben haben, auf den Zeitpunkt des Erwerbes zurückbezogen.
+<sup>1</sup> Die Gütertrennung infolge Konkurses beginnt mit der Ausstellung der Verlustscheine, wird aber in Betreff des Vermögens, das die Ehegatten seit der Konkurseröffnung durch Erbgang oder auf andere Weise erworben haben, auf den Zeitpunkt des Erwerbes zurückbezogen.
 
 <sup>2</sup> Die gerichtliche Gütertrennung wird auf den Zeitpunkt der Anbringung des Begehrens zurückbezogen.
 
@@ -11548,7 +11566,7 @@ Der Richter hat die Gütertrennung auf Begehren eines Gläubigers anzuordnen, we
 
 ###### I. Entstehung
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 190 <a id="art-190-2"></a>
 
@@ -11668,7 +11686,7 @@ Mit der Schätzung kann unter Beobachtung der Vorschriften über den Ehevertrag 
 
 ###### 2. Der Ehefrau
 
-###### a. Im allgemeinen
+###### a. Im Allgemeinen
 
 ###### Art. 203 <a id="art-203-2"></a>
 
@@ -11886,7 +11904,7 @@ Während der Dauer der Gütergemeinschaft geht die Zwangsvollstreckung für die 
 
 ###### IV. Ersatzforderungen
 
-###### 1. Im allgemeinen
+###### 1. Im Allgemeinen
 
 ###### Art. 223 <a id="art-223-2"></a>
 
@@ -12087,7 +12105,7 @@ Bei der Teilung kann der überlebende Ehegatte verlangen, dass ihm auf Anrechnun
 
 ##### C. Haftung
 
-###### I. Im allgemeinen
+###### I. Im Allgemeinen
 
 ###### Art. 243 <a id="art-243-2"></a>
 
