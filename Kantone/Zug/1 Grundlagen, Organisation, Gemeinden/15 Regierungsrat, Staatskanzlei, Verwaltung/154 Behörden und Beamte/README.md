@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
 | [154.222](154.222%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Strassenunterhaltspersonals.md) | Reglement über die Nebenbezüge des Strassenunterhaltspersonals |  | 1997-07-01 | 1997-07-01 |
 | [154.223](154.223%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Personals%20des%20Kantonsforstamtes%20und%20des%20Amtes%20f%C3%BCr%20Fischerei%E2%80%A6.md) | Reglement über die Nebenbezüge des Personals des Kantonsforstamtes und des Amtes für Fischerei und Jagd |  | 1999-01-01 | 1999-01-01 |
