@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [0.192.120.282.1](0.192.120.282.1%20Vollzugsvereinbarung%20zum%20Abkommen%20mit%20der%20Internationalen%20Arbeitsorganisation%20zur%20Festlegung%E2%80%A6%20%281946%29.md) | Vollzugsvereinbarung vom 11. März 1946 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Internationalen Arbeitsorganisation zur Festlegung des rechtlichen Statutes dieser Organisation in der Schweiz |  | 1946-05-27 | 1946-05-27 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.41](0.192.122.41%20Rechtliches%20Statut%20des%20Internationalen%20Erziehungsamtes%20in%20der%20Schweiz%20%28mit%20Prot.%29.md) | Rechtliches Statut vom 15. November 1946 des Internationalen Erziehungsamtes in der Schweiz (mit Prot.) |  | 1946-11-15 | 1946-11-15 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.42](0.192.122.42%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Organisation%20f%C3%BCr%20Kernphysikalische%20Forschung%20zur%20Festlegung%E2%80%A6%20%281955%29.md) | Abkommen vom 11. Juni 1955 zwischen dem Schweizerischen Bundesrat und der Europäischen Organisation für Kernphysikalische Forschung zur Festlegung des rechtlichen Statuts dieser Organisation in der  Schweiz |  | 1955-05-03 | 1955-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
+| [0.192.122.421](0.192.122.421%20Briefwechsel%20mit%20der%20Europ%C3%A4ischen%20Organisation%20f%C3%BCr%20Kernphysikalische%20Forschung%E2%80%A6%20%281955%29.md) | Briefwechsel vom 11. Juni 1955 zwischen der Schweiz und der Europäischen Organisation für Kernphysikalische Forschung über die Auslegung des Abkommens vom 11. Juni 1955 zwischen denselben Vertragsparteien zur Festlegung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1955-06-11 | 1955-06-11 ([AS 1956 1087](https://fedlex.data.admin.ch/eli/oc/1956/1087_1167_1179)) |
 | [0.192.122.935](0.192.122.935%20Briefwechsel%20betreffend%20das%20rechtliche%20Statut%20in%20der%20Schweiz%20des%20Zwischenstaatlichen%20Komitees%E2%80%A6%20%281954%29.md) | Briefwechsel vom 7. April/3. Mai 1954 betreffend das rechtliche Statut in der Schweiz des Zwischenstaatlichen Komitees für Europäische Auswanderung |  | 1954-05-03 | 1954-05-03 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
