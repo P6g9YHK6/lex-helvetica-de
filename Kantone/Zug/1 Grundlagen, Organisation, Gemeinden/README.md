@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/) | Bürgerrecht, Niederlassung, Aufenthalt, Migration | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (2)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/122%20Niederlassung%2C%20Aufenthalt%2C%20Migration/">122</a> Niederlassung, Aufenthalt, Migration (1)</details> |
-| [15](15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/) | Regierungsrat, Staatskanzlei, Verwaltung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/151%20Regierungsrat/">151</a> Regierungsrat (1)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/153%20Verwaltungsorganisation/">153</a> Verwaltungsorganisation (1)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/154%20Beh%C3%B6rden%20und%20Beamte/">154</a> Behörden und Beamte (6)</details> |
+| [12](12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/) | Bürgerrecht, Niederlassung, Aufenthalt, Migration | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/121%20B%C3%BCrgerrecht/">121</a> Bürgerrecht (2)<br>📂 <a href="12%20B%C3%BCrgerrecht%2C%20Niederlassung%2C%20Aufenthalt%2C%20Migration/122%20Niederlassung%2C%20Aufenthalt%2C%20Migration/">122</a> Niederlassung, Aufenthalt, Migration (2)</details> |
+| [15](15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/) | Regierungsrat, Staatskanzlei, Verwaltung | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/151%20Regierungsrat/">151</a> Regierungsrat (2)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/153%20Verwaltungsorganisation/">153</a> Verwaltungsorganisation (1)<br>📂 <a href="15%20Regierungsrat%2C%20Staatskanzlei%2C%20Verwaltung/154%20Beh%C3%B6rden%20und%20Beamte/">154</a> Behörden und Beamte (8)</details> |
 | [16](16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/) | Gerichtsorganisation, Verwaltungsrechtspflege, Anwaltsrecht | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/161%20Gerichtsorganisation/">161</a> Gerichtsorganisation (3)<br>📂 <a href="16%20Gerichtsorganisation%2C%20Verwaltungsrechtspflege%2C%20Anwaltsrecht/163%20Anwaltsrecht/">163</a> Anwaltsrecht (1)</details> |
