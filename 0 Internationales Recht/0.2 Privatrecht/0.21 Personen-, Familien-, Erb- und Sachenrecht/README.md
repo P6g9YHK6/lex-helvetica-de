@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.211.112.417.2](0.211.112.417.2%20Erkl%C3%A4rung%20mit%20Belgien%20betreffend%20die%20Beglaubigung%20von%20Zivilstandsakten%20%281925%29.md) | Erklärung vom 3. September 1925 zwischen der Schweiz und Belgien betreffend die Beglaubigung von Zivilstandsakten |  | 1925-11-01 | 1925-11-01 ([AS 41 633](https://fedlex.data.admin.ch/eli/oc/41/633_655_649)) |
 | [0.211.112.491.1](0.211.112.491.1%20%C3%9Cbereinkommen%20mit%20den%20Bodensee-Uferstaaten%20betreffend%20das%20Verfahren%20bei%20Beurkundung%20von%20Geburts%E2%80%A6%20%281878%29.md) | Übereinkommen vom 29. November 1878 zwischen der Schweiz und den Bodensee-Uferstaaten  betreffend das Verfahren bei Beurkundung von Geburts- und Sterbefällen auf dem Bodensee oder wenn eine Leiche aus dem See aufgenommen wird |  | 1880-03-16 | 1880-03-16 ([AS 5 26](https://fedlex.data.admin.ch/eli/oc/5/26_26_26)) |
 | [0.211.231.022](0.211.231.022%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20in%20Vormundschaftssachen%20%281914%29.md) | Erklärung vom 26. Juni 1914 zwischen der Schweiz und dem Deutschen Reich über den Geschäftsverkehr in Vormundschaftssachen |  | 1914-10-01 | 1914-10-01 ([AS 30 277](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
