@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [222.10](222.10%20Miete%20und%20Pacht/) | Miete und Pacht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="222.10%20Miete%20und%20Pacht/222.137.1%20Verordnung%20%C3%BCber%20die%20Pachtkommission.md">222.137.1</a> Verordnung über die Pachtkommission</details> |
+| [222.10](222.10%20Miete%20und%20Pacht/) | Miete und Pacht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="222.10%20Miete%20und%20Pacht/222.131.1%20Dekret%20%C3%BCber%20die%20Miet%C3%A4mter.md">222.131.1</a> Dekret über die Mietämter<br>📄 <a href="222.10%20Miete%20und%20Pacht/222.137.1%20Verordnung%20%C3%BCber%20die%20Pachtkommission.md">222.137.1</a> Verordnung über die Pachtkommission</details> |
 | [222.15](222.15%20Arbeitsvertrag/) | Arbeitsvertrag | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="222.15%20Arbeitsvertrag/222.153.2%20Normalarbeitsvertrag/">222.153.2</a> Normalarbeitsvertrag (1)</details> |
