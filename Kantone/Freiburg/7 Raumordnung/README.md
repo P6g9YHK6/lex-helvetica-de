@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [72](72%20NATUR-%20und%20Heimatschutz/) | NATUR- und Heimatschutz - Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="72%20NATUR-%20und%20Heimatschutz/721%20Natur-%20und%20Heimatschutz/">721</a> Natur- und Heimatschutz (1)</details> |
 | [73](73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/) | Schutz Gegen FEUER- und Elementarschäden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="73%20Schutz%20Gegen%20FEUER-%20und%20Elementarsch%C3%A4den/732%20Versicherungen/">732</a> Versicherungen (2)</details> |
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (1)</details> |
 | [75](75%20%C3%96ffentliche%20Sachen/) | Öffentliche Sachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20%C3%96ffentliche%20Sachen/750%20Allgemeine%20Bestimmungen/">750</a> Allgemeine Bestimmungen (2)</details> |
