@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [215.392.1](215.392.1%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Sargans.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Sargans |  | 1988-06-09 | 1988-06-09 |
 | [215.393.2](215.393.2%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Sportanlage%20Rietstein%20in%20Wattwil.md) | Grossratsbeschluss über den Neubau der Sportanlage Rietstein in Wattwil |  | 1982-01-07 | 1982-01-07 |
 | [215.393.3](215.393.3%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Wattwil.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Wattwil |  | 1988-05-26 | 1988-05-26 |
+| [215.394.1](215.394.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Turnanlagen%20der%20Kantonsschule%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an den Turnanlagen der Kantonsschule St.Gallen |  | 1994-06-16 | 1994-06-16 |
 | [215.394.2](215.394.2%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Turnhalle%20der%20Kantonsschule%20Heerbrugg.md) | Grossratsbeschluss über die Erweiterung der Turnhalle der Kantonsschule Heerbrugg |  | 1982-05-06 | 1982-05-06 |
 | [215.491](215.491%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Turnhalle%20an%20der%20Volksbadstrasse%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Turnhalle an der Volksbadstrasse in St.Gallen |  | 1985-04-11 | 1985-04-11 |
 | [215.511](215.511%20Grossratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Schulhauses%20Hadwig%20in%20St.Gallen%20f%C3%BCr%20die%20P%C3%A4dagogische%E2%80%A6.md) | Grossratsbeschluss über Erwerb und Umbau des Schulhauses Hadwig in St.Gallen für die Pädagogische Hochschule |  | 1990-04-01 | 1990-04-01 |
