@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.274.132](0.274.132%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beweisaufnahme%20im%20Ausland%20in%20Zivil-%20oder%20Handelssachen%20%281970%29.md) | Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen |  | 1995-01-01 | 2001-06-01 ([AS 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281968%29.md) | Europäisches Übereinkommen vom 7. Juni 1968 betreffend Auskünfte über ausländisches Recht |  | 1970-11-20 | 1992-12-15 ([AS 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.362](0.274.181.362%20Erkl%C3%A4rung%20mit%20Deutschland%20betreffend%20Vereinfachung%20des%20Rechtshilfeverkehrs%20%281910%29.md) | Erklärung vom 30. April 1910 zwischen der Schweiz und Deutschland betreffend Vereinfachung des Rechtshilfeverkehrs |  | 1910-06-01 | 1910-06-01 ([AS 26 164](https://fedlex.data.admin.ch/eli/oc/26/164_160_160)) |
 | [0.274.181.364](0.274.181.364%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reiche%20betreffend%20den%20unmittelbaren%20Gesch%C3%A4ftsverkehr%E2%80%A6%20%281899%29.md) | Erklärung vom 8./28. November 1899 zwischen der Schweiz und dem Deutschen Reiche betreffend den unmittelbaren Geschäftsverkehr zwischen den beiderseitigen Gerichtsbehörden und den Administrativbehörden für gewerbliches Eigentum |  | 1900-01-01 | 1900-01-01 ([AS 17 619](https://fedlex.data.admin.ch/eli/oc/17/619_568_609)) |
