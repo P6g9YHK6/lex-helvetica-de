@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -25,4 +25,5 @@
 | [172.221.104.4](172.221.104.4%20Verordnung%20%C3%BCber%20den%20Einsatz%20von%20Personal%20bei%20friedenserhaltenden%20Aktionen%20und%20Guten%20Diensten.md) | Verordnung vom 24. April 1996 über den Einsatz von Personal bei friedenserhaltenden Aktionen und Guten Diensten |  | 1996-05-01 | 1999-09-01 ([AS 1999 2449](https://fedlex.data.admin.ch/eli/oc/1999/374)) |
 | [172.221.105](172.221.105%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Beamten%20in%20der%20%C3%9Cberklasse.md) | Verordnung vom 18. Dezember 1996 über die Besoldung der Beamten in der Überklasse |  | 1997-01-01 | 2000-01-01 ([AS 2000 267](https://fedlex.data.admin.ch/eli/oc/2000/50)) |
 | [172.221.106.1](172.221.106.1%20Beamtenordnung%20ETH-Bereich%20%28BO%20ETH-Bereich%29.md) | Beamtenordnung ETH-Bereich vom 13. Dezember 1999 (BO ETH-Bereich) |  | 2000-01-01 | 2000-01-01 ([AS 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
+| [172.221.106.2](172.221.106.2%20Angestelltenordnung%20ETH-Bereich%20%28AngO%20ETH-Bereich%29.md) | Angestelltenordnung ETH-Bereich vom 13. Dezember 1999 (AngO ETH-Bereich) |  | 2000-01-01 | 2000-01-01 ([AS 2000 457](https://fedlex.data.admin.ch/eli/oc/2000/94)) |
 | [172.221.111.1](172.221.111.1%20Verordnung%20%C3%BCber%20die%20Einreihung%20der%20%C3%84mter%20der%20Beamten%20%28Verordnung%20%C3%84mterklassifikation%29.md) | Verordnung vom 15. Dezember 1988 über die Einreihung der Ämter der Beamten (Verordnung Ämterklassifikation) |  | 1989-01-01 | 2000-01-01 ([AS 2000 419](https://fedlex.data.admin.ch/eli/oc/2000/93)) |
