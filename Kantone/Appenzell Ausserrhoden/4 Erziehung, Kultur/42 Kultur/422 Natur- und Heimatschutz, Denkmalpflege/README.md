@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [422.111](422.111%20Verordnung%20%C3%BCber%20den%20Naturschutz.md) | Verordnung über den Naturschutz |  | 1959-06-08 | 1982-04-25 |
+| [422.111](422.111%20Verordnung%20%C3%BCber%20den%20Naturschutz.md) | Verordnung über den Naturschutz |  | 1959-06-08 | 1991-05-06 |
 | [422.111.1](422.111.1%20Regierungsratsbeschluss%20%C3%BCber%20die%20Pflanzenreservate%20im%20Kanton%20Appenzell%20A.Rh.md) | Regierungsratsbeschluss über die Pflanzenreservate im Kanton Appenzell A.Rh. |  | 1960-06-20 | 1969-03-31 |
 | [422.111.2](422.111.2%20Regierungsratsbeschluss%20%C3%BCber%20die%20gesch%C3%BCtzten%20Pflanzen%20im%20Kanton%20Appenzell%20A.Rh.md) | Regierungsratsbeschluss über die geschützten Pflanzen im Kanton Appenzell A.Rh. |  | 1959-07-07 | 1959-07-07 |
 | [422.111.3](422.111.3%20Regierungsratsbeschluss%20%C3%BCber%20den%20Schutz%20der%20Pilze.md) | Regierungsratsbeschluss über den Schutz der Pilze |  | 1987-05-05 | 1987-05-05 |
