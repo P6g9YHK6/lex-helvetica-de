@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.21](832.21%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung zum Bundesgesetz über die Invalidenversicherung |  | 1993-03-01 | 1993-03-01 |
+| [832.21](832.21%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Invalidenversicherung.md) | Verordnung zum Bundesgesetz über die Invalidenversicherung |  | 1993-03-01 | 1995-01-01 |
