@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [686.13](686.13%20Verordnung%20%C3%BCber%20die%20land-%20und%20hauswirtschaftliche%20Berufsbildung.md) | Verordnung über die land- und hauswirtschaftliche Berufsbildung |  | 1998-07-01 | 1998-07-01 |
 | [686.5](686.5%20Konkordat%20betreffend%20die%20Schweizerische%20Ingenieurschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1993-03-16 | 1993-03-16 |
