@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.131](414.131%20Promotionsordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen%20%28PO%20LZG%20KSZ%29.md) | Promotionsordnung für das Kantonale Gymnasium Menzingen | PO LZG KSZ | 2004-08-01 | 2004-08-01 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20Diplommittelschule.md) | Reglement über die Diplomprüfungen an der Diplommittelschule |  | 2004-06-01 | 2004-06-01 |
+| [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.32](414.32%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20die%20Schweizerische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1991-08-29 | 1991-08-29 |
 | [414.321](414.321%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2002-01-15 | 2002-01-15 |
@@ -18,5 +20,7 @@
 | [414.365](414.365%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
 | [414.367](414.367%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2003-10-01 | 2003-10-01 |
+| [414.374](414.374%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Zentralschweizer%20Fachhochschul-Konkordats%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
+| [414.374-A1](414.374-A1%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28Anhang%2C%20PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz (Anhang) | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
