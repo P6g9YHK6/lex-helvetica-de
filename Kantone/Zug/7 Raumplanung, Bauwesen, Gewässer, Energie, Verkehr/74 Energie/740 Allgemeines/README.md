@@ -1,0 +1,11 @@
+# 📂 ZG 740: Allgemeines
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [740.25](740.25%20Kantonsratsbeschluss%20betreffend%20Rahmenkredit%20zur%20F%C3%B6rderung%20der%20Renovation%20von%20Geb%C3%A4uden%20nach%E2%80%A6.md) | Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung der Renovation von Gebäuden nach «MINERGIE»-Standard |  | 2004-02-21 | 2004-02-21 |
