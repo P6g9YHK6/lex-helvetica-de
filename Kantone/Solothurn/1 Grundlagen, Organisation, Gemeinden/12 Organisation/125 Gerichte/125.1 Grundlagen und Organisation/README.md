@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [125.12](125.12%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GO%29.md) | Gesetz über die Gerichtsorganisation | GO | 1997-07-01 | 2001-08-01 |
+| [125.12](125.12%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GO%29.md) | Gesetz über die Gerichtsorganisation | GO | 1997-07-01 | 2004-08-01 |
