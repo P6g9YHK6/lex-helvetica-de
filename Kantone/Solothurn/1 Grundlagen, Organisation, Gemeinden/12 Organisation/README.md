@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [121](121%20Kantonsrat/) | Kantonsrat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="121%20Kantonsrat/121.5%20Kantonsratssaal/">121.5</a> Kantonsratssaal (1)<br>📄 <a href="121%20Kantonsrat/121.27%20Vereinbarung%20%C3%BCber%20die%20Interparlamentarische%20Konferenz%20der%20Nordwestschweiz%20%28IPK%29.md">121.27</a> Vereinbarung über die Interparlamentarische Konferenz der Nordwestschweiz</details> |
-| [122](122%20Regierungsrat/) | Regierungsrat | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="122%20Regierungsrat/122.5%20Staatskanzlei/">122.5</a> Staatskanzlei (1)</details> |
+| [122](122%20Regierungsrat/) | Regierungsrat | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="122%20Regierungsrat/122.1%20Gesch%C3%A4ftsf%C3%BChrung/">122.1</a> Geschäftsführung (1)<br>📂 <a href="122%20Regierungsrat/122.5%20Staatskanzlei/">122.5</a> Staatskanzlei (1)</details> |
 | [123](123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/) | Amtei- und Bezirksbehörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="123%20Amtei-%20und%20Bezirksbeh%C3%B6rden/123.2%20Amtschreibereien/">123.2</a> Amtschreibereien (2)</details> |
 | [124](124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/) | Verwaltungsrechtspflege und Haftung des Gemeinwesens | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="124%20Verwaltungsrechtspflege%20und%20Haftung%20des%20Gemeinwesens/124.1%20Verwaltungsrechtspflege/">124.1</a> Verwaltungsrechtspflege (2)</details> |
 | [125](125%20Gerichte/) | Gerichte | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="125%20Gerichte/125.7%20Obergericht/">125.7</a> Obergericht (7)<br>📂 <a href="125%20Gerichte/125.9%20Verwaltungsgerichtsbarkeit/">125.9</a> Verwaltungsgerichtsbarkeit (1)</details> |
