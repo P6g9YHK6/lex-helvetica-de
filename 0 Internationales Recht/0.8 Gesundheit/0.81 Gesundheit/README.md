@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -10,5 +10,5 @@
 |---|---|---|
 | [0.811](0.811%20Medizinalpersonen/) | Medizinalpersonen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.811%20Medizinalpersonen/0.811.1%20%C3%84rzte%2C%20Zahn%C3%A4rzte%2C%20Apotheker%2C%20Tier%C3%A4rzte/">0.811.1</a> Ärzte, Zahnärzte, Apotheker, Tierärzte (6)</details> |
 | [0.812](0.812%20Therapeutische%20Substanzen/) | Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.812%20Therapeutische%20Substanzen/0.812.1%20Therapeutische%20Substanzen/">0.812.1</a> Therapeutische Substanzen (6)</details> |
-| [0.814](0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.2%20Gew%C3%A4sserschutz/">0.814.2</a> Gewässerschutz (3)</details> |
+| [0.814](0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.2%20Gew%C3%A4sserschutz/">0.814.2</a> Gewässerschutz (4)</details> |
 | [0.818](0.818%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.1%20%C3%9Cbertragbare%20Krankheiten/">0.818.1</a> Übertragbare Krankheiten (3)<br>📂 <a href="0.818%20Krankheitsbek%C3%A4mpfung/0.818.6%20Bestattungspolizei/">0.818.6</a> Bestattungspolizei (4)</details> |
