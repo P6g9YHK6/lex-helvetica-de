@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [152.031.2](152.031.2%20Gesetz%20%C3%BCber%20die%20Aktiengesellschaft%20Bedag%20Informatik%20%28Bedag-Gesetz%2C%20BIG%29.md) | Gesetz über die Aktiengesellschaft Bedag Informatik | Bedag-Gesetz, BIG | 2003-01-01 | 2003-01-01 |
 | [152.04](152.04%20Datenschutzgesetz%20%28KDSG%29.md) | Datenschutzgesetz | KDSG | 2003-01-01 | 2003-01-01 |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 1998-01-01 |
+| [152.073](152.073%20Einf%C3%BChrungsverordnung%20zum%20Behindertengleichstellungsgesetz%20%28EV%20BehiG%29.md) | Einführungsverordnung zum Behindertengleichstellungsgesetz | EV BehiG | 2005-01-01 | 2005-01-01 |
