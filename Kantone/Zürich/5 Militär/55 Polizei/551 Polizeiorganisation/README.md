@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [551.151](551.151%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Z%C3%BCrich%20und%20dem%20Stadtrat%20von%20Winterthur%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Zürich und dem Stadtrat von Winterthur über die Ausübung der Kriminalpolizei und der politischen Polizei auf dem Gebiet der Stadt Winterthur |  | 1943-12-30 | 1943-12-30 |
 | [551.171](551.171%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schwyz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%20der%20N%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schwyz über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Zürich–Schwyz beim Mühlebachtobel bis zur Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal |  | 1968-11-25 | 1968-11-25 |
+| [551.173](551.173%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.%20Gallen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St. Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal bis zum Autobahnkreuz Reichenburg |  | 1975-03-25 | 1975-03-25 |
