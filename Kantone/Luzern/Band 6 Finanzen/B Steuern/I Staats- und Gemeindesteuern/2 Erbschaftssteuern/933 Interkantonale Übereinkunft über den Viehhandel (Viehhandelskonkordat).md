@@ -4,38 +4,19 @@ nr: "933"
 title: "Interkantonale Übereinkunft über den Viehhandel"
 short: "Viehhandelskonkordat"
 link: "https://www.lexfind.ch/fe/de/tol/10851"
-version_date: "1967-09-18"
+version_date: "1967-09-19"
 type: "Interkantonale Vereinbarung"
 in_force_since: "1967-09-18"
 source_format: "pdf"
 ---
 
-SRL-Nummer 933
+# Nr. 933 Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat) 
 
-Titel Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat)
+## vom 13. September 1943* (Stand 19. September 1967)
 
-Abkürzung
+Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung[^vom_13_september_1943_stand_19_september-1]  wird folgende interkantonale Übereinkunft beschlossen:
 
-Datum 13. September 1943
-
-Inkrafttreten 8. März 1944
-
-Fundstelle G XIII 97 und SR 916.438.5
-
-Änderungen
-
-| Rechtstext | HTML | PDF (134KB) |
-|---|---|---|
-
-# SRL Nr. 933
-
-## Interkantonale Übereinkunft über den Viehhandel (Viehhandelskonkordat) 
-
-## vom 13. September 1943*
-
-Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung[^vom_13_september_1943-1] wird folgende interkantonale Übereinkunft beschlossen:
-
-[^vom_13_september_1943-1]: SR 101
+[^vom_13_september_1943_stand_19_september-1]: SR 101
 
 ## I. Ordnung des Viehhandels
 
@@ -47,13 +28,13 @@ Gestützt auf Artikel 7 Absatz 2 der Bundesverfassung[^vom_13_september_1943-1] 
 
 <sup>2</sup> Die Kantone sind befugt, die gewerbsmässige Abgabe von Fleisch in grossen Stücken an Wiederverkäufer dem Handel gleichzustellen.
 
-<sup>3</sup> Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehstandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh, der Ankauf von Vieh zum Zwecke der Selbstversorgung sowie der Ankauf durch Metzger zum Schlachten im eigenen Betrieb fallen, unter Vorbehalt von Absatz 2 hievor, nicht unter den Begriff des Viehhandels. 2
+<sup>3</sup> Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehstandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh, der Ankauf von Vieh zum Zwecke der Selbstversorgung sowie der Ankauf durch Metzger zum Schlachten im eigenen Betrieb fallen, unter Vorbehalt von Absatz 2 hievor, nicht unter den Begriff des Viehhandels.
 
 ### § 2 <a id="art-2"></a>
 
 - 2. Bewilligungspflicht
 
-<sup>1</sup> Wer den Viehhandel betreiben will, sei es auf eigene Rechnung oder auf Rechnung eines andern, bedarf eines Viehhandelspatentes.
+<sup>1</sup> Wer den Viehhandel betreiben will, sei es auf eigene Rechnung oder auf Rechnung eines andern, bedarf eines Viehhandelspatentes. 2
 
 <sup>2</sup> Die Bewilligungsbehörde erteilt dem selbständigen Viehhändler ein Hauptpatent, dem Angestellten oder Beauftragten ein Nebenpatent.
 
@@ -88,7 +69,7 @@ Die Bewilligung für einen Händlerstall wird vom Kanton erteilt, in dem die Sta
 
 <sup>1</sup> Patente, die vom Vorort (Vorortspatente) und von einem Konkordatskanton (Konkordatspatente) ausgestellt werden, haben in allen Konkordatskantonen Gültigkeit.
 
-<sup>2</sup> Indessen können die Kantone in ihren Ausführungsbestimmungen ein Patent vorsehen, das nur innerhalb ihres Kantons gültig ist (Kantonspatent). In bezug auf diese Patente sind im übrigen alle Vorschriften der Übereinkunft uneingeschränkt massgebend. 3
+<sup>2</sup> Indessen können die Kantone in ihren Ausführungsbestimmungen ein Patent vorsehen, das nur innerhalb ihres Kantons gültig ist (Kantonspatent). In bezug auf diese Patente sind im übrigen alle Vorschriften der Übereinkunft uneingeschränkt massgebend.
 
 ### § 7 <a id="art-7"></a>
 
@@ -97,7 +78,7 @@ Die Bewilligung für einen Händlerstall wird vom Kanton erteilt, in dem die Sta
 
 <sup>1</sup> Wer den Viehhandel betreiben will, hat der zuständigen Amtsstelle des Kantons, in welchem sich sein Hauptgeschäft befindet, ein Gesuch auf vorgeschriebenem Formular einzureichen.
 
-<sup>2</sup> Dem Gesuch sind die erforderlichen Ausweise über die in § 8 verlangten Voraussetzungen beizulegen.
+<sup>2</sup> Dem Gesuch sind die erforderlichen Ausweise über die in § 8 verlangten Voraussetzungen beizulegen. 3
 
 ### § 8 <a id="art-8"></a>
 
@@ -125,14 +106,14 @@ Auf jedem Patent sind anzugeben: a. Name, Vorname, Beruf, Geburtsjahr und Adress
 
 - d. Geltungsdauer
 
-Das Patent berechtigt zum Viehhandel vom Zeitpunkt der rechtskräftigen Erteilung an bis ans Ende des Jahres. 4
+Das Patent berechtigt zum Viehhandel vom Zeitpunkt der rechtskräftigen Erteilung an bis ans Ende des Jahres.
 
 ### § 11 <a id="art-11"></a>
 
 - 6. Entzug des Patentes
 - a. Voraussetzungen
 
-Die kantonale Amtsstelle, die das Patent ausgestellt hat, muss es auf bestimmte oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten Vergehens schuldig gemacht hat.
+Die kantonale Amtsstelle, die das Patent ausgestellt hat, muss es auf bestimmte oder unbestimmte Dauer entziehen, wenn dessen Inhaber eines der in § 8 aufgestellten Erfordernisse nicht mehr erfüllt, insbesondere wenn er sich einer vorsätzlichen oder grobfahrlässigen Verletzung tierseuchenpolizeilicher Vorschriften oder eines ernsten Vergehens schuldig gemacht hat. 4
 
 ### § 12 <a id="art-12"></a>
 
@@ -165,24 +146,19 @@ Gegen den Entzug des Patentes kann der Betroffene nach Massgabe des kantonalen V
 
 <sup>1</sup> Für die Erteilung eines Patentes (Haupt- sowie Nebenpatent) sind jährlich zu entrichten:
 
-- 1. Eine Grundgebühr:
+<sup>1.</sup> Eine Grundgebühr:
 
 | a. | für den Handel mit Pferden, Maultieren oder Eseln, Grossvieh | 100.– |
 |---|---|---|
 
 (Rindvieh über 3 Monate)
 
-| b. | für den Handel mit Kleinvieh (Kälber unter 3 Monaten, Schafe, | 50.– |
-|---|---|---|
-
-Ziegen und Schweine)
-
-|  | 5 |
+| b.  für den Handel mit Kleinvieh (Kälber unter 3 Monaten, Schafe, Ziegen und Schweine) | 50.– |
 |---|---|
-| 2.  Eine Umsatzgebühr: a.  für jedes umgesetzte, über 1 Jahr alte Pferd, Maultier oder Esel b. für jedes umgesetzte Fohlen bis zum Alter von 1 Jahr c.  für jedes umgesetzte Stück Rindvieh über 3 Monate d.  für jedes umgesetzte Stück Kleinvieh (Kälber unter 3 Monaten, Schafe, Ziegen, Zucht- und Mastschweine) e. für jedes umgesetzte Ferkel und Faselschwein | 10.– 5.– 1.– –.50 –.25 |
+| 2.  Eine Umsatzgebühr: a.  für jedes umgesetzte, über 1 Jahr alte Pferd, Maultier oder Esel b.  für jedes umgesetzte Fohlen bis zum Alter von 1 Jahr c.  für jedes umgesetzte Stück Rindvieh über 3 Monate d.  für jedes umgesetzte Stück Kleinvieh (Kälber unter 3 Monaten, Schafe, Ziegen, Zucht- und Mastschweine) e.  für jedes umgesetzte Ferkel und Faselschwein | 10.– 5.– 1.– –.50 –.25 |
 | 3. | Eine bescheidene Kanzleigebühr und eine allfällige, vom Bund vorgeschriebene |
 
-Gebühr.
+Gebühr. 5
 
 <sup>2</sup> Die Gebühren sind vor Aushändigung des Patentes zu entrichten, wobei die Höhe der Umsatzgebühr provisorisch nach dem voraussichtlichen Umsatz festgelegt wird, unter Vorbehalt der definitiven Abrechnung nach Ablauf des Jahres.
 
@@ -219,11 +195,9 @@ Die Kantone melden dem Vorort, den andern Konkordatskantonen und dem Eidgenössi
 
 - d. Viehhandelskontrolle
 
-<sup>1</sup> Die Viehhändler sind zur gewissenhaften Führung einer lückenlosen Viehhandelskontrolle verpflichtet, in welcher laufend jeder Tierzuwachs und -abgang einzutragen ist. Die kantonale Patentausgabestelle ist ermächtigt, Metzgereiinhaber von der Eintragung 6
+<sup>1</sup> Die Viehhändler sind zur gewissenhaften Führung einer lückenlosen Viehhandelskontrolle verpflichtet, in welcher laufend jeder Tierzuwachs und -abgang einzutragen ist. Die kantonale Patentausgabestelle ist ermächtigt, Metzgereiinhaber von der Eintragung der Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.[^art_19-1]
 
-der Schlachttiere für den eigenen Bedarf in die Viehhandelskontrolle zu befreien, sofern auf andere Weise dieser Tierverkehr festgestellt werden kann.[^art_19-1]
-
-<sup>2</sup> Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen einzusenden.
+<sup>2</sup> Diese Kontrollen können von den Kontrollbeamten jederzeit eingesehen und geprüft werden und sind gemäss den kantonalen Vorschriften den Amtsstellen einzusenden. 6
 
 [^art_19-1]: Fassung gemäss Beschluss der Konferenz des Viehhandelskonkordates vom 29. Mai 1967, vom Bundesrat genehmigt am 18. September 1967 (AS 1967 1643). 
 
@@ -265,7 +239,7 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 - c. Vorort
 
-<sup>1</sup> Der Vorort besteht aus dem Präsidenten, dem Sekretär und dem Kassier. 7
+<sup>1</sup> Der Vorort besteht aus dem Präsidenten, dem Sekretär und dem Kassier.
 
 <sup>2</sup> Er erledigt die laufenden und die ihm vom Vorstand und von der Konferenz übertragenen Geschäfte.
 
@@ -275,7 +249,7 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 <sup>1</sup> Die Deckung der Auslagen der Übereinkunft erfolgt aus den Gebühren für Vorortspatente und andern, von der Konferenz beschlossenen Einnahmen.
 
-<sup>2</sup> Ein allfälliges Defizit wird von den Konkordatskantonen nach Massgabe der Anzahl der ausgestellten Patente gedeckt.
+<sup>2</sup> Ein allfälliges Defizit wird von den Konkordatskantonen nach Massgabe der Anzahl der ausgestellten Patente gedeckt. 7
 
 ## III. Straf- und Schlussbestimmungen
 
@@ -294,7 +268,7 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 <sup>1</sup> Diese Übertretungen verjähren nach einem Jahr und die Strafen in zwei Jahren.
 
-<sup>2</sup> Im übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^art_27-1] Anwendung.
+<sup>2</sup> Im übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen Strafgesetzbuches[^art_27-1]  Anwendung.
 
 [^art_27-1]: SR 311.0
 
@@ -312,7 +286,7 @@ Die der Übereinkunft angeschlossenen Kantone bilden eine Konferenz und bestelle
 
 <sup>1</sup> Amtliches Publikationsorgan für die Bekanntmachungen über den Viehhandel sind die «Mitteilungen des Eidgenössischen Veterinäramtes».
 
-<sup>2</sup> Der Händler ist zu deren Abonnement verpflichtet. 8
+<sup>2</sup> Der Händler ist zu deren Abonnement verpflichtet.
 
 ### § 30 <a id="art-30"></a>
 
@@ -324,9 +298,9 @@ Der Beitritt zur Übereinkunft steht jedem Kanton offen. Der Rücktritt ist unte
 
 - 4. Inkrafttreten
 
-<sup>1</sup> Diese interkantonale Übereinkunft über den Viehhandel tritt nach Genehmigung durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kantone auf den 1. Januar 1944 in Kraft.
+<sup>1</sup> Diese interkantonale Übereinkunft über den Viehhandel tritt nach Genehmigung durch den Bundesrat und nach der Beitrittserklärung mindestens zweier Kantone auf den 1. Januar 1944 in Kraft. 8
 
-<sup>2</sup> Sie ersetzt die interkantonale Übereinkunft vom 1. Juli 1927 betreffend die Ausübung des Viehhandels[^art_31-1].
+<sup>2</sup> Sie ersetzt die interkantonale Übereinkunft vom 1. Juli 1927 betreffend die Ausübung des Viehhandels[^art_31-1] .
 
 [^art_31-1]: G XI 107
 
