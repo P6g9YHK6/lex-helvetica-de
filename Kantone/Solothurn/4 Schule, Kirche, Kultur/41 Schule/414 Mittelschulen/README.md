@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -32,6 +32,7 @@
 | [414.117.1](414.117.1%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20des%20gymnasialen%20Unterrichts%20auf%20der%20Unterstufe.md) | Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe |  | 1990-08-01 | 1990-08-01 |
 | [414.117.2](414.117.2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20des%20gymnasialen%20Unterrichts%20auf%20der%20Unterstufe.md) | Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe |  | 1994-07-01 | 1994-07-01 |
 | [414.131](414.131%20Gesetz%20%C3%BCber%20die%20Fachmittelschule.md) | Gesetz über die Fachmittelschule |  | 1990-11-01 | 1990-11-01 |
+| [414.132](414.132%20Verordnung%20%C3%BCber%20die%20Fachmittelschule%20des%20Kantons%20Solothurn%20%28Fachmittelschulverordnung%29.md) | Verordnung über die Fachmittelschule des Kantons Solothurn | Fachmittelschulverordnung | 1998-08-01 | 1998-08-01 |
 | [414.133](414.133%20Promotionsreglement%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsreglement für die Fachmittelschule |  | 1995-08-01 | 1995-08-01 |
 | [414.151.2](414.151.2%20Verordnung%20%C3%BCber%20Schulgelder%2C%20Geb%C3%BChren%20und%20Kostenbeitr%C3%A4ge%20an%20den%20Mittelschulen.md) | Verordnung über Schulgelder, Gebühren und Kostenbeiträge an den Mittelschulen |  | 1994-08-01 | 1994-08-01 |
 | [414.151.73](414.151.73%20Schulgelder%20von%20Mittelsch%C3%BClern%20aus%20Kantonen%2C%20welche%20nicht%20unter%20das%20Regionale%20Schulabkommen%20fallen.md) | Schulgelder von Mittelschülern aus Kantonen, welche nicht unter das Regionale Schulabkommen fallen |  | 1975-03-04 | 1975-03-04 |
