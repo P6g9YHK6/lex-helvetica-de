@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [1](1%20Staatsrechtliche%20Grundlagen/) | Staatsrechtliche Grundlagen – Organisation | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staatsrechtliche%20Grundlagen/11%20Kantonsverfassung/">11</a> Kantonsverfassung – Staatsgebiet (1)<br>📂 <a href="1%20Staatsrechtliche%20Grundlagen/19%20Staat%20und%20Kirche/">19</a> Staat und Kirche (3)</details> |
 | [7](7%20Raumplanung%20und%20Bauwesen/) | Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Raumplanung%20und%20Bauwesen/76%20Gew%C3%A4sser/">76</a> Gewässer (1)</details> |
+| [9](9%20Volkswirtschaft/) | Volkswirtschaft – Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Volkswirtschaft/93%20Wald/">93</a> Wald – Jagd – Fischerei (1)</details> |
