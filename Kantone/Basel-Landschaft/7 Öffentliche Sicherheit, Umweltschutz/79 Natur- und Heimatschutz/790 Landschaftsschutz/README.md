@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [790.409](790.409%20Regierungsratsverordnung%20%C3%BCber%20das%20Naturschutzgebiet%20Herzogenmatt%20in%20Binningen.md) | Regierungsratsverordnung über das Naturschutzgebiet Herzogenmatt in Binningen |  | 1981-02-17 | 1981-02-17 |
 | [790.411](790.411%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSulzgrube%C2%BB%20in%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Sulzgrube» in Muttenz |  | 1993-02-01 | 1993-02-01 |
 | [790.412](790.412%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingruebe%C2%BB%2C%20Wittinsburg.md) | Verordnung über das Naturschutzgebiet «Steingruebe», Wittinsburg |  | 1994-02-01 | 1994-02-01 |
+| [790.413](790.413%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntal-Weiher%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck |  | 1994-05-01 | 1994-05-01 |
