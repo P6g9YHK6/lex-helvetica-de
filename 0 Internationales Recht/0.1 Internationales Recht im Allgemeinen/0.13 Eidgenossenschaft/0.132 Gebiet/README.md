@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [0.132.136.52](0.132.136.52%20Abkommen%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20die%20Verlegung%20der%20Grenze%20zwischen%20dem%20Kanton%20Thurgau%E2%80%A6%20%281938%29.md) | Abkommen vom 21. September 1938 zwischen der Schweiz und dem Deutschen Reich über die Verlegung der Grenze zwischen dem Kanton Thurgau und dem Stadtkreis Konstanz |  | 1939-06-13 | 1939-06-13 ([AS 55 462](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
 | [0.132.349.11](0.132.349.11%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Grenzbereinigung%20zwischen%20dem%20Mont%20Dolent%E2%80%A6%20%28mit%20Beilage%29.md) | Übereinkunft vom 10. Juni 1891 zwischen der Schweiz und Frankreich betreffend die Grenzbereinigung zwischen dem Mont Dolent und dem Genfersee (mit Beilage) |  | 1902-11-22 | 1902-11-22 ([AS 19 439](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
 | [0.132.454.1](0.132.454.1%20Notenwechsel-5.%20August%201937%20%C3%BCber%20die%20Festlegung%20der%20schweizerisch-italienischen%20Grenze%E2%80%A6%20%281936%29.md) | Notenwechsel vom 10. Dezember 1936/5. August 1937 über die Festlegung der schweizerisch-italienischen Grenze zwischen Piz Lad und Run Do oder Cima Garibaldi |  | 1942-09-23 | 1942-09-23 ([AS 1969 1308](https://fedlex.data.admin.ch/eli/oc/1969/1308_1320_1323)) |
+| [0.132.454.2](0.132.454.2%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Italien%20%C3%BCber%20die%20Festlegung%20der%20italienisch-schweizerischen%20Grenze%E2%80%A6%20%281941%29.md) | Abkommen vom 24. Juli 1941 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Italien über die Festlegung der italienisch-schweizerischen Grenze auf der Strecke zwischen Run Do oder Cima Garibaldi und Mont Dolent |  | 1942-09-23 | 1942-09-23 ([AS 58 995](https://fedlex.data.admin.ch/eli/oc/58/995_997_1041)) |
 | [0.132.454.3](0.132.454.3%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Italien%20betreffend%20die%20Erhaltung%20und%20Instandstellung%E2%80%A6%20%28mit%20Beilage%29.md) | Abkommen vom 24. Juli 1941 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Italien betreffend die Erhaltung und Instandstellung der Vermarkung der ganzen italienisch-schweizerischen Grenze zwischen Piz Lad oder Piz Lat und Mont Dolent (mit Beilage) |  | 1942-09-23 | 1942-09-23 ([AS 58 1016](https://fedlex.data.admin.ch/eli/oc/58/1016_1008_1062)) |
