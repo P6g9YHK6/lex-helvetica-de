@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.132.136.51](0.132.136.51%20%C3%9Cbereinkunft%20mit%20dem%20Deutschen%20Reiche%20wegen%20Regulierung%20der%20Grenze%20bei%20Konstanz%20%281879%29.md) | Übereinkunft vom 24. Juni 1879 zwischen der Schweiz und dem Deutschen Reiche wegen Regulierung der Grenze bei Konstanz |  | 1879-08-14 | 1879-08-14 ([AS 4 282](https://fedlex.data.admin.ch/eli/oc/4/282_246_282)) |
 | [0.132.136.511](0.132.136.511%20Erkl%C3%A4rung%20mit%20dem%20Grossherzogtum%20Baden%20betreffend%20Bauten%20an%20der%20schweizerisch-deutschen%20Grenze%E2%80%A6%20%281893%29.md) | Erklärung vom 8. Dezember 1893 zwischen der Schweiz und dem Grossherzogtum Baden betreffend Bauten an der schweizerisch-deutschen Grenze bei Kreuzlingen |  | 1893-12-08 | 1893-12-08 ([AS 14 82](https://fedlex.data.admin.ch/eli/oc/14/82_73_85)) |
 | [0.132.136.52](0.132.136.52%20Abkommen%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20die%20Verlegung%20der%20Grenze%20zwischen%20dem%20Kanton%20Thurgau%E2%80%A6%20%281938%29.md) | Abkommen vom 21. September 1938 zwischen der Schweiz und dem Deutschen Reich über die Verlegung der Grenze zwischen dem Kanton Thurgau und dem Stadtkreis Konstanz |  | 1939-06-13 | 1939-06-13 ([AS 55 462](https://fedlex.data.admin.ch/eli/oc/55/462_470_424)) |
+| [0.132.136.6](0.132.136.6%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Verlauf%20der%20Staatsgrenze%E2%80%A6%20%282002%29.md) | Vertrag vom 5. März 2002 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Verlauf der Staatsgrenze in den Grenzabschnitten Bargen/Blumberg, Barzheim/Hilzingen, Dörflingen/Büsingen, Hüntwangen/Hohentengen und Wasterkingen/Hohentengen |  | 2004-04-04 | 2004-04-04 ([AS 2004 2745](https://fedlex.data.admin.ch/eli/oc/2004/331)) |
 | [0.132.163.1](0.132.163.1%20Vertrag%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20den%20Verlauf%20der%20gemeinsamen%20Staatsgrenze%20%281970%29.md) | Vertrag vom 20. Juli 1970 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über den Verlauf der gemeinsamen Staatsgrenze |  | 1972-09-16 | 1972-09-16 ([AS 1972 1863](https://fedlex.data.admin.ch/eli/oc/1972/1863_1887_2067)) |
 | [0.132.163.2](0.132.163.2%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Vermarkung%20der%20gemeinsamen%20Staatsgrenze%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 20. Juli 1970 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die Vermarkung der gemeinsamen Staatsgrenze und die Erhaltung der Grenzzeichen (mit Prot.) |  | 1972-09-16 | 1972-09-16 ([AS 1972 1862](https://fedlex.data.admin.ch/eli/oc/1972/1862_1886_2066)) |
 | [0.132.349.11](0.132.349.11%20%C3%9Cbereinkunft%20mit%20Frankreich%20betreffend%20die%20Grenzbereinigung%20zwischen%20dem%20Mont%20Dolent%E2%80%A6%20%28mit%20Beilage%29.md) | Übereinkunft vom 10. Juni 1891 zwischen der Schweiz und Frankreich betreffend die Grenzbereinigung zwischen dem Mont Dolent und dem Genfersee (mit Beilage) |  | 1902-11-22 | 1902-11-22 ([AS 19 439](https://fedlex.data.admin.ch/eli/oc/19/439_411_423)) |
