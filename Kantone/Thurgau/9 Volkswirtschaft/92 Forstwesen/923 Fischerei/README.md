@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [923.1](923.1%20Gesetz%20%C3%BCber%20die%20Fischerei%20%28FiG%29.md) | Gesetz über die Fischerei | FiG | 2002-04-01 | 2002-04-01 |
 | [923.111](923.111%20Regierungsratsbeschl%C3%BCsse%20betreffend%20die%20Freiangelei.md) | Regierungsratsbeschlüsse betreffend die Freiangelei |  | 1997-09-23 | 1997-09-27 |
 | [923.121](923.121%20Reglement%20des%20Departementes%20f%C3%BCr%20Justiz%20und%20Sicherheit%20f%C3%BCr%20die%20Fischereiaufseher%20des%20Kantons%20Thurgau.md) | Reglement des Departementes für Justiz und Sicherheit für die Fischereiaufseher des Kantons Thurgau |  | 1998-01-01 | 1998-01-01 |
 | [923.2](923.2%20Interkantonale%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.%20Gallen%20%C3%BCber%20die%20Fischerei%E2%80%A6.md) | Interkantonale Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über die Fischerei in den Grenzgewässern |  | 1996-01-01 | 1996-01-01 |
