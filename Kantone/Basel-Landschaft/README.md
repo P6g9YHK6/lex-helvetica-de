@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/10%20Grundlagen/">10</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/19%20Kirchen/">19</a> Kirchen (7)</details> |
+| [1](1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/) | Staat, Volk, Behörden | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/10%20Grundlagen/">10</a> Grundlagen (2)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/14%20Regierungsrat%20und%20Verwaltung/">14</a> Regierungsrat und Verwaltung (1)<br>📂 <a href="1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/19%20Kirchen/">19</a> Kirchen (7)</details> |
 | [2](2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/) | Rechtspflege, Vollzugserlasse zu ZGB, OR | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/22%20Zivilprozess/">22</a> Zivilprozess (1)<br>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/23%20Vollstreckung%2C%20Rechtshilfe/">23</a> Vollstreckung, Rechtshilfe (1)<br>📂 <a href="2%20Rechtspflege%2C%20Vollzugserlasse%20zu%20ZGB%2C%20OR/26%20Vollzug%2C%20Rechtshilfe/">26</a> Vollzug, Rechtshilfe (1)</details> |
 | [3](3%20Finanzen/) | Finanzen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Finanzen/33%20Steuern/">33</a> Steuern (1)<br>📂 <a href="3%20Finanzen/38%20Regalien%2C%20Konzessionen/">38</a> Regalien, Konzessionen (4)</details> |
 | [4](4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/) | Bau, Werke, Verkehr, Energie | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/49%20Energie/">49</a> Energie (4)</details> |
