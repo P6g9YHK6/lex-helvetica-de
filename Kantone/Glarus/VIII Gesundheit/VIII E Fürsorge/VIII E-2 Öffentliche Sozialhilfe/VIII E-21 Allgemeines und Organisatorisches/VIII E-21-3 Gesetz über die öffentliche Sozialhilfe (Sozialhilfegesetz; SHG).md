@@ -4,7 +4,7 @@ nr: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 short: "Sozialhilfegesetz; SHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.21.3"
-version_date: "2027-01-01"
+version_date: "2028-01-01"
 type: "Gesetz"
 adopted: "1995-05-07"
 in_force_since: "2004-06-01"
@@ -15,7 +15,7 @@ source_format: "lexwork"
 
 (Sozialhilfegesetz; SHG)
 
-Vom 07.05.1995 (Stand 01.01.2027)
+Vom 07.05.1995 (Stand 01.01.2028)
 
 Die Landsgemeinde,
 
@@ -377,21 +377,7 @@ beschliesst:
 
 ### 4.2. Behindertenhilfe
 
-#### Art. 38 … <a id="art-38"></a>
-
-#### Art. 39 Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen <a id="art-39"></a>
-
-<sup>1</sup> Der Kanton koordiniert die Aufgabenerfüllung in der Behindertenhilfe.
-
-<sup>2</sup> Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen Beiträge oder zinslose Darlehen. Sie betragen 55 Prozent der anerkannten Kosten, die nach Abzug allfälliger Drittleistungen verbleiben.
-
-<sup>3</sup> Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge von 20 Prozent der anerkannten Kosten.
-
-<sup>4</sup> Der Regierungsrat kann Beiträge gemäss den Absätzen 2 und 3 auch ausserkantonalen gemeinnützigen Institutionen gewähren.
-
-<sup>5</sup> Die Beitragszusicherungen können mit Auflagen und Bedingungen verbunden werden. Die Einzelheiten regelt eine regierungsrätliche Verordnung.
-
-#### Art. 39a–39d … <a id="art-39a"></a>
+#### Art. 38–39d … <a id="art-38"></a>
 
 ### 4.3. Suchthilfe
 
