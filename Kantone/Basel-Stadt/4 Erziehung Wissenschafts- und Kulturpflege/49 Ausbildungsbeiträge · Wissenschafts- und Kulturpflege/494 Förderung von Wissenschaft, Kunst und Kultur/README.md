@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [494.400](494.400%20Ordnung%20f%C3%BCr%20den%20Preis%20der%20Universit%C3%A4t%20Basel%20%28Amerbach-Preis%29.md) | Ordnung für den Preis der Universität Basel | Amerbach-Preis | 1961-04-01 | 1961-04-01 |
 | [494.800](494.800%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Kunstkredits.md) | Verordnung über die Verwendung des Kunstkredits |  | 1991-10-01 | 1991-10-01 |
+| [494.840](494.840%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20zur%20F%C3%B6rderung%20von%20Tanz%20und%20Theater%20in%20der%20Region%E2%80%A6.md) | Vereinbarung über den gemeinsamen Fachausschuss zur Förderung von Tanz und Theater in der Region Basel |  | 1991-12-17 | 1991-12-17 |
