@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [V A/11/6](V%20A-11-6%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20--%20V%20A-12-1.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit --> V A/12/1 |  | 1978-02-28 | 1978-02-28 |
 | [V A/11/7](V%20A-11-7%20Beschluss%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20--%20V%20A-12-1-1.md) | Beschluss zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit --> V A/12/1/1 |  | 1978-02-28 | 1978-02-28 |
 | [V A/11/8](V%20A-11-8%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%2C%20Ruhetage%2C%20Ferien%20und%20Urlaube%20der%20Angeh%C3%B6rigen%20der%20Kantonspolizei.md) | Verordnung über die Arbeitszeit, Ruhetage, Ferien und Urlaube der Angehörigen der Kantonspolizei |  | 1989-01-01 | 1989-01-01 |
+| [V A/11/9](V%20A-11-9%20Verordnung%20%C3%BCber%20die%20Wohnsitzpflicht%20der%20kantonalen%20Polizeibeamten.md) | Verordnung über die Wohnsitzpflicht der kantonalen Polizeibeamten |  | 1994-01-01 | 1994-01-01 |
