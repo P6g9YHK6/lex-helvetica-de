@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [312.61](312.61%20Verordnung%20%C3%BCber%20die%20Berufsschulen%20des%20Gesundheitswesens.md) | Verordnung über die Berufsschulen des Gesundheitswesens |  | 1995-11-20 | 1995-11-20 |
+| [312.71](312.71%20Vereinbarung%20zwischen%20dem%20Kanton%20St.Gallen%2C%20vertreten%20durch%20das%20Gesundheitsdepartement%E2%80%A6.md) | Vereinbarung zwischen dem Kanton St.Gallen, vertreten durch das Gesundheitsdepartement, und der Stadt St.Gallen, vertreten durch die Schulverwaltung, betreffend Führung der Vorschule für Berufe des Gesundheitswesens |  | 1997-01-01 | 1997-01-01 |
 | [312.72](312.72%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20von%20Sch%C3%BClern%20aus%20dem%20F%C3%BCrstentum%20Liechtenstein%20an%20staatlichen%E2%80%A6.md) | Vereinbarung über die Ausbildung von Schülern aus dem Fürstentum Liechtenstein an staatlichen st.gallischen Schulen der Gesundheitspflege |  | 1988-10-01 | 1988-10-01 |
 | [312.90](312.90%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Schule%20f%C3%BCr%20Gesundheits%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über die Schule für Gesundheits- und Krankenpflege Stephanshorn und die Schule für technische Operationsassistenten in St.Gallen |  | 1996-09-24 | 1996-09-24 |
