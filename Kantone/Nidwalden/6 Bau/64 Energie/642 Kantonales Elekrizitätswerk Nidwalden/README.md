@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -18,3 +18,7 @@
 | [642.12](642.12%20Reglement%20%C3%BCber%20die%20Bedingungen%20f%C3%BCr%20die%20Abgabe%20elektrischer%20Energie.md) | Reglement über die Bedingungen für die Abgabe elektrischer Energie |  | 1986-04-01 | 1986-04-01 |
 | [642.121](642.121%20Reglement%20zur%20Bestimmung%20der%20Kostenbeitr%C3%A4ge%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement zur Bestimmung der Kostenbeiträge für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 1995-01-01 |
 | [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |
+| [642.21](642.21%20Einheitstarif%20f%C3%BCr%20Normalkunden%20%28EWN-Tarif%20N%202003%2C%20Konditionen%20EWN%29.md) | Einheitstarif für Normalkunden (EWN-Tarif N 2003) | Konditionen EWN | 2003-03-13 | 2003-03-13 |
+| [642.22](642.22%20Einheitstarif%20f%C3%BCr%20Landwirtschaftsbetriebe%20mit%20Heubel%C3%BCftungsanlagen%20%28EWN-Tarif%20L%202003%29.md) | Einheitstarif für Landwirtschaftsbetriebe mit Heubelüftungsanlagen (EWN-Tarif L 2003) |  | 2003-03-13 | 2003-03-13 |
+| [642.23](642.23%20Einheitstarif%20f%C3%BCr%20Grosskunden%20%28EWN-Tarif%20G%202003%29.md) | Einheitstarif für Grosskunden (EWN-Tarif G 2003) |  | 2003-03-13 | 2003-03-13 |
+| [642.24](642.24%20Pauschaltarif%20%28EWN-Tarif%20P%202003%29.md) | Pauschaltarif (EWN-Tarif P 2003) |  | 2003-03-13 | 2003-03-13 |
