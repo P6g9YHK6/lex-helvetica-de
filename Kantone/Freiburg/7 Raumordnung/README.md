@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
@@ -11,3 +11,4 @@
 | [74](74%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="74%20%C3%96ffentliche%20Werke/743%20Wasserbau/">743</a> Wasserbau (1)</details> |
 | [76](76%20Enteignung/) | Enteignung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="76%20Enteignung/76.61%20Beschluss%20zur%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Enteignung.md">76.61</a> Beschluss zur Ausführung des Bundesgesetzes vom 20. Juni 1930 über die Enteignung</details> |
 | [77](77%20Energie/) | Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Energie/773%20Wasserkr%C3%A4fte/">773</a> Wasserkräfte (1)</details> |
+| [78](78%20Verkehr/) | Verkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Verkehr/782%20Eisenbahnen/">782</a> Eisenbahnen (1)</details> |
