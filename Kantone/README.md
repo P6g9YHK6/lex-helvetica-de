@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
+![Erlasse: 99](https://img.shields.io/badge/Erlasse-99-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [AG](Aargau/) | Aargau | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Aargau/1%20Staatsrechtliche%20Grundlagen/">1</a> Staatsrechtliche Grundlagen – Organisation (4)<br>📂 <a href="Aargau/6%20Finanzen/">6</a> Finanzen – Steuern – Staatliche Monopole (1)<br>📂 <a href="Aargau/7%20Raumplanung%20und%20Bauwesen/">7</a> Raumplanung und Bauwesen – Enteignung – Strassen – Energie – Umweltschutz (1)<br>📂 <a href="Aargau/9%20Volkswirtschaft/">9</a> Volkswirtschaft – Verkehr (1)</details> |
-| [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (7)</details> |
+| [BL](Basel-Landschaft/) | Basel-Landschaft | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Landschaft/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (7)<br>📂 <a href="Basel-Landschaft/3%20Finanzen/">3</a> Finanzen (1)</details> |
 | [BS](Basel-Stadt/) | Basel-Stadt | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Basel-Stadt/1%20Staatsrechtliche%20Grundlagen%20%C2%B7%20Organisation/">1</a> Staatsrechtliche Grundlagen · Organisation (3)<br>📂 <a href="Basel-Stadt/2%20Zivilrecht%20%C2%B7%20Strafrecht%20%C2%B7%20Rechtspflege/">2</a> Zivilrecht · Strafrecht · Rechtspflege (2)<br>📂 <a href="Basel-Stadt/7%20Raum-%20und%20Bauordnung%20%C2%B7%20Energie%20%C2%B7%20Umweltschutz/">7</a> Raum- und Bauordnung · Energie · Umweltschutz (1)<br>📂 <a href="Basel-Stadt/9%20Wirtschaft%20und%20Verkehr/">9</a> Wirtschaft und Verkehr (2)<br>📂 <a href="Basel-Stadt/BaB%20B%C3%BCrgergemeinde%20Basel/">BaB</a> Bürgergemeinde Basel (1)</details> |
 | [BE](Bern/) | Bern | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="Bern/1%20Staat%2C%20Volk%2C%20Beh%C3%B6rden/">1</a> Staat, Volk, Behörden (1)<br>📂 <a href="Bern/2%20Zivilrecht%2C%20Zivilrechtspflege%2C%20Vollstreckung/">2</a> Zivilrecht, Zivilrechtspflege, Vollstreckung (2)<br>📂 <a href="Bern/4%20Kirche%2C%20Kultur%2C%20Ausbildung%20und%20Wissenschaft/">4</a> Kirche, Kultur, Ausbildung und Wissenschaft (5)</details> |
 | [FR](Freiburg/) | Freiburg | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="Freiburg/1%20Staat/">1</a> Staat - Volk - Behörden (4)<br>📂 <a href="Freiburg/2%20Privatrecht/">2</a> Privatrecht - Zivilprozess - Zwangsvollstreckung (4)<br>📂 <a href="Freiburg/9%20Wirtschaft/">9</a> Wirtschaft (1)</details> |
