@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [124.1](124.1%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="124.1%20Verwaltungsrechtspflege/124.121%20Entsch%C3%A4digungen%20f%C3%BCr%20Einvernahmen%20bei%20Administrativ-Untersuchungen.md">124.121</a> Entschädigungen für Einvernahmen bei Administrativ-Untersuchungen<br>📄 <a href="124.1%20Verwaltungsrechtspflege/124.131%20Gesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md">124.131</a> Gesetz über den Fristenlauf an Samstagen</details> |
+| [124.1](124.1%20Verwaltungsrechtspflege/) | Verwaltungsrechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="124.1%20Verwaltungsrechtspflege/124.11%20Gesetz%20%C3%BCber%20den%20Rechtsschutz%20in%20Verwaltungssachen%20%28Verwaltungsrechtspflegegesetz%2C%20VRG%29.md">124.11</a> Gesetz über den Rechtsschutz in Verwaltungssachen<br>📄 <a href="124.1%20Verwaltungsrechtspflege/124.121%20Entsch%C3%A4digungen%20f%C3%BCr%20Einvernahmen%20bei%20Administrativ-Untersuchungen.md">124.121</a> Entschädigungen für Einvernahmen bei Administrativ-Untersuchungen<br>📄 <a href="124.1%20Verwaltungsrechtspflege/124.131%20Gesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md">124.131</a> Gesetz über den Fristenlauf an Samstagen</details> |
 | [124.2](124.2%20Haftung%20des%20Gemeinwesens/) | Haftung des Gemeinwesens | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="124.2%20Haftung%20des%20Gemeinwesens/124.21%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Staates%2C%20der%20Gemeinden%E2%80%A6%20%28Verantwortlichkeitsgesetz%2C%20VG%29.md">124.21</a> Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter</details> |
