@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Geldspielen%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | IKV 2020 | 1984-05-10 | 1984-05-10 |
 | [545](545%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%20Tr%C3%A4germedien.md) | Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-07-01 | 1980-07-01 |
 | [545.11](545.11%20Verordnung%20zum%20Gesetz%20betreffend%20%C3%B6ffentliche%20Filmvorf%C3%BChrungen%20und%20Abgabe%20von%20elektronischen%E2%80%A6.md) | Verordnung zum Gesetz betreffend öffentliche Filmvorführungen und Abgabe von elektronischen Trägermedien |  | 1980-09-01 | 1980-09-01 |
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
