@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -12,3 +12,4 @@
 | [2](2%20Privatrecht%2C%20Zivilrechtspflege/) | Privatrecht, Zivilrechtspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht%2C%20Zivilrechtspflege/21%20Vollstreckung%20des%20Zivilrechts/">21</a> Vollstreckung des Zivilrechts (2)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/44%20Kulturf%C3%B6rderung/">44</a> Kulturförderung (1)</details> |
 | [7](7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/) | Öffentliche Werke, Energie, Verkehr | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/72%20%C3%96ffentliche%20Werke/">72</a> Öffentliche Werke (1)<br>📂 <a href="7%20%C3%96ffentliche%20Werke%2C%20Energie%2C%20Verkehr/74%20Verkehr/">74</a> Verkehr (1)</details> |
+| [9](9%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Wirtschaft/91%20Landwirtschaft/">91</a> Landwirtschaft (1)</details> |
