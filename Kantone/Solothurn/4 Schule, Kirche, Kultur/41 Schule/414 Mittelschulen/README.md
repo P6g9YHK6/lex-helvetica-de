@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -26,6 +26,7 @@
 | [414.116.23](414.116.23%20Zeugnis%20und%20Promotionsordnung%20f%C3%BCr%20das%20Gymnasium%20Laufental-Thierstein.md) | Zeugnis und Promotionsordnung für das Gymnasium Laufental-Thierstein |  | 1996-11-22 | 1996-11-22 |
 | [414.116.24](414.116.24%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20der%20Typen%20A%2C%20B%2C%20C%20und%20E%20am%20Regionalen%20Gymnasium%E2%80%A6.md) | Verordnung über die Maturitätsprüfungen der Typen A, B, C und E am Regionalen Gymnasium Laufental-Thierstein |  | 1994-08-01 | 1994-08-01 |
 | [414.116.25](414.116.25%20Stundentafel%20f%C3%BCr%20die%20Oberstufe%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Stundentafel für die Oberstufe des Regionalen Gymnasiums Laufental-Thierstein |  | 1994-08-01 | 1994-08-01 |
+| [414.116.26](414.116.26%20Reglement%20Mischpensen.md) | Reglement Mischpensen |  | 1997-08-01 | 1997-08-01 |
 | [414.117.1](414.117.1%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20des%20gymnasialen%20Unterrichts%20auf%20der%20Unterstufe.md) | Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe |  | 1990-08-01 | 1990-08-01 |
 | [414.117.2](414.117.2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20des%20gymnasialen%20Unterrichts%20auf%20der%20Unterstufe.md) | Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe |  | 1994-07-01 | 1994-07-01 |
 | [414.131](414.131%20Gesetz%20%C3%BCber%20die%20Fachmittelschule.md) | Gesetz über die Fachmittelschule |  | 1990-11-01 | 1990-11-01 |
