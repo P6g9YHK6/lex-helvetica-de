@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 896](https://img.shields.io/badge/Erlasse-896-A3261F)
+![Erlasse: 897](https://img.shields.io/badge/Erlasse-897-A3261F)
 
 ## Bereiche
 
@@ -13,7 +13,7 @@
 | [0.3](0.3%20Strafrecht/) | Strafrecht - Rechtshilfe | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.3%20Strafrecht/0.35%20Rechtshilfe%20und%20Auslieferung/">0.35</a> Rechtshilfe und Auslieferung (24)</details> |
 | [0.4](0.4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.4%20Schule/0.41%20Schule/">0.41</a> Schule (1)<br>📂 <a href="0.4%20Schule/0.42%20Wissenschaft%20und%20Forschung/">0.42</a> Wissenschaft und Forschung (16)<br>📂 <a href="0.4%20Schule/0.43%20Dokumentation/">0.43</a> Dokumentation (1)<br>📂 <a href="0.4%20Schule/0.44%20Sprache/">0.44</a> Sprache. Kunst. Kultur (1)</details> |
 | [0.5](0.5%20Krieg%20und%20Neutralit%C3%A4t/) | Krieg und Neutralität | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.5%20Krieg%20und%20Neutralit%C3%A4t/0.51%20Milit%C3%A4rische%20Verteidigung/">0.51</a> Militärische Verteidigung (15)<br>📂 <a href="0.5%20Krieg%20und%20Neutralit%C3%A4t/0.52%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/">0.52</a> Bevölkerungs- und Zivilschutz (1)</details> |
-| [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>172 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (139)<br>📂 <a href="0.6%20Finanzen/0.64%20Steuern/">0.64</a> Steuern (4)<br>📂 <a href="0.6%20Finanzen/0.67%20Doppelbesteuerung/">0.67</a> Doppelbesteuerung (29)</details> |
+| [0.6](0.6%20Finanzen/) | Finanzen | <details><summary>173 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.6%20Finanzen/0.63%20Zollwesen/">0.63</a> Zollwesen (140)<br>📂 <a href="0.6%20Finanzen/0.64%20Steuern/">0.64</a> Steuern (4)<br>📂 <a href="0.6%20Finanzen/0.67%20Doppelbesteuerung/">0.67</a> Doppelbesteuerung (29)</details> |
 | [0.7](0.7%20%C3%96ffentliche%20Werke/) | Öffentliche Werke - Energie - Verkehr | <details><summary>166 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.72%20%C3%96ffentliche%20Werke/">0.72</a> Öffentliche Werke (21)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.73%20Energie/">0.73</a> Energie (5)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.74%20Verkehr/">0.74</a> Verkehr (123)<br>📂 <a href="0.7%20%C3%96ffentliche%20Werke/0.78%20Post-%20und%20Fernmeldeverkehr/">0.78</a> Post- und Fernmeldeverkehr (17)</details> |
 | [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>89 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.81%20Gesundheit/">0.81</a> Gesundheit (33)<br>📂 <a href="0.8%20Gesundheit/0.83%20Soziale%20Sicherheit/">0.83</a> Soziale Sicherheit (52)<br>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (4)</details> |
 | [0.9](0.9%20Wirtschaft/) | Wirtschaft - Technische Zusammenarbeit | <details><summary>183 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.9%20Wirtschaft/0.91%20Landwirtschaft/">0.91</a> Landwirtschaft (8)<br>📂 <a href="0.9%20Wirtschaft/0.92%20Forstwesen/">0.92</a> Forstwesen. Jagd. Fischerei (8)<br>📂 <a href="0.9%20Wirtschaft/0.94%20Handel/">0.94</a> Handel (88)<br>📂 <a href="0.9%20Wirtschaft/0.97%20Entwicklung%20und%20Zusammenarbeit/">0.97</a> Entwicklung und Zusammenarbeit (76)<br>📂 <a href="0.9%20Wirtschaft/0.98%20Entsch%C3%A4digung%20schweizerischer%20Interessen/">0.98</a> Entschädigung schweizerischer Interessen. Washingtoner Abkommen (3)</details> |
