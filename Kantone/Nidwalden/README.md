@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/12%20B%C3%BCrgerrecht%2C%20Niederlassung%20und%20Aufenthalt/">12</a> Bürgerrecht, Niederlassung und Aufenthalt (1)</details> |
+| [2](2%20Zivilrecht/) | Zivilrecht - Strafrecht - Rechtspflege - Vollzug | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Zivilrecht/23%20Datenschutz%20und%20Registerharmonisierung/">23</a> Datenschutz und Registerharmonisierung (1)</details> |
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (2)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (1)</details> |
