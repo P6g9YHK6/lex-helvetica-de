@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [331.515](331.515%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20f%C3%BCr%20die%20Behandlung%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen für die Behandlung in der Privatklinik St.Georg von Dr. med. G. Vogelsanger, Goldach |  | 1971-01-01 | 1971-01-01 |
 | [331.521](331.521%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20anerkannten%20Krankenkassen%20an%20die%20Heilst%C3%A4tte%20M%C3%BChlhof.md) | Regierungsratsbeschluss über die Vergütungen der anerkannten Krankenkassen an die Heilstätte Mühlhof |  | 1985-01-01 | 1985-01-01 |
 | [331.524](331.524%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%20an%20die%20st.gallische%E2%80%A6.md) | Regierungsratsbeschluss über die Vergütungen der Krankenkassen an die st.gallische Rehabilitationsstätte Bad Sonder in Teufen |  | 1990-05-29 | 1990-05-29 |
+| [331.525](331.525%20Regierungsratsbeschluss%20zu%20Vertrag%20und%20Tarif%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenkassen%E2%80%A6.md) | Regierungsratsbeschluss zu Vertrag und Tarif über die Vergütungen der Krankenkassen an das Rehabilitationszentrum Basel für Querschnittsgelähmte und Hirnverletzte |  | 1993-10-01 | 1993-10-01 |
 | [331.533](331.533%20Regierungsratsbeschluss%20zur%20Tarifvereinbarung%20f%C3%BCr%20H%C3%A4modialysen%2C%20Peritonealdialysen%E2%80%A6.md) | Regierungsratsbeschluss zur Tarifvereinbarung für Hämodialysen, Peritonealdialysen und Nierentransplantationen mit Nachtrag I zu dieser Tarifvereinbarung |  | 1991-01-01 | 1991-01-01 |
