@@ -1,0 +1,262 @@
+---
+sr: "341"
+title: "Bundesgesetz vom 5. Oktober 1984 über die Leistungen des Bundes für den Straf- und Massnahmenvollzug"
+short: "LSMG"
+eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/19990101/de"
+version_date: "1999-01-01"
+type: "Bundesgesetz"
+adopted: "1984-10-05"
+in_force_since: "1987-01-01"
+source_format: "docx"
+---
+
+(Stand am 28. September 1999)[^preface-1]AS
+
+341 
+
+# Bundesgesetz über die Leistungen des Bundes für den Straf- und Massnahmenvollzug
+
+vom 5. Oktober 1984 (Stand am 28. September 1999)
+
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
+
+gestützt auf Artikel 64bis der Bundesverfassung[^preamble-1], nach Einsicht in eine Botschaft des Bundesrates vom 28. September 1981[^preamble-2]
+
+beschliesst:
+
+[^preface-1]: AS 1986 1934
+[^preamble-1]: SR 101
+[^preamble-2]: BBl 1981 III 737
+
+## 1. Abschnitt: Zweck
+
+### Art. 1 <a id="art-1"></a>
+
+Die in diesem Gesetz vorgesehenen Leistungen sollen dazu beitragen:
+
+- a. die Anwendung der Vorschriften und Grundsätze des Straf- und Massnahmenvollzugsrechts zu erleichtern;
+- b. Grundlagen für Neuerungen auf diesem Gebiet bereitzustellen.
+
+## 2. Abschnitt: Baubeiträge
+
+### Art. 2 Geltungsbereich <a id="art-2"></a>
+
+<sup>1</sup> Der Bund gewährt im Rahmen der bewilligten Kredite Beiträge an den Neu-, Aus- und Umbau folgender öffentlichen und privaten Einrichtungen:[^art_2geltungsbereich-1]
+
+- a. Anstalten für den Vollzug von Zuchthaus- und Gefängnisstrafen (Art. 37 des Strafgesetzbuches[^art_2geltungsbereich-2] – StGB);
+- b. Anstalten und spezialisierte Anstaltsabteilungen für kurze Freiheitsstrafen (Art. 37bis und 39 StGB);
+- c. Anstalten für sichernde Massnahmen, die einer für den Straf- und Massnahmenvollzug zuständigen Behörde unterstellt sind (Art. 42-44 StGB);
+- d. Arbeitserziehungsanstalten für junge Erwachsene (Art. 100bis StGB);
+- e. spezialisierte Abteilungen für strafrechtlich Eingewiesene in Anstalten, die nicht einer für den Straf- und Massnahmenvollzug zuständigen Behörde unterstellt sind (Art. 40, 42–44 und 100bis StGB);
+- f. spezialisierte Einrichtungen für bedingt oder probeweise aus einer Freiheitsstrafe oder Massnahme Entlassene und für bedingt Verurteilte (Art. 38, 41 und 45 StGB);
+- g. Heime für Kinder und Jugendliche, in denen mindestens ein Drittel der Aufenthaltstage auf strafrechtlich Eingewiesene entfällt oder die für den Vollzug strafrechtlicher Massnahmen unerlässlich sind (Art. 82 ff. und 89 ff. StGB).
+
+<sup>2</sup> Der Bund kann Beiträge gewähren an den Neu-, Aus- und Umbau spezialisierter Einrichtungen für Kinder, Jugendliche und junge Erwachsene bis zum 22. Altersjahr, die in ihrem Sozialverhalten erheblich gestört sind, sofern diese Einrichtungen auch strafrechtlich Eingewiesene aufnehmen.[^art_2geltungsbereich-3]
+
+<sup>3</sup> Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Voranschlagsjahr Zusicherungen von Beiträgen abgegeben werden dürfen.[^art_2geltungsbereich-4]
+
+[^art_2geltungsbereich-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1).
+[^art_2geltungsbereich-2]: SR 311.0
+[^art_2geltungsbereich-3]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_2geltungsbereich-4]: Eingefügt durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+
+### Art. 3 Voraussetzungen <a id="art-3"></a>
+
+<sup>1</sup> Beiträge werden unter den folgenden Voraussetzungen gewährt:
+
+- a. Eine kantonale oder interkantonale Planung des Straf- und Massnahmenvollzugs oder der Jugendhilfe weist den Bedarf für die Einrichtung nach;
+- b. ein Aus- oder Umbau ist Teil einer Gesamtplanung der Einrichtung;
+- c. die Einrichtung steht Eingewiesenen aus verschiedenen Kantonen offen;
+- d. die Bauvorhaben bewirken Verbesserungen im Sinne von Artikel 1, die in einem angemessenen Verhältnis zu den finanziellen Aufwendungen stehen;
+- e. das Betriebskonzept und die Trägerschaft gewährleisten, dass der Zweck der Einrichtung erreicht wird.
+
+<sup>2</sup> Sofern nicht ein Kanton Bauherr ist, treten folgende Voraussetzungen hinzu:
+
+- a. bei privaten Einrichtungen ist der Träger eine juristische Person mit gemeinnützigem Charakter; einer ihrer Hauptzwecke liegt im Anwendungsbereich dieses Gesetzes;
+- b. die kantonale Behörde befürwortet das Bauvorhaben;
+- c. die Finanzierung des Bauvorhabens und des Betriebs der Einrichtung ist gesichert;
+- d. kantonale Beiträge von mindestens 40 Prozent der anerkannten Baukosten sind gesichert.
+
+### Art. 4 Höhe der Beiträge <a id="art-4"></a>
+
+<sup>1</sup> Der Beitrag beläuft sich auf 35 Prozent der anerkannten Baukosten.[^art_4h-1]
+
+<sup>2</sup> Er wird entsprechend herabgesetzt, wenn:
+
+- a. die Einrichtung nur teilweise Aufgaben nach Artikel 2 erfüllt;
+- b. ein Baubeitrag aus der Invalidenversicherung gewährt werden kann; Artikel 75 Absatz 2 des Bundesgesetzes über die Invalidenversicherung[^art_4h-2] gilt nicht.
+
+<sup>3</sup> Von den Kosten eines jeden Bauvorhabens wird vorweg ein Betrag von 200 000 Franken als nicht beitragsberechtigt abgezogen. Bundesbeiträge von weniger als 50 000 Franken werden nicht ausgerichtet.
+
+<sup>4</sup> Baubeiträge können auch in Form von Pauschalen ausgerichtet werden; dabei sind Grösse und Typ der Einrichtung zu berücksichtigen. Der Bundesrat bestimmt die Bemessungsgrundsätze.[^art_4h-3]
+
+[^art_4h-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 1999 (AS 1999 2374 2385; BBl 1999 4).
+[^art_4h-2]: SR 831.20
+[^art_4h-3]: Eingefügt durch Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+
+## 3. Abschnitt: Betriebsbeiträge
+
+### Art. 5 Geltungsbereich <a id="art-5"></a>
+
+<sup>1</sup> Der Bund gewährt Betriebsbeiträge an besondere erzieherische Aufwendungen öffentlicher und privater gemeinnütziger Einrichtungen, die:
+
+- a. junge Erwachsene zur Arbeitserziehung aufnehmen (Art. 100bis StGB[^art_5geltungsbereich-1]).
+- b. [^art_5geltungsbereich-2] sich verpflichten, überwiegend aufzunehmen:
+  - 1. Kinder und Jugendliche in Anwendung von Artikel 82 ff. und 89 ff. des Strafgesetzbuches,
+  - 2. Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind, oder
+  - 3. junge Erwachsene bis zum 22. Altersjahr in Anwendung von Artikel 397*a* des Zivilgesetzbuches[^art_5geltungsbereich-3].
+
+<sup>2</sup> Der Bund kann Beiträge gewähren an den Betrieb von Einrichtungen nach Artikel 2 Absatz 2.
+
+[^art_5geltungsbereich-1]: SR 311.0
+[^art_5geltungsbereich-2]: Fassung gemäss Ziff. II 3 des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126 1131; BBl 1993 I 1169).
+[^art_5geltungsbereich-3]: SR 210
+
+### Art. 6 Voraussetzungen <a id="art-6"></a>
+
+<sup>1</sup> Der Bundesrat bestimmt in sinngemässer Anwendung von Artikel 3 die Voraussetzungen für die Ausrichtung der Beiträge.
+
+<sup>2</sup> Er kann die Gewährung von weitern Voraussetzungen abhängig machen oder mit Auflagen verbinden.
+
+### Art. 7 Höhe der Beiträge <a id="art-7"></a>
+
+<sup>1</sup> Der Beitrag beläuft sich auf 30 Prozent der anerkannten Kosten für das erzieherisch tätige Personal.[^art_7h-1]
+
+<sup>2</sup> Der Bundesrat bestimmt die beitragsberechtigten Kosten und die Bemessungsgrundsätze für die Beiträge.
+
+<sup>3</sup> Artikel 75 Absatz 2 des Bundesgesetzes über die Invalidenversicherung[^art_7h-2] gilt nicht.
+
+[^art_7h-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+[^art_7h-2]: SR 831.20
+
+## 4. Abschnitt: Beiträge an Modellversuche
+
+### Art. 8 Geltungsbereich <a id="art-8"></a>
+
+<sup>1</sup> Der Bund kann Beiträge gewähren an die Entwicklung und Erprobung neuer Methoden und Konzeptionen:
+
+- a. im Straf- und Massnahmenvollzug, einschliesslich Versuche mit Vollzugsformen, die vom Strafgesetzbuch abweichen (Art. 397bis Abs. 4 StGB[^art_8geltungsbereich-1]);
+- b. für spezialisierte Einrichtungen und Vorkehrungen für Kinder und Jugendliche, die in ihrem Sozialverhalten erheblich gestört sind.
+
+<sup>2</sup> Die Beiträge können für eine Versuchsdauer von höchstens fünf Jahren gewährt werden.
+
+<sup>3</sup> Beiträge können auch an die Kosten der Auswertung solcher Versuche gewährt werden.
+
+[^art_8geltungsbereich-1]: SR 311.0
+
+### Art. 9 Voraussetzungen <a id="art-9"></a>
+
+<sup>1</sup> Beiträge werden unter folgenden Voraussetzungen gewährt:
+
+- a. der Träger, die Organisation und die mit der Durchführung des Versuchs beauftragten Personen bieten Gewähr, dass dieser zielgerichtet durchgeführt und systematisch ausgewertet wird;
+- b. die Finanzierung ist für den Versuch und die Auswertung gesichert.
+
+<sup>2</sup> Der Bundesrat kann den Beitrag von weiteren Voraussetzungen abhängig machen.
+
+### Art. 10 Höhe der Beiträge <a id="art-10"></a>
+
+Der Beitrag beläuft sich auf höchstens 80 Prozent der anerkannten Projektkosten, bei bestehenden Einrichtungen auf höchstens 80 Prozent der projektbedingten Mehrkosten.
+
+## 5. Abschnitt: Gemeinsame Bestimmungen
+
+### Art. 11 Verwendung der Beiträge <a id="art-11"></a>
+
+Das Bundesamt für Justiz (Bundesamt) prüft, ob die Beitragsvoraussetzungen eingehalten werden, die Einrichtung zielgerichtet betrieben oder der Modellversuch richtig durchgeführt wird.
+
+### Art. 12 Rückerstattung von Beiträgen <a id="art-12"></a>
+
+<sup>1</sup> Beiträge sind zurückzuerstatten, wenn sie zu Unrecht ausbezahlt worden sind oder wenn der Empfänger sie trotz Mahnung nicht zweckentsprechend verwendet.
+
+<sup>2</sup> Stellt eine Einrichtung, für die Baubeiträge ausgerichtet worden sind, innerhalb von 20 Jahren nach der Schlusszahlung ihren Betrieb ein oder wird sie für einen andern Zweck verwendet, so sind für jedes verbleibende Jahr 5 Prozent des Beitrags zurückzuerstatten.
+
+<sup>3</sup> …[^art_12r-1]
+
+[^art_12r-1]: Aufgehoben durch Anhang Ziff. 3 des Subventionsgesetzes vom 5. Okt. 1990 (SR 616.1).
+
+## 6. Abschnitt: Organisation und Verfahren
+
+### Art. 13 Beitragsgesuche <a id="art-13"></a>
+
+<sup>1</sup> Beitragsgesuche kantonaler Behörden sind vor Beginn des Baus oder des Modellversuchs mit den erforderlichen Unterlagen dem Bundesamt einzureichen.
+
+<sup>2</sup> Andere Beitragsgesuche sind vor Beginn des Baus oder des Modellversuchs mit den erforderlichen Unterlagen der kantonalen Behörde einzureichen. Diese prüft die Gesuche und leitet sie mit ihrer Stellungnahme an das Bundesamt weiter. Gesuche um Beiträge nach Artikel 8 sind direkt dem Bundesamt einzureichen, wenn sie bloss die Entwicklung neuer Konzeptionen bezwecken.
+
+### Art. 14 Beitragsverfügung <a id="art-14"></a>
+
+Das Eidgenössische Justiz- und Polizeidepartement verfügt die Zusicherung, Auszahlung und Rückerstattung von Beiträgen.
+
+### Art. 15 Änderung der Voraussetzungen <a id="art-15"></a>
+
+<sup>1</sup> Werden Projekte wesentlich geändert oder erweitert, so ist ein Ergänzungsgesuch zu stellen. Das Ergänzungsgesuch ist nach Artikel 13 einzureichen und zu behandeln.
+
+<sup>2</sup> Ein zugesicherter Beitrag kann aufgrund der Schlussabrechnung erhöht werden, wenn während der Bauausführung oder der Durchführung des Versuchs infolge Teuerung oder anderer nicht voraussehbarer Umstände Mehrkosten entstanden sind. Ein Ergänzungsgesuch ist nicht erforderlich.
+
+### Art. 16 Auszahlung der nicht pauschalierten Beiträge; Vorschuss[^art_16auszahlung-1] <a id="art-16"></a>
+
+<sup>1</sup> Das Bundesamt setzt den endgültigen Beitrag aufgrund der Schlussabrechnung fest und veranlasst die Auszahlung der Beiträge:
+
+- a. für Bauten nach Prüfung der Bauabrechnung und der Abrechnungsbelege sowie nach Zusicherung der kantonalen Beiträge;
+- b. für Modellversuche nach Prüfung der periodischen Abrechnungen und der Abrechnungsbelege.
+
+<sup>2</sup> Das Bundesamt kann auf Gesuch hin Vorschüsse im Umfang von höchstens 80 Prozent der zugesicherten Beiträge gewähren.
+
+[^art_16auszahlung-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+
+### Art. 16*a*[^art_16aauszahlung-1] Auszahlung der Pauschalbeiträge; Vorschuss <a id="art-16a"></a>
+
+<sup>1</sup> Die Schlusszahlung erfolgt im Rahmen der verfügbaren Kredite nach Bauabnahme beziehungsweise nach Einreichung und Genehmigung der Ausführungspläne.
+
+<sup>2</sup> Teuerungsbedingte Mehr- oder Minderkosten werden bei der Schlusszahlung berücksichtigt.
+
+<sup>3</sup> Pauschalbeiträge können im Sinne eines Vorschusses (Art. 16 Abs. 2) frühestens dann ausbezahlt werden, wenn und soweit Aufwendungen unmittelbar bevorstehen.
+
+[^art_16aauszahlung-1]: Eingefügt durch Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 1999 (AS 1999 2374 2385; BBl 1999 4).
+
+## 7. Abschnitt: Information, Dokumentation und Statistik
+
+### Art. 17 Information und Dokumentation <a id="art-17"></a>
+
+Das Bundesamt sammelt zur Unterstützung der Anstrengungen, die Bund und Kantone nach Artikel 1 unternehmen, Erfahrungen und Erkenntnisse des In- und Auslandes und informiert darüber die Organe der Kantone und der Einrichtungen sowie die interessierten Organisationen. Es kann auch beratende Aufgaben übernehmen.
+
+### Art. 18 Statistik <a id="art-18"></a>
+
+<sup>1</sup> Der Bundesrat veranlasst für die Aufgaben nach Artikel 1 Statistiken über Einrichtungen zum Vollzug von Strafen und Massnahmen, ihre Insassen und andere Personen im Straf- und Massnahmenvollzug. Er kann die Kantone und private Einrichtungen mit der Erhebung der Daten beauftragen und sie verpflichten, in eigener Kompetenz beschaffte statistische Angaben zur Verfügung zu stellen.
+
+<sup>2</sup> Die beschafften Personendaten dürfen nur für Statistiken nach Absatz 1 verwendet werden; sie dürfen nicht bekanntgegeben werden.
+
+## 8. Abschnitt: Schlussbestimmungen
+
+### Art. 19 Vollzug <a id="art-19"></a>
+
+Der Bundesrat vollzieht dieses Gesetz und erlässt die Ausführungsbestimmungen.
+
+### Art. 20 Aufhebung bisherigen Rechts <a id="art-20"></a>
+
+Das Bundesgesetz vom 6. Oktober 1966[^art_20aufhebungbis-1] über Bundesbeiträge an Strafvollzugs- und Erziehungsanstalten wird aufgehoben.
+
+[^art_20aufhebungbis-1]: [AS 1967 29, 1977 2249 Ziff. I 111]
+
+### Art. 21[^art_21-1] Übergangsbestimmung zur Änderung vom 19. März 1999 <a id="art-21"></a>
+
+<sup>1</sup> Baubeiträge werden nach bisherigem Recht zugesichert, wenn:
+
+- a. bis Ende des Jahres, das dem Inkrafttreten des neuen Rechts vorangeht:
+  - 1. ein Beitragsgesuch eingereicht wurde,
+  - 2. die Baukosten mittels Kostenvoranschlag ausgewiesen sind, und
+  - 3. die zuständigen kantonalen Behörden die Finanzierung des Bauprojektes bewilligt haben; und
+- b. der Baubeginn spätestens zwei Jahre nach Inkrafttreten erfolgt ist oder erfolgen wird.
+
+<sup>2</sup> Für die Berechnung der Betriebsbeiträge gilt das neue Recht erstmals für das dem Inkrafttreten folgende Jahr.
+
+[^art_21-1]: Fassung gemäss Ziff. I 1 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, Abs. 1 in Kraft seit 1. Jan. 1999 und Abs. 2 seit 1. Sept. 1999 (AS 1999 2374 2385; BBl 1999 4).
+
+### Art. 22 Referendum und Inkrafttreten <a id="art-22"></a>
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 1987[^art_22referendum-1]
+
+[^art_22referendum-1]: BRB vom 29. Okt. 1986 (AS 1986 1940)
