@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.274.11](0.274.11%20%C3%9Cbereinkunft%20betreffend%20Zivilprozessrecht%20%281905%29.md) | Übereinkunft vom 17. Juli 1905 betreffend Zivilprozessrecht |  | 1909-04-27 | 2001-09-14 ([AS 2001 3037](https://fedlex.data.admin.ch/eli/oc/2001/449)) |
 | [0.274.132](0.274.132%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Beweisaufnahme%20im%20Ausland%20in%20Zivil-%20oder%20Handelssachen%20%281970%29.md) | Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen |  | 1995-01-01 | 2001-06-01 ([AS 2001 1928](https://fedlex.data.admin.ch/eli/oc/2001/296)) |
 | [0.274.161](0.274.161%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20betreffend%20Ausk%C3%BCnfte%20%C3%BCber%20ausl%C3%A4ndisches%20Recht%20%281968%29.md) | Europäisches Übereinkommen vom 7. Juni 1968 betreffend Auskünfte über ausländisches Recht |  | 1970-11-20 | 1992-12-15 ([AS 2004 3661](https://fedlex.data.admin.ch/eli/oc/2004/500)) |
 | [0.274.181.361](0.274.181.361%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reiche%20betreffend%20den%20unmittelbaren%20Gesch%C3%A4ftsverkehr%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Erklärung vom 1./13. Dezember 1878 zwischen der Schweiz und dem Deutschen Reiche betreffend den unmittelbaren Geschäftsverkehr zwischen den beiderseitigen Gerichtsbehörden (mit Verzeichnis) |  | 1879-01-01 | 2001-09-01 ([AS 2001 2611](https://fedlex.data.admin.ch/eli/oc/2001/393)) |
