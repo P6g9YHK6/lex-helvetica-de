@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20der%20Staatsbediensteten.md) | Verordnung über die Bearbeitung von Personendaten der Staatsbediensteten |  | 1995-01-01 | 1995-01-01 |
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
 | [126.353.6](126.353.6%20Verordnung%20%C3%BCber%20die%20Umwandlung%20von%20Dienstalterszulagen%20in%20Urlaub.md) | Verordnung über die Umwandlung von Dienstalterszulagen in Urlaub |  | 1993-08-01 | 1993-08-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
