@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [742.101](742.101%20Eisenbahngesetz%20%28EBG%29.md) | Eisenbahngesetz vom 20. Dezember 1957 (EBG) | EBG | 1958-07-01 | 2000-01-01 ([AS 1999 3071](https://fedlex.data.admin.ch/eli/oc/1999/472)) |
+| [742.102](742.102%20Geb%C3%BChrenverordnung%20f%C3%BCr%20den%20%C3%B6ffentlichen%20Verkehr%20%28GebV-%C3%B6V%29.md) | Gebührenverordnung vom 25. November 1998 für den öffentlichen Verkehr (GebV-öV) | GebV-öV | 1999-01-01 | 2000-03-01 ([AS 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
