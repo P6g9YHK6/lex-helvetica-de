@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.22](143.22%20Arbeitszeitverordnung.md) | Arbeitszeitverordnung |  | 1997-07-01 | 1997-07-01 |
 | [143.71](143.71%20Verordnung%20%C3%BCber%20die%20Teuerungszulagen%20an%20Rentenbez%C3%BCger%20der%20Versicherungskasse%20f%C3%BCr%20das%20Staatspersonal.md) | Verordnung über die Teuerungszulagen an Rentenbezüger der Versicherungskasse für das Staatspersonal |  | 1994-01-01 | 1994-01-01 |
+| [143.74](143.74%20Regierungsbeschluss%20%C3%BCber%20den%20Jahresbeitrag%20an%20die%20Risikoversicherung%20der%20Versicherungskasse%E2%80%A6.md) | Regierungsbeschluss über den Jahresbeitrag an die Risikoversicherung der Versicherungskasse für das Staatspersonal |  | 1998-01-01 | 1998-01-01 |
