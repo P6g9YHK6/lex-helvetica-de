@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [IV B/11](IV%20B-11%20Schulgesundheitspflege/) | Schulgesundheitspflege | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Schulgesundheitspflege.md">IV B/11/1</a> Verordnung über die Schulgesundheitspflege<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-4%20Beschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md">IV B/11/4</a> Beschluss über den Schulzahnpflegetarif</details> |
+| [IV B/11](IV%20B-11%20Schulgesundheitspflege/) | Schulgesundheitspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-1%20Verordnung%20%C3%BCber%20die%20Schulgesundheitspflege.md">IV B/11/1</a> Verordnung über die Schulgesundheitspflege<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-2%20Beschluss%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Schul%C3%A4rzte.md">IV B/11/2</a> Beschluss über die Entschädigung der Schulärzte<br>📄 <a href="IV%20B-11%20Schulgesundheitspflege/IV%20B-11-4%20Beschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md">IV B/11/4</a> Beschluss über den Schulzahnpflegetarif</details> |
 
 ## Erlasse
 
