@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [834.1](834.1%20Bundesgesetz%20%C3%BCber%20den%20Erwerbsersatz%20%28Erwerbsersatzgesetz%2C%20EOG%29.md) | Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG) | EOG | 1953-01-01 | 2001-01-01 ([AS 2000 2770](https://fedlex.data.admin.ch/eli/oc/2000/466)) |
-| [834.11](834.11%20Verordnung%20zur%20Erwerbsersatzordnung%20%28EOV%29.md) | Verordnung vom 24. Dezember 1959 zur Erwerbsersatzordnung (EOV) | EOV | 1960-01-01 | 2000-01-01 ([AS 1999 2689](https://fedlex.data.admin.ch/eli/oc/1999/423)) |
+| [834.11](834.11%20Verordnung%20zur%20Erwerbsersatzordnung%20%28EOV%29.md) | Verordnung vom 24. Dezember 1959 zur Erwerbsersatzordnung (EOV) | EOV | 1960-01-01 | 2002-05-01 ([AS 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |

@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.11](511.11%20Verordnung%20%C3%BCber%20die%20Aushebung%20der%20Stellungspflichtigen%20%28VAS%29.md) | Verordnung vom 17. August 1994 über die Aushebung der Stellungspflichtigen (VAS) | VAS | 1995-01-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
+| [511.11](511.11%20Verordnung%20%C3%BCber%20die%20Rekrutierung%20%28VREK%29.md) | Verordnung vom 10. April 2002 über die Rekrutierung (VREK) | VREK | 2002-05-01 | 2002-05-01 ([AS 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |
+| [511.12](511.12%20Verordnung%20%C3%BCber%20die%20medizinische%20Beurteilung%20der%20Diensttauglichkeit%20und%20Dienstf%C3%A4higkeit%20%28VMBDD%29.md) | Verordnung vom 9. September 1998 über die medizinische Beurteilung der Diensttauglichkeit und Dienstfähigkeit (VMBDD) | VMBDD | 1999-01-01 | 2002-05-01 ([AS 2002 723](https://fedlex.data.admin.ch/eli/oc/2002/141)) |
