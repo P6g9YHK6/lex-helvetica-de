@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 225](https://img.shields.io/badge/Erlasse-225-A3261F)
+![Erlasse: 226](https://img.shields.io/badge/Erlasse-226-A3261F)
 
 ## Bereiche
 
@@ -36,6 +36,7 @@
 | [901](901%20Einf%C3%BChrungsgesetz%20zum%20Bundesbeschluss%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete.md) | Einführungsgesetz zum Bundesbeschluss zugunsten wirtschaftlicher Erneuerungsgebiete vom 6. Oktober 1995 |  | 2004-04-01 | 2004-04-01 |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
 | [305b](305b%20Kantonale%20Verordnung%20betreffend%20die%20%C3%9Cberwachung%20des%20Post-%20und%20Fernmeldeverkehrs.md) | Kantonale Verordnung betreffend die Überwachung des Post- und Fernmeldeverkehrs |  | 2004-06-01 | 2004-06-01 |
+| [305c](305c%20Verordnung%20betreffend%20die%20Anordnung%20von%20Untersuchungshaft%20und%20die%20Anklageerhebung%20in%20Strafverfahren.md) | Verordnung betreffend die Anordnung von Untersuchungshaft und die Anklageerhebung in Strafverfahren |  | 2004-12-21 | 2004-12-21 |
 | [309a](309a%20Reglement%20%C3%BCber%20den%20Pikettdienst%20der%20Amtsstatthalter%C3%A4mter%20und%20des%20kantonalen%E2%80%A6.md) | Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
 | [310b](310b%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Hochdorf.md) | Reglement über die Organisation des Amtsstatthalteramtes Hochdorf |  | 1999-01-01 | 1999-01-01 |
