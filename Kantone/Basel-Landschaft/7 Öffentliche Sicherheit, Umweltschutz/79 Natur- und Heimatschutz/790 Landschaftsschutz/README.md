@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [790.412](790.412%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingruebe%C2%BB%2C%20Wittinsburg.md) | Verordnung über das Naturschutzgebiet «Steingruebe», Wittinsburg |  | 1994-02-01 | 1994-02-01 |
 | [790.413](790.413%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntal-Weiher%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck |  | 1994-05-01 | 1994-05-01 |
 | [790.414](790.414%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFirmach-Heidengr%C3%A4bern%C2%BB%2C%20Wintersingen.md) | Verordnung über das Naturschutzgebiet «Firmach-Heidengräbern», Wintersingen |  | 1994-11-01 | 1994-11-01 |
+| [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
