@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 102](https://img.shields.io/badge/Erlasse-102-A3261F)
+![Erlasse: 103](https://img.shields.io/badge/Erlasse-103-A3261F)
 
 ## Bereiche
 
@@ -82,6 +82,7 @@
 | [0.142.114.891](0.142.114.891%20Notenaustausch%20betreffend%20die%20Anerkennung%20Libanons%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Libanons |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
 | [0.142.114.941](0.142.114.941%20Freundschafts-%20und%20Handelsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Freundschafts- und Handelsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1964-09-22 | 1964-09-22 ([AS 1965 381](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
+| [0.142.115.161](0.142.115.161%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Litauen%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Vereinbarung vom 12. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen über die gegenseitige Aufhebung der Visumpflicht |  | 1998-01-11 | 1998-01-11 ([AS 2000 2581](https://fedlex.data.admin.ch/eli/oc/2000/408)) |
 | [0.142.115.162](0.142.115.162%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Litauen%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%E2%80%A6%20%281995%29.md) | Abkommen vom 4. Oktober 1995 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1995-11-03 | 1995-11-03 ([AS 1997 154](https://fedlex.data.admin.ch/eli/oc/1997/154_154_154)) |
 | [0.142.115.169](0.142.115.169%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Litauen%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 26. September 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1996-11-01 | 1996-11-01 ([AS 1996 2988](https://fedlex.data.admin.ch/eli/oc/1996/2988_2988_2988)) |
 | [0.142.115.187](0.142.115.187%20Vereinbarung%20mit%20Luxemburg%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281948%29.md) | Vereinbarung vom 20. Oktober 1948 zwischen der Schweiz und Luxemburg über den Austausch von Stagiaires |  | 1948-10-20 | 1948-10-20 ([AS 1985 1245](https://fedlex.data.admin.ch/eli/oc/1985/1245_1245_1245)) |
