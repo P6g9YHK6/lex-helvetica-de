@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [171.11](171.11%20Bundesgesetz%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20der%20Bundesversammlung%20sowie%E2%80%A6%20%28Gesch%C3%A4ftsverkehrsgesetz%2C%20GVG%29.md) | Bundesgesetz vom 23. März 1962 über den Geschäftsverkehr der Bundesversammlung sowie über die Form, die Bekanntmachung und das Inkrafttreten ihrer Erlasse (Geschäftsverkehrsgesetz) | GVG | 1962-12-01 | 2001-02-01 ([AS 2001 114](https://fedlex.data.admin.ch/eli/oc/2001/21)) |
+| [171.11](171.11%20Bundesgesetz%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20der%20Bundesversammlung%20sowie%E2%80%A6%20%28Gesch%C3%A4ftsverkehrsgesetz%2C%20GVG%29.md) | Bundesgesetz vom 23. März 1962 über den Geschäftsverkehr der Bundesversammlung sowie über die Form, die Bekanntmachung und das Inkrafttreten ihrer Erlasse (Geschäftsverkehrsgesetz) | GVG | 1962-12-01 | 2003-01-01 ([AS 2002 3371](https://fedlex.data.admin.ch/eli/oc/2002/510)) |
 | [171.115](171.115%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Parlamentsdienste.md) | Verordnung der Bundesversammlung vom 7. Oktober 1988 über die Parlamentsdienste |  | 1989-02-01 | 2002-01-01 ([AS 2001 3590](https://fedlex.data.admin.ch/eli/oc/2001/536)) |
 | [171.14](171.14%20Gesch%C3%A4ftsreglement%20des%20St%C3%A4nderates%20%28GRS%29.md) | Geschäftsreglement des Ständerates vom 24. September 1986 | GRS | 1986-12-01 | 2000-01-01 ([AS 1987 222](https://fedlex.data.admin.ch/eli/oc/1987/222_222_222)) |
