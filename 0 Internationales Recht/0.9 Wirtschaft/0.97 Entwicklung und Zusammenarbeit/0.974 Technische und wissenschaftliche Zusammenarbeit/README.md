@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
@@ -47,3 +47,4 @@
 | [0.974.272.9](0.974.272.9%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Tadschikistan%20%C3%BCber%20technische%20und%20finanzielle%E2%80%A6%20%281999%29.md) | Abkommen vom 19. Oktober 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Tadschikistan über technische und finanzielle Zusammenarbeit sowie humanitäre Hilfe |  | 2000-11-15 | 2000-11-15 ([AS 2002 27](https://fedlex.data.admin.ch/eli/oc/2002/7)) |
 | [0.974.273.2](0.974.273.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%E2%80%A6%20%281966%29.md) | Abkommen vom 21. Oktober 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung der Vereinigten Republik Tansania |  | 1966-10-21 | 1966-10-21 ([AS 1967 1155](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Tunesischen%20Republik%20%281972%29.md) | Abkommen vom 27. Oktober 1972 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Tunesischen Republik |  | 1973-09-11 | 1973-09-11 ([AS 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
+| [0.974.278.9](0.974.278.9%20Rahmenvertrag%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Vietnam%E2%80%A6%20%282002%29.md) | Rahmenvertrag vom 7. Juni 2002 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Sozialistischen Republik Vietnam über Entwicklungszusammenarbeit |  | 2002-09-12 | 2002-09-12 ([AS 2003 3300](https://fedlex.data.admin.ch/eli/oc/2003/457)) |
