@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [III B/1/2](III%20B-1-2%20Gesetz%20%C3%BCber%20die%20Freihaltung%20des%20Gel%C3%A4ndes%20zur%20Aus%C3%BCbung%20des%20Skisportes.md) | Gesetz über die Freihaltung des Geländes zur Ausübung des Skisportes |  | 1987-10-01 | 1987-10-01 |
 | [III B/1/3](III%20B-1-3%20Beschluss%20betreffend%20die%20Aufbewahrung%20und%20Verwaltung%20der%20Sparhefte%20bevormundeter%20Personen.md) | Beschluss betreffend die Aufbewahrung und Verwaltung der Sparhefte bevormundeter Personen |  | 1915-05-19 | 1915-05-19 |
+| [III B/1/4](III%20B-1-4%20Vollziehungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 1987-10-01 | 1987-10-01 |
