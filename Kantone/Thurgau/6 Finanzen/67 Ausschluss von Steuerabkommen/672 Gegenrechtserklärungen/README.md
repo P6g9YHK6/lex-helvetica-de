@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [672.1](672.1%20Gegenrechtserkl%C3%A4rung%20mit%20Deutschland%20betreffend%20Steuerbefreiung%20f%C3%BCr%20Verm%C3%A4chtnisse%20und%20Schenkungen.md) | Gegenrechtserklärung mit Deutschland betreffend Steuerbefreiung für Vermächtnisse und Schenkungen |  | 1934-06-12 | 1934-06-12 |
+| [672.2](672.2%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20steuerliche%20Behandlung%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die steuerliche Behandlung von Zuwendungen zu ausschliesslich uneigennützigen Zwecken |  | 1982-01-05 | 1982-01-05 |
 | [672.501](672.501%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Thurgau%20einerseits%20und%20dem%20Regierungsrat%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons Thurgau einerseits und dem Regierungsrat des Kantons Zürich anderseits betreffend Steuerbefreiung für Zuwendungen von der Erbschaftssteuer |  | 1926-06-10 | 1926-06-10 |
 | [672.503](672.503%20Gegenrechtserkl%C3%A4rung%20zwischen%20den%20Regierungen%20der%20Kantone%20Thurgau%20und%20Luzern%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärung zwischen den Regierungen der Kantone Thurgau und Luzern betreffend Befreiung von der Erbschaftssteuer |  | 1934-03-13 | 1934-03-13 |
 | [672.509](672.509%20Gegenrechtserkl%C3%A4rung%20zwischen%20den%20Regierungsr%C3%A4ten%20der%20Kantone%20Thurgau%20und%20Zug%20betreffend%20Befreiung%E2%80%A6.md) | Gegenrechtserklärung zwischen den Regierungsräten der Kantone Thurgau und Zug betreffend Befreiung von der Erbschaftssteuer |  | 1933-02-20 | 1933-02-20 |
