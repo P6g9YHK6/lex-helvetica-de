@@ -1,0 +1,11 @@
+# 📂 BE 436.29: Evangelisch-theologische Fakultät
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [436.291.1](436.291.1%20Reglement%20%C3%BCber%20das%20Studium%20und%20die%20Pr%C3%BCfungen%20an%20der%20Evangelisch-theologischen%20Fakult%C3%A4t.md) | Reglement über das Studium und die Prüfungen an der Evangelisch-theologischen Fakultät | Studien- und Prüfungsreglement der Ev.-theol. Fakultät, RSP Ev.-theol. Fak. | 1999-09-01 | 1999-09-01 |
