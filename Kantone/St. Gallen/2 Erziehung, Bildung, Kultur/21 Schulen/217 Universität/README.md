@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [217.17](217.17%20Habilitationsordnung%20der%20Universit%C3%A4t%20St.Gallen%20%28HO%29.md) | Habilitationsordnung der Universität St.Gallen | HO | 1999-10-01 | 1999-10-01 |
 | [217.29](217.29%20Grossratsbeschluss%20%C3%BCber%20den%20Erg%C3%A4nzungsbau%20der%20Hochschule%20St.Gallen%20f%C3%BCr%20Wirtschafts%E2%80%A6.md) | Grossratsbeschluss über den Ergänzungsbau der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1985-09-23 | 1985-09-23 |
 | [217.31](217.31%20Gehaltsordnung%20f%C3%BCr%20den%20Lehrk%C3%B6rper%20und%20das%20Verwaltungspersonal%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1998-01-01 | 1998-01-01 |
 | [217.311](217.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Erh%C3%B6hung%20der%20Geh%C3%A4lter%20des%20Lehrk%C3%B6rpers%20der%20Hochschule%20St.Gallen%E2%80%A6.md) | Regierungsratsbeschluss über die Erhöhung der Gehälter des Lehrkörpers der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften |  | 1984-01-01 | 1984-01-01 |
