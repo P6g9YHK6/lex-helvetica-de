@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [946.201.1](946.201.1%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Einfuhr%20bestimmter%20Industrieg%C3%BCter.md) | Verordnung vom 11. September 2002 über die Überwachung der Einfuhr bestimmter Industriegüter |  | 2002-09-12 | 2002-09-12 ([AS 2002 3191](https://fedlex.data.admin.ch/eli/oc/2002/477)) |
 | [946.202](946.202%20Bundesgesetz%20%C3%BCber%20die%20Kontrolle%20zivil%20und%20milit%C3%A4risch%20verwendbarer%20G%C3%BCter%E2%80%A6%20%28G%C3%BCterkontrollgesetz%2C%20GKG%29.md) | Bundesgesetz über die Kontrolle zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollgesetz, GKG) | GKG | 1997-10-01 | 2002-03-01 ([AS 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
 | [946.202.1](946.202.1%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Ein-%20und%20Durchfuhr%20zivil%20und%20milit%C3%A4risch%E2%80%A6%20%28G%C3%BCterkontrollverordnung%2C%20GKV%29.md) | Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV) | GKV | 1997-10-01 | 2002-03-01 ([AS 2002 349](https://fedlex.data.admin.ch/eli/oc/2002/78)) |
 | [946.202.21](946.202.21%20Verordnung%20%C3%BCber%20die%20Kontrolle%20von%20Chemikalien%20mit%20ziviler%E2%80%A6%20%28Chemikalienkontrollverordnung%2C%20ChKV%29.md) | Verordnung vom 3. September 1997 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV) | ChKV | 1997-10-01 | 2001-02-01 ([AS 2001 316](https://fedlex.data.admin.ch/eli/oc/2001/68)) |
