@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [VII B](VII%20B%20Bauwesen/) | Bauwesen | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20B%20Bauwesen/VII%20B/">VII B</a>  (5)</details> |
 | [VII C](VII%20C%20%C3%96ffentliche%20Werke/) | Öffentliche Werke | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20C%20%C3%96ffentliche%20Werke/VII%20C/">VII C</a>  (3)</details> |
-| [VII D](VII%20D%20Verkehr/) | Verkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D%20Verkehr/VII%20D/">VII D</a>  (3)</details> |
+| [VII D](VII%20D%20Verkehr/) | Verkehr | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VII%20D%20Verkehr/VII%20D/">VII D</a>  (4)</details> |
