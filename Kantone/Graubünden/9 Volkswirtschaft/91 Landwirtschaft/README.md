@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [914](914%20Tierseuchenbek%C3%A4mpfung/) | Tierseuchenbekämpfung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="914%20Tierseuchenbek%C3%A4mpfung/914.000%20Veterin%C3%A4rgesetz%20%28VetG%29.md">914.000</a> Veterinärgesetz<br>📄 <a href="914%20Tierseuchenbek%C3%A4mpfung/914.050%20Veterin%C3%A4rverordnung.md">914.050</a> Veterinärverordnung<br>📄 <a href="914%20Tierseuchenbek%C3%A4mpfung/914.460%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Sammeldienstes%20zur%20Entsorgung%20tierischer%20Abf%C3%A4lle%20und%20den%20Betrieb%E2%80%A6.md">914.460</a> Reglement über die Organisation des Sammeldienstes zur Entsorgung tierischer Abfälle und den Betrieb der regionalen Sammelstellen</details> |
 | [915](915%20Meliorationen/) | Meliorationen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="915%20Meliorationen/915.100%20Meliorationsgesetz%20des%20Kantons%20Graub%C3%BCnden.md">915.100</a> Meliorationsgesetz des Kantons Graubünden<br>📄 <a href="915%20Meliorationen/915.110%20Vollziehungsverordnung%20zum%20Meliorationsgesetz%20des%20Kantons%20Graub%C3%BCnden.md">915.110</a> Vollziehungsverordnung zum Meliorationsgesetz des Kantons Graubünden</details> |
 | [917](917%20Milchwirtschaft%2C%20Gem%C3%BCse-%2C%20Obst-%20und%20Weinbau%E2%80%A6/) | Milchwirtschaft, Gemüse-, Obst- und Weinbau, Schädlingsbekämpfung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="917%20Milchwirtschaft%2C%20Gem%C3%BCse-%2C%20Obst-%20und%20Weinbau%E2%80%A6/917.271%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md">917.271</a> Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil</details> |
+| [919](919%20Landwirtschaftliches%20Bildungs-%20und%20Beratungszentrum%E2%80%A6/) | Landwirtschaftliches Bildungs- und Beratungszentrum Plantahof | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="919%20Landwirtschaftliches%20Bildungs-%20und%20Beratungszentrum%E2%80%A6/919.100%20Reglement%20der%20Kommission%20f%C3%BCr%20Bildung%20und%20Beratung%20des%20Landwirtschaftlichen%20Bildungs%E2%80%A6.md">919.100</a> Reglement der Kommission für Bildung und Beratung des Landwirtschaftlichen Bildungs- und Beratungszentrums Plantahof</details> |
