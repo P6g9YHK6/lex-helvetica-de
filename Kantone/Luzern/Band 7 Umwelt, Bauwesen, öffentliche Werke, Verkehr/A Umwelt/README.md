@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 138](https://img.shields.io/badge/Erlasse-138-A3261F)
+![Erlasse: 140](https://img.shields.io/badge/Erlasse-140-A3261F)
 
 ## Bereiche
 
@@ -26,7 +26,9 @@
 | [318](318%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20eines%20kantonalen%20Untersuchungsrichteramtes.md) | Grossratsbeschluss über die Errichtung eines kantonalen Untersuchungsrichteramtes |  | 1998-07-01 | 1998-07-01 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
 | [305a](305a%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%20und%20die%20interkantonale%20Zusammenarbeit%20in%20Strafsachen.md) | Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1994-07-06 | 1994-07-06 |
+| [309a](309a%20Reglement%20%C3%BCber%20den%20Pikettdienst%20der%20Amtsstatthalter%C3%A4mter%20und%20des%20kantonalen%E2%80%A6.md) | Reglement über den Pikettdienst der Amtsstatthalterämter und des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [310a](310a%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Sursee.md) | Reglement über die Organisation des Amtsstatthalteramtes Sursee |  | 1995-07-01 | 1995-07-01 |
 | [310b](310b%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Amtsstatthalteramtes%20Hochdorf.md) | Reglement über die Organisation des Amtsstatthalteramtes Hochdorf |  | 1999-01-01 | 1999-01-01 |
+| [310c](310c%20Reglement%20%C3%BCber%20die%20interne%20Organisation%20des%20kantonalen%20Untersuchungsrichteramtes.md) | Reglement über die interne Organisation des kantonalen Untersuchungsrichteramtes |  | 1999-02-01 | 1999-02-01 |
 | [401a](401a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen%20--%20401m.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen --> 401m |  | 1995-01-01 | 1995-01-01 |
 | [901a](901a%20Dekret%20%C3%BCber%20die%20Finanzierung%20der%20Massnahmen%20zugunsten%20wirtschaftlicher%20Erneuerungsgebiete%E2%80%A6.md) | Dekret über die Finanzierung der Massnahmen zugunsten wirtschaftlicher Erneuerungsgebiete des Kantons Luzern |  | 1998-10-01 | 1998-10-01 |
