@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [853.155](853.155%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20Anerkennung%20von%20Jagdkarten.md) | Gegenrechtserklärung gegenüber der Republik Österreich über die Anerkennung von Jagdkarten |  | 1977-04-01 | 1977-04-01 |
 | [853.156](853.156%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Aargau%20%C3%BCber%20die%20Anerkennung%20der%20F%C3%A4higkeitsausweise%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Aargau über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1978-07-01 | 1978-07-01 |
 | [853.157](853.157%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Luzern%20%C3%BCber%20die%20Anerkennung%20der%20F%C3%A4higkeitsausweise%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Luzern über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1992-05-19 | 1992-05-19 |
+| [853.158](853.158%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Basel-Landschaft%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Basel-Landschaft über die Anerkennung der Fähigkeitsausweise zur Jagdausübung |  | 1992-08-01 | 1992-08-01 |
