@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.41](0.41%20Schule/) | Schule | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.41%20Schule/0.411%20Primarschule/">0.411</a> Primarschule (1)</details> |
-| [0.42](0.42%20Wissenschaft%20und%20Forschung/) | Wissenschaft und Forschung | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.420%20Bilaterale%20wisschenschaftliche%20Zusammenarbeit/">0.420</a> Bilaterale wisschenschaftliche Zusammenarbeit (4)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.423%20Europ%C3%A4ische%20wissenschaftliche%20Zusammenarbeit/">0.423</a> Europäische wissenschaftliche Zusammenarbeit (7)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.424%20Kernforschung/">0.424</a> Kernforschung (2)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.425%20Weltraumforschung/">0.425</a> Weltraumforschung (6)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.427%20Astronomische%20Forschung/">0.427</a> Astronomische Forschung (1)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.429%20Meteorologie%20und%20Klimatologie/">0.429</a> Meteorologie und Klimatologie (1)</details> |
+| [0.42](0.42%20Wissenschaft%20und%20Forschung/) | Wissenschaft und Forschung | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.420%20Bilaterale%20wisschenschaftliche%20Zusammenarbeit/">0.420</a> Bilaterale wisschenschaftliche Zusammenarbeit (5)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.423%20Europ%C3%A4ische%20wissenschaftliche%20Zusammenarbeit/">0.423</a> Europäische wissenschaftliche Zusammenarbeit (7)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.424%20Kernforschung/">0.424</a> Kernforschung (2)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.425%20Weltraumforschung/">0.425</a> Weltraumforschung (6)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.427%20Astronomische%20Forschung/">0.427</a> Astronomische Forschung (1)<br>📂 <a href="0.42%20Wissenschaft%20und%20Forschung/0.429%20Meteorologie%20und%20Klimatologie/">0.429</a> Meteorologie und Klimatologie (1)</details> |
 | [0.43](0.43%20Dokumentation/) | Dokumentation | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.43%20Dokumentation/0.434%20Austausch%20von%20Publikationen/">0.434</a> Austausch von Publikationen (1)</details> |
 | [0.44](0.44%20Sprache/) | Sprache. Kunst. Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.44%20Sprache/0.440%20Schutz%20des%20Kulturerbes/">0.440</a> Schutz des Kulturerbes (1)<br>📂 <a href="0.44%20Sprache/0.443%20Filmwesen/">0.443</a> Filmwesen (1)</details> |
