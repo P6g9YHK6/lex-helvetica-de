@@ -1,0 +1,12 @@
+# 📂 FR 426: Weiterbildung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [426.16](426.16%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20und%20weitere%20Beitr%C3%A4ge%20zulasten%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren und weitere Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg |  | 2003-01-01 | 2003-01-01 |
+| [426.32](426.32%20Reglement%20%C3%BCber%20die%20Ausbildung%20an%20der%20Bautechnischen%20Schule%20%28BTS%29.md) | Reglement über die Ausbildung an der Bautechnischen Schule (BTS) |  | 2003-01-01 | 2003-01-01 |
