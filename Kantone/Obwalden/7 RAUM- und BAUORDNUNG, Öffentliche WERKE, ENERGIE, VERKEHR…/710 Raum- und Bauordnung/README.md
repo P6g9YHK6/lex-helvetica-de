@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [710.11](710.11%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 1994-09-01 | 1994-09-01 |
+| [710.211](710.211%20Ausf%C3%BChrungsbestimmungen%20zum%20Bundesgesetz%20%C3%BCber%20die%20Raumplanung%20%28%C3%9Cbergangsrechtliche%20Schutzmassnahmen%29.md) | Ausführungsbestimmungen zum Bundesgesetz über die Raumplanung (Übergangsrechtliche Schutzmassnahmen) |  | 1994-09-01 | 1994-09-01 |
 | [710.4](710.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20kantonalen%20Richtplanes.md) | Kantonsratsbeschluss über die Genehmigung des kantonalen Richtplanes |  | 1987-05-21 | 1987-05-21 |
