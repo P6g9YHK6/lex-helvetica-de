@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VI C](VI%20C/) | Erlasse ohne SR-Nummer | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20C/1%20Allgemeines%2C%20Kantons-%20und%20Gemeindesteuern/">VI C/1</a> Allgemeines, Kantons- und Gemeindesteuern (8)<br>📂 <a href="VI%20C/2%20Bezug%20der%20Bundessteuern/">VI C/2</a> Bezug der Bundessteuern (4)<br>📂 <a href="VI%20C/4%20Geb%C3%BChren/">VI C/4</a> Gebühren – Taxen – Abgaben (1)</details> |
+| [VI C](VI%20C/) | Erlasse ohne SR-Nummer | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20C/1%20Allgemeines%2C%20Kantons-%20und%20Gemeindesteuern/">VI C/1</a> Allgemeines, Kantons- und Gemeindesteuern (9)<br>📂 <a href="VI%20C/2%20Bezug%20der%20Bundessteuern/">VI C/2</a> Bezug der Bundessteuern (4)<br>📂 <a href="VI%20C/4%20Geb%C3%BChren/">VI C/4</a> Gebühren – Taxen – Abgaben (1)</details> |
