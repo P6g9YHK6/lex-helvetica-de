@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [932.22](932.22%20Vertrag%20%C3%BCber%20die%20Abgeltung%20von%20zentrumsmedizinischen%20Spitalleistungen%20sowie%E2%80%A6%20%28Spitalabkommen%20BS-BL%29.md) | Vertrag über die Abgeltung von zentrumsmedizinischen Spitalleistungen sowie der klinischen Lehre und Forschung des Kantons Basel-Stadt durch den Kanton Basel-Landschaft | Spitalabkommen BS/BL | 2000-02-14 | 2000-02-14 |
 | [932.3](932.3%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Augenspitalvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Hospitalisation von Patientinnen und Patienten in der Universitäts-Augenklinik Basel bzw. in der Augenabteilung des Kantonsspitals Liestal | Augenspitalvertrag | 2000-01-01 | 2000-01-01 |
 | [933.14](933.14%20Vertrag%20zwischen%20dem%20B%C3%BCrgerspital%20Basel%20einerseits%20und%20a%29%20dem%20Kantonalverband%20baselst%C3%A4dtischer%E2%80%A6%20%28KSK%29.md) | Vertrag zwischen dem Bürgerspital Basel einerseits und a) dem Kantonalverband baselstädtischer Krankenkassen, b) der Öffentlichen Krankenkasse Basel und c) dem Konkordat der Schweizerischen Krankenkassen (KSK) |  | 1992-01-01 | 1992-01-01 |
+| [933.22](933.22%20Vertrag%20mit%20der%20Psychiatrischen%20Klinik%20Sonnenhalde%20Riehen%E2%80%A6%20%28Sonnenhalde-Vertrag%29.md) | Vertrag mit der Psychiatrischen Klinik Sonnenhalde Riehen über die Hospitalisation von Patientinnen und Patienten in der Allgemeinen Abteilung | Sonnenhalde-Vertrag | 2003-01-01 | 2003-01-01 |
 | [934.11](934.11%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Kranken-%2C%20Rettungs-%20und%20Leichentransports.md) | Verordnung über die Organisation des Kranken-, Rettungs- und Leichentransports |  | 2000-03-01 | 2000-03-01 |
 | [934.12](934.12%20Vereinbarung%20%C3%BCber%20Dienstleistungen%20der%20Sanit%C3%A4t%20Basel%20auf%20dem%20Gebiet%E2%80%A6%20%28Vereinbarung%20Sanit%C3%A4tsdienst%29.md) | Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft | Vereinbarung Sanitätsdienst | 2001-01-01 | 2001-01-01 |
 | [934.13](934.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die gegenseitige Benützung von Einrichtungen des koordinierten Sanitätsdienstes |  | 1978-02-01 | 1978-02-01 |
