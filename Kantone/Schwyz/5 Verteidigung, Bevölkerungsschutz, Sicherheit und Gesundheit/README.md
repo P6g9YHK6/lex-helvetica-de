@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [54](54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/) | Öffentliche Ordnung und Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/544.110%20Verordnung%20betreffend%20Sammlungen%20zu%20wohlt%C3%A4tigen%20und%20gemeinn%C3%BCtzigen%20Zwecken.md">544.110</a> Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken</details> |
+| [54](54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/) | Öffentliche Ordnung und Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/543.110%20Verordnung%20%C3%BCber%20die%20Errichtung%20und%20den%20Betrieb%20%C3%B6ffentlicher%20Zeltpl%C3%A4tze.md">543.110</a> Verordnung über die Errichtung und den Betrieb öffentlicher Zeltplätze<br>📄 <a href="54%20%C3%96ffentliche%20Ordnung%20und%20Sicherheit/544.110%20Verordnung%20betreffend%20Sammlungen%20zu%20wohlt%C3%A4tigen%20und%20gemeinn%C3%BCtzigen%20Zwecken.md">544.110</a> Verordnung betreffend Sammlungen zu wohltätigen und gemeinnützigen Zwecken</details> |
 | [57](57%20Gesundheit/) | Gesundheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="57%20Gesundheit/573%20Heilmittel%2C%20Gifte/">573</a> Heilmittel, Gifte (2)</details> |
 | [58](58%20Lebensmittelpolizei/) | Lebensmittelpolizei | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="58%20Lebensmittelpolizei/580.110%20Kantonale%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Verkehr%20mit%20Lebensmitteln%E2%80%A6%20%28KLMG%29.md">580.110</a> Kantonale Vollziehungsverordnung zur Bundesgesetzgebung über den Verkehr mit Lebensmitteln und Gebrauchsgegenständen</details> |
