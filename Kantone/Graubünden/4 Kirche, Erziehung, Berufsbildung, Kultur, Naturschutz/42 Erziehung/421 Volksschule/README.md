@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [421.090](421.090%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bewilligung%20und%20Subventionierung%20von%20Fortbildungsurlauben%E2%80%A6.md) | Ausführungsbestimmungen über die Bewilligung und Subventionierung von Fortbildungsurlauben der Volksschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [421.150](421.150%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Beitritt des Kantons Graubünden zum Konkordat über die Schulkoordination |  | 1972-10-02 | 1972-10-02 |
 | [421.160](421.160%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 |
+| [421.210](421.210%20Verordnung%20%C3%BCber%20die%20Talschaftssekundarschulen%20mit%20m%C3%B6glicher%20gymnasialer%20Vorbildung.md) | Verordnung über die Talschaftssekundarschulen mit möglicher gymnasialer Vorbildung |  | 1999-08-01 | 1999-08-01 |
