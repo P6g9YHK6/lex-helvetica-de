@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [500.400](500.400%20Gesetz%20%C3%BCber%20%C3%B6ffentliche%20Schutzimpfungen%20gegen%20%C3%BCbertragbare%20Krankheiten%20%28Impfgesetz%29.md) | Gesetz über öffentliche Schutzimpfungen gegen übertragbare Krankheiten | Impfgesetz | 1958-01-01 | 1958-01-01 |
 | [500.700](500.700%20Erh%C3%B6hung%20des%20Beitrages%20des%20Kantons%20Graub%C3%BCnden%20an%20die%20Stiftung%20Schweizerisches%20Forschungsinstitut%E2%80%A6.md) | Erhöhung des Beitrages des Kantons Graubünden an die Stiftung Schweizerisches Forschungsinstitut für Hochgebirgsklima und Medizin in Davos |  | 1988-03-14 | 1988-03-14 |
 | [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 1997-07-01 |
+| [500.900](500.900%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Kantonalen%20Psychiatrischen%20Dienste%E2%80%A6%20%28Psychiatrie-Organisationsgesetz%29.md) | Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden | Psychiatrie-Organisationsgesetz | 2002-01-01 | 2002-01-01 |
