@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -41,3 +41,4 @@
 | [0.741.619.663](0.741.619.663%20Abkommen%20mit%20der%20Regierung%20der%20Sozialistischen%20Republik%20Rum%C3%A4nien%20%C3%BCber%20die%20internationalen%E2%80%A6%20%281977%29.md) | Abkommen vom 2. September 1977 zwischen dem Schweizerischen Bundesrat und der Regierung der Sozialistischen Republik Rumänien über die internationalen Beförderungen auf der Strasse |  | 1978-03-30 | 1978-03-30 ([AS 1978 343](https://fedlex.data.admin.ch/eli/oc/1978/343_343_343)) |
 | [0.741.619.714](0.741.619.714%20Abkommen%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Schweden%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281973%29.md) | Abkommen vom 12. Dezember 1973 zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Schweden über die internationalen Beförderungen auf der Strasse |  | 1974-04-22 | 1974-04-22 ([AS 1974 1014](https://fedlex.data.admin.ch/eli/oc/1974/1014_1014_1014)) |
 | [0.741.619.758](0.741.619.758%20Abkommen%20mit%20der%20Regierung%20der%20Tunesischen%20Republik%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%281981%29.md) | Abkommen vom 12. Januar 1981 zwischen dem Schweizerischen Bundesrat und der Regierung der Tunesischen Republik über die internationalen Beförderungen auf der Strasse |  | 1981-09-11 | 1981-09-11 ([AS 1981 1702](https://fedlex.data.admin.ch/eli/oc/1981/1702_1702_1702)) |
+| [0.741.619.763](0.741.619.763%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20T%C3%BCrkei%20%C3%BCber%20die%20internationalen%20Bef%C3%B6rderungen%20auf%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 18. August 1977 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Türkei über die internationalen Beförderungen auf der Strasse (mit Prot.) |  | 1978-08-04 | 1985-11-07 ([AS 1985 1937](https://fedlex.data.admin.ch/eli/oc/1985/1937_1937_1937)) |
