@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [121](121%20B%C3%BCrgerrecht/) | Bürgerrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="121%20B%C3%BCrgerrecht/121.11%20B%C3%BCrgerrechtsverordnung%20%28BRV%29.md">121.11</a> Bürgerrechtsverordnung</details> |
 | [125](125%20Volksrechte/) | Volksrechte | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="125%20Volksrechte/125.1%20Gesetz%20%C3%BCber%20Referendum%20und%20Initiative%20%28RIG%29.md">125.1</a> Gesetz über Referendum und Initiative</details> |
