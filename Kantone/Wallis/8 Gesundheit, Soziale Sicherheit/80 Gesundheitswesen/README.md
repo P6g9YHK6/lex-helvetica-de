@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [800.1](800.1%20Gesundheitsgesetz%20%28GG%29.md) | Gesundheitsgesetz | GG | 2004-01-01 | 2004-01-01 |
+| [800.10](800.10%20Gesetz%20%C3%BCber%20die%20Krankenanstalten%20und%20-institutionen%20%28GKAI%29.md) | Gesetz über die Krankenanstalten und -institutionen | GKAI | 2004-07-16 | 2004-07-16 |
 | [800.102](800.102%20Reglement%20%C3%BCber%20den%20Gesundheits-%20und%20Ethikrat.md) | Reglement über den Gesundheits- und Ethikrat |  | 1996-12-01 | 1996-12-01 |
 | [800.104](800.104%20Beschluss%20betreffend%20die%20beim%20Vollzug%20des%20Gesundheitsgesetzes%20anfallenden%20Kosten.md) | Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten |  | 2001-06-15 | 2001-06-15 |
 | [800.16](800.16%20Verordnung%20zur%20%C3%9Cbertragung%20der%20Infrastrukturen%20der%20Spit%C3%A4ler.md) | Verordnung zur Übertragung der Infrastrukturen der Spitäler |  | 2004-01-01 | 2004-01-01 |
