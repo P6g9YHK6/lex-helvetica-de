@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [625.7](625.7%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.721%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Aare%2C%20soweit%20diese%20die%20Grenze%E2%80%A6.md">625.721</a> Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.731%20%C3%9Cbereinkunft%20mit%20dem%20Kanton%20Basel-%20Landschaft%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Fischfanges%E2%80%A6.md">625.731</a> Übereinkunft mit dem Kanton Basel- Landschaft über die Ausübung des Fischfanges in den interkantonalen Fischgewässern von Holderbank (Kanton Solothurn) und Langenbruck (Kanton Basel-Landschaft), dem Augstbach und dem Musbächlein<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.732%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Birs%2C%20soweit%20diese%20die%20Grenze%E2%80%A6.md">625.732</a> Übereinkunft über die Ausübung der Fischerei in der Birs, soweit diese die Grenze zwischen den Kantonen Basel- Landschaft und Solothurn bildet</details> |
+| [625.7](625.7%20Interkantonale%20Vereinbarungen/) | Interkantonale Vereinbarungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.721%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Aare%2C%20soweit%20diese%20die%20Grenze%E2%80%A6.md">625.721</a> Übereinkunft über die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.731%20%C3%9Cbereinkunft%20mit%20dem%20Kanton%20Basel-%20Landschaft%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Fischfanges%E2%80%A6.md">625.731</a> Übereinkunft mit dem Kanton Basel- Landschaft über die Ausübung des Fischfanges in den interkantonalen Fischgewässern von Holderbank (Kanton Solothurn) und Langenbruck (Kanton Basel-Landschaft), dem Augstbach und dem Musbächlein<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.732%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20in%20der%20Birs%2C%20soweit%20diese%20die%20Grenze%E2%80%A6.md">625.732</a> Übereinkunft über die Ausübung der Fischerei in der Birs, soweit diese die Grenze zwischen den Kantonen Basel- Landschaft und Solothurn bildet<br>📄 <a href="625.7%20Interkantonale%20Vereinbarungen/625.733%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Dorfbach%20Ruestelbach%20und%20Orisbach.md">625.733</a> Übereinkunft über die Ausübung der Fischerei im Dorfbach Ruestelbach und Orisbach</details> |
 
 ## Erlasse
 
