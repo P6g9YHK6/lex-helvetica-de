@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [771.610](771.610%20Convention%20pour%20le%20r%C3%A8glement%20des%20rapports%20avec%20la%20France%20au%20sujet%20de%20certaines%20clauses%20du%20r%C3%A9gime%E2%80%A6.md) | Convention pour le règlement des rapports entre la Suisse et la France au sujet de certaines clauses du régime juridique de la future dérivation de Kembs |  | 1927-12-29 | 1927-12-29 |
 | [771.700](771.700%20Staatsvertrag%20%C3%BCber%20Wasserben%C3%BCtzung%20aus%20der%20Wiese%20abgeschlossen%20zwischen%20dem%20Markgrafen%20Karl%E2%80%A6.md) | Staatsvertrag über Wasserbenützung aus der Wiese abgeschlossen zwischen dem Markgrafen Karl Friedrich von Baden und Bürgermeister und Rat der Stadt Basel am 16./25. August 1756 |  | 1895-06-01 | 1895-06-01 |
 | [771.710](771.710%20Vereinbarung%20betreffend%20Sicherung%20des%20Vollzugs%20des%20Staatsvertrages%20zwischen%20der%20Stadt%20Basel%E2%80%A6.md) | Vereinbarung betreffend Sicherung des Vollzugs des Staatsvertrages vom 16./25. August 1756 zwischen der Stadt Basel und dem Markgrafen Karl Friedrich von Baden über Wasserbenützung aus der Wiese [1] [2] |  | 1895-06-01 | 1895-06-01 |
 | [771.720](771.720%20Vereinbarung%20betreffend%20%C3%84nderung%20der%20am%2019.%20Oktober%201894%20vereinbarten%20Vollzugsbestimmungen%E2%80%A6.md) | Vereinbarung betreffend Änderung der am 19. Oktober 1894 vereinbarten Vollzugsbestimmungen zum Staatsvertrage vom 16. und 25. August 1756 zwischen der Stadt Basel und dem Markgrafen Karl Friedrich von Baden über Wasserbenützung aus der Wiese [1] |  | 1914-05-02 | 1914-05-02 |
