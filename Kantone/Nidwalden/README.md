@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Bereiche
 
@@ -13,7 +13,7 @@
 | [3](3%20Bildung/) | Bildung - Kultur | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Bildung/31%20Bildung/">31</a> Bildung (9)<br>📂 <a href="3%20Bildung/32%20Kultur/">32</a> Kultur (3)</details> |
 | [4](4%20Milit%C3%A4r/) | Militär - Zivilschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Milit%C3%A4r/41%20Milit%C3%A4r/">41</a> Militär (1)</details> |
 | [5](5%20Finanzen/) | Finanzen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Finanzen/52%20Kantonale%20und%20kommunale%20Steuern/">52</a> Kantonale und kommunale Steuern (3)</details> |
-| [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (2)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (8)</details> |
+| [6](6%20Bau/) | Bau - Strassen - Wasser - Energie - Verkehr | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Bau/62%20Strassen/">62</a> Strassen (1)<br>📂 <a href="6%20Bau/63%20Wasserrecht/">63</a> Wasserrecht (4)<br>📂 <a href="6%20Bau/64%20Energie/">64</a> Energie (2)<br>📂 <a href="6%20Bau/65%20Verkehr/">65</a> Verkehr (8)</details> |
 | [7](7%20Gesundheit/) | Gesundheit - Umweltschutz - Arbeit - Soziale Sicherheit | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Gesundheit/73%20Arbeit/">73</a> Arbeit (2)</details> |
 | [8](8%20Wirtschaft/) | Wirtschaft | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Wirtschaft/82%20Landwirtschaft/">82</a> Landwirtschaft (3)<br>📂 <a href="8%20Wirtschaft/84%20Jagd%20und%20Fischerei/">84</a> Jagd und Fischerei (13)<br>📂 <a href="8%20Wirtschaft/85%20Industrie%20und%20Gewerbe/">85</a> Industrie und Gewerbe (2)<br>📂 <a href="8%20Wirtschaft/86%20Handel/">86</a> Handel (1)</details> |
 | [9](9%20Polizei/) | Polizei | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Polizei/91%20Organisation/">91</a> Organisation (3)<br>📂 <a href="9%20Polizei/92%20Schutz%20der%20%C3%B6ffentlichen%20Ordnung%20und%20Sicherheit/">92</a> Schutz der öffentlichen Ordnung und Sicherheit (1)<br>📂 <a href="9%20Polizei/93%20Gewerbepolizei/">93</a> Gewerbepolizei (1)</details> |
