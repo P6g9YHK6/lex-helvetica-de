@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [296](296%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Adligenswil%20und%20Ebikon-Dierikon%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Betreibungskreise Adligenswil und Ebikon/Dierikon zu einem Betreibungskreis |  | 1993-01-01 | 1993-01-01 |
 | [297](297%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Gisikon-Honau-Root%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Gisikon-Honau-Root und Udligenswil-Meierskappel zu einem Betreibungskreis |  | 1997-04-20 | 1997-04-20 |
 | [296a](296a%20Beschluss%20%C3%BCber%20die%20Vereinigung%20der%20Betreibungskreise%20Pfaffnau%20und%20Roggliswil%20zu%20einem%E2%80%A6.md) | Beschluss über die Vereinigung der Betreibungskreise Pfaffnau und Roggliswil zu einem Betreibungskreis |  | 1997-01-26 | 1997-01-26 |
+| [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Bildung%20der%20Betreibungskreise%20Hitzkirch%E2%80%A6.md) | Beschluss über die Genehmigung der Bildung der Betreibungskreise Hitzkirch, Hochdorf-Hohenrain-Römerswil und Aesch-Altwis-Ermensee-Schongau |  | 1998-11-27 | 1998-11-27 |
