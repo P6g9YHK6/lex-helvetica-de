@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [432.2](432.2%20Bibliotheken/) | Bibliotheken | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.2%20Bibliotheken/432.211%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Nationalbibliothek%20%28Nationalbibliotheksverordnung%2C%20NBibV%29.md">432.211</a> Verordnung vom 14. Januar 1998 über die Schweizerische Nationalbibliothek (Nationalbibliotheksverordnung, NBibV)<br>📄 <a href="432.2%20Bibliotheken/432.28%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20die%20Stiftung%20Bibliomedia.md">432.28</a> Bundesgesetz vom 19. Dezember 2003 über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia </details> |
+| [432.2](432.2%20Bibliotheken/) | Bibliotheken | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.2%20Bibliotheken/432.211%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Nationalbibliothek%20%28Nationalbibliotheksverordnung%2C%20NBibV%29.md">432.211</a> Verordnung vom 14. Januar 1998 über die Schweizerische Nationalbibliothek (Nationalbibliotheksverordnung, NBibV)<br>📄 <a href="432.2%20Bibliotheken/432.219.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Schweizerischen%20Landesbibliothek.md">432.219.1</a> Verordnung des EDI vom 21. März 1997 über die Gebühren der Schweizerischen Landesbibliothek<br>📄 <a href="432.2%20Bibliotheken/432.28%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20die%20Stiftung%20Bibliomedia.md">432.28</a> Bundesgesetz vom 19. Dezember 2003 über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia </details> |
 | [432.3](432.3%20Schweizerisches%20Nationalmuseum/) | Schweizerisches Nationalmuseum | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="432.3%20Schweizerisches%20Nationalmuseum/432.39%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Schweizerischen%20Landesmuseums%20%28Geb%C3%BChrenverordnung%20SLM%2C%20GebV-SLM%29.md">432.39</a> Verordnung vom 11. April 2001 über die Gebühren des Schweizerischen Landesmuseums (Gebührenverordnung SLM, GebV-SLM)</details> |
 
 ## Erlasse
