@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [814.311](814.311%20Regierungsratsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20gemeinsam%20ben%C3%BCtzte%20Abw%C3%A4sserkan%C3%A4le%20von%20Gemeinden.md) | Regierungsratsbeschluss über Beiträge an gemeinsam benützte Abwässerkanäle von Gemeinden |  | 1965-07-01 | 1965-07-01 |
 | [814.323](814.323%20Vereinbarung%20zwischen%20den%20Kantonen%20Thurgau%20und%20St.%20Gallen%20%C3%BCber%20den%20Bau%20und%20Betrieb%20einer%20gemeinsamen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Thurgau und St. Gallen über den Bau und Betrieb einer gemeinsamen zentralen Abwasserreinigungsanlage |  | 1967-02-07 | 1967-02-07 |
+| [814.37](814.37%20Vereinbarung%20%C3%BCber%20den%20Zweckverband%20Abfallverwertung%20Bazenheid.md) | Vereinbarung über den Zweckverband Abfallverwertung Bazenheid |  | 1967-02-07 | 1967-02-07 |
