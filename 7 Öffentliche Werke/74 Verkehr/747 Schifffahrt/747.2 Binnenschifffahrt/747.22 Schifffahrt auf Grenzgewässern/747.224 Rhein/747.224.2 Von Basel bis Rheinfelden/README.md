@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [747.224.211](747.224.211%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Schifffahrtspolizeiverordnung%20Basel-Rheinfelden.md) | Verordnung vom 2. April 1998 über die Inkraftsetzung der Schifffahrtspolizeiverordnung Basel-Rheinfelden |  | 1998-07-01 | 2001-01-01 ([AS 2000 3008](https://fedlex.data.admin.ch/eli/oc/2000/544)) |
 | [747.224.221](747.224.221%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Patenten%20f%C3%BCr%20den%20Hochrhein.md) | Verordnung vom 19. April 2002 über die Erteilung von Patenten für den Hochrhein |  | 2002-07-01 | 2002-07-01 ([AS 2002 2477](https://fedlex.data.admin.ch/eli/oc/2002/330)) |
+| [747.224.221.1](747.224.221.1%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20die%20Erteilung%20von%20Patenten%20f%C3%BCr%20den%20Hochrhein.md) | Verordnung vom 19. April 2002 über die Inkraftsetzung der Verordnung über die Erteilung von Patenten für den Hochrhein |  | 2002-07-01 | 2002-07-01 ([AS 2002 2500](https://fedlex.data.admin.ch/eli/oc/2002/331)) |
 | [747.224.25](747.224.25%20Bundesratsbeschluss%20%C3%BCber%20Ausnahmen%20vom%20Postregal.md) | Bundesratsbeschluss vom 29. April 1960 über Ausnahmen vom Postregal |  | 1960-05-15 | 1960-05-15 ([AS 1960 437](https://fedlex.data.admin.ch/eli/oc/1960/437_469_455)) |
