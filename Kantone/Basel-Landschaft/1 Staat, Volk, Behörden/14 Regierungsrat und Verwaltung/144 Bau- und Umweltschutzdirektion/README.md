@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [144.1](144.1%20Dekret%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20bei%20Gesch%C3%A4ften%20des%20Liegenschaftsverkehrs%20des%20Kantons%20Basel-Landschaft.md) | Dekret über die Zuständigkeit bei Geschäften des Liegenschaftsverkehrs des Kantons Basel-Landschaft |  | 1995-03-01 | 1995-03-01 |
+| [144.211](144.211%20Pflichtenheft%20f%C3%BCr%20die%20Aufgaben%20des%20Amtes%20f%C3%BCr%20Orts-%20und%20Regionalplanung%20im%20Rahmen%20der%20Schulplanung.md) | Pflichtenheft für die Aufgaben des Amtes für Orts- und Regionalplanung im Rahmen der Schulplanung |  | 2004-08-01 | 2004-08-01 |
 | [144.221](144.221%20Weisung%20%C3%BCber%20die%20Energiesparmassnahmen%20in%20der%20kantonalen%20Verwaltung.md) | Weisung über die Energiesparmassnahmen in der kantonalen Verwaltung |  | 1978-01-01 | 1978-01-01 |
 | [144.271](144.271%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Sicherheitsinspektorates.md) | Verordnung über die Gebühren des Sicherheitsinspektorates |  | 1997-01-01 | 1997-01-01 |
 | [144.28](144.28%20Verordnung%20%C3%BCber%20das%20Parkieren%20auf%20Staatsareal.md) | Verordnung über das Parkieren auf Staatsareal |  | 1996-08-01 | 1996-08-01 |
