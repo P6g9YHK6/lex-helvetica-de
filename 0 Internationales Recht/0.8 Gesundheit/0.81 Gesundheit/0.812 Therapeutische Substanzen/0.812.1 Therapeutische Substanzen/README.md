@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.812.101.945.4](0.812.101.945.4%20Abkommen%20mit%20Italien%20%C3%BCber%20den%20Heilmittelhandel%20%281936%29.md) | Abkommen vom 20. Juni 1936 zwischen der Schweiz und Italien über den Heilmittelhandel |  | 1939-05-01 | 1939-05-01 ([AS 55 528](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Notenaustausch%20mit%20Liechtenstein%20betreffend%20die%20Geltung%20der%20schweizerischen%E2%80%A6%20%282001%29.md) | Notenaustausch vom 11. Dezember 2001 zwischen der Schweiz und Liechtenstein betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein |  | 2002-01-01 | 2002-01-01 ([AS 2002 2788](https://fedlex.data.admin.ch/eli/oc/2002/410)) |
 | [0.812.121.0](0.812.121.0%20Einheits-%C3%9Cbereinkommen%20von%201961%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%2C%20abgeschlossen%20am%2030.%20M%C3%A4rz%201961%20%281961%29.md) | Einheits-Übereinkommen von 1961 über die Betäubungsmittel, abgeschlossen am 30. März 1961 |  | 1970-02-22 | 2004-03-15 ([AS 2004 3407](https://fedlex.data.admin.ch/eli/oc/2004/442)) |
+| [0.812.121.01](0.812.121.01%20Protokoll%20zur%20%C3%84nderung%20des%20Einheits-%C3%9Cbereinkommens%20von%201961%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%281972%29.md) | Protokoll vom 25. März 1972 zur Änderung des Einheits-Übereinkommens von 1961 über die Betäubungsmittel |  | 1996-05-22 | 2004-04-15 ([AS 2004 3413](https://fedlex.data.admin.ch/eli/oc/2004/443)) |
 | [0.812.121.1](0.812.121.1%20Protokoll%20%C3%BCber%20die%20Aufhebung%20der%20%C3%9Cbereinkommen%20von%20Br%C3%BCssel%20betreffend%20Vereinheitlichung%E2%80%A6%20%281952%29.md) | Protokoll vom 20. Mai 1952 über die Aufhebung der Übereinkommen von Brüssel betreffend Vereinheitlichung der Vorschriften für die stark wirkenden Arzneimittel |  | 1953-03-10 | 1953-03-10 ([AS 1953 485](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Internationales%20Opium-Abkommen%20%28mit%20vier%20Prot.%29.md) | Internationales Opium-Abkommen vom 23. Januar 1912 (mit vier Prot.) |  | 1925-01-15 | 1971-09-01 ([AS 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
 | [0.812.121.4](0.812.121.4%20Internationales%20Abkommen%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%281925%29.md) | Internationales Abkommen vom 19. Februar 1925 über die Betäubungsmittel |  | 1929-07-02 | 1971-09-01 ([AS 1971 1611](https://fedlex.data.admin.ch/eli/oc/1971/1611_1611_1611)) |
