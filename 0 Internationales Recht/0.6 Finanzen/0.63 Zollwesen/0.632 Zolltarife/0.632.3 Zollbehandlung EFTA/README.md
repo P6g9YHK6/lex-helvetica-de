@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [0.632.315.981](0.632.315.981%20Abkommen%20in%20Form%20eines%20Briefwechsels%20mit%20Norwegen%20im%20Rahmen%20des%20Allgemeinen%20Pr%C3%A4ferenzsystems%20%282001%29.md) | Abkommen vom 19./23. Januar 2001 in Form eines Briefwechsels zwischen der Schweiz und Norwegen im Rahmen des Allgemeinen Präferenzsystems |  | 2002-07-12 | 2002-07-12 ([AS 2004 2553](https://fedlex.data.admin.ch/eli/oc/2004/304)) |
 | [0.632.316.251](0.632.316.251%20Interimsabkommen%20zwischen%20den%20EFTA-Staaten%20und%20der%20PLO%20handelnd%20zu%20Gunsten%20der%20Pal%C3%A4stinensischen%E2%80%A6%20%281998%29.md) | Interimsabkommen vom 30. November 1998 zwischen den EFTA-Staaten und der PLO handelnd zu Gunsten der Palästinensischen Behörde (mit Prot., Verständigungsprotokoll und Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3731](https://fedlex.data.admin.ch/eli/oc/2004/525)) |
 | [0.632.316.251.1](0.632.316.251.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Pal%C3%A4stinensischen%20Beh%C3%B6rde%20%C3%BCber%20Abmachungen%E2%80%A6%20%281998%29.md) | Vereinbarung in Form eines Briefwechsels vom 30. November 1998 zwischen der Schweizerischen Eidgenossenschaft und der Palästinensischen Behörde über Abmachungen im Agrarbereich (mit Anhängen) |  | 1999-07-01 | 1999-07-01 ([AS 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
+| [0.632.317.631](0.632.317.631%20Abkommen%20zwischen%20den%20EFTA-L%C3%A4ndern%20und%20der%20T%C3%BCrkei%20%28mit%20Verst%C3%A4ndigungsprotokoll%2C%20Prot.%E2%80%A6%20%281991%29.md) | Abkommen vom 10. Dezember 1991 zwischen den EFTA-Ländern und der Türkei (mit Verständigungsprotokoll, Prot. und Anhängen) |  | 1992-04-01 | 2002-12-19 ([AS 2010 5439](https://fedlex.data.admin.ch/eli/oc/2010/773)) |
 | [0.632.317.631.1](0.632.317.631.1%20Vereinbarung%20in%20Form%20eines%20Briefwechsels%20mit%20der%20T%C3%BCrkei%20%C3%BCber%20Abmachungen%20im%20Agrarbereich%20%281991%29.md) | Vereinbarung in Form eines Briefwechsels vom 10. Dezember 1991 zwischen der Schweiz und der Türkei über Abmachungen im Agrarbereich (mit Anhängen) |  | 1992-04-01 | 1992-04-01 ([AS 1993 171](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
