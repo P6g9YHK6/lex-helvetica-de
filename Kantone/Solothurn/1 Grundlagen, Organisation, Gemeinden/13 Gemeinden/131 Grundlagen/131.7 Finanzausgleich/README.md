@@ -1,0 +1,11 @@
+# 📂 SO 131.7: Finanzausgleich
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [131.722](131.722%20Verordnung%20%C3%BCber%20die%20Festsetzung%20von%20Kosteneinheiten%20im%20direkten%20Finanzausgleich.md) | Verordnung über die Festsetzung von Kosteneinheiten im direkten Finanzausgleich |  | 2004-01-01 | 2004-01-01 |
