@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [741.1](741.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Alters-%20und%20Hinterlassenenversicherung.md) | Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung |  | 1993-04-25 | 1993-04-25 |
+| [741.11](741.11%20Vollziehungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%E2%80%A6%20%28Ausgleichskassenverordnung%29.md) | Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung | Ausgleichskassenverordnung | 2004-07-01 | 2004-07-01 |
 | [741.2](741.2%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Invalidenversicherung.md) | Einführungsverordnung zur Bundesgesetzgebung über die Invalidenversicherung |  | 1993-01-01 | 1993-01-01 |
 | [741.3](741.3%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28Erg%C3%A4nzungsleistungsgesetz%29.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung | Ergänzungsleistungsgesetz | 1999-01-01 | 1999-01-01 |
 | [741.5](741.5%20Gesetz%20%C3%BCber%20Heilp%C3%A4dagogische%20Werkst%C3%A4tten.md) | Gesetz über Heilpädagogische Werkstätten |  | 2001-01-01 | 2001-01-01 |
