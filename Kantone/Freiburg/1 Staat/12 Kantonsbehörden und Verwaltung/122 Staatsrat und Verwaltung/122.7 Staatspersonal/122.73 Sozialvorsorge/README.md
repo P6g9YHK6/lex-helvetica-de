@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 1994-01-01 |
+| [122.73.1](122.73.1%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Staatspersonals%20%28PKG%29.md) | Gesetz über die Pensionskasse des Staatspersonals | PKG | 1994-01-01 | 1995-01-01 |
 | [122.73.13](122.73.13%20Beschluss%20%C3%BCber%20die%20Arbeitsweise%20des%20Vorstands%20der%20Pensionskasse%20des%20Staatspersonals.md) | Beschluss über die Arbeitsweise des Vorstands der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
 | [122.73.14](122.73.14%20Beschluss%20%C3%BCber%20die%20Rundungsmethoden%20bei%20der%20Berechnung%20der%20Beitr%C3%A4ge%20und%20Leistungen%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Rundungsmethoden bei der Berechnung der Beiträge und Leistungen der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
 | [122.73.23](122.73.23%20Beschluss%20%C3%BCber%20die%20Berechnung%20des%20Einkaufs%20und%20dessen%20Amortisation%20bei%20der%20Pensionskasse%E2%80%A6.md) | Beschluss über die Berechnung des Einkaufs und dessen Amortisation bei der Pensionskasse des Staatspersonals |  | 1994-01-01 | 1994-01-01 |
