@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [618.112.1](618.112.1%20Anhang%20zur%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%2C%20Brandverh%C3%BCtung%2C%20Feuerwehr%E2%80%A6.md) | Anhang zur Vollzugsverordnung vom 13. Januar 1987 zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe |  | 1987-07-16 | 1987-07-16 |
 | [618.112.21](618.112.21%20%C3%84nderung%20der%20einheitlichen%20Grundlage%20f%C3%BCr%20die%20Geb%C3%A4udeversicherungswerte.md) | Änderung der einheitlichen Grundlage für die Gebäudeversicherungswerte |  | 1991-01-01 | 1991-01-01 |
 | [618.112.22](618.112.22%20Festsetzung%20und%20Anpassung%20des%20minimalen%20Versicherungswertes.md) | Festsetzung und Anpassung des minimalen Versicherungswertes |  | 1991-01-01 | 1991-01-01 |
+| [618.112.23](618.112.23%20Anpassung%20der%20Geb%C3%A4ude-Versicherungswerte%20an%20die%20Baukosten%20-%20Index%20f%C3%BCr%202009.md) | Anpassung der Gebäude-Versicherungswerte an die Baukosten: Index für 2009 |  | 1997-01-01 | 1997-01-01 |
 | [618.115](618.115%20Statuten%20des%20Schweizerischen%20Pools%20f%C3%BCr%20Erdbebendeckung.md) | Statuten des Schweizerischen Pools für Erdbebendeckung |  | 1994-01-01 | 1994-01-01 |
 | [618.115.1](618.115.1%20Beitritt%20der%20Solothurnischen%20Geb%C3%A4udeversicherung%20zum%20Schweizerischen%20Pool%20f%C3%BCr%20Erdbebenversicherung.md) | Beitritt der Solothurnischen Gebäudeversicherung zum Schweizerischen Pool für Erdbebenversicherung |  | 1978-10-25 | 1978-10-25 |
 | [618.182](618.182%20Reglement%20%C3%BCber%20die%20Einzelrisikobewertung.md) | Reglement über die Einzelrisikobewertung |  | 1987-01-01 | 1987-01-01 |
