@@ -1,0 +1,11 @@
+# 📂 BS 2: Zivilrecht · Strafrecht · Rechtspflege
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [23](23%20Vollstreckung%20%C2%B7%20Schuldbetreibung%20und%20Konkurs%20%C2%B7%20Gant/) | Vollstreckung · Schuldbetreibung und Konkurs · Gant | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="23%20Vollstreckung%20%C2%B7%20Schuldbetreibung%20und%20Konkurs%20%C2%B7%20Gant/230.700%20Uebereinkunft%20mit%20der%20Krone%20W%C3%BCrttemberg%2C%20betreffend%20die%20Konkursverh%C3%A4ltnisse%20und%20gleiche%20Behandlung%E2%80%A6.md">230.700</a> Uebereinkunft zwischen der Schweizerischen Eidgenossenschaft und der Krone Württemberg, betreffend die Konkursverhältnisse und gleiche Behandlung der beyderseitigen Staatsangehörigen in Konkursfällen.</details> |
