@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -27,5 +27,6 @@
 | [451.325](451.325%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20La%20Mara%C3%AEche%20de%20Plex%20in%20Collonges.md) | Entscheid betreffend den Schutz des Hochmoors "La Maraîche de Plex" in Collonges |  | 1995-03-22 | 1995-03-22 |
 | [451.326](451.326%20Entscheid%20betreffend%20den%20Schutz%20des%20Auengebietes%20Sand%20in%20Oberwald.md) | Entscheid betreffend den Schutz des Auengebietes "Sand" in Oberwald |  | 1995-10-18 | 1995-10-18 |
 | [451.327](451.327%20Entscheid%20betreffend%20den%20Schutz%20der%20Moore%20-%20B%C3%A4rfel%2C%20Triest%2C%20Blasestafel%20und%20Mutterseewji%2C%20Gemeinde%E2%80%A6.md) | Entscheid betreffend den Schutz der Moore: "Bärfel", "Triest", "Blasestafel" und "Mutterseewji", Gemeinde Oberwald |  | 1996-07-05 | 1996-07-05 |
+| [451.328](451.328%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20Simplon-Hopschusee%20und%20Umfeld.md) | Entscheid betreffend den Schutz des Hochmoors Simplon-Hopschusee und Umfeld |  | 1996-07-05 | 1996-07-05 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
