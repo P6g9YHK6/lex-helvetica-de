@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [786.46](786.46%20Regierungsratsbeschluss%20%C3%BCber%20die%20Naturschutzzone%20St%C3%A4derried%2C%20Gemeinde%20Alpnach.md) | Regierungsratsbeschluss über die Naturschutzzone Städerried, Gemeinde Alpnach |  | 2000-03-31 | 2000-03-31 |
 | [786.47](786.47%20Regierungsratsbeschluss%20%C3%BCber%20die%20Naturschutzzone%20Schlierenr%C3%BCti%2C%20Gemeinde%20Alpnach.md) | Regierungsratsbeschluss über die Naturschutzzone Schlierenrüti, Gemeinde Alpnach |  | 1999-05-27 | 1999-05-27 |
 | [786.47](786.47%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonale%20Schutz-%20und%20Nutzungsplanung%20Grosses%20Melchtal%20%281998%29.md) | Regierungsratsbeschluss über die kantonale Schutz- und Nutzungsplanung Grosses Melchtal |  | 1998-05-12 | - |
+| [786.48](786.48%20Regierungsratsbeschluss%20%C3%BCber%20die%20kantonalen%20Schutz-%20und%20Nutzungspl%C3%A4ne%20zur%20Erhaltung%20der%20national%E2%80%A6.md) | Regierungsratsbeschluss über die kantonalen Schutz- und Nutzungspläne zur Erhaltung der national bedeutenden Moore im Alpwirtschaftsgebiet der Gemeinden Kerns, Alpnach und Engelberg |  | 2000-09-21 | 2000-09-21 |
