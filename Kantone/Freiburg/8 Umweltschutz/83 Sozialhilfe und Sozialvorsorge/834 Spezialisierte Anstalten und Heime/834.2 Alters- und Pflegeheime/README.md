@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [834.2.12](834.2.12%20Verordnung%20%C3%BCber%20die%20Ermittlung%20des%20Pflege-%20und%20Betreuungsbedarfs.md) | Verordnung über die Ermittlung des Pflege- und Betreuungsbedarfs |  | 2002-01-01 | 2002-01-01 ([FR BL/AGS 2001 f 650 / d 662](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9867/pdf_file)) |
+| [834.2.12](834.2.12%20Verordnung%20%C3%BCber%20die%20Ermittlung%20des%20Pflege-%20und%20Betreuungsbedarfs.md) | Verordnung über die Ermittlung des Pflege- und Betreuungsbedarfs |  | 2002-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
