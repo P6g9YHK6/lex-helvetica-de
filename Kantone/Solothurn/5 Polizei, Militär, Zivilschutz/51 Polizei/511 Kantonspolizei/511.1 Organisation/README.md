@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 1991-01-01 |
+| [511.11](511.11%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Gesetz über die Kantonspolizei |  | 1991-01-01 | 2001-08-01 |
 | [511.12](511.12%20Dienstreglement%20f%C3%BCr%20die%20Kantonspolizei.md) | Dienstreglement für die Kantonspolizei |  | 1991-09-01 | 1991-09-01 |
 | [511.131](511.131%20Verordnung%20%C3%BCber%20Privatdetektive%20und%20Sicherheitsunternehmen.md) | Verordnung über Privatdetektive und Sicherheitsunternehmen |  | 1991-09-01 | 1991-09-01 |
 | [511.155.1](511.155.1%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20die%20Kompetenzabgrenzung%20zwischen%20der%20Polizei%20Kanton%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit und die Kompetenzabgrenzung zwischen der Polizei Kanton Solothurn und den Stadtpolizeien Grenchen, Olten und Solothurn |  | 2001-01-01 | 2001-01-01 |
