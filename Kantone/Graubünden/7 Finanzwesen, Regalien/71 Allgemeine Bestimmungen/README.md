@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [710.300](710.300%20Verordnung%20%C3%BCber%20die%20Finanzkontrolle%20des%20Kantons%20Graub%C3%BCnden%20%281997%29.md) | Verordnung über die Finanzkontrolle des Kantons Graubünden |  | 1997-01-01 | 1997-01-01 |
+| [710.600](710.600%20Reglement%20f%C3%BCr%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20aus%20der%20Spezialfinanzierung%E2%80%A6%20%28Landeslotterie-Reglement%2C%20LLR%29.md) | Reglement für die Ausrichtung von Beiträgen aus der Spezialfinanzierung Landeslotterie | Landeslotterie-Reglement, LLR | 1998-01-01 | 1998-01-01 |
