@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172.056.11](172.056.11%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28V%C3%B6B%29.md) | Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB) | VöB | 1996-01-01 | 2000-04-01 ([AS 2000 1227](https://fedlex.data.admin.ch/eli/oc/2000/198)) |
 | [172.056.12](172.056.12%20Verordnung%20%C3%BCber%20die%20Anpassung%20der%20Schwellenwerte%20im%20%C3%B6ffentlichen%20Beschaffungswesen%20f%C3%BCr%20das%20Jahr%202000.md) | Verordnung vom 8. Dezember 1999 über die Anpassung der Schwellenwerte im öffentlichen Beschaffungswesen für das Jahr 2000 |  | 2000-01-01 | 2000-01-01 ([AS 1999 3496](https://fedlex.data.admin.ch/eli/oc/1999/491)) |
 | [172.057.31](172.057.31%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Leih-%20und%20Repr%C3%A4sentationsfahrzeugen%20durch%20Bedienstete%20des%20Bundes.md) | Verordnung vom 21. November 1990 über die Benützung von Leih- und Repräsentationsfahrzeugen durch Bedienstete des Bundes |  | 1990-12-01 | 2000-01-01 ([AS 2000 198](https://fedlex.data.admin.ch/eli/oc/2000/35)) |
