@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [0.946.293.941](0.946.293.941%20Vorl%C3%A4ufiges%20Handelsabkommen%20mit%20der%20Republik%20Haiti%20%281936%29.md) | Vorläufiges Handelsabkommen vom 23. Dezember 1936 zwischen der Schweiz und der Republik Haiti |  | 1936-12-23 | 1936-12-23 ([AS 53 80](https://fedlex.data.admin.ch/eli/oc/53/80_80_84)) |
 | [0.946.294.271](0.946.294.271%20Handelsabkommen%20mit%20der%20Republik%20Indonesien%20%28mit%20Prot.%20und%20Briefwechsel%29.md) | Handelsabkommen vom 30. Dezember 1954 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indonesien (mit Prot. und Briefwechsel) |  | 1955-01-01 | 1955-01-01 ([AS 1955 64](https://fedlex.data.admin.ch/eli/oc/1955/64_64_65)) |
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
+| [0.946.294.362](0.946.294.362%20Wirtschaftliche%20Beziehungen%20mit%20Iran%2C%20Briefwechsel%20%281964%29.md) | Wirtschaftliche Beziehungen mit Iran, Briefwechsel vom 1. Februar 1964 |  | 1964-02-01 | 1964-02-01 ([AS 1964 91](https://fedlex.data.admin.ch/eli/oc/1964/91_87_87)) |
 | [0.946.294.411](0.946.294.411%20Notenaustausch%20zwischen%20der%20Regierung%20von%20Irland%20und%20der%20Regierung%20der%20Schweizerischen%E2%80%A6%20%281951%29.md) | Notenaustausch vom 26. Dezember 1951 zwischen der Regierung von Irland und der Regierung der Schweizerischen Eidgenossenschaft betreffend den Abschluss eines Handelsabkommens |  | 1951-12-26 | 1951-12-26 ([AS 1951 1367](https://fedlex.data.admin.ch/eli/oc/1951/1367_1376_1409)) |
 | [0.946.294.491](0.946.294.491%20Gemeinsames%20Protokoll%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281956%29.md) | Gemeinsames Protokoll vom 14. September 1956 zwischen der Schweiz und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1956 1199](https://fedlex.data.admin.ch/eli/oc/1956/1199_1281_1295)) |
 | [0.946.294.491.1](0.946.294.491.1%20Briefwechsel%20mit%20dem%20Staate%20Israel%20%C3%BCber%20den%20Handelsverkehr%20zwischen%20den%20beiden%20L%C3%A4ndern%20%281957%29.md) | Briefwechsel vom 28. März 1957 zwischen der Schweizerischen Eidgenossenschaft und dem Staate Israel über den Handelsverkehr zwischen den beiden Ländern |  | 1956-10-15 | 1956-10-15 ([AS 1959 311](https://fedlex.data.admin.ch/eli/oc/1959/311_325_302)) |
