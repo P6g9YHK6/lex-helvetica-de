@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [721.11](721.11%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2003-06-07 | 2003-06-07 |
 | [721.252](721.252%20Kantonsratsbeschluss%20betreffend%20Rahmenkredit%20und%20Verfahren%20f%C3%BCr%20die%20Planung%20von%20kantonalen%20Hochbauten.md) | Kantonsratsbeschluss betreffend Rahmenkredit und Verfahren für die Planung von kantonalen Hochbauten |  | 1992-09-24 | 1992-09-24 |
 | [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2001-03-15 | 2001-03-15 |
