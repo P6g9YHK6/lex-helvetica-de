@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.121.10](916.121.10%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Ausfuhr%20von%20Gem%C3%BCse%2C%20Obst%20und%20Gartenbauerzeugnissen%20%28VEAGOG%29.md) | Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG) | VEAGOG | 1999-01-01 | 2003-02-01 ([AS 2003 147](https://fedlex.data.admin.ch/eli/oc/2003/16)) |
+| [916.121.10](916.121.10%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Ausfuhr%20von%20Gem%C3%BCse%2C%20Obst%20und%20Gartenbauerzeugnissen%20%28VEAGOG%29.md) | Verordnung vom 7. Dezember 1998 über die Ein- und Ausfuhr von Gemüse, Obst und Gartenbauerzeugnissen (VEAGOG) | VEAGOG | 1999-01-01 | 2004-01-01 ([AS 2003 4393](https://fedlex.data.admin.ch/eli/oc/2003/657)) |
 | [916.121.100](916.121.100%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Festlegung%20von%20Perioden%20und%20Fristen%20sowie%E2%80%A6%20%28VEAGOG-Freigabeverordnung%29.md) | Verordnung des BLW vom 12. Januar 2000 über die Festlegung von Perioden und Fristen sowie die Freigabe von Zollkontingentsteilmengen für die Einfuhr von frischem Gemüse, frischem Obst und von frischen Schnittblumen (VEAGOG-Freigabeverordnung) |  | 2000-03-01 | 2001-03-01 ([AS 2001 1336](https://fedlex.data.admin.ch/eli/oc/2001/183)) |
