@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
+![Erlasse: 76](https://img.shields.io/badge/Erlasse-76-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.748.127.192.63](0.748.127.192.63%20Abkommen%20mit%20der%20Republik%20Kolumbien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281971%29.md) | Abkommen vom 29. November 1971 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien über den regelmässigen Luftverkehr |  | 1974-11-21 | 1974-11-21 ([AS 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
 | [0.748.127.192.72](0.748.127.192.72%20Abkommen%20mit%20Kongo-Brazzaville%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281964%29.md) | Abkommen vom 24. Oktober 1964 zwischen der Schweiz und Kongo-Brazzaville über den regelmässigen Luftverkehr |  | 1968-07-30 | 1968-07-30 ([AS 1966 715](https://fedlex.data.admin.ch/eli/oc/1966/715_743_735)) |
 | [0.748.127.192.73](0.748.127.192.73%20Abkommen%20mit%20der%20Demokratischen%20Republik%20des%20Kongo%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281970%29.md) | Abkommen vom 21. Januar 1970 zwischen der Schweiz und der Demokratischen Republik des Kongo über den regelmässigen Luftverkehr |  | 1971-09-13 | 1975-02-03 ([AS 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
+| [0.748.127.192.76](0.748.127.192.76%20Abkommen%20mit%20der%20Demokratischen%20Volksrepublik%20Korea%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 16. Juni 1995 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Volksrepublik Korea über den Luftlinienverkehr (mit Anhang) |  | 1997-03-20 | 1997-03-20 ([AS 2003 2434](https://fedlex.data.admin.ch/eli/oc/2003/353)) |
 | [0.748.127.192.81](0.748.127.192.81%20Abkommen%20mit%20der%20Republik%20Korea%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281975%29.md) | Abkommen vom 15. Dezember 1975 zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea über den regelmässigen Luftverkehr |  | 1976-11-20 | 1990-08-20 ([AS 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
 | [0.748.127.193.14](0.748.127.193.14%20Vereinbarung%20%C3%BCber%20Luftverkehrslinien%20mit%20D%C3%A4nemark%20%281950%29.md) | Vereinbarung vom 22. Juni 1950 über Luftverkehrslinien zwischen der Schweiz und Dänemark |  | 1951-05-11 | 1997-02-12 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.25](0.748.127.193.25%20Abkommen%20mit%20den%20Vereinigten%20Arabischen%20Emiraten%20%C3%BCber%20die%20Errichtung%20regelm%C3%A4ssiger%E2%80%A6%20%281989%29.md) | Abkommen vom 13. März 1989 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Arabischen Emiraten über die Errichtung regelmässiger Luftverkehrslinien zwischen ihren Gebieten und darüber hinaus (mit Anhang) |  | 1993-02-09 | 1993-02-09 ([AS 1993 1526](https://fedlex.data.admin.ch/eli/oc/1993/1526_1526_1526)) |
