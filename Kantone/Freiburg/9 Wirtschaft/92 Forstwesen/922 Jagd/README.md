@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,10 @@
 | [922.112](922.112%20Verordnung%20ILFD%20%C3%BCber%20die%20Grenzen%20der%20Wildsektoren.md) | Verordnung ILFD über die Grenzen der Wildsektoren |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
 | [922.12](922.12%20Reglement%20%C3%BCber%20die%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd.md) | Reglement über die Fähigkeitsprüfung für die Jagd |  | 1999-05-10 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.121](922.121%20Verordnung%20ILFD%20%C3%BCber%20die%20Teilpr%C3%BCfungen%20der%20F%C3%A4higkeitspr%C3%BCfung%20f%C3%BCr%20die%20Jagd%20und%20die%20Bedingungen%E2%80%A6.md) | Verordnung ILFD über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg |  | 1999-06-01 | 2004-04-01 ([FR 2004_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2395/pdf_file)) |
-| [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | 2004-07-01 ([FR 2004_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2451/pdf_file)) |
+| [922.14](922.14%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20%28JaAusR%29.md) | Reglement über die Ausübung der Jagd | JaAusR | 2004-07-01 | 2004-07-01 |
+| [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein%20%282000%29.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | - |
+| [922.142](922.142%20Verordnung%20%C3%BCber%20die%20besonderen%20Rechte%20der%20Schweisshundef%C3%BChrer.md) | Verordnung über die besonderen Rechte der Schweisshundeführer |  | 2004-07-01 | 2004-07-01 |
+| [922.17](922.17%20Verordnung%20%C3%BCber%20die%20Wildschutzgebiete.md) | Verordnung über die Wildschutzgebiete |  | 2004-07-01 | 2004-07-01 |
 | [922.181](922.181%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Fahrzeugen%20durch%20die%20J%C3%A4ger.md) | Verordnung über die Benützung von Fahrzeugen durch die Jäger |  | 2003-01-01 | 2003-01-01 |
 | [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.4](922.4%20Konkordat%20%C3%BCber%20die%20Aus%C3%BCbung%20und%20die%20Beaufsichtigung%20der%20Jagd.md) | Konkordat über die Ausübung und die Beaufsichtigung der Jagd |  | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
