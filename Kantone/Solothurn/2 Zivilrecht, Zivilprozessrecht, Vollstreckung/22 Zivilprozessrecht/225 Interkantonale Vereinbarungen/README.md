@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Bereiche
 
@@ -14,6 +14,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [225.31](225.31%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1976-12-27 | 1976-12-27 |
+| [225.32](225.32%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1976-12-27 | 1976-12-27 |
 | [225.41](225.41%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1971-07-01 | 1971-07-01 |
 | [225.42](225.42%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Beitritt zum Konkordat über die Schiedsgerichtsbarkeit |  | 1971-07-01 | 1971-07-01 |
 | [225.5](225.5%20Gegenrechtserkl%C3%A4rungen%20f%C3%BCr%20die%20Zulassung%20ausserkantonaler%20Anw%C3%A4lte%20in%20der%20unentgeltlichen%E2%80%A6.md) | Gegenrechtserklärungen für die Zulassung ausserkantonaler Anwälte in der unentgeltlichen Rechtspflege |  | 1948-05-14 | 1948-05-14 |
