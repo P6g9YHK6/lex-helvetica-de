@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I](I%20Enteignung%2C%20Perimeter%2C%20%C3%B6ffentliche%20Beschaffungen/) | Enteignung, Perimeter, öffentliche Beschaffungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Enteignung%2C%20Perimeter%2C%20%C3%B6ffentliche%20Beschaffungen/731%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20Entsch%C3%A4digungen%20aus%20vorbereitenden%20Enteignungshandlungen.md">731</a> Beschluss über die Zuständigkeit für Entschädigungen aus vorbereitenden Enteignungshandlungen</details> |
-| [III](III%20Feuerpolizei%2C%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/) | Feuerpolizei, Gebäude- und Elementarschadenversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Feuerpolizei%2C%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/750b%20Verordnung%20%C3%BCber%20die%20Versicherung%20von%20Erdbebensch%C3%A4den.md">750b</a> Verordnung über die Versicherung von Erdbebenschäden</details> |
+| [III](III%20Feuerpolizei%2C%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/) | Feuerpolizei, Gebäude- und Elementarschadenversicherung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Feuerpolizei%2C%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/750a%20Geb%C3%A4udeversicherungsverordnung%20%28GVV%29.md">750a</a> Gebäudeversicherungsverordnung<br>📄 <a href="III%20Feuerpolizei%2C%20Geb%C3%A4ude-%20und%20Elementarschadenversicherung/750b%20Verordnung%20%C3%BCber%20die%20Versicherung%20von%20Erdbebensch%C3%A4den.md">750b</a> Verordnung über die Versicherung von Erdbebenschäden</details> |
