@@ -1,0 +1,11 @@
+# 📂 TG 411.6: Staatsbeiträge
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [411.661](411.661%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20Beitr%C3%A4ge%20an%20Musikschulen%20f%C3%BCr%20Jugendliche%20%28MSV%29.md) | Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche | MSV | 2004-01-01 | 2004-01-01 |
