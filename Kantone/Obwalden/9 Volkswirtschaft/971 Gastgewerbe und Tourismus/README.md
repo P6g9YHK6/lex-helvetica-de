@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [971.11](971.11%20Gastgewerbeverordnung%20%28GGV%29.md) | Gastgewerbeverordnung | GGV | 1997-11-01 | 1997-11-01 |
 | [971.211](971.211%20Regierungsratsbeschluss%20%C3%BCber%20bauliche%20Richtlinien%20f%C3%BCr%20Gastwirtschaftsbetriebe.md) | Regierungsratsbeschluss über bauliche Richtlinien für Gastwirtschaftsbetriebe |  | 1981-01-01 | 1981-01-01 |
 | [971.31](971.31%20Tourismusverordnung%20%28TV%29.md) | Tourismusverordnung | TV | 1998-01-01 | 1998-01-01 |
+| [971.311](971.311%20Weisungen%20zur%20Meldung%20von%20%C3%9Cbernachtungen%20nach%20Tourismusgesetz%20%28AB%20TV%29.md) | Weisungen zur Meldung von Übernachtungen nach Tourismusgesetz | AB TV | 1998-01-16 | 1998-01-16 |
 | [971.41](971.41%20Verordnung%20%C3%BCber%20das%20Kampieren.md) | Verordnung über das Kampieren |  | 1977-05-01 | 1977-05-01 |
