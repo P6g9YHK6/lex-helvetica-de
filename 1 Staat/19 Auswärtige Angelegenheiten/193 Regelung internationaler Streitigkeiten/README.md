@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [193.9](193.9%20Bundesgesetz%20%C3%BCber%20die%20Teilnahme%20und%20die%20Finanzhilfe%20des%20Bundes%20an%20das%20Henry-Dunant-Zentrum%E2%80%A6.md) | Bundesgesetz vom 15. Dezember 2000 über die Teilnahme und die Finanzhilfe des Bundes an das Henry-Dunant-Zentrum für den humanitären Dialog |  | 2002-08-01 | 2002-08-01 ([AS 2002 1896](https://fedlex.data.admin.ch/eli/oc/2002/280)) |
+| [193.9](193.9%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20zivilen%20Friedensf%C3%B6rderung%20und%20St%C3%A4rkung%20der%20Menschenrechte.md) | Bundesgesetz vom 19. Dezember 2003 über Massnahmen zur zivilen Friedensförderung und Stärkung der Menschenrechte |  | 2004-05-01 | 2004-05-01 ([AS 2004 2157](https://fedlex.data.admin.ch/eli/oc/2004/253)) |
