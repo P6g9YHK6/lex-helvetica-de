@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [216.3](216.3%20Einf%C3%BChrungsgesetz%20%C3%BCber%20die%20Beh%C3%B6rden%20und%20das%20Verfahren%20in%20Mietsachen.md) | Einführungsgesetz über die Behörden und das Verfahren in Mietsachen |  | 2001-04-07 | 2001-04-07 |
 | [216.5](216.5%20Verordnung%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Verordnung betreffend Einführung des Bundesgesetzes über die Gleichstellung von Frau und Mann |  | 2001-01-01 | 2001-01-01 |
 | [216.511](216.511%20Reglement%20betreffend%20Zusammenarbeit%20der%20Kommission%20f%C3%BCr%20die%20Gleichstellung%20von%20Frau%20und%20Mann%E2%80%A6.md) | Reglement betreffend Zusammenarbeit der Kommission für die Gleichstellung von Frau und Mann mit der kantonalen Verwaltung Zug |  | 1999-06-26 | 1999-06-26 |
+| [216.71](216.71%20Verordnung%20%C3%BCber%20die%20Schlichtungsstelle%20f%C3%BCr%20arbeitsrechtliche%20Streitigkeiten.md) | Verordnung über die Schlichtungsstelle für arbeitsrechtliche Streitigkeiten |  | 2002-01-01 | 2002-01-01 |
