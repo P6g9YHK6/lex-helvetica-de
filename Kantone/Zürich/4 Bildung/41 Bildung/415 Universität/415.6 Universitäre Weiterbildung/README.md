@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.611](415.611%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20in%20Angewandter%20Ethik%20an%20der%20Theologischen%20und%20Philosophischen%E2%80%A6.md) | Reglement über das Nachdiplomstudium in Angewandter Ethik an der Theologischen und Philosophischen Fakultät der Universität Zürich |  | 2005-01-01 | 2005-01-01 |
 | [415.612](415.612%20Verordnung%20%C3%BCber%20das%20Weiterbildungsprogramm%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über das Weiterbildungsprogramm und die Organisation des Master of Advanced Studies in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich und dem Departement Mathematik der ETH Zürich |  | 2003-11-01 | 2003-11-01 |
 | [415.613](415.613%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%20in%20Psychotherapy%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Master of Advanced Studies in Psychotherapy mit kognitiv-verhaltenstherapeutischem und verhaltensmedizinischem Schwerpunkt der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2004-04-01 |
 | [415.614](415.614%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Master of Advanced Studies in psychoanalytic Psychotherapy der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2004-04-01 |
