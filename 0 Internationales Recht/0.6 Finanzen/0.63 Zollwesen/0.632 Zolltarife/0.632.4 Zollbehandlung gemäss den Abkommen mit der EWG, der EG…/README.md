@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.632.401.01](0.632.401.01%20Zusatzprotokoll%20zum%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%E2%80%A6%20%28mit%20Prot.%20Nr.%206%20und%20Erkl.%29.md) | Zusatzprotokoll vom 12. Juli 1989 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft betreffend die Beseitigung bestehender und Verhinderung neuer mengenmässiger Beschränkungen bei der Ausfuhr sowie von Massnahmen gleicher Wirkung (mit Prot. Nr. 6 und Erkl.) |  | 1990-07-04 | 1990-07-04 ([AS 1990 1343](https://fedlex.data.admin.ch/eli/oc/1990/1343_1343_1343)) |
+| [0.632.401.02](0.632.401.02%20Abkommen%20in%20Form%20eines%20Briefwechsels%20zwischen%20der%20Europ%C3%A4ischen%20Gemeinschaft%E2%80%A6%20%281997%29.md) | Abkommen in Form eines Briefwechsels vom 9. Juni 1997 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über ein die gegenseitige Amtshilfe im Zollbereich betreffendes Zusatzprotokoll zum Abkommen vom 22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft |  | 1998-07-01 | 1998-07-01 ([AS 1999 1819](https://fedlex.data.admin.ch/eli/oc/1999/296)) |
 | [0.632.401.1](0.632.401.1%20Protokoll%20Nr.%201%20%C3%BCber%20die%20Regelung%20f%C3%BCr%20bestimmte%20Waren%20%281972%29.md) | Protokoll Nr. 1 vom 22. Juli 1972 über die Regelung für bestimmte Waren (mit Anhängen) |  | 1973-01-01 | 1982-01-01 ([AS 1982 1493](https://fedlex.data.admin.ch/eli/oc/1982/1493_1493_1493)) |
 | [0.632.401.21](0.632.401.21%20Abkommen%20in%20Form%20eines%20Briefwechsels%20mit%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%E2%80%A6%20%281985%29.md) | Abkommen in Form eines Briefwechsels vom 18. November 1985 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft über die Handelsregelung für Suppen, Sossen und Würzmittel |  | 1986-01-01 | 1986-01-01 ([AS 1986 108](https://fedlex.data.admin.ch/eli/oc/1986/108_108_108)) |
 | [0.632.401.6](0.632.401.6%20Zusatzabkommen%20%C3%BCber%20die%20Geltung%20des%20Abkommens%20zwischen%20der%20Europ%C3%A4ischen%20Wirtschaftsgemeinschaft%E2%80%A6%20%281972%29.md) | Zusatzabkommen vom 22. Juli 1972 über die Geltung des Abkommens zwischen der Europäischen Wirtschaftsgemeinschaft und der Schweizerischen Eidgenossenschaft vom 22. Juli 1972 für das Fürstentum Liechtenstein |  | 1973-01-01 | 1975-05-29 ([AS 1975 1441](https://fedlex.data.admin.ch/eli/oc/1975/1441_1441_1441)) |
