@@ -2,12 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [546.1](546.1%20Gesetz%20%C3%BCber%20den%20Schutz%20gegen%20Feuer%20und%20andere%20Naturgewalten%20%28Feuerwehrgesetz%29.md) | Gesetz über den Schutz gegen Feuer und andere Naturgewalten | Feuerwehrgesetz | 2004-01-01 | 2004-01-01 |
+| [546.11](546.11%20Verordnung%20%C3%BCber%20die%20Feuerwehr.md) | Verordnung über die Feuerwehr |  | 2004-01-01 | 2004-01-01 |
+| [546.112](546.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Sarnen.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Sarnen |  | 2004-01-01 | 2004-01-01 |
+| [546.113](546.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20St%C3%BCtzpunktaufgaben%20der%20Feuerwehr%20der%20Gemeinde%20Engelberg.md) | Ausführungsbestimmungen über die Stützpunktaufgaben der Feuerwehr der Gemeinde Engelberg |  | 2004-01-01 | 2004-01-01 |
 | [546.211](546.211%20Regierungsratsbeschluss%20betreffend%20das%20Auff%C3%BCllen%20und%20den%20Verkauf%20von%20Kleinballonen.md) | Regierungsratsbeschluss betreffend das Auffüllen und den Verkauf von Kleinballonen |  | 1973-09-10 | 1973-09-10 |
 | [546.411](546.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Kaminfegerdienst.md) | Ausführungsbestimmungen über den Kaminfegerdienst |  | 1999-01-01 | 1999-01-01 |
 | [546.412](546.412%20Kaminfegertarif.md) | Kaminfegertarif |  | 1990-08-01 | 1990-08-01 |
