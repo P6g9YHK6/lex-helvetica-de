@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [20.3421](20.3421%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%29.md) | Gesetz über die öffentliche Sozialhilfe | Sozialhilfegesetz | 1998-01-01 | 1998-01-01 |
 | [20.3447](20.3447%20Verordnung%20%C3%BCber%20Betriebsbeitr%C3%A4ge%20an%20die%20Stiftung%20%C2%ABUrnerische%20Eingliederungs-%20und%20Arbeitswerkst%C3%A4tte%E2%80%A6.md) | Verordnung über Betriebsbeiträge an die Stiftung «Urnerische Eingliederungs- und Arbeitswerkstätte für Behinderte» |  | 1983-01-01 | 1983-01-01 |
 | [20.3455](20.3455%20Reglement%20%C3%BCber%20die%20Schwangerschafts-%2C%20Ehe-%20und%20Familienberatungsstellen.md) | Reglement über die Schwangerschafts-, Ehe- und Familienberatungsstellen |  | 1990-01-01 | 1990-01-01 |
 | [20.3461](20.3461%20Gesetz%20%C3%BCber%20die%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20%28Alimentenbevorschussungsgesetz%29.md) | Gesetz über die Bevorschussung von Unterhaltsbeiträgen | Alimentenbevorschussungsgesetz | 1996-01-01 | 1996-01-01 |
