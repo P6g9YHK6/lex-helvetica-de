@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [721.2.31](721.2.31%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20P%C3%A9rolles-Sees.md) | Reglement betreffend das Naturschutzgebiet des Pérolles-Sees |  | 1983-05-31 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [721.2.51](721.2.51%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement betreffend das Naturschutzgebiet des Vanil-Noir |  | 1983-01-11 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
+| [721.2.512](721.2.512%20Reglement%20%C3%BCber%20die%20freiwilligen%20Aufseher%20im%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement über die freiwilligen Aufseher im Naturschutzgebiet des Vanil-Noir |  | 2004-01-01 | 2004-01-01 |
 | [721.2.93](721.2.93%20Verordnung%20%C3%BCber%20das%20Waldreservat%20La%20Souche%20auf%20dem%20Gebiet%20der%20Gemeinde%20Arconciel.md) | Verordnung über das Waldreservat La Souche auf dem Gebiet der Gemeinde Arconciel |  | 2003-01-01 | 2003-01-01 |
 | [721.2.94](721.2.94%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Biff%C3%A9%20auf%20dem%20Gebiet%20der%20Gemeinden%20Botterens%E2%80%A6.md) | Verordnung über das Waldreservat En Biffé auf dem Gebiet der Gemeinden Botterens, Châtel-sur-Montsalvens und Villarbeney |  | 2003-01-01 | 2003-01-01 |
 | [721.2.95](721.2.95%20Verordnung%20%C3%BCber%20das%20Waldreservat%20En%20Alli%C3%A8res%20auf%20dem%20Gebiet%20der%20Gemeinde%20Hauteville.md) | Verordnung über das Waldreservat En Allières auf dem Gebiet der Gemeinde Hauteville |  | 2003-01-01 | 2003-01-01 |
