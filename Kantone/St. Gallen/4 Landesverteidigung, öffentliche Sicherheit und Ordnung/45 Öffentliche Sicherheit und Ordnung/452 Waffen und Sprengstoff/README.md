@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [452.15](452.15%20Verordnung%20zur%20eidgen%C3%B6ssischen%20Waffengesetzgebung.md) | Verordnung zur eidgenössischen Waffengesetzgebung |  | 2000-06-13 | 2000-06-13 |
+| [452.4](452.4%20Vollzugsverordnung%20zur%20eidgen%C3%B6ssischen%20Sprengstoffgesetzgebung.md) | Vollzugsverordnung zur eidgenössischen Sprengstoffgesetzgebung |  | 2002-01-01 | 2002-01-01 |
