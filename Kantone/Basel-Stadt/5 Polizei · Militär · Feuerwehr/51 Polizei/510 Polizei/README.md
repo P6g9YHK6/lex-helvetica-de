@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [510.200](510.200%20Vereinbarung%20%C3%BCber%20die%20grenz%C3%BCberschreitenden%20polizeilichen%20T%C3%A4tigkeiten%20in%20den%20Kantonen%E2%80%A6.md) | Vereinbarung über die grenzüberschreitenden polizeilichen Tätigkeiten in den Kantonen Basel-Landschaft und Basel-Stadt |  | 1983-02-01 | 1983-02-01 |
+| [510.300](510.300%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-02-01 | 1996-02-01 |
 | [510.500](510.500%20%C3%9Cbereinkunft%20betreffend%20die%20Polizeitransporte.md) | Übereinkunft betreffend die Polizeitransporte |  | 1965-03-23 | 1965-03-23 |
 | [510.900](510.900%20Grossratsbeschluss%20betreffend%20%C3%9Cbernahme%20der%20Grenzkontrolle%20durch%20den%20Kanton.md) | Grossratsbeschluss betreffend Übernahme der Grenzkontrolle durch den Kanton |  | 1927-07-01 | 1927-07-01 |
