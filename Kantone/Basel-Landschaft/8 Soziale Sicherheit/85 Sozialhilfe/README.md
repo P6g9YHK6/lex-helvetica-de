@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -19,3 +19,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [850.11](850.11%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2002-01-01 | 2002-01-01 |
+| [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2003-07-01 |
