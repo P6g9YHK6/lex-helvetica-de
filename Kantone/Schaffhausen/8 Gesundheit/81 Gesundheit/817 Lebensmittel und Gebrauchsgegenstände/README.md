@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,5 @@
 | [817.101](817.101%20Kantonale%20Fleischhygieneverordnung%20%282004%29.md) | Kantonale Fleischhygieneverordnung |  | 2004-01-01 | 2004-01-01 |
 | [817.102](817.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Fleischkontrolle%20und%20%C3%BCber%20die%20Entsch%C3%A4digung%E2%80%A6.md) | Verordnung über die Gebühren für die Fleischkontrolle und über die Entschädigung der Fleischkontrollorgane |  | 1996-04-01 | 1996-04-01 |
 | [817.103](817.103%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Fleischkontrollorgane.md) | Verordnung über die Entschädigung der Fleischkontrollorgane |  | 2004-01-01 | 2004-01-01 |
+| [817.402](817.402%20Kantonale%20Weinverordnung.md) | Kantonale Weinverordnung |  | 2005-01-01 | 2005-01-01 |
+| [817.403](817.403%20Reblagenverzeichnis.md) | Reblagenverzeichnis |  | 2005-01-01 | 2005-01-01 |
