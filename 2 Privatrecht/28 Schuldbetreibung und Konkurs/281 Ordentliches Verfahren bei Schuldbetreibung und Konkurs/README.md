@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [281.33](281.33%20Verordnung%20%C3%BCber%20die%20Aufbewahrung%20der%20Betreibungs-%20und%20Konkursakten%20%28VABK%29.md) | Verordnung vom 5. Juni 1996 über die Aufbewahrung der Betreibungs- und Konkursakten (VABK) | VABK | 1997-01-01 | 1997-01-01 ([AS 1996 2895](https://fedlex.data.admin.ch/eli/oc/1996/2895_2895_2895)) |
 | [281.41](281.41%20Verordnung%20des%20Bundesgerichts%20%C3%BCber%20die%20Pf%C3%A4ndung%20und%20Verwertung%20von%20Anteilen%20an%20Gemeinschaftsverm%C3%B6gen%E2%80%A6.md) | Verordnung des Bundesgerichts über die Pfändung und Verwertung von Anteilen an Gemeinschaftsvermögen (VVAG |  | 1923-04-01 | 1997-01-01 ([AS 1996 2897](https://fedlex.data.admin.ch/eli/oc/1996/2897_2897_2897)) |
 | [281.51](281.51%20Verordnung%20betreffend%20die%20Pf%C3%A4ndung%2C%20Arrestierung%20und%20Verwertung%20von%20Versicherungsanspr%C3%BCchen%20nach%E2%80%A6%20%28VPAV%29.md) | Verordnung vom 10. Mai 1910 betreffend die Pfändung, Arrestierung und Verwertung von Versicherungsansprüchen nach dem Bundesgesetz vom 2. April 1908 über den Versicherungsvertrag (VPAV) | VPAV | 1910-07-01 | 1997-01-01 ([AS 1996 2917](https://fedlex.data.admin.ch/eli/oc/1996/2917_2917_2917)) |
+| [281.52](281.52%20Verordnung%20des%20Bundesgerichts%20%C3%BCber%20den%20Genossenschaftskonkurs%20%28VGeK%29.md) | Verordnung des Bundesgerichts vom 20. Dezember 1937 über den Genossenschaftskonkurs (VGeK) | VGeK | 1938-01-12 | 1997-01-01 ([AS 1996 2920](https://fedlex.data.admin.ch/eli/oc/1996/2920_2920_2920)) |
