@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [419.11](419.11%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28Stipendienverordnung%29.md) | Verordnung über Ausbildungsbeiträge | Stipendienverordnung | 2005-01-01 | 2005-01-01 |
+| [419.111](419.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge.md) | Ausführungsbestimmungen über Ausbildungsbeiträge |  | 2005-04-01 | 2005-04-01 |
 | [419.21](419.21%20Verordnung%20%C3%BCber%20Schulgeldbeitr%C3%A4ge%20an%20Sch%C3%BCler%20von%20Bildungsinstitutionen%20der%20Sekundarstufe%20II.md) | Verordnung über Schulgeldbeiträge an Schüler von Bildungsinstitutionen der Sekundarstufe II |  | 1993-08-01 | 1993-08-01 |
