@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [61](61%20Tierschutz/) | Tierschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="61%20Tierschutz/615.1%20Verordnung%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz.md">615.1</a> Verordnung zum eidgenössischen Tierschutzgesetz</details> |
-| [64](64%20Schulen/) | Schulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Schulen/649%20Interkantonale%20Vereinbarungen/">649</a> Interkantonale Vereinbarungen (1)</details> |
+| [64](64%20Schulen/) | Schulen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="64%20Schulen/645%20Besondere%20Dienste/">645</a> Besondere Dienste (1)<br>📂 <a href="64%20Schulen/648%20Schullasten/">648</a> Schullasten (1)<br>📂 <a href="64%20Schulen/649%20Interkantonale%20Vereinbarungen/">649</a> Interkantonale Vereinbarungen (1)</details> |
 | [68](68%20Berufliche%20Ausbildung/) | Berufliche Ausbildung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="68%20Berufliche%20Ausbildung/689%20Berufe%20im%20Bereich%20Informations-%20und%20Kommunikationstechnik%E2%80%A6/">689</a> Berufe im Bereich Informations- und Kommunikationstechnik (IKT) (1)</details> |
