@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.1](0.1%20Internationales%20Recht%20im%20Allgemeinen/) | Internationales Recht im Allgemeinen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.1%20Internationales%20Recht%20im%20Allgemeinen/0.14%20Staatsangeh%C3%B6rigkeit/">0.14</a> Staatsangehörigkeit. Niederlassung und Aufenthalt (1)</details> |
+| [0.8](0.8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.8%20Gesundheit/0.85%20F%C3%BCrsorge/">0.85</a> Fürsorge (1)</details> |
