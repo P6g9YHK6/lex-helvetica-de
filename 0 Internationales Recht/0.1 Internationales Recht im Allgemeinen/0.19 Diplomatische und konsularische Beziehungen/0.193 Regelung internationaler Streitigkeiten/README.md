@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.193.235.1](0.193.235.1%20Briefwechsel%20mit%20dem%20Vergleichs-%20und%20Schiedsgerichtshof%20innerhalb%20der%20OSZE%20betreffend%E2%80%A6%20%281997%29.md) | Briefwechsel vom 23. Oktober/12. November 1997 zwischen der Schweiz und dem Vergleichs- und Schiedsgerichtshof innerhalb der OSZE betreffend die Aufwendungen für die Räumlichkeiten sowie die Ersteinrichtungen des Gerichtshofs (mit Anhang) |  | 1997-11-12 | 1997-11-12 ([AS 2003 628](https://fedlex.data.admin.ch/eli/oc/2003/127)) |
 | [0.193.311](0.193.311%20Vertrag%20%C3%BCber%20den%20Verzicht%20auf%20den%20Krieg%20%281928%29.md) | Vertrag vom 27. August 1928 über den Verzicht auf den Krieg |  | 1929-12-02 | 1988-12-01 ([AS 1988 2014](https://fedlex.data.admin.ch/eli/oc/1988/2014_2014_2014)) |
 | [0.193.411.36](0.193.411.36%20Schiedsgerichts-%20und%20Vergleichsvertrag%20mit%20dem%20Deutschen%20Reich%20%28mit%20Schlussprotokoll%29.md) | Schiedsgerichts- und Vergleichsvertrag vom 3. Dezember 1921 zwischen der Schweizerischen Eidgenossenschaft und dem Deutschen Reich (mit Schlussprotokoll) |  | 1922-05-26 | 1922-05-26 ([AS 38 344](https://fedlex.data.admin.ch/eli/oc/38/344_350_347)) |
 | [0.193.411.63](0.193.411.63%20Vergleichsvertrag%20mit%20%C3%96sterreich%20%28mit%20Schlussprotokoll%29.md) | Vergleichsvertrag vom 11. Oktober 1924 zwischen der Schweiz und Österreich (mit Schlussprotokoll) |  | 1927-05-01 | 1927-05-01 ([AS 41 279](https://fedlex.data.admin.ch/eli/oc/41/279_283_261)) |
