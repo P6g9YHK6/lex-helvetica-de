@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [742.211.1](742.211.1%20Verordnung%20%C3%BCber%20das%20Pfandbuch%20betreffend%20Eisenbahn-%20und%20Schifffahrtsunternehmen.md) | Verordnung vom 11. Januar 1918 über das Pfandbuch betreffend Eisenbahn- und Schifffahrtsunternehmen |  | 1918-01-15 | 1999-01-01 ([AS 1999 754](https://fedlex.data.admin.ch/eli/oc/1999/116)) |
+| [742.211.1](742.211.1%20Verordnung%20betreffend%20Einrichtung%20und%20F%C3%BChrung%20des%20Pfandbuches%20%C3%BCber%20die%20Verpf%C3%A4ndung%20von%20Eisenbahn%E2%80%A6.md) | Verordnung betreffend Einrichtung und Führung des Pfandbuches über die Verpfändung von Eisenbahn- und Schiffahrtsunternehmungen |  | 1918-01-15 | 2000-01-01 ([AS 2000 243](https://fedlex.data.admin.ch/eli/oc/2000/44)) |
