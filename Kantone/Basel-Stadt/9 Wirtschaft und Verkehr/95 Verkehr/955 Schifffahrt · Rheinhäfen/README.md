@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [955.100](955.100%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschiffahrt%20%28Kleinschiffahrtsverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über die Binnenschiffahrt vom 3. Oktober 1975 | Kleinschiffahrtsverordnung | 1998-07-12 | 1998-07-12 |
 | [955.200](955.200%20Gesetz%20%C3%BCber%20die%20Rheinschiffahrtsgerichte.md) | Gesetz über die Rheinschiffahrtsgerichte |  | 1984-02-26 | 1984-02-26 |
 | [955.400](955.400%20Gesetz%20betreffend%20Verwaltung%20der%20baselst%C3%A4dtischen%20Rheinhafenanlagen%20%28Rheinhafen-Vertrag%29.md) | Gesetz betreffend Verwaltung der baselstädtischen Rheinhafenanlagen | Rheinhafen-Vertrag | 1936-03-12 | 1936-03-12 |
 | [955.420](955.420%20Verordnung%20%C3%BCber%20die%20von%20der%20Rheinschiffahrtsdirektion%20Basel%20zu%20erhebenden%20Geb%C3%BChren.md) | Verordnung über die von der Rheinschiffahrtsdirektion Basel zu erhebenden Gebühren |  | 1995-01-01 | 1995-01-01 |
