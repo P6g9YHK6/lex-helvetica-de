@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
@@ -10,3 +10,4 @@
 |---|---|---|
 | [I](I%20Wasserbau%20und%20Wasserwirtschaft/) | Wasserbau und Wasserwirtschaft | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/760%20Wasserbaugesetz%20%28WBG%29.md">760</a> Wasserbaugesetz<br>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/762%20Dekret%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Kosten%20der%20Korrektion%20der%20Luthern%20und%20der%20Wigger%20mit%20ihren%E2%80%A6.md">762</a> Dekret über einen Staatsbeitrag an die Kosten der Korrektion der Luthern und der Wigger mit ihren Zuflüssen<br>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/764%20Reglement%20f%C3%BCr%20die%20Regulierung%20des%20Vierwaldst%C3%A4ttersees%20an%20der%20Reusswehranlage%20in%20Luzern%20%28Wehrreglement%29.md">764</a> Reglement für die Regulierung des Vierwaldstättersees an der Reusswehranlage in Luzern<br>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/768%20Beschluss%20%C3%BCber%20Sicherheitsmassnahmen%20auf%20zugefrorenen%20Seen.md">768</a> Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen<br>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/771%20Wassernutzungs-%20und%20Wasserversorgungsverordnung%20%28WNVV%29.md">771</a> Wassernutzungs- und Wasserversorgungsverordnung<br>📄 <a href="I%20Wasserbau%20und%20Wasserwirtschaft/760a%20Wasserbauverordnung%20%28WBV%29.md">760a</a> Wasserbauverordnung</details> |
 | [II](II%20Elektrizit%C3%A4t/) | Elektrizität | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Elektrizit%C3%A4t/772%20Kantonales%20Stromversorgungsgesetz.md">772</a> Kantonales Stromversorgungsgesetz</details> |
+| [III](III%20Energiebewirtschaftung/) | Energiebewirtschaftung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Energiebewirtschaftung/774%20Kantonale%20Energieverordnung%20%28KEnV%29.md">774</a> Kantonale Energieverordnung</details> |
