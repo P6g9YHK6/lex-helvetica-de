@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [430](430%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (2)</details> |
+| [430](430%20Allgemeines/) | Allgemeines | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (2)<br>📂 <a href="430%20Allgemeines/430.2%20Lehrer--innen/">430.2</a> Lehrer/-innen (1)</details> |
 | [433](433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/) | Mittelschulen, Fachmittelschulen, Diplommittelschulen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.1%20Mittelschulen/">433.1</a> Mittelschulen (1)<br>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.5%20Diplommittelschulen/">433.5</a> Diplommittelschulen (1)</details> |
 | [436](436%20Universit%C3%A4t/) | Universität | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Universit%C3%A4t/436.4%20Kollegiengelder%20und%20Geb%C3%BChren/">436.4</a> Kollegiengelder und Gebühren (2)<br>📂 <a href="436%20Universit%C3%A4t/436.5%20Keine%20Bezeichnung/">436.5</a> Keine Bezeichnung (2)<br>📂 <a href="436%20Universit%C3%A4t/436.7%20Eintritt/">436.7</a> Eintritt (1)</details> |
 | [438](438%20Staatsbeitr%C3%A4ge%2C%20Ausbildungsbeitr%C3%A4ge%2C%20Stiftungen/) | Staatsbeiträge, Ausbildungsbeiträge, Stiftungen | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="438%20Staatsbeitr%C3%A4ge%2C%20Ausbildungsbeitr%C3%A4ge%2C%20Stiftungen/438.5%20Stiftungen/">438.5</a> Stiftungen (3)</details> |
