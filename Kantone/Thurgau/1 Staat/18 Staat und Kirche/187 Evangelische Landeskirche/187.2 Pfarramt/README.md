@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [187.222](187.222%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20betreffend%20die%20Weiterbildung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau betreffend die Weiterbildung und Studienurlaube |  | 2001-01-01 | 2001-01-01 |
 | [187.23](187.23%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verbindung%20von%20Kirche%20und%20Mission%20%281975%29.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über die Verbindung von Kirche und Mission |  | 1975-12-01 | 1975-12-01 |
+| [187.24](187.24%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20zur%20Gottesdienstleitung%20durch%20Laien.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau zur Gottesdienstleitung durch Laien |  | 2002-04-01 | 2002-04-01 |
 | [187.25](187.25%20Verordnung%20%C3%BCber%20die%20Amts%C3%BCbergabe%20bei%20Pfarrwechseln.md) | Verordnung über die Amtsübergabe bei Pfarrwechseln |  | 1980-01-01 | 1980-01-01 |
 | [187.261](187.261%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20Archivierung.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Aktenführung und Archivierung |  | 1980-01-01 | 1980-01-01 |
 | [187.27](187.27%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20betreffend%20die%20berufliche%20Vorsorge%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau betreffend die berufliche Vorsorge für die Arbeitnehmerinnen und Arbeitnehmer der Evangelischen Kirchgemeinden und der Evangelischen Landeskirche |  | 1995-01-01 | 1995-01-01 |
