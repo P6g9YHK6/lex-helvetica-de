@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/">914</a> Tierseuchen, Viehversicherung und Viehhandel (2)</details> |
+| [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/911%20Bildung%20und%20Forschung/">911</a> Bildung und Forschung (1)<br>📂 <a href="91%20Landwirtschaft/914%20Tierseuchen%2C%20Viehversicherung%20und%20Viehhandel/">914</a> Tierseuchen, Viehversicherung und Viehhandel (2)</details> |
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (1)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (2)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (1)<br>📂 <a href="94%20Handel/941%20Werbung/">941</a> Werbung (1)<br>📂 <a href="94%20Handel/947%20Handel%20mit%20besonderen%20Waren/">947</a> Handel mit besonderen Waren (2)</details> |
