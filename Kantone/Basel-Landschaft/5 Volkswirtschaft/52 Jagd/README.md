@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [520](520%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2005-01-31 | 2005-01-31 |
 | [520.1](520.1%20Dekret%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagddekret%29.md) | Dekret über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagddekret | 1993-04-01 | 1993-04-01 |
 | [520.11](520.11%20Jagdverordnung%20%28Wildtier-%20und%20Jagdverordnung%2C%20WJV%29.md) | Jagdverordnung | Wildtier- und Jagdverordnung, WJV | 2002-09-01 | 2002-09-01 |
 | [521.21](521.21%20Verordnung%20%C3%BCber%20die%20Jagdpassgeb%C3%BChren%2C%20Wildschadenzuschl%C3%A4ge%20sowie%20Geb%C3%BChren%E2%80%A6%20%28Jagdgeb%C3%BChrenverordnung%29.md) | Verordnung über die Jagdpassgebühren, Wildschadenzuschläge sowie Gebühren von Jagdfähigkeitsausweisen, Abschuss- und Haltebewilligungen | Jagdgebührenverordnung | 2002-03-15 | 2002-03-15 |
