@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (1)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (1)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (14)</details> |
 | [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (3)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (1)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (2)</details> |
-| [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (1)</details> |
+| [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (2)</details> |
 | [6](6%20Finanzen/) | Finanzen | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Finanzen/67%20Ausschluss%20von%20Steuerabkommen/">67</a> Ausschluss von Steuerabkommen. Gegenrechtserklärungen (10)</details> |
 | [7](7%20Bauwesen/) | Bauwesen - Öffentliche Werke - Energie - Verkehr | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Bauwesen/70%20Raumplanung/">70</a> Raumplanung. Bauwesen. Feuerschutz (1)<br>📂 <a href="7%20Bauwesen/72%20Werke/">72</a> Werke (4)<br>📂 <a href="7%20Bauwesen/73%20Energie/">73</a> Energie (1)</details> |
 | [8](8%20Gesundheit/) | Gesundheit - Arbeit - Soziale Sicherheit | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Gesundheit/81%20Gesundheit/">81</a> Gesundheit (6)<br>📂 <a href="8%20Gesundheit/83%20Sozialversicherung/">83</a> Sozialversicherung (1)</details> |
