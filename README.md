@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 74 | 1632 | 83 |
+| 75 | 1632 | 84 |
 
 ## Lizenz und Haftung
 
@@ -106,4 +106,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [Kantone](Kantone/) | Kantone | <details><summary>74 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a>  (4)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a>  (7)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a>  (4)<br>📂 <a href="Kantone/Bern/">Bern</a>  (4)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a>  (8)<br>📂 <a href="Kantone/Glarus/">Glarus</a>  (3)<br>📂 <a href="Kantone/Luzern/">Luzern</a>  (1)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (4)<br>📂 <a href="Kantone/Obwalden/">Obwalden</a>  (3)<br>📂 <a href="Kantone/Schaffhausen/">Schaffhausen</a>  (1)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a>  (3)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a>  (14)<br>📂 <a href="Kantone/St.%20Gallen/">St. Gallen</a>  (1)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a>  (6)<br>📂 <a href="Kantone/Wallis/">Wallis</a>  (2)<br>📂 <a href="Kantone/Zug/">Zug</a>  (4)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a>  (5)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>75 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Aargau/">Aargau</a>  (4)<br>📂 <a href="Kantone/Basel-Landschaft/">Basel-Landschaft</a>  (7)<br>📂 <a href="Kantone/Basel-Stadt/">Basel-Stadt</a>  (4)<br>📂 <a href="Kantone/Bern/">Bern</a>  (4)<br>📂 <a href="Kantone/Freiburg/">Freiburg</a>  (9)<br>📂 <a href="Kantone/Glarus/">Glarus</a>  (3)<br>📂 <a href="Kantone/Luzern/">Luzern</a>  (1)<br>📂 <a href="Kantone/Nidwalden/">Nidwalden</a>  (4)<br>📂 <a href="Kantone/Obwalden/">Obwalden</a>  (3)<br>📂 <a href="Kantone/Schaffhausen/">Schaffhausen</a>  (1)<br>📂 <a href="Kantone/Schwyz/">Schwyz</a>  (3)<br>📂 <a href="Kantone/Solothurn/">Solothurn</a>  (14)<br>📂 <a href="Kantone/St.%20Gallen/">St. Gallen</a>  (1)<br>📂 <a href="Kantone/Thurgau/">Thurgau</a>  (6)<br>📂 <a href="Kantone/Wallis/">Wallis</a>  (2)<br>📂 <a href="Kantone/Zug/">Zug</a>  (4)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a>  (5)</details> |
