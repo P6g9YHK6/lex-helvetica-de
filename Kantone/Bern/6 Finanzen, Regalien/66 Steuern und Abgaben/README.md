@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [661](661%20Direkte%20Kantons-%20und%20Gemeindesteuern/) | Direkte Kantons- und Gemeindesteuern | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.2%20Steuerhoheit%20und%20Steuerpflicht/">661.2</a> Steuerhoheit und Steuerpflicht (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.3%20Einzelne%20Steuern/">661.3</a> Einzelne Steuern (4)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.5%20Steuerveranlagung/">661.5</a> Steuerveranlagung (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.6%20Justizbeh%C3%B6rden%20und%20Rechtsmittel/">661.6</a> Justizbehörden und Rechtsmittel (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.7%20Steuerbezug/">661.7</a> Steuerbezug (2)</details> |
+| [661](661%20Direkte%20Kantons-%20und%20Gemeindesteuern/) | Direkte Kantons- und Gemeindesteuern | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.1%20Allgemeines/">661.1</a> Allgemeines (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.2%20Steuerhoheit%20und%20Steuerpflicht/">661.2</a> Steuerhoheit und Steuerpflicht (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.3%20Einzelne%20Steuern/">661.3</a> Einzelne Steuern (4)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.5%20Steuerveranlagung/">661.5</a> Steuerveranlagung (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.6%20Justizbeh%C3%B6rden%20und%20Rechtsmittel/">661.6</a> Justizbehörden und Rechtsmittel (1)<br>📂 <a href="661%20Direkte%20Kantons-%20und%20Gemeindesteuern/661.7%20Steuerbezug/">661.7</a> Steuerbezug (2)</details> |
 | [665](665%20Hundesteuer/) | Hundesteuer | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="665%20Hundesteuer/665.1%20Gesetz%20%C3%BCber%20die%20Hundetaxe.md">665.1</a> Gesetz über die Hundetaxe</details> |
 | [669](669%20Steuerabkommen%2C%20Doppelbesteuerung/) | Steuerabkommen, Doppelbesteuerung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="669%20Steuerabkommen%2C%20Doppelbesteuerung/669.1%20Steuerabkommen%20mit%20Steuerpflichtigen/">669.1</a> Steuerabkommen mit Steuerpflichtigen (1)<br>📂 <a href="669%20Steuerabkommen%2C%20Doppelbesteuerung/669.8%20Grenzg%C3%A4nger--innen/">669.8</a> Grenzgänger/-innen (2)</details> |
