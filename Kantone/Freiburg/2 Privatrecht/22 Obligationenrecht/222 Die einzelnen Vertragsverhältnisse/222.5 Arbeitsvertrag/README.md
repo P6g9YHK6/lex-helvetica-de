@@ -1,0 +1,11 @@
+# 📂 FR 222.5: Arbeitsvertrag
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [222.5.91](222.5.91%20Verordnung%20%C3%BCber%20die%20Festsetzung%20eines%20Normalarbeitsvertrages%20f%C3%BCr%20die%20Mitarbeiterinnen%E2%80%A6.md) | Verordnung über die Festsetzung eines Normalarbeitsvertrages für die Mitarbeiterinnen und Mitarbeiter im Hausdienst |  | 1989-07-01 | 1989-07-01 ([FR BL/AGS 1989 f 132 / d 134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10479/pdf_file)) |
