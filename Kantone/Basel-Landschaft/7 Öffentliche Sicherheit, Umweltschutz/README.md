@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="78%20Umweltschutz/783.21%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20des%20basellandschaftlichen%20Gebietes%20von%20Olsberg%2C%20Gemeinde%E2%80%A6.md">783.21</a> Vertrag über die Ableitung der Abwässer des basellandschaftlichen Gebietes von Olsberg, Gemeinde Arisdorf, in die Abwasserreinigungsanlage Olsberg AG</details> |
+| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="78%20Umweltschutz/783.21%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20des%20basellandschaftlichen%20Gebietes%20von%20Olsberg%2C%20Gemeinde%E2%80%A6.md">783.21</a> Vertrag über die Ableitung der Abwässer des basellandschaftlichen Gebietes von Olsberg, Gemeinde Arisdorf, in die Abwasserreinigungsanlage Olsberg AG<br>📄 <a href="78%20Umweltschutz/783.31%20Vertrag%20zwischen%20dem%20Kanton%20Basel-Stadt%20und%20dem%20Kanton%20Basel-Landschaft%20betreffend%20die%20gemeinsame%E2%80%A6.md">783.31</a> Vertrag zwischen dem Kanton Basel-Stadt und dem Kanton Basel-Landschaft betreffend die gemeinsame Durchführung von Gewässerschutzmassnahmen</details> |
 | [79](79%20Natur-%20und%20Heimatschutz/) | Natur- und Heimatschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="79%20Natur-%20und%20Heimatschutz/791%20Denkmal-%20und%20Heimatschutz/">791</a> Denkmal- und Heimatschutz (1)</details> |
