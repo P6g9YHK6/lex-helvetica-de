@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [786.11](786.11%20Beschluss%20%C3%BCber%20die%20Luftfahrt.md) | Beschluss über die Luftfahrt |  | 1996-07-01 | 1997-01-01 ([FR BL/AGS 1996 f 380 / d 383](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10233/pdf_file)) |
+| [786.11](786.11%20Beschluss%20%C3%BCber%20die%20Luftfahrt.md) | Beschluss über die Luftfahrt |  | 1996-07-01 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
