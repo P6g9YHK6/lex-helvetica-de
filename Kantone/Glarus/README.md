@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [I](I%20Verfassung%20und%20Rechte%20des%20Volkes/) | Verfassung und Rechte des Volkes | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="I%20Verfassung%20und%20Rechte%20des%20Volkes/I%20A%20Grundlagen/">I A</a> Grundlagen (1)</details> |
-| [IV](IV%20Kirche/) | Kirche – Schule – Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20Kirche/IV%20E%20Stipendien/">IV E</a> Stipendien (1)</details> |
+| [IV](IV%20Kirche/) | Kirche – Schule – Kultur | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="IV%20Kirche/IV%20E%20Stipendien/">IV E</a> Stipendien (2)</details> |
 | [VI](VI%20Finanzen/) | Finanzen – Regalien | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="VI%20Finanzen/VI%20C%20Steuern/">VI C</a> Steuern – Gebühren – Abgaben (1)</details> |
