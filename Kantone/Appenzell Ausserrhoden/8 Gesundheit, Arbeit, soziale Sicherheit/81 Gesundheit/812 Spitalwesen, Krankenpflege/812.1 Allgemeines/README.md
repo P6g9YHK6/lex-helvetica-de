@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [812.112](812.112%20Verordnung%20%C3%BCber%20die%20Rechtsstellung%20der%20Patienten%20und%20Patientinnen%20der%20kantonalen%E2%80%A6%20%28Patientenverordnung%29.md) | Verordnung über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler | Patientenverordnung | 1994-01-01 | 1994-01-01 |
+| [812.113](812.113%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20der%20spitalexternen%20Kranken-%20und%20Gesundheitspflege%20%28Spitexverordnung%29.md) | Verordnung über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege | Spitexverordnung | 1994-01-01 | 1994-01-01 |
 | [812.12](812.12%20Gesetz%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Appenzell%20A.Rh.%20am%20Ostschweizerischen%20S%C3%A4uglings%E2%80%A6.md) | Gesetz über die Beteiligung des Kantons Appenzell A.Rh. am Ostschweizerischen Säuglings- und Kinderspital in St. Gallen |  | 1962-04-29 | 1962-04-29 |
