@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -24,14 +24,18 @@
 | [416.353.210.4](416.353.210.4%20Interkantonale%20Fachklassen%20f%C3%BCr%20Elektrowickler-Lehrlinge%20in%20Baden.md) | Interkantonale Fachklassen für Elektrowickler-Lehrlinge in Baden |  | 1978-04-24 | 1978-04-24 |
 | [416.353.210.5](416.353.210.5%20Interkantonale%20Fachklassen%20f%C3%BCr%20Fernseh-%20und%20Radioelektriker-%20sowie%20Fernseh%E2%80%A6.md) | Interkantonale Fachklassen für Fernseh- und Radioelektriker- sowie Fernseh- und Radioelektroniker-Lehrlinge |  | 1977-04-01 | 1977-04-01 |
 | [416.353.212.1](416.353.212.1%20Zuweisung%20der%20G%C3%A4rtner-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%E2%80%A6.md) | Zuweisung der Gärtner-Lehrlinge an die Gewerblich-industrielle Berufsschule Solothurn-Balsthal-Gerlafingen, die Gewerblich-industrielle Berufsschule Lyss und an die Ingenieurschule Wädenswil |  | 1987-04-01 | 1987-04-01 |
+| [416.353.212.4](416.353.212.4%20Zuweisung%20der%20Landschaftsbauzeichner%20an%20die%20Ingenieurschule%20W%C3%A4denswil.md) | Zuweisung der Landschaftsbauzeichner an die Ingenieurschule Wädenswil |  | 1988-04-01 | 1988-04-01 |
 | [416.353.215.1](416.353.215.1%20Kantonale%20Fachklassen%20f%C3%BCr%20Koch-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Koch-Lehrlinge in Solothurn |  | 1974-04-01 | 1974-04-01 |
 | [416.353.215.2](416.353.215.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Schreiner-%2C%20Bauschreiner-%20und%20M%C3%B6belschreiner-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Schreiner-, Bauschreiner- und Möbelschreiner-Lehrlinge in Solothurn |  | 1976-04-01 | 1976-04-01 |
 | [416.353.215.4](416.353.215.4%20Zuweisung%20der%20Anlehrlinge%20Restaurant-Angestellte%28r%29%20an%20die%20Fachschule%20Davos-Laret.md) | Zuweisung der Anlehrlinge Restaurant-Angestellte(r) an die Fachschule Davos-Laret |  | 1987-04-01 | 1987-04-01 |
 | [416.353.220.1](416.353.220.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Lehrlinge%20des%20Druckereigewerbes%20in%20Aarau.md) | Interkantonale Fachklassen für Lehrlinge des Druckereigewerbes in Aarau |  | 1976-04-01 | 1976-04-01 |
+| [416.353.220.5](416.353.220.5%20Zuweisung%20der%20Theatermaler-Lehrlinge%20an%20die%20Schule%20f%C3%BCr%20Gestaltung%20in%20Z%C3%BCrich.md) | Zuweisung der Theatermaler-Lehrlinge an die Schule für Gestaltung in Zürich |  | 1988-04-01 | 1988-04-01 |
 | [416.353.225.1](416.353.225.1%20Zuweisung%20der%20Holzbildhauer-Lehrlinge%20an%20die%20kantonale%20Schnitzlerschule%20in%20Brienz-BE.md) | Zuweisung der Holzbildhauer-Lehrlinge an die kantonale Schnitzlerschule in Brienz/BE |  | 1987-04-01 | 1987-04-01 |
 | [416.353.225.2](416.353.225.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Schreiner-%2C%20Bauschreiner-%20und%20M%C3%B6belschreiner-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Schreiner-, Bauschreiner- und Möbelschreiner-Lehrlinge in Solothurn |  | 1976-04-01 | 1976-04-01 |
+| [416.353.225.3](416.353.225.3%20Zuweisung%20der%20Drechsler-Lehrlinge%20an%20die%20Gewerbeschule%20Langenthal.md) | Zuweisung der Drechsler-Lehrlinge an die Gewerbeschule Langenthal |  | 1988-04-01 | 1988-04-01 |
 | [416.353.230.1](416.353.230.1%20Zuweisung%20der%20Lageristen-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%20Olten.md) | Zuweisung der Lageristen-Lehrlinge an die Gewerblich-industrielle Berufsschule Olten |  | 1987-04-01 | 1987-04-01 |
 | [416.353.240.1](416.353.240.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20B%C3%A4cker-%2C%20B%C3%A4cker-Konditor-%20und%20Konditor-%20Confiseur-Lehrlinge%20in%20Biel%E2%80%A6.md) | Interkantonale Fachklassen für Bäcker-, Bäcker-Konditor- und Konditor- Confiseur-Lehrlinge in Biel und Muttenz |  | 1974-04-01 | 1974-04-01 |
+| [416.353.245.7](416.353.245.7%20Zuweisung%20der%20Landmaschinenmechaniker%20an%20die%20Gewerbeschule%20Langenthal.md) | Zuweisung der Landmaschinenmechaniker an die Gewerbeschule Langenthal |  | 1988-04-01 | 1988-04-01 |
 | [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
