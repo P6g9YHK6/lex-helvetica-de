@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [412.114](412.114%20Verordnung%20betreffend%20das%20%C3%9Cbertrittsverfahren.md) | Verordnung betreffend das Übertrittsverfahren |  | 2003-03-01 | 2003-03-01 |
 | [412.116](412.116%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20den%20privaten%20Handelsmittelschulen%20im%20Kanton%20Zug.md) | Reglement über die Diplomprüfungen an den privaten Handelsmittelschulen im Kanton Zug |  | 1999-01-01 | 1999-01-01 |
 | [412.117](412.117%20Regierungsratsbeschluss%20zur%20Zuweisung%20von%20Kindern%20und%20Jugendlichen%20in%20Sonderschulen.md) | Regierungsratsbeschluss zur Zuweisung von Kindern und Jugendlichen in Sonderschulen |  | 2002-08-01 | 2002-08-01 |
+| [412.31](412.31%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Lehrer%E2%80%A6%20%28Lehrerbesoldungsgesetz%29.md) | Gesetz über das Dienstverhältnis und die Besoldung der Lehrer an den gemeindlichen Schulen | Lehrerbesoldungsgesetz | 2003-08-01 | 2003-08-01 |
 | [412.311](412.311%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Musikschullehrer.md) | Verordnung über die Besoldungen der Musikschullehrer |  | 1999-10-23 | 1999-10-23 |
 | [412.315](412.315%20Richtlinien%20betreffend%20Kantonsbeitr%C3%A4ge%20an%20die%20Freistellungen%20f%C3%BCr%20Schulleitungsaufgaben%E2%80%A6.md) | Richtlinien betreffend Kantonsbeiträge an die Freistellungen für Schulleitungsaufgaben an den gemeindlichen Schulen |  | 2001-08-01 | 2001-08-01 |
