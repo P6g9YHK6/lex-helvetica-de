@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [652.1](652.1%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28Verkehrsgesetz%29.md) | Gesetz über die Förderung des öffentlichen Verkehrs | Verkehrsgesetz | 1999-01-01 | 1999-01-01 |
 | [652.103](652.103%20Landratsbeschluss%20%C3%BCber%20die%20Genehmigung%20von%20Vereinbarungen%20betreffend%20den%20Tarifverbund%20Luzern%E2%80%A6.md) | Landratsbeschluss über die Genehmigung von Vereinbarungen betreffend den Tarifverbund Luzern, Obwalden und Nidwalden |  | 1997-01-29 | 1997-01-29 |
