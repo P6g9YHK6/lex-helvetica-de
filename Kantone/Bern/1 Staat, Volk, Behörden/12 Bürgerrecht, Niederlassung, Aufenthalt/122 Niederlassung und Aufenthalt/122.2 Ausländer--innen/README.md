@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [122.21](122.21%20Verordnung%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md) | Verordnung über Aufenthalt und Niederlassung der Ausländer |  | 2001-01-01 | 2001-01-01 |
 | [122.22](122.22%20Verordnung%20%C3%BCber%20die%20Meldung%20wegziehender%20Ausl%C3%A4nder.md) | Verordnung über die Meldung wegziehender Ausländer |  | 2001-01-01 | 2001-01-01 |
+| [122.26](122.26%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20Fremdenpolizeisachen%20%28EV%20GebV-AIG%29.md) | Verordnung über die Gebühren in Fremdenpolizeisachen | EV GebV-AIG | 2003-01-01 | 2003-01-01 |
