@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [811.718](811.718%20Vereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20St.Gallen%20%C3%BCber%20die%20Befreiung%20von%20Zuwendungen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zug und St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer |  | 1966-11-05 | 1966-11-05 |
 | [811.719](811.719%20Vereinbarung%20zwischen%20dem%20Kanton%20Schaffhausen%20und%20dem%20Kanton%20St.Gallen%20%C3%BCber%20die%20Befreiung%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Schaffhausen und dem Kanton St.Gallen über die Befreiung von Zuwendungen an gemeinnützige, wohltätige oder kirchliche Zwecke von der Erbschafts- und Schenkungssteuer |  | 1967-10-21 | 1967-10-21 |
 | [811.720](811.720%20Gegenrechtsvereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%20und%20dem%20Regierungsrat%E2%80%A6.md) | Gegenrechtsvereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Regierungsrat des Kantons Appenzell A.Rh. über die Steuerbefreiung von Zuwendungen für öffentliche, gemeinnützige, wohltätige, kirchliche oder wissenschaftliche Zwecke auf dem Gebiete der Erbschafts-, Vermächtnis- und Schenkungssteuern |  | 1969-02-10 | 1969-02-10 |
+| [811.721](811.721%20Vereinbarung%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20St.Gallen%20und%20dem%20Staatsrat%20der%20Republik%E2%80%A6.md) | Vereinbarung zwischen dem Regierungsrat des Kantons St.Gallen und dem Staatsrat der Republik und des Kantons Neuenburg über die Befreiung bestimmter Zuwendungen von den Erbschafts- und Schenkungssteuern |  | 1973-10-26 | 1973-10-26 |
