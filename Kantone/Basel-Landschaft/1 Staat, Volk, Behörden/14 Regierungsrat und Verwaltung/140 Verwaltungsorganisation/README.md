@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,6 @@
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20die%20Gesch%C3%A4ftsverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung und die Geschäftsverwaltung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 1997-01-01 |
+| [140.25](140.25%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Genehmigung%20von%20Gemeindenormen.md) | Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen |  | 2003-10-15 | 2003-10-15 |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
 | [140.551](140.551%20Benutzungsreglement%20Informatikmittel.md) | Benutzungsreglement Informatikmittel |  | 2003-01-01 | 2003-01-01 |
