@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -14,5 +14,5 @@
 | [4](4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/) | Bau, Werke, Verkehr, Energie | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Bau%2C%20Werke%2C%20Verkehr%2C%20Energie/49%20Energie/">49</a> Energie (1)</details> |
 | [5](5%20Volkswirtschaft/) | Volkswirtschaft | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Volkswirtschaft/56%20Handel/">56</a> Handel (1)</details> |
 | [7](7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/) | Öffentliche Sicherheit, Umweltschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20%C3%96ffentliche%20Sicherheit%2C%20Umweltschutz/79%20Natur-%20und%20Heimatschutz/">79</a> Natur- und Heimatschutz (1)</details> |
-| [8](8%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Soziale%20Sicherheit/82%20Arbeitnehmerschutz/">82</a> Arbeitnehmerschutz (3)<br>📂 <a href="8%20Soziale%20Sicherheit/85%20Sozialhilfe/">85</a> Sozialhilfe (1)</details> |
+| [8](8%20Soziale%20Sicherheit/) | Soziale Sicherheit | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="8%20Soziale%20Sicherheit/82%20Arbeitnehmerschutz/">82</a> Arbeitnehmerschutz (3)<br>📂 <a href="8%20Soziale%20Sicherheit/83%20Sozialversicherungen/">83</a> Sozialversicherungen (1)<br>📂 <a href="8%20Soziale%20Sicherheit/85%20Sozialhilfe/">85</a> Sozialhilfe (1)</details> |
 | [9](9%20Gesundheit/) | Gesundheit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="9%20Gesundheit/92%20Sozialmedizin/">92</a> Sozialmedizin (1)</details> |
