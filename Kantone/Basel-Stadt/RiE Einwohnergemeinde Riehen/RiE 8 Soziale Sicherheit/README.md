@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [RiE 83](RiE%2083%20Sozialversicherung/) | Sozialversicherung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20832.680%20Vertrag%20zwischen%20der%20Einwohnergemeinde%20Riehen%2C%20vertreten%20durch%20den%20Gemeinderat%2C%20nachstehend%20Riehen%E2%80%A6.md">RiE 832.680</a> Vertrag zwischen der Einwohnergemeinde Riehen, vertreten durch den Gemeinderat, nachstehend Riehen genannt, und der Einwohnergemeinde Bettingen, vertreten durch den Gemeinderat, nachstehend Bettingen genannt, betreffend Leistungserbringungen im Bereich Ergänzungsleistungen und Beihilfen sowie Pflegeberatung<br>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20832.700%20Reglement%20%C3%BCber%20die%20Ausrichtung%20von%20Erg%C3%A4nzungsleistungen%20und%20kommunalen%20Beihilfen%E2%80%A6%20%28Beihilfenreglement%29.md">RiE 832.700</a> Reglement über die Ausrichtung von Ergänzungsleistungen und kommunalen Beihilfen zur Alters-, Hinterbliebenen- und Invalidenversicherung<br>📄 <a href="RiE%2083%20Sozialversicherung/RiE%20834.700%20Reglement%20betreffend%20Freibettenfonds%20f%C3%BCr%20das%20Gemeindespital%20Riehen.md">RiE 834.700</a> Reglement betreffend Freibettenfonds für das Gemeindespital Riehen</details> |
-| [RiE 89](RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/) | Sozialhilfe · Asyl | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.100%20Sozialhilfeordnung.md">RiE 890.100</a> Sozialhilfeordnung<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.700%20Reglement%20f%C3%BCr%20den%20Hilfsfonds%20der%20Gemeinde%20Riehen.md">RiE 890.700</a> Reglement für den Hilfsfonds der Gemeinde Riehen vom 21. Juli 1965<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.710%20Reglement%20%C3%BCber%20Verwendung%20und%20Verwaltung%20des%20Jubil%C3%A4umsfonds%20Riehen.md">RiE 890.710</a> Reglement über Verwendung und Verwaltung des Jubiläumsfonds Riehen</details> |
+| [RiE 89](RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/) | Sozialhilfe · Asyl | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.100%20Sozialhilfeordnung.md">RiE 890.100</a> Sozialhilfeordnung<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.110%20Sozialhilfereglement.md">RiE 890.110</a> Sozialhilfereglement<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.700%20Reglement%20f%C3%BCr%20den%20Hilfsfonds%20der%20Gemeinde%20Riehen.md">RiE 890.700</a> Reglement für den Hilfsfonds der Gemeinde Riehen vom 21. Juli 1965<br>📄 <a href="RiE%2089%20Sozialhilfe%20%C2%B7%20Asyl/RiE%20890.710%20Reglement%20%C3%BCber%20Verwendung%20und%20Verwaltung%20des%20Jubil%C3%A4umsfonds%20Riehen.md">RiE 890.710</a> Reglement über Verwendung und Verwaltung des Jubiläumsfonds Riehen</details> |
 
 ## Erlasse
 
