@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Bereiche
 
@@ -17,5 +17,6 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [306](306%20Verordnung%20des%20Obergerichtes%20betreffend%20die%20Kontrolle%20der%20Amtsstatthalter%C3%A4mter%20durch%E2%80%A6.md) | Verordnung des Obergerichtes betreffend die Kontrolle der Amtsstatthalterämter durch die Staatsanwaltschaft |  | 1958-07-15 | 1958-07-15 |
+| [313](313%20Verordnung%20betreffend%20die%20Kontrolle%20der%20Jugendanwaltschaft%20durch%20die%20Staatsanwaltschaft.md) | Verordnung betreffend die Kontrolle der Jugendanwaltschaft durch die Staatsanwaltschaft |  | 1987-02-21 | 1987-02-21 |
 | [317](317%20Beschluss%20%C3%BCber%20die%20Bekanntgabe%20von%20Wirtshausverboten.md) | Beschluss über die Bekanntgabe von Wirtshausverboten |  | 1972-08-19 | 1972-08-19 |
 | [337](337%20Verordnung%20%C3%BCber%20die%20Kosten%20der%20Untersuchungshaft.md) | Verordnung über die Kosten der Untersuchungshaft |  | 1978-10-01 | 1978-10-01 |
