@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [553.153](553.153%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Fürstentum Liechtenstein über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1974-07-01 | 1974-07-01 |
 | [553.154](553.154%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Schwyz%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Schwyz über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1977-09-20 | 1977-09-20 |
 | [553.155](553.155%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Tessin%20%C3%BCber%20die%20Anerkennung%20von%20F%C3%A4higkeitsausweisen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Tessin über die Anerkennung von Fähigkeitsausweisen für Wirte |  | 1981-04-01 | 1981-04-01 |
+| [553.156](553.156%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Appenzell%20A.Rh.%20%C3%BCber%20die%20Anerkennung%20von%20gastgewerblichen%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Appenzell A.Rh. über die Anerkennung von gastgewerblichen Fähigkeitsausweisen |  | 1988-01-01 | 1988-01-01 |
