@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [E](E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/) | Kantonale Behörden, Verwaltung und Verwaltungsrechtspflege | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/I%20Allgemeines/">I</a> Allgemeines (1)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/V%20Arbeitsverh%C3%A4ltnis/">V</a> Arbeitsverhältnis (1)<br>📂 <a href="E%20Kantonale%20Beh%C3%B6rden%2C%20Verwaltung%20und%20Verwaltungsrechtspflege/VI%20Besoldungen%20und%20Entsch%C3%A4digungen/">VI</a> Besoldungen und Entschädigungen (1)</details> |
+| [F](F%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="F%20Gemeinden/III%20Korporationsgemeinden/">III</a> Korporationsgemeinden (1)</details> |
 | [G](G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/) | Staat und Kirche, Staatskirchenrecht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/I%20R%C3%B6misch-katholische%20Kirche/">I</a> Römisch-katholische Kirche (1)<br>📂 <a href="G%20Staat%20und%20Kirche%2C%20Staatskirchenrecht/III%20Christkatholische%20Kirche/">III</a> Christkatholische Kirche (1)</details> |
