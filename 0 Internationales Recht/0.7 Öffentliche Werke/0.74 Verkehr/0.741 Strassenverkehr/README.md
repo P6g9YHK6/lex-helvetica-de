@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.741.11](0.741.11%20Internationales%20Abkommen%20%C3%BCber%20Kraftfahrzeugverkehr%20%281926%29.md) | Internationales Abkommen vom 24. April 1926 über Kraftfahrzeugverkehr (mit Anlagen) |  | 1931-10-21 | 1931-10-21 ([AS 46 720](https://fedlex.data.admin.ch/eli/oc/46/720_741_752)) |
 | [0.741.21](0.741.21%20Abkommen%20%C3%BCber%20die%20Vereinheitlichung%20der%20Wegezeichen%20%281931%29.md) | Abkommen vom 30. März 1931 über die Vereinheitlichung der Wegezeichen (mit Anlage) |  | 1935-04-19 | 1935-04-19 ([AS 50 1098](https://fedlex.data.admin.ch/eli/oc/50/1098_1130_1535)) |
+| [0.741.531.971.4](0.741.531.971.4%20Briefwechsel%20mit%20Schweden%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Fahrzeug-%20und%20F%C3%BChrerausweise%E2%80%A6%20%281958%29.md) | Briefwechsel vom 30. April 1958 zwischen der Schweiz und Schweden über die gegenseitige Anerkennung der Fahrzeug- und Führerausweise für den Motorfahrzeugverkehr |  | 1958-06-01 | 1958-06-01 ([AS 1972 771](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
 | [0.741.583.913.6](0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.) |  | 1928-07-15 | 1928-07-15 ([AS 13 596](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20%C3%9Cbereinkunft%20zwischen%20der%20schweizerischen%20und%20der%20belgischen%20Regierung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Übereinkunft vom 30. August 1935 zwischen der schweizerischen und der belgischen Regierung über die Besteuerung der Motorfahrzeuge (mit Schlussprotokoll) |  | 1935-10-01 | 1935-10-01 ([AS 13 594](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.612](0.741.612%20Mitteilung%20der%20Bundeskanzlei%20betreffend%20die%20Abkommen%20%C3%BCber%20die%20Aufhebungen%20der%20Einschr%C3%A4nkungen%E2%80%A6%20%281951%29.md) | Mitteilung der Bundeskanzlei vom 6. Juni 1951 betreffend die Abkommen über die Aufhebungen der Einschränkungen in der Freiheit des Strassenverkehrs |  | 1951-06-06 | 1954-09-08 ([AS 1954 1040](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
