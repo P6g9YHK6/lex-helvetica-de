@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -53,3 +53,4 @@
 | [0.632.295.981](0.632.295.981%20Protokoll%20betreffend%20die%20schweizerisch-norwegischen%20Zollzugest%C3%A4ndnisse%20%281959%29.md) | Protokoll vom 6. März 1959 betreffend die schweizerisch-norwegischen Zollzugeständnisse |  | 1960-01-01 | 1960-01-01 ([AS 1959 1740](https://fedlex.data.admin.ch/eli/oc/1959/1740_1802_1806)) |
 | [0.632.295.981.1](0.632.295.981.1%20Liste%20der%20Konzessionen%20die%20Norwegen%20der%20Schweiz%20gew%C3%A4hrt%20%281959%29.md) | Liste der Konzessionen die Norwegen der Schweiz gewährt |  | 1960-01-01 | 1960-01-01 ([AS 1959 1972](https://fedlex.data.admin.ch/eli/oc/1959/1972_2034_2058)) |
 | [0.632.296.141](0.632.296.141%20Ergebnisse%20bilateraler%20Verhandlungen%20zwischen%20den%20Delegationen%20der%20Schweiz%20und%20Neuseelands%E2%80%A6%20%281979%29.md) | Ergebnisse bilateraler Verhandlungen vom 10. Juli 1979 zwischen den Delegationen der Schweiz und Neuseelands in den multilateralen Handelsverhandlungen (mit Anhang) |  | 1980-01-01 | 1980-01-01 ([AS 1979 2149](https://fedlex.data.admin.ch/eli/oc/1979/2149_2153_2153)) |
+| [0.632.296.451](0.632.296.451%20Verhandlungen%20%C3%BCber%20den%20Beitritt%20der%20Republik%20der%20Philippinen%20im%20Rahmen%E2%80%A6%20%28mit%20Briefwechsel%20und%20Anh%C3%A4ngen%29.md) | Verhandlungen vom 31. Juli 1979 über den Beitritt der Republik der Philippinen im Rahmen der Multilateralen Handelsverhandlungen (mit Briefwechsel und Anhängen) |  | 1980-01-01 | 1980-01-01 ([AS 1980 1558](https://fedlex.data.admin.ch/eli/oc/1980/1558_1558_1558)) |
