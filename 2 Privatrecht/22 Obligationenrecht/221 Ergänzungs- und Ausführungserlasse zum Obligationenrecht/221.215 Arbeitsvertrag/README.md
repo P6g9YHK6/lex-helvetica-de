@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [221.215.32](221.215.32%20Normalarbeitsvertrag/) | Normalarbeitsvertrag | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="221.215.32%20Normalarbeitsvertrag/221.215.328.4%20Bundesratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20das%20Pflegepersonal.md">221.215.328.4</a> Bundesratsbeschluss vom 23. Dezember 1971 über den Normalarbeitsvertrag für das Pflegepersonal</details> |
+| [221.215.32](221.215.32%20Normalarbeitsvertrag/) | Normalarbeitsvertrag | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="221.215.32%20Normalarbeitsvertrag/221.215.328.1%20Bundesratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20Assistenz%C3%A4rzte.md">221.215.328.1</a> Bundesratsbeschluss vom 5. Mai 1971 über den Normalarbeitsvertrag für Assistenzärzte<br>📄 <a href="221.215.32%20Normalarbeitsvertrag/221.215.328.4%20Bundesratsbeschluss%20%C3%BCber%20den%20Normalarbeitsvertrag%20f%C3%BCr%20das%20Pflegepersonal.md">221.215.328.4</a> Bundesratsbeschluss vom 23. Dezember 1971 über den Normalarbeitsvertrag für das Pflegepersonal<br>📄 <a href="221.215.32%20Normalarbeitsvertrag/221.215.328.6%20Bundesratsbeschluss%20betreffend%20den%20Normalarbeitsvertrag%20%C3%BCber%20Versicherungsleistungen%E2%80%A6.md">221.215.328.6</a> Bundesratsbeschluss vom 22. April 1966 betreffend den Normalarbeitsvertrag über Versicherungsleistungen für das beruflich strahlenexponierte Personal</details> |
