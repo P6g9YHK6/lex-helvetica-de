@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Unterwalden%20nid%20dem%20Wald.md) | Verfassung des Kantons Unterwalden nid dem Wald |  | 1965-10-10 | 2001-12-11 ([fga/1965/3_619_631_611](https://fedlex.data.admin.ch/eli/fga/1965/3_619_631_611)) |
 | [131.218](131.218%20Verfassung%20des%20Kantons%20Zug.md) | Verfassung des Kantons Zug, vom 31. Januar 1894 |  | 1894-07-28 | 2001-12-11 ([fga/1894/2_278_126_278](https://fedlex.data.admin.ch/eli/fga/1894/2_278_126_278)) |
+| [131.222.2](131.222.2%20Verfassung%20des%20Kantons%20Basel-Landschaft.md) | Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984 |  | 1987-01-01 | 2001-12-11 ([fga/1985/2_1157_1173_1041](https://fedlex.data.admin.ch/eli/fga/1985/2_1157_1173_1041)) |
