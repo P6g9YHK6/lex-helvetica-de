@@ -94,7 +94,7 @@ Erlasse, die veröffentlicht, aber noch nicht in Kraft sind, warten als Pull Req
 
 | Erlasse | Geschichte seit | Änderungserlasse |
 |---|---|---|
-| 46 | 1825 | 46 |
+| 47 | 1825 | 47 |
 
 ## Lizenz und Haftung
 
@@ -108,4 +108,4 @@ Teil von [lex-helvetica](https://github.com/P6g9YHK6/lex-helvetica), das alle Sp
 |---|---|---|
 | [0](0%20Internationales%20Recht/) | Internationales Recht | <details><summary>24 Erlasse, Inhalt anzeigen</summary>📂 <a href="0%20Internationales%20Recht/0.1%20Internationales%20Recht%20im%20Allgemeinen/">0.1</a> Internationales Recht im Allgemeinen (7)<br>📂 <a href="0%20Internationales%20Recht/0.2%20Privatrecht/">0.2</a> Privatrecht - Zivilrechtspflege - Vollstreckung (2)<br>📂 <a href="0%20Internationales%20Recht/0.3%20Strafrecht/">0.3</a> Strafrecht - Rechtshilfe (1)<br>📂 <a href="0%20Internationales%20Recht/0.6%20Finanzen/">0.6</a> Finanzen (1)<br>📂 <a href="0%20Internationales%20Recht/0.7%20%C3%96ffentliche%20Werke/">0.7</a> Öffentliche Werke - Energie - Verkehr (6)<br>📂 <a href="0%20Internationales%20Recht/0.8%20Gesundheit/">0.8</a> Gesundheit - Arbeit - Soziale Sicherheit (5)<br>📂 <a href="0%20Internationales%20Recht/0.9%20Wirtschaft/">0.9</a> Wirtschaft - Technische Zusammenarbeit (2)</details> |
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Wappen/">11</a> Wappen. Bundessitz. Bundesfeiertag (2)</details> |
-| [Kantone](Kantone/) | Kantone | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (11)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (9)</details> |
+| [Kantone](Kantone/) | Kantone | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="Kantone/Bern/">Bern</a> Bern (11)<br>📂 <a href="Kantone/Z%C3%BCrich/">Zürich</a> Zürich (10)</details> |
