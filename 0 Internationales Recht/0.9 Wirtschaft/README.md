@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 278](https://img.shields.io/badge/Erlasse-278-A3261F)
+![Erlasse: 279](https://img.shields.io/badge/Erlasse-279-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [0.91](0.91%20Landwirtschaft/) | Landwirtschaft | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.91%20Landwirtschaft/0.910%20F%C3%B6rderung%20der%20Landwirtschaft%20im%20Allgemeinen/">0.910</a> Förderung der Landwirtschaft im Allgemeinen (1)<br>📂 <a href="0.91%20Landwirtschaft/0.916%20Landwirtschaftliche%20Produktion/">0.916</a> Landwirtschaftliche Produktion (9)</details> |
-| [0.92](0.92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.92%20Forstwesen/0.922%20Jagd/">0.922</a> Jagd (4)<br>📂 <a href="0.92%20Forstwesen/0.923%20Fischerei/">0.923</a> Fischerei (8)</details> |
+| [0.92](0.92%20Forstwesen/) | Forstwesen. Jagd. Fischerei | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.92%20Forstwesen/0.922%20Jagd/">0.922</a> Jagd (4)<br>📂 <a href="0.92%20Forstwesen/0.923%20Fischerei/">0.923</a> Fischerei (9)</details> |
 | [0.93](0.93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.93%20Industrie%20und%20Gewerbe/0.935%20Dienstleistungsgewerbe/">0.935</a> Dienstleistungsgewerbe (1)</details> |
 | [0.94](0.94%20Handel/) | Handel | <details><summary>113 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.94%20Handel/0.941%20Geld/">0.941</a> Geld. Mass und Gewicht. Edelmetalle (7)<br>📂 <a href="0.94%20Handel/0.945%20F%C3%B6rderung%20des%20Handels/">0.945</a> Förderung des Handels (2)<br>📂 <a href="0.94%20Handel/0.946%20Aussenhandel/">0.946</a> Aussenhandel (104)</details> |
 | [0.95](0.95%20Kredit/) | Kredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.95%20Kredit/0.951.951.4%20W%C3%A4hrungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281980%29.md">0.951.951.4</a> Währungsvertrag vom 19. Juni 1980 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Anlage und Briefwechsel) </details> |
