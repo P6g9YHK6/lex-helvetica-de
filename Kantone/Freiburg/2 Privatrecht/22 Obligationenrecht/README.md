@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [220](220%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Obligationenrecht/) | Allgemeine Ausführungsbestimmungen zum Obligationenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="220%20Allgemeine%20Ausf%C3%BChrungsbestimmungen%20zum%20Obligationenrecht/220.2%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Revision%20des%20zwanzigsten%20Titels%E2%80%A6%20%28die%20B%C3%BCrgschaft%29.md">220.2</a> Einführungsgesetz zum Bundesgesetz vom 10. Dezember 1941 über die Revision des zwanzigsten Titels des Obligationenrechts (die Bürgschaft)</details> |
 | [222](222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/) | Die einzelnen Vertragsverhältnisse | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/222.3%20Miete/">222.3</a> Miete (2)<br>📂 <a href="222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/222.4%20Pacht/">222.4</a> Pacht (1)<br>📂 <a href="222%20Die%20einzelnen%20Vertragsverh%C3%A4ltnisse/222.5%20Arbeitsvertrag/">222.5</a> Arbeitsvertrag (2)</details> |
