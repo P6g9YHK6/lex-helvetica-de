@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Bereiche
 
@@ -11,4 +11,4 @@
 | [11](11%20Kantonsgebiet/) | Kantonsgebiet. Wappen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="11%20Kantonsgebiet/110%20%C3%9Cbereinkunft%20zwischen%20dem%20Grossherzogtum%20Baden%20und%20dem%20Kanton%20Thurgau%20betreffend%E2%80%A6.md">110</a> Übereinkunft zwischen dem Grossherzogtum Baden und dem Kanton Thurgau betreffend die Grenzberichtigung bei Konstanz</details> |
 | [13](13%20Gemeinden/) | Gemeinden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="13%20Gemeinden/132%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20Grenzgemeinde%20z%C3%BCrcherisch%E2%80%A6.md">132</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die Grenzgemeinde zürcherisch und thurgauisch Wilen</details> |
 | [17](17%20Staatliche%20Gewalten/) | Staatliche Gewalten. Behörden | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="17%20Staatliche%20Gewalten/172%20Regierungsrat/">172</a> Regierungsrat. Verwaltung (1)</details> |
-| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>19 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (11)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (8)</details> |
+| [18](18%20Staat%20und%20Kirche/) | Staat und Kirche | <details><summary>20 Erlasse, Inhalt anzeigen</summary>📂 <a href="18%20Staat%20und%20Kirche/187%20Evangelische%20Landeskirche/">187</a> Evangelische Landeskirche (11)<br>📂 <a href="18%20Staat%20und%20Kirche/188%20Katholische%20Landeskirche/">188</a> Katholische Landeskirche (9)</details> |
