@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [91](91%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Allgemeines/912%20Preiskontrolle/">912</a> Preiskontrolle (1)</details> |
-| [92](92%20Landwirtschaft/) | Landwirtschaft | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Landwirtschaft/922%20Besondere%20F%C3%B6rderungsmassnahmen/">922</a> Besondere Förderungsmassnahmen (1)<br>📂 <a href="92%20Landwirtschaft/924%20Produktion%20und%20Absatz/">924</a> Produktion und Absatz (1)<br>📂 <a href="92%20Landwirtschaft/925%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/">925</a> Tierzucht, Tierseuchen, Viehhandel (3)</details> |
+| [92](92%20Landwirtschaft/) | Landwirtschaft | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Landwirtschaft/922%20Besondere%20F%C3%B6rderungsmassnahmen/">922</a> Besondere Förderungsmassnahmen (1)<br>📂 <a href="92%20Landwirtschaft/924%20Produktion%20und%20Absatz/">924</a> Produktion und Absatz (1)<br>📂 <a href="92%20Landwirtschaft/925%20Tierzucht%2C%20Tierseuchen%2C%20Viehhandel/">925</a> Tierzucht, Tierseuchen, Viehhandel (5)</details> |
 | [93](93%20Forstwesen%2C%20Jagd%2C%20Fischerei/) | Forstwesen, Jagd, Fischerei | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Forstwesen%2C%20Jagd%2C%20Fischerei/933%20Fischerei/">933</a> Fischerei (8)</details> |
-| [94](94%20Gewerbe%2C%20Handel%2C%20Industrie/) | Gewerbe, Handel, Industrie | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Gewerbe%2C%20Handel%2C%20Industrie/942%20Gewerbe-%20und%20Handelspolizei/">942</a> Gewerbe- und Handelspolizei (1)<br>📂 <a href="94%20Gewerbe%2C%20Handel%2C%20Industrie/943%20Gastgewerbe/">943</a> Gastgewerbe (1)</details> |
+| [94](94%20Gewerbe%2C%20Handel%2C%20Industrie/) | Gewerbe, Handel, Industrie | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Gewerbe%2C%20Handel%2C%20Industrie/942%20Gewerbe-%20und%20Handelspolizei/">942</a> Gewerbe- und Handelspolizei (3)<br>📂 <a href="94%20Gewerbe%2C%20Handel%2C%20Industrie/943%20Gastgewerbe/">943</a> Gastgewerbe (2)<br>📂 <a href="94%20Gewerbe%2C%20Handel%2C%20Industrie/944%20Fremdenverkehr/">944</a> Fremdenverkehr (1)</details> |
