@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,5 +14,6 @@
 | [414.321](414.321%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2002-01-15 | 2002-01-15 |
 | [414.361](414.361%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [414.362](414.362%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-08-11 | 2001-08-11 |
+| [414.365](414.365%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Zentralschweizer%20Fachhochschul-Konkordats%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.362-A1](414.362-A1%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik, Zürich |  | 2001-08-11 | 2001-08-11 ([ZG 27/38](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1030/pdf_file)) |
