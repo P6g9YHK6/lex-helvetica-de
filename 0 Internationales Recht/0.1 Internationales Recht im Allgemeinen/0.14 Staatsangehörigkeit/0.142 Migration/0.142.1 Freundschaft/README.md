@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 |---|---|---|---|---|
 | [0.142.111.631.7](0.142.111.631.7%20Erkl%C3%A4rung%20mit%20%C3%96sterreich-Ungarn%20betreffend%20die%20Wieder%C3%BCbernahme%20ehemaliger%20Staatsangeh%C3%B6riger%20%281887%29.md) | Erklärung vom 21./28. Oktober 1887 zwischen der Schweiz und Österreich-Ungarn betreffend die Wiederübernahme ehemaliger Staatsangehöriger |  | 1887-10-28 | 1887-10-28 ([AS 10 303](https://fedlex.data.admin.ch/eli/oc/10/303_266_303)) |
 | [0.142.111.721](0.142.111.721%20Niederlassungsvertrag%20mit%20Belgien%20%281887%29.md) | Niederlassungsvertrag vom 4. Juni 1887 zwischen der Schweiz und Belgien |  | 1888-06-07 | 1888-06-07 ([AS 10 594](https://fedlex.data.admin.ch/eli/oc/10/594_540_594)) |
+| [0.142.112.631](0.142.112.631%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Kolumbien%20%281908%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 14. März 1908 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien |  | 1909-10-02 | 1909-10-02 ([AS 25 565](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.113.271](0.142.113.271%20Freundschafts-%2C%20Niederlassungs-%20und%20Handelsvertrag%20mit%20der%20Republik%20Ecuador%20%281888%29.md) | Freundschafts-, Niederlassungs- und Handelsvertrag vom 22. Juni 1888 zwischen der Schweiz und der Republik Ecuador |  | 1889-10-21 | 1889-10-21 ([AS 11 210](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.321](0.142.113.321%20Niederlassungsvertrag%20mit%20Spanien%20%281879%29.md) | Niederlassungsvertrag vom 14. November 1879 zwischen der Schweiz und Spanien |  | 1880-05-25 | 1880-05-25 ([AS 5 97](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
 | [0.142.113.491](0.142.113.491%20Niederlassungsvertrag%20mit%20Frankreich%20%281882%29.md) | Niederlassungsvertrag vom 23. Februar 1882 zwischen der Schweiz und Frankreich |  | 1882-05-16 | 1882-05-16 ([AS 6 395](https://fedlex.data.admin.ch/eli/oc/6/395_362_395)) |
