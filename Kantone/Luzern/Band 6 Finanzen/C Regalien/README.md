@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [670](670%20Gesetz%20betreffend%20das%20Berg-Regal.md) | Gesetz betreffend das Berg-Regal |  | 2002-01-01 | 2002-01-01 |
 | [676](676%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [677](677%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1975-12-01 | 1975-12-01 |
+| [292d](292d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Buttisholz%20und%20Nottwil%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Buttisholz und Nottwil zu einem Betreibungskreis |  | 2004-04-25 | 2004-04-25 |
 | [296b](296b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Buchrain%20und%20Inwil%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Buchrain und Inwil zu einem Betreibungskreis |  | 1999-01-24 | 1999-01-24 |
 | [296c](296c%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Escholzmatt%20und%20Marbach%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Escholzmatt und Marbach zu einem Betreibungskreis |  | 2000-01-09 | 2000-01-09 |
 | [296d](296d%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Altishofen%20und%20Ebersecken%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Altishofen und Ebersecken zu einem Betreibungskreis |  | 2000-08-20 | 2000-08-20 |
