@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,4 @@
 | [771](771%20Strassenverkehr/) | Strassenverkehr | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="771%20Strassenverkehr/771.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Besteuerung%20von%20Motorfahrzeugen%20des%20Kantons.md">771.111</a> Regierungsratsbeschluss über die Besteuerung von Motorfahrzeugen des Kantons<br>📄 <a href="771%20Strassenverkehr/771.112%20Regierungsratsbeschluss%20%C3%BCber%20die%20Verwendung%20von%20Raupenfahrzeugen.md">771.112</a> Regierungsratsbeschluss über die Verwendung von Raupenfahrzeugen<br>📄 <a href="771%20Strassenverkehr/771.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Haftpflichtversicherung%20f%C3%BCr%20Fahrr%C3%A4der%20und%20gleichgestellte%20Fahrzeuge.md">771.113</a> Ausführungsbestimmungen über die Haftpflichtversicherung für Fahrräder und gleichgestellte Fahrzeuge</details> |
 | [775](775%20Luftfahrt/) | Luftfahrt | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="775%20Luftfahrt/775.111%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Luftfahrt.md">775.111</a> Zuständigkeitsordnung für den Vollzug des Bundesgesetzes über die Luftfahrt<br>📄 <a href="775%20Luftfahrt/775.211%20Regierungsratsbeschluss%20betreffend%20das%20Verfahren%20f%C3%BCr%20die%20Aufhebung%20der%20Sicherungsbeschlagnahme%E2%80%A6.md">775.211</a> Regierungsratsbeschluss betreffend das Verfahren für die Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen</details> |
 | [776](776%20Seilbahnen%2C%20Skilifte/) | Seilbahnen, Skilifte | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="776%20Seilbahnen%2C%20Skilifte/776.1%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md">776.1</a> Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte<br>📄 <a href="776%20Seilbahnen%2C%20Skilifte/776.11%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%E2%80%A6.md">776.11</a> Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte</details> |
+| [783](783%20Gew%C3%A4sserschutz/) | Gewässerschutz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="783%20Gew%C3%A4sserschutz/783.21%20%C3%96lwehrverordnung.md">783.21</a> Ölwehrverordnung</details> |
