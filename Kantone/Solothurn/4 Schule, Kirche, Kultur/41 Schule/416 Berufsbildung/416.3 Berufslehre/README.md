@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -52,6 +52,7 @@
 | [416.353.245.8](416.353.245.8%20Kantonales%2C%20vorl%C3%A4ufiges%20Ausbildungsreglement%20f%C3%BCr%20den%20Beruf%20des%20Mechapraktikers%E2%80%A6.md) | Kantonales, vorläufiges Ausbildungsreglement für den Beruf des Mechapraktikers und der Mechapraktikerin |  | 1998-08-01 | 1998-08-01 |
 | [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
+| [416.353.260.1](416.353.260.1%20Zuweisung%20der%20Dentalassistenten%20und%20Dentalassistentinnen%20an%20den%20Verein%E2%80%A6%20%28Berufsschule%20in%20Bern%29.md) | Zuweisung der Dentalassistenten und Dentalassistentinnen an den Verein für Medizinische Assistenzberufe VMA (Berufsschule in Bern) |  | 2002-08-12 | 2002-08-12 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
 | [416.353.280.1](416.353.280.1%20Zuweisung%20der%20Forstwarte%20und%20Forstwartinnen%20an%20das%20Berufs-%20und%20Weiterbildungszentrum%20Lyss%E2%80%A6.md) | Zuweisung der Forstwarte und Forstwartinnen an das Berufs- und Weiterbildungszentrum Lyss und an die Gewerblich-industrielle Berufsschule Liestal |  | 2002-08-11 | 2002-08-11 |
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
