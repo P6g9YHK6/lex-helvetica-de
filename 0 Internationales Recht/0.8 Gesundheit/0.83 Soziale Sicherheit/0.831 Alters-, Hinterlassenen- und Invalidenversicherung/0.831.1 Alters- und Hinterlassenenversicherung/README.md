@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.831.109.332.1](0.831.109.332.1%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%20und%20Briefwechsel%29.md) | Abkommen vom 21. September 1959 zwischen der Schweiz und Spanien über Soziale Sicherheit (mit Schlussprotokoll und Briefwechsel) |  | 1960-07-01 | 1970-09-01 ([AS 1960 793](https://fedlex.data.admin.ch/eli/oc/1960/793_833_817)) |
 | [0.831.109.332.2](0.831.109.332.2%20Abkommen%20mit%20Spanien%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 13. Oktober 1969 zwischen der Schweizerischen Eidgenossenschaft und Spanien über Soziale Sicherheit (mit Schlussprotokoll) |  | 1970-09-01 | 1983-11-01 ([AS 1970 951](https://fedlex.data.admin.ch/eli/oc/1970/951_951_951)) |
 | [0.831.109.345.1](0.831.109.345.1%20Abkommen%20mit%20der%20Republik%20Finnland%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 28. Juni 1985 zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland über Soziale Sicherheit (mit Schlussprotokoll) |  | 1986-10-01 | 1986-10-01 ([AS 1986 1537](https://fedlex.data.admin.ch/eli/oc/1986/1537_1537_1537)) |
+| [0.831.109.345.11](0.831.109.345.11%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Republik%20Finnland%20%C3%BCber%20Soziale%E2%80%A6%20%281985%29.md) | Verwaltungsvereinbarung vom 28. Juni 1985 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Republik Finnland über Soziale Sicherheit vom 28. Juni 1985 |  | 1986-10-01 | 1986-10-01 ([AS 1986 1556](https://fedlex.data.admin.ch/eli/oc/1986/1556_1556_1556)) |
 | [0.831.109.349.1](0.831.109.349.1%20Abkommen%20mit%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20Soziale%20Sicherheit%20%28mit%20Schlussprotokoll%29.md) | Abkommen vom 3. Juli 1975 zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über Soziale Sicherheit (mit Schlussprotokoll) |  | 1976-11-01 | 1976-11-01 ([AS 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
 | [0.831.109.349.10](0.831.109.349.10%20Sonderprotokoll%20betreffend%20die%20beitragslosen%20Leistungen%20der%20Alters%2C%20Hinterlassenen%E2%80%A6%20%281975%29.md) | Sonderprotokoll vom 3. Juli 1975 betreffend die beitragslosen Leistungen der Alters, Hinterlassenen und Invalidenversicherungen |  | 1976-11-01 | 1976-11-01 ([AS 1976 2060](https://fedlex.data.admin.ch/eli/oc/1976/2060_2060_2060)) |
 | [0.831.109.349.12](0.831.109.349.12%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20Abkommens%20mit%20der%20Franz%C3%B6sischen%20Republik%E2%80%A6%20%281976%29.md) | Verwaltungsvereinbarung vom 3. Dezember 1976 zur Durchführung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Französischen Republik über Soziale Sicherheit vom 3. Juli 1975 (mit Anlagen) |  | 1976-11-01 | 1976-11-01 ([AS 1977 1667](https://fedlex.data.admin.ch/eli/oc/1977/1667_1667_1667)) |
