@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.351.933.66](0.351.933.66%20Briefwechsel%20mit%20den%20Vereinigten%20Staaten%20betreffend%20Rechtshilfe%E2%80%A6%20%28%C2%ABfutures%C2%BB%20und%20%C2%ABoptions%C2%BB%29.md) | Briefwechsel vom 3. November 1993 zwischen der Schweiz und den Vereinigten Staaten betreffend Rechtshilfe in ergänzenden Verwaltungsverfahren bei strafbaren Handlungen im Zusammenhang mit dem Angebot, dem Kauf und Verkauf von Effekten und derivativen Finanzprodukten («futures» und «options») |  | 1993-11-03 | 1993-11-03 ([AS 1994 197](https://fedlex.data.admin.ch/eli/oc/1994/197_197_197)) |
 | [0.351.934.92](0.351.934.92%20Vertrag%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20zur%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%E2%80%A6%20%281996%29.md) | Vertrag vom 28. Oktober 1996 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik zur Ergänzung des Europäischen Übereinkommens vom 20. April 1959 über die Rechtshilfe in Strafsachen |  | 2000-05-01 | 2001-09-01 ([AS 2000 2241](https://fedlex.data.admin.ch/eli/oc/2000/355)) |
 | [0.351.934.93](0.351.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Anwendung%20des%20Europ%C3%A4ischen%20%C3%9Cbereinkommens%E2%80%A6%20%281993%29.md) | Briefwechsel vom 24. Februar/11. März 1993 zwischen der Schweiz und Frankreich über die Anwendung des Europäischen Übereinkommens vom 20. April 1959 über die Rechtshilfe in Strafsachen auf die französischen Überseegebiete Französisch-Polynesien, Neukaledonien und Wallis-et-Futuna sowie auf die Gebietskörperschaften Mayotte und Saint-Pierre-et-Miquelon |  | 1993-06-01 | 1993-06-01 ([AS 1993 2408](https://fedlex.data.admin.ch/eli/oc/1993/2408_2408_2408)) |
+| [0.351.941.6](0.351.941.6%20Abkommen%20mit%20der%20Regierung%20der%20Besonderen%20Verwaltungsregion%20Hongkong%20der%20Volksrepublik%20China%E2%80%A6%20%281999%29.md) | Abkommen vom 15. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Besonderen Verwaltungsregion Hongkong der Volksrepublik China über Rechtshilfe in Strafsachen |  | 2002-10-16 | 2002-10-16 ([AS 2003 649](https://fedlex.data.admin.ch/eli/oc/2003/130)) |
 | [0.351.941.8](0.351.941.8%20Auslieferungsvertrag%20mit%20%C3%96sterreich-Ungarn%20%28mit%20Schlussprotokoll%29.md) | Auslieferungsvertrag vom 10. März 1896 zwischen der Schweiz und Österreich-Ungarn (mit Schlussprotokoll) |  | 1897-02-28 | 1995-06-12 ([AS 1970 340](https://fedlex.data.admin.ch/eli/oc/1970/340_344_344)) |
 | [0.351.942.3](0.351.942.3%20Briefwechsel%20mit%20Indien%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281989%29.md) | Briefwechsel vom 20. Februar 1989 zwischen der Schweiz und Indien über die Rechtshilfe in Strafsachen |  | 1989-02-20 | 1989-02-20 ([AS 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
