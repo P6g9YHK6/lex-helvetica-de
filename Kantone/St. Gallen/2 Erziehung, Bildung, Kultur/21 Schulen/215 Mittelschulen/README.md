@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,8 @@
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
 | [215.21](215.21%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule |  | 1996-03-01 | 1996-03-01 |
+| [215.31](215.31%20Aufnahmereglement%20des%20Gymnasiums.md) | Aufnahmereglement des Gymnasiums |  | 1998-10-01 | 1998-10-01 |
+| [215.32](215.32%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
 | [215.351](215.351%20Vereinbarung%20zwischen%20dem%20F%C3%BCrstentum%20Liechtenstein%20und%20dem%20Kanton%20St.Gallen%20%C3%BCber%20den%20Besuch%E2%80%A6.md) | Vereinbarung zwischen dem Fürstentum Liechtenstein und dem Kanton St.Gallen über den Besuch der Kantonsschule Sargans durch Schüler aus dem Fürstentum Liechtenstein |  | 1985-04-16 | 1985-04-16 |
 | [215.352](215.352%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20Kantonsschule%20Pf%C3%A4ffikon%20durch%20Sch%C3%BCler%20aus%20dem%20Kanton%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch der Kantonsschule Pfäffikon durch Schüler aus dem Kanton St.Gallen |  | 1989-05-02 | 1989-05-02 |
 | [215.353](215.353%20Vereinbarung%20betreffend%20%C3%9Cbernahme%20der%20st%C3%A4dtischen%20Mittelschule%20Talhof%20durch%20den%20Staat.md) | Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat |  | 1992-01-01 | 1992-01-01 |
