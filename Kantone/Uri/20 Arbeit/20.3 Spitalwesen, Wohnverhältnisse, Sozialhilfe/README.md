@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [20.32](20.32%20Spitalwesen/) | Spitalwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="20.32%20Spitalwesen/20.3231%20Konkordat%20der%20Kantone%20Uri%2C%20Schwyz%20und%20Zug%20betreffs%20die%20psychiatrische%20Versorgung%20%28Psychiatriekonkordat%29.md">20.3231</a> Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung</details> |
 | [20.33](20.33%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="20.33%20Wohnverh%C3%A4ltnisse/20.3321%20Verordnung%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten.md">20.3321</a> Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten<br>📄 <a href="20.33%20Wohnverh%C3%A4ltnisse/20.3322%20Reglement%20zur%20Verordnung%20betreffend%20Massnahmen%20zur%20Sanierung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten.md">20.3322</a> Reglement zur Verordnung betreffend Massnahmen zur Sanierung der Wohnverhältnisse in Berggebieten vom 30. Juni 1971</details> |
+| [20.34](20.34%20Sozialhilfe/) | Sozialhilfe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="20.34%20Sozialhilfe/20.3447%20Verordnung%20%C3%BCber%20die%20Institutionen%20der%20Behindertenhilfe.md">20.3447</a> Verordnung über die Institutionen der Behindertenhilfe</details> |
