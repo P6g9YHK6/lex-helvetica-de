@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.131.51](414.131.51%20Verordnung%20%C3%BCber%20die%20Zulassung%20zu%20den%20ungestuften%20Studieng%C3%A4ngen%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6.md) | Verordnung vom 24. März 1998 über die Zulassung zu den ungestuften Studiengängen an der Eidgenössischen Technischen Hochschule Zürich (Zulassungsverordnung ungestufte Studiengänge ETHZ) |  | 1998-04-01 | 2002-10-01 ([AS 2003 3048](https://fedlex.data.admin.ch/eli/oc/2003/418)) |
 | [414.132.2](414.132.2%20Allgemeine%20Verordnung%20%C3%BCber%20die%20Studienkontrolle%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6.md) | Allgemeine Verordnung vom 10. August 1999 über die Studienkontrolle an der Eidgenössischen Technischen Hochschule Lausanne (Verordnung über die Studienkontrolle an der ETHL) |  | 1999-08-15 | 2002-07-01 ([AS 2002 2759](https://fedlex.data.admin.ch/eli/oc/2002/405)) |
 | [414.133.1](414.133.1%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%E2%80%A6%20%28Doktoratsverordnung%20ETH%20Z%C3%BCrich%29.md) | Verordnung vom 16. Dezember 2000 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich) |  | 2001-04-01 | 2001-04-01 ([AS 2001 1665](https://fedlex.data.admin.ch/eli/oc/2001/253)) |
 | [414.133.2](414.133.2%20Verordnung%20%C3%BCber%20das%20Doktorat%20an%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschule%E2%80%A6%20%28Doktoratsverordnung%20ETHL%29.md) | Verordnung vom 26. Januar 1998 über das Doktorat an der Eidgenössischen Technischen Hochschule Lausanne (Doktoratsverordnung ETHL) |  | 1998-02-01 | 2002-07-01 ([AS 2002 2540](https://fedlex.data.admin.ch/eli/oc/2002/343)) |
