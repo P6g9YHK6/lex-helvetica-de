@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -27,6 +27,7 @@
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.7](0.974.242.7%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20zwischen%20der%20Republik%20Indonesien%E2%80%A6%20%281971%29.md) | Abkommen vom 21. Januar 1971 über die technische Zusammenarbeit zwischen der Republik Indonesien und der Schweizerischen Eidgenossenschaft |  | 1972-07-22 | 1972-07-22 ([AS 1972 3106](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
 | [0.974.247.2](0.974.247.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Kenia%20%281970%29.md) | Abkommen vom 5. Mai 1970 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Kenia |  | 1970-05-05 | 1970-05-05 ([AS 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
+| [0.974.254.12](0.974.254.12%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Mali%20%28mit%20Briefwechsel%29.md) | Abkommen vom 6. Oktober 1977 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Mali (mit Briefwechsel) |  | 1977-10-06 | 1977-10-06 ([AS 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
 | [0.974.258.1](0.974.258.1%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Regierung%20des%20K%C3%B6nigreichs%20Nepal%20%281972%29.md) | Abkommen vom 18. August 1972 über die technische Zusammenarbeit zwischen dem Schweizerischen Bundesrat und der Regierung des Königreichs Nepal |  | 1973-03-06 | 1973-03-06 ([AS 1973 887](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
 | [0.974.262.3](0.974.262.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Islamischen%20Republik%E2%80%A6%20%281966%29.md) | Abkommen vom 24. November 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Islamischen Republik Pakistan |  | 1967-05-25 | 1967-05-25 ([AS 1967 1121](https://fedlex.data.admin.ch/eli/oc/1967/1121_1161_1155)) |
 | [0.974.263.2](0.974.263.2%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Paraguay%20%281971%29.md) | Abkommen vom 20. Mai 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Republik Paraguay |  | 1971-11-06 | 1971-11-06 ([AS 1971 1653](https://fedlex.data.admin.ch/eli/oc/1971/1653_1653_1653)) |
