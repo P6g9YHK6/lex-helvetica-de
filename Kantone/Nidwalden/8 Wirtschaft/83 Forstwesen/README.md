@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [831.1](831.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Kantonales%20Waldgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über den Wald | Kantonales Waldgesetz | 2002-01-01 | 2002-01-01 |
 | [831.2](831.2%20%C3%9Cbereinkunft%20%C3%BCber%20die%20Haurechte%20im%20Hinterberg%2C%20Ennetmoos.md) | Übereinkunft über die Haurechte im Hinterberg, Ennetmoos vom 22. Juni 1850 |  | 1850-06-22 | 1850-06-22 |
