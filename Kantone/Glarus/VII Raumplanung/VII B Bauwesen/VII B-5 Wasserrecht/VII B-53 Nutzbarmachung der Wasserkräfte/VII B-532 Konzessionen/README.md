@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [VII B/532/1](VII%20B-532-1%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%20des%20Alpstegstafels%20bei%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/10](VII%20B-532-10%20Konzession%20an%20die%20Gemeinde%20Oberurnen%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Lochbaches.md) | Konzession an die Gemeinde Oberurnen für die Ausnützung der Wasserkraft des Lochbaches |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/11](VII%20B-532-11%20Konzession%20an%20die%20Gemeinde%20Elm%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Ch%C3%BCebodenbaches%E2%80%A6.md) | Konzession an die Gemeinde Elm für die Ausnützung der Wasserkraft des Chüebodenbaches und des Bischofbaches in der Gemeinde Elm durch Zuleitung in das Wasserschloss des Kraftwerkes Güetli |  | 1989-06-28 | 1989-06-28 |
+| [VII B/532/13](VII%20B-532-13%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20des%20Niederurner%20Alpentales%20im%20Elektrizit%C3%A4tswerk%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte des Niederurner Alpentales im Elektrizitätswerk Niederurnen |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/3](VII%20B-532-3%20Uebertragung%20der%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkraft%20des%20Niederenbaches%20oberhalb%E2%80%A6.md) | Uebertragung der Konzession vom 7. März 1928 für die Ausnützung der Wasserkraft des Niederenbaches oberhalb des Alpstegstafels bei Schwanden und der Konzession vom 10. Oktober 1928 für die Ausnützung der Wasserkraft des Sernf von Engi bis Schwanden |  | 1929-03-13 | 1929-03-13 |
 | [VII B/532/7](VII%20B-532-7%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20der%20Linth%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet der Linth in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
 | [VII B/532/9](VII%20B-532-9%20Konzession%20f%C3%BCr%20die%20Ausn%C3%BCtzung%20der%20Wasserkr%C3%A4fte%20im%20Quellgebiet%20des%20Sernf%20in%20den%20Kraftwerken%E2%80%A6.md) | Konzession für die Ausnützung der Wasserkräfte im Quellgebiet des Sernf in den Kraftwerken Linth-Limmern |  | 1989-06-28 | 1989-06-28 |
