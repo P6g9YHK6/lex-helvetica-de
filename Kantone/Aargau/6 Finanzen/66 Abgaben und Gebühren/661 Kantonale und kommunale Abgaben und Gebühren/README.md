@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [661.113](661.113%20Verordnung%20%C3%BCber%20die%20Kanzleigeb%C3%BChren.md) | Verordnung über die Kanzleigebühren |  | 1996-07-01 | 1996-07-01 |
 | [661.132](661.132%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Bezirks%C3%A4mter.md) | Verordnung über die Gebühren der Bezirksämter |  | 1999-01-01 | 1999-01-01 |
 | [661.133](661.133%20Verordnung%20%C3%BCber%20die%20kantonalen%20Beglaubigungen.md) | Verordnung über die kantonalen Beglaubigungen |  | 1999-01-01 | 1999-01-01 |
+| [661.163](661.163%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Parkplatzgeb%C3%BChren%20auf%20dem%20Areal%E2%80%A6%20%28Parkplatzverordnung%20KSB%29.md) | Verordnung über die Erhebung von Parkplatzgebühren auf dem Areal des Kantonsspitals Baden | Parkplatzverordnung KSB | 2001-05-28 | 2001-05-28 |
