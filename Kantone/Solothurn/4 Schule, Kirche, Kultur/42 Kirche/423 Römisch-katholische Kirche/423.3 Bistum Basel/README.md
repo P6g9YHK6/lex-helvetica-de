@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [423.351.2](423.351.2%20Leitung%20der%20Gesch%C3%A4fte%20der%20Di%C3%B6zesanst%C3%A4nde.md) | Leitung der Geschäfte der Diözesanstände |  | 1830-10-29 | 1830-10-29 |
 | [423.373.21](423.373.21%20Ausschlussrecht%20der%20St%C3%A4nde%20bei%20der%20Bischofswahl.md) | Ausschlussrecht der Stände bei der Bischofswahl |  | 1830-10-20 | 1830-10-20 |
 | [423.373.23](423.373.23%20Beeidigung%20und%20Amtseinsetzung%20des%20Bischofs.md) | Beeidigung und Amtseinsetzung des Bischofs |  | 1830-10-20 | 1830-10-25 |
+| [423.375.1](423.375.1%20Verlegung%20der%20bisch%C3%B6flichen%20Wohnung.md) | Verlegung der bischöflichen Wohnung |  | 1921-05-13 | 1921-05-13 |
