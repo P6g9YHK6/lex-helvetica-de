@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [187](187%20Evangelische%20Landeskirche/) | Evangelische Landeskirche | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="187%20Evangelische%20Landeskirche/187.5%20%C3%9Cbereink%C3%BCnfte%20mit%20Nachbarkantonen/">187.5</a> Übereinkünfte mit Nachbarkantonen (1)</details> |
 | [188](188%20Katholische%20Landeskirche/) | Katholische Landeskirche | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="188%20Katholische%20Landeskirche/188.1%20%C3%9Cbereink%C3%BCnfte%20des%20Kantons/">188.1</a> Übereinkünfte des Kantons (2)</details> |
