@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [231.1](231.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md) | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs | EG SchKG | 1997-01-01 | 1997-01-01 |
 | [231.3](231.3%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1973-12-28 | 1973-12-28 |
 | [231.4](231.4%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Kantonsratsbeschluss betreffend Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen |  | 1981-08-04 | 1981-08-04 |
 | [231.5](231.5%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1981-08-04 | 1981-08-04 |
