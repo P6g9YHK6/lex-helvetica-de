@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,6 @@
 |---|---|---|
 | [VIII A](VIII%20A%20Gesundheit/) | Gesundheit | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A%20Gesundheit/VIII%20A/">VIII A</a>  (14)</details> |
 | [VIII B](VIII%20B%20Umweltschutz/) | Umweltschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20B%20Umweltschutz/VIII%20B/">VIII B</a>  (2)</details> |
-| [VIII C](VIII%20C%20Arbeit/) | Arbeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C%20Arbeit/VIII%20C/">VIII C</a>  (3)</details> |
+| [VIII C](VIII%20C%20Arbeit/) | Arbeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20C%20Arbeit/VIII%20C/">VIII C</a>  (4)</details> |
 | [VIII D](VIII%20D%20Sozialversicherungen/) | Sozialversicherungen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20D%20Sozialversicherungen/VIII%20D/">VIII D</a>  (4)</details> |
-| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E/">VIII E</a>  (4)</details> |
+| [VIII E](VIII%20E%20F%C3%BCrsorge/) | Fürsorge | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20E%20F%C3%BCrsorge/VIII%20E/">VIII E</a>  (5)</details> |
