@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [169.200](169.200%20Verordnung%20%C3%BCber%20die%20Sozialpartnerschaftliche%20Zusammenarbeit%20in%20der%20Kantonalen%20Verwaltung%20Basel-Stadt.md) | Verordnung über die Sozialpartnerschaftliche Zusammenarbeit in der Kantonalen Verwaltung Basel-Stadt |  | 1974-02-19 | 1974-02-19 |
+| [169.300](169.300%20Verordnung%20betreffend%20Personalaussch%C3%BCsse%20in%20den%20Departementen%E2%80%A6%20%28Personalausschussverordnung%29.md) | Verordnung betreffend Personalausschüsse in den Departementen und Betrieben des Kantons Basel-Stadt | Personalausschussverordnung | 1975-02-11 | 1975-02-11 |
