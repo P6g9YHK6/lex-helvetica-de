@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.120.11](0.192.120.11%20Briefwechsel%20mit%20den%20Vereinten%20Nationen%20%C3%BCber%20die%20Vorrechte%20und%20Immunit%C3%A4ten%20dieser%20Organisation%E2%80%A6%20%281946%29.md) | Briefwechsel vom 22. Oktober/4. November 1946 zwischen der Schweiz und den Vereinten Nationen über die Vorrechte und Immunitäten dieser Organisation in der Schweiz |  | 1946-11-04 | 1946-11-04 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.242](0.192.120.242%20Abkommen%20mit%20der%20Meteorologischen%20Weltorganisation%20zur%20Festlegung%20des%20rechtlichen%20Statuts%20dieser%E2%80%A6%20%281955%29.md) | Abkommen vom 10. März 1955 zwischen dem Schweizerischen Bundesrat und der Meteorologischen Weltorganisation zur Festlegung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1951-12-20 | 1951-12-20 ([AS 1956 1063](https://fedlex.data.admin.ch/eli/oc/1956/1063_1143_1155)) |
+| [0.192.120.242.1](0.192.120.242.1%20Vollzugsvereinbarung%20zum%20Abkommen%20mit%20der%20Meteorologischen%20Weltorganisation%20zur%20Festlegung%E2%80%A6%20%281955%29.md) | Vollzugsvereinbarung vom 10. März 1955 zum Abkommen zwischen dem Schweizerischen Bundesrat und der Meteorologischen Weltorganisation zur Festlegung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1955-03-10 | 1955-03-10 ([AS 1956 1070](https://fedlex.data.admin.ch/eli/oc/1956/1070_1150_1162)) |
 | [0.192.120.242.2](0.192.120.242.2%20Briefwechsel%20mit%20der%20Meteorologischen%20Weltorganisation%20%C3%BCber%20das%20rechtliche%20Statut%20dieser%E2%80%A6%20%281955%29.md) | Briefwechsel vom 10. März 1955 zwischen der Schweiz und der Meteorologischen Weltorganisation über das rechtliche Statut dieser Organisation in der Schweiz |  | 1955-03-10 | 1955-03-10 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.278.3](0.192.120.278.3%20Briefwechsel%20mit%20dem%20Weltpostverein%20%C3%BCber%20das%20rechtliche%20Statut%20dieser%20Organisation%E2%80%A6%20%281948%29.md) | Briefwechsel vom 5. Februar/22. April 1948 zwischen der Schweiz und dem Weltpostverein über das rechtliche Statut dieser Organisation in der Schweiz |  | 1948-01-01 | 1948-01-01 ([AS 1956 1061](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.120.281](0.192.120.281%20Abkommen%20mit%20der%20Weltgesundheitsorganisation%20zur%20Festlegung%20des%20rechtlichen%20Statuts%20dieser%E2%80%A6%20%281948%29.md) | Abkommen vom 21. August 1948 zwischen dem Schweizerischen Bundesrat und der Weltgesundheitsorganisation zur Festlegung des rechtlichen Statuts dieser Organisation in der Schweiz |  | 1948-07-17 | 1948-07-17 ([AS 1956 1120](https://fedlex.data.admin.ch/eli/oc/1956/1120_1198_1210)) |
