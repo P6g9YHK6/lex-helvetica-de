@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [182.1](182.1%20Gesetz%20%C3%BCber%20das%20katholische%20Kirchenwesen.md) | Gesetz über das katholische Kirchenwesen |  | 2005-01-01 | 2005-01-01 |
 | [182.11](182.11%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Festlegung%20der%20Grenzen%20der%20r%C3%B6misch-katholischen%E2%80%A6.md) | Beschluss des Regierungsrates über die Festlegung der Grenzen der römisch-katholischen Kirchgemeinden im Gebiete der Stadt Zürich |  | 1984-01-01 | 1984-01-01 |
 | [182.2](182.2%20Gesch%C3%A4ftsordnung%20der%20r%C3%B6misch-katholischen%20Zentralkommission.md) | Geschäftsordnung der römisch-katholischen Zentralkommission |  | 1990-12-10 | 1990-12-10 |
 | [182.21](182.21%20Reglement%C3%BCber%20den%20Finanzausgleich%20der%20r%C3%B6misch-katholischen%20K%C3%B6rperschaft%E2%80%A6%20%28Finanzausgleichsreglement%29.md) | Reglementüber den Finanzausgleich der römisch-katholischen Körperschaft des Kantons Zürich | Finanzausgleichsreglement | 1995-03-09 | 1995-03-09 |
