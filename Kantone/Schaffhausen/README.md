@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet (1)<br>📂 <a href="1%20Staat/13%20Staat%20und%20Kirche/">13</a> Staat und Kirche (5)<br>📂 <a href="1%20Staat/17%20Beh%C3%B6rden%20und%20Verwaltung/">17</a> Behörden und Verwaltung (3)<br>📂 <a href="1%20Staat/18%20Personalrecht/">18</a> Personalrecht (1)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (1)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (3)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilrecht/">21</a> Zivilrecht (2)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (1)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (3)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (3)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafrechtspflege - Strafvollzug - Opferhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/34%20Strafvollzug/">34</a> Strafvollzug (1)<br>📂 <a href="3%20Strafrecht/35%20Rechtshilfe%20und%20Polizei/">35</a> Rechtshilfe und Polizei (1)</details> |
 | [4](4%20Erziehung/) | Erziehung - Kultur - Natur- und Heimatschutz | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Erziehung/41%20Schule%20und%20Ausbildung/">41</a> Schule und Ausbildung (8)<br>📂 <a href="4%20Erziehung/42%20Forschung/">42</a> Forschung (1)<br>📂 <a href="4%20Erziehung/44%20Sprache/">44</a> Sprache - Kunst - Kultur (1)<br>📂 <a href="4%20Erziehung/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (1)</details> |
 | [5](5%20Gesamtverteidigung/) | Gesamtverteidigung - Wehrdienste | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Gesamtverteidigung/51%20Milit%C3%A4rische%20Verteidigung%20und%20Waffen/">51</a> Militärische Verteidigung und Waffen (1)</details> |
