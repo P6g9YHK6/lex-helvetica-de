@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [910.2](910.2%20Verordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20Bewirtschaftungsbeitr%C3%A4ge%20an%20die%20Landwirtschaft.md) | Verordnung zur Bundesgesetzgebung über Bewirtschaftungsbeiträge an die Landwirtschaft |  | 1998-08-01 | 1998-08-01 |
+| [910.5](910.5%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20an%20die%20Umstellung%20von%20Landwirtschaftsbetrieben%20auf%20biologische%E2%80%A6.md) | Verordnung über die Beiträge an die Umstellung von Landwirtschaftsbetrieben auf biologische Bewirtschaftungsweise |  | 2000-06-01 | 2000-06-01 |
