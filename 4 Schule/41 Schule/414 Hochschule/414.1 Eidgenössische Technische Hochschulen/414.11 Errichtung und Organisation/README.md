@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [414.110.11](414.110.11%20Bundesbeschluss%20betreffend%20den%20Aussonderungsvertrag%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%E2%80%A6.md) | Bundesbeschluss vom 9. Juni 1908 betreffend den Aussonderungsvertrag zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Kanton Zürich und der Stadt Zürich anderseits |  | 1908-06-09 | 1908-06-09 ([AS 24 676](https://fedlex.data.admin.ch/eli/oc/24/676_689_673)) |
 | [414.110.12](414.110.12%20%C3%9Cbereinkunft%20mit%20dem%20z%C3%BCrcherischen%20Regierungsrat%20betreffend%20die%20Ausscheidung%20der%20gemeinsamen%E2%80%A6.md) | Übereinkunft vom 1./31. März 1909 zwischen dem Schweizerischen Bundesrat und dem zürcherischen Regierungsrat betreffend die Ausscheidung der gemeinsamen paläontologischen Sammlungsobjekte |  | 1909-03-31 | 1909-03-31 ([AS 25 759](https://fedlex.data.admin.ch/eli/oc/25/759_813_752)) |
 | [414.110.2](414.110.2%20Gesch%C3%A4ftsordnung%20des%20Rates%20der%20eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Gesch%C3%A4ftsordnung%20ETH-Rat%29.md) | Geschäftsordnung des Rates der eidgenössischen Technischen Hochschulen vom 25. Januar 2001 (Geschäftsordnung ETH-Rat) |  | 2001-02-01 | 2003-01-01 ([AS 2002 4000](https://fedlex.data.admin.ch/eli/oc/2002/640)) |
+| [414.110.21](414.110.21%20Gesch%C3%A4ftsordnung%20der%20ETH-Beschwerdekommission.md) | Geschäftsordnung vom 18. September 2003 der ETH-Beschwerdekommission |  | 2004-01-01 | 2004-01-01 ([AS 2003 5079](https://fedlex.data.admin.ch/eli/oc/2003/749)) |
 | [414.110.3](414.110.3%20Verordnung%20%C3%BCber%20den%20Bereich%20der%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20%28Verordnung%20ETH-Bereich%29.md) | Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich) |  | 2004-01-01 | 2004-01-01 ([AS 2004 305](https://fedlex.data.admin.ch/eli/oc/2004/16)) |
 | [414.110.37](414.110.37%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Eidgen%C3%B6ssischen%20Technischen%20Hochschulen%20Z%C3%BCrich%E2%80%A6%20%28ETHZ-ETHL-Verordnung%29.md) | Verordnung des ETH-Rates vom 13. November 2003 über die Eidgenössischen Technischen Hochschulen Zürich und Lausanne (ETHZ-ETHL-Verordnung) |  | 2004-01-01 | 2004-01-01 ([AS 2004 319](https://fedlex.data.admin.ch/eli/oc/2004/17)) |
 | [414.110.371](414.110.371%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Organisation%20der%20Eidgen%C3%B6ssischen%E2%80%A6%20%28Organisationsverordnung%20ETHZ%29.md) | Verordnung des ETH-Rates vom 14. Mai 1998 über die Organisation der Eidgenössischen Technischen Hochschule Zürich (Organisationsverordnung ETHZ) |  | 1998-10-01 | 2003-01-01 ([AS 2002 4001](https://fedlex.data.admin.ch/eli/oc/2002/641)) |
