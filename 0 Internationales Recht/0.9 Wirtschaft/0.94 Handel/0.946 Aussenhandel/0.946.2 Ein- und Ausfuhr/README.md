@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -15,5 +15,6 @@
 | [0.946.293.211](0.946.293.211%20Provisorisches%20Handelsabkommen%20mit%20%C3%84gypten%20%281930%29.md) | Provisorisches Handelsabkommen vom 19. April 1930 zwischen der Schweiz und Ägypten |  | 1930-04-19 | 1930-04-19 ([AS 46 317](https://fedlex.data.admin.ch/eli/oc/46/317_321_327)) |
 | [0.946.294.361](0.946.294.361%20Vorl%C3%A4ufiges%20Abkommen%20mit%20Persien%20betreffend%20Niederlassung%20und%20Handel%20%281928%29.md) | Vorläufiges Abkommen vom 28. August 1928 zwischen der Schweiz und Persien betreffend Niederlassung und Handel |  | 1928-08-28 | 1928-08-28 ([AS 44 704](https://fedlex.data.admin.ch/eli/oc/44/704_755_743)) |
 | [0.946.297.141](0.946.297.141%20Vorl%C3%A4ufige%20Vereinbarung%20%C3%BCber%20die%20Handelsbeziehungen%20mit%20Schweden%20%281924%29.md) | Vorläufige Vereinbarung vom 20. März 1924 über die Handelsbeziehungen zwischen der Schweiz und Schweden |  | 1924-04-25 | 1924-04-25 ([AS 40 249](https://fedlex.data.admin.ch/eli/oc/40/249_239_243)) |
+| [0.946.297.631](0.946.297.631%20Handels%C3%BCbereinkunft%20mit%20der%20T%C3%BCrkei%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsübereinkunft vom 13. Dezember 1930 zwischen der Schweiz und der Türkei (mit Unterzeichnungsprotokoll) |  | 1932-05-12 | 1932-05-12 ([AS 48 202](https://fedlex.data.admin.ch/eli/oc/48/202_202_222)) |
 | [0.946.297.725](0.946.297.725%20Handels%C3%BCbereinkunft%20mit%20Estland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 14. Oktober 1925 zwischen der Schweiz und Estland (mit Schlussprotokoll) |  | 1926-05-31 | 1926-05-31 ([AS 42 256](https://fedlex.data.admin.ch/eli/oc/42/256_276_270)) |
 | [0.946.297.726](0.946.297.726%20Handels%C3%BCbereinkunft%20mit%20Lettland%20%28mit%20Schlussprotokoll%29.md) | Handelsübereinkunft vom 4. Dezember 1924 zwischen der Schweiz und Lettland (mit Schlussprotokoll) |  | 1925-05-02 | 1925-05-02 ([AS 41 311](https://fedlex.data.admin.ch/eli/oc/41/311_315_293)) |
