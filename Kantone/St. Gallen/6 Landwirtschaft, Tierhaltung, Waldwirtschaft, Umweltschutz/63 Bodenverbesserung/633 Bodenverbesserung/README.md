@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [633.33](633.33%20Regierungsratsbeschluss%20betreffend%20die%20Torfausbeutung%20im%20Meliorationsgebiet%20der%20Rheinebene.md) | Regierungsratsbeschluss betreffend die Torfausbeutung im Meliorationsgebiet der Rheinebene |  | 1955-12-24 | 1955-12-24 |
 | [633.920](633.920%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Niederhelfenschwil.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Niederhelfenschwil |  | 1969-01-01 | 1969-01-01 |
 | [633.921](633.921%20Grossratsbeschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20die%20Melioration%20Sennwald.md) | Grossratsbeschluss über einen Staatsbeitrag an die Melioration Sennwald |  | 1972-01-24 | 1972-01-24 |
+| [633.923](633.923%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20die%20Melioration%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an die Melioration Kirchberg |  | 1979-05-21 | 1979-05-21 |
