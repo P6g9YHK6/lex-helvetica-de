@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.311.11](0.311.11%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Bestrafung%20des%20V%C3%B6lkermordes%20%281948%29.md) | Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes |  | 2000-12-06 | 2000-12-06 ([AS 2002 2606](https://fedlex.data.admin.ch/eli/oc/2002/358)) |
 | [0.311.21](0.311.21%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Bestechung%20ausl%C3%A4ndischer%20Amtstr%C3%A4ger%20im%20internationalen%E2%80%A6%20%281997%29.md) | Übereinkommen vom 17. Dezember 1997 über die Bekämpfung der Bestechung ausländischer Amtsträger im internationalen Geschäftsverkehr (mit Anhang) |  | 2000-07-30 | 2000-07-30 ([AS 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
