@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [1](1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/) | Grundlagen und Organisation von Kanton und Gemeinden | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/11%20Verfassung%2C%20Kantonswappen%20und%20-gebiet/">11</a> Verfassung, Kantonswappen und -gebiet (4)<br>📂 <a href="1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/14%20Staatsverwaltung/">14</a> Staatsverwaltung (1)<br>📂 <a href="1%20Grundlagen%20und%20Organisation%20von%20Kanton%20und%20Gemeinden/17%20Staat%20und%20Kirche/">17</a> Staat und Kirche (2)</details> |
 | [2](2%20Erziehung%2C%20Bildung%2C%20Kultur/) | Erziehung, Bildung, Kultur | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Erziehung%2C%20Bildung%2C%20Kultur/27%20Kultur/">27</a> Kultur (1)</details> |
+| [3](3%20Gesundheitspflege%2C%20Sozialversicherung%2C%20F%C3%BCrsorge/) | Gesundheitspflege, Sozialversicherung, Fürsorge | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Gesundheitspflege%2C%20Sozialversicherung%2C%20F%C3%BCrsorge/37%20Familienschutz/">37</a> Familienschutz (1)</details> |
 | [5](5%20Arbeit%20und%20Gewerbe/) | Arbeit und Gewerbe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Arbeit%20und%20Gewerbe/55%20Gewerbepolizei/">55</a> Gewerbepolizei (1)</details> |
 | [6](6%20Landwirtschaft%2C%20Tierhaltung%2C%20Waldwirtschaft%2C%20Umweltschutz/) | Landwirtschaft, Tierhaltung, Waldwirtschaft, Umweltschutz | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="6%20Landwirtschaft%2C%20Tierhaltung%2C%20Waldwirtschaft%2C%20Umweltschutz/61%20Landwirtschaft/">61</a> Landwirtschaft (1)<br>📂 <a href="6%20Landwirtschaft%2C%20Tierhaltung%2C%20Waldwirtschaft%2C%20Umweltschutz/63%20Bodenverbesserung/">63</a> Bodenverbesserung (2)<br>📂 <a href="6%20Landwirtschaft%2C%20Tierhaltung%2C%20Waldwirtschaft%2C%20Umweltschutz/64%20Tierhaltung/">64</a> Tierhaltung (1)<br>📂 <a href="6%20Landwirtschaft%2C%20Tierhaltung%2C%20Waldwirtschaft%2C%20Umweltschutz/65%20Waldwirtschaft/">65</a> Waldwirtschaft (1)</details> |
 | [7](7%20Verkehr%2C%20%C3%B6ffentliches%20Baurecht%2C%20Energie%2C%20Gew%C3%A4ssernutzung%E2%80%A6/) | Verkehr, öffentliches Baurecht, Energie, Gewässernutzung und -schutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="7%20Verkehr%2C%20%C3%B6ffentliches%20Baurecht%2C%20Energie%2C%20Gew%C3%A4ssernutzung%E2%80%A6/71%20Verkehr/">71</a> Verkehr (3)</details> |
