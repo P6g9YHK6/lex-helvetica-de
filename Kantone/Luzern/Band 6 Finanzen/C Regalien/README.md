@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [299](299%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche |  | 1972-07-16 | 1972-07-16 |
 | [676](676%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md) | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz |  | 1975-10-01 | 1975-10-01 |
 | [677](677%20Gesetz%20%C3%BCber%20das%20Salzregal.md) | Gesetz über das Salzregal |  | 1975-12-01 | 1975-12-01 |
+| [296b](296b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Buchrain%20und%20Inwil%20zu%20einem%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Buchrain und Inwil zu einem Betreibungskreis |  | 1999-01-24 | 1999-01-24 |
 | [297a](297a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Hochdorf%2C%20Hohenrain%2C%20Lieli%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, über die Genehmigung der Vereinigung der Betreibungskreise Hochdorf, Hohenrain, Lieli, Retschwil/Herlisberg und Römerswil zu einem Betreibungskreis Retschwil/Herlisberg und Römerswil zu einem Betreibungskre |  | 1998-11-27 | 1998-11-27 |
 | [298a](298a%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Ettiswil%2C%20Alberswil%20und%20Kottwil%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Ettiswil, Alberswil und Kottwil zu einem Betreibungskreis |  | 1998-06-21 | 1998-06-21 |
 | [298b](298b%20Beschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20Betreibungskreise%20Hitzkirch-Sulz%2C%20Gelfingen%E2%80%A6.md) | Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Hitzkirch/Sulz, Gelfingen, Hämikon und Müswangen zu einem Betreibungskreis |  | 1998-09-22 | 1998-09-22 |
