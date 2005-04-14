@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [826.2](826.2%20Gesetz%20%C3%BCber%20die%20Viehversicherung%20%28Viehversicherungsgesetz%2C%20ViehVG%29.md) | Gesetz über die Viehversicherung | Viehversicherungsgesetz, ViehVG | 2002-01-01 | 2002-01-01 |
 | [826.21](826.21%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Viehversicherung%20%28Viehversicherungsverordnung%29.md) | Verordnung zum Gesetz über die Viehversicherung | Viehversicherungsverordnung | 1996-01-01 | 1996-01-01 |
 | [826.3](826.3%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20%28Hundegesetz%29.md) | Gesetz über das Halten von Hunden | Hundegesetz | 2005-01-01 | 2005-01-01 |
+| [826.31](826.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Halten%20von%20Hunden%20%28Hundeverordnung%29.md) | Vollzugsverordnung zum Gesetz über das Halten von Hunden | Hundeverordnung | 2005-04-15 | 2005-04-15 |
 | [826.11_Anhang](826.11_Anhang%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Veterin%C3%A4rwesen%20%28Anhang%20%E2%80%A6%20%28Kantonale%20Tierseuchenverordnung%29.md) | Vollzugsverordnung zum Gesetz über das Veterinärwesen (Anhang: Entschädigungen, Taxen und Gebühren) | Kantonale Tierseuchenverordnung | 2005-01-01 | 2005-01-01 |
