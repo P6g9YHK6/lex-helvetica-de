@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -30,3 +30,4 @@
 | [321.941.1](321.941.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Altst%C3%A4tten.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Altstätten |  | 1991-01-10 | 1991-01-10 |
 | [321.951.1](321.951.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über bauliche Massnahmen im kantonalen Spital Grabs |  | 1991-06-21 | 1991-06-21 |
 | [321.951.2](321.951.2%20Grossratsbeschluss%20%C3%BCber%20den%20Ausbau%20der%20Radiologie%20im%20kantonalen%20Spital%20Grabs.md) | Grossratsbeschluss über den Ausbau der Radiologie im kantonalen Spital Grabs |  | 1993-06-17 | 1993-06-17 |
+| [321.961.1](321.961.1%20Kantonsratsbeschluss%20%C3%BCber%20Erneuerung%20und%20Sanierung%20des%20Spitals%20Linth.md) | Kantonsratsbeschluss über Erneuerung und Sanierung des Spitals Linth |  | 2005-04-19 | 2005-04-19 |
