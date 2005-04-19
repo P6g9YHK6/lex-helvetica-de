@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 78](https://img.shields.io/badge/Erlasse-78-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Erlasse
 
@@ -39,6 +39,7 @@
 | [0.741.531.971.4](0.741.531.971.4%20Briefwechsel%20mit%20Schweden%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Fahrzeug-%20und%20F%C3%BChrerausweise%E2%80%A6%20%281958%29.md) | Briefwechsel vom 30. April 1958 zwischen der Schweiz und Schweden über die gegenseitige Anerkennung der Fahrzeug- und Führerausweise für den Motorfahrzeugverkehr |  | 1958-06-01 | 1958-06-01 ([AS 1972 771](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
 | [0.741.583.913.6](0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.) |  | 1928-07-15 | 1928-07-15 ([AS 13 596](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20%C3%9Cbereinkunft%20zwischen%20der%20schweizerischen%20und%20der%20belgischen%20Regierung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Übereinkunft vom 30. August 1935 zwischen der schweizerischen und der belgischen Regierung über die Besteuerung der Motorfahrzeuge (mit Schlussprotokoll) |  | 1935-10-01 | 1935-10-01 ([AS 13 594](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
+| [0.741.611](0.741.611%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Bef%C3%B6rderungsvertrag%20im%20internationalen%E2%80%A6%20%28mit%20Unterzeichnungsprotokoll%29.md) | Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) (mit Unterzeichnungsprotokoll) | CMR | 1970-05-28 | 2005-04-20 ([AS 2005 2189](https://fedlex.data.admin.ch/eli/oc/2005/360)) |
 | [0.741.612](0.741.612%20Mitteilung%20der%20Bundeskanzlei%20betreffend%20die%20Abkommen%20%C3%BCber%20die%20Aufhebungen%20der%20Einschr%C3%A4nkungen%E2%80%A6%20%281951%29.md) | Mitteilung der Bundeskanzlei vom 6. Juni 1951 betreffend die Abkommen über die Aufhebungen der Einschränkungen in der Freiheit des Strassenverkehrs |  | 1951-06-06 | 1954-09-08 ([AS 1954 1040](https://fedlex.data.admin.ch/eli/oc/1954/1040_1064_960)) |
 | [0.741.618](0.741.618%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Personenbef%C3%B6rderung%20im%20grenz%C3%BCberschreitenden%20Gelegenheitsverkehr%E2%80%A6%20%28ASOR%29.md) | Übereinkommen vom 26. Mai 1982 über die Personenbeförderung im grenzüberschreitenden  Gelegenheitsverkehr mit Kraftomnibussen (ASOR) (mit Anlage und Schlussakte) |  | 1987-01-01 | 1987-01-01 ([AS 1986 2263](https://fedlex.data.admin.ch/eli/oc/1986/2263_2263_2263)) |
 | [0.741.619.136](0.741.619.136%20Vereinbarung%20zwischen%20dem%20Eidgen%C3%B6ssischen%20Post-%20und%20Eisenbahndepartement%20und%20dem%20Bundesminister%E2%80%A6%20%281953%29.md) | Vereinbarung vom 17. Dezember 1953 zwischen dem Eidgenössischen Post- und Eisenbahndepartement und dem Bundesminister für Verkehr der Bundesrepublik Deutschland über den gewerblichen Strassenpersonen- und -güterverkehr (mit Anlagen) |  | 1954-02-01 | 1954-02-01 ([AS 1954 434](https://fedlex.data.admin.ch/eli/oc/1954/434_449_333)) |
