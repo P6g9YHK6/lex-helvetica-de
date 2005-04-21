@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [415.33](415.33%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Konkordat%29.md) | Konkordat über die Pädagogische Hochschule Zentralschweiz | PHZ-Konkordat | 2002-01-01 | 2002-01-01 |
 | [415.331](415.331%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Pädagogische Hochschule Zentralschweiz |  | 2001-06-29 | 2001-06-29 |
 | [415.332](415.332%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
+| [415.333](415.333%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2005-04-22 | 2005-04-22 |
 | [415.334](415.334%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
 | [415.336](415.336%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [415.337](415.337%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
