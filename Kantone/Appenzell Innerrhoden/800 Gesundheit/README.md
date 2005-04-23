@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Bereiche
 
@@ -19,6 +19,7 @@
 | [823](823%20Arbeitsbeschaffung-Einigungsstellen-Schwarzarbeit/) | Arbeitsbeschaffung / Einigungsstellen / Schwarzarbeit | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="823%20Arbeitsbeschaffung-Einigungsstellen-Schwarzarbeit/823.110%20Verordnung%20%C3%BCber%20die%20steuerbeg%C3%BCnstigten%20Arbeitsbeschaffungsreserven.md">823.110</a> Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven<br>📄 <a href="823%20Arbeitsbeschaffung-Einigungsstellen-Schwarzarbeit/823.210%20Verordnung%20%C3%BCber%20die%20Errichtung%20von%20Einigungsstellen.md">823.210</a> Verordnung über die Errichtung von Einigungsstellen<br>📄 <a href="823%20Arbeitsbeschaffung-Einigungsstellen-Schwarzarbeit/823.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Erteilung%20von%20Bewilligungen%20f%C3%BCr%20erwerbst%C3%A4tige%20Ausl%C3%A4nder.md">823.301</a> Standeskommissionsbeschluss über die Erteilung von Bewilligungen für erwerbstätige Ausländer<br>📄 <a href="823%20Arbeitsbeschaffung-Einigungsstellen-Schwarzarbeit/823.302%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Entsendung.md">823.302</a> Standeskommissionsbeschluss über die Entsendung</details> |
 | [832](832%20Kranken-%20und%20Unfallversicherung/) | Kranken- und Unfallversicherung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="832%20Kranken-%20und%20Unfallversicherung/832.500%20Landsgemeindebeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20zur%20Krankenpflegegrundversicherung.md">832.500</a> Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung</details> |
 | [836](836%20Familienzulagen/) | Familienzulagen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="836%20Familienzulagen/836.000%20Gesetz%20%C3%BCber%20die%20Kinderzulagen%20%28KZG%29.md">836.000</a> Gesetz über die Kinderzulagen</details> |
+| [837](837%20Arbeitslosigkeit/) | Arbeitslosigkeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosigkeit/837.000%20Gesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20die%20Arbeitslosenversicherung%20%28AVALG%29.md">837.000</a> Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung</details> |
 | [850](850%20Sozialhilfe/) | Sozialhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="850%20Sozialhilfe/850.000%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20ShiG%29.md">850.000</a> Gesetz über die öffentliche Sozialhilfe<br>📄 <a href="850%20Sozialhilfe/850.350%20Verordnung%20%C3%BCber%20die%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20%28IBV%29.md">850.350</a> Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen</details> |
 
 ## Erlasse
