@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
@@ -10,6 +10,7 @@
 |---|---|---|
 | [910](910%20Landwirtschaft%20allgemein/) | Landwirtschaft allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Landwirtschaft%20allgemein/910.000%20Landwirtschaftsgesetz%20%28LaG%29.md">910.000</a> Landwirtschaftsgesetz</details> |
 | [911](911%20B%C3%A4uerliches%20Bodenrecht/) | Bäuerliches Bodenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="911%20B%C3%A4uerliches%20Bodenrecht/911.000%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md">911.000</a> Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht</details> |
+| [913](913%20Flurgenossenschaften%20und%20Strukturverbesserung/) | Flurgenossenschaften und Strukturverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="913%20Flurgenossenschaften%20und%20Strukturverbesserung/913.000%20Gesetz%20%C3%BCber%20die%20Flurgenossenschaften.md">913.000</a> Gesetz über die Flurgenossenschaften</details> |
 | [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.5%20Alpen/">916.5</a> Alpen (1)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.9%20Viehhandel/">916.9</a> Viehhandel (1)</details> |
 | [921](921%20Forstwirtschaft/) | Forstwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Forstwirtschaft/921.910%20Errichtung%20der%20Stiftung%20%C2%ABInterkantonale%20F%C3%B6rsterschule%20Maienfeld%C2%BB.md">921.910</a> Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»<br>📄 <a href="921%20Forstwirtschaft/921.912%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md">921.912</a> Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld</details> |
 | [922](922%20Jagd/) | Jagd | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📄 <a href="922%20Jagd/922.000%20Jagdgesetz.md">922.000</a> Jagdgesetz<br>📄 <a href="922%20Jagd/922.010%20Verordnung%20zum%20Jagdgesetz%20%28JaV%29.md">922.010</a> Verordnung zum Jagdgesetz<br>📄 <a href="922%20Jagd/922.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Hege%20des%20Wildes%20%28Hegereglement%29.md">922.011</a> Standeskommissionsbeschluss über die Hege des Wildes<br>📄 <a href="922%20Jagd/922.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Jagdpr%C3%BCfung.md">922.101</a> Standeskommissionsbeschluss über die Jagdprüfung<br>📄 <a href="922%20Jagd/922.301%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildschaden%20%28Wildschadenreglement%29.md">922.301</a> Standeskommissionsbeschluss über die Verhütung und Vergütung von Wildschaden<br>📄 <a href="922%20Jagd/922.911%20Vereinbarung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Jagd%20in%20der%20Gemeinde%20Reute%20und%20im%20Bezirk%20Oberegg.md">922.911</a> Vereinbarung über die Ausübung der Jagd in der Gemeinde Reute und im Bezirk Oberegg</details> |
