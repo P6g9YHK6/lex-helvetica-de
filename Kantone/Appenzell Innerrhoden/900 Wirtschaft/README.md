@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -21,3 +21,9 @@
 | [944](944%20Konsumkredit/) | Konsumkredit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="944%20Konsumkredit/944.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Konsumkredit%20%28EV%20KKG%29.md">944.010</a> Verordnung zum Bundesgesetz über den Konsumkredit</details> |
 | [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.000%20Gesetz%20%C3%BCber%20die%20Appenzeller%20Kantonalbank%20%28KBG%29.md">951.000</a> Gesetz über die Appenzeller Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.010%20Verordnung%20%C3%BCber%20die%20Appenzeller%20Kantonalbank.md">951.010</a> Verordnung über die Appenzeller Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.310%20Verordnung%20%C3%BCber%20die%20Schaffung%20eines%20kantonalen%20B%C3%BCrgschaftsfonds.md">951.310</a> Verordnung über die Schaffung eines kantonalen Bürgschaftsfonds</details> |
 | [963](963%20Feuerschutz%20und%20Elementarsch%C3%A4den/) | Feuerschutz und Elementarschäden | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.100%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzgesetz%2C%20FSG%29.md">963.100</a> Gesetz über den Feuerschutz<br>📄 <a href="963%20Feuerschutz%20und%20Elementarsch%C3%A4den/963.110%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Feuerschutz%20%28Feuerschutzverordnung%2C%20FSV%29.md">963.110</a> Verordnung zum Gesetz über den Feuerschutz</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [900.000](900.000%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Wirtschaft%20%28Wirtschaftsf%C3%B6rderungsgesetz%2C%20WFG%29.md) | Gesetz über die Förderung der Wirtschaft | Wirtschaftsförderungsgesetz, WFG | 2005-04-24 | 2005-04-24 |
