@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
+![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [910](910%20Landwirtschaft%20allgemein/) | Landwirtschaft allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Landwirtschaft%20allgemein/910.000%20Landwirtschaftsgesetz%20%28LaG%29.md">910.000</a> Landwirtschaftsgesetz</details> |
 | [911](911%20B%C3%A4uerliches%20Bodenrecht/) | Bäuerliches Bodenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="911%20B%C3%A4uerliches%20Bodenrecht/911.000%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md">911.000</a> Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht</details> |
 | [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.5%20Alpen/">916.5</a> Alpen (1)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.9%20Viehhandel/">916.9</a> Viehhandel (1)</details> |
 | [921](921%20Forstwirtschaft/) | Forstwirtschaft | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="921%20Forstwirtschaft/921.910%20Errichtung%20der%20Stiftung%20%C2%ABInterkantonale%20F%C3%B6rsterschule%20Maienfeld%C2%BB.md">921.910</a> Errichtung der Stiftung «Interkantonale Försterschule Maienfeld»<br>📄 <a href="921%20Forstwirtschaft/921.912%20Vereinbarung%20%C3%BCber%20den%20Ausbau%20und%20Betrieb%20der%20Interkantonalen%20F%C3%B6rsterschule%20Maienfeld%20%28IFM%29.md">921.912</a> Vereinbarung über den Ausbau und Betrieb der Interkantonalen Försterschule Maienfeld</details> |
