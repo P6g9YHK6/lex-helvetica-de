@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -26,4 +26,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [800.000](800.000%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2005-04-25 | 2005-04-25 |
 | [800.010](800.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28V%20GesG%29.md) | Verordnung zum Gesundheitsgesetz | V GesG | 2004-10-25 | 2004-10-25 |
