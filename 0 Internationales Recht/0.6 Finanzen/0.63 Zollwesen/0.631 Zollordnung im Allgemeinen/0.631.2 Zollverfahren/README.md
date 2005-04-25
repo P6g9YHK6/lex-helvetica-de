@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 115](https://img.shields.io/badge/Erlasse-115-A3261F)
+![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.631.20](0.631.20%20Internationales%20%C3%9Cbereinkommen%20zur%20Vereinfachung%20und%20Harmonisierung%20der%20Zollverfahren%20%281973%29.md) | Internationales Übereinkommen vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anlagen) |  | 1977-07-13 | 2005-04-26 ([AS 2005 2229](https://fedlex.data.admin.ch/eli/oc/2005/372)) |
 | [0.631.24](0.631.24%20%C3%9Cbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Verwendung%20%281990%29.md) | Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen) |  | 1995-08-11 | 2003-06-18 ([AS 2003 3987](https://fedlex.data.admin.ch/eli/oc/2003/575)) |
 | [0.631.242.012](0.631.242.012%20Zoll%C3%BCbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20p%C3%A4dagogischem%20Material%20%281970%29.md) | Zollübereinkommen vom 8. Juni 1970 über die vorübergehende Einfuhr von pädagogischem Material (mit Anlage) |  | 1974-02-14 | 1991-10-01 ([AS 1991 2214](https://fedlex.data.admin.ch/eli/oc/1991/2214_2214_2214)) |
 | [0.631.242.03](0.631.242.03%20%C3%9Cbereinkommen%20zur%20Vereinfachung%20der%20F%C3%B6rmlichkeiten%20im%20Warenverkehr%20%281987%29.md) | Übereinkommen vom 20. Mai 1987 zur Vereinfachung der Förmlichkeiten im Warenverkehr (mit Anhängen) |  | 1988-01-01 | 2000-12-20 ([AS 2018 1193](https://fedlex.data.admin.ch/eli/oc/2018/183)) |
