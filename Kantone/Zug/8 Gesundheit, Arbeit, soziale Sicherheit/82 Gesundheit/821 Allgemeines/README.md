@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [821.12](821.12%20Verordnung%20II%20zum%20Gesundheitsgesetz%20%28Anforderungen%20an%20die%20Qualit%C3%A4t%20des%20Badewassers%20und%20an%20die%20B%C3%A4der%29.md) | Verordnung II zum Gesundheitsgesetz (Anforderungen an die Qualität des Badewassers und an die Bäder) |  | 1999-01-01 | 1999-01-01 |
 | [821.13](821.13%20Verordnung%20III%20zum%20Gesundheitsgesetz%20%28Sozialmedizinischer%20Dienst%29.md) | Verordnung III zum Gesundheitsgesetz (Sozialmedizinischer Dienst) |  | 1999-01-01 | 1999-01-01 |
 | [821.14](821.14%20Verordnung%20IV%20zum%20Gesundheitsgesetz.md) | Verordnung IV zum Gesundheitsgesetz |  | 2004-06-19 | 2004-06-19 |
+| [821.17](821.17%20Meldestelle%20gem%C3%A4ss%20Art.%2010%20Abs.%202%20des%20Sterilisationsgesetzes%20Verf%C3%BCgung%20der%20Gesundheitsdirektion.md) | Meldestelle gemäss Art. 10 Abs. 2 des Sterilisationsgesetzes Verfügung der Gesundheitsdirektion |  | 2005-04-27 | 2005-04-27 ([ZG 28/98](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/103/pdf_file)) |
 | [821.31](821.31%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 1999-01-01 | 1999-01-01 |
