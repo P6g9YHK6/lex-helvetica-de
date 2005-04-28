@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.822.711.6](0.822.711.6%20%C3%9Cbereinkommen%20Nr.%206%20betreffend%20die%20gewerbliche%20Nachtarbeit%20der%20Jugendlichen%20%281919%29.md) | Übereinkommen Nr. 6 vom 28. November 1919 betreffend die gewerbliche Nachtarbeit der Jugendlichen |  | 1923-10-01 | 2005-04-29 ([AS 2005 2241](https://fedlex.data.admin.ch/eli/oc/2005/377)) |
 | [0.822.712.1](0.822.712.1%20%C3%9Cbereinkommen%20Nr.%2011%20%C3%BCber%20das%20Vereinigungs-%20und%20Koalitionsrecht%20der%20landwirtschaftlichen%E2%80%A6%20%281921%29.md) | Übereinkommen Nr. 11 vom 12. November 1921 über das Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer |  | 1940-05-23 | 2004-08-27 ([AS 2005 1765](https://fedlex.data.admin.ch/eli/oc/2005/286)) |
 | [0.822.712.4](0.822.712.4%20%C3%9Cbereinkommen%20Nr.%2014%20%C3%BCber%20den%20w%C3%B6chentlichen%20Ruhetag%20in%20gewerblichen%20Betrieben%20%281921%29.md) | Übereinkommen Nr. 14 vom 17. November 1921 über den wöchentlichen Ruhetag in gewerblichen Betrieben |  | 1935-01-16 | 2005-01-28 ([AS 2005 1739](https://fedlex.data.admin.ch/eli/oc/2005/275)) |
 | [0.822.712.6](0.822.712.6%20%C3%9Cbereinkommen%20Nr.%2016%20%C3%BCber%20die%20pflichtm%C3%A4ssige%20%C3%A4rztliche%20Untersuchung%20der%20in%20der%20Seeschifffahrt%E2%80%A6%20%281921%29.md) | Übereinkommen Nr. 16 vom 11. November 1921 über die pflichtmässige ärztliche Untersuchung der in der Seeschifffahrt beschäftigten Kinder und Jugendlichen |  | 1960-04-21 | 2004-11-03 ([AS 2005 1741](https://fedlex.data.admin.ch/eli/oc/2005/276)) |
