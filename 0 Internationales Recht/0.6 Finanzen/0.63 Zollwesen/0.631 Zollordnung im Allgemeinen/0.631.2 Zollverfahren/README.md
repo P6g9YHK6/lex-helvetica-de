@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 116](https://img.shields.io/badge/Erlasse-116-A3261F)
+![Erlasse: 117](https://img.shields.io/badge/Erlasse-117-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [0.631.242.349](0.631.242.349%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrollierung%20des%20Verkehrs%20mit%20Getr%C3%A4nken%20mit%20Frankreich%20%281877%29.md) | Übereinkunft vom 10. August 1877 betreffend die Kontrollierung des Verkehrs  mit Getränken zwischen der Schweiz und Frankreich |  | 1878-04-10 | 1878-04-10 ([AS 3 395](https://fedlex.data.admin.ch/eli/oc/3/395_377_395)) |
 | [0.631.242.349.1](0.631.242.349.1%20Zusatzerkl%C3%A4rung%20zur%20%C3%9Cbereinkunft%20betreffend%20die%20Kontrolle%20des%20Getr%C3%A4nkeverkehrs%20mit%20Frankreich%20%281897%29.md) | Zusatzerklärung vom 30. Juli/18. August 1897 zur Übereinkunft  vom 10. August 1877 betreffend die Kontrolle des  Getränkeverkehrs zwischen der Schweiz und Frankreich |  | 1897-08-18 | 1897-08-18 ([AS 16 219](https://fedlex.data.admin.ch/eli/oc/16/219_211_219)) |
 | [0.631.244.52](0.631.244.52%20Internationales%20Abkommen%20zur%20Erleichterung%20der%20Einfuhr%20von%20Handelsmustern%20und%20Werbematerial%20%281952%29.md) | Internationales Abkommen vom 7. November 1952 zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial |  | 1955-11-20 | 2004-06-07 ([AS 2004 3905](https://fedlex.data.admin.ch/eli/oc/2004/547)) |
+| [0.631.244.54](0.631.244.54%20Zollabkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20Einfuhr%20von%20Berufsausr%C3%BCstung%20%281961%29.md) | Zollabkommen vom 8. Juni 1961 über die vorübergehende Einfuhr von Berufsausrüstung (mit Anlagen) |  | 1963-07-31 | 2005-04-29 ([AS 2005 2181](https://fedlex.data.admin.ch/eli/oc/2005/356)) |
 | [0.631.244.55](0.631.244.55%20%C3%9Cbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20zollfreie%20Einfuhr%20von%20medizinischem%2C%20chirurgischem%E2%80%A6%20%281960%29.md) | Übereinkommen vom 28. April 1960 über die vorübergehende zollfreie Einfuhr von medizinischem, chirurgischem und Laboratoriumsmaterial zur leihweisen Verwendung in Krankenanstalten und anderen medizinischen Instituten für Zwecke der Diagnose oder Behandlung |  | 1966-02-28 | 2004-08-06 ([AS 1966 777](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.631.244.551](0.631.244.551%20Zusatzprotokoll%20zu%20dem%20%C3%9Cbereinkommen%20%C3%BCber%20die%20vor%C3%BCbergehende%20zollfreie%20Einfuhr%E2%80%A6%20%281982%29.md) | Zusatzprotokoll vom 29. September 1982 zu dem Übereinkommen  über die vorübergehende zollfreie Einfuhr von medizinischem, chirurgischem und Laboratoriumsmaterial zur leihweisen  Verwendung in Krankenanstalten und anderen medizinischen Instituten für Zwecke der Diagnose oder Behandlung |  | 1985-01-01 | 1985-01-01 ([AS 1985 1038](https://fedlex.data.admin.ch/eli/oc/1985/1038_1038_1038)) |
 | [0.631.244.56](0.631.244.56%20Zollabkommen%20%C3%BCber%20Erleichterungen%20f%C3%BCr%20die%20Einfuhr%20von%20Waren%2C%20die%20auf%20Ausstellungen%2C%20Messen%E2%80%A6%20%281961%29.md) | Zollabkommen vom 8. Juni 1961 über Erleichterungen für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen |  | 1963-07-31 | 2004-11-01 ([AS 2005 1219](https://fedlex.data.admin.ch/eli/oc/2005/173)) |
