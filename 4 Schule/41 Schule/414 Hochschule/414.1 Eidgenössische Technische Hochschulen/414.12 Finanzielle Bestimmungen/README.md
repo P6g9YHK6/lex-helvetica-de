@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.121](414.121%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Finanzinspektorat%20des%20ETH-Bereichs.md) | Verordnung des ETH-Rates über das Finanzinspektorat des ETH-Bereichs |  | 2004-04-01 | 2004-04-01 ([AS 2004 1421](https://fedlex.data.admin.ch/eli/oc/2004/179)) |
+| [414.121](414.121%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Finanzinspektorat%20des%20ETH-Bereichs.md) | Verordnung des ETH-Rates über das Finanzinspektorat des ETH-Bereichs |  | 2004-04-01 | 2005-05-01 ([AS 2005 1825](https://fedlex.data.admin.ch/eli/oc/2005/301)) |
 | [414.123](414.123%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20das%20Rechnungswesen%20des%20ETH-Bereichs.md) | Verordnung des ETH-Rates vom 5. Februar 2004 über das Rechnungswesen des ETH-Bereichs |  | 2004-07-01 | 2004-07-01 ([AS 2004 3309](https://fedlex.data.admin.ch/eli/oc/2004/429)) |
