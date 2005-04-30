@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [172.132](172.132%20Reglement%20%C3%BCber%20die%20Ruhegehaltsordnung%20der%20Magistraten.md) | Reglement über die Ruhegehaltsordnung der Magistraten |  | 2000-01-01 | 2000-01-01 |
 | [172.15](172.15%20Gesetz%20betreffend%20die%20Organisation%20und%20die%20Befugnisse%20der%20Bezirksr%C3%A4te.md) | Gesetz betreffend die Organisation und die Befugnisse der Bezirksräte |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Gesetz%20%C3%BCber%20die%20Amtsbefugnisse%20der%20Regierungsstatthalter.md) | Gesetz über die Amtsbefugnisse der Regierungsstatthalter |  | 1850-05-24 | 1850-05-24 |
+| [172.2](172.2%20Gesetz%20%C3%BCber%20das%20Personal%20des%20Staates%20Wallis%20%28kGPers%29.md) | Gesetz über das Personal des Staates Wallis | kGPers | 2005-05-01 | 2005-05-01 |
 | [172.211](172.211%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20in%20der%20kantonalen%20Verwaltung%20%28RAZ%29.md) | Reglement über die Arbeitszeit in der kantonalen Verwaltung | RAZ | 2002-01-01 | 2002-01-01 |
 | [172.216](172.216%20Reglement%20betreffend%20die%20Personen%20in%20der%20beruflichen%20Grundbildung%20der%20Kantonsverwaltung.md) | Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung |  | 1982-05-19 | 1982-05-19 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 1999-01-01 |
