@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2005-05-01 |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20die%20elektronische%20Datenverarbeitung%20f%C3%BCr%20kriminalpolizeiliche%20Register.md) | Verordnung über die elektronische Datenverarbeitung für kriminalpolizeiliche Register |  | 1996-03-01 | 1996-03-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 1981-01-01 |
 | [451.14](451.14%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Bewachungs-%2C%20Ordnungs-%20und%20Sicherheitsaufgaben.md) | Verordnung über die Ausübung von Bewachungs-, Ordnungs- und Sicherheitsaufgaben |  | 2005-01-01 | 2005-01-01 |
