@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [170.010](170.010%20Gesetz%20%C3%BCber%20die%20Unvereinbarkeit%20von%20%C3%84mtern%20im%20Kanton%20Graub%C3%BCnden%20%28Unvereinbarkeitsgesetz%29.md) | Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden | Unvereinbarkeitsgesetz | 2000-03-12 | 2000-03-12 |
+| [170.050](170.050%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Beh%C3%B6rden%20und%20Beamten%20und%20die%20Haftung%20der%20%C3%B6ffentlich%E2%80%A6%20%28SHG%29.md) | Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich- rechtlichen Körperschaften | SHG | 2005-05-01 | 2005-05-01 |
 | [170.325](170.325%20Beschluss%20betreffend%20Zuweisung%20von%20Sachgebieten%20an%20die%20Departemente.md) | Beschluss betreffend Zuweisung von Sachgebieten an die Departemente |  | 2005-01-01 | 2005-01-01 |
 | [170.340](170.340%20Verordnung%20betreffend%20die%20%C3%9Cbertragung%20von%20Befugnissen%20der%20Regierung%20auf%20die%20Departemente.md) | Verordnung betreffend die Übertragung von Befugnissen der Regierung auf die Departemente |  | 1998-10-27 | 1998-10-27 |
 | [170.360](170.360%20Geb%C3%BChrenverordnung%20f%C3%BCr%20die%20Standeskanzlei.md) | Gebührenverordnung für die Standeskanzlei |  | 1998-07-01 | 1998-07-01 |
