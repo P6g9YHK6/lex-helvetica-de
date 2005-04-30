@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [790.461](790.461%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABGeissrain%C2%BB%2C%20Gemeinde%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Geissrain», Gemeinde Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.462](790.462%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenflue-%C3%84ngiberg%C2%BB%2C%20Lauwil%20und%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Bürtenflue-Ängiberg», Lauwil und Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.463](790.463%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSonnenberg%C2%BB%2C%20Maisprach.md) | Verordnung über das Naturschutzgebiet «Sonnenberg», Maisprach |  | 2003-04-14 | 2003-04-14 |
+| [790.464](790.464%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchleipfet%C2%BB%2C%20Gemeinde%20Oltingen.md) | Verordnung über das Naturschutzgebiet «Schleipfet», Gemeinde Oltingen |  | 2005-05-01 | 2005-05-01 |
 | [790.481](790.481%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSommerhalde%C2%BB%2C%20Tecknau.md) | Verordnung über das Naturschutzgebiet «Sommerhalde», Tecknau |  | 1997-03-01 | 1997-03-01 |
 | [790.521](790.521%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAllschwiler%20Wald%C2%BB%2C%20Allschwil.md) | Verordnung über das Naturschutzgebiet «Allschwiler Wald», Allschwil |  | 2003-04-14 | 2003-04-14 ([BL 2014.009](https://bl.clex.ch/api/de/change_documents/file_dictionaries/15/pdf_file)) |
 | [790.550](790.550%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBodenmatt%C2%BB%2C%20Ormalingen.md) | Verordnung über das Naturschutzgebiet «Bodenmatt», Ormalingen |  | 1995-11-01 | 1995-11-01 ([BL 2025.044](https://bl.clex.ch/api/de/change_documents/file_dictionaries/1221/pdf_file)) |
