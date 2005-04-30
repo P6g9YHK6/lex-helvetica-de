@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [914.10.511](914.10.511%20Verordnung%20%C3%BCber%20das%20Sammeln%20und%20Verwerten%20von%20Abf%C3%A4llen%20als%20Tierfutter.md) | Verordnung über das Sammeln und Verwerten von Abfällen als Tierfutter |  | 2003-01-01 | 2003-01-01 |
 | [914.10.6](914.10.6%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle.md) | Ausführungsgesetz zur Bundesgesetzgebung über die Entsorgung tierischer Abfälle |  | 1998-01-01 | 2004-01-01 ([FR 2003_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2761/pdf_file)) |
 | [914.10.65](914.10.65%20Beschluss%20%C3%BCber%20den%20Bedarfsdeckungsplan%20f%C3%BCr%20Sammelstellen%20tierischer%20Abf%C3%A4lle.md) | Beschluss über den Bedarfsdeckungsplan für Sammelstellen tierischer Abfälle |  | 1999-01-01 | 1999-01-01 ([FR BL/AGS 1999 f 50 / d 51](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9933/pdf_file)) |
+| [914.10.66](914.10.66%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mien%20und%20Geb%C3%BChren%20f%C3%BCr%20die%20Entsorgung%20tierischer%20Abf%C3%A4lle.md) | Verordnung über die Prämien und Gebühren für die Entsorgung tierischer Abfälle |  | 2005-05-01 | 2005-05-01 |
