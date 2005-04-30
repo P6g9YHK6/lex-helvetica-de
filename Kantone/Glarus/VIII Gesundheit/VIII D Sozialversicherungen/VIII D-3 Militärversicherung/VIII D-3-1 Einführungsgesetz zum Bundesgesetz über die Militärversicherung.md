@@ -1,87 +1,49 @@
 ---
 canton: "GL"
 nr: "VIII D/3/1"
-title: "Einführungsgesetz zum Bundesgesetz vom 20. September 1949 über die Militärversicherung"
+title: "Einführungsgesetz zum Bundesgesetz über die Militärversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.3.1"
-version_date: "1987-01-01"
+version_date: "2005-05-01"
 type: "Gesetz"
 adopted: "2005-05-01"
 in_force_since: "1987-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Einführungsgesetz zum Bundesgesetz über die Militärversicherung
 
-# VIII D/3/1
+Vom 01.05.2005 (Stand 01.05.2005)
 
-1995
+(Erlassen von der Landsgemeinde am 1. Mai 2005)
 
-## Einführungsgesetz zum Bundesgesetz vom
+## Art. 1 Kantonales Versicherungsgericht <a id="art-1"></a>
 
-### 20. September 1949 über die Militärversicherung
+<sup>1</sup> Kantonales Versicherungsgericht im Sinne von Artikel 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts ist das Verwaltungsgericht.
 
-(Erlassen von der Landsgemeinde am 7. Mai 1950)
+## Art. 2 Kantonales Schiedsgericht <a id="art-2"></a>
 
-(Genehmigt vom Bundesrat am 14. Juni 1950)
+<sup>1</sup> Das Schiedsgericht gemäss Artikel 27 des Bundesgesetzes über die Militärversicherung (MVG) besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der Parteien als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen. Es führt vorgängig auch das Vermittlungsverfahren gemäss Artikel 27 Absatz 3 MVG durch.
 
-## I. Organisation
+<sup>2</sup> Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^art_2-1].
 
-### Kantonales Versicherungsgericht; Zuständigkeit
+[^art_2-1]: GS [II C/1/2](https://gesetze.gl.ch/data/II-C.1.2/de), per 1. Januar 2008 aufgehoben; nun GS II C/1/1
 
-#### Art. 1* <a id="art-1"></a>
+## Art. 3 Verfahren <a id="art-3"></a>
 
-Zuständige kantonale Instanz für die Beurteilung von Klagen im Sinne von Artikel 55 des Bundesgesetzes ist das Verwaltungsgericht.
+<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt des Bundesrechts nach dem Verwaltungsrechtspflegegesetz[^art_3-1].
 
-#### Art. 2** <a id="art-2"></a>
+[^art_3-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
-. . . . . .
+## Art. 4 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-4"></a>
 
-## II. Verfahren
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
 
-### Verfahren
+<sup>2</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Einführungsgesetz vom 7. Mai 1950 zum Bundesgesetz vom 20. September 1949 über die Militärversicherung aufgehoben.
 
-#### Art. 3* <a id="art-3"></a>
+SBE IX/4 221
 
-<sup>1</sup> Das Verfahren richtet sich unter Vorbehalt der Bestimmungen des Bundesgesetzes nach dem Gesetz über die Verwaltungsrechtspflege[^art_3-1].
+## Änderungstabelle - Nach Beschluss
 
-<sup>2</sup> Die Klage ist binnen sechs Monaten seit der Zustellung der Verfügung der Militärversicherung zu erheben.
-
-[^art_3-1]: GS III G/1 1.7.1987–12
-
-#### Art. 4 ** <a id="art-4"></a>
-
-. . . . . .
-
-#### Art. 5** <a id="art-5"></a>
-
-. . . . . .
-
-#### Art. 6** <a id="art-6"></a>
-
-. . . . . .
-
-#### Art. 7** <a id="art-7"></a>
-
-. . . . . .
-
-#### Art. 8** <a id="art-8"></a>
-
-. . . . . .
-
-## VIII D/3/1
-
-Militärversicherung – EG zum BG
-
-### Art. 9** <a id="art-9"></a>
-
-. . . . . .
-
-## III. Schlussbestimmungen
-
-<sup>1</sup> Dieser Beschluss tritt am 7. Mai 1950 in Kraft.
-
-<sup>2</sup> Er ist vom Bundesrat am 14. Juni 1950 genehmigt worden.
-
-Aenderung des Gesetzes:
-
-Neuer Titel, Art. 1, 2 (+), 3, 4 (+), 5 (+), 6 (+), 7 (+), 8 (+),
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 01.05.2005 | 01.05.2005 | Erlass | Erstfassung | SBE IX/4 221 |
