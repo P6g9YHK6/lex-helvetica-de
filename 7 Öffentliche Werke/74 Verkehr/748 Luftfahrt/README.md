@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -10,8 +10,7 @@
 |---|---|---|---|---|
 | [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2004-09-01 ([AS 2004 3867](https://fedlex.data.admin.ch/eli/oc/2004/534)) |
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2003-09-15 ([AS 2003 3384](https://fedlex.data.admin.ch/eli/oc/2003/473)) |
-| [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 17. Oktober 1984 über die Wahrung der Lufthoheit (VWL) | VWL | 1984-11-01 | 2003-01-20 ([AS 2003 253](https://fedlex.data.admin.ch/eli/oc/2003/42)) |
-| [748.111.11](748.111.11%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20bei%20nicht%20eingeschr%C3%A4nktem%20Luftverkehr.md) | Verordnung vom 8. November 1989 über die Wahrung der Lufthoheit bei nicht eingeschränktem Luftverkehr |  | 1989-12-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
+| [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL) | VWL | 2005-05-01 | 2005-05-01 ([AS 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Zivilluftfahrt%20%28VGZ%29.md) | Verordnung vom 25. September 1989 über die Gebühren des Bundesamtes für Zivilluftfahrt (VGZ) | VGZ | 1990-01-01 | 2003-06-01 ([AS 2003 1195](https://fedlex.data.admin.ch/eli/oc/2003/206)) |
 | [748.121.11](748.121.11%20Verordnung%20%C3%BCber%20die%20Verkehrsregeln%20f%C3%BCr%20Luftfahrzeuge%20%28VVR%29.md) | Verordnung über die Verkehrsregeln für Luftfahrzeuge (VVR) | VVR | 1981-09-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
 | [748.122](748.122%20Verordnung%20des%20UVEK%20%C3%BCber%20Sicherheitsmassnahmen%20im%20Luftverkehr%20%28VSL%29.md) | Verordnung des UVEK vom 31. März 1993 über Sicherheitsmassnahmen im Luftverkehr (VSL) | VSL | 1993-05-01 | 2005-02-01 ([AS 2005 1021](https://fedlex.data.admin.ch/eli/oc/2005/122)) |
