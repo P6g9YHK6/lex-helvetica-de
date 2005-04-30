@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
+![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
 
 ## Bereiche
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | [430](430%20Allgemeines/) | Allgemeines | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (5)<br>📂 <a href="430%20Allgemeines/430.2%20Lehrer--innen/">430.2</a> Lehrer/-innen (1)</details> |
 | [431](431%20Erziehungsberatung/) | Erziehungsberatung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="431%20Erziehungsberatung/431.51%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Diplomierung%20in%20Erziehungsberatung-Schulpsychologie%20%28EBAV%29.md">431.51</a> Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie</details> |
-| [432](432%20Volksschule/) | Volksschule | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="432%20Volksschule/432.1%20Kindergarten/">432.1</a> Kindergarten (1)<br>📂 <a href="432%20Volksschule/432.2%20Volksschule/">432.2</a> Volksschule (3)</details> |
+| [432](432%20Volksschule/) | Volksschule | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="432%20Volksschule/432.1%20Kindergarten/">432.1</a> Kindergarten (2)<br>📂 <a href="432%20Volksschule/432.2%20Volksschule/">432.2</a> Volksschule (3)</details> |
 | [433](433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/) | Mittelschulen, Fachmittelschulen, Diplommittelschulen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.1%20Mittelschulen/">433.1</a> Mittelschulen (2)<br>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.5%20Diplommittelschulen/">433.5</a> Diplommittelschulen (2)</details> |
 | [436](436%20Universit%C3%A4t/) | Universität | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="436%20Universit%C3%A4t/436.1%20Allgemeines/">436.1</a> Allgemeines (1)<br>📂 <a href="436%20Universit%C3%A4t/436.2%20Einzelne%20Fakult%C3%A4ten/">436.2</a> Einzelne Fakultäten (6)<br>📂 <a href="436%20Universit%C3%A4t/436.31%20Christkatholische%20und%20Evangelische%20Theologische%20Fakult%C3%A4t/">436.31</a> Christkatholische und Evangelische Theologische Fakultät (1)<br>📂 <a href="436%20Universit%C3%A4t/436.4%20Kollegiengelder%20und%20Geb%C3%BChren/">436.4</a> Kollegiengelder und Gebühren (2)<br>📂 <a href="436%20Universit%C3%A4t/436.5%20Keine%20Bezeichnung/">436.5</a> Keine Bezeichnung (4)<br>📂 <a href="436%20Universit%C3%A4t/436.7%20Eintritt/">436.7</a> Eintritt (3)<br>📂 <a href="436%20Universit%C3%A4t/436.8%20Fachhochschulen/">436.8</a> Fachhochschulen (1)</details> |
 | [437](437%20Turnen%20und%20Sport/) | Turnen und Sport | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="437%20Turnen%20und%20Sport/437.1%20Allgemeines/">437.1</a> Allgemeines (2)<br>📂 <a href="437%20Turnen%20und%20Sport/437.4%20Freiwilliger%20Schulsport/">437.4</a> Freiwilliger Schulsport (1)<br>📂 <a href="437%20Turnen%20und%20Sport/437.5%20Jugend%20und%20Sport/">437.5</a> Jugend und Sport (1)<br>📂 <a href="437%20Turnen%20und%20Sport/437.7%20Freizeitsport/">437.7</a> Freizeitsport (1)</details> |
