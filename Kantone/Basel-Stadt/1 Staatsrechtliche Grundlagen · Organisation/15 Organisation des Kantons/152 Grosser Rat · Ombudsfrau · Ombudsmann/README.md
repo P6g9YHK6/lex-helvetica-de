@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [152.110](152.110%20Ausf%C3%BChrungsbestimmungen%20zum%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28AB%29.md) | Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates | AB | 2005-05-01 | 2005-05-01 |
 | [152.150](152.150%20Reglement%20zu%20den%20%C2%A7%C2%A7%2040%20und%2043%20des%20Gesetzes%20%C3%BCber%20die%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates.md) | Reglement zu den §§ 40 und 43 des Gesetzes über die Geschäftsordnung des Grossen Rates |  | 2003-05-04 | 2003-05-04 |
 | [152.300](152.300%20Grossratsbeschluss%20betreffend%20Ausrichtung%20von%20Reiseentsch%C3%A4digungen%20an%20im%20Milit%C3%A4rdienst%20befindliche%E2%80%A6.md) | Grossratsbeschluss betreffend Ausrichtung von Reiseentschädigungen an im Militärdienst befindliche Mitglieder des Grossen Rates |  | 1941-06-19 | 1941-06-19 |
 | [152.400](152.400%20Reglement%20%C3%BCber%20Organisation%20und%20Aufgaben%20des%20Parlamentsdienstes.md) | Reglement über Organisation und Aufgaben des Parlamentsdienstes |  | 2004-07-01 | 2004-07-01 |
