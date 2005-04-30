@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [428.310](428.310%20Dekret%20%C3%BCber%20die%20Leistungen%20des%20Staates%20f%C3%BCr%20den%20Volksschulunterricht%2C%20die%20Erziehung%E2%80%A6.md) | Dekret über die Leistungen des Staates für den Volksschulunterricht, die Erziehung und die berufliche Ausbildung in den anerkannten Erziehungsheimen |  | 1965-01-01 | 1965-01-01 |
 | [428.510](428.510%20Dekret%20%C3%BCber%20die%20Sonderschulung.md) | Dekret über die Sonderschulung |  | 1987-08-16 | 1987-08-16 |
 | [428.550](428.550%20Dekret%20%C3%BCber%20die%20Verteilung%20der%20Kosten%20von%20Sonderschulung%20und%20Heimaufenthalt.md) | Dekret über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt |  | 2005-01-01 | 2005-01-01 |
+| [428.551](428.551%20Verordnung%20%C3%BCber%20die%20Verteilung%20der%20Kosten%20von%20Sonderschulung%20und%20Heimaufenthalt.md) | Verordnung über die Verteilung der Kosten von Sonderschulung und Heimaufenthalt |  | 2005-05-01 | 2005-05-01 |
 | [428.910](428.910%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Staatlichen%20Pestalozzistiftung%20Olsberg.md) | Dekret über die Organisation der Staatlichen Pestalozzistiftung Olsberg |  | 1956-01-01 | 1956-01-01 |
