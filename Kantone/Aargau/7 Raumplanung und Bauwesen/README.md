@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
+![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
 
 ## Bereiche
 
@@ -13,4 +13,4 @@
 | [75](75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/) | Strassen: Bau, Benützung, Unterhalt | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/750%20Internationale%20und%20interkantonale%20Vereinbarungen/">750</a> Internationale und interkantonale Vereinbarungen (1)<br>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/751%20National-%20und%20Kantonsstrassen/">751</a> National- und Kantonsstrassen (3)<br>📂 <a href="75%20Strassen%20-%20Bau%2C%20Ben%C3%BCtzung%2C%20Unterhalt/755%20Steuern/">755</a> Steuern – Abgaben – Gebühren (2)</details> |
 | [76](76%20Gew%C3%A4sser/) | Gewässer | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="76%20Gew%C3%A4sser/760%20Interkantonale%20Vereinbarungen/">760</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="76%20Gew%C3%A4sser/761%20Schutzpl%C3%A4ne/">761</a> Schutzpläne – Hochwasserschutz (6)<br>📂 <a href="76%20Gew%C3%A4sser/763%20Wasserkraft/">763</a> Wasserkraft (5)<br>📂 <a href="76%20Gew%C3%A4sser/767%20B%C3%A4che/">767</a> Bäche (1)</details> |
 | [77](77%20Energie/) | Energie | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="77%20Energie/773%20Allgemeines/">773</a> Allgemeines (9)</details> |
-| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/781%20Umweltschutz/">781</a> Umweltschutz – Gewässerschutz (2)<br>📂 <a href="78%20Umweltschutz/785%20Naturschutz/">785</a> Naturschutz – Landschaftsschutz (1)<br>📂 <a href="78%20Umweltschutz/787%20Naturschutzgebiete/">787</a> Naturschutzgebiete (3)</details> |
+| [78](78%20Umweltschutz/) | Umweltschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="78%20Umweltschutz/781%20Umweltschutz/">781</a> Umweltschutz – Gewässerschutz (2)<br>📂 <a href="78%20Umweltschutz/785%20Naturschutz/">785</a> Naturschutz – Landschaftsschutz (1)<br>📂 <a href="78%20Umweltschutz/787%20Naturschutzgebiete/">787</a> Naturschutzgebiete (4)</details> |
