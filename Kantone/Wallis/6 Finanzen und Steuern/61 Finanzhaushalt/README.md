@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20den%20Finanzhaushalt%20des%20Kantons%20und%20deren%20Kontrolle%20%28FHG%29.md) | Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle | FHG | 2005-05-01 | 2005-05-01 |
 | [611.102](611.102%20Verordnung%20betreffend%20die%20F%C3%BChrung%20des%20Finanzhaushaltes%20der%20Gemeinden%20%28VFFHGem%29.md) | Verordnung betreffend die Führung des Finanzhaushaltes der Gemeinden | VFFHGem | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20Reglement%20betreffend%20die%20Vertretung%20des%20Staates%20vor%20den%20Gerichten.md) | Reglement betreffend die Vertretung des Staates vor den Gerichten |  | 1989-06-09 | 1989-06-09 |
 | [612.1](612.1%20Gesetz%20%C3%BCber%20die%20Ausgaben-%20und%20Schuldenbremse.md) | Gesetz über die Ausgaben- und Schuldenbremse |  | 2005-01-01 | 2005-01-01 |
