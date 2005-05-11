@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [234.03](234.03%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Fachhochschulvereinbarung (FHV) ab 2005 |  | 2005-04-19 | 2005-04-19 |
+| [234.031](234.031%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-05-12 | 2005-05-12 |
 | [234.11](234.11%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md) | Grossratsbeschluss über den Beitritt zur Vereinbarung über das Neu-Technikum Buchs |  | 1968-02-19 | 1968-02-19 |
 | [234.110](234.110%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Nachtrag%20zur%20Vereinbarung%20%C3%BCber%20das%20Neu-Technikum%20Buchs.md) | Grossratsbeschluss über den Beitritt zum Nachtrag zur Vereinbarung über das Neu-Technikum Buchs |  | 2002-01-01 | 2002-01-01 |
 | [234.111](234.111%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2002-07-01 | 2002-07-01 |
