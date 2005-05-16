@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [0.916.051.41](0.916.051.41%20Vereinbarung%20in%20Form%20eines%20Notenaustauschs%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20zur%20Regelung%E2%80%A6%20%282003%29.md) | Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen) |  | 2003-12-23 | 2003-12-23 ([AS 2004 905](https://fedlex.data.admin.ch/eli/oc/2004/103)) |
 | [0.916.111.311](0.916.111.311%20Internationales%20Getreideabkommen%20von%201995%20%281994%29.md) | Internationales Getreideabkommen von 1995 |  | 1995-07-01 | 2003-07-01 ([AS 2003 3232](https://fedlex.data.admin.ch/eli/oc/2003/438)) |
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2003-06-24 ([AS 2003 2451](https://fedlex.data.admin.ch/eli/oc/2003/357)) |
+| [0.916.117.1](0.916.117.1%20Internationales%20Kaffee-%C3%9Cbereinkommen%20von%202001%20%282000%29.md) | Internationales Kaffee-Übereinkommen von 2001 vom 28. September 2000 (mit Anhang) |  | 2005-05-17 | 2005-05-17 ([AS 2005 2647](https://fedlex.data.admin.ch/eli/oc/2005/460)) |
 | [0.916.118.1](0.916.118.1%20Internationales%20Kakao-%C3%9Cbereinkommen%20von%201993%20%281993%29.md) | Internationales Kakao-Übereinkommen von 1993 vom 16. Juli 1993 (mit Anlagen) |  | 1994-06-17 | 2001-10-01 ([AS 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Aufgaben%20der%20Internationalen%20Studiengruppe%20f%C3%BCr%20Jute%20von%202001%20%282001%29.md) | Übereinkommen vom 13. März 2001 über die Aufgaben der Internationalen Studiengruppe für Jute von 2001 (mit Anhang) |  | 2002-01-01 | 2002-01-01 ([AS 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Abkommen%20zur%20Errichtung%20der%20Internationalen%20Weinorganisation%20%282001%29.md) | Abkommen vom 3. April 2001 zur Errichtung der Internationalen Weinorganisation (mit Anhängen) |  | 2004-01-01 | 2004-01-01 ([AS 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
