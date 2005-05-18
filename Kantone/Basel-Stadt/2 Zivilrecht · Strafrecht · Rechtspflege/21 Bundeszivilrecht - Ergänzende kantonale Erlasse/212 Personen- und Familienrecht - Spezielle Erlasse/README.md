@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [212.100](212.100%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2005-05-19 | 2005-05-19 |
 | [212.150](212.150%20Gesetz%20betreffend%20Einf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20das%20Internationale%20Privatrecht.md) | Gesetz betreffend Einführung des Bundesgesetzes über das Internationale Privatrecht |  | 1988-01-01 | 1988-01-01 |
 | [212.200](212.200%20Verordnung%20%C3%BCber%20das%20Inkasso%20und%20die%20Bevorschussung%E2%80%A6%20%28Alimentenbevorschussungsverordnung%29.md) | Verordnung über das Inkasso und die Bevorschussung von Unterhaltsforderungen | Alimentenbevorschussungsverordnung | 2002-09-01 | 2002-09-01 |
 | [212.250](212.250%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Kindern%20in%20Heimen%E2%80%A6%20%28Kinder-%20und%20Jugendheimverordnung%2C%20KJHVO%29.md) | Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien | Kinder- und Jugendheimverordnung, KJHVO | 2004-01-01 | 2004-01-01 |
