@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.975.216.7](0.975.216.7%20Abkommen%20mit%20der%20Volksrepublik%20Bangladesch%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282000%29.md) | Abkommen vom 14. Oktober 2000 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2001-09-03 | 2001-09-03 ([AS 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
 | [0.975.216.8](0.975.216.8%20Abkommen%20mit%20Barbados%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%281995%29.md) | Abkommen vom 29. März 1995 zwischen der Schweizerischen Eidgenossenschaft und Barbados über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1995-12-22 | 1995-12-22 ([AS 1999 637](https://fedlex.data.admin.ch/eli/oc/1999/94)) |
 | [0.975.216.9](0.975.216.9%20Abkommen%20mit%20der%20Republik%20Belarus%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281993%29.md) | Abkommen vom 28. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Belarus über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1994-07-13 | 1994-07-13 ([AS 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
+| [0.975.219.1](0.975.219.1%20Abkommen%20mit%20Bosnien%20und%20Herzegowina%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282003%29.md) | Abkommen vom 5. September 2003 zwischen der Schweizerischen Eidgenossenschaft und Bosnien und Herzegowina über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2005-05-21 | 2005-05-21 ([AS 2006 1917](https://fedlex.data.admin.ch/eli/oc/2006/299)) |
 | [0.975.219.4](0.975.219.4%20Abkommen%20mit%20der%20Republik%20Botswana%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281998%29.md) | Abkommen vom 26. Juni 1998 zwischen der Schweizerischen Eidgenossenschaft und der Republik Botswana über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-04-13 | 2000-04-13 ([AS 2001 494](https://fedlex.data.admin.ch/eli/oc/2001/98)) |
 | [0.975.221.4](0.975.221.4%20Abkommen%20mit%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 28. Oktober 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Bulgarien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-10-26 | 1993-10-26 ([AS 1999 1828](https://fedlex.data.admin.ch/eli/oc/1999/298)) |
 | [0.975.222.3](0.975.222.3%20Abkommen%20mit%20dem%20K%C3%B6nigreich%20Kambodscha%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281996%29.md) | Abkommen vom 12. Oktober 1996 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Kambodscha über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2000-03-28 | 2000-03-28 ([AS 2001 500](https://fedlex.data.admin.ch/eli/oc/2001/99)) |
