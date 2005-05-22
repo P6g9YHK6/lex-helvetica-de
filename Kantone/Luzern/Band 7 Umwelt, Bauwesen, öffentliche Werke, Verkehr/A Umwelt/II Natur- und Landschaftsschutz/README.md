@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [277](277%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20und%20die%20Zusammensetzung%20der%20Berufsgruppen%20des%20Arbeitsgerichtes%E2%80%A6.md) | Kantonsratsbeschluss über die Zahl und die Zusammensetzung der Berufsgruppen des Arbeitsgerichtes zur Bestellung der Fachrichterinnen und -richter |  | 1981-07-01 | 1981-07-01 |
 | [278](278%20Gesetz%20%C3%BCber%20die%20Schlichtungsstelle%20nach%20dem%20eidgen%C3%B6ssischen%20Gleichstellungsgesetz.md) | Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz |  | 2003-01-01 | 2003-01-01 |
 | [710](710%20Natur-%20und%20Landschaftsschutzverordnung%20%28NLV%29.md) | Natur- und Landschaftsschutzverordnung | NLV | 2004-04-01 | 2004-04-01 |
+| [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2005-05-23 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2002-01-01 |
 | [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2004-04-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2004-04-01 |
