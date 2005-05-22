@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
+![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [278](278%20Gesetz%20%C3%BCber%20die%20Schlichtungsstelle%20nach%20dem%20eidgen%C3%B6ssischen%20Gleichstellungsgesetz.md) | Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz |  | 2003-01-01 | 2003-01-01 |
 | [710](710%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLV%29.md) | Verordnung zum Gesetz über den Natur- und Landschaftsschutz | NLV | 2004-04-01 | 2004-04-01 |
+| [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2005-05-23 |
 | [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2002-01-01 |
 | [713](713%20Verordnung%20zum%20Schutze%20der%20Weiherlandschaft%20Ostergau%20in%20den%20Gemeinden%20Willisau-Land%20und%20Grosswangen.md) | Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen |  | 2004-04-01 | 2004-04-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2004-04-01 |
