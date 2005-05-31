@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [115.1](115.1%20Gesetz%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRG%29.md) | Gesetz über die Ausübung der politischen Rechte | PRG | 2001-08-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
 | [115.11](115.11%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20politischen%20Rechte%20%28PRR%29.md) | Reglement über die Ausübung der politischen Rechte | PRR | 2001-08-01 | 2003-01-01 ([FR 2002_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1827/pdf_file)) |
 | [115.4](115.4%20Dekret%20%C3%BCber%20die%20Anwendung%20neuer%20Techniken%20zur%20Resultatermittlung%20bei%20Volksabstimmungen.md) | Dekret über die Anwendung neuer Techniken zur Resultatermittlung bei Volksabstimmungen |  | 2004-11-01 | 2004-11-01 |
 | [115.6](115.6%20Gesetz%20%C3%BCber%20die%20finanzielle%20Beteiligung%20des%20Staates%20an%20den%20Wahlkampfkosten%20%28BWKG%29.md) | Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten | BWKG | 2001-11-01 | 2001-11-01 |
