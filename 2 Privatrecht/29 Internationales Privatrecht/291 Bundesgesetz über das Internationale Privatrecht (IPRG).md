@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20040701/de"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/de"
+version_date: "2005-06-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987  (Stand am 1. Juni 2004)
+vom 18. Dezember 1987 (Stand am 3. Mai 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -236,7 +236,7 @@ Die Staatsangehörigkeit einer natürlichen Person bestimmt sich nach dem Recht 
 <sup>3</sup> Ist dieses Gesetz auf Staatenlose oder Flüchtlinge anzuwenden, so gilt der Wohnsitz an Stelle der Staatsangehörigkeit.
 
 [^art_24-1]: SR 0.142.40 
-[^art_24-2]: [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (RS 142.31). 
+[^art_24-2]: [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 
 
 ### 5. Abschnitt: Anerkennung und Vollstreckung ausländischer Entscheidungen 
 
@@ -463,9 +463,7 @@ Haben die Ehegatten weder Wohnsitz noch gewöhnlichen Aufenthalt in der Schweiz 
 
 #### II. Anwendbares Recht
 
-##### 1. Grundsatz
-
-###### Art. 48 <a id="art-48"></a>
+##### Art. 48 <a id="art-48"></a>
 
 <sup>1</sup> Die ehelichen Rechte und Pflichten unterstehen dem Recht des Staates, in dem die Ehegatten ihren Wohnsitz haben.
 
@@ -501,17 +499,13 @@ Für Klagen oder Massnahmen betreffend die güterrechtlichen Verhältnisse sind 
 
 #### II. Anwendbares Recht
 
-##### 1. Rechtswahl
-
-###### a. Grundsatz
-
-###### Art. 52 <a id="art-52"></a>
+##### Art. 52 <a id="art-52"></a>
 
 <sup>1</sup> Die güterrechtlichen Verhältnisse unterstehen dem von den Ehegatten gewählten Recht.
 
 <sup>2</sup> Die Ehegatten können wählen zwischen dem Recht des Staates, in dem beide ihren Wohnsitz haben oder nach der Eheschliessung haben werden, und dem Recht eines ihrer Heimatstaaten. Artikel 23 Absatz 2 ist nicht anwendbar.
 
-###### b. Modalitäten
+##### b. Modalitäten
 
 ###### Art. 53 <a id="art-53"></a>
 
@@ -911,12 +905,13 @@ Eine Person kann von Todes wegen verfügen, wenn sie im Zeitpunkt der Verfügung
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Form und die Verfügungsfähigkeit (Art. 93 und 94).
 
-### III. Ausländische Entscheidungen, Massnahmen,
+### III. Ausländische Entscheidungen, Massnahmen, Urkunden und Rechte
 
 #### Art. 96 <a id="art-96"></a>
 
-<sup>1</sup> Ausländische Entscheidungen, Massnahmen und Urkunden, die den Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneten Nachlass werden in der Schweiz anerkannt: a. wenn sie im Staat des letzten Wohnsitzes des Erblassers oder im Staat, dessen Recht er gewählt hat, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie in einem dieser Staaten anerkannt werden, oder
+<sup>1</sup> Ausländische Entscheidungen, Massnahmen und Urkunden, die den Nachlass betreffen, sowie Rechte aus einem im Ausland eröffneten Nachlass werden in der Schweiz anerkannt:
 
+- a. wenn sie im Staat des letzten Wohnsitzes des Erblassers oder im Staat, dessen Recht er gewählt hat, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie in einem dieser Staaten anerkannt werden, oder
 - b. wenn sie Grundstücke betreffen und in dem Staat, in dem sie liegen, getroffen, ausgestellt oder festgestellt worden sind oder wenn sie dort anerkannt werden.
 
 <sup>2</sup> Beansprucht ein Staat für die in seinem Gebiet liegenden Grundstücke des Erblassers die ausschliessliche Zuständigkeit, so werden nur dessen Entscheidungen, Massnahmen und Urkunden anerkannt.
@@ -940,6 +935,15 @@ Für Klagen betreffend dingliche Rechte an Grundstücken in der Schweiz sind die
 <sup>1</sup> Für Klagen betreffend dingliche Rechte an beweglichen Sachen sind die schweizerischen Gerichte am Wohnsitz oder, wenn ein solcher fehlt, diejenigen am gewöhnlichen Aufenthalt des Beklagten zuständig.
 
 <sup>2</sup> Hat der Beklagte in der Schweiz weder Wohnsitz noch gewöhnlichen Aufenthalt, so sind die schweizerischen Gerichte am Ort der gelegenen Sache zuständig.
+
+#### 3. Kulturgut
+
+##### Art. 98a[^art_98a-1] <a id="art-98a"></a>
+
+Für Klagen auf Rückführung von Kulturgut nach Artikel 9 des Kulturgütertransfergesetzes vom 20. Juni 2003[^art_98a-2] ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Ort, an dem das Kulturgut sich befindet, zuständig.
+
+[^art_98a-1]: Eingefügt durch Art. 32 Ziff. 3 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1). 
+[^art_98a-2]: SR 444.1 
 
 ### II. Anwendbares Recht
 
@@ -1433,7 +1437,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 <sup>3</sup> In welcher Währung zu zahlen ist, richtet sich nach dem Recht des Staates, in dem die Zahlung zu erfolgen hat.
 
-#### IV. Verjährung und Erlöschen einer Forderung
+#### IV. Verjährung und Erlöschen
 
 ##### Art. 148 <a id="art-148"></a>
 
@@ -1520,7 +1524,8 @@ Unter Vorbehalt der Artikel 156–161 bestimmt das auf die Gesellschaft anwendba
 - d. den Namen oder die Firma;
 - e. die Organisation;
 - f. die internen Beziehungen, namentlich diejenigen zwischen der Gesellschaft und ihren Mitgliedern;
-- g. die Haftung aus Verletzung gesellschaftsrechtlicher Vorschriften; h. die Haftung für ihre Schulden;
+- g. die Haftung aus Verletzung gesellschaftsrechtlicher Vorschriften;
+- h. die Haftung für ihre Schulden;
 - i. die Vertretung der aufgrund ihrer Organisation handelnden Personen.
 
 ### IV. Sonderanknüpfungen
@@ -1652,6 +1657,8 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Im Übrigen unterstehen die Spaltung und die Vermögensübertragung dem Recht der sich spaltenden oder der ihr Vermögen auf einen anderen Rechtsträger übertragenden Gesellschaft.
 
+<sup>3</sup> Auf den Spaltungsvertrag findet unter den Voraussetzungen von Artikel 163c Absatz 2 vermutungsweise das Recht der sich spaltenden Gesellschaft Anwendung. Das gilt sinngemäss auch für den Übertragungsvertrag.
+
 [^art_163d-1]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
 
 #### 5. Gemeinsame Bestimmungen
@@ -1664,7 +1671,8 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so muss überdies:
 
-- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und b. ein besonders befähigter Revisor bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
+- a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und
+- b. ein besonders befähigter Revisor bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
 
 [^art_164-1]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (SR 221.301). 
 [^art_164-2]: SR 221.301  
@@ -1968,7 +1976,7 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 ##### Art. 191 <a id="art-191"></a>
 
-<sup>1</sup> Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes[^art_191-1] betreffend staatsrechtliche Beschwerde.
+<sup>1</sup> Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_191-1] betreffend staatsrechtliche Beschwerde.
 
 <sup>2</sup> Die Parteien können vereinbaren, dass anstelle des Bundesgerichtes der Richter am Sitz des Schiedsgerichtes entscheidet; dessen Entscheid ist endgültig. Die Kantone bezeichnen hierfür eine einzige Instanz.
 
@@ -2036,7 +2044,7 @@ Die Aufhebung und Änderung des geltenden Bundesrechts stehen im Anhang; dieser 
 
 Für Klagen oder Begehren, die beim Inkrafttreten dieses Gesetzes in erster Instanz hängig sind, bestimmt sich das anwendbare Recht nach diesem Gesetz.
 
-##### 3. Anerkennung und Vollstrekkung ausländischer Entscheidungen
+##### 3. Anerkennung und Vollstreckung ausländischer Entscheidungen
 
 ###### Art. 199 <a id="art-199"></a>
 
@@ -2067,13 +2075,13 @@ Es werden aufgehoben:
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
 [^i_aufhebung_des_geltenden_bundesrechts-3]: SR 741.01 
-[^i_aufhebung_des_geltenden_bundesrechts-4]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74]. 
-[^i_aufhebung_des_geltenden_bundesrechts-5]: [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]. 
+[^i_aufhebung_des_geltenden_bundesrechts-4]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74] 
+[^i_aufhebung_des_geltenden_bundesrechts-5]: [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-6]: SR 232.16 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG. 
 
 #### II. Änderung des geltenden Bundesrechts
 
-##### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943<sup>55</sup>
+##### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943<sup>57</sup>
 
 ###### Art. 43 Randtitel und Abs. 1 <a id="art-43-2"></a>
 
@@ -2117,20 +2125,22 @@ Es werden aufgehoben:
 
 …
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195458_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195460_betref-1] betreffend die Erfindungspatente
 
-[^2_bundesgesetz_vom_25_juni_195458_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195460_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
 ###### Art. 75 Abs. 1 Bst. b <a id="art-75-2"></a>
 
 …
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>59</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>61</sup>
 
 ###### Art. 2 Abs. 2 <a id="art-2-2"></a>
 
 …
 
-Datum des Inkrafttretens: 1. Januar 198948
+<sup>1994</sup> 1634 Ziff. I 8.1 2876, 1995 146 Ziff. II 1 4356, 1997 2372 2394, 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31). 
 
-<sup>48</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
+Datum des Inkrafttretens: 1. Januar 198950
+
+<sup>50</sup> BRB vom 27. Okt. 1988 (AS 1988 1831) 
