@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2004-05-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
+| [916.340](916.340%20Verordnung%20%C3%BCber%20die%20Haltung%20und%20die%20Schlachtung%20von%20Tieren.md) | Verordnung über die Haltung und die Schlachtung von Tieren |  | 2005-06-01 | 2005-06-01 |
 | [916.400](916.400%20Kantonale%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Bek%C3%A4mpfung%20von%20Tierseuchen%20und%20seiner%E2%80%A6.md) | Kantonale Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen und seiner Verordnung |  | 1993-01-01 | 1993-01-01 |
 | [916.401](916.401%20Verordnung%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Rinderseuche%20IBR-IPV%20%28Infekti%C3%B6se%20Bovine%20Rhinotracheitis%20%E2%80%93%E2%80%A6.md) | Verordnung über die Bekämpfung der Rinderseuche IBR/IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis) |  | 1984-01-10 | 1984-01-10 |
 | [916.402](916.402%20Verordnung%20%C3%BCber%20weitere%20Massnahmen%20zur%20Bek%C3%A4mpfung%20der%20ansteckenden%20Pferdemetritis%20%28aPM%29.md) | Verordnung über weitere Massnahmen zur Bekämpfung der ansteckenden Pferdemetritis (aPM) |  | 1989-03-15 | 1989-03-15 |
