@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [415.433.1](415.433.1%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Medizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Medizin an der Medizinischen Fakultät der Universität Zürich | Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro. | 2001-10-01 | 2001-10-01 |
 | [415.433.2](415.433.2%20Promotionsordnung%20zur%20Doktorin%20oder%20zum%20Doktor%20der%20Zahnmedizin%20an%20der%20Medizinischen%20Fakult%C3%A4t%E2%80%A6.md) | Promotionsordnung zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.434.1](415.434.1%20Reglement%20%C3%BCber%20die%20%C3%A4rztlichen%20Pr%C3%BCfungen%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die ärztlichen Prüfungen an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
+| [415.434.11](415.434.11%20Reglement%20der%20%C3%A4rztlichen%20Pr%C3%BCfungen%20im%20Rahmen%20des%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Reglement der ärztlichen Prüfungen im Rahmen des besonderen Ausbildungs- und Prüfungsmodells der ersten beiden Studienjahre an der Medizinischen Fakultät der Universität Zürich |  | 2005-06-01 | 2005-06-01 |
 | [415.434.2](415.434.2%20Reglement%20%C3%BCber%20die%20zahn%C3%A4rztlichen%20Pr%C3%BCfungen%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die zahnärztlichen Prüfungen an der Medizinischen Fakultät der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.435](415.435%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Klinische%20Forschung%20an%20der%20Medizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%E2%80%A6.md) | Verordnung über das Zentrum für Klinische Forschung an der Medizinischen Fakultät der Universität Zürich |  | 2000-12-01 | 2000-12-01 |
 | [415.437](415.437%20Verordnung%20%C3%BCber%20das%20Zentrum%20f%C3%BCr%20Zahn-%2C%20Mund-%20und%20Kieferheilkunde%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28V-ZZM%29.md) | Verordnung über das Zentrum für Zahn-, Mund- und Kieferheilkunde der Universität Zürich | V-ZZM | 2002-12-01 | 2002-12-01 |
