@@ -2,15 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [941.10](941.10%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Richter.md) | Kantonsratsbeschluss über die Zahl der Richter |  | 2005-06-01 | 2005-06-01 |
 | [941.111](941.111%20Verordnung%20%C3%BCber%20die%20Arbeitsgerichte.md) | Verordnung über die Arbeitsgerichte |  | 2003-07-01 | 2003-07-01 |
 | [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsstellen%20f%C3%BCr%20Miet-%20und%20Pachtverh%C3%A4ltnisse.md) | Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse |  | 2003-07-01 | 2003-07-01 |
 | [941.113](941.113%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20Verwaltungsrekurskommission.md) | Verordnung über die Organisation der Verwaltungsrekurskommission |  | 2004-10-01 | 2004-10-01 |
+| [941.114](941.114%20Verordnung%20%C3%BCber%20die%20Organisation%20des%20Versicherungsgerichtes.md) | Verordnung über die Organisation des Versicherungsgerichtes |  | 2005-06-01 | 2005-06-01 |
 | [941.115](941.115%20Regierungsbeschluss%20%C3%BCber%20das%20Schlichtungsverfahren%20bei%20Klagen%20nach%20dem%20Gleichstellungsgesetz.md) | Regierungsbeschluss über das Schlichtungsverfahren bei Klagen nach dem Gleichstellungsgesetz |  | 1996-07-01 | 1996-07-01 |
 | [941.12](941.12%20Gerichtskostentarif%20%28GKV%29.md) | Gerichtskostentarif | GKV | 2003-07-01 | 2003-07-01 |
 | [941.13](941.13%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20nebenamtlicher%20Richter.md) | Verordnung über die Entschädigung nebenamtlicher Richter |  | 2003-07-01 | 2003-07-01 |
