@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20050601/de"
+version_date: "2005-06-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966  (Stand am 22. Dezember 2003)
+vom 1. Juli 1966 (Stand am 3. Mai 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach Artikel 24<sup>sexies</sup> Absätze 2–5 der Bundesverfassung[^art_1-2] :
+Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach Artikel 24<sup>sexies</sup> Absätze 2–5 der Bundesverfassung[^art_1-2]:
 
 - a. das heimatliche Landschafts- und Ortsbild, die geschichtlichen Stätten sowie die Natur- und Kulturdenkmäler des Landes zu schonen, zu schützen sowie ihre Erhaltung und Pflege zu fördern;
 - b. die Kantone in der Erfüllung ihrer Aufgaben im Bereich des Naturschutzes, des Heimatschutzes sowie der Denkmalpflege zu unterstützen und die Zusammenarbeit mit ihnen sicherzustellen;
@@ -82,7 +82,7 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 <sup>4</sup> Die Bundesbehörden hören vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL), das Bundesamt für Kultur (BAK), das Bundesamt für Strassen (ASTRA)[^art_3-2] und die übrigen betroffenen Bundesstellen wirken beim Vollzug dieses Gesetzes nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^art_3-3] mit.[^art_3-4]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_3-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
+[^art_3-2]: Die Bezeichnung der betroffenen Verwaltungseinheiten wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
 [^art_3-3]: SR 172.010 
 [^art_3-4]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).  
 
@@ -275,10 +275,10 @@ Der Bund kann Organisationen des Naturschutzes, des Heimatschutzes und der Denkm
 
 #### Art. 16 <a id="art-16"></a>
 
-Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stätte oder einem Kulturdenkmal von nationaler Bedeutung unmittelbare Gefahr, können das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation oder das Eidgenössische Departement des Innern[^art_16-1] ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.[^art_16-2]
+Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stätte oder einem Kulturdenkmal von nationaler Bedeutung unmittelbare Gefahr, kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation oder das Eidgenössische Departement des Innern[^art_16-1] ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.[^art_16-2]
 
 [^art_16-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257, BBl 1985 II 1445). 
-[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
+[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 
 ### Beitragszusicherungen
 
@@ -304,7 +304,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 [^art_17a-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
-## 3. Abschnitt: Schutz der einheimischen Tier und Pflanzenwelt 
+## 3. Abschnitt: Schutz der einheimischen Tier- und Pflanzenwelt 
 
 ### Schutz von Tier- und Pflanzenarten
 
@@ -336,13 +336,13 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 <sup>3</sup> Der Bundesrat kann nach Anhören der Kantone Fristen für die Anordnung der Schutzmassnahmen bestimmen. Ordnet ein Kanton die Schutzmassnahmen trotz Mahnung nicht rechtzeitig an, so kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^art_18a-2] die nötigen Massnahmen treffen und dem Kanton einen angemessenen Teil der Kosten auferlegen.
 
 [^art_18a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
+[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 
 ### Biotope von regionaler und lokaler Bedeutung und ökologischer Ausgleich
 
 #### Art. 18b[^art_18b-1] <a id="art-18b"></a>
 
-<sup>1</sup> Die Kantone sorgen für Schutz und Unterhalt der Biotope von regionaler und lokaler Bedeutung
+<sup>1</sup> Die Kantone sorgen für Schutz und Unterhalt der Biotope von regionaler und lokaler Bedeutung.
 
 <sup>2</sup> In intensiv genutzten Gebieten inner- und ausserhalb von Siedlungen sorgen die Kantone für ökologischen Ausgleich mit Feldgehölzen, Hecken, Uferbestockungen oder mit anderer naturnaher und standortgemässer Vegetation. Dabei sind die Interessen der landwirtschaftlichen Nutzung zu berücksichtigen.
 
@@ -487,17 +487,18 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 
 - a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
 - b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
-- c.[^art_24-3] im Boden enthaltene Naturkörper oder Altertümer von erheblichem wissenschaftlichem Wert (Art. 724 Abs. 1 ZGB[^art_24-4]) zerstört oder schwer beschädigt;
-- d.[^art_24-5] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-6] über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
+- c.[^art_24-3] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-4] (Art. 724 Abs. 1 ZGB[^art_24-5]) zerstört oder schwer beschädigt;
+- d.[^art_24-6] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-7] über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 40 000 Franken.
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 [^art_24-2]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_24-3]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_24-4]: SR 210 
-[^art_24-5]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
-[^art_24-6]: SR 0.453 
+[^art_24-3]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Art. 32 Ziff. 4 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1). 
+[^art_24-4]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10). 
+[^art_24-5]: SR 210 
+[^art_24-6]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
+[^art_24-7]: SR 0.453 
 
 ### Übertretungen
 
@@ -539,7 +540,7 @@ Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 <sup>2</sup> Strafbare Handlungen nach Artikel 24 Absatz 1 Buchstabe d verfolgt und beurteilt das Bundesamt für Veterinärwesen[^art_24d-2] nach dem Verwaltungsstrafgesetz[^art_24d-3]. Liegt gleichzeitig eine Zollwiderhandlung vor, so führt die Zollverwaltung die Untersuchung durch und erlässt auch den Strafbescheid im abgekürzten Verfahren.[^art_24d-4]
 
 [^art_24d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_24d-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. 
+[^art_24d-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 [^art_24d-3]: SR 313.0 
 [^art_24d-4]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
@@ -559,7 +560,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^5_abschnitt_organisation_und_information-1]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-### Organisation85
+### Organisation[^organisation-1]
+
+[^organisation-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
 #### Art. 25[^art_25-1] <a id="art-25"></a>
 
@@ -579,9 +582,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen87-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen88-1]
 
-[^6_abschnitt_schlussbestimmungen87-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen88-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
@@ -610,7 +613,7 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 [^art_25c-2]: SR 172.021 
 [^art_25c-3]: SR 173.110 
 
-### Inkrafttreten95
+### Inkrafttreten96
 
 #### Art. 26 <a id="art-26"></a>
 
