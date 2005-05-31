@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [122.70.1](122.70.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 2003-01-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
-| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2004-01-01 ([FR 2003_162](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3009/pdf_file)) |
+| [122.70.11](122.70.11%20Reglement%20%C3%BCber%20das%20Staatspersonal%20%28StPR%29.md) | Reglement über das Staatspersonal | StPR | 2003-01-01 | 2005-06-01 ([FR 2005_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2007/pdf_file)) |
 | [122.70.12](122.70.12%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20des%20Staatspersonals.md) | Reglement über die Arbeitszeit des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
 | [122.70.17](122.70.17%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Nutzung%20des%20Internets%20durch%20das%20Staatspersonal.md) | Verordnung über die Überwachung der Nutzung des Internets durch das Staatspersonal |  | 2002-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.70.22](122.70.22%20Reglement%20%C3%BCber%20die%20Rechtsmittel%20im%20Bereiche%20der%20periodischen%20Qualifikation%20des%20Staatspersonals.md) | Reglement über die Rechtsmittel im Bereiche der periodischen Qualifikation des Staatspersonals |  | 2003-01-01 | 2003-01-01 |
