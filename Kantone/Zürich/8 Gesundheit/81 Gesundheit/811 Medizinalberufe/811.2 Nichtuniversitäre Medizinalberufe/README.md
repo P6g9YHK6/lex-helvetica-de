@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [811.21](811.21%20Zahn%C3%A4rzteverordnung.md) | Zahnärzteverordnung |  | 2002-06-01 | 2002-06-01 |
 | [811.22](811.22%20Zahnprothetikverordnung.md) | Zahnprothetikverordnung |  | 2002-06-01 | 2002-06-01 |
 | [811.23](811.23%20Dentalhygieneverordnung.md) | Dentalhygieneverordnung |  | 2002-06-01 | 2002-06-01 |
+| [811.31](811.31%20Verordnung%20%C3%BCber%20die%20Berufe%20der%20Gesundheitspflege.md) | Verordnung über die Berufe der Gesundheitspflege |  | 2005-06-01 | 2005-06-01 |
 | [811.34](811.34%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung kantonaler Ausbildungsabschlüsse im Gesundheitswesen in der Schweiz | Anerkennungsverordnung Inland, AVO Inland | 1999-07-01 | 1999-07-01 |
 | [811.341](811.341%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [811.35](811.35%20Verordnung%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20%28SDK%29%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Verordnung der Schweizerischen Sanitätsdirektorenkonferenz (SDK) über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
