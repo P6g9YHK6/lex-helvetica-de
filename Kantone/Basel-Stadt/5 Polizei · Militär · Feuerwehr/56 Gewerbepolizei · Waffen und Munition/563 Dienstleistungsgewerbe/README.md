@@ -2,12 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [563.100](563.100%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20%28Gastgewerbegesetz%29.md) | Gesetz über das Gastgewerbe | Gastgewerbegesetz | 2005-06-01 | 2005-06-01 |
+| [563.150](563.150%20Reglement%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Wirtefachpr%C3%BCfung%20%28Pr%C3%BCfungsreglement%29.md) | Reglement über den Fähigkeitsausweis und über die Durchführung der Wirtefachprüfung (Prüfungsreglement) | Prüfungsreglement | 2005-06-01 | 2005-06-01 |
+| [563.170](563.170%20Geb%C3%BChrenverordnung%20zum%20Gastgewerbegesetz%20%28GebVGGG%29.md) | Gebührenverordnung zum Gastgewerbegesetz | GebVGGG | 2005-06-01 | 2005-06-01 |
 | [563.200](563.200%20Gesetz%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20%28Taxigesetz%29.md) | Gesetz über den Betrieb von Taxis | Taxigesetz | 1997-01-01 | 1997-01-01 |
 | [563.210](563.210%20Verordnung%20zum%20Taxigesetz%20%28Taxiverordnung%29.md) | Verordnung zum Taxigesetz | Taxiverordnung | 1997-01-01 | 1997-01-01 |
 | [563.250](563.250%20Reglement%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20Taxichauffeurpr%C3%BCfung%20%28Taxichauffeur-Pr%C3%BCfungsreglement%29.md) | Reglement über die Durchführung der Taxichauffeurprüfung | Taxichauffeur-Prüfungsreglement | 1999-02-21 | 1999-02-21 |
