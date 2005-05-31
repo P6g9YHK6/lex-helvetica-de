@@ -26,7 +26,7 @@
 | [416.117](416.117%20Verordnung%20%C3%BCber%20Konzentration%20im%20Bereich%20der%20Berufsbildung.md) | Verordnung über Konzentration im Bereich der Berufsbildung |  | 1998-08-01 | 1998-08-01 |
 | [416.118](416.118%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6%20%28Berufsschulvereinbarung%2C%20Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Beitritt zur Interkantonalen Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung (Berufsschulvereinbarung) | Berufsfachschulvereinbarung, BFSV | 2002-09-10 | 2002-09-10 |
 | [416.125](416.125%20Verordnung%20%C3%BCber%20das%20Berufsschulinspektorat.md) | Verordnung über das Berufsschulinspektorat |  | 2004-02-01 | 2004-02-01 |
-| [416.142](416.142%20Notengebung%20an%20den%20Berufsschulen.md) | Notengebung an den Berufsschulen |  | 1993-04-30 | 2003-02-01 |
+| [416.142](416.142%20Notengebung%20an%20den%20Berufsschulen.md) | Notengebung an den Berufsschulen |  | 1993-04-30 | 2005-06-01 |
 | [416.143](416.143%20Festlegung%20der%20Unterrichtssprache%20an%20den%20Berufsschulen.md) | Festlegung der Unterrichtssprache an den Berufsschulen |  | 1990-02-01 | 1990-02-01 |
 | [416.148](416.148%20Behandlung%20von%20Legasthenief%C3%A4llen%20an%20den%20Berufsschulen.md) | Behandlung von Legastheniefällen an den Berufsschulen |  | 1987-05-01 | 1987-05-01 |
 | [416.151](416.151%20Entsch%C3%A4digungen%20f%C3%BCr%20Fachexperten%20und%20Aufsichtspersonen%20an%20gewerblich-industriellen%E2%80%A6.md) | Entschädigungen für Fachexperten und Aufsichtspersonen an gewerblich-industriellen Lehrabschlussprüfungen |  | 2003-01-01 | 2003-01-01 |
