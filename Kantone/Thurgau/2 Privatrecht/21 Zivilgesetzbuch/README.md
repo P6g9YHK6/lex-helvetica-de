@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Bereiche
 
@@ -13,3 +13,9 @@
 | [211.3](211.3%20Erbrecht/) | Erbrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="211.3%20Erbrecht/211.34%20Verordnung%20des%20Obergerichts%20%C3%BCber%20die%20Errichtung%20des%20%C3%B6ffentlichen%20Inventars%20%28Inventarverordnung%29.md">211.34</a> Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars</details> |
 | [211.4](211.4%20Sachenrecht/) | Sachenrecht | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="211.4%20Sachenrecht/211.41%20Grundbesitz/">211.41</a> Grundbesitz (2)<br>📂 <a href="211.4%20Sachenrecht/211.42%20Fahrnispfand/">211.42</a> Fahrnispfand (1)<br>📂 <a href="211.4%20Sachenrecht/211.43%20Grundbuch/">211.43</a> Grundbuch (3)<br>📂 <a href="211.4%20Sachenrecht/211.44%20Geoinformation/">211.44</a> Geoinformation (3)</details> |
 | [218](218%20Notariatswesen/) | Notariatswesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="218%20Notariatswesen/218.5%20%C3%9Cbereinkunft%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Thurgau%20betreffend%20die%20neue%20Feststellung%E2%80%A6.md">218.5</a> Übereinkunft zwischen den Kantonen Zürich und Thurgau betreffend die neue Feststellung der notarialischen Fertigungsgrenze für die auf der Kantonsgrenze Zürich-Thurgau liegenden Grundstücke der Gemeinden Ossingen, Waltalingen, zürcherisch Wilen und Oberneunforn</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [210](210%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch |  | 2005-06-01 | 2005-06-01 |
