@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 94](https://img.shields.io/badge/Erlasse-94-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [430](430%20Allgemeines/) | Allgemeines | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (5)<br>📂 <a href="430%20Allgemeines/430.2%20Lehrer--innen/">430.2</a> Lehrer/-innen (1)</details> |
+| [430](430%20Allgemeines/) | Allgemeines | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="430%20Allgemeines/430.1%20Organisation%20des%20Schulwesens/">430.1</a> Organisation des Schulwesens (5)<br>📂 <a href="430%20Allgemeines/430.2%20Lehrer--innen/">430.2</a> Lehrer/-innen (5)</details> |
 | [431](431%20Erziehungsberatung/) | Erziehungsberatung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="431%20Erziehungsberatung/431.51%20Verordnung%20%C3%BCber%20die%20Ausbildung%20und%20die%20Diplomierung%20in%20Erziehungsberatung-Schulpsychologie%20%28EBAV%29.md">431.51</a> Verordnung über die Ausbildung und die Diplomierung in Erziehungsberatung-Schulpsychologie</details> |
 | [432](432%20Volksschule/) | Volksschule | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="432%20Volksschule/432.1%20Kindergarten/">432.1</a> Kindergarten (2)<br>📂 <a href="432%20Volksschule/432.2%20Volksschule/">432.2</a> Volksschule (3)</details> |
 | [433](433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/) | Mittelschulen, Fachmittelschulen, Diplommittelschulen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.1%20Mittelschulen/">433.1</a> Mittelschulen (2)<br>📂 <a href="433%20Mittelschulen%2C%20Fachmittelschulen%2C%20Diplommittelschulen/433.5%20Diplommittelschulen/">433.5</a> Diplommittelschulen (2)</details> |
