@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
 | [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
+| [541](541%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%E2%80%A6%20%28KMU%2C%20KMU-Entlastungsgesetz%29.md) | Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) | KMU-Entlastungsgesetz | 2005-06-06 | 2005-06-06 |
 | [542.31](542.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zum Bundesgesetz über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
 | [543.1](543.1%20Verordnung%20zum%20Bundesgesetz%20betreffend%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Verordnung zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten |  | 1995-08-01 | 1995-08-01 |
 | [543.11](543.11%20Verordnung%20%C3%BCber%20Verlosungen%2C%20Gl%C3%BCcks-%20und%20Unterhaltungsspiele%20sowie%20gewerbsm%C3%A4ssige%20Wetten%20%28Vo%20EG%20BGS%29.md) | Verordnung über Verlosungen, Glücks- und Unterhaltungsspiele sowie gewerbsmässige Wetten | Vo EG BGS | 2004-04-01 | 2004-04-01 |
