@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,3 @@
 | [152.141](152.141%20Verordnung%20%C3%BCber%20den%20Auslagenersatz%20f%C3%BCr%20die%20Mitglieder%20des%20Regierungsrates%20%28ARV%29.md) | Verordnung über den Auslagenersatz für die Mitglieder des Regierungsrates | ARV | 2003-01-01 | 2003-01-01 ([BE 20-105](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3725/pdf_file)) |
 | [152.191](152.191%20Vereinbarung%20%C3%BCber%20die%20gegenseitige%20Information%20und%20Zusammenarbeit%20der%20nordwestschweizerischen%E2%80%A6.md) | Vereinbarung über die gegenseitige Information und Zusammenarbeit der nordwestschweizerischen Kantone |  | 1972-01-21 | 1972-01-21 |
 | [152.191.1](152.191.1%20Reglement%20%C3%BCber%20die%20gegenseitige%20Information%20der%20Kantonsregierungen%E2%80%A6%20%28Informationsreglement%29.md) | Reglement über die gegenseitige Information der Kantonsregierungen der Nordwestschweiz | Informationsreglement | 1972-01-21 | 1972-01-21 |
-| [152.192](152.192%20Konferenz%20der%20Kantonsregierungen%20der%20Westschweiz.md) | Konferenz der Kantonsregierungen der Westschweiz |  | 1993-12-09 | 1993-12-09 |
