@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [732.2](732.2%20Zweckverband%20der%20Zuger%20Einwohnergemeinden%20f%C3%BCr%20die%20Bewirtschaftung%20von%20Abf%C3%A4llen%20%28ZEBA%29%20%E2%80%93%E2%80%A6.md) | Zweckverband der Zuger Einwohnergemeinden für die Bewirtschaftung von Abfällen (ZEBA) – Verbandsordnung |  | 2004-10-22 | 2004-10-22 ([ZG 28/160](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/165/pdf_file)) |
+| [732.26](732.26%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Siedlungs-%20und%20siedlungsabfall%C3%A4hnliche%E2%80%A6%20%28Geb%C3%BChrenreglement%20des%20ZEBA%29.md) | Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen | Gebührenreglement des ZEBA | 2005-06-14 | 2005-06-14 ([ZG 28/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/167/pdf_file)) |
 | [732.4](732.4%20Kantonsratsbeschluss%20%C3%BCber%20die%20Einrichtung%20einer%20zentralen%20Kehrichtdeponie%20bei%20der%20Baarburg.md) | Kantonsratsbeschluss über die Einrichtung einer zentralen Kehrichtdeponie bei der Baarburg |  | 1963-09-16 | 1963-09-16 |
+| [732.26-A1](732.26-A1%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Siedlungs%E2%80%A6%20%28Anhang%2C%20Geb%C3%BChrenreglement%20des%20ZEBA%29.md) | Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen (Anhang) | Gebührenreglement des ZEBA | 2005-06-14 | 2005-06-14 ([ZG 28/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/167/pdf_file)) |
