@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [531.1](531.1%20Einf%C3%BChrungsgesetz%20zu%20den%20Bundesgesetzen%20%C3%BCber%20den%20Zivilschutz%20und%20%C3%BCber%20die%20baulichen%E2%80%A6%20%28Zivilschutzgesetz%29.md) | Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz | Zivilschutzgesetz | 2002-01-01 | 2002-01-01 |
 | [531.11](531.11%20Vollziehungsverordnung%20zu%20den%20Vorschriften%20%C3%BCber%20den%20Zivilschutz.md) | Vollziehungsverordnung zu den Vorschriften über den Zivilschutz |  | 2003-01-01 | 2003-01-01 |
 | [531.14](531.14%20Verordnung%20%C3%BCber%20die%20Alarmorganisation%20in%20Friedenszeiten.md) | Verordnung über die Alarmorganisation in Friedenszeiten |  | 2003-10-01 | 2003-10-01 |
+| [531.16](531.16%20Vereinbarung%20zwischen%20den%20Kantonen%20%C3%BCber%20die%20interkantonale%20Hilfeleistung%20durch%20den%20Zivilschutz%20bei%E2%80%A6.md) | Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen |  | 2005-06-16 | 2005-06-16 ([ZG 28/137](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/142/pdf_file)) |
 | [531.17](531.17%20Verwaltungsvereinbarung%20betreffend%20gemeinsamer%20Durchf%C3%BChrung%E2%80%A6%20%28Ausbildungsvereinbarung%20Zivilschutz%29.md) | Verwaltungsvereinbarung betreffend gemeinsamer Durchführung der Grund-, Kader- und Spezialistenausbildung im Zivilschutz | Ausbildungsvereinbarung Zivilschutz | 2005-01-01 | 2005-01-01 ([ZG 28/59](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/64/pdf_file)) |
 | [531.51](531.51%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Pauschalverg%C3%BCtungen%20an%20das%20Milizkader%E2%80%A6.md) | Verordnung über die Ausrichtung von Pauschalvergütungen an das Milizkader der Zivilschutzorganisation |  | 2002-01-01 | 2002-01-01 |
 | [531.911](531.911%20Kantonsratsbeschluss%20betreffend%20die%20Versorgung%20der%20Zivilbev%C3%B6lkerung%20mit%20Verbandmaterial%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Versorgung der Zivilbevölkerung mit Verbandmaterial für den Kriegsfall |  | 1963-05-02 | 1963-05-02 |
