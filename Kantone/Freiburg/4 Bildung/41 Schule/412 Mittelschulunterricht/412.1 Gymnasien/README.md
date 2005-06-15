@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [412.1.81](412.1.81%20Reglement%20%C3%BCber%20das%20Interkantonale%20Gymnasium%20der%20Region%20Broye.md) | Reglement über das Interkantonale Gymnasium der Region Broye |  | 2004-12-02 | 2004-12-02 |
 | [412.1.82](412.1.82%20Reglement%20f%C3%BCr%20das%20Personal%20und%20die%20berufliche%20Vorsorge%20am%20Interkantonalen%20Gymnasium%20der%20Broye.md) | Reglement für das Personal und die berufliche Vorsorge am Interkantonalen Gymnasium der Broye |  | 2005-03-22 | 2005-03-22 |
 | [412.1.83](412.1.83%20Reglement%20%C3%BCber%20die%20Finanzverwaltung%20und%20den%20Reservefonds%20des%20Interkantonalen%20Gymnasiums%20der%20Broye.md) | Reglement über die Finanzverwaltung und den Reservefonds des Interkantonalen Gymnasiums der Broye |  | 2005-03-22 | 2005-03-22 |
+| [412.1.84](412.1.84%20Reglement%20%C3%BCber%20die%20Beschwerdekommission%20am%20Interkantonalen%20Gymnasium%20der%20Broye.md) | Reglement über die Beschwerdekommission am Interkantonalen Gymnasium der Broye |  | 2005-06-16 | 2005-06-16 |
