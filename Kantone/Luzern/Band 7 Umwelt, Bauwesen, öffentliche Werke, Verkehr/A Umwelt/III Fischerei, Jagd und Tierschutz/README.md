@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
+![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
 
 ## Bereiche
 
@@ -44,6 +44,7 @@
 | [174b](174b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Fischbach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Fischbach mit ihrer Einwohnergemeinde |  | 1990-09-18 | 1990-09-18 |
 | [174c](174c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Sch%C3%B6tz%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Schötz mit ihrer Einwohnergemeinde |  | 1993-09-14 | 1993-09-14 |
 | [174d](174d%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Egolzwil%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Egolzwil mit ihrer Einwohnergemeinde |  | 1993-09-14 | 1993-09-14 |
+| [174f](174f%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ufhusen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ufhusen mit ihrer Einwohnergemeinde |  | 2005-06-20 | 2005-06-20 |
 | [175a](175a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Ebersecken%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Ebersecken mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [175b](175b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Dagmersellen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Dagmersellen mit ihrer Einwohnergemeinde |  | 1990-05-15 | 1990-05-15 |
 | [175c](175c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Nebikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Nebikon mit ihrer Einwohnergemeinde |  | 1993-09-14 | 1993-09-14 |
