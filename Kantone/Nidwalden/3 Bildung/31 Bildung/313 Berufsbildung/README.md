@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -32,4 +32,5 @@
 | [313.22_Anhang](313.22_Anhang%20Vereinbarung%20zwischen%20den%20Kantonen%20und%20dem%20Schweizerischen%20Roten%20Kreuz%E2%80%A6%20%28Anhang%20-%20Anhang%20zu%20Ziff.%201.1%29.md) | Vereinbarung zwischen den Kantonen und dem Schweizerischen Roten Kreuz betreffend die berufliche Ausbildung des Pflegepersonals, des medizinisch-technischen und des medizinisch-therapeutischen Personals (Anhang: Anhang zu Ziff. 1.1) |  | 1976-05-20 | 1976-05-20 |
 | [313.264_Anhang](313.264_Anhang%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung (Anhang: Liste der Vereinbarungskantone zur Landwirtschaftlichen Schulgeldvereinbarung) | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
 | [313.52_Anhang](313.52_Anhang%20Interkantonale%20Fachschulvereinbarung%20%28Anhang%20-%20Liste%20der%20Vereinbarungskantone%2C%20FSV%29.md) | Interkantonale Fachschulvereinbarung (Anhang: Liste der Vereinbarungskantone) | FSV | 2001-06-06 | 2001-06-06 |
+| [313.71_Anhang](313.71_Anhang%20Vereinbarung%20der%20Innerschweizer%20Kantone%20%C3%BCber%20Ausbildungen%20f%C3%BCr%20Berufe%20des%20Gesundheitswesens%20%28Anhang%29.md) | Vereinbarung der Innerschweizer Kantone über Ausbildungen für Berufe des Gesundheitswesens (Anhang) |  | 2005-06-28 | 2005-06-28 |
 | [313.72_Anhang](313.72_Anhang%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%20der%20Hebammen-Grundausbildungen%20%28Anhang%29.md) | Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen (Anhang) |  | 1999-02-03 | 1999-02-03 |
