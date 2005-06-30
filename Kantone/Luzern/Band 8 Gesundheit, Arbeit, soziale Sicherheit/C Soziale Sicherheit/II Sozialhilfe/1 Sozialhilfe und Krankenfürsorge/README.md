@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [892](892%20Sozialhilfegesetz%20%28SHG%29.md) | Sozialhilfegesetz | SHG | 2005-02-01 | 2005-02-01 |
 | [893](893%20Reglement%20%C3%BCber%20den%20Unterst%C3%BCtzungsfonds%20f%C3%BCr%20Lungen-%20und%20Aidskranke.md) | Reglement über den Unterstützungsfonds für Lungen- und Aidskranke |  | 1997-01-01 | 1997-01-01 |
 | [894](894%20Gesetz%20%C3%BCber%20soziale%20Einrichtungen%20%28SEG%29.md) | Gesetz über soziale Einrichtungen | SEG | 2003-01-01 | 2003-07-01 |
+| [892a](892a%20Sozialhilfeverordnung%20%28SHV%29.md) | Sozialhilfeverordnung | SHV | 2005-07-01 | 2005-07-01 |
 | [892b](892b%20Kantonale%20Asylverordnung%20%28KAsylV%29.md) | Kantonale Asylverordnung | KAsylV | 2001-01-01 | 2001-01-01 |
 | [893c](893c%20Einf%C3%BChrungsgesetz%20zum%20Opferhilfegesetz%20des%20Bundes%20%28EGOHG%29.md) | Einführungsgesetz zum Opferhilfegesetz des Bundes | EGOHG | 1993-07-01 | 1993-07-01 |
 | [894a](894a%20Interkantonale%20Vereinbarung%20%C3%BCber%20Verg%C3%BCtungen%20an%20Betriebsdefizite%E2%80%A6%20%28Heimvereinbarung%29.md) | Interkantonale Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen | Heimvereinbarung | 1986-09-23 | 1986-09-23 |
