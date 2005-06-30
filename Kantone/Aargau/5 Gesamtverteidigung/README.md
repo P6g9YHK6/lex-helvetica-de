@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [51](51%20Gesamtverteidigung/) | Gesamtverteidigung – Katastrophenhilfe und Bevölkerungsschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Gesamtverteidigung/511%20Organisation/">511</a> Organisation – Wehrpflichtersatz (2)</details> |
+| [51](51%20Gesamtverteidigung/) | Gesamtverteidigung – Katastrophenhilfe und Bevölkerungsschutz | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="51%20Gesamtverteidigung/511%20Organisation/">511</a> Organisation – Wehrpflichtersatz (2)<br>📂 <a href="51%20Gesamtverteidigung/515%20Bev%C3%B6lkerungs-%20und%20Zivilschutz/">515</a> Bevölkerungs- und Zivilschutz (1)</details> |
 | [53](53%20Polizei/) | Polizei | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="53%20Polizei/530%20Bund/">530</a> Bund – Grenzwacht – Interkantonale Vereinbarungen (3)<br>📂 <a href="53%20Polizei/531%20Polizei/">531</a> Polizei (3)</details> |
 | [56](56%20Waffen%20und%20Munition/) | Waffen und Munition – Sprengstoffe | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="56%20Waffen%20und%20Munition/565%20Sprengstoffe/">565</a> Sprengstoffe (1)</details> |
 | [58](58%20Feuerwehr/) | Feuerwehr – Brandschutz | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="58%20Feuerwehr/581%20Feuerwehr/">581</a> Feuerwehr (2)<br>📂 <a href="58%20Feuerwehr/585%20Brandschutz/">585</a> Brandschutz (4)<br>📂 <a href="58%20Feuerwehr/587%20Kaminfeger/">587</a> Kaminfeger (1)</details> |
