@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [720.11](720.11%20Strassenverordnung.md) | Strassenverordnung |  | 2005-07-01 | 2005-07-01 |
 | [720.21](720.21%20Kantonsratsbeschluss%20betreffend%20%C3%9Cbernahme%20der%20Unterhaltspflicht%20der%20Engelbergerstrasse.md) | Kantonsratsbeschluss betreffend Übernahme der Unterhaltspflicht der Engelbergerstrasse |  | 1961-03-11 | 1961-03-11 ([OW OGS 1962, 068 - LB X, 327](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2929/pdf_file)) |
 | [720.3](720.3%20Gesetz%20%C3%BCber%20den%20Bau%20und%20Unterhalt%20der%20Kantonsstrassen%20%28Kantonsstrassengesetz%29.md) | Gesetz über den Bau und Unterhalt der Kantonsstrassen | Kantonsstrassengesetz | 1977-01-01 | 1977-01-01 |
 | [720.31](720.31%20Verordnung%20%C3%BCber%20die%20Strassenbeitr%C3%A4ge%20%28Strassenbeitragsverordnung%29.md) | Verordnung über die Strassenbeiträge | Strassenbeitragsverordnung | 2003-01-01 | 2003-01-01 |
