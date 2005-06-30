@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/de"
+version_date: "2005-07-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 4. November 2003)
+vom 12. Juni 1959 (Stand am 12. Juli 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -319,27 +319,28 @@ Amtshilfepflicht[^art_24-1]
 - c. die Steuerbehörden des Bundes, der Kantone, Bezirke, Kreise und Gemeinden;
 - d. die Zentrale Ausgleichsstelle AHV/IV;
 - e. die kantonalen IV-Stellen;
-- f. das Bundesamt für Militärversicherung;
-- g. die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz vom 20. März 1981[^art_24-2] über die Unfallversicherung;
+- f. die Militärversicherung[^art_24-2];
+- g. die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz vom 20. März 1981[^art_24-3] über die Unfallversicherung;
 - h. die Zivilschutzstellen der Gemeinden;
 - i. die kantonalen, regionalen und kommunalen Feuerwehrinstanzen;
-- j. die Betreibungs- und Konkursämter der Kantone.[^art_24-3]
+- j. die Betreibungs- und Konkursämter der Kantone.[^art_24-4]
 
-<sup>3</sup> Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflichten.[^art_24-4]
+<sup>3</sup> Der Bundesrat kann weitere Amtsstellen zur Amtshilfe nach Absatz 2 verpflichten.[^art_24-5]
 
-<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-5]
+<sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-6]
 
-<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.[^art_24-6]
+<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.[^art_24-7]
 
-<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.[^art_24-7]
+<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.[^art_24-8]
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
-[^art_24-2]: SR 832.20 
-[^art_24-3]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
-[^art_24-4]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-2]: Ausdruck gemäss Ziff. II Abs. 1 Bst. d des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881 2883; BBl 2004 2851). 
+[^art_24-3]: SR 832.20 
+[^art_24-4]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-5]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-6]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-7]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
+[^art_24-8]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ## Fünfter Abschnitt: Veranlagung und Rechtsmittel
 
@@ -397,11 +398,8 @@ Eröffnung der Veranlagungsverfügung[^art_28-1]
 
 <sup>2</sup> Ist der Aufenthalt eines Ersatzpflichtigen unbekannt oder befindet er sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.[^art_28-2]
 
-<sup>3</sup> …[^art_28-3]
-
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_28-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
-[^art_28-3]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). 
 
 ### Art. 29 <a id="art-29"></a>
 
