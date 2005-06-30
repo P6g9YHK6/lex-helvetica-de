@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [412.101.220.08](412.101.220.08%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Restaurationsangestellte-Restaurationsangestellter.md) | Verordnung über die berufliche Grundbildung Restaurationsangestellte/Restaurationsangestellter |  | 2005-01-01 | 2005-01-01 ([AS 2005 1039](https://fedlex.data.admin.ch/eli/oc/2005/129)) |
 | [412.101.220.09](412.101.220.09%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau-Fachmann%20Hauswirtschaft.md) | Verordnung über die berufliche Grundbildung Fachfrau/Fachmann Hauswirtschaft |  | 2005-01-01 | 2005-01-01 ([AS 2005 1097](https://fedlex.data.admin.ch/eli/oc/2005/144)) |
 | [412.101.220.10](412.101.220.10%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Informatiker-Informatikerin.md) | Verordnung über die berufliche Grundbildung Informatiker/Informatikerin |  | 2005-01-01 | 2005-01-01 ([AS 2005 1589](https://fedlex.data.admin.ch/eli/oc/2005/242)) |
+| [412.101.220.14](412.101.220.14%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fachfrau%20Betreuung-Fachmann%20Betreuung.md) | Verordnung über die berufliche Grundbildung Fachfrau Betreuung/Fachmann Betreuung |  | 2005-07-01 | 2005-07-01 ([AS 2005 2913](https://fedlex.data.admin.ch/eli/oc/2005/476)) |
 | [412.101.220.15](412.101.220.15%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Podologin-Podologe.md) | Verordnung des BBT vom 13. Mai 2005 über die berufliche Grundbildung Podologin/Podologe |  | 2005-06-01 | 2005-06-01 ([AS 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen |  | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
