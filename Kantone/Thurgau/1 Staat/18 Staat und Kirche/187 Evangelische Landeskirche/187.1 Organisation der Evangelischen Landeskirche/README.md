@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -25,4 +25,5 @@
 | [187.17](187.17%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Leistungen%20aus%20dem%20Zentralfonds%E2%80%A6.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden |  | 2003-01-01 | 2003-01-01 |
 | [187.171](187.171%20Verordnung%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20Leistungen%E2%80%A6%20%28Finanzausgleichsverordnung%29.md) | Verordnung der Evangelischen Synode des Kantons Thurgau über Leistungen aus dem Zentralfonds zu Gunsten von finanzschwachen Kirchgemeinden | Finanzausgleichsverordnung | 2003-01-01 | 2003-01-01 |
 | [187.181](187.181%20Reglement%20der%20Evangelischen%20Synode%20des%20Kantons%20Thurgau%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20diakonische%20Aufgaben.md) | Reglement der Evangelischen Synode des Kantons Thurgau über den Fonds für diakonische Aufgaben |  | 1999-07-01 | 1999-07-01 |
+| [187.182](187.182%20Reglement%20des%20Evangelischen%20Kirchenrates%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20M%C3%BCtter%20in%20Not.md) | Reglement des Evangelischen Kirchenrates über den Fonds für Mütter in Not |  | 2005-07-01 | 2005-07-01 |
 | [187.19](187.19%20Verordnung%20des%20Evangelischen%20Kirchenrates%20des%20Kantons%20Thurgau%20%C3%BCber%20die%20Verwaltung%E2%80%A6.md) | Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen |  | 2003-01-01 | 2003-01-01 |
