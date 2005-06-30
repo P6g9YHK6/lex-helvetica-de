@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [922.14](922.14%20Verordnung%20%C3%BCber%20die%20Jagd%20auf%20das%20Wildschwein%20%282000%29.md) | Verordnung über die Jagd auf das Wildschwein |  | 2000-08-01 | - |
 | [922.142](922.142%20Verordnung%20%C3%BCber%20die%20besonderen%20Rechte%20der%20Schweisshundef%C3%BChrer.md) | Verordnung über die besonderen Rechte der Schweisshundeführer |  | 2004-07-01 | 2004-07-01 |
 | [922.17](922.17%20Verordnung%20%C3%BCber%20die%20Wildschutzgebiete.md) | Verordnung über die Wildschutzgebiete |  | 2004-07-01 | 2004-07-01 |
+| [922.171](922.171%20Verordnung%20%C3%BCber%20die%20Regulierung%20des%20Steinwildbestands%20im%20Jahr%202011.md) | Verordnung über die Regulierung des Steinwildbestands im Jahr 2011 |  | 2005-07-01 | 2005-07-01 |
 | [922.181](922.181%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Fahrzeugen%20durch%20die%20J%C3%A4ger.md) | Verordnung über die Benützung von Fahrzeugen durch die Jäger |  | 2003-01-01 | 2003-01-01 |
 | [922.21](922.21%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20die%20Tier-%20und%20Pflanzenwelt%20und%20%C3%BCber%20die%20Jagd%E2%80%A6%20%28AufsV%29.md) | Verordnung über die Aufsicht über die Tier- und Pflanzenwelt und über die Jagd und die Fischerei | AufsV | 2004-01-01 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
 | [922.212](922.212%20Verordnung%20ILFD%20%C3%BCber%20die%20Aufsichtsregionen%20f%C3%BCr%20die%20Tier-%20und%20Pflanzenwelt%2C%20die%20Jagd%E2%80%A6.md) | Verordnung ILFD über die Aufsichtsregionen für die Tier- und Pflanzenwelt, die Jagd und die Fischerei |  | 2005-01-01 | 2005-01-01 |
