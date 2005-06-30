@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [811](811%20Allgemeines/) | Allgemeines | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Allgemeines/811.9%20Geb%C3%BChrentarife/">811.9</a> Gebührentarife (2)<br>📄 <a href="811%20Allgemeines/811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md">811.011</a> Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen<br>📄 <a href="811%20Allgemeines/811.05%20Verordnung%20%C3%BCber%20Forschungsuntersuchungen%20am%20Menschen%20%28Forschungsverordnung%2C%20FoV%29.md">811.05</a> Verordnung über Forschungsuntersuchungen am Menschen<br>📄 <a href="811%20Allgemeines/811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md">811.06</a> Verordnung über Sterbehilfe und Todesfeststellung</details> |
+| [811](811%20Allgemeines/) | Allgemeines | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Allgemeines/811.1%20Gesundheitsfachpersonen/">811.1</a> Gesundheitsfachpersonen (1)<br>📂 <a href="811%20Allgemeines/811.9%20Geb%C3%BChrentarife/">811.9</a> Gebührentarife (2)<br>📄 <a href="811%20Allgemeines/811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md">811.011</a> Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen<br>📄 <a href="811%20Allgemeines/811.05%20Verordnung%20%C3%BCber%20Forschungsuntersuchungen%20am%20Menschen%20%28Forschungsverordnung%2C%20FoV%29.md">811.05</a> Verordnung über Forschungsuntersuchungen am Menschen<br>📄 <a href="811%20Allgemeines/811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md">811.06</a> Verordnung über Sterbehilfe und Todesfeststellung</details> |
 | [812](812%20Spitalwesen/) | Spitalwesen | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="812%20Spitalwesen/812.2%20%C3%96ffentliche%20Spit%C3%A4ler%20und%20Spitalberufsschulen/">812.2</a> Öffentliche Spitäler und Spitalberufsschulen (1)<br>📂 <a href="812%20Spitalwesen/812.5%20Psychiatrische%20Kliniken/">812.5</a> Psychiatrische Kliniken (3)</details> |
 | [813](813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/) | Heilmittel, Betäubungsmittel, Chemikalien | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="813%20Heilmittel%2C%20Bet%C3%A4ubungsmittel%2C%20Chemikalien/813.1%20Allgemeines/">813.1</a> Allgemeines (5)</details> |
 | [815](815%20Krankheitsbek%C3%A4mpfung/) | Krankheitsbekämpfung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="815%20Krankheitsbek%C3%A4mpfung/815.1%20%C3%9Cbertragbare%20Krankheiten/">815.1</a> Übertragbare Krankheiten (2)</details> |
