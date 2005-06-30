@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [143.1](143.1%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
+| [143.2](143.2%20Besoldungsverordnung%20%28BesV%29.md) | Besoldungsverordnung | BesV | 2005-07-01 | 2005-07-01 |
+| [143.20](143.20%20Verordnung%20%C3%BCber%20den%20Staatsdienst.md) | Verordnung über den Staatsdienst |  | 2005-07-01 | 2005-07-01 |
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.22](143.22%20Arbeitszeitverordnung.md) | Arbeitszeitverordnung |  | 1997-07-01 | 1997-07-01 |
 | [143.41](143.41%20Regierungsbeschluss%20%C3%BCber%20die%20Anpassung%20der%20Besoldung%20der%20Mittelschul-Lehrkr%C3%A4fte%20und%20der%20Dozierenden%E2%80%A6.md) | Regierungsbeschluss über die Anpassung der Besoldung der Mittelschul-Lehrkräfte und der Dozierenden der Pädagogischen Hochschule auf das Jahr 2004 |  | 2004-01-01 | 2004-01-01 |
