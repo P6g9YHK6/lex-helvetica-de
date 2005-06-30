@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700.2](700.2%20Verordnung%20%C3%BCber%20die%20n%C3%A4here%20Umschreibung%20der%20Begriffe%20und%20Inhalte%E2%80%A6%20%28Allgemeine%20Bauverordnung%29.md) | Verordnung über die nähere Umschreibung der Begriffe und Inhalte der baurechtlichen Institute sowie über die Mess- und Berechnungsweisen | Allgemeine Bauverordnung | 2004-01-01 | 2004-01-01 |
+| [700.21](700.21%20Verordnung%20%C3%BCber%20die%20ordentlichen%20technischen%20und%20%C3%BCbrigen%E2%80%A6%20%28Besondere%20Bauverordnung%20I%3B%20BBV%20I%29.md) | Verordnung über die ordentlichen technischen und übrigen Anforderungen an Bauten, Anlagen, Ausstattungen und Ausrüstungen | Besondere Bauverordnung I; BBV I | 2005-07-01 | 2005-07-01 |
 | [700.211](700.211%20Befreiung%20von%20l%C3%BCftungstechnischen%20Anlagen%20von%20der%20Pflicht%20zur%20Nachr%C3%BCstung%E2%80%A6%20%28WDV%29.md) | Befreiung von lüftungstechnischen Anlagen von der Pflicht zur Nachrüstung mit Wärmerückgewinnungseinrichtungen | WDV | 1997-07-22 | 1997-07-22 |
 | [700.22](700.22%20Verordnung%20%C3%BCber%20die%20Versch%C3%A4rfung%20oder%20die%20Milderung%20von%20Bauvorschriften%E2%80%A6%20%28Besondere%20Bauverordnung%20II%29.md) | Verordnung über die Verschärfung oder die Milderung von Bauvorschriften für besondere Bauten und Anlagen | Besondere Bauverordnung II | 1997-10-01 | 1997-10-01 |
 | [700.3](700.3%20Verordnung%20%C3%BCber%20die%20private%20Inanspruchnahme%20%C3%B6ffentlichen%20staatlichen%E2%80%A6%20%28Sondergebrauchsverordnung%29.md) | Verordnung über die private Inanspruchnahme öffentlichen staatlichen Grundes | Sondergebrauchsverordnung | 1996-06-01 | 1996-06-01 |
