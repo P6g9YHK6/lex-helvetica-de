@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [405.101](405.101%20Reglement%20f%C3%BCr%20die%20Direktion%20der%20obligatorischen%20Schulen.md) | Reglement für die Direktion der obligatorischen Schulen |  | 2002-08-01 | 2002-08-01 |
 | [405.200](405.200%20Reglement%20%C3%BCber%20die%20Anstellungsbedingungen%20des%20Lehrpersonals%20der%20Primar-%2C%20der%20Sekundar%E2%80%A6.md) | Reglement über die Anstellungsbedingungen des Lehrpersonals der Primar-, der Sekundar- und der Mittelschulen |  | 1963-09-01 | 1963-09-01 |
 | [405.3](405.3%20Gesetz%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20obligatorischen%20Schulzeit%20und%20der%20allgemeinen%E2%80%A6%20%28GBOS%29.md) | Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule | GBOS | 1996-01-01 | 1996-01-01 |
+| [405.301](405.301%20Verordnung%20%C3%BCber%20die%20Besoldung%20des%20Lehrpersonals%20der%20Primar-%2C%20Orientierungs-%20und%20Mittelschulen.md) | Verordnung über die Besoldung des Lehrpersonals der Primar-, Orientierungs- und Mittelschulen |  | 2005-07-01 | 2005-07-01 |
