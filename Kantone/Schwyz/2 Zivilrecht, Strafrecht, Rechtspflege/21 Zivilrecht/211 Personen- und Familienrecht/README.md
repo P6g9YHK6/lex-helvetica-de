@@ -2,11 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.111](211.111%20Kantonale%20Zivilstandsverordnung.md) | Kantonale Zivilstandsverordnung |  | 2004-01-01 | 2004-01-01 |
+| [211.210](211.210%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-07-01 | 2005-07-01 |
+| [211.210.1](211.210.1%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-07-01 | 2005-07-01 |
 | [211.311](211.311%20Regierungsratsbeschluss%20%C3%BCber%20die%20Aufbewahrung%20und%20Anlage%20von%20M%C3%BCndelverm%C3%B6gen%20bei%20Banken.md) | Regierungsratsbeschluss über die Aufbewahrung und Anlage von Mündelvermögen bei Banken |  | 2003-01-01 | 2003-01-01 |
