@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.100](153.100%20Gesetz%20betreffend%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%E2%80%A6%20%28Organisationsgesetz%29.md) | Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt | Organisationsgesetz | 2005-07-01 | 2005-07-01 |
 | [153.115](153.115%20Weisung%20betreffend%20Ausrichtung%20von%20Sitzungsgeldern%20%28VEKo%29.md) | Weisung betreffend Ausrichtung von Sitzungsgeldern | VEKo | 2004-07-11 | 2004-07-11 |
 | [153.125](153.125%20Verordnung%20%C3%BCber%20die%20versuchsweise%20Einf%C3%BChrung%20der%20%C2%ABwirkungsorientierten%20Verwaltungsf%C3%BChrung%C2%BB%E2%80%A6%20%28%C2%ABPuMa%C2%BB%29.md) | Verordnung über die versuchsweise Einführung der «wirkungsorientierten Verwaltungsführung» in der kantonalen Verwaltung («PuMa») |  | 1998-01-01 | 1998-01-01 |
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
@@ -16,6 +17,7 @@
 | [153.290](153.290%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20%28Video%C3%BCberwachungsverordnung%29.md) | Verordnung über die Videoüberwachung | Videoüberwachungsverordnung | 2005-02-01 | 2005-02-01 |
 | [153.320](153.320%20Verordnung%20zur%20Informatiksicherheit%20%28ISV%29.md) | Verordnung zur Informatiksicherheit | ISV | 2002-04-28 | 2002-04-28 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
+| [153.400](153.400%20Verordnung%20betreffend%20das%20Gleichstellungsb%C3%BCro%20und%20den%20Frauenrat%20Basel-Stadt.md) | Verordnung betreffend das Gleichstellungsbüro und den Frauenrat Basel-Stadt |  | 2005-07-01 | 2005-07-01 |
 | [153.600](153.600%20Gesetz%20%C3%BCber%20das%20Archivwesen%20%28Archivgesetz%29.md) | Gesetz über das Archivwesen | Archivgesetz | 2005-02-27 | 2005-02-27 |
 | [153.610](153.610%20Verordnung%20%C3%BCber%20die%20Registraturen%20und%20das%20Archivieren%20%28Registratur-%20und%20Archivierungsverordnung%29.md) | Verordnung über die Registraturen und das Archivieren | Registratur- und Archivierungsverordnung | 1998-11-01 | 1998-11-01 |
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |

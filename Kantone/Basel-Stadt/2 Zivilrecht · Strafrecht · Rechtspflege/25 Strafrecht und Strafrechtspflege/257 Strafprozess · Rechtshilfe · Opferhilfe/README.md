@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [257.100](257.100%20Strafprozessordnung%20des%20Kantons%20Basel-Stadt%20%28EG%20StPO%29.md) | Strafprozessordnung des Kantons Basel-Stadt | EG StPO | 2003-06-29 | 2003-06-29 |
+| [257.110](257.110%20Verordnung%20%C3%BCber%20die%20Verfolgung%20von%20Straftaten%20im%20Verzeigungsverfahren.md) | Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren |  | 2005-07-01 | 2005-07-01 |
 | [257.120](257.120%20Verordnung%20%C3%BCber%20die%20Befugnisse%20innerhalb%20der%20Staatsanwaltschaft.md) | Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft |  | 1998-01-01 | 1998-01-01 |
 | [257.130](257.130%20Verordnung%20%C3%BCber%20die%20erkennungsdienstliche%20Behandlung%20gem%C3%A4ss%20%C2%A7%2076%20der%20Strafprozessordnung.md) | Verordnung über die erkennungsdienstliche Behandlung gemäss § 76 der Strafprozessordnung |  | 1998-01-01 | 1998-01-01 |
 | [257.500](257.500%20Gesetz%20%C3%BCber%20die%20Jugendstrafrechtspflege%20%28EG%20JStPO%29.md) | Gesetz über die Jugendstrafrechtspflege | EG JStPO | 1999-10-01 | 1999-10-01 |
