@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.41](153.41%20Gesetz%20%C3%BCber%20die%20kantonalen%20Pensionskassen%20%28PKG%29.md) | Gesetz über die kantonalen Pensionskassen | PKG | 2005-07-01 | 2005-07-01 |
 | [153.411.104](153.411.104%20Teilliquidationsreglement.md) | Teilliquidationsreglement |  | 2000-01-01 | 2000-01-01 |
 | [153.411.107](153.411.107%20Reglement%20Nr.%207%2C%20Hypothekardarlehen.md) | Reglement Nr. 7, Hypothekardarlehen |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20Reglement%20Nr.%208%2C%20Einkauf.md) | Reglement Nr. 8, Einkauf |  | 1995-01-01 | 1995-01-01 |
