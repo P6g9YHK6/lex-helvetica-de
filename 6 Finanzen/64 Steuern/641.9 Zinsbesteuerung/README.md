@@ -1,0 +1,11 @@
+# 📂 SR 641.9: Zinsbesteuerung
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [641.912.11](641.912.11%20Verordnung%20des%20EFD%20%C3%BCber%20die%20Verzinsung%20ausstehender%20EU-Steuerr%C3%BCckbehaltsbetr%C3%A4ge.md) | Verordnung des EFD vom 14. Juni 2005 über die Verzinsung ausstehender EU-Steuerrückbehaltsbeträge |  | 2005-07-01 | 2005-07-01 ([AS 2005 2349](https://fedlex.data.admin.ch/eli/oc/2005/405)) |
