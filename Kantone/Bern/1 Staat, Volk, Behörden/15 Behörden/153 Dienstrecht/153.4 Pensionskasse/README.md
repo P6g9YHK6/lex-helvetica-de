@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [153.41](153.41%20Gesetz%20%C3%BCber%20die%20Bernische%20Pensionskasse%20%28BPKG%29.md) | Gesetz über die Bernische Pensionskasse | BPKG | 2005-07-01 | 2005-07-01 |
 | [153.411.104](153.411.104%20Reglement%20Nr.%204%2C%20Vorbezug%20oder%20Verpf%C3%A4ndung%20zur%20Finanzierung%20von%20Wohneigentum%20zum%20eigenen%20Bedarf%E2%80%A6.md) | Reglement Nr. 4, Vorbezug oder Verpfändung zur Finanzierung von Wohneigentum zum eigenen Bedarf, Übertragungen bei Ehescheidung: Leistungskürzung und Wiedereinkauf |  | 2000-01-01 | 2000-01-01 |
 | [153.411.107](153.411.107%20Reglement%20Nr.%207%2C%20Hypothekardarlehen.md) | Reglement Nr. 7, Hypothekardarlehen |  | 1999-03-01 | 1999-03-01 |
 | [153.411.108](153.411.108%20Reglement%20Nr.%208%2C%20Einkauf.md) | Reglement Nr. 8, Einkauf |  | 1995-01-01 | 1995-01-01 |
