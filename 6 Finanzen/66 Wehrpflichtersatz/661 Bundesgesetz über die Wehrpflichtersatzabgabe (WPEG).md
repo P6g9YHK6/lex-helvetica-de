@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/de"
+version_date: "2005-07-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 4. November 2003)
+vom 12. Juni 1959 (Stand am 12. Juli 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -317,8 +317,8 @@ Zuständigkeit
 - c. die Steuerbehörden des Bundes, der Kantone, Bezirke, Kreise und Gemeinden;
 - d. die Zentrale Ausgleichsstelle AHV/IV;
 - e. die kantonalen IV-Stellen;
-- f. das Bundesamt für Militärversicherung;
-- g. die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz vom 20. März 1981<sup>64</sup> über die Unfallversicherung;
+- f. die Militärversicherung<sup>64</sup>;
+- g. die Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz vom 20. März 1981<sup>65</sup> über die Unfallversicherung;
 - h. die Zivilschutzstellen der Gemeinden;
 - i. die kantonalen, regionalen und kommunalen Feuerwehrinstanzen;
 - j. die Betreibungs- und Konkursämter der Kantone.[^art_24-1]
@@ -327,29 +327,30 @@ Zuständigkeit
 
 <sup>4</sup> Es sind alle Daten weiterzugeben, die zur Feststellung der Ersatzpflicht, zur Ersatzbefreiung, zur Erhebung, zum Bezug und zur Rückerstattung der Ersatzabgaben notwendig sind, namentlich Personalien, Angaben des militärischen und zivildienstlichen Kontrollwesens, Steuerfaktoren, Angaben für die Ersatzermässigung und Angaben über die Gesundheit.[^art_24-3]
 
-<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.[^art_24-4]
-
 <sup>63</sup> Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913).
 
-<sup>64</sup> SR 832.20
+<sup>64</sup> Ausdruck gemäss Ziff. II Abs. 1 Bst. d des BG vom 18. März 2005 über die Übertragung der Führung der Militärversicherung an die SUVA, in Kraft seit 1. Juli 2005 (AS 2005 2881 2883; BBl 2004 2851).
 
-<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.<sup>69</sup>
+<sup>65</sup> SR 832.20
+
+<sup>5</sup> Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern übermittelt.<sup>69</sup>
+
+<sup>6</sup> Personendaten und die zu ihrer Bearbeitung verwendeten Einrichtungen wie Datenträger, EDV-Programme und Programmdokumentationen sind vor unbefugtem Verwenden, Verändern oder Zerstören sowie vor Diebstahl zu schützen.<sup>70</sup>
 
 [^art_24-1]: Fassung gemäss Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-2]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 [^art_24-3]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
-[^art_24-4]: Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ## Fünfter Abschnitt: Veranlagung und Rechtsmittel
 
-### Art. 25<sup>70</sup> <a id="art-25"></a>
+### Art. 25<sup>71</sup> <a id="art-25"></a>
 
 Veranlagungsjahr
 
 <sup>1</sup> Die Ersatzabgabe wird jährlich veranlagt:
 
 - a. bei im Inland wohnhaften Ersatzpflichtigen;
-- b.<sup>71</sup> bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.
+- b.<sup>72</sup> bei Wehrpflichtigen, die im Ausland wohnen, sich jedoch militärisch oder zivildienstlich in der Schweiz anzumelden und ihre dienstlichen Obliegenheiten zu erfüllen haben.
 
 <sup>2</sup> Veranlagungsjahr ist in der Regel das auf das Ersatzjahr folgende Kalenderjahr.
 
@@ -365,21 +366,23 @@ Veranlagungsjahr
 
 <sup>2</sup> Die Ersatzabgabe wird nach den Grundlagen der direkten Bundessteuer veranlagt, wenn der Ersatzpflichtige diese Steuer für das ganze Ersatzjahr vom Gesamteinkommen zu bezahlen hat.[^art_26-1]
 
-<sup>3</sup> Die Ersatzabgabe der übrigen Ersatzpflichtigen wird auf den Grundlagen der kantonalen Steuern veranlagt.[^art_26-2]
-
-<sup>4</sup> Lässt sich die Ersatzabgabe nicht nach den Absätzen 2 oder 3 festsetzen, so wird sie aufgrund einer besonderen Ersatzabgabe-Erklärung veranlagt.[^art_26-3]
-
 <sup>69</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 
 - 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
 
-<sup>70</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+<sup>70</sup> Eingefügt durch Ziff. VI 5 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
 
-<sup>71</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+- 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+
+<sup>71</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
+<sup>72</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+
+<sup>3</sup> Die Ersatzabgabe der übrigen Ersatzpflichtigen wird auf den Grundlagen der kantonalen Steuern veranlagt.<sup>75</sup>
+
+<sup>4</sup> Lässt sich die Ersatzabgabe nicht nach den Absätzen 2 oder 3 festsetzen, so wird sie aufgrund einer besonderen Ersatzabgabe-Erklärung veranlagt.<sup>76</sup>
 
 [^art_26-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
-[^art_26-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
-[^art_26-3]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 
 ### Art. 27 Veranlagungspflichten <a id="art-27"></a>
 
@@ -397,6 +400,10 @@ Veranlagungsjahr
 <sup>2</sup> Ist der Aufenthalt eines Ersatzpflichtigen unbekannt oder befindet er sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so kann ihm eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im kantonalen Amtsblatt eröffnet werden.[^art_28-2]
 
 <sup>3</sup> …[^art_28-3]
+
+<sup>75</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
+<sup>76</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 
 [^art_28-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 [^art_28-2]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
@@ -432,11 +439,10 @@ Veranlagungsjahr
 
 <sup>2bis</sup> Spruch- und Kanzleigebühren sowie Parteientschädigungen richten sich nach kantonalem Recht.[^art_31-2]
 
-<sup>3</sup> Die Entscheidungen der kantonalen Rekurskommissionen können gemäss Bundesrechtspflegegesetz[^art_31-3] innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
+<sup>3</sup> Die Entscheidungen der kantonalen Rekurskommissionen können gemäss Bundesrechtspflegegesetz<sup>84</sup> innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
 
 [^art_31-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_31-2]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
-[^art_31-3]: SR 173.110 
 
 ## Sechster Abschnitt: Bezug der Ersatzabgabe
 
@@ -470,6 +476,8 @@ Provisorischer und definitiver Bezug
 <sup>2</sup> Provisorisch bezogene Abgaben werden auf die gemäss definitiver Veranlagung geschuldeten Abgaben angerechnet.
 
 <sup>3</sup> Zu wenig bezahlte Beträge werden nachgefordert, zu viel bezahlte Beträge zurückbezahlt. Für die Verzinsung gelten die Bestimmungen über die direkte Bundessteuer.
+
+<sup>84</sup> SR 173.110
 
 [^art_32a-1]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
@@ -547,14 +555,13 @@ Rückforderung irrtümlich bezahlter Ersatzabgaben
 - b.[^art_36-1]  wenn der Ersatzpflichtige keinen Wohnsitz im Inland hat und den militärischen und zivildienstlichen oder ersatzrechtlichen Vorschriften für Landesabwesende zuwiderhandelt;
 - c. wenn der Ersatzpflichtige Anstalten trifft, seinen Wohnsitz im Inland aufzugeben.
 
-<sup>2</sup> Die Sicherstellungsverfügung hat anzugeben: den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 und steht einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^art_36-2] gleich. Die Arrestaufhebungsklage ist nicht gegeben.
+<sup>2</sup> Die Sicherstellungsverfügung hat anzugeben: den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 und steht einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes<sup>96</sup> gleich. Die Arrestaufhebungsklage ist nicht gegeben.
 
 <sup>3</sup> Die Sicherstellungsverfügung kann innert 30 Tagen nach der Eröffnung mit der Verwaltungsgerichtsbeschwerde an das Bundesgericht weitergezogen werden. Die Beschwerde hemmt die Vollstreckung nicht.
 
 [^art_36-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
-[^art_36-2]: SR 281.1 
 
-### Art. 37<sup>96</sup> <a id="art-37"></a>
+### Art. 37<sup>97</sup> <a id="art-37"></a>
 
 Stundung und Erlass
 
@@ -578,9 +585,11 @@ Stundung und Erlass
 
 Mit der Unterbrechung beginnt die Frist von neuem.
 
-<sup>4</sup> Durch Stillstand und Unterbrechung kann die Verjährung um nicht mehr als fünf Jahre hinausgeschoben werden.
+<sup>96</sup> SR 281.1
 
-<sup>96</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+<sup>97</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
+<sup>4</sup> Durch Stillstand und Unterbrechung kann die Verjährung um nicht mehr als fünf Jahre hinausgeschoben werden.
 
 [^art_38-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_38-2]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
@@ -589,9 +598,9 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 ### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.<sup>100</sup>
+<sup>1</sup> Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.<sup>101</sup>
 
-<sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.<sup>101</sup>
+<sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.<sup>102</sup>
 
 <sup>3</sup> Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.[^art_39-1]
 
@@ -609,15 +618,15 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit Gefängnis oder mit Busse bestraft.
 
+<sup>101</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
+
+<sup>102</sup> Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+
 [^art_40-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
 ### Art. 41 Hinterziehung <a id="art-41"></a>
 
 <sup>1</sup> Wer vorsätzlich eine Ersatzabgabe hinterzieht oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschafft, wird, ohne Rücksicht auf eine Bestrafung wegen Abgabebetrug, mit Busse bis zum Dreifachen der vorenthaltenen Ersatzabgabe bestraft.
-
-<sup>100</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-
-<sup>101</sup> Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 
 <sup>2</sup> Bei fahrlässiger Begehung ist die Strafe Busse bis zum Betrag der vorenthaltenen Ersatzabgabe.
 
@@ -627,7 +636,7 @@ Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde 
 
 <sup>5</sup> Der Ersatzpflichtige hat die zu Unrecht nicht erhobene oder zu Unrecht zurückerstattete oder erlassene Ersatzabgabe ohne Rücksicht auf die Strafbarkeit einer bestimmten Person nachzubezahlen. Die Nachforderung wird durch Veranlagungsverfügung geltend gemacht, unter Vorbehalt von Einsprache und Beschwerde.
 
-### Art. 42<sup>106</sup> <a id="art-42"></a>
+### Art. 42<sup>107</sup> <a id="art-42"></a>
 
 ### Art. 43 Ordnungswidrigkeiten <a id="art-43"></a>
 
@@ -635,7 +644,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### Art. 44 Verfolgung und Beurteilung <a id="art-44"></a>
 
-<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247– 253 und 258–278<sup>bis</sup> des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934<sup>107</sup>.<sup>108</sup>
+<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247– 253 und 258–278<sup>bis</sup> des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934<sup>108</sup>.<sup>109</sup>
 
 <sup>2</sup> Für die Beurteilung ist die kantonale Behörde für die Wehrpflichtersatzabgabe zuständig, wenn die Voraussetzungen für die Verhängung einer Freiheitsstrafe nicht erfüllt sind. Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten der ordentlichen Strafverfolgungsbehörde.[^art_44-1]
 
@@ -643,11 +652,11 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 <sup>4</sup> Wird die gerichtliche Beurteilung rechtzeitig verlangt, so überweist die Verwaltung die Akten dem Strafrichter. Wird die gerichtliche Beurteilung nicht rechtzeitig verlangt, so steht die Strafverfügung einem rechtskräftigen Urteil gleich.
 
-<sup>106</sup> Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
+<sup>107</sup> Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
 
-<sup>107</sup> SR 312.0
+<sup>108</sup> SR 312.0
 
-<sup>108</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
+<sup>109</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 
 [^art_44-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
