@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [700.2](700.2%20Allgemeine%20Bauverordnung%20%28ABV%29.md) | Allgemeine Bauverordnung | ABV | 2004-01-01 | 2004-01-01 |
+| [700.21](700.21%20Besondere%20Bauverordnung%20I%20%28BBV%20I%29.md) | Besondere Bauverordnung I | BBV I | 2005-07-01 | 2005-07-01 |
 | [700.211](700.211%20W%C3%A4rmed%C3%A4mmvorschriften%20%28WDV%29.md) | Wärmedämmvorschriften | WDV | 1997-07-22 | 1997-07-22 |
 | [700.22](700.22%20Besondere%20Bauverordnung%20II%20%28BBV%20II%29.md) | Besondere Bauverordnung II | BBV II | 1997-10-01 | 1997-10-01 |
 | [700.3](700.3%20Sondergebrauchsverordnung%20%28SGV%29.md) | Sondergebrauchsverordnung | SGV | 1996-06-01 | 1996-06-01 |
