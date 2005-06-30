@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [154.11](154.11%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Gemeinwesen%2C%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten | Verantwortlichkeitsgesetz | 1999-10-30 | 1999-10-30 |
+| [154.211](154.211%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20des%20Staatspersonals%20%28Personalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals | Personalverordnung | 2005-07-01 | 2005-07-01 |
 | [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
 | [154.219](154.219%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20und%20Zuteilung%20von%20Parkpl%C3%A4tzen%E2%80%A6%20%28Parkplatzverordnung%2C%20PPV%29.md) | Reglement über die Bewirtschaftung und Zuteilung von Parkplätzen in der kantonalen Verwaltung | Parkplatzverordnung, PPV | 2005-01-01 | 2005-01-01 |
