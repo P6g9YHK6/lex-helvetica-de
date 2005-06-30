@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [215.341](215.341%20Gesetz%20%C3%BCber%20die%20amtliche%20Vermessung%20%28AVG%29.md) | Gesetz über die amtliche Vermessung | AVG | 1996-09-01 | 1996-09-01 |
 | [215.341.1](215.341.1%20Kantonale%20Verordnung%20%C3%BCber%20die%20amtliche%20Vermessung%20%28KVAV%29.md) | Kantonale Verordnung über die amtliche Vermessung | KVAV | 2005-04-01 | 2005-04-01 |
+| [215.341.2](215.341.2%20Geodatenverordnung%20%28GeoV%29.md) | Geodatenverordnung | GeoV | 2005-07-01 | 2005-07-01 |

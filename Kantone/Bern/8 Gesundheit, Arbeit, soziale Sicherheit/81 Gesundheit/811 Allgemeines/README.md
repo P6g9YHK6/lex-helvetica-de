@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [811.1](811.1%20Gesundheitsfachpersonen/) | Gesundheitsfachpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.1%20Gesundheitsfachpersonen/811.123%20Verordnung%20%C3%BCber%20die%20Anstellungsverh%C3%A4ltnisse%20des%20%C3%A4rztlichen%20Spitalpersonals%20%28AAOPV%29.md">811.123</a> Verordnung über die Anstellungsverhältnisse des ärztlichen Spitalpersonals</details> |
 | [811.9](811.9%20Geb%C3%BChrentarife/) | Gebührentarife | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.9%20Geb%C3%BChrentarife/811.922%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20%C3%84rztinnen%20und%20%C3%84rzte%E2%80%A6%20%28%C3%84rzteentsch%C3%A4digungsverordnung%3B%20VEA%29.md">811.922</a> Verordnung über die Entschädigung der Ärztinnen und Ärzte für Leistungen im Auftrag der Gesundheits- und Fürsorgedirektion und der Gerichtsbehörden<br>📄 <a href="811.9%20Geb%C3%BChrentarife/811.941%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungsans%C3%A4tze%20f%C3%BCr%20Verrichtungen%20der%20Tier%C3%A4rzte%20%28ETV%29.md">811.941</a> Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte</details> |
 
 ## Erlasse
