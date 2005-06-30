@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 97](https://img.shields.io/badge/Erlasse-97-A3261F)
+![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
 
 ## Bereiche
 
@@ -17,6 +17,7 @@
 | [126.1](126.1%20Gesetz%20%C3%BCber%20das%20Staatspersonal%20%28StPG%29.md) | Gesetz über das Staatspersonal | StPG | 1996-01-01 | 2005-01-01 |
 | [126.161](126.161%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20der%20Staatsbediensteten.md) | Verordnung über die Bearbeitung von Personendaten der Staatsbediensteten |  | 1995-01-01 | 2003-01-01 |
 | [126.2](126.2%20Verordnung%20zum%20Gesetz%20%C3%BCber%20das%20Staatspersonal.md) | Verordnung zum Gesetz über das Staatspersonal |  | 2002-09-27 | 2002-09-27 |
+| [126.3](126.3%20Gesamtarbeitsvertrag%20%28GAV%29.md) | Gesamtarbeitsvertrag | GAV | 2005-07-01 | 2005-07-01 |
 | [126.321](126.321%20Weisung%20%C3%BCber%20die%20Leistung%20des%20Amtsgel%C3%BCbdes.md) | Weisung über die Leistung des Amtsgelübdes |  | 1989-06-15 | 1989-06-15 |
 | [126.342.2](126.342.2%20Verordnung%20%C3%BCber%20die%20Arbeitszeit%20des%20Personals%20des%20Kantonsspitals%20Olten%20und%20der%20Kantonalen%E2%80%A6.md) | Verordnung über die Arbeitszeit des Personals des Kantonsspitals Olten und der Kantonalen Psychiatrischen Klinik |  | 1997-02-01 | 1997-02-01 |
 | [126.345](126.345%20Verordnung%20%C3%BCber%20die%20gleitende%20Arbeitszeit.md) | Verordnung über die gleitende Arbeitszeit |  | 2000-01-01 | 2000-01-01 |
