@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [122.0.17](122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md) | Verordnung über die Staatsratssitzungen | SRSVV | 1996-07-01 | 1996-07-01 |
 | [122.0.31](122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md) | Reglement der Konferenz der Generalsekretäre |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.4](122.0.4%20Gesetz%20zur%20Anpassung%20der%20kantonalen%20Gesetzgebung%20an%20das%20SVOG.md) | Gesetz zur Anpassung der kantonalen Gesetzgebung an das SVOG |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [122.0.52](122.0.52%20Verordnung%20%C3%BCber%20die%20Websites%20des%20Staates.md) | Verordnung über die Websites des Staates |  | 2005-07-01 | 2005-07-01 |
