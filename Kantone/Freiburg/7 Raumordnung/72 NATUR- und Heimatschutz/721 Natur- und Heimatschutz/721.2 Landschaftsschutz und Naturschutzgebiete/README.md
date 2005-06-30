@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [721.2.31](721.2.31%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20P%C3%A9rolles-Sees.md) | Reglement betreffend das Naturschutzgebiet des Pérolles-Sees |  | 1983-05-31 | 2004-01-01 ([FR 2003_188](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3061/pdf_file)) |
-| [721.2.51](721.2.51%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement betreffend das Naturschutzgebiet des Vanil-Noir |  | 1983-01-11 | 2003-01-01 ([FR 2003_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2791/pdf_file)) |
+| [721.2.31](721.2.31%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20P%C3%A9rolles-Sees.md) | Reglement betreffend das Naturschutzgebiet des Pérolles-Sees |  | 1983-05-31 | 2005-07-01 ([FR 2005_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2027/pdf_file)) |
+| [721.2.51](721.2.51%20Reglement%20betreffend%20das%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement betreffend das Naturschutzgebiet des Vanil-Noir |  | 1983-01-11 | 2005-07-01 ([FR 2005_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2027/pdf_file)) |
 | [721.2.512](721.2.512%20Reglement%20%C3%BCber%20die%20freiwilligen%20Aufseher%20im%20Naturschutzgebiet%20des%20Vanil-Noir.md) | Reglement über die freiwilligen Aufseher im Naturschutzgebiet des Vanil-Noir |  | 2004-01-01 | 2004-01-01 |
 | [721.2.82](721.2.82%20Vereinbarung%20%C3%BCber%20die%20Verwaltung%20der%20Naturschutzgebiete%20des%20S%C3%BCdufers%20des%20Neuenburgersees.md) | Vereinbarung über die Verwaltung der Naturschutzgebiete des Südufers des Neuenburgersees |  | 2005-07-01 | 2005-07-01 |
 | [721.2.92](721.2.92%20Beschluss%20%C3%BCber%20das%20Waldreservat%20Vanil%20du%20Paradis%20und%20Vanil%20de%20la%20Fay%C3%A8re%20auf%20dem%20Gebiet%20der%20Gemeinde%E2%80%A6.md) | Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens |  | 2005-07-01 | 2005-07-01 |
