@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
+![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331.11](331.11%20Einf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Krankenversicherung%20%28EG-KVG%29.md) | Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung | EG-KVG | 1996-01-01 | 1996-01-01 |
+| [331.112](331.112%20Regierungsbeschluss%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%E2%80%A6%20%282005%29.md) | Regierungsbeschluss zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-07-04 | 2005-07-04 |
 | [331.30](331.30%20Grossratsbeschluss%20%C3%BCber%20die%20%C3%9Cbernahme%20der%20%C3%B6ffentlichen%20Krankenkassen%20durch%20private%20Krankenkassen.md) | Grossratsbeschluss über die Übernahme der öffentlichen Krankenkassen durch private Krankenkassen |  | 1989-01-01 | 1989-01-01 |
 | [331.42](331.42%20Regierungsbeschluss%20%C3%BCber%20die%20Spitalliste%20Psychiatrie.md) | Regierungsbeschluss über die Spitalliste Psychiatrie |  | 2003-01-01 | 2003-01-01 |
 | [331.501](331.501%20Regierungsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20regionalen%20Anschlussvertrags%20der%20Ostschweizer%20Kantone%E2%80%A6.md) | Regierungsbeschluss über die Genehmigung des regionalen Anschlussvertrags der Ostschweizer Kantone zum nationalen Rahmenvertrag TARMED zwischen den Ärztegesellschaften der Kantone St.Gallen, Thurgau, Appenzell AI / AR, Schaffhausen und Glarus und santésuisse - Die Schweizer Krankenversicherer |  | 2004-01-01 | 2004-01-01 |
