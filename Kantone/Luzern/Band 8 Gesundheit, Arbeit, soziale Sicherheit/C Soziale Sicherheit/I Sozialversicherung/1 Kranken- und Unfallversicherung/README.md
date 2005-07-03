@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [869](869%20Verordnung%20%C3%BCber%20das%20Schiedsverfahren%20nach%20den%20Bestimmungen%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Verordnung über das Schiedsverfahren nach den Bestimmungen des eidgenössischen Sozialversicherungsrechts |  | 2004-01-01 | 2004-01-01 ([LU 2003-102](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1348/pdf_file)) |
 | [872](872%20Kantonaler%20Rahmentarif%20der%20%C3%A4rztlichen%20Leistungen%20in%20der%20Krankenpflegeversicherung.md) | Kantonaler Rahmentarif der ärztlichen Leistungen in der Krankenpflegeversicherung |  | 1990-12-01 | 1990-12-01 |
 | [873](873%20Kantonaler%20Rahmentarif%20der%20%C3%A4rztlichen%20Leistungen%20f%C3%BCr%20die%20Schweizerische%20Unfallversicherungsanstalt.md) | Kantonaler Rahmentarif der ärztlichen Leistungen für die Schweizerische Unfallversicherungsanstalt |  | 1975-07-01 | 1975-07-01 |
+| [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern (Kantonale Zulassungsverordnung) | Kantonale Zulassungsverordnung | 2005-07-04 | 2005-07-04 ([LU 2005-67](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1041/pdf_file)) |
 | [865b](865b%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Verordnung zum Bundesgesetz über die Unfallversicherung |  | 2004-04-01 | 2004-04-01 ([LU 2004-43](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1145/pdf_file)) |
 | [866a](866a%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verbilligung%20von%20Pr%C3%A4mien%E2%80%A6%20%28Pr%C3%A4mienverbilligungsverordnung%29.md) | Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung | Prämienverbilligungsverordnung | 2002-06-01 | 2002-06-01 |
