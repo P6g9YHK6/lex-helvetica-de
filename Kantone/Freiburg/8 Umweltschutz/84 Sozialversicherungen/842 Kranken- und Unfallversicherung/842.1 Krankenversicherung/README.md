@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [842.1.12](842.1.12%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20die%20Krankenversicherung.md) | Vereinbarung zur Durchführung des Gesetzes über die Krankenversicherung |  | 1984-01-01 | 1984-01-01 |
 | [842.1.121](842.1.121%20Nachtrag%20I%20zur%20Vereinbarung%20%C3%BCber%20die%20Krankenversicherung%20%28Anschluss%20von%20Amtes%20wegen%29.md) | Nachtrag I zur Vereinbarung über die Krankenversicherung (Anschluss von Amtes wegen) |  | 1985-11-01 | 1985-11-01 |
 | [842.1.14](842.1.14%20Beschluss%20%C3%BCber%20die%20Beteiligung%20der%20Gemeinden%20an%20der%20finanziellen%20Unterst%C3%BCtzung%E2%80%A6.md) | Beschluss über die Beteiligung der Gemeinden an der finanziellen Unterstützung an die Krankenkassenprämien |  | 2003-01-01 | 2003-01-01 |
+| [842.1.15](842.1.15%20Verordnung%20%C3%BCber%20die%20Zulassungsbeschr%C3%A4nkung%20von%20%C3%84rztinnen%20und%20%C3%84rzten%20zur%20T%C3%A4tigkeit%20zulasten%E2%80%A6%20%28ZulaV%29.md) | Verordnung über die Zulassungsbeschränkung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung | ZulaV | 2005-07-04 | 2005-07-04 ([FR 2005_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2193/pdf_file)) |
 | [842.1.18](842.1.18%20Beschluss%20%C3%BCber%20den%20%C3%84rzte-Rahmentarif.md) | Beschluss über den Ärzte-Rahmentarif |  | 1998-01-01 | 1998-01-01 ([FR BL/AGS 1998 f 177 / d 176](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9935/pdf_file)) |
 | [842.1.19](842.1.19%20Beschluss%20%C3%BCber%20die%20Einf%C3%BChrung%20eines%20einfachen%20und%20raschen%20Verfahrens%20f%C3%BCr%20Streitigkeiten%20aus%E2%80%A6.md) | Beschluss über die Einführung eines einfachen und raschen Verfahrens für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung |  | 1996-07-01 | 1996-07-01 |
 | [842.1.33](842.1.33%20Beschluss%20%C3%BCber%20die%20Registrierung%20der%20Ausstandsmeldungen%20in%20der%20Krankenversicherung.md) | Beschluss über die Registrierung der Ausstandsmeldungen in der Krankenversicherung |  | 2003-01-01 | 2003-01-01 |
