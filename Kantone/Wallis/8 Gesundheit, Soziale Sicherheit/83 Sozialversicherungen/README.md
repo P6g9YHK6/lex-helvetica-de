@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Bereiche
 
@@ -27,4 +27,5 @@
 | [832.102](832.102%20Reglement%20betreffend%20Zusammensetzung%2C%20Organisation%20und%20Verfahren%20des%20Schiedsgerichtes%20gem%C3%A4ss%20Artikel%E2%80%A6.md) | Reglement betreffend Zusammensetzung, Organisation und Verfahren des Schiedsgerichtes gemäss Artikel 25 KUVG |  | 1999-01-01 | 1999-01-01 |
 | [832.106](832.106%20Beschluss%20betreffend%20die%20obligatorische%20Aufnahme%20in%20die%20Krankenversicherung%20gewisser%20Kategorien%E2%80%A6.md) | Beschluss betreffend die obligatorische Aufnahme in die Krankenversicherung gewisser Kategorien von Ausländern |  | 1994-03-02 | 1994-03-02 |
 | [832.107](832.107%20Beschluss%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20zur%20%C3%84nderung%20des%20ersten%20Titels%20des%20Gesetzes%E2%80%A6.md) | Beschluss über den Vollzug des Bundesgesetzes zur Änderung des ersten Titels des Gesetzes über die Kranken- und Unfallversicherung |  | 1986-12-17 | 1986-12-17 |
+| [832.108](832.108%20Ausf%C3%BChrungsverordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%20der%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6.md) | Ausführungsverordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung |  | 2005-07-04 | 2005-07-04 |
 | [832.310](832.310%20Beschluss%20betreffend%20Durchf%C3%BChrung%20der%20Bundesvorschriften%20%C3%BCber%20die%20Gewichtsbezeichnung%20an%20schweren%E2%80%A6.md) | Beschluss betreffend Durchführung der Bundesvorschriften über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken |  | 1936-08-25 | 1936-08-25 |
