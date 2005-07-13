@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [0.747.305.411](0.747.305.411%20Internationales%20Freibord-%C3%9Cbereinkommen%20%281966%29.md) | Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen) |  | 1968-07-23 | 2005-03-11 ([AS 2005 1851](https://fedlex.data.admin.ch/eli/oc/2005/309)) |
 | [0.747.305.412](0.747.305.412%20Internationales%20Schiffsvermessungs-%C3%9Cbereinkommen%20von%201969%20%281969%29.md) | Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen) |  | 1982-07-18 | 2004-11-08 ([AS 2005 1299](https://fedlex.data.admin.ch/eli/oc/2005/194)) |
 | [0.747.305.91](0.747.305.91%20Abkommen%20zur%20Schaffung%20einer%20Internationalen%20Seeschifffahrts-Organisation%20%281948%29.md) | Abkommen vom 6. März 1948 zur Schaffung einer Internationalen Seeschifffahrts-Organisation (mit Anhängen) |  | 1958-03-17 | 2003-08-27 ([AS 2003 3537](https://fedlex.data.admin.ch/eli/oc/2003/507)) |
+| [0.747.311.3](0.747.311.3%20Erkl%C3%A4rung%20%C3%BCber%20die%20Anerkennung%20des%20Flaggenrechtes%20der%20Staaten%20ohne%20Meeresk%C3%BCste%20%281921%29.md) | Erklärung vom 20. April 1921 über die Anerkennung des Flaggenrechtes der Staaten ohne Meeresküste |  | 1924-07-14 | 2005-07-14 ([AS 1973 27](https://fedlex.data.admin.ch/eli/oc/1973/27_27_27)) |
 | [0.747.313.24](0.747.313.24%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%281952%29.md) | Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die zivilrechtliche Zuständigkeit bei Schiffszusammenstössen |  | 1955-09-14 | 2005-06-21 ([AS 1954 749](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.313.34](0.747.313.34%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%281952%29.md) | Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die strafrechtliche Zuständigkeit bei Schiffszusammenstössen und anderen Ereignissen der Seeschifffahrt |  | 1955-11-20 | 2005-06-21 ([AS 2005 3903](https://fedlex.data.admin.ch/eli/oc/2005/537)) |
 | [0.747.323.1](0.747.323.1%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%281952%29.md) | Internationales Übereinkommen vom 10. Mai 1952 zur einheitlichen Feststellung einzelner Regeln über die vorsorgliche Beschlagnahme von Seeschiffen |  | 1956-02-24 | 2005-05-27 ([AS 2005 2337](https://fedlex.data.admin.ch/eli/oc/2005/399)) |
