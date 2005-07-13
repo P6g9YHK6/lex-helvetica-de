@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [0.631.122](0.631.122%20Internationales%20%C3%9Cbereinkommen%20zur%20Harmonisierung%20der%20Warenkontrollen%20an%20den%20Grenzen%20%281982%29.md) | Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen) |  | 1986-04-21 | 2004-04-30 ([AS 2004 3609](https://fedlex.data.admin.ch/eli/oc/2004/489)) |
 | [0.631.145.149.454](0.631.145.149.454%20Vereinbarung%20mit%20Italien%20betreffend%20die%20Befreiung%20von%20Zollabgaben%20auf%20der%20Einfuhr%E2%80%A6%20%281961%29.md) | Vereinbarung vom 15. Dezember 1961 zwischen der Schweiz und Italien betreffend die Befreiung von Zollabgaben auf der Einfuhr von Lehrmitteln  für Schweizerschulen in Italien und italienische Schulen in der Schweiz |  | 1963-10-19 | 1963-10-19 ([AS 1963 727](https://fedlex.data.admin.ch/eli/oc/1963/727_723_747)) |
 | [0.631.145.272](0.631.145.272%20Zollabkommen%20%C3%BCber%20die%20zur%20Ausbesserung%20von%20EUROP-Wagen%20verwendeten%20Ersatzteile%20%281958%29.md) | Zollabkommen vom 15. Januar 1958 über die zur Ausbesserung von EUROP-Wagen verwendeten Ersatzteile |  | 1961-01-01 | 1984-02-01 ([AS 1960 1037](https://fedlex.data.admin.ch/eli/oc/1960/1037_1085_1081)) |
+| [0.631.145.273](0.631.145.273%20Zollabkommen%20%C3%BCber%20Betreuungsgut%20f%C3%BCr%20Seeleute%20%281964%29.md) | Zollabkommen vom 1. Dezember 1964 über Betreuungsgut für Seeleute (mit Anlage) |  | 1968-11-22 | 2005-07-14 ([AS 2005 3897](https://fedlex.data.admin.ch/eli/oc/2005/534)) |
