@@ -3,27 +3,39 @@ canton: "LU"
 nr: "292a"
 title: "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach zu einem Betreibungskreis"
 link: "https://srl.lu.ch/app/de/texts_of_law/292a"
-version_date: "2005-06-17"
+version_date: "2005-07-17"
 type: "Anderes"
 adopted: "2005-07-05"
 in_force_since: "2005-06-17"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# Nr. 292a Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Beromünster und Gunzwil- Neudorf-Pfeffikon-Rickenbach zu einem Betreibungskreis 
+# Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach zu einem Betreibungskreis
 
-## vom 5. Juli 2005 * (Stand 17. Juni 2005)
+vom 05.07.2005 (Stand 17.07.2005)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^vom_5_juli_2005_stand_17_juni_2005-1], auf Antrag des Justiz- und Sicherheitsdepartementes,
+gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^preamble-1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 
 beschliesst:
 
-1\. Der Beschluss der Gemeinderäte von Beromünster, Gunzwil, Neudorf, Pfeffikon und Rickenbach über die Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach per 1. Mai 2005 zu einem einzigen Betreibungskreis wird genehmigt. 2. Dieser Beschluss ist zu veröffentlichen.
+[^preamble-1]: SRL Nr. [290](https://srl.lu.ch/data/290/de)
 
-Luzern, 5. Juli 2005
+## Ziff. 1
 
-Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler
+<sup>1</sup> Der Beschluss der Gemeinderäte von Beromünster, Gunzwil, Neudorf, Pfeffikon und Rickenbach über die Vereinigung der Betreibungskreise Beromünster und Gunzwil-Neudorf-Pfeffikon-Rickenbach per 1. Mai 2005 zu einem einzigen Betreibungskreis wird genehmigt.
 
-[^vom_5_juli_2005_stand_17_juni_2005-1]: SRL Nr. 290
+## Ziff. 2
+
+<sup>1</sup> Dieser Beschluss ist zu veröffentlichen.
+
+G 2005 222
+
+## Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 05.07.2005 | 17.07.2005 | Erlass | Erstfassung | G 2005 222 |
