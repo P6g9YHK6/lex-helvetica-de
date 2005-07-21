@@ -13,4 +13,4 @@
 | [411.262](411.262%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Hochschulbeitr%C3%A4ge.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung über Hochschulbeiträge |  | 1980-12-04 | 1980-12-04 |
 | [411.263](411.263%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 1999-10-01 | 1999-10-01 |
 | [411.263.1](411.263.1%20Beitritt%20des%20Kantons%20Solothurn%20zur%20Interkantonalen%20Fachschulvereinbarung%20%28FSV%29.md) | Beitritt des Kantons Solothurn zur Interkantonalen Fachschulvereinbarung (FSV) |  | 1999-03-09 | 1999-03-09 |
-| [411.264.1](411.264.1%20Beitritt%20des%20Kantons%20Solothurn%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Beitritt des Kantons Solothurn zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2005-06-21 | 2005-06-21 |
+| [411.264.1](411.264.1%20Beitritt%20des%20Kantons%20Solothurn%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Beitritt des Kantons Solothurn zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2005-06-21 | 2005-07-22 |
