@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [611.1](611.1%20Gesetz%20%C3%BCber%20die%20Gesch%C3%A4ftsf%C3%BChrung%20und%20den%20Finanzhaushalt%20des%20Kantons%20und%20deren%20Kontrolle%20%28FHG%29.md) | Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle | FHG | 2005-05-01 | 2005-05-01 |
 | [611.100](611.100%20Verordnung%20betreffend%20den%20Finanzhaushalt%20%28FHV%29.md) | Verordnung betreffend den Finanzhaushalt | FHV | 2005-08-01 | 2005-08-01 |
+| [611.101](611.101%20Verordnung%20betreffend%20die%20Delegation%20von%20finanziellen%20Kompetenzen%20des%20Staatsrates%E2%80%A6.md) | Verordnung betreffend die Delegation von finanziellen Kompetenzen des Staatsrates an die Departemente und Dienststellen |  | 2005-08-01 | 2005-08-01 |
 | [611.102](611.102%20Verordnung%20betreffend%20die%20F%C3%BChrung%20des%20Finanzhaushaltes%20der%20Gemeinden%20%28VFFHGem%29.md) | Verordnung betreffend die Führung des Finanzhaushaltes der Gemeinden | VFFHGem | 2004-07-01 | 2004-07-01 |
 | [611.103](611.103%20Reglement%20betreffend%20die%20Vertretung%20des%20Staates%20vor%20den%20Gerichten.md) | Reglement betreffend die Vertretung des Staates vor den Gerichten |  | 1989-06-09 | 1989-06-09 |
 | [611.105](611.105%20Verordnung%20%C3%BCber%20das%20Finanz-%2C%20Personal-%20und%20Leistungscontrolling.md) | Verordnung über das Finanz-, Personal- und Leistungscontrolling |  | 2005-08-01 | 2005-08-01 |
