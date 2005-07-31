@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -21,6 +21,7 @@
 | [415.334](415.334%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
 | [415.336](415.336%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [415.337](415.337%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
+| [415.41](415.41%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 ([OW OGS 2005, 046 - ABl 2005, 998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.412](415.412%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2004-09-07 | 2004-09-07 |
 | [415.42](415.42%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
