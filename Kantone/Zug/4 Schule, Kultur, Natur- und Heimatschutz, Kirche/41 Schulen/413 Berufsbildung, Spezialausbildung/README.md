@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [413.113](413.113%20Ausf%C3%BChrungsbestimmungen%203%20zum%20Einf%C3%BChrungsgesetz%20Berufsbildung%20%28Pr%C3%BCfungs-%20und%20Promotionsreglement%E2%80%A6.md) | Ausführungsbestimmungen 3 zum Einführungsgesetz Berufsbildung (Prüfungs- und Promotionsreglement für die Berufsmaturität am Gewerblich-industriellen Bildungszentrum und am Kaufmännischen Bildungszentrum) |  | 2005-08-01 | 2005-08-01 |
 | [413.115](413.115%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Anerkennungsverfahren%20von%20nicht%20eidgen%C3%B6ssisch%E2%80%A6%20%28H%C3%B6here%20Fachschulen%29.md) | Verordnung über die Durchführung von Anerkennungsverfahren von nicht eidgenössisch geregelten höheren Bildungsgängen und höheren Bildungseinrichtungen (Höhere Fachschulen) |  | 2003-02-01 | 2003-02-01 ([ZG 27/162](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/906/pdf_file)) |
 | [413.12](413.12%20Reglement%20%C3%BCber%20die%20Organisation%20und%20den%20Betrieb%E2%80%A6%20%28Reglement%20Bildungszentren%29.md) | Reglement über die Organisation und den Betrieb des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums | Reglement Bildungszentren | 2003-04-03 | 2003-04-03 |
+| [413.122](413.122%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Teilnahme%20an%20Kursen%20f%C3%BCr%20Lehrabschlusspr%C3%BCfungs-Expertinnen%20und%20-Experten.md) | Entschädigung für die Teilnahme an Kursen für Lehrabschlussprüfungs-Expertinnen und -Experten |  | 2005-08-01 | 2005-08-01 |
 | [413.13](413.13%20Schulordnung%20des%20Gewerblich-industriellen%20Bildungszentrums%E2%80%A6%20%28Schulordnung%20Bildungszentren%29.md) | Schulordnung des Gewerblich-industriellen Bildungszentrums, des Kaufmännischen Bildungszentrums und des Landwirtschaftlichen Bildungs- und Beratungszentrums | Schulordnung Bildungszentren | 2002-08-01 | 2002-08-01 |
 | [413.134](413.134%20Reglement%20%C3%BCber%20Nachdiplomstudieng%C3%A4nge%20am%20Gewerblich-industriellen%20Bildungszentrum%20Zug.md) | Reglement über Nachdiplomstudiengänge am Gewerblich-industriellen Bildungszentrum Zug |  | 2003-09-01 | 2003-09-01 |
 | [413.14](413.14%20Reglement%20%C3%BCber%20die%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Wirtschaft%20%28Reglement%20HFW%29.md) | Reglement über die Höhere Fachschule für Wirtschaft | Reglement HFW | 2002-01-01 | 2002-01-01 |
