@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.01](814.01%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Umweltschutzgesetz%2C%20USG%29.md) | Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG) | USG | 1985-01-01 | 2005-01-01 ([AS 2004 4763](https://fedlex.data.admin.ch/eli/oc/2004/724)) |
+| [814.01](814.01%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Umweltschutzgesetz%2C%20USG%29.md) | Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG) | USG | 1985-01-01 | 2005-08-01 ([AS 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [814.011](814.011%20Verordnung%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28UVPV%29.md) | Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) | UVPV | 1989-01-01 | 2005-02-01 ([AS 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [814.012](814.012%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen%20%28St%C3%B6rfallverordnung%2C%20StFV%29.md) | Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV) | StFV | 1991-04-01 | 2000-03-01 ([AS 2000 703](https://fedlex.data.admin.ch/eli/oc/2000/121)) |
 | [814.013](814.013%20Verordnung%20%C3%BCber%20umweltgef%C3%A4hrdende%20Stoffe%20%28Stoffverordnung%2C%20StoV%29.md) | Verordnung vom 9. Juni 1986 über umweltgefährdende Stoffe (Stoffverordnung, StoV) | StoV | 1986-09-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
