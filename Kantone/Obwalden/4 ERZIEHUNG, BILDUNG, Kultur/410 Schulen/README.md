@@ -2,16 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [410.1](410.1%20Gesetz%20%C3%BCber%20Schule%20und%20Bildung%20%28Schulgesetz%29.md) | Gesetz über Schule und Bildung | Schulgesetz | 2005-08-01 | 2005-08-01 |
 | [410.2](410.2%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-06-09 | 1971-06-09 ([OW OGS 1971, 099 - LB XII, 280](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3209/pdf_file)) |
 | [410.21](410.21%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat über die Schulkoordination |  | 1971-01-22 | 1971-01-22 |
 | [410.3](410.3%20Regionales%20Schulabkommen%20Innerschweiz%20%28RSZ%29.md) | Regionales Schulabkommen Innerschweiz | RSZ | 2003-08-01 | 2003-08-01 |
 | [410.31](410.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Regionalen%20Schulabkommen%20Innerschweiz.md) | Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz |  | 1993-10-15 | 1993-10-15 |
+| [410.311](410.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20gem%C3%A4ss%20Regionalem%20Schulabkommen%20Innerschweiz%20anerkannten%E2%80%A6.md) | Ausführungsbestimmungen über die gemäss Regionalem Schulabkommen Innerschweiz anerkannten Vertragsschulen |  | 2005-08-01 | 2005-08-01 |
 | [410.4](410.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-01-01 | 1994-01-01 |
 | [410.41](410.41%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1994-10-20 | 1994-10-20 |
 | [410.411](410.411%20Verordnungen%20und%20Reglemente%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen |  | 2003-08-26 | 2003-08-26 |
@@ -23,3 +25,4 @@
 | [410.7](410.7%20Statut%20der%20Bildungsplanung%20Zentralschweiz%20%28BPZ-Statut%29.md) | Statut der Bildungsplanung Zentralschweiz | BPZ-Statut | 2000-07-01 | 2000-07-01 |
 | [410.8](410.8%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 ([OW OGS 2003, 039 - ABl 2003, 1237](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/623/pdf_file)) |
 | [410.81](410.81%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2003-10-23 | 2003-10-23 |
+| [410.811](410.811%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20f%C3%BCr%20Hochbegabte%20anerkannten%20Vertragsschulen.md) | Ausführungsbestimmungen über die für Hochbegabte anerkannten Vertragsschulen |  | 2005-08-01 | 2005-08-01 |
