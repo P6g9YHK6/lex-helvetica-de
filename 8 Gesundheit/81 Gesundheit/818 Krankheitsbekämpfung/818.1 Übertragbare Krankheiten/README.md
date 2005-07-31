@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,5 @@
 | [818.123.1](818.123.1%20Verordnung%20%C3%BCber%20mikrobiologische%20und%20serologische%20Laboratorien.md) | Verordnung vom 26. Juni 1996 über mikrobiologische und serologische Laboratorien |  | 1996-08-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [818.125.1](818.125.1%20Verordnung%20%C3%BCber%20den%20Grenzsanit%C3%A4tsdienst.md) | Verordnung vom 17. Juni 1974 über den Grenzsanitätsdienst |  | 1974-07-01 | 2004-01-01 ([AS 2003 4837](https://fedlex.data.admin.ch/eli/oc/2003/707)) |
 | [818.125.12](818.125.12%20Verordnung%20des%20EDI%20zur%20Verhinderung%20der%20Einschleppung%20von%20neu%20auftretenden%20Infektionskrankheiten.md) | Verordnung des EDI vom 15. Dezember 2003 zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten |  | 2004-01-01 | 2004-01-01 ([AS 2003 4839](https://fedlex.data.admin.ch/eli/oc/2003/708)) |
-| [818.138.2](818.138.2%20Verordnung%20%C3%BCber%20Desinfektion%20und%20Entwesung.md) | Verordnung vom 4. November 1981 über Desinfektion und Entwesung |  | 1982-01-01 | 2002-05-01 ([AS 2002 573](https://fedlex.data.admin.ch/eli/oc/2002/131)) |
 | [818.141.1](818.141.1%20Verordnung%20%C3%BCber%20die%20Meldung%20%C3%BCbertragbarer%20Krankheiten%20des%20Menschen%20%28Melde-Verordnung%29.md) | Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung) |  | 1999-03-01 | 2004-01-01 ([AS 2003 4841](https://fedlex.data.admin.ch/eli/oc/2003/709)) |
 | [818.141.11](818.141.11%20Verordnung%20des%20EDI%20%C3%BCber%20Arzt-%20und%20Labormeldungen.md) | Verordnung des EDI vom 13. Januar 1999 über Arzt- und Labormeldungen |  | 1999-03-01 | 2004-01-01 ([AS 2003 5205](https://fedlex.data.admin.ch/eli/oc/2003/768)) |
