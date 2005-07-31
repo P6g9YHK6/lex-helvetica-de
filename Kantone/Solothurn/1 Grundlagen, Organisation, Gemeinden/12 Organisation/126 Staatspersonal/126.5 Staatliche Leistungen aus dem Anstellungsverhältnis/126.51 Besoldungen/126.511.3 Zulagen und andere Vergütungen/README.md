@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.511.31](126.511.31%20Verordnung%20%C3%BCber%20die%20Sitzungsgelder%20und%20die%20Sitzungspauschalen.md) | Verordnung über die Sitzungsgelder und die Sitzungspauschalen |  | 2003-01-01 | 2004-01-01 |
+| [126.511.31](126.511.31%20Verordnung%20%C3%BCber%20die%20Sitzungsgelder%20und%20die%20Sitzungspauschalen.md) | Verordnung über die Sitzungsgelder und die Sitzungspauschalen |  | 2003-01-01 | 2005-08-01 |
 | [126.511.322](126.511.322%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20der%20Auslagen%20auf%20Dienstreisen%20und%20bei%20andern%20Amtst%C3%A4tigkeiten.md) | Verordnung über die Vergütung der Auslagen auf Dienstreisen und bei andern Amtstätigkeiten |  | 1998-03-01 | 1998-03-01 |
 | [126.511.323](126.511.323%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Dienstfahrten.md) | Verordnung über die Entschädigung für Dienstfahrten |  | 2003-01-01 | 2003-01-01 |
 | [126.511.326](126.511.326%20Verordnung%20%C3%BCber%20die%20Telefonentsch%C3%A4digungen.md) | Verordnung über die Telefonentschädigungen |  | 1987-01-01 | 1987-01-01 |
