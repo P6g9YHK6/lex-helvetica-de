@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [814.812.35](814.812.35%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fachbewilligung%20f%C3%BCr%20die%20Verwendung%20von%20Pflanzenschutzmitteln%E2%80%A6%20%28VFB-SB%29.md) | Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in speziellen Bereichen (VFB-SB) | VFB-SB | 2005-08-01 | 2005-08-01 ([AS 2005 3477](https://fedlex.data.admin.ch/eli/oc/2005/502)) |
 | [814.812.36](814.812.36%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fachbewilligung%20f%C3%BCr%20die%20Verwendung%20von%20Pflanzenschutzmitteln%E2%80%A6%20%28VFB-W%29.md) | Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Pflanzenschutzmitteln in der Waldwirtschaft (VFB-W) | VFB-W | 2005-08-01 | 2005-08-01 ([AS 2005 3493](https://fedlex.data.admin.ch/eli/oc/2005/503)) |
 | [814.812.37](814.812.37%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fachbewilligung%20f%C3%BCr%20die%20Verwendung%20von%20Holzschutzmitteln%20%28VFB-H%29.md) | Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Holzschutzmitteln (VFB-H) | VFB-H | 2005-08-01 | 2005-08-01 ([AS 2005 3509](https://fedlex.data.admin.ch/eli/oc/2005/504)) |
+| [814.812.38](814.812.38%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Fachbewilligung%20f%C3%BCr%20den%20Umgang%20mit%20K%C3%A4ltemitteln%20%28VFB-K%29.md) | Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für den Umgang mit Kältemitteln (VFB-K) | VFB-K | 2005-08-01 | 2005-08-01 ([AS 2005 3519](https://fedlex.data.admin.ch/eli/oc/2005/505)) |
 | [814.82](814.82%20Verordnung%20zum%20Rotterdamer%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verfahren%20der%20vorherigen%E2%80%A6%20%28PIC-Verordnung%2C%20ChemPICV%29.md) | Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV) | ChemPICV | 2005-01-01 | 2005-08-01 ([AS 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
