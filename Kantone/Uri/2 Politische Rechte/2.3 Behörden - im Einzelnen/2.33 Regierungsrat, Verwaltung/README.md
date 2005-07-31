@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [2.3324](2.3324%20Reglement%20%C3%BCber%20den%20Stellenplan%20und%20die%20Stellenbewirtschaftung.md) | Reglement über den Stellenplan und die Stellenbewirtschaftung |  | 2003-01-01 | 2003-01-01 |
 | [2.3325](2.3325%20Verordnung%20%C3%BCber%20die%20Vorsorge%20f%C3%BCr%20Mitglieder%20des%20Regierungsrates%20%28Vorsorgeverordnung%2C%20VVR%29.md) | Verordnung über die Vorsorge für Mitglieder des Regierungsrates | Vorsorgeverordnung, VVR | 2000-06-01 | 2000-06-01 |
 | [2.3327](2.3327%20Reglement%20%C3%BCber%20die%20Unterschriftsberechtigung.md) | Reglement über die Unterschriftsberechtigung |  | 2003-09-01 | 2003-09-01 |
+| [2.3331](2.3331%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20von%20Parkpl%C3%A4tzen%20der%20Kantonsverwaltung%E2%80%A6%20%28Parkplatzreglement%29.md) | Reglement über die Benützung von Parkplätzen der Kantonsverwaltung und der kantonalen Schulen | Parkplatzreglement | 2005-08-01 | 2005-08-01 |
