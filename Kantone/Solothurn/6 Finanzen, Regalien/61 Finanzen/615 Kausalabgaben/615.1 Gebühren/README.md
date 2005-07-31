@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [615.11](615.11%20Geb%C3%BChrentarif%20%28GT%29.md) | Gebührentarif | GT | 2005-08-01 | 2005-08-01 |
 | [615.137.1](615.137.1%20Erlass%20der%20Bewilligungsgeb%C3%BChren%20f%C3%BCr%20Unternehmen%20der%20Bodenverbesserung%2C%20welchen%20die%20amtliche%E2%80%A6.md) | Erlass der Bewilligungsgebühren für Unternehmen der Bodenverbesserung, welchen die amtliche Mitwirkung zugesichert ist |  | 1976-12-10 | 1976-12-10 |
 | [615.154.7](615.154.7%20Geb%C3%BChrenerhebung%20durch%20das%20Kantonale%20Amt%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung.md) | Gebührenerhebung durch das Kantonale Amt für Berufsbildung und Berufsberatung |  | 1960-02-09 | 1960-02-09 |
 | [615.155.6](615.155.6%20Kantonaler%20Geb%C3%BChrentarif%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md) | Kantonaler Gebührentarif zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer |  | 2001-06-15 | 2001-06-15 |
