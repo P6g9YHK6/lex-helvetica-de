@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [233](233%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="233%20Schuldbetreibung%20und%20Konkurs/233.1%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlichrechtlicher%E2%80%A6.md">233.1</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche</details> |
+| [233](233%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="233%20Schuldbetreibung%20und%20Konkurs/233%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md">233</a> Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs<br>📄 <a href="233%20Schuldbetreibung%20und%20Konkurs/233.1%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlichrechtlicher%E2%80%A6.md">233.1</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche</details> |
 
 ## Erlasse
 
