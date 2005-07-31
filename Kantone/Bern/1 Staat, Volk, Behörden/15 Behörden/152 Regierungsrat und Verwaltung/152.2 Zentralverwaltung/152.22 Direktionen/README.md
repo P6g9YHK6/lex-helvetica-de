@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [152.221.111](152.221.111%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20WEU%2C%20OrV%20WEU%29.md) | Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion | Organisationsverordnung WEU, OrV WEU | 2005-01-01 | 2005-01-01 |
 | [152.221.111.2](152.221.111.2%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Wirtschafts-%2C%20Energie%E2%80%A6%20%28DelDV%20WEU%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Wirtschafts-, Energie- und Umweltdirektion | DelDV WEU | 2005-07-01 | 2005-07-01 |
 | [152.221.121.1](152.221.121.1%20Verordnung%20%C3%BCber%20die%20Fachkommissionen%20%28Fachkommissionenverordnung%2C%20FKV%29.md) | Verordnung über die Fachkommissionen | Fachkommissionenverordnung, FKV | 2002-01-01 | 2002-01-01 |
+| [152.221.131](152.221.131%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Direktion%E2%80%A6%20%28Organisationsverordnung%20DIJ%2C%20OrV%20DIJ%29.md) | Verordnung über die Organisation und die Aufgaben der Direktion für Inneres und Justiz | Organisationsverordnung DIJ, OrV DIJ | 2005-08-01 | 2005-08-01 |
 | [152.221.141](152.221.141%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20SID%3B%20OrV%20SID%29.md) | Verordnung über die Organisation und die Aufgaben der Sicherheitsdirektion | Organisationsverordnung SID; OrV SID | 2005-01-01 | 2005-01-01 |
 | [152.221.171](152.221.171%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20FIN%3B%20OrV%20FIN%29.md) | Verordnung über die Organisation und die Aufgaben der Finanzdirektion | Organisationsverordnung FIN; OrV FIN | 2005-07-01 | 2005-07-01 |
 | [152.221.171.1](152.221.171.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Finanzdirektion%20%28DelDV%20FIN%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion | DelDV FIN | 2005-04-01 | 2005-04-01 |
