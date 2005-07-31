@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [643.11](643.11%20Verordnung%20%C3%BCber%20das%20Gymnasium%20%28Maturit%C3%A4tsschule%E2%80%A6%20%28Maturit%C3%A4tsschule%20und%20Fachmittelschule%29.md) | Verordnung über das Gymnasium (Maturitätsschule, Diplommittelschule DMS 3 und Fachmaturitätsschule) | Maturitätsschule und Fachmittelschule | 2004-08-01 | 2004-08-01 |
 | [643.13](643.13%20Aufnahmeordnung%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Aufnahmeordnung des Regionalen Gymnasiums Laufental-Thierstein |  | 1994-10-01 | 1994-10-01 |
 | [643.15](643.15%20Verordnung%20%C3%BCber%20den%20Besuch%20von%20Schulen%20der%20Sekundarstufe%20II%20im%20Kanton%20Basel-Stadt%20durch%20Sch%C3%BClerinnen%E2%80%A6.md) | Verordnung über den Besuch von Schulen der Sekundarstufe II im Kanton Basel-Stadt durch Schülerinnen und Schüler der Einwohnergemeinden Allschwil und Schönenbuch |  | 2004-01-01 | 2004-01-01 |
+| [643.21](643.21%20Verordnung%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen.md) | Verordnung über die Maturitätsprüfungen |  | 2005-08-01 | 2005-08-01 |
 | [643.22](643.22%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4tspr%C3%BCfungen%20technischer%20sowie%20gesundheitlicher%20und%20sozialer%E2%80%A6%20%28VO%20BMP%29.md) | Verordnung über die Berufsmaturitätsprüfungen technischer sowie gesundheitlicher und sozialer Richtung an den Berufsfachschulen des Kantons Basel-Landschaft | VO BMP | 2004-08-01 | 2004-08-01 |
 | [643.24](643.24%20Zeugnis-%20und%20Promotionsordnung%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Zeugnis- und Promotionsordnung des Regionalen Gymnasiums Laufental-Thierstein |  | 2000-08-14 | 2000-08-14 |
 | [643.31](643.31%20Verordnung%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20der%20Fachmaturit%C3%A4tsschule%20an%20den%20Gymnasien.md) | Verordnung über die Abschlussprüfungen der Fachmaturitätsschule an den Gymnasien |  | 2004-08-01 | 2004-08-01 |
