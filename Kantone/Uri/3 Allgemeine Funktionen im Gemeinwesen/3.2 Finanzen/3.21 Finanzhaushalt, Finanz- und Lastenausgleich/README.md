@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [3.2111](3.2111%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Uri%20%28FHV%29.md) | Verordnung über den Finanzhaushalt des Kantons Uri | FHV | 2005-08-01 | 2005-08-01 |
 | [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAG%29.md) | Gesetz über den Finanzausgleich | FAG | 1996-01-01 | 1996-01-01 |
 | [3.2134](3.2134%20Verordnung%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | Verordnung über den Finanzausgleich | FAV | 2002-08-01 | 2002-08-01 |
 | [3.2136](3.2136%20Reglement%20%C3%BCber%20das%20Rechnungswesen%20der%20Gemeinden.md) | Reglement über das Rechnungswesen der Gemeinden |  | 1999-01-01 | 1999-01-01 |
