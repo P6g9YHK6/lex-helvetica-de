@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [736.12](736.12%20Verordnung%20%C3%BCber%20die%20Schiffahrt.md) | Verordnung über die Schiffahrt |  | 1995-01-01 | 1995-01-01 |
+| [736.12](736.12%20Verordnung%20%C3%BCber%20die%20Schiffahrt.md) | Verordnung über die Schiffahrt |  | 1995-01-01 | 2005-08-01 ([SO GS 100, 88](https://bgs.so.ch/api/de/change_documents/file_dictionaries/313/pdf_file)) |
