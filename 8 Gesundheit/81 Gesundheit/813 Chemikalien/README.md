@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [813.1](813.1%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikaliengesetz%2C%20ChemG%29.md) | Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) | ChemG | 2005-01-01 | 2005-08-01 ([AS 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [813.11](813.11%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikalienverordnung%2C%20ChemV%29.md) | Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) | ChemV | 2005-08-01 | 2005-08-01 ([AS 2005 2721](https://fedlex.data.admin.ch/eli/oc/2005/466)) |
 | [813.112.1](813.112.1%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md) | Verordnung vom 18. Mai 2005 über die Gute Laborpraxis (GLPV) | GLPV | 2005-08-01 | 2005-08-01 ([AS 2005 2795](https://fedlex.data.admin.ch/eli/oc/2005/467)) |
+| [813.112.12](813.112.12%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Einstufung%20und%20Kennzeichnung%20von%20Stoffen.md) | Verordnung des EDI vom 28. Juni 2005 über die Einstufung und Kennzeichnung von Stoffen |  | 2005-08-01 | 2005-08-01 ([AS 2005 3397](https://fedlex.data.admin.ch/eli/oc/2005/494)) |
 | [813.12](813.12%20Verordnung%20%C3%BCber%20das%20Inverkehrbringen%20von%20und%20den%20Umgang%E2%80%A6%20%28Biozidprodukteverordnung%2C%20VBP%29.md) | Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP) | VBP | 2005-08-01 | 2005-08-01 ([AS 2005 2821](https://fedlex.data.admin.ch/eli/oc/2005/468)) |
 | [813.153.1](813.153.1%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20den%20Bundesvollzug%E2%80%A6%20%28Chemikaliengeb%C3%BChrenverordnung%2C%20ChemGebV%29.md) | Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV) | ChemGebV | 2005-08-01 | 2005-08-01 ([AS 2005 2869](https://fedlex.data.admin.ch/eli/oc/2005/469)) |
