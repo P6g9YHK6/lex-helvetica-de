@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2005-01-01 |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
+| [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2005-08-01 |
 | [640.44](640.44%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Staatsbeitr%C3%A4gen%20an%20die%20Kosten%20des%20Privatschulbesuchs.md) | Verordnung über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs |  | 2003-08-01 | 2003-08-01 |
 | [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2004-08-01 |
 | [640.71](640.71%20Verordnung%20%C3%BCber%20die%20Spezielle%20F%C3%B6rderung%2C%20die%20Sonderschulung%E2%80%A6%20%28Verordnung%20Sonderp%C3%A4dagogik%2C%20Vo%20SoP%C3%A4%29.md) | Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung | Verordnung Sonderpädagogik, Vo SoPä | 2005-01-01 | 2005-01-01 |
