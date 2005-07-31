@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [83](83%20Arbeit/) | Arbeit | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Arbeit/832%20Arbeitnehmerschutz/">832</a> Arbeitnehmerschutz (4)<br>📂 <a href="83%20Arbeit/833%20Arbeitsrechtliche%20Streitigkeiten/">833</a> Arbeitsrechtliche Streitigkeiten (2)<br>📂 <a href="83%20Arbeit/836%20Arbeitsmarkt/">836</a> Arbeitsmarkt (4)</details> |
 | [84](84%20Sozialversicherung/) | Sozialversicherung | <details><summary>9 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherung/841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">841</a> Alters-, Hinterlassenen- und Invalidenversicherung (7)<br>📂 <a href="84%20Sozialversicherung/842%20Kranken-%20und%20Unfallversicherung/">842</a> Kranken- und Unfallversicherung (2)</details> |
 | [85](85%20Wohnungswesen/) | Wohnungswesen | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Wohnungswesen/853%20Erhaltung%20von%20Wohnraum/">853</a> Erhaltung von Wohnraum (2)<br>📂 <a href="85%20Wohnungswesen/854%20Verbesserung%20des%20Wohnungsangebotes/">854</a> Verbesserung des Wohnungsangebotes (6)</details> |
-| [86](86%20Sozialhilfe/) | Sozialhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Sozialhilfe/866%20Beihilfen%2C%20Stiftungen/">866</a> Beihilfen, Stiftungen (2)</details> |
+| [86](86%20Sozialhilfe/) | Sozialhilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="86%20Sozialhilfe/860%20Allgemeines/">860</a> Allgemeines (1)<br>📂 <a href="86%20Sozialhilfe/866%20Beihilfen%2C%20Stiftungen/">866</a> Beihilfen, Stiftungen (2)</details> |
 | [87](87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/) | Schutz gegen Feuer- und Elementarschäden | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/871%20Feuerverh%C3%BCtung/">871</a> Feuerverhütung (3)<br>📂 <a href="87%20Schutz%20gegen%20Feuer-%20und%20Elementarsch%C3%A4den/873%20Versicherung/">873</a> Versicherung (4)</details> |
