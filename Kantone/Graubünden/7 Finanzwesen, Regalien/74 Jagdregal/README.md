@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [740.330](740.330%20Kantonale%20Steinwildverordnung%20%28KStV%29.md) | Kantonale Steinwildverordnung | KStV | 2005-01-01 | 2005-01-01 |
 | [740.350](740.350%20Kantonale%20Jagdhundeverordnung%20%28JHV%29.md) | Kantonale Jagdhundeverordnung | JHV | 2004-02-15 | 2004-02-15 |
 | [740.400](740.400%20Dienstverordnung%20f%C3%BCr%20die%20kantonalen%20Jagd-%20und%20Fischereiaufsichtsorgane%20%28DVO%29.md) | Dienstverordnung für die kantonalen Jagd- und Fischereiaufsichtsorgane | DVO | 2002-01-01 | 2002-01-01 |
+| [740.500](740.500%20Reglement%20f%C3%BCr%20die%20Jagdkommission%20%28ReJK%29.md) | Reglement für die Jagdkommission | ReJK | 2005-08-01 | 2005-08-01 |
