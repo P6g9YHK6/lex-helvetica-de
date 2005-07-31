@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 1. Oktober 1925 (ZG) | ZG | 1926-10-01 | 2002-03-01 ([AS 2002 248](https://fedlex.data.admin.ch/eli/oc/2002/53)) |
+| [631.0](631.0%20Zollgesetz%20%28ZG%29.md) | Zollgesetz vom 1. Oktober 1925 (ZG) | ZG | 1926-10-01 | 2005-08-01 ([AS 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [631.01](631.01%20Verordnung%20zum%20Zollgesetz%20%28ZV%29.md) | Verordnung vom 10. Juli 1926 zum Zollgesetz (ZV) | ZV | 1926-10-01 | 2002-03-01 ([AS 2002 326](https://fedlex.data.admin.ch/eli/oc/2002/70)) |
 | [631.071](631.071%20Verordnung%20%C3%BCber%20die%20Zollabfertigung%20mit%20elektronischer%20Daten%C3%BCbermittlung%20%28ZEDV%29.md) | Verordnung vom 3. Februar 1999 über die Zollabfertigung mit elektronischer Datenübermittlung (ZEDV) | ZEDV | 1999-04-01 | 1999-04-01 ([AS 1999 1300](https://fedlex.data.admin.ch/eli/oc/1999/176)) |
 | [631.09](631.09%20Verordnung%20%C3%BCber%20die%20Gel%C3%A4nde%C3%BCberwachung%20mit%20Videoger%C3%A4ten.md) | Verordnung vom 26. Oktober 1994 über die Geländeüberwachung mit Videogeräten |  | 1995-01-01 | 2005-03-01 ([AS 2005 1101](https://fedlex.data.admin.ch/eli/oc/2005/146)) |
