@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [IV B/71/1](IV%20B-71-1%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 |
 | [IV B/71/2](IV%20B-71-2%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20f%C3%BCr%20die%20Jahre%201999%20%E2%80%932005.md) | Interkantonale Fachhochschulvereinbarung (FHV) für die Jahre 1999 –2005 |  | 1999-08-01 | 1999-08-01 |
