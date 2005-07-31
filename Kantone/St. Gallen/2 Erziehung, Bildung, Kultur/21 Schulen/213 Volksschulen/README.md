@@ -2,22 +2,24 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [213.1](213.1%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-08-01 | 2005-08-01 |
+| [213.12](213.12%20Verordnung%20%C3%BCber%20den%20Volksschulunterricht%20%28VVU%29.md) | Verordnung über den Volksschulunterricht | VVU | 2005-08-01 | 2005-08-01 |
+| [213.13](213.13%20Schulzahnpflegeverordnung%20%28SZpV%29.md) | Schulzahnpflegeverordnung | SZpV | 2005-08-01 | 2005-08-01 |
 | [213.131](213.131%20Regierungsbeschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md) | Regierungsbeschluss über den Schulzahnpflegetarif |  | 2004-08-09 | 2004-08-09 |
+| [213.14](213.14%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Volksschul-Lehrkr%C3%A4fte%20%28VPVL%29.md) | Verordnung über das Dienstverhältnis der Volksschul-Lehrkräfte | VPVL | 2005-08-01 | 2005-08-01 |
 | [213.31](213.31%20Gesetz%20%C3%BCber%20die%20Kr%C3%A4ftigung%20und%20Vereinigung%20von%20Schulverb%C3%A4nden.md) | Gesetz über die Kräftigung und Vereinigung von Schulverbänden |  | 1983-04-16 | 1983-04-16 |
 | [213.351.5](213.351.5%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Steinach%20auf%20der%20Oberstufe.md) | Vereinbarung über den Schulbesuch der Kinder von Steinach auf der Oberstufe |  | 1998-08-01 | 1998-08-01 |
 | [213.351.6](213.351.6%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20von%20Oberholz%20in%20Wald.md) | Vereinbarung über den Schulbesuch der Kinder von Oberholz in Wald |  | 1980-04-23 | 1980-04-23 |
 | [213.351.8](213.351.8%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20A.Rh.%20und%20St.Gallen%20%C3%BCber%20die%20Primarschulverh%C3%A4ltnisse%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell A.Rh. und St.Gallen über die Primarschulverhältnisse von Schönengrund und St.Peterzell |  | 1973-04-03 | 1973-04-03 |
-| [213.352.1](213.352.1%20Vereinbarung%20%C3%BCber%20die%20Primarschulverh%C3%A4ltnisse%20von%20Grub.md) | Vereinbarung über die Primarschulverhältnisse von Grub |  | 1977-03-15 | 1977-03-15 |
 | [213.352.2](213.352.2%20Vereinbarung%20%C3%BCber%20die%20Musikschule%20Appenzeller%20Vorderland.md) | Vereinbarung über die Musikschule Appenzeller Vorderland |  | 1981-11-10 | 1981-11-10 |
 | [213.352.3](213.352.3%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20von%20Sonderklassen%20in%20der%20Region%20Mittelrheintal.md) | Vereinbarung über die Führung von Sonderklassen in der Region Mittelrheintal |  | 1982-02-23 | 1982-02-23 |
 | [213.352.4](213.352.4%20Vereinbarung%20%C3%BCber%20die%20Sekundar-%20und%20Realschulverh%C3%A4ltnisse%20von%20Sch%C3%B6nengrund.md) | Vereinbarung über die Sekundar- und Realschulverhältnisse von Schönengrund |  | 1986-04-16 | 1986-04-16 |
-| [213.352.5](213.352.5%20Vereinbarung%20%C3%BCber%20die%20Realschulverh%C3%A4ltnisse%20von%20Grub.md) | Vereinbarung über die Realschulverhältnisse von Grub |  | 1987-04-01 | 1987-04-01 |
 | [213.352.6](213.352.6%20Vereinbarung%20%C3%BCber%20die%20Schul-%20und%20Steuerverh%C3%A4ltnisse%20in%20Grenzgebieten%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Vereinbarung über die Schul- und Steuerverhältnisse in Grenzgebieten des Kantons St.Gallen zum Kanton Thurgau |  | 1987-08-01 | 1987-09-01 |
 | [213.352.7](213.352.7%20Vereinbarung%20%C3%BCber%20die%20Volksschulverh%C3%A4ltnisse%20des%20Weilers%20Kapf%20%28Gemeinde%20Oberegg%20AI%29.md) | Vereinbarung über die Volksschulverhältnisse des Weilers Kapf (Gemeinde Oberegg AI) |  | 2003-12-17 | 2003-12-17 |
 | [213.352.8](213.352.8%20Vereinbarung%20%C3%BCber%20den%20Schulbesuch%20der%20Kinder%20aus%20dem%20Raum%20Kubel%20%28Gemeinde%20Stein%20A.Rh.%29%20in%20der%20Stadt%E2%80%A6.md) | Vereinbarung über den Schulbesuch der Kinder aus dem Raum Kubel (Gemeinde Stein A.Rh.) in der Stadt St.Gallen |  | 1990-08-01 | 1990-08-20 |
