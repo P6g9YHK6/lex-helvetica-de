@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.1](414.1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-10-27 | 1998-10-27 |
+| [414.1](414.1%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1998-10-27 | 2005-08-01 |
 | [414.2](414.2%20Gesetz%20%C3%BCber%20die%20terti%C3%A4re%20Bildung%20%28Terti%C3%A4rbildungsgesetz%29.md) | Gesetz über die tertiäre Bildung | Tertiärbildungsgesetz | 2002-03-01 | 2002-03-01 |
 | [414.21](414.21%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Aufnahmereglement der Pädagogischen Hochschule Thurgau |  | 2003-08-23 | 2003-08-23 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Eignungsabkl%C3%A4rung%20und%20die%20Pr%C3%BCfungen%20der%20P%C3%A4dagogischen%20Hochschule%20Thurgau.md) | Reglement über die Eignungsabklärung und die Prüfungen der Pädagogischen Hochschule Thurgau |  | 2003-11-22 | 2003-11-22 |
