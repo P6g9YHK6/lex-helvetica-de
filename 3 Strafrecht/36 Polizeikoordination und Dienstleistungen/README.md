@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [361.3](361.3%20Verordnung%20%C3%BCber%20die%20Bearbeitung%20erkennungsdienstlicher%20Daten.md) | Verordnung über die Bearbeitung erkennungsdienstlicher Daten |  | 2002-01-01 | 2005-01-01 ([AS 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
 | [363](363%20Bundesgesetz%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Gesetz%29.md) | Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) |  | 2005-01-01 | 2005-01-01 ([AS 2004 5269](https://fedlex.data.admin.ch/eli/oc/2004/811)) |
 | [363.1](363.1%20Verordnung%20%C3%BCber%20die%20Verwendung%20von%20DNA-Profilen%20im%20Strafverfahren%E2%80%A6%20%28DNA-Profil-Verordnung%29.md) | Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung) |  | 2005-01-01 | 2005-08-01 ([AS 2005 3337](https://fedlex.data.admin.ch/eli/oc/2005/485)) |
+| [363.11](363.11%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Leistungs-%20und%20Qualit%C3%A4tsanforderungen%E2%80%A6%20%28DNA-Analyselabor-Verordnung%20EJPD%29.md) | Verordnung des EJPD vom 29. Juni 2005 über die Leistungs- und Qualitätsanforderungen für forensische DNA-Analyselabors (DNA-Analyselabor-Verordnung EJPD) |  | 2005-08-01 | 2005-08-01 ([AS 2005 3341](https://fedlex.data.admin.ch/eli/oc/2005/486)) |
