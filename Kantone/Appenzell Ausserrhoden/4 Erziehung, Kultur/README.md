@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [41](41%20Erziehung/) | Erziehung | <details><summary>32 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Erziehung/411%20Allgemeine%20Bestimmungen/">411</a> Allgemeine Bestimmungen (11)<br>📂 <a href="41%20Erziehung/412%20Volksschule/">412</a> Volksschule (5)<br>📂 <a href="41%20Erziehung/413%20Mittel-%20und%20Hochschulen/">413</a> Mittel- und Hochschulen (5)<br>📂 <a href="41%20Erziehung/414%20Berufsbildung%20und%20Berufsberatung/">414</a> Berufsbildung und Berufsberatung (5)<br>📂 <a href="41%20Erziehung/415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/">415</a> Staatsbeiträge und Stipendien (6)</details> |
+| [41](41%20Erziehung/) | Erziehung | <details><summary>33 Erlasse, Inhalt anzeigen</summary>📂 <a href="41%20Erziehung/411%20Allgemeine%20Bestimmungen/">411</a> Allgemeine Bestimmungen (12)<br>📂 <a href="41%20Erziehung/412%20Volksschule/">412</a> Volksschule (5)<br>📂 <a href="41%20Erziehung/413%20Mittel-%20und%20Hochschulen/">413</a> Mittel- und Hochschulen (5)<br>📂 <a href="41%20Erziehung/414%20Berufsbildung%20und%20Berufsberatung/">414</a> Berufsbildung und Berufsberatung (5)<br>📂 <a href="41%20Erziehung/415%20Staatsbeitr%C3%A4ge%20und%20Stipendien/">415</a> Staatsbeiträge und Stipendien (6)</details> |
 | [42](42%20Kultur/) | Kultur | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="42%20Kultur/421%20Dokumentation/">421</a> Dokumentation (3)<br>📂 <a href="42%20Kultur/422%20Natur-%20und%20Heimatschutz%2C%20Denkmalpflege/">422</a> Natur- und Heimatschutz, Denkmalpflege (7)</details> |
