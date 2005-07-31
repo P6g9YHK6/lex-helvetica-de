@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [154.229](154.229%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Leistung%20von%20Pikettdienst%20durch%20Angestellte%20des%20Amtes%20f%C3%BCr%20Ausl%C3%A4nderfragen.md) | Entschädigung für die Leistung von Pikettdienst durch Angestellte des Amtes für Ausländerfragen |  | 1997-07-01 | 1997-07-01 |
 | [154.230](154.230%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20hauptamtlichen%20Personals%20des%20Zivilschutzes.md) | Reglement über die Nebenbezüge des hauptamtlichen Personals des Zivilschutzes |  | 2003-01-01 | 2003-01-01 |
 | [154.231](154.231%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlich%20Beauftragten%20im%20Veterin%C3%A4rdienst.md) | Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst |  | 2005-01-01 | 2005-01-01 |
+| [154.233](154.233%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Teilnahme%20an%20Kursen%20f%C3%BCr%20Lehrabschlusspr%C3%BCfungs-Expertinnen%20und%20-Experten.md) | Entschädigung für die Teilnahme an Kursen für Lehrabschlussprüfungs-Expertinnen und -Experten |  | 2005-08-01 | 2005-08-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 2005-01-01 |
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Kommunikationsmitteln%E2%80%A6%20%28E-Mail%20und%20Abruf%20von%20Webseiten%29.md) | Verordnung über die Benutzung von elektronischen Kommunikationsmitteln im Arbeitsverhältnis (E-Mail und Abruf von Webseiten) |  | 2003-05-24 | 2003-05-24 |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
