@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [651.100](651.100%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-08-01 | 2005-08-01 |
 | [651.110](651.110%20Dekret%20%C3%BCber%20die%20M%C3%B6glichkeit%20von%20Steuererleichterungen.md) | Dekret über die Möglichkeit von Steuererleichterungen |  | 2001-01-01 | 2001-01-01 |
 | [651.130](651.130%20Dekret%20%C3%BCber%20die%20Anpassung%20der%20Eigenmietwerte%20auf%20den%201.%20Januar%201997.md) | Dekret über die Anpassung der Eigenmietwerte auf den 1. Januar 1997 |  | 1997-01-01 | 1997-01-01 |
 | [651.150](651.150%20Dekret%20%C3%BCber%20die%20Festsetzung%20der%20Eckwerte%20f%C3%BCr%20die%20Besteuerung%20von%20selbst%20bewohntem%20Eigentum.md) | Dekret über die Festsetzung der Eckwerte für die Besteuerung von selbst bewohntem Eigentum |  | 1999-01-01 | 1999-01-01 |
