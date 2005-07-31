@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [813.016.5](813.016.5%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md) | Verordnung vom 2. Februar 2000 über die Gute Laborpraxis (GLPV) | GLPV | 2000-03-01 | 2000-03-01 ([AS 2000 548](https://fedlex.data.admin.ch/eli/oc/2000/99)) |
 | [813.1](813.1%20Bundesgesetz%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikaliengesetz%2C%20ChemG%29.md) | Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG) | ChemG | 2005-01-01 | 2005-08-01 ([AS 2005 2293](https://fedlex.data.admin.ch/eli/oc/2005/388)) |
 | [813.11](813.11%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20gef%C3%A4hrlichen%20Stoffen%20und%20Zubereitungen%20%28Chemikalienverordnung%2C%20ChemV%29.md) | Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) | ChemV | 2005-08-01 | 2005-08-01 ([AS 2005 2721](https://fedlex.data.admin.ch/eli/oc/2005/466)) |
 | [813.112.1](813.112.1%20Verordnung%20%C3%BCber%20die%20Gute%20Laborpraxis%20%28GLPV%29.md) | Verordnung vom 18. Mai 2005 über die Gute Laborpraxis (GLPV) | GLPV | 2005-08-01 | 2005-08-01 ([AS 2005 2795](https://fedlex.data.admin.ch/eli/oc/2005/467)) |
