@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [153.150](153.150%20Verordnung%20betreffend%20Organisation%20und%20Kompetenzen%20der%20Departemente%20und%20%C3%BCbrigen%20Verwaltungseinheiten.md) | Verordnung betreffend Organisation und Kompetenzen der Departemente und übrigen Verwaltungseinheiten |  | 1977-07-01 | 1977-07-01 |
 | [153.180](153.180%20Beschluss%20des%20Regierungsrates%20betreffend%20Neuordnung%20des%20Verwaltungs-%20und%20Rekursverfahrens.md) | Beschluss des Regierungsrates betreffend Neuordnung des Verwaltungs- und Rekursverfahrens |  | 1977-07-01 | 1977-07-01 |
 | [153.200](153.200%20Verordnung%20betreffend%20Regierungs-%20und%20Verwaltungst%C3%A4tigkeit%20in%20ausserordentlichen%20Lagen%20%28KKO%20VO%29.md) | Verordnung betreffend Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen | KKO VO | 1999-03-14 | 1999-03-14 |
+| [153.260](153.260%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md) | Gesetz über den Schutz von Personendaten | Datenschutzgesetz | 2005-08-14 | 2005-08-14 |
 | [153.290](153.290%20Verordnung%20%C3%BCber%20die%20Video%C3%BCberwachung%20%28Video%C3%BCberwachungsverordnung%29.md) | Verordnung über die Videoüberwachung | Videoüberwachungsverordnung | 2005-02-01 | 2005-02-01 |
 | [153.320](153.320%20Verordnung%20zur%20Informatiksicherheit%20%28ISV%29.md) | Verordnung zur Informatiksicherheit | ISV | 2002-04-28 | 2002-04-28 |
 | [153.330](153.330%20Weisung%20des%20Regierungsrates%20betreffend%20die%20Aufnahme%20von%20Telephongespr%C3%A4chen%20in%20der%20Verwaltung.md) | Weisung des Regierungsrates betreffend die Aufnahme von Telephongesprächen in der Verwaltung |  | 1991-10-03 | 1991-10-03 |
