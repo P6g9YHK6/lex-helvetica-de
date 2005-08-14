@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 81](https://img.shields.io/badge/Erlasse-81-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.975.1](0.975.1%20%C3%9Cbereinkommen%20zur%20Schaffung%20der%20Multilateralen%20Investitionsgarantieagentur%20%28mit%20Beilagen%20und%20Anh%C3%A4ngen%29.md) | Übereinkommen vom 11. Oktober 1985 zur Schaffung der Multilateralen Investitionsgarantieagentur (mit Beilagen und Anhängen) |  | 1988-04-12 | 2004-10-08 ([AS 2005 2103](https://fedlex.data.admin.ch/eli/oc/2005/339)) |
 | [0.975.2](0.975.2%20%C3%9Cbereinkommen%20zur%20Beilegung%20von%20Investitionsstreitigkeiten%20zwischen%20Staaten%20und%20Angeh%C3%B6rigen%E2%80%A6%20%281965%29.md) | Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten |  | 1968-06-14 | 2003-08-27 ([AS 2003 3365](https://fedlex.data.admin.ch/eli/oc/2003/466)) |
 | [0.975.212.3](0.975.212.3%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Albanien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 22. September 1992 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Albanien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-04-30 | 1993-04-30 ([AS 1999 1797](https://fedlex.data.admin.ch/eli/oc/1999/289)) |
+| [0.975.212.7](0.975.212.7%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Algerien%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%282004%29.md) | Abkommen vom 30. November 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Volksrepublik Algerien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2005-08-15 | 2005-08-15 ([AS 2006 1911](https://fedlex.data.admin.ch/eli/oc/2006/298)) |
 | [0.975.215.4](0.975.215.4%20Abkommen%20mit%20der%20Republik%20Argentinien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 12. April 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-11-06 | 1992-11-06 ([AS 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281998%29.md) | Abkommen vom 19. November 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Armenien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2002-11-04 | 2002-11-04 ([AS 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
 | [0.975.216.7](0.975.216.7%20Abkommen%20mit%20der%20Volksrepublik%20Bangladesch%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282000%29.md) | Abkommen vom 14. Oktober 2000 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2001-09-03 | 2001-09-03 ([AS 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
