@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -13,9 +13,15 @@
 | [413.300](413.300%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Weiterbildungsschule%20I%20%28Aufnahmeverordnung%20WBS%20I%29.md) | Verordnung über die Aufnahmebedingungen der Weiterbildungsschule I | Aufnahmeverordnung WBS I | 2005-01-01 | 2005-01-01 |
 | [413.310](413.310%20Verordnung%20betreffend%20die%20Promotion%20und%20Leistungsbeurteilung%E2%80%A6%20%28Lernbeurteilungsverordnung%20WBS%29.md) | Verordnung betreffend die Promotion und Leistungsbeurteilung an der Weiterbildungsschule | Lernbeurteilungsverordnung WBS | 2005-01-01 | 2005-01-01 |
 | [413.350](413.350%20Ordnung%20betreffend%20die%20Zusammenarbeit%20von%20Eltern%2C%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%2C%20Lehrpersonen%20sowie%E2%80%A6.md) | Ordnung betreffend die Zusammenarbeit von Eltern, Schülerinnen und Schülern, Lehrpersonen sowie Schulhausleitung und Schulleitung an der Weiterbildungsschule |  | 1997-08-11 | 1997-08-11 |
+| [413.400](413.400%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote%20%28Aufnahmeverordnung%20Br%C3%BCckenangebote%29.md) | Verordnung über die Aufnahme in die Brückenangebote | Aufnahmeverordnung Brückenangebote | 2005-08-15 | 2005-08-15 |
 | [413.410](413.410%20Verordnung%20%C3%BCber%20die%20Lernbeurteilung%20und%20die%20Berichte%20%C3%BCber%20das%20Lern%E2%80%A6%20%28Beurteilungsverordnung%20WBS%20II%29.md) | Verordnung über die Lernbeurteilung und die Berichte über das Lern-, Arbeits- und Sozialverhalten der Weiterbildungsschule II/Brückenangebote | Beurteilungsverordnung WBS II | 2000-08-14 | 2000-08-14 |
+| [413.500](413.500%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Verkehrsschule%20%28Aufnahmeverordnung%20VS%29.md) | Verordnung über die Aufnahmebedingungen der Verkehrsschule | Aufnahmeverordnung VS | 2005-08-15 | 2005-08-15 |
 | [413.510](413.510%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20VS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Verkehrsschule | Promotionsverordnung VS | 2000-08-14 | 2000-08-14 |
 | [413.520](413.520%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20der%20Verkehrsschule%20%28Diplompr%C3%BCfungen%20VS%29.md) | Reglement über die Diplomprüfungen der Verkehrsschule | Diplomprüfungen VS | 2000-01-01 | 2000-01-01 |
+| [413.610](413.610%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Fachmaturit%C3%A4tsschule%20%28Aufnahmeverordnung%20FMS%29.md) | Verordnung über die Aufnahmebedingungen der Fachmaturitätsschule | Aufnahmeverordnung FMS | 2005-08-15 | 2005-08-15 |
+| [413.620](413.620%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20FMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Fachmaturitätsschule Basel-Stadt | Promotionsverordnung FMS | 2005-08-15 | 2005-08-15 |
+| [413.630](413.630%20Verordnung%20%C3%BCber%20die%20Abschl%C3%BCsse%20an%20der%20Fachmaturit%C3%A4tsschule%20Basel-Stadt%20%28Abschlussverordnung%20FMS%29.md) | Verordnung über die Abschlüsse an der Fachmaturitätsschule Basel-Stadt | Abschlussverordnung FMS | 2005-08-15 | 2005-08-15 |
+| [413.700](413.700%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20der%20Handelsmittelschule%20%28Aufnahmeverordnung%20HMS%29.md) | Verordnung über die Aufnahmebedingungen der Handelsmittelschule | Aufnahmeverordnung HMS | 2005-08-15 | 2005-08-15 |
 | [413.710](413.710%20Verordnung%20%C3%BCber%20die%20Zeugnisse%20und%20die%20Promotionen%20und%20Remotionen%20f%C3%BCr%20die%20Kantonale%20Handelsschule%E2%80%A6.md) | Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel |  | 1998-06-26 | 1998-06-26 |
 | [413.715](413.715%20Verordnung%20%C3%BCber%20die%20Zeugnisse%2C%20die%20Promotionen%20und%20Remotionen%E2%80%A6%20%28Promotionsverordnung%20HMS%29.md) | Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Handelsmittelschule | Promotionsverordnung HMS | 2002-08-12 | 2002-08-12 |
 | [413.720](413.720%20Verordnung%20%C3%BCber%20die%20Diplompr%C3%BCfung%20an%20der%20Handelsmittelschule%20Basel%20%28Pr%C3%BCfungsverordnung%20HMS%29.md) | Verordnung über die Diplomprüfung an der Handelsmittelschule Basel | Prüfungsverordnung HMS | 1999-08-09 | 1999-08-09 |
