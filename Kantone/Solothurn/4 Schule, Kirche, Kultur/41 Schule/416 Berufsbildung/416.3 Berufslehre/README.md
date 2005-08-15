@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [416.353.201.10](416.353.201.10%20Zuweisung%20der%20Industrielackierer%20und%20Industrielackiererinnen%20an%20die%20Allgemeine%20Berufsschule%20Z%C3%BCrich.md) | Zuweisung der Industrielackierer und Industrielackiererinnen an die Allgemeine Berufsschule Zürich |  | 2002-08-11 | 2002-08-11 |
 | [416.353.201.2](416.353.201.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Maler-Lehrlinge%20in%20Olten.md) | Kantonale Fachklassen für Maler-Lehrlinge in Olten |  | 1973-10-15 | 1973-10-15 |
 | [416.353.201.3](416.353.201.3%20Zuweisung%20der%20Pfl%C3%A4sterer-Lehrlinge%20an%20die%20Berufsschule%20f%C3%BCr%20Strassenbauer%20in%20Sursee-LU.md) | Zuweisung der Pflästerer-Lehrlinge an die Berufsschule für Strassenbauer in Sursee/LU |  | 1987-04-01 | 1987-04-01 |
+| [416.353.201.4](416.353.201.4%20Zuweisung%20der%20Bauwerktrenner%20und%20Bauwerktrennerinnen%20sowie%20Betonwerker%20und%20Betonwerkerinnen%E2%80%A6.md) | Zuweisung der Bauwerktrenner und Bauwerktrennerinnen sowie Betonwerker und Betonwerkerinnen an die Berufsschule Zofingen |  | 2005-08-16 | 2005-08-16 |
 | [416.353.201.5](416.353.201.5%20Zuweisung%20der%20Anlehrlinge%20aus%20dem%20Bauhauptgewerbe%20an%20die%20Gewerbeschule%20Sursee-LU.md) | Zuweisung der Anlehrlinge aus dem Bauhauptgewerbe an die Gewerbeschule Sursee/LU |  | 1984-04-01 | 1984-04-01 |
 | [416.353.201.6](416.353.201.6%20Zuweisung%20der%20Bauisoleur-Lehrlinge%20an%20die%20Gewerbeschule%20der%20Stadt%20St.%20Gallen.md) | Zuweisung der Bauisoleur-Lehrlinge an die Gewerbeschule der Stadt St. Gallen |  | 1985-04-01 | 1985-04-01 |
 | [416.353.201.71](416.353.201.71%20Interkantonale%20Fachklassen%20f%C3%BCr%20Heizungszeichner-Lehrlinge%20in%20Bern%20und%20Basel.md) | Interkantonale Fachklassen für Heizungszeichner-Lehrlinge in Bern und Basel |  | 1975-04-01 | 1975-04-01 |
@@ -37,6 +38,7 @@
 | [416.353.211.1](416.353.211.1%20Ausbildung%20zum%20Informatik-Fachmann%3B%20Erlass%20eines%20kantonalen%2C%20vorl%C3%A4ufigen%20Ausbildungsreglements.md) | Ausbildung zum Informatik-Fachmann; Erlass eines kantonalen, vorläufigen Ausbildungsreglements |  | 1989-03-15 | 1989-03-15 |
 | [416.353.211.2](416.353.211.2%20Reglement%20%C3%BCber%20die%20Ausbildung%20und%20die%20Lehrabschlusspr%C3%BCfung%20des%20Informatik%20Fachmanns.md) | Reglement über die Ausbildung und die Lehrabschlussprüfung des Informatik Fachmanns |  | 1995-05-01 | 1995-05-01 |
 | [416.353.211.3](416.353.211.3%20Zuweisung%20der%20Informations-%20und%20Dokumentationsassistenten%20und%20-assistentinnen%E2%80%A6%20%28GIBB%29.md) | Zuweisung der Informations- und Dokumentationsassistenten und -assistentinnen an die Gewerblich-industrielle Berufsschule Bern (GIBB) |  | 2000-08-16 | 2000-08-16 |
+| [416.353.211.4](416.353.211.4%20Zuweisung%20der%20Telematiker%20und%20Telematikerinnen%20an%20die%20Allgemeine%20Gewerbeschule%20Basel.md) | Zuweisung der Telematiker und Telematikerinnen an die Allgemeine Gewerbeschule Basel |  | 2005-08-16 | 2005-08-16 |
 | [416.353.212.1](416.353.212.1%20Zuweisung%20der%20G%C3%A4rtner-Lehrlinge%20an%20die%20Gewerblich-industrielle%20Berufsschule%E2%80%A6.md) | Zuweisung der Gärtner-Lehrlinge an die Gewerblich-industrielle Berufsschule Solothurn-Balsthal-Gerlafingen, die Gewerblich-industrielle Berufsschule Lyss und an die Ingenieurschule Wädenswil |  | 1987-04-01 | 1987-04-01 |
 | [416.353.212.4](416.353.212.4%20Zuweisung%20der%20Landschaftsbauzeichner%20an%20die%20Ingenieurschule%20W%C3%A4denswil.md) | Zuweisung der Landschaftsbauzeichner an die Ingenieurschule Wädenswil |  | 1988-04-01 | 1988-04-01 |
 | [416.353.215.1](416.353.215.1%20Kantonale%20Fachklassen%20f%C3%BCr%20Koch-Lehrlinge%20in%20Solothurn.md) | Kantonale Fachklassen für Koch-Lehrlinge in Solothurn |  | 1974-04-01 | 1974-04-01 |
@@ -57,6 +59,7 @@
 | [416.353.250.1](416.353.250.1%20Interkantonale%20Fachklassen%20f%C3%BCr%20Uhrmacher-Rhabilleur-Lehrlinge%20und%20Industrie-Uhrmacher-Lehrlinge%E2%80%A6.md) | Interkantonale Fachklassen für Uhrmacher-Rhabilleur-Lehrlinge und Industrie-Uhrmacher-Lehrlinge in Solothurn |  | 1978-04-01 | 1978-04-01 |
 | [416.353.250.2](416.353.250.2%20Kantonale%20Fachklassen%20f%C3%BCr%20Werkzeug--Etampesmacher-Lehrlinge%20in%20Grenchen.md) | Kantonale Fachklassen für Werkzeug- / Etampesmacher-Lehrlinge in Grenchen |  | 1979-04-01 | 1979-04-01 |
 | [416.353.260.1](416.353.260.1%20Zuweisung%20der%20Dentalassistenten%20und%20Dentalassistentinnen%20an%20den%20Verein%E2%80%A6%20%28Berufsschule%20in%20Bern%29.md) | Zuweisung der Dentalassistenten und Dentalassistentinnen an den Verein für Medizinische Assistenzberufe VMA (Berufsschule in Bern) |  | 2002-08-12 | 2002-08-12 |
+| [416.353.260.2](416.353.260.2%20Zuweisung%20der%20Podologen%20und%20Podologinnen%20an%20die%20Berufsschule%20Zofingen.md) | Zuweisung der Podologen und Podologinnen an die Berufsschule Zofingen |  | 2005-08-16 | 2005-08-16 |
 | [416.353.270.1](416.353.270.1%20Zuweisung%20der%20Lehrt%C3%B6chter%20im%20Beruf%20Verkaufsberaterin%20%28Textilhandarbeiten%29%20f%C3%BCr%20den%20beruflichen%E2%80%A6.md) | Zuweisung der Lehrtöchter im Beruf Verkaufsberaterin (Textilhandarbeiten) für den beruflichen Unterricht im 3. Lehrjahr an die Berufs- und Frauenfachschule St. Gallen |  | 1987-04-01 | 1987-04-01 |
 | [416.353.280.1](416.353.280.1%20Zuweisung%20der%20Forstwarte%20und%20Forstwartinnen%20an%20das%20Berufs-%20und%20Weiterbildungszentrum%20Lyss%E2%80%A6.md) | Zuweisung der Forstwarte und Forstwartinnen an das Berufs- und Weiterbildungszentrum Lyss und an die Gewerblich-industrielle Berufsschule Liestal |  | 2002-08-11 | 2002-08-11 |
 | [416.353.290.1](416.353.290.1%20Einf%C3%BChrungskurse%20von%20Berufsverb%C3%A4nden%20im%20Rahmen%20der%20Berufslehre%20f%C3%BCr%20die%20Aneignung%20grundlegender%E2%80%A6.md) | Einführungskurse von Berufsverbänden im Rahmen der Berufslehre für die Aneignung grundlegender Fertigkeiten |  | 1982-02-16 | 1982-02-16 |
