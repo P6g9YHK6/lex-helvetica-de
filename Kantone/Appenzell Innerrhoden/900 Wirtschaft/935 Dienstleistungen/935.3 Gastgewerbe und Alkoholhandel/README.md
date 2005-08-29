@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [935.300](935.300%20Gesetz%20%C3%BCber%20das%20Gastgewerbe%20und%20den%20Handel%20mit%20alkoholischen%20Getr%C3%A4nken%20%28Gastgewerbegesetz%2C%20GaG%29.md) | Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken | Gastgewerbegesetz, GaG | 2005-04-24 | 2005-04-24 |
+| [935.301](935.301%20Standeskommissionsbeschluss%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20f%C3%BCr%20den%20Wirteberuf.md) | Standeskommissionsbeschluss über den Fähigkeitsausweis für den Wirteberuf |  | 2005-08-30 | 2005-08-30 |
