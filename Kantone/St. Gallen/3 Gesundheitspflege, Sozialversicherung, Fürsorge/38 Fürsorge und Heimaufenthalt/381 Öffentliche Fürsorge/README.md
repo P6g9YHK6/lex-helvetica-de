@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [381.12](381.12%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Asylsuchenden.md) | Verordnung über die Aufnahme von Asylsuchenden |  | 2005-06-01 | 2005-06-01 |
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
 | [381.19](381.19%20Regierungsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Erteilung%20von%20Sammlungsbewilligungen.md) | Regierungsbeschluss über die Zuständigkeit für die Erteilung von Sammlungsbewilligungen |  | 1996-03-01 | 1996-03-01 |
+| [381.30](381.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2005-08-30 | 2005-08-30 |
 | [381.917](381.917%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20regionale%20Pflegeheim%20in%20Gossau.md) | Grossratsbeschluss über den Staatsbeitrag an das regionale Pflegeheim in Gossau |  | 1975-01-09 | 1975-01-09 |
 | [381.924](381.924%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20den%20Neubau%20des%20Betagtenheims%20Kirchberg.md) | Grossratsbeschluss über den Staatsbeitrag an den Neubau des Betagtenheims Kirchberg |  | 1988-04-07 | 1988-04-07 |
 | [381.925](381.925%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20Umbau%20und%20Erweiterung%20des%20Alters-%20und%20Pflegeheims%E2%80%A6.md) | Grossratsbeschluss über den Staatsbeitrag an Umbau und Erweiterung des Alters- und Pflegeheims Lindenhof in St.Gallen |  | 1990-11-08 | 1990-11-08 |
