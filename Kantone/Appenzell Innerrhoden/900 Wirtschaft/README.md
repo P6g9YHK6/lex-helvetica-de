@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [910](910%20Landwirtschaft%20allgemein/) | Landwirtschaft allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Landwirtschaft%20allgemein/910.000%20Landwirtschaftsgesetz%20%28LaG%29.md">910.000</a> Landwirtschaftsgesetz</details> |
+| [910](910%20Landwirtschaft%20allgemein/) | Landwirtschaft allgemein | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="910%20Landwirtschaft%20allgemein/910.000%20Landwirtschaftsgesetz%20%28LaG%29.md">910.000</a> Landwirtschaftsgesetz<br>📄 <a href="910%20Landwirtschaft%20allgemein/910.211%20Standeskommissionsbeschluss%20%C3%BCber%20Qualit%C3%A4t%20und%20Vernetzung%20von%20%C3%B6kologischen%20Ausgleichsfl%C3%A4chen%E2%80%A6.md">910.211</a> Standeskommissionsbeschluss über Qualität und Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft</details> |
 | [911](911%20B%C3%A4uerliches%20Bodenrecht/) | Bäuerliches Bodenrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="911%20B%C3%A4uerliches%20Bodenrecht/911.000%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht.md">911.000</a> Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht</details> |
 | [913](913%20Flurgenossenschaften%20und%20Strukturverbesserung/) | Flurgenossenschaften und Strukturverbesserung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="913%20Flurgenossenschaften%20und%20Strukturverbesserung/913.000%20Gesetz%20%C3%BCber%20die%20Flurgenossenschaften.md">913.000</a> Gesetz über die Flurgenossenschaften</details> |
 | [916](916%20Landwirtschaftliche%20Produktion/) | Landwirtschaftliche Produktion | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.4%20Tierseuchen/">916.4</a> Tierseuchen (1)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.5%20Alpen/">916.5</a> Alpen (1)<br>📂 <a href="916%20Landwirtschaftliche%20Produktion/916.9%20Viehhandel/">916.9</a> Viehhandel (1)</details> |
