@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [713.100](713.100%20Gesetz%20%C3%BCber%20Raumplanung%2C%20Umweltschutz%20und%20Bauwesen%20%28Baugesetz%2C%20BauG%29.md) | Gesetz über Raumplanung, Umweltschutz und Bauwesen | Baugesetz, BauG | 2002-12-01 | 2002-12-01 |
 | [713.111](713.111%20Allgemeine%20Verordnung%20zum%20Baugesetz%20%28ABauV%29.md) | Allgemeine Verordnung zum Baugesetz | ABauV | 2005-09-01 | 2005-09-01 |
+| [713.112](713.112%20Verordnung%20%C3%BCber%20Landumlegung%2C%20Grenzbereinigung%20und%20Enteignung%20%28LEV%29.md) | Verordnung über Landumlegung, Grenzbereinigung und Enteignung | LEV | 2005-09-01 | 2005-09-01 |
 | [713.115](713.115%20Kantonales%20Reglement%20%C3%BCber%20Ersatzabgaben%20f%C3%BCr%20die%20Befreiung%20von%20der%20Parkplatzerstellungspflicht%20%28EPR%29.md) | Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzerstellungspflicht | EPR | 1994-04-01 | 1994-04-01 |
 | [713.125](713.125%20Verordnung%20%C3%BCber%20die%20vom%20Departement%20Bau%2C%20Verkehr%20und%20Umwelt%20f%C3%BCr%20Entscheide%20%C3%BCber%20Baugesuche%E2%80%A6%20%28GebV%20AfB%29.md) | Verordnung über die vom Departement Bau, Verkehr und Umwelt für Entscheide über Baugesuche zu erhebenden Gebühren | GebV AfB | 2005-09-01 | 2005-09-01 |
 | [713.130](713.130%20Grossratsbeschluss%20%C3%BCber%20den%20kantonalen%20Richtplan.md) | Grossratsbeschluss über den kantonalen Richtplan |  | 1997-02-17 | 1997-02-17 |
