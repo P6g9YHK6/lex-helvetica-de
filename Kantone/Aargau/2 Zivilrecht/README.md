@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 47](https://img.shields.io/badge/Erlasse-47-A3261F)
+![Erlasse: 48](https://img.shields.io/badge/Erlasse-48-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [21](21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/) | Bundeszivilrecht: Ergänzende kantonale Erlasse | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/210%20Zivilgesetzbuch/">210</a> Zivilgesetzbuch – Zivilstand – Obligationenrecht (13)</details> |
+| [21](21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/) | Bundeszivilrecht: Ergänzende kantonale Erlasse | <details><summary>14 Erlasse, Inhalt anzeigen</summary>📂 <a href="21%20Bundeszivilrecht%20-%20Erg%C3%A4nzende%20kantonale%20Erlasse/210%20Zivilgesetzbuch/">210</a> Zivilgesetzbuch – Zivilstand – Obligationenrecht (14)</details> |
 | [22](22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/) | Zivilprozessrecht und verwandte Gebiete | <details><summary>8 Erlasse, Inhalt anzeigen</summary>📂 <a href="22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/220%20Interkantonale%20Vereinbarungen/">220</a> Interkantonale Vereinbarungen (3)<br>📂 <a href="22%20Zivilprozessrecht%20und%20verwandte%20Gebiete/221%20Zivilprozess/">221</a> Zivilprozess – Verfahrenskosten – Gleichstellung von Frau und Mann (5)</details> |
 | [23](23%20Vollstreckung/) | Vollstreckung – Schuldbetreibung und Konkurs | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="23%20Vollstreckung/230%20Interkantonale%20Vereinbarungen/">230</a> Interkantonale Vereinbarungen (1)<br>📂 <a href="23%20Vollstreckung/231%20Verfahren/">231</a> Verfahren (1)</details> |
 | [25](25%20Strafrecht/) | Strafrecht – Strafrechtspflege – Opferhilfe | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="25%20Strafrecht/250%20Interkantonale%20Rechtshilfe/">250</a> Interkantonale Rechtshilfe (1)<br>📂 <a href="25%20Strafrecht/251%20Strafprozess/">251</a> Strafprozess (3)<br>📂 <a href="25%20Strafrecht/253%20Strafvollzug/">253</a> Strafvollzug (7)<br>📂 <a href="25%20Strafrecht/255%20Opferhilfe/">255</a> Opferhilfe (1)</details> |
