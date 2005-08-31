@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [962.1](962.1%20Strafprozessgesetz%20%28EG-StPO%29.md) | Strafprozessgesetz | EG-StPO | 2003-07-01 | 2003-07-01 |
+| [962.11](962.11%20Strafprozessverordnung%20%28StPV%29.md) | Strafprozessverordnung | StPV | 2005-09-01 | 2005-09-01 |
 | [962.13](962.13%20Haftrichterordnung.md) | Haftrichterordnung |  | 2003-07-01 | 2003-07-01 |
 | [962.151](962.151%20Reglement%20f%C3%BCr%20die%20Unterst%C3%BCtzungskasse%20der%20Strafanstalt%20Saxerriet.md) | Reglement für die Unterstützungskasse der Strafanstalt Saxerriet |  | 1983-01-01 | 1983-01-01 |
 | [962.17](962.17%20Verordnung%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe.md) | Verordnung über die Bewährungshilfe |  | 2003-01-01 | 2003-01-01 |
