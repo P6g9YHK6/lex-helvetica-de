@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [312.1](312.1%20Gesetz%20%C3%BCber%20die%20Volksschule%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule | Volksschulgesetz | 2002-08-01 | 2002-08-01 |
+| [312.11](312.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Volksschule%20%28Volksschulverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Volksschule | Volksschulverordnung | 2005-09-01 | 2005-09-01 |
 | [312.12](312.12%20Statut%20der%20Bildungsplanung%20Zentralschweiz%20%28BPZ-Statut%29.md) | Statut der Bildungsplanung Zentralschweiz | BPZ-Statut | 2000-07-01 | 2000-07-01 |
 | [312.14](312.14%20Vollzugsverordnung%20zum%20Volksschulgesetz%20betreffend%20die%20Leistung%20von%20Baubeitr%C3%A4gen%20%28Schulbauverordnung%29.md) | Vollzugsverordnung zum Volksschulgesetz betreffend die Leistung von Baubeiträgen | Schulbauverordnung | 2003-08-01 | 2003-08-01 |
 | [312.15](312.15%20Vollzugsverordnung%20%C3%BCber%20die%20Organisation%E2%80%A6%20%28Schulverordnung%20Heilp%C3%A4dagogische%20Schule%29.md) | Vollzugsverordnung über die Organisation der Heilpädagogischen Schule | Schulverordnung Heilpädagogische Schule | 2001-09-15 | 2001-09-15 |
