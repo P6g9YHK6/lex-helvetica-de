@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [959.010](959.010%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-04-02 | 1937-04-02 |
 | [959.100](959.100%20Gesetz%20%C3%BCber%20Lotterien%20und%20Gl%C3%BCcksspiele.md) | Gesetz über Lotterien und Glücksspiele |  | 2002-07-01 | 2002-07-01 |
+| [959.111](959.111%20Verordnung%20%C3%BCber%20Lotterien%2C%20Pr%C3%A4mienanleihen%20und%20gewerbsm%C3%A4ssige%20Wetten%20%28Lotterieverordnung%29.md) | Verordnung über Lotterien, Prämienanleihen und gewerbsmässige Wetten | Lotterieverordnung | 2005-09-01 | 2005-09-01 |
