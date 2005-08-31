@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [461](461%20Jugend%20und%20Sport/) | Jugend und Sport – Schulsport | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="461%20Jugend%20und%20Sport/461.120%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20im%20freiwilligen%20Schulsport.md">461.120</a> Dekret über die Entschädigung im freiwilligen Schulsport</details> |
+| [461](461%20Jugend%20und%20Sport/) | Jugend und Sport – Schulsport | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="461%20Jugend%20und%20Sport/461.113%20Verordnung%20%C3%BCber%20%C2%ABJugend%20und%20Sport%C2%BB%20%28J%2BS%29%20und%20den%20freiwilligen%20Schulsport.md">461.113</a> Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport<br>📄 <a href="461%20Jugend%20und%20Sport/461.120%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20im%20freiwilligen%20Schulsport.md">461.120</a> Dekret über die Entschädigung im freiwilligen Schulsport</details> |

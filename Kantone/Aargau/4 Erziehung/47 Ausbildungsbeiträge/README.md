@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [471](471%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="471%20Allgemeines/471.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Ausbildung%20%28Stipendiengesetz%29.md">471.100</a> Gesetz über die Förderung der Ausbildung<br>📄 <a href="471%20Allgemeines/471.110%20Dekret%20%C3%BCber%20die%20Mindest-%20und%20H%C3%B6chstans%C3%A4tze%20der%20Stipendien.md">471.110</a> Dekret über die Mindest- und Höchstansätze der Stipendien</details> |
-| [473](473%20Ausserkantonale%20Ausbildungen/) | Ausserkantonale Ausbildungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="473%20Ausserkantonale%20Ausbildungen/473.110%20Dekret%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20Ausbildungen%20an%20ausserkantonalen%20Fachschulen.md">473.110</a> Dekret über Beiträge für Ausbildungen an ausserkantonalen Fachschulen</details> |
+| [473](473%20Ausserkantonale%20Ausbildungen/) | Ausserkantonale Ausbildungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="473%20Ausserkantonale%20Ausbildungen/473.110%20Dekret%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20Ausbildungen%20an%20ausserkantonalen%20Fachschulen.md">473.110</a> Dekret über Beiträge für Ausbildungen an ausserkantonalen Fachschulen<br>📄 <a href="473%20Ausserkantonale%20Ausbildungen/473.111%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20f%C3%BCr%20Ausbildungen%20an%20ausserkantonalen%20Fachschulen%20%28Fachschulverordnung%29.md">473.111</a> Verordnung über Beiträge für Ausbildungen an ausserkantonalen Fachschulen</details> |

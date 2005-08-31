@@ -2,17 +2,19 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [611.113](611.113%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Anteile%20des%20Kantons%20Aargau%20am%20Reingewinn%E2%80%A6%20%28Sport-Toto-Verordnung%29.md) | Verordnung über die Verwendung der Anteile des Kantons Aargau am Reingewinn der Sport-Toto-Gesellschaft | Sport-Toto-Verordnung | 2005-09-01 | 2005-09-01 |
 | [611.181](611.181%20Reglement%20Gewerblicher%20Berufsbildungsfonds.md) | Reglement Gewerblicher Berufsbildungsfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.182](611.182%20Reglement%20Kulturfonds.md) | Reglement Kulturfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.183](611.183%20Reglement%20Reise-%20und%20Ausstattungsfonds%20der%20Schule%20der%20Pestalozzistiftung%20Olsberg.md) | Reglement Reise- und Ausstattungsfonds der Schule der Pestalozzistiftung Olsberg |  | 1997-12-17 | 1997-12-17 |
 | [611.184](611.184%20Reglement%20Alte%20Kantonsschule%20Aarau-Stipendienfonds.md) | Reglement Alte Kantonsschule Aarau / Stipendienfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.185](611.185%20Reglement%20Kantonsschule%20Wettingen-Stipendienfonds.md) | Reglement Kantonsschule Wettingen / Stipendienfonds |  | 1997-12-17 | 1997-12-17 |
+| [611.186](611.186%20Reglement%20Sozialfonds.md) | Reglement Sozialfonds |  | 2005-09-01 | 2005-09-01 |
 | [611.191](611.191%20Reglement%20Behindertenfonds.md) | Reglement Behindertenfonds |  | 1999-02-17 | 1999-02-17 |
 | [611.193](611.193%20Reglement%20%C3%BCber%20den%20Fonds%20des%20Wohn-%20und%20Besch%C3%A4ftigungsheims%20Sternbild.md) | Reglement über den Fonds des Wohn- und Beschäftigungsheims Sternbild |  | 2002-08-05 | 2002-08-05 |
 | [611.194](611.194%20Reglement%20%C3%BCber%20den%20Fonds%20des%20Zentrums%20f%C3%BCr%20Arbeit%20und%20Besch%C3%A4ftigung.md) | Reglement über den Fonds des Zentrums für Arbeit und Beschäftigung |  | 2002-08-05 | 2002-08-05 |
