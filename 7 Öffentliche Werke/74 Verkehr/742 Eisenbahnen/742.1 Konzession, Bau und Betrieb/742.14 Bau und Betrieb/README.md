@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [742.140](742.140%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20das%20Reglement%20des%20Fonds%20f%C3%BCr%20die%20Eisenbahngrossprojekte.md) | Verordnung der Bundesversammlung vom 9. Oktober 1998 über das Reglement des Fonds für die Eisenbahngrossprojekte |  | 1998-11-29 | 2005-01-01 ([AS 2005 2517](https://fedlex.data.admin.ch/eli/oc/2005/430)) |
+| [742.140.3](742.140.3%20Bundesgesetz%20%C3%BCber%20den%20Anschluss%20der%20Ost-%20und%20der%20Westschweiz%E2%80%A6%20%28HGV-Anschluss-Gesetz%2C%20HGVAnG%29.md) | Bundesgesetz vom 18. März 2005 über den Anschluss der Ost- und der Westschweiz an das europäische Eisenbahn-Hochleistungsnetz (HGV-Anschluss-Gesetz, HGVAnG) | HGVAnG | 2005-09-01 | 2005-09-01 ([AS 2005 4239](https://fedlex.data.admin.ch/eli/oc/2005/555)) |
 | [742.141.1](742.141.1%20Verordnung%20%C3%BCber%20Bau%20und%20Betrieb%20der%20Eisenbahnen%20%28Eisenbahnverordnung%2C%20EBV%29.md) | Verordnung vom 23. November 1983 über Bau und Betrieb der Eisenbahnen (Eisenbahnverordnung, EBV) | EBV | 1984-01-01 | 2004-01-01 ([AS 2003 2482](https://fedlex.data.admin.ch/eli/oc/2003/369)) |
 | [742.141.11](742.141.11%20Ausf%C3%BChrungsbestimmungen%20zur%20Eisenbahnverordnung%20%28AB-EBV%29.md) | Ausführungsbestimmungen vom 15. Dezember 1983 zur Eisenbahnverordnung (AB-EBV) | AB-EBV | 1984-01-01 | 2004-12-12 ([AS 2004 4633](https://fedlex.data.admin.ch/eli/oc/2004/710)) |
 | [742.141.142.1](742.141.142.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Zulassung%20von%20Triebfahrzeugf%C3%BChrenden%20der%20Eisenbahnen%20%28VTE%29.md) | Verordnung des UVEK vom 30. Oktober 2003 über die Zulassung von Triebfahrzeugführenden der Eisenbahnen (VTE) | VTE | 2003-12-14 | 2003-12-14 ([AS 2003 4355](https://fedlex.data.admin.ch/eli/oc/2003/655)) |
