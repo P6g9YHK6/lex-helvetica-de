@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -11,5 +11,6 @@
 | [423.110](423.110%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Mittelschulen%20%28Mittelschuldekret%29.md) | Dekret über die Organisation der Mittelschulen | Mittelschuldekret | 2005-01-01 | 2005-01-01 |
 | [423.152](423.152%20Verordnung%20%C3%BCber%20die%20Promotion%20und%20die%20Maturit%C3%A4t%20an%20den%20Mittelschulen%20%28Maturit%C3%A4tsverordnung%29.md) | Verordnung über die Promotion und die Maturität an den Mittelschulen | Maturitätsverordnung | 2003-07-01 | 2003-07-01 |
 | [423.154](423.154%20Verordnung%20%C3%BCber%20die%20Promotion%2C%20das%20Diplom%20und%20die%20Berufsmaturit%C3%A4t%20an%20den%20Handelsmittelschulen.md) | Verordnung über die Promotion, das Diplom und die Berufsmaturität an den Handelsmittelschulen | V Promotion, Diplom und Berufsmaturität HMS | 2004-05-01 | 2004-05-01 |
+| [423.191](423.191%20Verordnung%20%C3%BCber%20die%20Schulgelder%20f%C3%BCr%20ausserkantonale%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20an%20den%20kantonalen%E2%80%A6.md) | Verordnung über die Schulgelder für ausserkantonale Schülerinnen und Schüler an den kantonalen Mittelschulen und Studierende an der Aargauischen Maturitätsschule für Erwachsene |  | 2005-09-01 | 2005-09-01 |
 | [423.310](423.310%20Dekret%20%C3%BCber%20die%20Errichtung%20und%20Organisation%20der%20Diplommittelschulen%20%28D%20Organisation%20FMS%29.md) | Dekret über die Errichtung und Organisation der Diplommittelschulen | D Organisation FMS | 2005-01-01 | 2005-01-01 |
 | [423.921](423.921%20Verordnung%20%C3%BCber%20den%20Instrumentalunterricht%20an%20den%20Mittelschulen.md) | Verordnung über den Instrumentalunterricht an den Mittelschulen |  | 2005-08-01 | 2005-08-01 |
