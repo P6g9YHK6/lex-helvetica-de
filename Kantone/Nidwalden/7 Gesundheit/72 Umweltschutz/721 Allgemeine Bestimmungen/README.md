@@ -2,11 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [721.1](721.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28Kantonales%20Umweltschutzgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über den Umweltschutz | Kantonales Umweltschutzgesetz | 2005-09-01 | 2005-09-01 |
+| [721.11](721.11%20Vollzugsverordnung%20zum%20kantonalen%20Umweltschutzgesetz%20%28Kantonale%20Umweltschutzverordnung%29.md) | Vollzugsverordnung zum kantonalen Umweltschutzgesetz | Kantonale Umweltschutzverordnung | 2005-09-01 | 2005-09-01 |
 | [721.21](721.21%20Vereinbarung%20%C3%BCber%20den%20Betrieb%20eines%20Chemiewehr-%20und%20Strahlenschutz-St%C3%BCtzpunktes%20der%20Kantone%20Obwalden%E2%80%A6.md) | Vereinbarung über den Betrieb eines Chemiewehr- und Strahlenschutz-Stützpunktes der Kantone Obwalden und Nidwalden |  | 1997-01-01 | 1997-01-01 |
 | [721.22](721.22%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2004-01-01 | 2004-01-01 |
+| [721.11_Anhang](721.11_Anhang%20Vollzugsverordnung%20zum%20kantonalen%20Umweltschutzgesetz%20%28Anhang%20%E2%80%A6%20%28Kantonale%20Umweltschutzverordnung%29.md) | Vollzugsverordnung zum kantonalen Umweltschutzgesetz (Anhang: Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren) | Kantonale Umweltschutzverordnung | 2005-09-01 | 2005-09-01 |
