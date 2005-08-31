@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [381.12](381.12%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Asylsuchenden.md) | Verordnung über die Aufnahme von Asylsuchenden |  | 2005-06-01 | 2005-06-01 |
 | [381.18](381.18%20Verordnung%20%C3%BCber%20private%20Betagten-%20und%20Pflegeheime.md) | Verordnung über private Betagten- und Pflegeheime |  | 2004-04-01 | 2004-04-01 |
+| [381.181](381.181%20Regierungsbeschluss%20%C3%BCber%20die%20Pflegeheimliste.md) | Regierungsbeschluss über die Pflegeheimliste |  | 2005-09-01 | 2005-09-01 |
 | [381.19](381.19%20Regierungsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20f%C3%BCr%20die%20Erteilung%20von%20Sammlungsbewilligungen.md) | Regierungsbeschluss über die Zuständigkeit für die Erteilung von Sammlungsbewilligungen |  | 1996-03-01 | 1996-03-01 |
 | [381.30](381.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%E2%80%A6.md) | Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE |  | 2005-08-30 | 2005-08-30 |
 | [381.917](381.917%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20regionale%20Pflegeheim%20in%20Gossau.md) | Grossratsbeschluss über den Staatsbeitrag an das regionale Pflegeheim in Gossau |  | 1975-01-09 | 1975-01-09 |
