@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [461.113](461.113%20Verordnung%20%C3%BCber%20%C2%ABJugend%20und%20Sport%C2%BB%20%28J%2BS%29%20und%20den%20freiwilligen%20Schulsport.md) | Verordnung über «Jugend und Sport» (J+S) und den freiwilligen Schulsport |  | 2005-09-01 | 2005-09-01 |
 | [461.120](461.120%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20im%20freiwilligen%20Schulsport.md) | Dekret über die Entschädigung im freiwilligen Schulsport |  | 2005-01-01 | 2005-01-01 |
