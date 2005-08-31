@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [945.5](945.5%20Regierungsratsbeschluss%20betreffend%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Abkommen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Beitritt des Kantons Bern zum Interkantonalen Abkommen zur Ausführung koordinierter Kontrollen der Westschweizer Selbsteinkellerer |  | 2005-03-23 | 2005-03-23 |
 | [945.1-1](945.1-1%20Interkantonale%20Vereinbarung%20zum%20Abbau%20technischer%20Handelshemmnisse%20%28IVTH%29.md) | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | IVTH | 2001-11-05 | 2001-11-05 |
 | [945.3-1](945.3-1%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 2003-01-01 | 2003-01-01 |
+| [945.51-1](945.51-1%20Interkantonales%20Abkommen%20zur%20Ausf%C3%BChrung%20koordinierter%20Kontrollen%20der%20Westschweizer%20Selbsteinkellerer.md) | Interkantonales Abkommen zur Ausführung koordinierter Kontrollen der Westschweizer Selbsteinkellerer |  | 2005-09-01 | 2005-09-01 |
