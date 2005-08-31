@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -12,5 +12,7 @@
 | [991.020](991.020%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Polizeit%C3%A4tigkeit%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Landschaft und Aargau über die Polizeitätigkeit auf den Autobahnen A2 und A3 |  | 1996-11-01 | 1996-11-01 |
 | [991.050](991.050%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fahrlehrer-Pr%C3%BCfungskommission.md) | Interkantonale Vereinbarung über die Fahrlehrer-Prüfungskommission |  | 1995-01-01 | 1995-01-01 |
 | [991.100](991.100%20Gesetz%20%C3%BCber%20den%20Vollzug%20des%20Strassenverkehrsrechtes.md) | Gesetz über den Vollzug des Strassenverkehrsrechtes |  | 2004-01-01 | 2004-01-01 |
+| [991.111](991.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Strassenverkehrsrechtes%20%28Strassenverkehrsverordnung%20%5BSVV%5D%29.md) | Verordnung über den Vollzug des Strassenverkehrsrechtes | Strassenverkehrsverordnung [SVV] | 2005-09-01 | 2005-09-01 |
 | [991.171](991.171%20Vereinbarung%20zwischen%20den%20Kantonen%20Zug%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20amtlichen%20Nachkontrollen%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zug und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
 | [991.173](991.173%20Vereinbarung%20zwischen%20den%20Kantonen%20Basel-Stadt%2C%20Basel-Landschaft%20und%20Aargau%20%C3%BCber%20die%20Durchf%C3%BChrung%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Basel-Stadt, Basel-Landschaft und Aargau über die Durchführung der amtlichen Nachkontrollen von Fahrzeugen |  | 1997-07-01 | 1997-07-01 |
+| [991.511](991.511%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Vollziehungsverordnung zum Bundesgesetz über Ordnungsbussen im Strassenverkehr |  | 2005-09-01 | 2005-09-01 |
