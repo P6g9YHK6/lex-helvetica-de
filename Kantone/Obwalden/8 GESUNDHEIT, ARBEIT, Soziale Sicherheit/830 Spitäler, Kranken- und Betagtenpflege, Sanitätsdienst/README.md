@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [830.11](830.11%20Spitalverordnung.md) | Spitalverordnung |  | 2005-01-01 | 2005-01-01 |
 | [830.111](830.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%BChrung%20des%20Kantonsspitals%20als%20Regiebetrieb%20nach%20den%20Grunds%C3%A4tzen%E2%80%A6.md) | Ausführungsbestimmungen über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung |  | 2004-01-01 | 2004-01-01 |
+| [830.114](830.114%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2005-09-01 ([OW OGS 2005, 050 - ABl 2005, 1038](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/796/pdf_file)) |
 | [830.2](830.2%20Verwaltungsvereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20der%20Kantonsspit%C3%A4ler%20von%20Uri%2C%20Obwalden%20und%20Nidwalden.md) | Verwaltungsvereinbarung über die Zusammenarbeit der Kantonsspitäler von Uri, Obwalden und Nidwalden |  | 1999-01-01 | 1999-01-01 |
 | [830.31](830.31%20Verordnung%20%C3%BCber%20Patientenrechte.md) | Verordnung über Patientenrechte |  | 1992-01-01 | 1992-01-01 |
 | [830.41](830.41%20Verordnung%20%C3%BCber%20Baubeitr%C3%A4ge%20an%20Betagtenheime.md) | Verordnung über Baubeiträge an Betagtenheime |  | 1992-01-01 | 1992-01-01 |
