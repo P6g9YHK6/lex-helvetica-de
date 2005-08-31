@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Bereiche
 
@@ -16,6 +16,7 @@
 |---|---|---|---|---|
 | [439.12](439.12%20Regierungsratsbeschluss%20betreffend%20Abschluss%20eines%20Vertrages%20mit%20dem%20Kanton%20Jura%E2%80%A6.md) | Regierungsratsbeschluss betreffend Abschluss eines Vertrages mit dem Kanton Jura über die Sekundarschule La Courtine in Bellelay |  | 1996-01-01 | 1996-01-01 |
 | [439.13](439.13%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zum Konkordat vom 29. Oktober 1970 über die Schulkoordination |  | 1988-11-22 | 1988-11-22 |
+| [439.14](439.14%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Regionalen%20Schulabkommen%20%28RSA%202000%29%E2%80%A6.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zum Regionalen Schulabkommen (RSA 2000) der Nordwestschweizerischen Erziehungsdirektorenkonferenz |  | 2005-09-01 | 2005-09-01 |
 | [439.15](439.15%20Regierungsratsbeschluss%20betreffend%20das%20BEJUNE-Abkommen%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28BEJUNE-Vereinbarung%29.md) | Regierungsratsbeschluss betreffend das BEJUNE-Abkommen über die Beiträge im Bereich der Berufsbildung | BEJUNE-Vereinbarung | 2001-08-01 | 2001-08-01 |
 | [439.16](439.16%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 30. August 2001 über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung (Berufsfachschulvereinbarung, BFSV) | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2002-08-01 |
 | [439.17](439.17%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Fachschulvereinbarung%20%28FSV%29.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998 |  | 2000-09-01 | 2000-09-01 |
