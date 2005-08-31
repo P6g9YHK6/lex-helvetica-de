@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [774.111](774.111%20Ausf%C3%BChrungsbestimmungen%20zum%20Richtplan%20%C3%BCber%20Anlagen%20f%C3%BCr%20die%20Schiffahrt.md) | Ausführungsbestimmungen zum Richtplan über Anlagen für die Schiffahrt |  | 1983-07-01 | 1983-07-01 |
+| [774.114](774.114%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Fahren%20mit%20Drachensegelbrettern%20auf%20den%20kantonalen%20schiffbaren%E2%80%A6.md) | Ausführungsbestimmungen über das Fahren mit Drachensegelbrettern auf den kantonalen schiffbaren öffentlichen Gewässern |  | 2005-09-01 | 2005-09-01 |
 | [774.2](774.2%20Gesetz%20%C3%BCber%20die%20Schiffssteuer.md) | Gesetz über die Schiffssteuer |  | 2001-07-01 | 2001-07-01 |
 | [774.3](774.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schifffahrt%20auf%20dem%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee |  | 1998-07-01 | 1998-07-01 ([OW OGS 1999, 012 - LB XXV, 054](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/197/pdf_file)) |
 | [774.31](774.31%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Schifffahrt%20auf%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee |  | 1998-02-27 | 1998-02-27 |
