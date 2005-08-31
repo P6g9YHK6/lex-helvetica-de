@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [495.111](495.111%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20kulturellen%20Lebens.md) | Vollziehungsverordnung zum Gesetz über die Förderung des kulturellen Lebens |  | 2005-09-01 | 2005-09-01 |
 | [495.311](495.311%20Verordnung%20%C3%BCber%20das%20Schloss%20Hallwyl%20und%20dessen%20Ben%C3%BCtzung.md) | Verordnung über das Schloss Hallwyl und dessen Benützung |  | 2005-09-01 | 2005-09-01 |
 | [495.315](495.315%20Reglement%20Wasserrad-Fonds%20Schloss%20Hallwyl.md) | Reglement Wasserrad-Fonds Schloss Hallwyl |  | 2004-08-18 | 2004-08-18 |
+| [495.351](495.351%20Verordnung%20%C3%BCber%20die%20Verwaltung%20und%20Benutzung%20der%20Klosterkirche%20Wettingen.md) | Verordnung über die Verwaltung und Benutzung der Klosterkirche Wettingen | V Klosterkirche und Klosterhalbinsel Wettingen | 2005-09-01 | 2005-09-01 ([AG 2022/05-05](https://gesetzessammlungen.ag.ch/api/de/change_documents/file_dictionaries/1612/pdf_file)) |
