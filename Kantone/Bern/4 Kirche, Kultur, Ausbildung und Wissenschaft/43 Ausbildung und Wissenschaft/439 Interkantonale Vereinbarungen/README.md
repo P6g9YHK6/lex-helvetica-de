@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
@@ -46,6 +46,7 @@
 | [439.25](439.25%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Interkantonalen%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Bern zum Interkantonalen Konkordat über universitäre Koordination vom 9. Dezember 1999 |  | 2001-01-01 | 2001-01-01 |
 | [439.26](439.26%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Vereinbarung%E2%80%A6%20%28Zusammenarbeitsvereinbarung%29.md) | Regierungsratsbeschluss betreffend die Genehmigung der Vereinbarung über die Zusammenarbeit von Bund und Kantonen im universitären Hochschulbereich | Zusammenarbeitsvereinbarung | 2001-01-01 | 2001-01-01 |
 | [439.27](439.27%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zum%20Regionalen%20Schulabkommen%E2%80%A6.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zum Regionalen Schulabkommen im Gesundheitswesen der Nordwestschweiz |  | 2003-07-01 | 2003-07-01 |
+| [439.28](439.28%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%E2%80%A6%20%28Haute%20Ecole%20P%C3%A9dagogique%2C%20HEP-BEJUNE%2C%20G%20Konkordat%20HEP-BEJUNE%29.md) | Gesetz über den Beitritt des Kantons Bern zum interkantonalen Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern, Jura und Neuenburg (Haute Ecole Pédagogique, HEP-BEJUNE) | G Konkordat HEP-BEJUNE | 2005-09-01 | 2005-09-01 |
 | [439.29](439.29%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-10-25 | 2001-10-25 |
 | [439.30](439.30%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20BEJUNE-Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der BEJUNE-Vereinbarung über die Mobilität der Schülerinnen und Schüler von allgemein bildenden Schulen der Sekundarstufe II in den Kantonen Bern, Jura und Neuenburg |  | 2001-08-01 | 2001-08-01 |
 | [439.31](439.31%20Regierungsratsbeschluss%20betreffend%20die%20Genehmigung%20der%20Zusammenarbeitsvereinbarung%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Genehmigung der Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
