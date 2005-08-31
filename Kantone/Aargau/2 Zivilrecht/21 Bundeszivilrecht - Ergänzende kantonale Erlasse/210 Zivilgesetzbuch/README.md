@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -21,3 +21,4 @@
 | [210.230](210.230%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Revision%20des%20zwanzigsten%20Titels%20des%20Obligationenrechts%20%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über die Revision des zwanzigsten Titels des Obligationenrechts: Die Bürgschaft |  | 1988-01-01 | 1988-01-01 |
 | [210.251](210.251%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Revision%20der%20Titel%2024-33%E2%80%A6.md) | Verordnung über den Vollzug des Bundesgesetzes über die Revision der Titel 24-33 des Obligationenrechts |  | 2005-09-01 | 2005-09-01 |
 | [210.500](210.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28EG%20BewG%29.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland | EG BewG | 1988-01-01 | 1988-01-01 |
+| [210.511](210.511%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Verordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-09-01 | 2005-09-01 |
