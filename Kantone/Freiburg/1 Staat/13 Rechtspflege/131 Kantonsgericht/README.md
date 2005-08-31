@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [131.0.1](131.0.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation.md) | Gesetz über die Gerichtsorganisation |  | 2005-09-01 | 2005-09-01 |
 | [131.0.12](131.0.12%20Gesch%C3%A4ftsordnung%20des%20Wahlkollegiums.md) | Geschäftsordnung des Wahlkollegiums |  | 2003-01-01 | 2003-01-01 |
 | [131.0.16](131.0.16%20Beschluss%20betreffend%20die%20Festsetzung%20der%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Gerichtsbeh%C3%B6rden.md) | Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden |  | 2003-01-01 | 2003-01-01 |
 | [131.0.421](131.0.421%20Richtlinien%20%C3%BCber%20die%20Vorarchivierung%20von%20Gerichtsakten%20und%20deren%20Ablieferung%20an%20das%20Staatsarchiv.md) | Richtlinien über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv |  | 2001-01-01 | 2001-01-01 |
