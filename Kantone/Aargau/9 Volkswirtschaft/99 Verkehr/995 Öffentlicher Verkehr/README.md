@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [995.710](995.710%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1975-02-24 | 1975-02-24 |
 | [995.711](995.711%20Dekret%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Aargau%20zum%20Konkordat%20%C3%BCber%20die%20nicht%20eidgen%C3%B6ssisch%E2%80%A6.md) | Dekret über den Beitritt des Kantons Aargau zum Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 1975-02-23 | 1975-02-23 |
 | [995.712](995.712%20Reglement%20%C3%BCber%20Bau%20und%20Betrieb%20der%20nicht%20eidgen%C3%B6ssisch%20konzessionierten%20Seilbahnen%20und%20Skilifte.md) | Reglement über Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte |  | 2005-09-01 | 2005-09-01 |
+| [995.811](995.811%20Verordnung%20%C3%BCber%20Bewilligungen%20f%C3%BCr%20die%20Personenbef%C3%B6rderung.md) | Verordnung über Bewilligungen für die Personenbeförderung |  | 2005-09-01 | 2005-09-01 |
