@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [215.600](215.600%20Normalarbeitsvertrag%20f%C3%BCr%20landwirtschaftliche%20Arbeitsverh%C3%A4ltnisse%20im%20Kanton%20Basel-Stadt%20%28NAV%20LW%29.md) | Normalarbeitsvertrag für landwirtschaftliche Arbeitsverhältnisse im Kanton Basel-Stadt | NAV LW | 1998-01-01 | 1998-01-01 |
 | [215.700](215.700%20Normalarbeitsvertrag%20f%C3%BCr%20Hauspersonal%20im%20Kanton%20Basel-Stadt%20%28NAV%20Haushalt%20BS%29.md) | Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt | NAV Haushalt BS | 1998-01-01 | 1998-01-01 |
 | [215.900](215.900%20Regierungsratsbeschluss%20betreffend%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Bestimmungen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt |  | 2005-01-01 | 2005-01-01 |
+| [215.910](215.910%20Regierungsratsbeschluss%20betreffend%20Allgemeinverbindlicherkl%C3%A4rung%20von%20Bestimmungen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe |  | 2005-09-01 | 2005-09-01 |
