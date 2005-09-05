@@ -1,0 +1,11 @@
+# 📂 BS BaB 152: Bürgergemeinderat
+
+[⬆️ Übergeordneter Ordner](../README.md)
+
+![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [BaB 152.100](BaB%20152.100%20Gesch%C3%A4ftsordnung%20des%20B%C3%BCrgergemeinderates%20der%20Stadt%20Basel.md) | Geschäftsordnung des Bürgergemeinderates der Stadt Basel |  | 2005-09-06 | 2005-09-06 |
