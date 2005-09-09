@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [212.1](212.1%20Vollziehungsverordnung%20%C3%BCber%20das%20Zivilstandswesen.md) | Vollziehungsverordnung über das Zivilstandswesen | Kantonale Zivilstandsverordnung, kant. ZStV | 2004-07-01 | 2004-07-01 |
+| [212.3](212.3%20Kantonsratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Zentralschweizer%20BVG%E2%80%A6.md) | Kantonsratsbeschluss betreffend den Beitritt zum Konkordat vom 19. April 2004 über die Zentralschweizer BVG- und Stiftungsaufsicht |  | 2005-09-10 | 2005-09-10 ([ZG 28/122](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/127/pdf_file)) |
