@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -32,4 +32,5 @@
 | [0.211.222.1](0.211.222.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Feststellung%20der%20m%C3%BCtterlichen%20Abstammung%20ausserhalb%20der%20Ehe%20geborener%E2%80%A6%20%281962%29.md) | Übereinkommen vom 12. September 1962 über die Feststellung der mütterlichen Abstammung ausserhalb der Ehe geborener Kinder |  | 1964-04-23 | 1964-04-23 ([AS 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
 | [0.211.230.01](0.211.230.01%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20von%20Entscheidungen%E2%80%A6%20%281980%29.md) | Europäisches Übereinkommen vom 20. Mai 1980 über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechtes |  | 1984-01-01 | 1994-08-01 ([AS 1994 1793](https://fedlex.data.admin.ch/eli/oc/1994/1793_1793_1793)) |
 | [0.211.230.02](0.211.230.02%20%C3%9Cbereinkommen%20%C3%BCber%20die%20zivilrechtlichen%20Aspekte%20internationaler%E2%80%A6%20%28mit%20Beilage%20und%20Verzeichnis%29.md) | Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis) |  | 1984-01-01 | 2004-04-28 ([AS 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
+| [0.211.231.01](0.211.231.01%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%20und%20das%20anzuwendende%20Recht%20auf%20dem%20Gebiet%E2%80%A6%20%281961%29.md) | Übereinkommen vom 5. Oktober 1961 über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen |  | 1969-02-04 | 2005-09-20 ([AS 2005 4759](https://fedlex.data.admin.ch/eli/oc/2005/629)) |
 | [0.211.231.022](0.211.231.022%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20in%20Vormundschaftssachen%20%281914%29.md) | Erklärung vom 26. Juni 1914 zwischen der Schweiz und dem Deutschen Reich über den Geschäftsverkehr in Vormundschaftssachen |  | 1914-10-01 | 1914-10-01 ([AS 30 277](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
