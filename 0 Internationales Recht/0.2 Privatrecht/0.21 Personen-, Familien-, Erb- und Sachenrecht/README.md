@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -34,3 +34,4 @@
 | [0.211.230.02](0.211.230.02%20%C3%9Cbereinkommen%20%C3%BCber%20die%20zivilrechtlichen%20Aspekte%20internationaler%E2%80%A6%20%28mit%20Beilage%20und%20Verzeichnis%29.md) | Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis) |  | 1984-01-01 | 2004-04-28 ([AS 2004 3881](https://fedlex.data.admin.ch/eli/oc/2004/539)) |
 | [0.211.231.01](0.211.231.01%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%20und%20das%20anzuwendende%20Recht%20auf%20dem%20Gebiet%E2%80%A6%20%281961%29.md) | Übereinkommen vom 5. Oktober 1961 über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen |  | 1969-02-04 | 2005-09-20 ([AS 2005 4759](https://fedlex.data.admin.ch/eli/oc/2005/629)) |
 | [0.211.231.022](0.211.231.022%20Erkl%C3%A4rung%20mit%20dem%20Deutschen%20Reich%20%C3%BCber%20den%20Gesch%C3%A4ftsverkehr%20in%20Vormundschaftssachen%20%281914%29.md) | Erklärung vom 26. Juni 1914 zwischen der Schweiz und dem Deutschen Reich über den Geschäftsverkehr in Vormundschaftssachen |  | 1914-10-01 | 1914-10-01 ([AS 30 277](https://fedlex.data.admin.ch/eli/oc/30/277_275_263)) |
+| [0.211.312.1](0.211.312.1%20%C3%9Cbereinkommen%20%C3%BCber%20das%20auf%20die%20Form%20letztwilliger%20Verf%C3%BCgungen%20anzuwendende%20Recht%20%281961%29.md) | Übereinkommen vom 5. Oktober 1961 über das auf die Form letztwilliger Verfügungen anzuwendende Recht |  | 1971-10-17 | 2005-09-20 ([AS 2005 4939](https://fedlex.data.admin.ch/eli/oc/2005/668)) |
