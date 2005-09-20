@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2004-01-01 |
 | [412.14](412.14%20Lehrmittelverordnung%20f%C3%BCr%20die%20Volksschule.md) | Lehrmittelverordnung für die Volksschule |  | 2003-08-18 | 2003-08-18 |
 | [412.141](412.141%20Verordnung%20%C3%BCber%20den%20Lehrmittelverlag.md) | Verordnung über den Lehrmittelverlag |  | 1998-09-01 | 1998-09-01 |
+| [412.155](412.155%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Festsetzung%20der%20Mitgliederzahlen%20der%20Bezirksschulpflegen%E2%80%A6.md) | Beschluss des Regierungsrates über die Festsetzung der Mitgliederzahlen der Bezirksschulpflegen für die Amtsdauer 2005/2009 |  | 2005-09-21 | 2005-09-21 |
