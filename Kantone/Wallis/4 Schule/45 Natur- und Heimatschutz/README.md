@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 43](https://img.shields.io/badge/Erlasse-43-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [451.315](451.315%20Entscheid%20betreffend%20den%20Schutz%20der%20Grengjer%20Tulpe%20Tulipa%20grengiolensis%20in%20Grengiols.md) | Entscheid betreffend den Schutz der Grengjer Tulpe "Tulipa grengiolensis" in Grengiols |  | 1994-10-12 | 1994-10-12 |
 | [451.320](451.320%20Entscheid%20betreffend%20den%20Schutz%20des%20Sumpfgebietes%20von%20Poutafontanaz.md) | Entscheid betreffend den Schutz des Sumpfgebietes von Poutafontanaz |  | 1959-06-09 | 1959-06-09 |
 | [451.321](451.321%20Entscheid%20betreffend%20den%20Schutz%20des%20Gebietes%20des%20Sees%20von%20Morgins%2C%20auf%20Territorium%20der%20Gemeinde%E2%80%A6.md) | Entscheid betreffend den Schutz des Gebietes des Sees von Morgins, auf Territorium der Gemeinde Troistorrents |  | 1978-01-18 | 1978-01-18 |
+| [451.322](451.322%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoors%20und%20Amphibienlaichgebietes%20von%20Ardon%20und%20Chamoson.md) | Entscheid betreffend den Schutz des Flachmoors und Amphibienlaichgebietes von Ardon und Chamoson |  | 2005-09-23 | 2005-09-23 |
 | [451.323](451.323%20Entscheid%20betreffend%20den%20Schutz%20des%20Moors%20Les%20Rigoles%20in%20Vionnaz.md) | Entscheid betreffend den Schutz des Moors "Les Rigoles" in Vionnaz |  | 1991-09-11 | 1991-09-11 |
 | [451.324](451.324%20Entscheid%20betreffend%20den%20Schutz%20der%20Moore%20auf%20der%20Moosalpe%20in%20T%C3%B6rbel.md) | Entscheid betreffend den Schutz der Moore auf der Moosalpe in Törbel |  | 1995-02-22 | 1995-02-22 |
 | [451.325](451.325%20Entscheid%20betreffend%20den%20Schutz%20des%20Hochmoors%20La%20Mara%C3%AEche%20de%20Plex%20in%20Collonges.md) | Entscheid betreffend den Schutz des Hochmoors "La Maraîche de Plex" in Collonges |  | 1995-03-22 | 1995-03-22 |
