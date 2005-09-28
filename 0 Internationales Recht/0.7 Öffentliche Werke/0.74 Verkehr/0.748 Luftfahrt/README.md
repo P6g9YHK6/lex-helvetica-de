@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 145](https://img.shields.io/badge/Erlasse-145-A3261F)
+![Erlasse: 146](https://img.shields.io/badge/Erlasse-146-A3261F)
 
 ## Erlasse
 
@@ -35,6 +35,7 @@
 | [0.748.127.192.18](0.748.127.192.18%20Abkommen%20mit%20der%20Republik%20Burundi%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 10. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Burundi über den regelmässigen Luftverkehr |  | 1975-05-29 | 1975-05-29 ([AS 1975 1311](https://fedlex.data.admin.ch/eli/oc/1975/1311_1311_1311)) |
 | [0.748.127.192.34](0.748.127.192.34%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kapverden%20%C3%BCber%20den%20Luftlinienverkehr%20%281998%29.md) | Abkommen vom 14. Dezember 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kapverden über den Luftlinienverkehr (mit Anhang) |  | 1998-12-14 | 1998-12-14 ([AS 2006 485](https://fedlex.data.admin.ch/eli/oc/2006/72)) |
 | [0.748.127.192.36](0.748.127.192.36%20Abkommen%20mit%20der%20Zentralafrikanischen%20Republik%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281973%29.md) | Abkommen vom 9. März 1973 zwischen der Schweizerischen Eidgenossenschaft und der Zentralafrikanischen Republik über den regelmässigen Luftverkehr |  | 1976-07-20 | 1976-07-20 ([AS 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
+| [0.748.127.192.45](0.748.127.192.45%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Chile%20%C3%BCber%20den%20Luftverkehr%20%282004%29.md) | Abkommen vom 22. Juli 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Chile über den Luftverkehr (mit Anhang) |  | 2005-09-29 | 2005-09-29 ([AS 2006 2127](https://fedlex.data.admin.ch/eli/oc/2006/345)) |
 | [0.748.127.192.491](0.748.127.192.491%20Notenaustausch%20mit%20China%20%C3%BCber%20die%20Visumformalit%C3%A4ten%20f%C3%BCr%20das%20Luftfahrtpersonal%20%281988%29.md) | Notenaustausch vom 29. April 1988 zwischen der Schweiz und China über die Visumformalitäten für das Luftfahrtpersonal |  | 1988-05-29 | 2002-06-10 ([AS 2004 3293](https://fedlex.data.admin.ch/eli/oc/2004/423)) |
 | [0.748.127.192.58](0.748.127.192.58%20Abkommen%20mit%20der%20Republik%20Zypern%20%C3%BCber%20den%20Luftverkehr%20%281966%29.md) | Abkommen vom 12. März 1966 zwischen der Schweizerischen Eidgenossenschaft und der Republik Zypern über den Luftverkehr |  | 1967-07-03 | 1986-03-25 ([AS 1967 981](https://fedlex.data.admin.ch/eli/oc/1967/981_1021_1015)) |
 | [0.748.127.192.63](0.748.127.192.63%20Abkommen%20mit%20der%20Republik%20Kolumbien%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281971%29.md) | Abkommen vom 29. November 1971 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kolumbien über den regelmässigen Luftverkehr |  | 1974-11-21 | 1974-11-21 ([AS 1974 2236](https://fedlex.data.admin.ch/eli/oc/1974/2236_2236_2236)) |
