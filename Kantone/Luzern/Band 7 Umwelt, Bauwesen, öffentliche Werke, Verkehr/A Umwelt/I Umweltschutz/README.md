@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 38](https://img.shields.io/badge/Erlasse-38-A3261F)
+![Erlasse: 39](https://img.shields.io/badge/Erlasse-39-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [262a](262a%20Reglement%20%C3%BCber%20die%20Information%20durch%20die%20Zivil-%20und%20Strafgerichte.md) | Reglement über die Information durch die Zivil- und Strafgerichte |  | 2005-02-01 | 2005-02-01 |
 | [263a](263a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20die%20Schlichtungsbeh%C3%B6rde%20f%C3%BCr%20Miete%20und%20Pacht.md) | Geschäftsordnung für die Schlichtungsbehörde für Miete und Pacht |  | 1997-07-01 | 2003-07-01 |
 | [266a](266a%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20das%20Kriminalgericht%20des%20Kantons%20Luzern.md) | Geschäftsordnung für das Kriminalgericht des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
+| [267a](267a%20Grossratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Kriminalrichterinnen%20und%20-richter%20sowie%20der%20Ersatzmitglieder%E2%80%A6.md) | Grossratsbeschluss über die Zahl der Kriminalrichterinnen und -richter sowie der Ersatzmitglieder des Kriminalgerichts |  | 2005-10-01 | 2005-10-01 |
 | [268d](268d%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Willisau.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Willisau |  | 2000-07-01 | 2000-07-01 |
 | [268e](268e%20Grossratsbeschluss%20%C3%BCber%20die%20Organisation%20des%20Amtsgerichts%20Entlebuch.md) | Grossratsbeschluss über die Organisation des Amtsgerichts Entlebuch |  | 2000-07-01 | 2000-07-01 |
 | [268f](268f%20Grossratsbeschluss%20%C3%BCber%20den%20Beginn%20der%20Amtsdauer%20an%20den%20Amtsgerichten.md) | Grossratsbeschluss über den Beginn der Amtsdauer an den Amtsgerichten |  | 1997-07-01 | 1997-07-01 |

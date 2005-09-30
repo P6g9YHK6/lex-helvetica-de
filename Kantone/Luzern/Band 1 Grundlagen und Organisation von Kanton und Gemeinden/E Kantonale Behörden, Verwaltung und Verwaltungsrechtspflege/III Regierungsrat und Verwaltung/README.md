@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [36](36%20Verordnung%20%C3%BCber%20die%20Organisation%2C%20die%20F%C3%BChrung%20und%20die%20Kontrolle%E2%80%A6%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Organisation, die Führung und die Kontrolle der kantonalen Verwaltung | Organisationsverordnung, OV | 2005-06-01 | 2005-06-01 |
 | [38](38%20Kantonales%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Kantonales%20Datenschutzgesetz%2C%20KDSG%29.md) | Kantonales Gesetz über den Schutz von Personendaten | Kantonales Datenschutzgesetz, KDSG | 2005-07-01 | 2005-07-01 |
 | [37a](37a%20Verordnung%20%C3%BCber%20die%20Zuordnung%20der%20Anstalten%20zu%20den%20Departementen.md) | Verordnung über die Zuordnung der Anstalten zu den Departementen |  | 2003-07-01 | 2003-07-01 |
+| [38b](38b%20Kantonale%20Datenschutzverordnung%20%28KDSV%29.md) | Kantonale Datenschutzverordnung | KDSV | 2005-10-01 | 2005-10-01 |
