@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [630](630%20Gesetz%20betreffend%20die%20Erbschaftssteuern%20%28EStG%29.md) | Gesetz betreffend die Erbschaftssteuern | EStG | 2002-01-01 | 2002-01-01 |
 | [631](631%20Verordnung%20%C3%BCber%20die%20Vollziehung%20des%20Gesetzes%20betreffend%20die%20Erbschaftssteuern.md) | Verordnung über die Vollziehung des Gesetzes vom 27. Mai 1908 betreffend die Erbschaftssteuern |  | 2001-01-01 | 2003-07-01 |
 | [632](632%20Verordnung%20betreffend%20Mitteilung%20von%20Erbschaftsf%C3%A4llen.md) | Verordnung betreffend Mitteilung von Erbschaftsfällen |  | 1910-01-01 | 1910-01-01 |
+| [807](807%20Verordnung%20f%C3%BCr%20das%20Ausbildungszentrum%20f%C3%BCr%20Gesundheitsberufe%20des%20Kantons%20Luzern.md) | Verordnung für das Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2005-10-01 |
 | [811](811%20Reglement%20%C3%BCber%20Pr%C3%BCfungen%20und%20Promotion%20an%20der%20Schule%20f%C3%BCr%20Pflegeassistenz%20am%20Ausbildungszentrum%E2%80%A6.md) | Reglement über Prüfungen und Promotion an der Schule für Pflegeassistenz am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2001-01-01 | 2001-01-01 |
 | [813](813%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20des%20Berufes%20einer%20Dentalhygienikerin.md) | Verordnung über die Ausübung des Berufes einer Dentalhygienikerin |  | 1971-03-30 | 1995-07-01 |
 | [815](815%20Konkordat%20zwischen%20dem%20Kanton%20Luzern%20und%20dem%20Kanton%20Solothurn%20betreffend%20die%20Errichtung%E2%80%A6.md) | Konkordat zwischen dem Kanton Luzern und dem Kanton Solothurn betreffend die Errichtung und den Betrieb einer Schule für Wochenpflege, Säuglings- und Kinderkrankenpflege am Kinderspital Luzern |  | 1970-07-16 | 1970-07-16 |
