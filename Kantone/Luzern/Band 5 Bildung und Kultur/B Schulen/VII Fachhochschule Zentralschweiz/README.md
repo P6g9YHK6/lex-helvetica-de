@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [520](520%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 ([LU 2000-74](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1725/pdf_file)) |
+| [521](521%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20das%20Bachelor-Studium%20an%20den%20Teilschulen%20der%20Fachhochschule%E2%80%A6.md) | Aufnahme- und Prüfungsordnung für das Bachelor-Studium an den Teilschulen der Fachhochschule Zentralschweiz |  | 2005-10-01 | 2005-10-01 |
 | [522](522%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Wirtschaft%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Wirtschaft Luzern |  | 2001-10-01 | 2003-07-01 |
 | [535](535%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-09-01 | 2005-09-01 ([LU 2005-69](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1043/pdf_file)) |
 | [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%28ZFHVo%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz | ZFHVo | 2001-01-01 | 2001-01-01 ([LU 2000-75](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1726/pdf_file)) |
