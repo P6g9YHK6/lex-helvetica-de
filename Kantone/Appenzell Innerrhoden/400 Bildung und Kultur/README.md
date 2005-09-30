@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 69](https://img.shields.io/badge/Erlasse-69-A3261F)
+![Erlasse: 70](https://img.shields.io/badge/Erlasse-70-A3261F)
 
 ## Bereiche
 
@@ -34,6 +34,7 @@
 | [400.911](400.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20des%20Kantons%20Appenzell%20I.%20Rh.%20zum%20Konkordat%E2%80%A6.md) | Grossratsbeschluss betreffend den Beitritt des Kantons Appenzell I. Rh. zum Konkordat über die Schulkoordination |  | 1985-01-01 | 1985-01-01 |
 | [400.920](400.920%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2000-08-01 | 2000-08-01 |
 | [400.921](400.921%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Fachschulvereinbarung.md) | Grossratsbeschluss betreffend den Beitritt zur interkantonalen Fachschulvereinbarung |  | 1999-06-14 | 1999-06-14 |
+| [400.930](400.930%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-10-01 | 2005-10-01 |
 | [400.931](400.931%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) |  | 2004-02-16 | 2004-02-16 |
 | [400.940](400.940%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.Gallen.md) | Vereinbarung über die Interkantonale Fachhochschule St.Gallen |  | 2000-01-01 | 2000-01-01 |
 | [400.941](400.941%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen |  | 1998-10-20 | 1998-10-20 |
