@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [331.2](331.2%20Verordnung%20%C3%BCber%20die%20Ber%C3%BCcksichtigung%20der%20Geldwertver%C3%A4nderung%20bei%20der%20Einkommenssteuer.md) | Verordnung über die Berücksichtigung der Geldwertveränderung bei der Einkommenssteuer |  | 1985-01-01 | 1985-01-01 |
 | [334](334%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Gesetz über die Erbschafts- und die Schenkungssteuer |  | 2003-08-01 | 2003-08-01 |
 | [334.11](334.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20die%20Schenkungssteuer.md) | Verordnung zum Gesetz über die Erbschafts- und die Schenkungssteuer |  | 1994-04-12 | 1994-04-12 |
+| [336.11](336.11%20Verordnung%20%C3%BCber%20die%20Wehrpflichtersatzabgabe.md) | Verordnung über die Wehrpflichtersatzabgabe |  | 2005-10-01 | 2005-10-01 |
 | [336.3](336.3%20Dekret%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Dekret zum Bundesgesetz über die Verrechnungssteuer vom 13. Oktober 1965 |  | 2002-04-01 | 2002-04-01 |
 | [338.1](338.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
 | [338.11](338.11%20Gegenrechtsvereinbarungen%20%C3%BCber%20die%20Steuerbefreiung%20f%C3%BCr%20Zuwendungen%20an%20gemeinn%C3%BCtzige%20und%20wohlt%C3%A4tige%E2%80%A6.md) | Gegenrechtsvereinbarungen über die Steuerbefreiung für Zuwendungen an gemeinnützige und wohltätige Einrichtungen |  | 1979-08-28 | 1979-08-28 |
