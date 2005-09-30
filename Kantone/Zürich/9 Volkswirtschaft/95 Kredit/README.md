@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.11%20Organisationsreglement%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.11</a> Organisationsreglement der Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.12%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20des%20Bankrates%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.12</a> Reglement über die Entschädigungen der Mitglieder des Bankrates der Zürcher Kantonalbank</details> |
+| [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.1%20Gesetz%20%C3%BCber%20die%20Z%C3%BCrcher%20Kantonalbank%20%28Kantonalbankgesetz%29.md">951.1</a> Gesetz über die Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.11%20Organisationsreglement%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.11</a> Organisationsreglement der Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.12%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20des%20Bankrates%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.12</a> Reglement über die Entschädigungen der Mitglieder des Bankrates der Zürcher Kantonalbank</details> |
 | [954](954%20Kreditwesen/) | Kreditwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="954%20Kreditwesen/954.2%20Verordnung%20zum%20Konsumkreditgesetz.md">954.2</a> Verordnung zum Konsumkreditgesetz</details> |
