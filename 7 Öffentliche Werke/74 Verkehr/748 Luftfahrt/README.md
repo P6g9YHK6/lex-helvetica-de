@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2004-09-01 ([AS 2004 3867](https://fedlex.data.admin.ch/eli/oc/2004/534)) |
-| [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2005-09-05 ([AS 2005 4243](https://fedlex.data.admin.ch/eli/oc/2005/556)) |
+| [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2005-10-01 ([AS 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL) | VWL | 2005-05-01 | 2005-05-01 ([AS 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Zivilluftfahrt%20%28VGZ%29.md) | Verordnung vom 25. September 1989 über die Gebühren des Bundesamtes für Zivilluftfahrt (VGZ) | VGZ | 1990-01-01 | 2005-08-01 ([AS 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
 | [748.121.11](748.121.11%20Verordnung%20%C3%BCber%20die%20Verkehrsregeln%20f%C3%BCr%20Luftfahrzeuge%20%28VVR%29.md) | Verordnung über die Verkehrsregeln für Luftfahrzeuge (VVR) | VVR | 1981-09-01 | 2001-01-01 ([AS 2001 511](https://fedlex.data.admin.ch/eli/oc/2001/103)) |
@@ -24,6 +24,7 @@
 | [748.127.4](748.127.4%20Verordnung%202%20%C3%BCber%20Luftfahrzeug-Unterhaltsbetriebe%20%28V%202%20LUb%29.md) | Verordnung 2 über Luftfahrzeug-Unterhaltsbetriebe (V 2 LUb) |  | 2004-04-01 | 2004-04-01 ([AS 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
 | [748.128](748.128%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20des%20Linienverkehrs%20vom%20%C3%BCbrigen%20gewerbsm%C3%A4ssigen%20Luftverkehr.md) | Verordnung vom 11. August 1993 über die Abgrenzung des Linienverkehrs vom übrigen gewerbsmässigen Luftverkehr |  | 1993-09-01 | 1993-09-01 ([AS 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Verordnung%20%C3%BCber%20die%20Infrastruktur%20der%20Luftfahrt%20%28VIL%29.md) | Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL) | VIL | 1995-01-01 | 2002-06-01 ([AS 2002 1186](https://fedlex.data.admin.ch/eli/oc/2002/197)) |
+| [748.131.2](748.131.2%20Verordnung%20%C3%BCber%20die%20Koordination%20von%20Zeitnischen%20%28Slots%29%20auf%20Flugh%C3%A4fen%20%28Slotkoordinationsverordnung%29.md) | Verordnung über die Koordination von Zeitnischen (Slots) auf Flughäfen (Slotkoordinationsverordnung) |  | 2005-10-01 | 2005-10-01 ([AS 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.132.1](748.132.1%20Verordnung%20%C3%BCber%20den%20Flugsicherungsdienst%20%28VFSD%29.md) | Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD) | VFSD | 1996-01-01 | 2001-01-01 ([AS 2001 514](https://fedlex.data.admin.ch/eli/oc/2001/104)) |
 | [748.132.13](748.132.13%20Verordnung%20%C3%BCber%20den%20zivilen%20Flugwetterdienst.md) | Verordnung vom 26. Mai 1999 über den zivilen Flugwetterdienst |  | 1999-06-01 | 1999-06-01 ([AS 1999 1814](https://fedlex.data.admin.ch/eli/oc/1999/293)) |
 | [748.134.4](748.134.4%20Vereinbarung-14.%20Januar%201998%20zwischen%20der%20Schweizerischen%E2%80%A6%20%28Zusammenarbeits-Vereinbarung%29.md) | Vereinbarung vom 25. November 1997/14. Januar 1998 zwischen der Schweizerischen Eidgenossenschaft, vertreten durch den Schweizerischen Bundesrat, und den Kantonen Basel-Stadt und Basel-Landschaft, jeweils vertreten durch den Regierungsrat, betreffend Zusammenarbeit bei der Wahrung der schweizerischen Interessen auf dem binationalen Flughafen Basel-Mülhausen (Zusammenarbeits-Vereinbarung) |  | 1998-01-14 | 1998-01-14 ([AS 1998 2302](https://fedlex.data.admin.ch/eli/oc/1998/2302_2302_2302)) |
