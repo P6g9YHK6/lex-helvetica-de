@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -16,5 +16,6 @@
 | [211.54](211.54%20Verordnung%20%C3%BCber%20die%20Nachf%C3%BChrung%20der%20amtlichen%20Vermessung%20durch%20eine%E2%80%A6%20%28Nachf%C3%BChrungsverordnung%29.md) | Verordnung über die Nachführung der amtlichen Vermessung durch eine patentierte Ingenieur-Geometerin oder einen patentierten Ingenieur-Geometer | Nachführungsverordnung | 1984-01-01 | 1984-01-01 |
 | [211.57](211.57%20Geb%C3%BChrenverordnung%20f%C3%BCr%20Geobasisdaten%20und%20Geodienste%20%28GeoGV%29.md) | Gebührenverordnung für Geobasisdaten und Geodienste | GeoGV | 2003-11-01 | 2003-11-01 |
 | [211.58](211.58%20Kantonale%20Verordnung%20%C3%BCber%20Geoinformation%20%28KGeoIV%29.md) | Kantonale Verordnung über Geoinformation | KGeoIV | 2005-09-01 | 2005-09-01 |
+| [211.61](211.61%20Grundbuchverordnung%20Basel-Landschaft%20%28GBV%20BL%29.md) | Grundbuchverordnung Basel-Landschaft | GBV BL | 2005-10-01 | 2005-10-01 |
 | [211.62](211.62%20Verordnung%20%C3%BCber%20die%20Ver%C3%B6ffentlichung%20von%20Eigentums%C3%BCbertragungen.md) | Verordnung über die Veröffentlichung von Eigentumsübertragungen |  | 1994-01-01 | 1994-01-01 |
 | [211.1A](211.1A%20Dekret%20%C3%BCber%20das%20Zivilstandswesen%20--%20211.1.md) | Dekret über das Zivilstandswesen --> 211.1 |  | 2003-04-01 | 2003-04-01 |
