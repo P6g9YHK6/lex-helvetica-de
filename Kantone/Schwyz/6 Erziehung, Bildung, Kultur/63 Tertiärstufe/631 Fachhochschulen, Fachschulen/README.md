@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [631.110](631.110%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28IFHV%29%20ab%202005.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung (IFHV) ab 2005 | IFHV | 2005-10-01 | 2005-10-01 |
+| [631.110.1](631.110.1%20Interkantonale%20Fachhochschulvereinbarung%20%28IFHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (IFHV) ab 2005 | IFHV | 2005-10-01 | 2005-10-01 |
 | [631.120](631.120%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Zentralschweizer%20Fachhochschul-Konkordat.md) | Kantonsratsbeschluss über den Beitritt zur Zentralschweizer Fachhochschul-Konkordat |  | 2000-01-01 | 2000-01-01 |
 | [631.120.1](631.120.1%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2001-01-01 | 2001-01-01 |
 | [631.130](631.130%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20Rapperswil.md) | Kantonsratsbeschluss über den Beitritt zur Vereinbarung über die Hochschule Rapperswil |  | 2001-10-01 | 2001-10-01 |
