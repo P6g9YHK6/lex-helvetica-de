@@ -17,4 +17,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.113.11](916.113.11%20Verordnung%20%C3%BCber%20die%20Verwertung%20sowie%20die%20Ein-%20und%20Ausfuhr%20von%20Kartoffeln%20%28Kartoffelverordnung%29.md) | Verordnung vom 7. Dezember 1998 über die Verwertung sowie die Ein- und Ausfuhr von Kartoffeln (Kartoffelverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 4907](https://fedlex.data.admin.ch/eli/oc/2004/737)) |
-| [916.114.11](916.114.11%20Verordnung%20%C3%BCber%20den%20Anbau%20und%20die%20Verarbeitung%20von%20Zuckerr%C3%BCben%20%28Zuckerverordnung%29.md) | Verordnung vom 7. Dezember 1998 über den Anbau und die Verarbeitung von Zuckerrüben (Zuckerverordnung) |  | 1999-01-01 | 2004-10-01 ([AS 2004 567](https://fedlex.data.admin.ch/eli/oc/2004/39)) |
+| [916.114.11](916.114.11%20Verordnung%20%C3%BCber%20den%20Anbau%20und%20die%20Verarbeitung%20von%20Zuckerr%C3%BCben%20%28Zuckerverordnung%29.md) | Verordnung vom 7. Dezember 1998 über den Anbau und die Verarbeitung von Zuckerrüben (Zuckerverordnung) |  | 1999-01-01 | 2005-10-01 ([AS 2005 2537](https://fedlex.data.admin.ch/eli/oc/2005/437)) |
