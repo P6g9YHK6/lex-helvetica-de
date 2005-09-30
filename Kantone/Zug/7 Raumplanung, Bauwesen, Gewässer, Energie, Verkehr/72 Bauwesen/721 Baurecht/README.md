@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [721.252](721.252%20Kantonsratsbeschluss%20betreffend%20Rahmenkredit%20und%20Verfahren%20f%C3%BCr%20die%20Planung%20von%20kantonalen%20Hochbauten.md) | Kantonsratsbeschluss betreffend Rahmenkredit und Verfahren für die Planung von kantonalen Hochbauten |  | 1992-09-24 | 1992-09-24 |
 | [721.51](721.51%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2005-10-01 | 2005-10-01 ([ZG 28/128](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/133/pdf_file)) |
 | [721.52](721.52%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2001-03-15 | 2001-03-15 |
+| [721.53](721.53%20Submissionsverordnung%20%28SubV%29.md) | Submissionsverordnung | SubV | 2005-10-01 | 2005-10-01 |
