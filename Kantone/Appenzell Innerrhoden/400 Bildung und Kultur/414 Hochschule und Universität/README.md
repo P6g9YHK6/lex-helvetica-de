@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.910](414.910%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-10-01 | 2005-10-01 |
 | [414.910](414.910%20Interkantonale%20Universit%C3%A4tsvereinbarung%20--%20414.930%20%281999%29.md) | Interkantonale Universitätsvereinbarung --> 414.930 |  | 1999-01-01 | 1999-01-01 |
 | [414.911](414.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) |  | 2004-02-16 | 2004-02-16 |
 | [414.911](414.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung%20--%20414.931%20%281997%29.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung --> 414.931 |  | 1997-06-16 | 1997-06-16 |
