@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [0.916.118.1](0.916.118.1%20Internationales%20Kakao-%C3%9Cbereinkommen%20von%201993%20%281993%29.md) | Internationales Kakao-Übereinkommen von 1993 vom 16. Juli 1993 (mit Anlagen) |  | 1994-06-17 | 2001-10-01 ([AS 1996 60](https://fedlex.data.admin.ch/eli/oc/1996/60_60_60)) |
 | [0.916.125](0.916.125%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Aufgaben%20der%20Internationalen%20Studiengruppe%20f%C3%BCr%20Jute%20von%202001%20%282001%29.md) | Übereinkommen vom 13. März 2001 über die Aufgaben der Internationalen Studiengruppe für Jute von 2001 (mit Anhang) |  | 2002-01-01 | 2002-01-01 ([AS 2006 339](https://fedlex.data.admin.ch/eli/oc/2006/55)) |
 | [0.916.148](0.916.148%20Abkommen%20zur%20Errichtung%20der%20Internationalen%20Weinorganisation%20%282001%29.md) | Abkommen vom 3. April 2001 zur Errichtung der Internationalen Weinorganisation (mit Anhängen) |  | 2004-01-01 | 2004-01-01 ([AS 2004 4011](https://fedlex.data.admin.ch/eli/oc/2004/584)) |
+| [0.916.20](0.916.20%20Internationales%20Pflanzenschutz%C3%BCbereinkommen%20%281951%29.md) | Internationales Pflanzenschutzübereinkommen vom 6. Dezember 1951 (mit Anhang) |  | 1996-09-26 | 2005-10-02 ([AS 2019 1869](https://fedlex.data.admin.ch/eli/oc/2019/345)) |
 | [0.916.202](0.916.202%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20der%20Pflanzenschutzorganisation%20f%C3%BCr%20Europa%20und%20den%20Mittelmeerraum%20%281951%29.md) | Übereinkommen vom 18. April 1951 zur Gründung der Pflanzenschutzorganisation für Europa und den Mittelmeerraum (mit Anhängen) |  | 1951-04-18 | 1951-04-18 ([AS 2005 915](https://fedlex.data.admin.ch/eli/oc/2005/100)) |
 | [0.916.21](0.916.21%20Rotterdamer%20%C3%9Cbereinkommen%20%C3%BCber%20das%20Verfahren%20der%20vorherigen%20Zustimmung%20nach%20Inkenntnissetzung%E2%80%A6%20%281998%29.md) | Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen) |  | 2004-02-24 | 2005-06-17 ([AS 2005 4569](https://fedlex.data.admin.ch/eli/oc/2005/596)) |
 | [0.916.225.14](0.916.225.14%20Notenaustausch%20mit%20Liechtenstein%20betreffend%20die%20Zulassungen%20von%20Pflanzenschutzmitteln%20mit%20neuen%E2%80%A6%20%282005%29.md) | Notenaustausch vom 22. April 2005 zwischen der Schweiz und Liechtenstein betreffend die Zulassungen von Pflanzenschutzmitteln mit neuen Wirkstoffen |  | 2005-06-01 | 2005-06-01 ([AS 2005 2245](https://fedlex.data.admin.ch/eli/oc/2005/379)) |
