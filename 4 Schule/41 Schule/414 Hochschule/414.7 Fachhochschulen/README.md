@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [414.711.12](414.711.12%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Entwicklungspl%C3%A4ne%20der%20Fachhochschulen.md) | Verordnung des EVD über die Entwicklungspläne der Fachhochschulen |  | 2002-06-01 | 2002-06-01 ([AS 2002 2066](https://fedlex.data.admin.ch/eli/oc/2002/307)) |
 | [414.711.5](414.711.5%20Verordnung%20des%20EVD%20%C3%BCber%20den%20nachtr%C3%A4glichen%20Erwerb%20des%20Fachhochschultitels.md) | Verordnung des EVD über den nachträglichen Erwerb des Fachhochschultitels |  | 2000-10-01 | 2005-10-05 ([AS 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
 | [414.712](414.712%20Verordnung%20des%20EVD%20%C3%BCber%20Studieng%C3%A4nge%2C%20Nachdiplomstudien%20und%20Titel%20an%20Fachhochschulen.md) | Verordnung des EVD über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen |  | 2005-10-05 | 2005-10-05 ([AS 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
+| [414.715](414.715%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Zulassung%20zu%20Fachhochschulstudien.md) | Verordnung des EVD über die Zulassung zu Fachhochschulstudien |  | 2005-10-05 | 2005-10-05 ([AS 2005 4665](https://fedlex.data.admin.ch/eli/oc/2005/611)) |
