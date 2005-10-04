@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [414.711](414.711%20Verordnung%20%C3%BCber%20Aufbau%20und%20F%C3%BChrung%20von%20Fachhochschulen%20%28Fachhochschulverordnung%2C%20FHSV%29.md) | Verordnung vom 11. September 1996 über Aufbau und Führung von Fachhochschulen (Fachhochschulverordnung, FHSV) | FHSV | 1996-10-01 | 2005-10-05 ([AS 2005 4645](https://fedlex.data.admin.ch/eli/oc/2005/608)) |
 | [414.711.12](414.711.12%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Entwicklungspl%C3%A4ne%20der%20Fachhochschulen.md) | Verordnung des EVD über die Entwicklungspläne der Fachhochschulen |  | 2002-06-01 | 2002-06-01 ([AS 2002 2066](https://fedlex.data.admin.ch/eli/oc/2002/307)) |
 | [414.711.5](414.711.5%20Verordnung%20des%20EVD%20%C3%BCber%20den%20nachtr%C3%A4glichen%20Erwerb%20des%20Fachhochschultitels.md) | Verordnung des EVD über den nachträglichen Erwerb des Fachhochschultitels |  | 2000-10-01 | 2005-10-05 ([AS 2005 4655](https://fedlex.data.admin.ch/eli/oc/2005/609)) |
+| [414.712](414.712%20Verordnung%20des%20EVD%20%C3%BCber%20Studieng%C3%A4nge%2C%20Nachdiplomstudien%20und%20Titel%20an%20Fachhochschulen.md) | Verordnung des EVD über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen |  | 2005-10-05 | 2005-10-05 ([AS 2005 4659](https://fedlex.data.admin.ch/eli/oc/2005/610)) |
