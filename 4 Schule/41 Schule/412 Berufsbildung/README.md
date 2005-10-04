@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2005-01-01 ([AS 2004 4929](https://fedlex.data.admin.ch/eli/oc/2004/745)) |
+| [412.10](412.10%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsgesetz%2C%20BBG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG) | BBG | 2004-01-01 | 2005-10-05 ([AS 2005 4635](https://fedlex.data.admin.ch/eli/oc/2005/607)) |
 | [412.101](412.101%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%2C%20BBV%29.md) | Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV) | BBV | 2004-01-01 | 2004-01-01 ([AS 2003 5047](https://fedlex.data.admin.ch/eli/oc/2003/748)) |
 | [412.101.220.01](412.101.220.01%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Fotofachfrau-Fotofachmann.md) | Verordnung über die berufliche Grundbildung Fotofachfrau / Fotofachmann |  | 2005-01-01 | 2005-01-01 ([AS 2005 13](https://fedlex.data.admin.ch/eli/oc/2005/5)) |
 | [412.101.220.02](412.101.220.02%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Detailhandelsassistentin-Detailhandelsassistent.md) | Verordnung über die berufliche Grundbildung Detailhandelsassistentin/Detailhandelsassistent |  | 2005-01-01 | 2005-01-01 ([AS 2005 719](https://fedlex.data.admin.ch/eli/oc/2005/85)) |
