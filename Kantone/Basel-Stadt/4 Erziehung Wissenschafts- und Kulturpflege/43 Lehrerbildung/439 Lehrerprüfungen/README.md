@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,3 @@
 | [439.430](439.430%20Reglement%20f%C3%BCr%20die%20Pr%C3%BCfung%20von%20Gesanglehrern%20an%20Mittelschulen.md) | Reglement für die Prüfung von Gesanglehrern an Mittelschulen |  | 1977-06-22 | 1977-06-22 |
 | [439.440](439.440%20Reglement%20der%20p%C3%A4dagogischen%20Ausbildung%20f%C3%BCr%20das%20Lehramt%20in%20Wirtschaftsf%C3%A4chern.md) | Reglement der pädagogischen Ausbildung für das Lehramt in Wirtschaftsfächern |  | 2002-09-29 | 2002-09-29 |
 | [439.610](439.610%20Reglement%20f%C3%BCr%20die%20Pr%C3%BCfung%20von%20Absolventinnen%20und%20Absolventen%20der%20Zusatzausbildung%20zur%20Fachlehrkraft%E2%80%A6.md) | Reglement für die Prüfung von Absolventinnen und Absolventen der Zusatzausbildung zur Fachlehrkraft für Textilarbeit und Werken auf der Primarschulstufe |  | 1996-04-15 | 1996-04-15 |
-| [439.620](439.620%20Reglement%20betreffend%20die%20Aufnahmepr%C3%BCfung%20in%20praktischen%20F%C3%A4chern%20f%C3%BCr%20die%20Ausbildung%20von%20Turn%E2%80%A6.md) | Reglement betreffend die Aufnahmeprüfung in praktischen Fächern für die Ausbildung von Turn- und Sportlehrerinnen und -lehrern an der Universität Basel |  | 1990-04-23 | 1990-04-23 |
-| [439.630](439.630%20Reglement%20betreffend%20Diplompr%C3%BCfungen%20f%C3%BCr%20die%20Eidgen%C3%B6ssischen%20Turn-%20und%20Sportlehrer%E2%80%A6.md) | Reglement betreffend Diplomprüfungen für die Eidgenössischen Turn- und Sportlehrer und Sportlehrerinnendiplome I und II an der Universität Basel |  | 2001-08-05 | 2001-08-05 |
