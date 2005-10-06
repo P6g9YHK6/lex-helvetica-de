@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Bereiche
 
@@ -23,5 +23,6 @@
 | [0.784.403.367](0.784.403.367%20Briefwechsel%20mit%20Grossbritannien%20betreffend%20das%20Erteilen%20von%20Konzessionen%20f%C3%BCr%20Funkamateure%20%281967%29.md) | Briefwechsel vom 27./29. Juni 1967 zwischen der Schweiz und Grossbritannien betreffend das Erteilen von Konzessionen für Funkamateure |  | 1967-06-29 | 1967-06-29 ([AS 1991 1349](https://fedlex.data.admin.ch/eli/oc/1991/1349_1349_1349)) |
 | [0.784.403.372](0.784.403.372%20Briefwechsel%20mit%20Griechenland%20betreffend%20den%20Amateurfunk%20%281994%29.md) | Briefwechsel vom 10. Juni/13. Juli 1994 zwischen der Schweiz und Griechenland betreffend den Amateurfunk |  | 1994-08-27 | 1994-08-27 ([AS 1995 4837](https://fedlex.data.admin.ch/eli/oc/1995/4837_4837_4837)) |
 | [0.784.403.745](0.784.403.745%20Briefwechsel%20mit%20Thailand%20betreffend%20den%20Amateurfunk%20%281993%29.md) | Briefwechsel vom 19. Juli/26. Oktober 1993 zwischen der Schweiz und Thailand betreffend den Amateurfunk |  | 1993-12-10 | 1993-12-10 ([AS 1994 131](https://fedlex.data.admin.ch/eli/oc/1994/131_131_131)) |
+| [0.784.404](0.784.404%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20von%20Rundfunksendungen%20von%20Stationen%20ausserhalb%E2%80%A6%20%281965%29.md) | Europäisches Übereinkommen vom 22. Januar 1965 zur Verhütung von Rundfunksendungen von Stationen ausserhalb nationaler Hoheitsgebiete |  | 1976-09-19 | 2005-10-07 ([AS 1976 1948](https://fedlex.data.admin.ch/eli/oc/1976/1948_1948_1948)) |
 | [0.784.405](0.784.405%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20das%20grenz%C3%BCberschreitende%20Fernsehen%20%281989%29.md) | Europäisches Übereinkommen vom 5. Mai 1989 über das grenzüberschreitende Fernsehen (mit Anhang) |  | 1989-05-05 | 2004-05-01 ([AS 2004 2441](https://fedlex.data.admin.ch/eli/oc/2004/291)) |
 | [0.784.405.1](0.784.405.1%20Protokoll%20zur%20%C3%84nderung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20das%20grenz%C3%BCberschreitende%20Fernsehen%20%281998%29.md) | Protokoll vom 1. Oktober 1998 zur Änderung des Übereinkommens über das grenzüberschreitende Fernsehen |  | 2002-03-01 | 2002-03-01 ([AS 2002 3130](https://fedlex.data.admin.ch/eli/oc/2002/464)) |
