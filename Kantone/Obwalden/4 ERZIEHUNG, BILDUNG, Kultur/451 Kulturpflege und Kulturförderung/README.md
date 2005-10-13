@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [451.315](451.315%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Bezirksgemeinde Schwendi |  | 2001-11-29 | 2001-11-29 |
 | [451.316](451.316%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Alpnach |  | 2001-11-29 | 2001-11-29 ([OW OGS 2001, 077 - ABl 2001, 1499](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/392/pdf_file)) |
 | [451.317](451.317%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%E2%80%A6%20%28Ortsgebiet%20K%C3%A4giswil%29.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler Bedeutung der Einwohnergemeinde Sarnen (Ortsgebiet Kägiswil) |  | 2005-10-14 | 2005-10-14 ([OW OGS 2005, 066 - ABl 2005, 1306](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/812/pdf_file)) |
+| [451.318](451.318%20Regierungsratsbeschluss%20%C3%BCber%20den%20kantonalen%20Schutzplan%20der%20Kulturobjekte%20von%20regionaler%E2%80%A6.md) | Regierungsratsbeschluss über den kantonalen Schutzplan der Kulturobjekte von regionaler und nationaler Bedeutung der Einwohnergemeinde Kerns |  | 2005-10-14 | 2005-10-14 ([OW OGS 2005, 067 - ABl 2005, 1307](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/813/pdf_file)) |
 | [451.411](451.411%20Regierungsratsbeschluss%20betreffend%20Beteiligung%20an%20der%20Innerschweizerischen%20Kulturstiftung.md) | Regierungsratsbeschluss betreffend Beteiligung an der Innerschweizerischen Kulturstiftung |  | 1951-01-20 | 1951-01-20 ([OW OGS 1958, 004 - LB IX, 016](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/2671/pdf_file)) |
 | [451.51](451.51%20Verordnung%20%C3%BCber%20die%20Kantonsbibliothek%20und%20die%20Schulbibliotheken%20%28Bibliothekenverordnung%29.md) | Verordnung über die Kantonsbibliothek und die Schulbibliotheken | Bibliothekenverordnung | 2002-01-01 | 2002-01-01 |
 | [451.511](451.511%20Ausf%C3%BChrungsbestimmungen%C3%BCber%20die%20Ben%C3%BCtzung%20der%20Kantonsbibliothek.md) | Ausführungsbestimmungenüber die Benützung der Kantonsbibliothek |  | 2004-05-01 | 2004-05-01 |
