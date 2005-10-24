@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2004-07-01 ([AS 2004 3063](https://fedlex.data.admin.ch/eli/oc/2004/397)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2005-08-01 ([AS 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
+| [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Sofortmassnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6.md) | Verordnung vom 21. Oktober 2005 über vorsorgliche Sofortmassnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2005-10-25 | 2005-10-25 ([AS 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank.md) | Verordnung vom 18. August 1999 über die Tierverkehr-Datenbank |  | 1999-10-01 | 2003-01-01 ([AS 2002 4321](https://fedlex.data.admin.ch/eli/oc/2002/700)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr.md) | Verordnung vom 28. März 2001 über die Gebühren für den Tierverkehr |  | 2001-04-15 | 2004-01-01 ([AS 2003 4953](https://fedlex.data.admin.ch/eli/oc/2003/736)) |
 | [916.405.4](916.405.4%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20f%C3%BCr%20Kleinwiederk%C3%A4uer%20%28BGKV%29.md) | Verordnung vom 13. Januar 1999 über die Unterstützung des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (BGKV) | BGKV | 1999-02-01 | 2003-05-01 ([AS 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
