@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [913.000](913.000%20Gesetz%20%C3%BCber%20die%20Flurgenossenschaften.md) | Gesetz über die Flurgenossenschaften |  | 2005-04-24 | 2005-04-24 |
+| [913.010](913.010%20Verordnung%20%C3%BCber%20Strukturverbesserungen%20und%20soziale%20Begleitmassnahmen%20in%20der%20Landwirtschaft%20%28VSV%29.md) | Verordnung über Strukturverbesserungen und soziale Begleitmassnahmen in der Landwirtschaft | VSV | 2005-10-31 | 2005-10-31 |
 | [913.011](913.011%20Standeskommissionsbeschluss%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Bodenverbesserungen.md) | Standeskommissionsbeschluss über den Fonds für Bodenverbesserungen |  | 2005-08-30 | 2005-08-30 |
