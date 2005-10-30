@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [726.000](726.000%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28G%C3%B6B%29.md) | Gesetz über das öffentliche Beschaffungswesen | GöB | 2004-04-25 | 2004-04-25 |
 | [726.010](726.010%20Verordnung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28V%C3%B6B%29.md) | Verordnung über das öffentliche Beschaffungswesen | VöB | 2004-10-25 | 2004-10-25 |
 | [726.910](726.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen |  | 2005-10-31 | 2005-10-31 |
+| [726.911](726.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen |  | 2005-10-31 | 2005-10-31 |
