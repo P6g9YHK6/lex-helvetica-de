@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 59](https://img.shields.io/badge/Erlasse-59-A3261F)
+![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
 
 ## Bereiche
 
@@ -23,7 +23,7 @@
 | [837](837%20Arbeitslosigkeit/) | Arbeitslosigkeit | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="837%20Arbeitslosigkeit/837.000%20Gesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20die%20Arbeitslosenversicherung%20%28AVALG%29.md">837.000</a> Gesetz über die Arbeitsvermittlung und die Arbeitslosenversicherung<br>📄 <a href="837%20Arbeitslosigkeit/837.101%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Organisation%20und%20die%20Zust%C3%A4ndigkeit%20der%20%C3%B6ffentlichen%E2%80%A6.md">837.101</a> Standeskommissionsbeschluss über die Organisation und die Zuständigkeit der öffentlichen Arbeitslosenkasse<br>📄 <a href="837%20Arbeitslosigkeit/837.501%20Standeskommissionsbeschluss%20%C3%BCber%20die%20regionale%20Arbeitsvermittlung.md">837.501</a> Standeskommissionsbeschluss über die regionale Arbeitsvermittlung</details> |
 | [844](844%20Wohnverh%C3%A4ltnisse/) | Wohnverhältnisse | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="844%20Wohnverh%C3%A4ltnisse/844.010%20Verordnung%20%C3%BCber%20die%20Verbesserung%20der%20Wohnverh%C3%A4ltnisse%20in%20Berggebieten%20%28WSV%29.md">844.010</a> Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten</details> |
 | [845](845%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung/) | Wohnbau- und Eigentumsförderung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="845%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung/845.010%20Verordnung%20%C3%BCber%20Wohnbau-%20und%20Eigentumsf%C3%B6rderung.md">845.010</a> Verordnung über Wohnbau- und Eigentumsförderung</details> |
-| [850](850%20Sozialhilfe/) | Sozialhilfe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="850%20Sozialhilfe/850.000%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20ShiG%29.md">850.000</a> Gesetz über die öffentliche Sozialhilfe<br>📄 <a href="850%20Sozialhilfe/850.350%20Verordnung%20%C3%BCber%20die%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20%28IBV%29.md">850.350</a> Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen</details> |
+| [850](850%20Sozialhilfe/) | Sozialhilfe | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="850%20Sozialhilfe/850.000%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28Sozialhilfegesetz%2C%20ShiG%29.md">850.000</a> Gesetz über die öffentliche Sozialhilfe<br>📄 <a href="850%20Sozialhilfe/850.010%20Verordnung%20%C3%BCber%20die%20%C3%B6ffentliche%20Sozialhilfe%20%28ShiV%29.md">850.010</a> Verordnung über die öffentliche Sozialhilfe<br>📄 <a href="850%20Sozialhilfe/850.350%20Verordnung%20%C3%BCber%20die%20Inkassohilfe%20und%20Bevorschussung%20von%20Unterhaltsbeitr%C3%A4gen%20%28IBV%29.md">850.350</a> Verordnung über die Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen</details> |
 
 ## Erlasse
 
