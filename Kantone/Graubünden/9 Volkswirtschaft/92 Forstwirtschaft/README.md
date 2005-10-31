@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [920.100](920.100%20Kantonales%20Waldgesetz%20%28KWaG%29.md) | Kantonales Waldgesetz | KWaG | 2000-11-26 | 2000-11-26 |
+| [920.110](920.110%20Kantonale%20Waldverordnung%20%28KWaV%29.md) | Kantonale Waldverordnung | KWaV | 2005-11-01 | 2005-11-01 |
 | [920.120](920.120%20Ausf%C3%BChrungsbestimmungen%20zum%20kantonalen%20Waldgesetz%20%28RABzKWaG%29.md) | Ausführungsbestimmungen zum kantonalen Waldgesetz | RABzKWaG | 2000-09-12 | 2000-09-12 |
 | [920.130](920.130%20Ausf%C3%BChrungsbestimmungen%20betreffend%20Waldfeststellung.md) | Ausführungsbestimmungen betreffend Waldfeststellung |  | 1998-10-27 | 1998-10-27 |
 | [920.140](920.140%20Ausf%C3%BChrungsbestimmungen%20betreffend%20Dienstverh%C3%A4ltnis%20der%20Revierf%C3%B6rster.md) | Ausführungsbestimmungen betreffend Dienstverhältnis der Revierförster |  | 1998-10-27 | 1998-10-27 |
