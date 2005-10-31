@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [428.1](428.1%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-11-01 | 2005-11-01 |
 | [428.2](428.2%20Interkantonale%20Vereinbarung%20der%20Fachhochschule%20Westschweiz%20%28HES-SO%29.md) | Interkantonale Vereinbarung der Fachhochschule Westschweiz (HES-SO) |  | 2005-01-01 | 2005-01-01 |
 | [428.3](428.3%20Interkantonaler%20Vertrag%20%C3%BCber%20die%20parlamentarische%20Aufsicht%20%C3%BCber%20die%20Fachhochschule%E2%80%A6%20%28FH-Westschweiz%29.md) | Interkantonaler Vertrag über die parlamentarische Aufsicht über die Fachhochschule der Westschweiz | FH-Westschweiz | 2005-01-01 | 2005-01-01 |
 | [428.4](428.4%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Technik%20und%20Wirtschaft%20%28FHF-TWG%29.md) | Gesetz über die Fachhochschule Freiburg für Technik und Wirtschaft | FHF-TWG | 2003-01-01 | 2003-01-01 |
