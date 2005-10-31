@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [219.100](219.100%20Verordnung%20betreffend%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen.md) | Verordnung betreffend die Aufsicht über die Stiftungen |  | 2005-11-01 | 2005-11-01 |
 | [219.110](219.110%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Aufsicht%20%C3%BCber%20die%20Stiftungen%20und%20die%20berufliche%20Vorsorge.md) | Gebührentarif für die Aufsicht über die Stiftungen und die berufliche Vorsorge |  | 2003-07-01 | 2003-07-01 |
 | [219.200](219.200%20Verordnung%20%C3%BCber%20die%20Pflegekinderaufsicht.md) | Verordnung über die Pflegekinderaufsicht |  | 1998-10-27 | 1998-10-27 |
 | [219.300](219.300%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Verrichtungen%20beim%20Erbgang.md) | Verordnung über die Gebühren für Verrichtungen beim Erbgang |  | 1997-08-26 | 1997-08-26 |
