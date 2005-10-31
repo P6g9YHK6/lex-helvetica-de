@@ -2,14 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [320.030](320.030%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Beitritt des Kantons Graubünden zum Konkordat über die Vollstreckung von Zivilurteilen |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1988-01-26 | 1988-01-26 |
+| [320.050](320.050%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Beitritt des Kantons Graubünden zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit |  | 2005-11-01 | 2005-11-01 |
 | [320.060](320.060%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Konkordat über die Schiedsgerichtsbarkeit |  | 1975-05-01 | 1975-05-01 |
+| [320.065](320.065%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%E2%80%A6.md) | Beitritt des Kantons Graubünden zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 2005-11-01 | 2005-11-01 |
 | [320.067](320.067%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md) | Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen |  | 1978-07-18 | 1978-07-18 |
 | [320.070](320.070%20Verordnung%20%C3%BCber%20die%20Verfahrenskosten%20und%20Entsch%C3%A4digung%20im%20Zivilverfahren.md) | Verordnung über die Verfahrenskosten und Entschädigung im Zivilverfahren |  | 1999-10-05 | 1999-10-05 |
 | [320.075](320.075%20Kostentarif%20im%20Zivilverfahren.md) | Kostentarif im Zivilverfahren |  | 2002-08-13 | 2002-08-13 |
