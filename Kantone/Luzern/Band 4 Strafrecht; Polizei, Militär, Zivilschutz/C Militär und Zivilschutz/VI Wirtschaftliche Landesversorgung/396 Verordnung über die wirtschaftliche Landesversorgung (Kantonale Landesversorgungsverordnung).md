@@ -1,0 +1,138 @@
+---
+canton: "LU"
+nr: "396"
+title: "Verordnung über die wirtschaftliche Landesversorgung"
+short: "Kantonale Landesversorgungsverordnung"
+link: "https://srl.lu.ch/app/de/texts_of_law/396"
+version_date: "2005-11-01"
+type: "Verordnung"
+adopted: "2005-10-25"
+in_force_since: "2005-11-01"
+source_format: "pdf"
+---
+
+Verordnung über die wirtschaftliche Landesversorgung (Kantonale Landesversorgungsverordnung)
+
+vom 25. Oktober 2005<sup>*</sup>
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf § 6 des Kantonalen Landesversorgungsgesetzes vom 20. Juni 2005 <sup>1</sup> ,
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
+
+beschliesst:
+
+I. Zuständigkeiten der Organe der wirtschaftlichen Landesversorgung
+
+# § 1 <sup>Regierungsrat</sup> <a id="art-1"></a>
+
+Der Regierungsrat
+
+a.    übt die Oberaufsicht über die wirtschaftliche Landesversorgung aus,
+
+b.   ernennt aus dem Personal der kantonalen Verwaltung den Leiter oder die Leiterin der kantonalen Zentralstelle für wirtschaftliche Landesversorgung und deren Stellvertretung,
+
+c.    ernennt aus dem Personal der kantonalen Verwaltung die Leiterinnen und Leiter der Bereiche gemäss § 4 und deren Stellvertreterinnen und Stellvertreter,
+
+d.   handelt nach Anordnung von Massnahmen durch den Bund im Einzelfall anstelle einer säumigen Gemeinde auf deren Kosten.
+
+## § 2 <sup>Justiz- und Sicherheitsdepartement</sup> <a id="art-2"></a>
+
+Das Justiz- und Sicherheitsdepartement
+
+a.    ernennt im Einvernehmen mit den betroffenen Departementen alle weiteren ständigen Mitarbeiterinnen und Mitarbeiter der kantonalen Zentralstelle für wirtschaftliche Landesversorgung, soweit möglich aus dem Personal der kantonalen Verwaltung,
+
+b.   erfüllt im Übrigen alle Aufgaben der wirtschaftlichen Landesversorgung, soweit sie nicht anderen Organen übertragen sind.
+
+## § 3 <sup>Kantonale Zentralstelle für wirtschaftliche Landesversorgung</sup> <a id="art-3"></a>
+
+<sup>1</sup> Die kantonale Zentralstelle für wirtschaftliche Landesversorgung (Zentralstelle) ist zuständig für
+
+a.    die Leitung der gesamten Organisation der wirtschaftlichen Landesversorgung nach den Weisungen des Bundes und des Justiz- und Sicherheitsdepartementes,
+
+b.   die Planung, Vorbereitung, Anordnung, Durchführung und Überprüfung sämtlicher Massnahmen in allen Bereichen der wirtschaftlichen Landesversorgung nach den Weisungen des Bundes,
+
+c.    die Beratung und Unterstützung der Organe der wirtschaftlichen Landesversorgung, d.   die Koordination der Arbeiten aller Organe der wirtschaftlichen Landesversorgung,
+
+e.    die Koordination der Zusammenarbeit mit den Stellen des Bevölkerungsschutzes und der Armee,
+
+f.    die Aufsicht über die Vorbereitung und den Vollzug von Massnahmen durch die Gemeinden,
+
+g.    die Ausbildung des Kaders aller Stufen,
+
+h.   die Information der Öffentlichkeit.
+
+<sup>2</sup> Die Zentralstelle ist dem Amt für Militär und Zivilschutz administrativ unterstellt. Der Leiter oder die Leiterin der Zentralstelle verkehrt in Sachen wirtschaftlicher Landesversorgung mit den eidgenössischen und kommunalen Stellen direkt.
+
+## § 4 <sup>Bereiche der Zentralstelle</sup> <a id="art-4"></a>
+
+<sup>1</sup> Die kantonale Zentralstelle für wirtschaftliche Landesversorgung ist in die folgenden Bereiche gegliedert:
+
+a.    Lebensmittelbewirtschaftung,
+
+b.   Trinkwasserversorgung in Notlagen,
+
+c.    landwirtschaftliche Produktion,
+
+d.   Treibstoffbewirtschaftung,
+
+e.    Heizölbewirtschaftung.
+
+<sup>2</sup> Die Leiterinnen und Leiter der Bereiche sind dem Leiter oder der Leiterin der Zentralstelle unterstellt und verkehren mit den Gemeindestellen für wirtschaftliche Landesversorgung direkt.
+
+<sup>3</sup> Die Leiterinnen und Leiter der Bereiche
+
+a.    erfüllen alle Aufgaben der wirtschaftlichen Landesversorgung für ihren Bereich nach den Weisungen des Bundes und des Leiters oder der Leiterin der Zentralstelle,
+
+b.   sorgen dafür, dass in der Phase der ständigen Bereitschaft und bei Anordnung von Massnahmen durch den Bund genügend Personal sowie die notwendige Infrastruktur zur Verfügung stehen,
+
+c.    informieren den Leiter oder die Leiterin der Zentralstelle periodisch über ihre Tätigkeit und stellen die Verbindung zu ihm oder ihr ständig sicher.
+
+<sup>4</sup> Mit Aufgaben der wirtschaftlichen Landesversorgung können vom Regierungsrat Dienststellen und Departemente betraut werden, welche gleichartige oder sachverwandte Tätigkeiten wahrnehmen. Solche Dienststellen und Departemente sind den Bereichen gleichgestellt.
+
+## § 5 <sup>Gemeindestellen für wirtschaftliche Landesversorgung</sup> <a id="art-5"></a>
+
+<sup>1</sup> Die Gemeinde stellt der Gemeindestelle für wirtschaftliche Landesversorgung in der Phase der ständigen Bereitschaft und bei Anordnung von Massnahmen durch den Bund die erforderlichen personellen, finanziellen und infrastrukturellen Mittel zur Verfügung. Mehrere Gemeinden können gemeinsam eine Einsatzorganisation betreiben oder in einzelnen Bereichen zusammenarbeiten.
+
+<sup>2</sup> Die Gemeinden melden die Organisation der Gemeindestellen für wirtschaftliche Landesversorgung sowie allfällige Änderungen periodisch der kantonalen Zentralstelle für wirtschaftliche Landesversorgung.
+
+<sup>3</sup> Die Gemeindestellen für wirtschaftliche Landesversorgung sind zuständig für die Planung, Vorbereitung und Durchführung der Massnahmen der wirtschaftlichen Landesversorgung nach den Weisungen der Zentralstelle und ihrer Bereichsleitungen.
+
+<sup>4</sup> Sie unterstützen den Kanton bei weiteren Aufgaben und Massnahmen im Bereich der wirtschaftlichen Landesversorgung.
+
+II. Einsatz
+
+## § 6 <sup>Befugnis zur Anordnung von Einsätzen</sup> <a id="art-6"></a>
+
+<sup>1</sup> Einsätze können innerhalb ihres Zuständigkeitsbereiches und nach den jeweiligen Bedürfnissen angeordnet werden durch
+
+a.    den Regierungsrat,
+
+b.   die kantonale Zentralstelle für wirtschaftliche Landesversorgung,
+
+c.    die Bereichsleiterinnen und Bereichsleiter,
+
+d.   den Gemeinderat oder die zuständige Gemeindebehörde.
+
+<sup>2</sup> Als Einsätze gelten alle Arbeiten im Zusammenhang mit Vorbereitungs- und Durchführungsmassnahmen, einschliesslich der Teilnahme an Rapporten, Tagungen und Ausbildungsveranstaltungen. Die Einsatzdauer richtet sich nach den jeweiligen Bedürfnissen.
+
+III. Schlussbestimmungen
+
+## § 7 <sup>Aufhebung eines Erlasses</sup> <a id="art-7"></a>
+
+Die Verordnung über die Organisation und den Vollzug der wirtschaftlichen Landesversorgung vom 30. April 1984 <sup>2</sup>  wird aufgehoben.
+
+## § 8 <sup>Inkrafttreten</sup> <a id="art-8"></a>
+
+Die Verordnung tritt am 1. November 2005 in Kraft. Sie ist zu veröffentlichen. Luzern, 25. Oktober 2005
+
+Im Namen des Regierungsrates
+
+Der Schultheiss: Max Pfister
+
+Der Staatsschreiber: Viktor Baumeler * G 2005 353
+
+1 SRL Nr. 395
+
+2 G 1984 36 und 59
