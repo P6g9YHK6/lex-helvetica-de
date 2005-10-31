@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [430.450](430.450%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Beitr%C3%A4gen%20an%20Lehrlingsheime%20und%20Wohnheime%E2%80%A6.md) | Verordnung über die Ausrichtung von Beiträgen an Lehrlingsheime und Wohnheime von Vorlehrinstitutionen im Kanton Graubünden |  | 1998-10-27 | 1998-10-27 |
 | [430.470](430.470%20Teilnehmerbeitrag%20f%C3%BCr%20Lehrmeisterkurse.md) | Teilnehmerbeitrag für Lehrmeisterkurse |  | 1996-01-01 | 1996-01-01 |
 | [430.475](430.475%20Teilnehmerinnenbeitrag%20f%C3%BCr%20Haushaltlehrmeisterinnenkurse.md) | Teilnehmerinnenbeitrag für Haushaltlehrmeisterinnenkurse |  | 1996-01-01 | 1996-01-01 |
+| [430.500](430.500%20Beteiligung%20des%20Kantons%20Graub%C3%BCnden%20am%20Neu-Technikum%20Buchs.md) | Beteiligung des Kantons Graubünden am Neu-Technikum Buchs |  | 2005-11-01 | 2005-11-01 |
 | [430.510](430.510%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Technik%20Buchs.md) | Vereinbarung über die Hochschule für Technik Buchs |  | 2001-10-20 | 2001-10-20 |
 | [430.520](430.520%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Landes%20Vorarlberg%20am%20Neu-Technikum%20Buchs.md) | Vereinbarung über die Beteiligung des Landes Vorarlberg am Neu-Technikum Buchs |  | 1977-01-01 | 1977-01-01 |
 | [430.530](430.530%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Vereinbarung%20betreffend%20den%20Bau%20des%20Grundlagentraktes%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Vereinbarung betreffend den Bau des Grundlagentraktes des Neu-Technikums Buchs |  | 1979-09-09 | 1979-09-09 |
