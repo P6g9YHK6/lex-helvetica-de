@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -51,6 +51,7 @@
 | [331.543](331.543%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20r%C3%BCckwirkende%20Abgeltung%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die rückwirkende Abgeltung der Krankenversicherer für Behandlungen im Zentrum St.Leonhard, St.Gallen, für die vertragslose Zeit in den Jahren 1997 und 1998 und zum Vertrag über die Vergütungen der Krankenversicherer für die nicht-stationäre Behandlung im Zentrum St.Leonhard, St.Gallen, ab 1. Januar 1999 |  | 1999-01-01 | 1999-01-01 |
 | [331.544](331.544%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe am Ostschweizer Kinderspital St.Gallen |  | 2003-07-01 | 2003-07-01 |
 | [331.545](331.545%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20ambulante%20Grund%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Vergütungen der Krankenversicherer für ambulante Grund- und Behandlungspflege während eines Kuraufenthaltes in den Kurhäusern Oberwaid, St.Gallen, und Bergruh, Amden |  | 2002-01-01 | 2002-01-01 |
+| [331.546](331.546%20Regierungsbeschluss%20%C3%BCber%20die%20Festsetzung%20des%20Tarifs%20der%20Klinik%20Stephanshorn%20AG%20f%C3%BCr%20station%C3%A4re%E2%80%A6.md) | Regierungsbeschluss über die Festsetzung des Tarifs der Klinik Stephanshorn AG für stationäre, krankenversicherte Patientinnen und Patienten der allgemeinen Abteilung |  | 2005-11-01 | 2005-11-01 |
 | [331.547](331.547%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20heroingest%C3%BCtzte%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über Vergütungen der Krankenversicherer für heroingestützte Behandlung drogenabhängiger Patienten |  | 2002-07-01 | 2002-07-01 |
 | [331.548](331.548%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20den%20Taxpunktwert%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über den Taxpunktwert für Vergütungen der Krankenversicherer für physiotherapeutische Leistungen in der Klinik Stephanshorn, St.Gallen |  | 2003-01-01 | 2003-01-01 |
 | [331.549](331.549%20Regierungsbeschluss%20zum%20Vertrag%20%C3%BCber%20die%20Taxpunktwerte%20f%C3%BCr%20Verg%C3%BCtungen%20der%20Krankenversicherer%E2%80%A6.md) | Regierungsbeschluss zum Vertrag über die Taxpunktwerte für Vergütungen der Krankenversicherer für physiotherapeutische, ergotherapeutische und logopädische Leistungen sowie für die Ernährungsberatung und die Medikamentenabgabe in der Klinik Valens |  | 2003-01-01 | 2003-01-01 |
