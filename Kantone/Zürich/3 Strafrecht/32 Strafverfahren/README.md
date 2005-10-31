@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [321.2](321.2%20Kantonale%20Ordnungsbussenverordnung%20%28KOBV%29.md) | Kantonale Ordnungsbussenverordnung | KOBV | 2003-08-01 | 2003-08-01 |
 | [321.212](321.212%20Beschluss%20des%20Kantonsrates%20%C3%BCber%20die%20zust%C3%A4ndige%20gerichtliche%20Instanz%20f%C3%BCr%20die%20Beurteilung%E2%80%A6.md) | Beschluss des Kantonsrates über die zuständige gerichtliche Instanz für die Beurteilung der Beschlagnahme nach § 96 Abs. 1 StPO |  | 2003-04-14 | 2003-04-14 |
 | [321.4](321.4%20Verordnung%20%C3%BCber%20psychiatrische%20und%20psychologische%20Gutachten%20in%20Straf-%20und%20Zivilverfahren%20%28PPGV%29.md) | Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren | PPGV | 2005-01-01 | 2005-01-01 |
+| [321.5](321.5%20DNA-Verordnung%20%28DNAV%29.md) | DNA-Verordnung | DNAV | 2005-11-01 | 2005-11-01 |
 | [322](322%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege%20%28JStV%29.md) | Verordnung über die Jugendstrafrechtspflege | JStV | 2005-01-01 | 2005-01-01 |
 | [322.1](322.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren-%20und%20Kostenans%C3%A4tze%20im%20Jugendstrafverfahren.md) | Verordnung über die Gebühren- und Kostenansätze im Jugendstrafverfahren |  | 2005-01-01 | 2005-01-01 |
 | [323.1](323.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%2C%20Auslagen%20und%20Entsch%C3%A4digungen%20der%20Strafverfolgungsbeh%C3%B6rden%20%28GebV%20StrV%29.md) | Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden | GebV StrV | 2005-01-01 | 2005-01-01 |
