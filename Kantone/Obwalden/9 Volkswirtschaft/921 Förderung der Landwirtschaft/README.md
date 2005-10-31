@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [921.1](921.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Landwirtschaft%E2%80%A6%20%28kantonales%20Landwirtschaftsgesetz%2C%20kLwG%29.md) | Einführungsgesetz zum Bundesgesetz über die Landwirtschaft sowie zum bäuerlichen Boden- und Pachtrecht | kantonales Landwirtschaftsgesetz, kLwG | 2005-07-01 | 2005-07-01 |
 | [921.111](921.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Tierzucht%2C%20der%20arbeitsteiligen%20Jungviehaufzucht%E2%80%A6.md) | Ausführungsbestimmungen über die Förderung der Tierzucht, der arbeitsteiligen Jungviehaufzucht und des Viehabsatzes |  | 2005-03-01 | 2005-03-01 |
 | [921.112](921.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Strukturverbesserungen%20mit%20Finanzhilfen.md) | Ausführungsbestimmungen über die Strukturverbesserungen mit Finanzhilfen |  | 2004-02-01 | 2004-02-01 |
+| [921.113](921.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Landschaftsqualit%C3%A4t%20und%20Vernetzung.md) | Ausführungsbestimmungen über die Förderung der Landschaftsqualität und Vernetzung |  | 2005-11-01 | 2005-11-01 |
 | [921.114](921.114%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Innovationsbeitr%C3%A4ge%20zur%20Absatzf%C3%B6rderung%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über Innovationsbeiträge zur Absatzförderung in der Landwirtschaft |  | 2001-09-24 | 2001-09-24 |
 | [921.115](921.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Gew%C3%A4sserschutz%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über den Gewässerschutz in der Landwirtschaft |  | 2002-03-26 | 2002-03-26 |
 | [921.41](921.41%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Familienzulagen%20f%C3%BCr%20landwirtschaftliche%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern |  | 2002-01-01 | 2002-01-01 |
