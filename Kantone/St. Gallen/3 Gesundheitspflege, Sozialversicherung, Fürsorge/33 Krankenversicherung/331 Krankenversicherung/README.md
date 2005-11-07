@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Erlasse
 
@@ -63,3 +63,4 @@
 | [331.555](331.555%20Regierungsbeschluss%20zum%20Tarifvertrag%20zwischen%20dem%20Gesundheitsdepartement%20des%20Kantons%20St.Gallen%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag zwischen dem Gesundheitsdepartement des Kantons St.Gallen und santésuisse - Die Schweizer Krankenversicherer betreffend Taxpunktwerte für paramedizinische Leistungen und Medikamentenabgabe an den Psychiatrischen Dienst |  | 2003-07-01 | 2003-07-01 |
 | [331.556](331.556%20Regierungsbeschluss%20zum%20Tarifvertrag%20%C3%BCber%20die%20Verg%C3%BCtungen%20der%20Krankenversicherer%20f%C3%BCr%20stereotaktische%E2%80%A6.md) | Regierungsbeschluss zum Tarifvertrag über die Vergütungen der Krankenversicherer für stereotaktische Brusteingriffe am Zentrum für Tumordiagnostik und Prävention, St.Gallen |  | 2002-07-01 | 2002-07-01 |
 | [331.558](331.558%20Regierungsbeschluss%20%C3%BCber%20die%20Zusatzvereinbarung%20zum%20jeweils%20geltenden%20Tarifvertrag%E2%80%A6.md) | Regierungsbeschluss über die Zusatzvereinbarung zum jeweils geltenden Tarifvertrag über den Taxpunktwert zu TARMED betreffend die Abrechnung von Radiopharmaka für PET zwischen dem Kantonsspital St.Gallen und santésuisse - Die Schweizer Krankenversicherer |  | 2004-01-01 | 2004-01-01 |
+| [331.560.1](331.560.1%20Regierungsbeschluss%20zur%20Vereinbarung%20betreffend%20Weiterf%C3%BChrung%20des%20Vertrages%20betreffend%20Pflege%E2%80%A6.md) | Regierungsbeschluss zur Vereinbarung betreffend Weiterführung des Vertrages betreffend Pflege und medizinische Betreuung sowie die Rehabilitation von Langzeitpatientinnen und -patienten vom 1. Februar 2004 |  | 2005-11-08 | 2005-11-08 |
