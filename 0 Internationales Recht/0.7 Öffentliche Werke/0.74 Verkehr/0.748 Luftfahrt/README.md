@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 147](https://img.shields.io/badge/Erlasse-147-A3261F)
+![Erlasse: 148](https://img.shields.io/badge/Erlasse-148-A3261F)
 
 ## Erlasse
 
@@ -45,6 +45,7 @@
 | [0.748.127.192.73](0.748.127.192.73%20Abkommen%20mit%20der%20Demokratischen%20Republik%20des%20Kongo%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281970%29.md) | Abkommen vom 21. Januar 1970 zwischen der Schweiz und der Demokratischen Republik des Kongo über den regelmässigen Luftverkehr |  | 1971-09-13 | 1975-02-03 ([AS 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.76](0.748.127.192.76%20Abkommen%20mit%20der%20Demokratischen%20Volksrepublik%20Korea%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 16. Juni 1995 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Volksrepublik Korea über den Luftlinienverkehr (mit Anhang) |  | 1997-03-20 | 2003-10-30 ([AS 2004 1301](https://fedlex.data.admin.ch/eli/oc/2004/155)) |
 | [0.748.127.192.81](0.748.127.192.81%20Abkommen%20mit%20der%20Republik%20Korea%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281975%29.md) | Abkommen vom 15. Dezember 1975 zwischen der Schweizerischen Eidgenossenschaft und der Republik Korea über den regelmässigen Luftverkehr |  | 1976-11-20 | 1990-08-20 ([AS 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.192.94](0.748.127.192.94%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kuba%20%C3%BCber%20den%20Luftlinienverkehr%20%282000%29.md) | Abkommen vom 19. Oktober 2000 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kuba über den Luftlinienverkehr (mit Anhang) |  | 2005-11-14 | 2005-11-14 ([AS 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
 | [0.748.127.193.14](0.748.127.193.14%20Vereinbarung%20%C3%BCber%20Luftverkehrslinien%20mit%20D%C3%A4nemark%20%281950%29.md) | Vereinbarung vom 22. Juni 1950 über Luftverkehrslinien zwischen der Schweiz und Dänemark |  | 1951-05-11 | 1997-02-12 ([AS 1951 573](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.193.16](0.748.127.193.16%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Dschibuti%20%C3%BCber%20den%20Luftlinienverkehr%20%281999%29.md) | Abkommen vom 25. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Dschibuti über den Luftlinienverkehr (mit Anhang) |  | 2000-07-08 | 2000-07-08 ([AS 2002 2698](https://fedlex.data.admin.ch/eli/oc/2002/388)) |
 | [0.748.127.193.21](0.748.127.193.21%20Abkommen%20mit%20der%20Arabischen%20Republik%20%C3%84gypten%20%C3%BCber%20den%20Luftlinienverkehr%20%281995%29.md) | Abkommen vom 30. Juli 1995 zwischen der Schweizerischen Eidgenossenschaft und der Arabischen Republik Ägypten über den Luftlinienverkehr (mit Anhang) |  | 1997-12-23 | 1997-12-23 ([AS 2001 2495](https://fedlex.data.admin.ch/eli/oc/2001/369)) |
