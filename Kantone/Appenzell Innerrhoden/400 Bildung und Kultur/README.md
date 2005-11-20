@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 73](https://img.shields.io/badge/Erlasse-73-A3261F)
+![Erlasse: 75](https://img.shields.io/badge/Erlasse-75-A3261F)
 
 ## Bereiche
 
@@ -39,6 +39,8 @@
 | [400.931](400.931%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) |  | 2004-02-16 | 2004-02-16 |
 | [400.940](400.940%20Vereinbarung%20%C3%BCber%20die%20Interkantonale%20Fachhochschule%20St.Gallen.md) | Vereinbarung über die Interkantonale Fachhochschule St.Gallen |  | 2000-01-01 | 2000-01-01 |
 | [400.941](400.941%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen |  | 1998-10-20 | 1998-10-20 |
+| [400.950](400.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-11-21 | 2005-11-21 |
+| [400.951](400.951%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-11-21 | 2005-11-21 |
 | [418](418%20Grossratsbeschluss%20betreffend%20die%20Unterzeichung%20des%20Ostschweizerischen%20Schulabkommens.md) | Grossratsbeschluss betreffend die Unterzeichung des Ostschweizerischen Schulabkommens |  | 1987-11-30 | 1987-11-30 |
 | [435](435%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Aufnahmepr%C3%BCfung%20und%20Probezeit%20f%C3%BCr%20das%20Gymnasium%20Appenzell%E2%80%A6.md) | Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh. |  | 1982-05-05 | 1982-05-05 |
 | [457](457%20Standeskommissionsbeschluss%20betreffend%20Schulordnung%20f%C3%BCr%20die%20Landwirtschaftliche%20Berufsschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend Schulordnung für die Landwirtschaftliche Berufsschule Appenzell |  | 1978-10-30 | 1978-10-30 |
