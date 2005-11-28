@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [811.1](811.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-11-29 | 2005-11-29 |
+| [811.110](811.110%20Verordnung%20%C3%BCber%20die%20%C3%84nderung%20des%20Steuergesetzes.md) | Verordnung über die Änderung des Steuergesetzes |  | 2005-11-29 | 2005-11-29 |
 | [811.14](811.14%20Regierungsbeschluss%20%C3%BCber%20die%20Ausgleichs-%2C%20Verzugs-%20und%20R%C3%BCckerstattungszinsen%20f%C3%BCr%20Steuerbetr%C3%A4ge.md) | Regierungsbeschluss über die Ausgleichs-, Verzugs- und Rückerstattungszinsen für Steuerbeträge |  | 2003-01-01 | 2003-01-01 |
 | [811.3](811.3%20Konkordat%20zwischen%20den%20Kantonen%20der%20schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1949-10-06 | 1949-10-06 |
 | [811.4](811.4%20Gesetz%20%C3%BCber%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven%20der%20privaten%20Wirtschaft.md) | Gesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft |  | 1971-01-01 | 1971-01-01 |
