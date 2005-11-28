@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -13,5 +13,6 @@
 | [576.400](576.400%20Beschluss%20des%20Regierungsrates%20betreffend%20das%20Instruktionspersonal%20des%20Zivilschutzes%20im%20Kanton%E2%80%A6.md) | Beschluss des Regierungsrates betreffend das Instruktionspersonal des Zivilschutzes im Kanton Basel-Stadt |  | 1969-01-14 | 1969-01-14 |
 | [576.600](576.600%20Verordnung%20%C3%BCber%20den%20%C3%A4rztlichen%20Dienst%20im%20Zivilschutz.md) | Verordnung über den ärztlichen Dienst im Zivilschutz |  | 1992-09-20 | 1992-09-20 |
 | [576.700](576.700%20Verordnung%20betreffend%20Kontrolle%20und%20Unterhalt%20%28Wartung%2C%20Reparatur%E2%80%A6%20%28Schutzraumunterhaltsverordnung%29.md) | Verordnung betreffend Kontrolle und Unterhalt (Wartung, Reparatur und Revision) a) der Anlagen der örtlichen Schutzorganisation, der Schutzanlagen der Betriebe, der privaten Schutzräume, b) der geschützten Operationsstellen der Spitäler | Schutzraumunterhaltsverordnung | 2000-11-28 | 2000-11-28 |
+| [576.800](576.800%20Vereinbarung%20zwischen%20den%20Kantonen%20%C3%BCber%20die%20interkantonale%20Hilfeleistung%20durch%20den%20Zivilschutz%20bei%E2%80%A6.md) | Vereinbarung zwischen den Kantonen über die interkantonale Hilfeleistung durch den Zivilschutz bei Katastrophen und in Notlagen |  | 2005-11-29 | 2005-11-29 |
 | [576.900](576.900%20Vereinbarung%20zwischen%20dem%20Regierungspr%C3%A4sidium%20Freiburg%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Regierungspräsidium Freiburg und dem Kanton Basel-Stadt über die gegenseitige Information bei Gefahren und Schäden, die sich auf das Hoheitsgebiet des Nachbarstaates auswirken können |  | 1990-04-09 | 1990-04-09 |
 | [576.950](576.950%20Vereinbarung%20zwischen%20dem%20Pr%C3%A4fekten%20des%20Departements%20Haut-Rhin%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Präfekten des Departements Haut-Rhin und dem Kanton Basel-Stadt über die gegenseitige Information über Gefahren und Schäden, die sich auf das Hoheitsgebiet des Nachbarstaates auswirken können |  | 1987-12-24 | 1987-12-24 |
