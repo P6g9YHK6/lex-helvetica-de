@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
+![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/901%20Im%20Allgemeinen/">901</a> Im Allgemeinen (3)</details> |
+| [90](90%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📂 <a href="90%20Wirtschaftliche%20Entwicklung/901%20Im%20Allgemeinen/">901</a> Im Allgemeinen (4)</details> |
 | [91](91%20Landwirtschaft/) | Landwirtschaft | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="91%20Landwirtschaft/910%20F%C3%B6rderung%20im%20Allgemeinen/">910</a> Förderung im Allgemeinen (4)<br>📂 <a href="91%20Landwirtschaft/913%20Boden-%20und%20Waldverbesserung/">913</a> Boden- und Waldverbesserung (1)<br>📂 <a href="91%20Landwirtschaft/916%20Produktion%20und%20Absatz/">916</a> Produktion und Absatz (11)</details> |
 | [92](92%20Forstwesen%2C%20Jagd%2C%20Fischerei/) | Forstwesen, Jagd, Fischerei | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen%2C%20Jagd%2C%20Fischerei/922%20Jagd-%20und%20Wildtierschutz/">922</a> Jagd- und Wildtierschutz (5)<br>📂 <a href="92%20Forstwesen%2C%20Jagd%2C%20Fischerei/923%20Fischerei/">923</a> Fischerei (5)</details> |
 | [93](93%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Gewerbe/930%20Allgemeines/">930</a> Allgemeines (2)<br>📂 <a href="93%20Industrie%20und%20Gewerbe/931%20Bergbau/">931</a> Bergbau (2)<br>📂 <a href="93%20Industrie%20und%20Gewerbe/935%20Dienstleistungsgewerbe/">935</a> Dienstleistungsgewerbe (6)</details> |
