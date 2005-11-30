@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -34,3 +34,4 @@
 | [0.351.945.41](0.351.945.41%20Vertrag%20mit%20Italien%20zur%20Erg%C3%A4nzung%20des%20Europ%C3%A4ischen%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6%20%281998%29.md) | Vertrag vom 10. September 1998 zwischen der Schweiz und Italien zur Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und zur Erleichterung seiner Anwendung |  | 2003-06-01 | 2003-06-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.351.946.3](0.351.946.3%20Gegenrechtserkl%C3%A4rung%20mit%20Japan%20%C3%BCber%20die%20Rechtshilfe%20in%20Strafsachen%20%281937%29.md) | Gegenrechtserklärung vom 16. April/12. Mai 1937 zwischen der Schweiz und Japan über die Rechtshilfe in Strafsachen |  | 1937-05-12 | 1937-05-12 ([AS 53 639](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.964.1](0.351.964.1%20Vertrag%20mit%20der%20Republik%20Peru%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%281997%29.md) | Vertrag vom 21. April 1997 zwischen der Schweizerischen Eidgenossenschaft und der Republik Peru über Rechtshilfe in Strafsachen |  | 1998-12-02 | 1998-12-02 ([AS 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
+| [0.351.964.5](0.351.964.5%20Vertrag%20mit%20der%20Republik%20der%20Philippinen%20%C3%BCber%20Rechtshilfe%20in%20Strafsachen%20%282002%29.md) | Vertrag vom 9. Juli 2002 zwischen der Schweizerischen Eidgenossenschaft und der Republik der Philippinen über Rechtshilfe in Strafsachen |  | 2005-12-01 | 2005-12-01 ([AS 2006 765](https://fedlex.data.admin.ch/eli/oc/2006/110)) |
