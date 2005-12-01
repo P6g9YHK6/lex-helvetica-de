@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,5 @@
 | [0.455](0.455%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Erhaltung%20der%20europ%C3%A4ischen%20wildlebenden%20Pflanzen%20und%20Tiere%20und%20ihrer%E2%80%A6%20%281979%29.md) | Übereinkommen vom 19. September 1979 über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume (mit Anhängen) |  | 1982-06-01 | 2004-08-06 ([AS 2004 4999](https://fedlex.data.admin.ch/eli/oc/2004/759)) |
 | [0.456](0.456%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zum%20Schutz%20von%20Heimtieren%20%281987%29.md) | Europäisches Übereinkommen vom 13. November 1987 zum Schutz von Heimtieren |  | 1994-06-01 | 2005-07-07 ([AS 2005 3569](https://fedlex.data.admin.ch/eli/oc/2005/516)) |
 | [0.457](0.457%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20f%C3%BCr%20Versuche%20und%20andere%20wissenschaftliche%20Zwecke%E2%80%A6%20%281986%29.md) | Europäisches Übereinkommen vom 18. März 1986 zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Wirbeltiere (mit Anhängen) |  | 1994-06-01 | 2004-08-04 ([AS 2004 5001](https://fedlex.data.admin.ch/eli/oc/2004/760)) |
+| [0.457.1](0.457.1%20Protokoll%20zur%20%C3%84nderung%20des%20Europ%C3%A4ischen%20%C3%9Cbereinkommens%20zum%20Schutz%20der%20f%C3%BCr%20Versuche%20und%20andere%E2%80%A6%20%281998%29.md) | Protokoll vom 22. Juni 1998 zur Änderung des Europäischen Übereinkommens zum Schutz der für Versuche und andere wissenschaftliche Zwecke verwendeten Wirbeltiere |  | 2005-12-02 | 2005-12-02 ([AS 2006 4689](https://fedlex.data.admin.ch/eli/oc/2006/718)) |
 | [0.458](0.458%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20von%20Schlachttieren%20%281979%29.md) | Europäisches Übereinkommen vom 10. Mai 1979 über den Schutz von Schlachttieren |  | 1994-05-04 | 2004-08-04 ([AS 2004 5003](https://fedlex.data.admin.ch/eli/oc/2004/761)) |
