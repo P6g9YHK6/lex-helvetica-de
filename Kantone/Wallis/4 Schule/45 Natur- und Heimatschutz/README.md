@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Erlasse
 
@@ -50,6 +50,7 @@
 | [451.343](451.343%20Entscheid%20betreffend%20den%20Schutz%20des%20Feuchtbiotops%20Brigerbad%2C%20Gemeinde%20Brig-Glis.md) | Entscheid betreffend den Schutz des Feuchtbiotops Brigerbad, Gemeinde Brig-Glis |  | 2005-07-01 | 2005-07-01 |
 | [451.344](451.344%20Entscheid%20betreffend%20den%20Schutz%20des%20Flachmoores%20L%27Echereuse%20in%20Champ%C3%A9ry.md) | Entscheid betreffend den Schutz des Flachmoores "L'Echereuse" in Champéry |  | 2005-12-02 | 2005-12-02 |
 | [451.345](451.345%20Entscheid%20betreffend%20den%20Schutz%20des%20Moors%20Les%20Moilles%2C%20Gemeinde%20Troistorrents.md) | Entscheid betreffend den Schutz des Moors "Les Moilles", Gemeinde Troistorrents |  | 2005-12-02 | 2005-12-02 |
+| [451.346](451.346%20Entscheid%20betreffend%20den%20Schutz%20der%20Flachmoore%20von%20nationaler%20Bedeutung%20Champoussin%20und%20Bochasse%E2%80%A6.md) | Entscheid betreffend den Schutz der Flachmoore von nationaler Bedeutung "Champoussin" und "Bochasse" und des Flachmoors von kantonaler Bedeutung "Les Champeys", Gemeinden Val-d'Illiez und Troistorrents |  | 2005-12-02 | 2005-12-02 |
 | [452.100](452.100%20Entscheid%20womit%20der%20Fang%20von%20Schmetterlingen%20im%20Laggintal%20verboten%20wird.md) | Entscheid womit der Fang von Schmetterlingen im Laggintal verboten wird |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Verordnung%20betreffend%20das%20Sammeln%20von%20Schnecken.md) | Verordnung betreffend das Sammeln von Schnecken |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Ausf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz%20%28AGTSchG%29.md) | Ausführungsgesetz zum eidgenössischen Tierschutzgesetz | AGTSchG | 2004-01-01 | 2004-01-01 |
