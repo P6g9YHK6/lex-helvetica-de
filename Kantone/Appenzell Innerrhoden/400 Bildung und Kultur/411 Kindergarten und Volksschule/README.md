@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [411.000](411.000%20Schulgesetz%20%28SchG%29.md) | Schulgesetz | SchG | 2005-02-08 | 2005-02-08 |
 | [411.010](411.010%20Schulverordnung%20%28SchV%29.md) | Schulverordnung | SchV | 2005-02-08 | 2005-02-08 |
 | [411.011](411.011%20Standeskommissionsbeschluss%20zum%20Schulgesetz%20%28StKB%20SchG%29.md) | Standeskommissionsbeschluss zum Schulgesetz | StKB SchG | 2005-08-01 | 2005-08-01 |
+| [411.012](411.012%20Landesschulkommissionsbeschluss%20zum%20Schulgesetz%20%28LSKB%20SchG%29.md) | Landesschulkommissionsbeschluss zum Schulgesetz | LSKB SchG | 2005-12-07 | 2005-12-07 |
 | [411.013](411.013%20Standeskommissionsbeschluss%20betreffend%20das%20fakultative%20zehnte%20Schuljahr.md) | Standeskommissionsbeschluss betreffend das fakultative zehnte Schuljahr |  | 2005-05-10 | 2005-05-10 |
 | [411.511](411.511%20Standeskommissionsbeschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Kosten%20der%20Zahnbehandlung%20der%20Schulkinder.md) | Standeskommissionsbeschluss über Beiträge an die Kosten der Zahnbehandlung der Schulkinder |  | 2004-08-16 | 2004-08-16 |
 | [411.910](411.910%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1970-12-07 | 1970-12-07 |
