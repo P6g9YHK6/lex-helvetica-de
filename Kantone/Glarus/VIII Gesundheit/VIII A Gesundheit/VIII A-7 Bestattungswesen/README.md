@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII A/7/1](VIII%20A-7-1%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2004-01-01 | 2004-01-01 |
+| [VIII A/7/1](VIII%20A-7-1%20Verordnung%20%C3%BCber%20das%20Bestattungswesen.md) | Verordnung über das Bestattungswesen |  | 2004-01-01 | 2005-12-07 |
