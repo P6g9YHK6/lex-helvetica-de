@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [915.102](915.102%20Reglement%20betreffend%20die%20Lehrlingspr%C3%BCfung%20im%20Rebbau.md) | Reglement betreffend die Lehrlingsprüfung im Rebbau |  | 1983-05-18 | 1983-05-18 |
 | [916.100](916.100%20Verordnung%20%C3%BCber%20die%20landwirtschaftliche%20Produktion.md) | Verordnung über die landwirtschaftliche Produktion |  | 2004-05-01 | 2004-05-01 |
 | [916.110](916.110%20Reglement%20betreffend%20die%20Organisation%20der%20kantonalen%20Getreidezentrale.md) | Reglement betreffend die Organisation der kantonalen Getreidezentrale |  | 1939-03-17 | 1939-03-17 |
+| [916.130](916.130%20Beschluss%20%C3%BCber%20die%20Ausf%C3%BChrung%20der%20Massnahmen%20zur%20Umstellung%20der%20Obstkulturen%20f%C3%BCr%20die%20Jahre%202006-2009.md) | Beschluss über die Ausführung der Massnahmen zur Umstellung der Obstkulturen für die Jahre 2006-2009 |  | 2005-12-07 | 2005-12-07 |
 | [916.140](916.140%20Beschluss%20betreffend%20die%20Zoneneinteilung%20des%20Walliser%20Rebberges.md) | Beschluss betreffend die Zoneneinteilung des Walliser Rebberges |  | 1980-10-03 | 1980-10-03 |
 | [916.142](916.142%20Verordnung%20%C3%BCber%20den%20Rebbau%20und%20den%20Wein%20%28VRW%29.md) | Verordnung über den Rebbau und den Wein | VRW | 2004-05-01 | 2004-05-01 |
 | [916.148](916.148%20Verordnung%20%C3%BCber%20die%20Echtheit%20der%20Walliser%20Rebpflanzen.md) | Verordnung über die Echtheit der Walliser Rebpflanzen |  | 1999-09-01 | 1999-09-01 |
