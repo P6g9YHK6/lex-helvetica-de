@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [0.814.324](0.814.324%20Protokoll%20zu%20dem%20%C3%9Cbereinkommen%20von%201979%20%C3%BCber%20weitr%C3%A4umige%20grenz%C3%BCberschreitende%20Luftverunreinigung%E2%80%A6%20%281994%29.md) | Protokoll vom 14. Juni 1994 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die weitere Verringerung von Schwefelemissionen (mit Anhängen) |  | 1998-08-05 | 1998-08-05 ([AS 2003 3332](https://fedlex.data.admin.ch/eli/oc/2003/465)) |
 | [0.814.325](0.814.325%20Protokoll%20zu%20dem%20%C3%9Cbereinkommen%20von%201979%20%C3%BCber%20weitr%C3%A4umige%20grenz%C3%BCberschreitende%E2%80%A6%20%281998%29.md) | Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend persistente organische Schadstoffe (mit Anhängen) |  | 2003-10-23 | 2005-07-08 ([AS 2005 4445](https://fedlex.data.admin.ch/eli/oc/2005/575)) |
 | [0.814.326](0.814.326%20Protokoll%20zu%20dem%20%C3%9Cbereinkommen%20von%201979%20%C3%BCber%20weitr%C3%A4umige%20grenz%C3%BCberschreitende%20Luftverunreinigung%E2%80%A6%20%281998%29.md) | Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle |  | 2003-12-29 | 2005-07-28 ([AS 2005 4791](https://fedlex.data.admin.ch/eli/oc/2005/644)) |
+| [0.814.327](0.814.327%20Protokoll%20zum%20%C3%9Cbereinkommen%20von%201979%20%C3%BCber%20weitr%C3%A4umige%20grenz%C3%BCberschreitende%20Luftverunreinigung%E2%80%A6%20%281999%29.md) | Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen) |  | 2005-12-13 | 2005-12-13 ([AS 2006 259](https://fedlex.data.admin.ch/eli/oc/2006/54)) |
 | [0.814.328](0.814.328%20Protokoll%20zu%20dem%20%C3%9Cbereinkommen%20von%201979%20%C3%BCber%20weitr%C3%A4umige%20grenz%C3%BCberschreitende%20Luftverunreinigung%E2%80%A6%20%281991%29.md) | Protokoll vom 18. November 1991 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die Bekämpfung von Emissionen flüchtiger organischer Verbindungen oder ihres grenzüberschreitenden Flusses (mit Anhängen) |  | 1997-09-29 | 1997-09-29 ([AS 2005 1681](https://fedlex.data.admin.ch/eli/oc/2005/272)) |
