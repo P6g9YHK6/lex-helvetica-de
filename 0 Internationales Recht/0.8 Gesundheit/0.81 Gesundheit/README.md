@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.810](0.810%20Medizin%20und%20Menschenw%C3%BCrde/) | Medizin und Menschenwürde | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.810%20Medizin%20und%20Menschenw%C3%BCrde/0.810.1%20Verfassung%20der%20Weltgesundheitsorganisation%20%281946%29.md">0.810.1</a> Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946</details> |
+| [0.810](0.810%20Medizin%20und%20Menschenw%C3%BCrde/) | Medizin und Menschenwürde | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.810%20Medizin%20und%20Menschenw%C3%BCrde/0.810.1%20Verfassung%20der%20Weltgesundheitsorganisation%20%281946%29.md">0.810.1</a> Verfassung der Weltgesundheitsorganisation vom 22. Juli 1946<br>📄 <a href="0.810%20Medizin%20und%20Menschenw%C3%BCrde/0.810.11%20Protokoll%20%C3%BCber%20das%20Internationale%20Sanit%C3%A4tsamt%20%281946%29.md">0.810.11</a> Protokoll vom 22. Juli 1946 über das Internationale Sanitätsamt</details> |
 | [0.811](0.811%20Medizinalpersonen/) | Medizinalpersonen | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.811%20Medizinalpersonen/0.811.1%20%C3%84rzte%2C%20Zahn%C3%A4rzte%2C%20Apotheker%2C%20Tier%C3%A4rzte/">0.811.1</a> Ärzte, Zahnärzte, Apotheker, Tierärzte (6)</details> |
 | [0.812](0.812%20Therapeutische%20Substanzen/) | Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.812%20Therapeutische%20Substanzen/0.812.1%20Therapeutische%20Substanzen/">0.812.1</a> Therapeutische Substanzen (17)<br>📂 <a href="0.812%20Therapeutische%20Substanzen/0.812.2%20Pharmacopoea/">0.812.2</a> Pharmacopoea (2)<br>📂 <a href="0.812%20Therapeutische%20Substanzen/0.812.3%20Medizinisches%20und%20Laboratoriumsmaterial/">0.812.3</a> Medizinisches und Laboratoriumsmaterial (2)</details> |
 | [0.814](0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>45 Erlasse, Inhalt anzeigen</summary>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.0%20Im%20Allgemeinen/">0.814.0</a> Im Allgemeinen (14)<br>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.2%20Gew%C3%A4sserschutz/">0.814.2</a> Gewässerschutz (20)<br>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.3%20Lufthygiene/">0.814.3</a> Lufthygiene (9)<br>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.5%20Strahlenschutz/">0.814.5</a> Strahlenschutz (1)<br>📂 <a href="0.814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/0.814.8%20Chemikalien/">0.814.8</a> Chemikalien (1)</details> |
