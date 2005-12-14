@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.812.101](0.812.101%20%C3%9Cbereinkommen%20zur%20gegenseitigen%20Anerkennung%20von%20Inspektionen%20betreffend%20die%20Herstellung%E2%80%A6%20%281970%29.md) | Übereinkommen vom 8. Oktober 1970 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte |  | 1973-02-28 | 2005-12-15 ([AS 1973 754](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
 | [0.812.101.945.4](0.812.101.945.4%20Abkommen%20mit%20Italien%20%C3%BCber%20den%20Heilmittelhandel%20%281936%29.md) | Abkommen vom 20. Juni 1936 zwischen der Schweiz und Italien über den Heilmittelhandel |  | 1939-05-01 | 1939-05-01 ([AS 55 528](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20Notenaustausch%20mit%20Liechtenstein%20betreffend%20die%20Geltung%20der%20schweizerischen%E2%80%A6%20%282001%29.md) | Notenaustausch vom 11. Dezember 2001 zwischen der Schweiz und Liechtenstein betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein |  | 2002-01-01 | 2005-06-01 ([AS 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
 | [0.812.101.951.41](0.812.101.951.41%20Erg%C3%A4nzungsvereinbarung%20zum%20Notenaustausch%20betreffend%20die%20Geltung%20der%20schweizerischen%E2%80%A6%20%282005%29.md) | Ergänzungsvereinbarung vom 22. April 2005 zum Notenaustausch betreffend die Geltung der schweizerischen Heilmittelgesetzgebung in Liechtenstein vom 11. Dezember 2001 über die Zulassung von Arzneimitteln mit neuen Wirkstoffen |  | 2005-06-01 | 2005-06-01 ([AS 2005 2237](https://fedlex.data.admin.ch/eli/oc/2005/375)) |
