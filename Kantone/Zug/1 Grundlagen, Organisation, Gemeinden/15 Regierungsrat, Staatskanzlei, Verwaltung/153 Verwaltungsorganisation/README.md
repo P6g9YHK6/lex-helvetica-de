@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,5 @@
 | [153.761](153.761%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt |  | 2003-07-28 | 2003-07-28 |
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2001-04-30 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2003-11-20 |
+| [153.764](153.764%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich Berufsausübungsbewilligungen für Stellvertretungen und Assistenzen bei Medizinalpersonen und Personen anderer Gesundheitsberufe an das Medizinalamt bzw. das Amt für Verbraucherschutz |  | 2005-12-16 | 2005-12-16 |
 | [153.77](153.77%20Verf%C3%BCgung%20%C3%BCber%20die%20Regelung%20der%20Zeichnungsberechtigung%20in%20der%20Finanzdirektion%20sowie%20die%20Delegation%20v%E2%80%A6.md) | Verfügung über die Regelung der Zeichnungsberechtigung in der Finanzdirektion sowie die Delegation v on Kompetenzen der Finanzdirektion an ihre Amtsleiter |  | 2000-04-01 | 2000-04-01 |
