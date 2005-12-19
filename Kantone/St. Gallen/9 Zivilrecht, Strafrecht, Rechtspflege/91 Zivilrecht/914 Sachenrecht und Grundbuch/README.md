@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [914.1](914.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland.md) | Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2003-07-01 | 2003-07-01 |
+| [914.11](914.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland |  | 2005-12-20 | 2005-12-20 |
 | [914.12](914.12%20Verordnung%20%C3%BCber%20die%20EDV-Grundbuchf%C3%BChrung.md) | Verordnung über die EDV-Grundbuchführung |  | 1998-11-17 | 1998-11-17 |
 | [914.31](914.31%20Grundbuchbereinigungsverordnung%20%28GBBV%29.md) | Grundbuchbereinigungsverordnung | GBBV | 1978-11-01 | 1978-11-01 |
 | [914.311](914.311%20Regierungsratsbeschluss%20%C3%BCber%20Massnahmen%20zur%20Beschleunigung%20der%20Einf%C3%BChrung%20des%20eidgen%C3%B6ssischen%E2%80%A6.md) | Regierungsratsbeschluss über Massnahmen zur Beschleunigung der Einführung des eidgenössischen Grundbuches |  | 1978-11-01 | 1978-11-01 |
