@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 148](https://img.shields.io/badge/Erlasse-148-A3261F)
+![Erlasse: 149](https://img.shields.io/badge/Erlasse-149-A3261F)
 
 ## Erlasse
 
@@ -72,6 +72,7 @@
 | [0.748.127.194.58](0.748.127.194.58%20Abkommen%20mit%20der%20Regierung%20von%20Jamaika%20%C3%BCber%20den%20regelm%C3%A4ssigen%20Luftverkehr%20%281974%29.md) | Abkommen vom 7. November 1974 zwischen der Schweizerischen Eidgenossenschaft und der Regierung von Jamaika über den regelmässigen Luftverkehr |  | 1976-05-03 | 1976-05-03 ([AS 1976 1466](https://fedlex.data.admin.ch/eli/oc/1976/1466_1466_1466)) |
 | [0.748.127.194.67](0.748.127.194.67%20Abkommen%20mit%20der%20Regierung%20des%20Haschemitischen%20K%C3%B6nigreiches%20Jordanien%20%C3%BCber%20den%20Luftlinienverkehr%20%282003%29.md) | Abkommen vom 28. April 2003 zwischen dem Schweizerischen Bundesrat und der Regierung des Haschemitischen Königreiches Jordanien über den Luftlinienverkehr (mit Anhang) |  | 2005-09-18 | 2005-09-18 ([AS 2006 1169](https://fedlex.data.admin.ch/eli/oc/2006/212)) |
 | [0.748.127.194.70](0.748.127.194.70%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Kasachstan%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 5. August 1993 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kasachstan über den Luftlinienverkehr (mit Anhang) |  | 1997-08-12 | 1997-08-12 ([AS 2001 1584](https://fedlex.data.admin.ch/eli/oc/2001/234)) |
+| [0.748.127.194.72](0.748.127.194.72%20Abkommen%20%C3%BCber%20den%20Luftlinienverkehr%20mit%20der%20Regierung%20der%20Republik%20Kenia%20%282004%29.md) | Abkommen vom 3. Dezember 2004 über den Luftlinienverkehr zwischen dem schweizerischen Bundesrat und der Regierung der Republik Kenia (mit Anhang) |  | 2005-12-23 | 2005-12-23 ([AS 2006 497](https://fedlex.data.admin.ch/eli/oc/2006/73)) |
 | [0.748.127.194.81](0.748.127.194.81%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Laos%20%C3%BCber%20den%20Luftlinienverkehr%20%281999%29.md) | Abkommen vom 15. Dezember 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Volksrepublik Laos über den Luftlinienverkehr (mit Anhang) |  | 2004-12-27 | 2004-12-27 ([AS 2005 357](https://fedlex.data.admin.ch/eli/oc/2005/47)) |
 | [0.748.127.194.87](0.748.127.194.87%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20den%20Luftlinienverkehr%20%281993%29.md) | Abkommen vom 21. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über den Luftlinienverkehr (mit Anhang) |  | 1997-04-16 | 1997-04-16 ([AS 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.89](0.748.127.194.89%20Abkommen%20%C3%BCber%20den%20Luftverkehr%20mit%20der%20Regierung%20der%20Republik%20Libanon%20%282003%29.md) | Abkommen vom 10. Juni 2003 über den Luftverkehr zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Libanon (mit Anhängen) |  | 2004-12-22 | 2004-12-22 ([AS 2005 1649](https://fedlex.data.admin.ch/eli/oc/2005/265)) |
