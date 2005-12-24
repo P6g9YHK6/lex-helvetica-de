@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 49](https://img.shields.io/badge/Erlasse-49-A3261F)
+![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
 
 ## Erlasse
 
@@ -55,5 +55,6 @@
 | [731.150.169](731.150.169%20Bebauungsplan%20169%20-%20Basel%20St.%20Jakobs-Turm%20und%20Stadion-Garage-Birsstrasse-St.%E2%80%A6%20%28BP%20169%29.md) | Bebauungsplan 169: Basel St. Jakobs-Turm und Stadion-Garage / Birsstrasse / St. Jakobs-Strasse / Stadion | BP 169 | 2005-01-23 | 2005-01-23 |
 | [731.150.170](731.150.170%20Bebauungsplan%20170%20-%20Basel%20Areal%20S.%20Karger%20AG-Allschwilerstrasse-Friedrichstrasse%20%28BP%20170%29.md) | Bebauungsplan 170: Basel Areal S. Karger AG / Allschwilerstrasse / Friedrichstrasse | BP 170 | 2005-03-06 | 2005-03-06 |
 | [731.150.171](731.150.171%20Bebauungsplan%20171%20-%20Basel%20Liegenschaft%20Picassoplatz%208-Ecke%20Dufourstrasse-Brunng%C3%A4sslein%20%28BP%20171%29.md) | Bebauungsplan 171: Basel Liegenschaft Picassoplatz 8 / Ecke Dufourstrasse / Brunngässlein | BP 171 | 2005-04-14 | 2005-04-14 |
+| [731.150.174](731.150.174%20Bebauungsplan%20174%20-%20Basel%20Flughafenstrasse-Neudorfstrasse-Im%E2%80%A6%20%28Areal%20Flughafenstrasse%2C%20BP%20174%29.md) | Bebauungsplan 174: Basel Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal Flughafenstrasse) | BP 174 | 2005-12-25 | 2005-12-25 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
