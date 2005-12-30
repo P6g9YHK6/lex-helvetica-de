@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [500.800](500.800%20Gesetz%20%C3%BCber%20die%20Suchthilfe%20im%20Kanton%20Graub%C3%BCnden%20%28Suchthilfegesetz%29.md) | Gesetz über die Suchthilfe im Kanton Graubünden | Suchthilfegesetz | 2003-11-15 | 2003-11-15 |
 | [500.810](500.810%20Ausf%C3%BChrungsbestimmungen%20zum%20Suchthilfegesetz.md) | Ausführungsbestimmungen zum Suchthilfegesetz |  | 1997-07-01 | 1997-07-01 |
 | [500.900](500.900%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Kantonalen%20Psychiatrischen%20Dienste%E2%80%A6%20%28Psychiatrie-Organisationsgesetz%29.md) | Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden | Psychiatrie-Organisationsgesetz | 2002-01-01 | 2002-01-01 |
+| [500.920](500.920%20Verordnung%20zum%20Psychiatrie-Organisationsgesetz%20%28VzPDGRG%29.md) | Verordnung zum Psychiatrie-Organisationsgesetz | VzPDGRG | 2005-12-31 | 2005-12-31 |
