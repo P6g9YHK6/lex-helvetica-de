@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [832.311.12](832.311.12%20Verordnung%20%C3%BCber%20die%20technischen%20Massnahmen%20zur%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%20und%20Berufskrankheiten%20bei%E2%80%A6.md) | Verordnung vom 20. Januar 1961 über die technischen Massnahmen zur Verhütung von Unfällen und Berufskrankheiten bei Arbeiten unter Druckluft |  | 1961-02-01 | 2003-01-01 ([AS 2002 3925](https://fedlex.data.admin.ch/eli/oc/2002/611)) |
+| [832.311.141](832.311.141%20Verordnung%20%C3%BCber%20die%20Sicherheit%20und%20den%20Gesundheitsschutz%E2%80%A6%20%28Bauarbeitenverordnung%2C%20BauAV%29.md) | Verordnung vom 29. Juni 2005 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten (Bauarbeitenverordnung, BauAV) | BauAV | 2006-01-01 | 2006-01-01 ([AS 2005 4289](https://fedlex.data.admin.ch/eli/oc/2005/560)) |
 | [832.311.18](832.311.18%20Bundesgesetz%20%C3%BCber%20die%20Gewichtsbezeichnung%20an%20schweren%2C%20zur%20Verschiffung%20bestimmten%20Frachtst%C3%BCcken.md) | Bundesgesetz vom 28. März 1934 über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken |  | 1934-10-01 | 1934-10-01 ([AS 50 633](https://fedlex.data.admin.ch/eli/oc/50/633_653_713)) |
 | [832.312.15](832.312.15%20Verordnung%20%C3%BCber%20die%20sichere%20Verwendung%20von%20Kranen%20%28Kranverordnung%29.md) | Verordnung vom 27. September 1999 über die sichere Verwendung von Kranen (Kranverordnung) |  | 2000-01-01 | 2001-01-01 ([AS 2000 166](https://fedlex.data.admin.ch/eli/oc/2000/27)) |
 | [832.312.16](832.312.16%20Verordnung%20%C3%BCber%20die%20Unfallverh%C3%BCtung%20beim%20Erstellen%20und%20Betrieb%20von%20Luft-%20und%20Standseilbahnen%E2%80%A6.md) | Verordnung vom 15. Februar 1957 über die Unfallverhütung beim Erstellen und Betrieb von Luft- und Standseilbahnen mit Personenbeförderung auf Baustellen und in gewerblichen sowie industriellen Betrieben |  | 1957-03-01 | 2003-01-01 ([AS 2002 3933](https://fedlex.data.admin.ch/eli/oc/2002/615)) |
