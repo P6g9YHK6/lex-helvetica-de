@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [428.5](428.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Theater%20der%20Westschweiz%20%28HETSR%29.md) | Interkantonale Vereinbarung über die Hochschule für Theater der Westschweiz | HETSR | 2003-06-26 | 2003-06-26 |
 | [428.8](428.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20der%20Fachhochschule%20Westschweiz%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FH-GS%29.md) | Interkantonale Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS) |  | 2002-11-29 | 2002-11-29 |
 | [428.82](428.82%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20f%C3%BCr%20die%20Grundausbildung%20an%20der%20Hochschule%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren für die Grundausbildung an der Hochschule für Gesundheit Freiburg |  | 2005-10-01 | 2005-10-01 |
+| [428.9](428.9%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Soziale%20Arbeit.md) | Gesetz über die Fachhochschule Freiburg für Soziale Arbeit |  | 2006-01-01 | 2006-01-01 |
