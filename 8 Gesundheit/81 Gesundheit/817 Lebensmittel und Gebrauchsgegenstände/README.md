@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -30,6 +30,7 @@
 | [817.023.41](817.023.41%20Verordnung%20des%20EDI%20%C3%BCber%20Gegenst%C3%A4nde%20f%C3%BCr%20den%20Schleimhaut-%2C%20Haut-%20und%20Haarkontakt%20sowie%20%C3%BCber%20Kerzen%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV) |  | 2006-01-01 | 2006-01-01 ([AS 2005 6487](https://fedlex.data.admin.ch/eli/oc/2005/811)) |
 | [817.023.61](817.023.61%20Verordnung%20des%20EDI%20%C3%BCber%20Druckgaspackungen.md) | Verordnung des EDI über Druckgaspackungen |  | 2006-01-01 | 2006-01-01 ([AS 2005 6507](https://fedlex.data.admin.ch/eli/oc/2005/812)) |
 | [817.024.1](817.024.1%20Hygieneverordnung%20des%20EDI%20%28HyV%29.md) | Hygieneverordnung des EDI vom 23. November 2005 (HyV) | HyV | 2006-01-01 | 2006-01-01 ([AS 2005 6521](https://fedlex.data.admin.ch/eli/oc/2005/813)) |
+| [817.025.21](817.025.21%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Vollzug%20der%20Lebensmittelgesetzgebung.md) | Verordnung des EDI vom 23. November 2005 über den Vollzug der Lebensmittelgesetzgebung |  | 2006-01-01 | 2006-01-01 ([AS 2005 6555](https://fedlex.data.admin.ch/eli/oc/2005/814)) |
 | [817.044.1](817.044.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Sicherheit%20von%20Spielzeug%20%28Spielzeugverordnung%2C%20VSS%29.md) | Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) | VSS | 2002-05-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2006-01-01 ([AS 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
