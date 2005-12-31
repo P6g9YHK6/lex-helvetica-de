@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [720.000](720.000%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Steuergesetz für den Kanton Graubünden |  | 2006-01-01 | 2006-01-01 |
 | [720.010](720.010%20Vollziehungsverordnung%20zum%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden.md) | Vollziehungsverordnung zum Steuergesetz für den Kanton Graubünden |  | 2001-01-01 | 2001-01-01 |
+| [720.015](720.015%20Ausf%C3%BChrungsbestimmungen%20zum%20Steuergesetz%20f%C3%BCr%20den%20Kanton%20Graub%C3%BCnden%20%28ABzStG%29.md) | Ausführungsbestimmungen zum Steuergesetz für den Kanton Graubünden | ABzStG | 2006-01-01 | 2006-01-01 |
 | [720.100](720.100%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20den%20Ausschluss%20von%20Steuerabkommen.md) | Beitritt des Kantons Graubünden zum Konkordat über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
 | [720.110](720.110%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md) | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen |  | 1963-05-28 | 1963-05-28 |
 | [720.250](720.250%20Gegenrechtsvereinbarungen%20mit%20den%20Kantonen%20Z%C3%BCrich%2C%20St.%20Gallen%2C%20Appenzell%20A.-Rh.%2C%20Freiburg%E2%80%A6.md) | Gegenrechtsvereinbarungen mit den Kantonen Zürich, St. Gallen, Appenzell A.-Rh., Freiburg, Basel-Stadt, Zug, Waadt und Bern über die Befreiung von Zuwendungen zu öffentlichen, gemeinnützigen und wohltätigen Zwecken von der Erbschafts- und Schenkungssteuer |  | 1955-10-13 | 1955-10-13 |

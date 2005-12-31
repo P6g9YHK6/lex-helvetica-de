@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [870.100](870.100%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr%20%28GAV%20zum%20SVG%29.md) | Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr | GAV zum SVG | 1996-01-01 | 1996-01-01 |
 | [870.110](870.110%20Vollziehungsverordnung%20zur%20grossr%C3%A4tlichen%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%E2%80%A6%20%28RVV%20zum%20SVG%29.md) | Vollziehungsverordnung zur grossrätlichen Ausführungsverordnung zum Bundesgesetz über den Strassenverkehr | RVV zum SVG | 2002-04-30 | 2002-04-30 |
 | [870.120](870.120%20Verordnung%20%C3%BCber%20die%20Verkehrssteuern%20f%C3%BCr%20Motorfahrzeuge%20und%20Anh%C3%A4nger.md) | Verordnung über die Verkehrssteuern für Motorfahrzeuge und Anhänger |  | 2001-10-09 | 2001-10-09 |
+| [870.130](870.130%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Geb%C3%BChren%20und%20Kosten%20von%20den%20Motorfahrzeug-%20und%20Fahrradhaltern%E2%80%A6.md) | Verordnung über die Erhebung von Gebühren und Kosten von den Motorfahrzeug- und Fahrradhaltern im Kanton Graubünden | Strassenverkehrsgebührenverordnung, StrGebV | 2006-01-01 | 2006-01-01 |
 | [870.300](870.300%20Regelung%20der%20Ben%C3%BCtzung%20von%20Motorschlitten.md) | Regelung der Benützung von Motorschlitten |  | 1971-04-26 | 1971-04-26 |

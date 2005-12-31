@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [425.000](425.000%20Gesetz%20%C3%BCber%20die%20Mittelschulen%20im%20Kanton%20Graub%C3%BCnden%20%28Mittelschulgesetz%29.md) | Gesetz über die Mittelschulen im Kanton Graubünden | Mittelschulgesetz | 2006-01-01 | 2006-01-01 |
 | [425.040](425.040%20Verordnung%20%C3%BCber%20die%20Aufsichtskommission%20im%20Mittelschulwesen.md) | Verordnung über die Aufsichtskommission im Mittelschulwesen |  | 2005-03-01 | 2005-03-01 ([GR 2005-014](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1024/pdf_file)) |
 | [425.050](425.050%20Verordnung%20%C3%BCber%20das%20Gymnasium%20im%20Kanton%20Graub%C3%BCnden%20%28GymVO%29.md) | Verordnung über das Gymnasium im Kanton Graubünden | GymVO | 2005-03-01 | 2005-03-01 |
 | [425.100](425.100%20Verordnung%20%C3%BCber%20die%20Organisation%20der%20B%C3%BCndner%20Kantonsschule%20%28Mittelschulorganisationsverordnung%2C%20MSOV%29.md) | Verordnung über die Organisation der Bündner Kantonsschule | Mittelschulorganisationsverordnung, MSOV | 2005-09-01 | 2005-09-01 |
