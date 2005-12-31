@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [752.32](752.32%20Wasserversorgungsgesetz%20%28WVG%29.md) | Wasserversorgungsgesetz | WVG | 2003-01-01 | 2003-01-01 |
+| [752.321.1](752.321.1%20Wasserversorgungsverordnung%20%28WVV%29.md) | Wasserversorgungsverordnung | WVV | 2006-01-01 | 2006-01-01 |
