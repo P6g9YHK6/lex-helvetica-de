@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.10](641.10%20Bundesgesetz%20%C3%BCber%20die%20Stempelabgaben%20%28StG%29.md) | Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) | StG | 1974-07-01 | 2004-07-01 ([AS 2004 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)) |
+| [641.10](641.10%20Bundesgesetz%20%C3%BCber%20die%20Stempelabgaben%20%28StG%29.md) | Bundesgesetz vom 27. Juni 1973 über die Stempelabgaben (StG) | StG | 1974-07-01 | 2006-01-01 ([AS 2005 3577](https://fedlex.data.admin.ch/eli/oc/2005/520)) |
 | [641.131](641.131%20Verordnung%20%C3%BCber%20die%20Aufhebung%20der%20Umsatzabgabe%20auf%20der%20Emission%20von%20Schweizerfranken-Anleihen%E2%80%A6.md) | Verordnung vom 15. März 1993 über die Aufhebung der Umsatzabgabe auf der Emission von Schweizerfranken-Anleihen ausländischer Schuldner |  | 1993-04-01 | 1993-04-01 ([AS 1993 1493](https://fedlex.data.admin.ch/eli/oc/1993/1493_1493_1493)) |
 | [641.153](641.153%20Verordnung%20%C3%BCber%20die%20Verzinsung%20ausstehender%20Stempelabgaben.md) | Verordnung vom 29. November 1996 über die Verzinsung ausstehender Stempelabgaben |  | 1997-01-01 | 1997-01-01 ([AS 1996 3370](https://fedlex.data.admin.ch/eli/oc/1996/3370_3370_3370)) |
