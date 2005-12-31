@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Bereiche
 
@@ -15,3 +15,4 @@
 | [714](714%20Schifffahrt/) | Schifffahrt | <details><summary>7 Erlasse, Inhalt anzeigen</summary>📄 <a href="714%20Schifffahrt/714.1%20Gesetz%20%C3%BCber%20die%20Schiffahrt%20auf%20den%20%C3%B6ffentlichen%20Gew%C3%A4ssern.md">714.1</a> Gesetz über die Schiffahrt auf den öffentlichen Gewässern<br>📄 <a href="714%20Schifffahrt/714.11%20Schiffahrtsverordnung.md">714.11</a> Schiffahrtsverordnung<br>📄 <a href="714%20Schifffahrt/714.16%20Hafenordnung%20f%C3%BCr%20den%20kantonalen%20Bodenseehafen%20in%20Rorschach.md">714.16</a> Hafenordnung für den kantonalen Bodenseehafen in Rorschach<br>📄 <a href="714%20Schifffahrt/714.2%20Gesetz%20%C3%BCber%20die%20Wasserfahrzeugsteuer.md">714.2</a> Gesetz über die Wasserfahrzeugsteuer<br>📄 <a href="714%20Schifffahrt/714.21%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Wasserfahrzeugsteuer.md">714.21</a> Vollzugsverordnung zum Gesetz über die Wasserfahrzeugsteuer<br>📄 <a href="714%20Schifffahrt/714.5%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Schiffahrt%20auf%E2%80%A6.md">714.5</a> Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee<br>📄 <a href="714%20Schifffahrt/714.51%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Z%C3%BCrichsee%20und%20dem%20Walensee.md">714.51</a> Interkantonale Vereinbarung über die Schiffahrt auf dem Zürichsee und dem Walensee</details> |
 | [715](715%20Luftverkehr/) | Luftverkehr | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="715%20Luftverkehr/715.1%20Vollzugsverordnung%20zu%20den%20eidgen%C3%B6ssischen%20Vorschriften%20%C3%BCber%20die%20Luftfahrt.md">715.1</a> Vollzugsverordnung zu den eidgenössischen Vorschriften über die Luftfahrt</details> |
 | [716](716%20Rohrleitungen/) | Rohrleitungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="716%20Rohrleitungen/716.1%20Verordnung%20zum%20eidgen%C3%B6ssischen%20Rohrleitungsgesetz.md">716.1</a> Verordnung zum eidgenössischen Rohrleitungsgesetz</details> |
+| [718](718%20Geb%C3%BChren/) | Gebühren | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="718%20Geb%C3%BChren/718.1%20Verkehrsgeb%C3%BChrentarif%20%28VGT%29.md">718.1</a> Verkehrsgebührentarif</details> |

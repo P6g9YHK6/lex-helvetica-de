@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [143.20](143.20%20Verordnung%20%C3%BCber%20den%20Staatsdienst.md) | Verordnung über den Staatsdienst |  | 2005-07-01 | 2005-07-01 |
 | [143.21](143.21%20Grossratsbeschluss%20%C3%BCber%20die%20Besoldung%20der%20Magistratspersonen.md) | Grossratsbeschluss über die Besoldung der Magistratspersonen |  | 1989-01-01 | 1989-01-01 |
 | [143.22](143.22%20Arbeitszeitverordnung.md) | Arbeitszeitverordnung |  | 1997-07-01 | 1997-07-01 |
+| [143.23](143.23%20Regierungsbeschluss%20%C3%BCber%20die%20Besoldungsans%C3%A4tze%20f%C3%BCr%20das%20Staatspersonal%20im%20Jahr%202006.md) | Regierungsbeschluss über die Besoldungsansätze für das Staatspersonal im Jahr 2006 |  | 2006-01-01 | 2006-01-01 |
 | [143.4](143.4%20Erg%C3%A4nzende%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Mittelschul-Lehrkr%C3%A4fte%20%28EVA-MS%29.md) | Ergänzende Verordnung über das Dienstverhältnis der Mittelschul-Lehrkräfte | EVA-MS | 2005-08-01 | 2005-08-01 |
 | [143.41](143.41%20Regierungsbeschluss%20%C3%BCber%20die%20Anpassung%20der%20Besoldung%20der%20Mittelschul-Lehrkr%C3%A4fte%20und%20der%20Dozierenden%E2%80%A6.md) | Regierungsbeschluss über die Anpassung der Besoldung der Mittelschul-Lehrkräfte und der Dozierenden der Pädagogischen Hochschule auf das Jahr 2004 |  | 2004-01-01 | 2004-01-01 |
 | [143.5](143.5%20Erg%C3%A4nzende%20Dienst-%20und%20Besoldungsordnung%20f%C3%BCr%20die%20Inhaber%20von%20Schul%C3%A4mtern%20und%20die%20Dozenten%E2%80%A6.md) | Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Dozenten der Pädagogischen Hochschule |  | 2004-10-01 | 2004-10-01 |
