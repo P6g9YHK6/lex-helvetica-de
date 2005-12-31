@@ -3,22 +3,20 @@ canton: "BL"
 nr: "341"
 title: "Gesetz über die Verkehrsabgaben"
 link: "https://bl.clex.ch/app/de/texts_of_law/341"
-version_date: "1992-09-28"
+version_date: "2006-01-01"
 type: "Gesetz"
 adopted: "2013-10-17"
 in_force_since: "1992-09-28"
 source_format: "pdf"
 ---
 
-1 2
+2
 
 # Gesetz Der Gesamtertrag der Gebühren darf den Aufwand nicht übersteigen. über die Verkehrsabgaben<sup>1</sup>
 
 ## § 5 Fälligkeit und Steuerperiode <a id="art-5"></a>
 
-<sup>1</sup> Die Steuerpflicht beginnt mit dem Ausgabetag und endet mit dem Rückgabetag
-
-Vom 25. Juni 1981<sup>2</sup> der Kontrollschilder.
+<sup>1</sup> Die Steuerpflicht beginnt mit dem Ausgabetag und endet mit dem Rückgabetag der Kontrollschilder. Vom 25. Juni 1981<sup>2</sup>
 
 <sup>2</sup> Die Verkehrssteuer wird mit der Ausgabe der Kontrollschilder fällig.
 
@@ -98,7 +96,7 @@ Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. <sup>S
 
 In der Volksabstimmung vom 27. September 1981 angenommen. <sup>Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.</sup>
 
-49 - 1.1.1993 4
+78 - 1.1.2007 4
 
 | Arbeitskarren bis 3,5 t Gesamtgewicht | 114 Fr. | § 11 | Verjährung |
 |---|---|---|---|
@@ -142,9 +140,12 @@ stens das Doppelte der Steuer, mindestens aber ein Steuerbetreffnis für 60 Tage
 | o. | Motorkarren über 3,5 t Gesamtgewicht | 384 Fr. |
 |---|---|---|
 
-<sup>4</sup> Vorbehalten bleibt Artikel 99 Absatz 2 des Bundesgesetzes vom 19. Dezember 24 Fr.<sup>2</sup> p. Motorrad- und Einachsanhänger 1958 über den Strassenverkehr.
+<sup>4</sup> Vorbehalten bleibt Artikel 99 Absatz 2 des Bundesgesetzes vom 19. Dezember 24 Fr.<sup>2</sup>
 
-<sup>1</sup>
+| p. | Motorrad- und Einachsanhänger | 1 |
+|---|---|---|
+
+1958 über den Strassenverkehr.
 
 | q. | Sattelschlepper (ab 2. Immatrikulation) | 120 Fr. |
 |---|---|---|
@@ -201,9 +202,9 @@ Der Landrat kann:
 | Ergänzung vom 27. September 1992 (GS 31.131), in Kraft seit 28. September 1992. | Fassung vom 13. Juni 1988 (GS 29.700), in Kraft seit 1. Januar 1989. |
 | Die Volksabstimmung fand am 27. September 1992 statt. | Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986. |
 
-49 - 1.1.1993 5
+78 - 1.1.2007 5 6
 
-bei Schaffung neuer oder bei Untergliederung bestehender Fahrzeugkategorien durch den Bund die Verkehrssteuern in Anlehnung an vergleichbare Fahrzeugkategorien festlegen;
+bei Schaffung neuer oder bei Untergliederung bestehender Fahrzeugkatego- Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes. rien durch den Bund die Verkehrssteuern in Anlehnung an vergleichbare Fahrzeugkategorien festlegen;
 
 d. Zuschläge zur Verkehrssteuer für Fahrzeuge erheben, welche die Anforderungen der eidgenössischen Abgasverordnung 1986 nicht erfüllen; diese Zuschläge dürfen auf höchstens 50% der Verkehrssteuer ansteigen und nicht vor 1991 erhoben werden.
 
@@ -215,26 +216,34 @@ b. die Festsetzung der Gebühren für Fahrräder, Motorfahrräder und Motorhandw
 
 c. den Erlass von Ausführungsbestimmungen.
 
-## 2
+<sup>1</sup>
 
-### § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
+## § 15a Zeitlich befristete Aufhebung des Verkehrssteuer Rabattes <a id="art-15a"></a>
+
+<sup>1</sup> § 10a wird per 1. Januar 2007 für die Dauer von 5 Jahren ausser Kraft gesetzt.
+
+<sup>2</sup> Von der Ausser-Kraft-Setzung des Verkehrssteuer Rabattes gemäss Absatz 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+
+<sup>3</sup> Reichen nach Ablauf der Frist gemäss Absatz 1 die Fondsmittel für die Fertigstellung der H2 Pratteln-Liestal gemäss § 1 des Gesetzes über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal nicht aus und kann zu diesem Zeitpunkt der Fehlbetrag nicht durch rechtskräftig zugesicherte Beiträge des Bundes gedeckt werden, so verlängert sich die befristete Ausser-Kraft-Setzung des Verkehrssteuer-Rabattes so lange, bis die Finanzierung gemäss § 2 dieses Gesetzes (Fonds zum Bau der H2 Pratteln-Liestal) gesichert ist, im Maximum jedoch um weitere 5 Jahre.
+
+## § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
 
 Es werden aufgehoben:
 
-<sup>1</sup> a. das Gesetz vom 19. Mai 1910 betreffend den Motorwagen- und Fahrradverkehr,
+<sup>2</sup> a. das Gesetz vom 19. Mai 1910 betreffend den Motorwagen- und Fahrradverkehr,
 
-b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968 zum Bundesgesetz über den Strassenverkehr.
-
-### § 17 Inkrafttreten <a id="art-17"></a>
-
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.
+b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968 zum Bundes-
 
 <sup>3</sup>
 
-<sup>1</sup> <sup>GS 16.71</sup>
+gesetz über den Strassenverkehr.
 
-SGS 481.1, GS 23.665 und 688, GS 26.60 und 586, GS 27.495
+## § 17 Inkrafttreten <a id="art-17"></a>
 
-Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+<sup>1</sup> <sup>Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2006.</sup>
 
-49 - 1.1.1993
+GS 16.71
+
+SGS 481.1, GS 23.665 und 688, GS 26.60 und 586, GS 27.495 <sup>Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.</sup>
+
+78 - 1.1.2007
