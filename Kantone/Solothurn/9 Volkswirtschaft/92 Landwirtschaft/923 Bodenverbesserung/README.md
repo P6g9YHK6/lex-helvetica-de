@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Bodenverbesserungen%20in%20der%20Landwirtschaft%20%28Bodenverbesserungsverordnung%2C%20BoVO%29.md) | Verordnung über die Bodenverbesserungen in der Landwirtschaft | Bodenverbesserungsverordnung, BoVO | 1981-12-04 | 2005-01-01 ([SO GS 99, 230](https://bgs.so.ch/api/de/change_documents/file_dictionaries/269/pdf_file)) |
+| [923.12](923.12%20Verordnung%20%C3%BCber%20die%20Bodenverbesserungen%20in%20der%20Landwirtschaft%20%28Bodenverbesserungsverordnung%20BoVO%29.md) | Verordnung über die Bodenverbesserungen in der Landwirtschaft | Bodenverbesserungsverordnung BoVO | 1981-12-04 | 2006-01-01 |
