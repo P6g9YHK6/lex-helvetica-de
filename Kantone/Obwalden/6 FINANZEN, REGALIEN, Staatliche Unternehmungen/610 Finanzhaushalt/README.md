@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [610.11](610.11%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20%28Finanzhaushaltsverordnung%29.md) | Verordnung über den Finanzhaushalt des Kantons | Finanzhaushaltsverordnung | 2006-01-01 | 2006-01-01 |
 | [610.111](610.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Zahlungsanweisungs-%20und%20Bestellverfahren%20%28AB%20FHG%29.md) | Ausführungsbestimmungen über das Zahlungsanweisungs- und Bestellverfahren | AB FHG | 2000-05-01 | 2000-05-01 |
 | [610.21](610.21%20Verordnung%20%C3%BCber%20die%20Verwendung%20des%20Alkoholzehntels.md) | Verordnung über die Verwendung des Alkoholzehntels |  | 1895-03-23 | 1895-03-23 |
 | [610.311](610.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Eid%20des%20Kantonsbuchhalters.md) | Ausführungsbestimmungen über den Eid des Kantonsbuchhalters |  | 1987-07-01 | 1987-07-01 |
