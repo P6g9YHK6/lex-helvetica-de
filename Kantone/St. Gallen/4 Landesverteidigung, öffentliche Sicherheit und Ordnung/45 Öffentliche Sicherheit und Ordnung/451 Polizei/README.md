@@ -2,17 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [451.1](451.1%20Polizeigesetz%20%28PG%29.md) | Polizeigesetz | PG | 2006-01-01 | 2006-01-01 |
 | [451.11](451.11%20Polizeiverordnung%20%28PV%29.md) | Polizeiverordnung | PV | 2005-05-01 | 2005-05-01 |
 | [451.12](451.12%20Verordnung%20%C3%BCber%20die%20elektronische%20Datenverarbeitung%20f%C3%BCr%20kriminalpolizeiliche%20Register.md) | Verordnung über die elektronische Datenverarbeitung für kriminalpolizeiliche Register |  | 1996-03-01 | 1996-03-01 |
 | [451.13](451.13%20Privatdetektivverordnung.md) | Privatdetektivverordnung |  | 1981-01-01 | 1981-01-01 |
 | [451.14](451.14%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Bewachungs-%2C%20Ordnungs-%20und%20Sicherheitsaufgaben.md) | Verordnung über die Ausübung von Bewachungs-, Ordnungs- und Sicherheitsaufgaben |  | 2005-01-01 | 2005-01-01 |
-| [451.17](451.17%20Vereinbarung%20%C3%BCber%20die%20Erf%C3%BCllung%20polizeilicher%20Aufgaben%20auf%20dem%20Gebiet%20der%20Stadt%20St.Gallen.md) | Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen |  | 2001-01-01 | 2001-01-01 |
+| [451.17](451.17%20Vereinbarung%20%C3%BCber%20die%20Erf%C3%BCllung%20polizeilicher%20Aufgaben%20auf%20dem%20Gebiet%20der%20Stadt%20St.Gallen.md) | Vereinbarung über die Erfüllung polizeilicher Aufgaben auf dem Gebiet der Stadt St.Gallen |  | 2001-01-01 | 2006-01-01 |
 | [451.2](451.2%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1976-10-20 | 1976-10-20 |
 | [451.21](451.21%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | 1977-06-01 |
 | [451.22](451.22%20Vollzugsverordnung%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md) | Vollzugsverordnung zur interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit |  | 1996-03-01 | 1996-03-01 |
