@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 108](https://img.shields.io/badge/Erlasse-108-A3261F)
+![Erlasse: 109](https://img.shields.io/badge/Erlasse-109-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.946.291.721](0.946.291.721%20Handelsvertrag%20mit%20der%20Belgisch-Luxemburgischen%20Wirtschaftsunion%20%28mit%20Unterzeichnungsprotokoll%29.md) | Handelsvertrag vom 26. August 1929 zwischen der Schweiz und der Belgisch-Luxemburgischen Wirtschaftsunion (mit Unterzeichnungsprotokoll) |  | 1930-07-15 | 1947-12-21 |
 | [0.946.291.722](0.946.291.722%20Handelsabkommen%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20einerseits%20und%20dem%20K%C3%B6nigreich%E2%80%A6%20%281957%29.md) | Handelsabkommen vom 21. Juni 1957 zwischen der Schweizerischen Eidgenossenschaft einerseits und dem Königreich der Niederlande und der Belgisch-Luxemburgischen Wirtschaftsunion anderseits |  | 1957-04-01 | 1993-04-01 ([AS 1992 2070](https://fedlex.data.admin.ch/eli/oc/1992/2070_2070_2070)) |
 | [0.946.291.741](0.946.291.741%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281966%29.md) | Abkommen vom 20. April 1966 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Dahome |  | 1973-10-06 | 1973-10-06 ([AS 1973 1540](https://fedlex.data.admin.ch/eli/oc/1973/1540_1540_1540)) |
+| [0.946.291.911](0.946.291.911%20Abkommen%20%C3%BCber%20Handel%20und%20wirtschaftliche%20Zusammenarbeit%20mit%20dem%20Ministerrat%20von%20Bosnien%E2%80%A6%20%282001%29.md) | Abkommen vom 11. September 2001 über Handel und wirtschaftliche Zusammenarbeit zwischen dem Schweizerischen Bundesrat und dem Ministerrat von Bosnien und Herzegowina (mit Anhang) |  | 2006-01-01 | 2006-01-01 ([AS 2003 1006](https://fedlex.data.admin.ch/eli/oc/2003/177)) |
 | [0.946.291.981](0.946.291.981%20Provisorisches%20Handelsabkommen%20mit%20Brasilien%20%281936%29.md) | Provisorisches Handelsabkommen vom 24. Juli 1936 zwischen der Schweiz und Brasilien |  | 1936-08-01 | 1936-08-01 ([AS 52 647](https://fedlex.data.admin.ch/eli/oc/52/647_671_683)) |
 | [0.946.292.161](0.946.292.161%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281969%29.md) | Abkommen vom 6. Mai 1969 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Obervolta |  | 1969-09-15 | 1969-09-15 ([AS 1969 1060](https://fedlex.data.admin.ch/eli/oc/1969/1060_1084_1082)) |
 | [0.946.292.271](0.946.292.271%20Abkommen%20%C3%BCber%20den%20Handelsverkehr%2C%20den%20Investitionsschutz%20und%20die%20technische%20Zusammenarbeit%E2%80%A6%20%281963%29.md) | Abkommen vom 28. Januar 1963 über den Handelsverkehr, den Investitionsschutz und die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Kamerun |  | 1964-04-06 | 1964-04-06 ([AS 1964 403](https://fedlex.data.admin.ch/eli/oc/1964/403_399_399)) |
