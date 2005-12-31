@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [122.0.31](122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md) | Reglement der Konferenz der Generalsekretäre |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.4](122.0.4%20Gesetz%20zur%20Anpassung%20der%20kantonalen%20Gesetzgebung%20an%20das%20SVOG.md) | Gesetz zur Anpassung der kantonalen Gesetzgebung an das SVOG |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.52](122.0.52%20Verordnung%20%C3%BCber%20die%20Websites%20des%20Staates.md) | Verordnung über die Websites des Staates |  | 2005-07-01 | 2005-07-01 |
+| [122.0.61](122.0.61%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20der%20Kommissionen%20des%20Staates%20%28KomR%29.md) | Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates | KomR | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
