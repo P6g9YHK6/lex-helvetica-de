@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Bereiche
 
@@ -16,8 +16,12 @@
 |---|---|---|---|---|
 | [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2005-01-01 |
 | [620.01](620.01%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Gerichtsbeh%C3%B6rden.md) | Dekret über die Besondere Rechnung der Gerichtsbehörden |  | 2005-01-01 | 2005-01-01 |
+| [621.1](621.1%20Verordnung%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung über die Steuerung von Finanzen und Leistungen | FLV | 2006-01-01 | 2006-01-01 |
 | [621.11](621.11%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20des%20Regierungsrates.md) | Verordnung über die Besondere Rechnung des Regierungsrates |  | 2005-01-01 | 2005-01-01 |
 | [621.12](621.12%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20dezentralen%20Justizverwaltung.md) | Verordnung über die Besondere Rechnung der dezentralen Justizverwaltung |  | 2005-01-01 | 2005-01-01 |
+| [621.13](621.13%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Berner%20Fachhochschule.md) | Verordnung über die Besondere Rechnung der Berner Fachhochschule |  | 2006-01-01 | 2006-01-01 |
+| [621.14](621.14%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Universit%C3%A4t.md) | Verordnung über die Besondere Rechnung der Universität |  | 2006-01-01 | 2006-01-01 |
 | [621.15](621.15%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20Psychiatrie%20%28BR%20PsyV%29.md) | Verordnung über die Besondere Rechnung Psychiatrie | BR PsyV | 2005-01-01 | 2005-01-01 |
+| [621.16](621.16%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über die Besondere Rechnung der deutschsprachigen Pädagogischen Hochschule |  | 2006-01-01 | 2006-01-01 |
 | [621.4](621.4%20Dekret%20%C3%BCber%20die%20Verwaltung%20von%20Geldhinterlagen%20und%20Wertsachen%20durch%20die%20Gerichte%2C%20Kreisgrundbuch%E2%80%A6.md) | Dekret über die Verwaltung von Geldhinterlagen und Wertsachen durch die Gerichte, Kreisgrundbuch-, Betreibungs- und Konkursämter |  | 2001-01-01 | 2001-01-01 |
 | [621.5](621.5%20Verordnung%20%C3%BCber%20die%20Statistik%20%28Statistikverordnung%3B%20SV%29.md) | Verordnung über die Statistik | Statistikverordnung; SV | 1997-07-01 | 1997-07-01 |
