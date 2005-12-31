@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,5 @@
 | [412.112](412.112%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20installateur%20sanitaire%E2%80%A6%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Règlement concernant la formation de chef d'équipe installateur sanitaire ou ferblantier (nur auf französisch) |  | 2004-07-01 | 2004-07-01 |
 | [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20%28nur%20auf%20franz%C3%B6sisch%29.md) | Règlement concernant la formation de chef d'équipe (nur auf französisch) |  | 1997-03-01 | 1997-03-01 |
 | [412.310](412.310%20Verordnung%20betreffend%20die%20Organisation%20und%20die%20Direktionen%20der%20kantonalen%20Berufsfachschulen%E2%80%A6%20%28VODKBS%29.md) | Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II | VODKBS | 2000-09-01 | 2000-09-01 |
+| [412.5](412.5%20Gesetz%20%C3%BCber%20den%20kantonalen%20Berufsbildungsfonds%20%28GBBF%29.md) | Gesetz über den kantonalen Berufsbildungsfonds | GBBF | 2006-01-01 | 2006-01-01 |
+| [412.500](412.500%20Vollzugsreglement%20zum%20Gesetz%20%C3%BCber%20den%20kantonalen%20Berufsbildungsfonds.md) | Vollzugsreglement zum Gesetz über den kantonalen Berufsbildungsfonds |  | 2006-01-01 | 2006-01-01 |
