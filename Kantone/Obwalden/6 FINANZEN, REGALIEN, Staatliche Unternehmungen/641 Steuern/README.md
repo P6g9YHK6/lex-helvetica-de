@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,9 @@
 | [641.111](641.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Erhebung%20der%20direkten%20Bundessteuer.md) | Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer |  | 2005-03-01 | 2005-03-01 |
 | [641.211](641.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20R%C3%BCckerstattung%20der%20eidgen%C3%B6ssischen%20Verrechnungssteuer.md) | Ausführungsbestimmungen über die Rückerstattung der eidgenössischen Verrechnungssteuer |  | 2001-01-01 | 2001-01-01 |
 | [641.311](641.311%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Ausführungsbestimmungen über die pauschale Steueranrechnung |  | 2004-01-01 | 2004-01-01 ([OW OGS 2003, 055 - ABl 2003, 1488](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/639/pdf_file)) |
+| [641.4](641.4%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2006-01-01 |
+| [641.41](641.41%20Vollziehungsverordnung%20zum%20Steuergesetz%20%28StV%29.md) | Vollziehungsverordnung zum Steuergesetz | StV | 2006-01-01 | 2006-01-01 |
+| [641.411](641.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Quellensteuertarif%20f%C3%BCr%20nat%C3%BCrliche%20Personen%20mit%20steuerlichem%E2%80%A6.md) | Ausführungsbestimmungen über den Quellensteuertarif für natürliche Personen mit steuerlichem Wohnsitz oder Aufenthalt im Kanton |  | 2006-01-01 | 2006-01-01 |
 | [641.412](641.412%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2002-01-01 | 2002-01-01 |
 | [641.413](641.413%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20steuerlichen%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6.md) | Ausführungsbestimmungen über den steuerlichen Abzug der Kosten von Liegenschaften des Privatvermögens |  | 2001-01-01 | 2001-01-01 |
 | [641.414](641.414%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Quellensteuern%20von%20nat%C3%BCrlichen%20und%20juristischen%20Personen.md) | Ausführungsbestimmungen über die Quellensteuern von natürlichen und juristischen Personen |  | 2005-03-01 | 2005-03-01 ([OW OGS 2005, 007 - ABl 2005, 73](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/753/pdf_file)) |
@@ -19,6 +22,7 @@
 | [641.417](641.417%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Besteuerung%20nach%20dem%20Aufwand.md) | Ausführungsbestimmungen über die Besteuerung nach dem Aufwand |  | 2005-03-01 | 2005-03-01 |
 | [641.418](641.418%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Errichtung%20des%20steuerlichen%20Nachlassinventars.md) | Ausführungsbestimmungen über die Errichtung des steuerlichen Nachlassinventars |  | 2001-01-01 | 2001-01-01 ([OW OGS 2001, 031 - ABl 2001, 381](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
 | [641.419](641.419%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Steuerbezug.md) | Ausführungsbestimmungen über den Steuerbezug |  | 2002-01-01 | 2002-01-01 ([OW OGS 2001, 080 - ABl 2001, 1524](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
+| [641.420](641.420%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202005%20und%202006.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2005 und 2006 |  | 2006-01-01 | 2006-01-01 |
 | [641.421](641.421%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Steuerveranlagung%20f%C3%BCr%20die%20Perioden%202004%20und%202005.md) | Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2004 und 2005 |  | 2005-01-01 | 2005-01-01 |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beseitigung%20der%20Folgen%20der%20kalten%20Progression%20%282003%29.md) | Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression |  | 2003-01-01 | - |
 | [641.422](641.422%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Beseitigung%20der%20Folgen%20der%20kalten%20Progression.md) | Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression |  | 2003-01-01 | 2003-01-01 |
