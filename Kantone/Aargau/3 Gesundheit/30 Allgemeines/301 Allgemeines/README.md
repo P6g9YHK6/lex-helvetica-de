@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [301.151](301.151%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20den%20Bereichen%20Gesundheit%2C%20Soziales%20und%20Zivilschutz%20%28GebV%20GSZ%29.md) | Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz | GebV GSZ | 2006-01-01 | 2006-01-01 |
 | [301.171](301.171%20Verordnung%20%C3%BCber%20die%20Kantonale%20Ethikkommission%20%28VKEK%29.md) | Verordnung über die Kantonale Ethikkommission | VKEK | 2006-01-01 | 2006-01-01 |
 | [301.311](301.311%20Verordnung%20%C3%BCber%20die%20Beitragsleistungen%20des%20Kantons%20im%20Bereich%20der%20spitalexternen%E2%80%A6%20%28Spitexverordnung%29.md) | Verordnung über die Beitragsleistungen des Kantons im Bereich der spitalexternen Krankenpflege | Spitexverordnung | 2005-09-01 | 2005-09-01 |
+| [301.513](301.513%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Voraussetzungen%20und%20Verfahren%20bei%20Sterilisationen%20%28V%20SterG%29.md) | Einführungsverordnung zum Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen | V SterG | 2006-01-01 | 2006-01-01 |
