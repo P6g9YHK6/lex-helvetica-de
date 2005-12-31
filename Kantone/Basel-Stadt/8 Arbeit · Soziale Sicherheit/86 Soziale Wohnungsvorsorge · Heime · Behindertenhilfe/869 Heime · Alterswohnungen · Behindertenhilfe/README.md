@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [869.100](869.100%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20schweizerischen%20Heimvereinbarung%20%28IVSE%29.md) | Beschluss des Regierungsrates betreffend Beitritt zur schweizerischen Heimvereinbarung | IVSE | 1997-02-11 | 1997-02-11 |
+| [869.100](869.100%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Soziale%E2%80%A6%20%28IVSE%29.md) | Beschluss des Regierungsrates betreffend Beitritt zur Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE) | IVSE | 1997-02-11 | 2006-01-01 |
 | [869.150](869.150%20Verordnung%20betreffend%20den%20Betrieb%20von%20Heimen%20f%C3%BCr%20erwachsene%20Behinderte%20%28Behindertenheimverordnung%29.md) | Verordnung betreffend den Betrieb von Heimen für erwachsene Behinderte | Behindertenheimverordnung | 1998-01-01 | 1998-01-01 |
 | [869.204](869.204%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20und%20einer%20I.%20Hypothek%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages und einer I. Hypothek an die Erstellungskosten einer Alterssiedlung des Gemeinnützigen Vereins für Alterswohnungen an der Gundeldingerstrasse |  | 1962-10-11 | 1962-10-11 |
 | [869.205](869.205%20Grossratsbeschluss%20betreffend%20Gew%C3%A4hrung%20eines%20Staatsbeitrages%20an%20die%20Erstellungskosten%20einer%E2%80%A6.md) | Grossratsbeschluss betreffend Gewährung eines Staatsbeitrages an die Erstellungskosten einer Alterssiedlung der Christoph Merian Stiftung auf dem Sesselacker |  | 1963-04-18 | 1963-04-18 |
