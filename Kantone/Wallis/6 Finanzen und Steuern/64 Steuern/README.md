@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [641.5](641.5%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Motorfahrzeuge.md) | Gesetz über die Besteuerung der Motorfahrzeuge |  | 2005-01-01 | 2005-01-01 |
 | [641.52](641.52%20Gesetz%20%C3%BCber%20die%20Besteuerung%20der%20Schiffe.md) | Gesetz über die Besteuerung der Schiffe |  | 1996-01-01 | 1996-01-01 |
 | [642.034](642.034%20Vereinbarung%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20Besteuerung%20der%20Erwerbseink%C3%BCnfte%E2%80%A6.md) | Vereinbarung zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Besteuerung der Erwerbseinkünfte von Grenzgängern |  | 1986-06-24 | 1986-06-24 |
+| [642.1](642.1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2006-01-01 | 2006-01-01 |
 | [642.100](642.100%20Ausf%C3%BChrungsreglement%20zum%20Steuergesetz%20%28ARStG%29.md) | Ausführungsreglement zum Steuergesetz | ARStG | 2001-01-01 | 2001-01-01 |
 | [642.101](642.101%20Organisations-%20und%20Gesch%C3%A4ftsreglement%20der%20kantonalen%20Steuerrekurskommission.md) | Organisations- und Geschäftsreglement der kantonalen Steuerrekurskommission |  | 2000-03-31 | 2000-03-31 |
 | [642.102](642.102%20Beschluss%20zur%20Festlegung%20der%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitglieder%20der%20kantonalen%E2%80%A6.md) | Beschluss zur Festlegung der Entschädigungen für die Mitglieder der kantonalen Steuerrekurskommission |  | 1999-01-01 | 1999-01-01 |
@@ -24,5 +25,6 @@
 | [642.200](642.200%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer%20und%20der%20eidgen%C3%B6ssischen%E2%80%A6%20%28AusVVStG%29.md) | Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern | AusVVStG | 2003-01-01 | 2003-01-01 |
 | [643.1](643.1%20Gesetz%20%C3%BCber%20die%20Hand%C3%A4nderungssteuer%20%28HG%29.md) | Gesetz über die Handänderungssteuer | HG | 1999-01-01 | 1999-01-01 |
 | [643.100](643.100%20Ausf%C3%BChrungsreglement%20zum%20Stempelgesetz.md) | Ausführungsreglement zum Stempelgesetz |  | 1987-01-01 | 1987-01-01 |
+| [645.100](645.100%20Reglement%20betreffend%20die%20Katastertaxen.md) | Reglement betreffend die Katastertaxen |  | 2006-01-01 | 2006-01-01 |
 | [645.102](645.102%20Reglement%20betreffend%20die%20Steuerregisterhalter%20in%20den%20Gemeinden.md) | Reglement betreffend die Steuerregisterhalter in den Gemeinden |  | 1996-05-01 | 1996-05-01 |
 | [645.104](645.104%20Beschluss%20%C3%BCber%20die%20Festsetzung%20der%20Tarife%20betreffend%20die%20Geb%C3%BChren%20der%20Steuerregisterhalter.md) | Beschluss über die Festsetzung der Tarife betreffend die Gebühren der Steuerregisterhalter |  | 2002-01-01 | 2002-01-01 |
