@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [824.2](824.2%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%20und%20Gebrauchsgegenst%C3%A4nde%20%28VV%20LMG%29.md) | Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | VV LMG | 1999-01-01 | 1999-01-01 |
+| [824.26](824.26%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Lebensmittelkontrolle%20%28GebLMK%29.md) | Gebührentarif für die Lebensmittelkontrolle | GebLMK | 2006-01-01 | 2006-01-01 ([ZG 28/154](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/159/pdf_file)) |
