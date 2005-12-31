@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [771.21](771.21%20Kantonsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20ein%20Verkehrssicherheitszentrum%20der%20Kantone%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss über die Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden |  | 2002-07-01 | 2002-07-01 |
 | [771.211](771.211%20Geb%C3%BChrentarif%20des%20Verkehrssicherheitszentrums%20Obwalden-Nidwalden%20%28Geb%C3%BChrentarif%20VSZ%29.md) | Gebührentarif des Verkehrssicherheitszentrums Obwalden/Nidwalden | Gebührentarif VSZ | 2003-01-01 | 2003-01-01 |
 | [771.41](771.41%20Kantonsratsbeschluss%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20ein%20Verkehrssicherheitszentrum%20der%20Kantone%20Obwalden%E2%80%A6.md) | Kantonsratsbeschluss über die Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden |  | 2002-07-01 | 2002-07-01 |
+| [771.411](771.411%20Geb%C3%BChrentarif%20des%20Verkehrssicherheitszentrums%20Obwalden-Nidwalden%20%28Geb%C3%BChrentarif%20VSZ%29.md) | Gebührentarif des Verkehrssicherheitszentrums Obwalden/Nidwalden | Gebührentarif VSZ | 2006-01-01 | 2006-01-01 |

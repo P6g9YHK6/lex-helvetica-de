@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -19,9 +19,11 @@
 | [415.332](415.332%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
 | [415.333](415.333%20Aufnahmereglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Aufnahmereglement%29.md) | Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Aufnahmereglement | 2005-04-22 | 2005-04-22 |
 | [415.334](415.334%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Gebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
+| [415.335](415.335%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2006-01-01 | 2006-01-01 |
 | [415.336](415.336%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [415.337](415.337%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
 | [415.338](415.338%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung - Entwicklung - Dienstleistungen | 2005-09-02 | 2005-09-02 |
+| [415.339](415.339%20Verordnung%20%C3%BCber%20Weiterbildung%20und%20Zusatzausbildungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz.md) | Verordnung über Weiterbildung und Zusatzausbildungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Weiterbildung - Zusatzausbildungen | 2006-01-01 | 2006-01-01 |
 | [415.41](415.41%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29.md) | Interkantonale Fachhochschulvereinbarung | FHV | 2005-08-01 | 2005-08-01 ([OW OGS 2005, 046 - ABl 2005, 998](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/792/pdf_file)) |
 | [415.411](415.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur interkantonalen Fachhochschulvereinbarung |  | 1999-03-26 | 1999-03-26 |
 | [415.412](415.412%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20ab%202005.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Fachhochschulvereinbarung ab 2005 |  | 2004-09-07 | 2004-09-07 |
