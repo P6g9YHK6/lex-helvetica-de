@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [672.913.610](672.913.610%20Verordnung%20zum%20schweizerisch-deutschen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 30. April 2003 zum schweizerisch-deutschen Doppelbesteuerungsabkommen |  | 2003-07-01 | 2005-01-01 ([AS 2005 19](https://fedlex.data.admin.ch/eli/oc/2005/7)) |
 | [672.916.31](672.916.31%20Verordnung%20zum%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20zur%20Vermeidung%E2%80%A6%20%28Besteuerung%20von%20Grenzg%C3%A4ngern%29.md) | Verordnung vom 18. Dezember 1974 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (Besteuerung von Grenzgängern) |  | 1975-01-01 | 1975-01-01 ([AS 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.933.61](672.933.61%20Verordnung%20zum%20schweizerisch-amerikanischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 15. Juni 1998 zum schweizerisch-amerikanischen Doppelbesteuerungsabkommen vom 2. Oktober 1996 |  | 1998-02-01 | 2005-01-01 ([AS 2005 23](https://fedlex.data.admin.ch/eli/oc/2005/8)) |
+| [672.959.81](672.959.81%20Verordnung%20zum%20schweizerisch-norwegischen%20Doppelbesteuerungsabkommen.md) | Verordnung vom 19. Oktober 2005 zum schweizerisch-norwegischen Doppelbesteuerungsabkommen |  | 2006-01-01 | 2006-01-01 ([AS 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
