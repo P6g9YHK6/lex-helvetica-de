@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [146.54](146.54%20Dienstordnung%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung.md) | Dienstordnung des Amtes für Berufsbildung und Berufsberatung |  | 2003-08-01 | 2003-08-01 |
 | [146.551](146.551%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Amtes%20f%C3%BCr%20Berufsbildung%20und%20Berufsberatung%20%28Geb%C3%BChrenverordnung%20BMH%29.md) | Verordnung über die Gebühren des Amtes für Berufsbildung und Berufsberatung | Gebührenverordnung BMH | 2003-01-01 | 2003-01-01 |
 | [146.56](146.56%20Dienstordnung%20der%20Schul-%20und%20B%C3%BCromaterialverwaltung%20und%20des%20Verlags%20des%20Kantons%20Basel-Landschaft.md) | Dienstordnung der Schul- und Büromaterialverwaltung und des Verlags des Kantons Basel-Landschaft |  | 2003-08-01 | 2003-08-01 |
+| [146.61](146.61%20Dienstordnung%20der%20Fachstelle%20f%C3%BCr%20Sonderschulung%2C%20Jugend-%20und%20Behindertenhilfe.md) | Dienstordnung der Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe |  | 2006-01-01 | 2006-01-01 |
 | [146.71](146.71%20Dienstordnung%20des%20Amts%20f%C3%BCr%20Kultur%20%28Do%20AfK%29.md) | Dienstordnung des Amts für Kultur | Do AfK | 2004-01-01 | 2004-01-01 |
 | [146.91](146.91%20Verordnung%20%C3%BCber%20die%20kantonale%20Bibliothekskommission.md) | Verordnung über die kantonale Bibliothekskommission |  | 1991-12-01 | 1991-12-01 |
 | [146.94](146.94%20Dienstordnung%20der%20Fachstelle%20Erwachsenenbildung.md) | Dienstordnung der Fachstelle Erwachsenenbildung |  | 2003-08-01 | 2003-08-01 |
