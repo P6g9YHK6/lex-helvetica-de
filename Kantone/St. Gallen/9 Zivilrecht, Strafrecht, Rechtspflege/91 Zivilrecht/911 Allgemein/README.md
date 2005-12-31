@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [911.1](911.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EG-ZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EG-ZGB | 2006-01-01 | 2006-01-01 |
+| [911.11](911.11%20Einf%C3%BChrungsverordnung%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Einführungsverordnung zum Schweizerischen Zivilgesetzbuch |  | 2006-01-01 | 2006-01-01 |
 | [911.21](911.21%20Verordnung%20%C3%BCber%20die%20Amtsnotariate.md) | Verordnung über die Amtsnotariate |  | 2002-07-02 | 2002-07-02 |
 | [911.51](911.51%20Gesetz%20%C3%BCber%20Inkassohilfe%20und%20Vorsch%C3%BCsse%20f%C3%BCr%20Unterhaltsbeitr%C3%A4ge%20%28GIVU%29.md) | Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge | GIVU | 2000-01-01 | 2000-01-01 |
 | [911.511](911.511%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20Inkassohilfe%20und%20Vorsch%C3%BCsse%20f%C3%BCr%20Unterhaltsbeitr%C3%A4ge.md) | Vollzugsverordnung zum Gesetz über Inkassohilfe und Vorschüsse für Unterhaltsbeiträge |  | 2001-05-22 | 2001-05-22 |
