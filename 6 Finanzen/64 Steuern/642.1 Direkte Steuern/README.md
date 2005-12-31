@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [642.118.1](642.118.1%20Verordnung%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20der%20unselbst%C3%A4ndigen%20Erwerbst%C3%A4tigkeit%20bei%20der%20direkten%E2%80%A6.md) | Verordnung über den Abzug von Berufskosten der unselbständigen Erwerbstätigkeit bei der direkten Bundessteuer |  | 1995-01-01 | 2005-01-01 ([AS 2004 3559](https://fedlex.data.admin.ch/eli/oc/2004/483)) |
 | [642.118.2](642.118.2%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20bei%20der%20direkten%20Bundessteuer%20%28Quellensteuerverordnung%2C%20QStV%29.md) | Verordnung über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV) | QStV | 1995-01-01 | 2002-06-01 ([AS 2002 1621](https://fedlex.data.admin.ch/eli/oc/2002/247)) |
 | [642.118.3](642.118.3%20Verordnung%20des%20EFD%20%C3%BCber%20den%20Abzug%20besonderer%20Berufskosten%E2%80%A6%20%28Expatriates-Verordnung%2C%20ExpaV%29.md) | Verordnung des EFD vom 3. Oktober 2000 über den Abzug besonderer Berufskosten von Expatriates bei der direkten Bundessteuer (Expatriates-Verordnung, ExpaV) | ExpaV | 2001-01-01 | 2001-01-01 ([AS 2000 2792](https://fedlex.data.admin.ch/eli/oc/2000/471)) |
+| [642.119.2](642.119.2%20Verordnung%20%C3%BCber%20den%20Ausgleich%20der%20Folgen%20der%20kalten%20Progression%20f%C3%BCr%20die%20nat%C3%BCrlichen%20Personen%20bei%E2%80%A6.md) | Verordnung vom 4. März 1996 über den Ausgleich der Folgen der kalten Progression für die natürlichen Personen bei der direkten Bundessteuer (Verordnung über die kalte Progression, VKP) | VKP | 1996-01-01 | 2006-01-01 ([AS 2005 1937](https://fedlex.data.admin.ch/eli/oc/2005/327)) |
 | [642.124](642.124%20Verordnung%20%C3%BCber%20F%C3%A4lligkeit%20und%20Verzinsung%20der%20direkten%20Bundessteuer.md) | Verordnung über Fälligkeit und Verzinsung der direkten Bundessteuer |  | 1995-01-01 | 2005-01-01 ([AS 2004 4621](https://fedlex.data.admin.ch/eli/oc/2004/705)) |
 | [642.132](642.132%20Verordnung%20%C3%BCber%20besondere%20Untersuchungsmassnahmen%20der%20Eidgen%C3%B6ssischen%20Steuerverwaltung.md) | Verordnung vom 31. August 1992 über besondere Untersuchungsmassnahmen der Eidgenössischen Steuerverwaltung |  | 1995-01-01 | 1995-01-01 ([AS 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Bundesgesetz%20%C3%BCber%20die%20Harmonisierung%20der%20direkten%20Steuern%E2%80%A6%20%28Steuerharmonisierungsgesetz%2C%20StHG%29.md) | Bundesgesetz vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (Steuerharmonisierungsgesetz, StHG) | StHG | 1993-01-01 | 2005-03-01 ([AS 2005 1051](https://fedlex.data.admin.ch/eli/oc/2005/133)) |
