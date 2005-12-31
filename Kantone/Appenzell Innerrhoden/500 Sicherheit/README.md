@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Bereiche
 
@@ -11,7 +11,7 @@
 | [501](501%20Verteidigung/) | Verteidigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="501%20Verteidigung/501.001%20Standeskommissionsbeschluss%20betreffend%20die%20Organisation%20in%20ausserordentlichen%20Lagen%20im%20Kanton%E2%80%A6.md">501.001</a> Standeskommissionsbeschluss betreffend die Organisation in ausserordentlichen Lagen im Kanton Appenzell I.Rh.</details> |
 | [502](502%20Waffen/) | Waffen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="502%20Waffen/502.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Waffen%2C%20Waffenzubeh%C3%B6r%20und%20Munition%20%28EV%20WAG%29.md">502.010</a> Verordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition<br>📄 <a href="502%20Waffen/502.011%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Beschlagnahme%20von%20Waffen.md">502.011</a> Standeskommissionsbeschluss über die Beschlagnahme von Waffen</details> |
 | [550](550%20Polizei/) | Polizei | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="550%20Polizei/550.010%20Verordnung%20zum%20Polizeigesetz%20%28PolV%29.md">550.010</a> Verordnung zum Polizeigesetz<br>📄 <a href="550%20Polizei/550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md">550.011</a> Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei<br>📄 <a href="550%20Polizei/550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit.md">550.910</a> Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit<br>📄 <a href="550%20Polizei/550.911%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%E2%80%A6.md">550.911</a> Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die polizeiliche Zusammenarbeit</details> |
-| [560](560%20Hunde/) | Hunde | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="560%20Hunde/560.110%20Verordnung%20zum%20Hundegesetz%20%28HuV%29.md">560.110</a> Verordnung zum Hundegesetz</details> |
+| [560](560%20Hunde/) | Hunde | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="560%20Hunde/560.100%20Hundegesetz%20%28HuG%29.md">560.100</a> Hundegesetz<br>📄 <a href="560%20Hunde/560.110%20Verordnung%20zum%20Hundegesetz%20%28HuV%29.md">560.110</a> Verordnung zum Hundegesetz</details> |
 
 ## Erlasse
 
