@@ -2,12 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [312.0](312.0%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20medizinischen%20Berufe%20%28VMB%29.md) | Verordnung über die Ausübung der medizinischen Berufe | VMB | 2006-01-01 | 2006-01-01 |
+| [312.1](312.1%20Verordnung%20%C3%BCber%20die%20Aus%C3%BCbung%20von%20Berufen%20der%20Gesundheitspflege%20%28VBG%29.md) | Verordnung über die Ausübung von Berufen der Gesundheitspflege | VBG | 2006-01-01 | 2006-01-01 |
 | [312.51](312.51%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Graub%C3%BCnden%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Graubünden über die Anerkennung von Naturheilpraktikerprüfungen |  | 1997-08-01 | 1997-08-01 |
 | [312.52](312.52%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Schaffhausen%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Schaffhausen über die Anerkennung von Naturheilpraktikerprüfungen |  | 1997-08-01 | 1997-08-01 |
 | [312.53](312.53%20Gegenrechtserkl%C3%A4rung%20gegen%C3%BCber%20dem%20Kanton%20Thurgau%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Gegenrechtserklärung gegenüber dem Kanton Thurgau über die Anerkennung von Naturheilpraktikerprüfungen |  | 1997-08-01 | 1997-08-01 |

@@ -2,10 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [311.1](311.1%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2006-01-01 |
+| [311.110](311.110%20Verordnung%20%C3%BCber%20die%20%C3%84nderung%20des%20Gesundheitsgesetzes.md) | Verordnung über die Änderung des Gesundheitsgesetzes |  | 2006-01-01 | 2006-01-01 |
 | [311.2](311.2%20Suchtgesetz%20%28SuG%29.md) | Suchtgesetz | SuG | 1999-01-01 | 1999-01-01 |
+| [311.3](311.3%20Geb%C3%BChrentarif%20f%C3%BCr%20die%20Gesundheitspolizei%20%28GebTG%29.md) | Gebührentarif für die Gesundheitspolizei | GebTG | 2006-01-01 | 2006-01-01 |
+| [311.5](311.5%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20%C3%84rzte%20f%C3%BCr%20amtliche%20Verrichtungen%20%28VEnAe%29.md) | Verordnung über die Entschädigung der Ärzte für amtliche Verrichtungen | VEnAe | 2006-01-01 | 2006-01-01 |
