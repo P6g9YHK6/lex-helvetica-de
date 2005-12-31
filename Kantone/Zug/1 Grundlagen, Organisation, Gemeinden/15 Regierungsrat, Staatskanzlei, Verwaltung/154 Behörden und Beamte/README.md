@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -10,9 +10,12 @@
 |---|---|---|---|---|
 | [154.11](154.11%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Gemeinwesen%2C%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten | Verantwortlichkeitsgesetz | 1999-10-30 | 1999-10-30 |
 | [154.211](154.211%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20des%20Staatspersonals%20%28Personalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals | Personalverordnung | 2005-07-01 | 2005-07-01 |
+| [154.212](154.212%20Kantonsratsbeschluss%20betreffend%20Bewilligung%20von%20Personalstellen%20in%20den%20Jahren%202005%20%E2%80%93%202008.md) | Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2005 – 2008 |  | 2006-01-01 | 2006-01-01 |
 | [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
+| [154.214](154.214%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20%28Arbeitszeitverordnung%2C%20AZVO%29.md) | Reglement über die Arbeitszeit | Arbeitszeitverordnung, AZVO | 2006-01-01 | 2006-01-01 |
 | [154.215](154.215%20Reglement%20%C3%BCber%20die%20Weiter-%20oder%20Zusatzbildung%20sowie%20den%20Studienurlaub%E2%80%A6%20%28Weiterbildungsverordnung%3B%20WBVO%29.md) | Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals | Weiterbildungsverordnung; WBVO | 2005-12-17 | 2005-12-17 |
 | [154.216](154.216%20Kantonsratsbeschluss%20betreffend%20Weiterbesch%C3%A4ftigung%20von%20physisch%20oder%20psychisch%20behinderten%20Personen%E2%80%A6.md) | Kantonsratsbeschluss betreffend Weiterbeschäftigung von physisch oder psychisch behinderten Personen ausserhalb des Stellenplans |  | 1995-09-28 | 1995-09-28 ([ZG 25/39](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1433/pdf_file)) |
+| [154.217](154.217%20Reglement%20%C3%BCber%20die%20Jahresarbeitszeit.md) | Reglement über die Jahresarbeitszeit |  | 2006-01-01 | 2006-01-01 |
 | [154.219](154.219%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20und%20Zuteilung%20von%20Parkpl%C3%A4tzen%E2%80%A6%20%28Parkplatzverordnung%2C%20PPV%29.md) | Reglement über die Bewirtschaftung und Zuteilung von Parkplätzen in der kantonalen Verwaltung | Parkplatzverordnung, PPV | 2005-01-01 | 2005-01-01 |
 | [154.221](154.221%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20der%20Zuger%20Polizei.md) | Reglement über die Nebenbezüge der Zuger Polizei |  | 2004-07-01 | 2004-07-01 |
 | [154.222](154.222%20Reglement%20%C3%BCber%20die%20Nebenbez%C3%BCge%20des%20Strassenunterhaltspersonals.md) | Reglement über die Nebenbezüge des Strassenunterhaltspersonals |  | 1997-07-01 | 1997-07-01 |
@@ -27,6 +30,7 @@
 | [154.231](154.231%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlich%20Beauftragten%20im%20Veterin%C3%A4rdienst.md) | Reglement über die Entschädigung der nebenamtlich Beauftragten im Veterinärdienst |  | 2005-01-01 | 2005-01-01 |
 | [154.233](154.233%20Entsch%C3%A4digung%20f%C3%BCr%20die%20Teilnahme%20an%20Kursen%20f%C3%BCr%20Lehrabschlusspr%C3%BCfungs-Expertinnen%20und%20-Experten.md) | Entschädigung für die Teilnahme an Kursen für Lehrabschlussprüfungs-Expertinnen und -Experten |  | 2005-08-01 | 2005-08-01 |
 | [154.25](154.25%20Gesetz%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Beh%C3%B6rdenmitglieder%20%28Nebenamtsgesetz%29.md) | Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder | Nebenamtsgesetz | 1995-01-01 | 2005-01-01 |
+| [154.26](154.26%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausrichtung%20einer%20Teuerungszulage%20an%20das%20Staatspersonal.md) | Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal |  | 2006-01-01 | 2006-01-01 |
 | [154.28](154.28%20Verordnung%20%C3%BCber%20die%20Benutzung%20von%20elektronischen%20Kommunikationsmitteln%E2%80%A6%20%28E-Mail%20und%20Abruf%20von%20Webseiten%29.md) | Verordnung über die Benutzung von elektronischen Kommunikationsmitteln im Arbeitsverhältnis (E-Mail und Abruf von Webseiten) |  | 2003-05-24 | 2003-05-24 |
 | [154.31](154.31%20Gesetz%20%C3%BCber%20die%20Pensionskasse%20des%20Kantons%20Zug%20%28Pensionskassengesetz%2C%20PKG%29.md) | Gesetz über die Pensionskasse des Kantons Zug | Pensionskassengesetz, PKG | 1998-04-01 | 1998-04-01 |
 | [154.51](154.51%20Kantonsratsbeschluss%20betreffend%20Gew%C3%A4hrleistung%20der%20Sicherheit%20der%20kantonalen%20Beh%C3%B6rden%E2%80%A6.md) | Kantonsratsbeschluss betreffend Gewährleistung der Sicherheit der kantonalen Behörden, der kantonalen Verwaltung und der Gerichte |  | 2003-06-28 | 2003-06-28 |
