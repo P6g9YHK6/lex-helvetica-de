@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,8 @@
 | [817.051](817.051%20Verordnung%20des%20EDI%20%C3%BCber%20die%20hygienischen%20und%20mikrobiologischen%20Anforderungen%E2%80%A6%20%28Hygieneverordnung%2C%20HyV%29.md) | Verordnung des EDI vom 26. Juni 1995 über die hygienischen und mikrobiologischen Anforderungen an Lebensmittel, Gebrauchsgegenstände, Räume, Einrichtungen und Personal (Hygieneverordnung, HyV) | HyV | 1995-07-01 | 2004-02-01 ([AS 2004 543](https://fedlex.data.admin.ch/eli/oc/2004/37)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2006-01-01 ([AS 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.141](817.141%20Verordnung%20%C3%BCber%20die%20Bezeichnungen%20von%20Schweizer%20K%C3%A4se.md) | Verordnung vom 10. Dezember 1981 über die Bezeichnungen von Schweizer Käse |  | 1982-01-01 | 2002-07-01 ([AS 2002 848](https://fedlex.data.admin.ch/eli/oc/2002/149)) |
-| [817.190](817.190%20Fleischhygieneverordnung%20%28FHyV%29.md) | Fleischhygieneverordnung vom 1. März 1995 (FHyV) | FHyV | 1995-07-01 | 2004-09-01 ([AS 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
+| [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.191.54](817.191.54%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20Kontrollorgane%20f%C3%BCr%20die%20Fleischhygiene%20%28VAFHy%29.md) | Verordnung vom 1. März 1995 über die Ausbildung der Kontrollorgane für die Fleischhygiene (VAFHy) | VAFHy | 1995-07-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
 | [817.49](817.49%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Anforderungen%20an%20ausgewiesene%20Pilzfachleute%20%28Pilzfachleute-Verordnung%29.md) | Verordnung des EDI vom 26. Juni 1995 über die Anforderungen an ausgewiesene Pilzfachleute (Pilzfachleute-Verordnung) |  | 1995-07-01 | 2002-05-01 ([AS 2002 677](https://fedlex.data.admin.ch/eli/oc/2002/135)) |
