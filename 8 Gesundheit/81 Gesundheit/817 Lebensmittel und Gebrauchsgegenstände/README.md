@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [817.022.108](817.022.108%20Verordnung%20des%20EDI%20%C3%BCber%20Lebensmittel%20tierischer%20Herkunft.md) | Verordnung des EDI vom 23. November 2005 über Lebensmittel tierischer Herkunft |  | 2006-01-01 | 2006-01-01 ([AS 2005 6043](https://fedlex.data.admin.ch/eli/oc/2005/801)) |
 | [817.022.109](817.022.109%20Verordnung%20des%20EDI%20%C3%BCber%20Getreide%2C%20H%C3%BClsenfr%C3%BCchte%2C%20Pflanzenproteine%20und%20deren%20Erzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse |  | 2006-01-01 | 2006-01-01 ([AS 2005 6087](https://fedlex.data.admin.ch/eli/oc/2005/802)) |
 | [817.022.110](817.022.110%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholische%20Getr%C3%A4nke.md) | Verordnung des EDI vom 23. November 2005 über alkoholische Getränke |  | 2006-01-01 | 2006-01-01 ([AS 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
+| [817.022.111](817.022.111%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholfreie%20Getr%C3%A4nke%20%28insbesondere%20Tee%2C%20Kr%C3%A4utertee%2C%20Kaffee%2C%20S%C3%A4fte%2C%20Sirupe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden) |  | 2006-01-01 | 2006-01-01 ([AS 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
 | [817.041.1](817.041.1%20Verordnung%20des%20EDI%20%C3%BCber%20Materialien%20und%20Gegenst%C3%A4nde%20aus%20Kunststoff%20%28Kunststoffverordnung%2C%20KsV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Materialien und Gegenstände aus Kunststoff (Kunststoffverordnung, KsV) | KsV | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.043.1](817.043.1%20Verordnung%20%C3%BCber%20die%20Brennbarkeit%20textiler%20Materialien%20%28Brennbarkeitsverordnung%2C%20BrbV%29.md) | Verordnung vom 26. Juni 1995 über die Brennbarkeit textiler Materialien (Brennbarkeitsverordnung, BrbV) | BrbV | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
