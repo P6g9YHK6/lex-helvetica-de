@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [IX D/633/1](IX%20D-633-1%20Beschluss%20betreffend%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20die%20Bek%C3%A4mpfung%E2%80%A6%20%28Tierseuchengesetz%29.md) | Beschluss betreffend den Vollzug des Bundesgesetzes vom 1. Juli 1966 über die Bekämpfung von Tierseuchen (Tierseuchengesetz) |  | 1967-05-07 | 1967-05-07 |
 | [IX D/633/2](IX%20D-633-2%20Kantonale%20Verordnung%20zum%20eidgen%C3%B6ssischen%20Tierseuchengesetz%20%28Veterin%C3%A4rverordnung%2C%20VetV%29.md) | Kantonale Verordnung zum eidgenössischen Tierseuchengesetz | Veterinärverordnung, VetV | 1997-01-01 | 2006-01-01 |
 | [IX D/633/3](IX%20D-633-3%20Verordnung%20%C3%BCber%20die%20Beseitigung%20von%20Tierk%C3%B6rpern.md) | Verordnung über die Beseitigung von Tierkörpern |  | 2003-01-01 | 2003-01-01 |
+| [IX D/633/4](IX%20D-633-4%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20und%20Nutzung%20des%20Hunderegisters%20%28Hundedatenbank%29.md) | Verordnung über die Bezeichnung und Nutzung des Hunderegisters (Hundedatenbank) |  | 2006-01-01 | 2006-01-01 |
