@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [843](843%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%E2%80%A6%20%28Kantonale%20Lebensmittelverordnung%29.md) | Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | Kantonale Lebensmittelverordnung | 2000-01-01 | 2000-01-01 |
-| [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 1996-07-01 |
+| [843](843%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Lebensmittel%E2%80%A6%20%28Kantonale%20Lebensmittelverordnung%29.md) | Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände | Kantonale Lebensmittelverordnung | 2000-01-01 | 2006-01-01 |
+| [844](844%20Kantonale%20Fleischhygieneverordnung.md) | Kantonale Fleischhygieneverordnung |  | 1996-07-01 | 2006-01-01 |

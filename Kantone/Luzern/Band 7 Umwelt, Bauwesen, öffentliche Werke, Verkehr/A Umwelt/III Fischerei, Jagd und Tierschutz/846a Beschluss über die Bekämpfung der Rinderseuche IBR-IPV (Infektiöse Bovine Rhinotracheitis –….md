@@ -3,7 +3,7 @@ canton: "LU"
 nr: "846a"
 title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
 link: "https://www.lexfind.ch/fe/de/tol/11076"
-version_date: "1983-01-01"
+version_date: "2006-01-01"
 type: "Anderes"
 in_force_since: "1983-01-01"
 source_format: "pdf"
@@ -11,138 +11,84 @@ source_format: "pdf"
 
 # Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)
 
-\*
+## vom 27. Dezember 1982*
 
-## vom 27. Dezember 1982
+## Der Regierungsrat des Kantons Luzern,
 
-Der Regierungsrat des Kantons Luzern,
+## gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966 1 und Art. 42a und 62.3 der Tierseuchenverordnung vom 15. Dezember 1967, in der Fassung vom 7. Juli 1982 2 ,
 
-gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966  und Art. 42a und 62.3 der Tierseuchenverordnung vom 15. 1
+## auf Antrag des Sanitätsdepartementes,
 
-## Dezember 1967, in der Fassung vom 7. Juli 1982 ,
-
-2
-
-auf Antrag des Sanitätsdepartementes,
-
-beschliesst:
+## beschliesst:
 
 ### § 1 Überwachung der Seuchenlage <a id="art-1"></a>
 
-## Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf
+### 1 Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf IBR-IPV-Infektionen zu kontrollieren.
 
-<sup>1</sup>
+### 2 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 2a untersucht die Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
 
-## IBR-IPV-Infektionen zu kontrollieren.
+### 3 Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu untersuchen.
 
-## Das Kantonale Laboratorium untersucht die Kannenmilchproben, die durch die Ortsexperten in den
+### 4 Die Viehhandelsbestände sind zusätzlich jährlich mindestens einmal blutserologisch zu untersuchen.
 
-<sup>2</sup>
-
-## Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
-
-## Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu
-
-<sup>3</sup>
-
-## untersuchen.
-
-## Die Viehhandelsbestände sind zusätzlich jährlich mindestens einmal blutserologisch zu untersuchen.
-
-<sup>4</sup>
-
-## Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt die Zeitabstände für die
-
-<sup>5</sup>
-
-## periodischen Untersuchungen angemessen verlängern.
-
-### 3
+### 5 Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt die Zeitabstände für die periodischen Untersuchungen angemessen verlängern.
 
 #### § 2 Kontrolltierarzt <a id="art-2"></a>
 
-## Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der
+### 1 Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der Brucellose amtlich beauftragte Tierarzt.
 
-<sup>1</sup>
+### 2 Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung 3 erfüllt sind.
 
-## Brucellose amtlich beauftragte Tierarzt.
+#### § 3 Zeugnisse für neueingestellte Tiere <a id="art-3"></a>
 
-## Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei
+### 1 Tiere der Rindergattung dürfen in Bestände des Kantons Luzern nur verbracht werden, wenn sie mit dem grünen tierärztlichen Zeugnis begleitet sind, das bestätigt, dass eine blutserologische Untersuchung, die nicht länger als sechs Wochen zurückliegt, einen negativen Befund ergeben hat und der Herkunftsbestand anerkannt frei ist von IBR-IPV.
 
-<sup>2</sup>
+### 2 Der Tierhalter hat das Zeugnis während dreier Jahre aufzubewahren.
 
-## anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung erfüllt sind.
+#### § 4 Nachkontrollen <a id="art-4"></a>
 
-### § 3 Zeugnisse für neueingestellte Tiere <a id="art-3"></a>
+### 1 Der Tierhalter hat alle neueingestellten Tiere, die aus andern Kantonen stammen, innert der Währschaftsfrist, spätestens innert drei Wochen, blutserologisch auf IBR-IPV untersuchen zu lassen.
 
-## Tiere der Rindergattung dürfen in Bestände des Kantons Luzern nur verbracht werden, wenn sie mit dem
+### 2 Der Kantonstierarzt kann weitere Nachkontrollen anordnen, sofern dies seuchenpolizeilich notwendig erscheint.
 
-<sup>1</sup>
+#### § 5 Ausnahmen <a id="art-5"></a>
 
-## grünen tierärztlichen Zeugnis begleitet sind, das bestätigt, dass eine blutserologische Untersuchung, die nicht länger als sechs Wochen zurückliegt, einen negativen Befund ergeben hat und der Herkunftsbestand anerkannt frei ist von IBR-IPV.
+### 1 Der Kantonstierarzt kann im Rahmen der Tierseuchenverordnung unter sichernden Bedingungen Ausnahmen von den Vorschriften gemäss den §§ 3 und 4 bewilligen.
 
-## Der Tierhalter hat das Zeugnis während dreier Jahre aufzubewahren.
+### 2 Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt für Regionen mit günstiger Seuchenlage gestatten, dass Tiere aus IBR-IPV-freien Beständen ohne vorgängige blutserologische Untersuchung in andere Bestände verbracht werden.
 
-<sup>2</sup>
+#### § 6 Kostentragung <a id="art-6"></a>
 
-### § 4 Nachkontrollen <a id="art-4"></a>
+### 1 Die Kosten für amtlich angeordnete Laboratoriumsuntersuchungen werden von der Tierseuchenkasse übernommen.
 
-## Der Tierhalter hat alle neueingestellten Tiere, die aus andern Kantonen stammen, innert der
+### 2 Die Kosten für die Entnahme und Einsendung von Blutproben sind in der Regel vom Tierhalter zu bezahlen. Bei Bestandesuntersuchungen im Zusammenhang mit der Sanierung werden die Tierarztkosten von der Tierseuchenkasse übernommen.
 
-<sup>1</sup>
+#### § 7 Strafbestimmungen <a id="art-7"></a>
 
-## Währschaftsfrist, spätestens innert drei Wochen, blutserologisch auf IBR-IPV untersuchen zu lassen.
+## Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47,
 
-## Der Kantonstierarzt kann weitere Nachkontrollen anordnen, sofern dies seuchenpolizeilich notwendig
+### 48 und 50 des Tierseuchengesetzes 4 bestraft.
 
-<sup>2</sup>
+#### § 8 Inkrafttreten <a id="art-8"></a>
 
-## erscheint.
+## Dieser Beschluss tritt am 1. Januar 1983 in Kraft. Er ist zu veröffentlichen.
 
-### § 5 Ausnahmen <a id="art-5"></a>
+## Luzern, 27. Dezember 1982
 
-## Der Kantonstierarzt kann im Rahmen der Tierseuchenverordnung unter sichernden Bedingungen
+## Im Namen des Regierungsrates
 
-<sup>1</sup>
+## Der Schultheiss: Gut
 
-## Ausnahmen von den Vorschriften gemäss den §§ 3 und 4 bewilligen.
+## Der Staatsschreiber: Schwegler
 
-## Im Einvernehmen mit dem Bundesamt für Veterinärwesen kann der Kantonstierarzt für Regionen mit
+\* G 1983 44. Vom Bundesrat am 3. Februar 1983 genehmigt.
 
-<sup>2</sup>
+1 SR 916.40
 
-## günstiger Seuchenlage gestatten, dass Tiere aus IBR-IPV-freien Beständen ohne vorgängige blutserologische Untersuchung in andere Bestände verbracht werden.
+2 SR 916.401
 
-### § 6 Kostentragung <a id="art-6"></a>
+2a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
 
-## Die Kosten für amtlich angeordnete Laboratoriumsuntersuchungen werden von der Tierseuchenkasse
+3 SR 916.401
 
-<sup>1</sup>
-
-## übernommen.
-
-## Die Kosten für die Entnahme und Einsendung von Blutproben sind in der Regel vom Tierhalter zu bezahlen.
-
-<sup>2</sup>
-
-## Bei Bestandesuntersuchungen im Zusammenhang mit der Sanierung werden die Tierarztkosten von der Tierseuchenkasse übernommen.
-
-### § 7 Strafbestimmungen <a id="art-7"></a>
-
-Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47, 48 und 50 des Tierseuchengesetzes
-
-## bestraft.
-
-4
-
-### § 8 Inkrafttreten <a id="art-8"></a>
-
-Dieser Beschluss tritt am 1. Januar 1983 in Kraft. Er ist zu veröffentlichen.
-
-Luzern, 27. Dezember 1982
-
-Im Namen des Regierungsrates
-
-Der Schultheiss: Gut
-
-Der Staatsschreiber: Schwegler
+4 SR 916.40
