@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/de"
-version_date: "2005-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/de"
+version_date: "2006-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 12. Juli 2005)
+vom 12. Juni 1959 (Stand am 9. August 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -203,7 +203,7 @@ Abzüge
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
-- a. 5000 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- a.[^art_12-2] 5500 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
 - b. die Sozialabzüge nach den für das Ersatzjahr geltenden Bestimmungen für die direkte Bundessteuer;
 - c. die steuerbaren Leistungen, die der Ersatzpflichtige von der Militärversicherung, der Invalidenversicherung, der Schweizerischen Unfallversicherungsanstalt oder von einer andern öffentlichrechtlichen oder privatrechtlichen Unfall-, Kranken- oder Invalidenversicherung erhält;
 - d. die invaliditätsbedingten Kosten der Lebenshaltung, soweit der Ersatzpflichtige dafür von keiner öffentlichrechtlichen oder privatrechtlichen Versicherung Leistungen erhält.
@@ -211,6 +211,7 @@ Abzüge
 <sup>2</sup> Massgebend sind die Verhältnisse des Ersatzpflichtigen in der Veranlagungsperiode der Steuer, nach deren Grundlagen die Ersatzabgabe veranlagt wird. Wird die Ersatzabgabe aufgrund einer besonderen Ersatzabgabeerklärung veranlagt, so sind die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 
 [^art_12-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_12-2]: Fassung gemäss Art. 1 der V des EFD vom 14. Juli 2005 über die Anpassung des Abzugs für verheiratete und ihnen gleichgestellte Ersatzpflichtige bei der Wehrpflichtersatzabgabe, in Kraft seit 1. Jan. 2006 (AS 2005 3585). Sie ist erstmals anwendbar auf das Ersatzjahr 2006 (Art. 2 der genannten V). 
 
 ## Dritter Abschnitt: Berechnung der Ersatzabgabe
 
@@ -713,7 +714,7 @@ Aufhebung bisherigen Rechts
 - a. das Bundesgesetz vom 28. Juni 1878[^art_48-1] betreffend den Militärpflichtersatz;
 - b. das Bundesgesetz vom 29. März 1901[^art_48-2] betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
 - c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
-- d. Artikel 166 der Militärorganisation[^art_48-4].
+- d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
 
 [^art_48-1]: [BS 5 157]
 [^art_48-2]: [BS 5 162]
