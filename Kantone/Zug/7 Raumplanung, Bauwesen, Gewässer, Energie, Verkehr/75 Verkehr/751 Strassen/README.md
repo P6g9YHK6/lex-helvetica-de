@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [751.162](751.162%20Vertrag%20zwischen%20dem%20Kanton%20und%20der%20Einwohnergemeinde%20Zug%20%C3%BCber%20die%20Kanalisation%20in%20der%20Baarerstrasse.md) | Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse |  | 1954-11-12 | 1954-11-12 |
 | [751.21](751.21%20Verordnung%20%C3%BCber%20den%20Strassenverkehr%20und%20die%20Strassensignalisation.md) | Verordnung über den Strassenverkehr und die Strassensignalisation |  | 2002-01-01 | 2002-01-01 |
 | [751.22](751.22%20Gesetz%20%C3%BCber%20die%20Steuern%20im%20Strassenverkehr%20%28Strassenverkehrssteuergesetz%3B%20SVStG%29.md) | Gesetz über die Steuern im Strassenverkehr | Strassenverkehrssteuergesetz; SVStG | 1999-01-01 | 1999-01-01 |
+| [751.221](751.221%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Strassenverkehr%20%28VO%20GS%29.md) | Verordnung über die Gebühren im Strassenverkehr | VO GS | 2006-01-01 | 2006-01-01 |
 | [751.31](751.31%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Verkehr.md) | Gesetz über den öffentlichen Verkehr |  | 2000-10-14 | 2000-10-14 |
 | [751.312](751.312%20Einf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundes%20%C3%BCber%20die%20Personenbef%C3%B6rderungskonzession%20%28VPK%29.md) | Einführungsverordnung zur Verordnung des Bundes über die Personenbeförderungskonzession (VPK) |  | 1999-09-01 | 1999-09-01 |
 | [751.315](751.315%20Kantonsratsbeschluss%20betreffend%20Beteiligung%20des%20Kantons%20und%20der%20Gemeinden%20an%20der%20Erh%C3%B6hung%E2%80%A6%20%28ZVB%29.md) | Kantonsratsbeschluss betreffend Beteiligung des Kantons und der Gemeinden an der Erhöhung des Aktienkapitals der Zugerland Verkehrsbetriebe AG (ZVB) |  | 1990-05-31 | 1990-05-31 |
