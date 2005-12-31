@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [954.1](954.1%20Bundesgesetz%20%C3%BCber%20die%20B%C3%B6rsen%20und%20den%20Effektenhandel%20%28B%C3%B6rsengesetz%2C%20BEHG%29.md) | Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG) | BEHG | 1997-02-01 | 2004-07-01 ([AS 2004 2767](https://fedlex.data.admin.ch/eli/oc/2004/340)) |
+| [954.1](954.1%20Bundesgesetz%20%C3%BCber%20die%20B%C3%B6rsen%20und%20den%20Effektenhandel%20%28B%C3%B6rsengesetz%2C%20BEHG%29.md) | Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG) | BEHG | 1997-02-01 | 2006-01-01 ([AS 2005 5269](https://fedlex.data.admin.ch/eli/oc/2005/734)) |
 | [954.11](954.11%20Verordnung%20%C3%BCber%20die%20B%C3%B6rsen%20und%20den%20Effektenhandel%20%28B%C3%B6rsenverordnung%2C%20BEHV%29.md) | Verordnung vom 2. Dezember 1996 über die Börsen und den Effektenhandel (Börsenverordnung, BEHV) | BEHV | 1997-02-01 | 2006-01-01 ([AS 2005 4849](https://fedlex.data.admin.ch/eli/oc/2005/656)) |
