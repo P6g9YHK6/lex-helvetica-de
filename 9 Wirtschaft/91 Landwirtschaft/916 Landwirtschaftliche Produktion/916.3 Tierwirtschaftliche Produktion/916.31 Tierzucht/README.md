@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.310](916.310%20Verordnung%20%C3%BCber%20die%20Tierzucht.md) | Verordnung vom 7. Dezember 1998 über die Tierzucht |  | 1999-01-01 | 2004-01-01 ([AS 2003 4931](https://fedlex.data.admin.ch/eli/oc/2003/730)) |
+| [916.310](916.310%20Verordnung%20%C3%BCber%20die%20Tierzucht.md) | Verordnung vom 7. Dezember 1998 über die Tierzucht |  | 1999-01-01 | 2006-01-01 ([AS 2005 5565](https://fedlex.data.admin.ch/eli/oc/2005/756)) |
 | [916.310.51](916.310.51%20Verordnung%20des%20EVD%20%C3%BCber%20die%20H%C3%B6he%20der%20Exportbeitr%C3%A4ge%20f%C3%BCr%20Zuchtvieh.md) | Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Exportbeiträge für Zuchtvieh |  | 1999-01-01 | 2002-08-01 ([AS 2002 2681](https://fedlex.data.admin.ch/eli/oc/2002/379)) |
 | [916.314.1](916.314.1%20Verordnung%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Beratungs-%20und%20Gesundheitsdienstes%20in%20der%20Schweinehaltung%20%28SGDV%29.md) | Verordnung vom 27. Juni 1984 über die Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung (SGDV) | SGDV | 1985-01-01 | 2003-05-01 ([AS 2003 956](https://fedlex.data.admin.ch/eli/oc/2003/172)) |
