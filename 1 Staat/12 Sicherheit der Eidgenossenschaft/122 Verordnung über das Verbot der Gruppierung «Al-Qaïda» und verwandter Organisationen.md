@@ -2,8 +2,8 @@
 sr: "122"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20040101/de"
-version_date: "2004-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20060101/de"
+version_date: "2006-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen[^preamble-1] 
 
-vom 7. November 2001  (Stand am 22. Dezember 2003)
+vom 7. November 2001 (Stand am 13. Dezember 2005)
 
 Der Schweizerische Bundesrat,
 
@@ -45,9 +45,7 @@ Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artik
 
 ## Art. 4 Mitteilung der Entscheide <a id="art-4"></a>
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit.
-
-AS 2001 3040 Sicherheit der Eidgenossenschaft
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit. Sicherheit der Eidgenossenschaft
 
 ## Art. 5 Inkrafttreten und Geltungsdauer <a id="art-5"></a>
 
@@ -55,4 +53,7 @@ AS 2001 3040 Sicherheit der Eidgenossenschaft
 
 <sup>2</sup> Die Geltungsdauer wird bis zum 31. Dezember 2005 verlängert.[^art_5-1]
 
+<sup>3</sup> Die Geltungsdauer wird bis zum 31. Dezember 2008 verlängert.[^art_5-2]
+
 [^art_5-1]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4485). 
+[^art_5-2]: Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5425). 
