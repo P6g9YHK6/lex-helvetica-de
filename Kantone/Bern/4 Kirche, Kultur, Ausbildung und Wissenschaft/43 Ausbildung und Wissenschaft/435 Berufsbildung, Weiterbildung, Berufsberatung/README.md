@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [435.1](435.1%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="435.1%20Allgemeines/435.11%20Gesetz%20%C3%BCber%20die%20Berufsbildung%2C%20die%20Weiterbildung%20und%20die%20Berufsberatung%20%28BerG%29.md">435.11</a> Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung<br>📄 <a href="435.1%20Allgemeines/435.111%20Verordnung%20%C3%BCber%20die%20Berufsbildung%2C%20die%20Weiterbildung%20und%20die%20Berufsberatung%20%28BerV%29.md">435.111</a> Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung</details> |
 | [435.4](435.4%20Fachhochschulen/) | Fachhochschulen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="435.4%20Fachhochschulen/435.411%20Gesetz%20%C3%BCber%20die%20Berner%20Fachhochschule%20%28FaG%29.md">435.411</a> Gesetz über die Berner Fachhochschule</details> |
