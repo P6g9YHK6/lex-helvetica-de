@@ -2,19 +2,20 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [811.1](811.1%20Gesundheitsfachpersonen/) | Gesundheitsfachpersonen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.1%20Gesundheitsfachpersonen/811.123%20Verordnung%20%C3%BCber%20die%20Anstellungsverh%C3%A4ltnisse%20des%20%C3%A4rztlichen%20Spitalpersonals%20%28AAOPV%29.md">811.123</a> Verordnung über die Anstellungsverhältnisse des ärztlichen Spitalpersonals</details> |
+| [811.1](811.1%20Gesundheitsfachpersonen/) | Gesundheitsfachpersonen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.1%20Gesundheitsfachpersonen/811.111%20Verordnung%20%C3%BCber%20die%20beruflichen%20T%C3%A4tigkeiten%20im%20Gesundheitswesen%20%28Gesundheitsverordnung%2C%20GesV%29.md">811.111</a> Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen<br>📄 <a href="811.1%20Gesundheitsfachpersonen/811.123%20Verordnung%20%C3%BCber%20die%20Anstellungsverh%C3%A4ltnisse%20des%20%C3%A4rztlichen%20Spitalpersonals%20%28AAOPV%29.md">811.123</a> Verordnung über die Anstellungsverhältnisse des ärztlichen Spitalpersonals</details> |
 | [811.9](811.9%20Geb%C3%BChrentarife/) | Gebührentarife | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="811.9%20Geb%C3%BChrentarife/811.922%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20%C3%84rztinnen%20und%20%C3%84rzte%E2%80%A6%20%28%C3%84rzteentsch%C3%A4digungsverordnung%3B%20VEA%29.md">811.922</a> Verordnung über die Entschädigung der Ärztinnen und Ärzte für Leistungen im Auftrag der Gesundheits- und Fürsorgedirektion und der Gerichtsbehörden<br>📄 <a href="811.9%20Geb%C3%BChrentarife/811.941%20Verordnung%20%C3%BCber%20die%20Entsch%C3%A4digungsans%C3%A4tze%20f%C3%BCr%20Verrichtungen%20der%20Tier%C3%A4rzte%20%28ETV%29.md">811.941</a> Verordnung über die Entschädigungsansätze für Verrichtungen der Tierärzte</details> |
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [811.01](811.01%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 2006-01-01 | 2006-01-01 |
 | [811.011](811.011%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Patientinnen%E2%80%A6%20%28Patientenrechtsverordnung%2C%20PatV%29.md) | Verordnung über die Rechte und Pflichten der Patientinnen und Patienten und der Gesundheitsfachpersonen | Patientenrechtsverordnung, PatV | 2003-01-01 | 2003-01-01 |
 | [811.05](811.05%20Verordnung%20%C3%BCber%20Forschungsuntersuchungen%20am%20Menschen%20%28Forschungsverordnung%2C%20FoV%29.md) | Verordnung über Forschungsuntersuchungen am Menschen | Forschungsverordnung, FoV | 2003-08-01 | 2003-08-01 |
 | [811.06](811.06%20Verordnung%20%C3%BCber%20Sterbehilfe%20und%20Todesfeststellung.md) | Verordnung über Sterbehilfe und Todesfeststellung |  | 1997-09-01 | 1997-09-01 |
