@@ -2,13 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [331](331%20Gesetz%20%C3%BCber%20die%20Staats-%20und%20Gemeindesteuern%20%28Steuergesetz%29.md) | Gesetz über die Staats- und Gemeindesteuern | Steuergesetz | 2006-01-01 | 2006-01-01 |
 | [331.1](331.1%20Dekret%20zum%20Steuergesetz.md) | Dekret zum Steuergesetz |  | 2002-04-01 | 2002-04-01 |
+| [331.11](331.11%20Verordnung%20zum%20Steuergesetz.md) | Verordnung zum Steuergesetz |  | 2006-01-01 | 2006-01-01 |
 | [331.12](331.12%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bewertung%20der%20Aktien%20f%C3%BCr%20die%20Verm%C3%B6gensbesteuerung.md) | Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung |  | 1975-01-01 | 1975-01-01 |
 | [331.13](331.13%20Regierungsratsverordnung%20%C3%BCber%20das%20Verfahren%20f%C3%BCr%20die%20Katasterneusch%C3%A4tzung%201983.md) | Regierungsratsverordnung über das Verfahren für die Katasterneuschätzung 1983 |  | 1982-02-01 | 1982-02-01 |
 | [331.15](331.15%20Regierungsratsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Regierungsratsbeschluss über die pauschale Steueranrechnung |  | 2005-01-01 | 2005-01-01 |
