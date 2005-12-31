@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [740.1](740.1%20Gesetz%20%C3%BCber%20den%20%C3%B6ffentlichen%20Personenverkehr%20%28PVG%29.md) | Gesetz über den öffentlichen Personenverkehr | PVG | 1990-05-27 | 1990-05-27 |
+| [740.13](740.13%20Verbundtarif%20des%20Z%C3%BCrcher%20Verkehrsverbunds%20%28Auszug%29.md) | Verbundtarif des Zürcher Verkehrsverbunds (Auszug) |  | 2006-01-01 | 2006-01-01 |
 | [740.3](740.3%20Verordnung%20%C3%BCber%20das%20Angebot%20im%20%C3%B6ffentlichen%20Personenverkehr%20%28Angebotsverordnung%29.md) | Verordnung über das Angebot im öffentlichen Personenverkehr | Angebotsverordnung | 1999-07-01 | 1999-07-01 |
 | [740.35](740.35%20Verordnung%20%C3%BCber%20das%20Fahrplanverfahren%20im%20Verkehrsverbund%20des%20Kantons%20Z%C3%BCrich%20%28Fahrplanverordnung%29.md) | Verordnung über das Fahrplanverfahren im Verkehrsverbund des Kantons Zürich | Fahrplanverordnung | 1999-06-01 | 1999-06-01 |
 | [740.4](740.4%20Gesch%C3%A4ftsreglement%20des%20Verkehrsverbundes%20des%20Kantons%20Z%C3%BCrich%20%28GR-ZVV%29.md) | Geschäftsreglement des Verkehrsverbundes des Kantons Zürich | GR-ZVV | 1996-11-27 | 1996-11-27 |
