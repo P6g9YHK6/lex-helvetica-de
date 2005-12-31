@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [0.425.11](0.425.11%20Revidiertes%20%C3%9Cbereinkommen%20zwischen%20bestimmten%20Mitgliedstaaten%20der%20Europ%C3%A4ischen%E2%80%A6%20%282004%29.md) | Revidiertes Übereinkommen vom 17. Juni 2004 zwischen bestimmten Mitgliedstaaten der Europäischen Weltraumorganisation und der Europäischen Weltraumorganisation über das Sondervorhaben Esrange und Andøya betreffend den Start von Höhenforschungsraketen und -ballonen (mit Anlagen) |  | 2006-01-01 | 2006-01-01 ([AS 2007 523](https://fedlex.data.admin.ch/eli/oc/2007/108)) |
 | [0.425.12](0.425.12%20Vereinbarung%20zwischen%20bestimmten%20europ%C3%A4ischen%20Regierungen%20und%20der%20Europ%C3%A4ischen%E2%80%A6%20%281973%29.md) | Vereinbarung vom 21. September 1973 zwischen bestimmten europäischen Regierungen und der Europäischen Weltraumforschungsorganisation über die Durchführung des Raumfahrzeugträger-Programms ARIANE (mit Anlagen A, B) |  | 1975-04-29 | 1980-06-01 ([AS 1975 2125](https://fedlex.data.admin.ch/eli/oc/1975/2125_2125_2125)) |
 | [0.425.123](0.425.123%20Erkl%C3%A4rung%20europ%C3%A4ischer%20Regierungen%20%C3%BCber%20die%20Produktionsphase%20der%20Ariane-Tr%C3%A4ger%20%282001%29.md) | Erklärung europäischer Regierungen vom 7. Juni 2001 über die Produktionsphase der Ariane-Träger |  | 2001-12-20 | 2001-12-20 ([AS 2007 7135](https://fedlex.data.admin.ch/eli/oc/2007/937)) |
 | [0.425.41](0.425.41%20Vereinbarung%20zwischen%20bestimmten%20Mitgliedstaaten%20der%20Europ%C3%A4ischen%E2%80%A6%20%28mit%20Anlagen%20A%2C%20B%29.md) | Vereinbarung vom 12. Juli 1972 zwischen bestimmten Mitgliedstaaten der Europäischen Weltraumforschungsorganisation und der Europäischen Weltraumforschungsorganisation über die Durchführung eines meteorologischen Satellitenprogramms (mit  Anlagen A, B) |  | 1975-04-29 | 1983-04-01 ([AS 1975 2062](https://fedlex.data.admin.ch/eli/oc/1975/2062_2061_2061)) |
