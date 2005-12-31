@@ -3,36 +3,17 @@ canton: "LU"
 nr: "537"
 title: "Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft"
 link: "https://www.lexfind.ch/fe/de/tol/9923"
-version_date: "2003-01-20"
+version_date: "2006-01-01"
 type: "Interkantonale Vereinbarung"
 in_force_since: "2003-01-20"
 source_format: "pdf"
 ---
 
-SRL-Nummer 537
+# Nr. 537 Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft 
 
-Titel Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft
+## vom 30. Juni 1964, Fassung vom 22. Juni 2001 * (Stand 1. Januar 2006)
 
-Abkürzung
-
-Datum 30. Juni 1964 / 22. Juni 2001
-
-Inkrafttreten 24. September 1964
-
-Fundstelle K 2003 203 und G 2006 1
-
-Änderungen
-
-| Rechtstext | HTML | PDF (118KB) |
-|---|---|---|
-
-# SRL Nr. 537
-
-## Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft 
-
-## vom 30. Juni 1964, Fassung vom 22. Juni 2001*
-
-In der Absicht, die Schweizerische Hochschule für Landwirtschaft (im Folgenden Hochschule genannt) als Fachhochschulinstitution gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen[^vom_30_juni_1964_fassung_vom_22_juni_200-1] zu betreiben, beschliessen die Kantone und das Fürstentum Liechtenstein das folgende Konkordat:
+In der Absicht, die Schweizerische Hochschule für Landwirtschaft (im Folgenden Hochschule genannt) als Fachhochschulinstitution gemäss Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen[^vom_30_juni_1964_fassung_vom_22_juni_200-1]  zu betreiben, beschliessen die Kantone und das Fürstentum Liechtenstein das folgende Konkordat:
 
 [^vom_30_juni_1964_fassung_vom_22_juni_200-1]: SR 414.71
 
@@ -54,7 +35,7 @@ a. sie bereitet durch praxisorientierte Diplomstudien auf berufliche Tätigkeite
 
 <sup>3</sup> Die finanzielle Belastung der Studierenden durch das Studium soll im Rahmen des Möglichen, insbesondere durch ein fakultatives Internat, gemildert werden.
 
-<sup>4</sup> Wer die gemäss Prüfungsreglement geforderten Leistungen erbracht hat, ist berechtigt, einen geschützten Titel gemäss Artikel 5 der Verordnung vom 11. September 1996 über den Aufbau und die Führung von Fachhochschulen[^art_2-1] zu tragen.
+<sup>4</sup> Wer die gemäss Prüfungsreglement geforderten Leistungen erbracht hat, ist berechtigt, einen geschützten Titel gemäss Artikel 5 der Verordnung vom 11. September 1996 über den Aufbau und die Führung von Fachhochschulen[^art_2-1]  zu tragen.
 
 [^art_2-1]: SR 414.711
 
@@ -86,9 +67,9 @@ a. sie bereitet durch praxisorientierte Diplomstudien auf berufliche Tätigkeite
 
 <sup>2</sup> Dagegen verfügt der Gutsbetrieb des Inforama Rütti unentgeltlich (nach Vereinbarung mit der Direktion der Institution) über die Ernte der unter den Buchstaben b und c bezeichneten Parzellen oder über die Fläche, die von der Hochschule nicht benutzt wurde.
 
-### Art. 6 Gebäudeinvestitionen und ihre Deckung <a id="art-6"></a>
+### Art. 6 <a id="art-6"></a>
 
-Die Nettokosten allfälliger Gebäudeinvestitionen werden den Kantonen und dem Fürstentum Liechtenstein nach Massgabe der durchschnittlichen Anzahl der Studierenden in den letzten 10 Jahren vor dem Investitionsbeschluss belastet. 4
+Gebäudeinvestitionen und ihre Deckung Die Nettokosten allfälliger Gebäudeinvestitionen werden den Kantonen und dem Fürstentum Liechtenstein nach Massgabe der durchschnittlichen Anzahl der Studierenden in den letzten 10 Jahren vor dem Investitionsbeschluss belastet. 4
 
 ### Art. 7 Betriebskosten und ihre Deckung <a id="art-7"></a>
 
@@ -98,7 +79,7 @@ Die Nettokosten allfälliger Gebäudeinvestitionen werden den Kantonen und dem F
 
 <sup>3</sup> Die Leistungspauschale wird durch den Konkordatsrat zusammen mit dem Budgetbeschluss festgelegt. Sie berücksichtigt den Entwicklungs- und Finanzplan der Hochschule sowie die Teuerung.
 
-<sup>4</sup> Die Leistungspauschale wird den Konkordatskantonen und dem Fürstentum Liechtenstein jährlich nach Massgabe der Anzahl Studierender (ausgedrückt in Studientagen der Kurse, welche eine Dauer von mehr als sechs Tagen aufweisen) in Rechnung gestellt. Massgebend ist der Wohnsitzkanton der Studierenden gemäss Artikel 5 der Interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998[^art_7-1]. Es können Teilzahlungen eingefordert werden.
+<sup>4</sup> Die Leistungspauschale wird den Konkordatskantonen und dem Fürstentum Liechtenstein jährlich nach Massgabe der Anzahl Studierender (ausgedrückt in Studientagen der Kurse, welche eine Dauer von mehr als sechs Tagen aufweisen) in Rechnung gestellt. Massgebend ist der Wohnsitzkanton der Studierenden gemäss Artikel 5 der Interkantonalen Fachhochschulvereinbarung vom 4. Juni 1998[^art_7-1] . Es können Teilzahlungen eingefordert werden.
 
 [^art_7-1]: SRL Nr. 535
 
