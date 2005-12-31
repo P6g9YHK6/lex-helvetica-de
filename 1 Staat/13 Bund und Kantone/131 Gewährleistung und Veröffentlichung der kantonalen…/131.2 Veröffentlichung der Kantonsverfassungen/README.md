@@ -2,14 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [131.211](131.211%20Verfassung%20des%20Kantons%20Z%C3%BCrich.md) | Verfassung des Kantons Zürich, vom 27. Februar 2005 |  | 2006-01-01 | 2006-01-01 ([fga/2006/14](https://fedlex.data.admin.ch/eli/fga/2006/14)) |
-| [131.211](131.211%20Verfassung%20des%20eidgen%C3%B6ssischen%20Standes%20Z%C3%BCrich%20%281869%29.md) | Verfassung des eidgenössischen Standes Zürich, vom 18. April 1869 |  | 1869-04-18 | - |
 | [131.212](131.212%20Verfassung%20des%20Kantons%20Bern%20%28KV%29.md) | Verfassung des Kantons Bern, vom 6. Juni 1993 (KV) | KV | 1995-01-01 | 2003-09-24 |
 | [131.214](131.214%20Verfassung%20des%20Kantons%20Uri.md) | Verfassung des Kantons Uri, vom 28. Oktober 1984 |  | 1985-01-01 | 2003-03-12 ([fga/1985/2_621_625_589](https://fedlex.data.admin.ch/eli/fga/1985/2_621_625_589)) |
 | [131.216.2](131.216.2%20Verfassung%20des%20Kantons%20Unterwalden%20nid%20dem%20Wald.md) | Verfassung des Kantons Unterwalden nid dem Wald |  | 1965-10-10 | 2001-12-11 ([fga/1965/3_619_631_611](https://fedlex.data.admin.ch/eli/fga/1965/3_619_631_611)) |
