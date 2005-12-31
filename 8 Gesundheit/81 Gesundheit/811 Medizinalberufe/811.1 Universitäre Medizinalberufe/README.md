@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [811.11](811.11%20Bundesgesetz%20betreffend%20die%20Freiz%C3%BCgigkeit%20des%20Medizinalpersonals%20in%20der%20Schweizerischen%E2%80%A6.md) | Bundesgesetz vom 19. Dezember 1877 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft |  | 1878-04-15 | 2002-06-01 ([AS 2002 701](https://fedlex.data.admin.ch/eli/oc/2002/140)) |
+| [811.112.11](811.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20bei%20den%20eidgen%C3%B6ssischen%20Medizinalpr%C3%BCfungen.md) | Verordnung vom 12. November 1984 über die Gebühren und Entschädigungen bei den eidgenössischen Medizinalprüfungen |  | 1986-06-01 | 2006-01-01 ([AS 2005 5255](https://fedlex.data.admin.ch/eli/oc/2005/728)) |
 | [811.112.241](811.112.241%20Verordnung%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%20an%20der%20medizinischen%E2%80%A6.md) | Verordnung vom 1. November 1999 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der medizinischen Fakultät der Universität Bern |  | 1999-11-01 | 2002-10-01 ([AS 2002 3652](https://fedlex.data.admin.ch/eli/oc/2002/558)) |
 | [811.112.242](811.112.242%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung des EDI vom 21. Oktober 2004 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells an der Fakultät für Biologie und Medizin der Universität Lausanne |  | 2004-11-01 | 2004-11-01 ([AS 2004 4475](https://fedlex.data.admin.ch/eli/oc/2004/678)) |
 | [811.112.243](811.112.243%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Erprobung%20eines%20besonderen%20Ausbildungs-%20und%20Pr%C3%BCfungsmodells%E2%80%A6.md) | Verordnung des EDI vom 17. Oktober 2005 über die Erprobung eines besonderen Ausbildungs- und Prüfungsmodells für die ersten vier Studienjahre an der medizinischen Fakultät der Universität Zürich |  | 2005-11-01 | 2005-11-01 ([AS 2005 4817](https://fedlex.data.admin.ch/eli/oc/2005/649)) |
