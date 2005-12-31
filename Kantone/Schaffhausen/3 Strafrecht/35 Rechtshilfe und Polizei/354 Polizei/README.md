@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [354.100](354.100%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Polizeiwesens%20%28Polizeiorganisationsgesetz%29.md) | Gesetz über die Organisation des Polizeiwesens | Polizeiorganisationsgesetz | 2006-01-01 | 2006-01-01 |
 | [354.110](354.110%20Beschluss%20%C3%BCber%20den%20Personalbestand%20der%20Schaffhauser%20Polizei.md) | Beschluss über den Personalbestand der Schaffhauser Polizei |  | 2004-12-13 | 2004-12-13 |
 | [354.111](354.111%20Verordnung%20%C3%BCber%20die%20Schaffhauser%20Polizei%20%28Kantonale%20Polizeiverordnung%3B%20PoV%29.md) | Verordnung über die Schaffhauser Polizei | Kantonale Polizeiverordnung; PoV | 2004-10-01 | 2004-10-01 |
 | [354.112](354.112%20Verordnung%20%C3%BCber%20Registraturen%20und%20elektronische%20Datenverarbeitung%20bei%20der%20Schaffhauser%20Polizei%20%28RegVO%29.md) | Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei | RegVO | 2004-04-01 | 2004-04-01 |
