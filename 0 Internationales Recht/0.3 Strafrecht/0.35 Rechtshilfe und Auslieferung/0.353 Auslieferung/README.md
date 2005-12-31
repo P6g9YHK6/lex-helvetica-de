@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
+![Erlasse: 46](https://img.shields.io/badge/Erlasse-46-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [0.353.934.9](0.353.934.9%20Vertrag%20vom%209/) | Vertrag vom 9. Juli 1869 zwischen der Schweiz und Frankreich über die gegenseitige Auslieferung von Verbrechern | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.353.934.9%20Vertrag%20vom%209/0.353.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Anwendung%20des%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommens%20auf%E2%80%A6%20%281993%29.md">0.353.934.93</a> Briefwechsel vom 24. Februar/11. März 1993 zwischen der Schweiz und Frankreich über die Anwendung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 auf die französischen Überseegebiete Französisch-Polynesien, Neukaledonien und Wallis-et-Futuna sowie auf die Gebietskörperschaften Mayotte und Saint-Pierre-et-Miquelon</details> |
+| [0.353.934.9](0.353.934.9%20Vertrag%20vom%209/) | Vertrag vom 9. Juli 1869 zwischen der Schweiz und Frankreich über die gegenseitige Auslieferung von Verbrechern | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="0.353.934.9%20Vertrag%20vom%209/0.353.934.92%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20das%20vereinfachte%E2%80%A6%20%282003%29.md">0.353.934.92</a> Abkommen vom 10. Februar 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über das vereinfachte Auslieferungsverfahren und über die Ergänzung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957<br>📄 <a href="0.353.934.9%20Vertrag%20vom%209/0.353.934.93%20Briefwechsel%20mit%20Frankreich%20%C3%BCber%20die%20Anwendung%20des%20Europ%C3%A4ischen%20Auslieferungs%C3%BCbereinkommens%20auf%E2%80%A6%20%281993%29.md">0.353.934.93</a> Briefwechsel vom 24. Februar/11. März 1993 zwischen der Schweiz und Frankreich über die Anwendung des Europäischen Auslieferungsübereinkommens vom 13. Dezember 1957 auf die französischen Überseegebiete Französisch-Polynesien, Neukaledonien und Wallis-et-Futuna sowie auf die Gebietskörperschaften Mayotte und Saint-Pierre-et-Miquelon</details> |
 
 ## Erlasse
 
