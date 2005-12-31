@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [211.1](211.1%20Gerichtsverfassungsgesetz%20%28GOG%29.md) | Gerichtsverfassungsgesetz | GOG | 2006-01-01 | 2006-01-01 |
 | [211.11](211.11%20Verordnung%20%C3%BCber%20die%20Gerichtsgeb%C3%BChren%20%28GebV%20OG%29.md) | Verordnung über die Gerichtsgebühren | GebV OG | 1994-03-01 | 1994-03-01 |
 | [211.111](211.111%20Verordnung%20des%20Obergerichts%20betreffend%20Vorladungs-%2C%20Zustellungs-%20und%20Schreibgeb%C3%BChren.md) | Verordnung des Obergerichts betreffend Vorladungs-, Zustellungs- und Schreibgebühren |  | 1993-05-15 | 1993-05-15 |
 | [211.112](211.112%20Verordnung%20der%20obersten%20kantonalen%20Gerichte%20%C3%BCber%20das%20Inkasso%E2%80%A6%20%28Inkassoverordnung%20der%20obersten%20Gerichte%29.md) | Verordnung der obersten kantonalen Gerichte über das Inkasso von Gebühren und Kosten durch die Gerichte | Inkassoverordnung der obersten Gerichte | 2003-08-01 | 2003-08-01 |
