@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [613.41](613.41%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 1986-01-28 | 2001-01-01 |
+| [613.41](613.41%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Verrechnungssteuer.md) | Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |  | 1986-01-28 | 2006-01-01 ([SO GS 100, 48](https://bgs.so.ch/api/de/change_documents/file_dictionaries/300/pdf_file)) |
