@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [832.112.31](832.112.31%20Verordnung%20des%20EDI%20%C3%BCber%20Leistungen%20in%20der%20obligatorischen%E2%80%A6%20%28Krankenpflege-Leistungsverordnung%2C%20KLV%29.md) | Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) | KLV | 1996-01-01 | 2006-01-01 ([AS 2006 23](https://fedlex.data.admin.ch/eli/oc/2006/10)) |
 | [832.112.4](832.112.4%20Verordnung%20%C3%BCber%20die%20Beitr%C3%A4ge%20des%20Bundes%20zur%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28VPVK%29.md) | Verordnung vom 12. April 1995 über die Beiträge des Bundes zur Prämienverbilligung in der Krankenversicherung (VPVK) | VPVK | 1996-01-01 | 2003-01-01 ([AS 2002 3913](https://fedlex.data.admin.ch/eli/oc/2002/606)) |
 | [832.112.5](832.112.5%20Verordnung%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20f%C3%BCr%20Rentner%E2%80%A6%20%28VPVKEG%29.md) | Verordnung über die Prämienverbilligung in der Krankenversicherung für Rentner und Rentnerinnen, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen (VPVKEG) | VPVKEG | 2002-06-01 | 2006-01-01 ([AS 2005 6645](https://fedlex.data.admin.ch/eli/oc/2005/819)) |
+| [832.112.51](832.112.51%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Preisniveauindizes%20und%20die%20Minimalpr%C3%A4mien%202006%20f%C3%BCr%20den%20Anspruch%20auf%E2%80%A6.md) | Verordnung des EDI vom 13. Dezember 2005 über die Preisniveauindizes und die Minimalprämien 2006 für den Anspruch auf Prämienverbilligung in der Europäischen Gemeinschaft, in Island und in Norwegen |  | 2006-01-01 | 2006-01-01 ([AS 2006 61](https://fedlex.data.admin.ch/eli/oc/2006/11)) |
 | [832.14](832.14%20Bundesgesetz%20%C3%BCber%20die%20Anpassung%20der%20kantonalen%20Beitr%C3%A4ge%20f%C3%BCr%20die%20innerkantonalen%20station%C3%A4ren%E2%80%A6.md) | Bundesgesetz vom 21. Juni 2002 über die Anpassung der kantonalen Beiträge für die innerkantonalen stationären Behandlungen nach dem Bundesgesetz über die Krankenversicherung |  | 2002-01-01 | 2005-01-01 ([AS 2004 4373](https://fedlex.data.admin.ch/eli/oc/2004/665)) |
