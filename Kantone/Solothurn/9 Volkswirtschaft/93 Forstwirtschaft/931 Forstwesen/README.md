@@ -15,6 +15,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 2003-01-01 |
+| [931.11](931.11%20Waldgesetz%20%28WaGSO%29.md) | Waldgesetz | WaGSO | 1997-07-01 | 2006-01-01 ([SO GS 100, 260](https://bgs.so.ch/api/de/change_documents/file_dictionaries/366/pdf_file)) |
 | [931.12](931.12%20Waldverordnung%20%28WaVSO%29.md) | Waldverordnung | WaVSO | 1996-07-12 | 2003-01-01 ([SO GS 98, 63](https://bgs.so.ch/api/de/change_documents/file_dictionaries/117/pdf_file)) |
 | [931.13](931.13%20Abgaben%20und%20Beitr%C3%A4ge%20an%20gemeinwirtschaftliche%20Leistungen%20nach%20%C2%A7%2027%20Waldgesetz%20-%20Festlegung%E2%80%A6.md) | Abgaben und Beiträge an gemeinwirtschaftliche Leistungen nach § 27 Waldgesetz: Festlegung der Abgabesätze für das Jahr 2002 |  | 2002-01-01 | 2002-01-01 |
