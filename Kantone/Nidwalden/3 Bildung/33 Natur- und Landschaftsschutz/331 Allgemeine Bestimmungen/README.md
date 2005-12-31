@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [331.1](331.1%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28Naturschutzgesetz%29.md) | Gesetz über den Natur- und Landschaftsschutz | Naturschutzgesetz | 2004-07-01 | 2004-07-01 |
+| [331.11](331.11%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28Naturschutzverordnung%29.md) | Vollzugsverordnung zum Gesetz über den Natur- und Landschaftsschutz | Naturschutzverordnung | 2006-01-01 | 2006-01-01 |
+| [331.12](331.12%20Verordnung%20%C3%BCber%20Pflegebeitr%C3%A4ge%20in%20Schutzgebieten%20%28PSchV%29.md) | Verordnung über Pflegebeiträge in Schutzgebieten | PSchV | 2006-01-01 | 2006-01-01 |
