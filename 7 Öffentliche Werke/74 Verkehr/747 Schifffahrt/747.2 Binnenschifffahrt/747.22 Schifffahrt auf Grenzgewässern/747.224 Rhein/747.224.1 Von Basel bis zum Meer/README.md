@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,6 @@
 | [747.224.131](747.224.131%20Rheinschiffsuntersuchungsordnung%20%28RheinSchUO%29.md) | Rheinschiffsuntersuchungsordnung vom 18. Mai 1994 | RheinSchUO | 1995-01-01 | 2004-10-01 ([AS 2004 2969](https://fedlex.data.admin.ch/eli/oc/2004/368)) |
 | [747.224.131.2](747.224.131.2%20Rheinschiffuntersuchungsordnung.md) | Rheinschiffuntersuchungsordnung |  | 1995-10-01 | 2005-10-01 ([AS 2005 4537](https://fedlex.data.admin.ch/eli/oc/2005/587)) |
 | [747.224.132](747.224.132%20Verordnung%20%C3%BCber%20Sicherheitspersonal%20in%20der%20Fahrgastschifffahrt%20%28FSV%29.md) | Verordnung vom 25. November 2004 über Sicherheitspersonal in der Fahrgastschifffahrt (FSV) | FSV | 2006-01-01 | 2006-01-01 ([AS 2005 1829](https://fedlex.data.admin.ch/eli/oc/2005/303)) |
+| [747.224.132.1](747.224.132.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20Sicherheitspersonal%E2%80%A6.md) | Verordnung des UVEK vom 14. Februar 2005 über die Inkraftsetzung der Verordnung über Sicherheitspersonal in der Fahrgastschifffahrt |  | 2006-01-01 | 2006-01-01 ([AS 2005 1831](https://fedlex.data.admin.ch/eli/oc/2005/304)) |
 | [747.224.141](747.224.141%20Verordnung%20%C3%BCber%20die%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%20G%C3%BCter%20auf%20dem%20Rhein%20%28ADNR%29.md) | Verordnung vom 29. November 2001 über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) | ADNR | 2003-01-01 | 2005-01-01 ([AS 2004 3433](https://fedlex.data.admin.ch/eli/oc/2004/452)) |
 | [747.224.141.1](747.224.141.1%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Inkraftsetzung%20der%20Verordnung%20%C3%BCber%20die%20Bef%C3%B6rderung%20gef%C3%A4hrlicher%E2%80%A6%20%28ADNR%29.md) | Verordnung des UVEK vom 26. September 2002 über die Inkraftsetzung der Verordnung über die Beförderung gefährlicher Güter auf dem Rhein (ADNR) | ADNR | 2003-01-01 | 2005-01-01 ([AS 2004 3939](https://fedlex.data.admin.ch/eli/oc/2004/559)) |
