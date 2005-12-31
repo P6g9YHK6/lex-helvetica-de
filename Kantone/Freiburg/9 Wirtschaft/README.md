@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 126](https://img.shields.io/badge/Erlasse-126-A3261F)
+![Erlasse: 127](https://img.shields.io/badge/Erlasse-127-A3261F)
 
 ## Bereiche
 
@@ -13,5 +13,5 @@
 | [92](92%20Forstwesen/) | Forstwesen - Jagd - Fischerei | <details><summary>35 Erlasse, Inhalt anzeigen</summary>📂 <a href="92%20Forstwesen/921%20Forstwesen/">921</a> Forstwesen (7)<br>📂 <a href="92%20Forstwesen/922%20Jagd/">922</a> Jagd (16)<br>📂 <a href="92%20Forstwesen/923%20Fischerei/">923</a> Fischerei (12)</details> |
 | [93](93%20Industrie%20und%20Handwerksgewerbe/) | Industrie und Handwerksgewerbe | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="93%20Industrie%20und%20Handwerksgewerbe/931%20Ausbeutung%20von%20Bodensch%C3%A4tzen/">931</a> Ausbeutung von Bodenschätzen (2)</details> |
 | [94](94%20Handel/) | Handel | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="94%20Handel/940%20Allgemeine%20Bestimmungen/">940</a> Allgemeine Bestimmungen (5)<br>📂 <a href="94%20Handel/941%20Werbung/">941</a> Werbung (2)<br>📂 <a href="94%20Handel/942%20Preiskontrolle/">942</a> Preiskontrolle (1)<br>📂 <a href="94%20Handel/944%20Konsumentenschutz/">944</a> Konsumentenschutz (1)<br>📂 <a href="94%20Handel/946%20Spielapparate%20und%20Spielbanken/">946</a> Spielapparate und Spielbanken (3)<br>📂 <a href="94%20Handel/947%20Handel%20mit%20besonderen%20Waren/">947</a> Handel mit besonderen Waren (3)</details> |
-| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>12 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/951%20Tourismus/">951</a> Tourismus (1)<br>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (4)<br>📂 <a href="95%20Dienstleistungsgewerbe/953%20Kinogewerbe%20und%20Theater/">953</a> Kinogewerbe und Theater (2)<br>📂 <a href="95%20Dienstleistungsgewerbe/958%20Lotterien%2C%20Wetten%20und%20Spiele/">958</a> Lotterien, Wetten und Spiele (5)</details> |
+| [95](95%20Dienstleistungsgewerbe/) | Dienstleistungsgewerbe | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="95%20Dienstleistungsgewerbe/951%20Tourismus/">951</a> Tourismus (2)<br>📂 <a href="95%20Dienstleistungsgewerbe/952%20Gastgewerbe/">952</a> Gastgewerbe (4)<br>📂 <a href="95%20Dienstleistungsgewerbe/953%20Kinogewerbe%20und%20Theater/">953</a> Kinogewerbe und Theater (2)<br>📂 <a href="95%20Dienstleistungsgewerbe/958%20Lotterien%2C%20Wetten%20und%20Spiele/">958</a> Lotterien, Wetten und Spiele (5)</details> |
 | [96](96%20Kreditinstitute/) | Kreditinstitute | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📂 <a href="96%20Kreditinstitute/961%20Kantonalbank/">961</a> Kantonalbank (1)</details> |
