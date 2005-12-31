@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [817.022.104](817.022.104%20Verordnung%20des%20EDI%20%C3%BCber%20Speziallebensmittel.md) | Verordnung des EDI vom 23. November 2005 über Speziallebensmittel |  | 2006-01-01 | 2006-01-01 ([AS 2005 5953](https://fedlex.data.admin.ch/eli/oc/2005/797)) |
 | [817.022.105](817.022.105%20Verordnung%20des%20EDI%20%C3%BCber%20Speise%C3%B6l%2C%20Speisefett%20und%20daraus%20hergestellte%20Erzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Speiseöl, Speisefett und daraus hergestellte Erzeugnisse |  | 2006-01-01 | 2006-01-01 ([AS 2005 6009](https://fedlex.data.admin.ch/eli/oc/2005/798)) |
 | [817.022.106](817.022.106%20Verordnung%20des%20EDI%20%C3%BCber%20Speisepilze%20und%20Hefe.md) | Verordnung des EDI vom 23. November 2005 über Speisepilze und Hefe |  | 2006-01-01 | 2006-01-01 ([AS 2005 6017](https://fedlex.data.admin.ch/eli/oc/2005/799)) |
+| [817.022.107](817.022.107%20Verordnung%20des%20EDI%20%C3%BCber%20Obst%2C%20Gem%C3%BCse%20und%20daraus%20hergestellte%20Erzeugnisse.md) | Verordnung des EDI über Obst, Gemüse und daraus hergestellte Erzeugnisse |  | 2006-01-01 | 2006-01-01 ([AS 2005 6033](https://fedlex.data.admin.ch/eli/oc/2005/800)) |
 | [817.022.361](817.022.361%20Verordnung%20des%20EDI%20%C3%BCber%20die%20zul%C3%A4ssigen%20%C3%B6nologischen%20Verfahren%20und%20Behandlungen.md) | Verordnung des EDI vom 27. März 2002 über die zulässigen önologischen Verfahren und Behandlungen |  | 2002-05-01 | 2004-05-01 ([AS 2004 1107](https://fedlex.data.admin.ch/eli/oc/2004/124)) |
 | [817.041.1](817.041.1%20Verordnung%20des%20EDI%20%C3%BCber%20Materialien%20und%20Gegenst%C3%A4nde%20aus%20Kunststoff%20%28Kunststoffverordnung%2C%20KsV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Materialien und Gegenstände aus Kunststoff (Kunststoffverordnung, KsV) | KsV | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
