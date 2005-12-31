@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [423.11](423.11%20Gesetz%20%C3%BCber%20Denkmalpflege%2C%20Arch%C3%A4ologie%20und%20Kulturg%C3%BCterschutz%20%28Denkmalschutzgesetz%29.md) | Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz | Denkmalschutzgesetz | 2006-01-01 | 2006-01-01 |
 | [423.31](423.31%20Kantonsratsbeschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Burgliegenschaft%20in%20Zug%20sowie%20die%20Errichtung%20einer%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Übernahme der Burgliegenschaft in Zug sowie die Errichtung einer Stiftung für den Betrieb eines Museums in der Burg |  | 2005-02-26 | 2005-02-26 ([ZG 28/82](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
 | [423.311](423.311%20Satzungen%20der%20Stiftung%20%C2%ABMuseum%20in%20der%20Burg%20Zug%C2%BB.md) | Satzungen der Stiftung «Museum in der Burg Zug» |  | 2005-02-26 | 2005-02-26 ([ZG 28/83](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/88/pdf_file)) |
 | [423.31-A1](423.31-A1%20Kantonsratsbeschluss%20betreffend%20die%20%C3%9Cbernahme%20der%20Burgliegenschaft%20in%20Zug%E2%80%A6%20%28Anhang%20-%20Abtretungsvertrag%20%29.md) | Kantonsratsbeschluss betreffend die Übernahme der Burgliegenschaft in Zug sowie die Errichtung einer Stiftung für den Betrieb eines Museums in der Burg (Anhang: Abtretungsvertrag ) |  | 1974-11-21 | 1974-11-21 ([ZG 28/82](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/87/pdf_file)) |
