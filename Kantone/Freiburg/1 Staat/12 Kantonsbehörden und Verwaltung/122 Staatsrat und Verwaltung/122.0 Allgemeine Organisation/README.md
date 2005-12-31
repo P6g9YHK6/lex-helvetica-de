@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,8 @@
 | [122.0.1](122.0.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Staatsrates%20und%20der%20Verwaltung%20%28SVOG%29.md) | Gesetz über die Organisation des Staatsrates und der Verwaltung | SVOG | 2002-01-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
 | [122.0.12](122.0.12%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsbereiche%20der%20Direktionen%20des%20Staatsrats%20und%20der%20Staatskanzlei%20%28ZDirV%29.md) | Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei | ZDirV | 2003-01-01 | 2005-06-01 ([FR 2005_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2007/pdf_file)) |
 | [122.0.13](122.0.13%20Verordnung%20zur%20Bezeichnung%20der%20Verwaltungseinheiten%20der%20Direktionen%20des%20Staatsrats%E2%80%A6.md) | Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei |  | 2003-01-01 | 2005-07-01 ([FR 2005_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2189/pdf_file)) |
-| [122.0.17](122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md) | Verordnung über die Staatsratssitzungen | SRSVV | 1996-07-01 | 1996-07-01 |
+| [122.0.17](122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md) | Verordnung über die Staatsratssitzungen | SRSVV | 1996-07-01 | 2006-01-01 ([FR 2005_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2015/pdf_file)) |
+| [122.0.21](122.0.21%20Reglement%20%C3%BCber%20die%20Ausarbeitung%20der%20Erlasse%20%28AER%29.md) | Reglement über die Ausarbeitung der Erlasse | AER | 2006-01-01 | 2006-01-01 ([FR 2005_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2015/pdf_file)) |
 | [122.0.31](122.0.31%20Reglement%20der%20Konferenz%20der%20Generalsekret%C3%A4re.md) | Reglement der Konferenz der Generalsekretäre |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.4](122.0.4%20Gesetz%20zur%20Anpassung%20der%20kantonalen%20Gesetzgebung%20an%20das%20SVOG.md) | Gesetz zur Anpassung der kantonalen Gesetzgebung an das SVOG |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.52](122.0.52%20Verordnung%20%C3%BCber%20die%20Websites%20des%20Staates.md) | Verordnung über die Websites des Staates |  | 2005-07-01 | 2005-07-01 |
