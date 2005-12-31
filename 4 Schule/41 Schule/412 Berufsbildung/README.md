@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [412.101.220.18](412.101.220.18%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Industrielackiererin-Industrielackierer%20%282005%29.md) | Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Industrielackiererin/Industrielackierer |  | 2006-01-01 | 2006-01-01 ([AS 2006 367](https://fedlex.data.admin.ch/eli/oc/2006/58)) |
 | [412.101.220.19](412.101.220.19%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schreinerpraktikerin-Schreinerpraktiker%E2%80%A6%20%28EBA%29.md) | Verordnung des SBFI vom 1. Dezember 2005 über die berufliche Grundbildung Schreinerpraktikerin/Schreinerpraktiker mit eidgenössischem Berufsattest (EBA) |  | 2006-01-01 | 2006-01-01 ([AS 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
 | [412.101.220.26](412.101.220.26%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Gestalterin-Gestalter%20Werbetechnik%E2%80%A6%20%282005%29.md) | Verordnung des SBFI vom 20. Dezember 2005 über die berufliche Grundbildung Gestalterin/Gestalter Werbetechnik mit eidgenössischem Fähigkeitszeugnis |  | 2006-01-01 | 2006-01-01 ([AS 2006 581](https://fedlex.data.admin.ch/eli/oc/2006/79)) |
+| [412.101.220.27](412.101.220.27%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%282005%29.md) | Verordnung des SBFI vom 20. Dezember 2005 über die berufliche Grundbildung Hauswirtschaftspraktikerin/Hauswirtschaftspraktiker mit eidgenössischem Berufsattest |  | 2006-01-01 | 2006-01-01 ([AS 2006 583](https://fedlex.data.admin.ch/eli/oc/2006/80)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
