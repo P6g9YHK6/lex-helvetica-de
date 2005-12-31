@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20050701/de"
-version_date: "2005-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/de"
+version_date: "2006-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 12. Juli 2005)
+vom 12. Juni 1959 (Stand am 9. August 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -195,7 +195,7 @@ Abzüge
 
 <sup>1</sup> Vom Reineinkommen werden abgezogen:
 
-- a. 5000 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+- a.[^art_12-2] 5500 Franken für Ersatzpflichtige, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Ersatzpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
 - b. die Sozialabzüge nach den für das Ersatzjahr geltenden Bestimmungen für die direkte Bundessteuer;
 - c. die steuerbaren Leistungen, die der Ersatzpflichtige von der Militärversicherung, der Invalidenversicherung, der Schweizerischen Unfallversicherungsanstalt oder von einer andern öffentlichrechtlichen oder privatrechtlichen Unfall-, Kranken- oder Invalidenversicherung erhält;
 - d. die invaliditätsbedingten Kosten der Lebenshaltung, soweit der Ersatzpflichtige dafür von keiner öffentlichrechtlichen oder privatrechtlichen Versicherung Leistungen erhält.
@@ -203,6 +203,7 @@ Abzüge
 <sup>2</sup> Massgebend sind die Verhältnisse des Ersatzpflichtigen in der Veranlagungsperiode der Steuer, nach deren Grundlagen die Ersatzabgabe veranlagt wird. Wird die Ersatzabgabe aufgrund einer besonderen Ersatzabgabeerklärung veranlagt, so sind die Verhältnisse des Ersatzpflichtigen am Ende des Ersatzjahres massgebend.
 
 [^art_12-1]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_12-2]: Fassung gemäss Art. 1 der V des EFD vom 14. Juli 2005 über die Anpassung des Abzugs für verheiratete und ihnen gleichgestellte Ersatzpflichtige bei der Wehrpflichtersatzabgabe, in Kraft seit 1. Jan. 2006 (AS 2005 3585). Sie ist erstmals anwendbar auf das Ersatzjahr 2006 (Art. 2 der genannten V). 
 
 ## Dritter Abschnitt: Berechnung der Ersatzabgabe
 
@@ -567,29 +568,27 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 
 ### Art. 39 <a id="art-39"></a>
 
-<sup>1</sup> Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.<sup>101</sup>
+<sup>1</sup> Wer den Militärdienst nachholt, den er im Ersatzjahr bei altersgemässer Einteilung hätte leisten müssen, hat Anspruch auf Rückerstattung der für das Ersatzjahr bezahlten Ersatzabgabe. Wer den Zivildienst nachholt, den er im Ersatzjahr hätte leisten müssen, hat ebenfalls Anspruch auf Rückerstattung der entsprechenden Ersatzabgabe, nachdem er sämtliche ordentlichen Einsätze geleistet hat.[^art_39-1]
 
-<sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.<sup>102</sup>
+<sup>2</sup> Die Ersatzabgabe wegen verspätet geleisteter Rekrutenschule wird zurückerstattet, sobald die inzwischen aufgelaufene ordentliche Dienstleistungspflicht erfüllt ist.[^art_39-2]
 
-<sup>3</sup> Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.[^art_39-1]
+<sup>3</sup> Der Anspruch ist bei der Behörde für die Wehrpflichtersatzabgabe des Kantons geltend zu machen, für welchen die Ersatzabgabe erhoben wurde. Der Entscheid dieser Behörde kann nach den Artikeln 30 und 31 angefochten werden.[^art_39-3]
 
-<sup>4</sup> Der Anspruch verjährt fünf Jahre nach Ablauf der Wehrpflicht.[^art_39-2]
+<sup>4</sup> Der Anspruch verjährt fünf Jahre nach Ablauf der Wehrpflicht.[^art_39-4]
 
-<sup>5</sup> Auf Rückerstattungsbeträgen wird kein Zins vergütet.[^art_39-3]
+<sup>5</sup> Auf Rückerstattungsbeträgen wird kein Zins vergütet.[^art_39-5]
 
-[^art_39-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
-[^art_39-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
-[^art_39-3]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_39-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
+[^art_39-2]: Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_39-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ## Achter Abschnitt: Strafbestimmungen
 
 ### Art. 40 Abgabebetrug[^art_40-1] <a id="art-40"></a>
 
 Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde herstellt oder eine von einem andern hergestellte Urkunde dieser Art zur Täuschung gebraucht, um eine Ersatzabgabe hinterziehen oder sich oder einem andern sonst einen unrechtmässigen geldwerten Vorteil verschaffen zu können, wird mit Gefängnis oder mit Busse bestraft.
-
-<sup>101</sup> Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0).
-
-<sup>102</sup> Aufgehoben durch Ziff. I des BG vom 22. Juni 1979 (AS 1979 1733; BBl 1978 II 913). Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
 
 [^art_40-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 
@@ -605,7 +604,9 @@ Wer eine Urkunde fälscht oder verfälscht oder eine inhaltlich unwahre Urkunde 
 
 <sup>5</sup> Der Ersatzpflichtige hat die zu Unrecht nicht erhobene oder zu Unrecht zurückerstattete oder erlassene Ersatzabgabe ohne Rücksicht auf die Strafbarkeit einer bestimmten Person nachzubezahlen. Die Nachforderung wird durch Veranlagungsverfügung geltend gemacht, unter Vorbehalt von Einsprache und Beschwerde.
 
-### Art. 42<sup>107</sup> <a id="art-42"></a>
+### Art. 42[^art_42-1] <a id="art-42"></a>
+
+[^art_42-1]: Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730). 
 
 ### Art. 43 Ordnungswidrigkeiten <a id="art-43"></a>
 
@@ -613,21 +614,17 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### Art. 44 Verfolgung und Beurteilung <a id="art-44"></a>
 
-<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247– 253 und 258–278<sup>bis</sup> des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934<sup>108</sup>.<sup>109</sup>
+<sup>1</sup> Verfolgung und Beurteilung der Widerhandlungen gegen dieses Gesetz obliegen den Behörden des Veranlagungskantones; sie richten sich nach den Artikeln 247– 253 und 258–278<sup>bis</sup> des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_44-1].[^art_44-2]
 
-<sup>2</sup> Für die Beurteilung ist die kantonale Behörde für die Wehrpflichtersatzabgabe zuständig, wenn die Voraussetzungen für die Verhängung einer Freiheitsstrafe nicht erfüllt sind. Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten der ordentlichen Strafverfolgungsbehörde.[^art_44-1]
+<sup>2</sup> Für die Beurteilung ist die kantonale Behörde für die Wehrpflichtersatzabgabe zuständig, wenn die Voraussetzungen für die Verhängung einer Freiheitsstrafe nicht erfüllt sind. Hält sie diese Voraussetzungen für gegeben, so überweist sie die Akten der ordentlichen Strafverfolgungsbehörde.[^art_44-3]
 
 <sup>3</sup> Die Verwaltung hat die Strafverfügung dem Beschuldigten schriftlich zu eröffnen und ihn darauf hinzuweisen, dass er innert 30 Tagen nach der Eröffnung bei ihr die gerichtliche Beurteilung verlangen kann.
 
 <sup>4</sup> Wird die gerichtliche Beurteilung rechtzeitig verlangt, so überweist die Verwaltung die Akten dem Strafrichter. Wird die gerichtliche Beurteilung nicht rechtzeitig verlangt, so steht die Strafverfügung einem rechtskräftigen Urteil gleich.
 
-<sup>107</sup> Aufgehoben durch Ziff. I des BG vom 17. Juni 1994 (AS 1994 2777; BBl 1993 II 730).
-
-<sup>108</sup> SR 312.0
-
-<sup>109</sup> Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730).
-
-[^art_44-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
+[^art_44-1]: SR 312.0 
+[^art_44-2]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
+[^art_44-3]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
 ## Neunter Abschnitt: Abrechnung mit dem Bund
 
@@ -671,7 +668,7 @@ Die Verwendung von Urkunden in einem Verfahren, das in Anwendung dieses Gesetzes
 - a. das Bundesgesetz vom 28. Juni 1878[^art_48-1] betreffend den Militärpflichtersatz;
 - b. das Bundesgesetz vom 29. März 1901[^art_48-2] betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
 - c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
-- d. Artikel 166 der Militärorganisation[^art_48-4].
+- d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
 
 [^art_48-1]: [BS 5 157] 
 [^art_48-2]: [BS 5 162] 
@@ -722,6 +719,6 @@ IV
 [^schlussbestimmungen_der_änderung_vom_17_-1]: AS 1994 2777; BBl 1993 II 730 
 [^schlussbestimmungen_der_änderung_vom_17_-2]: Anwendbar erstmals auf das Jahr 1995 (Art. 1 der V vom 9. Nov. 1994 – SR 661.0). 
 
-Datum des Inkrafttretens: 1. Januar 1960122
+Datum des Inkrafttretens: 1. Januar 1960123
 
-<sup>122</sup> BRB vom 14. Dez. 1959 (AS 1959 2051) 
+<sup>123</sup> BRB vom 14. Dez. 1959 (AS 1959 2051) 
