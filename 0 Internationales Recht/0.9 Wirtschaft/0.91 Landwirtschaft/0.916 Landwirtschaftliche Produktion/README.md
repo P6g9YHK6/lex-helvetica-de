@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.916.026.81](0.916.026.81%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%20mit%20landwirtschaftlichen%20Erzeugnissen%20%281999%29.md) | Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte) |  | 2002-06-01 | 2006-01-01 ([AS 2006 1893](https://fedlex.data.admin.ch/eli/oc/2006/296)) |
+| [0.916.026.811](0.916.026.811%20Beschluss%20Nr.%203-2005%20des%20mit%20dem%20Abkommen%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%C3%BCber%20den%20Handel%E2%80%A6%20%282005%29.md) | Beschluss Nr. 3/2005 vom 19. Dezember 2005 des mit dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen eingesetzten Gemischten Ausschusses für Landwirtschaft über die Anpassung der Anhänge 1 und 2 des Abkommens |  | 2006-01-01 | 2006-01-01 ([AS 2006 1893](https://fedlex.data.admin.ch/eli/oc/2006/296)) |
 | [0.916.051.41](0.916.051.41%20Vereinbarung%20in%20Form%20eines%20Notenaustauschs%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20zur%20Regelung%E2%80%A6%20%282003%29.md) | Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen) |  | 2003-12-23 | 2003-12-23 ([AS 2004 905](https://fedlex.data.admin.ch/eli/oc/2004/103)) |
 | [0.916.111.311](0.916.111.311%20Internationales%20Getreideabkommen%20von%201995%20%281994%29.md) | Internationales Getreideabkommen von 1995 |  | 1995-07-01 | 2005-07-01 ([AS 2005 2597](https://fedlex.data.admin.ch/eli/oc/2005/446)) |
 | [0.916.113.1](0.916.113.1%20Internationales%20Zucker-%C3%9Cbereinkommen%20von%201992%20%281992%29.md) | Internationales Zucker-Übereinkommen von 1992 vom 20. März 1992 (mit Anhang) |  | 1993-01-20 | 2005-06-09 ([AS 2005 2643](https://fedlex.data.admin.ch/eli/oc/2005/458)) |
