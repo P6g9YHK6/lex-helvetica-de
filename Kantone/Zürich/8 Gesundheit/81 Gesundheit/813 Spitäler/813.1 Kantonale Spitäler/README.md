@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,9 +10,11 @@
 |---|---|---|---|---|
 | [813.11](813.11%20Verordnung%20%C3%BCber%20die%20kantonalen%20Krankenh%C3%A4user%20%28VPS%29.md) | Verordnung über die kantonalen Krankenhäuser | VPS | 2004-01-01 | 2004-01-01 |
 | [813.111](813.111%20Verordnung%20%C3%BCber%20Leistungen%20und%20Geb%C3%BChren%20der%20kantonalen%20Spit%C3%A4ler%20%28Taxordnung%29.md) | Verordnung über Leistungen und Gebühren der kantonalen Spitäler | Taxordnung | 2005-01-01 | 2005-01-01 |
+| [813.111.1](813.111.1%20Verordnung%20der%20Gesundheitsdirektion%20%C3%BCber%20den%20Vollzug%20der%20Taxordnung%20der%20kantonalen%20Spit%C3%A4ler%20%28VVo%20TaxO%29.md) | Verordnung der Gesundheitsdirektion über den Vollzug der Taxordnung der kantonalen Spitäler | VVo TaxO | 2006-01-01 | 2006-01-01 |
 | [813.114](813.114%20Verordnung%20%C3%BCber%20die%20F%C3%BChrungsstruktur%20des%20Universit%C3%A4tsspitals%20Z%C3%BCrich.md) | Verordnung über die Führungsstruktur des Universitätsspitals Zürich |  | 2002-01-01 | 2002-01-01 |
 | [813.114.1](813.114.1%20Verordnung%20%C3%BCber%20die%20F%C3%BChrungsstruktur%20der%20Psychiatrischen%20Universit%C3%A4tsklinik%20Z%C3%BCrich.md) | Verordnung über die Führungsstruktur der Psychiatrischen Universitätsklinik Zürich |  | 2005-10-01 | 2005-10-01 |
 | [813.115](813.115%20Verordnung%20%C3%BCber%20die%20Aufsichtskommissionen%20der%20kantonalen%20Krankenh%C3%A4user.md) | Verordnung über die Aufsichtskommissionen der kantonalen Krankenhäuser |  | 2003-07-01 | 2003-07-01 |
 | [813.116](813.116%20Allgemeine%20Hausordnung%20f%C3%BCr%20die%20kantonalen%20Krankenh%C3%A4user.md) | Allgemeine Hausordnung für die kantonalen Krankenhäuser |  | 1980-05-01 | 1980-05-01 |
 | [813.118](813.118%20Verf%C3%BCgung%20der%20Direktion%20des%20Gesundheitswesens%20%C3%BCber%20die%20Personalaussch%C3%BCsse%E2%80%A6%20%28Personalausschussverf%C3%BCgung%29.md) | Verfügung der Direktion des Gesundheitswesens über die Personalausschüsse in den kantonalen Krankenhäusern | Personalausschussverfügung | 1999-07-01 | 1999-07-01 |
+| [813.121](813.121%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Staatsbeitr%C3%A4gen%20im%20Gesundheitswesen.md) | Verordnung über die Pauschalierung von Staatsbeiträgen im Gesundheitswesen |  | 2006-01-01 | 2006-01-01 |
 | [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2005-01-01 |
