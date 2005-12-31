@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [953.100](953.100%20Gesetz%20betreffend%20Organisation%20und%20Verwaltung%20der%20Basler%20Verkehrs-Betriebe%20%28BVB%2C%20BVB-OG%29.md) | Gesetz betreffend Organisation und Verwaltung der Basler Verkehrs-Betriebe (BVB) | BVB-OG | 2000-07-01 | 2000-07-01 |
+| [953.100](953.100%20Organisationsgesetz%20der%20Basler%20Verkehrs-Betriebe%20%28BVB-OG%29.md) | Organisationsgesetz der Basler Verkehrs-Betriebe | BVB-OG | 2000-07-01 | 2006-01-01 |
 | [953.800](953.800%20Vereinbarung%20%C3%BCber%20die%20Basler%20Verkehrs-Betriebe%20und%20die%20BLT%20Baselland%20Transport%20AG.md) | Vereinbarung über die Basler Verkehrs-Betriebe und die BLT Baselland Transport AG |  | 1995-01-01 | 1995-01-01 |
 | [953.820](953.820%20Vertrag%20zwischen%20den%20Basler%20Verkehrs-Betrieben%20%28BVB%29%20und%20der%20Trambahngesellschaft%20Basel-Aesch%20AG%20%E2%80%A6.md) | Vertrag zwischen den Basler Verkehrs-Betrieben (BVB) und der Trambahngesellschaft Basel-Aesch AG , nachstehend TBA genannt |  | 1970-01-01 | 1970-01-01 |
 | [953.840](953.840%20Vertrag%20zwischen%20den%20Basler%20Verkehrs-Betrieben%20%28BV%29%20und%20der%20BLT%20Baselland%20Transport%20AG%20%28BLT%29%E2%80%A6.md) | Vertrag zwischen den Basler Verkehrs-Betrieben (BV) und der BLT Baselland Transport AG (BLT) betreffend den Betrieb auf den Teilstrecken Basel-Aeschenplatz–Kantonsgrenze–Ruchfeld |  | 1975-01-01 | 1975-01-01 |
