@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
 
 ## Erlasse
 
@@ -12,7 +12,6 @@
 | [817.02](817.02%20Lebensmittel-%20und%20Gebrauchsgegenst%C3%A4ndeverordnung%20%28LGV%29.md) | Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV) | LGV | 2006-01-01 | 2006-01-01 ([AS 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.021.22](817.021.22%20Verordnung%20des%20EDI%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 27. März 2002 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 2002-05-01 | 2005-03-01 ([AS 2005 1065](https://fedlex.data.admin.ch/eli/oc/2005/137)) |
 | [817.021.23](817.021.23%20Verordnung%20des%20EDI%20%C3%BCber%20Fremd-%20und%20Inhaltsstoffe%E2%80%A6%20%28Fremd-%20und%20Inhaltsstoffverordnung%2C%20FIV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV) | FIV | 1995-07-01 | 2006-01-01 ([AS 2005 5749](https://fedlex.data.admin.ch/eli/oc/2005/793)) |
-| [817.021.55](817.021.55%20N%C3%A4hrwertverordnung%20des%20EDI%20%28NwV%29.md) | Nährwertverordnung des EDI vom 26. Juni 1995 (NwV) | NwV | 1995-07-01 | 2004-07-01 ([AS 2004 3043](https://fedlex.data.admin.ch/eli/oc/2004/392)) |
 | [817.022.101](817.022.101%20Verordnung%20des%20EDI%20%C3%BCber%20Zuckerarten%2C%20s%C3%BCsse%20Lebensmittel%20und%20Kakaoerzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse |  | 2006-01-01 | 2006-01-01 ([AS 2005 5909](https://fedlex.data.admin.ch/eli/oc/2005/794)) |
 | [817.022.102](817.022.102%20Verordnung%20des%20EDI%20%C3%BCber%20Trink-%2C%20Quell-%20und%20Mineralwasser.md) | Verordnung des EDI vom 23. November 2005 über Trink-, Quell- und Mineralwasser |  | 2006-01-01 | 2006-01-01 ([AS 2005 5929](https://fedlex.data.admin.ch/eli/oc/2005/795)) |
 | [817.022.103](817.022.103%20Verordnung%20des%20EDI%20%C3%BCber%20Suppen%2C%20Gew%C3%BCrze%20und%20Essig.md) | Verordnung des EDI vom 23. November 2005 über Suppen, Gewürze und Essig |  | 2006-01-01 | 2006-01-01 ([AS 2005 5941](https://fedlex.data.admin.ch/eli/oc/2005/796)) |
