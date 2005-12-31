@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -20,8 +20,11 @@
 | [165.212](165.212%20Beschluss%20%C3%BCber%20den%20Umwandlungssatz%20f%C3%BCr%20die%20Altersrente.md) | Beschluss über den Umwandlungssatz für die Altersrente |  | 2004-08-25 | 2004-08-25 |
 | [165.111_Anhang](165.111_Anhang%20Vollzugsverordnung%20zum%20Personalgesetz%20%28Anhang%20-%20Kompetenzenregelung%2C%20Personalverordnung%29.md) | Vollzugsverordnung zum Personalgesetz (Anhang: Kompetenzenregelung) | Personalverordnung | 1999-01-01 | 1999-01-01 |
 | [165.113_Anhang_1](165.113_Anhang_1%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 1: Elemente und Merkmale für die Funktionsbewertung) | Entlöhnungsverordnung, EntlV | 1999-01-01 | 1999-01-01 |
+| [165.113_Anhang_2](165.113_Anhang_2%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Anhang%202%20-%20Lohnb%C3%A4nder%2C%20Entl%C3%B6hnungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 2: Lohnbänder) | Entlöhnungsverordnung | 2006-01-01 | 2006-01-01 |
+| [165.113_Anhang_3](165.113_Anhang_3%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Anhang%203%20-%20Leistungslohnb%C3%A4nder%2C%20Entl%C3%B6hnungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 3: Leistungslohnbänder) | Entlöhnungsverordnung | 2006-01-01 | 2006-01-01 |
 | [165.113_Anhang_4](165.113_Anhang_4%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 4: Erklärungen zu den Leistungslohnbändern, zur Lohnentwicklungsmatrix und zur Lohnabrechnung) | Entlöhungsverordnung | 2004-01-01 | 2004-01-01 |
 | [165.113_Anhang_5](165.113_Anhang_5%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%20das%20Lohnsystem%E2%80%A6%20%28Entl%C3%B6hnungsverordnung%2C%20EntlV%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 5: Bezugsformen für Anerkennungsprämien) | Entlöhnungsverordnung, EntlV | 2002-01-01 | 2002-01-01 |
 | [165.113_Anhang_6](165.113_Anhang_6%20Vollzugsverordnung%20zum%20Personalgesetz%20betreffend%E2%80%A6%20%28Anhang%206%20-%20Inkonvenienzzulagen%2C%20Entl%C3%B6hnungsverordnung%29.md) | Vollzugsverordnung zum Personalgesetz betreffend das Lohnsystem und die Entlöhnung (Anhang 6: Inkonvenienzzulagen) | Entlöhnungsverordnung | 2004-01-01 | 2004-01-01 |
 | [165.117_Anhang_1](165.117_Anhang_1%20Vollzugsverordnung%E2%80%A6%20%28Anhang%201%20-%20Berufliche%20T%C3%A4tigkeiten%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 1: Berufliche Tätigkeiten) | Lehrpersonalverordnung | 2004-08-01 | 2004-08-01 |
+| [165.117_Anhang_2](165.117_Anhang_2%20Vollzugsverordnung%20%C3%BCber%20die%20Unterrichtsverpflichtung%E2%80%A6%20%28Anhang%202%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 2) | Lehrpersonalverordnung | 2006-01-01 | 2006-01-01 |
 | [165.117_Anhang_3](165.117_Anhang_3%20Vollzugsverordnung%E2%80%A6%20%28Anhang%203%20-%20Lohnentwicklungsindex%2C%20Lehrpersonalverordnung%29.md) | Vollzugsverordnung über die Unterrichtsverpflichtung und die Entlöhnung der Lehrpersonen (Anhang 3: Lohnentwicklungsindex) | Lehrpersonalverordnung | 2001-01-01 | 2001-01-01 |
