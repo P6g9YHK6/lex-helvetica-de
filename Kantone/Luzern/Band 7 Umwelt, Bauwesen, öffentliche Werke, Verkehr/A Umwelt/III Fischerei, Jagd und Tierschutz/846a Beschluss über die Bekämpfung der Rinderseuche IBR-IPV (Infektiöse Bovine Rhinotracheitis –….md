@@ -3,7 +3,7 @@ canton: "LU"
 nr: "846a"
 title: "Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)"
 link: "https://www.lexfind.ch/fe/de/tol/11076"
-version_date: "1983-01-01"
+version_date: "2006-01-01"
 type: "Anderes"
 in_force_since: "1983-01-01"
 source_format: "pdf"
@@ -11,15 +11,11 @@ source_format: "pdf"
 
 # Beschluss über die Bekämpfung der Rinderseuche IBR-IPV (Infektiöse Bovine Rhinotracheitis – Infektiöse Pustulöse Vulvovaginitis)
 
-\* vom 27. Dezember 1982
+vom 27. Dezember 1982<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966  und Art. 42a und 62.3 der Tierseuchenverordnung vom 15.
-
-<sup>1</sup>
-
-Dezember 1967, in der Fassung vom 7. Juli 1982<sup>2</sup> ,
+gestützt auf Art. 9 des Tierseuchengesetzes vom 1. Juli 1966 <sup>1</sup>    und Art. 42a und 62.3 der Tierseuchenverordnung vom 15. Dezember 1967, in der Fassung vom 7. Juli 1982 <sup>2</sup>   ,
 
 auf Antrag des Sanitätsdepartementes,
 
@@ -29,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Die Milchviehbestände sind jährlich zweimal durch serologische Untersuchung von Kannenmilchproben auf IBR-IPV-Infektionen zu kontrollieren.
 
-<sup>2</sup> Das Kantonale Laboratorium untersucht die Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
+<sup>2</sup> Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz <sup>2a</sup>    untersucht die Kannenmilchproben, die durch die Ortsexperten in den Milchannahmestellen erhoben werden, und meldet die Befunde dem Kantonstierarzt.
 
 <sup>3</sup> Der Kantonstierarzt beauftragt den Kontrolltierarzt, verdächtige und verseuchte Bestände blutserologisch zu untersuchen.
 
@@ -41,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Kontrolltierarzt im Sinne dieser Verordnung ist der mit der Bekämpfung der Tuberkulose und der Brucellose amtlich beauftragte Tierarzt.
 
-<sup>2</sup> Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung<sup>3</sup>  erfüllt sind.
+<sup>2</sup> Der Kontrolltierarzt stellt auf Verlangen des Tierhalters Zeugnisse aus für Tiere aus IBR-IPV-frei anerkannten Beständen, sofern die Bedingungen gemäss Art. 42a.3 der Tierseuchenverordnung <sup>3</sup>    erfüllt sind.
 
 ## § 3 Zeugnisse für neueingestellte Tiere <a id="art-3"></a>
 
@@ -69,14 +65,24 @@ beschliesst:
 
 ## § 7 Strafbestimmungen <a id="art-7"></a>
 
-Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47, 48 und 50 des Tierseuchengesetzes
+Wer den Vorschriften dieses Beschlusses zuwiderhandelt, wird gemäss den Strafbestimmungen der Art. 47, 48 und 50 des Tierseuchengesetzes <sup>4</sup>    bestraft.
 
-<sup>4</sup> bestraft.
+## § 8 Inkrafttreten <a id="art-8"></a>
 
-Dieser Beschluss tritt am 1. Januar 1983 in Kraft. Er ist zu veröffentlichen.
+Dieser Beschluss tritt am 1. Januar 1983 in Kraft. Er ist zu veröffentlichen. Luzern, 27. Dezember 1982
 
 Im Namen des Regierungsrates
 
 Der Schultheiss: Gut
 
-Der Staatsschreiber: Schwegler
+Der Staatsschreiber: Schwegler * G 1983 44. Vom Bundesrat am 3. Februar 1983 genehmigt.
+
+1 SR 916.40
+
+2 SR 916.401
+
+2a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+
+3 SR 916.401
+
+4 SR 916.40

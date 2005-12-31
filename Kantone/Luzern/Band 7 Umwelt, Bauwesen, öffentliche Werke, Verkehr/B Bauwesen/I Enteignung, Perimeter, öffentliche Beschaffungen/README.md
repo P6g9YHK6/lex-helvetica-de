@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [730](730%20Enteignungsgesetz%20%28EntG%29.md) | Enteignungsgesetz | EntG | 2006-01-01 | 2006-01-01 |
 | [731](731%20Beschluss%20betreffend%20Vollziehung%20der%20Art.%2015%20und%2095%2C%20Absatz%202%2C%20des%20Bundesgesetzes%E2%80%A6.md) | Beschluss betreffend Vollziehung der Art. 15 und 95, Absatz 2, des Bundesgesetzes über die Enteignung vom 20. Juni 1930 |  | 1971-03-18 | 1971-03-19 |
 | [732](732%20Verordnung%20%C3%BCber%20Grundeigent%C3%BCmer-Beitr%C3%A4ge%20an%20%C3%B6ffentliche%20Werke%20%28Perimeterverordnung%29.md) | Verordnung über Grundeigentümer-Beiträge an öffentliche Werke | Perimeterverordnung | 2005-01-01 | 2005-01-01 |
 | [734](734%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Beschaffungen%20%28VIV%C3%B6B%29.md) | Verordnung zum Gesetz über die öffentlichen Beschaffungen | VIVöB | 2004-11-30 | 2004-11-30 |
