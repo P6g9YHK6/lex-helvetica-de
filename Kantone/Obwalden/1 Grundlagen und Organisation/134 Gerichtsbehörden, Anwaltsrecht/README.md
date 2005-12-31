@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [134.1](134.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation%20%28GOG%29.md) | Gesetz über die Gerichtsorganisation | GOG | 2006-01-01 | 2006-01-01 |
 | [134.111](134.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Inkraftsetzung%20der%20Gerichtsorganisationsgesetzgebung.md) | Ausführungsbestimmungen über die Inkraftsetzung der Gerichtsorganisationsgesetzgebung |  | 1997-02-04 | 1997-02-15 ([OW OGS 1997, 064 - LB XXIV, 255](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/1338/pdf_file)) |
 | [134.12](134.12%20Verordnung%20%C3%BCber%20die%20Aufgabenbereiche%20der%20Kantonsgerichtspr%C3%A4sidien.md) | Verordnung über die Aufgabenbereiche der Kantonsgerichtspräsidien |  | 2002-07-01 | 2002-07-01 |
 | [134.13](134.13%20Verordnung%20%C3%BCber%20die%20W%C3%A4hlbarkeitsvoraussetzungen%20f%C3%BCr%20Gerichtsbeh%C3%B6rden%20%28VWG%29.md) | Verordnung über die Wählbarkeitsvoraussetzungen für Gerichtsbehörden | VWG | 1997-02-15 | 1997-02-15 |
