@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [40.1111](40.1111%20Baugesetz%20des%20Kantons%20Uri%20%28PBG%29.md) | Baugesetz des Kantons Uri | PBG | 1997-01-01 | 1997-01-01 |
+| [40.1111](40.1111%20Baugesetz%20des%20Kantons%20Uri%20%28PBG%29.md) | Baugesetz des Kantons Uri | PBG | 1997-01-01 | 2006-01-01 |
