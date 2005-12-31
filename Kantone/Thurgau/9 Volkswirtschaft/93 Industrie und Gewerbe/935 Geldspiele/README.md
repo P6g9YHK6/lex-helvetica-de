@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [935.5](935.5%20Lotterien/) | Lotterien. Wetten | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.5%20Lotterien/935.51%20Lotteriegesetz.md">935.51</a> Lotteriegesetz<br>📄 <a href="935.5%20Lotterien/935.53%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md">935.53</a> Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien</details> |
+| [935.5](935.5%20Lotterien/) | Lotterien. Wetten | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="935.5%20Lotterien/935.51%20Lotteriegesetz.md">935.51</a> Lotteriegesetz<br>📄 <a href="935.5%20Lotterien/935.53%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md">935.53</a> Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien<br>📄 <a href="935.5%20Lotterien/935.54%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6.md">935.54</a> Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten</details> |
