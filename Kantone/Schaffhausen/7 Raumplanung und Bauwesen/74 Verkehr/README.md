@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [741.031](741.031%20Verordnung%20%C3%BCber%20Ordnungsbussen%20im%20Strassenverkehr.md) | Verordnung über Ordnungsbussen im Strassenverkehr |  | 2001-01-01 | 2001-01-01 |
 | [741.100](741.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Strassenverkehr.md) | Einführungsgesetz zum Bundesgesetz über den Strassenverkehr |  | 2004-09-01 | 2004-09-01 |
 | [743.100](743.100%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Gesetz über die Förderung des öffentlichen Verkehrs |  | 2006-01-01 | 2006-01-01 |
+| [743.101](743.101%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20des%20%C3%B6ffentlichen%20Verkehrs.md) | Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs |  | 2006-01-01 | 2006-01-01 |
 | [744.100](744.100%20Gesetz%20%C3%BCber%20die%20Regionalen%20Verkehrsbetriebe%20Schaffhausen.md) | Gesetz über die Regionalen Verkehrsbetriebe Schaffhausen |  | 2001-05-01 | 2001-05-01 |
 | [744.115](744.115%20Verordnung%20%C3%BCber%20das%20Bewilligungsverfahren%20nach%20der%20Verordnung%E2%80%A6.md) | Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderungskonzession |  | 2004-01-01 | 2004-01-01 |
 | [747.201](747.201%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Schifffahrtsrechts%20im%20Kanton%20Schaffhausen%20%28Schifffahrtsverordnung%29.md) | Verordnung über den Vollzug des Schifffahrtsrechts im Kanton Schaffhausen | Schifffahrtsverordnung | 2001-01-01 | 2001-01-01 |
