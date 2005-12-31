@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [923.11](923.11%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2003-05-01 | 2003-05-01 |
 | [923.111](923.111%20Verordnung%20%C3%BCber%20die%20Fischerei%20%28FiV%29.md) | Verordnung über die Fischerei | FiV | 2004-01-01 | 2004-01-01 |
+| [923.111.1](923.111.1%20Direktionsverordnung%20%C3%BCber%20die%20Fischerei%20%28FiDV%29.md) | Direktionsverordnung über die Fischerei | FiDV | 2006-01-01 | 2006-01-01 |
