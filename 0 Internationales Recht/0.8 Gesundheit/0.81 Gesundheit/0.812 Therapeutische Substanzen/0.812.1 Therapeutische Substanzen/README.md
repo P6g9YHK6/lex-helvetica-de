@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [0.812.121.03](0.812.121.03%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20den%20unerlaubten%20Verkehr%20mit%20Bet%C3%A4ubungsmitteln%E2%80%A6%20%281988%29.md) | Übereinkommen vom 20. Dezember 1988 der Vereinten Nationen gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen (mit Anlage) |  | 2005-12-13 | 2005-12-13 ([AS 2006 531](https://fedlex.data.admin.ch/eli/oc/2006/76)) |
 | [0.812.121.1](0.812.121.1%20Protokoll%20%C3%BCber%20die%20Aufhebung%20der%20%C3%9Cbereinkommen%20von%20Br%C3%BCssel%20betreffend%20Vereinheitlichung%E2%80%A6%20%281952%29.md) | Protokoll vom 20. Mai 1952 über die Aufhebung der Übereinkommen von Brüssel betreffend Vereinheitlichung der Vorschriften für die stark wirkenden Arzneimittel |  | 1953-03-10 | 1953-03-10 ([AS 1953 485](https://fedlex.data.admin.ch/eli/oc/1953/485_481_497)) |
 | [0.812.121.2](0.812.121.2%20Internationales%20Opium-Abkommen%20%28mit%20vier%20Prot.%29.md) | Internationales Opium-Abkommen vom 23. Januar 1912 (mit vier Prot.) |  | 1925-01-15 | 1971-09-01 ([AS 1971 1607](https://fedlex.data.admin.ch/eli/oc/1971/1607_1607_1607)) |
+| [0.812.121.3](0.812.121.3%20Protokoll%20zur%20Beschr%C3%A4nkung%20und%20Regelung%20des%20Mohnanbaus%2C%20der%20Erzeugung%20und%20Verwendung%20von%20Opium%E2%80%A6%20%281953%29.md) | Protokoll vom 23. Juni 1953 zur Beschränkung und Regelung des Mohnanbaus, der Erzeugung und Verwendung von Opium sowie des internationalen Handels und des Grosshandels damit |  | 1963-03-08 | 2006-01-01 ([AS 1963 1099](https://fedlex.data.admin.ch/eli/oc/1963/1099_1107_1147)) |
 | [0.812.121.4](0.812.121.4%20Internationales%20Abkommen%20%C3%BCber%20die%20Bet%C3%A4ubungsmittel%20%281925%29.md) | Internationales Abkommen vom 19. Februar 1925 über die Betäubungsmittel |  | 1929-07-02 | 1971-09-01 ([AS 1971 1611](https://fedlex.data.admin.ch/eli/oc/1971/1611_1611_1611)) |
 | [0.812.121.5](0.812.121.5%20Abkommen%20zur%20Beschr%C3%A4nkung%20der%20Herstellung%20und%20zur%20Regelung%20der%20Verteilung%20der%20Bet%C3%A4ubungsmittel%20%281931%29.md) | Abkommen vom 13. Juli 1931 zur Beschränkung der Herstellung und zur Regelung der Verteilung der Betäubungsmittel |  | 1933-07-09 | 2004-05-07 ([AS 2004 3691](https://fedlex.data.admin.ch/eli/oc/2004/510)) |
 | [0.812.121.52](0.812.121.52%20Protokoll%20%C3%BCber%20die%20internationale%20Kontrolle%20gewisser%20Stoffe%2C%20die%20vom%20internationalen%20Abkommen%E2%80%A6%20%281948%29.md) | Protokoll vom 19. November 1948 über die internationale Kontrolle gewisser Stoffe, die vom internationalen Abkommen vom 13. Juli 1931 nicht erfasst werden |  | 1953-04-18 | 2006-01-01 ([AS 1953 185](https://fedlex.data.admin.ch/eli/oc/1953/185_185_189)) |
