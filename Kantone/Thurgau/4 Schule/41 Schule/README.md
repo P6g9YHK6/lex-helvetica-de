@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [410](410%20Allgemein/) | Allgemein | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="410%20Allgemein/410.1%20Gesetz%20%C3%BCber%20das%20Unterrichtswesen%20%28Unterrichtsgesetz%29.md">410.1</a> Gesetz über das Unterrichtswesen<br>📄 <a href="410%20Allgemein/410.4%20Beschluss%20des%20Grossen%20Rates%20betreffend%20die%20Einf%C3%BChrung%20der%20F%C3%BCnftagewoche%20an%20den%20Schulen%E2%80%A6.md">410.4</a> Beschluss des Grossen Rates betreffend die Einführung der Fünftagewoche an den Schulen und Kindergärten</details> |
+| [410](410%20Allgemein/) | Allgemein | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="410%20Allgemein/410.1%20Gesetz%20%C3%BCber%20das%20Unterrichtswesen%20%28Unterrichtsgesetz%29.md">410.1</a> Gesetz über das Unterrichtswesen<br>📄 <a href="410%20Allgemein/410.31%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20Vereinigung%20von%20Schulgemeinden%20und%20Politischen%20Gemeinden.md">410.31</a> Verordnung des Regierungsrates über die Vereinigung von Schulgemeinden und Politischen Gemeinden<br>📄 <a href="410%20Allgemein/410.4%20Beschluss%20des%20Grossen%20Rates%20betreffend%20die%20Einf%C3%BChrung%20der%20F%C3%BCnftagewoche%20an%20den%20Schulen%E2%80%A6.md">410.4</a> Beschluss des Grossen Rates betreffend die Einführung der Fünftagewoche an den Schulen und Kindergärten</details> |
 | [411](411%20Volksschule/) | Volksschule. Kindergarten | <details><summary>15 Erlasse, Inhalt anzeigen</summary>📂 <a href="411%20Volksschule/411.1%20Allgemein/">411.1</a> Allgemein (4)<br>📂 <a href="411%20Volksschule/411.4%20Sonderschule/">411.4</a> Sonderschule (2)<br>📂 <a href="411%20Volksschule/411.6%20Staatsbeitr%C3%A4ge/">411.6</a> Staatsbeiträge (3)<br>📂 <a href="411%20Volksschule/411.7%20Interkantonale%20Vereinbarungen/">411.7</a> Interkantonale Vereinbarungen (6)</details> |
 | [412](412%20Berufliches%20Bildungswesen/) | Berufliches Bildungswesen | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="412%20Berufliches%20Bildungswesen/412.1%20Allgemein/">412.1</a> Allgemein (1)<br>📂 <a href="412%20Berufliches%20Bildungswesen/412.2%20Berufsbildung/">412.2</a> Berufsbildung (4)<br>📂 <a href="412%20Berufliches%20Bildungswesen/412.6%20Interkantonale%20Vereinbarungen/">412.6</a> Interkantonale Vereinbarungen (12)</details> |
 | [413](413%20Mittelschulen/) | Mittelschulen | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="413%20Mittelschulen/413.1%20Allgemein/">413.1</a> Allgemein (5)<br>📂 <a href="413%20Mittelschulen/413.2%20Kantonsschulen/">413.2</a> Kantonsschulen. Maturitätsschule für Erwachsene (9)<br>📂 <a href="413%20Mittelschulen/413.3%20Interkantonale%20Vereinbarungen/">413.3</a> Interkantonale Vereinbarungen (2)</details> |
