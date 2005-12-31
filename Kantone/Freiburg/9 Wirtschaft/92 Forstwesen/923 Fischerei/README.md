@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [923.52](923.52%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Neuenburgersee%20in%20den%20Jahren%202013%2C%202014%20und%202015.md) | Reglement über die Ausübung der Fischerei im Neuenburgersee in den Jahren 2013, 2014 und 2015 |  | 2004-07-01 | 2004-07-01 |
 | [923.6](923.6%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Murtensee.md) | Konkordat über die Fischerei im Murtensee |  | 2004-01-01 | 2004-01-01 ([FR 2003_128](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2941/pdf_file)) |
 | [923.61](923.61%20Ausf%C3%BChrungsreglement%20zum%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Murtensee%20in%20den%20Jahren%202025%2C%202026%20und%202027.md) | Ausführungsreglement zum Konkordat über die Fischerei im Murtensee in den Jahren 2025, 2026 und 2027 |  | 2004-01-01 | 2004-01-01 |
+| [923.62](923.62%20Reglement%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Fischerei%20im%20Murtensee%20in%20den%20Jahren%202013%2C%202014%20und%202015.md) | Reglement über die Ausübung der Fischerei im Murtensee in den Jahren 2013, 2014 und 2015 |  | 2006-01-01 | 2006-01-01 |
 | [923.7](923.7%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Freiburg%20%C3%BCber%20die%20Fischerei%20in%20den%20Grenzgew%C3%A4ssern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Freiburg über die Fischerei in den Grenzgewässern der Sense und Saane |  | 1996-07-01 | 1996-07-01 |
