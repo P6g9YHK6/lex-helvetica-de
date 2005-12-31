@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -15,3 +15,4 @@
 | [152.5](152.5%20Gesetz%20f%C3%BCr%20den%20Fall%20von%20Katastrophen%20und%20kriegerischen%20Ereignissen%20%28Notstandsgesetz%29.md) | Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen | Notstandsgesetz | 2004-01-01 | 2004-01-01 |
 | [152.51](152.51%20Verordnung%20zum%20Gesetz%20f%C3%BCr%20den%20Fall%20von%20Katastrophen%20und%20kriegerischen%20Ereignissen%20%28Notstandsverordnung%29.md) | Verordnung zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen | Notstandsverordnung | 2004-01-01 | 2004-01-01 |
 | [152.511](152.511%20Reglement%20%C3%BCber%20die%20Notorganisation%20des%20Kantons%20Nidwalden%20%28Notorganisationsreglement%29.md) | Reglement über die Notorganisation des Kantons Nidwalden | Notorganisationsreglement | 2004-07-01 | 2004-07-01 |
+| [152.11_Anhang](152.11_Anhang%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%E2%80%A6%20%28Regierungsratsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen) | Regierungsratsverordnung | 2006-01-01 | 2006-01-01 |
