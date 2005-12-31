@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -25,6 +25,7 @@
 | [412.101.220.15](412.101.220.15%20Verordnung%20des%20BBT%20%C3%BCber%20die%20berufliche%20Grundbildung%20Podologin-Podologe.md) | Verordnung des BBT vom 13. Mai 2005 über die berufliche Grundbildung Podologin/Podologe |  | 2005-06-01 | 2005-06-01 ([AS 2005 2915](https://fedlex.data.admin.ch/eli/oc/2005/477)) |
 | [412.101.220.16](412.101.220.16%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Carrossierin%20Spenglerei-Carrossier%20Spenglerei.md) | Verordnung über die berufliche Grundbildung Carrossierin Spenglerei/Carrossier Spenglerei |  | 2006-01-01 | 2006-01-01 ([AS 2005 3351](https://fedlex.data.admin.ch/eli/oc/2005/487)) |
 | [412.101.220.17](412.101.220.17%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Carrossierin%20Lackiererei-Carrossier%20Lackiererei.md) | Verordnung über die berufliche Grundbildung Carrossierin Lackiererei/Carrossier Lackiererei |  | 2006-01-01 | 2006-01-01 ([AS 2005 3353](https://fedlex.data.admin.ch/eli/oc/2005/488)) |
+| [412.101.220.19](412.101.220.19%20Verordnung%20%C3%BCber%20die%20berufliche%20Grundbildung%20Schreinerpraktikerin-Schreinerpraktiker.md) | Verordnung über die berufliche Grundbildung Schreinerpraktikerin/Schreinerpraktiker |  | 2006-01-01 | 2006-01-01 ([AS 2006 201](https://fedlex.data.admin.ch/eli/oc/2006/36)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20EVD%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6.md) | Verordnung des EVD über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen |  | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2001-04-01 ([AS 2001 979](https://fedlex.data.admin.ch/eli/oc/2001/136)) |
