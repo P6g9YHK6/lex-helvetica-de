@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [817.022.109](817.022.109%20Verordnung%20des%20EDI%20%C3%BCber%20Getreide%2C%20H%C3%BClsenfr%C3%BCchte%2C%20Pflanzenproteine%20und%20deren%20Erzeugnisse.md) | Verordnung des EDI vom 23. November 2005 über Getreide, Hülsenfrüchte, Pflanzenproteine und deren Erzeugnisse |  | 2006-01-01 | 2006-01-01 ([AS 2005 6087](https://fedlex.data.admin.ch/eli/oc/2005/802)) |
 | [817.022.110](817.022.110%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholische%20Getr%C3%A4nke.md) | Verordnung des EDI vom 23. November 2005 über alkoholische Getränke |  | 2006-01-01 | 2006-01-01 ([AS 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
 | [817.022.111](817.022.111%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholfreie%20Getr%C3%A4nke%20%28insbesondere%20Tee%2C%20Kr%C3%A4utertee%2C%20Kaffee%2C%20S%C3%A4fte%2C%20Sirupe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden) |  | 2006-01-01 | 2006-01-01 ([AS 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
+| [817.022.21](817.022.21%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Kennzeichnung%20und%20Anpreisung%20von%20Lebensmitteln%20%28LKV%29.md) | Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV) | LKV | 2006-01-01 | 2006-01-01 ([AS 2005 6159](https://fedlex.data.admin.ch/eli/oc/2005/805)) |
 | [817.022.31](817.022.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 23. November 2005 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 2006-01-01 | 2006-01-01 ([AS 2005 6191](https://fedlex.data.admin.ch/eli/oc/2005/806)) |
 | [817.022.32](817.022.32%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Zusatz%20essenzieller%20oder%20physiologisch%20n%C3%BCtzlicher%20Stoffe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln |  | 2006-01-01 | 2006-01-01 ([AS 2005 6345](https://fedlex.data.admin.ch/eli/oc/2005/807)) |
 | [817.022.51](817.022.51%20Verordnung%20des%20EDI%20%C3%BCber%20gentechnisch%20ver%C3%A4nderte%20Lebensmittel%20%28VGVL%29.md) | Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL) | VGVL | 2006-01-01 | 2006-01-01 ([AS 2005 6353](https://fedlex.data.admin.ch/eli/oc/2005/808)) |
