@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [124.21](124.21%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Staates%2C%20der%20Gemeinden%E2%80%A6%20%28Verantwortlichkeitsgesetz%2C%20VG%29.md) | Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter | Verantwortlichkeitsgesetz, VG | 1993-08-01 | 2005-08-01 |
+| [124.21](124.21%20Gesetz%20%C3%BCber%20die%20Haftung%20des%20Staates%2C%20der%20Gemeinden%E2%80%A6%20%28Verantwortlichkeitsgesetz%2C%20VG%29.md) | Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter | Verantwortlichkeitsgesetz, VG | 1993-08-01 | 2006-01-01 |
