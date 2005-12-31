@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [150.500](150.500%20Gesetz%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsgesetz%2C%20PuG%29.md) | Gesetz über die Gesetzessammlungen und das Amtsblatt | Publikationsgesetz, PuG | 1996-01-01 | 1996-01-01 |
 | [150.511](150.511%20Verordnung%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsverordnung%2C%20PuV%29.md) | Verordnung über die Gesetzessammlungen und das Amtsblatt | Publikationsverordnung, PuV | 1996-01-01 | 1996-01-01 |
 | [150.711](150.711%20Verordnung%20%C3%BCber%20die%20Archivierung%20%28Archivverordnung%29.md) | Verordnung über die Archivierung | Archivverordnung | 2005-09-01 | 2005-09-01 |
+| [150.910](150.910%20Submissionsdekret%20%28SubmD%29.md) | Submissionsdekret | SubmD | 2006-01-01 | 2006-01-01 |
