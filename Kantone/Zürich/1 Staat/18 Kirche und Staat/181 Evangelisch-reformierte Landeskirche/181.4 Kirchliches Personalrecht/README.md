@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [181.41](181.41%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [181.411](181.411%20Ausbildungsordnung%20f%C3%BCr%20Pfarrerinnen%20und%20Pfarrer.md) | Ausbildungsordnung für Pfarrerinnen und Pfarrer |  | 2005-01-01 | 2005-01-01 |
+| [181.412](181.412%20Verordnung%20f%C3%BCr%20die%20Weiterbildung%20in%20den%20ersten%20Amtsjahren%20WEA.md) | Verordnung für die Weiterbildung in den ersten Amtsjahren WEA |  | 2006-01-01 | 2006-01-01 |
 | [181.414](181.414%20Finanzordnung.md) | Finanzordnung |  | 2005-01-01 | 2005-01-01 |
 | [181.415](181.415%20Pr%C3%BCfungsordnung.md) | Prüfungsordnung |  | 2005-07-01 | 2005-07-01 |
 | [181.416](181.416%20Rekursverordnung.md) | Rekursverordnung |  | 2005-01-01 | 2005-01-01 |
