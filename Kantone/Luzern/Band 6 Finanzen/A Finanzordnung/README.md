@@ -2,12 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [I](I%20Finanzhaushalt%20und%20Finanzverwaltung/) | Finanzhaushalt und Finanzverwaltung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Finanzhaushalt%20und%20Finanzverwaltung/601%20Staatsbeitragsgesetz.md">601</a> Staatsbeitragsgesetz</details> |
-| [II](II%20Finanzausgleich/) | Finanzausgleich | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Finanzausgleich/610%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAG%29.md">610</a> Gesetz über den Finanzausgleich</details> |
+| [I](I%20Finanzhaushalt%20und%20Finanzverwaltung/) | Finanzhaushalt und Finanzverwaltung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="I%20Finanzhaushalt%20und%20Finanzverwaltung/600%20Finanzhaushaltgesetz%20%28FLG%29.md">600</a> Finanzhaushaltgesetz<br>📄 <a href="I%20Finanzhaushalt%20und%20Finanzverwaltung/601%20Staatsbeitragsgesetz.md">601</a> Staatsbeitragsgesetz</details> |
+| [II](II%20Finanzausgleich/) | Finanzausgleich | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20Finanzausgleich/610%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAG%29.md">610</a> Gesetz über den Finanzausgleich<br>📄 <a href="II%20Finanzausgleich/611%20Verordnung%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md">611</a> Verordnung über den Finanzausgleich</details> |
 | [III](III%20Finanzkontrolle/) | Finanzkontrolle | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="III%20Finanzkontrolle/615%20Finanzkontrollgesetz.md">615</a> Finanzkontrollgesetz</details> |
