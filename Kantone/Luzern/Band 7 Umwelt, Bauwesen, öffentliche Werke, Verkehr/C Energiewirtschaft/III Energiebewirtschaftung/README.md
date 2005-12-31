@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [773](773%20Energiegesetz%20%28KEnG%29.md) | Energiegesetz | KEnG | 2005-01-01 | 2005-01-01 |
 | [774](774%20Energieverordnung%20%28KEnV%29.md) | Energieverordnung | KEnV | 2004-07-01 | 2004-07-01 |
+| [774a](774a%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Privaten%20Kontrolle%20im%20Energiebereich.md) | Interkantonale Vereinbarung über den Vollzug der Privaten Kontrolle im Energiebereich |  | 2006-01-01 | 2006-01-01 ([LU 2026-032](https://srl.lu.ch/api/de/change_documents/file_dictionaries/3092/pdf_file)) |
