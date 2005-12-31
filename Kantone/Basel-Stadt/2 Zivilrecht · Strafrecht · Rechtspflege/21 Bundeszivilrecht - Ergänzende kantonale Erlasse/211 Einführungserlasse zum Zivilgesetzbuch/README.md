@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [211.100](211.100%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Zivilgesetzbuches.md) | Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches |  | 2005-03-06 | 2005-03-06 |
-| [211.110](211.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch |  | 2004-02-01 | 2004-02-01 |
+| [211.110](211.110%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch.md) | Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch |  | 2004-02-01 | 2006-01-01 |
