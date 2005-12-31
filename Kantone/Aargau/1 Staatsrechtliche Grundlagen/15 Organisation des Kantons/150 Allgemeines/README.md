@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [150.511](150.511%20Verordnung%20%C3%BCber%20die%20Gesetzessammlungen%20und%20das%20Amtsblatt%20%28Publikationsverordnung%2C%20PuV%29.md) | Verordnung über die Gesetzessammlungen und das Amtsblatt | Publikationsverordnung, PuV | 1996-01-01 | 1996-01-01 |
 | [150.711](150.711%20Verordnung%20%C3%BCber%20die%20Archivierung%20%28Archivverordnung%29.md) | Verordnung über die Archivierung | Archivverordnung | 2005-09-01 | 2005-09-01 |
 | [150.910](150.910%20Submissionsdekret%20%28SubmD%29.md) | Submissionsdekret | SubmD | 2006-01-01 | 2006-01-01 |
+| [150.950](150.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20das%20%C3%B6ffentliche%20Beschaffungswesen%20%28IV%C3%B6B%29.md) | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | IVöB | 2006-01-01 | 2006-01-01 |
