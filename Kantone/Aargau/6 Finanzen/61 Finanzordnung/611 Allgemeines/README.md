@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [611.113](611.113%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%20des%20Swisslos-Sportfonds%20%28Swisslos-Sportfonds-Verordnung%29.md) | Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds | Swisslos-Sportfonds-Verordnung | 2005-09-01 | 2005-09-01 |
+| [611.115](611.115%20Verordnung%20%C3%BCber%20die%20Verwendung%20der%20Mittel%20des%20Swisslos-Fonds%20%28Swisslos-Fonds-Verordnung%2C%20SLFV%29.md) | Verordnung über die Verwendung der Mittel des Swisslos-Fonds | Swisslos-Fonds-Verordnung, SLFV | 2006-01-01 | 2006-01-01 |
 | [611.181](611.181%20Reglement%20Gewerblicher%20Berufsbildungsfonds.md) | Reglement Gewerblicher Berufsbildungsfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.182](611.182%20Reglement%20Kulturfonds.md) | Reglement Kulturfonds |  | 1997-12-17 | 1997-12-17 |
 | [611.183](611.183%20Reglement%20Reise-%20und%20Ausstattungsfonds%20der%20Schule%20der%20Pestalozzistiftung%20Olsberg.md) | Reglement Reise- und Ausstattungsfonds der Schule der Pestalozzistiftung Olsberg |  | 1997-12-17 | 1997-12-17 |
