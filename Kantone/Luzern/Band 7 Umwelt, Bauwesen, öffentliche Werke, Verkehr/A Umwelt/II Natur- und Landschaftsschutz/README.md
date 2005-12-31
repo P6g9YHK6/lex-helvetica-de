@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
 
 ## Erlasse
 
@@ -35,6 +35,10 @@
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2004-04-01 |
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | 1972-01-03 |
 | [9](9%20Verordnung%20%C3%BCber%20die%20Ausfertigung%20von%20Heimatscheinen%20%281982%29.md) | Verordnung über die Ausfertigung von Heimatscheinen |  | 1982-01-01 | 1982-01-01 |
+| [157a](157a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Willisau-Land%20und%20Willisau-Stadt.md) | Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt |  | 2006-01-01 | 2006-01-01 |
+| [157b](157b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Buchs%2C%20Dagmersellen%20und%20Uffikon.md) | Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon |  | 2006-01-01 | 2006-01-01 |
+| [158a](158a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Langnau%2C%20Reiden%20und%20Richenthal.md) | Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal |  | 2006-01-01 | 2006-01-01 |
+| [159a](159a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Ettiswil%20und%20Kottwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil |  | 2006-01-01 | 2006-01-01 |
 | [160a](160a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Honau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Honau mit ihrer Einwohnergemeinde |  | 1988-01-26 | 1988-01-26 |
 | [160b](160b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchrain%2C%20Grosswangen%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinden Buchrain, Grosswangen, Gunzwil, Schlierbach, Triengen und Vitznau mit ihrer Einwohnergemeinde |  | 1989-07-03 | 1989-07-03 |
 | [160c](160c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Greppen%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Greppen mit ihrer Einwohnergemeinde |  | 1991-06-25 | 1991-06-25 |

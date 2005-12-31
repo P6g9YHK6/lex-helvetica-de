@@ -3,7 +3,7 @@ canton: "LU"
 nr: "844"
 title: "Kantonale Fleischhygieneverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/844"
-version_date: "1996-07-01"
+version_date: "2006-01-01"
 type: "Verordnung"
 adopted: "1996-06-21"
 in_force_since: "1996-07-01"
@@ -12,217 +12,155 @@ source_format: "pdf"
 
 # Kantonale Fleischhygieneverordnung
 
-## vom 21. Juni 1996
+## vom 21. Juni 1996*
 
-\*
+## Der Regierungsrat des Kantons Luzern,
 
-Der Regierungsrat des Kantons Luzern,
+## gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz) vom 9. Oktober 1992 1 ,
 
-gestützt auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz) vom 9. Oktober 1992 ,
+## auf Antrag des Gesundheits- und Sozialdepartementes,
 
-auf Antrag des Gesundheits- und Sozialdepartementes,
-
-beschliesst:
+## beschliesst:
 
 ## I. Geltungsbereich
 
 ## § 1 <a id="art-1"></a>
 
-## Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung in den Bereichen Tierhaltung,
+### 1 Diese Verordnung regelt den Vollzug der Lebensmittelgesetzgebung in den Bereichen Tierhaltung, Schlachtung, Schlachttier- und Fleischuntersuchung sowie Fleischlagerung und Fleischverarbeitung, soweit diese mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb in besonderen Fleischverarbeitungsbetrieben und Lagerhäusern erfolgen. 
 
-<sup>1</sup>
-
-## Schlachtung, Schlachttier- und Fleischuntersuchung sowie Fleischlagerung und Fleischverarbeitung, soweit diese mit einem Schlachtbetrieb direkt verbunden sind oder losgelöst von einem Verkaufsbetrieb in besonderen Fleischverarbeitungsbetrieben und Lagerhäusern erfolgen. 
-
-## Das Kantonale Veterinäramt und das Kantonale Laboratorium koordinieren ihre Tätigkeit bei der Kontrolle
-
-<sup>2</sup>
-
-## von Fleischverarbeitungs- und Lagerbetrieben, die eng mit der Verkaufsfront verbunden sind.
+### 2 Das Kantonale Veterinäramt und das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz 1a koordinieren ihre Tätigkeit bei der Kontrolle von Fleischverarbeitungs- und Lagerbetrieben, die eng mit der Verkaufsfront verbunden sind.
 
 ## II. Organisation
 
-### 1
-
-#### § 2 <a id="art-2"></a>
+### § 2 <a id="art-2"></a>
 
 Aufsicht
 
-Das Gesundheits- und Sozialdepartement überwacht unter der Oberaufsicht des Regierungsrates den Vollzug der Lebensmittelgesetzgebung.
+## Das Gesundheits- und Sozialdepartement überwacht unter der Oberaufsicht des Regierungsrates den Vollzug der Lebensmittelgesetzgebung.
 
-#### § 3 <a id="art-3"></a>
+### § 3 <a id="art-3"></a>
 
 Kontrollorgane
 
-## Kontrollorgane im Sinn der eidgenössischen Lebensmittelgesetzgebung sind
+### 1 Kontrollorgane im Sinn der eidgenössischen Lebensmittelgesetzgebung sind
 
-<sup>1</sup>
+## a. der Kantonstierarzt oder die Kantonstierärztin,
 
-a.    der Kantonstierarzt oder die Kantonstierärztin,
+## b. der leitende Tierarzt oder die leitende Tierärztin,
 
-b.   der leitende Tierarzt oder die leitende Tierärztin,
+## c. die Fleischinspektoren und -inspektorinnen,
 
-c.    die Fleischinspektoren und -inspektorinnen,
+## d. die Fleischkontrolleure und -kontrolleurinnen.
 
-d.   die Fleischkontrolleure und -kontrolleurinnen.
+### 2 Für besondere Kontrollen kann das Kantonale Veterinäramt weitere Kontrollorgane einsetzen.
 
-## Für besondere Kontrollen kann das Kantonale Veterinäramt weitere Kontrollorgane einsetzen.
+### 3 Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der eidgenössischen Verordnung über die Ausbildung der Kontrollorgane für die Fleischhygiene vom 1. März
 
-<sup>2</sup>
-
-## Als Kontrollorgane können nur Personen eingesetzt werden, welche die Voraussetzungen gemäss der
-
-<sup>3</sup>
-
-## eidgenössischen Verordnung über die Ausbildung der Kontrollorgane für die Fleischhygiene vom 1. März
-
-### 1995 erfüllen.
+### 1995 2 erfüllen.
 
 #### § 4 <a id="art-4"></a>
 
 Kantonales Veterinäramt
 
-## Das Kantonale Veterinäramt leitet die Kontrolle im Bereich der Tierhaltung und der Schlachtung. Es leitet
+### 1 Das Kantonale Veterinäramt leitet die Kontrolle im Bereich der Tierhaltung und der Schlachtung. Es leitet und überwacht den Vollzug aller die Fleischkontrolle betreffenden Erlasse und koordiniert die Tätigkeit der ihm unterstellten Kontrollorgane.
 
-<sup>1</sup>
+### 2 Es entscheidet gemäss der eidgenössischen Verordnung über die Ausbildung der Kontrollorgane für die Fleischhygiene 3 über die Zulassung zur Prüfung für Fleischkontrolleure und Fleischkontrolleurinnen. Es führt die Prüfungen durch und verleiht die Diplome.
 
-## und überwacht den Vollzug aller die Fleischkontrolle betreffenden Erlasse und koordiniert die Tätigkeit der ihm unterstellten Kontrollorgane.
-
-## Es entscheidet gemäss der eidgenössischen Verordnung über die Ausbildung der Kontrollorgane für die
-
-<sup>2</sup>
-
-## Fleischhygiene über die Zulassung zur Prüfung für Fleischkontrolleure und Fleischkontrolleurinnen. Es
-
-3
-
-## führt die Prüfungen durch und verleiht die Diplome.
-
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 Kantonstierarzt/Kantonstierärztin
 
-## Der Kantonstierarzt oder die Kantonstierärztin
+### 1 Der Kantonstierarzt oder die Kantonstierärztin
 
-<sup>1</sup>
+## a. leitet das Kantonale Veterinäramt,
 
-a.    leitet das Kantonale Veterinäramt,
+## b. sorgt für die Aus- und Weiterbildung der unterstellten Kontrollorgane,
 
-b.   sorgt für die Aus- und Weiterbildung der unterstellten Kontrollorgane,
+## c. informiert Behörden und Bevölkerung über gesundheitsgefährdende Lebensmittel und ordnet Massnahmen an,
 
-c.    informiert Behörden und Bevölkerung über gesundheitsgefährdende Lebensmittel und ordnet Massnahmen an,
+## d. legt Art und Umfang der Stichprobenerhebung sowie Dichte und Zeitpunkt der Kontrollen fest,
 
-d.   legt Art und Umfang der Stichprobenerhebung sowie Dichte und Zeitpunkt der Kontrollen fest,
+## e. überwacht die Tätigkeit der unterstellten Kontrollorgane,
 
-e.    überwacht die Tätigkeit der unterstellten Kontrollorgane,
+## f. koordiniert den Einsatz der Fleischinspektoren und -inspektorinnen,
 
-f.    koordiniert den Einsatz der Fleischinspektoren und -inspektorinnen,
+## g. ordnet Probenerhebungen in Schlachtanlagen und Kontrollen im Herkunftsbestand von Schlachttieren an,
 
-g.    ordnet Probenerhebungen in Schlachtanlagen und Kontrollen im Herkunftsbestand von Schlachttieren an,
+## h. bezeichnet die Untersuchungslaboratorien,
 
-h.   bezeichnet die Untersuchungslaboratorien,
+## i. beurteilt die Untersuchungsergebnisse,
 
-i.    beurteilt die Untersuchungsergebnisse,
+## j. genehmigt die Pläne für die Errichtung oder Veränderung von Schlachtanlagen, soweit nicht der Bund zuständig ist,
 
-j.    genehmigt die Pläne für die Errichtung oder Veränderung von Schlachtanlagen, soweit nicht der Bund zuständig ist,
+## k. erteilt Betriebsbewilligungen für Schlachtanlagen,
 
-k.   erteilt Betriebsbewilligungen für Schlachtanlagen,
+## l. entscheidet über die sofortige Schliessung von Betrieben,
 
-l.    entscheidet über die sofortige Schliessung von Betrieben,
+## m. erstattet Strafanzeigen und spricht Verwarnungen aus,
 
-m.  erstattet Strafanzeigen und spricht Verwarnungen aus,
+## n. macht die Meldungen an das Bundesamt für Veterinärwesen.
 
-n.   macht die Meldungen an das Bundesamt für Veterinärwesen.
+### 2 Der Kantonstierarzt oder die Kantonstierärztin kann die Aufgaben im Bereich der Fleischhygiene ganz oder teilweise dem leitenden Tierarzt oder der leitenden Tierärztin übertragen.
 
-## Der Kantonstierarzt oder die Kantonstierärztin kann die Aufgaben im Bereich der Fleischhygiene ganz oder
-
-<sup>2</sup>
-
-## teilweise dem leitenden Tierarzt oder der leitenden Tierärztin übertragen.
-
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 Leitender Tierarzt/leitende Tierärztin
 
-## Der Regierungsrat kann einen leitenden Tierarzt oder eine leitende Tierärztin wählen.
+### 1 Der Regierungsrat kann einen leitenden Tierarzt oder eine leitende Tierärztin wählen.
 
-<sup>1</sup>
+### 2 Der leitende Tierarzt oder die leitende Tierärztin erfüllt die ihm oder ihr vom Kantonstierarzt oder der Kantonstierärztin zugewiesenen Aufgaben.
 
-## Der leitende Tierarzt oder die leitende Tierärztin erfüllt die ihm oder ihr vom Kantonstierarzt oder der
-
-<sup>2</sup>
-
-## Kantonstierärztin zugewiesenen Aufgaben.
-
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
 Fleischinspektoren und -inspektorinnen
 
-Die Fleischinspektoren und -inspektorinnen
+## Die Fleischinspektoren und -inspektorinnen
 
-a.    kontrollieren die ihnen zugewiesenen Schlacht- und Verarbeitungsbetriebe gemäss den Weisungen des Kantonalen Veterinäramtes und erstellen einen Bericht zuhanden des leitenden Tierarztes oder der leitenden Tierärztin,
+## a. kontrollieren die ihnen zugewiesenen Schlacht- und Verarbeitungsbetriebe gemäss den Weisungen des Kantonalen Veterinäramtes und erstellen einen Bericht zuhanden des leitenden Tierarztes oder der leitenden Tierärztin,
 
-b.   beraten die ihnen vom Kantonalen Veterinäramt zugewiesenen Fleischkontrolleure und  -kontrolleurinnen und überwachen deren Tätigkeit, c.    koordinieren die Kontrollen in den Herkunftsbeständen von Schlachttieren im zugewiesenen Bereich,
+## b. beraten die ihnen vom Kantonalen Veterinäramt zugewiesenen Fleischkontrolleure und -kontrolleurinnen und überwachen deren Tätigkeit,
 
-d.   erlassen die notwendigen Anordnungen bei der Feststellung von Mängeln in ihrem Bereich,
+## c. koordinieren die Kontrollen in den Herkunftsbeständen von Schlachttieren im zugewiesenen Bereich,
 
-e.    haben die vom Kantonalen Veterinäramt angeordneten Weiterbildungskurse zu besuchen.
+## d. erlassen die notwendigen Anordnungen bei der Feststellung von Mängeln in ihrem Bereich,
 
-### 4
+## e. haben die vom Kantonalen Veterinäramt angeordneten Weiterbildungskurse zu besuchen.
 
-#### § 8 <a id="art-8"></a>
+### § 8 <a id="art-8"></a>
 
 Fleischkontrolleure und -kontrolleurinnen
 
-## Die Fleischkontrolleure und -kontrolleurinnen
+### 1 Die Fleischkontrolleure und -kontrolleurinnen
 
-<sup>1</sup>
+## a. führen die Schlachttier- und Fleischuntersuchung in den ihnen zugewiesenen Schlacht- und Verarbeitungsbetrieben durch und erstatten Bericht über die durchgeführten Kontrollen nach den Vorschriften der eidgenössischen Fleischhygieneverordnung vom 1. März 1995 4 , der eidgenössischen Fleischuntersuchungsverordnung vom 3. März 1995 5 und nach den Weisungen des Kantonalen Veterinäramtes,
 
-a.    führen die Schlachttier- und Fleischuntersuchung in den ihnen zugewiesenen Schlacht- und Verarbeitungsbetrieben durch und erstatten Bericht über die durchgeführten Kontrollen nach den Vorschriften der eidgenössischen Fleischhygieneverordnung vom 1. März 1995 , der
+## b. entscheiden in ihrem Zuständigkeitsbereich über die Geniessbarkeit von Schlachttierkörpern und Schlachterzeugnissen,
 
-## eidgenössischen Fleischuntersuchungsverordnung vom 3. März 1995 und nach den Weisungen des
+## c. kontrollieren die Schlachthygiene und veranlassen die Behebung von Mängeln,
 
-5
+## d. melden Verstösse gegen die Tierschutz- und Tierseuchengesetzgebung dem Kantonalen Veterinäramt,
 
-## Kantonalen Veterinäramtes,
+## e. überwachen die Ausschlachtung und die Ermittlung des Schlachtgewichts, sofern keine andere Behörde damit beauftragt ist,
 
-b.   entscheiden in ihrem Zuständigkeitsbereich über die Geniessbarkeit von Schlachttierkörpern und Schlachterzeugnissen,
+## f. erfüllen gemäss den Weisungen des Kantonalen Veterinäramtes weitere Aufgaben wie Kontrollen von Verarbeitungs- und Lagerbetrieben, Schlachttier- und Fleischprobenerhebungen sowie Kontrollen in Tierbeständen,
 
-c.    kontrollieren die Schlachthygiene und veranlassen die Behebung von Mängeln,
+## g. haben die vom Kantonalen Veterinäramt angeordneten Weiterbildungskurse zu besuchen.
 
-d.   melden Verstösse gegen die Tierschutz- und Tierseuchengesetzgebung dem Kantonalen Veterinäramt,
+### 2 Die Gemeinden können den von ihnen gewählten Fleischkontrolleuren und -kontrolleurinnen im Rahmen des eidgenössischen Lebensmittelrechts weitere Aufträge erteilen.
 
-e.    überwachen die Ausschlachtung und die Ermittlung des Schlachtgewichts, sofern keine andere Behörde damit beauftragt ist,
-
-f.    erfüllen gemäss den Weisungen des Kantonalen Veterinäramtes weitere Aufgaben wie Kontrollen von Verarbeitungs- und Lagerbetrieben, Schlachttier- und Fleischprobenerhebungen sowie Kontrollen in Tierbeständen,
-
-g.    haben die vom Kantonalen Veterinäramt angeordneten Weiterbildungskurse zu besuchen.
-
-## Die Gemeinden können den von ihnen gewählten Fleischkontrolleuren und -kontrolleurinnen im Rahmen
-
-<sup>2</sup>
-
-## des eidgenössischen Lebensmittelrechts weitere Aufträge erteilen.
-
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
 Status der Kontrollorgane
 
-Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei.
+## Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von Beamten der gerichtlichen Polizei.
 
 ## III. Genehmigung und Bewilligung von Schlachtanlagen
 
 ## § 10 <a id="art-10"></a>
 
-## Pläne, Baubeschrieb und weitere Gesuchsunterlagen für Neu- und Umbauten von Schlachtanlagen sind vor
+### 1 Pläne, Baubeschrieb und weitere Gesuchsunterlagen für Neu- und Umbauten von Schlachtanlagen sind vor Baubeginn dem Kantonalen Veterinäramt zur Genehmigung einzureichen.
 
-<sup>1</sup>
-
-## Baubeginn dem Kantonalen Veterinäramt zur Genehmigung einzureichen.
-
-## Nach Beendigung der Bauarbeiten ist beim Kantonalen Veterinäramt die Betriebsbewilligung einzuholen.
-
-<sup>2</sup>
+### 2 Nach Beendigung der Bauarbeiten ist beim Kantonalen Veterinäramt die Betriebsbewilligung einzuholen.
 
 ## IV. Schlachttier- und Fleischuntersuchung
 
@@ -230,35 +168,17 @@ Die Kontrollorgane haben bei der Erfüllung ihrer Aufgaben die Eigenschaft von B
 
 Krankes Schlachtvieh
 
-## Bei der Schlachtung von krankem Schlachtvieh in Schlachtanlagen muss die Schlachttieruntersuchung
+### 1 Bei der Schlachtung von krankem Schlachtvieh in Schlachtanlagen muss die Schlachttieruntersuchung immer vorgenommen werden. Bei verdächtigen Tieren sind die notwendigen Proben unverzüglich zu erheben und zu untersuchen oder in Absprache mit dem Kantonstierarzt oder der Kantonstierärztin untersuchen zu lassen. 
 
-<sup>1</sup>
-
-## immer vorgenommen werden. Bei verdächtigen Tieren sind die notwendigen Proben unverzüglich zu erheben und zu untersuchen oder in Absprache mit dem Kantonstierarzt oder der Kantonstierärztin untersuchen zu lassen. 
-
-## Krankes Schlachtvieh muss zeitlich oder örtlich getrennt von andern Tieren geschlachtet werden. Nach der
-
-<sup>2</sup>
-
-## Schlachtung sind die benutzten Einrichtungen, Geräte und Schutzkleider unverzüglich zu reinigen und zu desinfizieren. Verdächtige Schlachttierkörper müssen bis zur abschliessenden Beurteilung durch die Fleischkontrolle getrennt von andern Schlachttierkörpern gekühlt und aufbewahrt werden. 
-
-### 6
+### 2 Krankes Schlachtvieh muss zeitlich oder örtlich getrennt von andern Tieren geschlachtet werden. Nach der Schlachtung sind die benutzten Einrichtungen, Geräte und Schutzkleider unverzüglich zu reinigen und zu desinfizieren. Verdächtige Schlachttierkörper müssen bis zur abschliessenden Beurteilung durch die Fleischkontrolle getrennt von andern Schlachttierkörpern gekühlt und aufbewahrt werden. 
 
 #### § 12 <a id="art-12"></a>
 
-Schlachtung von Gefügel, Kaninchen, Wild und Fischen
+Schlachtung von Geflügel, Kaninchen, Wild und Fischen
 
-## Bei der Schlachtung von Hausgeflügel, Hauskaninchen und Wild in grosser Zahl ist eine stichprobenweise
+### 1 Bei der Schlachtung von Hausgeflügel, Hauskaninchen und Wild in grosser Zahl ist eine stichprobenweise Fleischuntersuchung durchzuführen, soweit die eidgenössische Fleischhygieneverordnung 6 nichts anderes vorsieht.
 
-<sup>1</sup>
-
-## Fleischuntersuchung durchzuführen, soweit die eidgenössische Fleischhygieneverordnung nichts anderes vorsieht.
-
-## Bei Fischen, die in Grossbetrieben gezüchtet und verarbeitet werden, ist die Kontrolle stichprobenweise
-
-<sup>2</sup>
-
-## durchzuführen.
+### 2 Bei Fischen, die in Grossbetrieben gezüchtet und verarbeitet werden, ist die Kontrolle stichprobenweise durchzuführen.
 
 ## V. Wahl und Entschädigung der Kontrollorgane
 
@@ -266,33 +186,19 @@ Schlachtung von Gefügel, Kaninchen, Wild und Fischen
 
 Wahl der Kontrollorgane
 
-## Gemeinden mit Schlachtanlagen wählen die notwendigen Fleischkontrolleure und -kontrolleurinnen und
+### 1 Gemeinden mit Schlachtanlagen wählen die notwendigen Fleischkontrolleure und -kontrolleurinnen und sorgen für deren Stellvertretung. Werden pro Betrieb mehrere Fleischkontrolleure oder -kontrolleurinnen eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen. 
 
-<sup>1</sup>
+### 2 Die übrigen Kontrollorgane werden vom Regierungsrat gewählt.
 
-## sorgen für deren Stellvertretung. Werden pro Betrieb mehrere Fleischkontrolleure oder -kontrolleurinnen eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen. 
+### 3 Die Gemeinden können Behörden ausserhalb der Lebensmittelkontrolle mit der Kontrolle der Ausschlachtung und der Ermittlung des Schlachtgewichtes betrauen. 
 
-## Die übrigen Kontrollorgane werden vom Regierungsrat gewählt.
-
-<sup>2</sup>
-
-## Die Gemeinden können Behörden ausserhalb der Lebensmittelkontrolle mit der Kontrolle der
-
-<sup>3</sup>
-
-## Ausschlachtung und der Ermittlung des Schlachtgewichtes betrauen.
-
-### § 14 <a id="art-14"></a>
+#### § 14 <a id="art-14"></a>
 
 Entschädigung der Kontrollorgane
 
-## Die Fleischkontrolleure und -kontrolleurinnen werden von den Gemeinden entschädigt.
+### 1 Die Fleischkontrolleure und -kontrolleurinnen werden von den Gemeinden entschädigt.
 
-<sup>1</sup>
-
-## Die übrigen Kontrollorgane werden vom Kanton entschädigt.
-
-<sup>2</sup>
+### 2 Die übrigen Kontrollorgane werden vom Kanton entschädigt.
 
 ## VI. Gebühren
 
@@ -300,35 +206,17 @@ Entschädigung der Kontrollorgane
 
 Gebühren und Auslagen
 
-## Die Gemeinden setzen die Gebühren für die Verrichtungen der von ihnen gewählten Kontrollorgane im
+### 1 Die Gemeinden setzen die Gebühren für die Verrichtungen der von ihnen gewählten Kontrollorgane im Rahmen von Artikel 58 der eidgenössischen Fleischhygieneverordnung 7 fest. Bemisst sich die Gebühr nach Zeitaufwand, ist sie nach der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994 8 festzusetzen (Kontrollen, die zu Beanstandungen führen; Inspektionen; ausserordentliche Dienstleistungen; Schlachttieruntersuchungen; Fleischuntersuchungen bei Geflügel und Kaninchen). Die Gebühren werden von der Gemeinde aufgrund der Schlachtmeldungen der zuständigen Fleischkontrolleure und -kontrolleurinnen eingezogen.
 
-<sup>1</sup>
+### 2 Für gebührenpflichtige Verrichtungen der vom Regierungsrat gewählten Kontrollorgane beträgt der Stundenansatz 50 bis 150 Franken. Im übrigen gelten für diese Kontrollorgane das kantonale Gebührengesetz vom 14. September 1993 9 sowie der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom
 
-## Rahmen von Artikel 58 der eidgenössischen Fleischhygieneverordnung fest. Bemisst sich die Gebühr nach
-
-7
-
-## Zeitaufwand, ist sie nach der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994 festzusetzen (Kontrollen, die zu Beanstandungen führen; Inspektionen; ausserordentliche Dienstleistungen;
-
-8
-
-## Schlachttieruntersuchungen; Fleischuntersuchungen bei Geflügel und Kaninchen). Die Gebühren werden von der Gemeinde aufgrund der Schlachtmeldungen der zuständigen Fleischkontrolleure und -kontrolleurinnen eingezogen.
-
-## Für gebührenpflichtige Verrichtungen der vom Regierungsrat gewählten Kontrollorgane beträgt der
-
-## Stundenansatz 50 bis 150 Franken. Im übrigen gelten für diese Kontrollorgane das kantonale Gebührengesetz vom 14. September 1993 sowie der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom
-
-9
-
-### 28. Mai 1982 , soweit das eidgenössische Recht nichts anderes vorsieht.
-
-10
+### 28. Mai 1982 10 , soweit das eidgenössische Recht nichts anderes vorsieht.
 
 #### § 16 <a id="art-16"></a>
 
 Vergütung von Proben
 
-Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer beim Kantonalen Veterinäramt die Vergütung ihres Ankaufswertes verlangen, sofern die Probe den vom Bundesrat festgelegten Mindestwert besitzt.
+## Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer beim Kantonalen Veterinäramt die Vergütung ihres Ankaufswertes verlangen, sofern die Probe den vom Bundesrat festgelegten Mindestwert besitzt.
 
 ## VII. Rechtsschutz
 
@@ -336,45 +224,29 @@ Wird eine amtlich erhobene Probe nicht beanstandet, kann der Eigentümer beim Ka
 
 Rechtsmittel
 
-## Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von fünf Tagen Einsprache beim
+### 1 Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von fünf Tagen Einsprache beim Kantonalen Veterinäramt erhoben werden.
 
-<sup>1</sup>
+### 2 Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 11 , soweit das eidgenössische Recht nichts anderes vorsieht.
 
-## Kantonalen Veterinäramt erhoben werden.
-
-## Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die
-
-<sup>2</sup>
-
-## Verwaltungsrechtspflege vom 3. Juli 1972 , soweit das eidgenössische Recht nichts anderes vorsieht.
-
-11
-
-### § 18 <a id="art-18"></a>
+#### § 18 <a id="art-18"></a>
 
 Aufschiebende Wirkung
 
-Die verfügende Behörde und die Beschwerdeinstanz können einer Einsprache oder Beschwerde die aufschiebende Wirkung entziehen.
+## Die verfügende Behörde und die Beschwerdeinstanz können einer Einsprache oder Beschwerde die
 
-### 12
+## aufschiebende Wirkung entziehen.
 
-#### § 19 <a id="art-19"></a>
+### § 19 <a id="art-19"></a>
 
 Verfahren
 
-## .
+## Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege 12 .
 
-Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
-
-### 13
-
-#### § 20 <a id="art-20"></a>
+### § 20 <a id="art-20"></a>
 
 Haftung
 
-## .
-
-Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988
+## Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988 13 .
 
 ## VIII. Schlussbestimmungen
 
@@ -382,18 +254,50 @@ Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschrifte
 
 Aufhebung eines Erlasses
 
-## wird aufgehoben.
-
-14 Die kantonale Fleischschauverordnung vom 18. Juni 1962
+## Die kantonale Fleischschauverordnung vom 18. Juni 1962 14 wird aufgehoben.
 
 ### § 22 <a id="art-22"></a>
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Juli 1996 in Kraft. Sie ist zu veröffentlichen.
+## Die Verordnung tritt am 1. Juli 1996 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 21. Juni 1996
+## Luzern, 21. Juni 1996
 
-Im Namen des Regierungsrates
+## Im Namen des Regierungsrates
 
-Der Schultheiss: Fellmann Der Staatsschreiber: Baumeler
+## Der Schultheiss: Fellmann
+
+## Der Staatsschreiber: Baumeler
+
+\* G 1996 144
+
+1 SR 817.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+1a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+
+2 SR 817.191.54
+
+3 SR 817.191.54
+
+4 SR 817.190
+
+5 SR 817.190.1
+
+6 SR 817.190
+
+7 SR 817.190
+
+8 SRL Nr. 687
+
+9 SRL Nr. 680
+
+10 SRL Nr. 681
+
+11 SRL Nr. 40
+
+12 SRL Nr. 40
+
+13 SRL Nr. 23
+
+14 V XVI 480 (SRL Nr. 844)

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "839"
 title: "Verordnung über die Hygiene, den Bau und die technischen Einrichtungen der öffentlichen Bäder"
 link: "https://www.lexfind.ch/fe/de/tol/11094"
-version_date: "2004-04-01"
+version_date: "2006-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -45,13 +45,13 @@ Bau und Betrieb
 
 ### 2 Vorbehalten bleiben sonstige Regelungen, insbesondere in den Bereichen Gifte, Umweltschutz, Arbeitnehmerschutz und Bau.
 
-### 3 Es dürfen nur vom BAG zugelassene Desinfektionsmittel und -verfahren für die Aufbereitung von Schwimmbadwasser eingesetzt werden. Wechsel der Desinfektionsmittel sind dem Kantonalen Laboratorium zu melden.
+### 3 Es dürfen nur vom BAG zugelassene Desinfektionsmittel und -verfahren für die Aufbereitung von Schwimmbadwasser eingesetzt werden. Wechsel der Desinfektionsmittel sind dem Kantonalen Amt für Lebensmittelkontrolle und Verbraucherschutz 1a zu melden.
 
 #### § 4 <a id="art-4"></a>
 
 Projektgenehmigung und Betriebsbewilligung
 
-### 1 Für Neu- und Umbauten öffentlicher Bäder sind vor Beginn der Bauarbeiten die Planungsunterlagen sowie eine Beschreibung der Badewasseraufbereitung und der übrigen technischen Einrichtungen der Dienststelle Wirtschaft und Arbeit 2 zur Genehmigung vorzulegen. Diese holt die Stellungnahmen des Kantonalen Laboratoriums und der Dienststelle Umwelt und Energie 3 ein.
+### 1 Für Neu- und Umbauten öffentlicher Bäder sind vor Beginn der Bauarbeiten die Planungsunterlagen sowie eine Beschreibung der Badewasseraufbereitung und der übrigen technischen Einrichtungen der Dienststelle Wirtschaft und Arbeit 2 zur Genehmigung vorzulegen. Diese holt die Stellungnahmen des Kantonalen Amtes für Lebensmittelkontrolle und Verbraucherschutz und der Dienststelle Umwelt und Energie 3 ein.
 
 ### 2 Neue und umgestaltete öffentliche Bäder sind, bevor sie in Betrieb genommen werden, der Dienststelle Wirtschaft und Arbeit zu melden. Der Betrieb darf erst aufgenommen werden, wenn die Dienststelle die Betriebsbewilligung erteilt hat. 4 
 
@@ -67,7 +67,7 @@ Selbstkontrolle
 
 Hygienekontrollen
 
-### 1 Die Hygienekontrollen in öffentlichen Bädern werden durch das Kantonale Laboratorium vorgenommen.
+### 1 Die Hygienekontrollen in öffentlichen Bädern werden durch das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz vorgenommen.
 
 ### 2 Sie umfassen Probenahmen zur chemischen, physikalischen und mikrobiologischen Untersuchung des Wassers und der Wasseraufbereitung, Inspektionen der Einrichtungen und, falls erforderlich, Raumluftmessungen.
 
@@ -85,19 +85,21 @@ Information über die Wasserqualität
 
 ### 1 Benützer und Benützerinnen von öffentlichen Bädern haben das Recht, von der betreibenden Person oder Gesellschaft Auskunft über die Wasserqualität zu erhalten.
 
-### 2 Das Kantonale Laboratorium kann die Öffentlichkeit über die Qualität des Wassers der öffentlichen Bäder informieren.
+### 2 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz kann die Öffentlichkeit über die Qualität des Wassers der öffentlichen Bäder informieren.
 
 #### § 9 <a id="art-9"></a>
 
 Vollzug
 
-## Für den Vollzug dieser Verordnung sind das Kantonale Laboratorium unter Aufsicht des Gesundheits- und Sozialdepartementes 5 sowie die Dienststelle Wirtschaft und Arbeit zuständig. Das Kantonale Laboratorium arbeitet mit der Dienststelle Umwelt und Energie und der Dienststelle Wirtschaft und Arbeit zusammen.
+## Für den Vollzug dieser Verordnung sind das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz unter Aufsicht des Gesundheits- und Sozialdepartementes 5 sowie die Dienststelle
+
+## Wirtschaft und Arbeit zuständig. Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz arbeitet mit der Dienststelle Umwelt und Energie und der Dienststelle Wirtschaft und Arbeit zusammen.
 
 ### § 10 <a id="art-10"></a>
 
 Schliessung öffentlicher Bäder
 
-### 1 Das Kantonale Laboratorium ist befugt, öffentliche Bäder zu schliessen, wenn sie den hygienischen Anforderungen nicht genügen und die Verantwortlichen trotz Androhung der Schliessung innert angesetzter Frist keine Abhilfe geschaffen haben.
+### 1 Das Kantonale Amt für Lebensmittelkontrolle und Verbraucherschutz ist befugt, öffentliche Bäder zu schliessen, wenn sie den hygienischen Anforderungen nicht genügen und die Verantwortlichen trotz Androhung der Schliessung innert angesetzter Frist keine Abhilfe geschaffen haben.
 
 ### 2 Sofern ein öffentliches Bad den übrigen Anforderungen nicht genügt, kann die Dienststelle Wirtschaft und Arbeit die Schliessung verfügen, wenn die Verantwortlichen trotz Androhung der Schliessung innert angesetzter Frist keine Abhilfe geschaffen haben.
 
@@ -107,11 +109,9 @@ Schliessung öffentlicher Bäder
 
 Rechtsmittel
 
-## Gegen Verfügungen des Kantonalen Laboratoriums und der Dienststelle Wirtschaft und Arbeit kann innert
+## Gegen Verfügungen des Kantonalen Amtes für Lebensmittelkontrolle und Verbraucherschutz und der Dienststelle Wirtschaft und Arbeit kann innert 20 Tagen beim Regierungsrat Verwaltungsbeschwerde erhoben werden. Entscheide des Regierungsrates können mit Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht weitergezogen werden.
 
-### 20 Tagen beim Regierungsrat Verwaltungsbeschwerde erhoben werden. Entscheide des Regierungsrates können mit Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht weitergezogen werden.
-
-#### § 12 <a id="art-12"></a>
+### § 12 <a id="art-12"></a>
 
 Anpassung bestehender Anlagen
 
@@ -158,3 +158,29 @@ Inkrafttreten
 ## Der Schultheiss: Fässler
 
 ## Der Staatsschreiber: Baumeler
+
+\* G 1995 160
+
+1 SRL Nr. 800
+
+1a Gemäss Änderung vom 17. Februar 2006 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2006 (G 2006 37), wurde in den §§ 3, 4, 6 und 8–11 die Bezeichnung «Kantonales Laboratorium» durch «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+
+2 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 4 und 9–11 die Bezeichnung «Amt für Industrie, Gewerbe und Handel» durch «Dienststelle Wirtschaft und Arbeit» ersetzt.
+
+3 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 4 und 9 die Bezeichnung «Amt für Umweltschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 245).
+
+5 Gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+
+6 V XVIII 362 (SRL Nr. 839)
+
+7 SRL Nr. 683
+
+8 SRL Nr. 839 Tabelle der Änderungen der Verordnung über die Hygiene, den Bau und die technischen Einrichtungen der öffentlichen Bäder vom 9. Mai 1995 (G 1995 160)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 3. 04 | — | G 2004 245 | § 4 | geändert |
