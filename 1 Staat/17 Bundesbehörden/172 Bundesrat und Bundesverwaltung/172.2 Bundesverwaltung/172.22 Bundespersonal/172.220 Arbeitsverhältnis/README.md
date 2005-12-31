@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [172.220.111.310.2](172.220.111.310.2%20Verordnung%20des%20VBS%20%C3%BCber%20das%20milit%C3%A4rische%20Personal%20%28V%20Mil%20Pers%29.md) | Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers) | V Mil Pers | 2004-01-01 | 2005-07-15 ([AS 2005 2693](https://fedlex.data.admin.ch/eli/oc/2005/463)) |
 | [172.220.111.310.3](172.220.111.310.3%20Verordnung%20des%20EFD%20%C3%BCber%20Hypothekardarlehen%20aus%20Mitteln%20von%20PUBLICA%20%28Hypothekardarlehensverordnung%20EFD%29.md) | Verordnung des EFD vom 10. Dezember 2001 über Hypothekardarlehen aus Mitteln von PUBLICA (Hypothekardarlehensverordnung EFD) |  | 2002-01-01 | 2006-01-01 ([AS 2005 2321](https://fedlex.data.admin.ch/eli/oc/2005/392)) |
 | [172.220.111.342.1](172.220.111.342.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Zulagen%20im%20Flug-%20und%20Fallschirmsprungdienst%E2%80%A6%20%28Flugzulagenverordnung%20VBS%29.md) | Verordnung des VBS vom 15. Mai 2003 über die Zulagen im Flug- und Fallschirmsprungdienst des VBS (Flugzulagenverordnung VBS) |  | 2003-06-01 | 2005-01-01 ([AS 2004 5009](https://fedlex.data.admin.ch/eli/oc/2004/764)) |
+| [172.220.111.342.2](172.220.111.342.2%20Verordnung%20des%20VBS%20%C3%BCber%20Lohnmassnahmen%20zu%20Gunsten%20des%20milit%C3%A4rischen%20Personals%20in%20den%20Jahren%E2%80%A6.md) | Verordnung des VBS vom 11. November 2005 über Lohnmassnahmen zu Gunsten des militärischen Personals in den Jahren 20062010 |  | 2006-01-01 | 2006-01-01 ([AS 2005 5603](https://fedlex.data.admin.ch/eli/oc/2005/763)) |
 | [172.220.111.343.1](172.220.111.343.1%20Verordnung%20des%20VBS%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionsbewertungsverordnung%20VBS%29.md) | Verordnung des VBS vom 21. Juni 2005 über die Bewertung der besonderen Funktionen im VBS (Funktionsbewertungsverordnung VBS) |  | 2005-07-01 | 2005-07-01 ([AS 2005 2481](https://fedlex.data.admin.ch/eli/oc/2005/424)) |
 | [172.220.111.343.2](172.220.111.343.2%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Bewertung%20der%20besonderen%20Funktionen%E2%80%A6%20%28Funktionenbewertungsverordnung%20EDI%29.md) | Verordnung des EDI vom 28. März 2002 über die Bewertung der besonderen Funktionen im EDI (Funktionenbewertungsverordnung EDI) |  | 2002-04-01 | 2003-07-01 ([AS 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Verordnung%20des%20EDA%20zur%20Bundespersonalverordnung%20%28VBPV-EDA%29.md) | Verordnung des EDA vom 20. September 2002 zur Bundespersonalverordnung (VBPV-EDA) | VBPV-EDA | 2002-10-01 | 2005-11-01 ([AS 2005 4703](https://fedlex.data.admin.ch/eli/oc/2005/623)) |
