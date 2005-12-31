@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.11](412.11%20Schulgesetz.md) | Schulgesetz | SchulG | 2006-01-01 | 2006-01-01 |
 | [412.111](412.111%20Vollziehungsverordnung%20zum%20Schulgesetz%20%28Schulverordnung%3B%20SchulV%29.md) | Vollziehungsverordnung zum Schulgesetz | Schulverordnung; SchulV | 2005-08-01 | 2005-08-01 |
 | [412.112](412.112%20Vollziehungsverordnung%20des%20Erziehungsrates%20zum%20Schulgesetz%20%28Schulreglement%3B%20SchulR%29.md) | Vollziehungsverordnung des Erziehungsrates zum Schulgesetz | Schulreglement; SchulR | 2002-08-01 | 2002-08-01 |
 | [412.113](412.113%20Reglement%20%C3%BCber%20die%20Promotion%20an%20den%20%C3%B6ffentlichen%20Schulen%20%28Promotionsreglement%2C%20PromR%29.md) | Reglement über die Promotion an den öffentlichen Schulen | Promotionsreglement, PromR | 2005-08-01 | 2005-08-01 |
