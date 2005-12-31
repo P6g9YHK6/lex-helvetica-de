@@ -3,7 +3,7 @@ canton: "BL"
 nr: "341"
 title: "Gesetz über die Verkehrsabgaben"
 link: "https://bl.clex.ch/app/de/texts_of_law/341"
-version_date: "1992-09-28"
+version_date: "2006-01-01"
 type: "Gesetz"
 adopted: "2013-10-17"
 in_force_since: "1992-09-28"
@@ -193,6 +193,16 @@ c. den Erlass von Ausführungsbestimmungen.
 
 [^art_15-1]: Fassung vom 19. September 1985 (GS 29.148), in Kraft seit 1. Januar 1986.
 
+## § 15a[^art_15a-1] Zeitlich befristete Aufhebung des Verkehrssteuer Rabattes <a id="art-15a"></a>
+
+<sup>1</sup> § 10a wird per 1. Januar 2007 für die Dauer von 5 Jahren ausser Kraft gesetzt.
+
+<sup>2</sup> Von der Ausser-Kraft-Setzung des Verkehrssteuer Rabattes gemäss Absatz 1 ausgenommen sind alle Motorfahrzeuge, die der leistungsabhängigen Schwerverkehrsabgabe des Bundes unterliegen.
+
+<sup>3</sup> Reichen nach Ablauf der Frist gemäss Absatz 1 die Fondsmittel für die Fertigstellung der H2 Pratteln-Liestal gemäss § 1 des Gesetzes über den unverzüglichen Bau der H2 zwischen Pratteln und Liestal nicht aus und kann zu diesem Zeitpunkt der Fehlbetrag nicht durch rechtskräftig zugesicherte Beiträge des Bundes gedeckt werden, so verlängert sich die befristete Ausser-Kraft-Setzung des Verkehrssteuer-Rabattes so lange, bis die Finanzierung gemäss § 2 dieses Gesetzes (Fonds zum Bau der H2 Pratteln-Liestal) gesichert ist, im Maximum jedoch um weitere 5 Jahre.
+
+[^art_15a-1]: Fassung vom 18. Mai 2006 (GS 35.1007), in Kraft seit 1. Januar 2006.
+
 ## § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
 
 Es werden aufgehoben:
@@ -206,6 +216,8 @@ b. die §§ 26, 31, 32 und 34–36 der Verordnung vom 4. April 1968[^art_16-2] z
 
 ## § 17 Inkrafttreten <a id="art-17"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten[^art_17-1] dieses Gesetzes.
+6
 
-[^art_17-1]: Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+Der Regierungsrat beschliesst das Inkrafttreten<sup>1</sup> dieses Gesetzes.
+
+<sup>1</sup> <sup>Durch RRB vom 13. Oktober 1981 auf den 1. Januar 1982 in Kraft gesetzt.</sup>
