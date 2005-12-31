@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -23,6 +23,7 @@
 | [817.022.110](817.022.110%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholische%20Getr%C3%A4nke.md) | Verordnung des EDI vom 23. November 2005 über alkoholische Getränke |  | 2006-01-01 | 2006-01-01 ([AS 2005 6097](https://fedlex.data.admin.ch/eli/oc/2005/803)) |
 | [817.022.111](817.022.111%20Verordnung%20des%20EDI%20%C3%BCber%20alkoholfreie%20Getr%C3%A4nke%20%28insbesondere%20Tee%2C%20Kr%C3%A4utertee%2C%20Kaffee%2C%20S%C3%A4fte%2C%20Sirupe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über alkoholfreie Getränke (insbesondere Tee, Kräutertee, Kaffee, Säfte, Sirupe, Limonaden) |  | 2006-01-01 | 2006-01-01 ([AS 2005 6135](https://fedlex.data.admin.ch/eli/oc/2005/804)) |
 | [817.022.31](817.022.31%20Verordnung%20des%20EDI%20%C3%BCber%20die%20in%20Lebensmitteln%20zul%C3%A4ssigen%20Zusatzstoffe%20%28Zusatzstoffverordnung%2C%20ZuV%29.md) | Verordnung des EDI vom 23. November 2005 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) | ZuV | 2006-01-01 | 2006-01-01 ([AS 2005 6191](https://fedlex.data.admin.ch/eli/oc/2005/806)) |
+| [817.022.32](817.022.32%20Verordnung%20des%20EDI%20%C3%BCber%20den%20Zusatz%20essenzieller%20oder%20physiologisch%20n%C3%BCtzlicher%20Stoffe%E2%80%A6.md) | Verordnung des EDI vom 23. November 2005 über den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln |  | 2006-01-01 | 2006-01-01 ([AS 2005 6345](https://fedlex.data.admin.ch/eli/oc/2005/807)) |
 | [817.041.1](817.041.1%20Verordnung%20des%20EDI%20%C3%BCber%20Materialien%20und%20Gegenst%C3%A4nde%20aus%20Kunststoff%20%28Kunststoffverordnung%2C%20KsV%29.md) | Verordnung des EDI vom 26. Juni 1995 über Materialien und Gegenstände aus Kunststoff (Kunststoffverordnung, KsV) | KsV | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.042.1](817.042.1%20Verordnung%20des%20EDI%20%C3%BCber%20kosmetische%20Mittel%20%28VKos%29.md) | Verordnung des EDI vom 26. Juni 1995 über kosmetische Mittel (VKos) | VKos | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
 | [817.043.1](817.043.1%20Verordnung%20%C3%BCber%20die%20Brennbarkeit%20textiler%20Materialien%20%28Brennbarkeitsverordnung%2C%20BrbV%29.md) | Verordnung vom 26. Juni 1995 über die Brennbarkeit textiler Materialien (Brennbarkeitsverordnung, BrbV) | BrbV | 1995-07-01 | 2005-08-01 ([AS 2005 3389](https://fedlex.data.admin.ch/eli/oc/2005/493)) |
