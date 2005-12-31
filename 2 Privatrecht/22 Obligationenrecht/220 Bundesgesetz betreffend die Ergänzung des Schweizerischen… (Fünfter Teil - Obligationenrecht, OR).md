@@ -3,8 +3,8 @@ sr: "220"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20051201/de"
-version_date: "2005-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377/20060101/de"
+version_date: "2006-01-01"
 type: "Bundesgesetz"
 adopted: "1911-03-30"
 in_force_since: "1912-01-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 # Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)
 
-vom 30. März 1911 (Stand am 29. November 2005)
+vom 30. März 1911 (Stand am 6. Dezember 2005)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -700,7 +700,7 @@ Bei Tötung eines Menschen oder Körperverletzung kann der Richter unter Würdig
 
 ###### Art. 59*a*[^art_59a-1] <a id="art-59a"></a>
 
-<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für <br>Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
+<sup>1</sup> Der Inhaber eines Signaturschlüssels haftet Drittpersonen für Schäden, die diese erleiden, weil sie sich auf das qualifizierte gültige Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003[^art_59a-2] über die elektronische Signatur verlassen haben.
 
 <sup>2</sup> Die Haftung entfällt, wenn der Inhaber des Signaturschlüssels glaubhaft darlegen kann, dass er die nach den Umständen notwendigen und zumutbaren Sicherheitsvorkehrungen getroffen hat, um den Missbrauch des Signaturschlüssels zu verhindern.
 
@@ -5510,34 +5510,34 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 
 <sup>1</sup> Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften weder zuungunsten des Arbeitgebers noch des Arbeitnehmers abgewichen werden:
 
-| Artikel 321c: | Absatz 1 (Überstundenarbeit) |
+| Artikel 321*c*: | Absatz 1 (Überstundenarbeit) |
 |---|---|
 | Artikel 323: | Absatz 4 (Vorschuss) |
-| Artikel 323b: | Absatz 2 (Verrechnung mit Gegenforderungen) |
+| Artikel 323*b*: | Absatz 2 (Verrechnung mit Gegenforderungen) |
 | Artikel 325: | Absatz 2 (Abtretung und Verpfändung von Lohnforderungen) |
 | Artikel 326: | Absatz 2 (Zuweisung von Arbeit) |
-| Artikel 329d: | Absätze 2 und 3 (Ferienlohn) |
+| Artikel 329*d*: | Absätze 2 und 3 (Ferienlohn) |
 | Artikel 331: | Absätze 1 und 2 (Zuwendungen für die Personalfürsorge) |
-| Artikel 331b: | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
+| Artikel 331*b:* | (Abtretung und Verpfändung von Forderungen auf Vorsorgeleistungen)[^art_361-1] |
 | ...[^art_361-2] |  |
 | Artikel 334: | Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis) |
 | Artikel 335: | (Kündigung des Arbeitsverhältnisses) |
 | Artikel 336: | Absatz 1 (Missbräuchliche Kündigung) |
-| Artikel 336a: | (Entschädigung bei missbräuchlicher Kündigung) |
-| Artikel 336b: | (Geltendmachung der Entschädigung) |
-| Artikel 336d: | (Kündigung zur Unzeit durch den Arbeitnehmer) |
+| Artikel 336*a*: | (Entschädigung bei missbräuchlicher Kündigung) |
+| Artikel 336*b*: | (Geltendmachung der Entschädigung) |
+| Artikel 336*d*: | (Kündigung zur Unzeit durch den Arbeitnehmer) |
 | Artikel 337: | Absätze 1 und 2 (Fristlose Auflösung aus wichtigen Gründen) |
-| Artikel 337b: | Absatz 1 (Folgen bei gerechtfertigter Auflösung) |
-| Artikel 337d: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
+| Artikel 337*b*: | Absatz 1 (Folgen bei gerechtfertigter Auflösung) |
+| Artikel 337*d*: | (Folgen bei ungerechtfertigtem Nichtantritt oder Verlassen der Arbeitsstelle) |
 | Artikel 339: | Absatz 1 (Fälligkeit der Forderungen) |
-| Artikel 339a: | (Rückgabepflichten) |
-| Artikel 340b: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
+| Artikel 339*a*: | (Rückgabepflichten) |
+| Artikel 340*b*: | Absätze 1 und 2 (Folgen der Übertretung des Konkurrenzverbotes) |
 | Artikel 342: | Absatz 2 (Zivilrechtliche Wirkungen des <br>öffentlichen Rechts) |
 | ...[^art_361-3] |  |
 | Artikel 346: | (Vorzeitige Auflösung des Lehrvertrages) |
-| Artikel 349c: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
+| Artikel 349*c*: | Absatz 3 (Verhinderung an der Reisetätigkeit) |
 | Artikel 350: | (Besondere Kündigung) |
-| Artikel 350a: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
+| Artikel 350*a*: | Absatz 2 (Rückgabepflichten).[^art_361-4] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitgebers oder des Arbeitnehmers abweichen, sind nichtig.
 
@@ -5552,60 +5552,60 @@ Erlässt ein Kanton in Anwendung von Artikel 360*a* einen Normalarbeitsvertrag, 
 
 1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf von den folgenden Vorschriften zuungunsten der Arbeitnehmerin oder des Arbeitnehmers nicht abgewichen werden:[^art_362-1]
 
-| Artikel 321e: | (Haftung des Arbeitnehmers) |
+| Artikel 321*e*: | (Haftung des Arbeitnehmers) |
 |---|---|
-| Artikel 322a: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
-| Artikel 322b: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
-| Artikel 322c: | (Provisionsabrechnung) |
-| Artikel 323b: | Absatz 1 zweiter Satz (Lohnabrechnung) |
+| Artikel 322*a*: | Absätze 2 und 3 (Anteil am Geschäftsergebnis) |
+| Artikel 322*b*: | Absätze 1 und 2 (Entstehung des Provisionsanspruchs) |
+| Artikel 322*c*: | (Provisionsabrechnung) |
+| Artikel 323*b*: | Absatz 1 zweiter Satz (Lohnabrechnung) |
 | Artikel 324: | (Lohn bei Annahmeverzug des Arbeitgebers) |
-| Artikel 324a: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
-| Artikel 324b: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
+| Artikel 324*a*: | Absätze 1 und 3 (Lohn bei Verhinderung des Arbeitnehmers) |
+| Artikel 324*b*: | (Lohn bei obligatorischer Versicherung des Arbeitnehmers) |
 | Artikel 326: | Absätze 1, 3 und 4 (Akkordlohnarbeit) |
-| Artikel 326a: | (Akkordlohn |
-| Artikel 327a: | Absatz 1 (Auslagenersatz im Allgemeinen) |
-| Artikel 327b: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
-| Artikel 327c: | Absatz 2 (Vorschuss für Auslagen) |
+| Artikel 326*a*: | (Akkordlohn |
+| Artikel 327*a*: | Absatz 1 (Auslagenersatz im Allgemeinen) |
+| Artikel 327*b*: | Absatz 1 (Auslagenersatz bei Motorfahrzeug) |
+| Artikel 327*c*: | Absatz 2 (Vorschuss für Auslagen) |
 | Artikel 328: | (Schutz der Persönlichkeit des Arbeitnehmers im Allgemeinen) |
-| Artikel 328a: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
-| Artikel 328b | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-2] |
+| Artikel 328*a*: | (Schutz der Persönlichkeit bei Hausgemeinschaft) |
+| Artikel 328*b* | (Schutz der Persönlichkeit bei der Bearbeitung von Personendaten)[^art_362-2] |
 | Artikel 329: | Absätze 1, 2 und 3 (Freizeit) |
-| Artikel 329a: | Absätze 1 und 3 (Dauer der Ferien) |
-| Artikel 329b: | Absätze 2 und 3 (Kürzung der Ferien) |
-| Artikel 329c: | (Zusammenhang und Zeitpunkt der Ferien) |
-| Artikel 329d: | Absatz 1 (Ferienlohn) |
-| Artikel 329e: | Absätze 1 und 3 (Jugendurlaub)[^art_362-3] |
-| Artikel 329f: | (Mutterschaftsurlaub)[^art_362-4] |
+| Artikel 329*a*: | Absätze 1 und 3 (Dauer der Ferien) |
+| Artikel 329*b*: | Absätze 2 und 3 (Kürzung der Ferien) |
+| Artikel 329*c*: | (Zusammenhang und Zeitpunkt der Ferien) |
+| Artikel 329*d*: | Absatz 1 (Ferienlohn) |
+| Artikel 329*e*: | Absätze 1 und 3 (Jugendurlaub)[^art_362-3] |
+| Artikel 329*f*: | (Mutterschaftsurlaub)[^art_362-4] |
 | Artikel 330: | Absätze 1, 3 und 4 (Kaution) |
-| Artikel 330a: | (Zeugnis) |
+| Artikel 330*a*: | (Zeugnis) |
 | Artikel 331: | Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge) |
-| Artikel 331a: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-5] |
+| Artikel 331*a*: | (Beginn und Ende des Vorsorgeschutzes)[^art_362-5] |
 | ...[^art_362-6] |  |
 | Artikel 332: | Absatz 4 (Vergütung bei Erfindungen) |
 | Artikel 333: | Absatz 3 (Haftung bei Übergang des Arbeitsverhältnisses) |
 | Artikel 336: | Absatz 2 (Missbräuchliche Kündigung durch den Arbeitgeber) |
-| Artikel 336c: | (Kündigung zur Unzeit durch den Arbeitgeber) |
-| Artikel 337a: | (Fristlose Auflösung wegen Lohngefährdung) |
-| Artikel 337c: | Absatz 1 (Folgen bei ungerechtfertigter Entlassung) |
+| Artikel 336*c*: | (Kündigung zur Unzeit durch den Arbeitgeber) |
+| Artikel 337*a*: | (Fristlose Auflösung wegen Lohngefährdung) |
+| Artikel 337*c*: | Absatz 1 (Folgen bei ungerechtfertigter Entlassung) |
 | Artikel 338: | (Tod des Arbeitnehmers) |
-| Artikel 338a: | (Tod des Arbeitgebers) |
-| Artikel 339b: | (Voraussetzungen der Abgangsentschädigung) |
-| Artikel 339d: | (Ersatzleistungen) |
+| Artikel 338*a*: | (Tod des Arbeitgebers) |
+| Artikel 339*b*: | (Voraussetzungen der Abgangsentschädigung) |
+| Artikel 339*d*: | (Ersatzleistungen) |
 | Artikel 340: | Absatz 1 (Voraussetzungen des Konkurrenzverbotes) |
-| Artikel 340a: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
-| Artikel 340c: | (Wegfall des Konkurrenzverbotes) |
+| Artikel 340*a*: | Absatz 1 (Beschränkung des Konkurrenzverbotes) |
+| Artikel 340*c*: | (Wegfall des Konkurrenzverbotes) |
 | Artikel 341: | Absatz 1 (Unverzichtbarkeit) |
-| Artikel 345a: | (Pflichten des Lehrmeisters[^art_362-7]) |
-| Artikel 346a: | (Lehrzeugnis) |
-| Artikel 349a: | Absatz 1 (Lohn des Handelsreisenden) |
-| Artikel 349b: | Absatz 3 (Ausrichtung der Provision) |
-| Artikel 349c: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
-| Artikel 349e: | Absatz 1 (Retentionsrecht des Handelsreisenden |
-| Artikel 350a: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
-| Artikel 352a: | Absatz 3 (Haftung des Heimarbeiters) |
+| Artikel 345*a*: | (Pflichten des Lehrmeisters[^art_362-7]) |
+| Artikel 346*a*: | (Lehrzeugnis) |
+| Artikel 349*a*: | Absatz 1 (Lohn des Handelsreisenden) |
+| Artikel 349*b*: | Absatz 3 (Ausrichtung der Provision) |
+| Artikel 349*c*: | Absatz 1 (Lohn bei Verhinderung an der Reisetätigkeit) |
+| Artikel 349*e*: | Absatz 1 (Retentionsrecht des Handelsreisenden |
+| Artikel 350*a*: | Absatz 1 (Provision bei Beendigung des Arbeitsverhältnisses) |
+| Artikel 352*a*: | Absatz 3 (Haftung des Heimarbeiters) |
 | Artikel 353: | (Abnahme des Arbeitserzeugnisses) |
-| Artikel 353a: | (Ausrichtung des Lohnes) |
-| Artikel 353b: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-8] |
+| Artikel 353*a*: | (Ausrichtung des Lohnes) |
+| Artikel 353*b*: | Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).[^art_362-8] |
 
 <sup>2</sup> Abreden sowie Bestimmungen von Normalarbeitsverträgen und Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
@@ -9400,9 +9400,10 @@ Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den Herstellungsko
 
 <sup>5</sup> Konzessionierte Transportanstalten sind, unter Vorbehalt abweichender Bestimmungen des öffentlichen Rechts, von der Pflicht zur Bildung der Reserve befreit.
 
-<sup>6</sup> Versicherungseinrichtungen bilden ihre Reserve nach dem von der zuständigen Aufsichtsbehörde genehmigten Geschäftsplan.
+<sup>6</sup> …[^art_671-2]
 
 [^art_671-1]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992 (AS 1992 733 786; BBl 1983 II 745).
+[^art_671-2]: Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
 
 ###### 2. Reserve für eigene Aktien
 
@@ -11842,7 +11843,9 @@ Die Rechte, die den Genossenschaftern in den Angelegenheiten der Genossenschaft,
 
 <sup>3</sup> Soweit der Reservefonds die Hälfte des übrigen Genossenschaftsvermögens oder, wenn Anteilscheine bestehen, die Hälfte des Genossenschaftskapitals nicht übersteigt, darf er nur zur Deckung von Verlusten oder zu Massnahmen verwendet werden, die geeignet sind, in Zeiten schlechten Geschäftsganges die Erreichung des Genossenschaftszweckes sicherzustellen.
 
-<sup>4</sup> Bei den konzessionierten Versicherungsgenossenschaften ist der Reservefonds nach Massgabe ihres vom Bundesrat genehmigten Geschäftsplanes zu bilden.
+<sup>4</sup> …[^art_860-1]
+
+[^art_860-1]: Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
 
 ###### 4. Reinertrag bei Kreditgenossenschaften
 
@@ -12637,6 +12640,14 @@ Wenn das Geschäft, dessen Firma eingetragen ist, zu bestehen aufhört oder auf 
 ###### Art. 941 <a id="art-941"></a>
 
 Der Registerführer hat die Beteiligten zur Erfüllung der Anmeldungspflicht anzuhalten und nötigenfalls die vorgeschriebenen Eintragungen von Amtes wegen vorzunehmen.
+
+###### 3. Mitteilung von Mängeln an die Aufsichtsbehörde
+
+###### Art. 941*a*[^art_941a-1] <a id="art-941a"></a>
+
+Der Registerführer teilt der Aufsichtsbehörde Mängel in der gesetzlich zwingend vorgeschriebenen Organisation der Stiftung mit.
+
+[^art_941a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545 4549; BBl 2003 8153 8191).
 
 ##### VIII. Nichtbefolgung der Vorschriften
 
@@ -15336,7 +15347,7 @@ Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 [^art_6-4]: [BS 2 776; AS 1966 57 Art. 69]
 [^art_6-5]: [AS 1949 II 1293]
 [^art_6-6]: [AS 1953 1073, 1954 1364 Art. 1, 1958 659, 1959 588, 1960 1279, 1962 203 1144 Art. 14 1412, 1967 722, 1968 92, 1974 763, 1975 1088, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611, 1992 1860 Art. 75 Ziff. 5 1986 Art. 36 Abs. 1, 1993 1410 Art. 92 Ziff. 4 1571 2080 Anhang Ziff. 11, 1994 28, 1995 1469 Art. 59 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2 2783, 1997 1187 1190, 1998 1822. AS 1998 3033 Anhang Bst. c]
-[^art_6-7]: SR 834.1. Heute: BG über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz (EOG).
+[^art_6-7]: SR 834.1. Heute: BG über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG).
 [^art_6-8]: SR 221.215.311
 [^art_6-9]: [AS 1962 1089, 1964 487 Art. 22 Abs. 2 Bst. b, 1968 1025 Art. 35, 1969 310 Ziff. III, 1971 751, 1978 50 570, 1985 1649, 1990 1882 Anhang Ziff. 7, 1992 288 Anhang Ziff. 22, 1993 2043 Anhang Ziff. 3, 1994 2626 Art. 71]
 [^art_6-10]: [AS 1965 321 428, 1968 86, 1972 1681, 1975 1078 Ziff. III, 1977 2249 Ziff. I 331. AS 1979 1687 Art. 75]
@@ -15637,7 +15648,7 @@ In Ergänzung zu Artikel 685*d* Absatz 1 kann die Gesellschaft, aufgrund statuta
 
 Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel 24–33 des Obligationenrechtes[^art_5-2] Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien mehr ausgeben, deren Nennwert mehr als das Zehnfache des Nennwertes der kleineren Aktien oder weniger als zehn Prozent des Nennwertes der grösseren Aktien beträgt.
 
-[^art_5-2]: Siehe hiervor.
+[^art_5-2]: Siehe hiervor
 
 ##### 4. Qualifizierte Mehrheiten
 
@@ -15741,11 +15752,39 @@ Der Bundesrat bestimmt das Inkrafttreten.
 
 Inhaltsverzeichnis
 
-A. Haft- und Reugeld Art. 158
-
 E. Rechte an Erfindungen und Designs Art. 332
 
 [^schlussbestimmungen_zum_zweiten_abschnit-2]: Dieser Art. hat heute eine neue Fassung.
 [^schlussbestimmungen_zum_zweiten_abschnit-3]: [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107 Art. 80 Bst. *c*]
 [^schlussbestimmungen_zum_zweiten_abschnit-4]: Für den Text dieser Bestimmungen siehe AS 1949 I 791.
 [^schlussbestimmungen_zum_zweiten_abschnit-5]: [AS 34 231, 35 297, 36 623 893]
+
+### *I. Ausstellung und Form des gezogenen Wechsels*
+
+### *II. Indossament*
+
+### *III. Annahme*
+
+### *IV. Wechselbürgschaft*
+
+### *V. Verfall*
+
+### *VI. Zahlung*
+
+### *VII. Rückgriff mangels Annahme und mangels Zahlung*
+
+### *VIII. Übergang der Deckung*
+
+IX. Ehreneintritt
+
+### *X. Ausfertigung mehrerer Stücke eines Wechsels (Duplikate),* *Wechselabschriften (Wechselkopien)*
+
+### *XI. Änderungen des Wechsels*
+
+### *XII. Verjährung*
+
+### *XIII. Kraftloserklärung*
+
+### *XIV. Allgemeine Vorschriften*
+
+### *XV. Geltungsbereich der Gesetze*
