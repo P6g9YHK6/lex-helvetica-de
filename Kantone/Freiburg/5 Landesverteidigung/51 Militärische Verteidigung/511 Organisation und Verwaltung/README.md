@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,4 +18,6 @@
 | [511.29](511.29%20Verordnung%20%C3%BCber%20die%20Umschreibung%20der%20Milit%C3%A4rsektion%20Freiburg.md) | Verordnung über die Umschreibung der Militärsektion Freiburg |  | 2005-01-01 | 2005-01-01 |
 | [511.30](511.30%20Verordnung%20%C3%BCber%20die%20Umschreibung%20der%20Milit%C3%A4rsektion%20Tafers.md) | Verordnung über die Umschreibung der Militärsektion Tafers |  | 2005-01-01 | 2005-01-01 |
 | [511.31](511.31%20Verordnung%20%C3%BCber%20die%20Neuumschreibung%20einiger%20Milit%C3%A4rsektionen.md) | Verordnung über die Neuumschreibung einiger Militärsektionen |  | 2005-01-01 | 2005-01-01 |
+| [511.32](511.32%20Verordnung%20%C3%BCber%20die%20Neuumschreibung%20einiger%20Milit%C3%A4rsektionen.md) | Verordnung über die Neuumschreibung einiger Militärsektionen |  | 2006-01-01 | 2006-01-01 |
 | [511.52](511.52%20Beschluss%20%C3%BCber%20die%20Zuweisung%20der%20Kompetenzen%20f%C3%BCr%20milit%C3%A4rische%20Disziplinarstrafen.md) | Beschluss über die Zuweisung der Kompetenzen für militärische Disziplinarstrafen |  | 1996-07-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |
+| [511.62](511.62%20Beschluss%20%C3%BCber%20die%20Besoldung%20der%20milit%C3%A4rischen%20Sektionschefs.md) | Beschluss über die Besoldung der militärischen Sektionschefs |  | 2006-01-01 | 2006-01-01 |
