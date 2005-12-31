@@ -2,14 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz | 2005-01-01 | 2005-01-01 |
+| [153.2](153.2%20Verordnung%20%C3%BCber%20die%20%C3%84mterzuteilung%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Ämterzuteilung | Organisationsverordnung, OV | 2006-01-01 | 2006-01-01 |
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 1999-03-16 |
+| [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2006-01-01 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2004-07-01 |
 | [153.63](153.63%20Verordnung%20%C3%BCber%20die%20Erprobung%20der%20Verwaltungsf%C3%BChrung%20mit%20Leistungsauftrag%20und%20Globalbudget%20%C2%ABPragma%C2%BB.md) | Verordnung über die Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» |  | 2005-01-01 | 2005-01-01 |
