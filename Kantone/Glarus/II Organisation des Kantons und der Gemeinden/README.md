@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [II A](II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/) | Organisation und Aufgabe des Kantons | <details><summary>10 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/II%20A/">II A</a>  (10)</details> |
+| [II A](II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/) | Organisation und Aufgabe des Kantons | <details><summary>11 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20A%20Organisation%20und%20Aufgabe%20des%20Kantons/II%20A/">II A</a>  (11)</details> |
 | [II C](II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/) | Besoldungen, Entschädigungen und Teuerungszulagen | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20C%20Besoldungen%2C%20Entsch%C3%A4digungen%20und%20Teuerungszulagen/II%20C/">II C</a>  (16)</details> |
 | [II D](II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/) | Behörden-, Personal- und Pfarrerversicherung | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="II%20D%20Beh%C3%B6rden-%2C%20Personal-%20und%20Pfarrerversicherung/II%20D/">II D</a>  (6)</details> |
 | [II E](II%20E%20Gemeindewesen/) | Gemeindewesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="II%20E%20Gemeindewesen/II%20E-2%20Gemeindegesetz%20%28GG%29.md">II E/2</a> Gemeindegesetz</details> |
