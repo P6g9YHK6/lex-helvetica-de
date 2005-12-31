@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -15,8 +15,9 @@
 | [526](526%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Soziale%20Arbeit%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Soziale Arbeit Luzern |  | 2004-04-01 | 2004-04-01 |
 | [527](527%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Hochschule%20f%C3%BCr%20Gestaltung%20und%20Kunst%20Luzern.md) | Aufnahme- und Prüfungsordnung der Hochschule für Gestaltung und Kunst Luzern |  | 2004-10-01 | 2004-10-01 |
 | [528](528%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20der%20Musikhochschule%20Luzern.md) | Aufnahme- und Prüfungsordnung der Musikhochschule Luzern |  | 2001-10-01 | 2003-07-01 |
-| [537](537%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2003-01-20 | 2003-01-20 |
+| [537](537%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2003-01-20 | 2006-01-01 |
 | [538](538%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-12-24 | 2002-12-24 |
 | [520a](520a%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282001%29.md) | Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2001-01-01 | - |
 | [520c](520c%20Verordnung%20%C3%BCber%20die%20Beir%C3%A4te%20der%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz%20%282002%29.md) | Verordnung über die Beiräte der Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2002-05-01 | - |
 | [520d](520d%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Hochschulen%20des%20Kantons%20Luzern%20in%20der%20Fachhochschule%20Zentralschweiz.md) | Verordnung zum Gesetz über die Hochschulen des Kantons Luzern in der Fachhochschule Zentralschweiz |  | 2002-10-01 | 2002-10-01 |
+| [521b](521b%20Aufnahme-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Weiterbildungsangebote%20an%20den%20Teilschulen%20der%20Fachhochschule%E2%80%A6.md) | Aufnahme- und Prüfungsordnung für die Weiterbildungsangebote an den Teilschulen der Fachhochschule Zentralschweiz |  | 2006-01-01 | 2006-01-01 |
