@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
 
 ## Erlasse
 
@@ -34,6 +34,7 @@
 | [817.044.1](817.044.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Sicherheit%20von%20Spielzeug%20%28Spielzeugverordnung%2C%20VSS%29.md) | Verordnung des EDI vom 27. März 2002 über die Sicherheit von Spielzeug (Spielzeugverordnung, VSS) | VSS | 2002-05-01 | 2006-01-01 ([AS 2005 6585](https://fedlex.data.admin.ch/eli/oc/2005/815)) |
 | [817.06](817.06%20Verordnung%20%C3%BCber%20Tabakerzeugnisse%20und%20Raucherwaren%20mit%20Tabakersatzstoffen%20%28Tabakverordnung%2C%20TabV%29.md) | Verordnung vom 27. Oktober 2004 über Tabakerzeugnisse und Raucherwaren mit Tabakersatzstoffen (Tabakverordnung, TabV) | TabV | 2004-11-01 | 2006-01-01 ([AS 2005 5451](https://fedlex.data.admin.ch/eli/oc/2005/746)) |
 | [817.190](817.190%20Verordnung%20%C3%BCber%20das%20Schlachten%20und%20die%20Fleischkontrolle%20%28VSFK%29.md) | Verordnung vom 23. November 2005 über das Schlachten und die Fleischkontrolle (VSFK) | VSFK | 2006-01-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
+| [817.190.1](817.190.1%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Hygiene%20beim%20Schlachten%20%28VHyS%29.md) | Verordnung des EVD über die Hygiene beim Schlachten (VHyS) | VHyS | 2006-01-01 | 2006-01-01 ([AS 2005 6591](https://fedlex.data.admin.ch/eli/oc/2005/816)) |
 | [817.191.54](817.191.54%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20Kontrollorgane%20f%C3%BCr%20die%20Fleischhygiene%20%28VAFHy%29.md) | Verordnung vom 1. März 1995 über die Ausbildung der Kontrollorgane für die Fleischhygiene (VAFHy) | VAFHy | 1995-07-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.45](817.45%20Verordnung%20%C3%BCber%20die%20Lebensmittelkontrolle%20in%20der%20Armee%20%28VLKA%29.md) | Verordnung vom 8. Dezember 1997 über die Lebensmittelkontrolle in der Armee (VLKA) | VLKA | 1998-01-01 | 2006-01-01 ([AS 2005 5493](https://fedlex.data.admin.ch/eli/oc/2005/747)) |
 | [817.451](817.451%20Verordnung%20%C3%BCber%20die%20Lebensmittel-Selbstkontrolle%20in%20der%20Armee%20und%20ihre%20%C3%9Cberpr%C3%BCfung.md) | Verordnung vom 22. Januar 1998 über die Lebensmittel-Selbstkontrolle in der Armee und ihre Überprüfung |  | 1998-02-01 | 1998-02-01 ([AS 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
