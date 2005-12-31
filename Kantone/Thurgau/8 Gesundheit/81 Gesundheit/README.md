@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [810](810%20Allgemein/) | Allgemein | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="810%20Allgemein/810.7%20Gesetz%20zum%20Schutz%20vor%20bleibenden%20Ver%C3%A4nderungen%20des%20menschlichen%20Erbgutes.md">810.7</a> Gesetz zum Schutz vor bleibenden Veränderungen des menschlichen Erbgutes</details> |
+| [810](810%20Allgemein/) | Allgemein | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="810%20Allgemein/810.1%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%29.md">810.1</a> Gesetz über das Gesundheitswesen<br>📄 <a href="810%20Allgemein/810.7%20Gesetz%20zum%20Schutz%20vor%20bleibenden%20Ver%C3%A4nderungen%20des%20menschlichen%20Erbgutes.md">810.7</a> Gesetz zum Schutz vor bleibenden Veränderungen des menschlichen Erbgutes</details> |
 | [811](811%20Berufe%20des%20Gesundheitswesens%20und%20Einrichtungen%20f%C3%BCr%20Kranke%E2%80%A6/) | Berufe des Gesundheitswesens und Einrichtungen für Kranke, Verunfallte und andere Pflegebedürftige | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="811%20Berufe%20des%20Gesundheitswesens%20und%20Einrichtungen%20f%C3%BCr%20Kranke%E2%80%A6/811.1%20Berufe%20des%20Gesundheitswesens/">811.1</a> Berufe des Gesundheitswesens (4)<br>📂 <a href="811%20Berufe%20des%20Gesundheitswesens%20und%20Einrichtungen%20f%C3%BCr%20Kranke%E2%80%A6/811.2%20Ausbildung/">811.2</a> Ausbildung. Schulen (11)<br>📂 <a href="811%20Berufe%20des%20Gesundheitswesens%20und%20Einrichtungen%20f%C3%BCr%20Kranke%E2%80%A6/811.3%20Einrichtungen%20f%C3%BCr%20Kranke%2C%20Verunfallte%20und%20andere%E2%80%A6/">811.3</a> Einrichtungen für Kranke, Verunfallte und andere Pflegebedürftige (2)</details> |
 | [812](812%20Heilmittel/) | Heilmittel. Betäubungsmittel. Tabak | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="812%20Heilmittel/812.2%20Verordnung%20des%20Regierungsrates%20betreffend%20Heilmittel%20%28Heilmittelverordnung%29.md">812.2</a> Verordnung des Regierungsrates betreffend Heilmittel</details> |
 | [814](814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>21 Erlasse, Inhalt anzeigen</summary>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.0%20Allgemein/">814.0</a> Allgemein (5)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.2%20Gew%C3%A4sserschutz/">814.2</a> Gewässerschutz (2)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.3%20Gew%C3%A4sserschutz-%20und%20Abfallbeseitigungsanlagen/">814.3</a> Gewässerschutz- und Abfallbeseitigungsanlagen (13)<br>📂 <a href="814%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/814.8%20Chemikalien/">814.8</a> Chemikalien (1)</details> |
