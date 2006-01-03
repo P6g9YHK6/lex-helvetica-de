@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -10,5 +10,6 @@
 |---|---|---|---|---|
 | [230.1](230.1%20Gesetz%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Gesetz über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
 | [230.11](230.11%20Maturit%C3%A4ts-Anerkennungsreglement.md) | Maturitäts-Anerkennungsreglement |  | 1995-08-01 | 1995-08-01 |
+| [230.30](230.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20ge%C3%A4nderten%20Interkantonalen%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Regierungsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-01-04 | 2006-01-04 |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Berufsmaturit%C3%A4tsausweisen%20f%C3%BCr%20die%20Zulassung%E2%80%A6%20%28Passerellenreglement%29.md) | Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenreglement) |  | 2004-04-01 | 2004-04-01 |
 | [230.330](230.330%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-01-22 | 2004-01-22 |
