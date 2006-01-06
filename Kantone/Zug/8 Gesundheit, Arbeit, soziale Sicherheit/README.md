@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
+![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [81](81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>5 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/811%20Umweltschutz/">811</a> Umweltschutz (3)<br>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/815%20Strahlenschutz/">815</a> Strahlenschutz (1)<br>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/816%20Verkehr%20mit%20Giften/">816</a> Verkehr mit Giften (1)</details> |
+| [81](81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/) | Schutz des ökologischen Gleichgewichts | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/811%20Umweltschutz/">811</a> Umweltschutz (4)<br>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/815%20Strahlenschutz/">815</a> Strahlenschutz (1)<br>📂 <a href="81%20Schutz%20des%20%C3%B6kologischen%20Gleichgewichts/816%20Verkehr%20mit%20Giften/">816</a> Verkehr mit Giften (1)</details> |
 | [82](82%20Gesundheit/) | Gesundheit | <details><summary>35 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Gesundheit/821%20Allgemeines/">821</a> Allgemeines (7)<br>📂 <a href="82%20Gesundheit/822%20Berufe%20im%20Gesundheitswesen/">822</a> Berufe im Gesundheitswesen (1)<br>📂 <a href="82%20Gesundheit/823%20Heilmittel/">823</a> Heilmittel (3)<br>📂 <a href="82%20Gesundheit/824%20Lebensmittelpolizei%2C%20Gebrauchsgegenst%C3%A4nde/">824</a> Lebensmittelpolizei, Gebrauchsgegenstände (2)<br>📂 <a href="82%20Gesundheit/825%20Sozialmedizin/">825</a> Sozialmedizin (3)<br>📂 <a href="82%20Gesundheit/826%20Spitalwesen/">826</a> Spitalwesen (19)</details> |
 | [83](83%20Arbeit/) | Arbeit | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="83%20Arbeit/831%20Gesamt-%20und%20Normalarbeitsvertr%C3%A4ge/">831</a> Gesamt- und Normalarbeitsverträge (4)<br>📂 <a href="83%20Arbeit/832%20Kollektive%20Arbeitsstreitigkeiten/">832</a> Kollektive Arbeitsstreitigkeiten (1)<br>📂 <a href="83%20Arbeit/833%20Arbeitnehmerschutz/">833</a> Arbeitnehmerschutz (4)<br>📂 <a href="83%20Arbeit/834%20Krisenbek%C3%A4mpfung%2C%20Arbeitsmarkt/">834</a> Krisenbekämpfung, Arbeitsmarkt (4)</details> |
 | [84](84%20Sozialversicherung/) | Sozialversicherung | <details><summary>16 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Sozialversicherung/841%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung/">841</a> Alters-, Hinterlassenen- und Invalidenversicherung (5)<br>📂 <a href="84%20Sozialversicherung/842%20Krankenversicherung/">842</a> Krankenversicherung (4)<br>📂 <a href="84%20Sozialversicherung/843%20Erwerbsersatz/">843</a> Erwerbsersatz (1)<br>📂 <a href="84%20Sozialversicherung/844%20Familienversicherung/">844</a> Familienversicherung (4)<br>📂 <a href="84%20Sozialversicherung/845%20Arbeitslosigkeit/">845</a> Arbeitslosigkeit (2)</details> |
