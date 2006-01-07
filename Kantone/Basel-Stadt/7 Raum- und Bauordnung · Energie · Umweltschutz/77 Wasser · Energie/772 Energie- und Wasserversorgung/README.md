@@ -11,7 +11,7 @@
 | [772.100](772.100%20Energiegesetz%20%28EnG%29.md) | Energiegesetz | EnG | 2004-02-22 | 2004-02-22 |
 | [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2001-01-01 |
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
-| [772.120](772.120%20Verordnung%20zur%20Solarstromb%C3%B6rse.md) | Verordnung zur Solarstrombörse |  | 2000-01-01 | 2000-01-01 |
+| [772.120](772.120%20Verordnung%20zur%20Solarstromb%C3%B6rse.md) | Verordnung zur Solarstrombörse |  | 2000-01-01 | 2006-01-08 |
 | [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2004-02-22 |
 | [772.150](772.150%20Beschluss%20des%20Regierungsrates%20betreffend%20Erhebung%20einer%20F%C3%B6rderabgabe%20zur%20Finanzierung%20der%20sich%20aus%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Erhebung einer Förderabgabe zur Finanzierung der sich aus dem Energiegesetz ergebenden finanziellen Verpflichtungen |  | 2004-02-22 | 2004-02-22 |
 | [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Versorgung%20des%20Kantons%20Basel-Stadt%20mit%20Energie%20und%20Trinkwasser%20durch%E2%80%A6%20%28IWB-Gesetz%29.md) | Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die IndustriellenWerke Basel | IWB-Gesetz | 1999-04-01 | 1999-04-01 |
