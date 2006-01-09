@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [946.231](946.231%20Bundesgesetz%20%C3%BCber%20die%20Durchsetzung%20von%20internationalen%20Sanktionen%20%28Embargogesetz%2C%20EmbG%29.md) | Bundesgesetz vom 22. März 2002 über die Durchsetzung von internationalen Sanktionen (Embargogesetz, EmbG) | EmbG | 2003-01-01 | 2004-08-01 ([AS 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
+| [946.231.10](946.231.10%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20bestimmten%20Personen%20in%20Zusammenhang%20mit%20dem%20Attentat%20auf%20Rafik%E2%80%A6.md) | Verordnung vom 21. Dezember 2005 über Massnahmen gegenüber bestimmten Personen in Zusammenhang mit dem Attentat auf Rafik Hariri |  | 2006-01-10 | 2006-01-10 ([AS 2006 11](https://fedlex.data.admin.ch/eli/oc/2006/5)) |
 | [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2005-10-15 ([AS 2005 4699](https://fedlex.data.admin.ch/eli/oc/2005/621)) |
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2005-11-22 ([AS 2005 5041](https://fedlex.data.admin.ch/eli/oc/2005/703)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2005-01-20 ([AS 2005 699](https://fedlex.data.admin.ch/eli/oc/2005/77)) |
