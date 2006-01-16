@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [81](81%20Wirtschaftliche%20Entwicklung/) | Wirtschaftliche Entwicklung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="81%20Wirtschaftliche%20Entwicklung/811%20Regionalpolitik/">811</a> Regionalpolitik (2)</details> |
-| [82](82%20Landwirtschaft/) | Landwirtschaft | <details><summary>17 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Landwirtschaft/821%20Allgemeine%20Bestimmungen/">821</a> Allgemeine Bestimmungen (2)<br>📂 <a href="82%20Landwirtschaft/825%20B%C3%A4uerlicher%20Grundbesitz/">825</a> Bäuerlicher Grundbesitz (2)<br>📂 <a href="82%20Landwirtschaft/826%20Tierseuchen%20und%20Viehversicherung/">826</a> Tierseuchen und Viehversicherung (10)<br>📂 <a href="82%20Landwirtschaft/827%20Viehzucht%20und%20Viehhandel/">827</a> Viehzucht und Viehhandel (2)<br>📂 <a href="82%20Landwirtschaft/828%20Milchwirtschaft/">828</a> Milchwirtschaft (1)</details> |
+| [82](82%20Landwirtschaft/) | Landwirtschaft | <details><summary>18 Erlasse, Inhalt anzeigen</summary>📂 <a href="82%20Landwirtschaft/821%20Allgemeine%20Bestimmungen/">821</a> Allgemeine Bestimmungen (3)<br>📂 <a href="82%20Landwirtschaft/825%20B%C3%A4uerlicher%20Grundbesitz/">825</a> Bäuerlicher Grundbesitz (2)<br>📂 <a href="82%20Landwirtschaft/826%20Tierseuchen%20und%20Viehversicherung/">826</a> Tierseuchen und Viehversicherung (10)<br>📂 <a href="82%20Landwirtschaft/827%20Viehzucht%20und%20Viehhandel/">827</a> Viehzucht und Viehhandel (2)<br>📂 <a href="82%20Landwirtschaft/828%20Milchwirtschaft/">828</a> Milchwirtschaft (1)</details> |
 | [83](83%20Forstwesen/) | Forstwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="83%20Forstwesen/831.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wald%20%28Kantonales%20Waldgesetz%29.md">831.1</a> Einführungsgesetz zum Bundesgesetz über den Wald<br>📄 <a href="83%20Forstwesen/831.11%20Vollzugsverordnung%20zum%20kantonalen%20Waldgesetz%20%28Kantonale%20Waldverordnung%29.md">831.11</a> Vollzugsverordnung zum kantonalen Waldgesetz</details> |
 | [84](84%20Jagd%20und%20Fischerei/) | Jagd und Fischerei | <details><summary>22 Erlasse, Inhalt anzeigen</summary>📂 <a href="84%20Jagd%20und%20Fischerei/841%20Jagd%20und%20Vogelschutz/">841</a> Jagd und Vogelschutz (13)<br>📂 <a href="84%20Jagd%20und%20Fischerei/842%20Fischerei/">842</a> Fischerei (9)</details> |
 | [85](85%20Industrie%20und%20Gewerbe/) | Industrie und Gewerbe | <details><summary>6 Erlasse, Inhalt anzeigen</summary>📂 <a href="85%20Industrie%20und%20Gewerbe/852%20Bergbau/">852</a> Bergbau (2)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/853%20Salz/">853</a> Salz (2)<br>📂 <a href="85%20Industrie%20und%20Gewerbe/854%20Gastgewerbe%20und%20Handel%20mit%20alkoholischen%20Getr%C3%A4nken/">854</a> Gastgewerbe und Handel mit alkoholischen Getränken (2)</details> |
