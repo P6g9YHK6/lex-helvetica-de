@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2006-01-01 |
+| [410.100](410.100%20Schulgesetz.md) | Schulgesetz |  | 2005-08-15 | 2006-01-19 |
 | [410.110](410.110%20Schulordnung.md) | Schulordnung |  | 2005-08-15 | 2005-08-15 |
 | [410.180](410.180%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1987-04-23 | 1987-04-23 |
 | [410.300](410.300%20Ordnung%20%C3%BCber%20die%20%C3%9Cberschreitung%20der%20gesetzlichen%20Klassengr%C3%B6ssen.md) | Ordnung über die Überschreitung der gesetzlichen Klassengrössen |  | 1978-10-25 | 1978-10-25 |
