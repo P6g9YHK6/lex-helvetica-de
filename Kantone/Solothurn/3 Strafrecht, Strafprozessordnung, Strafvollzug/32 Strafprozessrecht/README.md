@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [321](321%20Strafprozessordnung/) | Strafprozessordnung | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="321%20Strafprozessordnung/321.1%20Strafprozessordnung.md">321.1</a> Strafprozessordnung<br>📄 <a href="321%20Strafprozessordnung/321.311.3%20Verordnung%20%C3%BCber%20die%20Strafdelegationsf%C3%A4lle%20des%20Bundes.md">321.311.3</a> Verordnung über die Strafdelegationsfälle des Bundes<br>📄 <a href="321%20Strafprozessordnung/321.51%20Verordnung%20%C3%BCber%20die%20Aufbewahrung%2C%20Vernichtung%20und%20Verwertung%20eingezogener%E2%80%A6%20%28Konfiskationsverordnung%29.md">321.51</a> Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände</details> |
+| [321](321%20Strafprozessordnung/) | Strafprozessordnung | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="321%20Strafprozessordnung/321.1%20Strafprozessordnung.md">321.1</a> Strafprozessordnung<br>📄 <a href="321%20Strafprozessordnung/321.2%20Verordnung%20zur%20Einf%C3%BChrung%20des%20Opferhilfegesetzes.md">321.2</a> Verordnung zur Einführung des Opferhilfegesetzes<br>📄 <a href="321%20Strafprozessordnung/321.311.3%20Verordnung%20%C3%BCber%20die%20Strafdelegationsf%C3%A4lle%20des%20Bundes.md">321.311.3</a> Verordnung über die Strafdelegationsfälle des Bundes<br>📄 <a href="321%20Strafprozessordnung/321.51%20Verordnung%20%C3%BCber%20die%20Aufbewahrung%2C%20Vernichtung%20und%20Verwertung%20eingezogener%E2%80%A6%20%28Konfiskationsverordnung%29.md">321.51</a> Verordnung über die Aufbewahrung, Vernichtung und Verwertung eingezogener Gegenstände</details> |
 | [322](322%20Jugendstrafrechtspflege/) | Jugendstrafrechtspflege | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="322%20Jugendstrafrechtspflege/322.12%20Verordnung%20%C3%BCber%20die%20Jugendstrafrechtspflege.md">322.12</a> Verordnung über die Jugendstrafrechtspflege</details> |
 | [326](326%20Schutzaufsicht/) | Schutzaufsicht | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="326%20Schutzaufsicht/326.1%20%C3%9Cbernahme%20der%20Schutzaufsicht%20durch%20den%20Kanton.md">326.1</a> Übernahme der Schutzaufsicht durch den Kanton<br>📄 <a href="326%20Schutzaufsicht/326.2%20Verordnung%20%C3%BCber%20die%20Schutzaufsicht.md">326.2</a> Verordnung über die Schutzaufsicht</details> |
 | [328](328%20Begnadigung/) | Begnadigung | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="328%20Begnadigung/328.13%20Verordnung%20%C3%BCber%20die%20Begnadigung.md">328.13</a> Verordnung über die Begnadigung</details> |
