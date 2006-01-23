@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -11,4 +11,5 @@
 | [455.1](455.1%20Gesetz%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten%20%28EG-BGS%29.md) | Gesetz über die Lotterien und die gewerbsmässigen Wetten | EG-BGS | 1995-11-09 | 1995-11-09 |
 | [455.11](455.11%20Vollzugsverordnung%20zur%20Gesetzgebung%20%C3%BCber%20die%20Lotterien%20und%20die%20gewerbsm%C3%A4ssigen%20Wetten.md) | Vollzugsverordnung zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten |  | 2000-12-05 | 2000-12-05 |
 | [455.15](455.15%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1984-01-01 | 1984-02-03 |
+| [455.3](455.3%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-01-24 | 2006-01-24 |
 | [455.30](455.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2005-05-24 | 2005-05-24 |
