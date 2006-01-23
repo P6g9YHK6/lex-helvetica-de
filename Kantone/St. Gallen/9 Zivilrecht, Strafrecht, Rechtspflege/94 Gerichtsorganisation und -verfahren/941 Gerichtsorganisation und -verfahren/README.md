@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [941.1](941.1%20Gerichtsgesetz%20%28GerG%29.md) | Gerichtsgesetz | GerG | 2006-01-24 | 2006-01-24 |
 | [941.10](941.10%20Kantonsratsbeschluss%20%C3%BCber%20die%20Zahl%20der%20Richter.md) | Kantonsratsbeschluss über die Zahl der Richter |  | 2005-06-01 | 2005-06-01 |
 | [941.111](941.111%20Verordnung%20%C3%BCber%20die%20Arbeitsgerichte.md) | Verordnung über die Arbeitsgerichte |  | 2003-07-01 | 2003-07-01 |
 | [941.112](941.112%20Verordnung%20%C3%BCber%20die%20Schlichtungsstellen%20f%C3%BCr%20Miet-%20und%20Pachtverh%C3%A4ltnisse.md) | Verordnung über die Schlichtungsstellen für Miet- und Pachtverhältnisse |  | 2003-07-01 | 2003-07-01 |
