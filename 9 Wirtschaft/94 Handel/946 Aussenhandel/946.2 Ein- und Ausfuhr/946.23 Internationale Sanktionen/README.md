@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2005-11-22 ([AS 2005 5041](https://fedlex.data.admin.ch/eli/oc/2005/703)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2005-01-20 ([AS 2005 699](https://fedlex.data.admin.ch/eli/oc/2005/77)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2005-07-19 ([AS 2005 2893](https://fedlex.data.admin.ch/eli/oc/2005/474)) |
+| [946.231.17](946.231.17%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Usbekistan.md) | Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan |  | 2006-01-31 | 2006-01-31 ([AS 2006 189](https://fedlex.data.admin.ch/eli/oc/2006/33)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2005-05-26 ([AS 2005 2223](https://fedlex.data.admin.ch/eli/oc/2005/371)) |
