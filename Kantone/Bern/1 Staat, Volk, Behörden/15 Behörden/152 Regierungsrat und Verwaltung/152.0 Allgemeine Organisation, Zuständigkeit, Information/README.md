@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,8 @@
 | [152.021](152.021%20Verordnung%20%C3%BCber%20die%20Beglaubigung%20von%20Unterschriften%20%28BegV%29.md) | Verordnung über die Beglaubigung von Unterschriften | BegV | 2000-01-01 | 2000-01-01 |
 | [152.031.2](152.031.2%20Gesetz%20%C3%BCber%20die%20Aktiengesellschaft%20Bedag%20Informatik%20%28Bedag-Gesetz%2C%20BIG%29.md) | Gesetz über die Aktiengesellschaft Bedag Informatik | Bedag-Gesetz, BIG | 2003-01-01 | 2003-01-01 |
 | [152.04](152.04%20Datenschutzgesetz%20%28KDSG%29.md) | Datenschutzgesetz | KDSG | 2003-01-01 | 2003-01-01 |
+| [152.041.1](152.041.1%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personaldaten%E2%80%A6%20%28Personaldatenbekanntgabeverordnung%2C%20PDBV%29.md) | Verordnung über die Bekanntgabe von Personaldaten mit elektronischen Mitteln | Personaldatenbekanntgabeverordnung, PDBV | 2006-02-01 | 2006-02-01 |
+| [152.041.2](152.041.2%20Verordnung%20%C3%BCber%20den%20Datenabgleich%E2%80%A6%20%28Finanzdatenabgleichsverordnung%2C%20FDAV%29.md) | Verordnung über den Datenabgleich mit den Finanzinformationssystemen | Finanzdatenabgleichsverordnung, FDAV | 2006-02-01 | 2006-02-01 |
 | [152.061](152.061%20Verordnung%20%C3%BCber%20den%20Repr%C3%A4sentationskredit%20des%20Regierungsrates.md) | Verordnung über den Repräsentationskredit des Regierungsrates |  | 1998-01-01 | 1998-01-01 |
 | [152.072](152.072%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Gleichstellung%20von%20Frau%20und%20Mann%20%28EG%20GlG%29.md) | Einführungsgesetz zum Bundesgesetz über die Gleichstellung von Frau und Mann | EG GlG | 2005-07-01 | 2005-07-01 |
 | [152.073](152.073%20Einf%C3%BChrungsverordnung%20zum%20Behindertengleichstellungsgesetz%20%28EV%20BehiG%29.md) | Einführungsverordnung zum Behindertengleichstellungsgesetz | EV BehiG | 2005-01-01 | 2005-01-01 |
