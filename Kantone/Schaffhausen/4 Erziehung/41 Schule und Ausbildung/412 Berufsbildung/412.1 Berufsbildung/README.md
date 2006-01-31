@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.100](412.100%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz.md) | Einführungsgesetz zum Berufsbildungsgesetz |  | 2005-01-01 | 2005-01-01 |
+| [412.101](412.101%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Berufsbildungsgesetz.md) | Verordnung zum Einführungsgesetz vom 28. März 1983 zum Berufsbildungsgesetz |  | 2006-02-01 | 2006-02-01 |
 | [412.102](412.102%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Berufsbildungswesen.md) | Verordnung über die Gebühren im Berufsbildungswesen |  | 2002-01-01 | 2002-01-01 |
 | [412.103](412.103%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20an%20das%20Schulgeld%20f%C3%BCr%20den%20Besuch%20ausserkantonaler%E2%80%A6%20%28Schulgeldbeitragsverordnung%29.md) | Verordnung über Beiträge an das Schulgeld für den Besuch ausserkantonaler Schulen und Kurse im Bereich der Berufsbildung | Schulgeldbeitragsverordnung | 1995-08-01 | 1995-08-01 |
 | [412.104](412.104%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-08-01 | 2002-08-01 |
