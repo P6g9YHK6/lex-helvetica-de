@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [413.304](413.304%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Aufsichtskommission%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung des Erziehungsrates betreffend die Aufsichtskommission der Pädagogischen Hochschule |  | 2003-08-01 | 2003-08-01 |
 | [413.305](413.305%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20und%20Schulgelder%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung über die Studiengebühren und Schulgelder an der Pädagogischen Hochschule Schaffhausen |  | 2005-02-01 | 2005-02-01 |
+| [413.306](413.306%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Zulassung%E2%80%A6%20%28Zulassungs-%20und%20Pr%C3%BCfungsverordnung%29.md) | Verordnung des Erziehungsrates über die Zulassung, das Aufnahmeverfahren, die Zwischen- und die Diplomprüfungen an der Pädagogischen Hochschule Schaffhausen | Zulassungs- und Prüfungsverordnung | 2006-02-01 | 2006-02-01 |
 | [413.307](413.307%20Verordnung%20des%20Erziehungsrates%20%C3%BCber%20die%20Studieng%C3%A4nge%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates über die Studiengänge der Pädagogischen Hochschule Schaffhausen |  | 2004-01-01 | 2004-01-01 |
 | [413.308](413.308%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Konferenzen%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Konferenzen der Pädagogischen Hochschule Schaffhausen |  | 2004-07-01 | 2004-07-01 |
 | [413.309](413.309%20Verordnung%20des%20Erziehungsrates%20betreffend%20die%20Schulordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Schaffhausen.md) | Verordnung des Erziehungsrates betreffend die Schulordnung der Pädagogischen Hochschule Schaffhausen |  | 2004-07-01 | 2004-07-01 |
