@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [414.191](414.191%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20Diplommittelschule.md) | Reglement über die Diplomprüfungen an der Diplommittelschule |  | 2004-06-01 | 2004-06-01 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
+| [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
 | [414.302](414.302%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-08-01 | 2005-08-01 ([ZG 28/164](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/169/pdf_file)) |
 | [414.31](414.31%20Zentralschweizer%20Fachhochschul-Konkordat%20%28FHZ-Konkordat%29.md) | Zentralschweizer Fachhochschul-Konkordat | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
 | [414.32](414.32%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20interkantonalen%20Konkordat%20betreffend%20die%20Schweizerische%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zum interkantonalen Konkordat betreffend die Schweizerische Ingenieurschule für Landwirtschaft |  | 1991-08-29 | 1991-08-29 |
