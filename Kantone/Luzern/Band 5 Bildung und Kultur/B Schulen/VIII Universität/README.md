@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 25](https://img.shields.io/badge/Erlasse-25-A3261F)
 
 ## Erlasse
 
@@ -32,3 +32,4 @@
 | [542e](542e%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20E-Learning%20und%20Wissensmanagement%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm E-Learning und Wissensmanagement der Universität Luzern |  | 2004-01-01 | 2004-01-01 |
 | [542f](542f%20Reglement%20%C3%BCber%20die%20Nachdiplomkurse%20Philosophie%20%2B%20Management%E2%80%A6%20%28WBR%20UniLU%20MAS%20Philosophy%20%2B%20Management%29.md) | Reglement über die Nachdiplomkurse Philosophie + Management Kursstufe I, Kursstufe II und Kursstufe III (NDK P+M I, NDK P+M II und NDK P+M III) an der Fakultät II für Geisteswissenschaften der Universität Luzern | WBR UniLU MAS Philosophy + Management | 2005-04-01 | 2005-04-01 |
 | [543a](543a%20Interkantonale%20Universit%C3%A4tsvereinbarung.md) | Interkantonale Universitätsvereinbarung | Interkantonale Universitätsvereinbarung, IUV | 1999-01-01 | 1999-01-01 |
+| [543b](543b%20Interkantonales%20Konkordat%20%C3%BCber%20universit%C3%A4re%20Koordination.md) | Interkantonales Konkordat über universitäre Koordination |  | 2006-02-09 | 2006-02-09 |
