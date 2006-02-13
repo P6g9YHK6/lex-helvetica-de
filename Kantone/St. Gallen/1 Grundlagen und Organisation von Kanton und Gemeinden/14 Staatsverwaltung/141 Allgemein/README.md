@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [141.33](141.33%20Regierungsratsbeschluss%20%C3%BCber%20%C3%84nderungen%20der%20Organisation%20und%20Zust%C3%A4ndigkeit%20der%20Departemente.md) | Regierungsratsbeschluss über Änderungen der Organisation und Zuständigkeit der Departemente |  | 1980-01-07 | 1980-01-07 |
 | [141.35](141.35%20Regierungsratsbeschluss%20%C3%BCber%20das%20Justiz-%20und%20Polizeidepartement.md) | Regierungsratsbeschluss über das Justiz- und Polizeidepartement |  | 1975-01-01 | 1975-01-01 |
 | [141.36](141.36%20Regierungsratsbeschluss%20%C3%BCber%20das%20Gesundheitsdepartement.md) | Regierungsratsbeschluss über das Gesundheitsdepartement |  | 1980-07-01 | 1980-07-01 |
+| [141.41](141.41%20Erm%C3%A4chtigungsverordnung%20%28DelV%29.md) | Ermächtigungsverordnung | DelV | 2006-02-14 | 2006-02-14 |
 | [141.5](141.5%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%20des%20Regierungsrates%20auf%E2%80%A6%20%28Delegationsgesetz%29.md) | Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente | Delegationsgesetz | 1971-06-15 | 1971-06-15 |
 | [141.51](141.51%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%9Cbertragung%20von%20Befugnissen%E2%80%A6%20%28Delegationsgesetz%29.md) | Vollzugsverordnung zum Gesetz über die Übertragung von Befugnissen des Regierungsrates auf die Departemente (Delegationsgesetz) |  | 1971-06-15 | 1971-06-15 |
 | [141.91](141.91%20Grossratsbeschluss%20%C3%BCber%20Erwerb%2C%20Umbau%20und%20Ausstattung%20von%20Liegenschaften%E2%80%A6.md) | Grossratsbeschluss über Erwerb, Umbau und Ausstattung von Liegenschaften an der Davidstrasse/Unterstrasse in St.Gallen |  | 1991-09-22 | 1991-09-22 |
