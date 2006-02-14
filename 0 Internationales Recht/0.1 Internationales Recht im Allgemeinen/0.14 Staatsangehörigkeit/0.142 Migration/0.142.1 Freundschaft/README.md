@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 153](https://img.shields.io/badge/Erlasse-153-A3261F)
+![Erlasse: 154](https://img.shields.io/badge/Erlasse-154-A3261F)
 
 ## Bereiche
 
@@ -105,6 +105,7 @@
 | [0.142.114.872](0.142.114.872%20Vereinbarung%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281997%29.md) | Vereinbarung vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die gegenseitige Aufhebung der Visumspflicht |  | 1998-01-22 | 2002-07-01 ([AS 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Lettland%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 23. Dezember 1997 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Lettland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (Rückübernahmeabkommen) (mit Prot.) |  | 1998-01-22 | 1998-01-22 ([AS 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20Notenaustausch%20betreffend%20die%20Anerkennung%20Libanons%20%281945%29.md) | Notenaustausch vom 3. Dezember 1945 betreffend die Anerkennung Libanons |  | 1945-12-03 | 1945-12-03 ([AS 62 592](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.114.899](0.142.114.899%20Abkommen%20mit%20der%20Regierung%20der%20Libanesischen%20Republik%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%282004%29.md) | Abkommen vom 16. Dezember 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Libanesischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Anhang) |  | 2006-02-15 | 2006-02-15 ([AS 2006 435](https://fedlex.data.admin.ch/eli/oc/2006/66)) |
 | [0.142.114.941](0.142.114.941%20Freundschafts-%20und%20Handelsvertrag%20mit%20der%20Republik%20Liberia%20%281963%29.md) | Freundschafts- und Handelsvertrag vom 23. Juli 1963 zwischen der Schweizerischen Eidgenossenschaft und der Republik Liberia |  | 1964-09-22 | 1964-09-22 ([AS 1965 381](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Niederlassungsvertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%281874%29.md) | Niederlassungsvertrag vom 6. Juli 1874 zwischen der Schweiz und dem Fürstentum Liechtenstein |  | 1875-01-29 | 1875-01-29 ([AS 1 452](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
 | [0.142.115.142](0.142.115.142%20Vereinbarung%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20fremdenpolizeiliche%20Rechtsstellung%E2%80%A6%20%281963%29.md) | Vereinbarung vom 6. November 1963 zwischen der Schweiz und dem Fürstentum Liechtenstein über die fremdenpolizeiliche Rechtsstellung der beiderseitigen Staatsangehörigen im anderen Vertragsstaat (mit Anlagen) |  | 1963-11-06 | 2005-01-01 ([AS 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
