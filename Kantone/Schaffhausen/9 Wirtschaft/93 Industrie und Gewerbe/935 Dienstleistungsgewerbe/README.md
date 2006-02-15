@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [935.500](935.500%20Gesetz%20%C3%BCber%20die%20Spielautomaten%2C%20die%20Spiellokale%20und%20die%20Kursaalabgabe%20%28Spielbetriebsgesetz%2C%20SpBG%29.md) | Gesetz über die Spielautomaten, die Spiellokale und die Kursaalabgabe | Spielbetriebsgesetz, SpBG | 2002-08-01 | 2002-08-01 |
 | [935.501](935.501%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Spielautomaten%2C%20die%20Spiellokale%E2%80%A6%20%28Spielbetriebsverordnung%2C%20SpBV%29.md) | Verordnung zum Gesetz über die Spielautomaten, die Spiellokale und die Kursaalabgabe vom 21. Januar 2002 | Spielbetriebsverordnung, SpBV | 2002-08-01 | 2002-08-01 |
 | [935.502](935.502%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20Ausserrhoden%2C%20Appenzell%20Innerrhoden%2C%20Glarus%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St.Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung |  | 2002-11-18 | 2002-11-18 |
+| [935.510](935.510%20Beschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%E2%80%A6.md) | Beschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2006-02-16 | 2006-02-16 |
