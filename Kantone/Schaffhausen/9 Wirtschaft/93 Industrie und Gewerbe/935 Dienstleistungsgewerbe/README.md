@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [935.500](935.500%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28EG%20BGS%29.md) | Einführungsgesetz zum Bundesgesetz über Geldspiele | EG BGS | 2002-08-01 | 2002-08-01 |
 | [935.501](935.501%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Geldspiele%20%28Verordnung%20EG%20BGS%29.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über Geldspiele | Verordnung EG BGS | 2002-08-01 | 2002-08-01 |
 | [935.502](935.502%20Vereinbarung%20zwischen%20den%20Kantonen%20Appenzell%20Ausserrhoden%2C%20Appenzell%20Innerrhoden%2C%20Glarus%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Appenzell Ausserrhoden, Appenzell Innerrhoden, Glarus, Graubünden, Schaffhausen, St.Gallen und Thurgau sowie der Eidgenössischen Spielbankenkommission über die Zusammenarbeit bei der Verfolgung von Widerhandlungen gegen die eidgenössische Spielbankengesetzgebung |  | 2002-11-18 | 2002-11-18 |
+| [935.510](935.510%20Beschluss%20betreffend%20den%20Beitritt%20zum%20Gesamtschweizerischen%20Geldspielkonkordat.md) | Beschluss betreffend den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 |  | 2006-02-16 | 2006-02-16 |
