@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.142.30](0.142.30%20Abkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20Fl%C3%BCchtlinge%20%28FK%29.md) | Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge (mit Anhang) | FK | 1955-04-21 | 2002-05-03 ([AS 2002 3978](https://fedlex.data.admin.ch/eli/oc/2002/636)) |
+| [0.142.30](0.142.30%20Abkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20Fl%C3%BCchtlinge%20%28FK%29.md) | Abkommen vom 28. Juli 1951 über die Rechtsstellung der Flüchtlinge (mit Anhang) | FK | 1955-04-21 | 2006-02-22 ([AS 2006 1651](https://fedlex.data.admin.ch/eli/oc/2006/256)) |
 | [0.142.301](0.142.301%20Protokoll%20%C3%BCber%20die%20Rechtsstellung%20der%20Fl%C3%BCchtlinge%20%281967%29.md) | Protokoll vom 31. Januar 1967 über die Rechtsstellung der Flüchtlinge |  | 1968-05-20 | 2002-05-06 ([AS 2002 4078](https://fedlex.data.admin.ch/eli/oc/2002/655)) |
 | [0.142.305](0.142.305%20Europ%C3%A4ische%20Vereinbarung%20%C3%BCber%20den%20%C3%9Cbergang%20der%20Verantwortung%20f%C3%BCr%20Fl%C3%BCchtlinge%20%281980%29.md) | Europäische Vereinbarung vom 16. Oktober 1980 über den Übergang der Verantwortung für Flüchtlinge (mit Anhang) |  | 1986-03-01 | 2002-04-29 ([AS 2002 3984](https://fedlex.data.admin.ch/eli/oc/2002/637)) |
 | [0.142.311](0.142.311%20Vereinbarung%20%C3%BCber%20Fl%C3%BCchtlingsseeleute%20%281957%29.md) | Vereinbarung vom 23. November 1957 über Flüchtlingsseeleute |  | 1963-03-12 | 2004-06-30 ([AS 2004 4099](https://fedlex.data.admin.ch/eli/oc/2004/597)) |
