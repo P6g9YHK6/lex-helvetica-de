@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -24,6 +24,7 @@
 | [153.732](153.732%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Befugnis%20f%C3%BCr%20verfahrensleitende%20Verf%C3%BCgungen%E2%80%A6.md) | Verfügung über die Delegation der Befugnis für verfahrensleitende Verfügungen der Volkswirtschaftsdirektion in Verwaltungs- und Beschwerdeverfahren |  | 2005-09-26 | 2005-09-26 ([ZG 28/127](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/132/pdf_file)) |
 | [153.741](153.741%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Delegationsverf%C3%BCgung%20der%20Baudirektion%29.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz | Delegationsverfügung der Baudirektion | 2003-06-01 | 2003-06-01 |
 | [153.742](153.742%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren und von Verwaltungsbeschwerdeverfahren |  | 2005-09-01 | 2005-09-01 |
+| [153.743](153.743%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20im%20Bereich%20des%20Erwerbs%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion im Bereich des Erwerbs und der Veräusserung von Grundstücken an die Stelle für Landerwerb/Immobiliengeschäfte |  | 2006-03-01 | 2006-03-01 |
 | [153.761](153.761%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt |  | 2003-07-28 | 2003-07-28 |
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2001-04-30 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2003-11-20 |
