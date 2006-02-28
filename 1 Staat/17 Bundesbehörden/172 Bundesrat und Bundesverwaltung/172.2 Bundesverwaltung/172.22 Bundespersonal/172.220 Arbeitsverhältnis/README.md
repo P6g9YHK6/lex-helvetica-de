@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
 
 ## Erlasse
 
@@ -36,6 +36,7 @@
 | [172.220.113.40](172.220.113.40%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20Professorinnen%20und%20Professoren%E2%80%A6%20%28Professorenverordnung%20ETH%29.md) | Verordnung des ETH-Rates vom 18. September 2003 über die Professorinnen und Professoren der Eidgenössischen Technischen Hochschulen (Professorenverordnung ETH) |  | 2004-01-01 | 2006-01-01 ([AS 2005 4811](https://fedlex.data.admin.ch/eli/oc/2005/647)) |
 | [172.220.113.41](172.220.113.41%20Verordnung%20%C3%BCber%20die%20parit%C3%A4tische%20%C3%9Cberpr%C3%BCfungskommission%20f%C3%BCr%20Funktionsbewertungen%20im%20ETH-Bereich.md) | Verordnung vom 11. April 2002 über die paritätische Überprüfungskommission für Funktionsbewertungen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1613](https://fedlex.data.admin.ch/eli/oc/2002/244)) |
 | [172.220.113.43](172.220.113.43%20Verordnung%20%C3%BCber%20den%20Ersatz%20von%20Auslagen%20im%20ETH-Bereich.md) | Verordnung über den Ersatz von Auslagen im ETH-Bereich |  | 2002-05-01 | 2002-05-01 ([AS 2002 1616](https://fedlex.data.admin.ch/eli/oc/2002/245)) |
+| [172.220.113.44](172.220.113.44%20Verordnung%20des%20ETH-Rates%20%C3%BCber%20die%20einmalige%20Lohnzulage%20f%C3%BCr%20das%20Personal%20des%20ETH-Bereichs%20im%20Jahr%E2%80%A6.md) | Verordnung des ETH-Rates vom 13. Dezember 2005 über die einmalige Lohnzulage für das Personal des ETH-Bereichs im Jahr 2006 |  | 2006-03-01 | 2006-03-01 ([AS 2006 735](https://fedlex.data.admin.ch/eli/oc/2006/98)) |
 | [172.220.114](172.220.114%20Personalverordnung%20des%20Bundesgerichts%20%28PVBger%29.md) | Personalverordnung des Bundesgerichts vom 27. August 2001 (PVBger) | PVBger | 2002-01-01 | 2004-07-01 ([AS 2004 2995](https://fedlex.data.admin.ch/eli/oc/2004/380)) |
 | [172.220.115](172.220.115%20Personalverordnung%20des%20Eidgen%C3%B6ssischen%20Versicherungsgerichts%20%28PVEVG%29.md) | Personalverordnung des Eidgenössischen Versicherungsgerichts vom 23. Oktober 2001 (PVEVG) | PVEVG | 2002-01-01 | 2002-01-01 ([AS 2001 3287](https://fedlex.data.admin.ch/eli/oc/2001/488)) |
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
