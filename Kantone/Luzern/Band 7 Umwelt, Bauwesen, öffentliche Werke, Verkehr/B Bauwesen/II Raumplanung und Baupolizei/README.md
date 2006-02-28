@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [735](735%20Planungs-%20und%20Baugesetz%20%28PBG%29.md) | Planungs- und Baugesetz | PBG | 2004-04-01 | 2004-04-01 |
 | [736](736%20Planungs-%20und%20Bauverordnung%20%28PBV%29.md) | Planungs- und Bauverordnung | PBV | 2004-07-01 | 2004-07-01 |
+| [739](739%20Reklameverordnung.md) | Reklameverordnung |  | 2006-03-01 | 2006-03-01 |
 | [739a](739a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zur%20Erteilung%20von%20Reklamebewilligungen.md) | Beschluss über die Zuständigkeit zur Erteilung von Reklamebewilligungen |  | 2001-01-01 | 2001-01-01 |
