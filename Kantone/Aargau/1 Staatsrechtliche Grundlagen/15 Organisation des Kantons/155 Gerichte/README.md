@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [155.100](155.100%20Gerichtsorganisationsgesetz.md) | Gerichtsorganisationsgesetz | Gesetz über die Organisation der ordentlichen richterlichen Behörden, GOG | 2006-03-01 | 2006-03-01 |
 | [155.110](155.110%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Obergerichts%2C%20des%20Handelsgerichts%E2%80%A6%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts | Gerichtsorganisationsdekret, GOD | 2001-04-01 | 2001-04-01 |
 | [155.320](155.320%20Dekret%20%C3%BCber%20die%20Organisation%20des%20Bezirksgerichts%20Baden.md) | Dekret über die Organisation des Bezirksgerichts Baden |  | 1998-03-01 | 1998-03-01 |
 | [155.350](155.350%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Bezirksgerichte%20Aarau%2C%20Bremgarten%2C%20Lenzburg%20und%20Zofingen.md) | Dekret über die Organisation der Bezirksgerichte Aarau, Bremgarten, Lenzburg und Zofingen |  | 2003-10-31 | 2003-10-31 |
