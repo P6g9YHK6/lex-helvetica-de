@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 495](https://img.shields.io/badge/Erlasse-495-A3261F)
+![Erlasse: 496](https://img.shields.io/badge/Erlasse-496-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [1](1%20Staat/) | Staat - Volk - Behörden | <details><summary>126 Erlasse, Inhalt anzeigen</summary>📂 <a href="1%20Staat/10%20Kantonsverfassung/">10</a> Kantonsverfassung (1)<br>📂 <a href="1%20Staat/11%20Kantonsgebiet/">11</a> Kantonsgebiet. Wappen (2)<br>📂 <a href="1%20Staat/13%20Gemeinden/">13</a> Gemeinden (4)<br>📂 <a href="1%20Staat/14%20B%C3%BCrgerrecht/">14</a> Bürgerrecht. Niederlassung. Aufenthalt (8)<br>📂 <a href="1%20Staat/16%20Politische%20Rechte/">16</a> Politische Rechte (3)<br>📂 <a href="1%20Staat/17%20Staatliche%20Gewalten/">17</a> Staatliche Gewalten. Behörden (33)<br>📂 <a href="1%20Staat/18%20Staat%20und%20Kirche/">18</a> Staat und Kirche (75)</details> |
-| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>33 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (16)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (5)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (7)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (5)</details> |
+| [2](2%20Privatrecht/) | Privatrecht - Zivilrechtspflege - Vollstreckung | <details><summary>34 Erlasse, Inhalt anzeigen</summary>📂 <a href="2%20Privatrecht/21%20Zivilgesetzbuch/">21</a> Zivilgesetzbuch (16)<br>📂 <a href="2%20Privatrecht/22%20Obligationenrecht/">22</a> Obligationenrecht (6)<br>📂 <a href="2%20Privatrecht/27%20Zivilrechtspflege/">27</a> Zivilrechtspflege (7)<br>📂 <a href="2%20Privatrecht/28%20Schuldbetreibung%20und%20Konkurs/">28</a> Schuldbetreibung und Konkurs (5)</details> |
 | [3](3%20Strafrecht/) | Strafrecht - Strafrechtspflege - Strafvollzug | <details><summary>13 Erlasse, Inhalt anzeigen</summary>📂 <a href="3%20Strafrecht/31%20Strafrecht/">31</a> Strafrecht (3)<br>📂 <a href="3%20Strafrecht/33%20Strafregister/">33</a> Strafregister (1)<br>📂 <a href="3%20Strafrecht/34%20Strafvollzug/">34</a> Strafvollzug (8)<br>📂 <a href="3%20Strafrecht/35%20Rechtshilfe/">35</a> Rechtshilfe (1)</details> |
 | [4](4%20Schule/) | Schule - Wissenschaft - Kultur | <details><summary>74 Erlasse, Inhalt anzeigen</summary>📂 <a href="4%20Schule/41%20Schule/">41</a> Schule (65)<br>📂 <a href="4%20Schule/43%20Dokumentation/">43</a> Dokumentation (3)<br>📂 <a href="4%20Schule/44%20Kultur/">44</a> Kultur. Kunst (2)<br>📂 <a href="4%20Schule/45%20Natur-%20und%20Heimatschutz/">45</a> Natur- und Heimatschutz (4)</details> |
 | [5](5%20Milit%C3%A4rwesen/) | Militärwesen - Zivilschutz - Polizeiwesen | <details><summary>29 Erlasse, Inhalt anzeigen</summary>📂 <a href="5%20Milit%C3%A4rwesen/51%20Milit%C3%A4rwesen/">51</a> Militärwesen. Waffen (5)<br>📂 <a href="5%20Milit%C3%A4rwesen/52%20Zivilschutz/">52</a> Zivilschutz (2)<br>📂 <a href="5%20Milit%C3%A4rwesen/53%20Ausserordentliche%20Lagen/">53</a> Ausserordentliche Lagen (2)<br>📂 <a href="5%20Milit%C3%A4rwesen/55%20Polizeiwesen/">55</a> Polizeiwesen (20)</details> |
