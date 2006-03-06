@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [832.010](832.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28VKVG%29.md) | Verordnung zum Bundesgesetz über die Krankenversicherung | VKVG | 2005-10-31 | 2005-10-31 |
 | [832.500](832.500%20Landsgemeindebeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20zur%20Krankenpflegegrundversicherung.md) | Landsgemeindebeschluss über die Prämienverbilligung zur Krankenpflegegrundversicherung |  | 2005-04-24 | 2005-04-24 |
+| [832.501](832.501%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Pr%C3%A4mienverbilligung%20in%20der%20Krankenversicherung%20%28StKB%20IPV%29.md) | Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung | StKB IPV | 2006-03-07 | 2006-03-07 |
 | [832.801](832.801%20Standeskommissionsbeschluss%20zum%20Bundesgesetz%20%C3%BCber%20die%20Unfallversicherung.md) | Standeskommissionsbeschluss zum Bundesgesetz über die Unfallversicherung |  | 2005-08-30 | 2005-08-30 |
