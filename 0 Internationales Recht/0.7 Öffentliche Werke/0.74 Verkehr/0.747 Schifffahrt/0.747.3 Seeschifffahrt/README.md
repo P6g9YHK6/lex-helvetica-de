@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [0.747.343.1](0.747.343.1%20%C3%9Cbereinkommen%20Nr.%2023%20%C3%BCber%20die%20Heimschaffung%20der%20Schiffsleute%20%281926%29.md) | Übereinkommen Nr. 23 vom 23. Juni 1926 über die Heimschaffung der Schiffsleute |  | 1960-04-21 | 2005-06-21 ([AS 2005 3905](https://fedlex.data.admin.ch/eli/oc/2005/538)) |
 | [0.747.354.11](0.747.354.11%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Internationales Übereinkommen vom 25. August 1924 zur einheitlichen Feststellung einzelner Regeln über die Konnossemente (mit Schlussprotokoll) |  | 1954-11-28 | 2005-10-18 ([AS 2006 821](https://fedlex.data.admin.ch/eli/oc/2006/132)) |
 | [0.747.354.111](0.747.354.111%20Protokoll%20zur%20%C3%84nderung%20des%20am%2025.%20August%201924%20in%20Br%C3%BCssel%20unterzeichneten%20Internationalen%E2%80%A6%20%281968%29.md) | Protokoll vom 23. Februar 1968 zur Änderung des am 25. August 1924 in Brüssel unterzeichneten Internationalen Übereinkommens zur Vereinheitlichung einzelner Regeln über Konnossemente |  | 1977-06-23 | 2005-10-18 ([AS 2006 823](https://fedlex.data.admin.ch/eli/oc/2006/133)) |
+| [0.747.354.112](0.747.354.112%20Protokoll%20zur%20%C3%84nderung%20des%20internationalen%20%C3%9Cbereinkommens%20zur%20Vereinheitlichung%20einzelner%20Regeln%E2%80%A6%20%281979%29.md) | Protokoll vom 21. Dezember 1979 zur Änderung des internationalen Übereinkommens vom 25. August 1924 zur Vereinheitlichung einzelner Regeln über Konnossemente in der Fassung des Änderungsprotokolls vom 23. Februar 1968 |  | 1988-04-20 | 2006-03-08 ([AS 2006 1883](https://fedlex.data.admin.ch/eli/oc/2006/294)) |
 | [0.747.356.1](0.747.356.1%20Athener%20%C3%9Cbereinkommen%20von%201974%20%C3%BCber%20die%20Bef%C3%B6rderung%20von%20Reisenden%20und%20ihrem%20Gep%C3%A4ck%20auf%20See%20%281974%29.md) | Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974 |  | 1988-03-14 | 2004-09-03 ([AS 2005 1307](https://fedlex.data.admin.ch/eli/oc/2005/196)) |
 | [0.747.356.11](0.747.356.11%20Protokoll%20zum%20Athener%20%C3%9Cbereinkommen%20von%201974%20%C3%BCber%20die%20Bef%C3%B6rderung%20von%20Reisenden%20und%20ihrem%20Gep%C3%A4ck%E2%80%A6%20%281976%29.md) | Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See |  | 1989-04-30 | 2004-12-13 ([AS 2005 1309](https://fedlex.data.admin.ch/eli/oc/2005/197)) |
 | [0.747.363.1](0.747.363.1%20Internationales%20%C3%9Cbereinkommen%20zur%20einheitlichen%20Feststellung%20einzelner%20Regeln%E2%80%A6%20%28mit%20Zusatzart.%29.md) | Internationales Übereinkommen vom 23. September 1910 zur einheitlichen Feststellung einzelner Regeln über den Zusammenstoss von Schiffen (mit Zusatzart.) |  | 1954-08-15 | 2005-10-11 ([AS 2005 4999](https://fedlex.data.admin.ch/eli/oc/2005/685)) |
