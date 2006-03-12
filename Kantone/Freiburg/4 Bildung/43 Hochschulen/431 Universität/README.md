@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Bereiche
 
@@ -17,3 +17,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [431.21](431.21%20Beschluss%20%C3%BCber%20die%20Bedingungen%20zur%20Erlangung%20des%20Primarlehrerdiploms%20und%20den%20offenen%20Hochschulzugang.md) | Beschluss über die Bedingungen zur Erlangung des Primarlehrerdiploms und den offenen Hochschulzugang |  | 1996-07-01 | 1996-07-01 |
+| [431.62](431.62%20Verordnung%20%C3%BCber%20die%20Aufnahmekapazit%C3%A4t%20und%20den%20Eignungstest%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Human%E2%80%A6.md) | Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2015/16 |  | 2006-03-13 | 2006-03-13 |
