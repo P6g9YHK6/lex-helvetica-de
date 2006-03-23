@@ -25,4 +25,4 @@
 | [153.800](153.800%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.810](153.810%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren.md) | Verordnung zum Gesetz über die Verwaltungsgebühren |  | 1993-06-27 | 1993-06-27 |
 | [153.840](153.840%20Verordnung%20betreffend%20die%20Beglaubigungsgeb%C3%BChren%20der%20Staatskanzlei.md) | Verordnung betreffend die Beglaubigungsgebühren der Staatskanzlei |  | 1996-01-01 | 1996-01-01 |
-| [153.900](153.900%20Beschluss%20des%20Regierungsrates%20betreffend%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Konferenz%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Beitritt zur Vereinbarung über die Konferenz der Kantonsregierungen |  | 1993-10-08 | 1993-10-08 |
+| [153.900](153.900%20Vereinbarung%20%C3%BCber%20die%20Konferenz%20der%20Kantonsregierungen.md) | Vereinbarung über die Konferenz der Kantonsregierungen |  | 1993-10-08 | 2006-03-24 |
