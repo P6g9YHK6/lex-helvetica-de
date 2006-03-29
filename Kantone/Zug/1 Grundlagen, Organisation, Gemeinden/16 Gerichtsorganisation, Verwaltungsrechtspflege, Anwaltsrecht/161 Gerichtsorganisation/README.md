@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [161.3](161.3%20Verordnung%20%C3%BCber%20das%20Einzelrichteramt%20in%20Strafsachen%2C%20die%20Staatsanwaltschaft%E2%80%A6%20%28VO%20STA%29.md) | Verordnung über das Einzelrichteramt in Strafsachen, die Staatsanwaltschaft, das Untersuchungsrichteramt und die Jugendanwaltschaft | VO STA | 1999-07-01 | 1999-07-01 |
 | [161.7](161.7%20Verordnung%20betreffend%20Kosten%20und%20Entsch%C3%A4digungen%20in%20der%20Zivil%E2%80%A6%20%28Kostenverordnung%20Obergericht%2C%20KoV%20OG%29.md) | Verordnung betreffend Kosten und Entschädigungen in der Zivil- und Strafrechtspflege | Kostenverordnung Obergericht, KoV OG | 1996-01-01 | 1996-01-01 |
 | [161.73](161.73%20Verordnung%20%C3%BCber%20die%20R%C3%BCckzahlung%20von%20Kosten%20in%20Zivil-%20und%20Strafverfahren%20%28R%C3%BCckzahlungsverordnung%29.md) | Verordnung über die Rückzahlung von Kosten in Zivil- und Strafverfahren | Rückzahlungsverordnung | 2006-01-28 | 2006-01-28 |
+| [161.812](161.812%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Mitglieder%20und%20Ersatzmitglieder%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichts und des Strafgerichts sowie der Zahl der hauptamtlichen Mitglieder im Kantonsgericht und im Strafgericht für die Amtsperiode 2007 – 2012 |  | 2006-03-30 | 2006-03-30 |
 | [161.813](161.813%20Kantonsratsbeschluss%20betreffend%20zweites%20Hauptamt%20im%20Verwaltungsgericht%20ab%20der%20Amtsperiode%201997%E2%80%932000.md) | Kantonsratsbeschluss betreffend zweites Hauptamt im Verwaltungsgericht ab der Amtsperiode 1997–2000 |  | 1996-01-25 | 1996-01-25 ([ZG 25/54](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1418/pdf_file)) |
