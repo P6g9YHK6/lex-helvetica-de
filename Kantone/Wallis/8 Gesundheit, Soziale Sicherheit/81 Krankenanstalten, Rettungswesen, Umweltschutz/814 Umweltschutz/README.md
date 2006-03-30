@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [814.1](814.1%20Gesetz%20%C3%BCber%20den%20Umweltschutz%20%28kUSG%29.md) | Gesetz über den Umweltschutz | kUSG | 2006-03-31 | 2006-03-31 |
 | [814.100](814.100%20Reglement%20%C3%BCber%20die%20Umweltvertr%C3%A4glichkeitspr%C3%BCfung%20%28RUVP%29.md) | Reglement über die Umweltverträglichkeitsprüfung | RUVP | 1997-01-01 | 1997-01-01 |
 | [814.101](814.101%20Beschluss%20%C3%BCber%20die%20Anwendung%20der%20Bundesverordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen.md) | Beschluss über die Anwendung der Bundesverordnung über den Schutz vor Störfällen |  | 2005-09-09 | 2005-09-09 |
 | [814.104](814.104%20Beschluss%20%C3%BCber%20die%20Kostentarife%20f%C3%BCr%20beh%C3%B6rdliche%20Leistungen%20im%20Umwelt-%20und%20Gew%C3%A4sserschutz.md) | Beschluss über die Kostentarife für behördliche Leistungen im Umwelt- und Gewässerschutz |  | 1991-04-01 | 1991-04-01 |
