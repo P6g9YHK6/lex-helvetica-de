@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -17,4 +17,5 @@
 | [814.018.22](814.018.22%20Verordnung%20%C3%BCber%20die%20Fachkommission%20f%C3%BCr%20die%20VOC-Lenkungsabgabe.md) | Verordnung vom 15. Februar 2000 über die Fachkommission für die VOC-Lenkungsabgabe |  | 2000-03-01 | 2000-03-01 ([AS 2000 988](https://fedlex.data.admin.ch/eli/oc/2000/150)) |
 | [814.019](814.019%20Verordnung%20%C3%BCber%20die%20Lenkungsabgabe%20auf%20%C2%ABHeiz%C3%B6l%20Extraleicht%C2%BB%20mit%20einem%20Schwefelgehalt%20von%20mehr%E2%80%A6%20%28HELV%29.md) | Verordnung vom 12. November 1997 über die Lenkungsabgabe auf «Heizöl Extraleicht» mit einem Schwefelgehalt von mehr als 0,1 Prozent (HELV) | HELV | 1998-01-01 | 2004-01-01 ([AS 2003 4063](https://fedlex.data.admin.ch/eli/oc/2003/598)) |
 | [814.020](814.020%20Verordnung%20%C3%BCber%20die%20Lenkungsabgabe%20auf%20Benzin%20und%20Diesel%C3%B6l%20mit%20einem%20Schwefelgehalt%20von%20mehr%20als%E2%80%A6%20%28BDSV%29.md) | Verordnung vom 15. Oktober 2003 über die Lenkungsabgabe auf Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent (BDSV) | BDSV | 2004-01-01 | 2004-01-01 ([AS 2003 4065](https://fedlex.data.admin.ch/eli/oc/2003/599)) |
+| [814.031](814.031%20Bundesbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20bilateralen%20Abkommens%20mit%20der%20EG%20%C3%BCber%20die%20Beteiligung%E2%80%A6.md) | Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung des bilateralen Abkommens zwischen der Schweiz und der EG über die Beteiligung der Schweiz an der Europäischen Umweltagentur und am Netzwerk EIONET |  | 2006-04-01 | 2006-04-01 ([AS 2006 1109](https://fedlex.data.admin.ch/eli/oc/2006/196)) |
 | [814.076](814.076%20Verordnung%20%C3%BCber%20die%20Bezeichnung%20der%20im%20Bereich%20des%20Umweltschutzes%20sowie%20des%20Natur%E2%80%A6%20%28VBO%29.md) | Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO) | VBO | 1990-08-01 | 2003-06-01 ([AS 2003 1142](https://fedlex.data.admin.ch/eli/oc/2003/195)) |
