@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [172.010](172.010%20Verordnung%20%C3%BCber%20die%20Befugnisse%20des%20Pr%C3%A4sidiums%20und%20der%20Departemente.md) | Verordnung über die Befugnisse des Präsidiums und der Departemente |  | 2006-04-01 | 2006-04-01 |
 | [172.011](172.011%20Reglement%20des%20Staatsrates.md) | Reglement des Staatsrates |  | 1997-05-01 | 1997-05-01 |
 | [172.050](172.050%20Reglement%20%C3%BCber%20die%20Organisation%20der%20Kantonsverwaltung.md) | Reglement über die Organisation der Kantonsverwaltung |  | 2004-01-01 | 2004-01-01 |
 | [172.12](172.12%20Gesetz%20betreffend%20die%20Bez%C3%BCge%20der%20Magistraten%20der%20vollziehenden%20Beh%C3%B6rde.md) | Gesetz betreffend die Bezüge der Magistraten der vollziehenden Behörde |  | 1996-01-01 | 1996-01-01 |
