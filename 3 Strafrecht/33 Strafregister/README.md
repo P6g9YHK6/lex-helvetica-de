@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [331](331%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md) | Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister |  | 2000-01-01 | 2005-01-01 ([AS 2004 4813](https://fedlex.data.admin.ch/eli/oc/2004/728)) |
+| [331](331%20Verordnung%20%C3%BCber%20das%20automatisierte%20Strafregister.md) | Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister |  | 2000-01-01 | 2006-04-01 ([AS 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
 | [331.1](331.1%20Verordnung%20des%20EJPD%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Strafregisterausz%C3%BCge%20an%20Privatpersonen.md) | Verordnung des EJPD vom 15. Oktober 2003 über die Gebühren für Strafregisterauszüge an Privatpersonen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4259](https://fedlex.data.admin.ch/eli/oc/2003/632)) |
