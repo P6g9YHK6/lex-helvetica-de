@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [213.1](213.1%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-08-01 | 2005-08-01 |
+| [213.1](213.1%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 2005-08-01 | 2006-04-01 |
 | [213.12](213.12%20Verordnung%20%C3%BCber%20den%20Volksschulunterricht%20%28VVU%29.md) | Verordnung über den Volksschulunterricht | VVU | 2005-08-01 | 2005-08-01 |
 | [213.13](213.13%20Schulzahnpflegeverordnung%20%28SZpV%29.md) | Schulzahnpflegeverordnung | SZpV | 2005-08-01 | 2005-08-01 |
 | [213.131](213.131%20Regierungsbeschluss%20%C3%BCber%20den%20Schulzahnpflegetarif.md) | Regierungsbeschluss über den Schulzahnpflegetarif |  | 2004-08-09 | 2004-08-09 |

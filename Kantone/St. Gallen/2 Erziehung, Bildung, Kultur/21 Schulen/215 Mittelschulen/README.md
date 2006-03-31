@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
+![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
 
 ## Erlasse
 
@@ -15,9 +15,7 @@
 | [215.14](215.14%20Verordnung%20%C3%BCber%20die%20Verleihung%20des%20Professortitels%20an%20Lehrer%20der%20Mittelschulen.md) | Verordnung über die Verleihung des Professortitels an Lehrer der Mittelschulen |  | 1981-08-01 | 1981-08-01 |
 | [215.15](215.15%20Tarif%20der%20Schulgelder%20und%20Geb%C3%BChren%20der%20staatlichen%20Mittelschulen%20und%20der%20P%C3%A4dagogischen%20Hochschule%20%28TSG%29.md) | Tarif der Schulgelder und Gebühren der staatlichen Mittelschulen und der Pädagogischen Hochschule | TSG | 2006-03-01 | 2006-03-01 |
 | [215.180](215.180%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20zwischen%20dem%20Kanton%20St.Gallen%20und%20dem%20F%C3%BCrstentum%20Liechtenstein%E2%80%A6.md) | Vereinbarung über die Zusammenarbeit zwischen dem Kanton St.Gallen und dem Fürstentum Liechtenstein in der akademischen Berufsberatung |  | 1981-07-01 | 1981-07-01 |
-| [215.2](215.2%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Gesetz über die Pädagogische Hochschule |  | 2003-05-01 | 2003-05-01 |
 | [215.20](215.20%20Kantonsratsbeschluss%20%C3%BCber%20die%20%C3%84nderung%20des%20Gesetzes%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Kantonsratsbeschluss über die Änderung des Gesetzes über die Pädagogische Hochschule |  | 2003-05-01 | 2003-05-01 |
-| [215.21](215.21%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Vollzugsverordnung zum Gesetz über die Pädagogische Hochschule |  | 1996-03-01 | 1996-03-01 |
 | [215.221](215.221%20Kantonsratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Geb%C3%A4uden%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Kantonsratsbeschluss über bauliche Massnahmen an den Gebäuden der Pädagogischen Hochschule in St.Gallen und Gossau |  | 2005-01-25 | 2005-01-25 |
 | [215.31](215.31%20Aufnahmereglement%20des%20Gymnasiums.md) | Aufnahmereglement des Gymnasiums |  | 1998-10-01 | 1998-10-01 |
 | [215.32](215.32%20Aufnahmereglement%20des%20Untergymnasiums.md) | Aufnahmereglement des Untergymnasiums |  | 1998-10-01 | 1998-10-01 |
