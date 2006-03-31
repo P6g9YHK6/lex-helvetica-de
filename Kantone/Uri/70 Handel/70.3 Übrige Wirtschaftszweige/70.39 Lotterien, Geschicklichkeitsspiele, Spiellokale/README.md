@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [70.3911](70.3911%20Verordnung%20%C3%BCber%20Lotterien%2C%20gewerbsm%C3%A4ssige%20Wetten%20und%20Spiele.md) | Verordnung über Lotterien, gewerbsmässige Wetten und Spiele |  | 2001-01-01 | 2001-01-01 |
+| [70.3911](70.3911%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28IVLW%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | IVLW | 2006-04-01 | 2006-04-01 |
+| [70.3911](70.3911%20Verordnung%20%C3%BCber%20Lotterien%2C%20gewerbsm%C3%A4ssige%20Wetten%20und%20Spiele%20%282001%29.md) | Verordnung über Lotterien, gewerbsmässige Wetten und Spiele |  | 2001-01-01 | - |
 | [70.3921](70.3921%20Verordnung%20%C3%BCber%20Geldspielautomaten%20und%20Spiellokale.md) | Verordnung über Geldspielautomaten und Spiellokale |  | 1995-06-01 | 1995-06-01 |
