@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Bereiche
 
@@ -25,3 +25,4 @@
 | [850.12](850.12%20Verordnung%20%C3%BCber%20die%20Bevorschussung%20und%20die%20Vollstreckungshilfe%20f%C3%BCr%20Unterhaltsbeitr%C3%A4ge%20%28BVV%29.md) | Verordnung über die Bevorschussung und die Vollstreckungshilfe für Unterhaltsbeiträge | BVV | 2006-01-01 | 2006-01-01 |
 | [850.14](850.14%20Verordnung%20%C3%BCber%20die%20Bewilligung%20und%20Beaufsichtigung%20von%20Heimen%20%28Heimverordnung%29.md) | Verordnung über die Bewilligung und Beaufsichtigung von Heimen | Heimverordnung | 2003-07-01 | 2003-07-01 |
 | [850.15](850.15%20Verordnung%20%C3%BCber%20die%20Kinder-%20und%20Jugendhilfe.md) | Verordnung über die Kinder- und Jugendhilfe |  | 2006-01-01 | 2006-01-01 |
+| [850.19](850.19%20Kantonale%20Asylverordnung%20%28kAV%29.md) | Kantonale Asylverordnung | kAV | 2006-04-01 | 2006-04-01 |
