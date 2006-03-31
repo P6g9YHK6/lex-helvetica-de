@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [216.1](216.1%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20Rorschach.md) | Gesetz über die Pädagogische Hochschule Rorschach |  | 2003-05-01 | 2003-05-01 |
+| [216.0](216.0%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20St.Gallen%20%28GPHSG%29.md) | Gesetz über die Pädagogische Hochschule St.Gallen | GPHSG | 2006-04-01 | 2006-04-01 |
 | [216.11](216.11%20Personalverordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Rorschach.md) | Personalverordnung der Pädagogischen Hochschule Rorschach |  | 2003-08-01 | 2003-08-01 |
 | [216.12](216.12%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%20Diploms%20einer%20Diplommittelschule%E2%80%A6.md) | Verordnung über die Zulassung von Inhaberinnen und Inhabern eines Diploms einer Diplommittelschule oder einer Berufsmaturität zur Pädagogischen Hochschule Rorschach |  | 2002-08-01 | 2002-08-01 |
 | [216.13](216.13%20Geb%C3%BChrenordnung%20der%20P%C3%A4dagogischen%20Hochschule%20Rorschach.md) | Gebührenordnung der Pädagogischen Hochschule Rorschach |  | 2003-05-01 | 2003-05-01 |
