@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2006-01-01 ([SO GS 100, 220](https://bgs.so.ch/api/de/change_documents/file_dictionaries/346/pdf_file)) |
+| [811.11](811.11%20Gesundheitsgesetz%20%28GesG%29.md) | Gesundheitsgesetz | GesG | 1996-01-01 | 2006-04-01 |
 | [811.12](811.12%20Vollzugsverordnung%20zum%20Gesundheitsgesetz%20%28GesV%29.md) | Vollzugsverordnung zum Gesundheitsgesetz | GesV | 1992-05-01 | 2006-04-01 ([SO GS 100, 304](https://bgs.so.ch/api/de/change_documents/file_dictionaries/375/pdf_file)) |
 | [811.13](811.13%20Verordnung%20%C3%BCber%20die%20Amtei%C3%A4rzte%20und%20Amtei%C3%A4rztinnen.md) | Verordnung über die Amteiärzte und Amteiärztinnen |  | 2004-10-01 | 2004-10-01 |
 | [811.151](811.151%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20dem%20Kanton%20Bern%20%C3%BCber%20die%20Zusammenarbeit%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Solothurn und dem Kanton Bern über die Zusammenarbeit in der Durchführung von Autopsien sowie histologischen Untersuchungen an bioptisch entnommenem Gewebe |  | 1980-01-01 | 1980-01-01 |
