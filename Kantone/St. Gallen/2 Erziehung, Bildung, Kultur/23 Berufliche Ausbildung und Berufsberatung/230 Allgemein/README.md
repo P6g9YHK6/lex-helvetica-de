@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [230.1](230.1%20Gesetz%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Gesetz über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
+| [230.1](230.1%20Gesetz%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Gesetz über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2006-04-01 |
 | [230.11](230.11%20Maturit%C3%A4ts-Anerkennungsreglement.md) | Maturitäts-Anerkennungsreglement |  | 1995-08-01 | 1995-08-01 |
 | [230.30](230.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20ge%C3%A4nderten%20Interkantonalen%E2%80%A6%20%28Diplomanerkennungsvereinbarung%29.md) | Regierungsbeschluss über den Beitritt zur geänderten Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (Diplomanerkennungsvereinbarung) |  | 2006-01-04 | 2006-01-04 |
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Berufsmaturit%C3%A4tsausweisen%20f%C3%BCr%20die%20Zulassung%E2%80%A6%20%28Passerellenreglement%29.md) | Reglement über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenreglement) |  | 2004-04-01 | 2004-04-01 |
