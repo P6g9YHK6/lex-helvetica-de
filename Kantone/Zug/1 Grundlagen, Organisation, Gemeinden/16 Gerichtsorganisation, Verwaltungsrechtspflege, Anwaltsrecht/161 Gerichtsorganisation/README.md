@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [161.1](161.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichtsbeh%C3%B6rden%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichtsbehörden | Gerichtsorganisationsgesetz, GOG | 2006-04-01 | 2006-04-01 |
 | [161.111](161.111%20Gesch%C3%A4ftsordnung%20des%20Kantonsgerichts%20%28GO%20KG%29.md) | Geschäftsordnung des Kantonsgerichts | GO KG | 2001-01-01 | 2001-01-01 |
 | [161.112](161.112%20Gesch%C3%A4ftsordnung%20des%20Obergerichts%20%28GO%20OG%29.md) | Geschäftsordnung des Obergerichts | GO OG | 2001-04-07 | 2001-04-07 |
 | [161.113](161.113%20Gesch%C3%A4ftsordnung%20des%20Strafgerichts%20%28GO%20SG%29.md) | Geschäftsordnung des Strafgerichts | GO SG | 2001-04-07 | 2001-04-07 |
