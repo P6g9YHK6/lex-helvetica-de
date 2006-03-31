@@ -2,8 +2,8 @@
 sr: "331"
 title: "Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20050101/de"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1999/495/20060401/de"
+version_date: "2006-04-01"
 type: "Verordnung des Bundesrates"
 adopted: "1999-12-01"
 in_force_since: "2000-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das automatisierte Strafregister 
 
-vom 1. Dezember 1999  (Stand am 7. Dezember 2004)
+vom 1. Dezember 1999 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 
@@ -80,7 +80,7 @@ Das Register dient der Unterstützung von Behörden des Bundes und der Kantone b
 
 - a.[^art_3-1] die Behörden nach Absatz 1 sowie der Dienst INTERPOL des Bundesamtes für Polizei;
 - b. die Bundesanwaltschaft;
-- c.[^art_3-2] das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren sowie zur Verhängung oder Aufhebung von Fernhaltemassnahmen;
+- c.[^art_3-2] das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren und zur Verhängung oder Aufhebung von Fernhaltemassnahmen sowie zum Zwecke der Weiterleitung an das Europäische Polizeiamt (Europol), sofern diese Daten von Europol für ein gerichtspolizeiliches Ermittlungsverfahren benötigt werden;
 - d. die Untergruppe Personelles der Armee für Aufgaben des Ausschluss-, Beförderungs- und Mutationswesens;
 - e.[^art_3-3] das Bundesamt für Migration;
 - f. ...[^art_3-4]
@@ -101,7 +101,7 @@ Das Register dient der Unterstützung von Behörden des Bundes und der Kantone b
 - h.[^art_3-7] die für den Vollzug des 5. Abschnittes des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit zuständige Stelle des Bundes
 
 [^art_3-1]: Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
-[^art_3-2]: Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964). 
+[^art_3-2]: Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 939). 
 [^art_3-3]: Fassung gemäss Anhang Ziff. 9 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813). 
 [^art_3-4]: Aufgehoben durch Anhang Ziff. 9 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4813). 
 [^art_3-5]: SR 120 
@@ -161,8 +161,7 @@ In das Register sind einzutragen:
 - c. die Verurteilungen zu einer Busse von mehr als 500 Franken wegen Übertretungen des StGB oder anderer Bundesgesetze in den Fällen, in denen die urteilende Behörde ermächtigt oder verpflichtet ist, bei einer erneuten Widerhandlung eine Busse mit einer bestimmten Mindestgrenze oder neben einer Busse eine Haft- oder Gefängnisstrafe auszusprechen;
 - d. die aus dem Ausland eingehenden Mitteilungen über dort erfolgte, nach dem StGB und dieser Verordnung eintragungspflichtige Verurteilungen;
 - e. die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug oder einer vorzeitig löschbaren Busse ausgesprochen worden ist (Art. 41, 49 und 96 StGB sowie Art. 32 und 34 MStG[^art_9-1];
-- f. die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen:
-- 1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
+- f. die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen: 1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
 - 2. der Widerruf oder Nichtwiderruf des bedingten Strafvollzuges, die Verwarnung und Verlängerung der Probezeit (Art. 41 und 96 StGB sowie Art. 32 MStG),
 - 3. die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt oder in die Fähigkeit, Vormund zu sein, sowie die Aufhebung des Verbotes, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben (Art. 77 bis 79 StGB sowie Art. 58 MStG);
 - g. die Tatsachen, die den Vollzug der Strafen oder Massnahmen betreffen: 1. die Entscheide der urteilenden Behörde nach den Artikeln 42 Ziffer 5, 43 Ziffern 3 und 5, 44 Ziffern 3 und 5, 45 Ziffern 3 und 6, 93 und 100<sup>ter</sup> Ziffern 3 und 4 StGB,
