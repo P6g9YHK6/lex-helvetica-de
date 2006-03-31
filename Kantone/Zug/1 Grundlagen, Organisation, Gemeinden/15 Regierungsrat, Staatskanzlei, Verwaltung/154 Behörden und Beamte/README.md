@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [154.11](154.11%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Gemeinwesen%2C%20Beh%C3%B6rdemitglieder%E2%80%A6%20%28Verantwortlichkeitsgesetz%29.md) | Gesetz über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten | Verantwortlichkeitsgesetz | 1999-10-30 | 1999-10-30 |
+| [154.21](154.21%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20des%20Staatspersonals%20%28Personalgesetz%29.md) | Gesetz über das Arbeitsverhältnis des Staatspersonals | Personalgesetz | 2006-04-01 | 2006-04-01 |
 | [154.211](154.211%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20des%20Staatspersonals%20%28Personalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals | Personalverordnung | 2005-07-01 | 2005-07-01 |
 | [154.212](154.212%20Kantonsratsbeschluss%20betreffend%20Bewilligung%20von%20Personalstellen%20in%20den%20Jahren%202005%20%E2%80%93%202008.md) | Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2005 – 2008 |  | 2006-01-01 | 2006-01-01 |
 | [154.213](154.213%20Reglement%20betreffend%20Gew%C3%A4hrleistung%20des%20Mitspracherechts%20der%20%C3%B6ffentlich-rechtlichen%20Arbeitnehmer%E2%80%A6.md) | Reglement betreffend Gewährleistung des Mitspracherechts der öffentlich-rechtlichen Arbeitnehmer gegenüber dem Kanton |  | 1999-01-01 | 1999-01-01 |
