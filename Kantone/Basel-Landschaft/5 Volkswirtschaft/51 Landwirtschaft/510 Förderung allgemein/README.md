@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [510](510%20Landwirtschaftsgesetz%20Basel-Landschaft%20%28LG%20BL%29.md) | Landwirtschaftsgesetz Basel-Landschaft | LG BL | 2006-04-01 | 2006-04-01 |
 | [510.12](510.12%20Verordnung%20%C3%BCber%20die%20Direktzahlungen%20und%20die%20Betriebsanerkennungen.md) | Verordnung über die Direktzahlungen und die Betriebsanerkennungen |  | 2000-05-01 | 2000-05-01 |
 | [510.13](510.13%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%20betreffend%20den%20Vollzug%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt betreffend den Vollzug des eidgenössischen Landwirtschaftsrechtes |  | 2001-01-01 | 2001-01-01 |
