@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [500.010](500.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28VOzGesG%29.md) | Verordnung zum Gesundheitsgesetz | VOzGesG | 2006-04-01 | 2006-04-01 |
 | [500.040](500.040%20Reglement%20f%C3%BCr%20die%20Sanit%C3%A4tskommission.md) | Reglement für die Sanitätskommission |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Reglement%20f%C3%BCr%20die%20kantonale%20Psychiatriekommission.md) | Reglement für die kantonale Psychiatriekommission |  | 1997-01-01 | 1997-01-01 |
 | [500.060](500.060%20Reglement%20f%C3%BCr%20die%20Drogenkommission.md) | Reglement für die Drogenkommission |  | 1997-03-01 | 1997-03-01 |
