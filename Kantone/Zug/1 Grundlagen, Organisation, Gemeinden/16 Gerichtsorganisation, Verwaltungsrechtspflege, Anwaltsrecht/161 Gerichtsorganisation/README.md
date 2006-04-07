@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [161.811](161.811%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20hauptamtlichen%20Mitglieder%20im%20Obergericht%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der hauptamtlichen Mitglieder im Obergericht für die Amtsperiode 2007 – 2012 |  | 2006-04-07 | 2006-04-07 |
 | [161.812](161.812%20Kantonsratsbeschluss%20betreffend%20Festsetzung%20der%20Zahl%20der%20Mitglieder%20und%20Ersatzmitglieder%E2%80%A6.md) | Kantonsratsbeschluss betreffend Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichts und des Strafgerichts sowie der Zahl der hauptamtlichen Mitglieder im Kantonsgericht und im Strafgericht für die Amtsperiode 2007 – 2012 |  | 2006-03-30 | 2006-03-30 |
 | [161.813](161.813%20Kantonsratsbeschluss%20betreffend%20zweites%20Hauptamt%20im%20Verwaltungsgericht%20ab%20der%20Amtsperiode%201997%E2%80%932000.md) | Kantonsratsbeschluss betreffend zweites Hauptamt im Verwaltungsgericht ab der Amtsperiode 1997–2000 |  | 1996-01-25 | 1996-01-25 ([ZG 25/54](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1418/pdf_file)) |
+| [161.815](161.815%20Kantonsratsbeschluss%20betreffend%20Bewilligung%20von%20Personalstellen%20f%C3%BCr%20die%20Zivil-%20und%20Strafrechtspflege%E2%80%A6.md) | Kantonsratsbeschluss betreffend Bewilligung von Personalstellen für die Zivil- und Strafrechtspflege für die Jahre 2007 - 2012 |  | 2006-04-08 | 2006-04-08 |
 | [161.816](161.816%20Kantonsratsbeschluss%20betreffend%20die%20Bewilligung%20von%20Personalstellen%20beim%20Verwaltungsgericht%E2%80%A6.md) | Kantonsratsbeschluss betreffend die Bewilligung von Personalstellen beim Verwaltungsgericht für die Jahre 2007–2012 |  | 2006-04-08 | 2006-04-08 ([ZG 28/172](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/177/pdf_file)) |
