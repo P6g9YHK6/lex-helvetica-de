@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,7 @@
 | [0.211.213.232.2](0.211.213.232.2%20Gegenseitigkeitserkl%C3%A4rung%20zwischen%20der%20Schweizerischen%20Eidgenossenschaft%20%28nachfolgend%20%C2%ABSchweiz%C2%BB%29%E2%80%A6%20%282003%29.md) | Gegenseitigkeitserklärung vom 9. Juli 2003 zwischen der Schweizerischen Eidgenossenschaft (nachfolgend «Schweiz») und der Regierung der Provinz Saskatchewan (nachfolgend «Saskatchewan») im Bereich der Anerkennung, Vollstreckung, Schaffung und Abänderung von Unterhaltsverpflichtungen |  | 2003-07-09 | 2003-07-09 ([AS 2004 3705](https://fedlex.data.admin.ch/eli/oc/2004/515)) |
 | [0.211.221.131](0.211.221.131%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Rechtsstellung%20der%20unehelichen%20Kinder%20%281975%29.md) | Europäisches Übereinkommen vom 15. Oktober 1975 über die Rechtsstellung der unehelichen Kinder |  | 1978-08-11 | 2003-06-20 ([AS 2003 2504](https://fedlex.data.admin.ch/eli/oc/2003/379)) |
 | [0.211.221.311](0.211.221.311%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Schutz%20von%20Kindern%20und%20die%20Zusammenarbeit%20auf%20dem%20Gebiet%E2%80%A6%20%28mit%20Verzeichnis%29.md) | Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis) |  | 2003-01-01 | 2006-03-08 ([AS 2006 1655](https://fedlex.data.admin.ch/eli/oc/2006/257)) |
+| [0.211.221.319.789](0.211.221.319.789%20Abkommen%20mit%20der%20Sozialistischen%20Republik%20Vietnam%20%C3%BCber%20die%20Zusammenarbeit%20auf%20dem%20Gebiet%E2%80%A6%20%282005%29.md) | Abkommen vom 20. Dezember 2005 zwischen der Schweizerischen Eidgenossenschaft und der Sozialistischen Republik Vietnam über die Zusammenarbeit auf dem Gebiet der Adoption von Kindern |  | 2006-04-09 | 2006-04-09 ([AS 2006 1767](https://fedlex.data.admin.ch/eli/oc/2006/275)) |
 | [0.211.221.431](0.211.221.431%20%C3%9Cbereinkommen%20%C3%BCber%20das%20auf%20Unterhaltsverpflichtungen%20gegen%C3%BCber%20Kindern%20anzuwendende%20Recht%20%281956%29.md) | Übereinkommen vom 24. Oktober 1956 über das auf Unterhaltsverpflichtungen gegenüber Kindern anzuwendende Recht |  | 1965-01-17 | 2001-10-01 ([AS 1964 1277](https://fedlex.data.admin.ch/eli/oc/1964/1277_1285_1317)) |
 | [0.211.221.432](0.211.221.432%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Anerkennung%20und%20Vollstreckung%20von%20Entscheidungen%20auf%20dem%20Gebiet%E2%80%A6%20%281958%29.md) | Übereinkommen vom 15. April 1958 über die Anerkennung und Vollstreckung von Entscheidungen auf dem Gebiet der Unterhaltspflicht gegenüber Kindern |  | 1965-01-17 | 2004-11-02 ([AS 2005 1003](https://fedlex.data.admin.ch/eli/oc/2005/117)) |
 | [0.211.222.1](0.211.222.1%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Feststellung%20der%20m%C3%BCtterlichen%20Abstammung%20ausserhalb%20der%20Ehe%20geborener%E2%80%A6%20%281962%29.md) | Übereinkommen vom 12. September 1962 über die Feststellung der mütterlichen Abstammung ausserhalb der Ehe geborener Kinder |  | 1964-04-23 | 1964-04-23 ([AS 1988 755](https://fedlex.data.admin.ch/eli/oc/1988/755_755_755)) |
