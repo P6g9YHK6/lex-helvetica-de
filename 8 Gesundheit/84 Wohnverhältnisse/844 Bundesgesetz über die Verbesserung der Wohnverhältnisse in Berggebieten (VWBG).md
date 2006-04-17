@@ -3,17 +3,17 @@ sr: "844"
 title: "Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 short: "VWBG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20010515/de"
-version_date: "2001-05-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/de"
+version_date: "2006-04-18"
 type: "Bundesgesetz"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten
+# Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten 
 
-vom 20. März 1970 (Stand am 22. Mai 2001)
+vom 20. März 1970 (Stand am 18. April 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,9 +21,9 @@ gestützt auf Artikel 34<sup>sexies</sup> Absatz 2 Buchstabe b der Bundesverfass
 
 beschliesst:
 
-[^preamble-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101).
-[^preamble-2]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001 (AS 2001 1406 1407; BBl 2000 4969).
-[^preamble-3]: BBl 1969 I 1102
+[^preamble-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
+[^preamble-2]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001 (AS 2001 1406 1407; BBl 2000 4969). 
+[^preamble-3]: BBl 1969 I 1102 
 
 ## I. Allgemeine Bestimmungen
 
@@ -35,8 +35,8 @@ Grundsatz [^art_1-2] Der Bund unterstützt die Massnahmen der Kantone zur Verbes
 
 <sup>3</sup> Der Bund gewährt die Finanzhilfen auch dann, wenn eine verbesserte oder eine zusätzliche Wohnung erst bei der Bauabrechnung von einer Familie oder Personen in bescheidenen finanziellen Verhältnissen bewohnt wird.
 
-[^art_1-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101).
+[^art_1-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -44,12 +44,12 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 
 <sup>2</sup> Gemeinden oder Gemeindeteile mit städtischem Charakter gehören nicht zum Berggebiet im Sinne dieses Gesetzes.[^art_2-2]
 
-[^art_2-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101).
-[^art_2-2]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_2-1]: [AS 1972 1481]. Der genannten Bestimmung entspricht Art. 108 der BV vom 18. April 1999 (SR 101). 
+[^art_2-2]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ## II. Finanzhilfen[^ii_finanzhilfen6-1]
 
-[^ii_finanzhilfen6-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). Diese Änderung ist im ganzen Erlass berücksichtigt.
+[^ii_finanzhilfen6-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). Diese Änderung ist im ganzen Erlass berücksichtigt. 
 
 ### Beitragsberechtigte Arbeiten
 
@@ -75,13 +75,13 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 - e. Vorhaben, bei deren Finanzierung die vorgesehenen Kapitalverzinsungen das landesübliche Ausmass übersteigen;
 - f.[^art_3-7] Sanierungsvorhaben von Wohnobjekten, statt deren Sanierung bereits ein Neubau subventioniert worden ist (Abs. 1 Bst. d).
 
-[^art_3-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_3-2]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_3-3]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_3-4]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_3-5]: [AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857 Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]. Siehe heute das Landwirtschaftsgesetz vom 29 April 1998 (SR 910.1).
-[^art_3-6]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
-[^art_3-7]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_3-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_3-2]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_3-3]: Eingefügt durch Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_3-4]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_3-5]: [AS 1962 1273, 1972 2699, 1977 2249 Ziff. I 961, 1991 362 Ziff. II 52 857 Anhang Ziff. 27, 1992 288 Anhang Ziff. 47 2104. AS 1998 3033 Anhang Bst. f]. Siehe heute das Landwirtschaftsgesetz vom 29 April 1998 (SR 910.1). 
+[^art_3-6]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
+[^art_3-7]: Eingefügt durch Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ### Zusicherungen
 
@@ -89,7 +89,7 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 
 Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Vorschlagsjahr Zusicherungen von Beiträgen abgegeben werden dürfen.
 
-[^art_3a-1]: Eingefügt durch Anhang Ziff. 23 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1).
+[^art_3a-1]: Eingefügt durch Anhang Ziff. 23 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1). 
 
 ### Bauliche Anforderungen
 
@@ -97,7 +97,7 @@ Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, 
 
 Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der Raumplanung, des Natur- und Heimatschutzes sowie des Umweltschutzes erfüllen.
 
-[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
+[^art_4-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
 
 ### Bemessung des Bundesbeitrages
 
@@ -109,7 +109,7 @@ Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der
 
 <sup>3</sup> Die Gewährung der Finanzhilfe kann vom Nachweis abhängig gemacht werden, dass die Finanzierung der durch die Finanzhilfe nicht gedeckten Kosten unter Berücksichtigung der eigenen Leistungen des Bauherrn gesichert ist.
 
-[^art_5-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_5-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ### Erhöhte Finanzhilfe
 
@@ -117,7 +117,7 @@ Der Bund gewährt seine Finanzhilfe nur, wenn die Arbeiten die Anforderungen der
 
 Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der anrechenbaren Kosten erhöht werden, wenn die Verbesserung der Wohnverhältnisse trotz der ordentlichen Finanzhilfen von Bund und Kanton zu einer übermässigen Belastung des Gesuchstellers führt.
 
-[^art_6-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412).
+[^art_6-1]: Fassung gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). 
 
 ### Kantonale Leistung
 
@@ -127,7 +127,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>2</sup> Die Leistung des Kantons richtet sich im Rahmen dieses Gesetzes nach kantonalem Recht.
 
-[^art_7-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_7-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ### Höhe der Kantonsleistung
 
@@ -139,7 +139,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>3</sup> Der Kanton kann seine Leistungen von der Übernahme eines Anteils durch die Gemeinde abhängig machen.
 
-[^art_8-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_8-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ### Anrechnung von Leistungen Dritter
 
@@ -149,7 +149,7 @@ Die Finanzhilfe kann, je nach der Finanzkraft des Kantons, um 5–15 Prozent der
 
 <sup>2</sup> Leistungen Dritter gemäss Absatz 1 werden auf die Kantonsleistung nur angerechnet, sofern der Dritte den Kontrollorganen des Bundes und des Kantons jederzeit in ihnen gutscheinender Weise zu prüfen ermöglicht, ob eine Drittleistung tatsächlich erbracht und nicht nachträglich wieder zurückerstattet worden ist.
 
-[^art_9-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229).
+[^art_9-1]: Fassung gemäss Ziff. I des BG vom 10. Okt. 1980, in Kraft seit 15. Febr. 1981 (AS 1981 96 98; BBl 1980 II 229). 
 
 ### Form der kantonalen Leistung
 
@@ -189,13 +189,13 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 
 <sup>5</sup> Sofern der Kanton die Sicherstellung des Rückerstattungsanspruches durch Errichtung einer Grundpfandverschreibung verlangt oder zu diesem Zwecke ein gesetzliches Pfandrecht im Sinne des Artikels 836 des Zivilgesetzbuches (ZGB)[^art_13-3] einführt, hat sich diese Sicherung auch auf den Rückerstattungsanspruch des Bundes zu erstrecken.
 
-<sup>6</sup> Bei Streitigkeiten über die Rückerstattung von Bundesbeiträgen erlässt die zuständige Bundesbehörde eine Verfügung. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buchstabe a des Bundesrechtspflegegesetzes[^art_13-4] bei Streitigkeiten über das Verhältnis zwischen Bund und Kantonen.[^art_13-5]
+<sup>6</sup> Bei Streitigkeiten über die Rückerstattung von Bundesbeiträgen erlässt die zuständige Bundesbehörde eine Verfügung. Vorbehalten bleibt die verwaltungsrechtliche Klage nach Artikel 116 Buchstabe a des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_13-4] bei Streitigkeiten über das Verhältnis zwischen Bund und Kantonen.[^art_13-5]
 
-[^art_13-1]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69).
-[^art_13-2]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69).
-[^art_13-3]: SR 210
-[^art_13-4]: SR 173.110
-[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan.1994 (SR 173.51).
+[^art_13-1]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69). 
+[^art_13-2]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69). 
+[^art_13-3]: SR 210 
+[^art_13-4]: SR 173.110 
+[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan.1994 (SR 173.51). 
 
 ### Verjährung
 
@@ -221,7 +221,7 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 
 <sup>5</sup> Der Anspruch auf Errichtung eines gesetzlichen Grundpfandes im Sinne des Artikels 837 Ziffer 3 ZGB[^art_15-1] bleibt durch das Pfandrecht gemäss den Absätzen 1–4 hievor unberührt.
 
-[^art_15-1]: SR 210
+[^art_15-1]: SR 210 
 
 ### b. Rang der Pfandrechte
 
@@ -229,9 +229,9 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 
 Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrechte geltend gemacht, so haben sie unter sich den gleichen Anspruch auf Befriedigung aus dem Pfandgegenstand, ohne Rücksicht auf den Zeitpunkt des Entstehens der gesicherten Forderung oder der Geltendmachung des Pfandrechtes.
 
-## IV. Auskunftspflicht, Sanktionen Strafbestimmungen und Rechtsschutz[^iv_auskunftspflicht_sanktionen_strafbest-1]
+## IV. Auskunftspflicht, Sanktionen Strafbestimmungen und Rechtsschutz[^iv_auskunftspflicht_sanktionen_strafbest-1] 
 
-[^iv_auskunftspflicht_sanktionen_strafbest-1]: Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+[^iv_auskunftspflicht_sanktionen_strafbest-1]: Fassung gemäss Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465). 
 
 ### Auskunftspflicht
 
@@ -243,7 +243,7 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 <sup>3</sup> Artikel 292 des Strafgesetzbuches[^art_17-1] ist vorbehalten.
 
-[^art_17-1]: SR 311.0
+[^art_17-1]: SR 311.0 
 
 ### Irreführung
 
@@ -253,7 +253,7 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 <sup>2</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
-[^art_18-1]: Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_18-1]: Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 ### Rechtsschutz
 
@@ -261,13 +261,13 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 Verfügungen des Bundesamtes für Wohnungswesen unterliegen der Beschwerde an die Rekurskommission EVD;  diese entscheidet endgültig, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
 
-[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS
+[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465). 
 
 ## V. Finanzielle Mittel
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-[^art_19-1]: Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229).
+[^art_19-1]: Aufgehoben durch Ziff. I des BG vom 10. Okt. 1980 (AS 1981 96; BBl 1980 II 229). 
 
 ## VI. Übergangs- und Schlussbestimmungen
 
@@ -283,9 +283,10 @@ Verfügungen des Bundesamtes für Wohnungswesen unterliegen der Beschwerde an di
 
 #### Art. 21[^art_21-1] <a id="art-21"></a>
 
-Finanzhilfen nach diesem Gesetz können längstens bis zum 31. Dezember 2005 zugesichert werden.
+Finanzhilfen nach diesem Gesetz können bis zum Inkrafttreten des Bundesbeschlusses vom 3. Oktober 2003[^art_21-2] zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen zugesichert werden.
 
-[^art_21-1]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 15. Mai 2001 (AS 2001 1406 1407; BBl 2000 4969).
+[^art_21-1]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 18. April 2006 (AS 2006 1259 1260; BBl 2005 5277). 
+[^art_21-2]: BBl 2003 6591 
 
 ### Vollzug
 
@@ -295,13 +296,14 @@ Finanzhilfen nach diesem Gesetz können längstens bis zum 31. Dezember 2005 zug
 
 <sup>2</sup> Die Kantone erlassen im Rahmen des Bundesrechtes die Ausführungsvorschriften für ihren Bereich. Sie bringen sie dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis.[^art_22-1]
 
-3–5 ...[^art_22-2]
-
-[^art_22-1]: Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-[^art_22-2]: Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). BRB vom 13. Jan. 1971 (AS 1971 181).
+[^art_22-1]: Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
 
 #### Art. 23 <a id="art-23"></a>
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 197135
+<sup>35</sup> Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). 
+
+Datum des Inkrafttretens: 1. Januar 197136
+
+<sup>36</sup> BRB vom 13. Jan. 1971 (AS 1971 181). 
