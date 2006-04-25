@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [0.103.1](0.103.1%20Internationaler%20Pakt%20%C3%BCber%20wirtschaftliche%2C%20soziale%20und%20kulturelle%20Rechte%20%281966%29.md) | Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte |  | 1992-09-18 | 2006-01-13 ([AS 2006 591](https://fedlex.data.admin.ch/eli/oc/2006/83)) |
 | [0.103.2](0.103.2%20Internationaler%20Pakt%20%C3%BCber%20b%C3%BCrgerliche%20und%20politische%20Rechte%20%281966%29.md) | Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte |  | 1992-09-18 | 2005-06-17 ([AS 2005 2615](https://fedlex.data.admin.ch/eli/oc/2005/452)) |
 | [0.103.22](0.103.22%20Zweites%20Fakultativprotokoll%20zum%20Internationalen%20Pakt%20%C3%BCber%20b%C3%BCrgerliche%20und%20politische%20Rechte%E2%80%A6%20%281989%29.md) | Zweites Fakultativprotokoll vom 15. Dezember 1989 zum Internationalen Pakt über bürgerliche und politische Rechte zur Abschaffung der Todesstrafe |  | 1994-09-16 | 2006-01-18 ([AS 2006 1649](https://fedlex.data.admin.ch/eli/oc/2006/255)) |
+| [0.103.29](0.103.29%20%C3%9Cbereinkommen%20zur%20Gr%C3%BCndung%20des%20Internationalen%20Instituts%20f%C3%BCr%20Demokratie%E2%80%A6%20%28International%20IDEA%29.md) | Übereinkommen vom 27. Februar 1995 zur Gründung des Internationalen Instituts für Demokratie und Wahlhilfe (International IDEA) |  | 2006-04-26 | 2006-04-26 ([AS 2006 1363](https://fedlex.data.admin.ch/eli/oc/2006/234)) |
 | [0.104](0.104%20Internationales%20%C3%9Cbereinkommen%20zur%20Beseitigung%20jeder%20Form%20von%20Rassendiskriminierung%20%281965%29.md) | Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung |  | 1994-12-29 | 2003-06-19 ([AS 2005 87](https://fedlex.data.admin.ch/eli/oc/2005/18)) |
 | [0.105](0.105%20%C3%9Cbereinkommen%20gegen%20Folter%20und%20andere%20grausame%2C%20unmenschliche%20oder%20erniedrigende%20Behandlung%E2%80%A6%20%281984%29.md) | Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe |  | 1987-06-26 | 2005-04-13 ([AS 2005 1907](https://fedlex.data.admin.ch/eli/oc/2005/323)) |
 | [0.106](0.106%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20zur%20Verh%C3%BCtung%20von%20Folter%20und%20unmenschlicher%20oder%20erniedrigender%E2%80%A6%20%281987%29.md) | Europäisches Übereinkommen vom 26. November 1987 zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe (mit Anlage) |  | 1989-02-01 | 2002-09-20 ([AS 2003 370](https://fedlex.data.admin.ch/eli/oc/2003/76)) |
