@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -29,4 +29,5 @@
 | [935.52](935.52%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Gl%C3%BCcksspiele%20und%20Spielbanken%20%28AGSBG%29.md) | Ausführungsgesetz zum Bundesgesetz über Glücksspiele und Spielbanken | AGSBG | 2001-04-01 | 2001-04-01 |
 | [935.520](935.520%20Verordnung%20betreffend%20die%20Verteilung%20des%20Anteils%20der%20Spielertr%C3%A4ge%20aus%20dem%20Betrieb%20von%20Spielbanken.md) | Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken |  | 2003-05-01 | 2003-05-01 |
 | [935.700](935.700%20Reglement%20%C3%BCber%20den%20Sport-Fonds%20%28RSF%29.md) | Reglement über den Sport-Fonds | RSF | 1998-06-10 | 1998-06-10 |
+| [935.701](935.701%20Reglement%20betreffend%20die%20Verwendung%20des%20von%20der%20Loterie%20de%20la%20Suisse%20romande%20zur%20Verf%C3%BCgung%E2%80%A6%20%28RFnvS%29.md) | Reglement betreffend die Verwendung des von der Loterie de la Suisse romande zur Verfügung gestellten Fonds, um den Betroffenen von nicht versicherbaren Schäden, hervorgerufen durch die Naturgewalten, eine Hilfe zu gewähren | RFnvS | 2006-04-28 | 2006-04-28 |
 | [935.702](935.702%20Reglement%20%C3%BCber%20die%20Verteilung%20des%20von%20der%20Loterie%20romande%20zugunsten%20der%20Stiftungen%20und%20anderer%E2%80%A6.md) | Reglement über die Verteilung des von der Loterie romande zugunsten der Stiftungen und anderer Institutionen für Betagte zur Verfügung gestellten Betrages |  | 1992-06-10 | 1992-06-10 |
