@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.100](414.100%20Gesetz%20%C3%BCber%20Kostenbeitr%C3%A4ge%20an%20kantonale%20Hochschulen.md) | Gesetz über Kostenbeiträge an kantonale Hochschulen |  | 2006-04-30 | 2006-04-30 |
 | [414.910](414.910%20Interkantonale%20Fachhochschulvereinbarung%20%28FHV%29%20ab%202005.md) | Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 | FHV | 2005-10-01 | 2005-10-01 |
 | [414.910](414.910%20Interkantonale%20Universit%C3%A4tsvereinbarung%20--%20414.930%20%281999%29.md) | Interkantonale Universitätsvereinbarung --> 414.930 |  | 1999-01-01 | 1999-01-01 |
 | [414.911](414.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung%20%28FHV%29.md) | Grossratsbeschluss betreffend den Beitritt zur Interkantonalen Fachhochschulvereinbarung (FHV) |  | 2004-02-16 | 2004-02-16 |
