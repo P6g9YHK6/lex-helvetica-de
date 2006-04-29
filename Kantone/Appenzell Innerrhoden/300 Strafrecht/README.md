@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [311](311%20%C3%9Cbertretungsstrafrecht/) | Übertretungsstrafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="311%20%C3%9Cbertretungsstrafrecht/311.000%20%C3%9Cbertretungsstrafgesetz%20%28UeStG%29.md">311.000</a> Übertretungsstrafgesetz</details> |
 | [312](312%20Strafprozessrecht/) | Strafprozessrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="312%20Strafprozessrecht/312.000%20Einf%C3%BChrungsgesetz%20zur%20Schweizerischen%20Strafprozessordnung%20%28EG%20StPO%29.md">312.000</a> Einführungsgesetz zur Schweizerischen Strafprozessordnung</details> |
 | [322](322%20Milit%C3%A4rstrafrecht/) | Militärstrafrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="322%20Milit%C3%A4rstrafrecht/322.001%20Standeskommissionsbeschluss%20betreffend%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht.md">322.001</a> Standeskommissionsbeschluss betreffend die Zuständigkeit im militärischen Disziplinarstrafrecht</details> |
 | [330](330%20Strafregister/) | Strafregister | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="330%20Strafregister/330.001%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Strafregister%20und%20die%20Strafkontrolle.md">330.001</a> Standeskommissionsbeschluss über das Strafregister und die Strafkontrolle</details> |
