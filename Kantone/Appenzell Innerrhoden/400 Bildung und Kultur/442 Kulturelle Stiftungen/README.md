@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [442.000](442.000%20Gesetz%20%C3%BCber%20die%20Errichtung%20einer%20Stiftung%20%C2%ABPro%20Innerrhoden%C2%BB.md) | Gesetz über die Errichtung einer Stiftung «Pro Innerrhoden» |  | 2006-04-30 | 2006-04-30 |
 | [442.001](442.001%20Standeskommissionsbeschluss%20betreffend%20die%20Verwaltung%20der%20Stiftung%20Pro%20Innerrhoden%20%28StKB%20Pro%20I.Rh.%29.md) | Standeskommissionsbeschluss betreffend die Verwaltung der Stiftung Pro Innerrhoden | StKB Pro I.Rh. | 1999-04-27 | 1999-04-27 |
 | [442.101](442.101%20Standeskommissionsbeschluss%20betreffend%20die%20Verwaltung%20der%20Innerrhoder%20Kunststiftung.md) | Standeskommissionsbeschluss betreffend die Verwaltung der Innerrhoder Kunststiftung |  | 1999-06-22 | 1999-06-22 |
