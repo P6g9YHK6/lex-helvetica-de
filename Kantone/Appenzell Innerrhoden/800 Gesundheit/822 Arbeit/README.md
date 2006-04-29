@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [822.004](822.004%20Vertrag%20zwischen%20dem%20Kanton%20Appenzell%20I.Rh.%20nachfolgend%20Kanton%20genannt%20einerseits%E2%80%A6.md) | Vertrag zwischen dem Kanton Appenzell I.Rh. nachfolgend Kanton genannt einerseits, und dem Schweizerischen Acetylen-Verein, mit Sitz in Basel nachfolgend Acetylen-Verein genannt andererseits, |  | 1955-01-01 | 1955-01-01 |
 | [822.010](822.010%20Vollziehungsverordnung%20zum%20Arbeitsgesetz.md) | Vollziehungsverordnung zum Arbeitsgesetz |  | 1997-01-01 | 1997-01-01 |
 | [822.020](822.020%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Vollziehungsverordnung zum Bundesgesetz über die Heimarbeit |  | 1942-05-28 | 1942-05-28 |
+| [822.200](822.200%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz | 2006-04-30 | 2006-04-30 |
 | [822.210](822.210%20Verordnung%20betreffend%20die%20%C3%96ffnung%20von%20Verkaufsgesch%C3%A4ften%20an%20%C3%B6ffentlichen%20Ruhetagen.md) | Verordnung betreffend die Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen |  | 2000-02-28 | 2000-02-28 |
