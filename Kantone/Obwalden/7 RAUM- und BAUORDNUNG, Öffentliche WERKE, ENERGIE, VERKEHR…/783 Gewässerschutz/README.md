@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [783.11](783.11%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28kantonale%20Gew%C3%A4sserschutzverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer | kantonale Gewässerschutzverordnung | 2006-05-01 | 2006-05-01 |
 | [783.111](783.111%20Regierungsratsbeschluss%20%C3%BCber%20die%20Ausscheidung%20einer%20Trinkwasserschutzzone%20in%20der%20Gemeinde%20Sarnen.md) | Regierungsratsbeschluss über die Ausscheidung einer Trinkwasserschutzzone in der Gemeinde Sarnen |  | 1982-02-16 | 1982-02-16 |
 | [783.112](783.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Schutzzonen%20bei%20Grund-%20und%20Quellwasserfassungen.md) | Ausführungsbestimmungen über die Ausscheidung von Schutzzonen bei Grund- und Quellwasserfassungen |  | 1990-07-01 | 1990-07-01 |
 | [783.113](783.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Ausscheidung%20von%20Grundwasserschutzarealen.md) | Ausführungsbestimmungen über die Ausscheidung von Grundwasserschutzarealen |  | 1992-04-01 | 1992-04-01 |
