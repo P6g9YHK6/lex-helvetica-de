@@ -2,7 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+
+## Bereiche
+
+| SR | Bereich | Erlasse |
+|---|---|---|
+| [941](941%20Mass%20und%20Gewicht/) | Mass und Gewicht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="941%20Mass%20und%20Gewicht/941.1%20Verordnung%20%C3%BCber%20das%20Messwesen.md">941.1</a> Verordnung über das Messwesen</details> |
 
 ## Erlasse
 
