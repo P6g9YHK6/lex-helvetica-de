@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [951](951%20Kantonalbank/) | Kantonalbank | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="951%20Kantonalbank/951.1%20Gesetz%20%C3%BCber%20die%20Z%C3%BCrcher%20Kantonalbank%20%28Kantonalbankgesetz%29.md">951.1</a> Gesetz über die Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.11%20Organisationsreglement%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.11</a> Organisationsreglement der Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.12%20Reglement%20%C3%BCber%20die%20Entsch%C3%A4digungen%20der%20Mitglieder%20des%20Bankrates%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.12</a> Reglement über die Entschädigungen der Mitglieder des Bankrates der Zürcher Kantonalbank<br>📄 <a href="951%20Kantonalbank/951.13%20Richtlinien%20f%C3%BCr%20die%20Erf%C3%BCllung%20des%20Leistungsauftrages%20der%20Z%C3%BCrcher%20Kantonalbank.md">951.13</a> Richtlinien für die Erfüllung des Leistungsauftrages der Zürcher Kantonalbank</details> |
-| [954](954%20Kreditwesen/) | Kreditwesen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="954%20Kreditwesen/954.2%20Verordnung%20zum%20Konsumkreditgesetz.md">954.2</a> Verordnung zum Konsumkreditgesetz</details> |
+| [954](954%20Kreditwesen/) | Kreditwesen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="954%20Kreditwesen/954.2%20Verordnung%20zum%20Konsumkreditgesetz.md">954.2</a> Verordnung zum Konsumkreditgesetz<br>📄 <a href="954%20Kreditwesen/954.3%20Verordnung%20betreffend%20die%20Pfandleiher%20und%20Feiltr%C3%A4ger.md">954.3</a> Verordnung betreffend die Pfandleiher und Feilträger</details> |

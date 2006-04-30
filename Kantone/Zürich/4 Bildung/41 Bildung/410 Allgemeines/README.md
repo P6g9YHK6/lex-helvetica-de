@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -24,3 +24,4 @@
 | [410.5](410.5%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%2C%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweise | Maturitäts-Anerkennungsreglement, MAR | 1995-08-01 | 1995-08-01 |
 | [410.6](410.6%20Musikschulverordnung%20%28MuSG%29.md) | Musikschulverordnung | MuSG | 1998-08-01 | 1998-08-01 |
 | [410.7](410.7%20Verordnung%20%C3%BCber%20Datenbearbeitung%20im%20Bildungsbereich%20%28Bildungsdatenverordnung%29.md) | Verordnung über Datenbearbeitung im Bildungsbereich | Bildungsdatenverordnung | 1999-08-15 | 1999-08-15 |
+| [410.8](410.8%20Verordnung%20%C3%BCber%20die%20Koordinationsstelle%20Sport%20und%20die%20Sportkommission.md) | Verordnung über die Koordinationsstelle Sport und die Sportkommission |  | 2006-05-01 | 2006-05-01 |
