@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,8 @@
 | [701.110](701.110%20Reglement%20betreffend%20das%20Verfahren%20%C3%BCber%20die%20Ausscheidung%20von%20Gefahrenzonen.md) | Reglement betreffend das Verfahren über die Ausscheidung von Gefahrenzonen |  | 2006-03-08 | 2006-03-08 |
 | [701.2](701.2%20Gesetz%20%C3%BCber%20die%20Landumlegung%20und%20die%20Grenzregulierung.md) | Gesetz über die Landumlegung und die Grenzregulierung |  | 1991-06-19 | 1991-06-19 |
 | [701.6](701.6%20Gesetz%20%C3%BCber%20die%20Erhebung%20von%20Grundeigent%C3%BCmerbeitr%C3%A4gen%E2%80%A6%20%28Grundeigent%C3%BCmerbeitragsgesetz%29.md) | Gesetz über die Erhebung von Grundeigentümerbeiträgen an die Erschliessungskosten und an weitere öffentliche Werke | Grundeigentümerbeitragsgesetz | 1989-01-01 | 1989-01-01 |
+| [704.1](704.1%20Gesetz%20%C3%BCber%20die%20Wege%20des%20Freizeitverkehrs%20%28GWFV%29.md) | Gesetz über die Wege des Freizeitverkehrs | GWFV | 2006-05-01 | 2006-05-01 |
+| [704.100](704.100%20Reglement%20%C3%BCber%20die%20Wege%20des%20Freizeitverkehrs%20%28RWFV%29.md) | Reglement über die Wege des Freizeitverkehrs | RWFV | 2006-05-01 | 2006-05-01 |
 | [705.1](705.1%20Baugesetz.md) | Baugesetz | BauG | 2004-07-01 | 2004-07-01 |
 | [705.100](705.100%20Bauverordnung.md) | Bauverordnung | BauV | 2004-06-01 | 2004-06-01 |
 | [705.102](705.102%20Beschluss%20betreffend%20die%20Entsch%C3%A4digungen%20an%20die%20Mitglieder%20der%20kantonalen%20Baukommission.md) | Beschluss betreffend die Entschädigungen an die Mitglieder der kantonalen Baukommission |  | 2003-01-01 | 2003-01-01 |
