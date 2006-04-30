@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [322.2](322.2%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Amtskreise%20der%20Jugendanwaltschaften.md) | Beschluss des Regierungsrates über die Amtskreise der Jugendanwaltschaften |  | 2006-04-01 | 2006-04-01 |
 | [323.1](323.1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren-%20und%20Kostenans%C3%A4tze%20der%20Strafverfolgungsbeh%C3%B6rden%20%28GebV%20StrV%29.md) | Verordnung über die Gebühren- und Kostenansätze der Strafverfolgungsbehörden | GebV StrV | 2005-01-01 | 2005-01-01 |
 | [325](325%20Gesetz%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Z%C3%BCrich%20zum%20Konkordat%20%C3%BCber%20die%20Rechtshilfe%E2%80%A6.md) | Gesetz über den Beitritt des Kantons Zürich zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen |  | 1995-01-01 | 1995-01-01 |
+| [326](326%20Reglement%20f%C3%BCr%20das%20Kriminalistische%20Institut%20des%20Kantons%20Z%C3%BCrich.md) | Reglement für das Kriminalistische Institut des Kantons Zürich |  | 2006-05-01 | 2006-05-01 |
