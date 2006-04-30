@@ -19,4 +19,4 @@
 | [212.500](212.500%20Verordnung%20%C3%BCber%20die%20Ausbildung%20der%20mit%20Kindesanh%C3%B6rungen%20und%20Kindesvertretung%20beauftragten%20Personen.md) | Verordnung über die Ausbildung der mit Kindesanhörungen und Kindesvertretung beauftragten Personen |  | 2001-09-02 | 2001-09-02 |
 | [212.700](212.700%20Verordnung%20betreffend%20Entsch%C3%A4digung%20der%20nebenamtlichen%20Mitglieder%20des%20Jugendrates.md) | Verordnung betreffend Entschädigung der nebenamtlichen Mitglieder des Jugendrates |  | 2001-07-01 | 2001-07-01 |
 | [212.800](212.800%20Verordnung%20zur%20Einf%C3%BChrung%20des%20Bundesgesetzes%20zum%20Haager%20Adoptions%C3%BCbereinkommen.md) | Verordnung zur Einführung des Bundesgesetzes zum Haager Adoptionsübereinkommen |  | 2003-02-20 | 2003-02-20 |
-| [212.900](212.900%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2004-02-01 | 2004-02-01 |
+| [212.900](212.900%20Verordnung%20%C3%BCber%20die%20Stiftungsaufsicht.md) | Verordnung über die Stiftungsaufsicht |  | 2004-02-01 | 2006-05-01 |
