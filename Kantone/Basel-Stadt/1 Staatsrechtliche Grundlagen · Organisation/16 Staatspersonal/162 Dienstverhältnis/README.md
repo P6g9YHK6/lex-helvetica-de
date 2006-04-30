@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [162.130](162.130%20Verordnung%20betreffend%20den%20Wohnsitz%20von%20Beamten%20und%20Angestellten.md) | Verordnung betreffend den Wohnsitz von Beamten und Angestellten |  | 1969-02-04 | 1969-02-04 |
 | [162.200](162.200%20Verordnung%20zur%20Arbeitszeit%20der%20Mitarbeiterinnen%20und%20Mitarbeiter%20des%20Kantons%E2%80%A6%20%28Arbeitszeitverordnung%29.md) | Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Arbeitszeitverordnung | 2005-01-01 | 2005-01-01 |
 | [162.300](162.300%20Grossratsbeschluss%20betreffend%20Abbitte%20der%20von%20der%20Gesamtheit%20der%20Stimmberechtigten%20gew%C3%A4hlten%E2%80%A6.md) | Grossratsbeschluss betreffend Abbitte der von der Gesamtheit der Stimmberechtigten gewählten Behördenmitglieder von ihren Stellen |  | 2000-07-01 | 2000-07-01 |
+| [162.320](162.320%20Verordnung%20betreffend%20vorzeitige%20Pensionierung%20von%20Mitarbeiterinnen%20und%20Mitarbeitern%20des%20Kantons%E2%80%A6.md) | Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt | Verordnung betreffend vorzeitige Pensionierung, VvP | 2006-05-01 | 2006-05-01 |
 | [162.410](162.410%20Verordnung%20betreffend%20Ferien%20und%20Urlaub%20der%20Mitarbeiterinnen%E2%80%A6%20%28Ferien-%20und%20Urlaubsverordnung%29.md) | Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | Ferien- und Urlaubsverordnung | 2005-01-01 | 2005-01-01 |
 | [162.420](162.420%20Verordnung%20%C3%BCber%20den%20Schwangerschafts-%20und%20Mutterschaftsurlaub%20%28SMUV%29.md) | Verordnung über den Schwangerschafts- und Mutterschaftsurlaub | SMUV | 2005-03-26 | 2005-07-01 |
 | [162.500](162.500%20Verordnung%20%C3%BCber%20den%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20am%20Arbeitsplatz.md) | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz |  | 2000-07-01 | 2000-07-01 |
