@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [780.11](780.11%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Umweltschutz%20%28kantonale%20Umweltschutzverordnung%29.md) | Vollziehungsverordnung zum Bundesgesetz über den Umweltschutz | kantonale Umweltschutzverordnung | 2006-05-01 | 2006-05-01 |
 | [780.112](780.112%20Weisungen%20%C3%BCber%20die%20Entsorgung%20von%20Bauabf%C3%A4llen.md) | Weisungen über die Entsorgung von Bauabfällen |  | 2000-05-02 | 2000-05-02 |
 | [780.113](780.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Emissionsminderungen%20auf%20Baustellen.md) | Ausführungsbestimmungen über die Emissionsminderungen auf Baustellen |  | 2006-03-01 | 2006-03-01 |
 | [780.31](780.31%20Chemiewehr-%20und%20Strahlenschutzverordnung.md) | Chemiewehr- und Strahlenschutzverordnung |  | 1997-01-01 | 1997-01-01 |
