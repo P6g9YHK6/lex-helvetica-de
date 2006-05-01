@@ -23,4 +23,4 @@
 | [453.1](453.1%20Kontrollverordnung%20im%20Rahmen%20des%20Artenschutz-%C3%9Cbereinkommens.md) | Kontrollverordnung vom 16. Juni 1975 im Rahmen des Artenschutz-Übereinkommens |  | 1975-07-01 | 2000-04-01 ([AS 1987 2602](https://fedlex.data.admin.ch/eli/oc/1987/2602_2602_2602)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29%20%281978%29.md) | Tierschutzgesetz vom 9. März 1978 (TSchG) | TSchG | 1981-07-01 | 2006-05-02 ([AS 2006 1425](https://fedlex.data.admin.ch/eli/oc/2006/241)) |
 | [455](455%20Tierschutzgesetz%20%28TSchG%29.md) | Tierschutzgesetz vom 16. Dezember 2005 (TSchG) | TSchG | 2008-09-01 | 2006-05-02 ([AS 2006 1423](https://fedlex.data.admin.ch/eli/oc/2006/240)) |
-| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2001-09-01 ([AS 2001 2063](https://fedlex.data.admin.ch/eli/oc/2001/304)) |
+| [455.1](455.1%20Tierschutzverordnung%20%28TSchV%29.md) | Tierschutzverordnung vom 27. Mai 1981 (TSchV) | TSchV | 1981-07-01 | 2006-05-02 ([AS 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
