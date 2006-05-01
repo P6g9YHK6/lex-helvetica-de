@@ -1,13 +1,13 @@
 ---
 sr: "455"
-title: "Tierschutzgesetz vom 9. März 1978 (TSchG)"
+title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
-eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20040101/de"
-version_date: "2004-01-01"
+eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20060502/de"
+version_date: "2006-05-02"
 type: "Bundesgesetz"
-adopted: "1978-03-09"
-in_force_since: "1981-07-01"
+adopted: "2005-12-16"
+in_force_since: "2008-09-01"
 source_format: "pdf-a"
 ---
 
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 9. März 1978 (Stand am 2. Dezember 2003)
+vom 9. März 1978 (Stand am 2. Mai 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -51,7 +51,9 @@ beschliesst:
 
 <sup>3</sup> Niemand darf ungerechtfertigt einem Tier Schmerzen, Leiden oder Schäden zufügen oder es in Angst versetzen.
 
-## Zweiter Abschnitt: Tierhaltung
+## Zweiter Abschnitt: Tierhaltung[^zweiter_abschnitt_tierhaltung9-1]
+
+[^zweiter_abschnitt_tierhaltung9-1]: Siehe am Ende des vorliegenden Textes die Fassung von Art. 6 Abs. 3 des totalrevidierten Tierschutzgesetzes vom 16. Dez. 2005, welcher sich nicht korrekt in die Systematik des vorliegenden Gesetzes integrieren lässt.  
 
 ### Art. 3 Gemeinsame Bestimmungen <a id="art-3"></a>
 
@@ -79,11 +81,35 @@ beschliesst:
 
 <sup>1</sup> Das gewerbsmässige Halten von Wildtieren bedarf einer kantonalen Bewilligung.
 
-<sup>2</sup> Eine. kantonale Bewilligung ist auch erforderlich für das private Halten von Wildtieren, wenn diese besondere Ansprüche an Haltung und Pflege stellen. Der Bundesrat bestimmt diese Tierarten nach Anhören der Kantone.
+<sup>2</sup> Eine kantonale Bewilligung ist auch erforderlich für das private Halten von Wildtieren, wenn diese besondere Ansprüche an Haltung und Pflege stellen. Der Bundesrat bestimmt diese Tierarten nach Anhören der Kantone.
 
 ### Art. 7 Tierpflegerberuf <a id="art-7"></a>
 
 Der Bundesrat kann für die Ausübung des Tierpflegerberufes einen Fähigkeitsausweis verlangen und die Bedingungen der Erteilung festsetzen, wenn dies zum Schutze des Lebens und Wohlbefindens der Tiere angezeigt ist. Dies gilt nicht für die Landwirtschaft.
+
+## 2a. Abschnitt:[^2a_abschnitt_10_zucht_und_gentechnische_-1] Zucht und gentechnische Veränderung von Tieren
+
+[^2a_abschnitt_10_zucht_und_gentechnische_-1]: Eingefügt durch Anhang Ziff. 3 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 2. Mai 2006, mit Ausnahme von Art. 7b, welcher zu einem späteren Zeitpunkt in Kraft tritt (SR 814.91; AS 2006 1425). 
+
+### Art. 7a Züchten und Erzeugen von Tieren <a id="art-7a"></a>
+
+<sup>1</sup> Die Anwendung natürlicher sowie gentechnischer oder anderer künstlicher Zucht- und Reproduktionsmethoden darf bei den Elterntieren und bei den Nachkommen keine durch das Zuchtziel bedingten und damit verbundenen Schmerzen, Leiden, Schäden oder Verhaltensstörungen verursachen; vorbehalten bleiben die Bestimmungen über Tierversuche.
+
+<sup>2</sup> Der Bundesrat erlässt Vorschriften über das Züchten und Erzeugen von Tieren und bestimmt die Kriterien zur Beurteilung der Zulässigkeit von Zuchtzielen und Reproduktionsmethoden; dabei berücksichtigt er die Würde der Kreatur. Er kann die Zucht, das Erzeugen und das Halten von Tieren mit bestimmten Merkmalen verbieten.
+
+### Art. 7b Bewilligungspflicht für gentechnisch veränderte Tiere <a id="art-7b"></a>
+
+<sup>1</sup> Das Erzeugen, Züchten, Halten, Handeln oder Verwenden gentechnisch veränderter Tiere bedarf einer kantonalen Bewilligung. Das Bewilligungsverfahren richtet sich nach den Bestimmungen über Tierversuche und nach dem Gentechnikgesetz vom 21. März 2003[^art_7b-1].
+
+<sup>2</sup> Der Bundesrat kann nach Anhören der interessierten Kreise, der Eidgenössischen Ethikkommission für die Biotechnologie im Ausserhumanbereich, der Eidgenössischen Fachkommission für biologische Sicherheit und der Eidgenössischen Kommission für Tierversuche (Art. 19) Kriterien für die Güterabwägung beim Erzeugen, Züchten, Halten, Handeln und Verwenden gentechnisch veränderter Tiere festlegen.
+
+<sup>3</sup> Er kann Ausnahmen von der Bewilligungspflicht oder Vereinfachungen im Bewilligungsverfahren vorsehen, namentlich wenn feststeht, dass bei den Tieren keine durch das Erzeugen oder die Zucht bedingten Schmerzen, Leiden, Schäden oder Verhaltensstörungen auftreten und auch sonst der Würde der Kreatur Rechnung getragen wird.
+
+[^art_7b-1]: SR 814.91 
+
+### Art. 7c Verbot abnormer Tiere <a id="art-7c"></a>
+
+Der Bundesrat kann das Erzeugen, Züchten, Halten, Handeln oder Verwenden von Tieren mit Abnormitäten im Körperbau und Verhalten verbieten.
 
 ## Dritter Abschnitt: Handel und Werbung mit Tieren
 
@@ -109,7 +135,7 @@ Der Bundesrat kann für die Ausübung des Tierpflegerberufes einen Fähigkeitsau
 
 <sup>1</sup> Tiere sind so zu befördern, dass sie weder leiden noch Schaden nehmen.
 
-<sup>2</sup> Der Bundesrat regelt namentlich den Ein- und Ausland, die Unterbringung, Versorgung und Betreuung der beförderten Tiere und den Tierversand.
+<sup>2</sup> Der Bundesrat regelt namentlich den Ein- und Auslad, die Unterbringung, Versorgung und Betreuung der beförderten Tiere und den Tierversand.
 
 ## Fünfter Abschnitt: Eingriffe an Tieren
 
@@ -254,7 +280,7 @@ Der Bund fördert und unterstützt die internationale Anerkennung von Prüfmetho
 <sup>2</sup> Ferner ist verboten:
 
 - a. das Töten von Tieren auf qualvolle Art;
-- b. das Töten von Tieren aus Mutwillen, insbesondere das Abhalten von Schiessen auf zahme oder gefangengehaltene Tiere;
+- b. das Töten von Tieren aus Mutwillen, insbesondere das Abhalten von Schiessen auf zahme oder gefangen gehaltene Tiere;
 - c. das Veranstalten von Kämpfen zwischen oder mit Tieren, bei denen Tiere gequält oder getötet werden;
 - d. das Verwenden lebender Tiere, um Hunde abzurichten oder auf Schärfe zu prüfen, ausgenommen das Abrichten und Prüfen von Bodenhunden am Kunstbau unter den vom Bundesrat festzulegenden Bedingungen;
 - e. das Verwenden von Tieren zur Schaustellung, Werbung, zu Filmaufnahmen oder zu ähnlichen Zwecken, wenn damit für das Tier offensichtlich Schmerzen, Leiden oder Schäden verbunden sind;
@@ -263,9 +289,9 @@ Der Bund fördert und unterstützt die internationale Anerkennung von Prüfmetho
 
 <sup>3</sup> Der Bundesrat kann weitere Handlungen an Tieren verbieten.
 
-## Neunter Abschnitt:[^neunter_abschnitt_19-1]
+## Neunter Abschnitt:[^neunter_abschnitt_22-1]
 
-[^neunter_abschnitt_19-1]: Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Dez. 1991 (AS 1991 2345 2348; BBl 1990 III 1257). 
+[^neunter_abschnitt_22-1]: Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Dez. 1991 (AS 1991 2345 2348; BBl 1990 III 1257). 
 
 ### Forschungsbeiträge und Förderung von Tierschutzprojekten
 
@@ -294,9 +320,9 @@ Die Behörde kann ohne Rücksicht auf die Strafbarkeit des Betroffenen das Halte
 
 <sup>1</sup> Verfügungen des Bundesamtes für Veterinärwesen unterliegen der Beschwerde an die Rekurskommission EVD.[^art_26-1]
 
-<sup>2</sup> Im übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
+<sup>2</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-[^art_26-1]: Fassung gemäss Anhang Ziff. 19 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465). 
+[^art_26-1]: Fassung gemäss Anhang Ziff. 19 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465). 
 
 ### Art. 26a[^art_26a-1] <a id="art-26a"></a>
 
@@ -316,7 +342,7 @@ Behördenbeschwerde
 
 - a. ein Tier misshandelt, stark vernachlässigt oder unnötig überanstrengt (Art. 22 Abs. 1);
 - b. Tiere auf qualvolle Art tötet (Art. 22 Abs. 2 Bst. a);
-- c. Tiere aus Mutwillen tötet, insbesondere durch Abhalten von Schiessen auf zahme oder gefangengehaltene Tiere (Art. 22 Abs. 2 Bst. b);
+- c. Tiere aus Mutwillen tötet, insbesondere durch Abhalten von Schiessen auf zahme oder gefangen gehaltene Tiere (Art. 22 Abs. 2 Bst. b);
 - d. Kämpfe zwischen oder mit Tieren veranstaltet, bei denen Tiere gequält oder getötet werden (Art. 22 Abs. 2 Bst. c);
 - e. bei der Durchführung von Versuchen einem Tier Schmerzen, Leiden oder Schäden zufügt, soweit dies nicht für den verfolgten Zweck unvermeidlich ist (Art. 16 Abs. 1)
 
@@ -341,6 +367,13 @@ Handelt der Täter fahrlässig, so ist die Strafe Busse.
 1\. Wer vorsätzlich
 
 - a. die Vorschriften über die Tierhaltung missachtet (Art. 3 und 4);
+
+a<sup>bis</sup>.[^art_29-1] Tiere vorschriftswidrig züchtet oder erzeugt (Art. 7a);
+
+a<sup>ter</sup>.[^art_29-2] vorschriftswidrig gentechnisch veränderte Tiere erzeugt, züchtet, hält, mit ihnen handelt oder sie verwendet (Art. 7b);
+
+a<sup>quater</sup>.[^art_29-3] vorschriftswidrig Tiere mit Abnormitäten in Körperbau und Verhalten erzeugt, züchtet, hält, handelt oder verwendet (Art. 7c);
+
 - b. Tiere vorschriftswidrig befördert (Art. 10);
 - c. vorschriftswidrig Eingriffe am lebenden Tier oder Tierversuche vornimmt (Art. 11, 13, 14, 15, 16 Abs. 2–5);
 - d. Tiere vorschriftswidrig schlachtet (Art. 20 und 21);
@@ -351,6 +384,10 @@ Versuch und Gehilfenschaft sind strafbar.
 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
 <sup>2.</sup> Wer in anderer Weise dem Gesetz, den darauf beruhenden Vorschriften oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung vorsätzlich oder fahrlässig zuwiderhandelt, wird mit Busse bestraft.
+
+[^art_29-1]: Eingefügt durch Anhang Ziff. 3 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 2. Mai 2006 (SR 814.91; AS 2006 1425). 
+[^art_29-2]: Eingefügt durch Anhang Ziff. 3 des Gentechnikgesetzes vom 21. März 2003, noch nicht in Kraft (SR 814.91; AS 2006 1425). 
+[^art_29-3]: Eingefügt durch Anhang Ziff. 3 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 2. Mai 2006 (SR 814.91; AS 2006 1425). 
 
 ### Art. 30 Verjährung <a id="art-30"></a>
 
@@ -370,7 +407,7 @@ Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^art_31-1] ist a
 
 <sup>2bis</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Zollgesetz, das Lebensmittelgesetz[^art_32-5], das Tierseuchengesetz vom 1. Juli 1966[^art_32-6], das Jagdgesetz vom 20. Juni 1986[^art_32-7] oder das Bundesgesetz vom 14. Dezember 1973[^art_32-8] über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.[^art_32-9]
 
-[^art_32-1]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt. 
+[^art_32-1]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt. 
 [^art_32-2]: SR 312.0 
 [^art_32-3]: SR 631.0 
 [^art_32-4]: Fassung gemäss Art. 59 Ziff. 1 des Lebensmittelgesetzes, in Kraft seit 1. Juli 1995 (SR 817.0). 
@@ -430,6 +467,12 @@ Artikel 264 des Strafgesetzbuches[^art_37-1] ist aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 198137
+### Art. 6 Abs. 3 des Tierschutzgesetzes vom 16. Dezember 2005, in Kraft seit 2. Mai 2006[^art_6-1]  <a id="art-6-2"></a>
 
-<sup>37</sup> BRB vom 27. Mai 1981 (AS 1981 571) 
+<sup>3</sup> Er kann die Anforderungen festlegen an die Aus- und Weiterbildung der Tierhalterinnen und Tierhalter sowie der Personen, die Tiere ausbilden.
+
+[^art_6-1]: AS 2006 1423; BBl 2006 327 
+
+Datum des Inkrafttretens: 1. Juli 198143
+
+<sup>43</sup> BRB vom 27. Mai 1981 (AS 1981 571) 
