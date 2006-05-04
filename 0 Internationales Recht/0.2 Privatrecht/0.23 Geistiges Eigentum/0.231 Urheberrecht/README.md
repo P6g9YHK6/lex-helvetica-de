@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.231.0](0.231.0%20Welturheberrechts-Abkommen%20%28mit%20Zusatzprotokoll%201%20und%202%29.md) | Welturheberrechts-Abkommen vom 6. September 1952 (mit Zusatzprotokoll 1 und 2) |  | 1956-03-30 | 2004-06-29 ([AS 2004 4105](https://fedlex.data.admin.ch/eli/oc/2004/600)) |
 | [0.231.01](0.231.01%20Welturheberrechtsabkommen%20revidiert%20am%2024.%20Juli%201971%20in%20Paris%20%28mit%20Erkl.%2C%20Entschliessung%20und%20Prot.%29.md) | Welturheberrechtsabkommen revidiert am 24. Juli 1971 in Paris (mit Erkl., Entschliessung und Prot.) |  | 1993-09-21 | 2004-06-29 ([AS 2005 1137](https://fedlex.data.admin.ch/eli/oc/2005/149)) |
+| [0.231.12](0.231.12%20Berner%20%C3%9Cbereinkunft%20zum%20Schutze%20von%20Werken%20der%20Literatur%20und%20Kunst%2C%20revidiert%20in%20Rom%20am%202.%20Juni%E2%80%A6%20%281928%29.md) | Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Rom am 2. Juni 1928 |  | 1931-08-01 | 2006-05-05 ([AS 1971 269](https://fedlex.data.admin.ch/eli/oc/1971/269_273_273)) |
 | [0.231.13](0.231.13%20Berner%20%C3%9Cbereinkunft%20zum%20Schutze%20von%20Werken%20der%20Literatur%20und%20der%20Kunst%20revidiert%20in%20Br%C3%BCssel%20am%E2%80%A6%20%281948%29.md) | Berner Übereinkunft zum Schutze von Werken der Literatur und der Kunst revidiert in Brüssel am 26. Juni 1948 |  | 1956-01-02 | 2006-05-05 ([AS 1955 1091](https://fedlex.data.admin.ch/eli/oc/1955/1091_1113_1121)) |
 | [0.231.14](0.231.14%20Berner%20%C3%9Cbereinkunft%20zum%20Schutze%20von%20Werken%20der%20Literatur%20und%20Kunst%2C%20revidiert%20in%20Stockholm%20am%E2%80%A6%20%281967%29.md) | Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Stockholm am 14. Juli 1967 (mit Prot. betreffend die Entwicklungsländer) |  | 1970-05-04 | 2006-05-05 ([AS 1970 600](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
 | [0.231.15](0.231.15%20Berner%20%C3%9Cbereinkunft%20zum%20Schutze%20von%20Werken%20der%20Literatur%20und%20Kunst%2C%20revidiert%20in%20Paris%20am%2024.%E2%80%A6%20%281971%29.md) | Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, revidiert in Paris am 24. Juli 1971 (mit Anhang) |  | 1993-09-25 | 2005-11-01 ([AS 2006 757](https://fedlex.data.admin.ch/eli/oc/2006/106)) |
