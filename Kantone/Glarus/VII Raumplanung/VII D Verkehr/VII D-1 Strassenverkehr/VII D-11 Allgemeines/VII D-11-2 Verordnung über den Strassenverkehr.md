@@ -3,255 +3,266 @@ canton: "GL"
 nr: "VII D/11/2"
 title: "Verordnung über den Strassenverkehr"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.11.2"
-version_date: "1996-10-01"
+version_date: "2006-05-07"
 type: "Dekret"
 adopted: "1985-11-27"
 in_force_since: "1996-10-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VII D/11/2
+# Verordnung über den Strassenverkehr
 
-## Verordnung über den Strassenverkehr
-
-(Vom 27. November 1985)
+Vom 27.11.1985 (Stand 07.05.2006)
 
 Der Landrat,
 
-gestützt auf das Einführungsgesetz vom 5. Mai 1985 zum Bundesgesetz über den Strassenverkehr (EG zum SVG),
+gestützt auf das Einführungsgesetz vom 5. Mai 1985 zum Bundesgesetz über den Strassenverkehr (EG SVG)[^preamble-1],
 
 beschliesst:
 
-## I. Wahl der Beamten
+[^preamble-1]: GS [VII D/11/1](https://gesetze.gl.ch/data/VII-D.11.1/de)
 
-### Art. 1 <a id="art-1"></a>
+## 1.
 
-Der Regierungsrat wählt den Vorsteher des Strassenverkehrsamtes und die Sachverständigen (Experten) für Führer- und Fahrzeugprüfungen.
+### Art. 1 … <a id="art-1"></a>
 
-## II. Strassenverkehrsabgaben, Steuerpflicht
+## 2. Strassenverkehrsabgaben, Steuerpflicht
 
-### Art. 2* <a id="art-2"></a>
+### Art. 2 Steuerpflicht <a id="art-2"></a>
 
-Steuerpflicht
+<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 9 Absatz 2 EG SVG die näheren Vorschriften über die Steuerpflicht.
 
-<sup>1</sup> Der Regierungsrat erlässt gemäss Artikel 9 Absatz 2 EG zum SVG[^art_2-1] die näheren Vorschriften über die Steuerpflicht.
-
-<sup>2</sup> Werden Steuern und Gebühren nach erfolgter Aufforderung nicht fristgerecht bezahlt, werden die Kontrollschilder und der Fahrzeugausweis nach einer gebührenpflichtigen Mahnung sowie einer gebührenpflichtigen Verfügung durch die Polizei unter Kostenfolge für den Halter eingezogen.
-
-[^art_2-1]: GS VII D/11/1 ** Art. 5 aufgehoben LR 25. September 1996 per 1. Oktober 1996 1.7.1997–22
+<sup>2</sup> Werden Steuern und Gebühren nach erfolgter Aufforderung nicht fristgerecht bezahlt, werden die Kontrollschilder und der Fahrzeugausweis nach einer gebührenpflichtigen Mahnung sowie einer gebührenpflichtigen Verfügung durch die Kantonspolizei unter Kostenfolge für den Halter eingezogen.
 
 ### Art. 3 Leichte Motorwagen und schwere Lastwagen <a id="art-3"></a>
 
-Die Steuern für leichte Motorwagen und schwere Lastwagen richten sich nach Artikel 7 EG zum SVG.
+<sup>1</sup> Die Steuern für leichte Motorwagen und schwere Lastwagen richten sich nach Artikel 7 EG SVG.
 
-### Art. 4 Uebrige Fahrzeugkategorien und besondere Immatrikulationsarten <a id="art-4"></a>
+### Art. 4 Übrige Fahrzeugkategorien und besondere Immatrikulationsarten <a id="art-4"></a>
 
-Für die Steuern der übrigen Fahrzeugkategorien und besonderen Immatrikulationsarten gelten die im Anhang zu dieser Verordnung festgelegten Steuersätze.
+<sup>1</sup> Für die Steuern der übrigen Fahrzeugkategorien und besonderen Immatrikulationsarten gelten die im Anhang zu dieser Verordnung festgelegten Steuersätze.
 
-### Art. 5** <a id="art-5"></a>
+### Art. 5 … <a id="art-5"></a>
 
-. . . . . .
+## 3. Kontrollschilder
 
-## VII D/11/2
-
-## III. Kontrollschilder
-
-### Art. 6* <a id="art-6"></a>
+### Art. 6 <a id="art-6"></a>
 
 <sup>1</sup> Die Kontrollschilder für Motorfahrzeuge und Anhänger werden für die Gültigkeitsdauer der Fahrzeugausweise gegen Entrichtung einer Gebühr an den Fahrzeughalter abgegeben; sie bleiben Eigentum des Kantons. Es besteht kein Anspruch auf eine bestimmte Kontrollschildnummer.
 
 <sup>2</sup> Der Fahrzeughalter kann zugunsten eines Dritten auf sein Kontrollschild verzichten.
 
-<sup>3</sup> Der Regierungsrat erlässt die näheren Vorschriften, insbesondere über Verwendung, Uebertragung, Rückgabe, Verlust und Entzug der Kontrollschilder.
+<sup>3</sup> Der Regierungsrat erlässt die näheren Vorschriften, insbesondere über Verwendung, Übertragung, Rückgabe, Verlust und Entzug der Kontrollschilder.
 
-## IV. Motorfahrräder
+## 4. Motorfahrräder
 
-### Art. 7* <a id="art-7"></a>
+### Art. 7 Kontrollschilder <a id="art-7"></a>
 
-Kontrollschilder
+<sup>1</sup> Das für das Polizeiwesen zuständige Departement erlässt bezüglich Fahrzeugausweis und Kontrollschilder die notwendigen Vorschriften.
 
-<sup>1</sup> Die Polizeidirektion erlässt bezüglich Fahrzeugausweis und Kontrollschilder die notwendigen Vorschriften.
+<sup>2</sup> Die Ausgabe der Vignetten und der Kontrollschilder obliegt der kantonalen Strassenverkehrsbehörde. Die Ausgabe kann den Fahrzeughändlern übertragen werden.
 
-<sup>2</sup> Die Ausgabe der Vignetten und der Kontrollschilder obliegt dem Strassenverkehrsamt. Die Ausgabe kann den Fahrzeughändlern übertragen werden.
+### Art. 8 Versicherungsnachweis <a id="art-8"></a>
 
-<sup>3</sup> . . . . . .**
-
-### Art. 8* <a id="art-8"></a>
-
-Versicherungsnachweis
-
-<sup>1</sup> Der Nachweis über die Hapftpflichtversicherung der Motorfahrräder muss jährlich beim Bezug der Jahresvignette erbracht werden.
+<sup>1</sup> Der Nachweis über die Haftpflichtversicherung der Motorfahrräder muss jährlich beim Bezug der Jahresvignette erbracht werden.
 
 <sup>2</sup> Die Versicherungspflicht gemäss Artikel 35 der Verkehrsversicherungsverordnung (VVV) kann durch Beitritt zur kantonalen Kollektivversicherung, durch Einzelversicherung oder durch die Mitgliedschaft bei einer Organisation, die ihre Mitglieder kollektiv bei einer in der Schweiz konzessionierten Versicherungsgesellschaft gemäss den gesetzlichen Vorschriften versichert, erfüllt werden.
 
-<sup>3</sup> . . . . . .**
+<sup>3</sup> …
 
-## V. Zulassung der Motorfahrzeugführer zum Strassenverkehr
+## 5. Zulassung der Motorfahrzeugführer zum Strassenverkehr
 
 ### Art. 9 Erfordernisse <a id="art-9"></a>
 
-<sup>1</sup> Das Strassenverkehrsamt kann vor der Ausstellung eines Lernfahr- oder Führerausweises vom Bewerber einen polizeilichen Führungsbericht und einen Auszug aus dem Strafregister verlangen oder auf dessen Kosten einholen.
+<sup>1</sup> Die kantonale Strassenverkehrsbehörde kann vor der Ausstellung eines Lernfahr- oder Führerausweises vom Bewerber einen polizeilichen Führungsbericht und einen Auszug aus dem Strafregister verlangen oder auf dessen Kosten einholen.
 
-## VII D/11/2
-
-<sup>2</sup> Treten nachträglich Bedenken über die Eignung eines Fahrzeugführers auf, namentlich nach einer schweren Krankheit oder bei hohem Alter, kann das Strassenverkehrsamt eine ärztliche oder psychotechnische Untersuchung auf Kosten des Fahrzeugführers anordnen.
+<sup>2</sup> Treten nachträglich Bedenken über die Eignung eines Fahrzeugführers auf, namentlich nach einer schweren Krankheit oder bei hohem Alter, kann die kantonale Strassenverkehrsbehörde eine ärztliche oder psychotechnische Untersuchung auf Kosten des Fahrzeugführers anordnen.
 
 ### Art. 10 Fahrlehrerbewilligung <a id="art-10"></a>
 
-Die Fahrlehrerbewilligung ist mit dem Führer- und Fahrzeugausweis mitzuführen. Die Fahrlehrerbewilligung wird auf bestimmte oder unbestimmte Zeit entzogen: a. wenn die gesetzlichen Voraussetzungen zur Erteilung nicht mehr bestehen oder wenn die mit der Erteilung im Einzelfall verbundenen Beschränkungen oder Auflagen missachtet werden; b. bei allgemein nicht befriedigenden Prüfungsergebnissen der Fahrschüler, sofern sie auf ungenügende Ausbildung zurückzuführen sind.
+<sup>1</sup> Die Fahrlehrerbewilligung ist mit dem Führer- und Fahrzeugausweis mitzuführen. Die Fahrlehrerbewilligung wird auf bestimmte oder unbestimmte Zeit entzogen:
 
-### Art. 11* <a id="art-11"></a>
+- a. wenn die gesetzlichen Voraussetzungen zur Erteilung nicht mehr bestehen oder wenn die mit der Erteilung im Einzelfall verbundenen Beschränkungen oder Auflagen missachtet werden;
+- b. bei allgemein nicht befriedigenden Prüfungsergebnissen der Fahrschüler, sofern sie auf ungenügende Ausbildung zurückzuführen sind.
 
-Meldepflichten der Motorfahrzeugführer und Amtsstellen
+### Art. 11 Meldepflichten der Motorfahrzeugführer und Amtsstellen <a id="art-11"></a>
 
-<sup>1</sup> Tatsachen, die eine Aenderung oder Ergänzung der Ausweise oder Bewilligungen erfordern, sind dem Strassenverkehrsamt unverzüglich zu melden; insbesondere haben die Inhaber von Lernfahr- und Führerausweisen jeden Wohnsitzwechsel und jede Adressänderung binnen 14 Tagen dem Strassenverkehrsamt zu melden.
+<sup>1</sup> Tatsachen, die eine Änderung oder Ergänzung der Ausweise oder Bewilligungen erfordern, sind der kantonalen Strassenverkehrsbehörde unverzüglich zu melden; insbesondere haben die Inhaber von Lernfahr- und Führerausweisen jeden Wohnsitzwechsel und jede Adressänderung binnen 14 Tagen zu melden.
 
-<sup>2</sup> Inhaber von Lernfahr- oder Führerausweisen haben dem Strassenverkehrsamt unverzüglich schriftlich Mitteilung zu machen, wenn sich nach der Erteilung des Ausweises körperliche oder geistige Gebrechen zeigen, welche die sichere Führung eines Motorfahrzeuges beeinträchtigen können.
+<sup>2</sup> Inhaber von Lernfahr- oder Führerausweisen haben der kantonalen Strassenverkehrsbehörde unverzüglich schriftlich Mitteilung zu machen, wenn sich nach der Erteilung des Ausweises körperliche oder geistige Gebrechen zeigen, welche die sichere Führung eines Motorfahrzeuges beeinträchtigen können.
 
-<sup>3</sup> Verwaltungsbehörden, die sich mit einem Fahrzeugführer oder dessen Fahrzeug befassen, können bei Bedenken über die Verkehrstüchtigkeit eines Motorfahrzeuges sowie über die Fahrtauglichkeit eines Fahrzeugführers dem Strassenverkehrsamt zum Zwecke der Anordnung von Massnahmen Mitteilung machen; die Polizeiorgane sind dazu verpflichtet.
+<sup>3</sup> Verwaltungsbehörden, die sich mit einem Fahrzeugführer oder dessen Fahrzeug befassen, können bei Bedenken über die Verkehrstüchtigkeit eines Motorfahrzeuges sowie über die Fahrtauglichkeit eines Fahrzeugführers der kantonalen Strassenverkehrsbehörde zum Zwecke der Anordnung von Massnahmen Mitteilung machen; die Polizeiorgane sind dazu verpflichtet.
 
 ### Art. 12 Vertrauensärztliche Untersuchung <a id="art-12"></a>
 
-Der Regierungsrat erlässt die nähern Vorschriften über Untersuchungspflicht, Vertrauensärzte, Untersuchungsbericht und Kostentragung[^art_12-1].
+<sup>1</sup> Der Regierungsrat erlässt die nähern Vorschriften über Untersuchungspflicht, Vertrauensärzte, Untersuchungsbericht und Kostentragung[^art_12-1].
 
-[^art_12-1]: GS VII D/11/4 1.7.1997–22
+[^art_12-1]: GS [VII D/11/4](https://gesetze.gl.ch/data/VII-D.11.4/de)
 
-## VII D/11/2
-
-## VI. Schlussbestimmungen
+## 6. Schlussbestimmungen
 
 ### Art. 13 Inkrafttreten <a id="art-13"></a>
 
-Diese Verordnung tritt am 1. Januar 1986 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-### Franken
+### Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
 
-#### Art. 14 Aufhebung bisherigen Rechts <a id="art-14"></a>
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Folgende Erlasse werden aufgehoben: a. Vollziehungsverordnung vom 7. Juni 1933 zum kantonalen Vollziehungsgesetz über den Motorfahrzeug- und Fahrradverkehr;
+- a. Vollziehungsverordnung vom 7. Juni 1933 zum kantonalen Vollziehungsgesetz über den Motorfahrzeug- und Fahrradverkehr;
+- b. Vollzugsverordnung vom 19. Dezember 1973 zum Gesetz über die Motorfahrzeugsteuern.
 
-b. Vollzugsverordnung vom 19. Dezember 1973 zum Gesetz über die Motorfahrzeugsteuern.
+## A1. Anhang zu Artikel 4 der Verordnung über den Strassenverkehr
 
-## Anhang zu Artikel 4 der Verordnung über den Strassenverkehr*
+### Art. A1-1
 
-Für die Steuern der nachstehenden Fahrzeugkategorien gelten folgende Ansätze:
+<sup>1</sup> Für die Steuern der nachstehenden Fahrzeugkategorien gelten folgende Ansätze:
 
-Sattelschlepper inkl. Auflieger – Sattelschlepper, Sattellast pro 500 kg 95.— – Auflieger analog Transportanhänger
+<sup>2</sup> Sattelschlepper inkl. Auflieger
 
-Zweiachsige, gewerbliche Traktoren – pro 100 ccm 10.—
+- a. Sattelschlepper, Sattellast pro 500 kg: Fr. 95.–
+- b. Auflieger: analog Transportanhänger
 
-Gesellschaftswagen – pro Sitzplatz 40.—
+<sup>3</sup> Zweiachsige, gewerbliche Traktoren
 
-Gewerbliche Motorkarren bis 30 km/h (z.B. Dumper, Transporter)
+- a. pro 100 ccm: Fr. 10.–
 
-| – bis | 1000 kg Gesamtgewicht | 86.— |
-|---|---|---|
-| – von 1001 bis 2000 kg Gesamtgewicht | 100.— |
-| – von 2001 bis 3500 kg Gesamtgewicht | 115.— |
-| – über 3500 kg Gesamtgewicht | 130.— |
+<sup>4</sup> Gesellschaftswagen
 
-Gewerbliche Motoreinachser – pro Jahr pauschal (inkl. Anhänger) 60.—
+- a. pro Sitzplatz: Fr. 40.–
 
-Gewerbliche Arbeitsmaschinen über 30 km/h (z.B. Strassenreinigungsmaschine)
+<sup>5</sup> Gewerbliche Motorkarren bis 30 km/h (z.B. Dumper, Transporter)
 
-| – bis | 3,5 t Gesamtgewicht | 120.— |
-|---|---|---|
-| – von 3,5 bis 10 t Gesamtgewicht | 200.— |
-| – über 10 t Gesamtgewicht | 250.— |
+- a. bis 1000 kg Gesamtgewicht: Fr. 86.–
+- b. von 1001 bis 2000 kg Gesamtgewicht: Fr. 100.–
+- c. von 2001 bis 3500 kg Gesamtgewicht: Fr. 115.–
+- d. über 3500 kg Gesamtgewicht: Fr. 130.–
 
-## VII D/11/2
+<sup>6</sup> Gewerbliche Motoreinachser
 
-Gewerbliche Arbeitskarren bis 30 km/h (z.B. Walzen, Bagger)
+- a. pro Jahr pauschal (inkl. Anhänger): Fr. 60.–
 
-| – bis | 1000 kg Gesamtgewicht | 60.— |
-|---|---|---|
-| – von 1001 bis 3500 kg Gesamtgewicht | 90.— |
-| – über 3500 kg Gesamtgewicht | 150.— |
+<sup>7</sup> Gewerbliche Arbeitsmaschinen über 30 km/h (z.B. Strassenreinigungsmaschine)
 
-Ausnahmefahrzeuge und Anhänger, die speziell wegen Gewichts nicht den gesetzlichen Vorschriften entsprechen Besteuerung wie normale Fahrzeugkategorien. Zuschlag zur Grundsteuer:
+- a. bis 3,5 t Gesamtgewicht: Fr. 120.–
+- b. von 3,5 bis 10 t Gesamtgewicht: Fr. 200.–
+- c. über 10 t Gesamtgewicht: Fr. 250.–
 
-| – bis | 20 000 kg Gesamtgewicht | 75.— |
-|---|---|---|
-| – von 20 001 bis 30 000 kg Gesamtgewicht | 150.— |
-| – über 30 001 kg Gesamtgewicht | 225.— |
+<sup>8</sup> Gewerbliche Arbeitskarren bis 30 km/h (z.B. Walzen, Bagger)
 
-Zweiachsige Landwirtschaftstraktoren
+- a. bis 1000 kg Gesamtgewicht: Fr. 60.–
+- b. von 1001 bis 3500 kg Gesamtgewicht: Fr. 90.–
+- c. über 3500 kg Gesamtgewicht: Fr. 150.–
 
-| – bis | 1500 ccm | 86.— |
-|---|---|---|
-| – von 1501 bis 3000 ccm | 100.— |
-| – über 3001 ccm | 115.— |
+<sup>9</sup> Ausnahmefahrzeuge und Anhänger, die speziell wegen Gewichts nicht den gesetzlichen Vorschriften entsprechen: Besteuerung wie normale Fahrzeugkategorien. Zuschlag zur Grundsteuer:
 
-Landwirtschaftliche Motorkarren (z.B. Transporter) – pro Jahr pauschal 55.—
+- a. bis 20 000 kg Gesamtgewicht: Fr. 75.–
+- b. von 20 001 bis 30'000 kg Gesamtgewicht: Fr. 150.–
+- c. über 30 001 kg Gesamtgewicht: Fr. 225.–
 
-Landwirtschaftliche Motoreinachser – pro Jahr pauschal (inkl. Anhänger) 35.—
+<sup>10</sup> Zweiachsige Landwirtschaftstraktoren
 
-Landwirtschaftliche Arbeitskarren – pro Jahr pauschal 35.—
+- a. bis 1500 ccm: Fr. 86.–
+- b. von 1501 bis 3000 ccm: Fr. 100.–
+- c. über 3001 ccm: Fr. 115.–
 
-Motorräder
+<sup>11</sup> Landwirtschaftliche Motorkarren (z.B. Transporter)
 
-| – bis | 150 ccm | 90.— |
-|---|---|---|
-| – von 151 bis 350 ccm | 100.— |
-| – von 351 bis 500 ccm | 120.— |
-| – über 500 ccm | 140.— |
-| Motorräder mit Seitenwagen und Kabinenroller | 160.— |
+- a. pro Jahr pauschal: Fr. 55.–
 
-Kleinmotorräder bis 50 ccm – pro Jahr pauschal 35.—
+<sup>12</sup> Landwirtschaftliche Motoreinachser
 
-Motorfahrräder – pro Jahr pauschal (ohne Versicherung und Vignette) 15.—
+- a. pro Jahr pauschal (inkl. Anhänger): Fr. 35.–
 
-Anhänger a. Transportanhänger
+<sup>13</sup> Landwirtschaftliche Arbeitskarren
 
-| – je | 500 kg Nutzlast bis 2500 kg | 70.— |
-|---|---|---|
-| – von 2501 bis 5 000 kg Nutzlast | 400.— |
-| – von 5001 bis 7 500 kg Nutzlast | 460.— |
-| – von 7501 bis 10 000 kg Nutzlast | 520.— |
-| – über 10 000 kg Nutzlast | 575.— |
+- a. pro Jahr pauschal: Fr. 35.–
 
-b. Anhänger an gewerblichen Traktoren – ein Anhänger ist steuerfrei, weitere Anhänger nach Anhänger-Tarif
+<sup>14</sup> Motorräder
 
-## VII D/11/2
+- a. bis 150 ccm: Fr. 90.–
+- b. von 151 bis 350 ccm: Fr. 100.–
+- c. von 351 bis 500 ccm: Fr. 120.–
+- d. über 500 ccm: Fr. 140.–
 
-c. Wohn- und Sportgeräteanhänger
+<sup>15</sup> Motorräder mit Seitenwagen und Kabinenroller
 
-| – bis | 500 kg Gesamtgewicht | 72.— |
-|---|---|---|
-| – von 501 bis 1000 kg Gesamtgewicht | 86.— |
-| – über 1000 kg Gesamtgewicht | 100.— |
+- a. pro Jahr pauschal: Fr. 160.–
 
-d. Schaustellerwagen (Anhänger)
+<sup>16</sup> Kleinmotorräder bis 50 ccm
 
-| – bis | 5000 kg Gesamtgewicht | 120.— |
-|---|---|---|
-| – von 5001 bis 7 500 kg Gesamtgewicht | 180.— |
-| – von 7501 bis 10 000 kg Gesamtgewicht | 240.— |
-| – über 10 000 kg Gesamtgewicht | 360.— |
+- a. pro Jahr pauschal: Fr. 35.–
 
-e. Arbeitsanhänger
+<sup>17</sup> Motorfahrräder
 
-| – bis | 2000 kg Gesamtgewicht pauschal | 30.— |
-|---|---|---|
-| – von 2001 bis 5000 kg Gesamtgewicht pauschal | 60.— |
-| – über 5000 kg Gesamtgewicht pauschal | 90.— |
-| f. | Anhänger an Motorräder und Kleinmotorräder |
-| – pro Jahr pauschal | 30.— |
+- a. pro Jahr pauschal (ohne Versicherung und Vignette): Fr. 15.–
 
-g. Anhänger an gewerbliche und landwirtschaftliche Einachstraktoren sowie landwirtschaftliche Zweiachstraktoren frei h. Ausnahme-Anhänger – Besteuerung nach Tarif Transportanhänger (ohne Zuschläge)
+<sup>18</sup> Anhänger
 
-Händlerschilder (Kollektivschilder) – für Motorwagen: pro Jahr pauschal 625.— – für Motorräder: pro Jahr pauschal 200.— – für Kleinmotorräder: pro Jahr pauschal 100.— – für Arbeitsmaschinen: pro Jahr pauschal 200.— – für landwirtschaftliche Motorfahrzeuge: pro Jahr pauschal 200.— – für Anhänger: pro Jahr pauschal 260.—
+- a. Transportanhänger
+  - 1. je 500 kg Nutzlast bis 2500 kg: Fr. 70.–
+  - 2. von 2501 bis 5000 kg Nutzlast: Fr. 400.–
+  - 3. von 5001 bis 7500 kg Nutzlast: Fr. 460.–
+  - 4. von 7501 bis 10 000 kg Nutzlast: Fr. 520.–
+  - 5. über 10 000 kg Nutzlast: Fr. 575.–
+- b. Anhänger an gewerblichen Traktoren
+  - 1. ein Anhänger steuerfrei, weitere Anhänger nach Anhängertarif
+- c. Wohn und Sportgeräteanhänger
+  - 1. bis 500 kg Gesamtgewicht: Fr. 72.–
+  - 2. von 501 bis 1000 kg Gesamtgewicht: Fr. 86.–
+  - 3. über 1000 kg Gesamtgewicht: Fr. 100.–
+- d. Schaustellerwagen (Anhänger)
+  - 1. bis 5000 kg Gesamtgewicht: Fr. 120.–
+  - 2. von 5001 bis 7500 kg Gesamtgewicht: Fr. 180.–
+  - 3. von 7501 bis 10 000 kg Gesamtgewicht: Fr. 240.–
+  - 4. über 10 000 kg Gesamtgewicht: Fr. 360.–
+- e. Arbeitsanhänger
+  - 1. bis 2000 kg Gesamtgewicht pauschal: Fr. 30.–
+  - 2. von 2001 bis 5000 kg Gesamtgewicht pauschal: Fr. 60.–
+  - 3. über 5000 kg Gesamtgewicht pauschal: Fr. 90.–
+- f. Anhänger an Motorräder und Kleinmotorräder
+  - 1. pro Jahr pauschal: Fr. 30.–
+- g. Anhänger an gewerbliche und landwirtschaftliche Einachstraktoren sowie landwirtschaftliche Zweiachstraktoren: frei
+- h. Ausnahme-Anhänger
+  - 1. Besteuerung nach Tarif Transportanhänger (ohne Zuschläge)
 
-Wechselschilder a. Motorfahrzeuge – Steuer des stärkeren Fahrzeuges 100% – Steuer des schwächeren Fahrzeuges 25% b. Anhänger – Steuer des stärkeren Anhängers 100% – Steuer des schwächeren Anhängers 25%
+<sup>19</sup> Händlerschilder (Kollektivschilder)
 
-** Art. 7 Abs. 3 und 8 Abs. 3 aufgehoben LR 25. September 1996 per 1. Oktober 1996
+- a. für Motorwagen pro Jahr pauschal: Fr. 625.–
+- b. für Motorräder pro Jahr pauschal: Fr. 200.–
+- c. für Kleinmotorräder pro Jahr pauschal: Fr. 100.–
+- d. für Arbeitsmaschinen pro Jahr pauschal: Fr. 200.–
+- e. für landwirtschaftliche Motorfahrzeuge pro Jahr pauschal: Fr. 200.–
+- f. für Anhänger pro Jahr pauschal: Fr. 260.–
 
-Aenderungen der Verordnung:
+<sup>20</sup> Wechselschilder
 
-Anhang zu Art. 4, in Kraft ab 1. Januar 1993
+- a. Motorfahrzeuge
+  - 1. Steuer des stärkeren Fahrzeuges: 100 %
+  - 2. Steuer des schwächeren Fahrzeuges: 25 %
+- b. Anhänger
+  - 1. Steuer des stärkeren Anhängers: 100 %
+  - 2. Steuer des schwächeren Anhängers: 25 %
 
-LR 25. Sept. 1996 (SBE 6. Bd. Heft 4 S. 322)
+SBE II/10 460
 
-Art. 2 Abs. 2, 5 (+), 6, Titel IV., 7 Abs. 1 und 2, 7 Abs. 3 (+), 8 Abs. 1,
+## Änderungstabelle - Nach Beschluss
 
-8 Abs. 3 (+), 11 Abs. 1 in Kraft ab 1. Oktober 1996
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 27.11.1985 | 01.01.1986 | Erlass | Erstfassung | SBE II/10 460 |
+| 18.11.1992 | 01.01.1993 | Art. A1-1 | totalrevidiert | SBE V/4 211 |
+| 25.09.1996 | 01.10.1996 | Art. 2 Abs. 2 | geändert | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 5 | aufgehoben | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 6 | totalrevidiert | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Titel 4. | geändert | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 7 | totalrevidiert | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 8 Abs. 1 | geändert | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 8 Abs. 3 | aufgehoben | SBE VI/4 322 |
+| 25.09.1996 | 01.10.1996 | Art. 11 | totalrevidiert | SBE VI/4 322 |
+| 15.02.2006 | 07.05.2006 | Titel 1. | aufgehoben | SBE IX/6 308 |
+| 15.02.2006 | 07.05.2006 | Art. 1 | aufgehoben | SBE IX/6 308 |
+| 15.02.2006 | 07.05.2006 | Art. 2 Abs. 2 | geändert | SBE IX/6 308 |
+| 15.02.2006 | 07.05.2006 | Art. 7 | totalrevidiert | SBE IX/6 308 |
+| 15.02.2006 | 07.05.2006 | Art. 9 | totalrevidiert | SBE IX/6 308 |
+| 15.02.2006 | 07.05.2006 | Art. 11 | totalrevidiert | SBE IX/6 308 |
