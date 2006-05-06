@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX D/632/1](IX%20D-632-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Bundeserlasse%20betreffend%20die%20Milchwirtschaft.md) | Verordnung über den Vollzug der Bundeserlasse betreffend die Milchwirtschaft |  | 1998-01-28 | 1998-01-28 |
+| [IX D/632/1](IX%20D-632-1%20Beschluss%20betreffend%20den%20Vollzug%20der%20eidgen%C3%B6ssischen%20Milchqualit%C3%A4tsverordnung.md) | Beschluss betreffend den Vollzug der eidgenössischen Milchqualitätsverordnung |  | 1998-01-28 | 2006-05-07 |
