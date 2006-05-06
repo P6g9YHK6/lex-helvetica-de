@@ -3,35 +3,44 @@ canton: "GL"
 nr: "III D/1/1"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-D.1.1"
-version_date: "2006-03-21"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2006-03-21"
 in_force_since: "2006-03-21"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# III D/1/1
+# Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-## Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
+Vom 21.03.2006 (Stand 07.05.2006)
 
-(Vom 21. März 2006)
+Der Regierungsrat,
 
-## Der Regierungsrat, gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^der_regierungsrat-1] und das Gesetz
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1] und das Gesetz vom 4. Mai 1997 über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG)[^preamble-2],
 
-[^der_regierungsrat-1]: GS I A/1/1
+verordnet:
 
-## vom 4. Mai 1997 über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (EG SchKG)[^vom_4_mai_1997_über_die_einführung_des_b-1],
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [III D/1](https://gesetze.gl.ch/data/III-D.1/de)
 
-[^vom_4_mai_1997_über_die_einführung_des_b-1]: GS III D/1 7.5.2006–30/31
+## Art. 1 Departement Sicherheit und Justiz <a id="art-1"></a>
 
-## verordnet:
+<sup>1</sup> Dem Departement Sicherheit und Justiz obliegt die Führung des Betreibungs- und Konkursamtes und die Aufsicht über dasselbe gemäss den Artikeln 4 Absatz 1 und 9 EG SchKG.
 
-### Art. 1 Departement für Sicherheit und Justiz Dem Departement für Sicherheit und Justiz obliegt die Führung des Betreibungs- und Konkursamtes und die Aufsicht über dasselbe gemäss den Artikeln 4 Absatz 1 und 9 EG SchKG. <a id="art-1"></a>
+## Art. 2 Rechnungsführung des Betreibungs- und Konkursamtes <a id="art-2"></a>
 
-### Art. 2 Rechnungsführung des Betreibungs- und Konkursamtes <a id="art-2"></a>
+<sup>1</sup> Das Betreibungs- und Konkursamt besorgt seine Rechnungsführung selbst.
 
-### 1 Das Betreibungs- und Konkursamt besorgt seine Rechnungsführung selbst.
+<sup>2</sup> Die Rechnungsführung ist jährlich durch eine geeignete externe Revisionsstelle zu prüfen, welche vom Departement Sicherheit und Justiz bestimmt wird.
 
-### 2 Die Rechnungsführung ist jährlich durch eine geeignete externe Revisionsstelle zu prüfen, welche vom Departement für Sicherheit und Justiz bestimmt wird.
+## Art. 3 Inkrafttreten <a id="art-3"></a>
 
-#### Art. 3 Inkrafttreten Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft. <a id="art-3"></a>
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+SBE IX/7 343
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 343 |
