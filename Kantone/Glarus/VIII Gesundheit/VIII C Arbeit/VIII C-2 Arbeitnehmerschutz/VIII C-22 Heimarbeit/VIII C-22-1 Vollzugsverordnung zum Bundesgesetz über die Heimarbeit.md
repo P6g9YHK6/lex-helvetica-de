@@ -1,0 +1,75 @@
+---
+canton: "GL"
+nr: "VIII C/22/1"
+title: "Vollzugsverordnung zum Bundesgesetz über die Heimarbeit"
+link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-C.22.1"
+version_date: "2006-05-07"
+type: "Verordnung"
+adopted: "1983-03-14"
+in_force_since: "1989-03-28"
+source_format: "lexwork"
+---
+
+# Vollzugsverordnung zum Bundesgesetz über die Heimarbeit
+
+Vom 14.03.1983 (Stand 07.05.2006)
+
+Der Regierungsrat,
+
+gestützt auf Artikel 15 des Bundesgesetzes vom 20. März 1981 über die Heimarbeit und Artikel 11 Absatz 2 der bundesrätlichen Vollzugsverordnung vom 20. Dezember 1982,
+
+beschliesst:
+
+## Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres übt die Aufsicht über die Handhabung des Bundesgesetzes im Kantonsgebiet aus und erlässt die nötigen Weisungen.
+
+## Art. 1a <a id="art-1a"></a>
+
+<sup>1</sup> Das Arbeitsinspektorat nimmt den Vollzug des Bundesgesetzes über die Heimarbeit wahr.
+
+<sup>2</sup> Es führt das kantonale Register der Arbeitgeber und weiterer Heimarbeitsausgabestellen.
+
+<sup>3</sup> Es entscheidet über die Unterstellung unter das Gesetz, wenn im Einzelfall hierüber Zweifel bestehen.
+
+<sup>4</sup> Es wacht durch periodische Kontrolle in den Betrieben der Arbeitgeber sowie Heimarbeitsausgabestellen und, wenn erforderlich, auch bei den Heimarbeitern darüber, dass die Vorschriften eingehalten werden.
+
+## Art. 2 … <a id="art-2"></a>
+
+## Art. 3 <a id="art-3"></a>
+
+<sup>1</sup> Jede Verwaltungsbehörde, Person oder Organisation, die an der Anwendung oder Nichtanwendung des Bundesgesetzes ein berechtigtes Interesse hat, ist befugt, dem Arbeitsinspektorat die Eintragung oder Streichung eines Arbeitgebers oder einer Organisation vorzuschlagen.
+
+## Art. 4 <a id="art-4"></a>
+
+<sup>1</sup> Zivilstreitigkeiten zwischen Heimarbeitern und Arbeitgebern werden durch die zuständigen zivilgerichtlichen Behörden beurteilt.
+
+<sup>2</sup> Der Rechtsschutz gegen Verfügungen des Arbeitsinspektorates richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_4-1].
+
+[^art_4-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
+
+## Art. 5 <a id="art-5"></a>
+
+<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die sich darauf stützenden Verordnungen werden vom zuständigen Richter bestraft.
+
+## Art. 6 <a id="art-6"></a>
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. April 1983 in Kraft.
+
+<sup>2</sup> Die Ausführungsverordnung vom 10. April 1942 zum Bundesgesetz vom 12. Dezember 1940 über die Heimarbeit wird damit aufgehoben.
+
+SBE II/5 189
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 14.03.1983 | 01.04.1983 | Erlass | Erstfassung | SBE II/5 189 |
+| 28.03.1989 | 28.03.1989 | Art. 4 Abs. 1 | geändert | SBE IV/1 26 |
+| 28.03.1989 | 28.03.1989 | Art. 4 Abs. 2 | eingefügt | SBE IV/1 26 |
+| 21.03.2006 | 07.05.2006 | Erlasstitel | geändert | SBE IX/7 394 |
+| 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 394 |
+| 21.03.2006 | 07.05.2006 | Art. 1a | eingefügt | SBE IX/7 394 |
+| 21.03.2006 | 07.05.2006 | Art. 2 | aufgehoben | SBE IX/7 394 |
+| 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 394 |
+| 21.03.2006 | 07.05.2006 | Art. 4 Abs. 2 | geändert | SBE IX/7 394 |
