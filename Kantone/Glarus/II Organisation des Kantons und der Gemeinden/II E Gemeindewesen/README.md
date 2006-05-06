@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2002-08-01 |
+| [II E/2](II%20E-2%20Gemeindegesetz%20%28GG%29.md) | Gemeindegesetz | GG | 2002-08-01 | 2006-05-07 |
