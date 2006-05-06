@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [VII C/11/1/1](VII%20C-11-1-1%20Verordnung%20zum%20Strassengesetz.md) | Verordnung zum Strassengesetz |  | 2006-05-07 | 2006-05-07 |
 | [VII C/11/2](VII%20C-11-2%20Verzeichnis%20der%20Kantonsstrassen.md) | Verzeichnis der Kantonsstrassen |  | 1972-01-01 | 1972-01-01 |
 | [VII C/11/3](VII%20C-11-3%20Verordnung%20%C3%BCber%20das%20Plakat-%20und%20Reklamewesen%20an%20%C3%B6ffentlichen%20Strassen%20%28Reklameverordnung%29.md) | Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen | Reklameverordnung | 2003-07-01 | 2006-05-07 |
+| [VII C/11/3/1](VII%20C-11-3-1%20Vollzugsverordnung%20zur%20Reklameverordnung.md) | Vollzugsverordnung zur Reklameverordnung |  | 2006-05-07 | 2006-05-07 |
 | [VII C/11/4](VII%20C-11-4%20Beschluss%20%C3%BCber%20die%20den%20Ortsgemeinden%20zustehenden%20Anteile%20an%20die%20Unterhaltskosten%E2%80%A6.md) | Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen |  | 1974-01-01 | 1974-01-01 |
 | [VII C/11/5](VII%20C-11-5%20Beschluss%20%C3%BCber%20den%20Ausbau%20der%20Kantonsstrassen%3B%20Gew%C3%A4hrung%20von%20Krediten%20f%C3%BCr%20die%20Jahre%202000%20%E2%80%93%202004.md) | Beschluss über den Ausbau der Kantonsstrassen; Gewährung von Krediten für die Jahre 2000 – 2004 |  | 1999-05-02 | 1999-05-02 |
 | [VII C/11/8](VII%20C-11-8%20Radroutengesetz%20%28KVWG%29.md) | Radroutengesetz | KVWG | 1999-05-02 | 2006-05-07 |
