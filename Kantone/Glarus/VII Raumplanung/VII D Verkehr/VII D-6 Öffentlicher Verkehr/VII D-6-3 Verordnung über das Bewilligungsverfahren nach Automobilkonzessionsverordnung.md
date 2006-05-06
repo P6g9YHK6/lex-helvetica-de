@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/6/3"
 title: "Verordnung über das Bewilligungsverfahren nach Automobilkonzessionsverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.6.3"
-version_date: "1998-08-11"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1998-08-11"
 in_force_since: "1998-08-11"
@@ -20,83 +20,90 @@ Kanton Glarus
 
 (Vom 11. August 1998)
 
-Der Regierungsrat,
-
-gestützt auf die Artikel 7 Absätze 2 und 3, Artikel 34–38 und Artikel 56 Absatz 4 der Automobilkonzessionsverordnung (AKV) vom 18. Dezember 1995,
-
-beschliesst:
+## Der Regierungsrat, gestützt auf die Artikel 7 Absätze 2 und 3, Artikel 34–38 und Artikel 56 Absatz 4 der Automobilkonzessionsverordnung (AKV) vom 18. Dezember 1995, beschliesst:
 
 ### Art. 1 Zuständigkeit <a id="art-1"></a>
 
-<sup>1</sup> Die Baudirektion entscheidet über Bewilligungen gemäss Artikel 7 Absätze 2 und 3 sowie den Artikeln 34–38 AKV.
+### 1 Das Departement für Bau und Umwelt (Departement) entscheidet über Bewilligungen gemäss Artikel 7 Absätze 2 und 3 sowie den Artikeln 34–38 AKV.
 
-<sup>2</sup> Sie ist auch zuständige Aufsichtsbehörde im Sinne von Artikel 38 AKV.
+### 2 Es ist auch zuständige Aufsichtsbehörde im Sinne von Artikel 38 AKV.
 
-### Art. 2 Gesuche <a id="art-2"></a>
+#### Art. 2 Gesuche <a id="art-2"></a>
 
-<sup>1</sup> Bewilligungsgesuche sind der Baudirektion spätestens drei Monate vor dem Zeitpunkt, an welchem die Fahrten aufgenommen werden sollen, einzureichen.
+### 1 Bewilligungsgesuche sind dem Departement spätestens drei Monate vor dem Zeitpunkt, an welchem die Fahrten aufgenommen werden sollen, einzureichen.
 
-<sup>2</sup> Das Gesuch hat zu enthalten: 1. Name, Vorname und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers;
+### 2 Das Gesuch hat zu enthalten:
 
-- 2. Zweck der Fahrten;
-- 3. Angaben über die zu befördernden Personen;
-- 4. vorgesehene Fahrstrecke mit Bezeichnung der Anfangs- und Endpunkte sowie der Haltestellen;
-- 5. Angaben über die Zahl und die Häufigkeit der Fahrten sowie die Zeitspanne, während der die Fahrten ausgeführt werden;
-- 6. Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden;
-- 7. Zeitpunkt der vorgesehenen Betriebsaufnahme;
-- 8. gewünschte Bewilligungsdauer;
-- 9. Fahrplan und Tarif;
+### 1. Name, Vorname und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers;
 
-<sup>10.</sup> Angaben über die Art und Zulassung der einzusetzenden Fahrzeuge;
+### 2. Zweck der Fahrten;
 
-<sup>11.</sup> Angaben zur Art der Bewilligung;
+### 3. Angaben über die zu befördernden Personen;
 
-<sup>12.</sup> bei Aenderungen zusätzlich deren Umschreibung;
+### 4. vorgesehene Fahrstrecke mit Bezeichnung der Anfangs- und Endpunkte sowie der Haltestellen;
 
-<sup>13.</sup> bei Uebertragungen zusätzlich alle erforderlichen Angaben gemäss den Ziffern 1–10 über den künftigen Inhaber oder die Inhaberin der Bewilligung.
+### 5. Angaben über die Zahl und die Häufigkeit der Fahrten sowie die Zeitspanne, während der die Fahrten ausgeführt werden;
 
-<sup>3</sup> Die Baudirektion kann weitere zweckdienliche Angaben verlangen.
+### 6. Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden;
+
+### 7. Zeitpunkt der vorgesehenen Betriebsaufnahme;
+
+### 8. gewünschte Bewilligungsdauer;
+
+### 9. Fahrplan und Tarif;
+
+### 10. Angaben über die Art und Zulassung der einzusetzenden Fahrzeuge;
+
+### 11. Angaben zur Art der Bewilligung;
+
+### 12. bei Änderungen zusätzlich deren Umschreibung;
+
+### 13. bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss den Ziffern 1–10 über den künftigen Inhaber oder die Inhaberin der Bewilligung.
+
+### 3 Das Departement kann weitere zweckdienliche Angaben verlangen.
 
 ## VII D/6/3
 
-### Art. 3 Fahrbetrieb <a id="art-3"></a>
-
-Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
+### Art. 3 Fahrbetrieb Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist. <a id="art-3"></a>
 
 ### Art. 4 Unterhalts- und Meldepflicht <a id="art-4"></a>
 
-<sup>1</sup> Die verwendeten Fahrzeuge sind stets in gutem Zustand zu halten.
+### 1 Die verwendeten Fahrzeuge sind stets in gutem Zustand zu halten.
 
-<sup>2</sup> Fahrzeugwechsel und andere wesentliche Aenderungen, die Angaben gemäss Artikel 2 betreffen, sind der Baudirektion umgehend zu melden.
+### 2 Fahrzeugwechsel und andere wesentliche Änderungen, die Angaben gemäss Artikel 2 betreffen, sind dem Departement umgehend zu melden.
 
-### Art. 5 Verzicht <a id="art-5"></a>
+#### Art. 5 Verzicht Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht auf die Bewilligung schriftlich dem Departement. <a id="art-5"></a>
 
-Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht auf die Bewilligung schriftlich der Baudirektion.
+#### Art. 6 Gebühren <a id="art-6"></a>
 
-### Art. 6 Gebühren <a id="art-6"></a>
+### 1 Die Bewilligungsgebühren werden nach Massgabe der Kostenverordnung[^1_die_bewilligungsgebühren_werden_nach_m-1]
 
-<sup>1</sup> Die Bewilligungsgebühren werden nach Massgabe der Kostenverordnung[^art_6-1] im Rahmen von 300 bis 1000 Franken festgesetzt.
+[^1_die_bewilligungsgebühren_werden_nach_m-1]: GS III G/2
 
-<sup>2</sup> Bei Schülertransporten wird die Bewilligungsgebühr auf die Hälfte reduziert.
+## im Rahmen von 300 bis 1000 Franken festgesetzt.
 
-[^art_6-1]: GS III G/2
+### 2 Bei Schülertransporten wird die Bewilligungsgebühr auf die Hälfte reduziert.
 
-### Art. 7 Uebergangsbestimmungen <a id="art-7"></a>
+#### Art. 7 Übergangsbestimmungen <a id="art-7"></a>
 
-<sup>1</sup> Bestehende Bewilligungen bzw. Konzessionen bleiben in Kraft. Aenderungen gemäss Artikel 4 Absatz 2 sind der Baudirektion zu melden.
+### 1 Bestehende Bewilligungen bzw. Konzessionen bleiben in Kraft. Änderungen gemäss Artikel 4 Absatz 2 sind dem Departement zu melden.
 
-<sup>2</sup> Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden, werden nach den Uebergangsbestimmungen gemäss Artikel 56 AKV behandelt.
+### 2 Gesuche, die vor dem Inkrafttreten dieser Verordnung eingereicht wurden, werden nach den Übergangsbestimmungen gemäss Artikel 56 AKV behandelt.
 
-<sup>3</sup> Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
+### 3 Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe, die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
 
 ## VII D/6/3
 
-### Art. 8 Beschwerde <a id="art-8"></a>
+### Art. 8 Beschwerde Gegen Verfügungen des Departements kann nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_8-1] beim Regierungsrat Beschwerde erho- <a id="art-8"></a>
 
-Gegen Verfügungen der Baudirektion kann nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_8-1] beim Regierungsrat Beschwerde erhoben werden.
+[^art_8-1]: GS III G/1 7.5.2006–30/31
 
-[^art_8-1]: GS III G/1 1.7.1999–24
+## ben werden.
 
-### Art. 9 Inkrafttreten <a id="art-9"></a>
+### Art. 9 Inkrafttreten Die Verordnung tritt sofort in Kraft. <a id="art-9"></a>
 
-Die Verordnung tritt sofort in Kraft.
+Änderung der Verordnung:
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Art. 1, 2 Abs. 1 und 3, 4 Abs. 2, 5, 7 Abs. 1, 8 in Kraft ab LG 2006
