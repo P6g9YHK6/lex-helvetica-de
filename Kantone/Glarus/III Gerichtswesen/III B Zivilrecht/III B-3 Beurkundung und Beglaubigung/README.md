@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [III B/3/1](III%20B-3-1%20Verordnung%20mit%20Geb%C3%BChrentarif%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20zum%20Schweizerischen%E2%80%A6.md) | Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht |  | 2003-07-01 | 2003-07-01 |
+| [III B/3/1](III%20B-3-1%20Verordnung%20mit%20Geb%C3%BChrentarif%20zum%20Schweizerischen%20Zivilgesetzbuch%20und%20zum%20Schweizerischen%E2%80%A6.md) | Verordnung mit Gebührentarif zum Schweizerischen Zivilgesetzbuch und zum Schweizerischen Obligationenrecht |  | 2003-07-01 | 2006-05-07 |

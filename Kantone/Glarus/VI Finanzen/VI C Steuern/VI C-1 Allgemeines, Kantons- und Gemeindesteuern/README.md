@@ -2,15 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2005-01-01 |
+| [VI C/1/1](VI%20C-1-1%20Steuergesetz%20%28StG%29.md) | Steuergesetz | StG | 2005-01-01 | 2006-05-07 |
 | [VI C/1/10](VI%20C-1-10%20Verordnung%20%C3%BCber%20die%20Durchf%C3%BChrung%20der%20pauschalen%20Steueranrechnung.md) | Verordnung über die Durchführung der pauschalen Steueranrechnung |  | 1976-01-01 | 1976-01-01 |
-| [VI C/1/2](VI%20C-1-2%20Verordnung%20zum%20Steuergesetz%20%28Steuerverordnung%3B%20StV%29.md) | Verordnung zum Steuergesetz | Steuerverordnung; StV | 2001-01-01 | 2001-01-01 |
+| [VI C/1/2](VI%20C-1-2%20Verordnung%20zum%20Steuergesetz%20%28Steuerverordnung%3B%20StV%29.md) | Verordnung zum Steuergesetz | Steuerverordnung; StV | 2001-01-01 | 2006-05-07 |
 | [VI C/1/3](VI%20C-1-3%20Beschluss%20%C3%BCber%20die%20Pauschalierung%20von%20Berufsauslagen%20bei%E2%80%A6%20%28Berufskostenverordnung%2C%20BKV%29.md) | Beschluss über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit | Berufskostenverordnung, BKV | 2001-01-01 | 2001-01-01 |
 | [VI C/1/4](VI%20C-1-4%20Verordnung%20%C3%BCber%20die%20Bewertung%20der%20Grundst%C3%BCcke.md) | Verordnung über die Bewertung der Grundstücke |  | 2001-01-01 | 2001-01-01 |
 | [VI C/1/5](VI%20C-1-5%20Verordnung%20%C3%BCber%20die%20Quellensteuer%20nat%C3%BCrlicher%20und%20juristischer%20Personen.md) | Verordnung über die Quellensteuer natürlicher und juristischer Personen |  | 1995-01-01 | 1995-01-01 |
@@ -18,5 +18,4 @@
 | [VI C/1/5/2](VI%20C-1-5-2%20Quellensteuertarife.md) | Quellensteuertarife |  | 1800-01-01 | 1998-07-01 |
 | [VI C/1/6](VI%20C-1-6%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%E2%80%A6%20%28Liegenschaftskostenverordnung%2C%20KLKV%29.md) | Verordnung über den Abzug der Kosten von Liegenschaften des Privatvermögens | Liegenschaftskostenverordnung, KLKV | 2002-01-01 | 2002-01-01 |
 | [VI C/1/7](VI%20C-1-7%20Verordnung%20%C3%BCber%20den%20Steuerbezug%20%28Steuerbezugsverordnung%2C%20StBV%29.md) | Verordnung über den Steuerbezug | Steuerbezugsverordnung, StBV | 2001-01-01 | 2001-01-01 |
-| [VI C/1/8](VI%20C-1-8%20Verordnung%20%C3%BCber%20die%20Besteuerung%20der%20Domizilgesellschaften.md) | Verordnung über die Besteuerung der Domizilgesellschaften |  | 1974-01-01 | 1974-01-01 |
 | [VI C/1/9](VI%20C-1-9%20Reglement%20%C3%BCber%20Beitr%C3%A4ge%20aus%20dem%20Ausgleichsfonds%20f%C3%BCr%20Effizienzverbesserungen.md) | Reglement über Beiträge aus dem Ausgleichsfonds für Effizienzverbesserungen |  | 2001-04-01 | 2001-04-01 |
