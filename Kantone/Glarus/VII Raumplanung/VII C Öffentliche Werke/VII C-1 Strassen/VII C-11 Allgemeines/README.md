@@ -2,16 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2001-05-06 |
+| [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2006-05-07 |
 | [VII C/11/2](VII%20C-11-2%20Verzeichnis%20der%20Kantonsstrassen.md) | Verzeichnis der Kantonsstrassen |  | 1972-01-01 | 1972-01-01 |
 | [VII C/11/3](VII%20C-11-3%20Verordnung%20%C3%BCber%20das%20Plakat-%20und%20Reklamewesen%20an%20%C3%B6ffentlichen%20Strassen%20%28Reklameverordnung%29.md) | Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen | Reklameverordnung | 2003-07-01 | 2003-07-01 |
 | [VII C/11/4](VII%20C-11-4%20Beschluss%20%C3%BCber%20die%20den%20Ortsgemeinden%20zustehenden%20Anteile%20an%20die%20Unterhaltskosten%E2%80%A6.md) | Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen |  | 1974-01-01 | 1974-01-01 |
 | [VII C/11/5](VII%20C-11-5%20Beschluss%20%C3%BCber%20den%20Ausbau%20der%20Kantonsstrassen%3B%20Gew%C3%A4hrung%20von%20Krediten%20f%C3%BCr%20die%20Jahre%202000%20%E2%80%93%202004.md) | Beschluss über den Ausbau der Kantonsstrassen; Gewährung von Krediten für die Jahre 2000 – 2004 |  | 1999-05-02 | 1999-05-02 |
-| [VII C/11/8](VII%20C-11-8%20Radroutengesetz%20%28KVWG%29.md) | Radroutengesetz | KVWG | 1999-05-02 | 1999-05-02 |
+| [VII C/11/8](VII%20C-11-8%20Radroutengesetz%20%28KVWG%29.md) | Radroutengesetz | KVWG | 1999-05-02 | 2006-05-07 |
 | [VII C/11/9](VII%20C-11-9%20Verordnung%20%C3%BCber%20die%20Fuss-%20und%20Wanderwege.md) | Verordnung über die Fuss- und Wanderwege |  | 1989-07-01 | 1989-07-01 |
+| [VII C/11/9/1](VII%20C-11-9-1%20Vollzugsverordnung%20zur%20Verordnung%20%C3%BCber%20Fuss-%20und%20Wanderwege.md) | Vollzugsverordnung zur Verordnung über Fuss- und Wanderwege |  | 2006-05-07 | 2006-05-07 |

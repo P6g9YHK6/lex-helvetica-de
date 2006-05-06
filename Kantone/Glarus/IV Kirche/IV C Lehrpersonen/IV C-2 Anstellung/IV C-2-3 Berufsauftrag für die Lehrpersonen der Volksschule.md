@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV C/2/3"
 title: "Berufsauftrag für die Lehrpersonen der Volksschule"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-C.2.3"
-version_date: "2002-08-01"
+version_date: "2006-05-07"
 type: "Anderes"
 adopted: "2011-06-30"
 in_force_since: "2002-08-01"
@@ -18,9 +18,7 @@ Kanton Glarus
 
 ## Berufsauftrag für die Lehrpersonen der Volksschule
 
-(Erlassen von der Bildungsdirektion am 19. April 2002)
-
-(Genehmigt vom Regierungsrat am 1. Mai 2002)
+(Erlassen von der Bildungsdirektion am 19. April 2002) (Genehmigt vom Regierungsrat am 1. Mai 2002)
 
 ### Art. 1 Sinn und Zweck des Berufsauftrages <a id="art-1"></a>
 
@@ -36,9 +34,13 @@ Kanton Glarus
 - den Lehrplänen,
 - den anerkannten Standesregeln.
 
-<sup>2</sup> Der Gesamtauftrag besteht in der Vermittlung einer umfassenden Allgemeinbildung und enthält insbesondere folgende Bereiche: a. Unterricht, b. Erziehung, c. Beratung der Lernenden und Erziehungsberechtigten, d. Organisation, Administration, e. Weiterbildung, f. Schulentwicklung, g. Reflexion der eigenen Tätigkeit.
+<sup>2</sup> Der Gesamtauftrag besteht in der Vermittlung einer umfassenden Allgemeinbildung und enthält insbesondere folgende Bereiche: a. Unterricht, b. Erziehung, c. Beratung der Lernenden und Erziehungsberechtigten, d. Organisation, Administration, e. Weiterbildung, Schulentwicklung,
 
-[^art_2-1]: GS IV B/1/3 1.7.2002–27
+[^art_2-1]: GS IV B/1/3 7.5.2006–30/31
+
+## f.
+
+g. Reflexion der eigenen Tätigkeit.
 
 ### Art. 3 Kernaufgaben <a id="art-3"></a>
 
@@ -48,7 +50,7 @@ Kanton Glarus
 
 ## IV C/2/3
 
-<sup>3</sup> Beim Unterrichten und Erziehen der ihnen anvertrauten Schülerinnen und Schüler bzw. Klassen handeln die Lehrpersonen innerhalb der Vorgaben von Bildungsgesetz und Lehrplan frei und in Eigenverantwortung. Sie werden dabei von den Schulbehörden, dem Bildungsamt und den pädagogischen Diensten unterstützt.
+<sup>3</sup> Beim Unterrichten und Erziehen der ihnen anvertrauten Schülerinnen und Schüler bzw. Klassen handeln die Lehrpersonen innerhalb der Vorgaben von Bildungsgesetz und Lehrplan frei und in Eigenverantwortung. Sie werden dabei von den Schulbehörden, der Hauptabteilung für Volksschule und Sport des Departements für Bildung und Kultur und den pädagogischen Diensten unterstützt.
 
 ### Art. 4 Unterricht <a id="art-4"></a>
 
@@ -84,7 +86,7 @@ Die Lehrpersonen helfen mit ihrer Unterrichts- und der dazu gehörenden Erziehun
 
 ### Art. 7 Organisation und Administration gemeinschaftlicher Aufgaben <a id="art-7"></a>
 
-<sup>1</sup> Die Organisation der gemeinschaftlichen Aufgaben ist Sache der Schule. Lehrpersonen in Voll- und Teilzeit sind zur Mitarbeit verpflichtet. Für zeitaufwändigere Funktionen und Aemter sind Entlastungen und Pensenpoolregelungen offenzuhalten.
+<sup>1</sup> Die Organisation der gemeinschaftlichen Aufgaben ist Sache der Schule. Lehrpersonen in Voll- und Teilzeit sind zur Mitarbeit verpflichtet. Für zeitaufwändigere Funktionen und Ämter sind Entlastungen und Pensenpoolregelungen offenzuhalten.
 
 <sup>2</sup> Aufwändigere organisatorische und administrative Arbeiten können auch von Schulleitungen oder von speziellen Funktionsträgern/Funktionsträgerinnen übernommen werden.
 
@@ -96,7 +98,9 @@ Die Lehrpersonen helfen mit ihrer Unterrichts- und der dazu gehörenden Erziehun
 
 <sup>3</sup> Die Lehrpersonen sind bereit, sich in neue Gebiete und Technologien einzuarbeiten.
 
-<sup>4</sup> Die Weiterbildung wird aufgrund von Artikel 72 Bildungsgesetz im Reglement über die Lehrerinnen- und Lehrerweiterbildung umfassend geregelt.
+<sup>4</sup> Die Weiterbildung wird aufgrund von Artikel 72 Bildungsgesetz im Reglement betreffend die Weiterbildung der Lehrpersonen[^art_8-1] umfassend geregelt.
+
+[^art_8-1]: GS IV C/1/3 7.5.2006–30/31
 
 ### Art. 9 Schulentwicklung <a id="art-9"></a>
 
@@ -108,13 +112,11 @@ Die Lehrpersonen helfen mit ihrer Unterrichts- und der dazu gehörenden Erziehun
 
 <sup>4</sup> Die Lehrpersonen stehen für die kollegiale Beratung zur Verfügung.
 
-<sup>5</sup> Die Lehrpersonen dürfen die Betreuung und Beratung von Praktikantinnen und Praktikanten übernehmen.
-
-<sup>6</sup> Der Arbeitgeber unterstützt die Mitarbeit in kommunalen und kantonalen Kommissionen und Projekten der Schulentwicklung und ermöglicht die
-
 ## IV C/2/3
 
-freiwillige Mitarbeit in den anerkannten Berufsorganisationen der Lehrerschaft.
+<sup>5</sup> Die Lehrpersonen dürfen die Betreuung und Beratung von Praktikantinnen und Praktikanten übernehmen.
+
+<sup>6</sup> Der Arbeitgeber unterstützt die Mitarbeit in kommunalen und kantonalen Kommissionen und Projekten der Schulentwicklung und ermöglicht die freiwillige Mitarbeit in den anerkannten Berufsorganisationen der Lehrerschaft.
 
 ### Art. 10 Arbeitszeit <a id="art-10"></a>
 
@@ -134,6 +136,14 @@ freiwillige Mitarbeit in den anerkannten Berufsorganisationen der Lehrerschaft.
 
 <sup>3</sup> Bei hängigen Verfahren ist den Lehrpersonen das rechtliche Gehör zu gewährleisten. Entscheidungen müssen begründet und mit dem Rechtsmittelhinweis versehen sein.
 
+## IV C/2/3
+
 ### Art. 12 Inkrafttreten <a id="art-12"></a>
 
 Der Berufsauftrag tritt auf den 1. August 2002 (Schuljahr 2002/03) in Kraft. Er ist bis Ende Schuljahr 2005/06 provisorisch.
+
+Änderung des Berufsauftrags:
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Art. 3 Abs. 3 in Kraft ab LG 2006

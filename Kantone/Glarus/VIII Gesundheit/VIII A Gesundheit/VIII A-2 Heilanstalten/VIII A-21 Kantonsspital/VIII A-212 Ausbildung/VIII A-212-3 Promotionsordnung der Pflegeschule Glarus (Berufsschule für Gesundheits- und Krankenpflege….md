@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII A/212/3"
 title: "Promotionsordnung der Pflegeschule Glarus (Berufsschule für Gesundheits- und Krankenpflege Diplomniveau I und II)"
 link: "https://www.lexfind.ch/fe/de/tol/7273"
-version_date: "1999-06-08"
+version_date: "2006-05-07"
 type: "Anderes"
 in_force_since: "1999-06-08"
 source_format: "pdf"
@@ -17,39 +17,33 @@ Kanton Glarus
 
 ## Promotionsordnung der Pflegeschule Glarus
 
-(Berufsschule für Gesundheits- und Krankenpflege Diplomniveau I und II)
+## (Berufsschule für Gesundheits- und Krankenpflege Diplomniveau I und II)
 
 (Vom 8. Juni 1999)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 7 Buchstabe a des Reglementes vom 8. Juni 1999 der Pflegeschule Glarus[^der_regierungsrat-1],
 
-gestützt auf Artikel 7 Buchstabe a des Reglementes vom 8. Juni 1999 der Pflegeschule Glarus[^promotionsordnung_der_pflegeschule_glaru-1],
+[^der_regierungsrat-1]: GS VIII A/212/2 1.7.1999–24
 
-beschliesst:
-
-[^promotionsordnung_der_pflegeschule_glaru-1]: GS VIII A/212/2 1.7.1999–24
+## beschliesst:
 
 ## I. Allgemeine Bestimmungen
 
 ### Art. 1 Begriffe <a id="art-1"></a>
 
-<sup>1</sup> Unter «Schülerinnen» der Pflegeschule werden immer auch die Schüler verstanden.
+### 1 Unter «Schülerinnen» der Pflegeschule werden immer auch die Schüler verstanden.
 
-<sup>2</sup> Diplomniveau I wird nachfolgend als DN I bezeichnet, Diplomniveau II als DN II.
+### 2 Diplomniveau I wird nachfolgend als DN I bezeichnet, Diplomniveau II als DN II.
 
-### Art. 2 Probezeit <a id="art-2"></a>
+#### Art. 2 Probezeit Die ersten drei Monate der Ausbildung gelten als Probezeit, während der das Ausbildungsverhältnis beidseitig unter Einhaltung einer Kündigungsfrist von sieben Tagen auf das Ende der Arbeitswoche aufgehoben werden kann; über die Kündigung seitens der Schule entscheidet die Schulkommission. <a id="art-2"></a>
 
-Die ersten drei Monate der Ausbildung gelten als Probezeit, während der das Ausbildungsverhältnis beidseitig unter Einhaltung einer Kündigungsfrist von sieben Tagen auf das Ende der Arbeitswoche aufgehoben werden kann; über die Kündigung seitens der Schule entscheidet die Schulkommission.
+#### Art. 3 Kündigung <a id="art-3"></a>
 
-### Art. 3 Kündigung <a id="art-3"></a>
+### 1 DN I: Nach Ablauf der Probezeit kann die Schülerin im ersten Lehrjahr mit einem, danach mit zwei Monaten Kündigungsfrist je auf Ende eines Monats schriftlich kündigen.
 
-<sup>1</sup> DN I: Nach Ablauf der Probezeit kann die Schülerin im ersten Lehrjahr mit einem, danach mit zwei Monaten Kündigungsfrist je auf Ende eines Monats schriftlich kündigen.
+### 2 DN II: Nach Ablauf der Probezeit kann die Schülerin mit einem Monat Kündigungsfrist je auf Ende eines Monats das Ausbildungsverhältnis schriftlich aufkündigen.
 
-<sup>2</sup> DN II: Nach Ablauf der Probezeit kann die Schülerin mit einem Monat Kündigungsfrist je auf Ende eines Monats das Ausbildungsverhältnis schriftlich aufkündigen.
-
-### Art. 4 Entlassung <a id="art-4"></a>
-
-Beim Vorliegen schwerwiegender Gründe kann die Schulkommission die sofortige Entlassung bzw. den Ausschluss aus der Ausbildung aussprechen.
+#### Art. 4 Entlassung Beim Vorliegen schwerwiegender Gründe kann die Schulkommission die sofortige Entlassung bzw. den Ausschluss aus der Ausbildung aussprechen. <a id="art-4"></a>
 
 ## VIII A/212/3
 
@@ -57,50 +51,54 @@ Beim Vorliegen schwerwiegender Gründe kann die Schulkommission die sofortige En
 
 ### Art. 5 Bewertung der Verhaltens- und Arbeitsweise <a id="art-5"></a>
 
-<sup>1</sup> Die Verhaltens- und Arbeitsweise der Schülerinnen wird laufend anhand der Ausbildungsziele in den fünf Funktionen (Schlüsselqualifikationen), gemäss den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992, in Theorie und Praxis beurteilt.
+### 1 Die Verhaltens- und Arbeitsweise der Schülerinnen wird laufend anhand der Ausbildungsziele in den fünf Funktionen (Schlüsselqualifikationen), gemäss den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992, in Theorie und Praxis beurteilt.
 
-<sup>2</sup> Die Bewertung umfasst folgende Elemente: a. Theoretische Ausbildung 1. schriftliche Lernkontrollen (z. B. Bearbeitung von Fallstudien und ausgewählten Fragestellungen, Zusammenfassung, Lernberichte usw.),
+### 2 Die Bewertung umfasst folgende Elemente: a. Theoretische Ausbildung
 
-- 2. mündliche Lernkontrollen (z. B. Fachgespräch);
+### 1. schriftliche Lernkontrollen (z. B. Bearbeitung von Fallstudien und ausgewählten Fragestellungen, Zusammenfassung, Lernberichte usw.),
 
-b. Praktische Ausbildung 1. Qualifikation des Praktikumsortes,
+### 2. mündliche Lernkontrollen (z. B. Fachgespräch); b. Praktische Ausbildung
 
-- 2. Qualifikation der Schülerin in der praktischen Ausbildungssituation durch Lehrer der Schule bei gefährdeter Promotion.
+### 1. Qualifikation des Praktikumsortes,
 
-### Art. 6 Erfüllungsnormen <a id="art-6"></a>
+### 2. Qualifikation der Schülerin in der praktischen Ausbildungssituation durch Lehrer der Schule bei gefährdeter Promotion.
 
-<sup>1</sup> Die Erfüllungsnormen sind in den Qualifikationselementen, welche von der Schulleitung erlassen werden, umschrieben.
+#### Art. 6 Erfüllungsnormen <a id="art-6"></a>
 
-<sup>2</sup> DN I: a. Werden die Erfüllungsnormen eines Blockkurses oder am Ende eines Praktikums nicht erreicht, findet ein Gespräch zwischen der Schülerin und der Schulleitung statt. Gemeinsam wird das weitere Vorgehen festgelegt und anschliessend der Schulkommission Bericht erstattet. b. In den restlichen Blockkursen und Praktika hat die Schülerin genügende Leistungen zu erbringen. Bei nochmaligem Ungenügen in einem Blockkurs oder den Praktika wird die Schülerin auf Antrag der Schulleitung von der Schulkommission entlassen. c. In besonderen Fällen kann von der Entlassung abgesehen werden, falls begründete Aussicht darauf besteht, dass die Ausbildungsziele erreicht werden.
+### 1 Die Erfüllungsnormen sind in den Qualifikationselementen, welche von der Schulleitung erlassen werden, umschrieben.
 
-<sup>3</sup> DN II: a. Werden die Erfüllungsnormen der Qualifikation der ersten Phase oder eines theoretischen Prüfungsteils nicht erreicht, findet ein Gespräch zwischen der Schülerin und der Schulleitung, unter nachfolgender Information an die Schulkommission, statt. Gemeinsam wird das weitere Vorgehen festgelegt. b. Bei nochmaligem Ungenügen kann die Schülerin auf Antrag der Schulleitung von der Schulkommission von der weiteren Ausbildung ausgeschlossen bzw. entlassen werden.
+### 2 DN I: a. Werden die Erfüllungsnormen eines Blockkurses oder am Ende eines Praktikums nicht erreicht, findet ein Gespräch zwischen der Schülerin und der Schulleitung statt. Gemeinsam wird das weitere Vorgehen festgelegt und anschliessend der Schulkommission Bericht erstattet. b. In den restlichen Blockkursen und Praktika hat die Schülerin genügende Leistungen zu erbringen. Bei nochmaligem Ungenügen in einem Blockkurs oder den Praktika wird die Schülerin auf Antrag der Schulleitung von der Schulkommission entlassen. c. In besonderen Fällen kann von der Entlassung abgesehen werden, falls begründete Aussicht darauf besteht, dass die Ausbildungsziele erreicht werden.
+
+### 3 DN II: a. Werden die Erfüllungsnormen der Qualifikation der ersten Phase oder eines theoretischen Prüfungsteils nicht erreicht, findet ein Gespräch zwischen der Schülerin und der Schulleitung, unter nachfolgender Information an die Schulkommission, statt. Gemeinsam wird das weitere Vorgehen festgelegt. b. Bei nochmaligem Ungenügen kann die Schülerin auf Antrag der Schulleitung von der Schulkommission von der weiteren Ausbildung ausgeschlossen bzw. entlassen werden.
 
 ## VIII A/212/3
 
-c. In besonderen Fällen kann von der Entlassung abgesehen werden, falls begründete Aussicht darauf besteht, dass die Ausbildungsziele erreicht werden.
+## c. In besonderen Fällen kann von der Entlassung abgesehen werden, falls begründete Aussicht darauf besteht, dass die Ausbildungsziele erreicht werden.
 
-### Art. 7 Anforderungen <a id="art-7"></a>
-
-Um zur Abschlussbeurteilung zugelassen zu werden, müssen folgende Voraussetzungen vorliegen: a. die Anforderungen gemäss Artikel 6 müssen erfüllt sein; b. die Schülerin darf – im DN I nicht mehr als 60 Tage, – im DN II nicht mehr als 20 Tage der Ausbildungszeit versäumt haben.
+### Art. 7 Anforderungen Um zur Abschlussbeurteilung zugelassen zu werden, müssen folgende Voraussetzungen vorliegen: a. die Anforderungen gemäss Artikel 6 müssen erfüllt sein; b. die Schülerin darf – im DN I nicht mehr als 60 Tage, – im DN II nicht mehr als 20 Tage der Ausbildungszeit versäumt haben. <a id="art-7"></a>
 
 ### Art. 8 Abschlussbeurteilung <a id="art-8"></a>
 
-<sup>1</sup> Die Abschlussbeurteilung am Ende der Ausbildung erfolgt nach den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992.
+### 1 Die Abschlussbeurteilung am Ende der Ausbildung erfolgt nach den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992.
 
-<sup>2</sup> Besteht die Schülerin die Abschlussbeurteilung nicht, kommen die Wiederholungsmöglichkeiten gemäss den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992 zur Anwendung.
+### 2 Besteht die Schülerin die Abschlussbeurteilung nicht, kommen die Wiederholungsmöglichkeiten gemäss den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992 zur Anwendung.
 
 ## III. Schlussbestimmungen
 
-### Art. 9 Rechtsschutz <a id="art-9"></a>
+### Art. 9* Rechtsschutz Der Rechtsschutz gegen Entscheide der Schulorgane richtet sich nach dem Einführungsgesetz zum Berufsbildungsgesetz[^art_9-1]. <a id="art-9"></a>
 
-<sup>1</sup> Der Rechtsschutz gegen Entscheide der Schulorgane richtet sich nach Artikel 35 <sup>a</sup> des Gesundheitsgesetzes[^art_9-1].
-
-<sup>2</sup> In Prüfungs- und Promotionsangelegenheiten beträgt die Beschwerdefrist zehn Tage.
-
-[^art_9-1]: GS VIII A/1/1 1.7.1999–24
+[^art_9-1]: GS IV B/51/1 7.5.2006–30/31
 
 ### Art. 10 Inkrafttreten; Aufhebung bisherigen Rechts <a id="art-10"></a>
 
-<sup>1</sup> Diese Promotionsbestimmungen treten sofort in Kraft.
+### 1 Diese Promotionsbestimmungen treten sofort in Kraft.
 
-<sup>2</sup> Die Promotionsbestimmungen vom 13. April 1993 der Pflegeschule Glarus werden damit aufgehoben.
+### 2 Die Promotionsbestimmungen vom 13. April 1993 der Pflegeschule Glarus werden damit aufgehoben.
+
+Änderung der Promotionsordnung:
+
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+
+Art. 9 in Kraft ab Landsgemeinde 2006
+
+<sup>1</sup> GS VIII A/1/1

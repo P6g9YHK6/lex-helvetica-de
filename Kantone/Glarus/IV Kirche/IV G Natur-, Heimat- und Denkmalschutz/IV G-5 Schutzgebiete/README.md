@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [IV G/5/1](IV%20G-5-1%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Torfstichseen%20und%20ihrer%20Umgebung.md) | Beschluss über den Schutz der Torfstichseen und ihrer Umgebung |  | 2006-05-07 | 2006-05-07 |
+| [IV G/5/2](IV%20G-5-2%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20Seeuferlandschaft%20%C2%ABH%C3%BCttenb%C3%B6schen%C2%BB%20und%20%C2%ABSeeflechsen%C2%BB%2C%20Gemeinde%20Mollis.md) | Beschluss über den Schutz der Seeuferlandschaft «Hüttenböschen» und «Seeflechsen», Gemeinde Mollis |  | 2006-05-07 | 2006-05-07 |
 | [IV G/5/3](IV%20G-5-3%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Feucht-%20und%20Trockenbiotops%20%C2%ABFeldbach%C2%BB%20Mollis%20%28Schutzbeschluss%20Feldbach%29.md) | Beschluss über den Schutz des Feucht- und Trockenbiotops «Feldbach» Mollis | Schutzbeschluss Feldbach | 2006-05-07 | 2006-05-07 |
 | [IV G/5/4](IV%20G-5-4%20Beschluss%20%C3%BCber%20den%20Schutz%20des%20Auenobjektes%20%C2%ABHinter%20Kl%C3%B6ntal%C2%BB.md) | Beschluss über den Schutz des Auenobjektes «Hinter Klöntal» |  | 2006-05-07 | 2006-05-07 |
 | [IV G/5/5](IV%20G-5-5%20Beschluss%20%C3%BCber%20den%20Schutz%20der%20%C2%ABLochsite%C2%BB%2C%20Gemeinde%20Sool.md) | Beschluss über den Schutz der «Lochsite», Gemeinde Sool |  | 2006-05-07 | 2006-05-07 |

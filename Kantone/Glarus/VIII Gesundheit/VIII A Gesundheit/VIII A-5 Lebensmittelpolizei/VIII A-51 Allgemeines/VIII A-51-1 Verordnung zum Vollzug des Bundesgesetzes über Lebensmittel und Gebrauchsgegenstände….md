@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII A/51/1"
 title: "Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften"
 link: "https://www.lexfind.ch/fe/de/tol/6850"
-version_date: "1996-01-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 in_force_since: "1996-01-01"
 source_format: "pdf"
@@ -19,77 +19,79 @@ Kanton Glarus
 
 (Vom 20. Dezember 1995)
 
-Der Landrat des Kantons Glarus,
+## Der Landrat des Kantons Glarus, gestützt auf die Artikel 39 und 40 Absatz 3 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG) und Artikel
 
-gestützt auf die Artikel 39 und 40 Absatz 3 des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (LMG) und Artikel 21 des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften,
-
-verordnet:
+### 21 des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften, verordnet:
 
 ## A. Geltungsbereich
 
 ### Art. 1 Gegenstand <a id="art-1"></a>
 
-<sup>1</sup> Die Verordnung regelt den Vollzug des Bundesgesetzes vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften, soweit er dem Kanton obliegt.
+### 1 Die Verordnung regelt den Vollzug des Bundesgesetzes vom 9. Oktober
 
-<sup>2</sup> Diese Verordnung verwendet für alle Vollzugsorgane die männliche Form. Die Begriffe gelten jedoch für männliche und weibliche Vollzugsorgane in gleicher Art und Weise.
+### 1992 über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes vom 21. März 1969 über den Verkehr mit Giften, soweit er dem Kanton obliegt.
+
+### 2 Diese Verordnung verwendet für alle Vollzugsorgane die männliche Form. Die Begriffe gelten jedoch für männliche und weibliche Vollzugsorgane in gleicher Art und Weise.
 
 ## B. Aufsicht und Organisation
 
 ### Art. 2 Aufsicht <a id="art-2"></a>
 
-<sup>1</sup> Der Landrat ist zuständig für die Wahl des Kantonschemikers.[^art_2-1] Er kann diese Wahlkompetenz im Rahmen von interkantonalen Vereinbarungen über einen gemeinsamen Vollzug der Lebensmittelkontrolle an den Regierungsrat delegieren.
+### 1 Der Landrat ist zuständig für die Wahl des Kantonschemikers.[^1_der_landrat_ist_zuständig_für_die_wahl-1] Er kann
 
-<sup>2</sup> Der Regierungsrat ist zuständig für: a. die Wahl des Kantonstierarztes, der kantonalen Lebensmittel- und Fleischinspektoren und des weiteren Personals der kantonalen Lebensmittel- und Fleischkontrolle; b. den Abschluss von Vereinbarungen über einen gemeinsamen Vollzug der Lebensmittelkontrolle mit anderen Kantonen; c. den Erlass der weiteren notwendigen Vollzugsbestimmungen.
+[^1_der_landrat_ist_zuständig_für_die_wahl-1]: Wahlkompetenz ab 1. Juli 2002 gemäss Art. 9 Personalgesetz (GS II A/6/1) 7.5.2006–30/31
 
-[^art_2-1]: Wahlkompetenz nun beim RR; LG 5. Mai 1996, Aenderung Gesetz über die Behörden und Beamten, II A/1/2, Artikel 15 Absatz 2 1.7.1996–21
+## diese Wahlkompetenz im Rahmen von interkantonalen Vereinbarungen über einen gemeinsamen Vollzug der Lebensmittelkontrolle an den Regierungsrat delegieren.
 
-## VIII A/51/1
+### 2 Der Regierungsrat ist zuständig für: a. die Wahl des Kantonstierarztes, der kantonalen Lebensmittel- und Fleischinspektoren und des weiteren Personals der kantonalen Lebensmittel- und Fleischkontrolle;[^2_der_regierungsrat_ist_zuständig_für-1]
 
-<sup>3</sup> Die Sanitätsdirektion übt die unmittelbare Aufsicht über den Vollzug der Lebensmittelkontrolle aus. Sie ist Rechtsmittelinstanz gegenüber Entscheiden der Lebensmittelkontrolle nach Massgabe der Rechtsschutzbestimmungen dieser Verordnung.
+[^2_der_regierungsrat_ist_zuständig_für-1]: Wahlkompetenz ab 1. Juli 2002 gemäss Art. 9 Personalgesetz (GS II A/6/1) 7.5.2006–30/31
 
-<sup>4</sup> Die Sanitätsdirektion kann aufgrund der eidgenössischen Hygienebestimmungen Richtlinien betreffend die Anforderungen an Räume und Einrichtungen erlassen, die der Herstellung, der Verarbeitung, der Lagerung, dem Transport oder der Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für Personalräume von Lebensmittelbetrieben.
-
-### Art. 3 Vollzugsorgane und Aufgaben <a id="art-3"></a>
-
-<sup>1</sup> Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird vollzogen: a. vom Kantonschemiker und den ihm unterstellten Laboratorien, Lebensmittelinspektoren und den vom Regierungsrat allenfalls eingesetzten Lebensmittelkontrolleuren; b. vom Kantonstierarzt und den unterstellten kantonalen und örtlichen Kontrollorganen.
-
-<sup>2</sup> Im jeweiligen Zuständigkeitsbereich fallen insbesondere folgende Aufgaben und Zuständigkeiten an: a. die Durchführung der Kontrolle gemäss den Artikeln 24ff. LMG; b. die Anordnung von Massnahmen gemäss den Artikeln 28–31 LMG; c. die Bewilligungserteilung; d. die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen gemäss Artikel 41 Absatz 2 LMG; e. die Zusammenarbeit mit dem Bund; f. die Information der Oeffentlichkeit gemäss Artikel 43 LMG.
-
-<sup>3</sup> Die Vollzugsorgane der Lebensmittelkontrolle beurteilen die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit und nach Massgabe der Artikel 11 und 21 der kantonalen Bauverordnung[^art_3-1] vom 6. Juni 1989.
-
-<sup>4</sup> Die Laboratorien untersuchen Lebensmittel und Gebrauchsgegenstände.
-
-[^art_3-1]: GS VII B/1/2
-
-### Art. 4 Giftkontrolle <a id="art-4"></a>
-
-Der Kantonschemiker und die ihm unterstellten Organe vollziehen im weiteren die eidgenössischen Vorschriften über den Verkehr mit Giften (Giftgesetz). Sie haben insbesondere folgende Aufgaben: a. Erteilung von Bewilligungen gemäss den Artikeln 8 und 9 des Giftgesetzes;
+## b. den Abschluss von Vereinbarungen über einen gemeinsamen Vollzug der Lebensmittelkontrolle mit anderen Kantonen; c. den Erlass der weiteren notwendigen Vollzugsbestimmungen.
 
 ## VIII A/51/1
 
-b. Durchführung von Kontroll- und Schutzmassnahmen gemäss den Artikeln 14–17 des Giftgesetzes, unter Vorbehalt von Artikel 25 Absatz 1 und Artikel 27 des Giftgesetzes; c. vorschriftsgemässe Entsorgung von Kleinmengen von Giften sowie Bezeichnung von Stellen für die Abnahme von Giften, die unschädlich zu machen sind gemäss Artikel 16 Absatz 2 des Giftgesetzes.
+### 3 Das Departement für Finanzen und Gesundheit (Departement) übt die unmittelbare Aufsicht über den Vollzug der Lebensmittelkontrolle aus. Es ist Rechtsmittelinstanz gegenüber Entscheiden der Lebensmittelkontrolle nach Massgabe der Rechtsschutzbestimmungen dieser Verordnung.
+
+### 4 Das Departement kann aufgrund der eidgenössischen Hygienebestimmungen Richtlinien betreffend die Anforderungen an Räume und Einrichtungen erlassen, die der Herstellung, der Verarbeitung, der Lagerung, dem Transport oder der Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für Personalräume von Lebensmittelbetrieben.
+
+#### Art. 3 Vollzugsorgane und Aufgaben <a id="art-3"></a>
+
+### 1 Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird vollzogen: a. vom Kantonschemiker und den ihm unterstellten Laboratorien, Lebensmittelinspektoren und den vom Regierungsrat allenfalls eingesetzten Lebensmittelkontrolleuren; b. vom Kantonstierarzt und den unterstellten kantonalen und örtlichen Kontrollorganen.
+
+### 2 Im jeweiligen Zuständigkeitsbereich fallen insbesondere folgende Aufgaben und Zuständigkeiten an: a. die Durchführung der Kontrolle gemäss den Artikeln 24ff. LMG; b. die Anordnung von Massnahmen gemäss den Artikeln 28–31 LMG; c. die Bewilligungserteilung; d. die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen gemäss Artikel 41 Absatz 2 LMG; e. die Zusammenarbeit mit dem Bund; f. die Information der Öffentlichkeit gemäss Artikel 43 LMG.
+
+### 3 Die Vollzugsorgane der Lebensmittelkontrolle beurteilen die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit und nach Massgabe der Artikel 11 und 21 der kantonalen Bauverordnung[^3_die_vollzugsorgane_der_lebensmittelkon-1] vom
+
+[^3_die_vollzugsorgane_der_lebensmittelkon-1]: GS VII B/1/2
+
+### 6. Juni 1989.
+
+### 4 Die Laboratorien untersuchen Lebensmittel und Gebrauchsgegenstände.
+
+#### Art. 4 Giftkontrolle Der Kantonschemiker und die ihm unterstellten Organe vollziehen im weiteren die eidgenössischen Vorschriften über den Verkehr mit Giften (Giftgesetz). Sie haben insbesondere folgende Aufgaben: a. Erteilung von Bewilligungen gemäss den Artikeln 8 und 9 des Giftgesetzes; <a id="art-4"></a>
+
+## VIII A/51/1
+
+## b. Durchführung von Kontroll- und Schutzmassnahmen gemäss den Artikeln 14–17 des Giftgesetzes, unter Vorbehalt von Artikel 25 Absatz 1 und Artikel 27 des Giftgesetzes; c. vorschriftsgemässe Entsorgung von Kleinmengen von Giften sowie Bezeichnung von Stellen für die Abnahme von Giften, die unschädlich zu machen sind gemäss Artikel 16 Absatz 2 des Giftgesetzes.
 
 ### Art. 5 Abgrenzung zwischen den kantonalen Zuständigkeiten <a id="art-5"></a>
 
-<sup>1</sup> Der Kantonschemiker leitet die Lebensmittelkontrolle, soweit sie nicht dem Kantonstierarzt übertragen ist.
+### 1 Der Kantonschemiker leitet die Lebensmittelkontrolle, soweit sie nicht dem Kantonstierarzt übertragen ist.
 
-<sup>2</sup> Der Kantonstierarzt leitet die Lebensmittelkontrolle im Bereich der Tierhaltung, der Schlacht- und der Fleischverarbeitungsbetriebe. Das Kantonale Laboratorium steht ihm, soweit möglich, für Untersuchungen zur Verfügung.
+### 2 Der Kantonstierarzt leitet die Lebensmittelkontrolle im Bereich der Tierhaltung, der Schlacht- und der Fleischverarbeitungsbetriebe. Das Kantonale Laboratorium steht ihm, soweit möglich, für Untersuchungen zur Verfügung.
 
-<sup>3</sup> Der Kantonschemiker und der Kantonstierarzt koordinieren ihre Vollzugstätigkeit. Der Kantonstierarzt koordiniert im weiteren die Tätigkeit der Fleischkontrolleure.
+### 3 Der Kantonschemiker und der Kantonstierarzt koordinieren ihre Vollzugstätigkeit. Der Kantonstierarzt koordiniert im weiteren die Tätigkeit der Fleischkontrolleure.
 
-### Art. 6 Information über Trinkwasser <a id="art-6"></a>
+#### Art. 6 Information über Trinkwasser Die Betreiber von Gemeindewasserversorgungen und öffentlichen Wasserkorporationen informieren die Bevölkerung jährlich mindestens einmal über die Qualität des Trinkwassers. <a id="art-6"></a>
 
-Die Betreiber von Gemeindewasserversorgungen und öffentlichen Wasserkorporationen informieren die Bevölkerung jährlich mindestens einmal über die Qualität des Trinkwassers.
+#### Art. 7 Pilzkontrolle Der Regierungsrat kann Pilzkontrolleure für die Durchführung der amtlichen Pilzkontrolle bestellen. <a id="art-7"></a>
 
-### Art. 7 Pilzkontrolle <a id="art-7"></a>
+#### Art. 8 Untersuchungshandlungen Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsorganen sinngemäss die Befugnisse der gerichtlichen Polizei im Sinne der Kantonalen Strafprozessordnung[^art_8-1] zu. Namentlich untersuchen sie strafbare Handlungen <a id="art-8"></a>
 
-Der Regierungsrat kann Pilzkontrolleure für die Durchführung der amtlichen Pilzkontrolle bestellen.
+[^art_8-1]: GS III F/1 7.5.2006–30/31
 
-### Art. 8 Untersuchungshandlungen <a id="art-8"></a>
-
-Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsorganen sinngemäss die Befugnisse der gerichtlichen Polizei im Sinne der Kantonalen Strafprozessordnung[^art_8-1] zu. Namentlich untersuchen sie strafbare Handlungen im Bereich der Lebensmittel- und Giftgesetzgebung, sammeln die Beweismittel und verzeigen der Widerhandlung verdächtige Personen beim Richter. Sofern erforderlich, können sie die Mitwirkung der Polizei beanspruchen.
-
-[^art_8-1]: GS III F/1 1.7.1996–21
+## im Bereich der Lebensmittel- und Giftgesetzgebung, sammeln die Beweismittel und verzeigen der Widerhandlung verdächtige Personen beim Richter. Sofern erforderlich, können sie die Mitwirkung der Polizei beanspruchen.
 
 ## VIII A/51/1
 
@@ -97,50 +99,44 @@ Bei der Erfüllung ihrer Vollzugsaufgaben kommen den Vollzugsorganen sinngemäss
 
 ### Art. 9 Umfang <a id="art-9"></a>
 
-<sup>1</sup> Die kantonalen Vollzugsorgane erheben für ihre Vollzugstätigkeit Gebühren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
+### 1 Die kantonalen Vollzugsorgane erheben für ihre Vollzugstätigkeit Gebühren, soweit das eidgenössische Lebensmittelrecht dies zulässt.
 
-<sup>2</sup> Der Regierungsrat erlässt hierüber einen Gebührentarif[^art_9-1].
+### 2 Der Regierungsrat erlässt hierüber einen Gebührentarif[^2_der_regierungsrat_erlässt_hierüber_ein-1].
 
-[^art_9-1]: GS VIII A/51/4
+[^2_der_regierungsrat_erlässt_hierüber_ein-1]: GS VIII A/51/4
 
-### Art. 10 Entschädigung für Proben <a id="art-10"></a>
+#### Art. 10 Entschädigung für Proben <a id="art-10"></a>
 
-<sup>1</sup> Auf Gesuch hin werden dem Betroffenen nicht beanstandete Proben gemäss Artikel 25 Absatz 4 LMG zum Ankaufswert vom Kanton vergütet, sofern sie den vom Bundesrat festgelegten Mindestwert erreichen.
+### 1 Auf Gesuch hin werden dem Betroffenen nicht beanstandete Proben gemäss Artikel 25 Absatz 4 LMG zum Ankaufswert vom Kanton vergütet, sofern sie den vom Bundesrat festgelegten Mindestwert erreichen.
 
-<sup>2</sup> Der Vergütungsanspruch erlischt ein Jahr nach Zustellung des Untersuchungsberichtes.
+### 2 Der Vergütungsanspruch erlischt ein Jahr nach Zustellung des Untersuchungsberichtes.
 
 ## D. Rechtsschutz
 
-### Art. 11 Einsprache <a id="art-11"></a>
-
-Gegen Verfügungen über Massnahmen gemäss den Artikeln 28–30 LMG resp. Artikel 41 Fleischhygieneverordnung kann innert fünf Tagen beim Kantonschemiker oder beim Kantonstierarzt schriftlich Einsprache erhoben werden.
+### Art. 11 Einsprache Gegen Verfügungen über Massnahmen gemäss den Artikeln 28–30 LMG resp. Artikel 41 Fleischhygieneverordnung kann innert fünf Tagen beim Kantonschemiker oder beim Kantonstierarzt schriftlich Einsprache erhoben werden. <a id="art-11"></a>
 
 ### Art. 12 Beschwerde <a id="art-12"></a>
 
-<sup>1</sup> Gegen Einspracheentscheide gemäss Artikel 11 und gegen Verfügungen, gegen welche eine Einsprache nicht zulässig ist, kann schriftlich und begründet bei der Sanitätsdirektion eine Beschwerde eingereicht werden. Die Rechtsmittelfristen betragen: a. zehn Tage gegen Einspracheentscheide im Rahmen der Lebensmittelkontrolle; b. fünf Tage gegen Einspracheentscheide im Rahmen der Fleischkontrolle; c. 30 Tage gegen Verfügungen im Rahmen des Vollzugs der Giftkontrolle.
+### 1 Gegen Einspracheentscheide gemäss Artikel 11 und gegen Verfügungen, gegen welche eine Einsprache nicht zulässig ist, kann schriftlich und begründet beim Departement eine Beschwerde eingereicht werden. Die Rechtsmittelfristen betragen: a. zehn Tage gegen Einspracheentscheide im Rahmen der Lebensmittelkontrolle; b. fünf Tage gegen Einspracheentscheide im Rahmen der Fleischkontrolle; c. 30 Tage gegen Verfügungen im Rahmen des Vollzugs der Giftkontrolle.
 
-<sup>2</sup> Beschwerdeentscheide der Sanitätsdirektion unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht. Die Beschwerdefristen richten sich nach Absatz 1, resp. Artikel 55 LMG.
+### 2 Beschwerdeentscheide des Departements unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht. Die Beschwerdefristen richten sich nach Absatz 1, resp. Artikel 55 LMG.
 
 ## VIII A/51/1
 
-### Art. 13 Strafverfolgung <a id="art-13"></a>
+### Art. 13 Strafverfolgung Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen ist – unter Vorbehalt von Artikel 8 – Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der Strafprozessordnung. <a id="art-13"></a>
 
-Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen ist – unter Vorbehalt von Artikel 8 – Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der Strafprozessordnung.
+## E. Übergangs- und Schlussbestimmungen
 
-## E. Uebergangs- und Schlussbestimmungen
+### Art. 14 Altrechtliche Vollzugsorgane Die Funktion der Ortsexperten wird per 31. Dezember 1995 aufgehoben. <a id="art-14"></a>
 
-### Art. 14 Altrechtliche Vollzugsorgane <a id="art-14"></a>
+### Art. 15 Aufhebung von Erlassen Die folgenden Erlasse werden aufgehoben: a. Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, erlassen vom Landrat am <a id="art-15"></a>
 
-Die Funktion der Ortsexperten wird per 31. Dezember 1995 aufgehoben.
+### 23. April 1930 (LB 5 365); b. Beschluss über die Zusammenarbeit des glarnerischen Lebensmittelinspektorates mit dem Kantonalen Laboratorium St. Gallen, erlassen vom Landrat am 2. März 1977; c. Vollziehungsbestimmungen zur eidgenössischen Verordnung betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, erlassen vom Regierungsrat am 13. Oktober 1938; d. Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften über den Verkehr mit Giften vom 4. Dezember 1972.
 
-### Art. 15 Aufhebung von Erlassen <a id="art-15"></a>
+#### Art. 16 Inkrafttreten Diese Verordnung tritt am 1. Januar 1996 in Kraft. <a id="art-16"></a>
 
-Die folgenden Erlasse werden aufgehoben: a. Vollziehungsverordnung zum Bundesgesetz betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, erlassen vom Landrat am
+Änderungen des Gesetzes:
 
-- 23. April 1930 (LB 5 365);
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 
-b. Beschluss über die Zusammenarbeit des glarnerischen Lebensmittelinspektorates mit dem Kantonalen Laboratorium St. Gallen, erlassen vom Landrat am 2. März 1977; c. Vollziehungsbestimmungen zur eidgenössischen Verordnung betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen, erlassen vom Regierungsrat am 13. Oktober 1938; d. Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften über den Verkehr mit Giften vom 4. Dezember 1972.
-
-### Art. 16 Inkrafttreten <a id="art-16"></a>
-
-Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+(GS II A/3/2): Art. 2 Abs. 3 und 4, 12 in Kraft ab LG 2006
