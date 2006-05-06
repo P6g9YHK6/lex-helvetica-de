@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [I F/1](I%20F-1%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md) | Gesetz über den Schutz von Personendaten | Datenschutzgesetz | 2003-01-01 | 2003-01-01 |
+| [I F/1](I%20F-1%20Gesetz%20%C3%BCber%20den%20Schutz%20von%20Personendaten%20%28Datenschutzgesetz%29.md) | Gesetz über den Schutz von Personendaten | Datenschutzgesetz | 2003-01-01 | 2006-05-07 |
 | [I F/2](I%20F-2%20Datenschutzverordnung%20%28VIDAG%29.md) | Datenschutzverordnung | VIDAG | 2003-07-01 | 2003-07-01 |
