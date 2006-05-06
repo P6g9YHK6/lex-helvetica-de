@@ -1,0 +1,73 @@
+---
+canton: "GL"
+nr: "IX B/25/8"
+title: "Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
+link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.25.8"
+version_date: "2006-05-07"
+type: "Verordnung"
+adopted: "2006-03-21"
+in_force_since: "2006-05-07"
+source_format: "lexwork"
+---
+
+# Vollzugsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
+
+Vom 21.03.2006 (Stand 07.05.2006)
+
+Der Regierungsrat,
+
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1] und die Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe[^preamble-2],
+
+verordnet:
+
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [IX B/25/7](https://gesetze.gl.ch/data/IX-B.25.7/de)
+
+## Art. 1 Departement Sicherheit und Justiz <a id="art-1"></a>
+
+<sup>1</sup> Zuständiges Departement im Sinne der Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe ist das Departement Sicherheit und Justiz. Es informiert über die ihm von den Justizbehörden zur Kenntnis gebrachten Strafurteile die im betreffenden Sachbereich zuständige Verwaltungsbehörde.
+
+## Art. 2 Hauptabteilung Justiz <a id="art-2"></a>
+
+<sup>1</sup> Die Hauptabteilung Justiz hat folgende Zuständigkeiten:
+
+- a. sie erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken;
+- b. sie legt die Standorte der Sprengmittelverkaufslager fest;
+- c. sie ist zuständige Instanz im Sinne von Artikel 35 des Sprengstoffgesetzes und widerruft oder entzieht Bewilligungen gemäss Artikel 41 der eidgenössischen Sprengstoffverordnung;
+- d. sie entzieht Sprengausweise gemäss Artikel 60 der eidgenössischen Sprengstoffverordnung.
+
+## Art. 3 Kantonspolizei <a id="art-3"></a>
+
+<sup>1</sup> Die Kantonspolizei hat folgende Zuständigkeiten:
+
+- a. sie stellt Zuverlässigkeitsbescheinigungen für die Zulassung zu Sprengkursen und -prüfungen aus;
+- b. sie führt Prüfungen für den Erwerb von Sprengausweisen durch, sofern dafür nicht geeignete Organisationen der Wirtschaft zur Verfügung stehen;
+- c. sie gibt Erwerbsscheine für Sprengmittel und pyrotechnische Gegenstände für land- und forstwirtschaftliche, technische und industrielle Zwecke ab;
+- d. sie überwacht insbesondere Herstellung, Verkauf, Lagerung, Verwendung, Sicherung und Vernichtung von Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken;
+- e. sie führt unangemeldete Kontrollen der Baustellen sowie der Buchführung von Verkäufern und Grossverbrauchern durch.
+
+## Art. 4 Gesuche <a id="art-4"></a>
+
+<sup>1</sup> Bewilligungsgesuche für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken sind schriftlich an die Hauptabteilung Justiz zu richten.
+
+<sup>2</sup> Gesuche zum Erwerb von Sprengmitteln und pyrotechnischen Gegenständen sind vierfach mit besonderem Formular «Erwerbsschein für Sprengmittel» bzw. «Erwerbsschein für pyrotechnische Gegenstände» an die Kantonspolizei zu senden, bei der die Formulare bezogen werden können.
+
+<sup>3</sup> Gesuche um Abgabe einer Zuverlässigkeitsbescheinigung für den Besuch von Sprengkursen und -prüfungen sind frühzeitig mittels amtlichen Formulars an die Kantonspolizei zu richten, bei der die Formulare bezogen werden können.
+
+## Art. 5 Fachstelle für Brandschutz und Feuerwehr <a id="art-5"></a>
+
+<sup>1</sup> Die Fachstelle für Brandschutz und Feuerwehr ist nach Massgabe der Vollzugsverordnung zum Brandschutzgesetz[^art_5-1] zuständig zur Bewilligung und Überwachung von Verkauf und Lagerung von pyrotechnischen Gegenständen zu Vergnügungszwecken im Sinne von Artikel 44 des Sprengstoffgesetzes. Sie informiert über die erteilten Bewilligungen die betroffenen Gemeinden.
+
+[^art_5-1]: GS [V C/1/3](https://gesetze.gl.ch/data/V-C.1.3/de)
+
+## Art. 6 Inkrafttreten <a id="art-6"></a>
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+SBE IX/7 403
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/7 403 |
