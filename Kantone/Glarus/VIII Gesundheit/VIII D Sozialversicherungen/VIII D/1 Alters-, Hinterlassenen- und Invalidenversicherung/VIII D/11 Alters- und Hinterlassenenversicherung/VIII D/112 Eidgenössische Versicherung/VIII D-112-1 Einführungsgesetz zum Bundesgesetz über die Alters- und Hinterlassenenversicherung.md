@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII D/112/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.112.1"
-version_date: "2002-07-01"
+version_date: "2006-05-07"
 type: "Gesetz"
 adopted: "2011-05-01"
 in_force_since: "2002-07-01"
@@ -26,79 +26,61 @@ Kanton Glarus
 
 ### Rechtsform
 
-#### Art. 1 <a id="art-1"></a>
-
-Unter der Bezeichnung «Kantonale Ausgleichskasse Glarus» wird eine selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit errichtet.
+#### Art. 1 Unter der Bezeichnung «Kantonale Ausgleichskasse Glarus» wird eine selbständige öffentliche Anstalt mit eigener Rechtspersönlichkeit errichtet. <a id="art-1"></a>
 
 ### Hauptsitz und Zweigstellen
 
-#### Art. 2 <a id="art-2"></a>
-
-Die Ausgleichskasse besteht aus einem Hauptsitz in Glarus und Zweigstellen in den Gemeinden.
+#### Art. 2 Die Ausgleichskasse besteht aus einem Hauptsitz in Glarus und Zweigstellen in den Gemeinden. <a id="art-2"></a>
 
 ### Obliegenheiten
 
-#### Art. 3 <a id="art-3"></a>
-
-<sup>1</sup> Der Ausgleichskasse werden die ihr nach den bundesrätlichen Vorschriften über die Alters- und Hinterlassenenversicherung zukommenden Aufgaben übertragen.
-
-<sup>2</sup> In Uebereinstimmung mit Artikel 63 Absätze 3 und 4 des Bundesgesetzes können ihr neben der Durchführung a. des Wehrmannsschutzes; b. der landwirtschaftlichen Beihilfeordnung weitere Aufgaben übertragen werden.
+#### Art. 3 1 Der Ausgleichskasse werden die ihr nach den bundesrätlichen Vorschriften über die Alters- und Hinterlassenenversicherung zukommenden Aufgaben übertragen. 2 In Übereinstimmung mit Artikel 63 Absätze 3 und 4 des Bundesgesetzes können ihr neben der Durchführung a. des Wehrmannsschutzes; b. der landwirtschaftlichen Beihilfeordnung weitere Aufgaben übertragen werden. <a id="art-3"></a>
 
 ### Kassenorgane
 
-#### Art. 4 <a id="art-4"></a>
-
-Die Organe der Ausgleichskasse sind: a. der Kassenleiter; b. die Zweigstellenleiter; c. die interne Revisionsstelle.
+#### Art. 4 Die Organe der Ausgleichskasse sind: a. der Kassenleiter; b. die Zweigstellenleiter; c. die interne Revisionsstelle. <a id="art-4"></a>
 
 ### Aufsicht
 
-#### Art. 5 <a id="art-5"></a>
-
-Die Aufsicht über die kantonale Ausgleichskasse wird vom Regierungsrat und einer von ihm zu bezeichnenden Direktion ausgeübt.
+#### Art. 5 Die Aufsicht über die kantonale Ausgleichskasse wird vom Regierungsrat und einem von ihm zu bezeichnenden Departement ausgeübt. <a id="art-5"></a>
 
 ## VIII D/112/1
 
 ### Kassenleiter und übriges Personal
 
-#### Art. 6* <a id="art-6"></a>
-
-<sup>1</sup> Der Kassenleiter ist mit der Geschäftsführung der Ausgleichskasse betraut und vertritt diese im Umfang seiner Befugnisse nach aussen. Seine Aufgaben und Befugnisse werden in der Vollziehungsverordnung[^art_6-1] geregelt. Ihm wird das notwendige Personal beigegeben.
-
-<sup>2</sup> Der Kassenleiter und das übrige Personal werden durch den Regierungsrat gewählt.
-
-<sup>3</sup> Die Dienstverhältnisse und Besoldungen richten sich nach dem Personalgesetz[^art_6-2] und nach der Verordnung über die Besoldungen der Staatsbediensteten[^art_6-3].
+#### Art. 6* 1 Der Kassenleiter ist mit der Geschäftsführung der Ausgleichskasse betraut und vertritt diese im Umfang seiner Befugnisse nach aussen. Seine Aufgaben und Befugnisse werden in der Vollziehungsverordnung[^art_6-1] geregelt. Ihm wird das notwendige <a id="art-6"></a>
 
 [^art_6-1]: GS VIII D/112/2
-[^art_6-2]: GS II A/6/1
-[^art_6-3]: GS II C/2/1
+
+## Personal beigegeben. 2 Der Kassenleiter und das übrige Personal werden durch den Regierungsrat gewählt.[^personal_beigegeben-1]
+
+[^personal_beigegeben-1]: Wahlzuständigkeit ab 1. Juli 2002 gemäss Personalgesetz und Personalverordnung
+
+## 3 Die Dienstverhältnisse und Besoldungen richten sich nach dem Personalgesetz[^3_die_dienstverhältnisse_und_besoldungen-1] und nach der Verordnung über die Besol-
+
+[^3_die_dienstverhältnisse_und_besoldungen-1]: GS II A/6/1
+
+## dungen der Angestellten des Kantons[^dungen_der_angestellten_des_kantons4-1].
+
+[^dungen_der_angestellten_des_kantons4-1]: GS II C/2/1
 
 ### Zweigstellen
 
-#### Art. 7 <a id="art-7"></a>
-
-<sup>1</sup> In jeder Gemeinde des Kantons ist eine Zweigstelle zu errichten.
-
-<sup>2</sup> Die Zweigstellenleiter werden vom Regierungsrat auf Vorschlag des Gemeinderates gewählt.
-
-<sup>3</sup> Aufgaben und Befugnisse werden in der Vollziehungsverordnung umschrieben.
+#### Art. 7 1 In jeder Gemeinde des Kantons ist eine Zweigstelle zu errichten. 2 Die Zweigstellenleiter werden vom Regierungsrat auf Vorschlag des Gemeinderates gewählt. 3 Aufgaben und Befugnisse werden in der Vollziehungsverordnung umschrieben. <a id="art-7"></a>
 
 ### Revision und Kontrolle
 
-#### Art. 8 <a id="art-8"></a>
-
-Die Revision der Ausgleichskasse und der Zweigstellen sowie die Kontrolle der Arbeitgeber werden nach Massgabe der bundesrechtlichen Vorschriften durch die Vollziehungsverordnung geregelt.
+#### Art. 8 Die Revision der Ausgleichskasse und der Zweigstellen sowie die Kontrolle der Arbeitgeber werden nach Massgabe der bundesrechtlichen Vorschriften durch die Vollziehungsverordnung geregelt. <a id="art-8"></a>
 
 ### Erlass der Beiträge
 
-### Uebertragung der Beitragspflicht auf Kanton und Gemeinde
+### Übertragung der Beitragspflicht auf Kanton und Gemeinde
 
-#### Art. 9 <a id="art-9"></a>
+#### Art. 9 1 Beitragserlassgesuche von Versicherten sind von den Zweigstellen dem Gemeinderat zur Vernehmlassung vorzulegen. Über das Erlassbegehren entscheidet die kantonale Ausgleichskasse. 2 Anstelle des zugunsten des Versicherten erlassenen Beitrages tritt der monatliche Mindestbeitrag[^art_9-1] von 1 Franken. Er wird zu <a id="art-9"></a>
 
-<sup>1</sup> Beitragserlassgesuche von Versicherten sind von den Zweigstellen dem Gemeinderat zur Vernehmlassung vorzulegen. Ueber das Erlassbegehren entscheidet die kantonale Ausgleichskasse.
+[^art_9-1]: Betreffend Höhe des Mindestbeitrages s. AHVG.
 
-<sup>2</sup> Anstelle des zugunsten des Versicherten erlassenen Beitrages tritt der monatliche Mindestbeitrag[^art_9-1] von 1 Franken. Er wird zu zwei Dritteln vom Kanton und zu einem Drittel von den Wohnsitzgemeinden getragen.
-
-[^art_9-1]: Betreffend Höhe des Mindestbeitrages verweisen wir auf die Ansätze gemäss AHVG.
+## zwei Dritteln vom Kanton und zu einem Drittel von den Wohnsitzgemeinden getragen.
 
 ## VIII D/112/1
 
@@ -108,60 +90,38 @@ Die Revision der Ausgleichskasse und der Zweigstellen sowie die Kontrolle der Ar
 
 ### b. Gemeindezweigstellen
 
-#### Art. 10 <a id="art-10"></a>
-
-<sup>1</sup> Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbständigerwerbenden und Nichterwerbstätigen besondere Beiträge nach Massgabe der Bundesvorschriften. Soweit die Verwaltungskostenbeiträge nach Abzug der den Gemeinden zustehenden Entschädigungen für die Deckung der Verwaltungskosten der Ausgleichskasse nicht ausreichen, hat der Kanton für den Ausfall aufzukommen.
-
-<sup>2</sup> Die Ausgleichskasse vergütet den Gemeinden Verwaltungskostenbeiträge. Art und Höhe der Vergütung werden durch den Regierungsrat festgelegt.
+#### Art. 10 1 Zur Deckung der Verwaltungskosten erhebt die Ausgleichskasse von den ihr angeschlossenen Arbeitgebern, Selbstständigerwerbenden und Nichterwerbstätigen besondere Beiträge nach Massgabe der Bundesvorschriften. Soweit die Verwaltungskostenbeiträge nach Abzug der den Gemeinden zustehenden Entschädigungen für die Deckung der Verwaltungskosten der Ausgleichskasse nicht ausreichen, hat der Kanton für den Ausfall aufzukommen. 2 Die Ausgleichskasse vergütet den Gemeinden Verwaltungskostenbeiträge. Art und Höhe der Vergütung werden durch den Regierungsrat festgelegt. <a id="art-10"></a>
 
 ## II. Rechtsschutz
 
 ### Verwaltungsgerichtsbeschwerde
 
-#### Art. 11* <a id="art-11"></a>
-
-<sup>1</sup> Gegen Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen beim Verwaltungsgericht Beschwerde führen.
-
-<sup>2</sup> Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des Rentenansprechers zu.
+#### Art. 11* 1 Gegen Verfügungen der Ausgleichskassen kann der Betroffene binnen 30 Tagen beim Verwaltungsgericht Beschwerde führen. 2 Das Recht zur Beschwerdeführung steht auch den Blutsverwandten in auf- und absteigender Linie und den Geschwistern des Rentenansprechers zu. <a id="art-11"></a>
 
 ### Strafverfahren
 
-#### Art. 12 <a id="art-12"></a>
-
-<sup>1</sup> Widerhandlungen gegen das Bundesgesetz und die Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet.
-
-<sup>2</sup> Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden.
+#### Art. 12 1 Widerhandlungen gegen das Bundesgesetz und die Ausführungserlasse werden durch die ordentlichen Strafverfolgungs-, Strafgerichts- und Strafvollzugsbehörden geahndet. 2 Alle Urteile, Strafentscheide und Einstellungsbeschlüsse sind in vollständiger schriftlicher Ausfertigung der Bundesanwaltschaft zuhanden des Bundesrates kostenlos einzusenden. <a id="art-12"></a>
 
 ### Rückgriffsrecht
 
-#### Art. 13 <a id="art-13"></a>
-
-Wird der Kanton vom Bund für die Deckung von Schäden belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu.
+#### Art. 13 Wird der Kanton vom Bund für die Deckung von Schäden belangt, so steht ihm das Rückgriffsrecht gegenüber den Fehlbaren zu. <a id="art-13"></a>
 
 ## III. Finanzierung
 
 ### Kostenteilung zwischen Kanton und
 
-#### Art. 14 <a id="art-14"></a>
-
-<sup>1</sup> Die alljährlich wiederkehrenden Leistungen des Kantons an den Bund werden zu zwei Dritteln vom Kanton, zu einem Drittel von den Gemeinden getragen.
+#### Art. 14* 1 Die alljährlich wiederkehrenden Leistungen des Kantons an den Bund werden zu zwei Dritteln vom Kanton, zu einem Drittel von den Gemeinden getragen. <a id="art-14"></a>
 
 ## VIII D/112/1
 
-<sup>2</sup> Der auf die Ortsgemeinden entfallende Anteil wird aufgrund der Wohnbevölkerung bei der letzten eidgenössischen Volkszählung berechnet.
+## 2 Der auf die Ortsgemeinden entfallende Anteil wird aufgrund der aktuellsten mittleren Einwohnerzahl berechnet.
 
 ## IV. Schlussbestimmungen
 
 ### Vollziehungsverordnung
 
-#### Art. 15 <a id="art-15"></a>
-
-Der Landrat erlässt eine Vollziehungsverordnung.
+#### Art. 15 Der Landrat erlässt eine Vollziehungsverordnung. <a id="art-15"></a>
 
 ### Inkraftsetzung
 
-#### Art. 16 <a id="art-16"></a>
-
-<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat rückwirkend auf den 1. Januar 1948 in Kraft.
-
-<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+#### Art. 16 1 Dieses Gesetz tritt unter dem Vorbehalt der Genehmigung durch den Bundesrat rückwirkend auf den 1. Januar 1948 in Kraft. 2 Der Regierungsrat wird mit dem Vollzug beauftragt. <a id="art-16"></a>
