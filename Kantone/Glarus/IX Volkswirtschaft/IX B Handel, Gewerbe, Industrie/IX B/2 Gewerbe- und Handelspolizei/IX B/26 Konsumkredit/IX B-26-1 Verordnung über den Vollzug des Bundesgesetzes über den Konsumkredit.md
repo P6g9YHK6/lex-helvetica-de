@@ -3,50 +3,36 @@ canton: "GL"
 nr: "IX B/26/1"
 title: "Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-B.26.1"
-version_date: "2004-01-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2004-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Vollzugsverordnung zum Bundesgesetz über den Konsumkredit
 
-# IX B/26/1
-
-2003
-
-## Vollziehungsverordnung zum Bundesgesetz über den Konsumkredit
-
-(Vollziehungsverordnung zum Konsumkreditgesetz)
-
-(Vom 10. Juni 2003)
+Vom 10.06.2003 (Stand 07.05.2006)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollziehungsverordnung_zum_bundesgesetz_-1], Artikel 39 des Bundesgesetzes vom 23. März 2001 über den Konsumkredit (KKG) und die Bundesverordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG),
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^preamble-1], Artikel 39 des Bundesgesetzes vom 23. März 2001 über den Konsumkredit (KKG) und die Bundesverordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG),
 
 verordnet:
 
-[^vollziehungsverordnung_zum_bundesgesetz_-1]: GS I A/1/1 1.7. 2003–28
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
 
-### Art. 1 <a id="art-1"></a>
+## Art. 1 Sachlicher Geltungsbereich <a id="art-1"></a>
 
-Sachlicher Geltungsbereich
+<sup>1</sup> Unter den Begriff Konsumkredit fallen sämtliche gemäss KKG definierten Kreditverträge, unter Beachtung der Vorbehalte gemäss Artikel 7 KKG.
 
-Unter den Begriff Konsumkredit fallen sämtliche gemäss KKG definierten Kreditverträge, unter Beachtung der Vorbehalte gemäss Artikel 7 KKG.
+## Art. 2 Zuständigkeiten <a id="art-2"></a>
 
-### Art. 2 <a id="art-2"></a>
+<sup>1</sup> Die Aufsicht über den Vollzug der Bundesvorschriften über den Konsumkredit obliegt dem Departement Volkswirtschaft und Inneres.
 
-Zuständigkeit
+<sup>2</sup> Der Vollzug, insbesondere die Durchführung der Bewilligungsverfahren, die Kontrolle über die Einhaltung der Bewilligungsvoraussetzungen, obliegt der Abteilung Arbeit.
 
-<sup>1</sup> Zuständig für den Vollzug der Bundesvorschriften über den Konsumkredit ist die Direktion des Innern.
-
-<sup>2</sup> Die Durchführung im Einzelnen, insbesondere die Kontrolle über die Einhaltung von Gesetz und Verordnung sowie die Erteilung der in die Zuständigkeit des Kantons fallenden Bewilligungen, namentlich die Gewährung und Vermittlung von Konsumkrediten, obliegt dem kantonalen Arbeitsamt.
-
-### Art. 3 <a id="art-3"></a>
-
-Bewilligungspflicht
+## Art. 3 Bewilligungspflicht <a id="art-3"></a>
 
 <sup>1</sup> Die Gewährung wie die Vermittlung von Konsumkrediten bedürfen einer Bewilligung.
 
@@ -54,64 +40,57 @@ Bewilligungspflicht
 
 <sup>3</sup> Die Voraussetzungen zur Erlangung einer Bewilligung sind abschliessend in Artikel 40 KKG und den Artikeln 4–7 VKKG umschrieben.
 
-### Art. 4 <a id="art-4"></a>
+## Art. 4 Bewilligungsverfahren <a id="art-4"></a>
 
-Bewilligungsverfahren
+<sup>1</sup> Wer eine Bewilligung benötigt, hat bei der Abteilung Arbeit ein Gesuch einzureichen. Das Gesuch hat zu enthalten:
 
-<sup>1</sup> Wer eine Bewilligung benötigt, hat beim kantonalen Arbeitsamt ein Gesuch einzureichen. Das Gesuch hat zu enthalten: a. Name und Vorname; b. Geburtsdatum;
+- a. Name und Vorname;
+- b. Geburtsdatum;
+- c. Heimatort oder bei ausländischen Gesuchstellerinnen und Gesuchstellern Staatsangehörigkeit;
+- d. Wohnadresse;
+- e. Geschäftsdomizil und Firma (Name des Geschäfts).
 
-## IX B/26/1
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-c. Heimatort oder bei ausländischen Gesuchstellerinnen und Gesuchstellern Staatsangehörigkeit; d. Wohnadresse; e. Geschäftsdomizil und Firma (Name des Geschäfts).
+- a. ein Auszug aus dem Zentralstrafregister;
+- b. ein Auszug aus dem Betreibungsregister;
+- c. ein Auszug aus dem Handelsregister;
+- d. der Nachweis der fachlichen Voraussetzungen im Sinne von Artikel 6 VKKG.
 
-<sup>2</sup> Dem Gesuch sind beizulegen: a. ein Auszug aus dem Zentralstrafregister; b. ein Auszug aus dem Betreibungsregister; c. ein Auszug aus dem Handelsregister; d. der Nachweis der fachlichen Voraussetzungen im Sinne von Artikel 6 VKKG.
+<sup>3</sup> Die Abteilung Arbeit führt jährlich eine Prüfung im Sinne von Artikel 6 Buchstabe b VKKG durch. Die Termine sind mindestens vier Wochen im Voraus im Amtsblatt zu publizieren.
 
-<sup>3</sup> Das kantonale Arbeitsamt führt jährlich eine Prüfung im Sinne von Artikel 6 Buchstabe b VKKG durch. Die Termine sind mindestens vier Wochen im Voraus im Amtsblatt zu publizieren.
-
-### Art. 5 <a id="art-5"></a>
-
-Bewilligung
+## Art. 5 Bewilligung <a id="art-5"></a>
 
 <sup>1</sup> Die Bewilligung ist auf fünf Jahre befristet.
 
 <sup>2</sup> Vor Ablauf der Bewilligungsdauer kann das Gesuch um Erneuerung gestellt werden. Das Gesuch hat die gleichen Angaben und Beweismittel zu enthalten wie das Erstgesuch.
 
-<sup>3</sup> Das kantonale Arbeitsamt entzieht die Bewilligung, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder die Bewilligung mit falschen Angaben erschlichen wurde sowie bei schweren Verstössen gegen die Konsumkreditvorschriften. In leichteren Fällen kann anstelle des Entzugs die Bewilligung mit Auflagen verbunden werden.
+<sup>3</sup> Die Abteilung Arbeit entzieht die Bewilligung, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind oder die Bewilligung mit falschen Angaben erschlichen wurde sowie bei schweren Verstössen gegen die Konsumkreditvorschriften. In leichteren Fällen kann anstelle des Entzugs die Bewilligung mit Auflagen verbunden werden.
 
-### Art. 6 <a id="art-6"></a>
-
-Gebühren
+## Art. 6 Gebühren <a id="art-6"></a>
 
 <sup>1</sup> Die Gebühren richten sich nach der Verordnung über amtliche Kosten im Verwaltungsverfahren und in der Verwaltungsrechtspflege[^art_6-1].
 
 <sup>2</sup> Bei Gesuchseinreichung ist ein Kostenvorschuss von 500 Franken zu leisten.
 
-[^art_6-1]: GS III G/2
+[^art_6-1]: GS [III G/2](https://gesetze.gl.ch/data/III-G.2/de)
 
-### Art. 7 <a id="art-7"></a>
+## Art. 7 Bekanntmachung <a id="art-7"></a>
 
-Bekanntmachung
+<sup>1</sup> Erteilung, Erneuerung sowie Entzug einer Bewilligung werden im Amtsblatt veröffentlicht.
 
-Erteilung, Erneuerung sowie Entzug einer Bewilligung werden im Amtsblatt veröffentlicht.
+## Art. 8 Rechtsschutz <a id="art-8"></a>
 
-## IX B/26/1
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_8-1].
 
-### Art. 8 <a id="art-8"></a>
+[^art_8-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
-Rechtsschutz
+## Art. 9 Strafbestimmung <a id="art-9"></a>
 
-Gegen die auf Grund dieser Vollziehungsverordnung erlassenen Verfügungen kann innert 30 Tagen beim Regierungsrat gemäss Verwaltungsrechtspflegegesetz[^art_8-1] Beschwerde erhoben werden.
+<sup>1</sup> Widerhandlungen gegen das KKG, die VKKG und diese Vollziehungsverordnung werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
 
-[^art_8-1]: GS III G/1 1.7. 2003–28
+## Art. 10 Inkrafttreten <a id="art-10"></a>
 
-### Art. 9 <a id="art-9"></a>
+<sup>1</sup> Diese Vollzugsverordnung tritt auf den 1. Januar 2004 in Kraft.
 
-Strafbestimmung
-
-Widerhandlungen gegen das KKG, die VKKG und diese Vollziehungsverordnung werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
-
-### Art. 10 <a id="art-10"></a>
-
-Inkrafttreten
-
-Diese Vollziehungsverordnung tritt auf den 1. Januar 2004 in Kraft.
+SBE VIII/8 472
