@@ -1,0 +1,92 @@
+---
+canton: "GL"
+nr: "III B/5/2"
+title: "Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung"
+short: "Kantonale Zivilstandsverordnung"
+link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.5.2"
+version_date: "2006-05-07"
+type: "Dekret"
+adopted: "2006-01-10"
+in_force_since: "1988-02-19"
+source_format: "lexwork"
+---
+
+# Vollzugsverordnung zur eidgenössischen Zivilstandsverordnung
+
+(Kantonale Zivilstandsverordnung)
+
+Vom 10.01.2006 (Stand 07.05.2006)
+
+Der Regierungsrat,
+
+gestützt auf die Artikel 39ff. und 103 des Schweizerischen Zivilgesetzbuches in Verbindung mit der eidgenössischen Zivilstandsverordnung sowie die Artikel 29 Absatz 3 und 32 Absatz 1 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus (EG ZGB)[^preamble-1],
+
+verordnet:
+
+[^preamble-1]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
+
+## 1. Allgemeine Bestimmungen
+
+### Art. 1 <a id="art-1"></a>
+
+<sup>1</sup> Diese Verordnung vollzieht das Bundesrecht über das Zivilstandswesen.
+
+## 2. Organisation und Aufsicht
+
+### Art. 2 Departement Sicherheit und Justiz <a id="art-2"></a>
+
+<sup>1</sup> Dem Departement Sicherheit und Justiz obliegt die Aufsicht über das kantonale Zivilstandswesen gemäss Artikel 32 EG ZGB.
+
+### Art. 3 Zivilstandsamt <a id="art-3"></a>
+
+<sup>1</sup> Das Zivilstandsamt hat seinen Sitz in Glarus, bildet die zuständige kantonale Amtsstelle und erfüllt auch die Aufgaben des Sonderzivilstandsamtes.
+
+<sup>2</sup> Der Kanton stellt am Amtssitz zweckdienliche Räumlichkeiten zur Vornahme der zivilstandsamtlichen Verrichtungen zur Verfügung.
+
+### Art. 4 Zivilstandsinspektorat <a id="art-4"></a>
+
+<sup>1</sup> Der Zivilstands- und Bürgerrechtsdienst amtet als Zivilstandsinspektorat und ist unmittelbar für alle Aufgaben der Aufsichtsbehörde zuständig, soweit nicht ausdrücklich eine andere Behörde oder Instanz bezeichnet ist.
+
+## 3. Weitere Bestimmungen
+
+### Art. 5 Findelkind <a id="art-5"></a>
+
+<sup>1</sup> Zuständig für die Entgegennahme von Anzeigen betreffend eines Kindes unbekannter Abstammung sind die Stützpunkte der Kantonspolizei. Deren Angestellte benachrichtigen ohne Verzug die Vormundschaftsbehörde und das Zivilstandsamt.
+
+<sup>2</sup> Die Kantonspolizei gibt dem Kind den Familiennamen und einen oder mehrere Vornamen und erstattet die Anzeige an das Zivilstandsamt.
+
+### Art. 6 Anzeige des Todes bei der Wohnsitzgemeinde <a id="art-6"></a>
+
+<sup>1</sup> Stirbt eine Person an ihrem Wohnort, so kann der Todesfall bei der von dieser Gemeinde bezeichneten Amtsstelle persönlich angezeigt werden. Dies gilt nicht bei Todesfällen in Spitälern, Altersheimen, Pflegeheimen und Anstalten und ausserdem, wenn die verstorbene Person Wohnsitz in Glarus hatte (dann hat die Meldung an das Zivilstandsamt zu erfolgen).
+
+<sup>2</sup> Die zuständige Amtsstelle der Gemeinde hat den Todesfall unverzüglich dem Zivilstandsamt schriftlich mitzuteilen. Die ärztliche Todesbescheinigung und die hinterlegten Dokumente sind der Mitteilung beizulegen.
+
+### Art. 7 Veröffentlichungen <a id="art-7"></a>
+
+<sup>1</sup> Geburten (mit Ausnahme der Totgeburten) und Todesfälle, welche Kantonseinwohner betreffen, werden regelmässig im Amtsblatt veröffentlicht.
+
+<sup>2</sup> Nicht veröffentlicht werden auf Verlangen eines Elternteils die Geburten und auf Verlangen eines nächsten Angehörigen die Todesfälle.
+
+<sup>3</sup> Die Gemeindeverwaltungen melden zu veröffentlichende Ereignisse regelmässig der Staatskanzlei.
+
+### Art. 8 Amtssprache <a id="art-8"></a>
+
+<sup>1</sup> Die Amtssprache ist Deutsch.
+
+## 4. Schlussbestimmungen
+
+### Art. 9 Aufhebung bisherigen Rechts <a id="art-9"></a>
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Ausführungsbestimmungen vom 23. Juni 1981 zur Verordnung des Bundesrates über den Heimatschein aufgehoben.
+
+### Art. 10 Inkrafttreten <a id="art-10"></a>
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+SBE IX/6 276
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 10.01.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/6 276 |
