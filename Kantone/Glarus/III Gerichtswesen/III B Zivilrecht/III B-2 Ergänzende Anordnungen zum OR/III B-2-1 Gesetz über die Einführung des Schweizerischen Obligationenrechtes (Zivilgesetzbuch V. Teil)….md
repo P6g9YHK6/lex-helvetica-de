@@ -4,7 +4,7 @@ nr: "III B/2/1"
 title: "Gesetz über die Einführung des Schweizerischen Obligationenrechtes (Zivilgesetzbuch V. Teil) im Kanton Glarus"
 short: "Einführungsgesetz zum Obligationenrecht; EG OR"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.2.1"
-version_date: "2002-07-01"
+version_date: "2006-05-07"
 type: "Gesetz"
 adopted: "1923-05-06"
 in_force_since: "2002-07-01"
@@ -26,7 +26,7 @@ source_format: "pdf"
 Zuständigkeit und Verfahren vor Gerichtsbehörden richten sich nach der Zivilprozessordnung[^art_1-1] und dem Gerichtsorganisationsgesetz[^art_1-2].
 
 [^art_1-1]: GS III C/1
-[^art_1-2]: GS III A/2 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002 1.7.2002–27
+[^art_1-2]: GS III A/2 ** Art. 2–4 aufgehoben LG 6. Mai 2001 per 1. Januar 2002; Art. 4a aufgehoben LG 2006 per sofort 7.5.2006–30/31
 
 ### Art. 2–4** <a id="art-2"></a> <a id="art-3"></a> <a id="art-4"></a>
 
@@ -34,23 +34,21 @@ Zuständigkeit und Verfahren vor Gerichtsbehörden richten sich nach der Zivilpr
 
 ### Art. 4 <sup>a</sup>* <a id="art-4-2"></a>
 
-<sup>1</sup> Der Regierungsrat bezeichnet die kantonalen Depositenstellen für Bareinzahlungen auf das Aktienkapital der zu gründenden Aktiengesellschaften (Art. 633 Abs. 3 OR), für Bareinzahlungen bei Aktienkapitalerhöhungen bestehender Gesellschaften (Art. 650 OR) sowie für die Ausstellung der Bescheinigung über erfolgte Einzahlungen (Art. 635 Abs.1 OR, Art. 650 in Verbindung mit Art. 635 Abs. 1 OR).
+. . . . . .**
 
-<sup>2</sup> Die Aushändigung der Einzahlungen auf das Aktienkapital an die Verwaltung (Art. 633 Abs. 3, Art. 650 OR) darf durch die Depositenstellen erst nach der Eintragung der Gesellschaft in das Handelsregister erfolgen.
+### Art. 5* <a id="art-5"></a>
 
-### Art. 5 <a id="art-5"></a>
+Die Kantonspolizei ist zuständig für die Entgegennahme der Anzeige des Grundstückbesitzers über gepfändete Tiere zwecks Ermittlung des Eigentümers (Art. 57 OR).
 
-Das Polizeiamt ist zuständig für Artikel 57, Entgegennahme der Anzeige über gefangene (geforstete) Tiere behufs Ermittlung des Eigentümers.
+### Art. 6* <a id="art-6"></a>
 
-### Art. 6 <a id="art-6"></a>
-
-Das Betreibungsamt ist zuständig für:
+Das Betreibungs- und Konkursamt ist zuständig für:
 
 <sup>1.</sup> Art. 204, Verkauf von übersandten Waren;
 
-<sup>2.</sup> Art. 274, Retentionsrecht des Vermieters;
+<sup>2.</sup> Art. 268<sup>b</sup>, Retentionsrecht des Vermieters;
 
-<sup>3.</sup> Art. 286, Retentionsrecht des Verpächters;
+<sup>3.</sup> Art. 299<sup>c</sup>, Retentionsrecht des Verpächters;
 
 <sup>4.</sup> Art. 427, Verkauf von beanstandeten Kommissionsgütern;
 
@@ -60,11 +58,11 @@ Das Betreibungsamt ist zuständig für:
 
 <sup>7.</sup> Art. 491, Retentionsrecht der Stall- und Gastwirte.
 
+### Art. 7* <a id="art-7"></a>
+
+Tritt einer der in Artikel 6 vorgesehenen Fälle ein, so trifft der Betreibungsbeamte nach Verfügung des Kantonsgerichtspräsidiums (Ziff. 1, 4, 5 und 6) oder auf Begehren des Klägers (Ziff. 2, 3 und 7) diejenigen Anordnungen, die das Obligationenrecht in den angeführten Artikeln vorschreibt.
+
 ## III B/2/1
-
-### Art. 7 <a id="art-7"></a>
-
-Tritt einer der in Artikel 6 vorgesehenen Fälle ein, so trifft der Betreibungsbeamte der Gemeinde, in welcher die betreffenden Gegenstände sich befinden, nach Verfügung des Einzelrichters (Ziff. 1, 4, 5 und 6) oder auf Begehren des Klägers (Ziff. 2, 3 und 7) diejenigen Anordnungen, die das Obligationenrecht in den angeführten Artikeln vorschreibt.
 
 ### Art. 8 <a id="art-8"></a>
 
@@ -74,7 +72,7 @@ Der Betreibungsbeamte führt über die Einleitung und Erledigung jedes Falles ei
 
 . . . . . .
 
-### Art. 10 <a id="art-10"></a>
+### Art. 10* <a id="art-10"></a>
 
 Der Regierungsrat ist zuständige Behörde für:
 
@@ -86,44 +84,44 @@ Der Regierungsrat ist zuständige Behörde für:
 
 <sup>4.</sup> Art. 482, Bewilligung zur Ausgabe von Lagerscheinen;
 
-<sup>5.</sup> Art. 522, Staatliche Anerkennung einer Pfrundanstalt;
-
-<sup>6.</sup> Art. 524 Abs. 3, Genehmigung der Leistungen einer Pfrundanstalt. . . . . . . [^art_10-4]
+<sup>5.</sup> und 6. . . . . . .** . . . . . . [^art_10-4]
 
 [^art_10-1]: Eingefügt durch LBK vgl. Fussnote zu Art. 15 EG ZGB (GS III B/1/1). Liegt die Vollziehung im öffentlichen Interesse einer einzelnen Gemeinde, ist der Gemeinderat zuständig.
 [^art_10-2]: Von der LBK den neuen Bestimmungen des OR (Der Arbeitsvertrag) angepasst.
 [^art_10-3]: Aufgehoben durch Art. 62 Bst. b des BG vom 20. September 1963 über die Berufsbildung.
-[^art_10-4]: Die frühere Ziff. 6 durch die LBK weggelassen, weil durch BG vom 18.Dezember 1936 über die Revision der Titel 24–33 des OR (Ziff. 18 der Schluss- und Uebergangsbestimmungen) Art. 710 aufgehoben wurde, ohne durch eine entsprechende Vorschrift ersetzt worden zu sein.
+[^art_10-4]: Die frühere Ziff. 6 durch die LBK weggelassen, weil durch BG vom 18.Dezember 1936 über die Revision der Titel 24–33 des OR (Ziff. 18 der Schluss- und Übergangsbestimmungen) Art. 710 aufgehoben wurde, ohne durch eine entsprechende Vorschrift ersetzt worden zu sein.
 
-### Art. 10 <sup>a</sup> <a id="art-10-2"></a>
+### Art. 10 <sup>a</sup>* <a id="art-10-2"></a>
 
-Die Polizeidirektion ist Bewilligungsinstanz für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland (Art. 406<sup>c</sup> Abs. 1 OR).
+Der Regierungsrat bezeichnet die Bewilligungsinstanz für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland (Art. 406<sup>c</sup> Abs. 1 OR).
+
+### Art. 10<sup>b</sup> <a id="art-10b"></a>
+
+Das vom Regierungsrat bezeichnete Departement ist zuständig für die staatliche Anerkennung einer Pfrundanstalt (Art. 522 OR) und die Genehmigung der Leistungen einer Pfrundanstalt (Art. 524 Abs. 3 OR).
 
 ## III B/2/1
 
 ### Art. 11* [^art_11-1] <a id="art-11"></a>
 
-<sup>1</sup> Zuständig für die öffentlichen Beurkundungen, die sich aufgrund des Rechtes über die Aktiengesellschaft, die Kommanditgesellschaft und die Gesellschaft mit beschränkter Haftung ergeben, sind die Regierungskanzlei und die vom Obergericht nach Artikel 19 EG zum ZGB hiezu ermächtigten Anwälte.
+<sup>1</sup> Zuständig für die öffentlichen Beurkundungen, die sich aufgrund des Rechtes über die Aktiengesellschaft, die Kommanditgesellschaft und die Gesellschaft mit beschränkter Haftung ergeben, sind die Staatskanzlei und die vom Obergericht nach Artikel 19 EG zum ZGB hiezu ermächtigten Anwälte.
 
 <sup>2</sup> Indessen darf die beigezogene Urkundsperson weder als Verwaltungsrat noch als Aktionär noch als Träger des Rechtssitzes bei der Gesellschaft beteiligt sein, auf welche sich die Beurkundung bezieht.
 
-<sup>3</sup> Für die Beurkundung der Bürgschaftserklärung sind zuständig die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Regierungskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten und die Ortsgemeindeschreiber.
+<sup>3</sup> Für die Beurkundung der Bürgschaftserklärung sind zuständig die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten und die Ortsgemeindeschreiber.
 
 [^art_11-1]: Abs.1 bereinigt und Abs. 3 von der LBK beigefügt aus dem EG vom 2. Mai 1943 zum BG über die Revision des 20. Titels des OR: Die Bürgschaft (vgl. Art. 2 des erwähnten EG N 7 389). Für die öffentliche Beurkundung von Kaufverträgen über Grundstücke (Art. 216 OR) und Schenkungen von Grundstücken (Art. 243 Abs. 2 OR) gilt Art. 19 Bst. d EG ZGB (GS III B/1/1).
 
 ### Art. 12[^art_12-1] <a id="art-12"></a>
 
-Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Beglaubigungen sind die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Regierungskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten, Ortsgemeindeschreiber und Polizeiämter.
+Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Beglaubigungen sind die vom Obergericht zur öffentlichen Beurkundung ermächtigten Anwälte, die Staatskanzlei, die Gerichtskanzlei, die Ortsgemeindepräsidenten, Ortsgemeindeschreiber und Polizeiämter.
 
-[^art_12-1]: Bereinigt durch die LBK
+[^art_12-1]: Bereinigt durch die LBK 7.5.2006–30/31
 
-### Art. 13 <a id="art-13"></a>
+### Art. 13* <a id="art-13"></a>
 
-<sup>1</sup> Das Vorverfahren bei der Gewährleistung im Viehhandel richtet sich nach der bundesrätlichen Verordnung zu Artikel 202 OR vom 14. November 1911. Zuständige Behörde ist der Zivilgerichtspräsident (Art. 5 der Verordnung, Art. 1 Ziff. 6 dieses Gesetzes).
+<sup>1</sup> Das Vorverfahren bei der Gewährleistung im Viehhandel richtet sich nach der bundesrätlichen Verordnung zu Artikel 202 OR vom 14. November 1911. Zuständige Behörde ist das Kantonsgerichtspräsidium (Art. 5 der Verordnung).
 
-<sup>2</sup> Der Hauptprozess über die Gewährleistung im Viehhandel ist im beschleunigten Verfahren zu erledigen (Art. 29–32 des kantonalen Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 6. Mai 1906[^art_13-1].
-
-[^art_13-1]: heute EG SchKG vom 4. Mai 1997 Art. 18–20 1.7.2002–27
+<sup>2</sup> Der Hauptprozess über die Gewährleistung im Viehhandel ist im beschleunigten Verfahren zu erledigen (Art. 15 Abs. 2 der bundesrätlichen Verordnung zu Art. 202 OR und Art. 297 ZPO).
 
 ## Zechschulden
 
@@ -131,15 +129,15 @@ Zuständig für die sich aus dem Schweizerischen Obligationenrecht ergebenden Be
 
 <sup>1</sup> Zechschulden und Schulden aus dem Kleinverkauf geistiger Getränke sind nur bis zum Betrage von 10 Franken klagbar (Art. 186 OR).
 
-## III B/2/1
-
 <sup>2</sup> Ausgenommen sind Forderungen aus anderweitigem Wirtschaftsverkehr, wie Handel mit Getränken, Bankette, Hochzeits-, Tauf- und Begräbnismähler und dergleichen, Verköstigung von kranken Personen oder Tischgängern.
+
+## III B/2/1
 
 ## Versteigerungen
 
 ### Art. 15 <a id="art-15"></a>
 
-Für die Versteigerungen (Ganten) gelten vor allem die Artikel 229–235 OR und im Uebrigen mit Hinweis auf Artikel 236 die nachfolgenden Artikel 16–18.
+Für die Versteigerungen (Ganten) gelten vor allem die Artikel 229–235 OR und im Übrigen mit Hinweis auf Artikel 236 die nachfolgenden Artikel 16–18.
 
 ### Art. 16 <a id="art-16"></a>
 
@@ -147,7 +145,7 @@ Versteigerungen sollen weder an Sonntagen noch an staatlich anerkannten Feiertag
 
 ### Art. 17 <a id="art-17"></a>
 
-Oeffentliche Versteigerungen, an denen jedermann teilnehmen kann, sind wenigstens acht Tage vorher in einer jedermann zugänglichen ortsüblichen Form (Amtsblatt, Zeitung, Anschlag im Gemeindekasten) auszuschreiben. Die Versteigerungsbedingungen sind in allen Fällen vor der Versteigerung zu verlesen; bei Grundstücken ist ein Grundbuchauszug vorzulegen.
+Öffentliche Versteigerungen, an denen jedermann teilnehmen kann, sind wenigstens acht Tage vorher in einer jedermann zugänglichen ortsüblichen Form (Amtsblatt, Zeitung, Anschlag im Gemeindekasten) auszuschreiben. Die Versteigerungsbedingungen sind in allen Fällen vor der Versteigerung zu verlesen; bei Grundstücken ist ein Grundbuchauszug vorzulegen.
 
 ### Art. 18 <a id="art-18"></a>
 
@@ -157,21 +155,21 @@ Oeffentliche Versteigerungen, an denen jedermann teilnehmen kann, sind wenigsten
 
 ## Miete und Pacht
 
-### Art. 19 <a id="art-19"></a>
+### Art. 19* <a id="art-19"></a>
 
-Nach dem geltenden Ortsgebrauche können die in Artikel 267 Ziffer 1 OR genannten Mietverträge von beiden Parteien jederzeit auf drei Monate gekündigt werden.
+Nach dem geltenden Ortsgebrauche können die in Artikel 266<sup>b</sup> OR genannten Mietverträge von beiden Parteien jederzeit auf drei Monate gekündigt werden.
 
-### Art. 20 <a id="art-20"></a>
+### Art. 20* <a id="art-20"></a>
 
-<sup>1</sup> Nach dem geltenden Ortsgebrauche können die in Artikel 290 OR genannten, nicht landwirtschaftlichen Pachtverträge von beiden Parteien jederzeit auf sechs Monate gekündigt werden.
+<sup>1</sup> Nach dem geltenden Ortsgebrauche können die in Artikel 296 OR genannten, nicht landwirtschaftlichen Pachtverträge von beiden Parteien jederzeit auf sechs Monate gekündigt werden.
 
-<sup>2</sup> Bei landwirtschaftlichen Pachtverträgen gelten als Herbst- und Frühjahrstermin nach Artikel 290 Absatz 2 OR der 11. November und der 1. Mai.
-
-## III B/2/1
+<sup>2</sup> Bei landwirtschaftlichen Pachtverträgen gelten als Herbst- und Frühjahrstermin nach Artikel 16 Absatz 3 des Bundesgesetzes über die landwirtschaftliche Pacht der 11. November und der 1. Mai.
 
 ### Art. 21–30** <a id="art-21"></a> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a> <a id="art-25"></a> <a id="art-26"></a> <a id="art-27"></a> <a id="art-28"></a> <a id="art-29"></a> <a id="art-30"></a>
 
 . . . . . .
+
+## III B/2/1
 
 ### Art. 31** <a id="art-31"></a>
 
@@ -183,7 +181,7 @@ Nach dem geltenden Ortsgebrauche können die in Artikel 267 Ziffer 1 OR genannte
 
 Wer einen Wechselprotest im Sinne der Artikel 1034 ff. OR oder einen Pro-test gemäss Artikel 1129 OR aufnehmen lassen will, sei es mangels Annahme oder mangels Zahlung, hat den betreffenden Wechsel oder Scheck dem Protestbeamten zu übergeben oder einzusenden und ihm seine Absicht zu eröffnen und das Begehren zu stellen.
 
-[^art_32-1]: Bereinigt durch LBK 1.7.2002–27
+[^art_32-1]: Bereinigt durch LBK 7.5.2006–30/31
 
 ### Art. 33 [^art_33-1] <a id="art-33"></a>
 
@@ -191,7 +189,7 @@ Wer einen Wechselprotest im Sinne der Artikel 1034 ff. OR oder einen Pro-test ge
 
 <sup>2</sup> Die Protesturkunde ist dem Protestanten gegen Bezahlung der Protestkosten auszuhändigen.
 
-[^art_33-1]: Bereinigt durch LBK 1.7.2002–27
+[^art_33-1]: Bereinigt durch LBK 7.5.2006–30/31
 
 ### Art. 34 <a id="art-34"></a>
 
@@ -207,17 +205,17 @@ Die Bezeichnung des Protestbeamten und seines Stellvertreters erfolgt durch das 
 
 Der Kanton Glarus führt als einheitlicher Bezirk im Sinne von Artikel 927 OR ein Handelsregister, in welchem die im Obligationenrecht oder in andern Bundesgesetzen (Zivilgesetzbuch) vorgeschriebenen Eintragungen zu geschehen haben.
 
-[^art_36-1]: Bereinigt durch LBK 1.7.2002–27
-
-## III B/2/1
+[^art_36-1]: Bereinigt durch LBK 7.5.2006–30/31
 
 ### Art. 37* <a id="art-37"></a>
 
-Die Führung des Handelsregisters liegt dem vom Regierungsrat bezeichneten Angestellten oder seinem Stellvertreter ob. Er ist für seine Amtsverrichtungen verantwortlich. Die Finanzdirektion bildet die kantonale Aufsichtsbehörde.
+Kantonale Aufsichtsbehörde über das Handelsregister ist das vom Regierungsrat bezeichnete Departement.
+
+## III B/2/1
 
 ### Art. 38 <a id="art-38"></a>
 
-Die Gemeinderäte sind verpflichtet, dem Handelsregisterführer auf dessen Verlangen alle nötigen Auskünfte zu erteilen über Tatsachen, welche nach Massgabe bestehender Gesetze und Verordnungen eine Eintragung oder Aenderung im Register notwendig machen.
+Die Gemeinderäte sind verpflichtet, dem Handelsregisterführer auf dessen Verlangen alle nötigen Auskünfte zu erteilen über Tatsachen, welche nach Massgabe bestehender Gesetze und Verordnungen eine Eintragung oder Änderung im Register notwendig machen.
 
 ### Art. 39 <a id="art-39"></a>
 
@@ -227,15 +225,15 @@ Das Handelsregister soll an jedem in der Kanzleiordnung vorgeschriebenen Arbeits
 
 Die Eintragungen im Handelsregister sind, nachdem sie im schweizerischen Handelsamtsblatt erschienen sind, auch im kantonalen Amtsblatte zu veröffentlichen. Hiefür dürfen bei den Eingetragenen keine besonderen Gebühren erhoben werden. Für die rechtliche Wirkung der Veröffentlichung ist ausschliesslich die Bekanntmachung im schweizerischen Handelsamtsblatt massgebend.
 
-### Art. 41[^art_41-1] <a id="art-41"></a>
+### Art. 41[^art_41-1]* <a id="art-41"></a>
 
-Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werden von der Finanzdirektion ausgesprochen (Art. 943 OR).
+Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werden von dem für die Aufsicht zuständigen Departement ausgesprochen (Art. 943 OR).
 
 [^art_41-1]: Bereinigt durch LBK
 
 ### Art. 42* [^art_42-1] <a id="art-42"></a>
 
-<sup>1</sup> Im Uebrigen gelten für die Führung des Handelsregisters die Artikel 927–943 OR sowie die bundesrätlichen Verordnungen.
+<sup>1</sup> Im Übrigen gelten für die Führung des Handelsregisters die Artikel 927–943 OR sowie die bundesrätlichen Verordnungen.
 
 <sup>2</sup> Die vermögensrechtliche Verantwortlichkeit der Organe des Handelsregisters richtet sich nach dem Staatshaftungsgesetz vom 5. Mai 1991[^art_42-2].
 
@@ -248,25 +246,25 @@ Die Ordnungsbussen wegen Unterlassung der Eintragung in das Handelsregister werd
 
 Dieses Gesetz tritt sofort in Kraft.
 
-Mit seiner Annahme sind aufgehoben oder ersetzt: a. kantonale Vollziehungsverordnung zum Bundesgesetz über das Obligationenrecht, XXXIII. Titel betreffend Handelsregister und Handelsamtsblatt vom 23. Januar 1883;
+Mit seiner Annahme sind aufgehoben oder ersetzt: a. kantonale Vollziehungsverordnung zum Bundesgesetz über das Obligationenrecht, XXXIII. Titel betreffend Handelsregister und Handelsamtsblatt vom 23. Januar 1883; b. kantonale Vollziehungsbestimmungen zum Bundesgesetz über das Obligationenrecht, erlassen am 3. Januar 1883; c. Verordnung betreffend Ausführung des § 1 der kantonalen Vollziehungsbeschlüsse, erlassen am 14. April 1886;
 
 ## III B/2/1
 
-b. kantonale Vollziehungsbestimmungen zum Bundesgesetz über das Obligationenrecht, erlassen am 3. Januar 1883; c. Verordnung betreffend Ausführung des § 1 der kantonalen Vollziehungsbeschlüsse, erlassen am 14. April 1886; d. Verordnung über das Verfahren bei Erhebung von Wechselprotesten, erlassen am 30. August 1853; e. Gesetz über Forderung und Verträge; f. Gesetz betreffend die Ausweisung von Mietern und Pächtern, erlassen am 6. Mai 1906; g. Beschluss des Regierungsrates betreffend Verfahren bei Viehwährschaft; h. Gesetz über die prozessrechtliche Behandlung von Forderungsstreitigkeiten aus dem Dienstverhältnis vom 2. Mai 1920.
+d. Verordnung über das Verfahren bei Erhebung von Wechselprotesten, erlassen am 30. August 1853; e. Gesetz über Forderung und Verträge; f. Gesetz betreffend die Ausweisung von Mietern und Pächtern, erlassen am 6. Mai 1906; g. Beschluss des Regierungsrates betreffend Verfahren bei Viehwährschaft; h. Gesetz über die prozessrechtliche Behandlung von Forderungsstreitigkeiten aus dem Dienstverhältnis vom 2. Mai 1920.
 
 ## III B/2/1
 
-LG 6. Mai 2001 (SBE 8. Bd. Heft 1 S. 84) Art. 1, 2–4 (+), 21–30 (+) in Kraft ab 1. Januar 2002 (ZPO, GS III C/1, Art. 360 Bst. c)
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 11 Abs. 1 und 3, 12 in Kraft ab LG 7. Mai 2006
 
-LG 5. Mai 2002 (SBE 8. Bd. Heft 4 S. 255) Art. 37 in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61 Bst. h)
+LG 7. Mai 2006 (SBE 9. Bd. Heft 6 S. 000) Art. 4<sup>a</sup> (+), 5, 6, 7, 10 Ziff. 5 (+) und 6 (+), 10<sup>a</sup>, 10<sup>b</sup> (n), 13, 19, 20, 37, 41 in Kraft ab sofort (RVO)
 
-** Art. 9 aufgehoben LG 2. Mai 1993 per 1. Juli 1994
+** Art. 9 aufgehoben LG 2. Mai 1993 per 1. Juli 1994; Art. 10 Ziff. 5 und 6 aufgehoben
 
 ** Art. 21–30 aufgehoben LG 6. Mai 2001 per 1. Januar 2002
 
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 
-(Art. 1 Ziff. 17–27), (Art. 3 Ziff. 2, 3 und 4), 4a (n), (37)
+(Art. 1 Ziff. 17–27), (Art. 3 Ziff. 2, 3 und 4), (4a [n]), (37)
 
 (Art. 1 Ziff. 26a [n], Ziff 27a [n]), (2), (3), (4), (26)
 
@@ -274,7 +272,7 @@ In Kraft ab 1. Juli 1971 (LR 10. Februar 1971)
 
 Art. (1 Ziff. 8a [n]), (2 Abs. 3)
 
-Art. 4a (Genehm. BR 10. September 1980)
+(Art. 4a) (Genehm. BR 10. September 1980)
 
 (Art. 26) in Kraft ab sofort (Genehm. BR 17. September 1985)
 
@@ -295,3 +293,7 @@ Art. 9 (+), 11 Abs. 3 in Kraft ab 1. Juli 1994
 Gleichstellungsgesetz, GS I E/1/1, Art. 9 Bst. a)
 
 Art. 10a (n) in Kraft ab sofort
+
+Art. 1, 2–4 (+), 21–30 (+) in Kraft ab 1. Januar 2002 (ZPO, GS III C/1,
+
+(Art. 37) in Kraft ab 1. Juli 2002 (Personalgesetz, GS II A/6/1, Art. 61

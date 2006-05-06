@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV B/51/6"
 title: "Reglement für die kantonalen Lehrabschluss- und Zwischenprüfungen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-B.51.6"
-version_date: "1989-03-28"
+version_date: "2006-05-07"
 type: "Reglement"
 adopted: "2009-03-03"
 in_force_since: "1989-03-28"
@@ -16,75 +16,63 @@ source_format: "pdf"
 
 (Vom 28. September 1981)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 27 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^der_regierungsrat-1],
 
-gestützt auf Artikel 27 Absatz 1 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung,
+[^der_regierungsrat-1]: GS IV B/51/1 7.5.2006–30/31
 
-beschliesst:
+## beschliesst:
 
 ## I. Organisation
 
-### Art. 1 Aufgabe des Amtes <a id="art-1"></a>
-
-Das kantonale Amt für Berufsbildung (in der Folge «Amt» genannt) organisiert in Zusammenarbeit mit der Fachkommission für gewerbliche Berufe (nachstehend «Fachkommission» genannt) die Prüfungen.
+### Art. 1 Aufgabe der Fachstelle für Berufsbildung Die Fachstelle für Berufsbildung (Fachstelle) organisiert in Zusammenarbeit mit der Fachkommission für gewerbliche Berufe (Fachkommission) die Prüfungen. <a id="art-1"></a>
 
 ### Art. 2 Prüfungstermine <a id="art-2"></a>
 
-<sup>1</sup> Lehrabschlussprüfungen finden jährlich im Frühling und im Herbst statt. Ueber Ausnahmen entscheidet das Amt.
+### 1 Lehrabschlussprüfungen finden jährlich im Frühling und im Herbst statt. Über Ausnahmen entscheidet die Fachstelle.
 
-<sup>2</sup> Das Amt legt den Zeitpunkt der Zwischenprüfungen fest.
+### 2 Die Fachstelle legt den Zeitpunkt der Zwischenprüfungen fest.
 
-### Art. 3 Anmeldung, Zulassung <a id="art-3"></a>
+#### Art. 3 Anmeldung, Zulassung <a id="art-3"></a>
 
-<sup>1</sup> Das Amt gibt die Anmeldetermine zur jeweiligen Prüfung im Amtsblatt bekannt.
+### 1 Die Fachstelle gibt die Anmeldetermine zur jeweiligen Prüfung im Amtsblatt bekannt.
 
-<sup>2</sup> Die Anmeldung hat auf einem durch das Amt zur Verfügung gestellten Formular zu erfolgen.
+### 2 Die Anmeldung hat auf einem durch die Fachstelle zur Verfügung gestellten Formular zu erfolgen.
 
-<sup>3</sup> Verspätete Anmeldungen werden nicht mehr berücksichtigt.
+### 3 Verspätete Anmeldungen werden nicht mehr berücksichtigt.
 
-<sup>4</sup> Ueber die Zulassung zu den Prüfungen entscheidet das Amt aufgrund der gesetzlichen Bestimmungen.
+### 4 Über die Zulassung zu den Prüfungen entscheidet die Fachstelle aufgrund der gesetzlichen Bestimmungen.
 
-### Art. 4 Gesuche um Verschiebung der Prüfung <a id="art-4"></a>
-
-Gesuche um Verschiebung der Prüfung sind schriftlich an das Amt zu richten und müssen von beiden Vertragsparteien unterschrieben sein.
+#### Art. 4 Gesuche um Verschiebung der Prüfung Gesuche um Verschiebung der Prüfung sind schriftlich an die Fachstelle zu richten und müssen von beiden Vertragsparteien unterschrieben sein. <a id="art-4"></a>
 
 ## IV B/51/6
 
-### Art. 5 Prüfungsprogramm <a id="art-5"></a>
+### Art. 5 Prüfungsprogramm Die Fachstelle stellt nach den Vorschriften des BBT das Prüfungsprogramm zusammen, aus dem alle Prüfungstermine, -lokale und -experten ersichtlich sind. <a id="art-5"></a>
 
-Das Amt stellt nach den Vorschriften des BIGA das Prüfungsprogramm zusammen, aus dem alle Prüfungstermine, -lokale und -experten ersichtlich sind.
-
-### Art. 6* <a id="art-6"></a>
-
-Zutritt
-
-Zu den Prüfungen haben ausser den Mitgliedern der Berufsbildungskommission nur diejenigen Personen Zutritt, die unmittelbar damit zu tun haben (Prüflinge, Experten, Leiter). Für Ausnahmebewilligungen ist das Amt zuständig.
+### Art. 6* Zutritt Zu den Prüfungen haben ausser den Mitgliedern der Berufsbildungskommission nur diejenigen Personen Zutritt, die unmittelbar damit zu tun haben (Prüflinge, Experten, Leiter). Für Ausnahmebewilligungen ist die Fachstelle zuständig. <a id="art-6"></a>
 
 ### Art. 7 Prüfungsarbeiten <a id="art-7"></a>
 
-<sup>1</sup> Das Amt sorgt dafür, dass die Arbeiten der praktischen Prüfungen öffentlich ausgestellt werden.
+### 1 Die Fachstelle sorgt dafür, dass die Arbeiten der praktischen Prüfungen öffentlich ausgestellt werden.
 
-<sup>2</sup> Nach der Ausstellung stehen die Arbeiten der praktischen Prüfung den Lehrlingen zur Verfügung.
+### 2 Nach der Ausstellung stehen die Arbeiten der praktischen Prüfung den Lehrlingen zur Verfügung.
 
-<sup>3</sup> Ueber Ausnahmen entscheidet die Fachkommission.
+### 3 Über Ausnahmen entscheidet die Fachkommission.
 
-### Art. 8 Fähigkeitszeugnisse <a id="art-8"></a>
+#### Art. 8 Fähigkeitszeugnisse Die Fähigkeitszeugnisse mit dem dazugehörenden Notenblatt werden von der Fachstelle dem Lehrmeister zugestellt. <a id="art-8"></a>
 
-Die Fähigkeitszeugnisse mit dem dazugehörenden Notenblatt werden vom Amt dem Lehrmeister zugestellt.
+#### Art. 9* Nichtbestehen der Prüfung <a id="art-9"></a>
 
-### Art. 9* <a id="art-9"></a>
+### 1 Wenn die Prüfung nicht bestanden wurde, erhalten der Lehrmeister und der Prüfling von der Fachstelle schriftlichen Bericht.
 
-Nichtbestehen der Prüfung
+### 2 Die Prüfungsarbeit wird nicht ausgehändigt und bleibt bis zum Ablauf der Beschwerdefrist zur Verfügung der Fachkommission. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^2_die_prüfungsarbeit_wird_nicht_ausgehän-1] über das Recht
 
-<sup>1</sup> Wenn die Prüfung nicht bestanden wurde, erhalten der Lehrmeister und der Prüfling vom Amt schriftlichen Bericht.
+[^2_die_prüfungsarbeit_wird_nicht_ausgehän-1]: GS III G/1
 
-<sup>2</sup> Die Prüfungsarbeit wird nicht ausgehändigt und bleibt bis zum Ablauf der Beschwerdefrist zur Verfügung der Fachkommission. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^art_9-1] über das Recht auf Akteneinsicht.
+## auf Akteneinsicht.
 
-[^art_9-1]: GS III G/1
+### Art. 10 <a id="art-10"></a>
 
-### Art. 10 Wiederholung der Prüfung <a id="art-10"></a>
-
-Die Wiederholung der Prüfung richtet sich nach Artikel 44 des Bundesgesetzes über die Berufsbildung bzw. nach Artikel 36 der Verordnung über die Berufsbildung.
+## Wiederholung der Prüfung Die Wiederholung der Prüfung richtet sich nach Artikel 44 des Bundesgesetzes über die Berufsbildung bzw. nach Artikel 36 der Verordnung über die Berufsbildung.
 
 ## IV B/51/6
 
@@ -92,176 +80,132 @@ Die Wiederholung der Prüfung richtet sich nach Artikel 44 des Bundesgesetzes ü
 
 ### Art. 11 Aufgabe der Fachkommission <a id="art-11"></a>
 
-<sup>1</sup> Die Fachkommission ist dafür besorgt, dass die Prüfungen objektiv erfolgen. Sie trifft, zusammen mit dem Amt, die nötigen Vorkehrungen.
+### 1 Die Fachkommission ist dafür besorgt, dass die Prüfungen objektiv erfolgen. Sie trifft, zusammen mit der Fachstelle, die nötigen Vorkehrungen.
 
-<sup>2</sup> Die Fachkommission ernennt die Experten.
+### 2 Die Fachkommission ernennt die Experten.
 
-### Art. 12* <a id="art-12"></a>
+#### Art. 12* Leiter Die Mitglieder der Fachkommission und die Fachstelle übernehmen als Leiter einzelne Prüfungsgruppen zur Betreuung. <a id="art-12"></a>
 
-Leiter
+#### Art. 13* Widerhandlungen Der Leiter hat das Recht, bei Widerhandlungen gegen die Prüfungsbestimmungen, zusammen mit den zuständigen Experten, die Prüfung abzubrechen. <a id="art-13"></a>
 
-Die Mitglieder der Fachkommission und das Amt übernehmen als Leiter einzelne Prüfungsgruppen zur Betreuung.
+#### Art. 14* Pflichten der Leiter Die Leiter haben die Pflichten der Experten zu beachten, insbesondere die Vorschriften der Artikel 18 und 21. <a id="art-14"></a>
 
-### Art. 13* <a id="art-13"></a>
-
-Widerhandlungen
-
-Der Leiter hat das Recht, bei Widerhandlungen gegen die Prüfungsbestimmungen, zusammen mit den zuständigen Experten, die Prüfung abzubrechen.
-
-### Art. 14* <a id="art-14"></a>
-
-Pflichten der Leiter
-
-Die Leiter haben die Pflichten der Experten zu beachten, insbesondere die Vorschriften der Artikel 18 und 21.
-
-### Art. 15* <a id="art-15"></a>
-
-Pflichtenheft
-
-Die weitern Aufgaben der Leiter werden von der Fachkommission und vom Amt in einem Pflichtenheft festgelegt.
+#### Art. 15* Pflichtenheft Die weitern Aufgaben der Leiter werden von der Fachkommission und von der Fachstelle in einem Pflichtenheft festgelegt. <a id="art-15"></a>
 
 ## III. Experten
 
 ### Art. 16 Ernennung <a id="art-16"></a>
 
-<sup>1</sup> Als Experten werden nach Rücksprache mit den Berufsverbänden und der Kantonalen gewerblichen Berufsschule von der Fachkommission gut ausgewiesene Fachleute bestimmt.
+### 1 Als Experten werden nach Rücksprache mit den Berufsverbänden und der Kantonalen gewerblichen Berufsfachschule von der Fachkommission gut ausgewiesene Fachleute bestimmt.
 
-<sup>2</sup> Berufsschullehrer können als Experten beigezogen werden, jedoch nicht für die von ihnen unterrichteten Lehrlinge.
+### 2 Berufsfachschullehrer können als Experten beigezogen werden, jedoch nicht für die von ihnen unterrichteten Lehrlinge.
 
-<sup>3</sup> Die Experten können vom Amt zum Besuch von Kursen angehalten werden.
+### 3 Die Experten können von der Fachstelle zum Besuch von Kursen angehalten werden.
 
 ## IV B/51/6
 
-### Art. 17* <a id="art-17"></a>
+### Art. 17* Prüfungsvorbereitung Die Experten haben zusammen mit den zuständigen Leitern ihr Prüfungsressort vorzubereiten und die nötigen Massnahmen zu treffen. <a id="art-17"></a>
 
-Prüfungsvorbereitung
-
-Die Experten haben zusammen mit den zuständigen Leitern ihr Prüfungsressort vorzubereiten und die nötigen Massnahmen zu treffen.
-
-### Art. 18* <a id="art-18"></a>
-
-Ausstand
-
-Der Experte darf seine eigenen Lehrlinge nicht prüfen. Im übrigen richtet sich der Ausstand nach dem Verwaltungsrechtspflegegesetz.
+### Art. 18* Ausstand Der Experte darf seine eigenen Lehrlinge nicht prüfen. Im Übrigen richtet sich der Ausstand nach dem Verwaltungsrechtspflegegesetz. <a id="art-18"></a>
 
 ### Art. 19 Aufzeichnungen, Berichterstattung <a id="art-19"></a>
 
-<sup>1</sup> Die Experten machen über den Verlauf der einzelnen Prüfungen Aufzeichnungen und halten diese zur Verfügung der Fachkommission.
+### 1 Die Experten machen über den Verlauf der einzelnen Prüfungen Aufzeichnungen und halten diese zur Verfügung der Fachkommission.
 
-<sup>2</sup> Sie erstatten über Kandidaten, welche die Mindestanforderungen nicht erfüllen, einen schriftlichen Bericht.
+### 2 Sie erstatten über Kandidaten, welche die Mindestanforderungen nicht erfüllen, einen schriftlichen Bericht.
 
-### Art. 20* <a id="art-20"></a>
+#### Art. 20* Fraglicher Prüfungserfolg Wenn der Prüfungserfolg in Frage steht, ist der Leiter sofort zu orientieren. Dieser kann nötigenfalls weitere Experten beiziehen. <a id="art-20"></a>
 
-Fraglicher Prüfungserfolg
+#### Art. 21 Prüfungsresultat <a id="art-21"></a>
 
-Wenn der Prüfungserfolg in Frage steht, ist der Leiter sofort zu orientieren. Dieser kann nötigenfalls weitere Experten beiziehen.
+### 1 Die Prüfungsnoten sind vertraulich zu behandeln. Die Experten dürfen keine Noten bekanntgeben.
 
-### Art. 21 Prüfungsresultat <a id="art-21"></a>
+### 2 Die Fachstelle ermittelt das Prüfungsresultat aus den einzelnen Fachnoten.
 
-<sup>1</sup> Die Prüfungsnoten sind vertraulich zu behandeln. Die Experten dürfen keine Noten bekanntgeben.
+#### Art. 22 Schlusssitzung <a id="art-22"></a>
 
-<sup>2</sup> Das Amt ermittelt das Prüfungsresultat aus den einzelnen Fachnoten.
+### 1 Nach den Prüfungen findet für die Experten, zusammen mit der Fachkommission, der Fachstelle und den Fachlehrern, eine Schlusssitzung zur Besprechung des Prüfungsverlaufes statt.
 
-### Art. 22 Schlusssitzung <a id="art-22"></a>
+### 2 Die Berichterstattung ist für mindestens einen Experten pro Berufsgruppe obligatorisch und muss, sofern an der Sitzung nicht teilgenommen werden kann, schriftlich erfolgen.
 
-<sup>1</sup> Nach den Prüfungen findet für die Experten, zusammen mit der Fachkommission, dem Amt und den Fachlehrern, eine Schlusssitzung zur Besprechung des Prüfungsverlaufes statt.
-
-<sup>2</sup> Die Berichterstattung ist für mindestens einen Experten pro Berufsgruppe obligatorisch und muss, sofern an der Sitzung nicht teilgenommen werden kann, schriftlich erfolgen.
-
-<sup>3</sup> Ueber diese Sitzung führt das Amt ein Protokoll.
+### 3 Über diese Sitzung führt die Fachstelle ein Protokoll.
 
 ## IV B/51/6
 
 ## IV. Lehrmeister
 
-### Art. 23 Anmeldepflicht <a id="art-23"></a>
+### Art. 23 Anmeldepflicht Der Lehrmeister ist für die rechtzeitige Anmeldung seines Lehrlings zur Lehrabschlussprüfung besorgt. <a id="art-23"></a>
 
-Der Lehrmeister ist für die rechtzeitige Anmeldung seines Lehrlings zur Lehrabschlussprüfung besorgt.
+### Art. 24 Ablehnung von Experten Will ein Lehrmeister Experten ablehnen, so muss dieses Begehren fünf Tage nach Erhalt des Prüfungsprogrammes schriftlich und begründet bei der Fachstelle zuhanden der Fachkommission eingereicht werden. <a id="art-24"></a>
 
-### Art. 24 Ablehnung von Experten <a id="art-24"></a>
+### Art. 25 Prüfungsmaterial, Arbeitsraum Der Lehrmeister hat seinem Lehrling das Material für die Prüfungsarbeit, das erforderliche Werkzeug, Maschinen und Arbeitsraum unentgeltlich zur Verfügung zu stellen oder dafür eine entsprechende Vergütung zu entrichten. <a id="art-25"></a>
 
-Will ein Lehrmeister Experten ablehnen, so muss dieses Begehren fünf Tage nach Erhalt des Prüfungsprogrammes schriftlich und begründet beim Amt zuhanden der Fachkommission eingereicht werden.
+### Art. 26* Übergabe des Fähigkeitszeugnisses <a id="art-26"></a>
 
-### Art. 25 Prüfungsmaterial, Arbeitsraum <a id="art-25"></a>
+### 1 Der Lehrmeister übergibt seinem Lehrling das ihm von der Fachstelle zugestellte Fähigkeitszeugnis und das dazu gehörende Notenblatt am Ende der vertraglichen Lehrzeit.
 
-Der Lehrmeister hat seinem Lehrling das Material für die Prüfungsarbeit, das erforderliche Werkzeug, Maschinen und Arbeitsraum unentgeltlich zur Verfügung zu stellen oder dafür eine entsprechende Vergütung zu entrichten.
-
-### Art. 26 Uebergabe des Fähigkeitszeugnisses <a id="art-26"></a>
-
-Der Lehrmeister übergibt seinem Lehrling das ihm vom Amt zugestellte Fähigkeitszeugnis und das dazu gehörende Notenblatt am Ende der vertraglichen Lehrzeit.
+### 2 Findet eine Abschlussfeier statt, wird das Fähigkeitszeugnis und das dazu gehörende Notenblatt den Lernenden an dieser Feier ausgehändigt.
 
 ## V. Prüflinge
 
-### Art. 27 Ablehnen von Experten <a id="art-27"></a>
+### Art. 27 Ablehnen von Experten Will ein Prüfling Experten ablehnen, so muss dieses Begehren fünf Tage nach Erhalt des Prüfungsprogrammes schriftlich und begründet bei der Fachstelle zuhanden der Fachkommission eingereicht werden. <a id="art-27"></a>
 
-Will ein Prüfling Experten ablehnen, so muss dieses Begehren fünf Tage nach Erhalt des Prüfungsprogrammes schriftlich und begründet beim Amt zuhanden der Fachkommission eingereicht werden.
-
-### Art. 28 Besichtigung der Prüfungswerkstatt <a id="art-28"></a>
-
-Der Prüfling hat das Recht, die Prüfungswerkstatt und deren Einrichtung, gemäss Hinweis im Prüfungsprogramm, zu besichtigen.
+### Art. 28 Besichtigung der Prüfungswerkstatt Der Prüfling hat das Recht, die Prüfungswerkstatt und deren Einrichtung, gemäss Hinweis im Prüfungsprogramm, zu besichtigen. <a id="art-28"></a>
 
 ## IV B/51/6
 
-### Art. 29 Einhaltung von Terminen <a id="art-29"></a>
+### Art. 29 Einhaltung von Terminen Die Prüflinge haben Termine und weitere Angaben laut Prüfungsprogramm sowie die Weisungen der Experten zu befolgen. Bei schuldhaft verpassten Terminen können keine Nachprüfungen gewährt werden. <a id="art-29"></a>
 
-Die Prüflinge haben Termine und weitere Angaben laut Prüfungsprogramm sowie die Weisungen der Experten zu befolgen. Bei schuldhaft verpassten Terminen können keine Nachprüfungen gewährt werden.
+### Art. 30 Erledigung der Prüfungsarbeit Der Prüfling ist gehalten, die Prüfungsaufgabe ohne Mithilfe von Drittpersonen in der zugewiesenen Prüfungswerkstatt mit dem zur Verfügung gestellten Material zu lösen. <a id="art-30"></a>
 
-### Art. 30 Erledigung der Prüfungsarbeit <a id="art-30"></a>
+### Art. 31 Prüfungsurlaub bei Militärdienst Prüflinge, die im Militärdienst sind, müssen für die Prüfungstage um Urlaub nachsuchen. Als Beleg dient das ihnen zugestellte Prüfungsprogramm. Die ausgewiesenen Bahnauslagen werden ihnen vom Kanton entschädigt. <a id="art-31"></a>
 
-Der Prüfling ist gehalten, die Prüfungsaufgabe ohne Mithilfe von Drittpersonen in der zugewiesenen Prüfungswerkstatt mit dem zur Verfügung gestellten Material zu lösen.
-
-### Art. 31 Prüfungsurlaub bei Militärdienst <a id="art-31"></a>
-
-Prüflinge, die im Militärdienst sind, müssen für die Prüfungstage um Urlaub nachsuchen. Als Beleg dient das ihnen zugestellte Prüfungsprogramm. Die ausgewiesenen Bahnauslagen werden ihnen vom Kanton entschädigt.
-
-### Art. 32 Kosten bei ausserkantonaler Prüfung <a id="art-32"></a>
-
-Prüflinge, die ausserhalb des Kantons die Prüfung ablegen müssen, haben vom Kanton Anspruch auf Entschädigung der Bahn- und allfälligen Uebernachtungskosten. Der Prüfling stellt dem Amt Rechnung.
+### Art. 32 Kosten bei ausserkantonaler Prüfung Prüflinge, die ausserhalb des Kantons die Prüfung ablegen müssen, haben vom Kanton Anspruch auf Entschädigung der Bahn- und allfälligen Übernachtungskosten. Der Prüfling stellt der Fachstelle Rechnung. <a id="art-32"></a>
 
 ### Art. 33 Vergütung von Schäden <a id="art-33"></a>
 
-<sup>1</sup> Schäden, die Prüflinge oder Experten an Maschinen und Räumlichkeiten verursachen, hat der Kanton bzw. der organisierende Verband zu vergüten.
+### 1 Schäden, die Prüflinge oder Experten an Maschinen und Räumlichkeiten verursachen, hat der Kanton bzw. der organisierende Verband zu vergüten.
 
-<sup>2</sup> Sind Schäden absichtlich oder grobfahrlässig verursacht worden oder auf mangelhafte Ausbildung des Lehrlings zurückzuführen, so steht dem Kanton oder dem Verband der Rückgriff auf die Fehlbaren zu.
+### 2 Sind Schäden absichtlich oder grobfahrlässig verursacht worden oder auf mangelhafte Ausbildung des Lehrlings zurückzuführen, so steht dem Kanton oder dem Verband der Rückgriff auf die Fehlbaren zu.
 
-### Art. 34 Widerhandlungen <a id="art-34"></a>
+#### Art. 34 Widerhandlungen <a id="art-34"></a>
 
-<sup>1</sup> Bei Widerhandlungen gegen die Prüfungsbestimmungen wird die Prüfung annulliert. In einem solchen Fall hat der Prüfling für die entstandenen Kosten aufzukommen.
+### 1 Bei Widerhandlungen gegen die Prüfungsbestimmungen wird die Prüfung annulliert. In einem solchen Fall hat der Prüfling für die entstandenen Kosten aufzukommen.
 
-<sup>2</sup> Zur Prüfung kann frühestens nach einem halben Jahr wieder angetreten werden.
+### 2 Zur Prüfung kann frühestens nach einem halben Jahr wieder angetreten werden.
 
 ## IV B/51/6
 
 ### Art. 35 Ausstellung der Prüfungsarbeiten <a id="art-35"></a>
 
-<sup>1</sup> Bei bestandener Prüfung ist der Prüfling verpflichtet, seine Prüfungsarbeit zur Ausstellung nach Artikel 7 zur Verfügung zu stellen.
+### 1 Bei bestandener Prüfung ist der Prüfling verpflichtet, seine Prüfungsarbeit zur Ausstellung nach Artikel 7 zur Verfügung zu stellen.
 
-<sup>2</sup> Der Prüfling hat auch die Möglichkeit, im Einverständnis mit dem Amt, berufliche Freizeitarbeiten auszustellen.
+### 2 Der Prüfling hat auch die Möglichkeit, im Einverständnis mit der Fachstelle, berufliche Freizeitarbeiten auszustellen.
 
 ## VI. Rechtsschutz
 
-### Art. 36* <a id="art-36"></a>
+### Art. 36* Der Rechtsschutz richtet sich nach Artikel 8<sup>a</sup> des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^art_36-1]. <a id="art-36"></a>
 
-Der Rechtsschutz richtet sich nach Artikel 8<sup>a</sup> des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung[^art_36-1].
-
-[^art_36-1]: GS IV B/51/1; nach Aenderung des EG durch die LG vom 7. Mai 1995 Artikel 8b 1.7.1996–21
+[^art_36-1]: Nach Änderung des EG durch die LG vom 7. Mai 1995 Artikel 8b 7.5.2006–30/31
 
 ## VII. Schlussbestimmungen
 
-### Art. 37 Zwischenprüfungen <a id="art-37"></a>
+### Art. 37 Zwischenprüfungen Die Bestimmungen dieses Reglementes gelten sinngemäss für die Zwischenprüfungen. <a id="art-37"></a>
 
-Die Bestimmungen dieses Reglementes gelten sinngemäss für die Zwischenprüfungen.
+### Art. 38 Nicht erfasste Fälle Über alle von diesem Reglement nicht erfassten Fälle entscheidet nach den Bestimmungen des Einführungsgesetzes über die Berufsbildung die Fachkommisssion oder die Fachstelle. <a id="art-38"></a>
 
-### Art. 38 Nicht erfasste Fälle <a id="art-38"></a>
+### Art. 39 Inkrafttreten Dieses Reglement tritt auf den 1. Januar 1982 in Kraft und ersetzt das Reglement vom 22. November 1971 für die kantonalen Lehrabschluss- und die Zwischenprüfungen. <a id="art-39"></a>
 
-Ueber alle von diesem Reglement nicht erfassten Fälle entscheidet nach den Bestimmungen des Einführungsgesetzes über die Berufsbildung die Fachkommisssion oder das Amt.
-
-### Art. 39 Inkrafttreten <a id="art-39"></a>
-
-Dieses Reglement tritt auf den 1. Januar 1982 in Kraft und ersetzt das Reglement vom 22. November 1971 für die kantonalen Lehrabschluss- und die Zwischenprüfungen.
-
-Aenderung des Reglementes:
+Änderungen des Reglementes:
 
 RR 28. März 1989 (SBE 4. Bd. Heft 1 S. 13)
 
 Titel vor Art. 36, Art. 36 in Kraft ab sofort
+
+Art. 26 bisheriger Text zu Abs. 1, Abs. 2 (n) in Kraft ab 1. Juli 2005
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Art. 1, 2, 3 Abs. 1, 2 und 4, 4, 5, 6, 7 Abs. 1, 8, 9 Abs.1, 11 Abs.1, 12, 15, 16,
+
+21 Abs. 2, 22 Abs. 1 und 3, 24, 26 Abs. 1, 27, 32, 35 Abs. 2, 38 in Kraft ab LG 7. Mai 2006

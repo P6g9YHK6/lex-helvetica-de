@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VI C/2/4"
 title: "Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe"
 link: "https://www.lexfind.ch/fe/de/tol/6948"
-version_date: "1997-01-01"
+version_date: "2006-05-07"
 type: "Dekret"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -15,75 +15,66 @@ Kanton Glarus
 
 1997
 
-## Vollziehungsverordnung zum Bundesgesetz über den Wehrpflichtersatz
+## Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe
 
 (Erlassen vom Landrat am 22. Januar 1997)
 
-Der Landrat,
+## Der Landrat, gestützt auf die Artikel 22 und 44 des Bundesgesetzes vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG) und auf Artikel 89 Buchstabe b der Kantonsverfassung[^der_landrat-1],
 
-gestützt auf die Artikel 22 und 44 des Bundesgesetzes vom 12. Juni 1959 über den Wehrpflichtersatz (WPEG) und auf Artikel 89 Buchstabe b der Kantonsverfassung[^vollziehungsverordnung_zum_bundesgesetz_-1],
+[^der_landrat-1]: GS I A/1/1 ** Aufgehoben LR 15. Februar 2006 per LG 2006 7.5.2006–30/31
 
-verordnet:
+## verordnet:
 
-[^vollziehungsverordnung_zum_bundesgesetz_-1]: GS I A/1/1 1.7.1997–22
+### Art. 1* Zuständigkeiten <a id="art-1"></a>
 
-### Art. 1 Vollzugsorgane <a id="art-1"></a>
+### 1 Der Vollzug der Bundesgesetzgebung über die Wehrpflichtersatzabgabe obliegt dem Kanton. Die Ortsgemeinden unterstützen den Kanton nach Massgabe dieser Verordnung bei der Aufgabenerfüllung.
 
-Der Vollzug der Bundesgesetzgebung über den Wehrpflichtersatz obliegt der Militärdirektion, dem Kreiskommando und den Sektionschefs. Die Aufsicht wird von der Militärdirektion wahrgenommen.
+### 2 Der Regierungsrat bezeichnet die Vollzugsorgane.
 
-### Art. 2 Kantonale Wehrpflichtersatzverwaltung <a id="art-2"></a>
+#### Art. 2** . . . . . . <a id="art-2"></a>
 
-Kantonale Wehrpflichtersatzverwaltung ist das Kreiskommando.
+#### Art. 3* Beschwerdeinstanz Rekurskommission im Sinne von Artikel 22 Absatz 3 WPEG ist das Verwaltungsgericht. <a id="art-3"></a>
 
-### Art. 3 Beschwerdeinstanz <a id="art-3"></a>
+#### Art. 4** . . . . . . <a id="art-4"></a>
 
-Rekurskommission im Sinne von Artikel 22 Absatz 3 WPEG ist das Verwaltungsgericht des Kantons Glarus.
+#### Art. 5* Amtshilfe durch kantonale Behörden und Gemeinden <a id="art-5"></a>
 
-### Art. 4 Sektionschef <a id="art-4"></a>
+### 1 Die kantonalen Verwaltungsbehörden und die Ortsgemeinden sind zur Amtshilfe verpflichtet.
 
-Im Zusammenhang mit dem Wehrpflichtersatz ist der Sektionschef insbesondere zuständig für: a. Meldung von Zuzug und Wegzug von Ersatzpflichtigen; b. Bezug der Ersatzabgaben; c. Bescheinigung der Zahlung der Ersatzabgabe im Dienstbüchlein; d. Einleitung des Mahn- und Verwarnverfahrens. Die Verwarngebühren verbleiben beim Sektionschef; e. Einleitung und Durchführung von Betreibungsverfahren; f. Mithilfe bei Einsprache- und Erlassverfahren;
-
-## VI C/2/4
-
-g. Buchführung über alle Ersatzabgaben, Gebühren und Bussen sowie über die Unkosten gemäss den Weisungen des Kreiskommandos; h. Ablieferung und Abrechnung der eingegangenen Beträge an die Staatskasse gemäss den Weisungen des Kreiskommandos; i. Die Umsetzung von allgemeinen und speziellen Weisungen der vorgesetzten Stellen.
-
-### Art. 5 Amtshilfe <a id="art-5"></a>
-
-Die Finanzdirektion, die Polizeidirektion, die Sanitätsdirektion, die Direktion des Innern und die Ortsgemeinden sind zur Amtshilfe verpflichtet.
-
-### Art. 6 Veranlagung <a id="art-6"></a>
-
-<sup>1</sup> Veranlagungsbehörde ist das Kreiskommando. Es kann bei der Vorbereitung der Veranlagung die Mithilfe der Steuerverwaltung, der Sektionschefs und der Ortsgemeinden beanspruchen.
-
-<sup>2</sup> Die Steuerverwaltung und die Ortsgemeinden stellen dem Kreiskommando auf dessen Begehren alle zur Veranlagung erforderlichen Unterlagen zur Verfügung.
-
-### Art. 7 Bezug <a id="art-7"></a>
-
-Bezugsbehörden für die Ersatzpflichtigen im Inland sind die Sektionschefs und für ersatzpflichtige Auslandurlauber das Kreiskommando.
-
-### Art. 8 Stundung und Erlass <a id="art-8"></a>
-
-<sup>1</sup> Stundungs- und Erlassgesuche im Sinne von Artikel 37 Absatz 2 WPEG sind beim zuständigen Sektionschef einzureichen. Dieser leitet sie nach Abklärung der persönlichen und finanziellen Verhältnisse mit Bericht und Antrag an das Kreiskommando weiter.
-
-<sup>2</sup> Zuständig für den Entscheid betreffend Stundung und Erlass ist das Kreiskommando. Die Entscheide des Kreiskommandos können innert 30 Tagen bei der Militärdirektion angefochten werden, die endgültig entscheidet.
-
-### Art. 9 Verwendung der Kantonseinnahmen <a id="art-9"></a>
-
-Der Kantonsanteil am Rohertrag der Ersatzabgaben, die Gebühren des Kreiskommandos und die Busseneinnahmen gelangen an die Staatskasse. Diese überweist die Busseneinnahmen an den Militärunterstützungsfonds.
+### 2 Die Veranlagungsbehörde kann bei der Vorbereitung der Veranlagung die Mithilfe der Steuerverwaltung und der Ortsgemeinden beanspruchen. Diese stellen der Veranlagungsbehörde auf deren Begehren alle zur Veranlagung erforderlichen Unterlagen zur Verfügung.
 
 ## VI C/2/4
 
-### Art. 10 Strafverfolgung <a id="art-10"></a>
+Wehrpflichtersatzgabe – Einführungsverordnung zum BG
 
-<sup>1</sup> Die gerichtliche Beurteilung von angefochtenen Strafverfügungen, welche das Kreiskommando gemäss Artikel 44 WPEG erlässt, ist Sache der Strafgerichtskommission des Kantonsgerichts.
+### Art. 6** . . . . . . <a id="art-6"></a>
 
-<sup>2</sup> Im übrigen richtet sich die Zuständigkeit der Strafverfolgungsbehörden nach dem Gerichtsorganisationsgesetz[^art_10-1] und nach der Strafprozessordnung[^art_10-2].
+### Art. 7* Mahngebühren Bei Verzug des Ersatzpflichtigen erhebt die Bezugsbehörde Mahngebühren. Der Regierungsrat regelt die Einzelheiten. <a id="art-7"></a>
 
-[^art_10-1]: GS III A/2
-[^art_10-2]: GS III F/1 1.7.1997–22
+### Art. 8* Stundung und Erlass Die Entscheide der Stundungs- und Erlassbehörde können innert 30 Tagen beim zuständigen Departement angefochten werden, das endgültig entscheidet. <a id="art-8"></a>
+
+### Art. 9* Verwendung der Kantonseinnahmen Der Kantonsanteil am Rohertrag der Ersatzabgaben, die Mahngebühren und die Busseneinnahmen gelangen an die Staatskasse. Diese überweist die Busseneinnahmen an den Militärunterstützungsfonds. <a id="art-9"></a>
+
+### Art. 10* Strafverfolgung <a id="art-10"></a>
+
+### 1 Die gerichtliche Beurteilung von angefochtenen Strafverfügungen, welche die zuständige kantonale Verwaltungsbehörde gemäss Artikel 44 WPEG erlässt, ist Sache der Strafgerichtskommission des Kantonsgerichts.
+
+### 2 Im Übrigen richtet sich die Zuständigkeit der Strafverfolgungsbehörden nach dem Gerichtsorganisationsgesetz[^2_im_übrigen_richtet_sich_die_zuständigk-1] und nach der Strafprozessord-
+
+[^2_im_übrigen_richtet_sich_die_zuständigk-1]: GS III A/2
+
+## nung[^nung2-1].
+
+[^nung2-1]: GS III F/1 ** Aufgehoben LR 15. Februar 2006 per LG 2006
 
 ### Art. 11 Aufhebung bisherigen Rechts und Inkrafttreten <a id="art-11"></a>
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung vom 2. Dezember 1987 zum Bundesgesetz über den Militärpflichtersatz aufgehoben.
+### 1 Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung vom 2. Dezember 1987 zum Bundesgesetz über den Militärpflichtersatz aufgehoben.
 
-<sup>2</sup> Diese Verordnung tritt auf den 1. Januar 1997 in Kraft.
+### 2 Diese Verordnung tritt auf den 1. Januar 1997 in Kraft.
+
+Änderung der Einführungsverordnung:
+
+LR 15. Febr. 2006 (SBE 9. Bd. Heft 6 S. 000)
+
+Titel, Ingress, Art. 1, 2 (+), 3, 4 (+), 5, 6 (+), 7, 8, 9, 10 Abs. 1 in Kraft

@@ -4,7 +4,7 @@ nr: "II G/2/1"
 title: "Kantonales Submissionsgesetz"
 short: "EG IVöB"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/II-G.2.1"
-version_date: "1997-07-01"
+version_date: "2006-05-07"
 type: "Gesetz"
 adopted: "2023-05-07"
 in_force_since: "1997-07-01"
@@ -15,7 +15,7 @@ Kanton Glarus
 
 # II G/2/1
 
-1997
+2002
 
 ## Kantonales Submissionsgesetz
 
@@ -99,7 +99,11 @@ Der Auftraggeber kann Anbieter vom Verfahren ausschliessen, aus dem Verzeichnis 
 
 #### II G/2/1
 
-e. Absprachen trifft, die einen wirksamen Wettbewerb verhindern oder beeinträchtigen; f. in einem Konkursverfahren steht; g. wesentliche Formvorschriften verletzt.
+e. Absprachen trifft, die einen wirksamen Wettbewerb verhindern oder beeinträchtigen; in einem Konkursverfahren steht;
+
+#### f.
+
+g. wesentliche Formvorschriften verletzt.
 
 ##### Art. 13 General- oder Totalunternehmer <a id="art-13"></a>
 
@@ -163,11 +167,23 @@ Aufträge werden im Einladungsverfahren vergeben, wenn der geschätzte Gesamtwer
 
 #### II G/2/1
 
-<sup>2</sup> Der Auftrag kann überdies in jedem Fall unter folgenden Voraussetzungen freihändig vergeben werden: a. In einem offenen oder selektiven Verfahren und im Einladungsverfahren gehen keine geeigneten Angebote ein, oder es erfüllt kein Anbieter die Eignungskriterien. b. Die Angebote sind aufeinander abgestimmt. c. Aufgrund der fachtechnischen oder künstlerischen Besonderheiten oder wegen Schutzrechten des geistigen Eigentums kommt nur ein Anbieter in Frage. d. Zwingende Gründe im Zusammenhang mit unvorhersehbaren Ereignissen lassen die Durchführung des offenen oder selektiven Verfahrens und des Einladungsverfahrens nicht zu. e. Es werden im Zusammenhang mit einem vergebenen Auftrag Ergänzungsarbeiten, -lieferungen oder -dienstleistungen notwendig. f. Es werden neue gleichartige Bauaufträge vergeben, die sich auf einen Grundauftrag beziehen, der im offenen oder selektiven Verfahren vergeben wurde; in der Ausschreibung des Grundauftrages ist auf diese Möglichkeit freihändiger Vergabe hingewiesen worden. g. Der Auftraggeber beschafft Güter an Warenbörsen. h. Der Auftraggeber kann eine Leistung im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den üblichen Preisen liegt. i. Der Auftrag wird einzig zu Forschungs-, Versuchs-, Studien- oder Entwicklungszwecken vergeben. k. Die Vergabe wurde widerrufen und die Bedingungen der Ausschreibung werden nicht wesentlich geändert.
+<sup>2</sup> Der Auftrag kann überdies in jedem Fall unter folgenden Voraussetzungen freihändig vergeben werden: a. In einem offenen oder selektiven Verfahren und im Einladungsverfahren gehen keine geeigneten Angebote ein, oder es erfüllt kein Anbieter die Eignungskriterien. b. Die Angebote sind aufeinander abgestimmt. c. Aufgrund der fachtechnischen oder künstlerischen Besonderheiten oder wegen Schutzrechten des geistigen Eigentums kommt nur ein Anbieter in Frage. d. Zwingende Gründe im Zusammenhang mit unvorhersehbaren Ereignissen lassen die Durchführung des offenen oder selektiven Verfahrens und des Einladungsverfahrens nicht zu. e. Es werden im Zusammenhang mit einem vergebenen Auftrag Ergänzungsarbeiten, -lieferungen oder -dienstleistungen notwendig. Es werden neue gleichartige Bauaufträge vergeben, die sich auf einen
 
-<sup>3</sup> Der Auftraggeber kann unabhängig vom Wert des ganzen Auftrags durch besonderen Beschluss Einzelaufträge dem freihändigen Verfahren unterstellen. Der Landrat legt in einer Verordnung[^ii_g_2_1-1] den Höchstbetrag je Einzelauftrag und seinen Anteil am Wert des ganzen Auftrags fest.
+#### f.
 
-[^ii_g_2_1-1]: GS II G/2/2
+Grundauftrag beziehen, der im offenen oder selektiven Verfahren vergeben wurde; in der Ausschreibung des Grundauftrages ist auf diese Möglichkeit freihändiger Vergabe hingewiesen worden. g. Der Auftraggeber beschafft Güter an Warenbörsen. h. Der Auftraggeber kann eine Leistung im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den üblichen Preisen liegt. Der Auftrag wird einzig zu Forschungs-, Versuchs-, Studien- oder Ent-
+
+#### i.
+
+wicklungszwecken vergeben. Die Vergabe wurde widerrufen und die Bedingungen der Ausschreibung
+
+#### k.
+
+werden nicht wesentlich geändert.
+
+<sup>3</sup> Der Auftraggeber kann unabhängig vom Wert des ganzen Auftrags durch besonderen Beschluss Einzelaufträge dem freihändigen Verfahren unterstellen. Der Landrat legt in einer Verordnung[^k-1] den Höchstbetrag je Einzelauftrag und seinen Anteil am Wert des ganzen Auftrags fest.
+
+[^k-1]: GS II G/2/2
 
 ##### Art. 22 Anpassung der Schwellenwerte <a id="art-22"></a>
 
@@ -209,17 +225,17 @@ Die Einladung zur Angebotsabgabe geschieht im freihändigen Verfahren durch dire
 
 <sup>2</sup> Der Auftraggeber kann für die Aushändigung der Ausschreibungsunterlagen ein Depot verlangen. Bei Einreichung eines ordnungsgemässen Angebotes wird dem Anbieter der bezahlte Betrag zurückvergütet.
 
-## Viertes Kapitel: Oeffnung, Prüfung, Zuschlag und Zuständigkeit
+## Viertes Kapitel: Öffnung, Prüfung, Zuschlag und Zuständigkeit
 
-### Art. 28 Oeffnung der Angebote <a id="art-28"></a>
+### Art. 28 Öffnung der Angebote <a id="art-28"></a>
 
 <sup>1</sup> Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte öffnen.
 
 ### II G/2/1
 
-<sup>2</sup> Ueber die Oeffnung wird ein Protokoll erstellt, das die Beauftragten unterzeichnen.
+<sup>2</sup> Über die Öffnung wird ein Protokoll erstellt, das die Beauftragten unterzeichnen.
 
-<sup>3</sup> Die Anbieter können bei der Oeffnung der Angebote anwesend sein.
+<sup>3</sup> Die Anbieter können bei der Öffnung der Angebote anwesend sein.
 
 <sup>4</sup> Ort und Zeit der Offertöffnung sind in den Offertunterlagen anzugeben.
 
@@ -233,7 +249,21 @@ Die Einladung zur Angebotsabgabe geschieht im freihändigen Verfahren durch dire
 
 #### Art. 30 Kriterien für den Zuschlag <a id="art-30"></a>
 
-<sup>1</sup> Grundsätzlich erhält das wirtschaftlich günstigste Angebot den Zuschlag. Neben dem Preis können insbesondere folgende Kriterien berücksichtigt werden: a. Wirtschaftlichkeit; b. Garantie- und Unterhaltsleistungen; c. Kundendienst; d. Betriebskosten; e. technischer Wert; f. Zweckmässigkeit; g. Aesthetik; h. Umweltverträglichkeit; i. Erfahrung, Fachkompetenz; k. Aus- und Weiterbildung; l. soziale Aspekte.
+<sup>1</sup> Grundsätzlich erhält das wirtschaftlich günstigste Angebot den Zuschlag. Neben dem Preis können insbesondere folgende Kriterien berücksichtigt werden: a. Wirtschaftlichkeit; b. Garantie- und Unterhaltsleistungen; c. Kundendienst; d. Betriebskosten; e. technischer Wert; Zweckmässigkeit;
+
+### f.
+
+g. Ästhetik; h. Umweltverträglichkeit; Erfahrung, Fachkompetenz;
+
+### i.
+
+Aus- und Weiterbildung;
+
+### k.
+
+soziale Aspekte.
+
+### l.
 
 <sup>2</sup> Angebote, bei welchen der Ausführungs- bzw. Liefertermin oder die geforderte Qualität nicht eingehalten werden kann, fallen für den Zuschlag ausser Betracht.
 
@@ -243,7 +273,7 @@ Die Einladung zur Angebotsabgabe geschieht im freihändigen Verfahren durch dire
 
 #### Art. 31 Zuständigkeit <a id="art-31"></a>
 
-<sup>1</sup> Die Direktionen oder durch Gesetz, Verordnung oder Beschluss des Regierungsrates eingesetzte Kommissionen können die Aufträge in eigener Kompetenz vergeben, wenn der geschätzte Gesamtwert:
+<sup>1</sup> Die Departemente oder durch Gesetz, Verordnung oder Beschluss des Regierungsrates eingesetzte Kommissionen können die Aufträge in eigener Kompetenz vergeben, wenn der geschätzte Gesamtwert:
 
 ### II G/2/1
 
@@ -311,7 +341,7 @@ Das Verwaltungsgericht ist einzige kantonale Instanz für die Behandlung von Bes
 
 ##### Art. 40 Ergänzendes Recht <a id="art-40"></a>
 
-Im übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
+Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
 
 ### Zweiter Abschnitt: Haftung des Auftraggebers und des Anbieters
 
@@ -321,9 +351,9 @@ Im übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz
 
 <sup>2</sup> Die Haftung ist auf die Aufwendungen beschränkt, die dem Anbieter im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren entstanden sind.
 
-<sup>3</sup> Im übrigen richtet sich die Haftung nach dem Staatshaftungsgesetz[^art_41-1].
+<sup>3</sup> Im Übrigen richtet sich die Haftung nach dem Staatshaftungsgesetz[^art_41-1].
 
-[^art_41-1]: GS II F/2 1.7.1997–22
+[^art_41-1]: GS II F/2 7.5.2006–30/31
 
 #### Art. 42 Verfahren <a id="art-42"></a>
 
@@ -343,7 +373,7 @@ Der Landrat erlässt durch eine Verordnung ergänzende Vorschriften, insbesonder
 
 c. die Ausschreibung; d. die Eröffnung und Veröffentlichung; e. den Planungs- und Gesamtleistungswettbewerb.
 
-#### Art. 45 Ueberwachung der Anbieter <a id="art-45"></a>
+#### Art. 45 Überwachung der Anbieter <a id="art-45"></a>
 
 Der Auftraggeber kann die Einhaltung der Arbeitsschutzbestimmungen, der Arbeitsbedingungen und der Gleichbehandlung von Frau und Mann kontrollieren oder kontrollieren lassen. Auf Verlangen haben die Anbieter die Einhaltung nachzuweisen.
 
@@ -360,3 +390,9 @@ Jeder Auftraggeber erstellt über die vergebenen Aufträge, die über den GATT-S
 <sup>1</sup> Dieses Gesetz tritt am 1. Juli 1997 in Kraft.
 
 <sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+Änderung des Gesetzes:
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Art. 31 Abs. 1 in Kraft ab LG 2006

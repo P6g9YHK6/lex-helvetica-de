@@ -4,7 +4,7 @@ nr: "VIII D/5/2"
 title: "Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer"
 short: "VVO EG FamZG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.5.2"
-version_date: "2004-01-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2008-11-11"
 in_force_since: "2004-01-01"
@@ -15,27 +15,25 @@ Kanton Glarus
 
 # VIII D/5/2
 
-1995
+2004
 
 ## Vollziehungsverordnung zum Gesetz über Kinderzulagen für Arbeitnehmer
 
 (Vom 12. Januar 1976)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 22 des Gesetzes über Kinderzulagen für Arbeitnehmer,[^der_regierungsrat-1]
 
-gestützt auf Artikel 22 des Gesetzes über Kinderzulagen für Arbeitnehmer,[^vollziehungsverordnung_zum_gesetz_über-1]
+[^der_regierungsrat-1]: GS VIII D/5/1 7.5.2006–30/31
 
-beschliesst:
-
-[^vollziehungsverordnung_zum_gesetz_über-1]: GS VIII D/5/1 1.7.1985–10
+## beschliesst:
 
 ## I. Geltungsbereich
 
 ### Art. 1* <a id="art-1"></a>
 
-<sup>1</sup> Die Unterstellung eines Arbeitgebers bezieht sich auf alle in seinem Dienste stehenden Arbeitnehmer.
+### 1 Die Unterstellung eines Arbeitgebers bezieht sich auf alle in seinem Dienste stehenden Arbeitnehmer.
 
-<sup>2</sup> Zweigniederlassungen und Betriebsstätten eines Arbeitgebers, dessen Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden.
+### 2 Zweigniederlassungen und Betriebsstätten eines Arbeitgebers, dessen Hauptbetrieb in einem andern Kanton liegt, können auf Begehren des Arbeitgebers der kantonalen Kasse des Hauptbetriebes angeschlossen werden.
 
 ## II. Kinderzulagen
 
@@ -43,135 +41,117 @@ beschliesst:
 
 Anspruch bei Krankheit und Schwangerschaft; Berechnung der Kinderzulagen
 
-<sup>1</sup> Bei Krankheit und Schwangerschaft sind die Kinderzulagen solange zu gewähren, als ein Dienstverhältnis bzw. eine Lohnfortzahlungspflicht gemäss den Artikeln 324 ff. OR besteht, mindestens aber noch für den laufenden und die zwei folgenden Kalendermonate.
+### 1 Bei Krankheit und Schwangerschaft sind die Kinderzulagen solange zu gewähren, als ein Dienstverhältnis bzw. eine Lohnfortzahlungspflicht gemäss
 
-<sup>2</sup> Für Arbeitnehmer, die während mindestens 160 Arbeitsstunden im Monat tätig sind, werden die Kinderzulagen nach dem Monatsansatz berechnet.
+#### Artikel 324 ff. OR besteht, mindestens aber noch für den laufenden und die zwei folgenden Kalendermonate. <a id="art-324"></a>
 
-<sup>3</sup> Für Arbeitnehmer, die während weniger als 160 Stunden im Monat tätig sind, werden die Kinderzulagen nach dem Tagesansatz berechnet.
+### 2 Für Arbeitnehmer, die während mindestens 160 Arbeitsstunden im Monat tätig sind, werden die Kinderzulagen nach dem Monatsansatz berechnet.
 
-4 Der Monatsansatz gilt für 20 Arbeitstage, wobei der Samstag nicht als Arbeitstag mitgezählt wird. Der Tagesansatz gilt für acht Arbeitsstunden.
+### 3 Für Arbeitnehmer, die während weniger als 160 Stunden im Monat tätig sind, werden die Kinderzulagen nach dem Tagesansatz berechnet.
 
-### Art. 3 Kinder in Ausbildung <a id="art-3"></a>
+### 4 Der Monatsansatz gilt für 20 Arbeitstage, wobei der Samstag nicht als Arbeitstag mitgezählt wird. Der Tagesansatz gilt für acht Arbeitsstunden.
 
-Kinder in Ausbildung sind zulageberechtigt, wenn sie in einer Berufslehre stehen, eine Berufsschule, Mittelschule oder höhere Lehranstalt besuchen, im Hinblick auf den zukünftigen Beruf ein Volontariat oder ein Praktikum absolvieren.
+#### Art. 3* Kinder in Ausbildung Kinder in Ausbildung sind zulageberechtigt, wenn sie in einer Berufslehre stehen, eine Berufsfachschule, Mittelschule oder höhere Lehranstalt besuchen oder im Hinblick auf den zukünftigen Beruf ein Volontariat oder ein Praktikum absolvieren. <a id="art-3"></a>
 
 ## VIII D/5/2
 
 ### Art. 4 Geltendmachung des Anspruchs <a id="art-4"></a>
 
-<sup>1</sup> Der Arbeitnehmer hat den Anspruch auf Kinderzulagen in der Regel durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber oder bei der Kasse, welcher der Arbeitgeber angehört, geltend zu machen.
+### 1 Der Arbeitnehmer hat den Anspruch auf Kinderzulagen in der Regel durch Einreichen eines ausgefüllten Anmeldeformulars beim Arbeitgeber oder bei der Kasse, welcher der Arbeitgeber angehört, geltend zu machen.
 
-<sup>2</sup> Macht der Arbeitnehmer seinen Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
+### 2 Macht der Arbeitnehmer seinen Anspruch nicht selbst geltend, so kann die Anmeldung durch den andern Elternteil, den gesetzlichen Vertreter sowie die Person oder Amtsstelle, die für das Kind sorgt, erfolgen.
 
-### Art. 5 Auskunfts- und Meldepflicht des Arbeitnehmers <a id="art-5"></a>
+#### Art. 5 Auskunfts- und Meldepflicht des Arbeitnehmers Wer Kinderzulagen beansprucht, hat dem Arbeitgeber oder den zuständigen Kassenorganen über alle für die Gewährung der Kinderzulagen massgebenden Verhältnisse wahrheitsgetreu Auskunft zu geben, ihnen jede Veränderung anzuzeigen und den Anspruch auf Verlangen durch entsprechende Ausweise zu belegen. <a id="art-5"></a>
 
-Wer Kinderzulagen beansprucht, hat dem Arbeitgeber oder den zuständigen Kassenorganen über alle für die Gewährung der Kinderzulagen massgebenden Verhältnisse wahrheitsgetreu Auskunft zu geben, ihnen jede Veränderung anzuzeigen und den Anspruch auf Verlangen durch entsprechende Ausweise zu belegen.
+#### Art. 6 Auszahlung der Kinderzulagen <a id="art-6"></a>
 
-### Art. 6 Auszahlung der Kinderzulagen <a id="art-6"></a>
+### 1 Die Kinderzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden die Kinderzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
 
-<sup>1</sup> Die Kinderzulagen sind in der Regel durch den Arbeitgeber auszuzahlen. Werden die Kinderzulagen gleichzeitig mit dem Lohn bezahlt, so sind sie ziffernmässig auszuscheiden und als solche zu bezeichnen.
+### 2 Der Arbeitgeber hat über die ausbezahlten Kinderzulagen periodisch mit der Kasse abzurechnen.
 
-<sup>2</sup> Der Arbeitgeber hat über die ausbezahlten Kinderzulagen periodisch mit der Kasse abzurechnen.
-
-<sup>3</sup> Kommt der Arbeitgeber seinen Pflichten nicht nach, so haben die Kassen die Kinderzulagen dem Arbeitnehmer direkt auszuzahlen.
+### 3 Kommt der Arbeitgeber seinen Pflichten nicht nach, so haben die Kassen die Kinderzulagen dem Arbeitnehmer direkt auszuzahlen.
 
 ## III. Organisation
 
 ### 1. Anerkannte Kassen
 
-#### Art. 7 Anerkennung <a id="art-7"></a>
+#### Art. 7* Anerkennung <a id="art-7"></a>
 
-<sup>1</sup> Kassen im Sinne des Artikels 13 des Gesetzes können jeweils mit Wirkung auf den 1. Januar anerkannt werden. Das Gesuch um Anerkennung ist bis zum 30. September des vorangehenden Jahres der Direktion des Innern zuhanden des Regierungsrates einzureichen.
+### 1 Kassen im Sinne des Artikels 13 des Gesetzes können jeweils mit Wirkung auf den 1. Januar anerkannt werden. Das Gesuch um Anerkennung ist bis zum 30. September des vorangehenden Jahres dem Departement für Volkswirtschaft und Inneres (Departement) einzureichen, welches darüber entscheidet.
 
-<sup>2</sup> Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse sowie die Höhe der Kinderzulagen und der Beiträge ersichtlich sein. Dem Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus niedergelassenen Mitglieder im Doppel beizulegen.
-
-<sup>3</sup> Die Anerkennung wird vom Regierungsrat ausgesprochen.
+### 2 Aus dem Anerkennungsgesuch müssen Organisation und Sitz der Kasse sowie die Höhe der Kinderzulagen und der Beiträge ersichtlich sein. Dem
 
 ## VIII D/5/2
 
-### Art. 8 Jahresrechnung und Berichterstattung <a id="art-8"></a>
+## Gesuch sind die Statuten und Reglemente sowie die Liste der im Kanton Glarus niedergelassenen Mitglieder im Doppel beizulegen.
 
-Die anerkannten Kassen haben ihre Rechnung jeweils auf den 31. Januar abzuschliessen. Jahresrechnung, Geschäfts- und Revisionsbericht sind der Direktion des Innern binnen sechs Monaten nach Rechnungsabschluss zur Ueberprüfung einzureichen.
+### 3 . . . . . .**
 
-### Art. 9 Meldepflicht <a id="art-9"></a>
+#### Art. 8* Jahresrechnung und Berichterstattung Die anerkannten Kassen haben ihre Rechnung jeweils auf den 31. Januar abzuschliessen. Jahresrechnung, Geschäfts- und Revisionsbericht sind dem Departement binnen sechs Monaten nach Rechnungsabschluss zur Überprüfung einzureichen. <a id="art-8"></a>
 
-<sup>1</sup> Die anerkannten Kassen haben Aenderungen ihrer Statuten und Reglemente unverzüglich der Direktion des Innern anzuzeigen.
+#### Art. 9* Meldepflicht <a id="art-9"></a>
 
-<sup>2</sup> Aenderungen im Mitgliederregister sind jeweils der kantonalen Kasse bis zum 30. September im Doppel zu melden.
+### 1 Die anerkannten Kassen haben Änderungen ihrer Statuten und Reglemente unverzüglich dem Departement anzuzeigen.
 
-### Art. 10 Auflösung <a id="art-10"></a>
+### 2 Änderungen im Mitgliederregister sind jeweils der kantonalen Kasse bis zum 30. September im Doppel zu melden.
 
-<sup>1</sup> Die anerkannten Kassen können sich nur auf Jahresende auflösen.
+#### Art. 10* Auflösung <a id="art-10"></a>
 
-<sup>2</sup> Die Kasse hat im Falle ihrer Auflösung der kantonalen Kasse auf den vorangehenden 30. September eine Liste ihrer Mitglieder zuzustellen und zuhanden der Direktion des Innern eine Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen sechs Monaten nach Rechnungsabschluss einzureichen.
+### 1 Die anerkannten Kassen können sich nur auf Jahresende auflösen.
+
+### 2 Die Kasse hat im Falle ihrer Auflösung der kantonalen Kasse auf den vorangehenden 30. September eine Liste ihrer Mitglieder zuzustellen und zuhanden des Departements eine Schlussabrechnung mit Revisions- und Kassenbericht spätestens binnen sechs Monaten nach Rechnungsabschluss einzureichen.
 
 ### 2. Kantonale Kasse
 
 #### Art. 11 Beitrittspflicht <a id="art-11"></a>
 
-<sup>1</sup> Der kantonalen Kasse haben alle Arbeitgeber beizutreten, die nicht einer anerkannten Kasse angehören.
+### 1 Der kantonalen Kasse haben alle Arbeitgeber beizutreten, die nicht einer anerkannten Kasse angehören.
 
-<sup>2</sup> Der kantonalen Kasse obliegt die Kontrolle über die Unterstellung der Arbeitgeber.
+### 2 Der kantonalen Kasse obliegt die Kontrolle über die Unterstellung der Arbeitgeber.
 
-#### Art. 12* <a id="art-12"></a>
+#### Art. 12* Beitragspflicht <a id="art-12"></a>
 
-Beitragspflicht
-
-<sup>1</sup> Die der kantonalen Kasse angeschlossenen Arbeitgeber haben ihr einen Beitrag von 1,9 Prozent der AHV-beitragspflichtigen Lohnsumme zu entrichten.
-
-<sup>2</sup> Erweist sich der Beitrag gemäss Absatz 1 als zu hoch oder als zu tief, so hat der Regierungsrat den Beitrag nach den Grundsätzen des Umlageverfahrens herabzusetzen oder zu erhöhen.
+### 1 Die der kantonalen Kasse angeschlossenen Arbeitgeber haben ihr einen Beitrag von 1,9 Prozent der AHV-beitragspflichtigen Lohnsumme zu entrichten.
 
 ## VIII D/5/2
 
-### Art. 13 Verwaltungskosten <a id="art-13"></a>
+### 2 Erweist sich der Beitrag gemäss Absatz 1 als zu hoch oder als zu tief, so hat der Regierungsrat den Beitrag nach den Grundsätzen des Umlageverfahrens herabzusetzen oder zu erhöhen.
 
-<sup>1</sup> Die Verwaltungskosten der kantonalen Kasse sind durch die Arbeitgeberbeiträge zu decken.
+#### Art. 13 Verwaltungskosten <a id="art-13"></a>
 
-<sup>2</sup> Die kantonale Kasse leistet der Ausgleichskasse des Kantons Glarus eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte. Die Kostenvergütung wird vom Regierungsrat festgesetzt.
+### 1 Die Verwaltungskosten der kantonalen Kasse sind durch die Arbeitgeberbeiträge zu decken.
+
+### 2 Die kantonale Kasse leistet der Ausgleichskasse des Kantons Glarus eine Vergütung nach Massgabe der Beanspruchung für die Besorgung ihrer Geschäfte. Die Kostenvergütung wird vom Regierungsrat festgesetzt.
 
 ### 3. Gemeinsame Bestimmungen
 
 #### Art. 14 Kassenwechsel <a id="art-14"></a>
 
-<sup>1</sup> Ein Kassenwechsel kann jeweils nur auf Jahresende nach Voranzeige bis zum 30. September erfolgen.
+### 1 Ein Kassenwechsel kann jeweils nur auf Jahresende nach Voranzeige bis zum 30. September erfolgen.
 
-<sup>2</sup> Die AHV-rechtlichen Bestimmungen über den Kassenwechsel sind sinngemäss anwendbar.
+### 2 Die AHV-rechtlichen Bestimmungen über den Kassenwechsel sind sinngemäss anwendbar.
 
 #### Art. 15 Kassenrevision und Arbeitgeberkontrolle <a id="art-15"></a>
 
-<sup>1</sup> Die Kassen sind periodisch zu revidieren.
+### 1 Die Kassen sind periodisch zu revidieren.
 
-<sup>2</sup> Die den Kassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
+### 2 Die den Kassen angeschlossenen Arbeitgeber sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
 
-<sup>3</sup> Die AHV-rechtlichen Bestimmungen über die Kassenrevision und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
+### 3 Die AHV-rechtlichen Bestimmungen über die Kassenrevision und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
 
-#### Art. 16 Steuerfreiheit <a id="art-16"></a>
+#### Art. 16 Steuerfreiheit Die Kassen sind von sämtlichen Steuern des Kantons und der Gemeinden befreit. <a id="art-16"></a>
 
-Die Kassen sind von sämtlichen Steuern des Kantons und der Gemeinden befreit.
-
-#### Art. 17 Auskunftspflicht kantonaler und kommunaler Behörden <a id="art-17"></a>
-
-Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden haben den Kassen die für die Durchführung des Gesetzes notwendigen Auskünfte kostenlos zu erteilen.
-
-## IV. Schluss- und Uebergangsbestimmungen
-
-### Art. 18 Inkrafttreten <a id="art-18"></a>
-
-Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. Mai 1974 und diese Vollziehungsverordnung treten, gestützt auf den Beschluss des Land-
+#### Art. 17 Auskunftspflicht kantonaler und kommunaler Behörden Die Verwaltungs- und Rechtspflegebehörden des Kantons und der Gemeinden haben den Kassen die für die Durchführung des Gesetzes notwendigen Auskünfte kostenlos zu erteilen. <a id="art-17"></a>
 
 ## VIII D/5/2
 
-rates vom 17. Dezember 1975 über die Inkraftsetzung des Gesetzes über Kinderzulagen für Arbeitnehmer, auf den 1. Januar 1977 in Kraft.
+## IV. Schluss- und Übergangsbestimmungen
 
-### Art. 19 Anerkennungsgesuche <a id="art-19"></a>
+### Art. 18 Inkrafttreten Das Gesetz über Kinderzulagen für Arbeitnehmer vom 12. Mai 1974 und diese Vollziehungsverordnung treten, gestützt auf den Beschluss des Landrates vom 17. Dezember 1975 über die Inkraftsetzung des Gesetzes über Kinderzulagen für Arbeitnehmer, auf den 1. Januar 1977 in Kraft. <a id="art-18"></a>
 
-Kassen, die ihre Tätigkeit auf den 1. Januar 1977 aufnehmen wollen, haben das Gesuch um Anerkennung der Direktion des Innern bis zum 30. September 1976 einzureichen.
+### Art. 19 und 20** . . . . . . <a id="art-19"></a>
 
-### Art. 20 Kassenbeitritt <a id="art-20"></a>
-
-Arbeitgeber, die bis zum 31. März 1977 nicht einer anerkannten Kasse beigetreten sind, werden der kantonalen Kasse angeschlossen. Beitritt oder Anschluss haben rückwirkend auf den 1. Januar 1977 zu erfolgen.
-
-Aenderungen der Vollziehungsverordnung:
+Änderungen der Verordnung:
 
 RR 28. Febr. 1984 (SBE 2. Bd. Heft 7 S. 311)
 
@@ -182,3 +162,7 @@ Art. 1 Abs. 2 bisher Abs. 3, Art. 2 Abs. 1 (n) Abs. 2, 3 und 4 bisher 1,
 2 und 3. In Kraft rückwirkend auf den 1. Januar 1985
 
 RR 19. Sept. 1989 (SBE 4. Bd. Heft 2 S. 120)
+
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+
+Art. 3, 7 Abs. 1 und 3 (+), 8, 9 Abs. 1, 10 Abs. 2, 19 (+), 20 (+) in Kraft
