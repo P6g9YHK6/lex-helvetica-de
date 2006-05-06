@@ -16,4 +16,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VII D/4/1](VII%20D-4-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kantonales%20Schifffahrtsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | Kantonales Schifffahrtsgesetz | 1987-10-01 | 1987-10-01 |
+| [VII D/4/1](VII%20D-4-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Binnenschifffahrt%20%28Kantonales%20Schifffahrtsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt | Kantonales Schifffahrtsgesetz | 1987-10-01 | 2006-05-07 |
