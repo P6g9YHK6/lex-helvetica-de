@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX D/4/1](IX%20D-4-1%20Verordnung%20%C3%BCber%20die%20landwirtschaftlichen%20Strukturverbesserungen%20und%20die%20sozialen%20Begleitmassnahmen.md) | Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen | Strukturverbesserungsverordnung; kant. SVV | 2003-02-01 | 2003-02-01 |
+| [IX D/4/1](IX%20D-4-1%20Verordnung%20%C3%BCber%20die%20landwirtschaftlichen%20Strukturverbesserungen%20und%20die%20sozialen%20Begleitmassnahmen.md) | Verordnung über die landwirtschaftlichen Strukturverbesserungen und die sozialen Begleitmassnahmen | Strukturverbesserungsverordnung; kant. SVV | 2003-02-01 | 2006-05-07 |

@@ -4,53 +4,55 @@ nr: "VIII B/3/4"
 title: "Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen"
 short: "Deponieabgabeverordnung, DAV"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.3.4"
-version_date: "2004-01-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2003-04-01"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
+Kanton Glarus
+
 # VIII B/3/4
+
+2003
 
 ## Verordnung über die Erhebung einer Abfallabgabe auf die Deponierung von Inertstoffen
 
 (Vom 1. April 2003)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 35 des Kantonalen Umweltschutzgesetzes[^der_regierungsrat-1],
 
-gestützt auf Artikel 35 des Kantonalen Umweltschutzgesetzes[^verordnung_über_die_erhebung_einer_abfal-1],
+[^der_regierungsrat-1]: GS VIII B/1/3 7.5.2006–30/31
 
-beschliesst:
+## beschliesst:
 
-[^verordnung_über_die_erhebung_einer_abfal-1]: GS VIII B/1/3 23.9. 2003–28
+### Art. 1 Gegenstand Für die Deponierung von Inertstoffen wird eine Abfallabgabe eingefordert. Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle belastete Standorte sowie für entsprechende Abklärungen anfallen. <a id="art-1"></a>
 
-### Art. 1 Gegenstand <a id="art-1"></a>
+### Art. 2 Abgabepflicht Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet. <a id="art-2"></a>
 
-Für die Deponierung von Inertstoffen wird eine Abfallabgabe eingefordert. Diese Abgabe ist zweckgebunden und dient der Bezahlung von Kosten, die beim Kanton zufolge der Sanierung von Deponien und andern durch Abfälle belastete Standorte sowie für entsprechende Abklärungen anfallen.
+### Art. 3* Abgabesatz <a id="art-3"></a>
 
-### Art. 2 Abgabepflicht <a id="art-2"></a>
+### 1 Die Abgabe beträgt 1.50 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Inertstoff.
 
-Die Abgabe ist vom Betreiber von Inertstoffdeponien geschuldet.
+### 2 Der Abgabeschuldner ist verpflichtet, über die angelieferten Mengen Buch zu führen und auf Verlangen Einsicht zu gewähren.
 
-### Art. 3* <a id="art-3"></a>
+#### Art. 4 Verfalltermin Die für das jeweilige Vorjahr geschuldete Abgabe ist bis spätestens Ende Februar des laufenden Jahres zu zahlen. Für verspätete Zahlungen wird ein Verzugszins von 5 Prozent p. a. verlangt. <a id="art-4"></a>
 
-Abgabesatz
+#### Art. 4<sup>a</sup> Veranlagung und Bezug Veranlagungs- und Bezugsbehörde ist die Abteilung Umweltschutz und Energie. <a id="art-4a"></a>
 
-<sup>1</sup> Die Abgabe beträgt 1.50 Franken (plus Mehrwertsteuer) pro losen Kubikmeter deponierten Inertstoff.
+## VIII B/3/4
 
-<sup>2</sup> Der Abgabeschuldner ist verpflichtet, über die angelieferten Mengen Buch zu führen und auf Verlangen Einsicht zu gewähren.
+Erhebung Abfallabgabe auf Deponierung von Inertstoffen – V
 
-### Art. 4 Verfalltermin <a id="art-4"></a>
+### Art. 5 Inkrafttreten Diese Verordnung tritt auf den 1. Januar 2004 in Kraft. <a id="art-5"></a>
 
-Die für das jeweilige Vorjahr geschuldete Abgabe ist bis spätestens Ende Februar des laufenden Jahres zu zahlen. Für verspätete Zahlungen wird ein Verzugszins von 5 Prozent p. a. verlangt.
-
-### Art. 5 Inkrafttreten <a id="art-5"></a>
-
-Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
-
-Aenderung der Verordnung:
+Änderungen der Verordnung:
 
 RR 23. Sept. 2003 (SBE 9. Bd. Heft 1 S. 17)
 
 Art. 3 Abs. 1 in Kraft ab 1. Januar 2004
+
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+
+Art. 4a (n) in Kraft ab Landsgemeinde 2006

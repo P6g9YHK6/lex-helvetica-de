@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IV B/50/1](IV%20B-50-1%20Verordnung%20%C3%BCber%20das%20Freiwillige%20Schulische%20Zusatzangebot.md) | Verordnung über das Freiwillige Schulische Zusatzangebot |  | 2002-08-01 | 2002-08-01 |
+| [IV B/50/1](IV%20B-50-1%20Verordnung%20%C3%BCber%20das%20Freiwillige%20Schulische%20Zusatzangebot.md) | Verordnung über das Freiwillige Schulische Zusatzangebot |  | 2002-08-01 | 2006-05-07 |
