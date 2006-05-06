@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VI E/211/1](VI%20E-211-1%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Kantonales%20Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonales Jagdgesetz | 2006-05-07 | 2006-05-07 |
+| [VI E/211/2](VI%20E-211-2%20Verordnung%20zum%20kantonalen%20Jagdgesetz%20%28Jagdverordnung%29.md) | Verordnung zum kantonalen Jagdgesetz | Jagdverordnung | 2006-05-07 | 2006-05-07 |
 | [VI E/211/3](VI%20E-211-3%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Verg%C3%BCtung%20von%20Wildsch%C3%A4den%20%28Wildschadenverordnung%29.md) | Verordnung über die Verhütung und Vergütung von Wildschäden | Wildschadenverordnung | 2006-05-07 | 2006-05-07 |
 | [VI E/211/5](VI%20E-211-5%20Beschluss%20%C3%BCber%20die%20Auszahlung%20von%20Pr%C3%A4mien%20f%C3%BCr%20erlegte%20F%C3%BCchse%20und%20Steinmarder.md) | Beschluss über die Auszahlung von Prämien für erlegte Füchse und Steinmarder |  | 1998-08-01 | 1998-08-01 |
 | [VI E/211/6](VI%20E-211-6%20Vollzugsverordnung%20zur%20Regulierung%20von%20Steinbockbest%C3%A4nden.md) | Vollzugsverordnung zur Regulierung von Steinbockbeständen |  | 2006-05-07 | 2006-05-07 |
