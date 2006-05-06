@@ -3,55 +3,43 @@ canton: "GL"
 nr: "VIII E/25/4"
 title: "Verordnung über den Dr.-Emilia-Mercier-Fonds für Gehörlose"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-E.25.4"
-version_date: "1991-11-05"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1991-11-05"
 in_force_since: "1991-11-05"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-# VIII E/25/4
+# Reglement über den Dr.-Emilia-Mercier-Fonds für Gehörlose
 
-## Reglement über den Dr.-Emilia-Mercier-Fonds für Taubstummenfürsorge
+Vom 05.11.1991 (Stand 07.05.2006)
 
 (Erlassen vom Regierungsrat am 5. November 1991)
 
-### Art. 1 <a id="art-1"></a>
+## Art. 1 Grundlage <a id="art-1"></a>
 
-Grundlage
+<sup>1</sup> Unter der Bezeichnung «Dr.-Emilia-Mercier-Fonds für Gehörlose» besteht beim Departement Volkswirtschaft und Inneres (Departement) ein Fonds, der auf eine Schenkung der Erben von Frau Dr. med. Emilia Mercier, Glarus, zurückgeht.
 
-Unter der Bezeichnung «Dr.-Emilia-Mercier-Fonds für Taubstummenfürsorge» besteht bei der Fürsorgedirektion ein Fonds, der auf eine Schenkung der Erben von Frau Dr. med. Emilia Mercier, Glarus, zurückgeht.
+## Art. 2 Zweck <a id="art-2"></a>
 
-### Art. 2 <a id="art-2"></a>
+<sup>1</sup> Der Fonds dient zur Unterstützung von Gehörlosen.
 
-Zweck
+## Art. 3 Verfügbare Mittel <a id="art-3"></a>
 
-Der Fonds dient zur Unterstützung der Taubstummenfürsorge.
-
-### Art. 3 <a id="art-3"></a>
-
-Verfügbare Mittel
-
-<sup>1</sup> Bis zu einem Bestand von 60 000 Franken dürfen jährlich höchstens die Hälfte und bis zu einem Bestand von 100 000 Franken drei Viertel des Zinsertrages verwendet werden; liegt er über 100 000 Franken, so darf der ganze Zinsertrag verwendet werden.
+<sup>1</sup> Bis zu einem Bestand von 60'000 Franken dürfen jährlich höchstens die Hälfte und bis zu einem Bestand von 100'000 Franken drei Viertel des Zinsertrages verwendet werden; liegt er über 100'000 Franken, so darf der ganze Zinsertrag verwendet werden.
 
 <sup>2</sup> Nicht verwendete Zinserträge sind zu kapitalisieren. Das Kapital darf nicht angegriffen werden.
 
-### Art. 4 <a id="art-4"></a>
+## Art. 4 Verfügung und Verwaltung <a id="art-4"></a>
 
-Verfügung und Verwaltung
-
-<sup>1</sup> Die Fürsorgedirektion verfügt über die Verwendung der Fondsmittel.
+<sup>1</sup> Das Departement verfügt über die Verwendung der Fondsmittel.
 
 <sup>2</sup> Die Verwaltung obliegt der Staatskasse.
 
-### Art. 5 <a id="art-5"></a>
+## Art. 5 … <a id="art-5"></a>
 
-Gesuche
+## Art. 6 Inkrafttreten <a id="art-6"></a>
 
-Gesuche um Beitragsleistungen sind an die Fürsorgedirektion zu richten.
+<sup>1</sup> Dieses Reglement tritt sofort in Kraft.
 
-### Art. 6 <a id="art-6"></a>
-
-Inkrafttreten
-
-Dieses Reglement tritt sofort in Kraft.
+SBE V/2 85
