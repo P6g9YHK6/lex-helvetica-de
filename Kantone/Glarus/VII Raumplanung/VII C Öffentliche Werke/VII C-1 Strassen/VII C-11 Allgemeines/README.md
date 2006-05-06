@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [VII C/11/1](VII%20C-11-1%20Strassengesetz.md) | Strassengesetz |  | 2001-05-06 | 2006-05-07 |
+| [VII C/11/1/1](VII%20C-11-1-1%20Verordnung%20zum%20Strassengesetz.md) | Verordnung zum Strassengesetz |  | 2006-05-07 | 2006-05-07 |
 | [VII C/11/2](VII%20C-11-2%20Verzeichnis%20der%20Kantonsstrassen.md) | Verzeichnis der Kantonsstrassen |  | 1972-01-01 | 1972-01-01 |
 | [VII C/11/3](VII%20C-11-3%20Verordnung%20%C3%BCber%20das%20Plakat-%20und%20Reklamewesen%20an%20%C3%B6ffentlichen%20Strassen%20%28Reklameverordnung%29.md) | Verordnung über das Plakat- und Reklamewesen an öffentlichen Strassen | Reklameverordnung | 2003-07-01 | 2003-07-01 |
 | [VII C/11/4](VII%20C-11-4%20Beschluss%20%C3%BCber%20die%20den%20Ortsgemeinden%20zustehenden%20Anteile%20an%20die%20Unterhaltskosten%E2%80%A6.md) | Beschluss über die den Ortsgemeinden zustehenden Anteile an die Unterhaltskosten der Gemeindestrassen |  | 1974-01-01 | 1974-01-01 |
