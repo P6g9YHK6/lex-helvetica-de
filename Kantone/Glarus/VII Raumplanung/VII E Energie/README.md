@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [VII E/1/2](VII%20E-1-2%20Verordnung%20zum%20Energiegesetz.md) | Verordnung zum Energiegesetz |  | 2001-07-01 | 2006-05-07 |
 | [VII E/1/3](VII%20E-1-3%20Vollzugsverordnung%20zur%20Energiegesetzgebung.md) | Vollzugsverordnung zur Energiegesetzgebung |  | 2001-10-01 | 2006-05-07 |
 | [VII E/1/5](VII%20E-1-5%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen%20--%20VII%20E-3.md) | Verordnung über Rohrleitungsanlagen --> VII E/3 |  | 1998-08-11 | 2006-05-07 |
+| [VII E/3](VII%20E-3%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung über Rohrleitungsanlagen |  | 2006-05-07 | 2006-05-07 |
