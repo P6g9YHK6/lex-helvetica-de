@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [IX B/26/1](IX%20B-26-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20den%20Konsumkredit.md) | Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit |  | 2004-01-01 | 2004-01-01 |
+| [IX B/26/1](IX%20B-26-1%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Bundesgesetzes%20%C3%BCber%20den%20Konsumkredit.md) | Verordnung über den Vollzug des Bundesgesetzes über den Konsumkredit |  | 2004-01-01 | 2006-05-07 |
