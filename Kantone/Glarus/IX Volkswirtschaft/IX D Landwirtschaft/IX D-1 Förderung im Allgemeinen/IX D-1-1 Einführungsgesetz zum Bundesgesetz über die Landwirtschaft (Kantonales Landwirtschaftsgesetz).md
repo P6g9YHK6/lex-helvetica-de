@@ -4,7 +4,7 @@ nr: "IX D/1/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Landwirtschaft"
 short: "Kantonales Landwirtschaftsgesetz"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IX-D.1.1"
-version_date: "2005-01-01"
+version_date: "2006-05-07"
 type: "Gesetz"
 adopted: "2014-05-04"
 in_force_since: "2005-01-01"
@@ -19,338 +19,320 @@ Kanton Glarus
 
 ## Einführungsgesetz zum Bundesgesetz über die Landwirtschaft
 
-(Kantonales Landwirtschaftsgesetz)
+## (Kantonales Landwirtschaftsgesetz)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
-Die Landsgemeinde,
-
-gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG), Artikel 703 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 und Artikel 359 des Schweizerischen Obligationenrechts (OR) vom 30. März 1911,
-
-beschliesst:
+## Die Landsgemeinde, gestützt auf das Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG), Artikel 703 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 und Artikel 359 des Schweizerischen Obligationenrechts (OR) vom 30. März 1911, beschliesst:
 
 ## I. Allgemeines
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz bezweckt, die Landwirtschaft, eingeschlossen die Alpwirtschaft, im Rahmen der kantonalen Volkswirtschaft zu stärken, günstige Rahmenbedingungen für ihre Entwicklung sicherzustellen und eine leistungsfähige, markt- und umweltgerechte Bewirtschaftung, insbesondere durch eigenständige Familienbetriebe, zu fördern.
+### 1 Dieses Gesetz bezweckt, die Landwirtschaft, eingeschlossen die Alpwirtschaft, im Rahmen der kantonalen Volkswirtschaft zu stärken, günstige Rahmenbedingungen für ihre Entwicklung sicherzustellen und eine leistungsfähige, markt- und umweltgerechte Bewirtschaftung, insbesondere durch eigenständige Familienbetriebe, zu fördern.
 
-<sup>2</sup> Es ergänzt die Bundesgesetzgebung über die Landwirtschaft und regelt den Vollzug.
+### 2 Es ergänzt die Bundesgesetzgebung über die Landwirtschaft und regelt den Vollzug.
 
-<sup>3</sup> Es enthält zudem Bestimmungen über die landwirtschaftlichen Bodenverbesserungen gemäss Artikel 703 ZGB sowie über den Normalarbeitsvertrag der landwirtschaftlichen Arbeitnehmer gemäss Artikel 359 OR.
+### 3 Es enthält zudem Bestimmungen über die landwirtschaftlichen Bodenverbesserungen gemäss Artikel 703 ZGB sowie über den Normalarbeitsvertrag der landwirtschaftlichen Arbeitnehmer gemäss Artikel 359 OR.
 
-### Art. 2 Allgemeine Zuständigkeiten <a id="art-2"></a>
+#### Art. 2* Aufgaben des Kantons; Zuständigkeiten <a id="art-2"></a>
 
-<sup>1</sup> Dem Regierungsrat obliegt die Oberaufsicht über den Vollzug der eidgenössischen und der kantonalen Landwirtschaftsgesetzgebung. Er erlässt die erforderlichen Vollzugsbestimmungen.
+### 1 Der Vollzug der eidgenössischen und kantonalen Agrargesetzgebung ist unter Vorbehalt von Artikel 3 Sache des Kantons.
 
-<sup>2</sup> Die Direktion für Landwirtschaft, Wald und Umwelt, nachfolgend als zuständige Direktion bezeichnet, beaufsichtigt den Vollzug der Agrargesetzgebung des Bundes und des Kantons. Sie vertritt den Kanton in den inter-kantonalen Institutionen.
+### 2 Das zuständige Departement beaufsichtigt den Vollzug und vertritt den Kanton in den interkantonalen Institutionen.
 
-<sup>3</sup> Die zuständige Direktion kann Dritte zur Mitwirkung beim Vollzug dieses Gesetzes beiziehen und ihnen Aufgaben übertragen.
+### 3 Es kann Dritte zur Mitwirkung beim Vollzug dieses Gesetzes beiziehen und ihnen Aufgaben übertragen.
 
-<sup>4</sup> Das Amt für Landwirtschaft vollzieht die Agrargesetzgebung des Bundes und des Kantons, soweit keine anderen Zuständigkeiten vorgesehen sind.
+### 4 Der Regierungsrat bezeichnet die zuständigen kantonalen Vollzugsorgane, soweit sie nicht durch dieses Gesetz bestimmt werden.
 
 ## IX D/1/1
 
-### Art. 3 Gemeinden <a id="art-3"></a>
+### Art. 3* Aufgaben der Gemeinden <a id="art-3"></a>
 
-<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten und bei Kontrollen.
+### 1 Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten und bei Kontrollen.
 
-<sup>2</sup> Sie bezeichnen und entschädigen die für die landwirtschaftlichen Vollzugsaufgaben zuständigen Personen.
+### 2 Sie bezeichnen und entschädigen die für die landwirtschaftlichen Vollzugsaufgaben zuständigen Personen.
 
 ## II. Produktion, Alpwirtschaft, Qualität und Absatz
 
 ## A. Produktion
 
-### Art. 4* <a id="art-4"></a>
+### Art. 4* Förderung der ökologischen Bewirtschaftung <a id="art-4"></a>
 
-Förderung der ökologischen Bewirtschaftung
+### 1 Der Kanton fördert im Rahmen der bewilligten Kredite den ökologischen Ausgleich im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt. Die Höhe der an die Bewirtschafter oder Bewirtschafterinnen ausgerichteten Beiträge entspricht unter Einbezug der Leistungen des Bundes und allfälliger Leistungen Dritter den für die Finanzhilfe des Bundes anrechenbaren Beiträgen.
 
-<sup>1</sup> Der Kanton fördert im Rahmen der bewilligten Kredite den ökologischen Ausgleich im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt. Die Höhe der an die Bewirtschafter oder Bewirtschafterinnen ausgerichteten Beiträge entspricht unter Einbezug der Leistungen des Bundes und allfälliger Leistungen Dritter den für die Finanzhilfe des Bundes anrechenbaren Beiträgen.
+### 2 Er kann überdies nach Massgabe einer regierungsrätlichen Verordnung[^2_er_kann_überdies_nach_massgabe_einer_r-1]
 
-<sup>2</sup> Er kann überdies nach Massgabe einer regierungsrätlichen Verordnung[^art_4-1] Beiträge zur Einführung von besonders umwelt- und standortgerechten sowie Energie oder Produktionsmittel sparenden Bewirtschaftungsmethoden gewähren.
+[^2_er_kann_überdies_nach_massgabe_einer_r-1]: GS IX D/1/2
 
-[^art_4-1]: GS IX D/1/2
+## Beiträge zur Einführung von besonders umwelt- und standortgerechten sowie Energie oder Produktionsmittel sparenden Bewirtschaftungsmethoden gewähren.
 
-### Art. 5 Bewirtschaftung von Brachland <a id="art-5"></a>
+### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz[^3_die_zuständigkeit_zur_gewährung_von_fi-1].
 
-<sup>1</sup> Der Regierungsrat regelt das Verfahren betreffend Duldungspflicht zur Bewirtschaftung von Brachland gemäss den Vorschriften des Bundes.
+[^3_die_zuständigkeit_zur_gewährung_von_fi-1]: GS VI A/1/2
 
-<sup>2</sup> Erstinstanzliche Entscheide fällt die zuständige Direktion.
+#### Art. 5* Bewirtschaftung von Brachland <a id="art-5"></a>
 
-### Art. 6 Förderung der Tierzucht <a id="art-6"></a>
+### 1 Der Regierungsrat regelt das Verfahren betreffend Duldungspflicht zur Bewirtschaftung von Brachland gemäss den Vorschriften des Bundes.
 
-<sup>1</sup> Der Kanton unterstützt die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Förderung der Tierzucht, soweit der Bund eine kantonale Leistung voraussetzt.
+### 2 Erstinstanzliche Entscheide fällt die zuständige kantonale Verwaltungsbehörde.
 
-<sup>2</sup> Er kann nach Massgabe einer regierungsrätlichen Verordnung weitergehende Massnahmen unterstützen. Namentlich kann er an Organisationen, die Viehschauen durchführen, Beiträge leisten oder selber Ausstellungen durchführen.
+#### Art. 6* Förderung der Tierzucht <a id="art-6"></a>
+
+### 1 Der Kanton unterstützt die in der Bundesgesetzgebung vorgesehenen Massnahmen zur Förderung der Tierzucht, soweit der Bund eine kantonale Leistung voraussetzt.
 
 ## IX D/1/1
 
-### Art. 7–9** <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a>
+### 2 Er kann nach Massgabe einer regierungsrätlichen Verordnung weitergehende Massnahmen unterstützen. Namentlich kann er an Organisationen, die Viehschauen durchführen, Beiträge leisten oder selber Ausstellungen durchführen.
 
-. . . . . .
+### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz.
 
-### Art. 10 Pflanzenschutz <a id="art-10"></a>
+#### Art. 7–9** . . . . . . <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a>
 
-<sup>1</sup> Der Kanton unterhält im Amt für Landwirtschaft einen Pflanzenschutzdienst.
+#### Art. 10* Pflanzenschutz <a id="art-10"></a>
 
-<sup>2</sup> Der Regierungsrat kann nötigenfalls zur Bekämpfung und Ueberwachung regional bedeutsamer Krankheiten und Schädlinge Vorschriften erlassen und Massnahmen anordnen.
+### 1 Der Kanton unterhält einen Pflanzenschutzdienst.
+
+### 2 Der Regierungsrat kann nötigenfalls zur Bekämpfung und Überwachung regional bedeutsamer Krankheiten und Schädlinge Vorschriften erlassen und Massnahmen anordnen.
 
 ## B. Alpwirtschaft (Viehalpen)
 
-### Art. 11 Förderung der Alpwirtschaft <a id="art-11"></a>
+### Art. 11 Förderung der Alpwirtschaft Der Kanton fördert die nachhaltige Bewirtschaftung der Alpen durch Strukturverbesserungen gemäss Artikel 24ff., durch Beratung gemäss Artikel 33 sowie durch den Erlass und die Kontrolle von Bewirtschaftungsvorschriften. Überdies kann er förderungswürdige Bewirtschaftungsmethoden gemäss <a id="art-11"></a>
 
-Der Kanton fördert die nachhaltige Bewirtschaftung der Alpen durch Strukturverbesserungen gemäss Artikel 24ff., durch Beratung gemäss Artikel 33 sowie durch den Erlass und die Kontrolle von Bewirtschaftungsvorschriften. Ueberdies kann er förderungswürdige Bewirtschaftungsmethoden gemäss Artikel 4 sowie Massnahmen zur Qualitätsverbesserung von alpwirtschaftlichen Produkten gemäss Artikel 20 Absatz 2 unterstützen.
+### Artikel 4 sowie Massnahmen zur Qualitätsverbesserung von alpwirtschaftlichen Produkten gemäss Artikel 20 Absatz 2 unterstützen. <a id="art-4-2"></a>
 
 ### Art. 12 Bewirtschaftung der Alpen <a id="art-12"></a>
 
-<sup>1</sup> Die Alpen sind standortgerecht, umweltschonend und möglichst flächendeckend zu bewirtschaften.
+### 1 Die Alpen sind standortgerecht, umweltschonend und möglichst flächendeckend zu bewirtschaften.
 
-<sup>2</sup> Der Einsatz von alpfremden Düngern auf Alpen ist verboten.
+### 2 Der Einsatz von alpfremden Düngern auf Alpen ist verboten.
 
-<sup>3</sup> Der Regierungsrat wird ermächtigt, Vorschriften über die Bewilligung von Ausnahmen zu Absatz 2 zu erlassen, sofern das Verbot nachweislich negative Auswirkungen auf den Futterertrag von Alpen hat.
+### 3 Der Regierungsrat wird ermächtigt, Vorschriften über die Bewilligung von Ausnahmen zu Absatz 2 zu erlassen, sofern das Verbot nachweislich negative Auswirkungen auf den Futterertrag von Alpen hat.
 
-<sup>4</sup> Es ist untersagt, Rauhfutter und Dünger von Alpen wegzuführen.
-
-### Art. 13 Alpurbar <a id="art-13"></a>
-
-<sup>1</sup> Das Alpurbar ist das kantonale Verzeichnis aller Alpen. Es regelt für jede Alp verbindlich die höchstzulässige Bestossung mit Gross- und Kleinvieh.
-
-<sup>2</sup> Das Alpurbar sowie Aenderungen desselben werden vom Regierungsrat beschlossen. Die zuständige Direktion kann zeitlich befristete Aenderungen bewilligen.
+### 4 Es ist untersagt, Raufutter und Dünger von Alpen wegzuführen.
 
 ## IX D/1/1
 
-### Art. 14 Alpabfahrtstermin <a id="art-14"></a>
+### Art. 13* Alpurbar <a id="art-13"></a>
 
-<sup>1</sup> Der für jede Alp in der Alpordnung festzulegende Alpabfahrtstermin hat sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten. Auf Gesuch des Alpeigentümers hin kann die zuständige Direktion bei besonders günstigen Vegetationsverhältnissen eine Verlegung des Alpabfahrtstermins bewilligen.
+### 1 Das Alpurbar ist das kantonale Verzeichnis aller Alpen. Es regelt für jede Alp verbindlich die höchstzulässige Bestossung mit Gross- und Kleinvieh.
 
-<sup>2</sup> Spätester Alpabfahrtstermin ist in jedem Fall der 30. September.
+### 2 Das Alpurbar sowie Änderungen desselben werden vom zuständigen Departement beschlossen. Es kann zeitlich befristete Änderungen bewilligen.
 
-### Art. 15 Alpordnung <a id="art-15"></a>
+#### Art. 14* Alpabfahrtstermin <a id="art-14"></a>
 
-<sup>1</sup> Jeder Eigentümer einer Alp erlässt im Rahmen der kantonalen Bestimmungen eine Alpordnung. Diese bedarf der Genehmigung der zuständigen Direktion.
+### 1 Der für jede Alp in der Alpordnung festzulegende Alpabfahrtstermin hat sich nach den durchschnittlichen Vegetationsverhältnissen mehrerer Jahre zu richten. Auf Gesuch des Alpeigentümers hin kann die zuständige kantonale Verwaltungsbehörde bei besonders günstigen Vegetationsverhältnissen eine Verlegung des Alpabfahrtstermins bewilligen.
 
-<sup>2</sup> Die Alpordnung enthält Vorschriften namentlich über die Bestossung und die Bewirtschaftung der Alp, die Obhut der Tiere, den Alpabfahrtstermin sowie gegebenenfalls über die Milchverwertung. Bei verpachteten Alpen bildet die Alpordnung Bestandteil des Pachtvertrages.
+### 2 Spätester Alpabfahrtstermin ist in jedem Fall der 30. September.
 
-<sup>3</sup> Für die bestimmungsgemässe Bewirtschaftung der Alp hat der Eigentümer die erforderliche Infrastruktur zu erstellen, zu unterhalten und zu erneuern.
+#### Art. 15* Alpordnung <a id="art-15"></a>
 
-### Art. 16 Vorrecht zur Sömmerung <a id="art-16"></a>
+### 1 Jeder Eigentümer einer Alp erlässt im Rahmen der kantonalen Bestimmungen eine Alpordnung. Diese bedarf der Genehmigung der zuständigen kantonalen Verwaltungsbehörde.
 
-Die Eigentümer und Pächter von Alpen haben vorrangig Vieh von den im Kanton Glarus ansässigen Viehbesitzern zur Sömmerung zu übernehmen, sofern die Viehbesitzer ihre Verpflichtungen gegenüber den Alpeigentümern oder Alppächtern erfüllt haben.
+### 2 Die Alpordnung enthält Vorschriften namentlich über die Bestossung und die Bewirtschaftung der Alp, die Obhut der Tiere, den Alpabfahrtstermin sowie gegebenenfalls über die Milchverwertung. Bei verpachteten Alpen bildet die Alpordnung Bestandteil des Pachtvertrages.
 
-### Art. 17 Holzbezug <a id="art-17"></a>
+### 3 Für die bestimmungsgemässe Bewirtschaftung der Alp hat der Eigentümer die erforderliche Infrastruktur zu erstellen, zu unterhalten und zu erneuern.
 
-<sup>1</sup> Wo die Alpen weder eigenes Holz noch urkundlich verbriefte Holzhaurechte in genügendem Umfang besitzen oder der bestehende Wald nicht zur Alp gehört, sind die anstossenden Eigentümer oder Besitzer des Alpwaldes gehalten, gegen Entschädigung das für Zäunung und Alpunterhalt sowie Feuerung und Milchverarbeitung erforderliche Holz im Rahmen der Waldgesetzgebung[^art_17-1] zur Verfügung zu stellen.
+#### Art. 16 Vorrecht zur Sömmerung Die Eigentümer und Pächter von Alpen haben vorrangig Vieh von den im Kanton Glarus ansässigen Viehbesitzern zur Sömmerung zu übernehmen, sofern die Viehbesitzer ihre Verpflichtungen gegenüber den Alpeigentümern oder Alppächtern erfüllt haben. <a id="art-16"></a>
 
-<sup>2</sup> Können sich Alp- und Waldbesitzer über den Preis des Holzes nicht gütlich verständigen, so wird dieser durch das Kantonsforstamt festgesetzt.
+#### Art. 17* Holzbezug <a id="art-17"></a>
 
-<sup>3</sup> Vorbehalten bleiben vor 1912 bestandene Rechte, welche im Grundbuchbereinigungsverfahren geltend gemacht werden können.
-
-[^art_17-1]: GS IX E/1
+### 1 Wo die Alpen weder eigenes Holz noch urkundlich verbriefte Holzhaurechte in genügendem Umfang besitzen oder der bestehende Wald nicht zur Alp gehört, sind die anstossenden Eigentümer oder Besitzer des Alpwaldes gehalten, gegen Entschädigung das für Zäunung und Alpunterhalt sowie
 
 ## IX D/1/1
 
-### Art. 18 Kantonale Alpkommission <a id="art-18"></a>
+## Feuerung und Milchverarbeitung erforderliche Holz im Rahmen der Waldgesetzgebung[^feuerung_und_milchverarbeitung_erforderl-1] zur Verfügung zu stellen.
 
-<sup>1</sup> Der Regierungsrat wählt eine Kantonale Alpkommission. Die Kommission besteht aus drei Mitgliedern und einem oder zwei Ersatzmitgliedern.
+[^feuerung_und_milchverarbeitung_erforderl-1]: GS IX E/1
 
-<sup>2</sup> Die Kommission amtet als Fachkommission für die zuständige Direktion. Sie inspiziert periodisch die diesem Gesetz unterstellten Alpen hinsichtlich Ertragsfähigkeit, Bewirtschaftung und Zustand der Infrastruktur sowie Einhaltung der kantonalen Alpbestimmungen und der Alpordnung.
+### 2 Können sich Alp- und Waldbesitzer über den Preis des Holzes nicht gütlich verständigen, so wird dieser durch die zuständige kantonale Verwaltungsbehörde festgesetzt.
 
-<sup>3</sup> Sie hält ihre Feststellungen in einem Inspektionsbericht zuhanden der zuständigen Direktion fest und stellt gegebenenfalls Antrag um Aenderung der höchstzulässigen Stosszahl, der Bewirtschaftung oder der Alpordnung.
+### 3 Vorbehalten bleiben vor 1912 bestandene Rechte, welche im Grundbuchbereinigungsverfahren geltend gemacht werden können.
 
-### Art. 19 Ausführungsbestimmungen <a id="art-19"></a>
+#### Art. 18* Kantonale Alpkommission <a id="art-18"></a>
 
-Der Regierungsrat erlässt Bestimmungen[^art_19-1] namentlich über die nachhaltige Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt, die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
+### 1 Der Regierungsrat wählt eine Kantonale Alpkommission. Die Kommission besteht aus drei Mitgliedern und einem oder zwei Ersatzmitgliedern.
 
-[^art_19-1]: GS IX D/1/2 1.7.2004–29
+### 2 Die Kommission amtet als Fachkommission für die zuständigen kantonalen Vollzugsorgane. Sie inspiziert periodisch die diesem Gesetz unterstellten Alpen hinsichtlich Ertragsfähigkeit, Bewirtschaftung und Zustand der Infrastruktur sowie Einhaltung der kantonalen Alpbestimmungen und der Alpordnung.
+
+### 3 Sie hält ihre Feststellungen in einem Inspektionsbericht zuhanden des zuständigen Departements fest und stellt gegebenenfalls Antrag um Änderung der höchstzulässigen Stosszahl, der Bewirtschaftung oder der Alpordnung.
+
+#### Art. 19 Ausführungsbestimmungen Der Regierungsrat erlässt Bestimmungen[^art_19-1] namentlich über die nachhaltige <a id="art-19"></a>
+
+[^art_19-1]: GS IX D/1/2 7.5.2006–30/31
+
+## Bewirtschaftung und die Bestossung der Alpen, die Alpauf- und Alpabfahrt, die Alpordnung, das Verfahren zur Durchsetzung des Vorrechtes zur Sömmerung und über die Alpinspektionen.
 
 ## C. Qualität
 
-### Art. 20 <a id="art-20"></a>
+### Art. 20* <a id="art-20"></a>
 
-<sup>1</sup> Der Kanton unterstützt im Rahmen der Bundesvorgaben die Qualitätsförderung. Der Regierungsrat wird ermächtigt, Vereinbarungen über gemeinsame Qualitätssicherungsdienste abzuschliessen.
+### 1 Der Kanton unterstützt im Rahmen der Bundesvorgaben die Qualitätsförderung. Der Regierungsrat wird ermächtigt, Vereinbarungen über gemeinsame Qualitätssicherungsdienste abzuschliessen.
 
-<sup>2</sup> Er kann nach Massgabe einer regierungsrätlichen Verordnung weitere Massnahmen zur Qualitätsverbesserung von landwirtschaftlichen Produkten unterstützen, sofern eine angemessene Selbsthilfe geleistet wird.
+### 2 Er kann nach Massgabe einer regierungsrätlichen Verordnung weitere Massnahmen zur Qualitätsverbesserung von landwirtschaftlichen Produkten unterstützen, sofern eine angemessene Selbsthilfe geleistet wird.
+
+### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz.
+
+## IX D/1/1
 
 ## D. Absatz
 
-### Art. 21 <a id="art-21"></a>
+### Art. 21* <a id="art-21"></a>
 
-<sup>1</sup> Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
+### 1 Der Kanton unterstützt Marktentlastungsmassnahmen, soweit der Bund eine finanzielle Leistung erbringt und diese eine kantonale Leistung voraussetzt.
 
-<sup>2</sup> Er kann Selbsthilfemassnahmen und Projekte im Bereich der Absatzförderung nach Massgabe einer regierungsrätlichen Verordnung unterstützen. Eine kantonale Unterstützung setzt in jedem Fall eine angemessene Leistung der interessierten bäuerlichen Organisation voraus.
+### 2 Er kann Selbsthilfemassnahmen und Projekte im Bereich der Absatzförderung nach Massgabe einer regierungsrätlichen Verordnung unterstützen. Eine kantonale Unterstützung setzt in jedem Fall eine angemessene Leistung der interessierten bäuerlichen Organisation voraus.
 
-## IX D/1/1
+### 3 Die Zuständigkeit zur Gewährung von finanziellen Leistungen richtet sich nach dem Finanzhaushaltgesetz.
 
 ## III. Soziale Begleitmassnahme
 
-### Art. 22 Grundsatz <a id="art-22"></a>
+### Art. 22 Grundsatz Der Kanton fördert die Betriebshilfe in Form von zinslosen Darlehen gemäss einschlägigem Bundesrecht. <a id="art-22"></a>
 
-Der Kanton fördert die Betriebshilfe in Form von zinslosen Darlehen gemäss einschlägigem Bundesrecht.
-
-### Art. 23 Zuständigkeit <a id="art-23"></a>
-
-Für die Zusicherung, den Widerruf und die Rückforderung von Betriebshilfedarlehen ist die Kommission für Strukturverbesserungen und Betriebshilfe (Art. 30) zuständig.
+### Art. 23 Zuständigkeit Für die Zusicherung, den Widerruf und die Rückforderung von Betriebshilfedarlehen ist die Kommission für Strukturverbesserungen und Betriebshilfe (Art. 30) zuständig. <a id="art-23"></a>
 
 ## IV. Strukturverbesserungen
 
-### Art. 24 Grundsatz <a id="art-24"></a>
-
-Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt.
+### Art. 24 Grundsatz Der Kanton fördert Strukturverbesserungsmassnahmen im Sinne des einschlägigen Bundesrechts, soweit der Bund eine finanzielle Leistung erbringt und hiefür eine kantonale Leistung voraussetzt. <a id="art-24"></a>
 
 ### Art. 25 Kantonale Leistung <a id="art-25"></a>
 
-<sup>1</sup> Bei der Bemessung der kantonalen Leistung ist insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen.
+### 1 Bei der Bemessung der kantonalen Leistung ist insbesondere das öffentliche Interesse an der Durchführung der Massnahme und die wirtschaftliche Situation der Bauherrschaft zu berücksichtigen.
 
-<sup>2</sup> Der Kanton kann eine höhere als vom Bund minimal verlangte Leistung erbringen, sofern: a. die zu unterstützende Massnahme wirtschaftlich konzipiert ist, b. die Massnahme zur Erhaltung eines oder mehrerer gut strukturierter Land- oder Alpwirtschaftsbetriebe notwendig ist, c. die Bauherrschaft durch die Massnahme ausserordentlich belastet wird und d. sich die Bauherrschaft angemessen an den Kosten beteiligt.
-
-<sup>3</sup> Die Höhe der kantonalen Leistung beträgt im Maximum 110 Prozent der Bundesleistung.
-
-<sup>4</sup> Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
-
-<sup>5</sup> Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
+### 2 Der Kanton kann eine höhere als vom Bund minimal verlangte Leistung erbringen, sofern: a. die zu unterstützende Massnahme wirtschaftlich konzipiert ist,
 
 ## IX D/1/1
 
-### Art. 26 Fonds für Strukturverbesserungen <a id="art-26"></a>
+## b. die Massnahme zur Erhaltung eines oder mehrerer gut strukturierter Land- oder Alpwirtschaftsbetriebe notwendig ist, c. die Bauherrschaft durch die Massnahme ausserordentlich belastet wird und d. sich die Bauherrschaft angemessen an den Kosten beteiligt.
 
-<sup>1</sup> Der Kanton errichtet zur Förderung von Strukturverbesserungen einen Fonds. Er wird gespiesen durch: a. die zurückerstatteten Kantonsbeiträge für Strukturverbesserungen, die aufgrund des Landwirtschaftsgesetzes als Folge einer gewinnbringenden Veräusserung, einer Zweckentfremdung, einer Zerstückelung oder einer Vernachlässigung der Unterhalts- und Bewirtschaftungspflicht zurückgefordert worden sind; b. die Gebühren für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen (Art. 36); c. die Zinsen dieses Fonds; d. allfällige Zuschüsse Dritter und des Kantons.
+### 3 Die Höhe der kantonalen Leistung beträgt im Maximum 110 Prozent der Bundesleistung.
 
-<sup>2</sup> Beiträge können gewährt werden für: a. Massnahmen, die trotz Beanspruchung einer erhöhten Beitragsleistung nach Artikel 25 Absatz 2 nicht finanzierbar sind; b. Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden.
+### 4 Der Regierungsrat legt für die Beiträge und die Investitionskredite Mindestbeträge fest, unter denen keine Investitionshilfe gewährt wird.
 
-<sup>3</sup> Ueber die Vergabe von Beiträgen entscheidet die zuständige Direktion.
+### 5 Für Projekte, die nicht zur Ausführung gelangen, werden keine Investitionshilfen gewährt.
 
-### Art. 27 Oeffentliche Auflage von Projekten <a id="art-27"></a>
+#### Art. 26* Fonds für Strukturverbesserungen <a id="art-26"></a>
 
-<sup>1</sup> Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz[^art_27-1] zu publizieren.
+### 1 Der Kanton errichtet zur Förderung von Strukturverbesserungen einen Fonds. Er wird gespiesen durch: a. die zurückerstatteten Kantonsbeiträge für Strukturverbesserungen, die aufgrund des Landwirtschaftsgesetzes als Folge einer gewinnbringenden Veräusserung, einer Zweckentfremdung, einer Zerstückelung oder einer Vernachlässigung der Unterhalts- und Bewirtschaftungspflicht zurückgefordert worden sind; b. die Gebühren für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen (Art. 36); c. die Zinsen dieses Fonds; d. allfällige Zuschüsse Dritter und des Kantons.
 
-<sup>2</sup> Die Einspracheberechtigung der gesamtschweizerischen Organisationen ist nach Massgabe von Artikel 97 Absatz 4 LwG gewährleistet.
+### 2 Beiträge können gewährt werden für: a. Massnahmen, die trotz Beanspruchung einer erhöhten Beitragsleistung nach Artikel 25 Absatz 2 nicht finanzierbar sind; b. Massnahmen zur Behebung von nicht versicherbaren Elementarschäden an Kulturland oder an landwirtschaftlichen Anlagen, falls sie nicht angemessen durch Leistungen Dritter mitfinanziert werden.
 
-[^art_27-1]: GS VII B/1/1 1.7.2004–29
+### 3 Über die Vergabe von Beiträgen entscheidet das zuständige Departement.
 
-### Art. 28 Verantwortungszuweisung <a id="art-28"></a>
+#### Art. 27 Öffentliche Auflage von Projekten <a id="art-27"></a>
 
-Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung von Investitionshilfen kann keine Verantwortung seitens des Kantons für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden. Der Versicherungsschutz ist durch die Bauherrschaft zu gewährleisten.
+### 1 Projekte, die mit Beiträgen von Bund und Kanton unterstützt werden, sind im kantonalen Amtsblatt im Rahmen des baurechtlichen Verfahrens gemäss kantonalem Raumplanungs- und Baugesetz[^1_projekte_die_mit_beiträgen_von_bund_un-1] zu publizieren.
+
+[^1_projekte_die_mit_beiträgen_von_bund_un-1]: GS VII B/1/1 7.5.2006–30/31
+
+### 2 Die Einspracheberechtigung der gesamtschweizerischen Organisationen ist nach Massgabe von Artikel 97 Absatz 4 LwG gewährleistet.
+
+## IX D/1/1
+
+### Art. 28 Verantwortungszuweisung Aus der Genehmigung eines Strukturverbesserungsprojektes und der Gewährung von Investitionshilfen kann keine Verantwortung seitens des Kantons für das Projekt, die Bauausführung sowie die wirtschaftliche Tragbarkeit abgeleitet werden. Der Versicherungsschutz ist durch die Bauherrschaft zu gewährleisten. <a id="art-28"></a>
 
 ### Art. 29 Verfahrensbestimmungen, Auflagen und Bedingungen <a id="art-29"></a>
 
-<sup>1</sup> Verfahrensbestimmungen, Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Investitionshilfen gelten sinngemäss auch für kantonale Leistungen.
+### 1 Verfahrensbestimmungen, Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Investitionshilfen gelten sinngemäss auch für kantonale Leistungen.
 
-## IX D/1/1
+### 2 Der Regierungsrat erlässt die erforderlichen Bestimmungen namentlich über das Verfahren, über Auflagen und Bedingungen bei der Gewährung von Investitionshilfen, über die Sicherung der Strukturverbesserungen sowie über das Verfahren zur Durchführung von vertraglichen Landumlegungen nach Artikel 101 LwG.
 
-<sup>2</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen namentlich über das Verfahren, über Auflagen und Bedingungen bei der Gewährung von Investitionshilfen, über die Sicherung der Strukturverbesserungen sowie über das Verfahren zur Durchführung von vertraglichen Landumlegungen nach Artikel 101 LwG.
+#### Art. 30* Kommission für Strukturverbesserungen und Betriebshilfe <a id="art-30"></a>
 
-### Art. 30 Kommission für Strukturverbesserungen und Betriebshilfe <a id="art-30"></a>
+### 1 Für die Projektgenehmigung und die Zusicherung von Investitionshilfen, die Genehmigung von Neuzuteilungen, die Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot sowie für den Widerruf oder die Rückforderung von Investitionshilfen ist die Kommission für Strukturverbesserungen und Betriebshilfe zuständig. Diese untersteht der Aufsicht des Regierungsrates.
 
-<sup>1</sup> Für die Projektgenehmigung und die Zusicherung von Investitionshilfen, die Genehmigung von Neuzuteilungen, die Bewilligung von Ausnahmen vom Zweckentfremdungs- und Zerstückelungsverbot sowie für den Widerruf oder die Rückforderung von Investitionshilfen ist die Kommission für Strukturverbesserungen und Betriebshilfe zuständig. Diese untersteht der Aufsicht des Regierungsrates.
+### 2 Die Kommission besteht aus fünf Mitgliedern. Den Vorsitz hat von Amtes wegen der Vorsteher oder die Vorsteherin des zuständigen Departements inne. Im Weitern gehört ihr ein leitender Angestellter oder eine leitende Angestellte aus der Landwirtschaftsverwaltung an. Die übrigen Mitglieder werden vom Regierungsrat gewählt.
 
-<sup>2</sup> Die Kommission besteht aus fünf Mitgliedern. Den Vorsitz hat von Amtes wegen der Vorsteher oder die Vorsteherin der zuständigen Direktion inne. Im Weitern gehört ihr der Leiter oder die Leiterin des Amtes für Landwirtschaft an. Die übrigen Mitglieder werden vom Regierungsrat gewählt.
-
-### Art. 31 Bodenverbesserungen nach Artikel 703 ZGB <a id="art-31"></a>
-
-Für die Durchführung der Bodenverbesserungen nach Artikel 703 ZGB gelten die Bestimmungen des EG ZGB[^art_31-1].
+#### Art. 31 Bodenverbesserungen nach Artikel 703 ZGB Für die Durchführung der Bodenverbesserungen nach Artikel 703 ZGB gelten die Bestimmungen des EG ZGB[^art_31-1]. <a id="art-31"></a>
 
 [^art_31-1]: GS III B/1/1
 
+## IX D/1/1
+
 ## V. Landwirtschaftliche Grundausbildung, Weiterbildung und Beratung
 
-### Art. 32 Grundausbildung und Weiterbildung <a id="art-32"></a>
-
-Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt.
+### Art. 32 Grundausbildung und Weiterbildung Die landwirtschaftliche Grundausbildung und Weiterbildung werden im Einführungsgesetz zum Bundesgesetz über die Berufsbildung[^art_32-1] geregelt. <a id="art-32"></a>
 
 [^art_32-1]: GS IV B/51/1
 
-### Art. 33 Beratung <a id="art-33"></a>
+### Art. 33* Beratung <a id="art-33"></a>
 
-<sup>1</sup> Die zuständige Direktion sorgt für die landwirtschaftliche und bäuerlichhauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
+### 1 Das zuständige Departement sorgt für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung: a. zur Förderung der betriebswirtschaftlichen, technischen, ökologischen und sozialen Kenntnisse und Fähigkeiten in der Landwirtschaft; b. zur Umsetzung der Bundesmassnahmen in der Landwirtschaft.
 
-## IX D/1/1
-
-<sup>2</sup> Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
+### 2 Die Beratung erfolgt durch eigene Beratungsangebote und durch Leistungsvereinbarungen mit Dritten.
 
 ## VI. Normalarbeitsvertrag nach Artikel 359 OR
 
-### Art. 34 <a id="art-34"></a>
+### Art. 34 Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR. <a id="art-34"></a>
 
-Der Regierungsrat regelt das landwirtschaftliche Arbeitsverhältnis durch einen Normalarbeitsvertrag[^art_34-1] gemäss Artikel 359 OR.
-
-[^art_34-1]: GS IX D/7/1
+[^art_34-1]: GS IV B/51/1
 
 ## VII. Verwaltungsmassnahmen, Gebühren, Rechtsschutz und Strafbestimmungen
 
-### Art. 35 Kürzung, Verweigerung und Rückerstattung von Beiträgen <a id="art-35"></a>
-
-Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend.
+### Art. 35 Kürzung, Verweigerung und Rückerstattung von Beiträgen Die Artikel 170 und 171 LwG betreffend die Kürzung, Verweigerung und Rückerstattung von Beiträgen gelten für kantonale Leistungen entsprechend. <a id="art-35"></a>
 
 ### Art. 36 Gebühren <a id="art-36"></a>
 
-<sup>1</sup> Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
-
-<sup>2</sup> Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
-
-### Art. 37* <a id="art-37"></a>
-
-Rechtsschutz
-
-<sup>1</sup> Der Rechtsschutz richtet sich unter Vorbehalt folgender Abweichungen nach dem Verwaltungsrechtspflegegesetz[^art_37-1].
-
-<sup>2</sup> Verfügungen des Amtes für Landwirtschaft und des Kantonsforstamtes gemäss Artikel 17 Absatz 2 unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an die für diese Aemter zuständige Direktion.
-
-<sup>3</sup> Verfügungen betreffend die Verlegung des Alpabfahrtstermins gemäss Artikel 14 Absatz 1 sind endgültig.
-
-<sup>4</sup> . . . . . .**
-
-[^art_37-1]: GS III G/1 ** Art. 37 Abs. 4 aufgehoben LG 2. Mai 2004 per 1. Januar 2005 1.7.2004–29
+### 1 Der Kanton kann für umfangreichere Beratungstätigkeiten nach Artikel 33 Absatz 2 sowie für besondere technische Abklärungen und Beratungen im Zusammenhang mit Strukturverbesserungen nach den Artikeln 24ff. Gebühren verlangen.
 
 ## IX D/1/1
 
-<sup>5</sup> Beschwerdeentscheide der zuständigen Direktion unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes unmittelbar der Beschwerde an das Verwaltungsgericht.
+### 2 Die Gebühr wird nach Aufwand zu höchstens branchenüblichen Ansätzen festgelegt.
 
-<sup>6</sup> Der Regierungsrat wird ermächtigt, bei der Regelung der kantonalen Viehzuchtmassnahmen Abweichungen vom gesetzlichen Instanzenweg vorzusehen.
+#### Art. 37* Rechtsschutz <a id="art-37"></a>
 
-### Art. 38* <a id="art-38"></a>
+### 1 Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichungen nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_richtet_sich_unter_vo-1].
 
-Strafbestimmungen
+[^1_der_rechtsschutz_richtet_sich_unter_vo-1]: GS III G/1
 
-<sup>1</sup> Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Ueberstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
+### 2 Die Entscheide der Kommission für Strukturverbesserungen und Betriebshilfe unterliegen der Beschwerde an den Regierungsrat.
 
-<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+### 3 Endgültig sind: a. Verfügungen betreffend die Verlegung des Alpabfahrtstermins gemäss
 
-<sup>3</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+#### Artikel 14 Absatz 1 und b. Entscheide von Experten über die Rangierung von Tieren, die an vom Kanton oder in seinem Auftrag durchgeführten Viehschauen ergehen. <a id="art-14-2"></a>
+
+#### Art. 38* Strafbestimmungen <a id="art-38"></a>
+
+### 1 Mit Haft oder Busse wird bestraft, wer vorsätzlich a. in einem Verfahren betreffend die Gewährung von kantonalen Leistungen unwahre oder täuschende Angaben macht; b. unbewilligt alpfremden Dünger auf Alpen einsetzt (Art. 12 Abs. 2 und 3); c. Raufutter und Dünger von Alpen wegführt (Art. 12 Abs. 4); d. eine unbewilligte Überstossung einer Alp vornimmt (Art. 13 Abs. 1 und 2); e. mit seinem Vieh verspätet von der Alp abfährt (Art. 14 Abs. 1).
+
+### 2 Versuch und Gehilfenschaft sind strafbar.
+
+### 3 Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
 ## VIII. Schlussbestimmungen
 
-### Art. 39 Aufhebung bisherigen Rechts <a id="art-39"></a>
+### Art. 39 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März <a id="art-39"></a>
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere: a. der Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend den Vollzug des  Bundesgesetzes vom 3. Oktober 1951 über die Förderung der Landwirtschaft und Erhaltung des Bauernstandes (Landwirtschaftsgesetz); b. das Vollziehungsgesetz vom 5. Mai 1963 zum Bundesgesetz vom 23. März 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen; d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
-
-### Art. 40 Uebergangsbestimmung <a id="art-40"></a>
-
-Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht
+### 1962 über Investitionskredite und Betriebshilfe in der Landwirtschaft; c. das Gesetz vom 6. Mai 1990 über die Bewirtschaftung der Alpen;
 
 ## IX D/1/1
 
-geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter.
+## d. das Gesetz von 1865 über den Wildheuet; e. das Gesetz von 1850 von der Ausscheidung der Weidgerechtigkeiten vom Wildheuet; f. das Gesetz vom 6. Mai 1979 über den Schutz landwirtschaftlicher Kulturen und die Schädlingsbekämpfung; g. das Gesetz vom 4. Mai 1997 über die Viehversicherung.
 
-### Art. 40 <sup>a</sup> <a id="art-40-2"></a>
+### Art. 40 Übergangsbestimmung Solange die landwirtschaftliche Grundausbildung und Weiterbildung im Einführungsgesetz zum Bundesgesetz über die Berufsbildung noch nicht geregelt sind, gelten die Bestimmungen der Verordnung über die landwirtschaftliche Ausbildung und Beratung weiter.  <a id="art-40"></a>
 
-Uebergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004
+### Art. 40 <sup>a</sup> Übergangsbestimmung zur Aufhebung von Artikel 7 vom 2. Mai 2004 Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen. <a id="art-40-2"></a>
 
-Die gestützt auf Artikel 7 dieses Gesetzes oder eine Vorläuferbestimmung gebildeten Viehversicherungsgesellschaften müssen per 1. Januar 2005 aufgelöst werden. Das verbleibende Vermögen ist auf die Mitglieder nach Massgabe der Durchschnittszahl der von ihnen in den Jahren 2001–2003 versicherten Tiere zu verteilen.
+### Art. 41 Inkrafttreten Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes. <a id="art-41"></a>
 
-### Art. 41 Inkrafttreten <a id="art-41"></a>
+## Datum des Inkrafttretens: 1. Oktober 2000.[^datum_des_inkrafttretens_1_oktober_2000_-1]
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
-
-Datum des Inkrafttretens: 1. Oktober 2000.[^art_41-1]
-
-[^art_41-1]: B des RR vom 12. September 2000 1.7.2004–29
+[^datum_des_inkrafttretens_1_oktober_2000_-1]: B des RR vom 12. September 2000 1.7.2004–29
 
 ** Art. 7–9 aufgehoben LG 2. Mai 2004
 
-Aenderungen des Einführungsgesetzes:
+<sup>2</sup> GS IX D/7/1 7.5.2006–30/31
 
-Art. 4 in Kraft ab sofort
+Änderungen des Einführungsgesetzes:
 
-Art. 7–9 (+), 37 Abs. 4 (+), 38 Abs.1 Bst. a, 40a (n); Art.7, 9, 37 Abs.4,
+(Art. 4) in Kraft ab sofort
 
-38 Abs. 1 Bst. a, 40a in Kraft ab 1. Januar 2005; Art. 8 in Kraft ab
+Art. 7–9 (+), (37 Abs. 4 [+]), 38 Abs. 1 Bst. a, 40a (n); Art. 7, 9, 37
+
+Abs.4, 38 Abs.1 Bst. a, 40a in Kraft ab 1. Januar 2005; Art. 8 in Kraft
+
+Art. 2, 3 Sachüberschrift, 4 Abs. 3 (n), 5 Abs. 2, 6 Abs. 3 (n), 10 Abs.1,
+
+13 Abs. 2, 14 Abs. 1, 15 Abs. 1, 17 Abs. 2, 18 Abs. 2 und 3, 20 Abs. 3
+
+(n), 21 Abs. 3 (n), 26 Abs. 3, 30 Abs. 2, 33 Abs. 1, 37 in Kraft ab sofort

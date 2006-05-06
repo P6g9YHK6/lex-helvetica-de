@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII E/22/1"
 title: "Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen"
 link: "https://www.lexfind.ch/fe/de/tol/7049"
-version_date: "1994-01-01"
+version_date: "2006-05-07"
 type: "Anderes"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -13,34 +13,61 @@ source_format: "pdf"
 
 ## Beschluss über die Ausrichtung von Beiträgen an die Kinderkrippen
 
+Vom 5. Mai 1946 (Stand 7. Mai 2006)
+
 (Erlassen von der Landsgemeinde am 5. Mai 1946)
 
 ### Art. 1 <a id="art-1"></a>
 
-Oeffentliche Kinderkrippen haben im Sinne der folgenden Bestimmungen Anspruch auf einen jährlichen Landesbeitrag.
+<sup>1</sup> Öffentliche Kinderkrippen haben im Sinne der folgenden Bestimmungen Anspruch auf einen jährlichen Landesbeitrag.
 
 ### Art. 2 <a id="art-2"></a>
 
-Als öffentliche Kinderkrippen werden solche Anstalten anerkannt, die unter Beitragsleistung von Gemeinde, Körperschaften, Stiftungen oder industriellen Betrieben allen Kindern einer oder mehrerer benachbarter Gemeinden offenstehen, sofern die Mütter dieser Kinder einem regelmässigen Verdienst ausserhalb ihres Heims nachgehen.
+<sup>1</sup> Als öffentliche Kinderkrippen werden solche Anstalten anerkannt, die unter Beitragsleistung von Gemeinde, Körperschaften, Stiftungen oder industriellen Betrieben allen Kindern einer oder mehrerer benachbarter Gemeinden offenstehen, sofern die Mütter dieser Kinder einem regelmässigen Verdienst ausserhalb ihres Heims nachgehen.
 
-### Art. 3* <a id="art-3"></a>
+### Art. 3 * <a id="art-3"></a>
 
 <sup>1</sup> Der Kanton gewährt pro ausgebildete Pflegekraft einen Kantonsbeitrag von 10 Prozent der Besoldungskosten des Vorjahres.
 
 <sup>2</sup> Der Beitrag wird ausgerichtet, wenn die Finanzierung der Krippe durch den Kantonsbeitrag und die in Artikel 2 erwähnten anderen Subventienten gesichert sowie durch die Zahl der Pflegekinder begründet ist.
 
-### Art. 4* <a id="art-4"></a>
+### Art. 4 * <a id="art-4"></a>
 
-Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Schweizerischen Krippenverbandes geführt werden.
+<sup>1</sup> Der Beitrag kann davon abhängig gemacht werden, ob die Krippen nach den Richtlinien des Schweizerischen Krippenverbandes geführt werden.
+
+### Art. 4a * <a id="art-4a"></a>
+
+<sup>1</sup> Die Zusicherung der Beiträge erfolgt nach Massgabe des Finanzhaushaltgesetzes[^art_4a-1] durch den Regierungsrat oder das zuständige Departement. Sofern der Regierungsrat nichts anderes beschliesst, ist das zuständige Departement dasjenige, welches mit dem Sozialwesen befasst ist.
+
+[^art_4a-1]: GS VI A/1/2 N 10 567
 
 ### Art. 5 <a id="art-5"></a>
 
-Das Gesetz tritt sofort in Kraft.
+<sup>1</sup> Das Gesetz tritt sofort in Kraft.
 
 ### Art. 6 <a id="art-6"></a>
 
-Der Regierungsrat erlässt die notwendigen Verordnungen und ist mit dem Vollzug beauftragt.
+<sup>1</sup> Der Regierungsrat erlässt die notwendigen Verordnungen und ist mit dem Vollzug beauftragt.
 
-Aenderung des Beschlusses:
+## VIII E/22/1
 
-Art. 3, 4 in Kraft ab 1. Januar 1994
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 02.05.1993 | 01.01.1994 | Art. 3 | totalrevidiert | SBE V/5 294 |
+| 02.05.1993 | 01.01.1994 | Art. 4 | totalrevidiert | SBE V/5 294 |
+| 07.05.2006 | 07.05.2006 | Art. 4a | eingefügt | SBE X/1 79 |
+
+## VIII E/22/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+
+### Art. 3 <sup>02.05.1993</sup> <sup>01.01.1994</sup> <sup>totalrevidiert</sup> <sup>SBE V/5 294</sup> <a id="art-3-2"></a>
+
+### Art. 4 <sup>02.05.1993</sup> <sup>01.01.1994</sup> <sup>totalrevidiert</sup> <sup>SBE V/5 294</sup> <a id="art-4-2"></a>
+
+### Art. 4a <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>eingefügt</sup> <sup>SBE X/1 79</sup> <a id="art-4a-2"></a>

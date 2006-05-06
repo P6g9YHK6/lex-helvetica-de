@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV C/1/3"
 title: "Reglement betreffend die Weiterbildung der Lehrpersonen"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-C.1.3"
-version_date: "2003-08-01"
+version_date: "2006-05-07"
 type: "Reglement"
 adopted: "2011-01-26"
 in_force_since: "2003-08-01"
@@ -20,297 +20,267 @@ Kanton Glarus
 
 (Vom 12. Mai 2003)
 
-Die Bildungsdirektion,
+## Das Departement für Bildung und Kultur, gestützt auf Artikel 72 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^das_departement_für_bildung_und_kultur-1],
 
-gestützt auf Artikel 72 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)[^reglement_betreffend_die_weiterbildung_d-1],
+[^das_departement_für_bildung_und_kultur-1]: GS IV B/1/3 7.5.2006–30/31
 
-beschliesst:
-
-[^reglement_betreffend_die_weiterbildung_d-1]: GS IV B/1/3 1.7. 2003–28
+## beschliesst:
 
 ## I. Allgemeine Bestimmungen
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Die Weiterbildung der Lehrpersonen (LWB), ergänzt die Grundausbildung der Lehrpersonen. Sie unterstützt die Lehrpersonen bei der Erhaltung ihrer Berufskompetenz und der Zufriedenheit im Lehrberuf.
+### 1 Die Weiterbildung der Lehrpersonen (LWB), ergänzt die Grundausbildung der Lehrpersonen. Sie unterstützt die Lehrpersonen bei der Erhaltung ihrer Berufskompetenz und der Zufriedenheit im Lehrberuf.
 
-<sup>2</sup> Sie ermöglicht den Lehrpersonen, sich während der ganzen Berufslaufbahn auch als Lernende zu verstehen und zu erleben.
+### 2 Sie ermöglicht den Lehrpersonen, sich während der ganzen Berufslaufbahn auch als Lernende zu verstehen und zu erleben.
 
-<sup>3</sup> Sie ist ein Instrument zur Erhaltung und Entwicklung der Schulqualität.
+### 3 Sie ist ein Instrument zur Erhaltung und Entwicklung der Schulqualität.
 
-### Art. 2 Begriffe <a id="art-2"></a>
+#### Art. 2 Begriffe <a id="art-2"></a>
 
-<sup>1</sup> Das Pensum von Lehrpersonen besteht aus gebundener Arbeitszeit (Unterrichtslektionen), aus unterrichtsfreier, gebundener Arbeitszeit (Präsenzlektionen) sowie aus unterrichtsfreier, frei gestaltbarer Arbeitszeit.  Diese dient nebst der Vor- und Nachbereitung insbesondere auch der individuellen, frei wählbaren Weiterbildung.
+### 1 Das Pensum von Lehrpersonen besteht aus gebundener Arbeitszeit (Unterrichtslektionen), aus unterrichtsfreier, gebundener Arbeitszeit (Präsenzlektionen) sowie aus unterrichtsfreier, frei gestaltbarer Arbeitszeit. Diese dient nebst der Vor- und Nachbereitung insbesondere auch der individuellen, frei wählbaren Weiterbildung.
 
-<sup>2</sup> Für die Weiterbildung in der unterrichtsfreien, frei gestaltbaren Arbeitszeit können Mittwochnachmittage, Brückentage, allenfalls Abendstunden oder Samstage sowie Schulferientage eingesetzt werden.
+### 2 Für die Weiterbildung in der unterrichtsfreien, frei gestaltbaren Arbeitszeit können Mittwochnachmittage, Brückentage, allenfalls Abendstunden oder Samstage sowie Schulferientage eingesetzt werden.
 
-### Art. 3 Trägerschaft <a id="art-3"></a>
+#### Art. 3 Trägerschaft Träger der LWB sind der Kanton, die Schulgemeinden und die Lehrpersonen. <a id="art-3"></a>
 
-Träger der LWB sind der Kanton, die Schulgemeinden und die Lehrpersonen.
+#### Art. 4 Weiterbildungsrecht und Weiterbildungspflicht der Lehrpersonen <a id="art-4"></a>
 
-### Art. 4 Weiterbildungsrecht und Weiterbildungspflicht der Lehrpersonen <a id="art-4"></a>
-
-<sup>1</sup> Alle am Kindergarten und an der Volksschule tätigen Lehrpersonen sowie die Fachpersonen für Fördermassnahmen und der Familienergänzenden Betreuungsangebote haben sich gewissenhaft weiterzubilden.
+### 1 Alle am Kindergarten und an der Volksschule tätigen Lehrpersonen sowie die Fachpersonen für Fördermassnahmen und der Familienergänzenden Betreuungsangebote haben sich gewissenhaft weiterzubilden.
 
 ## IV C/1/3
 
-<sup>2</sup> Die Schulbehörden können nach Rücksprache mit dem Bildungsamt Lehrpersonen verpflichten, eine bestimmte Weiterbildung zu besuchen (Art. 72 Abs. 2 Bildungsgesetz).
+### 2 Die Schulbehörden können nach Rücksprache mit der Hauptabteilung Volksschule und Sport Lehrpersonen verpflichten, eine bestimmte Weiterbildung zu besuchen (Art. 72 Abs. 2 Bildungsgesetz).
 
-### Art. 5 Durchführung der Weiterbildung <a id="art-5"></a>
+#### Art. 5 Durchführung der Weiterbildung <a id="art-5"></a>
 
-<sup>1</sup> Es werden zur Erfüllung der Weiterbildung obligatorische und individuell frei wählbare Kurse angeboten. Diese finden in der Regel in der unterrichtsfreien, frei gestaltbaren Arbeitszeit statt (Art. 72 Abs. 4 Bildungsgesetz).
+### 1 Es werden zur Erfüllung der Weiterbildung obligatorische und individuell frei wählbare Kurse angeboten. Diese finden in der Regel in der unterrichtsfreien, frei gestaltbaren Arbeitszeit statt (Art. 72 Abs. 4 Bildungsgesetz).
 
-<sup>2</sup> Die von der Leitung LWB als obligatorisch erklärten Weiterbildungsangebote können in begründeten Fällen (z. B. bei Einführungsveranstaltungen für neue Lehrinhalte, Lehrmittel, Lehr- und Lernformen, Kaderweiterbildung und Nach- bzw. Zusatzqualifikationen) während der Unterrichtszeit durchgeführt werden. Ueber Dispensationen entscheidet die Leitung LWB nach Anhörung der zuständigen Fachpersonen des Bildungsamtes.
+### 2 Die von der Leitung LWB als obligatorisch erklärten Weiterbildungsangebote können in begründeten Fällen (z. B. bei Einführungsveranstaltungen für neue Lehrinhalte, Lehrmittel, Lehr- und Lernformen, Kaderweiterbildung und Nach- bzw. Zusatzqualifikationen) während der Unterrichtszeit durchgeführt werden. Über Dispensationen entscheidet die Leitung LWB nach Anhörung der zuständigen Fachpersonen der Hauptabteilung Volksschule und Sport.
 
-<sup>3</sup> Die zuständige Schulbehörde kann in begründeten Fällen Lehrpersonen frei wählbare, individuelle Weiterbildung während der Unterrichtszeit bewilligen.
+### 3 Die zuständige Schulbehörde kann in begründeten Fällen Lehrpersonen frei wählbare, individuelle Weiterbildung während der Unterrichtszeit bewilligen.
 
-<sup>4</sup> Für die Schulinterne Weiterbildung (SCHILW) kann ein Teil der Präsenzzeit eingesetzt werden. Die zusätzliche Nutzung von Unterrichtszeit hat die Schulbehörde zu bewilligen.
+### 4 Für die Schulinterne Weiterbildung (SCHILW) kann ein Teil der Präsenzzeit eingesetzt werden. Die zusätzliche Nutzung von Unterrichtszeit hat die Schulbehörde zu bewilligen.
 
-### Art. 6 Ganzheitliche Weiterbildung <a id="art-6"></a>
+#### Art. 6 Ganzheitliche Weiterbildung <a id="art-6"></a>
 
-<sup>1</sup> Im Interesse einer möglichst vielseitigen und ganzheitlichen Weiterbildung bieten die LWB und die weiteren Anbieter ein breit gefächertes Angebot.
+### 1 Im Interesse einer möglichst vielseitigen und ganzheitlichen Weiterbildung bieten die LWB und die weiteren Anbieter ein breit gefächertes Angebot.
 
-<sup>2</sup> Die Lehrpersonen haben bei der Wahl ihrer Weiterbildung über die Jahre hinweg gezielt ihre Sach-, Selbst- und Sozialkompetenz zu fördern, indem sie folgende Themenbereiche berücksichtigen: a. Lehrperson und schulisches Umfeld; b. Pädagogik und Didaktik; c. Mensch, Natur, Mitwelt; d. Sprachen; e. Mathematik, Medien; f. Gestalten, Musik, Bewegung, Sport; g. Persönlichkeitsentwicklung.
+### 2 Die Lehrpersonen haben bei der Wahl ihrer Weiterbildung über die Jahre hinweg gezielt ihre Sach-, Selbst- und Sozialkompetenz zu fördern, indem sie folgende Themenbereiche berücksichtigen: a. Lehrperson und schulisches Umfeld; b. Pädagogik und Didaktik; c. Mensch, Natur, Mitwelt; d. Sprachen; e. Mathematik, Medien; f. Gestalten, Musik, Bewegung, Sport; g. Persönlichkeitsentwicklung.
 
-<sup>3</sup> Fachlehrpersonen erweitern darüber hinaus ihre Berufskompetenzen in ihren Spezialgebieten.
+### 3 Fachlehrpersonen erweitern darüber hinaus ihre Berufskompetenzen in ihren Spezialgebieten.
 
-### Art. 7 Kontrolle der Weiterbildung <a id="art-7"></a>
+#### Art. 7 Kontrolle der Weiterbildung <a id="art-7"></a>
 
-<sup>1</sup> Jede Lehrperson führt ein Testatheft, in das die besuchte Weiterbildung vollständig eingetragen und von der zuständigen Kursleitung, allenfalls von
+### 1 Jede Lehrperson führt ein Testatheft, in das die besuchte Weiterbildung vollständig eingetragen und von der zuständigen Kursleitung, allenfalls von
 
 ## IV C/1/3
 
-der zuständigen Fachperson des Bildungsamtes unterzeichnet werden muss. Es werden nur testierte und von der Leitung LWB bewilligte Weiterbildungen anerkannt.
+## der zuständigen Fachperson der Hauptabteilung Volksschule und Sport unterzeichnet werden muss. Es werden nur testierte und von der Leitung LWB bewilligte Weiterbildungen anerkannt.
 
-<sup>2</sup> Die Lehrperson hat auf Verlangen der Schulbehörde, der Schulleitung oder den Fachpersonen des Bildungsamtes über ihre Weiterbildung Rechenschaft abzulegen.
+### 2 Die Lehrperson hat auf Verlangen der Schulbehörde, der Schulleitung oder den Fachpersonen der Hauptabteilung Volksschule und Sport über ihre Weiterbildung Rechenschaft abzulegen.
 
-### Art. 8 Anrechenbarkeit <a id="art-8"></a>
+#### Art. 8 Anrechenbarkeit <a id="art-8"></a>
 
-<sup>1</sup> Ein ganzer Weiterbildungstag umfasst mindestens sechs, ein halber drei Stunden inklusive eine Pause pro Halbtag.
+### 1 Ein ganzer Weiterbildungstag umfasst mindestens sechs, ein halber drei Stunden inklusive eine Pause pro Halbtag.
 
-<sup>2</sup> Bei Supervision und Beratungen können ganze und halbe Stunden angerechnet werden.
+### 2 Bei Supervision und Beratungen können ganze und halbe Stunden angerechnet werden.
 
-<sup>3</sup> Bei LWB-Impulsveranstaltungen, bei Referaten usw. wird die Dauer der Gesamtveranstaltung im Testatheft eingetragen.
+### 3 Bei LWB-Impulsveranstaltungen, bei Referaten usw. wird die Dauer der Gesamtveranstaltung im Testatheft eingetragen.
 
-### Art. 9 Weitere Kursteilnehmende <a id="art-9"></a>
+#### Art. 9 Weitere Kursteilnehmende <a id="art-9"></a>
 
-<sup>1</sup> Sofern freie Plätze vorhanden sind, können folgende Personen am LWB- Programmangebot teilnehmen: a. Lehrpersonen, die an Privatschulen im Kanton Glarus unterrichten oder durch die Bildungsdirektion bewilligten Privatunterricht erteilen; b. Lehrpersonen, welche zur Zeit keinen Unterricht erteilen (z.B. Wiedereinsteiger und Wiedereinsteigerinnen, Stellvertreter und Stellvertreterinnen); c. mit der Schule verbundene Personen (z.B. Fachpersonen der familienergänzenden Betreuungsangebote, Katecheten und Katechetinnen, Behördenmitglieder); d. Fachkräfte der pädagogisch-therapeutischen Dienste des Kantons; e. an der Sekundarstufe II unterrichtende Lehrpersonen; f. Lehrpersonen aus andern EDK-Ost Kantonen.
+### 1 Sofern freie Plätze vorhanden sind, können folgende Personen am LWB- Programmangebot teilnehmen: a. Lehrpersonen, die an Privatschulen im Kanton Glarus unterrichten oder durch das Departement für Bildung und Kultur (Departement) bewilligten Privatunterricht erteilen; b. Lehrpersonen, welche zur Zeit keinen Unterricht erteilen (z.B. Wiedereinsteiger und Wiedereinsteigerinnen, Stellvertreter und Stellvertreterinnen); c. mit der Schule verbundene Personen (z.B. Fachpersonen der familienergänzenden Betreuungsangebote, Katecheten und Katechetinnen, Behördenmitglieder); d. Fachkräfte der pädagogisch-therapeutischen Dienste des Kantons; e. an der Sekundarstufe II unterrichtende Lehrpersonen; f. Lehrpersonen aus andern EDK-Ost Kantonen.
 
-<sup>2</sup> An Veranstaltungen der LWB, welche keine Begrenzung der Teilnehmerzahl haben, können auch ausserschulische Personen teilnehmen.
+### 2 An Veranstaltungen der LWB, welche keine Begrenzung der Teilnehmerzahl haben, können auch ausserschulische Personen teilnehmen.
 
 ## II. Weiterbildungsbereiche
 
-### Art. 10 Individuell frei wählbare Weiterbildung <a id="art-10"></a>
-
-Die individuell frei wählbare Weiterbildung ist möglich: a. ohne Gesuch – in den von der LWB des Kantons angebotenen Kursen (LWB-Programmheft und anderen von der LWB bezeichneten Kursangeboten), – in Kursen von schule und weiterbildung schweiz, swch.ch;
+### Art. 10 Individuell frei wählbare Weiterbildung Die individuell frei wählbare Weiterbildung ist möglich: a. ohne Gesuch – in den von der LWB des Kantons angebotenen Kursen (LWB-Programmheft und anderen von der LWB bezeichneten Kursangeboten), – in Kursen von schule und weiterbildung schweiz, swch.ch; <a id="art-10"></a>
 
 ## IV C/1/3
 
-b. mit Gesuch – in Lehrerweiterbildungskursen anderer Kantone, – in Kursangeboten anderer gut qualifizierter Institutionen innerhalb und ausserhalb des Kantons, – als Hospitation (Mitteilung gemäss Art. 14 Abs. 3).
+## b. mit Gesuch – in Lehrerweiterbildungskursen anderer Kantone, – in Kursangeboten anderer gut qualifizierter Institutionen innerhalb und ausserhalb des Kantons, – als Hospitation (Mitteilung gemäss Art. 14 Abs. 3).
 
-### Art. 11 Berufseinführung <a id="art-11"></a>
-
-Zur Unterstützung von Jung- und Neulehrpersonen und zu deren Einführung in das Glarner Schulwesen organisiert die LWB verschiedene obligatorisch zu besuchende Veranstaltungen, welche teilweise auch in der Unterrichtszeit durchgeführt werden können.
+### Art. 11 Berufseinführung Zur Unterstützung von Jung- und Neulehrpersonen und zu deren Einführung in das Glarner Schulwesen organisiert die LWB verschiedene obligatorisch zu besuchende Veranstaltungen, welche teilweise auch in der Unterrichtszeit durchgeführt werden können. <a id="art-11"></a>
 
 ### Art. 12 Weiterbildungsurlaub <a id="art-12"></a>
 
-<sup>1</sup> Lehrpersonen, welche die Voraussetzungen gemäss dem Urlaubsreglement erfüllen, können einen dreimonatigen, besoldungsberechtigten Weiterbildungsurlaub beziehen.
+### 1 Lehrpersonen, welche die Voraussetzungen gemäss dem Urlaubsreglement erfüllen, können einen dreimonatigen, besoldungsberechtigten Weiterbildungsurlaub beziehen.
 
-<sup>2</sup> Der Weiterbildungsurlaub kann im Rahmen eines Intensivweiterbildungsangebotes der EDK-Ost, der Pädagogischen Hochschule Zürich oder eines von der Lehrperson selbst ausgearbeiteten, individuellen Weiterbildungsprogramms, bezogen werden. Das individuelle Weiterbildungsprogramm hat ein mindestens zwei Wochen dauerndes Berufspraktikum in einem schulfernen Bereich zu enthalten.
+### 2 Der Weiterbildungsurlaub kann im Rahmen eines Intensivweiterbildungsangebotes der EDK-Ost, der Pädagogischen Hochschule Zürich oder eines von der Lehrperson selbst ausgearbeiteten, individuellen Weiterbildungsprogramms bezogen werden. Das individuelle Weiterbildungsprogramm hat ein mindestens zwei Wochen dauerndes Berufspraktikum in einem schulfernen Bereich zu enthalten.
 
-<sup>3</sup> Das individuell gestaltete Weiterbildungsprogramm ist der Leitung LWB zur Genehmigung vorzulegen.
+### 3 Das individuell gestaltete Weiterbildungsprogramm ist der Leitung LWB zur Genehmigung vorzulegen.
 
-<sup>4</sup> Der Weiterbildungsurlaub erfordert die Bewilligung der Schulbehörde und der Leitung LWB.
+### 4 Der Weiterbildungsurlaub erfordert die Bewilligung der Schulbehörde und der Leitung LWB.
 
-<sup>5</sup> Die Lehrpersonen haben spätestens zwei Monate nach Beendigung des Weiterbildungsurlaubs zuhanden der Schulbehörde und der Leitung LWB einen persönlichen, schriftlichen Bericht darüber abzugeben.
+### 5 Die Lehrpersonen haben spätestens zwei Monate nach Beendigung des Weiterbildungsurlaubs zuhanden der Schulbehörde und der Leitung LWB einen persönlichen, schriftlichen Bericht darüber abzugeben.
 
-### Art. 13 Schulinterne Weiterbildung <a id="art-13"></a>
+#### Art. 13 Schulinterne Weiterbildung <a id="art-13"></a>
 
-<sup>1</sup> Die SCHILW fördert das Zusammenwirken aller an einer Schule tätigen Personen mit dem Ziel, ein lernförderndes, Arbeitsfreude erhaltendes Schulklima zu schaffen.
+### 1 Die SCHILW fördert das Zusammenwirken aller an einer Schule tätigen Personen mit dem Ziel, ein lernförderndes, Arbeitsfreude erhaltendes Schulklima zu schaffen.
 
-<sup>2</sup> In die SCHILW können nebst allen unterrichtenden Lehrpersonen je nach Thema auch Schulbehörden, Fachpersonen der familienergänzenden Betreuungsangebote, Hausbedienstete, Erziehungsberechtigte und weitere schulnahe Personen einbezogen werden.
-
-## IV C/1/3
-
-<sup>3</sup> Die Schule bestimmt Form und Inhalt der SCHILW selbst. Sie hat sich jedoch nach den diesbezüglichen Weisungen des Bildungsamtes zu richten. Die Leitung LWB kann zur Beratung beigezogen werden.
-
-<sup>4</sup> Die Schulbehörde resp. die Schulleitung reicht das Gesuch um Genehmigung und um Mitfinanzierung des SCHILW-Projektes (Art. 30) sechs Monate vor der Durchführung an die Leitung LWB ein.
-
-### Art. 14 Hospitation <a id="art-14"></a>
-
-<sup>1</sup> Die Hospitation erfolgt im Rahmen der kollegialen Zusammenarbeit in- und ausserhalb des Schulhauses. Sie ist als Weiterbildung anerkannt und im Testatheft einzutragen.
-
-<sup>2</sup> Eine Lehrperson kann dafür jährlich maximal vier Unterrichtshalbtage einsetzen. An zwei Unterrichtshalbtagen besucht sie den Unterricht einer ausgewählten Lehrperson, an den zwei andern Unterrichtshalbtagen empfängt sie deren Gegenbesuch.
-
-<sup>3</sup> Die Hospitationsbroschüre der LWB regelt die Einzelheiten.
-
-### Art. 15 Beratungsangebote <a id="art-15"></a>
-
-<sup>1</sup> Den Lehrpersonen stehen folgende Beratungsangebote zur Verfügung: Beratungstelefon, Abklärungsberatung, Einzelsupervision, Gruppensupervision und Praxisberatung.
-
-<sup>2</sup> Alle Beratungen erfolgen durch qualifizierte Fachpersonen.
-
-### Art. 16 Nach- bzw. Zusatzqualifikationen <a id="art-16"></a>
-
-Die Rahmenbedingungen für Nach- bzw. Zusatzqualifikationen, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen, setzt die Bildungsdirektion zusammen mit der Leitung LWB fest.
-
-### Art. 17 Kaderweiterbildung <a id="art-17"></a>
-
-<sup>1</sup> Lehrpersonen können sich durch entsprechende Weiterbildung für die Uebernahme von Schulleitungs- und Kursleitungsaufgaben, für Praxisberatungen oder für andere Kaderfunktionen qualifizieren.
-
-<sup>2</sup> Die Rahmenbedingungen für die Qualifikation, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen setzt die Bildungsdirektion zusammen mit der Leitung LWB fest.
+### 2 In die SCHILW können nebst allen unterrichtenden Lehrpersonen je nach Thema auch Schulbehörden, Fachpersonen der familienergänzenden Betreuungsangebote, Hausbedienstete, Erziehungsberechtigte und weitere schulnahe Personen einbezogen werden.
 
 ## IV C/1/3
 
-### Art. 18 Projektmitarbeit und Kursleitung <a id="art-18"></a>
+### 3 Die Schule bestimmt Form und Inhalt der SCHILW selbst. Sie hat sich jedoch nach den diesbezüglichen Weisungen der Hauptabteilung Volksschule und Sport zu richten. Die Leitung LWB kann zur Beratung beigezogen werden.
 
-Die Mitwirkung von Lehrpersonen in Schulentwicklungsprojekten, in Pro-jekt-, Arbeits-, Fach- oder Begleitgruppen im Auftrag der Bildungsdirektion sowie die im Auftrag der Leitung LWB übernommenen Kursleitungsaufgaben werden als Weiterbildung anerkannt. Diese Tätigkeiten sind im Testatheft einzutragen.
+### 4 Die Schulbehörde resp. die Schulleitung reicht das Gesuch um Genehmigung und um Mitfinanzierung des SCHILW-Projektes (Art. 30) sechs Monate vor der Durchführung an die Leitung LWB ein.
+
+#### Art. 14 Hospitation <a id="art-14"></a>
+
+### 1 Die Hospitation erfolgt im Rahmen der kollegialen Zusammenarbeit in- und ausserhalb des Schulhauses. Sie ist als Weiterbildung anerkannt und im Testatheft einzutragen.
+
+### 2 Eine Lehrperson kann dafür jährlich maximal vier Unterrichtshalbtage einsetzen. An zwei Unterrichtshalbtagen besucht sie den Unterricht einer ausgewählten Lehrperson, an den zwei andern Unterrichtshalbtagen empfängt sie deren Gegenbesuch.
+
+### 3 Die Hospitationsbroschüre der LWB regelt die Einzelheiten.
+
+#### Art. 15 Beratungsangebote <a id="art-15"></a>
+
+### 1 Den Lehrpersonen stehen folgende Beratungsangebote zur Verfügung: Beratungstelefon, Abklärungsberatung, Einzelsupervision, Gruppensupervision und Praxisberatung.
+
+### 2 Alle Beratungen erfolgen durch qualifizierte Fachpersonen.
+
+#### Art. 16 Nach- bzw. Zusatzqualifikationen Die Rahmenbedingungen für Nach- bzw. Zusatzqualifikationen, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen, setzt das Departement zusammen mit der Leitung LWB fest. <a id="art-16"></a>
+
+#### Art. 17 Kaderweiterbildung <a id="art-17"></a>
+
+### 1 Lehrpersonen können sich durch entsprechende Weiterbildung für die Übernahme von Schulleitungs- und Kursleitungsaufgaben, für Praxisberatungen oder für andere Kaderfunktionen qualifizieren.
+
+### 2 Die Rahmenbedingungen für die Qualifikation, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen setzt das Departement zusammen mit der Leitung LWB fest.
+
+## IV C/1/3
+
+### Art. 18 Projektmitarbeit und Kursleitung Die Mitwirkung von Lehrpersonen in Schulentwicklungsprojekten, in Pro-jekt-, Arbeits-, Fach- oder Begleitgruppen im Auftrag des Departements sowie die im Auftrag der Leitung LWB übernommenen Kursleitungsaufgaben werden als Weiterbildung anerkannt. Diese Tätigkeiten sind im Testatheft einzutragen. <a id="art-18"></a>
 
 ## III. Organisation der Weiterbildung
 
 ### Art. 19 Leitung <a id="art-19"></a>
 
-<sup>1</sup> Eine Fachperson des Bildungsamtes hat die fachliche und administrative Leitung der LWB inne.
+### 1 Eine Fachperson der Hauptabteilung Volksschule und Sport hat die fachliche und administrative Leitung der LWB inne.
 
-<sup>2</sup> Die Leitung LWB ist für die Kursevaluation besorgt.
+### 2 Die Leitung LWB ist für die Kursevaluation besorgt.
 
-<sup>3</sup> Die Leitung LWB ist in den massgebenden schweizerischen und interkantonalen Gremien der Lehrerweiterbildung vertreten.
+### 3 Die Leitung LWB ist in den massgebenden schweizerischen und interkantonalen Gremien der Lehrerweiterbildung vertreten.
 
-### Art. 20 Arbeitsgruppe <a id="art-20"></a>
+#### Art. 20 Arbeitsgruppe <a id="art-20"></a>
 
-<sup>1</sup> Der Arbeitsgruppe LWB gehört je eine Vertretung folgender Stufen an: Kindergarten, Primarschule, Sekundarstufe I, Heilpädagogische Lehrkräfte Glarus, Hauswirtschaft/Textiles Gestalten/Werken, Turnen und Sport.
+### 1 Der Arbeitsgruppe LWB gehört je eine Vertretung folgender Stufen an: Kindergarten, Primarschule, Sekundarstufe I, Heilpädagogische Lehrkräfte Glarus, Hauswirtschaft/Textiles Gestalten/Werken, Turnen und Sport.
 
-<sup>2</sup> Die Fachpersonen des Bildungsamts können an den Sitzungen teilnehmen.
+### 2 Die Fachpersonen der Hauptabteilung Volksschule und Sport können an den Sitzungen teilnehmen.
 
-<sup>3</sup> Die Stufenvorstände bestimmen ihre Vertretung in der Arbeitsgruppe vor Semesterbeginn und geben sie schriftlich der Leitung LWB bekannt.
+### 3 Die Stufenvorstände bestimmen ihre Vertretung in der Arbeitsgruppe vor Semesterbeginn und geben sie schriftlich der Leitung LWB bekannt.
 
-<sup>4</sup> Die Stufenvertretungen haben zwei Monate vor Semesterschluss auf Semesterende den Rücktritt schriftlich bei der Leitung LWB einzureichen.
+### 4 Die Stufenvertretungen haben zwei Monate vor Semesterschluss auf Semesterende den Rücktritt schriftlich bei der Leitung LWB einzureichen.
 
-<sup>5</sup> Die Protokollführung erfolgt durch das Sekretariat des Bildungsamtes oder stellvertretend durch ein Mitglied der Arbeitsgruppe LWB.
+### 5 Die Protokollführung erfolgt durch das Sekretariat der Hauptabteilung Volksschule und Sport oder stellvertretend durch ein Mitglied der Arbeitsgruppe LWB.
 
-### Art. 21 Kursprogramm <a id="art-21"></a>
+#### Art. 21 Kursprogramm <a id="art-21"></a>
 
-<sup>1</sup> Das LWB-Kursprogramm wird von der Leitung LWB gemeinsam mit der Arbeitsgruppe LWB erstellt.
+### 1 Das LWB-Kursprogramm wird von der Leitung LWB gemeinsam mit der Arbeitsgruppe LWB erstellt.
 
-<sup>2</sup> Die Weiterbildungsangebote können für alle Stufen, stufen- oder fachspezifisch ausgeschrieben werden.
+### 2 Die Weiterbildungsangebote können für alle Stufen, stufen- oder fachspezifisch ausgeschrieben werden.
 
 ## IV C/1/3
 
 ### Art. 22 Kontaktpersonen <a id="art-22"></a>
 
-<sup>1</sup> Jede Schule bezeichnet zur Unterstützung der Leitung LWB je nach Schulstruktur oder Schulgrösse eine oder mehrere Kontaktpersonen LWB.
+### 1 Jede Schule bezeichnet zur Unterstützung der Leitung LWB je nach Schulstruktur oder Schulgrösse eine oder mehrere Kontaktpersonen LWB.
 
-<sup>2</sup> Die Kontaktperson LWB gewährleistet vor allem den Informationsfluss zwischen allen Lehrpersonen und der Leitung LWB, insbesondere jedoch zu den neu im Kanton Glarus tätigen Lehrpersonen.
+### 2 Die Kontaktperson LWB gewährleistet vor allem den Informationsfluss zwischen allen Lehrpersonen und der Leitung LWB, insbesondere jedoch zu den neu im Kanton Glarus tätigen Lehrpersonen.
 
-### Art. 23 Kurslokalitäten <a id="art-23"></a>
+#### Art. 23 Kurslokalitäten <a id="art-23"></a>
 
-<sup>1</sup> Die Kurslokalitäten und die dem Kursangebot entsprechende Infrastruktur werden von den Schulgemeinden und von der Bildungsdirektion gemäss Artikel 103 Bildungsgesetz unentgeltlich zur Verfügung gestellt.
+### 1 Die Kurslokalitäten und die dem Kursangebot entsprechende Infrastruktur werden von den Schulgemeinden und vom Departement gemäss Artikel 103 Bildungsgesetz unentgeltlich zur Verfügung gestellt.
 
-<sup>2</sup> Anfragen betreffend Schulräumlichkeiten haben frühzeitig an die Schulbehörde zu erfolgen.
+### 2 Anfragen betreffend Schulräumlichkeiten haben frühzeitig an die Schulbehörde zu erfolgen.
 
-### Art. 24 Angebote anderer Weiterbildungsinstitutionen <a id="art-24"></a>
-
-Für den individuellen Besuch von Kursangeboten anderer Weiterbildungsinstitutionen gemäss Artikel 10 Buchstabe b zweites Alinea ist spätestens drei Wochen vor Kursbeginn ein Gesuch bei der Leitung LWB einzureichen, aus dem der Kursinhalt, die detaillierten Kosten und die Kursdauer hervorgehen.
+#### Art. 24 Angebote anderer Weiterbildungsinstitutionen Für den individuellen Besuch von Kursangeboten anderer Weiterbildungsinstitutionen gemäss Artikel 10 Buchstabe b zweites Alinea ist spätestens drei Wochen vor Kursbeginn ein Gesuch bei der Leitung LWB einzureichen, aus dem der Kursinhalt, die detaillierten Kosten und die Kursdauer hervorgehen. <a id="art-24"></a>
 
 ## IV. Finanzierung der Weiterbildung
 
-### Art. 25 Kantonales Weiterbildungsprogramm <a id="art-25"></a>
+### Art. 25 Kantonales Weiterbildungsprogramm  <a id="art-25"></a>
 
-<sup>1</sup> Die Kurse des kantonalen Weiterbildungsprogramms sind grundsätzlich kostenlos. Reisespesen gehen zu Lasten der Lehrpersonen. Das Tragen der Materialkosten wird zwischen der Lehrperson und der zuständigen Schulbehörde geregelt.
+### 1 Die Kurse des kantonalen Weiterbildungsprogramms sind grundsätzlich kostenlos. Reisespesen gehen zu Lasten der Lehrpersonen. Das Tragen der Materialkosten wird zwischen der Lehrperson und der zuständigen Schulbehörde geregelt.
 
-<sup>2</sup> Bei besonders kostenintensiven Kursangeboten kann die Leitung LWB eine Kostenbeteiligung durch die Lehrpersonen verlangen.
+### 2 Bei besonders kostenintensiven Kursangeboten kann die Leitung LWB eine Kostenbeteiligung durch die Lehrpersonen verlangen.
 
-<sup>3</sup> Bei Abmeldung nach der Kurseinladung ist eine angemessene Umtriebsentschädigung zu entrichten.
+### 3 Bei Abmeldung nach der Kurseinladung ist eine angemessene Umtriebsentschädigung zu entrichten.
 
-<sup>4</sup> Bei unentschuldigtem Fernbleiben von einem Kurs werden die vollen Kurskosten erhoben.
+### 4 Bei unentschuldigtem Fernbleiben von einem Kurs werden die vollen Kurskosten erhoben.
 
-### Art. 26 Individuell frei wählbare Weiterbildung <a id="art-26"></a>
+#### Art. 26 Individuell frei wählbare Weiterbildung <a id="art-26"></a>
 
-<sup>1</sup> Die Kurskosten der individuell frei wählbaren Weiterbildung innerhalb und ausserhalb des Kantons werden vom Kanton getragen.
-
-## IV C/1/3
-
-<sup>2</sup> Zu Lasten der Schulgemeinde gehen die von der Leitung LWB festgelegten Pauschalen für Verpflegung und Unterkunft. Diese werden nur für ausserkantonale Ganztageskurse ausbezahlt.
-
-<sup>3</sup> Die Lehrpersonen übernehmen die Materialkosten, die Reisespesen sowie weitere anfallende Auslagen. Sie können an besonders hohen Kurskosten beteiligt werden.
-
-<sup>4</sup> Lehrpersonen mit einem Teilpensum von weniger als 50 Prozent übernehmen mindestens die Hälfte der anfallenden Kurskosten.
-
-<sup>5</sup> Aufwändige individuelle Weiterbildungswünsche in Bezug auf Dauer und Kosten werden als Spezialfall durch die Leitung LWB detailliert abgeklärt. Die Leitung LWB entscheidet über die Kostentragung. Die Lehrperson hat sich an den Gesamtkosten des Weiterbildungsangebotes zu beteiligen.
-
-### Art. 27 Obligatorische Weiterbildung <a id="art-27"></a>
-
-Die Kurskosten der obligatorischen Weiterbildung werden vom Kanton vollumfänglich getragen.
-
-### Art. 28 Berufseinführung <a id="art-28"></a>
-
-Die Kosten der Berufseinführung gehen zu Lasten des Kantons.
-
-### Art. 29 Weiterbildungsurlaub <a id="art-29"></a>
-
-<sup>1</sup> Die Kurskosten für den Weiterbildungsurlaub trägt der Kanton.
-
-<sup>2</sup> Die Besoldungs- und Stellvertretungskosten teilen die Schulgemeinde und der Kanton hälftig.
-
-<sup>3</sup> Die von der Leitung LWB festgelegte Pauschalentschädigung für Unterkunft und Verpflegung trägt die Schulgemeinde. Weitere Aufwendungen sind Sache der Lehrperson.
-
-<sup>4</sup> Die Lehrperson hat ein Verpflichtungsformular zu unterzeichnen, wonach bei einem Rücktritt aus dem Schuldienst der Gemeinde das während des Urlaubs bezogene Gehalt, bei Rücktritt aus dem Schuldienst des Kantons auch das Kursgeld zurückzuerstatten ist. Die detaillierte Rückerstattungsregelung findet sich im Reglement betreffend Beurlaubung von Lehrpersonen[^art_29-1] (Art. 4 und 6).
-
-[^art_29-1]: GS IV C/2/2
+### 1 Die Kurskosten der individuell frei wählbaren Weiterbildung innerhalb und ausserhalb des Kantons werden vom Kanton getragen.
 
 ## IV C/1/3
 
-### Art. 30 Schulinterne Weiterbildung <a id="art-30"></a>
+### 2 Zu Lasten der Schulgemeinde gehen die von der Leitung LWB festgelegten Pauschalen für Verpflegung und Unterkunft. Diese werden nur für ausserkantonale Ganztageskurse ausbezahlt.
 
-Die Kurskosten der SCHILW werden je zur Hälfte von der Schulgemeinde und dem Kanton finanziert. Weitere Kosten gehen zu Lasten der Schulgemeinde. Die Schulbehörde rechnet mit der Leitung LWB ab.
+### 3 Die Lehrpersonen übernehmen die Materialkosten, die Reisespesen sowie weitere anfallende Auslagen. Sie können an besonders hohen Kurskosten beteiligt werden.
+
+### 4 Lehrpersonen mit einem Teilpensum von weniger als 50 Prozent übernehmen mindestens die Hälfte der anfallenden Kurskosten.
+
+### 5 Aufwändige individuelle Weiterbildungswünsche in Bezug auf Dauer und Kosten werden als Spezialfall durch die Leitung LWB detailliert abgeklärt. Die Leitung LWB entscheidet über die Kostentragung. Die Lehrperson hat sich an den Gesamtkosten des Weiterbildungsangebotes zu beteiligen.
+
+#### Art. 27 Obligatorische Weiterbildung Die Kurskosten der obligatorischen Weiterbildung werden vom Kanton vollumfänglich getragen. <a id="art-27"></a>
+
+#### Art. 28 Berufseinführung Die Kosten der Berufseinführung gehen zu Lasten des Kantons. <a id="art-28"></a>
+
+#### Art. 29 Weiterbildungsurlaub <a id="art-29"></a>
+
+### 1 Die Kurskosten für den Weiterbildungsurlaub trägt der Kanton.
+
+### 2 Die Besoldungs- und Stellvertretungskosten teilen die Schulgemeinde und der Kanton hälftig.
+
+### 3 Die von der Leitung LWB festgelegte Pauschalentschädigung für Unterkunft und Verpflegung trägt die Schulgemeinde. Weitere Aufwendungen sind Sache der Lehrperson.
+
+### 4 Die Lehrperson hat ein Verpflichtungsformular zu unterzeichnen, wonach bei einem Rücktritt aus dem Schuldienst der Gemeinde das während des Urlaubs bezogene Gehalt, bei Rücktritt aus dem Schuldienst des Kantons auch das Kursgeld zurückzuerstatten ist. Die detaillierte Rückerstattungsregelung findet sich im Reglement betreffend Beurlaubung von Lehrpersonen[^4_die_lehrperson_hat_ein_verpflichtungsf-1] (Art. 4 und 6).
+
+[^4_die_lehrperson_hat_ein_verpflichtungsf-1]: GS IV C/2/2
+
+## IV C/1/3
+
+### Art. 30 Schulinterne Weiterbildung Die Kurskosten der SCHILW werden je zur Hälfte von der Schulgemeinde und dem Kanton finanziert. Weitere Kosten gehen zu Lasten der Schulgemeinde. Die Schulbehörde rechnet mit der Leitung LWB ab. <a id="art-30"></a>
 
 ### Art. 31 Beratungsangebote <a id="art-31"></a>
 
-<sup>1</sup> Auf Gesuch hin unterstützt die LWB Lehrpersonen, welche um Beratung ersuchen.
+### 1 Auf Gesuch hin unterstützt die LWB Lehrpersonen, welche um Beratung ersuchen.
 
-<sup>2</sup> In der Regel wird Einzelsupervision zu 50 Prozent von der Lehrperson und zu je 25 Prozent von der Schulgemeinde und der LWB übernommen. In besonderen Fällen ist eine individuelle Regelung möglich. Die Leitung LWB stellt der Lehrperson sowie der Schulgemeinde Rechnung.
+### 2 In der Regel wird Einzelsupervision zu 50 Prozent von der Lehrperson und zu je 25 Prozent von der Schulgemeinde und der LWB übernommen. In besonderen Fällen ist eine individuelle Regelung möglich. Die Leitung LWB stellt der Lehrperson sowie der Schulgemeinde Rechnung.
 
-<sup>3</sup> Bei einer Gruppensupervision übernehmen die Lehrpersonen die Hälfte der Kosten zu gleichen Teilen. Die andere Hälfte geht zu Lasten der LWB. Die Leitung LWB stellt den Lehrpersonen Rechnung.
+### 3 Bei einer Gruppensupervision übernehmen die Lehrpersonen die Hälfte der Kosten zu gleichen Teilen. Die andere Hälfte geht zu Lasten der LWB. Die Leitung LWB stellt den Lehrpersonen Rechnung.
 
-<sup>4</sup> Die Finanzierung weiterer Beratungsangebote regelt die Leitung LWB im Einzelfall.
+### 4 Die Finanzierung weiterer Beratungsangebote regelt die Leitung LWB im Einzelfall.
 
-### Art. 32 Sommerferienkurse <a id="art-32"></a>
+#### Art. 32 Sommerferienkurse <a id="art-32"></a>
 
-<sup>1</sup> Für Lehrpersonen mit einem 50-Prozent-Pensum und mehr wird pro Jahr ein einwöchiger swch.ch-Kurs vom Kanton und der Schulgemeinde finanziert.
+### 1 Für Lehrpersonen mit einem 50-Prozent-Pensum und mehr wird pro Jahr ein einwöchiger swch.ch-Kurs vom Kanton und der Schulgemeinde finanziert.
 
-<sup>2</sup> Lehrpersonen mit Pensen unter 50 Prozent können alle zwei Jahre einen einwöchigen, bezahlten swch.ch-Kurs besuchen.
+### 2 Lehrpersonen mit Pensen unter 50 Prozent können alle zwei Jahre einen einwöchigen, bezahlten swch.ch-Kurs besuchen.
 
-<sup>3</sup> Für mehrwöchige Blockkurse ist ein Gesuch um Mitfinanzierung an die Leitung LWB einzureichen.
+### 3 Für mehrwöchige Blockkurse ist ein Gesuch um Mitfinanzierung an die Leitung LWB einzureichen.
 
-<sup>4</sup> Zur Rückerstattung der Kurskosten und der Tages- bzw. der Wochenpauschale ist das offizielle Abrechnungsformular für individuelle frei wählbare Weiterbildung samt Testatheft an die Leitung LWB einzureichen. Diese stellt die Entschädigung der Pauschale der zuständigen Schulverwaltung in Rechnung.
+### 4 Zur Rückerstattung der Kurskosten und der Tages- bzw. der Wochenpauschale ist das offizielle Abrechnungsformular für individuelle frei wählbare Weiterbildung samt Testatheft an die Leitung LWB einzureichen. Diese stellt die Entschädigung der Pauschale der zuständigen Schulverwaltung in Rechnung.
 
-### Art. 33 Nach- bzw. Zusatzqualifikationen sowie Kaderweiterbildung <a id="art-33"></a>
-
-Lehrpersonen, welche im Rahmen einer Nach- bzw. Zusatzqualifikation oder einer Kaderweiterbildung eine Kostenbeteiligung von Schulgemeinde und LWB beanspruchen möchten, setzen sich frühzeitig mit der Leitung LWB in Verbindung. Die Mitfinanzierung wird gestützt auf die Rahmenbedingungen (Art. 16 und 17) mit der Lehrperson und der Schulbehörde geregelt sowie schriftlich festgehalten.
+#### Art. 33 Nach- bzw. Zusatzqualifikationen sowie Kaderweiterbildung Lehrpersonen, welche im Rahmen einer Nach- bzw. Zusatzqualifikation oder einer Kaderweiterbildung eine Kostenbeteiligung von Schulgemeinde und LWB beanspruchen möchten, setzen sich frühzeitig mit der Leitung LWB in Verbindung. Die Mitfinanzierung wird gestützt auf die Rahmenbedingungen (Art. 16 und 17) mit der Lehrperson und der Schulbehörde geregelt sowie schriftlich festgehalten. <a id="art-33"></a>
 
 ## IV C/1/3
 
-### Art. 34 Ausbildung als Schulleitungsbeauftragte <a id="art-34"></a>
+### Art. 34 Ausbildung als Schulleitungsbeauftragte Lehrpersonen, welche sich im Auftrag der Schulbehörde zu Schulleitungsbeauftragten weiterbilden, werden wie folgt unterstützt: Die Kurskosten samt Unterkunft und Verpflegung werden zu je einem Drittel von der Schulgemeinde, vom Kanton und von der Lehrperson getragen. Die Lehrperson übernimmt zusätzlich die weiteren Spesen. <a id="art-34"></a>
 
-Lehrpersonen, welche sich im Auftrag der Schulbehörde zu Schulleitungsbeauftragten weiterbilden, werden wie folgt unterstützt: Die Kurskosten samt Unterkunft und Verpflegung werden zu je einem Drittel von der Schulgemeinde, vom Kanton und von der Lehrperson getragen. Die Lehrperson übernimmt zusätzlich die weiteren Spesen.
+### Art. 35 Mitwirkung in verschiedenen Arbeitsgruppen Die Mitwirkung in Schulentwicklungsprojekten, in Arbeits-, Fach- oder Begleitgruppen im Auftrag des Departements wird durch Entlastung oder Entschädigung honoriert. <a id="art-35"></a>
 
-### Art. 35 Mitwirkung in verschiedenen Arbeitsgruppen <a id="art-35"></a>
+### Art. 36 Kantonal- und Stufenkonferenzen der Lehrerschaft An den nicht administrativen Teil der Jahreskonferenzen kann die LWB einen Beitrag leisten, sofern der Weiterbildungscharakter gegeben ist. <a id="art-36"></a>
 
-Die Mitwirkung in Schulentwicklungsprojekten, in Arbeits-, Fach- oder Begleitgruppen im Auftrag der Bildungsdirektion wird durch Entlastung oder Entschädigung honoriert.
-
-### Art. 36 Kantonal- und Stufenkonferenzen der Lehrerschaft <a id="art-36"></a>
-
-An den nicht administrativen Teil der Jahreskonferenzen kann die LWB einen Beitrag leisten, sofern der Weiterbildungscharakter gegeben ist.
-
-### Art. 37 Vorfinanzierung der Kursgelder <a id="art-37"></a>
-
-Die Vorfinanzierung der Kursgelder erfolgt in der Regel in folgenden Fällen: a. bei den von der EDK anerkannten Intensivweiterbildungen; b. bei Zusatz- bzw. Nachqualifikationen und Kaderweiterbildungen, die von der Bildungsdirektion veranlasst werden sowie c. bei der Weiterbildung als Schulleitungsbeauftragte mit Mandat der Schulbehörde.
+### Art. 37 Vorfinanzierung der Kursgelder Die Vorfinanzierung der Kursgelder erfolgt in der Regel in folgenden Fällen: a. bei den von der EDK anerkannten Intensivweiterbildungen; b. bei Zusatz- bzw. Nachqualifikationen und Kaderweiterbildungen, die vom Departement veranlasst werden sowie c. bei der Weiterbildung als Schulleitungsbeauftragte mit Mandat der Schulbehörde. <a id="art-37"></a>
 
 ### Art. 38 Rückerstattung von Beiträgen <a id="art-38"></a>
 
-<sup>1</sup> Besoldungskosten und Kursbeiträge, welche von Schulgemeinden und vom Kanton an den Weiterbildungsurlaub, an Nach- bzw. Zusatzqualifikationen, an Kaderweiterbildungen oder Schulleitungsausbildungen geleistet wurden, sind bei einem allfälligen Rücktritt vom Schuldienst des Kantons Glarus zurückzuerstatten.
+### 1 Besoldungskosten und Kursbeiträge, welche von Schulgemeinden und vom Kanton an den Weiterbildungsurlaub, an Nach- bzw. Zusatzqualifikationen, an Kaderweiterbildungen oder Schulleitungsausbildungen geleistet wurden, sind bei einem allfälligen Rücktritt vom Schuldienst des Kantons Glarus zurückzuerstatten.
 
-<sup>2</sup> Die Lehrperson hat ein Verpflichtungsformular zu unterzeichnen, wonach bei einem Rücktritt aus dem Schuldienst der Gemeinde das während der vorerwähnten Weiterbildungen bezogene Gehalt, bei Rücktritt aus dem Schuldienst des Kantons auch das Kursgeld zurückzuerstatten ist.
+### 2 Die Lehrperson hat ein Verpflichtungsformular zu unterzeichnen, wonach bei einem Rücktritt aus dem Schuldienst der Gemeinde das während der vorerwähnten Weiterbildungen bezogene Gehalt, bei Rücktritt aus dem Schuldienst des Kantons auch das Kursgeld zurückzuerstatten ist.
 
 ## IV C/1/3
 
@@ -318,6 +288,14 @@ Die Vorfinanzierung der Kursgelder erfolgt in der Regel in folgenden Fällen: a.
 
 ### Art. 39 Inkrafttreten <a id="art-39"></a>
 
-<sup>1</sup> Dieses Reglement tritt am 1. August 2003 in Kraft.
+### 1 Dieses Reglement tritt am 1. August 2003 in Kraft.
 
-<sup>2</sup> Es ersetzt alle bisherigen Vorschriften.
+### 2 Es ersetzt alle bisherigen Vorschriften.
+
+Änderung des Reglements:
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Ingress, Art. 4 Abs. 2, 5 Abs. 2, 7, 9 Abs. 1 Bst. a, 13 Abs. 3, 16, 17 Abs. 2,
+
+18, 19 Abs. 1, 20 Abs. 2 und 5, 35, 37 Bst. b in Kraft ab LG 2006
