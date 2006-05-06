@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
+| [IV G/1](IV%20G-1%20Allgemeines/) | Allgemeines | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20G-1%20Allgemeines/IV%20G-1-3%20Vollzugsverordnung%20zur%20Natur-%20und%20Heimatschutzgesetzgebung.md">IV G/1/3</a> Vollzugsverordnung zur Natur- und Heimatschutzgesetzgebung</details> |
 | [IV G/3](IV%20G-3%20Pflanzen-%20und%20Tierschutz/) | Pflanzen- und Tierschutz | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="IV%20G-3%20Pflanzen-%20und%20Tierschutz/IV%20G-3-2%20Vollziehungsgesetz%20zum%20eidgen%C3%B6ssischen%20Tierschutzgesetz.md">IV G/3/2</a> Vollziehungsgesetz zum eidgenössischen Tierschutzgesetz<br>📄 <a href="IV%20G-3%20Pflanzen-%20und%20Tierschutz/IV%20G-3-4%20Beschluss%20%C3%BCber%20die%20Schaffung%20eines%20kantonalen%20Heckeninventars.md">IV G/3/4</a> Beschluss über die Schaffung eines kantonalen Heckeninventars</details> |
 
 ## Erlasse
