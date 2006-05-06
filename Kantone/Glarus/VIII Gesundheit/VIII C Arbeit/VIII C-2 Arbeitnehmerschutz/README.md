@@ -2,11 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [VIII C/21](VIII%20C-21%20Allgemeines/) | Allgemeines | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20C-21%20Allgemeines/VIII%20C-21-1%20Einf%C3%BChrungsgesetz%20zu%20den%20bundesrechtlichen%20Bestimmungen%20in%20den%20Bereichen%20Arbeit%2C%20Unfallverh%C3%BCtung%E2%80%A6.md">VIII C/21/1</a> Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten<br>📄 <a href="VIII%20C-21%20Allgemeines/VIII%20C-21-2%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20kantonale%20Arbeitsinspektorat.md">VIII C/21/2</a> Gebührentarif für das kantonale Arbeitsinspektorat</details> |
+| [VIII C/21](VIII%20C-21%20Allgemeines/) | Allgemeines | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20C-21%20Allgemeines/VIII%20C-21-1%20Einf%C3%BChrungsgesetz%20zu%20den%20bundesrechtlichen%20Bestimmungen%20in%20den%20Bereichen%20Arbeit%2C%20Unfallverh%C3%BCtung%E2%80%A6.md">VIII C/21/1</a> Einführungsgesetz zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten<br>📄 <a href="VIII%20C-21%20Allgemeines/VIII%20C-21-1-1%20Vollzugsverordnung%20zu%20den%20bundesrechtlichen%20Bestimmungen%20in%20den%20Bereichen%20Arbeit%2C%20Unfallverh%C3%BCtung%E2%80%A6.md">VIII C/21/1/1</a> Vollzugsverordnung zu den bundesrechtlichen Bestimmungen in den Bereichen Arbeit, Unfallverhütung und Sicherheit von technischen Einrichtungen und Geräten<br>📄 <a href="VIII%20C-21%20Allgemeines/VIII%20C-21-2%20Geb%C3%BChrentarif%20f%C3%BCr%20das%20kantonale%20Arbeitsinspektorat.md">VIII C/21/2</a> Gebührentarif für das kantonale Arbeitsinspektorat</details> |
 | [VIII C/22](VIII%20C-22%20Heimarbeit/) | Heimarbeit | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="VIII%20C-22%20Heimarbeit/VIII%20C-22-1%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md">VIII C/22/1</a> Ausführungsverordnung zum Bundesgesetz über die Heimarbeit</details> |
