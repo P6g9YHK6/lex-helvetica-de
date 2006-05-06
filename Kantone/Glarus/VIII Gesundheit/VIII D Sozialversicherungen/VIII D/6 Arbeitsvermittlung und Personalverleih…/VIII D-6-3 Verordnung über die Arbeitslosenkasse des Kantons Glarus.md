@@ -3,67 +3,47 @@ canton: "GL"
 nr: "VIII D/6/3"
 title: "Verordnung über die Arbeitslosenkasse des Kantons Glarus"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.6.3"
-version_date: "1984-07-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1984-06-18"
 in_force_since: "1984-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Arbeitslosenkasse des Kantons Glarus
 
-# VIII D/6/3
-
-1995
-
-## Reglement über die Arbeitslosenkasse des Kantons Glarus
-
-(Vom 18. Juni 1984)
-
-(Genehmigt vom BIGA am 10. August 1984)
+Vom 18.06.1984 (Stand 07.05.2006)
 
 Der Regierungsrat,
 
-gestützt auf die Artikel 77 und 79 des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) und Artikel 5 des Einführungsgesetzes vom 6. Mai 1984 zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^reglement_über_die_arbeitslosenkasse-1],
+gestützt auf die Artikel 77 und 79 des Bundesgesetzes vom 25. Juni 1982 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) und Artikel 5 des Einführungsgesetzes vom 6. Mai 1984 zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung[^preamble-1],
 
-beschliesst:
+verordnet:
 
-[^reglement_über_die_arbeitslosenkasse-1]: VIII D/6/4 1.7.1984–9
+[^preamble-1]: GS [VIII D/6/4](https://gesetze.gl.ch/data/VIII-D.6.4/de)
 
-### Art. 1 <a id="art-1"></a>
+## Art. 1 Arbeitslosenkasse des Kantons Glarus <a id="art-1"></a>
 
-Arbeitslosenkasse des Kantons Glarus
+<sup>1</sup> Der Kanton führt unter dem Namen «Arbeitslosenkasse des Kantons Glarus» mit Sitz in Glarus eine öffentliche Arbeitslosenkasse nach den Vorschriften der Bundesgesetzgebung über die Arbeitslosenversicherung.
 
-Der Kanton führt unter dem Namen «Arbeitslosenkasse des Kantons Glarus» mit Sitz in Glarus eine öffentliche Arbeitslosenkasse nach den Vorschriften der Bundesgesetzgebung über die Arbeitslosenversicherung.
+## Art. 2 Verwaltung und Unterstellung <a id="art-2"></a>
 
-### Art. 2 <a id="art-2"></a>
+<sup>1</sup> Die Arbeitslosenkasse des Kantons Glarus wird vom Arbeitsamt verwaltet und untersteht dem Departement Volkswirtschaft und Inneres.
 
-Unterstellung
-
-Die Arbeitslosenkasse des Kantons Glarus ist der Direktion des Innern unterstellt.
-
-### Art. 3 <a id="art-3"></a>
-
-Kassenführung
+## Art. 3 Kassenführung <a id="art-3"></a>
 
 <sup>1</sup> Für die Kassenführung sind der Kassenleiter und sein Stellvertreter verantwortlich. Sie unterzeichnen einzeln.
 
-<sup>2</sup> Die verantwortlichen Kassenfunktionäre werden vom Regierungsrat bezeichnet.
+<sup>2</sup> …
 
 <sup>3</sup> Der Kassenleiter vertritt den Träger in allen Kassenangelegenheiten nach aussen in verbindlicher Weise. Seine Aufgaben richten sich nach den gesetzlichen Vorschriften, insbesondere nach Artikel 81 AVIG sowie nach den übrigen Erlassen des Bundes.
 
-### Art. 4 <a id="art-4"></a>
+## Art. 4 Haftung des Trägers <a id="art-4"></a>
 
-Haftung des Trägers
+<sup>1</sup> Die Haftung des Trägers richtet sich nach Artikel 82 AVIG.
 
-Die Haftung des Trägers richtet sich nach Artikel 82 AVIG.
+## Art. 5 Inkrafttreten, Aufhebung bisherigen Rechts <a id="art-5"></a>
 
-## VIII D/6/3
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 1984 in Kraft. Das Reglement vom 13. September 1977 über die Arbeitslosenkasse des Kantons Glarus wird damit aufgehoben.
 
-Arbeitslosenkasse des Kantons Glarus – R
-
-### Art. 5 <a id="art-5"></a>
-
-Inkrafttreten, Aufhebung bisherigen Rechts
-
-Dieses Reglement tritt auf den 1. Juli 1984 in Kraft. Das Reglement über die Arbeitslosenkasse des Kantons Glarus vom 13. September 1977 wird damit aufgehoben.
+SBE II/7 338
