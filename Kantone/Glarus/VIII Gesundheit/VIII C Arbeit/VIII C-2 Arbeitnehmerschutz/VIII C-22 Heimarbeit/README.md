@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII C/22/1](VIII%20C-22-1%20Ausf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Ausführungsverordnung zum Bundesgesetz über die Heimarbeit |  | 1989-03-28 | 1989-03-28 |
+| [VIII C/22/1](VIII%20C-22-1%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Heimarbeit.md) | Vollzugsverordnung zum Bundesgesetz über die Heimarbeit |  | 1989-03-28 | 2006-05-07 |
