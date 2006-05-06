@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII D/6/1](VIII%20D-6-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih |  | 2005-01-01 | 2005-01-01 |
+| [VIII D/6/1](VIII%20D-6-1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Arbeitsvermittlung%20und%20den%20Personalverleih.md) | Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih |  | 2005-01-01 | 2006-05-07 |
 | [VIII D/6/2/1](VIII%20D-6-2-1%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20zum%20Arbeitsvermittlungsgesetz.md) | Verordnung über die Gebühren zum Arbeitsvermittlungsgesetz |  | 2003-04-01 | 2003-04-01 |
 | [VIII D/6/3](VIII%20D-6-3%20Verordnung%20%C3%BCber%20die%20Arbeitslosenkasse%20des%20Kantons%20Glarus.md) | Verordnung über die Arbeitslosenkasse des Kantons Glarus |  | 1984-07-01 | 1984-07-01 |
 | [VIII D/6/4](VIII%20D-6-4%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20obligatorische%20Arbeitslosenversicherung%E2%80%A6.md) | Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung |  | 2005-01-01 | 2006-05-07 |
