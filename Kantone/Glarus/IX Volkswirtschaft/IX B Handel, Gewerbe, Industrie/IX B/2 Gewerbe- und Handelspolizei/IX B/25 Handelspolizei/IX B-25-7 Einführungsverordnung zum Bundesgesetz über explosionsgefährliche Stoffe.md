@@ -3,106 +3,68 @@ canton: "GL"
 nr: "IX B/25/7"
 title: "Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe"
 link: "https://www.lexfind.ch/fe/de/tol/7136"
-version_date: "1988-01-01"
+version_date: "2006-05-07"
 type: "Dekret"
 in_force_since: "1988-01-01"
 source_format: "pdf"
 ---
 
-Kanton Glarus
-
 # IX B/25/7
 
-1995
+## Einführungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
 
-## Vollziehungsverordnung zum Bundesgesetz über explosionsgefährliche Stoffe
-
-(Vollziehungsverordnung zum Sprengstoffgesetz)
-
-(Vom 24. Oktober 1984)
-
-(Vom Bundesrat genehmigt am 28. April 1988)
+Vom 15. Februar 2006 (Stand 7. Mai 2006)
 
 Der Landrat,
 
-gestützt auf Artikel 44 Ziffer 2 der Kantonsverfassung und Artikel 42 Absatz 2 und 3 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz),
+gestützt auf Artikel 89 Buchstabe d der Kantonsverfassung[^einführungsverordnung_zum_bundesgesetz_ü-1] und Artikel 42 Absätze 2 und 3 des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz),
 
 verordnet:
 
-### Art. 1 <a id="art-1"></a>
+[^einführungsverordnung_zum_bundesgesetz_ü-1]: GS I A/1/1
 
-Vollzug
+### Art.
 
-Den Vollzug des Sprengstoffgesetzes sowie die Aufsicht obliegen der Polizeidirektion, dem Polizeikommando und dem zuständigen Gemeinderat.
+1 Zuständigkeit
 
-### Art. 2 <a id="art-2"></a>
+<sup>1</sup> Der Vollzug der eidgenössischen Sprengstoffgesetzgebung ist Sache des Kantons. Der Regierungsrat bezeichnet die Vollzugsorgane.
 
-Polizeidirektion
+### Art.
 
-Die Polizeidirektion hat folgende Zuständigkeiten: a. sie erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken; b. sie legt die Standorte der Sprengmittelverkaufslager fest; c. sie erteilt Bewilligungen zum Verkauf von losem Schiesspulver durch Private unter Vorbehalt der Zustimmung der eidgenössischen Kriegsmaterialverwaltung; d. sie erteilt Ausnahmebewilligungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder Bräuche; e. sie ist zuständige Instanz im Sinne von Artikel 35 des Sprengstoffgesetzes; f. sie entzieht Sprengausweise gemäss Artikel 30 Absatz 3 der eidgenössischen Sprengstoffverordnung.
+2 Gebühren
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Die zuständigen kantonalen Verwaltungsbehörden erheben Bewilligungs- und Kontrollgebühren nach Massgabe der eidgenössischen Vorschriften.
 
-Polizeikommando
+### Art.
 
-Das kantonale Polizeikommando hat folgende Zuständigkeiten: a. es stellt Zuverlässigkeitsbescheinigungen für die Zulassung zu Sprengkursen und -prüfungen aus; b. es führt Prüfungen für den Erwerb von Sprengausweisen durch, sofern dafür nicht geeignete Organisationen der interessierten Wirtschaftskreise zur Verfügung stehen;
+3 Zusammenarbeit mit anderen Stellen
 
-## IX B/25/7
+<sup>1</sup> Die mit dem Vollzug der Sprengstoffgesetzgebung beauftragten Stellen und die Bau- und Feuerpolizeiorgane sind zu gegenseitiger Zusammenarbeit verpflichtet.
 
-c. es gibt Erwerbsscheine für Sprengmittel und pyrotechnische Gegenstände für land- und forstwirtschaftliche, technische und industrielle Zwecke ab sowie für Schiesspulver gemäss Artikel 2 Buchstabe d; d. es überwacht insbesondere Herstellung, Verkauf, Lagerung, Verwendung, Sicherung und Vernichtung von Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken; e. es führt unangemeldete Kontrollen der Baustellen sowie der Buchführung von Verkäufern und Grossverbrauchern durch.
+### Art.
 
-### Art. 4 <a id="art-4"></a>
+4 Zustellung von Strafentscheiden
 
-Gemeinderat
+<sup>1</sup> Von allen aufgrund des Sprengstoffgesetzes ausgefällten Strafurteilen oder Bussenverfügungen ist dem zuständigen Departement unverzüglich Kenntnis zu geben.
 
-<sup>1</sup> Der Gemeinderat hat folgende Zuständigkeiten: a. er erteilt Bewilligungen zum Verkauf von pyrotechnischen Gegenständen zu Vergnügungszwecken gemäss Artikel 44 des Sprengstoffgesetzes; b. er überwacht Lagerung und Verkauf von pyrotechnischen Gegenständen, die dem Vergnügen dienen.
+### Art.
 
-<sup>2</sup> Der Gemeinderat kann seine Zuständigkeiten an eine von ihm bezeichnete Amtsstelle übertragen.
+5 Rechtsschutz
 
-### Art. 5 <a id="art-5"></a>
+<sup>1</sup> Der Rechtsschutz richtet sich im Rahmen der eidgenössischen Vorschriften nach dem Verwaltungsrechtspflegegesetz[^art-1].
 
-Gesuche
+[^art-1]: GS III G/1 SBE IX/6 316
 
-<sup>1</sup> Bewilligungsgesuche für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen zu land- und forstwirtschaftlichen, technischen und industriellen Zwecken sind schriftlich an die Polizeidirektion zu richten.
+### Art.
 
-<sup>2</sup> Gesuche zum Erwerb von Sprengmitteln und pyrotechnischen Gegenständen sind vierfach mit besonderem Formular «Erwerbsschein für Sprengmittel» bzw. «Erwerbsschein für pyrotechnische Gegenstände» an das Polizeikommando zu senden. Die Formulare können bei den Polizeivorstehern, den Polizeistationen oder direkt beim Polizeikommando bezogen werden.
+6 Aufhebung bisherigen Rechts
 
-<sup>3</sup> Gesuche um Abgabe einer Zuverlässigkeitsbescheinigung für den Besuch von Sprengkursen und -prüfungen sind frühzeitig mittels amtlichem Formular an das Polizeikommando zu richten. Die Formulare sind bei den Polizeistationen erhältlich.
-
-### Art. 6 <a id="art-6"></a>
-
-Gebühren
-
-<sup>1</sup> Die Bewilligungs- und Kontrollgebühren richten sich nach Artikel 35 der eidgenössischen Sprengstoffverordnung. Die Polizeidirektion kann für die Erteilung von Ausnahmebewilligungen gemäss Artikel 2 Buchstabe d eine Gebühr erheben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Vollziehungsverordnung vom 24. Oktober 1984 zum Bundesgesetz über explosionsgefährliche Stoffe aufgehoben.
 
 ## IX B/25/7
 
-<sup>2</sup> Der zuständige Gemeinderat oder die von ihm bezeichnete Amtsstelle kann für die Erteilung von Bewilligungen gemäss Artikel 4 Absatz 1 Buchstabe a ebenfalls Gebühren erheben.
+### Art.
 
-### Art. 7 <a id="art-7"></a>
+7 Inkrafttreten
 
-Zusammenarbeit mit anderen Stellen
-
-Die mit dem Vollzug der Sprengstoffgesetzgebung beauftragten Stellen und die Bau- und Feuerpolizeiorgane sind zu gegenseitiger Zusammenarbeit verpflichtet.
-
-### Art. 8 <a id="art-8"></a>
-
-Zustellung von Strafurteilen
-
-Von allen aufgrund des Sprengstoffgesetzes ausgefällten Strafurteilen oder Bussenverfügungen ist der Polizeidirektion unverzüglich Kenntnis zu geben.
-
-### Art. 9* <a id="art-9"></a>
-
-Rechtsschutz
-
-<sup>1</sup> Gegen Verfügungen des Polizeikommandos und der Gemeinderäte bzw. der von ihnen bezeichneten Amtsstellen kann binnen 30 Tagen bei der Polizeidirektion Beschwerde erhoben werden. Die Beschwerdeentscheide der Polizeidirektion unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
-
-<sup>2</sup> Gegen erstinstanzliche Verfügungen der Polizeidirektion kann binnen 30 Tagen beim Regierungsrat und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde erhoben werden.
-
-<sup>3</sup> Das Beschwerderecht gegen Verfügungen über Spreng- und andere Verwendungsausweise richtet sich nach Artikel 36 Absatz 1 des Sprengstoffgesetzes.
-
-### Art. 10 <a id="art-10"></a>
-
-Inkrafttreten
-
-Diese Vollziehungsverordnung tritt auf den 1. Januar 1985 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.

@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII E/1/5"
 title: "Verordnung über Rohrleitungsanlagen --> VII E/3"
 link: "https://www.lexfind.ch/fe/de/tol/7258"
-version_date: "1998-08-11"
+version_date: "2006-05-07"
 type: "Verordnung"
 in_force_since: "1998-08-11"
 source_format: "pdf"
@@ -19,64 +19,42 @@ Kanton Glarus
 
 (Vom 11. August 1998)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 52 Absatz 3 des Bundesgesetzes vom 14. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz) und Artikel 28 der eidgenössischen Rohrleitungsverordnung vom 2. Februar 2000 sowie Artikel 3 der kantonalen Verordnung vom 2. März 1988 zum Energiegesetz[^der_regierungsrat-1],
 
-gestützt auf Artikel 52 Absatz 3 des Bundesgesetzes vom 14. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz) und Artikel 72 der Rohrleitungsverordnung vom 11. September 1968 sowie Artikel 3 der kantonalen Verordnung vom 2. März 1988 zum Energiegesetz[^verordnung_über_rohrleitungsanlagen-1],
+[^der_regierungsrat-1]: GS VII E/1/2 7.5.2006–30/31
 
-beschliesst:
+## verordnet:
 
-[^verordnung_über_rohrleitungsanlagen-1]: GS VII E/1/2 1.7.1999–24
+### Art. 1* Allgemeines, Zuständigkeit <a id="art-1"></a>
 
-### Art. 1 <a id="art-1"></a>
+### 1 Für den Bau und Betrieb von Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- und Treibstoffe gelten die Vorschriften des Bundes, die bestimmen, ob die Anlage der Aufsicht des Bundes oder des Kantons untersteht.
 
-Allgemeines, Zuständigkeit
+### 2 Aufgaben, die im Zusammenhang mit solchen Anlagen dem Kanton obliegen, werden vom Departement für Bau und Umwelt (Departement) in Zusammenarbeit mit den interessierten Verwaltungsstellen wahrgenommen.
 
-<sup>1</sup> Für den Bau und Betrieb von Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- und Treibstoffe gelten die Vorschriften des Bundes, die bestimmen, ob die Anlage der Aufsicht des Bundes oder des Kantons untersteht.
+#### Art. 2* Anlagen unter Aufsicht des Bundes <a id="art-2"></a>
 
-<sup>2</sup> Aufgaben, die im Zusammenhang mit solchen Anlagen dem Kanton obliegen, werden von der Baudirektion in Zusammenarbeit mit den interessierten Amtsstellen wahrgenommen.
+### 1 Bei Rohrleitungsanlagen mit einem Betriebsdruck über 5 bar, die der Aufsicht des Bundes unterstehen, nimmt das Departement zuhanden der Bundesbehörden zum Projekt und allfälligen Einsprachen Stellung.
 
-### Art. 2 <a id="art-2"></a>
+### 2 Die Aufsicht über diese Anlagen obliegt dem Eidgenössischen Rohrleitungsinspektorat.
 
-Anlagen unter Aufsicht des Bundes
+#### Art. 3* Anlagen unter Aufsicht des Kantons <a id="art-3"></a>
 
-<sup>1</sup> Bei Rohrleitungsanlagen mit einem Betriebsdruck über 5 bar, die der Aufsicht des Bundes unterstehen, nimmt der Regierungsrat zuhanden der Bundesbehörden zum Projekt und allfälligen Einsprachen Stellung.
+### 1 Das Departement ist zuständig für die Bewilligung von Bau und Betrieb von Rohrleitungsanlagen, die unter der Aufsicht des Kantons stehen.
 
-<sup>2</sup> Die Aufsicht über diese Anlagen obliegt dem Eidgenössischen Rohrleitungsinspektorat.
-
-### Art. 3 <a id="art-3"></a>
-
-Anlagen unter Aufsicht des Kantons
-
-<sup>1</sup> Bau und Betrieb von Rohrleitungsanlagen mit einem Betriebsdruck bis 5 bar, die unter der Aufsicht des Kantons stehen, bedürfen einer Bewilligung der Baudirektion.
-
-<sup>2</sup> Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich sinngemäss nach dem Plangenehmigungsverfahren (Art. 24ff.) bzw. nach den Vorschriften über die Betriebsbewilligung (Art. 45ff.) der Rohrleitungsverordnung.
+### 2 Die Verfahren für die Bau- bzw. die Betriebsbewilligung richten sich sinngemäss nach dem Plangenehmigungsverfahren (Art. 24ff.) bzw. nach den Vorschriften über die Betriebsbewilligung (Art. 45ff.) der Rohrleitungsverordnung.
 
 ## VII E/1/5
 
 Rohrleitungsanlagen – V
 
-### Art. 4 <a id="art-4"></a>
+### Art. 4* Delegation <a id="art-4"></a>
 
-Delegation
+### 1 Das Departement ist ermächtigt, die Vorbereitung der Entscheide über die Erteilung der Bau- und Betriebsbewilligung gemäss Artikel 3 sowie die technische Aufsicht dem Schweizerischen Verein des Gas- und Wasserfaches, vertreten durch das Technische Inspektorat des Schweizerischen Gasfaches (TISG), zu übertragen.
 
-<sup>1</sup> Die Baudirektion ist ermächtigt, in Anwendung von Artikel 72 Absätze 2 und 3 der Rohrleitungsverordnung die Kompetenz für die Erteilung der Bau- und Betriebsbewilligung gemäss Artikel 3 sowie die technische Aufsicht dem Schweizerischen Verein des Gas- und Wasserfaches (SVGW), vertreten durch das Technische Inspektorat des Schweizerischen Gasfaches (TISG), zu übertragen.
+### 2 Die Details sind in einem Vertrag zu regeln.
 
-<sup>2</sup> Die Details sind in einem Vertrag zu regeln.
+#### Art. 5 Kantonale Alarmstelle Kantonale Alarmstelle nach Artikel 32 Absatz 2 des Rohrleitungsgesetzes ist die Einsatzzentrale der Kantonspolizei. <a id="art-5"></a>
 
-### Art. 5 <a id="art-5"></a>
+#### Art. 6* Kosten und Rechnungsstellung Für die Kosten der Prüfung von Vorlagen, der Erteilung der Bau- und Betriebsbewilligungen und der Überwachung der Anlagen kann das TISG den Gesuchstellern und Betreibern direkt Rechnung stellen. <a id="art-6"></a>
 
-Kantonale Alarmstelle
-
-Kantonale Alarmstelle nach Artikel 32 Absatz 2 des Rohrleitungsgesetzes ist die Einsatzzentrale der Kantonspolizei.
-
-### Art. 6 <a id="art-6"></a>
-
-Kosten und Rechnungsstellung
-
-Für die Kosten der Prüfung von Vorlagen, der Erteilung der Bau- und Betriebsbewilligungen und der Ueberwachung der Anlagen stellt das TISG den Gesuchstellern und Betreibern direkt Rechnung.
-
-### Art. 7 <a id="art-7"></a>
-
-Inkrafttreten
-
-Die Verordnung tritt sofort in Kraft.
+#### Art. 7 Inkrafttreten Die Verordnung tritt sofort in Kraft. <a id="art-7"></a>

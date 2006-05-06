@@ -3,7 +3,7 @@ canton: "GL"
 nr: "V E/3"
 title: "Verordnung über den Militärunterstützungsfonds"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/V-E.3"
-version_date: "1994-02-15"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1994-02-15"
 in_force_since: "1994-02-15"
@@ -16,42 +16,22 @@ source_format: "pdf"
 
 (Erlassen vom Regierungsrat am 15. Februar 1994)
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1 Grundlage Unter der Bezeichnung «Militärunterstützungsfonds» besteht beim Departement für Sicherheit und Justiz (Departement) ein Fonds, der auf eine Liebesgaben-Sammlung für die im Neuenburger-Handel 1856/57 einberufenen Truppen und verschiedene weitere Vergabungen zurückgeht. <a id="art-1"></a>
 
-Grundlage
+### Art. 2 Zweck Der Fonds unterstützt: a. bedürftige Angehörige, b. die Durchführung militärischer Anlässe; er fördert ausserdem c. ausserdienstliche Tätigkeiten. <a id="art-2"></a>
 
-Unter der Bezeichnung «Militärunterstützungsfonds» besteht bei der Militärdirektion ein Fonds, der auf eine Liebesgaben-Sammlung für die im Neuenburger-Handel 1856/57 einberufenen Truppen und verschiedene weitere Vergabungen zurückgeht.
+### Art. 3 Verfügbare Mittel <a id="art-3"></a>
 
-### Art. 2 <a id="art-2"></a>
+### 1 Der jährliche Zinsertrag sowie die aus Schiesspflichtversäumnissen und anderen Dienstpflichtverletzungen anfallenden Bussenerträge dürfen verwendet werden.
 
-Zweck
+### 2 Das Kapital darf nicht angegriffen werden.
 
-Der Fonds unterstützt: a. bedürftige Angehörige, b. die Durchführung militärischer Anlässe; er fördert ausserdem c. ausserdienstliche Tätigkeiten.
+#### Art. 4 Verfügung und Verwaltung <a id="art-4"></a>
 
-### Art. 3 <a id="art-3"></a>
+### 1 Das Departement verfügt über die Verwendung der Fondsmittel.
 
-Verfügbare Mittel
+### 2 Die Verwaltung obliegt der Staatskasse.
 
-<sup>1</sup> Der jährliche Zinsertrag sowie die aus Schiesspflichtversäumnissen und anderen Dienstpflichtverletzungen anfallenden Bussenerträge dürfen verwendet werden.
+#### Art. 5 Gesuche Gesuche um Beiträge aus diesem Fonds sind dem Departement einzureichen. <a id="art-5"></a>
 
-<sup>2</sup> Das Kapital darf nicht angegriffen werden.
-
-### Art. 4 <a id="art-4"></a>
-
-Verfügung und Verwaltung
-
-<sup>1</sup> Die Militärdirektion verfügt über die Verwendung der Fondsmittel.
-
-<sup>2</sup> Die Verwaltung obliegt der Staatskasse.
-
-### Art. 5 <a id="art-5"></a>
-
-Gesuche
-
-Gesuche um Beiträge aus diesem Fonds sind der Militärdirektion einzureichen.
-
-### Art. 6 <a id="art-6"></a>
-
-Inkrafttreten
-
-Dieses Reglement tritt sofort in Kraft.
+#### Art. 6 Inkrafttreten Dieses Reglement tritt sofort in Kraft. <a id="art-6"></a>

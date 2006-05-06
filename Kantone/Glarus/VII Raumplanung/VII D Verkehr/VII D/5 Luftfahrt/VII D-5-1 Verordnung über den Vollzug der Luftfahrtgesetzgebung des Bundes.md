@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VII D/5/1"
 title: "Verordnung über den Vollzug der Luftfahrtgesetzgebung des Bundes"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VII-D.5.1"
-version_date: "1951-02-19"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1950-12-14"
 in_force_since: "1951-02-19"
@@ -16,66 +16,32 @@ Kanton Glarus
 
 1995
 
-## Kantonale Zuständigkeitsordnung zum Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt und der Vollziehungsverordnung zu diesem Gesetz vom
-
-### 5. Juni 19501)
+## Kantonale Zuständigkeitsordnung zur Luftfahrtgesetzgebung des Bundes
 
 (Erlassen vom Regierungsrat am 14. Dezember 1950)
 
 (Genehmigt vom Bundesrat am 19. Februar 1951)
 
-#### Art. 1 <a id="art-1"></a>
+### Art. 1* Zuständige kantonale Behörde Zuständige kantonale Behörde im Sinne der Bundesgesetzgebung über die Luftfahrt ist der Regierungsrat, soweit nichts anderes vorgesehen ist. <a id="art-1"></a>
 
-Kantonale Aufsichtsbehörde
+### Art. 2** . . . . . . <a id="art-2"></a>
 
-Kantonale Aufsichtsbehörde im Sinne von Artikel 4 LFG ist der Regierungsrat. Er übt auch die ihm durch die Artikel 20, 28, 32 und 37 LFG eingeräumten Rechte aus.
+### Art. 3* Verfahren zur Aufhebung der Sicherungsbeschlagnahme Über Anträge auf Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen entscheidet der Kantonsgerichtspräsident im schnellen Verfahren nach Artikel 66 der Zivilprozessordnung[^art_3-1]. <a id="art-3"></a>
 
-#### Art. 2 <a id="art-2"></a>
+[^art_3-1]: GS III C/1 7.5.2006–30/31
 
-Kantonale Behörde zur administrativen Untersuchung von Flugunfällen
+### Art. 3<sup>a</sup> Publikation von Gesuchen und Koordination Das Departement für Bau und Umwelt veranlasst die Publikation von Gesuchen für die Betriebs- und Baubewilligungen von Flugplätzen und sorgt für die Koordination der Stellungnahmen der kantonalen Fachstellen. <a id="art-3a"></a>
 
-Kantonale Behörde zur Durchführung der administrativen Untersuchung bei Flugunfällen gemäss Artikel 24 LFG ist das Verhöramt des Kantons Glarus.
+### Art. 4* Flughindernisse Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die die zuständige Bundesstelle ist die Abteilung Wald. <a id="art-4"></a>
 
-#### Art. 3 <a id="art-3"></a>
+### Art. 5 und 6** . . . . . . <a id="art-5"></a>
 
-Verfahren für die Aufhebung der Sicherungsbeschlagnahme
-
-<sup>1</sup> Für die Beurteilung von Anträgen zur Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen ist der Zivilgerichtspräsident zuständig.
-
-<sup>2</sup> Das Verfahren richtet sich nach Artikel 16 EG SchKG[^art_3-1] und nach den Artikeln 253 und 255–258 ZPO[^art_3-2].
-
-[^art_3-1]: GS III D/1
-[^art_3-2]: GS III C/1
-
-#### Art. 4 <a id="art-4"></a>
-
-Flughindernisse
-
-<sup>1</sup> Wer eine Anlage schaffen will, die ein Flughindernis darstellt oder ein solches Flughindernis verlegen oder wesentlich verändern will, hat sein Bauvorhaben gemäss den Artikeln 68 und 69 VV der kantonalen Baudirektion[^art_4-1] zuhanden des Eidgenössischen Luftamtes anzumelden.
-
-<sup>2</sup> Die Baudirektion[^art_4-2] wird auch mit der Beschaffung von Unterlagen für das Verzeichnis von Flughindernissen beauftragt.
-
-[^art_4-1]: Laut B des RR vom 28. 2. 1984 nun Direktion für Landwirtschaft, Wald und Umwelt zuständig 1.7.1995–20
-[^art_4-2]: Laut B des RR vom 28. 2. 1984 nun Direktion für Landwirtschaft, Wald und Umwelt zuständig 1.7.1995–20
+### Art. 7 Schlussbestimmung Diese Zuständigkeitsordnung tritt nach Genehmigung durch den Bundesrat in Kraft. <a id="art-7"></a>
 
 ## VII D/5/1
 
-Luftfahrt, Kant. Zuständigkeitsordnung zum BG
+Luftfahrtgesetzgebung – Kant. Zuständigkeitsordnung
 
-### Art. 5 <a id="art-5"></a>
+Änderung der Zuständigkeitsordnung:
 
-Polizeibewilligungen
-
-Zur Abgabe von Erklärungen sowie zur Erhebung von Einsprachen gemäss den Artikeln 87, 103, 104 und 115 VV ist die Polizeidirektion zuständig.
-
-### Art. 6 <a id="art-6"></a>
-
-Wahlbehörde
-
-Der kantonale Vertreter in die Eidgenössische Untersuchungskommission (Art. 25 LFG) und in die Rekurskommission (Art. 82 VV) wird vom Regierungsrat gewählt.
-
-### Art. 7 <a id="art-7"></a>
-
-Schlussbestimmung
-
-Diese Zuständigkeitsordnung tritt nach Genehmigung durch den Bundesrat in Kraft.
+RR 21. März 2006 (SBE Bd. 9 Heft 6 S. 000) Titel, Art. 1, 2 (+), 3, 3<sup>a</sup> (n), 4, 5 (+), 6 (+) in Kraft ab Landsgemeinde 2006

@@ -4,7 +4,7 @@ nr: "I C/21/2"
 title: "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 short: "Einführungsgesetz zum Registerharmonisierungsgesetz, EG RHG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/I-C.21.2"
-version_date: "1994-07-01"
+version_date: "2006-05-07"
 type: "Gesetz"
 adopted: "2009-05-03"
 in_force_since: "1994-07-01"
@@ -23,214 +23,162 @@ Kanton Glarus
 
 ## I. Anwendungsbereich
 
-### Art. 1 <a id="art-1"></a>
-
-Dieses Gesetz findet auf Schweizerbürger Anwendung. Es erstreckt sich ferner auf Ausländer, soweit die Gesetzgebung des Bundes nichts anderes vorsieht.
+### Art. 1 Dieses Gesetz findet auf Schweizerbürger Anwendung. Es erstreckt sich ferner auf Ausländer, soweit die Gesetzgebung des Bundes nichts anderes vorsieht. <a id="art-1"></a>
 
 ## II. Meldepflichten
 
-### Art. 2 <a id="art-2"></a>
+### Art. 2 Grundsatz <a id="art-2"></a>
 
-Grundsatz
+### 1 Wer in eine Gemeinde des Kantons zuzieht oder in ihr umzieht, hat dies innert 14 Tagen zu melden.
 
-<sup>1</sup> Wer in eine Gemeinde des Kantons zuzieht oder in ihr umzieht, hat dies innert 14 Tagen zu melden.
+### 2 Wer aus einer Gemeinde wegzieht, hat sich unter Angabe der neuen Wohnadresse vorher abzumelden.
 
-<sup>2</sup> Wer aus einer Gemeinde wegzieht, hat sich unter Angabe der neuen Wohnadresse vorher abzumelden.
+#### Art. 3 Meldestelle Meldestelle im Sinne dieses Gesetzes ist, soweit nicht ausdrücklich eine andere Verwaltungsstelle bezeichnet wird, die Einwohnerkontrolle. <a id="art-3"></a>
 
-### Art. 3 <a id="art-3"></a>
+#### Art. 4 Betriebe Wer in einer Gemeinde einen gewerblichen oder industriellen Betrieb eröffnet oder aufgibt, hat dies innert 14 Tagen zu melden. <a id="art-4"></a>
 
-Meldestelle
+#### Art. 5 Meldepflicht Dritter <a id="art-5"></a>
 
-Meldestelle im Sinne dieses Gesetzes ist, soweit nicht ausdrücklich eine andere Amtsstelle bezeichnet wird, die Einwohnerkontrolle.
+### 1 Arbeitgeber, die Arbeitnehmer beherbergen, sowie Vermieter und Logisgeber sind verpflichtet, den Zu- und Wegzug von Arbeitnehmern, Mietern und Logisnehmern innert 14 Tagen zu melden.
 
-### Art. 4 <a id="art-4"></a>
+### 2 Die Meldepflicht Dritter ersetzt nicht die persönliche Meldepflicht nach
 
-Betriebe
+#### Artikel 2 und 4. <a id="art-2"></a>
 
-Wer in einer Gemeinde einen gewerblichen oder industriellen Betrieb eröffnet oder aufgibt, hat dies innert 14 Tagen zu melden.
-
-### Art. 5 <a id="art-5"></a>
-
-Meldepflicht Dritter
-
-<sup>1</sup> Arbeitgeber, die Arbeitnehmer beherbergen, sowie Vermieter und Logisgeber sind verpflichtet, den Zu- und Wegzug von Arbeitnehmern, Mietern und Logisnehmern innert 14 Tagen zu melden.
-
-<sup>2</sup> Die Meldepflicht Dritter ersetzt nicht die persönliche Meldepflicht nach Artikel 2 und 4.
-
-<sup>3</sup> Vorbehalten bleiben die besonderen Vorschriften für Militär, Zivilschutz und Fremdenpolizei.
+### 3 Vorbehalten bleiben die besonderen Vorschriften für Militär, Zivilschutz und Fremdenpolizei.
 
 ## I C/21/2
 
-### Art. 6 <a id="art-6"></a>
+### Art. 6 Auskunftspflicht <a id="art-6"></a>
 
-Auskunftspflicht
+### 1 Wer der Meldepflicht untersteht, hat die notwendigen Angaben vollständig und wahrheitsgetreu zu machen. Verheiratete Personen haben bei der Erfüllung ihrer persönlichen Meldepflicht das Familienbüchlein oder den Familienschein vorzuweisen.
 
-<sup>1</sup> Wer der Meldepflicht untersteht, hat die notwendigen Angaben vollständig und wahrheitsgetreu zu machen. Verheiratete Personen haben bei der Erfüllung ihrer persönlichen Meldepflicht das Familienbüchlein oder den Familienschein vorzuweisen.
+### 2 Die Arbeitgeber sind verpflichtet, der Meldestelle auf Verlangen die erforderlichen Personaldaten ihrer Arbeitnehmer bekannt zu geben.
 
-<sup>2</sup> Die Arbeitgeber sind verpflichtet, der Meldestelle auf Verlangen die erforderlichen Personaldaten ihrer Arbeitnehmer bekanntzugeben.
-
-### Art. 7 <a id="art-7"></a>
-
-Ausnahmen
-
-Von der Meldepflicht ist befreit, wer a. weniger als drei Monate und ohne eine Erwerbstätigkeit auszuüben bei Verwandten oder Bekannten zu Besuch weilt oder sich in Hotels, Pensionen usw. aufhält; b. sich zur Pflege in einem Spital aufhält; c. in einer Erziehungs-, Heil- oder Strafanstalt untergebracht ist.
+#### Art. 7 Ausnahmen Von der Meldepflicht ist befreit, wer a. weniger als drei Monate und ohne eine Erwerbstätigkeit auszuüben bei Verwandten oder Bekannten zu Besuch weilt oder sich in Hotels, Pensionen usw. aufhält; b. sich zur Pflege in einem Spital aufhält; c. in einer Erziehungs-, Heil- oder Strafanstalt untergebracht ist. <a id="art-7"></a>
 
 ## III. Schriften
 
-### Art. 8 <a id="art-8"></a>
+### Art. 8* Heimatschein <a id="art-8"></a>
 
-Heimatschein
+### 1 Der Heimatschein enthält die zivilstandsrechtliche Bescheinigung, dass jemand Bürger einer bestimmten Gemeinde ist.
 
-<sup>1</sup> Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr Bürger ist.
+### 2 Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, benötigt einen Heimatschein.
 
-<sup>2</sup> Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, benötigt einen Heimatschein.
+### 3 . . . . . .**
 
-<sup>3</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen zur Verordnung des Bundesrates über den Heimatschein[^art_8-1].
+#### Art. 9 Heimatausweis <a id="art-9"></a>
 
-[^art_8-1]: GS I C/3/1
+### 1 Mit dem Heimatausweis erklärt die Gemeinde, dass der Heimatschein bei ihr hinterlegt ist; der Heimatausweis ist befristet.
 
-### Art. 9 <a id="art-9"></a>
+### 2 Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, benötigt einen Heimatausweis.
 
-Heimatausweis
-
-<sup>1</sup> Mit dem Heimatausweis erklärt die Gemeinde, dass der Heimatschein bei ihr hinterlegt ist; der Heimatausweis ist befristet.
-
-<sup>2</sup> Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, benötigt einen Heimatausweis.
+#### Art. 10 Hinterlegung des Heimatscheins Wer sich in einer Gemeinde niederlässt, hat bei der Einwohnerkontrolle den Heimatschein zu hinterlegen. Die Einwohnerkontrolle bestätigt die Hinterlegung im Schriftenempfangsschein. <a id="art-10"></a>
 
 ## I C/21/2
 
-### Art. 10 <a id="art-10"></a>
+### Art. 11 Hinterlegung des Heimatausweises <a id="art-11"></a>
 
-Hinterlegung des Heimatscheins
+### 1 Wochenaufenthalter und Personen, die sich vorübergehend in einer Gemeinde aufhalten, haben bei der Einwohnerkontrolle einen Heimatausweis zu hinterlegen. Die Einwohnerkontrolle bestätigt die Hinterlegung im Schriftenempfangsschein.
 
-Wer sich in einer Gemeinde niederlässt, hat bei der Einwohnerkontrolle den Heimatschein zu hinterlegen. Die Einwohnerkontrolle bestätigt die Hinterlegung im  Schriftenempfangsschein.
+### 2 Wochenaufenthalter sind Personen, die ihre wöchentliche Freizeit regelmässig in einer andern Gemeinde (Niederlassungsgemeinde) zubringen.
 
-### Art. 11 <a id="art-11"></a>
+### 3 Personen, die dauernd oder wiederkehrend als Aufenthalter gemeldet sind, kann der Nachweis auferlegt werden, dass ihre Niederlassung tatsächlich anderswo liegt. Gelingt dieser Nachweis innert einer anzusetzenden Frist nicht, so wird unterstellt, sie hätten ihre Niederlassung am Aufenthaltsort.
 
-Hinterlegung des Heimatausweises
+#### Art. 12 Erneuerung von Ausweisen <a id="art-12"></a>
 
-<sup>1</sup> Wochenaufenthalter und Personen, die sich vorübergehend in einer Gemeinde aufhalten, haben bei der Einwohnerkontrolle einen Heimatausweis zu hinterlegen. Die Einwohnerkontrolle bestätigt die Hinterlegung im Schriftenempfangsschein.
+### 1 Hinterlegte Ausweise, deren Gültigkeitsdauer beschränkt ist, sind vor Ablauf zu erneuern oder durch neue zu ersetzen.
 
-<sup>2</sup> Wochenaufenthalter sind Personen, die ihre wöchentliche Freizeit regelmässig in einer andern Gemeinde (Niederlassungsgemeinde) zubringen.
+### 2 Bei Änderung des Namens, des Bürgerrechtes oder des Zivilstandes sind innert 30 Tagen neue Ausweise bei der Einwohnerkontrolle zu hinterlegen.
 
-<sup>3</sup> Personen, die dauernd oder wiederkehrend als Aufenthalter gemeldet sind, kann der Nachweis auferlegt werden, dass ihre Niederlassung tatsächlich anderswo liegt. Gelingt dieser Nachweis innert einer anzusetzenden Frist nicht, so wird unterstellt, sie hätten ihre Niederlassung am Aufenthaltsort.
+#### Art. 13 Rückgabe <a id="art-13"></a>
 
-### Art. 12 <a id="art-12"></a>
+### 1 Wer aus einer Gemeinde wegzieht, hat gegen Erstattung des Schriftenempfangsscheines Anspruch auf Rückgabe der hinterlegten Schriften.
 
-Erneuerung von Ausweisen
+### 2 Vorbehalten bleibt eine allfällige Schriftensperre im Strafverfahren.
 
-<sup>1</sup> Hinterlegte Ausweise, deren Gültigkeitsdauer beschränkt ist, sind vor Ablauf zu erneuern oder durch neue zu ersetzen.
-
-<sup>2</sup> Bei Aenderung des Namens, des Bürgerrechtes oder des Zivilstandes sind innert 30 Tagen neue Ausweise bei der Einwohnerkontrolle zu hinterlegen.
-
-### Art. 13 <a id="art-13"></a>
-
-Rückgabe
-
-<sup>1</sup> Wer aus einer Gemeinde wegzieht, hat gegen Erstattung des Schriftenempfangsscheines Anspruch auf Rückgabe der hinterlegten Schriften.
-
-<sup>2</sup> Vorbehalten bleibt eine allfällige Schriftensperre im Strafverfahren.
-
-### Art. 14 <a id="art-14"></a>
-
-Gebühren
-
-Der Regierungsrat setzt die für Ausfertigung und Abgabe der einzelnen Schriften sowie für die übrigen Bemühungen der Amtsstellen zu erhebenden Gebühren fest.
-
-## I C/21/2
+#### Art. 14 Gebühren Der Regierungsrat setzt die für Ausfertigung und Abgabe der einzelnen Schriften sowie für die übrigen Bemühungen der Verwaltungsstellen zu erhebenden Gebühren fest. <a id="art-14"></a>
 
 ## IV. Einwohnerkontrolle
 
-### Art. 15* <a id="art-15"></a>
+### Art. 15* Zuständigkeit <a id="art-15"></a>
 
-Zuständigkeit
+### 1 Die Ortsgemeinden führen eine Einwohnerkontrolle.
 
-<sup>1</sup> Die Ortsgemeinden führen eine Einwohnerkontrolle.
+### 2 Die Einwohnerkontrolle stellt die in diesem Gesetz erwähnten Schriften und Ausweise aus, bewahrt sie auf und führt die erforderlichen Register, soweit nicht ausdrücklich eine andere Verwaltungsstelle bezeichnet ist.
 
-<sup>2</sup> Die Einwohnerkontrolle stellt die in diesem Gesetz erwähnten Schriften und Ausweise aus, bewahrt sie auf und führt die erforderlichen Register, soweit nicht ausdrücklich eine andere Amtsstelle bezeichnet ist.
+## I C/21/2
 
-### Art. 16 <a id="art-16"></a>
+### Art. 16 Einsichtsrecht Jeder mündige Einwohner ist berechtigt, alle ihn betreffenden Personaldaten bei der Einwohnerkontrolle einzusehen und allenfalls ihre Berichtigung zu verlangen. <a id="art-16"></a>
 
-Einsichtsrecht
+### Art. 17 Auskünfte, Datenschutz <a id="art-17"></a>
 
-Jeder mündige Einwohner ist berechtigt, alle ihn betreffenden Personaldaten bei der Einwohnerkontrolle einzusehen und allenfalls ihre Berichtigung zu verlangen.
+### 1 Wer amtlich Aufgaben erfüllt, erhält von der Einwohnerkontrolle die Angaben, welche er hiefür benötigt.
 
-### Art. 17 <a id="art-17"></a>
+### 2 Auskünfte an Private werden nur über Name, Vorname, Geburtsdatum, Heimatort, Beruf und Adresse erteilt. Solche Auskünfte sind zu verweigern, wenn begründeter Verdacht einer missbräuchlichen Verwendung besteht.
 
-Auskünfte, Datenschutz
+### 3 Auskünfte an Private werden nur auf persönliche Vorsprache oder schriftliches Gesuch hin erteilt. Telefonische Auskünfte sind nur in Ausnahmefällen zulässig und wenn die Identität der anfragenden Person zweifelsfrei feststeht.
 
-<sup>1</sup> Wer amtlich Aufgaben erfüllt, erhält von der Einwohnerkontrolle die Angaben, welche er hiefür benötigt.
+### 4 Verursachen Auskünfte an Private grössere Umtriebe, kann dafür eine Gebühr erhoben werden, deren Höhe der Regierungsrat festlegt.
 
-<sup>2</sup> Auskünfte an Private werden nur über Name, Vorname, Geburtsdatum, Heimatort, Beruf und Adresse erteilt. Solche Auskünfte sind zu verweigern, wenn begründeter Verdacht einer missbräuchlichen Verwendung besteht.
+### 5 Jeder Einwohner kann verlangen, dass Privaten über ihn keine Auskunft erteilt wird.
 
-<sup>3</sup> Auskünfte an Private werden nur auf persönliche Vorsprache oder schriftliches Gesuch hin erteilt. Telefonische Auskünfte sind nur in Ausnahmefällen zulässig und wenn die Identität der anfragenden Person zweifelsfrei feststeht.
-
-<sup>4</sup> Verursachen Auskünfte an Private grössere Umtriebe, kann dafür eine Gebühr erhoben werden, deren Höhe der Regierungsrat festlegt.
-
-<sup>5</sup> Jeder Einwohner kann verlangen, dass Privaten über ihn keine Auskunft erteilt wird.
-
-<sup>6</sup> Die systematische Weitergabe von Daten zur geschäftlichen Werbung ist unzulässig.
+### 6 Die systematische Weitergabe von Daten zur geschäftlichen Werbung ist unzulässig.
 
 ## V. Politische Rechte
 
-### Art. 18 <a id="art-18"></a>
+### Art. 18 Eidgenössische Wahlen und Abstimmungen Sämtlichen Schweizerbürgern steht das Stimmrecht bei allen eidgenössischen Wahlen und Abstimmungen zu, nachdem sie sich über ihre Stimmberechtigung ausgewiesen haben. <a id="art-18"></a>
 
-Eidgenössische Wahlen und Abstimmungen
+### Art. 19 Landsgemeinde, kantonale Wahlen und Abstimmungen <a id="art-19"></a>
 
-Sämtlichen Schweizerbürgern steht das Stimmrecht bei allen eidgenössischen Wahlen und Abstimmungen zu, nachdem sie sich über ihre Stimmberechtigung ausgewiesen haben.
+### 1 An der Landsgemeinde und bei kantonalen Wahlen und Abstimmungen ist der Kantonsbürger, der seinen Wohnsitz im Kanton hat, sofort stimmberechtigt.
+
+### 2 Die übrigen Schweizerbürger erwerben das Stimmrecht mit der Hinterlegung des Heimatscheines bei der Einwohnerkontrolle und nach Abklärung der Stimmberechtigung.
 
 ## I C/21/2
 
-### Art. 19 <a id="art-19"></a>
+### Art. 20 Gemeindewahlen und -abstimmungen <a id="art-20"></a>
 
-Landsgemeinde, kantonale Wahlen und Abstimmungen
+### 1 Alle Kantonsbürger, die in eine Gemeinde einziehen und sich bei der Einwohnerkontrolle gemeldet haben, sind sofort stimmberechtigt.
 
-<sup>1</sup> An der Landsgemeinde und bei kantonalen Wahlen und Abstimmungen ist der Kantonsbürger, der seinen Wohnsitz im Kanton hat, sofort stimmberechtigt.
+### 2 Die übrigen Schweizerbürger erwerben das Stimmrecht mit der Hinterlegung des Heimatscheines bei der Einwohnerkontrolle und nach Abklärung der Stimmberechtigung.
 
-<sup>2</sup> Die übrigen Schweizerbürger erwerben das Stimmrecht mit der Hinterlegung des Heimatscheines bei der Einwohnerkontrolle und nach Abklärung der Stimmberechtigung.
-
-### Art. 20 <a id="art-20"></a>
-
-Gemeindewahlen und -abstimmungen
-
-<sup>1</sup> Alle Kantonsbürger, die in eine Gemeinde einziehen und sich bei der Einwohnerkontrolle gemeldet haben, sind sofort stimmberechtigt.
-
-<sup>2</sup> Die übrigen Schweizerbürger erwerben das Stimmrecht mit der Hinterlegung des Heimatscheines bei der Einwohnerkontrolle und nach Abklärung der Stimmberechtigung.
-
-<sup>3</sup> In bürgerlichen Angelegenheiten besitzt der neu in seine Heimatgemeinde eingezogene Gemeindebürger das Stimmrecht sofort nach seiner Anmeldung bei der Einwohnerkontrolle.
+### 3 In bürgerlichen Angelegenheiten besitzt der neu in seine Heimatgemeinde eingezogene Gemeindebürger das Stimmrecht sofort nach seiner Anmeldung bei der Einwohnerkontrolle.
 
 ## VI. Schlussbestimmungen
 
-### Art. 21 <a id="art-21"></a>
+### Art. 21 Strafen <a id="art-21"></a>
 
-Strafen
+### 1 Wer die Meldepflichten dieses Gesetzes verletzt oder es trotz Aufforderung unterlässt, seine Schriften zu hinterlegen, wird vom Richter mit Haft oder Busse bestraft.
 
-<sup>1</sup> Wer die Meldepflichten dieses Gesetzes verletzt oder es trotz Aufforderung unterlässt, seine Schriften zu hinterlegen, wird vom Richter mit Haft oder Busse bestraft.
+### 2 In leichten Fällen kann von einer Anzeige Umgang genommen und stattdessen eine Verwarnung ausgesprochen werden.
 
-<sup>2</sup> In leichten Fällen kann von einer Anzeige Umgang genommen und stattdessen eine Verwarnung ausgesprochen werden.
+#### Art. 22* Rechtsschutz <a id="art-22"></a>
 
-### Art. 22* <a id="art-22"></a>
+### 1 Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz richtet sich nach dem Verwaltungsrechtspflegegesetz[^1_der_rechtsschutz_gegen_verfügungen_ges-1].
 
-Rechtsschutz
+[^1_der_rechtsschutz_gegen_verfügungen_ges-1]: GS III G/1 7.5.2006–30/31
 
-<sup>1</sup> Gegen alle Verfügungen der zuständigen Gemeindeorgane kann binnen 30 Tagen bei der Polizeidirektion Beschwerde erhoben werden.
+### 2 Vorbehalten bleiben die besonderen Vorschriften über den Schutz der politischen Rechte.
 
-<sup>2</sup> Entscheide der Polizeidirektion unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_22-1] binnen 30 Tagen unmittelbar der Beschwerde an das Verwaltungsgericht.
+#### Art. 23 Aufhebung bisherigen Rechts Das Gesetz vom 6. Mai 1888 über Niederlassung und Aufenthalt wird aufgehoben. <a id="art-23"></a>
 
-<sup>3</sup> Vorbehalten bleiben die besonderen Vorschriften über den Schutz der politischen Rechte.
-
-[^art_22-1]: GS III G/1 1.7.1994–19
+#### Art. 24 Inkrafttreten Dieses Gesetz tritt auf den 1. Juli 1983 in Kraft. <a id="art-24"></a>
 
 ## I C/21/2
 
-### Art. 23 <a id="art-23"></a>
+Änderungen des Gesetzes:
 
-Aufhebung bisherigen Rechts
+LG 3. Mai 1987 (SBE 3. Bd. Heft 3 S. 191) (Art. 22) in Kraft ab 1. Oktober 1987 (Genehm. BR 17. November 1987)
 
-Das Gesetz vom 6. Mai 1888 über Niederlassung und Aufenthalt wird aufgehoben.
+LG 2. Mai 1993 (SBE 5. Bd. Heft 5 S. 267)
 
-### Art. 24 <a id="art-24"></a>
+### Art. 15 Abs. 1, Abs. 2 (+), Abs. 3 wird zu Abs. 2 in Kraft ab 1. Juli 1994 <a id="art-15"></a>
 
-Inkrafttreten
+(Genehm. Bundeskanzlei, 1. September 1993)
 
-Dieses Gesetz tritt auf den 1. Juli 1983 in Kraft.
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 3, 14, 15 in Kraft ab LG 2006
+
+LG 7. Mai 2006 (SBE 9. Bd. Heft 6 S. 000)
+
+### Art. 8 Abs. 1 und 3 (+), 22 in Kraft ab sofort (RVO) <a id="art-8"></a>

@@ -3,7 +3,7 @@ canton: "GL"
 nr: "VIII B/1/5"
 title: "Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-B.1.5"
-version_date: "2003-10-14"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "1996-03-25"
 in_force_since: "2003-10-14"
@@ -16,69 +16,61 @@ Kanton Glarus
 
 2004
 
-## Beschluss über die Durchführung der Umweltverträglichkeitsprüfung (UVP)
+## Verordnung über die Durchführung der Umweltverträglichkeitsprüfung (UVP)
 
 (Vom 25. März 1996)
 
 (Genehmigt vom Eidgenössischen Departement des Innern am 30. August 1996)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 10 des Kantonalen Umweltschutzgesetzes[^der_regierungsrat-1],
 
-gestützt auf Artikel 10 des Kantonalen Umweltschutzgesetzes[^beschluss_über_die_durchführung-1],
+[^der_regierungsrat-1]: GS VIII B/1/3 7.5.2006–30/31
 
-beschliesst:
+## beschliesst:
 
-[^beschluss_über_die_durchführung-1]: GS VIII B/1/3 1.7.2004–29
+### Art. 1* Die kantonale Umweltschutzfachstelle (Umweltschutzfachstelle) beurteilt die Berichte zu Projekten, die von einer kantonalen oder kommunalen Behörde geprüft werden. <a id="art-1"></a>
 
-### Art. 1 <a id="art-1"></a>
+### Art. 2* <a id="art-2"></a>
 
-Das kantonale Amt für Umweltschutz (Umweltschutzfachstelle) beurteilt die Berichte zu Projekten, die von einer kantonalen oder kommunalen Behörde geprüft werden.
+### 1 Die Umweltschutzfachstelle leitet die bei den betroffenen Verwaltungsbehörden durchzuführenden Mitberichtsverfahren.
 
-### Art. 2 <a id="art-2"></a>
+### 2 Sie nimmt innert zweier Monate zum Pflichtenheft Stellung.
 
-<sup>1</sup> Die Umweltschutzfachstelle leitet die bei den betroffenen Amtsstellen durchzuführenden Mitberichtsverfahren.
+### 3 Sie beurteilt innert fünf Monaten die Berichte.
 
-<sup>2</sup> Die Umweltschutzfachstelle nimmt innert zweier Monate zum Pflichtenheft Stellung.
+#### Art. 3* Im UVP-Verfahren vor Bundesbehörden nimmt das Departement für Bau und Umwelt nach Anhörung der Umweltschutzfachstelle Stellung zuhanden des Bundesamtes für Umwelt, Wald und Landschaft. <a id="art-3"></a>
 
-<sup>3</sup> Die Umweltschutzfachstelle beurteilt innert fünf Monaten die Berichte.
+#### Art. 4* Soweit das kantonale Recht zum massgeblichen Verfahren die Veröffentlichung des Gesuches und des Entscheides nicht regelt, teilt die zuständige Behörde durch Veröffentlichung im Amtsblatt mit, wo der Umweltverträglichkeitsbericht, die Beurteilung durch die Umweltschutzfachstelle, die Ergebnisse der Prüfung und der Entscheid der zuständigen Behörden während 30 Tagen eingesehen werden können. <a id="art-4"></a>
 
-### Art. 3 <a id="art-3"></a>
+#### Art. 5 <a id="art-5"></a>
 
-Im UVP-Verfahren vor Bundesbehörden nimmt die Direktion für Landwirtschaft, Wald und Umwelt nach Anhörung der Umweltschutzfachstelle Stellung zuhanden des Bundesamtes für Umwelt, Wald und Landschaft.
-
-### Art. 4 <a id="art-4"></a>
-
-Soweit das kantonale Recht zum massgeblichen Verfahren die Veröffentlichung des Gesuches und des Entscheides nicht regelt, teilt die zuständige Behörde durch Veröffentlichung im Amtsblatt mit, wo der Umweltverträglichkeitsbericht, die Beurteilung durch die Fachstelle, die Ergebnisse der Prüfung und der Entscheid der zuständigen Behörden während 30 Tagen eingesehen werden können.
-
-### Art. 5 <a id="art-5"></a>
-
-<sup>1</sup> Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes eine andere Bewilligung voraussetzt (Rodungsbewilligung, Bewilligung nach Natur- und Heimatschutzgesetz, Gewässerschutzgesetz, Fischereigesetz usw.), so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu,
+### 1 Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes eine andere Bewilligung voraussetzt (Rodungsbewilligung, Bewilligung nach Natur- und Heimatschutzgesetz, Gewässerschutzgesetz, Fischereigesetz usw.), so stellt sie der Bewilligungsbehörde alle nötigen Unterlagen zu,
 
 ## VIII B/1/5
 
-fordert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle weiter.
+## fordert sie zur Stellungnahme auf und leitet diese an die Umweltschutzfachstelle weiter.
 
-<sup>2</sup> Behörden, die für die Bewilligungen zuständig sind, erteilen bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligung erst nach Abschluss der Prüfung.
+### 2 Behörden, die für die Bewilligungen zuständig sind, erteilen bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligung erst nach Abschluss der Prüfung.
 
-<sup>3</sup> Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine Stellungnahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht geändert haben.
+### 3 Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine Stellungnahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht geändert haben.
 
-### Art. 6* <a id="art-6"></a>
+#### Art. 6* <a id="art-6"></a>
 
-<sup>1</sup> Die massgeblichen Verfahren im Sinne der eidgenössischen Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) werden im Anhang bezeichnet.
+### 1 Die massgeblichen Verfahren im Sinne der eidgenössischen Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung werden im Anhang bezeichnet.
 
-<sup>2</sup> Erweisen sich die im Anhang bezeichneten Verfahren beim Vorliegen besonderer Verhältnisse als unzweckmässig, so bezeichnet der Regierungsrat auf Gesuch der für die kantonale Fachstelle zuständigen Direktion hin ein Verfahren als massgeblich, das die Anforderungen an eine zweckmässige Durchführung der UVP am besten erfüllt. Vorgängig ist das Einverständnis der in Aussicht genommenen, neuen Prüfbehörde einzuholen.
+### 2 Erweisen sich die im Anhang bezeichneten Verfahren beim Vorliegen besonderer Verhältnisse als unzweckmässig, so bezeichnet der Regierungsrat auf Antrag des Departements für Bau und Umwelt ein Verfahren als massgeblich, das die Anforderungen an eine zweckmässige Durchführung der UVP am besten erfüllt. Vorgängig ist das Einverständnis der in Aussicht genommenen, neuen Prüfbehörde einzuholen.
 
-### Art. 7 <a id="art-7"></a>
-
-Bei Bauvorhaben, die der UVP unterstellt sind und die eine Umzonung gemäss kantonalem Raumplanungs- und Baugesetz (RBG)[^art_7-1] benötigen, ist der Regierungsrat im Rahmen seiner Genehmigung (Art. 16 RBG) Prüfbehörde.
+#### Art. 7 Bei Bauvorhaben, die der UVP unterstellt sind und die eine Umzonung gemäss kantonalem Raumplanungs- und Baugesetz (RBG)[^art_7-1] benötigen, ist <a id="art-7"></a>
 
 [^art_7-1]: GS VII B/1/1
 
-### Art. 8 <a id="art-8"></a>
+## der Regierungsrat im Rahmen seiner Genehmigung (Art. 16 RBG) Prüfbehörde.
 
-<sup>1</sup> Dieser Beschluss tritt am 1. November 1996 in Kraft.
+### Art. 8* <a id="art-8"></a>
 
-<sup>2</sup> Der gleichlautende Beschluss vom 23. Oktober 1990 wird damit aufgehoben.
+### 1 Diese Verordnung tritt am 1. November 1996 in Kraft.
+
+### 2 Der gleichlautende Beschluss vom 23. Oktober 1990 wird damit aufgehoben.
 
 ## Anhang
 
@@ -86,19 +78,19 @@ Bei Bauvorhaben, die der UVP unterstellt sind und die eine Umzonung gemäss kant
 
 ## VIII B/1/5
 
-| 13.3 | Bootshafen mit mehr als | Konzession, Art. 5 Walenseegesetz VII B/6/1 |
+| 13.3* | Bootshafen mit mehr als | Konzession, Art. 5 Walenseegesetz VII B/6/1 |
 |---|---|---|
-| 100 Bootsplätzen | (Baudirektion) |
+| 100 Bootsplätzen | (Departement für Bau und Umwelt) |
 | 21.2 | Thermische Anlagen zur Energie- Bewilligung, Art. 2 Energiegesetz VII E/1/1 |
 | erzeugung mit einer Feuer- | (Regierungsrat) |
 
 leistung von mehr als 100 MWth
 
-21.3 Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit mehr als 3 MW
+21.3* Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit mehr als 3 MW
 
 - 1. Stufe 1. Stufe
-- a. landrätlicher Entscheid a. Beschluss über die Verwertung von Wassergestützt auf den Beschluss kräften im Kanton Glarus VII B/531/1 über die Verwertung von (Landrat) Wasserkräften im Kanton b. Bewilligung, Art. 13 EG Gewässerschutz- Glarus erforderlich gesetz VIII B/21/1(Regierungsrat)
-- b. kein diesbezüglicher Entscheid notwendig
+- a. landrätlicher Entscheid a. Beschluss über die Verwertung von Wassergestützt auf den Beschluss kräften im Kanton Glarus VII B/531/1 über die Verwertung von (Landrat) Wasserkräften im Kanton b. Bewilligung, Art. 13 EG Gewässerschutz- Glarus erforderlich gesetz VIII B/21/1
+- b. kein diesbezüglicher Entscheid (Departement für Bau und Umwelt notwendig
 - 2. Stufe 2. Stufe Bewilligung, Art. 2 Energiegesetz VII E/1/1 (Regierungsrat)
 
 | 21.4 | Anlagen zur Nutzung der Erd- | Bewilligung, Art. 2 Energiegesetz VII E/1/1 |
@@ -117,11 +109,11 @@ Wärme von Grundwasser) mit mehr als 5 MWth
 | 21.7 | Anlagen zur Gewinnung von | Bewilligung, Art. 3 Gesetz über den Bergbau |
 |---|---|---|
 | Erdöl, Erdgas oder Kohle | IX B/42/1 (Regierungsrat) |
-| 22.3 | Lager für Gas, Brenn- und Treib- |
+| 22.3* | Lager für Gas, Brenn- und Treib- |
 
 stoff, die bei Normalbedingungen mehr als 50 000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup>Flüssigkeit enthalten
 
-- a. Brenn- und Treibstoff Bewilligung, Art. 22 Gewässerschutzgesetz (Direktion für Landwirtschaft, Wald und Umwelt)
+- a. Brenn- und Treibstoff Bewilligung, Art. 22 Gewässerschutzgesetz (Departement für Bau und Umwelt)
 - b. Gas Baubewilligung, Art. 32 RBG VII B/1/1 (Gemeinderat)
 
 | 22.4 | Kohlelager mit mehr als | Baubewilligung, Art. 32 RBG VII B/1/1 |
@@ -129,9 +121,9 @@ stoff, die bei Normalbedingungen mehr als 50 000 m<sup>3</sup> Gas bzw. 5000 m<s
 
 50 000 m<sup>3</sup> Lagerkapazität (Gemeinderat)
 
-30.1 Werke zur Regulierung des Wasserstandes oder des Abflusses von natürlichen Seen von mehr als 0,5 km<sup>2</sup> mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
+30.1* Werke zur Regulierung des Wasserstandes oder des Abflusses von natürlichen Seen von mehr als 0,5 km<sup>2</sup> mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
 
-- a. Walensee Konzession, Art. 5 Walenseegesetz VII B/6/1 (Baudirektion)
+- a. Walensee Konzession, Art. 5 Walenseegesetz VII B/6/1 (Departement für Bau und Umwelt)
 - b. andere Seen Baubewilligung, Art. 32 RBG VII B/1/1 (Gemeinderat)
 
 | 30.2 | Wasserbauliche Massnahmen | Bewilligung, Art. 199 EG ZGB III B/1/1 |
@@ -140,19 +132,19 @@ stoff, die bei Normalbedingungen mehr als 50 000 m<sup>3</sup> Gas bzw. 5000 m<s
 
 gen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 15 Millionen Franken
 
-1.7.2004–29
+7.5.2006–30/31
 
 ## VIII B/1/5
 
-30.3 Schüttungen in Seen von mehr als 10 000 m<sup>3</sup>
+30.3* Schüttungen in Seen von mehr als 10 000 m<sup>3</sup>
 
-- a. Walensee Konzession, Art. 5 Walenseegesetz VII B/6/1 (Baudirektion)
+- a. Walensee Konzession, Art. 5 Walenseegesetz VII B/6/1 (Departement für Bau und Umwelt)
 - b. andere Seen Baubewilligung, Art. 32 RBG VII B/1/1 (Gemeinderat)
 
-| 30.4 | Ausbeutung von Kies, Sand und | Bewilligung, Art. 12 EG Gewässerschutzgesetz |
+| 30.4* | Ausbeutung von Kies, Sand und | Baubewilligung, Art. 32 RBG VII B/1/1 |
 |---|---|---|
 
-anderem Material aus Gewässern VIII B/21/1 (Direktion für Landwirtschaft, Wald von mehr als 50 000 m<sup>3</sup>pro Jahr und Umwelt) (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit)
+anderem Material aus Gewässern (Gemeinderat) von mehr als 50 000 m<sup>3</sup>pro Jahr (ohne einmalige Entnahme aus Gründen der Hochwassersicherheit)
 
 | 40.3 | Autoshredder-Anlagen | Baubewilligung, Art. 32 RBG VII B/1/1 |
 |---|---|---|
@@ -187,11 +179,14 @@ von Abfällen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr
 
 5000 t feste oder schlammförmige Sonderabfälle
 
-| 40.9 | Abwasserreinigungsanlagen für | Bewilligung, Art. 7 EG Gewässerschutzgesetz |
+| 40.9* | Abwasserreinigungsanlagen für | Baubewilligung, Art. 32 RBG VII B/1/1 |
 |---|---|---|
-| eine Kapazität von mehr als | VIII B/21/1 (Direktion für Landwirtschaft, Wald |
-| 20 000 Einwohnergleichwerten | und Umwelt) |
+| eine Kapazität von mehr als | (Gemeinderat) |
+
+20 000 Einwohnergleichwerten
+
 | 50.5 | 300-m-Schiessanlagen | Baubewilligung, Art. 32 RBG VII B/1/1 |
+|---|---|---|
 | mit mehr als 15 Scheiben | (Gemeinderat) |
 | 60.2 | Pistenanlagen für motorsport- | Baubewilligung, Art. 32 RBG VII B/1/1 |
 | liche Veranstaltungen | (Gemeinderat) |
@@ -200,9 +195,9 @@ von Abfällen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr
 
 die nicht im Verfahren über Luftseilbahnen oder Skilifte beurteilt worden sind
 
-| 60.4 | Beschneiungsanlagen, sofern | Bewilligung, Art. 8 Energiegesetz VII E/1/1 |
+| 60.4* | Beschneiungsanlagen, sofern | Bewilligung, Art. 8 Energiegesetz VII E/1/1 |
 |---|---|---|
-| die beschneite Fläche über 5 ha | (Baudirektion) |
+| die beschneite Fläche über 5 ha | (Departement für Bau und Umwelt) |
 
 beträgt
 
@@ -273,12 +268,12 @@ Produktionskapazität von mehr als 5000 t im Jahr
 
 70.13 Betriebe zur Gewinnung und Baubewilligung, Art. 32 RBG VII B/1/1 Verarbeitung von Asbest und (Gemeinderat) asbesthaltigen Materialien
 
-70.14 Spanplattenwerke Baubewilligung, Art. 32 RBG VII B/1/1 (Gemeinderat) 70.15 Weitere Anlagen, deren Rohgas- Baubewilligung, Art. 32 RBG VII B/1/1 massenstrom (bei Ausfall der (Gemeinderat) Rauchgasreinigung) im Vollastbetrieb die Emissionsbegrenzungen der Luftreinhalte-Verordnung (LRV)
+70.14 Spanplattenwerke Baubewilligung, Art. 32 RBG VII B/1/1 (Gemeinderat) 70.15 Weitere Anlagen, deren Rohgas- Baubewilligung, Art. 32 RBG VII B/1/1 massenstrom (bei Ausfall der (Gemeinderat) Rauchgasreinigung) im Volllastbetrieb die Emissionsbegrenzungen der Luftreinhalte-Verordnung (LRV)
 
 - a. für Stoffe nach Anhang 1 Ziffer 5 LRV um mehr als das 20fache oder
 - b. für andere Stoffe nach Anhang 1 LRV um mehr als das 100fache überschreitet
 
-1.7.2004–29
+7.5.2006–30/31
 
 ## VIII B/1/5
 
@@ -294,12 +289,11 @@ von mehr als 400 ha oder mit kulturtechnischen Massnahmen und Entwässerungen vo
 
 Erschliessungsprojekte von mehr als 400 ha (gemäss Perimeter der Vorstudie)
 
-| 80.3 | a. Kies- und Sandgruben mit | Bewilligung, Art. 12 EG Gewässerschutzgesetz |
+| 80.3* | a. Kies- und Sandgruben mit | Baubewilligung, Art. 32 RBG VII B/1/1 |
 |---|---|---|
-| einem abbaubaren Gesamt- | VIII B/21/1 (Direktion für Landwirtschaft, Wald |
-| volumen von mehr als | und Umwelt) |
+| einem abbaubaren Gesamt- | (Gemeinderat) |
 
-300 000 m<sup>3</sup>
+volumen von mehr als 300 000 m<sup>3</sup>
 
 - b. Steinbrüche und andere Baubewilligung, Art. 32 RBG VII B/1/1 nicht der Energiegewinnung (Gemeinderat) dienende Materialentnahmen aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300 000 m<sup>3</sup>
 
@@ -334,10 +328,12 @@ mehr als – 125 Plätzen für Grossvieh (ausgenommen Alpställe) oder – 100 P
 
 pathogenen Organismen eine Tätigkeit der Klassen 3 oder 4 nach der Erschliessungsverordnung vom 25. August 1999 durchgeführt werden soll.
 
-Aenderungen des Beschlusses:
+Änderungen der Verordnung:
 
 RR 26. Sept. 2000 (SBE 7. Bd. Heft 7 S. 298) Anhang Ziff. 80.5, Ziff. 80.8 (n) in Kraft ab 1. Oktober 2000
 
-RR 14. Okt. 2003 (SBE 9. Bd. Heft 1 S. 19) Art. 6 in Kraft ab sofort
+RR 14. Okt. 2003 (SBE 9. Bd. Heft 1 S. 19) Art. (6) in Kraft ab sofort
 
-1.7.2004–29
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000) Titel, Art. 1, 2, 3, 4, 6 Abs. 2, 8 Abs. 1, Anhang Ziff. 13.2, 13.3, 21.3, 22.3, 30.1, 30.3, 30.4, 40.9, 60.4, 80.3
+
+7.5.2006–30/31

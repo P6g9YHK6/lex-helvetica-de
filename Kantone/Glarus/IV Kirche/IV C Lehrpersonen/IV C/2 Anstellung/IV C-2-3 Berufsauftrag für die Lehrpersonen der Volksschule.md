@@ -3,7 +3,7 @@ canton: "GL"
 nr: "IV C/2/3"
 title: "Berufsauftrag für die Lehrpersonen der Volksschule"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/IV-C.2.3"
-version_date: "2002-08-01"
+version_date: "2006-05-07"
 type: "Anderes"
 adopted: "2011-06-30"
 in_force_since: "2002-08-01"
@@ -18,21 +18,15 @@ Kanton Glarus
 
 ## Berufsauftrag für die Lehrpersonen der Volksschule
 
-(Erlassen von der Bildungsdirektion am 19. April 2002)
+(Erlassen von der Bildungsdirektion am 19. April 2002) (Genehmigt vom Regierungsrat am 1. Mai 2002)
 
-(Genehmigt vom Regierungsrat am 1. Mai 2002)
-
-### Art. 1 <a id="art-1"></a>
-
-Sinn und Zweck des Berufsauftrages
+### Art. 1 Sinn und Zweck des Berufsauftrages <a id="art-1"></a>
 
 <sup>1</sup> Der Berufsauftrag umschreibt die Tätigkeit, welche eine Lehrperson an der Schule auszuüben hat.
 
 <sup>2</sup> Er steckt den Rahmen ab, innerhalb dem eine Lehrperson ihre Arbeit an der Schule optimal erfüllen und gestalten kann.
 
-### Art. 2 <a id="art-2"></a>
-
-Auftrag
+### Art. 2 Auftrag <a id="art-2"></a>
 
 <sup>1</sup> Die Lehrpersonen erfüllen einen umfassenden Gesamtauftrag gemäss
 
@@ -40,13 +34,15 @@ Auftrag
 - den Lehrplänen,
 - den anerkannten Standesregeln.
 
-<sup>2</sup> Der Gesamtauftrag besteht in der Vermittlung einer umfassenden Allgemeinbildung und enthält insbesondere folgende Bereiche: a. Unterricht, b. Erziehung, c. Beratung der Lernenden und Erziehungsberechtigten, d. Organisation, Administration, e. Weiterbildung, f. Schulentwicklung, g. Reflexion der eigenen Tätigkeit.
+<sup>2</sup> Der Gesamtauftrag besteht in der Vermittlung einer umfassenden Allgemeinbildung und enthält insbesondere folgende Bereiche: a. Unterricht, b. Erziehung, c. Beratung der Lernenden und Erziehungsberechtigten, d. Organisation, Administration, e. Weiterbildung, Schulentwicklung,
 
-[^art_2-1]: GS IV B/1/3 1.7.2002–27
+[^art_2-1]: GS IV B/1/3 7.5.2006–30/31
 
-### Art. 3 <a id="art-3"></a>
+## f.
 
-Kernaufgaben
+g. Reflexion der eigenen Tätigkeit.
+
+### Art. 3 Kernaufgaben <a id="art-3"></a>
 
 <sup>1</sup> Die Kernaufgabe der Schule besteht in der Vermittlung einer umfassenden Allgemeinbildung.
 
@@ -54,11 +50,9 @@ Kernaufgaben
 
 ## IV C/2/3
 
-<sup>3</sup> Beim Unterrichten und Erziehen der ihnen anvertrauten Schülerinnen und Schüler bzw. Klassen handeln die Lehrpersonen innerhalb der Vorgaben von Bildungsgesetz und Lehrplan frei und in Eigenverantwortung. Sie werden dabei von den Schulbehörden, dem Bildungsamt und den pädagogischen Diensten unterstützt.
+<sup>3</sup> Beim Unterrichten und Erziehen der ihnen anvertrauten Schülerinnen und Schüler bzw. Klassen handeln die Lehrpersonen innerhalb der Vorgaben von Bildungsgesetz und Lehrplan frei und in Eigenverantwortung. Sie werden dabei von den Schulbehörden, der Hauptabteilung für Volksschule und Sport des Departements für Bildung und Kultur und den pädagogischen Diensten unterstützt.
 
-### Art. 4 <a id="art-4"></a>
-
-Unterricht
+### Art. 4 Unterricht <a id="art-4"></a>
 
 <sup>1</sup> Die Lehrpersonen erteilen einen Unterricht, den sie sorgfältig planen, vorbereiten, durchführen, auswerten und reflektieren. Der Unterricht wird gemäss Lehrplan erteilt.
 
@@ -72,15 +66,11 @@ Unterricht
 
 <sup>6</sup> Die Lehrpersonen helfen mit, ein gutes Schulklima zu schaffen.
 
-### Art. 5 <a id="art-5"></a>
-
-Erziehung
+### Art. 5 Erziehung <a id="art-5"></a>
 
 Die Lehrpersonen helfen mit ihrer Unterrichts- und der dazu gehörenden Erziehungsarbeit den Lernenden, eigenständige und kritische Mitglieder der Gesellschaft zu werden. Sie leiten sie dazu an, Verantwortung gegenüber sich selber, den Mitmenschen, der Gesellschaft und der Umwelt zu übernehmen. Sie werden dabei von den Erziehungsberechtigten unterstützt.
 
-### Art. 6 <a id="art-6"></a>
-
-Beratung der Lernenden und Erziehungsberechtigten
+### Art. 6 Beratung der Lernenden und Erziehungsberechtigten <a id="art-6"></a>
 
 <sup>1</sup> Die Lehrpersonen interessieren sich über das rein Fachliche hinaus auch im menschlichen Bereich für die Anliegen der Schülerinnen und Schüler. Sie nehmen die Lernenden als Persönlichkeiten ernst. In Konfliktsituationen versuchen sie zu vermitteln.
 
@@ -94,17 +84,13 @@ Beratung der Lernenden und Erziehungsberechtigten
 
 <sup>5</sup> Die Lehrpersonen stehen den Erziehungsberechtigten in schulischen Belangen für Auskunft und Beratung zur Verfügung.
 
-### Art. 7 <a id="art-7"></a>
+### Art. 7 Organisation und Administration gemeinschaftlicher Aufgaben <a id="art-7"></a>
 
-Organisation und Administration gemeinschaftlicher Aufgaben
-
-<sup>1</sup> Die Organisation der gemeinschaftlichen Aufgaben ist Sache der Schule. Lehrpersonen in Voll- und Teilzeit sind zur Mitarbeit verpflichtet. Für zeitaufwändigere Funktionen und Aemter sind Entlastungen und Pensenpoolregelungen offenzuhalten.
+<sup>1</sup> Die Organisation der gemeinschaftlichen Aufgaben ist Sache der Schule. Lehrpersonen in Voll- und Teilzeit sind zur Mitarbeit verpflichtet. Für zeitaufwändigere Funktionen und Ämter sind Entlastungen und Pensenpoolregelungen offenzuhalten.
 
 <sup>2</sup> Aufwändigere organisatorische und administrative Arbeiten können auch von Schulleitungen oder von speziellen Funktionsträgern/Funktionsträgerinnen übernommen werden.
 
-### Art. 8 <a id="art-8"></a>
-
-Weiterbildung
+### Art. 8 Weiterbildung <a id="art-8"></a>
 
 <sup>1</sup> Die Lehrpersonen sind berechtigt und verpflichtet, sich gewissenhaft weiterzubilden.
 
@@ -112,11 +98,11 @@ Weiterbildung
 
 <sup>3</sup> Die Lehrpersonen sind bereit, sich in neue Gebiete und Technologien einzuarbeiten.
 
-<sup>4</sup> Die Weiterbildung wird aufgrund von Artikel 72 Bildungsgesetz im Reglement über die Lehrerinnen- und Lehrerweiterbildung umfassend geregelt.
+<sup>4</sup> Die Weiterbildung wird aufgrund von Artikel 72 Bildungsgesetz im Reglement betreffend die Weiterbildung der Lehrpersonen[^art_8-1] umfassend geregelt.
 
-### Art. 9 <a id="art-9"></a>
+[^art_8-1]: GS IV C/1/3 7.5.2006–30/31
 
-Schulentwicklung
+### Art. 9 Schulentwicklung <a id="art-9"></a>
 
 <sup>1</sup> Die Entwicklung und Qualitätssicherung der Schule wird als gemeinsame Aufgabe aller Beteiligten verstanden.
 
@@ -126,17 +112,13 @@ Schulentwicklung
 
 <sup>4</sup> Die Lehrpersonen stehen für die kollegiale Beratung zur Verfügung.
 
-<sup>5</sup> Die Lehrpersonen dürfen die Betreuung und Beratung von Praktikantinnen und Praktikanten übernehmen.
-
-<sup>6</sup> Der Arbeitgeber unterstützt die Mitarbeit in kommunalen und kantonalen Kommissionen und Projekten der Schulentwicklung und ermöglicht die
-
 ## IV C/2/3
 
-freiwillige Mitarbeit in den anerkannten Berufsorganisationen der Lehrerschaft.
+<sup>5</sup> Die Lehrpersonen dürfen die Betreuung und Beratung von Praktikantinnen und Praktikanten übernehmen.
 
-### Art. 10 <a id="art-10"></a>
+<sup>6</sup> Der Arbeitgeber unterstützt die Mitarbeit in kommunalen und kantonalen Kommissionen und Projekten der Schulentwicklung und ermöglicht die freiwillige Mitarbeit in den anerkannten Berufsorganisationen der Lehrerschaft.
 
-Arbeitszeit
+### Art. 10 Arbeitszeit <a id="art-10"></a>
 
 <sup>1</sup> Sie gliedert sich in a. Unterrichtszeit (Anzahl Unterrichtslektionen pro Woche in einem Voll- oder in einem Teilzeitpensum); b. unterrichtsfreie, gebundene Arbeitszeit (Teilnahme an Teamsitzungen, an Schulhaus- und Lehrerkonferenzen sowie an Schulveranstaltungen, gemeinschaftliche Aufgaben, Mitarbeit in Arbeitsgruppen, Beratung der Erziehungsberechtigten, Weiterbildung usw.); c. unterrichtsfreie, frei gestaltbare Arbeitszeit (Vor- und Nachbereitung des Unterrichts, Jahresplanung usw.).
 
@@ -146,9 +128,7 @@ Arbeitszeit
 
 <sup>4</sup> Sind Teilzeit-Lehrpersonen und Fachkräfte für Fördermassnahmen in mehr als einer Schulgemeinde tätig, wird die Präsenzverpflichtung von den beteiligten Schulräten nach Anhören der Lehrperson resp. der Fachkraft für Fördermassnahmen einvernehmlich festgelegt.
 
-### Art. 11 <a id="art-11"></a>
-
-Schutzrechte und Verfahrensgarantien
+### Art. 11 Schutzrechte und Verfahrensgarantien <a id="art-11"></a>
 
 <sup>1</sup> Die Lehrpersonen sind bei ihrer Tätigkeit zu schützen.
 
@@ -156,8 +136,8 @@ Schutzrechte und Verfahrensgarantien
 
 <sup>3</sup> Bei hängigen Verfahren ist den Lehrpersonen das rechtliche Gehör zu gewährleisten. Entscheidungen müssen begründet und mit dem Rechtsmittelhinweis versehen sein.
 
-### Art. 12 <a id="art-12"></a>
+## IV C/2/3
 
-Inkrafttreten
+### Art. 12 Inkrafttreten <a id="art-12"></a>
 
 Der Berufsauftrag tritt auf den 1. August 2002 (Schuljahr 2002/03) in Kraft. Er ist bis Ende Schuljahr 2005/06 provisorisch.

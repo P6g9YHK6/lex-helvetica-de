@@ -3,177 +3,196 @@ canton: "GL"
 nr: "V C/1/3"
 title: "Vollzugsverordnung zum Brandschutzgesetz"
 link: "https://www.lexfind.ch/fe/de/tol/6814"
-version_date: "2004-01-01"
+version_date: "2006-05-07"
 type: "Anderes"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-Kanton Glarus
-
 # V C/1/3
 
-2003
+## Vollzugsverordnung zum Brandschutzgesetz *
 
-## Ausführungsbestimmungen zum Brandschutzgesetz
+Vom 14. Oktober 2003 (Stand 7. Mai 2006)
 
-(Erlassen vom Regierungsrat am 14. Oktober 2003)
+Der Regierungsrat,
 
-## l. Allgemeines
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^vollzugsverordnung_zum_brandschutzgesetz-1] und das Gesetz vom 7. Mai 1995 über den Brandschutz und die Feuerwehr (Brandschutzgesetz)[^vollzugsverordnung_zum_brandschutzgesetz-2], *
 
-### Art. 1 <a id="art-1"></a>
+verordnet:
 
-Funktionsbezeichnungen
+[^vollzugsverordnung_zum_brandschutzgesetz-1]: GS I A/1/1
+[^vollzugsverordnung_zum_brandschutzgesetz-2]: GS V C/1/1
 
-Die in diesen Ausführungsbestimmungen genannten Funktionen beziehen sich stets auf beide Geschlechter.
+### Art.
 
-### Art. 2 <a id="art-2"></a>
+1a * Departement Sicherheit und Justiz
 
-Technische Vorschriften
+<sup>1</sup> Das Departement Sicherheit und Justiz ist das zuständige Departement im Sinne des Brandschutzgesetzes.
 
-<sup>1</sup> Folgende technischen Vorschriften werden verbindlich erklärt: a. die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF), bestehend aus Brandschutznorm und Brandschutzrichtlinien; b. das Schweizerische Brandschutzregister der VKF; c. die Gasleitsätze und -richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW); d. die Flüssiggas-Richtlinien der SUVA; e. die Richtlinien der Eidg. Kommission für Arbeitssicherheit (EKAS); f. die Verordnung über die Aufstellung und den Betrieb von Druckbehältern, Dampfkesseln und Dampfgefässen; g. die Verordnung über Acetylen, Sauerstoff und Kalziumkarbid; h. die Carbura-Richtlinien; i. die technischen Normen des Schweizerischen Elektrotechnischen Vereins (SEV); k. die Richtlinien des Schweizerischen Vereins für Schweisstechnik (SVS); l. die Richtlinien der VKF für die Elementarschadenverhütung; m. die Richtlinien Ex-Zonen, Grundsätze des Explosionsschutzes (SUVA).
+### Art.
 
-<sup>2</sup> Die entsprechenden Erlasse können bei der Fachstelle bezogen werden.
+1b * Kantonale Sachversicherung
 
-### Art. 3 <a id="art-3"></a>
+<sup>1</sup> Die Kantonale Sachversicherung führt die Fachstelle für Brandschutz und Feuerwehr (Fachstelle). Die Aufsicht richtet sich nach dem Sachversicherungsgesetz[^art-1].
 
-Mitwirkung von Amtsstellen
+<sup>2</sup> Sie nimmt den Einzug der Brandschutzabgabe vor.
 
-Alle kantonalen Amtsstellen sowie die Gemeinden haben der Fachstelle die zur Ausübung ihrer Tätigkeit erforderlichen Auszüge und Informationen zu erteilen.
+[^art-1]: GS V D/1/1 SBE IX/1 20
+
+### 1. Allgemeines
+
+#### Art.
+
+1 Funktionsbezeichnungen
+
+<sup>1</sup> Die in dieser Vollzugsverordnung genannten Funktionen beziehen sich stets auf beide Geschlechter.
+
+#### Art.
+
+2 Technische Vorschriften
+
+<sup>1</sup> Folgende technischen Vorschriften werden verbindlich erklärt: a. die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF), bestehend aus Brandschutznorm und Brandschutzrichtlinien; b. das Schweizerische Brandschutzregister der VKF; c. die Gasleitsätze und -richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW); d. die Flüssiggas-Richtlinien der SUVA; e. die Richtlinien der Eidg. Kommission für Arbeitssicherheit (EKAS); f. die Verordnung über die Aufstellung und den Betrieb von Druckbehältern, Dampfkesseln und Dampfgefässen; g. die Verordnung über Acetylen, Sauerstoff und Kalziumkarbid;
 
 ## V C/1/3
 
-## II. Schadenverhütung
+h. die Carbura-Richtlinien; i. die technischen Normen des Schweizerischen Elektrotechnischen Vereins (SEV); k. die Richtlinien des Schweizerischen Vereins für Schweisstechnik (SVS); l. die Richtlinien der VKF für die Elementarschadenverhütung; m. die Richtlinien Ex-Zonen, Grundsätze des Explosionsschutzes (SUVA).
 
-### 1. Schutzmassnahmen
+<sup>2</sup> Die entsprechenden Erlasse können bei der Fachstelle bezogen werden.
 
-#### Art. 4 <a id="art-4"></a>
+### Art.
 
-Zuständigkeit
+3 * Mitwirkung von Verwaltungsstellen
+
+<sup>1</sup> Alle kantonalen Verwaltungsstellen sowie die Gemeinden haben der Fachstelle die zur Ausübung ihrer Tätigkeit erforderlichen Auszüge und Informationen zu erteilen.
+
+### 2. Schadenverhütung
+
+#### 2.1. Schutzmassnahmen
+
+##### Art.
+
+4 Zuständigkeit
 
 <sup>1</sup> Die Fachstelle legt die brandschutztechnischen Auflagen für alle Gebäudekategorien zu Handen der Gemeinden fest. Diese Auflagen bilden einen festen Bestandteil der Baubewilligung.
 
 <sup>2</sup> Werden Brandschutzvorschriften nicht eingehalten, kann die Fachstelle die Benützung einschränken oder untersagen.
 
-<sup>3</sup> Sie kann Brandschutzauflagen für die Erstellung oder Aenderung von Feuerungsanlagen, die keiner Baubewilligung bedürfen, erlassen und den Verkauf und die Lagerung von Feuerwerksartikeln bewilligen.
+<sup>3</sup> Sie kann Brandschutzauflagen für die Erstellung oder Änderung von Feuerungsanlagen, die keiner Baubewilligung bedürfen, erlassen und den Verkauf und die Lagerung von Feuerwerksartikeln bewilligen.
 
-#### Art. 5 <a id="art-5"></a>
+##### Art.
 
-Meldepflicht
+5 Meldepflicht
 
-<sup>1</sup> Die Erstellung oder Aenderung von Feuerungsanlagen sind der Fachstelle zu melden.
+<sup>1</sup> Die Erstellung oder Änderung von Feuerungsanlagen sind der Fachstelle zu melden.
 
 <sup>2</sup> Der Verkauf und die Lagerung von Feuerwerksartikeln sind bei der Fachstelle zu beantragen.
 
-#### Art. 6 <a id="art-6"></a>
+##### Art.
 
-Blitzschutzanlagen
+6 Blitzschutzanlagen
 
 <sup>1</sup> Gebäude und Anlagen, die infolge ihres Standortes, ihrer Bauweise oder ihrer Nutzung erhöhte Personen- oder Brandgefährdung aufweisen, sind mit einer Blitzschutzanlage zu versehen.
 
 <sup>2</sup> Blitzschutzanlagen sind nach den geltenden Brandschutzvorschriften fachgerecht zu erstellen und auf ihre Wirksamkeit zu kontrollieren.
 
-### 2. Brandschutzkontrollen
-
-#### Art. 7 <a id="art-7"></a>
-
-Umfang
-
-Die Fachstelle hat die Einhaltung der Bewilligungsvorschriften sowie der Brandschutzvorschriften für folgende Bauten, Einrichtungen und Tätigkeiten zu kontrollieren: a. die Feuerungsanlagen als Ganzes; b. Brandmauern, feuerbeständige und feuerhemmende Abschlüsse; c. Einsatzbereitschaft von Alarmanlagen, Löscheinrichtungen und Löschgeräten;
-
 ## V C/1/3
 
-d. Treppenhäuser, Aufzüge und Fluchtwege; e. Lagerung, Verwendung und Verarbeitung von feuergefährlichen Gasen, Flüssigkeiten, Stoffen, Feuerwerk und dergleichen; f. Ein- und Aufstellung von Fahrzeugen, Geräten und Maschinen mit Verbrennungsmotoren; g. Lagerung leicht entzündlicher Stoffe in der Nähe von Gebäuden.
+### 2.2. Brandschutzkontrollen
 
-### Art. 8 <a id="art-8"></a>
+#### Art.
 
-Periodische Kontrollen
+7 Umfang
 
-<sup>1</sup> Reine Wohngebäude mit bis zu vier Geschossen über Terrain inkl. zugehörige Nebengebäude sind bei bewilligungspflichtigen Bauarbeiten sowie bei Aenderungen und Erstellungen von Feuerungsanlagen zu kontrollieren. Im Uebrigen gelten folgende Fristen: a. landwirtschaftliche Gebäude: alle zehn Jahre; b. Büro- und Verwaltungsgebäude: alle 15 Jahre; c. Gebäude mit dauernder oder zeitweiser grosser Personenbelegung: alle zwei bis vier Jahre; d. gewerbliche und industrielle Gebäude: alle zwei bis sechs Jahre; e. gewerbliche Gebäude mit geringem Brandrisiko: alle acht bis 15 Jahre; f. alle übrigen Gebäude, je nach Gefährdung: alle sechs bis 15 Jahre.
+<sup>1</sup> Die Fachstelle hat die Einhaltung der Bewilligungsvorschriften sowie der Brandschutzvorschriften für folgende Bauten, Einrichtungen und Tätigkeiten zu kontrollieren: a. die Feuerungsanlagen als Ganzes; b. Brandmauern, feuerbeständige und feuerhemmende Abschlüsse; c. Einsatzbereitschaft von Alarmanlagen, Löscheinrichtungen und Löschgeräten; d. Treppenhäuser, Aufzüge und Fluchtwege; e. Lagerung, Verwendung und Verarbeitung von feuergefährlichen Gasen, Flüssigkeiten, Stoffen, Feuerwerk und dergleichen; f. Ein- und Aufstellung von Fahrzeugen, Geräten und Maschinen mit Verbrennungsmotoren; g. Lagerung leicht entzündlicher Stoffe in der Nähe von Gebäuden.
+
+#### Art.
+
+8 Periodische Kontrollen
+
+<sup>1</sup> Reine Wohngebäude mit bis zu vier Geschossen über Terrain inkl. zugehörige Nebengebäude sind bei bewilligungspflichtigen Bauarbeiten sowie bei Änderungen und Erstellungen von Feuerungsanlagen zu kontrollieren. Im Übrigen gelten folgende Fristen: a. landwirtschaftliche Gebäude: alle zehn Jahre; b. Büro- und Verwaltungsgebäude: alle 15 Jahre; c. Gebäude mit dauernder oder zeitweiser grosser Personenbelegung: alle zwei bis vier Jahre; d. gewerbliche und industrielle Gebäude: alle zwei bis sechs Jahre; e. gewerbliche Gebäude mit geringem Brandrisiko: alle acht bis 15 Jahre; f. alle übrigen Gebäude, je nach Gefährdung: alle sechs bis 15 Jahre.
 
 <sup>2</sup> Unter Berücksichtigung der Gefährdung legt die Fachstelle für die zu kontrollierenden Gebäude und Anlagen die Kontrollfristen fest.
 
 <sup>3</sup> Ausserordentliche Kontrollen durch die Fachstelle bleiben vorbehalten.
 
-### Art. 9 <a id="art-9"></a>
+#### Art.
 
-Mitwirkung des Gebäudeeigentümers
+9 Mitwirkung des Gebäudeeigentümers
 
 <sup>1</sup> Die Brandschutzkontrolle ist so weit möglich im Beisein des Gebäudeeigentümers vorzunehmen.
 
 <sup>2</sup> Die Kontrollorgane haben Zutritt zu allen Räumen.
 
-### 3. Kaminfegerwesen
-
-#### Art. 10 <a id="art-10"></a>
-
-Entzug der Zulassung
-
-<sup>1</sup> Bei wiederholten schweren Pflichtverletzungen oder schweren fachlichen Mängeln beantragt die Gemeinde beim Regierungsrat den Entzug der Zulassung des betroffenen Kaminfegers.
-
-<sup>2</sup> Dieser Antrag wird der Fachstelle für Brandschutz und Feuerwehr zur vorgängigen Prüfung und Weiterleitung an den Regierungsrat zugestellt.
-
 ## V C/1/3
 
-### Art. 11 <a id="art-11"></a>
+### 2.3. Kaminfegerwesen
 
-Wahl des Gemeindekaminfegers
+#### Art.
 
-Die Wahl des Gemeindekaminfegers hat nach ordentlicher Ausschreibung bis spätestens 30. September des Jahres zu erfolgen, mit dem die Amtszeit des Kaminfegers abläuft.
+10 * Entzug der Zulassung
 
-### Art. 12 <a id="art-12"></a>
+<sup>1</sup> Bei wiederholten schweren Pflichtverletzungen oder schweren fachlichen Mängeln beantragt die Gemeinde dem Departement für Sicherheit und Justiz den Entzug der Zulassung des betroffenen Kaminfegers.
 
-Reinigung
+<sup>2</sup> Dieser Antrag wird der Fachstelle für Brandschutz und Feuerwehr zur vorgängigen Prüfung und Weiterleitung an das Departement zugestellt.
 
-<sup>1</sup> Der von einer Gemeinde gewählte Kaminfeger ist verantwortlich, dass alle Feuerungseinrichtungen kontrolliert und wenn nötig, gemäss den geltenden Reinigungsfristen, fachgerecht gereinigt werden.
+#### Art.
 
-<sup>2</sup> Hat der Anlagenbetreiber für die Kaminfegerarbeiten gemäss Artikel 17 Absatz 2 des Brandschutzgesetzes[^art_12-1] einen anderen Kaminfeger eingesetzt, gehen die Verantwortung und sämtliche Aufgaben auf den beauftragten Kaminfeger über.
+11 Wahl des Gemeindekaminfegers
+
+<sup>1</sup> Die Wahl des Gemeindekaminfegers hat nach ordentlicher Ausschreibung bis spätestens 30. September des Jahres zu erfolgen, mit dem die Amtszeit des Kaminfegers abläuft.
+
+#### Art.
+
+12 Reinigung
+
+<sup>1</sup> Der von einer Gemeinde gewählte Kaminfeger ist verantwortlich, dass alle Feuerungseinrichtungen kontrolliert und wenn nötig gemäss den geltenden Reinigungsfristen fachgerecht gereinigt werden.
+
+<sup>2</sup> Hat der Anlagenbetreiber für die Kaminfegerarbeiten gemäss Artikel 17 Absatz 2 des Brandschutzgesetzes einen anderen Kaminfeger eingesetzt, gehen die Verantwortung und sämtliche Aufgaben auf den beauftragten Kaminfeger über.
 
 <sup>3</sup> Die Anlagenbetreiber oder deren Vertreter haben dem Kaminfeger die Kontroll- und Reinigungsarbeiten an ihren Anlagen zu ermöglichen.
 
 <sup>4</sup> Beanstandungen über Arbeitsausführungen und Verhalten des Kaminfegers sind an die zuständige Gemeindebehörde zu richten.
 
-[^art_12-1]: GS V C/1/1
+#### Art.
 
-### Art. 13 <a id="art-13"></a>
+13 Wechsel des Kaminfegers
 
-Wechsel des Kaminfegers
-
-<sup>1</sup> Die schriftliche Anzeige des Wechsels an den bisherigen Kaminfeger und die zuständige Gemeindebehörde hat Auskunft zu geben über: a. die Gründe für den Wechsel; b. den neu beauftragten, zugelassenen Kaminfeger; c. den Zeitpunkt des Wechsels.
+<sup>1</sup> Die schriftliche Anzeige des Wechsels an den bisherigen Kaminfeger und die zuständige Gemeindebehörde hat Auskunft zu geben über: die Gründe für den Wechsel; a. b. den neu beauftragten, zugelassenen Kaminfeger; c. den Zeitpunkt des Wechsels.
 
 <sup>2</sup> Ein Wechsel kann innerhalb von drei Monaten nach erfolgter letzter Kontrolle bzw. Reinigung erfolgen.
 
 <sup>3</sup> Der Anlagenbetreiber informiert den neuen Kaminfeger über seinen Auftrag.
 
-### Art. 14 <a id="art-14"></a>
+#### Art.
 
-Arbeitsausführung
+14 Arbeitsausführung
 
 <sup>1</sup> Der Kaminfeger hat seine Arbeiten sorgfältig, fachmännisch und nach aktuellem Stand der Technik auszuführen. Anlagen und Räumlichkeiten des Anlagenbetreibers sind schonend zu behandeln.
 
-<sup>2</sup> Der Kaminfeger haftet für seine Mitarbeiter.
-
 ## V C/1/3
 
-### Art. 15 <a id="art-15"></a>
+<sup>2</sup> Der Kaminfeger haftet für seine Mitarbeiter.
 
-Reinigungsanzeige
+### Art.
+
+15 Reinigungsanzeige
 
 <sup>1</sup> Der Gemeindekaminfeger kündigt den Zeitpunkt der Reinigung mindestens 72 Stunden im Voraus schriftlich oder mündlich an.
 
 <sup>2</sup> Kann die Reinigung zum vorgesehenen Zeitpunkt nicht stattfinden, ist dies unverzüglich zu melden.
 
-### Art. 16 <a id="art-16"></a>
+### Art.
 
-Ausbrennen von Kaminen
+16 Ausbrennen von Kaminen
 
 <sup>1</sup> Das Ausbrennen von Kaminen darf nur nach vorgängiger Verständigung der Einsatzzentrale der Kantonspolizei Glarus stattfinden.
 
 <sup>2</sup> Bei erheblicher Gefahr darf mit der Arbeit erst begonnen werden, wenn die Feuerwehr die erforderlichen Sicherungsmassnahmen getroffen hat.
 
-### Art. 17 <a id="art-17"></a>
+### Art.
 
-Dokumentation
+17 Dokumentation
 
 <sup>1</sup> Jeder Kaminfeger hat eine Kontrolle über alle in seiner Verantwortung liegenden Objekte mit Feuerungseinrichtungen zu führen. Diese hat unter anderem Auskunft zu geben über: a. Anzahl und Art der Feuerungseinrichtungen; b. durchgeführte Kontrollen und Reinigungen.
 
@@ -181,9 +200,9 @@ Dokumentation
 
 <sup>3</sup> Jeder Kaminfeger dokumentiert seine Tätigkeiten sowie festgestellte Mängel bei der Feuerungsanlage nach den Vorgaben der Fachstelle.
 
-### Art. 18 <a id="art-18"></a>
+### Art.
 
-Kontrollen
+18 Kontrollen
 
 <sup>1</sup> Anlässlich seiner Arbeiten kontrolliert der Kaminfeger, ob die Feuerungsanlage den Vorschriften entspricht.
 
@@ -193,27 +212,27 @@ Kontrollen
 
 ## V C/1/3
 
-## III. Schadenbekämpfung
+### 3. Schadenbekämpfung
 
-### Art. 19 <a id="art-19"></a>
+#### Art.
 
-Feuerwehrwesen
+19 Feuerwehrwesen
 
-Die Ausführungen betreffend das Feuerwehrwesen sind im Kantonalen Feuerwehrreglement[^art_19-1] festgehalten.
+<sup>1</sup> Die Ausführungen betreffend das Feuerwehrwesen sind im Kantonalen Feuerwehrreglement[^art-2] festgehalten.
 
-[^art_19-1]: GS V C/1/4
+[^art-2]: GS V C/1/4
 
-## IV. Beitragsbestimmungen
+### 4. Beitragsbestimmungen
 
-### Art. 20 <a id="art-20"></a>
+#### Art.
 
-Freiwillige Verbesserung des Brandschutzes von Gebäuden
+20 Freiwillige Verbesserung des Brandschutzes von Gebäuden
 
-Die Fachstelle richtet für folgende Verbesserungen Beiträge aus: a. Innenlöschposten; b. Handfeuerlöscher; c. Blitzschutzanlagen.
+<sup>1</sup> Die Fachstelle richtet für folgende Verbesserungen Beiträge aus: a. Innenlöschposten; Handfeuerlöscher; b. c. Blitzschutzanlagen.
 
-### Art. 21 <a id="art-21"></a>
+#### Art.
 
-Löschwasserversorgung
+21 Löschwasserversorgung
 
 <sup>1</sup> Die Fachstelle richtet in folgenden Fällen Beiträge an Löschwasserversorgungen aus: a. Reservoire; b. Hydrantenleitungen, ohne Grabarbeiten; c. Hydranten; d. Grundwasserpumpwerke; e. Erstellung von Generellen Wasserversorgungsprojekten (GWP).
 
@@ -221,9 +240,9 @@ Löschwasserversorgung
 
 <sup>3</sup> Die Planung aller Anlagen und Einrichtungen, die der Löschwasserversorgung dienen, ist mit der Fachstelle abzusprechen.
 
-### Art. 22 <a id="art-22"></a>
+#### Art.
 
-Beiträge
+22 Beiträge
 
 <sup>1</sup> Die Beiträge dürfen 3 Promille des Versicherungswertes der direkt geschützten Gebäude nicht übersteigen. In besonderen Fällen kann der Beitrag ausnahmsweise bis auf 6 Promille erhöht werden.
 
@@ -231,22 +250,55 @@ Beiträge
 
 <sup>3</sup> Die maximale Höhe aller jährlichen Beitragsleistungen der Fachstelle darf den budgetierten bzw. zur Verfügung stehenden Beitrag nicht übersteigen. In begründeten Einzelfällen entscheidet die Verwaltungskommission der Kantonalen Sachversicherung.
 
-## V C/1/3
-
 <sup>4</sup> Wird ein Beitragsgesuch erst nach Anschaffungen oder Inbetriebnahme eingereicht oder werden die Anforderungen für Brandschutz und Feuerwehr nicht erfüllt, wird kein Beitrag ausgerichtet.
+
+## V C/1/3
 
 <sup>5</sup> Die rechtzeitige Einreichung der von der Fachstelle verlangten Budgetangaben bildet die Voraussetzung für die Gewährung von Beiträgen.
 
-## V. Schlussbestimmungen
+### 5. Schlussbestimmungen
 
-### Art. 23 <a id="art-23"></a>
+#### Art.
 
-Aufhebung bisherigen Rechts
+23 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Brandschutzgesetz vom 16. Oktober 1995 aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen zum Brandschutzgesetz vom 16. Oktober 1995 aufgehoben.
 
-### Art. 24 <a id="art-24"></a>
+#### Art.
 
-Inkrafttreten
+24 * Inkrafttreten
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2004 in Kraft.
+<sup>1</sup> Diese Vollzugsverordnung tritt am 1. Januar 2004 in Kraft.
+
+## V C/1/3
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 21.03.2006 | 07.05.2006 | Erlasstitel | geändert | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Ingress | geändert | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Art. 1a | eingefügt | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Art. 1b | eingefügt | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE IX/6 362 |
+| 21.03.2006 | 07.05.2006 | Art. 24 | totalrevidiert | SBE IX/6 362 |
+
+## V C/1/3
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/6 362 |
+| Ingress | 21.03.2006 | 07.05.2006 | geändert | SBE IX/6 362 |
+
+### Art. 1a <sup>21.03.2006</sup> <sup>07.05.2006</sup> <sup>eingefügt</sup> <sup>SBE IX/6 362</sup> <a id="art-1a"></a>
+
+### Art. 1b <sup>21.03.2006</sup> <sup>07.05.2006</sup> <sup>eingefügt</sup> <sup>SBE IX/6 362</sup> <a id="art-1b"></a>
+
+### Art. 3 <sup>21.03.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/6 362</sup> <a id="art-3"></a>
+
+### Art. 10 <sup>21.03.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/6 362</sup> <a id="art-10"></a>
+
+### Art. 24 <sup>21.03.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE IX/6 362</sup> <a id="art-24"></a>

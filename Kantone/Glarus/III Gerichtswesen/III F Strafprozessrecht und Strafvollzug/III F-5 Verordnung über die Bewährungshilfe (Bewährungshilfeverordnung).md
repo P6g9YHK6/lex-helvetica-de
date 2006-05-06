@@ -4,7 +4,7 @@ nr: "III F/5"
 title: "Verordnung über die Bewährungshilfe"
 short: "Bewährungshilfeverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.5"
-version_date: "1997-07-01"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2007-02-06"
 in_force_since: "1997-07-01"
@@ -17,203 +17,146 @@ Kanton Glarus
 
 1997
 
-## Ausführungsbestimmungen über den Strafvollzug in der Form der Halbgefangenschaft und in Form gemeinnütziger Arbeit
+## Verordnung über den Strafvollzug in der Form der Halbgefangenschaft und in Form gemeinnütziger Arbeit
 
 (Vom 14. Mai 1996)
 
 (Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 4. November 1997)
 
-Der Regierungsrat,
+## Der Regierungsrat, gestützt auf Artikel 4 der Verordnung (1) vom 13. November 1973 sowie Artikel 1 der Verordnung (3) vom 16. Dezember 1985 zum Schweizerischen Strafgesetzbuch, Artikel 169 Absatz 1 der Strafprozessordnung des Kantons Glarus vom 2. Mai 1965[^der_regierungsrat-1] und Artikel 2 Absatz 3 des Gefängnisreglementes
 
-gestützt auf Artikel 4 der Verordnung (1) vom 13. November 1973 sowie Artikel 1 der Verordnung (3) vom 16. Dezember 1985 zum Schweizerischen Strafgesetzbuch (VStGB), Artikel 169 Absatz 1 der Strafprozessordnung des Kantons Glarus vom 2. Mai 1965[^ausführungsbestimmungen_über_den_strafvo-1] und Artikel 2 Absatz 3 des Gefängnisreglementes vom 14. Mai 1996[^ausführungsbestimmungen_über_den_strafvo-2],
+[^der_regierungsrat-1]: GS III F/1
 
-erlässt folgende Ausführungsbestimmungen:
+## vom 14. Mai 1996[^vom_14_mai_19962-1],
 
-[^ausführungsbestimmungen_über_den_strafvo-1]: GS III F/1
-[^ausführungsbestimmungen_über_den_strafvo-2]: GS III F/3 1.7.1997–22
+[^vom_14_mai_19962-1]: GS III F/3 7.5.2006–30/31
+
+## erlässt folgende Verordnung:
 
 ## A. Allgemeines
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1 Funktionsbezeichnung Die in dieser Verordnung genannten Funktionen beziehen sich stets auf beide Geschlechter. <a id="art-1"></a>
 
-Funktionsbezeichnung
+### Art. 2 Grundsatz <a id="art-2"></a>
 
-Die in dieser Verordnung genannten Funktionen beziehen sich stets auf beide Geschlechter.
+### 1 Haftstrafen und kurze Gefängnisstrafen bis zu einem Jahr können in der Form der Halbgefangenschaft vollzogen werden.
 
-### Art. 2 <a id="art-2"></a>
+### 2 Freiheitsstrafen von nicht mehr als drei Monaten können in Form gemeinnütziger Arbeit vollzogen werden. Ausgenommen sind Reststrafen, die durch Anrechnung der Untersuchungshaft oder aus anderen Gründen entstanden sind.
 
-Grundsatz
+#### Art. 3* Gesuch Das Gesuch um Vollzug in Form der Halbgefangenschaft oder in Form von gemeinnütziger Arbeit muss innerhalb von 20 Tagen nach Erhalt des Urteils bei der Fachstelle Justizvollzug gestellt werden. <a id="art-3"></a>
 
-<sup>1</sup> Haftstrafen und kurze Gefängnisstrafen bis zu einem Jahr können in der Form der Halbgefangenschaft vollzogen werden.
+#### Art. 4* Entscheid <a id="art-4"></a>
 
-<sup>2</sup> Freiheitsstrafen von nicht mehr als drei Monaten können in Form gemeinnütziger Arbeit vollzogen werden. Ausgenommen sind Reststrafen, die durch Anrechnung der Untersuchungshaft oder aus anderen Gründen entstanden sind.
-
-### Art. 3 <a id="art-3"></a>
-
-Gesuch
-
-Das Gesuch um Vollzug in Form der Halbgefangenschaft oder in Form von gemeinnütziger Arbeit muss innerhalb von 20 Tagen nach Erhalt des Urteils an den Strafvollzugsbeamten gestellt werden.
+### 1 Die Abteilung Verwaltungspolizei entscheidet über das Gesuch.
 
 ## III F/5
 
-### Art. 4 <a id="art-4"></a>
-
-Entscheid
-
-<sup>1</sup> Der Strafvollzugsbeamte entscheidet über das Gesuch.
-
-<sup>2</sup> Wenn er dem Begehren entspricht, erteilt er zugleich die nötigen Weisungen und Auflagen und setzt bei Halbgefangenschaft die Aufenthaltszeiten im Gefängnis fest.
+### 2 Wenn sie dem Begehren entspricht, erteilt sie zugleich die nötigen Weisungen und Auflagen und setzt bei Halbgefangenschaft die Aufenthaltszeiten im Gefängnis fest.
 
 ## B. Halbgefangenschaft
 
-### Art. 5 <a id="art-5"></a>
+### Art. 5 Vollzugsort Der Vollzug der Halbgefangenschaft wird in den Gefangenenzellen des Gerichtshauses oder, soweit als möglich, in einem dem Arbeitsort des Verurteilten nächstgelegenen Gefängnis durchgeführt. Der erleichterte Vollzug kann nur gewährt werden, soweit die räumlichen und personellen Voraussetzungen gegeben sind. <a id="art-5"></a>
 
-Vollzugsort
+### Art. 6 Voraussetzungen <a id="art-6"></a>
 
-Der Vollzug der Halbgefangenschaft wird in den Gefangenenzellen des Gerichtshauses oder, soweit als möglich, in einem dem Arbeitsort des Verurteilten nächstgelegenen Gefängnis durchgeführt. Der erleichterte Vollzug kann nur gewährt werden, soweit die räumlichen und personellen Voraussetzungen gegeben sind.
+### 1 Der erleichterte Vollzug wird nur gewährt, wenn der Verurteilte bei Strafantritt die Arbeit oder Ausbildung während der Dauer des Strafvollzuges beibehalten kann.
 
-### Art. 6 <a id="art-6"></a>
+### 2 Fluchtgefahr schliesst den Vollzug in der Form der Halbgefangenschaft aus.
 
-Voraussetzungen
+### 3 Der erleichterte Vollzug ist nicht zulässig, wenn der Verurteilte innerhalb der letzten drei Jahre vor der Tat, für welche er die Strafe zu erstehen hat, eine Freiheitsstrafe verbüsst hat.
 
-<sup>1</sup> Der erleichterte Vollzug wird nur gewährt, wenn der Verurteilte bei Strafantritt die Arbeit oder Ausbildung während der Dauer des Strafvollzuges beibehalten kann.
+#### Art. 7 Strafverbüssung <a id="art-7"></a>
 
-<sup>2</sup> Fluchtgefahr schliesst den Vollzug in der Form der Halbgefangenschaft aus.
+### 1 Bei Halbgefangenschaft verbringt der Verurteilte während der Dauer der Strafverbüssung die Ruhezeit und seine gesamte Freizeit im Gefängnis. Er setzt dabei ausserhalb des Gefängnisses seine bisherige Arbeit oder eine begonnene Ausbildung fort.
 
-<sup>3</sup> Der erleichterte Vollzug ist nicht zulässig, wenn der Verurteilte innerhalb der letzten drei Jahre vor der Tat, für welche er die Strafe zu erstehen hat, eine Freiheitsstrafe verbüsst hat.
+### 2 Sonntags-, Nacht- und Nachtschichtarbeit sind in der Halbgefangenschaft ausgeschlossen.
 
-### Art. 7 <a id="art-7"></a>
+#### Art. 8 Berechnung der Strafvollzugsdauer Jede im Gefängnis verbrachte Nacht zählt als Tageshaft. <a id="art-8"></a>
 
-Strafverbüssung
+#### Art. 9* Kostgeld, Taggeld, Transportkosten <a id="art-9"></a>
 
-<sup>1</sup> Bei Halbgefangenschaft verbringt der Verurteilte während der Dauer der Strafverbüssung die Ruhezeit und seine gesamte Freizeit im Gefängnis. Er setzt dabei ausserhalb des Gefängnisses seine bisherige Arbeit oder eine begonnene Ausbildung fort.
-
-<sup>2</sup> Sonntags-, Nacht- und Nachtschichtarbeit sind in der Halbgefangenschaft ausgeschlossen.
-
-### Art. 8 <a id="art-8"></a>
-
-Berechnung der Strafvollzugsdauer
-
-Jede im Gefängnis verbrachte Nacht zählt als Tageshaft.
+### 1 Während der Dauer der Halbgefangenschaft hat der Verurteilte das gemäss Artikel 22 Absatz 3 des Gefängnisreglements festgelegte Taggeld
 
 ## III F/5
 
-### Art. 9 <a id="art-9"></a>
+## zu entrichten. Für jede auswärts eingenommene Hauptmahlzeit und für jedes Frühstück reduziert sich das Taggeld um den vom Departement für Sicherheit und Justiz festgelegten Betrag.
 
-Kostgeld, Taggeld, Transportkosten
+### 2 Während der vollen Arbeitstage muss keine Verköstigung durch den Gefangenenwart erfolgen.
 
-<sup>1</sup> Während der Dauer der Halbgefangenschaft hat der Verurteilte das gemäss Artikel 22 Absatz 3 des Gefängnisreglements festgelegte Taggeld zu entrichten. Für jede auswärts eingenommene Hauptmahlzeit und für jedes  Frühstück reduziert sich das Taggeld um den von der Polizeidirektion festgelegten Betrag.
+### 3 Das Taggeld ist bei Strafantritt für eine Woche und in der Folge wöchentlich im voraus zu entrichten.
 
-<sup>2</sup> Während der vollen Arbeitstage muss keine Verköstigung durch den Gefangenenwart erfolgen.
+### 4 Die Transportkosten vom Gefängnis zum Arbeitsort gehen zu Lasten des Verurteilten.
 
-<sup>3</sup> Das Taggeld ist bei Strafantritt für eine Woche und in der Folge wöchentlich im voraus zu entrichten.
+### 5 Die Versicherung gegen Betriebs- und Nichtbetriebsunfall während der Strafverbüssung in der Form der Halbgefangenschaft ist Sache des Verurteilten bzw. seines Arbeitgebers.
 
-<sup>4</sup> Die Transportkosten vom Gefängnis zum Arbeitsort gehen zu Lasten des Verurteilten.
+#### Art. 10 Urlaube und Besuche <a id="art-10"></a>
 
-<sup>5</sup> Die Versicherung gegen Betriebs- und Nichtbetriebsunfall während der Strafverbüssung in der Form der Halbgefangenschaft ist Sache des Verurteilten bzw. seines Arbeitgebers.
+### 1 Besuche während der Halbgefangenschaft werden nicht gestattet; vorbehalten bleibt Artikel 41 des Gefängnisreglementes.
 
-### Art. 10 <a id="art-10"></a>
+### 2 Urlaube während der Halbgefangenschaft werden nur ausnahmsweise gewährt, insbesondere wenn a. nicht aufschiebbare berufliche Angelegenheiten das Verlassen des Gefängnisses ausserhalb der ordentlichen Arbeitszeit erfordern; b. Besuche bei schwer erkrankten, nahen Angehörigen nur ausserhalb der ordentlichen Arbeitszeit möglich sind oder c. eine Taufe, Konfirmation, Firmung, Hochzeitsfeier oder Beerdigung in der engeren Familie oder ein hoher Feiertag in die Strafzeit fällt.
 
-Urlaube und Besuche
+#### Art. 11 Briefverkehr Die Korrespondenz der Verurteilten in Halbgefangenschaft unterliegt keinen Beschränkungen. <a id="art-11"></a>
 
-<sup>1</sup> Besuche während der Halbgefangenschaft werden nicht gestattet; vorbehalten bleibt Artikel 41 des Gefängnisreglementes.
+#### Art. 12 Arztbesuche Ärztliche und zahnärztliche Behandlungen haben während der auswärts verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beigezogen. <a id="art-12"></a>
 
-<sup>2</sup> Urlaube während der Halbgefangenschaft werden nur ausnahmsweise gewährt, insbesondere wenn a. nicht aufschiebbare berufliche Angelegenheiten das Verlassen des Gefängnisses ausserhalb der ordentlichen Arbeitszeit erfordern; b. Besuche bei schwer erkrankten, nahen Angehörigen nur ausserhalb der ordentlichen Arbeitszeit möglich sind oder c. eine Taufe, Konfirmation, Firmung, Hochzeitsfeier oder Beerdigung in der engeren Familie oder ein hoher Feiertag in die Strafzeit fällt.
+#### Art. 12 <sup>a</sup>* Betreuung Für die notwendige Betreuung der Verurteilten (insbesondere bei längerer Halbgefangenschaft) sorgt eine Schutzaufsichtsperson im Sinne der Verordnung über die Schutzaufsicht[^art_12-1]. <a id="art-12"></a>
 
-### Art. 11 <a id="art-11"></a>
-
-Briefverkehr
-
-Die Korrespondenz der Verurteilten in Halbgefangenschaft unterliegt keinen Beschränkungen.
-
-### Art. 12 <a id="art-12"></a>
-
-Arztbesuche
-
-Aerztliche und zahnärztliche Behandlungen haben während der auswärts verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beigezogen.
+[^art_12-1]: GS III F/2 7.5.2006–30/31
 
 ## III F/5
 
-### Art. 12 <sup>a</sup> <a id="art-12"></a>
+### Art. 13* Missbrauch <a id="art-13"></a>
 
-Für die notwendige Betreuung der Verurteilten (insbesondere bei längerer Halbgefangenschaft) sorgt der Schutzaufsichtsbeamte.
+### 1 Bei Missbrauch der Halbgefangenschaft, bei Nichteinhalten der Weisungen, insbesondere der verfügten Antrittszeiten, und bei mangelndem Wohlverhalten im Gefängnis kann die Abteilung Verwaltungspolizei mit sofortiger Wirkung den ordentlichen Vollzug des Strafrestes anordnen. Ebenso führt der Verlust der Arbeits- oder Ausbildungsstelle zur unverzüglichen Verbüssung des Strafrestes nach dem ordentlichen Vollzugsverfahren.
 
-### Art. 13 <a id="art-13"></a>
-
-Missbrauch
-
-<sup>1</sup> Bei Missbrauch der Halbgefangenschaft, bei Nichteinhalten der Weisungen, insbesondere der verfügten Antrittszeiten, und bei mangelndem Wohlverhalten im Gefängnis kann der Strafvollzugsbeamte mit sofortiger Wirkung den ordentlichen Vollzug des Strafrestes anordnen. Ebenso führt der Verlust der Arbeits- oder Ausbildungsstelle zur unverzüglichen Verbüssung des Strafrestes nach dem ordentlichen Vollzugsverfahren.
-
-<sup>2</sup> Als Missbrauch der Halbgefangenschaft gelten insbesondere: a. Verwendung der Zeit ausserhalb des Gefängnisses zu andern als den erlaubten Zwecken; b. verspätete Rückkehr, ausser sie sei auf entschuldbare Umstände zurückzuführen; bei Verspätung ist in jedem Fall der Gefangenenwart zu verständigen; c. Rückkehr in angetrunkenem Zustand; d. Schmuggel von Gegenständen für sich oder andere Gefangene; e. Nichtbeachten der mit der Bewilligung der Halbgefangenschaft verbundenen oder vom Strafvollzugsbeamten und Gefangenenwart erteilten Weisungen; f. Verweigerung der ordnungsgemässen Bezahlung der Vollzugskosten.
+### 2 Als Missbrauch der Halbgefangenschaft gelten insbesondere: a. Verwendung der Zeit ausserhalb des Gefängnisses zu andern als den erlaubten Zwecken; b. verspätete Rückkehr, ausser sie sei auf entschuldbare Umstände zurückzuführen; bei Verspätung ist in jedem Fall der Gefangenenwart zu verständigen; c. Rückkehr in angetrunkenem Zustand; d. Schmuggel von Gegenständen für sich oder andere Gefangene; e. Nichtbeachten der mit der Bewilligung der Halbgefangenschaft verbundenen oder durch die Fachstelle Justizvollzug oder durch den Gefangenenwart erteilten Weisungen; f. Verweigerung der ordnungsgemässen Bezahlung der Vollzugskosten.
 
 ## C. Gemeinnützige Arbeit
 
-### Art. 14 <a id="art-14"></a>
+### Art. 14* Definition <a id="art-14"></a>
 
-Definition
+### 1 Die Arbeit gilt als gemeinnützig, wenn sie unentgeltlich zugunsten einer Einrichtung geleistet wird, die einen sozialen oder sonst in öffentlichem Interesse liegenden Zweck erfüllt.
 
-<sup>1</sup> Die Arbeit gilt als gemeinnützig, wenn sie unentgeltlich zugunsten einer Einrichtung geleistet wird, die einen sozialen oder sonst in öffentlichem Interesse liegenden Zweck erfüllt.
+### 2 Die Fachstelle Justizvollzug führt eine Liste von Institutionen, die grundsätzlich zur Durchführung der gemeinnützigen Arbeit geeignet sind.
 
-<sup>2</sup> Der Strafvollzugsbeamte führt eine Liste von Institutionen, die grundsätzlich zur Durchführung der gemeinnützigen Arbeit geeignet sind.
+#### Art. 15 Voraussetzungen Die Bewilligung für den Vollzug in Form von gemeinnütziger Arbeit kann erteilt werden, wenn a. der Verurteilte insbesondere bezüglich Charakter und Vorleben Gewähr bietet, die Bedingungen der gemeinnützigen Arbeit einzuhalten; b. durch diese Vollzugsart die Fortsetzung der bisherigen Arbeit oder Ausbildung nicht gefährdet ist. <a id="art-15"></a>
 
-### Art. 15 <a id="art-15"></a>
+#### Art. 16 Durchführung <a id="art-16"></a>
 
-Voraussetzungen
-
-Die Bewilligung für den Vollzug in Form von gemeinnütziger Arbeit kann erteilt werden, wenn a. der Verurteilte insbesondere bezüglich Charakter und Vorleben Gewähr bietet, die Bedingungen der gemeinnützigen Arbeit einzuhalten; b. durch diese Vollzugsart die Fortsetzung der bisherigen Arbeit oder Ausbildung nicht gefährdet ist.
+### 1 Ein Arbeitstag von vier Stunden Dauer entspricht einem Tag Freiheitsentzug.
 
 ## III F/5
 
-### Art. 16 <a id="art-16"></a>
+### 2 Die gemeinnützige Arbeit kann aufgeteilt und neben der normalen Arbeitszeit z.B. am Wochenende, am Abend und während der Ferien geleistet werden, wobei jedoch der tägliche oder wöchentliche Ruhebedarf des Verurteilten nicht beeinträchtigt werden darf.
 
-Durchführung
+### 3 Pro Woche muss ein Arbeitseinsatz von mindestens zehn Stunden geleistet werden und Fernbleiben, auch entschuldigtes, z.B. bei Krankheit, muss nachgeholt werden.
 
-<sup>1</sup> Ein Arbeitstag von vier Stunden Dauer entspricht einem Tag Freiheitsentzug.
+### 4 Der gesamte Arbeitseinsatz muss innerhalb von neun Monaten erbracht werden.
 
-<sup>2</sup> Die gemeinnützige Arbeit kann aufgeteilt und neben der normalen Arbeitszeit z.B. am Wochenende, am Abend und während der Ferien geleistet werden, wobei jedoch der tägliche oder wöchentliche Ruhebedarf des Verurteilten nicht beeinträchtigt werden darf.
+### 5 Der Verurteilte hat die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich Arbeitsweg und Verpflegung, selbst zu tragen.
 
-<sup>3</sup> Pro Woche muss ein Arbeitseinsatz von mindestens zehn Stunden geleistet werden und Fernbleiben, auch entschuldigtes, z.B. bei Krankheit, muss nachgeholt werden.
+#### Art. 17* Gesuch <a id="art-17"></a>
 
-<sup>4</sup> Der gesamte Arbeitseinsatz muss innerhalb von neun Monaten erbracht werden.
+### 1 Das Gesuch des Verurteilten um Vollzug in Form der gemeinnützigen Arbeit enthält: a. Name der arbeitgebenden Institution; b. Art der gemeinnützigen Arbeit; c. Vollzugsbeginn und Arbeitszeit; d. Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen und die Verletzung der Arbeitspflicht der Fachstelle Justizvollzug zu melden.
 
-<sup>5</sup> Der Verurteilte hat die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich Arbeitsweg und Verpflegung, selbst zu tragen.
+### 2 Die Fachstelle Justizvollzug stellt ein Gesuchs- bzw. Vertragsformular zur Verfügung.
 
-### Art. 17 <a id="art-17"></a>
+#### Art. 18 Versicherung Der Kanton versichert die Verurteilten gegen Unfall bei und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende Institution getragen oder versichert sind. <a id="art-18"></a>
 
-Gesuch
+#### Art. 19 Widerruf <a id="art-19"></a>
 
-<sup>1</sup> Das Gesuch des Verurteilten um Vollzug in Form der gemeinnützigen Arbeit enthält: a. Name der arbeitgebenden Institution; b. Art der gemeinnützigen Arbeit; c. Vollzugsbeginn und Arbeitszeit; d. Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen und die Verletzung der Arbeitspflicht dem Strafvollzugsbeamten zu melden.
+### 1 Die Bewilligung wird widerrufen, wenn a. die Voraussetzungen zur Erteilung nicht mehr bestehen; b. die Fortsetzung der Arbeitsleistung für den Verurteilten oder den Arbeitgeber nicht mehr zumutbar ist; c. der Verurteilte auf die Weiterführung der gemeinnützigen Arbeit verzichtet; d. der Vollzug in Form von gemeinnütziger Arbeit missbraucht wird.
 
-<sup>2</sup> Die Polizeidirektion stellt ein Gesuchs- bzw. Vertragsformular zur Verfügung.
-
-### Art. 18 <a id="art-18"></a>
-
-Versicherung
-
-Der Kanton versichert die Verurteilten gegen Unfall bei und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende Institution getragen oder versichert sind.
-
-### Art. 19 <a id="art-19"></a>
-
-Widerruf
-
-<sup>1</sup> Die Bewilligung wird widerrufen, wenn a. die Voraussetzungen zur Erteilung nicht mehr bestehen; b. die Fortsetzung der Arbeitsleistung für den Verurteilten oder den Arbeitgeber nicht mehr zumutbar ist;
+### 2 In Fällen leichten Verschuldens des Verurteilten tritt anstelle des Widerrufs zunächst die förmliche Verwarnung.
 
 ## III F/5
 
-c. der Verurteilte auf die Weiterführung der gemeinnützigen Arbeit verzichtet; d. der Vollzug in Form von gemeinnütziger Arbeit missbraucht wird.
-
-<sup>2</sup> In Fällen leichten Verschuldens des Verurteilten tritt anstelle des Widerrufs zunächst die förmliche Verwarnung.
-
-<sup>3</sup> Erfolgt der Widerruf ohne grobes Verschulden des Verurteilten, so kann die Reststrafe in der Form der Halbgefangenschaft verbüsst werden, wenn die Voraussetzungen hiefür erfüllt sind.
+### 3 Erfolgt der Widerruf ohne grobes Verschulden des Verurteilten, so kann die Reststrafe in der Form der Halbgefangenschaft verbüsst werden, wenn die Voraussetzungen hierfür erfüllt sind.
 
 ## D. Schlussbestimmungen
 
-### Art. 20 <a id="art-20"></a>
+### Art. 20 Anwendung des Gefängnisreglementes Im Übrigen findet das Gefängnisreglement sinngemäss Anwendung. <a id="art-20"></a>
 
-Anwendung des Gefängnisreglementes
+### Art. 21* Diese Verordnung tritt am 1. Juli 1997 in Kraft und ersetzt diejenige vom <a id="art-21"></a>
 
-Im übrigen findet das Gefängnisreglement sinngemäss Anwendung.
-
-### Art. 21 <a id="art-21"></a>
-
-Diese Ausführungsbestimmungen treten am 1. Juli 1997 in Kraft und ersetzen diejenigen vom 25. September 1978.
+### 25. September 1978.
