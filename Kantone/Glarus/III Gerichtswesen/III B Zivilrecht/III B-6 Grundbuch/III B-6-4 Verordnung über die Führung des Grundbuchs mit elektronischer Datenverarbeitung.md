@@ -3,65 +3,75 @@ canton: "GL"
 nr: "III B/6/4"
 title: "Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.6.4"
-version_date: "2001-02-20"
+version_date: "2006-05-07"
 type: "Verordnung"
 adopted: "2000-10-31"
 in_force_since: "2001-02-20"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
 
-# III B/6/4
+Vom 31.10.2000 (Stand 07.05.2006)
 
-2002
+Der Regierungsrat,
 
-## Verordnung über die Führung des Grundbuchs mit elektronischer Datenverarbeitung
+gestützt auf Artikel 250 Absatz 3 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches,[^preamble-1]
 
-(Vom 31. Oktober 2000)
+beschliesst:
 
-## Der Regierungsrat, gestützt auf Artikel 250 Absatz 3 des Gesetzes vom 7. Mai 1911 über die Einführung des Schweizerischen Zivilgesetzbuches,[^der_regierungsrat-1]
+[^preamble-1]: GS [III B/1/1](https://gesetze.gl.ch/data/III-B.1.1/de)
 
-[^der_regierungsrat-1]: GS III B/1/1 7.5.2006–30/31
+## Art. 1 Zweck <a id="art-1"></a>
 
-## beschliesst:
+<sup>1</sup> Diese Verordnung regelt die Führung des Grundbuchs mit elektronischer Datenverarbeitung im Rahmen der bundesrechtlichen Bestimmungen.
 
-### Art. 1 Zweck Diese Verordnung regelt die Führung des Grundbuchs mit elektronischer Datenverarbeitung im Rahmen der bundesrechtlichen Bestimmungen. <a id="art-1"></a>
+## Art. 2 Datensicherheit und Datenschutz <a id="art-2"></a>
 
-### Art. 2 Datensicherheit und Datenschutz <a id="art-2"></a>
+<sup>1</sup> Das Grundbuchamt stellt die Daten des EDV-Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff.
 
-### 1 Das Grundbuchamt stellt die Daten des EDV-Grundbuchs durch geeignete technische Vorkehren sicher und schützt sie vor Zerstörung sowie vor unberechtigtem Zugriff.
+<sup>2</sup> Der Regierungsrat erlässt ein Konzept über Datensicherheit und Datenschutz.
 
-### 2 Der Regierungsrat erlässt ein Konzept über Datensicherheit und Datenschutz.
+## Art. 3 Zugriff im Abrufverfahren <a id="art-3"></a>
 
-#### Art. 3* Zugriff im Abrufverfahren <a id="art-3"></a>
+<sup>1</sup> Die Ingenieur-Geometer erhalten einen mittelbaren Zugriff auf die Daten des Hauptbuchs. Das Departement Volkswirtschaft und Inneres (Departement) kann ihnen einen direkten Zugriff gewähren. Der Zugriff bezieht sich auf folgende Daten:
 
-### 1 Die Ingenieur-Geometer erhalten einen mittelbaren Zugriff auf die Daten des Hauptbuchs. Das Departement für Volkswirtschaft und Inneres (Departement) kann ihnen einen direkten Zugriff gewähren. Der Zugriff bezieht sich auf folgende Daten: a. Angaben betreffend Name, Vorname, Geburtsdatum und Adresse der Grundeigentümer; b. Wertquoten bei Miteigentum und Stockwerkeigentum; c. Dienstbarkeiten mit Stichwort, ohne berechtigte Personen; d. Anmerkungen, ohne Wertangaben.
+- a. Angaben betreffend Name, Vorname, Geburtsdatum und Adresse der Grundeigentümer;
+- b. Wertquoten bei Miteigentum und Stockwerkeigentum;
+- c. Dienstbarkeiten mit Stichwort, ohne berechtigte Personen;
+- d. Anmerkungen, ohne Wertangaben.
 
-### 2 Die kantonalen Verwaltungsstellen, die Gemeinden sowie die Körperschaften und selbstständigen Anstalten des öffentlichen Rechts können auf Daten des Hauptbuchs, die sie zur Erfüllung ihrer Aufgaben benötigen, höchstens jedoch auf die Daten gemäss Absatz 1 Buchstaben a–d, einen mittelbaren oder direkten Zugriff erhalten, wobei ein entsprechender
+<sup>2</sup> Die kantonalen Verwaltungsstellen, die Gemeinden sowie die Körperschaften und selbstständigen Anstalten des öffentlichen Rechts können auf Daten des Hauptbuchs, die sie zur Erfüllung ihrer Aufgaben benötigen, höchstens jedoch auf die Daten gemäss Absatz 1 Buchstaben a–d, einen mittelbaren oder direkten Zugriff erhalten, wobei ein entsprechender Bedürfnisnachweis zu erbringen ist. Über die Art der Zugriffsberechtigung entscheidet das Departement.
 
-## III B/6/4
+<sup>3</sup> Bei Missbrauch der vom Grundbuchamt bezogenen Daten kann das Departement das Zugriffsrecht entziehen.
 
-Grundbuch, Führung mit EDV – V
+## Art. 4 Personendaten <a id="art-4"></a>
 
-## Bedürfnisnachweis zu erbringen ist. Über die Art der Zugriffsberechtigung entscheidet das Departement.
+<sup>1</sup> Im Hauptbuch darf nebst den bundesrechtlich vorgesehenen Personendaten auch der Allianzname geführt werden. Weitere Personendaten, die aus den Anmeldungsbelegen hervorgehen, dürfen in einem Hilfsregister elektronisch gespeichert werden.
 
-### 3 Bei Missbrauch der vom Grundbuchamt bezogenen Daten kann das Departement das Zugriffsrecht entziehen.
+## Art. 5 Aufnahme von Grundstücken <a id="art-5"></a>
 
-#### Art. 4 Personendaten Im Hauptbuch darf nebst den bundesrechtlich vorgesehenen Personendaten auch der Allianzname geführt werden. Weitere Personendaten, die aus den Anmeldungsbelegen hervorgehen, dürfen in einem Hilfsregister elektronisch gespeichert werden. <a id="art-4"></a>
+<sup>1</sup> Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins EDV-Grundbuch aufgenommen werden.
 
-#### Art. 5 Aufnahme von Grundstücken Miteigentumsanteile von Ehegatten sowie Autoabstellplätze im Miteigentum und dergleichen können ohne Verselbstständigung der Anteile ins EDV- Grundbuch aufgenommen werden. <a id="art-5"></a>
+## Art. 6 Dienstbarkeiten <a id="art-6"></a>
 
-#### Art. 6 Dienstbarkeiten Bei der Übernahme der Daten von Dienstbarkeiten ins EDV-Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst. <a id="art-6"></a>
+<sup>1</sup> Bei der Übernahme der Daten von Dienstbarkeiten ins EDV-Grundbuch werden die Stichwörter den Bedürfnissen der elektronischen Datenverarbeitung angepasst.
 
-#### Art. 7 Übergang zum EDV-Grundbuch Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mit elektronischer Datenverarbeitung, wenn das vom Kanton gewählte EDV-Programm Gewähr für fachgerechte Anwendung des EDV- Grundbuchs sowie Datensicherheit und Datenschutz bietet. <a id="art-7"></a>
+## Art. 7 Übergang zum EDV-Grundbuch <a id="art-7"></a>
 
-#### Art. 8 Inkrafttreten Diese Verordnung tritt mit der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.[^art_8-1] <a id="art-8"></a>
+<sup>1</sup> Der Regierungsrat bewilligt dem Grundbuchamt die Führung des Grundbuchs mit elektronischer Datenverarbeitung, wenn das vom Kanton gewählte EDV-Programm Gewähr für fachgerechte Anwendung des EDV-Grundbuchs sowie Datensicherheit und Datenschutz bietet.
 
-[^art_8-1]: Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 20. Februar
+## Art. 8 Inkrafttreten <a id="art-8"></a>
 
-Änderung der Verordnung:
+<sup>1</sup> Diese Verordnung tritt mit der Genehmigung durch das Eidgenössische Justiz- und Polizeidepartement in Kraft.[^art_8-1]
 
-RR 21. März 2006 (SBE Bd. 9 Heft 6)
+[^art_8-1]: Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 20. Februar 2001
 
-Art. 3 in Kraft ab Landsgemeinde 2006
+SBE VII/8 355
+
+## Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 31.10.2000 | 20.02.2001 | Erlass | Erstfassung | SBE VII/8 355 |
+| 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 342 |
