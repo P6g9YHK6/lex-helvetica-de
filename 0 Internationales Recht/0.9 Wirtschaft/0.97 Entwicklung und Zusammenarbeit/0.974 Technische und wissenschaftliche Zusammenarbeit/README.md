@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Bereiche
 
@@ -35,6 +35,7 @@
 | [0.974.228.5](0.974.228.5%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Costa%20Rica%20%281971%29.md) | Abkommen vom 17. November 1971 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Costa Rica |  | 1972-09-04 | 1972-09-04 ([AS 1972 3101](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
 | [0.974.232.3](0.974.232.3%20Rahmenabkommen%20mit%20der%20Regierung%20der%20Republik%20El%20Salvador%20%281999%29.md) | Rahmenabkommen vom 23. Juli 1999 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik El Salvador |  | 1999-10-14 | 1999-10-14 ([AS 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Republik%20Ekuador%20%281969%29.md) | Abkommen vom 4. Juli 1969 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Ekuador |  | 1970-01-02 | 1977-11-25 ([AS 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
+| [0.974.236.0](0.974.236.0%20Abkommen%20mit%20der%20Regierung%20Georgiens%20%C3%BCber%20die%20technische%2C%20finanzielle%20und%20humanit%C3%A4re%E2%80%A6%20%282005%29.md) | Abkommen vom 17. Januar 2005 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung Georgiens über die technische, finanzielle und humanitäre Zusammenarbeit |  | 2006-05-10 | 2006-05-10 ([AS 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
 | [0.974.241.4](0.974.241.4%20Abkommen%20%C3%BCber%20die%20technische%20Zusammenarbeit%20mit%20der%20Republik%20Honduras%20%281978%29.md) | Abkommen vom 7. Dezember 1978 über die technische Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Republik Honduras |  | 1978-12-07 | 1978-12-07 ([AS 1979 1312](https://fedlex.data.admin.ch/eli/oc/1979/1312_1312_1312)) |
 | [0.974.242.3](0.974.242.3%20Abkommen%20%C3%BCber%20die%20technische%20und%20wissenschaftliche%20Zusammenarbeit%20mit%20der%20Regierung%20Indiens%20%281966%29.md) | Abkommen vom 27. September 1966 über die technische und wissenschaftliche Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft und der Regierung Indiens |  | 1966-09-27 | 1966-09-27 ([AS 1966 1517](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Indien%20%C3%BCber%20die%20wissenschaftliche%20und%20technologische%E2%80%A6%20%282003%29.md) | Abkommen vom 10. November 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Indien über die wissenschaftliche und technologische Zusammenarbeit |  | 2004-09-08 | 2004-09-08 ([AS 2005 1009](https://fedlex.data.admin.ch/eli/oc/2005/120)) |
