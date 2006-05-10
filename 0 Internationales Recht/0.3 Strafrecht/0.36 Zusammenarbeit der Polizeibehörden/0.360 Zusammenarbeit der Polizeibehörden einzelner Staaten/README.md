@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [0.360.454.1](0.360.454.1%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Zusammenarbeit%20der%20Polizei-%20und%20Zollbeh%C3%B6rden%20%281998%29.md) | Abkommen vom 10. September 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden |  | 2000-05-01 | 2000-05-01 ([AS 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.360.454.11](0.360.454.11%20Protokoll%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Errichtung%20gemeinsamer%20Zentren%20f%C3%BCr%20Polizei%E2%80%A6%20%282002%29.md) | Protokoll vom 17. September 2002 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit |  | 2004-02-01 | 2004-02-01 ([AS 2004 1133](https://fedlex.data.admin.ch/eli/oc/2004/132)) |
 | [0.360.514.1](0.360.514.1%20Vertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%20im%20Rahmen%20der%20schweizerischen%E2%80%A6%20%282004%29.md) | Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage) |  | 2006-05-01 | 2006-05-01 ([AS 2006 2031](https://fedlex.data.admin.ch/eli/oc/2006/322)) |
+| [0.360.691.1](0.360.691.1%20Abkommen%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%20der%20Kriminalit%C3%A4t%20%282004%29.md) | Abkommen vom 27. Juli 2004 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über die Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2006-05-11 | 2006-05-11 ([AS 2006 3055](https://fedlex.data.admin.ch/eli/oc/2006/477)) |
