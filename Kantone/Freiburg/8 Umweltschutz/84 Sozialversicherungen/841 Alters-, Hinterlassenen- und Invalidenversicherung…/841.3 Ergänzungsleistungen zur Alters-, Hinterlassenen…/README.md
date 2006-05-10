@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [841.3.11](841.3.11%20Ausf%C3%BChrungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%28AVEL%29.md) | Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970 | AVEL | 1971-01-01 | 2006-01-01 ([FR 2005_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2343/pdf_file)) |
 | [841.3.12](841.3.12%20Verordnung%20%C3%BCber%20die%20massgebenden%20Betr%C3%A4ge%20f%C3%BCr%20den%20Bezug%20von%20Erg%C3%A4nzungsleistungen%20zur%20Alters%E2%80%A6.md) | Verordnung über die massgebenden Beträge für den Bezug von Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung |  | 2005-01-01 | 2005-01-01 |
 | [841.3.22](841.3.22%20Verordnung%20%C3%BCber%20die%20Stelle%20f%C3%BCr%20die%20Festlegung%20der%20bei%20den%20Erg%C3%A4nzungsleistungen%20verg%C3%BCteten%20Pflege%E2%80%A6.md) | Verordnung über die Stelle für die Festlegung der bei den Ergänzungsleistungen vergüteten Pflege und Betreuung |  | 2004-11-01 | 2004-11-01 |
+| [841.3.62](841.3.62%20Gemeindebeitr%C3%A4ge%20an%20die%20finanziellen%20Lasten%20der%20AHV.md) | Gemeindebeiträge an die finanziellen Lasten der AHV |  | 2006-05-11 | 2006-05-11 |

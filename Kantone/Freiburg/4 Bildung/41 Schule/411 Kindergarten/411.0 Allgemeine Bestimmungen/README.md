@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [411.0.4](411.0.4%20Gesetz%20betreffend%20die%20%C3%9Cbernahme%20bestimmter%20Schulkosten.md) | Gesetz betreffend die Übernahme bestimmter Schulkosten |  | 2003-09-01 | 2003-09-01 |
 | [411.0.5](411.0.5%20Dekret%20%C3%BCber%20die%20Finanzierung%20und%20den%20Betrieb%20der%20Anschlussklassen%20und%20der%20schulinternen%20Massnahmen.md) | Dekret über die Finanzierung und den Betrieb der Anschlussklassen und der schulinternen Massnahmen |  | 2006-01-01 | 2006-01-01 |
 | [411.0.71](411.0.71%20Beschluss%20%C3%BCber%20die%20Verkehrserziehung%20in%20der%20Schule.md) | Beschluss über die Verkehrserziehung in der Schule |  | 1996-07-01 | 2004-01-01 ([FR 2003_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2977/pdf_file)) |
+| [411.0.81](411.0.81%20Schul%C3%A4rztliche%20Betreuung.md) | Schulärztliche Betreuung |  | 2006-05-11 | 2006-05-11 |

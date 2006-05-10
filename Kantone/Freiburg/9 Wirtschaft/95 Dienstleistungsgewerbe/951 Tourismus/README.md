@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [951.1](951.1%20Gesetz%20%C3%BCber%20den%20Tourismus%20%28TG%29.md) | Gesetz über den Tourismus | TG | 2006-01-01 | 2006-01-01 ([FR 2005_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2261/pdf_file)) |
 | [951.11](951.11%20Reglement%20%C3%BCber%20den%20Tourismus%20%28TR%29.md) | Reglement über den Tourismus | TR | 2006-01-01 | 2006-01-01 ([FR 2006_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1209/pdf_file)) |
 | [951.16](951.16%20Verordnung%20%C3%BCber%20die%20%C3%B6rtlichen%20Aufenthaltstaxen%20%28%C3%96ATV%29.md) | Verordnung über die örtlichen Aufenthaltstaxen | ÖATV | 2005-01-01 | 2005-01-01 |
+| [951.31](951.31%20Fremdenverkehrsorte%20gem%C3%A4ss%20der%20Gesetzgebung%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%E2%80%A6.md) | Fremdenverkehrsorte gemäss der Gesetzgebung über den Erwerb von Grundstücken durch Personen im Ausland |  | 2006-05-11 | 2006-05-11 |
