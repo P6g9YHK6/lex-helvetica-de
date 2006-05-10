@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.972.0](0.972.0%20Vereinbarung%20%C3%BCber%20die%20Errichtung%20des%20Internationalen%20Fonds%20f%C3%BCr%20landwirtschaftliche%20Entwicklung%20%281976%29.md) | Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen) |  | 1977-11-30 | 2006-02-16 ([AS 2025 64](https://fedlex.data.admin.ch/eli/oc/2025/64)) |
 | [0.972.1](0.972.1%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Europ%C3%A4ischen%20Bank%20f%C3%BCr%20Wiederaufbau%20und%20Entwicklung%20%281990%29.md) | Übereinkommen vom 29. Mai 1990 zur Errichtung der Europäischen Bank für Wiederaufbau und Entwicklung (mit Anlagen und Brief) |  | 1991-03-29 | 2006-05-10 ([AS 2006 3361](https://fedlex.data.admin.ch/eli/oc/2006/530)) |
+| [0.972.2](0.972.2%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Errichtung%20der%20Asiatischen%20Entwicklungsbank%20%281965%29.md) | Übereinkommen vom 4. Dezember 1965 über die Errichtung der Asiatischen Entwicklungsbank |  | 1967-12-31 | 2006-05-11 ([AS 1971 858](https://fedlex.data.admin.ch/eli/oc/1971/858_859_860)) |
 | [0.972.31](0.972.31%20%C3%9Cbereinkommen%20zur%20Errichtung%20der%20Afrikanischen%20Entwicklungsbank%2C%20abgeschlossen%20in%20Khartum%20am%204.%E2%80%A6%20%281982%29.md) | Übereinkommen vom 7. Mai 1982 zur Errichtung der Afrikanischen Entwicklungsbank, abgeschlossen in Khartum am 4. August 1963, abgeändert durch die vom Gouverneursrat am 17. Mai 1979 angenommene Resolution 05-79 (mit Anhängen) |  | 1982-12-30 | 2002-07-05 ([AS 2007 4777](https://fedlex.data.admin.ch/eli/oc/2007/683)) |
 | [0.972.32](0.972.32%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Errichtung%20des%20Afrikanischen%20Entwicklungsfonds%20%281972%29.md) | Übereinkommen vom 29. November 1972 über die Errichtung des Afrikanischen Entwicklungsfonds (mit Anhängen) |  | 1973-06-30 | 1973-06-30 ([AS 1973 1138](https://fedlex.data.admin.ch/eli/oc/1973/1138_1138_1138)) |
 | [0.972.321](0.972.321%20Abkommen%20mit%20dem%20Afrikanischen%20Entwicklungsfonds%20%C3%BCber%20die%20Errichtung%E2%80%A6%20%28mit%20Briefwechsel%29.md) | Abkommen vom 17. September 1974 zwischen der Regierung der Schweizerischen Eidgenossenschaft und dem Afrikanischen Entwicklungsfonds über die  Errichtung des Schweizerischen Spezialfonds für Afrika (mit Briefwechsel) |  | 1975-10-03 | 1975-10-03 ([AS 1975 1978](https://fedlex.data.admin.ch/eli/oc/1975/1978_1978_1978)) |
