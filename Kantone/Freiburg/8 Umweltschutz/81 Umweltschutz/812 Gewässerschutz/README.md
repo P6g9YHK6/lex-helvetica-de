@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [812.12](812.12%20Beschluss%20%C3%BCber%20die%20Revision%2C%20die%20Instandstellung%20und%20die%20Ausserbetriebsetzung%20von%20Anlagen%E2%80%A6.md) | Beschluss über die Revision, die Instandstellung und die Ausserbetriebsetzung von Anlagen für die Lagerung, den Umschlag und die Beförderung sowie die Herstellung, die Aufbereitung und die Verwertung von wassergefährdenden Flüssigkeiten |  | 2003-01-01 | 2003-01-01 |
 | [812.18](812.18%20Beschluss%20%C3%BCber%20die%20Verringerung%20der%20Nitratbelastung%20aus%20der%20landwirtschaftlichen%E2%80%A6.md) | Beschluss über die Verringerung der Nitratbelastung aus der landwirtschaftlichen Bodenbewirtschaftung |  | 2003-01-01 | 2003-01-01 |
 | [812.19](812.19%20Beschluss%20%C3%BCber%20die%20Lagerung%20von%20Hofd%C3%BCnger.md) | Beschluss über die Lagerung von Hofdünger |  | 2003-01-01 | 2003-01-01 |
+| [812.71](812.71%20Ben%C3%BCtzung%20der%20Kanalisationen%20der%20Kantonsstrassen%20f%C3%BCr%20die%20Abw%C3%A4sserableitung.md) | Benützung der Kanalisationen der Kantonsstrassen für die Abwässerableitung |  | 2006-05-11 | 2006-05-11 |
