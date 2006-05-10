@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [214.2.1](214.2.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20das%20b%C3%A4uerliche%20Bodenrecht%20%28AGBGBB%29.md) | Ausführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht | AGBGBB | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [214.2.4](214.2.4%20Steuer%20zum%20Ausgleich%20der%20Verminderung%20des%20Kulturlandes.md) | Steuer zum Ausgleich der Verminderung des Kulturlandes |  | 2006-05-11 | 2006-05-11 |
