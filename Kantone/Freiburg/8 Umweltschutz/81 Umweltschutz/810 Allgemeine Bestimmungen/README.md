@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -19,4 +19,5 @@
 | [810.42](810.42%20Beschluss%20betreffend%20die%20Interventionskosten%20bei%20Katastrophen%20und%20Verunreinigungen%20durch%E2%80%A6.md) | Beschluss betreffend die Interventionskosten bei Katastrophen und Verunreinigungen durch Kohlenwasserstoffe oder andere verunreinigende Flüssigkeiten |  | 2003-01-01 | 2003-01-01 |
 | [810.43](810.43%20Beschluss%20betreffend%20die%20Verteilung%20der%20Betriebskosten%20der%20Alarmzentrale%20und%20der%20%C3%96lwehrst%C3%BCtzpunkte%E2%80%A6.md) | Beschluss betreffend die Verteilung der Betriebskosten der Alarmzentrale und der Ölwehrstützpunkte für Katastrophenfälle und Gewässerverschmutzung |  | 2003-01-01 | 2003-01-01 |
 | [810.44](810.44%20Beschluss%20%C3%BCber%20die%20Bezeichnung%20der%20St%C3%BCtzpunkte%20f%C3%BCr%20den%20Fall%20atomarer%20oder%20chemischer%20Katastrophen%E2%80%A6.md) | Beschluss über die Bezeichnung der Stützpunkte für den Fall atomarer oder chemischer Katastrophen und die Verteilung der Kosten |  | 1996-07-01 | 1996-07-01 |
+| [810.45](810.45%20Bek%C3%A4mpfung%20von%20Verunreinigungen%20durch%20Kohlenwasserstoffe%20auf%20den%20Nationalstrassen.md) | Bekämpfung von Verunreinigungen durch Kohlenwasserstoffe auf den Nationalstrassen |  | 2006-05-12 | 2006-05-12 |
 | [810.46](810.46%20Verordnung%20%C3%BCber%20die%20Einsatzkosten%20bei%20Verschmutzungen.md) | Verordnung über die Einsatzkosten bei Verschmutzungen |  | 2003-01-01 | 2003-01-01 |
