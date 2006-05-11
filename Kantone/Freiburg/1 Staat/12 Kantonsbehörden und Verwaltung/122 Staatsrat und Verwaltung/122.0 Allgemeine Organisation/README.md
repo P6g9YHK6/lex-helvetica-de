@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [122.0.51](122.0.51%20Verordnung%20%C3%BCber%20die%20Information%20%C3%BCber%20die%20T%C3%A4tigkeit%20des%20Staatsrats%20und%20der%20Kantonsverwaltung%20%28InfoV%29.md) | Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung | InfoV | 2006-01-01 | 2006-01-01 |
 | [122.0.52](122.0.52%20Verordnung%20%C3%BCber%20die%20Websites%20des%20Staates.md) | Verordnung über die Websites des Staates |  | 2005-07-01 | 2005-07-01 |
 | [122.0.61](122.0.61%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20der%20Kommissionen%20des%20Staates%20%28KomR%29.md) | Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates | KomR | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
+| [122.0.62](122.0.62%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Kommissionen%20der%20Staatsverwaltung.md) | Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung |  | 2006-05-12 | 2006-05-12 |
