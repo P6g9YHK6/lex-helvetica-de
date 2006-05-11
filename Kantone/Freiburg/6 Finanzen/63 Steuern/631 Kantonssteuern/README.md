@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [631.411](631.411%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20von%20Berufskosten%20bei%20unselbstst%C3%A4ndiger%20Erwerbst%C3%A4tigkeit.md) | Verordnung FIND über den Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit |  | 2001-01-01 | 2001-01-01 |
 | [631.421](631.421%20Verordnung%20FIND%20%C3%BCber%20den%20Abzug%20der%20Kosten%20von%20Liegenschaften%20des%20Privatverm%C3%B6gens%E2%80%A6.md) | Verordnung FIND über den Abzug der Kosten von Liegenschaften des Privatvermögens und der dem Energiesparen und dem Umweltschutz dienenden Investitionen |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 112 / d 114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9557/pdf_file)) |
 | [631.48](631.48%20Verordnung%20%C3%BCber%20den%20Abzug%20der%20Kranken-%20und%20Unfallversicherungspr%C3%A4mien.md) | Verordnung über den Abzug der Kranken- und Unfallversicherungsprämien |  | 2006-01-01 | 2006-01-01 |
+| [631.8](631.8%20Steuerbeg%C3%BCnstigungen%20f%C3%BCr%20die%20Bildung%20von%20Arbeitsbeschaffungsreserven.md) | Steuerbegünstigungen für die Bildung von Arbeitsbeschaffungsreserven |  | 2006-05-12 | 2006-05-12 |

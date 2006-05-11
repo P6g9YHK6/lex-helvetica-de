@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [122.70.72](122.70.72%20Verordnung%20%C3%BCber%20Massnahmen%20f%C3%BCr%20mehr%20Praktikumspl%C3%A4tze%20in%20der%20Kantonsverwaltung%E2%80%A6.md) | Verordnung über Massnahmen für mehr Praktikumsplätze in der Kantonsverwaltung und für die Integration von jungen Stellensuchenden in die Arbeitswelt |  | 2005-02-01 | 2005-02-01 ([FR 2005_007](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1923/pdf_file)) |
 | [122.70.81](122.70.81%20Verordnung%20%C3%BCber%20die%20F%C3%B6rderung%20der%20freiwilligen%20Pensionierung%20des%20Staatspersonals.md) | Verordnung über die Förderung der freiwilligen Pensionierung des Staatspersonals |  | 2004-01-01 | 2004-01-01 |
 | [122.70.82](122.70.82%20Beschluss%20%C3%BCber%20Beitr%C3%A4ge%20an%20Programme%20zur%20F%C3%B6rderung%20der%20freiwilligen%20Pensionierung%20in%20den%20vom%20Staat%E2%80%A6.md) | Beschluss über Beiträge an Programme zur Förderung der freiwilligen Pensionierung in den vom Staat subventionierten Institutionen |  | 2003-01-01 | 2003-01-01 |
+| [122.70.9](122.70.9%20Besondere%20Bestimmungen%20f%C3%BCr%20das%20Personal%20gewisser%20Dienstzweige%20und%20Anstalten%2C%20siehe%E2%80%A6.md) | Besondere Bestimmungen für das Personal gewisser Dienstzweige und Anstalten, siehe die entsprechenden Teile |  | 2006-05-12 | 2006-05-12 |
