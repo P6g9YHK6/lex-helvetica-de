@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,5 @@
 | [785.13](785.13%20Beschluss%20%C3%BCber%20die%20Schifffahrt%20auf%20den%20Fl%C3%BCssen%20und%20Kan%C3%A4len.md) | Beschluss über die Schifffahrt auf den Flüssen und Kanälen |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 898 / d 913](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9947/pdf_file)) |
 | [785.16](785.16%20Beschluss%20%C3%BCber%20die%20Schifffahrtsgeb%C3%BChren.md) | Beschluss über die Schifffahrtsgebühren |  | 1991-10-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [785.21](785.21%20Beschluss%20betreffend%20Beschr%C3%A4nkung%20bzw.%20Verbot%20der%20Schifffahrt%20auf%20gewissen%20Seen.md) | Beschluss betreffend Beschränkung bzw. Verbot der Schifffahrt auf gewissen Seen |  | 1981-04-01 | 2006-01-01 ([FR 2005_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2273/pdf_file)) |
+| [785.22](785.22%20Schifffahrt%20auf%20dem%20Lac%20des%20Joncs.md) | Schifffahrt auf dem Lac des Joncs |  | 2006-05-12 | 2006-05-12 |
+| [785.4](785.4%20Amt%20f%C3%BCr%20Strassenverkehr%20und%20Schifffahrt.md) | Amt für Strassenverkehr und Schifffahrt |  | 2006-05-12 | 2006-05-12 |
