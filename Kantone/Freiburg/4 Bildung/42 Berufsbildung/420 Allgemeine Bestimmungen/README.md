@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,8 @@
 | [420.18](420.18%20Beschluss%20%C3%BCber%20das%20Schulgeld%20und%20die%20Pr%C3%BCfungsgeb%C3%BChren%20f%C3%BCr%20den%20Besuch%20von%20Berufsmaturit%C3%A4tsklassen%E2%80%A6.md) | Beschluss über das Schulgeld und die Prüfungsgebühren für den Besuch von Berufsmaturitätsklassen durch Schüler mit Lehrabschluss |  | 2004-09-01 | 2004-09-01 |
 | [420.24](420.24%20Reglement%20f%C3%BCr%20das%20Lehrpersonal%2C%20das%20der%20Volkswirtschafts-%20und%20Berufsbildungsdirektion%E2%80%A6%20%28LPR%20VWBD%29.md) | Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht | LPR VWBD | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [420.4](420.4%20Berufsberatung.md) | Berufsberatung |  | 2006-05-11 | 2006-05-11 |
+| [420.5](420.5%20Regionales%20Schulabkommen%20%C3%BCber%20die%20gegenseitige%20Aufnahme%20von%20Auszubildenden.md) | Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden |  | 2006-05-12 | 2006-05-12 |
 | [420.6](420.6%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Anerkennung von Ausbildungsabschlüssen |  | 2006-05-11 | 2006-05-11 |
+| [420.71](420.71%20Verkehrserziehung%20in%20der%20Schule.md) | Verkehrserziehung in der Schule |  | 2006-05-12 | 2006-05-12 |
 | [420.8](420.8%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Beitr%C3%A4ge%E2%80%A6%20%28Berufsfachschulvereinbarung%2C%20BFSV%29.md) | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung | Berufsfachschulvereinbarung, BFSV | 2002-08-01 | 2002-08-01 |
 | [420.9](420.9%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20an%20die%20Bildungsg%C3%A4nge%20der%20h%C3%B6heren%20Fachschulen%20%28HFSV%29.md) | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | HFSV | 2004-06-01 | 2004-06-01 |
