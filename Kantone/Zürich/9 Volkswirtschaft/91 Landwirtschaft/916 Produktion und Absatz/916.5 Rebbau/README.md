@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [916.51](916.51%20Verordnung%20%C3%BCber%20den%20Rebbau.md) | Verordnung über den Rebbau |  | 1980-10-01 | 1980-10-01 |
+| [916.51](916.51%20Verordnung%20%C3%BCber%20den%20Rebbau.md) | Verordnung über den Rebbau |  | 1980-10-01 | 2006-05-15 |
