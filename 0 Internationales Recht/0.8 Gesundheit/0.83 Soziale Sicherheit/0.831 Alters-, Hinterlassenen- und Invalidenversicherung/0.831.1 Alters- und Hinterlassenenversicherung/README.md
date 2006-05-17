@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.831.102](0.831.102%20%C3%9Cbereinkommen%20Nr.%20102%20%C3%BCber%20die%20Mindestnormen%20der%20Sozialen%20Sicherheit%20%281952%29.md) | Übereinkommen Nr. 102 vom 28. Juni 1952 über die Mindestnormen der Sozialen Sicherheit (mit Anhang) |  | 1978-10-18 | 2002-01-21 ([AS 2002 2661](https://fedlex.data.admin.ch/eli/oc/2002/367)) |
 | [0.831.104](0.831.104%20Europ%C3%A4ische%20Ordnung%20der%20Sozialen%20Sicherheit%20%281964%29.md) | Europäische Ordnung der Sozialen Sicherheit vom 16. April 1964 (mit Anlage und Beilagen) |  | 1978-09-17 | 2004-08-27 ([AS 1978 1491](https://fedlex.data.admin.ch/eli/oc/1978/1491_1491_1491)) |
+| [0.831.105](0.831.105%20%C3%9Cbereinkommen%20Nr.%20128%20%C3%BCber%20Leistungen%20bei%20Invalidit%C3%A4t%20und%20Alter%20und%20an%20Hinterbliebene%20%281967%29.md) | Übereinkommen Nr. 128 vom 29. Juni 1967 über Leistungen bei Invalidität und Alter und an Hinterbliebene (mit Anhang) |  | 1978-09-13 | 2006-05-18 ([AS 1978 1491](https://fedlex.data.admin.ch/eli/oc/1978/1491_1491_1491)) |
 | [0.831.107](0.831.107%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Soziale%20Sicherheit%20der%20Rheinschiffer%2C%20angenommen%20von%20der%20mit%20der%20Revision%E2%80%A6%20%281979%29.md) | Übereinkommen vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer, angenommen von der mit der Revision des revidierten Abkommen vom 13. Februar 1961 über die Soziale Sicherheit der Rheinschiffer beauftragten Regierungskonferenz (mit Anhängen) |  | 1987-12-01 | 1993-04-14 ([AS 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Verwaltungsvereinbarung%20zur%20Durchf%C3%BChrung%20des%20%C3%9Cbereinkommens%20%C3%BCber%20die%20Soziale%20Sicherheit%E2%80%A6%20%281987%29.md) | Verwaltungsvereinbarung vom 26. November 1987 zur Durchführung des Übereinkommens vom 30. November 1979 über die Soziale Sicherheit der Rheinschiffer (mit Anhängen) |  | 1987-12-01 | 1987-12-01 ([AS 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20den%20sozialen%20Schutz%20der%20Landwirte%20%281974%29.md) | Europäisches Übereinkommen vom 6. Mai 1974 über den sozialen Schutz der Landwirte (mit Anhang) |  | 1977-06-17 | 1989-07-01 ([AS 1975 2240](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
