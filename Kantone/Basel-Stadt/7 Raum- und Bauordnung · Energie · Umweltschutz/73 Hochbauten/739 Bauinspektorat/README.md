@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [739.500](739.500%20Verordnung%20betreffend%20die%20Ausleihe%20von%20Bauakten.md) | Verordnung betreffend die Ausleihe von Bauakten |  | 2004-11-28 | 2004-11-28 |
+| [739.500](739.500%20Verordnung%20betreffend%20die%20Ausleihe%20von%20Bauakten.md) | Verordnung betreffend die Ausleihe von Bauakten |  | 2004-11-28 | 2006-05-21 |
