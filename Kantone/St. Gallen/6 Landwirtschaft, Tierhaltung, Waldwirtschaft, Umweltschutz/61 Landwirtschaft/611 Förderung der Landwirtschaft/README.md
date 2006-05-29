@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,7 +18,5 @@
 | [611.25](611.25%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2005-05-22 | 2005-05-22 |
 | [611.251](611.251%20Konkordat%20betreffend%20die%20Schweizerische%20Hochschule%20f%C3%BCr%20Landwirtschaft.md) | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft |  | 2006-01-01 | 2006-01-01 |
 | [611.253](611.253%20Reglement%20f%C3%BCr%20die%20Aufnahme%20ins%20Schweizerische%20Landwirtschaftliche%20Technikum.md) | Reglement für die Aufnahme ins Schweizerische Landwirtschaftliche Technikum |  | 1965-12-17 | 1965-12-17 |
-| [611.26](611.26%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zum%20Konkordat%20betreffend%20Technikum%20f%C3%BCr%20Obst-%2C%20Wein%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zum Konkordat betreffend Technikum für Obst-, Wein- und Gartenbau in Wädenswil |  | 2000-07-01 | 2000-07-01 |
-| [611.261](611.261%20Konkordat%20betreffend%20Hochschule%20und%20Berufsbildungszentrum%20W%C3%A4denswil.md) | Konkordat betreffend Hochschule und Berufsbildungszentrum Wädenswil |  | 2002-09-24 | 2002-09-24 |
 | [611.30](611.30%20Grossratsbeschluss%20%C3%BCber%20die%20Finanzierung%20der%20Zinsverbilligung%20f%C3%BCr%20Darlehen%20an%20Landwirte.md) | Grossratsbeschluss über die Finanzierung der Zinsverbilligung für Darlehen an Landwirte |  | 1995-03-01 | 1995-03-01 |
 | [611.31](611.31%20Verordnung%20zum%20Grossratsbeschluss%20%C3%BCber%20die%20Finanzierung%20der%20Zinsverbilligung%20f%C3%BCr%20Darlehen%E2%80%A6.md) | Verordnung zum Grossratsbeschluss über die Finanzierung der Zinsverbilligung für Darlehen an Landwirte |  | 1995-03-01 | 1995-03-01 |
