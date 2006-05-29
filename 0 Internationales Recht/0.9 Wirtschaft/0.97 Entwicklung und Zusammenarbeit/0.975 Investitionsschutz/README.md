@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 82](https://img.shields.io/badge/Erlasse-82-A3261F)
+![Erlasse: 83](https://img.shields.io/badge/Erlasse-83-A3261F)
 
 ## Erlasse
 
@@ -28,6 +28,7 @@
 | [0.975.229.1](0.975.229.1%20Abkommen%20mit%20der%20Republik%20Kroatien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281996%29.md) | Abkommen vom 30. Oktober 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kroatien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1997-06-17 | 1997-06-17 ([AS 2002 537](https://fedlex.data.admin.ch/eli/oc/2002/120)) |
 | [0.975.229.4](0.975.229.4%20Abkommen%20mit%20der%20Republik%20Kuba%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%281996%29.md) | Abkommen vom 28. Juni 1996 zwischen der Schweizerischen Eidgenossenschaft und der Republik Kuba über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1997-11-07 | 1997-11-07 ([AS 1999 2135](https://fedlex.data.admin.ch/eli/oc/1999/333)) |
 | [0.975.231.6](0.975.231.6%20Abkommen%20mit%20der%20Republik%20Dschibuti%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282001%29.md) | Abkommen vom 4. Februar 2001 zwischen der Schweizerischen Eidgenossenschaft und der Republik Dschibuti über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2001-06-10 | 2001-06-10 ([AS 2006 1925](https://fedlex.data.admin.ch/eli/oc/2006/300)) |
+| [0.975.231.8](0.975.231.8%20Abkommen%20mit%20der%20Dominikanischen%20Republik%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20Schutz%20von%20Investitionen%20%282004%29.md) | Abkommen vom 27. Januar 2004 zwischen der Schweizerischen Eidgenossenschaft und der Dominikanischen Republik über die Förderung und den Schutz von Investitionen |  | 2006-05-30 | 2006-05-30 ([AS 2006 3915](https://fedlex.data.admin.ch/eli/oc/2006/585)) |
 | [0.975.232.3](0.975.232.3%20Abkommen%20mit%20der%20Republik%20El%20Salvador%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 8. Dezember 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik El Salvador über die Förderung und den gegenseitigen Schutz von Investitionen (mit Prot.) |  | 1996-09-16 | 1996-09-16 ([AS 1998 2647](https://fedlex.data.admin.ch/eli/oc/1998/2647_2647_2647)) |
 | [0.975.232.5](0.975.232.5%20Abkommen%20mit%20der%20Regierung%20der%20Vereinigten%20Arabischen%20Emirate%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%281998%29.md) | Abkommen vom 3. November 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Vereinigten Arabischen Emirate über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1999-08-16 | 1999-08-16 ([AS 2002 33](https://fedlex.data.admin.ch/eli/oc/2002/8)) |
 | [0.975.233.4](0.975.233.4%20Abkommen%20mit%20der%20Republik%20Estland%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281992%29.md) | Abkommen vom 21. Dezember 1992 zwischen der Schweizerischen Eidgenossenschaft und der Republik Estland über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1993-08-18 | 1993-08-18 ([AS 1996 1787](https://fedlex.data.admin.ch/eli/oc/1996/1787_1787_1787)) |
