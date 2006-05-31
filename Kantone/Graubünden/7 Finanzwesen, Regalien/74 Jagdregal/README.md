@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [740.000](740.000%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Wildschutz%20im%20Kanton%20Graub%C3%BCnden%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Wildschutz im Kanton Graubünden | Jagdgesetz | 2006-06-01 | 2006-06-01 |
 | [740.010](740.010%20Kantonale%20Jagdverordnung%20%28KJV%29.md) | Kantonale Jagdverordnung | KJV | 2003-12-01 | 2003-12-01 |
 | [740.020](740.020%20Ausf%C3%BChrungsbestimmungen%20zum%20kantonalen%20Jagdgesetz%20%28RJV%29.md) | Ausführungsbestimmungen zum kantonalen Jagdgesetz | RJV | 2005-01-01 | 2005-01-01 |
 | [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2004-09-01 |
