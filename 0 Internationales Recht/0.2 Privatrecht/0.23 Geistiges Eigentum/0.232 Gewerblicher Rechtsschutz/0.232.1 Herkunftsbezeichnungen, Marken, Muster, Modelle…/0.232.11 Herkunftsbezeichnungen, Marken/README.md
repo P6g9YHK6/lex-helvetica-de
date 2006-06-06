@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [0.232.111.11](0.232.111.11%20Madrider%20%C3%9Cbereinkunft%20betreffend%20das%20Verbot%20falscher%20Herkunftsbezeichnungen%20auf%20Waren%2C%20revidiert%E2%80%A6%20%281925%29.md) | Madrider Übereinkunft betreffend das Verbot falscher Herkunftsbezeichnungen auf Waren, revidiert in Den Haag am 6. November 1925 |  | 1928-06-01 | 1928-06-01 ([AS 44 295](https://fedlex.data.admin.ch/eli/oc/44/295_305_301)) |
+| [0.232.111.12](0.232.111.12%20Madrider%20%C3%9Cbereinkunft%20betreffend%20das%20Verbot%20falscher%20Herkunftsbezeichnungen%20auf%20Waren%2C%20revidiert%E2%80%A6%20%281934%29.md) | Madrider Übereinkunft betreffend das Verbot falscher Herkunftsbezeichnungen auf Waren, revidiert in London am 2. Juni 1934 |  | 1939-11-24 | 2006-06-07 ([AS 2006 3329](https://fedlex.data.admin.ch/eli/oc/2006/519)) |
 | [0.232.111.13](0.232.111.13%20Madrider%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20falscher%20oder%20irref%C3%BChrender%20Herkunftsangaben%2C%20revidiert%E2%80%A6%20%281958%29.md) | Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben, revidiert in Lissabon am 31. Oktober 1958 |  | 1963-02-17 | 2003-12-03 ([AS 2004 2011](https://fedlex.data.admin.ch/eli/oc/2004/224)) |
 | [0.232.111.131](0.232.111.131%20Madrider%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20falscher%20oder%20irref%C3%BChrender%20Herkunftsangaben%20%281967%29.md) | Madrider Abkommen über die Unterdrückung falscher oder irreführender Herkunftsangaben |  | 1970-04-26 | 2004-06-22 ([AS 2004 4109](https://fedlex.data.admin.ch/eli/oc/2004/601)) |
 | [0.232.111.191.36](0.232.111.191.36%20Vertrag%20mit%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20den%20Schutz%E2%80%A6%20%28mit%20Prot.%2C%20Anlagen%20und%20Briefwechsel%29.md) | Vertrag vom 7. März 1967 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland über den Schutz von Herkunftsangaben und anderen geographischen Bezeichnungen (mit Prot., Anlagen und Briefwechsel) |  | 1969-08-30 | 1969-08-30 ([AS 1969 530](https://fedlex.data.admin.ch/eli/oc/1969/530_538_536)) |
