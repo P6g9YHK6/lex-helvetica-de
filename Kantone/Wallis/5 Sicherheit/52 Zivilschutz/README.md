@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [520.1](520.1%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Zivilschutz%20%28AGZSG%29.md) | Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz | AGZSG | 2006-01-01 | 2006-01-01 |
 | [520.100](520.100%20Verordnung%20zum%20Ausf%C3%BChrungsgesetz%20zur%20Bundesgesetzgebung%20%C3%BCber%20den%20Zivilschutz%20%28VAGZSG%29.md) | Verordnung zum Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz | VAGZSG | 2006-01-01 | 2006-01-01 |
+| [520.101](520.101%20Reglement%20%C3%BCber%20die%20Administration%20w%C3%A4hrend%20des%20Zivilschutzdienstes%20auf%20Stufe%20Gemeinde%20und%20Kanton%20%28RAZSD%29.md) | Reglement über die Administration während des Zivilschutzdienstes auf Stufe Gemeinde und Kanton | RAZSD | 2006-06-09 | 2006-06-09 |
 | [520.103](520.103%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20der%20Beamten%20die%20im%20Zivilschutz%20Dienst%20leisten.md) | Beschluss betreffend die Entschädigung der Beamten die im Zivilschutz Dienst leisten |  | 1984-01-18 | 1984-01-18 |
 | [520.3](520.3%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Schutz%20der%20Kulturg%C3%BCter%20bei%20bewaffneten%E2%80%A6.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten |  | 2006-01-01 | 2006-01-01 |
 | [520.300](520.300%20Beschluss%20betreffend%20die%20Bezeichnung%20der%20Kulturg%C3%BCter%20von%20nationaler%20%28A%29%20und%20regionaler%20Bedeutung%E2%80%A6.md) | Beschluss betreffend die Bezeichnung der Kulturgüter von nationaler (A) und regionaler Bedeutung (B), in Anwendung des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten |  | 1988-04-20 | 1988-04-20 |
