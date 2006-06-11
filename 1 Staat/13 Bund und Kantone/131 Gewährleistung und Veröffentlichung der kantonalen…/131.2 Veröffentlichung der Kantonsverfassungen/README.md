@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -21,5 +21,6 @@
 | [131.225](131.225%20Verfassung%20des%20Kantons%20St.%20Gallen.md) | Verfassung des Kantons St. Gallen, vom 10. Juni 2001 |  | 2003-01-01 | 2003-01-01 ([fga/2002/258](https://fedlex.data.admin.ch/eli/fga/2002/258)) |
 | [131.226](131.226%20Verfassung%20des%20Kantons%20Graub%C3%BCnden.md) | Verfassung des Kantons Graubünden, vom 14. September 2003 |  | 2004-01-01 | 2005-10-06 |
 | [131.227](131.227%20Verfassung%20des%20Kantons%20Aargau.md) | Verfassung des Kantons Aargau, vom 25. Juni 1980 |  | 1982-01-01 | 2006-06-12 |
+| [131.229](131.229%20Verfassung%20von%20Republik%20und%20Kanton%20Tessin.md) | Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997 |  | 1998-01-01 | 2006-06-12 |
 | [131.232](131.232%20Verfassung%20des%20Kantons%20Wallis.md) | Verfassung des Kantons Wallis, vom 8. März 1907 |  | 1907-06-02 | 2005-10-06 |
 | [131.235](131.235%20Verfassung%20der%20Republik%20und%20des%20Kantons%20Jura.md) | Verfassung der Republik und des Kantons Jura, vom 20. März 1977 |  | 1977-03-20 | 2005-10-06 ([fga/1977/2_264_259_261](https://fedlex.data.admin.ch/eli/fga/1977/2_264_259_261)) |
