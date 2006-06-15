@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.747.305.11](0.747.305.11%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20das%20K%C3%BCstenmeer%20und%20die%20Anschlusszone%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über das Küstenmeer und die Anschlusszone |  | 1966-06-17 | 2004-04-26 ([AS 2004 3619](https://fedlex.data.admin.ch/eli/oc/2004/492)) |
 | [0.747.305.12](0.747.305.12%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Hohe%20See%20%281958%29.md) | Internationales Übereinkommen vom 29. April 1958 über die Hohe See (mit Anlagen) |  | 1966-06-17 | 2004-06-24 ([AS 2005 1293](https://fedlex.data.admin.ch/eli/oc/2005/191)) |
+| [0.747.305.14](0.747.305.14%20Fakultatives%20Unterzeichnungsprotokoll%20%C3%BCber%20die%20obligatorische%20Beilegung%20von%20Streitigkeiten%20%281958%29.md) | Fakultatives Unterzeichnungsprotokoll vom 29. April 1958 über die obligatorische Beilegung von Streitigkeiten |  | 1966-06-17 | 2006-06-16 ([AS 2006 3341](https://fedlex.data.admin.ch/eli/oc/2006/525)) |
 | [0.747.305.21](0.747.305.21%20%C3%9Cbereinkommen%20%C3%BCber%20die%20internationale%20Rechtsordnung%20%28Regime%29%20der%20Seeh%C3%A4fen%20%28Meerh%C3%A4fen%29.md) | Übereinkommen vom 9. Dezember 1923 über die internationale Rechtsordnung (Regime) der Seehäfen (Meerhäfen) (mit Anlage und Unterzeichnungsprotokoll) |  | 1927-01-21 | 2004-06-25 ([AS 2005 1295](https://fedlex.data.admin.ch/eli/oc/2005/192)) |
 | [0.747.305.31](0.747.305.31%20%C3%9Cbereinkommen%20zur%20Erleichterung%20des%20internationalen%20Seeverkehrs%20%281965%29.md) | Übereinkommen vom 9. April 1965 zur Erleichterung des internationalen Seeverkehrs (mit Anlage) |  | 1968-06-22 | 2004-09-01 ([AS 2005 1297](https://fedlex.data.admin.ch/eli/oc/2005/193)) |
 | [0.747.305.411](0.747.305.411%20Internationales%20Freibord-%C3%9Cbereinkommen%20%281966%29.md) | Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen) |  | 1968-07-23 | 2005-03-11 ([AS 2005 1851](https://fedlex.data.admin.ch/eli/oc/2005/309)) |
