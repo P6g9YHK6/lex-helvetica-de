@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [412.100.1](412.100.1%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Inkraftsetzung%20des%20Volksschulgesetzes.md) | Beschluss des Regierungsrates über die Inkraftsetzung des Volksschulgesetzes |  | 2006-06-20 | 2006-06-20 |
 | [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulgesetz%29.md) | Gesetz über die Volksschule und die Vorschulstufe | Volksschulgesetz | 2000-10-01 | 2000-10-01 |
 | [412.111](412.111%20Verordnung%20%C3%BCber%20die%20Volksschule%20und%20die%20Vorschulstufe%20%28Volksschulverordnung%29.md) | Verordnung über die Volksschule und die Vorschulstufe | Volksschulverordnung | 2005-01-01 | 2005-01-01 |
 | [412.12](412.12%20Verordnung%20%C3%BCber%20den%20%C3%9Cbertritt%20in%20die%20Oberstufe%20der%20Volksschule%20%28%C3%9Cbertrittsverordnung%29.md) | Verordnung über den Übertritt in die Oberstufe der Volksschule | Übertrittsverordnung | 2004-12-01 | 2004-12-01 |
