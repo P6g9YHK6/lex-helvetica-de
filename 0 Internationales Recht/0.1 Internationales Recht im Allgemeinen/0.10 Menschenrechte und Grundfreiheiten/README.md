@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [0.101](0.101%20Konvention%20zum%20Schutze%20der%20Menschenrechte%20und%20Grundfreiheiten%20%28EMRK%29.md) | Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK) | EMRK | 1974-11-28 | 2006-06-14 ([AS 2006 3319](https://fedlex.data.admin.ch/eli/oc/2006/514)) |
 | [0.101.06](0.101.06%20Protokoll%20Nr.%206%20zur%20Konvention%20zum%20Schutze%20der%20Menschenrechte%20und%20Grundfreiheiten%E2%80%A6%20%281983%29.md) | Protokoll Nr. 6 vom 28. April 1983 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe |  | 1987-11-01 | 2005-11-09 ([AS 2006 589](https://fedlex.data.admin.ch/eli/oc/2006/82)) |
 | [0.101.07](0.101.07%20Protokoll%20Nr.%207%20zur%20Konvention%20zum%20Schutze%20der%20Menschenrechte%20und%20Grundfreiheiten%20%281984%29.md) | Protokoll Nr. 7 vom 22. November 1984 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten |  | 1988-11-01 | 2006-06-23 ([AS 2006 3249](https://fedlex.data.admin.ch/eli/oc/2006/492)) |
+| [0.101.09](0.101.09%20Protokoll%20Nr.%2011%20zur%20Konvention%20zum%20Schutze%20der%20Menschenrechte%20und%20Grundfreiheiten%E2%80%A6%20%281994%29.md) | Protokoll Nr. 11 vom 11. Mai 1994 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Umgestaltung des durch die Konvention eingeführten Kontrollmechanismus |  | 1998-11-01 | 2006-06-23 ([AS 2006 3251](https://fedlex.data.admin.ch/eli/oc/2006/493)) |
 | [0.101.093](0.101.093%20Protokoll%20Nr.%2013%20zur%20Konvention%20zum%20Schutz%20der%20Menschenrechte%20und%20Grundfreiheiten%E2%80%A6%20%282002%29.md) | Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe |  | 2003-07-01 | 2006-04-21 ([AS 2006 2013](https://fedlex.data.admin.ch/eli/oc/2006/313)) |
 | [0.101.1](0.101.1%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20an%20den%20Verfahren%20vor%20der%20Europ%C3%A4ischen%20Kommission%E2%80%A6%20%281969%29.md) | Europäisches Übereinkommen vom 6. Mai 1969 über die an den Verfahren vor der Europäischen Kommission und dem Europäischen Gerichtshof für Menschenrechte teilnehmenden Personen |  | 1974-12-29 | 2005-04-13 ([AS 2005 1903](https://fedlex.data.admin.ch/eli/oc/2005/321)) |
 | [0.101.2](0.101.2%20Verfahrensordnung%20des%20Europ%C3%A4ischen%20Gerichtshofs%20f%C3%BCr%20Menschenrechte%20%281998%29.md) | Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998 |  | 1998-11-01 | 1998-11-01 ([AS 2000 25](https://fedlex.data.admin.ch/eli/oc/2000/10)) |
