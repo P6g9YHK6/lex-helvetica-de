@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Bereiche
 
@@ -19,4 +19,3 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [247](247%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Verordnung über die berufliche Vorsorge |  | 2003-02-24 | 2003-02-24 |
-| [264](264%20Verordnung%20%C3%BCber%20das%20Verfahren%20zur%20Durchsetzung%20des%20Gegendarstellungsrechtes%20im%20Pers%C3%B6nlichkeitsschutz.md) | Verordnung über das Verfahren zur Durchsetzung des Gegendarstellungsrechtes im Persönlichkeitsschutz |  | 1986-03-17 | 1986-03-17 |
