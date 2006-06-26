@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [416.000](416.000%20Gesetz%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28AusbG%29.md) | Gesetz über Ausbildungsbeiträge | AusbG | 2006-04-30 | 2006-04-30 |
 | [416.010](416.010%20Verordnung%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28AusbV%29.md) | Verordnung über Ausbildungsbeiträge | AusbV | 2005-04-25 | 2005-04-25 |
-| [416.011](416.011%20Standeskommissionsbeschluss%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28StKB%20AusbG%29.md) | Standeskommissionsbeschluss über Ausbildungsbeiträge | StKB AusbG | 2004-02-03 | 2004-02-03 |
+| [416.011](416.011%20Standeskommissionsbeschluss%20%C3%BCber%20Ausbildungsbeitr%C3%A4ge%20%28StKB%20AusbG%29.md) | Standeskommissionsbeschluss über Ausbildungsbeiträge | StKB AusbG | 2004-02-03 | 2006-06-27 |
