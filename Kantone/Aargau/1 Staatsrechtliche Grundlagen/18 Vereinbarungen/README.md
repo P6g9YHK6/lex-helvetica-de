@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [181](181%20Internationale%20und%20interkantonale%20Vereinbarungen/) | Internationale und interkantonale Vereinbarungen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="181%20Internationale%20und%20interkantonale%20Vereinbarungen/181.100%20%C3%9Cbereinkommen%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20Regierung%E2%80%A6%20%28Karlsruher%20%C3%9Cbereinkommen%29.md">181.100</a> Übereinkommen zwischen dem Schweizerischen Bundesrat, der Regierung der Bundesrepublik Deutschland, der Regierung der französischen Republik und der Regierung des Grossherzogtums Luxemburg über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften und örtlichen öffentlichen Stellen</details> |
+| [181](181%20Internationale%20und%20interkantonale%20Vereinbarungen/) | Internationale und interkantonale Vereinbarungen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="181%20Internationale%20und%20interkantonale%20Vereinbarungen/181.100%20%C3%9Cbereinkommen%20zwischen%20dem%20Schweizerischen%20Bundesrat%2C%20der%20Regierung%E2%80%A6%20%28Karlsruher%20%C3%9Cbereinkommen%29.md">181.100</a> Übereinkommen zwischen dem Schweizerischen Bundesrat, der Regierung der Bundesrepublik Deutschland, der Regierung der französischen Republik und der Regierung des Grossherzogtums Luxemburg über die grenzüberschreitende Zusammenarbeit zwischen Gebietskörperschaften und örtlichen öffentlichen Stellen<br>📄 <a href="181%20Internationale%20und%20interkantonale%20Vereinbarungen/181.131%20Kooperationsvereinbarung%20%C3%BCber%20die%20Erneuerung%20der%20Hochrheinkommission.md">181.131</a> Kooperationsvereinbarung über die Erneuerung der Hochrheinkommission</details> |
