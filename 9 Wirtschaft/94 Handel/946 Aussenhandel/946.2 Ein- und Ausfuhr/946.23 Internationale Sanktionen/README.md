@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [946.231.116.9](946.231.116.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Belarus.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus |  | 2006-06-29 | 2006-06-29 ([AS 2006 2749](https://fedlex.data.admin.ch/eli/oc/2006/428)) |
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2006-02-14 ([AS 2006 389](https://fedlex.data.admin.ch/eli/oc/2006/63)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2006-06-20 ([AS 2006 2367](https://fedlex.data.admin.ch/eli/oc/2006/365)) |
+| [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2006-06-29 ([AS 2006 2759](https://fedlex.data.admin.ch/eli/oc/2006/429)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2006-04-25 ([AS 2006 1331](https://fedlex.data.admin.ch/eli/oc/2006/231)) |
 | [946.231.17](946.231.17%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Usbekistan.md) | Verordnung vom 18. Januar 2006 über Massnahmen gegenüber Usbekistan |  | 2006-01-31 | 2006-01-31 ([AS 2006 189](https://fedlex.data.admin.ch/eli/oc/2006/33)) |
 | [946.231.18](946.231.18%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20dem%20Sudan.md) | Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan |  | 2005-05-26 | 2006-05-18 ([AS 2006 2001](https://fedlex.data.admin.ch/eli/oc/2006/309)) |
