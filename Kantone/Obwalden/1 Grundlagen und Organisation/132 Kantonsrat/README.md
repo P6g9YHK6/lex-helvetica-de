@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [132.11](132.11%20Gesch%C3%A4ftsordnung%20f%C3%BCr%20den%20Kantonsrat%20%28GO%20KR%29.md) | Geschäftsordnung für den Kantonsrat | GO KR | 1999-05-01 | 1999-05-01 |
+| [132.1](132.1%20Gesetz%20%C3%BCber%20den%20Kantonsrat%20%28Kantonsratsgesetz%29.md) | Gesetz über den Kantonsrat | Kantonsratsgesetz | 2006-06-30 | 2006-06-30 |
+| [132.11](132.11%20Gesch%C3%A4ftsordnung%20des%20Kantonsrats%20%28GO%20KR%29.md) | Geschäftsordnung des Kantonsrats | GO KR | 1999-05-01 | 2006-06-30 |
