@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [500.000](500.000%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20des%20Kantons%20Graub%C3%BCnden%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen des Kantons Graubünden | Gesundheitsgesetz | 2006-07-01 | 2006-07-01 |
 | [500.010](500.010%20Verordnung%20zum%20Gesundheitsgesetz%20%28VOzGesG%29.md) | Verordnung zum Gesundheitsgesetz | VOzGesG | 2006-04-01 | 2006-04-01 |
 | [500.040](500.040%20Reglement%20f%C3%BCr%20die%20Sanit%C3%A4tskommission.md) | Reglement für die Sanitätskommission |  | 1994-09-01 | 1994-09-01 |
 | [500.050](500.050%20Reglement%20f%C3%BCr%20die%20kantonale%20Psychiatriekommission.md) | Reglement für die kantonale Psychiatriekommission |  | 1997-01-01 | 1997-01-01 |
