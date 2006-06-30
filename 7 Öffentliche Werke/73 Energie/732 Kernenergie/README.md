@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [732.11](732.11%20Kernenergieverordnung%20%28KEV%29.md) | Kernenergieverordnung vom 10. Dezember 2004 (KEV) | KEV | 2005-02-01 | 2005-02-01 ([AS 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.12](732.12%20Safeguardsverordnung.md) | Safeguardsverordnung vom 18. August 2004 |  | 2005-02-01 | 2005-02-01 ([AS 2005 267](https://fedlex.data.admin.ch/eli/oc/2005/41)) |
 | [732.13](732.13%20Verordnung%20%C3%BCber%20sicherheitstechnisch%20klassierte%20Beh%C3%A4lter%20und%20Rohrleitungen%20in%20Kernanlagen%20%28VBRK%29.md) | Verordnung vom 9. Juni 2006 über sicherheitstechnisch klassierte Behälter und Rohrleitungen in Kernanlagen (VBRK) | VBRK | 2006-07-01 | 2006-07-01 ([AS 2006 2437](https://fedlex.data.admin.ch/eli/oc/2006/376)) |
+| [732.143.1](732.143.1%20Verordnung%20%C3%BCber%20die%20Anforderungen%20an%20das%20Personal%20von%20Kernanlagen%20%28VAPK%29.md) | Verordnung vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (VAPK) | VAPK | 2006-07-01 | 2006-07-01 ([AS 2006 2451](https://fedlex.data.admin.ch/eli/oc/2006/377)) |
 | [732.21](732.21%20Verordnung%20%C3%BCber%20die%20Eidgen%C3%B6ssische%20Kommission%20f%C3%BCr%20die%20Sicherheit%20von%20Kernanlagen.md) | Verordnung vom 14. März 1983 über die Eidgenössische Kommission für die Sicherheit von Kernanlagen |  | 1983-04-01 | 2005-02-01 ([AS 2005 601](https://fedlex.data.admin.ch/eli/oc/2005/68)) |
 | [732.33](732.33%20Verordnung%20%C3%BCber%20den%20Notfallschutz%20in%20der%20Umgebung%20von%20Kernanlagen%20%28Notfallschutzverordnung%29.md) | Verordnung vom 28. November 1983 über den Notfallschutz in der Umgebung von Kernanlagen (Notfallschutzverordnung) |  | 1984-01-01 | 2006-01-01 ([AS 2003 5165](https://fedlex.data.admin.ch/eli/oc/2003/760)) |
 | [732.44](732.44%20Kernenergiehaftpflichtgesetz%20%28KHG%29.md) | Kernenergiehaftpflichtgesetz vom 18. März 1983 (KHG) | KHG | 1984-01-01 | 2005-02-01 ([AS 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
