@@ -8,8 +8,8 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.100](832.100%20Krankenversicherungsgesetz.md) | Krankenversicherungsgesetz |  | 1995-01-01 | 1995-01-01 |
-| [832.110](832.110%20Dekret%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Dekret über den Vollzug des Krankenversicherungsgesetzes |  | 2005-01-01 | 2005-01-01 |
+| [832.100](832.100%20Krankenversicherungsgesetz.md) | Krankenversicherungsgesetz |  | 1995-01-01 | 2006-07-01 |
+| [832.110](832.110%20Dekret%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Dekret über den Vollzug des Krankenversicherungsgesetzes |  | 2005-01-01 | 2006-07-01 |
 | [832.111](832.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Krankenversicherungsgesetzes.md) | Verordnung über den Vollzug des Krankenversicherungsgesetzes |  | 2006-01-01 | 2006-01-01 |
 | [832.112](832.112%20Einf%C3%BChrungsverordnung%20zur%20eidgen%C3%B6ssischen%20Verordnung%20%C3%BCber%20die%20Einschr%C3%A4nkung%E2%80%A6%20%28ZulassungsstoppV%29.md) | Einführungsverordnung zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung | ZulassungsstoppV | 2002-07-04 | 2002-07-04 |
 | [832.151](832.151%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Spit%C3%A4lern%20und%20Heimen%20zur%20obligatorischen%20Krankenversicherung.md) | Verordnung über die Zulassung von Spitälern und Heimen zur obligatorischen Krankenversicherung |  | 2002-07-01 | 2002-07-01 |
