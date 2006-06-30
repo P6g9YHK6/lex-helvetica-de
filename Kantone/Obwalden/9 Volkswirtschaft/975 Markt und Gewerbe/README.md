@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [975.31](975.31%20Verordnung%20%C3%BCber%20Lotterien%2C%20gewerbsm%C3%A4ssige%20Wetten%20und%20Spiele.md) | Verordnung über Lotterien, gewerbsmässige Wetten und Spiele |  | 1997-11-01 | 2006-07-01 |
 | [975.41](975.41%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-03-12 | 1984-03-12 ([OW OGS 2000, 050 - ABl 2000, 1371](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/175/pdf_file)) |
 | [975.411](975.411%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20betreffend%20die%20gemeinsame%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Lotterien |  | 1937-07-05 | 1937-07-05 |
+| [975.42](975.42%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28GSK%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | GSK | 2006-07-01 | 2006-07-01 ([OW OGS 2005, 065 - ABl 2005, 1275](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/811/pdf_file)) |
 | [975.421](975.421%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Aufsicht sowie Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten |  | 2005-10-14 | 2006-07-01 |
 | [975.5](975.5%20Interkantonale%20Vereinbarung%20%C3%BCber%20Spielbanken%20in%20der%20Region.md) | Interkantonale Vereinbarung über Spielbanken in der Region |  | 2001-01-23 | 2001-01-23 |
 | [975.51](975.51%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20Spielbanken%E2%80%A6.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über Spielbanken in der Region |  | 2001-01-26 | 2001-01-26 |
