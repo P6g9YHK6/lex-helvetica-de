@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,6 @@
 | [24](24%20Gesetz%20%C3%BCber%20die%20F%C3%B6rderung%20der%20Gleichstellung%20von%20Frau%20und%20Mann.md) | Gesetz über die Förderung der Gleichstellung von Frau und Mann |  | 1995-01-01 | 1995-01-01 |
 | [26](26%20Informatikgesetz.md) | Informatikgesetz |  | 2005-07-01 | 2005-07-01 |
 | [27](27%20Gesetz%20%C3%BCber%20die%20amtlichen%20Ver%C3%B6ffentlichungen%20%28Publikationsgesetz%29.md) | Gesetz über die amtlichen Veröffentlichungen | Publikationsgesetz | 2003-07-01 | 2003-07-01 |
+| [29](29%20Gesetz%20%C3%BCber%20die%20Geoinformation%20und%20die%20amtliche%20Vermessung%20%28Geoinformationsgesetz%2C%20GIG%29.md) | Gesetz über die Geoinformation und die amtliche Vermessung | Geoinformationsgesetz, GIG | 2006-07-01 | 2006-07-01 |
+| [28a](28a%20Statistikgesetz.md) | Statistikgesetz |  | 2006-07-01 | 2006-07-01 |
 | [29a](29a%20Geoinformationsverordnung%20%28GIV%29.md) | Geoinformationsverordnung | GIV | 2004-04-01 | 2004-04-01 |
