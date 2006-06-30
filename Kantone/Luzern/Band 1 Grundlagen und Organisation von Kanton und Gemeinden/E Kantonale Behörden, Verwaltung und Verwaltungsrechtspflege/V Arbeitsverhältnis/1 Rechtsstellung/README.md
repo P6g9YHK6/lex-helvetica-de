@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [51](51%20Gesetz%20%C3%BCber%20das%20%C3%B6ffentlich-rechtliche%20Arbeitsverh%C3%A4ltnis%20%28Personalgesetz%2C%20PG%29.md) | Gesetz über das öffentlich-rechtliche Arbeitsverhältnis | Personalgesetz, PG | 2003-01-01 | 2003-01-01 |
 | [53](53%20Verordnung%20%C3%BCber%20die%20Besch%C3%A4ftigung%20der%20pers%C3%B6nlichen%20Mitarbeiter%20und%20Mitarbeiterinnen.md) | Verordnung über die Beschäftigung der persönlichen Mitarbeiter und Mitarbeiterinnen |  | 2004-01-01 | 2004-01-01 |
 | [54](54%20Verordnung%20%C3%BCber%20die%20Massnahmen%20bei%20einem%20gr%C3%B6sseren%20Stellenabbau%20%28Sozialplan%29.md) | Verordnung über die Massnahmen bei einem grösseren Stellenabbau | Sozialplan | 2004-03-01 | 2004-03-01 |
+| [52a](52a%20Verordnung%20%C3%BCber%20die%20Delegation%20der%20Wahlkompetenz.md) | Verordnung über die Delegation der Wahlkompetenz |  | 2006-07-01 | 2006-07-01 ([LU 2006-26](https://srl.lu.ch/api/de/change_documents/file_dictionaries/911/pdf_file)) |
