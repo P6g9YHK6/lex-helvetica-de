@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [714.153](714.153%20Spitalabkommen%20%C3%BCber%20die%20Behandlung%20von%20Engelberger%20Patientinnen%E2%80%A6%20%28Spitalabkommen%20Engelberg%29.md) | Spitalabkommen über die Behandlung von Engelberger Patientinnen und Patienten im Kantonsspital Nidwalden | Spitalabkommen Engelberg | 2004-02-03 | 2004-02-03 |
 | [714.3](714.3%20Gesetz%20%C3%BCber%20die%20Beitragsleistung%20an%20station%C3%A4re%20Einrichtungen%20f%C3%BCr%20Hilfebed%C3%BCrftige%E2%80%A6%20%28Heimbeitragsgesetz%29.md) | Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden | Heimbeitragsgesetz | 1999-01-01 | 1999-01-01 |
 | [714.31](714.31%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Beitragsleistung%20an%20station%C3%A4re%E2%80%A6%20%28Heimbeitragsverordnung%29.md) | Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden | Heimbeitragsverordnung | 2005-01-01 | 2005-01-01 |
+| [714.325](714.325%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patientinnen%20und%20Patienten%20aus%20dem%20Kanton%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patientinnen und Patienten aus dem Kanton Nidwalden in der psychiatrischen Abteilung am Kantonsspital Obwalden |  | 2006-07-01 | 2006-07-01 |
 | [714.326](714.326%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Einwohnergemeinde%20Engelberg%20betreffend%20die%20Leistung%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Einwohnergemeinde Engelberg betreffend die Leistung von Betriebskostenbeiträgen |  | 2005-01-01 | 2005-01-01 |
 | [714.327](714.327%20Vereinbarung%20%C3%BCber%20die%20Aufnahme%20und%20Behandlung%20von%20Patienten%20aus%20dem%20Kanton%20Nidwalden%20im%20Kinder%E2%80%A6.md) | Vereinbarung über die Aufnahme und Behandlung von Patienten aus dem Kanton Nidwalden im Kinder- und Jugendpsychiatrischen Dienst des Kantons Luzern |  | 1993-01-01 | 1993-01-01 |
 | [714.341](714.341%20Vertrag%20zwischen%20dem%20Kanton%20Nidwalden%20und%20der%20Stiftung%20Alters-%20und%20Pflegeheim%20Nidwalden%20betreffend%E2%80%A6.md) | Vertrag zwischen dem Kanton Nidwalden und der Stiftung Alters- und Pflegeheim Nidwalden betreffend die Leistung von Betriebskostenbeiträgen für Hilfebedürftige aus Nidwalden |  | 1992-01-01 | 1992-01-01 |
