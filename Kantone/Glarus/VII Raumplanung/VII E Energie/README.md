@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,5 @@
 | [VII E/1/3](VII%20E-1-3%20Vollzugsverordnung%20zur%20Energiegesetzgebung.md) | Vollzugsverordnung zur Energiegesetzgebung |  | 2001-10-01 | 2006-05-07 |
 | [VII E/1/4](VII%20E-1-4%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20privaten%20Kontrolle%20im%20Energiebereich%20--%20VII%20E-2.md) | Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich --> VII E/2 |  | 2006-07-01 | 2006-07-01 |
 | [VII E/1/5](VII%20E-1-5%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen%20--%20VII%20E-3.md) | Verordnung über Rohrleitungsanlagen --> VII E/3 |  | 1998-08-11 | 2006-05-07 |
+| [VII E/2](VII%20E-2%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20privaten%20Kontrolle%20im%20Energiebereich.md) | Interkantonale Vereinbarung über den Vollzug der privaten Kontrolle im Energiebereich |  | 2006-07-01 | 2006-07-01 |
 | [VII E/3](VII%20E-3%20Verordnung%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung über Rohrleitungsanlagen |  | 2006-05-07 | 2006-05-07 |
