@@ -17,4 +17,4 @@
 | [144.33](144.33%20Verordnung%20%C3%BCber%20die%20Kommission%20zur%20Beurteilung%20von%20Risikoermittlungen.md) | Verordnung über die Kommission zur Beurteilung von Risikoermittlungen |  | 1990-08-01 | 1990-08-01 |
 | [144.6](144.6%20Vereinbarung%20%C3%BCber%20das%20Lufthygieneamt%20beider%20Basel.md) | Vereinbarung über das Lufthygieneamt beider Basel |  | 1985-10-01 | 1985-10-01 |
 | [144.61](144.61%20Dienstordnung%20des%20Lufthygieneamtes%20beider%20Basel.md) | Dienstordnung des Lufthygieneamtes beider Basel |  | 2005-07-01 | 2005-07-01 |
-| [144.611](144.611%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Lufthygieneamtes%20beider%20Basel.md) | Verordnung über die Gebühren des Lufthygieneamtes beider Basel |  | 2004-09-01 | 2004-09-01 |
+| [144.611](144.611%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Lufthygieneamtes%20beider%20Basel.md) | Verordnung über die Gebühren des Lufthygieneamtes beider Basel |  | 2004-09-01 | 2006-07-01 |
