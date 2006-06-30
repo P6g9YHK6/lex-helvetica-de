@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [543.12](543.12%20Verordnung%20%C3%BCber%20den%20Lotteriefonds.md) | Verordnung über den Lotteriefonds |  | 2005-01-01 | 2005-01-01 |
 | [543.2](543.2%20Landratsbeschluss%20betreffend%20die%20Genehmigung%20und%20den%20Vollzug%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Landratsbeschluss betreffend die Genehmigung und den Vollzug der Interkantonalen Vereinbarung vom 26. Mai 1937 betreffend die gemeinsame Durchführung von Lotterien |  | 1985-07-01 | 1985-07-01 |
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-05-10 | 1984-05-10 |
+| [543.4](543.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28IVLW%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | IVLW | 2006-07-01 | 2006-07-01 |
 | [544](544%20Gesetz%20%C3%BCber%20Spielautomaten%2C%20Spiellokale%20und%20Spielbanken.md) | Gesetz über Spielautomaten, Spiellokale und Spielbanken |  | 2001-01-01 | 2001-01-01 |
 | [544.11](544.11%20Verordnung%20%C3%BCber%20Spielautomaten.md) | Verordnung über Spielautomaten |  | 2004-04-01 | 2004-04-01 |
 | [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 1980-07-01 |
