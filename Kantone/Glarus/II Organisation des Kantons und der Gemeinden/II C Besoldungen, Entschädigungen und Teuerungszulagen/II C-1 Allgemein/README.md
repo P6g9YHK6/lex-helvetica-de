@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [II C/1/1](II%20C-1-1%20Beschluss%20%C3%BCber%20die%20Besoldungen%20der%20Beh%C3%B6rdemitglieder%20%28Lohnverordnung%2C%20LohnV%29.md) | Beschluss über die Besoldungen der Behördemitglieder | Lohnverordnung, LohnV | 2001-01-01 | 2001-01-01 |
+| [II C/1/1](II%20C-1-1%20Beschluss%20%C3%BCber%20die%20Besoldungen%20der%20Beh%C3%B6rdenmitglieder%20%28Lohnverordnung%2C%20LohnV%29.md) | Beschluss über die Besoldungen der Behördenmitglieder | Lohnverordnung, LohnV | 2001-01-01 | 2006-07-01 |
 | [II C/1/2](II%20C-1-2%20Beschluss%20%C3%BCber%20die%20Taggelder%20und%20Reiseentsch%C3%A4digungen%20f%C3%BCr%20Beh%C3%B6rden-%20und%20Kommissionsmitglieder.md) | Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder |  | 2003-07-01 | 2003-07-01 |
 | [II C/1/3](II%20C-1-3%20Beschluss%20%C3%BCber%20die%20Besoldungen%20und%20Entsch%C3%A4digungen%20f%C3%BCr%20die%20Mitglieder%20des%20Regierungsrates.md) | Beschluss über die Besoldungen und Entschädigungen für die Mitglieder des Regierungsrates |  | 2002-01-01 | 2006-05-07 |
