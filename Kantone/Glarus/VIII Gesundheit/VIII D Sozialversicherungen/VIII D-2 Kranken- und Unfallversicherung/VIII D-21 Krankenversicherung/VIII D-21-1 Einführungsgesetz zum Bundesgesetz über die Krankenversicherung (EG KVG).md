@@ -4,7 +4,7 @@ nr: "VIII D/21/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 short: "EG KVG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/VIII-D.21.1"
-version_date: "2003-01-01"
+version_date: "2006-07-01"
 type: "Gesetz"
 adopted: "2015-05-03"
 in_force_since: "2003-01-01"
@@ -19,7 +19,7 @@ Kanton Glarus
 
 ## Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
-(EG KVG)
+## (EG KVG)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1996)
 
@@ -27,294 +27,286 @@ Kanton Glarus
 
 ### Art. 1 Zweck <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG).
+### 1 Dieses Gesetz regelt den Vollzug des Bundesgesetzes über die Krankenversicherung (KVG).
 
-<sup>2</sup> Es regelt insbesondere die Umsetzung des Versicherungsobligatoriums und der Prämienverbilligung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen.
+### 2 Es regelt insbesondere die Umsetzung des Versicherungsobligatoriums und der Prämienverbilligung für Versicherte in bescheidenen wirtschaftlichen Verhältnissen.
 
-### Art. 2* <a id="art-2"></a>
+#### Art. 2* Regierungsrat <a id="art-2"></a>
 
-Regierungsrat
+### 1 Der Regierungsrat vollzieht das Bundesgesetz über die Krankenversicherung. Er ist für die Regelung aller gemäss Bundesgesetz den Kantonen obliegenden Aufgaben zuständig, sofern dies durch das vorliegende Einführungsgesetz nicht anderweitig geregelt wird.
 
-<sup>1</sup> Der Regierungsrat vollzieht das Bundesgesetz über die Krankenversicherung. Er ist für die Regelung aller gemäss Bundesgesetz den Kantonen obliegenden Aufgaben zuständig, sofern dies durch das vorliegende Einführungsgesetz nicht anderweitig geregelt wird.
+### 2 Der Regierungsrat ist insbesondere zuständig für: a. die Planung einer bedarfsgerechten Spitalversorgung (Art. 39 Abs. 1 Bst. d KVG); b. die Erstellung der nach Leistungsaufträgen in Kategorien gegliederten Spital- und Pflegeheimlisten (Art. 39 Abs. 1 Bst. e und Abs. 3 KVG); c. die Regelung der ausserkantonalen Hospitalisationen (Art. 41 Abs. 3 KVG); d. die Genehmigung von Tarifverträgen (Art. 46 Abs. 4 KVG) und die Tariffestsetzung bei Fehlen eines Tarifvertrages oder bei Streitigkeiten über einen Tarif (Art. 47–50 KVG); e. die Festlegung eines Gesamtbetrages für die Finanzierung der Spitäler als finanzielles Steuerungsinstrument unter Vorbehalt der Budgethoheit des Landrates (Globalbudget; Art. 51 KVG); f. die Regelung der Prämienverbilligung nach den Grundsätzen dieses Gesetzes (Art. 65 KVG).
 
-<sup>2</sup> Der Regierungsrat ist insbesondere zuständig für: a. die Planung einer bedarfsgerechten Spitalversorgung (Art. 39 Abs. 1 Bst. d KVG); b. die Erstellung der nach Leistungsaufträgen in Kategorien gegliederten Spital- und Pflegeheimlisten (Art. 39 Abs. 1 Bst. e und Abs. 3 KVG); c. die Regelung der ausserkantonalen Hospitalisationen (Art. 41 Abs. 3 KVG); d. die Genehmigung von Tarifverträgen (Art. 46 Abs. 4 KVG) und die Tariffestsetzung bei Fehlen eines Tarifvertrages oder bei Streitigkeiten über einen Tarif (Art. 47–50 KVG); e. die Festlegung eines Gesamtbetrages für die Finanzierung der Spitäler als finanzielles Steuerungsinstrument unter Vorbehalt der Budgethoheit des Landrates (Globalbudget; Art. 51 KVG); f. die Regelung der Prämienverbilligung nach den Grundsätzen dieses Gesetzes (Art. 65 KVG).
-
-<sup>3</sup> Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen. Er kann im Rahmen des Vollzuges mit anderen Kantonen oder Dritten Vereinbarungen abschliessen.
+### 3 Der Regierungsrat erlässt die notwendigen Vollzugsbestimmungen. Er kann im Rahmen des Vollzuges mit anderen Kantonen oder Dritten Vereinbarungen abschliessen.
 
 ## VIII D/21/1
 
-### Art. 3 Sanitätsdirektion <a id="art-3"></a>
+### Art. 3 Departement für Finanzen und Gesundheit <a id="art-3"></a>
 
-<sup>1</sup> Die Sanitätsdirektion bereitet die in die Zuständigkeit des Regierungsrates fallenden Geschäfte vor.
+### 1 Das Departement für Finanzen und Gesundheit (Departement) bereitet die in die Zuständigkeit des Regierungsrates fallenden Geschäfte vor.
 
-<sup>2</sup> Die Sanitätsdirektion beaufsichtigt den Vollzug des Krankenversicherungsgesetzes durch andere Amtsstellen und die Gemeinden. Im Rahmen des Vollzugs obliegen der Sanitätsdirektion folgende Aufgaben: a. Behandlung von Ausnahmegesuchen von der Versicherungspflicht (Art. 10 Abs. 1 Verordnung über die Krankenversicherung [KVV]); b. periodische Orientierung der Bevölkerung über die Versicherungspflicht (Art. 10 Abs. 2 KVV); c. Erteilung von Kostengutsprachen und Abwicklung des Verrechnungsverkehrs für ausserkantonale Hospitalisationen (Art. 41 Abs. 3 KVG); d. Instruktion und Unterstützung der anderen Amtsstellen und der Gemeinden beim Vollzug des Krankenversicherungsgesetzes.
+### 2 Es beaufsichtigt den Vollzug des Krankenversicherungsgesetzes durch andere Amtsstellen und die Gemeinden. Im Rahmen des Vollzugs obliegen ihm folgende Aufgaben: a. Behandlung von Ausnahmegesuchen von der Versicherungspflicht (Art. 10 Abs. 1 Verordnung über die Krankenversicherung [KVV]); b. periodische Orientierung der Bevölkerung über die Versicherungspflicht (Art. 10 Abs. 2 KVV); c. Erteilung von Kostengutsprachen und Abwicklung des Verrechnungsverkehrs für ausserkantonale Hospitalisationen (Art. 41 Abs. 3 KVG); d. Instruktion und Unterstützung der anderen Amtsstellen und der Gemeinden beim Vollzug des Krankenversicherungsgesetzes.
 
-### Art. 4 Kantonale Ausgleichskasse, Steuerverwaltung <a id="art-4"></a>
+#### Art. 4* Kantonale Ausgleichskasse, Steuerverwaltung <a id="art-4"></a>
 
-<sup>1</sup> Die Kantonale Ausgleichskasse vollzieht die Prämienverbilligung gemäss den Artikeln 11ff. dieses Gesetzes. Sie versendet und sammelt die Gesuche, legt die Anspruchsberechtigung fest, vollzieht deren Auszahlung, rechnet diese mit Bund und Kanton ab und führt das Einspracheverfahren durch. Der Kanton vergütet ihr die daraus entstehenden Vollzugskosten.
+### 1 Die Kantonale Ausgleichskasse vollzieht die Prämienverbilligung gemäss den Artikeln 11ff. dieses Gesetzes. Sie versendet und sammelt die Gesuche, legt die Anspruchsberechtigung fest, vollzieht deren Auszahlung, rechnet diese mit Bund und Kanton ab und führt das Einspracheverfahren durch. Der Kanton vergütet ihr die daraus entstehenden Vollzugskosten.
 
-<sup>2</sup> Die Kantonale Steuerverwaltung stellt den Vollzugsorganen alle vorhandenen notwendigen Steuerdaten zur Verfügung.
+### 2 Die Kantonale Steuerverwaltung stellt den Vollzugsorganen alle vorhandenen notwendigen Steuerdaten zur Verfügung.
 
-### Art. 5* <a id="art-5"></a>
+### 3 Die Ausgleichskasse hat den Versicherern die uneinbringlichen Prämien und Kostenbeteiligungen der Versicherungspflichtigen im Umfang des Leistungsobligatoriums zu ersetzen. Sie haftet nur soweit, als ein Verlustschein des Krankenversicherers vorliegt. Für ihre Zahlungen steht ihr das Rückgriffsrecht auf die Pflichtigen zu.
 
-Gemeinden
+### 4 Die Ausgleichskasse kann Leistungen nach diesem Gesetz mit ausstehenden Beiträgen an eidgenössische oder kantonale Sozialversicherungen verrechnen.
 
-<sup>1</sup> Die Ortsgemeinden vollziehen die Bestimmungen über das Versicherungsobligatorium. Sie sorgen dafür, dass jede pflichtige Person für Krankenpflege versichert ist.
+#### Art. 5* Gemeinden <a id="art-5"></a>
 
-<sup>2</sup> Die Fürsorgegemeinden wirken beim Vollzug der Bestimmungen über die Prämienverbilligung mit. Sie stellen den Vollzugsorganen die notwendigen Angaben über die Empfänger von Sozialhilfeleistungen zur Verfügung.
+### 1 Die Ortsgemeinden vollziehen die Bestimmungen über das Versicherungsobligatorium. Sie sorgen dafür, dass jede pflichtige Person für Krankenpflege versichert ist.
 
-<sup>3</sup> Die Sozialbehörden haben den Versicherern die uneinbringlichen Prämien und Kostenbeteiligungen der Versicherungspflichtigen im Umfang des Leistungsobligatoriums zu ersetzen. Die Kosten werden ihnen aus den Mitteln der Prämienverbilligung zurückerstattet. Den Sozialbehörden steht für ihre Zahlungen das Rückgriffsrecht auf die Pflichtigen zu.
+### 2 Die Fürsorgegemeinden wirken beim Vollzug der Bestimmungen über die Prämienverbilligung mit. Sie stellen den Vollzugsorganen die notwendigen Angaben über die Empfänger von Sozialhilfeleistungen zur Verfügung.
 
 ## VIII D/21/1
 
-### Art. 6 Verwaltungsgericht <a id="art-6"></a>
+### 3 Die Sozialbehörden am fürsorgerechtlichen Wohnsitz oder am Aufenthaltsort nehmen die Verlustscheine für die uneinbringlichen Prämien und Kostenbeteiligungen entgegen und leiten diese der Ausgleichskasse weiter.
 
-Das Verwaltungsgericht ist kantonales Versicherungsgericht gemäss Artikel 86 KVG und Artikel 47 Absätze 2 und 3 Bundesgesetz betreffend die Aufsicht über die privaten Versicherungseinrichtungen.
+#### Art. 6 Verwaltungsgericht Das Verwaltungsgericht ist kantonales Versicherungsgericht gemäss Artikel 86 KVG und Artikel 47 Absätze 2 und 3 Bundesgesetz betreffend die Aufsicht über die privaten Versicherungseinrichtungen. <a id="art-6"></a>
 
-### Art. 7 Schiedsgericht <a id="art-7"></a>
+#### Art. 7 Schiedsgericht Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG). <a id="art-7"></a>
 
-Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG).
+#### Art. 7<sup>a</sup> Subsidiarität Soweit dieses Gesetz keine Regelung enthält, finden die Vorschriften des Kantons und des Bundes über die eidgenössische Alters- und Hinterlassenenversicherung sowie des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts als ergänzendes Recht sinngemäss Anwendung. <a id="art-7a"></a>
 
 ## II. Versicherungsobligatorium
 
 ### Art. 8 Versicherungspflicht <a id="art-8"></a>
 
-<sup>1</sup> Die Ortsgemeinden sorgen für die Einhaltung der Versicherungspflicht gemäss den Bestimmungen des Krankenversicherungsgesetzes (Art. 3 und 6 KVG).
+### 1 Die Ortsgemeinden sorgen für die Einhaltung der Versicherungspflicht gemäss den Bestimmungen des Krankenversicherungsgesetzes (Art. 3 und 6 KVG).
 
-<sup>2</sup> Die Ortsgemeinden bezeichnen die zuständige Kontrollstelle, die die Einhaltung der Versicherungspflicht überwacht.
+### 2 Die Ortsgemeinden bezeichnen die zuständige Kontrollstelle, die die Einhaltung der Versicherungspflicht überwacht.
 
-<sup>3</sup> Die Ortsgemeinden informieren alle neu zuziehenden Personen sowie Eltern von Neugeborenen rechtzeitig über die Versicherungspflicht.
+### 3 Die Ortsgemeinden informieren alle neu zuziehenden Personen sowie Eltern von Neugeborenen rechtzeitig über die Versicherungspflicht.
 
-### Art. 9 Zuweisung einer versicherungspflichtigen Person <a id="art-9"></a>
+#### Art. 9 Zuweisung einer versicherungspflichtigen Person <a id="art-9"></a>
 
-<sup>1</sup> Die Kontrollstelle fordert eine versicherungspflichtige Person, die nicht versichert ist, auf, sich unverzüglich versichern zu lassen.
+### 1 Die Kontrollstelle fordert eine versicherungspflichtige Person, die nicht versichert ist, auf, sich unverzüglich versichern zu lassen.
 
-<sup>2</sup> Sie weist eine versicherungspflichtige Person, die nicht innert eines Monats dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
-
-<sup>3</sup> Die gesetzlichen Vertreter von Neugeborenen sowie alle Personen, die neu im Kanton Glarus Wohnsitz nehmen, haben innert dreier Monate der Kontrollstelle einen Versicherungsnachweis einzureichen. Andernfalls geht die Kontrollstelle gemäss den Absätzen 1 und 2 vor.
-
-### Art. 10* <a id="art-10"></a>
-
-Auskunfts- und Meldepflicht
-
-<sup>1</sup> Die Kontrollstelle kann von jeder versicherungspflichtigen Person einen Versicherungsnachweis verlangen.
+### 2 Sie weist eine versicherungspflichtige Person, die nicht innert eines Monats dieser Aufforderung nachgekommen ist, einem Versicherer zur Aufnahme zu.
 
 ## VIII D/21/1
 
-<sup>2</sup> Die Versicherer haben der zuständigen Kontrollstelle und den Aufsichtsbehörden Auskunft zu erteilen, welche Personen bei ihnen versichert sind.
+### 3 Die gesetzlichen Vertreter von Neugeborenen sowie alle Personen, die neu im Kanton Glarus Wohnsitz nehmen, haben innert dreier Monate der Kontrollstelle einen Versicherungsnachweis einzureichen. Andernfalls geht die Kontrollstelle gemäss den Absätzen 1 und 2 vor.
 
-<sup>3</sup> Zudem melden die Versicherer den örtlichen Sozialbehörden (Fürsorgerat) und der Kontrollstelle alle Versicherten, die mit Prämienzahlungen mehr als sechs Monate im Rückstand sind.
+#### Art. 10* Auskunfts- und Meldepflicht <a id="art-10"></a>
 
-<sup>4</sup> Die Fürsorgegemeinde am fürsorgerechtlichen Wohnsitz oder Aufenthaltsort der versicherungspflichtigen Person haftet für uneinbringliche Prämien oder Kostenbeteiligungen nur insoweit, als ein Verlustschein des Krankenversicherers vorliegt.
+### 1 Die Kontrollstelle kann von jeder versicherungspflichtigen Person einen Versicherungsnachweis verlangen.
+
+### 2 Die Versicherer haben der zuständigen Kontrollstelle und den Aufsichtsbehörden Auskunft zu erteilen, welche Personen bei ihnen versichert sind.
+
+### 3 Zudem melden die Versicherer den örtlichen Sozialbehörden (Fürsorgerat) und der Kontrollstelle alle Versicherten, die mit Prämienzahlungen mehr als sechs Monate im Rückstand sind.
+
+### 4 . . . . . .**
+
+#### Art. 10<sup>a</sup> Ausserordentliche Rechnungsstellung Die Sozialbehörden können in begründeten Fällen anordnen, dass die Rechnungsstellung der Versicherer für die Prämien direkt an sie erfolgt. Ein begründeter Fall liegt namentlich vor, wenn Anlass zur Befürchtung besteht, dass die ausbezahlte Prämienverbilligung nicht für die Begleichung der Prämienrechnungen verwendet wird und Prämien als uneinbringlich von der Ausgleichskasse entrichtet werden müssen (Art. 4 Abs. 3). <a id="art-10a"></a>
 
 ## III. Prämienverbilligung
 
-### Art. 11 Grundsatz <a id="art-11"></a>
+### Art. 11 Grundsatz Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen Beiträge zur Verbilligung der Prämien für die Krankenpflege-Grundversicherung im Rahmen des Bundesrechts (Art. 65 KVG). <a id="art-11"></a>
 
-Der Kanton gewährt Versicherten in bescheidenen wirtschaftlichen Verhältnissen Beiträge zur Verbilligung der Prämien für die Krankenpflege-Grundversicherung im Rahmen des Bundesrechts (Art. 65 KVG).
+### Art. 12* Berechtigte Personen <a id="art-12"></a>
 
-### Art. 12 Berechtigte Personen <a id="art-12"></a>
-
-<sup>1</sup> Eine Prämienverbilligung wird dem Versicherungsobligatorium unterliegenden Personen gewährt, sofern sie die Voraussetzungen dieses Gesetzes erfüllen und a. ihren steuerrechtlichen Wohnsitz im Kanton Glarus haben, oder b. eine Aufenthaltsbewilligung im Kanton Glarus besitzen, die mindestens drei Monate gültig ist, oder c. aufgrund des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten über die Freizügigkeit sowie seinem Anhang II der obligatorischen Krankenpflegeversicherung unterstellt sind und sofern für sie gemäss Zuständigkeitsregelung des Bundes der Kanton Glarus zuständig ist.
-
-<sup>2</sup> Der Regierungsrat kann den Kreis der anspruchsberechtigten Personen erweitern oder einschränken.
-
-<sup>3</sup> Eine Prämienverbilligung wird nur insoweit ausgerichtet, als diese nicht anderweitig für denselben Zeitraum geltend gemacht wird.
-
-<sup>4</sup> Personen, die sich freiwillig dem Versicherungsobligatorium unterstellen oder sich davon befreien lassen, sowie Personen, deren Prämien vom Bund übernommen werden, haben keinen Anspruch auf Prämienverbilligung.
-
-### Art. 12<sup>a</sup> <a id="art-12a"></a>
-
-Massgebende Verhältnisse
-
-<sup>1</sup> Massgebend für die persönlichen und familiären Verhältnisse ist grundsätzlich der 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
+### 1 Eine Prämienverbilligung wird dem Versicherungsobligatorium unterliegenden Personen gewährt, sofern sie die Voraussetzungen dieses Gesetzes erfüllen und a. ihren steuerrechtlichen Wohnsitz im Kanton Glarus haben, oder b. eine Aufenthaltsbewilligung im Kanton Glarus besitzen, die mindestens drei Monate gültig ist, oder
 
 ## VIII D/21/1
 
-<sup>2</sup> Massgebend für die wirtschaftlichen Verhältnisse sind grundsätzlich die aktuellen verfügbaren Steuerdaten am 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
+## c. aufgrund des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten über die Freizügigkeit sowie seinem Anhang II der obligatorischen Krankenpflegeversicherung unterstellt sind und sofern für sie gemäss Zuständigkeitsregelung des Bundes der Kanton Glarus zuständig ist.
 
-<sup>3</sup> Liegen keine zuverlässigen Steuerdaten vor, sistiert die Durchführungsstelle (Art. 4) das Verfahren.
+### 2 Der Regierungsrat kann den Kreis der anspruchsberechtigten Personen erweitern oder einschränken.
 
-<sup>4</sup> Weichen die aktuellen wirtschaftlichen Verhältnisse im Auszahlungsjahr erheblich von den definitiven Steuerfaktoren am Stichtag ab oder verändern sich die persönlichen sowie familiären Verhältnisse, kann jederzeit, jedoch vor Ablauf des Auszahlungsjahres, Antrag auf Prämienverbilligung gestellt werden. Der Regierungsrat regelt die Einzelheiten.
+### 3 Eine Prämienverbilligung wird nur insoweit ausgerichtet, als diese nicht anderweitig für denselben Zeitraum geltend gemacht wird.
 
-### Art. 13 Gesamtanspruch <a id="art-13"></a>
+### 4 Personen, die sich freiwillig dem Versicherungsobligatorium unterstellen oder sich davon befreien lassen, sowie Personen, deren Prämien vom Bund übernommen werden, haben keinen Anspruch auf Prämienverbilligung.
 
-<sup>1</sup> Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf die Prämienverbilligung.
+### 5 Volljährige Kinder in Ausbildung, deren Unterhalt zur Hauptsache von den Eltern in Erfüllung der gesetzlichen Unterstützungspflicht bestritten wird, haben keinen selbstständigen Anspruch auf Prämienverbilligung (Art. 13 Abs. 2 Bst. b).
 
-<sup>2</sup> Personen, die von Gesetzes wegen verpflichtet sind, für andere Personen die Krankenpflege-Grundversicherungsprämien zu bezahlen, haben zusammen mit den unterstützten Personen einen Gesamtanspruch auf die Prämienverbilligung.
+#### Art. 12<sup>a</sup> Massgebende Verhältnisse <a id="art-12a"></a>
 
-### Art. 14* <a id="art-14"></a>
+### 1 Massgebend für die persönlichen und familiären Verhältnisse ist grundsätzlich der 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
 
-Richtprämie
+### 2 Massgebend für die wirtschaftlichen Verhältnisse sind grundsätzlich die aktuellen verfügbaren Steuerdaten am 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
 
-<sup>1</sup> Für die Festsetzung der Prämienverbilligung legt die Sanitätsdirektion jährlich eine generelle Richtprämie fest.
+### 3 Liegen keine zuverlässigen Steuerdaten vor, sistiert die Durchführungsstelle (Art. 4) das Verfahren.
 
-<sup>2</sup> Die Richtprämien orientieren sich in der Regel an den vom Bund pro Personenkategorie festgelegten monatlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung. Ausnahmen bestimmt der Regierungsrat.
+### 4 Weichen die aktuellen wirtschaftlichen Verhältnisse im Auszahlungsjahr erheblich von den definitiven Steuerfaktoren am Stichtag ab oder verändern sich die persönlichen sowie familiären Verhältnisse, kann jederzeit, jedoch vor Ablauf des Auszahlungsjahres, Antrag auf Prämienverbilligung gestellt werden. Der Regierungsrat regelt die Einzelheiten.
 
-### Art. 15* <a id="art-15"></a>
+#### Art. 13* Gesamtanspruch <a id="art-13"></a>
 
-Berechnung der Prämienverbilligung
+### 1 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf die Prämienverbilligung.
 
-<sup>1</sup> Die massgebenden Richtprämien werden verbilligt, soweit sie einen Selbstbehalt in Form eines prozentualen Anteils am anrechenbaren Einkommen übersteigen. Der Landrat legt den prozentualen Anteil fest.
-
-<sup>2</sup> Der Landrat legt den Selbstbehalt nach Einkommenskategorien fest. Für Personen ohne zivilrechtlichen Wohnsitz in der Schweiz kann er unter Einhaltung des Nichtdiskriminierungsgrundsatzes andere Selbstbehalte festlegen.
-
-<sup>3</sup> Er legt die Selbstbehalte so fest, dass die maximalen Bundesbeiträge gemäss Bundegesetz ergänzt durch den gesetzlichen Kantonsanteil zur Finanzierung der Prämienverbilligung ausreichen und dass mindestens 50 Prozent der Bundesmittel ausgeschöpft werden.
+### 2 Im Weiteren können Personen einen Gesamtanspruch auf Prämienverbilligung geltend machen: a. für sich und ihre unmündigen Kinder, soweit sie in Erfüllung der gesetzlichen Pflicht deren Prämien für die obligatorische Krankenpflegeversicherung entrichtet haben; b. für sich und ihre volljährigen Kinder in Ausbildung, wenn sie in Erfüllung der gesetzlichen Unterstützungspflicht den Unterhalt zur Hauptsache bestreiten.
 
 ## VIII D/21/1
 
-### Art. 16* <a id="art-16"></a>
+### Art. 14* Richtprämie <a id="art-14"></a>
 
-Anrechenbares Einkommen
+### 1 Für die Festsetzung der Prämienverbilligung legt das Departement jährlich eine generelle Richtprämie fest.
 
-<sup>1</sup> Das anrechenbare Einkommen entspricht dem Bruttoeinkommen, erhöht um 10 Prozent des steuerbaren Vermögens gemäss den aktuell verfügbaren kantonalen Steuerdaten. Der Regierungsrat kann weitere Abzüge und Zuschläge zum Bruttoeinkommen bestimmen.
+### 2 Die Richtprämien orientieren sich in der Regel an den vom Bund pro Personenkategorie festgelegten monatlichen Durchschnittsprämien für die obligatorische Krankenpflegeversicherung. Ausnahmen bestimmt der Regierungsrat.
 
-<sup>2</sup> Bei Personen, die einen Gesamtanspruch haben, werden die anrechenbaren Einkommen zusammengezählt.
+#### Art. 15* Berechnung der Prämienverbilligung <a id="art-15"></a>
 
-<sup>3</sup> Entspricht das anrechenbare Einkommen einer Person offensichtlich ihrer wirtschaftlichen Leistungsfähigkeit nicht, kann auf letztere abgestellt werden.
+### 1 Die massgebenden Richtprämien werden verbilligt, soweit sie einen Selbstbehalt in Form eines prozentualen Anteils am anrechenbaren Einkommen übersteigen. Der Landrat legt den prozentualen Anteil fest.
 
-### Art. 17* <a id="art-17"></a>
+### 2 Der Landrat legt den Selbstbehalt nach Einkommenskategorien fest. Für Personen ohne zivilrechtlichen Wohnsitz in der Schweiz kann er unter Einhaltung des Nichtdiskriminierungsgrundsatzes andere Selbstbehalte festlegen.
 
-Sonderfälle
+### 3 Er legt die Selbstbehalte so fest, dass die maximalen Bundesbeiträge gemäss Bundegesetz ergänzt durch den gesetzlichen Kantonsanteil zur Finanzierung der Prämienverbilligung ausreichen und dass mindestens 50 Prozent der Bundesmittel ausgeschöpft werden.
 
-<sup>1</sup> Ergänzungsleistungsbezügern zur AHV und IV sowie Bezügern von Sozialhilfeleistungen, die nicht nur einmalig oder über eine kurze Zeit unterstützt werden müssen, werden die Richtprämien der Krankenpflege-Grundversicherung vollumfänglich verbilligt.
+#### Art. 16* Anrechenbares Einkommen <a id="art-16"></a>
 
-<sup>2</sup> Der Anspruch von Personen, die der Quellenbesteuerung unterliegen, wird aufgrund der quellensteuerpflichtigen Bruttoeinkünfte in dem für die Prämienverbilligung massgebenden Jahr ermittelt.
+### 1 Das anrechenbare Einkommen entspricht dem Bruttoeinkommen, erhöht um einen vom Landrat festgelegten Anteil des steuerbaren Vermögens gemäss den aktuell verfügbaren kantonalen Steuerdaten. Der Regierungsrat kann weitere Abzüge und Zuschläge zum Bruttoeinkommen bestimmen.
 
-<sup>3</sup> Anspruchsberechtigten Personen, die nicht während eines ganzen Kalenderjahres der Versicherungspflicht unterliegen, wird die Prämienverbilligung pro rata ausbezahlt.
+### 2 Bei Personen, die einen Gesamtanspruch haben, werden die anrechenbaren Einkommen zusammengezählt.
 
-<sup>4</sup> Für die Berechnung und die Ausrichtung der Prämienverbilligung von versicherten Personen mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft regelt der Regierungsrat das Verfahren. Insbesondere kann er das Bundesverfahren sowie die vom Bund festgelegten Durchschnittsprämien als massgeblich erklären.
+### 3 Entspricht das anrechenbare Einkommen einer Person offensichtlich ihrer wirtschaftlichen Leistungsfähigkeit nicht, kann auf letztere abgestellt werden.
 
-<sup>5</sup> Sistiert der Versicherer die Versicherungspflicht während der Dauer des Militärdienstes, kann der Regierungsrat während dieser Zeit auch die Prämienverbilligung sistieren.
+#### Art. 17* Sonderfälle <a id="art-17"></a>
 
-### Art. 18* <a id="art-18"></a>
-
-Ermittlung, Geltendmachung des Anspruchs
-
-<sup>1</sup> Bei Bezügern von Ergänzungs- und Sozialhilfeleistungen wird der Anspruch von Amtes wegen ermittelt und ausgerichtet. Der Regierungsrat kann dieses Verfahren auf weitere Anspruchsberechtigte nach Massgabe der im Budget bewilligten Mittel erweitern.
-
-<sup>2</sup> Uebrige Personen, die Anspruch auf eine Prämienverbilligung erheben, haben diesen mittels eines Anmeldeformulars und der notwendigen Unterlagen bei der Kantonalen Ausgleichskasse geltend zu machen. Zur Anmel-
+### 1 Ergänzungsleistungsbezügern zur AHV und IV sowie Bezügern von Sozialhilfeleistungen, die nicht nur einmalig oder über eine kurze Zeit unterstützt werden müssen, werden die Richtprämien der Krankenpflege-Grundversicherung vollumfänglich verbilligt.
 
 ## VIII D/21/1
 
-dung des Anspruches sind auch Dritte berechtigt, sofern sie die Anspruchsberechtigten regelmässig unterstützen oder dauernd betreuen.
+### 2 Der Anspruch von Personen, die der Quellenbesteuerung unterliegen, wird aufgrund der quellensteuerpflichtigen Bruttoeinkünfte in dem für die Prämienverbilligung massgebenden Jahr ermittelt.
 
-<sup>3</sup> Das Anmeldeformular wird den Gesuchstellern unter bestimmten, vom Regierungsrat festgelegten Bedingungen jeweils anfangs Jahr zugestellt. Es kann auch jederzeit bei der Ausgleichskasse bezogen werden.
+### 3 Anspruchsberechtigten Personen, die nicht während eines ganzen Kalenderjahres der Versicherungspflicht unterliegen, wird die Prämienverbilligung pro rata ausbezahlt.
 
-### Art. 19* <a id="art-19"></a>
+### 4 Für die Berechnung und die Ausrichtung der Prämienverbilligung von versicherten Personen mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft regelt der Regierungsrat das Verfahren. Insbesondere kann er das Bundesverfahren sowie die vom Bund festgelegten Durchschnittsprämien als massgeblich erklären.
 
-Verwirkung
+### 5 Sistiert der Versicherer die Versicherungspflicht während der Dauer des Militärdienstes, kann der Regierungsrat während dieser Zeit auch die Prämienverbilligung sistieren.
 
-Die Ansprüche auf individuelle Prämienverbilligung verwirken, wenn: a. anspruchsbegründende Aenderungen nicht innerhalb der vom Regierungsrat vorgeschriebenen Frist mitgeteilt werden; b. nachgeforderte Unterlagen nicht fristgerecht eingereicht werden; c. notwendige Auskünfte nicht fristgerecht erteilt werden.
+#### Art. 18* Ermittlung, Geltendmachung des Anspruchs <a id="art-18"></a>
 
-### Art. 20 Abtretung <a id="art-20"></a>
+### 1 Bei Bezügern von Ergänzungs- und Sozialhilfeleistungen wird der Anspruch von Amtes wegen ermittelt und ausgerichtet. Der Regierungsrat kann dieses Verfahren auf weitere Anspruchsberechtigte nach Massgabe der im Budget bewilligten Mittel erweitern.
 
-Behörden, Angehörige oder Dritte, welche die Prämie der Krankenpflege- Grundversicherung dem Versicherer bevorschussen, können sich den Anspruch auf die Prämienverbilligung abtreten lassen.
+### 2 Übrige Personen, die Anspruch auf eine Prämienverbilligung erheben, haben diesen mittels eines Anmeldeformulars und der notwendigen Unterlagen bei der Kantonalen Ausgleichskasse geltend zu machen. Zur Anmeldung des Anspruches sind auch Dritte berechtigt, sofern sie die Anspruchsberechtigten regelmässig unterstützen oder dauernd betreuen.
 
-### Art. 21* <a id="art-21"></a>
+### 3 Das Anmeldeformular wird den Gesuchstellern unter bestimmten, vom Regierungsrat festgelegten Bedingungen jeweils anfangs Jahr zugestellt. Es kann auch jederzeit bei der Ausgleichskasse bezogen werden.
 
-Auszahlung
+#### Art. 19* Verwirkung Die Ansprüche auf individuelle Prämienverbilligung verwirken, wenn: a. die Geltendmachung nicht innerhalb der vorgeschriebenen Fristen erfolgt; b. anspruchsbegründende Änderungen nicht innerhalb der vom Regierungsrat vorgeschriebenen Frist mitgeteilt werden; c. nachgeforderte Unterlagen nicht fristgerecht eingereicht werden; d. notwendige Auskünfte nicht erteilt werden. <a id="art-19"></a>
 
-<sup>1</sup> Die Auszahlung der Prämienverbilligung erfolgt bargeldlos und an eine schweizerische Zahladresse. Der Regierungsrat kann die Auszahlung geringfügiger Beiträge ausschliessen.
+#### Art. 20* Abtretung, Übergang <a id="art-20"></a>
 
-<sup>2</sup> Sofern die im Kanton tätigen Versicherer zur Mitwirkung bei der Prämienverbilligung zu den vom Regierungsrat festgelegten Bedingungen bereit sind, wird die Prämienverbilligung über die Versicherer ausbezahlt. In diesem Fall bestehen keine direkten Ansprüche der anspruchsberechtigten Person gegenüber dem Kanton.
-
-<sup>3</sup> Die Versicherer weisen die Prämienverbilligung gegenüber dem Anspruchsberechtigten im Einzelfall aus. Sie haben der Kantonalen Ausgleichskasse über die Verwendung der Prämienverbilligung Rechenschaft abzulegen.
-
-<sup>4</sup> . . . . . .**
-
-### Art. 22 Rückerstattung <a id="art-22"></a>
-
-<sup>1</sup> Eine zu Unrecht ausgerichtete Prämienverbilligung ist zurückzuerstatten. Der Rückerstattungsanspruch verjährt nach einem Jahr seit dem Zeitpunkt,
+### 1 Behörden, Angehörige oder Dritte, welche die Prämie der Krankenpflege- Grundversicherung dem Versicherer bevorschussen, können sich den Anspruch auf die Prämienverbilligung abtreten lassen.
 
 ## VIII D/21/1
 
-in dem die Kantonale Ausgleichskasse vom Rückerstattungsanspruch Kenntnis erhalten hat, spätestens nach fünf Jahren seit der Ausrichtung der Prämienverbilligung.
+### 2 Hat eine Sozialbehörde aufgrund von Artikel 10<sup>a</sup> die Prämien anstelle des Versicherten direkt dem Versicherer vergütet, so geht der Anspruch auf Prämienverbilligung auf die betreffende Gemeinde über.
 
-<sup>2</sup> Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, besteht kein Anspruch auf Vergütungs- oder Verzugszinsen.
+#### Art. 21* Auszahlung <a id="art-21"></a>
 
-### Art. 23* <a id="art-23"></a>
+### 1 Die Auszahlung der Prämienverbilligung erfolgt bargeldlos und an eine schweizerische Zahladresse. Der Regierungsrat kann die Auszahlung geringfügiger Beiträge ausschliessen.
 
-Finanzierung
+### 2 Sofern die im Kanton tätigen Versicherer zur Mitwirkung bei der Prämienverbilligung zu den vom Regierungsrat festgelegten Bedingungen bereit sind, wird die Prämienverbilligung über die Versicherer ausbezahlt. In diesem Fall bestehen keine direkten Ansprüche der anspruchsberechtigten Person gegenüber dem Kanton.
 
-<sup>1</sup> Die für die Prämienverbilligung erforderlichen Mittel werden finanziert durch: a. Beiträge des Bundes; b. die gemäss Bundesgesetz vorgeschriebenen Mindestleistungen des Kantons (Art. 66 Abs. 5 KVG).
+### 3 Die Versicherer weisen die Prämienverbilligung gegenüber dem Anspruchsberechtigten im Einzelfall aus. Sie haben der Kantonalen Ausgleichskasse über die Verwendung der Prämienverbilligung Rechenschaft abzulegen.
 
-<sup>2</sup> . . . . . .**
+### 4 . . . . . .**
+
+#### Art. 22 Rückerstattung <a id="art-22"></a>
+
+### 1 Eine zu Unrecht ausgerichtete Prämienverbilligung ist zurückzuerstatten. Der Rückerstattungsanspruch verjährt nach einem Jahr seit dem Zeitpunkt, in dem die Kantonale Ausgleichskasse vom Rückerstattungsanspruch Kenntnis erhalten hat, spätestens nach fünf Jahren seit der Ausrichtung der Prämienverbilligung.
+
+### 2 Auf Leistungen, die nach diesem Gesetz ausgerichtet werden, besteht kein Anspruch auf Vergütungs- oder Verzugszinsen.
+
+#### Art. 23* Finanzierung <a id="art-23"></a>
+
+### 1 Die für die Prämienverbilligung erforderlichen Mittel werden finanziert durch: a. Beiträge des Bundes; b. die gemäss Bundesgesetz vorgeschriebenen Mindestleistungen des Kantons (Art. 66 Abs. 5 KVG).
+
+### 2 . . . . . .**
+
+## VIII D/21/1
 
 ## IV. Rechtspflege
 
 ### Art. 24 Verwaltungsbeschwerdeverfahren <a id="art-24"></a>
 
-<sup>1</sup> Mit Verwaltungsbeschwerde können innert 30 Tagen Verfügungen und Entscheide der Gemeindebehörde in bezug auf das Versicherungsobligatorium bei der Sanitätsdirektion angefochten werden.
+### 1 Mit Verwaltungsbeschwerde können innert 30 Tagen Verfügungen und Entscheide der Gemeindebehörde in Bezug auf das Versicherungsobligatorium beim Departement angefochten werden.
 
-<sup>2</sup> Gegen erstinstanzliche Verfügungen der Sanitätsdirektion kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+### 2 Gegen erstinstanzliche Verfügungen des Departements kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
-<sup>3</sup> Beschwerdeentscheide der Sanitätsdirektion gemäss Absatz 1 unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^art_24-1] unmittelbar der Beschwerde an das Verwaltungsgericht.
+### 3 Beschwerdeentscheide des Departements gemäss Absatz 1 unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^3_beschwerdeentscheide_des_departements_-1] unmittelbar der
 
-<sup>4</sup> Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. Vorbehalten bleiben die bundesrechtlichen Vorschriften.
+[^3_beschwerdeentscheide_des_departements_-1]: GS III G/1 7.5.2006–30/31
 
-[^art_24-1]: GS III G/1
+## Beschwerde an das Verwaltungsgericht.
 
-### Art. 25 Rechtsmittel gegen Prämienverbilligungsentscheide <a id="art-25"></a>
+### 4 Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht. Vorbehalten bleiben die bundesrechtlichen Vorschriften.
 
-<sup>1</sup> Gegen Verfügungen der Kantonalen Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der gleichen Instanz eine schriftliche und begründete Einsprache erhoben werden. Das Einspracheverfahren ist kostenlos.
+#### Art. 25 Rechtsmittel gegen Prämienverbilligungsentscheide <a id="art-25"></a>
 
-<sup>2</sup> Gegen Einspracheentscheide der Kantonalen Ausgleichskasse kann innert 30 Tagen seit deren Mitteilung beim Verwaltungsgericht schriftlich Beschwerde eingereicht werden.
+### 1 Gegen Verfügungen der Kantonalen Ausgleichskasse kann innert 30 Tagen seit Zustellung bei der gleichen Instanz eine schriftliche und begründete Einsprache erhoben werden. Das Einspracheverfahren ist kostenlos.
+
+### 2 Gegen Einspracheentscheide der Kantonalen Ausgleichskasse kann innert
+
+### 30 Tagen seit deren Mitteilung beim Verwaltungsgericht schriftlich Beschwerde eingereicht werden.
+
+#### Art. 26 Verwaltungsgericht <a id="art-26"></a>
+
+### 1 Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten zwischen Krankenversicherern und Versicherten, Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung, Beschwerden gemäss den Artikeln 24 und 25 dieses Gesetzes sowie alle übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
+
+### 2 Das Verfahren richtet sich primär nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über die Krankenversicherung (Art. 86 und 87 KVG). Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes anwendbar.
 
 ## VIII D/21/1
 
-### Art. 26 Verwaltungsgericht <a id="art-26"></a>
+### Art. 27* Kantonales Schiedsgericht <a id="art-27"></a>
 
-<sup>1</sup> Das Verwaltungsgericht beurteilt als kantonales Versicherungsgericht Streitigkeiten zwischen Krankenversicherern und Versicherten, Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung, Beschwerden gemäss den Artikeln 24 und 25 dieses Gesetzes sowie alle übrigen Streitigkeiten aus der Anwendung des Bundesgesetzes über die Krankenversicherung, soweit dieses hiefür keine andere Behörde vorsieht.
+### 1 Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG).
 
-<sup>2</sup> Das Verfahren richtet sich primär nach den besonderen Verfahrensbestimmungen des Bundesgesetzes über die Krankenversicherung (Art. 86 und 87 KVG). Subsidiär sind die Bestimmungen des Verwaltungsrechtspflegegesetzes anwendbar.
+### 2 Das Schiedsgericht besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Vertretern der Versicherer und der betroffenen Leistungserbringer als Schiedsrichter, die im Kanton nicht stimmberechtigt sein müssen.
 
-### Art. 27 Kantonales Schiedsgericht <a id="art-27"></a>
+### 3 Der Verwaltungsgerichtspräsident ernennt fallweise die jeweiligen Mitglieder des Schiedsgerichts auf Vorschlag der Parteien und bezeichnet den Sekretär. Die Entschädigung der Schiedsrichter richtet sich nach dem Beschluss über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder.
 
-<sup>1</sup> Das Schiedsgericht beurteilt Streitigkeiten zwischen Versicherern und Leistungserbringern sowie über die Ablehnung von Vertrauensärzten (Art. 89 KVG).
+### 4 Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der besonderen Bestimmungen des Krankenversicherungsgesetzes (Art. 89 Abs. 4 und 5 KVG), nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
 
-<sup>2</sup> Das Schiedsgericht besteht aus dem Verwaltungsgerichtspräsidenten als Vorsitzendem und je zwei Schiedsrichtern, die auf Vorschlag der Krankenversicherer bzw. der Leistungserbringer durch den Regierungsrat bestimmt werden. Der Regierungsrat bestimmt im weiteren die Ersatzschiedsrichter sowie die Entschädigung der Schiedsrichter.
+#### Art. 28 Strafverfolgung Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen ist Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der Strafprozessordnung[^art_28-1] (Art. 92–95 KVG). <a id="art-28"></a>
 
-<sup>3</sup> Der Verwaltungsgerichtspräsident bestimmt den Sekretär des Schiedsgerichtes.
-
-<sup>4</sup> Das Verfahren vor dem Schiedsgericht richtet sich, unter Vorbehalt der besonderen Bestimmungen des Krankenversicherungsgesetzes (Art. 89 Abs. 4 und 5 KVG), nach den Bestimmungen des Verwaltungsrechtspflegegesetzes.
-
-### Art. 28 Strafverfolgung <a id="art-28"></a>
-
-Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen ist Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der Strafprozessordnung[^art_28-1] (Art. 92–95 KVG).
-
-[^art_28-1]: GS III F/1 1.7.2002–27
+[^art_28-1]: GS III F/1
 
 ## V. Schlussbestimmungen
 
-### Art. 29 Inkrafttreten <a id="art-29"></a>
+### Art. 29 Inkrafttreten Dieses Einführungsgesetz tritt am 1. Januar 1997 in Kraft. <a id="art-29"></a>
 
-Dieses Einführungsgesetz tritt am 1. Januar 1997 in Kraft.
+### Art. 30 Aufhebung und Änderung bisherigen Rechts <a id="art-30"></a>
+
+### 1 Folgende Erlasse werden aufgehoben: a. Einführungsgesetz vom 2. Mai 1965 zum Bundesgesetz über die Krankenversicherung und zum Bundesgesetz über die Unfallversicherung; b. Gesetz vom 7. Mai 1967 über die Ausrichtung von Kantonsbeiträgen an Krankenkassen, mit Wirkung ab 1. Januar 1996.
 
 ## VIII D/21/1
 
-### Art. 30 Aufhebung und Aenderung bisherigen Rechts <a id="art-30"></a>
+### 2 Das Gesetz vom 1. Mai 1966 über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2_das_gesetz_vom_1_mai_1966_über_kantona-1] wird wie folgt geändert:
 
-<sup>1</sup> Folgende Erlasse werden aufgehoben: a. Einführungsgesetz vom 2. Mai 1965 zum Bundesgesetz über die Krankenversicherung und zum Bundesgesetz über die Unfallversicherung; b. Gesetz vom 7. Mai 1967 über die Ausrichtung von Kantonsbeiträgen an Krankenkassen, mit Wirkung ab 1. Januar 1996.
+[^2_das_gesetz_vom_1_mai_1966_über_kantona-1]: GS VIII D/13/1 7.5.2006–30/31
 
-<sup>2</sup> Das Gesetz vom 1. Mai 1966 über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^art_30-1] wird wie folgt geändert: Art. 7; Abzüge vom Einkommen (Vom Einkommen werden abgezogen:) Buchstaben a–c: unverändert d: Prämien für Lebens-, Unfall-, Invaliden- und Arbeitslosenversicherungen bis zum jährlichen Höchstbetrag von 300 Franken bei Alleinstehenden und 500 Franken bei Ehepaaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern sowie Beiträge an die AHV, die IV und die Erwerbsersatzordnung; Buchstaben e und f: unverändert.
+#### Art. 7; Abzüge vom Einkommen (Vom Einkommen werden abgezogen:) Buchstaben a–c: unverändert d: Prämien für Lebens-, Unfall-, Invaliden- und Arbeitslosenversicherungen bis zum jährlichen Höchstbetrag von 300 Franken bei Alleinstehenden und 500 Franken bei Ehepaaren und Personen mit rentenberechtigten oder an der Rente beteiligten Kindern sowie Beiträge an die AHV, die IV und die Erwerbsersatzordnung; Buchstaben e und f: unverändert. <a id="art-7-2"></a>
 
-[^art_30-1]: GS VIII D/13/1
+** Aufgehoben LG 5. Mai 2002 per sofort
 
-** Aufgehoben LG 5. Mai 2002 per 1. Januar 2003
-
-** Aufgehoben LG 5. Mai per sofort
-
-Aenderungen des Einführungsgesetzes:
+Änderungen des Einführungsgesetzes:
 
 Art. (15 Abs. 1), 17 Abs. 1, (21 Abs. 2) in Kraft ab 1. Januar 1997
 
-Art. 5 Abs. 3 (n), 10 Abs. 4, 12 Abs. 1 (mit Ausnahme von Bst. c),
+Art. (5 Abs. 3 [n]), (10 Abs. 4), 12 Abs. 1 (mit Ausnahme von Bst. c),
 
-3 und 4 (n), 12a (n),14,16,17 Abs. 5 (n), 18 Abs. 2 und 3, 19, 21 Abs.1,
+3 und 4 (n), 12a (n), 14, (16), 17 Abs. 5 (n), 18 Abs. 2 und 3, (19), 21
 
-2 und 4 (+) in Kraft ab 1. Januar 2003; Art. 2 Abs. 3, 12 Abs. 1 Bst. c,
+Abs. 1, 2 und 4 (+) in Kraft ab 1. Januar 2003; Art. 2 Abs. 3, 12 Abs. 1
 
-17 Abs. 4 (n), in Kraft mit Inkrafttreten bilaterale Verträge (1. Juni
+Bst. c, 17 Abs. 4 (n), in Kraft mit Inkrafttreten bilaterale Verträge
 
-2002); Art. 15, 23 Abs. 2 (+) in Kraft ab sofort
+(1. Juni 2002); Art. 15, 23 Abs. 2 (+) in Kraft ab sofort
+
+Art. 27 Abs. 2 und 3 in Kraft ab 1. Juli 2006 (Anpassung von Geset-
+
+zen an die Verwaltungsorganisation 2006)
+
+Art. 4 Abs. 3 (n) und 4 (n), 5 Abs. 3, 7a (n), 10 Abs. 4 (+), 10a (n), 12
+
+Abs. 5 (n), 13 Abs. 2, 16 Abs. 1, 19, 20 in Kraft ab 1. Januar 2006,
+
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+
+(GS II A/3/2): Art. 3, 14, 24 Abs. 1–3 in Kraft ab LG 7. Mai 2006
