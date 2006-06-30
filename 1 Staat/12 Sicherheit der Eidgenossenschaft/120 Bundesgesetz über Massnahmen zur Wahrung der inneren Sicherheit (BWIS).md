@@ -3,8 +3,8 @@ sr: "120"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20040401/de"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/de"
+version_date: "2006-07-01"
 type: "Bundesgesetz"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -17,7 +17,7 @@ source_format: "doc"
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 22. Juli 2003)
+vom 21. März 1997 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -176,7 +176,7 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 <sup>2</sup> Die Sicherheitsorgane dürfen besonders schützenswerte Personendaten und Persönlichkeitsprofile nur im Rahmen der Verordnung bearbeiten; der Bundesrat berücksichtigt insbesondere die Art eines Verdachts sowie die Risiken, die eine Bearbeitung für die betroffene Person mit sich bringt.
 
-<sup>3</sup> Das Bundesamt bearbeitet die Daten, welche jederzeit rasch greifbar sein müssen, mit einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben nach diesem Gesetz betrauten Personen des Bundesamtes, den anderen Polizei- und Strafverfolgungsbehörden des Bundes sowie den Sicherheitsorganen der Kantone über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für den Anschluss der kantonalen Sicherheitsorgane im einzelnen fest. Das Departement regelt die Zugriffsrechte.
+<sup>3</sup> Das Bundesamt bearbeitet die Daten, welche jederzeit rasch greifbar sein müssen, mit einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben nach diesem Gesetz betrauten Personen des Bundesamtes, den anderen Polizei- und Strafverfolgungsbehörden des Bundes sowie den Sicherheitsorganen der Kantone über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für den Anschluss der kantonalen Sicherheitsorgane im Einzelnen fest. Das Departement regelt die Zugriffsrechte.
 
 <sup>4</sup> Die Daten, die ausserhalb eines gerichtspolizeilichen Ermittlungsverfahrens beschafft werden, und die Daten der gerichtlichen Polizei werden im Informationssystem getrennt bearbeitet. Dieses muss von andern Informationssystemen der Polizei oder der Verwaltung getrennt geführt werden.
 
@@ -211,12 +211,12 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 <sup>3</sup> Das Bundesamt kann im Einzelfall Personendaten an Sicherheitsorgane von Staaten weitergeben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn ein Gesetz oder eine genehmigte zwischenstaatliche Vereinbarung es vorsieht oder wenn:
 
-- a. die Information benötigt wird, um ein auch in der Schweiz strafbares Vebrechen oder Vergehen zu verhindern oder aufzuklären;
+- a. die Information benötigt wird, um ein auch in der Schweiz strafbares Verbrechen oder Vergehen zu verhindern oder aufzuklären;
 - b. damit ein schweizerisches Ersuchen um Information begründet werden muss;
 - c. es im Interesse der betroffenen Person liegt und diese zugestimmt hat oder deren Zustimmung nach den Umständen angenommen werden kann;
 - d. es zur Wahrung erheblicher Sicherheitsinteressen der Schweiz oder des Empfängerstaates unerlässlich ist.
 
-<sup>4</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person durch die Datenübermittlung der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Europäischen Menschenrechtskonvention[^art_17weitergabe-1] ausgesetzt werden könnte.
+<sup>4</sup> Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person durch die Datenübermittlung der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile für Leib, Leben oder Freiheit im Sinne der Europäischen Menschenrechtskonvention vom 4. November 1950[^art_17weitergabe-1] ausgesetzt werden könnte.
 
 <sup>5</sup> Werden die Personendaten in einem Verfahren benötigt, so gelten die massgebenden Bestimmungen über die Rechtshilfe.
 
@@ -228,19 +228,23 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 ### Art. 18 Auskunftsrecht <a id="art-18"></a>
 
-<sup>1</sup> Jede Person kann beim Eidgenössischen Datenschutzbeauftragten verlangen, dass er prüfe, ob im Informationssystem des Bundesamtes rechtmässig Daten über sie bearbeitet werden. Der Datenschutzbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an das Bundesamt gerichtet habe.
+<sup>1</sup> Jede Person kann beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten verlangen, dass er prüfe, ob im Informationssystem des Bundesamtes rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an das Bundesamt gerichtet habe.[^art_18auskunftsrecht-1]
 
-<sup>2</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann von der Eidgenössischen Datenschutzkommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutzbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Datenschutzkommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.
+<sup>2</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann von der Eidgenössischen Datenschutz- und Öffentlichkeitskommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Datenschutz- und Öffentlichkeitskommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.[^art_18auskunftsrecht-2]
 
-<sup>3</sup> Der Eidgenössische Datenschutzbeauftragte kann ausnahmsweise nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^art_18auskunftsrecht-1] über den Datenschutz (DSG) der gesuchstellenden Person in angemessener Weise Auskunft erteilen, wenn damit keine Gefährdung der inneren oder der äusseren Sicherheit verbunden ist und wenn der gesuchstellenden Person sonst ein erheblicher, nicht wiedergutzumachender Schaden erwächst.
+<sup>3</sup> Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte kann ausnahmsweise nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^art_18auskunftsrecht-3] über den Datenschutz (DSG) der gesuchstellenden Person in angemessener Weise Auskunft erteilen, wenn damit keine Gefährdung der inneren oder der äusseren Sicherheit verbunden ist und wenn der gesuchstellenden Person sonst ein erheblicher, nicht wiedergutzumachender Schaden erwächst.[^art_18auskunftsrecht-4]
 
-<sup>4</sup> Die Kantone überweisen Gesuche, die sich auf Akten des Bundes beziehen, an den Eidgenössischen Datenschutzbeauftragten.
+<sup>4</sup> Die Kantone überweisen Gesuche, die sich auf Akten des Bundes beziehen, an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.[^art_18auskunftsrecht-5]
 
 <sup>5</sup> Im Anschluss an das Auskunftsgesuch überprüft das Bundesamt unabhängig von den festgelegten Laufzeiten, ob die vorhandenen Daten noch benötigt werden. Alle nicht mehr benötigten Daten werden im Informationssystem gelöscht.
 
 <sup>6</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Geheimhaltungsinteressen zur Wahrung der inneren Sicherheit, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des DSG Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
 
-[^art_18auskunftsrecht-1]: SR 235.1
+[^art_18auskunftsrecht-1]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
+[^art_18auskunftsrecht-2]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
+[^art_18auskunftsrecht-3]: SR 235.1
+[^art_18auskunftsrecht-4]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
+[^art_18auskunftsrecht-5]: Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004, in Kraft seit 1. Juli 2006 (SR 152.3).
 
 ## 4. Abschnitt: Personensicherheitsprüfungen
 
@@ -248,7 +252,7 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 <sup>1</sup> Der Bundesrat kann Sicherheitsprüfungen vorsehen für Bedienstete des Bundes, Angehörige der Armee und Dritte, die an klassifizierten Projekten im Bereich der inneren oder der äusseren Sicherheit mitwirken, wenn sie bei ihrer Tätigkeit:
 
-- a. regelmässigen und weitreichenden Einblick in die Regierungstätigkeit oder in wichtige sicherheitspolitische Geschäfte haben und darauf Einfluss nehmen können;
+- a. regelmässigen und weit reichenden Einblick in die Regierungstätigkeit oder in wichtige sicherheitspolitische Geschäfte haben und darauf Einfluss nehmen können;
 - b. regelmässig Zugang zu Geheimnissen der inneren oder der äusseren Sicherheit oder zu Informationen haben, deren Aufdeckung die Erfüllung wesentlicher Aufgaben des Bundes gefährden könnte;
 - c. als Angehörige der Armee Zugang zu klassifizierten Informationen, Materialien oder Anlagen haben;
 - d. als Vertragspartner oder deren Mitarbeiter an klassifizierten Projekten des Bundes mitwirken oder aufgrund von Geheimschutzvereinbarungen überprüft werden müssen;
@@ -313,7 +317,7 @@ Die Kantone erstatten dem Bundesamt unaufgefordert Meldung, wenn sie konkrete Ge
 
 <sup>5</sup> Das Departement setzt einen Koordinationsausschuss ein, der das Leitbild nach Artikel 5 Absatz 1 Buchstabe b entwirft, wichtige Massnahmen koordiniert und das Bundesamt bei seinen Aufgaben unterstützt.
 
-[^art_23schutz-1]: SR 170.21
+[^art_23schutz-1]: [BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273 Anhang Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
 ### Art. 24 Erfüllung der völkerrechtlichen Schutzpflichten <a id="art-24"></a>
 
@@ -323,9 +327,9 @@ Die Kantone treffen in Absprache mit dem Bundesamt die Massnahmen auf ihrem Gebi
 
 ### Art. 25 Parlamentarische Kontrolle <a id="art-25"></a>
 
-Die parlamentarische Kontrolle wird von der Geschäftsprüfungsdelegation nach Massgabe des Geschäftsverkehrsgesetzes[^art_25parlamentarische-1] wahrgenommen.
+Die parlamentarische Kontrolle wird von der Geschäftsprüfungsdelegation nach Massgabe des Geschäftsverkehrsgesetzes vom 23. März 1962[^art_25parlamentarische-1] wahrgenommen.
 
-[^art_25parlamentarische-1]: SR 171.11
+[^art_25parlamentarische-1]: SR 171.11. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
 
 ### Art. 26 Verwaltungskontrolle <a id="art-26"></a>
 
