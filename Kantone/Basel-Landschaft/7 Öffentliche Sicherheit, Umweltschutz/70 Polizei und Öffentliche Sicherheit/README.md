@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [700](700%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-07-01 | 2006-07-01 |
 | [700.11](700.11%20Verordnung%20zum%20Polizeigesetz%20%28Polizeiverordnung%2C%20PolV%29.md) | Verordnung zum Polizeigesetz | Polizeiverordnung, PolV | 2000-01-01 | 2000-01-01 |
 | [700.12](700.12%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-05-15 | 1996-05-15 |
 | [700.13](700.13%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-12-08 | 2004-12-08 |
