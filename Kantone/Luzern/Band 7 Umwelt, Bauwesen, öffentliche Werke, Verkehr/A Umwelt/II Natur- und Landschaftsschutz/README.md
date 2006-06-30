@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 89](https://img.shields.io/badge/Erlasse-89-A3261F)
 
 ## Erlasse
 
@@ -97,4 +97,3 @@
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2004-04-01 |
 | [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2004-04-01 |
 | [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2004-04-01 |
-| [7a](7a%20Gesetz%20%C3%BCber%20die%20Bev%C3%B6lkerungsstatistik.md) | Gesetz über die Bevölkerungsstatistik |  | 1987-01-01 | 1987-01-01 |
