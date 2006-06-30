@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [411.1](411.1%20Konkordat%20%C3%BCber%20die%20Schulkoordination.md) | Konkordat über die Schulkoordination |  | 1971-04-29 | 1971-07-09 |
-| [411.2](411.2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 1995-01-01 |
+| [411.2](411.2%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 1995-01-01 | 2006-07-01 |
 | [411.214](411.214%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 2006-01-01 |
 | [411.216](411.216%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 2000-01-01 | 2000-01-01 |
 | [411.218](411.218%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Lehrdiplome%20in%20Schulischer%20Heilp%C3%A4dagogik.md) | Reglement über die Anerkennung der Lehrdiplome in Schulischer Heilpädagogik |  | 1999-01-01 | 1999-01-01 |
