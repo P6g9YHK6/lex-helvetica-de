@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -18,5 +18,6 @@
 | [0.311.42](0.311.42%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20der%20Verbreitung%20und%20des%20Vertriebes%E2%80%A6%20%28mit%20Schlussakte%29.md) | Internationales Übereinkommen vom 12. September 1923 zur Bekämpfung der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen (mit Schlussakte) |  | 1926-02-01 | 2002-05-14 ([AS 2002 2729](https://fedlex.data.admin.ch/eli/oc/2002/399)) |
 | [0.311.51](0.311.51%20Internationales%20Abkommen%20zur%20Bek%C3%A4mpfung%20der%20Falschm%C3%BCnzerei%20%28mit%20Prot.%29.md) | Internationales Abkommen vom 20. April 1929 zur Bekämpfung der Falschmünzerei (mit Prot.) |  | 1949-04-01 | 2004-07-01 ([AS 2004 4135](https://fedlex.data.admin.ch/eli/oc/2004/611)) |
 | [0.311.53](0.311.53%20%C3%9Cbereinkommen%20%C3%BCber%20Geldw%C3%A4scherei%20sowie%20Ermittlung%2C%20Beschlagnahme%20und%20Einziehung%20von%20Ertr%C3%A4gen%20aus%E2%80%A6%20%281990%29.md) | Übereinkommen vom 8. November 1990 über Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus Straftaten |  | 1993-09-01 | 2005-11-30 ([AS 2006 763](https://fedlex.data.admin.ch/eli/oc/2006/109)) |
+| [0.311.55](0.311.55%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%281999%29.md) | Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption |  | 2006-07-01 | 2006-07-01 ([AS 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2005-09-23 ([AS 2005 4991](https://fedlex.data.admin.ch/eli/oc/2005/681)) |
 | [0.312.5](0.312.5%20Europ%C3%A4isches%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Opfer%20von%20Gewalttaten%20%281983%29.md) | Europäisches Übereinkommen vom 24. November 1983 über die Entschädigung für Opfer von Gewalttaten |  | 1993-01-01 | 2004-08-17 ([AS 2005 1149](https://fedlex.data.admin.ch/eli/oc/2005/154)) |
