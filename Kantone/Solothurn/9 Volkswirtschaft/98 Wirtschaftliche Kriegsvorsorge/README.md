@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [981.22](981.22%20Verordnung%20%C3%BCber%20Organisation%20und%20Aufgaben%20der%20Kriegswirtschaft%20im%20Kanton%20Solothurn.md) | Verordnung über Organisation und Aufgaben der Kriegswirtschaft im Kanton Solothurn |  | 1961-09-01 | 1961-09-01 |
+| [981.21](981.21%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20wirtschaftliche%20Landesversorgung%20%28EG%20LVG%29.md) | Einführungsgesetz zum Bundesgesetz über die wirtschaftliche Landesversorgung | EG LVG | 2006-07-01 | 2006-07-01 |
