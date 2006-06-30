@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [360](360%20Bundesgesetz%20%C3%BCber%20kriminalpolizeiliche%20Zentralstellen%20des%20Bundes%20%28ZentG%29.md) | Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG) | ZentG | 1995-03-15 | 2004-04-01 ([AS 2003 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)) |
+| [360](360%20Bundesgesetz%20%C3%BCber%20kriminalpolizeiliche%20Zentralstellen%20des%20Bundes%20%28ZentG%29.md) | Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG) | ZentG | 1995-03-15 | 2006-07-01 ([AS 2006 2319](https://fedlex.data.admin.ch/eli/oc/2006/355)) |
 | [360.1](360.1%20Verordnung%20%C3%BCber%20die%20Wahrnehmung%20kriminalpolizeilicher%20Aufgaben%20im%20Bundesamt%20f%C3%BCr%20Polizei.md) | Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei |  | 2002-01-01 | 2005-07-01 ([AS 2005 2503](https://fedlex.data.admin.ch/eli/oc/2005/426)) |
 | [360.2](360.2%20Verordnung%20%C3%BCber%20das%20Informationssystem%20der%20Bundeskriminalpolizei%20%28JANUS-Verordnung%29.md) | Verordnung vom 30. November 2001 über das Informationssystem der Bundeskriminalpolizei (JANUS-Verordnung) |  | 2002-01-01 | 2006-04-01 ([AS 2006 941](https://fedlex.data.admin.ch/eli/oc/2006/169)) |
 | [361.2](361.2%20Verordnung%20%C3%BCber%20das%20informatisierte%20Personennachweis-%2C%20Aktennachweis%E2%80%A6%20%28IPAS-Verordnung%29.md) | Verordnung vom 21. November 2001 über das informatisierte Personennachweis-, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung) |  | 2002-01-01 | 2006-04-01 ([AS 2006 945](https://fedlex.data.admin.ch/eli/oc/2006/170)) |

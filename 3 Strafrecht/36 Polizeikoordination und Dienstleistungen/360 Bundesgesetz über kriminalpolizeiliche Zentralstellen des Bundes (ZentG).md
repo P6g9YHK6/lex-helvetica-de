@@ -3,8 +3,8 @@ sr: "360"
 title: "Bundesgesetz über kriminalpolizeiliche Zentralstellen des Bundes (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/de"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/de"
+version_date: "2006-07-01"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ZentG)[^zentg_1-1]
 
-vom 7. Oktober 1994  (Stand am 22. Juli 2003)
+vom 7. Oktober 1994 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -166,13 +166,15 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 <sup>1</sup> Die Beschaffung von Personendaten braucht für die betroffene Person nicht erkennbar zu sein, sofern der Zweck der Strafverfolgung es erfordert. Ist die Beschaffung der Daten für die betroffene Person nicht erkennbar, so muss diese nachträglich darüber informiert werden, sofern nicht wichtige Interessen der Strafverfolgung entgegenstehen oder die nachträgliche Mitteilung mit einem unverhältnismässigen Aufwand verbunden wäre.
 
-<sup>2</sup> Jede Person kann vom Eidgenössischen Datenschutzbeauftragten[^art_14-1] verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über sie bearbeitet werden. Der Datenschutzbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an die Zentralstelle gerichtet habe.
+<sup>2</sup> Jede Person kann vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^art_14-1] verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an die Zentralstelle gerichtet habe.[^art_14-2]
 
-<sup>3</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann jedoch von der Eidgenössischen Datenschutzkommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutzbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Eidgenössische Datenschutzkommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.
+<sup>3</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann jedoch von der Eidgenössischen Datenschutz- und Öffentlichkeitskommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Eidgenössische Datenschutz- und Öffentlichkeitskommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.[^art_14-3]
 
 <sup>4</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des Datenschutzgesetzes Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
 
-[^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26ff. des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. 
+[^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26 ff. des BG vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. 
+[^art_14-2]: Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (SR 152.3). 
+[^art_14-3]: Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (SR 152.3). 
 
 ## 5. Abschnitt: Schlussbestimmungen
 
@@ -180,8 +182,7 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 Der Bundesrat regelt durch Verordnung:
 
-- a. die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme;
-- b. das Zugriffsrecht und den Umfang des Zugriffs durch Stellen des Bundes und der kantonalen Behörden;
+- a. die Einzelheiten der Datenverarbeitung durch die Zentralstellen und die Koordination der Systeme; b. das Zugriffsrecht und den Umfang des Zugriffs durch Stellen des Bundes und der kantonalen Behörden;
 - c. die Aufbewahrungsdauer der Daten, Kontrollen und Schutzbestimmungen.
 
 ### Art. 16 Referendum und Inkrafttreten <a id="art-16"></a>
@@ -190,6 +191,6 @@ Der Bundesrat regelt durch Verordnung:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 15. März 199518
+Datum des Inkrafttretens: 15. März 199520
 
-<sup>18</sup> BRB vom 22. Febr. 1995 (AS 1995 880) 
+<sup>20</sup> BRB vom 22. Febr. 1995 (AS 1995 880) 
