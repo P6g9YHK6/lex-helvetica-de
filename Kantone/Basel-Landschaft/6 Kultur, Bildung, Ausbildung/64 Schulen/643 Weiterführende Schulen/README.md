@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [643.11](643.11%20Verordnung%20%C3%BCber%20das%20Gymnasium%20%28Maturit%C3%A4tsschule%E2%80%A6%20%28Maturit%C3%A4tsschule%20und%20Fachmittelschule%29.md) | Verordnung über das Gymnasium (Maturitätsschule, Diplommittelschule DMS 3 und Fachmaturitätsschule) | Maturitätsschule und Fachmittelschule | 2004-08-01 | 2004-08-01 |
+| [643.12](643.12%20Vertrag%20%C3%BCber%20das%20Regionale%20Gymnasium%20Laufental-Thierstein.md) | Vertrag über das Regionale Gymnasium Laufental-Thierstein |  | 2006-07-01 | 2006-07-01 |
 | [643.13](643.13%20Aufnahmeordnung%20des%20Regionalen%20Gymnasiums%20Laufental-Thierstein.md) | Aufnahmeordnung des Regionalen Gymnasiums Laufental-Thierstein |  | 1994-10-01 | 1994-10-01 |
 | [643.15](643.15%20Verordnung%20%C3%BCber%20den%20Besuch%20von%20Schulen%20der%20Sekundarstufe%20II%20im%20Kanton%20Basel-Stadt%20durch%20Sch%C3%BClerinnen%E2%80%A6.md) | Verordnung über den Besuch von Schulen der Sekundarstufe II im Kanton Basel-Stadt durch Schülerinnen und Schüler der Einwohnergemeinden Allschwil und Schönenbuch |  | 2004-01-01 | 2004-01-01 |
 | [643.161](643.161%20Reglement%20%C3%BCber%20die%20%C3%9Cbertrittsbedingungen%20der%20Sch%C3%BClerinnen%20und%20Sch%C3%BCler%20aus%20dem%20Fricktal%E2%80%A6.md) | Reglement über die Übertrittsbedingungen der Schülerinnen und Schüler aus dem Fricktal an die basellandschaftlichen Gymnasien |  | 2005-08-01 | 2005-08-01 |
