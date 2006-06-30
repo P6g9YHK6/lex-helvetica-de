@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -23,5 +23,3 @@
 | [211.9](211.9%20Schulbautenverordnung.md) | Schulbautenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [212.1](212.1%20Kindergartengesetz.md) | Kindergartengesetz |  | 2004-06-01 | 2006-04-01 |
 | [212.11](212.11%20Kindergartenverordnung.md) | Kindergartenverordnung |  | 1997-08-01 | 1997-08-01 |
-| [212.3](212.3%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars |  | 1991-04-01 | 1991-04-01 |
-| [212.31](212.31%20Aufnahmereglement%20des%20kantonalen%20Kinderg%C3%A4rtnerinnenseminars%20f%C3%BCr%20den%20ausserordentlichen%20Lehrgang.md) | Aufnahmereglement des kantonalen Kindergärtnerinnenseminars für den ausserordentlichen Lehrgang |  | 1990-08-21 | 1990-08-21 |
