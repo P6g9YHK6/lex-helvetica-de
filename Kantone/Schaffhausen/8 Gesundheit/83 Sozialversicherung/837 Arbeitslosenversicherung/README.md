@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [837.100](837.100%20Arbeitslosenhilfegesetz%20%28AHG%29.md) | Arbeitslosenhilfegesetz | AHG | 2000-01-01 | 2000-01-01 |
+| [837.100](837.100%20Arbeitslosenhilfegesetz%20%28AHG%29.md) | Arbeitslosenhilfegesetz | AHG | 2000-01-01 | 2006-07-01 |
 | [837.101](837.101%20Verordnung%20zum%20Arbeitslosenhilfegesetz.md) | Verordnung zum Arbeitslosenhilfegesetz |  | 2000-01-01 | 2000-01-01 |
 | [837.102](837.102%20Beschluss%20%C3%BCber%20den%20Ansatz%20der%20Arbeitgeber-%20und%20Arbeitnehmerbeitr%C3%A4ge%20an%20den%20kantonalen%20Sozialfonds.md) | Beschluss über den Ansatz der Arbeitgeber- und Arbeitnehmerbeiträge an den kantonalen Sozialfonds |  | 2006-01-01 | 2006-01-01 |
 | [837.201](837.201%20Arbeitsvermittlungsverordnung.md) | Arbeitsvermittlungsverordnung |  | 2004-06-01 | 2004-06-01 |
