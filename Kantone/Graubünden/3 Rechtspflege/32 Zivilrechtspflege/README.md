@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [320.000](320.000%20Zivilprozessordnung%20des%20Kantons%20Graub%C3%BCnden%20%28ZPO%29.md) | Zivilprozessordnung des Kantons Graubünden | ZPO | 2006-07-01 | 2006-07-01 |
 | [320.030](320.030%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Beitritt des Kantons Graubünden zum Konkordat über die Vollstreckung von Zivilurteilen |  | 2005-11-01 | 2005-11-01 |
 | [320.035](320.035%20Konkordat%20%C3%BCber%20die%20Vollstreckung%20von%20Zivilurteilen.md) | Konkordat über die Vollstreckung von Zivilurteilen |  | 1988-01-26 | 1988-01-26 |
 | [320.050](320.050%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zum%20Konkordat%20%C3%BCber%20die%20Schiedsgerichtsbarkeit.md) | Beitritt des Kantons Graubünden zum Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit |  | 2005-11-01 | 2005-11-01 |
