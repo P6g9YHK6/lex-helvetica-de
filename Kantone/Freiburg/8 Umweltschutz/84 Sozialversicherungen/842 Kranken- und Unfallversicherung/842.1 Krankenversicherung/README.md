@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [842.1.1](842.1.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVGG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung | KVGG | 1997-01-01 | 2006-01-01 ([FR 2006_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1219/pdf_file)) |
+| [842.1.1](842.1.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20%28KVGG%29.md) | Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung | KVGG | 1997-01-01 | 2006-07-01 ([FR 2006_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1219/pdf_file)) |
 | [842.1.11](842.1.11%20Beschluss%20%C3%BCber%20die%20Kontrolle%20der%20Krankenversicherung%20und%20die%20Zahlung%20der%20Pr%C3%A4mien.md) | Beschluss über die Kontrolle der Krankenversicherung und die Zahlung der Prämien |  | 2003-01-01 | 2003-01-01 |
 | [842.1.112](842.1.112%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtung%20ausstehender%20Krankenversicherungspr%C3%A4mien%20an%20die%20Gemeinden.md) | Verordnung über die Vergütung ausstehender Krankenversicherungsprämien an die Gemeinden |  | 2006-01-01 | 2006-01-01 |
 | [842.1.12](842.1.12%20Vereinbarung%20zur%20Durchf%C3%BChrung%20des%20Gesetzes%20%C3%BCber%20die%20Krankenversicherung.md) | Vereinbarung zur Durchführung des Gesetzes über die Krankenversicherung |  | 1984-01-01 | 1984-01-01 |
