@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [151.3](151.3%20Bundesgesetz%20%C3%BCber%20die%20Beseitigung%20von%20Benachteiligungen%E2%80%A6%20%28Behindertengleichstellungsgesetz%2C%20BehiG%29.md) | Bundesgesetz vom 13. Dezember 2002 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsgesetz, BehiG) | BehiG | 2004-01-01 | 2005-01-01 ([AS 2003 4487](https://fedlex.data.admin.ch/eli/oc/2003/667)) |
 | [151.31](151.31%20Verordnung%20%C3%BCber%20die%20Beseitigung%20von%20Benachteiligungen%20von%20Menschen%20mit%20Behinderungen%E2%80%A6.md) | Verordnung vom 19. November 2003 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsverordnung, BehiV) | BehiV | 2004-01-01 | 2004-01-01 ([AS 2003 4501](https://fedlex.data.admin.ch/eli/oc/2003/668)) |
 | [151.34](151.34%20Verordnung%20%C3%BCber%20die%20behindertengerechte%20Gestaltung%20des%20%C3%B6ffentlichen%20Verkehrs%20%28Vb%C3%B6V%29.md) | Verordnung vom 12. November 2003 über die behindertengerechte Gestaltung des öffentlichen Verkehrs (VböV) | VböV | 2004-01-01 | 2004-01-01 ([AS 2003 4515](https://fedlex.data.admin.ch/eli/oc/2003/669)) |
+| [151.342](151.342%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20technischen%20Anforderungen%20an%20die%20behindertengerechte%20Gestaltung%E2%80%A6%20%28VAb%C3%B6V%29.md) | Verordnung des UVEK vom 22. Mai 2006 über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs (VAböV) | VAböV | 2006-07-02 | 2006-07-02 ([AS 2006 2309](https://fedlex.data.admin.ch/eli/oc/2006/354)) |
