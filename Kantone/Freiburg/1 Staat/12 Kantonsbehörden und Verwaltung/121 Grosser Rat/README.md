@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [121.1](121.1%20Grossratsgesetz%20%28GRG%29.md) | Grossratsgesetz | GRG | 2005-06-01 | 2005-06-01 |
 | [121.2](121.2%20Dekret%20%C3%BCber%20die%20Entsch%C3%A4digung%20der%20Mitglieder%20und%20der%20Fraktionen%20des%20Grossen%20Rates.md) | Dekret über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates |  | 2005-06-01 | 2005-06-01 |
+| [121.3](121.3%20Wahlkreise%20der%20Grossratswahl.md) | Wahlkreise der Grossratswahl |  | 2006-07-07 | 2006-07-07 |
 | [121.4](121.4%20Vertrag%20%C3%BCber%20die%20Mitwirkung%20der%20Kantonsparlamente%20bei%20der%20Ausarbeitung%2C%20der%20Ratifizierung%E2%80%A6.md) | Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland | Vertrag über die Mitwirkung der Parlamente, ParlVer | 2002-04-23 | 2002-04-23 |
