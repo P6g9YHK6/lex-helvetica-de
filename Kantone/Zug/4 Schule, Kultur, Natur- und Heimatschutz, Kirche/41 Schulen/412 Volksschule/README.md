@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,4 @@
 | [412.31](412.31%20Gesetz%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20und%20die%20Besoldung%20der%20Lehrer%E2%80%A6%20%28Lehrerbesoldungsgesetz%29.md) | Gesetz über das Dienstverhältnis und die Besoldung der Lehrer an den gemeindlichen Schulen | Lehrerbesoldungsgesetz | 2003-08-01 | 2003-08-01 |
 | [412.311](412.311%20Verordnung%20%C3%BCber%20die%20Besoldungen%20der%20Musikschullehrer.md) | Verordnung über die Besoldungen der Musikschullehrer |  | 1999-10-23 | 1999-10-23 |
 | [412.315](412.315%20Richtlinien%20betreffend%20Kantonsbeitr%C3%A4ge%20an%20die%20Freistellungen%20f%C3%BCr%20Schulleitungsaufgaben%E2%80%A6.md) | Richtlinien betreffend Kantonsbeiträge an die Freistellungen für Schulleitungsaufgaben an den gemeindlichen Schulen |  | 2001-08-01 | 2001-08-01 |
+| [412.35](412.35%20Reglement%20%C3%BCber%20die%20Intensivweiterbildung%20der%20Lehrpersonen%20an%20den%20gemeindlichen%20Schulen.md) | Reglement über die Intensivweiterbildung der Lehrpersonen an den gemeindlichen Schulen |  | 2006-07-15 | 2006-07-15 |

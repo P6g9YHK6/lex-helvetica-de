@@ -11,7 +11,7 @@
 | [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz | 2005-01-01 | 2005-01-01 |
 | [153.2](153.2%20Verordnung%20%C3%BCber%20die%20%C3%84mterzuteilung%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Ämterzuteilung | Organisationsverordnung, OV | 2006-01-01 | 2006-01-01 |
 | [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 1999-03-16 |
-| [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2006-01-01 |
+| [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2006-07-15 |
 | [153.4](153.4%20Verordnung%20%C3%BCber%20die%20Schwerpunktgesch%C3%A4fte%20des%20Regierungsrates%20und%20%C3%BCber%20die%20Jahresziele%E2%80%A6.md) | Verordnung über die Schwerpunktgeschäfte des Regierungsrates und über die Jahresziele der Direktionen |  | 2006-01-07 | 2006-01-07 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
 | [153.53](153.53%20Informatikverordnung%20%28ITV%29.md) | Informatikverordnung | ITV | 2004-07-01 | 2004-07-01 |
