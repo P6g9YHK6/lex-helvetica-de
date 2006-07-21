@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,3 @@
 | [930.511](930.511%20Regierungsratsbeschluss%20betreffend%20Instruktion%20f%C3%BCr%20die%20Vermarkung%20der%20Waldungen.md) | Regierungsratsbeschluss betreffend Instruktion für die Vermarkung der Waldungen |  | 1880-09-22 | 1880-09-22 |
 | [930.611](930.611%20Regierungsratsbeschluss%20%C3%BCber%20den%20Eid%20der%20Forstbeamten%20und%20Forstangestellten.md) | Regierungsratsbeschluss über den Eid der Forstbeamten und Forstangestellten |  | 1878-04-23 | 1878-04-23 |
 | [930.711](930.711%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Borkenk%C3%A4fergefahr%20in%20den%20Waldungen.md) | Regierungsratsbeschluss über die Bekämpfung der Borkenkäfergefahr in den Waldungen |  | 1948-02-26 | 1948-02-26 |
-| [930.8](930.8%20Landsgemeindebeschluss%20%C3%BCber%20einen%20Beitrag%20an%20das%20Integralprojekt%20Sanierung%20Guberhang%2C%20Gemeinde%E2%80%A6.md) | Landsgemeindebeschluss über einen Beitrag an das Integralprojekt Sanierung Guberhang, Gemeinde Alpnach |  | 1997-04-27 | 1997-04-27 |
-| [930.9](930.9%20Landsgemeindebeschluss%20%C3%BCber%20einen%20Beitrag%20an%20das%20Waldbauprojekt%20Sachseln.md) | Landsgemeindebeschluss über einen Beitrag an das Waldbauprojekt Sachseln |  | 1997-04-27 | 1997-04-27 |
-| [931.1](931.1%20Landsgemeindebeschluss%20%C3%BCber%20einen%20Beitrag%20an%20das%20Waldbauprojekt%20Engelberg-S%C3%BCd.md) | Landsgemeindebeschluss über einen Beitrag an das Waldbauprojekt Engelberg-Süd |  | 1997-04-27 | 1997-04-27 |
