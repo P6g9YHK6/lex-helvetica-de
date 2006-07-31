@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -17,6 +17,7 @@
 | [385](385%20Verordnung%20%C3%BCber%20den%20Milit%C3%A4rpflichtersatz.md) | Verordnung über den Militärpflichtersatz |  | 2003-07-01 | 2003-07-01 |
 | [480](480%20Reglement%20%C3%BCber%20die%20Ausbildung%20der%20Primarlehrpersonen%20an%20Seminaren.md) | Reglement über die Ausbildung der Primarlehrpersonen an Seminaren |  | 2004-05-01 | 2004-05-01 |
 | [485](485%20Reglement%20f%C3%BCr%20die%20Sportpr%C3%BCfung%20der%20Volksschullehrer.md) | Reglement für die Sportprüfung der Volksschullehrer |  | 1986-08-01 | 1986-08-01 |
+| [486](486%20Reglement%20%C3%BCber%20heilp%C3%A4dagogische%20Zusatzausbildungen%20an%20der%20Hochschule%20Luzern%20der%20P%C3%A4dagogischen%E2%80%A6.md) | Reglement über heilpädagogische Zusatzausbildungen an der Hochschule Luzern der Pädagogischen Hochschule Zentralschweiz |  | 2006-08-01 | 2006-08-01 |
 | [497](497%20Verordnung%20%C3%BCber%20die%20berufliche%20Weiterbildung%20und%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen.md) | Verordnung über die berufliche Weiterbildung und die Berufseinführung der Lehrpersonen |  | 2006-01-01 | 2006-01-01 |
 | [795](795%20Interkantonale%20Verordnung%20%C3%BCber%20die%20Schiffahrt%20auf%20dem%20Zugersee.md) | Interkantonale Verordnung über die Schiffahrt auf dem Zugersee |  | 1951-04-01 | 1951-04-01 |
 | [42a](42a%20Reglement%20%C3%BCber%20die%20Nebenbesch%C3%A4ftigung%20hauptamtlicher%20Verwaltungsrichterinnen%20und%20-richter.md) | Reglement über die Nebenbeschäftigung hauptamtlicher Verwaltungsrichterinnen und -richter |  | 1997-01-01 | 1997-01-01 |
