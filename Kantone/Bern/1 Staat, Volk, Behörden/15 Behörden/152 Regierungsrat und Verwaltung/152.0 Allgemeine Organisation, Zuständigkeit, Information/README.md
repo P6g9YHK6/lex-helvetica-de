@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [152.01](152.01%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Regierungsrates%20und%20der%20Verwaltung%20%28Organisationsgesetz%2C%20OrG%29.md) | Gesetz über die Organisation des Regierungsrates und der Verwaltung | Organisationsgesetz, OrG | 2006-01-01 | 2006-01-01 |
 | [152.021](152.021%20Verordnung%20%C3%BCber%20die%20Beglaubigung%20von%20Unterschriften%20%28BegV%29.md) | Verordnung über die Beglaubigung von Unterschriften | BegV | 2000-01-01 | 2000-01-01 |
+| [152.025](152.025%20Verordnung%20%C3%BCber%20das%20Vernehmlassungs-%20und%20das%20Mitberichtsverfahren%20%28VMV%29.md) | Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren | VMV | 2006-08-01 | 2006-08-01 |
 | [152.031.2](152.031.2%20Gesetz%20%C3%BCber%20die%20Aktiengesellschaft%20Bedag%20Informatik%20%28Bedag-Gesetz%2C%20BIG%29.md) | Gesetz über die Aktiengesellschaft Bedag Informatik | Bedag-Gesetz, BIG | 2003-01-01 | 2003-01-01 |
 | [152.04](152.04%20Datenschutzgesetz%20%28KDSG%29.md) | Datenschutzgesetz | KDSG | 2003-01-01 | 2003-01-01 |
 | [152.041.1](152.041.1%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Personaldaten%E2%80%A6%20%28Personaldatenbekanntgabeverordnung%2C%20PDBV%29.md) | Verordnung über die Bekanntgabe von Personaldaten mit elektronischen Mitteln | Personaldatenbekanntgabeverordnung, PDBV | 2006-02-01 | 2006-02-01 |
