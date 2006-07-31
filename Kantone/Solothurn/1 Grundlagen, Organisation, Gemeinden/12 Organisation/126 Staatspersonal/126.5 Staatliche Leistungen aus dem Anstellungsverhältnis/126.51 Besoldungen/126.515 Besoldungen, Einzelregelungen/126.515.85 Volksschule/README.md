@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [126.515.851.1](126.515.851.1%20Gesetz%20%C3%BCber%20die%20Besoldungen%20der%20Lehrkr%C3%A4fte%20an%20der%20Volksschule%20%28Lehrerbesoldungsgesetz%29.md) | Gesetz über die Besoldungen der Lehrkräfte an der Volksschule | Lehrerbesoldungsgesetz | 2005-01-01 | 2005-01-01 |
+| [126.515.851.1](126.515.851.1%20Gesetz%20%C3%BCber%20die%20Besoldungen%20der%20Lehrkr%C3%A4fte%20an%20der%20Volksschule%20%28Lehrerbesoldungsgesetz%29.md) | Gesetz über die Besoldungen der Lehrkräfte an der Volksschule | Lehrerbesoldungsgesetz | 2005-01-01 | 2006-08-01 |
 | [126.515.851.11](126.515.851.11%20Kantonsr%C3%A4tliche%20Lehrerbesoldungsverordnung.md) | Kantonsrätliche Lehrerbesoldungsverordnung |  | 2001-08-01 | 2001-08-01 |
 | [126.515.851.12](126.515.851.12%20Vollzugsverordnung%20zum%20Lehrerbesoldungsgesetz.md) | Vollzugsverordnung zum Lehrerbesoldungsgesetz |  | 2004-01-01 | 2004-01-01 |
 | [126.515.851.13](126.515.851.13%20Verordnung%20%C3%BCber%20Dienstauftrag%20und%20Arbeitszeit%20der%20Lehrkr%C3%A4fte%20an%20der%20Volksschule.md) | Verordnung über Dienstauftrag und Arbeitszeit der Lehrkräfte an der Volksschule |  | 1997-08-01 | 1997-08-01 |
