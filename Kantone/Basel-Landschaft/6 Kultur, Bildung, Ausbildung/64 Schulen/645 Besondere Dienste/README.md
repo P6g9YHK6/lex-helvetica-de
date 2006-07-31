@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -16,3 +16,4 @@
 | [645.31](645.31%20Verordnung%20%C3%BCber%20den%20Schulsozialdienst%20auf%20der%20Sekundarstufe%20I%20und%20II.md) | Verordnung über den Schulsozialdienst auf der Sekundarstufe I und II |  | 2004-04-01 | 2004-04-01 |
 | [645.61](645.61%20Verordnung%20%C3%BCber%20Lehrmittel%2C%20Schulmaterialien%20und%20Unterrichtshilfen%E2%80%A6%20%28Lehrmittelverordnung%29.md) | Verordnung über Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen und den Kindergarten | Lehrmittelverordnung | 1996-08-12 | 1996-08-12 |
 | [645.62](645.62%20Regierungsratsverordnung%20%C3%BCber%20die%20Sprachlehranlagen%20in%20den%20Schulen.md) | Regierungsratsverordnung über die Sprachlehranlagen in den Schulen |  | 1984-01-01 | 1984-01-01 |
+| [645.71](645.71%20Verordnung%20%C3%BCber%20die%20Schulbibliotheken%20%28Vo%20SB%29.md) | Verordnung über die Schulbibliotheken | Vo SB | 2006-08-01 | 2006-08-01 |
