@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -17,11 +17,13 @@
 | [414.141](414.141%20Weitergeltung%20bisherigen%20Rechts%20-%20Reglement%20%C3%BCber%20die%20Maturit%C3%A4tspr%C3%BCfungen%20an%20den%20kantonalen%E2%80%A6.md) | Weitergeltung bisherigen Rechts: Reglement über die Maturitätsprüfungen an den kantonalen und privaten Gymnasien |  | 2005-08-01 | 2005-08-01 |
 | [414.151](414.151%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Handelsmittelschule%20der%20Kantonsschule%20Zug.md) | Reglement über die Abschlussprüfungen an der Handelsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2005-08-01 |
 | [414.151.1](414.151.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Handelsmittelschule%E2%80%A6.md) | Weitergeltung bisherigen Rechts: Reglement über die Abschlussprüfungen an der Handelsmittelschule der Kantonsschule Zug |  | 2005-08-01 | 2005-08-01 |
+| [414.153](414.153%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
+| [414.153.1](414.153.1%20Weitergeltung%20bisherigen%20Rechts%20-%20Promotionsordnung%20f%C3%BCr%20die%20Wirtschaftsmittelschule%20Zug.md) | Weitergeltung bisherigen Rechts: Promotionsordnung für die Wirtschaftsmittelschule Zug |  | 2006-08-01 | 2006-08-01 |
 | [414.16](414.16%20Disziplinarordnung%20f%C3%BCr%20die%20Kantonsschule%20Zug.md) | Disziplinarordnung für die Kantonsschule Zug |  | 1998-01-16 | 1998-01-16 |
 | [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Disziplinarordnung für das Kantonale Gymnasium Menzingen |  | 2005-01-21 | 2005-01-21 |
 | [414.18](414.18%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsschule.md) | Verordnung über die Berufsvorbereitungsschule |  | 2005-05-28 | 2005-05-28 |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
-| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Diplompr%C3%BCfungen%20an%20der%20Diplommittelschule.md) | Reglement über die Diplomprüfungen an der Diplommittelschule |  | 2004-06-01 | 2004-06-01 |
+| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-08-01 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
 | [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
@@ -34,8 +36,8 @@
 | [414.363](414.363%20Verordnung%20%C3%BCber%20Forschung%2C%20Entwicklung%20und%20Dienstleistungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6.md) | Verordnung über Forschung, Entwicklung und Dienstleistungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Forschung, Entwicklung, Dienstleistungen | 2005-09-02 | 2005-09-02 |
 | [414.364](414.364%20Verordnung%20%C3%BCber%20die%20Rechte%20und%20Pflichten%20der%20Studierenden%E2%80%A6%20%28PHZ-Studierendenverordnung%29.md) | Verordnung über die Rechte und Pflichten der Studierenden der Pädagogischen Hochschule Zentralschweiz | PHZ-Studierendenverordnung | 2004-09-03 | 2004-09-03 |
 | [414.365](414.365%20Statut%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Statut%29.md) | Statut der Pädagogischen Hochschule Zentralschweiz | PHZ-Statut | 2002-10-01 | 2002-10-01 |
-| [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2003-05-01 |
-| [414.367](414.367%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2003-10-01 | 2003-10-01 |
+| [414.366](414.366%20Verordnung%20%C3%BCber%20die%20Studiengeb%C3%BChren%20an%20der%20P%C3%A4dagogischen%20Hochschule%E2%80%A6%20%28PHZ-Geb%C3%BChrenverordnung%29.md) | Verordnung über die Studiengebühren an der Pädagogischen Hochschule Zentralschweiz | PHZ-Gebührenverordnung | 2003-05-01 | 2006-08-01 |
+| [414.367](414.367%20Pr%C3%BCfungsreglement%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz%20%28PHZ-Pr%C3%BCfungsreglement%29.md) | Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz | PHZ-Prüfungsreglement | 2003-10-01 | 2006-08-01 |
 | [414.368](414.368%20Verordnung%20%C3%BCber%20Weiterbildung%20und%20Zusatzbildungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Zentralschweiz.md) | Verordnung über Weiterbildung und Zusatzbildungen an der Pädagogischen Hochschule Zentralschweiz | PHZ-Verordnung Weiterbildung-Zusatzausbildungen | 2006-01-01 | 2006-01-01 |
 | [414.374](414.374%20Personalverordnung%20f%C3%BCr%20die%20P%C3%A4dagogische%20Hochschule%20Zentralschweiz%20%28PHZ-Personalverordnung%29.md) | Personalverordnung für die Pädagogische Hochschule Zentralschweiz | PHZ-Personalverordnung | 2004-08-01 | 2004-08-01 |
 | [414.31-A1](414.31-A1%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Zentralschweizer%20Fachhochschul-Konkordats%20%28FHZ-Konkordat%29.md) | Kantonsratsbeschluss über die Genehmigung des Zentralschweizer Fachhochschul-Konkordats (FHZ-Konkordat) | FHZ-Konkordat | 2000-02-05 | 2000-02-05 ([ZG 26/140](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1135/pdf_file)) |
