@@ -19,7 +19,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.111](413.111%20Volksschulgesetz%20%28VSG%29.md) | Volksschulgesetz | VSG | 1988-04-16 | 1988-04-16 ([SO GS 101, 202](https://bgs.so.ch/api/de/change_documents/file_dictionaries/451/pdf_file)) |
-| [413.121.1](413.121.1%20Vollzugsverordnung%20zum%20Volksschulgesetz%20%28VSV%29.md) | Vollzugsverordnung zum Volksschulgesetz | VSV | 1998-08-01 | 2003-01-01 |
+| [413.121.1](413.121.1%20Vollzugsverordnung%20zum%20Volksschulgesetz%20%28VSV%29.md) | Vollzugsverordnung zum Volksschulgesetz | VSV | 1998-08-01 | 2006-08-01 ([SO GS 101, 31](https://bgs.so.ch/api/de/change_documents/file_dictionaries/395/pdf_file)) |
 | [413.121.2](413.121.2%20Verordnung%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20und%20die%20Besoldung%E2%80%A6%20%28Anstellungsverordnung%20Volksschule%29.md) | Verordnung über das Anstellungsverhältnis und die Besoldung der Lehrpersonen an der Volksschule | Anstellungsverordnung Volksschule | 2001-08-01 | 2001-08-01 |
 | [413.122.2](413.122.2%20Verordnung%20%C3%BCber%20die%20Besetzung%20von%20Lehrerstellen%20an%20der%20Volksschule%20mit%20zwei%20Lehrkr%C3%A4ften.md) | Verordnung über die Besetzung von Lehrerstellen an der Volksschule mit zwei Lehrkräften |  | 2001-08-01 | 2001-08-01 |
 | [413.123.1](413.123.1%20Absolvierung%20des%20neunten%20Schuljahres%20in%20der%20privaten%20Berufswahlschule%20Limania.md) | Absolvierung des neunten Schuljahres in der privaten Berufswahlschule Limania |  | 1975-07-01 | 1975-07-01 |
