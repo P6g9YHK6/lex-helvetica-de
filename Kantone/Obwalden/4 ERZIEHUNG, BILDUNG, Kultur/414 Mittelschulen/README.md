@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [414.111](414.111%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28Maturit%C3%A4ts-Anerkennungsreglement%20MAR%29.md) | Reglement über die Anerkennung von gymnasialen Maturitätsausweisen | Maturitäts-Anerkennungsreglement MAR | 1995-08-01 | 1995-08-01 |
-| [414.21](414.21%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-08-01 | 2005-08-01 |
+| [414.21](414.21%20Verordnung%20%C3%BCber%20die%20Kantonsschule.md) | Verordnung über die Kantonsschule |  | 2005-08-01 | 2006-08-01 |
+| [414.211](414.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kantonsschule%20%28%C3%BCbergangsrechtliche%20Bestimmungen%20%C3%BCber%20die%20Organe%E2%80%A6.md) | Ausführungsbestimmungen über die Kantonsschule (übergangsrechtliche Bestimmungen über die Organe der Kantonsschule und die Zuständigkeiten) |  | 2006-08-01 | 2006-08-01 |
 | [414.212](414.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Lehrer%20an%20der%20Kantonsschule.md) | Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der Kantonsschule |  | 2004-08-01 | 2004-08-01 |
 | [414.213](414.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Schulgeld%20der%20ausserkantonalen%20externen%20Sch%C3%BCler%E2%80%A6.md) | Ausführungsbestimmungen über das Schulgeld der ausserkantonalen externen Schüler an der Kantonsschule |  | 1994-08-01 | 1994-08-01 |
 | [414.214](414.214%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Intensivfortbildung%20der%20Lehrpersonen%20der%20Kantonsschule.md) | Ausführungsbestimmungen über die Intensivfortbildung der Lehrpersonen der Kantonsschule |  | 1995-04-01 | 1995-04-01 |
