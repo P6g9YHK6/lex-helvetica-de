@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Berufsbildung.md) | Gesetz über die Berufsbildung |  | 2003-01-01 | 2003-01-01 |
+| [412.11](412.11%20Gesetz%20%C3%BCber%20die%20Berufsbildung.md) | Gesetz über die Berufsbildung |  | 2003-01-01 | 2006-08-01 |
