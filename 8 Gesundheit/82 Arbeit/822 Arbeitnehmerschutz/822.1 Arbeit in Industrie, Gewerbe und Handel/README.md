@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [822.112.1](822.112.1%20Verordnung%20des%20EVD%20zur%20Bezeichnung%20der%20Bahnh%C3%B6fe%20und%20Flugh%C3%A4fen%20gem%C3%A4ss.md) | Verordnung des EVD zur Bezeichnung der Bahnhöfe und Flughäfen gemäss |  | 2006-07-01 | 2006-07-01 ([AS 2006 2485](https://fedlex.data.admin.ch/eli/oc/2006/380)) |
 | [822.114](822.114%20Verordnung%204%20zum%20Arbeitsgesetz%20%28ArGV%204%29%20%28Industrielle%20Betriebe%2C%20Plangenehmigung%E2%80%A6.md) | Verordnung 4 vom 18. August 1993 zum Arbeitsgesetz (ArGV 4) (Industrielle Betriebe, Plangenehmigung und Betriebsbewilligung) | ArGV 4 | 1993-10-01 | 2002-06-01 ([AS 2002 1347](https://fedlex.data.admin.ch/eli/oc/2002/200)) |
 | [822.116](822.116%20Verordnung%20%C3%BCber%20die%20Eignung%20der%20Spezialistinnen%20und%20Spezialisten%20der%20Arbeitssicherheit.md) | Verordnung vom 25. November 1996 über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit |  | 1997-01-01 | 2002-06-01 ([AS 2002 1189](https://fedlex.data.admin.ch/eli/oc/2002/198)) |
+| [822.117](822.117%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Erteilung%20von%20Arbeitszeitbewilligungen%20gem%C3%A4ss%E2%80%A6%20%28GebV-ArG%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren für die Erteilung von Arbeitszeitbewilligungen gemäss Arbeitsgesetz (GebV-ArG) | GebV-ArG | 2006-08-01 | 2006-08-01 ([AS 2006 2683](https://fedlex.data.admin.ch/eli/oc/2006/412)) |
 | [822.14](822.14%20Bundesgesetz%20%C3%BCber%20die%20Information%20und%20Mitsprache%20der%20Arbeitnehmerinnen%E2%80%A6%20%28Mitwirkungsgesetz%29.md) | Bundesgesetz vom 17. Dezember 1993 über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) |  | 1994-05-01 | 2004-04-01 ([AS 2004 1677](https://fedlex.data.admin.ch/eli/oc/2004/207)) |
