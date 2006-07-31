@@ -9,4 +9,4 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [614.111](614.111%20Weisungen%20%C3%BCber%20die%20Gesundheitspflege%20an%20den%20Volksschulen.md) | Weisungen über die Gesundheitspflege an den Volksschulen |  | 1991-10-30 | 1991-10-30 |
-| [614.211](614.211%20Reglement%20%C3%BCber%20die%20kantonalen%20Therapiedienste%20an%20den%20Volksschulen.md) | Reglement über die kantonalen Therapiedienste an den Volksschulen |  | 2003-01-01 | 2003-01-01 |
+| [614.211](614.211%20Reglement%20%C3%BCber%20die%20kantonalen%20Spezialdienste%20der%20Volksschule.md) | Reglement über die kantonalen Spezialdienste der Volksschule |  | 2003-01-01 | 2006-08-01 |
