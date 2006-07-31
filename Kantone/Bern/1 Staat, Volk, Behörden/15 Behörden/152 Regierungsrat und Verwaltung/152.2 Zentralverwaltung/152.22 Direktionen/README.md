@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -20,5 +20,6 @@
 | [152.221.141](152.221.141%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Polizei%E2%80%A6%20%28Organisationsverordnung%20POM%3B%20OrV%20POM%29.md) | Verordnung über die Organisation und die Aufgaben der Polizei- und Militärdirektion | Organisationsverordnung POM; OrV POM | 2005-01-01 | 2005-01-01 |
 | [152.221.171](152.221.171%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20FIN%3B%20OrV%20FIN%29.md) | Verordnung über die Organisation und die Aufgaben der Finanzdirektion | Organisationsverordnung FIN; OrV FIN | 2005-07-01 | 2005-07-01 |
 | [152.221.171.1](152.221.171.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Finanzdirektion%20%28DelV%20FIN%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Finanzdirektion | DelV FIN | 2005-04-01 | 2005-04-01 |
+| [152.221.181](152.221.181%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%E2%80%A6%20%28Organisationsverordnung%20ERZ%2C%20OrV%20ERZ%29.md) | Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion | Organisationsverordnung ERZ, OrV ERZ | 2006-08-01 | 2006-08-01 |
 | [152.221.181.1](152.221.181.1%20Direktionsverordnung%20%C3%BCber%20die%20Delegation%20von%20Befugnissen%20der%20Erziehungsdirektion%20%28DelDV%20ERZ%29.md) | Direktionsverordnung über die Delegation von Befugnissen der Erziehungsdirektion | DelDV ERZ | 2005-01-01 | 2005-01-01 |
 | [152.221.191](152.221.191%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20die%20Aufgaben%20der%20Bau%E2%80%A6%20%28Organisationsverordnung%20BVE%3B%20OrV%20BVE%29.md) | Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion | Organisationsverordnung BVE; OrV BVE | 2006-01-01 | 2006-01-01 |
