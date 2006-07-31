@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [172.041.17](172.041.17%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Eidgen%C3%B6ssischen%20Finanzkontrolle%20%28Geb%C3%BChrenverordnung%20EFK%29.md) | Verordnung vom 19. Januar 2005 über die Gebühren der Eidgenössischen Finanzkontrolle (Gebührenverordnung EFK) |  | 2005-03-01 | 2005-03-01 ([AS 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.041.18](172.041.18%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Eidgen%C3%B6ssischen%20Stiftungsaufsicht%20%28GebV%20Stiftungsaufsicht%29.md) | Verordnung vom 24. August 2005 über die Gebühren der Eidgenössischen Stiftungsaufsicht (GebV Stiftungsaufsicht) |  | 2006-01-01 | 2006-01-01 ([AS 2005 4543](https://fedlex.data.admin.ch/eli/oc/2005/590)) |
 | [172.042.110](172.042.110%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Zivilstandswesen%20%28ZStGV%29.md) | Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV) | ZStGV | 2000-01-01 | 2006-01-01 ([AS 2005 5679](https://fedlex.data.admin.ch/eli/oc/2005/781)) |
-| [172.048.191](172.048.191%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20technische%20Einrichtungen%20und%20Ger%C3%A4te%20%28GebV-STEG%29.md) | Verordnung vom 30. April 1999 über die Gebühren für technische Einrichtungen und Geräte (GebV-STEG) | GebV-STEG | 1999-07-01 | 2002-05-01 ([AS 2002 853](https://fedlex.data.admin.ch/eli/oc/2002/150)) |
