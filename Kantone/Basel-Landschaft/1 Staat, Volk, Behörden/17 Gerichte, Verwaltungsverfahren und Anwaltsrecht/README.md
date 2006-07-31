@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [170](170%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsgesetz%2C%20GOG%29.md) | Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden | Gerichtsorganisationsgesetz, GOG | 2006-08-01 | 2006-08-01 |
 | [170.1](170.1%20Dekret%20zum%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Gerichte%E2%80%A6%20%28Gerichtsorganisationsdekret%2C%20GOD%29.md) | Dekret zum Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden | Gerichtsorganisationsdekret, GOD | 2006-04-01 | 2006-04-01 |
 | [170.111](170.111%20Reglement%20%C3%BCber%20die%20Justizverwaltung.md) | Reglement über die Justizverwaltung |  | 2004-05-01 | 2004-05-01 |
 | [170.21](170.21%20Verordnung%20%C3%BCber%20die%20Aufgaben%20des%20Ersten%20Staatsanwaltes.md) | Verordnung über die Aufgaben des Ersten Staatsanwaltes |  | 1989-01-01 | 1989-01-01 |
