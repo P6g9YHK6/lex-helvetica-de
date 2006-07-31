@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,5 +19,4 @@
 | [744.115](744.115%20Verordnung%20%C3%BCber%20das%20Bewilligungsverfahren%20nach%20der%20Verordnung%E2%80%A6.md) | Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderungskonzession |  | 2004-01-01 | 2004-01-01 |
 | [747.201](747.201%20Verordnung%20%C3%BCber%20den%20Vollzug%20des%20Schifffahrtsrechts%20im%20Kanton%20Schaffhausen%20%28Schifffahrtsverordnung%29.md) | Verordnung über den Vollzug des Schifffahrtsrechts im Kanton Schaffhausen | Schifffahrtsverordnung | 2001-01-01 | 2001-01-01 |
 | [747.301](747.301%20%C3%9Cbereinkunft%20betreffend%20die%20Verbaakung%20der%20Wasserstrassen%20von%20Konstanz%20bis%20Schaffhausen.md) | Übereinkunft betreffend die Verbaakung der Wasserstrassen von Konstanz bis Schaffhausen |  | 1878-07-01 | 1878-07-01 |
-| [747.400](747.400%20Gesetz%20%C3%BCber%20eine%20begrenzte%20Defizitgarantie%20zugunsten%20der%20Schweizerischen%20Schiffahrtsgesellschaft%E2%80%A6.md) | Gesetz über eine begrenzte Defizitgarantie zugunsten der Schweizerischen Schiffahrtsgesellschaft Untersee und Rhein |  | 1979-01-01 | 1979-01-01 |
 | [748.011](748.011%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20und%20zur%20Verordnung%20des%20Bundesrates%20%C3%BCber%20die%20Luftfahrt.md) | Verordnung zum Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt und zur Verordnung des Bundesrates vom 14. November 1973 über die Luftfahrt |  | 2006-04-01 | 2006-04-01 |
