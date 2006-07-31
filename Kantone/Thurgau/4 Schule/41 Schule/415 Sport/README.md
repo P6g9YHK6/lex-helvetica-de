@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.11](415.11%20Sportf%C3%B6rderungs-%20und%20Sportfondsverordnung%20%28SSV%29.md) | Sportförderungs- und Sportfondsverordnung | SSV | 2006-01-01 | 2006-01-01 |
+| [415.11](415.11%20Sportf%C3%B6rderungs-%20und%20Sportfondsverordnung%20%28SSV%29.md) | Sportförderungs- und Sportfondsverordnung | SSV | 2006-01-01 | 2006-08-01 |
