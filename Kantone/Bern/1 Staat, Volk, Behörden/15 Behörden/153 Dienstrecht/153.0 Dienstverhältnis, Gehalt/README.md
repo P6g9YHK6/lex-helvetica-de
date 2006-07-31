@@ -2,11 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [153.01](153.01%20Personalgesetz%20%28PG%29.md) | Personalgesetz | PG | 2005-07-01 | 2005-07-01 |
+| [153.011.1](153.011.1%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-08-01 | 2006-08-01 |
 | [153.012.1](153.012.1%20Verordnung%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Praktikantinnen%E2%80%A6%20%28Praktikantenverordnung%2C%20PAV%29.md) | Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten | Praktikantenverordnung, PAV | 2006-01-01 | 2006-01-01 |
