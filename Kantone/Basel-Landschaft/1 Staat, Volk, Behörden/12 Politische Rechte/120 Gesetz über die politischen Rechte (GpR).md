@@ -1,0 +1,1089 @@
+---
+canton: "BL"
+nr: "120"
+title: "Gesetz über die politischen Rechte"
+short: "GpR"
+link: "https://bl.clex.ch/app/de/texts_of_law/120"
+version_date: "2006-08-01"
+type: "Gesetz"
+adopted: "1981-09-07"
+in_force_since: "2006-08-01"
+source_format: "pdf"
+---
+
+1
+
+# Gesetz über die politischen Rechte
+
+Vom 7. September 1981[^preamble-1]
+
+GS 27.820
+
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 38 der Verfassung vom 17. Mai 1984[^preamble-2], beschliesst:[^preamble-3]
+
+[^preamble-1]: 
+[^preamble-2]: GS 29.276, SGS 100 Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^preamble-3]: 
+
+## A. Allgemeine Bestimmungen
+
+### § 1 Geltungsbereich <a id="art-1"></a>
+
+<sup>1</sup> Dieses Gesetz gilt für alle den Stimmberechtigten an der Urne zustehenden Abstimmungen und Wahlen des Kantons und der Gemeinden.
+
+<sup>2</sup> Es gilt für die Durchführung der eidgenössischen Abstimmungen und Wahlen, soweit diese nicht durch Bundesrecht geregelt ist.
+
+### § 2 Politischer Wohnsitz <a id="art-2"></a>
+
+<sup>1</sup> Das Stimmrecht wird in der Gemeinde, wo der Stimmberechtigte angemeldet ist und wohnt (politischer Wohnsitz), ausgeübt. Fahrende üben das Stimmrecht in ihrer Heimatgemeinde aus.[^art_2-1]
+
+<sup>2</sup> Wer statt des Heimatscheins einen anderen Ausweis (Heimatausweis, lnterimsschein usw.) hinterlegt, begründet politischen Wohnsitz nur, wenn er nachweist, dass er am Ort, wo der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
+
+<sup>3</sup> In den Angelegenheiten der Bürgergemeinde haben alle im Kanton wohnenden Bürger in ihrer Heimatgemeinde politischen Wohnsitz. Den ausserhalb der Heimatgemeinde wohnenden Bürgern müssen indessen die Stimm- bzw. Wahlunterlagen und die Einladungen zur Bürgergemeindeversammlung nur zugestellt werden, wenn sie dies persönlich verlangt haben. Das einmal schriftlich gestellte Begehren gilt bis zum Widerruf. 2
+
+<sup>4</sup> Auslandschweizer sind in gleicher Weise wie in eidgenössischen Angelegenheiten stimmberechtigt.
+
+[^art_2-1]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+
+### § 3 Stimmregister <a id="art-3"></a>
+
+<sup>1</sup> Die Stimmberechtigten sind am politischen Wohnsitz in das Stimmregister einzutragen. Eintragungen und Streichungen sind von Amtes wegen vorzunehmen.
+
+<sup>2</sup> Vor einer Abstimmung oder Wahl sind Eintragungen bis zum 5. Tag vor dem Abstimmungs- oder Wahltag vorzunehmen, wenn feststeht, dass die Voraussetzungen zur Teilnahme am Abstimmungs- oder Wahltag erfüllt sind.
+
+<sup>3</sup> Die Bürgergemeinde führt ein eigenes Stimmregister. Sie kann diese Aufgabe der Einwohnergemeinde übertragen.[^art_3-1]
+
+<sup>4</sup> [^art_3-2] In das kantonale bzw. kommunale Stimmregister sind einzutragen: a. alle Schweizer und Schweizerinnen, die das 18. Altersjahr zurückgelegt haben, in der Gemeinde angemeldet sind und wohnen, sofern sie nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind; b. Auslandschweizer und Auslandschweizerinnen, die sich gemäss Artikel 5 des Bundesgesetzes vom 19. Dezember 1975[^art_3-3] über die politischen Rechte der Auslandschweizer gemeldet haben.
+
+<sup>5</sup> Das Stimmregister steht allen Stimmberechtigten zur Einsicht offen. Das Erstellen von Kopien ist nicht erlaubt.[^art_3-4]
+
+[^art_3-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_3-2]: 
+[^art_3-3]: SR 161.1 Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_3-4]: 
+
+### § 4 Stimmrechtsausweis <a id="art-4"></a>
+
+<sup>1</sup> Aufgrund des Stimmregisters hat die Gemeinde allen Stimmberechtigten spätestens drei und frühestens vier Wochen vor dem Abstimmungstag bzw. spätestens bis zum zehnten Tag vor dem Wahltag einen Stimmrechtsausweis zuzustellen.[^art_4-1]
+
+<sup>2</sup> Wer den Stimmrechtsausweis nicht erhalten hat, muss diesen bis zum fünften Vortag auf der Gemeindekanzlei verlangen.
+
+[^art_4-1]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Wahllokal
+
+### § 5[^art_5-1] <a id="art-5"></a>
+
+<sup>1</sup> Für die persönliche Stimmabgabe hat jede Gemeinde mindestens ein Wahllokal einzurichten.
+
+<sup>2</sup> Das Wahllokal ist mindestens am Abstimmungs- oder Wahltag wenigstens 1 Stunde offen zu halten.[^art_5-2] 3
+
+<sup>3</sup> Die Öffnungszeiten werden durch den Gemeinderat festgelegt[^art_5-3]. Am  Abstimmungs- bzw. Wahltag sind alle Wahllokale spätestens um 12 Uhr zu schliessen.
+
+<sup>4</sup> Der Präsident oder die Präsidentin des Wahlbüros ist verpflichtet, Personen, die die geheime und geordnete Stimmabgabe erschweren, aus dem Wahllokal wegzuweisen. Unbefugten ist der Aufenthalt in Räumen, in denen die Ergebnisse von Abstimmungen und Wahlen ermittelt werden, verboten.
+
+[^art_5-1]: 
+[^art_5-2]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_5-3]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+
+### § 6[^art_6-1] Wahlbüro <a id="art-6"></a>
+
+<sup>1</sup> In jeder Einwohnergemeinde ist mindestens ein Wahlbüro von mindestens 5 Mitgliedern zu wählen.[^art_6-2]
+
+<sup>1bis</sup> Das Wahlbüro untersteht der Aufsicht des Gemeindepräsidiums.[^art_6-3]
+
+<sup>2</sup> …[^art_6-4]
+
+<sup>3</sup> Wenn das Wahlbüro nicht genügend besetzt ist, setzt das Gemeindepräsidium geeignete handlungsfähige Ersatzleute ein.[^art_6-5]
+
+<sup>4</sup> Das Wahlbüro überwacht die Stimmabgabe, kennzeichnet die Stimm- und Wahlzettel und ermittelt die Ergebnisse von Abstimmungen und Wahlen.
+
+<sup>5</sup> Den Mitgliedern des Wahlbüros ist es verboten, im Wahlbüro für andere Stimmberechtigte Stimm- und Wahlzettel auszufüllen.
+
+<sup>6</sup> Mitglieder des Wahlbüros, die an einer Wahl als Kandidatinnen oder Kandidaten beteiligt sind, dürfen bei der Ermittlung des Ergebnisses dieser Wahl nicht mitwirken.
+
+[^art_6-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_6-2]: 
+[^art_6-3]: Ergänzung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Aufgehoben am 23. März 2006 (GS 35.934), mit Wirkung ab 1. August 2006.
+[^art_6-4]: 
+[^art_6-5]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 7[^art_7-1] Stimmabgabe <a id="art-7"></a>
+
+<sup>1</sup> Die Stimmberechtigten können ihre Stimmen an der Urne persönlich abgeben oder brieflich stimmen. Vorbehalten bleibt die Stimmabgabe der Auslandschweizer und Auslandschweizerinnen gemäss Bundesrecht.
+
+<sup>2</sup> Die briefliche Stimmabgabe ist zulässig, sobald die Stimmberechtigten im Besitze der Stimm- bzw. Wahlunterlagen sind. Das Stimmrecht-Couvert muss bis 17 Uhr des Tages vor dem Abstimmungs- oder Wahltag in der Gemeindeverwaltung eintreffen.[^art_7-2]
+
+<sup>3</sup> Stimmberechtigte, die wegen Invalidität oder aus einem anderen Grund dauernd unfähig sind, die für die Stimmabgabe erforderlichen Handlungen 4
+
+(Ausfüllen der Stimm- bzw. Wahlzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
+
+<sup>4</sup> Das Stimmgeheimnis ist zu wahren.
+
+[^art_7-1]: 
+[^art_7-2]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+## Gemeinsame Bestimmungen für Abstimmungen und Wahlen B.
+
+### § 8 Stimm- und Wahlzettel <a id="art-8"></a>
+
+<sup>1</sup> Für die Stimmabgabe müssen die amtlichen Stimm- und Wahlzettel benutzt werden.
+
+<sup>2</sup> Stimm- und Wahlzettel sind handschriftlich auszufüllen.
+
+<sup>3</sup> Stimm- und Wahlzettel müssen den Willen des Stimmenden eindeutig erkennen lassen.
+
+### § 9 Leere Zettel und Stimmen <a id="art-9"></a>
+
+<sup>1</sup> Ein Stimm- bzw. Wahlzettel ist leer, wenn er überhaupt nicht ausgefüllt worden ist.
+
+<sup>2</sup> Eine Stimme ist leer, wenn auf einem gültigen Stimmzettel eine von mehreren Fragen nicht beantwortet ist.
+
+<sup>3</sup> Bei Verhältniswahlverfahren gilt für die Behandlung der leeren Stimmen § 39.[^art_9-1]
+
+[^art_9-1]: 
+
+### § 10 Ungültige Zettel und Stimmen <a id="art-10"></a>
+
+<sup>1</sup> Ein Stimm- bzw. Wahlzettel ist ungültig, wenn er: a. nicht amtlich ist, keine amtliche Kennzeichnung aufweist,[^art_10-1] b. c.[^art_10-2] anders als handschriftlich ausgefüllt oder anders als handschriftlich geändert ist, d. ehrverletzende Äusserungen enthält oder offensichtlich gekennzeichnet ist.
+
+<sup>2</sup> [^art_10-3] Stimm- bzw. Wahlzettel sind ferner ungültig, wenn bei der brieflichen Stimmabgabe:
+
+a. auf dem Stimmrechtsausweis die eigenhändige Unterschrift des oder der Stimmberechtigten fehlt; b. die Postaufgabe im Ausland erfolgt, bundesrechtliche Ausnahmen vorbehalten; 5
+
+c.[^art_10-4] die Zettel nach 17 Uhr des Tages vor dem Abstimmungs- und Wahltag in der Gemeindeverwaltung eintreffen; d. für die gleiche Abstimmung oder Wahl mehrere Zettel in den Umschlag gelegt worden sind.
+
+<sup>3</sup> [^art_10-5] Stimmen sind ungültig, wenn sie: a. den Willen der Stimmenden nicht eindeutig erkennen lassen, b. für Nicht-Wählbare abgegeben werden, c. bei der Verhältniswahl für Nicht-Vorgeschlagene oder für den gleichen Kandidaten oder die gleiche Kandidatin mehr als zweimal abgegeben werden.
+
+[^art_10-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_10-2]: 
+[^art_10-3]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_10-4]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_10-5]: 
+
+### § 11 Ermittlung des Ergebnisses <a id="art-11"></a>
+
+Bei der Ermittlung des Ergebnisses einer Abstimmung oder Wahl fallen die leeren und ungültigen Stimmzettel bzw. Stimmen ausser Betracht.
+
+### § 12 Protokoll <a id="art-12"></a>
+
+Das Ergebnis von Abstimmungen und Wahlen ist in einem Protokoll festzuhalten.
+
+## Veröffentlichung des Ergebnisses
+
+### § 13[^art_13-1] <a id="art-13"></a>
+
+Das Ergebnis ist mit dem Hinweis auf die Beschwerdemöglichkeit (§ 83) durch die Landeskanzlei im kantonalen Amtsblatt bzw. durch das Gemeindewahlbüro in geeigneter Weise zu veröffentlichen.
+
+[^art_13-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 14[^art_14-1] Überprüfung des Ergebnisses <a id="art-14"></a>
+
+<sup>1</sup> Erscheint es zweifelhaft, ob das Ergebnis einer Abstimmung oder Wahl ordnungsgemäss zustande gekommen ist, entscheidet die Erwahrungsinstanz über eine Nachprüfung.
+
+<sup>2</sup> Die Nachprüfung erfolgt durch die Landeskanzlei bzw. Gemeindeverwaltung.
+
+[^art_14-1]: 
+
+## Erwahrung des Ergebnisses
+
+### § 15[^art_15-1] <a id="art-15"></a>
+
+<sup>1</sup> Nach unbenütztem Ablauf der Beschwerdefrist (§ 83 Absatz 2) stellt die 6
+
+Erwahrungsinstanz das Ergebnis verbindlich fest (Erwahrung).
+
+<sup>2</sup> Die Wahl des Regierungsrates wird durch den Landrat erwahrt. Die übrigen kantonalen Wahlen werden durch den Regierungsrat erwahrt.
+
+<sup>3</sup> Die kommunalen Wahlen werden durch den Gemeinderat bzw. Bürgerrat erwahrt. Vorbehalten bleiben die Absätze 4 und 5.
+
+<sup>4</sup> Die Wahlen des Gemeinderates und des Gemeindepräsidiums werden durch den Einwohnerrat bzw. die Gemeindekommission bzw. die Geschäftsprüfungskommission erwahrt.
+
+<sup>5</sup> Die Wahlen des Bürgerrates und des Bürgergemeindepräsidiums werden durch die Bürgerkommission bzw. die Geschäftsprüfungskommission erwahrt.
+
+[^art_15-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+### § 16[^art_16-1] Veröffentlichung des Erwahrungsbeschlusses <a id="art-16"></a>
+
+Der Erwahrungsbeschluss ist im kantonalen Amtsblatt bzw. von der Gemeinde in geeigneter Weise zu veröffentlichen. Nachher sind die Stimm- und Wahlzettel zu vernichten.
+
+[^art_16-1]: 
+
+## Abstimmungen C.
+
+### § 17 Anordnung <a id="art-17"></a>
+
+Der Regierungsrat setzt den Abstimmungstag für die kantonalen Abstimmungen, der Gemeinderat für die Gemeindeabstimmungen fest.
+
+### § 18 Vorlagen, Stimmzettel <a id="art-18"></a>
+
+<sup>1</sup> Bei kantonalen Abstimmungen stellt die Landeskanzlei den Gemeinden die Vorlagen und die Stimmzettel bereit. Bei Gemeindeabstimmungen obliegt dies dem Gemeinderat.
+
+<sup>2</sup> Die Vorlagen sind den Stimmberechtigten durch die Gemeinde mindestens 3 Wochen vor dem Abstimmungstag zuzustellen.
+
+<sup>3</sup> Die Stimmzettel sind den Stimmberechtigten durch die Gemeinde spätestens drei und frühestens vier Wochen vor dem Abstimmungstag zuzustellen. Vorbehalten bleibt § 2 Absatz 3.[^art_18-1]
+
+<sup>4</sup> Die Gemeinden können durch ein Reglement vorsehen, dass die Vorlagen und Erläuterungen pro Haushalt nur einmal zugestellt werden, es sei denn, ein stimmberechtigtes Haushaltsmitglied verlange die persönliche Zustellung.[^art_18-2]
+
+[^art_18-1]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+[^art_18-2]: 
+
+### § 19[^art_19-1] Erläuterungen <a id="art-19"></a>
+
+7
+
+<sup>1</sup> Der Regierungsrat legt den kantonalen Vorlagen sachliche Erläuterungen bei, die auch die gegensätzlichen Standpunkte darstellen. Bei Referendum und Initiative ist dem Komitee Gelegenheit zu geben, seinen Standpunkt in angemessenem Umfang und auf eigene Verantwortung selbst darzustellen.
+
+<sup>2</sup> Sofern der Gemeinderat bei kommunalen Vorlagen sachliche Erläuterungen beilegt, haben diese den Anforderungen von Absatz 1 zu entsprechen.
+
+<sup>3</sup> Die Erläuterungen sind den Stimmberechtigten gleichzeitig mit den Vorlagen zuzustellen.
+
+[^art_19-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Mehrfachabstimmungen
+
+### § 20[^art_20-1] <a id="art-20"></a>
+
+Abstimmungen mit mehr als einer Frage sind nach dem Verfahren mit bedingter Eventualabstimmung (Mehrfach-Ja mit Stichfrage) durchzuführen.
+
+[^art_20-1]: 
+
+### § 21 Annahme der Vorlage <a id="art-21"></a>
+
+Eine Vorlage ist angenommen, wenn auf sie die Mehrheit der gültigen Stimmen entfällt.
+
+## D. Wahlen
+
+## I. Allgemeines
+
+### § 22 Kantonale Wahlen <a id="art-22"></a>
+
+Kantonale Wahlen sind die Wahl: a. des Landrates, b. des Verfassungsrates, c. des Regierungsrates, d. des Mitglieds des Ständerates, e. der Präsidenten und der Mitglieder der Bezirksgerichte, f. der Friedensrichter und deren Stellvertreter. ...[^art_22-1] g.
+
+[^art_22-1]: Aufgehoben am 26. Juni 1997 (GS 32.929), mit Wirkung ab 1. Januar 1998.
+
+### § 23 Gemeindewahlen <a id="art-23"></a>
+
+Gemeindewahlen im Sinne dieses Gesetzes sind die gemäss Gesetz oder Gemeindeordnung in der Einwohner- oder Bürgergemeinde an der Urne durchzu- 8
+
+führenden Wahlen.
+
+## Begriffe
+
+### § 24 <a id="art-24"></a>
+
+<sup>1</sup> Mit der periodischen Neuwahl wird die Behörde mit Amtsdauer bestellt.
+
+<sup>2</sup> Mit der Nachwahl wird die Mitgliederzahl einer Behörde erreicht, wenn bei der periodischen Neuwahl gemäss dem Mehrheitswahlverfahren nicht genügend Kandidaten das Absolute Mehr erreicht haben.
+
+<sup>3</sup> Mit einer Ergänzungswahl wird die Mitgliederzahl einer Behörde erreicht, wenn ein vor Beginn oder während der Amtsperiode ausgeschiedenes Mitglied einer nach dem Verhältniswahlverfahren gewählten Behörde nicht durch Nachrücken ersetzt werden kann.[^art_24-1]
+
+<sup>4</sup> Mit der Ersatzwahl wird das vor Beginn oder während der Amtsperiode ausgeschiedene Mitglied einer nach dem Mehrheitswahlverfahren gewählten Behörde ersetzt. Die Ersatzwahl ist in der Regel innert vier Monaten nach Ausscheiden des Mitgliedes durchzuführen.[^art_24-2]
+
+[^art_24-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_24-2]: 
+
+### § 25 Anordnung <a id="art-25"></a>
+
+<sup>1</sup> Die kantonalen Wahlen werden vom Regierungsrat angeordnet.
+
+<sup>2</sup> Die Gemeindewahlen werden vom Gemeinderat bzw. Bürgerrat angeordnet.[^art_25-1]
+
+[^art_25-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Seit 1. August 2006 bei der Landeskanzlei.
+
+### § 26 Wahlzettel <a id="art-26"></a>
+
+<sup>1</sup> Die Wahlzettel werden bei kantonalen Wahlen durch die Landeskanzlei, bei Gemeindewahlen durch die Gemeindekanzlei erstellt.
+
+<sup>2</sup> Die Wahlzettel sind den Stimmberechtigten bis spätestens 10 Tage vor dem Wahltag durch die Gemeinden zuzustellen. Vorbehalten bleibt § 2 Absatz 3.
+
+<sup>3</sup> Zusammen mit den Wahlzetteln erhalten die Stimmberechtigten bei den Wahlen gemäss § 27 Buchstaben c und d ein amtliches Informationsblatt mit den Namen der Personen, die bis zum 48. Tag vor dem Wahltag beim zuständigen Statthalteramt[^art_26-1] vorgeschlagen werden. Der Regierungsrat regelt das Nähere in der Verordnung.[^art_26-2]
+
+[^art_26-1]: 
+[^art_26-2]: Ergänzung vom 3. Februar 2005 (GS 35.652), in Kraft seit 1. Oktober 2005.
+
+## II. Mehrheitswahlverfahren
+
+### § 27 Geltungsbereich <a id="art-27"></a>
+
+Nach dem Mehrheitswahlverfahren werden gewählt: 9
+
+der Regierungsrat, b. das Mitglied des Ständerats c. die Präsidenten und die Mitglieder der Bezirksgerichte, d. die Friedensrichter und deren Stellvertreter, e. die Behörden der Einwohnergemeinde gemäss Gemeindeordnung, f. die Behörden der Bürgergemeinde (Gemeindegesetz § 142 Absatz 2). g. ...[^art_27-1]
+
+[^art_27-1]: Aufgehoben am 26. Juni 1997 (GS 32.929), mit Wirkung ab 1. Januar 1998. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+## Ermittlung des Ergebnisses
+
+### § 28 <a id="art-28"></a>
+
+<sup>1</sup> In der Mehrheitswahl ist gewählt, wer das Absolute Mehr erreicht.
+
+<sup>2</sup> Bei der Einzelwahl ist das Absolute Mehr die auf die Hälfte der gültigen Stimmen folgende höhere ganze Zahl.
+
+<sup>3</sup> Bei der Wahl mehrerer Mitglieder eines Organs werden die gültigen Stimmen durch die doppelte Anzahl der zu Wählenden geteilt. Die auf den Quotienten folgende höhere ganze Zahl ist das Absolute Mehr.
+
+<sup>4</sup> Erreichen mehr Personen als zu wählen sind das Absolute Mehr, sind diejenigen mit den meisten Stimmen gewählt.
+
+<sup>5</sup> Bei Stimmengleichheit entscheidet das Los. Dieses wird in Anwesenheit der Betroffenen bei kantonalen Wahlen durch die Landschreiberin oder den Landschreiber, bei Gemeindewahlen durch die Gemeindeschreiberin oder den Gemeindeschreiber gezogen.[^art_28-1]
+
+[^art_28-1]: 
+
+### § 29 Nachwahl <a id="art-29"></a>
+
+Erreichen weniger Personen als zu wählen sind das Absolute Mehr, ist eine Nachwahl anzuordnen, in welcher diejenigen Personen gewählt sind, welche am meisten Stimmen (Relatives Mehr) erhalten haben.
+
+### § 30 Stille Wahl <a id="art-30"></a>
+
+<sup>1</sup> Die Stille Wahl ist möglich bei der Wahl der Präsidenten und Mitglieder der Bezirksgerichte sowie der Friedensrichter und deren Stellvertreter[^art_30-1].
+
+<sup>2</sup> Für welche Gemeindewahlen die Stille Wahl möglich ist, bestimmen die Gemeinden in der Gemeindeordnung.
+
+<sup>3</sup> Zur Ermöglichung der Stillen Wahl können bei kantonalen Wahlen der Landeskanzlei bzw. bei Gemeindewahlen der Gemeindeverwaltung bis zum 48. Tag vor dem Wahltag Wahlvorschläge eingereicht werden. Diese haben den 10
+
+Bestimmungen des § 33 Absätze 3 - 5 sowie § 33a zu entsprechen.[^art_30-2]
+
+<sup>4</sup> Wenn am 34. Tag vor dem Wahltag die Zahl der Vorgeschlagenen gleich gross ist wie die Zahl der zu Wählenden, widerruft die Erwahrungsinstanz die Urnenwahl, erklärt die Vorgeschlagenen als gewählt und veröffentlicht die Namen der Gewählten mit dem Hinweis auf die Beschwerdemöglichkeit.
+
+<sup>5</sup> Für die Nachwahl können Wahlvorschläge bis zum 8. Tag nach dem Wahltag eingereicht werden. Absatz 4 wird sinngemäss angewendet.
+
+[^art_30-1]: Fassung vom 26. Juni 1997 (GS 32.929), in Kraft seit 1. Januar 1998.
+[^art_30-2]: Fassung vom 23. März 2006 (GS 35.934) bzw. Berichtigung vom 14.08.2006 (GS 35.953), in Kraft seit 1. August 2006. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 31[^art_31-1] Ersatzwahl <a id="art-31"></a>
+
+Scheidet ein Mitglied einer Behörde vor Beginn oder während der Amtsperiode aus, wird für den Rest der Amtsdauer eine Ersatzwahl gemäss den §§ 28–30 durchgeführt.
+
+[^art_31-1]: 
+
+## Verhältniswahlverfahren III.
+
+### § 32 Geltungsbereich <a id="art-32"></a>
+
+<sup>1</sup> Nach dem Verhältniswahlverfahren werden gewählt: a. der Landrat; b. der Verfassungsrat; c. der Einwohnerrat (Gemeindegesetz § 131 Absatz 3); d. die übrigen Behörden der Einwohnergemeinde, soweit die Gemeindeordnung dies vorsieht.
+
+<sup>2</sup> …[^art_32-1]
+
+[^art_32-1]: Aufgehoben am 21. November 1994 (GS 32.75), mit Wirkung ab 1. Juli 1995. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+### § 33 Wahlvorschläge <a id="art-33"></a>
+
+<sup>1</sup> Wahlvorschläge sind bei kantonalen Wahlen der Landeskanzlei, bei kommunalen Wahlen der Gemeindeverwaltung bis zum 62. Tag vor dem Wahltag einzureichen.[^art_33-1]
+
+<sup>2</sup> Jeder Wahlvorschlag hat eine von den übrigen Wahlvorschlägen unterscheidbare Listenbezeichnung aufzuweisen.
+
+<sup>3</sup> Der Wahlvorschlag darf nicht mehr Vorgeschlagene enthalten, als Mandate auf den Wahlkreis entfallen.
+
+<sup>4</sup> Die Vorgeschlagenen sind mit ihren Vornamen, Namen, Geburtsdaten, Berufen bzw. Tätigkeiten, Wohnadressen und Heimatorten zu bezeichnen.[^art_33-2]
+
+<sup>5</sup> Der Wahlvorschlag muss die unterschriftliche Zustimmung der Vorgeschlage- 11
+
+nen zu ihrer Kandidatur enthalten. Die Zustimmung kann nicht zurückgezogen werden.
+
+<sup>6</sup> und [^art_33-3] ...[^art_33-4]
+
+<sup>8</sup> Die gleichen Kandidaten oder Kandidatinnen dürfen nur auf einem Wahlvorschlag aufgeführt sein, andernfalls sie auf allen Wahlvorschlägen gestrichen werden.[^art_33-5]
+
+[^art_33-1]: 
+[^art_33-2]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_33-3]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_33-4]: Aufgehoben am 23. März 2006 (GS 35.934), mit Wirkung ab 1. August 2006. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_33-5]: 
+
+### § 33a[^art_33a-1] Unterzeichnung der Wahlvorschläge <a id="art-33a"></a>
+
+<sup>1</sup> Der Wahlvorschlag muss von mindestens 15 im Wahlkreis wohnhaften Stimmberechtigten handschriftlich unterzeichnet sein.
+
+<sup>2</sup> Bei Gemeindewahlen genügen in Gemeinden mit weniger als 500 Stimmberechtigten 10 Unterschriften.
+
+<sup>3</sup> Eine stimmberechtigte Person kann nur einen Wahlvorschlag unterzeichnen und nach Einreichung des Wahlvorschlags ihre Unterschrift nicht zurückziehen.
+
+<sup>4</sup> Der Name der stimmberechtigten Person, die mehrere Wahlvorschläge unterzeichnet hat, wird von der Landschreiberin oder vom Landschreiber bzw. von der Gemeindeschreiberin oder vom Gemeindeschreiber auf dem zuerst eingereichten Wahlvorschlag belassen und auf allen übrigen Wahlvorschlägen gestrichen. Treffen mehrere Wahlvorschläge gleichzeitig ein, so entscheidet das Los. Dieses wird von der Landschreiberin oder vom Landschreiber bzw. von der Gemeindeschreiberin oder vom Gemeindeschreiber gezogen.
+
+[^art_33a-1]: Ergänzung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+### § 34[^art_34-1] Einsichtnahme <a id="art-34"></a>
+
+Die Stimmberechtigten des Wahlkreises können die Wahlvorschläge und die Namen der Unterzeichnerinnen und Unterzeichner bei der Landeskanzlei bzw. bei der Gemeindeverwaltung einsehen.
+
+[^art_34-1]: 
+
+## Bereinigung der Wahlvorschläge
+
+### § 35 <a id="art-35"></a>
+
+<sup>1</sup> Die Landeskanzlei bzw. die Gemeindeverwaltung prüft die Wahlvorschläge und fordert die Vertreterin oder den Vertreter der Unterzeichnerinnen und Unterzeichner zur Behebung allfälliger Mängel bis zum 55. Tag vor dem Wahltag auf.[^art_35-1]
+
+<sup>2</sup> Wird ein Mangel nicht fristgemäss behoben, ist der Wahlvorschlag ungültig. Betrifft der Mangel nur einen Vorgeschlagenen, wird lediglich dessen Name 12
+
+gestrichen.
+
+<sup>3</sup> Enthält ein Wahlvorschlag mehr Namen von Kandidatinnen und Kandidaten als Personen bzw. Mitglieder zu wählen sind, so streicht die Landeskanzlei bzw. die Gemeindeverwaltung die überzähligen Namen, und zwar rechts beginnend von unten nach oben.[^art_35-2]
+
+<sup>4</sup> Personen, die auf mehreren Wahlvorschlägen vorgeschlagen werden, sind anzufragen, auf welchem Vorschlag sie aufgeführt sein wollen. Erfolgt innert 3 Tagen keine Erklärung, werden sie auf allen Vorschlägen gestrichen.[^art_35-3]
+
+<sup>5</sup> Dem Vertreter oder der Vertreterin des Wahlvorschlages ist von den Streichungen und Mängeln Mitteilung zu machen. Für die Bereinigung ist eine Frist von 3 Tagen zu setzen.[^art_35-4]
+
+<sup>6</sup> Als Vertreter oder Vertreterin des Wahlvorschlages gilt die erstunterzeichnende Person, als deren Stellvertreter oder Stellvertreterin die zweitunterzeichnende Person.[^art_35-5]
+
+<sup>7</sup> Die erstunterzeichnende Person bzw. deren Stellvertreter oder Stellvertreterin ist berechtigt und verpflichtet, die zur Behebung von Mängeln erforderlichen Erklärungen verbindlich abzugeben.[^art_35-6]
+
+<sup>8</sup> Nach dem 48. Tag vor dem Wahltag dürfen die Wahlvorschläge nicht mehr geändert werden.[^art_35-7]
+
+[^art_35-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_35-2]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_35-3]: 
+[^art_35-4]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_35-5]: 
+[^art_35-6]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_35-7]: 
+
+### § 36 Listen, Veröffentlichung <a id="art-36"></a>
+
+<sup>1</sup> Die bereinigten Wahlvorschläge heissen Listen. Sie werden mit Ordnungsnummern versehen.
+
+<sup>2</sup> Die Listen werden bei kantonalen Wahlen von der Landeskanzlei im Amtsblatt, bei Gemeindewahlen von der Gemeindeverwaltung in geeigneter Weise veröffentlicht.[^art_36-1]
+
+[^art_36-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 37 Zustellung der Wahlzettel <a id="art-37"></a>
+
+Jedem Stimmberechtigten sind alle in seinem Wahlkreis eingereichten Listen als Wahlzettel zuzustellen sowie eine Freie Liste, welche so viele Linien aufweist, als Mandate auf den Wahlkreis entfallen.
+
+### § 38 Ausfüllen des Wahlzettels <a id="art-38"></a>
+
+<sup>1</sup> Wer einen Wahlzettel mit Vordruck (Parteiliste) benutzt, kann vorgedruckte Kandidatennamen streichen; er kann den Namen des gleichen Kandidaten auf 13
+
+dem Wahlzettel zweimal aufführen (kumulieren); er kann Kandidatennamen aus anderen Listen eintragen (panaschieren).
+
+<sup>2</sup> Er kann ferner die vorgedruckte Listenbezeichnung und Ordnungsnummer streichen oder durch eine andere ersetzen.
+
+<sup>3</sup> Wer den Wahlzettel ohne Vordruck (Freie Liste) benutzt, kann Kandidatennamen der Parteilisten eintragen und die Listenbezeichnung oder Ordnungsnummer einer Parteiliste anbringen. Bei einem Widerspruch zwischen Listenbezeichnung und Ordnungsnummer gilt die Listenbezeichnung.[^art_38-1]
+
+<sup>4</sup> Der gleiche Kandidatenname darf nur zweimal auf einem Wahlzettel stehen.
+
+<sup>5</sup> Auf dem Wahlzettel dürfen nicht mehr Kandidaten aufgeführt sein, als Personen zu wählen sind.
+
+<sup>6</sup> Wahlzettel sind ungültig, wenn sie keinen Kandidatennamen des Wahlkreises enthalten.[^art_38-2]
+
+[^art_38-1]: 
+[^art_38-2]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 39 Ermittlung des Ergebnisses <a id="art-39"></a>
+
+<sup>1</sup> Massgebend für die Ermittlung des Wahlergebnisses sind die Parteistimmenzahlen.
+
+<sup>2</sup> Die Parteistimmenzahl setzt sich zusammen aus: a. den Kandidatenstimmen, d.h. den Stimmen, welche die Kandidaten der gleichen Parteiliste erhalten haben; b. den Zusatzstimmen, d.h. der Zahl der leeren Linien auf den Listen der gleichen Partei; als leere Linien gelten auch die ungültigen Stimmen und die gestrichenen Namen.[^art_39-1]
+
+<sup>3</sup> Die leeren Linien auf den Freien Listen fallen als leere Stimmen ausser Betracht.
+
+[^art_39-1]: 
+
+## Verteilung der Mandate auf die Parteien
+
+### § 40 <a id="art-40"></a>
+
+<sup>1</sup> Für die Verteilung der Mandate auf die Parteien werden bei der Wahl des Landrates und des Verfassungsrates folgende Regionen gebildet:
+
+a. Region 1, umfassend die Wahlkreise Allschwil, Binningen und Oberwil; b.[^art_40-1] Region 2, umfassend die Wahlkreise Reinach, Münchenstein, Muttenz und Laufen; c. Region 3, umfassend die Wahlkreise Pratteln und Liestal; d. Region 4, umfassend die Wahlkreise Sissach, Gelterkinden und Waldenburg. 14
+
+<sup>2</sup> In jedem Wahlkreis werden die Parteistimmenzahlen durch die Zahl der Wahlkreismandate geteilt. Die auf die nächste ganze Zahl abgerundeten Ergebnisse sind die Wählerzahlen.
+
+<sup>3</sup> In jeder Region werden die Wählerzahlen aller Parteien zusammengezählt und durch die Zahl der Mandate der Region plus 1 geteilt. Das auf die nächsthöhere ganze Zahl aufgerundete Ergebnis ist die 1. Wahlzahl.
+
+<sup>4</sup> Jede Partei erhält so viele Mandate, als die 1. Wahlzahl in ihrer Wählerzahl der Region enthalten ist.
+
+<sup>5</sup> Können auf diese Weise nicht alle Mandate verteilt werden, so wird die Wählerzahl jeder Partei durch die Zahl der bereits zugeteilten Mandate plus 1 geteilt und das erste Restmandat der Partei mit dem grössten Quotienten zugeteilt. Dieses Verfahren wird fortgesetzt, bis alle Restmandate verteilt sind.
+
+<sup>6</sup> Haben mehrere Listen aufgrund des gleichen Quotienten den gleichen Anspruch auf das nächste Mandat, so erhält jene unter diesen Listen das nächste Mandat, die bei der Teilung nach § 40 Absatz 4 den grössten Rest erzielt.[^art_40-2]
+
+<sup>7</sup> Falls noch immer mehrere Listen den gleichen Anspruch haben, geht das Mandat an jene dieser Listen, welche die grösste Parteistimmenzahl aufweist.[^art_40-3]
+
+<sup>8</sup> Haben immer noch mehrere Listen den gleichen Anspruch, so erhält jene dieser Listen das nächste Mandat, bei welcher der für die Wahl in Betracht kommende Kandidat die grösste Stimmenzahl aufweist.[^art_40-4]
+
+<sup>9</sup> Falls mehrere solche Kandidaten die gleiche Stimmenzahl aufweisen, entscheidet das Los.[^art_40-5]
+
+[^art_40-1]: Fassung vom 6. Juni 1983 (GS 31.470), in Kraft seit 1. Januar 1994.
+[^art_40-2]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+[^art_40-3]: 
+[^art_40-4]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+[^art_40-5]: 
+
+## Verteilung der Parteimandate auf die Wahlkreise
+
+### § 41 <a id="art-41"></a>
+
+<sup>1</sup> In jeder Region wird die Wählerzahl jeder Partei durch die Zahl der ihr gemäss § 40 zugeteilten Mandate geteilt. Die auf das Ergebnis folgende höhere ganze Zahl ist die 2. Wahlzahl.
+
+<sup>2</sup> Jede Partei erhält im Wahlkreis so viele Mandate, als die 2. Wahlzahl in ihrer Wählerzahl enthalten ist. Restmandate entfallen auf jene Wahlkreisparteien, die bei der Teilung ihrer Wählerzahl durch die 2. Wahlzahl die grössten Bruchzahlen aufweisen. Haben mehrere Wahlkreisparteien aufgrund der gleichen Bruchzahl den gleichen Anspruch auf ein Restmandat, so entscheidet das Los.[^art_41-1]
+
+<sup>3</sup> Entfallen so auf einen Wahlkreis weniger Mandate, als ihm gemäss § 49 zustehen, so werden ihm die fehlenden Mandate zulasten jener Parteien zugeteilt, welche im übervertretenen Wahlkreis bei einer Mandatverteilung gemäss dem Verfahren von § 40 kein Mandat bzw. die letzten Mandate erhal- 15
+
+ten würden und im untervertretenen Wahlkreis eine Liste eingereicht haben. Bei dieser Berechnung werden nur Parteien berücksichtigt, die bei der regionalen Mandatverteilung mindestens ein Mandat erhalten haben. Die Regelung von § 40 ist sinngemäss anzuwenden.[^art_41-2]
+
+<sup>4</sup> Entfallen auf mehrere Wahlkreise weniger Mandate, als ihnen gemäss § 49 zustehen, so werden ihnen die fehlenden Mandate gemäss dem Verfahren von Absatz 3 zugeteilt. Dabei ist bei demjenigen untervertretenen Wahlkreis zu beginnen, in welchem die das Mandat abgebende Partei zuerst ein weiteres Mandat erhalten würde. Die Regelung von § 40 ist sinngemäss anzuwenden.[^art_41-3]
+
+[^art_41-1]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+[^art_41-2]: 
+[^art_41-3]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+
+### § 42 Bestimmung der Gewählten <a id="art-42"></a>
+
+<sup>1</sup> Von jeder Parteiliste sind gemäss der aufgrund von § 41 erhaltenen Sitzzahl diejenigen Kandidaten gewählt, welche die höchsten Stimmenzahlen erhalten haben.
+
+<sup>2</sup> Bei gleicher Stimmenzahl entscheidet das Los.
+
+<sup>3</sup> Die nichtgewählten Kandidaten werden in der Reihenfolge der Stimmenzahlen als Ersatzleute bezeichnet.
+
+### § 43 Besondere Fälle <a id="art-43"></a>
+
+Werden einer Partei in einem Wahlkreis mehr Sitze zugeteilt, als sie Kandidaten aufgestellt hat, so findet eine Ergänzungswahl gemäss § 45 statt.
+
+### § 44 Nachrücken <a id="art-44"></a>
+
+<sup>1</sup> Scheidet ein Mitglied einer Behörde während der Amtsdauer aus, erklärt die Landeskanzlei bzw. die Gemeindeverwaltung den ersten nichtgewählten Kandidaten der gleichen Liste (Ersatzkandidat) als für den Rest der Amtsdauer gewählt.
+
+<sup>2</sup> Kann oder will ein Ersatzkandidat das Amt nicht antreten, rückt der nachfolgende an seine Stelle.
+
+## Ergänzungswahl
+
+### § 45 <a id="art-45"></a>
+
+<sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, haben die Unterzeichner der Liste, auf welcher das ausgeschiedene Mitglied gewählt worden ist, das Recht auf Einreichung eines Wahlvorschlages. Dieser bedarf der schriftlichen Zustimmung von mindestens 10 Unterzeichnern der Liste.
+
+<sup>2</sup> Der von den Unterzeichnern einer Liste für die Ergänzungswahl vorgeschlagene Kandidat wird nach Bereinigung des Wahlvorschlags (§ 35) von der 16
+
+Erwahrungsinstanz gemäss § 30 Absatz 4 für den Rest der Amtsdauer als gewählt erklärt.
+
+<sup>3</sup> Machen die Unterzeichner der ursprünglichen Liste vom Vorschlagsrecht keinen Gebrauch, so findet eine Ersatzwahl nach dem Mehrheitswahlverfahren (§§ 28–30) statt.
+
+## Stille Wahl
+
+### § 46 <a id="art-46"></a>
+
+<sup>1</sup> Wenn am 41. Tag vor dem Wahltag die Zahl der Vorgeschlagenen gleich gross ist wie die Zahl der zu Wählenden, widerruft die Erwahrungsinstanz die Urnenwahl, erklärt die Vorgeschlagenen als gewählt und veröffentlicht die Namen der Gewählten mit dem Hinweis auf die Beschwerdemöglichkeit.[^art_46-1]
+
+<sup>2</sup> Ist bei einer Gemeindewahl gemäss Gemeindeordnung die Stille Wahl nicht möglich und die Zahl der Vorgeschlagenen kleiner als die Zahl der zu Wählenden, wird eine Mehrheitswahl gemäss den §§ 28–30 durchgeführt.
+
+[^art_46-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+## Einteilung in Wahlkreise
+
+### § 47 <a id="art-47"></a>
+
+<sup>1</sup> Die Wahl des Landrates und des Verfassungsrates erfolgt in den Wahlkreisen gemäss § 48.
+
+<sup>2</sup> Für die Wahlen in den Gemeinden bildet jede Einwohnergemeinde einen Wahlkreis, sofern die Gemeindeordnung nichts anderes bestimmt.
+
+<sup>3</sup> Sind in einer Gemeinde mehrere Wahlkreise gebildet, so finden für die Mandatzuteilung und die Mandatverteilung die §§ 40, 41 und 49 sinngemäss Anwendung, wobei jede Gemeinde als eine Region betrachtet wird.
+
+## Wahlkreise für die Wahl des Landrates und des
+
+### § 48 Verfassungsrates <a id="art-48"></a>
+
+Die Wahl des Landrates und des Verfassungsrates wird in folgenden Wahlkreisen durchgeführt: a. Wahlkreis Allschwil, umfassend die Einwohnergemeinden Allschwil und Schönenbuch; b. Wahlkreis Binningen, umfassend die Einwohnergemeinden Binningen und Bottmingen; c. Wahlkreis Oberwil, umfassend die Einwohnergemeinden Biel-Benken, Ettingen, Oberwil und Therwil; d. Wahlkreis Reinach, umfassend die Einwohnergemeinden Aesch, Pfeff ingen und Reinach; e. Wahlkreis Münchenstein, umfassend die Einwohnergemeinden Arlesheim und Münchenstein; 17
+
+f. Wahlkreis Muttenz, umfassend die Einwohnergemeinden Birsfelden und Muttenz; f.<sup>bis</sup> Wahlkreis Laufen, umfassend die Einwohnergemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen und Zwingen;[^art_48-1] g. Wahlkreis Pratteln, umfassend die Einwohnergemeinden Arisdorf, Augst, Frenkendorf, Füllinsdorf, Giebenach, Hersberg und Pratteln; h. Wahlkreis Liestal, umfassend die Einwohnergemeinden Bubendorf, Lausen, Liestal, Lupsingen, Ramlinsburg, Seltisberg und Ziefen; i. Wahlkreis Sissach, umfassend die Einwohnergemeinden Böckten, Buckten, Diepflingen, Häfelfingen, Itingen, Känerkinden, Läufelfingen, Nusshof, Rümlingen, Sissach, Tenniken, Thürnen, Wintersingen, Wittinsburg und Zunzgen; k. Wahlkreis Gelterkinden, umfassend die Einwohnergemeinden Anwil, Buus, Gelterkinden, Hemmiken, Kilchberg, Maisprach, Oltingen, Ormalingen, Rickenbach, Rothenfluh, Rünenberg, Tecknau, Wenslingen und Zeglingen; l. Wahlkreis Waldenburg, umfassend die Einwohnergemeinden Arboldswil, Bennwil, Bretzwil, Diegten, Eptingen, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg.
+
+[^art_48-1]: 
+
+### § 49 Zuteilung der Mandate an die Wahlkreise <a id="art-49"></a>
+
+<sup>1</sup> Für die Zuteilung der Mandate an die Wahlkreise ist die Zahl der Stimmberechtigten bei der letzten eidgenössischen oder kantonalen Volksabstimmung massgebend, die mindestens 6 Monate vor dem Wahltermin stattgefunden hat.[^art_49-1]
+
+<sup>2</sup> Die Mandate werden den Wahlkreisen gemäss folgendem Verfahren zugeteilt: a. Die Zahl der Stimmberechtigten wird durch die Zahl der Mandate geteilt. Die auf das Ergebnis folgende nächsthöhere ganze Zahl ist die 1. Verteilzahl. Jeder Wahlkreis, dessen Stimmberechtigtenzahl das Sechsfache der 1. Verteilzahl nicht erreicht, erhält 6 Mandate zugeteilt und scheidet für die weitere Zuteilung aus. b. Die Stimmberechtigtenzahl der verbleibenden Wahlkreise wird durch die Zahl der verbleibenden Mandate geteilt. Die auf das Ergebnis folgende nächsthöhere ganze Zahl ist die 2. Verteilzahl. 18
+
+Jeder der verbleibenden Wahlkreise erhält so viele Mandate zugeteilt, als die 2.Verteilzahl in seiner Stimmberechtigtenzahl enthalten ist. d. Restmandate werden jenen Wahlkreisen zugeteilt, welche bei der Teilung gemäss Buchstabe c die grössten Bruchzahlen aufweisen. e. Haben mehrere Wahlkreise die gleiche Bruchzahl, so wird das letzte Mandat demjenigen Wahlkreis zugeteilt, welcher bei der Teilung gemäss Buchstabe a die grösste Bruchzahl aufweist. f. Erhält ein Wahlkreis auf diese Weise weniger als 6 Mandate, so werden ihm 6 Mandate zugeteilt. Er scheidet für die gemäss den Buchstaben b–d neu durchzuführende Zuteilung der verbleibenden Mandate aus.
+
+[^art_49-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+## E. Referendum
+
+## Allgemeines[^allgemeines1-1]
+
+[^allgemeines1-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## I.
+
+### § 50[^art_50-1] Grundsatzabstimmungen <a id="art-50"></a>
+
+Abstimmungen über Grundsatzfragen sind vorgängig der Ausarbeitung von Verfassungs- und Gesetzesbestimmungen durchzuführen.
+
+[^art_50-1]: 
+
+## Besondere Fälle bei Totalrevision der Verfassung[^besondere_fälle_bei_totalrevision_der_ve-1]
+
+[^besondere_fälle_bei_totalrevision_der_ve-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## II.
+
+### § 50a[^art_50a-1] Gleichzeitige Abstimmungen <a id="art-50a"></a>
+
+Bei der Verfassungsrevision können Grundsatzabstimmungen gleichzeitig mit der Abstimmung über die Einleitung einer Totalrevision oder einer Teilrevision durchgeführt werden.
+
+[^art_50a-1]: 
+
+## Abstimmungsarten bei der Totalrevision
+
+### § 51[^art_51-1] <a id="art-51"></a>
+
+Der vom Verfassungsrat vollumfänglich ausgearbeitete Verfassungsentwurf kann dem Volk auf folgende Weise vorgelegt werden:
+
+a. einheitliche Abstimmung über den ganzen Entwurf, b. gleichzeitige Abstimmung nach Verfassungsteilen (z. B. nach Abschnitten) getrennt, c. zeitlich gestaffelte Abstimmung über einzelne Verfassungsteile. 19
+
+[^art_51-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Abstimmung über mehrere Verfassungsteile
+
+### § 52 <a id="art-52"></a>
+
+<sup>1</sup> Werden bei einer nach Verfassungsteilen getrennten Abstimmung einzelne Teile vom Volk abgelehnt, hat der Verfassungsrat für diese Teile einen zweiten Entwurf auszuarbeiten und dem Volk vorzulegen.
+
+<sup>2</sup> Der Verfassungsrat bestimmt den Zeitpunkt des Inkrafttretens der angenommenen Verfassungsteile.
+
+<sup>3</sup> Werden Verfassungsteile zum zweiten Mal vom Volk verworfen, so gilt die Revision für diese Teile als gescheitert.
+
+<sup>4</sup> Bei jedem Verfassungsteil ist ausdrücklich anzugeben, welche Bestimmungen der geltenden Verfassung aufgehoben werden sollen.
+
+### § 53 Zeitlich gestaffelte Abstimmungen <a id="art-53"></a>
+
+Wird bei einer zeitlich gestaffelten Abstimmung ein Verfassungsteil vom Volk abgelehnt, entscheidet der Verfassungsrat, ob dem Volk zuerst die übrigen Teile des Entwurfs vorgelegt werden oder ein zweiter Entwurf auszuarbeiten ist.
+
+## III. Verfahren[^iii_verfahren1-1]
+
+[^iii_verfahren1-1]: 
+
+### § 54[^art_54-1] <a id="art-54"></a>
+
+[^art_54-1]: Aufgehoben am 21. November 1994 (GS 32.75), mit Wirkung ab 1. Juli 1995. Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+
+### § 55 Unterschriftenliste <a id="art-55"></a>
+
+Wird ein Referendum ergriffen, so hat die Unterschriftenliste (Bogen, Blatt, Karte) folgende Angaben zu enthalten: a. die politische Gemeinde, in welcher der Unterzeichner stimmberechtigt ist; b. die Bezeichnung des Erlasses mit dem Datum der Beschlussfassung durch den Landrat; c. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 des Schweizerischen Strafgesetzbuches) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).[^art_55-1] d. die Namen und Adressen von mindestens 3 Urhebern oder Urheberinnen des Referendums (Referendumskomitee).[^art_55-2] 20
+
+[^art_55-1]: 
+[^art_55-2]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Unterschrift
+
+### § 56 <a id="art-56"></a>
+
+<sup>1</sup> Die Stimmberechtigten müssen ihren Namen handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie zusätzlich ihre eigenhändige Unterschrift beifügen.[^art_56-1]
+
+<sup>2</sup> Er muss alle weiteren Angaben machen, die zur Feststellung seiner Identität nötig sind, wie Vornamen, Jahrgang und Adresse.
+
+<sup>3</sup> Er darf das gleiche Referendumsbegehren nur einmal unterschreiben.
+
+[^art_56-1]: 
+
+## Einreichung
+
+### § 57 <a id="art-57"></a>
+
+<sup>1</sup> Die Unterschriftenlisten eines Referendums sind der Landeskanzlei gesamthaft einzureichen.
+
+<sup>2</sup> Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
+
+### § 58 Stimmrechtsbescheinigung <a id="art-58"></a>
+
+<sup>1</sup> Die Landeskanzlei lässt die Stimmberechtigung der Unterzeichnerinnen und Unterzeichner durch die Gemeinden bescheinigen.[^art_58-1]
+
+<sup>1bis</sup> Die Unterschriftenlisten können den Gemeinden bereits vor der Einreichung des Referendums zur Stimmrechtsbescheinigung vorgelegt werden.[^art_58-2]
+
+<sup>2</sup> Die Gemeinde bescheinigt, dass die Unterzeichnerinnen und Unterzeichner in der auf der Unterschriftenliste bezeichneten Gemeinde stimmberechtigt sind, und gibt die Listen unverzüglich den Absendern zurück.[^art_58-3]
+
+<sup>3</sup> Die Bescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben; sie muss datiert sein, die eigenhändige Unterschrift des Beamten aufweisen und dessen amtliche Eigenschaft durch Stempel oder Zusatz kennzeichnen.
+
+[^art_58-1]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006. Ergänzung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+[^art_58-2]: 
+[^art_58-3]: Fassung vom 23. März 2006 (GS 35.934), in Kraft seit 1. August 2006.
+
+### § 59 Verweigerung der Stimmrechtsbescheinigung <a id="art-59"></a>
+
+<sup>1</sup> Die Stimmrechtsbescheinigung wird verweigert, wenn die Voraussetzungen von § 56 nicht erfüllt sind.
+
+<sup>2</sup> Hat der Stimmberechtigte mehrmals unterschrieben, so wird nur eine Unterschrift bescheinigt.
+
+<sup>3</sup> Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben.
+
+## Prüfung des Zustandekommens
+
+### § 60 <a id="art-60"></a>
+
+<sup>1</sup> Die Landeskanzlei prüft, ob das Referendum die vorgeschriebene Zahl der 21
+
+gültigen Unterschriften aufweist.
+
+<sup>2</sup> Ungültig sind: a. Unterschriften auf Listen, welche die Erfordernisse der §§ 55 und 58 nicht erfüllen; b. Unterschriften von Unterzeichnern, welche nicht stimmberechtigt sind oder deren Stimmrecht nicht oder zu Unrecht bescheinigt worden ist; c. Unterschriften auf Listen, die nach Ablauf der Refendumsfrist eingereicht worden sind.
+
+<sup>3</sup> Die Landeskanzlei lässt Mängel der Bescheinigung durch die Gemeinden beheben, sofern das Zustandekommen des Referendums davon abhängt.
+
+### § 61 Verfügung <a id="art-61"></a>
+
+Die Landeskanzlei erlässt eine Verfügung über das Zustandekommen des Referendums und veröffentlicht diese im Amtsblatt.
+
+### § 62 Rückzug <a id="art-62"></a>
+
+Ein Referendum kann nicht zurückgezogen werden.
+
+### § 63 Nichtzustandekommen <a id="art-63"></a>
+
+Wird innert Frist kein Referendumsbegehren eingereicht, oder ist das Referendumsbegehren nicht zustande gekommen, erklärt die Landeskanzlei den entsprechenden Beschluss des Landrates in einer im Amtsblatt zu veröffentlichenden Verfügung als rechtskräftig.
+
+## F. Initiative
+
+## I. Allgemeines
+
+## Formulierte Initiative
+
+### § 64[^art_64-1] <a id="art-64"></a>
+
+<sup>1</sup> Ein Volks- oder Gemeindebegehren gilt als formulierte Initiative, wenn es einen ausgearbeiteten Entwurf zum Erlass, zur Änderung oder Aufhebung von Bestimmungen der Verfassung oder eines Gesetzes enthält.
+
+<sup>2</sup> Sofern die Initiative Verfassungs- oder Gesetzesbestimmungen ändern oder aufheben will, hat sie diese im Initiativtext zu bezeichnen. 22
+
+[^art_64-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Nichtformulierte Initiative
+
+### § 65[^art_65-1] <a id="art-65"></a>
+
+<sup>1</sup> Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im Sinne des Begehrens auszuarbeiten.
+
+<sup>2</sup> Sind die Voraussetzungen gemäss § 64 nicht erfüllt, gilt das Volks- oder Gemeindebegehren als nichtformulierte Initiative.
+
+[^art_65-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 66[^art_66-1] Verfassungsinitiative <a id="art-66"></a>
+
+Das Volks- oder Gemeindebegehren auf Totalrevision der Verfassung darf weder Richtlinien noch einen Entwurf enthalten.
+
+[^art_66-1]: 
+
+## Einheitlicher Regelungsbereich
+
+### § 67 <a id="art-67"></a>
+
+Volks- und Gemeindebegehren haben sich auf einen einheitlichen Regelungsbereich zu beschränken.
+
+## Volksinitiative II.
+
+### § 68 Vorprüfung <a id="art-68"></a>
+
+<sup>1</sup> Die Unterschriftenliste ist vor Beginn der Unterschriftensammlung der Landeskanzlei einzureichen. Diese stellt fest, ob die Formvorschriften gemäss § 69 erfüllt sind.
+
+<sup>2</sup> Ist der Titel einer Initiative offensichtlich irreführend, enthält er kommerzielle oder persönliche Werbung oder gibt er zu Verwechslung Anlass, so wird er durch die Landeskanzlei nach Rücksprache mit dem Initiativkomitee geändert.
+
+<sup>3</sup> Titel und Text der Initiative werden im Amtsblatt veröffentlicht.
+
+<sup>4</sup> Die Initiativkomitees können sich bei der Abfassung einer Volksinitiative von der Landeskanzlei formell- und materiellrechtlich beraten lassen. Die Landeskanzlei kann Gutachter bzw. Gutachterinnen beiziehen.[^art_68-1]
+
+[^art_68-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 69 Unterschriftenliste <a id="art-69"></a>
+
+Wird eine Volksinitiative zur Unterzeichnung aufgelegt, so hat die Unterschriftenliste (Bogen, Blatt, Karte) folgende Angaben zu enthalten: a. die politische Gemeinde, in welcher der Unterzeichner stimmberechtigt ist; b. den Wortlaut der Initiative und das Datum der Veröffentlichung im Amtsblatt; c. eine vorbehaltlose Rückzugsklausel; 23
+
+d. den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für eine Volksinitiative fälscht (Art. 282 des Schweizerischen Strafgesetzbuches) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 StGB).[^art_69-1] e. die Namen und Adressen von mindestens 7 Urhebern der Initiative (Initiativkomitee)
+
+[^art_69-1]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998.
+
+### § 70 Zusätzliche Bestimmungen <a id="art-70"></a>
+
+Die für das Referendum aufgestellten Bestimmungen über Unterschrift (§ 56), Stimmrechtsbescheinigung (§ 58), Verweigerung der Stimmrechtsbescheinigung (§ 59) und Behebung von Mängeln der Bescheinigung (§ 60 Absatz 3) gelten sinngemäss auch für die Volksinitiative.
+
+### § 71 Einreichung <a id="art-71"></a>
+
+<sup>1</sup> Die Unterschriftenlisten einer Volksinitiative sind der Landeskanzlei gesamthaft einzureichen.
+
+<sup>2</sup> Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
+
+### § 72 Prüfung des Zustandekommens <a id="art-72"></a>
+
+<sup>1</sup> Die Landeskanzlei prüft, ob eine Volksinitiative die vorgeschriebene Zahl der gültigen Unterschriften aufweist.
+
+<sup>2</sup> Ungültig sind: a. Unterschriften auf Listen, welche die Erfordernisse der §§ 69 und 70 nicht erfüllen; b. Unterschriften von Unterzeichnern, die nicht stimmberechtigt sind oder deren Stimmrecht nicht oder zu Unrecht bescheinigt worden ist.
+
+## Verfügung
+
+### § 73 <a id="art-73"></a>
+
+Die Landeskanzlei stellt durch eine im Amtsblatt zu veröffentlichende Verfügung fest, ob die Volksinitiative zustande gekommen ist.
+
+### § 74 Rückzug <a id="art-74"></a>
+
+<sup>1</sup> Jede Volksinitiative kann von der Mehrheit des Initiativkomitees zurückgezogen werden.
+
+<sup>2</sup> Der Rückzug ist nicht mehr zulässig: 24
+
+wenn der Landrat beschlossen hat, einem nichtformulierten Begehren Folge zu geben;[^art_74-1] b. wenn der Regierungsrat die Volksabstimmung über eine Volksinitiative festgesetzt hat.
+
+[^art_74-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Aufgehoben am 23. Mai 1991 (GS 30.763), mit Wirkung ab 1. Januar 1992.
+
+## III. Gemeindeinitiative
+
+## §§ 75–77[^75_772-1]
+
+[^75_772-1]: 
+
+## IV. Behandlung und Abstimmung
+
+## Behandlung
+
+### § 78[^art_78-1] <a id="art-78"></a>
+
+<sup>1</sup> Der Regierungsrat erstattet dem Landrat zu gültig zustandegekommenen Volksinitiativen Bericht und stellt Antrag.
+
+<sup>2</sup> Der Landrat erklärt unmögliche oder offensichtlich rechtswidrige Volksbegehren für ungültig.
+
+<sup>3</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt.[^art_78-2]
+
+<sup>4</sup> Nichtformulierte Begehren werden innert 2 Jahren dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert 2 Jahren eine entsprechende Vorlage zuhanden des Volkes aus. Der Landrat bestimmt die Stufe der Verfassung oder des Gesetzes.
+
+<sup>5</sup> Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
+
+[^art_78-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 21. Juni 2001 (GS 34.402), in Kraft seit 1. Januar 2002.
+[^art_78-2]: 
+
+### § 78a[^art_78a-1] Weitere Behandlungsfristen bei formulierten Initiativen <a id="art-78a"></a>
+
+<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat innert 3 Monaten seit der amtlichen Bekanntgabe des Zustandekommens eine Vorlage zur Rechtsgültigkeit der formulierten Initiative.
+
+<sup>2</sup> Der Regierungsrat unterbreitet dem Landrat in der Regel innert 6 Monaten seit der amtlichen Bekanntgabe des Zustandekommens eine Vorlage, worin beantragt wird, der formulierten Initiative zuzustimmen oder sie abzulehnen. Im Falle eines Gegenvorschlages entfällt das Vernehmlassungsverfahren.
+
+<sup>3</sup> Der Landrat kann im Einvernehmen mit dem Initiativkomitee eine Verlänge- 25
+
+rung oder Unterbrechung der Behandlungsfrist gemäss § 29 Absatz 2 der Kantonsverfassung anordnen. Der Beschluss des Landrates ist endgültig.
+
+<sup>4</sup> Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
+
+<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Verfassungsgerichts auf Antrag des Initiativkomitees nach Anhören des Regierungsrates und des Landrates den Abstimmungstermin fest.
+
+[^art_78a-1]: Ergänzung vom 21. Juni 2001 (GS 34.402), in Kraft seit 1. Januar 2002.
+
+### § 79[^art_79-1] Gegenvorschlag <a id="art-79"></a>
+
+<sup>1</sup> Einer formulierten Initiative darf nur ein formulierter Gegenvorschlag gegenübergestellt werden. Der Gegenvorschlag kann sich auf eine andere Erlassstufe beziehen als die Initiative.
+
+<sup>2</sup> Einer nichtformulierten Initiative darf ein formulierter oder nichtformulierter Gegenvorschlag gegenübergestellt werden.
+
+[^art_79-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Aufgehoben am 23. Mai 1991 (GS 30.763), mit Wirkung ab 1. Januar 1992.
+
+### § 80[^art_80-1] <a id="art-80"></a>
+
+[^art_80-1]: 
+
+## Abstimmung
+
+### § 81[^art_81-1] <a id="art-81"></a>
+
+Wird gleichzeitig mit der Initiative ein Gegenvorschlag des Landrates zur Abstimmung gebracht, ist nach § 20 zu verfahren.
+
+[^art_81-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Besondere Bestimmungen für Gemeindebegehren[^besondere_bestimmungen_für_gemeindebegeh-1]
+
+F.<sup>bis</sup>
+
+[^besondere_bestimmungen_für_gemeindebegeh-1]: 
+
+### § 81a[^art_81a-1] Formelle Voraussetzungen <a id="art-81a"></a>
+
+<sup>1</sup> Gemeindebegehren gemäss § 49 Absatz 1 der Verfassung werden durch übereinstimmende Beschlüsse der Gemeindeversammlungen bzw. der Einwohnerräte gefasst. Diese Beschlüsse unterstehen dem Referendum nicht.
+
+<sup>2</sup> Das Begehren hat folgende Angaben zu enthalten: a. die Angabe des Beschlusses, gegen den das Referendum ergriffen wird, bzw. den Wortlaut der Initiative; b. bei Initiativen eine vorbehaltlose Rückzugsklausel; gegebenenfalls die Ermächtigung an den Gemeindrat zum Rückzug der Initiative (§ 81 c Absatz 2); 26
+
+die Bezeichnung der federführenden Gemeinde.
+
+[^art_81a-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+## Zustandekommen
+
+### § 81b[^art_81b-1] <a id="art-81b"></a>
+
+<sup>1</sup> Die Landeskanzlei stellt durch eine im Amtsblatt zu veröffentlichende Verfügung fest, ob das Gemeindebegehren zustande gekommen ist.
+
+<sup>2</sup> Sie ist befugt, formelle Mängel bei den betreffenden Gemeinden direkt beheben zu lassen.
+
+[^art_81b-1]: 
+
+### § 81c[^art_81c-1] Rückzug der Initiative <a id="art-81c"></a>
+
+<sup>1</sup> Jede Gemeindeinitiative kann zurückgezogen werden.
+
+<sup>2</sup> Die Gemeindeversammlung bzw. der Einwohnerrat kann den Gemeinderat zum vorneherein zum Rückzug der Initiative ermächtigen.
+
+<sup>3</sup> Der Rückzug gilt als beschlossen, wenn das Begehren von so vielen Gemeinden zurückgenommen wird, dass das Quorum von 5 Gemeinden nicht mehr erfüllt ist.
+
+<sup>4</sup> § 74 Absatz 2 gilt entsprechend.
+
+[^art_81c-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. GS 24.293, SGS 180
+
+## Referendum und Initiative in der Gemeinde G.
+
+### § 82 Anwendbare Bestimmungen <a id="art-82"></a>
+
+<sup>1</sup> Die §§ 54–57, 59–63, 67–74, 78, 79, 81 und 91 gelten sinngemäss auch für Referendum und Volksinitiative in der Gemeinde. Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes vom 28. Mai 1970[^art_82-1].[^art_82-2]
+
+<sup>2</sup> Die Veröffentlichungen erfolgen in geeigneter Weise.[^art_82-3]
+
+<sup>3</sup> Zuständig sind: die Gemeindeverwaltung anstelle der Landeskanzlei, der Gemeinderat bzw. der Bürgerrat anstelle des Regierungsrates, die Gemeindeversammlung bzw. der Einwohnerrat anstelle des Landrates.
+
+[^art_82-1]: 
+[^art_82-2]: Fassung vom 12. Juni 1995 (GS 32.285), in Kraft seit 1. Januar 1996. Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_82-3]: 
+
+## H. Rechtspflege
+
+## Beschwerde beim Regierungsrat I.
+
+### § 83[^art_83-1] Abstimmungen und Wahlen des Kantons und der Gemeinden <a id="art-83"></a>
+
+27
+
+<sup>1</sup> Beim Regierungsrat kann Beschwerde erhoben werden: a. wegen Verletzung des Stimmrechts; b. wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen und Wahlen; vorbehalten bleibt § 88 Absatz 1 Buchstabe b.
+
+<sup>2</sup> Gegen Verfügungen der Gemeindeverwaltung über die Vorprüfung einer Volksinitiative steht die Beschwerdebefugnis nur der Mehrheit des Initiativkomitees zu.
+
+<sup>3</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes bzw. seit der Eröffnung der Verfügung einzureichen, spätestens jedoch am dritten Tag nach der ordnungsgemässen Veröffentlichung des Ergebnisses.[^art_83-2]
+
+[^art_83-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+[^art_83-2]: Fassung vom 10. Dezember 1997 (GS 33.87), in Kraft seit 1. Juli 1998. Aufgehoben am 23. Mai 1991 (GS 30.763), mit Wirkung ab 1. Januar 1992.
+
+### § 84[^art_84-1] <a id="art-84"></a>
+
+[^art_84-1]: 
+
+## Aufschiebende Wirkung
+
+### § 85 <a id="art-85"></a>
+
+Der Beschwerde kommt nur aufschiebende Wirkung zu, wenn sie vom Regierungsrat auf Antrag oder von Amtes wegen angeordnet wird.
+
+### § 86[^art_86-1] Entscheid und Verfügungen <a id="art-86"></a>
+
+<sup>1</sup> Stellt der Regierungsrat auf Beschwerde hin oder von Amtes wegen Mängel fest, so trifft er, wenn möglich vor Schluss des Abstimmungs- oder Wahlverfahrens, die notwendigen Massnahmen zu deren Behebung.
+
+<sup>2</sup> Er hebt eine Abstimmung oder Wahl auf, wenn er Mängel feststellt, welche nach Art und Umfang geeignet waren, das Resultat wesentlich zu beeinflussen.
+
+<sup>3</sup> Beschwerden gemäss § 83 Absatz 1 sind unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^art_86-2] kostenlos.[^art_86-3]
+
+[^art_86-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. GS 29.677, SGS 175
+[^art_86-2]: 
+[^art_86-3]: Ergänzung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
+
+## Abstimmungen und Wahlen des Bundes
+
+### § 87 <a id="art-87"></a>
+
+Entscheide des Regierungsrates über Beschwerden bei Abstimmungen und Wahlen des Bundes sind unter Vorbehalt der bundesrechtlichen Rechtsmittel endgültig. 28
+
+## Beschwerde beim Kantonsgericht[^beschwerde_beim_kantonsgericht1-1]
+
+[^beschwerde_beim_kantonsgericht1-1]: 
+
+## II.
+
+### § 88[^art_88-1] Abstimmungen und Wahlen des Kantons und der Gemeinden <a id="art-88"></a>
+
+<sup>1</sup> Beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) kann Beschwerde erhoben werden:[^art_88-2]
+
+a. gegen Entscheide des Regierungsrates über Beschwerden gemäss § 83 Absatz 1; b. gegen Verfügungen, Handlungen und Unterlassungen des Regierungsrates wegen Verletzung des Stimmrechtes oder wegen mangelhafter Vorbereitung und Durchführung von Abstimmungen und Wahlen; c. gegen Verfügungen der Landeskanzlei nach diesem Gesetz.
+
+<sup>2</sup> Gegen Verfügungen der Landeskanzlei über die Vorprüfung einer Volks- oder Gemeindeinitiative steht die Beschwerdebefugnis nur der Mehrheit des Initiativkomitees bzw. der federführenden Gemeinde zu.
+
+[^art_88-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
+[^art_88-2]: 
+
+### § 89[^art_89-1] <a id="art-89"></a>
+
+[^art_89-1]: Aufgehoben am 23. Mai 1991 (GS 30.763), mit Wirkung ab 1. Januar 1992. Fassung vom 22. Februar 2001 (GS 34.181), in Kraft seit 1. April 2002.
+
+### § 90[^art_90-1] Beschwerdefrist, Aufschiebende Wirkung <a id="art-90"></a>
+
+<sup>1</sup> Die Beschwerde ist innert drei Tagen seit Eröffnung des Entscheids bzw. der Verfügung dem Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) einzureichen.
+
+<sup>2</sup> Es kommt ihr nur aufschiebende Wirkung zu, wenn sie vom Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag oder von Amtes wegen angeordnet wird.
+
+[^art_90-1]: 
+
+## I. Schlussbestimmungen
+
+## Berechnung der Fristen
+
+### § 91 <a id="art-91"></a>
+
+Für die Berechnung der Fristen gilt:
+
+a. der Tag, an dem die Frist (Entdeckung des Beschwerdegrundes, Veröffentlichung des Ergebnisses, Eröffnung der Verfügung) zu laufen beginnt, wird nicht mitgezählt.[^art_91-1] 29
+
+b. Ist der letzte Tag der Frist ein öffentlicher Ruhetag (Sonntag oder kantonaler Feiertag) oder ein Samstag, so endet die Frist am nächstfolgenden Werktag. c. Der Post übergebene Beschwerden bzw. Einsprachen gelten als rechtzeitig eingegangen, wenn sie den Poststempel des letzten Tages der Frist tragen.
+
+[^art_91-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992.
+
+### § 92 Verwendung technischer Hilfsmittel <a id="art-92"></a>
+
+Der Regierungsrat ist ermächtigt, für die Ermittlung der Abstimmungs- und Wahlergebnisse mit technischen Mitteln, von diesem Gesetz und der zugehörigen Verordnung abweichende Bestimmungen zu erlassen.
+
+## Statistische Erhebungen
+
+### § 93 <a id="art-93"></a>
+
+<sup>1</sup> Der Regierungsrat kann statistische Erhebungen über die Abstimmungen und Wahlen anordnen.
+
+<sup>2</sup> Das Stimmgeheimnis darf nicht beeinträchtigt werden.
+
+### § 94 Förderung der Stimmbeteiligung <a id="art-94"></a>
+
+Der Regierungsrat kann Projekte zur Hebung der Stimmbeteiligung fördern und unterstützen oder selber durchführen. Er kann, unter Wahrung des Stimmgeheimnisses, gezielte Untersuchungen über das Wahlverhalten veranlassen.
+
+## Aufhebung bisherigen Rechts
+
+### § 95 <a id="art-95"></a>
+
+Es werden aufgehoben:
+
+das Gesetz vom 26. November 1959[^art_95-1] über die Wahlen und Abstimmuna. gen; das Gesetz vom 10. Oktober 1921[^art_95-2] betreffend das Stimmrecht der fruchtb. los gepfändeten Schuldner und Konkursiten; c. § 12 Absatz 2, § 51 Absatz 5, § 84 Absatz 2, § 106 Absätze 2 und 3, § 135 Absatz 1 und § 141 Absatz 3 des Gemeindegesetzes vom 28. Mai 1970[^art_95-3]; d. § 26 des Gesetzes vom 30. Mai 1911[^art_95-4] betreffend die Einführung des Schweizerischen Zivilgesetzbuches; 30
+
+e. das Gesetz vom 4. April 1968[^art_95-5] über die Wählbarkeit in Behörden und Beamtungen; § 4 des Organisationsgesetzes vom 28. April 1958[^art_95-6]; f. g. die §§ 35–37 des Gesetzes vom 31. August 1891[^art_95-7] betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs; h. § 11 des Gesetzes vom 30. Oktober 1941[^art_95-8] betreffend die Einführung des Schweizerischen Strafgesetzbuches; § 12 Ziffer 3 des Gesetzes vom 21. September 1961[^art_95-9] betreffend Zivilproi. zessordnung (ZPO); k. der Landratsbeschluss vom 5. Dezember 1870[^art_95-10] betreffend Erläuterungen zu Volksabstimmungen über Gesetze.
+
+[^art_95-1]: 
+[^art_95-2]: GS 18.1010 GS 24.293
+[^art_95-3]: 
+[^art_95-4]: GS 16.104
+[^art_95-5]: 
+[^art_95-6]: GS 21.303 GS 14.139
+[^art_95-7]: 
+[^art_95-8]: GS 18.592 GS 22.34
+[^art_95-9]: 
+[^art_95-10]: Nicht publiziert GS 70, SGS 27.841
+
+### § 96 Änderung des Gemeindegesetzes <a id="art-96"></a>
+
+§ 8 Absatz 1, § 51 Absatz 1, § 52, § 66 Absatz 3, § 106 Absatz 1, § 123 Absatz 3 und § 137 Absatz 2 des Gemeindegesetzes vom 28. Mai 1970 werden wie folgt geändert: ...[^art_96-1]
+
+[^art_96-1]: 
+
+### § 97 Amtsperiode der Gemeindeorgane <a id="art-97"></a>
+
+<sup>1</sup> Für alle Gemeindeorgane, deren Amtsperiode am 31. Dezember 1983 abläuft, wird diese bis zum 30. Juni 1984 verlängert.
+
+<sup>2</sup> Die Amtsperiode der Wahlbüros beginnt neu am 1. Juli 1984.
+
+### § 98[^art_98-1] Ausführungsbestimmungen <a id="art-98"></a>
+
+Der Regierungsrat erlässt die Ausführungsbestimmungen.
+
+[^art_98-1]: Fassung vom 23. Mai 1991 (GS 30.763), in Kraft seit 1. Januar 1992. Durch LRB vom 11. Januar 1982 auf den 1. Juli 1982 in Kraft gesetzt.
+
+### § 99 Inkrafttreten <a id="art-99"></a>
+
+<sup>1</sup> Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_99-1]
+
+<sup>2</sup> Soweit es Ausführungsbestimmungen zum Bundesrecht enthält, bedarf es der Genehmigung durch den Bundesrat.[^art_99-2]
+
+[^art_99-1]: 
+[^art_99-2]: Am 27. April 1982 genehmigt.
+
+In der Volksabstimmung vom 29. November 1981 angenommen.
+
+<sup>1</sup> GS 23.701
