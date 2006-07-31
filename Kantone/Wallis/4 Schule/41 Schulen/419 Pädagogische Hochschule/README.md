@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [419.106](419.106%20Allgemeines%20Reglement%20%C3%BCber%20die%20Zusatzausbildungen.md) | Allgemeines Reglement über die Zusatzausbildungen |  | 2004-08-02 | 2004-08-02 |
 | [419.2](419.2%20Gesetz%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zur%20Schaffung%20der%20Fachhochschule%E2%80%A6.md) | Gesetz über den Beitritt zur Interkantonalen Vereinbarung zur Schaffung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit |  | 2002-10-01 | 2002-10-01 |
 | [419.20](419.20%20Gesetz%20zur%20Schaffung%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit%20%28FHW-GS%29.md) | Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2002-10-01 | 2002-10-01 |
+| [419.200](419.200%20Studienreglement%20f%C3%BCr%20die%20Studieng%C3%A4nge%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%20und%20Soziale%20Arbeit.md) | Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit |  | 2006-08-01 | 2006-08-01 |
 | [419.201](419.201%20Reglement%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20des%20Personals%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FHW-GS%29.md) | Reglement über das Dienstverhältnis des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2004-10-01 | 2004-10-01 |
 | [419.202](419.202%20Reglement%20%C3%BCber%20die%20Besoldung%20des%20Personals%20der%20Fachhochschule%20Wallis%20f%C3%BCr%20Gesundheit%E2%80%A6%20%28FHW-GS%29.md) | Reglement über die Besoldung des Personals der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS) |  | 2004-10-01 | 2004-10-01 |
 | [419.4](419.4%20Beitrittsgesetz%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Westschweizer%20Fachhochschule%20f%C3%BCr%20Theater.md) | Beitrittsgesetz zur Interkantonalen Vereinbarung über die Westschweizer Fachhochschule für Theater |  | 2003-09-15 | 2003-09-15 |
