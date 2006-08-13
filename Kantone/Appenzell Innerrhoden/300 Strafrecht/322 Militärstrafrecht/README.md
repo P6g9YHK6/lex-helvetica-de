@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [322.001](322.001%20Standeskommissionsbeschluss%20betreffend%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht.md) | Standeskommissionsbeschluss betreffend die Zuständigkeit im militärischen Disziplinarstrafrecht |  | 2000-01-01 | 2000-01-01 |
+| [322.001](322.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20im%20milit%C3%A4rischen%20Disziplinarstrafrecht.md) | Standeskommissionsbeschluss über die Zuständigkeit im militärischen Disziplinarstrafrecht |  | 2000-01-01 | 2006-08-14 |
