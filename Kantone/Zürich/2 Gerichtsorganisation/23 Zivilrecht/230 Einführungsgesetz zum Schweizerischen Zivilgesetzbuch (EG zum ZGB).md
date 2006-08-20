@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG zum ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2005-06-01"
+version_date: "2006-08-21"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -356,11 +356,11 @@ In familienrechtlichen Angelegenheiten (Art. 90–456 ZGB[^art_56a-1] kann der B
 
 <sup>4</sup> Wird ein amtliches Inventar aufgenommen (§ 125), so fällt die Pflicht zur Einreichung eines privaten Inventars dahin.
 
-##### § 59. <a id="art-59"></a>
+##### § 59.<sup>70</sup> <a id="art-59"></a>
 
-<sup>1</sup> Die Vormundschaftsbehörde hat von Amtes wegen einzuschreiten, sobald ihr die Gefährdung des leiblichen oder geistigen Wohles eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB[^art_59-1] oder des Kindesvermögens (Art. 324 und 325 ZGB[^art_59-2] zur Kenntnis kommt.
+<sup>1</sup> Die Vormundschaftsbehörde und im Rahmen der Volksschulgesetzgebung die Schulpflege schreiten von Amtes wegen ein, sobald ihnen die Gefährdung des leiblichen oder geistigen Wohles eines Kindes (Art. 307, 308, 310, 311 und 313 ZGB[^art_59-1] oder des Kindesvermögens (Art. 324 und 325 ZGB[^art_59-2] zur Kenntnis kommt.
 
-<sup>2</sup> Insbesondere obliegt es ihr einzuschreiten, wenn Eltern es unterlassen, dem körperlich oder geistig gebrechlichen Kind eine angemessene, seinen Fähigkeiten und Neigungen so weit möglich entsprechende allgemeine und berufliche Ausbildung zu verschaffen (Art. 302 Abs. 2 ZGB[^art_59-3]. Sie trifft auch die erforderlichen Massnahmen zum Schutz unbeaufsichtigter Kinder (Förderung der Kinderkrippen, Kindergärten, Jugendhorte usw.).
+<sup>2</sup> Insbesondere obliegt es ihnen einzuschreiten, wenn Eltern es unterlassen, dem körperlich oder geistig gebrechlichen Kind eine angemessene, seinen Fähigkeiten und Neigungen so weit möglich entsprechende allgemeine und berufliche Ausbildung zu verschaffen (Art. 302 Abs. 2 ZGB[^art_59-3]. Sie treffen auch die erforderlichen Massnahmen zum Schutz unbeaufsichtigter Kinder (Förderung der Kinderkrippen, Kindergärten, Jugendhorte usw.).
 
 [^art_59-1]: SR 210.
 [^art_59-2]: SR 210.
@@ -368,7 +368,7 @@ In familienrechtlichen Angelegenheiten (Art. 90–456 ZGB[^art_56a-1] kann der B
 
 ##### § 60. <a id="art-60"></a>
 
-<sup>1</sup> Anzeigepflichtig ist jeder Beamte, der in Ausübung seines Amtes Kenntnis von einem Falle erhält, welcher das vormundschaftliche Einschreiten rechtfertigt, wie namentlich Gerichts- und Polizeibeamte, Armen- und Untersuchungsbehörden, Lehrer und Geistliche.
+<sup>1</sup> Anzeigepflichtig sind öffentlichrechtlich angestellte Personen sowie Behördenmitglieder, die in Ausübung ihrer Tätigkeit Kenntnis von einem Fall erhalten, welcher das vormundschaftliche Einschreiten als geboten erscheinen lässt, insbesondere Gerichts- und Polizeiorgane, Fürsorge- und Untersuchungsbehörden, Schulpflegen, Schulleitungen und Lehrer sowie Geistliche.<sup>70</sup>
 
 <sup>2</sup> Anzeigeberechtigt ist jedermann.
 
@@ -384,7 +384,7 @@ In familienrechtlichen Angelegenheiten (Art. 90–456 ZGB[^art_56a-1] kann der B
 
 ##### § 62. <a id="art-62"></a>
 
-<sup>1</sup> Wo es notwendig ist, trifft die Vormundschaftsbehörde vor der endgültigen Erledigung provisorische Massnahmen.
+<sup>1</sup> Wo es notwendig ist, treffen die Vormundschaftsbehörde und im Rahmen ihrer Zuständigkeit die Schulpflege vor der endgültigen Erledigung provisorische Massnahmen.<sup>70</sup>
 
 <sup>2</sup> Von der Art der Erledigung ist demjenigen, der die Anzeige erstattet hat, auf sein Verlangen Kenntnis zu geben.
 
@@ -1764,6 +1764,8 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^art_27
 <sup>68</sup> Eingefügt durch G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
 
 <sup>69</sup> Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
+
+<sup>70</sup> Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
 
 [^art_278-1]: SR 210.
 
