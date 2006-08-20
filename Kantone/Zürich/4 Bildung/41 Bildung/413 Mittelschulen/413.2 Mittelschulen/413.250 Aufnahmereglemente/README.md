@@ -2,13 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.250.1](413.250.1%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Gymnasien%20mit%20Anschluss%20an%20die%206.%20Klasse%20der%20Primarschule.md) | Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse der Primarschule |  | 2005-08-22 | 2005-08-22 |
+| [413.250.2](413.250.2%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Gymnasien%20mit%20Anschluss%20an%20die%202.%20Klasse%20der%20Sekundarschule%20%28VAM%29.md) | Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 2. Klasse der Sekundarschule | VAM | 2006-08-21 | 2006-08-21 |
+| [413.250.32](413.250.32%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20K%2BS%20Klassen%20am%20Mathematisch-Naturwissenschaftlichen%20Gymnasium%E2%80%A6.md) | Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich |  | 2006-08-21 | 2006-08-21 |
 | [413.250.4](413.250.4%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Diplommittelschulen.md) | Reglement für die Aufnahme in die Diplommittelschulen |  | 2000-01-01 | 2000-01-01 |
+| [413.250.5](413.250.5%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20kantonalen%20Handelsmittelschulen.md) | Reglement für die Aufnahme in die kantonalen Handelsmittelschulen |  | 2006-08-21 | 2006-08-21 |
+| [413.250.51](413.250.51%20Reglement%20f%C3%BCr%20die%20Aufnahme%20in%20die%20Pilotklassen%20der%20Informatikmittelschulen%20%28IMS%29%E2%80%A6.md) | Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich |  | 2006-08-21 | 2006-08-21 |
 | [413.250.8](413.250.8%20Reglement%20f%C3%BCr%20die%20Aufnahme%20ins%20schweizerisch-italienische%20Liceo%20artistico%20%28Kunstgymnasium%29%20Z%C3%BCrich.md) | Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich |  | 2000-01-01 | 2000-01-01 |
 | [413.250.9](413.250.9%20Aufnahmereglement%20f%C3%BCr%20die%20Kantonale%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene.md) | Aufnahmereglement für die Kantonale Maturitätsschule für Erwachsene |  | 2005-05-01 | 2005-05-01 |
