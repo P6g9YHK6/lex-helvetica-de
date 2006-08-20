@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2003-07-01 |
+| [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2006-08-21 |
 | [414.411.9](414.411.9%20Weisung%20zur%20externen%20Nutzung%20von%20R%C3%A4umen%20und%20Anlagen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2003-01-01 |
 | [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2005-01-01 |
 | [414.412.1](414.412.1%20Reglement%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
