@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [410.232](410.232%20Interkantonale%20Vereinbarung%20f%C3%BCr%20Schulen%20mit%20spezifisch-strukturierten%20Angeboten%20f%C3%BCr%20Hochbegabte.md) | Interkantonale Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte |  | 2004-08-01 | 2004-08-01 |
 | [410.233](410.233%20Beschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Schaffhausen%20zur%20Interkantonalen%20Vereinbarung%20f%C3%BCr%20Schulen%E2%80%A6.md) | Beschluss über den Beitritt des Kantons Schaffhausen zur Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte vom 20. Februar 2003 |  | 2003-12-16 | 2003-12-16 |
 | [410.234](410.234%20Vertrag%20zwischen%20dem%20Regierungsrat%20des%20Kantons%20Schaffhausen%20und%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich%E2%80%A6.md) | Vertrag zwischen dem Regierungsrat des Kantons Schaffhausen und der Pädagogischen Hochschule Zürich über die Zusammenarbeit der Pädagogischen Hochschule Schaffhausen mit der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2003-01-01 |
+| [410.235](410.235%20Genehmigung%20der%20Revision%20der%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Genehmigung der Revision der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 |  | 2006-08-29 | 2006-08-29 |
 | [410.260](410.260%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%20Z%C3%BCrich.md) | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
