@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [415.411](415.411%20Organisationsreglement%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20RWF%29.md) | Organisationsreglement der Rechtswissenschaftlichen Fakultät der Universität Zürich | OrgR RWF | 2006-01-01 | 2006-01-01 |
 | [415.413](415.413%20Promotionsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28Promotionsverordnung%29.md) | Promotionsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich | Promotionsverordnung | 2005-06-01 | 2005-06-01 |
+| [415.415.1](415.415.1%20Rahmenordnung%20f%C3%BCr%20das%20Studium%20in%20den%20Bachelor-%20und%20Master-%20Studieng%C3%A4ngen%E2%80%A6%20%28RVO%20RWF%29.md) | Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich | RVO RWF | 2006-09-01 | 2006-09-01 |
 | [415.418](415.418%20Habilitationsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28HabilO%20RWF%29.md) | Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich | HabilO RWF | 2003-01-01 | 2006-03-01 |
