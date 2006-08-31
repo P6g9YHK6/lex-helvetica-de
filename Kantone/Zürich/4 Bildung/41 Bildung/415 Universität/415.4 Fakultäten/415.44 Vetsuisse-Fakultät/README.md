@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [415.441](415.441%20Organisationsreglement%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28OrgR%20VSF%29.md) | Organisationsreglement der Veterinärmedizinischen Fakultät der Universität Zürich | OrgR VSF | 1999-10-27 | 1999-10-27 |
+| [415.442](415.442%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%E2%80%A6.md) | Beschluss des Regierungsrates über die Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
 | [415.443](415.443%20Promotionsordnung%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Promotionsordnung der Veterinärmedizinischen Fakultät der Universität Zürich |  | 2003-01-01 | 2003-01-01 |
 | [415.444](415.444%20Reglement%20%C3%BCber%20die%20Fakult%C3%A4tspr%C3%BCfungen%20an%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Z%C3%BCrich%E2%80%A6.md) | Reglement über die Fakultätsprüfungen an der Veterinärmedizinischen Fakultät der Universität Zürich für Ausländer |  | 2001-10-01 | 2001-10-01 |
 | [415.447](415.447%20Verordnung%20%C3%BCber%20das%20Tierspital%20der%20Veterin%C3%A4rmedizinischen%20Fakult%C3%A4t%E2%80%A6%20%28Tierspitalverordnung%29.md) | Verordnung über das Tierspital der Veterinärmedizinischen Fakultät der Universität Zürich | Tierspitalverordnung | 2002-01-01 | 2002-01-01 |
