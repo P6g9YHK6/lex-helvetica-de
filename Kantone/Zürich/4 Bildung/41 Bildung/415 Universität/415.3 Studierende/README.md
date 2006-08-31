@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [415.31](415.31%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RZS%29.md) | Reglement über die Zulassung zum Studium an der Universität Zürich | RZS | 2000-03-01 | 2000-03-01 |
-| [415.311](415.311%20Reglement%20%C3%BCber%20die%20Aufnahmepr%C3%BCfung%20an%20die%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Aufnahmeprüfung an die Universität Zürich |  | 2003-01-01 | 2003-01-01 |
+| [415.311](415.311%20Reglement%20%C3%BCber%20die%20Aufnahmepr%C3%BCfung%20an%20die%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement über die Aufnahmeprüfung an die Universität Zürich |  | 2003-01-01 | 2006-09-01 |
 | [415.321](415.321%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20die%20Festsetzung%20der%20Kollegiengeldpauschale%20und%20Semesterbeitrag%E2%80%A6.md) | Beschluss des Regierungsrates über die Festsetzung der Kollegiengeldpauschale und Semesterbeitrag an der Universität Zürich |  | 2001-10-01 | 2001-10-01 |
 | [415.322](415.322%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzungsgeb%C3%BChren%20von%20ausl%C3%A4ndischen%20Studierenden%E2%80%A6%20%28Ausl%C3%A4ndergeb%C3%BChrenverordnung%29.md) | Verordnung über die Benützungsgebühren von ausländischen Studierenden an der Universität | Ausländergebührenverordnung | 1998-10-01 | 1998-10-01 |
 | [415.33](415.33%20Disziplinarordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Disziplinarordnung der Universität Zürich |  | 1998-04-22 | 1998-04-22 |
