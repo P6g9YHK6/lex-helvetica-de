@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
+![Erlasse: 57](https://img.shields.io/badge/Erlasse-57-A3261F)
 
 ## Bereiche
 
@@ -69,3 +69,4 @@
 | [439.31-1](439.31-1%20Zusammenarbeitsvereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20mit%20dem%20Ziel%2C%20jungen%20Artistinnen%E2%80%A6.md) | Zusammenarbeitsvereinbarung zwischen den Kantonen Bern und Jura mit dem Ziel, jungen Artistinnen und Artisten sowie jungen Sportlerinnen und Sportlern zu ermöglichen, Schulausbildung und Künstler- oder Sportlerkarriere zu vereinbaren |  | 2001-11-21 | 2001-11-21 |
 | [439.33-1](439.33-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Herstellung%20und%20den%20Vertrieb%20von%20Informationsmitteln%E2%80%A6.md) | Interkantonale Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
 | [439.35-1](439.35-1%20Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20den%20Regionen%20Pays-d%27Enhaut%E2%80%A6.md) | Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Saanenland |  | 2004-08-01 | 2004-08-01 |
+| [439.36-1](439.36-1%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%20Bern%20und%20Z%C3%BCrich.md) | Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
