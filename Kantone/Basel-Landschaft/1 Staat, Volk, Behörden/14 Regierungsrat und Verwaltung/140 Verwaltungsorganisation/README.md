@@ -18,4 +18,4 @@
 | [140.31](140.31%20Verordnung%20%C3%BCber%20das%20Mitberichtsverfahren%20und%20das%20Vernehmlassungsverfahren.md) | Verordnung über das Mitberichtsverfahren und das Vernehmlassungsverfahren |  | 2006-07-01 | 2006-07-01 |
 | [140.32](140.32%20Verordnung%20%C3%BCber%20die%20Anh%C3%B6rung%20der%20Gemeinden.md) | Verordnung über die Anhörung der Gemeinden |  | 2006-07-01 | 2006-07-01 |
 | [140.51](140.51%20Verordnung%20%C3%BCber%20die%20Informatik%20%28Informatikverordnung%29.md) | Verordnung über die Informatik | Informatikverordnung | 2003-01-01 | 2003-01-01 |
-| [140.551](140.551%20Benutzungsreglement%20Informatik-Mittel.md) | Benutzungsreglement Informatik-Mittel |  | 2003-01-01 | 2003-01-01 |
+| [140.551](140.551%20Benutzungsreglement%20Informatik-Mittel.md) | Benutzungsreglement Informatik-Mittel |  | 2003-01-01 | 2006-09-01 |
