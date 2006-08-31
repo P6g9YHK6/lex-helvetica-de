@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
@@ -24,4 +24,7 @@
 | [426.719](426.719%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Industrial%20Design%E2%80%A6%20%28AFHV%20Industrial%20Design%20und%20Medienkunst%29.md) | Verordnung über die Diplomstudiengänge Industrial Design und Medienkunst | AFHV Industrial Design und Medienkunst | 2004-05-01 | 2004-05-01 |
 | [426.721](426.721%20Verordnung%20%C3%BCber%20die%20Nachdiplomstudieng%C3%A4nge%20und%20Nachdiplomkurse%20%28AFHV%20NDS-NDK%29.md) | Verordnung über die Nachdiplomstudiengänge und Nachdiplomkurse | AFHV NDS/NDK | 2005-01-01 | 2005-01-01 |
 | [426.731](426.731%20Verordnung%20%C3%BCber%20die%20Diplomstudieng%C3%A4nge%20Sozialarbeit%E2%80%A6%20%28AFHV%20Sozialarbeit%20und%20Sozialp%C3%A4dagogik%29.md) | Verordnung über die Diplomstudiengänge Sozialarbeit und Sozialpädagogik | AFHV Sozialarbeit und Sozialpädagogik | 2005-01-01 | 2005-01-01 |
+| [426.751](426.751%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Lehrperson%20Kindergartenstufe%20%28AFHV%20Kindergartenstufe%29.md) | Verordnung über den Diplomstudiengang Lehrperson Kindergartenstufe | AFHV Kindergartenstufe | 2006-09-01 | 2006-09-01 |
+| [426.753](426.753%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Lehrperson%20Primarstufe%20%28AFHV%20Primarstufe%29.md) | Verordnung über den Diplomstudiengang Lehrperson Primarstufe | AFHV Primarstufe | 2006-09-01 | 2006-09-01 |
+| [426.755](426.755%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Lehrperson%20Sekundarstufe%20I%20%28AFHV%20Sekundarstufe%20I%29.md) | Verordnung über den Diplomstudiengang Lehrperson Sekundarstufe I | AFHV Sekundarstufe I | 2006-09-01 | 2006-09-01 |
 | [426.759](426.759%20Verordnung%20%C3%BCber%20den%20Diplomstudiengang%20Lehrperson%20Bezirksschule%20%28AFHV%20Bezirksschule%29.md) | Verordnung über den Diplomstudiengang Lehrperson Bezirksschule | AFHV Bezirksschule | 2005-08-01 | 2005-08-01 |
