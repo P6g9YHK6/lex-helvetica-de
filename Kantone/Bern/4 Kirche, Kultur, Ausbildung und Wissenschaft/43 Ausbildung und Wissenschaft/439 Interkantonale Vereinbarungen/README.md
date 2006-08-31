@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Bereiche
 
@@ -55,6 +55,7 @@
 | [439.33](439.33%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Herstellung%E2%80%A6.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
 | [439.34](439.34%20Grossratsbeschluss%20betreffend%20den%20Abschluss%20der%20Vereinbarung%20zwischen%20dem%20Kanton%20Bern%E2%80%A6%20%28HfH%29.md) | Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) |  | 2004-09-01 | 2004-09-01 |
 | [439.35](439.35%20Regierungsratsbeschluss%20betreffend%20die%20Vereinbarung%20%C3%BCber%20die%20Mobilit%C3%A4t%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Vereinbarung über die Mobilität von Schülerinnen und Schülern in den Regionen Pays-d’Enhaut und Saanenland |  | 2004-08-01 | 2004-08-01 |
+| [439.37](439.37%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6%20%28HS-T%29.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Theater der Westschweiz (HS-T) |  | 2006-09-01 | 2006-09-01 |
 | [439.50](439.50%20Regierungsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20zwischen%20dem%20Kanton%E2%80%A6%20%28IJKK%29.md) | Regierungsratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung zwischen dem Kanton Bern und dem Kanton Jura zur Einrichtung der interjurassischen kulturellen Kommission (IJKK) |  | 2005-12-14 | 2005-12-14 |
 | [439.53](439.53%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Einf%C3%BChrung%E2%80%A6%20%28FEUV%29.md) | Grossratsbeschluss über den Beitritt zur interkantonalen Vereinbarung über die Einführung des Französischunterrichts ab dem 3. und des Englischunterrichts ab dem 5. Schuljahr sowie die gemeinsame Entwicklung des Fremdsprachenunterrichts (FEUV) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Vertrag%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20%C3%BCber%20die%20Sekundarschule%20La%20Courtine%20in%20Bellelay.md) | Vertrag zwischen den Kantonen Bern und Jura über die Sekundarschule La Courtine in Bellelay |  | 2002-01-01 | 2002-01-01 |
