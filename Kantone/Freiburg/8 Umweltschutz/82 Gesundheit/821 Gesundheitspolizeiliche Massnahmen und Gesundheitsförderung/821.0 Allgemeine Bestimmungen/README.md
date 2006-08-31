@@ -20,4 +20,4 @@
 | [821.0.22](821.0.22%20Verordnung%20%C3%BCber%20das%20Register%20f%C3%BCr%20das%20kantonale%20Programm%20zur%20Fr%C3%BCherkennung%20von%20Brustkrebs%20durch%E2%80%A6.md) | Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie |  | 2003-11-01 | 2003-11-01 |
 | [821.0.4](821.0.4%20Gesetz%20%C3%BCber%20die%20Sanit%C3%A4tsnotruf-Zentrale%20144.md) | Gesetz über die Sanitätsnotruf-Zentrale 144 |  | 2004-01-01 | 2004-01-01 |
 | [821.0.81](821.0.81%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung.md) | Verordnung über die schulärztliche Betreuung |  | 2004-09-01 | 2006-09-01 ([FR 2006_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1551/pdf_file)) |
-| [821.0.82](821.0.82%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20in%20der%20Primarschule.md) | Verordnung über die schulärztliche Betreuung in der Primarschule |  | 2005-02-01 | 2005-02-01 |
+| [821.0.82](821.0.82%20Verordnung%20%C3%BCber%20die%20schul%C3%A4rztliche%20Betreuung%20in%20der%20Primarschule.md) | Verordnung über die schulärztliche Betreuung in der Primarschule |  | 2005-02-01 | 2006-09-01 |
