@@ -4,7 +4,7 @@ nr: "2"
 title: "Bürgerrechtsgesetz"
 short: "KBüG"
 link: "https://srl.lu.ch/app/de/texts_of_law/2"
-version_date: "2005-01-01"
+version_date: "2006-09-11"
 type: "Gesetz"
 adopted: "2017-05-15"
 in_force_since: "2005-01-01"
@@ -49,7 +49,7 @@ Dieses Gesetz gilt für den Erwerb und den Verlust des Kantonsbürgerrechts, des
 
 <sup>2</sup> Das Einbürgerungsverfahren richtet sich nach den Mindestvorschriften der Bundesgesetzgebung über das Schweizer Bürgerrecht und nach den Bestimmungen des vorliegenden Gesetzes.
 
-II. Erwerb und Verlust des Kantons- und Gemeindebürgerrechts durch behördlichen Beschluss
+II. Erwerb und Verlust des Kantons- und Gemeindebürgerrechts durch behördlichen Beschluss 1. Allgemeines
 
 ## § 4 Grundsatz <a id="art-4"></a>
 
@@ -87,9 +87,7 @@ Schweizer und Schweizerinnen erwerben das Kantonsbürgerrecht mit der Erteilung 
 
 ## § 10 Ausländer und Ausländerinnen <a id="art-10"></a>
 
-Ausländern und Ausländerinnen erteilt das Justiz- und Sicherheitsdepartement <sup>7</sup>    das Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss § 13 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt.
-
-b. Gemeindebürgerrecht
+Ausländern und Ausländerinnen erteilt das Justiz- und Sicherheitsdepartement <sup>7</sup>    das Kantonsbürgerrecht aufgrund des von einer Gemeinde zugesicherten Gemeindebürgerrechts, wenn die Voraussetzungen gemäss § 13 erfüllt sind und die eidgenössische Einbürgerungsbewilligung vorliegt. b. Gemeindebürgerrecht
 
 ## § 11 Gesuch <a id="art-11"></a>
 
@@ -149,17 +147,9 @@ d.   die innere und äussere Sicherheit der Schweiz nicht gefährden.
 
 Die Gemeindebehörde macht die Namen der Personen bekannt, denen das Gemeindebürgerrecht erteilt oder zugesichert worden ist.
 
-c. Einbürgerungstaxe
+Zwischentitel <sup>7a</sup>
 
-## § 18 Rahmen und Bemessungskriterien <a id="art-18"></a>
-
-<sup>1</sup> Ausländische Gesuchsteller und Gesuchstellerinnen haben eine Einbürgerungstaxe zu entrichten.
-
-<sup>2</sup> Die Höhe der Einbürgerungstaxe richtet sich nach der wirtschaftlichen Leistungsfähigkeit des Gesuchstellers und der Gesuchstellerin.
-
-<sup>3</sup> Sie beträgt für das Gemeinde- und das Kantonsbürgerrecht je mindestens 100 und höchstens 10000 Franken.
-
-<sup>4</sup> Das Nähere regelt der Regierungsrat in der Verordnung.
+## § 18 <sup>7a</sup> <a id="art-18"></a>
 
 <sup>3.</sup> Verlust durch behördlichen Beschluss
 
@@ -259,9 +249,7 @@ b.   der Gemeinde- oder der Bürgerrat für die
 
 –    Erteilung des Gemeindebürgerrechts an schweizerische Gesuchsteller und Gesuchstellerinnen gemäss § 12,
 
-–    Festlegung der Einbürgerungstaxe,
-
-–    Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer Bürgerrechts verbunden ist;
+–    Entlassung aus dem Gemeindebürgerrecht, soweit damit nicht der Verlust des Schweizer Bürgerrechts verbunden ist <sup>7b</sup>   ;
 
 c.    der Korporationsrat für die
 
@@ -303,9 +291,9 @@ Das Justiz- und Sicherheitsdepartement entscheidet, wenn fraglich ist, ob eine P
 
 <sup>2</sup> Die betroffenen Gemeinden sind anzuhören.
 
-## § 33 Gebühren <a id="art-33"></a>
+## § 33 <sup>7c</sup> Gebühren <a id="art-33"></a>
 
-Die Gemeinde und der Kanton erheben für ihre Verrichtungen im Zusammenhang mit der Bearbeitung von Gesuchen um Ein- und Ausbürgerung Kanzleigebühren. Das Nähere regelt der Regierungsrat in der Verordnung.
+Die Gemeinde und der Kanton erheben für die Bearbeitung der Gesuche um Ein- und Ausbürgerung höchstens kostendeckende Gebühren. Das Nähere regelt der Regierungsrat in der Verordnung.
 
 ## § 34 Akteneinsicht <a id="art-34"></a>
 
@@ -353,4 +341,41 @@ Im Namen des Grossen Rates
 
 Der Präsident: Anton F. Steffen
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1994 3261 und G 1995 21
+
+1 SRL Nr. 1
+
+2 SR 141.0
+
+3 GR 1993 98 und 1994 765
+
+4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+5 SR 141.0
+
+6 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+7 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 10, 16, 30–32 und 35 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+7a Der Zwischentitel «c. Einbürgerungstaxe» und § 18 wurden durch Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273), aufgehoben.
+
+7b Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+
+7c Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 273).
+
+8 G X 487 (SRL Nr. 2)
+
+9 V XV 647 (SRL Nr. 3)
+
+10 G XV 164 (SRL Nr. 4)
+
+11 SRL Nr. 150
+
+12 Die Referendumsfrist lief am 27. Januar 1995 unbenützt ab (K 1995 325). Tabelle der Änderungen des Bürgerrechtsgesetzes vom 21. November 1994 (G 1995 21)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 1 | geändert |
+| 2.  Änderung | 11. 9. 06 | K 2006 2143 | G 2006 273 | Titel vor § 18, § 18 | aufgehoben |
+| §§ 30, 33 | geändert |
