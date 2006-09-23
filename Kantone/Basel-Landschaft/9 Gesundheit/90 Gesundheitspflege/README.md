@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -26,3 +26,4 @@
 | [903.12](903.12%20Spitexausbildungsverordnung.md) | Spitexausbildungsverordnung |  | 2001-03-01 | 2001-03-01 |
 | [904](904%20Gesetz%20%C3%BCber%20das%20Begr%C3%A4bniswesen.md) | Gesetz über das Begräbniswesen |  | 1983-01-01 | 1983-01-01 |
 | [904.12](904.12%20Vertrag%20%C3%BCber%20die%20Kremation%20von%20Leichen%20aus%20dem%20Kanton%20Basel-Landschaft%20und%20die%20Abdankung%E2%80%A6.md) | Vertrag über die Kremation von Leichen aus dem Kanton Basel-Landschaft und die Abdankung im Krematorium der Stadt Basel |  | 1975-01-28 | 1975-01-28 |
+| [905](905%20Kantonales%20Alkohol-%20und%20Tabakgesetz%20%28KaATG%29.md) | Kantonales Alkohol- und Tabakgesetz | KaATG | 2006-09-24 | 2006-09-24 |
