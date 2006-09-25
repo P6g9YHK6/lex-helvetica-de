@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [714.1](714.1%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalgesetz%29.md) | Gesetz über das Kantonsspital | Spitalgesetz | 2004-07-01 | 2004-07-01 |
 | [714.11](714.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20%28Spitalverordnung%29.md) | Vollziehungsverordnung zum Gesetz über das Kantonsspital | Spitalverordnung | 2001-01-01 | 2001-01-01 |
 | [714.111](714.111%20Landratsbeschluss%20%C3%BCber%20das%20Dotationskapital%20des%20Kantonsspitals%20Nidwalden.md) | Landratsbeschluss über das Dotationskapital des Kantonsspitals Nidwalden |  | 2001-01-01 | 2001-01-01 |
+| [714.12](714.12%20Aufnahmebedingungen%20und%20Taxen.md) | Aufnahmebedingungen und Taxen |  | 2006-09-26 | 2006-09-26 |
 | [714.121](714.121%20Verordnung%20%C3%BCber%20die%20Aufnahmebedingungen%20und%20Taxen%20des%20Kantonsspitals%20%28Spitaltaxverordnung%29.md) | Verordnung über die Aufnahmebedingungen und Taxen des Kantonsspitals | Spitaltaxverordnung | 1995-01-01 | 1995-01-01 |
 | [714.122](714.122%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20selbstzahlende%20station%C3%A4re%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für selbstzahlende stationäre und ambulante Patientinnen und Patienten |  | 2000-10-01 | 2000-10-01 |
 | [714.123](714.123%20Regierungsratsbeschluss%20%C3%BCber%20die%20Tarife%20des%20Kantonsspitals%20f%C3%BCr%20Patientinnen%20und%20Patienten%E2%80%A6.md) | Regierungsratsbeschluss über die Tarife des Kantonsspitals für Patientinnen und Patienten der Privatabteilung |  | 1997-11-01 | 1997-11-01 |
