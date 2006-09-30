@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -21,12 +21,14 @@
 | [539g](539g%20Reglement%20%C3%BCber%20die%20wissenschaftlichen%20Assistentinnen%20und%20Assistenten%20an%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über die wissenschaftlichen Assistentinnen und Assistenten an der Universität Luzern |  | 2005-08-01 | 2005-08-01 ([LU 2005-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1037/pdf_file)) |
 | [539h](539h%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20Assistenzprofessorinnen%20und%20Assistenzprofessoren.md) | Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren |  | 2006-06-01 | 2006-06-01 ([LU 2006-25](https://srl.lu.ch/api/de/change_documents/file_dictionaries/910/pdf_file)) |
 | [540a](540a%20Reglement%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%20RF%29.md) | Reglement der Rechtswissenschaftlichen Fakultät der Universität Luzern | Fakultätsreglement RF | 2006-01-01 | 2006-01-01 |
+| [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Rechtswissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Rechtswissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2006-10-01 |
 | [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Diplom-%2C%20Bachelor-%20und%20Masterstudieng%C3%A4nge%20der%20Theologischen%E2%80%A6.md) | Studien- und Prüfungsordnung für die Diplom-, Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Luzern |  | 2004-10-01 | 2004-10-01 |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 1999-03-01 |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
 | [541d](541d%20Promotionsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2005-03-15 | 2005-03-15 |
 | [541e](541e%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20Lebensweltorientierte%20Seelsorge%20an%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Reglement über den Zertifikatslehrgang Lebensweltorientierte Seelsorge an der Theologischen Fakultät der Universität Luzern |  | 2005-04-01 | 2005-04-01 |
 | [541f](541f%20Reglement%20%C3%BCber%20den%20Zertifikatslehrgang%20%28Certificate%20of%20Advanced%20Studies%29%20%C2%ABPartnerschafts-%2C%20Ehe%E2%80%A6.md) | Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Partnerschafts-, Ehe- und Familienpastoral» an der Theologischen Fakultät der Universität Luzern |  | 2006-01-01 | 2006-01-01 |
+| [542a](542a%20Studien-%20und%20Pr%C3%BCfungsordnung%20f%C3%BCr%20die%20Bachelor-%20und%20Masterstufe%20der%20Kultur%E2%80%A6.md) | Studien- und Prüfungsordnung für die Bachelor- und Masterstufe der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern |  | 2006-10-01 | 2006-10-01 |
 | [542b](542b%20Studien-%20und%20Pr%C3%BCfungsordnung%20des%20Religionsp%C3%A4dagogischen%20Instituts%20der%20Theologischen%20Fakult%C3%A4t%E2%80%A6.md) | Studien- und Prüfungsordnung des Religionspädagogischen Instituts der Theologischen Fakultät der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
 | [542c](542c%20Promotionsordnung%20der%20Kultur-%20und%20Sozialwissenschaftlichen%20Fakult%C3%A4t%20der%20Universit%C3%A4t%20Luzern%E2%80%A6.md) | Promotionsordnung der Kultur- und Sozialwissenschaftlichen Fakultät der Universität Luzern und Prüfungsordnung der Graduate School of Humanities and Social Sciences at the University of Lucerne |  | 2005-04-01 | 2005-04-01 ([LU 2005-28](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1002/pdf_file)) |
 | [542d](542d%20Reglement%20%C3%BCber%20das%20Weiterbildungsprogramm%20Interkulturelle%20Kommunikation%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über das Weiterbildungsprogramm Interkulturelle Kommunikation der Universität Luzern |  | 2003-04-09 | 2003-04-09 |
