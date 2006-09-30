@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [428.83](428.83%20Verordnung%20%C3%BCber%20die%20Bachelor-Ausbildung%20in%20Pflege%20an%20der%20Hochschule%20f%C3%BCr%20Gesundheit%20Freiburg.md) | Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg |  | 2006-09-01 | 2006-09-01 |
 | [428.84](428.84%20Krankenpflegeschule.md) | Krankenpflegeschule |  | 2006-05-11 | 2006-05-11 |
 | [428.9](428.9%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Soziale%20Arbeit.md) | Gesetz über die Fachhochschule Freiburg für Soziale Arbeit |  | 2006-01-01 | 2006-01-01 |
+| [428.92](428.92%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20an%20der%20Fachhochschule%20Freiburg%20f%C3%BCr%20Soziale%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren an der Fachhochschule Freiburg für Soziale Arbeit |  | 2006-10-01 | 2006-10-01 |
