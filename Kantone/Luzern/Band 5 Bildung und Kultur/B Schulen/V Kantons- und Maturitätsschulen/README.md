@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [501](501%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBG%29.md) | Gesetz über die Gymnasialbildung | GymBG | 2001-08-01 | 2001-08-01 |
 | [502](502%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Gymnasialbildung%20%28GymBV%29.md) | Verordnung zum Gesetz über die Gymnasialbildung | GymBV | 2005-10-01 | 2005-10-01 |
 | [503](503%20Verordnung%20%C3%BCber%20die%20Ben%C3%BCtzung%20kantonaler%20Schulanlagen%20durch%20Dritte.md) | Verordnung über die Benützung kantonaler Schulanlagen durch Dritte |  | 2004-01-01 | 2004-01-01 |
+| [506](506%20Reglement%20f%C3%BCr%20die%20Maturit%C3%A4tspr%C3%BCfungen%20im%20Kanton%20Luzern.md) | Reglement für die Maturitätsprüfungen im Kanton Luzern |  | 2006-10-01 | 2006-10-01 |
 | [509](509%20Reglement%20f%C3%BCr%20das%20Lehrdiplom%20f%C3%BCr%20Sprachunterricht.md) | Reglement für das Lehrdiplom für Sprachunterricht |  | 1989-04-15 | 1989-04-15 |
 | [511](511%20Reglement%20%C3%BCber%20die%20Handelsmittelschulen%20des%20Kantons%20Luzern.md) | Reglement über die Handelsmittelschulen des Kantons Luzern |  | 2005-08-01 | 2005-08-01 |
 | [512](512%20Reglement%20%C3%BCber%20Aufnahme%2C%20Promotion%20und%20Diplompr%C3%BCfung%20an%20den%20Diplommittelschulen%20des%20Kantons%20Luzern.md) | Reglement über Aufnahme, Promotion und Diplomprüfung an den Diplommittelschulen des Kantons Luzern |  | 1997-08-01 | 1997-08-01 |
