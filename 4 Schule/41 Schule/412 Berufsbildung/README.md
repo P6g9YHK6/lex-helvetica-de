@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
 
 ## Erlasse
 
@@ -34,4 +34,5 @@
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
 | [412.104.7](412.104.7%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Institut%20f%C3%BCr%20Berufsp%C3%A4dagogik.md) | Verordnung vom 7. September 1983 über das Schweizerische Institut für Berufspädagogik |  | 1983-10-01 | 2006-08-01 ([AS 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
 | [412.106.1](412.106.1%20Verordnung%20%C3%BCber%20das%20Eidgen%C3%B6ssische%20Hochschulinstitut%20f%C3%BCr%20Berufsbildung%20%28EHB-Verordnung%29%20%282005%29.md) | Verordnung vom 14. September 2005 über das Eidgenössische Hochschulinstitut für Berufsbildung (EHB-Verordnung) |  | 2005-09-30 | 2006-10-01 ([AS 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
+| [412.106.12](412.106.12%20Reglement%20des%20EHB-Rates%20%C3%BCber%20die%20Bildungsangebote%20und%20Abschl%C3%BCsse%20sowie%E2%80%A6%20%28EHB-Studienreglement%29%20%282006%29.md) | Reglement des EHB-Rates vom 22. September 2006 über die Bildungsangebote und Abschlüsse sowie über das Disziplinarwesen am Eidgenössischen Hochschulinstitut für Berufsbildung (EHB-Studienreglement) |  | 2006-10-01 | 2006-10-01 ([AS 2006 4261](https://fedlex.data.admin.ch/eli/oc/2006/649)) |
 | [412.109.3](412.109.3%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20im%20Aufgabenbereich%E2%80%A6%20%28Geb%C3%BChrenverordnung%20SBFI%2C%20GebV-SBFI%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren im Aufgabenbereich des Staatssekretariates für Bildung, Forschung und Innovation (Gebührenverordnung SBFI, GebV-SBFI) | GebV-SBFI | 2006-08-01 | 2006-08-01 ([AS 2006 2639](https://fedlex.data.admin.ch/eli/oc/2006/404)) |
