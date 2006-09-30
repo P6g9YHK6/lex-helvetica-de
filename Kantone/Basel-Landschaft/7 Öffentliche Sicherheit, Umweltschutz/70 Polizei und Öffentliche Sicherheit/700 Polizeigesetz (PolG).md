@@ -4,7 +4,7 @@ nr: "700"
 title: "Polizeigesetz"
 short: "PolG"
 link: "https://bl.clex.ch/app/de/texts_of_law/700"
-version_date: "2006-07-01"
+version_date: "2006-10-01"
 type: "Gesetz"
 adopted: "1996-11-28"
 in_force_since: "2006-07-01"
@@ -575,7 +575,9 @@ Das Bearbeiten von Personendaten durch die Polizei richtet sich unter Vorbehalt 
 
 <sup>1</sup> Der Regierungsrat erlässt Bestimmungen über die Aufbewahrungsdauer von Personendaten bei der Polizei.
 
-<sup>2</sup> Endarchivierte Personendaten der Polizei dürfen vom Staatsarchiv während einer Dauer von 50 Jahren, berechnet ab dem Datum des jüngsten Dokuments eines Dossiers oder Geschäfts, weder anderen Behörden noch Privaten bekanntgegeben oder sonstwie zugänglich gemacht werden. 16
+<sup>2</sup> ...[^art_45-1] 16
+
+[^art_45-1]: Aufgehoben am 11. Mai 2006 (GS 35.948), mit Wirkung ab 1. Oktober 2006.
 
 ## G. Präventiver Bundesstaatsschutz
 
@@ -615,11 +617,13 @@ c. die Tätigkeit als Privatdetektivin oder als Privatdetektiv.
 
 <sup>2</sup> Gleichwertige auswärtige Bewilligungen werden auf Gesuch hin anerkannt.
 
-<sup>3</sup> Bei juristischen Personen ist eine verantwortliche Person in leitender Stellung zu bezeichnen, welche die Voraussetzungen der Bewilligung erfüllt. 17
+<sup>3</sup> Bei juristischen Personen ist eine verantwortliche Person in leitender Stellung zu bezeichnen, welche die Voraussetzungen der Bewilligung erfüllt.
 
 ### § 50 Zusammenarbeit mit der Polizei <a id="art-50"></a>
 
-<sup>1</sup> Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
+17
+
+Überschneidet sich die Tätigkeit mit Aufgaben der Polizei, sind die Bewilligungsinhaber und Bewilligungsinhaberinnen verpflichtet:
 
 a. der Polizei Auskunft über getroffene und geplante Massnahmen zu erteilen;
 
@@ -655,9 +659,9 @@ b. der Inhaber oder die Inhaberin oder deren Organe bei der Ausübung ihrer Tät
 
 <sup>3</sup> Die Staatsanwaltschaft und die Statthalterämter können die polizeiliche Vollzugshilfe ohne schriftliches Gesuch beanspruchen.
 
-Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, 18
+<sup>4</sup> Die Rechtmässigkeit der Massnahme, für die Vollzugshilfe geleistet werden soll, richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die 18
 
-richtet sich nach dem für die ersuchende Behörde geltenden Recht, und die Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
+Durchführung der Massnahme nach dem für die Polizeiorgane geltenden Recht.
 
 <sup>5</sup> Vollzugshilfe darf nur soweit geleistet werden, als sie erforderlich ist.
 
