@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [812.212.27](812.212.27%20Verordnung%20%C3%BCber%20die%20Tierarzneimittel%20%28Tierarzneimittelverordnung%2C%20TAMV%29.md) | Verordnung vom 18. August 2004 über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) | TAMV | 2004-09-01 | 2006-01-01 ([AS 2004 4057](https://fedlex.data.admin.ch/eli/oc/2004/592)) |
 | [812.212.5](812.212.5%20Verordnung%20%C3%BCber%20die%20Arzneimittelwerbung%20%28Arzneimittel-Werbeverordnung%2C%20AWV%29.md) | Verordnung vom 17. Oktober 2001 über die Arzneimittelwerbung (Arzneimittel-Werbeverordnung, AWV) | AWV | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.213](812.213%20Medizinprodukteverordnung%20%28MepV%29%20%282001%29.md) | Medizinprodukteverordnung vom 17. Oktober 2001 (MepV) | MepV | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
+| [812.213.6](812.213.6%20Verordnung%20betreffend%20die%20Liste%20der%20verschreibungspflichtigen%20Medizinprodukte%20%28VLvM%29.md) | Verordnung vom 22. Juni 2006 betreffend die Liste der verschreibungspflichtigen Medizinprodukte (VLvM) | VLvM | 2006-10-01 | 2006-10-01 ([AS 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Verordnung%20des%20Schweizerischen%20Heilmittelinstituts%20%C3%BCber%20den%20Erlass%20der%20Pharmakop%C3%B6e%E2%80%A6.md) | Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern |  | 2002-01-01 | 2006-10-01 ([AS 2006 3641](https://fedlex.data.admin.ch/eli/oc/2006/559)) |
 | [812.214.2](812.214.2%20Verordnung%20%C3%BCber%20klinische%20Versuche%20mit%20Heilmitteln%20%28VKlin%29.md) | Verordnung vom 17. Oktober 2001 über klinische Versuche mit Heilmitteln (VKlin) | VKlin | 2002-01-01 | 2004-09-01 ([AS 2004 4037](https://fedlex.data.admin.ch/eli/oc/2004/591)) |
 | [812.214.5](812.214.5%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Schweizerischen%E2%80%A6%20%28Heilmittel-Geb%C3%BChrenverordnung%2C%20HGebV%29%20%282001%29.md) | Verordnung vom 9. November 2001 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung, HGebV) | HGebV | 2002-01-01 | 2005-06-01 ([AS 2005 2129](https://fedlex.data.admin.ch/eli/oc/2005/348)) |
