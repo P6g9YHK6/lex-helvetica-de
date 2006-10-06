@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.1](312.1%20Gesetz%20%C3%BCber%20die%20Strafrechtspflege%20%28Strafprozessordnung%29.md) | Gesetz über die Strafrechtspflege | Strafprozessordnung | 2006-01-01 | 2006-01-01 |
+| [312.1](312.1%20Gesetz%20%C3%BCber%20die%20Strafrechtspflege%20%28Strafprozessordnung%29.md) | Gesetz über die Strafrechtspflege | Strafprozessordnung | 2006-01-01 | 2006-10-07 |
