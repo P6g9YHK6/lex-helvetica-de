@@ -27,6 +27,6 @@
 |---|---|---|---|---|
 | [700.000](700.000%20Baugesetz.md) | Baugesetz | BauG | 2004-04-25 | 2004-04-25 |
 | [700.010](700.010%20Verordnung%20zum%20Baugesetz%20%28BauV%29.md) | Verordnung zum Baugesetz | BauV | 2004-10-25 | 2004-10-25 |
-| [700.011](700.011%20Standeskommissionsbeschluss%20%C3%BCber%20Aussenreklamen%20und%20Anschlagstellen.md) | Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen |  | 2004-08-31 | 2004-08-31 |
+| [700.011](700.011%20Standeskommissionsbeschluss%20%C3%BCber%20Aussenreklamen%20und%20Anschlagstellen.md) | Standeskommissionsbeschluss über Aussenreklamen und Anschlagstellen |  | 2004-08-31 | 2006-10-10 |
 | [700.012](700.012%20Standeskommissionsbeschluss%20%C3%BCber%20Schatzung%20von%20Pistensch%C3%A4den.md) | Standeskommissionsbeschluss über Schatzung von Pistenschäden |  | 2004-08-16 | 2004-08-16 |
 | [700.020](700.020%20Grossratsbeschluss%20%C3%BCber%20die%20Anerkennung%20von%20privatrechtlichen%20Institutionen.md) | Grossratsbeschluss über die Anerkennung von privatrechtlichen Institutionen |  | 2004-10-25 | 2004-10-25 |
