@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -28,4 +28,5 @@
 | [0.814.291](0.814.291%20Internationales%20%C3%9Cbereinkommen%20%C3%BCber%20die%20zivilrechtliche%20Haftung%E2%80%A6%20%28Haftungs%C3%BCbereinkommen%20von%201992%29.md) | Internationales Übereinkommen vom 29. November 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (Haftungsübereinkommen von 1992) (mit Anlage) |  | 1988-03-14 | 2003-11-01 ([AS 2007 3347](https://fedlex.data.admin.ch/eli/oc/2007/405)) |
 | [0.814.291.1](0.814.291.1%20Protokoll%20zum%20Internationalen%20%C3%9Cbereinkommen%20von%201969%20%C3%BCber%20die%20zivilrechtliche%20Haftung%E2%80%A6%20%281976%29.md) | Protokoll vom 19. November 1976 zum Internationalen Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden |  | 1988-03-14 | 2002-08-13 ([AS 2003 3230](https://fedlex.data.admin.ch/eli/oc/2003/437)) |
 | [0.814.291.2](0.814.291.2%20Protokoll%20von%201992%20zur%20%C3%84nderung%20des%20Internationalen%20%C3%9Cbereinkommens%20von%201969%E2%80%A6%20%281992%29.md) | Protokoll von 1992 vom 27. November 1992 zur Änderung des Internationalen Übereinkommens von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden (mit Anlage) |  | 1997-07-04 | 2005-08-23 ([AS 2005 5011](https://fedlex.data.admin.ch/eli/oc/2005/691)) |
+| [0.814.292](0.814.292%20Internationales%20%C3%9Cbereinkommen%20von%201992%20%C3%BCber%20die%20Errichtung%20eines%E2%80%A6%20%28Fonds%C3%BCbereinkommen%20von%201992%29.md) | Internationales Übereinkommen von 1992 vom 27. November 1992 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden (Fondsübereinkommen von 1992) |  | 2006-10-10 | 2006-10-10 ([AS 2007 1913](https://fedlex.data.admin.ch/eli/oc/2007/277)) |
 | [0.814.293](0.814.293%20%C3%9Cbereinkommen%20zum%20Schutz%20der%20Meeresumwelt%20des%20Nordostatlantiks%20%281992%29.md) | Übereinkommen vom 22. September 1992 zum Schutz der Meeresumwelt des Nordostatlantiks (mit Anlagen und Anhängen) |  | 1998-03-25 | 1998-03-25 ([AS 2005 193](https://fedlex.data.admin.ch/eli/oc/2005/35)) |
