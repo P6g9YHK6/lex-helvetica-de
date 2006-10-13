@@ -23,7 +23,7 @@
 | [414.161](414.161%20Disziplinarordnung%20f%C3%BCr%20das%20Kantonale%20Gymnasium%20Menzingen.md) | Disziplinarordnung für das Kantonale Gymnasium Menzingen |  | 2005-01-21 | 2005-01-21 |
 | [414.18](414.18%20Verordnung%20%C3%BCber%20die%20Berufsvorbereitungsschule.md) | Verordnung über die Berufsvorbereitungsschule |  | 2005-05-28 | 2005-05-28 |
 | [414.19](414.19%20Verordnung%20%C3%BCber%20die%20Fachmittelschule.md) | Verordnung über die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
-| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-08-01 |
+| [414.191](414.191%20Reglement%20%C3%BCber%20die%20Abschlusspr%C3%BCfungen%20an%20der%20Fachmittelschule.md) | Reglement über die Abschlussprüfungen an der Fachmittelschule |  | 2004-06-01 | 2006-10-14 |
 | [414.192](414.192%20Promotionsordnung%20f%C3%BCr%20die%20Fachmittelschule.md) | Promotionsordnung für die Fachmittelschule |  | 2005-08-01 | 2005-08-01 |
 | [414.22](414.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-08-01 | 2004-08-01 |
 | [414.301](414.301%20Kantonsratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Fachhochschulvereinbarung.md) | Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung |  | 2006-02-04 | 2006-02-04 ([ZG 28/163](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/168/pdf_file)) |
