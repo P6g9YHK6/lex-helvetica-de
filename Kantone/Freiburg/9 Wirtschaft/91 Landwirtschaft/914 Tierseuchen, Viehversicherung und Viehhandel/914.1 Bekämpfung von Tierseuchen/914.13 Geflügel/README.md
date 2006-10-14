@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [914.13.141](914.13.141%20Ausf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundesrats%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%E2%80%A6.md) | Ausführungsverordnung zur Verordnung des Bundesrats über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2005-10-25 | 2005-10-25 |
+| [914.13.141](914.13.141%20Ausf%C3%BChrungsverordnung%20zur%20Verordnung%20des%20Bundesrats%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%E2%80%A6.md) | Ausführungsverordnung zur Verordnung des Bundesrats über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Geflügelpest |  | 2005-10-25 | 2006-10-15 |
