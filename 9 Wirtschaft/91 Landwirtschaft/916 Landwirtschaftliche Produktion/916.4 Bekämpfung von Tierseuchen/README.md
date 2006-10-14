@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2004-07-01 ([AS 2004 3063](https://fedlex.data.admin.ch/eli/oc/2004/397)) |
 | [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2006-08-15 ([AS 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
+| [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282006-601%29.md) | Verordnung vom 29. September 2006 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2006-10-15 | 2006-10-15 ([AS 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Sofortmassnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282005%29.md) | Verordnung vom 21. Oktober 2005 über vorsorgliche Sofortmassnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2005-10-25 | 2005-10-25 ([AS 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank%20%28TVD-Verordnung%29.md) | Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung) |  | 2006-01-01 | 2006-01-01 ([AS 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
 | [916.404.2](916.404.2%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Tierverkehr%20%28GebV-TVD%29%20%282006%29.md) | Verordnung vom 16. Juni 2006 über die Gebühren für den Tierverkehr (GebV-TVD) | GebV-TVD | 2006-08-01 | 2006-08-01 ([AS 2006 2705](https://fedlex.data.admin.ch/eli/oc/2006/417)) |
