@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 156](https://img.shields.io/badge/Erlasse-156-A3261F)
+![Erlasse: 157](https://img.shields.io/badge/Erlasse-157-A3261F)
 
 ## Bereiche
 
@@ -83,6 +83,7 @@
 | [0.142.113.498](0.142.113.498%20Vereinbarung%20mit%20Frankreich%20%C3%BCber%20die%20Arbeitskr%C3%A4fte%20im%20kleinen%20Grenzverkehr%20%281958%29.md) | Vereinbarung vom 15. April 1958 zwischen der Schweiz und Frankreich über die Arbeitskräfte im kleinen Grenzverkehr |  | 1958-04-15 | 1958-04-15 ([AS 1986 446](https://fedlex.data.admin.ch/eli/oc/1986/446_446_446)) |
 | [0.142.113.499](0.142.113.499%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%E2%80%A6%20%28mit%20Protokoll%20und%20Anlagen%29.md) | Abkommen vom 28. Oktober 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Protokoll und Anlagen) |  | 2000-03-01 | 2000-03-01 ([AS 2003 2600](https://fedlex.data.admin.ch/eli/oc/2003/400)) |
 | [0.142.113.609](0.142.113.609%20Abkommen%20mit%20der%20Regierung%20von%20Georgien%20%C3%BCber%20die%20R%C3%BCck%C3%BCbernahme%20von%20Personen%E2%80%A6%20%28mit%20Protokoll%29.md) | Abkommen vom 8. April 2005 zwischen dem Schweizerischen Bundesrat und der Regierung von Georgien über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Protokoll) |  | 2005-09-01 | 2005-09-01 ([AS 2006 423](https://fedlex.data.admin.ch/eli/oc/2006/65)) |
+| [0.142.113.679](0.142.113.679%20Abkommen%20mit%20der%20Regierung%20des%20Vereinigten%20K%C3%B6nigreichs%20von%20Grossbritannien%20und%20Nordirland%E2%80%A6%20%28mit%20Prot.%29.md) | Abkommen vom 16. Dezember 2005 zwischen dem Schweizerischen Bundesrat und der Regierung des Vereinigten Königreichs von Grossbritannien und Nordirland über die Rückübernahme von Personen mit unbefugtem Aufenthalt (mit Prot.) |  | 2006-10-16 | 2006-10-16 ([AS 2006 4367](https://fedlex.data.admin.ch/eli/oc/2006/663)) |
 | [0.142.113.721](0.142.113.721%20Niederlassungs-%20und%20Rechtsschutzabkommen%20mit%20Griechenland%20%281927%29.md) | Niederlassungs- und Rechtsschutzabkommen vom 1. Dezember 1927 zwischen der Schweiz und Griechenland |  | 1928-11-30 | 1928-11-30 ([AS 44 808](https://fedlex.data.admin.ch/eli/oc/44/808_866_854)) |
 | [0.142.113.722](0.142.113.722%20Briefwechsel%20mit%20Griechenland%20%C3%BCber%20die%20administrative%20Stellung%20der%20Staatsangeh%C3%B6rigen%20aus%20einem%E2%80%A6%20%281992%29.md) | Briefwechsel vom 12. März 1992 zwischen der Schweiz und Griechenland über die administrative Stellung der Staatsangehörigen aus einem der beiden Länder im andern nach einem ordnungsgemässen und ununterbrochenen Aufenthalt von fünf Jahren |  | 1992-07-01 | 1992-07-01 ([AS 1992 1550](https://fedlex.data.admin.ch/eli/oc/1992/1550_1550_1550)) |
 | [0.142.113.819](0.142.113.819%20Protokoll%20des%20guineisch-schweizerischen%20technischen%20Komitees%20betreffend%20R%C3%BCckkehr%E2%80%A6%20%282004%29.md) | Protokoll des guineisch-schweizerischen technischen Komitees vom 4. November 2004 betreffend Rückkehr und Wiedereingliederung guineische Staatsangehörige mit unbefugtem Aufenthalt in der Schweiz |  | 2004-11-04 | 2004-11-04 ([AS 2006 1373](https://fedlex.data.admin.ch/eli/oc/2006/235)) |
