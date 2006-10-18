@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,7 +13,6 @@
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2005-08-01 |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Leistungsbeurteilung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Leistungsbeurteilung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2005-08-15 |
 | [640.22](640.22%20Reglement%20%C3%BCber%20Aufnahmen%20und%20%C3%9Cbertritte%20--%20640.221.md) | Reglement über Aufnahmen und Übertritte --> 640.221 |  | 2005-08-15 | 2005-08-15 |
-| [640.23](640.23%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20den%20basellandschaftlichen%20Gymnasien%20--%20643.211.md) | Reglement über die Notengebung an den basellandschaftlichen Gymnasien --> 643.211 |  | 2005-08-15 | 2005-08-15 |
 | [640.41](640.41%20Verordnung%20f%C3%BCr%20die%20Musikschule.md) | Verordnung für die Musikschule |  | 2006-08-01 | 2006-08-01 |
 | [640.44](640.44%20Verordnung%20%C3%BCber%20die%20Ausrichtung%20von%20Staatsbeitr%C3%A4gen%20an%20die%20Kosten%20des%20Privatschulbesuchs.md) | Verordnung über die Ausrichtung von Staatsbeiträgen an die Kosten des Privatschulbesuchs |  | 2003-08-01 | 2003-08-01 |
 | [640.51](640.51%20Verordnung%20%C3%BCber%20die%20spezielle%20F%C3%B6rderung%20von%20sportbegabten%20Jugendlichen.md) | Verordnung über die spezielle Förderung von sportbegabten Jugendlichen |  | 2004-08-01 | 2004-08-01 |
