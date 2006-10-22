@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [942.010](942.010%20Verordnung%20betreffend%20die%20Preiskontrolle%20und%20die%20Bekanntgabe%20von%20Preisen.md) | Verordnung betreffend die Preiskontrolle und die Bekanntgabe von Preisen |  | 1981-06-15 | 1981-06-15 |
+| [942.010](942.010%20Verordnung%20%C3%BCber%20die%20Bekanntgabe%20von%20Preisen.md) | Verordnung über die Bekanntgabe von Preisen |  | 1981-06-15 | 2006-10-23 |
