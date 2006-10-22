@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -10,10 +10,12 @@
 |---|---|---|---|---|
 | [414.41](414.41%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule%20%28PHG%29.md) | Gesetz über die Pädagogische Hochschule | PHG | 2003-07-01 | 2006-08-21 |
 | [414.411.9](414.411.9%20Weisung%20zur%20externen%20Nutzung%20von%20R%C3%A4umen%20und%20Anlagen%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich |  | 2003-01-01 | 2003-01-01 |
-| [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2005-01-01 |
+| [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20zum%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2006-10-23 |
 | [414.412.1](414.412.1%20Reglement%20zum%20Aufnahme-%20und%20Immatrikulationsverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
 | [414.413](414.413%20Verordnung%20%C3%BCber%20das%20besondere%20Aufnahmeverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule |  | 2002-10-01 | 2002-10-01 |
 | [414.414](414.414%20Rahmenordnung%20zu%20den%20Bachelor-%20und%20Masterstudieng%C3%A4ngen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Rahmenordnung zu den Bachelor- und Masterstudiengängen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
+| [414.414.5](414.414.5%20Reglement%20f%C3%BCr%20den%20Instrumental-%20und%20Sologesangsunterricht%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement für den Instrumental- und Sologesangsunterricht an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2006-10-23 |
 | [414.415](414.415%20%C3%9Cbergangsordnung%20zum%20Gesetz%20%C3%BCber%20die%20P%C3%A4dagogische%20Hochschule.md) | Übergangsordnung zum Gesetz über die Pädagogische Hochschule |  | 2002-06-12 | 2002-06-12 |
 | [414.416.3](414.416.3%20Verordnung%20%C3%BCber%20die%20Berufseinf%C3%BChrung%20der%20Lehrpersonen%20der%20Volksschule%20%28BLVV%29.md) | Verordnung über die Berufseinführung der Lehrpersonen der Volksschule | BLVV | 2002-10-01 | 2002-10-01 |
+| [414.417](414.417%20Reglement%20%C3%BCber%20die%20Erweiterungsstudien%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Erweiterungsstudien an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2006-10-23 |
 | [414.418](414.418%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Hochschule%E2%80%A6.md) | Beschluss des Regierungsrates über den Beitritt zur Interkantonalen Vereinbarung über die Hochschule für Heilpädagogik Zürich |  | 2001-02-07 | 2001-02-07 |
