@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [660.010](660.010%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz%20%28VWPE%29.md) | Verordnung zum Bundesgesetz über den Wehrpflichtersatz | VWPE | 2004-01-01 | 2004-01-01 |
+| [660.010](660.010%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Wehrpflichtersatzabgabe%20%28EV%20WPEG%29.md) | Einführungsverordnung zum Bundesgesetz über die Wehrpflichtersatzabgabe | EV WPEG | 2004-01-01 | 2006-10-23 |
