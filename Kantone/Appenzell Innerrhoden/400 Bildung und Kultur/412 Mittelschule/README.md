@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [412.002](412.002%20Weisung%20des%20Erziehungsdepartements%20%C3%BCber%20die%20Kostentragung%20f%C3%BCr%20Leistungen%20am%20Gymnasium%20Appenzell%20%E2%80%A6.md) | Weisung des Erziehungsdepartements über die Kostentragung für Leistungen am Gymnasium Appenzell --> 412.016 |  | 2003-09-09 | 2006-08-01 |
-| [412.010](412.010%20Gymnasialverordnung%20%28GymV%29.md) | Gymnasialverordnung | GymV | 2004-06-21 | 2004-06-21 |
+| [412.010](412.010%20Gymnasialverordnung%20%28GymV%29.md) | Gymnasialverordnung | GymV | 2004-06-21 | 2006-10-23 |
 | [412.011](412.011%20Standeskommissionsbeschluss%20zur%20Gymnasialverordnung.md) | Standeskommissionsbeschluss zur Gymnasialverordnung |  | 2006-08-14 | 2006-08-14 |
 | [412.013](412.013%20Landesschulkommissionsbeschluss%20betreffend%20die%20Abgabe%20von%20Lehrmitteln%20am%20Gymnasium%20Appenzell%20%281999%29.md) | Landesschulkommissionsbeschluss betreffend die Abgabe von Lehrmitteln am Gymnasium Appenzell |  | 1999-08-01 | 1999-08-01 |
 | [412.014](412.014%20Weisung%20des%20Erziehungsdepartements%20betreffend%20besondere%E2%80%A6%20%28Nebenaufgaben%2C%20Weisung%20Nebenaufgaben%29.md) | Weisung des Erziehungsdepartements betreffend besondere Tätigkeiten der Mitarbeitenden am Gymnasium St.Antonius Appenzell (Nebenaufgaben) | Weisung Nebenaufgaben | 1999-08-01 | 1999-08-01 |
