@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [946.231.11](946.231.11%20Verordnung%20%C3%BCber%20den%20internationalen%20Handel%20mit%20Rohdiamanten%20%28Diamantenverordnung%29.md) | Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung) |  | 2003-01-01 | 2005-10-15 ([AS 2005 4699](https://fedlex.data.admin.ch/eli/oc/2005/621)) |
 | [946.231.116.9](946.231.116.9%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Belarus.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Belarus |  | 2006-06-29 | 2006-06-29 ([AS 2006 2749](https://fedlex.data.admin.ch/eli/oc/2006/428)) |
 | [946.231.12](946.231.12%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Republik%20Kongo.md) | Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo |  | 2005-06-23 | 2006-02-14 ([AS 2006 389](https://fedlex.data.admin.ch/eli/oc/2006/63)) |
+| [946.231.127.6](946.231.127.6%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20der%20Demokratischen%20Volksrepublik%20Korea.md) | Verordnung vom 25. Oktober 2006 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea |  | 2006-10-26 | 2006-10-26 ([AS 2006 4237](https://fedlex.data.admin.ch/eli/oc/2006/640)) |
 | [946.231.13](946.231.13%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20C%C3%B4te%20d%27Ivoire.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire |  | 2005-01-20 | 2006-06-20 ([AS 2006 2367](https://fedlex.data.admin.ch/eli/oc/2006/365)) |
 | [946.231.157.5](946.231.157.5%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Myanmar.md) | Verordnung vom 28. Juni 2006 über Massnahmen gegenüber Myanmar |  | 2006-06-29 | 2006-06-29 ([AS 2006 2759](https://fedlex.data.admin.ch/eli/oc/2006/429)) |
 | [946.231.16](946.231.16%20Verordnung%20%C3%BCber%20Massnahmen%20gegen%C3%BCber%20Liberia.md) | Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Liberia |  | 2005-01-20 | 2006-04-25 ([AS 2006 1331](https://fedlex.data.admin.ch/eli/oc/2006/231)) |
