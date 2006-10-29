@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [941.212](941.212%20Verordnung%20des%20EJPD%20%C3%BCber%20Messanlagen%20und%20Messmittel%20f%C3%BCr%20Fl%C3%BCssigkeiten%20ausser%20Wasser%20%28VFlaW%29.md) | Verordnung des EJPD vom 19. März 2006 über Messanlagen und Messmittel für Flüssigkeiten ausser Wasser (VFlaW) | VFlaW | 2006-10-30 | 2006-10-30 ([AS 2006 1533](https://fedlex.data.admin.ch/eli/oc/2006/247)) |
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2006-10-30 ([AS 2006 4189](https://fedlex.data.admin.ch/eli/oc/2006/625)) |
 | [941.214](941.214%20Verordnung%20des%20EJPD%20%C3%BCber%20selbstt%C3%A4tige%20Waagen%20%28SWV%29.md) | Verordnung des EJPD vom 19. März 2006 über selbsttätige Waagen (SWV) |  | 2006-10-30 | 2006-10-30 ([AS 2006 1545](https://fedlex.data.admin.ch/eli/oc/2006/248)) |
+| [941.221.2](941.221.2%20Verordnung%20des%20EJPD%20%C3%BCber%20Gewichtst%C3%BCcke.md) | Verordnung des EJPD vom 15. August 1986 über Gewichtstücke |  | 1987-01-01 | 2006-10-30 ([AS 2006 4193](https://fedlex.data.admin.ch/eli/oc/2006/626)) |
 | [941.231](941.231%20Verordnung%20des%20EJPD%20%C3%BCber%20Messmittel%20f%C3%BCr%20thermische%20Energie.md) | Verordnung des EJPD vom 19. März 2006 über Messmittel für thermische Energie |  | 2006-10-30 | 2006-10-30 ([AS 2006 1569](https://fedlex.data.admin.ch/eli/oc/2006/249)) |
 | [941.241](941.241%20Verordnung%20des%20EJPD%20%C3%BCber%20Gasmengenmessmittel.md) | Verordnung des EJPD vom 19. März 2006 über Gasmengenmessmittel |  | 2006-10-30 | 2006-10-30 ([AS 2006 1591](https://fedlex.data.admin.ch/eli/oc/2006/250)) |
 | [941.242](941.242%20Verordnung%20des%20EJPD%20%C3%BCber%20Abgasmessmittel%20f%C3%BCr%20Verbrennungsmotoren%20%28VAMV%29.md) | Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (VAMV) | VAMV | 2006-10-30 | 2006-10-30 ([AS 2006 1599](https://fedlex.data.admin.ch/eli/oc/2006/251)) |
