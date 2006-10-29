@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2006-10-30 ([AS 2006 1453](https://fedlex.data.admin.ch/eli/oc/2006/245)) |
+| [941.211](941.211%20Verordnung%20des%20EJPD%20%C3%BCber%20Raummasse.md) | Verordnung des EJPD vom 19. März 2006 über Raummasse |  | 2006-10-30 | 2006-10-30 ([AS 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
 | [941.213](941.213%20Verordnung%20des%20EJPD%20%C3%BCber%20nichtselbstt%C3%A4tige%20Waagen%20%28NSWV%29.md) | Verordnung des EJPD vom 16. April 2004 über nichtselbsttätige Waagen (NSWV) |  | 2004-05-01 | 2004-05-01 ([AS 2004 2093](https://fedlex.data.admin.ch/eli/oc/2004/243)) |
 | [941.221.1](941.221.1%20Wiegeger%C3%A4teverordnung.md) | Wiegegeräteverordnung vom 15. August 1986 |  | 1987-01-01 | 2004-05-01 ([AS 2004 2119](https://fedlex.data.admin.ch/eli/oc/2004/244)) |
 | [941.281.1](941.281.1%20Verordnung%20%C3%BCber%20die%20technischen%20Vorschriften%20betreffend%20die%20Mengenangaben%20auf%20industriellen%E2%80%A6.md) | Verordnung vom 12. Juni 1998 über die technischen Vorschriften betreffend die Mengenangaben auf industriellen Fertigpackungen |  | 1998-07-01 | 2003-08-03 ([AS 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
