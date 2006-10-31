@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [0.360.487.1](0.360.487.1%20Abkommen%20mit%20der%20Republik%20Lettland%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%282005%29.md) | Abkommen vom 23. Mai 2005 zwischen der Schweizerischen Eidgenossenschaft und der Republik Lettland über die polizeiliche Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2006-07-26 | 2006-07-26 ([AS 2007 17](https://fedlex.data.admin.ch/eli/oc/2007/6)) |
 | [0.360.514.1](0.360.514.1%20Vertrag%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20Zusammenarbeit%20im%20Rahmen%20der%20schweizerischen%E2%80%A6%20%282004%29.md) | Vertrag vom 15. Dezember 2004 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Zusammenarbeit im Rahmen der schweizerischen Informationssysteme für Fingerabdrücke und DNA-Profile (mit Anlage) |  | 2006-05-01 | 2006-05-01 ([AS 2006 2031](https://fedlex.data.admin.ch/eli/oc/2006/322)) |
 | [0.360.691.1](0.360.691.1%20Abkommen%20mit%20der%20Republik%20Slowenien%20%C3%BCber%20die%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%20der%20Kriminalit%C3%A4t%20%282004%29.md) | Abkommen vom 27. Juli 2004 zwischen der Schweizerischen Eidgenossenschaft und der Republik Slowenien über die Zusammenarbeit bei der Bekämpfung der Kriminalität |  | 2006-05-11 | 2006-05-11 ([AS 2006 3055](https://fedlex.data.admin.ch/eli/oc/2006/477)) |
+| [0.360.743.1](0.360.743.1%20Vertrag%20mit%20der%20Tschechischen%20Republik%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20bei%20der%20Bek%C3%A4mpfung%E2%80%A6%20%282005%29.md) | Vertrag vom 31. Mai 2005 zwischen der Schweizerischen Eidgenossenschaft und der Tschechischen Republik über die polizeiliche Zusammenarbeit bei der Bekämpfung strafbarer Handlungen |  | 2006-11-01 | 2006-11-01 ([AS 2006 4441](https://fedlex.data.admin.ch/eli/oc/2006/679)) |
