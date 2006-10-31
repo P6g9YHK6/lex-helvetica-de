@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [832.30](832.30%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%E2%80%A6%20%28Verordnung%20%C3%BCber%20die%20Unfallverh%C3%BCtung%2C%20VUV%29.md) | Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) | VUV | 1984-01-01 | 2003-01-01 ([AS 2002 3921](https://fedlex.data.admin.ch/eli/oc/2002/609)) |
+| [832.30](832.30%20Verordnung%20%C3%BCber%20die%20Verh%C3%BCtung%20von%20Unf%C3%A4llen%E2%80%A6%20%28Verordnung%20%C3%BCber%20die%20Unfallverh%C3%BCtung%2C%20VUV%29.md) | Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallverhütung, VUV) | VUV | 1984-01-01 | 2006-11-01 ([AS 2006 4185](https://fedlex.data.admin.ch/eli/oc/2006/623)) |
