@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -20,3 +20,4 @@
 | [172.5](172.5%20Verordnung%20%C3%BCber%20die%20strategische%20F%C3%BChrung%20und%20den%20Einsatz%20der%20kantonalen%20F%C3%BChrungsorganisation%20%28KFOV%29.md) | Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation | KFOV | 2006-05-01 | 2006-05-01 |
 | [172.6](172.6%20Verordnung%20%C3%BCber%20die%20Fachstelle%20f%C3%BCr%20Gleichberechtigungsfragen%20und%20die%20Kommission%E2%80%A6.md) | Verordnung über die Fachstelle für Gleichberechtigungsfragen und die Kommission für die Gleichstellung von Frau und Mann |  | 1993-08-01 | 1993-08-01 |
 | [172.71](172.71%20Gesetz%20%C3%BCber%20die%20Auslagerung%20von%20Informatikdienstleistungen.md) | Gesetz über die Auslagerung von Informatikdienstleistungen |  | 1999-08-23 | 1999-08-23 |
+| [172.8](172.8%20Integrationsverordnung.md) | Integrationsverordnung |  | 2006-11-01 | 2006-11-01 |
