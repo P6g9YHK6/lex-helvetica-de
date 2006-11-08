@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [510.1](510.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2002-01-01 | 2002-01-01 |
+| [510.1](510.1%20Gesetz%20%C3%BCber%20die%20Kantonspolizei%20%28PolG%29.md) | Gesetz über die Kantonspolizei | PolG | 2002-01-01 | 2006-11-09 |
 | [510.11](510.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonspolizei.md) | Verordnung zum Gesetz über die Kantonspolizei |  | 2002-01-01 | 2002-01-01 |
 | [510.111](510.111%20Dienstreglement%20f%C3%BCr%20das%20Polizeikorps%20%28AB%20PolG%29.md) | Dienstreglement für das Polizeikorps | AB PolG | 2005-01-01 | 2005-01-01 |
 | [510.112](510.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kosten%20f%C3%BCr%20Polizeidienste%20%28AB%20KfP%29.md) | Ausführungsbestimmungen über Kosten für Polizeidienste | AB KfP | 2006-01-01 | 2006-01-01 |
