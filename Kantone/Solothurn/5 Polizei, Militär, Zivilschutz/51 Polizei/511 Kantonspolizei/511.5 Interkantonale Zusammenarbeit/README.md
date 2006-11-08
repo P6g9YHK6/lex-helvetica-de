@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [511.511](511.511%20Verwaltungs-Vereinbarung%20%C3%BCber%20die%20Kosten%20interkantonaler%20Polizeieins%C3%A4tze%20nach%20Artikel%2016%E2%80%A6%20%28IKAPOL%29.md) | Verwaltungs-Vereinbarung über die Kosten interkantonaler Polizeieinsätze nach Artikel 16 der Bundesverfassung | IKAPOL | 1980-06-10 | 1980-06-10 |
+| [511.511](511.511%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29.md) | Vereinbarung über die interkantonalen Polizeieinsätze | IKAPOL | 1980-06-10 | 2006-11-09 |
 | [511.512](511.512%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29%3B%20Ratifikation%20durch%20die%20Kantone.md) | Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL); Ratifikation durch die Kantone |  | 1981-05-28 | 2006-11-09 ([SO GS 101, 115](https://bgs.so.ch/api/de/change_documents/file_dictionaries/415/pdf_file)) |
 | [511.513](511.513%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20dem%20Grenzwachtkorps%20I%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Solothurn und dem Grenzwachtkorps I über die gegenseitige Zusammenarbeit |  | 2001-12-14 | 2001-12-14 |
 | [511.516](511.516%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-09-01 | 2004-09-01 |
