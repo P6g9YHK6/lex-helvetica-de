@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [901.1](901.1%20Bundesgesetz%20%C3%BCber%20Investitionshilfe%20f%C3%BCr%20Berggebiete%20%28IHG%29.md) | Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG) | IHG | 1998-01-01 | 2006-07-01 ([AS 2006 2359](https://fedlex.data.admin.ch/eli/oc/2006/362)) |
 | [901.111](901.111%20Verordnung%20%C3%BCber%20die%20Festlegung%20der%20kantonalen%20Zusicherungslimiten%20f%C3%BCr%20die%20Jahre%202003-2006%E2%80%A6.md) | Verordnung vom 19. Februar 2003 über die Festlegung der kantonalen Zusicherungslimiten für die Jahre 2003-2006 für Investitionshilfe im Berggebiet |  | 2003-03-01 | 2003-03-01 ([AS 2003 408](https://fedlex.data.admin.ch/eli/oc/2003/96)) |
 | [901.21](901.21%20Verordnung%20%C3%BCber%20die%20Gew%C3%A4hrung%20von%20B%C3%BCrgschaften%20und%20Zinskostenbeitr%C3%A4gen%20in%20Berggebieten.md) | Verordnung vom 22. Dezember 1976 über die Gewährung von Bürgschaften und Zinskostenbeiträgen in Berggebieten |  | 1977-01-01 | 2004-04-01 ([AS 2004 1433](https://fedlex.data.admin.ch/eli/oc/2004/182)) |
+| [901.3](901.3%20Bundesgesetz%20%C3%BCber%20die%20Unterst%C3%BCtzung%20des%20Strukturwandels%20im%20l%C3%A4ndlichen%20Raum.md) | Bundesgesetz vom 21. März 1997 über die Unterstützung des Strukturwandels im ländlichen Raum |  | 1997-08-01 | 2006-11-15 ([AS 2006 4297](https://fedlex.data.admin.ch/eli/oc/2006/658)) |
