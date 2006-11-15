@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 80](https://img.shields.io/badge/Erlasse-80-A3261F)
+![Erlasse: 79](https://img.shields.io/badge/Erlasse-79-A3261F)
 
 ## Bereiche
 
@@ -41,6 +41,5 @@
 | [400.941](400.941%20Standeskommissionsbeschluss%20betreffend%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20Fachhochschule%E2%80%A6.md) | Standeskommissionsbeschluss betreffend den Beitritt zur Vereinbarung über die Fachhochschule St.Gallen |  | 1998-10-20 | 1998-10-20 |
 | [400.950](400.950%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%20von%20Ausbildungsabschl%C3%BCssen.md) | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-11-21 | 2005-11-21 |
 | [400.951](400.951%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Anerkennung%E2%80%A6.md) | Grossratsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen |  | 2005-11-21 | 2005-11-21 |
-| [435](435%20Vereinbarung%20%C3%BCber%20eine%20gemeinsame%20Aufnahmepr%C3%BCfung%20und%20Probezeit%20f%C3%BCr%20das%20Gymnasium%20Appenzell%E2%80%A6.md) | Vereinbarung über eine gemeinsame Aufnahmeprüfung und Probezeit für das Gymnasium Appenzell und die Sekundarschulen des Kantons Appenzell I. Rh. |  | 1982-05-05 | 1982-05-05 |
 | [459.1](459.1%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
 | [459.2.1](459.2.1%20Grossratsbeschluss%20betreffend%20Unterzeichnung%20der%20Vereinbarung%20%C3%BCber%20Schulbeitr%C3%A4ge%20an%20die%20Tr%C3%A4ger%E2%80%A6.md) | Grossratsbeschluss betreffend Unterzeichnung der Vereinbarung über Schulbeiträge an die Träger Höherer Technischer Lehranstalten |  | 1985-11-18 | 1985-11-18 |
