@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [656.010](656.010%20Grossratsbeschluss%20betreffend%20Festsetzung%20des%20Staatssteuerfusses%20f%C3%BCr%20das%20Jahr%202006.md) | Grossratsbeschluss betreffend Festsetzung des Staatssteuerfusses für das Jahr 2006 |  | 2005-11-21 | 2005-11-21 |
+| [656.010](656.010%20Grossratsbeschluss%20betreffend%20Festsetzung%20des%20Staatssteuerfusses%20f%C3%BCr%20das%20Jahr%202007.md) | Grossratsbeschluss betreffend Festsetzung des Staatssteuerfusses für das Jahr 2007 |  | 2005-11-21 | 2006-11-20 |
