@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [515.1](515.1%20Gesetz%20betreffend%20das%20kantonale%20Einigungsamt.md) | Gesetz betreffend das kantonale Einigungsamt |  | 1987-07-01 | 1987-07-01 |
+| [515.1](515.1%20Gesetz%20betreffend%20das%20kantonale%20Einigungsamt.md) | Gesetz betreffend das kantonale Einigungsamt |  | 1987-07-01 | 2006-11-21 |
