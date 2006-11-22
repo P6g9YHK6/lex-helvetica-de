@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [311.51](311.51%20Reglemente%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Erziehungsdirektoren%20%28EDK%29%E2%80%A6.md) | Reglemente der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) über die Anerkennung von Diplomen |  | 1900-01-01 | 1900-01-01 |
 | [311.532](311.532%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Sekundarstufe%20I.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I |  | 1999-08-26 | 1999-08-26 |
 | [311.533](311.533%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-06-10 | 1999-06-10 |
+| [311.561.3](311.561.3%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2006-11-23 | 2006-11-23 |
 | [311.562](311.562%20Verordnung%20%C3%BCber%20die%20Anerkennung%20kantonaler%20Fachhochschuldiplome%20im%20Gesundheitswesen.md) | Verordnung über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen |  | 2001-06-01 | 2001-06-01 |
 | [311.563](311.563%20Statut%20der%20Schweizerischen%20Sanit%C3%A4tsdirektorenkonferenz%20f%C3%BCr%20die%20einheitliche%20Pr%C3%BCfung%E2%80%A6.md) | Statut der Schweizerischen Sanitätsdirektorenkonferenz für die einheitliche Prüfung von Chiropraktoren und Chiropraktorinnen in der Schweiz |  | 2003-01-01 | 2003-01-01 |
 | [311.563.1](311.563.1%20Reglement%20%C3%BCber%20die%20Interkantonale%20Chiropraktorenpr%C3%BCfung.md) | Reglement über die Interkantonale Chiropraktorenprüfung |  | 2003-01-01 | 2003-01-01 |
