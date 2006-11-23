@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -23,3 +23,5 @@
 | [642.22](642.22%20Einheitstarif%20f%C3%BCr%20Landwirtschaftsbetriebe%20mit%20Heubel%C3%BCftungsanlagen%20%28EWN-Tarif%20L%202003%29.md) | Einheitstarif für Landwirtschaftsbetriebe mit Heubelüftungsanlagen (EWN-Tarif L 2003) |  | 2003-03-13 | 2003-03-13 |
 | [642.23](642.23%20Einheitstarif%20f%C3%BCr%20Grosskunden%20%28EWN-Tarif%20G%202003%29.md) | Einheitstarif für Grosskunden (EWN-Tarif G 2003) |  | 2003-03-13 | 2003-03-13 |
 | [642.24](642.24%20Pauschaltarif%20%28EWN-Tarif%20P%202003%29.md) | Pauschaltarif (EWN-Tarif P 2003) |  | 2003-03-13 | 2003-03-13 |
+| [642.25](642.25%20Preis%20f%C3%BCr%20Naturstrom-Zertifikate%20RegioMix%20%28Preis%20RegioMix%202004%29.md) | Preis für Naturstrom-Zertifikate "RegioMix" (Preis RegioMix 2004) |  | 2006-11-24 | 2006-11-24 |
+| [642.26](642.26%20Sonderpreis%20R%C3%BCcklieferung%20Entgelt%20f%C3%BCr%20fossil%20produzierte%20%C3%9Cberschussenergie%20von%20unabh%C3%A4ngigen%E2%80%A6%20%28RP2%202006%29.md) | Sonderpreis Rücklieferung Entgelt für fossil produzierte Überschussenergie von unabhängigen Produzenten (RP2 2006) |  | 2006-11-24 | 2006-11-24 |
