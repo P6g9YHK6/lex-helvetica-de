@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,6 +18,7 @@
 | [0.311.42](0.311.42%20Internationales%20%C3%9Cbereinkommen%20zur%20Bek%C3%A4mpfung%20der%20Verbreitung%20und%20des%20Vertriebes%E2%80%A6%20%28mit%20Schlussakte%29.md) | Internationales Übereinkommen vom 12. September 1923 zur Bekämpfung der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen (mit Schlussakte) |  | 1926-02-01 | 2006-09-19 ([AS 2006 4643](https://fedlex.data.admin.ch/eli/oc/2006/702)) |
 | [0.311.51](0.311.51%20Internationales%20Abkommen%20zur%20Bek%C3%A4mpfung%20der%20Falschm%C3%BCnzerei%20%28mit%20Prot.%29.md) | Internationales Abkommen vom 20. April 1929 zur Bekämpfung der Falschmünzerei (mit Prot.) |  | 1949-04-01 | 2004-07-01 ([AS 2004 4135](https://fedlex.data.admin.ch/eli/oc/2004/611)) |
 | [0.311.53](0.311.53%20%C3%9Cbereinkommen%20%C3%BCber%20Geldw%C3%A4scherei%20sowie%20Ermittlung%2C%20Beschlagnahme%20und%20Einziehung%20von%20Ertr%C3%A4gen%20aus%E2%80%A6%20%281990%29.md) | Übereinkommen vom 8. November 1990 über Geldwäscherei sowie Ermittlung, Beschlagnahme und Einziehung von Erträgen aus Straftaten |  | 1993-09-01 | 2005-11-30 ([AS 2006 763](https://fedlex.data.admin.ch/eli/oc/2006/109)) |
+| [0.311.54](0.311.54%20%C3%9Cbereinkommen%20der%20Vereinten%20Nationen%20gegen%20die%20grenz%C3%BCberschreitende%20organisierte%20Kriminalit%C3%A4t%20%282000%29.md) | Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität |  | 2006-11-26 | 2006-11-26 ([AS 2006 5861](https://fedlex.data.admin.ch/eli/oc/2006/862)) |
 | [0.311.55](0.311.55%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%281999%29.md) | Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption |  | 2006-07-01 | 2006-07-01 ([AS 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.311.551](0.311.551%20Zusatzprotokoll%20zu%20dem%20Strafrechts%C3%BCbereinkommen%20%C3%BCber%20Korruption%20%282003%29.md) | Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption |  | 2006-07-01 | 2006-07-01 ([AS 2006 2371](https://fedlex.data.admin.ch/eli/oc/2006/366)) |
 | [0.312.1](0.312.1%20R%C3%B6mer%20Statut%20des%20Internationalen%20Strafgerichtshofs%20%281998%29.md) | Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998 |  | 2002-07-01 | 2006-11-09 ([AS 2007 15](https://fedlex.data.admin.ch/eli/oc/2007/5)) |
