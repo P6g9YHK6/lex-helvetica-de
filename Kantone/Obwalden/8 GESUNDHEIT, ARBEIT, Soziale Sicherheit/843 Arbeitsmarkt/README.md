@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -14,3 +14,4 @@
 | [843.3](843.3%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20des%20Entsendegesetzes.md) | Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes |  | 2004-01-01 | 2004-01-01 |
 | [843.31](843.31%20Kantonsratsbeschluss%20%C3%BCber%20die%20interkantonale%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20des%20Entsendegesetzes.md) | Kantonsratsbeschluss über die interkantonale Vereinbarung über den Vollzug des Entsendegesetzes |  | 2003-09-12 | 2003-09-12 |
 | [843.311](843.311%20Ausf%C3%BChrungsbestimmungen%20zum%20Entsendegesetz.md) | Ausführungsbestimmungen zum Entsendegesetz |  | 2005-04-01 | 2005-04-01 |
+| [843.32](843.32%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtrag%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20den%20Vollzug%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtrag zur Interkantonalen Vereinbarung über den Vollzug des Entsendegesetzes (Einbezug des Bundesgesetzes gegen die Schwarzarbeit) |  | 2006-11-30 | 2006-11-30 |
