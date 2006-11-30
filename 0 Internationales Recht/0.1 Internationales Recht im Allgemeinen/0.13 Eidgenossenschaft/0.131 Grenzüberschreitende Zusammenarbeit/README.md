@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -17,3 +17,4 @@
 | [0.131.316.3](0.131.316.3%20Abkommen%20mit%20der%20Republik%20%C3%96sterreich%20%C3%BCber%20die%20gegenseitige%20Hilfeleistung%20bei%20Katastrophen%E2%80%A6%20%282000%29.md) | Abkommen vom 22. März 2000 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen |  | 2002-03-01 | 2002-03-01 ([AS 2003 1891](https://fedlex.data.admin.ch/eli/oc/2003/284)) |
 | [0.131.334.9](0.131.334.9%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20die%20gegenseitige%20Hilfeleistung%20bei%E2%80%A6%20%281987%29.md) | Abkommen vom 14. Januar 1987 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen |  | 1989-04-01 | 1989-04-01 ([AS 1989 521](https://fedlex.data.admin.ch/eli/oc/1989/521_521_521)) |
 | [0.131.345.4](0.131.345.4%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20die%20Zusammenarbeit%20im%20Bereich%20der%20Risikovorsorge%E2%80%A6%20%281995%29.md) | Abkommen vom 2. Mai 1995 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit im Bereich der Risikovorsorge und -vorbeugung und der gegenseitigen Hilfeleistung bei natürlichen oder durch menschliche Tätigkeit verursachten Katastrophen |  | 1998-05-26 | 1998-05-26 ([AS 2000 1795](https://fedlex.data.admin.ch/eli/oc/2000/274)) |
+| [0.131.351.4](0.131.351.4%20Abkommen%20mit%20dem%20F%C3%BCrstentum%20Liechtenstein%20%C3%BCber%20die%20gegenseitige%20Hilfeleistung%20bei%20Katastrophen%E2%80%A6%20%282005%29.md) | Abkommen vom 2. November 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen |  | 2006-12-01 | 2006-12-01 ([AS 2007 1](https://fedlex.data.admin.ch/eli/oc/2007/1)) |
