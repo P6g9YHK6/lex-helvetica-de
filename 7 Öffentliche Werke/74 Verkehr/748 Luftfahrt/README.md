@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [748.127.23](748.127.23%20Verordnung%20%C3%BCber%20Ausbildungsbetriebe%20f%C3%BCr%20Luftfahrzeug-Unterhaltspersonal%20%28VJAR-147%29.md) | Verordnung vom 25. August 2000 über Ausbildungsbetriebe für Luftfahrzeug-Unterhaltspersonal (VJAR-147) | VJAR-147 | 2000-10-01 | 2000-10-01 ([AS 2000 2424](https://fedlex.data.admin.ch/eli/oc/2000/386)) |
 | [748.127.3](748.127.3%20Verordnung%201%20%C3%BCber%20Luftfahrzeug-Unterhaltsbetriebe%20%28VJAR-145%29.md) | Verordnung 1 vom 20. Oktober 1995 über Luftfahrzeug-Unterhaltsbetriebe (VJAR-145) | VJAR-145 | 1996-01-01 | 2004-04-01 ([AS 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
 | [748.127.4](748.127.4%20Verordnung%20des%20UVEK%20%C3%BCber%20Luftfahrzeug-Instandhaltungsbetriebe%20%28VLIb%29.md) | Verordnung des UVEK vom 19. März 2004 über Luftfahrzeug-Instandhaltungsbetriebe (VLIb) | VLIb | 2004-04-01 | 2004-04-01 ([AS 2004 1661](https://fedlex.data.admin.ch/eli/oc/2004/206)) |
+| [748.127.6](748.127.6%20Verordnung%20des%20UVEK%20%C3%BCber%20die%20Anwendbarkeit%20von%20EG-Vorschriften%20im%20Bereich%20der%20Flugsicherheit.md) | Verordnung des UVEK vom 20. November 2006 über die Anwendbarkeit von EG-Vorschriften im Bereich der Flugsicherheit |  | 2006-12-01 | 2006-12-01 ([AS 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.128](748.128%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20des%20Linienverkehrs%20vom%20%C3%BCbrigen%20gewerbsm%C3%A4ssigen%20Luftverkehr.md) | Verordnung vom 11. August 1993 über die Abgrenzung des Linienverkehrs vom übrigen gewerbsmässigen Luftverkehr |  | 1993-09-01 | 1993-09-01 ([AS 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Verordnung%20%C3%BCber%20die%20Infrastruktur%20der%20Luftfahrt%20%28VIL%29.md) | Verordnung vom 23. November 1994 über die Infrastruktur der Luftfahrt (VIL) | VIL | 1995-01-01 | 2002-06-01 ([AS 2002 1186](https://fedlex.data.admin.ch/eli/oc/2002/197)) |
 | [748.131.2](748.131.2%20Verordnung%20%C3%BCber%20die%20Flugplanvermittlung%20und%20die%20Koordination%20von%20Zeitnischen%20%28Slots%29%20auf%20Flugh%C3%A4fen.md) | Verordnung vom 17. August 2005 über die Flugplanvermittlung und die Koordination von Zeitnischen (Slots) auf Flughäfen |  | 2005-10-01 | 2005-10-01 ([AS 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
