@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [415.60](415.60%20Reglement%20%C3%BCber%20die%20Weiterbildung%20%28Lebenslanges%20Lernen%29%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28RVO%20WB%29.md) | Reglement über die Weiterbildung (Lebenslanges Lernen) an der Universität Zürich | RVO WB | 2006-12-01 | 2006-12-01 |
 | [415.611](415.611%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20in%20Angewandter%20Ethik%20an%20der%20Theologischen%20und%20Philosophischen%E2%80%A6.md) | Reglement über das Nachdiplomstudium in Angewandter Ethik an der Theologischen und Philosophischen Fakultät der Universität Zürich |  | 2005-01-01 | 2005-01-01 |
 | [415.612](415.612%20Verordnung%20%C3%BCber%20das%20Weiterbildungsprogramm%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%E2%80%A6.md) | Verordnung über das Weiterbildungsprogramm und die Organisation des Master of Advanced Studies in Finance an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich und dem Departement Mathematik der ETH Zürich |  | 2003-11-01 | 2003-11-01 |
 | [415.613](415.613%20Verordnung%20%C3%BCber%20den%20Studiengang%20und%20die%20Organisation%20des%20Master%20of%20Advanced%20Studies%20in%20Psychotherapy%E2%80%A6.md) | Verordnung über den Studiengang und die Organisation des Master of Advanced Studies in Psychotherapy mit kognitiv-verhaltenstherapeutischem und verhaltensmedizinischem Schwerpunkt der Philosophischen Fakultät der Universität Zürich |  | 2004-04-01 | 2004-04-01 |
