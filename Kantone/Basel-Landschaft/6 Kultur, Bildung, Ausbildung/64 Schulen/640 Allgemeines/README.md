@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [640.61](640.61%20Verordnung%20%C3%BCber%20die%20Aufnahme%20in%20die%20Br%C3%BCckenangebote.md) | Verordnung über die Aufnahme in die Brückenangebote |  | 2006-02-25 | 2006-02-25 |
 | [640.71](640.71%20Verordnung%20f%C3%BCr%20die%20Sonderschulung%20%28Verordnung%20Sonderp%C3%A4dagogik%2C%20Vo%20SoP%C3%A4%29.md) | Verordnung für die Sonderschulung | Verordnung Sonderpädagogik, Vo SoPä | 2005-01-01 | 2005-01-01 |
 | [640.81](640.81%20Verordnung%20%C3%BCber%20den%20F%C3%B6rderunterricht%20in%20Sprachentwicklung%20und%20Kommunikation.md) | Verordnung über den Förderunterricht in Sprachentwicklung und Kommunikation |  | 2004-08-01 | 2004-08-01 |
+| [640.91](640.91%20Verordnung%20%C3%BCber%20die%20Fachkommission%20Schulbauplanung.md) | Verordnung über die Fachkommission Schulbauplanung |  | 2006-12-05 | 2006-12-05 |
