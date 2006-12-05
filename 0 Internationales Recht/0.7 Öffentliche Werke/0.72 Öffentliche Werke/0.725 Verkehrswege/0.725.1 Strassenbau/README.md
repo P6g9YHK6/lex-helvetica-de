@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,5 @@
 | [0.725.123](0.725.123%20Abkommen%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20%C3%BCber%20Bau%20und%20Erhaltung%E2%80%A6%20%28Baden-W%C3%BCrttemberg%29.md) | Abkommen vom 29. Januar 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über Bau und Erhaltung einer Autobahnbrücke über den Rhein zwischen Rheinfelden (Aargau) und Rheinfelden (Baden-Württemberg) (mit Anhang) |  | 2005-06-23 | 2005-06-23 ([AS 2005 2447](https://fedlex.data.admin.ch/eli/oc/2005/416)) |
 | [0.725.123.1](0.725.123.1%20Notenaustausch%20mit%20der%20Regierung%20der%20Bundesrepublik%20Deutschland%20betreffend%20das%20Betreten%E2%80%A6%20%282003%29.md) | Notenaustausch vom 29. Januar 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland betreffend das Betreten des Hoheitsgebiets der jeweils anderen Vertragspartei im Rahmen des Abkommens zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über Bau und Erhaltung einer Autobahnbrücke über den Rhein zwischen Rheinfelden (Aargau) und Rheinfelden (Baden-Württemberg) sowie künftiger Grenzbrückenbau- und Grenzbrückenerhaltungsverträge |  | 2003-01-29 | 2003-01-29 ([AS 2003 677](https://fedlex.data.admin.ch/eli/oc/2003/134)) |
 | [0.725.141](0.725.141%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Autobahnzusammenschluss%E2%80%A6%20%28mit%20Beilage%29.md) | Abkommen vom 27. September 1984 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über den Autobahnzusammenschluss zwischen Bardonnex (Genf) und Saint-Julien-en-Genevois (Hochsavoyen)  (mit Beilage) |  | 1986-04-01 | 1986-04-01 ([AS 1986 451](https://fedlex.data.admin.ch/eli/oc/1986/451_451_451)) |
+| [0.725.142](0.725.142%20Abkommen%20mit%20der%20Regierung%20der%20Franz%C3%B6sischen%20Republik%20%C3%BCber%20den%20Autobahnzusammenschluss%E2%80%A6%20%282004%29.md) | Abkommen vom 13. Juli 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über den Autobahnzusammenschluss der Nationalstrasse N2 und der Autobahn A35 zwischen Basel und Saint-Louis |  | 2006-12-06 | 2006-12-06 ([AS 2007 135](https://fedlex.data.admin.ch/eli/oc/2007/31)) |
 | [0.725.151](0.725.151%20Abkommen%20mit%20der%20Italienischen%20Republik%20%C3%BCber%20den%20Bau%20und%20Betrieb%20eines%20Strassentunnels%20unter%E2%80%A6%20%281958%29.md) | Abkommen vom 23. Mai 1958 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über den Bau und Betrieb eines Strassentunnels unter dem Grossen St. Bernhard |  | 1959-06-13 | 1959-06-13 ([AS 1959 1331](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
