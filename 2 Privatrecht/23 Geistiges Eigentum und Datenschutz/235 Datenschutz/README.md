@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [235.1](235.1%20Bundesgesetz%20%C3%BCber%20den%20Datenschutz%20%28DSG%29%20%281992%29.md) | Bundesgesetz vom 19. Juni 1992 über den Datenschutz (DSG) | DSG | 1993-07-01 | 2006-12-15 ([AS 2006 4873](https://fedlex.data.admin.ch/eli/oc/2006/756)) |
 | [235.11](235.11%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20den%20Datenschutz%20%28VDSG%29%20%281993%29.md) | Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz (VDSG) | VDSG | 1993-07-01 | 2006-07-01 ([AS 2006 2331](https://fedlex.data.admin.ch/eli/oc/2006/356)) |
+| [235.12](235.12%20Verordnung%20%C3%BCber%20den%20Pilotbetrieb%20des%20Nationalen%20Polizeiindexes.md) | Verordnung vom 22. November 2006 über den Pilotbetrieb des Nationalen Polizeiindexes |  | 2006-12-15 | 2006-12-15 ([AS 2006 4875](https://fedlex.data.admin.ch/eli/oc/2006/757)) |
 | [235.2](235.2%20Bundesgesetz%20%C3%BCber%20die%20Bearbeitung%20von%20Personendaten%20im%20Eidgen%C3%B6ssischen%20Departement%20f%C3%BCr%20ausw%C3%A4rtige%E2%80%A6%20%282000%29.md) | Bundesgesetz vom 24. März 2000 über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten |  | 2000-09-01 | 2005-07-01 ([AS 2005 2881](https://fedlex.data.admin.ch/eli/oc/2005/472)) |
 | [235.21](235.21%20Verordnung%20%C3%BCber%20das%20Informationssystem%20Ordipro%20des%20Eidgen%C3%B6ssischen%20Departements%E2%80%A6%20%28Ordipro-Verordnung%29%20%282004%29.md) | Verordnung vom 7. Juni 2004 über das Informationssystem Ordipro des Eidgenössischen Departements für auswärtige Angelegenheiten (Ordipro-Verordnung) |  | 2004-07-01 | 2004-07-01 ([AS 2004 2951](https://fedlex.data.admin.ch/eli/oc/2004/363)) |
 | [235.22](235.22%20Verordnung%20%C3%BCber%20die%20Vernetzte%20Verwaltung%20der%20Auslandschweizerinnen%E2%80%A6%20%28VERA-Verordnung%29%20%282004%29.md) | Verordnung vom 7. Juni 2004 über die Vernetzte Verwaltung der Auslandschweizerinnen und Auslandschweizer (VERA-Verordnung) |  | 2004-07-01 | 2004-07-01 ([AS 2004 2997](https://fedlex.data.admin.ch/eli/oc/2004/381)) |
