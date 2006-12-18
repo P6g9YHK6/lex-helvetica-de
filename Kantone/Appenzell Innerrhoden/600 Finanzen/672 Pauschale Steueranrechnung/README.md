@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [672.001](672.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Standeskommissionsbeschluss über die pauschale Steueranrechnung |  | 1982-10-12 | 1982-10-12 |
+| [672.001](672.001%20Standeskommissionsbeschluss%20%C3%BCber%20die%20pauschale%20Steueranrechnung.md) | Standeskommissionsbeschluss über die pauschale Steueranrechnung |  | 1982-10-12 | 2006-12-19 |
