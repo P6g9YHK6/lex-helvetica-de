@@ -3,7 +3,7 @@ canton: "GL"
 nr: "III B/1/4"
 title: "Vollziehungsgesetz zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-B.1.4"
-version_date: "2006-05-07"
+version_date: "2006-12-19"
 type: "Gesetz"
 adopted: "1986-05-04"
 in_force_since: "1987-10-01"
@@ -108,4 +108,4 @@ source_format: "pdf"
 
 ## Anhang
 
-## Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen: Elm Engi Schwanden Filzbach Matt Braunwald Schwändi
+## Orte, die nach Artikel 9 Absatz 3 des Bundesgesetzes zur Förderung des Fremdenverkehrs des Erwerbs von Ferienwohnungen oder von Wohneinheiten in Apparthotels durch Personen im Ausland bedürfen: Elm Braunwald Schwändi Matt Luchsingen Filzbach Engi Schwanden
