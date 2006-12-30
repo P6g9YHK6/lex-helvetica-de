@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,8 +14,5 @@
 | [916.350.4](916.350.4%20Verordnung%20%C3%BCber%20den%20Ausstieg%20aus%20der%20Milchkontingentierung%20%28VAMK%29.md) | Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK) | VAMK | 2005-01-01 | 2006-04-01 ([AS 2006 895](https://fedlex.data.admin.ch/eli/oc/2006/159)) |
 | [916.351.0](916.351.0%20Verordnung%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20und%20Qualit%C3%A4tskontrolle%E2%80%A6%20%28Milchqualit%C3%A4tsverordnung%2C%20MQV%29.md) | Verordnung vom 7. Dezember 1998 über die Qualitätssicherung und Qualitätskontrolle in der Milchwirtschaft (Milchqualitätsverordnung, MQV) | MQV | 1999-05-01 | 2002-06-01 ([AS 2002 1409](https://fedlex.data.admin.ch/eli/oc/2002/220)) |
 | [916.351.021.1](916.351.021.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Hygiene%20bei%20der%20Milchproduktion%20%28VHyMP%29.md) | Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP) | VHyMP | 2006-01-01 | 2006-01-01 ([AS 2005 6667](https://fedlex.data.admin.ch/eli/oc/2005/824)) |
-| [916.351.021.2](916.351.021.2%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20industriellen%20Milchverarbeitung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der industriellen Milchverarbeitung |  | 1999-05-01 | 2003-02-01 ([AS 2003 346](https://fedlex.data.admin.ch/eli/oc/2003/66)) |
-| [916.351.021.3](916.351.021.3%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20gewerblichen%20Milchverarbeitung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der gewerblichen Milchverarbeitung |  | 1999-05-01 | 2003-02-01 ([AS 2003 350](https://fedlex.data.admin.ch/eli/oc/2003/67)) |
-| [916.351.021.4](916.351.021.4%20Verordnung%20des%20EVD%20%C3%BCber%20die%20Qualit%C3%A4tssicherung%20bei%20der%20K%C3%A4sereifung%20und%20K%C3%A4sevorverpackung.md) | Verordnung des EVD vom 13. April 1999 über die Qualitätssicherung bei der Käsereifung und Käsevorverpackung |  | 1999-05-01 | 2003-02-01 ([AS 2003 356](https://fedlex.data.admin.ch/eli/oc/2003/68)) |
 | [916.355.1](916.355.1%20Verordnung%20%C3%BCber%20die%20Einfuhr%20von%20Milch%20und%20Milchprodukten%2C%20Speise%C3%B6l%20und%20Speisefetten%20sowie%E2%80%A6.md) | Verordnung vom 7. Dezember 1998 über die Einfuhr von Milch und Milchprodukten, Speiseöl und Speisefetten sowie von Kaseinen und Kaseinaten (Milch- und Speiseöleinfuhrverordnung, VEMSK) | VEMSK | 1999-01-01 | 2005-02-01 ([AS 2005 503](https://fedlex.data.admin.ch/eli/oc/2005/62)) |
 | [916.357.1](916.357.1%20Verordnung%20des%20BLW%20%C3%BCber%20die%20Buttereinfuhr.md) | Verordnung des BLW vom 30. März 1999 über die Buttereinfuhr |  | 1999-05-01 | 2000-11-01 ([AS 2000 2580](https://fedlex.data.admin.ch/eli/oc/2000/407)) |
