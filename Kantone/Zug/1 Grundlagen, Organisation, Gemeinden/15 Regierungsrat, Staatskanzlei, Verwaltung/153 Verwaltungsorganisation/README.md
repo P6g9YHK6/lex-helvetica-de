@@ -2,15 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [153.1](153.1%20Gesetz%20%C3%BCber%20die%20Organisation%20der%20Staatsverwaltung%20%28Organisationsgesetz%29.md) | Gesetz über die Organisation der Staatsverwaltung | Organisationsgesetz | 2005-01-01 | 2005-01-01 |
-| [153.2](153.2%20Verordnung%20%C3%BCber%20die%20%C3%84mterzuteilung%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Ämterzuteilung | Organisationsverordnung, OV | 2006-01-01 | 2006-01-01 |
-| [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 1999-03-16 |
+| [153.2](153.2%20Verordnung%20%C3%BCber%20die%20%C3%84mterzuteilung%20%28Organisationsverordnung%2C%20OV%29.md) | Verordnung über die Ämterzuteilung | Organisationsverordnung, OV | 2006-01-01 | 2007-01-01 |
+| [153.21](153.21%20Regierungsratsbeschluss%20betreffend%20Direktionswechsel%20von%20Kommissionen%2C%20anderen%E2%80%A6.md) | Regierungsratsbeschluss betreffend Direktionswechsel von Kommissionen, anderen Organisationseinheiten (ohne Ämter) und Sachbereichen aufgrund des neuen Organisationsgesetzes |  | 1999-03-16 | 2007-01-01 |
 | [153.3](153.3%20Delegationsverordnung%20%28DelV%29.md) | Delegationsverordnung | DelV | 2006-01-01 | 2006-07-15 |
 | [153.4](153.4%20Verordnung%20%C3%BCber%20die%20Schwerpunktgesch%C3%A4fte%20des%20Regierungsrates%20und%20%C3%BCber%20die%20Jahresziele%E2%80%A6.md) | Verordnung über die Schwerpunktgeschäfte des Regierungsrates und über die Jahresziele der Direktionen |  | 2006-01-07 | 2006-01-07 |
 | [153.5](153.5%20Kantonsratsbeschluss%20betreffend%20Textverarbeitung%20und%20B%C3%BCroautomation%20in%20der%20kantonalen%20Verwaltung.md) | Kantonsratsbeschluss betreffend Textverarbeitung und Büroautomation in der kantonalen Verwaltung |  | 1988-09-01 | 1988-09-01 ([ZG 23/63](https://bgs.zg.ch/api/de/change_documents/file_dictionaries/1959/pdf_file)) |
@@ -25,6 +25,8 @@
 | [153.741](153.741%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%E2%80%A6%20%28Delegationsverf%C3%BCgung%20der%20Baudirektion%29.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz | Delegationsverfügung der Baudirektion | 2003-06-01 | 2003-06-01 |
 | [153.742](153.742%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20bei%20der%20F%C3%BChrung%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion bei der Führung von erstinstanzlichen Verwaltungsverfahren und von Verwaltungsbeschwerdeverfahren |  | 2005-09-01 | 2005-09-01 |
 | [153.743](153.743%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Zust%C3%A4ndigkeiten%20der%20Baudirektion%20im%20Bereich%20des%20Erwerbs%E2%80%A6.md) | Verfügung über die Delegation von Zuständigkeiten der Baudirektion im Bereich des Erwerbs und der Veräusserung von Grundstücken an die Stelle für Landerwerb/Immobiliengeschäfte |  | 2006-03-01 | 2006-03-01 |
+| [153.751](153.751%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Entscheidungsbefugnisse%20der%20Sicherheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation der Entscheidungsbefugnisse der Sicherheitsdirektion im Bereich des Straf- und Massnahmenvollzugs an die Zuger Polizei |  | 2007-01-01 | 2007-01-01 |
+| [153.752](153.752%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20der%20Entscheidungsbefugnisse%20der%20Sicherheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation der Entscheidungsbefugnisse der Sicherheitsdirektion im Bereich des Straf- und Massnahmenvollzugs an das Amt für Straf- und Massnahmenvollzug |  | 2007-01-01 | 2007-01-01 |
 | [153.761](153.761%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich der obligatorischen Krankenpflegeversicherung an das Medizinalamt |  | 2003-07-28 | 2003-07-28 |
 | [153.762](153.762%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidbefugnissen der Gesundheitsdirektion im Bereich Landwirtschaft an das Amt für Verbraucherschutz |  | 2001-04-30 | 2001-04-30 |
 | [153.763](153.763%20Verf%C3%BCgung%20%C3%BCber%20die%20Delegation%20von%20Entscheidungsbefugnissen%20der%20Gesundheitsdirektion%20im%20Bereich%E2%80%A6.md) | Verfügung über die Delegation von Entscheidungsbefugnissen der Gesundheitsdirektion im Bereich der Behandlung Betäubungsmittelabhängiger an das Medizinalamt |  | 2003-11-20 | 2003-11-20 |
