@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -12,16 +12,17 @@
 | [772.110](772.110%20Verordnung%20zum%20Energiegesetz%20%28Energieverordnung%2C%20EnV%29.md) | Verordnung zum Energiegesetz | Energieverordnung, EnV | 2001-01-01 | 2006-03-30 |
 | [772.115](772.115%20Beschluss%20des%20Regierungsrates%20betreffend%20dezentrale%20Stromerzeugung%20im%20Kanton%20Basel-Stadt.md) | Beschluss des Regierungsrates betreffend dezentrale Stromerzeugung im Kanton Basel-Stadt |  | 1995-01-01 | 1995-01-01 |
 | [772.120](772.120%20Verordnung%20zur%20Solarstromb%C3%B6rse.md) | Verordnung zur Solarstrombörse |  | 2000-01-01 | 2006-01-08 |
-| [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2004-02-22 |
+| [772.140](772.140%20Verordnung%20zur%20Lenkungsabgabe%20und%20zum%20Strompreis-Bonus.md) | Verordnung zur Lenkungsabgabe und zum Strompreis-Bonus |  | 2004-02-22 | 2007-01-01 |
 | [772.150](772.150%20Beschluss%20des%20Regierungsrates%20betreffend%20Erhebung%20einer%20F%C3%B6rderabgabe%20zur%20Finanzierung%20der%20sich%20aus%E2%80%A6.md) | Beschluss des Regierungsrates betreffend Erhebung einer Förderabgabe zur Finanzierung der sich aus dem Energiegesetz ergebenden finanziellen Verpflichtungen |  | 2004-02-22 | 2004-02-22 |
 | [772.300](772.300%20Gesetz%20%C3%BCber%20die%20Versorgung%20des%20Kantons%20Basel-Stadt%20mit%20Energie%20und%20Trinkwasser%20durch%E2%80%A6%20%28IWB-Gesetz%29.md) | Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die IndustriellenWerke Basel | IWB-Gesetz | 1999-04-01 | 1999-04-01 |
 | [772.310](772.310%20Verordnung%20betreffend%20Organisation%20der%20Energie-%20und%20Trinkwasserversorgung.md) | Verordnung betreffend Organisation der Energie- und Trinkwasserversorgung |  | 1996-03-21 | 1996-03-21 |
 | [772.400](772.400%20Verordnung%20betreffend%20die%20Abgabe%20von%20Elektrizit%C3%A4t.md) | Verordnung betreffend die Abgabe von Elektrizität |  | 2001-11-01 | 2001-11-01 |
-| [772.430](772.430%20Verordnung%20betreffend%20Elektrizit%C3%A4tstarife.md) | Verordnung betreffend Elektrizitätstarife |  | 2004-02-22 | 2004-02-22 |
+| [772.420](772.420%20Verordnung%20betreffend%20Netznutzungsentgelte.md) | Verordnung betreffend Netznutzungsentgelte |  | 2007-01-01 | 2007-01-01 |
+| [772.430](772.430%20Verordnung%20betreffend%20Tarife%20der%20elektrischen%20Energie.md) | Verordnung betreffend Tarife der elektrischen Energie |  | 2004-02-22 | 2007-01-01 |
 | [772.500](772.500%20Verordnung%20betreffend%20die%20Abgabe%20von%20Gas.md) | Verordnung betreffend die Abgabe von Gas |  | 1994-10-27 | 1994-10-27 |
-| [772.530](772.530%20Verordnung%20betreffend%20Gastarife.md) | Verordnung betreffend Gastarife |  | 2005-10-01 | 2006-10-01 |
+| [772.530](772.530%20Verordnung%20betreffend%20Gastarife.md) | Verordnung betreffend Gastarife |  | 2005-10-01 | 2007-01-01 |
 | [772.580](772.580%20Verordnung%20betreffend%20Ausf%C3%BChrung%20des%20Bundesgesetzes%20%C3%BCber%20Rohrleitungsanlagen.md) | Verordnung betreffend Ausführung des Bundesgesetzes über Rohrleitungsanlagen |  | 2005-01-23 | 2005-01-23 |
 | [772.600](772.600%20Verordnung%20betreffend%20die%20Abgabe%20von%20Fernw%C3%A4rme.md) | Verordnung betreffend die Abgabe von Fernwärme |  | 1996-01-01 | 1996-01-01 |
-| [772.630](772.630%20Verordnung%20betreffend%20Fernw%C3%A4rmetarife.md) | Verordnung betreffend Fernwärmetarife |  | 2005-10-01 | 2006-10-01 |
+| [772.630](772.630%20Verordnung%20betreffend%20Fernw%C3%A4rmetarife.md) | Verordnung betreffend Fernwärmetarife |  | 2005-10-01 | 2007-01-01 |
 | [772.800](772.800%20Verordnung%20betreffend%20die%20Abgabe%20von%20Trinkwasser.md) | Verordnung betreffend die Abgabe von Trinkwasser |  | 1996-03-21 | 1996-03-21 |
-| [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 1995-01-01 |
+| [772.830](772.830%20Verordnung%20betreffend%20Wassertarife.md) | Verordnung betreffend Wassertarife |  | 1995-01-01 | 2007-01-01 |
