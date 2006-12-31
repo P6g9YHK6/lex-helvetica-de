@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [867.1](867.1%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Geb%C3%A4ude-%20und%20Mobiliarversicherung%20%28Sachversicherungsgesetz%29.md) | Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung | Sachversicherungsgesetz | 2004-07-01 | 2004-07-01 |
+| [867.1](867.1%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Geb%C3%A4ude-%20und%20Mobiliarversicherung%20%28Sachversicherungsgesetz%29.md) | Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung | Sachversicherungsgesetz | 2004-07-01 | 2007-01-01 |
 | [867.11](867.11%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Nidwaldner%20Geb%C3%A4ude%E2%80%A6%20%28Sachversicherungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die Nidwaldner Gebäude- und Mobiliarversicherung | Sachversicherungsverordnung | 2004-07-01 | 2004-07-01 |
 | [867.12](867.12%20Landratsbeschluss%20%C3%BCber%20den%20Beitritt%20der%20Kantonalen%20Sachversicherung%20zum%20Schweizerischen%20Pool%E2%80%A6.md) | Landratsbeschluss über den Beitritt der Kantonalen Sachversicherung zum Schweizerischen Pool für Erdbebenversicherung |  | 1987-01-01 | 1987-01-01 |
 | [867.121](867.121%20Statuten%20des%20Schweizerischen%20Pools%20f%C3%BCr%20Erdbebenversicherung.md) | Statuten des Schweizerischen Pools für Erdbebenversicherung |  | 1979-01-01 | 1979-01-01 |
