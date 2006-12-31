@@ -2,16 +2,17 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [713.1](713.1%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2005-01-01 |
-| [713.11](713.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2005-01-01 |
+| [713.11](713.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20eidgen%C3%B6ssischen%20Eisenbahngesetz.md) | Verordnung zum Einführungsgesetz zum eidgenössischen Eisenbahngesetz |  | 2005-01-01 | 2007-01-01 |
 | [713.3](713.3%20Verordnung%20%C3%BCber%20das%20Verbot%20des%20Frachtg%C3%BCterverkehrs%20an%20Sonn-%20und%20Feiertagen.md) | Verordnung über das Verbot des Frachtgüterverkehrs an Sonn- und Feiertagen |  | 1952-02-05 | 1952-02-05 |
 | [713.91](713.91%20Grossratsbeschluss%20betreffend%20die%20Rickenbahn%20und%20die%20Bodensee-Toggenburg-Bahn.md) | Grossratsbeschluss betreffend die Rickenbahn und die Bodensee-Toggenburg-Bahn |  | 1907-01-25 | 1907-01-25 |
 | [713.93](713.93%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Grossratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Bodensee-Toggenburg-Bahn |  | 1989-11-09 | 1989-11-09 |
 | [713.94](713.94%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Grossratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Bodensee-Toggenburg-Bahn |  | 1995-07-20 | 1995-07-20 |
 | [713.95](713.95%20Grossratsbeschluss%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%20technischer%20Verbesserungen%E2%80%A6.md) | Grossratsbeschluss über die Beteiligung an der Finanzierung technischer Verbesserungen der Bodensee-Toggenburg-Bahn |  | 1998-04-23 | 1998-04-23 |
+| [713.96](713.96%20Kantonsratsbeschluss%20%C3%BCber%20die%20Umwidmung%20der%207.%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20an%20der%20Finanzierung%E2%80%A6.md) | Kantonsratsbeschluss über die Umwidmung der 7. Vereinbarung vom 29. Mai 1998 über die Beteiligung an der Finanzierung technischer Verbesserungen der ehemaligen Bodensee-Toggenburg-Bahn |  | 2007-01-01 | 2007-01-01 |
