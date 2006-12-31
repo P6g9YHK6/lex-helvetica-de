@@ -4,26 +4,24 @@ nr: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 short: "Justiz-Kostenverordnung, JusKV"
 link: "https://srl.lu.ch/app/de/texts_of_law/265"
-version_date: "2004-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2013-03-26"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-# Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung)
+# Nr. 265 Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) 
 
-\*
+## vom 6. November 2003* (Stand 1. Januar 2007)
 
-## vom 6. November 2003
+Das Obergericht des Kantons Luzern,
 
-## Das Obergericht des Kantons Luzern,
+gestützt auf § 2 des Gerichtskostengesetzes vom 8. März 1966[^vom_6_november_2003_stand_1_januar_2007-1] ,
 
-## gestützt auf § 2 des Gerichtskostengesetzes vom 8. März 1966 ,
+beschliesst:
 
-1
-
-## beschliesst:
+[^vom_6_november_2003_stand_1_januar_2007-1]: SRL Nr. 264. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 ## A. Amtliche Kosten
 
@@ -35,611 +33,389 @@ a. Streitwert
 
 #### § 1 <a id="art-1"></a>
 
-Grundsatz
-
-## Ist für die Berechnung von Gebühren der Streitwert massgebend, so entspricht er dem nach den §§ 18–22 der Zivilprozessordnung (ZPO) ermittelten Streitwert. Vorbehalten bleiben die §§ 2 und 3 dieser Verordnung.
-
 2
 
-### § 2 <a id="art-2"></a>
+#### Ausnahmen
 
-Ausnahmen a. Verrechnungsansprüche und Widerklage
+#### a. Verrechnungsansprüche und Widerklage
 
-## Verrechnungsansprüche werden mit der Klageforderung zusammengerechnet, wenn und soweit sie
+##### § 2 <a id="art-2"></a>
 
-<sup>1</sup>
+<sup>1</sup> Verrechnungsansprüche werden mit der Klageforderung zusammengerechnet, wenn und soweit sie Gegenstand der richterlichen Prüfung bilden.
 
-## Gegenstand der richterlichen Prüfung bilden.
+<sup>2</sup> Der Betrag der Widerklage wird mit demjenigen der Hauptklage zusammengerechnet.
 
-## Der Betrag der Widerklage wird mit demjenigen der Hauptklage zusammengerechnet.
+<sup>3</sup> Die Absätze 1 und 2 gelten nicht für den Scheidungsprozess.
 
-<sup>2</sup>
+#### b. Interessenwert
 
-## Die Absätze 1 und 2 gelten nicht für den Scheidungsprozess.
+##### § 3 <a id="art-3"></a>
 
-<sup>3</sup>
+<sup>1</sup> Deckt sich der Streitwert gemäss §§ 18–22 ZPO offensichtlich nicht mit dem wirtschaftlichen Interesse der Parteien am Streit, so ist dieses als Streitwert massgebend.
 
-### § 3 <a id="art-3"></a>
+<sup>2</sup> Ist das wirtschaftliche Interesse der Parteien am Streit verschieden gross, so ist der höhere Betrag als Streitwert in Rechnung zu stellen.
 
-b. Interessenwert
+##### Verfahren ohne Streitwert
 
-## Deckt sich der Streitwert gemäss §§ 18–22 ZPO offensichtlich nicht mit dem wirtschaftlichen Interesse der
+###### § 4 <a id="art-4"></a>
 
-<sup>1</sup>
-
-## Parteien am Streit, so ist dieses als Streitwert massgebend.
-
-## Ist das wirtschaftliche Interesse der Parteien am Streit verschieden gross, so ist der höhere Betrag als
-
-<sup>2</sup>
-
-## Streitwert in Rechnung zu stellen.
-
-### § 4 <a id="art-4"></a>
-
-Verfahren ohne Streitwert
-
-## Kann der Streitgegenstand nicht in Geld geschätzt werden, so setzt das Gericht die Gebühr nach Ermessen
-
-## fest, wobei es die Wichtigkeit und Schwierigkeit der Sache sowie die aufgewendete Arbeit berücksichtigt.
+Kann der Streitgegenstand nicht in Geld geschätzt werden, so setzt das Gericht die Gebühr nach Ermessen fest, wobei es die Wichtigkeit und Schwierigkeit der Sache sowie die aufgewendete Arbeit berücksichtigt.
 
 b. Ordentliche Gebühr
 
-### § 5 <a id="art-5"></a>
-
-Friedensrichter
-
-## Der Friedensrichter bezieht folgende Gebühren
-
-<sup>1</sup>
-
-## a. für jede Vorladung einer Partei Fr. 25.– b. für die Anordnung einer polizeilichen Zustellung Fr. 20.– c. für einen Aussöhnungsversuch einschliesslich Ausstellung eines Weisungsscheins und Ausfertigung eines Vergleichs – bei einem Streitwert bis Fr. 1000.– Fr. 100.– – bei einem Streitwert über Fr. 1000.– bis Fr. 3000.– Fr. 120.– – bei einem Streitwert über Fr. 3000.– bis Fr. 5000.– Fr. 140.– – bei einem Streitwert über Fr. 5000.– bis Fr. 10000.– Fr. 160.– – bei einem Streitwert über Fr. 10000.– bis Fr. 15000.– Fr. 180.– – bei einem Streitwert über Fr. 15000.– bis Fr. 20000.– Fr. 200.– – bei einem Streitwert über Fr. 20000.– bis Fr. 50000.– Fr. 220.– – bei einem Streitwert über Fr. 50000.– Fr. 250.– – in Verfahren bei Vergehen gegen die Ehre Fr. 200.– – bei Rückzug des Begehrens um Durchführung des Fr. 100.– Aussöhnungsversuchs d. für eine Verschiebung Fr. 45.– e. für einen Kostenentscheid Fr. 60.– f. für einen Protokollauszug – für eine Abschrift Fr. 40.– – für eine Kopie (pro Seite) Fr. 1.– – für die Zustellung Fr. 10.–
-
-## In den Gebühren sind Auslagen für Porti, Telefon und dergleichen inbegriffen.
-
-<sup>2</sup>
-
-## Bei mutwilliger Anrufung des Friedensrichters oder grober Verletzung der Pflichten im
-
-<sup>3</sup>
-
-## Vermittlungsverfahren kann der fehlbaren Partei eine Gebühr bis Fr. 500.– auferlegt werden.
-
-### § 6 <a id="art-6"></a>
-
-Amtsgerichtspräsident
-
-## Vor dem Amtsgerichtspräsidenten beträgt die Gerichtsgebühr
-
-<sup>1</sup>
-
-## a. im Vermittlungsverfahren Fr. 150.– bis Fr. 300.–
-
-## b. in Prozessen betreffend Ehescheidung und Ehetrennung Fr. 500.– bis Fr. 3000.–, bei streitigen güterrechtlichen Ansprüchen über Fr. 100000.– bis 4 Prozent des Streitwertes,
-
-## c. in einfachen Prozessen mit einem Streitwert bis Fr. 4000.– Fr. 400.– bis Fr. 1000.–
-
-## über Fr. 4000.– bis Fr. 8000.– Fr. 600.– bis Fr. 1300.–
-
-## d. im summarischen Verfahren Fr. 200.– bis Fr. 2000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 6500.–,
-
-## e. in Verfahren betreffend Sicherheitsleistung und in Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, Fr. 200.– bis Fr. 2000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 10000.–.
-
-## Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag von Fr. 100.– bis Fr. 300.–
-
-<sup>2</sup>
-
-## berechnet.
-
-## Für Regressanzeigen, einfache Zustellung mit Protokollvormerkung, Besorgung von Depotgeldern und
-
-<sup>3</sup>
-
-## dergleichen beträgt die Gebühr Fr. 50.– bis Fr. 500.–.
-
-### § 7 <a id="art-7"></a>
-
-Amtsgericht
-
-## Vor Amtsgericht beträgt die Gerichtsgebühr
-
-## a. in Prozessen mit einem Streitwert
-
-## über Fr. 8000.– bis Fr. 30000.– Fr. 900.– bis Fr. 2400.– über Fr. 30000.– bis Fr. 50000.– Fr. 1500.– bis Fr. 3300.– über Fr. 50000.– bis Fr. 100000.– Fr. 2000.– bis Fr. 4000.–
-
-## über Fr. 100000.– 2 bis 4 Prozent des Streitwertes,
-
-## b. in Prozessen betreffend Eheungültigkeit, Ehescheidung und Ehetrennung Fr. 800.– bis Fr. 4000.–, bei Geltendmachung von güterrechtlichen Ansprüchen über Fr. 100000.– 2 bis 4 Prozent des Streitwertes,
-
-## c. in Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen Fr. 400.– bis Fr. 3000.–,
-
-## d. in Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 500.– bis Fr. 3000.–,
-
-## e. in andern familienrechtlichen Streitigkeiten Fr. 400.– bis Fr. 1500.–.
-
-### § 8 <a id="art-8"></a>
-
-Obergericht a. Einzige Instanz
-
-## Vor Obergericht als einziger Instanz berechnet sich die Gerichtsgebühr
-
-## a. im Verfahren betreffend vorsorgliche Massnahmen auf Fr. 1000.– bis Fr. 5000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 15000.–,
-
-## b. im ordentlichen Prozessverfahren nach den Ansätzen von § 7 Unterabsatz a; bei Streitwerten unter Fr. 8000.– beträgt die Gebühr Fr. 500.– bis Fr. 2000.–.
-
-### § 9 <a id="art-9"></a>
-
-b. Appellation
-
-## Im Appellationsverfahren beträgt die Gerichtsgebühr
-
-## a. in Prozessen mit einem in zweiter Instanz noch streitigen Betrag
-
-## bis Fr. 30000.– Fr. 700.– bis Fr. 1700.– über Fr. 30000.– bis Fr. 50000.– Fr. 1000.– bis Fr. 2000.– über Fr. 50000.– bis Fr. 100000.– Fr. 1500.– bis Fr. 2700.–
-
-## über Fr. 100000.– 1,5 bis 4 Prozent des Streitwertes,
-
-## b. in Prozessen betreffend Eheungültigkeit, Ehescheidung und Ehetrennung Fr. 800.– bis Fr. 4000.–; werden güterrechtliche Ansprüche über Fr. 100 000.– geltend gemacht, so sind die höheren Ansätze nach Unterabsatz a anzuwenden,
-
-## c. in Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen Fr. 400.– bis Fr. 3000.–,
-
-## d. in Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 400.– bis Fr. 1500.–,
-
-## e. in andern familienrechtlichen Streitigkeiten Fr. 400.– bis Fr. 1000.–.
-
-### § 10 <a id="art-10"></a>
-
-c. Übrige Rechtsmittel
-
-## Im Rekurs- und Nichtigkeitsbeschwerdeverfahren beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 2000.–, bei
-
-<sup>1</sup>
-
-## einem sehr hohen Streit- oder Interessenwert bis Fr. 6000.–.
-
-## Im Aufsichtsbeschwerdeverfahren gemäss §§ 286 ff. ZPO beträgt die Gerichtsgebühr Fr. 400.– bis Fr.
-
-<sup>2</sup>
-
-## 2500.–.
-
-### § 11 <a id="art-11"></a>
-
-d. Sicherheitsleistung, unentgeltliche Rechtspflege
-
-## In obergerichtlichen Verfahren betreffend Sicherheitsleistung und in Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 2500.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 8000.–.
-
-### § 12 <a id="art-12"></a>
-
-Revision
-
-## In Revisionsverfahren vor allen Instanzen beträgt die Gerichtsgebühr Fr. 400.– bis
-
-## Fr. 3000.–.
-
-### § 13 <a id="art-13"></a>
-
-Augenschein
-
-## Ist mit dem Verfahren vor Amtsgericht oder Obergericht ein Augenschein verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet.
-
-### § 14 <a id="art-14"></a>
-
-Rechtshilfe
-
-## Für die Erledigung von Rechtshilfegesuchen in Zivilsachen wird eine Gebühr von Fr. 50.– bis Fr. 400.– berechnet, soweit nicht bundesrechtliche Vorschriften, Staatsverträge oder Konkordate Gebührenfreiheit vorsehen.
-
-### § 15 <a id="art-15"></a>
-
-Anwendung des Gebührenrahmens
-
-## Massgebend für die Bemessung der Gebühr im Rahmen der geltenden Mindest- und Höchstansätze sind: Streitwert oder Interessenwert, Anzahl und Umfang der Rechtsschriften, Anzahl der Verhandlungen, Umfang der Beweisvorkehren, Schwierigkeit der zu beurteilenden Rechtsfragen.
-
-c. Ausserordentliche Gebühr
-
-### § 16 <a id="art-16"></a>
-
-Erhöhung der Gebühr
-
-## Bei ausserordentlichem Umfang, besonderer Schwierigkeit eines Falles oder bei sehr hohem Interessenwert sowie bei offensichtlich mutwilliger Prozessführung kann die Gerichtsgebühr angemessen erhöht werden. Die Erhöhung ist zu begründen.
-
-### § 17 <a id="art-17"></a>
-
-Ermässigung der Gebühr
-
-## Handelt es sich um einen besonders einfachen Fall, so kann die Gerichtsgebühr angemessen herabgesetzt
-
-<sup>1</sup>
-
-## werden.
-
-## Wird ein Streitfall ohne Urteil erledigt, so ist die Gerichtsgebühr unter Berücksichtigung des Streit- oder
-
-<sup>2</sup>
-
-## Interessenwertes und des Standes des Verfahrens festzusetzen, höchstens aber auf drei Viertel der sonst zulässigen Gebühr.
-
-## Bei Urteilen und Entscheiden, die in Anwendung von § 110 ZPO ohne Erwägungen eröffnet werden, wird
-
-<sup>3</sup>
-
-## die ordentliche Gebühr um höchstens 50 Prozent herabgesetzt.
-
-d. Vorschusspflicht
-
-### § 18 <a id="art-18"></a>
-
-Friedensrichter
-
-## Der Friedensrichter kann Vorauszahlung seiner Gebühren und Auslagen verlangen.
-
-### § 19 <a id="art-19"></a>
-
-Gerichtsinstanzen
-
-## Die Vorschusspflicht richtet sich nach § 123 ZPO.
+###### § 5 <a id="art-5"></a>
 
 3
 
-### 2. Verfahren nach den Bestimmungen des VRG
+| e. | für einen Kostenentscheid | Fr.   60.– |
+|---|---|---|
+| f. | für einen Protokollauszug |
+| – für eine Abschrift | Fr.   40.– |
+| – für eine Kopie (pro Seite) | Fr.     1.– |
+| – für die Zustellung | Fr.   10.– |
+
+<sup>2</sup> In den Gebühren sind Auslagen für Porti, Telefon und dergleichen inbegriffen.
+
+<sup>3</sup> Bei mutwilliger Anrufung des Friedensrichters oder grober Verletzung der Pflichten im Vermittlungsverfahren kann der fehlbaren Partei eine Gebühr bis Fr. 500.– auferlegt werden.
+
+###### § 6 <a id="art-6"></a>
+
+Amtsgerichtspräsident
+
+<sup>1</sup> Vor dem Amtsgerichtspräsidenten beträgt die Gerichtsgebühr
+
+| a. | im Vermittlungsverfahren | Fr.   150.– bis Fr.   300.– |
+|---|---|---|
+
+b. in Prozessen betreffend Ehescheidung, Ehetrennung und Auflösung der eingetragenen Partnerschaft Fr. 500.– bis Fr. 3000.–, bei streitigen güterrechtlichen Ansprüchen über Fr. 100 000.– bis 4 Prozent des Streitwertes,[^art_6-1] c. in einfachen Prozessen mit einem Streitwert bis Fr. 4000.– Fr.   400.– bis Fr. 1000.– über Fr. 4000.– bis Fr. 8000.– Fr.   600.– bis Fr. 1300.– d. im summarischen Verfahren Fr. 200.– bis Fr. 2000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 6500.–, e. in Verfahren betreffend Sicherheitsleistung und in Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, Fr. 200.– bis Fr. 2000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 10 000.–.
+
+<sup>2</sup> Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag von Fr. 100.– bis Fr. 300.– berechnet.
+
+<sup>3</sup> Für Regressanzeigen, einfache Zustellung mit Protokollvormerkung, Besorgung von Depotgeldern und dergleichen beträgt die Gebühr Fr. 50.– bis Fr. 500.–.
+
+[^art_6-1]: Für Entscheide bezieht die Staatsanwaltschaft eine Gebühr von Fr. 50.– bis Fr. 1600.–.
+
+###### § 7 <a id="art-7"></a>
+
+Amtsgericht Vor Amtsgericht beträgt die Gerichtsgebühr a. in Prozessen mit einem Streitwert über Fr.     8 000.– bis Fr.   30 000.– Fr.   900.– bis Fr. 2400.– über Fr.   30 000.– bis Fr.   50 000.– Fr. 1500.– bis Fr. 3300.– über Fr.   50 000.– bis Fr. 100 000.– Fr. 2000.– bis Fr. 4000.– über Fr. 100 000.– 2 bis 4 Prozent des Streitwertes, b. in Prozessen betreffend Eheungültigkeit, Ehescheidung, Ehetrennung und Auflösung der eingetragenen Partnerschaft Fr. 800.– bis Fr. 4000.–, bei der Geltendmachung
+
+<sup>3</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup> 4
+
+von güterrechtlichen Ansprüchen über Fr. 100 000.– 2 bis 4 Prozent des Streitwertes,[^art_7-1] c. in Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen sowie Auflösung der eingetragenen Partnerschaft Fr. 400.– bis Fr. 3000.–, <sup>5</sup> d. in Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 500.– bis Fr. 3000.–, e. in anderen familienrechtlichen Streitigkeiten sowie solchen betreffend die eingetragene Partnerschaft Fr. 400.– bis Fr. 1500.–<sup>6</sup> .
+
+[^art_7-1]: Für Untersuchungshandlungen sind die gleichen Gebühren zu berechnen wie im Verfahren vor Amtsstatthalteramt oder Jugendanwaltschaft. 
+
+###### § 8 <a id="art-8"></a>
+
+Obergericht
+
+- a. Einzige Instanz
+
+Vor Obergericht als einziger Instanz berechnet sich die Gerichtsgebühr a. im Verfahren betreffend vorsorgliche Massnahmen auf Fr. 1000.– bis Fr. 5000.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 15 000.–, b. im ordentlichen Prozessverfahren nach den Ansätzen von § 7 Unterabsatz a; bei Streitwerten unter Fr. 8000.– beträgt die Gebühr Fr. 500.– bis Fr. 2000.–.
+
+##### 5
+
+###### § 9 <a id="art-9"></a>
+
+- b. Appellation
+
+Im Appellationsverfahren beträgt die Gerichtsgebühr a. in Prozessen mit einem in zweiter Instanz noch streitigen Betrag bis   Fr.   30 000.– Fr.   700.– bis Fr. 1700.– über Fr.   30 000.– bis Fr.   50 000.– Fr. 1000.– bis Fr. 2000.– über Fr.   50 000.– bis Fr. 100 000.– Fr. 1500.– bis Fr. 2700.– über Fr. 100 000.– 1,5 bis 4 Prozent des Streitwertes, b. in Prozessen betreffend Eheungültigkeit, Ehescheidung, Ehetrennung und Auflösung der eingetragenen Partnerschaft Fr. 800.– bis Fr. 4000.–; werden güterrechtliche Ansprüche über Fr. 100 000.– geltend gemacht, so sind die höheren Ansätze nach Unterabsatz a anzuwenden,<sup>7</sup> c. in Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen sowie Auflösung der eingetragenen Partnerschaft Fr. 400.– bis Fr. 3000.–, <sup>8</sup> d. in Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 400.– bis Fr. 1500.–, e. in anderen familienrechtlichen Streitigkeiten sowie solchen betreffend die eingetragene Partnerschaft Fr. 400.– bis Fr. 1000.–<sup>9</sup> .
+
+<sup>4</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+<sup>5</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+<sup>6</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+<sup>7</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+<sup>8</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+<sup>9</sup> <sup>Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).</sup>
+
+#### c. Übrige Rechtsmittel
+
+##### § 10 <a id="art-10"></a>
+
+<sup>1</sup> Im Rekurs- und Nichtigkeitsbeschwerdeverfahren beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 2000.–, bei einem sehr hohen Streit- oder Interessenwert bis Fr. 6000.–.
+
+<sup>2</sup> Im Aufsichtsbeschwerdeverfahren gemäss §§ 286 ff. ZPO beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 2500.–.
+
+#### d. Sicherheitsleistung, unentgeltliche Rechtspflege
+
+##### § 11 <a id="art-11"></a>
+
+In obergerichtlichen Verfahren betreffend Sicherheitsleistung und in Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 2500.–, bei sehr hohem Streit- oder Interessenwert bis Fr. 8000.–.
+
+##### Revision
+
+###### § 12 <a id="art-12"></a>
+
+In Revisionsverfahren vor allen Instanzen beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 3000.–.
+
+##### Augenschein
+
+###### § 13 <a id="art-13"></a>
+
+Ist mit dem Verfahren vor Amtsgericht oder Obergericht ein Augenschein verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet.
+
+##### Rechtshilfe
+
+###### § 14 <a id="art-14"></a>
+
+Für die Erledigung von Rechtshilfegesuchen in Zivilsachen wird eine Gebühr von Fr. 50.– bis Fr. 400.– berechnet, soweit nicht bundesrechtliche Vorschriften, Staatsverträge oder Konkordate Gebührenfreiheit vorsehen.
+
+##### Anwendung des Gebührenrahmens
+
+###### § 15 <a id="art-15"></a>
+
+Massgebend für die Bemessung der Gebühr im Rahmen der geltenden Mindest- und Höchstansätze sind: Streitwert oder Interessenwert, Anzahl und Umfang der Rechtsschriften, Anzahl der Verhandlungen, Umfang der Beweisvorkehren, Schwierigkeit der zu beurteilenden Rechtsfragen.
+
+c. Ausserordentliche Gebühr
+
+###### § 16 <a id="art-16"></a>
+
+6
+
+###### § 17 <a id="art-17"></a>
+
+Ermässigung der Gebühr
+
+<sup>1</sup> Handelt es sich um einen besonders einfachen Fall, so kann die Gerichtsgebühr angemessen herabgesetzt werden.
+
+<sup>2</sup> Wird ein Streitfall ohne Urteil erledigt, so ist die Gerichtsgebühr unter Berücksichtigung des Streit- oder Interessenwertes und des Standes des Verfahrens festzusetzen, höchstens aber auf drei Viertel der sonst zulässigen Gebühr.
+
+<sup>3</sup> Bei Urteilen und Entscheiden, die in Anwendung von § 110 ZPO ohne Erwägungen eröffnet werden, wird die ordentliche Gebühr um höchstens 50 Prozent herabgesetzt.
+
+d. Vorschusspflicht
+
+###### § 18 <a id="art-18"></a>
+
+Friedensrichter Der Friedensrichter kann Vorauszahlung seiner Gebühren und Auslagen verlangen.
+
+###### § 19 <a id="art-19"></a>
+
+Gerichtsinstanzen Die Vorschusspflicht richtet sich nach § 123 ZPO.
+
+### 2. Verfahren nach den Bestimmungen des VRG[^2_verfahren_nach_den_bestimmungen_des_vr-1]
+
+[^2_verfahren_nach_den_bestimmungen_des_vr-1]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 #### § 20 <a id="art-20"></a>
 
-Erstinstanzliche Verfahren
+Erstinstanzliche Verfahren Die Gerichtsgebühr beträgt Fr. 100.– bis Fr. 2000.–.
 
-## Die Gerichtsgebühr beträgt Fr. 100.– bis Fr. 2000.–.
-
-### § 21 <a id="art-21"></a>
+#### § 21 <a id="art-21"></a>
 
 Rechtsmittelverfahren
 
-## Die Gerichtsgebühr beträgt Fr. 200.– bis Fr. 2000.–.
+<sup>1</sup> Die Gerichtsgebühr beträgt Fr. 200.– bis Fr. 2000.–.
 
-<sup>1</sup>
+<sup>2</sup> Gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen betreffend streitige Vergütung ist § 9 Unterabsatz a sinngemäss anwendbar.
 
-## Gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen betreffend streitige Vergütung ist § 9
+#### § 22 <a id="art-22"></a>
 
-## Unterabsatz a sinngemäss anwendbar.
+Unentgeltliche Rechtspflege In Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 1200.–.
 
-### § 22 <a id="art-22"></a>
+#### 7
 
-Unentgeltliche Rechtspflege
-
-## In Verfahren betreffend unentgeltliche Rechtspflege, in denen das Gesuch erfolglos bleibt, beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 1200.–.
-
-### § 23 <a id="art-23"></a>
-
-Ausserordentliche Gebühr
-
-## Die §§ 16 und 17 sind sinngemäss anwendbar.
+##### § 23 <a id="art-23"></a>
 
 ### 3. Strafverfahren
 
 a. Ordentliche Gebühr
 
-#### § 24 <a id="art-24"></a>
+#### Fr. 40.– bis Fr. 600.–
+
+#### Fr. 100.– bis Fr. 6000.–
+
+#### Fr. 100.– bis Fr. 1000.–[^fr_100_bis_fr_1000-1]
+
+[^fr_100_bis_fr_1000-1]: Fassung gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 458).
+
+##### § 24 <a id="art-24"></a>
 
 Amtsstatthalteramt
 
-## Die Gebühren des Amtsstatthalteramtes betragen
+<sup>1</sup> Die Gebühren des Amtsstatthalteramtes betragen a. für eine Strafverfügung ohne Untersuchungshandlung b. für eine Strafuntersuchung c. für ein Verfahren betreffend Friedensbürgschaft
 
-<sup>1</sup>
+<sup>2</sup> Ist mit dem Verfahren ein Augenschein, eine Beschlagnahme, eine Hausdurchsuchung oder eine auswärtige Untersuchungshandlung verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet.
 
-## a. für eine Strafverfügung ohne Fr. 40.– bis Fr. Untersuchungshandlung 600.– b. für eine Strafuntersuchung Fr. 100.– bis Fr. 6000.– c. für ein Verfahren betreffend Fr. 100.– bis Fr. Friedensbürgschaft (Art. 57 StGB , § 73 1000.–
+<sup>3</sup> Soweit der Amtsstatthalter während der Nachtzeit (21 Uhr bis 6 Uhr) durch untersuchungsrichterliche Verrichtungen (Augenschein, Einvernahme, Anordnung von Massnahmen) in Anspruch genommen wird, kann je nach Zeitaufwand ein Zuschlag von Fr. 50.– bis Fr. 300.– berechnet werden.
 
-4
+#### Fr. 30.– bis Fr. 200.– 14
 
-## StPO )
+#### Fr. 40.– bis Fr. 300.–
 
-5
+#### Fr. 40.– bis Fr. 800.–
 
-## Ist mit dem Verfahren ein Augenschein, eine Beschlagnahme, eine Hausdurchsuchung oder eine auswärtige
+##### § 25 <a id="art-25"></a>
 
-<sup>2</sup>
+Jugendanwaltschaft Die Gebühren der Jugendanwaltschaft betragen für eine Untersuchung a. …[^art_25-1] b. gegen Jugendliche – im vereinfachten Verfahren nach § 212 StPO[^art_25-2] – bei Änderung einer Massnahme – in allen übrigen Fällen
 
-## Untersuchungshandlung verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet.
+[^art_25-1]: Gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 458), wurde Unterabsatz a aufgehoben und Unterabsatz b 1. Strich neu gefasst. 
+[^art_25-2]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-## Soweit der Amtsstatthalter während der Nachtzeit (21 Uhr bis 6 Uhr) durch untersuchungsrichterliche
+##### § 26 <a id="art-26"></a>
 
-<sup>3</sup>
+8
 
-## Verrichtungen (Augenschein, Einvernahme, Anordnung von Massnahmen) in Anspruch genommen wird, kann je nach Zeitaufwand ein Zuschlag von Fr. 50.– bis Fr. 300.– berechnet werden.
+#### Amtsgericht, Jugendgericht
 
-### § 25 <a id="art-25"></a>
+##### § 27 <a id="art-27"></a>
 
-Jugendanwaltschaft
+Im Verfahren vor Amtsgericht beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 2500.–, im Verfahren vor Jugendgericht Fr. 300.– bis Fr. 800.–.
 
-## Die Gebühren der Jugendanwaltschaft betragen für eine Untersuchung
+#### Kriminalgericht
 
-## a. gegen Kinder Fr. 30.– bis Fr. 200.– b. gegen Jugendliche – im vereinfachten Verfahren nach § 219 Fr. 30.– bis Fr. StPO 200.– – bei Änderung einer Massnahme Fr. 40.– bis Fr. 300.– – in allen übrigen Fällen Fr. 40.– bis Fr. 800.–
+##### § 28 <a id="art-28"></a>
 
-### § 26 <a id="art-26"></a>
+Im Verfahren vor Kriminalgericht beträgt die Gerichtsgebühr Fr. 500.– bis Fr. 4000.–.
 
-Staatsanwaltschaft
+#### Obergericht
 
-## Die Gebühr der Staatsanwaltschaft beträgt im Verfahren vor Kriminal- und Anklagekommission Fr. 50 .– bis
+#### Fr. 500.– bis Fr. 4000.–
 
-## Fr. 1600.–.
+#### Fr. 300.– bis Fr. 2000.–
 
-## In allen übrigen Gerichtsverfahren gilt die Gebühr der Staatsanwaltschaft als in der Gerichtsgebühr
+#### Fr. 300.– bis Fr. 800.–
 
-<sup>2</sup>
+##### § 29 <a id="art-29"></a>
 
-## eingeschlossen.
+Vor Obergericht beträgt die Gerichtsgebühr a. im mündlichen Verfahren b. im schriftlichen Verfahren c. in Jugendstrafsachen
 
-## Für Entscheide bezieht die Staatsanwaltschaft eine Gebühr von Fr. 50.– bis Fr. 1600.–.
+##### § 30[^art_30-1] <a id="art-30"></a>
 
-<sup>3</sup>
+Für gerichtliche Verfügungen im Sinn der §§ 189 und 214 StPO beträgt die Gebühr Fr. 200.– bis Fr. 1500.–.
 
-## Für Untersuchungshandlungen sind die gleichen Gebühren zu berechnen wie im Verfahren vor
+[^art_30-1]: Fassung gemäss Änderung vom 13. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 458).
 
-<sup>4</sup>
+#### Augenschein
 
-## Amtsstatthalteramt oder Jugendanwaltschaft.
+##### § 31 <a id="art-31"></a>
 
-### § 27 <a id="art-27"></a>
+Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet. Vorbehalten bleibt für das Amtsstatthalteramt, die Jugendanwaltschaft und die Staatsanwaltschaft § 24 Absätze 2 und 3.
 
-Amtsgericht, Jugendgericht
+#### Amtliche Verteidiger
 
-## Im Verfahren vor Amtsgericht beträgt die Gerichtsgebühr Fr. 400.– bis Fr. 2500.–, im Verfahren vor Jugendgericht Fr. 300.– bis Fr. 800.–.
+##### § 32 <a id="art-32"></a>
 
-### § 28 <a id="art-28"></a>
+<sup>1</sup> Der amtliche Verteidiger hat Anspruch auf ein Honorar und den Ersatz der Barauslagen sowie der von ihm auf Honorar und Auslagen zu entrichtenden Mehrwertsteuer.
 
-Kriminalgericht
+<sup>2</sup> Das Honorar entspricht 85 Prozent der nach § 60 festgesetzten Gebühr. Sofern der Angeschuldigte bzw. Angeklagte keine Kosten trägt, entspricht das Honorar 100 Prozent.
 
-## Im Verfahren vor Kriminalgericht beträgt die Gerichtsgebühr Fr. 500.– bis Fr. 4000.–.
+#### 9
 
-### § 29 <a id="art-29"></a>
-
-Obergericht
-
-## Vor Obergericht beträgt die Gerichtsgebühr
-
-## a. im mündlichen Verfahren Fr. 500.– bis Fr. 4000.– b. im schriftlichen Verfahren Fr. 300.– bis Fr. 2000.– c. in Jugendstrafsachen Fr. 300.– bis Fr. 800.–
-
-### § 30 <a id="art-30"></a>
-
-Gerichtliche Verfügungen
-
-## Für gerichtliche Verfügungen im Sinn der §§ 189, 211 und 221 StPO beträgt die Gebühr Fr. 200 .– bis Fr. 1500.–.
-
-### § 31 <a id="art-31"></a>
-
-Augenschein
-
-## Ist mit dem Verfahren ein Augenschein verbunden, so wird ein Zuschlag von Fr. 200.– bis Fr. 800.– berechnet. Vorbehalten bleibt für das Amtsstatthalteramt, die Jugendanwaltschaft und die Staatsanwaltschaft § 24 Absätze 2 und 3.
-
-### § 32 <a id="art-32"></a>
-
-Amtliche Verteidiger
-
-## Der amtliche Verteidiger hat Anspruch auf ein Honorar und den Ersatz der Barauslagen sowie der von ihm
-
-<sup>1</sup>
-
-## auf Honorar und Auslagen zu entrichtenden Mehrwertsteuer.
-
-## Das Honorar entspricht 85 Prozent der nach § 60 festgesetzten Gebühr. Sofern der Angeschuldigte bzw.
-
-<sup>2</sup>
-
-## Angeklagte keine Kosten trägt, entspricht das Honorar 100 Prozent.
-
-### § 33 <a id="art-33"></a>
-
-Anwendung des Gebührenrahmens
-
-## Massgebend für die Bemessung der Gebühr im Rahmen der geltenden Mindest- und Höchstansätze sind: Umfang und Bedeutung der Sache, Anzahl der Einvernahmen und Verhandlungen, Umfang der Beweisvorkehren und Untersuchungshandlungen, Schwierigkeit des Sachverhalts und der Rechtsfragen sowie der Zeitaufwand.
+##### § 33 <a id="art-33"></a>
 
 b. Ausserordentliche Gebühr
 
-### § 34 <a id="art-34"></a>
+##### § 34 <a id="art-34"></a>
 
-Erhöhung der Gebühr
+Erhöhung der Gebühr Die ordentliche Gebühr kann angemessen erhöht werden a. in Fällen von aussergewöhnlichem Umfang oder mit einer Vielzahl von Tatbeständen oder einer Mehrzahl von Angeschuldigten beziehungsweise Angeklagten, b. wenn eine erhebliche zivilrechtliche Forderung zugesprochen wird, c. bei offensichtlich mutwilliger Prozessführung des Privatklägers.
 
-## Die ordentliche Gebühr kann angemessen erhöht werden
-
-## a. in Fällen von aussergewöhnlichem Umfang oder mit einer Vielzahl von Tatbeständen oder einer Mehrzahl von Angeschuldigten beziehungsweise Angeklagten,
-
-## b. wenn eine erhebliche zivilrechtliche Forderung zugesprochen wird,
-
-## c. bei offensichtlich mutwilliger Prozessführung des Privatklägers.
-
-### § 35 <a id="art-35"></a>
+##### § 35 <a id="art-35"></a>
 
 Ermässigung der Gebühr
 
-## Handelt es sich um einen besonders einfachen Fall, so kann die Gerichtsgebühr angemessen herabgesetzt
+<sup>1</sup> Handelt es sich um einen besonders einfachen Fall, so kann die Gerichtsgebühr angemessen herabgesetzt werden.
 
-<sup>1</sup>
+<sup>2</sup> Wird ein Streitfall ohne Urteil erledigt, so ist die Gerichtsgebühr unter Berücksichtigung des Standes des Verfahrens festzusetzen, höchstens aber auf drei Viertel der sonst zulässigen Gebühr.
 
-## werden.
+<sup>3</sup> Bei Urteilen und Entscheiden, die in Anwendung von § 187<sup>bis</sup> StPO ohne Erwägungen eröffnet werden, wird die ordentliche Gebühr um höchstens 50 Prozent herabgesetzt.
 
-## Wird ein Streitfall ohne Urteil erledigt, so ist die Gerichtsgebühr unter Berücksichtigung des Standes des
-
-<sup>2</sup>
-
-## Verfahrens festzusetzen, höchstens aber auf drei Viertel der sonst zulässigen Gebühr.
-
-## Bei Urteilen und Entscheiden, die in Anwendung von § 187 StPO ohne Erwägungen eröffnet werden, wird
-
-<sup>3</sup> <sup>bis</sup>
-
-## die ordentliche Gebühr um höchstens 50 Prozent herabgesetzt.
-
-### § 36 <a id="art-36"></a>
+##### § 36 <a id="art-36"></a>
 
 Gebühr für Akteneinsicht
 
-## Für die Gewährung von Akteneinsicht und Auskunfterteilung in einer Strafsache beträgt die Gebühr Fr. 20.–
+<sup>1</sup> Für die Gewährung von Akteneinsicht und Auskunfterteilung in einer Strafsache beträgt die Gebühr Fr. 20.– bis Fr. 150.–. Keine Gebühr zu entrichten haben a. wer in einem laufenden Verfahren Akteneinsicht hat, b. zur Akteneinsicht berechtigte Behörden und Amtsstellen.
 
-<sup>1</sup>
-
-## bis Fr. 150.–. Keine Gebühr zu entrichten haben
-
-## a. wer in einem laufenden Verfahren Akteneinsicht hat,
-
-## b. zur Akteneinsicht berechtigte Behörden und Amtsstellen.
-
-## Das Amtsstatthalteramt kann mit Versicherungsgesellschaften eine jährliche Pauschalgebühr von Fr. 500.–
-
-<sup>2</sup>
-
-## bis Fr. 7000.– vereinbaren.
+<sup>2</sup> Das Amtsstatthalteramt kann mit Versicherungsgesellschaften eine jährliche Pauschalgebühr von Fr. 500.– bis Fr. 7000.– vereinbaren.
 
 ### 4. Weitere Verfahren
 
 #### § 37 <a id="art-37"></a>
 
-Obergericht als Aufsichtsbehörde
+10
 
-## Im Verfahren vor Obergericht als Aufsichtsbehörde beträgt die Gerichtsgebühr Fr. 300 .– bis Fr. 4000.–.
+#### Aufsichtsbehörde über die Anwältinnen und Anwälte
 
-### § 38 <a id="art-38"></a>
+#### beträgt die Gebühr Fr. 300.– bis Fr. 1000.–.
 
-Aufsichtsbehörde über die Anwältinnen und Anwälte
+##### § 38 <a id="art-38"></a>
 
-## In Verfahren vor der Aufsichtsbehörde beträgt die Gebühr Fr. 300.– bis Fr. 6500.–.
+<sup>1</sup> In Verfahren vor der Aufsichtsbehörde beträgt die Gebühr Fr. 300.– bis Fr. 6500.–.
 
-## Für die Eintragung ins Anwaltsregister nach Artikel 5 BGFA beziehungsweise in die öffentliche Liste
+<sup>2</sup> Für die Eintragung ins Anwaltsregister nach Artikel 5 BGFA[^art_38-1] beziehungsweise in die öffentliche Liste nach Artikel 28 BGFA[^art_38-2]
 
-6
+[^art_38-1]: SR 935.61
+[^art_38-2]: SR 935.61
 
-<sup>2</sup>
+#### Aufsichtsbehörde über die Urkundspersonen
 
-## nach Artikel 28 BGFA beträgt die Gebühr Fr. 300.– bis Fr. 1000.–.
+##### § 39 <a id="art-39"></a>
 
-6
+<sup>1</sup> Im Verfahren über streitige Vergütungen berechnet sich die Gebühr nach den §§ 6 und 7.
 
-### § 39 <a id="art-39"></a>
+<sup>2</sup> In den übrigen Verfahren beträgt die Gebühr Fr. 300.– bis Fr. 6500.–.
 
-Aufsichtsbehörde über die Urkundspersonen
+#### Kostenfestsetzung
 
-## Im Verfahren über streitige Vergütungen berechnet sich die Gebühr nach den §§ 6 und 7.
+##### § 40 <a id="art-40"></a>
 
-<sup>1</sup>
+Im Kostenfestsetzungsverfahren nach § 15 Absatz 2 Ziffer 2 des Gerichtskostengesetzes beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 800.–.
 
-## In den übrigen Verfahren beträgt die Gebühr Fr. 300.– bis Fr. 6500.–.
+#### Kostenbeschwerdeverfahren
 
-<sup>2</sup>
+##### § 41 <a id="art-41"></a>
 
-### § 40 <a id="art-40"></a>
+Im Kostenbeschwerdeverfahren nach § 5 Absatz 1 des Gerichtskostengesetzes beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 1000.–.
 
-Kostenfestsetzung
+#### Sonstige Verfahren
 
-## Im Kostenfestsetzungsverfahren nach § 15 Absatz 2 Ziffer 2 des Gerichtskostengesetzes beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 800.–.
+##### § 42 <a id="art-42"></a>
 
-### § 41 <a id="art-41"></a>
+Soweit die Verordnung für einzelne Verfahren keine Gebühr vorsieht, hat das Gericht unter Berücksichtigung der Wichtigkeit und Schwierigkeit der Sache sowie der aufgewendeten Arbeit die Gebühr nach Ermessen festzusetzen.
 
-Kostenbeschwerdeverfahren
+#### 11
 
-## Im Kostenbeschwerdeverfahren nach § 5 Absatz 1 des Gerichtskostengesetzes beträgt die Gerichtsgebühr Fr. 200.– bis Fr. 1000.–.
+##### § 43 <a id="art-43"></a>
 
-### § 42 <a id="art-42"></a>
-
-Sonstige Verfahren
-
-## Soweit die Verordnung für einzelne Verfahren keine Gebühr vorsieht, hat das Gericht unter Berücksichtigung der Wichtigkeit und Schwierigkeit der Sache sowie der aufgewendeten Arbeit die Gebühr nach Ermessen festzusetzen.
-
-### § 43 <a id="art-43"></a>
-
-Dienstleistungen ausserhalb eines Verfahrens
-
-## Für Dienstleistungen des Gerichts ausserhalb eines Verfahrens beträgt die Gebühr:
-
-<sup>1</sup>
-
-## a. für die nachträgliche Akteneinsicht unter Fr. 20.– bis Fr. Vorbehalt von § 36 Absatz 1b 150.– b. für das Kopieren Fr. 1.– pro Kopie c. für das Anonymisieren von Entscheiden Fr. 5.– pro Seite d. für Rechtskraftbescheinigungen von Fr. 50.– Entscheidungen, welche vor dem 1. Januar
-
-### 1995 gefällt wurden
-
-## Für andere Dienstleistungen oder bei besonderem Aufwand können Gebühren bis
-
-<sup>2</sup>
-
-## Fr. 500.– erhoben werden.
-
-## B. Entschädigungen der Zeugen, Sachverständigen, Übersetzer, Drittpersonen, Parteien und Kindesvertreter
+## B. Entschädigungen der Zeugen, Sachverständigen, Übersetzer, Drittpersonen, Parteien und Kindesvertreter 
 
 ### § 44 <a id="art-44"></a>
 
 Zeugen
 
-## Der Zeuge bezieht für jedes Erscheinen vor einer Gerichtsinstanz Fr. 30.– bis Fr. 70.–.
+<sup>1</sup> Der Zeuge bezieht für jedes Erscheinen vor einer Gerichtsinstanz Fr. 30.– bis Fr. 70.–.
 
-## Er hat zudem Anspruch auf eine Reiseentschädigung, die, wenn ein öffentliches Verkehrsmittel zur
+<sup>2</sup> Er hat zudem Anspruch auf eine Reiseentschädigung, die, wenn ein öffentliches Verkehrsmittel zur Verfügung steht, im Ersatz der Fahrtkosten (2. Klasse) und sonst in einer Kilometerentschädigung besteht, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet wird.
 
-<sup>2</sup>
-
-## Verfügung steht, im Ersatz der Fahrtkosten (2. Klasse) und sonst in einer Kilometerentschädigung besteht, wie sie den Mitgliedern staatlicher Kommissionen ausgerichtet wird.
-
-## Bei erheblicher zeitlicher Inanspruchnahme, bei ausserordentlichen Auslagen und bei Verdienstausfall kann
-
-<sup>3</sup>
-
-## eine besondere Zulage bewilligt werden.
+<sup>3</sup> Bei erheblicher zeitlicher Inanspruchnahme, bei ausserordentlichen Auslagen und bei Verdienstausfall kann eine besondere Zulage bewilligt werden.
 
 ### § 45 <a id="art-45"></a>
 
 Sachverständige, Übersetzer
 
-## Die Entschädigung des Sachverständigen wird aufgrund der eingereichten Honorarrechnung nach Ermessen
+<sup>1</sup> Die Entschädigung des Sachverständigen wird aufgrund der eingereichten Honorarrechnung nach Ermessen festgesetzt.
 
-<sup>1</sup>
-
-## festgesetzt.
-
-## Die Entschädigung des Übersetzers wird aufgrund der aufgewendeten Zeit und der Schwierigkeit des
-
-<sup>2</sup>
-
-## Auftrags nach Ermessen festgesetzt.
+<sup>2</sup> Die Entschädigung des Übersetzers wird aufgrund der aufgewendeten Zeit und der Schwierigkeit des Auftrags nach Ermessen festgesetzt.
 
 ### § 46 <a id="art-46"></a>
 
-Drittpersonen
-
-## Drittpersonen, die von Beweismassnahmen betroffen sind, werden wie Zeugen entschädigt (§§ 177 und 184 Absatz 2 ZPO).
+Drittpersonen Drittpersonen, die von Beweismassnahmen betroffen sind, werden wie Zeugen entschädigt (§§ 177 und 184 Absatz 2 ZPO).
 
 ### § 47 <a id="art-47"></a>
 
-Parteien
+12
 
-## Wird einer Partei eine Parteikostenvergütung zugesprochen, so hat sie für jedes notwendige Erscheinen vor
+### beträgt
 
-<sup>1</sup>
+#### § 48 <a id="art-48"></a>
 
-## Gericht oder vor dem Sachverständigen Anspruch auf die für den Zeugen vorgesehene Entschädigung.
+Vertreter des Kindes Die Entschädigung für den Vertreter des Kindes gemäss Artikel 146 f. ZGB[^art_48-1] Fr. 100.– bis Fr. 3000.–. Die §§ 47 Absatz 4, 50, 51 und 65 Absatz 1 sind sinngemäss anwendbar.
 
-## Als notwendig gilt das Erscheinen der Partei,
-
-<sup>2</sup>
-
-## a. wenn sie die Sache ohne Anwalt vertritt oder
-
-## b. wenn sie durch gerichtliche Ladung zum persönlichen Erscheinen verpflichtet ist.
-
-## Für andere Bemühungen hat sie Anspruch auf eine nach Ermessen festzusetzende Entschädigung, wenn sie
-
-<sup>3</sup>
-
-## ihre Sache selber vertritt.
-
-## Handelt ein Anwalt in eigener Sache oder für seinen Arbeitgeber, so hat er für seine Bemühungen Anspruch
-
-<sup>4</sup>
-
-## auf höchstens 70 Prozent des Honorars, das er als Parteivertreter beanspruchen könnte.
-
-### § 48 <a id="art-48"></a>
-
-Vertreter des Kindes
-
-## Die Entschädigung für den Vertreter des Kindes gemäss Artikel 146 f. ZGB beträgt Fr. 100.– bis Fr.
-
-7
-
-## 3000.–. Die §§ 47 Absatz 4, 50, 51 und 65 Absatz 1 sind sinngemäss anwendbar.
+[^art_48-1]: SR 210
 
 ## C. Anwaltskosten
 
@@ -649,15 +425,9 @@ Vertreter des Kindes
 
 Zusammensetzung der Kosten
 
-## Die Anwaltskosten umfassen das Honorar (ordentliche Gebühr und Zuschläge) und die Auslagen.
+<sup>1</sup> Die Anwaltskosten umfassen das Honorar (ordentliche Gebühr und Zuschläge) und die Auslagen.
 
-<sup>1</sup>
-
-## Sie bemessen sich gegenüber der kostenpflichtigen Gegenpartei und im Rahmen der unentgeltlichen
-
-<sup>2</sup>
-
-## Rechtspflege nach den Vorschriften dieser Verordnung.
+<sup>2</sup> Sie bemessen sich gegenüber der kostenpflichtigen Gegenpartei und im Rahmen der unentgeltlichen Rechtspflege nach den Vorschriften dieser Verordnung.
 
 ## II. Honorar
 
@@ -667,181 +437,125 @@ Zusammensetzung der Kosten
 
 Honorarberechtigte Verfügungen
 
-## Das Honorar entschädigt den Anwalt für die Bemühungen, die unmittelbar mit der Vertretung oder
+<sup>1</sup> Das Honorar entschädigt den Anwalt für die Bemühungen, die unmittelbar mit der Vertretung oder Verbeiständung der Partei im gerichtlichen Verfahren zusammenhängen, namentlich für die Instruktion, das Studium der Akten und Rechtsfragen, die Rechtsschriften und die Teilnahme an Gerichtsverhandlungen, ferner für die mit diesen Bemühungen im Zusammenhang stehenden Kanzleiarbeiten.
 
-<sup>1</sup>
+<sup>2</sup> In der Regel wird kein Honorar zugesprochen, wenn der Anwalt in einem Dienstverhältnis zu einer Partei steht.
 
-## Verbeiständung der Partei im gerichtlichen Verfahren zusammenhängen, namentlich für die Instruktion, das Studium der Akten und Rechtsfragen, die Rechtsschriften und die Teilnahme an Gerichtsverhandlungen, ferner für die mit diesen Bemühungen im Zusammenhang stehenden Kanzleiarbeiten.
+<sup>3</sup> Für die Rechnungstellung kann keine Vergütung beansprucht werden.
 
-## In der Regel wird kein Honorar zugesprochen, wenn der Anwalt in einem Dienstverhältnis zu einer Partei
+#### 13
 
-<sup>2</sup>
+##### § 51 <a id="art-51"></a>
 
-## steht.
+persönlicher und wirtschaftlicher Hinsicht, die Schwierigkeit der Sache, der Umfang und die Art der Bemühungen sowie der Zeitaufwand.
 
-## Für die Rechnungstellung kann keine Vergütung beansprucht werden.
+<sup>2</sup> Dieselben Gesichtspunkte gelten, wenn das Honorar bei Fehlen eines Streitwertes und eines Gebührenansatzes nach Ermessen festzusetzen ist.
 
-<sup>3</sup>
+##### § 52 <a id="art-52"></a>
 
-### § 51 <a id="art-51"></a>
+Streitwert Soweit für das Honorar der Streitwert massgebend ist, sind die §§ 1 bis 3 dieser Verordnung anzuwenden.
 
-Bemessungsgrundsatz
+##### § 53 <a id="art-53"></a>
 
-## Massgebend für die Festsetzung des Honorars innerhalb der in dieser Verordnung vorgesehenen Mindest-
+Übersetzte Ansprüche Macht eine Partei offensichtlich übersetzte Ansprüche geltend, so bemisst sich das Honorar ihres Anwaltes nach dem Betrag, der in guten Treuen hätte eingeklagt werden dürfen.
 
-<sup>1</sup>
-
-## und Höchstansätze sind die Bedeutung der Sache für die Partei in persönlicher und wirtschaftlicher Hinsicht, die Schwierigkeit der Sache, der Umfang und die Art der Bemühungen sowie der Zeitaufwand.
-
-## Dieselben Gesichtspunkte gelten, wenn das Honorar bei Fehlen eines Streitwertes und eines
-
-<sup>2</sup>
-
-## Gebührenansatzes nach Ermessen festzusetzen ist.
-
-### § 52 <a id="art-52"></a>
-
-Streitwert
-
-## Soweit für das Honorar der Streitwert massgebend ist, sind die §§ 1 bis 3 dieser Verordnung anzuwenden.
-
-### § 53 <a id="art-53"></a>
-
-Übersetzte Ansprüche
-
-## Macht eine Partei offensichtlich übersetzte Ansprüche geltend, so bemisst sich das Honorar ihres Anwaltes nach dem Betrag, der in guten Treuen hätte eingeklagt werden dürfen.
-
-### § 54 <a id="art-54"></a>
+##### § 54 <a id="art-54"></a>
 
 Vorzeitige Beendigung des Mandats
 
-## Fällt das Verfahren dahin, wie bei Prozessabstand, Vergleich usw., so werden je nach Umfang der Bemühungen 10–100 Prozent der ordentlichen Anwaltsgebühr und allfälliger Zuschläge berechnet.
+<sup>1</sup> Fällt das Verfahren dahin, wie bei Prozessabstand, Vergleich usw., so werden je nach Umfang der Bemühungen 10–100 Prozent der ordentlichen Anwaltsgebühr und allfälliger Zuschläge berechnet.
 
-## Dasselbe gilt bei Entzug oder Niederlegung des Mandats vor Schluss des Verfahrens.
-
-<sup>2</sup>
+<sup>2</sup> Dasselbe gilt bei Entzug oder Niederlegung des Mandats vor Schluss des Verfahrens.
 
 ### 2. Ordentliche Anwaltsgebühr
 
-#### § 55 <a id="art-55"></a>
+#### Fr. 200 000.–
 
-Zivilverfahren a. Zivilprozess vor erster Instanz
+#### Fr. 500 000.–
 
-## Im Zivilprozess vor erster Instanz beträgt die Anwaltsgebühr bei einem Streitwert
+#### Fr. 10 000.– bis Fr. 40 000.– 11%
 
-<sup>1</sup>
+#### Fr. 500 000.–
 
-## jedoch vom
+#### Fr. 1 500 000.–
 
-## Streitwert höchstens
+#### Fr. 15 000.– bis Fr. 60 000.– 8%
 
-## bis Fr. 2000.– Fr. 200.– bis Fr. 1300.– über Fr. 2000.– bis Fr. 5000.– Fr. 800.– bis Fr. 65% 2600.– über Fr. 5000.– bis Fr. 10000.– Fr. 1300.– bis Fr. 55% 4000.– über Fr. 10000.– bis Fr. 40000.– Fr. 2000.– bis Fr. 40% 8000.– über Fr. 40000.– bis Fr. 100000.– Fr. 4000.– bis Fr. 20% 13000.– über Fr. 100000.– bis Fr. 200000.– Fr. 6500.– bis Fr. 15% 21000.– über Fr. 200000.– bis Fr. 500000.– Fr. 10000.– bis Fr. 11% 40000.– über Fr. 500000.– bis Fr. 1500000.– Fr. 15000.– bis Fr. 8% 60000.– über Fr. 1500000.– 2 bis 4 Prozent des Streitwertes.
+#### Fr. 1 500 000.– 2 bis 4 Prozent des Streitwertes.
 
-## In Prozessen betreffend Eheungültigkeit, Ehescheidung und Ehetrennung beträgt die Anwaltsgebühr Fr.
+#### 20
 
-<sup>2</sup>
+##### § 55 <a id="art-55"></a>
 
-## 1500.– bis Fr. 8000.–. Werden güterrechtliche Ansprüche über Fr. 40000.– geltend gemacht, so sind die höheren Ansätze nach Absatz 1 anzuwenden.
+14
 
-## In Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen beträgt die Anwaltsgebühr Fr. 1000.– bis Fr. 6000.–.
+über bis über bis über
 
-## In Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen beträgt die
+<sup>2</sup> In Prozessen betreffend Eheungültigkeit, Ehescheidung, Ehetrennung und Auflösung der eingetragenen Partnerschaft beträgt die Anwaltsgebühr Fr. 1500.– bis Fr. 8000.–; werden güterrechtliche Ansprüche über Fr. 40 000.– geltend gemacht, so sind die höheren Ansätze nach Absatz 1 anzuwenden.[^art_55-1]
 
-<sup>4</sup>
+<sup>3</sup> In Prozessen betreffend Abänderung von Ehescheidungs- und Ehetrennungsurteilen sowie Auflösung der eingetragenen Partnerschaft beträgt die Anwaltsgebühr Fr. 1000.– bis Fr. 6000.–.
 
-## Anwaltsgebühr ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 1000.– bis Fr. 5000.–.
+<sup>4</sup> In Ehelichkeitsanfechtungs-, Vaterschafts-, Unterhalts- und Verwandtenunterstützungsprozessen beträgt die Anwaltsgebühr ohne Rücksicht auf die geltend gemachten Ansprüche Fr. 1000.– bis Fr. 5000.–.
 
-## Bei Streitsachen betreffend Miet- und Pachtrecht, wenn es sich um Kündigungsanfechtung, Erstreckung
+<sup>5</sup> Bei Streitsachen betreffend Miet- und Pachtrecht, wenn es sich um Kündigungsanfechtung, Erstreckung oder missbräuchliche Vertragsänderung handelt, beträgt die Anwaltsgebühr 30 bis 70 Prozent der ordentlichen Gebühr.
 
-<sup>5</sup>
+[^art_55-1]: Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 267).
 
-## oder missbräuchliche Vertragsänderung handelt, beträgt die Anwaltsgebühr 30 bis 70 Prozent der ordentlichen Gebühr.
+#### b. Summarische Verfahren
 
-### § 56 <a id="art-56"></a>
+##### § 56 <a id="art-56"></a>
 
-b. Summarische Verfahren
+Im summarischen Verfahren beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–, bei einem sehr hohen Streit- oder Interessenwert bis Fr. 10 000.–.
 
-## Im summarischen Verfahren beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–, bei einem sehr hohen Streit- oder Interessenwert bis Fr. 10000.–.
+#### c. Appellationsverfahren
 
-### § 57 <a id="art-57"></a>
+##### § 57 <a id="art-57"></a>
 
-c. Appellationsverfahren
+Im Appellationsverfahren beträgt die Anwaltsgebühr 20 bis 60 Prozent der für das Verfahren vor erster Instanz zulässigen Gebühr, bemessen nach dem in zweiter Instanz noch streitigen Betrag.
 
-## Im Appellationsverfahren beträgt die Anwaltsgebühr 20 bis 60 Prozent der für das Verfahren vor erster Instanz zulässigen Gebühr, bemessen nach dem in zweiter Instanz noch streitigen Betrag.
+#### d. Übrige Rechtsmittelverfahren
 
-### § 58 <a id="art-58"></a>
+##### § 58 <a id="art-58"></a>
 
-d. Übrige Rechtsmittelverfahren
+In den übrigen Rechtsmittelverfahren beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–, bei einem sehr hohen Streit- oder Interessenwert bis Fr. 10 000.–.
 
-## In den übrigen Rechtsmittelverfahren beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–, bei einem sehr hohen Streit- oder Interessenwert bis Fr. 10000.–.
+##### 15
 
-### § 59 <a id="art-59"></a>
+###### § 59 <a id="art-59"></a>
 
-e. Verfahren vor Obergericht als einziger Instanz
+<sup>2</sup> Im Verfahren betreffend vorsorgliche Massnahmen beträgt die Anwaltsgebühr 30 bis 70 Prozent der nach § 55 Absatz 1 geltenden Ansätze.
 
-## Im ordentlichen Prozessverfahren berechnet sich die Anwaltsgebühr nach den Ansätzen von § 55 Absatz 1.
+<sup>3</sup> Im Verfahren betreffend vorsorgliche Beweisabnahme (§ 228 ZPO) und im Befehlsverfahren (§ 226 ZPO) beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–.
 
-<sup>1</sup>
+##### Strafverfahren
 
-## Im Verfahren betreffend vorsorgliche Massnahmen beträgt die Anwaltsgebühr 30 bis 70 Prozent der nach §
+###### § 60 <a id="art-60"></a>
 
-<sup>2</sup>
+In Strafsachen beträgt die Anwaltsgebühr a. im Untersuchungsverfahren vor Amtsstatthalteramt und Jugendanwaltschaft Fr. 200.– bis Fr. 6000.–, b. im Verfahren vor Amtsgericht, Jugendgericht und Kriminalgericht Fr. 400.– bis Fr. 6000.–, c. im Verfahren vor Obergericht als Appellationsinstanz Fr. 400.– bis Fr. 5000.–, als einziger Instanz Fr. 600.– bis Fr. 6000.–, d. in den übrigen Verfahren Fr. 200.– bis Fr. 3000.–.
 
-### 55 Absatz 1 geltenden Ansätze.
+##### Verfahren nach den Bestimmungen des VRG
 
-## Im Verfahren betreffend vorsorgliche Beweisabnahme (§ 228 ZPO) und im Befehlsverfahren (§ 226 ZPO)
+###### § 61 <a id="art-61"></a>
 
-<sup>3</sup>
+<sup>1</sup> In Verfahren nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG) beträgt die Anwaltsgebühr a. im Verfahren vor Amtsgerichtspräsident Fr. 300.– bis Fr. 4500.–, b. im Verfahren vor Obergericht als Rechtsmittelinstanz Fr. 300.– bis Fr. 3500.–.
 
-## beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–.
+<sup>2</sup> Bei Rechtsmittelverfahren gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen betreffend streitige Vergütungen ist § 57 sinngemäss anwendbar.
 
-### § 60 <a id="art-60"></a>
+##### Verfahren vor Obergericht als Aufsichtsbehörde
 
-Strafverfahren
+###### § 62 <a id="art-62"></a>
 
-## In Strafsachen beträgt die Anwaltsgebühr
+Bei Vertretung vor Obergericht als Aufsichtsbehörde beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–.
 
-## a. im Untersuchungsverfahren vor Amtsstatthalteramt und Jugendanwaltschaft Fr. 200.– bis Fr. 6000.–,
+##### Verfahren vor Aufsichtsbehörde über die Anwältinnen und Anwälte
 
-## b. im Verfahren vor Amtsgericht, Jugendgericht und Kriminalgericht Fr. 400.– bis Fr. 6000.–,
+###### § 63 <a id="art-63"></a>
 
-## c. im Verfahren vor Obergericht als Appellationsinstanz Fr. 400.– bis Fr. 5000.–, als einziger Instanz Fr. 600.– bis Fr. 6000.–,
+Im Verfahren vor der Aufsichtsbehörde beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 5000.–.
 
-## d. in den übrigen Verfahren Fr. 200.– bis Fr. 3000.–.
+###### § 64 <a id="art-64"></a>
 
-### § 61 <a id="art-61"></a>
-
-Verfahren nach den Bestimmungen des VRG
-
-## In Verfahren nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRG) beträgt die Anwaltsgebühr
-
-## a. im Verfahren vor Amtsgerichtspräsident Fr. 300.– bis Fr. 4500.–,
-
-## b. im Verfahren vor Obergericht als Rechtsmittelinstanz Fr. 300.– bis Fr. 3500.–.
-
-## Bei Rechtsmittelverfahren gegen Entscheide der Aufsichtsbehörde über die Urkundspersonen betreffend
-
-<sup>2</sup>
-
-## streitige Vergütungen ist § 57 sinngemäss anwendbar.
-
-### § 62 <a id="art-62"></a>
-
-Verfahren vor Obergericht als Aufsichtsbehörde
-
-## Bei Vertretung vor Obergericht als Aufsichtsbehörde beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 4000.–.
-
-### § 63 <a id="art-63"></a>
-
-Verfahren vor Aufsichtsbehörde über die Anwältinnen und Anwälte
-
-## Im Verfahren vor der Aufsichtsbehörde beträgt die Anwaltsgebühr Fr. 400.– bis Fr. 5000.–.
-
-### § 64 <a id="art-64"></a>
-
-Verfahren vor Aufsichtsbehörde über die Urkundspersonen
-
-## Bei Vertretung in Verfahren über streitige Vergütungen berechnet sich die Anwaltsgebühr nach § 55. In den übrigen Verfahren beträgt sie Fr. 400.– bis Fr. 5000.–.
+16
 
 ### 3. Zuschläge
 
@@ -849,83 +563,41 @@ Verfahren vor Aufsichtsbehörde über die Urkundspersonen
 
 Zivilprozess
 
-## Die ordentliche Gebühr wird angemessen erhöht, wenn der Anwalt an mehr als zwei Verhandlungen
+<sup>1</sup> Die ordentliche Gebühr wird angemessen erhöht, wenn der Anwalt an mehr als zwei Verhandlungen teilnimmt oder das Verfahren in tatsächlicher oder rechtlicher Hinsicht besonders aufwändig ist.
 
-<sup>1</sup>
+<sup>2</sup> Beteiligt sich bei Streitverkündigung oder Intervention der Streitberufene oder der Intervenient am Prozess, so wird die ordentliche Anwaltsgebühr um 10 bis 25 Prozent erhöht.
 
-## teilnimmt oder das Verfahren in tatsächlicher oder rechtlicher Hinsicht besonders aufwändig ist.
-
-## Beteiligt sich bei Streitverkündigung oder Intervention der Streitberufene oder der Intervenient am Prozess,
-
-<sup>2</sup>
-
-## so wird die ordentliche Anwaltsgebühr um 10 bis 25 Prozent erhöht.
-
-### § 66 <a id="art-66"></a>
+#### § 66 <a id="art-66"></a>
 
 Strafverfahren
 
-## In Strafsachen wird die ordentliche Anwaltsgebühr bei einem Verfahren von aussergewöhnlichem Umfang
+<sup>1</sup> In Strafsachen wird die ordentliche Anwaltsgebühr bei einem Verfahren von aussergewöhnlichem Umfang oder mit einer Vielzahl von Tatbeständen oder einer Mehrzahl von Angeschuldigten beziehungsweise Angeklagten angemessen erhöht.
 
-<sup>1</sup>
+<sup>2</sup> Wird im Strafurteil auch der Zivilanspruch erledigt, so hat der Anwalt neben der ordentlichen Anwaltsgebühr Anspruch auf 10 bis 30 Prozent der in den §§ 55 und 57 vorgesehenen Gebühr.
 
-## oder mit einer Vielzahl von Tatbeständen oder einer Mehrzahl von Angeschuldigten beziehungsweise Angeklagten angemessen erhöht.
+#### § 67 <a id="art-67"></a>
 
-## Wird im Strafurteil auch der Zivilanspruch erledigt, so hat der Anwalt neben der ordentlichen
+Verfahren nach den Bestimmungen des VRG Die ordentliche Gebühr wird angemessen erhöht, wenn der Anwalt an mehr als zwei Verhandlungen teilnimmt oder das Verfahren in tatsächlicher oder rechtlicher Hinsicht besonders aufwändig ist.
 
-<sup>2</sup>
+#### § 68 <a id="art-68"></a>
 
-## Anwaltsgebühr Anspruch auf 10 bis 30 Prozent der in den §§ 55 und 57 vorgesehenen Gebühr.
-
-### § 67 <a id="art-67"></a>
-
-Verfahren nach den Bestimmungen des VRG
-
-## Die ordentliche Gebühr wird angemessen erhöht, wenn der Anwalt an mehr als zwei Verhandlungen teilnimmt oder das Verfahren in tatsächlicher oder rechtlicher Hinsicht besonders aufwändig ist.
-
-### § 68 <a id="art-68"></a>
-
-Prozessinstruktion
-
-## Für ausserordentliche Bemühungen bei der Vorbereitung eines Verfahrens, wie Reisen zur Besichtigung des Streitgegenstandes, kann ein Zuschlag von Fr. 150.– bis Fr. 700.– für den halben Tag berechnet werden.
+Prozessinstruktion Für ausserordentliche Bemühungen bei der Vorbereitung eines Verfahrens, wie Reisen zur Besichtigung des Streitgegenstandes, kann ein Zuschlag von Fr. 150.– bis Fr. 700.– für den halben Tag berechnet werden.
 
 ## III. Auslagen
 
-### § 69 <a id="art-69"></a>
+### 17
 
-Barauslagen
+#### § 69 <a id="art-69"></a>
 
-## Der Anwalt hat Anspruch auf Ersatz der Barauslagen und der von ihm auf Honorar und Auslagen zu
+<sup>3</sup> Bei Benützung des Autos hat der Anwalt Anspruch auf eine Kilometerentschädigung, wie sie Mitgliedern staatlicher Kommissionen ausgerichtet wird.
 
-<sup>1</sup>
-
-## entrichtenden Mehrwertsteuer.
-
-## Reiseauslagen sind zu vergüten, soweit die Reise notwendig und die Wahl des Verkehrsmittels
-
-<sup>2</sup>
-
-## zweckmässig ist.
-
-## Bei Benützung des Autos hat der Anwalt Anspruch auf eine Kilometerentschädigung, wie sie Mitgliedern
-
-<sup>3</sup>
-
-## staatlicher Kommissionen ausgerichtet wird.
-
-### § 70 <a id="art-70"></a>
+#### § 70 <a id="art-70"></a>
 
 Kopien
 
-## Die im Rahmen der Prozessführung ordentlicherweise benötigten Fotokopien sind mit Fr. –.20 zu vergüten.
+<sup>1</sup> Die im Rahmen der Prozessführung ordentlicherweise benötigten Fotokopien sind mit Fr. –.20 zu vergüten.
 
-<sup>1</sup>
-
-## Das Kopieren der eigenen Kanzleiakten (Rechtsschriften, Korrespondenzen usw.) zählt indessen zu den
-
-<sup>2</sup>
-
-## Kanzleiarbeiten (§ 50 Absatz 1).
+<sup>2</sup> Das Kopieren der eigenen Kanzleiakten (Rechtsschriften, Korrespondenzen usw.) zählt indessen zu den Kanzleiarbeiten (§ 50 Absatz 1).
 
 ## IV. Unentgeltliche Rechtspflege
 
@@ -933,52 +605,26 @@ Kopien
 
 Vergütung
 
-## Dem im Rahmen der unentgeltlichen Rechtspflege bestellten Anwalt vergütet der Staat das Honorar und die
+<sup>1</sup> Dem im Rahmen der unentgeltlichen Rechtspflege bestellten Anwalt vergütet der Staat das Honorar und die Auslagen unter den Voraussetzungen gemäss § 136 Absatz 2 ZPO. Demgemäss wird der Anwalt durch den Staat entschädigt, a. wenn nach Erteilung der unentgeltlichen Rechtspflege auf die Klageeinreichung verzichtet wird, b. wenn der Kostenentscheid Honorar und Auslagen des Anwalts nicht der Gegenpartei auferlegt, c. wenn die kostenpflichtige Gegenpartei voraussichtlich nicht mit Erfolg belangt werden kann.
 
-<sup>1</sup>
-
-## Auslagen unter den Voraussetzungen gemäss § 136 Absatz 2 ZPO. Demgemäss wird der Anwalt durch den Staat entschädigt,
-
-## a. wenn nach Erteilung der unentgeltlichen Rechtspflege auf die Klageeinreichung verzichtet wird,
-
-## b. wenn der Kostenentscheid Honorar und Auslagen des Anwalts nicht der Gegenpartei auferlegt,
-
-## c. wenn die kostenpflichtige Gegenpartei voraussichtlich nicht mit Erfolg belangt werden kann.
-
-## Die staatliche Entschädigung umfasst 85 Prozent des im Kostenentscheid oder auf Gesuch hin festgesetzten
-
-<sup>2</sup>
-
-## Honorars und die Auslagen des Anwalts. Mit der Zahlung geht der Anspruch gegen die kostenpflichtige Gegenpartei auf den Staat über (§ 136 Absatz 3 ZPO).
+<sup>2</sup> Die staatliche Entschädigung umfasst 85 Prozent des im Kostenentscheid oder auf Gesuch hin festgesetzten Honorars und die Auslagen des Anwalts. Mit der Zahlung geht der Anspruch gegen die kostenpflichtige Gegenpartei auf den Staat über (§ 136 Absatz 3 ZPO).
 
 ## D. Schlussbestimmungen
 
 ### § 72 <a id="art-72"></a>
 
-Aufhebung bisherigen Rechts
-
-## Die Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) vom 10. Juni 1991 wird unter Vorbehalt von § 73 aufgehoben.
+18
 
 ### § 73 <a id="art-73"></a>
 
-Übergangsbestimmungen
-
-## Die Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003 ist auf alle im Zeitpunkt des Inkrafttretens hängigen
-
-9
-
-## Streitsachen anzuwenden. Für das in einer Instanz abgeschlossene Verfahren gelten noch die bisherigen Bestimmungen. Massgebend ist das Datum der Entscheidung.
+Übergangsbestimmungen Die Verordnung des Obergerichts über die Kosten in Zivil- und Strafverfahren sowie in weiteren Verfahren (Kostenverordnung) vom 6. November 2003<sup>22</sup>  ist auf alle im Zeitpunkt des Inkrafttretens hängigen Streitsachen anzuwenden. Für das in einer Instanz abgeschlossene Verfahren gelten noch die bisherigen Bestimmungen. Massgebend ist das Datum der Entscheidung.
 
 ### § 74 <a id="art-74"></a>
 
-Inkrafttreten
+Inkrafttreten Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
 
-## Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
+Luzern, 6. November 2003
 
-## Luzern, 6. November 2003
+Im Namen des Obergerichts Der Präsident: Stephan Wey Der Kanzleichef: Marco Meier
 
-## Im Namen des Obergerichts
-
-## Der Präsident: Stephan Wey
-
-## Der Kanzleichef: Marco Meier
+<sup>22</sup> <sup>G 2003 334</sup>
