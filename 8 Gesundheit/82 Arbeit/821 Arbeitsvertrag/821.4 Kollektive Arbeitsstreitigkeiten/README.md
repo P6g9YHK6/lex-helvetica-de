@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [821.41](821.41%20Bundesgesetz%20betreffend%20die%20Arbeit%20in%20den%20Fabriken.md) | Bundesgesetz vom 18. Juni 1914 betreffend die Arbeit in den Fabriken |  | 1918-04-01 | 1991-02-01 ([AS 1991 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)) |
+| [821.421](821.421%20Vollzugsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20eidgen%C3%B6ssische%20Einigungsstelle%20zur%20Beilegung%E2%80%A6.md) | Vollzugsverordnung vom 2. September 1949 zum Bundesgesetz über die eidgenössische Einigungsstelle zur Beilegung von kollektiven Arbeitsstreitigkeiten |  | 1949-10-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
