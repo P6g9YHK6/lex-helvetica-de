@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -37,6 +37,7 @@
 | [412.101.220.32](412.101.220.32%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%20Di%C3%A4tk%C3%B6chin-Di%C3%A4tkoch%20mit%20eidgen%C3%B6ssischem%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 9. Oktober 2006 über die berufliche Grundbildung Diätköchin/Diätkoch mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5333](https://fedlex.data.admin.ch/eli/oc/2006/807)) |
 | [412.101.220.33](412.101.220.33%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Motorgerätemechanikerin/Motorgerätemechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5681](https://fedlex.data.admin.ch/eli/oc/2006/841)) |
 | [412.101.220.34](412.101.220.34%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Landmaschinenmechanikerin/Landmaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5683](https://fedlex.data.admin.ch/eli/oc/2006/842)) |
+| [412.101.220.35](412.101.220.35%20Verordnung%20des%20SBFI%20%C3%BCber%20die%20berufliche%20Grundbildung%E2%80%A6%20%28EFZ%29.md) | Verordnung des SBFI vom 25. Oktober 2006 über die berufliche Grundbildung Baumaschinenmechanikerin/Baumaschinenmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) |  | 2007-01-01 | 2007-01-01 ([AS 2006 5685](https://fedlex.data.admin.ch/eli/oc/2006/843)) |
 | [412.101.241](412.101.241%20Verordnung%20des%20SBFI%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Allgemeinbildung%20in%20der%20beruflichen%E2%80%A6%20%282006%29.md) | Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung |  | 2006-05-01 | 2006-05-01 ([AS 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Verordnung%20des%20WBF%20%C3%BCber%20Mindestvorschriften%20f%C3%BCr%20die%20Anerkennung%20von%20Bildungsg%C3%A4ngen%E2%80%A6%20%28MiVo-HF%29%20%282005%29.md) | Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF) | MiVo-HF | 2005-04-01 | 2005-04-01 ([AS 2005 1389](https://fedlex.data.admin.ch/eli/oc/2005/208)) |
 | [412.103.1](412.103.1%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20%28Berufsmaturit%C3%A4tsverordnung%29%20%281998%29.md) | Verordnung vom 30. November 1998 über die Berufsmaturität (Berufsmaturitätsverordnung) |  | 1999-01-01 | 2005-01-01 ([AS 2004 5041](https://fedlex.data.admin.ch/eli/oc/2004/772)) |
