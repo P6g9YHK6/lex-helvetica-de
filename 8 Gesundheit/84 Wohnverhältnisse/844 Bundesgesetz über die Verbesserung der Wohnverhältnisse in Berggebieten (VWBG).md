@@ -3,8 +3,8 @@ sr: "844"
 title: "Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 short: "VWBG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/de"
-version_date: "2006-04-18"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
@@ -13,7 +13,7 @@ source_format: "pdf-a"
 
 # Bundesgesetz über die Verbesserung der Wohnverhältnisse in Berggebieten 
 
-vom 20. März 1970 (Stand am 18. April 2006)
+vom 20. März 1970 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -49,7 +49,7 @@ Abgrenzung [^art_2-1] Für die Abgrenzung der Berggebiete ist der eidgenössisch
 
 ## II. Finanzhilfen[^ii_finanzhilfen6-1]
 
-[^ii_finanzhilfen6-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). Diese Änderung ist im ganzen Erlass berücksichtigt. 
+[^ii_finanzhilfen6-1]: Ausdruck gemäss Ziff. I des BG vom 5. Okt. 1990, in Kraft seit 1. Febr. 1991 (AS 1991 202 204; BBl 1989 III 412). Diese Änd. ist im ganzen Erlass berücksichtigt. 
 
 ### Beitragsberechtigte Arbeiten
 
@@ -194,8 +194,8 @@ Die Übertragung von auf Grund dieses Gesetzes zugesicherter oder bereits geleis
 [^art_13-1]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69). 
 [^art_13-2]: Fassung gemäss Ziff. I des BG vom 9. März 1978, in Kraft seit 1. Febr. 1979 (AS 1979 149 151; BBl 1977 III 69). 
 [^art_13-3]: SR 210 
-[^art_13-4]: SR 173.110 
-[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan.1994 (SR 173.51). 
+[^art_13-4]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 
+[^art_13-5]: Eingefügt durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). Fassung gemäss Anhang Ziff. 23 der V vom 3. Febr. 1993 über Vorinstanzen des Bundesgerichts und des Eidgenössischen Versicherungsgerichts, in Kraft seit 1. Jan. 1994 (SR 173.51). 
 
 ### Verjährung
 
@@ -255,13 +255,9 @@ Werden innert nützlicher Frist nach Artikel 15 Absätze 1–4 mehrere Pfandrech
 
 [^art_18-1]: Fassung gemäss Anhang Ziff. 23 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
-### Rechtsschutz
-
 #### Art. 18a[^art_18a-1] <a id="art-18a"></a>
 
-Verfügungen des Bundesamtes für Wohnungswesen unterliegen der Beschwerde an die Rekurskommission EVD;  diese entscheidet endgültig, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
-
-[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465). 
+[^art_18a-1]: Eingefügt durch Anhang Ziff. 42 des BG vom 4. Okt. 1991 (AS 1992 288; BBl 1991 II 465). Aufgehoben durch Anhang Ziff. 118 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ## V. Finanzielle Mittel
 
@@ -296,13 +292,24 @@ Finanzhilfen nach diesem Gesetz können bis zum Inkrafttreten des Bundesbeschlus
 
 <sup>2</sup> Die Kantone erlassen im Rahmen des Bundesrechtes die Ausführungsvorschriften für ihren Bereich. Sie bringen sie dem Eidgenössischen Volkswirtschaftsdepartement zur Kenntnis.[^art_22-1]
 
+3–5 ...[^art_22-2]
+
 [^art_22-1]: Fassung des zweiten Satzes gemäss Ziff. II 417 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333). 
+[^art_22-2]: Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). 
 
 #### Art. 23 <a id="art-23"></a>
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>35</sup> Aufgehoben durch Ziff. I des BG vom 9. März 1978 (AS 1979 149; BBl 1977 III 69). 
+<sup>1979</sup> 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 
+
+<sup>1992</sup> 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 
+
+<sup>1997</sup> 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 
+
+<sup>2003</sup> 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
+
+<sup>2004</sup> 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]. Siehe heute das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110). 
 
 Datum des Inkrafttretens: 1. Januar 197136
 
