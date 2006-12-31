@@ -3,61 +3,30 @@ canton: "LU"
 nr: "26"
 title: "Informatikgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/26"
-version_date: "2006-09-11"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2005-03-07"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-SRL-Nummer 26
+# Nr. 26 Informatikgesetz 
 
-Titel Informatikgesetz
-
-Abkürzung
-
-Datum 7. März 2005
-
-Inkrafttreten 1. Juli 2005
-
-Fundstelle K 2005 563 und G 2005 87
-
-# Tabelle (14KB)
-
-Änderungen
-
-| Rechtstext | HTML | PDF (125KB) |
-|---|---|---|
-
-Tabelle der Änderungen des Informatikgesetzes vom 7. März 2005 (G 2005 87
-
-| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
-|---|---|---|---|---|---|---|
-| Änderung | Jahrgang | Jahrgang | Änderung |
-| Seite | Seite |
-| 1. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 23 | geändert |
-
-ordnung, Änderung
-
-## SRL Nr. 26
-
-## Informatikgesetz
-
-## vom 7. März 2005*
+## vom 7. März 2005* (Stand 1. Januar 2007)
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004[^vom_7_märz_2005-1],
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Januar 2004[^vom_7_märz_2005_stand_1_januar_2007-1] ,
 
 beschliesst:
 
-[^vom_7_märz_2005-1]: GR 2005 22
+[^vom_7_märz_2005_stand_1_januar_2007-1]: GR 2005 22
 
 ## I. Allgemeine Bestimmungen
 
-### § 1 Zweck <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
-Dieses Gesetz legt die Organisation der Informatik fest und regelt den Einsatz der Informatikmittel unter Einbezug des Datenschutzes.
+Zweck Dieses Gesetz legt die Organisation der Informatik fest und regelt den Einsatz der Informatikmittel unter Einbezug des Datenschutzes.
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
@@ -93,9 +62,9 @@ Dieses Gesetz legt die Organisation der Informatik fest und regelt den Einsatz d
 
 <sup>2</sup> Der Informatikeinsatz muss wirtschaftlich sein, der Erfüllung der öffentlichen Aufgaben dienen und den Bedürfnissen der Benutzerinnen und Benutzer entsprechen.
 
-<sup>3</sup> Techniken, die geeignet sind, aus Daten oder Personendaten besonders schützenswerte Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes[^art_4-1] erfüllt sind. 3
+<sup>3</sup> Techniken, die geeignet sind, aus Daten oder Personendaten besonders schützenswerte Personendaten oder Persönlichkeitsprofile herzustellen, dürfen nur dann eingesetzt werden, wenn die Voraussetzungen gemäss § 5 Absatz 2 des Datenschutzgesetzes[^art_4-1]  erfüllt sind. 3
 
-[^art_4-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^art_4-1]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.  
 
 ## II. Zentrale Datenbanken und Abrufverfahren
 
@@ -159,9 +128,9 @@ Dieses Gesetz legt die Organisation der Informatik fest und regelt den Einsatz d
 
 <sup>5</sup> Die Aufsichtsstellen für den Datenschutz und die Informatikverantwortlichen sind über die von ihnen wahrgenommenen Personendaten zur Verschwiegenheit verpflichtet.
 
-### § 12 Abrufverfahren <a id="art-12"></a>
+### § 12 <a id="art-12"></a>
 
-Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb von Abrufverfahren sinngemäss anwendbar. Vorbehalten bleiben die Vorschriften über Publikation und Register.
+Abrufverfahren Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb von Abrufverfahren sinngemäss anwendbar. Vorbehalten bleiben die Vorschriften über Publikation und Register.
 
 ## III. Auslagerung
 
@@ -235,15 +204,16 @@ Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb von Abrufverfahre
 
 <sup>2</sup> In den Gemeinden bestimmt der Gemeinderat die zuständige Behörde.
 
-### § 22 <a id="art-22"></a>
+### 4
 
-Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_22-1] geändert: a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990[^art_22-2], b. Gesetz über die Kantonspolizei vom 27. Januar 1998[^art_22-3].
+#### § 22 <a id="art-22"></a>
+
+Änderung von Erlassen Folgende Erlasse werden gemäss Anhang[^art_22-1]  geändert: a. Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 , b. Gesetz über die Kantonspolizei vom 27. Januar 1998 [^art_22-2] .
 
 [^art_22-1]: Die Erlassänderungen, die der Grosse Rat am 7. März 2005 zusammen mit dem Informatikgesetz beschlossen hat, bilden gemäss § 22 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Mai 2005 in der Gesetzessammlung veröffentlicht wurde (G 2005 96). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet. 
-[^art_22-2]: SRL Nr. 38
-[^art_22-3]: SRL Nr. 350
+[^art_22-2]: SRL Nr. 350
 
-### § 23 Strafen und Massnahmen <a id="art-23"></a>
+#### § 23 Strafen und Massnahmen <a id="art-23"></a>
 
 <sup>1</sup> Wer die Vorschriften der §§ 4 Absatz 3, 6 Absatz 4, 10 Absatz 1 und 15 Absatz 1 verletzt, wird mit Busse bis 5000 Franken bestraft.[^art_23-1]
 
@@ -253,14 +223,14 @@ Teil II dieses Gesetzes ist auf die Errichtung und den Betrieb von Abrufverfahre
 
 <sup>4</sup> Der oder die Beauftragte für den Datenschutz organisiert den Datenschutzunterricht. Dieser kann durch Dritte erteilt werden.
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^art_23-2]. 10
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches[^art_23-2] . 10
 
 [^art_23-1]: Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277). 
 [^art_23-2]: SR 311.0
 
-### § 24 Inkrafttreten <a id="art-24"></a>
+#### § 24 <a id="art-24"></a>
 
-Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum[^art_24-1].
+Inkrafttreten Das Gesetz tritt am 1. Juli 2005 in Kraft. Es unterliegt dem fakultativen Referendum[^art_24-1] .
 
 Luzern, 7. März 2005
 
