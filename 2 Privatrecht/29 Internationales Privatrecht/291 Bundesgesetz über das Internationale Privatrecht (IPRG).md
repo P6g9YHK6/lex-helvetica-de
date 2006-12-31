@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20050601/de"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,11 +15,11 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 3. Mai 2005)
+vom 18. Dezember 1987 (Stand am 18. April 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^iprg-1] und auf Artikel 64 der Bundesverfassung[^iprg-2], nach Einsicht in eine Botschaft des Bundesrates vom 10. November 1982[^iprg-3], [^iprg-4]
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten[^iprg-1] und auf Artikel 64 der Bundesverfassung[^iprg-2], nach Einsicht in eine Botschaft des Bundesrates vom 10. November 1982[^iprg-3],[^iprg-4]
 
 beschliesst:
 
@@ -431,7 +431,10 @@ Eine im Ausland ausgesprochene Verschollen- oder Todeserklärung wird in der Sch
 
 <sup>2</sup> Sind Braut oder Bräutigam Schweizer Bürger oder haben beide Wohnsitz in der Schweiz, so wird die im Ausland geschlossene Ehe anerkannt, wenn der Abschluss nicht in der offenbaren Absicht ins Ausland verlegt worden ist, die Vorschriften des schweizerischen Rechts über die Eheungültigkeit zu umgehen.[^art_45-1]
 
+<sup>3</sup> Eine im Ausland gültig geschlossene Ehe zwischen Personen gleichen Geschlechts wird in der Schweiz als eingetragene Partnerschaft anerkannt.[^art_45-2]
+
 [^art_45-1]: Fassung gemäss Anhang Ziff. 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118 1144; BBl 1996 I 1). 
+[^art_45-2]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
 
 ### IV. Mündigkeit
 
@@ -459,7 +462,9 @@ Haben die Ehegatten weder Wohnsitz noch gewöhnlichen Aufenthalt in der Schweiz 
 
 #### II. Anwendbares Recht
 
-##### Art. 48 <a id="art-48"></a>
+##### 1. Grundsatz
+
+###### Art. 48 <a id="art-48"></a>
 
 <sup>1</sup> Die ehelichen Rechte und Pflichten unterstehen dem Recht des Staates, in dem die Ehegatten ihren Wohnsitz haben.
 
@@ -495,13 +500,17 @@ Für Klagen oder Massnahmen betreffend die güterrechtlichen Verhältnisse sind 
 
 #### II. Anwendbares Recht
 
-##### Art. 52 <a id="art-52"></a>
+##### 1. Rechtswahl
+
+###### a. Grundsatz
+
+###### Art. 52 <a id="art-52"></a>
 
 <sup>1</sup> Die güterrechtlichen Verhältnisse unterstehen dem von den Ehegatten gewählten Recht.
 
 <sup>2</sup> Die Ehegatten können wählen zwischen dem Recht des Staates, in dem beide ihren Wohnsitz haben oder nach der Eheschliessung haben werden, und dem Recht eines ihrer Heimatstaaten. Artikel 23 Absatz 2 ist nicht anwendbar.
 
-##### b. Modalitäten
+###### b. Modalitäten
 
 ###### Art. 53 <a id="art-53"></a>
 
@@ -629,6 +638,39 @@ Haben die Ehegatten keinen Wohnsitz in der Schweiz und ist einer von ihnen Schwe
 - a. wenn im Zeitpunkt der Klageeinleitung wenigstens ein Ehegatte in diesem Staat Wohnsitz oder gewöhnlichen Aufenthalt hatte und der beklagte Ehegatte seinen Wohnsitz nicht in der Schweiz hatte;
 - b. wenn der beklagte Ehegatte sich der Zuständigkeit des ausländischen Gerichts vorbehaltlos unterworfen hat, oder
 - c. wenn der beklagte Ehegatte mit der Anerkennung der Entscheidung in der Schweiz einverstanden ist.
+
+#### Kapitel 3a:[^kapitel_3a_12_eingetragene_partnerschaft-1] Eingetragene Partnerschaft
+
+[^kapitel_3a_12_eingetragene_partnerschaft-1]: Eingefügt durch Anhang Ziff. 17 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
+
+##### I. Anwendung des dritten Kapitels
+
+###### Art. 65a <a id="art-65a"></a>
+
+Die Bestimmungen des dritten Kapitels gelten für die eingetragene Partnerschaft sinngemäss, mit Ausnahme der Artikel 43 Absatz 2 und 44 Absatz 2.
+
+##### II. Zuständigkeit am Eintragungsort bei Auflösung
+
+###### Art. 65b <a id="art-65b"></a>
+
+Haben die Partnerinnen oder Partner keinen Wohnsitz in der Schweiz und ist keine oder keiner von ihnen Schweizer Bürger, so sind für Klagen oder Begehren betreffend Auflösung der eingetragenen Partnerschaft die schweizerischen Gerichte am Eintragungsort zuständig, wenn es unmöglich oder unzumutbar ist, die Klage oder das Begehren am Wohnsitz einer der Personen zu erheben.
+
+##### III. Anwendbares Recht
+
+###### Art. 65c <a id="art-65c"></a>
+
+<sup>1</sup> Kennt das nach den Bestimmungen des dritten Kapitels anwendbare Recht keine Regeln über die eingetragene Partnerschaft, so ist schweizerisches Recht anwendbar; vorbehalten bleibt Artikel 49.
+
+<sup>2</sup> Zusätzlich zu den in Artikel 52 Absatz 2 bezeichneten Rechten können die Partnerinnen oder Partner das Recht des Staates wählen, in dem die Partnerschaft eingetragen worden ist.
+
+##### IV. Entscheidungen oder Massnahmen des Eintragungsstaats
+
+###### Art. 65d <a id="art-65d"></a>
+
+Ausländische Entscheidungen oder Massnahmen werden in der Schweiz anerkannt, wenn:
+
+- a. sie im Staat ergangen sind, in dem die Partnerschaft eingetragen worden ist; und
+- b. es unmöglich oder unzumutbar war, die Klage oder das Begehren in einem Staat zu erheben, dessen Zuständigkeit in der Schweiz gemäss den Bestimmungen des dritten Kapitels anerkannt ist.
 
 ## 4. Kapitel: Kindesrecht 1. Abschnitt: Entstehung des Kindesverhältnisses durch Abstammung 
 
@@ -1086,8 +1128,7 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 <sup>1</sup> Für die Klagen eines Konsumenten aus einem Vertrag, der den Voraussetzungen von Artikel 120 Absatz 1 entspricht, sind nach Wahl des Konsumenten die schweizerischen Gerichte zuständig:
 
-- a. am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder
-- b. am Wohnsitz des Anbieters oder, wenn ein solcher fehlt, an dessen gewöhnlichem Aufenthalt.
+- a. am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten, oder b. am Wohnsitz des Anbieters oder, wenn ein solcher fehlt, an dessen gewöhnlichem Aufenthalt.
 
 <sup>2</sup> Der Konsument kann nicht zum voraus auf den Gerichtsstand an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthalt verzichten.
 
@@ -1162,8 +1203,7 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 <sup>1</sup> Verträge über Leistungen des üblichen Verbrauchs, die für den persönlichen oder familiären Gebrauch des Konsumenten bestimmt sind und nicht im Zusammenhang mit der beruflichen oder gewerblichen Tätigkeit des Konsumenten stehen, unterstehen dem Recht des Staates, in dem der Konsument seinen gewöhnlichen Aufenthalt hat:
 
 - a. wenn der Anbieter die Bestellung in diesem Staat entgegengenommen hat;
-- b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder
-- c. wenn der Anbieter den Konsumenten veranlasst hat, sich ins Ausland zu begeben und seine Bestellung dort abzugeben.
+- b. wenn in diesem Staat dem Vertragsabschluss ein Angebot oder eine Werbung vorausgegangen ist und der Konsument in diesem Staat die zum Vertragsabschluss erforderlichen Rechtshandlungen vorgenommen hat, oder c. wenn der Anbieter den Konsumenten veranlasst hat, sich ins Ausland zu begeben und seine Bestellung dort abzugeben.
 
 <sup>2</sup> Eine Rechtswahl ist ausgeschlossen.
 
@@ -1713,7 +1753,7 @@ Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländis
 - b. wenn kein Verweigerungsgrund nach Artikel 27 vorliegt, und
 - c. wenn der Staat, in dem das Dekret ergangen ist, Gegenrecht hält.
 
-<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Schuldbetreibungs- und Konkursgesetzes[^art_166-1] bis zur Rechtskraft des Kollokationsplanes nach Artikel 172 dieses Gesetzes zulässig.
+<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom 11. April 1889[^art_166-1] über Schuldbetreibung- und Konkurs bis zur Rechtskraft des Kollokationsplanes nach Artikel 172 dieses Gesetzes zulässig.
 
 [^art_166-1]: SR 281.1 
 
@@ -1733,7 +1773,7 @@ Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländis
 
 ##### Art. 168 <a id="art-168"></a>
 
-Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des Schuldbetreibungs- und Konkursgesetzes[^art_168-1] anordnen.
+Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 des Bundesgesetzes vom 11. April 1889[^art_168-1] über Schuldbetreibung- und Konkurs anordnen.
 
 [^art_168-1]: SR 281.1 
 
@@ -1763,7 +1803,7 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 ##### Art. 171 <a id="art-171"></a>
 
-Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- und Konkursgesetzes[^art_171-1]. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
+Die Anfechtungsklage untersteht den Artikeln 285–292 des Bundesgesetzes vom 11. April 1889[^art_171-1] über Schuldbetreibung- und Konkurs. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
 
 [^art_171-1]: SR 281.1 
 
@@ -1773,10 +1813,10 @@ Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- un
 
 <sup>1</sup> In den Kollokationsplan werden nur aufgenommen:
 
-- a. die pfandversicherten Forderungen nach Artikel 219 des Schuldbetreibungs- und Konkursgesetzes[^art_172-1], und
+- a. die pfandversicherten Forderungen nach Artikel 219 des Bundesgesetzes vom 11. April 1889[^art_172-1] über Schuldbetreibung- und Konkurs, und
 - b.[^art_172-2] die nicht pfandgesicherten, aber privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz.
 
-<sup>2</sup> Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes über Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
+<sup>2</sup> Zur Kollokationsklage nach Artikel 250 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs sind nur Gläubiger nach Absatz 1 berechtigt.
 
 <sup>3</sup> Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
@@ -1799,7 +1839,7 @@ Die Anfechtungsklage untersteht den Artikeln 285–292 des Schuldbetreibungs- un
 
 ###### Art. 174 <a id="art-174"></a>
 
-<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes über Schuldbetreibung und Konkurs[^art_174-1] zu verteilen.[^art_174-2]
+<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 des Bundesgesetzes vom 11. April 1889[^art_174-1] über Schuldbetreibung und Konkurs zu verteilen.[^art_174-2]
 
 <sup>2</sup> Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom Richter angesetzten Frist zur Anerkennung vorgelegt wird.
 
@@ -1966,13 +2006,12 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 #### 2. Beschwerdeinstanz
 
-##### Art. 191 <a id="art-191"></a>
+##### Art. 191[^art_191-1] <a id="art-191"></a>
 
-<sup>1</sup> Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren richtet sich nach den Bestimmungen des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_191-1] betreffend staatsrechtliche Beschwerde.
+Einzige Beschwerdeinstanz ist das schweizerische Bundesgericht. Das Verfahren richtet sich nach Artikel 77 des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_191-2].
 
-<sup>2</sup> Die Parteien können vereinbaren, dass anstelle des Bundesgerichtes der Richter am Sitz des Schiedsgerichtes entscheidet; dessen Entscheid ist endgültig. Die Kantone bezeichnen hierfür eine einzige Instanz.
-
-[^art_191-1]: SR 173.110 
+[^art_191-1]: Fassung gemäss Anhang Ziff. 8 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_191-2]: SR 173.110 
 
 ### X. Verzicht auf Rechtsmittel
 
@@ -2060,18 +2099,17 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975[^i_aufhebung_des_geltenden_bundesrechts-6] über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>59</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
 [^i_aufhebung_des_geltenden_bundesrechts-3]: SR 741.01 
 [^i_aufhebung_des_geltenden_bundesrechts-4]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74] 
-[^i_aufhebung_des_geltenden_bundesrechts-5]: [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1] 
-[^i_aufhebung_des_geltenden_bundesrechts-6]: SR 232.16 SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG. 
+[^i_aufhebung_des_geltenden_bundesrechts-5]: [BS 2 881; AS 1962 459, 1988 1776 Anhang Ziff. I Bst. f, 1992 288 Anhang Ziff. 9, 1995 1784 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1] SR 232.16 
 
 #### II. Änderung des geltenden Bundesrechts
 
-#### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943<sup>57</sup>
+#### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]
 
 Art. 43 Randtitel und Abs. 1
 
@@ -2079,7 +2117,9 @@ Art. 43 Randtitel und Abs. 1
 
 Art. 43a
 
-... Art. 48 Abs. 1<sup>bis</sup>
+…
+
+Art. 48 Abs. 1<sup>bis</sup>
 
 …
 
@@ -2095,15 +2135,13 @@ Art. 55 Abs. 1 Bst. c
 
 …
 
-Art. 60 Abs. 1 Bst. c[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]
+Art. 60 Abs. 1 Bst. c
 
 …
 
-Art. 61 Abs. 1[^1_bundesrechtspflegegesetz_vom_16_dezemb-2]
+Art. 61 Abs. 1
 
-…
-
-Art. 68 Abs. 1 und 1<sup>bis</sup>
+... Art. 68 Abs. 1 und 1<sup>bis</sup>
 
 …
 
@@ -2111,18 +2149,17 @@ Art. 85 Bst. c
 
 …
 
-[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: Dieser Art. ist heute aufgehoben. 
-[^1_bundesrechtspflegegesetz_vom_16_dezemb-2]: Dieser Art. ist heute aufgehoben. 
+[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-#### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195460_betref-1] betreffend die Erfindungspatente
+#### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195461_betref-1] betreffend die Erfindungspatente
 
 Art. 75 Abs. 1 Bst. b
 
 …
 
-[^2_bundesgesetz_vom_25_juni_195460_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195461_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-#### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>61</sup>
+#### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>62</sup>
 
 Art. 2 Abs. 2
 
