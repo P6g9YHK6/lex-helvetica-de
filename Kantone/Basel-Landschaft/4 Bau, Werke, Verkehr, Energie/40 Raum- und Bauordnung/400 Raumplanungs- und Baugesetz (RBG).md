@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2006-09-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -119,9 +119,7 @@ b. die wesentlichen Bestandteile der künftigen räumlichen Ordnung des Kantonsg
 
 #### § 11 Verfahren <a id="art-11"></a>
 
-<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. 4
-
-Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
+<sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spezialrichtpläne. Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
 
 <sup>3</sup> Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
 
@@ -238,9 +236,9 @@ f. die lufthygienischen und klimaökologischen Aspekte.
 
 II. Kommunale Nutzungsplanung
 
-1\. Rahmennutzungsplanung
+#### 1. Rahmennutzungsplanung
 
-#### § 18 Zonenpläne und Zonenreglemente (Zonenvorschriften) <a id="art-18"></a>
+##### § 18 Zonenpläne und Zonenreglemente (Zonenvorschriften) <a id="art-18"></a>
 
 7
 
@@ -256,7 +254,7 @@ Die Gemeinden erlassen Zonenvorschriften für das ganze Gemeindegebiet. Die Zone
 
 [^art_18-1]: Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
 
-#### § 19 Nutzungszonen <a id="art-19"></a>
+##### § 19 Nutzungszonen <a id="art-19"></a>
 
 <sup>1</sup> Es werden die folgenden Nutzungszonen unterschieden:
 
@@ -274,7 +272,7 @@ f. Zonen, deren Nutzung noch nicht bestimmt ist oder in denen eine Nutzung erst 
 
 <sup>2</sup> Die Nutzungszonen können insbesondere durch Schutz- oder Gefahrenzonen überlagert werden.
 
-#### § 20 Bauzonen <a id="art-20"></a>
+##### § 20 Bauzonen <a id="art-20"></a>
 
 <sup>1</sup> Die Bauzonen können insbesondere unterteilt werden in:
 
@@ -300,7 +298,7 @@ i. Zonen für Sport- und Freizeitanlagen.
 
 <sup>3</sup> In Wohnzonen, Wohn- und Geschäftszonen, Kernzonen und Zentrumszonen können Mindestanteile der Wohnnutzung an der Gesamtnutzung festgelegt werden.
 
-#### § 21 Wohnzonen und Wohn- und Geschäftszonen <a id="art-21"></a>
+##### § 21 Wohnzonen und Wohn- und Geschäftszonen <a id="art-21"></a>
 
 <sup>1</sup> Wohnzonen umfassen Gebiete, die in erster Linie der Wohnnutzung vorbehalten sind. Zugelassen sind nicht störende Betriebe, deren Bauweise der Zone angepasst ist.
 
@@ -308,13 +306,13 @@ i. Zonen für Sport- und Freizeitanlagen.
 
 <sup>3</sup> Die Gemeinden können im Rahmen der Nutzungsplanung innerhalb der Wohn- und Geschäftszonen Gebiete bezeichnen, in denen mässig störende Betriebe zugelassen sind. Die Zonenvorschriften bestimmen Umfang und Art der Betriebe.
 
-#### § 22 Kernzonen und Zentrumszonen <a id="art-22"></a>
+##### § 22 Kernzonen und Zentrumszonen <a id="art-22"></a>
 
 <sup>1</sup> Kernzonen umfassen architektonisch und städtebaulich wertvolle Stadt- und Ortskerne, die in ihrem Charakter erhalten oder saniert werden sollen. Zugelassen sind Wohnnutzung sowie mässig störende Betriebe.
 
 <sup>2</sup> Zentrumszonen umfassen Gebiete, die zur Entwicklung von Orts- und Quartierzentren bestimmt sind. Zugelassen sind Wohnnutzung sowie mässig störende Betriebe.
 
-#### § 23 Gewerbezonen und Industriezonen <a id="art-23"></a>
+##### § 23 Gewerbezonen und Industriezonen <a id="art-23"></a>
 
 <sup>1</sup> Gewerbezonen umfassen Gebiete, die insbesondere der Aufnahme von mässig störenden Betrieben vorbehalten sind.
 
@@ -328,7 +326,7 @@ i. Zonen für Sport- und Freizeitanlagen.
 
 Betriebsinhaberinnen und Betriebsinhaber, für standortgebundenes und in beschränktem Umfang für betriebseigenes Personal zugelassen. Ausnahmsweise können zeitlich befristete provisorische Unterkünfte im Zusammenhang mit grösseren Bauvorhaben bewilligt werden.
 
-#### § 24 Zonen für öffentliche Werke und Anlagen <a id="art-24"></a>
+##### § 24 Zonen für öffentliche Werke und Anlagen <a id="art-24"></a>
 
 <sup>1</sup> Zonen für öffentliche Werke und Anlagen umfassen Gebiete, die zur Erfüllung öffentlicher Aufgaben durch:
 
@@ -342,21 +340,21 @@ d. Personen des privaten Rechts, die öffentliche Aufgaben erfüllen, benötigt 
 
 <sup>2</sup> Zusätzlich sind in beschränktem Umfange andere Nutzungen zulässig, sofern sie mit der Erfüllung der öffentlichen Aufgaben verträglich sind.
 
-#### § 25 Zonen mit Quartierplanpflicht <a id="art-25"></a>
+##### § 25 Zonen mit Quartierplanpflicht <a id="art-25"></a>
 
 <sup>1</sup> Zonen mit Quartierplanpflicht umfassen Gebiete, in denen nur aufgrund eines Quartierplans gebaut werden darf.
 
 <sup>2</sup> Für Zonen mit Quartierplanpflicht können die Zonenvorschriften Bestimmungen über die quartierplanmässige Nutzung und Gestaltung enthalten.
 
-#### § 26 Zonen für Sport- und Freizeitanlagen <a id="art-26"></a>
+##### § 26 Zonen für Sport- und Freizeitanlagen <a id="art-26"></a>
 
 Zonen für Sport- und Freizeitanlagen umfassen Gebiete, in denen insbesondere private Bauten und Anlagen für Sport und Freizeit errichtet werden dürfen.
 
-#### § 27 Grünzonen <a id="art-27"></a>
+##### § 27 Grünzonen <a id="art-27"></a>
 
 Grünzonen umfassen Gebiete, die im öffentlichen Interesse dauernd vor Überbauung freizuhalten sind. Sie dienen der Erholung, der Gliederung des Siedlungsraumes sowie dem ökologischen Ausgleich und dem Biotopverbund.
 
-#### § 28 Spezialzonen <a id="art-28"></a>
+##### § 28 Spezialzonen <a id="art-28"></a>
 
 Spezialzonen umfassen Gebiete, die einer besonderen Nutzung dienen. Spezialzonen sind insbesondere:
 
@@ -374,7 +372,7 @@ Deponiezonen;
 
 g. Aufforstungszonen.
 
-#### § 29 Schutzzonen und schützenswerte Einzelobjekte <a id="art-29"></a>
+##### § 29 Schutzzonen und schützenswerte Einzelobjekte <a id="art-29"></a>
 
 <sup>1</sup> Schutzzonen umfassen Gebiete, die bestimmte im öffentlichen Interesse liegende Funktionen erfüllen. Die Nutzung muss auf das Schutzziel ausgerichtet sein.
 
@@ -398,11 +396,11 @@ h. Schutzzonen zur Erhaltung von Kulturdenkmälern (Denkmalschutzzonen).
 
 <sup>3</sup> Schützenswerte Einzelobjekte werden in den Zonenvorschriften bezeichnet und umschrieben.
 
-#### § 30 Gefahrenzonen <a id="art-30"></a>
+##### § 30 Gefahrenzonen <a id="art-30"></a>
 
 Gefahrenzonen umfassen Gebiete, die aus Sicherheitsgründen, namentlich wegen Rutsch-, Steinschlag- und Überschwemmungsgefahr, nur unter sichernden Massnahmen überbaut werden dürfen.
 
-#### § 31 Verfahren <a id="art-31"></a>
+##### § 31 Verfahren <a id="art-31"></a>
 
 <sup>1</sup> Die Zonenvorschriften werden durch die Gemeindeversammlung bzw. den Einwohnerrat erlassen. Sie sind während dreissig Tagen öffentlich aufzulegen. Die Auflage ist im Amtsblatt und auf andere geeignete Weise bekannt zu machen. Auswärts wohnende Grundeigentümerinnen und Grundeigentümer sind mit eingeschriebenem Brief auf die Auflage hinzuweisen.
 
@@ -423,15 +421,15 @@ Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 2
 [^art_31-1]: GS 29.677, SGS 175
 [^art_31-2]: Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-#### § 32 Behandlungsdauer <a id="art-32"></a>
+##### § 32 Behandlungsdauer <a id="art-32"></a>
 
 <sup>1</sup> Die Gemeinden führen innert drei Monaten nach Ablauf der Einsprachefrist das Verständigungsverfahren durch. Wenn keine Verständigung erfolgt, beantragen sie innert dieser Frist dem Regierungsrat die Abweisung der Einsprachen und die Genehmigung der Zonenvorschriften.
 
 <sup>2</sup> Der Regierungsrat entscheidet innert drei Monaten ab Eingang des Antrages der Gemeinden über die unerledigten Einsprachen und genehmigt, soweit rechtliche Hindernisse nicht entgegenstehen, die Zonenvorschriften.
 
-<sup>2.</sup> Erschliessungsplanung
+#### 2. Erschliessungsplanung
 
-#### § 33 Allgemeine Bestimmungen <a id="art-33"></a>
+##### § 33 Allgemeine Bestimmungen <a id="art-33"></a>
 
 <sup>1</sup> Die Gemeinden planen, projektieren und erstellen die Erschliessungsanlagen.
 
@@ -439,7 +437,7 @@ Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 2
 
 <sup>3</sup> Die Erschliessungsplanung sorgt dafür, dass die einzelnen Bauparzellen zweckmässig und haushälterisch genutzt werden können.
 
-#### § 34 Kommunale Strassennetzpläne <a id="art-34"></a>
+##### § 34 Kommunale Strassennetzpläne <a id="art-34"></a>
 
 <sup>1</sup> Kommunale Strassennetzpläne legen in groben Zügen das öffentliche Strassennetz sowie die Fuss-, Wander- und Radwegnetze fest und halten die zukünftigen Verkehrsflächen von Überbauungen frei. Sie bezeichnen die Funktion der Strassen und sind massgebend für die kommunalen Bau- und Strassenlinienpläne.
 
@@ -457,7 +455,7 @@ Verkehrsberuhigungszonen.
 
 <sup>5</sup> Kommunale Strassennetzpläne sind gleichzeitig mit den Zonenvorschriften zu erlassen oder nötigenfalls anzupassen.
 
-#### § 35 Bau- und Strassenlinienpläne <a id="art-35"></a>
+##### § 35 Bau- und Strassenlinienpläne <a id="art-35"></a>
 
 <sup>1</sup> Bau- und Strassenlinienpläne konkretisieren die im kommunalen Strassennetzplan vorgesehenen Verkehrsflächen, legen die Feinerschliessung für neue Überbauungen fest und bestimmen im weiteren den Abstand, den die Bauten von den Verkehrsflächen einzuhalten haben.
 
@@ -467,19 +465,19 @@ Verkehrsberuhigungszonen.
 
 <sup>4</sup> Bau- und Strassenlinienpläne sind für jedermann verbindlich.
 
-#### § 36 Erschliessungsreglemente <a id="art-36"></a>
+##### § 36 Erschliessungsreglemente <a id="art-36"></a>
 
 Die Gemeinden erlassen Erschliessungsreglemente, in denen insbesondere die Art und die Funktion der Erschliessungsanlagen, die Trägerschaft, die Eigentumsverhältnisse, die Finanzierung und der Unterhalt geregelt werden.
 
-<sup>3.</sup> Sondernutzungsplanung (Quartierplanung)
+#### 3. Sondernutzungsplanung (Quartierplanung)
 
-#### § 37 Zweck <a id="art-37"></a>
+##### § 37 Zweck <a id="art-37"></a>
 
 <sup>1</sup> Quartierpläne bezwecken eine haushälterische Nutzung sowie eine architektonisch und erschliessungsmässig gute, der Umgebung angepasste und auf die Wohnbedürfnisse der Bevölkerung ausgerichtete Überbauung eines zusammenhängenden Teilgebietes der Bauzonenfläche.
 
 <sup>2</sup> Die Erstellung eines Quartierplans kann von den beteiligten Grundeigentümerinnen bzw. Grundeigentümern oder von der Gemeinde veranlasst werden.
 
-#### § 38 Inhalt <a id="art-38"></a>
+##### § 38 Inhalt <a id="art-38"></a>
 
 13
 
@@ -497,17 +495,17 @@ d. eine Baulandumlegung, die Erteilung von Enteignungsrechten sowie Vorschriften
 
 e. Massnahmen zugunsten des sozialen Wohnungsbaus und der Wohneigentumsförderung.
 
-#### § 39 Form <a id="art-39"></a>
+##### § 39 Form <a id="art-39"></a>
 
 Der Quartierplan besteht aus einem Plan oder mehreren Plänen, dem Reglement sowie einem Begleitbericht, in dem die Ziele, die Schritte zur Realisierung und die Folgekosten aufgezeigt werden.
 
-#### § 40 Verhältnis zu den Zonenvorschriften und der Erschliessungsplanung <a id="art-40"></a>
+##### § 40 Verhältnis zu den Zonenvorschriften und der Erschliessungsplanung <a id="art-40"></a>
 
 <sup>1</sup> Quartierpläne können von den Zonenvorschriften und der Erschliessungsplanung abweichende Bestimmungen enthalten.
 
 <sup>2</sup> Zonenvorschriften, Strassennetz- sowie Bau- und Strassenlinienpläne gelten als aufgehoben, soweit sie im Widerspruch zu einem rechtskräftigen Quartierplan stehen.
 
-#### § 41 Ordentliches Verfahren <a id="art-41"></a>
+##### § 41 Ordentliches Verfahren <a id="art-41"></a>
 
 Die Gemeindeversammlung bzw. der Einwohnerrat erlässt nach dem Verfahren über die Aufstellung der Zonenvorschriften:
 
@@ -515,7 +513,7 @@ a. Quartierpläne innerhalb von Zonen mit Quartierplanpflicht, für welche die Z
 
 b. Quartierpläne ausserhalb von Zonen mit Quartierplanpflicht.
 
-#### § 42 Vereinfachtes Verfahren <a id="art-42"></a>
+##### § 42 Vereinfachtes Verfahren <a id="art-42"></a>
 
 <sup>1</sup> Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Be- 14
 
@@ -523,7 +521,7 @@ stimmungen über Art und Mass der quartierplanmässigen Nutzung und Gestaltung s
 
 <sup>2</sup> Für das Verfahren gelten im übrigen die Bestimmungen über das ordentliche Quartierplanverfahren.
 
-#### § 43 Eigentumsverhältnisse <a id="art-43"></a>
+##### § 43 Eigentumsverhältnisse <a id="art-43"></a>
 
 <sup>1</sup> Für Quartierpläne innerhalb von Zonen mit Quartierplanpflicht gilt:
 
@@ -537,13 +535,13 @@ a. Wird der Quartierplan von den Grundeigentümerinnen bzw. den Grundeigentümer
 
 b. Wird der Quartierplan von der Gemeinde veranlasst, muss ihm eine Mehrheit von Grundeigentümerinnen und Grundeigentümern zustimmen, die zusammen über mindestens 2/3 der Quartierplanfläche verfügt. Die Eigentumsverhältnisse sowie weitere Rechte und Pflichten werden vom Gemeinderat nach den Bestimmungen über die Durchführung der Baulandumlegung festgelegt.
 
-#### § 44 Übernahme des Grundstückes <a id="art-44"></a>
+##### § 44 Übernahme des Grundstückes <a id="art-44"></a>
 
 <sup>1</sup> Grundeigentümerinnen und Grundeigentümer, die gegen den Quartierplan Einsprache erhoben haben, können innert eines Jahres nach Eintritt der Rechtskraft des Quartierplans von der Gemeinde die Übernahme ihrer im betroffenen Gebiet liegenden Grundstücke verlangen.
 
 <sup>2</sup> Art und Höhe der Entschädigung werden im Streitfall vom Enteignungsgericht festgesetzt.
 
-#### § 45 Baulandumlegung im Quartierplanverfahren <a id="art-45"></a>
+##### § 45 Baulandumlegung im Quartierplanverfahren <a id="art-45"></a>
 
 <sup>1</sup> Für die Regelung der Eigentumsverhältnisse sowie weiterer Rechte und Pflichten und für die Ausscheidung und Abtretung des für Verkehrsflächen sowie öffentliche Werke und Anlagen benötigten Landes gelten sinngemäss die Bestimmungen über die Baulandumlegung.
 
@@ -551,13 +549,13 @@ b. Wird der Quartierplan von der Gemeinde veranlasst, muss ihm eine Mehrheit von
 
 Die Planungskosten werden, sofern nichts anderes vereinbart wird, nach Abzug allfälliger Beiträge der öffentlichen Hand, auf die beteiligten Grundeigentümerinnen und Grundeigentümer verteilt. Dabei ist das für Baulandumlegungen geltende Verfahren sinngemäss anzuwenden.
 
-#### § 46 Genehmigung <a id="art-46"></a>
+##### § 46 Genehmigung <a id="art-46"></a>
 
 <sup>1</sup> Die Quartierpläne bedürfen zu ihrer Gültigkeit der Genehmigung des Regierungsrates.
 
 <sup>2</sup> Die Genehmigung wird nur erteilt, wenn die Regelung der Eigentumsverhältnisse sowie weiterer Rechte und Pflichten in einem Quartierplanvertrag oder in einem Baulandumlegungsverfahren hinreichend sichergestellt sind.
 
-#### § 47 Änderung und Aufhebung des Quartierplans <a id="art-47"></a>
+##### § 47 Änderung und Aufhebung des Quartierplans <a id="art-47"></a>
 
 <sup>1</sup> Änderungen des Quartierplans können nur im Verfahren durchgeführt werden, das für den Erlass massgeblich gewesen ist.
 
@@ -565,13 +563,13 @@ Die Planungskosten werden, sofern nichts anderes vereinbart wird, nach Abzug all
 
 <sup>3</sup> Wird mit der Überbauung nach Quartierplan nicht innert fünf Jahren seit der Genehmigung durch den Regierungsrat begonnen oder ist sie nur zu einem kleinen Teil verwirklicht, ist der Quartierplan zu überprüfen und nötigenfalls anzupassen. Gegebenenfalls ist die Genehmigung des Quartierplanes auf Antrag der Gemeinde oder anderer am Quartierplan beteiligter Personen vom Regierungsrat zu widerrufen.
 
-<sup>4.</sup> Spezielle Bestimmungen
+#### 4. Spezielle Bestimmungen
 
-#### § 48 Nutzungskonzentration <a id="art-48"></a>
+##### § 48 Nutzungskonzentration <a id="art-48"></a>
 
 Die Gemeinden können bei der Aufhebung eines Teils einer Bauzone die wegfallende Nutzung über Teilzonen- oder Quartierpläne durch Nutzungskonzentration auf den verbleibenden Teil der Bauzone verlagern.
 
-#### § 49 Kommunale Baulinien <a id="art-49"></a>
+##### § 49 Kommunale Baulinien <a id="art-49"></a>
 
 <sup>1</sup> Die Gemeinden können im Rahmen ihrer Nutzungsplanung Baulinien festlegen, sofern nicht der Kanton zuständig ist oder der Kanton auf die Festlegung von Baulinien verzichtet.
 
@@ -579,7 +577,7 @@ Die Gemeinden können bei der Aufhebung eines Teils einer Bauzone die wegfallend
 
 <sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über den Erlass der Zonenvorschriften.
 
-#### § 50 Ausnahmeüberbauung nach einheitlichem Plan <a id="art-50"></a>
+##### § 50 Ausnahmeüberbauung nach einheitlichem Plan <a id="art-50"></a>
 
 16
 
@@ -587,7 +585,7 @@ Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen n
 
 <sup>2</sup> Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung und legen die maximal zulässigen Abweichungen von den für dieses Gebiet geltenden Zonenvorschriften fest.
 
-#### § 51 Gebiete für neue Verkaufseinheiten <a id="art-51"></a>
+##### § 51 Gebiete für neue Verkaufseinheiten <a id="art-51"></a>
 
 <sup>1</sup> Neue Verkaufseinheiten für Waren des täglichen und periodischen Bedarfs bis zu 1000m[^art_51-1] Nettoladenfläche sind in den Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen zulässig.
 
@@ -598,7 +596,7 @@ Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen n
 [^art_51-1]: Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 [^art_51-2]: Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-#### § 52 Musterreglemente <a id="art-52"></a>
+##### § 52 Musterreglemente <a id="art-52"></a>
 
 Der Regierungsrat erstellt Musterreglemente für die Nutzungs- und Erschliessungsplanung, wobei u.a. Darstellungen, Definitionen und Berechnungsweisen in der Verordnung festgelegt werden.
 
@@ -1587,11 +1585,14 @@ erfordern, kann die Gebühr angemessen erhöht werden.
 
 #### § 136 Strafen <a id="art-136"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bis zu 50'000 Fr. bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bestraft.[^art_136-1]
 
-<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht und überdies auf Haft erkannt werden.
+<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.[^art_136-2]
 
 <sup>3</sup> Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
+
+[^art_136-1]: Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
+[^art_136-2]: Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.
 
 #### § 137 Einstellung der Bauarbeiten und Benützungsverbot <a id="art-137"></a>
 
@@ -1607,11 +1608,9 @@ erfordern, kann die Gebühr angemessen erhöht werden.
 
 <sup>2</sup> Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
 
-<sup>3</sup> Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an.
+<sup>3</sup> Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an. 45
 
-<sup>4</sup> Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne 45
-
-Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das allen anderen Pfandrechten vorgeht.
+Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das allen anderen Pfandrechten vorgeht.
 
 ## Siebenter Teil: Übergangs- und Schlussbestimmungen
 

@@ -3,12 +3,36 @@ canton: "BL"
 nr: "191"
 title: "Kirchengesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/191"
-version_date: "2004-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1950-04-03"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Erlasstitel Kirchengesetz
+
+SGS-Nr. 191
+
+GS-Nr. 20.131
+
+Erlassdatum 3. April 1950
+
+In Kraft seit 1. Januar 1951
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 02.11.2006 | 36.6 | 01.01.2007 | LRV 2006-163 |
+| 08.06.2006 | 35.997 | 01.01.2007 |
+| 05.06.2003 | 34.1330 | 01.01.2004 | LRV 2001-309 |
+| 13.12.2000 | 34.44 | 01.01.2001 | LRV 2000-153 |
+| 09.03.1989 | 30.77 | 01.01.1991 |
 
 1
 
@@ -18,11 +42,12 @@ Vom 3. April 1950[^preamble-1]
 
 GS 20.131
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 136–142 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2], beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 136–142 der
+
+<sup>3</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
 [^kirchengesetz1-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
 [^preamble-1]: In der Volksabstimmung vom 25. Juni 1950 angenommen.
-[^preamble-2]: GS 29.276, SGS 100
 
 ## Allgemeine Bestimmungen[^allgemeine_bestimmungen4-1]
 
@@ -42,9 +67,17 @@ Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 136–142 der V
 
 ### § 1a[^art_1a-1] <a id="art-1a"></a>
 
-<sup>1</sup> Privatrechtliche Religionsgemeinschaften können die kantonale Anerkennung erlangen, wenn sie a. ein christliches oder jüdisches Glaubensbekenntnis vertreten; b. in der Schweiz während mehr als zwanzig Jahren im Einklang mit der Rechtsordnung gewirkt haben; c. die Rechtsordnung, insbesondere die Glaubens- und Gewissensfreiheit Andersgläubiger, respektieren; d. nachweisen, dass die Mehrheit der stimmenden Angehörigen ihrer Ordnung zugestimmt hat.
+<sup>1</sup> Privatrechtliche Religionsgemeinschaften können die kantonale Anerkennung erlangen, wenn sie
 
-<sup>2</sup> Ein Rechtsanspruch auf kantonale Anerkennung besteht nicht. 2
+a. ein christliches oder jüdisches Glaubensbekenntnis vertreten;
+
+b. in der Schweiz während mehr als zwanzig Jahren im Einklang mit der Rechtsordnung gewirkt haben;
+
+c. die Rechtsordnung, insbesondere die Glaubens- und Gewissensfreiheit Andersgläubiger, respektieren;
+
+d. nachweisen, dass die Mehrheit der stimmenden Angehörigen ihrer Ordnung zugestimmt hat.
+
+<sup>2</sup> Ein Rechtsanspruch auf kantonale Anerkennung besteht nicht.
 
 [^art_1a-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
 
@@ -82,9 +115,9 @@ Jede Landeskirche stellt ihre Verfassung und ihre Ordnung selbständig auf und b
 
 ### § 3 <a id="art-3"></a>
 
-<sup>1</sup> Jeder Kantonseinwohner gehört der Landeskirche seiner Konfession an, sofern 3
+<sup>1</sup> Jeder Kantonseinwohner gehört der Landeskirche seiner Konfession an, sofern er nicht durch schriftliche Erklärung seine Nichtzugehörigkeit oder seinen Austritt 3
 
-er nicht durch schriftliche Erklärung seine Nichtzugehörigkeit oder seinen Austritt erklärt. Diese Erklärung kann sich auch auf seine Kinder unter sechzehn Jahren beziehen. Der Regierungsrat ordnet das Verfahren.[^art_3-1]
+erklärt. Diese Erklärung kann sich auch auf seine Kinder unter sechzehn Jahren beziehen. Der Regierungsrat ordnet das Verfahren.[^art_3-1]
 
 <sup>2</sup> Die Landeskirchen können in ihren Verfassungen auch den Frauen und den Ausländern das Stimmrecht gewähren.
 
@@ -116,13 +149,21 @@ Um die Wahlfähigkeit zu erhalten, haben sich die Pfarrer über eine Maturitäts
 
 [^art_7-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
 
-## III. Finanzen[^iii_finanzen1-1]
+## Finanzen[^finanzen1-1]
 
-[^iii_finanzen1-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
+[^finanzen1-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
+
+## III.
 
 ### § 8[^art_8-1] <a id="art-8"></a>
 
-Die finanziellen Bedürfnisse der Landeskirchen und ihrer Kirchgemeinden werden insbesondere gedeckt durch: a. Kirchensteuern der natürlichen Personen, b. Kirchensteuern der juristischen Personen, c. Beiträge des Kantons.
+Die finanziellen Bedürfnisse der Landeskirchen und ihrer Kirchgemeinden werden insbesondere gedeckt durch:
+
+a. Kirchensteuern der natürlichen Personen,
+
+b. Kirchensteuern der juristischen Personen,
+
+c. Beiträge des Kantons.
 
 [^art_8-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
 
@@ -132,22 +173,21 @@ Die finanziellen Bedürfnisse der Landeskirchen und ihrer Kirchgemeinden werden 
 
 <sup>2</sup> Massgebend für die Veranlagung sind die Steuerfaktoren gemäss Staats- und Gemeindesteuereinschätzung. Die Kirchgemeindeversammlung legt das Steuermass im Rahmen der Kirchenverfassung anlässlich der Beratung des Voranschlages jährlich fest.
 
-<sup>3</sup> In Familien gemischter Konfessionszugehörigkeit wird die Kirchensteuer anteilmässig erhoben. Nehmen Konfessionslose oder Angehörige einer anderen Konfession die Dienste einer Landeskirche oder anerkannten Religionsgemeinschaft in Anspruch, so kann eine Gebühr erhoben werden.
+<sup>3</sup> In Familien und in eingetragenen Partnerschaften gemischter Konfessionszugehörigkeit wird die Kirchensteuer anteilmässig erhoben[^art_8a-2]. Nehmen Konfessionslose oder Angehörige einer anderen Konfession die Dienste einer Landeskirche oder anerkannten Religionsgemeinschaft in Anspruch, so kann eine Gebühr erhoben werden.
 
 <sup>4</sup> Die Einwohnergemeinden liefern den Kirchgemeinden die für den Bezug der Kirchensteuern benötigten Angaben der Steuereinschätzung der betreffenden Konfessionsangehörigen unter Wahrung der Normen des Datenschutzes. Die Kirchensteuer natürlicher Personen wird auf Wunsch der Kirchgemeinden durch die Einwohnergemeinden gegen Entschädigung eingezogen.
 
-<sup>5</sup> Bei Konfessionsangehörigen, die im Steuerjahr zugezogen oder kirchensteuerpflichtig geworden sind, zieht die Einwohnergemeinde die Kirchensteuer für das ganze Jahr ein. Bei ehemaligen Konfessionsangehörigen, die am Ende des Steuerjahres keiner Landeskirche mehr angehören, zieht sie die Kirchensteuer nicht ein.[^art_8a-2]
+<sup>5</sup> Bei Konfessionsangehörigen, die im Steuerjahr zugezogen oder kirchensteuerpflichtig geworden sind, zieht die Einwohnergemeinde die Kirchensteuer für das ganze Jahr ein. Bei ehemaligen Konfessionsangehörigen, die am Ende des Steuerjahres keiner Landeskirche mehr angehören, zieht sie die Kirchensteuer nicht ein.[^art_8a-3]
 
 [^art_8a-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
-[^art_8a-2]: Ergänzung vom 13. Dezember 2000 (GS 34.44), in Kraft seit 1. Januar 2001.
+[^art_8a-2]: Fassung vom 2. November 2006 (GS 36.6), in Kraft seit 1. Januar 2007.
+[^art_8a-3]: Ergänzung vom 13. Dezember 2000 (GS 34.44), in Kraft seit 1. Januar 2001.
 
 ### § 8b[^art_8b-1] <a id="art-8b"></a>
 
-<sup>1</sup> Der Kanton erhebt von den steuerpflichtigen juristischen Personen eine Kirchensteuer von fünf Prozent des Staatssteuerbetrages zugunsten der Landeskirchen.
+<sup>1</sup> Der Kanton erhebt von den steuerpflichtigen juristischen Personen eine Kirchensteuer von fünf Prozent des Staatssteuerbetrages zugunsten der Landeskirchen. 5
 
-<sup>2</sup> Der Kanton erhebt diese Steuer zusammen mit der Staatssteuer und verteilt den 5
-
-Ertrag an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder.
+Der Kanton erhebt diese Steuer zusammen mit der Staatssteuer und verteilt den Ertrag an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder.
 
 <sup>3</sup> Massgebend sind die Zahlen der kantonalen Bevölkerungsstatistik per Ende September des der Auszahlung vorangehenden Jahres.
 
@@ -179,15 +219,29 @@ Der Kanton kann an die Landeskirchen zusätzliche Beiträge für besondere kirch
 
 <sup>1</sup> Die Kirchen verwalten ihr Vermögen selbständig unter der Oberaufsicht des Regierungsrates. Das Kirchenvermögen darf zu keinen anderen Zwecken als denjenigen, die die betreffende Kirche verfolgt, verwendet werden.
 
-<sup>2</sup> Das "Kirchen- und Schulgut" wird in eine Stiftung zu Gunsten der reformierten Landeskirche umgewandelt und weiterhin vom Staate verwaltet. Es darf seiner Zweckbestimmung nicht entfremdet werden.
+<sup>2</sup> Unter dem Namen "Stiftung Kirchengut" (kurz: Stiftung) bildet das "Kirchen- und Schulgut" zu Gunsten der Evangelisch-reformierten Landeskirche eine öffentlichrechtliche Stiftung mit eigener Rechtspersönlichkeit sowie mit Sitz in Liestal.[^art_9-1]
 
-<sup>3</sup> [^art_9-1] Der Landrat regelt im Dekret die Verwaltung der Stiftung Kirchen- und Schulgut sowie deren Beziehungen zu den Kirchgemeinden der Evangelisch-reformierten Landeskirche.
+<sup>3</sup> [^art_9-2] Die Stiftung hat zum Zweck,
 
-[^art_9-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
+a. ihre Kirchen, Pfarrhäuser und Nebengebäude mit den zugehörigen Arealen (kurz: Gebäude und Areale) dauernd und in gutem Zustand zu erhalten und sie den Evangelisch-reformierten Kirchgemeinden am Ort (kurz: Kirchgemeinden) gegen Entgelt zur Verfügung zu stellen;
+
+b. ihre übrigen Vermögensbestandteile nach kaufmännischen Grundsätzen zu bewirtschaften. 6
+
+<sup>4</sup> [^art_9-3] Der Landrat regelt im Dekret:
+
+a. die Stiftungsorganisation und die Stiftungsaufsicht;
+
+b. Übernahme, Nutzung und Unterhalt der Gebäude und Areale durch die Kirchgemeinden sowie das Entgelt;
+
+c. die Voraussetzungen für den Verkauf der Pfarrhäuser an die Kirchgemeinden sowie die Kommission für die endgültige Festlegung des Kaufpreises,
+
+d. die Nutzung des Stiftungseigentums durch die Einwohnergemeinden für den Friedhof.
+
+[^art_9-1]: Fassung vom 8. Juni 2006 (GS 35.997), in Kraft seit 1. Januar 2007.
+[^art_9-2]: Fassung vom 8. Juni 2006 (GS 35.997), in Kraft seit 1. Januar 2007.
+[^art_9-3]: Ergänzung vom 8. Juni 2006 (GS 35.997), in Kraft seit 1. Januar 2007.
 
 ### § 10[^art_10-1] <a id="art-10"></a>
-
-6
 
 [^art_10-1]: Aufgehoben am 9. März 1989 (GS 30.77), mit Wirkung ab 1. Januar 1991.
 
@@ -213,13 +267,15 @@ In bezug auf die Erteilung des Religionsunterrichtes an den öffentlichen Schule
 
 ### § 14[^art_14-1] <a id="art-14"></a>
 
-Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrerinnen und Religionslehrer nach Anhören der betreffenden Landeskirche.
+Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrerinnen und Religionslehrer nach Anhören der betreffenden Landeskirche. 7
 
 [^art_14-1]: Fassung vom 5. Juni 2003 (GS 34.1330), in Kraft seit 1. Januar 2004.
 
-## IV. Übergangsbestimmungen[^iv_übergangsbestimmungen4-1]
+## Übergangsbestimmungen[^übergangsbestimmungen1-1]
 
-[^iv_übergangsbestimmungen4-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
+[^übergangsbestimmungen1-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
+
+## IV.
 
 ### § 15 <a id="art-15"></a>
 
@@ -231,8 +287,6 @@ Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrerinnen und Reli
 [^art_15-2]: Aufgehoben am 9. März 1989 (GS 30.77), mit Wirkung ab 1. Januar 1991.
 
 ### § 16[^art_16-1] <a id="art-16"></a>
-
-7
 
 Zur Äufnung innerkirchlicher Ausgleichsfonds leistet der Kanton während dreier Jahre seit Inkrafttreten dieser Gesetzesänderung[^art_16-2] auch ausserordentliche Beiträge. Sie betragen einen Zehntel der ordentlichen Beiträge.
 
@@ -251,3 +305,5 @@ Nach altem Recht beschlossene Beiträge der Einwohnergemeinden an Investitionsau
 
 [^art_18-1]: Fassung vom 9. März 1989 (GS 30.77), in Kraft seit 1. Januar 1991.
 [^art_18-2]: Änderung vom 9. März 1989, GS 30.77.
+
+<sup>3</sup> GS 29.276, SGS 100

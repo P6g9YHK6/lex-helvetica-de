@@ -3,25 +3,49 @@ canton: "BL"
 nr: "334"
 title: "Gesetz über die Erbschafts- und die Schenkungssteuer"
 link: "https://bl.clex.ch/app/de/texts_of_law/334"
-version_date: "2003-08-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1980-01-07"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+# Erlasstitel Gesetz über die Erbschafts- und die Schenkungssteuer
+
+SGS-Nr. 334
+
+GS-Nr. 27.476
+
+Erlassdatum 7. Januar 1980
+
+In Kraft seit 1. Julli 1980
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 02.11.2006 | 36.8 | 01.01.2007 | LRV 2006-163 |
+| 05.06.2003 | 34.1130 | 01.08.2003 | LRV 2002-223 |
+| 18.05.2000 | 33.1353 | 01.01.2001 | LRV 1999-025 |
+| 08.01.1998 | 33.335 | 01.01.1999 | LRV 1993-308 |
+| 25.06.1986 | 29.325 | 01.01.1987 | LRV 1985-136 |
+
 1
 
-# Gesetz über die Erbschafts- und die Schenkungssteuer[^preamble-1]
+## Gesetz über die Erbschafts- und die Schenkungssteuer[^gesetz-1]
 
-Vom 7. Januar 1980[^preamble-2]
+Vom 7. Januar 1980[^gesetz-2]
 
 GS 27.476
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
-[^preamble-1]: In der Fassung vom 25. Juni 1986 (GS 29.325), in der Volksabstimmung vom 28. September 1986 angenommen, in Kraft seit 1. Januar 1987.
-[^preamble-2]: In der Volksabstimmung vom 8. Juni 1980 angenommen.
+[^gesetz-1]: In der Fassung vom 25. Juni 1986 (GS 29.325), in der Volksabstimmung vom 28. September 1986 angenommen, in Kraft seit 1. Januar 1987.
+[^gesetz-2]: In der Volksabstimmung vom 8. Juni 1980 angenommen.
 
 ## A. Gegenstand der Steuer
 
@@ -33,31 +57,27 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 <sup>3</sup> Vermögensanfälle von im Kanton gelegenen Grundstücken unterliegen der Erbschaftssteuer unabhängig davon, wo der Anfall stattgefunden hat.
 
-## II. Schenkungssteuer – 1. Begriff der Schenkung
-
-### § 2 <a id="art-2"></a>
+### § 2 II. Schenkungssteuer – 1. Begriff der Schenkung <a id="art-2"></a>
 
 <sup>1</sup> Als Schenkung im Sinne dieses Gesetzes gelten jede freiwillige und unentgeltliche Zuwendung von Geld, Sachen oder Rechten irgendwelcher Art mit Einschluss des Erbauskaufes (Artikel 495 ZGB) und der Stiftung (Artikel 80 ff. ZGB) sowie der schenkungsweise Erlass von Verbindlichkeiten.
 
 <sup>2</sup> Der Vorempfang auf Rechnung künftiger Erbschaft ist der Schenkung gleichgestellt.
 
-<sup>3</sup> Steht bei einem entgeltlichen Rechtsgeschäft die eine Leistung in einem offenbaren Missverhältnis zur Gegenleistung, so wird der durch die Gegenleistung nicht gedeckte Wert einer Schenkung gleichgestellt. 2
+<sup>3</sup> Steht bei einem entgeltlichen Rechtsgeschäft die eine Leistung in einem offenbaren Missverhältnis zur Gegenleistung, so wird der durch die Gegenleistung nicht gedeckte Wert einer Schenkung gleichgestellt.
 
-### 2. Geltungsbereich
-
-#### § 3 <a id="art-3"></a>
+### § 3 2. Geltungsbereich <a id="art-3"></a>
 
 <sup>1</sup> Der Schenkungssteuer unterliegt jeder schenkungsweise Erwerb von Grundstücken, die im Gebiete des Kantons gelegen sind.
 
 <sup>2</sup> Der Erwerb beweglichen Vermögens unterliegt der Schenkungssteuer, sofern der Schenker zur Zeit der Schenkung Wohnsitz oder Aufenthalt gemäss den Artikeln 23–26 ZGB im Kanton hatte.
 
+### 1
+
 #### § 4 III. Gemeinsame Bestimmungen <a id="art-4"></a>
 
-<sup>1</sup> Für den Begriff des Grundstückes gilt § 69 des Steuer- und Finanzgesetzes[^art_4-1].
+<sup>1</sup> Für den Begriff des Grundstückes gilt § 69 des Steuer- und Finanzgesetzes .
 
 <sup>2</sup> Bei Beerbung einer im Kanton als verschollen erklärten Person gilt als letzter Wohnsitz des Erblassers der Sitz der Vormundschaftsbehörde, welche das Vermögen des Verschollenen verwaltet.
-
-[^art_4-1]: GS 25.427, SGS 331
 
 #### § 5 IV. Besondere Fälle – 1. Nutzniessung <a id="art-5"></a>
 
@@ -75,17 +95,15 @@ Versicherungsleistungen unterliegen der Erbschafts- und Schenkungssteuer, sofern
 
 <sup>2</sup> Erwirbt der Vorerbe infolge Wegfalles des Nacherben den Nachlass endgültig, so entrichtet er dafür die ordentliche Erbschaftssteuer. Dabei sind ihm die bereits entrichteten Steuern für Erträge künftiger Jahre anzurechnen.
 
-<sup>3</sup> Der Nacherbe versteuert den Nachlass, wie er ihn am Tag des Übergangs 3
+<sup>3</sup> Der Nacherbe versteuert den Nachlass, wie er ihn am Tag des Übergangs
 
 vom Vorerben antritt.
 
-<sup>4</sup> Bei Nacherbeneinsetzung auf den Überrest entrichten der Vorerbe und, sofern er zur Erbfolge gelangt, der Nacherbe die ordentliche Erbschaftssteuer, berechnet auf den zutreffenden Stichtag.
+<sup>4</sup> Bei Nacherbeneinsetzung auf den Überrest entrichten der Vorerbe und, sofern er zur Erbfolge gelangt, der Nacherbe die ordentliche Erbschaftssteuer, berechnet auf den zutreffenden Stichtag. 3
 
 ## B. Steuerpflicht
 
-## I. Grundsatz
-
-### § 8 <a id="art-8"></a>
+### § 8 I. Grundsatz <a id="art-8"></a>
 
 <sup>1</sup> Steuerpflichtig ist derjenige, welcher gemäss den §§ 1, 2, 6 und 7 Vermögen erwirbt.
 
@@ -93,11 +111,21 @@ vom Vorerben antritt.
 
 ### § 9 II. Ausnahmen <a id="art-9"></a>
 
-Von der Erbschafts- und der Schenkungssteuer sind befreit: a. die in den §§ 15 und 16 des Steuer- und Finanzgesetzes[^art_9-1] aufgeführten Personen, Körperschaften und Anstalten sowie juristische Personen, die ideelle Zwecke verfolgen.[^art_9-2] b. Ehegatten und direkte Nachkommen des Erblassers oder Schenkers;[^art_9-3] c. Genugtuungsleistungen; d. Zuwendungen zur Abwehr von Konkurs oder Pfändung; e. Zuwendungen zum Unterhalt und zur Ausbildung in Erfüllung einer gesetzlichen Pflicht.
+Von der Erbschafts- und der Schenkungssteuer sind befreit:
+
+a. die in den §§ 15 und 16 des Steuer- und Finanzgesetzes[^art_9-1] aufgeführten Personen, Körperschaften und Anstalten sowie juristische Personen, die ideelle Zwecke verfolgen.[^art_9-2]
+
+b.[^art_9-3] Ehegatten und direkte Nachkommen sowie die eingetragene Partnerin oder der eingetragene Partner des Erblassers oder Schenkers;
+
+c. Genugtuungsleistungen;
+
+d. Zuwendungen zur Abwehr von Konkurs oder Pfändung;
+
+e. Zuwendungen zum Unterhalt und zur Ausbildung in Erfüllung einer gesetzlichen Pflicht.
 
 [^art_9-1]: GS 25.427, SGS 331
 [^art_9-2]: Fassung vom 18. Mai 2000 (GS 33.1353), in Kraft seit 1. Januar 2001.
-[^art_9-3]: Fassung vom 19. Oktober 2000 (GS 34.64), in Kraft seit 5. März 2001 (am 4. März 2001 angenommene Volksinitiative).
+[^art_9-3]: Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
 
 ### § 10 III. Haftung – 1. Erbschaftssteuer <a id="art-10"></a>
 
@@ -105,55 +133,65 @@ Von der Erbschafts- und der Schenkungssteuer sind befreit: a. die in den §§ 15
 
 <sup>2</sup> Die auf Vermächtnisse entfallende Steuer ist von den Erben zulasten der Vermächtnisse zu entrichten.
 
-### 2. Schenkungssteuer
-
-#### § 11 <a id="art-11"></a>
+### § 11 2. Schenkungssteuer <a id="art-11"></a>
 
 <sup>1</sup> Für die Schenkungssteuer haftet der Schenker solidarisch mit dem Beschenkten.
 
-<sup>2</sup> Erfolgt eine Schenkung an mehrere Personen gemeinsam, so haftet jede nur 4
+<sup>2</sup> Erfolgt eine Schenkung an mehrere Personen gemeinsam, so haftet jede nur für die Steuer des auf sie entfallenden Anteils.
 
-für die Steuer des auf sie entfallenden Anteils. [^art_11-1] Besondere Abmachungen unter den Beschenkten sowie Verfügungen des Schenkers haben keinen Einfluss auf die Steuerpflicht, ihren Umfang und ihre Verteilung.
-
-[^art_11-1]: Heute: § 135 Absätze 5 und 6 des Steuer- und Finanzgesetzes.
+<sup>3</sup> Besondere Abmachungen unter den Beschenkten sowie Verfügungen des Schenkers haben keinen Einfluss auf die Steuerpflicht, ihren Umfang und ihre Verteilung. 4
 
 ## C. Steuersatz
 
-## Formeln, Steuerklassen
+### § 12 Formeln, Steuerklassen <a id="art-12"></a>
 
-### § 12 <a id="art-12"></a>
+<sup>1</sup> Der Steuersatz der Erbschafts- und der Schenkungssteuer beträgt in Prozenten:
 
-<sup>1</sup> Der Steuersatz der Erbschafts- und der Schenkungssteuer beträgt in Pro-zenten: a.[^art_12-1] für Nachkommen des Erblassers oder Schenkers (0,055 x Vermögensanfall in Franken) – 550 Fr. ______________________________________ x 100; Vermögensanfall in Franken + 100'000 Fr. b. für Eltern und Stiefkinder (0,11 x Vermögensanfall in Franken) + 800 Fr. _____________________________________ x 100; Vermögensanfall in Franken + 50'000 Fr. c. für voll- und halbbürtige Geschwister, Grosseltern und Stiefgrosskinder das Eineinhalbfache des Steuersatzes gemäss Buchstabe b; d. für Urgrosseltern, Schwiegerkinder, Schwiegereltern und Stiefeltern das Zweifache des Steuersatzes gemäss Buchstabe b; e. für Onkel und Tante, Neffe und Nichte das Zweieinhalbfache des Steuersatzes gemäss Buchstabe b; f. für Grossonkel und Grosstante, Grossneffe und Grossnichte, Vetter und Base das Dreifache des Steuersatzes gemäss Buchstabe b; g. für alle übrigen Empfänger das Vierfache des Steuersatzes gemäss Buchstabe b.
+...[^art_12-1] a.
+
+b. für Eltern und Stiefkinder
+
+(0,11 x Vermögensanfall in Franken) + 800 Fr. x 100; _____________________________________
+
+Vermögensanfall in Franken + 50'000 Fr.
+
+c. für voll- und halbbürtige Geschwister, Grosseltern und Stiefgrosskinder das Eineinhalbfache des Steuersatzes gemäss Buchstabe b;
+
+d. für Urgrosseltern, Schwiegerkinder, Schwiegereltern und Stiefeltern das Zweifache des Steuersatzes gemäss Buchstabe b;
+
+e. für Onkel und Tante, Neffe und Nichte das Zweieinhalbfache des Steuersatzes gemäss Buchstabe b;
+
+f. für Grossonkel und Grosstante, Grossneffe und Grossnichte, Vetter und Base das Dreifache des Steuersatzes gemäss Buchstabe b;
+
+g. für alle übrigen Empfänger das Vierfache des Steuersatzes gemäss Buchstabe b.
 
 <sup>2</sup> Der gemäss Absatz 1 errechnete Steuerbetrag ist jedoch nach oben begrenzt durch die Differenz zwischen dem Vermögensanfall und dem steuerfreien Betrag von 10'000 Fr.
 
-[^art_12-1]: Faktisch mit der am 4. März 2001 angenommenen Volksinitiative ausser Kraft gesetzt.
+[^art_12-1]: Aufgehoben am 2. November 2006 (GS 36.8), mit Wirkung ab 1. Januar 2007.
 
 ## D. Steuerberechnung
 
 ### § 13 I. Grundsatz <a id="art-13"></a>
 
-<sup>1</sup> Die Steuer wird auf dem vom Steuerpflichtigen erworbenen reinen Vermögen 5
+<sup>1</sup> Die Steuer wird auf dem vom Steuerpflichtigen erworbenen reinen Vermögen erhoben.
 
-erhoben.
+<sup>2</sup> Steuerfrei sind:
 
-<sup>2</sup> Steuerfrei sind: a. Heiratsausstattungen bis 15 000 Fr.; b. bei Erwerb von Todes wegen durch Nachkommen, Eltern und Geschwister, welche mit dem Erblasser im gemeinsamen Haushalt gelebt haben, der von diesen Personen übernommene Hausrat.
+a. Heiratsausstattungen bis 15 000 Fr.;
+
+b. bei Erwerb von Todes wegen durch Nachkommen, Eltern und Geschwister, welche mit dem Erblasser im gemeinsamen Haushalt gelebt haben, der von diesen Personen übernommene Hausrat.
 
 <sup>3</sup> Der Vermögensanfall bis zu 10 000 Fr. wird nicht besteuert.
 
 ### § 14 II. Wiederholte Vermögensübergänge <a id="art-14"></a>
 
-Wiederholte Vermögensübergänge vom gleichen Schenker bzw. Erblasser an denselben Empfänger sind zusammenzurechnen, soweit sie nicht mehr als 10 Jahre auseinander liegen.
+Wiederholte Vermögensübergänge vom gleichen Schenker bzw. Erblasser an denselben Empfänger sind zusammenzurechnen, soweit sie nicht mehr als 10 Jahre auseinander liegen. 5
 
-## III. Bewertung – 1. Grundsatz
-
-### § 15 <a id="art-15"></a>
+### § 15 III. Bewertung – 1. Grundsatz <a id="art-15"></a>
 
 Die steuerbaren Zuwendungen werden, sofern die nachfolgenden Bestimmungen nichts Abweichendes vorschreiben, zum Verkehrswert im Zeitpunkt des Vermögensüberganges bewertet.
 
-### 2. Landwirtschaftliche Grundstücke
-
-#### § 16[^art_16-1] <a id="art-16"></a>
+### § 16[^art_16-1] 2. Landwirtschaftliche Grundstücke <a id="art-16"></a>
 
 <sup>1</sup> Landwirtschaftlich genutzte Grundstücke einschliesslich der erforderlichen Gebäude werden zum Ertragswert bewertet, wenn diese Nutzung nach dem Vermögensübergang fortbesteht.
 
@@ -163,11 +201,11 @@ Die steuerbaren Zuwendungen werden, sofern die nachfolgenden Bestimmungen nichts
 
 [^art_16-1]: Fassung vom 25. Juni 1986 (GS 29.325), in Kraft seit 1. Januar 1987.
 
-#### § 17 3. Richtlinien <a id="art-17"></a>
+### § 17 3. Richtlinien <a id="art-17"></a>
 
-Ober die Bemessung des Verkehrswertes der Grundstücke erlässt der Regierungsrat Richtlinien. Darin sind insbesondere die sich bei einer späteren Veräusserung ergebende Grundstückgewinn- und Handänderungssteuer zu berücksichtigen und bei der Bewertung in Abzug zu bringen. 6
+Ober die Bemessung des Verkehrswertes der Grundstücke erlässt der Regierungsrat Richtlinien. Darin sind insbesondere die sich bei einer späteren Veräusserung ergebende Grundstückgewinn- und Handänderungssteuer zu berücksichtigen und bei der Bewertung in Abzug zu bringen.
 
-## Veranlagung E.
+## E. Veranlagung
 
 ### § 18 I. Grundsatz <a id="art-18"></a>
 
@@ -181,31 +219,27 @@ Ober die Bemessung des Verkehrswertes der Grundstücke erlässt der Regierungsra
 
 ### § 19 II. Eröffnung, Rechtsmittel <a id="art-19"></a>
 
-<sup>1</sup> Die Veranlagung ist dem Steuerpflichtigen gemäss § 119 des Steuer- und Finanzgesetzes[^art_19-1] zu eröffnen.
+<sup>1</sup> Die Veranlagung ist dem Steuerpflichtigen gemäss § 119 des Steuer- und Finanzgesetzes[^art_19-1] zu eröffnen. 6
 
-<sup>2</sup> Gegen die Veranlagung können die Rechtsmittel gemäss den §§ 122–134 des Steuer- und Finanzgesetzes[^art_19-2] ergriffen werden.
+Gegen die Veranlagung können die Rechtsmittel gemäss den §§ 122–134 des Steuer- und Finanzgesetzes[^art_19-2] ergriffen werden.
 
 [^art_19-1]: SGS 331, GS 25.427
 [^art_19-2]: SGS 331, GS 25.427
 
 ## F. Steuerbezug
 
-## I. Fälligkeit, Zinsen
-
-### § 20 <a id="art-20"></a>
+### § 20 I. Fälligkeit, Zinsen <a id="art-20"></a>
 
 <sup>1</sup> Die Erbschafts- und die Schenkungssteuer sind 30 Tage nach Eröffnung der Veranlagung, spätestens aber, sofern eine provisorische Steuerrechnung ergeht, nach 12 Monaten seit dem Tode des Erblassers oder seit der Schenkung zur Zahlung fällig. Vom Eintritt der Fälligkeit an wird ein Verzugszins gemäss § 135 Absatz 1[^art_20-1] des Steuer- und Finanzgesetzes[^art_20-2] erhoben.
 
 <sup>2</sup> Ist die Veranlagung der Steuer innert 11 Monaten seit dem Tode des Erblassers oder seit der Schenkung nicht möglich, so hat die Steuerverwaltung den Steuerpflichtigen mit einer provisorischen Steuerrechnung zur Bezahlung des mutmasslichen Steuerbetrages aufzufordern und ihn auf die Folgen des Verzuges im Falle der Nichtbezahlung aufmerksam zu machen.
 
-<sup>3</sup> Ergibt die Veranlagung einen niedrigeren Betrag als die provisorische Rechnung, so wird der zuviel bezahlte Betrag mit Zins zurückvergütet. Ergibt sie 7
-
-einen höheren Steuerbetrag, so ist der noch geschuldete Betrag mit Zins vom Fälligkeitstermin an nachzubezahlen.
+<sup>3</sup> Ergibt die Veranlagung einen niedrigeren Betrag als die provisorische Rechnung, so wird der zuviel bezahlte Betrag mit Zins zurückvergütet. Ergibt sie einen höheren Steuerbetrag, so ist der noch geschuldete Betrag mit Zins vom Fälligkeitstermin an nachzubezahlen.
 
 [^art_20-1]: Heute: § 135 Absätze 5 und 6 des Steuer- und Finanzgesetzes.
 [^art_20-2]: GS 25.427, SGS 331
 
-### § 20<sup>bis</sup> [^art_20-3] Ia. Rückerstattung bei Änderung der Nutzungsplanung <a id="art-20bis"></a>
+### § 20 <sup>bis</sup> [^art_20-3] Ia. Rückerstattung bei Änderung der Nutzungsplanung <a id="art-20bis"></a>
 
 <sup>1</sup> Werden durch Änderung der Nutzungsplanung Parzellen aus der Bauzone entlassen, haben die Grundeigentümerinnen und Grundeigentümer Anspruch auf Rückerstattung der von ihnen zuviel bezahlten Steuer.
 
@@ -215,10 +249,11 @@ einen höheren Steuerbetrag, so ist der noch geschuldete Betrag mit Zins vom Fä
 
 <sup>4</sup> Ist die Planungsmassnahme vor Inkrafttreten des kantonalen Raumplanungs- und Baugesetzes rechtskräftig geworden, kann die Rückerstattung beansprucht werden, sofern die Steuer innerhalb von zehn Jahren vor Inkrafttreten des kantonalen Raumplanungs- und Baugesetzes rechtskräftig veranlagt wurde.
 
-<sup>5</sup> Der Anspruch auf Rückerstattung verwirkt nach Ablauf von zwei Jahren ab Rechtskraft der Planungsmassnahme (Absatz 3) bzw. ab Inkrafttreten des kantonalen Raumplanungs- und Baugesetzes vom 8. Januar 1998[^art_20-4].
+<sup>5</sup> Der Anspruch auf Rückerstattung verwirkt nach Ablauf von zwei Jahren ab Rechtskraft der Planungsmassnahme (Absatz 3) bzw. ab Inkrafttreten des kan-
+
+<sup>5</sup> tonalen Raumplanungs- und Baugesetzes vom 8. Januar 1998 . 7
 
 [^art_20-3]: Ergänzung vom 8. Januar 1998 (GS 33.335), in Kraft seit 1. Januar 1999.
-[^art_20-4]: GS 20.169, SGS 410
 
 ### § 21 II. Steuereinzug <a id="art-21"></a>
 
@@ -232,38 +267,38 @@ einen höheren Steuerbetrag, so ist der noch geschuldete Betrag mit Zins vom Fä
 
 ### § 23 IV. Gesetzliches Pfandrecht <a id="art-23"></a>
 
-Befinden sich unter den Nachlassaktiven oder den geschenkten Vermögenswerten im Kanton gelegene Grundstücke, so steht dem Kanton für den Steuerbetrag ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht zu, das allen andern Pfandrechten vorgeht. 8
+Befinden sich unter den Nachlassaktiven oder den geschenkten Vermögenswerten im Kanton gelegene Grundstücke, so steht dem Kanton für den Steuerbetrag ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht zu, das allen andern Pfandrechten vorgeht.
 
-## Schlussbestimmungen G.
+## G. Schlussbestimmungen
 
-### § 24 I. Anwendung des Steuer- und Finanzgesetzes <a id="art-24"></a>
+### 2
 
-Im weiteren finden die Bestimmungen des Steuer- und Finanzgesetzes[^art_24-1], ausgenommen § 20, unmittelbar oder sinngemäss Anwendung.
+#### § 24 I. Anwendung des Steuer- und Finanzgesetzes <a id="art-24"></a>
 
-[^art_24-1]: GS 25.427, SGS 331
+Im weiteren finden die Bestimmungen des Steuer- und Finanzgesetzes , ausgenommen § 20, unmittelbar oder sinngemäss Anwendung.
 
-### § 25 II. Übergangsbestimmungen <a id="art-25"></a>
+#### § 25 II. Übergangsbestimmungen <a id="art-25"></a>
 
 <sup>1</sup> Für den Vermögenserwerb von Todes wegen und für die Schenkung, welche vor Inkrafttreten dieses Gesetzes erfolgen, gilt materiell und verfahrensmässig das bisherige Recht.
 
 <sup>2</sup> Adoptionen, die vor Inkrafttreten der Bestimmungen des Bundesgesetzes vom 30. Mal 1972 über die Änderung des Schweizerischen Zivilgesetzbuches ausgesprochen worden sind und gemäss Artikel 12 b des Schlusstitels zum ZGB dem neuen Adoptionsrecht nicht unterstellt worden sind, werden in bezug auf die Erbschafts- und die Schenkungssteuer gleichwohl wie neurechtliche Adoptionen behandelt.
 
-### § 26 III. Änderung bisherigen Rechts <a id="art-26"></a>
+#### § 26 III. Änderung bisherigen Rechts <a id="art-26"></a>
 
 Das Fürsorgegesetz vom 6. Mai 1974 wird wie folgt geändert: ...[^art_26-1]
 
 [^art_26-1]: GS 27.482
 
-## IV. Aufhebung bisherigen Rechts
+#### § 27 IV. Aufhebung bisherigen Rechts <a id="art-27"></a>
 
-### § 27 <a id="art-27"></a>
-
-Das Gesetz vom 16. Februar 1920[^art_27-1] über die Erbschafts- und Schenkungssteuer wird aufgehoben.
+Das Gesetz vom 16. Februar 1920[^art_27-1] über die Erbschafts- und Schenkungssteuer wird aufgehoben. 8
 
 [^art_27-1]: GS 16.787
 
-### § 28 V. Inkrafttreten <a id="art-28"></a>
+#### § 28 V. Inkrafttreten <a id="art-28"></a>
 
 Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_28-1]
 
 [^art_28-1]: Durch LRB vom 26. Juni 1980 auf den 1. Juli 1980 in Kraft gesetzt.
+
+<sup>5</sup> GS 20.169, SGS 410

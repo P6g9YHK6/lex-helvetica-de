@@ -4,7 +4,7 @@ nr: "111"
 title: "Gesetz über Niederlassung und Aufenthalt"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "1972-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
@@ -41,13 +41,25 @@ Das Gesuch um Erteilung der Niederlassungsbewilligung ist innert 14 Tagen nach d
 
 ### § 4 Angehörige <a id="art-4"></a>
 
-<sup>1</sup> In die Niederlassungsbewilligung sind eingeschlossen: a. die Ehefrau, sofern sie nicht zum Getrenntleben berechtigt ist 2
+<sup>1</sup> In die Niederlassungsbewilligung sind eingeschlossen: a.[^art_4-1] der Ehegatte oder die Ehegattin, sofern er oder sie nicht zum Getrenntleben berechtigt ist;
+
+bis [^art_4-2] a. der eingetragene Partner oder die eingetragene Partnerin, sofern er oder sie zusammenleben;
 
 b. die im Haushalt lebenden ledigen (minderjährigen und volljährigen) Kinder eines oder beider Elternteile sowie die Adoptivkinder.
 
-<sup>2</sup> Beim Tod des Ehemannes geht die Bewilligung auf die im gleichen Haushalt lebende Ehegattin über. Führen ledige Kinder nach dem Tod ihrer Eltern den gemeinsamen Haushalt fort, so geht die den Eltern ausgestellte Bewilligung auf sie über.
+<sup>2</sup> Beim Tod des Ehegatten oder der Ehegattin geht die Bewilligung auf die im gleichen Haushalt lebende Ehegattin bzw. den im gleichen Haushalt lebenden Ehegatten über . Führen ledige Kinder nach dem Tod ihrer Eltern den gemein-
+
+<sup>3</sup>
+
+samen Haushalt fort, so geht die den Eltern ausgestellte Bewilligung auf sie über.
+
+2 bis [^art_4-3] Beim Tod des eingetragenen Partners oder der eingetragenen Partnerin geht die Bewilligung auf den im gleichen Haushalt lebenden Partner bzw. auf die im gleichen Haushalt lebende Partnerin über.
 
 <sup>3</sup> Angehörige von Niedergelassenen, die aus dem gemeinsamen Haushalt ausscheiden, haben innert Monatsfrist eigene Ausweisschriften zu hinterlegen. Es wird ihnen eine Niederlassungs- oder Aufenthaltsbewilligung ausgestellt.
+
+[^art_4-1]: Fassung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
+[^art_4-2]: Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
+[^art_4-3]: Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
 
 ### § 5 Verweigerung und Entzug <a id="art-5"></a>
 
@@ -61,13 +73,29 @@ Der niedergelassene Schweizerbürger geniesst an seinem Wohnort alle Rechte der 
 
 ### § 7 Aufenthalt <a id="art-7"></a>
 
-<sup>1</sup> Um eine Aufenthaltsbewilligung haben folgende Schweizerbürger nachzusuchen: a. Personen mit vorwiegend kurzfristigen Arbeitsverhältnissen b. Schüler, Studenten und Lehrlinge c. Wochenaufenthalter d. Anstalts- und Heiminsassen unter Vorbehalt der Ausnahmen in Absatz 2 e. minderjährige Kost- und Pflegekinder, sofern das Pflegeverhältnis bloss vorübergehender Natur ist f. Bevormundete am tatsächlichen Wohnort.
+<sup>1</sup> Um eine Aufenthaltsbewilligung haben folgende Schweizerbürger nachzusuchen:
 
-<sup>2</sup> Von der Pflicht zur Einholung einer Aufenthaltsbewilligung sind befreit: a. Insassen von Spitälern, Erholungs- und Kinderheimen b. Zwangsaufenthalter in Anstalten c. Personen mit bloss kurzfristigem Verweilen (Ferien, Besuche und dergleichen).
+a. Personen mit vorwiegend kurzfristigen Arbeitsverhältnissen
 
-<sup>3</sup> Dauert der Aufenthalt der unter Absatz 2 lit. c. genannten Personen länger als 3
+b. Schüler, Studenten und Lehrlinge
 
-drei Monate, so ist um eine Aufenthaltsbewilligung nachzusuchen.
+c. Wochenaufenthalter 3
+
+d. Anstalts- und Heiminsassen unter Vorbehalt der Ausnahmen in Absatz 2
+
+e. minderjährige Kost- und Pflegekinder, sofern das Pflegeverhältnis bloss vorübergehender Natur ist
+
+f. Bevormundete am tatsächlichen Wohnort.
+
+<sup>2</sup> Von der Pflicht zur Einholung einer Aufenthaltsbewilligung sind befreit:
+
+a. Insassen von Spitälern, Erholungs- und Kinderheimen
+
+b. Zwangsaufenthalter in Anstalten
+
+c. Personen mit bloss kurzfristigem Verweilen (Ferien, Besuche und dergleichen).
+
+<sup>3</sup> Dauert der Aufenthalt der unter Absatz 2 lit. c. genannten Personen länger als drei Monate, so ist um eine Aufenthaltsbewilligung nachzusuchen.
 
 ### § 8 Gesuch <a id="art-8"></a>
 
@@ -91,17 +119,15 @@ Das Gesuch um Bewilligung des Aufenthaltes ist zusammen mit dem Heimatschein, de
 
 ### § 11 Hinterlegung der Ausweisschriften, Bescheinigung <a id="art-11"></a>
 
-<sup>1</sup> Die Ausweisschriften bleiben während der Dauer der Niederlassung oder des Aufenthaltes bei der Gemeindeverwaltung (Gemeindekanzlei) hinterlegt.
+<sup>1</sup> Die Ausweisschriften bleiben während der Dauer der Niederlassung oder des Aufenthaltes bei der Gemeindeverwaltung (Gemeindekanzlei) hinterlegt. 4
 
-<sup>2</sup> Der Niedergelassene oder Aufenthalter erhält über die erteilte Bewilligung eine Bescheinigung, in der die hinterlegten Ausweisschriften aufgeführt sind
+Der Niedergelassene oder Aufenthalter erhält über die erteilte Bewilligung eine Bescheinigung, in der die hinterlegten Ausweisschriften aufgeführt sind
 
 ### § 12 Verbot besonderer Lasten <a id="art-12"></a>
 
 Ein Schweizerbürger darf im Zusammenhang mit seiner Niederlassung oder seinem Aufenthalt mit keiner Bürgschaft und mit keinen anderen besonderen Lasten belegt werden. Die Wohnsitzgemeinde darf ihn überdies nicht höher besteuern als den Gemeindebürger (Artikel 45 der Bundesverfassung)
 
 ### § 13 Erlöschen der Bewilligung <a id="art-13"></a>
-
-4
 
 Die Niederlassungs- oder Aufenthaltsbewilligung erlischt mit der Abmeldung oder mit dem Wegzug aus der Gemeinde ohne Abmeldung, ferner wenn die Ausweisschriften abgelaufen sind.
 
@@ -127,13 +153,15 @@ In den Gemeinden sind Einwohnerregister, unterteilt in Niedergelassene und Aufen
 
 ### § 18[^art_18-1] Strafbestimmung <a id="art-18"></a>
 
-Wer innert der vorgeschriebenen Frist nicht um die Bewilligung zur Niederlassung oder zum Aufenthalt nachsucht, sich nicht abmeldet oder die Anzeige gemäss § 1 Absatz 2, § 14 Absatz 2, § 15 oder § 21 dieses Gesetzes unterlässt, wird vom Gemeinderat gemäss den §§ 81-83 des Gemeindegesetzes mit einer Busse bis zu 5'000 Fr. bestraft.
+Wer innert der vorgeschriebenen Frist nicht um die Bewilligung zur Niederlassung 5
+
+oder zum Aufenthalt nachsucht, sich nicht abmeldet oder die Anzeige gemäss § 1 Absatz 2, § 14 Absatz 2, § 15 oder § 21 dieses Gesetzes unterlässt, wird vom Gemeinderat gemäss den §§ 81-83 des Gemeindegesetzes mit einer Busse bis zu 5'000 Fr. bestraft.
 
 [^art_18-1]: Fassung vom 19. Juni 2003 (GS 34.1223), in Kraft seit 1. Januar 2003.
 
 ### § 19 Verweisung <a id="art-19"></a>
 
-Wer nicht fristgemäss um eine Niederlassungs- oder eine Aufenthaltsbewilligung nachsucht oder sich nach Ablauf letzterer weiter in der Gemeinde aufhält, kann vom Gemeinderat aus der Gemeinde verwiesen werden. 5
+Wer nicht fristgemäss um eine Niederlassungs- oder eine Aufenthaltsbewilligung nachsucht oder sich nach Ablauf letzterer weiter in der Gemeinde aufhält, kann vom Gemeinderat aus der Gemeinde verwiesen werden.
 
 ## 4. Ausländer
 
@@ -155,12 +183,15 @@ Der Regierungsrat erlässt über die Einführung und Anwendung dieses Gesetzes d
 
 ### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die §§ 92–112 des Gesetzes betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881 und § 76 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941.
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die §§ 92–112 des Gesetzes betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881 und § 76 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941. 6
 
 ### § 24 Inkrafttreten <a id="art-24"></a>
 
-Dieses Gesetz tritt nach Annahme durch das Volk[^art_24-1] und der Genehmigung durch den Bundesrat[^art_24-2] auf Beschluss des Landrates in Kraft[^art_24-3].
+Dieses Gesetz tritt nach Annahme durch das Volk[^art_24-1] und der Genehmigung durch
+
+<sup>3</sup> den Bundesrat[^art_24-2] auf Beschluss des Landrates in Kraft .
 
 [^art_24-1]: In der Volksabstimmung vom 4. Juni 1972 angenommen.
 [^art_24-2]: Vom Bundesrat am 16. November 1972 genehmigt.
-[^art_24-3]: Durch LRB vom 26. Juni 1972 auf den 1. Juli 1972 in Kraft gesetzt.
+
+<sup>3</sup> Durch LRB vom 26. Juni 1972 auf den 1. Juli 1972 in Kraft gesetzt.
