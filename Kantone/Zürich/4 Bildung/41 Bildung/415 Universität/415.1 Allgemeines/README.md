@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [415.11](415.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20Z%C3%BCrich%20%28Universit%C3%A4tsgesetz%2C%20UniG%29.md) | Gesetz über die Universität Zürich | Universitätsgesetz, UniG | 2006-01-01 | 2006-01-01 |
+| [415.11](415.11%20Gesetz%20%C3%BCber%20die%20Universit%C3%A4t%20Z%C3%BCrich%20%28Universit%C3%A4tsgesetz%2C%20UniG%29.md) | Gesetz über die Universität Zürich | Universitätsgesetz, UniG | 2006-01-01 | 2007-01-01 |
 | [415.111](415.111%20Universit%C3%A4tsordnung%20der%20Universit%C3%A4t%20Z%C3%BCrich%20%28UniO%29.md) | Universitätsordnung der Universität Zürich | UniO | 2006-01-01 | 2006-01-01 |
 | [415.111.1](415.111.1%20Organisationsreglement%20des%20Universit%C3%A4tsrats.md) | Organisationsreglement des Universitätsrats |  | 1998-10-19 | 1998-10-19 |
 | [415.111.42](415.111.42%20Verordnung%20%C3%BCber%20die%20Parkanlage%20der%20Universit%C3%A4t%20Z%C3%BCrich-Irchel.md) | Verordnung über die Parkanlage der Universität Zürich-Irchel |  | 1988-01-01 | 1988-01-01 |
