@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [422.100](422.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20BBG%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG BBG | 2006-01-01 | 2006-01-01 |
 | [422.110](422.110%20Dekret%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsdekret%29.md) | Dekret über die Berufsbildung | Berufsbildungsdekret | 2006-01-01 | 2006-01-01 |
-| [422.111](422.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Berufsbildungsgesetzgebung%20%28Berufsbildungsverordnung%29.md) | Verordnung über den Vollzug der Berufsbildungsgesetzgebung | Berufsbildungsverordnung | 2006-01-01 | 2006-10-01 |
+| [422.111](422.111%20Verordnung%20%C3%BCber%20den%20Vollzug%20der%20Berufsbildungsgesetzgebung%20%28Berufsbildungsverordnung%29.md) | Verordnung über den Vollzug der Berufsbildungsgesetzgebung | Berufsbildungsverordnung | 2006-01-01 | 2007-01-01 |
 | [422.121](422.121%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20an%20Berufsmittelschulen%20%28V%20Berufsmaturit%C3%A4t%20BMS%29.md) | Verordnung über die Berufsmaturität an Berufsmittelschulen | V Berufsmaturität BMS | 2005-11-01 | 2005-11-01 |
 | [422.125](422.125%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20in%20der%20beruflichen%20Bildung.md) | Verordnung über die Gebühren in der beruflichen Bildung |  | 2005-03-01 | 2005-03-01 |
 | [422.131](422.131%20Verordnung%20%C3%BCber%20die%20Berufsmaturit%C3%A4t%20in%20Berufen%E2%80%A6%20%28V%20Berufsmaturit%C3%A4t%20Gesundheitsbereich%29.md) | Verordnung über die Berufsmaturität in Berufen des Gesundheitsbereichs | V Berufsmaturität Gesundheitsbereich | 2005-11-01 | 2005-11-01 |
