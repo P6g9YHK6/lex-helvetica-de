@@ -4,129 +4,148 @@ nr: "547"
 title: "Gesetz über die öffentlichen Ruhetage"
 short: "Ruhetagsgesetz, RTG"
 link: "https://bl.clex.ch/app/de/texts_of_law/547"
-version_date: "2005-01-31"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2010-06-10"
 in_force_since: "2005-01-31"
 source_format: "pdf"
 ---
 
-1 2
+1
 
-Hohe Feiertage sind folgende Sonn- und anerkannte Feiertage: Karfreitag,
+# Erlasstitel Gesetz über die öffentlichen Ruhetage
 
-# Gesetz
+SGS-Nr.
 
-Ostersonntag, Pfingstsonntag, Bettag und Weihnachtstag.
+## Gesetz
+
+GS-Nr. 24.111
 
 ## über die öffentlichen Ruhetage
 
-## III. Die öffentliche Ruhe
+Erlassdatum 26. September 1968
 
-Vom 26. September 1968
+In Kraft seit 1. Juli 1969 Vom 26. September 1968 > Übersicht Systematische Gesetzessammlung des Kantons BL
 
-### § 5 Öffentliche Ruhe – a. im allgemeinen <a id="art-5"></a>
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), GS 24.111 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr Der Landrat des Kantons Basel-Landschaft, in Erwägung, dass die bestehenden gesetzlichen Bestimmungen über die öffentlichen Ruhetage überholt sind, be- Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) schliesst, gestützt auf § 18 der Staatsverfassung, als Gesetz:
 
-<sup>1</sup> An den öffentlichen Ruhetagen sind untersagt: GS 24.111 a. jede Arbeit, Betätigung oder Veranstaltung, die durch Lärm oder auf andere Weise die öffentliche Ruhe stört oder öffentliches Ärgernis verursacht;
-
-- b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle
-
-Der Landrat des Kantons Basel-Landschaft, in Erwägung, dass die bestehen- Veranstaltungen in der Nähe der Kirchen; den gesetzlichen Bestimmungen über die öffentlichen Ruhetage überholt sind, c. Übungen und Inspektionen der Feuerwehren; beschliesst, gestützt auf § 18 der Staatsverfassung, als Gesetz: d. die Jagd;
-
-- e. der Warentransport, sofern dies die öffentliche Ruhe stört.
-
-## Geltungsbereich I.
-
-<sup>2</sup> ...<sup>1</sup>
-
-<sup>3</sup> Absatz 1 Buchstaben a und d gelten nicht für den 1. Mai, den 1. August, den
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 | I. | Geltungsbereich |
+| 23.09.2004 | 35.440 | 31.01.2005 | LRV 2004-096 |
 
 ### § 1 Geltungsbereich im allgemeinen <a id="art-1"></a>
 
-Oster- und den Pfingstmontag sowie den Stephanstag.<sup>2</sup>
+| 23.06.1982 | 28.167 | 01.01.1983 | 1 |
+|---|---|---|---|
 
-<sup>1</sup> Die Vorschriften dieses Gesetzes finden auf alle Berufs- und Nichtberufs-
+Die Vorschriften dieses Gesetzes finden auf alle Berufs- und Nichtberufstätigen sowie auf alle öffentlichen und privaten Betriebe im Kanton Anwendung.
 
-<sup>4</sup> Die Vollziehungsverordnung bestimmt, in welchen Fällen Ausnahmen bewiltätigen sowie auf alle öffentlichen und privaten Betriebe im Kanton Anwenligt werden können. dung.
+| 05.12.1977 | 26.709 | 01.01.1979 |
+|---|---|---|
 
-<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundes sowie die kantonalen und
-
-### § 5a<sup>3</sup> b. Schiessen <a id="art-5a"></a>
-
-kommunalen Erlasse über den Ladenschluss, das Hausierwesen, das Wirtschaftswesen, das Kinematographenwesen und die öffentlichen Dienste. <sup>1</sup> Gottesdienste oder andere kirchliche Handlungen dürfen durch Schiesslärm nicht gestört werden.
-
-<sup>2</sup> Das Schiessen an öffentlichen Ruhetagen wird eingeschränkt, wenn das Ruhebedürfnis in Wohngebieten es erfordert. Der Landrat erlässt nähere
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundes sowie die kantonalen und kommunalen Erlasse über den Ladenschluss, das Hausierwesen, das Wirtschaftswesen, das Kinematographenwesen und die öffentlichen Dienste.
 
 ## II. Die öffentlichen Ruhetage
 
-Vorschriften.
-
 ### § 2 Begriff <a id="art-2"></a>
 
-### § 6 c. an hohen Feiertagen <a id="art-6c"></a>
+Öffentliche Ruhetage sind die Sonntage und die staatlich anerkannten Feiertage.
 
-Öffentliche Ruhetage sind die Sonntage und die staatlich anerkannten Feierta-
+<sup>1</sup>
 
-<sup>1</sup> An den hohen Feiertagen sind ausser den in § 5 Absatz 1 lit. a bis e genannge. ten Betätigungen verboten:
+### § 3 Staatlich anerkannte Feiertage <a id="art-3"></a>
 
-- a. Schiessübungen, turnerischer Vorunterricht, Geländeübungen sowie Turn-
+<sup>1</sup> Staatlich anerkannte Feiertage im ganzen Kantonsgebiet sind: Neujahrstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachtstag und Stephanstag.
 
-### § 3<sup>1</sup> Staatlich anerkannte Feiertage <a id="art-3"></a>
-
-und Sportveranstaltungen jeglicher Art;
-
-<sup>1</sup> Staatlich anerkannte Feiertage im ganzen Kantonsgebiet sind: Neujahrstag, b. öffentliche Versammlungen und Umzüge nicht religiöser Art; Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihc. das Offenhalten von Ausstellungen; nachtstag und Stephanstag. d. Schaustellungen sowie öffentliche Konzert- und Theateraufführungen;
-
-<sup>2</sup> Für Ostermontag, 1. Mai, Pfingstmontag, 1. August und Stephanstag bleibt
-
-| § 5 Absatz 3 vorbehalten. | e. | öffentliches Tanzen, Kegeln und Preisjassen.4 |
-|---|---|---|
+<sup>2</sup> Für Ostermontag, 1. Mai, Pfingstmontag, 1. August und Stephanstag bleibt § 5 Absatz 3 vorbehalten.
 
 ### § 4 Hohe Feiertage <a id="art-4"></a>
 
-<sup>1</sup> <sup>Aufgehoben am 5. Dezember 1977 (GS 26.709), mit Wirkung ab 1. Januar 1979.</sup>
+Hohe Feiertage sind folgende Sonn- und anerkannte Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Bettag und Weihnachtstag.
 
-<sup>2</sup> <sup>Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005.</sup> Ergänzung vom 5. Dezember 1977 (GS 26.709), in Kraft seit 1. Januar 1979. Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005. <sup>Ergänzung vom 23. Juni 1982 (GS 28.167), in Kraft seit 1. Januar 1983.</sup>
+Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005.
 
-75 - 1.9.2005 3 4
+78 - 1.1.2007 2 3
 
-<sup>2</sup> Die öffentliche Darbietung von Musikwerken ernsten Charakters sowie Aus- in Kraft.<sup>1</sup> stellungen kultureller Art sind gestattet.
+| III. | Die öffentliche Ruhe | Feiertage bezeichnen und für diese Bestimmungen zur Währung der öffentlichen |
+|---|---|---|
 
-<sup>2</sup> Der Landrat erlässt die Vollziehungsverordnung<sup>2</sup>. Der Regierungsrat ist mit dem Vollzug beauftragt.
+Ruhe erlassen, soweit sie nicht zwingendem Recht des Bundes und des Kantons widersprechen.
 
-### § 7 <a id="art-7"></a>
+### § 5 Öffentliche Ruhe – a. im allgemeinen <a id="art-5"></a>
 
-Befugnisse der Gemeinden <sup>3</sup> Alle mit dem vorstehenden Gesetz in Widerspruch stehenden kantonalen und kommunalen Bestimmungen werden aufgehoben. Aufgehoben ist insbeson- Die Gemeinden können andere als die staatlich anerkannten Feiertage als dere das Gesetz über die öffentlichen Ruhetage vom 20. März 1905<sup>3</sup>. lokale Feiertage bezeichnen und für diese Bestimmungen zur Währung der öffentlichen Ruhe erlassen, soweit sie nicht zwingendem Recht des Bundes und des Kantons widersprechen.
+<sup>1</sup> An den öffentlichen Ruhetagen sind untersagt:
 
-## Verhältnis zu Bundesvorschriften
+### § 8 Verhältnis zu Bundesvorschriften <a id="art-8"></a>
 
-### § 8 <a id="art-8"></a>
+a. jede Arbeit, Betätigung oder Veranstaltung, die durch Lärm oder auf andere
 
-<sup>1</sup> Die in § 3 staatlich anerkannten Feiertage sind im Sinne von Artikel 18 Absatz 2 des eidgenössischen Arbeitsgesetzes<sup>1</sup> den Sonntagen gleichgestellt.
+<sup>1</sup> Weise die öffentliche Ruhe stört oder öffentliches Ärgernis verursacht; Die in § 3 staatlich anerkannten Feiertage sind im Sinne von Artikel 18 Absatz 2 des eidgenössischen Arbeitsgesetzes den Sonntagen gleichgestellt.
 
-<sup>2</sup> Sind auf Grund anderer Bundesvorschriften kantonale Feiertage festzulegen, so ist hiefür der Regierungsrat zuständig. Er hat hiebei nach Möglichkeit den Bestimmungen des § 3 Rechnung zu tragen.
+<sup>1</sup> b. jede Störung des Gottesdienstes, namentlich durch geräuschvolle Veranstal-
 
-## Vollzugs- und Schlussbestimmungen IV.
+<sup>2</sup> Sind auf Grund anderer Bundesvorschriften kantonale Feiertage festzulegen, so tungen in der Nähe der Kirchen; ist hiefür der Regierungsrat zuständig. Er hat hiebei nach Möglichkeit den Bestimc. Übungen und Inspektionen der Feuerwehren; mungen des § 3 Rechnung zu tragen. d. die Jagd;
+
+e. der Warentransport, sofern dies die öffentliche Ruhe stört.
+
+<sup>2</sup> <sup>1</sup> ...
+
+## IV. Vollzugs- und Schlussbestimmungen
+
+<sup>3</sup> Absatz 1 Buchstaben a und d gelten nicht für den 1. Mai, den 1. August, den Oster- und den Pfingstmontag sowie den Stephanstag.<sup>2</sup>
 
 ### § 9 Kontrolle <a id="art-9"></a>
 
-Der Gemeinderat überwacht in seiner Eigenschaft als Ortspolizeibehörde die Einhaltung der öffentlichen Ruhe an Sonn- und Feiertagen im Sinne dieses Gesetzes. Um Übelständen abzuhelfen, kann die Mithilfe der Kantonspolizei angefordert werden.
+<sup>4</sup> Die Vollziehungsverordnung bestimmt, in welchen Fällen Ausnahmen bewilligt Der Gemeinderat überwacht in seiner Eigenschaft als Ortspolizeibehörde die Einwerden können. haltung der öffentlichen Ruhe an Sonn- und Feiertagen im Sinne dieses Gesetzes. Um Übelständen abzuhelfen, kann die Mithilfe der Kantonspolizei ange-
+
+### § 5a <sup>3</sup> b. Schiessen <a id="art-5a"></a>
+
+fordert werden.
+
+<sup>1</sup> Gottesdienste oder andere kirchliche Handlungen dürfen durch Schiesslärm nicht gestört werden.
+
+<sup>2</sup>
 
 ### § 10 Strafbestimmungen <a id="art-10"></a>
 
-<sup>1</sup> Wer dieses Gesetz oder die dazugehörigen Erlasse übertritt, wird durch den Gemeinderat verwarnt oder mit einer Busse bestraft.
+<sup>2</sup> Das Schiessen an öffentlichen Ruhetagen wird eingeschränkt, wenn das Ruhe- Wer dieses Gesetz oder die dazugehörigen Erlasse übertritt, wird durch den bedürfnis in Wohngebieten es erfordert. Der Landrat erlässt nähere Vorschriften. Gemeinderat verwarnt oder mit einer Busse bestraft.
 
-<sup>2</sup> Für die Umwandlung in eine Haftstrafe und den Weiterzug des gemeinderätlichen Entscheides an das Polizeigericht gelten die entsprechenden Vorschriften des Gesetzes<sup>2</sup> betreffend die Einführung des schweizerischen Strafgesetzbuches (§§ 74/75<sup>3</sup>).
+### § 6 c. an hohen Feiertagen <a id="art-6c"></a>
 
-<sup>3</sup> In schweren Fällen sowie bei Rückfall hat Anzeige an das Statthalteramt zu erfolgen. Das Polizeigericht des Bezirks kann den Fehlbaren mit Haft oder Busse bestrafen.
+### 4
 
-### § 11 Inkrafttreten, Vollzug <a id="art-11"></a>
+### 5
 
-<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk auf Beschluss des Landrates
+#### § 11 Inkrafttreten, Vollzug <a id="art-11"></a>
 
-| 1 | SR 822.11 | 1 | In der Volksabstimmung vom 1. Juni 1969 angenommen und auf den 1. Juli 1969 in Kraft gesetzt. |
+<sup>1</sup> An den hohen Feiertagen sind ausser den in § 5 Absatz 1 lit. a bis e genannten
+
+<sup>1</sup> Das Gesetz tritt nach Annahme durch das Volk auf Beschluss des Landrates in Betätigungen verboten: Kraft.<sup>3</sup> a. Schiessübungen, turnerischer Vorunterricht, Geländeübungen sowie Turn-
+
+<sup>2</sup> Der Landrat erlässt die Vollziehungsverordnung . Der Regierungsrat ist mit dem und Sportveranstaltungen jeglicher Art; Vollzug beauftragt. b. öffentliche Versammlungen und Umzüge nicht religiöser Art;
+
+<sup>3</sup> Alle mit dem vorstehenden Gesetz in Widerspruch stehenden kantonalen und c. das Offenhalten von Ausstellungen; kommunalen Bestimmungen werden aufgehoben. Aufgehoben ist insbesondere
+
+| d. | Schaustellungen sowie öffentliche Konzert- und Theateraufführungen; | das Gesetz über die öffentlichen Ruhetage vom 20. März 1905 . |
+|---|---|---|
+
+öffentliches Tanzen, Kegeln und Preisjassen.<sup>4</sup> e.
+
+<sup>2</sup> Die öffentliche Darbietung von Musikwerken ernsten Charakters sowie Ausstellungen kultureller Art sind gestattet.
+
+#### § 7 Befugnisse der Gemeinden <a id="art-7"></a>
+
+Die Gemeinden können andere als die staatlich anerkannten Feiertage als lokale
+
+<sup>1</sup> <sup>SR 822.11</sup>
+
+| 1 | Aufgehoben am 5. Dezember 1977 (GS 26.709), mit Wirkung ab 1. Januar 1979. | 2 | Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007. |
 |---|---|---|---|
-| SGS 251 | SGS 547.1 |
-| Heute: §§ 82 und 83 des Gemeindegesetzes (SGS 180), in Kraft seit 1. Januar 1972. | GS 15.332 |
+| 2 | Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005. | 3 | In der Volksabstimmung vom 1. Juni 1969 angenommen und auf den 1. Juli 1969 in Kraft gesetzt. |
+| Ergänzung vom 5. Dezember 1977 (GS 26.709), in Kraft seit 1. Januar 1979. | SGS 547.1 |
+| Ergänzung vom 23. Juni 1982 (GS 28.167), in Kraft seit 1. Januar 1983. | GS 15.332 |
 
-75 - 1.9.2005
+78 - 1.1.2007 4
+
+www.bl.ch/lex

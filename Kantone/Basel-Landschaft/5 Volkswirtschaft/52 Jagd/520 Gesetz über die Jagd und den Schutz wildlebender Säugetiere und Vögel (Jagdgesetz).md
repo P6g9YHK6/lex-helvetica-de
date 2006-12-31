@@ -4,76 +4,68 @@ nr: "520"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Jagdgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/520"
-version_date: "2005-01-31"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2020-11-05"
 in_force_since: "2005-01-31"
 source_format: "pdf"
 ---
 
-1 2
-
-Direktion):
-
-# Gesetz
-
-- a. ihr Gebiet in mehrere Reviere aufteilen,
-
-## über die Jagd und den Schutz wildlebender Säugetiere
-
-- b. ihr Gebiet mit jenem benachbarter Gemeinden ganz oder teilweise zusam-
-
-## und Vögel (Jagdgesetz)
+# Gesetz ihr Gebiet in mehrere Reviere aufteilen, über die Jagd und den Schutz wildlebender Säugetiere b. ihr Gebiet mit jenem benachbarter Gemeinden ganz oder teilweise zusam-
 
 menlegen,
 
+## und Vögel (Jagdgesetz)
+
 - c. einzelne Gebietsteile zur Abrundung der Reviere mit solchen benachbarter Gemeinden austauschen.
 
-Vom 30. März 1992<sup>1</sup>
+<sup>3</sup> Aufteilungen in Reviere unter 400 ha bedürfen der Bewilligung der Direktion. Vom 30. März 1992<sup>1</sup>
 
-<sup>3</sup> Aufteilungen in Reviere unter 400 ha bedürfen der Bewilligung der Direktion.
+### § 4 Einschätzung <a id="art-4"></a>
 
 GS 31.193
 
-## Einschätzung
-
-### § 4 <a id="art-4"></a>
-
 <sup>1</sup> Jedes Revier muss vor der Verpachtung eingeschätzt werden.
 
-<sup>2</sup> Die Schätzungskosten werden vom Kanton getragen. Der Landrat des Kantons Basel-Landschaft, gestützt auf §§ 63 und 126 der
+<sup>2</sup> Die Schätzungskosten werden vom Kanton getragen.
 
-<sup>3</sup> Der Gemeinderat legt den Schätzungswert auf Antrag der Jagd- und Revier- Verfassung vom 17. Mai 1984<sup>2</sup> des Kantons Basel-Landschaft, beschliesst: schätzungskommission fest. Der beantragte Schätzungswert kann bis zu 20% erhöht oder herabgesetzt werden.
+<sup>3</sup> Der Gemeinderat legt den Schätzungswert auf Antrag der Jagd- und Revier- Der Landrat des Kantons Basel-Landschaft, gestützt auf §§ 63 und 126 der schätzungskommission fest. Der beantragte Schätzungswert kann bis zu 20% er-
+
+<sup>2</sup> Verfassung vom 17. Mai 1984 des Kantons Basel-Landschaft, beschliesst: höht oder herabgesetzt werden.
 
 ## A. Allgemeine Bestimmungen
 
 ### § 5 Verpachtung <a id="art-5"></a>
 
-### § 1 Zweck <a id="art-1"></a>
-
 <sup>1</sup> Das Revier wird vom Gemeinderat zu dem von ihm festgelegten Schätzungs-
 
-<sup>1</sup> Dieses Gesetz regelt den Vollzug der bundesrechtlichen Jagdgesetzgebung wert verpachtet. und ergänzt sie.
+### § 1 Zweck <a id="art-1"></a>
 
-<sup>2</sup> Der Gemeinderat vergibt die Pacht entweder der bisherigen Pachtgesell-
+wert verpachtet.
 
-<sup>2</sup> Es bezweckt einerseits, die Artenvielfalt und die Lebensräume der einheimischaft oder denjenigen Interessenten mit der grössten Anzahl ortsansässiger schen und der ziehenden wildlebenden Säugetiere und Vögel im Kanton zu Jäger und Jägerinnen. Ist dies nicht möglich, sind die Interessenten mit der erhalten, insbesondere durch die Unterschutzstellung der hier bedrohten Arten grössten Anzahl Schweizer Jäger und Jägerinnen mit Wohnsitz im Kanton zu und durch die Vorgaben zur Schaffung kommunaler und kantonaler Schutzbevorzugen. zonen.
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der bundesrechtlichen Jagdgesetzgebung
 
-<sup>3</sup> Bewerben sich mehrere ranggleiche Interessentengruppen, entscheidet der <sup>3</sup> Es bezweckt andererseits, den Wildschaden auf ein tragbares Mass zu Gemeinderat. begrenzen, insbesondere durch eine Jagdordnung und Abschussplanung, die
+<sup>2</sup> Der Gemeinderat vergibt die Pacht entweder der bisherigen Pachtgesellschaft und ergänzt sie. oder denjenigen Interessenten mit der grössten Anzahl ortsansässiger Jäger und
 
-<sup>4</sup> Der Gemeinderat ist verpflichtet das Revier zu verpachten, wenn sich mindeden Anliegen der Wald- und Landwirtschaft sowie des Naturschutzes Rechstens eine qualifizierte Interessentengruppe um die Pacht bewirbt. nung trägt.
+<sup>2</sup> Es bezweckt einerseits, die Artenvielfalt und die Lebensräume der einheimi- Jägerinnen. Ist dies nicht möglich, sind die Interessenten mit der grössten Anzahl schen und der ziehenden wildlebenden Säugetiere und Vögel im Kanton zu Schweizer Jäger und Jägerinnen mit Wohnsitz im Kanton zu bevorzugen. erhalten, insbesondere durch die Unterschutzstellung der hier bedrohten Arten
 
-## Pachtgesellschaft
+<sup>3</sup> Bewerben sich mehrere ranggleiche Interessentengruppen, entscheidet der und durch die Vorgaben zur Schaffung kommunaler und kantonaler Schutzzonen. Gemeinderat.
 
-### § 6 Grundsätze <a id="art-6"></a>
+<sup>3</sup> Es bezweckt andererseits, den Wildschaden auf ein tragbares Mass zu begren-
 
-### § 2 <a id="art-2"></a>
+<sup>4</sup> Der Gemeinderat ist verpflichtet das Revier zu verpachten, wenn sich mindezen, insbesondere durch eine Jagdordnung und Abschussplanung, die den stens eine qualifizierte Interessentengruppe um die Pacht bewirbt. Anliegen der Wald- und Landwirtschaft sowie des Naturschutzes Rechnung trägt.
+
+### § 6 Pachtgesellschaft <a id="art-6"></a>
+
+### § 2 Grundsätze <a id="art-2"></a>
 
 <sup>1</sup> Reviere dürfen nur an Pachtgesellschaften verpachtet werden.
 
 <sup>1</sup> Das Jagdregal steht den Einwohnergemeinden (kurz: Gemeinde) zu.
 
-<sup>2</sup> Die Pachtgesellschaft muss sich aus Jagdberechtigten zusammensetzen, <sup>2</sup> Es gilt die Pachtjagd (Revierjagd). die sich in der Rechtsform eines Vereins zusammengeschlossen haben.<sup>1</sup>
+<sup>2</sup> Die Pachtgesellschaft muss sich aus Jagdberechtigten zusammensetzen, die
+
+<sup>2</sup> Es gilt die Pachtjagd (Revierjagd). sich in der Rechtsform eines Vereins zusammengeschlossen haben.<sup>1</sup>
 
 <sup>3</sup> Änderungen in der personellen Zusammensetzung der Pachtgesellschaft bedürfen der Genehmigung des Gemeinderates.
 
@@ -81,9 +73,7 @@ GS 31.193
 
 <sup>4</sup> Unterpacht ist nicht gestattet.
 
-## Einteilung
-
-### § 3 <a id="art-3"></a>
+### § 3 Einteilung <a id="art-3"></a>
 
 ### § 7 Mitglieder der Pachtgesellschaft <a id="art-7"></a>
 
@@ -91,166 +81,161 @@ GS 31.193
 
 <sup>1</sup> Für Reviere bis zu 600 ha muss die Pachtgesellschaft aus mindestens 3,
 
-<sup>2</sup> Die Gemeinden können unter Mitteilung an die zuständige Direktion (kurz: höchstens 6 Mitgliedern bestehen, wovon mindestens 3 Wohnsitz im Kanton
+<sup>2</sup> Die Gemeinden können unter Mitteilung an die zuständige Direktion (kurz: höchstens 6 Mitgliedern bestehen, wovon mindestens 3 Wohnsitz im Kanton Direktion): haben.<sup>2</sup>
 
-In der Volksabstimmung vom 6. Dezember 1992 angenommen. GS 29.276, SGS 100 <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
+In der Volksabstimmung vom 6. Dezember 1992 angenommen. <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
 
-75 - 1.9.2005 3 4
+GS 29.276, SGS 100 <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
 
-## haben.<sup>1</sup> § 10<sup>1</sup> Zuschlag zum Pachtzins für ausserkantonale Pächter
+78 - 1.1.2007 4
 
-<sup>2</sup> Für Reviere über 600 ha muss die Pachtgesellschaft aus mindestens 6, <sup>1</sup> Ausserkantonale Mitglieder haben einen Zuschlag zum Pachtzins zu bezahhöchstens 10 Mitgliedern bestehen, wovon mindestens 5 Wohnsitz im Kanton len. Dieser entfällt, wenn ihr Wohnkanton Gegenrecht hält. haben.<sup>2</sup>
+| Für Reviere über 600 ha muss die Pachtgesellschaft aus mindestens 6, höch- | § 10 | Zuschlag zum Pachtzins für ausserkantonale Pächter |
+|---|---|---|
 
-<sup>2</sup> Der prozentuale Zuschlag ist gleich hoch wie im anderen Kanton.
+stens 10 Mitgliedern bestehen, wovon mindestens 5 Wohnsitz im Kanton haben.<sup>1</sup>
 
-<sup>3</sup> Der Regierungsrat kann für bestimmte Reviere über 600 ha die Regelung von
+<sup>1</sup> Ausserkantonale Mitglieder haben einen Zuschlag zum Pachtzins zu bezahlen.
 
-<sup>3</sup> Die Zuschläge gehen an den Kanton. Sie werden für Hegemassnahmen, für Absatz 1 anordnen. die Entschädigung von Wildschäden und für deren Verhütung verwendet.
+<sup>3</sup> Der Regierungsrat kann für bestimmte Reviere über 600 ha die Regelung von Dieser entfällt, wenn ihr Wohnkanton Gegenrecht hält. Absatz 1 anordnen. <sup>2</sup> Der prozentuale Zuschlag ist gleich hoch wie im anderen Kanton.
 
-<sup>4</sup> Ein Mitglied darf nicht in mehr als 2 Pachtgesellschaften Mitglied sein. Der Regierungsrat kann aus wichtigen Gründen die Doppelpacht teilweise oder
+<sup>4</sup> Ein Mitglied darf nicht in mehr als 2 Pachtgesellschaften Mitglied sein. Der
+
+<sup>3</sup> Die Zuschläge gehen an den Kanton. Sie werden für Hegemassnahmen, für die Regierungsrat kann aus wichtigen Gründen die Doppelpacht teilweise oder ganz Entschädigung von Wildschäden und für deren Verhütung verwendet. verbieten.<sup>2</sup>
+
+<sup>5</sup> Mitglieder, die das 70. Altersjahr überschritten haben, müssen an die Höchstmit-
 
 ### § 11 Jagd- und Revierschätzungskommission <a id="art-11"></a>
 
-ganz verbieten.<sup>3</sup>
+gliederzahlen nicht angerechnet werden.<sup>3</sup>
 
-<sup>1</sup> Der Regierungsrat wählt die Jagd- und Revierschätzungskommission, be-
-
-<sup>5</sup> Mitglieder, die das 70. Altersjahr überschritten haben, müssen an die Höchststimmt deren Präsidenten oder Präsidentin und legt die Aufgaben sowie die mitgliederzahlen nicht angerechnet werden.<sup>4</sup> Organisation fest.
-
-<sup>2</sup> Der Kommission gehören an:
+<sup>1</sup> Der Regierungsrat wählt die Jagd- und Revierschätzungskommission, bestimmt deren Präsidenten oder Präsidentin und legt die Aufgaben sowie die Organisation
 
 ### § 8 Pachtdauer <a id="art-8"></a>
 
-- a. vier Vertreter bzw. Vertreterinnen der Einwohnergemeinden,
+fest.
 
-<sup>1</sup> Die Pachtperiode dauert 8 Jagdjahre. Das Jagdjahr beginnt am 1. April. Die b. ein Vertreter bzw. eine Vertreterin der Bürgergemeinden, Verpachtung hat im Januar oder Februar zu erfolgen. c. zwei Vertreter bzw. Vertreterinnen der Jägerschaft,
+<sup>1</sup> Die Pachtperiode dauert 8 Jagdjahre. Das Jagdjahr beginnt am 1. April. Die
 
-<sup>2</sup> Die Pacht erlischt vorzeitig: d. ein Vertreter bzw. eine Vertreterin der Waldwirtschaft, a. bei grober Verletzung gesetzlicher Pflichten; e. ein Vertreter bzw. eine Vertreterin der Fachorganisation des Naturschutb. bei grober Verletzung des Pachtvertrages; zes, c. bei mangelnder Gewährleistung eines fachgerechten Jagdbetriebes und f. ein Vertreter bzw. eine Vertreterin der Landwirtschaft, der erforderlichen Hegemassnahmen; g. der Jagdverwalter bzw. die Jagdverwalterin. d. bei Unterschreitung der vorgeschriebenen Mindestzahl der Pächter und
+<sup>2</sup> Der Kommission gehören an: Verpachtung hat im Januar oder Februar zu erfolgen. a. vier Vertreter bzw. Vertreterinnen der Einwohnergemeinden,
 
-<sup>3</sup> Die Kommission berät die Direktion in allen wichtigen fachtechnischen Fra- Pächterinnen, wenn diese nicht innerhalb von 6 Monaten wieder erreicht gen, insbesondere bei der Ausarbeitung von Verordnungen. wird. <sup>4</sup> Sie schätzt die Reviere ein.
+<sup>2</sup> Die Pacht erlischt vorzeitig: b. ein Vertreter bzw. eine Vertreterin der Bürgergemeinden, a. bei grober Verletzung gesetzlicher Pflichten; c. zwei Vertreter bzw. Vertreterinnen der Jägerschaft, b. bei grober Verletzung des Pachtvertrages; d. ein Vertreter bzw. eine Vertreterin der Waldwirtschaft, c. bei mangelnder Gewährleistung eines fachgerechten Jagdbetriebes und der e. ein Vertreter bzw. eine Vertreterin der Fachorganisation des Naturschutzes, erforderlichen Hegemassnahmen; f. ein Vertreter bzw. eine Vertreterin der Landwirtschaft, d. bei Unterschreitung der vorgeschriebenen Mindestzahl der Pächter und g. der Jagdverwalter bzw. die Jagdverwalterin. Pächterinnen, wenn diese nicht innerhalb von 6 Monaten wieder erreicht
 
-<sup>3</sup> Der Regierungsrat legt die Gründe für ein vorzeitiges Erlöschen der Pacht näher fest.
+<sup>3</sup> Die Kommission berät die Direktion in allen wichtigen fachtechnischen Fragen, wird. insbesondere bei der Ausarbeitung von Verordnungen.
 
-<sup>4</sup> Es steht dem Gemeinderat frei, das Revier für den Rest der Pachtperiode
+<sup>3</sup> Der Regierungsrat legt die Gründe für ein vorzeitiges Erlöschen der Pacht näher
 
-## C. Jagdberechtigung
+<sup>4</sup> Sie schätzt die Reviere ein. fest.
 
-neu zu verpachten, wenn die Pacht vorzeitig erlischt.
+<sup>4</sup> Es steht dem Gemeinderat frei, das Revier für den Rest der Pachtperiode neu zu verpachten, wenn die Pacht vorzeitig erlischt.
 
-<sup>5</sup> Im letzten Jagdjahr der Pachtperiode kann die Direktion bei Vorliegen des
-
-| Erlöschungsgrundes nach Absatz 2 Buchstabe d die Fortsetzung des Pacht- | § 12 | Voraussetzungen |
+| 5 | C. | Jagdberechtigung |
 |---|---|---|
 
-verhältnisses bewilligen. Jagdberechtigt sind Personen, die
+Im letzten Jagdjahr der Pachtperiode kann die Direktion bei Vorliegen des Erlöschungsgrundes nach Absatz 2 Buchstabe d die Fortsetzung des Pachtverhältnisses bewilligen.
 
-- a. das 20. Altersjahr vollendet haben,
+### § 12 Voraussetzungen <a id="art-12"></a>
+
+Jagdberechtigt sind Personen, die
 
 ### § 9 Statuten und Statistik <a id="art-9"></a>
 
-- b. die kantonale Jägerprüfung bestanden haben oder deren ausserkantonale
+- a. das 20. Altersjahr vollendet haben,
 
-<sup>1</sup> Die Pachtgesellschaft muss Statuten aufstellen, die der Genehmigung der Jägerprüfung anerkannt ist, Direktion bedürfen. c. im Rahmen des Bundesrechts haftpflichtversichert sind,
+<sup>1</sup> Die Pachtgesellschaft muss Statuten aufstellen, die der Genehmigung der b. die kantonale Jägerprüfung bestanden haben oder deren ausserkantonale Direktion bedürfen. Jägerprüfung anerkannt ist,
 
-<sup>2</sup> Die Direktion erlässt Vorschriften über den zwingenden Inhalt der Statuten. d. die keinen Ausschlussgrund erfüllen.
+<sup>2</sup> Die Direktion erlässt Vorschriften über den zwingenden Inhalt der Statuten. c. im Rahmen des Bundesrechts haftpflichtversichert sind,
 
-<sup>3</sup> Die Pachtgesellschaft macht der Direktion die für die Jagdstatistik verlangten Angaben. Der Direktion ist Einsicht in die entsprechenden Unterlagen zu
+<sup>3</sup> Die Pachtgesellschaft macht der Direktion die für die Jagdstatistik verlangten d. die keinen Ausschlussgrund erfüllen. Angaben. Der Direktion ist Einsicht in die entsprechenden Unterlagen zu gewähren.
 
 ### § 13 Jägerprüfung <a id="art-13"></a>
-
-gewähren.
 
 <sup>1</sup> Der Regierungsrat erlässt Bestimmungen über:
 
 <sup>1</sup> <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
 
-<sup>2</sup> <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup> Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
+Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.
 
-75 - 1.9.2005 5 6
+Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
 
-| a. | die Jägerprüfung, | b. | Der Jahresjagdpass oder der Tagesjagdpass für Gastjäger oder |
-|---|---|---|---|
+78 - 1.1.2007 5 6
 
-Gastjägerinnen berechtigen zur Teilnahme an der Jagd als Gast in allen b. die Anerkennung ausserkantonaler Jägerprüfungen, Revieren des Kantons. Pro Jagdjahr besteht höchstens auf 3 Tagesc. die Prüfungskommission, jagdpässe Anspruch; der Jahresjagdpass für ausserkantonale Personen d. die Prüfungsgebühren (bis zu 500 Fr.). wird nur ausgestellt, wenn der Herkunftskanton Gegenrecht hält.
+| die Jägerprüfung, | b. | Der Jahresjagdpass oder der Tagesjagdpass für Gastjäger oder Gastjägerin- |
+|---|---|---|
+
+nen berechtigen zur Teilnahme an der Jagd als Gast in allen Revieren des b. die Anerkennung ausserkantonaler Jägerprüfungen, Kantons. Pro Jagdjahr besteht höchstens auf 3 Tagesjagdpässe Anspruch; c. die Prüfungskommission, der Jahresjagdpass für ausserkantonale Personen wird nur ausgestellt, wenn d. die Prüfungsgebühren (bis zu 500 Fr.). der Herkunftskanton Gegenrecht hält.
 
 <sup>2</sup> Er ist ferner zuständig für:
 
-<sup>3</sup> Der Jäger oder die Jägerin ist verpflichtet, den Jagdpass bei der Jagdausa. den Abschluss von Gegenrechtsvereinbarungen mit anderen Kantonen übung auf sich zu tragen und auf Verlangen den Polizeiorganen vorzuweisen. über Jägerprüfungen,
+<sup>3</sup> Der Jäger oder die Jägerin ist verpflichtet, den Jagdpass bei der Jagdausübung a. den Abschluss von Gegenrechtsvereinbarungen mit anderen Kantonen über auf sich zu tragen und auf Verlangen den Polizeiorganen vorzuweisen. Jägerprüfungen,
 
 <sup>4</sup> Die Direktion stellt den Jagdpass gegen Gebühr aus. Der Regierungsrat setzt b. die Wahl der Mitglieder der Prüfungskommission. die Gebühren fest. Darin enthalten ist ein Beitrag (bis 200 Fr.) an Wildschutzmassnahmen und Wildschadenentschädigungen, die der Kanton zu tragen hat.
 
-## Ausschluss von der Jagdberechtigung
+### § 14 Ausschluss von der Jagdberechtigung <a id="art-14"></a>
 
-### § 14 <a id="art-14"></a>
-
-| 1 Von der Jagdberechtigung im Kanton können ausgeschlossen werden: | § 17 | Gastjäger und Gastjägerinnen |
+| 1  Von der Jagdberechtigung im Kanton können ausgeschlossen werden: | § 17 | Gastjäger und Gastjägerinnen |
 |---|---|---|
-| a. | Personen, die wegen fahrlässiger Widerhandlung gemäss Artikel 17 JSG1, | 1 Die Pachtgesellschaften können Gastjäger und Gastjägerinnen zur Teil- |
-| wegen Widerhandlung gemäss Artikel 18 JSG2 oder wegen Widerhandlung | nahme an der Jagd einladen. Die Einladung hat unentgeltlich zu sein. |
 
-gegen das kantonale Jagdrecht wiederholt bestraft wurden;
+<sup>1</sup> a. Personen, die wegen fahrlässiger Widerhandlung gemäss Artikel 17 JSG ,
 
-<sup>2</sup> Der Gastjäger oder die Gastjägerin hat die Jagd nach Anordnung und unter
+<sup>1</sup> Die Pachtgesellschaften können Gastjäger und Gastjägerinnen zur Teilnahme
+
+wegen Widerhandlung gemäss Artikel 18 JSG oder wegen Widerhandlung
+
+<sup>2</sup> an der Jagd einladen. Die Einladung hat unentgeltlich zu sein.
+
+gegen das kantonale Jagdrecht wiederholt bestraft wurden; <sup>2</sup>  Der Gastjäger oder die Gastjägerin hat die Jagd nach Anordnung und unter
 
 | b. | Bevormundete; | Aufsicht eines Revierpächters oder einer Revierpächterin auszuüben. |
 |---|---|---|
 | c. | Konkursiten und fruchtlos Gepfändete; |
 | d. | Personen, die keinen guten Leumund geniessen. | § 18 | Begehungskarte |
-| 2 Die Direktion verfügt den Ausschluss von der Jagdberechtigung und entzieht | 1 Mit Einwilligung der Jagdgesellschaft darf ein Revierpächter oder eine Revier- |
-| den Jagdpass. Im Falle von Buchstabe a verfügt sie den Ausschluss für die | pächterin einem Gastjäger oder einer Gastjägerin eine ganzjährige oder |
-| Dauer von ein bis zehn Jahren, in den anderen Fällen für die Dauer der Bevor- | zeitweilige Begehungskarte für das Revier oder Teile davon ausstellen. |
 
-mundung, der Zahlungsunfähigkeit oder des getrübten Leumunds.
+<sup>1</sup> Mit Einwilligung der Jagdgesellschaft darf ein Revierpächter oder eine Revier-
 
-<sup>2</sup> Die Begehungskarte muss die zur unbeaufsichtigten Bejagung freigegebene
+<sup>2</sup> Die Direktion verfügt den Ausschluss von der Jagdberechtigung und entzieht pächterin einem Gastjäger oder einer Gastjägerin eine ganzjährige oder zeitweiden Jagdpass. Im Falle von Buchstabe a verfügt sie den Ausschluss für die lige Begehungskarte für das Revier oder Teile davon ausstellen. Dauer von ein bis zehn Jahren, in den anderen Fällen für die Dauer der Bevormundung, der Zahlungsunfähigkeit oder des getrübten Leumunds. <sup>2</sup>  Die Begehungskarte muss die zur unbeaufsichtigten Bejagung freigegebene Wildart sowie die Bejagungsart enthalten.
 
-<sup>3</sup> Der Ausschluss von der Jagdberechtigung begründet in keinem Fall eine Wildart sowie die Bejagungsart enthalten. Schadenersatzpflicht.
-
-<sup>3</sup> Der Regierungsrat kann zur Regulierung übermässiger Schwarzwildbestände die Pachtgesellschaften verpflichten, örtlich und zeitlich beschränkte Begehungskarten auszustellen.
+<sup>3</sup> Der Ausschluss von der Jagdberechtigung begründet in keinem Fall eine Schadenersatzpflicht. <sup>3</sup>  Der Regierungsrat kann zur Regulierung übermässiger Schwarzwildbestände die Pachtgesellschaften verpflichten, örtlich und zeitlich beschränkte Begehungskarten auszustellen.
 
 ### § 15 Verfall der Jägerprüfung <a id="art-15"></a>
 
 <sup>1</sup> Übt ein Jäger oder eine Jägerin während mehr als zehn Jahren die Jagd nicht
 
-| mehr aus, gilt die Jägerprüfung (inklusive praktischer Lehrgang) als verfallen. | § 19 | Haftpflichtversicherung |
-|---|---|---|
-| 2 Wurde der Ausschluss von der Jagdberechtigung im Falle von § 14 Absatz | Die Direktion ist ermächtigt, für die Jäger und Jägerinnen einen Kollektivhaft- |
-| 1 Buchstabe a für mehr als zwei Jahre verfügt, gilt die Jägerprüfung (exklusive | pflichtvertrag abzuschliessen. Der Beitritt ist fakultativ. |
+### § 19 Haftpflichtversicherung <a id="art-19"></a>
 
-praktischer Lehrgang) als verfallen.
+mehr aus, gilt die Jägerprüfung (inklusive praktischer Lehrgang) als verfallen. Die Direktion ist ermächtigt, für die Jäger und Jägerinnen einen Kollektivhaft-
+
+<sup>2</sup> Wurde der Ausschluss von der Jagdberechtigung im Falle von § 14 Absatz 1 pflichtvertrag abzuschliessen. Der Beitritt ist fakultativ. Buchstabe a für mehr als zwei Jahre verfügt, gilt die Jägerprüfung (exklusive praktischer Lehrgang) als verfallen.
 
 ### § 16 Jagdpass D. Hege und Jagdausübung <a id="art-16"></a>
 
 <sup>1</sup> Ausweis für die Jagdberechtigung im Kanton ist der persönliche Jagdpass.
 
-<sup>2</sup> Es werden folgende Jagdpässe ausgestellt: Hege
+### § 20 Hege <a id="art-20"></a>
 
-### § 20 <a id="art-20"></a>
+<sup>2</sup> Es werden folgende Jagdpässe ausgestellt:
 
-| a. | Der Jahresjagdpass für Revierpächter oder Revierpächterinnen berechtigt | 1 Die Revierpächter, die Revierpächterinnen, die Jagdaufseher und die Jagd- |
+<sup>1</sup> Die Revierpächter, die Revierpächterinnen, die Jagdaufseher und die Jagda. Der Jahresjagdpass für Revierpächter oder Revierpächterinnen berechtigt aufseherinnen sind zur Erhaltung eines angemessenen Wildbestandes zur Hege die Pächter oder Pächterinnen zur Jagdausübung im eigenen Revier und zur verpflichtet. Teilnahme an der Jagd als Gast in allen übrigen Revieren des Kantons.
+
+<sup>2</sup> Bei der Hege ist auf die örtlichen Verhältnisse sowie auf die Anliegen der Wald- und Landwirtschaft und des Naturschutzes Rücksicht zu nehmen. Insbesondere SR 922.0 darf der Wildbestand nicht zu übermässigen Schäden im Wald, in landwirtschaftli- SR 922.0
+
+78 - 1.1.2007 7 8
+
+| chen Kulturen, in Frischgewässern sowie in Naturschutzgebieten, Vogelreserva- | § 25 | Aneignungsrecht |
 |---|---|---|
-| die Pächter oder Pächterinnen zur Jagdausübung im eigenen Revier und | aufseherinnen sind zur Erhaltung eines angemessenen Wildbestandes zur |
-| zur Teilnahme an der Jagd als Gast in allen übrigen Revieren des Kan- | Hege verpflichtet. |
 
-tons.
+ten und Jagdschutzgebieten führen. Das im Revier erlegte oder totgefundene Tier gehört unter dem Vorbehalt einer
 
-<sup>2</sup> Bei der Hege ist auf die örtlichen Verhältnisse sowie auf die Anliegen der Wald- und Landwirtschaft und des Naturschutzes Rücksicht zu nehmen. Insbesondere darf der Wildbestand nicht zu übermässigen Schäden im Wald, in SR 922.0 landwirtschaftlichen Kulturen, in Frischgewässern sowie in Naturschutzgebie- SR 922.0
-
-75 - 1.9.2005 7 8
-
-ten, Vogelreservaten und Jagdschutzgebieten führen. Das im Revier erlegte oder totgefundene Tier gehört unter dem Vorbehalt einer schriftlichen Vereinbarung gemäss § 31 Absatz 3 der Pachtgesellschaft.
-
-<sup>3</sup> Feste Einrichtungen der Hege sowie feste Reviereinrichtungen sind mit den Betroffenen, d.h. mit den Grundbesitzern oder Grundbesitzerinnen, der Gemeinde und/oder dem örtlichen Forstdienst abzusprechen.
+<sup>3</sup> Feste Einrichtungen der Hege sowie feste Reviereinrichtungen sind mit den schriftlichen Vereinbarung gemäss § 31 Absatz 3 der Pachtgesellschaft. Betroffenen, d.h. mit den Grundbesitzern oder Grundbesitzerinnen, der Gemeinde und/oder dem örtlichen Forstdienst abzusprechen.
 
 ### § 26 Jagdhundehaltung <a id="art-26"></a>
 
 <sup>1</sup> Jede Pachtgesellschaft muss einen zur Nachsuche geeigneten, geprüften
 
-### § 21 <a id="art-21"></a>
+### § 21 Abschussplan <a id="art-21"></a>
 
-Abschussplan Jagdhund zur Verfügung haben. Die Pachtgesellschaft legt den Abschussplan nach Rücksprache mit dem örtli- <sup>2</sup> Der Regierungsrat erlässt Vorschriften für die Jagdhundehalter und Jagdchen Forstdienst der Direktion jährlich zur Genehmigung vor. Beim Festlegen hundehalterinnen sowie über die zur Jagd zugelassenen Hunde. der Abschusszahlen steht die natürliche Verjüngung mit standortgerechten Baumarten im Vordergrund.
+Jagdhund zur Verfügung haben. Die Pachtgesellschaft legt den Abschussplan nach Rücksprache mit dem örtli- <sup>2</sup> Der Regierungsrat erlässt Vorschriften für die Jagdhundehalter und Jagdchen Forstdienst der Direktion jährlich zur Genehmigung vor. Beim Festlegen der hundehalterinnen sowie über die zur Jagd zugelassenen Hunde. Abschusszahlen steht die natürliche Verjüngung mit standortgerechten Baumarten im Vordergrund.
 
-## Schutz des Wildes E.
+## E. Schutz des Wildes
 
 ### § 22 Jagdbetrieb <a id="art-22"></a>
 
@@ -262,9 +247,7 @@ wendung des Motorfahrzeuges als Deckung oder Auflage ist verboten.
 
 <sup>1</sup> Der Landrat bestimmt die Tiere, die zusätzlich zu den bundesrechtlich geschützten Tieren im Kanton unter Schutz stehen.
 
-## Jagdaufsicht
-
-### § 23 <a id="art-23"></a>
+### § 23 Jagdaufsicht <a id="art-23"></a>
 
 <sup>2</sup> Der Kanton kann Beiträge an Projekte der Pachtgesellschaften zur Erhaltung
 
@@ -272,141 +255,142 @@ wendung des Motorfahrzeuges als Deckung oder Auflage ist verboten.
 
 <sup>2</sup> Die Direktion stellt dem Jagdaufseher oder der Jagdaufseherin einen Jagd-
 
-## Schonzeiten
+### 1
 
-### § 28 <a id="art-28"></a>
+#### § 28 Schonzeiten <a id="art-28"></a>
 
-aufseherausweis aus. Die Direktion ist zuständige Behörde nach Artikel 5 Absatz 4 JSG<sup>1</sup> für die
+aufseherausweis aus. Die Direktion ist zuständige Behörde nach Artikel 5 Absatz 4 JSG für die fakulta-
 
-<sup>3</sup> Der Jagdaufseher oder die Jagdaufseherin muss im Kanton jagdberechtigt fakultative Verlängerung der Schonzeiten. und in der Reviergemeinde oder Nachbargemeinde wohnen. Auf Gesuch hin können ausnahmsweise auch Jagdberechtigte aus dem betreffenden Bezirk
+<sup>3</sup> Der Jagdaufseher oder die Jagdaufseherin muss im Kanton jagdberechtigt und tive Verlängerung der Schonzeiten. in der Reviergemeinde oder Nachbargemeinde wohnen. Auf Gesuch hin können ausnahmsweise auch Jagdberechtigte aus dem betreffenden Bezirk oder aus
 
-### § 29 Kantonale und kommunale Jagdbanngebiete und <a id="art-29"></a>
+#### § 29 Kantonale und kommunale Jagdbanngebiete und <a id="art-29"></a>
 
-oder aus einem Nachbarbezirk, welcher an die Reviergemeinde anstösst,
+einem Nachbarbezirk, welcher an die Reviergemeinde anstösst, gewählt
 
 ## Vogelreservate
 
-gewählt werden.<sup>1</sup>
+werden.<sup>1</sup>
 
 <sup>1</sup> Der Landrat kann zur Schaffung oder Erhaltung genügender Lebensräume für
 
 <sup>4</sup> In nichtverpachteten Gebieten sorgt die Gemeinde für die Jagdaufsicht. wildlebende Säugetiere und Vögel oder zum Schutz bedrohter Tierarten kantonale Jagdbanngebiete und Vogelreservate ausscheiden.
 
-## Rechte und Pflichten der Jagdaufseher und
-
-### § 24 <a id="art-24"></a>
+### § 24 Rechte und Pflichten der Jagdaufseher und Jagdaufseherinnen <a id="art-24"></a>
 
 <sup>2</sup> Zum selben Zweck können die Gemeinden mit Zustimmung des Regierungs-
 
-## Jagdaufseherinnen
+<sup>1</sup> Der Jagdaufseher oder die Jagdaufseherin hat dafür zu sorgen, dass in seinem rates kommunale Jagdbanngebiete und Vogelreservate ausscheiden. bzw. ihrem Revier die Jagdvorschriften eingehalten werden.
 
-rates kommunale Jagdbanngebiete und Vogelreservate ausscheiden.
+<sup>3</sup> In Jagdbanngebieten und Vogelreservaten ist die Jagd verboten.
 
-<sup>1</sup> Der Jagdaufseher oder die Jagdaufseherin hat dafür zu sorgen, dass in
-
-<sup>3</sup> In Jagdbanngebieten und Vogelreservaten ist die Jagd verboten. seinem bzw. ihrem Revier die Jagdvorschriften eingehalten werden.
-
-<sup>2</sup> Der Jagdaufseher oder die Jagdaufseherin kann für bestimmte Tätigkeiten
+<sup>2</sup> Der Jagdaufseher oder die Jagdaufseherin kann für bestimmte Tätigkeiten Revierpächter oder Revierpächterinnen beiziehen.
 
 ### § 30 Sonntags- und Nachtjagd <a id="art-30"></a>
 
-Revierpächter oder Revierpächterinnen beiziehen.
+<sup>3</sup> Der Jagdaufseher oder die Jagdaufseherin kann mit entsprechendem Jagdpass
 
-<sup>1</sup> An Sonntagen und an staatlich anerkannten Feiertagen ist das Jagen verbo-
+<sup>1</sup> An Sonntagen und an staatlich anerkannten Feiertagen ist das Jagen verboten. die Jagd auch im eigenen Revier als Revierpächter bzw. Revierpächterin oder als Davon ausgenommen ist die Einzeljagd zum Zwecke der Hege am 1. Mai, am 1. Gastjäger bzw. Gastjägerin ausüben. August, am Oster- und Pfingstmontag sowie am Stephanstag.<sup>2</sup>
 
-<sup>3</sup> Der Jagdaufseher oder die Jagdaufseherin kann mit entsprechendem Jagdten. Davon ausgenommen ist die Einzeljagd zum Zwecke der Hege am 1. Mai, pass die Jagd auch im eigenen Revier als Revierpächter bzw. Revierpächterin am 1. August, am Oster- und Pfingstmontag sowie am Stephanstag.<sup>2</sup> oder als Gastjäger bzw. Gastjägerin ausüben.
+<sup>4</sup> Der Regierungsrat regelt Aufgaben, Weiterbildung und Befugnisse der Jagd-
 
-<sup>2</sup> Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an Sonn-
+<sup>2</sup> Das Verfolgen und Erlegen kranker oder verletzter Tiere ist auch an Sonntagen aufsicht. und an staatlich anerkannten Feiertagen gestattet.
 
-<sup>4</sup> Der Regierungsrat regelt Aufgaben, Weiterbildung und Befugnisse der Jagdtagen und an staatlich anerkannten Feiertagen gestattet. aufsicht.
+SR 922.0
 
-<sup>3</sup> Das Jagen zur Nachtzeit, das heisst von Einbruch der Dunkelheit bis zum Tagesanbruch, ist verboten. Ausnahmen bewilligt die Direktion.
+Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. <sup>Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005.</sup>
 
-## Aneignungsrecht
+78 - 1.1.2007 9 10
 
-### § 25 <a id="art-25"></a>
+| Das Jagen zur Nachtzeit, das heisst von Einbruch der Dunkelheit bis zum | § 35 | Schutz des Wildes vor Hunden und Hauskatzen |
+|---|---|---|
+| Tagesanbruch, ist verboten. Ausnahmen bewilligt die Direktion. | 1 |
 
-SR 922.0 Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. <sup>Fassung vom 23. September 2004 (GS 35.440), in Kraft seit 31. Januar 2005.</sup>
+Während der Hauptsetz- und Brutzeit (April bis Juli) sind alle Hunde im Wald und an Waldsäumen an der Leine zu führen. Der Gemeinderat kann weitere Einschränkungen beschliessen. In der Übrigen Zeit gilt die Leinenpflicht für
 
-75 - 1.9.2005 9 10
+### § 30a <sup>1</sup> Pächter- und Gesellschaftsjagden <a id="art-30a"></a>
 
-### § 30a<sup>1</sup> <a id="art-30a"></a>
+Hunde, die nicht unter Kontrolle gehalten werden können und die Wege verlas- Die Pachtgesellschaften passen die Anzahl ihrer Pächter- und Gesellschaftssen. jagden den örtlichen Verhältnissen sowie dem Rehwildbestand an. Die Direktion
 
-Pächter- und Gesellschaftsjagden und an Waldsäumen an der Leine zu führen. Der Gemeinderat kann weitere Einschränkungen beschliessen. In der Übrigen Zeit gilt die Leinenpflicht für Die Pachtgesellschaften passen die Anzahl ihrer Pächter- und Gesellschafts- Hunde, die nicht unter Kontrolle gehalten werden können und die Wege verlasjagden den örtlichen Verhältnissen sowie dem Rehwildbestand an. Die Direktisen. on kann die angemessene Anzahl solcher Jagden festlegen.
-
-<sup>2</sup> Der Jagdaufseher oder die Jagdaufseherin hat den Hundehalter oder die Hundehalterin eines wildernden Hundes schriftlich zu verwarnen sowie die
+<sup>2</sup> Der Jagdaufseher oder die Jagdaufseherin hat den Hundehalter oder die kann die angemessene Anzahl solcher Jagden festlegen. Hundehalterin eines wildernden Hundes schriftlich zu verwarnen sowie die Direktion und die Pachtgesellschaft über den Sachverhalt und die erfolgte Ver-
 
 ### § 31 Auflagen, Anlocken und Verfolgen von Wild, Hochsitze <a id="art-31"></a>
 
-Direktion und die Pachtgesellschaft über den Sachverhalt und die erfolgte
+warnung schriftlich zu orientieren. War eine Verwarnung erfolglos oder kann der
 
-<sup>1</sup> Aufjagen und Anlocken von Wild ausserhalb des Reviers ist untersagt. Verwarnung schriftlich zu orientieren. War eine Verwarnung erfolglos oder kann
+<sup>1</sup> Aufjagen und Anlocken von Wild ausserhalb des Reviers ist untersagt. Hundehalter oder die Hundehalterin nicht ermittelt werden, kann der im Wald
 
-<sup>2</sup> Die zwingende Nachsuche über die Reviergrenze ist gestattet. der Hundehalter oder die Hundehalterin nicht ermittelt werden, kann der im
+<sup>2</sup> Die zwingende Nachsuche über die Reviergrenze ist gestattet. streunende Hund durch den Jagdaufseher oder die Jagdaufseherin sowie durch die Pächter oder Pächterinnen abgeschossen werden.
 
-<sup>3</sup> Die Pachtgesellschaften haben die Aneignung von Wild über die Reviergren- Wald streunende Hund durch den Jagdaufseher oder die Jagdaufseherin sowie zen hinaus schriftlich zu vereinbaren. durch die Pächter oder Pächterinnen abgeschossen werden.
+<sup>3</sup> Die Pachtgesellschaften haben die Aneignung von Wild über die Reviergrenzen
 
-<sup>4</sup> Die Pachtgesellschaften vereinbaren den Standort von festen Revierein- <sup>3</sup> Durch Hunde verursachten Schaden am Wildbestand hat der Halter oder die richtungen in Reviergrenznähe. Halterin der Pachtgesellschaft zu vergüten. <sup>4</sup> Im Wald dürfen streunende, verwilderte Hauskatzen durch den Jagdaufseher oder die Jagdaufseherin abgeschossen werden.
+<sup>3</sup> hinaus schriftlich zu vereinbaren. Durch Hunde verursachten Schaden am Wildbestand hat der Halter oder die Halterin der Pachtgesellschaft zu vergüten.
 
-## Jagdmethoden und Hilfsmittel
+<sup>4</sup> Die Pachtgesellschaften vereinbaren den Standort von festen Reviereinrichtun-
 
-### § 32 <a id="art-32"></a>
+<sup>4</sup> gen in Reviergrenznähe. Im Wald dürfen streunende, verwilderte Hauskatzen durch den Jagdaufseher oder die Jagdaufseherin abgeschossen werden.
 
-Der Regierungsrat ist zuständige Behörde nach Artikel 2 Absatz 3 Jagdverordnung (JSV)<sup>2</sup> sowie nach Artikel 3 Absatz 1 JSV<sup>3</sup> für das Verbot weiterer jagdlicher Hilfsmittel bzw. die Regelung der Ausnahmebewilligung für die
+### § 32 Jagdmethoden und Hilfsmittel <a id="art-32"></a>
 
-## F. Wildschaden
+Der Regierungsrat ist zuständige Behörde nach Artikel 2 Absatz 3 Jagdverord-
 
-Verwendung verbotener Hilfsmittel.
+<sup>2</sup> <sup>3</sup>
 
-## Beiträge an Massnahmen zur Wildschadenverhütung
+| nung (JSV) sowie nach Artikel 3 Absatz 1 JSV für das Verbot weiterer jagdlicher | F. | Wildschaden |
+|---|---|---|
 
-### § 36 <a id="art-36"></a>
+Hilfsmittel bzw. die Regelung der Ausnahmebewilligung für die Verwendung verbotener Hilfsmittel.
 
-### § 33 Einfangen, Aussetzen und Haltung jagdbarer Tiere <a id="art-33"></a>
+### § 36 Beiträge an Massnahmen zur Wildschadenverhütung <a id="art-36"></a>
 
-<sup>1</sup> Der Kanton, die Gemeinde, die Pachtgesellschaft und der Eigentümer oder
+<sup>1</sup> Der Kanton, die Gemeinde, die Pachtgesellschaft und der Eigentümer oder die
 
-<sup>1</sup> Einfangen und Haltung jagdbarer Tiere bedürfen der Bewilligung der Direktion. die Eigentümerin bzw. die Mitglieder tragen je einen Viertel der Kosten der Das Einfangen darf nicht gewerbsmässig erfolgen. angemessenen Massnahmen zur Wildschadenverhütung im Wald und in Aufforstungen.<sup>1</sup>
+### § 33 <a id="art-33"></a>
 
-<sup>2</sup> Die Direktion ist zuständige Behörde nach Artikel 6 Absatz 1 JSG<sup>4</sup> für das Aussetzen jagdbarer Tiere. Nur um der Jagd willen dürfen diese nicht ausge- <sup>2</sup> Der Kanton leistet Beiträge an angemessene Massnahmen zur Wildschadensetzt werden. verhütung in landwirtschaftlichen Kulturen.
+Einfangen, Aussetzen und Haltung jagdbarer Tiere Eigentümerin bzw. die Mitglieder tragen je einen Viertel der Kosten der angemessenen Massnahmen zur Wildschadenverhütung im Wald und in Aufforstungen.<sup>1</sup>
 
-<sup>3</sup> Die Beträge dürfen die vom Regierungsrat festgelegten Höchstbeträge nicht übersteigen.
+<sup>1</sup> Einfangen und Haltung jagdbarer Tiere bedürfen der Bewilligung der Direktion.
 
-### § 34 Schutz des Wildes vor Störung <a id="art-34"></a>
+<sup>2</sup> Das Einfangen darf nicht gewerbsmässig erfolgen. Der Kanton leistet Beiträge an angemessene Massnahmen zur Wildschadenverhütung in landwirtschaftlichen Kulturen.
 
-<sup>1</sup> Veranstaltungen im Wald oder in Waldesnähe dürfen wildlebende Säugetiere
+<sup>2</sup> <sup>4</sup> Die Direktion ist zuständige Behörde nach Artikel 6 Absatz 1 JSG für das
 
-## Selbsthilfemassnahmen
+<sup>3</sup> Aussetzen jagdbarer Tiere. Nur um der Jagd willen dürfen diese nicht ausgesetzt Die Beträge dürfen die vom Regierungsrat festgelegten Höchstbeträge nicht werden. übersteigen.
 
-und Vögel nicht über Gebühr stören. § 37
+### § 34 Schutz des Wildes vor Störung § 37 Selbsthilfemassnahmen <a id="art-34"></a>
 
-<sup>2</sup> Veranstaltungen im Wald unterstehen der Melde- und Bewilligungspflicht <sup>1</sup> Der Eigentümer oder die Eigentümerin bzw. der Pächter oder die Pächterin gemäss den Bestimmungen des Kantonalen Waldgesetzes vom 11. Juni ist berechtigt, die vom Regierungsrat bestimmten Tiere in seinen bzw. ihren 1998<sup>5</sup> Veranstaltungen in Waldesnähe können der Melde- und Bewilligungs- Gebäulichkeiten und in seinem bzw. ihrem eingefriedeten Gut zu erlegen oder pflicht unterstellt werden; die Verordnung regelt die Einzelheiten.<sup>6</sup> sonstwie abzuwehren, sofern dies zum Schutz seiner bzw. ihrer Haustiere oder seiner bzw. ihrer Liegenschaften erforderlich ist. Der Jagdaufseher oder die Jagdaufseherin kann zur beratenden Hilfeleistung aufgeboten werden.
+<sup>1</sup> <sup>1</sup> Veranstaltungen im Wald oder in Waldesnähe dürfen wildlebende Säugetiere Der Eigentümer oder die Eigentümerin bzw. der Pächter oder die Pächterin ist und Vögel nicht über Gebühr stören. berechtigt, die vom Regierungsrat bestimmten Tiere in seinen bzw. ihren Gebäulichkeiten und in seinem bzw. ihrem eingefriedeten Gut zu erlegen oder sonstwie
 
-### § 35 Schutz des Wildes vor Hunden und Hauskatzen <a id="art-35"></a>
+<sup>2</sup> Veranstaltungen im Wald unterstehen der Melde- und Bewilligungspflicht abzuwehren, sofern dies zum Schutz seiner bzw. ihrer Haustiere oder seiner gemäss den Bestimmungen des Kantonalen Waldgesetzes vom 11. Juni 1998<sup>5</sup> bzw. ihrer Liegenschaften erforderlich ist. Der Jagdaufseher oder die Jagdauf- Veranstaltungen in Waldesnähe können der Melde- und Bewilligungspflicht unterseherin kann zur beratenden Hilfeleistung aufgeboten werden. stellt werden; die Verordnung regelt die Einzelheiten.<sup>6</sup>
 
-<sup>2</sup> Der Eigentümer oder die Eigentümerin bzw. der Pächter oder die Pächterin
+<sup>2</sup> Der Eigentümer oder die Eigentümerin bzw. der Pächter oder die Pächterin ist
 
-<sup>1</sup> Während der Hauptsetz- und Brutzeit (April bis Juli) sind alle Hunde im Wald ist berechtigt, mit Bewilligung der Direktion, die vom Regierungsrat bestimmten Vogelarten abzuschiessen oder sonstwie abzuwehren, sofern dies zum Schutz seiner bzw. ihrer landwirtschaftlichen Kulturen erforderlich ist.
+<sup>1</sup> <sup>Ergänzung vom 11. Juni 1998 (GS 33.486), in Kraft seit 1. Januar 1999.</sup> berechtigt, mit Bewilligung der Direktion, die vom Regierungsrat bestimmten
 
-<sup>1</sup> <sup>Ergänzung vom 11. Juni 1998 (GS 33.486), in Kraft seit 1. Januar 1999.</sup>
-
-<sup>2</sup> <sup>SR 922.01</sup>
-
-<sup>3</sup> Der Regierungsrat bestimmt ferner die erlaubten Hilfsmittel für die Selbst-
+<sup>2</sup> <sup>SR 922.01</sup> Vogelarten abzuschiessen oder sonstwie abzuwehren, sofern dies zum Schutz
 
 <sup>3</sup> <sup>SR 922.01</sup>
 
-<sup>4</sup> <sup>SR 922.0</sup> GS 33.486, SGS 570 Fassung vom 11. Juni 1998 (GS 33.486), in Kraft seit 1. Januar 1999. <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
+<sup>4</sup> <sup>SR 922.0</sup>
 
-75 - 1.9.2005 11 12
+GS 33.486, SGS 570
 
-hilfemassnahmen. Die Bewilligung der Direktion bestimmt das Gebiet und den Feststellung bei der Direktion anzumelden. Zeitraum.
+Fassung vom 11. Juni 1998 (GS 33.486), in Kraft seit 1. Januar 1999. <sup>Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.</sup>
 
-<sup>2</sup> Die Direktion lässt den Schaden innert drei Tagen schätzen und bestimmt die Entschädigung.
+78 - 1.1.2007 11 12
+
+| seiner bzw. ihrer landwirtschaftlichen Kulturen erforderlich ist. | § 42 | Ermittlung der Entschädigung |
+|---|---|---|
+| 3  Der Regierungsrat bestimmt ferner die erlaubten Hilfsmittel für die Selbst- | 1  Wildschäden, für die eine Entschädigung beansprucht wird, sind sofort nach |
+| hilfemassnahmen. Die Bewilligung der Direktion bestimmt das Gebiet und den | Feststellung bei der Direktion anzumelden. |
+| Zeitraum. | 2 |
+
+Die Direktion lässt den Schaden innert drei Tagen schätzen und bestimmt die Entschädigung.
 
 ### § 38 <a id="art-38"></a>
 
-Prämien <sup>3</sup> Gegen die Höhe der Schätzung kann innert zehn Tagen bei einer vom Regierungsrat zu wählenden Rekurskommission Beschwerde erhoben werden. Sie Der Kanton kann für das Erlegen jagdbarer Tiere, die der Land- und Forstwirtsetzt sich aus drei Personen zusammen und entscheidet endgültig. schaft, der Fischerei oder dem Wildbestand besonders schädlich sind, Prämien ausrichten. Diese werden von der Direktion beschlossen. <sup>4</sup> Falls ein Rückgriff auf die Pachtgesellschaft möglich ist, zieht die Direktion für die Schadenabschätzung einen Vertreter oder eine Vertreterin der Pachtgesellschaft bei.
+Prämien <sup>3</sup>  Gegen die Höhe der Schätzung kann innert zehn Tagen bei einer vom Regierungsrat zu wählenden Rekurskommission Beschwerde erhoben werden. Sie Der Kanton kann für das Erlegen jagdbarer Tiere, die der Land- und Forstwirtsetzt sich aus drei Personen zusammen und entscheidet endgültig. schaft, der Fischerei oder dem Wildbestand besonders schädlich sind, Prämien
+
+<sup>4</sup> ausrichten. Diese werden von der Direktion beschlossen. Falls ein Rückgriff auf die Pachtgesellschaft möglich ist, zieht die Direktion für die Schadenabschätzung einen Vertreter oder eine Vertreterin der Pachtgesellschaft bei.
 
 ### § 39 Grundsätze der Entschädigung von Wildschaden <a id="art-39"></a>
 
@@ -414,60 +398,74 @@ Prämien <sup>3</sup> Gegen die Höhe der Schätzung kann innert zehn Tagen bei 
 
 ## G. Strafbestimmungen
 
-<sup>2</sup> Der Kanton übernimmt die vom Bund gemäss Artikel 10 Absatz 1 JSV<sup>1</sup> nicht abgegoltene Entschädigung für Wildschäden durch die bundesrechtlich ge-
+<sup>2</sup> <sup>1</sup> Der Kanton übernimmt die vom Bund gemäss Artikel 10 Absatz 1 JSV nicht abgegoltene Entschädigung für Wildschäden durch die bundesrechtlich geschützten Tiere. <sup>1</sup>
 
-| schützten Tiere. | § 43 | Widerhandlungen |
-|---|---|---|
-| 3 Der Regierungsrat beschliesst in Härtefällen Beiträge an übrige Schäden, den | 1 Widerhandlungen gegen dieses Gesetz oder gegen die Ausführungsbestim- |
-| jagdbare Tiere anrichten, und an Schäden, die durch übrige, geschützte Tiere | mungen werden mit Haft oder Busse (bis zu 5'000 Fr.) bestraft. |
+### § 43 Widerhandlungen <a id="art-43"></a>
 
-verursacht wurden. <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+<sup>3</sup> Der Regierungsrat beschliesst in Härtefällen Beiträge an übrige Schäden, den Widerhandlungen gegen dieses Gesetz oder gegen die Ausführungsbestimmunjagdbare Tiere anrichten, und an Schäden, die durch übrige, geschützte Tiere gen werden mit Busse bestraft. verursacht wurden.
 
-<sup>4</sup> Die Entschädigungspflicht entfällt, a. wenn der Geschädigte oder die Geschädigte die ihm bzw. ihr zumutbaren
+<sup>4</sup> Die Entschädigungspflicht entfällt,
 
 ### § 44 Mitteilungspflicht <a id="art-44"></a>
 
-Verhütungsmassnahmen unterlassen hat; Gerichtliche Entscheide, die Widerhandlungen gegen jagdrechtliche Vorschrifb. bei Schäden durch Tiere, gegen welche Selbsthilfemassnahmen zulässig ten betreffen, sowie Einstellungsverfügungen sind der Direktion zu melden. sind; c. bei Bagatellfällen;
+a. wenn der Geschädigte oder die Geschädigte die ihm bzw. ihr zumutbaren Gerichtliche Entscheide, die Widerhandlungen gegen jagdrechtliche Vorschriften Verhütungsmassnahmen unterlassen hat; betreffen, sowie Einstellungsverfügungen sind der Direktion zu melden. b. bei Schäden durch Tiere, gegen welche Selbsthilfemassnahmen zulässig sind;
 
 ### § 45 Strafverfolgung <a id="art-45"></a>
 
-d. wenn die Baumartenwahl nicht nach naturnahen Gesichtspunkten erfolgt.
+c. bei Bagatellfällen;
 
-<sup>1</sup> Beamte oder Beamtinnen der gerichtlichen Polizei sind der Jagdverwalter bzw. die Jagdverwalterin und die Jagdaufseher bzw. die Jagdaufseherinnen.
+<sup>1</sup> Beamte oder Beamtinnen der gerichtlichen Polizei sind der Jagdverwalter bzw. d. wenn die Baumartenwahl nicht nach naturnahen Gesichtspunkten erfolgt. die Jagdverwalterin und die Jagdaufseher bzw. die Jagdaufseherinnen.
 
-### § 40<sup>2</sup> Gemeindebeiträge für Wildschäden und für deren Verhütung <a id="art-40"></a>
+<sup>2</sup> Sie sind verpflichtet, Widerhandlungen gegen das Jagdrecht nachzugehen,
 
-<sup>2</sup> Sie sind verpflichtet, Widerhandlungen gegen das Jagdrecht nachzugehen, 20% der Pachtzinserträge der Gemeinde fliessen für die Entschädigung von Verdächtige anzuhalten, allenfalls Einrichtungen und Fahrzeuge zu untersu- Wildschäden und für deren Verhütung an den Kanton. chen und gegebenenfalls Strafanzeige einzureichen.
+<sup>2</sup> Verdächtige anzuhalten, allenfalls Einrichtungen und Fahrzeuge zu untersuchen
+
+### § 40 Gemeindebeiträge für Wildschäden und für deren Verhütung <a id="art-40"></a>
+
+und gegebenenfalls Strafanzeige einzureichen. 20% der Pachtzinserträge der Gemeinde fliessen für die Entschädigung von Wildschäden und für deren Verhütung an den Kanton.
+
+## H. Schlussbestimmungen
 
 ### § 41 Rückgriff <a id="art-41"></a>
 
-| 1 Für Schäden, die durch Hirsche, Gemsen oder Rehe verursacht wurden, | H. | Schlussbestimmungen |
-|---|---|---|
-
-kann der Kanton im Einzelfall bis zur gesamten Schadenshöhe auf die Pachtgesellschaft Rückgriff nehmen, wenn diese ihre Abschussplanung nicht erfüllt
+<sup>1</sup> Für Schäden, die durch Hirsche, Gemsen oder Rehe verursacht wurden, kann
 
 ### § 46 <a id="art-46"></a>
 
-hat. Die in diesem Gesetz genannten Gebühren werden vom Regierungsrat peri- <sup>2</sup> Der Regierungsrat kann die Rückgriffsmöglichkeit auf weitere jagdbare Tiere odisch der Teuerung angepasst. ausdehnen, jedoch nicht auf Schwarzwild.
+der Kanton im Einzelfall bis zur gesamten Schadenshöhe auf die Pachtgesellschaft Rückgriff nehmen, wenn diese ihre Abschussplanung nicht erfüllt hat. Die in diesem Gesetz genannten Gebühren werden vom Regierungsrat peri-
+
+<sup>2</sup> odisch der Teuerung angepasst. Der Regierungsrat kann die Rückgriffsmöglichkeit auf weitere jagdbare Tiere ausdehnen, jedoch nicht auf Schwarzwild.
 
 ### § 47 Übergangsbestimmungen <a id="art-47"></a>
 
-### § 42 Ermittlung der Entschädigung <a id="art-42"></a>
+SR 922.01
 
-<sup>1</sup> Wer nach bisherigem Recht von der Jägerprüfung befreit war, bleibt es
+Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003. <sup>Fassung vom 21. April 2005 (GS 35.1086), in Kraft seit 1. Januar 2007.</sup>
 
-<sup>1</sup> Wildschäden, für die eine Entschädigung beansprucht wird, sind sofort nach weiterhin.
+78 - 1.1.2007 13
 
-<sup>2</sup> Wer nach bisherigem Recht die Jägerprüfung bestanden hat, ist von der SR 922.01 neurechtlichen Jägerprüfung befreit. Fassung vom 27. März 2003 (GS 34.1081), in Kraft seit 1. Juli 2003.
+Wer nach bisherigem Recht von der Jägerprüfung befreit war, bleibt es weiterhin.
 
-75 - 1.9.2005 13
+<sup>2</sup> Wer nach bisherigem Recht die Jägerprüfung bestanden hat, ist von der neurechtlichen Jägerprüfung befreit.
 
 ### § 48 Aufhebung bisherigen Rechts, Inkrafttreten <a id="art-48"></a>
 
-<sup>1</sup> Das Jagdgesetz vom 14. September 1967<sup>1</sup> sowie die Verordnung vom 11. Dezember 1967<sup>2</sup> zum Jagdgesetz werden aufgehoben.
+<sup>1</sup> Das Jagdgesetz vom 14. September 1967 sowie die Verordnung vom 11.
 
-<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten<sup>3</sup> dieses Gesetzes.
+<sup>1</sup>
 
-<sup>1</sup> <sup>GS 23.527, SGS 520</sup> GS 23.541, SGS 520.1 Vom Regierungsrat am 22. Dezember 1992 auf den 1. April 1993 in Kraft gesetzt.
+Dezember 1967 zum Jagdgesetz werden aufgehoben.
 
-75 - 1.9.2005
+<sup>2</sup>
+
+<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.
+
+<sup>3</sup>
+
+<sup>1</sup> <sup>GS 23.527, SGS 520</sup>
+
+GS 23.541, SGS 520.1
+
+Vom Regierungsrat am 22. Dezember 1992 auf den 1. April 1993 in Kraft gesetzt.
+
+78 - 1.1.2007

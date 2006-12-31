@@ -8,10 +8,10 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2004-01-01 |
+| [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2007-01-01 |
 | [780.11](780.11%20Verordnung%20%C3%BCber%20den%20Umweltschutz%20%28USV%29.md) | Verordnung über den Umweltschutz | USV | 2004-03-01 | 2004-03-01 |
 | [781.11](781.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Vollzug%20der%20L%C3%A4rmschutz-Gesetzgebung.md) | Verordnung über die Gebühren für den Vollzug der Lärmschutz-Gesetzgebung |  | 1998-04-01 | 1998-04-01 |
-| [782](782%20Gesetz%20%C3%BCber%20den%20Gew%C3%A4sserschutz.md) | Gesetz über den Gewässerschutz |  | 2006-01-01 | 2006-01-01 |
+| [782](782%20Gesetz%20%C3%BCber%20den%20Gew%C3%A4sserschutz.md) | Gesetz über den Gewässerschutz |  | 2006-01-01 | 2007-01-01 |
 | [782.11](782.11%20Kantonale%20Gew%C3%A4sserschutzverordnung%20%28kGSchV%29.md) | Kantonale Gewässerschutzverordnung | kGSchV | 2006-01-01 | 2006-01-01 |
 | [782.2](782.2%20Dekret%20%C3%BCber%20den%20Generellen%20Entw%C3%A4sserungsplan%20%28GEP%29.md) | Dekret über den Generellen Entwässerungsplan | GEP | 1997-01-01 | 1997-01-01 |
 | [783.21](783.21%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20des%20basellandschaftlichen%20Gebietes%20von%20Olsberg%2C%20Gemeinde%E2%80%A6.md) | Vertrag über die Ableitung der Abwässer des basellandschaftlichen Gebietes von Olsberg, Gemeinde Arisdorf, in die Abwasserreinigungsanlage Olsberg AG |  | 1971-12-17 | 1971-12-17 |
@@ -26,7 +26,7 @@
 | [783.55](783.55%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Hochwald%E2%80%A6%20%28ARA%20Birs%201%20und%20ARA%20Birs%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Hochwald und deren Reinigung in den basellandschaftlichen Abwasserreinigungsanlagen Birs 1 und Birs 2 | ARA Birs 1 und ARA Birs 2 | 2004-01-01 | 2004-01-01 |
 | [783.56](783.56%20Vertrag%20%C3%BCber%20die%20Ableitung%20der%20Abw%C3%A4sser%20der%20Einwohnergemeinde%20Nuglar-St.%20Pantaleon%E2%80%A6%20%28ARA%20Ergolz%202%29.md) | Vertrag über die Ableitung der Abwässer der Einwohnergemeinde Nuglar-St. Pantaleon (Ortsteile St. Pantaleon, Neu-Nuglar und Orismühle) und deren Reinigung in der basellandschaftlichen Abwasserreinigungsanlage Ergolz 2 (ARA Ergolz 2) |  | 2006-01-01 | 2006-01-01 |
 | [784.11](784.11%20Verordnung%20%C3%BCber%20die%20Entsorgung%20von%20K%C3%BChlger%C3%A4ten.md) | Verordnung über die Entsorgung von Kühlgeräten |  | 1990-06-01 | 1990-06-01 |
-| [784.22](784.22%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20die%20Abfallentsorgung.md) | Verordnung über Gebühren für die Abfallentsorgung |  | 2005-01-01 | 2005-01-01 |
+| [784.22](784.22%20Verordnung%20%C3%BCber%20Preise%20f%C3%BCr%20die%20Entsorgung%20von%20Abf%C3%A4llen%20und%20speziellen%20Abw%C3%A4ssern.md) | Verordnung über Preise für die Entsorgung von Abfällen und speziellen Abwässern |  | 2005-01-01 | 2007-01-01 |
 | [784.9](784.9%20Vereinbarung%20zwischen%20dem%20Kanton%20Basel-Landschaft%20und%20dem%20Kanton%20Basel-Stadt%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Basel-Landschaft und dem Kanton Basel-Stadt über die Abfallbewirtschaftung |  | 1998-05-19 | 1998-05-19 |
 | [786.13](786.13%20Verordnung%20%C3%BCber%20die%20obligatorische%20Rauchgaskontrolle%20bei%20Industriefeuerungen.md) | Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen |  | 1992-01-01 | 1992-01-01 |
 | [786.131](786.131%20Vereinbarung%20%C3%BCber%20die%20Kontrolle%20der%20Industriefeuerungen.md) | Vereinbarung über die Kontrolle der Industriefeuerungen |  | 1988-02-24 | 1988-02-24 |

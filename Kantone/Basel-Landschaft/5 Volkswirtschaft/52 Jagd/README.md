@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [520](520%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2005-01-31 | 2005-01-31 |
+| [520](520%20Gesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagdgesetz%29.md) | Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagdgesetz | 2005-01-31 | 2007-01-01 |
 | [520.1](520.1%20Dekret%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%20wildlebender%20S%C3%A4ugetiere%20und%20V%C3%B6gel%20%28Jagddekret%29.md) | Dekret über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Jagddekret | 1993-04-01 | 1993-04-01 |
 | [520.11](520.11%20Jagdverordnung%20%28Wildtier-%20und%20Jagdverordnung%2C%20WJV%29.md) | Jagdverordnung | Wildtier- und Jagdverordnung, WJV | 2002-09-01 | 2002-09-01 |
 | [521.11](521.11%20Verordnung%20%C3%BCber%20die%20J%C3%A4gerpr%C3%BCfung.md) | Verordnung über die Jägerprüfung |  | 2005-07-01 | 2005-07-01 |
