@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
 
 ## Erlasse
 
@@ -15,4 +15,3 @@
 | [173.110.210.1](173.110.210.1%20Tarif%20f%C3%BCr%20die%20Gerichtsgeb%C3%BChren%20im%20Verfahren%20vor%20dem%20Bundesgericht.md) | Tarif vom 31. März 2006 für die Gerichtsgebühren im Verfahren vor dem Bundesgericht |  | 2007-01-01 | 2007-01-01 ([AS 2006 5667](https://fedlex.data.admin.ch/eli/oc/2006/837)) |
 | [173.110.3](173.110.3%20Bundesgesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md) | Bundesgesetz vom 21. Juni 1963 über den Fristenlauf an Samstagen |  | 1963-10-03 | 1963-10-03 ([AS 1963 819](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.110.47](173.110.47%20Verordnung%20%C3%BCber%20die%20Er%C3%B6ffnung%20letztinstanzlicher%20kantonaler%20Entscheide%20in%20%C3%B6ffentlich-rechtlichen%E2%80%A6.md) | Verordnung vom 8. November 2006 über die Eröffnung letztinstanzlicher kantonaler Entscheide in öffentlich-rechtlichen Angelegenheiten |  | 2007-01-01 | 2007-01-01 ([AS 2006 4655](https://fedlex.data.admin.ch/eli/oc/2006/706)) |
-| [173.118.2](173.118.2%20Verordnung%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren%20des%20Bundesgerichts.md) | Verordnung vom 24. August 1994 über die Verwaltungsgebühren des Bundesgerichts |  | 1994-10-01 | 1999-10-01 ([AS 1999 3009](https://fedlex.data.admin.ch/eli/oc/1999/460)) |
