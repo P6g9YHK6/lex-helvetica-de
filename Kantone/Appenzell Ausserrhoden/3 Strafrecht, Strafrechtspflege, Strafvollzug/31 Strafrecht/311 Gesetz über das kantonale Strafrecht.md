@@ -4,6 +4,8 @@ nr: "311"
 title: "Gesetz über das kantonale Strafrecht"
 link: "https://ar.clex.ch/app/de/texts_of_law/311"
 version_date: "1998-08-01"
+stale: true
+current_version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1982-04-25"
 in_force_since: "1998-08-01"
