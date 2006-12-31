@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [550.000](550.000%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-04-30 | 2006-04-30 |
+| [550.000](550.000%20Polizeigesetz%20%28PolG%29.md) | Polizeigesetz | PolG | 2006-04-30 | 2007-01-01 |
 | [550.010](550.010%20Verordnung%20zum%20Polizeigesetz%20%28PolV%29.md) | Verordnung zum Polizeigesetz | PolV | 2001-10-01 | 2006-10-23 |
 | [550.011](550.011%20Standeskommissionsbeschluss%20%C3%BCber%20das%20Dienstreglement%20der%20Kantonspolizei.md) | Standeskommissionsbeschluss über das Dienstreglement der Kantonspolizei |  | 1990-06-19 | 2006-08-14 |
 | [550.910](550.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20%281977%29.md) | Interkantonale Vereinbarung über die polizeiliche Zusammenarbeit |  | 1977-06-01 | - |
