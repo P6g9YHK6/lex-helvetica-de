@@ -2,13 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [413.613](413.613%20Bewilligung%20zur%20F%C3%BChrung%20progymnasialer%20Klassen%20in%20Balsthal%20und%20Grenchen.md) | Bewilligung zur Führung progymnasialer Klassen in Balsthal und Grenchen |  | 1970-11-03 | 1970-11-03 |
+| [413.614](413.614%20Verordnung%20%C3%BCber%20die%20Gemeindebeitr%C3%A4ge%20an%20die%20Kosten%20der%20progymnasialen%20und%20gymnasialen%20Ausbildung%E2%80%A6.md) | Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit |  | 2007-01-01 | 2007-01-01 ([SO GS 101, 84](https://bgs.so.ch/api/de/change_documents/file_dictionaries/407/pdf_file)) |
 | [413.621](413.621%20Reglement%20%C3%BCber%20die%20Lektionspl%C3%A4ne%20f%C3%BCr%20die%20Volksschule.md) | Reglement über die Lektionspläne für die Volksschule |  | 2006-08-01 | 2006-08-01 |
 | [413.631](413.631%20Reglement%20%C3%BCber%20die%20Richtzahlen%20f%C3%BCr%20die%20Klassenbest%C3%A4nde%20der%20einzelnen%20Schularten%E2%80%A6.md) | Reglement über die Richtzahlen für die Klassenbestände der einzelnen Schularten und Unterrichtszweige |  | 2006-08-01 | 2006-08-01 |
 | [413.646.11](413.646.11%20Erste-Hilfe-Unterricht%20an%20der%20Volksschule.md) | Erste-Hilfe-Unterricht an der Volksschule |  | 1971-04-01 | 1971-04-01 |
