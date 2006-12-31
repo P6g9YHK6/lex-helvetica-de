@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2005-01-01 |
+| [640](640%20Bildungsgesetz.md) | Bildungsgesetz |  | 2005-01-01 | 2007-01-01 |
 | [640.111](640.111%20Lehrpl%C3%A4ne%20der%20Schulen%20des%20Kantons%20Basel-Landschaft.md) | Lehrpläne der Schulen des Kantons Basel-Landschaft |  | 2002-09-18 | 2002-09-18 |
 | [640.21](640.21%20Verordnung%20%C3%BCber%20die%20schulische%20Laufbahn%20%28Laufbahnverordnung%29.md) | Verordnung über die schulische Laufbahn | Laufbahnverordnung | 2005-08-01 | 2005-08-01 |
 | [640.213](640.213%20Reglement%20%C3%BCber%20die%20Leistungsbeurteilung%20an%20den%20basellandschaftlichen%20Gymnasien.md) | Reglement über die Leistungsbeurteilung an den basellandschaftlichen Gymnasien |  | 2005-08-15 | 2005-08-15 |

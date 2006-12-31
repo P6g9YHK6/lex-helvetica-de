@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 31](https://img.shields.io/badge/Erlasse-31-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
@@ -27,6 +27,8 @@
 | [790.424](790.424%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFr%C3%B6schenegg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz |  | 1999-02-01 | 1999-02-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
+| [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
+| [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.457](790.457%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWidenh%C3%B6lzli%C2%BB%2C%20Gemeinde%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.458](790.458%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRifenstein-Horniflue%C2%BB%2C%20Gemeinden%20Reigoldswil%20und%20Titterten.md) | Verordnung über das Naturschutzgebiet «Rifenstein-Horniflue», Gemeinden Reigoldswil und Titterten |  | 2003-01-13 | 2003-01-13 |

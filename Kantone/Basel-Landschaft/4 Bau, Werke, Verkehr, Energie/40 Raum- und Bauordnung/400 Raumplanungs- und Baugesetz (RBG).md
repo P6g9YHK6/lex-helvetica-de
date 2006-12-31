@@ -4,7 +4,7 @@ nr: "400"
 title: "Raumplanungs- und Baugesetz"
 short: "RBG"
 link: "https://bl.clex.ch/app/de/texts_of_law/400"
-version_date: "2006-09-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1998-01-08"
 in_force_since: "2006-09-01"
@@ -79,9 +79,7 @@ den machen die Entwürfe zu den Richt- und Nutzungsplänen öffentlich bekannt. 
 
 GS 29.276, SGS 100
 
-77 - 1.9.2006 4
-
-Die Pläne nach diesem Gesetz sind öffentlich. Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
+78 - 1.1.2007 Die Pläne nach diesem Gesetz sind öffentlich. Der Landrat genehmigt das kantonale Konzept der räumlichen Entwicklung und erlässt den kantonalen Richtplan sowie die kantonalen Spezialrichtpläne.
 
 <sup>3</sup> Kantonale Richtpläne unterstehen dem fakultativen Planungsreferendum.
 
@@ -92,18 +90,13 @@ Die Pläne nach diesem Gesetz sind öffentlich. Der Landrat genehmigt das kanton
 
 #### § 8 Kantonales Konzept der räumlichen Entwicklung § 12 Kantonale Nutzungspläne <a id="art-8"></a>
 
-<sup>1</sup> <sup>1</sup> Das Konzept bestimmt in den Grundzügen die anzustrebende räumliche Entwic- Der Kanton kann zur Erfüllung seiner Aufgaben kantonale Nutzungspläne klung des Kantonsgebietes. Es zeigt in einer Gesamtschau die künftige räumli- erlassen. Diese dienen insbesondere der Erstellung bzw. dem Ausbau von che Ordnung. Verkehrsanlagen, öffentlicher Werke und Anlagen sowie dem Schutz von Landschaften, Naturobjekten und Kulturdenkmälern von nationaler und kantonaler
+<sup>1</sup> <sup>1</sup> Das Konzept bestimmt in den Grundzügen die anzustrebende räumliche Entwic- Der Kanton kann zur Erfüllung seiner Aufgaben kantonale Nutzungspläne klung des Kantonsgebietes. Es zeigt in einer Gesamtschau die künftige räumli- erlassen. Diese dienen insbesondere der Erstellung bzw. dem Ausbau von Verkehrsanlagen, öffentlicher Werke und Anlagen sowie dem Schutz von Landche Ordnung. schaften, Naturobjekten und Kulturdenkmälern von nationaler und kantonaler
 
 <sup>2</sup> Das Konzept hat Leitfunktion und dient als politisch gewertete Grundlage für Bedeutung. den kantonalen Richtplan.
 
 <sup>2</sup> Die kantonalen Nutzungspläne können unter anderem folgendes bestimmen:
 
-<sup>3</sup> Das Konzept enthält Angaben über alle raumwirksamen Sachbereiche und
-
-| deren wechselseitigen Verknüpfungen. | a. | Zweck, Lage und Mass der Nutzung des Bodens sowie der Bauten und |
-|---|---|---|
-
-Anlagen für ein bestimmtes Gebiet;
+<sup>3</sup> Das Konzept enthält Angaben über alle raumwirksamen Sachbereiche und a. Zweck, Lage und Mass der Nutzung des Bodens sowie der Bauten und deren wechselseitigen Verknüpfungen. Anlagen für ein bestimmtes Gebiet;
 
 - b. Bau- und Strassenlinien für nationale und kantonale Verkehrsflächen;
 
@@ -145,7 +138,7 @@ Amtsblatt und auf andere geeignete Weise bekannt zu machen. Auswärts woh-
 
 <sup>1</sup> Der Regierungsrat sorgt für die Ausarbeitung des kantonalen Konzepts der nende Grundeigentümerinnen und Grundeigentümer sind mit eingeschriebenem räumlichen Entwicklung, des kantonalen Richtplans sowie der kantonalen Spe- Brief auf die Auflage hinzuweisen. zialrichtpläne. Innerhalb der Auflagefrist können bei der Bau- und Umweltschutzdirektion
 
-77 - 1.9.2006 5 6
+78 - 1.1.2007 5 6
 
 schriftlich und begründet Einsprache erheben: te Bauweise, soweit dem nicht Interessen des Ortsbild- und Landschaftsschutzes oder andere übergeordnete Planungsziele entgegenstehen. a. die Gemeinden;
 
@@ -209,7 +202,9 @@ lung und der Landschaft;
 
 <sup>1</sup> Die Gemeinden sorgen für eine bedarfsgerechte und zweckmässige Siedlungs- II. Kommunale Nutzungsplanung entwicklung.
 
-<sup>2</sup> Die Gemeinden fördern die Siedlungsentwicklung nach innen und die verdichte- 1. Rahmennutzungsplanung
+<sup>2</sup> Die Gemeinden fördern die Siedlungsentwicklung nach innen und die verdichte-
+
+### 1. Rahmennutzungsplanung
 
 GS 29.677, SGS 175
 
@@ -217,7 +212,7 @@ GS 29.677, SGS 175
 
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006 7 8
+78 - 1.1.2007 7 8
 
 Die Gemeinden erlassen Zonenvorschriften für das ganze Gemeindegebiet. Die Industriezonen, Zonenvorschriften bestehen aus Zonenplänen und Zonenreglementen. Für g. Zonen für öffentliche Werke und Anlagen, einzelne Teile des Gemeindegebietes können Teilzonenpläne und Teilzonenreh. Zonen mit Quartierplanpflicht, glemente erlassen werden, welche besondere Vorschriften enthalten. i. Zonen für Sport- und Freizeitanlagen.
 
@@ -285,7 +280,7 @@ werden können. c. Kernzonen,
 
 Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
 
-77 - 1.9.2006 9 10
+78 - 1.1.2007 9 10
 
 Betriebsinhaberinnen und Betriebsinhaber, für standortgebundenes und in Deponiezonen; beschränktem Umfang für betriebseigenes Personal zugelassen. Ausnahmsg. Aufforstungszonen. weise können zeitlich befristete provisorische Unterkünfte im Zusammenhang mit grösseren Bauvorhaben bewilligt werden.
 
@@ -340,7 +335,7 @@ dem Umweltschutz widmen, und die seit mindestens fünf Jahren vor der c. Gärtne
 
 <sup>3</sup> Die Einsprachen sind vom Gemeinderat soweit als möglich auf dem Wege der e. Abbauzonen zur Gewinnung von Steinen, Kies, Lehm, Sand usw.; Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der
 
-77 - 1.9.2006 11 12
+78 - 1.1.2007 11 12
 
 Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § Verkehrsberuhigungszonen.
 
@@ -371,7 +366,7 @@ sie innert dieser Frist dem Regierungsrat die Abweisung der Einsprachen und die
 
 <sup>3</sup> Bau- und Strassenlinienpläne, die sich auf einen kommunalen Strassennetzplan abstützen, werden vom Gemeinderat erlassen.
 
-<sup>2.</sup> Erschliessungsplanung
+### 2. Erschliessungsplanung
 
 <sup>4</sup> Bau- und Strassenlinienpläne sind für jedermann verbindlich.
 
@@ -385,10 +380,7 @@ sie innert dieser Frist dem Regierungsrat die Abweisung der Einsprachen und die
 
 <sup>3</sup> Die Erschliessungsplanung sorgt dafür, dass die einzelnen Bauparzellen tumsverhältnisse, die Finanzierung und der Unterhalt geregelt werden. zweckmässig und haushälterisch genutzt werden können.
 
-#### § 34 <a id="art-34"></a>
-
-| Kommunale Strassennetzpläne | 3. | Sondernutzungsplanung (Quartierplanung) |
-|---|---|---|
+#### § 34 Kommunale Strassennetzpläne 3. Sondernutzungsplanung (Quartierplanung) <a id="art-34"></a>
 
 <sup>1</sup> Kommunale Strassennetzpläne legen in groben Zügen das öffentliche Strassen-
 
@@ -413,7 +405,7 @@ GS 29.677, SGS 175
 
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
-77 - 1.9.2006 13 14
+78 - 1.1.2007 13 14
 
 Quartierpläne legen für neu zu überbauende oder überbaute Quartiere die Vor- stimmungen über Art und Mass der quartierplanmässigen Nutzung und Geschriften für die Nutzung und Überbauung bzw. für die Erneuerung und Erhaltung staltung sowie über die verkehrsmässige Erschliessung enthalten. fest. <sup>2</sup> Für das Verfahren gelten im übrigen die Bestimmungen über das ordentliche
 
@@ -480,7 +472,7 @@ Zonenvorschriften keine Bestimmungen über die quartierplanmässige Nut-
 
 <sup>1</sup> Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Beplans geltend gemacht werden.
 
-77 - 1.9.2006 15 16
+78 - 1.1.2007 15 16
 
 Die Planungskosten werden, sofern nichts anderes vereinbart wird, nach Abzug Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauallfälliger Beiträge der öffentlichen Hand, auf die beteiligten Grundeigentüme- ungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter rinnen und Grundeigentümer verteilt. Dabei ist das für Baulandumlegungen anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der geltende Verfahren sinngemäss anzuwenden. Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind.
 
@@ -518,9 +510,7 @@ und Zentrumszonen zulässig.
 
 anzupassen. Gegebenenfalls ist die Genehmigung des Quartierplanes auf Antrag der Gemeinde oder anderer am Quartierplan beteiligter Personen vom Regie- Der Regierungsrat erstellt Musterreglemente für die Nutzungs- und Erschliesrungsrat zu widerrufen. sungsplanung, wobei u.a. Darstellungen, Definitionen und Berechnungsweisen in der Verordnung festgelegt werden.
 
-<sup>4.</sup> Spezielle Bestimmungen
-
-### D. Vorsorgliche Massnahmen zur Sicherung der Raumplanung
+### 4. Spezielle Bestimmungen D. Vorsorgliche Massnahmen zur Sicherung der Raumplanung
 
 #### § 48 Nutzungskonzentration <a id="art-48"></a>
 
@@ -544,7 +534,7 @@ wirklichung der laufenden Planung verunmöglichen oder erschweren könnten.
 
 #### § 50 Ausnahmeüberbauung nach einheitlichem Plan <a id="art-50"></a>
 
-77 - 1.9.2006 17 18
+78 - 1.1.2007 17 18
 
 Der Erlass der Planungszonen ist öffentlich bekanntzumachen und den als Begleitmassnahme zur Nutzungsplanung, etwa bei der Nutzungskonzenbetroffenen Grundeigentümerinnen und Grundeigentümern sowie den Inha- tration im Teilzonen- oder Quartierplanverfahren; berinnen und Inhabern von Baurechten schriftlich mitzuteilen. c. zur Erschliessung von Land für Wohn-, Gewerbe- und Industriebauten; c. Gegen die Planungszone kann innert zehn Tagen beim Regierungsrat Bed. zur Erneuerung von bereits bestehenden Quartieren; schwerde erhoben werden. Der Beschwerde kommt keine aufschiebende e. zur Ausscheidung von Land für Werke und Anlagen, die zur Erfüllung öffentli- Wirkung zu. cher Aufgaben erstellt werden sollen.
 
@@ -608,7 +598,7 @@ Zweck <sup>1</sup>  Nachdem der Gemeinderat die in Frage kommenden Grundeigentü
 
 <sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006 19 20
+78 - 1.1.2007 19 20
 
 Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrens-
 
@@ -685,7 +675,7 @@ Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005.
 
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006 21 22
+78 - 1.1.2007 21 22
 
 #### § 66 Massgebender Wert § 70 Genehmigung und Eintrag im Grundbuch <a id="art-66"></a>
 
@@ -751,9 +741,9 @@ GS 29.677, SGS 175
 
 Fassung vom 10. Juni 2004 (GS 35.302), in Kraft seit 1. Januar 2005. <sup>SR 843, Art. 7-11 WEG</sup>
 
-77 - 1.9.2006 23 24
+78 - 1.1.2007 23 24
 
-mer der anstossenden Grundstücke verlangen. dung der Bewilligungsbehörde hin im Grundbuch anzumerken.<sup>1</sup>
+dung der Bewilligungsbehörde hin im Grundbuch anzumerken.<sup>1</sup> mer der anstossenden Grundstücke verlangen.
 
 <sup>3</sup> Der Gemeinderat beschliesst nach Anhörung der betroffenen dinglich Berechtigten ohne Auflageverfahren über die Einleitung einer Grenzregulierung, über den neuen Grenzverlauf und über allfällige Ausgleichszahlungen. Dieser Beschluss
 
@@ -827,7 +817,7 @@ c. ein Grundstück einer Grundeigentümerin oder eines Grundeigentümers in
 
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006 25 26
+78 - 1.1.2007 25 26
 
 | schriftliche Abrede der Parteien erstreckt werden. | A. | Baureife der Grundstücke |
 |---|---|---|
@@ -847,7 +837,7 @@ wurde.
 
 Anmerkung im Grundbuch Überbauung geeignet und erschlossen ist.
 
-<sup>1</sup> <sup>3</sup> Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist die Ein Grundstück ist erschlossen, wenn: Auszahlung von Entschädigungen und deren Betrag im Grundbuch ana. die für die betreffende Nutzung hinreichende Zufahrt besteht und die erzumerken. <sup>1</sup> forderlichen Wasser-, Energie- und Abwasserleitungen vorhanden sind bzw.
+<sup>1</sup> Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist die <sup>3</sup>  Ein Grundstück ist erschlossen, wenn: Auszahlung von Entschädigungen und deren Betrag im Grundbuch ana. die für die betreffende Nutzung hinreichende Zufahrt besteht und die erzumerken. <sup>1</sup> forderlichen Wasser-, Energie- und Abwasserleitungen vorhanden sind bzw.
 
 <sup>2</sup> Die Anmeldung dieser Anmerkung beim Grundbuchamt obliegt dem entschädi- so nahe heranführen, dass ein Anschluss ohne erheblichen Aufwand möglich gungspflichtigen Gemeinwesen. ist oder
 
@@ -893,7 +883,7 @@ ten durch das Gemeinwesen, Anschlussmöglichkeiten und Mitfinanzierung der Nachb
 
 Vom Bund genehmigt am 22. Juni 1998.
 
-77 - 1.9.2006 27 28
+78 - 1.1.2007 27 28
 
 Fassadenlänge
 
@@ -968,7 +958,7 @@ Grenzabstände <sup>1</sup>  Abgrabungen und Aufschüttungen, die nicht durch ei
 
 <sup>2</sup> Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge und Gewerden. schosszahl folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
 
-77 - 1.9.2006 29 30
+78 - 1.1.2007 29 30
 
 Stützmauern, steile Böschungen und sonstige bauliche Anlagen, bei denen eine vier Meter von der Strassenlinie, jedoch mindestens sieben Meter von der Absturzgefahr besteht, sind mit den notwendigen Abschrankungen zu versehen. Strassenachse; Diese unterliegen nicht den Abstandsvorschriften. c. an Schienenwegen:
 
@@ -982,12 +972,7 @@ Näher- und Grenzbaurecht der ordentliche Grenzabstand, jedoch mindestens sechs 
 
 <sup>2</sup> Diese Vereinbarungen bedürfen zur Gültigkeit der öffentlichen Beurkundung und eingedolten öffentlichen Gewässern; der Eintragung als Dienstbarkeit in das Grundbuch. Diese Dienstbarkeiten dürfen e. an Waldrändern: nur mit Zustimmung der Baubewilligungsbehörde gelöscht werden. zwanzig Meter;
 
-<sup>3</sup> Der Regierungsrat legt in der Verordnung fest, in welchen Fällen von der Be-
-
-| stellung von Näher- und Grenzbaurechten abgesehen werden kann. | f. | an Fusswegen und Privatstrassen, die von der Gemeinde nicht übernommen |
-|---|---|---|
-
-werden:
+<sup>3</sup> Der Regierungsrat legt in der Verordnung fest, in welchen Fällen von der Bef. an Fusswegen und Privatstrassen, die von der Gemeinde nicht übernommen stellung von Näher- und Grenzbaurechten abgesehen werden kann. werden:
 
 <sup>4</sup> Von der Bestellung eines Grenzbaurechtes kann abgesehen werden, wenn: die gegenüber Nachbargrundstücken einzuhaltenden Grenzabstände; a. die Gemeinden im Rahmen ihrer Nutzungsplanung vorsehen, dass seitlich g. an Friedhöfen: an die Grenze gebaut werden muss. In diesem Falle bestimmt das gemäss Nutzungsplanung zulässige Gebäudeprofil den Umfang des Grenzbaurech- zwanzig Meter. tes (geschlossene Bauweise);
 
@@ -1022,7 +1007,7 @@ flächen; Wo die Baulinien nichts anderes vorsehen, gelten folgende Minimalabst�
 
 <sup>2</sup> Gestaltungsbaulinien legen die Flucht eines Gebäudes verbindlich fest. Den
 
-77 - 1.9.2006 31 32
+78 - 1.1.2007 31 32
 
 Gestaltungsbaulinien gleichgestellt sind die im Rahmen der Zonenplanung Der Regierungsrat regelt in der Verordnung: ausgeschiedenen Gebäudegrundrisse oder Baufelder. a. das Verhältnis sich konkurrenzierender Abstände und Baulinien unterein-
 
@@ -1086,7 +1071,7 @@ wertbare Abfälle und Sonderabfälle aus Haushalten und
 
 Fassung vom 5. Februar 2004 (GS 35.170), in Kraft seit 1. Juli 2004.
 
-77 - 1.9.2006 33 34
+78 - 1.1.2007 33 34
 
 | Bei der Erstellung baulicher Anlagen sind die anerkannten Regeln der Bau- | § 106 | Abstellplätze |
 |---|---|---|
@@ -1144,7 +1129,7 @@ Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine
 
 Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwie-
 
-77 - 1.9.2006 35 36
+78 - 1.1.2007 35 36
 
 | rigen topographischen Verhältnissen können Ausnahmen gestattet werden. | § 112 | Erschliessung |
 |---|---|---|
@@ -1212,7 +1197,7 @@ ist.
 
 <sup>4</sup> Bei vorbestandenen Bauten ausserhalb der Bauzone kann die Baubewilligungs-
 
-77 - 1.9.2006 37 38
+78 - 1.1.2007 37 38
 
 behörde Ausnahmen von den gesetzlichen Waldabstandsbestimmungen gewäh- Sechster Teil: Baupolizei- und Baubewilligungswesen ren, sofern topographische oder betriebliche Gründe oder öffentliche Interessen dies rechtfertigen.<sup>1</sup>
 
@@ -1287,7 +1272,7 @@ Bauten und Bauteile sowie für alle baulichen Anlagen über oder unter der Erde;
 
 Fassung vom 8. Juni 2006 (GS 35.954), in Kraft seit 1. September 2006. Liegenschaften in Kernzonen. Aufgehoben am 8. Juni 2006 (GS 35.954), mit Wirkung ab 1. September 2006.
 
-77 - 1.9.2006 39 40
+78 - 1.1.2007 39 40
 
 Der Regierungsrat legt in der Verordnung fest, welche baulichen Massnahmen für welche baulichen Massnahmen Bauprofile aufzustellen sind. nach Art, Umfang und Befristung der Aufstellungsdauer von der Baubewilligungs-
 
@@ -1358,7 +1343,7 @@ Gesuche Wer gegen ein Bauvorhaben Einwendungen hat, kann Einsprache erheben.
 
 <sup>4</sup> Einsprachen sind innerhalb der Auflagefrist schriftlich an die Baubewilligungsb. welche Unterlagen dem Baugesuch beizulegen sind; behörde zu richten. Sie sind innert zehn Tagen nach Ablauf der Auflagefrist zu
 
-77 - 1.9.2006 41 42
+78 - 1.1.2007 41 42
 
 begründen. Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
 
@@ -1420,7 +1405,7 @@ Amtsblatt während dreissig Tagen öffentlich aufgelegt.
 
 Gegen die Abweisung eines Baugesuches, gegen die an eine Baubewilligung
 
-77 - 1.9.2006 43 44
+78 - 1.1.2007 43 44
 
 geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder erfordern, kann die Gebühr angemessen erhöht werden. gegen andere Verfügungen der Baubewilligungsbehörde können die Betroffenen <sup>3</sup> Die Baubewilligungsgebühr fällt zu zwei Dritteln an den Kanton und zu einem und die Gemeinden innert zehn Tagen bei der Baurekurskommission schriftlich Drittel an die Gemeinde. Ist die Gemeinde für die Erteilung der Baubewilligung und begründet Beschwerde erheben. zuständig, erhält sie zwei Drittel der Gebühr.
 
@@ -1436,25 +1421,31 @@ geknüpften Nebenbestimmungen, gegen Entscheide über Einsprachen oder erfordern
 |---|---|---|
 | schutzdirektion beschwerdeberechtigt. | 1 |
 
-Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bis zu 50'000 Fr. bestraft.
+Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stützenden Erlasse und vollstreckbaren Verfügungen des Kantons und der Gemeinden verstösst, wird mit Busse bestraft.<sup>1</sup>
 
-#### § 134 Baurekurskommission <a id="art-134"></a>
+#### 2
 
-<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht und überdies auf Haft
+##### § 134 Baurekurskommission <a id="art-134"></a>
 
-<sup>1</sup> Die Baurekurskommission besteht aus fünf ordentlichen Mitgliedern und drei erkannt werden. Ersatzmitgliedern. Diese dürfen nicht gleichzeitig dem Kantonsgericht angehören und nicht als Vertreterin oder Vertreter einer Partei auftreten.<sup>2</sup> <sup>3</sup>  Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizerischen Strafgesetzbuches eingezogen.
+<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.
 
-<sup>2</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder und Ersatzmitglieder. Die Baurekurskommission konstituiert sich im übrigen selbst.
+<sup>1</sup> Die Baurekurskommission besteht aus fünf ordentlichen Mitgliedern und drei
 
-#### § 137 Einstellung der Bauarbeiten und Benützungsverbot <a id="art-137"></a>
+<sup>3</sup> Ersatzmitgliedern. Diese dürfen nicht gleichzeitig dem Kantonsgericht angehören Widerrechtliche Gewinne werden nach den Bestimmungen des Schweizeri- und nicht als Vertreterin oder Vertreter einer Partei auftreten.<sup>2</sup> schen Strafgesetzbuches eingezogen.
 
-<sup>3</sup> Die Baurekurskommission entscheidet über Beschwerden in der Regel innert
+<sup>2</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die übrigen Mitglieder und Ersatzmitglieder. Die Baurekurskommission konstituiert sich im
 
-<sup>1</sup> Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten drei Monaten. nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vor-
+##### § 137 Einstellung der Bauarbeiten und Benützungsverbot <a id="art-137"></a>
 
-<sup>4</sup> Der Regierungsrat regelt in der Verordnung die Organisation und das Verfahren schriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Baueinder Baurekurskommission. stellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch.
+übrigen selbst.
 
-<sup>5</sup> Entscheide der Baurekurskommission können beim Kantonsgericht angefochten werden.<sup>3</sup> <sup>2</sup>  Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar.
+<sup>1</sup> Wird mit den Bauarbeiten unberechtigterweise begonnen oder werden Bauten
+
+<sup>3</sup> Die Baurekurskommission entscheidet über Beschwerden in der Regel innert nicht den genehmigten Plänen entsprechend oder entgegen gesetzlichen Vordrei Monaten. schriften gebaut oder genutzt, verfügt die Baubewilligungsbehörde die Bauein-
+
+<sup>4</sup> Der Regierungsrat regelt in der Verordnung die Organisation und das Verfahren stellung oder nötigenfalls ein Benutzungsverbot unter Androhung der Ungehorder Baurekurskommission. samsstrafe gemäss Schweizerischem Strafgesetzbuch.
+
+<sup>5</sup> <sup>2</sup> Entscheide der Baurekurskommission können beim Kantonsgericht angefochten Baueinstellungen und Benutzungsverbote sind sofort vollstreckbar. werden.<sup>3</sup>
 
 <sup>3</sup> Falls eine nachträgliche Baubewilligung nicht erteilt werden kann, ordnet die Baubewilligungsbehörde unter Ansetzung einer angemessenen Frist die Wiederherstellung des rechtmässigen Zustandes an.
 
@@ -1462,87 +1453,98 @@ Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder die sich darauf stüt
 
 #### § 138 Beseitigung und Ersatzvornahme <a id="art-138"></a>
 
-#### § 135 Gebühren <a id="art-135"></a>
-
 <sup>1</sup> Unabhängig von einer Strafverfolgung kann die Baubewilligungsbehörde unter
 
-<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührendie Beseitigung vorschriftswidriger Zustände verfügen. ordnung.
+#### § 135 Gebühren <a id="art-135"></a>
 
-<sup>2</sup> Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und
+Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch
 
-<sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prü- Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen. fungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendi-
+<sup>1</sup> Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen wird die Beseitigung vorschriftswidriger Zustände verfügen. eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebühren-
 
-<sup>3</sup> gen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an.
+<sup>2</sup> Als vorschriftswidrig gilt auch der ungenügende Unterhalt von Bauten und ordnung. Anlagen, wenn dadurch Gefahren für Mensch und Tier ausgehen.
+
+<sup>2</sup> Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prü-
+
+<sup>3</sup> Sofern dieser Anordnung nicht innert der angesetzten Frist Folge geleistet wird, fungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung ordnet die Baubewilligungsbehörde eine Ersatzvornahme auf Kosten der Unterhaltspflichtigen an.
 
 <sup>1</sup> <sup>Aufgehoben am 10. Juni 2004 (GS 35.302), mit Wirkung ab 1. Januar 2004.</sup>
 
-<sup>4</sup> Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002. Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002.
+Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002. <sup>Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.</sup>
 
-77 - 1.9.2006 45 46
+Ergänzung vom 22. Februar 2001 (GS 34.208), in Kraft seit 1. April 2002. <sup>Fassung vom 21. April 2005 (GS 35.1089), in Kraft seit 1. Januar 2007.</sup>
 
-| Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, | § 144 | Änderung des Gesetzes über das Gastgewerbe und den Klein- |
+78 - 1.1.2007 45 46
+
+| Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne | § 144 | Änderung des Gesetzes über das Gastgewerbe und den Klein- |
 |---|---|---|
-| das allen anderen Pfandrechten vorgeht. | und Mittelhandel mit alkoholhaltigen Getränken |
+| Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, | und Mittelhandel mit alkoholhaltigen Getränken |
+| das allen anderen Pfandrechten vorgeht. | (Wirtschaftsgesetz) |
 
-### (Wirtschaftsgesetz)
-
-<sup>1</sup> Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt
+<sup>1</sup> Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie folgt geändert: ...<sup>2</sup>
 
 ## Siebenter Teil: Übergangs- und Schlussbestimmungen
 
-geändert: ...<sup>2</sup>
-
-### A. Übergangsbestimmungen
-
-#### § 145 Änderung des Gesetzes über den Wasserbau und die Nutzung der Gewässer <a id="art-145"></a>
-
-#### § 139 Übergangsbestimmungen <a id="art-139"></a>
+### § 145 Änderung des Gesetzes über den Wasserbau und die Nutzung A. Übergangsbestimmungen der Gewässer <a id="art-145"></a>
 
 <sup>3</sup> Das Gesetz vom 2. September 1974 über den Wasserbau und die Nutzung der
 
-<sup>1</sup> Kanton und Gemeinden müssen ihre Vorschriften diesem Gesetz innerhalb von Gewässer wird wie folgt geändert: ...<sup>4</sup> fünf Jahren seit Inkrafttreten anpassen. Der Regierungsrat kann diese Frist für Gemeinden auf deren Gesuch hin erstrecken.
+### § 139 Übergangsbestimmungen <a id="art-139"></a>
 
-#### 5
+Gewässer wird wie folgt geändert: ...<sup>4</sup>
 
-##### § 146 Änderung des Umweltschutzgesetzes Basel-Landschaft <a id="art-146"></a>
+<sup>1</sup> Kanton und Gemeinden müssen ihre Vorschriften diesem Gesetz innerhalb von fünf Jahren seit Inkrafttreten anpassen. Der Regierungsrat kann diese Frist für
 
-<sup>2</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 wird wie folgt neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt. geändert: ...<sup>6</sup>
+### 5
 
-##### § 147 Änderung des Gesetzes über die Erbschafts- und B. Änderung bisherigen Rechts Schenkungssteuer <a id="art-147"></a>
+#### § 146 Änderung des Umweltschutzgesetzes Basel-Landschaft <a id="art-146"></a>
 
-<sup>7</sup> Das Gesetz vom 7. Januar 1980 über die Erbschafts- und Schenkungssteuer
+Gemeinden auf deren Gesuch hin erstrecken. Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 wird wie folgt
 
-##### § 140 Änderung des Verwaltungsverfahrensgesetzes <a id="art-140"></a>
+<sup>2</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem geändert: ...<sup>6</sup> neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
 
-wird wie folgt geändert: ...<sup>8</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 wird wie folgt geändert: ...
+#### § 147 Änderung des Gesetzes über die Erbschafts- und Schenkungssteuer B. Änderung bisherigen Rechts <a id="art-147"></a>
 
-<sup>1</sup> <sup>2</sup>
+Das Gesetz vom 7. Januar 1980 über die Erbschafts- und Schenkungssteuer
 
-##### § 148 Änderung des Gesetzes betreffend die Zivilprozessordnung <a id="art-148"></a>
+<sup>7</sup>
 
-##### § 141 Änderung des Gesetzes über die Verfassungs- und (ZPO) Verwaltungsprozessordnung <a id="art-141"></a>
+wird wie folgt geändert: ...<sup>8</sup>
 
-<sup>9</sup> Das Gesetz vom 21. September 1961 betreffend die Zivilprozessordnung (ZPO) Das Gesetz vom 16. Dezember 1993 über die Verfassungs- und Verwaltungs-
+#### § 140 Änderung des Verwaltungsverfahrensgesetzes <a id="art-140"></a>
 
-<sup>3</sup> wird wie folgt geändert: ...<sup>10</sup> prozessordnung wird wie folgt geändert: ...<sup>4</sup>
+<sup>1</sup> <sup>2</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 wird wie folgt geändert: ...
 
-##### § 149 Änderung des Gesetzes über die Organisation und die <a id="art-149"></a>
+#### § 148 Änderung des Gesetzes betreffend die Zivilprozessordnung (ZPO) <a id="art-148"></a>
 
-##### § 142 Änderung des Gesetzes über die Enteignung Verwaltung der Gemeinden (Gemeindegesetz) <a id="art-142"></a>
+#### § 141 Änderung des Gesetzes über die Verfassungs- und <a id="art-141"></a>
 
-Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...<sup>5</sup>
+<sup>9</sup> Das Gesetz vom 21. September 1961 betreffend die Zivilprozessordnung (ZPO)
 
-<sup>11</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>12</sup>
+### Verwaltungsprozessordnung
 
-##### § 143 Änderung des Gesetzes über die Einführung des Zivilgesetzbuches (EG ZGB) <a id="art-143"></a>
+wird wie folgt geändert: ...<sup>10</sup> Das Gesetz vom 16. Dezember 1993 über die Verfassungs- und Verwaltungs-
 
-##### § 150 Änderung des Strassengesetzes <a id="art-150"></a>
+<sup>3</sup>
 
-<sup>6</sup> Das Gesetz vom 30. Mai 1911 über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...<sup>7</sup>
+prozessordnung wird wie folgt geändert: ...<sup>4</sup>
 
-<sup>1</sup> <sup>GS 21.425, SGS 540</sup>
+#### § 149 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) <a id="art-149"></a>
 
-<sup>2</sup> <sup>GS 33.334</sup>
+#### § 142 Änderung des Gesetzes über die Enteignung <a id="art-142"></a>
+
+<sup>11</sup> Das Gesetz vom 28. Mai 1970 über die Organisation und die Verwaltung der Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...<sup>5</sup> Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...<sup>12</sup>
+
+#### § 143 Änderung des Gesetzes über die Einführung des <a id="art-143"></a>
+
+#### § 150 Änderung des Strassengesetzes Zivilgesetzbuches (EG ZGB) <a id="art-150"></a>
+
+<sup>6</sup>
+
+| Das Gesetz vom 30. Mai 1911 über die Einführung des Zivilgesetzbuches (EG | 1 | GS 21.425, SGS 540 |
+|---|---|---|
+| 2 | GS 33.334 |
+
+ZGB) wird wie folgt geändert: ...<sup>7</sup>
 
 <sup>3</sup> <sup>GS 25.653, SGS 445</sup>
 
@@ -1559,7 +1561,7 @@ Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...<
 | GS 16.104, SGS 211 | 11 GS 24.293, SGS 180 |
 | GS 33.333 | 12 GS 33.336 |
 
-77 - 1.9.2006 47
+78 - 1.1.2007 47
 
 Das Strassengesetz vom 24. März 1986 wird wie folgt geändert: ...
 
@@ -1605,4 +1607,4 @@ GS 29.612, SGS 400.12
 
 Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
 
-77 - 1.9.2006
+78 - 1.1.2007
