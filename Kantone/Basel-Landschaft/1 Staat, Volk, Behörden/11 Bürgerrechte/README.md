@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [110](110%20B%C3%BCrgerrechtsgesetz%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz | BüG BL | 2001-01-01 | 2001-01-01 |
-| [111](111%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARG%29.md) | Gesetz über Niederlassung und Aufenthalt | ARG | 1972-07-01 | 1972-07-01 |
-| [111.11](111.11%20Reglement%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARV%29.md) | Reglement über Niederlassung und Aufenthalt | ARV | 1973-11-01 | 1973-11-01 |
+| [110](110%20B%C3%BCrgerrechtsgesetz%20%28B%C3%BCG%20BL%29.md) | Bürgerrechtsgesetz | BüG BL | 2001-01-01 | 2007-01-01 |
+| [111](111%20Gesetz%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARG%29.md) | Gesetz über Niederlassung und Aufenthalt | ARG | 1972-07-01 | 2007-01-01 |
+| [111.11](111.11%20Reglement%20%C3%BCber%20Niederlassung%20und%20Aufenthalt%20%28ARV%29.md) | Reglement über Niederlassung und Aufenthalt | ARV | 1973-11-01 | 2007-01-01 |
 | [111.12](111.12%20Verordnung%20%C3%BCber%20Geb%C3%BChren%20f%C3%BCr%20Niederlassung%20und%20Aufenthalt.md) | Verordnung über Gebühren für Niederlassung und Aufenthalt |  | 2001-10-01 | 2001-10-01 |
 | [112](112%20Kantonales%20Gesetz%20%C3%BCber%20die%20Zwangsmassnahmen%20im%20Ausl%C3%A4nderrecht.md) | Kantonales Gesetz über die Zwangsmassnahmen im Ausländerrecht |  | 2006-01-01 | 2006-01-01 |
 | [112.10](112.10%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20Aufenthalt%20und%20Niederlassung%20der%20Ausl%C3%A4nder.md) | Verordnung zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer |  | 2003-06-01 | 2003-06-01 |
