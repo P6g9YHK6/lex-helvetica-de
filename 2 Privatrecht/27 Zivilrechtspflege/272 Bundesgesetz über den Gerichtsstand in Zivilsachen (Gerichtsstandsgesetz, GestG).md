@@ -3,8 +3,8 @@ sr: "272"
 title: "Bundesgesetz vom 24. März 2000 über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG)"
 short: "GestG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/374"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20040701/de"
-version_date: "2004-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2000/374/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "2000-03-24"
 in_force_since: "2001-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Gerichtsstandsgesetz, GestG)
 
-vom 24. März 2000 (Stand am 1. Juni 2004)
+vom 24. März 2000 (Stand am 19. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 ### Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> Dieses Gesetz regelt die örtliche Zuständigkeit in Zivilsachen, wenn kein internationales Verhältnis vorliegt.
+<sup>1</sup> Dieses Gesetz regelt die örtliche Zuständigkeit in Zivilsachen, wenn kein inter-nationales Verhältnis vorliegt.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen über die Zuständigkeit:
 
@@ -54,9 +54,6 @@ beschliesst:
 
 - a. für Klagen gegen eine natürliche Person das Gericht an deren Wohnsitz;
 - b. für Klagen gegen eine juristische Person das Gericht an deren Sitz;
-
-AS 2000 2355
-
 - c. für Klagen gegen den Bund ein Gericht in der Stadt Bern;
 - d. für Klagen gegen öffentlich-rechtliche Anstalten oder Körperschaften des Bundes ein Gericht an deren Sitz.
 
@@ -147,6 +144,19 @@ Für Begehren auf Berichtigung des Zivilstandsregisters ist das Gericht am Ort d
 
 <sup>2</sup> Für Begehren der Aufsichtsbehörde in Betreibungssachen um Anordnung der Gütertrennung ist das Gericht am Wohnsitz des Schuldners oder der Schuldnerin zwingend zuständig.
 
+#### Art. 15a[^art_15a-1] <a id="art-15a"></a>
+
+Begehren und Klagen bei eingetragener Partnerschaft
+
+Das Gericht am Wohnsitz einer Partei ist zwingend zuständig für:
+
+- a. gerichtliche Massnahmen bei eingetragenen Partnerschaften;
+- b. Klagen auf Ungültigkeit der eingetragenen Partnerschaft;
+- c. gemeinsame Begehren und Klagen auf Auflösung der eingetragenen Partnerschaft;
+- d. Klagen auf Ergänzung oder Abänderung eines Urteils auf Auflösung der eingetragenen Partnerschaft.
+
+[^art_15a-1]: Eingefügt durch Anhang Ziff. 14 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
+
 #### Art. 16 Feststellung und Anfechtung des Kindsverhältnisses <a id="art-16"></a>
 
 Für Klagen auf Feststellung oder Anfechtung des Kindsverhältnisses ist das Gericht am Wohnsitz einer Partei zurzeit der Geburt beziehungsweise der Adoption oder der Klage zwingend zuständig.
@@ -162,11 +172,12 @@ Das Gericht am Wohnsitz einer Partei ist zwingend zuständig für:
 
 #### Art. 18 <a id="art-18"></a>
 
-<sup>1</sup> Für erbrechtliche Klagen sowie für Klagen über die güterrechtliche Auseinandersetzung bei Tod eines Ehegatten ist das Gericht am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig. Klagen über die erbrechtliche Zuweisung eines landwirtschaftlichen Gewerbes oder Grundstückes (Art. 11 ff. des Bundesgesetzes vom 4. Oktober 1991[^art_18-1] über das bäuerliche Bodenrecht) können auch am Ort der gelegenen Sache erhoben werden.
+<sup>1</sup> Für erbrechtliche Klagen sowie für Klagen über die güterrechtliche Auseinandersetzung bei Tod eines Ehegatten, einer eingetragenen Partnerin oder eines eingetragenen Partners ist das Gericht am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig.[^art_18-1] Klagen über die erbrechtliche Zuweisung eines landwirtschaftlichen Gewerbes oder Grundstückes (Art. 11 ff. des BG vom 4. Okt. 1991[^art_18-2] über das bäuerliche Bodenrecht) können auch am Ort der gelegenen Sache erhoben werden.
 
 <sup>2</sup> Für Massnahmen im Zusammenhang mit dem Erbgang ist die Behörde am letzten Wohnsitz des Erblassers oder der Erblasserin zuständig; ist der Tod nicht am Wohnsitz eingetreten, so macht die Behörde des Sterbeortes derjenigen des Wohnortes Mitteilung und trifft die nötigen Massnahmen zur Sicherung der Vermögenswerte am Sterbeort.
 
-[^art_18-1]: SR 211.412.11 
+[^art_18-1]: Fassung gemäss Anhang Ziff. 14 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
+[^art_18-2]: SR 211.412.11 
 
 ### 4. Abschnitt: Sachenrecht
 
@@ -270,11 +281,13 @@ Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^art_29a-2] stü
 
 Für die Ermächtigung zur Einberufung der Gläubigerversammlung bei Anleihensobligationen ist das Gericht des gegenwärtigen oder des letzten Wohnsitzes oder der geschäftlichen Niederlassung des Schuldners oder der Schuldnerin zuständig.
 
-#### Art. 32 Anlagefonds <a id="art-32"></a>
+#### Art. 32[^art_32-1] <a id="art-32"></a>
 
-Für Klagen der Anleger[^art_32-1] gegen die Fondsleitung, die Depotbank, den Vertriebsträger, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die Vertretung der Anlegergemeinschaft, den Beobachter sowie gegen den Sachwalter eines Anlagefonds ist das Gericht am Sitz der Fondsleitung zwingend zuständig.
+Kollektive Kapitalanlagen
 
-[^art_32-1]: Zur besseren Lesbarkeit wird hier ausnahmsweise das generische Maskulinum verwendet. 
+Für Klagen der Anleger gegen die Fondsleitung, die Investmentgesellschaft mit variablem Kapital, die Kommanditgesellschaft für kollektive Kapitalanlagen, die Investmentgesellschaft mit festem Kapital, die Depotbank, die Vermögensverwalterin oder den Vermögensverwalter, den Vertriebsträger, den Vertreter ausländischer kollektiver Kapitalanlagen, den Revisions- oder Liquidationsbeauftragten, den Schätzungsexperten, die Vertretung der Anlegergemeinschaft, den Beobachter sowie gegen den Sachwalter einer kollektiven Kapitalanlage ist das Gericht am Sitz des jeweils betroffenen Bewilligungsträgers zwingend zuständig.
+
+[^art_32-1]: Fassung gemäss Anhang Ziff. II 2 des Kollektivanlagengesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2007 (SR 951.31). 
 
 ## 4. Kapitel: Vorsorgliche Massnahmen
 
@@ -328,7 +341,7 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach bisherigem R
 
 ### Änderung von Bundesgesetzen
 
-#### 1. Bundesrechtspflegegesetz[^1_bundesrechtspflegegesetz13-1]
+#### 1. Bundesrechtspflegegesetz vom 16. Dezember 1943[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]
 
 Ingress
 
@@ -338,9 +351,9 @@ Art. 41 Abs. 2
 
 …
 
-[^1_bundesrechtspflegegesetz13-1]: SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-#### 2. Zivilgesetzbuch[^2_zivilgesetzbuch14-1]
+#### 2. Zivilgesetzbuch[^2_zivilgesetzbuch16-1]
 
 Ingress
 
@@ -356,9 +369,7 @@ Art. 135 Abs. 1
 
 Art. 180 und 186
 
-Aufgehoben
-
-Art. 190 Randtitel und Abs. 2
+Aufgehoben Art. 190 Randtitel und Abs. 2
 
 …
 
@@ -366,7 +377,9 @@ Art. 190 Randtitel und Abs. 2
 
 Art. 194
 
-Aufgehoben Art. 220 Abs. 3
+Aufgehoben
+
+Art. 220 Abs. 3
 
 …
 
@@ -396,9 +409,9 @@ Art. 712l Abs. 2
 
 …
 
-[^2_zivilgesetzbuch14-1]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^2_zivilgesetzbuch16-1]: SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 3. Bundesgesetz vom 4. Oktober 1991[^3_bundesgesetz_vom_4_oktober_199115_über-1] über das bäuerliche Bodenrecht
+#### 3. Bundesgesetz vom 4. Oktober 1991[^3_bundesgesetz_vom_4_oktober_199117_über-1] über das bäuerliche Bodenrecht
 
 Ingress
 
@@ -408,21 +421,23 @@ Art. 82
 
 Aufgehoben
 
-[^3_bundesgesetz_vom_4_oktober_199115_über-1]: SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^3_bundesgesetz_vom_4_oktober_199117_über-1]: SR 211.412.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-#### 4. Bundesgesetz vom 16. Dezember 1983[^4_bundesgesetz_vom_16_dezember_198316_üb-1] über den Erwerb
+#### 4. Bundesgesetz vom 16. Dezember 1983[^4_bundesgesetz_vom_16_dezember_198318_üb-1] über den Erwerb
 
-[^4_bundesgesetz_vom_16_dezember_198316_üb-1]: SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^4_bundesgesetz_vom_16_dezember_198318_üb-1]: SR 211.412.41. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ### von Grundstücken durch Personen im Ausland
 
 Ingress
 
-... Art. 27 Abs. 1 Einleitungssatz
+…
+
+Art. 27 Abs. 1 Einleitungssatz
 
 …
 
-#### 5. Obligationenrecht[^5_obligationenrecht17-1]
+#### 5. Obligationenrecht[^5_obligationenrecht19-1]
 
 Art. 40g
 
@@ -452,17 +467,15 @@ Art. 981 Randtitel und Abs. 2
 
 Art. 1072 Abs. 1
 
-…
-
-Art. 1165 Abs. 4
+... Art. 1165 Abs. 4
 
 Aufgehoben
 
-[^5_obligationenrecht17-1]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^5_obligationenrecht19-1]: SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 6. Bundesgesetz vom 28. März 1905[^6_bundesgesetz_vom_28_märz_190518_über_d-1] über die Haftpflicht
+#### 6. Bundesgesetz vom 28. März 1905[^6_bundesgesetz_vom_28_märz_190520_über_d-1] über die Haftpflicht
 
-[^6_bundesgesetz_vom_28_märz_190518_über_d-1]: SR 221.112.742 
+[^6_bundesgesetz_vom_28_märz_190520_über_d-1]: SR 221.112.742 
 
 ### der Eisenbahn- und Dampfschifffahrtsunternehmungen und der Schweizerischen Post 
 
@@ -470,9 +483,9 @@ Art. 19
 
 Aufgehoben
 
-#### 7. Bundesgesetz vom 4. Oktober 1985[^7_bundesgesetz_vom_4_oktober_198519_über-1] über die landwirtschaftliche
+#### 7. Bundesgesetz vom 4. Oktober 1985[^7_bundesgesetz_vom_4_oktober_198521_über-1] über die landwirtschaftliche
 
-[^7_bundesgesetz_vom_4_oktober_198519_über-1]: SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^7_bundesgesetz_vom_4_oktober_198521_über-1]: SR 221.213.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ### Pacht
 
@@ -486,7 +499,7 @@ Art. 48 Sachüberschrift und Abs. 2
 
 <sup>2</sup> Aufgehoben
 
-#### 8. Bundesgesetz vom 2. April 1908[^8_bundesgesetz_vom_2_april_190820_über_d-1] über den Versicherungsvertrag
+#### 8. Bundesgesetz vom 2. April 1908[^8_bundesgesetz_vom_2_april_190822_über_d-1] über den Versicherungsvertrag
 
 Ingress
 
@@ -496,19 +509,19 @@ Art. 46a
 
 …
 
-[^8_bundesgesetz_vom_2_april_190820_über_d-1]: SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^8_bundesgesetz_vom_2_april_190822_über_d-1]: SR 221.229.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 #### 9. Urheberrechtsgesetz vom 9. Oktober 1992[^9_urheberrechtsgesetz_vom_9_oktober_1992-1]
 
 Ingress
 
-…
-
-Art. 64 Sachüberschrift sowie Abs. 1 und 2
+... Art. 64 Sachüberschrift sowie Abs. 1 und 2
 
 …
 
-<sup>1</sup> und <sup>2</sup> Aufgehoben Art. 65 Abs. 3
+<sup>1</sup> und <sup>2</sup> Aufgehoben
+
+Art. 65 Abs. 3
 
 Aufgehoben
 
@@ -532,7 +545,7 @@ Aufgehoben
 
 [^10_markenschutzgesetz_vom_28_august_1992-1]: SR 232.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 11. Patentgesetz vom 25. Juni 1954[^11_patentgesetz_vom_25_juni_195423-1]
+#### 11. Patentgesetz vom 25. Juni 1954[^11_patentgesetz_vom_25_juni_195425-1]
 
 Ingress
 
@@ -542,21 +555,19 @@ Art. 75, 78, 86 Abs. 3
 
 Aufgehoben
 
-[^11_patentgesetz_vom_25_juni_195423-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^11_patentgesetz_vom_25_juni_195425-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-#### 12. Sortenschutzgesetz vom 20. März 1975[^12_sortenschutzgesetz_vom_20_märz_197524-1]
+#### 12. Sortenschutzgesetz vom 20. März 1975[^12_sortenschutzgesetz_vom_20_märz_197526-1]
 
 Ingress
 
-…
-
-Art. 41 und 47
+... Art. 41 und 47
 
 Aufgehoben
 
-[^12_sortenschutzgesetz_vom_20_märz_197524-1]: SR 232.16. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^12_sortenschutzgesetz_vom_20_märz_197526-1]: SR 232.16. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
-#### 13. Bundesgesetz vom 19. Juni 1992[^13_bundesgesetz_vom_19_juni_199225_über_-1] über den Datenschutz
+#### 13. Bundesgesetz vom 19. Juni 1992[^13_bundesgesetz_vom_19_juni_199227_über_-1] über den Datenschutz
 
 Ingress
 
@@ -566,11 +577,11 @@ Art. 15 Abs. 4
 
 …
 
-[^13_bundesgesetz_vom_19_juni_199225_über_-1]: SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^13_bundesgesetz_vom_19_juni_199227_über_-1]: SR 235.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 14. Bundesgesetz vom 19. Dezember 1986[^14_bundesgesetz_vom_19_dezember_198626_g-1] gegen den
+#### 14. Bundesgesetz vom 19. Dezember 1986[^14_bundesgesetz_vom_19_dezember_198628_g-1] gegen den
 
-[^14_bundesgesetz_vom_19_dezember_198626_g-1]: SR 241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^14_bundesgesetz_vom_19_dezember_198628_g-1]: SR 241. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
 ### unlauteren Wettbewerb
 
@@ -584,7 +595,7 @@ Art. 12 Sachüberschrift und Abs. 1
 
 <sup>1</sup> Aufgehoben
 
-#### 15. Kartellgesetz vom 6. Oktober 1995[^15_kartellgesetz_vom_6_oktober_199527-1]
+#### 15. Kartellgesetz vom 6. Oktober 1995[^15_kartellgesetz_vom_6_oktober_199529-1]
 
 Ingress
 
@@ -594,7 +605,7 @@ Art. 14 Abs. 2
 
 Aufgehoben
 
-[^15_kartellgesetz_vom_6_oktober_199527-1]: SR 251. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^15_kartellgesetz_vom_6_oktober_199529-1]: SR 251. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 #### 16. Kernenergiehaftpflichtgesetz vom 18. März 1983[^16_kernenergiehaftpflichtgesetz_vom_18_m-1]
 
@@ -636,21 +647,19 @@ Art. 95 Abs. 1 erster Satzteil
 
 [^18_eisenbahngesetz_vom_20_dezember_19573-1]: SR 742.101. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 19. Bundesgesetz vom 5. Oktober 1990[^19_bundesgesetz_vom_5_oktober_199031_übe-1] über die Anschlussgleise
+#### 19. Bundesgesetz vom 5. Oktober 1990[^19_bundesgesetz_vom_5_oktober_199033_übe-1] über die Anschlussgleise
 
 Ingress
 
-…
-
-Art. 21 Abs. 4
+... Art. 21 Abs. 4
 
 …
 
-[^19_bundesgesetz_vom_5_oktober_199031_übe-1]: SR 742.141.5. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^19_bundesgesetz_vom_5_oktober_199033_übe-1]: SR 742.141.5. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 20. Bundesgesetz vom 29. März 1950[^20_bundesgesetz_vom_29_märz_195032_über-1] über
+#### 20. Bundesgesetz vom 29. März 1950[^20_bundesgesetz_vom_29_märz_195034_über-1] über
 
-[^20_bundesgesetz_vom_29_märz_195032_über-1]: SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^20_bundesgesetz_vom_29_märz_195034_über-1]: SR 744.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ### die Trolleybusunternehmungen
 
@@ -694,7 +703,7 @@ Aufgehoben
 
 [^22_postorganisationsgesetz_vom_30_april_-1]: SR 783.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 23. Postgesetz vom 30. April 1997[^23_postgesetz_vom_30_april_199735-1]
+#### 23. Postgesetz vom 30. April 1997[^23_postgesetz_vom_30_april_199737-1]
 
 Ingress
 
@@ -704,7 +713,7 @@ Art. 17 Abs. 2
 
 Aufgehoben
 
-[^23_postgesetz_vom_30_april_199735-1]: SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^23_postgesetz_vom_30_april_199737-1]: SR 783.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 #### 24. Telekommunikationsunternehmungsgesetz vom 30. April 1997[^24_telekommunikationsunternehmungsgesetz-1]
 
@@ -742,7 +751,7 @@ Aufgehoben
 
 [^25_arbeitsvermittlungsgesetz_vom_6_oktob-1]: SR 823.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
 
-#### 26. Bundesgesetz vom 4. Oktober 1930[^26_bundesgesetz_vom_4_oktober_193038_übe-1] über die Handelsreisenden
+#### 26. Bundesgesetz vom 4. Oktober 1930[^26_bundesgesetz_vom_4_oktober_193040_übe-1] über die Handelsreisenden
 
 Ingress
 
@@ -752,9 +761,9 @@ Art. 11
 
 Aufgehoben
 
-[^26_bundesgesetz_vom_4_oktober_193038_übe-1]: [AS 10 219, 2000 2355 Anhang Ziff. 26. AS 2002 3080 Art. 20]. Siehe heute: das BG vom 23. März 2001 über das Gewerbe der Reisenden (SR 943.1). 
+[^26_bundesgesetz_vom_4_oktober_193040_übe-1]: [AS 10 219, 2000 2355 Anhang Ziff. 26. AS 2002 3080 Art. 20]. Siehe heute: das BG vom 23. März 2001 über das Gewerbe der Reisenden (SR 943.1). 
 
-#### 27. Anlagefondsgesetz vom 18. März 1994[^27_anlagefondsgesetz_vom_18_märz_199439-1]
+#### 27. Anlagefondsgesetz vom 18. März 1994[^27_anlagefondsgesetz_vom_18_märz_199441-1]
 
 Ingress
 
@@ -764,7 +773,7 @@ Ingress
 
 Aufgehoben
 
-[^27_anlagefondsgesetz_vom_18_märz_199439-1]: SR 951.31. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
+[^27_anlagefondsgesetz_vom_18_märz_199441-1]: [AS 1994 2523, 2004 1985 Anhang Ziff. II 4. AS 2006 5379 Anhang Ziff. I]. 
 
 #### 28. Versicherungsaufsichtsgesetz vom 23. Juni 1978[^28_versicherungsaufsichtsgesetz_vom_23_j-1]
 
@@ -780,4 +789,4 @@ Art. 28 und 29
 
 Aufgehoben
 
-[^28_versicherungsaufsichtsgesetz_vom_23_j-1]: SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
+[^28_versicherungsaufsichtsgesetz_vom_23_j-1]: [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12. AS 2005 5269 Anhang Ziff. I 3] 
