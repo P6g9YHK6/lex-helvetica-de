@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 60](https://img.shields.io/badge/Erlasse-60-A3261F)
+![Erlasse: 61](https://img.shields.io/badge/Erlasse-61-A3261F)
 
 ## Bereiche
 
@@ -73,3 +73,4 @@
 | [439.33-1](439.33-1%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Herstellung%20und%20den%20Vertrieb%20von%20Informationsmitteln%E2%80%A6.md) | Interkantonale Vereinbarung vom 27. September 2001 über die Herstellung und den Vertrieb von Informationsmitteln in der Studien- und Berufsberatung |  | 2003-04-01 | 2003-04-01 |
 | [439.35-1](439.35-1%20Vereinbarung%20%C3%BCber%20den%20Sprachaustausch%20von%20Sch%C3%BClerinnen%20und%20Sch%C3%BClern%20in%20den%20Regionen%20Pays-d%27Enhaut%E2%80%A6.md) | Vereinbarung über den Sprachaustausch von Schülerinnen und Schülern in den Regionen Pays-d'Enhaut und Obersimmental-Saanen |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Vereinbarung%20%C3%BCber%20die%20Vetsuisse-Fakult%C3%A4t%20der%20Universit%C3%A4ten%20Bern%20und%20Z%C3%BCrich.md) | Vereinbarung über die Vetsuisse-Fakultät der Universitäten Bern und Zürich |  | 2006-09-01 | 2006-09-01 |
+| [439.51-1](439.51-1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Jura%20zur%20Errichtung%20der%20interjurassischen%E2%80%A6%20%28IKOLAB%29.md) | Vereinbarung zwischen den Kantonen Bern und Jura zur Errichtung der interjurassischen Kommission für die land- und hauswirtschaftliche Berufsbildung (IKOLAB) |  | 2007-01-01 | 2007-01-01 |
