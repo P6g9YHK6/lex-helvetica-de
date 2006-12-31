@@ -13,4 +13,4 @@
 | [813.11](813.11%20Vollzugsverordnung%20zum%20Finanzausgleichsgesetz.md) | Vollzugsverordnung zum Finanzausgleichsgesetz |  | 2004-01-01 | 2006-08-01 |
 | [813.30](813.30%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Rahmenvereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich |  | 2006-06-07 | 2006-06-07 |
 | [813.51](813.51%20Dekret%20%C3%BCber%20die%20Ausgleichsbeitr%C3%A4ge%20an%20die%20katholischen%20Kirchgemeinden%20%28Ausgleichsdekret%29.md) | Dekret über die Ausgleichsbeiträge an die katholischen Kirchgemeinden | Ausgleichsdekret | 1992-10-01 | 1992-10-01 |
-| [813.52](813.52%20Reglement%20%C3%BCber%20den%20Finanzausgleich.md) | Reglement über den Finanzausgleich |  | 2002-01-01 | 2002-01-01 |
+| [813.52](813.52%20Reglement%20%C3%BCber%20den%20Finanzausgleich.md) | Reglement über den Finanzausgleich |  | 2002-01-01 | 2007-01-01 |

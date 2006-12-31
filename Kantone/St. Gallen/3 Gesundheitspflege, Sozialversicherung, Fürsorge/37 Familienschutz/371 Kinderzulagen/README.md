@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371.1](371.1%20Kinderzulagengesetz%20%28KZG%29.md) | Kinderzulagengesetz | KZG | 2003-01-01 | 2003-01-01 |
+| [371.1](371.1%20Kinderzulagengesetz%20%28KZG%29.md) | Kinderzulagengesetz | KZG | 2003-01-01 | 2007-01-01 |
 | [371.11](371.11%20Kinderzulagenverordnung%20%28KZV%29.md) | Kinderzulagenverordnung | KZV | 2001-01-01 | 2001-01-01 |
 | [371.14](371.14%20Beschluss%20%C3%BCber%20den%20Beitrag%20der%20Landwirte%20an%20die%20kantonale%20Familienausgleichskasse%20nach%E2%80%A6.md) | Beschluss über den Beitrag der Landwirte an die kantonale Familienausgleichskasse nach Kinderzulagengesetz |  | 2005-01-01 | 2006-01-01 |
 | [371.15](371.15%20Reglement%20der%20kantonalen%20Familienausgleichskasse.md) | Reglement der kantonalen Familienausgleichskasse |  | 1976-01-01 | 1976-01-01 |
