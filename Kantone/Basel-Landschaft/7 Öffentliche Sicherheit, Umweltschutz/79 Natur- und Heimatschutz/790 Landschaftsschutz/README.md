@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 36](https://img.shields.io/badge/Erlasse-36-A3261F)
+![Erlasse: 37](https://img.shields.io/badge/Erlasse-37-A3261F)
 
 ## Erlasse
 
@@ -26,6 +26,7 @@
 | [790.415](790.415%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSchanz-Walten%C2%BB%2C%20Eptingen%20und%20Diegten.md) | Verordnung über das Naturschutzgebiet «Schanz-Walten», Eptingen und Diegten |  | 1999-05-01 | 1999-05-01 |
 | [790.416](790.416%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABEdlisberg-Meiersberg%C2%BB%2C%20Oberdorf%20und%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Edlisberg-Meiersberg», Oberdorf und Waldenburg |  | 2007-01-01 | 2007-01-01 |
 | [790.417](790.417%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWildenstein%C2%BB%2C%20Bubendorf.md) | Verordnung über das Naturschutzgebiet «Wildenstein», Bubendorf |  | 2007-01-01 | 2007-01-01 |
+| [790.418](790.418%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABD%C3%BCrstelberg%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Dürstelberg», Langenbruck |  | 2007-01-01 | 2007-01-01 |
 | [790.421](790.421%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTenniker%20Fluh%20-%20Sangeten%C2%BB%2C%20Tenniken.md) | Verordnung über das Naturschutzgebiet «Tenniker Fluh - Sangeten», Tenniken |  | 1998-11-01 | 1998-11-01 |
 | [790.424](790.424%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFr%C3%B6schenegg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz |  | 1999-02-01 | 1999-02-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
