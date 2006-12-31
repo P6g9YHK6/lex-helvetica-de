@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -485,7 +485,7 @@ IX. Strafbestimmungen
 
 ## § 58 <sup>36</sup> <a id="art-58"></a>
 
-Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 15 Absatz 2, 21 Absatz 1, 25, 26 Absatz 3, 27, 28 und 30 dieses Gesetzes werden mit Haft oder Busse bestraft.
+Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 15 Absatz 2, 21 Absatz 1, 25, 26 Absatz 3, 27, 28 und 30 dieses Gesetzes werden mit Busse <sup>36a</sup>    bestraft.
 
 X. Übergangs- und Schlussbestimmungen
 
@@ -513,4 +513,95 @@ Im Namen des Grossen Rates
 
 Der Präsident: Martin Senn
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
+
+1 SR 922.0
+
+2 GR 1988 985
+
+3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+13 SR 922.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+16 SR 922.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+30 SR 281.1
+
+31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+33 Der Zwischentitel «VII. Jagdkommission» und § 56 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97), aufgehoben.
+
+34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+35 SRL Nr. 40
+
+36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+36a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+37 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+38 G XVI 19 (SRL Nr. 725)
+
+39 Dieses Gesetz wurde am 16. Dezember 1989 im Kantonsblatt veröffentlicht (K 1989 2304). Die Referendumsfrist lief am 14. Februar 1990 unbenützt ab. Tabelle der Änderungen des Kantonalen Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989 (G 1990 365)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 19. 1. 04 | K 2004 173 | G 2004 97 | Titel vor § 56, §§ 56, 61 | aufgehoben |
+| §§ 2, 4–6, 8, 10, 11, | geändert |
+
+14–17, 22, 23, 27, 29–32, 34–37, 40, 42, 45, 53, 54, 57, 58
+
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 58 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung
