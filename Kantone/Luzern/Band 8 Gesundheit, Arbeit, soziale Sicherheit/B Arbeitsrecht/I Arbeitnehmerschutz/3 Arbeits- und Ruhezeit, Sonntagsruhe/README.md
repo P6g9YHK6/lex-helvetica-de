@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [855](855%20Ruhetags-%20und%20Ladenschlussgesetz%20%28RLG%29.md) | Ruhetags- und Ladenschlussgesetz | RLG | 2005-04-01 | 2005-04-01 |
+| [855](855%20Ruhetags-%20und%20Ladenschlussgesetz%20%28RLG%29.md) | Ruhetags- und Ladenschlussgesetz | RLG | 2005-04-01 | 2007-01-01 |
