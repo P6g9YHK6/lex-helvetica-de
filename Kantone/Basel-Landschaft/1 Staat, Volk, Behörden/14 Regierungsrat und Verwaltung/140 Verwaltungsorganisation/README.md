@@ -9,8 +9,8 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [140](140%20Gesetz%20%C3%BCber%20die%20Organisation%E2%80%A6%20%28Regierungs-%20und%20Verwaltungsorganisationsgesetz%20Basel-Landschaft%2C%20RVOG%20BL%29.md) | Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft | Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL | 2002-04-01 | 2002-04-01 |
-| [140.1](140.1%20Dekret%20zum%20Verwaltungsorganisationsgesetz.md) | Dekret zum Verwaltungsorganisationsgesetz |  | 2004-08-01 | 2004-08-01 |
-| [140.11](140.11%20Verordnung%E2%80%A6%20%28Regierungs-%20und%20Verwaltungsorganisationsverordnung%20Basel-Landschaft%2C%20RVOV%20BL%29.md) | Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft | Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL | 2004-08-01 | 2004-08-01 |
+| [140.1](140.1%20Dekret%20zum%20Verwaltungsorganisationsgesetz.md) | Dekret zum Verwaltungsorganisationsgesetz |  | 2004-08-01 | 2007-01-01 |
+| [140.11](140.11%20Verordnung%E2%80%A6%20%28Regierungs-%20und%20Verwaltungsorganisationsverordnung%20Basel-Landschaft%2C%20RVOV%20BL%29.md) | Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft | Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL | 2004-08-01 | 2007-01-01 |
 | [140.12](140.12%20Verordnung%20%C3%BCber%20die%20Generalsekret%C3%A4ren-Konferenz.md) | Verordnung über die Generalsekretären-Konferenz |  | 2002-01-01 | 2002-01-01 |
 | [140.13](140.13%20Verordnung%20%C3%BCber%20die%20Aktenf%C3%BChrung%20und%20die%20Gesch%C3%A4ftsverwaltung%20%28GEVER-Verordnung%29.md) | Verordnung über die Aktenführung und die Geschäftsverwaltung | GEVER-Verordnung | 2003-01-01 | 2003-01-01 |
 | [140.21](140.21%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsordnung%20f%C3%BCr%20die%20Unterzeichnung%20von%20Anweisungen.md) | Verordnung über die Zuständigkeitsordnung für die Unterzeichnung von Anweisungen |  | 1997-01-01 | 1997-01-01 |

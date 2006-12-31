@@ -3,238 +3,272 @@ canton: "BL"
 nr: "365"
 title: "Gesetz über Ausbildungsbeiträge"
 link: "https://bl.clex.ch/app/de/texts_of_law/365"
-version_date: "1995-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1994-12-05"
 in_force_since: "1995-07-01"
 source_format: "pdf"
 ---
 
-1 2
+1
 
-# Gesetz Personen ohne Schweizer Bürgerrecht mit einer kantonalen Niederlassungs-
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
 
-bewilligung.
+# Gesetz
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 
 ## über Ausbildungsbeiträge
 
-<sup>2</sup> Bezugsberechtigt sind Flüchtlinge mit schweizerischem Asylrecht, die im Zeitpunkt des Asylentscheides des Bundes ihren zivilrechtlichen Wohnsitz im Kanton Basel-Landschaft hatten. Vom 5. Dezember 1994<sup>1</sup>
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr Vom 5. Dezember 1994<sup>1</sup>
 
-### § 5 Stipendienrechtlicher Wohnsitz <a id="art-5"></a>
+## Erlasstitel Gesetz über Ausbildungsbeiträge
 
-<sup>1</sup> Der stipendienrechtliche Wohnsitz eines Bewerbers oder einer Bewerberin GS 32.99 befindet sich am zivilrechtlichen Wohnsitz der Eltern oder am Sitz der zuletzt zuständigen Vormundschaftsbehörde.
+SGS-Nr. 365 GS 32.99 GS-Nr. 32.99
 
-<sup>2</sup> Bürger und Bürgerinnen des Kantons Basel-Landschaft, deren Eltern nicht in Der Landrat des Kantons Basel-Landschaft, gestützt auf § 100 Absatz 2 der der Schweiz Wohnsitz haben oder die elternlos im Ausland wohnen, haben ihren
+Erlassdatum 5. Dezember 1994 (Landratsprotokoll nicht elektronisch) Der Landrat des Kantons Basel-Landschaft, gestützt auf § 100 Absatz 2 der In Kraft seit 1. Juli 1995 Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
-<sup>2</sup> Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst: stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft.
+### 2
 
-<sup>3</sup> Flüchtlinge mit schweizerischem Asylrecht, die im Zeitpunkt des Asylentschei-
+#### § 1 Grundsatz <a id="art-1"></a>
 
-### § 1 <a id="art-1"></a>
+<sup>1</sup> Der Kanton leistet im Rahmen dieses Gesetzes Beiträge an die Schulungs- und Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend) Lebenshaltungskosten während der beruflichen Vor-, Aus- und Weiterbildung
 
-Grundsatz des des Bundes ihren zivilrechtlichen Wohnsitz im Kanton Basel-Landschaft hatten, haben ihren stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft.
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
 
-<sup>1</sup> Der Kanton leistet im Rahmen dieses Gesetzes Beiträge an die Schulungs- und
+(kurz: Ausbildung).
 
-<sup>4</sup> Lebenshaltungskosten während der beruflichen Vor-, Aus- und Weiterbildung Mündige Bewerber und Bewerberinnen, die nach Abschluss einer ersten Aus- (kurz: Ausbildung). bildung während zweier Jahre im Kanton Basel-Landschaft wohnhaft waren, begründen stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft, wenn sie
+| 02.11.2006 | 36.8 | 01.01.2007 | LRV 2006-163 | 2  Die Beiträge, die dem Empfänger oder der Empfängerin die Ausbildung, deren |
+|---|---|---|---|---|
 
-<sup>2</sup> Die Beiträge, die dem Empfänger oder der Empfängerin die Ausbildung, deren vor Beginn der Ausbildung, für die sie Stipendien beanspruchen, aufgrund Fortsetzung oder Abschluss ermöglichen sollen, werden in Form von Stipendien eigener Erwerbstätigkeit finanziell unabhängig gewesen sind und während dieser und Ausbildungsdarlehen (kurz: Darlehen) gewährt. Zeit nicht eine Aus- oder Weiterbildung absolvierten.
+Fortsetzung oder Abschluss ermöglichen sollen, werden in Form von Stipendien und Ausbildungsdarlehen (kurz: Darlehen) gewährt.
 
-<sup>5</sup> Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung
+#### § 2 Stipendien <a id="art-2"></a>
 
-### § 2 Stipendien <a id="art-2"></a>
+Stipendien sind einmalige oder wiederkehrende Beiträge (weitere Angaben siehe § 17).
 
-eines neuen bestehen. Stipendien sind einmalige oder wiederkehrende Beiträge (weitere Angaben siehe § 17).
+#### § 3 Darlehen <a id="art-3"></a>
 
-### § 6 Subsidiarität <a id="art-6"></a>
-
-Staatliche Ausbildungsbeiträge werden ausgerichtet, wenn die finanzielle Lei-
-
-### § 3 Darlehen <a id="art-3"></a>
-
-stungsfähigkeit der Person, die ein Gesuch stellt, ihrer Eltern oder anderer
-
-<sup>1</sup> Darlehen sind einmalige oder wiederkehrende Zahlungen, die nach Abschluss gesetzlich verpflichteter Personen nicht ausreicht. der Ausbildung verzinst und zurückbezahlt werden müssen.
+<sup>1</sup> Darlehen sind einmalige oder wiederkehrende Zahlungen, die nach Abschluss der Ausbildung verzinst und zurückbezahlt werden müssen.
 
 <sup>2</sup> Sie können zur Ergänzung oder als Ersatz von Stipendien gewährt werden.
 
-### § 7 Massgebende finanzielle Verhältnisse <a id="art-7"></a>
+<sup>3</sup> Weitere Angaben siehe §§ 18–20.
 
-<sup>3</sup> Weitere Angaben siehe §§ 18–20. Für die Beitragsgewährung sind die finanziellen Verhältnisse der gesuchstellenden Person, ihrer Eltern oder anderer gesetzlich verpflichteter Personen sowie
-
-### § 4 Bezugsberechtigte Personen <a id="art-4"></a>
-
-die Ausbildungskosten massgebend.
+#### § 4 Bezugsberechtigte Personen <a id="art-4"></a>
 
 <sup>1</sup> Bezugsberechtigt für Stipendien und Darlehen sind, sofern sie im Kanton Basel- Landschaft stipendienrechtlichen Wohnsitz haben:
 
-### § 8 Ausbildungen, die zum Bezug von Ausbildungsbeiträgen <a id="art-8"></a>
+- a. Personen mit Schweizer Bürgerrecht einschliesslich Auslandschweizer und Auslandschweizerinnen;
+- b. Personen ohne Schweizer Bürgerrecht mit einer kantonalen Niederlassungsbewilligung.
 
-a. Personen mit Schweizer Bürgerrecht einschliesslich Auslandschweizer und
+In der Volksabstimmung vom 12. März 1995 angenommen. GS 29.276, SGS 100
 
-## berechtigen
+78 - 1.1.2007 3
 
-Auslandschweizerinnen;
+| Bezugsberechtigt sind Flüchtlinge mit schweizerischem Asylrecht, die im | c. | die Weiterbildung in anerkannten Ausbildungsstätten und -gängen, um eine |
+|---|---|---|
+| Zeitpunkt des Asylentscheides des Bundes ihren zivilrechtlichen Wohnsitz im | höhere Stufe im erlernten Berufsfeld zu erreichen, sofern diese Weiterbildung |
+| Kanton Basel-Landschaft hatten. | nicht durch andere Institutionen finanziert werden kann; |
+| d. | die Zweitausbildung aus wirtschaftlichen, gesundheitlichen oder anderen |
 
-<sup>1</sup> Ausbildungen, die zum Bezug von Ausbildungsbeiträgen berechtigen, sind:
+achtenswerten Gründen nach abgeschlossener Erstausbildung gemäss
 
-- a. als Vorbildung Schulen und Lehrgänge nach der obligatorischen Schulzeit, die auf eine nachfolgende Hauptausbildung vorbereiten;
+#### § 5 Stipendienrechtlicher Wohnsitz <a id="art-5"></a>
 
-In der Volksabstimmung vom 12. März 1995 angenommen.
+Buchstabe b;
 
-GS 29.276, SGS 100
+<sup>1</sup> Der stipendienrechtliche Wohnsitz eines Bewerbers oder einer Bewerberin e. die Umschulung, wenn durch besondere Gründe der angestammte Beruf befindet sich am zivilrechtlichen Wohnsitz der Eltern oder am Sitz der zuletzt nicht mehr ausgeübt und die Umschulung nicht durch andere Institutionen zuständigen Vormundschaftsbehörde. finanziert werden kann.
 
-55 - 1.9.1995 3
+<sup>2</sup> Bürger und Bürgerinnen des Kantons Basel-Landschaft, deren Eltern nicht in
 
-die Erstausbildung, die Vorbildung miteingeschlossen, in Schulen und Lehr- Der Regierungsrat regelt das Nähere in der Verordnung. gängen nach der obligatorischen Schulzeit zur Erreichung eines vom Bund oder vom Kanton anerkannten Berufsziels;
+<sup>2</sup> der Schweiz Wohnsitz haben oder die elternlos im Ausland wohnen, haben ihren Keine Ausbildungsbeiträge werden ausgerichtet, wenn neben der Ausbildung eine existenzsichernde Tätigkeit zumutbar ist. stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft.
 
-### § 10 Höhe der Stipendien <a id="art-10"></a>
+<sup>3</sup> Flüchtlinge mit schweizerischem Asylrecht, die im Zeitpunkt des Asylentschei-
 
-c. die Weiterbildung in anerkannten Ausbildungsstätten und -gängen, um eine
+| des des Bundes ihren zivilrechtlichen Wohnsitz im Kanton Basel-Landschaft | § 9 | Grundlagen der Berechnung der Stipendien |
+|---|---|---|
 
-<sup>1</sup> Der Mindestbetrag für ein Stipendium beträgt 1000 Fr. für ein Ausbildungsjahr. höhere Stufe im erlernten Berufsfeld zu erreichen, sofern diese Weiterbildung
+hatten, haben ihren stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft.
 
-<sup>2</sup> Die Höchstbeträge für Stipendien für ein Ausbildungsjahr im ersten Bildungsnicht durch andere Institutionen finanziert werden kann; gang betragen: d. die Zweitausbildung aus wirtschaftlichen, gesundheitlichen oder anderen a. für Ausbildungen an Universitäten, Fachhochschulen, achtenswerten Gründen nach abgeschlossener Erstausbildung gemäss Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbei- Buchstabe b; ter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche, e. die Umschulung, wenn durch besondere Gründe der angestammte Beruf höheren technischen und landwirtschaftlichen Lehranstalten nicht mehr ausgeübt und die Umschulung nicht durch andere Institutionen sowie höheren Handels- und Verwaltungsschulen 7600 Fr. finanziert werden kann. b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen,
+<sup>1</sup> Die Einkommens- und Vermögensverhältnisse der gesuchstellenden Person,
 
-<sup>2</sup> Keine Ausbildungsbeiträge werden ausgerichtet, wenn neben der Ausbildung Schulen für Allgemeinbildung, an Fachschulen und paramedizieine existenzsichernde Tätigkeit zumutbar ist. nischen Berufsschulen, Berufslehren und Anlehren 4000 Fr.
+<sup>4</sup> Mündige Bewerber und Bewerberinnen, die nach Abschluss einer ersten Ausihrer Eltern oder anderer gesetzlich verpflichteter Personen bilden die Grundlage bildung während zweier Jahre im Kanton Basel-Landschaft wohnhaft waren, für die Berechnung der Ausbildungsbeiträge. begründen stipendienrechtlichen Wohnsitz im Kanton Basel-Landschaft, wenn sie
 
-<sup>3</sup> Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei Bewerbern
-
-### § 9 Grundlagen der Berechnung der Stipendien <a id="art-9"></a>
-
-und Bewerberinnen in Weiterbildung, Zweitausbildung oder Umschulung aus
-
-<sup>1</sup> Die Einkommens- und Vermögensverhältnisse der gesuchstellenden Person, wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach ihrer Eltern oder anderer gesetzlich verpflichteter Personen bilden die Grundlage erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller für die Berechnung der Ausbildungsbeiträge. Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 13 000 Fr.
-
-<sup>2</sup> Das anrechenbare Einkommen der Eltern bildet den Grundbetrag. Dieser darf
-
-<sup>4</sup> folgende Beträge nicht übersteigen: Der Höchstbeitrag für Stipendien für ein Ausbildungsjahr beträgt bei verheirateten Bewerbern und Bewerberinnen für das Ehepaar 18 000 Fr.
+<sup>2</sup> Das anrechenbare Einkommen der Eltern bildet den Grundbetrag. Dieser darf vor Beginn der Ausbildung, für die sie Stipendien beanspruchen, aufgrund folgende Beträge nicht übersteigen: eigener Erwerbstätigkeit finanziell unabhängig gewesen sind und während dieser
 
 | a. | im ersten Bildungsgang | 60'000 Fr. |
 |---|---|---|
 
-<sup>5</sup> Wenn der Schulbesuch Unterkunft und Verpflegung ausserhalb des Wohnsitzes b. in Weiterbildung, in Zweitausbildung oder in Umschulung aus bedingt, weil keine gleichwertige Ausbildungsmöglichkeit in der Region besteht, wirtschaftlichen, gesundheitlichen oder anderen achtenswerkönnen im Rahmen der dadurch verursachten Mehrkosten zusätzliche Beiträge ten Gründen nach erster, anerkannter Berufsausbildung und bis höchstens 5400 Fr. für jedes Ausbildungsjahr ausgerichtet werden. mindestens zweijähriger finanzieller Unabhängigkeit durch
+Zeit nicht eine Aus- oder Weiterbildung absolvierten. b. in Weiterbildung, in Zweitausbildung oder in Umschulung aus
 
-<sup>6</sup> eigene Erwerbstätigkeit oder bei gleichwertiger Familientätig- Hohe Schulgelder von über 1200 Fr. im Ausbildungsjahr werden bis höchstens
+<sup>5</sup> Ein einmal erworbener stipendienrechtlicher Wohnsitz bleibt bis zur Begründung wirtschaftlichen, gesundheitlichen oder anderen achtenswereines neuen bestehen. ten Gründen nach erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller Unabhängigkeit durch
 
-| keit | 110'000 Fr. | 5000 Fr. für ein Jahr in Anrechnung gebracht. |
+#### § 6 <a id="art-6"></a>
+
+Subsidiarität eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 110'000 Fr. Staatliche Ausbildungsbeiträge werden ausgerichtet, wenn die finanzielle Leistungsfähigkeit der Person, die ein Gesuch stellt, ihrer Eltern oder anderer <sup>1</sup> c. bei verheirateten Bewerbern und Bewerberinnen und solchen, gesetzlich verpflichteter Personen nicht ausreicht. die sich in eingetragener Partnerschaft befinden, 140'000 Fr.
+
+<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grund-
+
+#### § 7 <a id="art-7"></a>
+
+Massgebende finanzielle Verhältnisse betrag desjenigen Teils in Betracht, der die elterliche Gewalt innehat oder innehatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten Für die Beitragsgewährung sind die finanziellen Verhältnisse der gesuchstellen- Kindesalimente. Bestand nie eine Regelung der elterlichen Gewalt, so bilden die den Person, ihrer Eltern oder anderer gesetzlich verpflichteter Personen sowie anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrdie Ausbildungskosten massgebend. kosten in die Berechnung einbezogen werden.
+
+<sup>4</sup> Für jedes Kind der Familie, das zu einem Steuerabzug berechtigt, wird der
+
+#### § 8 Ausbildungen, die zum Bezug von Ausbildungsbeiträgen <a id="art-8"></a>
+
+Grundbetrag um 4000 Fr. vermindert.
+
+## berechtigen
+
+<sup>5</sup> Für jedes in Ausbildung stehende Kind der Familie wird der Grundbetrag um
+
+<sup>1</sup> Ausbildungen, die zum Bezug von Ausbildungsbeiträgen berechtigen, sind: zusätzlich 5000 Fr. vermindert. a. als Vorbildung Schulen und Lehrgänge nach der obligatorischen Schulzeit,
+
+<sup>6</sup> Sind beide Elternteile berufstätig, so wird der Grundbetrag angemessen verdie auf eine nachfolgende Hauptausbildung vorbereiten; mindert. b. die Erstausbildung, die Vorbildung miteingeschlossen, in Schulen und Lehr-
+
+<sup>7</sup> Der Regierungsrat regelt das Nähere in der Verordnung. gängen nach der obligatorischen Schulzeit zur Erreichung eines vom Bund oder vom Kanton anerkannten Berufsziels;
+
+Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007 5
+
+### § 10 Höhe der Stipendien § 12 Indexierung <a id="art-10"></a>
+
+<sup>1</sup> <sup>1</sup> Der Mindestbetrag für ein Stipendium beträgt 1000 Fr. für ein Ausbildungsjahr. Wenn sich der Indexstand um mehr als zehn Punkte verändert, kann der Regierungsrat sämtliche in diesem Gesetz aufgeführten Beträge bis höchstens zum
+
+<sup>2</sup> Die Höchstbeträge für Stipendien für ein Ausbildungsjahr im ersten Bildungs- Ausgleich der aufgelaufenen Teuerung anpassen. gang betragen:
+
+<sup>2</sup> Massgebend ist der Landesindex der Konsumentenpreise. a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtsbildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozialarbeiterinnen, Erzieher, Erzieherinnen und Geistliche,
+
+### § 13 Anerkannte Ausbildungsstätten <a id="art-13"></a>
+
+höheren technischen und landwirtschaftlichen Lehranstalten
+
+<sup>1</sup> Die Ausbildungsstätten müssen vom Bund oder dem Kanton, in dem sich die sowie höheren Handels- und Verwaltungsschulen 7600 Fr. Ausbildungsstätte befindet, als beitragsberechtigt anerkannt sein. b. für Ausbildungen an Maturitätsschulen, Vollzeitberufsschulen,
+
+<sup>2</sup> Die zuständige Direktion erteilt die Anerkennung für Ausbildungsstätten im Schulen für Allgemeinbildung, an Fachschulen und paramedizi- Kanton Basel-Landschaft und für Ausbildungsstätten im Ausland. nischen Berufsschulen, Berufslehren und Anlehren 4000 Fr.
+
+<sup>3</sup> Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei Bewerbern
+
+### § 14 Härtefälle <a id="art-14"></a>
+
+und Bewerberinnen in Weiterbildung, Zweitausbildung oder Umschulung aus In Härtefällen können auch dann Ausbildungsbeiträge gewährt werden, wenn wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach nach den Bestimmungen dieses Gesetzes die Ausrichtung eines Beitrags nicht erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller möglich ist. Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit 13 000 Fr.
+
+| 4 | § 15 | Dauer der Beitragsleistung |
 |---|---|---|
 
-<sup>7</sup>
+Der Höchstbetrag für Stipendien für ein Ausbildungsjahr beträgt bei verheirateten Bewerbern und Bewerberinnen für das Ehepaar und bei in eingetragener <sup>1</sup>  Ausbildungsbeiträge werden so lange ausgerichtet, bis eine Ausbildung norma- Partnerschaft sich befindenden Bewerbern und Bewerberinnen für das Partner- lerweise abgeschlossen wird. paar 18'000 Fr.<sup>1</sup>
 
-| c. | bei verheirateten Bewerbern und Bewerberinnen | 140'000 Fr. | Für jedes unterstützungsberechtigte Kind des Bewerbers oder der Bewerberin |
-|---|---|---|---|
+<sup>2</sup> In begründeten Fällen können sie für eine längere Dauer gewährt werden.
 
-werden weitere 3000 Fr. ausgerichtet.
+<sup>5</sup> Wenn der Schulbesuch Unterkunft und Verpflegung ausserhalb des Wohnsitzes bedingt, weil keine gleichwertige Ausbildungsmöglichkeit in der Region besteht,
 
-<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grundbetrag desjenigen Teils in Betracht, der die elterliche Gewalt innehat oder inne-
+### § 16 Meldepflicht <a id="art-16"></a>
 
-| hatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten | § 11 | Höhe der Darlehen |
+können im Rahmen der dadurch verursachten Mehrkosten zusätzliche Beiträge
+
+<sup>1</sup> Bei der Bewerbung sind der zuständigen Direktion alle für die Bemessung und bis höchstens 5400 Fr. für jedes Ausbildungsjahr ausgerichtet werden. Zusprechung der Ausbildungsbeiträge erheblichen Umstände wahrheitsgetreu
+
+<sup>6</sup> Hohe Schulgelder von über 1200 Fr. im Ausbildungsjahr werden bis höchstens bekanntzugeben. 5000 Fr. für ein Jahr in Anrechnung gebracht.
+
+<sup>2</sup> Die zuständige Direktion legt die Einreichungstermine für Gesuche fest.
+
+<sup>7</sup> Für jedes unterstützungsberechtigte Kind des Bewerbers oder der Bewerberin
+
+<sup>3</sup> Wer Beiträge bezieht, hat der zuständigen Direktion jede Änderung der im werden weitere 3000 Fr. ausgerichtet. Gesuch genannten Tatsachen innert zweier Monate schriftlich mitzuteilen.
+
+### § 11 Höhe der Darlehen <a id="art-11"></a>
+
+### § 17 Rückerstattung von Stipendien <a id="art-17"></a>
+
+<sup>1</sup> Der Mindestbetrag für ein Darlehen beträgt 1000 Fr. für jedes Ausbildungsjahr.
+
+<sup>1</sup> Wer Stipendien bezieht und die Ausbildung durch eigenes Verschulden oder
+
+<sup>2</sup> Der Höchstbetrag für ein Darlehen beträgt für jedes Ausbildungsjahr: ohne wichtigen Grund nicht zu Ende führt, ist verpflichtet, die Stipendien zurüca. für Ausbildungen an Universitäten, Fachhochschulen, Lehramtskzuzahlen. bildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozial-
+
+<sup>2</sup> Bei ungenügenden Leistungen einer Person, die Stipendien bezieht, können arbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren weitere Beitragsleistungen verweigert und bereits gewährte Beiträge zurückgetechnischen und landwirtschaftlichen Lehranstalten sowie höfordert werden. heren Handels- und Verwaltungsschulen 7000 Fr.
+
+<sup>3</sup> Zu Unrecht bezogene Stipendien sind zurückzuerstatten. b. für Ausbildungen an Vollzeitberufsschulen, Fachschulen und
+
+<sup>4</sup> Von Stipendiaten und Stipendiatinnen wird die Rückzahlung der Stipendien paramedizinischen Berufsschulen 7000 Fr. erwartet, wenn sie sich später in guten wirtschaftlichen Verhältnissen befinden.
+
+Fassung vom 2. November 2006 (GS 36.8), in Kraft seit 1. Januar 2007.
+
+78 - 1.1.2007 6 7
+
+### § 18 <a id="art-18"></a>
+
+Auszahlung und Sicherstellung der Darlehen Die Kommission für Ausbildungsbeiträge kann Entscheide in Routinefällen an die zuständige Direktion übertragen.
+
+<sup>1</sup> Die Darlehen werden durch die Basellandschaftliche Kantonalbank ausbezahlt und durch den Kanton Basel-Landschaft garantiert.
+
+| 2  Mündige Empfänger und Empfängerinnen von Darlehen müssen das Darlehen | § 22 | Übergangsbestimmungen |
 |---|---|---|
+| in der Regel durch Bürgschaft oder Pfandrecht sicherstellen. | 1 |
 
-Kindesalimente. Bestand nie eine Regelung der elterlichen Gewalt, so bilden die
+Die nach altem Recht zugesprochenen Beiträge bleiben gewährleistet.
 
-<sup>1</sup> Der Mindestbetrag für ein Darlehen beträgt 1000 Fr. für jedes Ausbildungsjahr. anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehr-
+<sup>2</sup> Für Personen, die sich in einem ununterbrochenen Bildungsgang befinden und
 
-<sup>2</sup> Der Höchstbetrag für ein Darlehen beträgt für jedes Ausbildungsjahr: kosten in die Berechnung einbezogen werden. a. für Ausbildungen an Universitäten, Fachhochschulen, Lehramts-
+### § 19 <a id="art-19"></a>
 
-<sup>4</sup> Für jedes Kind der Familie, das zu einem Steuerabzug berechtigt, wird der bildungsanstalten, Ausbildungsstätten für Sozialarbeiter, Sozial- Grundbetrag um 4000 Fr. vermindert. arbeiterinnen, Erzieher, Erzieherinnen und Geistliche, höheren
+Verzinsung der Darlehen denen nach altem Recht Ausbildungsbeiträge zugesprochen worden sind, gilt bis zum Abschluss des Ausbildungsganges altes Recht, sofern sie durch die Anwen-
 
-<sup>5</sup> Für jedes in Ausbildung stehende Kind der Familie wird der Grundbetrag um technischen und landwirtschaftlichen Lehranstalten sowie hözusätzlich 5000 Fr. vermindert. heren Handels- und Verwaltungsschulen 7000 Fr.
+<sup>1</sup> Der Darlehenszins geht während der Ausbildung zu Lasten des Kantons Baseldung des neuen Rechtes schlechter gestellt würden. Landschaft.
 
-<sup>6</sup> Sind beide Elternteile berufstätig, so wird der Grundbetrag angemessen verb. für Ausbildungen an Vollzeitberufsschulen, Fachschulen und mindert. paramedizinischen Berufsschulen 7000 Fr.
+<sup>2</sup> Der Darlehenszins geht nach Abschluss der Ausbildung zu Lasten des Darle-
 
-55 - 1.9.1995 5 6
+| hensempfängers oder der Darlehensempfängerin. | § 23 | Aufhebung bisherigen Rechts |
+|---|---|---|
+| 3 | 1 | 1 |
+| Der Beginn der Verzinsung eines Darlehens kann aufgeschoben werden. | Das Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studien- |
 
-### § 12 Indexierung § 18 Auszahlung und Sicherstellung der Darlehen <a id="art-12"></a>
+darlehen wird aufgehoben.
 
-<sup>1</sup> Wenn sich der Indexstand um mehr als zehn Punkte verändert, kann der Regie- <sup>1</sup>  Die Darlehen werden durch die Basellandschaftliche Kantonalbank ausbezahlt rungsrat sämtliche in diesem Gesetz aufgeführten Beträge bis höchstens zum und durch den Kanton Basel-Landschaft garantiert. Ausgleich der aufgelaufenen Teuerung anpassen. <sup>2</sup> Mündige Empfänger und Empfängerinnen von Darlehen müssen das Darlehen
+<sup>4</sup> Der Darlehenszins beträgt für die Darlehensempfänger und Darlehensempfän-
 
-<sup>2</sup> Massgebend ist der Landesindex der Konsumentenpreise. in der Regel durch Bürgschaft oder Pfandrecht sicherstellen.
-
-### § 13 Anerkannte Ausbildungsstätten § 19 Verzinsung der Darlehen <a id="art-13"></a>
-
-<sup>1</sup> <sup>1</sup> Die Ausbildungsstätten müssen vom Bund oder dem Kanton, in dem sich die Der Darlehenszins geht während der Ausbildung zu Lasten des Kantons Basel- Ausbildungsstätte befindet, als beitragsberechtigt anerkannt sein. Landschaft.
-
-<sup>2</sup> <sup>2</sup> Die zuständige Direktion erteilt die Anerkennung für Ausbildungsstätten im Der Darlehenszins geht nach Abschluss der Ausbildung zu Lasten des Darle- Kanton Basel-Landschaft und für Ausbildungsstätten im Ausland. hensempfängers oder der Darlehensempfängerin.
-
-<sup>3</sup> Der Beginn der Verzinsung eines Darlehens kann aufgeschoben werden.
-
-<sup>4</sup>
-
-### § 14 <a id="art-14"></a>
-
-Härtefälle Der Darlehenszins beträgt für die Darlehensempfänger und Darlehensempfängerinnen 5 Prozent pro Jahr. In Härtefällen können auch dann Ausbildungsbeiträge gewährt werden, wenn nach den Bestimmungen dieses Gesetzes die Ausrichtung eines Beitrags nicht möglich ist.
+<sup>2</sup> <sup>2</sup> gerinnen 5 Prozent pro Jahr. Das Dekret vom 13. März 1975 über Stipendien und Studiendarlehen zum Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studiendarlehen wird aufgehoben.
 
 ### § 20 Rückzahlung der Darlehen <a id="art-20"></a>
 
 <sup>1</sup> Spätestens vier Jahre nach abgeschlossenem Studium beginnt die Rückzah-
 
-### § 15 <a id="art-15"></a>
-
-Dauer der Beitragsleistung lungspflicht des Darlehensempfängers oder der Darlehensempfängerin. Das Darlehen soll innert weiterer acht Jahre zurückbezahlt sein.
-
-<sup>1</sup> Ausbildungsbeiträge werden so lange ausgerichtet, bis eine Ausbildung norma-
-
-<sup>2</sup> lerweise abgeschlossen wird. Die Rückzahlung eines Darlehens kann gestundet werden.
-
-<sup>2</sup> <sup>3</sup> In begründeten Fällen können sie für eine längere Dauer gewährt werden. In Ausnahmefällen kann auf die Rückzahlung eines Darlehens verzichtet werden.
-
-### § 16 Meldepflicht <a id="art-16"></a>
-
-### § 21 Kommission für Ausbildungsbeiträge <a id="art-21"></a>
-
-<sup>1</sup> Bei der Bewerbung sind der zuständigen Direktion alle für die Bemessung und
-
-<sup>1</sup> Zusprechung der Ausbildungsbeiträge erheblichen Umstände wahrheitsgetreu Der Regierungsrat wählt eine aus sieben Mitgliedern bestehende Kommission bekanntzugeben. für Ausbildungsbeiträge.
-
-<sup>2</sup> <sup>2</sup> Die zuständige Direktion legt die Einreichungstermine für Gesuche fest. Sie hat insbesondere folgende Aufgaben:
-
-| 3  Wer Beiträge bezieht, hat der zuständigen Direktion jede Änderung der im | a. | Entscheide über die Gewährung von Stipendien und Darlehen; |
-|---|---|---|
-
-Gesuch genannten Tatsachen innert zweier Monate schriftlich mitzuteilen. b. Entscheide in Härtefällen gemäss § 14;
-
-- c. Entscheide über die Rückerstattung von Stipendien gemäss § 17;
-
-### § 17 Rückerstattung von Stipendien <a id="art-17"></a>
-
-- d. Entscheide über die Aufschiebung der Verzinsung von Darlehen gemäss
-
-<sup>1</sup> Wer Stipendien bezieht und die Ausbildung durch eigenes Verschulden oder § 19; ohne wichtigen Grund nicht zu Ende führt, ist verpflichtet, die Stipendien zurüce. Entscheide über die Rückzahlung von Darlehen gemäss § 20; kzuzahlen. f. Entscheide über die Gewährung, Verweigerung oder Beschränkung von
-
-<sup>2</sup> Bei ungenügenden Leistungen einer Person, die Stipendien bezieht, können Ausbildungsbeiträgen bei Wechsel der Ausbildungsrichtung und bei Zweitweitere Beitragsleistungen verweigert und bereits gewährte Beiträge zurückgeausbildung; fordert werden. g. Vernehmlassung an den Regierungsrat in Beschwerdesachen.
-
-<sup>3</sup> Zu Unrecht bezogene Stipendien sind zurückzuerstatten.
-
-<sup>3</sup> Der Regierungsrat kann der Kommission für Ausbildungsbeiträge weitere
-
-<sup>4</sup> Von Stipendiaten und Stipendiatinnen wird die Rückzahlung der Stipendien Aufgaben übertragen. erwartet, wenn sie sich später in guten wirtschaftlichen Verhältnissen befinden.
-
-55 - 1.9.1995 Die Kommission für Ausbildungsbeiträge kann Entscheide in Routinefällen an die zuständige Direktion übertragen.
-
-### § 22 Übergangsbestimmungen <a id="art-22"></a>
-
-<sup>1</sup> Die nach altem Recht zugesprochenen Beiträge bleiben gewährleistet.
-
-<sup>2</sup> Für Personen, die sich in einem ununterbrochenen Bildungsgang befinden und denen nach altem Recht Ausbildungsbeiträge zugesprochen worden sind, gilt bis zum Abschluss des Ausbildungsganges altes Recht, sofern sie durch die Anwendung des neuen Rechtes schlechter gestellt würden.
-
-### § 23 Aufhebung bisherigen Rechts <a id="art-23"></a>
-
-<sup>1</sup> <sup>1</sup> Das Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studiendarlehen wird aufgehoben.
-
-<sup>2</sup> <sup>2</sup> Das Dekret vom 13. März 1975 über Stipendien und Studiendarlehen zum Gesetz vom 21. Dezember 1964 über die Staatsstipendien und Studiendarlehen wird aufgehoben.
-
 ### 3
 
 #### § 24 Inkrafttreten <a id="art-24"></a>
 
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
+lungspflicht des Darlehensempfängers oder der Darlehensempfängerin. Das Darlehen soll innert weiterer acht Jahre zurückbezahlt sein. Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-<sup>1</sup> <sup>GS 23.62</sup>
+<sup>2</sup> Die Rückzahlung eines Darlehens kann gestundet werden.
 
-GS 25.793, SGS 365.1
+<sup>3</sup> In Ausnahmefällen kann auf die Rückzahlung eines Darlehens verzichtet werden.
 
-In Kraft seit 1. Juli 1995.
+#### § 21 Kommission für Ausbildungsbeiträge <a id="art-21"></a>
 
-55 - 1.9.1995
+<sup>1</sup> Der Regierungsrat wählt eine aus sieben Mitgliedern bestehende Kommission für Ausbildungsbeiträge.
+
+<sup>2</sup> Sie hat insbesondere folgende Aufgaben:
+
+a. Entscheide über die Gewährung von Stipendien und Darlehen;
+
+b. Entscheide in Härtefällen gemäss § 14;
+
+c. Entscheide über die Rückerstattung von Stipendien gemäss § 17;
+
+d. Entscheide über die Aufschiebung der Verzinsung von Darlehen gemäss § 19;
+
+e. Entscheide über die Rückzahlung von Darlehen gemäss § 20;
+
+f. Entscheide über die Gewährung, Verweigerung oder Beschränkung von Ausbildungsbeiträgen bei Wechsel der Ausbildungsrichtung und bei Zweitausbildung;
+
+g. Vernehmlassung an den Regierungsrat in Beschwerdesachen.
+
+<sup>3</sup> Der Regierungsrat kann der Kommission für Ausbildungsbeiträge weitere Aufgaben übertragen.
+
+<sup>1</sup> <sup>GS 23.62</sup> GS 25.793, SGS 365.1 In Kraft seit 1. Juli 1995.
+
+78 - 1.1.2007
