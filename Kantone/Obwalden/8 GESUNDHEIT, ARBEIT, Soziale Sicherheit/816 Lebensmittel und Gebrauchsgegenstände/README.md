@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -23,4 +23,5 @@
 | [816.261](816.261%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20D%C3%BCnger-Verordnung.md) | Vereinbarung über den Vollzug der Dünger-Verordnung |  | 2002-06-25 | 2002-06-25 |
 | [816.262](816.262%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Gefahrengutbeauftragtenverordnung.md) | Vereinbarung über den Vollzug der Gefahrengutbeauftragtenverordnung |  | 2003-01-01 | 2003-01-01 |
 | [816.263](816.263%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Bewilligung%20von%20K%C3%A4lteanlagen%20gem%C3%A4ss%20Stoffverordnung.md) | Vereinbarung über den Vollzug der Bewilligung von Kälteanlagen gemäss Stoffverordnung |  | 2004-07-01 | 2004-07-01 |
+| [816.264](816.264%20Vereinbarung%20%C3%BCber%20den%20Vollzug%20der%20Inspektion%20bei%20der%20Milchproduktion%20und%20der%20Milchverarbeitung.md) | Vereinbarung über den Vollzug der Inspektion bei der Milchproduktion und der Milchverarbeitung |  | 2007-01-01 | 2007-01-01 |
 | [816.271](816.271%20Geb%C3%BChren%20f%C3%BCr%20hoheitliche%20T%C3%A4tigkeiten%20des%20Kantonschemikers%20der%20Urkantone.md) | Gebühren für hoheitliche Tätigkeiten des Kantonschemikers der Urkantone |  | 2005-01-01 | 2005-01-01 |
