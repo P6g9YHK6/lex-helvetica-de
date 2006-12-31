@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [673.100](673.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung | Gebäudeversicherungsgesetz, GebVG | 2001-04-01 | 2001-04-01 |
+| [673.100](673.100%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28Geb%C3%A4udeversicherungsgesetz%2C%20GebVG%29.md) | Gesetz über die Gebäudeversicherung | Gebäudeversicherungsgesetz, GebVG | 2001-04-01 | 2007-01-01 |
 | [673.111](673.111%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Geb%C3%A4udeversicherung%20%28GebVV%29.md) | Verordnung zum Gesetz über die Gebäudeversicherung | GebVV | 2004-07-01 | 2004-07-01 |
 | [673.131](673.131%20Verordnung%20%C3%BCber%20die%20Abgrenzung%20zwischen%20Geb%C3%A4ude-%20und%20Fahrhabeversicherung.md) | Verordnung über die Abgrenzung zwischen Gebäude- und Fahrhabeversicherung |  | 1998-01-01 | 1998-01-01 |
 | [673.151](673.151%20Verordnung%20f%C3%BCr%20die%20Geb%C3%A4udewasserversicherung%20%28GebWVV%29.md) | Verordnung für die Gebäudewasserversicherung | GebWVV | 2005-01-01 | 2005-01-01 |
