@@ -4,451 +4,563 @@ nr: "258"
 title: "Verordnung über die Beurkundungsgebühren"
 short: "BeurkGebV"
 link: "https://srl.lu.ch/app/de/texts_of_law/258"
-version_date: "2005-07-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1973-11-24"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-# Verordnung über die Beurkundungsgebühren
+# Nr. 258 Verordnung über die Beurkundungsgebühren 
 
-## vom 24. November 1973*
+## vom 24. November 1973* (Stand 1. Januar 2007)
 
-## Das Obergericht des Kantons Luzern,
+Das Obergericht des Kantons Luzern,
 
-## in Vollziehung der §§ 52 Absatz 2 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom
+in Vollziehung der §§ 52 Absatz 2 und 63 Absatz 1 des Gesetzes über die öffentlichen Beurkundungen vom 18. September 1973[^vom_24_november_1973_stand_1_januar_2007-1] ,
 
-### 18. September 1973 1 ,
+beschliesst:
 
-## beschliesst:
+[^vom_24_november_1973_stand_1_januar_2007-1]: SRL Nr. 255
 
 ## A. Allgemeine Bestimmungen
 
 ### § 1 <a id="art-1"></a>
 
-Gebühr
-
-## Die Urkundspersonen beziehen für die öffentlichen Beurkundungen die in dieser Verordnung festgesetzten Gebühren.
+Gebühr Die Urkundspersonen beziehen für die öffentlichen Beurkundungen die in dieser Verordnung festgesetzten Gebühren.
 
 ### § 2 <a id="art-2"></a>
 
-Bemessung
+2
 
-### 1 Die Gebühr bemisst sich nach festen Ansätzen, nach dem Wert oder nach einem Gebührenrahmen.
+### Gegenstand der Gebühr
 
-### 2 Ist der Wert massgebend, so richtet sich die Gebühr nach den in Abschnitt B festgesetzten Bruchteilen.
+### Bereinigung von Dienstbarkeiten), Pfandentlassungen, Baulandumlegungen durch privatrechtliche Vereinbarung, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Gesellschaftsstatuten, Sacheinlage- und Fusionsverträgen;[^bereinigung_von_dienstbarkeiten_pfandent-1] Mitteilung des Vorkaufsfalles, Einreichen einer Verfügung von Todes wegen zur amtlichen Aufbewahrung, Abklärungen im Hinblick auf Wertgrenzen und die Zustimmungsbedürftigkeit eines Rechtsgeschäftes, Einholen von Zustimmungserklärungen, Gesuche um Genehmigung eines Rechtsgeschäftes oder um Feststellung einer Behörde im Hinblick auf die Genehmigungsbedürftigkeit eines Rechtsgeschäftes, Gesuch um Schatzungsverteilung, Treuhandfunktionen beim Vollzug beurkundeter Geschäfte. 4
 
-### 3 Wo die Verordnung einen Gebührenrahmen aufstellt, sind für die Berechnung der Gebühr die Bedeutung und die Schwierigkeit der Sache, der Arbeitsaufwand und die Zeitdauer der Inanspruchnahme massgebend.
+[^bereinigung_von_dienstbarkeiten_pfandent-1]: Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+
+### 5
 
 #### § 3 <a id="art-3"></a>
 
-Gegenstand der Gebühr
+<sup>1</sup> Die Gebühr ist das Entgelt für die Vorbereitungsarbeiten (Feststellen der Identität, Ermitteln des Parteiwillens, Entwerfen und Ausfertigen der Urkunde in Exemplaren für die Urkundsparteien, die Amtsstellen und den Notar, Prüfen eines dem Notar vorgelegten Entwurfes), für den eigentlichen Beurkundungsakt und die Anmeldung eintragungsbedürftiger Rechtsgeschäfte.[^art_3-1]
 
-### 1 Die Gebühr ist das Entgelt für die Vorbereitungsarbeiten (Feststellen der Identität, Ermitteln des Parteiwillens, Entwerfen und Ausfertigen der Urkunde in Exemplaren für die Urkundsparteien, die Amtsstellen und den Notar, Prüfen eines dem Notar vorgelegten Entwurfes), für den eigentlichen Beurkundungsakt und die Anmeldung eintragungsbedürftiger Rechtsgeschäfte. 2 
+<sup>2</sup> In der Gebühr nicht inbegriffen sind: a. das Entgelt für weitere Vorbereitungsarbeiten, wie Parzellierungen (einschliesslich
 
-### 2 In der Gebühr nicht inbegriffen sind:
+b. das Entgelt für Folgearbeiten, wie Ermitteln der vorkaufsberechtigten Personen und
 
-## a. das Entgelt für weitere Vorbereitungsarbeiten, wie Parzellierungen (einschliesslich Bereinigung von Dienstbarkeiten), Pfandentlassungen, Baulandumlegungen durch privatrechtliche Vereinbarung, Verfassen von Nutzungs- und Verwaltungsordnungen für Stockwerk- oder Miteigentümergemeinschaften, Gesellschaftsstatuten, Sacheinlage- und Fusionsverträgen; 3 
+<sup>3</sup> Die Beurkundung aufgrund einer dem Notar in Reinschrift vorgelegten Urkunde hat keine Ermässigung der Gebühr zur Folge.
 
-## b. das Entgelt für Folgearbeiten, wie Ermitteln der vorkaufsberechtigten Personen und Mitteilung des Vorkaufsfalles, Einreichen einer Verfügung von Todes wegen zur amtlichen Aufbewahrung, Abklärungen im Hinblick auf Wertgrenzen und die Zustimmungsbedürftigkeit eines Rechtsgeschäftes, Einholen von Zustimmungserklärungen, Gesuche um Genehmigung eines Rechtsgeschäftes oder um Feststellung einer
+[^art_3-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-## Behörde im Hinblick auf die Genehmigungsbedürftigkeit eines Rechtsgeschäftes, Gesuch um Schatzungsverteilung, Treuhandfunktionen beim Vollzug beurkundeter Geschäfte. 2 
+### Erhöhung der Gebühr
 
-### 3 Die Beurkundung aufgrund einer dem Notar in Reinschrift vorgelegten Urkunde hat keine Ermässigung der Gebühr zur Folge. 4 
+### cher Zeitaufwand verbunden sind; Büros beansprucht wird.
 
 #### § 4 <a id="art-4"></a>
 
-Erhöhung der Gebühr
+Die Gebühr darf angemessen erhöht werden, a. wenn mit einer Beurkundung wiederholte Verhandlungen oder ein aussergewöhnli-
 
-## Die Gebühr darf angemessen erhöht werden,
+b. wenn die Urkundsperson ausserhalb der üblichen Geschäftszeit oder ausserhalb des
 
-## a. wenn mit einer Beurkundung wiederholte Verhandlungen oder ein aussergewöhnlicher Zeitaufwand verbunden sind;
+### 3
 
-## b. wenn die Urkundsperson ausserhalb der üblichen Geschäftszeit oder ausserhalb des Büros beansprucht wird.
+#### § 5 <a id="art-5"></a>
 
-### § 5 <a id="art-5"></a>
+### Vorvertrag
 
-Herabsetzung der Gebühr
+#### § 6 <a id="art-6"></a>
 
-## Die Gebühr ist angemessen herabzusetzen,
+Die Gebühr für die Beurkundung eines Vorvertrags richtet sich nach derjenigen für den Hauptvertrag. Wird dieser vom gleichen Notar beurkundet, so beträgt die Gebühr für den Hauptvertrag die Hälfte.
 
-## a. wenn die öffentliche Beurkundung nicht zum Abschluss gelangt;
+### Verlängerung eines zeitlich befristeten Vertrags
 
-## b. wenn ein Notar im gleichen Sachzusammenhang zahlreiche gleichartige Rechtsgeschäfte zu beurkunden hat.
+#### § 7 <a id="art-7"></a>
 
-### § 6 <a id="art-6"></a>
+Die Gebühr für die Verlängerung eines zeitlich befristeten Vertrags beträgt einen Drittel derjenigen des ursprünglichen Vertrags.
 
-Vorvertrag
+### Mehrere Rechtsgeschäfte
 
-## Die Gebühr für die Beurkundung eines Vorvertrags richtet sich nach derjenigen für den Hauptvertrag. Wird dieser vom gleichen Notar beurkundet, so beträgt die Gebühr für den Hauptvertrag die Hälfte.
+#### § 8 <a id="art-8"></a>
 
-### § 7 <a id="art-7"></a>
+<sup>1</sup> Bei der Beurkundung mehrerer Rechtsgeschäfte in der gleichen Urkunde wird die Gebühr von jedem Rechtsgeschäft gesondert berechnet, soweit diese Verordnung keine abweichende Regelung vorsieht. Eine gesonderte Berechnung unterbleibt jedoch bei der gleichzeitigen Beurkundung nicht beurkundungsbedürftiger Rechtsgeschäfte, wie etwa bei der Begründung von beschränkten dinglichen Rechten in einem Grundstückkaufvertrag.[^art_8-1]
 
-Verlängerung eines zeitlich befristeten Vertrags
+<sup>2</sup> Vorbehalten bleibt § 29 Absatz 2.
 
-## Die Gebühr für die Verlängerung eines zeitlich befristeten Vertrags beträgt einen Drittel derjenigen des ursprünglichen Vertrags.
+[^art_8-1]: Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
 
-### § 8 <a id="art-8"></a>
+### Auslagen
 
-Mehrere Rechtsgeschäfte
+#### § 9[^art_9-1] <a id="art-9"></a>
 
-### 1 Bei der Beurkundung mehrerer Rechtsgeschäfte in der gleichen Urkunde wird die Gebühr von jedem Rechtsgeschäft gesondert berechnet, soweit diese Verordnung keine abweichende Regelung vorsieht. Eine gesonderte Berechnung unterbleibt jedoch bei der gleichzeitigen Beurkundung nicht beurkundungsbedürftiger Rechtsgeschäfte, wie etwa bei der Begründung von beschränkten dinglichen Rechten in einem Grundstückkaufvertrag. 5 
+Ausser der Gebühr hat die Urkundsperson Anspruch auf den Ersatz der notwendigen Auslagen (Porti, Telefontaxen, Reisespesen usw.) und der von ihr auf Honorar und Auslagen zu entrichtenden Mehrwertsteuer, soweit sie mehrwertsteuerpflichtig ist.
 
-### 2 Vorbehalten bleibt § 29 Absatz 2.
+[^art_9-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-§ 9 6             Auslagen
+#### § 10[^art_10-1] <a id="art-10"></a>
 
-## Ausser der Gebühr hat die Urkundsperson Anspruch auf den Ersatz der notwendigen Auslagen (Porti, Telefontaxen, Reisespesen usw.) und der von ihr auf Honorar und Auslagen zu entrichtenden Mehrwertsteuer, soweit sie mehrwertsteuerpflichtig ist.
+4
 
-§ 10 7          Verzicht auf Vergütung
-
-### 1 Die in dieser Verordnung festgelegten Gebühren dürfen in der Regel weder erhöht noch unterschritten
-
-## werden.
-
-### 2 Ausnahmsweise darf die Urkundsperson aus triftigen Gründen, die sie in ihrem Protokollbuch ausdrücklich zu nennen hat, ganz oder teilweise auf die Vergütung verzichten.
+[^art_10-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
 ## B. Tarif
 
 ## I. Beglaubigungen
 
-### § 11 <a id="art-11"></a>
+### 10
+
+#### § 11 <a id="art-11"></a>
 
 Unterschrift, Handzeichen
 
-### 1 Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 50.–. 8
+<sup>1</sup> Bei der Beglaubigung einer Unterschrift beträgt die Gebühr Fr. 30.– bis Fr. 50.–.[^art_11-1]
 
-### 2 Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr Fr. 50.– für die erste und Fr. 10.– für jede weitere Unterschrift. 8 
+<sup>2</sup> Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf demselben Schriftstück beträgt die Gebühr Fr. 50.– für die erste und Fr. 10.– für jede weitere Unterschrift.
 
-### 3 Dasselbe gilt bei der Beglaubigung von Handzeichen.
+<sup>3</sup> Dasselbe gilt bei der Beglaubigung von Handzeichen.
 
-§ 12 9          Von Dritten hergestellte Kopien und Auszüge
+[^art_11-1]: Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 265).
 
-## Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durchschlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.), welche der Urkundsperson vorgelegt werden, beträgt die Gebühr Fr. 20.– für die erste und Fr. 5.– für jede weitere Seite.
+#### § 12[^art_12-1] <a id="art-12"></a>
 
-### § 13 <a id="art-13"></a>
+Von Dritten hergestellte Kopien und Auszüge Bei der Beglaubigung von Kopien (Abschriften, Fotokopien, Durchschlagskopien usw.) oder Auszügen (Buch-, Protokollauszügen usw.), welche der Urkundsperson vorgelegt werden, beträgt die Gebühr Fr. 20.– für die erste und Fr. 5.– für jede weitere Seite.
+
+[^art_12-1]: Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+
+### 13
+
+#### § 13 <a id="art-13"></a>
 
 Von der Urkundsperson hergestellte Kopien und Auszüge
 
-### 1 Bei der Beglaubigung von Kopien und Auszügen, welche die Urkundsperson selbst hergestellt hat, beträgt die Gebühr Fr. 10.– für die erste und Fr. 2.– für jede weitere Seite. 10 
+<sup>1</sup> Bei der Beglaubigung von Kopien und Auszügen, welche die Urkundsperson selbst hergestellt hat, beträgt die Gebühr Fr. 10.– für die erste und Fr. 2.– für jede weitere Seite.[^art_13-1]
 
-### 2 Das Erstellen der Kopien und Auszüge ist in dieser Gebühr nicht enthalten. 11
+<sup>2</sup> Das Erstellen der Kopien und Auszüge ist in dieser Gebühr nicht enthalten.
+
+[^art_13-1]: Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
+
+### 5
 
 #### § 14 <a id="art-14"></a>
 
-Übersetzung
-
-### 1 Bei der Beglaubigung einer Übersetzung beträgt die Gebühr Fr. 30.– für die erste und Fr. 15.– für jede weitere Seite. 12 
-
-### 2 Stammt die Übersetzung von der Urkundsperson selber, so kann hiefür ein Zuschlag nach Zeitaufwand und Schwierigkeit berechnet werden.
-
 ## II. Beurkundungen
 
-### 1. Nach Zivilgesetzbuch 13
+### 1. Nach Zivilgesetzbuch[^1_nach_zivilgesetzbuch15-1]
 
-§ 15 14         Stiftungen
+[^1_nach_zivilgesetzbuch15-1]: SR 210
 
-## Bei der Errichtung einer Stiftung unter Lebenden (Art. 81 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
+#### § 15 <a id="art-15"></a>
 
-§ 16 15         Ehevertrag
+Stiftungen
 
-### 1 Bei Abschluss, Abänderung oder Aufhebung eines Ehevertrags (Art. 184 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–. Sind Grundstücke davon betroffen, kann die Hälfte der Gebühr gemäss § 21 berechnet werden, sofern dieser Betrag höher als Fr. 3000.– ist. 16 
+<sup>16</sup>
 
-### 2 Ist mit dem Abschluss oder der Abänderung des Ehevertrags ein Inventar über eingebrachtes Gut (Art. 197 und 198 ZGB 17 ) verbunden, so bezieht der Notar überdies die Gebühr nach § 17.
+Bei der Errichtung einer Stiftung unter Lebenden (Art. 81 ZGB) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
 
-§ 17 18         Inventar
+#### 18 ) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
 
-## Bei der Aufnahme eines Inventars (Art. 195a ZGB) beträgt die Gebühr 19
+##### § 16[^art_16-1] <a id="art-16"></a>
 
-## 2‰ vom Inventarwert bis Fr. 200 000.– plus 1,5‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.– plus 1‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 500 000.– plus 0,2‰ vom Mehrbetrag über Fr. 1 500 000.– mindestens Fr. 150.–.
+Ehevertrag, Vermögensvertrag
 
-§ 18 20         Gemeinderschaftsvertrag
+<sup>1</sup> Bei Abschluss, Abänderung oder Aufhebung eines Ehevertrages (Art. 184 ZGB) oder eines Vermögensvertrages (Art. 25 PartG Sind Grundstücke davon betroffen, kann die Hälfte der Gebühr gemäss § 21 berechnet werden, sofern dieser Betrag höher als Fr. 3000.– ist.
 
-## Beim Gemeinderschaftsvertrag (Art. 336 ZGB) berechnet sich die Gebühr
+<sup>2</sup> Ist mit dem Abschluss oder der Abänderung des Ehevertrages oder des Vermögensvertrages ein Inventar über eingebrachtes Gut (Art. 197 und 198 ZGB) verbunden, so bezieht der Notar überdies die Gebühr nach § 17.
 
-## a. für die Begründung nach den Ansätzen des § 21;
+[^art_16-1]: Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 265).
 
-## b. für die Abänderung auf Fr. 150.– bis 450.–;
+#### 20 bis
 
-## c. für die Aufhebung auf Fr. 100.– bis Fr. 200.–.
+#### Fr. 200 000.–
 
-### § 19 <a id="art-19"></a>
+#### Fr. 200 000.– bis
 
-Letztwillige Verfügung, Erbvertrag
+#### Fr. 500 000.–
 
-### 1 Bei der öffentlichen letztwilligen Verfügung (Art. 499 ZGB) beträgt die Gebühr
+#### Fr. 500 000.– bis
 
-## a. für die Errichtung 2‰ vom Verfügungswert bis Fr. 500 000.– plus 1,5‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.– plus 1‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.– plus 0,3‰ vom Mehrbetrag über Fr. 5 000 000.–
+#### Fr. 1 500 000.–
 
-## bis Fr. 10 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 10 000 000.– mindestens Fr. 500.; b. für die Abänderung Fr. 150.– bis Fr. 2000.–; c. für die Aufhebung Fr. 150.– bis Fr. 300.–. 21 
+#### Fr. 1 500 000.–
 
-### 2 Dieselben Ansätze gelten auch beim Erbvertrag (Art. 512 ZGB).
+##### § 17[^art_17-1] <a id="art-17"></a>
 
-§ 20 22         Ausschluss der Aufhebung von Miteigentum
+Inventar Bei der Aufnahme eines Inventars (Art. 195a ZGB) beträgt die Gebühr 2‰ vom Inventarwert plus 1,5‰ vom Mehrbetrag über
 
-## Bei der Vereinbarung über den Ausschluss der Aufhebung von Miteigentum (Art. 650 Abs. 2 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
+plus 1‰ vom Mehrbetrag über
 
-### § 21 <a id="art-21"></a>
+plus 0,2‰ vom Mehrbetrag über mindestens Fr. 150.–.
 
-Übertragung von Grundeigentum
+[^art_17-1]: Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).
 
-### 1 Bei der Errichtung eines Vertrages auf Übertragung von Grundeigentum nach Artikel 657 Absatz 1 ZGB (Kauf, Schenkung, Tausch) beträgt die Gebühr
+##### § 18[^art_18-1] <a id="art-18"></a>
 
-## 3‰ der Vertragssumme bis Fr. 500 000.– plus 2,5‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.– plus 2‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.– plus 1‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 10 000 000.– mindestens Fr. 500.–. 23 
+6
 
-### 2 Die Gebühr berechnet sich nach dem Katasterwert, bei landwirtschaftlichen Grundstücken zuzüglich 300% und bei vor 1994 geschätzten nichtlandwirtschaftlichen Grundstücken zuzüglich 200%, sofern im Vertrag keine oder eine niedrigere Vertragssumme angegeben ist. 23 
+[^art_18-1]: Fassung gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61).
 
-### 3 Bei der Übertragung von kleinen Grundstücken im Sinn von § 20 der Beurkundungsverordnung 24 beträgt die Gebühr Fr. 200.– bis Fr. 500.–. 23 
+#### Letztwillige Verfügung, Erbvertrag
 
-### 4 Bei einem Tauschvertrag ist die Gebühr von jedem Tauschgegenstand gesondert zu berechnen. 25
+#### bis
 
-§ 22 26         Eigentumsbeschränkung
+#### Fr. 500 000.–
 
-## Bei der Aufhebung oder Abänderung einer gesetzlichen Eigentumsbeschränkung durch Rechtsgeschäft (Art.
+#### Fr. 500 000.– bis
 
-### 680 Abs. 2 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
+#### Fr. 1 000 000.–
 
-§ 23 27         Vorkaufsrecht bei Miteigentum und Baurecht
+#### Fr. 1 000 000.– bis
 
-## Bei der Vereinbarung über die Aufhebung oder Änderung des Vorkaufsrechts im Mit-eigentums- oder im Baurechtsverhältnis (Art. 682 Abs. 3 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
+#### Fr. 5 000 000.–
 
-§ 24 28         Stockwerkeigentum
+#### Fr. 5 000 000.– bis
 
-## Bei der Begründung von Stockwerkeigentum (Art. 712d ZGB) beträgt die Gebühr
+#### Fr. 10 000 000.–
 
-## 3‰ des Bodenwertes und der bis Fr. 500 000.– Baukosten plus 2,5‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.– plus 2‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.– plus 1‰ vom Mehrbetrag über Fr. 5 000 000.– bis Fr. 10 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 10 000 000.– mindestens Fr. 500.–.
+#### Fr. 10 000 000.–
 
-### § 25 <a id="art-25"></a>
+##### § 19 <a id="art-19"></a>
 
-Nutzniessung
+<sup>1</sup> Bei der öffentlichen letztwilligen Verfügung (Art. 499 ZGB) beträgt die Gebühr a. für die Errichtung 2‰ vom Verfügungswert plus 1,5‰ vom Mehrbetrag über
 
-### 1 Bei der Bestellung einer Nutzniessung (Art. 746 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 1000.–. 29
+plus 1‰ vom Mehrbetrag über
 
-### 2 Bei der Inventaraufnahme (Art. 763 ZGB) berechnet sich die Gebühr vom Inventarwert nach den Ansätzen von § 17.
+plus 0,3‰ vom Mehrbetrag über
 
-§ 26 30         Wohnrecht
+plus 0,2‰ vom Mehrbetrag über mindestens Fr. 500.; b. für die Abänderung Fr. 150.– bis Fr. 2000.–; c. für die Aufhebung Fr. 150.– bis Fr. 300.–.[^art_19-1]
 
-## Bei der Bestellung eines Wohnrechts (Art. 776 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 1000.–.
+<sup>2</sup> Dieselben Ansätze gelten auch beim Erbvertrag (Art. 512 ZGB).
 
-### § 27 <a id="art-27"></a>
+[^art_19-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-Baurecht
+#### Ausschluss der Aufhebung von Miteigentum
 
-### 1 Bei der Begründung eines selbständigen und dauernden Baurechts nach Artikel 779a ZGB, allfällige Vereinbarungen nach Artikel 779e ZGB inbegriffen, berechnet sich die Gebühr nach den Ansätzen des § 21.
+##### § 20[^art_20-1] <a id="art-20"></a>
 
-### 2 Als Vertragssumme gilt die Leistung des Bauberechtigten. Ist der Bauberechtigte zu periodischen Leistungen während bestimmter Zeit verpflichtet, höchstens aber 20 Jahre lang, so ist die Summe der Leistungen massgebend. Ist der Bauberechtigte zu periodischen Leistungen während unbestimmter Zeit oder länger als 20 Jahre verpflichtet, so ist der zwanzigfache Betrag der einzelnen Leistung massgebend.
+Bei der Vereinbarung über den Ausschluss der Aufhebung von Miteigentum (Art. 650 Abs. 2 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
 
-### 3 Werden Vereinbarungen nach Artikel 779e ZGB nicht im Vertrag über die Begründung eines selbständigen
+[^art_20-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-## und dauernden Baurechtes getroffen, so beträgt die Gebühr für ihre Beurkundung Fr. 400.– bis Fr. 3000.–. 31
+#### 7
 
-### § 28 <a id="art-28"></a>
+#### 28
 
-Grundlast
+##### § 21 <a id="art-21"></a>
 
-## Bei der Errichtung einer Grundlast (Art. 783 ZGB) berechnet sich die Gebühr wie beim Grundpfand (§ 29), wobei auf den Gesamtwert abgestellt wird.
+<sup>3</sup> Bei der Übertragung von kleinen Grundstücken im Sinn von § 20 der Beurkundungsverordnung[^art_21-1] beträgt die Gebühr Fr. 200.– bis Fr. 500.–.[^art_21-2]
 
-### § 29 <a id="art-29"></a>
+<sup>4</sup> Bei einem Tauschvertrag ist die Gebühr von jedem Tauschgegenstand gesondert zu berechnen.
 
-Grundpfand
+[^art_21-1]: ( SRL Nr. 256
+[^art_21-2]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-### 1 Bei der Errichtung eines Grundpfandes (Art. 799 ZGB) beträgt die Gebühr
+#### Eigentumsbeschränkung
 
-## 2‰ der Pfandsumme bis Fr. 500 000.– plus 1,25‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.– plus 0,75‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 5 000 000.– plus 0,5‰ vom Mehrbetrag über Fr. 5 000 000.– mindestens Fr. 300.–. 32 
+##### § 22 [^art_22-1] <a id="art-22"></a>
 
-### 2 Werden in der gleichen öffentlichen Urkunde mehrere Pfandrechte errichtet, so berechnet sich die Gebühr vom Gesamtbetrag der Pfandsummen.
+Bei der Aufhebung oder Abänderung einer gesetzlichen Eigentumsbeschränkung durch Rechtsgeschäft (Art. 680 Abs. 2 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
 
-### 3 Bei der Erhöhung der Pfandsumme berechnet sich die Gebühr vom erhöhten Betrag nach den Ansätzen von Absatz 1 und 2.
+[^art_22-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-### 4 Bei der Umwandlung, Aufteilung und Verlegung von Pfandrechten und bei der Pfandrechtserneuerung beträgt die Gebühr die Hälfte der Ansätze von Absatz 1 und 2, mindestens Fr. 300.–. 33 
+#### Vorkaufsrecht bei Miteigentum und Baurecht
 
-### 5 Werden in der gleichen öffentlichen Urkunde die Pfandsumme erhöht und das Pfandrecht mit der erhöhten Pfandsumme umgewandelt, aufgeteilt oder verlegt, berechnet sich die Gebühr nach den Ansätzen von Absatz
+##### § 23[^art_23-1] <a id="art-23"></a>
 
-### 3 oder 4, wobei die höhere Gebühr berechnet wird. 33
+Bei der Vereinbarung über die Aufhebung oder Änderung des Vorkaufsrechts im Miteigentums- oder im Baurechtsverhältnis (Art. 682 Abs. 3 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 500.–.
 
-### 6 Bei anderen Änderungen beträgt die Gebühr Fr. 200.– bis Fr. 500.–, sofern nicht gleichzeitig Gebühren nach den Ansätzen von Absatz 1 bis 5 erhoben werden. 33 
+[^art_23-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-### 2. Nach Obligationenrecht 34
+#### Stockwerkeigentum bis
 
-§ 30 35         Ersatz der Unterschrift
+#### Fr. 500 000.–
 
-## Bei der Beurkundung als Ersatz der Unterschrift (Art. 15 OR) beträgt die Gebühr Fr. 100.–.
+#### Fr. 500 000.– bis
 
-§ 31 36         Erklärung nach Artikel 90 OR
+#### Fr. 1 000 000.–
 
-## Bei der Beurkundung einer Erklärung nach Artikel 90 OR beträgt die Gebühr Fr. 100.–.
+#### Fr. 1 000 000.– bis
 
-§ 32 37         Kaufs-, Rückkaufs- und limitiertes Vorkaufsrecht
+#### Fr. 5 000 000.–
 
-## Bei der Begründung oder Übertragung eines Kaufs-, Rückkaufs- oder limitierten Vorkaufsrechts berechnet sich die Gebühr nach den Ansätzen von § 21 (Übertragung von Grundeigentum).
+#### Fr. 5 000 000.– bis
 
-§ 33 38         Schenkung dinglicher Rechte an Grundstücken
+#### Fr. 10 000 000.–
 
-## Bei der Schenkung dinglicher Rechte an Grundstücken (Art. 243 Abs. 2 OR) beträgt die Gebühr, soweit nicht die §§ 21, 28 und 29 anwendbar sind, Fr. 200.– bis Fr. 500.–.
+#### Fr. 10 000 000.–
 
-### § 34 <a id="art-34"></a>
+##### § 24[^art_24-1] <a id="art-24"></a>
 
-Schenkung auf den Todesfall
+Bei der Begründung von Stockwerkeigentum (Art. 712d ZGB) beträgt die Gebühr 3‰ des Bodenwertes und der Baukosten plus 2,5‰ vom Mehrbetrag über
 
-## Bei der Schenkung auf den Todesfall (Art. 245 Abs. 2 OR) berechnet sich die Gebühr nach den Ansätzen von § 19.
+plus 2‰ vom Mehrbetrag über
 
-§ 35 39         Bürgschaft
+plus 1‰ vom Mehrbetrag über
 
-### 1 Bei der Errichtung einer Bürgschaft (Art. 493 Abs. 1 OR), bei der Erhöhung der Haftungssumme sowie bei der Umwandlung einer einfachen in eine Solidarbürgschaft (Art. 493 Abs. 5 OR) beträgt die Gebühr 2‰ des Haftungsbetrages, mindestens Fr. 300.–, höchstens Fr. 1000.–.
+plus 0,2‰ vom Mehrbetrag über mindestens Fr. 500.–.
 
-### 2 Sind vom gleichen Notar für dieselbe Schuld getrennt abgegebene Bürgschaftserklärungen einzeln zu beurkunden, so wird von der zweiten Beurkundung an für jede weitere zur Gebühr nach Absatz 1 ein Zuschlag von 25%, mindestens Fr. 50.– erhoben. Der Gesamtbetrag der Zuschläge darf 100% der Grundgebühr nicht übersteigen.
+[^art_24-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-### 3 Die Gebühr für eine Beurkundung nach Artikel 493 Absatz 6 OR beträgt Fr. 300.–.
+##### § 25 <a id="art-25"></a>
 
-#### § 36 <a id="art-36"></a>
+8
 
-Verpfründung
+#### Wohnrecht
 
-## Bei der Errichtung eines Verpfründungsvertrags (Art. 522 OR) wird die Gebühr vom Vermögenswert nach den Ansätzen von § 21 berechnet.
+##### § 26[^art_26-1] <a id="art-26"></a>
 
-§ 37 40         Aktiengesellschaft und Kommanditaktiengesellschaft a. Gründung
+Bei der Bestellung eines Wohnrechts (Art. 776 ZGB) beträgt die Gebühr Fr. 200.– bis Fr. 1000.–.
 
-## Bei der Gründung einer Aktiengesellschaft (Art. 629 OR) oder einer Kommanditaktiengesellschaft beträgt die Gebühr
+[^art_26-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-## 3‰ vom Grundkapital bis Fr. 500 000.– plus 2,5‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 1 000 000.– plus 2‰ vom Mehrbetrag über Fr. 1 000 000.– bis Fr. 2 000 000.– plus 1,5‰ vom Mehrbetrag über Fr. 2 000 000.– bis Fr. 5 000 000.– plus 0,5‰ vom Mehrbetrag über Fr. 5 000 000.–
+#### Baurecht
 
-## bis Fr. 10 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 10 000 000.– mindestens Fr. 1000.–.
+##### § 27 <a id="art-27"></a>
 
-### § 38 <a id="art-38"></a>
+<sup>1</sup> Bei der Begründung eines selbständigen und dauernden Baurechts nach Artikel 779a ZGB, allfällige Vereinbarungen nach Artikel 779e ZGB inbegriffen, berechnet sich die Gebühr nach den Ansätzen des § 21.
 
-b. Kapitalerhöhung
+<sup>2</sup> Als Vertragssumme gilt die Leistung des Bauberechtigten. Ist der Bauberechtigte zu periodischen Leistungen während bestimmter Zeit verpflichtet, höchstens aber 20 Jahre lang, so ist die Summe der Leistungen massgebend. Ist der Bauberechtigte zu periodischen Leistungen während unbestimmter Zeit oder länger als 20 Jahre verpflichtet, so ist der zwanzigfache Betrag der einzelnen Leistung massgebend.
 
-### 1 Bei der Erhöhung des Aktienkapitals berechnet sich die Gebühr für die Beurkundung des Generalversammlungsbeschlusses nach den Ansätzen von § 37 und beträgt mindestens Fr. 500.–. 41 
+<sup>3</sup> Werden Vereinbarungen nach Artikel 779e ZGB nicht im Vertrag über die Begründung eines selbständigen und dauernden Baurechtes getroffen, so beträgt die Gebühr für ihre Beurkundung Fr. 400.– bis Fr. 3000.–.[^art_27-1]
 
-### 2 Für die Beurkundung des Feststellungsbeschlusses des Verwaltungsrates beträgt die Gebühr Fr. 300.– bis Fr. 2000.–. 41 
+[^art_27-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-§ 39 42         c. Kapitalherabsetzung
+#### Grundlast
 
-## Bei der Herabsetzung des Grundkapitals beträgt die Gebühr für die Beurkundung betreffend Beschlussfassung und Statutenänderung (Art. 732 OR) Fr. 500.– bis Fr. 3000.–. Ist die Herabsetzung mit gleichzeitigem Ersatz durch neues Kapital verbunden, so bemisst sich die Gebühr nach den Ansätzen von § 38.
+##### § 28 <a id="art-28"></a>
 
-## § 40 43 <a id="art-40"></a>
+Bei der Errichtung einer Grundlast (Art. 783 ZGB) berechnet sich die Gebühr wie beim Grundpfand (§ 29), wobei auf den Gesamtwert abgestellt wird.
 
-§ 41 44         e. Andere Beschlüsse
+#### 9
 
-## Bei Beschlüssen einer Aktiengesellschaft oder Kommanditaktiengesellschaft, auf welche die §§ 37–39 nicht anwendbar sind, beträgt die Gebühr Fr. 300.– bis Fr. 5000.–.
+#### 38
 
-### § 42 <a id="art-42"></a>
+#### 39
 
-Gesellschaft mit beschränkter Haftung
+##### § 29 <a id="art-29"></a>
 
-### 1 Bei der Gründung einer Gesellschaft mit beschränkter Haftung (Art. 779 OR) und bei der Erhöhung ihres Stammkapitals (Art. 786 OR) berechnet sich die Gebühr nach den Ansätzen von § 37 und bei der Herabsetzung des Stammkapitals (Art. 788 OR) nach den Ansätzen von § 39. 45 
+<sup>4</sup> Bei der Umwandlung, Aufteilung und Verlegung von Pfandrechten und bei der Pfandrechtserneuerung beträgt die Gebühr die Hälfte der Ansätze von Absatz 1 und 2, mindestens Fr. 300.–.[^art_29-1]
 
-### 2 Bei der Fusion von Gesellschaften mit beschränkter Haftung durch Übernahmevertrag oder Vereinigung gilt sinngemäss § 40. 46 
+<sup>5</sup> Werden in der gleichen öffentlichen Urkunde die Pfandsumme erhöht und das Pfandrecht mit der erhöhten Pfandsumme umgewandelt, aufgeteilt oder verlegt, berechnet sich die Gebühr nach den Ansätzen von Absatz 3 oder 4, wobei die höhere Gebühr berechnet wird. [^art_29-2]
 
-### 3 Bei der Abtretung oder Teilung eines Stammanteils sowie bei der Verpflichtung zur Abtretung (Art. 791 Abs. 4, 795 OR) beträgt die Gebühr
+<sup>6</sup> Bei anderen Änderungen beträgt die Gebühr Fr. 200.– bis Fr. 500.–, sofern nicht gleichzeitig Gebühren nach den Ansätzen von Absatz 1 bis 5 erhoben werden.
 
-## 2‰ der Vertragssumme oder beim Fehlen einer solchen des mutmasslichen Interessenwertes bis Fr. 200 000.– plus 1,5‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.– plus 1‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 2 500 000.– plus 0,3‰ vom Mehrbetrag über Fr. 2 500 000.– bis Fr. 5 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 5 000 000.–
+[^art_29-1]: Gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69), wurden die Absätze 4 und 5 neu gefasst und ein neuer Absatz 6 eingefügt. 
+[^art_29-2]: Gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69), wurden die Absätze 4 und 5 neu gefasst und ein neuer Absatz 6 eingefügt. 
 
-## mindestens Fr. 200.–. 47
+### 2. Nach Obligationenrecht
 
-### 4 Bei der Umwandlung einer Aktiengesellschaft in eine Gesellschaft mit beschränkter Haftung berechnet sich die Gebühr vom neuen Kapital nach den Ansätzen von § 37.
+#### § 30 [^art_30-1] <a id="art-30"></a>
 
-### 5 Bei anderen Beschlüssen beträgt die Gebühr Fr. 300.– bis Fr. 2000.–.46
+Ersatz der Unterschrift Bei der Beurkundung als Ersatz der Unterschrift (Art. 15 OR) beträgt die Gebühr Fr. 100.–.
 
-§ 43 48         Gesellschaftsrechtliche Feststellungen
+[^art_30-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-## Die Gebühr für die Beurkundung gesellschaftsrechtlicher Feststellungen (Art. 734, 764 Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR) beträgt Fr. 200.– bis Fr. 1000.–.
+#### § 31[^art_31-1] <a id="art-31"></a>
 
-### § 44 <a id="art-44"></a>
+Erklärung nach Artikel 90 OR Bei der Beurkundung einer Erklärung nach Artikel 90 OR beträgt die Gebühr Fr. 100.–.
+
+[^art_31-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### § 32[^art_32-1] <a id="art-32"></a>
+
+Kaufs-, Rückkaufs- und limitiertes Vorkaufsrecht Bei der Begründung oder Übertragung eines Kaufs-, Rückkaufs- oder limitierten Vorkaufsrechts berechnet sich die Gebühr nach den Ansätzen von § 21 (Übertragung von Grundeigentum).
+
+[^art_32-1]: Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+
+#### § 33[^art_33-1] <a id="art-33"></a>
+
+10
+
+[^art_33-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### Schenkung auf den Todesfall
+
+##### § 34 <a id="art-34"></a>
+
+Bei der Schenkung auf den Todesfall (Art. 245 Abs. 2 OR) berechnet sich die Gebühr nach den Ansätzen von § 19.
+
+#### Bürgschaft
+
+##### § 35[^art_35-1] <a id="art-35"></a>
+
+<sup>1</sup> Bei der Errichtung einer Bürgschaft (Art. 493 Abs. 1 OR), bei der Erhöhung der Haftungssumme sowie bei der Umwandlung einer einfachen in eine Solidarbürgschaft (Art. 493 Abs. 5 OR) beträgt die Gebühr 2‰ des Haftungsbetrages, mindestens Fr. 300.–, höchstens Fr. 1000.–.
+
+<sup>2</sup> Sind vom gleichen Notar für dieselbe Schuld getrennt abgegebene Bürgschaftserklärungen einzeln zu beurkunden, so wird von der zweiten Beurkundung an für jede weitere zur Gebühr nach Absatz 1 ein Zuschlag von 25(, mindestens Fr. 50.– erhoben. Der Gesamtbetrag der Zuschläge darf 100( der Grundgebühr nicht übersteigen.
+
+<sup>3</sup> Die Gebühr für eine Beurkundung nach Artikel 493 Absatz 6 OR beträgt Fr. 300.–.
+
+[^art_35-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### Verpfründung
+
+##### § 36 <a id="art-36"></a>
+
+Bei der Errichtung eines Verpfründungsvertrags (Art. 522 OR) wird die Gebühr vom Vermögenswert nach den Ansätzen von § 21 berechnet.
+
+#### 11
+
+##### § 37[^art_37-1] <a id="art-37"></a>
+
+[^art_37-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### b. Kapitalerhöhung
+
+##### 47
+
+###### § 38 <a id="art-38"></a>
+
+<sup>1</sup> Bei der Erhöhung des Aktienkapitals berechnet sich die Gebühr für die Beurkundung des Generalversammlungsbeschlusses nach den Ansätzen von § 37 und beträgt mindestens Fr. 500.–.[^art_38-1]
+
+<sup>2</sup> Für die Beurkundung des Feststellungsbeschlusses des Verwaltungsrates beträgt die Gebühr Fr. 300.– bis Fr. 2000.–.
+
+[^art_38-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### c. Kapitalherabsetzung
+
+##### § 39 [^art_39-1] <a id="art-39"></a>
+
+Bei der Herabsetzung des Grundkapitals beträgt die Gebühr für die Beurkundung betreffend Beschlussfassung und Statutenänderung (Art. 732 OR) Fr. 500.– bis Fr. 3000.–. Ist die Herabsetzung mit gleichzeitigem Ersatz durch neues Kapital verbunden, so bemisst sich die Gebühr nach den Ansätzen von § 38.
+
+[^art_39-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+##### § 40[^art_40-1] <a id="art-40"></a>
+
+[^art_40-1]: Aufgehoben durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+
+#### e. Andere Beschlüsse
+
+##### § 41 [^art_41-1] <a id="art-41"></a>
+
+Bei Beschlüssen einer Aktiengesellschaft oder Kommanditaktiengesellschaft, auf welche die §§ 37–39 nicht anwendbar sind, beträgt die Gebühr Fr. 300.– bis Fr. 5000.–.
+
+[^art_41-1]: Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
+
+##### § 42 <a id="art-42"></a>
+
+12
+
+<sup>3</sup> Bei der Abtretung oder Teilung eines Stammanteils sowie bei der Verpflichtung zur Abtretung (Art. 791 Abs. 4, 795 OR) beträgt die Gebühr 2‰ der Vertragssumme oder beim Fehlen einer
+
+| solchen des mutmasslichen Interessenwertes | bis | Fr. | 200 000.– |
+|---|---|---|---|
+| plus 1,5‰ vom Mehrbetrag über | Fr. | 200 000.– |
+| bis | Fr. | 500 000.– |
+| plus 1‰ vom Mehrbetrag über | Fr. | 500 000.– |
+| bis | Fr. | 2 500 000.– |
+| plus 0,3‰ vom Mehrbetrag über | Fr. | 2 500 000.– |
+| bis | Fr. | 5 000 000.– |
+| plus 0,2‰ vom Mehrbetrag über | Fr. | 5 000 000.– |
+
+mindestens Fr. 200.–.<sup>53</sup>
+
+<sup>4</sup> Bei der Umwandlung einer Aktiengesellschaft in eine Gesellschaft mit beschränkter Haftung berechnet sich die Gebühr vom neuen Kapital nach den Ansätzen von § 37.
+
+<sup>5</sup> Bei anderen Beschlüssen beträgt die Gebühr Fr. 300.– bis Fr. 2000.–.<sup>54</sup>
+
+##### § 43 <a id="art-43"></a>
+
+Gesellschaftsrechtliche Feststellungen
+
+<sup>55</sup>
+
+Die Gebühr für die Beurkundung gesellschaftsrechtlicher Feststellungen (Art. 734, 764 Abs. 2, 788 Abs. 2 und 874 Abs. 2 OR) beträgt Fr. 200.– bis Fr. 1000.–.
+
+##### 13
+
+###### § 44 <a id="art-44"></a>
 
 Wechsel und Check
 
-### 1 Beim Protest eines Wechsels oder Checks beträgt die Gebühr
+<sup>1</sup> Beim Protest eines Wechsels oder Checks beträgt die Gebühr a. für die Abfassung der Urkunde (Art. 1037 OR), inbegriffen Abschrift und deren Aufbewahrung nach Artikel 1040 OR, 2‰ der Wechsel oder Checksumme, mindestens Fr. 50.–; b. für die Vorweisung ohne Protestausfertigung bei einer Person Fr. 20.–, bei weiteren am gleichen Ort wohnhaften Personen je Fr. 10.–.<sup>56</sup>
 
-## a. für die Abfassung der Urkunde (Art. 1037 OR), inbegriffen Abschrift und deren Aufbewahrung nach Artikel 1040 OR, 2‰ der Wechsel oder Checksumme, mindestens Fr. 50.–;
+<sup>2</sup> Darüber hinaus kann, wenn der Wechsel oder Check mehr als einen Kilometer vom Büro entfernt vorgewiesen werden muss, für den Hin- und Rückweg eine Wegentschädigung von 50 Rappen je Kilometer berechnet werden.
 
-## b. für die Vorweisung ohne Protestausfertigung bei einer Person Fr. 20.–, bei weiteren am gleichen Ort wohnhaften Personen je Fr. 10.–. 49 
+<sup>53</sup> <sup>Fassung gemäss Änderung vom 30. Oktober 1986, in Kraft seit dem 1. Januar 1987 (G 1986 211).</sup>
 
-### 2 Darüber hinaus kann, wenn der Wechsel oder Check mehr als einen Kilometer vom Büro entfernt vorgewiesen werden muss, für den Hin- und Rückweg eine Wegentschädigung von 50 Rappen je Kilometer berechnet werden.
+<sup>54</sup> <sup>Gemäss Änderung vom 3. November 1997, in Kraft seit dem 1. Januar 1998 (G 1997 379), wurde</sup> Absatz 2 neu gefasst sowie Absatz 5 eingefügt.
 
-§ 45 50         Anleihensgläubigerbeschlüsse
+<sup>55</sup> <sup>Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).</sup>
 
-## Bei Versammlungsbeschlüssen der Gläubiger von Anleihensobligationen (Art. 6 Verordnung über die Gläubigergemeinschaft bei Anleihensobligationen 51 ) beträgt die Gebühr Fr. 500.– bis Fr. 3000.–.
+<sup>56</sup> <sup>Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).</sup>
 
-### 3. Nach Fusionsgesetz 52
+##### 58 ) beträgt die
 
-§ 45a 53       a. Übertragender Rechtsträger
+##### 59
 
-### 1 Die Gebühr für den Auflösungsbeschluss berechnet sich nach den Ansätzen von § 37.
+###### § 45[^art_45-1] <a id="art-45"></a>
 
-### 2 Die Gebühr für den Kapitalherabsetzungsbeschluss berechnet sich nach den Ansätzen von § 39.
+Anleihensgläubigerbeschlüsse Bei Versammlungsbeschlüssen der Gläubiger von Anleihensobligationen (Art. 6 Verordnung über die Gläubigergemeinschaft bei Anleihensobligationen Gebühr Fr. 500.– bis Fr. 3000.–.
 
-### 3 Bei Beschlüssen nach dem Fusionsgesetz 54 , auf welche die Absätze 1 und 2 nicht anwendbar sind, berechnet sich die Gebühr nach den Ansätzen von § 41.
+[^art_45-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
 
-### 4 Bei der Beurkundung mehrerer beurkundungsbedürftiger Rechtsgeschäfte in der gleichen öffentlichen Urkunde berechnet sich die Gebühr nach den Ansätzen von Absatz 1, 2 oder 3, wobei die höchste Gebühr
+### 3. Nach Fusionsgesetz
 
-## massgebend ist.
+#### , auf welche die Absätze 1 und 2 nicht
 
-§ 45b 55       b. Übernehmender Rechtsträger
+##### § 45a <a id="art-45a"></a>
 
-### 1 Die Gebühr für die Gründung einer neuen Gesellschaft berechnet sich nach den Ansätzen von § 37.
+- a. Übertragender Rechtsträger
 
-### 2 Bei der Kapitalerhöhung berechnet sich die Gebühr nach den Ansätzen von § 38.
+<sup>60</sup>
 
-### 3 Bei Beschlüssen nach dem Fusionsgesetz, auf welche die Absätze 1 und 2 nicht anwendbar sind, berechnet sich die Gebühr nach den Ansätzen von § 41.
+<sup>1</sup> Die Gebühr für den Auflösungsbeschluss berechnet sich nach den Ansätzen von § 37.
 
-### 4 Bei der Beurkundung mehrerer beurkundungsbedürftiger Rechtsgeschäfte in der gleichen öffentlichen Urkunde berechnet sich die Gebühr nach den Ansätzen von Absatz 1, 2 oder 3, wobei die höchste Gebühr massgebend ist.
+<sup>2</sup> Die Gebühr für den Kapitalherabsetzungsbeschluss berechnet sich nach den Ansätzen von § 39.
 
-### 4. Sonstige Beurkundungen 56
+<sup>3</sup> Bei Beschlüssen nach dem Fusionsgesetz[^art_45a-1] anwendbar sind, berechnet sich die Gebühr nach den Ansätzen von § 41.
 
-§ 46 57         Ziehungen
+<sup>4</sup> Bei der Beurkundung mehrerer beurkundungsbedürftiger Rechtsgeschäfte in der gleichen öffentlichen Urkunde berechnet sich die Gebühr nach den Ansätzen von Absatz 1, 2 oder 3, wobei die höchste Gebühr massgebend ist.
 
-## Die Gebühr für eine öffentliche Urkunde über die Ziehung von Prämienobligationen und Lotterien, über andere Auslosungen und über Wettbewerbe beträgt Fr. 150.– bis Fr. 1000.–.
+[^art_45a-1]: SR 221.301. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-### § 47 <a id="art-47"></a>
+##### § 45b[^art_45b-1] <a id="art-45b"></a>
 
-Eidesabnahme, Erklärung an Eidesstatt
+14
 
-## Die Gebühr für die Beurkundung der Eidesabnahme oder der Erklärung an Eidesstatt beträgt Fr. 50.– bis Fr. 300.–.
+[^art_45b-1]: Eingefügt durch Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
 
-§ 48 58         Sachbeurkundungen des kantonalen Rechts
+### 4. Sonstige Beurkundungen[^4_sonstige_beurkundungen63-1]
 
-## Für die Sachbeurkundung gemäss § 2 Absatz 1f des Beurkundungsgesetzes 59 beträgt die Gebühr Fr. 100.– bis Fr. 1000. –.
+[^4_sonstige_beurkundungen63-1]: Fassung gemäss Änderung vom 4. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 69).
 
-§ 49 60        Andere Beurkundungen
+#### § 46 [^art_46-1] <a id="art-46"></a>
 
-## Bei der Beurkundung von beurkundungsbedürftigen Geschäften, für die keine andere Gebühr vorgesehen ist, beträgt die Gebühr Fr. 100.– bis Fr. 1000.–.
+Ziehungen Die Gebühr für eine öffentliche Urkunde über die Ziehung von Prämienobligationen und Lotterien, über andere Auslosungen und über Wettbewerbe beträgt Fr. 150.– bis Fr. 1000.–.
 
-### § 50 <a id="art-50"></a>
+[^art_46-1]: Fassung gemäss Änderung vom 12. Juni 1978, in Kraft seit dem 1. August 1978 (G 1978 61).
 
-Nicht beurkundungsbedürftige Geschäfte
+#### § 47 <a id="art-47"></a>
 
-### 1 Bei einer von den Parteien verlangten Beurkundung nicht beurkundungsbedürftiger Rechtsgeschäfte beträgt die Gebühr
+Eidesabnahme, Erklärung an Eidesstatt Die Gebühr für die Beurkundung der Eidesabnahme oder der Erklärung an Eidesstatt beträgt Fr. 50.– bis Fr. 300.–.
 
-## 2‰ der Vertragssumme oder beim Fehlen einer solchen des mutmasslichen Interessenwertes bis Fr. 200 000.– plus 1,5‰ vom Mehrbetrag über Fr. 200 000.– bis Fr. 500 000.– plus 1‰ vom Mehrbetrag über Fr. 500 000.– bis Fr. 2 500 000.–
+#### beträgt die 66
 
-## plus 0,3‰ vom Mehrbetrag über Fr. 2 500 000.– bis Fr. 5 000 000.– plus 0,2‰ vom Mehrbetrag über Fr. 5 000 000.– mindestens Fr. 300.–. 61 
+##### § 48[^art_48-1] <a id="art-48"></a>
 
-### 2 Besteht kein mutmasslicher Interessenwert, sind für die Berechnung der Gebühr die Bedeutung und Schwierigkeit der Sache, der Arbeitsaufwand und die Zeitdauer der Inanspruchnahme massgebend. 61 
+Sachbeurkundungen des kantonalen Rechts Für die Sachbeurkundung gemäss § 2 Absatz 1f des Beurkundungsgesetzes Gebühr Fr. 100.– bis Fr. 1000. –.
+
+[^art_48-1]: Der am 23. November 1995 (G 1995 469) aufgehobene § 48 wurde durch Änderung vom 19. August 1998, in Kraft seit dem 1. September 1998 (G 1998 260), wieder eingefügt. 
+
+##### § 49 [^art_49-1] <a id="art-49"></a>
+
+Andere Beurkundungen Bei der Beurkundung von beurkundungsbedürftigen Geschäften, für die keine andere Gebühr vorgesehen ist, beträgt die Gebühr Fr. 100.– bis Fr. 1000.–.
+
+[^art_49-1]: Fassung gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469).
+
+#### 15
+
+##### § 50 <a id="art-50"></a>
+
+<sup>2</sup> Besteht kein mutmasslicher Interessenwert, sind für die Berechnung der Gebühr die Bedeutung und Schwierigkeit der Sache, der Arbeitsaufwand und die Zeitdauer der Inanspruchnahme massgebend.[^art_50-1]
+
+[^art_50-1]: Gemäss Änderung vom 23. November 1995, in Kraft seit dem 1. Januar 1996 (G 1995 469), wurde Absatz 1 neu gefasst und Absatz 2 eingefügt. 
 
 ## C. Schlussbestimmungen
 
 ### § 51 <a id="art-51"></a>
 
-Aufhebung bisherigen Rechts
+Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundungsgebühren vom 16. Dezember 1964 mit Änderungen vom 3. Mai 1967 und 10. Juli 1972[^art_51-1]  aufgehoben.
 
-## Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Beurkundungsgebühren vom 16. Dezember 1964 mit Änderungen vom 3. Mai 1967 und 10. Juli 1972 62 aufgehoben.
+[^art_51-1]: V XVI 932. Änderungen: V XVII 336 und V XVIII 358.
 
 ### § 52 <a id="art-52"></a>
-
-Inkrafttreten
-
-## Die Verordnung tritt am 1. Januar 1974 in Kraft. Sie ist zu veröffentlichen.
-
-## Luzern, 24. November 1973
-
-## Im Namen des Obergerichtes
-
-## Der Präsident: Hübscher
-
-## Der Gerichtsschreiber: Lustenberger
-
-## Übergangsbestimmung der Änderung vom 23. November 1995
-
-## Die neuen Gebührenansätze gelten für Beurkundungen, die am Tage des Inkrafttretens (1. Januar 1996) oder später vollzogen werden. 63 
