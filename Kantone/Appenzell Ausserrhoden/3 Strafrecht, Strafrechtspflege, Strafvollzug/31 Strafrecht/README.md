@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311](311%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht.md) | Gesetz über das kantonale Strafrecht |  | 1998-08-01 | 1998-08-01 |
+| [311](311%20Gesetz%20%C3%BCber%20das%20kantonale%20Strafrecht.md) | Gesetz über das kantonale Strafrecht |  | 1998-08-01 | 2007-01-01 |
