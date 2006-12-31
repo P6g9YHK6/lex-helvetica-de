@@ -4,7 +4,7 @@ nr: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EG ZGB"
 link: "https://www.lexfind.ch/fe/de/tol/22160"
-version_date: "2006-08-21"
+version_date: "2007-01-01"
 type: "Gesetz"
 in_force_since: "2005-06-01"
 source_format: "pdf"
@@ -543,7 +543,7 @@ Das Inventar ist, sofern Liegenschaften vorhanden sind, dem Grundbuchamt zur Rev
 
 ##### § 95. <a id="art-95"></a>
 
-<sup>1</sup> Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis auf Fr. 1000 oder mit Haft zu bestrafen.
+<sup>1</sup> Wenn von der zu bevormundenden Person nach der Einleitung des vormundschaftlichen Verfahrens oder von dem Vögtling Vermögensstücke beseitigt oder bei der Inventarisation des Vermögens verheimlicht oder unredlicherweise Schulden vorgespiegelt werden, so ist der Fehlbare mit Ordnungsbusse, in schweren Fällen wegen Übertretung der Vorschriften betreffend das vormundschaftliche Inventar mit Busse bis zu Fr. 1000 zu bestrafen.<sup>71</sup>
 
 <sup>2</sup> Den nämlichen Strafen unterliegen auch Dritte, welche sich solcher Handlungen schuldig machen oder sich daran beteiligen. Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches<sup>21</sup>.
 
@@ -1260,7 +1260,9 @@ Sind die für die Erteilung der Bewilligung als Pfandleiher oder Feilträger not
 
 ##### § 214.<sup>69</sup> <a id="art-214"></a>
 
-Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit<sup>20</sup> sie der Bewilligungspflicht unterstellt.
+Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates, soweit das Bundesgesetz über den Konsumkredit[^art_214-1] sie der Bewilligungspflicht unterstellt.
+
+[^art_214-1]: SR 221.214.1.
 
 ##### § 215.<sup>68</sup> <a id="art-215"></a>
 
@@ -1268,9 +1270,9 @@ Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zus
 
 <sup>2</sup> Diese Kreditgeschäfte dürfen nicht vom Eingehen weiterer Verpflichtungen wie der Übernahme von Geschäftsanteilen, Obligationen oder Waren oder der Entrichtung von Jahresbeiträgen abhängig gemacht werden.
 
-##### § 216.<sup>68</sup> <a id="art-216"></a>
+##### § 216. <a id="art-216"></a>
 
-<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken, in schweren Fällen mit Haft bestraft. Die beiden Strafen können verbunden werden. Die Strafverfolgung ist Sache der Statthalterämter.
+<sup>1</sup> Wer als Bewilligungspflichtiger das Gewerbe des Pfandleihers, Feilträgers, Kreditgebers oder Kreditvermittlers ohne Bewilligung ausübt, oder wer als Pfandleiher oder Feilträger die Vorschriften über die Geschäftsführung verletzt, wird mit Busse von 200 bis 100 000 Franken bestraft. Die Strafverfolgung ist Sache der Statthalterämter.<sup>71</sup>
 
 <sup>2</sup> Gesellschaften haften solidarisch für Bussen und Kosten, die den an ihrer Geschäftsführung beteiligten Personen auferlegt werden.
 
@@ -1636,8 +1638,6 @@ f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. Apr
 
 Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^art_278-1] (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
 
-<sup>20</sup> SR 221.214.1.
-
 <sup>21</sup> SR 311.0.
 
 <sup>22</sup> SR 831.40.
@@ -1737,5 +1737,7 @@ Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen Zivilgesetzbuch[^art_27
 <sup>69</sup> Fassung gemäss G vom 26. April 2004 (OS 59, 236; ABl 2003, 2254). In Kraft seit 1. Juni 2005 (OS 60, 159).
 
 <sup>70</sup> Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+
+<sup>71</sup> Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 
 [^art_278-1]: SR 210.
