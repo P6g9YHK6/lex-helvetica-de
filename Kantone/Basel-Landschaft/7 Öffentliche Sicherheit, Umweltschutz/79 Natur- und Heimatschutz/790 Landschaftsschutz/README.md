@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 54](https://img.shields.io/badge/Erlasse-54-A3261F)
+![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
 
 ## Erlasse
 
@@ -50,6 +50,7 @@
 | [790.446](790.446%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDeigsberg%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Deigsberg», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.449](790.449%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZangenweidli%C2%BB%2C%20Gelterkinden.md) | Verordnung über das Naturschutzgebiet «Zangenweidli», Gelterkinden |  | 2007-01-01 | 2007-01-01 |
+| [790.450](790.450%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%A4xenbl%C3%A4tz-Brangboden%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Häxenblätz-Brangboden», Bretzwil |  | 2007-01-01 | 2007-01-01 |
 | [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.457](790.457%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWidenh%C3%B6lzli%C2%BB%2C%20Gemeinde%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil |  | 2003-01-13 | 2003-01-13 |
 | [790.458](790.458%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRifenstein-Horniflue%C2%BB%2C%20Gemeinden%20Reigoldswil%20und%20Titterten.md) | Verordnung über das Naturschutzgebiet «Rifenstein-Horniflue», Gemeinden Reigoldswil und Titterten |  | 2003-01-13 | 2003-01-13 |
