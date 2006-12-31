@@ -4,91 +4,103 @@ nr: "111"
 title: "Gesetz über Niederlassung und Aufenthalt"
 short: "ARG"
 link: "https://bl.clex.ch/app/de/texts_of_law/111"
-version_date: "1972-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2008-06-19"
 in_force_since: "1972-07-01"
 source_format: "pdf"
 ---
 
-1 2
+# Gesetz a. der Ehegatte oder die Ehegattin, sofern er oder sie nicht zum Getrennt-
 
-# Gesetz b. die im Haushalt lebenden ledigen (minderjährigen und volljährigen) Kinder
-
-eines oder beider Elternteile sowie die Adoptivkinder.
+leben berechtigt ist;
 
 ## über Niederlassung und Aufenthalt
 
-<sup>2</sup> Beim Tod des Ehemannes geht die Bewilligung auf die im gleichen Haushalt lebende Ehegattin über. Führen ledige Kinder nach dem Tod ihrer Eltern den gemeinsamen Haushalt fort, so geht die den Eltern ausgestellte Bewilligung auf Vom 20. März 1972 sie über.
+bis <sup>2</sup>
 
-<sup>3</sup> Angehörige von Niedergelassenen, die aus dem gemeinsamen Haushalt ausscheiden, haben innert Monatsfrist eigene Ausweisschriften zu hinterlegen. Es wird ihnen eine Niederlassungs- oder Aufenthaltsbewilligung ausgestellt. GS 24.744
+- a. der eingetragene Partner oder die eingetragene Partnerin, sofern er oder sie zusammenleben;
+- b. die im Haushalt lebenden ledigen (minderjährigen und volljährigen) Kinder
+
+Vom 20. März 1972 eines oder beider Elternteile sowie die Adoptivkinder.
+
+<sup>2</sup> Beim Tod des Ehegatten oder der Ehegattin geht die Bewilligung auf die im gleichen Haushalt lebende Ehegattin bzw. den im gleichen Haushalt lebenden Ehegatten über . Führen ledige Kinder nach dem Tod ihrer Eltern den gemein-
+
+<sup>3</sup> GS 24.744 samen Haushalt fort, so geht die den Eltern ausgestellte Bewilligung auf sie über.
+
+2 bis <sup>4</sup> Beim Tod des eingetragenen Partners oder der eingetragenen Partnerin geht die Bewilligung auf den im gleichen Haushalt lebenden Partner bzw. auf die Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz: im gleichen Haushalt lebende Partnerin über.
+
+| 1. | Niederlassung | 3  Angehörige von Niedergelassenen, die aus dem gemeinsamen Haushalt aus- |
+|---|---|---|
+
+scheiden, haben innert Monatsfrist eigene Ausweisschriften zu hinterlegen. Es
+
+### § 1 <a id="art-1"></a>
+
+Begriff wird ihnen eine Niederlassungs- oder Aufenthaltsbewilligung ausgestellt.
+
+<sup>1</sup> Schweizerbürger, die mit der Absicht dauernden Verbleibens in eine Gemeinde zuziehen, gelten unter Vorbehalt nachstehender Abweichungen als Niedergelas-
 
 ### § 5 Verweigerung und Entzug <a id="art-5"></a>
 
-Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz: Einem Schweizerbürger kann die Niederlassungsbewilligung weder verweigert noch entzogen werden.
+sene. Sie haben um eine Niederlassungsbewilligung nachzusuchen. Einem Schweizerbürger kann die Niederlassungsbewilligung weder verweigert
 
-### 1. Niederlassung
+<sup>2</sup> Gemeindebürger, die sich in ihrer Heimatgemeinde niederlassen wollen, haben noch entzogen werden. sich unter Rückgabe des Heimatscheines innert 14 Tagen bei der Gemeindeverwaltung (Gemeindekanzlei) anzumelden.
 
-#### § 6 Recht der Niedergelassenen <a id="art-6"></a>
-
-#### § 1 Begriff <a id="art-1"></a>
+### § 6 Recht der Niedergelassenen <a id="art-6"></a>
 
 Der niedergelassene Schweizerbürger geniesst an seinem Wohnort alle Rechte
 
-<sup>1</sup> Schweizerbürger, die mit der Absicht dauernden Verbleibens in eine Gemeinde der Kantonsbürger und mit diesen auch alle Rechte der Gemeindebürger. Der zuziehen, gelten unter Vorbehalt nachstehender Abweichungen als Niedergelas- Mitanteil an Bürger- und Korporationsgütern sowie das Stimmrecht in rein bürgersene. Sie haben um eine Niederlassungsbewilligung nachzusuchen. lichen Angelegenheiten sind jedoch ausgenommen (Artikel 43 der Bundes-
+### § 2 Gesuch <a id="art-2"></a>
 
-<sup>2</sup> Gemeindebürger, die sich in ihrer Heimatgemeinde niederlassen wollen, haben verfassung). sich unter Rückgabe des Heimatscheines innert 14 Tagen bei der Gemeindeverwaltung (Gemeindekanzlei) anzumelden.
+der Kantonsbürger und mit diesen auch alle Rechte der Gemeindebürger. Der Das Gesuch um Erteilung der Niederlassungsbewilligung ist innert 14 Tagen Mitanteil an Bürger- und Korporationsgütern sowie das Stimmrecht in rein bürgernach der Ankunft in der Gemeinde unter Abgabe der Ausweisschriften (Heilichen Angelegenheiten sind jedoch ausgenommen (Artikel 43 der Bundesmatschein, Interims-Heimatschein und Heimatausweis) der Gemeindeverwaltung verfassung). (Gemeindekanzlei) einzureichen. Bei der Anmeldung ist ausserdem das Familienbüchlein vorzuweisen oder es sind die Personalien anderweitig hinreichend nachzuweisen.
 
 ### 2. Aufenthalt
 
-#### § 2 Gesuch <a id="art-2"></a>
-
-Das Gesuch um Erteilung der Niederlassungsbewilligung ist innert 14 Tagen nach
+#### § 3 Bewilligung, Beschränkte Dauer <a id="art-3"></a>
 
 #### § 7 Aufenthalt <a id="art-7"></a>
 
-der Ankunft in der Gemeinde unter Abgabe der Ausweisschriften (Heimatschein,
+<sup>1</sup> Die Bewilligung zur Niederlassung wird unter Vorbehalt von § 77 des Gemein-
 
-<sup>1</sup> Um eine Aufenthaltsbewilligung haben folgende Schweizerbürger nachzusu- Interims-Heimatschein und Heimatausweis) der Gemeindeverwaltung (Gemeinchen: dekanzlei) einzureichen. Bei der Anmeldung ist ausserdem das Familienbüchlein a. Personen mit vorwiegend kurzfristigen Arbeitsverhältnissen vorzuweisen oder es sind die Personalien anderweitig hinreichend nachzuweisen. b. Schüler, Studenten und Lehrlinge
+<sup>1</sup> Um eine Aufenthaltsbewilligung haben folgende Schweizerbürger nachzusudegesetzes vom Gemeinderat erteilt. Ihre Dauer ist unbefristet. chen:
 
-- c. Wochenaufenthalter
+<sup>2</sup> Ist die Gültigkeitsdauer der Ausweisschriften beschränkt, so gilt die gleiche a. Personen mit vorwiegend kurzfristigen Arbeitsverhältnissen Beschränkung für die Niederlassung. Dies ist in der Bewilligung ausdrücklich zu
 
-#### § 3 Bewilligung, Beschränkte Dauer <a id="art-3"></a>
-
-- d. Anstalts- und Heiminsassen unter Vorbehalt der Ausnahmen in Absatz 2
-
-<sup>1</sup> Die Bewilligung zur Niederlassung wird unter Vorbehalt von § 77 des Gemeinde-
-
-| gesetzes vom Gemeinderat erteilt. Ihre Dauer ist unbefristet. | e. | minderjährige Kost- und Pflegekinder, sofern das Pflegeverhältnis bloss |
+| vermerken. | b. | Schüler, Studenten und Lehrlinge |
 |---|---|---|
-
-vorübergehender Natur ist
-
-<sup>2</sup> Ist die Gültigkeitsdauer der Ausweisschriften beschränkt, so gilt die gleiche
-
-| Beschränkung für die Niederlassung. Dies ist in der Bewilligung ausdrücklich zu | f. | Bevormundete am tatsächlichen Wohnort. |
-|---|---|---|
-
-vermerken.
-
-<sup>2</sup> Von der Pflicht zur Einholung einer Aufenthaltsbewilligung sind befreit:
-
-- a. Insassen von Spitälern, Erholungs- und Kinderheimen
+| c. | Wochenaufenthalter |
 
 #### § 4 Angehörige <a id="art-4"></a>
 
-- b. Zwangsaufenthalter in Anstalten
-
-<sup>1</sup> In die Niederlassungsbewilligung sind eingeschlossen: c. Personen mit bloss kurzfristigem Verweilen (Ferien, Besuche und derglei-
-
-| a. | die Ehefrau, sofern sie nicht zum Getrenntleben berechtigt ist | chen). |
+| 1 | 1 | Fassung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007. |
 |---|---|---|
 
-<sup>3</sup> Dauert der Aufenthalt der unter Absatz 2 lit. c. genannten Personen länger als
+In die Niederlassungsbewilligung sind eingeschlossen:
 
-72 - 1.1.2004 3 4
+<sup>2</sup> <sup>Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.</sup>
 
-drei Monate, so ist um eine Aufenthaltsbewilligung nachzusuchen. Die Niederlassungs- oder Aufenthaltsbewilligung erlischt mit der Abmeldung oder mit dem Wegzug aus der Gemeinde ohne Abmeldung, ferner wenn die Ausweisschriften abgelaufen sind.
+Fassung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
+
+Ergänzung vom 2. November 2006 (GS 36.4), in Kraft seit 1. Januar 2007.
+
+79 - 1.9.2007 3 4
+
+| d. | Anstalts- und Heiminsassen unter Vorbehalt der Ausnahmen in Absatz 2 | Der Niedergelassene oder Aufenthalter erhält über die erteilte Bewilligung eine |
+|---|---|---|
+
+Bescheinigung, in der die hinterlegten Ausweisschriften aufgeführt sind e. minderjährige Kost- und Pflegekinder, sofern das Pflegeverhältnis bloss vorübergehender Natur ist
+
+| f. | Bevormundete am tatsächlichen Wohnort. | § 12 | Verbot besonderer Lasten |
+|---|---|---|---|
+
+Ein Schweizerbürger darf im Zusammenhang mit seiner Niederlassung oder
+
+<sup>2</sup> Von der Pflicht zur Einholung einer Aufenthaltsbewilligung sind befreit: seinem Aufenthalt mit keiner Bürgschaft und mit keinen anderen besonderen a. Insassen von Spitälern, Erholungs- und Kinderheimen Lasten belegt werden. Die Wohnsitzgemeinde darf ihn überdies nicht höher b. Zwangsaufenthalter in Anstalten besteuern als den Gemeindebürger (Artikel 45 der Bundesverfassung) c. Personen mit bloss kurzfristigem Verweilen (Ferien, Besuche und dergleichen).
+
+#### § 13 Erlöschen der Bewilligung <a id="art-13"></a>
+
+<sup>3</sup> Dauert der Aufenthalt der unter Absatz 2 lit. c. genannten Personen länger als Die Niederlassungs- oder Aufenthaltsbewilligung erlischt mit der Abmeldung oder drei Monate, so ist um eine Aufenthaltsbewilligung nachzusuchen. mit dem Wegzug aus der Gemeinde ohne Abmeldung, ferner wenn die Ausweisschriften abgelaufen sind.
 
 #### § 8 Gesuch <a id="art-8"></a>
 
@@ -96,7 +108,9 @@ Das Gesuch um Bewilligung des Aufenthaltes ist zusammen mit dem Heimat-
 
 #### § 14 Abmeldung <a id="art-14"></a>
 
-schein, dem Interims-Heimatschein oder dem Heimatausweis innert 14 Tagen nach der Ankunft in der Gemeinde der Gemeindeverwaltung (Gemeindekanzlei) <sup>1</sup> Vor dem Wegzug haben sich Niedergelassene und Aufenthalter aus der Geeinzureichen. meindeverwaltung (Gemeindekanzlei) unter Rückgabe der Bewilligung abzumelden.
+schein, dem Interims-Heimatschein oder dem Heimatausweis innert 14 Tagen
+
+<sup>1</sup> Vor dem Wegzug haben sich Niedergelassene und Aufenthalter aus der Genach der Ankunft in der Gemeinde der Gemeindeverwaltung (Gemeindekanzlei) meindeverwaltung (Gemeindekanzlei) unter Rückgabe der Bewilligung abzumeleinzureichen. den.
 
 <sup>2</sup> Adressänderungen innerhalb der Gemeinde sind der Gemeindeverwaltung
 
@@ -108,11 +122,9 @@ schein, dem Interims-Heimatschein oder dem Heimatausweis innert 14 Tagen nach de
 
 #### § 15 Meldepflicht <a id="art-15"></a>
 
-<sup>2</sup> Sie ist befristet und kann weder verweigert noch entzogen werden. Wer Personen, die zum Einholen einer Niederlassungs- oder Aufenthaltsbewilligung verpflichtet sind, bei sich aufnimmt, muss dies innert 14 Tagen der Gemeindeverwaltung (Gemeindekanzlei) mitteilen. Der Wegzug der genannten
+<sup>2</sup> Sie ist befristet und kann weder verweigert noch entzogen werden. Wer Personen, die zum Einholen einer Niederlassungs- oder Aufenthaltsbewilligung verpflichtet sind, bei sich aufnimmt, muss dies innert 14 Tagen der Gemeindeverwaltung (Gemeindekanzlei) mitteilen. Der Wegzug der genannten Personen ist ebenfalls innerhalb des gleichen Zeitraumes anzuzeigen.
 
 ### 3. Allgemeine Bestimmungen
-
-Personen ist ebenfalls innerhalb des gleichen Zeitraumes anzuzeigen.
 
 #### § 10 Heimatschein, Interims-Heimatschein, Heimatausweis <a id="art-10"></a>
 
@@ -130,25 +142,28 @@ Personen ist ebenfalls innerhalb des gleichen Zeitraumes anzuzeigen.
 
 <sup>2</sup> Versorgte Kinder sind von der Gebührenpflicht befreit. lebenden Ehegatten Ersatzpapier der Ehefrau für den fehlenden Heimatschein.
 
-#### § 18<sup>1</sup> Strafbestimmung <a id="art-18"></a>
+<sup>1</sup>
 
-#### § 11 Hinterlegung der Ausweisschriften, Bescheinigung <a id="art-11"></a>
+#### § 18 Strafbestimmung <a id="art-18"></a>
 
-<sup>1</sup> Die Ausweisschriften bleiben während der Dauer der Niederlassung oder des Wer innert der vorgeschriebenen Frist nicht um die Bewilligung zur Niederlassung Aufenthaltes bei der Gemeindeverwaltung (Gemeindekanzlei) hinterlegt. oder zum Aufenthalt nachsucht, sich nicht abmeldet oder die Anzeige gemäss § 1 Absatz 2, § 14 Absatz 2, § 15 oder § 21 dieses Gesetzes unterlässt, wird vom
+#### 1 3
 
-<sup>2</sup> Der Niedergelassene oder Aufenthalter erhält über die erteilte Bewilligung eine Gemeinderat gemäss den §§ 81-83 des Gemeindegesetzes mit einer Busse bis Bescheinigung, in der die hinterlegten Ausweisschriften aufgeführt sind zu 5'000 Fr. bestraft.
+##### § 11 Hinterlegung der Ausweisschriften, Bescheinigung <a id="art-11"></a>
 
-#### § 12 Verbot besonderer Lasten <a id="art-12"></a>
+Wer innert der vorgeschriebenen Frist nicht um die Bewilligung zur Niederlassung
 
-#### § 19 Verweisung <a id="art-19"></a>
+<sup>1</sup> Die Ausweisschriften bleiben während der Dauer der Niederlassung oder des Aufenthaltes bei der Gemeindeverwaltung (Gemeindekanzlei) hinterlegt. Fassung vom 19. Juni 2003 (GS 34.1223), in Kraft seit 1. Januar 2003.
 
-Ein Schweizerbürger darf im Zusammenhang mit seiner Niederlassung oder Wer nicht fristgemäss um eine Niederlassungs- oder eine Aufenthaltsbewilligung seinem Aufenthalt mit keiner Bürgschaft und mit keinen anderen besonderen nachsucht oder sich nach Ablauf letzterer weiter in der Gemeinde aufhält, kann Lasten belegt werden. Die Wohnsitzgemeinde darf ihn überdies nicht höher vom Gemeinderat aus der Gemeinde verwiesen werden. besteuern als den Gemeindebürger (Artikel 45 der Bundesverfassung)
+79 - 1.9.2007 5 6
 
-#### § 13 Erlöschen der Bewilligung <a id="art-13"></a>
+| oder zum Aufenthalt nachsucht, sich nicht abmeldet oder die Anzeige gemäss § | § 24 | Inkrafttreten |
+|---|---|---|
 
-Fassung vom 19. Juni 2003 (GS 34.1223), in Kraft seit 1. Januar 2003.
+1 Absatz 2, § 14 Absatz 2, § 15 oder § 21 dieses Gesetzes unterlässt, wird vom Dieses Gesetz tritt nach Annahme durch das Volk und der Genehmigung durch Gemeinderat gemäss den §§ 81-83 des Gemeindegesetzes mit einer Busse bis <sup>2</sup> den Bundesrat auf Beschluss des Landrates in Kraft . zu 5'000 Fr. bestraft.
 
-72 - 1.1.2004 5
+##### § 19 Verweisung <a id="art-19"></a>
+
+Wer nicht fristgemäss um eine Niederlassungs- oder eine Aufenthaltsbewilligung nachsucht oder sich nach Ablauf letzterer weiter in der Gemeinde aufhält, kann vom Gemeinderat aus der Gemeinde verwiesen werden.
 
 ### 4. Ausländer
 
@@ -172,10 +187,10 @@ Der Regierungsrat erlässt über die Einführung und Anwendung dieses Gesetzes d
 
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die §§ 92–112 des Gesetzes betreffend die Organisation und Verwaltung der Gemeinden vom 14. März 1881 und § 76 des Gesetzes betreffend die Einführung des Schweizerischen Strafgesetzbuches vom 30. Oktober 1941.
 
-#### § 24 Inkrafttreten <a id="art-24"></a>
+<sup>1</sup> <sup>In der Volksabstimmung vom 4. Juni 1972 angenommen.</sup>
 
-Dieses Gesetz tritt nach Annahme durch das Volk<sup>1</sup> und der Genehmigung durch den Bundesrat<sup>2</sup> auf Beschluss des Landrates in Kraft<sup>3</sup>.
+Vom Bundesrat am 16. November 1972 genehmigt.
 
-<sup>1</sup> <sup>In der Volksabstimmung vom 4. Juni 1972 angenommen.</sup> Vom Bundesrat am 16. November 1972 genehmigt. Durch LRB vom 26. Juni 1972 auf den 1. Juli 1972 in Kraft gesetzt.
+Durch LRB vom 26. Juni 1972 auf den 1. Juli 1972 in Kraft gesetzt.
 
-72 - 1.1.2004
+79 - 1.9.2007
