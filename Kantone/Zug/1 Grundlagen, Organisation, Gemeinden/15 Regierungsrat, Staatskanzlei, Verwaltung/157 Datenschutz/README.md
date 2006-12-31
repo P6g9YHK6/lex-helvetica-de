@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [157.1](157.1%20Datenschutzgesetz%20%28DSG%29.md) | Datenschutzgesetz | DSG | 2006-04-08 | 2006-04-08 |
+| [157.1](157.1%20Datenschutzgesetz%20%28DSG%29.md) | Datenschutzgesetz | DSG | 2006-04-08 | 2007-01-01 |
