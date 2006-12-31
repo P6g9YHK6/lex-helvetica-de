@@ -3,7 +3,7 @@ canton: "LU"
 nr: "372"
 title: "Verordnung über zivile Schutzmassnahmen"
 link: "https://www.lexfind.ch/fe/de/tol/32905"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -15,7 +15,7 @@ vom 15. Dezember 1987<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 28 des Gesetzes über zivile Schutzmassnahmen <sup>1</sup>  ,
+gestützt auf § 28 des Gesetzes über zivile Schutzmassnahmen <sup>1</sup> ,
 
 auf Antrag des Militärdepartementes,
 
@@ -27,23 +27,25 @@ I. Zivilschutz
 
 # § 1 <sup>Justiz- und Sicherheitsdepartement</sup><sup>2</sup> <a id="art-1"></a>
 
-Das Justiz- und Sicherheitsdepartement <sup>2</sup>   ist zuständig für alle Entscheide und Massnahmen, die nicht einer andern Instanz zugewiesen sind.
+Das Justiz- und Sicherheitsdepartement <sup>2</sup>  ist zuständig für alle Entscheide und Massnahmen, die nicht einer andern Instanz zugewiesen sind.
 
-## § 2 <sup>Amt für Militär und Zivilschutz</sup><sup>2a</sup> <a id="art-2"></a>
+## § 2 <sup>Amt für Militär und Zivilschutz</sup><sup>3</sup> <a id="art-2"></a>
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz ist Leitungs- und Vollzugsorgan. Es kontrolliert die Massnahmen der Gemeinden, Betriebe und Privaten.
+<sup>1</sup> Das Amt für Militär und Zivilschutz <sup>3</sup>  ist Leitungs- und Vollzugsorgan. Es kontrolliert die Massnahmen der Gemeinden, Betriebe und Privaten.
 
 <sup>2</sup> Es ist die fachlich vorgesetzte Dienststelle für die Ortschefs, Zivilschutzstellenleiter und die regionalen Ausbildungschefs.
 
-<sup>3</sup> Es vollzieht die eidgenössische Zivilschutzverordnung (ZSV) <sup>3</sup>   und die eidgenössische Schutzbautenverordnung (BMV) <sup>4</sup>  , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
+<sup>3</sup> Es vollzieht die eidgenössische Zivilschutzverordnung (ZSV) <sup>4</sup>  und die eidgenössische Schutzbautenverordnung (BMV) <sup>5</sup> , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
 
 <sup>4</sup> Es kann Weisungen administrativer, organisatorischer und technischer Art erlassen.
 
 <sup>5</sup> In die Zuständigkeit des Amtes fallen die folgenden Entscheide:
 
-a.    Bezeichnung grösserer Gemeinden als Leitgemeinden mit Dienstleistungsfunktionen gegenüber kleineren Anschlussgemeinden ohne die erforderliche Infrastruktur gemäss Artikel 17 Bundesgesetz über den Zivilschutz (ZSG) <sup>5</sup>  ,
+a.    Bezeichnung grösserer Gemeinden als Leitgemeinden mit Dienstleistungsfunktionen gegenüber kleineren Anschlussgemeinden ohne die erforderliche Infrastruktur gemäss Artikel 17 Bundesgesetz über den Zivilschutz (ZSG) <sup>6</sup> ,
 
-b.   Zustimmung zur freiwilligen Errichtung einer Betriebsschutzorganisation gemäss Artikel 18 Absatz 3 ZSG, c.    endgültiger Entscheid über Beschwerden wegen der Übertragung von Funktionen gemäss Artikel 82 Absatz 2 ZSG,
+b.   Zustimmung zur freiwilligen Errichtung einer Betriebsschutzorganisation gemäss Artikel 18 Absatz 3 ZSG,
+
+c.    endgültiger Entscheid über Beschwerden wegen der Übertragung von Funktionen gemäss Artikel 82 Absatz 2 ZSG,
 
 d.   abweichende Regelungen über die Einteilung von Dienstpflichtigen gemäss Artikel 42 Absatz 2 ZSG,
 
@@ -53,7 +55,7 @@ f.    Entscheid über eine Dispensation von Instruktionsdiensten nach Erlass ein
 
 g.    Zustimmung betreffend Zurverfügungstellung von Zivilschutzanlagen und Einrichtungen an die Armee gemäss Artikel 76 Absatz 3 ZSG,
 
-h.   Bestimmung der baulichen Massnahmen für Bauten ohne Kellergeschoss gemäss Artikel 2 Absatz 2 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz (BMG) <sup>6</sup>  ,
+h.   Bestimmung der baulichen Massnahmen für Bauten ohne Kellergeschoss gemäss Artikel 2 Absatz 2 des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz (BMG) <sup>7</sup> ,
 
 i.    Ausnahmen von der Baupflicht gemäss Artikel 2 Absatz 3 BMG,
 
@@ -107,9 +109,9 @@ Die Ausbildung der Betriebsschutzorganisationen hat in Zusammenarbeit mit der Zi
 
 <sup>3</sup> Die Ausbildungsregion Süd umfasst die Trägergemeinde Schüpfheim mit den Anschlussgemeinden Doppleschwand, Entlebuch, Escholzmatt, Flühli, Hasle, Marbach, Romoos, Werthenstein und Wolhusen.
 
-<sup>4</sup> Die Ausbildungsregion West umfasst die Trägergemeinde Schötz mit den Anschlussgemeinden Alberswil, Altbüron, Altishofen, Buchs, Büron, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Fischbach, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Knutwil, Kottwil, Kulmerau, Langnau, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Reiden, Richenthal, Roggliswil, Ruswil, Schenkon, Schlierbach, Sempach, Sursee, Triengen, Uffikon, Ufhusen, Wauwil, Wikon, Wilihof, Willisau-Land, Willisau-Stadt, Winikon und Zell.
+<sup>4</sup> Die Ausbildungsregion West umfasst die Trägergemeinde Schötz mit den Anschlussgemeinden Alberswil, Altbüron, Altishofen, Büron, Buttisholz, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Fischbach, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Reiden, Roggliswil, Ruswil, Schenkon, Schlierbach, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Wikon, Willisau, Winikon und Zell. <sup>8</sup>
 
-<sup>5</sup> Die Ausbildungsregion Ost umfasst die Trägergemeinde Hitzkirch mit den Anschlussgemeinden Adligenswil, Aesch, Altwis, Ballwil, Beromünster, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gelfingen, Gisikon, Gunzwil, Hämikon, Herlisberg, Hildisrieden, Hochdorf, Hohenrain, Honau, Inwil, Lieli, Meierskappel, Mosen, Müswangen, Neudorf, Pfeffikon, Rain, Retschwil, Rickenbach, Römerswil, Root, Rothenburg, Schongau, Schwarzenbach, Sulz und Udligenswil.
+<sup>5</sup> Die Ausbildungsregion Ost umfasst die Trägergemeinde Hitzkirch mit den Anschlussgemeinden Adligenswil, Aesch, Altwis, Ballwil, Beromünster, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gelfingen, Gisikon, Gunzwil, Hämikon, Hildisrieden, Hochdorf, Hohenrain, Honau, Inwil, Meierskappel, Mosen, Müswangen, Neudorf, Pfeffikon, Rain, Retschwil, Rickenbach, Römerswil, Root, Rothenburg, Schongau, Sulz und Udligenswil. <sup>9</sup>
 
 <sup>6</sup> Die Gemeinden regeln ihre Verhältnisse in der Ausbildungsregion selber. Eine Gemeinde kann sich nur mit Zustimmung des Justiz- und Sicherheitsdepartementes einer andern Region anschliessen.
 
@@ -181,6 +183,38 @@ Das Aufgebot des Zivilschutzes durch den Kanton und die Gemeinden erfolgt nach d
 
 <sup>3</sup> Der Gemeinderat hat die Rechte und Pflichten über den Sammelschutzraum auf Kosten der Beteiligten im Grundbuch anmerken zu lassen.
 
+## § 18a <sup>10</sup> <sup>Daten-Abrufverfahren</sup> <a id="art-18a"></a>
+
+<sup>1</sup> Die Gemeinden können dem Amt für Militär und Zivilschutz mit öffentlich-rechtlichem Vertrag das Recht einräumen, die für die Erfüllung seiner Aufgaben erforderlichen Daten bei den Einwohnerkontrollen elektronisch abzurufen.
+
+<sup>2</sup> Der Zugriff kann auf folgende Daten eingeräumt werden:
+
+a.    Name,
+
+b.   Vorname,
+
+c.    Geschlecht,
+
+d.   Geburtsdatum,
+
+e.    Adresse,
+
+f.    Wohnungsnummer,
+
+g.    Haushalt- oder Familiennummer,
+
+h.   Ansprechperson innerhalb eines Haushalts.
+
+<sup>3</sup> Folgende Suchkriterien sind zulässig:
+
+a.    Adresse, b.   Wohnungsnummer,
+
+c.    Haushalt- oder Familiennummer,
+
+d.   Suche nach Strassenzügen.
+
+<sup>4</sup> Die Abrufung von Daten ist zu protokollieren.
+
 ## § 19 <sup>Befreiung, Dispensation und Beurlaubung</sup> <a id="art-19"></a>
 
 <sup>1</sup> Für die Befreiung von der Schutzdienstleistung für öffentliche Aufgaben gemäss Artikel 44 ZSV und für die Dispensation von der Schutzdienstleistung im aktiven Dienst gemäss Artikel 46 ZSV ist das Amt für Militär und Zivilschutz zuständig.
@@ -201,11 +235,11 @@ II. Kulturgüterschutz
 
 <sup>2</sup> Der Regierungsrat schlägt dem Bundesrat vor, welchen Kulturgütern das einfache Kulturgüterschild als Schutzzeichen zuzuerkennen sei.
 
-<sup>3</sup> Das Bildungs- und Kulturdepartement <sup>7</sup>   führt das Kulturgüterschutzverzeichnis.
+<sup>3</sup> Das Bildungs- und Kulturdepartement <sup>11</sup>  führt das Kulturgüterschutzverzeichnis.
 
 ## § 22 <sup>Fachstelle</sup> <a id="art-22"></a>
 
-<sup>1</sup> Das kantonale Amt für Militär und Zivilschutz ist die Fachstelle für Kulturgüterschutz. Es vollzieht die Kulturgüterschutzverordnung <sup>8</sup>  , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
+<sup>1</sup> Das kantonale Amt für Militär und Zivilschutz ist die Fachstelle für Kulturgüterschutz. Es vollzieht die Kulturgüterschutzverordnung <sup>12</sup> , soweit der Vollzug nicht Sache des Bundes oder der Gemeinden ist.
 
 <sup>2</sup> Das Bundesgesetz über die baulichen Massnahmen ist anwendbar.
 
@@ -231,24 +265,65 @@ III. Schlussbestimmungen
 
 Es werden aufgehoben:
 
-a.    die Verordnung über gemeinsame Anlagen und Einrichtungen des Zivilschutzes vom 28. Januar 1974 <sup>9</sup>  ,
+a.    die Verordnung über gemeinsame Anlagen und Einrichtungen des Zivilschutzes vom 28. Januar 1974 <sup>13</sup> ,
 
 b.   die Verordnung über die Ausbildungsregionen des Zivilschutzes im Kanton Luzern vom 12. Januar 1970
 
-<sup>10</sup> ,
+<sup>14</sup> ,
 
 c.    die Verordnung über die Unterstellung der Gemeinden unter die Zivilschutzpflicht vom 12. Januar 1970
 
-<sup>11</sup> ,
+<sup>15</sup> ,
 
-d.   die Verordnung über die Hauswehren vom 8. Oktober 1951 <sup>12</sup>  .
+d.   die Verordnung über die Hauswehren vom 8. Oktober 1951 <sup>16</sup> .
 
 ## § 28 <sup>Inkrafttreten</sup> <a id="art-28"></a>
 
-Diese Verordnung tritt am 1. Januar 1988 in Kraft. Sie ist zu veröffentlichen. Luzern, 15. Dezember 1987
+Diese Verordnung tritt am 1. Januar 1988 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 15. Dezember 1987
 
 Im Namen des Regierungsrates
 
-Der Schultheiss: Egli
+Der Schultheiss: Egli Der Staatsschreiber: Schwegler * G 1987 316
 
-Der Staatsschreiber: Schwegler
+1 SRL Nr. 370
+
+2 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 1, 6, 8, 11 und 12 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+3 Gemäss Änderung vom 11. Juni 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 2–6, 10, 16, 18–20, 22 und 24–26 die Bezeichnung «Amt für Zivilschutz» durch «Amt für Militär und Zivilschutz» ersetzt.
+
+4 SR 520.11. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+5 SR 520.21
+
+6 SR 520.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+7 SR 520.2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+
+9 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+
+10 Eingefügt durch Änderung vom 31. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 269).
+
+11 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+
+12 SR 520.31
+
+13 V XVIII 829
+
+14 V XVII 819
+
+15 V XVII 825
+
+16 V XIV 626 Tabelle der Änderungen der Verordnung über zivile Schutzmassnahmen vom 15. Dezember 1987 (G 1987 316)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 24. 8. 04 | — | G 2004 376 | § 8 | geändert |
+| 2. | Änderung | 13. 12. 05 | — | G 2005 501 | § 8 | geändert |
+| 3. | Änderung | 31. 10. 06 | — | G 2006 269 | § 18a | eingefügt |
+| 4. | Änderung | 12. 12. 06 | — | G 2006 404 | § 8 | geändert |

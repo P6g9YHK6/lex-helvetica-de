@@ -3,7 +3,7 @@ canton: "LU"
 nr: "714"
 title: "Verordnung zum Schutze des Eigentals"
 link: "https://www.lexfind.ch/fe/de/tol/11483"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2004-04-01"
 source_format: "pdf"
@@ -37,9 +37,7 @@ I. Geschütztes Gebiet
 
 <sup>4</sup> Die Bauzone umfasst das Baugebiet gemäss dem Zonenplan Eigental der Gemeinde Schwarzenberg vom 27. November 1991 in der vom Regierungsrat am 22. September 1992 genehmigten Fassung. <sup>5</sup>
 
-<sup>5</sup> Die Landschaftsschutzzone besteht aus dem übrigen geschützten Gebiet.
-
-## § 3 <sup>6</sup> <sup>Plan</sup> <a id="art-3"></a>
+<sup>5</sup> Die Landschaftsschutzzone besteht aus dem übrigen geschützten Gebiet. § 3 <sup>6</sup>            <sup>Plan</sup>
 
 <sup>1</sup> Die Grenzen des Schutzgebietes und der Zonen sind in einem Plan im Massstab 1:10000 eingezeichnet. Dieser Plan ist Bestandteil der Verordnung.
 
@@ -107,9 +105,7 @@ III. Gemeinsame Bestimmungen
 
 ## § 12 <sup>17</sup> <sup>Abstand zur Naturschutzzone und zu Gewässern</sup> <a id="art-12"></a>
 
-Hochbauten haben zur Grenze der Naturschutzzone einen Abstand von mindestens 20 m und zu Gewässern einen Abstand von mindestens 10 m einzuhalten.
-
-## § 13 <sup>18</sup> <sup>Bedingungen und Auflagen</sup> <a id="art-13"></a>
+Hochbauten haben zur Grenze der Naturschutzzone einen Abstand von mindestens 20 m und zu Gewässern einen Abstand von mindestens 10 m einzuhalten. § 13 <sup>18</sup>         <sup>Bedingungen und Auflagen</sup>
 
 Die auf Grund dieser Verordnung erteilten Bewilligungen können im Interesse des Schutzzweckes mit Bedingungen oder Auflagen verknüpft werden. Insbesondere können alle zum Schutze der Landschaft und des Ortsbildes, von Naturdenkmälern und der Vegetation erforderlichen Massnahmen verlangt werden wie standortgerechte Bepflanzung, Erhaltung des bestehenden Baum- und Gebüschbestandes usw.
 
@@ -149,7 +145,7 @@ b.   wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutz
 
 <sup>2</sup> Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 <sup>27</sup> (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 <sup>28</sup>  .
 
-§ 19 <sup>29</sup>     <sup>Zuständigkeit</sup>
+## § 19 <sup>29</sup> <sup>Zuständigkeit</sup> <a id="art-19"></a>
 
 Zuständig ist
 
@@ -165,7 +161,7 @@ V. Strafbestimmungen <sup>32</sup>
 
 ## § 25 <sup>34</sup> <a id="art-25"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>34a</sup>
 
 <sup>2</sup> Wer gegen die Vorschriften in den §§ 5 Absätze 1 und 2, 6 Absatz 1, 7 Absatz 1, 9 Absatz 1, 12, 14, 15 und 17 Absatz 2 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
@@ -187,4 +183,101 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Isenschmid
 
-Der Staatsschreiber: Krieger
+Der Staatsschreiber: Krieger * V XVII 413
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+3 Gemäss Änderung vom 17. November 1975, in Kraft seit dem 17. November 1975 (G 1975 234), wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+4 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+5 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+6 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+7 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+8 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+9 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde Absatz 3 neu gefasst und Absatz 4 aufgehoben.
+
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+11 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+12 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde der Absatz 2 neu gefasst und die Absätze 3 und 4 wurden aufgehoben.
+
+13 Aufgehoben durch Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+15 Aufgehoben durch Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+18 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+21 SRL Nr. 716
+
+22 SR 451.1
+
+23 SRL Nr. 715
+
+24 Fassung gemäss Änderung vom 19. Oktober 1979, in Kraft seit dem 1. Januar 1980 (G 1979 125).
+
+25 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt. 26 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+27 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+28 SRL Nr. 735
+
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+30 SRL Nr. 736
+
+31 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+32 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+33 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+34 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+34a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+35 V XVI 877
+
+36 V XVI 877 Tabelle der Änderungen der Verordnung zum Schutze des Eigentals vom 12. Oktober 1967 (V XVII 413)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 17. 11. 75 | — | G 1975 234 | § 12 | geändert |
+
+Die Randtitel (Marginalien) werden zu Sachüberschriften
+
+| 2. | Änderung | 18. 4. 77 | — | G 1977 41 | § 8 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Änderung | 19. 10. 79 | — | G 1979 125 | §§ 8, 10 | aufgehoben |
+| §§ 2, 3, 5–7, 9, 11–15, | geändert |
+
+17–19, 21, 22
+
+| 4. | Änderung | 9. 4. 84 | — | G 1984 25 | § 11 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 23. 3. 04 | — | G 2004 176 | §§ 20–24 | aufgehoben |
+| Ingress, §§ 2, 5–7, 9, 11, | geändert |
+
+12, 14, 15, 18, 19, Titel vor § 24, § 25
+
+| 6. | Änderung | 12. 12. 06 | — | G 2006 451 | § 25 | geändert |
+|---|---|---|---|---|---|---|

@@ -4,77 +4,65 @@ nr: "260c"
 title: "Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten"
 short: "GRB SV"
 link: "https://www.lexfind.ch/fe/de/tol/10477"
-version_date: "2002-02-01"
+version_date: "2007-01-01"
 type: "Anderes"
 in_force_since: "2002-02-01"
 source_format: "pdf"
 ---
 
-# Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten
+Grossratsbeschluss über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten
 
-\*
-
-## vom 27. Juni 1994
+vom 27. Juni 1994<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-1   , gestützt auf § 225 des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni 1994
+gestützt auf § 225 des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni 1994 <sup>1</sup> ,
 
-2   , nach Einsicht in die Botschaft des Regierungsrates vom 8. Mai 1992
+nach Einsicht in die Botschaft des Regierungsrates vom 8. Mai 1992 <sup>2</sup> ,
 
 beschliesst:
 
-### § 1 Geltungsbereich <a id="art-1"></a>
+# § 1 <sup>Geltungsbereich</sup> <a id="art-1"></a>
 
-Der Grossratsbeschluss bezeichnet die Bestimmungen in Bundesgesetzen, auf die das summarische Verfahren nach den §§ 230 ff. des Gesetzes
+Der Grossratsbeschluss bezeichnet die Bestimmungen in Bundesgesetzen, auf die das summarische Verfahren nach den §§ 230 ff. des Gesetzes über die Zivilprozessordnung (ZPO) vom 27. Juni 1994 <sup>3</sup> anzuwenden ist.
 
-## anzuwenden ist.
-
-3 über die Zivilprozessordnung (ZPO) vom 27. Juni 1994
-
-### 5
-
-### 9
-
-### 17
-
-### 18
-
-#### § 2 Katalog bundesrechtlicher Entscheide <a id="art-2"></a>
+## § 2 <sup>Katalog bundesrechtlicher Entscheide</sup> <a id="art-2"></a>
 
 Der Richter wendet auf folgende bundesrechtliche Bestimmungen das summarische Verfahren an:
 
-## I. Schweizerisches Zivilgesetzbuch (ZGB)
+I. Schweizerisches Zivilgesetzbuch (ZGB) und Gesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (PartG) <sup>4</sup>
 
 a. Personenrecht
 
-4   ), 1. Vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28 c–f ZGB
+1\. Vorsorgliche Massnahmen zum Schutz der Persönlichkeit (Art. 28 c–f ZGB <sup>5</sup> ),
 
 2\. Anspruch auf Gegendarstellung (Art. 281 ZGB),
 
 3\. Verschollenerklärung (Art. 35 ZGB),
 
-5 4. Bereinigung der Zivilstandsregister (Art. 42 ZGB),
+4\. Bereinigung der Zivilstandsregister (Art. 42 ZGB), <sup>6</sup>
 
-5 Ziffer 5
+Ziffer 5 <sup>6</sup>
 
-b. Familienrecht
+b. Familienrecht und Partnerschaftsrecht <sup>4</sup>
 
-5 Ziffer 6
+Ziffer 6 <sup>6</sup>
 
-7\. Anweisungen an die Schuldner und Sicherstellung künftiger Unterhaltsbeiträge (Art. 132, 177, 291 und 292 ZG B),
+7\. Anweisungen an die Schuldner und Sicherstellung künftiger Unterhaltsbeiträge (Art. 132, 177, 291 und 292 ZGB sowie Art. 13 und 34 PartG), <sup>4</sup>
 
-5 8. Vorsorgliche Massnahmen im Scheidungsverfahren (Art. 137 ZGB),
+8\. Vorsorgliche Massnahmen im Scheidungsverfahren und im Verfahren betreffend die Auflösung einer eingetragenen Partnerschaft (Art. 137 ZGB sowie Art. 17 und 35 PartG), <sup>4</sup>
 
-9\. Erweiterung der Vertretungsbefugnis eines Ehegatten (Art. 166 Abs. 2 Ziff. 1 ZGB),
+9\. Erweiterung der Vertretungsbefugnis eines Ehegatten oder eines eingetragenen Partners (Art. 166 Abs. 2 Ziff. 1 ZGB sowie Art. 15 Abs. 2a und 4 PartG), <sup>4</sup>
 
-10\. Anordnungen betreffend das Haus oder die Wohnung der Familie (Art. 169 Abs. 2 ZGB),
+10\. Anordnungen betreffend das Haus oder die Wohnung der Familie (Art. 169 Abs. 2 ZGB und Art. 14 PartG), <sup>4</sup>
 
-11\. Auskunftspflicht unter Ehegatten (Art. 170 Abs. 2 ZGB),
+11\. Auskunftspflicht unter Ehegatten und unter eingetragenen Partnern (Art. 170 Abs. 2 ZGB und Art. 16 Abs. 2 PartG), <sup>4</sup>
 
-12\. Massnahmen zum Schutz der ehelichen Gemeinschaft (Art. 172–180 ZGB),
+12\. Massnahmen zum Schutz der ehelichen Gemeinschaft oder der eingetragenen Partnerschaft (Art. 172– 180 ZGB sowie Art. 17 und 22 ff. PartG), <sup>4</sup>
 
-13\. Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstandes (Art. 185, 187 Abs. 2, 189 und 191 Abs. 1 ZGB sowie Art. 185 und 187 alt ZGB i.V. mit Art. 9 e und 10 SchlT), 14. Aufnahme eines Inventars der Vermögenswerte der Ehegatten (Art. 195 alt ZGB),
+13\. Anordnung der Gütertrennung und Wiederherstellung des früheren Güterstandes (Art. 185, 187 Abs. 2, 189 und 191 Abs. 1 ZGB sowie Art. 185 und 187 alt ZGB i.V. mit Art. 9 e und 10 SchlT),
+
+14\. Aufnahme eines Inventars der Vermögenswerte der Ehegatten oder der eingetragenen Partner (Art. 195 alt ZGB und Art. 20 PartG), <sup>4</sup>
 
 15\. Einräumung von Zahlungsfristen an den verpflichteten Ehegatten (Art. 203 Abs. 2, 218, 235 Abs. 2 und 250 Abs. 2 ZGB sowie Art. 11 SchlT),
 
@@ -84,7 +72,7 @@ b. Familienrecht
 
 18\. Vorsorgliche Massregeln bei der Unterhalts- und Vaterschaftsklage (Art. 281–283 ZGB),
 
-5 Ziffer 19
+Ziffer 19 <sup>6</sup>
 
 20\. Fristansetzung zur Genehmigung von Rechtsgeschäften eines Unmündigen oder Entmündigten (Art. 410 ZGB),
 
@@ -104,11 +92,9 @@ d. Sachenrecht
 
 26\. Eintragung dinglicher Rechte bei ausserordentlicher Ersitzung (Art. 662, 731 und 783 ZGB),
 
-6 Ziffer 27
+Ziffer 27 <sup>7</sup>
 
-28\. Beseitigung von Einsprachen gegen die Verfügung über ein Stockwerk (Art. 712c ZGB),
-
-29\. Ermächtigung zur Eintragung des Pfandrechts der Stockwerkeigentümergemeinschaft (Art. 712i ZGB),
+28\. Beseitigung von Einsprachen gegen die Verfügung über ein Stockwerk (Art. 712c ZGB), 29. Ermächtigung zur Eintragung des Pfandrechts der Stockwerkeigentümergemeinschaft (Art. 712i ZGB),
 
 30\. Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Art. 712q und 712r ZGB),
 
@@ -128,13 +114,11 @@ d. Sachenrecht
 
 38\. Berichtigung des Grundbuchs (Art. 977 ZGB),
 
-## II. Schweizerisches Obligationenrecht (OR)
+II. Schweizerisches Obligationenrecht (OR)
 
 a. Allgemeine Bestimmungen
 
-## ),
-
-7 39. Hinterlegung und Verkauf geschuldeter Sachen bei Gläubigerverzug (Art. 92 und 93 OR
+39\. Hinterlegung und Verkauf geschuldeter Sachen bei Gläubigerverzug (Art. 92 und 93 OR <sup>8</sup> ),
 
 40\. Ermächtigung des Gläubigers zu Handlungen auf Kosten des Schuldners (Art. 98 OR),
 
@@ -156,9 +140,7 @@ b. Einzelne Vertragsverhältnisse
 
 48\. Fristansetzung zur Herstellung einer neuen Auflage (Art. 383 OR),
 
-49\. Verkauf und Versteigerung von Kommissionsgut (Art. 427 und 435 OR),
-
-50\. Verkauf und Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR),
+49\. Verkauf und Versteigerung von Kommissionsgut (Art. 427 und 435 OR), 50. Verkauf und Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR),
 
 51\. Beurteilung der Deckung des Bürgschaftsgläubigers durch Pfandrechte (Art. 496 Abs. 2 OR) und Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR),
 
@@ -190,49 +172,35 @@ c. Handelsgesellschaften und Genossenschaft
 
 64\. Ernennung und Abberufung der Revisionsstelle (Art. 727e Abs. 3 und 727f Abs. 2–4 OR),
 
-65\. Hinterlegung von Forderungsbeträgen bei der Liquidation (Art. 744, 770, 823 und 913 OR), 66. Abberufung der Verwaltung und Kontrollstelle einer Genossenschaft (Art. 890 Abs. 2 OR),
+65\. Hinterlegung von Forderungsbeträgen bei der Liquidation (Art. 744, 770, 823 und 913 OR),
 
-67\. Auflösung von Aktiengesellschaften und Kommanditgesellschaften (Art. 2 Abs. 2 der Schlussbestimmungen zum Sechsundzwanzigsten 8 Titel des Obligationenrechts),
+66\. Abberufung der Verwaltung und Kontrollstelle einer Genossenschaft (Art. 890 Abs. 2 OR),
+
+67\. Auflösung von Aktiengesellschaften und Kommanditgesellschaften (Art. 2 Abs. 2 der Schlussbestimmungen zum Sechsundzwanzigsten Titel des Obligationenrechts), <sup>9</sup>
 
 d. Wertpapiere
 
-68\. Kraftloserklärung von Wertpapieren (Art. 971, 977, 981–988, 1072–1080, 1098 und 1143 OR),
+68\. Kraftloserklärung von Wertpapieren (Art. 971, 977, 981–988, 1072–1080, 1098 und 1143 OR), 69. Erlöschen der Vollmacht eines Vertreters im Fall der Gläubigergemeinschaft bei Anleihensobligationen und erforderliche Massnahmen (Art. 1162 Abs. 3 und 4 OR) sowie Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 OR),
 
-69\. Erlöschen der Vollmacht eines Vertreters im Fall der Gläubigergemeinschaft bei Anleihensobligationen und erforderliche Massnahmen (Art. 1162 Abs. 3 und 4 OR) sowie Einberufung einer Gläubigerversammlung auf Gesuch der Anleihensgläubiger (Art. 1165 Abs. 3 OR),
+III. Nebenerlasse zum Obligationenrecht
 
-## III. Nebenerlasse zum Obligationenrecht
+70\. Vorsorgliche Untersagung der Eintragung im Handelsregister (Art. 32 Abs. 2 der eidgenössischen Verordnung über das Handelsregister <sup>10</sup> ),
 
-## ),
+71\. Kraftloserklärung von Versicherungspolicen (Art. 13 des Bundesgesetzes über den Versicherungsvertrag
 
-70\. Vorsorgliche Untersagung der Eintragung im Handelsregister (Art. 32 Abs. 2 der eidgenössischen Verordnung über das Handelsregister
+<sup>11</sup> ),
 
-## ),
+72\. Vorsorgliche Massnahmen im Bereich des geistigen Eigentums (Art. 52 und 53 des Bundesgesetzes betreffend das Urheberrecht an Werken der Literatur und Kunst <sup>12</sup> , Art. 31 des Bundesgesetzes betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen <sup>13</sup> , Art. 28 des Bundesgesetzes betreffend die gewerblichen Muster und Modelle <sup>14</sup> , Art. 77–79 des Bundesgesetzes betreffend die Erfindungspatente <sup>15</sup> ),
 
-10 71. Kraftloserklärung von Versicherungspolicen (Art. 13 des Bundesgesetzes über den Versicherungsvertrag
+73\. Vorsorgliche Massnahmen bei Streitigkeiten über unlauteren Wettbewerb, über unzulässige Wettbewerbsbehinderungen und über Kartellverpflichtungen (Art. 14 des Bundesgesetzes gegen den unlauteren Wettbewerb <sup>16</sup> , Art. 13 des Bundesgesetzes über Kartelle und ähnliche Organisationen <sup>17</sup> ),
 
-72\. Vorsorgliche Massnahmen im Bereich des geistigen Eigentums (Art. 52 und 53 des Bundesgesetzes betreffend das Urheberrecht an Werken
+74\. Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen (Art. 80–83 des Bundesgesetzes über die Luftfahrt <sup>18</sup> ),
 
-## , Art. 31 des Bundesgesetzes betreffend den Schutz der Fabrik- und Handelsmarken, der
+75\. Anordnung der Untersuchung durch eine Revisionsstelle nach Art. 22 des Bundesgesetzes über die Anlagefonds <sup>19</sup> ,
 
-11 der Literatur und Kunst
+IV. Bundesgesetz über Schuldbetreibung und Konkurs (SchKG)
 
-## Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen 12 , Art. 28 des Bundesgesetzes betreffend die gewerblichen Muster und Modelle 13 , Art. 77–79 des Bundesgesetzes betreffend die Erfindungspatente 14 ),
-
-73\. Vorsorgliche Massnahmen bei Streitigkeiten über unlauteren Wettbewerb, über unzulässige Wettbewerbsbehinderungen und über 15   , Art. 13 des Bundesgesetzes über Kartellverpflichtungen (Art. 14 des Bundesgesetzes gegen den unlauteren Wettbewerb
-
-## Kartelle und ähnliche Organisationen 16 ),
-
-## ),
-
-74\. Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen (Art. 80–83 des Bundesgesetzes über die Luftfahrt
-
-## ,
-
-75\. Anordnung der Untersuchung durch eine Revisionsstelle nach Art. 22 des Bundesgesetzes über die Anlagefonds
-
-## IV. Bundesgesetz über Schuldbetreibung und Konkurs (SchKG)
-
-19   ), 76. Anordnung der Gütertrennung (Art. 68b SchKG
+76\. Anordnung der Gütertrennung (Art. 68b SchKG <sup>20</sup> ),
 
 77\. Zulassung eines nachträglichen Rechtsvorschlags (Art. 77 SchKG),
 
@@ -250,7 +218,9 @@ d. Wertpapiere
 
 84\. Widerruf des Konkurses (Art. 195 und 317 SchKG),
 
-85\. Einstellung des Konkursverfahrens und Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG), 20 86.        Feststellung des neuen Vermögens (Art. 265a SchKG),
+85\. Einstellung des Konkursverfahrens und Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG),
+
+86\.        Feststellung des neuen Vermögens (Art. 265a SchKG), <sup>21</sup>
 
 87\. Schluss des Konkursverfahrens (Art. 268 SchKG),
 
@@ -258,7 +228,7 @@ d. Wertpapiere
 
 89\. Entscheide der unteren kantonalen Nachlassbehörde (Art. 293 ff. SchKG).
 
-### § 3 Inkrafttreten <a id="art-3"></a>
+## § 3 <sup>Inkrafttreten</sup> <a id="art-3"></a>
 
 Der Grossratsbeschluss tritt am 1. Januar 1995 in Kraft. Er ist zu veröffentlichen.
 
@@ -268,4 +238,55 @@ Im Namen des Grossen Rates
 
 Der Präsident: Anton F. Steffen
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1994 2121 und G 1994 157
+
+1 SRL Nr. 260a
+
+2 GR 1992 752
+
+3 SRL Nr. 260a
+
+4 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+5 SR 210
+
+6 Gemäss Änderung vom 19. November 2001, in Kraft seit dem 1. Februar 2002 (G 2002 320), wurden die Ziffern 4, 7 und 8 neu gefasst und die Ziffern 5, 6 und 19 aufgehoben.
+
+7 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1996 258).
+
+8 SR 220
+
+9 Gemäss Änderung vom 23. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 175), wurde Ziffer 67 eingefügt. Die bisherigen Ziffern 67– 88 wurden zu den Ziffern 68–89.
+
+10 SR 221.411
+
+11 SR 221.229.1
+
+12 SR 231.1
+
+13 SR 232.11
+
+14 SR 232.12
+
+15 SR 232.14
+
+16 SR 241
+
+17 SR 251
+
+18 SR 748.0
+
+19 SR 951.31
+
+20 SR 281.1
+
+21 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1996 258). Tabelle der Änderungen des Grossratsbeschlusses über die Anwendung des summarischen Verfahrens bei bundesrechtlichen Zivilstreitigkeiten vom 27. Juni 1994 (G 1994 157)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 22. 10. 96 | K 1996 2908 | G 1996 258 | § 2 | geändert |
+| 2. | Änderung | 23. 6. 98 | K 1998 1607 | G 1998 175 | § 2 | geändert |
+| 3. | Änderung | 19. 11. 01 | K 2001 2979 | G 2002 32 | § 2 | geändert |
+| 4. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 2 | geändert |

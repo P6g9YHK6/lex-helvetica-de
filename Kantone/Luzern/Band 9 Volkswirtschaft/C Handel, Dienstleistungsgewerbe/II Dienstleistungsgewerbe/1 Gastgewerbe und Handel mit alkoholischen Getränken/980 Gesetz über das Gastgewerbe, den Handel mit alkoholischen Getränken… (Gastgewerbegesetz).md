@@ -4,7 +4,7 @@ nr: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 short: "Gastgewerbegesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/980"
-version_date: "2004-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1997-09-15"
 in_force_since: "2004-07-01"
@@ -57,7 +57,9 @@ b.   den Kleinhandel mit gebrannten Wassern.
 
 <sup>1</sup> Im Gastgewerbe findet das Gesetz keine Anwendung auf
 
-a.    Spitäler, Heilanstalten, Heime und Internate, soweit Speisen und Getränke nicht an Dritte abgegeben werden; Personal und Besucher und Besucherinnen gelten nicht als Dritte, b.   Personalrestaurants und Kantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden,
+a.    Spitäler, Heilanstalten, Heime und Internate, soweit Speisen und Getränke nicht an Dritte abgegeben werden; Personal und Besucher und Besucherinnen gelten nicht als Dritte,
+
+b.   Personalrestaurants und Kantinen, soweit Speisen und Getränke nicht an Dritte abgegeben werden,
 
 c.    alkoholfreie Jugendlokale, sofern sie an einem festen Standort und nicht gewinnorientiert im Auftrag der Einwohner- oder Kirchgemeinde durch eine Fachperson geführt werden,
 
@@ -211,7 +213,9 @@ c.    wenn der Betrieb wiederholt übermässigen Lärm oder eine andere Belästi
 
 d.   wenn die Bewilligungsabgaben trotz Mahnungen nicht fristgerecht entrichtet werden.
 
-<sup>2</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden. V. Wirtschaftspolizeiliche Bestimmungen
+<sup>2</sup> In dringenden Fällen können vorsorgliche Massnahmen angeordnet werden.
+
+V. Wirtschaftspolizeiliche Bestimmungen
 
 1\. Allgemeine Bestimmungen
 
@@ -319,9 +323,9 @@ VI. Abgaben
 
 <sup>1</sup> Die jährliche Bewilligungsabgabe beträgt
 
-a.    für Beherbergungsbetriebe                                         Fr.     300.–     bis      Fr.   6 000.–
+a.    für Beherbergungsbetriebe                                         Fr.     300.–     bis      Fr.   6 000.– b.   für Restaurationsbetriebe                                          Fr.     200.–     bis      Fr.   4 000.–
 
-b.   für Restaurationsbetriebe                                          Fr.     200.–     bis      Fr.   4 000.– c.    für regelmässige Tanz- und
+c.    für regelmässige Tanz- und
 
 Tanzdarbietungsbetriebe                                           Fr.  1 000.–     bis      Fr. 20 000.–
 
@@ -355,15 +359,13 @@ Wer eine Realwirtschaft führt, bezahlt für den anerkannten Realrechtsumfang 70
 
 <sup>3</sup> Bei Betrieben, die länger als zwei Monate pro Kalenderjahr geschlossen sind, reduziert sich die Bewilligungsabgabe anteilsmässig.
 
-VII. Zuständigkeit
-
-## § 31 <a id="art-31"></a>
+VII. Zuständigkeit § 31
 
 Soweit dieses Gesetz keine abweichende Regelung enthält, ist die Kantonspolizei <sup>2a</sup>   zuständig.
 
 VIII. Strafbestimmungen
 
-## § 32 <sup>Strafen</sup> <a id="art-32"></a>
+## § 32 <sup>Strafe</sup><sup>2b</sup> <a id="art-32"></a>
 
 <sup>1</sup> Mit Busse bis 5000 Franken werden bestraft
 
@@ -371,7 +373,7 @@ a.    vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 5, 8, 12 Ab
 
 b.   vorsätzliches oder fahrlässiges Nichtbeachten von Auflagen und Bedingungen in Bewilligungen.
 
-<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Haft oder Busse bis 10000 Franken erkannt werden. Haft und Busse können miteinander verbunden werden.
+<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 10 000 Franken erkannt werden. <sup>2b</sup>
 
 <sup>3</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -429,4 +431,30 @@ Im Namen des Grossen Rates
 
 Der Präsident: Josef Wermelinger
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1997 2527 und G 1997 401
+
+1 GR 1996 1280
+
+2 SR 680
+
+2a Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+2b Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurden die Sachüberschrift und der Absatz 2 neu gefasst.
+
+3 SRL Nr. 40
+
+4 SRL Nr. 650
+
+5 G XVIII 432 (SRL Nr. 980)
+
+6 G 1986 254 und 261 (SRL Nr. 994)
+
+7 Die Referendumsfrist lief am 19. November 1997 unbenützt ab (K 1997 3085). Tabelle der Änderungen des Gesetzes über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbegesetz) vom 15. September 1997 (G 1997 401)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 32 | geändert |
+
+ordnung, Änderung
