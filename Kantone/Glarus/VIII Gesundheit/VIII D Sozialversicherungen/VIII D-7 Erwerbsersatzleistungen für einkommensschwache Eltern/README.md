@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [VIII D/7/1](VIII%20D-7-1%20Gesetz%20%C3%BCber%20Erwerbsersatzleistungen%20f%C3%BCr%20einkommensschwache%20Eltern%20%28GEEL%29.md) | Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern | GEEL | 1991-09-01 | 1991-09-01 |
+| [VIII D/7/1](VIII%20D-7-1%20Gesetz%20%C3%BCber%20Erwerbsersatzleistungen%20f%C3%BCr%20einkommensschwache%20Eltern%20%28GEEL%29.md) | Gesetz über Erwerbsersatzleistungen für einkommensschwache Eltern | GEEL | 1991-09-01 | 2007-01-01 |
