@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [672.1](672.1%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Umweltschutzgesetzgebung%20%28EG-USG%29.md) | Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung | EG-USG | 1996-07-01 | 1996-07-01 |
 | [672.11](672.11%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zur%20eidgen%C3%B6ssischen%20Umweltschutzgesetzgebung.md) | Verordnung zum Einführungsgesetz zur eidgenössischen Umweltschutzgesetzgebung |  | 1999-04-01 | 1999-04-01 |
-| [672.32](672.32%20Grossratsbeschluss%20%C3%BCber%20Luftreinhaltemassnahmen.md) | Grossratsbeschluss über Luftreinhaltemassnahmen |  | 1990-01-01 | 1990-01-01 |
+| [672.32](672.32%20Grossratsbeschluss%20%C3%BCber%20Luftreinhaltemassnahmen.md) | Grossratsbeschluss über Luftreinhaltemassnahmen |  | 1990-01-01 | 2007-01-01 |
 | [672.33](672.33%20Regierungsratsbeschluss%20%C3%BCber%20die%20Bezeichnung%20der%20zust%C3%A4ndigen%20Stelle%20des%20Staates%20f%C3%BCr%20den%20Vollzug%E2%80%A6.md) | Regierungsratsbeschluss über die Bezeichnung der zuständigen Stelle des Staates für den Vollzug des Grossratsbeschlusses über Luftreinhaltemassnahmen |  | 1987-01-08 | 1987-01-08 |
 | [672.351](672.351%20Regierungsratsbeschluss%20zum%20Grossratsbeschluss%20%C3%BCber%20Luftreinhaltemassnahmen.md) | Regierungsratsbeschluss zum Grossratsbeschluss über Luftreinhaltemassnahmen |  | 1994-07-01 | 1994-07-01 |
 | [672.43](672.43%20Grossratsbeschluss%20%C3%BCber%20den%20L%C3%A4rmschutz.md) | Grossratsbeschluss über den Lärmschutz |  | 1997-02-01 | 1997-02-01 |
