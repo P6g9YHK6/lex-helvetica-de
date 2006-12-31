@@ -3,8 +3,8 @@ sr: "360"
 title: "Bundesgesetz vom 7. Oktober 1994 über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei- und Zollzusammenarbeit mit anderen Staaten (ZentG)"
 short: "ZentG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/de"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (ZentG)[^zentg_1-1]
 
-vom 7. Oktober 1994 (Stand am 20. Juni 2006)
+vom 7. Oktober 1994 (Stand am 27. Dezember 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -168,13 +168,13 @@ Die Kantone haben der Zentralstelle über jede wegen Widerhandlung gegen das Bun
 
 <sup>2</sup> Jede Person kann vom Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^art_14-1] verlangen, dass er prüfe, ob bei einer Zentralstelle rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine Empfehlung zu deren Behebung an die Zentralstelle gerichtet habe.[^art_14-2]
 
-<sup>3</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann jedoch von der Eidgenössischen Datenschutz- und Öffentlichkeitskommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Eidgenössische Datenschutz- und Öffentlichkeitskommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.[^art_14-3]
+<sup>3</sup> Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person kann jedoch verlangen, dass der Präsident oder die Präsidentin der auf dem Gebiet des Datenschutzes zuständigen Abteilung des Bundesverwaltungsgerichts die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüft. Der Präsident oder die Präsidentin teilt der Person in einer stets gleich lautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.[^art_14-3]
 
 <sup>4</sup> Registrierten Personen, die ein Auskunftsgesuch gestellt haben, wird beim Dahinfallen der Interessen der Strafverfolgung an der Geheimhaltung, spätestens bei Ablauf der Aufbewahrungsdauer, nach Massgabe des Datenschutzgesetzes Auskunft erteilt, sofern dies nicht mit unverhältnismässigem Aufwand verbunden ist.
 
 [^art_14-1]: «Der Datenschutzbeauftragte» bezeichnet die Amtsstelle nach Artikel 26 ff. des BG vom 19. Juni 1992 über den Datenschutz (SR 235.1), weshalb auf die sprachliche Gleichbehandlung der Geschlechter verzichtet wird. 
 [^art_14-2]: Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (SR 152.3). 
-[^art_14-3]: Fassung gemäss Anhang Ziff. 5 des Öffentlichkeitsgesetzes vom 17. Dez. 2004, in Kraft seit 1. Juli 2006 (SR 152.3). 
+[^art_14-3]: Fassung gemäss Ziff. I 7 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759). 
 
 ## 5. Abschnitt: Schlussbestimmungen
 
