@@ -4,137 +4,132 @@ nr: "455"
 title: "Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden"
 short: "Wasserversorgungsgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/455"
-version_date: "1977-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1967-04-03"
 in_force_since: "1977-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 2
+# Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden
 
-<sup>5</sup> Sofern es zweckmässig ist, soll der Kanton die Aufgaben der
+(Wasserversorgungsgesetz)
 
-# Gesetz
+Vom 03.04.1967 (Stand 01.01.2007)
 
-Wasserbeschaffung an Gemeinden, Zweckverbände, öffentlich-rechtliche
+Der Landrat des Kantons Basel-Landschaft,
 
-## über die Wasserversorgung der basellandschaftlichen
+im Bestreben, die Wasserversorgung der Gemeinden sicherzustellen,
 
-Genossenschaften oder Private delegieren. In diesen Fällen gilt Absatz 4
+beschliesst als Gesetz:[^preamble-1]
 
-## Gemeinden (Wasserversorgungsgesetz) sinngemäss. Der Regierungsrat regelt Rechte und Pflichten. Er übt die Auf-
+[^preamble-1]: In der Volksabstimmung vom 4. Juni 1967 angenommen.
 
-sicht aus.<sup>1</sup>
+## § 1 Grundsatz <a id="art-1"></a>
 
-## Vom 3. April 1967<sup>1</sup> § 3 Aufgaben der Gemeinden
+<sup>1</sup> Die Wasserversorgung ist wegen ihrer lebenswichtigen Bedeutung vom Kanton und den Gemeinden möglichst wirtschaftlich und zweckmässig zu betreiben.
 
-<sup>1</sup> Die Einwohnergemeinden haben für die Wasserversorgung, insbesondere die Wasserverteilung innerhalb des Gemeindegebietes, selbst zu sorgen. Der Kan- GS 23.434 ton ist jedoch im Rahmen von § 2 berechtigt, die kommunale Wasserbeschaffung neu zu ordnen, sofern die regionalen Interessen dies erfordern.
+## § 2 Aufgaben des Kantons <a id="art-2"></a>
 
-<sup>2</sup> Für die technischen, hygienischen, rechtlichen und finanziellen Belange der Der Landrat des Kantons Basel-Landschaft, im Bestreben, die Wasserversor- Gemeindewasserversorgung haben die Gemeinden den kantonalen Normalien gung der Gemeinden sicherzustellen, beschliesst als Gesetz: angepasste Reglemente zu erlassen.
+<sup>1</sup> Der Kanton ist verpflichtet, im Rahmen der technischen und wirtschaftlichen Möglichkeiten für die Beschaffung von Trink- und Gebrauchswasser in ausreichender Menge und Qualität zur Sicherstellung des regionalen Wasserbedarfs zu sorgen. Er ist dabei nicht an die Kantonsgrenzen gebunden.
 
-<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den
+<sup>2</sup> Hierfür sollen insbesondere folgende Vorkehrungen getroffen werden:
 
-### § 1 Grundsatz <a id="art-1"></a>
+- a. Durchführung von geologisch-hydrologischen, chemisch-bakteriologischen, technischen und betriebswirtschaftlichen Untersuchungen;
+- b. Ausarbeiten von generellen und detaillierten Projekten;
+- c. Errichtung und Betrieb von Anlagen für die regionale Wasserbeschaffung (z.B. Grundwasseranreicherungen, Rückhaltebecken, Pumpwerke, Transportleitungen, Reservoire, Schutzzonen);
+- d. Beratung der Gemeinden und Privaten in allen Fragen der Wasserversorgung.
 
-Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Die Wasserversorgung ist wegen ihrer lebenswichtigen Bedeutung vom Kanton Projekte der Baudirektion zur Genehmigung zu unterbeiten. und den Gemeinden möglichst wirtschaftlich und zweckmässig zu betreiben.
+<sup>3</sup> Die Projekte für regionale Wasserbeschaffungen unterliegen, nach Anhören der Gemeinden, der Genehmigung des Landrates.
 
-<sup>4</sup> Die Gemeinden und von ihnen gegründeten Zweckverbände sind verpflichtet, zugunsten regionaler Bedürfnisse und Mangel leidender Gemeinden Wasser,
+<sup>4</sup> Der Kanton stellt das in seinen Anlagen gewonnene Wasser den Gemeinden nach Massgabe des Bedarfs und der technischen Möglichkeiten zum Selbstkostenpreis zur Verfügung. Die Grundlagen für die Berechnung des Selbstkostenpreises werden in der Vollziehungsverordnung festgelegt.
 
-### § 2 Aufgaben des Kantons <a id="art-2"></a>
+<sup>5</sup> Sofern es zweckmässig ist, soll der Kanton die Aufgaben der Wasserbeschaffung an Gemeinden, Zweckverbände, öffentlich-rechtliche Genossenschaften oder Private delegieren. In diesen Fällen gilt Absatz 4 sinngemäss. Der Regierungsrat regelt Rechte und Pflichten. Er übt die Aufsicht aus.
 
-das sie nicht selbst benötigen, gegen angemessene Entschädigungen abzugeben. Kann zwischen einzelnen Gemeinden oder Zweckverbänden keine Eini-
+## § 3 Aufgaben der Gemeinden <a id="art-3"></a>
 
-<sup>1</sup> Der Kanton ist verpflichtet, im Rahmen der technischen und wirtschaftlichen Möglichkeiten für die Beschaffung von Trink- und Gebrauchswasser in ausrei- gung erzielt werden, so entscheidet der Regierungsrat. chender Menge und Qualität zur Sicherstellung des regionalen Wasserbedarfs
+<sup>1</sup> Die Einwohnergemeinden haben für die Wasserversorgung, insbesondere die Wasserverteilung innerhalb des Gemeindegebietes, selbst zu sorgen. Der Kanton ist jedoch im Rahmen von § 2 berechtigt, die kommunale Wasserbeschaffung neu zu ordnen, sofern die regionalen Interessen dies erfordern.
 
-<sup>5</sup> Zur Planung der Wasserbeschaffung und zur Kontrolle ihres Wasserbedarfs zu sorgen. Er ist dabei nicht an die Kantonsgrenzen gebunden. haben die Gemeinden die festen Einrichtungen, welche für die Messung der Quellergüsse, der Grundwasserstände, des Wasserbezuges und der
+<sup>2</sup> Für die technischen, hygienischen, rechtlichen und finanziellen Belange der Gemeindewasserversorgung haben die Gemeinden den kantonalen Normalien angepasste Reglemente zu erlassen.
 
-<sup>2</sup> Hierfür sollen insbesondere folgende Vorkehrungen getroffen werden: Wasserabgabe erforderlich sind, auf ihre Kosten einzubauen, zu betreiben und a. Durchführung von geologisch-hydrologischen, chemisch-bakteriologischen, zu unterhalten. technischen und betriebswirtschaftlichen Untersuchungen;
+<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Projekte der Baudirektion zur Genehmigung zu unterbeiten.
 
-<sup>6</sup> Die Gemeinden sind verpflichtet, das Trinkwasser der in ihrem Gemeindegeb. Ausarbeiten von generellen und detaillierten Projekten; biet vorhandenen Wasserversorgungsanlagen periodisch von einer staatlichen c. Errichtung und Betrieb von Anlagen für die regionale Wasserbeschaffung Kontrollstelle chemisch und bakteriologisch untersuchen zu lassen und für ei- (z.B. Grundwasseranreicherungen, Rückhaltebecken, Pumpwerke, Transgene Wasserbeschaffungsanlagen die erforderlichen Schutzzonen zu erportleitungen, Reservoire, Schutzzonen); richten. d. Beratung der Gemeinden und Privaten in allen Fragen der Wasserversorgung.
+<sup>4</sup> Die Gemeinden und von ihnen gegründeten Zweckverbände sind verpflichtet, zugunsten regionaler Bedürfnisse und Mangel leidender Gemeinden Wasser, das sie nicht selbst benötigen, gegen angemessene Entschädigungen abzugeben. Kann zwischen einzelnen Gemeinden oder Zweckverbänden keine Einigung erzielt werden, so entscheidet der Regierungsrat.
 
-## Wasserversorgungen ausserhalb des Baugebietes, von
+<sup>5</sup> Zur Planung der Wasserbeschaffung und zur Kontrolle ihres Wasserbedarfs haben die Gemeinden die festen Einrichtungen, welche für die Messung der Quellergüsse, der Grundwasserstände, des Wasserbezuges und der Wasserabgabe erforderlich sind, auf ihre Kosten einzubauen, zu betreiben und zu unterhalten.
 
-### § 4 <a id="art-4"></a>
+<sup>6</sup> Die Gemeinden sind verpflichtet, das Trinkwasser der in ihrem Gemeindegebiet vorhandenen Wasserversorgungsanlagen periodisch von einer staatlichen Kontrollstelle chemisch und bakteriologisch untersuchen zu lassen und für eigene Wasserbeschaffungsanlagen die erforderlichen Schutzzonen zu errichten.
 
-<sup>3</sup> Die Projekte für regionale Wasserbeschaffungen unterliegen, nach Anhören
+## § 4 Wasserversorgungen ausserhalb des Baugebietes, von Landwirtschafts-, Gewerbe- und Industriebetrieben <a id="art-4"></a>
 
-## Landwirtschafts-, Gewerbe- und Industriebetrieben
+<sup>1</sup> Die Pflicht der Gemeinden zur Wasserverteilung gemäss § 3 Absatz 1 ist auf das Baugebiet beschränkt. Ausserhalb dieses Gebietes sind die Gemeinden nicht zur Wasserabgabe verpflichtet. Sie haben jedoch die Versorgung von Landwirtschaftsbetrieben mit gutem Trinkwasser entsprechend ihren Möglichkeiten zu fördern und zu erleichtern.
 
-der Gemeinden, der Genehmigung des Landrates.
+<sup>2</sup> Die Versorgung von Gewerbe und Industrie mit Trink- und Gebrauchswasser hat in der Regel durch die Gemeinde zu erfolgen.Über Ausnahmen entscheidet bei privaten Grundwassernutzungen der Regierungsrat im Rahmen der Grundwassergesetzgebung. Bei privaten Quellwassernutzungen haben die Gemeinden ein gesetzliches Vorkaufsrecht zum Erwerb von Quellenrechten.
 
-<sup>1</sup> Die Pflicht der Gemeinden zur Wasserverteilung gemäss § 3 Absatz 1 ist auf
+<sup>3</sup> Einwandfreies Wasser muss vor allem für die Trinkwasserversorgung und für jene Verbraucher reserviert werden, die auf gutes Wasser angewiesen sind. Für alle anderen Zwecke (z.B. Kühl- und Spülwasser in Gewerbe und Industrie, Bewässerungen in der Landwirtschaft und in Gärtnereien) sollen so weit als möglich Oberflächenwasser, gereinigte Abwasser oder zu Trinkzwecken ungeeignetes Quell- und Grundwasser verwendet werden. Die Beschaffung solchen Wassers kann den betreffenden Verbrauchern überbunden werden und richtet sich nach den gesetzlichen Bestimmungen über die Nutzung der ober- und unterirdischen Gewässer.
 
-<sup>4</sup> Der Kanton stellt das in seinen Anlagen gewonnene Wasser den Gemeinden das Baugebiet beschränkt. Ausserhalb dieses Gebietes sind die Gemeinden nach Massgabe des Bedarfs und der technischen Möglichkeiten zum nicht zur Wasserabgabe verpflichtet. Sie haben jedoch die Versorgung von Selbstkostenpreis zur Verfügung. Die Grundlagen für die Berechnung des Landwirtschaftsbetrieben mit gutem Trinkwasser entsprechend ihren Möglich- Selbstkostenpreises werden in der Vollziehungsverordnung festgelegt. keiten zu fördern und zu erleichtern.
+## § 5 Private Wasserversorgungen <a id="art-5"></a>
 
-<sup>2</sup> Die Versorgung von Gewerbe und Industrie mit Trink- und Gebrauchswasser hat in der Regel durch die Gemeinde zu erfolgen.Über Ausnahmen entscheidet
+<sup>1</sup> Die Inhaber von privaten Wasserversorgungen sind verpflichtet, Wasserüberschüsse dem Staat, den Gemeinden oder den von ihnen mit der regionalen Wasserbeschaffung betrauten Organisationen gegen angemessene Entschädigung zur Verfügung zu stellen, sofern es das öffentliche Wohl erfordert.
 
-In der Volksabstimmung vom 4. Juni 1967 angenommen. <sup>Fassung vom 26. August 1976 (GS 26.234), in Kraft seit 1. Januar 1977.</sup>
+<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen des Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind die Projekte der Baudirektion und der Gemeinde zur Genehmigung zu unterbreiten.
 
-39 - 1.9.1988 3 4
+<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Baudirektion und der Gemeinde zuzustellen. Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons.
 
-bei privaten Grundwassernutzungen der Regierungsrat im Rahmen der Grund- <sup>1</sup> Die Durchführung von Untersuchungen gemäss § 2 Absatz 2 lit. a) ist Sache wassergesetzgebung. Bei privaten Quellwassernutzungen haben die Gemein- des Kantons, ausgenommen die Untersuchungen gemäss § 3 Absatz 6. Er den ein gesetzliches Vorkaufsrecht zum Erwerb von Quellenrechten. kann sie durch seine Organe selbst vornehmen oder an Dritte übertragen.
+<sup>4</sup> Die Gemeinden sind berechtigt, die Kosten für die Untersuchung des aus privaten Anlagen geförderten Trinkwasser gemäss § 3 Absatz 6 ganz oder teilweise deren Inhabern in Rechnung zu stellen.
 
-<sup>3</sup> Einwandfreies Wasser muss vor allem für die Trinkwasserversorgung und für <sup>2</sup> Der Kanton ist berechtigt, Gemeinden, öffentlich-rechtliche Institutionen und jene Verbraucher reserviert werden, die auf gutes Wasser angewiesen sind. Private entsprechend ihrem Interesse zu angemessenen Beiträgen an die Un- Für alle anderen Zwecke (z.B. Kühl- und Spülwasser in Gewerbe und Industrie, tersuchungskosten heranzuziehen. Bewässerungen in der Landwirtschaft und in Gärtnereien) sollen so weit als möglich Oberflächenwasser, gereinigte Abwasser oder zu Trinkzwecken
+## § 6 Wasserausfuhr über die Kantonsgrenze <a id="art-6"></a>
 
-### § 9 Massnahmen bei Wassermangel <a id="art-9"></a>
+<sup>1</sup> Das Recht zur Abgabe von Wasser über die Kantonsgrenze hinaus steht dem Kanton zu. Der Regierungsrat kann Gemeinden, öffentlich-rechtlichen oder privaten Unternehmen bewilligen, die Wasserabgabe an Stelle des Kantons vorzunehmen, nötigenfalls kann er sie dazu auch verpflichten. Er kann an die Ausfuhrbewilligungen Bedingungen knüpfen.
 
-ungeeignetes Quell- und Grundwasser verwendet werden. Die Beschaffung Bei Wassermangel kann der Regierungsrat Verfügungen über eine besondere solchen Wassers kann den betreffenden Verbrauchern überbunden werden und Verteilung des Wassers für das ganze Kantonsgebiet oder für einzelne Rerichtet sich nach den gesetzlichen Bestimmungen über die Nutzung der obergionen erlassen. Er ist dabei berechtigt, einzelne Wasserlieferungen bis zur und unterirdischen Gewässer. Rückkehr normaler Verhältnisse ohne Entschädigung einzuschränken.
+## § 7 ... <a id="art-7"></a>
 
-### § 5 Private Wasserversorgungen Übergangsbestimmungen <a id="art-5"></a>
+## § 8 Untersuchungen <a id="art-8"></a>
 
-### § 10 <a id="art-10"></a>
+<sup>1</sup> Die Durchführung von Untersuchungen gemäss § 2 Absatz 2 lit. a ist Sache des Kantons, ausgenommen die Untersuchungen gemäss § 3 Absatz 6. Er kann sie durch seine Organe selbst vornehmen oder an Dritte übertragen.
 
-<sup>1</sup> Die Inhaber von privaten Wasserversorgungen sind verpflichtet, Wasserüber-
+<sup>2</sup> Der Kanton ist berechtigt, Gemeinden, öffentlich-rechtliche Institutionen und Private entsprechend ihrem Interesse zu angemessenen Beiträgen an die Untersuchungskosten heranzuziehen.
 
-<sup>1</sup> Bestehende Verträge und Vereinbarungen über die Wasserversorgung oder schüsse dem Staat, den Gemeinden oder den von ihnen mit der regionalen -Lieferung können grundsätzlich bis zu ihrem Ablauf in Kraft bleiben, müssen Wasserbeschaffung betrauten Organisationen gegen angemessene Entschädiaber bei einer allfälligen Erneuerung den Bestimmungen dieses Gesetzes gung zur Verfügung zu stellen, sofern es das öffentliche Wohl erfordert. angepasst werden.
+## § 9 Massnahmen bei Wassermangel <a id="art-9"></a>
 
-<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen
+<sup>1</sup> Bei Wassermangel kann der Regierungsrat Verfügungen über eine besondere Verteilung des Wassers für das ganze Kantonsgebiet oder für einzelne Regionen erlassen. Er ist dabei berechtigt, einzelne Wasserlieferungen bis zur Rückkehr normaler Verhältnisse ohne Entschädigung einzuschränken.
 
-<sup>2</sup> Im Interesse einer rationellen und zweckmässigen Wasserbewirtschaftung indes Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind nerhalb einer Region kann der Regierungsrat ausserdem ein Wasserversordie Projekte der Baudirektion und der Gemeinde zur Genehmigung zu gungsunternehmen verpflichten, ein Vertragsverhältnis vorzeitig auf einen beunterbreiten. stimmten Termin abzuändern oder aufzulösen.
+## § 10 Übergangsbestimmungen <a id="art-10"></a>
 
-<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen
+<sup>1</sup> Bestehende Verträge und Vereinbarungen über die Wasserversorgung oder -Lieferung können grundsätzlich bis zu ihrem Ablauf in Kraft bleiben, müssen aber bei einer allfälligen Erneuerung den Bestimmungen dieses Gesetzes angepasst werden.
 
-### § 11 Vollzug <a id="art-11"></a>
+<sup>2</sup> Im Interesse einer rationellen und zweckmässigen Wasserbewirtschaftung innerhalb einer Region kann der Regierungsrat ausserdem ein Wasserversorgungsunternehmen verpflichten, ein Vertragsverhältnis vorzeitig auf einen bestimmten Termin abzuändern oder aufzulösen.
 
-Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Baudirektion und der Gemeinde zuzustellen. <sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtli- Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons. cher Natur die Baudirektion.
+## § 11 Vollzug <a id="art-11"></a>
 
-<sup>4</sup> Die Gemeinden sind berechtigt, die Kosten für die Untersuchung des aus privaten Anlagen geförderten Trinkwasser gemäss § 3 Absatz 6 ganz oder <sup>2</sup> Gegen Verfügungen der Bau- und Landwirtschaftsdirektion kann innert 10 Tateilweise deren Inhabern in Rechnung zu stellen. gen beim Regierungsrat Beschwerde erhoben werden.<sup>1</sup>
+<sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Baudirektion.
+
+<sup>2</sup> Gegen Verfügungen der Bau- und Landwirtschaftsdirektion kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
 <sup>3</sup> Vorbehalten bleibt das Gesetz über die Enteignung vom 19. Juni 1950.
 
-## Wasserausfuhr über die Kantonsgrenze
+## § 12 Strafbestimmungen <a id="art-12"></a>
 
-### § 6 <a id="art-6"></a>
+<sup>1</sup> Wer den Bestimmungen dieses Gesetzes und der gestützt darauf erlassenen Vorschriften zuwiderhandelt, wird mit Busse bestraft.
 
-| Das Recht zur Abgabe von Wasser über die Kantonsgrenze hinaus steht dem | § 12 | Strafbestimmungen |
-|---|---|---|
-| Kanton zu. Der Regierungsrat kann Gemeinden, öffentlich-rechtlichen oder pri- | 1 Wer den Bestimmungen dieses Gesetzes und der gestützt darauf erlassenen |
+<sup>2</sup> Bei fahrlässigen Übertretungen kann eine Busse bis zu 10'000 Fr. ausgesprochen werden.
 
-vaten Unternehmen bewilligen, die Wasserabgabe an Stelle des Kantons Vorschriften zuwiderhandelt, wird mit Busse oder Haft bestraft. vorzunehmen, nötigenfalls kann er sie dazu auch verpflichten. Er kann an die
+<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der Bau- und Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
 
-<sup>2</sup> Bei vorsätzlichen Übertretungen kann Busse bis zu 20 000 Fr., bei fahrlässi- Ausfuhrbewilligungen Bedingungen knüpfen. gen bis zu 5000 Fr. ausgesprochen werden.
+## § 13 Aufhebung früherer Vorschriften <a id="art-13"></a>
 
-<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden früheren Bestimmungen aufgehoben, insbesondere das Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden und die Beteiligung des Kantons Basel-Landschaft an der Hardwasser AG vom 4. Juli 1955[^art_13-1].
 
-### § 7<sup>1</sup> <a id="art-7"></a>
+[^art_13-1]: GS 21.24
 
-Bau- und Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
+## § 14 Inkraftsetzung <a id="art-14"></a>
 
-### § 8 Untersuchungen <a id="art-8"></a>
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk in Kraft.[^art_14-1]
 
-Aufgehoben am 23. Juni 1982 (GS 28.167) mit Wirkung ab 1. Januar 1983. <sup>Fassung vom 13. Juni 1988 (GS 29.695), in Kraft seit 1. Januar 1989</sup>
+[^art_14-1]: Am 4. Juni 1967 in Kraft getreten.
 
-39 - 1.9.1988 5
+GS 23.434
 
-### § 13 Aufhebung früherer Vorschriften <a id="art-13"></a>
+## Anhänge
 
-Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden früheren Bestimmungen aufgehoben, insbesondere das Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden und die Beteiligung des Kantons Basel-Landschaft an der Hardwasser AG vom 4. Juli 1955<sup>1</sup>.
-
-### § 14 Inkraftsetzung <a id="art-14"></a>
-
-Dieses Gesetz tritt nach Annahme durch das Volk in Kraft.<sup>2</sup>
-
-GS 21.24 Am 4. Juni 1967 in Kraft getreten.
-
-39 - 1.9.1988
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/776)
