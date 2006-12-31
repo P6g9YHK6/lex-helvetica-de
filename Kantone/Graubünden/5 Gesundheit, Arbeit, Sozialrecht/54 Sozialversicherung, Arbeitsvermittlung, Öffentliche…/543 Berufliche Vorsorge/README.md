@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [543.100](543.100%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Gesetz über die berufliche Vorsorge |  | 2005-01-01 | 2005-01-01 |
+| [543.100](543.100%20Gesetz%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Gesetz über die berufliche Vorsorge |  | 2005-01-01 | 2007-01-01 |
