@@ -3,8 +3,8 @@ sr: "451"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20050601/de"
-version_date: "2005-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (NHG)[^nhg_1-1]
 
-vom 1. Juli 1966 (Stand am 3. Mai 2005)
+vom 1. Juli 1966 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -79,12 +79,13 @@ Zweck Dieses Gesetz hat zum Zweck, im Rahmen der Zuständigkeit des Bundes nach 
 
 <sup>3</sup> Diese Pflicht gilt unabhängig von der Bedeutung des Objektes im Sinne von Artikel 4. Eine Massnahme darf nicht weitergehen, als es der Schutz des Objektes und seiner Umgebung erfordert.
 
-<sup>4</sup> Die Bundesbehörden hören vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt, Wald und Landschaft (BUWAL), das Bundesamt für Kultur (BAK), das Bundesamt für Strassen (ASTRA)[^art_3-2] und die übrigen betroffenen Bundesstellen wirken beim Vollzug dieses Gesetzes nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^art_3-3] mit.[^art_3-4]
+<sup>4</sup> Die Bundesbehörden hören vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt (BAFU)[^art_3-2], das Bundesamt für Kultur (BAK), das Bundesamt für Strassen (ASTRA)[^art_3-3] und die übrigen betroffenen Bundesstellen wirken beim Vollzug dieses Gesetzes nach den Artikeln 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^art_3-4] mit.[^art_3-5]
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_3-2]: Die Bezeichnung der betroffenen Verwaltungseinheiten wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
-[^art_3-3]: SR 172.010 
-[^art_3-4]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).  
+[^art_3-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Text vorgenommen. 
+[^art_3-3]: Die Bezeichnung der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen. 
+[^art_3-4]: SR 172.010 
+[^art_3-5]: Eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591).  
 
 ### Einreihung der Objekte
 
@@ -128,7 +129,7 @@ Beim heimatlichen Landschafts- und Ortsbild, den geschichtlichen Stätten sowie 
 
 #### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Ist für die Erfüllung einer Bundesaufgabe der Bund zuständig, so beurteilt je nach Zuständigkeit das BUWAL, das BAK oder das ASTRA, ob ein Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforderlich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der kantonalen Fachstelle nach Artikel 25 Absatz 2.
+<sup>1</sup> Ist für die Erfüllung einer Bundesaufgabe der Bund zuständig, so beurteilt je nach Zuständigkeit das BAFU, das BAK oder das ASTRA, ob ein Gutachten durch eine Kommission nach Artikel 25 Absatz 1 erforderlich ist. Ist der Kanton zuständig, so obliegt diese Beurteilung der kantonalen Fachstelle nach Artikel 25 Absatz 2.
 
 <sup>2</sup> Kann bei der Erfüllung der Bundesaufgabe ein Objekt, das in einem Inventar des Bundes nach Artikel 5 aufgeführt ist, erheblich beeinträchtigt werden oder stellen sich in diesem Zusammenhang grundsätzliche Fragen, so verfasst die Kommission zuhanden der Entscheidbehörde ein Gutachten. Die Kommission gibt darin an, ob das Objekt ungeschmälert zu erhalten oder wie es zu schonen ist.
 
@@ -171,21 +172,22 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 #### Art. 12[^art_12-1] <a id="art-12"></a>
 
-<sup>1</sup> Den Gemeinden sowie den gesamtschweizerischen Organisationen, die sich dem Naturschutz, dem Heimatschutz, der Denkmalpflege oder verwandten, rein ideellen Zielen widmen und mindestens seit zehn Jahren bestehen, steht das Beschwerderecht zu, soweit gegen kantonale Verfügungen oder gegen Verfügungen von Bundesbehörden letztinstanzlich die Beschwerde an den Bundesrat oder die Verwaltungsgerichtsbeschwerde an das Bundesgericht zulässig ist.
+<sup>1</sup> Den Gemeinden sowie den gesamtschweizerischen Organisationen, die sich dem Naturschutz, dem Heimatschutz, der Denkmalpflege oder verwandten, rein ideellen Zielen widmen und mindestens seit zehn Jahren bestehen, steht das Beschwerderecht zu, soweit gegen kantonale Verfügungen oder gegen Verfügungen von Bundesbehörden letztinstanzlich die Beschwerde an das Bundesverwaltungsgericht oder an das Bundesgericht zulässig ist.[^art_12-2]
 
 <sup>2</sup> Der Bundesrat bezeichnet die zur Beschwerde berechtigten Organisationen.
 
 <sup>3</sup> Die Gemeinden und Organisationen sind auch berechtigt:
 
 - a. die Rechtsmittel des kantonalen Rechts zu ergreifen;
-- b. Einsprachen und Begehren nach den Artikeln 9, 35 und 55 des Bundesgesetzes vom 20. Juni 1930[^art_12-2] über die Enteignung (EntG) geltend zu machen.
+- b. Einsprachen und Begehren nach den Artikeln 9, 35 und 55 des Bundesgesetzes vom 20. Juni 1930[^art_12-3] über die Enteignung (EntG) geltend zu machen.
 
 <sup>4</sup> Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages ist unzulässig, wenn über die Planung, das Werk oder die Anlage bereits anderweitig in Erfüllung einer Bundesaufgabe mit einer Verfügung nach Absatz 1 entschieden worden ist.
 
 <sup>5</sup> Die Beschwerde gegen den Entscheid über die Gewährung eines Bundesbeitrages ist ausserdem unzulässig, wenn die Gemeinden und Organisationen in einem kantonalen Verfahren über die Planung, das Werk oder die Anlage gegen den ersten nach Artikel 12a Absatz 1 eröffneten Entscheid, der ihren Anliegen nicht entsprochen hat, kein Rechtsmittel ergriffen haben, obschon sie dazu berechtigt gewesen wären.
 
 [^art_12-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
-[^art_12-2]: SR 711 
+[^art_12-2]: Fassung gemäss Anhang Ziff. 43 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_12-3]: SR 711 
 
 ### Eröffnung der Verfügung und Verfahrenseintritt
 
@@ -197,7 +199,7 @@ Bei militärischen Bauten und Anlagen, die nach Artikel 126 Absatz 4 des Militä
 
 <sup>3</sup> Gemeinden und Organisationen, die kein Rechtsmittel ergriffen haben, können sich am weiteren Verfahren nur noch als Partei beteiligen, wenn die Verfügung zugunsten einer anderen Partei geändert wird und sie dadurch beschwert werden.
 
-<sup>4</sup> Wird über das Vorhaben im Verfahren nach EntG[^art_12a-3]  entschieden, so sind die Absätze 1 und 3 nicht anwendbar.
+<sup>4</sup> Wird über das Vorhaben im Verfahren nach EntG[^art_12a-3] entschieden, so sind die Absätze 1 und 3 nicht anwendbar.
 
 [^art_12a-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 [^art_12a-2]: Zweiter Satz eingefügt durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124; BBl 1998 2591). 
@@ -278,7 +280,7 @@ Der Bund kann Organisationen des Naturschutzes, des Heimatschutzes und der Denkm
 Droht einer Naturlandschaft im Sinne von Artikel 15, einer geschichtlichen Stätte oder einem Kulturdenkmal von nationaler Bedeutung unmittelbare Gefahr, kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation oder das Eidgenössische Departement des Innern[^art_16-1] ein solches Objekt durch befristete Massnahmen unter den Schutz des Bundes stellen und die nötigen Sicherungen zu seiner Erhaltung anordnen.[^art_16-2]
 
 [^art_16-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257, BBl 1985 II 1445). 
-[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
+[^art_16-2]: Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 
 ### Beitragszusicherungen
 
@@ -336,7 +338,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 <sup>3</sup> Der Bundesrat kann nach Anhören der Kantone Fristen für die Anordnung der Schutzmassnahmen bestimmen. Ordnet ein Kanton die Schutzmassnahmen trotz Mahnung nicht rechtzeitig an, so kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^art_18a-2] die nötigen Massnahmen treffen und dem Kanton einen angemessenen Teil der Kosten auferlegen.
 
 [^art_18a-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
+[^art_18a-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 
 ### Biotope von regionaler und lokaler Bedeutung und ökologischer Ausgleich
 
@@ -379,7 +381,7 @@ Der Bundesrat umschreibt die Fälle, in denen eine Kommission mit Zustimmung des
 
 #### Art. 19 <a id="art-19"></a>
 
-Das Sammeln wildwachsender Pflanzen und das Fangen freilebender Tiere zu Erwerbszwecken bedürfen der Bewilligung der zuständigen kantonalen Behörde. Diese kann die Bewilligung auf bestimmte Arten, Gegenden, Jahreszeiten, Mengen oder in anderer Richtung beschränken und das organisierte Sammeln oder Fangen sowie die Werbung dafür verbieten. Die ordentliche land- und forstwirtschaftliche Nutzung sowie das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern im ortsüblichen Umfange sind ausgenommen, soweit es sich nicht um geschützte Arten handelt.
+Das Sammeln wildwachsender Pflanzen und das Fangen frei lebender Tiere zu Erwerbszwecken bedürfen der Bewilligung der zuständigen kantonalen Behörde. Diese kann die Bewilligung auf bestimmte Arten, Gegenden, Jahreszeiten, Mengen oder in anderer Richtung beschränken und das organisierte Sammeln oder Fangen sowie die Werbung dafür verbieten. Die ordentliche land- und forstwirtschaftliche Nutzung sowie das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern im ortsüblichen Umfange sind ausgenommen, soweit es sich nicht um geschützte Arten handelt.
 
 ### Schutz seltener Pflanzen und Tiere
 
@@ -427,9 +429,9 @@ Das Ansiedeln von Tieren und Pflanzen landes- oder standortfremder Arten, Untera
 
 [^art_23-1]: Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit 1. April 1988 (SR 922.0). 
 
-### Abschnitt 3a:[^abschnitt_3a_65-1]
+### Abschnitt 3a:[^abschnitt_3a_67-1]
 
-[^abschnitt_3a_65-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^abschnitt_3a_67-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Moore und Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung 
 
@@ -477,7 +479,9 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - c. Massnahmen zum Schutz von Menschen vor Naturereignissen;
 - d. die für die Anwendung der Buchstaben a–c notwendigen Infrastrukturanlagen.
 
-## 4. Abschnitt: Strafbestimmungen
+## 4. Abschnitt: Strafbestimmungen[^4_abschnitt_strafbestimmungen68-1]
+
+[^4_abschnitt_strafbestimmungen68-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Vergehen
 
@@ -488,14 +492,14 @@ Für den Schutz der Moore von besonderer Schönheit und von nationaler Bedeutung
 - a.[^art_24-2] ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine geschützte geschichtliche Stätte, eine geschützte Naturlandschaft oder ein geschütztes Biotop zerstört oder schwer beschädigt;
 - b. Ufervegetation im Sinne von Artikel 21 rodet, überschüttet oder auf andere Weise zum Absterben bringt;
 - c.[^art_24-3] im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert[^art_24-4] (Art. 724 Abs. 1 ZGB[^art_24-5]) zerstört oder schwer beschädigt;
-- d.[^art_24-6] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-7] über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
+- d.[^art_24-6] Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I– III des Übereinkommens vom 3. März 1973[^art_24-7] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Abkommen ein- oder ausführt, durch das Land befördert oder in Besitz nimmt.
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 40 000 Franken.
 
 [^art_24-1]: Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 [^art_24-2]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 [^art_24-3]: Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121). Fassung gemäss Art. 32 Ziff. 4 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (SR 444.1). 
-[^art_24-4]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10). 
+[^art_24-4]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10). 
 [^art_24-5]: SR 210 
 [^art_24-6]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 [^art_24-7]: SR 0.453 
@@ -517,7 +521,7 @@ Mit Busse bis zu 20 000 Franken wird bestraft, wer:
 
 #### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
-Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes[^art_24b-2] sind anwendbar.
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^art_24b-2] über das Verwaltungsstrafrecht sind anwendbar.
 
 [^art_24b-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
 [^art_24b-2]: SR 313.0 
@@ -529,7 +533,7 @@ Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes[^art_24b-2] sind anwendba
 Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig erlangter Gegenstände und Vermögensvorteile ist anwendbar.
 
 [^art_24c-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_24c-2]: SR 311.0 
+[^art_24c-2]: SR 311.0. Heute: Art. 69. 
 
 ### Strafverfolgung
 
@@ -537,10 +541,10 @@ Artikel 58 des Strafgesetzbuches[^art_24c-2] über die Einziehung unrechtmässig
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Strafbare Handlungen nach Artikel 24 Absatz 1 Buchstabe d verfolgt und beurteilt das Bundesamt für Veterinärwesen[^art_24d-2] nach dem Verwaltungsstrafgesetz[^art_24d-3]. Liegt gleichzeitig eine Zollwiderhandlung vor, so führt die Zollverwaltung die Untersuchung durch und erlässt auch den Strafbescheid im abgekürzten Verfahren.[^art_24d-4]
+<sup>2</sup> Strafbare Handlungen nach Artikel 24 Absatz 1 Buchstabe d verfolgt und beurteilt das Bundesamt für Veterinärwesen[^art_24d-2] nach dem Bundesgesetz vom 22. März 1974[^art_24d-3] über das Verwaltungsstrafrecht. Liegt gleichzeitig eine Zollwiderhandlung vor, so führt die Zollverwaltung die Untersuchung durch und erlässt auch den Strafbescheid im abgekürzten Verfahren.[^art_24d-4]
 
 [^art_24d-1]: Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988 (AS 1988 254 257; BBl 1985 II 1445). 
-[^art_24d-2]: Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
+[^art_24d-2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst. 
 [^art_24d-3]: SR 313.0 
 [^art_24d-4]: Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997 (AS 1997 1152 1153; BBl 1995 IV 629). 
 
@@ -582,9 +586,9 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 [^art_25a-1]: Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155 1174; BBl 1993 II 1445). 
 
-## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen88-1]
+## 6. Abschnitt: Schlussbestimmungen[^6_abschnitt_schlussbestimmungen91-1]
 
-[^6_abschnitt_schlussbestimmungen88-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
+[^6_abschnitt_schlussbestimmungen91-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 ### Wiederherstellung von Mooren und Moorlandschaften
 
@@ -596,26 +600,18 @@ Wer ein aufgrund dieses Gesetzes geschütztes Natur- oder Kulturdenkmal, eine ge
 
 <sup>3</sup> Die Wiederherstellung des ursprünglichen Zustandes wird von derjenigen kantonalen oder eidgenössischen Behörde verfügt, die für den Entscheid über die Bewilligung oder die Ausführung entsprechender Vorhaben zuständig wäre. Bei der Wiederherstellung des ursprünglichen Zustandes ist das Prinzip der Verhältnismässigkeit zu beachten.
 
-[^art_25b-1]: Ursprünglich Art. 25a 
+[^art_25b-1]: Ursprünglich Art. 25a. 
 [^art_25b-2]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 [^art_25b-3]: SR 700 
 [^art_25b-4]: [AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom 18. April 1999 (SR 101). 
 
 #### Art. 25c[^art_25c-1] <a id="art-25c"></a>
 
-Rechtspflege
+[^art_25c-1]: Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003 (SR 814.91). Aufgehoben durch Anhang Ziff. 43 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
-<sup>1</sup> Das Beschwerdeverfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 1968[^art_25c-2] über das Verwaltungsverfahren und nach dem Bundesrechtspflegegesetz vom 16. Dezember 1943[^art_25c-3].
+### Inkrafttreten[^inkrafttreten-1]
 
-<sup>2</sup> Gegen Verfügungen des BUWAL in Anwendung dieses Gesetzes und Dritter, die Vollzugsaufgaben des BUWAL wahrnehmen, kann bei der Rekurskommission UVEK Beschwerde geführt werden.
-
-<sup>3</sup> Die erstinstanzlichen Rechtsmittelbehörden hören vor ihrem Entscheid das betroffene Bundesamt an.
-
-[^art_25c-1]: Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91). 
-[^art_25c-2]: SR 172.021 
-[^art_25c-3]: SR 173.110 
-
-### Inkrafttreten96
+[^inkrafttreten-1]: Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996 (AS 1996 214 223; BBl 1991 III 1121). 
 
 #### Art. 26 <a id="art-26"></a>
 
