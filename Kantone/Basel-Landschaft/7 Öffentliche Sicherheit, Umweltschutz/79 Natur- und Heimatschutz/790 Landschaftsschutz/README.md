@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 44](https://img.shields.io/badge/Erlasse-44-A3261F)
+![Erlasse: 45](https://img.shields.io/badge/Erlasse-45-A3261F)
 
 ## Erlasse
 
@@ -36,6 +36,7 @@
 | [790.426](790.426%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%BCtihard-Rothallen%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Rütihard-Rothallen», Muttenz |  | 2007-01-01 | 2007-01-01 |
 | [790.427](790.427%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRichtiflue%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Richtiflue», Waldenburg |  | 2007-01-01 | 2007-01-01 |
 | [790.431](790.431%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWasserfalle%20-%20Roti%20Flue%C2%BB%2C%20Diegten%20und%20Eptingen.md) | Verordnung über das Naturschutzgebiet «Wasserfalle - Roti Flue», Diegten und Eptingen |  | 2007-01-01 | 2007-01-01 |
+| [790.432](790.432%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRutenrain%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Rutenrain», Diegten |  | 2007-01-01 | 2007-01-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
