@@ -2,10 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [747.30](747.30%20Bundesgesetz%20%C3%BCber%20die%20Seeschifffahrt%20unter%20der%20Schweizer%20Flagge%20%28Seeschifffahrtsgesetz%2C%20SSG%29.md) | Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz) | SSG | 1957-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [747.312.4](747.312.4%20Verordnung%20%C3%BCber%20die%20Seeschifffahrtsgeb%C3%BChren.md) | Verordnung vom 30. Oktober 1985 über die Seeschifffahrtsgebühren |  | 1986-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [747.321.7](747.321.7%20Verordnung%20%C3%BCber%20die%20schweizerischen%20Jachten%20zur%20See%20%28Jachtenverordnung%29.md) | Verordnung vom 15. März 1971 über die schweizerischen Jachten zur See (Jachtenverordnung) |  | 1971-04-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
