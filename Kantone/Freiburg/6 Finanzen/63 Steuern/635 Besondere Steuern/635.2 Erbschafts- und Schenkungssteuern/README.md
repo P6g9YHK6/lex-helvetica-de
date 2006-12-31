@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [635.2.1](635.2.1%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer%20%28ESchG%29.md) | Gesetz über die Erbschafts- und Schenkungssteuer | ESchG | 2003-01-01 | 2003-01-01 |
+| [635.2.1](635.2.1%20Gesetz%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer%20%28ESchG%29.md) | Gesetz über die Erbschafts- und Schenkungssteuer | ESchG | 2003-01-01 | 2007-01-01 |
 | [635.2.10](635.2.10%20Tarif%20der%20Einregistrierungsgeb%C3%BChren.md) | Tarif der Einregistrierungsgebühren |  | 2003-01-01 | 2003-01-01 |
 | [635.2.106](635.2.106%20Weisung%20%C3%BCber%20die%20Anwendung%20von%20Artikel%2016%20Bst.%20b%20des%20Tarifs%20der%20Einregistrierungsgeb%C3%BChren.md) | Weisung über die Anwendung von Artikel 16 Bst. b des Tarifs der Einregistrierungsgebühren |  | 2003-01-01 | 2003-01-01 |
 | [635.2.11](635.2.11%20Verordnung%20%C3%BCber%20die%20Erbschafts-%20und%20Schenkungssteuer%20%28ESchV%29.md) | Verordnung über die Erbschafts- und Schenkungssteuer | ESchV | 1997-02-01 | 1997-02-01 |
