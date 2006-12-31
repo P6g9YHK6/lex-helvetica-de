@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [655.1](655.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md) | Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt |  | 2002-01-01 | 2002-01-01 |
+| [655.1](655.1%20Einf%C3%BChrungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Luftfahrt.md) | Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt |  | 2002-01-01 | 2007-01-01 |
