@@ -8,10 +8,10 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [211.1](211.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2003-09-01 | 2003-09-01 |
-| [211.100](211.100%20Ausf%C3%BChrungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28AVEGZGB%29.md) | Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | AVEGZGB | 2006-01-01 | 2006-01-01 |
+| [211.1](211.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28EGZGB%29.md) | Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | EGZGB | 2003-09-01 | 2007-01-01 |
+| [211.100](211.100%20Ausf%C3%BChrungsverordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Zivilgesetzbuch%20%28AVEGZGB%29.md) | Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch | AVEGZGB | 2006-01-01 | 2007-01-01 |
 | [211.113](211.113%20Beschluss%20betreffend%20die%20Entsch%C3%A4digung%20f%C3%BCr%20Amtseinf%C3%BChrung%2C%20Ausbildung%20und%20Inspektion%E2%80%A6.md) | Beschluss betreffend die Entschädigung für Amtseinführung, Ausbildung und Inspektion im Zivilstandswesen |  | 1984-01-01 | 1984-01-01 |
-| [211.250](211.250%20Verordnung%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28VKES%29.md) | Verordnung über den Kindes- und Erwachsenenschutz | VKES | 2000-01-01 | 2000-01-01 |
+| [211.250](211.250%20Verordnung%20%C3%BCber%20den%20Kindes-%20und%20Erwachsenenschutz%20%28VKES%29.md) | Verordnung über den Kindes- und Erwachsenenschutz | VKES | 2000-01-01 | 2007-01-01 |
 | [211.41](211.41%20Gesetz%20betreffend%20die%20Anwendung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%E2%80%A6%20%28GABewG%29.md) | Gesetz betreffend die Anwendung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland | GABewG | 1991-08-01 | 1991-08-01 |
 | [211.410](211.410%20Reglement%20%C3%BCber%20den%20Erwerb%20von%20Grundst%C3%BCcken%20durch%20Personen%20im%20Ausland%20%28REwG%29.md) | Reglement über den Erwerb von Grundstücken durch Personen im Ausland | REwG | 1991-08-01 | 1991-08-01 |
 | [211.412](211.412%20Gesetz%20betreffend%20die%20Anwendung%20des%20b%C3%A4uerlichen%20Bodenrechts%20%28GABGBB%29.md) | Gesetz betreffend die Anwendung des bäuerlichen Bodenrechts | GABGBB | 1996-01-01 | 1996-01-01 |
