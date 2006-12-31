@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 40](https://img.shields.io/badge/Erlasse-40-A3261F)
+![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
 
 ## Erlasse
 
@@ -32,6 +32,7 @@
 | [790.422](790.422%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABStellih%C3%BCbel%20-%20Furtboden%C2%BB%2C%20Seltisberg.md) | Verordnung über das Naturschutzgebiet «Stellihübel - Furtboden», Seltisberg |  | 2007-01-01 | 2007-01-01 |
 | [790.423](790.423%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABD%C3%BCrrain%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Dürrain», Muttenz |  | 2007-01-01 | 2007-01-01 |
 | [790.424](790.424%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABFr%C3%B6schenegg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Fröschenegg», Muttenz |  | 1999-02-01 | 2007-01-01 |
+| [790.425](790.425%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWartenberg%C2%BB%2C%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Wartenberg», Muttenz |  | 2007-01-01 | 2007-01-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
