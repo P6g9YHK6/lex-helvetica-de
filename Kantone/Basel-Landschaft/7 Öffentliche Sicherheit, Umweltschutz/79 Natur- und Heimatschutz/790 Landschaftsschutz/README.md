@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -47,6 +47,7 @@
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2007-01-01 |
 | [790.444](790.444%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTeufleten%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Teufleten», Häfelfingen |  | 2007-01-01 | 2007-01-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
+| [790.446](790.446%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABDeigsberg%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Deigsberg», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.457](790.457%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWidenh%C3%B6lzli%C2%BB%2C%20Gemeinde%20Reigoldswil.md) | Verordnung über das Naturschutzgebiet «Widenhölzli», Gemeinde Reigoldswil |  | 2003-01-13 | 2003-01-13 |
