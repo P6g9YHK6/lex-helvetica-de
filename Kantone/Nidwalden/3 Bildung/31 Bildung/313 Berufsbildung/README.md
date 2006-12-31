@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Bereiche
 
@@ -22,8 +22,6 @@
 | [313.112](313.112%20Reglement%20%C3%BCber%20die%20Lehrabschlusspr%C3%BCfung%20im%20Fach%20Allgemeinbildung%E2%80%A6%20%28Pr%C3%BCfungsreglement%20ABU%29.md) | Reglement über die Lehrabschlussprüfung im Fach Allgemeinbildung für gewerblich-industrielle Berufe | Prüfungsreglement ABU | 2003-10-01 | 2003-10-01 |
 | [313.12](313.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-08-01 | 2002-08-01 |
 | [313.21](313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
-| [313.262](313.262%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Landwirtschaftlichen%20Schule%20Pf%C3%A4ffikon%20SZ%20durch%20Sch%C3%BCler%20aus%E2%80%A6.md) | Vertrag über den Besuch der Kantonalen Landwirtschaftlichen Schule Pfäffikon SZ durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
-| [313.263](313.263%20Vertrag%20%C3%BCber%20den%20Besuch%20der%20Kantonalen%20Bauernschule%20in%20Seedorf%20durch%20Sch%C3%BCler%20aus%20Nidwalden.md) | Vertrag über den Besuch der Kantonalen Bauernschule in Seedorf durch Schüler aus Nidwalden |  | 1983-09-15 | 1983-09-15 |
 | [313.264](313.264%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
 | [313.41](313.41%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
 | [313.52](313.52%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2001-06-06 | 2001-06-06 |
