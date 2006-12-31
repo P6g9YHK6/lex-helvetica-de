@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [173.110](173.110%20Bundesgesetz%20%C3%BCber%20das%20Bundesgericht%20%28Bundesgerichtsgesetz%2C%20BGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz, BGG) | BGG | 2007-01-01 | 2007-01-01 ([AS 2006 1069](https://fedlex.data.admin.ch/eli/oc/2006/188)) |
 | [173.110.1](173.110.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesgericht.md) | Verordnung der Bundesversammlung vom 23. Juni 2006 über die Richterstellen am Bundesgericht |  | 2007-01-01 | 2007-01-01 ([AS 2006 2739](https://fedlex.data.admin.ch/eli/oc/2006/424)) |
 | [173.110.3](173.110.3%20Bundesgesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md) | Bundesgesetz vom 21. Juni 1963 über den Fristenlauf an Samstagen |  | 1963-10-03 | 1963-10-03 ([AS 1963 819](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.110.47](173.110.47%20Verordnung%20%C3%BCber%20die%20Er%C3%B6ffnung%20letztinstanzlicher%20kantonaler%20Entscheide%20in%20%C3%B6ffentlich-rechtlichen%E2%80%A6.md) | Verordnung vom 8. November 2006 über die Eröffnung letztinstanzlicher kantonaler Entscheide in öffentlich-rechtlichen Angelegenheiten |  | 2007-01-01 | 2007-01-01 ([AS 2006 4655](https://fedlex.data.admin.ch/eli/oc/2006/706)) |
