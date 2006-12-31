@@ -4,224 +4,242 @@ nr: "791"
 title: "Gesetz über den Denkmal- und Heimatschutz"
 short: "DHG"
 link: "https://bl.clex.ch/app/de/texts_of_law/791"
-version_date: "2002-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1992-04-09"
 in_force_since: "2002-04-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1 2
+# Gesetz über den Denkmal- und Heimatschutz
 
-# Gesetz § 4 Kulturdenkmäler
+(DHG)
 
-Kulturdenkmäler können namentlich sein:
+Vom 09.04.1992 (Stand 01.01.2007)
 
-## über den Denkmal- und Heimatschutz (DHG)
+Der Landrat des Kantons Basel-Landschaft,
 
-- a. öffentliche und private Bauwerke wie Kirchen, Schlösser, Wohn- und Geschäftshäuser, Gaststätten, Fabriken, Bauernhäuser, technische Anlagen, Befestigungsanlagen und historische Stätten;
+gestützt auf § 102 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-Vom 9. April 1992[^über_den_denkmal_und_heimatschutz_dhg-1] b. Hof-, Park-, Garten- und andere Grünanlagen;
+beschliesst:[^preamble-2]
 
-- c. Strassenzüge, Plätze und Ensembles, die in ihrer Gesamtheit schützenswert sind;
+[^preamble-1]: GS 29.276, SGS 100
+[^preamble-2]: In der Volksabstimmung vom 27. September 1992 angenommen.
 
-| GS 31.132 | d. | Fassaden und Dächer sowie Weg-, Gassen-, Strassen- und Platzbeläge; |
-|---|---|---|
-| e. | einzelne Objekte wie Mark- und Grenzsteine, Brunnen, Grabmäler, Erinne- |
-
-rungsmale, Wegkreuze, Beleuchtungseinrichtungen; Der Landrat des Kantons Basel-Landschaft, gestützt auf § 102 der Verfassung f. Bauteile und Zubehör wie Orgeln, Glocken, Kanzeln, Taufsteine, Epitaphien, des Kantons Basel-Landschaft vom 17. Mai 1984[^über_den_denkmal_und_heimatschutz_dhg-2], beschliesst: Türen und Tore, Treppenanlagen, Böden, Decken, Getäfer, Bänke, Gestühle, Stukkaturen, Öfen, Beschläge, Gitterwerk, Inschriften, Malereien, Skulpturen,
-
-[^über_den_denkmal_und_heimatschutz_dhg-1]: Es ist untersagt, das Orts- und Landschaftsbild zu verunstalten. Eine Verunstalbesteht. Dazu gehören Ensembles, Einzelwerke und deren Fragmente sowie tung ist anzunehmen, wenn eine ungünstige Wirkung auf das Orts- und Landderen Ausstattung. schaftsbild zu befürchten ist.
-[^über_den_denkmal_und_heimatschutz_dhg-2]: Bauten und Anlagen sind in das Orts- und Landschaftsbild einzupassen. Wo die Bodendenkmalpflege (Archäologie) sowie Museen und Sammlungen. Erhaltung des Orts- und Landschaftsbildes es erfordert, kann die zuständige Fachstelle ausserdem geeignete Bepflanzungen zur Auflage machen. In der Volksabstimmung vom 27. September 1992 angenommen. GS 29.276, SGS 100 69 - 1.9.2002
-
-## A. Grundsätze Wappen, Waffen, Schilder und Verzierungen, Gold- und Silberschmied-
-
-arbeiten, Zinngeschirr, Uhren und Automaten.
+## 1 Grundsätze
 
 ### § 1 Zweck <a id="art-1"></a>
 
-## C. Schutzmassnahmen
+<sup>1</sup> Dieses Gesetz bezweckt die Schonung, den Schutz und die Sicherung von Ortsbildern und Kulturdenkmälern.
 
-Dieses Gesetz bezweckt die Schonung, den Schutz und die Sicherung von Ortsbildern und Kulturdenkmälern.
+### § 2 Aufgaben in Denkmal- und Heimatschutz <a id="art-2"></a>
+
+<sup>1</sup> Kanton und Einwohnergemeinden sorgen zusammen mit Eigentümern und Eigentümerinnen sowie Benutzern und Benutzerinnen für Schutz, Erhaltung und Pflege der Kulturdenkmäler als Bestandteil des kulturellen Erbes.
+
+<sup>2</sup> Kanton und Einwohnergemeinden fördern den fachgerechten Unterhalt und die wissenschaftliche Erforschung der Kulturdenkmäler.
+
+<sup>3</sup> Kulturdenkmäler sind nach Möglichkeit in ihrem gewachsenen Zusammenhang zu sichern. Die Nutzung darf ihre Erhaltung nicht beeinträchtigen.
+
+## 2 Schutzobjekte
+
+### § 3 Im Allgemeinen <a id="art-3"></a>
+
+<sup>1</sup> Schutzobjekte sind Kulturdenkmäler, an deren Erhaltung wegen ihres kulturellen, geschichtlichen, künstlerischen, kunsthistorischen, städtebaulichen, volkskundlichen oder wissenschaftlichen Wertes ein erhebliches öffentliches Interesse besteht. Dazu gehören Ensembles, Einzelwerke und deren Fragmente sowie deren Ausstattung.
+
+<sup>2</sup> Ausgenommen vom Geltungsbereich dieses Gesetzes sind die Ruinen und die Bodendenkmalpflege (Archäologie) sowie Museen und Sammlungen.
+
+### § 4 Kulturdenkmäler <a id="art-4"></a>
+
+<sup>1</sup> Kulturdenkmäler können namentlich sein:
+
+- a. öffentliche und private Bauwerke wie Kirchen, Schlösser, Wohn- und Geschäftshäuser, Gaststätten, Fabriken, Bauernhäuser, technische Anlagen, Befestigungsanlagen und historische Stätten;
+- b. Hof-, Park-, Garten- und andere Grünanlagen;
+- c. Strassenzüge, Plätze und Ensembles, die in ihrer Gesamtheit schützenswert sind;
+- d. Fassaden und Dächer sowie Weg-, Gassen-, Strassen- und Platzbeläge;
+- e. einzelne Objekte wie Mark- und Grenzsteine, Brunnen, Grabmäler, Erinnerungsmale, Wegkreuze, Beleuchtungseinrichtungen;
+- f. Bauteile und Zubehör wie Orgeln, Glocken, Kanzeln, Taufsteine, Epitaphien, Türen und Tore, Treppenanlagen, Böden, Decken, Getäfer, Bänke, Gestühle, Stukkaturen, Öfen, Beschläge, Gitterwerk, Inschriften, Malereien, Skulpturen, Wappen, Waffen, Schilder und Verzierungen, Gold- und Silberschmiedarbeiten, Zinngeschirr, Uhren und Automaten.
+
+## 3 Schutzmassnahmen
 
 ### § 5 Sicherstellung von Kulturdenkmälern <a id="art-5"></a>
 
-### § 2 <a id="art-2"></a>
+<sup>1</sup> Schutz und Unterhalt von schützenswerten Kulturdenkmälern können erreicht werden durch:
 
-Aufgaben in Denkmal- und Heimatschutz [^art_2-1] Schutz und Unterhalt von schützenswerten Kulturdenkmälern können erreicht werden durch:
+- a. Ausscheidung und Bezeichnung in Zonenplänen,
+- b. Aufnahme in das Inventar der geschützten Kulturdenkmäler,
+- c. Erwerb.
 
-<sup>1</sup> Kanton und Einwohnergemeinden sorgen zusammen mit Eigentümern und
+<sup>2</sup> Nach Möglichkeit sind einvernehmliche Lösungen anzustreben.
 
-| Eigentümerinnen sowie Benutzern und Benutzerinnen für Schutz, Erhaltung und | a. | Ausscheidung und Bezeichnung in Zonenplänen, |
-|---|---|---|
+### § 6 Raumplanerische Massnahmen <a id="art-6"></a>
 
-Pflege der Kulturdenkmäler als Bestandteil des kulturellen Erbes. b. Aufnahme in das Inventar der geschützten Kulturdenkmäler,
+<sup>1</sup> Kanton und Einwohnergemeinden erlassen im Rahmen der Nutzungsplanung Schutz- und Schonzonen zur Erhaltung der schutzwürdigen Ortsbilder und der wertvollen Bausubstanz entsprechend den Bestimmungen des Raumplanungs- und Baurechts.
 
-<sup>2</sup> Kanton und Einwohnergemeinden fördern den fachgerechten Unterhalt und die c. Erwerb. wissenschaftliche Erforschung der Kulturdenkmäler.
+### § 7 Verunstaltungs- und Gefährdungsverbote <a id="art-7"></a>
 
-<sup>2</sup> Nach Möglichkeit sind einvernehmliche Lösungen anzustreben. 3 4
+<sup>1</sup> Es ist untersagt, das Orts- und Landschaftsbild zu verunstalten. Eine Verunstaltung ist anzunehmen, wenn eine ungünstige Wirkung auf das Orts- und Landschaftsbild zu befürchten ist.
 
-<sup>3</sup> Es ist verboten, die geschützten Kulturdenkmäler in ihrem Bestand zu gefährden, sie in ihrem Wert oder in ihrer Wirkung zu beeinträchtigen oder sie zu
+<sup>2</sup> Bauten und Anlagen sind in das Orts- und Landschaftsbild einzupassen. Wo die Erhaltung des Orts- und Landschaftsbildes es erfordert, kann die zuständige Fachstelle ausserdem geeignete Bepflanzungen zur Auflage machen.
 
-[^art_2-1]: Es ist untersagt, das Orts- und Landschaftsbild zu verunstalten. Eine Verunstalbesteht. Dazu gehören Ensembles, Einzelwerke und deren Fragmente sowie tung ist anzunehmen, wenn eine ungünstige Wirkung auf das Orts- und Landderen Ausstattung. schaftsbild zu befürchten ist.
+<sup>3</sup> Es ist verboten, die geschützten Kulturdenkmäler in ihrem Bestand zu gefährden, sie in ihrem Wert oder in ihrer Wirkung zu beeinträchtigen oder sie zu beseitigen.
 
-### § 12 Beiträge an Kulturdenkmäler <a id="art-12"></a>
-
-beseitigen.
-
-<sup>1</sup> Der Kanton kann im Interesse der Erhaltung der Kulturdenkmäler einmalige Bei-
-
-<sup>4</sup> Reklameeinrichtungen haben auf das Orts- und Landschaftsbild Rücksicht zu träge gewähren an Renovation, Restauration und Konservierung von geschützten nehmen. oder zu schützenden Kulturdenkmälern.
-
-<sup>2</sup> Der normale Gebäudeunterhalt geht zulasten des Eigentümers.
+<sup>4</sup> Reklameeinrichtungen haben auf das Orts- und Landschaftsbild Rücksicht zu nehmen.
 
 ### § 8 Inventar der geschützten Kulturdenkmäler <a id="art-8"></a>
 
-<sup>1</sup> Der Regierungsrat nimmt nach Anhören der Einwohnergemeinden schüt-
+<sup>1</sup> Der Regierungsrat nimmt nach Anhören der Einwohnergemeinden schützenswerte Kulturdenkmäler in das Inventar der geschützten Kulturdenkmäler auf.
 
-## E. Organisation
+<sup>2</sup> Das Inventar der geschützten Kulturdenkmäler enthält eine Beschreibung des Kulturdenkmals und die Begründung seiner Schutzwürdigkeit. Es beinhaltet die zur Erhaltung notwendigen Schutzmassnahmen wie lnstandhaltungs- und Instandsetzungspflichten, sowie Bewilligungspflichten für Umgestaltung oder Änderungen am Bestand oder am Erscheinungsbild des Kulturdenkmals.
 
-zenswerte Kulturdenkmäler in das Inventar der geschützten Kulturdenkmäler auf.
+<sup>3</sup> Bewilligungspflichtig sind namentlich die Standortverlegung, die Beseitigung oder der Abbruch eines Kulturdenkmals, Renovationen und Umbauten, Veränderungen am Äussern und im Innern, technische Einrichtungen sowie das Anbringen von Aufschriften und Reklameeinrichtungen.
 
-<sup>2</sup> Das Inventar der geschützten Kulturdenkmäler enthält eine Beschreibung des
-
-### § 13 Denkmal- und Heimatschutzkommission <a id="art-13"></a>
-
-Kulturdenkmals und die Begründung seiner Schutzwürdigkeit. Es beinhaltet die
-
-<sup>1</sup> Der Regierungsrat wählt eine aus 7 Mitgliedern bestehende Denkmal- und Heizur Erhaltung notwendigen Schutzmassnahmen wie lnstandhaltungs- und Inmatschutzkommission und ernennt aus ihrer Mitte den Präsidenten oder die standsetzungspflichten, sowie Bewilligungspflichten für Umgestaltung oder Präsidentin. Änderungen am Bestand oder am Erscheinungsbild des Kulturdenkmals.
-
-<sup>2</sup> Er berücksichtigt vorab verwaltungsunabhängige Vertreter und Vertreterinnen
-
-<sup>3</sup> Bewilligungspflichtig sind namentlich die Standortverlegung, die Beseitigung aus den betreffenden Fachkreisen und Fachorganisationen. Der Leiter oder die oder der Abbruch eines Kulturdenkmals, Renovationen und Umbauten, Verände- Leiterin der Fachstelle gehört der Kommission von Amtes wegen an. rungen am Äussern und im Innern, technische Einrichtungen sowie das Anbringen von Aufschriften und Reklameeinrichtungen.
-
-### § 14 Aufgaben der Kommission <a id="art-14"></a>
-
-<sup>4</sup> Die Bewilligung ist nicht zu erteilen, wenn wesentliche Gründe des Denkmal-
-
-<sup>1</sup> Die Denkmal- und Heimatschutzkommission ist beratendes Fachorgan des Kanschutzes gegen die beabsichtigte Massnahme sprechen. Die Bewilligung kann tons und der Einwohnergemeinden. Sie nimmt namentlich folgende Aufgaben unter Auflagen und Bedingungen erteilt werden. wahr:
-
-- a. sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen
+<sup>4</sup> Die Bewilligung ist nicht zu erteilen, wenn wesentliche Gründe des Denkmalschutzes gegen die beabsichtigte Massnahme sprechen. Die Bewilligung kann unter Auflagen und Bedingungen erteilt werden.
 
 ### § 9 Einbezug der Umgebung <a id="art-9"></a>
 
-Stellen sowie mit Gemeindebehörden; Geschützte Kulturdenkmäler dürfen durch bauliche oder technische Veränderunb. sie fördert die Anliegen und Bestrebungen des Denkmal- und des Heimatgen in ihrer Umgebung nicht beeinträchtigt werden. Als Umgebung gilt der nähere schutzes; Sichtbereich des Kulturdenkmals. c. sie gewährt Beiträge bis 50 000 Fr., im Rahmen des Budgets;
-
-- d. sie begutachtet Gesuche für Bauten und Anlagen, Projekte für Tiefbauten
+<sup>1</sup> Geschützte Kulturdenkmäler dürfen durch bauliche oder technische Veränderungen in ihrer Umgebung nicht beeinträchtigt werden. Als Umgebung gilt der nähere Sichtbereich des Kulturdenkmals.
 
 ### § 10 Nutzung von Kulturdenkmälern <a id="art-10"></a>
 
-und Planungen, die das Orts- und Landschaftsbild wesentlich verändern
+<sup>1</sup> Die Änderung der Nutzung eines geschützten Kulturdenkmals ist bewilligungspflichtig. Die Nutzungsänderung kann untersagt werden, wenn die Erhaltung der Substanz oder der typischen Eigenart nicht gewährleistet ist.
 
-<sup>1</sup> Die Änderung der Nutzung eines geschützten Kulturdenkmals ist bewilligungswürden; pflichtig. Die Nutzungsänderung kann untersagt werden, wenn die Erhaltung der e. sie beantragt dem Regierungsrat die Aufnahme in das Inventar mit den Substanz oder der typischen Eigenart nicht gewährleistet ist. zugehörigen Schutzmassnahmen;
-
-<sup>2</sup> Wird ein Kulturdenkmal unzweckmässig genutzt, und ist dadurch eine Schädif. sie erstattet jährlich Bericht über ihre Tätigkeit. gung zu befürchten, kann der Eigentümer oder die Eigentümerin verpflichtet wer-
-
-<sup>2</sup> Die Kommission ist in allen Belangen des Denkmal- und des Heimatschutzes den, das Kulturdenkmal in anderer Weise zu nutzen. einsprache- und beschwerdeberechtigt.
+<sup>2</sup> Wird ein Kulturdenkmal unzweckmässig genutzt, und ist dadurch eine Schädigung zu befürchten, kann der Eigentümer oder die Eigentümerin verpflichtet werden, das Kulturdenkmal in anderer Weise zu nutzen.
 
 ### § 11 Zugang zu Kulturdenkmälern <a id="art-11"></a>
 
+<sup>1</sup> Über den Zugang zu Kulturdenkmälern, die in das Inventar aufgenommen sind und das Recht der Öffentlichkeit zu deren Besichtigung kann die kantonale Fachstelle mit den Berechtigten Vereinbarungen abschliessen.
+
+## 4 Beiträge
+
+### § 12 Beiträge an Kulturdenkmäler <a id="art-12"></a>
+
+<sup>1</sup> Der Kanton kann im Interesse der Erhaltung der Kulturdenkmäler einmalige Beiträge gewähren an Renovation, Restauration und Konservierung von geschützten oder zu schützenden Kulturdenkmälern.
+
+<sup>2</sup> Der normale Gebäudeunterhalt geht zulasten des Eigentümers.
+
+## 5 Organisation
+
+### § 13 Denkmal- und Heimatschutzkommission <a id="art-13"></a>
+
+<sup>1</sup> Der Regierungsrat wählt eine aus 7 Mitgliedern bestehende Denkmal- und Heimatschutzkommission und ernennt aus ihrer Mitte den Präsidenten oder die Präsidentin.
+
+<sup>2</sup> Er berücksichtigt vorab verwaltungsunabhängige Vertreter und Vertreterinnen aus den betreffenden Fachkreisen und Fachorganisationen. Der Leiter oder die Leiterin der Fachstelle gehört der Kommission von Amtes wegen an.
+
+### § 14 Aufgaben der Kommission <a id="art-14"></a>
+
+<sup>1</sup> Die Denkmal- und Heimatschutzkommission ist beratendes Fachorgan des Kantons und der Einwohnergemeinden. Sie nimmt namentlich folgende Aufgaben wahr:
+
+- a. sie pflegt Kontakt mit zielverwandten privaten Organisationen, staatlichen Stellen sowie mit Gemeindebehörden;
+- b. sie fördert die Anliegen und Bestrebungen des Denkmal- und des Heimatschutzes;
+- c. sie gewährt Beiträge bis 50'000 Fr., im Rahmen des Budgets;
+- d. sie begutachtet Gesuche für Bauten und Anlagen, Projekte für Tiefbauten und Planungen, die das Orts- und Landschaftsbild wesentlich verändern würden;
+- e. sie beantragt dem Regierungsrat die Aufnahme in das Inventar mit den zugehörigen Schutzmassnahmen;
+- f. sie erstattet jährlich Bericht über ihre Tätigkeit.
+
+<sup>2</sup> Die Kommission ist in allen Belangen des Denkmal- und des Heimatschutzes einsprache- und beschwerdeberechtigt.
+
 ### § 15 Kantonale Fachstelle <a id="art-15"></a>
 
-Über den Zugang zu Kulturdenkmälern, die in das Inventar aufgenommen sind
-
-<sup>1</sup> Die kantonale Fachstelle ist im Rahmen der kantonalen Verwaltungstätigkeit und das Recht der Öffentlichkeit zu deren Besichtigung kann die kantonale Fachzuständig für die Belange des Denkmal- und des Heimatschutzes. stelle mit den Berechtigten Vereinbarungen abschliessen.
+<sup>1</sup> Die kantonale Fachstelle ist im Rahmen der kantonalen Verwaltungstätigkeit zuständig für die Belange des Denkmal- und des Heimatschutzes.
 
 <sup>2</sup> Sie besorgt das Sekretariat der Kommission.
 
-<sup>3</sup> Sie arbeitet mit den privaten Heimatschutzorganisationen zusammen, insbeson-
+<sup>3</sup> Sie arbeitet mit den privaten Heimatschutzorganisationen zusammen, insbesondere informiert sie diese über Vorhaben von allgemeiner Bedeutung.
 
-## D. Beiträge
+### § 16 Verfügungen, Zuständigkeit <a id="art-16"></a>
 
-69 - 1.9.2002 5 6
+<sup>1</sup> Die zuständige Direktion erlässt die Verfügungen und erteilt die Bewilligungen, die sich auf dieses Gesetz abstützen, soweit es nichts anderes bestimmt.
 
-dere informiert sie diese über Vorhaben von allgemeiner Bedeutung. men haben keine aufschiebende Wirkung.
+<sup>2</sup> Der Regierungsrat kann die Zuständigkeit für bestimmte Sachbereiche an eine Dienststelle oder an die kantonale Fachstelle delegieren.
 
-### § 16 Verfügungen, Zuständigkeit § 20 Nachführung des Inventars der geschützten Kulturdenkmäler <a id="art-16"></a>
-
-<sup>1</sup> Die zuständige Direktion erlässt die Verfügungen und erteilt die Bewilligungen, <sup>1</sup> Das Inventar der geschützten Kulturdenkmäler ist laufend nachzuführen und den die sich auf dieses Gesetz abstützen, soweit es nichts anderes bestimmt. veränderten Verhältnissen anzupassen.
-
-<sup>2</sup> Der Regierungsrat kann die Zuständigkeit für bestimmte Sachbereiche an eine <sup>2</sup> Der Regierungsrat kann nach Anhören der Kommission ein geschütztes Kultur- Dienststelle oder an die kantonale Fachstelle delegieren. denkmal aus dem Inventar streichen, wenn die Gründe, die zur Aufnahme in das Inventar führten, nicht mehr gegeben sind, oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen. Der Streichungsbeschluss ist im Amtsblatt
-
-## F. Vollzug
-
-zu veröffentlichen.
+## 6 Vollzug
 
 ### § 17 Verfahren <a id="art-17"></a>
 
-### § 21 Aufsicht <a id="art-21"></a>
+<sup>1</sup> Die Aufnahme von Kulturdenkmälern in das Inventar ist im Amtsblatt zu veröffentlichen. Der Beschluss über die Aufnahme ist den betroffenen Einwohnergemeinden und Eigentümern oder Eigentümerinnen schriftlich zu eröffnen.
 
-<sup>1</sup> Die Aufnahme von Kulturdenkmälern in das Inventar ist im Amtsblatt zu veröf- Der Gemeinderat und die kantonale Fachstelle wachen über die geschützten Kulfentlichen. Der Beschluss über die Aufnahme ist den betroffenen Einwohnergeturdenkmäler. meinden und Eigentümern oder Eigentümerinnen schriftlich zu eröffnen.
+<sup>2</sup> Gegen Beschlüsse auf Aufnahme in das Inventar steht den Betroffenen die Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) offen. Das Kantonsgericht ist in seiner Beurteilung frei. Die Beschwerde hat keine aufschiebende Wirkung.
 
-<sup>2</sup> Gegen Beschlüsse auf Aufnahme in das Inventar steht den Betroffenen die
+### § 18 Anmerkung im Grundbuch[^art_17-1] <a id="art-18"></a>
 
-### § 22 Wiederherstellungspflicht <a id="art-22"></a>
+<sup>1</sup> Für Grundstücke, auf denen sich geschützte Kulturdenkmäler befinden, ist gemäss Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öffentlichrechtliche Eigentumsbeschränkung «geschütztes Kulturdenkmal» anzumerken.
 
-Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) offen. Das Kantonsgericht ist in seiner Beurteilung frei. Die Beschwerde hat <sup>1</sup> Wer geschützte Kulturdenkmäler beeinträchtigt oder zerstört, ist zur Wiederherkeine aufschiebende Wirkung.<sup>1</sup> stellung des rechtmässigen Zustandes verpflichtet.
+<sup>2</sup> Die kantonale Fachstelle veranlasst Eintragung und Löschung solcher Anmerkungen.
 
-<sup>2</sup> Der Regierungsrat legt die konkreten Massnahmen auf Antrag der kantonalen
+<sup>3</sup> Das Grundbuchamt teilt Handänderungen an Grundstücken, für die eine solche Anmerkung eingetragen ist, der kantonalen Fachstelle mit.
 
-### § 18<sup>2</sup> <a id="art-18"></a>
-
-Anmerkung im Grundbuch Fachstelle fest. Er kann diese Massnahmen auf Kosten der Verursacher vornehmen lassen, sofern diese den Aufforderungen nicht nachkommen.
-
-<sup>1</sup> Für Grundstücke, auf denen sich geschützte Kulturdenkmäler befinden, ist gemäss Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öff-
-
-| entlichrechtliche Eigentumsbeschränkung "geschütztes Kulturdenkmal" anzu- | § 23 | Ersatzvornahme |
-|---|---|---|
-
-merken.
-
-<sup>1</sup> Unterlässt ein Eigentümer oder eine Eigentümerin bzw. ein Benutzer oder eine
-
-<sup>2</sup> Die kantonale Fachstelle veranlasst Eintragung und Löschung solcher Anmer- Benutzerin die für das Erreichen des Schutzzieles notwendige Pflege, Instandhalkungen. tung oder Instandsetzung eines geschützten Kulturdenkmales, kann der Regierungsrat die Ausführung der entsprechenden Massnahme durch Dritte anordnen.
-
-<sup>3</sup> Das Grundbuchamt teilt Handänderungen an Grundstücken, für die eine solche Anmerkung eingetragen ist, der kantonalen Fachstelle mit. <sup>2</sup> Die Kosten für die Ersatzvornahme können den Pflichtigen überbunden werden.
+[^art_17-1]: Vom Bundesrat genehmigt am 9. November 1993.
 
 ### § 19 Provisorische Rettungs- und Schutzmassnahmen <a id="art-19"></a>
 
+<sup>1</sup> Die kantonale Fachstelle kann für gefährdete schützenswerte Kulturdenkmäler provisorische Rettungs- und Schutzmassnahmen verfügen, wie Veränderungs- und Beseitigungsverbote und die provisorische Eintragung im Inventar.
+
+<sup>2</sup> Provisorische Rettungs- und Schutzmassnahmen sind innert 2 Monaten durch die Kommission zu genehmigen. Sie fallen ein Jahr nach ihrer Genehmigung dahin. In Ausnahmefällen kann sie der Regierungsrat um ein Jahr verlängern.
+
+<sup>3</sup> Beschwerden gegen genehmigte provisorische Rettungs- und Schutzmassnahmen haben keine aufschiebende Wirkung.
+
+### § 20 Nachführung des Inventars der geschützten Kulturdenkmäler <a id="art-20"></a>
+
+<sup>1</sup> Das Inventar der geschützten Kulturdenkmäler ist laufend nachzuführen und den veränderten Verhältnissen anzupassen.
+
+<sup>2</sup> Der Regierungsrat kann nach Anhören der Kommission ein geschütztes Kulturdenkmal aus dem Inventar streichen, wenn die Gründe, die zur Aufnahme in das Inventar führten, nicht mehr gegeben sind, oder wenn überwiegende Gründe des öffentlichen Interesses dies verlangen. Der Streichungsbeschluss ist im Amtsblatt zu veröffentlichen.
+
+### § 21 Aufsicht <a id="art-21"></a>
+
+<sup>1</sup> Der Gemeinderat und die kantonale Fachstelle wachen über die geschützten Kulturdenkmäler.
+
+### § 22 Wiederherstellungspflicht <a id="art-22"></a>
+
+<sup>1</sup> Wer geschützte Kulturdenkmäler beeinträchtigt oder zerstört, ist zur Wiederherstellung des rechtmässigen Zustandes verpflichtet.
+
+<sup>2</sup> Der Regierungsrat legt die konkreten Massnahmen auf Antrag der kantonalen Fachstelle fest. Er kann diese Massnahmen auf Kosten der Verursacher vornehmen lassen, sofern diese den Aufforderungen nicht nachkommen.
+
+### § 23 Ersatzvornahme <a id="art-23"></a>
+
+<sup>1</sup> Unterlässt ein Eigentümer oder eine Eigentümerin bzw. ein Benutzer oder eine Benutzerin die für das Erreichen des Schutzzieles notwendige Pflege, Instandhaltung oder Instandsetzung eines geschützten Kulturdenkmales, kann der Regierungsrat die Ausführung der entsprechenden Massnahme durch Dritte anordnen.
+
+<sup>2</sup> Die Kosten für die Ersatzvornahme können den Pflichtigen überbunden werden.
+
 ### § 24 Enteignung, Entschädigungspflicht <a id="art-24"></a>
 
-<sup>1</sup> Die kantonale Fachstelle kann für gefährdete schützenswerte Kulturdenkmäler
-
-<sup>1</sup> Die Enteignung von geschützten Kulturdenkmälern ist zulässig, soweit das provisorische Rettungs- und Schutzmassnahmen verfügen, wie Veränderungs- Schutzziel anderweitig nicht erreicht werden kann. und Beseitigungsverbote und die provisorische Eintragung im Inventar.
+<sup>1</sup> Die Enteignung von geschützten Kulturdenkmälern ist zulässig, soweit das Schutzziel anderweitig nicht erreicht werden kann.
 
 <sup>2</sup> Die Enteignung erfolgt zugunsten des Kantons.
 
-<sup>2</sup> Provisorische Rettungs- und Schutzmassnahmen sind innert zweier Monate
+<sup>3</sup> Enteignungen und enteignungsähnliche Eingriffe in das Eigentum sind nach den Grundsätzen des Enteignungsrechtes voll zu entschädigen. Der Landrat erteilt das Enteignungsrecht. Der Regierungsrat entscheidet über streitig gebliebene Einsprachen. Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes vom 19. Juni 1950[^art_24-1] über die Enteignung.
 
-<sup>3</sup> Enteignungen und enteignungsähnliche Eingriffe in das Eigentum sind nach den durch die Kommission zu genehmigen. Sie fallen ein Jahr nach ihrer Genehmi- Grundsätzen des Enteignungsrechtes voll zu entschädigen. Der Landrat erteilt gung dahin. In Ausnahmefällen kann sie der Regierungsrat um ein Jahr verdas Enteignungsrecht. Der Regierungsrat entscheidet über streitig gebliebene längern. Einsprachen. Im übrigen richtet sich das Verfahren nach den Bestimmungen des
+[^art_24-1]: GS 20.169, SGS 410
 
-<sup>3</sup> Beschwerden gegen genehmigte provisorische Rettungs- und Schutzmassnah- Gesetzes vom 19. Juni 1950<sup>1</sup> über die Enteignung.
-
-Fassung vom 22. Februar 2001 (GS 34.212), in Kraft seit 1. April 2002. Vom Bundesrat genehmigt am 9. November 1993. <sup>GS 20.169, SGS 410</sup>
-
-69 - 1.9.2002 7
-
-## G. Einsprachen und Beschwerden der Heimatschutzorganisationen
+## 7 Einsprachen und Beschwerden der Heimatschutzorganisationen
 
 ### § 25 Legitimation <a id="art-25"></a>
 
-Kantonale Heimatschutzorganisationen sind in den Belangen des Denkmal- und Heimatschutzes einsprache- und beschwerdeberechtigt, sofern sie seit mindestens 5 Jahren als juristische Person bestehen.
+<sup>1</sup> Kantonale Heimatschutzorganisationen sind in den Belangen des Denkmal- und Heimatschutzes einsprache- und beschwerdeberechtigt, sofern sie seit mindestens 5 Jahren als juristische Person bestehen.
 
-## H. Strafbestimmung
+## 8 Strafbestimmung
 
 ### § 26 Übertretungen <a id="art-26"></a>
 
-<sup>1</sup> Wer Bestimmungen dieses Gesetzes oder gestützt darauf erlassene Vorschriften und Anordnungen übertritt, wird mit Haft oder mit Busse bis zu 100'000 Fr. bestraft.
+<sup>1</sup> Wer Bestimmungen dieses Gesetzes oder der gestützt darauf erlassenen Vorschriften und Anordnungen übertritt, wird mit Busse bestraft.
 
-<sup>2</sup> Handelt der Täter oder die Täterin fahrlässig, ist die Strafe Busse.
+<sup>2</sup> In schweren Fällen kann die Busse auf 100'000 Fr. erhöht werden.
 
-## I. Schlussbestimmungen
+## 9 Schlussbestimmungen
 
 ### § 27 Aufhebung bisherigen Rechts <a id="art-27"></a>
 
-§ 97 des Gesetzes vom 30. Mai 1911<sup>1</sup> über die Einführung des Zivilgesetzbuches wird aufgehoben.
+<sup>1</sup> § 97 des Gesetzes vom 30. Mai 1911[^art_27-1] über die Einführung des Zivilgesetzbuches wird aufgehoben.
+
+[^art_27-1]: GS 16.104, SGS 211
 
 ### § 28 Inkrafttreten <a id="art-28"></a>
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.<sup>2</sup>
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.[^art_28-1]
 
-GS 16.104, SGS 211 Vom Regierungsrat am 13. Oktober 1992 auf den 1. Januar 1993 in Kraft gesetzt.
+[^art_28-1]: Vom Regierungsrat am 13. Oktober 1992 auf den 1. Januar 1993 in Kraft gesetzt.
 
-69 - 1.9.2002
+GS 31.132
+
+## Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/457)
