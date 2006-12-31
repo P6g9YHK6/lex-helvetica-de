@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 41](https://img.shields.io/badge/Erlasse-41-A3261F)
+![Erlasse: 42](https://img.shields.io/badge/Erlasse-42-A3261F)
 
 ## Bereiche
 
@@ -14,4 +14,5 @@
 | [65](65%20Hundesteuer%2C%20direkte%20Bundessteuer/) | Hundesteuer, direkte Bundessteuer | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="65%20Hundesteuer%2C%20direkte%20Bundessteuer/652.100%20Reglement%20betreffend%20die%20Erhebung%20der%20Hundesteuer.md">652.100</a> Reglement betreffend die Erhebung der Hundesteuer<br>📄 <a href="65%20Hundesteuer%2C%20direkte%20Bundessteuer/658.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20direkte%20Bundessteuer%20%28AGDBG%29.md">658.1</a> Ausführungsgesetz zum Bundesgesetz über die direkte Bundessteuer</details> |
 | [66](66%20Wehrpflichtersatz/) | Wehrpflichtersatz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="66%20Wehrpflichtersatz/660.1%20Ausf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20den%20Wehrpflichtersatz%20%28AGWPEG%29.md">660.1</a> Ausführungsgesetz zum Bundesgesetz über den Wehrpflichtersatz</details> |
 | [67](67%20Steuerabkommen/) | Steuerabkommen | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="67%20Steuerabkommen/671.1%20Konkordat%20zwischen%20den%20Kantonen%20der%20Schweizerischen%20Eidgenossenschaft%20%C3%BCber%20den%20Ausschluss%E2%80%A6.md">671.1</a> Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen</details> |
+| [68](68%20Alkohol/) | Alkohol | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="68%20Alkohol/681.105%20Richtlinie%20f%C3%BCr%20die%20Verleihung%20des%20kantonalen%20Preises%20Alkoholzehntel%20des%20Staates%20Wallis.md">681.105</a> Richtlinie für die Verleihung des kantonalen Preises &quot;Alkoholzehntel&quot; des Staates Wallis</details> |
 | [69](69%20Salz/) | Salz | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="69%20Salz/691.1%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Salzverkauf%20in%20der%20Schweiz.md">691.1</a> Interkantonale Vereinbarung über den Salzverkauf in der Schweiz</details> |
