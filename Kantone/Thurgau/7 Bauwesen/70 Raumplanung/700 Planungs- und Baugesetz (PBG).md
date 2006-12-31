@@ -4,7 +4,7 @@ nr: "700"
 title: "Planungs- und Baugesetz"
 short: "PBG"
 link: "https://www.rechtsbuch.tg.ch/app/de/texts_of_law/700"
-version_date: "2002-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2011-12-21"
 in_force_since: "2002-04-01"
@@ -43,15 +43,15 @@ Die Ortsplanung obliegt der Ortsgemeinde; vorbehalten bleiben die §§ 15 und 16
 
 Zur Wahrnehmung regionaler Aufgaben schliessen sich die Gemeinden zu Regionalplanungsgruppen zusammen.
 
+1\) Vom Bund genehmigt am 28. Mai 1996, in Kraft gesetzt auf den 1. April 1996.
+
+1/2007 1
+
 ### Kanton
 
 #### § 4 <a id="art-4"></a>
 
 Die übergeordnete Richtplanung ist Sache des Kantons. Zu diesem Zweck erarbeitet er in Zusammenarbeit mit den Regionalplanungsgruppen Grundlagen wie Leitbilder, Konzepte und Inventare.
-
-1\) Vom Bund genehmigt am 28. Mai 1996, in Kraft gesetzt auf den 1. April 1996.
-
-1
 
 ## C. Organisatorische Zuständigkeit
 
@@ -69,9 +69,16 @@ Die übergeordnete Richtplanung ist Sache des Kantons. Zu diesem Zweck erarbeite
 
 ### Kanton
 
+### 1/2007
+
 #### § 6 <a id="art-6"></a>
 
 Der Regierungsrat erlässt den kantonalen Richtplan. Dieser bedarf der Genehmigung durch den Grossen Rat.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+- 2) 131.1
+
+2
 
 ## II. Planung
 
@@ -84,11 +91,6 @@ Der Regierungsrat erlässt den kantonalen Richtplan. Dieser bedarf der Genehmigu
 ##### § 7 <a id="art-7"></a>
 
 <sup>1</sup> Die Ortsplanung umfasst Richtplan, Zonenplan und Baureglement.
-
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-- 2) 131.1
-
-2
 
 <sup>2</sup> Baureglement, Zonenplan, Baulinien- und Gestaltungspläne sowie die zugehörigen Vorschriften bilden die kommunale Bau- und Nutzungsordnung. Diese ist von Zeit zu Zeit zu überprüfen und bei erheblich veränderten Verhältnissen anzupassen.
 
@@ -116,6 +118,10 @@ Pläne samt zugehörigen Vorschriften können vor der Planauflage, Reglemente vo
 
 Der Regierungsrat kann Vorschriften über den elektronischen Austausch von Plänen und Unterlagen zwischen den Gemeinden und dem Kanton erlassen. Der Kanton bestimmt die zulässigen Datenformate.
 
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 3
+
 ### 2. Richtplan
 
 #### Inhalt, Rechtsnatur
@@ -125,10 +131,6 @@ Der Regierungsrat kann Vorschriften über den elektronischen Austausch von Plän
 <sup>1</sup> Richtpläne koordinieren die raumwirksamen Tätigkeiten. Sie legen als Planungsziel insbesondere die künftige Nutzung des Gemeindegebietes sowie die vorgesehene Erschliessung fest.
 
 <sup>2</sup> Die Richtpläne sind Grundlage für die übrigen Planungsmassnahmen der Gemeinde. Sie sind behördenverbindlich und haben keine eigentumsbeschränkende Wirkung.
-
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-3
 
 #### Erlass
 
@@ -141,6 +143,8 @@ Der Regierungsrat kann Vorschriften über den elektronischen Austausch von Plän
 ### 3. Baureglement
 
 #### Inhalt
+
+#### 1/2007
 
 ##### § 12 <a id="art-12"></a>
 
@@ -158,16 +162,17 @@ Der Regierungsrat kann Vorschriften über den elektronischen Austausch von Plän
 - 08. Bauweise;
 - 09. Gestaltung und Einordnung von Bauten und Anlagen;
 - 10. Umgebungsgestaltung;
-- 11. Schutz wertvoller Natur- und Kulturobjekte;
-- 12. technische Anforderungen;
-- 13. Spiel- und Abstellplätze.
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+4 11. Schutz wertvoller Natur- und Kulturobjekte;
+
+<sup>12.</sup> technische Anforderungen;
+
+<sup>13.</sup> Spiel- und Abstellplätze.
 
 <sup>3</sup> Der Regierungsrat umschreibt die einschlägigen Begriffe und legt einheitliche Messweisen fest.
 
-- 1)<sup>4</sup> Das Baureglement bedarf der Genehmigung durch das Departement.
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-4
+1)<sup>4</sup> Das Baureglement bedarf der Genehmigung durch das Departement.
 
 ### 4. Zonen
 
@@ -198,6 +203,10 @@ Die Gemeinde scheidet im Zonenplan Bau- und Nichtbaugebiete aus. Diesen können 
 - e. Naturschutzzonen.
 - f.<sup>1)</sup> Landwirtschaftszonen für besondere Nutzungen gemäss Artikel 16a Absatz 3 des Bundesgesetzes über die Raumplanung<sup>2)</sup>.
 
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 2) SR 700
+
+1/2007 5
+
 #### Überlagernde Zonen
 
 ##### § 14 <a id="art-14"></a>
@@ -209,10 +218,6 @@ Die Nutzungszonen nach § 13 können überlagert werden insbesondere durch Schut
 ##### § 15 <a id="art-15"></a>
 
 <sup>1</sup> Für Abfallanlagen gemäss kantonalem Richtplan kann das Departement im notwendigen Umfang Nutzungszonen ausscheiden. Zulässig sind nur Bauten und Anlagen, die der im Richtplan bezeichneten Nutzung dienen oder dazu in einem funktionalen Zusammenhang stehen.
-
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 2) SR 700
-
-5
 
 <sup>2</sup> Mit den Nutzungszonen werden Zweck, Lage, Grösse, Erschliessung und wo nötig die Grenz- und Gebäudeabstände sowie die Gestaltung der Bauten und Anlagen festgelegt. Die Nutzungspläne enthalten das Gesamtkonzept der Abfallanlage mit den Vorschriften über deren Betrieb sowie über die allfällige Wiederherstellung und Neugestaltung des Geländes.
 
@@ -226,11 +231,15 @@ Die Nutzungszonen nach § 13 können überlagert werden insbesondere durch Schut
 
 #### Weitere kantonale Nutzungszonen
 
+#### 1/2007
+
 ##### § 16 <a id="art-16"></a>
 
 <sup>1</sup> Das Departement kann weitere Nutzungszonen ausscheiden, sofern diese im kantonalen Richtplan festgesetzt und als kantonale Nutzungszonen vorgemerkt sind.
 
 <sup>2</sup> § 15 gilt sinngemäss.
+
+6
 
 ### 5. Baulinienplan
 
@@ -240,17 +249,21 @@ Die Nutzungszonen nach § 13 können überlagert werden insbesondere durch Schut
 
 <sup>1</sup> Die Gemeindebehörde kann insbesondere in folgenden Fällen Baulinien festlegen:
 
-- 1. zur Sicherung von Strassen, Wegen, Plätzen, Geleisen oder Leitungen;
-- 2. zur Gestaltung von Ortsbildern, Quartieren oder Aussenräumen;
-- 3. zur Freihaltung von Arealen für öffentliche Bauten und Anlagen;
-- 4. für unterirdische Bauten oder einzelne Stockwerke;
-- 5. zur Sicherung des Raumes bei Arkaden, Durchgängen, Unter- oder Überführungen;
-- 6. entlang von Gewässern, Wald oder Ufergehölzen;
-- 7. zum Schutz von Personen und Sachen gegen schädliche oder lästige Einwirkungen.
+<sup>1.</sup> zur Sicherung von Strassen, Wegen, Plätzen, Geleisen oder Leitungen;
+
+<sup>2.</sup> zur Gestaltung von Ortsbildern, Quartieren oder Aussenräumen;
+
+<sup>3.</sup> zur Freihaltung von Arealen für öffentliche Bauten und Anlagen;
+
+<sup>4.</sup> für unterirdische Bauten oder einzelne Stockwerke;
+
+<sup>5.</sup> zur Sicherung des Raumes bei Arkaden, Durchgängen, Unter- oder Überführungen;
+
+<sup>6.</sup> entlang von Gewässern, Wald oder Ufergehölzen;
+
+<sup>7.</sup> zum Schutz von Personen und Sachen gegen schädliche oder lästige Einwirkungen.
 
 <sup>2</sup> Baulinien bestimmen die Grenzen, bis zu denen Bauten und Anlagen erstellt werden dürfen. Vorbehalten bleiben besondere Vorschriften der kommunalen Bau- und Nutzungsordnung.
-
-6
 
 ### 6. Gestaltungsplan
 
@@ -278,15 +291,13 @@ Der Gestaltungsplan dient der architektonisch guten, auf die bauliche und landsc
 
 <sup>06.</sup> Grünflächen, Bepflanzungen, Ruhe-, Spiel- oder Abstellplätze sowie Garagen;
 
-<sup>07.</sup> technische und funktionelle Anforderungen;
+<sup>07.</sup> technische und funktionelle Anforderungen; 0
 
-<sup>08.</sup> Massnahmen zum Schutz von Kultur- oder Naturobjekten;
+1/2007 7 8. Massnahmen zum Schutz von Kultur- oder Naturobjekten;
 
-<sup>09.</sup> bauliche und gestalterische Massnahmen zur Bekämpfung von Emissionen oder Immissionen;
-
-<sup>10.</sup> Massnahmen zur sparsamen Nutzung oder Verteilung der Energie;
-
-<sup>11.</sup> die Folgegestaltung bei Abbau- oder Deponiezonen.
+- 09. bauliche und gestalterische Massnahmen zur Bekämpfung von Emissionen oder Immissionen;
+- 10. Massnahmen zur sparsamen Nutzung oder Verteilung der Energie;
+- 11. die Folgegestaltung bei Abbau- oder Deponiezonen.
 
 <sup>2</sup> Von der Regelbauweise oder den Vorschriften über den Wald- oder Gewässerabstand kann abgewichen werden, wenn dadurch gesamthaft ein besseres architektonisches und ortsbauliches Ergebnis erzielt wird und dieses im öffentlichen Interesse liegt. Die zonengemässe Nutzungsart darf nicht geändert werden. Ausserhalb des Gestaltungsplangebietes gelegene Grundstücke dürfen nicht anders als nach den für die Zone des Gestaltungsplanareals geltenden Vorschriften der Regelbauweise betroffen werden.
 
@@ -295,8 +306,6 @@ Der Gestaltungsplan dient der architektonisch guten, auf die bauliche und landsc
 ##### § 20 <a id="art-20"></a>
 
 Der Gestaltungsplan hat eine Kostenschätzung für die vorgesehenen Erschliessungsanlagen zu enthalten, sofern der Detaillierungsgrad der Erschliessung es zulässt.
-
-7
 
 #### Erlass, Antragsrecht
 
@@ -308,11 +317,17 @@ Der Gestaltungsplan hat eine Kostenschätzung für die vorgesehenen Erschliessun
 
 #### Einleitungsbeschluss
 
+#### 1/2007
+
 ##### § 22<sup>1)</sup> <a id="art-22"></a>
 
 <sup>1</sup> Zur Festlegung der in ein Gestaltungsplanverfahren einbezogenen Grundstücke kann die Gemeindebehörde vorgängig einen Einleitungsbeschluss fassen.
 
 <sup>2</sup> Der Beschluss ist den Eigentümern der einbezogenen und angrenzenden Grundstücke schriftlich mitzuteilen. Im Übrigen gelten die §§ 29 bis 31 sinngemäss.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+8
 
 ##### § 23<sup>1)</sup> <a id="art-23"></a>
 
@@ -340,10 +355,6 @@ Die Gemeindebehörde kann die Grundeigentümer je nach Interessenlage und Fläch
 
 <sup>1</sup> Die Festlegung der Planungszone und die Verlängerung ihrer Geltungsdauer richten sich nach den Bestimmungen des Planauflageverfahrens.
 
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-8
-
 <sup>2</sup> In der Veröffentlichung, Bekanntmachung und Mitteilung sind zusätzlich die Geltungsdauer sowie das planerische Ziel anzugeben.
 
 <sup>3</sup> Die Planungszone wird mit der Veröffentlichung im kantonalen Amtsblatt wirksam.
@@ -353,6 +364,10 @@ Die Gemeindebehörde kann die Grundeigentümer je nach Interessenlage und Fläch
 ##### § 27 <a id="art-27"></a>
 
 Innerhalb der Planungszone werden neue Bauten und Anlagen nur bewilligt, wenn sie die vorgesehene Planung nicht erschweren oder beeinträchtigen. Die Ausführung bewilligter Bauten und Anlagen ist gestattet.
+
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 9
 
 #### Ende
 
@@ -378,13 +393,15 @@ Innerhalb der Planungszone werden neue Bauten und Anlagen nur bewilligt, wenn si
 
 <sup>1</sup> Die Auflage ist im kantonalen Amtsblatt zu veröffentlichen, in der Gemeinde öffentlich bekanntzumachen und den betroffenen Grundeigentümern, die in der Gemeinde keinen Wohnsitz oder Sitz haben, schriftlich mitzuteilen, soweit Namen und Adresse bekannt sind.
 
-<sup>2</sup> Veröffentlichung, Bekanntmachung und Mitteilung enthalten 1. den Namen der Gemeinde, in welcher der Plan aufgelegt wird, die Art des aufgelegten Plans und das vom Plan betroffene Gebiet, 2. den Ort, den Beginn und das Ende der Auflage, 3. den Hinweis auf das Recht zur Einsprache während der Auflagefrist.
+<sup>2</sup> Veröffentlichung, Bekanntmachung und Mitteilung enthalten
 
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-9
+- 1. den Namen der Gemeinde, in welcher der Plan aufgelegt wird, die Art des aufgelegten Plans und das vom Plan betroffene Gebiet,
+- 2. den Ort, den Beginn und das Ende der Auflage,
+- 3. den Hinweis auf das Recht zur Einsprache während der Auflagefrist.
 
 #### Einsprache
+
+#### 1/2007
 
 ##### § 31 <a id="art-31"></a>
 
@@ -393,6 +410,10 @@ Innerhalb der Planungszone werden neue Bauten und Anlagen nur bewilligt, wenn si
 <sup>2</sup> Die Gemeindebehörde entscheidet über die Einsprache.
 
 <sup>3</sup> Die Einsprache ist direkt beim Departement zu erheben, wenn dieses anstelle einer Gemeinde Planungsmassnahmen trifft.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+10
 
 <sup>4</sup> Bewirkt die Gutheissung von Einsprachen erhebliche Änderungen des aufgelegten Planes, ist das Auflageverfahren zu wiederholen. Sind nur einzelne kleine Grundstücke betroffen und werden Nutzungsart und -intensität nicht verändert, kann nach § 29 Absatz 2 verfahren werden.
 
@@ -422,9 +443,9 @@ Zonen-, Gestaltungs- und Baulinienpläne sowie die zugehörigen Vorschriften bed
 
 <sup>3</sup> Die Entwürfe des Richtplans sind öffentlich bekanntzumachen. Es ist Gelegenheit zu bieten, sich zu den Entwürfen zu äussern. Die Behörde hat zu den Einwendungen Stellung zu nehmen.
 
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 
-10
+1/2007 11
 
 ## III. Erschliessung
 
@@ -436,7 +457,9 @@ Zonen-, Gestaltungs- und Baulinienpläne sowie die zugehörigen Vorschriften bed
 
 <sup>1</sup> Die Gemeinde ist verantwortlich für die zeit- und sachgerechte Erschliessung des Baugebietes.
 
-<sup>2</sup> Die Erschliessung umfasst Verkehrsanlagen sowie Werkleitungen für die Wasser- und Energieversorgung oder für die Abwasserbeseitigung und zugehörige zentrale Anlagen. 1)<sup>3</sup> ...
+<sup>2</sup> Die Erschliessung umfasst Verkehrsanlagen sowie Werkleitungen für die Wasser- und Energieversorgung oder für die Abwasserbeseitigung und zugehörige zentrale Anlagen.
+
+- 1)<sup>3</sup> ...
 
 #### § 36<sup>1)</sup> <a id="art-36"></a>
 
@@ -458,13 +481,15 @@ Baugebiete sind in der Regel im Rahmen eines Gestaltungsplanes zu erschliessen u
 
 ### Landumlegung
 
+### 1/2007
+
 #### § 39 <a id="art-39"></a>
 
 <sup>1</sup> Die Gemeindebehörde nimmt eine Landumlegung vor, wenn im wesentlichen nicht überbaute Gebiete wegen der Form oder der Grösse einzelner Grundstücke nicht zweckmässig überbaubar, erschliessbar oder zonengemäss nutzbar sind oder wenn ganz oder teilweise überbaute Gebiete nicht anders saniert oder verdichtet überbaut werden können.
 
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 
-11
+12
 
 <sup>2</sup> Die Landumlegung ist in der Regel mit einer Gestaltungsplanung zu verbinden. Die neuen Grundstücksgrenzen sind im Gestaltungsplan einzutragen.
 
@@ -496,9 +521,9 @@ Baugebiete sind in der Regel im Rahmen eines Gestaltungsplanes zu erschliessen u
 
 <sup>3</sup> Erfolgt die Neuzuteilung nach dem Verhältnis der Werte, hat jeder Eigentümer Anspruch auf anteilmässige Zuteilung eines dem eingeworfenen wertmässig möglichst entsprechenden Grundstücks, sofern der Zuteilungsanspruch für eine Bauparzelle ausreicht.
 
-<sup>4</sup> Für nicht in Fläche abgegoltene Minderwerte oder für andere durch die Landumlegung verursachte Vor- oder Nachteile erfolgt der Ausgleich in Geld.
+1/2007 13
 
-12
+<sup>4</sup> Für nicht in Fläche abgegoltene Minderwerte oder für andere durch die Landumlegung verursachte Vor- oder Nachteile erfolgt der Ausgleich in Geld.
 
 ### Schätzungskommission
 
@@ -528,17 +553,24 @@ Baugebiete sind in der Regel im Rahmen eines Gestaltungsplanes zu erschliessen u
 
 ### Kosten
 
+### 1/2007
+
 #### § 46 <a id="art-46"></a>
 
-<sup>1</sup> Zu Lasten des Unternehmens fallen 1. die Kosten des für öffentliche Zwecke beanspruchten Landes, 2. die Kostenbeiträge und Entschädigungen, 3. die Kosten der Lastenbereinigung, 4. die Kosten des Verfahrens.
+<sup>1</sup> Zu Lasten des Unternehmens fallen
+
+- 1. die Kosten des für öffentliche Zwecke beanspruchten Landes,
+- 2. die Kostenbeiträge und Entschädigungen,
+- 3. die Kosten der Lastenbereinigung,
+- 4. die Kosten des Verfahrens.
+- 1) 640.1
+- 2) SR 210
+
+14
 
 <sup>2</sup> Die Aufwendungen sind auf die betroffenen Grundstücke entsprechend der Fläche oder dem Wert aufgrund der Neuzuteilung zu verlegen.
 
 <sup>3</sup> Die Enteignungskommission entscheidet über streitige Kostenbeiträge und Entschädigungen.
-
-1\) 640.1 2) SR 210
-
-13
 
 ## C. Finanzierung
 
@@ -568,6 +600,10 @@ Um die Abgaben gemäss den §§ 52 und 59 sicherzustellen, kann die Gemeindebeh�
 
 <sup>3</sup> Der Zinsfuss entspricht jenem der Thurgauer Kantonalbank für Darlehen an öffentlich-rechtliche Körperschaften.
 
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 15
+
 #### Stundung
 
 ##### § 50 <a id="art-50"></a>
@@ -575,10 +611,6 @@ Um die Abgaben gemäss den §§ 52 und 59 sicherzustellen, kann die Gemeindebeh�
 <sup>1</sup> Auf begründetes Gesuch kann die Gemeindebehörde Beitragspflichtigen eine Stundung bis zu acht Jahren gewähren, sofern es ihnen ohne erhebliche Beeinträchtigung ihrer wirtschaftlichen Lage nicht möglich ist, ihrer Verpflichtung sofort nachzukommen.
 
 <sup>2</sup> Bei einer Handänderung oder mit der Baubewilligung für das betreffende Grundstück fällt die Stundung dahin.
-
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-14
 
 <sup>3</sup> Gestundete Beiträge sind zu verzinsen und können auf Anmeldung der Gemeindebehörde im Grundbuch angemerkt werden. Der Zinsfuss richtet sich nach § 49 Absatz 3.
 
@@ -604,15 +636,19 @@ Um die Abgaben gemäss den §§ 52 und 59 sicherzustellen, kann die Gemeindebeh�
 
 #### Kostenverteiler
 
+#### 1/2007
+
 ##### § 53 <a id="art-53"></a>
 
-<sup>1</sup> Die Gemeindebehörde erstellt den Kostenverteiler. Dieser enthält 1. die Bezeichnung der Grundstücke, die durch das Werk erschlossen werden, 2. das Verzeichnis der Eigentümer, 3. die prozentuale Überwälzung der Gesamtkosten auf die Grundeigentümer, 4. die mutmassliche Höhe der gemäss Kostenvoranschlag zu erwartenden Beiträge.
+<sup>1</sup> Die Gemeindebehörde erstellt den Kostenverteiler. Dieser enthält
+
+- 1. die Bezeichnung der Grundstücke, die durch das Werk erschlossen werden,
+- 2. das Verzeichnis der Eigentümer,
+- 1) 640.1
+
+16 3. die prozentuale Überwälzung der Gesamtkosten auf die Grundeigentümer, 4. die mutmassliche Höhe der gemäss Kostenvoranschlag zu erwartenden Beiträge.
 
 <sup>2</sup> Wo für die Festsetzung der Beiträge feste Ansätze gelten, entfallen die Angaben gemäss den Ziffern 3 und 4.
-
-1\) 640.1
-
-15
 
 #### Eröffnung
 
@@ -644,22 +680,19 @@ Einsprachen gegen die Bauabrechnung oder den definitiven Kostenverteiler sind in
 
 ##### § 58 <a id="art-58"></a>
 
-- 1)<sup>1</sup> Die Gemeinde erhebt Anschlussgebühren für den Bau oder den Ausbau von Werkleitungen und zugehörigen zentralen Anlagen.
+1)<sup>1</sup> Die Gemeinde erhebt Anschlussgebühren für den Bau oder den Ausbau von Werkleitungen und zugehörigen zentralen Anlagen.
 
-<sup>2</sup> Für die Erneuerung, den Betrieb oder den Unterhalt von Werken und Anlagen können wiederkehrende Gebühren erhoben werden.
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 
-- 1)<sup>3</sup> Die Finanzierung von Abwasseranlagen richtet sich nach den §§ 10 bis 12 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer<sup>2)</sup>.
+1/2007 17 1)<sup>2</sup> Für die Erneuerung, den Betrieb oder den Unterhalt von Werken und Anlagen können wiederkehrende Gebühren erhoben werden. Die Festlegung der Tarife kann an die Gemeindebehörde delegiert werden.
+
+- 2)<sup>3</sup> Die Finanzierung von Abwasseranlagen richtet sich nach den §§ 10 bis 12 des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer<sup>3)</sup>.
 
 #### Anspruch
 
 ##### § 59 <a id="art-59"></a>
 
 <sup>1</sup> Der Anspruch auf Anschlussgebühren entsteht spätestens im Zeitpunkt des Anschlusses an das Werk.
-
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-- 2) 814.20
-
-16
 
 <sup>2</sup> Bei ergänzenden Anschlussgebühren entsteht der Anspruch mit der Fertigstellung der erweiterten Anlagen.
 
@@ -671,13 +704,25 @@ Einsprachen gegen die Bauabrechnung oder den definitiven Kostenverteiler sind in
 
 #### § 60 <a id="art-60"></a>
 
-Neubauten dürfen nur auf baureifen Grundstücken erstellt werden. Ein Grundstück ist baureif, 1. wenn es erschlossen ist, 2. wenn es nach Lage, Grösse, Form und Beschaffenheit für die zonengemässe Überbauung geeignet ist und eine allenfalls nötige Landumlegung oder Grenzbereinigung nicht wesentlich erschwert wird, 3. wenn, wo nötig, ein Baulinien- oder Gestaltungsplan vorliegt. Einzelne Baubewilligungen können jedoch erteilt werden, sofern sie die Planung nicht präjudizieren.
+Neubauten dürfen nur auf baureifen Grundstücken erstellt werden. Ein Grundstück ist baureif,
+
+- 1. wenn es erschlossen ist,
+- 2. wenn es nach Lage, Grösse, Form und Beschaffenheit für die zonengemässe Überbauung geeignet ist und eine allenfalls nötige Landumlegung oder Grenzbereinigung nicht wesentlich erschwert wird,
+- 3. wenn, wo nötig, ein Baulinien- oder Gestaltungsplan vorliegt. Einzelne Baubewilligungen können jedoch erteilt werden, sofern sie die Planung nicht präjudizieren.
 
 ### Gestaltungsplanpflicht
+
+### 1/2007
 
 #### § 61 <a id="art-61"></a>
 
 Für Bauten und Anlagen mit erheblichen Auswirkungen auf Nutzungs- und Erschliessungsordnung, Umwelt oder Orts- und Landschaftsbild oder mit ausserordentlichen Gefahren für Benützer und Nachbarschaft gehört zur Baureife ein Gestaltungsplan.
+
+- 1) Fassung gemäss G vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007.
+- 2) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+- 3) 814.20
+
+18
 
 ## B. Anforderungen an Bauten und Anlagen
 
@@ -690,10 +735,6 @@ Für Bauten und Anlagen mit erheblichen Auswirkungen auf Nutzungs- und Erschlies
 #### § 62 <a id="art-62"></a>
 
 Der Abstand von Bauten und Anlagen gegenüber öffentlichen Verkehrsflächen richtet sich nach dem Gesetz über Strassen und Wege<sup>1)</sup>.
-
-1\) 725.1
-
-17
 
 ### Wald- und Ufergehölze
 
@@ -713,6 +754,10 @@ Ist die Lage von Bauten und Anlagen nicht durch besondere gesetzliche Vorschrift
 
 Der vorgeschriebene Grenzabstand kann mit schriftlicher Zustimmung des benachbarten Grundeigentümers und mit Bewilligung der Gemeindebehörde herabgesetzt werden. Eine solche Vereinbarung ist im Grundbuch anzumerken.
 
+1\) 725.1
+
+1/2007 19
+
 ## b. Äussere Gestaltung
 
 ### Schutz des Ortsbildes
@@ -731,10 +776,6 @@ Der vorgeschriebene Grenzabstand kann mit schriftlicher Zustimmung des benachbar
 
 Enthält die Bau- und Nutzungsordnung der Gemeinde keine besonderen Bestimmungen, sind Terrainveränderungen zulässig, sofern sie einer guten Umgebungsgestaltung dienen und dem Geländeverlauf in der Umgebung angepasst werden.
 
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-18
-
 ## c. Spielplätze
 
 ### Grundsatz
@@ -749,9 +790,16 @@ Enthält die Bau- und Nutzungsordnung der Gemeinde keine besonderen Bestimmungen
 
 ### Ersatzabgabe
 
+### 1/2007
+
 #### § 71 <a id="art-71"></a>
 
-<sup>1</sup> Ist die Anlage der erforderlichen Spielplätze nicht möglich, sinnvoll oder zumutbar, kann der Bauherr zur Leistung einer Ersatzabgabe verpflichtet werden. 1)<sup>2</sup> Die Gemeinde legt Voraussetzungen, Höhe und Verwendungszweck der Ersatzabgabe in einem Reglement fest.
+<sup>1</sup> Ist die Anlage der erforderlichen Spielplätze nicht möglich, sinnvoll oder zumutbar, kann der Bauherr zur Leistung einer Ersatzabgabe verpflichtet werden.
+
+- 1)<sup>2</sup> Die Gemeinde legt Voraussetzungen, Höhe und Verwendungszweck der Ersatzabgabe in einem Reglement fest.
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+20
 
 ## d. Abstellplätze, Kehrichtbeseitigung
 
@@ -769,10 +817,6 @@ Enthält die Bau- und Nutzungsordnung der Gemeinde keine besonderen Bestimmungen
 
 <sup>3.</sup> aus Gründen des Ortsbildschutzes.
 
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-19
-
 <sup>3</sup> Die Gemeindebehörde kann diese Pflicht im Einzelfall ganz oder teilweise aufheben, sofern wichtige öffentliche Interessen, namentlich des Umwelt- und Ortsbildschutzes oder der Verkehrssicherheit, entgegenstehen oder der Aufwand für die Erstellung der Abstellplätze unzumutbar ist.
 
 ### Ersatzabgabe
@@ -784,6 +828,10 @@ Enthält die Bau- und Nutzungsordnung der Gemeinde keine besonderen Bestimmungen
 <sup>2</sup> Eine Ersatzabgabe ist nicht geschuldet, wenn die Pflicht zur Erstellung von Abstellplätzen in der Bau- und Nutzungsordnung oder aufgrund wichtiger öffentlicher Interessen im Einzelfall aufgehoben wird.
 
 <sup>3</sup> Die Gemeinde legt Voraussetzungen, Höhe und Verwendungszweck der Ersatzabgabe in einem Reglement fest.
+
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 21
 
 ### Kehrichtbeseitigung
 
@@ -805,21 +853,26 @@ Bauten und Anlagen sind nach anerkannten Regeln der Baukunde zu erstellen und zu
 
 Bauten und Anlagen müssen den Anforderungen entsprechen, die zum Schutz der Gesundheit notwendig sind. Sie sind mit den erforderlichen Nebenräumen und sanitären Einrichtungen zu versehen.
 
-### Behinderte
+### Behindertengerechtes Bauen
 
-#### § 77 <a id="art-77"></a>
+#### § 77<sup>1)</sup> <a id="art-77"></a>
 
-Bauten und Anlagen mit erheblichem Publikumsverkehr sind in der Regel behindertengerecht zu gestalten.
+<sup>1</sup> Bauvorhaben sind im Verfahren nach den §§ 86 ff. auf ihre Übereinstimmung mit den Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen<sup>2)</sup> zu überprüfen.
 
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-20
+<sup>2</sup> Der Regierungsrat kann Richtlinien erlassen oder Richtlinien von Fachverbänden verbindlich erklären.
 
 ### Zerstörte Bauten
+
+### 1/2007
 
 #### § 78 <a id="art-78"></a>
 
 Ganz oder teilweise zerstörte Bauten und Anlagen sind zu beseitigen, wenn nicht innert angemessener Frist wieder aufgebaut oder neu erstellt wird.
+
+- 1) Fassung gemäss G vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007.
+- 2) SR 151.3
+
+22
 
 ### 2. Ausnahmen
 
@@ -851,11 +904,11 @@ Das Unterschreiten der Abstände gemäss den §§ 63 und 64 kann im Einzelfall m
 
 <sup>1</sup> Bestehende, rechtmässig erstellte Bauten und Anlagen, die den geltenden Vorschriften oder Plänen nicht entsprechen, dürfen zeitgemäss erneuert, umgebaut, erweitert oder in ihrem Zweck geändert werden, soweit dadurch der Widerspruch zum geltenden Recht nicht wesentlich verstärkt wird.
 
+<sup>2</sup> Diese Bauten und Anlagen sind bei Änderungen den geltenden Vorschriften so weit möglich, sinnvoll und zumutbar anzupassen.
+
 1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 
-21
-
-<sup>2</sup> Diese Bauten und Anlagen sind bei Änderungen den geltenden Vorschriften so weit möglich, sinnvoll und zumutbar anzupassen.
+1/2007 23
 
 ### Bauten und Anlagen ausserhalb der Bauzone
 
@@ -883,6 +936,8 @@ In das Baureglement, den Gestaltungs- oder Baulinienplan sowie für kantonale Nu
 
 ### Ablagerungsverbot
 
+### 1/2007
+
 #### § 85 <a id="art-85"></a>
 
 <sup>1</sup> Das Ablagern oder Stehenlassen von ausgedienten Fahrzeugen, Schrott oder dergleichen im Freien ist auf öffentlichem wie auf privatem Grund verboten.
@@ -893,7 +948,7 @@ In das Baureglement, den Gestaltungs- oder Baulinienplan sowie für kantonale Nu
 - 2) SR 700
 - 3) 913.1
 
-22
+24
 
 ## V. Bewilligungsverfahren
 
@@ -901,7 +956,9 @@ In das Baureglement, den Gestaltungs- oder Baulinienplan sowie für kantonale Nu
 
 #### § 86 <a id="art-86"></a>
 
-Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, Neu- oder Umbauten, Vor-, An-, Auf- oder Nebenbauten sowie insbesondere 1. provisorische Bauten und Anlagen, 2. Fahrnisbauten, 3. Zweckänderungen bewilligungspflichtiger Bauten und Anlagen, 4. bauliche Veränderungen von Fassaden oder Dachaufbauten, 5. der Abbruch von Gebäuden oder Gebäudeteilen, 6. eingreifende Terrainveränderungen, 7. der Abbau von Bodenschätzen, 8. Aussenantennen, 9. Reklameanlagen.
+Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, Neu- oder Umbauten, Vor-, An-, Auf- oder Nebenbauten sowie insbesondere
+
+1\. provisorische Bauten und Anlagen, 2. Fahrnisbauten, 3. Zweckänderungen bewilligungspflichtiger Bauten und Anlagen, 4. bauliche Veränderungen von Fassaden oder Dachaufbauten, 5. der Abbruch von Gebäuden oder Gebäudeteilen, 6. eingreifende Terrainveränderungen, 7. der Abbau von Bodenschätzen, 8. Aussenantennen, 9. Reklameanlagen.
 
 ### Baugesuch
 
@@ -929,13 +986,13 @@ Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, N
 
 <sup>3</sup> Den Anstössern wird die Auflage schriftlich mitgeteilt.
 
+1/2007 25
+
 ### Einspracheverfahren
 
 #### § 90 <a id="art-90"></a>
 
 <sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der Gemeindebehörde Einsprache erheben.
-
-23
 
 - 1)<sup>2</sup> Die Einsprachen sind zur Stellungnahme an den Bauherrn weiterzuleiten.
 
@@ -955,17 +1012,17 @@ Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, N
 
 ### Andere privatrechtliche Einsprachen
 
+### 1/2007
+
 #### § 92 <a id="art-92"></a>
 
 - 1)<sup>1</sup> Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher Natur ist und nicht den Tatbestand einer übermässigen Einwirkung im Sinn von Artikel 684 des Schweizerischen Zivilgesetzbuches<sup>2)</sup> betrifft, hat er innert 30 Tagen auf Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit der Zustellung des Entscheides, durch den das Bauvorhaben erstinstanzlich bewilligt wird, und wird durch die Gerichtsferien nicht verlängert.
-- 1)<sup>2</sup> Der Baustreit ist direkt beim Bezirksgericht am Ort der gelegenen Sache anhängig zu machen. Das Gericht orientiert die Gemeindebehörde über den Eingang der Klage.
-
-<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Absatz 1 und 2 schriftlich hinzuweisen.
-
 - 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
 - 2) SR 210
 
-24
+26 1)<sup>2</sup> Der Baustreit ist direkt beim Bezirksgericht am Ort der gelegenen Sache anhängig zu machen. Das Gericht orientiert die Gemeindebehörde über den Eingang der Klage.
+
+<sup>3</sup> Die Gemeindebehörde hat die Einsprecher auf die Vorschriften von Absatz 1 und 2 schriftlich hinzuweisen.
 
 ### Baubewilligung, Nebenbestimmungen
 
@@ -987,7 +1044,13 @@ Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, N
 
 #### § 95 <a id="art-95"></a>
 
-<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach Erledigung der privatrechtlichen Einsprachen begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen. 1)<sup>2</sup> Die Gemeindebehörde kann nach Ablauf der Einsprachefrist in Abwägung der beteiligten Interessen einen vorzeitigen Baubeginn bewilligen, sofern dadurch die Entscheidungsfreiheit in Einsprache- und Rechtsmittelverfahren nicht beeinträchtigt wird. Ein Rekurs gegen die Bewilligung des vorzeitigen Baubeginns hat keine aufschiebende Wirkung. Vorbehalten bleibt die Wiedererteilung durch die Rekursinstanz.
+<sup>1</sup> Das Bauvorhaben darf erst mit rechtskräftiger Baubewilligung und nach Erledigung der privatrechtlichen Einsprachen begonnen und nur nach Genehmigung der meldepflichtigen Bauvorgänge durch die Gemeindebehörde fortgesetzt werden. Es ist ohne erhebliche Verzögerung zu Ende zu führen.
+
+1)<sup>2</sup> Die Gemeindebehörde kann nach Ablauf der Einsprachefrist in Abwägung der beteiligten Interessen einen vorzeitigen Baubeginn bewilligen, sofern dadurch die Entscheidungsfreiheit in Einsprache- und Rechtsmittelverfahren nicht beeinträchtigt wird. Ein Rekurs gegen die Bewilligung des vorzeitigen Baubeginns hat keine aufschiebende Wirkung. Vorbehalten bleibt die Wiedererteilung durch die Rekursinstanz.
+
+1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 27
 
 #### § 96<sup>1)</sup> <a id="art-96"></a>
 
@@ -996,10 +1059,6 @@ Einer Bewilligung bedürfen alle ober- oder unterirdischen Bauten und Anlagen, N
 #### § 97<sup>1)</sup> <a id="art-97"></a>
 
 <sup>1</sup> Die Baubewilligung erlischt, wenn die Bauarbeiten nicht innert zwei Jahren seit Rechtskraft begonnen oder während mehr als einem Jahr unterbrochen werden. Die Gemeindebehörde kann eine längere Geltungsdauer festlegen.
-
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-25
 
 <sup>2</sup> Sie kann auf begründetes Gesuch erstmalige oder erstreckte Baubewilligungen im vereinfachten Verfahren jeweils bis zu einem Jahr verlängern.
 
@@ -1025,9 +1084,15 @@ Die Gemeindebehörde führt die Bauaufsicht. Der Regierungsrat bezeichnet die me
 
 ### Grundsatz
 
+### 1/2007
+
 #### § 100 <a id="art-100"></a>
 
 Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlassenen Pläne, Bauvorschriften oder Verfügungen verletzt, trifft die Gemeindebehörde die zur Herstellung des gesetzmässigen Zustandes erforderlichen Massnahmen.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+28
 
 ### Einstellung
 
@@ -1035,12 +1100,7 @@ Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlasse
 
 <sup>1</sup> Werden Arbeiten an Bauten und Anlagen widerrechtlich begonnen oder fortgesetzt, ordnet die Gemeindebehörde deren Einstellung an. Die Anordnung ist sofort vollstreckbar.
 
-<sup>2</sup> Kann der Mangel nicht durch eine nachträgliche Bewilligung behoben werden, hat die Gemeindebehörde dem Grundeigentümer oder Bauherrn eine angemessene Frist zur Beseitigung oder Anpassung der widerrechtlich erstellten Bauten und Anlagen anzusetzen und die Ersatzvornahme im Sinn von § 86 des Verwaltungsrechtspflegegesetzes<sup>2)</sup> anzudrohen.
-
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-- 2) 170.1
-
-26
+<sup>2</sup> Kann der Mangel nicht durch eine nachträgliche Bewilligung behoben werden, hat die Gemeindebehörde dem Grundeigentümer oder Bauherrn eine angemessene Frist zur Beseitigung oder Anpassung der widerrechtlich erstellten Bauten und Anlagen anzusetzen und die Ersatzvornahme im Sinn von § 86 des Verwaltungsrechtspflegegesetzes<sup>1)</sup> anzudrohen.
 
 ### Säumnis der Gemeinde
 
@@ -1062,6 +1122,10 @@ Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlasse
 
 <sup>3</sup> Die Verfolgungsverjährung beträgt drei Jahre.
 
+1\) 170.1
+
+1/2007 29
+
 ### Widerhandlungen in Geschäftsbetrieben
 
 #### § 104 <a id="art-104"></a>
@@ -1072,8 +1136,6 @@ Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlasse
 
 <sup>3</sup> Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, wird Absatz 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren angewendet.
 
-27
-
 ## C. Kosten
 
 ### Gebühren, Auslagen
@@ -1082,15 +1144,21 @@ Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlasse
 
 <sup>1</sup> Die Gemeinde ist befugt, für die Durchführung der baupolizeilichen Aufgaben Gebühren zu erheben und für die Auslagen Ersatz zu verlangen.
 
-<sup>2</sup> Ansätze und Berechnungsfaktoren sind in einem Reglement festzulegen. Dieses bedarf der Genehmigung durch das Departement.<sup>1)</sup>
+<sup>2</sup> Ansätze und Berechnungsfaktoren sind in einem Reglement festzulegen. Dieses bedarf der Genehmigung durch das Departement<sup>1)</sup>.
 
 ## VII. Verfahrensbestimmungen
 
 ### Koordination, Rechtsmittelinstanz
 
+### 1/2007
+
 #### § 106 <a id="art-106"></a>
 
 <sup>1</sup> Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung weiterer Bewilligungen oder Zustimmungen kantonaler oder kommunaler Behörden, sind die Verfahren zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren. Der Regierungsrat erlässt die Verfahrensvorschriften.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+30
 
 <sup>2</sup> Ist aufgrund besonderer Vorschriften vor Erlass der einzelnen Entscheide eine öffentliche Auflage vorgesehen, richten sich Ort und Dauer der Auflage nach dem Baubewilligungsverfahren.
 
@@ -1100,9 +1168,11 @@ Wird ein Zustand geschaffen, der dieses Gesetz oder die gestützt darauf erlasse
 
 ### Einsprachen
 
-#### § 107 <a id="art-107"></a>
+#### § 107<sup>1)</sup> <a id="art-107"></a>
 
-Einsprachen sind schriftlich einzureichen und zu begründen. Im Einspracheverfahren werden keine Kosten erhoben.
+<sup>1</sup> Einsprachen sind schriftlich einzureichen und zu begründen.
+
+<sup>2</sup> Im Einspracheverfahren können den Einsprechern bei querulatorischen oder trölerischen Einsprachen amtliche Kosten auferlegt werden.
 
 ### Schadenersatzansprüche
 
@@ -1110,15 +1180,11 @@ Einsprachen sind schriftlich einzureichen und zu begründen. Im Einspracheverfah
 
 Schadenersatzansprüche wegen missbräuchlich eingelegter Einsprachen oder anderer Rechtsmittel richten sich nach Bundeszivilrecht und werden im ordentlichen Zivilgerichtsverfahren beurteilt.
 
-- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
-
-28
-
 ### Parteistellung von Gemeinwesen
 
 #### § 109 <a id="art-109"></a>
 
-<sup>1</sup> Ist eine Gemeinde in einem umstrittenen Bewilligungsverfahren Partei und wäre für die Bewilligung ihre Behörde zuständig, tritt das Departement an deren Stelle.
+1)<sup>1</sup> Ist die Gemeinde in einem umstrittenen Bewilligungsverfahren Partei und wäre für die Bewilligung ihre Behörde zuständig, tritt das Departement an deren Stelle. Die Gebühren des Departements richten sich in diesen Fällen nach der Gebührenordnung der betroffenen Gemeinde.
 
 <sup>2</sup> Ist der Staat oder eine seiner unselbständigen öffentlichen Anstalten in einem Bewilligungsverfahren Partei, wird der Rekurs durch das Verwaltungsgericht entschieden.
 
@@ -1126,9 +1192,13 @@ Schadenersatzansprüche wegen missbräuchlich eingelegter Einsprachen oder ander
 
 ### Hängige Verfahren
 
-#### § 110<sup>1)</sup> <a id="art-110"></a>
+#### § 110<sup>2)</sup> <a id="art-110"></a>
 
 <sup>1</sup> Bei Inkrafttreten dieses Gesetzes hängige Baugesuche und Planungen sind nach neuem Recht zu beurteilen.
+
+1\) Fassung gemäss G vom 16. August 2006, in Kraft gesetzt auf den 1. Januar 2007. 2) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+
+1/2007 31
 
 <sup>2</sup> Die Hängigkeit bestimmt sich bei Baugesuchen nach dem Zeitpunkt der Einreichung, bei Planungen nach dem Zeitpunkt, in dem die Gemeindebehörde die Planauflage publiziert.
 
@@ -1148,17 +1218,21 @@ Nutzungspläne nach bisherigem Recht und die zugehörigen Vorschriften bleiben w
 
 <sup>2</sup> Für Zonenpläne, die eine Etappierung der Erschliessung in Reservebauzonen und definitive Bauzonen enthalten, bleibt § 36 des Planungs- und Baugesetzes vom 16. August 1995 bis zur Festlegung des Erschliessungsprogrammes anwendbar.
 
-1\) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 2) SR 700
-
-29
-
 ### Reglemente
+
+### 1/2007
 
 #### § 112 <a id="art-112"></a>
 
 <sup>1</sup> Regelungen der Gemeinde, die den unmittelbar anwendbaren Vorschriften dieses Gesetzes widersprechen, sind mit seinem Inkrafttreten aufgehoben.
 
-<sup>2</sup> Enthält das kommunale Recht die erforderlichen Regelungen nicht, ist das bisherige kantonale Baugesetz<sup>1)</sup> mit dem zugehörigen Verordnungsrecht anwendbar, gegebenenfalls in Verbindung mit kommunalen Bestimmungen.
+<sup>2</sup> Enthält das kommunale Recht die erforderlichen Regelungen nicht, ist das bisherige kantonale Baugesetz<sup>3)</sup> mit dem zugehörigen Verordnungsrecht anwendbar, gegebenenfalls in Verbindung mit kommunalen Bestimmungen.
+
+- 1) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002.
+- 2) SR 700
+- 3) Baugesetz vom 28. April 1977.
+
+32
 
 ### Frist
 
@@ -1166,7 +1240,7 @@ Nutzungspläne nach bisherigem Recht und die zugehörigen Vorschriften bleiben w
 
 Die Gemeinden haben die erforderlichen Anpassungen innert fünf Jahren nach Inkrafttreten dieses Gesetzes vorzunehmen und zur Genehmigung einzureichen. Das Departement kann diese Frist auf begründetes Gesuch hin erstrecken.
 
-#### § 114<sup>2)</sup> <a id="art-114"></a>
+#### § 114<sup>1)</sup> <a id="art-114"></a>
 
 ### Aufhebung bisherigen Rechtes
 
@@ -1180,7 +1254,6 @@ Das Baugesetz vom 28. April 1977 wird aufgehoben.
 
 Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
-- 1) Baugesetz vom 28. April 1977.
-- 2) Ergänzung und Änderung bisherigen Rechtes, ABl. 1995, Seiten 1727–1729; ABl. 2001, Seiten 2584–2586.
+1\) Ergänzung und Änderung bisherigen Rechtes, ABl. 1995, Seiten 1727 ff., ABl. 2001, Seiten 2584 ff. und ABl. 2006, Seiten 1829 f.
 
-30
+1/2007 33
