@@ -11,7 +11,7 @@
 | [740.000](740.000%20Kantonales%20Jagdgesetz%20%28KJG%29.md) | Kantonales Jagdgesetz | KJG | 2006-06-01 | 2007-01-01 |
 | [740.010](740.010%20Kantonale%20Jagdverordnung%20%28KJV%29.md) | Kantonale Jagdverordnung | KJV | 2003-12-01 | 2007-01-01 ([GR 2006-037](https://www.gr-lex.gr.ch/api/de/change_documents/file_dictionaries/1294/pdf_file)) |
 | [740.020](740.020%20Ausf%C3%BChrungsbestimmungen%20zum%20kantonalen%20Jagdgesetz%20%28RJV%29.md) | Ausführungsbestimmungen zum kantonalen Jagdgesetz | RJV | 2005-01-01 | 2005-01-01 |
-| [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2004-09-01 |
+| [740.030](740.030%20Verordnung%20%C3%BCber%20die%20Erhebung%20von%20Ordnungsbussen%20bei%20Jagdrechts%C3%BCbertretungen%20%28OBVJ%29.md) | Verordnung über die Erhebung von Ordnungsbussen bei Jagdrechtsübertretungen | OBVJ | 2004-09-01 | 2007-01-01 |
 | [740.040](740.040%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20in%20der%20Landwirtschaft%20%28VWL%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung in der Landwirtschaft | VWL | 1999-04-01 | 2007-01-01 |
 | [740.050](740.050%20Verordnung%20%C3%BCber%20die%20Wildschadenverh%C3%BCtung%20und%20Wildschadenverg%C3%BCtung%20im%20Wald%20%28VWW%29.md) | Verordnung über die Wildschadenverhütung und Wildschadenvergütung im Wald | VWW | 1999-04-01 | 2007-01-01 |
 | [740.100](740.100%20Verordnung%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20f%C3%BCr%20J%C3%A4ger%20%28KJPV%29.md) | Verordnung über die Eignungsprüfung für Jäger | KJPV | 2005-02-01 | 2005-02-01 |
