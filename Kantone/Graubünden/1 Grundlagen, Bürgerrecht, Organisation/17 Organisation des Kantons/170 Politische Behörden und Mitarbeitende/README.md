@@ -19,7 +19,7 @@
 | [170.380](170.380%20Geh%C3%A4lter%20der%20Mitglieder%20der%20Regierung%20%28GGVR%29.md) | Gehälter der Mitglieder der Regierung | GGVR | 1994-09-29 | 1994-09-29 |
 | [170.400](170.400%20Gesetz%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden%20%28Personalgesetz%2C%20PG%29.md) | Gesetz über das Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden | Personalgesetz, PG | 2006-01-01 | 2007-01-01 |
 | [170.410](170.410%20Personalverordnung%20%28PV%29.md) | Personalverordnung | PV | 2006-01-01 | 2007-01-01 |
-| [170.415](170.415%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20der%20Mitarbeitenden%20des%20Kantons%20Graub%C3%BCnden%20%28Arbeitszeitreglement%2C%20AzR%29.md) | Reglement über die Arbeitszeit der Mitarbeitenden des Kantons Graubünden | Arbeitszeitreglement, AzR | 2004-12-01 | 2004-12-01 |
+| [170.415](170.415%20Arbeitszeitverordnung%20%28AzV%29.md) | Arbeitszeitverordnung | AzV | 2004-12-01 | 2007-01-01 |
 | [170.420](170.420%20Verordnung%20f%C3%BCr%20die%20nebenamtlichen%20Mitarbeiter%20des%20Kantons%20Graub%C3%BCnden.md) | Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden |  | 1992-01-01 | 2007-01-01 |
 | [170.450](170.450%20Gesetz%20%C3%BCber%20die%20Kantonale%20Pensionskasse%20Graub%C3%BCnden%20%28PKG%29.md) | Gesetz über die Kantonale Pensionskasse Graubünden | PKG | 2006-01-01 | 2007-01-01 |
 | [170.480](170.480%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20nichtversicherte%20Risiken%20der%20kantonalen%20Verwaltungs-%20und%20Schulbetriebe.md) | Reglement über den Fonds für nichtversicherte Risiken der kantonalen Verwaltungs- und Schulbetriebe |  | 1999-10-26 | 2007-01-01 |
