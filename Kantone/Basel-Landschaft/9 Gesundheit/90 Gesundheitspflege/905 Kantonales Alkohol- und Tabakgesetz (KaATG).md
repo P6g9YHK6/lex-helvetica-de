@@ -4,7 +4,7 @@ nr: "905"
 title: "Kantonales Alkohol- und Tabakgesetz"
 short: "KaATG"
 link: "https://bl.clex.ch/app/de/texts_of_law/905"
-version_date: "2006-09-24"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2006-06-22"
 in_force_since: "2006-09-24"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 Vom 22. Juni 2006[^preamble-1]
 
-GS 35.1004
+GS 35.1004 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1 und § 111 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
@@ -47,9 +47,7 @@ b. an und in öffentlichen Zwecken dienenden Gebäuden und Gebäudeteilen sowie 
 
 c. auf Anlagen, welche im Besitz des Kantons, der Gemeinden oder öffentlichrechtlicher Körperschaften und Anstalten sind.
 
-<sup>2</sup> Die Plakatwerbung für Tabakwaren und alkoholische Getränke, ausgenommen für Bier und Wein, ist auf privatem Grund untersagt, wenn sie von öffentlichem 2
-
-Grund aus sichtbar ist.
+<sup>2</sup> Die Plakatwerbung für Tabakwaren und alkoholische Getränke, ausgenommen für Bier und Wein, ist auf privatem Grund untersagt, wenn sie von öffentlichem Grund aus sichtbar ist. 2
 
 ### § 4 Übergangsfrist <a id="art-4"></a>
 
@@ -61,6 +59,29 @@ Wer gegen dieses Gesetz verstösst, wird mit Busse bestraft.
 
 ### § 6 Inkrafttreten <a id="art-6"></a>
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes .
+
+## Vademekum
+
+## Erlasstitel Kantonales Alkohol- und Tabakgesetz (KaATG)
+
+SGS-Nr. 905
+
+GS-Nr. 35.1004
+
+Erlassdatum 22. Juni 2006 (LRV 2005-004)
+
+In Kraft seit 1. Januar 2007
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
 
 <sup>2</sup> GS 29.276, SGS 100
+
+<sup>1</sup> Vom Regierungsrat am 17. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.

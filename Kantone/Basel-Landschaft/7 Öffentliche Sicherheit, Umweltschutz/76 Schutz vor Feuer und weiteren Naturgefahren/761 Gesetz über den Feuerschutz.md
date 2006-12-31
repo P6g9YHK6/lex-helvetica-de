@@ -4,7 +4,7 @@ nr: "761"
 title: "Gesetz über den Feuerschutz"
 short: "Brand- und Naturgefahrenpräventionsgesetz, BNPG"
 link: "https://bl.clex.ch/app/de/texts_of_law/761"
-version_date: "2001-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2017-01-12"
 in_force_since: "2001-01-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 Vom 12. Januar 1981[^preamble-1]
 
-GS 27.704
+GS 27.704 – Vademekum dieses Erlasses
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
@@ -47,11 +47,11 @@ Der Regierungsrat bestimmt die Höhe der jährlichen Beiträge, welche die priva
 
 ## B. Schadenverhütung
 
-2
-
 ### § 4 Sorgfaltspflicht <a id="art-4"></a>
 
-Jedermann hat im Umgang mit feuer- und explosionsgefährlichen Stoffen, technischen Einrichtungen sowie Energien die erforderliche Vorsicht walten zulassen.
+Jedermann hat im Umgang mit feuer- und explosionsgefährlichen Stoffen, tech- 2
+
+nischen Einrichtungen sowie Energien die erforderliche Vorsicht walten zulassen.
 
 ### § 5 Anforderungen an technische Anlagen <a id="art-5"></a>
 
@@ -71,7 +71,19 @@ Der Regierungsrat kann anerkannte technische Wegleitungen auf dem Gebiet des Bra
 
 ### § 8 Brandschutzmassnahmen <a id="art-8"></a>
 
-Für die zu treffenden Brandschutzmassnahmen in Gebäuden sind massgebend: a. Zweckbestimmung, Bauart und Standort, b. Grundfläche und Höhe, c. Brandbelastung, d. Zahl der Personen, die sich im Gebäude aufhalten, e. Brennbarkeit der vorhandenen Materialien, f. Verqualmungsgefahr.
+Für die zu treffenden Brandschutzmassnahmen in Gebäuden sind massgebend:
+
+a. Zweckbestimmung, Bauart und Standort,
+
+b. Grundfläche und Höhe,
+
+c. Brandbelastung,
+
+d. Zahl der Personen, die sich im Gebäude aufhalten,
+
+e. Brennbarkeit der vorhandenen Materialien,
+
+f. Verqualmungsgefahr.
 
 ### § 9 Brandschutzauflagen <a id="art-9"></a>
 
@@ -83,9 +95,7 @@ Für die zu treffenden Brandschutzmassnahmen in Gebäuden sind massgebend: a. Zw
 
 ### § 10 Kontrollen <a id="art-10"></a>
 
-Der Regierungsrat erlässt Bestimmungen über Feuerschau und Brandschutz- 3
-
-kontrollen aller Art.
+Der Regierungsrat erlässt Bestimmungen über Feuerschau und Brandschutzkontrollen aller Art. 3
 
 ### § 11 Kaminfeger <a id="art-11"></a>
 
@@ -105,7 +115,13 @@ Der Regierungsrat erlässt Vorschriften über den Kaminfegerdienst und den Kamin
 
 ### § 13 Pflichten der Gemeinden <a id="art-13"></a>
 
-<sup>1</sup> Die Gemeinden haben: a. eine Feuerwehr zu organisieren, auszurüsten und auszubilden, b. die erforderlichen Löscheinrichtungen und -Geräte zu beschaffen und zu unterhalten, c. ausreichende Wasserbezugsorte bereitzustellen.
+<sup>1</sup> Die Gemeinden haben:
+
+a. eine Feuerwehr zu organisieren, auszurüsten und auszubilden,
+
+b. die erforderlichen Löscheinrichtungen und -Geräte zu beschaffen und zu unterhalten,
+
+c. ausreichende Wasserbezugsorte bereitzustellen.
 
 <sup>2</sup> Sie sind verpflichtet, auf ihrem Gebiet jedes Schadenfeuer zu bekämpfen und bei der Abwehr anderer schadenverursachender Ereignisse mitzuwirken.
 
@@ -121,11 +137,11 @@ Mehrere Gemeinden können mit Zustimmung der BGV eine gemeinsame Feuerwehr organ
 
 ### § 15a[^art_15a-1] Stützpunktfeuerwehren <a id="art-15a"></a>
 
-4
-
 <sup>1</sup> Der Regierungsrat kann zu regionalen Hilfeleistungen geeignete Ortsfeuerwehren als Stützpunktfeuerwehren bezeichnen. Damit soll ein koordinierter Einsatz von Sonderfahrzeugen und Spezialausrüstungen ermöglicht werden.
 
-<sup>2</sup> Die BGV erlässt ein Reglement über die Ausstattung und die Organisation der Stützpunktfeuerwehren. Vereinbarungen mit ausserkantonalen Feuerwehren bedürfen der Zustimmung durch den Regierungsrat.
+<sup>2</sup> Die BGV erlässt ein Reglement über die Ausstattung und die Organisation der 4
+
+Stützpunktfeuerwehren. Vereinbarungen mit ausserkantonalen Feuerwehren bedürfen der Zustimmung durch den Regierungsrat.
 
 [^art_15a-1]: Ergänzung vom 9. November 1995 (GS 32.426), in Kraft seit 1. Januar 1997.
 
@@ -161,26 +177,29 @@ Die Kosten der Feuerwehr sind von den Gemeinden zu tragen.
 
 <sup>2</sup> Übungen sind den Betroffenen rechtzeitig anzukündigen.
 
-<sup>3</sup> Aus wichtigen Gründen kann von einem Betroffenen eine Verschiebung der Übung verlangt werden. 5
+<sup>3</sup> Aus wichtigen Gründen kann von einem Betroffenen eine Verschiebung der Übung verlangt werden.
 
 ### § 20 Räumung und Sicherung des Schadenplatzes <a id="art-20"></a>
 
-Die Feuerwehr ist verpflichtet, den Schadenplatz so zu räumen oder abzusichern, dass weder Personen noch Sachen gefährdet sind.
+Die Feuerwehr ist verpflichtet, den Schadenplatz so zu räumen oder abzusichern, dass weder Personen noch Sachen gefährdet sind. 5
 
-### § 21 Feuerwehrdienst und Ersatzpflicht <a id="art-21"></a>
+### 1
+
+### 3
+
+#### § 21 Feuerwehrdienst und Ersatzpflicht <a id="art-21"></a>
 
 <sup>1</sup> Jeder männliche Einwohner einer Gemeinde ist feuerwehrdienstpflichtig. Die Dauer der Dienstpflicht wird von der Gemeinde festgelegt.
 
-<sup>2</sup> Die Gemeinden können bei Bedarf die Feuerwehrdienstpflicht auf die weiblichen Einwohner ausdehnen. Die Einzelheiten sind im Feuerwehrreglement zu regeln[^art_21-1].
+<sup>2</sup> Die Gemeinden können bei Bedarf die Feuerwehrdienstpflicht auf die weiblichen Einwohner ausdehnen. Die Einzelheiten sind im Feuerwehrreglement zu regeln .
 
-<sup>3</sup> Wer feuerwehrdienstpflichtig ist und keinen Feuerwehrdienst leistet, ist ersatzpflichtig. Die Ersatzabgabe bemisst sich bei Ehepaaren nach dem Einkommen des ersatzpflichtigen Ehegatten. Die Ersatzabgabe ist jährlich zu entrichten und steht vollständig derjenigen Gemeinde zu, in der die ersatzpflichtige Person am 31. Dezember Wohnsitz hat[^art_21-2].
+<sup>3</sup> Wer feuerwehrdienstpflichtig ist und keinen Feuerwehrdienst leistet, ist ersatzpflichtig. Die Ersatzabgabe bemisst sich bei Ehepaaren und bei Paaren in eingetragener Partnerschaft nach dem Einkommen der ersatzpflichtigen Person.[^art_21-1] Die Ersatzabgabe ist jährlich zu entrichten und steht vollständig derjenigen Gemeinde zu, in der die ersatzpflichtige Person am 31. Dezember Wohnsitz hat .
 
 <sup>4</sup> Die Gemeinden sind berechtigt, in besonderen Fällen Personen von der Ersatzpflicht ganz oder teilweise zu befreien.
 
-[^art_21-1]: Fassung vom 12. Juni 1995 (GS 32.286), in Kraft seit 1. Januar 1996.
-[^art_21-2]: Ergänzung vom 13. Dezember 2000 (GS 34.46), in Kraft seit 1. Januar 2001.
+[^art_21-1]: Fassung vom 2. November 2006 (GS 35.9), in Kraft seit 1. Januar 2007.
 
-### § 22 Feuerwehrreglement <a id="art-22"></a>
+#### § 22 Feuerwehrreglement <a id="art-22"></a>
 
 <sup>1</sup> Die Gemeinden haben ein Feuerwehrreglement zu erlassen.
 
@@ -196,21 +215,29 @@ Die Feuerwehr ist verpflichtet, den Schadenplatz so zu räumen oder abzusichern,
 
 [^art_23-1]: Fassung vom 13. Juni 1988 (GS 29.700), in Kraft seit 1. Januar 1989.
 
-### § 24 Strafen <a id="art-24"></a>
+### § 24[^art_24-1] Strafen <a id="art-24"></a>
 
-Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörigen Ausführungsbestimmungen sowie gegen Verfügungen werden mit Busse oder Haft bestraft, soweit nicht andere Strafbestimmungen anwendbar sind. 6
+Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörigen Ausführungsbestimmungen sowie gegen Verfügungen werden mit Busse bestraft, soweit nicht andere Strafbestimmungen anwendbar sind.
+
+[^art_24-1]: Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
 
 ## E. Schlussbestimmungen
 
 ### § 25 Übergangsbestimmungen <a id="art-25"></a>
 
-<sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
+<sup>1</sup> Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder einem 6
+
+neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 
 <sup>2</sup> Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses Gesetzes erstellt wurden, sind den neuen Bestimmungen anzupassen, wenn die Schadengefahr besonders gross ist.
 
 ### § 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
 
-Es werden aufgehoben: a. die §§ 67–80 des Gesetzes vom 26. August 1963[^art_26-1] über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz), die §§ 16–19 der Vollziehungsverordnung vom 19. Dezember 1963[^art_26-2] zum Geb. setz über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz).
+Es werden aufgehoben:
+
+a. die §§ 67–80 des Gesetzes vom 26. August 1963[^art_26-1] über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz),
+
+b. die §§ 16–19 der Vollziehungsverordnung vom 19. Dezember 1963[^art_26-2] zum Gesetz über die Versicherung von Schäden an Gebäuden, Land, Kulturen und Mobilien sowie über die Förderung der Brandverhütung und des Löschwesens (Versicherungsgesetz).
 
 [^art_26-1]: GS 22.526
 [^art_26-2]: GS 22.576
@@ -220,3 +247,34 @@ Es werden aufgehoben: a. die §§ 67–80 des Gesetzes vom 26. August 1963[^art_
 Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_27-1]
 
 [^art_27-1]: Durch LRB vom 30. April 1981 auf den 1. Januar 1982 in Kraft gesetzt.
+
+## Vademekum
+
+## Erlasstitel Gesetz über den Feuerschutz
+
+SGS-Nr. 761
+
+GS-Nr. 27.704
+
+Erlassdatum 12. Januar 1981 (LRV 1979-132)
+
+In Kraft seit 1. Januar 1982
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 02.11.2006 | 35.9 | 01.01.2007 | LRV 2006-163 |
+| 21.04.2005 | 35.1088 | 01.01.2007 | LRV 2004-236 |
+| 13.12.2000 | 34.46 | 01.01.2001 | Traktandum 6; LRV 2000-153 |
+| 09.11.1995 | 32.426 | 01.01.1997 | Landratsprotokoll nicht elektronisch |
+| 12.06.1995 | 32.286 | 01.01.1996 | Landratsprotokoll nicht elektronisch |
+| 13.06.1988 | 29.700 | 01.01.1989 |
+
+<sup>1</sup> Fassung vom 12. Juni 1995 (GS 32.286), in Kraft seit 1. Januar 1996.
+
+<sup>3</sup> Ergänzung vom 13. Dezember 2000 (GS 34.46), in Kraft seit 1. Januar 2001.
