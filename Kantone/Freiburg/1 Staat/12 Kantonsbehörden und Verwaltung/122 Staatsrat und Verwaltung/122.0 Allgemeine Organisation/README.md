@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [122.0.1](122.0.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Staatsrates%20und%20der%20Verwaltung%20%28SVOG%29.md) | Gesetz über die Organisation des Staatsrates und der Verwaltung | SVOG | 2002-01-01 | 2005-06-01 ([FR 2004_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2605/pdf_file)) |
+| [122.0.1](122.0.1%20Gesetz%20%C3%BCber%20die%20Organisation%20des%20Staatsrates%20und%20der%20Verwaltung%20%28SVOG%29.md) | Gesetz über die Organisation des Staatsrates und der Verwaltung | SVOG | 2002-01-01 | 2007-01-01 ([FR 2006_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1533/pdf_file)) |
 | [122.0.12](122.0.12%20Verordnung%20%C3%BCber%20die%20Zust%C3%A4ndigkeitsbereiche%20der%20Direktionen%20des%20Staatsrats%20und%20der%20Staatskanzlei%20%28ZDirV%29.md) | Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei | ZDirV | 2003-01-01 | 2005-06-01 ([FR 2005_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2007/pdf_file)) |
 | [122.0.13](122.0.13%20Verordnung%20zur%20Bezeichnung%20der%20Verwaltungseinheiten%20der%20Direktionen%20des%20Staatsrats%E2%80%A6.md) | Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei |  | 2003-01-01 | 2005-07-01 ([FR 2005_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2189/pdf_file)) |
 | [122.0.17](122.0.17%20Verordnung%20%C3%BCber%20die%20Staatsratssitzungen%20%28SRSVV%29.md) | Verordnung über die Staatsratssitzungen | SRSVV | 1996-07-01 | 2006-01-01 ([FR 2005_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2015/pdf_file)) |
