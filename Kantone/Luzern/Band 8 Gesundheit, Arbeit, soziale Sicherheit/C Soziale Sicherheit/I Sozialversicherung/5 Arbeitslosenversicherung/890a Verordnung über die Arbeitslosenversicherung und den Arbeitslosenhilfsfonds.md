@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -44,15 +44,31 @@ d.   die Koordination der Tätigkeiten der tripartiten Kommission <sup>2</sup>  
 
 Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
 
-a.    Arbeitsvermittlungsregion I:                  bestehend aus der Gemeinde Luzern, ohne Stellensuchende, deren Familienname mit dem Buchstaben A, B oder C beginnt <sup>7</sup>
+| a. | Arbeitsvermittlungsregion | bestehend aus der Gemeinde Luzern |
+|---|---|---|
+| I: | 7 |
+| b. | Arbeitsvermittlungsregion | bestehend aus den Gemeinden |
+| II a: | Aesch, Altwis, Ballwil, Emmen, |
 
-b.   Arbeitsvermittlungsregion II a:              bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Emmen, Ermensee, Eschenbach, Gelfingen, Hämikon, Herlisberg, Hitzkirch, Hochdorf, Hohenrain, Inwil, Lieli, Littau, Mosen, Müswangen, Rain, Retschwil, Römerswil, Rothenburg, Schongau, Sulz
+Ermensee, Eschenbach, Gelfingen, Hämikon, Hitzkirch, Hochdorf, Hohenrain, Inwil, Littau, Mosen, Müswangen, Rain, Retschwil, Römerswil, Rothenburg, Schongau, Sulz <sup>7a</sup>
 
-c.    Arbeitsvermittlungsregion II b:              bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis; zusätzlich Stellensuchende aus der Gemeinde Luzern, deren Familienname mit dem Buchstaben A, B oder C beginnt <sup>7</sup>
+| c. | Arbeitsvermittlungsregion | bestehend aus den Gemeinden |
+|---|---|---|
+| II b: | Adligenswil, Buchrain, Dierikon, |
 
-d.   Arbeitsvermittlungsregion III:               bestehend aus den Gemeinden Altishofen, Beromünster, Buchs, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Gunzwil, Hildisrieden, Knutwil, Kottwil, Kulmerau, Langnau, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Richenthal, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Schwarzenbach, Sempach, Sursee, Triengen, Uffikon, Wauwil, Wilihof, Wikon, Winikon
+Ebikon, Gisikon, Greppen, Honau, Horw, Kiens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis <sup>7</sup>
 
-e.    Arbeitsvermittlungsregion IV:               bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau-Land, Willisau-Stadt, Zell
+| d. | Arbeitsvermittlungsregion | bestehend aus den Gemeinden |
+|---|---|---|
+| III: | Altishofen, Beromünster, Büron, |
+
+Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Gunzwil, Hildisrieden, Knutwil, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon, Winikon <sup>7b</sup>
+
+| e. | Arbeitsvermittlungsregion | bestehend aus den Gemeinden |
+|---|---|---|
+| IV: | Alberswil, Altbüron, Buttisholz, |
+
+Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau <sup>7b</sup>
 
 ## § 3 <sup>Regionale Arbeitsvermittlungszentren</sup> <a id="art-3"></a>
 
@@ -64,9 +80,7 @@ a.    Sie stellen die Versicherten in der Anspruchsberechtigung ein,
 
 –    wenn sie sich persönlich nicht genügend um zumutbare Arbeit bemühen (Art. 30 Abs. 1c AVIG),
 
-–    wenn sie die Kontrollvorschriften oder Weisungen der Arbeitsmarktbehörden nicht befolgen oder einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung einer zugewiesenen zumutbaren Arbeit.
-
-b.   Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
+–    wenn sie die Kontrollvorschriften oder Weisungen der Arbeitsmarktbehörden nicht befolgen oder einen Kurs, zu dessen Besuch sie angewiesen worden sind, ohne entschuldbaren Grund nicht antreten oder diesen abbrechen (Art. 30 Abs. 1d AVIG); davon ausgenommen ist die Einstellung bei Ablehnung einer zugewiesenen zumutbaren Arbeit. b.   Sie können Versicherte zum Besuch von Kursen zur Umschulung, Weiterbildung oder Eingliederung anhalten (Art. 59 ff. AVIG).
 
 c.    Sie entscheiden über Gesuche
 
@@ -78,7 +92,9 @@ c.    Sie entscheiden über Gesuche
 
 –    um Pendlerkostenbeiträge und Beiträge an Wochenaufenthalter (Art. 68 Abs. 1 AVIG),
 
-–    um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG). d.   Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 <sup>9</sup>    [AVIV]). <sup>8</sup>
+–    um vorübergehende Beschäftigung und Berufspraktika (Art. 72a AVIG).
+
+d.   Sie treffen Anordnungen zur Erleichterung der Beratung und Kontrolle (Art. 25 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983 <sup>9</sup>    [AVIV]). <sup>8</sup>
 
 e.    Sie sind zuständig für die monatliche Erhebung der Kontrolldaten gemäss Artikel 23 Absatz 1 AVIV und die Abmeldung der Versicherten von der Arbeitsvermittlung.
 
@@ -102,9 +118,7 @@ Die Verordnung über die regionale Arbeitsvermittlung vom 2. Juli 1996 <sup>11</
 
 ## § 8 <sup>Inkrafttreten</sup> <a id="art-8"></a>
 
-Die Verordnung tritt vorbehältlich der Genehmigung des Bundes <sup>12</sup>    am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 5. November 2002
+Die Verordnung tritt vorbehältlich der Genehmigung des Bundes <sup>12</sup>    am 1. Dezember 2002 in Kraft. Sie ist zu veröffentlichen. Luzern, 5. November 2002
 
 Im Namen des Regierungsrates
 

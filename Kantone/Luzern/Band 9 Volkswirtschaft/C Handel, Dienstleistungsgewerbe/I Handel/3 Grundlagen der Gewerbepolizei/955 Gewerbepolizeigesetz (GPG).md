@@ -4,7 +4,7 @@ nr: "955"
 title: "Gewerbepolizeigesetz"
 short: "GPG"
 link: "https://srl.lu.ch/app/de/texts_of_law/955"
-version_date: "2005-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1995-01-23"
 in_force_since: "2005-04-01"
@@ -49,11 +49,9 @@ II. Marktwesen
 
 <sup>2</sup> Die Gemeinden, in denen ein Markt durchgeführt wird, erlassen eine Marktordnung.
 
-Zwischentitel <sup>6</sup>
+Zwischentitel <sup>6</sup> IV. Unterhaltungsgewerbe
 
-## § 9 <sup>7</sup> <a id="art-9"></a>
-
-IV. Unterhaltungsgewerbe       <sup>Begriff</sup>
+## § 9 <sup>7</sup> <sup>Begriff</sup> <a id="art-9"></a>
 
 Ein Unterhaltungsgewerbe übt aus, wer zum Zweck der Unterhaltung gewerbsmässig
 
@@ -143,9 +141,7 @@ VIII. Preisbekanntgabe, Konsumkredit und Gewerbe der Reisenden <sup>18</sup>
 
 Die Kantonspolizei <sup>20</sup>    vollzieht die bundesrechtlichen Vorschriften über die Bekanntgabe von Preisen.
 
-## § 20a <sup>21</sup> <a id="art-20a"></a>
-
-Konsumkredit
+## § 20a <sup>21</sup> <sup>Konsumkredit</sup> <a id="art-20a"></a>
 
 <sup>1</sup> Die gewerbsmässige Gewährung und Vermittlung von Konsumkrediten ist bewilligungspflichtig.
 
@@ -153,9 +149,7 @@ Konsumkredit
 
 <sup>3</sup> Der Regierungsrat regelt das Bewilligungsverfahren, soweit erforderlich, durch Verordnung.
 
-## § 20b <sup>22</sup> <a id="art-20b"></a>
-
-Gewerbe der Reisenden
+## § 20b <sup>22</sup> <sup>Gewerbe der Reisenden</sup> <a id="art-20b"></a>
 
 Die Kantonspolizei ist zuständig für den Vollzug der bundesrechtlichen Vorschriften über das Gewerbe der Reisenden.
 
@@ -189,9 +183,7 @@ IX. Abgaben
 |---|---|---|
 | Unterhaltungsspielgeräts | 1000.–24 |
 
-## § 22a <sup>25</sup> <a id="art-22a"></a>
-
-Kursaalabgabe
+## § 22a <sup>25</sup> <sup>Kursaalabgabe</sup> <a id="art-22a"></a>
 
 <sup>1</sup> Für Kursäle wird eine Abgabe in der Höhe von 40 Prozent vom Gesamttotal der eidgenössischen Spielbankenabgabe erhoben, welche dem Bund auf dem Bruttospielertrag zusteht und auch allfällige Nach- und Strafsteuern umfasst.
 
@@ -211,9 +203,7 @@ a.    Darbietungen und Schaustellungen mit überwiegend kulturellem, sportlichem
 
 b.   Darbietungen und Schaustellungen, wie Variétés und Vorträge in patentierten Wirtschaftsbetrieben, für die keine Zutrittsbeschränkungen gelten,
 
-c.    ein Unterhaltungsgewerbe, für das eine spezielle Bewilligung mit entsprechenden Voraussetzungen erforderlich ist, und
-
-d.   Kinos <sup>26</sup>   .
+c.    ein Unterhaltungsgewerbe, für das eine spezielle Bewilligung mit entsprechenden Voraussetzungen erforderlich ist, und d.   Kinos <sup>26</sup>   .
 
 <sup>3</sup> Im Zweifel entscheidet die Kantonspolizei, ob eine Bewilligung erforderlich ist.
 
@@ -297,9 +287,7 @@ d.   bei der Ausübung der bewilligten Tätigkeit in schwerwiegender Weise gegen
 
 XI. Einziehen von Forderungen für Dritte <sup>28</sup>
 
-## § 29a <sup>29</sup> <a id="art-29a"></a>
-
-Tätigkeitsverbot
+## § 29a <sup>29</sup> <sup>Tätigkeitsverbot</sup> <a id="art-29a"></a>
 
 <sup>1</sup> Die Kantonspolizei kann Einzelpersonen, Personengesellschaften oder juristischen Personen, die gewerbsmässig Forderungen für Dritte einziehen, die Ausübung ihrer Tätigkeit auf dem Gebiet des Kantons Luzern verbieten, wenn deren Vorgehen gegen die Schuldnerinnen und Schuldner gegen die guten Sitten verstösst oder den Tatbestand der Nötigung, der Erpressung oder einer andern Straftat erfüllt.
 
@@ -329,15 +317,15 @@ d.   Jugendschutzbestimmungen des Regierungsrates missachtet (§ 9a), <sup>31</s
 
 e.    die zeitliche Beschränkung missachtet (§ 12), <sup>31</sup>
 
-f.    seiner Aufsichts- und Kontrollpflicht nicht nachkommt oder Geldspielgeräte an unzulässigen Orten aufstellt (§§ 11 Abs. 1 und 13 Abs. 2),
+f.    seiner Aufsichts- und Kontrollpflicht nicht nachkommt oder Geldspielgeräte an unzulässigen Orten aufstellt (§§ 11 Abs. 1 und 13 Abs. 2), g.    in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
 
-g.    in einem Spiellokal Alkohol ausschenkt oder konsumiert (§ 13 Abs. 3),
+h.   die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder
 
-h.   die Kontrollmarke nicht gut sichtbar am Gerät anbringt (§ 26 Abs. 3) oder i.    den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
+i.    den Kontrollorganen den Zutritt, die Einsicht in die Bücher und Unterlagen oder die Auskunft verweigert oder unvollständige, unwahre oder irreführende Angaben macht,
 
 k.   einem rechtskräftigen Tätigkeitsverbot nach § 29a zuwiderhandelt <sup>32</sup>   .
 
-<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Haft oder Busse bis 40000 Franken erkannt werden. Haft und Busse können miteinander verbunden werden.
+<sup>2</sup> In besonders schweren Fällen und bei Rückfall kann auf Busse bis 40000 Franken erkannt werden. <sup>32a</sup>
 
 <sup>3</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, wirkt dies in der Regel strafschärfend. Wird aus Gewinnsucht gehandelt, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen, wobei die Höchstansätze für Bussen nicht gelten.
 
@@ -395,6 +383,104 @@ Luzern, 23. Januar 1995
 
 Im Namen des Grossen Rates
 
-Der Präsident: Rolf Friedrich
+Der Präsident: Rolf Friedrich Der Staatsschreiber: Viktor Baumeler * K 1995 226 und G 1995 81; Abkürzung GPG. Fassung des Titels gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
 
-Der Staatsschreiber: Viktor Baumeler
+1 GR 1994 527
+
+2 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurde Unterabsatz b aufgehoben und Unterabsatz f neu gefasst.
+
+3 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden in den §§ 1, 24, 26 und 27 die Bezeichnungen «Unterhaltungsgerät» beziehungsweise «Spielgerät» durch die Bezeichnung «Geschicklichkeitsspielgerät» ersetzt.
+
+4 Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz g eingefügt.
+
+5 Gemäss Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), wurde Unterabsatz f neu gefasst sowie Unterabsatz h eingefügt.
+
+6 Der Zwischentitel « III. Wandergewerbe» und die §§ 3–8 wurden durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), aufgehoben.
+
+7 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+8 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+9 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+10 SRL Nr. 980. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+11 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+12 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+13 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+14 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+15 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+16 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+17 Der Zwischentitel «VII. Ausverkäufe und ähnliche Veranstaltungen» und § 19 wurden durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142), aufgehoben.
+
+18 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+19 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+20 Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 20, 23, 29, 29a, 31 und 33 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
+
+21 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+22 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+23 Fassung gemäss Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
+
+24 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33). 25 Eingefügt durch Änderung vom 22. November 1999, in Kraft seit dem 1. April 2000 (G 2000 142).
+
+26 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+27 Fassung gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+28 Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
+
+29 Eingefügt durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
+
+30 SRL Nr. 40
+
+31 Gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33), wurden die Unterabsätze b, d und e neu gefasst und ein neuer Absatz 6 eingefügt.
+
+32 Durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurde Unterabsatz k eingefügt.
+
+32a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+33 SRL Nr. 200
+
+34 SRL Nr. 994
+
+35 G IX 269 (SRL Nr. 955)
+
+36 G XII 213 (SRL Nr. 965)
+
+37 Die Referendumsfrist lief am 31. März 1995 unbenützt ab (K 1995 1061). Tabelle der Änderungen des Gewerbepolizeigesetzes vom 23. Januar 1995 (G 1995 81)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | EG zum BG | 22. 10. 96 | K 1996 2897 | G 1997 12 | §§ 1, 31 | geändert |
+| über Schuld- | Titel vor § 29a, § 29a | eingefügt |
+
+betreibung und Konkurs
+
+| 2. | Änderung | 22. 11. 99 | K 1999 2991 | G 2000 142 | Titel vor § 19, § 19 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 1, 17, 21 | geändert |
+
+## § 22a <sup>eingefügt</sup> <a id="art-22a-2"></a>
+
+| 3. | Änderung | 3. 11. 04 | K 2004 2797 | G 2005 33 | Titel vor § 3, §§ 3–8 | aufgehoben |
+|---|---|---|---|---|---|---|
+| Erlasstitel, §§ 1, 9, 10, | geändert |
+
+Titel vor § 14, §§ 14–18, Titel vor § 20, §§ 20, 22, 23, 31 §§ 9a, 20a, 20b <sup>eingefügt</sup>
+
+| 4. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 31 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

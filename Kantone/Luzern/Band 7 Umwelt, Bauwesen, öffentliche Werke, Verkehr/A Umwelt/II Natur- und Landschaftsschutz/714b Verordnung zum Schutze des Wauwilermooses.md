@@ -3,7 +3,7 @@ canton: "LU"
 nr: "714b"
 title: "Verordnung zum Schutze des Wauwilermooses"
 link: "https://srl.lu.ch/app/de/texts_of_law/714b"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1970-07-10"
 in_force_since: "2004-04-01"
@@ -36,15 +36,13 @@ b.   eine Landschaftsschutzzone, welche das übrige geschützte Gebiet umfasst.
 
 <sup>2</sup> Das Schutzgebiet ist auf einem Plan 1:5000 eingezeichnet, welcher Bestandteil dieser Verordnung ist.
 
-<sup>3</sup> Der Plan liegt in je einem Exemplar auf den Gemeindekanzleien von Egolzwil, Kottwil, Schötz und Wauwil sowie bei der Verwaltung der Strafanstalt Wauwilermoos und auf der Dienststelle Umwelt und Energie <sup>5</sup>    zur Einsicht auf.
+<sup>3</sup> Der Plan liegt in je einem Exemplar auf den Gemeindekanzleien von Egolzwil, Ettiswil <sup>4a</sup>   , Schötz und Wauwil sowie bei der Verwaltung der Strafanstalt Wauwilermoos und auf der Dienststelle Umwelt und Energie <sup>5</sup>    zur Einsicht auf.
 
 ## § 3 <sup>Betreuung des Naturschutzreservates</sup> <a id="art-3"></a>
 
 <sup>1</sup> Das Naturschutzreservat wird der Schweizerischen Stiftung Vogelwarte Sempach vertraglich zur wissenschaftlichen Betreuung überlassen.
 
-<sup>2</sup> Rechte und Pflichten der Stiftung werden im Vertrag geregelt, soweit sie sich nicht aus dieser Verordnung ergeben.
-
-II. Zonenvorschriften
+<sup>2</sup> Rechte und Pflichten der Stiftung werden im Vertrag geregelt, soweit sie sich nicht aus dieser Verordnung ergeben. II. Zonenvorschriften
 
 ## § 4 <sup>Naturschutzreservat</sup> <a id="art-4"></a>
 
@@ -118,16 +116,76 @@ V. Straf- und Schlussbestimmungen <sup>15</sup>
 
 ## § 15 <sup>16</sup> <sup>Strafbestimmungen</sup> <a id="art-15"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>16a</sup>
 
 <sup>2</sup> Wer gegen die Vorschriften in den §§ 4, 5 Absatz 1, 6 Absatz 1, 7, 8 Absätze 1 und 3 sowie 9 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
-## § 16 <sup>17</sup> <sup>Inkrafttreten</sup> <a id="art-16"></a>
+## § 16 <sup>17</sup> <a id="art-16"></a>
 
-Die Verordnung tritt am 1. August 1970 in Kraft. Sie ist zu veröffentlichen. Luzern, 10. Juli 1970
+Die Verordnung tritt am 1. August 1970 in Kraft. Sie ist zu veröffentlichen.
+
+Luzern, 10. Juli 1970
 
 Im Namen des Regierungsrates
 
 Der Statthalter: Muheim
 
-Der Staatsschreiber: Krieger
+Der Staatsschreiber: Krieger * V XVII 871
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+3 Gemäss Änderung vom 12. April 1976, in Kraft seit dem 1. Mai 1976 (G 1976 65), wurden alle Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+4 Fassung gemäss Änderung vom 12. April 1976, in Kraft seit dem 1. Mai 1976 (G 1976 65).
+
+4a Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurde die Bezeichnung «Kottwil» durch «Ettiswil» ersetzt.
+
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+6 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+8 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+10 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+11 SRL Nr. 735
+
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+13 SRL Nr. 736
+
+14 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+16a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+17 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176). Tabelle der Änderungen der Verordnung zum Schutze des Wauwilermooses vom 10. Juli 1970 (V XVII 871)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 12. 4. 76 | — | G 1976 65 | § 2 | geändert |
+
+Die Randtitel (Marginalien) werden zu Sachüberschriften
+
+| 2. | Änderung | 23. 3. 04 | — | G 2004 176 | §§ 13, 14 | aufgehoben |
+|---|---|---|---|---|---|---|
+| Ingress, §§ 5, 6, 8, 11, 12, | geändert |
+
+Titel vor § 15, § 15
+
+## § 16 <sup>eingefügt</sup> <a id="art-16-2"></a>
+
+| 3. | Änderung | 13. 12. 06 | — | G 2005 501 | § 2 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 12. 12. 06 | — | G 2006 451 | § 15 | geändert |

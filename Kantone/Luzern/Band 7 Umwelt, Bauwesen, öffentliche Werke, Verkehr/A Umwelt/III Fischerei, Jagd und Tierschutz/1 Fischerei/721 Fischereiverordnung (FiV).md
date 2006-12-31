@@ -4,7 +4,7 @@ nr: "721"
 title: "Fischereiverordnung"
 short: "FiV"
 link: "https://srl.lu.ch/app/de/texts_of_law/721"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1997-11-21"
 in_force_since: "2004-04-01"
@@ -119,7 +119,9 @@ a.    Ausweise für den Sempachersee:
 
 –    Monatspatent Fr.   40.– –    Wochenpatent Fr.   30.– –    Tagespatent Fr.   25.–
 
-- Jahrespatent für die Fr. 150.– / Fr. Schleppfischerei/Inhaberkarte 150.– <sup>15</sup>
+- Jahrespatent für die Fr. 150.– / Fr. 150.– <sup>15</sup>
+
+Schleppfischerei/Inhaberkarte
 
 b.   Ausweise für den Vierwaldstättersee:
 
@@ -354,7 +356,7 @@ IX. Strafbestimmung
 
 ## § 35 <sup>Übertretungen</sup> <a id="art-35"></a>
 
-Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Haft oder Busse bestraft.
+Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse <sup>31a</sup>    bestraft.
 
 X. Schlussbestimmungen
 
@@ -372,4 +374,83 @@ Im Namen des Regierungsrates
 
 Schultheiss: Brigitte Mürner
 
-Staatsschreiber: Viktor Baumeler
+Staatsschreiber: Viktor Baumeler * G 1997 423
+
+1 SRL Nr. 720
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+3 SRL Nr. 720. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+5 SRL Nrn. 722, 723, 724 und 724a
+
+6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+11 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+21 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+22 SRL Nrn. 722, 723, 724 und 724a
+
+23 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+24 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+26 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 28 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+30 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+31 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+31a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+32 G 1980 2 (SRL Nr. 721)
+
+33 Vom Bund am 22. Januar 1998 genehmigt. Tabelle der Änderungen der Fischereiverordnung vom 21. November 1997 (G 1997 423)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 3. 04 | — | G 2004 202 | Ingress, §§ 1–10, 12–14, | geändert |
+
+17, 18, 20, 24, 25, 27–30, 32–34
+
+## § 1a <sup>eingefügt</sup> <a id="art-1a-2"></a>
+
+| 2. | Änderung | 12. 12. 06 | — | G 2006 451 | § 35 | geändert |
+|---|---|---|---|---|---|---|

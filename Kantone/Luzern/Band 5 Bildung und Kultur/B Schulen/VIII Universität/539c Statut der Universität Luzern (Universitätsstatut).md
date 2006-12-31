@@ -4,7 +4,7 @@ nr: "539c"
 title: "Statut der Universität Luzern"
 short: "Universitätsstatut"
 link: "https://srl.lu.ch/app/de/texts_of_law/539c"
-version_date: "2005-10-01"
+version_date: "2007-01-01"
 type: "Anderes"
 adopted: "2023-12-13"
 in_force_since: "2005-10-01"
@@ -317,7 +317,7 @@ c. Institute
 
 ## § 21 <sup>Organisation und Aufgaben</sup> <a id="art-21"></a>
 
-<sup>1</sup> Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und Wahl der Leitung bedürfen der Genehmigung durch die Dekanin oder den Dekan.
+<sup>1</sup> Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor. <sup>2a</sup>
 
 <sup>2</sup> Den Instituten obliegen insbesondere folgende Aufgaben:
 
@@ -411,6 +411,10 @@ f.    Honorarprofessorinnen und -professoren: sie haben sich durch hervorragende
 
 <sup>3</sup> Der Universitätsrat erlässt für die Berufung von Professorinnen und Professoren Rahmenbestimmungen zuhanden der Fakultäten.
 
+<sup>4</sup> Für externe Gutachten, welche im Zusammenhang mit Berufungen oder Beförderungen auf eine Professur erstellt werden, gilt folgende Anforderung: Sie müssen über Beziehungen zwischen Gutachterin und begutachteter Person Auskunft geben. Offenzulegen sind insbesondere Verhältnisse Lehrerin/Schüler beziehungsweise solche der Promotionsbetreuung, die gemeinsame Tätigkeit im Vorstand einer wissenschaftlichen Vereinigung, die gemeinsame Herausgeberschaft von Sammelbänden oder wissenschaftlichen Zeitschriften, häufige gemeinsame Auftritte und biologische oder soziale Verwandtschaft.
+
+<sup>4a</sup>
+
 ## § 28 <sup>Privatdozentinnen und -dozenten</sup> <a id="art-28"></a>
 
 Privatdozentinnen und -dozenten haben sich in einem Fach habilitiert, werden vom Senat ernannt und nehmen im Rahmen der Habilitationsordnung ihre Lehrbefugnisse wahr.
@@ -439,9 +443,7 @@ a.    einen eidgenössischen oder eidgenössisch anerkannten gymnasialen Maturit
 
 b.   ein staatliches oder staatlich anerkanntes Lehrdiplom,
 
-c.    einen Fachhochschulabschluss,
-
-d.   einen gleichwertigen Abschluss eines anderen Landes oder
+c.    einen Fachhochschulabschluss, d.   einen gleichwertigen Abschluss eines anderen Landes oder
 
 e.    in einem von der Rektorin oder dem Rektor festgelegten Aufnahmeverfahren nachweisen, dass sie über andere gleichwertige Qualifikationen verfügen.
 
@@ -635,9 +637,7 @@ VI. Urheberrecht
 
 <sup>1</sup> Hat das Universitätspersonal bei der Schaffung von urheberrechtlich geschützten Werken, die in seinem Eigentum verbleiben, die Infrastruktur oder Arbeitskräfte der Universität Luzern beansprucht und werden aus der Nutzung des urheberrechtlich geschützten Werks Nettoeinnahmen von mehr als 30000 Franken pro Werk erzielt, ist das Universitätspersonal zur Bezahlung einer Entschädigung in der Höhe von 10 Prozent der erzielten Nettoeinnahmen verpflichtet.
 
-<sup>2</sup> Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen.
-
-VII. Schlussbestimmungen
+<sup>2</sup> Die an der Schaffung eines urheberrechtlich geschützten Werks beteiligten Mitarbeiterinnen und Mitarbeiter sind angemessen an den entsprechenden Nettoeinnahmen zu beteiligen. VII. Schlussbestimmungen
 
 ## § 58 <sup>Vorbehalt abweichender Bestimmungen</sup> <a id="art-58"></a>
 
@@ -661,4 +661,31 @@ Im Namen des Universitätsrates
 
 Der Präsident: Dr. Ulrich Fässler
 
-Der Rektor: Prof. Dr. Markus Ries
+Der Rektor: Prof. Dr. Markus Ries * G 2002 65. Vom Senat genehmigt am 28. Oktober 2002.
+
+1 SRL Nr. 539
+
+2 SRL Nr. 539
+
+2a Fassung gemäss Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+
+3 Fassung gemäss Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
+
+4 Eingefügt durch Änderung vom 21. September 2005, in Kraft seit dem 1. Oktober 2005 (G 2005 319).
+
+4a Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 411).
+
+5 SRL Nr. 539
+
+6 G 1996 210 (SRL Nr. 540) Tabelle der Änderungen des Statuts der Universität Luzern vom 12. Dezember 2001 (G 2002 65)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 21. 9. 05 | — | G 2005 319 | § 23 | geändert |
+
+## § 23a <sup>eingefügt</sup> <a id="art-23a-2"></a>
+
+| 2. | Änderung | 6. 12. 06 | — | G 2006 411 | §§ 21, 27 | geändert |
+|---|---|---|---|---|---|---|

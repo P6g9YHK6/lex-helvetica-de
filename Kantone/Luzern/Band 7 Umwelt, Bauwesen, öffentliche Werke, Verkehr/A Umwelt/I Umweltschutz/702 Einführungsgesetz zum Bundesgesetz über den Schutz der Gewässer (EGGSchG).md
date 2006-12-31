@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2003-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -17,9 +17,9 @@ vom 27. Januar 1997<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 <sup>1</sup>  ,
+gestützt auf Artikel 45 des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 <sup>1</sup>   ,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 <sup>2</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 9. Februar 1996 <sup>2</sup>   ,
 
 beschliesst:
 
@@ -35,7 +35,7 @@ II. Zuständigkeiten
 
 <sup>1</sup> Der Kanton vollzieht das Gewässerschutzrecht des Bundes, soweit dieses Gesetz nicht die Gemeinde für den Vollzug als zuständig erklärt.
 
-<sup>2</sup> Der Regierungsrat bezeichnet eine Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) <sup>3</sup>  .
+<sup>2</sup> Der Regierungsrat bezeichnet eine Gewässerschutzfachstelle im Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) <sup>3</sup>   .
 
 <sup>3</sup> Er erlässt Verordnungen und Richtlinien, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
 
@@ -177,7 +177,7 @@ VI. Siedlungsentwässerung und Abwasseranlagen
 
 <sup>1</sup> Private können Abwasseranlagen bauen und betreiben. Die Projekte haben dem generellen Entwässerungsplan zu entsprechen.
 
-<sup>2</sup> Können sich die Beteiligten über die Erstellung oder die Sanierung einer privaten Abwasseranlage nicht einigen, kann der Gemeinderat die Bildung einer Genossenschaft des öffentlichen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>7</sup>   beschliessen und die Erstellung oder die Sanierung der Leitung der Genossenschaft übertragen. <sup>8</sup>
+<sup>2</sup> Können sich die Beteiligten über die Erstellung oder die Sanierung einer privaten Abwasseranlage nicht einigen, kann der Gemeinderat die Bildung einer Genossenschaft des öffentlichen Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>7</sup>    beschliessen und die Erstellung oder die Sanierung der Leitung der Genossenschaft übertragen. <sup>8</sup>
 
 <sup>3</sup> Bis die Genossenschaft sich konstituiert hat, trifft der Gemeinderat die zur Erfüllung des Genossenschaftszweckes erforderlichen Massnahmen.
 
@@ -329,9 +329,7 @@ Orientierungswerten erlaubt sind.
 
 <sup>5</sup> Die Abgaben sind zweckgebunden für den Gewässerschutz zu verwenden.
 
-## § 34a <sup>10</sup> <a id="art-34a"></a>
-
-Pfandrecht
+## § 34a <sup>10</sup> <sup>Pfandrecht</sup> <a id="art-34a"></a>
 
 Für die Abgaben und Gebühren gemäss den §§ 31 ff. besteht an den betreffenden Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar für die Baukostenbeiträge für die Dauer von zehn Jahren und für jährlich wiederkehrende Gebühren für die Dauer von zwei Jahren sowie für die Kosten von Zwangsmassnahmen nach Artikel 53 des eidgenössischen Gewässerschutzgesetzes für die Dauer von zwei Jahren je seit Fälligkeit.
 
@@ -349,11 +347,11 @@ Die zuständigen Behörden können öffentlich-rechtliche Eigentumsbeschränkung
 
 ## § 37 <sup>Enteignung</sup> <a id="art-37"></a>
 
-Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantonale Enteignungsgesetz vom 29. Juni 1970 <sup>12</sup>   massgebend.
+Soweit das GSchG oder dieses Gesetz auf die Enteignung verweist, ist das kantonale Enteignungsgesetz vom 29. Juni 1970 <sup>12</sup>    massgebend.
 
 ## § 38 <sup>Strafen</sup> <a id="art-38"></a>
 
-<sup>1</sup> Mit Haft oder Busse bis zu 20000 Franken wird bestraft, wer
+<sup>1</sup> Mit Busse bis zu 20000 Franken wird bestraft, wer <sup>12a</sup>
 
 a.    Einzelverfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -363,7 +361,7 @@ b.   der Meldepflicht bei Gewässerverunreinigungen im Sinn von § 29 nicht nach
 
 ## § 39 <sup>Rechtsmittel</sup> <a id="art-39"></a>
 
-<sup>1</sup> Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>13</sup>   und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+<sup>1</sup> Gegen Entscheide über Beiträge und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>13</sup>    und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
 <sup>2</sup> Gegen Rechnungsverfügungen über Beiträge und Gebühren einer gemeindeinternen Verwaltungsstelle ist die Verwaltungsbeschwerde an den Gemeinderat und gegen den Entscheid des Gemeinderates die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
@@ -381,25 +379,25 @@ XII. Übergangs- und Schlussbestimmungen
 
 ## § 41 <sup>Abgeltungen nach dem bisherigen Recht</sup> <a id="art-41"></a>
 
-Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 <sup>14</sup>   bis zum Inkrafttreten des neuen Gesetzes zu leisten hat, unterliegen den Bestimmungen des alten Rechts.
+Abgeltungen, die der Kanton gemäss dem Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 <sup>14</sup>    bis zum Inkrafttreten des neuen Gesetzes zu leisten hat, unterliegen den Bestimmungen des alten Rechts.
 
 ## § 42 <sup>Änderung von Erlassen</sup> <a id="art-42"></a>
 
-Folgende Gesetze werden gemäss Anhang <sup>15</sup>   geändert:
+Folgende Gesetze werden gemäss Anhang <sup>15</sup>    geändert:
 
-a.    Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 <sup>16</sup>  ,
+a.    Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern, vom 21. März 1911 <sup>16</sup>   ,
 
-b.   Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989 <sup>17</sup>  ,
+b.   Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989 <sup>17</sup>   ,
 
-c.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>18</sup>  ,
+c.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>18</sup>   ,
 
-d.   Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>19</sup>  ,
+d.   Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 <sup>19</sup>   ,
 
-e.    Wasserversorgungsgesetz vom 20. September 1971 <sup>20</sup>  .
+e.    Wasserversorgungsgesetz vom 20. September 1971 <sup>20</sup>   .
 
 ## § 43 <sup>Aufhebung eines Erlasses</sup> <a id="art-43"></a>
 
-Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 <sup>21</sup>   wird aufgehoben.
+Das Einführungsgesetz zum eidgenössischen Gewässerschutzgesetz vom 14. Mai 1974 <sup>21</sup>    wird aufgehoben.
 
 ## § 44 <sup>Inkrafttreten</sup> <a id="art-44"></a>
 
@@ -411,4 +409,72 @@ Im Namen des Grossen Rates
 
 Der Präsident: Josef Wermelinger
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1997 294 und G 1997 297; Abkürzung EGGSchG
+
+1 SR 814.20
+
+2 GR 1996 404
+
+3 SR 814.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+5 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+6 Aufgehoben durch Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+7 SRL Nr. 200
+
+8 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+9 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+10 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+11 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+12 SRL Nr. 730
+
+12a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+13 SRL Nr. 40
+
+14 G XVIII 455 (SRL Nr. 702 alt)
+
+15 Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+16 SRL Nr. 200
+
+17 SRL Nr. 700a
+
+18 SRL Nr. 769
+
+19 SRL Nr. 760
+
+20 SRL Nr. 770
+
+21 G XVIII 455 (SRL Nr. 702)
+
+22 Die Referendumsfrist lief am 2. April 1997 unbenützt ab (K 1997 1081).
+
+23 Der Regierungsrat hat am 23. September 1997 beschlossen, das Gesetz auf den 1. Januar 1998 in Kraft zu setzen (K 1997 2613). Tabelle der Änderungen des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (G 1997 297)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | EG zum Schwei- | 20. 11. 00 | K 2000 2916 | G 2001 1 | §§ 18, 36 | geändert |
+| zerischen Zivil- | § 34a | eingefügt |
+
+gesetzbuch
+
+| 2. | Wassernutzungs- | 20. 1. 03 | K 2003 177 | G 2003 163 | § 8 | aufgehoben |
+|---|---|---|---|---|---|---|
+| und Wasserver- | §§ 5, 7, 25 | geändert |
+
+sorgungsgesetz
+
+| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 38 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

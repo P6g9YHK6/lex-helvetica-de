@@ -3,7 +3,7 @@ canton: "LU"
 nr: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 link: "https://srl.lu.ch/app/de/texts_of_law/881"
-version_date: "2003-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2007-09-10"
 in_force_since: "2003-01-01"
@@ -70,7 +70,7 @@ Die Ausgleichskasse informiert mögliche Berechtigte in angemessener Weise über
 
 <sup>1</sup> Ergänzungsleistungen sind in der Regel bei der AHV-Zweigstelle der Wohnsitzgemeinde mit einem Anmeldeformular zuhanden der Ausgleichskasse geltend zu machen.
 
-<sup>2</sup> Die Ausgleichskasse entscheidet über den Anspruch durch Verfügung. Bei getrennter Berechnung der Ansprüche von Verheirateten kann die Ausgleichskasse den Ehepartner mit einer Verfügungskopie orientieren.<sup>10</sup>
+<sup>2</sup> Die Ausgleichskasse entscheidet über den Anspruch durch Verfügung. Bei getrennter Berechnung der Ansprüche von verheirateten oder in eingetragener Partnerschaft lebenden Personen kann die Ausgleichskasse den Ehepartner oder den eingetragenen Partner mit einer Verfügungskopie orientieren. <sup>10</sup>
 
 ## § 8a<sup>11</sup> <sup>Auszahlung und Rückerstattung</sup> <a id="art-8a"></a>
 
@@ -114,4 +114,55 @@ Luzern, 27. Oktober 1987 Im Namen des Grossen Rates
 
 Der Präsident: Walter Brun
 
-Der Staatsschreiber: Franz Schwegler
+Der Staatsschreiber: Franz Schwegler * G 1988 1
+
+1 GR 1987 222
+
+2 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+3 SR 831.30
+
+4 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+5 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+6 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+7 Fassung gemäss Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+8 SR 831.30
+
+9 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+10 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+11 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+12 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+
+13 SRL Nr. 7a
+
+14 G XVIII 2
+
+15 Eingefügt durch Änderung vom 1. Februar 1999, in Kraft seit dem 1. Mai 1999 (G 1999 83).
+
+16 SR 831.10
+
+17 Das Eidgenössische Departement des Innern genehmigte das Gesetz am 8. Januar 1988.
+
+18 Das Gesetz wurde am 31. Oktober 1987 im Kantonsblatt veröffentlicht (K 1987 1671). Die Referendumsfrist lief am 30. Dezember 1987 unbenützt ab. Tabelle der Änderungen des Gesetzes über die Ergänzungsleistungen zur AHV/IV vom 27. Oktober 1987 (G 1988 1)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 22. 6. 92 | K 1992 1428 | G 1992 265 | § 11 | geändert |
+| 2. | Änderung | 24. 10. 94 | K 1994 2997 | G 1995 7 | § 11 | geändert |
+| 3. | Änderung | 1. 2. 99 | K 1999 272 | G 1999 83 | §§ 1–5, 8 | geändert |
+| §§ 7a, 8a, 12a | eingefügt |
+| 4. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | § 11 | geändert |
+
+Finanzausgleich
+
+| 5. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 8 | geändert |
+|---|---|---|---|---|---|---|
