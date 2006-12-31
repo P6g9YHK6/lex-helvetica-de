@@ -2,10 +2,16 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
 | [VIII A/32](VIII%20A-32%20Pflegepersonal/) | Pflegepersonal - Hebammen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📂 <a href="VIII%20A-32%20Pflegepersonal/VIII%20A-322%20Hebammen/">VIII A/322</a> Hebammen (2)</details> |
+
+## Erlasse
+
+| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
+|---|---|---|---|---|
+| [VIII A/3/8](VIII%20A-3-8%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 ([GL SBE 2018 42](https://gesetze.gl.ch/api/de/change_documents/file_dictionaries/327/pdf_file)) |
