@@ -3,17 +3,17 @@ sr: "273"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20010201/de"
-version_date: "2001-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über den Bundeszivilprozess
+# Bundesgesetz über den Bundeszivilprozess 
 
-vom 4. Dezember 1947 (Stand am 23. Januar 2001)
+vom 4. Dezember 1947 (Stand am 18. April 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -21,22 +21,21 @@ gestützt auf die Artikel 106–114 der Bundesverfassung[^preamble-1],[^preamble
 
 beschliesst:
 
-[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
-[^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
-[^preamble-3]: BBl 1947 I 989
+[^preamble-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^preamble-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606). 
+[^preamble-3]: BBl 1947 I 989 
 
-## Erster Titel: Anwendungsbereich des Gesetzes und Zuständigkeit
+## Erster Titel: Anwendungsbereich des Gesetzes und Zuständigkeit 
 
-### Art. 1 <a id="art-1"></a>
+### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Anwendungsbe- [^art_1-1] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als reich einziger Instanz zu beurteilenden Streitsachen, die in Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-2] angeführt sind.[^art_1-3]
+Anwendungs- [^art_1-2] Dieses Gesetz regelt das Verfahren in den vom Bundesgericht als bereich einziger Instanz auf Klage zu beurteilenden Streitsachen, die in Artikel 120 des Bundesgerichtsgesetzes vom 17. Juni 2005[^art_1-3] (BGG) angeführt sind.
 
-<sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, neunten und zehnten Titels des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_1-4], soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
+<sup>2</sup> Es wird ergänzt durch die Vorschriften des ersten, zweiten und sechsten Kapitels des BGG, soweit die folgenden Bestimmungen nicht Abweichendes enthalten.
 
-[^art_1-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
-[^art_1-2]: SR 173.110
-[^art_1-3]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
-[^art_1-4]: Dem neunten und zehnten Titel des OG, in der Fassung vom 16. Dez. 1943, entsprechen heute die siebenten und achten Titel in der Fassung vom 20. Dez. 1968.
+[^art_1-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_1-2]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^art_1-3]: SR 173.110 
 
 ### Art. 2 <a id="art-2"></a>
 
@@ -44,9 +43,9 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>2</sup> Die Vereinbarung eines Gerichtsstandes in der Schweiz bindet das Bundesgericht nicht; es kann die Klage von Amtes wegen zurückweisen. Hat jedoch eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder eine Niederlassung in der Schweiz oder ist nach dem Bundesgesetz vom 18. Dezember 1987[^art_2-2] über das Internationale Privatrecht auf den Streitgegenstand schweizerisches Recht anzuwenden, so ist das Bundesgericht zur Annahme der Klage verpflichtet.[^art_2-3]
 
-[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz  [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
-[^art_2-2]: SR 291
-[^art_2-3]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 (SR 291).
+[^art_2-1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).  
+[^art_2-2]: SR 291 
+[^art_2-3]: Fassung gemäss Ziff. II 3 des Anhangs zum IPRG vom 18. Dez. 1987, in Kraft seit 1. Jan. 1989 (SR 291). 
 
 ## Zweiter Titel: Allgemeine Grundsätze des Verfahrens
 
@@ -72,11 +71,12 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>1</sup> Ein Instruktionsrichter leitet den Schriftenwechsel und bereitet den Rechtsstreit für die Hauptverhandlung vor.
 
-<sup>2</sup> Er bestimmt die von den Parteien für Gerichtskosten und Entschädigung zu leistenden Sicherstellungen und Vorschüsse gemäss den Artikeln 150 und 151 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_5-1]. Er entscheidet über die Gerichtskosten bei Streitbeendigung vor der Hauptverhandlung durch gerichtlichen Vergleich oder Abstand und bestimmt bei Abstand die Höhe der Parteientschädigung.
+<sup>2</sup> Er bestimmt die von den Parteien für Gerichtskosten und Entschädigungen zu leistenden Sicherstellungen und Vorschüsse nach den Artikeln 62 und 63 BGG[^art_5-1].[^art_5-2] Er entscheidet über die Gerichtskosten bei Streitbeendigung vor der Hauptverhandlung durch gerichtlichen Vergleich oder Abstand und bestimmt bei Abstand die Höhe der Parteientschädigung.
 
 <sup>3</sup> Zu Zeugeneinvernahmen, Augenschein und Parteiverhör ist ein zweiter Richter beizuziehen.
 
-[^art_5-1]: SR 173.110
+[^art_5-1]: SR 173.110 
+[^art_5-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 ### Aussetzen und Ruhen des Verfahrens
 
@@ -108,7 +108,7 @@ Zuständigkeit [^art_2-1] Die Klage beim Bundesgericht setzt voraus, dass nach e
 
 <sup>2</sup> Das gerichtliche Aktenheft mit den Schriftsätzen der Parteien, den Vollmachten ihrer Vertreter, den richterlichen Verfügungen und Mitteilungen, den Protokollen und der Urteilsausfertigung ist zu archivieren.
 
-## Dritter Titel: Zeitbestimmung, Zustellung, Säumnis und Wiederherstellung
+## Dritter Titel: Zeitbestimmung, Zustellung, Säumnis und Wiederherstellung 
 
 ### Fristen und Vorladungen
 
@@ -160,7 +160,7 @@ Der Richter bestimmt die Fristen, soweit nicht das Gesetz sie festlegt, und erl�
 
 <sup>3</sup> Über das Gesuch entscheidet der Instruktionsrichter, wenn er die versäumte Prozesshandlung verfügt hat, sonst das Gericht.
 
-## Vierter Titel: Parteien und am Rechtsstreite beteiligte Dritte
+## Vierter Titel: Parteien und am Rechtsstreite beteiligte Dritte 
 
 ### Prozessfähigkeit
 
@@ -204,14 +204,15 @@ Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig is
 
 #### Art. 18 <a id="art-18"></a>
 
-<sup>1</sup> Unter Vorbehalt von Artikel 29 Absatz 5 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_18-1] kann die Partei ihren Prozess selbst oder durch einen bevollmächtigten Vertreter führen.
+<sup>1</sup> Unter Vorbehalt von Artikel 41 BGG[^art_18-1] kann die Partei ihren Prozess selbst oder durch einen Vertreter nach Artikel 40 BGG führen.[^art_18-2]
 
-<sup>2</sup> Die Vorschriften des Obligationenrechts[^art_18-2] über Umfang und Erlöschen der Ermächtigung gelten auch für die Vollmacht dem Gerichte gegenüber.
+<sup>2</sup> Die Vorschriften des Obligationenrechts[^art_18-3] über Umfang und Erlöschen der Ermächtigung gelten auch für die Vollmacht dem Gerichte gegenüber.
 
 <sup>3</sup> Prozesshandlungen, die von einem nicht bevollmächtigten Vertreter vorgenommen wurden und vom Vertretenen nicht genehmigt werden, sind von Amtes wegen nichtig zu erklären. Die Kosten des Verfahrens sind dem Vertreter aufzuerlegen.
 
-[^art_18-1]: SR 173.110
-[^art_18-2]: SR 220
+[^art_18-1]: SR 173.110 
+[^art_18-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
+[^art_18-3]: SR 220 
 
 ## Fünfter Titel: Schriftenwechsel
 
@@ -225,15 +226,9 @@ Die Partei kann insoweit selbständig Prozess führen als sie handlungsfähig is
 
 <sup>3</sup> Die durch nachträgliche Ergänzung entstehenden Mehrkosten des Verfahrens sind von der Partei zu tragen, sofern sie zu rechtzeitigem Vorbringen in der Lage war.
 
-### Zahl der Rechtsschriften
+#### Art. 20[^art_20-1] <a id="art-20"></a>
 
-#### Art. 20 <a id="art-20"></a>
-
-<sup>1</sup> Die Rechtsschriften sind in je einer Ausfertigung für das Gericht und für jede Gegenpartei einzureichen. Haben mehrere Kläger oder mehrere Beklagte den gleichen Vertreter bestellt, so genügt eine Ausfertigung für sie.
-
-<sup>2</sup> Fehlen notwendige Ausfertigungen oder schriftliche Vollmacht des Vertreters, so ist nach Artikel 30 Absatz 2 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_20-1], und wenn die Rechtsschrift formwidrig oder unschicklich ist, nach Absatz 3 der nämlichen Bestimmung zu verfahren.
-
-[^art_20-1]: SR 173.110
+[^art_20-1]: Aufgehoben durch Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.110). 
 
 ### Rechtshängigkeit
 
@@ -312,9 +307,10 @@ Auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses ka
 
 <sup>1</sup> Die Klage wird dem Beklagten unter Ansetzung einer Frist zur Beantwortung zugestellt.
 
-<sup>2</sup> Stellt der Beklagte das Begehren um Sicherstellung der Parteikosten gemäss Artikel 150 Absatz 2 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_28-1], so wird der Lauf der Antwortfrist unterbrochen. Wird das Begehren abgewiesen oder die Sicherheit geleistet, so setzt der Richter eine neue Antwortfrist an.
+<sup>2</sup> Stellt der Beklagte das Begehren um Sicherstellung der Parteikosten nach Artikel 62 Absatz 2 BGG[^art_28-1], so wird der Lauf der Antwortfrist unterbrochen.[^art_28-2] Wird das Begehren abgewiesen oder die Sicherheit geleistet, so setzt der Richter eine neue Antwortfrist an.
 
-[^art_28-1]: SR 173.110
+[^art_28-1]: SR 173.110 
+[^art_28-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 #### Klageantwort
 
@@ -342,12 +338,11 @@ Die Klageantwort hat zu enthalten:
 
 ##### Art. 31 <a id="art-31"></a>
 
-<sup>1</sup> Widerklage ist zulässig für Ansprüche gemäss Artikel 41 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_31-1].[^art_31-2] Der Gegenanspruch muss mit dem Klageanspruch in rechtlichem Zusammenhang stehen oder beide Ansprüche müssen verrechenbar sein.
+<sup>1</sup> Widerklage ist zulässig für Ansprüche, die vom Bundesgericht als einziger Instanz auf Klage zu beurteilen sind.[^art_31-1] Der Gegenanspruch muss mit dem Klageanspruch in rechtlichem Zusammenhang stehen oder beide Ansprüche müssen verrechenbar sein.
 
 <sup>2</sup> Die Widerklage bleibt bestehen, auch wenn die Klage dahinfällt.
 
-[^art_31-1]: SR 173.110
-[^art_31-2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719 2724; BBl 1999 9518 9606).
+[^art_31-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 #### Weiterer Schriftenwechsel
 
@@ -387,7 +382,7 @@ Die Klageantwort hat zu enthalten:
 
 <sup>4</sup> Im Einverständnis mit den Parteien kann die mündliche Vorbereitungsverhandlung unterbleiben.
 
-## Siebenter Titel: Beweis 1. Allgemeine Bestimmungen
+## Siebenter Titel: Beweis 1. Allgemeine Bestimmungen 
 
 ### Beweisbedürftige Tatsachen; Geständnis
 
@@ -431,7 +426,7 @@ Der Richter würdigt die Beweise nach freier Überzeugung. Er wägt mit das Verh
 
 Zur Sicherung gefährdeter Beweise trifft der Instruktionsrichter die geeigneten Vorkehren. Beweissicherung vor Einreichung der Klage ist Sache der kantonalen Gerichtsbarkeit.
 
-### 2. Beweismittel a. Zeugen
+### 2. Beweismittel a. Zeugen 
 
 #### Zeugnisverweigerungsrecht
 
@@ -439,17 +434,21 @@ Zur Sicherung gefährdeter Beweise trifft der Instruktionsrichter die geeigneten
 
 <sup>1</sup> Das Zeugnis kann verweigert werden:
 
-a<sup>bis</sup>.[^art_42-1] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^art_42-2] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
+- a.[^art_42-1] von folgenden Personen, wenn die Beantwortung der Frage sie der Gefahr der strafgerichtlichen Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann oder ihnen einen unmittelbaren vermögensrechtlichen Schaden verursachen würde:
+- 1. dem Zeugen, seinem Ehegatten, seiner eingetragenen Partnerin, seinem eingetragenen Partner oder einer Person, mit der er eine faktische Lebensgemeinschaft führt,
+- 2. Verwandten oder Verschwägerten des Zeugen in gerader Linie und im zweiten Grad der Seitenlinie;
 
-- a. über Fragen, deren Beantwortung dem Zeugen, seinem Ehegatten, Verwandten oder Verschwägerten in gerader Linie und im zweiten Grad der Seitenlinie, den Adoptiveltern oder dem Adoptivkind die Gefahr strafgerichtlicher Verfolgung oder einer schweren Benachteiligung der Ehre zuziehen kann oder einen unmittelbaren vermögensrechtlichen Schaden verursachen würde;
+a<sup>bis</sup>.[^art_42-2] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^art_42-3] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
+
 - b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
 
 <sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
 
 <sup>3</sup> Für die Zeugnispflicht von Beamten über Wahrnehmungen in Ausübung ihres Amtes sind die einschränkenden Vorschriften des Verwaltungsrechtes des Bundes und der Kantone massgebend.
 
-[^art_42-1]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118 120; BBl 1999 7966).
-[^art_42-2]: SR 311.0
+[^art_42-1]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (SR 211.231). 
+[^art_42-2]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118 120; BBl 1999 7966). 
+[^art_42-3]: SR 311.0 
 
 #### Zeugenvorladung
 
@@ -477,7 +476,7 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>2</sup> Der Zeuge soll gegebenenfalls auf das Recht der Zeugnisverweigerung aufmerksam gemacht werden; er soll zur wahrheitsgemässen Aussage ermahnt und auf die strafrechtlichen Folgen des falschen Zeugnisses gemäss Artikel 307 des Strafgesetzbuches[^art_45-1] hingewiesen werden.
 
-[^art_45-1]: SR 311.0
+[^art_45-1]: SR 311.0 
 
 #### Fragerecht
 
@@ -529,9 +528,11 @@ Der Richter kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 ##### Art. 52 <a id="art-52"></a>
 
-<sup>1</sup> Die Urkunde ist im Original oder in beglaubigter Abschrift oder in Photokopie vorzulegen. Der Richter kann das Original verlangen.
+<sup>1</sup> Die Urkunde ist im Original, in beglaubigter Abschrift, in Fotokopie oder elektronischer Kopie vorzulegen. Der Richter kann das Original verlangen.[^art_52-1]
 
 <sup>2</sup> Die Teile, die nicht dem Beweise dienen, können mit Ermächtigung des Richters durch Versiegeln oder auf andere Weise der Einsicht des Richters und der Parteien entzogen werden.
+
+[^art_52-1]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 #### Besichtigung an Ort und Stelle
 
@@ -583,11 +584,12 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 ##### Art. 58 <a id="art-58"></a>
 
-<sup>1</sup> Für Sachverständige gelten die gleichen Ausstandsgründe, die für die Richter in den Artikeln 22 und 23 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_58-1] vorgesehen sind.
+<sup>1</sup> Für Sachverständige gelten die Ausstandsgründe nach Artikel 34 BGG[^art_58-1] sinngemäss.[^art_58-2]
 
 <sup>2</sup> Die Parteien erhalten Gelegenheit, vor der Ernennung von Sachverständigen Einwendungen gegen die in Aussicht Genommenen vorzubringen.
 
-[^art_58-1]: SR 173.110
+[^art_58-1]: SR 173.110 
+[^art_58-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 #### Pflichten
 
@@ -595,9 +597,10 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 <sup>1</sup> Der Sachverständige hat nach bestem Wissen und Gewissen zu amten und sich der strengsten Unparteilichkeit zu befleissen. Auf diese Pflicht ist er bei der Ernennung aufmerksam zu machen.
 
-<sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 31 Absatz 1 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_59-1] nach sich.
+<sup>2</sup> Ungehörige Erfüllung des angenommenen Auftrages zieht Ordnungsbusse gemäss Artikel 33 Absatz 1 BGG[^art_59-1] nach sich.[^art_59-2]
 
-[^art_59-1]: SR 173.110
+[^art_59-1]: SR 173.110 
+[^art_59-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 #### Gutachten
 
@@ -611,7 +614,7 @@ In Urkunden, deren Vorlegung bei Gericht infolge ihrer Beschaffenheit nicht tunl
 
 ##### Art. 61 <a id="art-61"></a>
 
-Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen so- wie auf ein Honorar nach freiem Ermessen des Richters.
+Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen sowie auf ein Honorar nach freiem Ermessen des Richters.
 
 ### e. Parteiverhör
 
@@ -641,7 +644,7 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen so- wie auf ein
 
 <sup>2</sup> Vor dem nochmaligen Verhör ist die Partei neuerdings zur Wahrheit zu ermahnen. Die Straffolgen der falschen Aussage gemäss Artikel 306 des Strafgesetzbuches[^art_64-1] sind ihr bekanntzugeben.
 
-[^art_64-1]: SR 311.0
+[^art_64-1]: SR 311.0 
 
 #### Würdigung
 
@@ -687,14 +690,14 @@ Der Sachverständige hat Anspruch auf Vergütung seiner Auslagen so- wie auf ein
 
 #### Art. 69 <a id="art-69"></a>
 
-<sup>1</sup> Über die Prozesskosten entscheidet das Gericht von Amtes wegen nach den Artikeln 153, 153a, 156 und 159 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_69-1].[^art_69-2]
+<sup>1</sup> Über die Prozesskosten entscheidet das Gericht von Amtes wegen nach den Artikeln 65, 66 und 68 BGG[^art_69-1].[^art_69-2]
 
 <sup>2</sup> Es bestimmt nach seinem Ermessen, ob mehrere Kläger oder Beklagte solidarisch und in welchem Verhältnis unter sich oder ob sie nach Kopfteilen oder entsprechend ihrer Beteiligung am Rechtsstreit kostenpflichtig oder ersatzberechtigt sind. Ebenso bestimmt es, inwieweit der Intervenient am die Gerichtskosten und die Entschädigung des Gegners der unterstützten Partei beitragspflichtig oder diesem gegenüber ersatzberechtigt ist.
 
 <sup>3</sup> Die Parteien sollen vor dem Urteil ein spezifiziertes Verzeichnis ihrer Kostenforderung einreichen.
 
-[^art_69-1]: SR 173.110
-[^art_69-2]: Fassung gemäss Anhang Ziff. 13 des BG vom 4. Okt. 1991, in Kraft seit 15. Febr. 1992 (AS 1992 288; SR 173.110.0 Art. 2 Abs. 1 Bst. f; BBl 1991 II 465).
+[^art_69-1]: SR 173.110 
+[^art_69-2]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.110). 
 
 ### Urteilseröffnung
 
@@ -750,7 +753,7 @@ Wird ein Rechtsstreit gegenstandslos oder fällt er mangels rechtlichen Interess
 
 Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld verpflichten, werden nach dem Bundesgesetz vom 11. April 1889[^art_75-1] über Schuldbetreibung- und Konkurs vollstreckt.
 
-[^art_75-1]: SR 281.1
+[^art_75-1]: SR 281.1 
 
 ### Urteile auf Tun und Unterlassen
 
@@ -758,12 +761,11 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^art_76-1] von Amtes wegen anzudrohen.
 
-<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31 des Strafgesetzbuches[^art_76-2] statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31 des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
 
 <sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
 
-[^art_76-1]: SR 311.0
-[^art_76-2]: SR 311.0
+[^art_76-1]: SR 311.0 
 
 ### Realvollstreckung
 
@@ -783,19 +785,22 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>2</sup> Betrifft die Willenserklärung ein im Grundbuch einzutragendes Recht, so erteilt der Richter im Urteil die Ermächtigung zur Eintragung im Sinne der Artikel 18 und 19 der Verordnung vom 22. Februar 1910[^art_78-1] betreffend das Grundbuch.
 
-[^art_78-1]: SR 211.432.1
+[^art_78-1]: SR 211.432.1 
 
 ## Elfter Titel: Vorsorgliche Verfügungen
 
-### Art. 79 <a id="art-79"></a>
+### Fälle
 
-<sup>1</sup> Vorsorgliche Verfügungen können getroffen werden: a. zum Schutze des Besitzes gegen verbotene Eigenmacht und widerrechtliche Vorenthaltung;
+#### Art. 79 <a id="art-79"></a>
 
+<sup>1</sup> Vorsorgliche Verfügungen können getroffen werden:
+
+- a. zum Schutze des Besitzes gegen verbotene Eigenmacht und widerrechtliche Vorenthaltung;
 - b. zur Abwehr eines drohenden, nicht leicht wieder gutzumachenden Nachteils, insbesondere durch Veränderung des bestehenden Zustandes vor oder während der Rechtshängigkeit des Anspruchs.
 
 <sup>2</sup> Ausgeschlossen ist die vorsorgliche Verfügung zur Sicherung von Forderungen, die dem Bundesgesetz vom 11. April 1889[^art_79-1] über Schuldbetreibung- und Konkurs unterliegen.
 
-[^art_79-1]: SR 281.1
+[^art_79-1]: SR 281.1 
 
 ### Zuständigkeit
 
@@ -823,7 +828,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>2</sup> Die vorsorgliche Verfügung wie die vorläufigen Massnahmen sind von Sicherheitsleistung abhängig zu machen, wenn dem Gesuchsgegner durch sie Schaden entstehen kann.
 
-### Vollstreckung, Abänderung,
+### Vollstreckung, Abänderung, Aufhebung
 
 #### Art. 83 <a id="art-83"></a>
 
@@ -845,7 +850,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>3</sup> Eine bestellte Sicherheit ist erst freizugeben, wenn feststeht, dass eine Schadenersatzklage nicht erhoben wird. Bei Ungewissheit kann der Richter Frist zur Klage setzen.
 
-### Vorbehalt besonderer Vorschriften
+### Vorbehalt besonderer
 
 #### Art. 85 <a id="art-85"></a>
 
@@ -859,7 +864,7 @@ Die besondern Vorschriften anderer Bundesgesetze über vorsorgliche Verfügungen
 
 Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist aufgehoben, soweit er die Revision von Zivilurteilen des Bundesgerichts als einziger Instanz betrifft.
 
-[^art_86-1]: SR 173.110
+[^art_86-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 
 
 ### Inkrafttreten
 
@@ -869,8 +874,6 @@ Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^art_86-1] ist 
 
 <sup>2</sup> Mit seinem Inkrafttreten ist das provisorische Bundesgesetz vom 22. November 1850[^art_87-1] über das Verfahren bei dem Bundesgerichte in bürgerlichen Rechtsstreitigkeiten aufgehoben.
 
-<sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung. Datum des Inkrafttretens: 1. Juli 1948<sup>31</sup>
+<sup>3</sup> Hängige Verfahren werden nach dem bisherigen Gesetze zu Ende geführt. Die Artikel 3, 19 und 26 des neuen Gesetzes finden jedoch sinngemässe Anwendung.
 
-<sup>31</sup> BRB vom 1. Mai 1947 (AS 1948 507)
-
-[^art_87-1]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165]
+[^art_87-1]: [AS II 77, III 183 Art. 2 Ziff. 10, 28 129 Art. 227 Abs. 1 Ziff. 5; BS 3 531 Art. 165] 
