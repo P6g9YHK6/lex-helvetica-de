@@ -3,166 +3,104 @@ canton: "LU"
 nr: "830"
 title: "Heilmittelverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/830"
-version_date: "1986-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2009-04-28"
 in_force_since: "1986-01-01"
 source_format: "pdf"
 ---
 
-# Heilmittelverordnung
+# Nr. 830 Heilmittelverordnung 
 
-## vom 17. Dezember 1985
-
-\*
+## vom 17. Dezember 1985* (Stand 1. Januar 2007)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 2 Abs. 2 und § 45 Abs. 4 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 ,
-
-auf Antrag des Sanitätsdepartementes,
+gestützt auf § 2 Abs. 2 und § 45 Abs. 4 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981,[^vom_17_dezember_1985_stand_1_januar_2007-1] auf Antrag des Sanitätsdepartementes,
 
 beschliesst:
 
+[^vom_17_dezember_1985_stand_1_januar_2007-1]: SRL Nr. 800
+
 ## I. Allgemeine Bestimmungen
 
-### 1
-
-#### § 1 <a id="art-1"></a>
+### § 1 <a id="art-1"></a>
 
 Geltungsbereich
 
-## Diese Verordnung regelt den Verkehr mit Heilmitteln.
+<sup>1</sup> Diese Verordnung regelt den Verkehr mit Heilmitteln.
 
-<sup>1</sup>
+<sup>2</sup> Sie findet Anwendung auf alle Arzneimittelbetriebe, wie Herstellungs- und Grosshandelsbetriebe, öffentliche Apotheken, Privatapotheken, Drogerien, Arzneimitteldepots und Spezialgeschäfte.
 
-## Sie findet Anwendung auf alle Arzneimittelbetriebe, wie Herstellungs- und Grosshandelsbetriebe,
+### dung am Menschen[^dung_am_menschen-1].
 
-<sup>2</sup>
+[^dung_am_menschen-1]: SR 812.111
 
-## öffentliche Apotheken, Privatapotheken, Drogerien, Arzneimitteldepots und Spezialgeschäfte.
+#### § 2 <a id="art-2"></a>
 
-### § 2 <a id="art-2"></a>
+2
 
-Rechtsverweis
+f. die Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel[^art_2-1]; g. der Bundesratsbeschluss über die Kontrolle der Sera und Impfstoffe für die Verwen-
 
-Regelungen über den Verkehr mit Heilmitteln enthalten auch:
+[^art_2-1]: SRL Nr. 833
 
-## a. die Schweizerische und die Europäische Pharmakopöe ;
+### Heilmittel
 
-2 3
+#### § 3 <a id="art-3"></a>
 
-b.   die Interkantonale Vereinbarung über die Kontrolle der Heilmittel (IKV) ; 4
+<sup>1</sup> Als Heilmittel im Sinne dieser Verordnung gelten die Arzneimittel und Tierarzneimittel, einschliesslich der pharmazeutischen Spezialitäten und der ihnen gleichgestellten Arzneimittel, sowie die für den Publikumsgebrauch bestimmten Heilvorrichtungen.
 
-c.    das Regulativ über die Ausführung der interkantonalen Vereinbarung über die Kontrolle der Heilmittel (IKS-Regulativ) sowie die entsprechenden Richtlinien der IKS;
+<sup>2</sup> Die Begriffsbestimmungen für Heilmittel im IKS-Regulativ finden ergänzend Anwendung.
 
-d.   die Verordnung über die Medizinalpersonen ; 5
+### Verkehr
 
-e.    die Verordnung über die Berufe der Gesundheitspflege ; 6
+#### § 4 <a id="art-4"></a>
 
-f.    die Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel ; 7
+<sup>1</sup> Unter Verkehr mit Heilmitteln ist die Herstellung, die Prüfung, die Abgabe, das Vermitteln, die Aufbewahrung sowie die Anpreisung von Heilmitteln zu verstehen.
 
-g.    der Bundesratsbeschluss über die Kontrolle der Sera und Impfstoffe für die Verwendung am Menschen . 8
+<sup>2</sup> Die Begriffsbestimmungen des IKS-Regulativs finden ergänzend Anwendung.
 
-### § 3 <a id="art-3"></a>
+### Beschränkungen des Verkehrs mit Heilmitteln
 
-Heilmittel
+#### § 5 <a id="art-5"></a>
 
-## Als Heilmittel im Sinne dieser Verordnung gelten die Arzneimittel und Tierarzneimittel, einschliesslich der
+<sup>1</sup> Heilmittel dürfen zur Weitergabe, Verarbeitung, Prüfung oder berufsmässigen Anwendung nur an die dazu berechtigten Personen, Firmen oder Institutionen geliefert werden.
 
-<sup>1</sup>
+<sup>2</sup> Die Abgabe von Heilmitteln an Personen, von denen der Abgeber weiss oder annehmen muss, dass sie sie missbräuchlich verwenden, ist verboten.
 
-## pharmazeutischen Spezialitäten und der ihnen gleichgestellten Arzneimittel, sowie die für den Publikumsgebrauch bestimmten Heilvorrichtungen.
+<sup>3</sup> Personen und Betriebe dürfen keine Heilmittel lagern, zu deren Abgabe, Verarbeitung oder Verwendung sie nicht befugt sind.
 
-## Die Begriffsbestimmungen für Heilmittel im IKS-Regulativ finden ergänzend Anwendung.
+<sup>4</sup> Heilmittelbetriebe dürfen keine Bestellungen von Heilmitteln, die sie dem Besteller nicht selbst abzugeben befugt sind, vermitteln.
 
-<sup>2</sup>
+### 3
 
-### § 4 <a id="art-4"></a>
+#### § 6 <a id="art-6"></a>
 
-Verkehr
-
-## Unter Verkehr mit Heilmitteln ist die Herstellung, die Prüfung, die Abgabe, das Vermitteln, die Aufbewahrung sowie die Anpreisung von Heilmitteln zu verstehen.
-
-## Die Begriffsbestimmungen des IKS-Regulativs finden ergänzend Anwendung.
-
-<sup>2</sup>
-
-### § 5 <a id="art-5"></a>
-
-Beschränkungen des Verkehrs mit Heilmitteln
-
-## Heilmittel dürfen zur Weitergabe, Verarbeitung, Prüfung oder berufsmässigen Anwendung nur an die dazu
-
-<sup>1</sup>
-
-## berechtigten Personen, Firmen oder Institutionen geliefert werden.
-
-## Die Abgabe von Heilmitteln an Personen, von denen der Abgeber weiss oder annehmen muss, dass sie sie
-
-<sup>2</sup>
-
-## missbräuchlich verwenden, ist verboten.
-
-## Personen und Betriebe dürfen keine Heilmittel lagern, zu deren Abgabe, Verarbeitung oder Verwendung sie
-
-<sup>3</sup>
-
-## nicht befugt sind.
-
-## Heilmittelbetriebe dürfen keine Bestellungen von Heilmitteln, die sie dem Besteller nicht selbst abzugeben
-
-<sup>4</sup>
-
-## befugt sind, vermitteln.
-
-### § 6 <a id="art-6"></a>
-
-Bezeichnung und Beschriftung der Arzneimittel
-
-Für die Bezeichnung der Arzneimittel und die Beschriftung der Behälter gelten die Vorschriften der Schweizerischen und der Europäischen Pharmakopöe und des IKS-Regulativs. Für nicht in der Pharmakopöe enthaltene Arzneimittel sind die gebräuchlichen wissenschaftlichen Bezeichnungen zu verwenden.
-
-### § 7 <a id="art-7"></a>
+#### § 7 <a id="art-7"></a>
 
 Räume, Einrichtungen und Ausrüstung
 
-## Die Arzneimittelbetriebe müssen über die erforderlichen und geeigneten Räume, Einrichtungen und Geräte
+<sup>1</sup> Die Arzneimittelbetriebe müssen über die erforderlichen und geeigneten Räume, Einrichtungen und Geräte verfügen.
 
-<sup>1</sup>
+<sup>2</sup> In den Arzneimittelbetrieben müssen die einschlägigen Erlasse vorhanden sein.
 
-## verfügen.
-
-## In den Arzneimittelbetrieben müssen die einschlägigen Erlasse vorhanden sein.
-
-<sup>2</sup>
-
-### § 8 <a id="art-8"></a>
+#### § 8 <a id="art-8"></a>
 
 Unabhängigkeit des fachlich Verantwortlichen
 
-## Dem fachlich Verantwortlichen im Arzneimittelbetrieb muss der freie Entscheid in Fachfragen gewährleistet
+<sup>1</sup> Dem fachlich Verantwortlichen im Arzneimittelbetrieb muss der freie Entscheid in Fachfragen gewährleistet sein.
 
-<sup>1</sup>
+<sup>2</sup> Der Inhaber des Arzneimittelbetriebes hat dem Gesundheits- und Sozialdepartement[^art_8-1] auf Verlangen Auskunft zu erteilen und Einsicht zu gewähren in Bestimmungen des Anstellungsverhältnisses, die die Geschäftsführung betreffen.
 
-## sein.
+[^art_8-1]: Departementsbezeichnung in den §§ 8, 11, 12, 14, 16, 17, 19 und 22 gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263). 
 
-## Der Inhaber des Arzneimittelbetriebes hat dem Sanitätsdepartement auf Verlangen Auskunft zu erteilen und
-
-<sup>2</sup>
-
-## Einsicht zu gewähren in Bestimmungen des Anstellungsverhältnisses, die die Geschäftsführung betreffen.
-
-### § 9 <a id="art-9"></a>
+#### § 9 <a id="art-9"></a>
 
 Sorgfaltspflichten
 
-## Beim Umgang mit Heilmitteln ist alle Sorgfalt anzuwenden und auf Ordnung und Reinlichkeit zu achten.
+<sup>1</sup> Beim Umgang mit Heilmitteln ist alle Sorgfalt anzuwenden und auf Ordnung und Reinlichkeit zu achten.
 
-<sup>1</sup>
-
-## Heilmittel müssen übersichtlich und von anderen Waren getrennt aufbewahrt werden.
-
-<sup>2</sup>
+<sup>2</sup> Heilmittel müssen übersichtlich und von anderen Waren getrennt aufbewahrt werden.
 
 ## II. Herstellung und Grosshandel
 
@@ -172,185 +110,75 @@ Begriffsbestimmungen Die Begriffsbestimmungen der IKS-Richtlinien für Herstellu
 
 ### § 11 <a id="art-11"></a>
 
-Bewilligung
-
-## Betriebe, die ihren Sitz, eine Geschäftsniederlassung oder eine Verkaufsstelle im Kanton Luzern haben und
-
-<sup>1</sup>
-
-## die im Kanton Heilmittel herstellen, vertreiben, um- oder abfüllen, etikettieren, verpacken, prüfen, lagern, vermitteln oder im Grosshandel abgeben, bedürfen einer Bewilligung des Sanitätsdepartementes.
-
-## Die Bewilligung ist zu befristen.
-
-<sup>2</sup>
+4
 
 ### § 12 <a id="art-12"></a>
 
-Inspektionen
-
-Das Sanitätsdepartement lässt vor der Erteilung der Betriebsbewilligung und in der Folge durch Inspektionen prüfen, ob der Betrieb die Bewilligungsvoraussetzungen erfüllt.
+Inspektionen Das Gesundheits- und Sozialdepartement lässt vor der Erteilung der Betriebsbewilligung und in der Folge durch Inspektionen prüfen, ob der Betrieb die Bewilligungsvoraussetzungen erfüllt.
 
 ### § 13 <a id="art-13"></a>
 
-Entzug der Bewilligung
-
-Die Bewilligung wird entzogen, wenn die Voraussetzungen hiezu nicht mehr vorhanden sind, die gestellten Auflagen nicht erfüllt werden oder der Inhaber der Bewilligung wiederholt oder schwerwiegend gegen die einschlägigen Vorschriften verstossen hat.
+Entzug der Bewilligung Die Bewilligung wird entzogen, wenn die Voraussetzungen hiezu nicht mehr vorhanden sind, die gestellten Auflagen nicht erfüllt werden oder der Inhaber der Bewilligung wiederholt oder schwerwiegend gegen die einschlägigen Vorschriften verstossen hat.
 
 ### § 14 <a id="art-14"></a>
 
 Plangenehmigung und Meldepflicht
 
-## Pläne für den Neubau, Umbau oder wesentliche betriebliche Änderungen sind vom Bauherrn dem
+<sup>1</sup> Pläne für den Neubau, Umbau oder wesentliche betriebliche Änderungen sind vom Bauherrn dem Gesundheits- und Sozialdepartement zur Genehmigung vorzulegen.
 
-<sup>1</sup>
-
-## Sanitätsdepartement zur Genehmigung vorzulegen.
-
-## Änderungen der für die Erteilung der Bewilligung massgebenden Tatsachen, wie Wechsel des fachtechnisch
-
-<sup>2</sup>
-
-## verantwortlichen Leiters, Verlegung oder Änderung der Herstellungs-, Lager- oder Verkaufsräume, sowie die Aufgabe des Betriebes sind vom Betriebsinhaber dem Sanitätsdepartement zu melden.
+<sup>2</sup> Änderungen der für die Erteilung der Bewilligung massgebenden Tatsachen, wie Wechsel des fachtechnisch verantwortlichen Leiters, Verlegung oder Änderung der Herstellungs-, Lager- oder Verkaufsräume, sowie die Aufgabe des Betriebes sind vom Betriebsinhaber dem Gesundheits- und Sozialdepartement zu melden.
 
 ## III. Detailhandel
 
-### § 15 <a id="art-15"></a>
+### 5
 
-Abgabe
+#### § 15 <a id="art-15"></a>
 
-## Heilmittel dürfen nur gemäss den von der IKS bestimmten Verkaufsarten abgegeben werden.
-
-<sup>1</sup>
-
-## Die Verkaufsart richtet sich nach der Registrierungsurkunde der IKS oder, wenn das Heilmittel von der IKS
-
-<sup>2</sup>
-
-## nicht zu begutachten ist, nach deren Abgrenzungslisten.
-
-## Es gibt folgende Verkaufsarten:
-
-<sup>3</sup>
-
-a.    Abgabe durch Apotheken bei verschärfter Rezeptpflicht;
-
-b.   Abgabe durch Apotheken gegen ärztliches Rezept;
-
-c.    Abgabe durch Apotheken ohne ärztliches Rezept;
-
-d.   Abgabe durch Apotheken und Drogerien;
-
-e.    Abgabe durch alle Geschäfte;
-
-f.    Abgabe durch Spezialgeschäfte.
-
-## Die von der IKS zu registrierenden Heilmittel dürfen nur abgegeben werden, wenn und solange eine solche
-
-<sup>4</sup>
-
-## Registrierung besteht.
-
-### § 16 <a id="art-16"></a>
+#### § 16 <a id="art-16"></a>
 
 Arzneimitteldepots
 
-## Die Führung eines Arzneimitteldepots (Arzneimittelschrankes) ist mit Bewilligung des
+<sup>1</sup> Die Führung eines Arzneimitteldepots (Arzneimittelschrankes) ist mit Bewilligung des Gesundheits- und Sozialdepartementes zulässig, wenn sich eine Ortschaft mehr als 5 km von einer Apotheke oder Drogerie befindet.
 
-<sup>1</sup>
+<sup>2</sup> Die Bewilligung wird nur an eine geeignete Vertrauensperson nach Prüfung der Verhältnisse erteilt.
 
-## Sanitätsdepartementes zulässig, wenn sich eine Ortschaft mehr als 5 km von einer Apotheke oder Drogerie befindet.
+<sup>3</sup> Die Bewilligung ist persönlich und dauert in der Regel 5 Jahre. Entfallen die Bewilligungsvoraussetzungen, so wird die Bewilligung entzogen.
 
-## Die Bewilligung wird nur an eine geeignete Vertrauensperson nach Prüfung der Verhältnisse erteilt.
+<sup>4</sup> Die Arzneimittel sind von der übrigen Ware getrennt und dem Publikum nicht zugänglich aufzubewahren.
 
-<sup>2</sup>
-
-## Die Bewilligung ist persönlich und dauert in der Regel 5 Jahre. Entfallen die Bewilligungsvoraussetzungen,
-
-<sup>3</sup>
-
-## so wird die Bewilligung entzogen.
-
-## Die Arzneimittel sind von der übrigen Ware getrennt und dem Publikum nicht zugänglich aufzubewahren.
-
-<sup>4</sup>
-
-### § 17 <a id="art-17"></a>
+#### § 17 <a id="art-17"></a>
 
 Hausspezialitäten
 
-## Hausspezialitäten im Sinne von § 48 Abs. 3 des Gesundheitsgesetzes sind dem Sanitätsdepartement
+<sup>1</sup> Hausspezialitäten im Sinne von § 48 Abs. 3 des Gesundheitsgesetzes[^art_17-1] sind dem Gesundheits- und Sozialdepartement zwecks Kontrolle hinsichtlich Zusammensetzung, Herstellung, Bezeichnung und Heilanpreisung zu melden.
 
-9
+<sup>2</sup> Es sind Herstellungsprotokolle zu erstellen.
 
-<sup>1</sup>
+<sup>3</sup> Hausspezialitäten, die der Drogist nach eigener Formel selber herstellt, dürfen nur Arzneistoffe enthalten, die der Drogist im offenen Handverkauf abgeben darf. Es sind nur einfache galenische Herstellungsverfahren, wie Mischen oder Lösen, zugelassen, sofern sie keine antimikrobielle Behandlung erfordern. Präparate zur Behandlung ernsthafter Leiden dürfen nicht hergestellt werden.
 
-## zwecks Kontrolle hinsichtlich Zusammensetzung, Herstellung, Bezeichnung und Heilanpreisung zu melden.
-
-## Es sind Herstellungsprotokolle zu erstellen.
-
-<sup>2</sup>
-
-## Hausspezialitäten, die der Drogist nach eigener Formel selber herstellt, dürfen nur Arzneistoffe enthalten,
-
-<sup>3</sup>
-
-## die der Drogist im offenen Handverkauf abgeben darf. Es sind nur einfache galenische Herstellungsverfahren, wie Mischen oder Lösen, zugelassen, sofern sie keine antimikrobielle Behandlung erfordern. Präparate zur Behandlung ernsthafter Leiden dürfen nicht hergestellt werden.
+[^art_17-1]: SRL Nr. 800
 
 ## IV. Verkehr mit Tierarzneimitteln
 
 ### § 18 <a id="art-18"></a>
 
-Tierarzneimittel
-
-Die Vorschriften über die Arzneimittel gelten sinngemäss auch für den Verkehr mit Tierarzneimitteln.
+Tierarzneimittel Die Vorschriften über die Arzneimittel gelten sinngemäss auch für den Verkehr mit Tierarzneimitteln.
 
 ### § 19 <a id="art-19"></a>
 
-Medizinalfutterkonzentrate, Medizinalfutter
-
-## Medizinalfutterkonzentrate und Medizinalfutter gelten als Tierarzneimittel.
-
-<sup>1</sup>
-
-## Wer Medizinalfutterkonzentrate oder Medizinalfutter herstellt oder vertreibt, bedarf einer Bewilligung des
-
-<sup>2</sup>
-
-## Sanitätsdepartementes.
-
-## Die Bewilligung wird erteilt, wenn die Voraussetzungen nach den entsprechenden Richtlinien der IKS
-
-<sup>3</sup>
-
-## erfüllt sind.
+6
 
 ### § 20 <a id="art-20"></a>
 
 Rezepte für Medizinalfutter
 
-## Der Tierarzt darf Rezepte nur für von ihm untersuchte Tiere und von ihm betreute Bestände ausstellen.
+<sup>1</sup> Der Tierarzt darf Rezepte nur für von ihm untersuchte Tiere und von ihm betreute Bestände ausstellen.
 
-<sup>1</sup>
-
-## Das Rezept enthält:
-
-<sup>2</sup>
-
-a.    den Namen des Tierhalters;
-
-b.   die Bezeichnung und die Menge des Tierarzneimittels bzw. des Medizinalfutterkonzentrates;
-
-c.    die Art und die Menge des Futtermittels;
-
-d.   die Gebrauchsanweisung;
-
-e.    das Datum, die Praxisadresse sowie die handschriftliche Unterschrift des Tierarztes.
+<sup>2</sup> Das Rezept enthält: a. den Namen des Tierhalters; b. die Bezeichnung und die Menge des Tierarzneimittels bzw. des Medizinalfutterkonzentrates; c. die Art und die Menge des Futtermittels; d. die Gebrauchsanweisung; e. das Datum, die Praxisadresse sowie die handschriftliche Unterschrift des Tierarztes.
 
 ### § 21 <a id="art-21"></a>
 
-Tierhalter
-
-Der Tierhalter darf ohne tierärztliche Verordnung kein rezeptpflichtiges Arzneimittel beziehen, lagern oder anwenden.
+Tierhalter Der Tierhalter darf ohne tierärztliche Verordnung kein rezeptpflichtiges Arzneimittel beziehen, lagern oder anwenden.
 
 ## V. Aufsicht
 
@@ -358,49 +186,29 @@ Der Tierhalter darf ohne tierärztliche Verordnung kein rezeptpflichtiges Arznei
 
 Zuständigkeit
 
-## Das Sanitätsdepartement übt die Aufsicht aus über den Verkehr mit Heilmitteln.
+<sup>1</sup> Das Gesundheits- und Sozialdepartement übt die Aufsicht aus über den Verkehr mit Heilmitteln.
 
-<sup>1</sup>
-
-## Aufsichtsorgan ist der Kantonsapotheker. Bei der Kontrolle des Verkehrs mit Tierarzneimitteln wirkt der
-
-<sup>2</sup>
-
-## Kantonstierarzt mit.
+<sup>2</sup> Aufsichtsorgan ist der Kantonsapotheker. Bei der Kontrolle des Verkehrs mit Tierarzneimitteln wirkt der Kantonstierarzt mit.
 
 ### § 23 <a id="art-23"></a>
 
 Auskunftspflicht
 
-## Den Aufsichtsorganen ist auf Verlangen:
+<sup>1</sup> Den Aufsichtsorganen ist auf Verlangen: a. Auskunft zu erteilen; b. Zutritt zu Geschäfts-, Betriebs-, Lager- und Praxisräumen zu gewähren; c. Einsicht in Unterlagen, wie Rechnungen, Geschäftsbücher, Lieferscheine, und Rezepte zu gewähren.
 
-<sup>1</sup>
+<sup>2</sup> Die im Absatz 1c aufgeführten Unterlagen sind mindestens 10 Jahre vollständig und so geordnet aufzubewahren, dass die einzelnen Heilmittelabgaben und Heilmittelbezüge daraus ersichtlich sind. Rezepte sind lediglich 5 Jahre aufzubewahren.
 
-a.    Auskunft zu erteilen;
+### 7
 
-b.   Zutritt zu Geschäfts-, Betriebs-, Lager- und Praxisräumen zu gewähren;
-
-c.    Einsicht in Unterlagen, wie Rechnungen, Geschäftsbücher, Lieferscheine, und Rezepte zu gewähren.
-
-## Die im Absatz 1c aufgeführten Unterlagen sind mindestens 10 Jahre vollständig und so geordnet
-
-<sup>2</sup>
-
-## aufzubewahren, dass die einzelnen Heilmittelabgaben und Heilmittelbezüge daraus ersichtlich sind. Rezepte sind lediglich 5 Jahre aufzubewahren.
-
-### § 24 <a id="art-24"></a>
-
-Probeentnahmen
-
-Die Aufsichtsorgane können von Arzneimitteln, Halb- und Fertigfabrikaten und Rohstoffen entschädigungslos Proben entnehmen.
+#### § 24 <a id="art-24"></a>
 
 ## VI. Schlussbestimmungen
 
-### § 25 <a id="art-25"></a>
+### § 25[^art_25-1] <a id="art-25"></a>
 
-Strafbestimmungen
+Strafbestimmungen Wer vorsätzlich oder fahrlässig die §§ 5, 6, 8, 9 Abs. 2, 14, 15 Abs. 1 und 4, 16 Abs. 4, 17, 19 Abs. 2, 20, 21 und 23 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 
-Wer vorsätzlich oder fahrlässig die §§ 5, 6, 8, 9 Abs. 2, 14, 15 Abs. 1 und 4, 16 Abs. 4, 17, 19 Abs. 2, 20, 21 und 23 dieser Verordnung übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Haft oder Busse bestraft. Beide Strafen können miteinander verbunden werden.
+[^art_25-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 
 ### § 26 <a id="art-26"></a>
 
@@ -408,34 +216,8 @@ Wer vorsätzlich oder fahrlässig die §§ 5, 6, 8, 9 Abs. 2, 14, 15 Abs. 1 und 
 
 ### § 27 <a id="art-27"></a>
 
-Aufhebung bisherigen Rechts
+Aufhebung bisherigen Rechts Durch diese Verordnung wird die Verordnung über die Apotheken, den Verkehr mit Heilmitteln, Geheimmitteln, medizinischen Spezialitäten und Apparaten sowie mit Giften vom 24. Dezember 1951[^art_27-1] aufgehoben.
 
-Durch diese Verordnung wird die Verordnung über die Apotheken, den Verkehr mit Heilmitteln, Geheimmitteln, medizinischen Spezialitäten
-
-## aufgehoben.
-
-10 und Apparaten sowie mit Giften vom 24. Dezember 1951
+[^art_27-1]: V XIV 639
 
 ### § 28 <a id="art-28"></a>
-
-Inkrafttreten, Publikation
-
-## Diese Verordnung tritt am 1. Januar 1986 in Kraft. Sie ist zu veröffentlichen.
-
-<sup>1</sup>
-
-## Mit dieser Verordnung ist das Regulativ über die Ausführung der interkantonalen Vereinbarung über die
-
-<sup>2</sup>
-
-## Kontrolle der Heilmittel vom 25. Mai 1972 zu veröffentlichen.
-
-11
-
-Luzern, 17. Dezember 1985
-
-Im Namen des Regierungsrates
-
-Der Schultheiss: Kennel
-
-Der Staatsschreiber: Schwegler

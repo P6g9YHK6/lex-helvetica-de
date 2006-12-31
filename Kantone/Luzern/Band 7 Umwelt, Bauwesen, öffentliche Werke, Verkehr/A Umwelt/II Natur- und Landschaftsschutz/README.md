@@ -31,7 +31,7 @@
 | [713](713%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Ostergau.md) | Verordnung zum Schutz der Weiherlandschaft Ostergau |  | 2004-04-01 | 2004-04-01 |
 | [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2004-04-01 |
 | [715](715%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz.md) | Verordnung über den Pflanzenschutz |  | 2004-04-01 | 2004-04-01 ([LU 2004-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1134/pdf_file)) |
-| [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2004-04-01 |
+| [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2004-04-01 |
 | [8](8%20Beschluss%20%C3%BCber%20das%20Niederlassungswesen%20%28Verzicht%20auf%20neue%20Kantonsverweisungen%20und%20Aufhebung%E2%80%A6%20%281972%29.md) | Beschluss über das Niederlassungswesen (Verzicht auf neue Kantonsverweisungen und Aufhebung der bestehenden) |  | 1972-01-03 | 1972-01-03 |
 | [9](9%20Verordnung%20%C3%BCber%20die%20Ausfertigung%20von%20Heimatscheinen%20%281982%29.md) | Verordnung über die Ausfertigung von Heimatscheinen |  | 1982-01-01 | 1982-01-01 |
@@ -80,9 +80,9 @@
 | [169b](169b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Buttisholz%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Buttisholz mit ihrer Einwohnergemeinde |  | 1996-01-29 | 1996-01-29 |
 | [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2004-04-01 |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
-| [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2004-04-01 |
+| [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2004-04-01 |
-| [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2004-04-01 |
+| [711d](711d%20Verordnung%20zum%20Schutz%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Rotsees und seiner Ufer |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [711e](711e%20Verordnung%20zum%20Schutze%20des%20Soppensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutze des Soppensees und seiner Umgebung |  | 2004-04-01 | 2004-04-01 |
 | [711g](711g%20Verordnung%20zum%20Schutz%20des%20Tuetensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutz des Tuetensees und seiner Umgebung |  | 1970-12-01 | 2003-07-01 |
 | [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2004-04-01 |
@@ -95,6 +95,6 @@
 | [714a](714a%20Verordnung%20zum%20Schutze%20des%20Hangmoors%20im%20Gitzitobel%2C%20Gemeinde%20Schongau.md) | Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau |  | 2004-04-01 | 2004-04-01 |
 | [714b](714b%20Verordnung%20zum%20Schutze%20des%20Wauwilermooses.md) | Verordnung zum Schutze des Wauwilermooses |  | 2004-04-01 | 2004-04-01 |
 | [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2004-04-01 |
-| [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2004-04-01 |
+| [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
 | [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2004-04-01 |
 | [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2006-10-01 |
