@@ -4,7 +4,7 @@ nr: "725"
 title: "Kantonales Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 short: "Kantonales Jagdgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/725"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2004-04-01"
@@ -31,7 +31,7 @@ source_format: "pdf"
 
 ## Das Gesetz bezweckt die Regelung und Planung der Jagd unter Berücksichtigung der örtlichen Verhältnisse und der Anliegen der Landwirtschaft, der Waldwirtschaft und des Naturschutzes.
 
-§ 2 3        Zuständigkeit
+§ 2 3            Zuständigkeit
 
 ### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die jagdrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
@@ -51,11 +51,9 @@ source_format: "pdf"
 
 ### 1 Das Kantonsgebiet ist in Jagdreviere eingeteilt.
 
-### 2 Die zuständige Dienststelle legt die Jagdreviere nach jagdlichen und wildbiologischen Gesichtspunkten fest.
+### 2 Die zuständige Dienststelle legt die Jagdreviere nach jagdlichen und wildbiologischen Gesichtspunkten fest. Die Gemeinden sind anzuhören. 4 
 
-## Die Gemeinden sind anzuhören. 4
-
-§ 5 5        Schatzung der Jagdreviere
+§ 5 5            Schatzung der Jagdreviere
 
 ### 1 Die zuständige Dienststelle legt vor jeder Verpachtung den Schatzungswert des Jagdreviers fest.
 
@@ -151,7 +149,7 @@ source_format: "pdf"
 
 ### 2 Vor Ausübung der Jagd haben die Jagdberechtigten bei der zuständigen Dienststelle einen Jagdpass zu lösen. 11 
 
-§ 16 12     Fähigkeitsausweis
+§ 16 12         Fähigkeitsausweis
 
 ### 1 Die zuständige Dienststelle stellt nach bestandener Jägerprüfung einen Fähigkeitsausweis aus.
 
@@ -253,7 +251,7 @@ source_format: "pdf"
 
 ### 3 Die Aneignung von Fallwild durch nicht jagdberechtigte Personen ist verboten.
 
-§ 27 18     Erlegte verletzte oder kranke Tiere
+§ 27 18         Erlegte verletzte oder kranke Tiere
 
 ## Die von den Jagdpächtern und Jagdaufsehern ausserhalb der Jagdzeit erlegten verletzten oder kranken Tiere sind der zuständigen Dienststelle unverzüglich zu melden.
 
@@ -265,11 +263,11 @@ source_format: "pdf"
 
 ### 3 Die Verfolgung und Erlegung kranker oder verletzter Tiere durch Jagdpächter, Jagdaufseher und Wildhüter bleiben vorbehalten. Der zuständige Polizeiposten ist zu benachrichtigen.
 
-§ 29 19     Aussetzen von jagdbaren Arten
+§ 29 19         Aussetzen von jagdbaren Arten
 
 ## Die zuständige Dienststelle kann im Rahmen der Artikel 6 und 9 Absatz 1c des Bundesgesetzes jagdbare Tiere aussetzen oder aussetzen lassen.
 
-§ 30 20     Jagdstatistik
+§ 30 20         Jagdstatistik
 
 ## Die Jagdgesellschaften haben der zuständigen Dienststelle jährlich bis zum 15. April die für die Jagdstatistik
 
@@ -285,7 +283,7 @@ source_format: "pdf"
 
 ### 3 Die zuständige Dienststelle kann zum gleichen Zweck einzelne Jagdgesellschaften verpflichten, besondere Vorkehren zur Hege des Wildes und zum Vogelschutz zu treffen. 21 
 
-§ 32 22     Ausscheidung von Jagdbanngebieten
+§ 32 22         Ausscheidung von Jagdbanngebieten
 
 ### 1 Zur Beschaffung oder Erhaltung genügender Lebensräume für wildlebende Säugetiere und Vögel oder zum Schutz bedrohter Tierarten kann der Regierungsrat nach Anhören der betroffenen Gemeinden Jagdbanngebiete ausscheiden.
 
@@ -299,7 +297,7 @@ source_format: "pdf"
 
 ## Die Jagdaufsicht, Wildhut und Hege sind von den Jagdpächtern, den kantonalen Jagdaufsehern und den Wildhütern auszuüben.
 
-§ 34 23     Private Jagdaufseher
+§ 34 23         Private Jagdaufseher
 
 ### 1 Jagdgesellschaften können Jagdaufsicht, Wildhut und Hege auf ihre Kosten privaten Jagdaufsehern übertragen. Die Übertragung bedarf der Genehmigung der zuständigen Dienststelle.
 
@@ -307,11 +305,11 @@ source_format: "pdf"
 
 ### 3 Die zuständige Dienststelle kann die Genehmigung entziehen, wenn der private Jagdaufseher seine Pflichten vernachlässigt oder sich als untauglich erweist.
 
-§ 35 24     Kantonale Jagdaufseher
+§ 35 24         Kantonale Jagdaufseher
 
 ## Das zuständige Departement ernennt zur Verstärkung der Jagdaufsicht kantonale Jagdaufseher auf vier Jahre. Es setzt die Aufsichtskreise fest.
 
-§ 36 25     Wildhüter
+§ 36 25         Wildhüter
 
 ## In den kantonalen Jagdbanngebieten werden Jagdaufsicht, Wildhut und Hege von Wildhütern ausgeübt, die vom zuständigen Departement auf vier Jahre ernannt werden.
 
@@ -335,7 +333,7 @@ source_format: "pdf"
 
 ### 2 Der Regierungsrat regelt die Zuständigkeit und das Verfahren der Bewilligung.
 
-§ 40 27     Abschuss geschützter Tiere
+§ 40 27         Abschuss geschützter Tiere
 
 ### 1 Die zuständige Dienststelle kann mit Zustimmung des Bundes den Abschuss geschützter Tiere anordnen, soweit der Schutz der Lebensräume, die Erhaltung der Artenvielfalt oder die Gefahr erheblicher Schäden wegen zu hoher Wildbestände eine solche Massnahme erfordert.
 
@@ -347,7 +345,7 @@ source_format: "pdf"
 
 ## insbesondere für den Schutz der Mutter- und Jungtiere, anordnen.
 
-§ 42 28     Ausgebrochene Tiere
+§ 42 28         Ausgebrochene Tiere
 
 ## Die zuständige Dienststelle trifft Massnahmen, damit sich Tiere nach Artikel 8 Absatz 1 der Jagdverordnung, die in die freie Wildbahn gelangt sind, nicht ausbreiten und vermehren.
 
@@ -363,7 +361,7 @@ source_format: "pdf"
 
 ## Die Verhütung von Wildschaden soll die nachhaltige Bewirtschaftung der Wälder und die natürliche Verjüngung mit standortgemässen Baumarten sicherstellen und dem Schutz von Liegenschaften, landwirtschaftlichen Kulturen und Nutztieren dienen.
 
-§ 45 29     Jagdliche Eingriffe
+§ 45 29         Jagdliche Eingriffe
 
 ### 1 Die zuständige Dienststelle kann auf Antrag der Revierkommission oder von Amtes wegen die Regulierung übersetzter Wildbestände oder den Abschuss von einzelnen jagdbaren Tieren, die erheblichen Schaden anrichten, anordnen.
 
@@ -499,7 +497,7 @@ source_format: "pdf"
 
 ## Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 15 Absatz 2, 21 Absatz 1, 25, 26 Absatz 3, 27,
 
-### 28 und 30 dieses Gesetzes werden mit Haft oder Busse bestraft.
+### 28 und 30 dieses Gesetzes werden mit Busse 36a bestraft.
 
 ## X. Übergangs- und Schlussbestimmungen
 
@@ -530,3 +528,97 @@ source_format: "pdf"
 ## Der Präsident: Martin Senn
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1989 2304 und G 1990 365. Vom Bundesrat am 28. Juni 1990 genehmigt.
+
+1 SR 922.0
+
+2 GR 1988 985
+
+3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+13 SR 922.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+16 SR 922.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+25 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97). 28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+29 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+30 SR 281.1
+
+31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+32 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+33 Der Zwischentitel «VII. Jagdkommission» und § 56 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97), aufgehoben.
+
+34 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+35 SRL Nr. 40
+
+36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+36a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+37 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 97).
+
+38 G XVI 19 (SRL Nr. 725)
+
+39 Dieses Gesetz wurde am 16. Dezember 1989 im Kantonsblatt veröffentlicht (K 1989 2304). Die Referendumsfrist lief am 14. Februar 1990 unbenützt ab. Tabelle der Änderungen des Kantonalen Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz) vom 5. Dezember 1989 (G 1990 365)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 19. 1. 04 | K 2004 173 | G 2004 97 | Titel vor § 56, §§ 56, 61 | aufgehoben |
+| §§ 2, 4–6, 8, 10, 11, | geändert |
+
+14–17, 22, 23, 27, 29–32, 34–37, 40, 42, 45, 53, 54, 57, 58
+
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 58 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

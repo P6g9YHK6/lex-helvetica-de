@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711c"
 title: "Verordnung zum Schutz des Sempachersees und seiner Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711c"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2003-02-14"
 in_force_since: "2004-04-01"
@@ -58,11 +58,11 @@ source_format: "pdf"
 
 ### 1 Die Zonen sind in den Schutzplänen Nord und Süd 1:5000 vom 14. Februar 2003 eingezeichnet. Die Schutzpläne sind Bestandteil dieser Verordnung.
 
-### 2 Die Pläne liegen in den Kanzleien der Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee sowie beim Amt für Natur- und Landschaftsschutz zur Einsicht auf.
+### 2 Die Pläne liegen in den Kanzleien der Gemeinden Eich, Neuenkirch, Nottwil, Oberkirch, Schenkon, Sempach und Sursee sowie bei der Dienststelle Umwelt und Energie 1a zur Einsicht auf.
 
 #### § 4 Markierung <a id="art-4"></a>
 
-## Die Ruhezonen für Wasservögel und die Reservatzone werden durch das Amt für Natur- und Landschaftsschutz markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
+## Die Ruhezonen für Wasservögel und die Reservatzone werden durch die Dienststelle Umwelt und Energie markiert, soweit dafür ein Bedarf besteht und die Berufsfischerei nicht behindert wird.
 
 ## II. Schutz- und Nutzungsbestimmungen
 
@@ -96,9 +96,7 @@ source_format: "pdf"
 
 #### § 8 Ruhezone B <a id="art-8"></a>
 
-### 1 In der Ruhezone B für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten während der Brutzeit
-
-## vom 1. April bis 15. August verboten.
+### 1 In der Ruhezone B für Wasservögel sind sämtliche Erholungs- und Sportaktivitäten während der Brutzeit vom 1. April bis 15. August verboten.
 
 ### 2 Erlaubt sind Seeanstösserinnen und Seeanstössern
 
@@ -130,9 +128,7 @@ source_format: "pdf"
 
 ### 3 In den Gebieten der Gemeinden Schenkon, Eich und Sempach, die vom Lärm durch die Nationalstrasse A2 und die Kantonsstrasse K48 besonders betroffen sind, bleiben Lärmschutzmassnahmen sowie Massnahmen zum Bau eines Rad-/Gehweges vorbehalten.
 
-### 4 In der Uferschutzzone sind Einrichtungen für den Privatgebrauch gestattet (Tische, Sitzbänke, Cheminées,
-
-## Spielgeräte und dergleichen), wenn sie zur Wasserzone einen Abstand von mindestens 8 m einhalten und sich in die Uferlandschaft eingliedern. Für kleine Grundstücke können Ausnahmen gestattet werden.
+### 4 In der Uferschutzzone sind Einrichtungen für den Privatgebrauch gestattet (Tische, Sitzbänke, Cheminées, Spielgeräte und dergleichen), wenn sie zur Wasserzone einen Abstand von mindestens 8 m einhalten und sich in die Uferlandschaft eingliedern. Für kleine Grundstücke können Ausnahmen gestattet werden.
 
 ### 5 Die Pflege von Gärten, die zu bewohnten Bauten gehören, ist gestattet, wobei ausser eigenem Kompost keine Dünger und keine Pflanzenschutzmittel verwendet werden dürfen.
 
@@ -176,9 +172,7 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 
 ### 2 In diesen Zonen ist insbesondere Folgendes verboten:
 
-## Geltungsbereich Reservat- Natur- Uferzone schutzzone schutzzone a. Bauten und Anlagen zu x x errichten* oder aufzustellen, namentlich auch – Kleinbauten wie Gartenhäuschen, Materialkisten, – provisorische Bauten und Einrichtungen, – Bodenbefestigungen, naturferne Ufersicherungen, – Mauern und feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), – Feuerstellen und Gartencheminées, – Sport- und Freizeiteinrichtungen, Surfbrettständer b. die natürliche Ufer- oder x x x Riedvegetation zu beeinträchtigen c. Terrainveränderungen jeder Art x x x vorzunehmen, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen und Ähnliches d. Dünger oder x x x Pflanzenschutzmittel auszubringen
-
-## e. Gebiete zu betreten oder zu x<sup>2)</sup> <sup>3)</sup> befahren f. Vieh weiden zu lassen x<sup>4)</sup> x<sup>4)</sup>
+## Geltungsbereich Reservat- Natur- Uferzone schutzzone schutzzone a. Bauten und Anlagen zu x x errichten* oder aufzustellen, namentlich auch – Kleinbauten wie Gartenhäuschen, Materialkisten, – provisorische Bauten und Einrichtungen, – Bodenbefestigungen, naturferne Ufersicherungen, – Mauern und feste Einfriedungen (ohne einfache landwirtschaftliche Viehzäune), – Feuerstellen und Gartencheminées, – Sport- und Freizeiteinrichtungen, Surfbrettständer b. die natürliche Ufer- oder x x x Riedvegetation zu beeinträchtigen c. Terrainveränderungen jeder Art x x x vorzunehmen, namentlich Ablagerungen, Aufschüttungen (einschliesslich landwirtschaftlicher Bodenverbesserungen), Abgrabungen, Entwässerungen und Ähnliches d. Dünger oder x x x Pflanzenschutzmittel auszubringen e. Gebiete zu betreten oder zu x<sup>2)</sup> <sup>3)</sup> befahren f. Vieh weiden zu lassen x<sup>4)</sup> x<sup>4)</sup>
 
 ## g. Rasenschnitt, Gartenabraum, x x Asche und dergleichen abzulagern h. landwirtschaftliche Nutzflächen x x x mit Hecken oder Lebhägen zum Zweck der Erholungsnutzung zu unterteilen i. abseits von Wegen zu reiten x k. zu campieren oder zu zelten, d.h. x x x Wohnwagen, Wohnmobile, Zelte oder dergleichen aufzustellen, einzurichten oder zu nutzen l. Feuer zu machen x x m. Boote und Schwimmkörper aller x x Art zu stationieren x: in der entsprechenden Zone verboten
 
@@ -190,17 +184,17 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 
 ## 3) Seeanstösserinnen und Seeanstössern ist der Zugang zu den eigenen Bauten und Anlagen jederzeit gestattet.
 
-## 4) Vorbehalten bleiben abweichende Vereinbarungen mit dem Amt für Natur- und Landschaftsschutz.
+## 4) Vorbehalten bleiben abweichende Vereinbarungen mit der Dienststelle Umwelt und Energie.
 
 ## 5) zulässig ausserhalb des unmittelbaren Uferbereichs
 
 ### § 15 Pflege und Bewirtschaftung der Reservat- und der Naturschutzzone <a id="art-15"></a>
 
-### 1 Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der Naturschutzzone. Das Amt für Natur- und Landschaftsschutz kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+### 1 Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die Flächen der Reservat- und der Naturschutzzone. Die Dienststelle Umwelt und Energie kann mit ihnen Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
 
-### 2 Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit dem Amt für Natur- und Landschaftsschutz, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
+### 2 Die Streueflächen sind einmal pro Jahr zu mähen. Die extensiv genutzten Wiesen dürfen zwei- bis dreimal pro Jahr gemäht werden. Streueflächen dürfen frühestens am 15. September, extensiv genutzte Wiesen frühestens am 15. Juni gemäht werden; das Schnittgut ist bis 15. Februar wegzuführen. Besteht eine Bewirtschaftungsvereinbarung mit der Dienststelle Umwelt und Energie, gelten die darin festgelegten Schnittintervalle und -zeitpunkte.
 
-### 3 Der Unterhalt bestehender Gräben ist in Absprache mit dem Amt für Natur- und Landschaftsschutz zulässig.
+### 3 Der Unterhalt bestehender Gräben ist in Absprache mit der Dienststelle Umwelt und Energie zulässig.
 
 ### 4 Wird die Pflege der Reservat- oder der Naturschutzzone vernachlässigt, kann der Kanton Ersatzmassnahmen treffen.
 
@@ -222,13 +216,13 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 
 ### 1 Der Schutz, die Nutzung und die Pflege der Gehölze richten sich nach den Bestimmungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 6 .
 
-### 2 Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt das Amt für Natur- und Landschaftsschutz. Im Wald ist die Revierförsterin oder der Revierförster zuständig 7 .
+### 2 Die Bewilligung für das Fällen von Bäumen im Schutzgebiet erteilt die Dienststelle Umwelt und Energie. Im Wald ist die Revierförsterin oder der Revierförster zuständig 7 .
 
 ### 3 Für Ufergehölze oder andere Pflanzungen sind einheimische, standortgerechte Baum- und Straucharten zu verwenden.
 
 #### § 18 Revitalisierung <a id="art-18"></a>
 
-### 1 Das Amt für Natur- und Landschaftsschutz fördert die Wiederherstellung der natürlichen Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
+### 1 Die Dienststelle Umwelt und Energie fördert die Wiederherstellung der natürlichen Ried- und Ufervegetation oder anderer naturnaher und standortgerechter Lebensräume für Tiere und Pflanzen.
 
 ### 2 Massnahmen, die über die Nutzungsbeschränkungen der §§ 9, 10 und 14 sowie über die ordentliche Pflege und Bewirtschaftung gemäss § 15 hinausgehen, sind über Vereinbarungen mit den Grundeigentümerinnen und -eigentümern oder mit den Bewirtschafterinnen und Bewirtschaftern zu verwirklichen.
 
@@ -248,11 +242,11 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 
 ### 1 Zuständig ist
 
-## a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG das Raumplanungsamt gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001 9 ,
+## a. für Ausnahmebewilligungen im Sinn der Artikel 24 ff. RPG die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 8a gemäss § 58 der Planungs- und Bauverordnung vom 27. November 2001 9 ,
 
-## b. für andere Ausnahmebewilligungen das Amt für Natur- und Landschaftsschutz.
+## b. für andere Ausnahmebewilligungen die Dienststelle Umwelt und Energie.
 
-### 2 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 10 entscheidet das Amt für Natur- und Landschaftsschutz.
+### 2 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 10 entscheidet die Dienststelle Umwelt und Energie.
 
 ## III. Widerhandlungen
 
@@ -260,7 +254,9 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 
 ### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 11 mit Gefängnis bis zu einem Jahr oder mit Busse bis 100000 Franken bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 11 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+
+### 40000 Franken. 11a
 
 ### 2 Wer die Vorschriften der §§ 5 Absatz 3, 7, 8, 10 Absatz 3, 14, 15 Absätze 2 und 3 und 16 Absätze 1 und 2 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis
 
@@ -283,3 +279,41 @@ Verbotene Nutzungen in der Reservat-, der Naturschutz- und der Uferschutzzone
 ## Schultheiss: Margrit Fischer-Willimann
 
 ## Staatsschreiber: Viktor Baumeler
+
+\* G 2003 13
+
+1 SRL Nr. 709a
+
+1a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 3, 4, 14, 15, 17, 18 und 20 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+2 SRL Nr. 760
+
+3 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SR 700.1
+
+5 SRL Nr. 703a
+
+6 SRL Nr. 717
+
+7 § 21 Kantonales Waldgesetz (SRL Nr. 945)
+
+8 SR 101
+
+8a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+
+9 SRL Nr. 736
+
+10 SR 451
+
+11 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+11a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+12 V XVI 860 (SRL Nr. 711c) Tabelle der Änderungen der Verordnung zum Schutz des Sempachersees und seiner Ufer vom 14. Februar 2003 (G 2003 13)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 12. 12. 06 | — | G 2006 451 | § 21 | geändert |

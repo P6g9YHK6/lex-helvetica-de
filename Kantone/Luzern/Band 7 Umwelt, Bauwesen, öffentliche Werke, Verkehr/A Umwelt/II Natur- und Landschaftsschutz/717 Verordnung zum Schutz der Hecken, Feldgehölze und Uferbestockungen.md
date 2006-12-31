@@ -3,7 +3,7 @@ canton: "LU"
 nr: "717"
 title: "Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/717"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1989-12-19"
 in_force_since: "2004-04-01"
@@ -24,7 +24,7 @@ source_format: "pdf"
 
 ## I. Allgemeine Bestimmungen
 
-§ 1 4        Zweck
+§ 1 4            Zweck
 
 ## Die Verordnung bezweckt den Schutz und die Pflege der Hecken, Feldgehölze und Uferbestockungen als Lebensräume von Pflanzen und Tieren und als Naturobjekte, welche die Landschaft prägen, den Boden vor Wind und Erosion schützen und die Uferböschungen sichern.
 
@@ -64,7 +64,7 @@ source_format: "pdf"
 
 ### 3 Die Ersatzanpflanzung eines Baumes ist unabhängig vom Stammumfang geschützt. § 3 Absätze 2b und 3 gilt sinngemäss. 10 
 
-§ 5 11       Nutzung und Pflege
+§ 5 11           Nutzung und Pflege
 
 ### 1 Zur Förderung der Vielfalt von Pflanzen und Tieren in Hecken, Feldgehölzen und Uferbestockungen ist die dem Schutzzweck entsprechende Nutzung und Pflege, insbesondere das periodische Auslichten, gestattet.
 
@@ -92,7 +92,7 @@ source_format: "pdf"
 
 ### 2 Ist die Dienststelle Umwelt und Energie 13 zuständig, leitet der Gemeinderat das Gesuch mit seiner Stellungnahme an die Dienststelle weiter. 14 
 
-§ 9 15       Mitteilung der Entscheide
+§ 9 15           Mitteilung der Entscheide
 
 ### 1 Der Gemeinderat teilt seine Entscheide der Dienststelle Umwelt und Energie mit. Diese meldet ihre Entscheide dem Gemeinderat.
 
@@ -102,7 +102,7 @@ source_format: "pdf"
 
 ## III. Schlussbestimmungen
 
-§ 11 18     Wiederherstellung des rechtmässigen Zustands
+§ 11 18         Wiederherstellung des rechtmässigen Zustands
 
 ### 1 Wer dieser Verordnung zuwiderhandelt, kann verpflichtet werden, die widerrechtlich getroffenen Massnahmen auf eigene Kosten rückgängig zu machen oder die Kosten zu übernehmen, die aus der Beseitigung des Schadens entstehen.
 
@@ -112,9 +112,9 @@ source_format: "pdf"
 
 ### 4 Die Wiederherstellungsmassnahmen sind vom Grundeigentümer und vom Bewirtschafter zu dulden.
 
-§ 12 19     Strafbestimmungen
+§ 12 19         Strafbestimmungen
 
-### 1 Wer vorsätzlich und ohne Berechtigung ein Schutzobjekt zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder Busse bis 100000 Franken bestraft. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 1 Wer vorsätzlich und ohne Berechtigung ein Schutzobjekt zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. 19a 
 
 ### 2 Wer gegen die Verbote der §§ 3 Absatz 2, 4 Absatz 3 und 5 Absatz 3 verstösst, wird gemäss § 53 Absatz 2b
 
@@ -137,3 +137,61 @@ source_format: "pdf"
 ## Der Schultheiss: Bühler
 
 ## Der Staatsschreiber: Baumeler
+
+\* G 1990 262. Fassung des Titels gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+4 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+5 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+6 SR 921.0
+
+7 Gemäss Anhang 4.3 und 4.5 der Verordnung des Bundesrates über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986 in der Fassung vom 16. September 1992 (SR 814.013) dürfen Pflanzenbehandlungsmittel, Dünger und diesen gleichgestellte Erzeugnisse in Hecken und Feldgehölzen (inkl. Uferbestockungen) nicht verwendet werden. Das Verbot gilt auch für einen Streifen von drei Metern Breite entlang von Hecken, Feldgehölzen und oberirdischen Gewässern.
+
+8 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+9 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+10 Eingefügt durch Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+11 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+12 Aufgehoben durch Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+13 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 8 und 9 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+14 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+15 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+17 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+18 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+19 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+19a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+20 G 1987 93 (SRL Nr. 717) Tabelle der Änderungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 (G 1990 262)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 19. 3. 93 | K 1993 680 | G 1993 174 | § 6 | aufgehoben |
+| Titel, Ingress, §§ 1–5, | geändert |
+
+8–12
+
+| 2. | Änderung | 23. 3. 04 | — | G 2004 176 | § 10 | aufgehoben |
+|---|---|---|---|---|---|---|
+| Ingress, § 9 | geändert |
+| 3. | Änderung | 12. 12. 06 | — | G 2006 451 | § 12 | geändert |

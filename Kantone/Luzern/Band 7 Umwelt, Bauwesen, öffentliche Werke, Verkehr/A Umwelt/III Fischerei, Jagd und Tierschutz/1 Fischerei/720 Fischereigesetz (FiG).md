@@ -4,7 +4,7 @@ nr: "720"
 title: "Fischereigesetz"
 short: "FiG"
 link: "https://srl.lu.ch/app/de/texts_of_law/720"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1997-06-30"
 in_force_since: "2004-04-01"
@@ -65,7 +65,7 @@ source_format: "pdf"
 
 ### 2 Als Sportfischerin oder -fischer gilt, wer den Fischfang als Freizeitbeschäftigung und zur Erholung ausübt und in der Regel nur Angelgeräte verwendet.
 
-§ 5a 4      Zuständige Behörden
+§ 5a 4          Zuständige Behörden
 
 ### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die fischereirechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
@@ -73,7 +73,7 @@ source_format: "pdf"
 
 ### 3 Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-§ 5b 5      Fischereiaufseherinnen und -aufseher
+§ 5b 5          Fischereiaufseherinnen und -aufseher
 
 ### 1 Das zuständige Departement wählt kantonale Fischereiaufseherinnen und -aufseher.
 
@@ -91,7 +91,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat bezeichnet die Gewässer, die für die Fischerei verpachtet werden.
 
-§ 7 6        Fischereireviere
+§ 7 6            Fischereireviere
 
 ## Die zuständige Dienststelle bestimmt die Grenzen der Fischereireviere nach den anerkannten Grundsätzen der Fischerei.
 
@@ -101,7 +101,7 @@ source_format: "pdf"
 
 ### 2 Der Schatzungswert richtet sich nach dem Nutzungswert des Fischereireviers bei Pachtbeginn.
 
-§ 9 8        Fischereiberechtigte
+§ 9 8            Fischereiberechtigte
 
 ### 1 Fischereiberechtigte sind Pächterinnen und Pächter sowie Gäste.
 
@@ -149,7 +149,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat bezeichnet die Gewässer, für die Fischereipatente ausgegeben werden.
 
-§ 15 12     Patenterteilung
+§ 15 12         Patenterteilung
 
 ## Die Fischereipatente werden von der zuständigen Dienststelle erteilt.
 
@@ -221,27 +221,27 @@ source_format: "pdf"
 
 ### 3 Zerstörte Lebensräume sind nach Möglichkeit wiederherzustellen.
 
-§ 25 15     Eingriffe und Massnahmen
+§ 25 15         Eingriffe und Massnahmen
 
 ## Technische Eingriffe in die Gewässer gemäss dem Artikel 8 und Massnahmen nach den Artikeln 9 und 10 des Bundesgesetzes über die Fischerei erfordern eine Bewilligung der zuständigen Dienststelle.
 
-§ 26 16     Lebensräume für gefährdete Arten und Rassen
+§ 26 16         Lebensräume für gefährdete Arten und Rassen
 
 ### 1 Die zuständige Dienststelle bezeichnet die Gewässerabschnitte, in denen gemäss der Verordnung zum Bundesgesetz über die Fischerei vom 24. November 1993 17 als gefährdet geltende Fische und Krebse leben.
 
 ### 2 Sie kann zum Schutz, zur Verbesserung oder zur Wiederherstellung der Lebensräume gefährdeter Arten und Rassen von Fischen und Krebsen die erforderlichen Massnahmen anordnen.
 
-§ 27 18     Schutz von Lebensgemeinschaften
+§ 27 18         Schutz von Lebensgemeinschaften
 
 ## Die zuständige Dienststelle kann zum Schutz, zur Verbesserung oder zur Wiederherstellung von Lebensgemeinschaften an und in Gewässern zeitliche und örtliche Fangeinschränkungen erlassen.
 
 ## V. Grundlagenbeschaffung
 
-§ 28 19     Fang- und Besatzstatistik
+§ 28 19         Fang- und Besatzstatistik
 
 ## Pächterinnen und Pächter, Gäste sowie Patentinhaberinnen und -inhaber haben der zuständigen Dienststelle jährlich die für die Fang- und Besatzstatistik erforderlichen Angaben zu machen. Die Fang- und Besatzstatistik hat das Kalenderjahr zu umfassen.
 
-§ 29 20     Bestandeserhebungen
+§ 29 20         Bestandeserhebungen
 
 ## Die zuständige Dienststelle erhebt periodisch die Zusammensetzung der Fisch- und Krebsbestände.
 
@@ -251,7 +251,7 @@ source_format: "pdf"
 
 ## Der Kanton unterstützt Bestrebungen zur Förderung einer nachhaltigen Fischerei und zur ökologisch angemessenen Hebung des Fisch- und Krebsbestands im Rahmen des im Voranschlag genehmigten Kredits.
 
-§ 31 21     Fisch- und Krebseinsätze
+§ 31 21         Fisch- und Krebseinsätze
 
 ### 1 Fisch- und Krebseinsätze müssen fischereiwirtschaftlich und ökologisch sinnvoll sein.
 
@@ -259,11 +259,11 @@ source_format: "pdf"
 
 ### 3 Die Inhaberinnen und Inhaber von Sonderrechten haben an die Kosten der Fisch- und Krebseinsätze in das betreffende Gewässer einen angemessenen Beitrag zu leisten.
 
-§ 32 22     Fischzuchtanlagen
+§ 32 22         Fischzuchtanlagen
 
 ## Für die Fischzucht kann die zuständige Dienststelle geeignete Anlagen betreiben.
 
-§ 33 23     Sonderfänge
+§ 33 23         Sonderfänge
 
 ## Sonderfänge im Sinn von Artikel 3 der Verordnung zum Bundesgesetz über die Fischerei bedürfen einer Bewilligung der zuständigen Dienststelle.
 
@@ -275,15 +275,17 @@ source_format: "pdf"
 
 ### § 38 Strafbestimmungen <a id="art-38"></a>
 
-### 1 Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 11 Absatz 2, 19, 20 Absatz 2, 23, 28, 31 Absatz 2 und 33 dieses Gesetzes oder gegen ein Verbot, das in der gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, werden mit Haft oder Busse bestraft.
+### 1 Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 11 Absatz 2, 19, 20 Absatz 2, 23, 28, 31 Absatz 2 und 33 dieses Gesetzes oder gegen ein Verbot, das in der gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, werden mit Busse 24a bestraft.
 
 ### 2 Vorbehalten bleiben die Artikel 16 und 17 des Bundesgesetzes über die Fischerei.
 
 #### § 39 Strafverfolgung <a id="art-39"></a>
 
-## Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 25 .
+## Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen des
 
-§ 40 26     Entzug der Fischereiberechtigung
+## Gesetzes über die Strafprozessordnung vom 3. Juni 1957 25 .
+
+§ 40 26         Entzug der Fischereiberechtigung
 
 ## Bei schwerer oder wiederholter Verletzung fischereirechtlicher Bestimmungen kann die zuständige Dienststelle die Fischereiberechtigung entziehen.
 
@@ -320,3 +322,89 @@ source_format: "pdf"
 ## Der Präsident: Josef Wermelinger
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1997 1889 und G 1997 285
+
+1 SR 923.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 GR 1996 1094
+
+3 SRL Nr. 730
+
+4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+5 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+16 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+17 SR 923.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+24 Der Zwischentitel «VII. Zuständigkeit» und die §§ 34–37 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92), aufgehoben.
+
+24a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+25 SRL Nr. 305 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+28 SRL Nr. 40
+
+29 SRL Nr. 735
+
+30 SRL Nr. 755
+
+31 SRL Nr. 758a
+
+32 SRL Nr. 760
+
+33 G 1979 109 (SRL Nr. 720)
+
+34 Vom Bund am 2. Oktober 1997 genehmigt.
+
+35 Die Referendumsfrist lief am 3. September 1997 unbenützt ab (K 1997 2419). Tabelle der Änderungen des Fischereigesetzes vom 30. Juni 1997 (G 1997 285)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 19. 1. 04 | K 2004 168 | G 2004 92 | Titel vor § 34, §§ 34–37 | aufgehoben |
+| §§ 7–12, 15, 17, 20, | geändert |
+
+25–29, 31–33, 40, 41 §§ 5a, 5b eingefügt
+
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 38 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

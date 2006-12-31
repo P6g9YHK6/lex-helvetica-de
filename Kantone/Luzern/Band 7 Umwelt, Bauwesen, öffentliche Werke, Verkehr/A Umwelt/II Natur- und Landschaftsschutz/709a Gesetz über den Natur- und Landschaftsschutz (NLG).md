@@ -4,7 +4,7 @@ nr: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 short: "NLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/709a"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1990-09-18"
 in_force_since: "2004-04-01"
@@ -49,11 +49,9 @@ source_format: "pdf"
 
 ### 3 Der Kanton kann die Gemeinden zur Mitwirkung bei seinen Erhebungen und Massnahmen heranziehen.
 
-§ 3a 6      Zuständige Behörden
+§ 3a 6          Zuständige Behörden
 
-### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen besorgen die laufenden
-
-## Geschäfte des Natur- und Landschaftsschutzes, soweit dieses Gesetz nichts anderes regelt. Sie wirken bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit, beraten die Gemeinden bei ihren Aufgaben in diesem Bereich und erteilen Ausnahmebewilligungen nach Artikel 22 Absätze 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
+### 1 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen besorgen die laufenden Geschäfte des Natur- und Landschaftsschutzes, soweit dieses Gesetz nichts anderes regelt. Sie wirken bei der Ausarbeitung und Durchführung von Naturschutzmassnahmen des Kantons mit, beraten die Gemeinden bei ihren Aufgaben in diesem Bereich und erteilen Ausnahmebewilligungen nach Artikel 22 Absätze 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966.
 
 ### 2 Der Regierungsrat kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
@@ -61,7 +59,7 @@ source_format: "pdf"
 
 ### 4 Vorbehalten bleiben die Vorschriften über die Ausgabenkompetenzen.
 
-§ 3b 7      Verantwortliche Stelle der Gemeinde
+§ 3b 7          Verantwortliche Stelle der Gemeinde
 
 ## Die Gemeinden bezeichnen eine Stelle, die für den Natur- und Landschaftsschutz verantwortlich ist. Der Kanton fördert die Aus- und Weiterbildung der Verantwortlichen.
 
@@ -93,7 +91,7 @@ source_format: "pdf"
 
 ## c. Beiträge allenfalls unter Bedingungen und Auflagen gewähren oder verweigern.
 
-§ 6 9        Stellungnahme der zuständigen Dienststelle
+§ 6 9            Stellungnahme der zuständigen Dienststelle
 
 ## Haben Entscheide oder Beschlüsse von Kanton oder Gemeinden auf die Landschaften oder die Lebensräume von Tieren und Pflanzen, die in den Bestandesaufnahmen nach § 15 enthalten sind, erhebliche Auswirkungen, ist vorgängig die Stellungnahme der zuständigen Dienststelle einzuholen.
 
@@ -213,7 +211,7 @@ source_format: "pdf"
 
 ### 3 Das Inventar enthält eine Umschreibung der Objekte, die massgeblichen Kriterien für ihre Einstufung und Aussagen über die erforderlichen Schutzmassnahmen.
 
-§ 18 13     Inventar der Objekte von lokaler Bedeutung
+§ 18 13         Inventar der Objekte von lokaler Bedeutung
 
 ### 1 Die Gemeinden erlassen nach Anhören der zuständigen Dienststelle ein Inventar der Objekte, denen lokale
 
@@ -291,7 +289,7 @@ source_format: "pdf"
 
 ### 2 Soweit andere Massnahmen nicht genügen, können Grundstücke oder dingliche Rechte enteignet werden.
 
-§ 27 14     Pflegepläne
+§ 27 14         Pflegepläne
 
 ### 1 Trifft der Kanton eine Schutzmassnahme, kann die zuständige Dienststelle einen Pflegeplan aufstellen. Die betroffenen Gemeinden und Grundeigentümer und/oder Bewirtschafter sind anzuhören.
 
@@ -307,7 +305,7 @@ source_format: "pdf"
 
 ### 3 Ist der Bewirtschafter nicht bereit, die vorgesehenen Nutzungs- und Unterhaltsmassnahmen durchzuführen, können er und der Eigentümer durch Verfügung der zuständigen Behörde verpflichtet werden, die Vornahme durch Dritte zu dulden.
 
-§ 29 15     Ausnahmen von Schutzvorschriften
+§ 29 15         Ausnahmen von Schutzvorschriften
 
 ### 1 Ausnahmen von den Schutzvorschriften in Verordnungen können bewilligt werden, wenn sie im Interesse des Schutzziels liegen oder wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist. Die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
 
@@ -415,7 +413,7 @@ source_format: "pdf"
 
 ### 2. Schutzverordnungen 26
 
-§ 44 27     Auflage, Einsprachen
+§ 44 27         Auflage, Einsprachen
 
 ### 1 Kantonale Schutzverordnungen sind durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz, kommunale Schutzverordnungen durch den Gemeinderat während 30 Tagen auf der Gemeindeverwaltung öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit während der Auflagefrist hinzuweisen.
 
@@ -425,7 +423,7 @@ source_format: "pdf"
 
 ### 4 Die Instruktionsinstanz prüft die Einsprachen bei kantonalen, der Gemeinderat bei kommunalen Schutzverordnungen. Diese Behörden oder die anstelle des Gemeinderates von diesem bestimmte Vertretung versuchen, die Einsprachen gütlich zu erledigen.
 
-§ 45 28     Beschlussfassung, Genehmigung
+§ 45 28         Beschlussfassung, Genehmigung
 
 ### 1 Der Regierungsrat beschliesst kantonale Schutzverordnungen und entscheidet über allfällige dagegen gerichtete Einsprachen. Bei kommunalen Schutzverordnungen stehen diese Befugnisse der zuständigen Gemeindebehörde zu. Kommunale Schutzverordnungen können innert 20 Tagen seit dem Tag der Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
@@ -433,7 +431,7 @@ source_format: "pdf"
 
 ### 3 Der Entscheid des Regierungsrates nach Absatz 2 kann mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit der Regierungsrat über die Beschwerden befindet oder Anordnungen trifft, an deren Änderung oder Aufhebung ein schutzwürdiges Interesse besteht.
 
-§ 45a 29   Koordination, Veröffentlichung
+§ 45a 29       Koordination, Veröffentlichung
 
 ### 1 Verlangen es die Grundsätze der Verfahrenskoordination, erlässt der Regierungsrat mit seinen Entscheiden nach § 45 Absätze 1 und 2 zugleich alle weiteren, in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler Behörden. Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss §
 
@@ -449,13 +447,13 @@ source_format: "pdf"
 
 ### 4. Rechtsschutz
 
-§ 47 30     Rechtsmittel
+§ 47 30         Rechtsmittel
 
 ### 1 Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 31 angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
 ### 2 Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes, des Strassengesetzes 32 , des Weggesetzes 33 oder des Wasserbaugesetzes 34 anfechtbar.
 
-§ 48 35     Einsprache- und Beschwerdebefugnis
+§ 48 35         Einsprache- und Beschwerdebefugnis
 
 ### 1 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
 
@@ -501,19 +499,25 @@ source_format: "pdf"
 
 ### 4 Die Wiederherstellungsmassnahmen sind vom Grundeigentümer und vom Bewirtschafter zu dulden.
 
-§ 52 36     Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
+§ 52 36         Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
 
 ## Die zuständigen Behörden können ihre öffentlich-rechtlichen Eigentumsbeschränkungen, die sich auf das Gesetz oder die gestützt darauf erlassenen Verordnungen oder Verfügungen abstützen, im Grundbuch anmerken lassen.
 
 ### § 53 Strafbestimmungen <a id="art-53"></a>
 
-### 1 Mit Gefängnis bis zu einem Jahr oder Busse bis 100000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 1 Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+
+### 40000 Franken. 36a
 
 ### 2 Mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer
 
 ## a. eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
 
 ## b. einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+
+§ 53a 36b      Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen
+
+## Soweit Strafbestimmungen in Bau- und Zonenreglementen als Strafe gemäss § 53 Absatz 1 dieses Gesetzes Gefängnis bis zu einem Jahr oder Busse bis zu 100000 Franken androhen, tritt an deren Stelle Freiheitsstrafe bis zu einem Jahr oder Geldstrafe. Soweit sie als Strafe Haft oder Busse androhen, tritt an deren Stelle Busse.
 
 ## X. Übergangs- und Schlussbestimmungen
 
@@ -536,3 +540,102 @@ source_format: "pdf"
 ## Der Präsident: Joseph Hardegger
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1990 1866 und G 1990 572
+
+1 SR 101
+
+2 SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+4 GR 1989 1070
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+6 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+7 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+8 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von Absatz 4 neu gefasst.
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+11 Gemäss den Artikeln 5 und 18a des Bundesgesetzes über den Natur- und Heimatschutz stellt der Bundesrat nach Anhören der Kantone ein Inventar der Objekte von nationaler Bedeutung auf.
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+16 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+17 SR 910.1
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+19 SRL Nr. 601
+
+20 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+22 SRL Nr. 610
+
+23 Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben.
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+25 Die Sachüberschrift «Planungszonen» wurde durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 26 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+31 SRL Nr. 40
+
+32 SRL Nr. 755
+
+33 SRL Nr. 758a
+
+34 SRL Nr. 760
+
+35 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+36a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+36b Eingefügt durch Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+37 SRL Nr. 914
+
+38 Mit Anhang zum vorliegenden Gesetz wurden geändert: –   Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 30. November 1981 (SRL Nr. 914). –   Planungs- und Baugesetz vom 7. März 1989 (SRL Nr. 735).
+
+39 Das Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 wurde am 22. September 1990 im Kantonsblatt veröffentlicht (K 1990 1866). Die Referendumsfrist lief am 21. November 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 (G 1990 572)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Staatsbeitrags- | 17. 9. 96 | K 1996 2542 | G 1996 275 | § 35 | geändert |
+
+gesetz
+
+| 2. | Änderung | 19. 1. 04 | K 2004 161 | G 2004 85 | Titel vor § 39, | aufgehoben |
+|---|---|---|---|---|---|---|
+
+§§ 39–42 Ingress, §§ 3, 5, 6, 10, 17, geändert 18, 27, 29, 32, 36, Titel vor § 43, §§ 43–45, 47, 48, 52 §§ 3a, 3b, Titel vor § 44, eingefügt § 45a
+
+| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 53 | geändert |
+|---|---|---|---|---|---|---|
+| ordnung, Änderung | § 53a | eingefügt |

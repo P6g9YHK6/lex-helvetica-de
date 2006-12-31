@@ -4,7 +4,7 @@ nr: "3"
 title: "Verordnung zum Bürgerrechtsgesetz"
 short: "KBüV"
 link: "https://srl.lu.ch/app/de/texts_of_law/3"
-version_date: "2003-07-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1995-05-09"
 in_force_since: "2003-07-01"
@@ -17,9 +17,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 18 Absatz 4, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 1994 1 sowie auf § 148 des Stimmrechtsgesetzes vom
-
-### 25. Oktober 1988 2 ,
+## gestützt auf die §§ 6 Absatz 3, 11 Absatz 2, 27 Absatz 3, 33 und 36 des Bürgerrechtsgesetzes vom 21. November 1994 1 sowie auf § 148 des Stimmrechtsgesetzes vom 25. Oktober 1988 2 , 3 
 
 ## auf Antrag des Justizdepartementes,
 
@@ -29,53 +27,45 @@ source_format: "pdf"
 
 ### 1. Allgemeines
 
-#### § 1 Zuständige Behörde <a id="art-1"></a>
-
-## Wo das Bürgerrechtsgesetz oder die Verordnung bestimmte Aufgaben dem Bürgerrat oder dem Gemeinderat überträgt, ist für die Gemeinden Luzern, Beromünster, Sursee und Willisau-Stadt der Bürgerrat und für die übrigen Gemeinden der Gemeinderat zuständig.
+## § 1 4 <a id="art-1"></a>
 
 ### § 2 Gesuchsunterlagen <a id="art-2"></a>
 
-### 1 Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienschein oder der Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen.
+### 1 Dem Gesuch um Einbürgerung nach § 11 des Bürgerrechtsgesetzes sind der Familienausweis oder der Personenstandsausweis, ein Auszug aus dem eidgenössischen Strafregister, ein Auszug aus dem Betreibungsregister der Wohnsitzgemeinde sowie der Ausweis über den Wohnsitz oder den Aufenthalt beizulegen. 5 
 
-### 2 Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienschein.
+### 2 Für Gesuchsteller und Gesuchstellerinnen der gleichen Familie genügt ein einziger Familienausweis. 5
 
 ### 3 Die Behörde kann die Unterlagen auch selber einfordern. Sie verrechnet den Gesuchstellenden die dadurch entstehenden Kosten. 
 
 #### § 3 Abklärungen <a id="art-3"></a>
 
-### 1 Der Bürger- oder der Gemeinderat lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des Justizdepartementes einen Einbürgerungsbericht erstellen.
+### 1 Der Bürger- oder der Gemeinderat lässt bei ausländischen Gesuchstellern und Gesuchstellerinnen nach den Weisungen des Justiz- und Sicherheitsdepartementes 6 einen Einbürgerungsbericht erstellen.
 
 ### 2 Er kann weitere Unterlagen einfordern und Abklärungen treffen, um festzustellen, ob die Voraussetzungen für die Einbürgerung erfüllt sind. 
 
 #### § 4 Ausländische Gesuchsteller <a id="art-4"></a>
 
-### 1 Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justizdepartement unverzüglich zur Kenntnis zu bringen.
+### 1 Die Gesuche von ausländischen Gesuchstellern und Gesuchstellerinnen sind dem Justiz- und Sicherheitsdepartement unverzüglich zur Kenntnis zu bringen.
 
-### 2 Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Justizdepartement das Kantonsbürgerrecht erteilt hat.
+### 2 Ausländer und Ausländerinnen, denen das Gemeindebürgerrecht zugesichert wurde, sind darauf hinzuweisen, dass die Einbürgerung erst rechtsgültig wird, wenn die eidgenössische Einbürgerungsbewilligung vorliegt und das Justiz- und Sicherheitsdepartement das Kantonsbürgerrecht erteilt hat.
 
-### 3 Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justizdepartement mit allen Gesuchsunterlagen zuzustellen.
+### 3 Der Entscheid über die Zusicherung des Gemeindebürgerrechts ist dem Justiz- und Sicherheitsdepartement mit allen Gesuchsunterlagen zuzustellen.
 
 ### 2. Mitteilungen
 
-#### § 5 Mitteilung an die Heimatgemeinden <a id="art-5"></a>
+§ 5 7            Mitteilung an die Zivilstandsämter
 
-### 1 Nachdem die Änderung im Bürgerrecht rechtskräftig geworden ist, macht das Zivilstandsamt oder die Bürgerratskanzlei Mitteilung an die Zivilstandsämter der neuen Heimatgemeinde und der bisherigen Heimatgemeinden.
+### 1 Nachdem die Änderung im Bürgerrecht für Schweizerinnen und Schweizer rechtskräftig geworden ist, teilt die in der Gemeinde zuständige Behörde dies dem Zivilstandsamt nach § 4a der Verordnung über das Zivilstandswesen vom 25. September 2001 8 mit.
 
-### 2 Bei ausländischen Gesuchstellern und Gesuchstellerinnen macht das Justizdepartement die Mitteilung gemäss Absatz 1.
+### 2 Bei ausländischen Gesuchstellerinnen und Gesuchstellern macht das Justiz- und Sicherheitsdepartement die Mitteilung gemäss Absatz 1.
 
-#### § 6 Mitteilung an den Sektionschef <a id="art-6"></a>
+§ 6 9            Mitteilung an den Sektionschef
 
-## Das Zivilstandsamt oder die Bürgerratskanzlei meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind.
+## Die Gemeindekanzlei der Heimatgemeinde meldet Bürgerrechtsveränderungen dem Sektionschef, wenn Personen im dienstpflichtigen Alter betroffen sind. 
 
-### § 7 Mitteilung an den Bürgerregisterführer <a id="art-7"></a>
+## §§ 7 und 8 10
 
-## Die Zivilstandsämter von Luzern, Beromünster, Sursee und Willisau-Stadt teilen dem Bürgerrat ihrer Gemeinde alle gemeldeten Bürgerrechtsveränderungen mit.
-
-### § 8 Form der Mitteilungen <a id="art-8"></a>
-
-## Die Mitteilungen erfolgen schriftlich. Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 3 .
-
-### 3. Mehrere Bürgerrechte 4
+### 3. Mehrere Bürgerrechte 11
 
 #### § 9 Einbürgerung in einer luzernischen Gemeinde <a id="art-9"></a>
 
@@ -83,9 +73,9 @@ source_format: "pdf"
 
 ### 2 Sie gibt ihnen zugleich Gelegenheit, innert 30 Tagen den Nachweis zu erbringen, dass sie den Verzicht auf die überzähligen Bürgerrechte erklärt haben, und macht sie auf die Konsequenzen gemäss den §§ 16 und 20 des Bürgerrechtsgesetzes aufmerksam.
 
-### 3 Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Bürger- oder Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit.<sup>5</sup>
+### 3 Verzichtet ein Gesuchsteller oder eine Gesuchstellerin bei der Einbürgerung in eine luzernische Gemeinde nicht nur auf die überzähligen, sondern auf weitere bisherige luzernische Bürgerrechte, so stellt der Bürger- oder Gemeinderat der Einbürgerungsgemeinde zusammen mit dem Einbürgerungsentscheid auch den Verlust der betreffenden luzernischen Bürgerrechte fest und teilt diesen den betroffenen Heimatgemeinden mit. 12 
 
-### 4 Der Bürger- oder der Gemeinderat entscheidet über das Einbürgerungsgesuch auch dann, wenn eine Erklärung gemäss Absatz 2 unterbleibt oder wenn diese ungenügend ist. Gleichzeitig stellt er fest, welche luzernischen Bürgerrechte mit der Einbürgerung entfallen sind. 5 
+### 4 Der Bürger- oder der Gemeinderat entscheidet über das Einbürgerungsgesuch auch dann, wenn eine Erklärung gemäss Absatz 2 unterbleibt oder wenn diese ungenügend ist. Gleichzeitig stellt er fest, welche luzernischen Bürgerrechte mit der Einbürgerung entfallen sind. 12 
 
 #### § 10 Rechtswirksamkeit der Einbürgerung <a id="art-10"></a>
 
@@ -99,83 +89,9 @@ source_format: "pdf"
 
 ### 3 Widersprechen die vorliegenden Bestimmungen des kantonalen Rechts denjenigen des Einbürgerungskantons, so haben sich der Bürger- oder der Gemeinderat gemäss Absatz 1 mit der zuständigen Behörde des Einbürgerungskantons zu verständigen.
 
-### 4. Einbürgerungstaxen
+## Zwischentitel 13
 
-#### § 12 Berechnung <a id="art-12"></a>
-
-### 1 Die Einbürgerungstaxen für den Erwerb des Gemeinde- und des Kantonsbürgerrechts durch ausländische Gesuchsteller und Gesuchstellerinnen berechnen sich aufgrund des steuerbaren Einkommens zuzüglich 30 Prozent des steuerbaren Vermögens. Sie betragen von diesem Anrechnungswert für das Kantons- und das Gemeindebürgerrecht je
-
-### 100 Franken bei einem Anrechnungswert unter 40 001 Franken und zusätzlich
-
-### 1 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 1,5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 2 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 3 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 4 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 6 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 7 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 8,5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 10 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 11,5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 13 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 14,5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 16 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 17,5 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-### 19 % der nächsten 10 000 Franken oder eines Bruchteils davon,
-
-## 20,5 % der nächsten 10 000 Franken oder eines Bruchteils davon.
-
-### 2 Der Anhang enthält eine Hilfstabelle für die Berechnung der Einbürgerungstaxen gemäss Absatz 1.
-
-#### § 13 Berechnung für gemeinsam eingebürgerte Ehepaare <a id="art-13"></a>
-
-### 1 Ehepaare schulden zusammen nur eine Einbürgerungstaxe.
-
-### 2 Die Einbürgerungstaxe berechnet sich nach dem steuerbaren Familieneinkommen und dem steuerbaren Familienvermögen.
-
-### 3 Werden Ehegatten getrennt besteuert, werden die steuerbaren Einkommen und Vermögen für die Berechnung der Einbürgerungstaxe zusammengezählt.
-
-#### § 14 Berechnung für individuell eingebürgerte Ehepaare <a id="art-14"></a>
-
-### 1 Werden Ehegatten individuell eingebürgert, schulden sie je die Hälfte der aufgrund des Familieneinkommens errechneten Einbürgerungstaxe.
-
-### 2 Werden Ehegatten getrennt besteuert, wird die Einbürgerungstaxe bei der individuellen Einbürgerung für jeden Ehegatten getrennt erhoben und in Rechnung gestellt. 
-
-#### § 15 Reduktionen <a id="art-15"></a>
-
-## Die Einbürgerungstaxe reduziert sich um 30 Prozent für Gesuchsteller und Gesuchstellerinnen, die
-
-## a. in der Schweiz geboren und aufgewachsen sind oder
-
-## b. seit mehr als 20 Jahren in der Schweiz wohnen.
-
-### § 16 Maximale Reduktion <a id="art-16"></a>
-
-### 1 Die Einbürgerungstaxe beträgt für das Gemeinde- und für das Kantonsbürgerrecht mindestens je 100 Franken.
-
-### 2 Können die Eingebürgerten Reduktionsgründe gemäss § 15 geltend machen, beträgt die Reduktion gesamthaft höchstens 50 Prozent der Einbürgerungstaxe gemäss § 12. 
-
-#### § 17 Fälligkeit und Inkasso <a id="art-17"></a>
-
-### 1 Die Einbürgerungstaxe wird mit Rechtskraft des Einbürgerungsentscheids fällig.
-
-### 2 Sie wird von der Einbürgerungsgemeinde für sich und vom Justizdepartement für sich und für den Bund eingefordert.
+## §§ 12–17 13
 
 ## II. Korporationsbürgerrecht
 
@@ -211,15 +127,15 @@ source_format: "pdf"
 
 ## c. die Eigentümerinnen und Eigentümer der berechtigten Grundstücke.
 
-### 2 Es kann weitere Angaben enthalten, soweit sie für die Stimmberechtigung von Bedeutung sind (§ 7 Stimmrechtsgesetz 6 ).
+### 2 Es kann weitere Angaben enthalten, soweit sie für die Stimmberechtigung von Bedeutung sind (§ 7 Stimmrechtsgesetz).
 
 ## III. Gebühren
 
 ## § 21 <a id="art-21"></a>
 
-## Für die Verrichtungen im Rahmen des Einbürgerungsverfahrens erheben die Gemeinden und das Justizdepartement Gebühren gemäss der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni
+## Für die Verrichtungen im Rahmen des Einbürgerungsverfahrens erheben die Gemeinden und das Justiz- und Sicherheitsdepartement Gebühren gemäss der Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 1994 14 und gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982
 
-### 1994 7 und gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 8 .
+15  .
 
 ## IV. Schlussbestimmung
 
@@ -234,3 +150,48 @@ source_format: "pdf"
 ## Der Schultheiss: Fässler
 
 ## Der Staatsschreiber: Baumeler
+
+## Anhang 16
+
+\* G 1995 147
+
+1 SRL Nr. 2. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+4 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+5 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+6 Departementsbezeichnung in den §§ 3, 4 und 21 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+
+7 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+8 SRL Nr. 201
+
+9 Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+10 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466).
+
+11 Fassung gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43).
+
+12 Gemäss Änderung vom 23. Januar 1998, in Kraft seit dem 1. März 1998 (G 1998 43), wurde ein neuer Absatz 3 eingefügt, der bisherige Absatz 3 wurde neu zu Absatz 4.
+
+13 Der Zwischentitel «4. Einbürgerungstaxen» und die §§ 12–17 wurden durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466), aufgehoben.
+
+14 SRL Nr. 687
+
+15 SRL Nr. 681
+
+16 Aufgehoben durch Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 466). Tabelle der Änderungen der Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995 (G 1995 147)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Band | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 1. 98 | — | G 1998 43 | Titel vor § 9, § 9 | geändert |
+| 2. | Änderung | 19. 12. 06 | — | G 2006 466 | §§ 1, 7, 8, Titel vor § 12, | aufgehoben |
+
+§§ 12–17, Anhang Ingress, §§ 2, 5, 6 geändert

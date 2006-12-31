@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -1198,3 +1198,108 @@ Verfahren vor dem Regierungsstatthalter oder der Regierungsstatthalterin
 ## Der Präsident: Hans Lustenberger
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 2004 1205 und G 2004 381
+
+1 SRL Nr. 1
+
+2 GR 2004 403
+
+3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SRL Nr. 400a
+
+5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6 SRL Nr. 585
+
+7 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 SRL Nr. 30
+
+9 SR 210
+
+10 SRL Nr. 29
+
+11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+12 G 2003 265 (SRL Nr. 156)
+
+13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+14 SRL Nr. 2
+
+15 SRL Nr. 10
+
+16 SRL Nr. 40
+
+17 G XVI 273 (SRL Nr. 150)
+
+18 SRL Nr. 187
+
+19 SRL Nr. 255
+
+20 SRL Nr. 260
+
+21 SRL Nr. 400a
+
+22 SRL Nr. 546
+
+23 SRL Nr. 770
+
+24 SRL Nr. 775
+
+25 SRL Nr. 892
+
+26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202). 27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859).
+
+## Anhang 1
+
+## Die Einwohnergemeinden des Kantons Luzern (§ 3)
+
+## Amt Luzern Adligenswil Greppen Luzern Schwarzenberg Buchrain Honau Malters Udligenswil Dierikon Horw Meggen Vitznau Ebikon Kriens Meierskappel Weggis Gisikon Littau Root
+
+## Amt Hochdorf Aesch Gelfingen Mosen Schongau Altwis Hämikon Müswangen Sulz Ballwil Hitzkirch Rain Emmen Hochdorf Retschwil Ermensee Hohenrain Römerswil Eschenbach Inwil Rothenburg
+
+## Amt Sursee Beromünster Gunzwil Nottwil Schlierbach Büron Hildisrieden Oberkirch Sempach Buttisholz Knutwil Pfeffikon Sursee Eich Mauensee Rickenbach Triengen Geuensee Neudorf Ruswil Winikon Grosswangen Neuenkirch Schenkon Wolhusen
+
+## Amt Willisau Alberswil Ettiswil Menznau Schötz Altbüron Fischbach Nebikon Ufhusen Altishofen Gettnau Ohmstal Wauwil Dagmersellen Grossdietwil Pfaffnau Wikon Ebersecken Hergiswil Reiden Willisau Egolzwil Luthern Roggliswil Zell
+
+## Amt Entlebuch Doppleschwand Flühli Romoos Entlebuch Hasle Schüpfheim Escholzmatt Marbach Werthenstein
+
+### 1 Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+
+Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Gesetz über die | 3. 5. 04 | K 2004 1197 | G 2004 341 | Anhang | geändert |
+
+Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
+
+| 2. | G über die | 3. 5. 04 | K 2004 1201 | G 2004 345 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Herlisberg und Römerswil
+
+| 3. | G über die | 24. 1. 05 | K 2005 200 | G 2005 81 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
+
+| 4. | G über die | 2. 5. 05 | K 2005 1096 | G 2005 197 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon
+
+| 5. | G über die | 2. 5. 05 | K 2005 1099 | G 2005 200 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Ettiswil und Kottwil
+
+| 6. | G über die | 15. 5. 06 | K 2006 1165 | G 2006 225 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Hohenrain und Lieli

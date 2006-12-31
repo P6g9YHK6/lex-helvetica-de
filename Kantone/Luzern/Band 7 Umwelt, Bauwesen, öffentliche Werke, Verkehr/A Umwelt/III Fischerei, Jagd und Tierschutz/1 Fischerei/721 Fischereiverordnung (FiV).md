@@ -4,7 +4,7 @@ nr: "721"
 title: "Fischereiverordnung"
 short: "FiV"
 link: "https://srl.lu.ch/app/de/texts_of_law/721"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1997-11-21"
 in_force_since: "2004-04-01"
@@ -31,19 +31,19 @@ source_format: "pdf"
 
 ### 2 Vorbehalten bleiben die ergänzenden und abweichenden Bestimmungen in den interkantonalen Vereinbarungen über die Fischerei im Vierwaldstättersee, im Zugersee und im Hallwilersee 5 .
 
-§ 1a 6       Zuständige Behörden
+§ 1a 6           Zuständige Behörden
 
 ### 1 Das Bau-, Umwelt- und Wirtschaftsdepartement ist das zuständige Departement nach dem Fischereigesetz.
 
 ### 2 Die Dienststelle Landwirtschaft und Wald nimmt die im Fischereigesetz der zuständigen Dienststelle übertragenen Aufgaben und Befugnisse wahr.
 
-§ 2 7         Pachtgewässer, Patentgewässer und Fischereireviere
+§ 2 7             Pachtgewässer, Patentgewässer und Fischereireviere
 
 ## Die Dienststelle Landwirtschaft und Wald führt ein Verzeichnis über die vom Regierungsrat bezeichneten Pacht- und Patentgewässer sowie die von ihr bestimmten Fischereireviere.
 
 ## II. Verpachtung der Fischereireviere
 
-§ 3 8         Ausschreibungsverfahren
+§ 3 8             Ausschreibungsverfahren
 
 ### 1 Die Dienststelle Landwirtschaft und Wald schreibt die Fischereireviere unter Angabe der Steigerungs- und Pachtbedingungen vor jeder Neuverpachtung im Luzerner Kantonsblatt aus.
 
@@ -65,13 +65,13 @@ source_format: "pdf"
 
 ### 5 Über die Versteigerung ist ein Protokoll zu führen.
 
-§ 5 10       Freihändige Verpachtung
+§ 5 10           Freihändige Verpachtung
 
 ## Bewirbt sich nur eine Bewerbergruppe um die Pacht eines Fischereireviers, schliesst die Dienststelle Landwirtschaft und Wald mit ihr ohne Versteigerung einen schriftlichen Pachtvertrag über das betreffende Fischereirevier ab.
 
 ## III. Nachweis fischereilicher Kenntnisse
 
-§ 6 11       Berufsfischerinnen und -fischer
+§ 6 11           Berufsfischerinnen und -fischer
 
 ## Die Dienststelle Landwirtschaft und Wald entscheidet über die Gleichwertigkeit der Ausweise von anerkannten Fischereifachschulen.
 
@@ -99,7 +99,7 @@ source_format: "pdf"
 
 ## b. 15 Franken für die jährliche Erneuerung. 13
 
-§ 9 14       Ausweise für Pachtgewässer
+§ 9 14           Ausweise für Pachtgewässer
 
 ## Es werden folgende Ausweise ausgestellt:
 
@@ -119,7 +119,7 @@ source_format: "pdf"
 
 ## – Patent für die Flug-, Spinn-, <sup>Gebühr</sup> Grundangel- und Hegenenfischerei: – Jahrespatent/Inhaberkarte Fr. 90.– / Fr. 90.– – Monatspatent Fr. 40.– – Wochenpatent Fr. 30.–
 
-## – Tagespatent Fr. 25.– – Jahrespatent für die Fr. 150.– / Fr. Schleppfischerei/Inhaberkarte 150.– 15 
+## – Tagespatent Fr. 25.– – Jahrespatent für die Fr. 150.– / Fr. 150.– 15 Schleppfischerei/Inhaberkarte
 
 ## b. Ausweise für den Vierwaldstättersee:
 
@@ -131,7 +131,7 @@ source_format: "pdf"
 
 ### 2. Schutz und Nutzung der Fische und Krebse
 
-§ 12 16     Schonzeiten
+§ 12 16         Schonzeiten
 
 ### 1 Die Schonzeiten für Fische und Krebse werden wie folgt festgelegt:
 
@@ -225,11 +225,11 @@ source_format: "pdf"
 
 ### 3. Fang- und Hilfsgeräte und Fangmethoden
 
-§ 17 19     Berufsfischerinnen und -fischer
+§ 17 19         Berufsfischerinnen und -fischer
 
 ## Die Berufsfischerinnen und -fischer dürfen Netze, Garne, Reusen und Angelgeräte einsetzen. Die Dienststelle Landwirtschaft und Wald legt die Anforderungen nach fischereibiologischen und fischereiwirtschaftlichen Kriterien fest.
 
-§ 18 20     Sportfischerinnen und -fischer
+§ 18 20         Sportfischerinnen und -fischer
 
 ## Sportfischerinnen und -fischer dürfen die Fischerei wie folgt ausüben:
 
@@ -287,7 +287,7 @@ source_format: "pdf"
 
 ### 2 Die Dienststelle Landwirtschaft und Wald kann Fischereiberechtigten die Verwendung von lebenden Köderfischen zur Regulierung des Raubfischbestandes in einzelnen stehenden Gewässern bewilligen und die Bewilligung an Bedingungen und Auflagen knüpfen. 23 
 
-§ 25 24     Fang von Fischnährtieren
+§ 25 24         Fang von Fischnährtieren
 
 ## Der gewerbsmässige Fang von Fischnährtieren bedarf einer Bewilligung der Dienststelle Landwirtschaft und
 
@@ -307,7 +307,7 @@ source_format: "pdf"
 
 ## VI. Förderung der Fischerei
 
-§ 28 26     Fisch- und Krebseinsätze
+§ 28 26         Fisch- und Krebseinsätze
 
 ## Fisch- und Krebseinsätze sind der Dienststelle Landwirtschaft und Wald im Voraus zu melden.
 
@@ -317,7 +317,7 @@ source_format: "pdf"
 
 ### 2 Die Höhe der Bewirtschaftungsbeiträge wird bei jeder Verpachtung, mindestens aber alle acht Jahre, durch die Dienststelle Landwirtschaft und Wald festgelegt. 27 
 
-§ 30 28     Sonderfänge
+§ 30 28         Sonderfänge
 
 ### 1 Mit der Bewilligung für Sonderfänge gemäss § 33 des Fischereigesetzes kann die Dienststelle Landwirtschaft und Wald die Verwendung von besonderen Fang- und Hilfsgeräten, wie namentlich engmaschigen Netzen, Garnen, Reusen und Elektrofanggeräten, erlauben. Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden.
 
@@ -345,7 +345,7 @@ source_format: "pdf"
 
 ### 4 Sie weisen sich über ihre Berechtigung aus.
 
-§ 33 30     Aus- und Weiterbildung der Fischereiaufseherinnen und -aufseher
+§ 33 30         Aus- und Weiterbildung der Fischereiaufseherinnen und -aufseher
 
 ## Die Aus- und Weiterbildung der kantonalen und der privaten Fischereiaufseherinnen und -aufseher richtet sich nach dem Aus- und Weiterbildungsprogramm der Dienststelle Landwirtschaft und Wald.
 
@@ -359,7 +359,7 @@ source_format: "pdf"
 
 ### § 35 Übertretungen <a id="art-35"></a>
 
-## Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Haft oder Busse bestraft.
+## Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 12 Absatz 1, 13 Absatz 1, 14, 15 Absatz 1, 16, 20, 21 Absatz 2, 23, 24, 25 und 26 dieser Verordnung werden mit Busse 31a bestraft.
 
 ## X. Schlussbestimmungen
 
@@ -378,3 +378,86 @@ source_format: "pdf"
 ## Schultheiss: Brigitte Mürner
 
 ## Staatsschreiber: Viktor Baumeler
+
+\* G 1997 423
+
+1 SRL Nr. 720
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+3 SRL Nr. 720. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+5 SRL Nrn. 722, 723, 724 und 724a
+
+6 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+7 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+10 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+11 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+13 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+18 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+19 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+20 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+21 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+22 SRL Nrn. 722, 723, 724 und 724a
+
+23 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+24 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+25 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+26 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+27 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202). 28 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+29 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+30 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+31 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 202).
+
+31a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+32 G 1980 2 (SRL Nr. 721)
+
+33 Vom Bund am 22. Januar 1998 genehmigt. Tabelle der Änderungen der Fischereiverordnung vom 21. November 1997 (G 1997 423)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 3. 04 | — | G 2004 202 | Ingress, §§ 1–10, 12–14, | geändert |
+
+17, 18, 20, 24, 25, 27–30, 32–34
+
+### § 1a <a id="art-1a"></a>
+
+eingefügt
+
+| 2. | Änderung | 12. 12. 06 | — | G 2006 451 | § 35 | geändert |
+|---|---|---|---|---|---|---|

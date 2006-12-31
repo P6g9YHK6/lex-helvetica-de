@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712a"
 title: "Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen"
 link: "https://srl.lu.ch/app/de/texts_of_law/712a"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1974-12-16"
 in_force_since: "2004-04-01"
@@ -80,7 +80,7 @@ source_format: "pdf"
 
 ## III. Verfahren
 
-§ 9 6        Ausnahmebewilligungen
+§ 9 6            Ausnahmebewilligungen
 
 ### 1 Ausnahmen von den Zonenvorschriften können bewilligt werden
 
@@ -90,7 +90,7 @@ source_format: "pdf"
 
 ### 2 Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung vom 22. Juni 1979 7 (RPG) und die Bestimmungen des Planungs- und Baugesetzes vom 7. März 1989 8 .
 
-§ 10 9      Zuständigkeit
+§ 10 9          Zuständigkeit
 
 ## Zuständig ist
 
@@ -100,11 +100,11 @@ source_format: "pdf"
 
 ## IV. Straf- und Schlussbestimmungen 11
 
-§ 11 12     Strafbestimmungen
+§ 11 12         Strafbestimmungen
 
 ### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. 12a 
 
 ### 2 Wer gegen die Vorschriften in den §§ 3, 4, 5 Absatz 1, 6 und 7 Absatz 3 verstösst, wird gemäss § 53 Absatz
 
@@ -123,3 +123,42 @@ source_format: "pdf"
 ## Der Schultheiss: Mugglin
 
 ## Der Staatsschreiber: Schwegler
+
+\* V XVIII 960
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+3 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amt für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+4 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+6 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+7 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 SRL Nr. 735
+
+9 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+10 SRL Nr. 736
+
+11 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+12 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+12a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+13 Der Zwischentitel «IV. Schlussbestimmungen» wurde durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), aufgehoben. Tabelle der Änderungen der Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen vom 16. Dezember 1974 (V XVIII 960)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 3. 04 | — | G 2004 176 | Titel vor § 12 | aufgehoben |
+| Ingress, §§ 5, 9–11 | geändert |
+| Titel vor § 11 | eingefügt |
+| 2. | Änderung | 12. 12. 06 | — | G 2006 451 | § 11 | geändert |

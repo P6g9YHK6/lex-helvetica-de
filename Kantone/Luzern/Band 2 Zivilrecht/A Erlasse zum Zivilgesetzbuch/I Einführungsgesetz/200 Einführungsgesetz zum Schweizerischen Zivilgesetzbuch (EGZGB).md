@@ -4,7 +4,7 @@ nr: "200"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 short: "EGZGB"
 link: "https://srl.lu.ch/app/de/texts_of_law/200"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2000-11-20"
 in_force_since: "2006-01-01"
@@ -71,7 +71,7 @@ source_format: "pdf"
 
 ## h. Bussenverfügung wegen unberechtigter Ausgabe von Warenpapieren (Art. 1155 Abs. 2 OR).
 
-### § 5 Justiz- und Sicherheitsdepartement 6a <a id="art-5"></a>
+### § 5 Justiz- und Sicherheitsdepartement 7 <a id="art-5"></a>
 
 ## Das Justiz- und Sicherheitsdepartement ist in folgenden Fällen zuständig:
 
@@ -79,15 +79,15 @@ source_format: "pdf"
 
 ## b. Klage auf Auflösung eines Vereins, wenn dessen Zweck widerrechtlich oder unsittlich ist (Art. 78 ZGB),
 
-## c. Klage auf Ungültigerklärung der Ehe (Art. 106 ZGB),
+## c. Klage auf Ungültigerklärung der Ehe oder der eingetragenen Partnerschaft (Art. 106 ZGB und Art. 9 PartG 8 ), 9 
 
 ## d. Aufsicht über die Vermittlung von Adoptivkindern sowie Bewilligung der berufsmässigen Adoptivkindervermittlung (Art. 269c ZGB),
 
-## e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht 7 und Art. 163 Zivilstandsverordnung 8 ).
+## e. Bewilligung der Eheschliessung von Ausländerinnen und Ausländern ohne Wohnsitz in der Schweiz (Art. 43 Abs. 2 Bundesgesetz über das Internationale Privatrecht 10 und Art. 163 Zivilstandsverordnung 11 ).
 
-### § 6 Zentralschweizer BVG- und Stiftungsaufsicht 6b <a id="art-6"></a>
+### § 6 Zentralschweizer BVG- und Stiftungsaufsicht 12 <a id="art-6"></a>
 
-## Die Zentralschweizer BVG- und Stiftungsaufsicht ist in folgenden Fällen zuständig: 6b
+## Die Zentralschweizer BVG- und Stiftungsaufsicht ist in folgenden Fällen zuständig: 12
 
 ## a. Aufsicht über Stiftungen, die nach ihrer Bestimmung dem Kanton oder mehreren Gemeinden angehören (Art. 84 Abs. 1 ZGB),
 
@@ -153,7 +153,7 @@ source_format: "pdf"
 
 ## f. Entgegennahme der Erklärung über Erbschaftsausschlagungen und Anordnung weiterer Massnahmen (Art. 570, 574–576 ZGB),
 
-## g. Anordnung und Aufnahme des öffentlichen Inventars (Art. 580–585 ZGB, §§ 74ff.),
+## g. Anordnung und Aufnahme des öffentlichen Inventars (Art. 580–585 ZGB, §§ 74 ff.),
 
 ## h. Aufforderung zur Erklärung über den Erwerb der Erbschaft sowie Einräumung einer weiteren Frist (Art.
 
@@ -183,7 +183,7 @@ source_format: "pdf"
 
 ### § 11 Sachbeschwerde <a id="art-11"></a>
 
-### 1 Gegen Entscheide der Verwaltungsbehörden gestützt auf dieses Gesetz ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 1 Gegen Entscheide der Verwaltungsbehörden gestützt auf dieses Gesetz ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 2 Für das Verfahren vor Obergericht gelten sinngemäss die Bestimmungen des VRG.
 
@@ -197,7 +197,7 @@ source_format: "pdf"
 
 ### 3 Beschwerdeinstanz ist die ordentliche Rechtsmittelinstanz.
 
-### 4 Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180ff. VRG.
+### 4 Für das Verfahren gelten im Übrigen die Bestimmungen der §§ 180 ff. VRG.
 
 ## III. Veröffentlichungen
 
@@ -239,7 +239,7 @@ source_format: "pdf"
 
 ### 2 Das Justiz- und Sicherheitsdepartement entscheidet über Beschwerden gegen Zivilstandsämter.
 
-### 3 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 3 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 2. Juristische Personen des kantonalen Rechts
 
@@ -273,11 +273,11 @@ source_format: "pdf"
 
 #### § 19 Subsidiäres Recht <a id="art-19"></a>
 
-## Soweit die Statuten keine Regelungen enthalten, sind neben den entsprechenden Vorschriften des kantonalen öffentlichen Rechts die Bestimmungen des Vereinsrechts (Art. 60ff. ZGB) sinngemäss anwendbar.
+## Soweit die Statuten keine Regelungen enthalten, sind neben den entsprechenden Vorschriften des kantonalen öffentlichen Rechts die Bestimmungen des Vereinsrechts (Art. 60 ff. ZGB) sinngemäss anwendbar.
 
 ### § 20 Entscheide und Verwaltungszwang <a id="art-20"></a>
 
-## Mit der Erlangung der Rechtspersönlichkeit erhalten die öffentlich-rechtlichen Genossenschaften innerhalb des von der Rechtsordnung festgelegten Aufgabenbereichs das Recht, Entscheide zu erlassen und zu deren Durchsetzung Verwaltungszwang auszuüben (§§ 209ff. VRG). Die Ersatzvornahme und die Anwendung unmittelbaren Zwangs richten sich nach den §§ 212ff. VRG.
+## Mit der Erlangung der Rechtspersönlichkeit erhalten die öffentlich-rechtlichen Genossenschaften innerhalb des von der Rechtsordnung festgelegten Aufgabenbereichs das Recht, Entscheide zu erlassen und zu deren Durchsetzung Verwaltungszwang auszuüben (§§ 209 ff. VRG). Die Ersatzvornahme und die Anwendung unmittelbaren Zwangs richten sich nach den §§ 212 ff. VRG.
 
 ### § 21 Auflösung <a id="art-21"></a>
 
@@ -307,7 +307,7 @@ source_format: "pdf"
 
 ### 2 Die Änderung des Mindestinhalts der Statuten bedarf der Genehmigung des zuständigen Departements.
 
-### 3 Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60ff. ZGB) sinngemäss anwendbar.
+### 3 Soweit die Statuten keine Regelungen enthalten, sind die Bestimmungen des Vereinsrechts (Art. 60 ff. ZGB) sinngemäss anwendbar.
 
 #### § 25 Rechtsschutz <a id="art-25"></a>
 
@@ -317,17 +317,17 @@ source_format: "pdf"
 
 #### § 26 Rechtsschutz <a id="art-26"></a>
 
-### 1 Gegen Entscheide des Gemeinderates oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. 8a 
+### 1 Gegen Entscheide des Gemeinderates oder der Zentralschweizer BVG- und Stiftungsaufsicht ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu. 13 
 
 ### 2 Vorbehalten bleiben die Bestimmungen über den Rechtsschutz in Angelegenheiten der beruflichen Vorsorge gemäss der Bundesgesetzgebung.
 
 ## V. Familienrecht
 
-### 1. Eherecht
+### 1. Eherecht und Partnerschaftsrecht 14
 
-#### § 27 Verweigerung der Zustimmung zur Eheschliessung, Rechtsschutz <a id="art-27"></a>
+§ 27 15        Verweigerung der Zustimmung zur Eheschliessung oder zur Eintragung der Partnerschaft, Rechtsschutz
 
-## Verweigert die gesetzliche Vertreterin oder der gesetzliche Vertreter die Zustimmung zur Eheschliessung, kann die betroffene Person innert 20 Tagen das für ihren Wohnsitz zuständige Amtsgericht anrufen.
+## Verweigert die gesetzliche Vertreterin oder der gesetzliche Vertreter die Zustimmung zur Eheschliessung oder zur Eintragung der Partnerschaft, kann die betroffene Person innert 20 Tagen das für ihren Wohnsitz zuständige Amtsgericht anrufen.
 
 ### § 28 Ehe- und Familienberatungsstellen <a id="art-28"></a>
 
@@ -345,7 +345,7 @@ source_format: "pdf"
 
 ### 1 Die Vormundschaftsbehörde und die vormundschaftliche Aufsichtsbehörde sind für die ihnen durch das ZGB zugewiesenen Aufgaben zuständig.
 
-### 2 Für die fürsorgerische Freiheitsentziehung gelten die §§ 51ff.
+### 2 Für die fürsorgerische Freiheitsentziehung gelten die §§ 51 ff.
 
 #### § 31 Handeln von Amtes wegen <a id="art-31"></a>
 
@@ -379,7 +379,7 @@ source_format: "pdf"
 
 ### 3 Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig (Art. 420 Abs. 1 ZGB). Gegen deren Beschwerdeentscheid ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter zulässig (Art. 420 Abs. 2 ZGB).
 
-### 4 Gegen die Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 4 Gegen die Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 5 Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
 
@@ -435,7 +435,7 @@ a. Anordnung und Aufhebung vormundschaftlicher Massnahmen
 
 ### 1 Gegen Entscheide der Vormundschaftsbehörde betreffend Anordnung oder Aufhebung vormundschaftlicher Massnahmen ist die Verwaltungsbeschwerde an das Justiz- und Sicherheitsdepartement zulässig.
 
-### 2 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 2 Gegen Entscheide des Justiz- und Sicherheitsdepartementes ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 3 Die Beschwerdefristen betragen zehn Tage.
 
@@ -447,7 +447,7 @@ b. Andere Entscheide und Beschlüsse, Handlungen
 
 ### 2 Gegen die Handlungen der Betreuungsperson ist die Beschwerde an die Vormundschaftsbehörde zulässig (Art. 420 Abs. 1 ZGB). Gegen deren Beschwerdeentscheid und deren übrige Beschlüsse ist die Verwaltungsbeschwerde an die vormundschaftliche Aufsichtsbehörde zulässig (Art. 420 Abs. 2 ZGB).
 
-### 3 Gegen die Entscheide der Aufsichtsbehörde ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 3 Gegen die Entscheide der Aufsichtsbehörde ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 4 Die Anfechtungs- oder Beschwerdefristen betragen zehn Tage.
 
@@ -457,7 +457,9 @@ b. Andere Entscheide und Beschlüsse, Handlungen
 
 ### 1 Begehren um Anordnung oder Aufhebung vormundschaftlicher Massnahmen sind bei der Vormundschaftsbehörde einzureichen.
 
-### 2 Zur Antragstellung berechtigt sind auch die von der vormundschaftlichen Massnahme betroffene Person, deren Ehegattin oder -gatte sowie die nach Artikel 328 Absatz 1 ZGB unterstützungspflichtigen Verwandten.
+### 2 Zur Antragstellung berechtigt sind auch die von der vormundschaftlichen Massnahme betroffene Person, deren Ehegattin oder -gatte, die eingetragene Partnerin oder der eingetragene Partner sowie die nach Artikel
+
+### 328 Absatz 1 ZGB unterstützungspflichtigen Verwandten. 16
 
 #### § 44 Mündliche Befragung <a id="art-44"></a>
 
@@ -543,7 +545,9 @@ b. bei Mündigen oder Entmündigten
 
 ### § 58 Grundsatz <a id="art-58"></a>
 
-### 1 Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies im Interesse der Patientin oder des Patienten notwendig ist, in einem sachlichen Zusammenhang mit dem Einweisungsgrund steht und verhältnismässig ist.
+### 1 Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung in einer stationären Einrichtung befinden, dürfen gegen ihren Willen untersucht, behandelt und gepflegt werden, wenn dies im Interesse der Patientin oder des Patienten notwendig ist, in einem sachlichen Zusammenhang mit dem Einweisungsgrund
+
+## steht und verhältnismässig ist.
 
 ### 2 Die Leitung der stationären Einrichtung entscheidet über die erforderlichen Handlungen und Massnahmen.
 
@@ -605,7 +609,7 @@ b. bei Mündigen oder Entmündigten
 
 #### § 67 Verwaltungsgerichtsbeschwerde an das Obergericht <a id="art-67"></a>
 
-### 1 Gegen Entscheide der Amtsgerichtspräsidentin oder des Amtsgerichtspräsidenten kann innert zehn Tagen seit Eröffnung beim Obergericht Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) eingereicht werden. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 1 Gegen Entscheide der Amtsgerichtspräsidentin oder des Amtsgerichtspräsidenten kann innert zehn Tagen seit Eröffnung beim Obergericht Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) eingereicht werden. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ### 2 Für das Verfahren vor Obergericht gelten die Bestimmungen des VRG, soweit das ZGB nichts anderes bestimmt, sowie § 65 Absätze 1 und 2 dieses Gesetzes.
 
@@ -615,7 +619,7 @@ b. bei Mündigen oder Entmündigten
 
 ### § 69 Anordnungen über Untersuchung, Behandlung und Pflege <a id="art-69"></a>
 
-### 1 Gegen Anordnungen und Handlungen in Anwendung der §§ 58ff. kann innert 20 Tagen beim Gesundheits- und Sozialdepartement Verwaltungsbeschwerde eingereicht werden.
+### 1 Gegen Anordnungen und Handlungen in Anwendung der §§ 58 ff. kann innert 20 Tagen beim Gesundheits- und Sozialdepartement Verwaltungsbeschwerde eingereicht werden.
 
 ### 2 Gegen den Entscheid des Gesundheits- und Sozialdepartementes ist die Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht zulässig.
 
@@ -681,7 +685,9 @@ b. bei Mündigen oder Entmündigten
 
 ## In jedem Amt besteht eine Kommission für bäuerliches Erbrecht mit folgenden Befugnissen:
 
-## a. Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) 9 ,
+## a. Bestimmung der Übernehmerin oder des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss den Artikeln 11 ff. und 21 des Bundesgesetzes über
+
+## das bäuerliche Bodenrecht vom 4. Oktober 1991 (BGBB) 17 ,
 
 ## b. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
 
@@ -709,7 +715,7 @@ c. Verfahren
 
 ## § 81 <a id="art-81"></a>
 
-## Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961 10 durchgeführt.
+## Die in Artikel 618 ZGB und in den Artikeln 17, 18 und 21 BGBB vorgesehenen Schatzungen werden nach den Vorschriften des kantonalen Schatzungsgesetzes vom 27. Juni 1961 18 durchgeführt.
 
 ### 7. Aufsicht
 
@@ -735,7 +741,7 @@ c. Verfahren
 
 ### 1 Gegen Entscheide der Teilungsbehörde ist die Verwaltungsbeschwerde an die Regierungsstatthalterin oder den Regierungsstatthalter zulässig.
 
-### 2 Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 2 Gegen Entscheide der Regierungsstatthalterin oder des Regierungsstatthalters ist die Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) an das Obergericht zulässig. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 ## VII. Sachenrecht
 
@@ -789,7 +795,9 @@ c. Verfahren
 
 ### 1 Wer durch die Art der Benützung seines Grundstücks eine Einfriedung (Zaun, Mauer, Grünhecke und dergleichen) notwendig macht, hat diese zu erstellen und zu unterhalten.
 
-### 2 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
+### 2 Trifft das für zwei aneinander grenzende Grundstücke zu, haben deren Eigentümerinnen und Eigentümer
+
+## die Einfriedungen längs der gemeinsamen Grenze je hälftig zu erstellen und zu unterhalten.
 
 ### 3. Veröffentlichung von Eigentumsübertragungen an Grundstücken
 
@@ -837,13 +845,13 @@ b. Aufsicht
 
 #### § 95 Aufsicht <a id="art-95"></a>
 
-## Das Justiz- und Sicherheitsdepartement 10a ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
+## Das Justiz- und Sicherheitsdepartement 19 ist kantonale Aufsichtsbehörde im Handelsregisterwesen.
 
 ### § 96 Rechtsschutz <a id="art-96"></a>
 
 ### 1 Gegen Entscheide des Handelsregisteramtes ist die Verwaltungsbeschwerde an die Aufsichtsbehörde zulässig.
 
-### 2 Beschwerdeentscheide der Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde (§§ 156ff. VRG) beim Obergericht anfechtbar. Dem Obergericht steht auch die Ermessenskontrolle zu.
+### 2 Beschwerdeentscheide der Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde (§§ 156 ff. VRG) beim Obergericht anfechtbar. Dem Obergericht steht auch die Ermessenskontrolle zu.
 
 #### § 97 Ordnungsbussen <a id="art-97"></a>
 
@@ -881,61 +889,61 @@ b. Aufsicht
 
 ## Folgende Erlasse werden aufgehoben:
 
-## a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911 11 ,
+## a. Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 im Kanton Luzern vom 21. März 1911 20 ,
 
-## b. Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 12 ,
+## b. Gesetz betreffend die Belastungsgrenze für Schuldbriefe vom 7. März 1939 21 ,
 
-## c. Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911 /18. Dezember 1936, vom 29. November 1937 13 ,
+## c. Dekret betreffend die Einführung des schweizerischen Obligationenrechts vom 30. März 1911/18. Dezember 1936, vom 29. November 1937 22 ,
 
-## d. Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 14 .
+## d. Gesetz über die Gewährung von Ferien (Feriengesetz) vom 9. Mai 1972 23 .
 
 ### § 100 Änderung von Erlassen <a id="art-100"></a>
 
-## Folgende Erlasse werden gemäss Anhang 15 geändert:
+## Folgende Erlasse werden gemäss Anhang 24 geändert:
 
 ## a. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995
 
-16  ,
+25 ,
 
-## b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 17 ,
+## b. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 26 ,
 
 ## c. Gesetz über die Betreuung Erwachsener und die fürsorgerische Freiheitsentziehung vom 10. März 1981
 
-18  ,
+27 ,
 
-## d. Dekret über die Grundbuchvermessung vom 18. Februar 1930 19 ,
+## d. Dekret über die Grundbuchvermessung vom 18. Februar 1930 28 ,
 
-## e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 20 ,
+## e. Gesetz über die Gerichtsorganisation vom 28. Januar 1913 29 ,
 
-## f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 21 ,
+## f. Gesetz über die Zivilprozessordnung vom 27. Juni 1994 30 ,
 
-## g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 22 ,
+## g. Gesetz über den Schutz der Kulturdenkmäler vom 8. März 1960 31 ,
 
-## h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 23 ,
+## h. Gesetz betreffend die Erbschaftssteuern vom 27. Mai 1908 32 ,
 
-## i. Gesetz betreffend das Berg-Regal vom 6. März 1918 24 ,
+## i. Gesetz betreffend das Berg-Regal vom 6. März 1918 33 ,
 
-## k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 25 ,
+## k. Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 30. März 1998 34 ,
 
-## l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 26 ,
+## l. Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 35 ,
 
-## m. Planungs- und Baugesetz vom 7. März 1989 27 ,
+## m. Planungs- und Baugesetz vom 7. März 1989 36 ,
 
-## n. Gesetz über den Feuerschutz vom 5. November 1957 28 ,
+## n. Gesetz über den Feuerschutz vom 5. November 1957 37 ,
 
-## o. Gebäudeversicherungsgesetz vom 29. Juni 1976 29 ,
+## o. Gebäudeversicherungsgesetz vom 29. Juni 1976 38 ,
 
-## p. Strassengesetz vom 21. März 1995 30 ,
+## p. Strassengesetz vom 21. März 1995 39 ,
 
-## q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 31 ,
+## q. Gesetz über den Wasserbau und die Wasserkraft (Wasserbaugesetz) vom 30. Januar 1979 40 ,
 
-## r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 32 ,
+## r. Gesetz über die Nutzung des Grundwassers vom 14. September 1965 41 ,
 
-## s. Wasserversorgungsgesetz vom 20. September 1971 33 ,
+## s. Wasserversorgungsgesetz vom 20. September 1971 42 ,
 
-## t. Kantonales Landwirtschaftsgesetz vom 12. September 1995 34 ,
+## t. Kantonales Landwirtschaftsgesetz vom 12. September 1995 43 ,
 
-## u. Kantonales Waldgesetz vom 1. Februar 1999 35 .
+## u. Kantonales Waldgesetz vom 1. Februar 1999 44 .
 
 ### § 101 Genossenschaften <a id="art-101"></a>
 
@@ -943,13 +951,13 @@ b. Aufsicht
 
 ### § 102 Naturschutzverordnungen <a id="art-102"></a>
 
-## Die in Anwendung von § 99 des EGZGB 36 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
+## Die in Anwendung von § 99 des EGZGB 45 vom 21. März 1911 ergangenen Erlasse behalten weiterhin ihre Gültigkeit.
 
 ### § 103 Handänderungs- und Hypothekarwesen <a id="art-103"></a>
 
-### 1 Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 37 bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
+### 1 Das Gesetz über das Handänderungs- und Hypothekarwesen vom 6. Juni 1861 46 bleibt insoweit in Kraft, als das ZGB für altrechtliche Pfandrechte das bisherige kantonale Recht vorbehält.
 
-### 2 Die Erlasse über die Einzinserei im Hypothekarwesen 38 bleiben für die bestehenden Einzinsereien, insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
+### 2 Die Erlasse über die Einzinserei im Hypothekarwesen 47 bleiben für die bestehenden Einzinsereien, insbesondere für die Ablösung von Grundpfandrechten durch die Einzinserkasse auf Verlangen der Schuldnerin oder des Schuldners, in Kraft.
 
 #### § 104 Zehntrecht <a id="art-104"></a>
 
@@ -969,13 +977,11 @@ b. Aufsicht
 
 ### 1 Bis zur Einführung des eidgenössischen Grundbuchs kommt die Grundbuchwirkung im Sinn von Artikel 48 des Schlusstitels zum ZGB in Bezug auf Entstehung, Abänderung und Löschung der dinglichen Rechte an Grundstücken der Eintragung in das Handänderungs- und Hypothekarprotokoll der Hypothekarkanzlei zu. Die Vorschriften über das Tagebuch (Art. 948 und 972 ZGB) sind sinngemäss anwendbar.
 
-## Absatz 2 38a
+## Absatz 2 48
 
-### 3 Das Obergericht regelt durch Verordnung das Verfahren und die Form, in der die bisherigen Handänderungs- und Hypothekarprotokolle der Gemeindekanzleien bis zur Einführung des Grundbuchs
+### 3 Das Obergericht regelt durch Verordnung das Verfahren und die Form, in der die bisherigen Handänderungs- und Hypothekarprotokolle der Gemeindekanzleien bis zur Einführung des Grundbuchs weiterzuführen sind.
 
-## weiterzuführen sind.
-
-### § 108 Aufhebung altrechtlicher Institute <a id="art-108"></a>
+#### § 108 Aufhebung altrechtlicher Institute <a id="art-108"></a>
 
 ## Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der §§ 103–107.
 
@@ -987,9 +993,11 @@ b. Aufsicht
 
 ## Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht erlassen sind, gelten die bisherigen Vorschriften weiter, sofern sie diesem Gesetz nicht widersprechen.
 
-### § 111 Inkrafttreten <a id="art-111"></a>
+### KANTON LUZERN
 
-## Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 39 am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum 40 .
+#### § 111 Inkrafttreten <a id="art-111"></a>
+
+## Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund 49 am 1. Januar 2002 in Kraft. Es unterliegt dem fakultativen Referendum 50 .
 
 ## Luzern, 20. November 2000
 
@@ -998,3 +1006,127 @@ b. Aufsicht
 ## Der Präsident: Ruedy Scheidegger
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 2000 2916 und G 2001 1; Abkürzung EGZGB
+
+1 SR 210
+
+2 GR 2000 1179
+
+3 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5 SRL Nr. 260a
+
+6 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+7 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 5, 16 und 41 die Bezeichnung «Justiz-, Gemeinde und Kulturdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+8 SR 211.231
+
+9 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+10 SR 291
+
+11 SR 211.112.1
+
+12 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
+
+13 Fassung gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 390).
+
+14 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+15 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+16 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+17 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+18 SRL Nr. 626
+
+19 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Wirtschaftsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+20 G IX 186 (SRL Nr. 200)
+
+21 G XII 216 (SRL Nr. 220)
+
+22 G XII 142 (SRL Nr. 250)
+
+23 G XVIII 174 (SRL Nr. 859)
+
+24 Die Erlassänderungen, die der Grosse Rat am 20. November 2000 zusammen mit dem Einführungsgesetz zum Schweizerischen Zivilgesetzbuch beschlossen hat, bilden gemäss § 100 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 10. Februar 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 30). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+25 SRL Nr. 20 26 SRL Nr. 40
+
+27 SRL Nr. 209
+
+28 SRL Nr. 240
+
+29 SRL Nr. 260
+
+30 SRL Nr. 260a
+
+31 SRL Nr. 595
+
+32 SRL Nr. 630
+
+33 SRL Nr. 670
+
+34 SRL Nr. 700
+
+35 SRL Nr. 702
+
+36 SRL Nr. 735
+
+37 SRL Nr. 740
+
+38 SRL Nr. 750
+
+39 SRL Nr. 755
+
+40 SRL Nr. 760
+
+41 SRL Nr. 769
+
+42 SRL Nr. 770
+
+43 SRL Nr. 902
+
+44 SRL Nr. 945
+
+45 G IX 186 (SRL Nr. 200)
+
+46 SRL Nr. 215
+
+47 Gesetz über die Einzinserei im Hypothekarwesen vom 5. Oktober 1859 (G III 265 und Z IV 170; SRL Nr. 695); Dekret über die Anwendung des Einzinsergesetzes auf die Prioritätsgülten vom 6. März 1860 (G III 290 und Z IV 186; SRL Nr. 697); Nachtrag zum Gesetze über die Einzinserei im Hypothekarwesen vom 8. März 1871 (G V 330 und Z IV 236)
+
+48 Aufgehoben durch Geoinformationsgesetz vom 8. September 2003, in Kraft seit dem 1. Januar 2004 (G 2003 321).
+
+49 Vom Bund genehmigt am 22. Januar 2001.
+
+50 Die Referendumsfrist lief am 24. Januar 2001 unbenützt ab (K 2001 166). HOME
+
+## Störung im Webhosting Umfeld
+
+Wegen einer technischen Störung ist die Webseite zur Zeit nicht in Betrieb.
+
+Wir beheben den Fehler so schnell wie möglich.
+
+Besten Dank für Ihr Verständnis
+
+Helpdesk, OID, Kanton Luzern Tabelle der Änderungen des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 (G 2001 1)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Geoinformations- | 8. 9. 03 | K 2003 2289 | G 2003 321 | § 107 | geändert |
+
+gesetz
+
+| 2. | Änderung | 24. 1. 05 | K 2005 216 | G 2005 390 | §§ 6, 26 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 5, Titel vor § 27, | geändert |
+
+§§ 27, 43

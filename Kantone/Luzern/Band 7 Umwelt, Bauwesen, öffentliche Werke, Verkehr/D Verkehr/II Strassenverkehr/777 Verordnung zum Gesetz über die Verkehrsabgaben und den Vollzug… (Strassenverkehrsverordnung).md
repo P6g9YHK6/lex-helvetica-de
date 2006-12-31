@@ -4,7 +4,7 @@ nr: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 short: "Strassenverkehrsverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/777"
-version_date: "2006-05-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1986-12-09"
 in_force_since: "2006-05-01"
@@ -185,7 +185,7 @@ source_format: "pdf"
 
 ### 2 Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
 
-§ 11 29             Kleinbeträge
+§ 11 29            Kleinbeträge
 
 ## Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als
 
@@ -237,7 +237,7 @@ source_format: "pdf"
 
 ## a. auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter verwandt sind,
 
-## b. auf Ehegatten,
+## b. auf Ehegatten und auf eingetragene Partner, 34a
 
 ## c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter im Handelsregister eingetragen ist,
 
@@ -261,11 +261,11 @@ source_format: "pdf"
 
 § 19 40            Polizei
 
-### 1 Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im Strassenverkehr sowie bei Veranstaltungen wie Umzügen, Märkten und Sportanlässen.
+### 1 Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im Strassenverkehr, zur kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen infolge austauscharmer Wetterlagen sowie bei Veranstaltungen wie Umzügen, Märkten und Sportanlässen. 40a 
 
 ### 2 Sollen solche Anordnungen länger als acht Tage gelten, sind sie von der zuständigen Behörde zu genehmigen.
 
-### 3 Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 40a
+### 3 Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 40b
 
 ## §§ 20–22 41
 
@@ -295,13 +295,13 @@ source_format: "pdf"
 
 ## Über Einsprachen nach Artikel 106 Absatz 1 der Strassensignalisationsverordnung entscheidet die Behörde, die für die Anordnung der Signale und Markierungen zuständig ist.
 
-§ 26a 49          Beschwerden
+§ 26a 49         Beschwerden
 
 ### 1 Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden. 50
 
 ### 2 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
 
-§ 26b 51          Verzeichnis
+§ 26b 51         Verzeichnis
 
 ## Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
 
@@ -348,3 +348,135 @@ source_format: "pdf"
 ## Der Schultheiss: Muff
 
 ## Der Staatsschreiber: Schwegler
+
+\* G 1986 262. Fassung des Titels gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+1 SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+4 Gemäss § 70 des Organisationsgesetzes vom 13. März 1995 (G 1995 263), in Kraft seit dem 1. Juli 1995 (K 1995 1895), wurde im Ingress und in den §§ 2 und 18 die Bezeichnung «Polizei- und Umweltschutzdepartement» durch «Militär-, Polizei- und Umweltschutzdepartement» ersetzt.
+
+5 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+5a Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
+
+6 SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+7 SR 741.01
+
+8 Fassung gemäss Änderung vom 2. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 381).
+
+9 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+10 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+11 Gemäss Änderung vom 19. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 544), wurden die Unterabsätze a und c neu gefasst und Absatz 2 eingefügt.
+
+12 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
+
+13 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+
+14 Fassung gemäss Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+
+15 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+16 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+17 Aufgehoben durch Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25)
+
+18 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+19 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
+
+20 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+21 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+22 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
+
+23 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+24 Fassung gemäss Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408). 25 Aufgehoben durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
+
+26 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 442).
+
+27 Fassung gemäss Änderung vom 10. Dezember 1996, in Kraft seit dem 1. Januar 1997 (G 1996 355).
+
+28 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25).
+
+29 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+30 Fassung gemäss Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
+
+31 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+
+32 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+
+33 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+
+34 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
+
+34a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+35 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
+
+36 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+37 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+38 vgl. Bundesbeschluss über das Nationalstrassennetz vom 21.6.1960, SR 725.113.11.
+
+39 vgl. Grossratsbeschluss über die Einreihung der Kantonsstrassen vom 8.9.1998, SRL Nr. 757.
+
+40 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+40a Fassung gemäss Smog-Verordnung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 400).
+
+40b Fassung gemäss Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 2006 56).
+
+41 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+42 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
+
+43 Der durch Änderung vom 7. Dezember 1999 aufgehobene § 23 (G 1999 338), wurde durch Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541), wieder eingefügt.
+
+44 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+45 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+46 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+47 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+48 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+49 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338). 50 Fassung gemäss Änderung vom 22. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 541).
+
+51 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+52 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+53 Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+54 SRL Nr. 681
+
+55 SRL Nr. 40
+
+56 Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
+
+57 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+
+58 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
+
+59 SR 822.221
+
+60 SR 822.222
+
+61 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 17 neu zu § 28.
+
+62 G 1983 253
+
+63 Gemäss Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300), wurde der bisherige § 18 neu zu § 29. Tabelle der Änderungen der Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung) vom 9. Dezember 1986 (G 1986 262)
