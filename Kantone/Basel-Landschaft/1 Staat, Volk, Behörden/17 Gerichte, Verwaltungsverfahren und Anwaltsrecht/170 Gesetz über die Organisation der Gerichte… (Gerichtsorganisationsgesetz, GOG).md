@@ -4,7 +4,7 @@ nr: "170"
 title: "Gesetz über die Organisation der Gerichte und der Strafverfolgungsbehörden"
 short: "Gerichtsorganisationsgesetz, GOG"
 link: "https://bl.clex.ch/app/de/texts_of_law/170"
-version_date: "2006-08-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2001-02-22"
 in_force_since: "2006-08-01"
@@ -516,7 +516,7 @@ Die Richterinnen und Richter sowie die Gerichtsschreiberinnen und Gerichtsschrei
 
 a. bei eigener Beteiligung, das heisst in eigener Sache oder in einer Sache, von deren Behandlung oder Entscheid die betreffende Person einen Vorteil oder Nachteil zu erwarten hat;
 
-b. in Sachen der Ehegattin oder des Ehegatten, auch wenn die Ehe durch Tod oder Scheidung aufgelöst ist, der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
+b.[^art_36-1] in Sachen der Ehegattin oder des Ehegatten sowie der eingetragenen Partnerin oder des eingetragenen Partners, auch wenn die Ehe oder die eingetragene Partnerschaft durch Tod oder Scheidung bzw. gerichtlich aufgelöst ist, der oder des Verlobten und der Lebenspartnerin oder des Lebenspartners;
 
 c. in Sachen der Verwandten und Verschwägerten bis und mit dem vierten Grad, der Stiefeltern, Stiefkinder und Stiefgeschwister, der Adoptiveltern und Adoptivkinder sowie in Sachen, in denen eine dieser Personen mit einer Rückgriffsklage zu rechnen hat;
 
@@ -526,15 +526,19 @@ e. wenn sie in der Streitsache als Zeuginnen oder Zeugen einvernommen worden sin
 
 f. wenn sie als vormundschaftliche Verantwortungsträgerinnen oder Verantwortungsträger oder in anderer Eigenschaft die Handlung, deren Gültigkeit bestritten wird, vorgenommen haben.
 
+[^art_36-1]: Fassung vom 2. November (GS 36.5), in Kraft seit 1. Januar 2007.
+
 ### § 37 Ablehnungsgründe <a id="art-37"></a>
 
-Die in § 36 genannten Personen können von einer Partei abgelehnt werden oder selber den Ausstand verlangen:
+Die in § 36 genannten Personen können von einer Partei abgelehnt werden oder selber den Ausstand verlangen: 14
 
-a. in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin oder ihr Ehegatte oder ihre Lebenspartnerin oder ihr Lebenspartner sind;
+a.[^art_37-1] in Sachen einer juristischen Person, deren Mitglied sie selbst, ihre Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner, ihre Lebenspartnerin oder ihr Lebenspartner sind;
 
-b. wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein Pflicht- oder Abhängigkeitsverhältnis besteht; 14
+b. wenn zwischen ihnen und einer Partei Freundschaft, Feindschaft oder ein Pflicht- oder Abhängigkeitsverhältnis besteht;
 
-wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
+c. wenn andere Umstände vorliegen, die geeignet sind, sie als befangen erscheinen zu lassen.
+
+[^art_37-1]: SR 281.22 
 
 ### § 38 Entscheid über den Ausstand <a id="art-38"></a>
 
@@ -558,9 +562,11 @@ e. der Regierungsrat über den Ausstand der Jugendanwältin oder des Jugendanwal
 
 <sup>2</sup> Befindet sich die Mehrzahl der Mitglieder eines Bezirksgerichts im Ausstand, erklärt die Geschäftsleitung des Kantonsgerichts ein anderes Bezirksgericht für zuständig.
 
-<sup>3</sup> Reichen zur vollständigen Besetzung des Strafgerichts oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die Mitglieder des betreffenden Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.
+<sup>3</sup> Reichen zur vollständigen Besetzung des Strafgerichts oder des Steuer- und Enteignungsgerichts in einem bestimmten Verfahren die Mitglieder des betreffen- 15
 
-<sup>4</sup> Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht. 15
+den Gerichts nicht aus, wählt der Landrat die weiteren Richterinnen und Richter.
+
+<sup>4</sup> Befinden sich sämtliche Mitglieder des Kantonsgerichts im Ausstand, wählt der Landrat aus den Präsidien und Vizepräsidien und, soweit erforderlich, aus den übrigen Mitgliedern der erstinstanzlichen Gerichte ein besonderes Kantonsgericht.
 
 III. Verhandlungen vor den Gerichten
 
@@ -600,11 +606,13 @@ b. in Sachen fürsorgerischer Freiheitsentziehung, Kindesschutzmassnahmen, Entm�
 
 c. in Sozialversicherungssachen nach Massgabe des Bundesrechts.
 
-<sup>4</sup> Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien durchführen, sofern wichtige Gründe dies gebieten.
+Das Gericht kann in Einzelfällen durch besonderen Beschluss in weiteren 16
+
+Verfahren die Urteilsberatung nicht öffentlich und unter Ausschluss der Parteien durchführen, sofern wichtige Gründe dies gebieten.
 
 ### § 42 Unzulässige Beeinflussung der Gerichtsmitglieder <a id="art-42"></a>
 
-Private Vorsprachen der Parteien, ihrer Rechtsvertreterinnen und Rechtsvertreter oder Dritter zum Zweck der Beeinflussung der Mitglieder des Gerichts sind verboten. 16
+Private Vorsprachen der Parteien, ihrer Rechtsvertreterinnen und Rechtsvertreter oder Dritter zum Zweck der Beeinflussung der Mitglieder des Gerichts sind verboten.
 
 IV. Sitzungsordnung, Ungebührliche Eingaben
 
@@ -634,15 +642,15 @@ V. Medien
 
 ### § 45 Berichtigung <a id="art-45"></a>
 
-Die Medien sind verpflichtet, eine vom zuständigen Gericht angeordnete Berichtigung ihrer Berichterstattung zu veröffentlichen.
+Die Medien sind verpflichtet, eine vom zuständigen Gericht angeordnete Berichtigung ihrer Berichterstattung zu veröffentlichen. 17
 
 VI. Fristen
 
 ### § 46 Fristenlauf <a id="art-46"></a>
 
-<sup>1</sup> Bei der Berechnung von Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt. 17
+<sup>1</sup> Bei der Berechnung von Fristen wird der Tag, an dem die Frist zu laufen beginnt, nicht mitgezählt.
 
-Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feiertage im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der kantonalen Verwaltung ganztägig geschlossen sind.
+<sup>2</sup> Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein staatlich anerkannter Feiertag, so endet die Frist am nächstfolgenden Werktag. Als Feiertage im Sinne dieser Bestimmung gelten auch Tage, an denen die Büros der kantonalen Verwaltung ganztägig geschlossen sind.
 
 <sup>3</sup> Die Frist ist eingehalten, wenn die Handlung während ihres Laufes vorgenommen wird. Schriftliche Eingaben und Geldsendungen müssen spätestens am letzten Tag der Frist bei der Bestimmungsstelle eingetroffen oder für sie der schweizerischen Post übergeben sein.
 
@@ -666,15 +674,13 @@ VII. Gerichtsentscheid, Urteilsbegründung
 
 ### § 49 Mehrheitsbeschluss und Stichentscheid <a id="art-49"></a>
 
-<sup>1</sup> Die Mehrheit der Stimmen entscheidet.
+Die Mehrheit der Stimmen entscheidet. 18
 
-<sup>2</sup> Ist die Zahl der an der Abstimmung teilnehmenden Richterinnen und Richter eine gerade und besteht zwischen den verschiedenen Ansichten Stimmengleichheit, so gilt der Stichentscheid des Präsidiums.
+Ist die Zahl der an der Abstimmung teilnehmenden Richterinnen und Richter eine gerade und besteht zwischen den verschiedenen Ansichten Stimmengleichheit, so gilt der Stichentscheid des Präsidiums.
 
 ### § 50 Schriftliche Urteilsbegründung <a id="art-50"></a>
 
-Die Prozessordnungen legen fest, unter welchen Voraussetzungen Urteile 18
-
-schriftlich zu begründen sind.
+Die Prozessordnungen legen fest, unter welchen Voraussetzungen Urteile schriftlich zu begründen sind.
 
 VIII.Rechtshilfe
 
@@ -702,15 +708,15 @@ IX. Gebühren und Entschädigungen, Kostenrechnungen
 
 a. die Akten umfangreich sind;
 
-b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen;
+b. komplizierte rechtliche oder tatsächliche Verhältnisse vorliegen; 19
 
-c. der Streitwert besonders hoch ist;
+der Streitwert besonders hoch ist;
 
 d. Strafsachen mit zivilen Adhäsionsklagen verbunden werden.
 
 <sup>4</sup> Das Kantonsgericht erlässt einen Gebührentarif.
 
-<sup>5</sup> Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen. 19
+<sup>5</sup> Jedes Gericht bestimmt im Einzelfall selbständig die Entschädigung der Zeuginnen, Zeugen, Sachverständigen und Auskunftspersonen.
 
 ### § 53 Kostenrechnungen abgeschlossener Verfahren <a id="art-53"></a>
 
@@ -743,15 +749,15 @@ Der Landratsbeschluss vom 15. November 1971[^3_landratsbeschluss_betreffend_die_
 
 ### 4. Gesetz betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs
 
-Das Gesetz vom 28. Juni 1897[^4_gesetz_betreffend_änderungen_in_der_or-1] betreffend Änderungen in der Organisation des Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben.
+Das Gesetz vom 28. Juni 1897[^4_gesetz_betreffend_änderungen_in_der_or-1] betreffend Änderungen in der Organisation des 20
+
+Obergerichts und der Aufsicht über Schuldbetreibung und Konkurs wird aufgehoben.
 
 [^4_gesetz_betreffend_änderungen_in_der_or-1]: GS 14.388, SGS 171
 
 #### § 55 Änderung bisherigen Rechts <a id="art-55"></a>
 
 ### 1. Einführungsgesetz zum Gleichstellungsgesetz
-
-20
 
 Das Einführungsgesetz vom 27. November 1997[^1_einführungsgesetz_zum_gleichstellungsg-1] zum Gleichstellungsgesetz (EG GlG) wird wie folgt geändert: ...[^1_einführungsgesetz_zum_gleichstellungsg-2]
 
@@ -788,16 +794,17 @@ Das Gesetz vom 6. Juni 1983[^5_verwaltungsorganisationsgesetz-1] über die Organ
 
 ### 6. Dekret zum Verwaltungsorganisationsgesetz
 
-Das Dekret vom 6. Juni 1983[^6_dekret_zum_verwaltungsorganisationsges-1] zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ...[^6_dekret_zum_verwaltungsorganisationsges-2]
+Das Dekret vom 6. Juni 1983[^6_dekret_zum_verwaltungsorganisationsges-1] zum Verwaltungsorganisationsgesetz wird wie folgt geändert: ...[^6_dekret_zum_verwaltungsorganisationsges-2] 21
 
 [^6_dekret_zum_verwaltungsorganisationsges-1]: GS 28.448, SGS 140.1
 [^6_dekret_zum_verwaltungsorganisationsges-2]: GS 34.183
 
 ### 7. Personalgesetz
 
-<sup>13</sup> Das Gesetz vom 25. September 1997 über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^7_personalgesetz-1] 21
+Das Gesetz vom 25. September 1997[^7_personalgesetz-1] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^7_personalgesetz-2]
 
-[^7_personalgesetz-1]: GS 34.183
+[^7_personalgesetz-1]: GS 32.1008, SGS 150
+[^7_personalgesetz-2]: GS 34.183
 
 ### 8. Gesetz über den Ombudsman
 
@@ -829,28 +836,28 @@ Das Gesetz vom 30. Mai 1911[^11_einführungsgesetz_zum_zgb-1] über die Einführ
 
 ### 12. Einführungsgesetz zum Obligationenrecht
 
-<sup>9</sup> Das Gesetz vom 19. November 1981 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^12_einführungsgesetz_zum_obligationenrec-1]
+<sup>11</sup> Das Gesetz vom 19. November 1981 über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: [^12_einführungsgesetz_zum_obligationenrec-1]
 
 [^12_einführungsgesetz_zum_obligationenrec-1]: GS 34.188
 
 ### 13. Notariatsgesetz
 
-<sup>11</sup> Das Notariatsgesetz vom 28. September 1997 wird wie folgt geändert: ...[^13_notariatsgesetz-1]
+<sup>13</sup> Das Notariatsgesetz vom 28. September 1997 wird wie folgt geändert: ...[^13_notariatsgesetz-1]
 
 [^13_notariatsgesetz-1]: GS 34.188
 
 ### 14. Zivilprozessordnung
 
-Das Gesetz vom 21. September 1961[^14_zivilprozessordnung-1] betreffend die Zivilprozessordnung (ZPO) wird wie folgt geändert: [^14_zivilprozessordnung-2]
+Das Gesetz vom 21. September 1961[^14_zivilprozessordnung-1] betreffend die Zivilprozessordnung (ZPO) 22
+
+wird wie folgt geändert: [^14_zivilprozessordnung-2]
 
 [^14_zivilprozessordnung-1]: GS 22.34, SGS 221
 [^14_zivilprozessordnung-2]: GS 34.189
 
 ### 15. Gesetz über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen
 
-Das Gesetz vom 22. März 1995[^15_gesetz_über_die_behörden_und_das_verf-1] über die Behörden und das Verfahren bei 22
-
-Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt geändert: ...[^15_gesetz_über_die_behörden_und_das_verf-2]
+Das Gesetz vom 22. März 1995[^15_gesetz_über_die_behörden_und_das_verf-1] über die Behörden und das Verfahren bei Streitigkeiten aus Miete und Pacht von unbeweglichen Sachen wird wie folgt geändert: ...[^15_gesetz_über_die_behörden_und_das_verf-2]
 
 [^15_gesetz_über_die_behörden_und_das_verf-1]: GS 32.210, SGS 223
 [^15_gesetz_über_die_behörden_und_das_verf-2]: GS 34.193
@@ -892,14 +899,14 @@ Die Verordnung vom 29. März 1982[^20_verordnung_über_internationale_rechts-1] 
 
 ### 21. Verwaltungsprozessordnung
 
+23
+
 Das Gesetz vom 16. Dezember 1993[^21_verwaltungsprozessordnung-1] über die Verfassungs- und Verwaltungsprozessordnung (Verwaltungsprozessordnung, VPO) wird wie folgt geändert: ...[^21_verwaltungsprozessordnung-2]
 
 [^21_verwaltungsprozessordnung-1]: GS 31.847, SGS 271
 [^21_verwaltungsprozessordnung-2]: GS 34.203
 
 ### 22. Finanzhaushaltsgesetz
-
-23
 
 Das Finanzhaushaltsgesetz vom 18. Juni 1987[^22_finanzhaushaltsgesetz-1] wird wie folgt geändert: ...[^22_finanzhaushaltsgesetz-2]
 
@@ -929,10 +936,9 @@ Das Dekret vom 13. März 1967[^25_dekret_zum_bundesgesetz_über_die_verr-1] zum 
 
 ### 26. Sachversicherungsgesetz
 
-Das Gesetz vom 12. Januar 1981[^26_sachversicherungsgesetz-1] über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^26_sachversicherungsgesetz-2]
+<sup>11</sup> Das Gesetz vom 12. Januar 1981 über die Versicherung von Gebäuden, Grundstücken und Fahrhabe (Sachversicherungsgesetz) wird wie folgt geändert: ...[^26_sachversicherungsgesetz-1]
 
-[^26_sachversicherungsgesetz-1]: GS 27.690, SGS 350
-[^26_sachversicherungsgesetz-2]: GS 34.208
+[^26_sachversicherungsgesetz-1]: GS 34.208
 
 ### 27. Raumplanungs- und Baugesetz
 
@@ -943,13 +949,15 @@ Das Raumplanungs- und Baugesetz (RBG) vom 8. Januar 1998[^27_raumplanungs_und_ba
 
 ### 28. Enteignungsgesetz
 
-<sup>13</sup> Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...[^28_enteignungsgesetz-1]
+Das Gesetz vom 19. Juni 1950 über die Enteignung wird wie folgt geändert: ...[^28_enteignungsgesetz-1]
+
+<sup>15</sup> 24
 
 [^28_enteignungsgesetz-1]: GS 34.208
 
 ### 29. Gesetz über den Wasserbau und die Nutzung der Gewässer
 
-Das Gesetz vom 2. September 1974[^29_gesetz_über_den_wasserbau_und_die_nut-1] über den Wasserbau und die Nutzung der Gewässer wird wie folgt geändert: ...[^29_gesetz_über_den_wasserbau_und_die_nut-2] 24
+Das Gesetz vom 2. September 1974[^29_gesetz_über_den_wasserbau_und_die_nut-1] über den Wasserbau und die Nutzung der Gewässer wird wie folgt geändert: ...[^29_gesetz_über_den_wasserbau_und_die_nut-2]
 
 [^29_gesetz_über_den_wasserbau_und_die_nut-1]: GS 25.653, SGS 445
 [^29_gesetz_über_den_wasserbau_und_die_nut-2]: GS 34.211
@@ -998,14 +1006,14 @@ Das Gesetz vom 9. April 1992[^35_denkmal_und_heimatschutzgesetz-1] über den Den
 
 ### 36. Einführungsgesetz zum AHVG/IVG
 
+25
+
 Das Einführungsgesetz vom 22. September 1994[^36_einführungsgesetz_zum_ahvg_ivg-1] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG - BL) wird wie folgt geändert: ...[^36_einführungsgesetz_zum_ahvg_ivg-2]
 
 [^36_einführungsgesetz_zum_ahvg_ivg-1]: GS 31.882, SGS 831
 [^36_einführungsgesetz_zum_ahvg_ivg-2]: GS 34.212
 
 ### 37. Ergänzungsleistungsgesetz
-
-25
 
 Das Ergänzungsleistungsgesetz vom 15. Februar 1973[^37_ergänzungsleistungsgesetz-1] zur AHV und IV wird wie folgt geändert: ...[^37_ergänzungsleistungsgesetz-2]
 
@@ -1039,16 +1047,16 @@ Das Spitalgesetz vom 24. Juni 1976[^40_spitalgesetz-1] wird wie folgt geändert:
 
 Der Landrat erlässt die ausführenden Bestimmungen zu diesem Gesetz im Dekret.
 
-### 9
+### 11
 
 #### § 57 Inkrafttreten <a id="art-57"></a>
 
 Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes .
 
-<sup>13</sup> GS 32.1008, SGS 150
+<sup>11</sup> GS 28.87, SGS 212
 
-<sup>9</sup> GS 28.87, SGS 212
+<sup>13</sup> GS 33.98, SGS 217
 
-<sup>11</sup> GS 33.98, SGS 217
+<sup>11</sup> GS 27.690, SGS 350
 
-<sup>9</sup> Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
+<sup>11</sup> Vom Regierungsrat am 26. Juni 2001 auf den 1. April 2002 in Kraft gesetzt.
