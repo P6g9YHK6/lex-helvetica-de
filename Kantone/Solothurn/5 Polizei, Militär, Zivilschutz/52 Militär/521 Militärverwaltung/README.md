@@ -16,4 +16,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [521.15](521.15%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Disziplinarstrafwesen.md) | Verordnung über das militärische Disziplinarstrafwesen |  | 2001-01-01 | 2001-01-01 |
+| [521.15](521.15%20Verordnung%20%C3%BCber%20das%20milit%C3%A4rische%20Disziplinarstrafwesen.md) | Verordnung über das militärische Disziplinarstrafwesen |  | 2001-01-01 | 2007-01-01 |
