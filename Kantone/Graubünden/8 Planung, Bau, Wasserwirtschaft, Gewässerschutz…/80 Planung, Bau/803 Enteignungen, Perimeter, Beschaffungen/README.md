@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [803.100](803.100%20Enteignungsgesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Enteignungsgesetz des Kantons Graubünden |  | 2005-11-01 | 2007-01-01 |
 | [803.110](803.110%20Enteignungsverordnung%20des%20Kantons%20Graub%C3%BCnden%20%28EntV%29.md) | Enteignungsverordnung des Kantons Graubünden | EntV | 2000-03-28 | 2007-01-01 |
-| [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2005-11-01 |
+| [803.200](803.200%20Perimetergesetz%20des%20Kantons%20Graub%C3%BCnden.md) | Perimetergesetz des Kantons Graubünden |  | 2005-11-01 | 2007-01-01 |
 | [803.210](803.210%20Richtlinien%20f%C3%BCr%20die%20von%20der%20Regierung%20gew%C3%A4hlten%20Perimeterkommissionen.md) | Richtlinien für die von der Regierung gewählten Perimeterkommissionen |  | 1981-01-01 | 2007-01-01 |
 | [803.300](803.300%20Submissionsgesetz%20%28SubG%29.md) | Submissionsgesetz | SubG | 2004-07-01 | 2007-01-01 |
 | [803.310](803.310%20Submissionsverordnung%20%28SubV%29.md) | Submissionsverordnung | SubV | 2004-07-01 | 2004-07-01 |
