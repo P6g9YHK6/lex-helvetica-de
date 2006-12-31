@@ -4,159 +4,131 @@ nr: "III F/5"
 title: "Verordnung über die Bewährungshilfe"
 short: "Bewährungshilfeverordnung"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-F.5"
-version_date: "2006-05-07"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2007-02-06"
 in_force_since: "1997-07-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-Kanton Glarus
+# Verordnung über den Bewährungsdienst
 
-# III F/5
+Vom 06.02.2007 (Stand 01.01.2007)
 
-1997
+Der Regierungsrat,
 
-## Verordnung über den Strafvollzug in der Form der Halbgefangenschaft und in Form gemeinnütziger Arbeit
+gestützt auf Artikel 99 Buchstabe b Kantonsverfassung[^preamble-1], Artikel 93 und 376 Strafgesetzbuch (StGB), Artikel 31 Einführungsgesetz zum Schweizerischen Strafgesetzbuch (EG StGB)[^preamble-2] sowie Artikel 13 Gesetz über die öffentliche Sozialhilfe[^preamble-3],
 
-(Vom 14. Mai 1996)
+beschliesst:
 
-(Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 4. November 1997)
+[^preamble-1]: GS [I A/1/1](https://gesetze.gl.ch/data/I-A.1.1/de)
+[^preamble-2]: GS [III E/1](https://gesetze.gl.ch/data/III-E.1/de)
+[^preamble-3]: GS [VIII E/21/3](https://gesetze.gl.ch/data/VIII-E.21.3/de)
 
-## Der Regierungsrat, gestützt auf Artikel 4 der Verordnung (1) vom 13. November 1973 sowie Artikel 1 der Verordnung (3) vom 16. Dezember 1985 zum Schweizerischen Strafgesetzbuch, Artikel 169 Absatz 1 der Strafprozessordnung des Kantons Glarus vom 2. Mai 1965[^der_regierungsrat-1] und Artikel 2 Absatz 3 des Gefängnisreglementes
+## 1. Organisation
 
-[^der_regierungsrat-1]: GS III F/1
+### Art. 1 Zuständigkeit <a id="art-1"></a>
 
-## vom 14. Mai 1996[^vom_14_mai_19962-1],
+<sup>1</sup> Der Bewährungsdienst wird vom kantonalen Sozialdienst ausgeübt.
 
-[^vom_14_mai_19962-1]: GS III F/3 7.5.2006–30/31
+<sup>2</sup> Fallen die Leitung des Sozialdienstes und des Bewährungsdienstes personell zusammen, so übernimmt die Leitung der Hauptabteilung Soziales dessen Funktion im Sinne dieser Verordnung.
 
-## erlässt folgende Verordnung:
+### Art. 2 Fallführung <a id="art-2"></a>
 
-## A. Allgemeines
+<sup>1</sup> Die Leitung des kantonalen Sozialdienstes teilt die zu betreuende Person einem Mitarbeiter zur selbstständigen Beratung und Betreuung zu.
 
-### Art. 1 Funktionsbezeichnung Die in dieser Verordnung genannten Funktionen beziehen sich stets auf beide Geschlechter. <a id="art-1"></a>
+<sup>2</sup> Der Mitarbeiter kann für die Beratung und Betreuung freiwillige Helfer beiziehen. Sie haben die gleichen Rechte und Pflichten wie die amtlichen Bewährungshelfer.
 
-### Art. 2 Grundsatz <a id="art-2"></a>
+<sup>3</sup> Dem freiwilligen Helfer werden die Spesen entschädigt.
 
-### 1 Haftstrafen und kurze Gefängnisstrafen bis zu einem Jahr können in der Form der Halbgefangenschaft vollzogen werden.
+## 2. Aufgaben
 
-### 2 Freiheitsstrafen von nicht mehr als drei Monaten können in Form gemeinnütziger Arbeit vollzogen werden. Ausgenommen sind Reststrafen, die durch Anrechnung der Untersuchungshaft oder aus anderen Gründen entstanden sind.
+### Art. 3 <a id="art-3"></a>
 
-#### Art. 3* Gesuch Das Gesuch um Vollzug in Form der Halbgefangenschaft oder in Form von gemeinnütziger Arbeit muss innerhalb von 20 Tagen nach Erhalt des Urteils bei der Fachstelle Justizvollzug gestellt werden. <a id="art-3"></a>
+<sup>1</sup> Der Bewährungsdienst übt insbesondere folgende Aufgaben aus:
 
-#### Art. 4* Entscheid <a id="art-4"></a>
+- a. Überwachung der Einhaltung der ambulanten Massnahmen im Rahmen des Bewährungsdienstes und gestützt auf einen Vollzugsauftrag sowie von Weisungen;
+- b. soziale Betreuung der erwachsenen Insassen im Gefängnis Glarus auf Ansuchen des Betroffenen oder der zuständigen Behörde;
+- c. Erstberatung nach häuslicher Gewalt auf Ansuchen der betroffenen Person;
+- d. Durchführung spezieller Trainingskurse bei Bedarf;
+- e. freiwillige soziale Betreuung für die Dauer des Strafverfahrens und des Strafvollzugs.
 
-### 1 Die Abteilung Verwaltungspolizei entscheidet über das Gesuch.
+<sup>2</sup> Der Bewährungsdienst arbeitet mit Untersuchungs-, Gerichts- und Strafvollzugsbehörden sowie mit anderen Sozialdiensten zusammen.
 
-## III F/5
+## 3. Bewährungsdienst
 
-### 2 Wenn sie dem Begehren entspricht, erteilt sie zugleich die nötigen Weisungen und Auflagen und setzt bei Halbgefangenschaft die Aufenthaltszeiten im Gefängnis fest.
+### Art. 4 Allgemeines <a id="art-4"></a>
 
-## B. Halbgefangenschaft
+<sup>1</sup> Der Bewährungsdienst richtet sich nach dem Schweizerischen Strafgesetzbuch.
 
-### Art. 5 Vollzugsort Der Vollzug der Halbgefangenschaft wird in den Gefangenenzellen des Gerichtshauses oder, soweit als möglich, in einem dem Arbeitsort des Verurteilten nächstgelegenen Gefängnis durchgeführt. Der erleichterte Vollzug kann nur gewährt werden, soweit die räumlichen und personellen Voraussetzungen gegeben sind. <a id="art-5"></a>
+<sup>2</sup> Er besteht für die von den zuständigen Glarner Behörden in Urteilen und Entscheiden angeordneten Bewährungsdienste sowie für von auswärtigen kantonalen oder eidgenössischen Behörden angeordnete Bewährungsdienste gegenüber Personen, die im Kanton Glarus Wohnsitz haben und den Bewährungsdienst den Glarner Behörden übertragen haben.
 
-### Art. 6 Voraussetzungen <a id="art-6"></a>
+<sup>3</sup> Eigenständigkeit und Eigenverantwortung der verurteilten Person sowie die Eingliederung in die Gesellschaft werden gezielt gefördert. Die Betreuung ist so rasch als möglich aufzunehmen. Der Bewährungsdienst hilft insbesondere bei der Suche nach Unterkunft und Arbeit sowie bei der Sanierung der finanziellen Verhältnisse. Er stimmt die Entlassungsvorbereitung mit den Einrichtungen des Straf- und Massnahmenvollzugs ab.
 
-### 1 Der erleichterte Vollzug wird nur gewährt, wenn der Verurteilte bei Strafantritt die Arbeit oder Ausbildung während der Dauer des Strafvollzuges beibehalten kann.
+<sup>4</sup> Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt werden, wenn die verurteilte Person es wünscht und die Leitung des Sozialdienstes zustimmt.
 
-### 2 Fluchtgefahr schliesst den Vollzug in der Form der Halbgefangenschaft aus.
+<sup>5</sup> Die Strafverfolgungs-, Untersuchungs- und Vollzugsbehörden sowie die Gerichte weisen die verurteilte Person wo nötig auf die Möglichkeiten der sozialen Betreuung hin.
 
-### 3 Der erleichterte Vollzug ist nicht zulässig, wenn der Verurteilte innerhalb der letzten drei Jahre vor der Tat, für welche er die Strafe zu erstehen hat, eine Freiheitsstrafe verbüsst hat.
+### Art. 5 Weitergehende Betreuung <a id="art-5"></a>
 
-#### Art. 7 Strafverbüssung <a id="art-7"></a>
+<sup>1</sup> In Fällen, in denen die Anordnung des Bewährungsdienstes als wahrscheinlich erscheint, kann die Betreuung bereits vor der förmlichen Anordnung aufgenommen werden.
 
-### 1 Bei Halbgefangenschaft verbringt der Verurteilte während der Dauer der Strafverbüssung die Ruhezeit und seine gesamte Freizeit im Gefängnis. Er setzt dabei ausserhalb des Gefängnisses seine bisherige Arbeit oder eine begonnene Ausbildung fort.
+<sup>2</sup> Untersuchungs- und Strafgefangene können sich jederzeit an den Kantonalen Sozialdienst wenden.
 
-### 2 Sonntags-, Nacht- und Nachtschichtarbeit sind in der Halbgefangenschaft ausgeschlossen.
+<sup>3</sup> Der Bewährungsdienst sowie die mit der vorzeitigen Betreuung beauftragten Personen haben jederzeit Zutritt zu Untersuchungs- und Strafgefangenen, wobei der Besuch vorgängig dem Verhörrichter bzw. dem Gefangenenwart zu melden ist.
 
-#### Art. 8 Berechnung der Strafvollzugsdauer Jede im Gefängnis verbrachte Nacht zählt als Tageshaft. <a id="art-8"></a>
+### Art. 6 Materielle Hilfe <a id="art-6"></a>
 
-#### Art. 9* Kostgeld, Taggeld, Transportkosten <a id="art-9"></a>
+<sup>1</sup> Zur Überbrückung von Notfällen kann die Leitung des Sozialdienstes der verurteilten Person nach freien Ermessen Beiträge bis zum Betrag von 3000 Franken ausrichten; sie entscheidet über zu leistende Sicherheiten. Höhere Beiträge sind von der Hauptabteilung Soziales zu bewilligen. Alle Beiträge unterliegen der Rückerstattungspflicht.
 
-### 1 Während der Dauer der Halbgefangenschaft hat der Verurteilte das gemäss Artikel 22 Absatz 3 des Gefängnisreglements festgelegte Taggeld
+<sup>2</sup> Gewöhnliche materielle Sozialhilfe ist bei der Sozialbehörde der Wohnsitzgemeinde der verurteilten Person geltend zu machen.
 
-## III F/5
+### Art. 7 Kontrolle von ambulanten Massnahmen und Weisungen <a id="art-7"></a>
 
-## zu entrichten. Für jede auswärts eingenommene Hauptmahlzeit und für jedes Frühstück reduziert sich das Taggeld um den vom Departement für Sicherheit und Justiz festgelegten Betrag.
+<sup>1</sup> Der Bewährungsdienst klärt in regelmässigen Abständen ab, ob die verurteilte Person die ambulante Massnahme oder die Weisung einhält.
 
-### 2 Während der vollen Arbeitstage muss keine Verköstigung durch den Gefangenenwart erfolgen.
+<sup>2</sup> Hält sie die ambulante Massnahme oder die Weisung nicht ein, verwarnt sie der Bewährungsdienst und macht dem Gericht oder der Vollzugsbehörde Mitteilung.
 
-### 3 Das Taggeld ist bei Strafantritt für eine Woche und in der Folge wöchentlich im voraus zu entrichten.
+<sup>3</sup> Der Bewährungsdienst berichtet der Vollzugsbehörde über den Verlauf der ambulanten Massnahme und stellt Antrag, wenn die unter Bewährungsdienst stehende Person ihre Zuwiderhandlungen fortsetzt.
 
-### 4 Die Transportkosten vom Gefängnis zum Arbeitsort gehen zu Lasten des Verurteilten.
+### Art. 8 Abklärungen für Behörden <a id="art-8"></a>
 
-### 5 Die Versicherung gegen Betriebs- und Nichtbetriebsunfall während der Strafverbüssung in der Form der Halbgefangenschaft ist Sache des Verurteilten bzw. seines Arbeitgebers.
+<sup>1</sup> Der Bewährungsdienst klärt auf Verlangen von Gerichten und Behörden die soziale Situation der verurteilten Person ab und erstattet Bericht.
 
-#### Art. 10 Urlaube und Besuche <a id="art-10"></a>
+### Art. 9 Aufenthaltsnachforschung und Zuführung <a id="art-9"></a>
 
-### 1 Besuche während der Halbgefangenschaft werden nicht gestattet; vorbehalten bleibt Artikel 41 des Gefängnisreglementes.
+<sup>1</sup> Entzieht sich die verurteilte Person dem Bewährungsdienst und ist ihr Aufenthalt unbekannt, kann sie die Leitung des Sozialdienstes zur Aufenthaltserforschung polizeilich ausschreiben lassen und/oder ihre polizeiliche Zuführung verlangen.
 
-### 2 Urlaube während der Halbgefangenschaft werden nur ausnahmsweise gewährt, insbesondere wenn a. nicht aufschiebbare berufliche Angelegenheiten das Verlassen des Gefängnisses ausserhalb der ordentlichen Arbeitszeit erfordern; b. Besuche bei schwer erkrankten, nahen Angehörigen nur ausserhalb der ordentlichen Arbeitszeit möglich sind oder c. eine Taufe, Konfirmation, Firmung, Hochzeitsfeier oder Beerdigung in der engeren Familie oder ein hoher Feiertag in die Strafzeit fällt.
+### Art. 10 Dauer des Bewährungsdienstes <a id="art-10"></a>
 
-#### Art. 11 Briefverkehr Die Korrespondenz der Verurteilten in Halbgefangenschaft unterliegt keinen Beschränkungen. <a id="art-11"></a>
+<sup>1</sup> Der Bewährungsdienst dauert bis zum Ende der vom Gericht oder von der zuständigen Vollzugsbehörde festgesetzten Probezeit.
 
-#### Art. 12 Arztbesuche Ärztliche und zahnärztliche Behandlungen haben während der auswärts verbrachten Zeit zu erfolgen. Der Gefängnisarzt wird nur in Notfällen beigezogen. <a id="art-12"></a>
+<sup>2</sup> Der Widerruf des bedingten Strafvollzuges oder der bedingten Entlassung zieht die Beendigung des Bewährungsdienstes nach sich.
 
-#### Art. 12 <sup>a</sup>* Betreuung Für die notwendige Betreuung der Verurteilten (insbesondere bei längerer Halbgefangenschaft) sorgt eine Schutzaufsichtsperson im Sinne der Verordnung über die Schutzaufsicht[^art_12-1]. <a id="art-12"></a>
+<sup>3</sup> Erachtet der Bewährungsdienst aufgrund des guten Betreuungsverlaufs eine Weiterführung als unnötig, so zeigt er dies der Leitung des Sozialdienstes an, welche ihrerseits der zuständigen Behörde die Aufhebung des Bewährungsdienstes beantragen kann.
 
-[^art_12-1]: GS III F/2 7.5.2006–30/31
+### Art. 11 Bewährungsdienst bei bedingter Entlassung <a id="art-11"></a>
 
-## III F/5
+<sup>1</sup> Der Bewährungsdienst bei bedingter Entlassung ist nach Massgabe der entsprechenden Richtlinien der Ostschweizer Strafvollzugskommission durchzuführen.
 
-### Art. 13* Missbrauch <a id="art-13"></a>
+### Art. 12 Aufsicht <a id="art-12"></a>
 
-### 1 Bei Missbrauch der Halbgefangenschaft, bei Nichteinhalten der Weisungen, insbesondere der verfügten Antrittszeiten, und bei mangelndem Wohlverhalten im Gefängnis kann die Abteilung Verwaltungspolizei mit sofortiger Wirkung den ordentlichen Vollzug des Strafrestes anordnen. Ebenso führt der Verlust der Arbeits- oder Ausbildungsstelle zur unverzüglichen Verbüssung des Strafrestes nach dem ordentlichen Vollzugsverfahren.
+<sup>1</sup> Die Leitung des Sozialdienstes überwacht die Mandatsführung des Bewährungsdienstes. Diese hat der Leitung des Sozialdienstes alljährlich über ihre Tätigkeit im Vorjahr schriftlich Bericht zu erstatten. Die Leitung des Sozialdienstes erstattet alljährlich im Februar schriftlich Bericht über alle durchgeführten Bewährungsdienste an die Leitung der Hauptabteilung Soziales.
 
-### 2 Als Missbrauch der Halbgefangenschaft gelten insbesondere: a. Verwendung der Zeit ausserhalb des Gefängnisses zu andern als den erlaubten Zwecken; b. verspätete Rückkehr, ausser sie sei auf entschuldbare Umstände zurückzuführen; bei Verspätung ist in jedem Fall der Gefangenenwart zu verständigen; c. Rückkehr in angetrunkenem Zustand; d. Schmuggel von Gegenständen für sich oder andere Gefangene; e. Nichtbeachten der mit der Bewilligung der Halbgefangenschaft verbundenen oder durch die Fachstelle Justizvollzug oder durch den Gefangenenwart erteilten Weisungen; f. Verweigerung der ordnungsgemässen Bezahlung der Vollzugskosten.
+<sup>2</sup> Die Leitung des Sozialdienstes unterstützt den Bewährungsdienst in fachtechnischen Fragen.
 
-## C. Gemeinnützige Arbeit
+<sup>3</sup> Die Hauptabteilung Soziales erstattet dem Departementsvorsteher oder der Departementsvorsteherin alljährlich Bericht.
 
-### Art. 14* Definition <a id="art-14"></a>
+### Art. 13 Rechtsschutz <a id="art-13"></a>
 
-### 1 Die Arbeit gilt als gemeinnützig, wenn sie unentgeltlich zugunsten einer Einrichtung geleistet wird, die einen sozialen oder sonst in öffentlichem Interesse liegenden Zweck erfüllt.
+<sup>1</sup> Der Rechtsschutz gegen Handlungen oder Unterlassungen der Bewährungshelfer richtet sich nach dem Verwaltungsrechtspflegegesetz[^art_13-1].
 
-### 2 Die Fachstelle Justizvollzug führt eine Liste von Institutionen, die grundsätzlich zur Durchführung der gemeinnützigen Arbeit geeignet sind.
+[^art_13-1]: GS [III G/1](https://gesetze.gl.ch/data/III-G.1/de)
 
-#### Art. 15 Voraussetzungen Die Bewilligung für den Vollzug in Form von gemeinnütziger Arbeit kann erteilt werden, wenn a. der Verurteilte insbesondere bezüglich Charakter und Vorleben Gewähr bietet, die Bedingungen der gemeinnützigen Arbeit einzuhalten; b. durch diese Vollzugsart die Fortsetzung der bisherigen Arbeit oder Ausbildung nicht gefährdet ist. <a id="art-15"></a>
+## 4. Schlussbestimmung
 
-#### Art. 16 Durchführung <a id="art-16"></a>
+### Art. 14 <a id="art-14"></a>
 
-### 1 Ein Arbeitstag von vier Stunden Dauer entspricht einem Tag Freiheitsentzug.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-## III F/5
-
-### 2 Die gemeinnützige Arbeit kann aufgeteilt und neben der normalen Arbeitszeit z.B. am Wochenende, am Abend und während der Ferien geleistet werden, wobei jedoch der tägliche oder wöchentliche Ruhebedarf des Verurteilten nicht beeinträchtigt werden darf.
-
-### 3 Pro Woche muss ein Arbeitseinsatz von mindestens zehn Stunden geleistet werden und Fernbleiben, auch entschuldigtes, z.B. bei Krankheit, muss nachgeholt werden.
-
-### 4 Der gesamte Arbeitseinsatz muss innerhalb von neun Monaten erbracht werden.
-
-### 5 Der Verurteilte hat die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, wie namentlich Arbeitsweg und Verpflegung, selbst zu tragen.
-
-#### Art. 17* Gesuch <a id="art-17"></a>
-
-### 1 Das Gesuch des Verurteilten um Vollzug in Form der gemeinnützigen Arbeit enthält: a. Name der arbeitgebenden Institution; b. Art der gemeinnützigen Arbeit; c. Vollzugsbeginn und Arbeitszeit; d. Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige Arbeit zu überwachen und die Verletzung der Arbeitspflicht der Fachstelle Justizvollzug zu melden.
-
-### 2 Die Fachstelle Justizvollzug stellt ein Gesuchs- bzw. Vertragsformular zur Verfügung.
-
-#### Art. 18 Versicherung Der Kanton versichert die Verurteilten gegen Unfall bei und Haftpflicht aus gemeinnütziger Arbeit, soweit diese Risiken nicht durch die arbeitgebende Institution getragen oder versichert sind. <a id="art-18"></a>
-
-#### Art. 19 Widerruf <a id="art-19"></a>
-
-### 1 Die Bewilligung wird widerrufen, wenn a. die Voraussetzungen zur Erteilung nicht mehr bestehen; b. die Fortsetzung der Arbeitsleistung für den Verurteilten oder den Arbeitgeber nicht mehr zumutbar ist; c. der Verurteilte auf die Weiterführung der gemeinnützigen Arbeit verzichtet; d. der Vollzug in Form von gemeinnütziger Arbeit missbraucht wird.
-
-### 2 In Fällen leichten Verschuldens des Verurteilten tritt anstelle des Widerrufs zunächst die förmliche Verwarnung.
-
-## III F/5
-
-### 3 Erfolgt der Widerruf ohne grobes Verschulden des Verurteilten, so kann die Reststrafe in der Form der Halbgefangenschaft verbüsst werden, wenn die Voraussetzungen hierfür erfüllt sind.
-
-## D. Schlussbestimmungen
-
-### Art. 20 Anwendung des Gefängnisreglementes Im Übrigen findet das Gefängnisreglement sinngemäss Anwendung. <a id="art-20"></a>
-
-### Art. 21* Diese Verordnung tritt am 1. Juli 1997 in Kraft und ersetzt diejenige vom <a id="art-21"></a>
-
-### 25. September 1978.
+SBE X/4 195
