@@ -4,7 +4,7 @@ nr: "260"
 title: "Gesetz über die Gerichtsorganisation"
 short: "Justizgesetz, JusG"
 link: "https://srl.lu.ch/app/de/texts_of_law/260"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2010-05-10"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ vom 28. Januar 1913<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-auf den Vorschlag des Regierungsrates <sup>1</sup>   und das Gutachten einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>1</sup>  und das Gutachten einer Kommission,
 
 beschliesst:
 
@@ -37,7 +37,7 @@ Erster Abschnitt: Obergericht
 
 <sup>1</sup> Der Grosse Rat bestimmt die Zahl der vollamtlichen Mitglieder, die Zahl und den Beschäftigungsgrad der hauptamtlichen Mitglieder sowie die Zahl der Ersatzleute des Obergerichts durch Grossratsbeschluss. <sup>5</sup>
 
-<sup>2</sup> Die Wahl erfolgt nach § 74 der Staatsverfassung <sup>6</sup>   auf eine Amtsdauer von vier Jahren. <sup>7</sup>
+<sup>2</sup> Die Wahl erfolgt nach § 74 der Staatsverfassung <sup>6</sup>  auf eine Amtsdauer von vier Jahren. <sup>7</sup>
 
 <sup>3</sup> Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Obergerichts treten ihr Amt am 1. Juni nach der Wahl an. <sup>8</sup>
 
@@ -49,11 +49,11 @@ Erster Abschnitt: Obergericht
 
 <sup>1</sup> Die Mitglieder des Obergerichts dürfen keine andere Erwerbstätigkeit ausüben und weder der kantonalen noch einer kommunalen Legislative oder Exekutive angehören.
 
-<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>11</sup>   des Grossen Rates durch Zustellung sämtlicher Entscheide.
+<sup>2</sup> Das Gesamtgericht kann hauptamtlichen Richtern eine Nebenerwerbstätigkeit bewilligen. Es informiert die Aufsichts- und Kontrollkommission <sup>11</sup>  des Grossen Rates durch Zustellung sämtlicher Entscheide.
 
 <sup>3</sup> Durch die Nebenerwerbstätigkeit dürfen die Unabhängigkeit und die Vertrauenswürdigkeit des Richters nicht beeinträchtigt werden. Ausgeschlossen ist insbesondere die Tätigkeit als Anwalt, Sachwalter, Treuhänder, Notar oder ähnliches sowie als Mitarbeiter in der kantonalen Verwaltung.
 
-<sup>4</sup> Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>12</sup>  .
+<sup>4</sup> Im übrigen gelten die Unvereinbarkeitsgründe nach den §§ 3–5 des Gesetzes über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970 <sup>12</sup> .
 
 <sup>5</sup> Das Obergericht erlässt ein Reglement über die weiteren Voraussetzungen für die Bewilligung einer Nebenerwerbstätigkeit.
 
@@ -101,7 +101,7 @@ Zweiter Abschnitt: Kriminalgericht
 
 <sup>1</sup> Der Grosse Rat bestimmt die Zahl der voll-, haupt- und nebenamtlichen Mitglieder, die Zahl der Kriminalgerichtspräsidenten sowie die Zahl der Ersatzmitglieder durch Grossratsbeschluss. Das Kriminalgericht legt den Beschäftigungsgrad der haupt- und der nebenamtlichen Mitglieder vor der erstmaligen Wahl fest. <sup>20</sup>
 
-<sup>2</sup> Die Wahl erfolgt gemäss § 80 der Staatsverfassung <sup>21</sup>  . <sup>19</sup>
+<sup>2</sup> Die Wahl erfolgt gemäss § 80 der Staatsverfassung <sup>21</sup> . <sup>19</sup>
 
 <sup>3</sup> Die Neuwahl findet jeweils im zweiten Jahr nach der Neuwahl des Grossen Rates statt. Die neugewählten Mitglieder und Ersatzleute des Kriminalgerichts treten ihr Amt am 1. Juni nach der Wahl an. <sup>19</sup>
 
@@ -115,7 +115,7 @@ Zur Besorgung der Kanzleigeschäfte wählt das Kriminalgericht die nötigen Geri
 
 ## § 15 <sup>23</sup> <sup>D. Amtliche Verteidiger</sup> <a id="art-15"></a>
 
-<sup>1</sup> Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 <sup>24</sup>   zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger. <sup>25</sup>
+<sup>1</sup> Der Regierungsrat wählt auf eine Amtsdauer von vier Jahren aus den nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 <sup>24</sup>  zur Parteivertretung zugelassenen Anwälten mehrere amtliche Verteidiger. <sup>25</sup>
 
 <sup>2</sup> Die amtlichen Verteidiger besorgen die ihnen von der Strafprozessordnung übertragenen Aufgaben.
 
@@ -159,7 +159,7 @@ a.    fünf bis elf Mitgliedern,
 
 b.   einem bis drei Amtsgerichtspräsidenten aus dem Kreis der Mitglieder,
 
-c.    einem bis fünf Ersatzmitgliedern <sup>27</sup>  .
+c.    einem bis fünf Ersatzmitgliedern <sup>27</sup> .
 
 <sup>2</sup> Die Neuwahl findet jeweils im ersten Jahr nach der Neuwahl des Grossen Rates statt. <sup>28</sup>
 
@@ -287,7 +287,7 @@ II. Der Gerichtsbezirk Luzern-Land umfasst folgende Friedensrichterkreise:
 
 6\.   Ermensee,
 
-7\.   Gelfingen, bestehend aus den Gemeinden Gelfingen, Sulz und Lieli,
+7\.   Gelfingen, bestehend aus den Gemeinden Gelfingen und Sulz, <sup>43b</sup>
 
 8\.   Hämikon, bestehend aus den Gemeinden Hämikon und Müswangen,
 
@@ -323,11 +323,11 @@ IV. Der Gerichtsbezirk Sursee umfasst folgende Friedensrichterkreise:
 
 7\.   Büron,
 
-Ziffer 8 <sup>43b</sup>
+Ziffer 8 <sup>43c</sup>
 
 9\.   Schlierbach,
 
-10\.   Triengen, <sup>43b</sup>
+10\.   Triengen, <sup>43c</sup>
 
 11\.   Winikon, 12.   Gunzwil,
 
@@ -339,7 +339,7 @@ Ziffer 8 <sup>43b</sup>
 
 16\.   Rickenbach,
 
-Ziffer 17 <sup>43c</sup>
+Ziffer 17 <sup>43d</sup>
 
 18\.   Eich,
 
@@ -361,7 +361,7 @@ Ziffer 17 <sup>43c</sup>
 
 V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
 
-<sup>1.</sup> Ettiswil, <sup>43d</sup>
+<sup>1.</sup> Ettiswil, <sup>43e</sup>
 
 2\.   Gettnau, bestehend aus den Gemeinden Alberswil, Gettnau und Ohmstal,
 
@@ -369,9 +369,9 @@ V. Der Gerichtsbezirk Willisau umfasst folgende Friedensrichterkreise:
 
 4\.   Menznau,
 
-5\.   Willisau, <sup>43e</sup>
+5\.   Willisau, <sup>43f</sup>
 
-Ziffer 6 <sup>43e</sup>
+Ziffer 6 <sup>43f</sup>
 
 7\.   Altishofen,
 
@@ -385,13 +385,13 @@ Ziffer 6 <sup>43e</sup>
 
 12\.   Schötz,
 
-Ziffer 13 <sup>43f</sup> Ziffer 14 <sup>43g</sup>
+Ziffer 13 <sup>43g</sup> Ziffer 14 <sup>43h</sup>
 
 15\.   Pfaffnau,
 
 16\.   Reiden,
 
-Ziffer 17 <sup>43g</sup>
+Ziffer 17 <sup>43h</sup>
 
 18\.   Roggliswil,
 
@@ -435,7 +435,7 @@ VI. Der Gerichtsbezirk Entlebuch umfasst folgende Friedensrichterkreise:
 
 <sup>1</sup> Jeder Friedensrichterkreis wählt einen Friedensrichter.
 
-<sup>2</sup> Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. <sup>45</sup> § 32 <sup>46</sup>  <sup>C. Zuständigkeit</sup>
+<sup>2</sup> Die Neuwahl findet alle vier Jahre jeweils am gleichen Tag wie die Neuwahl der Amtsgerichte statt. <sup>45</sup> § 32 <sup>46</sup> <sup>C. Zuständigkeit</sup>
 
 <sup>1</sup> Der Friedensrichter bemüht sich um die Vermittlung von Zivil- und Injurienstreitigkeiten, soweit ihn die Zivil- und die Strafprozessordnung als zuständig erklären.
 
@@ -467,7 +467,7 @@ Siebenter Abschnitt: Schlichtungsbehörde für Miete und Pacht <sup>52</sup>
 
 <sup>1</sup> Vor der Schlichtungsbehörde für Miete und Pacht sind Streitigkeiten aus Miete und nichtlandwirtschaftlicher Pacht von Wohn- und Geschäftsräumen anhängig zu machen.
 
-<sup>2</sup> Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht <sup>54</sup>  . Zwischentitel <sup>55</sup>
+<sup>2</sup> Zuständigkeit und Organisation richten sich nach dem Gesetz über die Schlichtungsbehörde für Miete und Pacht <sup>54</sup> . Zwischentitel <sup>55</sup>
 
 ## § 35<sup>bis</sup><sup>56</sup> <a id="art-35bis"></a>
 
@@ -537,7 +537,7 @@ Bis zur Einführung des Grundbuches gelten für das Handänderungs- und Hypothek
 
 <sup>2.</sup> Für jeden Hypothekarkreis wird ein Hypothekarschreiber gewählt. Er ist für mehrere Kreise wählbar.
 
-<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>65</sup>  . <sup>66</sup>
+<sup>3.</sup> Dem Hypothekarschreiber obliegt die Führung der Hypothekarkanzlei im Sinn von § 107 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch <sup>65</sup> . <sup>66</sup>
 
 4\.   Der Hypothekarschreiber wird vom Obergericht für die Dauer von vier Jahren gewählt. Die Amtsdauer endigt, sobald das Grundbuch im Hypothekarkreis eingeführt ist.
 
@@ -581,10 +581,404 @@ g.    alle weitern mit diesem Gesetze in Widerspruch stehenden Gesetzesbestimmun
 
 ## § 4 <sup>C. Vollziehung</sup> <a id="art-4-2"></a>
 
-Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>   und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>   – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
+Dieses Gesetz über die Gerichtsorganisation und die Zivilprozessordnung ist dem Regierungsrate zur Bekanntmachung <sup>76</sup>  und – vorbehältlich einer allfälligen Volksabstimmung <sup>77</sup>  – zur Vollziehung mitzuteilen und urschriftlich ins Staatsarchiv niederzulegen.
 
 Luzern, 28. Januar 1913
 
 Namens des Grossen Rates Der Präsident: Dr. J. Schmid
 
-Die Sekretäre: J. Banz, Andr. Zimmermann
+Die Sekretäre: J. Banz, Andr. Zimmermann * G IX 315. Fassung des Titels gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229); Abkürzung GOG.
+
+1 GR 1911 142 und GR 1912 6
+
+2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+3 Fassung gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
+
+4 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+5 Gemäss Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173), wurde Absatz 1 neu gefasst und Absatz 4 eingefügt.
+
+6 SRL Nr. 1
+
+7 Fassung gemäss Änderung vom 11. März 1997, in Kraft seit dem 1. Januar 1998  (G 1997 109).
+
+8 Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde Absatz 3 eingefügt.
+
+9 Gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99), wurde ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
+
+9a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+10 Eingefügt durch Änderung vom 25. Juni 1996, in Kraft seit dem 1. Januar 1997 (G 1996 173).
+
+11 Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
+
+12 SRL Nr. 50
+
+13 Fassung gemäss Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
+
+14 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+15 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+16 Eingefügt durch Änderung vom 12. Februar 2001, in Kraft seit dem 1. Juni 2001 (G 2001 99).
+
+17 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+18 Fassung gemäss G vom 12. Mai 1948, in Kraft seit dem 1. September 1948 (G XIV 37).
+
+19 Gemäss Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurden die Marginalie sowie die Absätze 2 und 3 neu gefasst und der bisherige Absatz 3 wird zu Absatz 4.
+
+20 Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 1 neu gefasst und Absatz 5 wurde eingefügt.
+
+21 SRL Nr. 1
+
+22 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+
+23 Fassung gemäss G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618). 24 SRL Nr. 280
+
+25 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+
+26 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+27 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
+
+28 Gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136), wurde ein neuer Absatz 2 eingefügt. Die bisherigen Absätze 2 und 3 wurden zu den Absätzen 3 und 4.
+
+28a Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde Absatz 3 neu gefasst und Absatz 5 wurde eingefügt.
+
+29 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
+
+30 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+31 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+32 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+33 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+33a Gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
+
+34 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+35 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+36 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+37 Aufgehoben durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+37a Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+38 Fassung gemäss Änderung vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 248).
+
+39 Aufgehoben durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+40 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+41 Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 365).
+
+42 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+43 Eingefügt durch G über die Abänderung der Gerichtsorganisation und der Strafprozessordnung vom 26. Januar 1965, in Kraft seit dem 1. April 1965 (G XVI 618).
+
+43a Durch das Gesetz über die Vereinigung der Einwohnergemeinden Herlisberg und Römerswil vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 345), wurde Ziffer 4 neu gefasst und Ziffer 10 aufgehoben.
+
+43b Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225).
+
+43c Durch das Gesetz über die Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof vom 3. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 341), wurde Ziffer 8 aufgehoben und Ziffer 10 neu gefasst.
+
+43d Aufgehoben durch Gesetz über die Vereinigung der Einwohnergemeinden Beromünster und Schwarzenbach vom 16. Juni 2003, in Kraft seit dem 1. September 2004 (G 2003 267).
+
+43e Fassung gemäss Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 200).
+
+43f Durch das Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 81), wurde Ziffer 5 neu gefasst und Ziffer 6 aufgehoben.
+
+43g Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 197).
+
+43h Aufgehoben durch das Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal vom 24. Januar 2005, in Kraft seit dem 1. Januar 2006 (G 2005 84).
+
+44 Ziffer V von Absatz 1 und Absatz 2 in der Fassung gemäss G vom 13. Mai 1958, in Kraft seit dem 1. Juli 1958 (G XV 414).
+
+45 Fassung gemäss Änderung vom 22. November 1993, in Kraft seit dem 1. Januar 1998 (G 1994 136).
+
+46 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+47 Aufgehoben durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+48 Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
+
+49 Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
+
+50 Aufgehoben durch Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12).
+
+51 Gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996, in Kraft seit dem 1. Januar 1997 (G 1997 12), wurden die Absätze 1 und 2 neu gefasst sowie die Absätze 3–5 aufgehoben.
+
+52 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
+
+53 Der Zwischentitel sowie § 35 wurden durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40) aufgehoben. Sie wurden gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229), neugefasst wieder eingefügt.
+
+54 SRL Nr. 263
+
+55 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+56 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+57 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
+
+58 Fassung gemäss G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
+
+59 Fassung gemäss G vom 26. Januar 1970, in Kraft seit dem 1. Mai 1970 (G XVII 571).
+
+60 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+61 Fassung gemäss Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205). 62 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+62a Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+62b Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+62c Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+63 Fassung gemäss G vom 15. April 1969, in Kraft seit dem 1. Juli 1969 (G XVII 502).
+
+64 Fassung gemäss Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+65 SRL Nr. 200
+
+66 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+67 Eingefügt durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+68 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+69 Aufgehoben durch Gesetz über die Zivilprozessordnung (ZPO) vom 27. Juni 1994, in Kraft seit dem 1. Januar 1995 (G 1994 229).
+
+70 SRL Nr. 20
+
+71 G VIII 257
+
+72 G IV 251
+
+73 G VIII 302
+
+74 G VII 332
+
+75 G VIII 543
+
+76 Das Gesetz über die Gerichtsorganisation und die Zivilprozessordnung wurde am 14. Februar 1913 veröffentlicht (K 1913 162).
+
+77 Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 27. April 1913 wurde das Gesetz angenommen; es trat am 1. Juli 1913 in Kraft (K 1913 591). Tabelle der Änderungen des Gesetzes über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913 (G IX 315), seit dem 27. Juni 1994 ohne ZPO (G 1994 229)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Band/Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | G betreffend | 11. 5. 32 | K 1932 575 | G XI 383 | GO: §§ 5, 26, 38 | geändert |
+| teilweise Ab- | ZPO: §§ 3, 5, 6, 7, 13, | geändert |
+| änderung des G | 244, 361 |
+
+über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913, sowie des G betreffend die Kosten bei Zivil- und Strafprozessen vom 17. Juli 1922
+
+| 2. | G betreffend | 10. 11. 36 | K 1936 1528 | G XII 47 | GO: §§ 4, 7 | geändert |
+|---|---|---|---|---|---|---|
+| teilweise Ab- | ZPO: § 21 | geändert |
+
+änderung des G über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913 (Reorganisation des Obergerichtes)
+
+| 3. | G über das Straf- | 9. 3. 38 | K 1938 299 | G XII 170 | ZPO: § 41 | aufgehoben |
+|---|---|---|---|---|---|---|
+| verfahren in Ehr- | §§ 6, 117, 297 | geändert |
+
+und Kreditstreitsachen
+
+| 4. | G betreffend | 11. 5. 38 | K 1938 541 | G XII 180 | ZPO: §§ 304, 306, 307, | geändert |
+|---|---|---|---|---|---|---|
+| Abänderung des | 308, 309, 310 |
+
+G über die Gerichtsorganisation und die Zivilprozessordnung vom 28. Januar 1913, des G betreffend die Kosten bei Zivil- und Strafprozessen vom 17. Juli 1922 und des Abänderungsgesetzes zum letztern G vom 11. Mai 1932
+
+| 5. | G über die Ab- | 12. 5. 48 | K 1948 412 | G XIV 37 | GO: §§ 1, 4, 5, 7–9, 12, | geändert |
+|---|---|---|---|---|---|---|
+| änderung des G | 13, 20, 21, 23, 25, 26, 35 |
+| über die Gerichts- | ZPO: §§ 70, 75, 76, 143, | aufgehoben |
+| organisation und | 339; Titel vor § 75 |
+| die Zivilprozess- | §§ 2–7, 11–13, 16, 17, 19, 32, 34, 35, 39, 40, 42, 44–46, 51, 55, | geändert |
+| ordnung vom | 56, 61, 72, 78, 82–84, 92, 96, 102, 103, 114, 115, 117, 120, 126, |
+| 28. Januar 1913 | 127, 132, 139, 150, 153, 157, 159, 161–163, 165, 168, 169, 176, |
+
+187, 191, 194, 196, 199, 201, 208, 216, 229–231, 234, 236, 237, 244–246, 252, 255, 257–259, 263–267, 275, 282, 284, 285, 297, 298, 302, 307, 309, 310, 321, 327, 331, 338, 342, 343, 345, 346; Titel vor § 348; §§ 348, 349, 358, 359, 361, 362; Titel vor § 363; §§ 363, 375, 377 §§ 15<sup>bis</sup><sup>, 81</sup><sup>bis</sup><sup>, 121</sup><sup>bis</sup><sup>, 355</sup><sup>bis</sup> eingefügt
+
+| 6. | G über die | 13. 3. 57 | K 1957 271 | G XV 185 | GO: Titel vor § 36; § 36 | geändert |
+|---|---|---|---|---|---|---|
+| Arbeitsgerichte | ZPO: § 61 | geändert |
+| 7. | G über die Straf- | 3. 6. 57 | K 1957 625 | G XV 224 | GO: §§ 5, 15 | geändert |
+
+§ 18<sup>bis</sup> prozessordnung <sup>eingefügt</sup>
+
+| 8. | G betreffend die | 13. 5. 58 | K 1958 496 | G XV 414 | GO: § 30 | geändert |
+|---|---|---|---|---|---|---|
+| Abänderung des | ZPO: §§ 117, 169, 186, | geändert |
+| G über die Ge- | 187, 191 |
+
+§§ 185<sup>bis</sup><sup>, 185</sup><sup>ter</sup> richtsorganisation <sup>eingefügt</sup> und die Zivilprozessordnung vom 28. Januar 1913/12. Mai 1948
+
+| 9. | G über die Ab- | 26. 1. 65 | K 1965 136 | G XVI 618 | GO: §§ 9, 15, 29 | geändert |
+|---|---|---|---|---|---|---|
+
+änderung der Gerichtsorganisation und der Strafprozessordnung
+
+| 10. | G über die | 11. 5. 65 | K 1965 552 | G XVI 640 | GO: Titel vor § 35; § 35 | geändert |
+|---|---|---|---|---|---|---|
+
+Titel vor § 35<sup>bis</sup><sup>; § 35</sup><sup>bis</sup> Rechtspflege in <sup>eingefügt</sup> der Sozialversicherung
+
+GO: §§ 33, 35, 35<sup>bis</sup><sup>, 38</sup>
+
+| 11. | G über die Ab- | 15. 4. 69 | K 1969 562 | G XVII 502 | geändert |
+|---|---|---|---|---|---|
+
+§ 33<sup>bis</sup> änderung des G <sup>eingefügt</sup> über die Gerichtsorganisation und die Zivilprozessordnung
+
+| 12. | G über die Ab- | 26. 1. 70 | K 1970 210 | G XVII 571 | GO: §§ 5, 17, 26, 32, 37 | geändert |
+|---|---|---|---|---|---|---|
+| änderung des G | ZPO: §§ 2, 3, 4, 5, 6, 7, | geändert |
+| über die Gerichts- | 13, 22, 82, 89, 91, 93, 101, |
+| organisation und | 117, 118, 212, 244, 288, |
+| die Zivilprozess- | 377 |
+
+ordnung
+
+| 13. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | GO: Titel vor § 35; § 35; | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Titel vor § 35<sup>bis</sup><sup>; § 35</sup><sup>bis</sup> Anhang ZPO: Titel vor § 378; <sup>aufgehoben</sup> § 378
+
+GO: § 18<sup>bis</sup>
+
+| 14. | G zur Änderung | 14. 5. 74 | K 1974 623 | G XVIII 406 | geändert |
+|---|---|---|---|---|---|
+
+§ 18<sup>ter</sup> des G über die <sup>eingefügt</sup> Strafprozessordnung
+
+| 15. | G über das | 8. 3. 77 | K 1977 288 | G 1977 45 | GO: Titel vor § 36; § 36 | geändert |
+|---|---|---|---|---|---|---|
+| Arbeitsgericht | ZPO: § 61 | geändert |
+| 16. | Gesetzesänderun- | 13. 9. 77 | K 1977 1034 | G 1977 129 | ZPO: §§ 2, 4, 6, 43, 82, | geändert |
+| gen zum Vollzug | 254; Titel vor § 342; |
+| der Änderung des | §§ 346, 347 |
+
+schweizerischen Zivilgesetzbuches über das Kindesverhältnis
+
+| 17. | Änderung | 16. 3. 87 | K 1987 441 | G 1987 121 | § 95 | aufgehoben |
+|---|---|---|---|---|---|---|
+
+§§ 94<sup>bis</sup><sup>, 94</sup><sup>ter</sup> eingefügt
+
+| 18. | Änderungen | 14. 9. 87 | K 1987 1464 | G 1987 265 | §§ 4, 6, 42, 43, 93, 255; | geändert |
+|---|---|---|---|---|---|---|
+| betreffend Ein- | Titel vor § 342; §§ 343, |
+| führung des neuen | 345, 347, 362 |
+
+§§ 42<sup>bis</sup><sup>, 254</sup><sup>bis</sup><sup>, 342</sup><sup>bis</sup><sup>,</sup> Eherechts <sup>eingefügt</sup>
+
+<sup>342</sup> <sup>ter</sup><sup>, 342</sup><sup>quater</sup>
+
+| 19. | Ruhetags- und | 23. 11. 87 | K 1987 1863 | G 1988 93 | § 78 | geändert |
+|---|---|---|---|---|---|---|
+| Ladenschluss- | K 1987 2077 |
+
+gesetz
+
+| 20. | Änderung | 22. 11. 93 | K 1993 2900 | G 1994 136 | §§ 17, 31 | geändert |
+|---|---|---|---|---|---|---|
+
+§§ 6–11, 18<sup>ter</sup><sup>, 19,</sup>
+
+| 21. | Gesetz über die | 27. 6. 94 | K 1994 2001 | G 1994 229 | aufgehoben |
+|---|---|---|---|---|---|
+| Zivilprozess- | 24–26, 28, Hauptteil |
+| ordnung (ZPO) | «B. Zivilprozessord- |
+
+nung» (§§ 1–379), § 2 des Schlusstitels §§ 17<sup>bis</sup><sup>, 17</sup><sup>ter</sup><sup>, 17</sup><sup>quater</sup> eingefügt Titel vor § 35, §§ 35, 39 Haupttitel, §§ 2, 4, 5, <sup>geändert</sup> 17, 18, 18<sup>bis</sup><sup>, 27, 32, 38</sup>
+
+| 22. | Organisations- | 13. 3. 95 | K 1995 739 | G 1995 263 | §§ 2, 13 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz
+
+| 23. | Änderung | 25. 6. 96 | K 1996 1780 | G 1996 173 | §§ 2, 13, 17 | geändert |
+|---|---|---|---|---|---|---|
+
+§ 2<sup>bis</sup><sup>, Titel nach</sup> eingefügt § 37, § 37<sup>bis</sup>
+
+§ 33<sup>bis</sup>
+
+| 24. | EG zum BG über | 22. 10. 96 | K 1996 2897 | G 1997 12 | aufgehoben |
+|---|---|---|---|---|---|
+| Schuldbetreibung | §§ 33, 34 | geändert |
+
+und Konkurs
+
+| 25. | Änderung | 11. 3. 97 | K 1997 778 | G 1997 109 | § 2 | geändert |
+|---|---|---|---|---|---|---|
+| 26. | Änderung | 14. 6. 99 | K 1999 1540 | G 1999 248 | §§ 17, 22 | geändert |
+| 27. | Änderung | 12. 2. 01 | K 2001 351 | G 2001 99 | §§ 1, 2, 3, 5 | geändert |
+| 28. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | §§ 32, 38 | geändert |
+
+§§ 2<sup>bis</sup><sup>, 37</sup><sup>bis</sup>
+
+| 29. | Organisations- | 26. 3. 01 | K 2001 817 | G 2001 125 | geändert |
+|---|---|---|---|---|---|
+
+gesetz, Änderung
+
+| 30. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | § 14 | geändert |
+|---|---|---|---|---|---|---|
+| 31. | Anwaltsgesetz | 4. 3. 02 | K 2002 567 | G 2002 129 | § 15 | geändert |
+| 32. | Änderung | 20. 1. 03 | K 2003 175 | G 2003 35 | § 2 | geändert |
+| 33. | G über die Vereini- 16. 6. 03 | K 2003 1628 | G 2003 267 | § 30 | geändert |
+
+gung der Einwohnergemeinden Beromünster und Schwarzenbach
+
+| 34. | G über die Vereini- 3. 5. 04 | K 2004 1197 | G 2004 341 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
+
+| 35. | G über die Vereini- 3. 5. 04 | K 2004 1201 | G 2004 345 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Herlisberg und Römerswil
+
+| 36. | Änderung | 14. 6. 04 | K 2004 1642 | G 2004 365 | § 27 | aufgehoben |
+|---|---|---|---|---|---|---|
+| 37. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 20 | geändert |
+| 38. | G über die Vereini- 24. 1. 05 | K 2005 200 | G 2005 81 | § 30 | geändert |
+
+gung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
+
+| 39. | G über die Vereini- 24. 1. 05 | K 2005 203 | G 2005 84 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Langnau, Reiden und Richenthal
+
+| 40. | G über die Vereini- 2. 5. 05 | K 2005 1096 | G 2005 197 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon
+
+| 41. | G über die Vereini- 2. 5. 05 | K 2005 1099 | G 2005 200 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Ettiswil und Kottwil
+
+| 42. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | §§ 21, 23 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 2, 13, 17, 18, 22; | geändert |
+
+Titel vor § 37<sup>bis</sup><sup>; § 37</sup><sup>bis</sup> §§ 37<sup>ter</sup><sup>–37</sup><sup>sexies</sup> eingefügt
+
+| 43. | G über die Vereini- 15. 5. 06 | K 2006 1165 | G 2006 225 | § 30 | geändert |
+|---|---|---|---|---|---|
+
+gung der Einwohnergemeinden Hohenrain und Lieli

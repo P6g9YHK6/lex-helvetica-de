@@ -4,7 +4,7 @@ nr: "5"
 title: "Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht"
 short: "NG"
 link: "https://srl.lu.ch/app/de/texts_of_law/5"
-version_date: "2005-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1948-12-01"
 in_force_since: "2005-04-01"
@@ -53,7 +53,7 @@ d.   von den neu zuziehenden zusammenlebenden Familien müssen neben dem Vater a
 
 ## § 4 <sup>b. Besondere Vorschriften</sup> <a id="art-4b"></a>
 
-<sup>1</sup> Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen sich zudem mit dem Familienbüchlein ausweisen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die Ehefrau und allfällige Kinder abzugeben.
+<sup>1</sup> Verheiratete Schweizer Bürger, die zur Einlage von Ausweisschriften verpflichtet sind, sollen zudem den Familienausweis vorlegen. Verheiratete Ausländer sind gehalten, die entsprechenden Ausweise für die Ehefrau und allfällige Kinder abzugeben. In eingetragener Partnerschaft lebende Personen weisen sich zusätzlich mit dem Partnerschaftsausweis oder mit einer entsprechenden Bescheinigung aus. <sup>6a</sup>
 
 <sup>2</sup> Kantonsbürger, die in ihrer Heimatgemeinde wohnen und verbleiben, müssen keine Ausweisschriften abgeben.
 
@@ -217,7 +217,9 @@ g.    über die Art, die Dauer und den Ort des Haftvollzugs zu orientieren.
 
 <sup>4</sup> Das Amt für Migration benachrichtigt die vom Inhaftierten bezeichnete Person oder Organisation.
 
-<sup>5</sup> Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug in einer dieser Person verständlichen Sprache. § 24 <sup>23</sup>      <sup>Aktenüberweisung</sup>
+<sup>5</sup> Es informiert die inhaftierte Person über Rechte und Pflichten im Verfahren und im Haftvollzug in einer dieser Person verständlichen Sprache.
+
+## § 24 <sup>23</sup> <sup>Aktenüberweisung</sup> <a id="art-24"></a>
 
 Das Amt für Migration überweist seine Verfügung samt Akten unverzüglich dem Verwaltungsgericht.
 
@@ -253,7 +255,9 @@ Die inhaftierte Person und ein Vertreter des Amtes für Migration haben an der V
 
 <sup>1</sup> Beabsichtigt das Amt für Migration, die Haft zu verlängern oder eine Vorbereitungs- in eine Ausschaffungshaft umzuwandeln, hört es die inhaftierte Person an und erstellt ein Protokoll analog § 23. Der Antrag auf Zustimmung des Richters oder die Haftverfügung ist samt Anhörungsprotokoll spätestens 96 Stunden vor Ablauf der bereits bewilligten Haft beim Verwaltungsgericht einzureichen.
 
-<sup>2</sup> Die Vorschriften der §§ 25–28 sind sinngemäss anwendbar. § 30 <sup>29</sup>      <sup>Haftvollzug</sup>
+<sup>2</sup> Die Vorschriften der §§ 25–28 sind sinngemäss anwendbar.
+
+## § 30 <sup>29</sup> <sup>Haftvollzug</sup> <a id="art-30"></a>
 
 <sup>1</sup> Entsprechend dem Zweck der Haft und solange der Betrieb des Ausschaffungsgefängnisses es ermöglicht, ist der inhaftierten Person die grösstmögliche Freiheit zu gewähren. Die inhaftierte Person kann insbesondere mit dem Rechtsbeistand unbeschränkt mündlich und schriftlich verkehren, im Rahmen der Hausordnung Besuche empfangen und mit Angehörigen und Bezugspersonen korrespondieren. Sie kann sich täglich eine Stunde im Freien aufhalten und ist nicht zur Arbeit verpflichtet. Den Bedürfnissen von Eltern mit Kindern ist besonders Rechnung zu tragen.
 
@@ -327,4 +331,143 @@ Im Namen des Grossen Rates
 
 Der Präsident: A. Stalder
 
-Die Sekretäre: J. Niffeler, A. Ackermann
+Die Sekretäre: J. Niffeler, A. Ackermann * G XIV 115. Fassung des Titels gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+1 SR 142.20, Abkürzung ANAG. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SR 143.12
+
+3 Fassung des Ingresses gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+4 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+5 Durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305) wurden die Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+6 SR 101
+
+6a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+7 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 6, 10, 15a, 21–26, 29 und 31–35 die Bezeichnung «Fremdenpolizei» durch «Amt für Migration» ersetzt.
+
+7a Fassung gemäss Änderung des Gewerbepolizeigesetzes vom 3. November 2004, in Kraft seit dem 1. April 2005 (G 2005 33).
+
+8 Fassung gemäss Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+
+9 SRL Nr. 38
+
+10 Aufgehoben durch Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990, in Kraft seit dem 1. Januar 1991 (G 1990 513).
+
+11 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 14, 20 und 30 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+12 Eingefügt durch Änderung vom 22. Mai 1989, in Kraft seit dem 1. September 1989 (G 1989 305).
+
+13 Fassung gemäss VRG, Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+14 Fassung gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273).
+
+14a Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurden die Bezeichnungen «Wirtschaftsdepartement» und «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+15 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+16 Aufgehoben durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+17 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+18 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+19 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+20 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+21 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+22 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5). 23 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+24 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+25 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+26 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+27 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+28 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+29 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+30 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+31 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+32 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+33 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+34 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+35 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+36 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+37 SRL Nr. 305
+
+38 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+39 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+40 SRL Nr. 40
+
+41 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+42 Eingefügt durch Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5).
+
+43 Gemäss Änderung vom 22. Oktober 1996, in Kraft seit dem 1. Februar 1997 (G 1997 5), wurde der frühere § 21 durch Änderung der Paragraphierung zu § 38. Die Sachüberschrift wurde gestrichen.
+
+44 G VII 293
+
+45 Das Gesetz über das Niederlassungswesen wurde am 4. Dezember 1948 im Kantonsblatt veröffentlicht (K 1948 1066). Es wurde am 15. Februar 1949 vom Bundesrat genehmigt und vom Regierungsrat auf den 1. April 1949 in Kraft erklärt. Die Referendumsfrist lief am 13. Januar 1949 unbenützt ab (K 1949 95). Tabelle der Änderungen des Gesetzes über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 (G XIV 115)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Band/Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Departements- | 30. 3. 71 | K 1971 593 | G XVIII 64 | §§ 14, 19, 20 | geändert |
+
+gesetz
+
+| 2. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | § 19 | geändert |
+|---|---|---|---|---|---|---|
+
+Anhang
+
+| 3. | EGUSG | 6. 3. 89 | K 1989 494 | G 1989 197 | §§ 14, 20 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 22. 5. 89 | K 1989 946 | G 1989 305 | Ingress | geändert |
+
+Die Randtitel (Marginalien) wurden zu Sachüberschriften. Der Ausdruck «Amtsgehilfe» wird durch «Regierungsstatthalter» ersetzt §§ 15a, 20a, 20b <sup>eingefügt</sup>
+
+| 5. | Datenschutz- | 2. 7. 90 | K 1990 1338 | G 1990 513 | § 12 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz
+
+| 6. | VRG | 13. 3. 95 | K 1995 769 | G 1995 169 | § 19 | geändert |
+|---|---|---|---|---|---|---|
+| 7. | Änderung | 22. 10. 96 | K 1996 2890 | G 1997 5 | §§ 20a, 20b | aufgehoben |
+| Titel, Ingress | geändert |
+| Titel vor § 1, Titel | eingefügt |
+
+und Untertitel vor § 21, §§ 21, 22, Untertitel vor § 23, §§ 23–31, Untertitel vor § 32, §§ 32, 33, Untertitel vor § 34, §§ 34, 35, Untertitel vor § 36, §§ 36, 37, Titel vor § 38 § 21 wurde § 38 <sup>Änderung</sup> der Paragraphierung
+
+| 8. | Organisations- | 5. 6. 00 | K 2000 1492 | G 2000 273 | § 20 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz
+
+| 9. | Gewerbepolizei- | 3. 11. 04 | K 2004 2797 | G 2005 33 | § 8 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz, Änderung
+
+| 10. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 4 | geändert |
+|---|---|---|---|---|---|---|

@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -17,7 +17,7 @@ vom 6. April 2004<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 1 Absatz 3, 23 Absätze 2a und 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Kantonspolizei vom 27. Januar 1998 <sup>1</sup>   sowie auf § 81 des Personalgesetzes vom 26. Juni 2001 <sup>2</sup>  ,
+gestützt auf die §§ 1 Absatz 3, 23 Absätze 2a und 3, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Kantonspolizei vom 27. Januar 1998 <sup>1</sup>  sowie auf § 81 des Personalgesetzes vom 26. Juni 2001 <sup>2</sup> ,
 
 auf Antrag des Justiz- und Sicherheitsdepartementes,
 
@@ -27,11 +27,13 @@ I. Allgemeines
 
 # § 1 <sup>Zuständiges Departement</sup> <a id="art-1"></a>
 
-Zuständiges Departement gemäss dem Gesetz über die Kantonspolizei vom 27. Januar 1998 <sup>3</sup>   ist das Justiz- und Sicherheitsdepartement.
+Zuständiges Departement gemäss dem Gesetz über die Kantonspolizei vom 27. Januar 1998 <sup>3</sup>  ist das Justiz- und Sicherheitsdepartement.
 
 ## § 2 <sup>4</sup> <sup>Zusätzliche Aufgaben</sup> <a id="art-2"></a>
 
-Zusätzlich zu den Aufgaben gemäss § 1 des Gesetzes über die Kantonspolizei nimmt die Kantonspolizei die Aufgaben im Bereich Gastgewerbe und Gewerbepolizei sowie zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei wahr.
+<sup>1</sup> Zusätzlich zu den Aufgaben gemäss § 1 des Gesetzes über die Kantonspolizei nimmt die Kantonspolizei die Aufgaben im Bereich Gastgewerbe und Gewerbepolizei sowie zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei wahr.
+
+<sup>2</sup> Die Kantonspolizei ist weiter zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 <sup>5</sup>  . Sie erstattet dem Bundesamt die verlangten Meldungen. Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>6</sup>  angefochten werden. <sup>7</sup>
 
 ## § 3 <sup>Information</sup> <a id="art-3"></a>
 
@@ -53,7 +55,9 @@ b.   in der Regel die Zentralschweizer Polizeischule mit Erfolg absolviert hat.
 
 Für die polizeiliche Grundausbildung an der Zentralschweizer Polizeischule kann angemeldet werden, wer
 
-a.    das Schweizer Bürgerrecht besitzt, b.   zwischen 22 und 32 Jahre alt ist,
+a.    das Schweizer Bürgerrecht besitzt,
+
+b.   zwischen 22 und 32 Jahre alt ist,
 
 c.    eine abgeschlossene Berufslehre oder eine gleichwertige Ausbildung vorweisen kann,
 
@@ -67,7 +71,7 @@ Der Kanton gibt den Angehörigen der Polizei die Uniform und die gesamte Ausrüs
 
 ## § 7 <sup>Besoldung</sup> <a id="art-7"></a>
 
-Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 <sup>5</sup>  .
+Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 <sup>8</sup> .
 
 III. Organisation
 
@@ -81,7 +85,7 @@ b.   Kriminalpolizei,
 
 c.    Sicherheitspolizei.
 
-<sup>2</sup> Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren. <sup>6</sup>
+<sup>2</sup> Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren. <sup>9</sup>
 
 ## § 9 <sup>Polizeiregionen und Postenkreise</sup> <a id="art-9"></a>
 
@@ -93,9 +97,7 @@ a.    Polizeiregion Luzern Ost mit folgenden Postenkreisen und zugeteilten Gemei
 
 Meierskappel
 
-Udligenswil
-
-–    Ebikon                    Ebikon
+Udligenswil –    Ebikon                    Ebikon
 
 Buchrain
 
@@ -103,7 +105,9 @@ Dierikon
 
 –    Meggen                   Meggen
 
-–    Root                       Root Gisikon
+–    Root                       Root
+
+Gisikon
 
 Honau
 
@@ -139,8 +143,6 @@ d.   Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinde
 
 Hohenrain
 
-Lieli
-
 Retschwil
 
 Römerswil
@@ -153,21 +155,21 @@ Inwil
 
 –    Hitzkirch                Hitzkirch
 
-Aesch
-
-Altwis
+Aesch Altwis
 
 Ermensee
 
 Gelfingen
 
-Hämikon Mosen
+Hämikon
+
+Mosen
 
 Müswangen
 
 Schongau
 
-Sulz <sup>6a</sup>
+Sulz <sup>10</sup>
 
 e.    Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
@@ -211,25 +213,15 @@ Schlierbach
 
 Winikon
 
-–    Dagmersellen          Dagmersellen
+–    Dagmersellen          Dagmersellen Altishofen
 
-Altishofen
+–    Reiden                    Reiden
 
-Buchs
-
-Uffikon
-
-–    Reiden                    Reiden Langnau
-
-Richenthal
-
-Wikon <sup>6b</sup>
+Wikon <sup>11</sup>
 
 f.    Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
-–    Willisau                  Willisau-Stadt
-
-Willisau-Land
+–    Willisau                  Willisau
 
 Gettnau
 
@@ -250,8 +242,6 @@ Ebersecken
 Egolzwil
 
 Ettiswil
-
-Kottwil
 
 Nebikon
 
@@ -277,11 +267,11 @@ Buttisholz
 
 Grosswangen
 
-–    Wolhusen               Wolhusen Werthenstein <sup>6b</sup>
+–    Wolhusen               Wolhusen
 
-g.    Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Werthenstein <sup>11</sup>
 
-–    Schüpfheim            Schüpfheim
+g.    Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden: –    Schüpfheim            Schüpfheim
 
 –    Entlebuch               Entlebuch
 
@@ -329,7 +319,9 @@ IV. Dienstgrade
 
 –    Hauptmann
 
-–    Major –    Oberstleutnant
+–    Major
+
+–    Oberstleutnant
 
 –    Oberst
 
@@ -367,7 +359,9 @@ Oberstleutnant
 
 <sup>2</sup> Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der neuen Funktion angepasst werden.
 
-## § 13 V. Vergütungen der Gemeinden <a id="art-13"></a>
+V. Vergütungen der Gemeinden
+
+## § 13 <a id="art-13"></a>
 
 Als Entschädigung gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei haben die Gemeinden dem Kanton jährlich einen Betrag von Fr. 8.35 je Einwohnerin und Einwohner zu vergüten; massgebend ist die Einwohnerzahl am Ende des Vorjahres.
 
@@ -385,9 +379,9 @@ VII. Schlussbestimmungen
 
 Folgende Erlasse werden aufgehoben:
 
-a.    Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 <sup>7</sup>  ,
+a.    Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 <sup>12</sup> ,
 
-b.   Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003 <sup>8</sup>  .
+b.   Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003 <sup>13</sup> .
 
 ## § 16 <sup>Inkrafttreten</sup> <a id="art-16"></a>
 
@@ -399,4 +393,45 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Kurt Meyer
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * G 2004 293
+
+1 SRL Nr. 350
+
+2 SRL Nr. 51
+
+3 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+5 SR 120
+
+6 SRL Nr. 40
+
+7 Eingefügt durch Änderung vom 16. Januar 2007, in Kraft seit dem 1. Januar 2007 (G 2007 1).
+
+8 SRL Nr. 73a
+
+9 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+10 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+
+11 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+
+12 G 1998 244 (SRL Nr. 351)
+
+13 G 2003 410 (SRL Nr. 352) Tabelle der Änderungen der Verordnung zum Gesetz über die Kantonspolizei vom 6. April 2004 (G 2004 293)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Verordnung über | 11. 6. 04 | — | G 2004 331 | §§ 2, 8 | geändert |
+
+die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
+
+| 2. | Änderung | 24. 8. 04 | — | G 2004 376 | § 9 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Änderung | 21. 12. 04 | — | G 2004 641 | § 9 | geändert |
+| 4. | Änderung | 13. 12. 05 | — | G 2005 501 | § 9 | geändert |
+| 5. | Änderung | 12. 12. 06 | — | G 2006 404 | § 9 | geändert |
+| 6. | Änderung | 16. 1. 07 | K 2007 112 | G 2007 1 | § 2 | geändert |

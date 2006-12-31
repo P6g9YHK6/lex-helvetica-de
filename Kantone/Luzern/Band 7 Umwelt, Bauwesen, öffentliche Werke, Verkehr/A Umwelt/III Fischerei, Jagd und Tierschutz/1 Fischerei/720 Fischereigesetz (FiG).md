@@ -4,7 +4,7 @@ nr: "720"
 title: "Fischereigesetz"
 short: "FiG"
 link: "https://srl.lu.ch/app/de/texts_of_law/720"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1997-06-30"
 in_force_since: "2004-04-01"
@@ -197,9 +197,7 @@ c.    die erlaubten Fang- und Hilfsgeräte und ihre Verwendung,
 
 d.   den Fang und die Verwendung von Köderfischen,
 
-e.    den Fang von Fischnährtieren und
-
-f.    das Zurückversetzen von geschonten Fischen und Krebsen.
+e.    den Fang von Fischnährtieren und f.    das Zurückversetzen von geschonten Fischen und Krebsen.
 
 ## § 23 <sup>Tierschutz</sup> <a id="art-23"></a>
 
@@ -235,9 +233,7 @@ V. Grundlagenbeschaffung
 
 ## § 28 <sup>19</sup> <sup>Fang- und Besatzstatistik</sup> <a id="art-28"></a>
 
-Pächterinnen und Pächter, Gäste sowie Patentinhaberinnen und -inhaber haben der zuständigen Dienststelle jährlich die für die Fang- und Besatzstatistik erforderlichen Angaben zu machen. Die Fang- und Besatzstatistik hat das Kalenderjahr zu umfassen.
-
-## § 29 <sup>20</sup> <sup>Bestandeserhebungen</sup> <a id="art-29"></a>
+Pächterinnen und Pächter, Gäste sowie Patentinhaberinnen und -inhaber haben der zuständigen Dienststelle jährlich die für die Fang- und Besatzstatistik erforderlichen Angaben zu machen. Die Fang- und Besatzstatistik hat das Kalenderjahr zu umfassen. § 29 <sup>20</sup>         <sup>Bestandeserhebungen</sup>
 
 Die zuständige Dienststelle erhebt periodisch die Zusammensetzung der Fisch- und Krebsbestände.
 
@@ -271,13 +267,15 @@ VIII. Widerhandlungen
 
 ## § 38 <sup>Strafbestimmungen</sup> <a id="art-38"></a>
 
-<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 11 Absatz 2, 19, 20 Absatz 2, 23, 28, 31 Absatz 2 und 33 dieses Gesetzes oder gegen ein Verbot, das in der gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, werden mit Haft oder Busse bestraft.
+<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen die §§ 11 Absatz 2, 19, 20 Absatz 2, 23, 28, 31 Absatz 2 und 33 dieses Gesetzes oder gegen ein Verbot, das in der gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, werden mit Busse <sup>24a</sup>   bestraft.
 
 <sup>2</sup> Vorbehalten bleiben die Artikel 16 und 17 des Bundesgesetzes über die Fischerei.
 
 ## § 39 <sup>Strafverfolgung</sup> <a id="art-39"></a>
 
-Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 <sup>25</sup>  . § 40 <sup>26</sup>     <sup>Entzug der Fischereiberechtigung</sup>
+Die Verfolgung und die Verurteilung von Widerhandlungen richten sich nach den Bestimmungen des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 <sup>25</sup>  .
+
+## § 40 <sup>26</sup> <sup>Entzug der Fischereiberechtigung</sup> <a id="art-40"></a>
 
 Bei schwerer oder wiederholter Verletzung fischereirechtlicher Bestimmungen kann die zuständige Dienststelle die Fischereiberechtigung entziehen.
 
@@ -305,8 +303,92 @@ Wer vor dem Inkrafttreten dieses Gesetzes als Pächterin oder Pächter oder als 
 
 Das Gesetz tritt unter Vorbehalt der Genehmigung des Bundes <sup>34</sup>   am 1. Oktober 1997 in Kraft. Es unterliegt dem fakultativen Referendum <sup>35</sup>  .
 
-Luzern, 30. Juni 1997
+Luzern, 30. Juni 1997 Im Namen des Grossen Rates
 
-Im Namen des Grossen Rates Der Präsident: Josef Wermelinger
+Der Präsident: Josef Wermelinger
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1997 1889 und G 1997 285
+
+1 SR 923.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 GR 1996 1094
+
+3 SRL Nr. 730
+
+4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+5 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+6 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+7 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+11 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+16 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+17 SR 923.01. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+19 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+20 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+24 Der Zwischentitel «VII. Zuständigkeit» und die §§ 34–37 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92), aufgehoben.
+
+24a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+25 SRL Nr. 305 26 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 92).
+
+28 SRL Nr. 40
+
+29 SRL Nr. 735
+
+30 SRL Nr. 755
+
+31 SRL Nr. 758a
+
+32 SRL Nr. 760
+
+33 G 1979 109 (SRL Nr. 720)
+
+34 Vom Bund am 2. Oktober 1997 genehmigt.
+
+35 Die Referendumsfrist lief am 3. September 1997 unbenützt ab (K 1997 2419). Tabelle der Änderungen des Fischereigesetzes vom 30. Juni 1997 (G 1997 285)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 19. 1. 04 | K 2004 168 | G 2004 92 | Titel vor § 34, §§ 34–37 | aufgehoben |
+| §§ 7–12, 15, 17, 20, | geändert |
+
+25–29, 31–33, 40, 41 §§ 5a, 5b <sup>eingefügt</sup>
+
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 38 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

@@ -3,7 +3,7 @@ canton: "LU"
 nr: "777a"
 title: "Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen"
 link: "https://www.lexfind.ch/fe/de/tol/11227"
-version_date: "2006-10-01"
+version_date: "2007-01-01"
 type: "Anderes"
 in_force_since: "2006-10-01"
 source_format: "pdf"
@@ -31,9 +31,9 @@ Adligenswil, Buttisholz, Eich, Emmen, Kriens, Luzern, Sempach, Vitznau und Willi
 
 2\.   Den Gemeinderäten der nachfolgend aufgeführten Gemeinden wird, ausser auf National- und Kantonsstrassen sowie in deren Verknüpfungsbereich mit anderen Strassen, die Kompetenz zum Erlass von Verkehrsanordnungen über Hinweissignale, touristische Signalisation, Markierungen und Leiteinrichtungen (Verkehrsanordnungen gemäss Wegleitung des Baudepartementes vom Mai 2000) erteilt:
 
-Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Grosswangen, Gunzwil, Hasle, Hämikon, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Lieli, Littau, Meggen, Meierskappel, Menznau, Mosen, Müswangen, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain, Reiden, Retschwil, Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein, Wikon, Winikon, Wolhusen.
+Aesch, Alberswil, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Eschenbach, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Grosswangen, Gunzwil, Hasle, Hämikon, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Littau, Meggen, Meierskappel, Menznau, Mosen, Müswangen, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal, Pfaffnau, Pfeffikon, Rain, Reiden, Retschwil, Rickenbach, Roggliswil, Römerswil, Romoos, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sulz, Sursee, Triengen, Ufhusen, Wauwil, Weggis, Werthenstein, Wikon, Winikon, Wolhusen.
 
-Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig.
+Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr und Infrastruktur zuständig. <sup>4</sup>
 
 3\.   In den übrigen Gemeinden ist die Dienststelle Verkehr und Infrastruktur für den Erlass aller Verkehrsanordnungen zuständig.
 
@@ -41,7 +41,7 @@ Für den Erlass der übrigen Verkehrsanordnungen ist die Dienststelle Verkehr un
 
 II.
 
-Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 <sup>4</sup>   wird aufgehoben. III.
+Der Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 12. Dezember 2000 <sup>5</sup>   wird aufgehoben. III.
 
 Der Beschluss tritt am 1. Oktober 2006 in Kraft. Er ist zu veröffentlichen.
 
@@ -51,4 +51,20 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Anton Schwingruber
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * G 2006 240
+
+1 SR 741.01
+
+2 SRL Nr. 776
+
+3 SRL Nr. 777
+
+4 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+
+5 G 2000 410 (SRL Nr. 777a) Tabelle der Änderungen des Beschlusses über die Zuständigkeit zum Erlass von Verkehrsanordnungen vom 5. September 2006 (G 2006 240)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 12. 12. 06 | — | G 2006 404 | Teil I, Ziffer 2 | geändert |

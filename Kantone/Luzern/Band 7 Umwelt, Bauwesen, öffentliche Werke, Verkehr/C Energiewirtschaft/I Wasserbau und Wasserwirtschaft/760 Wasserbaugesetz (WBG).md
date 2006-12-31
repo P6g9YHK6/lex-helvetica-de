@@ -4,7 +4,7 @@ nr: "760"
 title: "Wasserbaugesetz"
 short: "WBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/760"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2019-06-17"
 in_force_since: "2004-04-01"
@@ -45,9 +45,7 @@ Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststelle
 
 <sup>3</sup> Die Rechtsnatur der beim Inkrafttreten dieses Gesetzes bestehenden Privatgewässer bleibt gewährleistet.
 
-<sup>4</sup> Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entscheidet der Zivilrichter.
-
-## § 4 <sup>6</sup> <sup>Gewässergrenze</sup> <a id="art-4"></a>
+<sup>4</sup> Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entscheidet der Zivilrichter. § 4 <sup>6</sup>            <sup>Gewässergrenze</sup>
 
 <sup>1</sup> Als Gewässergrenze im Sinne dieses Gesetzes gilt bei den vermessenen Gewässern die Grenze gemäss Grundbuchplan.
 
@@ -151,9 +149,9 @@ Absatz 4 <sup>15</sup>
 
 a.    den ungehinderten Abfluss des Hochwassers,
 
-b.   die Sicherung der Böschung,
+b.   die Sicherung der Böschung, c.    die Bestockung als Lebensraum für Tiere und Pflanzen,
 
-c.    die Bestockung als Lebensraum für Tiere und Pflanzen, d.   den landschaftstypischen Charakter der Bäume und Sträucher,
+d.   den landschaftstypischen Charakter der Bäume und Sträucher,
 
 e.    die landwirtschaftliche Nutzung des anstossenden Kulturlandes.
 
@@ -187,7 +185,9 @@ b.   die Umgestaltung künstlicher sowie die Rückführung verbauter oder stark 
 
 c.    die Wiederbelebung der Uferlandschaften.
 
-<sup>4</sup> Zum Gewässerunterhalt gehören die regelmässig erforderlichen Räumungs- und Reinigungsarbeiten (einschliesslich Beseitigung von angeschwemmtem Treibgut) sowie die Instandstellung der Uferverbauungen, die provisorischen Sicherungen und der Unterhalt der Wuhrwege. Für die Uferpflege gilt § 10. § 12 <sup>19</sup>   <sup>Ziele</sup>
+<sup>4</sup> Zum Gewässerunterhalt gehören die regelmässig erforderlichen Räumungs- und Reinigungsarbeiten (einschliesslich Beseitigung von angeschwemmtem Treibgut) sowie die Instandstellung der Uferverbauungen, die provisorischen Sicherungen und der Unterhalt der Wuhrwege. Für die Uferpflege gilt § 10.
+
+§ 12 <sup>19</sup>   <sup>Ziele</sup>
 
 <sup>1</sup> Der Wasserbau dient dem Schutz der interessierten Grundstücke, Bauten und Anlagen vor den schädigenden Wirkungen des Hochwassers sowie den Interessen des Natur- und Landschaftsschutzes.
 
@@ -309,7 +309,9 @@ d.   der Regierungsrat oder das zuständige Departement die Kosten des Wasserbau
 
 ## § 24 <sup>32</sup> <sup>Landerwerb und Entschädigung</sup> <a id="art-24"></a>
 
-Land, das für Korrektionen, Unterhalts- und Uferwege sowie für andere feste Anlagen erworben werden muss, ist im Rahmen des Enteignungsrechts zu entschädigen. Dasselbe gilt für notwendige Durchgangsrechte. § 25 <sup>33</sup>     <sup>Enteignung</sup>
+Land, das für Korrektionen, Unterhalts- und Uferwege sowie für andere feste Anlagen erworben werden muss, ist im Rahmen des Enteignungsrechts zu entschädigen. Dasselbe gilt für notwendige Durchgangsrechte.
+
+## § 25 <sup>33</sup> <sup>Enteignung</sup> <a id="art-25"></a>
 
 <sup>1</sup> Bei Korrektionen, auf die das Bundesgesetz über den Wasserbau <sup>34</sup>   Anwendung findet, richtet sich die Enteignung nach dem Bundesgesetz über die Enteignung <sup>35</sup>  .
 
@@ -533,9 +535,9 @@ b.   wer an Bauten und Anlagen, die den minimalen Gewässerabstand gemäss § 5 
 
 c.    wer die zum Vollzug des Gesetzes erforderlichen Zufahrten und Zugänge zu den Gewässern nicht duldet (§ 8),
 
-d.   wer sich weigert, sein Grundeigentum für Massnahmen beanspruchen zu lassen, die zur Abwendung von Gefahren notwendig sind (§ 14 Abs. 1),
+d.   wer sich weigert, sein Grundeigentum für Massnahmen beanspruchen zu lassen, die zur Abwendung von Gefahren notwendig sind (§ 14 Abs. 1), e.    wer sein Grundeigentum für Massnahmen des Wasserbaus und des Gewässerunterhalts nicht im Sinn von § 14 Absatz 2 in Anspruch nehmen lässt,
 
-e.    wer sein Grundeigentum für Massnahmen des Wasserbaus und des Gewässerunterhalts nicht im Sinn von § 14 Absatz 2 in Anspruch nehmen lässt, f.    wer ohne Ermächtigung wasserbauliche Massnahmen an öffentlichen Gewässern ausführt (§ 19),
+f.    wer ohne Ermächtigung wasserbauliche Massnahmen an öffentlichen Gewässern ausführt (§ 19),
 
 g.    wer innerhalb des von einer Planungszone erfassten Gebietes Handlungen vornimmt, die seiner künftigen wasserbaulichen Verwendung widersprechen oder diese beeinträchtigen könnten (§ 23 Abs. 2),
 
@@ -547,7 +549,7 @@ j.    wer ohne Bewilligung ein öffentliches Gewässer verlegt, erweitert oder k
 
 k.   wer Bauten und Anlagen, die ein öffentliches Gewässer in Anspruch nehmen, nicht nach den bewilligten Plänen erstellt oder die an eine Bewilligung geknüpften Auflagen und Bedingungen missachtet (§ 38).
 
-<sup>2</sup> In schweren Fällen und bei Rückfall kann auf Haft oder auf Busse bis zu 40000 Franken erkannt werden. Beide Strafen können miteinander verbunden werden.
+<sup>2</sup> In schweren Fällen und bei Rückfall kann auf Busse bis zu 40000 Franken erkannt werden. <sup>60a</sup>
 
 <sup>3</sup> Ist mit der Übertretung ein finanzieller Vorteil verbunden, kann dies als Strafschärfungsgrund berücksichtigt werden. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
 
@@ -567,7 +569,9 @@ k.   wer Bauten und Anlagen, die ein öffentliches Gewässer in Anspruch nehmen,
 
 a.    Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
 
-b.   kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört, c.    die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
+b.   kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+
+c.    die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 
 d.   andere Organisationen im Bereich des Umwelt-, Natur- und Heimatschutzes, die sich statutengemäss seit fünf Jahren dem Umwelt-, Natur- oder Heimatschutz im Kanton Luzern widmen, im Rahmen ihres statutarischen Zwecks, soweit die Interessen des Umwelt-, Natur- oder Heimatschutzes berührt werden,
 
@@ -597,9 +601,7 @@ c.    unbefristete Konzessionen aufgrund des Gesetzes über Wasserrechte vom 2. 
 
 ## § 74 <sup>65</sup> <sup>Anpassung der Gebühren</sup> <a id="art-74"></a>
 
-Die Gebühren gemäss § 39 und gemäss dem entsprechenden Grossratsbeschluss sind auch für die vor dem Inkrafttreten dieses Gesetzes und des Grossratsbeschlusses erteilten Sondernutzungsbewilligungen zu erheben.
-
-## § 75 <sup>66</sup> <sup>Aufhebung bisherigen Rechts</sup> <a id="art-75"></a>
+Die Gebühren gemäss § 39 und gemäss dem entsprechenden Grossratsbeschluss sind auch für die vor dem Inkrafttreten dieses Gesetzes und des Grossratsbeschlusses erteilten Sondernutzungsbewilligungen zu erheben. § 75 <sup>66</sup>            <sup>Aufhebung bisherigen Rechts</sup>
 
 Die in Bau- und Zonenreglementen, Nutzungsplänen und Schutzverordnungen enthaltenen Vorschriften über Gewässerabstände und Baulinien entlang Gewässern werden aufgehoben, soweit sie diesem Gesetz widersprechen.
 
@@ -629,4 +631,201 @@ Im Namen des Grossen Rates
 
 Der Präsident: Walter Lieb
 
-Der Staatsschreiber: Franz Schwegler Auf die bei Inkrafttreten der Änderung des § 44 am 1. Januar 1993 hängigen Verfahren betreffend die Erneuerung von Bewilligungen für die Inanspruchnahme eines öffentlichen Gewässers durch Bauten und Anlagen ist das neue Recht anzuwenden.
+Der Staatsschreiber: Franz Schwegler Übergangsbestimmung <sup>74</sup>
+
+Auf die bei Inkrafttreten der Änderung des § 44 am 1. Januar 1993 hängigen Verfahren betreffend die Erneuerung von Bewilligungen für die Inanspruchnahme eines öffentlichen Gewässers durch Bauten und Anlagen ist das neue Recht anzuwenden. * G 1979 61. Vom Bundesrat am 18. Mai 1979 genehmigt. Fassung des Titels gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+1 GR 1978 530
+
+2 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+3 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+5 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+6 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+7 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+9 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+10 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden der Einleitungssatz von Absatz 2 sowie Absatz 4 neu gefasst.
+
+11 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+12 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2); der bisherige Absatz 3 wurde zu Absatz 4 und der bisherige Absatz 4 wurde aufgehoben.
+
+13 Gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), wurde der Einleitungssatz neu gefasst.
+
+14 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+15 Gemäss Weggesetz vom 23. Oktober 1990, in Kraft seit dem 1. Januar 1991 (G 1991 3), wurden die Absätze 1 und 2 neu gefasst, der bisherige Absatz 2 wurde neu zu Absatz 3 und die bisherigen Absätze 3 und 4 wurden aufgehoben.
+
+16 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+18 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+19 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+20 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+25 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden die Sachüberschrift und Absatz 1 neu gefasst. 26 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+28 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+30 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+32 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+33 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+34 SR 721.100
+
+35 SR 711
+
+36 SRL Nr. 730
+
+37 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2); die bisherigen Absätze 2–4 wurden zu den Absätzen 3–5.
+
+38 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+39 SRL Nr. 200
+
+40 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+41 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+42 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+43 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+44 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+45 SRL Nr. 755
+
+46 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+47 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+48 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+49 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+50 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+51 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+52 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden der Einleitungssatz von Absatz 2 sowie der Absatz 3 neu gefasst. 53 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+54 Der Teil «IV. Die Ausnützung der Wasserkraft» wurde gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), aufgehoben.
+
+55 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+56 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+57 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+58 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+59 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+60 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+60a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+61 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+62 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+63 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+64 G VI 123 und Z III 347
+
+65 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+66 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+67 Der Teil «VII. Änderungen von Erlassen» wurde gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), aufgehoben.
+
+68 G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet: «<sup>1</sup><sup>Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut.</sup>
+
+<sup>2</sup> <sup>Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu.</sup>
+
+<sup>3</sup> <sup>Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der öffentlichen Gewässer und ihrer</sup> Ufer erforderliche Anordnungen.»
+
+69 V V 298 und Z III 369
+
+70 V VI 427 und Z III 375
+
+71 V IX 5
+
+72 V IX 320
+
+73 Dieses Gesetz wurde am 3. Februar 1979 im Kantonsblatt veröffentlicht (K 1979 142). Die Referendumsfrist lief am 4. April 1979 unbenützt ab.
+
+74 Übergangsbestimmung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1992 267). Tabelle der Änderungen des Wasserbaugesetzes vom 30. Januar 1979 (G 1979 61)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | EGUSG | 6. 3. 89 | K 1989 494 | G 1989 197 | § 33 | geändert |
+| 2. | Planungs- und | 7. 3. 89 | K 1989 376 | G 1989 97 | § 28 | geändert |
+
+Baugesetz
+
+| 3. | Weggesetz | 23. 10. 90 | K 1990 2155 | G 1991 3 | § 9 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 23. 6. 92 | K 1992 1425 | G 1992 267 | § 44 | geändert |
+| 5. | Änderung | 23. 6. 92 | K 1992 1415 | G 1993 2 | §§ 3–7, 10–12, | geändert |
+
+15, 20, 22, 24, 26, 32, 33, 55, 71 §§ 72a, 75 <sup>eingefügt</sup>
+
+| 6. | EG zum BG | 27. 1. 97 | K 1997 294 | G 1997 297 | § 37 | geändert |
+|---|---|---|---|---|---|---|
+
+über den Schutz der Gewässer
+
+| 7. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 31; Titel vor § 69; | geändert |
+|---|---|---|---|---|---|---|
+
+§ 70
+
+## § 68a <sup>eingefügt</sup> <a id="art-68a-2"></a>
+
+| 8. | WNVG | 20. 1. 03 | K 2003 177 | G 2003 163 | Teile IV und VII | aufgehoben |
+|---|---|---|---|---|---|---|
+| Erlasstitel; §§ 1, 2, 7, 32, | geändert |
+
+68a, 71, 72, 73, 74
+
+| 9. | Änderung | 19. 1. 04 | K 2004 200 | G 2004 126 | §§ 33, 36 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 5, 6, 10, 16, 17, | geändert |
+
+19–22, 23, 25, 28, 32, 34, 35, 37, 38, 44–46, 69–72a §§ 2a, 22a–22c, 37a <sup>eingefügt</sup>
+
+| 10. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 71 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung
