@@ -3,8 +3,8 @@ sr: "842"
 title: "Bundesgesetz vom 21. März 2003 über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) "
 short: "WFG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20050101/de"
-version_date: "2005-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Wohnraumförderungsgesetz, WFG)
 
-vom 21. März 2003 (Stand am 6. April 2004)
+vom 21. März 2003 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -560,15 +560,15 @@ Rechtsschutz
 
 <sup>1</sup> Verfügungen von Hypothekar-Bürgschaftseinrichtungen, Dachorganisationen und anderen Institutionen unterliegen der Beschwerde an das Bundesamt.
 
-<sup>2</sup> Verfügungen und Beschwerdeentscheide des Bundesamtes unterliegen der Beschwerde an die Rekurskommission EVD.
+<sup>2</sup> …[^art_56-1]
 
 <sup>3</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-### Art. 57 <a id="art-57"></a>
+[^art_56-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
-Streitigkeiten aus Leistungsaufträgen
+### Art. 57[^art_57-1] <a id="art-57"></a>
 
-Über Streitigkeiten aus Leistungsaufträgen zwischen dem Bundesamt und den Beauftragten entscheidet die Rekurskommission EVD als Schiedskommission.
+[^art_57-1]: Aufgehoben durch Anhang Ziff. 116 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ## 9. Abschnitt: Schlussbestimmungen
 

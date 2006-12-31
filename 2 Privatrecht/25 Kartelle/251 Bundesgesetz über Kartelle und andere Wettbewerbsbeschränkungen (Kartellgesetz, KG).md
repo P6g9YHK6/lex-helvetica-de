@@ -3,8 +3,8 @@ sr: "251"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20040401/de"
-version_date: "2004-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Kartellgesetz, KG)
 
-vom 6. Oktober 1995  (Stand am 23. März 2004)
+vom 6. Oktober 1995 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -298,7 +298,7 @@ Beschlussfassung
 
 Ausstand von Kommissionsmitgliedern
 
-<sup>1</sup> Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_22-1] vorliegt.
+<sup>1</sup> Ein Mitglied der Wettbewerbskommission tritt in den Ausstand, wenn ein Ausstandsgrund nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^art_22-1] über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz) vorliegt.
 
 <sup>2</sup> Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel nicht gegeben, wenn ein Mitglied der Wettbewerbskommission einen übergeordneten Verband vertritt.
 
@@ -388,13 +388,16 @@ Entscheid
 
 Ausnahmsweise Zulassung
 
-<sup>1</sup> Hat die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde an die Rekurskommission für Wettbewerbsfragen erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.
+<sup>1</sup> Hat die Wettbewerbskommission entschieden, dass eine Wettbewerbsbeschränkung unzulässig ist, so können die Beteiligten innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.[^art_31-1]
 
-<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen seit Eintritt der Rechtskraft eines Entscheides der Rekurskommission für Wettbewerbsfragen oder des Bundesgerichts aufgrund einer Verwaltungsgerichtsbeschwerde gestellt werden.
+<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^art_31-2]
 
 <sup>3</sup> Die Zulassung ist zeitlich zu beschränken; sie kann mit Bedingungen und Auflagen verbunden werden.
 
 <sup>4</sup> Der Bundesrat kann eine Zulassung auf Gesuch hin verlängern, wenn die Voraussetzungen dafür weiterhin erfüllt sind.
+
+[^art_31-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_31-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 ### 3. Abschnitt: Prüfung von Unternehmenszusammenschlüssen
 
@@ -432,11 +435,14 @@ Wurde ein meldepflichtiger Unternehmenszusammenschluss ohne Meldung vollzogen, s
 
 Verfahren der Ausnahmegenehmigung
 
-<sup>1</sup> Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die beteiligten Unternehmen innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde an die Rekurskommission für Wettbewerbsfragen erst mit der Eröffnung des Entscheides des Bundesrates zu laufen.
+<sup>1</sup> Hat die Wettbewerbskommission den Zusammenschluss untersagt, so können die beteiligten Unternehmen innerhalb von 30 Tagen beim Departement eine ausnahmsweise Zulassung durch den Bundesrat aus überwiegenden öffentlichen Interessen beantragen. Ist ein solcher Antrag gestellt, so beginnt die Frist für die Einreichung einer Beschwerde beim Bundesverwaltungsgericht erst mit der Eröffnung des Entscheides des Bundesrats zu laufen.[^art_36-1]
 
-<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen seit Eintritt der Rechtskraft eines Entscheides der Rekurskommission für Wettbewerbsfragen oder des Bundesgerichts aufgrund einer Verwaltungsgerichtsbeschwerde gestellt werden.
+<sup>2</sup> Der Antrag auf ausnahmsweise Zulassung durch den Bundesrat kann auch innerhalb von 30 Tagen nach Eintritt der Rechtskraft eines Entscheides des Bundesverwaltungsgerichts oder des Bundesgerichts gestellt werden.[^art_36-2]
 
 <sup>3</sup> Der Bundesrat entscheidet über den Antrag möglichst innerhalb von vier Monaten seit Eingang des Antrages.
+
+[^art_36-1]: Fassung des Satzes gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_36-2]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 #### Art. 37 <a id="art-37"></a>
 
@@ -472,7 +478,7 @@ Widerruf und Revision
 
 Grundsatz
 
-Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_39-1] anwendbar, soweit dieses Gesetz nicht davon abweicht.
+Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes[^art_39-1] anwendbar, soweit dieses Gesetz nicht davon abweicht.
 
 [^art_39-1]: SR 172.021 
 
@@ -480,7 +486,7 @@ Auf die Verfahren sind die Bestimmungen des Verwaltungsverfahrensgesetzes vom 20
 
 Auskunftspflicht
 
-Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^art_40-1].
+Beteiligte an Abreden, marktmächtige Unternehmen, Beteiligte an Zusammenschlüssen sowie betroffene Dritte haben den Wettbewerbsbehörden alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Urkunden vorzulegen. Das Recht zur Verweigerung der Auskunft richtet sich nach Artikel 16 des Verwaltungsverfahrensgesetzes[^art_40-1].
 
 [^art_40-1]: SR 172.021 
 
@@ -520,9 +526,10 @@ Beteiligung Dritter an der Untersuchung
 <sup>1</sup> Ihre Beteiligung an der Untersuchung einer Wettbewerbsbeschränkung können anmelden:
 
 - a. Personen, die aufgrund der Wettbewerbsbeschränkung in der Aufnahme oder in der Ausübung des Wettbewerbs behindert sind;
-- b. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch Mitglieder des Verbands oder eines Unterverbands an der Untersuchung beteiligen können; c. Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
+- b. Berufs- und Wirtschaftsverbände, die nach den Statuten zur Wahrung der wirtschaftlichen Interessen ihrer Mitglieder befugt sind, sofern sich auch Mitglieder des Verbands oder eines Unterverbands an der Untersuchung beteiligen können;
+- c. Organisationen von nationaler oder regionaler Bedeutung, die sich statutengemäss dem Konsumentenschutz widmen.
 
-<sup>2</sup> Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^art_43-1].
+<sup>2</sup> Das Sekretariat kann verlangen, dass Gruppen von mehr als fünf am Verfahren Beteiligten mit gleichen Interessen eine gemeinsame Vertretung bestellen, falls die Untersuchung sonst übermässig erschwert würde. Es kann in jedem Fall die Beteiligung auf eine Anhörung beschränken; vorbehalten bleiben die Parteirechte nach dem Verwaltungsverfahrensgesetz[^art_43-1].
 
 <sup>3</sup> Die Absätze 1 und 2 gelten sinngemäss auch im Verfahren der ausnahmsweisen Zulassung einer unzulässigen Wettbewerbsbeschränkung durch den Bundesrat (Art. 8).
 
@@ -532,11 +539,7 @@ Beteiligung Dritter an der Untersuchung
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-Beschwerde an die Rekurskommission
-
-Gegen Verfügungen der Wettbewerbskommission oder ihres Sekretariates sowie gegen Zwangsmassnahmen nach Artikel 42 Absatz 2 kann bei der Rekurskommission für Wettbewerbsfragen Beschwerde erhoben werden.
-
-[^art_44-1]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^art_44-1]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ### 5. Abschnitt: Übrige Aufgaben und Befugnisse der Wettbewerbsbehörden 
 
@@ -582,9 +585,9 @@ Informationspflichten
 
 <sup>2</sup> Die Wettbewerbskommission erstattet dem Bundesrat jährlich einen Tätigkeitsbericht.
 
-### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen33-1]
+### 6. Abschnitt: Verwaltungssanktionen[^6_abschnitt_verwaltungssanktionen37-1]
 
-[^6_abschnitt_verwaltungssanktionen33-1]: Ursprünglich vor Art. 50. 
+[^6_abschnitt_verwaltungssanktionen37-1]: Ursprünglich vor Art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -626,15 +629,18 @@ Ein Unternehmen, das die Auskunftspflicht oder die Pflichten zur Vorlage von Urk
 
 #### Art. 53 <a id="art-53"></a>
 
-Verfahren und Rechtsmittel
+Verfahren[^art_53-1]
 
 <sup>1</sup> Verstösse werden vom Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums untersucht. Sie werden von der Wettbewerbskommission beurteilt.
 
-<sup>2</sup> Entscheide der Wettbewerbskommission unterliegen der Beschwerde an die Rekurskommission für Wettbewerbsfragen.
+<sup>2</sup> …[^art_53-2]
 
-### 7. Abschnitt:[^7_abschnitt_36_gebühren-1] Gebühren
+[^art_53-1]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_53-2]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
-[^7_abschnitt_36_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+### 7. Abschnitt:[^7_abschnitt_42_gebühren-1] Gebühren
+
+[^7_abschnitt_42_gebühren-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -698,9 +704,9 @@ Beseitigung von Unvereinbarkeiten
 
 <sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das Departement im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-## 6a. Kapitel:[^6a_kapitel_38_evaluation-1] Evaluation
+## 6a. Kapitel:[^6a_kapitel_44_evaluation-1] Evaluation
 
-[^6a_kapitel_38_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
+[^6a_kapitel_44_evaluation-1]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506). 
 
 ### Art. 59a <a id="art-59a"></a>
 
@@ -752,7 +758,7 @@ Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttr
 
 ### Änderung von Bundesgesetzen
 
-### 1. Verwaltungsorganisationsgesetz[^1_verwaltungsorganisationsgesetz44-1]
+### 1. Verwaltungsorganisationsgesetz vom 19. September 1978[^1_verwaltungsorganisationsgesetz_vom_19_-1]
 
 Art. 58 Abs. 1 Bst. D
 
@@ -764,15 +770,15 @@ Einfügen:
 
 …
 
-[^1_verwaltungsorganisationsgesetz44-1]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63] 
+[^1_verwaltungsorganisationsgesetz_vom_19_-1]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63] 
 
-### 2. Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]
+### 2. Verwaltungsverfahrensgesetz[^2_verwaltungsverfahrensgesetz51-1]
 
 Art. 14 Abs. 1 Bst. d und Abs. 2
 
 …
 
-[^2_verwaltungsverfahrensgesetz_vom_20_dez-1]: SR 172.021. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V. 
+[^2_verwaltungsverfahrensgesetz51-1]: SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass. 
 
 ### 3. Preisüberwachungsgesetz vom 20. Dezember 1985[^3_preisüberwachungsgesetz_vom_20_dezembe-1]
 
@@ -804,4 +810,4 @@ Art. 20 erster Halbsatz
 
 …
 
-[^3_preisüberwachungsgesetz_vom_20_dezembe-1]: SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V. 
+[^3_preisüberwachungsgesetz_vom_20_dezembe-1]: SR 942.20. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass. 
