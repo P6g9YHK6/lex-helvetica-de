@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [371](371%20Bundesgesetz%20%C3%BCber%20die%20Aufhebung%20von%20Strafurteilen%20gegen%20Fl%C3%BCchtlingshelfer%20zur%20Zeit%E2%80%A6.md) | Bundesgesetz vom 20. Juni 2003 über die Aufhebung von Strafurteilen gegen Flüchtlingshelfer zur Zeit des Nationalsozialismus |  | 2004-01-01 | 2004-01-01 ([AS 2003 4261](https://fedlex.data.admin.ch/eli/oc/2003/633)) |
+| [371](371%20Bundesgesetz%20%C3%BCber%20die%20Aufhebung%20von%20Strafurteilen%20gegen%20Fl%C3%BCchtlingshelfer%20zur%20Zeit%E2%80%A6.md) | Bundesgesetz vom 20. Juni 2003 über die Aufhebung von Strafurteilen gegen Flüchtlingshelfer zur Zeit des Nationalsozialismus |  | 2004-01-01 | 2007-01-01 ([AS 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
