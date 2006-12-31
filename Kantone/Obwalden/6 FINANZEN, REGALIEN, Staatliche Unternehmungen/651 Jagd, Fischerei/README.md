@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [651.1](651.1%20Gesetz%20%C3%BCber%20Jagd%2C%20Wild-%20und%20Vogelschutz%20%28Jagdgesetz%29.md) | Gesetz über Jagd, Wild- und Vogelschutz | Jagdgesetz | 1973-08-01 | 1973-08-01 |
+| [651.1](651.1%20Gesetz%20%C3%BCber%20Jagd%2C%20Wild-%20und%20Vogelschutz%20%28Jagdgesetz%2C%20JagdG%29.md) | Gesetz über Jagd, Wild- und Vogelschutz | Jagdgesetz, JagdG | 1973-08-01 | 2007-01-01 ([OW OGS 2005, 061 - ABl 2005, 1249](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/807/pdf_file)) |
 | [651.11](651.11%20Jagdverordnung.md) | Jagdverordnung | JagdV | 2005-03-15 | 2005-03-15 |
 | [651.111](651.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Eignungspr%C3%BCfung%20der%20J%C3%A4ger.md) | Ausführungsbestimmungen über die Eignungsprüfung der Jäger |  | 2005-02-01 | 2005-02-01 |
 | [651.112](651.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Jagdbann-%2C%20Wildschutz-%20und%20Sondergebiete.md) | Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete |  | 2005-07-01 | 2005-07-01 |
