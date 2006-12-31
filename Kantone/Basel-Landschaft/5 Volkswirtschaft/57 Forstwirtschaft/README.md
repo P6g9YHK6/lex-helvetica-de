@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [570](570%20Kantonales%20Waldgesetz%20%28kWaG%29.md) | Kantonales Waldgesetz | kWaG | 2004-07-01 | 2004-07-01 |
+| [570](570%20Kantonales%20Waldgesetz%20%28kWaG%29.md) | Kantonales Waldgesetz | kWaG | 2004-07-01 | 2007-01-01 |
 | [570.1](570.1%20Dekret%20%C3%BCber%20die%20Bewilligung%20f%C3%BCr%20Veranstaltungen%20im%20Wald.md) | Dekret über die Bewilligung für Veranstaltungen im Wald |  | 1999-01-01 | 1999-01-01 |
 | [570.11](570.11%20Kantonale%20Waldverordnung%20%28kWaV%29.md) | Kantonale Waldverordnung | kWaV | 2005-01-01 | 2005-01-01 |
 | [570.12](570.12%20Verordnung%20%C3%BCber%20die%20Investitionskredite%20in%20der%20Forstwirtschaft.md) | Verordnung über die Investitionskredite in der Forstwirtschaft |  | 1999-12-01 | 1999-12-01 |
