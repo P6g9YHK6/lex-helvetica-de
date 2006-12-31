@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -12,4 +12,5 @@
 | [173.32](173.32%20Bundesgesetz%20%C3%BCber%20das%20Bundesverwaltungsgericht%20%28Verwaltungsgerichtsgesetz%2C%20VGG%29.md) | Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG) | VGG | 2007-01-01 | 2007-01-01 ([AS 2006 1069](https://fedlex.data.admin.ch/eli/oc/2006/188)) |
 | [173.320.1](173.320.1%20Gesch%C3%A4ftsreglement%20f%C3%BCr%20das%20Bundesverwaltungsgericht%20%28VGR%29%20%282006%29.md) | Geschäftsreglement vom 11. Dezember 2006 für das Bundesverwaltungsgericht (VGR) | VGR | 2007-01-01 | 2007-01-01 ([AS 2006 5287](https://fedlex.data.admin.ch/eli/oc/2006/799)) |
 | [173.320.2](173.320.2%20Reglement%20%C3%BCber%20die%20Kosten%20und%20Entsch%C3%A4digungen%20vor%20dem%20Bundesverwaltungsgericht%20%28VGKE%29%20%282006%29.md) | Reglement vom 11. Dezember 2006 über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht (VGKE) | VGKE | 2007-01-01 | 2007-01-01 ([AS 2006 5305](https://fedlex.data.admin.ch/eli/oc/2006/800)) |
+| [173.320.3](173.320.3%20Reglement%20%C3%BCber%20die%20Verwaltungsgeb%C3%BChren%20des%20Bundesverwaltungsgerichts%20%28GebR-BVGer%29%20%282006%29.md) | Reglement vom 11. Dezember 2006 über die Verwaltungsgebühren des Bundesverwaltungsgerichts (GebR-BVGer) | GebR-BVGer | 2007-01-01 | 2007-01-01 ([AS 2006 5311](https://fedlex.data.admin.ch/eli/oc/2006/801)) |
 | [173.321](173.321%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesverwaltungsgericht%20%282005%29.md) | Verordnung der Bundesversammlung vom 17. Juni 2005 über die Richterstellen am Bundesverwaltungsgericht |  | 2007-01-01 | 2007-01-01 ([AS 2006 2627](https://fedlex.data.admin.ch/eli/oc/2006/400)) |
