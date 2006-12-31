@@ -3,19 +3,19 @@ sr: "700"
 title: "Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)"
 short: "RPG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20030601/de"
-version_date: "2003-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über die Raumplanung
+# Bundesgesetz über die Raumplanung 
 
 ## (Raumplanungsgesetz, RPG)[^raumplanungsgesetz_rpg_1-1]
 
-vom 22. Juni 1979 (Stand am 13. Mai 2003)
+vom 22. Juni 1979 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,10 +23,10 @@ gestützt auf die Artikel 22<sup>quater</sup> und 34<sup>sexies</sup> der Bundes
 
 beschliesst:
 
-[^raumplanungsgesetz_rpg_1-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
-[^raumplanungsgesetz_rpg_1-2]: [AS 1969 1249, 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 (SR 101).
-[^raumplanungsgesetz_rpg_1-3]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
-[^raumplanungsgesetz_rpg_1-4]: BBl 1978 I 1006
+[^raumplanungsgesetz_rpg_1-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075). 
+[^raumplanungsgesetz_rpg_1-2]: [AS 1969 1249, 1972 1481]. Den genannten Bestimmungen entsprechen heute die Art. 41, 75, 108 und 147 der BV vom 18. April 1999 (SR 101). 
+[^raumplanungsgesetz_rpg_1-3]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075). 
+[^raumplanungsgesetz_rpg_1-4]: BBl 1978 I 1006 
 
 ## 1. Titel: Einleitung
 
@@ -194,7 +194,7 @@ Landwirtschaftszonen
 
 <sup>3</sup> Die Kantone tragen in ihren Planungen den verschiedenen Funktionen der Landwirtschaftszone angemessen Rechnung.
 
-[^art_16-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_16-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 16a[^art_16a-1] <a id="art-16a"></a>
 
@@ -206,7 +206,7 @@ Zonenkonforme Bauten und Anlagen in der Landwirtschaftszone
 
 <sup>3</sup> Bauten und Anlagen, die über eine innere Aufstockung hinausgehen, können als zonenkonform bewilligt werden, wenn sie in einem Gebiet der Landwirtschaftszone erstellt werden sollen, das vom Kanton in einem Planungsverfahren dafür freigegeben wird.
 
-[^art_16a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_16a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 16b[^art_16b-1] <a id="art-16b"></a>
 
@@ -214,7 +214,7 @@ Benutzungsverbot
 
 Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die eine Nutzung im Sinne der Artikel 24–24d nicht zulässig ist, dürfen nicht mehr benutzt werden. Dieses Verbot entfällt, sobald sie wieder zonenkonform genutzt werden können.
 
-[^art_16b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_16b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 17 Schutzzonen <a id="art-17"></a>
 
@@ -243,8 +243,8 @@ Bauten und Anlagen, die nicht mehr zonenkonform verwendet werden und für die ei
 
 <sup>3</sup> Erschliesst das Gemeinwesen Bauzonen nicht fristgerecht, so ist den Grundeigentümern zu gestatten, ihr Land nach den vom Gemeinwesen genehmigten Plänen selber zu erschliessen oder die Erschliessung durch das Gemeinwesen nach den Bestimmungen des kantonalen Rechts zu bevorschussen.[^art_19-2]
 
-[^art_19-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075).
-[^art_19-2]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075).
+[^art_19-1]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075). 
+[^art_19-2]: Fassung gemäss Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. April 1996 (AS 1996 965 966; BBl 1994 III 1075). 
 
 ##### Art. 20 Landumlegung <a id="art-20"></a>
 
@@ -282,7 +282,7 @@ Abweichend von Artikel 22 Absatz 2 Buchstabe a können Bewilligungen erteilt wer
 - a. der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert; und
 - b. keine überwiegenden Interessen entgegenstehen.
 
-[^art_24-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_24-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 24a[^art_24a-1] <a id="art-24a"></a>
 
@@ -295,7 +295,7 @@ Zweckänderungen ohne bauliche Massnahmen ausserhalb der Bauzonen
 
 <sup>2</sup> Die Ausnahmebewilligung ist unter dem Vorbehalt zu erteilen, dass bei veränderten Verhältnissen von Amtes wegen neu verfügt wird.
 
-[^art_24a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_24a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 24b[^art_24b-1] <a id="art-24b"></a>
 
@@ -311,8 +311,8 @@ Nichtlandwirtschaftliche Nebenbetriebe ausserhalb der Bauzonen
 
 <sup>5</sup> Die Bestimmungen des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht betreffend die nichtlandwirtschaftlichen Nebengewerbe finden auf die Nebenbetriebe keine Anwendung.
 
-[^art_24b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
-[^art_24b-2]: SR 211.412.11
+[^art_24b-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
+[^art_24b-2]: SR 211.412.11 
 
 ##### Art. 24c[^art_24c-1] <a id="art-24c"></a>
 
@@ -322,7 +322,7 @@ Bestehende zonenwidrige Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>2</sup> Solche Bauten und Anlagen können mit Bewilligung der zuständigen Behörde erneuert, teilweise geändert, massvoll erweitert oder wiederaufgebaut werden, sofern sie rechtmässig erstellt oder geändert worden sind. In jedem Fall bleibt die Vereinbarkeit mit den wichtigen Anliegen der Raumplanung vorbehalten.
 
-[^art_24c-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_24c-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 24d[^art_24d-1] <a id="art-24d"></a>
 
@@ -343,7 +343,7 @@ Kantonalrechtliche Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
 - d. die landwirtschaftliche Bewirtschaftung des umliegenden Grundstücks nicht gefährdet ist;
 - e. keine überwiegenden Interessen entgegenstehen.
 
-[^art_24d-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_24d-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 #### 3. Abschnitt: Zuständigkeit und Verfahren
 
@@ -355,8 +355,8 @@ Kantonalrechtliche Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
 
 <sup>2</sup> Die zuständige kantonale Behörde entscheidet bei allen Bauvorhaben ausserhalb der Bauzonen, ob sie zonenkonform sind oder ob für sie eine Ausnahmebewilligung erteilt werden kann.[^art_25-2]
 
-[^art_25-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
-[^art_25-2]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_25-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995 (AS 1996 965; BBl 1994 III 1075). Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
+[^art_25-2]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ##### Art. 25a[^art_25a-1] <a id="art-25a"></a>
 
@@ -375,7 +375,7 @@ Grundsätze der Koordination
 
 <sup>4</sup> Diese Grundsätze sind auf das Nutzungsplanverfahren sinngemäss anwendbar.
 
-[^art_25a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+[^art_25a-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075). 
 
 ##### Art. 26 Genehmigung der Nutzungspläne durch eine kantonale Behörde <a id="art-26"></a>
 
@@ -395,7 +395,7 @@ Grundsätze der Koordination
 
 ### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965).
+[^art_28-1]: Aufgehoben durch Ziff. I des BG vom 13. Dez. 2002 (AS 2003 1021; BBl 2002 6965). 
 
 ### Art. 29 Beiträge an Entschädigungen für Schutzmassnahmen <a id="art-29"></a>
 
@@ -415,7 +415,7 @@ Die Kantone bezeichnen eine Fachstelle für Raumplanung.
 
 Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
 
-[^art_32-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000.
+[^art_32-1]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 17. Mai 2000. 
 
 ## 5. Titel: Rechtsschutz
 
@@ -427,22 +427,23 @@ Fachstelle des Bundes ist das Bundesamt für Raumentwicklung[^art_32-1].
 
 <sup>3</sup> Es gewährleistet
 
-- a. die Legitimation mindestens im gleichen Umfang wie für die Verwaltungsgerichtsbeschwerde an das Bundesgericht:
+- a.[^art_33-1] die Legitimation mindestens im gleichen Umfang wie für die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht;
 - b. die volle Überprüfung durch wenigstens eine Beschwerdebehörde.
 
-<sup>4</sup> Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.[^art_33-1]
+<sup>4</sup> Für die Anfechtung von Verfügungen kantonaler Behörden, auf welche Artikel 25a Absatz 1 Anwendung findet, sind einheitliche Rechtsmittelinstanzen vorzusehen.[^art_33-2]
 
-[^art_33-1]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075).
+[^art_33-1]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_33-2]: Eingefügt durch Ziff. I des BG vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 965 966; BBl 1994 III 1075). 
 
-### Art. 34 Bundesrecht <a id="art-34"></a>
+### Art. 34[^art_34-1] <a id="art-34"></a>
 
-<sup>1</sup> Die Verwaltungsgerichtsbeschwerde an das Bundesgericht ist zulässig gegen Entscheide letzter kantonaler Instanzen über Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5), über die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen sowie über Bewilligungen im Sinne der Artikel 24–24d.[^art_34-1]
+Bundesrecht
 
-<sup>2</sup> Kantone und Gemeinden sind zur Beschwerde berechtigt.
+<sup>1</sup> Für die Rechtsmittel an Bundesbehörden gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-<sup>3</sup> Andere Entscheide letzter kantonaler Instanzen sind endgültig; vorbehalten bleibt die staatsrechtliche Beschwerde an das Bundesgericht.
+<sup>2</sup> Kantone und Gemeinden sind zur Beschwerde berechtigt gegen Entscheide letzter kantonaler Instanzen über Entschädigungen als Folge von Eigentumsbeschränkungen (Art. 5), über die Zonenkonformität von Bauten und Anlagen ausserhalb der Bauzonen sowie über Bewilligungen im Sinne der Artikel 24–24d.
 
-[^art_34-1]: Fassung gemäss Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_34-1]: Fassung gemäss Anhang Ziff. 64 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 ## 6. Titel: Schlussbestimmungen
 
@@ -477,7 +478,7 @@ Zonenfremde gewerbliche Bauten und Anlagen ausserhalb von Bauzonen
 
 Der Bundesrat regelt, unter welchen Voraussetzungen Zweckänderungen gewerblich genutzter Bauten und Anlagen zulässig sind, die vor dem 1. Januar 1980 erstellt wurden oder seither als Folge von Änderungen der Nutzungspläne zonenwidrig geworden sind.
 
-[^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513).
+[^art_37a-1]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. Sept. 2000 (AS 2000 2042 2046; BBl 1996 III 513). 
 
 ### Art. 38 Änderung des Gewässerschutzgesetzes <a id="art-38"></a>
 
@@ -491,7 +492,7 @@ Art. 20
 
 …
 
-[^art_38-1]: [AS 1972 950, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3, 1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32. AS 1992 1860 Art. 74]
+[^art_38-1]: [AS 1972 950, 1980 1796, 1982 1961, 1984 1122 Art. 66 Ziff. 3, 1985 660 Ziff. I 51, 1991 362 Ziff. II 402 857 Anhang Ziff. 19, 1992 288 Anhang Ziff. 32. AS 1992 1860 Art. 74] 
 
 ### Art. 39 Referendum und Inkrafttreten <a id="art-39"></a>
 

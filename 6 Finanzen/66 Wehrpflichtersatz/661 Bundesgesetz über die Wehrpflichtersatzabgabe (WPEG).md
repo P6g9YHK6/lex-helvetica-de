@@ -3,8 +3,8 @@ sr: "661"
 title: "Bundesgesetz vom 12. Juni 1959 über die Wehrpflichtersatzabgabe (WPEG)"
 short: "WPEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20060101/de"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WPEG)[^wpeg_1-1]
 
-vom 12. Juni 1959 (Stand am 9. August 2005)
+vom 12. Juni 1959 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -431,11 +431,11 @@ Veranlagungsjahr
 
 <sup>2bis</sup> Spruch- und Kanzleigebühren sowie Parteientschädigungen richten sich nach kantonalem Recht.[^art_31-2]
 
-<sup>3</sup> Die Entscheidungen der kantonalen Rekurskommissionen können gemäss Bundesrechtspflegegesetz[^art_31-3] innert 30 Tagen nach der Eröffnung durch Verwaltungsgerichtsbeschwerde beim Bundesgericht angefochten werden.
+<sup>3</sup> Der Entscheid der kantonalen Rekurskommission kann durch Beschwerde beim Bundesgericht angefochten werden.[^art_31-3]
 
 [^art_31-1]: Fassung gemäss Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
 [^art_31-2]: Eingefügt durch Ziff. I des BG vom 22. Juni 1979, in Kraft seit 1. Jan. 1980 (AS 1979 1733 1739; BBl 1978 II 913). 
-[^art_31-3]: SR 173.110 
+[^art_31-3]: Fassung gemäss Anhang Ziff. 62 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 ## Sechster Abschnitt: Bezug der Ersatzabgabe
 
@@ -548,10 +548,14 @@ Rückforderung irrtümlich bezahlter Ersatzabgaben
 
 <sup>2</sup> Die Sicherstellungsverfügung hat anzugeben: den Rechtsgrund der Sicherstellung, den sicherzustellenden Betrag und die Stelle, welche die Sicherheiten entgegennimmt. Sie gilt als Arrestbefehl im Sinne von Artikel 274 und steht einem vollstreckbaren gerichtlichen Urteil im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^art_36-2] gleich. Die Arrestaufhebungsklage ist nicht gegeben.
 
-<sup>3</sup> Die Sicherstellungsverfügung kann innert 30 Tagen nach der Eröffnung mit der Verwaltungsgerichtsbeschwerde an das Bundesgericht weitergezogen werden. Die Beschwerde hemmt die Vollstreckung nicht.
+<sup>3</sup> Gegen die Sicherstellungsverfügung kann innert 30 Tagen nach der Eröffnung bei der kantonalen Rekurskommission Beschwerde geführt werden. Artikel 31 Absatz 3 ist anwendbar.[^art_36-3]
+
+<sup>4</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.[^art_36-4]
 
 [^art_36-1]: Fassung gemäss Anhang Ziff. 9 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Jan. 1997 (SR 824.0). 
 [^art_36-2]: SR 281.1 
+[^art_36-3]: Fassung gemäss Anhang Ziff. 62 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
+[^art_36-4]: Eingefügt durch Anhang Ziff. 62 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 ### Art. 37[^art_37-1] <a id="art-37"></a>
 
@@ -572,8 +576,7 @@ Stundung und Erlass
 
 <sup>3</sup> Die Verjährung wird unterbrochen:
 
-- a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat;
-- b. durch jede einem Zahlungspflichtigen zur Kenntnis gebrachte Amtshandlung, die auf Feststellung oder Geltendmachung des Abgabeanspruchs gerichtet ist;
+- a.[^art_38-2] durch Nachforschungen nach dem Ersatzpflichtigen, der die militärische oder zivildienstliche Meldepflicht verletzt hat; b. durch jede einem Zahlungspflichtigen zur Kenntnis gebrachte Amtshandlung, die auf Feststellung oder Geltendmachung des Abgabeanspruchs gerichtet ist;
 - c. durch jede ausdrückliche Anerkennung der Abgabeforderung durch einen Zahlungspflichtigen.
 
 Mit der Unterbrechung beginnt die Frist von neuem.
@@ -603,7 +606,9 @@ Mit der Unterbrechung beginnt die Frist von neuem.
 [^art_39-4]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Jan. 1995 (AS 1994 2777; SR 661.0 Art. 1; BBl 1993 II 730). 
 [^art_39-5]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3707 3713; BBl 2002 858). 
 
-## Achter Abschnitt: Strafbestimmungen
+## Achter Abschnitt: Strafbestimmungen[^achter_abschnitt_strafbestimmungen109-1]
+
+[^achter_abschnitt_strafbestimmungen109-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 40 Abgabebetrug[^art_40-1] <a id="art-40"></a>
 
@@ -686,8 +691,7 @@ Die Verwendung von Urkunden in einem Verfahren, das in Anwendung dieses Gesetzes
 
 - a. das Bundesgesetz vom 28. Juni 1878[^art_48-1] betreffend den Militärpflichtersatz;
 - b. das Bundesgesetz vom 29. März 1901[^art_48-2] betreffend die Ergänzung des Bundesgesetzes vom 28. Juni 1878 über den Militärpflichtersatz;
-- c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes;
-- d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
+- c. der Bundesbeschluss vom 4. April 1946[^art_48-3] über die Anrechnung von geleistetem Militärdienst bei der Bemessung des Militärpflichtersatzes; d. Artikel 166 der Militärorganisation vom 12. April 1907[^art_48-4].
 
 [^art_48-1]: [BS 5 157] 
 [^art_48-2]: [BS 5 162] 
@@ -701,6 +705,10 @@ Die Verwendung von Urkunden in einem Verfahren, das in Anwendung dieses Gesetzes
 <sup>2</sup> Das alte Recht findet noch Anwendung auf Ersatzabgaben, die für die Zeit vor dem Inkrafttreten dieses Gesetzes geschuldet sind, und auf deren Rückerstattung sowie auf Strafen und Bussen, die wegen einer vor dessen Inkrafttreten begangenen Widerhandlung verwirkt sind.
 
 <sup>3</sup> Zuständigkeit, Verfahren und Rechtsmittel richten sich nach diesem Gesetz in allen Fällen, wo ein Verfahren ein Jahr nach Inkrafttreten eingeleitet wird.
+
+Datum des Inkrafttretens: 1. Januar 1960[^art_49-1]
+
+[^art_49-1]: BRB vom 14. Dez. 1959 (AS 1959 2051). 
 
 ### Schlussbestimmungen der Änderung vom 22. Juni 1979[^schlussbestimmungen_der_änderung_vom_22_-1]
 
