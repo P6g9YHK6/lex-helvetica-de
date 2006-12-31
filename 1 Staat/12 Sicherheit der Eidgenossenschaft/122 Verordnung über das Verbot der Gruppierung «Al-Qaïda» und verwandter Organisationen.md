@@ -2,8 +2,8 @@
 sr: "122"
 title: "Verordnung vom 7. November 2001 über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/452"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20060101/de"
-version_date: "2006-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2001/452/20070101/de"
+version_date: "2007-01-01"
 type: "Verordnung des Bundesrates"
 adopted: "2001-11-07"
 in_force_since: "2001-11-08"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Verordnung über das Verbot der Gruppierung «Al-Qaïda» und verwandter Organisationen[^preamble-1] 
 
-vom 7. November 2001 (Stand am 13. Dezember 2005)
+vom 7. November 2001 (Stand am 1. Januar 2007)
 
 Der Schweizerische Bundesrat,
 
@@ -31,21 +31,23 @@ verordnet:
 
 ## Art. 2 Strafbestimmungen <a id="art-2"></a>
 
-<sup>1</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Artikel 1 verbotenen Gruppierung beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Gefängnis oder mit Busse bestraft.
+<sup>1</sup> Wer sich auf dem Gebiet der Schweiz an einer nach Artikel 1 verbotenen Gruppierung beteiligt, sie personell oder materiell unterstützt, für sie oder ihre Ziele Propagandaaktionen organisiert, für sie anwirbt oder ihre Aktivitäten auf andere Weise fördert, wird, sofern nicht strengere Strafbestimmungen zur Anwendung kommen, mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^art_2-1]
 
-<sup>2</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 6 Ziffer 2 des Strafgesetzbuches[^art_2-1] ist anwendbar.
+<sup>2</sup> Strafbar ist auch, wer die Tat im Ausland begeht, wenn er in der Schweiz verhaftet und nicht ausgeliefert wird. Artikel 7 Absatz 4 und 5 des Strafgesetzbuches[^art_2-2] sind anwendbar.[^art_2-3]
 
-[^art_2-1]: SR 311.0 
+[^art_2-1]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459). 
+[^art_2-2]: SR 311.0 
+[^art_2-3]: Fassung des zweiten Satzes gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459). 
 
 ## Art. 3 Einziehung von Vermögenswerten <a id="art-3"></a>
 
-Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artikel 59 Ziffern 3 und 4, sind anwendbar.
+Die allgemeinen Bestimmungen des Strafgesetzbuches[^art_3-1], insbesondere Artikel 59 Ziffern 3 und 4, sind anwendbar. Sicherheit der Eidgenossenschaft
 
 [^art_3-1]: SR 311.0 
 
 ## Art. 4 Mitteilung der Entscheide <a id="art-4"></a>
 
-Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit. Sicherheit der Eidgenossenschaft
+Die zuständigen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausfertigung der Bundesanwaltschaft und dem Bundesamt für Polizei mit.
 
 ## Art. 5 Inkrafttreten und Geltungsdauer <a id="art-5"></a>
 
