@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -11,3 +11,4 @@
 | [515.115](515.115%20Staatsvertrag%20zwischen%20den%20Regierungen%20der%20Kantone%20Aargau%20und%20Z%C3%BCrich%20%C3%BCber%20die%20Bildung%20einer%E2%80%A6.md) | Staatsvertrag zwischen den Regierungen der Kantone Aargau und Zürich über die Bildung einer Zivilschutzorganisation Region Dietikon |  | 2005-07-01 | 2005-07-01 |
 | [515.200](515.200%20Gesetz%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20im%20Kanton%20Aargau.md) | Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau | Bevölkerungs- und Zivilschutzgesetz Aargau, BZG-AG | 2007-01-01 | 2007-01-01 |
 | [515.211](515.211%20Verordnung%20%C3%BCber%20den%20Bev%C3%B6lkerungsschutz%20und%20den%20Zivilschutz%20im%20Kanton%20Aargau%20%28BZV-AG%29.md) | Verordnung über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau | BZV-AG | 2007-01-01 | 2007-01-01 |
+| [515.215](515.215%20Verordnung%20%C3%BCber%20die%20Warnung%20und%20Alarmierung%20im%20Kanton%20Aargau%20%28Alarmierungsverordnung%20Aargau%2C%20AV-AG%29.md) | Verordnung über die Warnung und Alarmierung im Kanton Aargau | Alarmierungsverordnung Aargau, AV-AG | 2007-01-01 | 2007-01-01 |
