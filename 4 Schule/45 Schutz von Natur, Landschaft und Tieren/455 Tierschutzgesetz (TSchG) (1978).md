@@ -3,8 +3,8 @@ sr: "455"
 title: "Tierschutzgesetz vom 9. März 1978 (TSchG)"
 short: "TSchG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/de"
-version_date: "2006-05-02"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1978-03-09"
 in_force_since: "1981-07-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (TSchG)
 
-vom 9. März 1978 (Stand am 2. Mai 2006)
+vom 9. März 1978 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -358,15 +358,9 @@ Behördliches Einschreiten
 
 <sup>2</sup> Der Verwertungserlös fällt nach Abzug der Verfahrenskosten dem Eigentümer zu.
 
-### Art. 26 <a id="art-26"></a>
+### Art. 26[^art_26-1] <a id="art-26"></a>
 
-Rechtsschutz
-
-<sup>1</sup> Verfügungen des Bundesamtes für Veterinärwesen unterliegen der Beschwerde an die Rekurskommission EVD.[^art_26-1]
-
-<sup>2</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-[^art_26-1]: Fassung gemäss Anhang Ziff. 19 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465). 
+[^art_26-1]: Aufgehoben durch Anhang Ziff. 45 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ### Art. 26a[^art_26a-1] <a id="art-26a"></a>
 
@@ -378,7 +372,9 @@ Behördenbeschwerde
 
 [^art_26a-1]: Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Dez. 1991 (AS 1991 2345 2348; BBl 1990 III 1257). 
 
-## Elfter Abschnitt: Strafbestimmungen
+## Elfter Abschnitt: Strafbestimmungen[^elfter_abschnitt_strafbestimmungen25-1]
+
+[^elfter_abschnitt_strafbestimmungen25-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 27 <a id="art-27"></a>
 
@@ -400,9 +396,7 @@ wird mit Gefängnis oder mit Busse bestraft.
 
 Widerhandlungen im internationalen Handel
 
-1\. Wer Tiere oder tierische Erzeugnisse nach den Anhängen I–III des Übereinkommens vom 3. März 1973[^art_28-1] über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen entgegen dem Abkommen vorsätzlich ein- oder ausführt, durch das Land befördert oder in Besitz nimmt, wird mit Gefängnis oder mit Busse bestraft.
-
-Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 20 000 Franken.
+1\.  Wer Tiere oder tierische Erzeugnisse nach den Anhängen I–III des Übereinkommens vom 3. März 1973[^art_28-1] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen entgegen dem Abkommen vorsätzlich ein- oder ausführt, durch das Land befördert oder in Besitz nimmt, wird mit Gefängnis oder mit Busse bestraft. Handelt der Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 20 000 Franken.
 
 <sup>2.</sup> Wer die auf Artikel 9 Absatz 1 des Gesetzes beruhenden Vorschriften über den internationalen Handel vorsätzlich verletzt, wird mit Haft oder mit Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
 
@@ -414,7 +408,7 @@ Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
 Übrige Widerhandlungen
 
-1\. Wer vorsätzlich
+1\.  Wer vorsätzlich
 
 - a. die Vorschriften über die Tierhaltung missachtet (Art. 3 und 4);
 
@@ -427,11 +421,9 @@ a<sup>quater</sup>.[^art_29-3] vorschriftswidrig Tiere mit Abnormitäten in Kör
 - b. Tiere vorschriftswidrig befördert (Art. 10);
 - c. vorschriftswidrig Eingriffe am lebenden Tier oder Tierversuche vornimmt (Art. 11, 13, 14, 15, 16 Abs. 2–5);
 - d. Tiere vorschriftswidrig schlachtet (Art. 20 und 21);
-- e. verbotene Handlungen nach Artikel 22 Absatz 2 Buchstaben d-h vornimmt, wird, wenn nicht Artikel 27 dieses Gesetzes anwendbar ist, mit Haft oder mit Busse bis zu 20 000 Franken bestraft.
+- e. verbotene Handlungen nach Artikel 22 Absatz 2 Buchstaben d-h vornimmt,
 
-Versuch und Gehilfenschaft sind strafbar.
-
-Handelt der Täter fahrlässig, so ist die Strafe Busse.
+wird, wenn nicht Artikel 27 dieses Gesetzes anwendbar ist, mit Haft oder mit Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar. Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
 <sup>2.</sup> Wer in anderer Weise dem Gesetz, den darauf beruhenden Vorschriften oder einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Einzelverfügung vorsätzlich oder fahrlässig zuwiderhandelt, wird mit Busse bestraft.
 
@@ -449,7 +441,7 @@ Eine Übertretung verjährt in zwei Jahren, die Strafe einer Übertretung in fü
 
 Anwendung auf juristische Personen und Handelsgesellschaften
 
-Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^art_31-1] ist anwendbar.
+Artikel 6 des Bundesgesetzes vom 22. März 1974[^art_31-1] über das Verwaltungsstrafrecht ist anwendbar.
 
 [^art_31-1]: SR 313.0 
 
@@ -457,21 +449,21 @@ Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^art_31-1] ist a
 
 Strafverfolgung
 
-<sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. Das Bundesamt für Veterinärwesen[^art_32-1] kann im Sinne von Artikel 258 des Bundesstrafrechtspflegegesetzes vom 15. Juni 1934[^art_32-2] Amtsklage erheben.
+<sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. Das Bundesamt für Veterinärwesen[^art_32-1] kann im Sinne von Artikel 258 des Bundesgesetzes vom 15. Juni 1934[^art_32-2] über die Bundesstrafrechtspflege Amtsklage erheben.
 
-<sup>2</sup> Das Bundesamt für Veterinärwesen untersucht und beurteilt Widerhandlungen nach Artikel 28 sowie solche bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz[^art_32-3] vor, so führt die Zollverwaltung die Untersuchung durch und trifft den Strafbescheid.[^art_32-4]
+<sup>2</sup> Das Bundesamt für Veterinärwesen untersucht und beurteilt Widerhandlungen nach Artikel 28 sowie solche bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 1. Oktober 1925[^art_32-3] vor, so führt die Zollverwaltung die Untersuchung durch und trifft den Strafbescheid.[^art_32-4]
 
-<sup>2bis</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Zollgesetz, das Lebensmittelgesetz[^art_32-5], das Tierseuchengesetz vom 1. Juli 1966[^art_32-6], das Jagdgesetz vom 20. Juni 1986[^art_32-7] oder das Bundesgesetz vom 14. Dezember 1973[^art_32-8] über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.[^art_32-9]
+<sup>2bis</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Zollgesetz 1. Oktober 1925, das Lebensmittelgesetz vom 9. Oktober 1992[^art_32-5], das Tierseuchengesetz vom 1. Juli 1966[^art_32-6], das Jagdgesetz vom 20. Juni 1986[^art_32-7] oder das Bundesgesetz vom 14. Dezember 1973[^art_32-8] über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.[^art_32-9]
 
 [^art_32-1]: Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der Departemente und Ämter. Diese Änd. ist im ganzen Erlass berücksichtigt. 
 [^art_32-2]: SR 312.0 
 [^art_32-3]: SR 631.0 
-[^art_32-4]: Fassung gemäss Art. 59 Ziff. 1 des Lebensmittelgesetzes, in Kraft seit 1. Juli 1995 (SR 817.0). 
+[^art_32-4]: Fassung gemäss Art. 59 Ziff. 1 des Lebensmittelgesetzes vom 9. Okt. 1992, in Kraft seit 1. Juli 1995 (SR 817.0). 
 [^art_32-5]: SR 817.0 
 [^art_32-6]: SR 916.40 
 [^art_32-7]: SR 922.0 
 [^art_32-8]: [AS 1975 2345, 1985 660 Ziff. I 81, 1992 1860 Art. 75 Ziff. 1. AS 1991 2259 Art. 27 Ziff. 1]. Heute: das BG vom 21. Juni 1991 (SR 923.0). 
-[^art_32-9]: Eingefügt durch Art. 59 Ziff. 1 des Lebensmittelgesetzes, in Kraft seit 1. Juli 1995 (SR 817.0). 
+[^art_32-9]: Eingefügt durch Art. 59 Ziff. 1 des Lebensmittelgesetzes vom 9. Okt. 1992, in Kraft seit 1. Juli 1995 (SR 817.0). 
 
 ## Zwölfter Abschnitt: Durchführungsbestimmungen
 
@@ -523,7 +515,7 @@ Aufhebung bisherigen Rechts
 
 Artikel 264 des Strafgesetzbuches[^art_37-1] ist aufgehoben.
 
-[^art_37-1]: SR 311.0 
+[^art_37-1]: SR 311.0. Dieser Art. hat heute eine neue Fassung. 
 
 ### Art. 38 <a id="art-38"></a>
 
