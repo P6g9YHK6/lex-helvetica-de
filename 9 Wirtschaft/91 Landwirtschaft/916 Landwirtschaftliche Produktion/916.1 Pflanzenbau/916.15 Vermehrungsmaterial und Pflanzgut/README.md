@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [916.151](916.151%20Verordnung%20%C3%BCber%20die%20Produktion%20und%20das%20Inverkehrbringen%E2%80%A6%20%28Vermehrungsmaterial-Verordnung%29.md) | Verordnung vom 7. Dezember 1998 über die Produktion und das Inverkehrbringen von pflanzlichem Vermehrungsmaterial (Vermehrungsmaterial-Verordnung) |  | 1999-01-01 | 2004-01-01 ([AS 2003 4793](https://fedlex.data.admin.ch/eli/oc/2003/703)) |
 | [916.151.1](916.151.1%20Verordnung%20des%20WBF%20%C3%BCber%20Vermehrungsmaterial%20von%20Ackerpflanzen-%2C%20Futterpflanzen-%20und%20Gem%C3%BCsearten%E2%80%A6.md) | Verordnung des WBF vom 7. Dezember 1998 über Vermehrungsmaterial von Ackerpflanzen-, Futterpflanzen- und Gemüsearten (WBF-Vermehrungsmaterialverordnung Acker- und Futterpflanzen) |  | 1999-01-01 | 2007-01-01 ([AS 2006 5179](https://fedlex.data.admin.ch/eli/oc/2006/787)) |
+| [916.151.2](916.151.2%20Verordnung%20des%20WBF%20%C3%BCber%20die%20Produktion%20und%20das%20Inverkehrbringen%20von%20anerkanntem%20Vermehrungsmaterial%E2%80%A6.md) | Verordnung des WBF vom 11. Juni 1999 über die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut von Obst und Beerenobst (Obst- und Beerenobstpflanzgutverordnung des WBF) |  | 1999-07-01 | 2007-01-01 ([AS 2006 5189](https://fedlex.data.admin.ch/eli/oc/2006/788)) |
 | [916.151.6](916.151.6%20Verordnung%20des%20BLW%20%C3%BCber%20den%20Sortenkatalog%20f%C3%BCr%20Getreide%2C%20Kartoffeln%E2%80%A6%20%28Sortenkatalog-Verordnung%29%20%281999-52%29.md) | Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung) |  | 1999-01-01 | 2006-06-01 ([AS 2006 2291](https://fedlex.data.admin.ch/eli/oc/2006/353)) |
