@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -42,6 +42,7 @@
 | [790.435](790.435%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABR%C3%BCti%C2%BB%2C%20Wittinsburg.md) | Verordnung über das Naturschutzgebiet «Rüti», Wittinsburg |  | 2007-01-01 | 2007-01-01 |
 | [790.436](790.436%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChastelenflue%C2%BB%2C%20Arboldswil.md) | Verordnung über das Naturschutzgebiet «Chastelenflue», Arboldswil |  | 2007-01-01 | 2007-01-01 |
 | [790.437](790.437%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBrocheni%20Flue%C2%BB%2C%20Waldenburg.md) | Verordnung über das Naturschutzgebiet «Brocheni Flue», Waldenburg |  | 2007-01-01 | 2007-01-01 |
+| [790.440](790.440%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingraben%C2%BB%2C%20Hemmiken.md) | Verordnung über das Naturschutzgebiet «Steingraben», Hemmiken |  | 2007-01-01 | 2007-01-01 |
 | [790.441](790.441%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMeistelberg-Bohlberg%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Meistelberg-Bohlberg», Liesberg |  | 2000-10-01 | 2000-10-01 |
 | [790.443](790.443%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABWisenberg%C2%BB%2C%20H%C3%A4felfingen.md) | Verordnung über das Naturschutzgebiet «Wisenberg», Häfelfingen |  | 2000-10-01 | 2000-10-01 |
 | [790.445](790.445%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABMuniloch-Aletenfluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Muniloch-Aletenfluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
