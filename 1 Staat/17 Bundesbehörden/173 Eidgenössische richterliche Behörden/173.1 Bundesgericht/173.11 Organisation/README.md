@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [173.110.1](173.110.1%20Verordnung%20der%20Bundesversammlung%20%C3%BCber%20die%20Richterstellen%20am%20Bundesgericht.md) | Verordnung der Bundesversammlung vom 23. Juni 2006 über die Richterstellen am Bundesgericht |  | 2007-01-01 | 2007-01-01 ([AS 2006 2739](https://fedlex.data.admin.ch/eli/oc/2006/424)) |
 | [173.110.3](173.110.3%20Bundesgesetz%20%C3%BCber%20den%20Fristenlauf%20an%20Samstagen.md) | Bundesgesetz vom 21. Juni 1963 über den Fristenlauf an Samstagen |  | 1963-10-03 | 1963-10-03 ([AS 1963 819](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
 | [173.111.1](173.111.1%20Reglement%20f%C3%BCr%20das%20Schweizerische%20Bundesgericht.md) | Reglement vom 14. Dezember 1978 für das Schweizerische Bundesgericht |  | 1979-02-01 | 2006-07-01 ([AS 2006 2343](https://fedlex.data.admin.ch/eli/oc/2006/357)) |
 | [173.111.18](173.111.18%20Richtlinien%20betreffend%20die%20Gerichtsberichterstattung%20am%20Bundesgericht.md) | Richtlinien vom 24. August 1994 betreffend die Gerichtsberichterstattung am Bundesgericht |  | 1994-10-01 | 2002-01-01 ([AS 2001 3258](https://fedlex.data.admin.ch/eli/oc/2001/487)) |
