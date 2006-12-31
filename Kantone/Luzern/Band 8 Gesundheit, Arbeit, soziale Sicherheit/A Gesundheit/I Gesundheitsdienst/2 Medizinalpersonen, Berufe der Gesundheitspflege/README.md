@@ -8,5 +8,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [805](805%20Verordnung%20%C3%BCber%20die%20Medizinalpersonen%20%28MbV%29.md) | Verordnung über die Medizinalpersonen | MbV | 1995-07-01 | 1995-07-01 |
-| [806](806%20Verordnung%20%C3%BCber%20die%20Berufe%20der%20Gesundheitspflege%20%28GbV%29.md) | Verordnung über die Berufe der Gesundheitspflege | GbV | 2005-01-01 | 2005-01-01 |
+| [805](805%20Verordnung%20%C3%BCber%20die%20Medizinalpersonen%20%28MbV%29.md) | Verordnung über die Medizinalpersonen | MbV | 1995-07-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
+| [806](806%20Verordnung%20%C3%BCber%20die%20Berufe%20der%20Gesundheitspflege%20%28GbV%29.md) | Verordnung über die Berufe der Gesundheitspflege | GbV | 2005-01-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
