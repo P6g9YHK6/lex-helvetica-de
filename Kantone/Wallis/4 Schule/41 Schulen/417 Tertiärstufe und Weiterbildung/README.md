@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -25,3 +25,4 @@
 | [417.235](417.235%20Reglement%20%C3%BCber%20das%20Anstellungsverh%C3%A4ltnis%20des%20Lehrk%C3%B6rpers%20an%20der%20Schweizerischen%E2%80%A6%20%28STF%29.md) | Reglement über das Anstellungsverhältnis des Lehrkörpers an der Schweizerischen Tourismusfachschule (STF) |  | 1993-01-01 | 1993-01-01 |
 | [417.4](417.4%20Weiterbildungsgesetz%20%28WBG%29.md) | Weiterbildungsgesetz | WBG | 2001-07-01 | 2001-07-01 |
 | [417.401](417.401%20Reglement%20%C3%BCber%20die%20Anerkennung%20und%20die%20Unterst%C3%BCtzung%20der%20Weiterbildung%20Erwachsener.md) | Reglement über die Anerkennung und die Unterstützung der Weiterbildung Erwachsener |  | 2002-10-25 | 2002-10-25 |
+| [417.405](417.405%20Reglement%20%C3%BCber%20Finanzhilfen%20im%20Rahmen%20des%20Verfahrens%20zur%20Validierung%20der%20erworbenen%20Kenntnisse.md) | Reglement über Finanzhilfen im Rahmen des Verfahrens zur Validierung der erworbenen Kenntnisse |  | 2007-01-01 | 2007-01-01 |
