@@ -16,12 +16,12 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [642.1](642.1%20Gesetz%20%C3%BCber%20das%20Kantonale%20Elektrizit%C3%A4tswerk%20Nidwalden%20%28Elektrizit%C3%A4tswerkgesetz%2C%20EWNG%29.md) | Gesetz über das Kantonale Elektrizitätswerk Nidwalden | Elektrizitätswerkgesetz, EWNG | 2004-07-01 | 2004-07-01 |
-| [642.12](642.12%20Reglement%20%C3%BCber%20die%20Bedingungen%20f%C3%BCr%20die%20Abgabe%20elektrischer%20Energie.md) | Reglement über die Bedingungen für die Abgabe elektrischer Energie |  | 1986-04-01 | 1986-04-01 |
-| [642.121](642.121%20Reglement%20zur%20Bestimmung%20der%20Kostenbeitr%C3%A4ge%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement zur Bestimmung der Kostenbeiträge für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 1995-01-01 |
+| [642.12](642.12%20Reglement%20%C3%BCber%20die%20allgemeinen%20Bedingungen%20f%C3%BCr%20die%20Netznutzung%20und%20die%20Lieferung%20elektrischer%E2%80%A6.md) | Reglement über die allgemeinen Bedingungen für die Netznutzung und die Lieferung elektrischer Energie |  | 1986-04-01 | 2007-01-01 |
+| [642.121](642.121%20Reglement%20zur%20Bestimmung%20der%20Kostenbeitr%C3%A4ge%20f%C3%BCr%20Anschl%C3%BCsse%20an%20das%20Verteilnetz%20des%20EWN.md) | Reglement zur Bestimmung der Kostenbeiträge für Anschlüsse an das Verteilnetz des EWN |  | 1995-01-01 | 2007-01-01 |
 | [642.123](642.123%20Bestimmungen%20f%C3%BCr%20den%20Anschluss%20von%20elektrischen%20Raumheizungen%20im%20Versorgungsgebiet%20des%20EWN.md) | Bestimmungen für den Anschluss von elektrischen Raumheizungen im Versorgungsgebiet des EWN |  | 1999-01-01 | 1999-01-01 |
-| [642.21](642.21%20Einheitstarif%20f%C3%BCr%20Normalkunden%20%28EWN-Tarif%20N%202003%2C%20Konditionen%20EWN%29.md) | Einheitstarif für Normalkunden (EWN-Tarif N 2003) | Konditionen EWN | 2003-03-13 | 2003-03-13 |
-| [642.22](642.22%20Einheitstarif%20f%C3%BCr%20Landwirtschaftsbetriebe%20mit%20Heubel%C3%BCftungsanlagen%20%28EWN-Tarif%20L%202003%29.md) | Einheitstarif für Landwirtschaftsbetriebe mit Heubelüftungsanlagen (EWN-Tarif L 2003) |  | 2003-03-13 | 2003-03-13 |
-| [642.23](642.23%20Einheitstarif%20f%C3%BCr%20Grosskunden%20%28EWN-Tarif%20G%202003%29.md) | Einheitstarif für Grosskunden (EWN-Tarif G 2003) |  | 2003-03-13 | 2003-03-13 |
-| [642.24](642.24%20Pauschaltarif%20%28EWN-Tarif%20P%202003%29.md) | Pauschaltarif (EWN-Tarif P 2003) |  | 2003-03-13 | 2003-03-13 |
+| [642.21](642.21%20Einheitstarif%20f%C3%BCr%20Normalkunden%20%28Preis%20N%202003%2C%20Konditionen%20EWN%29.md) | Einheitstarif für Normalkunden (Preis N 2003) | Konditionen EWN | 2003-03-13 | 2007-01-01 |
+| [642.22](642.22%20Einheitspreis%20f%C3%BCr%20Landwirtschaftsbetriebe%20mit%20Heubel%C3%BCftungsanlagen%20%28Preis%20L%202003%29.md) | Einheitspreis für Landwirtschaftsbetriebe mit Heubelüftungsanlagen (Preis L 2003) |  | 2003-03-13 | 2007-01-01 |
+| [642.23](642.23%20Einheitspreis%20f%C3%BCr%20Grosskunden%20%28Preis%20G%202003%29.md) | Einheitspreis für Grosskunden (Preis G 2003) |  | 2003-03-13 | 2007-01-01 |
+| [642.24](642.24%20Pauschalpreis%20%28Preis%20P%202003%29.md) | Pauschalpreis (Preis P 2003) |  | 2003-03-13 | 2007-01-01 |
 | [642.25](642.25%20Preis%20f%C3%BCr%20Naturstrom-Zertifikate%20RegioMix%20%28Preis%20RegioMix%202004%29.md) | Preis für Naturstrom-Zertifikate "RegioMix" (Preis RegioMix 2004) |  | 2006-11-24 | 2006-11-24 |
 | [642.26](642.26%20Sonderpreis%20R%C3%BCcklieferung%20Entgelt%20f%C3%BCr%20fossil%20produzierte%20%C3%9Cberschussenergie%20von%20unabh%C3%A4ngigen%E2%80%A6%20%28RP2%202006%29.md) | Sonderpreis Rücklieferung Entgelt für fossil produzierte Überschussenergie von unabhängigen Produzenten (RP2 2006) |  | 2006-11-24 | 2006-11-24 |
