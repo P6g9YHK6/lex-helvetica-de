@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2006-08-15 ([AS 2006 1427](https://fedlex.data.admin.ch/eli/oc/2006/242)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2007-01-01 ([AS 2005 5647](https://fedlex.data.admin.ch/eli/oc/2005/774)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282006-601%29.md) | Verordnung vom 29. September 2006 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2006-10-15 | 2006-10-15 ([AS 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Sofortmassnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282005%29.md) | Verordnung vom 21. Oktober 2005 über vorsorgliche Sofortmassnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2005-10-25 | 2005-10-25 ([AS 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank%20%28TVD-Verordnung%29.md) | Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung) |  | 2006-01-01 | 2006-01-01 ([AS 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
