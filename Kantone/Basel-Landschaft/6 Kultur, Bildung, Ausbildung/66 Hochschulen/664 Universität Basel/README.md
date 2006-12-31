@@ -8,6 +8,6 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [664.1](664.1%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Stadt%20und%20Basel-%20Landschaft%E2%80%A6%20%28Universit%C3%A4tsvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Stadt und Basel- Landschaft über die Beteiligung des Kantons Basel- Landschaft an der Universität Basel | Universitätsvertrag | 2001-01-01 | 2001-01-01 |
+| [664.1](664.1%20Vertrag%20zwischen%20den%20Kantonen%20Basel-Landschaft%20und%20Basel-Stadt%E2%80%A6%20%28Universit%C3%A4tsvertrag%29.md) | Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel | Universitätsvertrag | 2001-01-01 | 2007-01-01 |
 | [664.155](664.155%20Stiftungsstatut%20der%20Stiftung%20Volkshochschule%20und%20Senioren-Universit%C3%A4t%20beider%20Basel%20%28VHS%20BB%29.md) | Stiftungsstatut der Stiftung Volkshochschule und Senioren-Universität beider Basel (VHS BB) |  | 2002-09-25 | 2002-09-25 |
 | [664.3](664.3%20Interkantonale%20Universit%C3%A4tsvereinbarung%20%28IUV%29.md) | Interkantonale Universitätsvereinbarung | IUV | 1999-01-01 | 1999-01-01 |
