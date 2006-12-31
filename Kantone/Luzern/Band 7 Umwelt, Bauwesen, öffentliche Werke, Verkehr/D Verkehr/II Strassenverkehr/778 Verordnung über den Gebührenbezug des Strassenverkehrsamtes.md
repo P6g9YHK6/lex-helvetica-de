@@ -3,7 +3,7 @@ canton: "LU"
 nr: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 link: "https://srl.lu.ch/app/de/texts_of_law/778"
-version_date: "2006-05-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2001-10-30"
 in_force_since: "2006-05-01"
@@ -147,14 +147,14 @@ III. Zulassungsgebühren
 
 <sup>1</sup> Die Gebühren betragen für
 
-| a. das Ausstellen eines Lernfahrausweises aller Kategorien (inkl. Gesuchsbearbeitung und Anmeldung zur Prüfung) | Fr.   80.– <sup>18</sup> |
+| a. das Ausstellen eines Lernfahrausweises aller Kategorien (inkl. Gesuchsbearbeitung und Anmeldekarte zur Prüfung) | Fr.   70.– <sup>18</sup> |
 |---|---|
 | b. die Bearbeitung eines Gesuches für den Führerausweis der Spezialkategorien G und M sowie den Schiffsführerausweis | Fr.   20.– |
 | c. das Ausstellen eines Schiffsführerausweises oder eines internationalen Führerausweises | Fr.   50.– |
 | d. den Ersatz eines Lernfahr- oder Schiffsführerausweises infolge Verlusts (Duplikat) oder Änderungen irgendwelcher Art | Fr.   30.– |
-| e. das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK) | Fr.   60.– |
-| f. den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts oder Änderungen irgendwelcher Art | Fr.   40.– |
-| die Umschreibung eines ausländischen | Fr. 100.– |
+| e. das erstmalige Ausstellen eines Führerausweises im Kreditkartenformat (FAK) | Fr.   50.– <sup>18</sup> |
+| f. den Ersatz eines Führerausweises im Kreditkartenformat (FAK) infolge Verlusts oder Änderungen irgendwelcher Art | Fr.   35.– <sup>18</sup> |
+| die Umschreibung eines ausländischen | Fr.   90.– <sup>18</sup> |
 
 Führerausweises
 
@@ -197,16 +197,16 @@ Zulassungsscheins
 
 <sup>1</sup> Die Gebühren für die leihweise Abgabe der Kontrollschilder sowie für Kontrollmarken betragen:
 
-| a. Kontrollschilderpaar Motorfahrzeuge | Fr.    30.– <sup>22</sup> |
+| a. Kontrollschilderpaar Motorfahrzeuge | Fr.    25.– 21a |
 |---|---|
-| b. Einzelkontrollschild, hinteres Schild, Kontrollschilderpaar Schiffe | Fr.    20.– <sup>22</sup> |
-| c. vorderes Kontrollschild | Fr.   15.– |
+| b. Einzelkontrollschild, hinteres Schild, Kontrollschilderpaar Schiffe | Fr.    15.– 21a |
+| c. vorderes Kontrollschild | Fr.   10.– 21a |
 | d. Kontrollschild, Kontrollmarke für Motorfahrrad | Fr.     5.– |
 | e. Vignette für Fahrrad und gleichgestellte Fahrzeuge | Fr.     1.– |
 
 <sup>2</sup> Die Gebühren betragen für
 
-| a. die Ausgabe hinterlegter Kontrollschilder | Fr.   25.– <sup>22</sup> |
+| a. die Ausgabe hinterlegter Kontrollschilder | Fr.   20.– 21a |
 |---|---|
 | b. die Verlängerung der Hinterlegungsdauer um ein Jahr | Fr.   20.– <sup>22</sup> |
 | c. die Rücksendung eines Kontrollschilderpaares an den bisherigen Standortkanton | Fr.   12.– |
@@ -214,7 +214,7 @@ Zulassungsscheins
 | e. die Zustellung der Kontrollschilder per Post | Fr.     8.– |
 | f. den Austausch der Kontrollschilder per Post | Fr.   12.– <sup>23</sup> |
 
-<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986 <sup>24</sup>    beträgt 70 Franken. Sie wird nicht erhoben bei der Übertragung von Kontrollschildern infolge Erbgangs oder Geschäftsübernahme beziehungsweise Namensänderung von Firmen, sofern das Fahrzeug dasselbe bleibt. <sup>23</sup>
+<sup>3</sup> Die Gebühr für die Übertragung von Kontrollschildern mit weissem Grund und schwarzer Schrift auf einen anderen Halter oder eine andere Halterin im Rahmen von § 16c Absatz 2 der Strassenverkehrsverordnung vom 9. Dezember 1986 <sup>24</sup>    beträgt 70 Franken. Sie wird nicht erhoben bei der Übertragung von Kontrollschildern infolge Geschäftsübernahme beziehungsweise Namensänderung von Firmen bei gleichbleibender Kombination Fahrzeug–Kontrollschildnummer sowie infolge Erbgangs. <sup>21a</sup>
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. <sup>22</sup>
 
@@ -256,7 +256,7 @@ IV. Bewilligungen
 
 ## § 22 <sup>29</sup> Sonderbewilligungen <a id="art-22"></a>
 
-Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für Ausnahmefahrzeuge, für Ausnahmetransporte und von werkinternem Verkehr auf öffentlichen Strassen sowie für die Erneuerung von Bewilligungen dieser Art beträgt 60 bis 500 Franken.
+Die Gebühr für die Behandlung eines Gesuchs um die Bewilligung für Sonntags- und Nachtfahrten, für Ausnahmefahrzeuge, für Ausnahmetransporte und für werkinternen Verkehr auf öffentlichen Strassen sowie für die Erneuerung einer solchen Bewilligung beträgt 50 bis 500 Franken.
 
 ## § 23 Selbstabnahmebewilligung <a id="art-23"></a>
 
@@ -291,21 +291,20 @@ Die Gebühren betragen für
 
 Die Gebühren betragen für
 
-| a. die Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen | Fr. 50.– <sup>34</sup> |
+| a. die Bewilligung zur Ausbildung von Lastwagenführer-Lehrlingen | Fr.   50.– <sup>34</sup> |
 |---|---|
-| b. die Ausbildungsbescheinigung zum Einsatz im grenzüberschreitenden Güterverkehr | Fr. 50.– <sup>34</sup> |
-| c. die Erteilung einer generellen Ersatzfahrzeugbewilligung | Fr. 50.– <sup>34</sup> |
-| d. die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder | Fr. 20.– <sup>34</sup> |
-| e. die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen | Fr. 20.– <sup>34</sup> |
+| b. die Ausbildungsbescheinigung zum Einsatz im grenzüberschreitenden Güterverkehr | Fr.   50.– <sup>34</sup> |
+| c. die Erteilung einer generellen Ersatzfahrzeugbewilligung | Fr.   50.– <sup>34</sup> |
+| d. die Erteilung einer Bewilligung für die Belassung ausserkantonaler Kontrollschilder | Fr.   20.– <sup>34</sup> |
+| e. die Bewilligung zur Verwendung von Lautsprechern an Motorfahrzeugen | Fr.   20.– <sup>34</sup> |
 | f. die Bewilligung zur Eröffnung einer Fahrschule (Art. 55 Abs. 2 VZV) | Fr. 100.– <sup>34</sup> |
-| g. die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung | Fr. 50.– <sup>34</sup> |
-| h. | die Kontrolle der Fahrschulen und des |
-| Verkehrskundeunterrichts | 130.– <sup>35</sup> |
-| i. die Kontrolle der praktischen Grundschulung bei den Motorrädern | 260.– <sup>35</sup> |
+| g. die Behandlung eines Gesuchs um Steuererlass oder Steuerermässigung | Fr.   50.– |
+| h. die Kontrolle der Fahrschulen und des Verkehrskundeunterrichts | Fr. 130.– <sup>35</sup> |
+| i. die Kontrolle der praktischen Grundschulung bei den Motorrädern | Fr. 260.– <sup>35</sup> |
 | j. die Erteilung oder Änderung der Bewilligung zum Einbau von Fahrt- und Restwegschreibern sowie von Geschwindigkeitsbegrenzungseinrichtungen | Fr. 20.– bis Fr. 400.– <sup>35</sup> |
-| k. die Abgabe der Parkkarte für behinderte Personen und Organisationen, die gehbehinderte Personen befördern | Fr. 25.– 35a |
-| l. die Jahresbewilligung für die Parkierungserleichterung für Ärztinnen und Ärzte im Notfalldienst | Fr. 25.– 35a |
-| m. die Bescheinigung zur Befreiung von der Gurtentragpflicht | Fr. 25.– 35a |
+| k. die Abgabe der Parkkarte für behinderte Personen und Organisationen, die gehbehinderte Personen befördern | Fr.   25.– 35a |
+| l. die Jahresbewilligung für die Parkierungserleichterung für Ärztinnen und Ärzte im Notfalldienst | Fr.   25.– 35a |
+| m. die Bescheinigung zur Befreiung von der Gurtentragpflicht | Fr.   25.– 35a |
 
 V. Weitere Gebühren
 
@@ -341,4 +340,93 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Anton Schwingruber
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * G 2001 369
+
+1 SRL Nr. 776
+
+2 SR 747.201
+
+3 SRL Nr. 788a
+
+4 SRL Nr. 680
+
+5 SRL Nr. 40
+
+6 SRL Nr. 681. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+7 SRL Nr. 680
+
+8 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+
+9 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 444).
+
+10 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+11 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+
+12 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+
+13 Eingefügt durch Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+
+14 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+15 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+
+16 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+
+17 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+18 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+
+19 Fassung gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27).
+
+20 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+
+21 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+21a Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+
+22 Fassung gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 481).
+
+23 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+24 SRL Nr. 777
+
+25 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+26 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583). 27 Gemäss Änderung vom 2. Dezember 2005, in Kraft seit dem 1. Januar 2006, wurde der Unterabsatz b neu gefasst und der Absatz 2 aufgehoben (G 2005 481).
+
+28  Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (SR 741.51). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+29 Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 356).
+
+30 Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurde der Absatz 1c eingefügt und der Absatz 2 neu gefasst.
+
+31 Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 425).
+
+32 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+33 Binnenschifffahrtsverordnung vom 8. November 1978 (SR 747.201.1)
+
+34 Gemäss Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 27), wurde Unterabsatz a neu gefasst und ein neuer Unterabsatz b eingefügt. Die bisherigen Unterabsätze b–h wurden zu den Unterabsätzen c–i.
+
+35 Gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583), wurden die Unterabsätze h und i neu gefasst und der Unterabsatz j eingefügt.
+
+35a Eingefügt durch Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 2006 56).
+
+36 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 583).
+
+37 G 1989 358 (SRL Nr. 778)
+
+38 G 1989 367 (SRL Nr. 791) Tabelle der Änderungen der Verordnung über den Gebührenbezug des Strassenverkehrsamtes vom 30. Oktober 2001 (G 2001 369)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 21. 2. 03 | — | G 2003 27 | §§ 5, 9, 14, 17–19, 22, 24, 26 | geändert |
+| 2.  Änderung | 16. 12. 03 | — | G 2003 425 | § 24 | geändert |
+| 3.  Änderung | 16. 12. 03 | — | G 2003 444 | §§ 6, 8, 14 | geändert |
+| 4.  Änderung | 7. 12. 04 | — | G 2004 583 | §§ 8, 10, 17–23, 25–27 | geändert |
+| 5.  Änderung | 2. 12. 05 | — | G 2005 481 | §§ 8, 9, 14, 17–19, 21 | geändert |
+| 6.  Änderung | 4. 4. 06 | — | G 2006 56 | § 26 | geändert |
+| 7.  Änderung | 28. 11. 06 | — | G 2006 356 | §§ 17, 19, 22 | geändert |

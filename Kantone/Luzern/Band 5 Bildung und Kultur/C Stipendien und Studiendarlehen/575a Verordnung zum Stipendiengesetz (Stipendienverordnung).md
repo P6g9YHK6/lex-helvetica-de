@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Stipendiengesetz"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2003-08-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -17,7 +17,7 @@ vom 25. März 2003<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5 Absatz 3, 6 Absatz 2, 11, 14, 20 Absatz 2 und 21 Absatz 5 des Stipendiengesetzes vom 9. September 2002 <sup>1</sup>  ,
+gestützt auf die §§ 5 Absatz 3, 6 Absatz 2, 11, 14, 20 Absatz 2 und 21 Absatz 5 des Stipendiengesetzes vom 9. September 2002 <sup>1</sup>   ,
 
 auf Antrag des Bildungsdepartementes,
 
@@ -76,23 +76,27 @@ Für die erste Ausbildung auf der Tertiärstufe und die zweite Ausbildung auf de
 | a. minderjährige Personen | Fr. 10 000.– |
 |---|---|
 | b. volljährige Personen | Fr. 13 000.– |
-| c. verheiratete Personen | Fr. 18 000.– |
-| d. verheiratete Personen, wenn beide Ehegatten Ausbildungsbeiträge beziehen | Fr. 13 000.– |
+| c. verheiratete oder in eingetragener Partnerschaft lebende Personen | Fr. 18 000.– 1a |
+| d. verheiratete oder in eingetragener Partnerschaft lebende Personen, wenn beide Ehegatten oder Partner Ausbildungsbeiträge beziehen | Fr. 13 000.– 1a |
 
 <sup>2</sup> Die jährlichen Höchstansätze erhöhen sich bei gesuchstellenden Personen, die gegenüber Kindern unterhaltspflichtig sind, um 3000 Franken pro Kind.
 
 <sup>3</sup> Die Höchstansätze für Stipendien können erhöht werden bei
 
-| a. besonders hohen Schulgeldern um höchstens | Fr.   5 000.– |
+| a. | besonders hohen Schulgeldern | Fr.   5 000.– |
+|---|---|---|
+
+um höchstens
+
+| einem Studium im Ausland um höchstens | Fr.   5 000.– |
 |---|---|
-| b. einem Studium im Ausland um höchstens | Fr.   5 000.– |
 | c. Weiterbildungen sowie Umschulungen um höchstens | Fr.   8 000.– |
 
 <sup>4</sup> Der Höchstansatz für Darlehen soll in der Regel 20000 Franken pro Jahr nicht überschreiten. Für die gesamte Ausbildung können höchstens Darlehen im Betrag von 100000 Franken gewährt werden.
 
 <sup>5</sup> Ausbildungsbeiträge werden nur gewährt, wenn der zu deckende Fehlbetrag pro Jahr mindestens 500 Franken beträgt. Resultiert bei der Berechnung eines Darlehens ein Betrag unter 1000 Franken pro Jahr, wird er als Stipendium ausbezahlt.
 
-<sup>6</sup> Vorbehalten bleiben abweichende Bestimmungen in anderen Erlassen im Sinn von § 4 Absatz 3 des Stipendiengesetzes vom 9. September 2002 <sup>2</sup>  .
+<sup>6</sup> Vorbehalten bleiben abweichende Bestimmungen in anderen Erlassen im Sinn von § 4 Absatz 3 des Stipendiengesetzes vom 9. September 2002 <sup>2</sup>   .
 
 <sup>7</sup> In begründeten Fällen können die Höchstansätze gemäss den Absätzen 1, 2 und 4 um höchstens ein Drittel überschritten werden.
 
@@ -110,17 +114,10 @@ III. Bemessung der Ausbildungsbeiträge
 
 <sup>1</sup> Pro Jahr werden als Ausbildungskosten anerkannt
 
-| a. | die effektiven Schulgelder und Gebühren | Fr.   9 000.– |
-|---|---|---|
-
-bis höchstens
-
-| b. | die durchschnittlichen Kosten für Schulmaterial | Fr.   2 500.– |
-|---|---|---|
-
-und Lehrmittel, Exkursionen usw.                                                 bis höchstens
-
-- c. die Kosten für den günstigsten Fahrausweis für die Benützung eines öffentlichen Verkehrsmittels zwischen Wohn- und Ausbildungsort.
+| a. die effektiven Schulgelder und Gebühren bis höchstens | Fr.   9 000.– |
+|---|---|
+| b. die durchschnittlichen Kosten für Schulmaterial und Lehrmittel, Exkursionen usw.                                                 bis höchstens | Fr.   2 500.– |
+| c. die Kosten für den günstigsten Fahrausweis für die Benützung eines öffentlichen Verkehrsmittels zwischen Wohn- und Ausbildungsort. |  |
 
 <sup>2</sup> Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Ausbildungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
 
@@ -140,7 +137,7 @@ und Lehrmittel, Exkursionen usw.                                                
 | e. Gesundheitskosten, einschliesslich Kranken- und Unfallversicherungsprämien | Fr.   1 400.– |
 | f. Taschengeld –   bis 18-jährig –   ab 18-jährig | Fr.      720.– Fr.   1 200.– |
 | g. den Unterhalt jedes Kindes, für das die gesuchstellende Person unterhaltspflichtig ist | Fr.   6 200.– |
-| h. den Unterhalt des nicht gesuchstellenden Ehegatten | Fr.   8 300.– |
+| h. den Unterhalt des nicht gesuchstellenden Ehegatten oder eingetragenen Partners | Fr.   8 300.– 2a |
 | i. den alleinerziehenden Elternteil, solange die ordentliche Unterstützungspflicht andauert | Fr.   7 000.– |
 
 <sup>2</sup> Lebt die gesuchstellende Person bei einem alleinerziehenden Elternteil, wird der Betrag gemäss Absatz 1a im Rahmen der ersten Ausbildung auch auf der Sekundarstufe II anerkannt.
@@ -161,7 +158,7 @@ a.    der Ausbildungsort vom Wohnort der Eltern der gesuchstellenden Person mit 
 
 b.   die gesuchstellende Person nach Abschluss der ersten Ausbildung während mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell elternunabhängig war,
 
-c.    die gesuchstellende Person verheiratet ist,
+c.    die gesuchstellende Person verheiratet ist oder in eingetragener Partnerschaft lebt, <sup>2b</sup>
 
 d.   gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen,
 
@@ -182,10 +179,7 @@ f.    die gesuchstellende Person eine Ausbildung mit obligatorischem Internatsau
 | a. | während der ersten Ausbildung auf der | Fr.      600.– |
 |---|---|---|
 
-Sekundarstufe II
-
-| b. | während der übrigen Ausbildungen | Fr.   3 500.– |
-|---|---|---|
+Sekundarstufe II während der übrigen Ausbildungen Fr.   3 500.–
 
 <sup>5</sup> Aus besonderen Gründen, die ein Erwerbseinkommen verhindern, kann auf die Anrechnung eines Eigenerwerbs ganz oder teilweise verzichtet werden. Ist bei Teilzeitausbildungen eine angemessene Erwerbstätigkeit, insbesondere wegen familiärer Verpflichtungen, nicht möglich, können höchstens die Ausbildungskosten gemäss § 8 als Ausbildungsbeiträge gewährt werden.
 
@@ -217,11 +211,11 @@ Sekundarstufe II
 
 Die steuerrechtlich bedingten Vorteile beim Vermögen, die sich für Eigentümerinnen und Eigentümer von dauernd selbst bewohnten Liegenschaften ergeben, werden ausgeglichen. Als massgebender Vermögenswert gilt bei Liegenschaften im Kanton der Katasterwert, bei Liegenschaften ausserhalb des Kantons der für die interkantonale Steuerausscheidung massgebende Repartitionswert.
 
-## § 15 Anrechenbarer Ehegattenbeitrag <a id="art-15"></a>
+## § 15 <sup>2c</sup> Anrechenbarer Ehegatten- oder Partnerbeitrag <a id="art-15"></a>
 
-<sup>1</sup> Ist die gesuchstellende Person verheiratet, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des Ehegatten als Ehegattenbeitrag angerechnet.
+<sup>1</sup> Ist die gesuchstellende Person verheiratet oder lebt sie in eingetragener Partnerschaft, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des Ehegatten oder des Partners als Ehegattenbeitrag angerechnet.
 
-<sup>2</sup> Geht der Ehegatte keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar.
+<sup>2</sup> Geht der Ehegatte oder der eingetragene Partner keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar.
 
 IV. Verfahren
 
@@ -239,17 +233,15 @@ IV. Verfahren
 
 <sup>2</sup> Die Beiträge werden der gesuchstellenden Person in der Regel jährlich und nur in der Schweiz ausbezahlt.
 
-<sup>3</sup> Für Ausbildungen, die im Zeitpunkt der Gesuchseinreichung bereits abgeschlossen sind, werden keine Ausbildungsbeiträge gewährt.
-
-V. Schlussbestimmungen
+<sup>3</sup> Für Ausbildungen, die im Zeitpunkt der Gesuchseinreichung bereits abgeschlossen sind, werden keine Ausbildungsbeiträge gewährt. V. Schlussbestimmungen
 
 ## § 18 Aufhebung von Erlassen <a id="art-18"></a>
 
 Folgende Erlasse werden aufgehoben:
 
-a.    Verordnung zum Stipendiengesetz vom 4. September 1992 <sup>3</sup>  ,
+a.    Verordnung zum Stipendiengesetz vom 4. September 1992 <sup>3</sup>   ,
 
-b.   Verordnung über Ausbildungsbeiträge für Berufsschul- und Reallehrpersonen vom 9. September 1994 <sup>4</sup>  .
+b.   Verordnung über Ausbildungsbeiträge für Berufsschul- und Reallehrpersonen vom 9. September 1994 <sup>4</sup>   .
 
 ## § 19 Inkrafttreten <a id="art-19"></a>
 
@@ -261,4 +253,38 @@ Im Namen des Regierungsrates
 
 Schultheiss: Margrit Fischer-Willimann
 
-Staatsschreiber: Viktor Baumeler
+Staatsschreiber: Viktor Baumeler * G 2003 46
+
+1 G 2002 501 (SRL Nr. 575)
+
+1a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2 SRL Nr. 575
+
+2a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2c Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+3 G 1992 285 (SRL Nr. 575a)
+
+4 G 1994 217 (SRL Nr. 575b) Anhang
+
+Tabelle für Elternbeiträge gemäss § 13 Absatz 1
+
+Anrechenbares Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht
+
+Einkommen Anrechenbarer Elternbeitrag insgesamt bei:
+
+| und Vermögen 30 000 32 000 34 000 36 000 38 000 40 000 42 000 44 000 46 000 48 000 50 000 52 000 54 000 56 000 58 000 60 000 62 000 64 000 66 000 68 000 70 000 72 000 74 000 76 000 78 000 80 000 82 000 84 000 86 000 88 000 90 000 92 000 94 000 96 000 98 000 100 000 102 000 104 000 106 000 108 000 110 000 112 000 114 000 116 000 118 000 120 000 122 000 124 000 126 000 128 000 130 000 132 000 134 000 136 000 138 000 140 000 142 000 144 000 146 000 148 000 150 000 | 1 Kind 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 | 2 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 | 3 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 63 800 65 800 67 800 | 4 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 | 5 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 | 6 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 47 800 49 400 51 000 | 7 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 43 000 44 600 46 200 | 8 Kinder 400 800 1 200 1 700 2 200 2 700 3 200 4 000 4 800 5 600 6 400 7 200 8 000 9 000 10 000 11 000 12 000 13 000 14 000 15 000 16 000 17 000 18 200 19 400 20 600 21 800 23 000 24 200 25 400 26 600 27 800 29 000 30 400 31 800 33 200 34 600 36 000 37 400 38 800 40 200 41 600 |
+|---|---|---|---|---|---|---|---|---|
+| Anrechenbares | Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht |  |  |  |  |  |  |  |
+| Einkommen und Vermögen 152 000 154 000 156 000 158 000 160 000 162 000 164 000 166 000 168 000 170 000 172 000 174 000 176 000 178 000 180 000 182 000 184 000 186 000 188 000 190 000 192 000 194 000 196 000 198 000 200 000 | Anrechenbarer Elternbeitrag insgesamt bei: 1 Kind 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 101 800 103 800 105 800 107 800 109 800 111 800 113 800 115 800 117 800 119 800 121 800 123 800 125 800 127 800 | 2 Kinder 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 101 800 103 800 105 800 107 800 109 800 111 800 113 800 115 800 117 800 119 800 121 800 123 800 | 3 Kinder 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 101 800 103 800 105 800 107 800 109 800 111 800 113 800 115 800 117 800 | 4 Kinder 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 101 800 103 800 105 800 107 800 109 800 111 800 | 5 Kinder 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 101 800 103 800 105 800 | 6 Kinder 52 600 54 600 55 800 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 95 800 97 800 99 800 | 7 Kinder 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 89 800 91 800 93 800 | 8 Kinder 43 000 44 600 46 200 47 800 49 400 51 000 52 600 54 200 55 800 57 800 59 800 61 800 63 800 65 800 67 800 69 800 71 800 73 800 75 800 77 800 79 800 81 800 83 800 85 800 87 800 |
+
+Tabelle der Änderungen der Verordnung zum Stipendiengesetz vom 25. März 2003 (G 2003 46)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Änderung 1. 12. 06 | — | G 2006 377 §§ 6, 9, 10, 15 | geändert |
