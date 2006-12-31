@@ -2,10 +2,11 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 1](https://img.shields.io/badge/Erlasse-1-A3261F)
+![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [730.100](730.100%20Beitritt%20des%20Kantons%20Graub%C3%BCnden%20zur%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%E2%80%A6.md) | Beitritt des Kantons Graubünden zur Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005 |  | 2006-08-29 | 2006-08-29 |
+| [730.210](730.210%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20den%20interkommunalen%20Finanzausgleich%20%28VVzFAG%29.md) | Vollziehungsverordnung zum Gesetz über den interkommunalen Finanzausgleich | VVzFAG | 2007-01-01 | 2007-01-01 |
