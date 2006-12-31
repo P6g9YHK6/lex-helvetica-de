@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [941.20](941.20%20Bundesgesetz%20%C3%BCber%20das%20Messwesen%20%281977%29.md) | Bundesgesetz vom 9. Juni 1977 über das Messwesen |  | 1978-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [941.201](941.201%20Verordnung%20des%20EJPD%20%C3%BCber%20L%C3%A4ngenmessmittel%20%28LMmV%29.md) | Verordnung des EJPD vom 19. März 2006 über Längenmessmittel (LMmV) | LMmV | 2006-10-30 | 2006-10-30 ([AS 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.210](941.210%20Messmittelverordnung%20%28MessMV%29.md) | Messmittelverordnung vom 15. Februar 2006 (MessMV) | MessMV | 2006-10-30 | 2006-10-30 ([AS 2006 1453](https://fedlex.data.admin.ch/eli/oc/2006/245)) |
 | [941.211](941.211%20Verordnung%20des%20EJPD%20%C3%BCber%20Raummasse.md) | Verordnung des EJPD vom 19. März 2006 über Raummasse |  | 2006-10-30 | 2006-10-30 ([AS 2006 1525](https://fedlex.data.admin.ch/eli/oc/2006/246)) |
