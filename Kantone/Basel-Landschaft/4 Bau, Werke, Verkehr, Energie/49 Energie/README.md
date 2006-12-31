@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2004-03-01 |
+| [490](490%20Energiegesetz%20%28EnG%20BL%29.md) | Energiegesetz | EnG BL | 2004-03-01 | 2007-01-01 |
 | [490.10](490.10%20Verordnung%20%C3%BCber%20F%C3%B6rderungsbeitr%C3%A4ge%20nach%20dem%20Energiegesetz%20%28EnFV%20BL%29.md) | Verordnung über Förderungsbeiträge nach dem Energiegesetz | EnFV BL | 2002-01-01 | 2002-01-01 |
 | [490.11](490.11%20Verordnung%20%C3%BCber%20die%20rationelle%20Energienutzung%20%28EnGV%29.md) | Verordnung über die rationelle Energienutzung | EnGV | 2005-07-01 | 2005-07-01 |
 | [490.12](490.12%20Verordnung%20%C3%BCber%20die%20kostendeckende%20Verg%C3%BCtung%20von%20Elektrizit%C3%A4t%20aus%20erneuerbaren%20Energien.md) | Verordnung über die kostendeckende Vergütung von Elektrizität aus erneuerbaren Energien |  | 2005-07-01 | 2005-07-01 |

@@ -8,9 +8,9 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
+| [540](540%20Gastgewerbegesetz.md) | Gastgewerbegesetz |  | 2004-01-01 | 2007-01-01 |
 | [540.11](540.11%20Verordnung%20zum%20Gastgewerbegesetz.md) | Verordnung zum Gastgewerbegesetz |  | 2004-01-01 | 2004-01-01 |
-| [540.12](540.12%20Verordnung%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20gleichwertige%20Nachweise%20zur%20F%C3%BChrung%20eines%E2%80%A6.md) | Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes |  | 2006-05-01 | 2006-05-01 |
+| [540.12](540.12%20Verordnung%20%C3%BCber%20den%20F%C3%A4higkeitsausweis%20und%20gleichwertige%20Nachweise%20zur%20F%C3%BChrung%20eines%E2%80%A6.md) | Verordnung über den Fähigkeitsausweis und gleichwertige Nachweise zur Führung eines gastwirtschaftlichen Betriebes |  | 2006-05-01 | 2007-01-01 |
 | [541](541%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%E2%80%A6%20%28KMU%2C%20KMU-Entlastungsgesetz%29.md) | Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) | KMU-Entlastungsgesetz | 2005-06-06 | 2005-06-06 |
 | [541.11](541.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Reduktion%20der%20Regelungsdichte%20und%20den%20Abbau%20der%20administrativen%E2%80%A6%20%28KMU%29.md) | Verordnung zum Gesetz über die Reduktion der Regelungsdichte und den Abbau der administrativen Belastung für die kleinen und mittleren Unternehmen (KMU) |  | 2006-10-01 | 2006-10-01 |
 | [542.31](542.31%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20das%20Gewerbe%20der%20Reisenden.md) | Verordnung zum Bundesgesetz über das Gewerbe der Reisenden |  | 2003-01-01 | 2003-01-01 |
@@ -20,13 +20,13 @@
 | [543.2](543.2%20Landratsbeschluss%20betreffend%20die%20Genehmigung%20und%20den%20Vollzug%20der%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Landratsbeschluss betreffend die Genehmigung und den Vollzug der Interkantonalen Vereinbarung vom 26. Mai 1937 betreffend die gemeinsame Durchführung von Lotterien |  | 1985-07-01 | 1985-07-01 |
 | [543.3](543.3%20Interkantonale%20Vereinbarung%20betreffend%20die%20gemeinsame%20Durchf%C3%BChrung%20von%20Lotterien%20%28IKV%202020%29.md) | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien | IKV 2020 | 1984-05-10 | 1984-05-10 |
 | [543.4](543.4%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Aufsicht%20sowie%20die%20Bewilligung%20und%20Ertragsverwendung%E2%80%A6%20%28IVLW%29.md) | Interkantonale Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten | IVLW | 2006-07-01 | 2006-07-01 |
-| [544](544%20Gesetz%20%C3%BCber%20Spielautomaten%2C%20Spiellokale%20und%20Spielbanken.md) | Gesetz über Spielautomaten, Spiellokale und Spielbanken |  | 2001-01-01 | 2001-01-01 |
+| [544](544%20Gesetz%20%C3%BCber%20Spielautomaten%2C%20Spiellokale%20und%20Spielbanken.md) | Gesetz über Spielautomaten, Spiellokale und Spielbanken |  | 2001-01-01 | 2007-01-01 |
 | [544.11](544.11%20Verordnung%20%C3%BCber%20Spielautomaten.md) | Verordnung über Spielautomaten |  | 2004-04-01 | 2004-04-01 |
-| [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 1980-07-01 |
+| [545](545%20Filmgesetz.md) | Filmgesetz |  | 1980-07-01 | 2007-01-01 |
 | [545.11](545.11%20Regierungsratsverordnung%20zum%20Filmgesetz.md) | Regierungsratsverordnung zum Filmgesetz |  | 1980-09-01 | 1980-09-01 |
 | [545.91](545.91%20Vereinbarung%20%C3%BCber%20den%20gemeinsamen%20Fachausschuss%20f%C3%BCr%20Film%2C%20Video%20und%20Photographie.md) | Vereinbarung über den gemeinsamen Fachausschuss für Film, Video und Photographie |  | 1987-11-24 | 1987-11-24 |
 | [546.1](546.1%20Verordnung%20%C3%BCber%20den%20Betrieb%20von%20Taxis%20im%20Kanton%20Basel-Landschaft.md) | Verordnung über den Betrieb von Taxis im Kanton Basel-Landschaft |  | 1978-01-01 | 1978-01-01 |
 | [546.111](546.111%20Reglement%20%C3%BCber%20die%20Kennzeichnung%20der%20Taxis.md) | Reglement über die Kennzeichnung der Taxis |  | 1976-04-01 | 1976-04-01 |
 | [546.112](546.112%20Taxi-Tarifordnung.md) | Taxi-Tarifordnung |  | 2001-09-01 | 2006-01-01 |
-| [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz, RTG | 2005-01-31 | 2005-01-31 |
+| [547](547%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage%20%28Ruhetagsgesetz%2C%20RTG%29.md) | Gesetz über die öffentlichen Ruhetage | Ruhetagsgesetz, RTG | 2005-01-31 | 2007-01-01 |
 | [547.1](547.1%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20%C3%B6ffentlichen%20Ruhetage.md) | Verordnung zum Gesetz über die öffentlichen Ruhetage |  | 1979-01-01 | 1979-01-01 |

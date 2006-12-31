@@ -4,12 +4,34 @@ nr: "490"
 title: "Energiegesetz"
 short: "EnG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/490"
-version_date: "2004-03-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2016-06-16"
 in_force_since: "2004-03-01"
 source_format: "pdf"
 ---
+
+\> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Erlasstitel Energiegesetz
+
+SGS-Nr. 490
+
+GS-Nr. 30.585
+
+Erlassdatum 4. Februar 1991 (Landratsprotokoll nicht elektronisch)
+
+In Kraft seit 1. Januar 1992
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2005 | 35.1085 | 01.01.2007 | LRV 2004-236 |
+| 19.06.2003 | 34.1343 | 01.03.2004 | LRV 2002-214 |
+| 11.06.1998 | 33.495 | 01.01.1999 | LRV 1997-045 |
 
 1
 
@@ -19,14 +41,23 @@ Vom 4. Februar 1991[^preamble-1]
 
 GS 30.585
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 115 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-2], beschliesst:
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 115 der Verfassung
+
+<sup>2</sup> des Kantons Basel-Landschaft vom 17. Mai 1984 , beschliesst:
 
 [^preamble-1]: In der Volksabstimmung vom 2. Juni 1991 angenommen.
-[^preamble-2]: GS 29.276
 
 ## § 1 Zweck <a id="art-1"></a>
 
-Dieses Gesetz will, dass a. die sichere, umweltgerechte, breit gefächerte und volkswirtschaftlich optimale Versorgung mit Energie gefördert wird; b. Energie sparsam, rationell und umweltschonend verwendet wird; c. nicht erneuerbare Energie möglichst durch erneuerbare Energie ersetzt wird; d. die Abhängigkeit von importierter Energie vermindert wird.
+Dieses Gesetz will, dass
+
+a. die sichere, umweltgerechte, breit gefächerte und volkswirtschaftlich optimale Versorgung mit Energie gefördert wird;
+
+b. Energie sparsam, rationell und umweltschonend verwendet wird;
+
+c. nicht erneuerbare Energie möglichst durch erneuerbare Energie ersetzt wird;
+
+d. die Abhängigkeit von importierter Energie vermindert wird.
 
 ## A. Energiesparvorschriften
 
@@ -42,9 +73,11 @@ Dieses Gesetz will, dass a. die sichere, umweltgerechte, breit gefächerte und v
 
 ### § 3 Verbrauchsabhängige Heizkostenabrechnung <a id="art-3"></a>
 
-<sup>1</sup> In zentral beheizten Gebäuden müssen die Heizkosten zum überwiegenden Teil 2
+<sup>1</sup> In zentral beheizten Gebäuden müssen die Heizkosten zum überwiegenden Teil nach dem tatsächlichen Verbrauch auf die einzelnen Bezüger und Bezügerinnen verteilt werden, wenn 2
 
-nach dem tatsächlichen Verbrauch auf die einzelnen Bezüger und Bezügerinnen verteilt werden, wenn a. mehr als 5 Heizwärmebezüger oder -bezügerinnen vorhanden sind oder b. mehr als 1 Heizwärmebezüger oder -bezügerin vorhanden ist und insgesamt mehr als 1000 m[^art_3-1] Bodenfläche beheizt werden.
+a. mehr als 5 Heizwärmebezüger oder -bezügerinnen vorhanden sind oder
+
+b. mehr als 1 Heizwärmebezüger oder -bezügerin vorhanden ist und insgesamt mehr als 1000 m[^art_3-1] Bodenfläche beheizt werden.
 
 <sup>2</sup> Die Gebäudeeigentümer und -eigentümerinnen müssen die notwendigen Einrichtungen zur individuellen Raumtemperaturregulierung und Heizkostenabrechnung installieren und unterhalten.
 
@@ -62,7 +95,11 @@ nach dem tatsächlichen Verbrauch auf die einzelnen Bezüger und Bezügerinnen v
 
 ### § 5 Verbrauchsabhängige Energiekostenabrechnung für Geräte, Apparate und Anlagen <a id="art-5"></a>
 
-Der Regierungsrat kann vorschreiben, dass, soweit der Aufwand verhältnismässig ist, a. Einrichtungen zur Ermittlung des Energieverbrauchs von Geräten, Apparaten und Anlagen installiert werden; b. die Energiekosten der betreffenden Geräte, Apparate und Anlagen auf die einzelnen Nutzniessenden verteilt werden.
+Der Regierungsrat kann vorschreiben, dass, soweit der Aufwand verhältnismässig ist,
+
+a. Einrichtungen zur Ermittlung des Energieverbrauchs von Geräten, Apparaten und Anlagen installiert werden;
+
+b. die Energiekosten der betreffenden Geräte, Apparate und Anlagen auf die einzelnen Nutzniessenden verteilt werden.
 
 ### § 6 Wärmeverlust durch Abgase <a id="art-6"></a>
 
@@ -74,19 +111,33 @@ Der Regierungsrat kann vorschreiben, dass, soweit der Aufwand verhältnismässig
 
 <sup>4</sup> Er legt die höchstzulässigen Wärmeverluste sowie die Anforderungen an die Messinstrumente und an die Ausbildung für die Feuerungskontrolle fest. Er regelt die Prüf-, Mess- und Berechnungsverfahren.
 
-<sup>5</sup> Die Kontrollinstanzen verfügen die notwendigen Massnahmen und sorgen für deren Vollzug. 3
+<sup>5</sup> Die Kontrollinstanzen verfügen die notwendigen Massnahmen und sorgen für deren Vollzug.
 
 ### § 7 Kühlung der Luft <a id="art-7"></a>
 
-<sup>1</sup> Für Erstellung und Ersatz von Klimaanlagen sowie von Lüftungsanlagen, die für die Kühlung der Luft Kältemaschinen enthalten, ist eine Bewilligung der kantonalen Behörde nötig, wenn die thermische Kälteleistung pro Gebäude über 50 kw liegt.
+Für Erstellung und Ersatz von Klimaanlagen sowie von Lüftungsanlagen, die für 3
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn a. das Gebäude von seinem Konzept, dem Verwendungszweck oder dem Standort her auf eine solche Anlage angewiesen ist (Bedarfsnachweis) und b. die vorgesehene Anlage dem Stand der Energietechnik entspricht (energietechnischer Nachweis).
+die Kühlung der Luft Kältemaschinen enthalten, ist eine Bewilligung der kantonalen Behörde nötig, wenn die thermische Kälteleistung pro Gebäude über 50 kw liegt.
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn
+
+a. das Gebäude von seinem Konzept, dem Verwendungszweck oder dem Standort her auf eine solche Anlage angewiesen ist (Bedarfsnachweis) und
+
+b. die vorgesehene Anlage dem Stand der Energietechnik entspricht (energietechnischer Nachweis).
 
 ### § 8 Ortsfeste Elektroraumheizungen <a id="art-8"></a>
 
 <sup>1</sup> Für Erstellung und Ersatz ortsfester elektrischer Widerstandsheizungen ab 2,5 kW Anschlussleistung pro Bezüger oder Bezügerin ist eine Bewilligung der kantonalen Behörde nötig.
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn a. keine Anschlussmöglichkeit an Gas oder Fernwärme besteht; b. der Einsatz einer elektrisch betriebenen Wärmepumpe nicht möglich oder unverhältnismässig ist; c. der Wärmeschutz des Gebäudes dem Stand der Technik entspricht und d. das Elektrizitätsverteilwerk die erforderliche Elektrizität liefern kann.
+<sup>2</sup> Die Bewilligung wird erteilt, wenn
+
+a. keine Anschlussmöglichkeit an Gas oder Fernwärme besteht;
+
+b. der Einsatz einer elektrisch betriebenen Wärmepumpe nicht möglich oder unverhältnismässig ist;
+
+c. der Wärmeschutz des Gebäudes dem Stand der Technik entspricht und
+
+d. das Elektrizitätsverteilwerk die erforderliche Elektrizität liefern kann.
 
 <sup>3</sup> Liegen besondere Gründe vor, so kann die kantonale Behörde elektrische Widerstandsheizungen auch bewilligen, wenn die Voraussetzungen nach Absatz 2 nicht vollständig erfüllt sind.
 
@@ -104,11 +155,9 @@ Bei der Erstellung und Erneuerung von Anlagen zur Erzeugung von Prozessenergie i
 
 ### § 11 Wärmenutzung aus Boden und Wasser <a id="art-11"></a>
 
-<sup>1</sup> Für die Wärmenutzung aus dem Boden ist eine Bewilligung der kantonalen Be- 4
+<sup>1</sup> Für die Wärmenutzung aus dem Boden ist eine Bewilligung der kantonalen Behörde nötig.
 
-hörde nötig.
-
-<sup>2</sup> Für die Wärmenutzung aus Oberflächengewässern und Grundwasser ist eine Konzession bzw. eine Bewilligung nach den Bestimmungen über den Wasserbau und die Nutzung der Gewässer bzw. über die Nutzung und den Schutz des Grundwassers nötig.
+Für die Wärmenutzung aus Oberflächengewässern und Grundwasser ist eine Konzession bzw. eine Bewilligung nach den Bestimmungen über den Wasserbau und die Nutzung der Gewässer bzw. über die Nutzung und den Schutz des Grundwassers nötig.
 
 <sup>3</sup> Die Konzession bzw. die Bewilligung wird nur erteilt, wenn durch die Wärmenutzung keine Beeinträchtigung der Umwelt entsteht.
 
@@ -120,7 +169,17 @@ hörde nötig.
 
 <sup>1</sup> Wer Leitungsnetze für die Verteilung von Energie an Verbraucher und Verbraucherinnen erstellt oder betreibt, bedarf für die Benützung des öffentlichen Grundes einer Konzession der Gemeinde, sofern die abgegebene maximale thermische Nutzleistung über 2000 kW oder die maximale elektrische Nutzleistung über 500 kW liegt.
 
-<sup>2</sup> Der Konzessionsvertrag regelt insbesondere a. die Versorgungspflicht und das Recht des Konzessionärs oder der Konzessionärin zur Energieverteilung, b. die Bedingungen und Auflagen für die Benutzung des öffentlichen Grundes, c. die Höhe der Konzessionsabgaben, d. die Konzessionsdauer sowie das Verfahren bei der Erneuerung und der Auflösung der Konzession und e. das Verfahren bei Streitigkeiten.
+<sup>2</sup> Der Konzessionsvertrag regelt insbesondere
+
+a. die Versorgungspflicht und das Recht des Konzessionärs oder der Konzessionärin zur Energieverteilung,
+
+b. die Bedingungen und Auflagen für die Benutzung des öffentlichen Grundes,
+
+c. die Höhe der Konzessionsabgaben,
+
+d. die Konzessionsdauer sowie das Verfahren bei der Erneuerung und der Auflösung der Konzession und
+
+e. das Verfahren bei Streitigkeiten.
 
 <sup>3</sup> Die Konzessionsverträge bedürfen der Genehmigung des Regierungsrates. Er überprüft sie auf ihre Rechtmässigkeit, insbesondere auf ihre Übereinstimmung mit der Energiegesetzgebung.
 
@@ -128,13 +187,11 @@ hörde nötig.
 
 <sup>1</sup> Die Elektrizitätswerke müssen dezentral erzeugte, überschüssige elektrische Energie in ihr Netz übernehmen, sofern der Eigenerzeuger oder die Eigenerzeugerin die Energie in einer für das Netz geeigneten Art und unter Einhaltung der technischen Vorschriften einspeist.
 
-<sup>2</sup> Sie vergüten diese Energie dem Eigenerzeuger oder der Eigenerzeugerin zu einem Preis, den sie für die Beschaffung gleichwertiger Energie aus einer neuen, zentralen, inländischen Stromerzeugungsanlage und für die Verteilung im Hoch- und Mittelspannungsnetz aufwenden müssten. Bei Stromerzeugungsanlagen ab 500 kW elektrischer Leistung sind die objektbezogenen Aufwendungen zur 5
+<sup>2</sup> Sie vergüten diese Energie dem Eigenerzeuger oder der Eigenerzeugerin zu einem Preis, den sie für die Beschaffung gleichwertiger Energie aus einer neuen, zentralen, inländischen Stromerzeugungsanlage und für die Verteilung im Hoch- und Mittelspannungsnetz aufwenden müssten. Bei Stromerzeugungsanlagen ab 500 kW elektrischer Leistung sind die objektbezogenen Aufwendungen zur Übernahme des Stroms und zur Sicherstellung der vereinbarten Aushilfsenergielieferungen angemessen zu berücksichtigen.
 
-Übernahme des Stroms und zur Sicherstellung der vereinbarten Aushilfsenergielieferungen angemessen zu berücksichtigen.
+Die Elektrizitätsverteilwerke liefern Aushilfs- und Ergänzungsenergie an die Eigenerzeuger und Eigenerzeugerinnen zu den gleichen Preisen, wie sie für andere gleichartige Bezüger und Bezügerinnen gelten. 5
 
-<sup>3</sup> Die Elektrizitätsverteilwerke liefern Aushilfs- und Ergänzungsenergie an die Eigenerzeuger und Eigenerzeugerinnen zu den gleichen Preisen, wie sie für andere gleichartige Bezüger und Bezügerinnen gelten.
-
-<sup>4</sup> Die Elektrizitätsversorgungsunternehmen vergüten den Elektrizitätserzeugerinnen und den Elektrizitätserzeugern die am Markt absetzbare erneuerbare Überschussenergie aus Anlagen bis 1 MW Leistung (Wasserwerke bis zu einer Leistung von maximal 500 kW) kostendeckend.[^art_13-1]
+Die Elektrizitätsversorgungsunternehmen vergüten den Elektrizitätserzeugerinnen und den Elektrizitätserzeugern die am Markt absetzbare erneuerbare Überschussenergie aus Anlagen bis 1 MW Leistung (Wasserwerke bis zu einer Leistung von maximal 500 kW) kostendeckend.[^art_13-1]
 
 <sup>5</sup> Die kostendeckende Vergütung wird während der Abschreibungszeit der Anlagen garantiert. Dies gilt für Neuanlagen, für Anlagen, die bereits vor Inkrafttreten dieser Bestimmungen eine kostendeckende Vergütung erhielten und für schon bestehende Anlagen, aus denen der produzierte Strom kostendeckend abgesetzt werden kann.[^art_13-2]
 
@@ -161,19 +218,23 @@ hörde nötig.
 
 ## C. Förderungsmassnahmen
 
-6
-
 ### § 15 Information, Beratung, Fortbildung <a id="art-15"></a>
 
 <sup>1</sup> Der Kanton führt eine Energiefachstelle.
 
 <sup>2</sup> Kanton und Gemeinden informieren und beraten über den sparsamen, rationellen und umweltschonenden Einsatz von Energie. Sie können entsprechende Bemühungen von Privaten fördern.
 
-<sup>3</sup> Der Kanton fördert die Aus- und Weiterbildung in Energiefragen in Zusammenarbeit mit dem Bund, den Fachverbänden und der Ingenieurschule beider Basel.
+<sup>3</sup> Der Kanton fördert die Aus- und Weiterbildung in Energiefragen in Zusammenarbeit mit dem Bund, den Fachverbänden und der Ingenieurschule beider Basel. 6
 
 ### § 16 Kantonsbeiträge <a id="art-16"></a>
 
-<sup>1</sup> Der Kanton kann Beiträge an Vorhaben zum Sparen von Energie und Ersetzen nicht erneuerbarer durch erneuerbare Energie gewähren, wenn a. mit diesen die praktische Anwendung von neuen, im Kanton noch wenig eingeführten Techniken, Produkten oder Verfahren gefördert werden kann oder wenn der Ertrag an eingesparter Energie oder eingesetzter erneuerbarer Energie hoch ist; b. dadurch Immissionen vermindert werden und c. hiefür ein allgemeines Interesse besteht.
+<sup>1</sup> Der Kanton kann Beiträge an Vorhaben zum Sparen von Energie und Ersetzen nicht erneuerbarer durch erneuerbare Energie gewähren, wenn
+
+a. mit diesen die praktische Anwendung von neuen, im Kanton noch wenig eingeführten Techniken, Produkten oder Verfahren gefördert werden kann oder wenn der Ertrag an eingesparter Energie oder eingesetzter erneuerbarer Energie hoch ist;
+
+b. dadurch Immissionen vermindert werden und
+
+c. hiefür ein allgemeines Interesse besteht.
 
 <sup>2</sup> Er gewährt im Rahmen der vom Landrat bewilligten Kredite Beiträge an die Erstellung von Anlagen, die der energetischen Verwendung einheimischen Waldholzes dienen.[^art_16-1]
 
@@ -193,23 +254,23 @@ Jede Person ist verpflichtet, den Behörden die für den Vollzug dieses Gesetzes
 
 ### § 19 Gebühren <a id="art-19"></a>
 
-<sup>1</sup> Kanton und Gemeinden können Gebühren erheben für die Erteilung der Bewil- 7
-
-ligungen sowie für die zum Vollzug diese Gesetzes nötigen Prüfungen, Kontrollen und Abnahmen.
+<sup>1</sup> Kanton und Gemeinden können Gebühren erheben für die Erteilung der Bewilligungen sowie für die zum Vollzug diese Gesetzes nötigen Prüfungen, Kontrollen und Abnahmen.
 
 <sup>2</sup> Der Regierungsrat bestimmt die Gebührenhöhe für den kantonalen Bereich.
 
 ### § 20 Enteignung <a id="art-20"></a>
 
-Das Enteignungsrecht kann für die Erstellung öffentlicher und privater Energieanlagen beansprucht werden, an welchen ein öffentliches Interesse besteht.
+Das Enteignungsrecht kann für die Erstellung öffentlicher und privater Energieanlagen beansprucht werden, an welchen ein öffentliches Interesse besteht. 7
 
 ## E. Straf- und Schlussbestimmungen
 
-### § 21 Strafbestimmungen <a id="art-21"></a>
+### § 21[^art_21-1] Strafbestimmungen <a id="art-21"></a>
 
-<sup>1</sup> Wer gegen dieses Gesetz oder die Vollzugsbestimmungen verstösst, wird, sofern nicht eidgenössische Strafbestimmungen Anwendung finden, mit Haft oder mit Busse bestraft.
+<sup>1</sup> Wer gegen dieses Gesetz oder die Vollzugsbestimmungen verstösst, wird, sofern nicht eidgenössische Strafbestimmungen Anwendung finden, mit Busse bestraft.
 
-<sup>2</sup> Bei vorsätzlicher Widerhandlung kann Haft oder Busse bis 40 000 Franken, bei fahrlässiger Widerhandlung Busse bis 10 000 Franken ausgesprochen werden.
+<sup>2</sup> Bei fahrlässiger Widerhandlung kann eine Busse bis 10'000 Franken ausgesprochen werden.
+
+[^art_21-1]: Fassung vom 21. April 2005 (GS 35.1086), in Kraft seit 1. Januar 2007.
 
 ### § 22 Übergangsbestimmungen <a id="art-22"></a>
 
@@ -230,3 +291,5 @@ Das Energiegesetz vom 15. Oktober 1979[^art_23-1] wird aufgehoben.
 Der Regierungsrat beschliesst das Inkrafttreten[^art_24-1] dieses Gesetzes.
 
 [^art_24-1]: Vom Regierungsrat am 18. Juni 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+
+<sup>2</sup> GS 29.276
