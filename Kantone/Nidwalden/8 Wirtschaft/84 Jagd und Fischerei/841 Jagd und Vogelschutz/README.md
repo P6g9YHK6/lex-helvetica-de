@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [841.1](841.1%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Jagd%20und%20den%20Schutz%E2%80%A6%20%28Kantonales%20Jagdgesetz%2C%20kJSG%29.md) | Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | Kantonales Jagdgesetz, kJSG | 1972-04-30 | 1972-04-30 |
-| [841.11](841.11%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz | Kantonale Jagdverordnung, kJSV | 2000-10-01 | 2000-10-01 |
+| [841.11](841.11%20Vollzugsverordnung%20zum%20kantonalen%20Jagdgesetz%20%28Kantonale%20Jagdverordnung%2C%20kJSV%29.md) | Vollzugsverordnung zum kantonalen Jagdgesetz | Kantonale Jagdverordnung, kJSV | 2000-10-01 | 2007-01-01 |
 | [841.111](841.111%20Jagdbetriebsvorschriften%202026.md) | Jagdbetriebsvorschriften 2026 |  | 1964-11-02 | 1964-11-02 |
 | [841.112](841.112%20Reglement%20%C3%BCber%20den%20Jagdlehrgang%20und%20die%20Jagdpr%C3%BCfung.md) | Reglement über den Jagdlehrgang und die Jagdprüfung |  | 1993-06-21 | 1993-06-21 |
 | [841.113](841.113%20Reglement%20%C3%BCber%20die%20Kontrolle%20der%20Jagdwaffen.md) | Reglement über die Kontrolle der Jagdwaffen |  | 1993-04-05 | 1993-04-05 |
