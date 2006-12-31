@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
@@ -20,4 +20,5 @@
 | [419.902](419.902%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [419.903](419.903%20Verordnung%20der%20SDK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Verordnung der SDK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
 | [419.904](419.904%20Reglement%20des%20SRK%20%C3%BCber%20die%20Anerkennung%20von%20ausl%C3%A4ndischen%20Ausbildungsabschl%C3%BCssen.md) | Reglement des SRK über die Anerkennung von ausländischen Ausbildungsabschlüssen |  | 1998-01-01 | 1998-01-01 |
+| [419.905](419.905%20Reglement%20der%20GDK%20f%C3%BCr%20die%20interkantonale%20Pr%C3%BCfung%20von%20Osteopathinnen%20und%20Osteopathen%20in%20der%20Schweiz.md) | Reglement der GDK für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
 | [419.910](419.910%20Verordnung%20des%20Bundesrates-Reglement%20der%20EDK%20%C3%BCber%20die%20Anerkennung%20von%20gymnasialen%E2%80%A6%20%28MAR%29.md) | Verordnung des Bundesrates/Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | MAR | 1995-08-01 | 1995-08-01 |
