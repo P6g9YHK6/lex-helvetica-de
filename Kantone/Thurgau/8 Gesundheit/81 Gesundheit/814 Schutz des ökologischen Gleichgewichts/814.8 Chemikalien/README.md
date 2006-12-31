@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [814.811](814.811%20Verordnung%20%C3%BCber%20Chemikalien%2C%20nichtionisierende%20Strahlung%20und%20Schall%20%28CSSV%29.md) | Verordnung über Chemikalien, nichtionisierende Strahlung und Schall | CSSV | 1997-11-18 | 1997-11-18 |
+| [814.811](814.811%20Verordnung%20%C3%BCber%20Chemikalien%2C%20nichtionisierende%20Strahlung%20und%20Schall%20%28CSSV%29.md) | Verordnung über Chemikalien, nichtionisierende Strahlung und Schall | CSSV | 1997-11-18 | 2007-01-01 |
