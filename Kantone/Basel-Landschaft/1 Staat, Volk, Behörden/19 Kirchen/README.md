@@ -8,12 +8,12 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [191](191%20Kirchengesetz.md) | Kirchengesetz |  | 2004-01-01 | 2004-01-01 |
+| [191](191%20Kirchengesetz.md) | Kirchengesetz |  | 2004-01-01 | 2007-01-01 |
 | [191.1](191.1%20Kirchendekret.md) | Kirchendekret |  | 2003-01-01 | 2003-01-01 |
 | [191.11](191.11%20Regierungsratsbeschluss%20betreffend%20die%20Zugeh%C3%B6rigkeit%20der%20Kantonseinwohner%20zu%20den%20drei%20Landeskirchen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Zugehörigkeit der Kantonseinwohner zu den drei Landeskirchen des Kantons Basel-Landschaft |  | 1950-12-01 | 1950-12-01 |
 | [191.12](191.12%20Regierungsratsbeschluss%20betreffend%20die%20Wahl%20der%20Pfarrer%20in%20den%20drei%20Landeskirchen%20des%20Kantons%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Wahl der Pfarrer in den drei Landeskirchen des Kantons Basel-Landschaft |  | 1957-07-23 | 1957-07-23 |
+| [191.2](191.2%20Dekret%20%C3%BCber%20die%20Stiftung%20Kirchengut.md) | Dekret über die Stiftung Kirchengut |  | 2007-01-01 | 2007-01-01 |
 | [192.111](192.111%20Vereinbarung%20zwischen%20der%20Evangelisch-reformierten%2C%20der%20R%C3%B6misch-katholischen%E2%80%A6.md) | Vereinbarung zwischen der Evangelisch-reformierten, der Römisch-katholischen und der Christkatholischen Landeskirche des Kantons Basel-Landschaft betreffend die Erhebung der Kirchensteuern bei konfessionell gemischten Familien |  | 2001-01-01 | 2001-01-01 |
-| [192.12](192.12%20Regierungsratsbeschluss%20betreffend%20das%20Kirchen-%20und%20Schulgut%20nach%20der%20Neuordnung%20des%20Kirchenwesens.md) | Regierungsratsbeschluss betreffend das Kirchen- und Schulgut nach der Neuordnung des Kirchenwesens |  | 1953-01-01 | 1953-01-01 |
 | [194](194%20Verfassung%20der%20Evangelisch-reformierten%20Kirche%20des%20Kantons%20Basel-Landschaft%20%28Kirchenverfassung%2C%20KiV%29.md) | Verfassung der Evangelisch-reformierten Kirche des Kantons Basel-Landschaft | Kirchenverfassung, KiV | 2001-07-01 | 2001-07-01 |
 | [194.1](194.1%20Konkordat%20betreffend%20die%20gemeinsame%20Ausbildung%20der%20evangelisch-reformierten%20Pfarrerinnen%20und%20Pfarrer%E2%80%A6.md) | Konkordat betreffend die gemeinsame Ausbildung der evangelisch-reformierten Pfarrerinnen und Pfarrer und ihre Zulassung zum Kirchendienst |  | 2004-01-01 | 2004-01-01 |
 | [195.1](195.1%20Vereinigungs-Urkunde.md) | Vereinigungs-Urkunde |  | 1815-11-07 | 1815-11-07 |

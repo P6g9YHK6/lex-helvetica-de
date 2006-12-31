@@ -3,12 +3,32 @@ canton: "BL"
 nr: "530"
 title: "Fischereigesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/530"
-version_date: "1999-08-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1999-02-11"
 in_force_since: "1999-08-01"
 source_format: "pdf"
 ---
+
+Erlasstitel Fischereigesetz
+
+SGS-Nr.
+
+GS-Nr. 33.710
+
+Erlassdatum 11. Februar 1999 (LRV 1998-119)
+
+In Kraft seit 1. August 1999
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
 
 1
 
@@ -45,7 +65,7 @@ Dieses Gesetz regelt den Fang und die Hege von Fischen. Die Bestimmungen des Ges
 
 <sup>1</sup> Das Fischereirecht steht in natürlichen Gewässern unter Vorbehalt herkömmlicher oder vertraglich erworbener Rechte Dritter den Einwohnergemeinden zu.
 
-<sup>2</sup> In künstlich angelegten Gewässern steht das Fischereirecht der Eigentümerin oder dem Eigentümer zu. 2
+<sup>2</sup> In künstlich angelegten Gewässern steht das Fischereirecht der Eigentümerin oder dem Eigentümer zu.
 
 ### § 4 Administrative Aufgaben und Fischereiaufsicht <a id="art-4"></a>
 
@@ -69,7 +89,7 @@ Dieses Gesetz regelt den Fang und die Hege von Fischen. Die Bestimmungen des Ges
 
 <sup>1</sup> Die öffentlichen Fischereirechte werden unter Vorbehalt von Absatz 2 verpachtet.
 
-<sup>2</sup> Für den Rhein ist das Pachtsystem zulässig, sofern Gewähr für eine gute Bewirtschaftung des Gewässerabschnittes und für eine genügenden Kontrolle der Fischereiausübung durch die Inhaberinnen oder Inhaber des Fischereirechts geboten ist. Die Einführung des Patentsystems bedarf der Genehmigung des Regierungsrates. Er bestimmt das Nähere. 3
+<sup>2</sup> Für den Rhein ist das Pachtsystem zulässig, sofern Gewähr für eine gute Bewirtschaftung des Gewässerabschnittes und für eine genügenden Kontrolle der Fischereiausübung durch die Inhaberinnen oder Inhaber des Fischereirechts geboten ist. Die Einführung des Patentsystems bedarf der Genehmigung des Regierungsrates. Er bestimmt das Nähere.
 
 ## B. Reviereinteilung und Verpachtung bei öffentlichen Fischereirechten
 
@@ -101,11 +121,17 @@ Dieses Gesetz regelt den Fang und die Hege von Fischen. Die Bestimmungen des Ges
 
 ### § 10 Ausschluss von der Pacht <a id="art-10"></a>
 
-<sup>1</sup> Von der Eingehung eines Pachtverhältnisses ist ausgeschlossen, wer: a. das 17. Altersjahr noch nicht vollendet hat; b. entmündigt ist; c. durch gerichtliches Urteil oder administrativen Entzug von der Ausübung des Fischfanges für länger als ein Jahr ausgeschlossen ist; 4
+<sup>1</sup> Von der Eingehung eines Pachtverhältnisses ist ausgeschlossen, wer:
 
-d. insolvent ist oder keinen guten Leumund besitzt.
+a. das 17. Altersjahr noch nicht vollendet hat;
 
-<sup>2</sup> Tritt ein in Absatz 1 bezeichneter Zustand während der Pachtperiode ein, so verfügt die kantonale Fischereiverwaltung die sofortige Auflösung des Pachtverhältnisses.
+b. entmündigt ist;
+
+c. durch gerichtliches Urteil oder administrativen Entzug von der Ausübung des Fischfanges für länger als ein Jahr ausgeschlossen ist;
+
+d. insolvent ist oder keinen guten Leumund besitzt. 4
+
+Tritt ein in Absatz 1 bezeichneter Zustand während der Pachtperiode ein, so verfügt die kantonale Fischereiverwaltung die sofortige Auflösung des Pachtverhältnisses.
 
 ### § 11 Pachtdauer <a id="art-11"></a>
 
@@ -139,13 +165,13 @@ Jede Unterpacht des Fischereirechts durch die Pachtenden ist verboten.
 
 <sup>3</sup> Sind infolge Todes, Entlassung aus dem Pachtverhältnis oder Auflösung des Pachtverhältnis keine Pachtenden mehr vorhanden, ist das Revier neu zu verpachten.
 
-<sup>4</sup> Ist nach solchen Veränderungen mindestens noch eine Pächterin oder ein Pächter vorhanden, so kann die kantonale Fischereiverwaltung in Verbindung mit den Fischereiberechtigten die verbleibenden Pachtenden verpflichten, neue Pächterinnen oder Pächter aufzunehmen, bis die ursprüngliche Zahl der Pachtenden wieder erreicht ist. 5
+<sup>4</sup> Ist nach solchen Veränderungen mindestens noch eine Pächterin oder ein Pächter vorhanden, so kann die kantonale Fischereiverwaltung in Verbindung mit den Fischereiberechtigten die verbleibenden Pachtenden verpflichten, neue Pächterinnen oder Pächter aufzunehmen, bis die ursprüngliche Zahl der Pachtenden wieder erreicht ist.
 
 ### § 16 Mehrere Pachtverhältnisse <a id="art-16"></a>
 
-<sup>1</sup> Fischereivereine mit mehr als 50 Mitgliedern können sich an mehreren Pachtverhältnissen beteiligen.
+<sup>1</sup> Fischereivereine mit mehr als 50 Mitgliedern können sich an mehreren Pachtverhältnissen beteiligen. 5
 
-<sup>2</sup> In den anderen Fällen ist die Beteiligung an mehr als einem basellandschaftlichen Pachtverhältnis nur in begründeten Ausnahmefällen mit Zustimmung der kantonalen Fischereiverwaltung zulässig.
+In den anderen Fällen ist die Beteiligung an mehr als einem basellandschaftlichen Pachtverhältnis nur in begründeten Ausnahmefällen mit Zustimmung der kantonalen Fischereiverwaltung zulässig.
 
 ### § 17 Anzahl Pachtende <a id="art-17"></a>
 
@@ -177,13 +203,11 @@ Jede Unterpacht des Fischereirechts durch die Pachtenden ist verboten.
 
 ### § 20 Voraussetzungen für die Ausübung des Fischfangs <a id="art-20"></a>
 
-<sup>1</sup> Bei der Ausübung der Fischerei haben die Berechtigten einen Ausweis (Fi- 6
+<sup>1</sup> Bei der Ausübung der Fischerei haben die Berechtigten einen Ausweis (Fischereikarte, Fischereipatent) auf sich zu tragen.
 
-schereikarte, Fischereipatent) auf sich zu tragen.
+<sup>2</sup> Die Ausweispflicht gilt auch für Personen, die den Fang aufgrund eines privaten Fischereirechts ausüben. 6
 
-<sup>2</sup> Die Ausweispflicht gilt auch für Personen, die den Fang aufgrund eines privaten Fischereirechts ausüben.
-
-<sup>3</sup> Jugendliche unter 12 Jahren dürfen nur in Begleitung fischereiberechtigter Personen oder an den von Vereinen oder Fischereiberechtigten mit Patentsystem besonders bezeichneten Plätzen fischen.
+Jugendliche unter 12 Jahren dürfen nur in Begleitung fischereiberechtigter Personen oder an den von Vereinen oder Fischereiberechtigten mit Patentsystem besonders bezeichneten Plätzen fischen.
 
 ### § 21 Fischereiausübung <a id="art-21"></a>
 
@@ -209,7 +233,7 @@ schereikarte, Fischereipatent) auf sich zu tragen.
 
 <sup>2</sup> Inhaberinnen und Inhaber von Fischereikarten sind verpflichtet, den Pachtenden bzw. den Inhaberinnen und Inhabern von Privatfischweiden die zur Führung der Statistik erforderlichen Angaben rechtzeitig und wahrheitsgetreu zu machen. Diese Pflicht haben auch die Patentinhaberinnen und Pateninhaber gegenüber den Patentausgebenden.
 
-<sup>3</sup> Die Bewilligung zur Ausgabe von Fischereipatenten kann entzogen werden, wenn die Patentausgebenden die Statistik nicht ordnungsgemäss führen. 7
+<sup>3</sup> Die Bewilligung zur Ausgabe von Fischereipatenten kann entzogen werden, wenn die Patentausgebenden die Statistik nicht ordnungsgemäss führen.
 
 ## D. Verschiedene Bestimmungen
 
@@ -217,13 +241,23 @@ schereikarte, Fischereipatent) auf sich zu tragen.
 
 <sup>1</sup> Der Kanton bildet zur Finanzierung von ihm übertragenen Aufgaben in der Fischerei einen Fischhegefonds.
 
-<sup>2</sup> Führen Gewässerverunreinigungen durch unbekannte Verursacher zu einem Fischsterben, so wird die Wiederbesiedelung des geschädigten Gewässers oder Gewässerabschnittes aus dem Fonds finanziert.
+<sup>2</sup> Führen Gewässerverunreinigungen durch unbekannte Verursacher zu einem Fischsterben, so wird die Wiederbesiedelung des geschädigten Gewässers oder Gewässerabschnittes aus dem Fonds finanziert. 7
 
-<sup>3</sup> Die Verwaltung des Fonds obliegt der kantonalen Fischereiverwaltung.
+Die Verwaltung des Fonds obliegt der kantonalen Fischereiverwaltung.
 
 ### § 25 Einnahmen des Fischhegefonds <a id="art-25"></a>
 
-In den Fischhegefonds fliessen folgende Einnahmen: a. Beiträge der Verpachtenden öffentlicher Fischereirechte in der Höhe von 10% des Pachtzinses, b. Beiträge der Privatfischweidberechtigten in der Höhe von 10% der geschätzten mittleren Ertragsfähigkeit der Fischweid, c. Beiträge der Fischereiberechtigten mit Patentfischerei in der Höhe von 10% der Patentgebühren, d. die von den nicht im Kanton wohnenden Pachtenden und Patentinhabenden erhobenen Zuschläge, e. Versicherungsleistungen bei Gewässerverunreinigungen, die ein Fischsterben zur Folge haben.
+In den Fischhegefonds fliessen folgende Einnahmen:
+
+a. Beiträge der Verpachtenden öffentlicher Fischereirechte in der Höhe von 10% des Pachtzinses,
+
+b. Beiträge der Privatfischweidberechtigten in der Höhe von 10% der geschätzten mittleren Ertragsfähigkeit der Fischweid,
+
+c. Beiträge der Fischereiberechtigten mit Patentfischerei in der Höhe von 10% der Patentgebühren,
+
+d. die von den nicht im Kanton wohnenden Pachtenden und Patentinhabenden erhobenen Zuschläge,
+
+e. Versicherungsleistungen bei Gewässerverunreinigungen, die ein Fischsterben zur Folge haben.
 
 ### § 25a Schadenersatz bei Gewässerverunreinigungen <a id="art-25a"></a>
 
@@ -237,11 +271,9 @@ Bei Gewässerverunreinigungen, die einen Schaden zur Folge haben, steht insbeson
 
 <sup>3</sup> Sie begleitet die Planung und Ausführung der fischereilichen Maßnahmen im Zusammenhang mit technischen Eingriffen und Sanierungsmassnahmen.
 
-<sup>4</sup> Der Regierungsrat kann Vereinfachungen im Bewilligungsverfahren vorsehen, 8
+<sup>4</sup> Der Regierungsrat kann Vereinfachungen im Bewilligungsverfahren vorsehen, namentlich den Erlass einer gemeinsamen Bewilligung durch die beteiligten Behörden, welche die Auflagen der kantonalen Fischereiverwaltung berücksichtigt.
 
-namentlich den Erlass einer gemeinsamen Bewilligung durch die beteiligten Behörden, welche die Auflagen der kantonalen Fischereiverwaltung berücksichtigt.
-
-<sup>5</sup> Werden die verfügten Massnahmen zur Sanierung von bestehenden Anlagen oder die Auflagen der Bewilligung für technische Eingriffe nicht vollzogen, ordnet die zuständige Stelle des Kantons Ersatzmassnahmen auf Kosten des oder der Pflichtigen an.
+<sup>5</sup> Werden die verfügten Massnahmen zur Sanierung von bestehenden Anlagen oder die Auflagen der Bewilligung für technische Eingriffe nicht vollzogen, ordnet die zuständige Stelle des Kantons Ersatzmassnahmen auf Kosten des oder der Pflichtigen an. 8
 
 [^art_26-1]: SR 923.0
 
@@ -251,13 +283,16 @@ Die Gemeinden, die Fischereiinteressierten sowie die Naturschutzorganisationen h
 
 ### § 28 Übertretungen <a id="art-28"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig diesem Gesetz oder den darauf gestützten Vorschriften oder Verfügungen zuwiderhandelt, wird mit Haft oder Busse bestraft.
+<sup>1</sup> Wer vorsätzlich oder fahrlässig diesem Gesetz oder den darauf gestützten Vorschriften oder Verfügungen zuwiderhandelt, wird mit Busse bestraft.[^art_28-1]
 
 <sup>2</sup> Als Nebenstrafe kann in schweren oder wiederholten Fällen die Ausübung der Fischerei für höchstens fünf Jahre verboten werden.
 
-<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
+<sup>3</sup> …[^art_28-2]
 
 <sup>4</sup> Für das Verfahren gelten die Bestimmungen der Strafprozessordnung.
+
+[^art_28-1]: Fassung vom 21. April 2005 (GS 35.1087), in Kraft seit 1. Januar 2007.
+[^art_28-2]: Aufgehoben am 21. April 2005 (GS 35.1082), mit Wirkung ab 1. Januar 2007.
 
 ### § 29 Administrativer Entzug der Fischereiberechtigung <a id="art-29"></a>
 
@@ -269,7 +304,7 @@ Die Gemeinden, die Fischereiinteressierten sowie die Naturschutzorganisationen h
 
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendige Verordnung.
 
-<sup>2</sup> Weist der Bund im Bereich der Fischerei dem Kanton eine Aufgabe oder Befugnis zu, so ist dafür der Regierungsrat oder die von ihm bezeichnete Direktion oder Dienststelle zuständig. 9
+<sup>2</sup> Weist der Bund im Bereich der Fischerei dem Kanton eine Aufgabe oder Befugnis zu, so ist dafür der Regierungsrat oder die von ihm bezeichnete Direktion oder Dienststelle zuständig.
 
 ## E. Schlussbestimmungen
 
@@ -279,7 +314,7 @@ Die Gemeinden, die Fischereiinteressierten sowie die Naturschutzorganisationen h
 
 <sup>2</sup> Pachtverhältnisse, die unter bisherigem Recht eingegangen worden sind, enden am 31. Dezember 1999.
 
-<sup>3</sup> In begründeten Fällen kann die kantonale Fischereiverwaltung Ausnahmen gestatten.
+<sup>3</sup> In begründeten Fällen kann die kantonale Fischereiverwaltung Ausnahmen gestatten. 9
 
 ### § 32 Aufhebung bisherigen Rechts <a id="art-32"></a>
 
@@ -287,8 +322,12 @@ Das Fischereigesetz vom 24. Juni 1981[^art_32-1] wird aufgehoben.
 
 [^art_32-1]: GS 27.753, SGS 530
 
-### § 33 Inkrafttreten <a id="art-33"></a>
+### 2
 
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes[^art_33-1].
+#### § 33 Inkrafttreten <a id="art-33"></a>
 
-[^art_33-1]: Vom Regierungsrat am 29. Juni 1999 auf 1. August 1999 in Kraft gesetzt.
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes . 10
+
+www.bl.ch/lex
+
+<sup>2</sup> Vom Regierungsrat am 29. Juni 1999 auf 1. August 1999 in Kraft gesetzt.

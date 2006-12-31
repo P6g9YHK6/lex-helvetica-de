@@ -3,12 +3,32 @@ canton: "BL"
 nr: "545"
 title: "Filmgesetz"
 link: "https://bl.clex.ch/app/de/texts_of_law/545"
-version_date: "1980-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2009-10-15"
 in_force_since: "1980-07-01"
 source_format: "pdf"
 ---
+
+Erlasstitel Filmgesetz
+
+SGS-Nr.
+
+GS-Nr. 27.489
+
+Erlassdatum 3. März 1980 (LRV 1979-061)
+
+In Kraft seit 1. Juli 1980
+
+\> Übersicht Systematische Gesetzessammlung des Kantons BL
+
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
+
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+
+| Datum | GS-Nr. | In Kraft seit | Bemerkungen |
+|---|---|---|---|
+| 21.04.2005 | 35.1087 | 01.01.2007 | LRV 2004-236 |
 
 1
 
@@ -26,7 +46,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:
 
 ### § 1 Zweck <a id="art-1"></a>
 
-Dieses Gesetz hat zum Zweck: a. die öffentliche Filmvorführung zu regeln, b. die Zulassungsbestimmungen für Kinder und Jugendliche zu geeigneten Filmen festzulegen, c. die Filmkultur zu fördern.
+Dieses Gesetz hat zum Zweck:
+
+a. die öffentliche Filmvorführung zu regeln,
+
+b. die Zulassungsbestimmungen für Kinder und Jugendliche zu geeigneten Filmen festzulegen,
+
+c. die Filmkultur zu fördern.
 
 ### § 2 Geltungsbereich <a id="art-2"></a>
 
@@ -44,7 +70,7 @@ Dieses Gesetz hat zum Zweck: a. die öffentliche Filmvorführung zu regeln, b. d
 
 <sup>2</sup> Zur Eröffnung und zur Umwandlung von Betrieben der Filmvorführung bedarf es einer Bewilligung der Polizeidirektion. 2
 
-<sup>3</sup> Der Regierungsrat legt die Voraussetzungen für die Erteilung und den Entzug der Betriebsbewilligung fest.
+Der Regierungsrat legt die Voraussetzungen für die Erteilung und den Entzug der Betriebsbewilligung fest.
 
 ### § 4 Vorführbewilligung <a id="art-4"></a>
 
@@ -78,7 +104,7 @@ Dieses Gesetz hat zum Zweck: a. die öffentliche Filmvorführung zu regeln, b. d
 
 ### § 8 Grundsatz <a id="art-8"></a>
 
-Filme, welche die geistig-seelische Entwicklung und das soziale Verhalten von Kindern und Jugendlichen beeinträchtigen können, dürfen diesen nicht vorgeführt werden. 3
+Filme, welche die geistig-seelische Entwicklung und das soziale Verhalten von Kindern und Jugendlichen beeinträchtigen können, dürfen diesen nicht vorgeführt werden.
 
 ### § 9 Zutrittsberechtigung <a id="art-9"></a>
 
@@ -114,11 +140,25 @@ Der Kanton fördert die Filmerziehung inner- und ausserhalb der öffentlichen Sc
 
 <sup>1</sup> Die Filmkommission ist zuständig zur Bewilligung von Filmvorführungen für Kinder und Jugendliche unter 16 Jahren.
 
-<sup>2</sup> Sie begutachtet und stellt Antrag an die Polizeidirektion zu: 4
+<sup>2</sup> Sie begutachtet und stellt Antrag an die Polizeidirektion zu:
 
-a. Gesuchen um Eröffnung oder Umwandlung von Betrieben der Filmvorführung und um Erteilung der Vorführbewilligung, b. Gesuchen um Aufhebung der zeitlichen Beschränkung der Filmvorführung, c. Verfahren über den Entzug der Betriebs- oder Vorführbewilligung.
+a. Gesuchen um Eröffnung oder Umwandlung von Betrieben der Filmvorführung und um Erteilung der Vorführbewilligung, 4
 
-<sup>3</sup> Sie unterbreitet der Erziehungsdirektion: a. Vorschläge über die Förderung der Filmerziehung innerhalb der öffentlichen Schulen, b. Vorschläge über die Förderung der Filmerziehung ausserhalb der öffentlichen Schulen durch Veranstaltungen, die nicht Erwerbszwecken dienen (Jugend- und Erwachsenenbildung), c. Vorschläge zur Unterstützung von Institutionen, Organisationen und Veranstaltungen mit filmkulturellen Zielsetzungen, d. Vorschläge zur Unterstützung des Filmschaffens von kantonalem und regionalem Interesse, e. Anträge zu Gesuchen um Ausrichtung von Beiträgen zur Förderung der Filmerziehung oder der Filmkultur.
+b. Gesuchen um Aufhebung der zeitlichen Beschränkung der Filmvorführung,
+
+c. Verfahren über den Entzug der Betriebs- oder Vorführbewilligung.
+
+<sup>3</sup> Sie unterbreitet der Erziehungsdirektion:
+
+a. Vorschläge über die Förderung der Filmerziehung innerhalb der öffentlichen Schulen,
+
+b. Vorschläge über die Förderung der Filmerziehung ausserhalb der öffentlichen Schulen durch Veranstaltungen, die nicht Erwerbszwecken dienen (Jugend- und Erwachsenenbildung),
+
+c. Vorschläge zur Unterstützung von Institutionen, Organisationen und Veranstaltungen mit filmkulturellen Zielsetzungen,
+
+d. Vorschläge zur Unterstützung des Filmschaffens von kantonalem und regionalem Interesse,
+
+e. Anträge zu Gesuchen um Ausrichtung von Beiträgen zur Förderung der Filmerziehung oder der Filmkultur.
 
 ### § 14 Beschwerde <a id="art-14"></a>
 
@@ -126,23 +166,42 @@ Gegen Verfügungen der Filmkommission betreffend Jugendfreigabe von Filmen kann 
 
 ## 6. Schlussbestimmungen
 
-### § 15 Strafbestimmung <a id="art-15"></a>
+### § 15[^art_15-1] Strafbestimmung <a id="art-15"></a>
 
-Wer vorsätzlich oder fahrlässig a. Filme vorführt, ohne die erforderliche Bewilligung zu besitzen, b. die zeitliche Beschränkung der Filmvorführung missachtet, c. gegen die Bestimmungen des Jugendschutzes gemäss den §§ 8–10 verstösst, wird mit Haft oder Busse bestraft.
+Wer vorsätzlich oder fahrlässig
+
+a. Filme vorführt, ohne die erforderliche Bewilligung zu besitzen,
+
+b. die zeitliche Beschränkung der Filmvorführung missachtet,
+
+c. gegen die Bestimmungen des Jugendschutzes gemäss den §§ 8-10 verstösst,
+
+wird mit Busse bestraft.
+
+[^art_15-1]: Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
 
 ### § 16 Aufhebung bisherigen Rechts <a id="art-16"></a>
 
-Es werden aufgehoben: das Gesetz vom 14. Mai 1923[^art_16-1] betreffend das Kinematographenwesen, a. das Regulativ vom 8. Juni 1923[^art_16-2] betreffend die Gebühren für die Kinemab. tographentheater, 5
+Es werden aufgehoben:
 
-c. die Kantonale Vollziehungsverordnung vom 27. Mai 1963[^art_16-3] zum Bundesgesetz über das Filmwesen vom 28. September 1962, d. der Regierungsratsbeschluss vom 23. Dezember 1963[^art_16-4] betreffend die Gebühren für die Eröffnung und Umwandlung von Betrieben der Filmvorführung.
+a. das Gesetz vom 14. Mai 1923[^art_16-1] betreffend das Kinematographenwesen,
+
+b. das Regulativ vom 8. Juni 1923[^art_16-2] betreffend die Gebühren für die Kinematographentheater, 5
+
+c. die Kantonale Vollziehungsverordnung vom 27. Mai 1963<sup>4</sup> zum Bundesgesetz über das Filmwesen vom 28. September 1962,
+
+d. der Regierungsratsbeschluss vom 23. Dezember 1963[^art_16-3] betreffend die Gebühren für die Eröffnung und Umwandlung von Betrieben der Filmvorführung.
 
 [^art_16-1]: GS 17.17
 [^art_16-2]: GS 17.31
-[^art_16-3]: GS 22.446
-[^art_16-4]: GS 22.583
+[^art_16-3]: GS 22.583
 
 ### § 17 Inkrafttreten <a id="art-17"></a>
 
-Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_17-1]
+Der Landrat beschliesst das Inkrafttreten dieses Gesetzes.[^art_17-1] 6
+
+www.bl.ch/lex
 
 [^art_17-1]: Durch LRB vom 26. Juni 1980 auf den 1. Juli 1980 in Kraft gesetzt.
+
+<sup>1</sup> GS 22.446
