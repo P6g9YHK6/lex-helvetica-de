@@ -3,37 +3,41 @@ canton: "LU"
 nr: "768"
 title: "Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen"
 link: "https://srl.lu.ch/app/de/texts_of_law/768"
-version_date: "1977-01-01"
+version_date: "2007-01-01"
 type: "Anderes"
 adopted: "1963-01-31"
 in_force_since: "1977-01-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
 # Beschluss über Sicherheitsmassnahmen auf zugefrorenen Seen
 
-\*
-
-## vom 31. Januar 1963
+vom 31.01.1963 (Stand 01.01.2007)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf § 65 des Organisationsgesetzes , 1
+gestützt auf § 65 des Organisationsgesetzes[^preamble-1],
 
 beschliesst:
 
-1\.   Die Gemeindebehörden, in deren Gebiet sich Seen befinden, sind verpflichtet, beim Zufrieren und Auftauen die Tragfähigkeit des Eises kontrollieren zu lassen und das Betreten und Befahren des Eises gegebenenfalls zu verbieten. Sie machen die Öffentlichkeit in geeigneter Form auf die Verhältnisse und auf getroffene Massnahmen aufmerksam. Für Unfälle haben sie den Rettungsdienst vorzubereiten.
+[^preamble-1]: SRL Nr. [20](https://srl.lu.ch/data/20/de)
 
-2\.   Das Befahren von zugefrorenen Seen mit Motorfahrzeugen und Tierfuhrwerken ist untersagt.
+## § 1 <a id="art-1"></a>
 
-3\.   Widerhandlungen gegen Ziff. 2 oder gegen Anordnungen der Gemeindebehörden auf Grund von Ziff. 1 dieses Beschlusses werden gemäss § 8 des Einführungsgesetzes zum StGB  mit Haft oder mit Busse bestraft. 2
+<sup>1</sup> Die Gemeindebehörden, in deren Gebiet sich Seen befinden, sind verpflichtet, beim Zufrieren und Auftauen die Tragfähigkeit des Eises kontrollieren zu lassen und das Betreten und Befahren des Eises gegebenenfalls zu verbieten. Sie machen die Öffentlichkeit in geeigneter Form auf die Verhältnisse und auf getroffene Massnahmen aufmerksam. Für Unfälle haben sie den Rettungsdienst vorzubereiten.
 
-4\.   Dieser Beschluss tritt sofort in Kraft und ist zu veröffentlichen.
+## § 2 <a id="art-2"></a>
 
-Luzern, 31. Januar 1963
+<sup>1</sup> Das Befahren von zugefrorenen Seen mit Motorfahrzeugen und Tierfuhrwerken ist untersagt.
 
-Im Namen des Regierungsrates
+## § 3 <a id="art-3"></a>
 
-Der Schultheiss: Kurzmeyer
+<sup>1</sup> Widerhandlungen gegen Ziff. 2 oder gegen Anordnungen der Gemeindebehörden auf Grund von Ziff. 1 dieses Beschlusses werden gemäss § 8 des Einführungsgesetzes zum StGB[^art_3-1] mit Busse bestraft.
 
-Der Staatsschreiber: Düring
+[^art_3-1]: G XII 290. Aufgehoben durch das Übertretungsstrafgesetz vom 14. September 1976 (SRL Nr. [300](https://srl.lu.ch/data/300/de)).
+
+## § 4 <a id="art-4"></a>
+
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ist zu veröffentlichen.
+
+V XVI 608
