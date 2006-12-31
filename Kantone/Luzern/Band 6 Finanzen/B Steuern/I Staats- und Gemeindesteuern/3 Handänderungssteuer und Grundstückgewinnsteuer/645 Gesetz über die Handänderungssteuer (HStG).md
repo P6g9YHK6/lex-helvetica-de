@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -39,25 +39,28 @@ Als Handänderungen, die der Handänderungssteuer unterliegen, gelten:
 
 3\.   der Übergang der wirtschaftlichen Verfügungsmacht über ein Grundstück, namentlich durch:
 
-- a.    die Veräusserung von Beteiligungen an Immobiliengesellschaften, <sup>3</sup>
+- a.    die Veräusserung von Beteiligungen an Immobiliengesellschaften, [^art_2-2]
 - b.   die Übertragung eines Kaufrechts und den Eintritt in einen Kauf- oder Kaufvorvertrag. Als Handänderung gilt auch der Verzicht auf die Rechte aus Kaufrechts-, Kauf- oder Kaufvorvertrag, sofern dadurch beabsichtigt wird, einem Dritten den Erwerb des Eigentums am Grundstück zu ermöglichen, und das Eigentum in der Folge auf diesen übertragen wird,
 - c.    die Belastung eines Grundstücks mit einer Dienstbarkeit, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks dauernd und wesentlich beeinträchtigt, insbesondere durch die Einräumung eines Baurechts oder eines Bauverbots.
 
-[^art_2-1]: Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
+[^art_2-1]: Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
+[^art_2-2]: Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der steuerbegründenden Handänderung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
 
 ## § 3 Steuerfreie Handänderungen <a id="art-3"></a>
 
 Steuerfreie Handänderungen sind:
 
-<sup>1.</sup> der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes <sup>4</sup>    und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen <sup>5</sup>   , des Gesetzes betreffend Güterzusammenlegungen und Siedlungen <sup>6</sup>    und des Forstgesetzes <sup>7</sup>   , <sup>8</sup>
+<sup>1.</sup> der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes [^art_3-1]    und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen <sup>5</sup>   , des Gesetzes betreffend Güterzusammenlegungen und Siedlungen <sup>6</sup>    und des Forstgesetzes <sup>7</sup>   , <sup>8</sup>
 
-2\.   Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, 3.   der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, <sup>9</sup>
+2\.   Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, <sup>8a</sup> 3.   der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, <sup>9</sup>
 
 4\.   die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt,
 
 5\.   der Übergang eines Grundstücks bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes, <sup>10</sup>
 
 6\.   Rechtsgeschäfte mit einem Handänderungswert von weniger als Fr. 20 000.–.
+
+[^art_3-1]: Für den Bezug gelten die §§ 19–21. §§ 15–1720 V. Rechtsmittel § 18           Einsprache und Verwaltungsgerichtsbeschwerde
 
 ## § 4 Steuerpflicht <a id="art-4"></a>
 
@@ -86,7 +89,7 @@ II. Steuerberechnung
 Die Handänderungssteuer beträgt 1[^art_6-1]/[^art_6-2] Prozent des Handänderungswerts.
 
 [^art_6-1]: Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die Veranlagungsbehörde.
-[^art_6-2]: Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
+[^art_6-2]: Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
 ## § 7 Handänderungswert <a id="art-7"></a>
 
@@ -94,7 +97,7 @@ Die Handänderungssteuer beträgt 1[^art_6-1]/[^art_6-2] Prozent des Handänderu
 
 <sup>2</sup> Ist der Erwerbspreis nicht feststellbar, z.B. bei Tausch, Schenkung oder Erbgang, ist die Steuer bei Grundstücken mit einer land- oder forstwirtschaftlichen Ertragswertschatzung von dem um 200 Prozent erhöhten Katasterwert, bei den übrigen Grundstücken vom Katasterwert zu berechnen. Das gleiche gilt, wenn der vereinbarte Erwerbspreis diese Werte nicht erreicht. Liegt das Grundstück, das eine landwirtschaftliche Ertragswertschatzung aufweist, in der Bauzone, ist die Steuer vom Verkehrswert zu ermitteln. <sup>11</sup>
 
-<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB <sup>12</sup>   , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
+<sup>3</sup> Übernimmt ein Erbe ein landwirtschaftliches Grundstück im Sinn von Artikel 620 ZGB <sup>12</sup> , so ist die Handänderungssteuer vom zivilrechtlichen Anrechnungswert zu berechnen. Vorbehalten bleibt § 3 Ziffer 2.
 
 <sup>4</sup> Neben dem Erwerbspreis zu erbringende Sachleistungen sind zum Verkehrswert, wiederkehrende Leistungen zum Barwert anzurechnen.
 
@@ -134,6 +137,8 @@ III. Steuerveranlagung
 
 <sup>4</sup> Bei Handänderungen nach § 2 Ziffer 3a unterliegen auch die Organe der betroffenen juristischen Person den Melde- und Mitwirkungspflichten gemäss den Absätzen 2 und 3.
 
+<sup>2</sup> Das Recht, ein Nachsteuerverfahren einzuleiten, erlischt zehn Jahre nach erfolgter Handänderung, für welche eine Veranlagung zu Unrecht unterblieben ist oder keine vollständige rechtskräftige Veranlagung vorgenommen wurde.
+
 <sup>3</sup> Das Recht, die Nachsteuer festzusetzen, erlischt fünfzehn Jahre nach erfolgter Handänderung.
 
 ## § 13 <sup>18</sup> Veranlagungsverjährung <a id="art-13"></a>
@@ -145,24 +150,6 @@ III. Steuerveranlagung
 <sup>3</sup> Das Recht, die Steuer zu veranlagen, ist fünfzehn Jahre, nachdem die Handänderung stattfand, auf jeden Fall verjährt.
 
 IV. Strafbestimmungen
-
-## § 14 <sup>19</sup> Steuerstrafrecht <a id="art-14"></a>
-
-<sup>1</sup> Für das Steuerstrafrecht sind die Bestimmungen des Steuergesetzes anzuwenden.
-
-<sup>2</sup> Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
-
-<sup>3</sup> Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt zehn Jahre nach der steuerbegründenden Handänderung, für welche die Steuer nicht oder unvollständig veranlagt wurde, oder zehn Jahre nachdem eine unrechtmässige Rückerstattung oder ein ungerechtfertigter Erlass erwirkt wurde.
-
-<sup>4</sup> Für den Bezug gelten die §§ 19–21.
-
-§§ 15–17<sup>20</sup>
-
-V. Rechtsmittel
-
-## § 18 Einsprache und Verwaltungsgerichtsbeschwerde <a id="art-18"></a>
-
-<sup>1</sup> Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes <sup>21</sup>    und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. <sup>22</sup>
 
 <sup>2</sup> Der Erwerber, der Regierungsstatthalter und die kantonale Steuerverwaltung sind zur Einsprache und zur Verwaltungsgerichtsbeschwerde befugt. <sup>22</sup>
 
@@ -252,7 +239,7 @@ b.   Verordnung über den Bezug der Handänderungsgebühren vom 11. Februar 1898
 
 ## § 29 Änderung bestehenden Rechts <a id="art-29"></a>
 
-<sup>1</sup> § 29 des Grundbuch-Gesetzes vom 14. Juli 1930 <sup>33</sup>    erhält folgende Fassung:
+<sup>1</sup> § 29 des Grundbuch-Gesetzes vom 14. Juli 1930 <sup>33</sup> erhält folgende Fassung:
 
 Die Grundbuchämter dürfen keine Grundbucheintragungen vornehmen, bevor der Ausweis über die Bezahlung oder die Sicherstellung der geschuldeten Handänderungssteuer geleistet ist.
 
@@ -272,14 +259,124 @@ b.   § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni
 
 ## § 30 Inkrafttreten <a id="art-30"></a>
 
-Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum <sup>37</sup>   . Luzern, 28. Juni 1983
+Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum <sup>37</sup>   .
+
+Luzern, 28. Juni 1983
 
 Im Namen des Grossen Rates
 
 Der Präsident: Kurt J. Stalder
 
-Der Staatsschreiber: Franz Schwegler
+Der Staatsschreiber: Franz Schwegler * G 1983 151
+
+1 GR 1982 905
+
+2 SR 210
+
+3 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 64).
+
+4 SRL Nr. 735
+
+5 SRL Nr. 920
+
+6 SRL Nr. 922
+
+7 SRL Nr. 945
+
+8 Fassung von Ziffer 1 gemäss Planungs- und Baugesetz vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97).
+
+8a Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+9 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+10 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+
+11 Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+12 SR 210
+
+13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+16 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+17 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+18 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+19 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+20 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+21 SRL Nr. 40
+
+22 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+
+29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+30 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
+
+31 G VIII 22 und Z II 669
+
+32 VII 397 und Z II 672
+
+33 SRL Nr. 225
+
+34 SRL Nr. 730
+
+35 G XVII 638
+
+36 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+37 Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendumsfrist lief am 31. August 1983 unbenützt ab. Tabelle der Änderungen des Gesetzes über die Handänderungssteuer vom 28. Juni 1983 (G 1983 151)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Finanzhaushaltgesetz, Änderung | 22. 6. 87 | K 1987 1038 | G 1987 205 | 23 | geändert |
+| 2. | Schatzungsgesetz, 21. 6. 88 | K 1988 811 | G 1988 125 | § 7, 27 | geändert |
+
+Änderung
+
+| 3.  Planungs- und Baugesetz | 7. 3. 89 | K 1989 376 | G 1989 97 | § 3 | geändert |
+|---|---|---|---|---|---|
+| 4.  Änderung | 23. 1. 95 | K 1995 209 | G 1995 64 | §§ 2, 14, 15 | geändert |
+
+## § 15a eingefügt <a id="art-15a"></a>
+
+| 5.  Grundbuch- Gesetz, Änderung | 14. 6. 99 | K 1999 1537 | G 1999 245 | § 19 § 19a | geändert eingefügt |
+|---|---|---|---|---|---|
+| 6.  Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | §§ 15–17 | aufgehoben |
+| §§ 3, 10, 12–14, | geändert |
+
+18–21, 26 §§ 12a, 12b, 29a eingefügt
+
+| 7.  Gesetz über den Finanzausgleich | 5. 3. 02 | K 2002 549 | G 2002 257 | § 23 | aufgehoben |
+|---|---|---|---|---|---|
+| 8.  Steuergesetz, Änderung | 13. 9. 04 | K 2004 2397 | G 2004 513 | § 3 | geändert |
+| 9.  Steuergesetz, Änderung | 11. 9. 06 | K 2006 2181 | G 2007 9 | § 3 | geändert |
 
 <sup>15</sup> Revision § 12 Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
 <sup>16</sup> Berichtigung von Rechnungsfehlern und Schreibversehen § 12a 
+
+<sup>17</sup> Nachsteuer § 12b 
+
+<sup>1</sup> Gegen Entscheide der Veranlagungsbehörde ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes 21 und gegen Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu. 22 
+
+<sup>2</sup> Die Busse wird von der Veranlagungsbehörde oder der Beschwerdeinstanz ausgesprochen.
+
+<sup>19</sup> Steuerstrafrecht § 14 

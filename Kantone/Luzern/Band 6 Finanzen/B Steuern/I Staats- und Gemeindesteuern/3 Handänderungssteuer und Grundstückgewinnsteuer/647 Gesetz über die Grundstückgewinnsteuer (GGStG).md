@@ -4,7 +4,7 @@ nr: "647"
 title: "Gesetz über die Grundstückgewinnsteuer"
 short: "GGStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/647"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1961-10-31"
 in_force_since: "2005-01-01"
@@ -49,7 +49,9 @@ beschliesst:
 
 ## § 3 Steuerbegründende Veräusserung <sup>5</sup> <a id="art-3"></a>
 
-Als Veräusserung gelten: <sup>5</sup> 1.   die Übertragung des Eigentums an einem Grundstück oder des Anteils an gemeinschaftlichem Eigentum;
+Als Veräusserung gelten: <sup>5</sup>
+
+1\.   die Übertragung des Eigentums an einem Grundstück oder des Anteils an gemeinschaftlichem Eigentum;
 
 <sup>2.</sup> die Übertragung der wirtschaftlichen Verfügungsmacht über ein Grundstück, insbesondere durch Veräusserung von Beteiligungen an Immobiliengesellschaften; <sup>6</sup>
 
@@ -69,21 +71,21 @@ Als Veräusserung gelten: <sup>5</sup> 1.   die Übertragung des Eigentums an ei
 
 1\.   bei Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug und Schenkung unter Vorbehalt von § 17 Absatz 3;
 
-<sup>2.</sup> bei Eigentumswechsel unter Ehegatten im Zusammenhang mit dem Güterrecht sowie zur Abgeltung ausserordentlicher Beiträge eines Ehegatten an den Unterhalt der Familie (Art. 165 ZGB <sup>9</sup>   ) und zur Abgeltung scheidungsrechtlicher Ansprüche, sofern beide Ehegatten einverstanden sind;
+<sup>2.</sup> bei Eigentumswechsel unter Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, sowie unter eingetragenen Partnern, sofern jeweils beide Parteien einverstanden sind; <sup>9</sup>
 
-<sup>3.</sup> bei Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung;
+3\.   bei Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung;
 
 <sup>4.</sup> bei Veräusserung durch eine nach § 70 Absatz 1e–i des Steuergesetzes steuerbefreite Institution, soweit der Veräusserungserlös zum Erwerb eines Ersatzobjektes in der Schweiz verwendet wird. Die Bestimmungen von § 78 des Steuergesetzes gelten sinngemäss;
 
 <sup>5.</sup> bei Umstrukturierungen im Sinn der §§ 26 und 75 des Steuergesetzes in Fällen, die dem Geltungsbereich dieses Gesetzes (§ 1) unterliegen; <sup>10</sup>
 
-6\.   bei vollständiger oder teilweiser Veräusserung eines selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücks, soweit der Veräusserungserlös ein Jahr vor oder zwei Jahre nach der Veräusserung zum Erwerb eines ertragsmässig gleichwertigen, selbstbewirtschafteten Ersatzgrundstücks in der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird;
+6\.   bei vollständiger oder teilweiser Veräusserung eines selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücks, soweit der Veräusserungserlös zwei Jahre vor oder nach der Veräusserung zum Erwerb eines ertragsmässig gleichwertigen, selbstbewirtschafteten Ersatzgrundstücks in der Schweiz oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Grundstücke verwendet wird; <sup>9</sup>
 
-<sup>7.</sup> bei Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung mit Ausnahme von Ferien- und Zweitwohnungen), soweit der Veräusserungserlös ein Jahr vor oder zwei Jahre nach der Veräusserung zum Erwerb oder zum Bau einer gleich genutzten Ersatzliegenschaft in der Schweiz verwendet wird.
+7\.   bei Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung mit Ausnahme von Ferien- und Zweitwohnungen), soweit der Veräusserungserlös zwei Jahre vor oder nach der Veräusserung zum Erwerb oder zum Bau einer gleich genutzten Ersatzliegenschaft in der Schweiz verwendet wird <sup>9</sup>   .
 
 <sup>2</sup> Bei Veräusserung eines Grundstücks, bei dessen Erwerb oder für dessen Verbesserung ein Steueraufschub gemäss Absatz 1 Ziffer 4, 6 oder 7 gewährt wurde, ist der wieder angelegte Gewinn von den Anlagekosten abzurechnen.
 
-<sup>3</sup> Wird ein Aufschub gemäss Absatz 1 Ziffer 6 oder 7 gewährt, kann die Frist von zwei Jahren in begründeten Fällen auf höchstens vier Jahre erstreckt werden.
+<sup>3</sup> Wird ein Aufschub gemäss Absatz 1 Ziffer 6 oder 7 gewährt, kann die Frist von zwei Jahren nach der Veräusserung in begründeten Fällen auf höchstens vier Jahre erstreckt werden. <sup>9</sup>
 
 <sup>4</sup> Bei einer steuerbegründenden Veräusserung des in einem andern Kanton gelegenen Ersatzgrundstücks kann der im Kanton Luzern aufgeschobene Gewinn im Sinn von Absatz 2 nachbesteuert werden, soweit der andere Kanton im analogen Fall die Nachbesteuerung beansprucht. Der Regierungsrat kann darüber mit andern Kantonen Gegenrechtsvereinbarungen abschliessen.
 
@@ -449,9 +451,11 @@ Für Fälligkeit und Verzinsung der Busse gilt § 31.
 
 <sup>2</sup> Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
-<sup>3</sup> Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden können die betroffene Person, die kantonale Steuerverwaltung, die Einwohnergemeinde und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichts Verwaltungsgerichtsbeschwerde beim Bundesgericht erheben. <sup>66</sup>
+Absatz 3 <sup>66a</sup>
 
-## § 48 <sup>67</sup> <a id="art-48"></a>
+## § 48 <sup>67</sup> Beschwerde an das Bundesgericht <a id="art-48"></a>
+
+Unter den Voraussetzungen von Artikel 73 Absatz 1 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990 <sup>67a</sup>    können die betroffene Person, die kantonale Steuerverwaltung und die Eidgenössische Steuerverwaltung gegen den Entscheid des Verwaltungsgerichtes beim Bundesgericht Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
 
 <sup>9.</sup> Aufteilung des Steuerertrags <sup>68</sup>
 
@@ -513,4 +517,202 @@ Die Sekretäre: P. Brünisholz, A. Lischer
 
 Übergangsbestimmung der Änderung vom 12. Mai 1986 <sup>79</sup>
 
-Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Grundstücken werden, ohne Rücksicht auf den Zeitpunkt der Steuerfestsetzung, nach dem bisherigen Recht besteuert.
+Die vor Inkrafttreten dieser Gesetzesänderung erfolgten Veräusserungen von Grundstücken werden, ohne Rücksicht auf den Zeitpunkt der Steuerfestsetzung, nach dem bisherigen Recht besteuert. * G XVI 186
+
+1 GR 1959 108
+
+2 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+3 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden alle Randtitel (Marginalien) zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+4 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
+
+5 Fassung der Sachüberschrift, des Ingresses und der Ziffern 3–6 gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+6 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
+
+7 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+8 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+9 Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+10 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+
+11 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+12 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 Ziffer 1 neu gefasst sowie Absatz 1 Ziffer 3 und Absatz 2 aufgehoben.
+
+13 Eingefügt gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+14 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+15 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+16 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
+
+17 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+18 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der Hinweis auf «§§ 12–14» durch «12 und 13» ersetzt.
+
+19 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
+
+20 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Ziffern 1 und 2 von Absatz 1 sowie Absatz 2 neu gefasst; gleichzeitig wurde Absatz 3 eingefügt.
+
+21 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+22 Aufgehoben durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+23 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+24 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+25 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639). 26 Gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95), wurde Absatz 2 neu gefasst, und die früheren Absätze 2–4 wurden neu zu Absätzen 3–5.
+
+27 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden beim Absatz 1 Ziffer 1 der 2. Satz aufgehoben und Ziffer 3 neu gefasst.
+
+28 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+30 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+
+31 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+32 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+33 Gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Februar 1995 (G 1995 67), wurde Absatz 3 neu gefasst sowie Absatz 4 eingefügt.
+
+34 Gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der bisherige Zwischentitel vor § 26 neu zu Zwischentitel vor § 25.
+
+35 Der am 17. September 1974 (G XVIII 639) aufgehobene § 25 wurde durch das Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, in neuer Fassung wieder eingefügt.
+
+36 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurden die Absätze 1 und 2 neu gefasst.
+
+37 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+38 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+39 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+40 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+41 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+42 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+43 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+44 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+45 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben.
+
+46 Eingefügt durch Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
+
+47 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+48 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+49 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+50 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz neu gefasst sowie Ziffer 4 eingefügt.
+
+51 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95). 52 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde der Einleitungssatz sowie Ziffer 3 neu gefasst.
+
+53 Fassung von Ziffer 2 gemäss Änderung vom 19. April 1971, in Kraft seit dem 1. Juli 1971 (G XVIII 95).
+
+54 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+55 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+56 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+57 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+58 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+59 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+60 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+61 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+62 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+63 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+64 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+65 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (G XVIII 193).
+
+66 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurde Absatz 1 neu gefasst und Absatz 3 eingefügt.
+
+66a Aufgehoben durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+67 Der am 22. November 1999 aufgehobene § 48 (G 2000 1), wurde durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9), wieder eingefügt.
+
+67a SR 642.14
+
+68 Fassung gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+69 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+70 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53; gleichzeitig wurde ein neuer § 50 eingefügt.
+
+71 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 67).
+
+72 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+73 Eingefügt durch Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639).
+
+74 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 49 durch Änderung der Paragraphierung zu § 52.
+
+75 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+76 Gemäss Änderung vom 17. September 1974, in Kraft seit dem 1. Januar 1975 (G XVIII 639), wurde der frühere § 50 durch Änderung der Paragraphierung zu § 53.
+
+77 G X 266
+
+78 Dieses Gesetz wurde am 11. November 1961 im Kantonsblatt veröffentlicht (K 1961 1112). Die Referendumsfrist lief am 21. Dezember 1961 unbenützt ab (K 1961 1346).
+
+79 G 1986 105. Diese Änderung trat am 1. Oktober 1986 in Kraft. Tabelle der Änderungen des Gesetzes über die Grundstückgewinnsteuer vom 31. Oktober 1961 (G XVI 186)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
+| 1.  G über die Abänderung des Gesetzes über die | 19. 4. 71 | K 1971 750 | G XVIII 95 | §§ 4, 10, 15, 18, 31, 33, 35, 36 | geändert |
+
+Grundstückgewinnsteuer
+
+| 2.  G über die Verwaltungsrechts- | 3. 7. 72 | K 1972 1115 | G XVIII 193, Anhang | §§ 27, 28, 30, 31, 36, 41, 42, 47, 48 | geändert |
+|---|---|---|---|---|---|
+
+§ 38<sup>bis</sup>
+
+| pflege |  |  |  |  | eingefügt |
+|---|---|---|---|---|---|
+| 3.  Änderung | 17. 9. 74 | K 1974 1201 K 1974 1256 | G XVIII 639 | §§ 14, 15, 25 §§ 1, 3–5, 7, 9–11, 13, 17–19, 21–23, 24, 26, 28, 30–33, 39, 40, 45; Titel vor § 49 Alle Marginalien werden zu Sachüberschriften | aufgehoben geändert |
+| §§ 27a, 51; Titel vor § 52; | eingefügt |
+
+§§ 52, 53 §§ 49, 50 Änderung der Paragraphierung
+
+| 4. | Änderung | 12. 5. 86 | K 1986 672 | G 1986 105 | § 4 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Schatzungsgesetz, 21. 6. 88 | K 1988 811 | G 1988 125 | § 11 | geändert |
+
+Änderung
+
+| 6.  Planungs- und Baugesetz | 7. 3. 89 | K 1989 376 | G 1989 97 | § 4 | geändert |
+|---|---|---|---|---|---|
+| 7.  Änderung | 23. 1. 95 | K 1995 212 | G 1995 67 | §§ 1, 3–5, 10, 24, 26, 31, 32, 36, 39, 40, 42, 50 | geändert |
+
+§§ 27a, 38<sup>bis</sup><sup>, 40,</sup>
+
+| 8. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | aufgehoben |
+|---|---|---|---|---|---|
+
+44–46, 48 §§ 3–5, 9, 10, 13, 17, geändert 22, 26–38; Zwischentitel vor § 39; §§ 39, 41–43, 47, 49 §§ 25, 31a, 34a, 38a, 52a eingefügt
+
+| 9.  Steuergesetz, Änderung | 13. 9. 04 | K 2004 2397 | G 2004 513 | §§ 4, 22 | geändert |
+|---|---|---|---|---|---|
+| 10.  Steuergesetz, Änderung | 11. 9. 06 | K 2006 2181 | G 2007 9 | §§ 4, 47 § 48 | geändert eingefügt |

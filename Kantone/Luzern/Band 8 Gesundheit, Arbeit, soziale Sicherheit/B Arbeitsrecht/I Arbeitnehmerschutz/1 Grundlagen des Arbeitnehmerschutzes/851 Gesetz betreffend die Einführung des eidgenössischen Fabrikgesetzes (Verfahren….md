@@ -3,7 +3,7 @@ canton: "LU"
 nr: "851"
 title: "Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt)"
 link: "https://srl.lu.ch/app/de/texts_of_law/851"
-version_date: "1977-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1926-11-29"
 in_force_since: "1977-07-01"
@@ -12,21 +12,17 @@ source_format: "pdf"
 
 # Gesetz betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt)
 
-\* vom 29. November 1926
+vom 29. November 1926<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-im Hinblick auf die Art. 26 Abs. 2 und 29–35 des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 ,
+im Hinblick auf die Art. 26 Abs. 2 und 29–35 des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 <sup>1</sup>   ,
 
-<sup>1</sup>
-
-auf den Vorschlag des Regierungsrates  und das Gutachten einer Kommission,
-
-<sup>2</sup>
+auf den Vorschlag des Regierungsrates <sup>2</sup>    und das Gutachten einer Kommission,
 
 beschliesst:
 
-<sup>3</sup> Zwischentitel
+Zwischentitel <sup>3</sup>
 
 §§ 1, 2 <sup>4</sup>
 
@@ -42,25 +38,23 @@ Das kantonale Einigungsamt ist zuständig für die Beilegung von Kollektivstreit
 
 ## § 8 <a id="art-8"></a>
 
-<sup>1</sup> Kollektivstreitigkeiten zwischen Inhabern von nicht dem eidgenössischen Fabrikgesetze unterstellten Betrieben und Unternehmungen und ihren Angestellten und Arbeitern über die Anstellungs-, Arbeits- und Lohnverhältnisse sind vom kantonalen Eingungsamte zu behandeln, sobald es von einer Partei als Vermittlungsinstanz oder Schiedsgericht angerufen wird.
+<sup>1</sup> Kollektivstreitigkeiten zwischen Inhabern von nicht dem eidgenössischen Fabrikgesetze unterstellten Betrieben und Unternehmungen und ihren Angestellten und Arbeitern über die Anstellungs-, Arbeits- und Lohnverhältnisse sind vom kantonalen Einigungsamte zu behandeln, sobald es von einer Partei als Vermittlungsinstanz oder Schiedsgericht angerufen wird.
 
 <sup>2</sup> Auf landwirtschaftliche Betriebe findet diese Bestimmung nicht Anwendung.
 
-<sup>3</sup> Das Einigungsamt kann auch bei der Aufstellung, Änderung und Auslegung von Gesamt- oder Normalarbeitsverträgen nach den Art. 322 und 324 des Obligationenrechtes<sup>6</sup>  zugezogen werden.
+<sup>3</sup> Das Einigungsamt kann auch bei der Aufstellung, Änderung und Auslegung von Gesamt- oder Normalarbeitsverträgen nach den Art. 322 und 324 des Obligationenrechtes <sup>6</sup>    zugezogen werden.
 
 ## § 9 <a id="art-9"></a>
 
-<sup>1</sup> Falls bei einzelnen Berufsgruppen von den Arbeitgebern und Arbeitnehmern freiwillige Einigungsstellen errichtet werden, treten diese bei Ausbruch von Kollektivstreitigkeiten an Stelle des kantonalen Einigungsamtes gemäss ihren Bestimmungen in Tätigkeit. Die betreffenden Berufsgruppen haben ihre freiwilligen Einigungsstellen sowie die hiefür geltenden Vorschriften dem Regierungsrate anzuzeigen.
+<sup>1</sup> Falls bei einzelnen Berufsgruppen von den Arbeitgebern und Arbeitnehmern freiwillige Einigungsstellen errichtet werden, treten diese bei Ausbruch von Kollektivstreitigkeiten an Stelle des kantonalen Einigungsamtes gemäss ihren Bestimmungen in Tätigkeit.
+
+<sup>2</sup> Die betreffenden Berufsgruppen haben ihre freiwilligen Einigungsstellen sowie die hiefür geltenden Vorschriften dem Regierungsrate anzuzeigen.
 
 <sup>3</sup> Diese Einigungsstellen melden dem kantonalen Einigungsamte beförderlichst die Anhandnahme und Erledigung von Kollektivstreitigkeiten unter Beilage eines Exemplares der betreffenden Abmachung.
 
 ## § 10 <a id="art-10"></a>
 
-Reicht eine Kollektivstreitigkeit über die Kantonsgrenze hinaus, so ist von den im Kanton wohnenden Beteiligten dem Regierungsrate davon sofort Kenntnis zu geben. Handelt es sich dabei um dem eidgenössischen Fabrikgesetze unterstellte Betriebe, so wird dieser dem Bundesrat im Sinne von Art. 32 des Bundesgesetzes betreffend die Arbeit in den Fabriken  Mitteilung machen; handelt es sich aber um nicht
-
-<sup>7</sup>
-
-dem eidgenössischen Fabrikgesetze unterstellte Betriebe, wobei eine Partei die Vermittlung des Einigungsamtes nachsucht, wird sich der Regierungsrat mit den in Betracht fallenden Kantonsregierungen in Verbindung setzen und das weitere Vorgehen vereinbaren.
+Reicht eine Kollektivstreitigkeit über die Kantonsgrenze hinaus, so ist von den im Kanton wohnenden Beteiligten dem Regierungsrate davon sofort Kenntnis zu geben. Handelt es sich dabei um dem eidgenössischen Fabrikgesetze unterstellte Betriebe, so wird dieser dem Bundesrat im Sinne von Art. 32 des Bundesgesetzes betreffend die Arbeit in den Fabriken <sup>7</sup>    Mitteilung machen; handelt es sich aber um nicht dem eidgenössischen Fabrikgesetze unterstellte Betriebe, wobei eine Partei die Vermittlung des Einigungsamtes nachsucht, wird sich der Regierungsrat mit den in Betracht fallenden Kantonsregierungen in Verbindung setzen und das weitere Vorgehen vereinbaren.
 
 ## § 11 <a id="art-11"></a>
 
@@ -82,7 +76,15 @@ Der Präsident und sein Stellvertreter sowie die Mitglieder und Ersatzmänner de
 
 <sup>1</sup> Die Annahme der Wahl in das kantonale Einigungsamt ist für alle Personen, die dieses Amt nicht während mindestens einer Amtsperiode bekleidet haben, obligatorisch.
 
-<sup>2</sup> Präsident, Mitglieder und Aktuar oder deren Stellvertreter haben über die Verhandlungen, soweit sie nicht öffentlich sind, das Amtsgeheimnis zu wahren. wird der Regierungsrat für diesen Fall die nötige Zahl von ausserordentlichen Mitgliedern bezeichnen.
+<sup>2</sup> Präsident, Mitglieder und Aktuar oder deren Stellvertreter haben über die Verhandlungen, soweit sie nicht öffentlich sind, das Amtsgeheimnis zu wahren.
+
+## § 15 <sup>8</sup> <a id="art-15"></a>
+
+Für den Ausstand der Mitglieder und Ersatzmänner des Einigungsamtes gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
+
+## § 16 <a id="art-16"></a>
+
+Sollte infolge Ausstandes von Mitgliedern oder Ersatzmännern die Besetzung des Einigungsamtes nicht oder nur teilweise möglich sein, so wird der Regierungsrat für diesen Fall die nötige Zahl von ausserordentlichen Mitgliedern bezeichnen.
 
 III. Verfahren
 
@@ -112,7 +114,9 @@ III. Verfahren
 
 ## § 20 <a id="art-20"></a>
 
-Vom Beginn einer Kollektivstreitigkeit haben die Beteiligten das Einigungsamt sofort, unter genauer Bezeichnung der Parteien und des Streitgegenstandes, schriftlich in Kenntnis zu setzen. Die Anzeigepflicht liegt bei den mit der Leitung der Angelegenheit betrauten Personen oder Verbänden, und, wo solche fehlen, bei jedem Beteiligten. Auch der Gemeinderat des Ortes, in dem die Streitigkeit ausbricht, ist anzeigepflichtig.
+<sup>1</sup> Vom Beginn einer Kollektivstreitigkeit haben die Beteiligten das Einigungsamt sofort, unter genauer Bezeichnung der Parteien und des Streitgegenstandes, schriftlich in Kenntnis zu setzen.
+
+<sup>2</sup> Die Anzeigepflicht liegt bei den mit der Leitung der Angelegenheit betrauten Personen oder Verbänden, und, wo solche fehlen, bei jedem Beteiligten. Auch der Gemeinderat des Ortes, in dem die Streitigkeit ausbricht, ist anzeigepflichtig.
 
 ## § 21 <a id="art-21"></a>
 
@@ -144,6 +148,12 @@ Der Vorsitzende kann in jedem Stadium des Verfahrens eine Verständigung der Par
 
 <sup>2</sup> Nichtablehnung des Vorschlages innerhalb dieser Frist gilt als Annahme.
 
+## § 26 <a id="art-26"></a>
+
+Führt das Vermittlungsverfahren zu keiner Verständigung, so kann das Einigungsamt den Fall jederzeit von sich aus oder auf Verlangen einer Partei oder einer Behörde wieder aufnehmen.
+
+## § 27 <a id="art-27"></a>
+
 <sup>1</sup> Wenn im Vermittlungsverfahren keine Einigung zustande kommt und wenn beide Parteien es verlangen, so konstituiert sich das Einigungsamt als Schiedsgericht und erlässt einen Schiedsspruch.
 
 <sup>2</sup> Die Parteien haben zum voraus schriftlich zu erklären, dass sie sich dem Schiedsspruch bedingungslos unterziehen.
@@ -164,9 +174,7 @@ Das Einigungsamt kann den Vermittlungsvorschlag, die Erklärungen der Parteien b
 
 ## § 31 <a id="art-31"></a>
 
-<sup>1</sup> Gegen den Inhalt eines Vermittlungsvorschlages und Schiedsspruches besteht kein Rechtsmittel, ausser in den Fällen, wo durch Bundesvorschriften ein solches ausdrücklich vorgesehen ist.
-
-<sup>10</sup> Absätze 2 und 3
+<sup>1</sup> Gegen den Inhalt eines Vermittlungsvorschlages und Schiedsspruches besteht kein Rechtsmittel, ausser in den Fällen, wo durch Bundesvorschriften ein solches ausdrücklich vorgesehen ist. Absätze 2 und 3 <sup>10</sup>
 
 ## § 32 <a id="art-32"></a>
 
@@ -178,7 +186,9 @@ Das Einigungsamt kann den Vermittlungsvorschlag, die Erklärungen der Parteien b
 
 <sup>4</sup> Das Einigungsamt stellt bei gegebener Veranlassung fest, ob und inwieweit eine Übertretung dieses Verbotes vorliegt. Es verwarnt vorerst die fehlbare Partei. Steht diese von ihrem Verhalten nicht ab, so macht es deren Verfehlung im Kantonsblatt öffentlich bekannt.
 
-Überdies kann das Einigungsamt eine nach § 29 Abs. 2 dieses Gesetzes geleistete Kaution ganz oder teilweise zugunsten der Gegenpartei verfallen erklären. § 33
+<sup>5</sup> Überdies kann das Einigungsamt eine nach § 29 Abs. 2 dieses Gesetzes geleistete Kaution ganz oder teilweise zugunsten der Gegenpartei verfallen erklären.
+
+## § 33 <a id="art-33"></a>
 
 Im Verfahren vor Einigungsamt gemäss den §§ 7 und 8 dieses Gesetzes trägt jede Partei ihre Kosten und die ihrer Vertreter, Zeugen und Sachverständigen an sich selbst; alle übrigen Kosten trägt der Staat.
 
@@ -186,7 +196,7 @@ Im Verfahren vor Einigungsamt gemäss den §§ 7 und 8 dieses Gesetzes trägt je
 
 <sup>1</sup> Die Besoldungen bzw. die Sitzungsgelder der Mitglieder des Einigungsamtes sowie deren Stellvertreter werden durch den Regierungsrat geregelt.
 
-<sup>2</sup> Bezüglich der Entschädigung der Zeugen und Sachverständigen finden die §§ 1 und 2 der Verordnung über die Entschädigung der Zeugen, Sachverständigen, Parteien und Anwälte in Zivil- und Strafprozessen sowie im Verfahren vor dem kantonalen Versicherungsgerichte vom 18. Februar 1920<sup>11</sup>  sinngemässe Anwendung.
+<sup>2</sup> Bezüglich der Entschädigung der Zeugen und Sachverständigen finden die §§ 1 und 2 der Verordnung über die Entschädigung der Zeugen, Sachverständigen, Parteien und Anwälte in Zivil- und Strafprozessen sowie im Verfahren vor dem kantonalen Versicherungsgerichte vom 18. Februar 1920 <sup>11</sup>    sinngemässe Anwendung.
 
 ## § 35 <a id="art-35"></a>
 
@@ -196,9 +206,7 @@ IV. Strafbestimmungen
 
 ## § 36 <a id="art-36"></a>
 
-Durch das Einigungsamt kann mit einer Ordnungsbusse von Fr. 10.– bis Fr. 100.–, im Wiederholungsfalle bis Fr. 200.–, belegt werden, wer:
-
-a.    der Anzeigepflicht nach § 20 dieses Gesetzes nicht nachkommt;
+Durch das Einigungsamt kann mit einer Ordnungsbusse von Fr. 10.– bis Fr. 100.–, im Wiederholungsfalle bis Fr. 200.–, belegt werden, wer: a.    der Anzeigepflicht nach § 20 dieses Gesetzes nicht nachkommt;
 
 b.   einer Vorladung des Einigungsamtes als Parteivertreter, Zeuge oder Sachverständiger nicht oder nicht rechtzeitig Folge leistet;
 
@@ -214,30 +222,72 @@ a.    wer als Mitglied des Einigungsamtes das Amtsgeheimnis verletzt;
 
 b.   wer die amtliche Beilegung einer Kollektivstreitigkeit durch das Einigungsamt böswillig verhindert oder verzögert.
 
-## § 38 <a id="art-38"></a>
+## § 38 <sup>12</sup> <a id="art-38"></a>
 
-<sup>1</sup> Unerhältliche Geldbussen werden nach Massgabe der Vorschriften des Polizeistrafgesetzes<sup>12</sup>  in Freiheitsstrafen umgewandelt.
+<sup>1</sup> Unerhältliche Geldbussen werden nach Massgabe der Vorschriften von Art. 106f. StGB in Freiheitsstrafe oder gemeinnützige Arbeit umgewandelt.
 
-<sup>2</sup> Der Bezug der Bussen, sowie die Strafumwandlung und der Strafvollzug erfolgen durch das Statthalteramt.
+<sup>2</sup> Die Strafumwandlung erfolgt durch die zuständige richterliche Behörde, der Vollzug der Bussen, der gemeinnützigen Arbeit oder von Freiheitsstrafen durch die zuständigen Behörden nach § 288 des Gesetzes über die Strafprozessordnung vom 3. Juni 1957 <sup>12a</sup>   .
 
 V. Schlussbestimmungen
 
 ## § 39 <a id="art-39"></a>
 
-Dieses Gesetz unterliegt, soweit es Streitigkeiten zwischen den dem eidgenössischen Fabrikgesetze unterstellten Betrieben und ihren (Art. 30 Abs. 2 des Bundesgesetzes betreffend die Angestellten und Arbeitern betrifft, der Genehmigung des Bundesrates Arbeit in den Fabriken<sup>14</sup> ). § 40
+Dieses Gesetz unterliegt, soweit es Streitigkeiten zwischen den dem eidgenössischen Fabrikgesetze unterstellten Betrieben und ihren Angestellten und Arbeitern betrifft, der Genehmigung des Bundesrates <sup>13</sup> (Art. 30 Abs. 2 des Bundesgesetzes betreffend die Arbeit in den Fabriken <sup>14</sup>   ).
 
-<sup>15</sup> sowie der Dieses Gesetz, durch welches die Verordnung betreffend das kantonale Einigungsamt vom 22. Februar 1919 regierungsrätliche Beschluss vom 3. Januar 1920 (betreffend den Gerichtsstand und das Verfahren für Zivilstreitigkeiten im Sinne von Art. 29 Abs. 1 des Bundesgesetzes vom 18. Juni 1914<sup>16</sup>)  aufgehoben werden, tritt – vorbehältlich einer allfälligen Volksabstimmung – sofort in Kraft und ist dem Regierungsrate zur Vollziehung mitzuteilen<sup>17</sup>  und in Urschrift in das Staatsarchiv niederzulegen.
+## § 40 <a id="art-40"></a>
 
-Für den Ausstand der Mitglieder und Ersatzmänner des Einigungsamtes gelten die Vorschriften des Verwaltungsrechtspflegegesetzes.
+Dieses Gesetz, durch welches die Verordnung betreffend das kantonale Einigungsamt vom 22. Februar 1919
 
-Sollte infolge Ausstandes von Mitgliedern oder Ersatzmännern die Besetzung des Einigungsamtes nicht oder nur teilweise möglich sein, so
-
-Führt das Vermittlungsverfahren zu keiner Verständigung, so kann das Einigungsamt den Fall jederzeit von sich aus oder auf Verlangen einer
-
-Partei oder einer Behörde wieder aufnehmen.
+<sup>15</sup> sowie der regierungsrätliche Beschluss vom 3. Januar 1920 (betreffend den Gerichtsstand und das Verfahren für Zivilstreitigkeiten im Sinne von Art. 29 Abs. 1 des Bundesgesetzes vom 18. Juni 1914) <sup>16</sup> aufgehoben werden, tritt – vorbehältlich einer allfälligen Volksabstimmung – sofort in Kraft und ist dem Regierungsrate zur Vollziehung mitzuteilen <sup>17</sup>    und in Urschrift in das Staatsarchiv niederzulegen. Luzern, 29. November 1926
 
 Namens des Grossen Rates
 
 Der Präsident: Dr. A. Erni
 
-Die Sekretäre: Hügly, M. Elmiger
+Die Sekretäre: Hügly, M. Elmiger * G XI 26. Vom Bundesrat am 21. Januar 1927 genehmigt.
+
+1 SR 821.41
+
+2 GR 1925 32
+
+3 Der Zwischentitel «A. Gerichtsstand und Verfahren für Zivilstreitigkeiten» sowie die §§ 1 und 2 wurden aufgehoben durch G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
+
+4 Der Zwischentitel «A. Gerichtsstand und Verfahren für Zivilstreitigkeiten» sowie die §§ 1 und 2 wurden aufgehoben durch G über das Arbeitsgericht vom 8. März 1977, in Kraft seit dem 1. Juli 1977 (SRL Nr. 275).
+
+5 Aufgehoben durch G über die Arbeitsgerichte vom 13. März 1957, in Kraft seit dem 15. März 1957 (G XV 185).
+
+6 SR 220
+
+7 SR 821.41
+
+8 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+9 Eingefügt durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+10 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+11 Aufgehoben durch V über die Entschädigung der Zeugen, Sachverständigen, Parteien und Anwälte... vom 20. Februar 1948 (V XIV 224).
+
+12 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+12a SRL Nr. 305
+
+13 Vom Bundesrat am 21. Januar 1927 genehmigt.
+
+14 SR 821.41
+
+15 V IX 381
+
+16 V IX 406
+
+17 Dieses Gesetz wurde am 10. Dezember 1926 im Kantonsblatt veröffentlicht (K 1926 1072). Die Referendumsfrist lief am 19. Januar 1927 unbenützt ab (K 1927 92). Tabelle der Änderungen des Gesetzes betreffend die Einführung des eidgenössischen Fabrikgesetzes vom 18. Juni 1914 (Verfahren für Zivilstreitigkeiten aus dem Dienstverhältnis und kantonales Einigungsamt) vom 29. November 1926 (G XI 26)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
+| 1.  G über die Arbeitsgerichte | 13. 3. 57 | K 1957 271 | G XV 185 | §§ 3–6 §§ 1, 2 | aufgehoben geändert |
+| 2.  VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, Anhang | §§ 15, 18, 31 | geändert |
+| 3.  G über das Arbeitsgericht | 8. 3. 77 | K 1977 288 | G 1977 45 | Titel vor § 1; §§ 1, 2 | aufgehoben |
+| 4.  Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 38 | geändert |
+
+ordnung, Änderung

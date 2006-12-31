@@ -4,7 +4,7 @@ nr: "773"
 title: "Energiegesetz"
 short: "KEnG"
 link: "https://srl.lu.ch/app/de/texts_of_law/773"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2005-01-01"
@@ -145,9 +145,7 @@ Die Mindestanforderungen an die Wärmeisolation von Gebäuden und die Ausnützun
 
 ## § 20 <sup>10</sup> Ausnahmen <a id="art-20"></a>
 
-Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis oder einem sinnwidrigen Ergebnis führt.
-
-IV. Förderungsmassnahmen
+Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis oder einem sinnwidrigen Ergebnis führt. IV. Förderungsmassnahmen
 
 ## § 21 Information, Beratung, Aus- und Weiterbildung <a id="art-21"></a>
 
@@ -177,9 +175,7 @@ V. Schlussbestimmungen
 
 ## § 25 Strafbestimmungen <a id="art-25"></a>
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken oder mit Haft bestraft.
-
-<sup>13</sup>
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken bestraft. <sup>13</sup>
 
 <sup>2</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -201,4 +197,54 @@ Im Namen des Grossen Rates
 
 Der Präsident: Martin Senn
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1989 517 und G 1989 220
+
+1 GR 1987 507
+
+2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+6 SRL Nr. 735
+
+7 Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
+
+8 Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+11 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+12 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+12a Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
+
+13 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+14 SRL Nr. 40
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+16 Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 1 7. Mai 1989 unbenützt ab. Tabelle der Änderungen des Energiegesetzes vom 7. März 1989 (G 1989 220)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | § 22 | aufgehoben |
+
+## § 24 geändert <a id="art-24-2"></a>
+
+| 2.  Änderung | 8. 5. 00 | K 2000 1210 | G 2000 268 | §§ 15, 16 | geändert |
+|---|---|---|---|---|---|
+| 3.  Organisationsgesetz, Änderung | 5. 6. 00 | K 2000 1492 | G 2000 273 | §§ 6, 7, 19 | geändert |
+| 4.  Änderung | 19. 1. 04 | K 2004 210 | G 2004 137 | §§ 5–8, 19, 20, 25, 27 | geändert |
+| 5.  Änderung | 14. 6. 04 | K 2004 1644 | G 2004 367 | § 24 | geändert |
+| 6.  Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 25 | geändert |
+
+ordnung, Änderung

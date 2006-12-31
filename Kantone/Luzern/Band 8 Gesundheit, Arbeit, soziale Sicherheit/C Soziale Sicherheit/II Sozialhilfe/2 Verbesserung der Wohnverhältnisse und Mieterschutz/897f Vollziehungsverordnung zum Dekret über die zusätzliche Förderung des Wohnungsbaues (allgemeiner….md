@@ -4,34 +4,32 @@ nr: "897f"
 title: "Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen)"
 short: "allgemeiner Wohnungsbau und Bau von Alterswohnungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/897f"
-version_date: "2003-10-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1959-12-21"
 in_force_since: "2003-10-01"
 source_format: "pdf"
 ---
 
-Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen)
+# Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen)
 
-\* vom 21 . Dezember 1959
+vom 21. Dezember 1959<sup>*</sup>
 
 Der Regierungsrat des Kantons Luzern,
 
-<sup>1</sup> (nachstehend Dekret gestützt auf § 15 Absatz 1 des Dekretes vom 21. April 1959 über die zusätzliche Förderung des Wohnungsbaue s genannt),
+gestützt auf § 15 Absatz 1 des Dekretes vom 21. April 1959 über die zusätzliche Förderung des Wohnungsbaues <sup>1</sup>    (nachstehend Dekret genannt),
 
 beschliesst:
 
 I. Grundsätze
 
-<sup>2</sup>
-
-# § 1 Allgemeiner Wohnungsbau und Bau von Alterswohnungen <a id="art-1"></a>
+## § 1 Allgemeiner Wohnungsbau und Bau von Alterswohnungen <sup>2</sup> <a id="art-1"></a>
 
 Der Kanton fördert den Bau von Wohnungen für Familien mit kleinen und mittleren Einkommen (allgemeiner Wohnungsbau) sowie den Bau von Kleinwohnungen für wenig bemittelte Personen im Alter von über 63 Jahren (Bau von Alterswohnungen) durch Ausrichtung von jährlichen Kapitalzinszuschüssen.
 
 ## § 2 Zuteilung der Wohnungskontingente <a id="art-2"></a>
 
-<sup>1</sup> Die Gemeinden melden dem Finanzdepartement<sup>3</sup>  innert einer von diesem festgesetzten Frist die Art, Anzahl und Grösse der im Rahmen dieser Wohnbauaktion zu beschaffenden Wohnungen.
+<sup>1</sup> Die Gemeinden melden dem Finanzdepartement <sup>3</sup>    innert einer von diesem festgesetzten Frist die Art, Anzahl und Grösse der im Rahmen dieser Wohnbauaktion zu beschaffenden Wohnungen.
 
 <sup>2</sup> Den Gemeinden wird nach Massgabe der verfügbaren Mittel, des nachgewiesenen Bedürfnisses und in billigem Verhältnis zum Gesamtwohnungsbedarf aller teilnehmenden Gemeinden ein Wohnungskontingent zugeteilt.
 
@@ -47,7 +45,7 @@ Der Kanton fördert den Bau von Wohnungen für Familien mit kleinen und mittlere
 
 <sup>1</sup> Die Wohnbauhilfe wird in erster Linie für die Erstellung von Mehrfamilienhäusern mit Drei- und Mehrzimmerwohnungen gewährt.
 
-Alterswohnungen sollen ein bis zwei Zimmer enthalten.
+<sup>2</sup> Alterswohnungen sollen ein bis zwei Zimmer enthalten.
 
 <sup>3</sup> Für Einfamilienhäuser kann die Wohnbauhilfe ausnahmsweise gewährt werden, wenn sie für kinderreiche Familien in ländlichen Verhältnissen bestimmt sind.
 
@@ -57,47 +55,41 @@ Als kinderreich werden Familien mit mindestens drei minderjährigen oder sich no
 
 ## § 6 Finanzielle Verhältnisse im allgemeinen Wohnungsbau <a id="art-6"></a>
 
-<sup>1</sup> Im allgemeinen Wohnungsbau dürfen Wohnungen nur an Familien abgegeben werden, deren reines Familieneinkommen bei Bezug der Wohnung nicht höher ist als der siebenfache Betrag des Mietzinses für diese Wohnung, höchstens aber 24000 Franken. Für jedes minderjährige oder sich in Ausbildung befindende Kind und jede andere im gemeinsamen Haushalt lebende Person, für deren Unterhalt der Haushaltvorstand aufzukommen hat, erhöht sich die zulässige Einkommensgrenze um 2000 Franken<sup>4</sup>.
+<sup>1</sup> Im allgemeinen Wohnungsbau dürfen Wohnungen nur an Familien abgegeben werden, deren reines Familieneinkommen bei Bezug der Wohnung nicht höher ist als der siebenfache Betrag des Mietzinses für diese Wohnung, höchstens aber 24 000 Franken. Für jedes minderjährige oder sich in Ausbildung befindende Kind und jede andere im gemeinsamen Haushalt lebende Person, für deren Unterhalt der Haushaltvorstand aufzukommen hat, erhöht sich die zulässige Einkommensgrenze um 2000 Franken. <sup>4</sup>
 
-<sup>2</sup> Als massgebliches Familieneinkommen wird das Einkommen des Haushaltvorstandes ganz, das Einkommen der Ehefrau zur Hälfte und dasjenige der im gemeinsamen Haushalt lebenden Kinder und übrigen Familienglieder zu einem Drittel angerechnet.
+<sup>2</sup> Als massgebliches Familieneinkommen wird das grössere der beiden Einkommen der Ehegatten oder der eingetragenen Partner ganz, das kleinere der beiden Einkommen der Ehegatten oder der eingetragenen Partner zur Hälfte und dasjenige der im gemeinsamen Haushalt lebenden Kinder und übrigen Familienglieder zu einem Drittel angerechnet. <sup>4a</sup>
 
-<sup>3</sup> DieBelastung des anrechenbaren reinen Familieneinkommens durch Mietzinse oder Eigentümerlasten soll in der Regel nicht höher als 25 Prozent sein.
+<sup>3</sup> Die Belastung des anrechenbaren reinen Familieneinkommens durch Mietzinse oder Eigentümerlasten soll in der Regel nicht höher als 25 Prozent sein.
 
-<sup>4</sup> Das Reinvermögen abzüglich ausgewiesene Schulden soll nicht mehr als 60000 Franken betragen. Für jedes im gemeinsamen Haushalt lebende minderjährige oder sich noch in Ausbildung befindende Kind und jede andere im gemeinsamen Haushalt lebende Person, für deren Unterhalt der Haushaltvorstand aufzukommen hat, erhöht sich die zulässige Vermögensgrenze um 6000 Franken<sup>4</sup>.
+<sup>4</sup> Das Reinvermögen abzüglich ausgewiesene Schulden soll nicht mehr als 60 000 Franken betragen. Für jedes im gemeinsamen Haushalt lebende minderjährige oder sich noch in Ausbildung befindende Kind und jede andere im gemeinsamen Haushalt lebende Person, für deren Unterhalt der Haushaltvorstand aufzukommen hat, erhöht sich die zulässige Vermögensgrenze um 6000 Franken. <sup>4</sup>
 
 <sup>5</sup> Für die Festsetzung des reinen Familieneinkommens und Reinvermögens ist die letzte Staatssteuerveranlagung massgebend; nötigenfalls können weitere Unterlagen (Lohnausweis usw.) beigezogen werden.
 
-## § 7<sup>5</sup> Finanzielle Verhältnisse bei Alterswohnungen <a id="art-7"></a>
+## § 7 <sup>5</sup> Finanzielle Verhältnisse bei Alterswohnungen <a id="art-7"></a>
 
-Alterswohnungen dürfen nur an Einzelpersonen, deren Reineinkommen 12000 Franken, und an Ehepaare, deren Reineinkommen 16000
+Alterswohnungen dürfen nur an Einzelpersonen, deren Reineinkommen 12 000 Franken, und an Ehepaare oder eingetragene Partner, deren Reineinkommen 16 000 Franken nicht übersteigt, abgegeben werden. Das Reinvermögen wird mit <sup>1</sup>/<sup>20</sup> des 60 000 Franken übersteigenden Betrages als Einkommen angerechnet.
 
-<sup>1</sup> <sup>20</sup> Franken nicht übersteigt, abgegeben werden. Das Reinvermögen wird mit / des 60000 Franken übersteigenden Betrages als Einkommen angerechnet.
+## § 7<sup>bis</sup><sup>6</sup> Anpassung der Höchstansätze <a id="art-7bis"></a>
 
-bis <sup>6</sup>
-
-## § 7 Anpassung der Höchstansätze <a id="art-7-2"></a>
-
-Die Höchstansätze für Einkommen und Vermögen gemäss den §§ 6 und 7 gelten für den Stand des Landesindexes für Konsumentenpreise von 127,1 Punkten. Bei einer Veränderung dieses Indexes um 10 Prozent sind die Einkommens- und Vermögensgrenzen von der kantonalen
-
-<sup>7</sup> entsprechend anzupassen. Liegenschaftsverwaltung
+Die Höchstansätze für Einkommen und Vermögen gemäss den §§ 6 und 7 gelten für den Stand des Landesindexes für Konsumentenpreise von 127,1 Punkten. Bei einer Veränderung dieses Indexes um 10 Prozent sind die Einkommens- und Vermögensgrenzen von dem kantonalen Amt für Hochbauten und Immobilien <sup>7</sup>    entsprechend anzupassen.
 
 ## § 8 Kosten der Wohnungen <a id="art-8"></a>
 
-<sup>1</sup> Im allgemeinen Wohnungsbau dürfen die Bruttoanlagekosten, inbegriffen Bauland, Erschliessungs- und Umgebungsarbeiten, Bauzinsen und Gebühren, 36000 Franken pro Dreizimmerwohnung nicht überschreiten; für jedes Zimmer mehr oder weniger erhöht oder vermindert sich diese Kostengrenze um 9000 Franken. Bei Bauten mit ausschliesslich Alterswohnungen dürfen die Bruttoanlagekosten in der Regel 30000 Franken pro Wohnung nicht übersteigen.
+<sup>1</sup> Im allgemeinen Wohnungsbau dürfen die Bruttoanlagekosten, inbegriffen Bauland, Erschliessungs- und Umgebungsarbeiten, Bauzinsen und Gebühren, 36 000 Franken pro Dreizimmerwohnung nicht überschreiten; für jedes Zimmer mehr oder weniger erhöht oder vermindert sich diese Kostengrenze um 9000 Franken.
+
+<sup>2</sup> Bei Bauten mit ausschliesslich Alterswohnungen dürfen die Bruttoanlagekosten in der Regel 30 000 Franken pro Wohnung nicht übersteigen.
 
 <sup>3</sup> Bei Änderung des Baukostenindexes, bei Bauten in städtischen Verhältnissen sowie Einfamilienhäusern kann das Finanzdepartement die Ansätze entsprechend ändern.
 
 ## § 9 Grundrissflächen <a id="art-9"></a>
 
-<sup>1</sup> Wohn- und Schlafzimmer mit weniger als 10 m<sup>2</sup> Grundrissfläche gelten nicht als ganze Zimmer im Sinne dieser Verordnung. Die Grundrissfläche des Wohnzimmers muss bei einer Dreizimmerwohnung mindestens 16 m<sup>2</sup> , bei einer Vierzimmerwohnung mindestens 17 bis 18<sup>2</sup> m und bei Fünf- und Mehrzimmerwohnungen wenigstens 19 bis 20 m<sup>2</sup> betragen, das Elternschlafzimmer in der Regel 14 m .
-
-<sup>2</sup>
+<sup>1</sup> Wohn- und Schlafzimmer mit weniger als 10 m<sup>2</sup> Grundrissfläche gelten nicht als ganze Zimmer im Sinne dieser Verordnung. Die Grundrissfläche des Wohnzimmers muss bei einer Dreizimmerwohnung mindestens 16 m<sup>2</sup>, bei einer Vierzimmerwohnung mindestens 17 bis 18 m <sup>2</sup> und bei Fünf- und Mehrzimmerwohnungen wenigstens 19 bis 20 m<sup>2</sup> betragen, das Elternschlafzimmer in der Regel 14 m <sup>2</sup>.
 
 <sup>2</sup> Als halbe Zimmer werden angerechnet:
 
-<sup>2</sup> a.    Wohnräume mit 6 bis 10 m Grundrissfläche;
+a.    Wohnräume mit 6 bis 10 m<sup>2</sup> Grundrissfläche;
 
-<sup>2</sup> b.   Essküchen mit einer Grundrissfläche von wenigstens 10 m ;
+b.   Essküchen mit einer Grundrissfläche von wenigstens 10 m <sup>2</sup>;
 
 c.    Wohndielen mit wenigstens 6 m<sup>2</sup> verkehrsfreier Grundrissfläche mit Fenstern ins Freie;
 
@@ -121,7 +113,15 @@ d.   Zimmer ohne Fenster ins Freie sind unzulässig.
 
 <sup>1</sup> Sind die Landkosten im Vergleich zu den Gesamtbaukosten oder den in der betreffenden Gegend geltenden Landpreisen übersetzt, so kann die Gewährung der Wohnbauhilfe verweigert werden. Die Landkosten gelten insbesondere dann als übersetzt, wenn sie mit den Kosten für die Erschliessung der Bauparzelle, jedoch ohne die Kosten der Umgebungsarbeiten, mehr als 20 Prozent der Bruttoanlagekosten gemäss § 8 dieser Verordnung betragen.
 
-<sup>2</sup> Bei Baurecht wird als Landpreis der mit dem Zinssatz für die 1. Hypothek kapitalisierte Baurechtszins angenommen. Zusicherung ohne die ausdrückliche Bewilligung der zuständigen Behörden begonnen oder ausgeführt worden sind;
+<sup>2</sup> Bei Baurecht wird als Landpreis der mit dem Zinssatz für die 1. Hypothek kapitalisierte Baurechtszins angenommen.
+
+## § 12 Ausschluss der Wohnbauhilfe <a id="art-12"></a>
+
+Von der Wohnbauhilfe sind ausgeschlossen:
+
+a.    Einzimmerwohnungen, ausgenommen Alterswohnungen;
+
+b.   Wohnbauten, für die bereits auf Grund anderer Erlasse Leistungen zugesichert oder ausgerichtet worden sind oder die schon vor Erlass der Zusicherung ohne die ausdrückliche Bewilligung der zuständigen Behörden begonnen oder ausgeführt worden sind;
 
 c.    Wohnbauten, bei denen die vorgesehenen Kapitalverzinsungen die üblichen Ansätze übersteigen;
 
@@ -147,7 +147,7 @@ Die Gewährung der Wohnbauhilfe an Wohnungen, die Arbeitnehmern bestimmter Arbei
 
 <sup>1</sup> Die Kapitalzinszuschüsse werden dem jeweiligen Eigentümer der betreffenden Liegenschaft ausbezahlt.
 
-<sup>2</sup> Die Abtretung des Anspruches auf die zugesicherte Hilfe bedarf der schriftlichen Zustimmung der kantonalen Liegenschaftsverwaltung<sup>8</sup> . Diese Zustimmung darf nur erteilt werden, sofern der Zessionar sich verpflichtet, die Leistungen nur für Zins- und Amortisationszahlungen zu verwenden.
+<sup>2</sup> Die Abtretung des Anspruches auf die zugesicherte Hilfe bedarf der schriftlichen Zustimmung des kantonalen Amtes für Hochbauten und Immobilien. Diese Zustimmung darf nur erteilt werden, sofern der Zessionar sich verpflichtet, die Leistungen nur für Zins- und Amortisationszahlungen zu verwenden.
 
 <sup>3</sup> Die Verrechnung zugesicherter Leistungen des Kantons, der Gemeinden und Dritter ist unzulässig.
 
@@ -155,15 +155,15 @@ II. Besondere Bestimmungen
 
 ## § 16 Mietzinsfestsetzung <a id="art-16"></a>
 
-<sup>1</sup> Die Gesuche um Genehmigung der Mietzinsfestsetzung oder -erhöhung sind der kantonalen Liegenschaftsverwaltung einzureichen.
+<sup>1</sup> Die Gesuche um Genehmigung der Mietzinsfestsetzung oder -erhöhung sind dem kantonalen Amt für Hochbauten und Immobilien einzureichen.
 
-<sup>2</sup> Die Mietzinse sind so festzusetzen, dass sie, nach Abzug der von den Gemeinwesen zugesicherten Leistungen, die tatsächliche Verzinsung des Fremdkapitals und die Verzinsung der investierten eigenen Mittel in normalem Umfang zum Ansatz der Luzerner Kantonalbank für die 1. Hypothek sowie in der Regel einen Zuschlag von höchstens 2 Prozent der auf Grund der Abrechnung genehmigten Bruttoanlagekosten, abzüglich Landwert, decken. Nachträgliche, wertvermehrende Aufwendungen, die ohne schriftliche Bewilligung der kantonalen Liegenschaftsverwaltung vorgenommen wurden, werden bei der Genehmigung der Festsetzung oder Erhöhung der Mietzinse nicht berücksichtigt.
+<sup>2</sup> Die Mietzinse sind so festzusetzen, dass sie, nach Abzug der von den Gemeinwesen zugesicherten Leistungen, die tatsächliche Verzinsung des Fremdkapitals und die Verzinsung der investierten eigenen Mittel in normalem Umfang zum Ansatz der Luzerner Kantonalbank für die 1. Hypothek sowie in der Regel einen Zuschlag von höchstens 2 Prozent der auf Grund der Abrechnung genehmigten Bruttoanlagekosten, abzüglich Landwert, decken. Nachträgliche, wertvermehrende Aufwendungen, die ohne schriftliche Bewilligung des kantonalen Amtes für Hochbauten und Immobilien vorgenommen wurden, werden bei der Genehmigung der Festsetzung oder Erhöhung der Mietzinse nicht berücksichtigt.
 
-<sup>3</sup> Die kantonale Liegenschaftsverwaltung ist befugt, bei der Mietzinsfestsetzung den Zuschlag für Gebäudeunterhalt, öffentliche Abgaben und Altersentwertung nach den jeweils gültigen Ansätzen der eidgenössischen Bestimmungen je nach dem Alter der Gebäude zu berücksichtigen, sofern die Wohnungen fachgemäss unterhalten werden<sup>9</sup>.
+<sup>3</sup> Das kantonale Amt für Hochbauten und Immobilien ist befugt, bei der Mietzinsfestsetzung den Zuschlag für Gebäudeunterhalt, öffentliche Abgaben und Altersentwertung nach den jeweils gültigen Ansätzen der eidgenössischen Bestimmungen je nach dem Alter der Gebäude zu berücksichtigen, sofern die Wohnungen fachgemäss unterhalten werden. <sup>9</sup>
 
 ## § 17 Beginn der Arbeiten <a id="art-17"></a>
 
-<sup>1</sup> Mit der Bauausführung darf erst begonnen werden, wenn über das Beitragsgesuch entschieden ist. In Ausnahmefällen kann die kantonale Liegenschaftsverwaltung die Bewilligung zur vorzeitigen Inangriffnahme der Arbeiten erteilen.
+<sup>1</sup> Mit der Bauausführung darf erst begonnen werden, wenn über das Beitragsgesuch entschieden ist. In Ausnahmefällen kann das kantonale Amt für Hochbauten und Immobilien die Bewilligung zur vorzeitigen Inangriffnahme der Arbeiten erteilen.
 
 <sup>2</sup> Die Zusicherung verfällt, wenn die Bauausführung nicht innerhalb von sechs Monaten seit der Zusicherung der Wohnbauhilfe in Angriff genommen und ohne Unterbruch weitergeführt wird.
 
@@ -175,17 +175,19 @@ II. Besondere Bestimmungen
 
 ## § 19 Vergebung der Arbeiten <a id="art-19"></a>
 
-<sup>1</sup> Die Arbeiten und Lieferungen sind nach wirtschaftlichen Grundsätzen und zu angemessenen Konkurrenzpreisen an ausgewiesene Handwerker, Unternehmer und Lieferanten der betreffenden Fachgebiete zu vergeben, die die Arbeitsbedingungen der geltenden Gesamtarbeitsverträge einhalten. Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der Genehmigung der kantonalen Liegenschaftsverwaltung, die sie nur erteilt, wenn nach Prüfung der Unterlagen Gewähr dafür besteht, dass dadurch die Bauausführung nicht verteuert wird.
+<sup>1</sup> Die Arbeiten und Lieferungen sind nach wirtschaftlichen Grundsätzen und zu angemessenen Konkurrenzpreisen an ausgewiesene Handwerker, Unternehmer und Lieferanten der betreffenden Fachgebiete zu vergeben, die die Arbeitsbedingungen der geltenden Gesamtarbeitsverträge einhalten. Abmachungen über die Ausführung in Regie oder zu Pauschalpreisen bedürfen der Genehmigung des kantonalen Amtes für Hochbauten und Immobilien, das sie nur erteilt, wenn nach Prüfung der Unterlagen Gewähr dafür besteht, dass dadurch die Bauausführung nicht verteuert wird.
 
 <sup>2</sup> Vorschriften irgendwelcher Art, die den Bauherrn verpflichten, die Vergebung der Arbeiten auf ortsansässige oder bestimmte Handwerker, Unternehmer und Lieferanten zu beschränken, sind unzulässig.
 
 ## § 20 Änderung der Projekte und ausgeführten Bauten <a id="art-20"></a>
 
-Bauherrschaft und Bauleitung sind verpflichtet, die Bauten nach den genehmigten Projektunterlagen auszuführen. Die nachträgliche Änderung der Projekte und der ausgeführten Bauten bedarf der schriftlichen Zustimmung der kantonalen Liegenschaftsverwaltung. Diese Zustimmung darf nur erteilt werden, wenn die Voraussetzungen und Bedingungen für die Gewährung der Wohnbauhilfe nach wie vor erfüllt bleiben.
+Bauherrschaft und Bauleitung sind verpflichtet, die Bauten nach den genehmigten Projektunterlagen auszuführen. Die nachträgliche Änderung der Projekte und der ausgeführten Bauten bedarf der schriftlichen Zustimmung des kantonalen Amtes für Hochbauten und Immobilien. Diese Zustimmung darf nur erteilt werden, wenn die Voraussetzungen und Bedingungen für die Gewährung der Wohnbauhilfe nach wie vor erfüllt bleiben.
 
 ## § 21 Bewohnung und Untermiete <a id="art-21"></a>
 
-<sup>1</sup> Im allgemeinen Wohnungsbau sind in erster Linie Familien mit minderjährigen Kindern zu berücksichtigen. Die Zahl der im gemeinsamen Haushalt lebenden Familienglieder soll der Zimmerzahl der Wohnung entsprechen. Eine Wohnung darf nur von einer Familie bewohnt werden. Untermiete ist grundsätzlich nicht gestattet; bei Vorliegen besonderer Verhältnisse kann der Gemeinderat Ausnahmen bewilligen.
+<sup>1</sup> Im allgemeinen Wohnungsbau sind in erster Linie Familien mit minderjährigen Kindern zu berücksichtigen. Die Zahl der im gemeinsamen Haushalt lebenden Familienglieder soll der Zimmerzahl der Wohnung entsprechen.
+
+<sup>2</sup> Eine Wohnung darf nur von einer Familie bewohnt werden. Untermiete ist grundsätzlich nicht gestattet; bei Vorliegen besonderer Verhältnisse kann der Gemeinderat Ausnahmen bewilligen.
 
 <sup>3</sup> Bei den Alterswohnungen hat die Zahl der Bewohner bei Beginn des Mietverhältnisses mindestens der Zimmerzahl der Wohnung zu entsprechen.
 
@@ -211,9 +213,7 @@ b.   wenn eine Wohnung nachträglich ganz oder teilweise zu andern als Wohnzweck
 
 c.    wenn die gemäss § 16 dieser Verordnung genehmigten Mietzinse nicht eingehalten werden;
 
-d.   wenn das ursprünglich den Vorschriften entsprechende anrechenbare Familieneinkommen oder -vermögen der Bewohner die Ansätze
-
-<sup>10</sup> gemäss den §§ 6 und 7 dieser Verordnung um mehr als 10 Prozent übersteigt.
+d.   wenn das ursprünglich den Vorschriften entsprechende anrechenbare Familieneinkommen oder - vermögen der Bewohner die Ansätze gemäss den §§ 6 und 7 dieser Verordnung um mehr als 10 Prozent übersteigt. <sup>10</sup>
 
 ## § 25 Einstellung der Wohnbauhilfe <a id="art-25"></a>
 
@@ -223,13 +223,13 @@ d.   wenn das ursprünglich den Vorschriften entsprechende anrechenbare Familien
 
 ## § 26 Herabsetzung der Wohnbauhilfe <a id="art-26"></a>
 
-zugesicherte Wohnbauhilfe kann entsprechend herabgesetzt werden, wenn die Die gemäss Dekret Verbilligungsnotwendigkeit nachträglich infolge Senkung des Hypothekarzinsfusses geringer wird.
+Die gemäss Dekret <sup>11</sup>    zugesicherte Wohnbauhilfe kann entsprechend herabgesetzt werden, wenn die Verbilligungsnotwendigkeit nachträglich infolge Senkung des Hypothekarzinsfusses geringer wird.
 
 ## § 27 Meldepflicht <a id="art-27"></a>
 
-Die Eigentümer sind verpflichtet, Zweckentfremdungen der kantonalen Liegenschaftsverwaltung unverzüglich zu melden.
+<sup>1</sup> Die Eigentümer sind verpflichtet, Zweckentfremdungen der kantonalen Liegenschaftsverwaltung unverzüglich zu melden.
 
-<sup>2</sup> Der Erwerber eines Wohnungsbaues ist verpflichtet, den Eigentumsübergang der kantonalen Liegenschaftsverwaltung zu melden.
+<sup>2</sup> Der Erwerber eines Wohnungsbaues ist verpflichtet, den Eigentumsübergang dem kantonalen Amt für Hochbauten und Immobilien zu melden.
 
 <sup>3</sup> Weniger als 30 Tage vor Ende des Kalenderhalbjahres erstattete Meldungen werden erst auf Ende des nächsten Kalenderhalbjahres berücksichtigt.
 
@@ -255,33 +255,33 @@ Landerwerbsbeleg;
 
 –    bei juristischen Personen: Statuten.
 
-<sup>2</sup> Die kantonale Liegenschaftsverwaltung ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
+<sup>2</sup> Das kantonale Amt für Hochbauten und Immobilien ist berechtigt, allfällig weitere zur Beurteilung der Beitragsberechtigung des Gesuchstellers und des Bauvorhabens notwendige Unterlagen einzuverlangen.
 
 <sup>3</sup> Zur grundsätzlichen Vorabklärung soll vorgängig der Gesuchseingabe eine Vorprüfung des Projekts erfolgen. Hiezu sind die Projektpläne 1:100 (mit eingezeichneter Möblierung), der Situationsplan, die kubische Berechnung und ein approximativer Kostenvoranschlag einzureichen.
 
 <sup>4</sup> Sofern in einer Gemeinde die Gesuche das zugeteilte Wohnungskontingent übersteigen, wird zur Auswahl der geeignetsten Bauprojekte das Verfahren nach Absatz 3 angewendet. Bei annähernd gleichen Vorzügen werden jene Bauprojekte berücksichtigt, die im Verhältnis zu den dafür aufzuwendenden Mitteln besser geeignet sind, das mit der Aktion verfolgte Ziel zu erreichen.
 
-Die Gesuche um Zusicherung von Beiträgen an die Aufwendungen für den baulichen Luftschutz sind gemäss dem hiefür geltenden Verfahren besonders einzureichen.
+<sup>5</sup> Die Gesuche um Zusicherung von Beiträgen an die Aufwendungen für den baulichen Luftschutz sind gemäss dem hiefür geltenden Verfahren besonders einzureichen.
 
 ## § 29 Prüfung der Gesuche <a id="art-29"></a>
 
-Der Gemeinderat hat die eingegangenen Gesuche auf ihr Bedürfnis und die Unterlagen auf deren formelle Richtigkeit zu prüfen. Gesuche, die die formellen Voraussetzungen dieser Verordnung nicht erfüllen, sind an den Gesuchsteller zur Vervollständigung zurückzuweisen.
+<sup>1</sup> Der Gemeinderat hat die eingegangenen Gesuche auf ihr Bedürfnis und die Unterlagen auf deren formelle Richtigkeit zu prüfen. Gesuche, die die formellen Voraussetzungen dieser Verordnung nicht erfüllen, sind an den Gesuchsteller zur Vervollständigung zurückzuweisen.
 
-<sup>2</sup> Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an die kantonale Liegenschaftsverwaltung weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
+<sup>2</sup> Der Gemeinderat leitet die Gesuche nach Prüfung und Beschlussfassung unter Beilage der schriftlichen Erklärung bezüglich Übernahme der Gemeindeleistungen an das kantonale Amt für Hochbauten und Immobilien weiter. Der Gemeinderat hat nicht nur die empfohlenen, sondern alle eingereichten Gesuche weiterzuleiten.
 
 ## § 30 Beitragszusicherung und Annahmeerklärung <a id="art-30"></a>
 
-<sup>12</sup> Absatz 1
+Absatz 1 <sup>12</sup>
 
-<sup>2</sup> Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller durch die kantonale Liegenschaftsverwaltung schriftlich eröffnet. Der Gesuchsteller hat dieser innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
+<sup>2</sup> Die Verfügung über die gesamten zugesicherten Leistungen der Gemeinwesen wird dem Gesuchsteller durch das kantonale Amt für Hochbauten und Immobilien schriftlich eröffnet. Der Gesuchsteller hat diesem innert Monatsfrist seit Eingang der Verfügung Mitteilung zu machen, ob er die an die Zusicherung der Wohnbauhilfe geknüpften Bedingungen annehmen will oder nicht.
 
 ## § 31 Bauabrechnung <a id="art-31"></a>
 
-<sup>1</sup> Nach Bauvollendung hat die Bauherrschaft der kantonalen Liegenschaftsverwaltung eine von ihr und vom Bauleiter unterzeichnete detaillierte Bauabrechnung mit den visierten Originalrechnungsbelegen, Quittungen, Verträgen, Kaufsurkunden sowie der Mieterliste einzureichen. Die Aufwendungen sind in der Bauabrechnung nach Arbeitsgattungen zusammenzustellen; allfällige Rückvergütungen und Abzüge sind von den Gesamtbeträgen abzuziehen.
+<sup>1</sup> Nach Bauvollendung hat die Bauherrschaft dem kantonalen Amt für Hochbauten und Immobilien eine von ihr und vom Bauleiter unterzeichnete detaillierte Bauabrechnung mit den visierten Originalrechnungsbelegen, Quittungen, Verträgen, Kaufsurkunden sowie der Mieterliste einzureichen. Die Aufwendungen sind in der Bauabrechnung nach Arbeitsgattungen zusammenzustellen; allfällige Rückvergütungen und Abzüge sind von den Gesamtbeträgen abzuziehen.
 
 <sup>2</sup> Bezieht sich die Wohnbauhilfe auf mehrere selbständige Bauten, so ist über jeden Wohnbau getrennt abzurechnen, auch wenn er im Grundbuch nicht als selbständige Liegenschaft erscheint.
 
-<sup>3</sup> Die kantonale Liegenschaftsverwaltung prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten.
+<sup>3</sup> Das kantonale Amt für Hochbauten und Immobilien prüft die Bauabrechnungen auf ihre Richtigkeit und ermittelt die endgültigen Anlagekosten.
 
 ## § 32 Auszahlung <a id="art-32"></a>
 
@@ -291,21 +291,19 @@ Der Gemeinderat hat die eingegangenen Gesuche auf ihr Bedürfnis und die Unterla
 
 <sup>3</sup> Für grössere Bauvorhaben, deren Abrechnung längere Zeit in Anspruch nimmt, können halbjährliche Abschlagszahlungen bis zu 80 Prozent des auf Grund von Absatz 1 bestehenden Anspruches ausgerichtet werden.
 
-Die Kapitalzinszuschüsse werden halbjährlich, auf Ende eines halben Kalenderjahres, an den Berechtigten ausgerichtet. Die Auszahlungen beziehen sich jeweils auf das halbe Kalenderjahr, in das der Auszahlungstermin fällt.
+<sup>4</sup> Die Kapitalzinszuschüsse werden halbjährlich, auf Ende eines halben Kalenderjahres, an den Berechtigten ausgerichtet. Die Auszahlungen beziehen sich jeweils auf das halbe Kalenderjahr, in das der Auszahlungstermin fällt.
 
 <sup>5</sup> Gemäss Absatz 1 geschuldete, aber wegen Verzögerung der Genehmigung der Bauabrechnung nicht rechtzeitig erfolgte Zahlungen werden bei der ersten Fälligkeit nachgeleistet. Zinsen werden nicht geschuldet.
 
 ## § 33 Kontrolle durch die Gemeinden <a id="art-33"></a>
 
-Die Einkommens- und Vermögensverhältnisse der Bewohner der durch Wohnbauhilfe begünstigten Wohnbauten sind alle zwei Jahre durch den Gemeinderat zu prüfen. Das Prüfungsergebnis ist jeweils an die kantonale Liegenschaftsverwaltung weiterzuleiten.
-
-IV. Sanktionen und Strafbestimmungen
+Die Einkommens- und Vermögensverhältnisse der Bewohner der durch Wohnbauhilfe begünstigten Wohnbauten sind alle zwei Jahre durch den Gemeinderat zu prüfen. Das Prüfungsergebnis ist jeweils an das kantonale Amt für Hochbauten und Immobilien weiterzuleiten. IV. Sanktionen und Strafbestimmungen
 
 ## § 34 Administrative und strafrechtliche Sanktionen <a id="art-34"></a>
 
 <sup>1</sup> Werden Behörden durch unrichtige Angaben oder Unterdrückung von Tatsachen irregeführt oder wird eine solche Irreführung versucht, so kann die Zusicherung der Wohnbauhilfe verweigert werden; bereits abgegebene Zusicherungen können rückgängig gemacht und geleistete Zahlungen zurückgefordert werden.
 
-<sup>2</sup> Fehlbare Gesuchsteller oder aus der Zusicherung Berechtigte können von der Gewährung der Wohnbauhilfe im Sinne des Dekretes<sup>13</sup>  oder anderer Erlasse des Kantons ausgeschlossen werden. Ist der Fehlbare durch Arbeiten oder Lieferungen am Bau beteiligt, so kann ihm die Mitwirkung bei andern von den Gemeinwesen in Auftrag gegebenen oder unterstützten Bauten verweigert werden.
+<sup>2</sup> Fehlbare Gesuchsteller oder aus der Zusicherung Berechtigte können von der Gewährung der Wohnbauhilfe im Sinne des Dekretes <sup>13</sup>    oder anderer Erlasse des Kantons ausgeschlossen werden. Ist der Fehlbare durch Arbeiten oder Lieferungen am Bau beteiligt, so kann ihm die Mitwirkung bei andern von den Gemeinwesen in Auftrag gegebenen oder unterstützten Bauten verweigert werden.
 
 <sup>3</sup> Die strafrechtliche Verfolgung bleibt vorbehalten.
 
@@ -315,28 +313,59 @@ IV. Sanktionen und Strafbestimmungen
 
 <sup>2</sup> Wird die verlangte Auskunft oder Einsichtnahme verweigert, so kann die Zusicherung oder Ausrichtung der Wohnbauhilfe verweigert, und erbrachte Leistungen können zurückgefordert werden. Am Bau beteiligte Handwerker, Unternehmer, Lieferanten und Architekten können von der Mitwirkung bei andern von den Gemeinwesen in Auftrag gegebenen oder unterstützten Bauten ausgeschlossen werden.
 
-<sup>3</sup> Artikel 292 des Strafgesetzbuches<sup>14</sup>  bleibt vorbehalten.
+<sup>3</sup> Artikel 292 des Strafgesetzbuches <sup>14</sup>    bleibt vorbehalten.
 
-V. Schlussbestimmungen Liegenschaftsverwaltung beauftragt.
+V. Schlussbestimmungen
+
+## § 36 Vollzug <a id="art-36"></a>
+
+Mit dem Vollzug des Dekretes und dieser Verordnung werden das kantonale Finanzdepartement und das ihm unterstellte kantonale Amt für Hochbauten und Immobilien beauftragt.
 
 ## § 37 Inkrafttreten <a id="art-37"></a>
 
-Diese Verordnung tritt am 1. Januar 1960 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 21. Dezember 1959
+Diese Verordnung tritt am 1. Januar 1960 in Kraft. Sie ist zu veröffentlichen. Luzern, 21. Dezember 1959
 
 Im Namen des Regierungsrates
 
 Der Schultheiss: Bühlmann
 
-Der Staatsschreiber: Düring
+Der Staatsschreiber: Düring * V XV 955
 
-§ 12 Ausschluss der Wohnbauhilfe
+1 G XV 485. Aufgehoben durch G über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (SRL Nr. 897).
 
-Von der Wohnbauhilfe sind ausgeschlossen:
+2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
 
-a. Einzimmerwohnungen, ausgenommen Alterswohnungen;
+3 Gemäss Änderung des Organisationsgesetzes vom 5. Juni 2000, in Kraft seit dem 1. Januar 2001 (G 2000 273), wurde in den §§ 2, 8, 9 und 36 die Bezeichnung «Baudepartement» durch «Finanzdepartement» ersetzt.
 
-b. Wohnbauten, für die bereits auf Grund anderer Erlasse Leistungen zugesichert oder ausgerichtet worden sind oder die schon vor Erlass der
+4 Fassung gemäss Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
 
-Mit dem Vollzug des Dekretes und dieser Verordnung werden das kantonale Finanzdepartement und die ihm unterstellte kantonale
+4a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+5 Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+6 Eingefügt gemäss Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
+
+7 Gemäss Änderung vom 23. September 2003 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Oktober 2003 (G 2003 303), wurde in den §§ 7<sup>bis</sup><sup>, 15–17, 19, 20, 27–31,</sup> 33 und 36 die Bezeichnung «Liegenschaftsverwaltung» durch «Amt für Hochbauten und Immobilien» ersetzt.
+
+9 Eingefügt durch Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
+
+10 Fassung gemäss Änderung vom 16. April 1973, in Kraft seit dem 1. Mai 1973 (V XVIII 651).
+
+11 G XV 485. Aufgehoben durch G über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (SRL Nr. 897).
+
+12 Aufgehoben durch V über die Berechtigung zur Verfügung über Kredite vom 24. Februar 1989, in Kraft seit dem 1. April 1989 (G 1989 66).
+
+13 G XV 485. Aufgehoben durch G über Wohnbau- und Eigentumsförderung vom 28. Juni 1983 (SRL Nr. 897).
+
+14 SR 311.0 Tabelle der Änderungen der Vollziehungsverordnung zum Dekret über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen) vom 21. Dezember 1959 (V XV 955)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Band/Jahrgang Seite |  | Änderung |
+| 1.  V zur Änderung der VV vom | 16. 4.73 | K 1973 559 | V XVIII 651 | §§ 6, 7, 16, 24 § 7<sup>bis</sup> | geändert eingefügt |
+
+- 21. Dezember 1959 zum D über die zusätzliche Förderung des Wohnungsbaues (allgemeiner Wohnungsbau und Bau von Alterswohnungen)
+
+| 2.  V über die Berechtigung zur Verfügung über Kredite | 24. 2. 89 | — | G 1989 66 | § 30 | geändert |
+|---|---|---|---|---|---|
+| 3.  Änderung | 1. 12. 06 | — | G 2006 377 | §§ 6, 7 | geändert |

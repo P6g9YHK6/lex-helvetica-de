@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -205,9 +205,9 @@ Für die erforderlichen Rechte an Grundstücken und entgegenstehende andere Rech
 
 <sup>2</sup> Der Konzessionär oder die Konzessionärin hat insbesondere entschädigungslos hinzunehmen:
 
-a.    die vorübergehende Behinderung oder Unterbrechung der Wassernutzung infolge von wasserbaulichen Massnahmen,
+a.    die vorübergehende Behinderung oder Unterbrechung der Wassernutzung infolge von wasserbaulichen Massnahmen, b.   die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44),
 
-b.   die Einschränkung der Wassernutzung in Notsituationen (§§ 43–44), c.    den Wasserbezug für Hilfeleistungen und Übungen der Feuerwehr und des Zivilschutzes.
+c.    den Wasserbezug für Hilfeleistungen und Übungen der Feuerwehr und des Zivilschutzes.
 
 ## § 18 Verhältnis unter mehreren Konzessionären und Konzessionärinnen <a id="art-18"></a>
 
@@ -349,8 +349,6 @@ III. Versorgung mit Wasser
 
 <sup>2</sup> Vorbehalten bleibt die Versorgung mit Wasser aus bestehenden Anlagen und aus eigener Quelle.
 
-<sup>2.</sup> Aufgaben der Gemeinden
-
 ## § 35 Wasserversorgung <a id="art-35"></a>
 
 <sup>1</sup> Die Gemeinden planen und betreiben die Wasserversorgung.
@@ -425,7 +423,9 @@ e.    das Recht zur Beendigung des Versorgungsverhältnisses.
 
 <sup>6</sup> Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 <sup>7a</sup>    und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
 
-<sup>7b</sup> . <sup>8</sup> 3. Aufgaben des Kantons
+<sup>7b</sup> . <sup>8</sup>
+
+3\. Aufgaben des Kantons
 
 ## § 41 Koordination <a id="art-41"></a>
 
@@ -511,7 +511,7 @@ Für die Forderungen aus den Wassernutzungs- und Wasserbezugsverhältnissen (§�
 
 ## § 51 Strafen <a id="art-51"></a>
 
-<sup>1</sup> Mit Haft oder Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich
+<sup>1</sup> Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich <sup>10a</sup>
 
 a.    Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -537,9 +537,9 @@ d.   falsche Auskünfte über die Wassernutzung erteilt, um sich dadurch Vorteil
 
 <sup>1</sup> Der Regierungsrat erlässt die Vollzugsvorschriften.
 
-<sup>2</sup> Er regelt insbesondere
+<sup>2</sup> Er regelt insbesondere a.    die Zuständigkeit der kantonalen Behörden,
 
-a.    die Zuständigkeit der kantonalen Behörden, b.   die erforderlichen Pläne und weiteren Gesuchsunterlagen für Bewilligungen und Konzessionen,
+b.   die erforderlichen Pläne und weiteren Gesuchsunterlagen für Bewilligungen und Konzessionen,
 
 c.    den Bedarfsnachweis für Wassernutzungen,
 
@@ -575,9 +575,9 @@ b.   die Ausnützung der Wasserkraft durch Anlagen, für die sich ehehafte Recht
 
 a.    der oder die Berechtigte Nutzungsrechte während zehn Jahren ganz oder teilweise nicht ausgeübt hat,
 
-b.   die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht,
+b.   die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht, c.    die Anlage verlegt wird,
 
-c.    die Anlage verlegt wird, d.   der Nutzungszweck ändert,
+d.   der Nutzungszweck ändert,
 
 e.    der oder die Berechtigte ausdrücklich auf sie verzichtet.
 
@@ -609,9 +609,9 @@ VII. Schlussbestimmungen
 
 ## § 60 Aufhebung von Gesetzen <a id="art-60"></a>
 
-Folgende Gesetze werden aufgehoben:
+Folgende Gesetze werden aufgehoben: a.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>13</sup>   ,
 
-a.    Gesetz über die Nutzung des Grundwassers vom 14. September 1965 <sup>13</sup>   , b.   Wasserversorgungsgesetz vom 20. September 1971 <sup>14</sup>   .
+b.   Wasserversorgungsgesetz vom 20. September 1971 <sup>14</sup>   .
 
 ## § 61 Änderung von Gesetzen <a id="art-61"></a>
 
@@ -635,4 +635,60 @@ Im Namen des Grossen Rates
 
 Der Präsident: Räto Camenisch
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 2003 177 und G 2003 163; Abkürzung WNVG
+
+1 GR 2002 1732
+
+2 SR 210
+
+3 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SR 814.20
+
+5 SR 721.80
+
+6 SR 700
+
+7 SRL Nr. 740
+
+7a G 2004 381 (SRL Nr. 150)
+
+7b G XVI 273 (SRL Nr. 150 bzw. 177)
+
+8 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+9 SRL Nr. 730
+
+10 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+11 SRL Nr. 680
+
+12 SRL Nr. 680
+
+13 G XVI 672 (SRL Nr. 769)
+
+14 G XVIII 112 (SRL Nr. 770)
+
+15 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+16 SRL Nr. 40
+
+17 SRL Nr. 702
+
+18 SRL Nr. 760
+
+19 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+
+20 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 40 | geändert |
+| 2.  Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 51 | geändert |
+
+ordnung, Änderung
+
+2\. Aufgaben der Gemeinden
