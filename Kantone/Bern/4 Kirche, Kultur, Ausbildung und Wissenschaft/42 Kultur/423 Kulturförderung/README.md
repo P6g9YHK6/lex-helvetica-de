@@ -14,5 +14,5 @@
 | [423.412](423.412%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Bern%20%28RKKV%20Bern%29.md) | Verordnung über die regionale Kulturkonferenz Bern | RKKV Bern | 2004-01-01 | 2004-01-01 |
 | [423.413](423.413%20Dekret%20%C3%BCber%20Musikschulen%20und%20Konservatorien%20%28Musikschuldekret%2C%20MSD%29.md) | Dekret über Musikschulen und Konservatorien | Musikschuldekret, MSD | 1999-01-01 | 1999-01-01 |
 | [423.414](423.414%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Biel%20%28VRKK%20Biel%29.md) | Verordnung über die regionale Kulturkonferenz Biel | VRKK Biel | 1998-08-01 | 1998-08-01 |
-| [423.415](423.415%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Langenthal%20%28VRKK%20Langenthal%29.md) | Verordnung über die regionale Kulturkonferenz Langenthal | VRKK Langenthal | 2000-03-01 | 2000-03-01 |
-| [423.416](423.416%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Thun%20%28RKKV%20Thun%29.md) | Verordnung über die regionale Kulturkonferenz Thun | RKKV Thun | 2001-08-01 | 2001-08-01 |
+| [423.415](423.415%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Langenthal%20%28VRKK%20Langenthal%29.md) | Verordnung über die regionale Kulturkonferenz Langenthal | VRKK Langenthal | 2000-03-01 | 2007-01-01 |
+| [423.416](423.416%20Verordnung%20%C3%BCber%20die%20regionale%20Kulturkonferenz%20Thun%20%28RKKV%20Thun%29.md) | Verordnung über die regionale Kulturkonferenz Thun | RKKV Thun | 2001-08-01 | 2007-01-01 |
