@@ -2,17 +2,17 @@
 sr: "861"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20030201/de"
-version_date: "2003-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
 source_format: "pdf-a"
 ---
 
-# Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung
+# Bundesgesetz über Finanzhilfen für familienergänzende Kinderbetreuung 
 
-vom 4. Oktober 2002 (Stand am 28. Januar 2003)
+vom 4. Oktober 2002 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -20,9 +20,9 @@ gestützt auf Artikel 116 Absatz 1 der Bundesverfassung[^preamble-1], nach Einsi
 
 beschliesst:
 
-[^preamble-1]: SR 101
-[^preamble-2]: BBl 2002 4219
-[^preamble-3]: BBl 2002 4262
+[^preamble-1]: SR 101 
+[^preamble-2]: BBl 2002 4219 
+[^preamble-3]: BBl 2002 4262 
 
 ## 1. Abschnitt: Grundsatz
 
@@ -79,25 +79,23 @@ Bemessung und Dauer der Finanzhilfen
 
 <sup>2</sup> Sie werden höchstens während drei Jahren ausgerichtet.
 
-## 3. Abschnitt: Verfahren und Rechtsschutz
+## 3. Abschnitt: Verfahren[^3_abschnitt_verfahren4-1]
+
+[^3_abschnitt_verfahren4-1]: Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32). 
 
 ### Art. 6 <a id="art-6"></a>
 
 Beitragsgesuch und Entscheid
 
-<sup>1</sup> Beitragsgesuche sind beim Bundesamt für Sozialversicherung (Bundesamt) einzureichen.
+<sup>1</sup> Beitragsgesuche sind beim Bundesamt für Sozialversicherung (Bundesamt) einzureichen. Finanzhilfen für familienergänzende Kinderbetreuung. BG
 
 <sup>2</sup> Gesuche um Finanzhilfe an Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung sind vor der Betriebsaufnahme der Institution oder vor der Erhöhung des Angebots einzureichen.
 
-<sup>3</sup> Das Bundesamt entscheidet nach Anhörung der zuständigen Behörde des Kantons. Finanzhilfen für familienergänzende Kinderbetreuung. BG
+<sup>3</sup> Das Bundesamt entscheidet nach Anhörung der zuständigen Behörde des Kantons.
 
-### Art. 7 <a id="art-7"></a>
+### Art. 7[^art_7-1] <a id="art-7"></a>
 
-Rechtsschutz
-
-<sup>1</sup> Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-<sup>2</sup> Die Beschwerde an den Bundesrat ist ausgeschlossen.
+[^art_7-1]: Aufgehoben durch Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ## 4. Abschnitt: Evaluation
 

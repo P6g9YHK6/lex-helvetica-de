@@ -3,8 +3,8 @@ sr: "843"
 title: "Wohnbau- und Eigentumsförderungsgesetz vom 4. Oktober 1974 (WEG)"
 short: "WEG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20031001/de"
-version_date: "2003-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20070101/de"
+version_date: "2007-01-01"
 type: "Bundesgesetz"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (WEG)[^weg_1-1]
 
-vom 4. Oktober 1974 (Stand am 2. September 2003)
+vom 4. Oktober 1974 (Stand am 13. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -23,10 +23,10 @@ gestützt auf Artikel 34<sup>sexies</sup> der Bundesverfassung[^weg_1-2],[^weg_1
 
 beschliesst:
 
-[^weg_1-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
-[^weg_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht heute Art. 108 der BV vom 18. April 1999 (SR 101).
-[^weg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
-[^weg_1-4]: BBl 1973 II 679
+[^weg_1-1]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). 
+[^weg_1-2]: [AS 1972 1481]. Der genannten Bestimmung entspricht heute Art. 108 der BV vom 18. April 1999 (SR 101).  
+[^weg_1-3]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). 
+[^weg_1-4]: BBl 1973 II 679 
 
 ## Einleitung
 
@@ -52,7 +52,7 @@ Begriffe
 
 <sup>4</sup> Auf Heime findet das Gesetz nur Anwendung, soweit es die Erschliessung und Sicherung von Land für den Wohnungsbau sowie die Wohnungsmarktforschung, Bauforschung und Baurationalisierung betrifft.
 
-## 1. Teil: Förderung des Wohnungsbaus im allgemeinen 1. Titel: Erschliessung und Sicherung von Land für den Wohnungsbau
+## 1. Teil: Förderung des Wohnungsbaus im allgemeinen 1. Titel: Erschliessung und Sicherung von Land für den Wohnungsbau 
 
 ### Art. 3 <a id="art-3"></a>
 
@@ -60,9 +60,9 @@ Verhältnis zur Raumplanung und zum Umweltschutz
 
 Der Bund fördert die Erschliessung von Bauland nach Massgabe der Raumplanung und des Umweltschutzes. Er trifft nach den folgenden Bestimmungen zusätzliche Massnahmen zur Förderung und Sicherstellung der Erschliessung sowie zur Beschaffung von Land für den Wohnungsbau und kann hierfür besondere Hilfe leisten.[^art_3-1]
 
-[^art_3-1]: Fassung des zweiten Satzes gemäss Anhang Ziff. 22 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1).
+[^art_3-1]: Fassung des zweiten Satzes gemäss Anhang Ziff. 22 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen (Subventionsgesetz), in Kraft seit 1. April 1991 (SR 616.1). 
 
-### 1. Kapitel: Erschliessungsrecht 1. Abschnitt: Allgemeines
+### 1. Kapitel: Erschliessungsrecht 1. Abschnitt: Allgemeines 
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -132,13 +132,13 @@ Zuständigkeit und Verfahren
 
 <sup>2</sup> Für Baulandumlegungen und Grenzregulierungen nach den Artikeln 8–10 dürfen keine Handänderungssteuern oder ähnliche Abgaben erhoben werden.
 
-### 2. Kapitel: Erschliessungshilfe 1. Abschnitt: Art
+### 2. Kapitel: Erschliessungshilfe 1. Abschnitt: Art 
 
 #### Art. 12 <a id="art-12"></a>
 
 Der Bund kann öffentlichrechtlichen Körperschaften sowie Trägern und Organisationen des Wohnungsbaues Darlehen zur Erschliessung von Land für den Wohnungsbau vermitteln und verbürgen.[^art_12-1] Er kann, wenn die Finanzierung infolge Mittelverknappung auf dem Kapitalmarkt erschwert ist, auch selber Darlehen gewähren.
 
-[^art_12-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_12-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 #### 2. Abschnitt: Umfang
 
@@ -194,7 +194,7 @@ Tilgung und Verzinsung
 
 Darlehen Dritter und Verbürgung
 
-Die vom Bund vermittelten und verbürgten Darlehen sind in bezug auf die Verzinsung und Tilgung den direkten Bundesdarlehen gleichgestellt. Ein allfälliger Zinsunterschied wird vom Bund getragen. Soweit nötig, bevorschusst er die Tilgungszahlungen.
+Die vom Bund vermittelten und verbürgten Darlehen sind in Bezug auf die Verzinsung und Tilgung den direkten Bundesdarlehen gleichgestellt. Ein allfälliger Zinsunterschied wird vom Bund getragen. Soweit nötig, bevorschusst er die Tilgungszahlungen.
 
 ##### Art. 20 <a id="art-20"></a>
 
@@ -210,7 +210,7 @@ Allgemeines
 
 Der Bund kann den vorsorglichen Erwerb von Land für den Wohnungsbau fördern.
 
-[^art_21-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_21-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 #### Art. 22 <a id="art-22"></a>
 
@@ -224,7 +224,7 @@ Art und Umfang
 
 <sup>4</sup> Der Bundesrat setzt die allgemeinen Voraussetzungen der Hilfe fest und umschreibt die Auflagen und Bedingungen, die an die Hilfe geknüpft werden können.
 
-[^art_22-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_22-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 #### Art. 23 <a id="art-23"></a>
 
@@ -256,7 +256,7 @@ Sicherungsmassnahmen
 
 <sup>7</sup> Die weiteren Einzelheiten ordnet der Bundesrat.
 
-### 2. Titel: Wohnungsmarktforschung, Bauforschung und Baurationalisierung 1. Kapitel: Wohnungsmarktforschung
+### 2. Titel: Wohnungsmarktforschung, Bauforschung und Baurationalisierung 1. Kapitel: Wohnungsmarktforschung 
 
 #### Art. 25 <a id="art-25"></a>
 
@@ -266,7 +266,7 @@ Grundsatz
 
 <sup>2</sup> Er stimmt die Forschungstätigkeiten und die statistischen Erhebungen aufeinander ab.
 
-[^art_25-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_25-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 #### Art. 26 <a id="art-26"></a>
 
@@ -280,7 +280,7 @@ Auskunftspflicht
 
 Jedermann hat die für Forschungen und Erhebungen nach Artikel 25 erforderlichen Angaben zur Verfügung zu stellen. Geschäftsgeheimnisse sind zu wahren.
 
-#### 2. Kapitel: Bauforschung und Baurationalisierung 1. Abschnitt: Grundsatz
+#### 2. Kapitel: Bauforschung und Baurationalisierung 1. Abschnitt: Grundsatz 
 
 ##### Art. 28 <a id="art-28"></a>
 
@@ -290,14 +290,14 @@ Jedermann hat die für Forschungen und Erhebungen nach Artikel 25 erforderlichen
 
 <sup>3</sup> Der Bund kann die Anwendung rationeller Bauarten und Arbeitsmethoden fördern.
 
-[^art_28-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
-[^art_28-2]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_28-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
+[^art_28-2]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 ##### 2. Abschnitt: Durchführung
 
 ###### Art. 29 <a id="art-29"></a>
 
-Förderung im allgemeinen
+Förderung im Allgemeinen
 
 <sup>1</sup> Der Bund stellt Forschungs- und Entwicklungspläne sowie Dringlichkeitsordnungen auf.
 
@@ -345,7 +345,7 @@ Durchführung
 
 <sup>3</sup> Er ordnet die Voraussetzungen, unter denen die Mittel an die Gesuchsteller weiterzuleiten sind.
 
-## 2. Teil: Besondere Massnahmen zur Verbilligung der Mietzinse (Gemeinnütziger Wohnungsbau) 1. Titel: Grundsatz
+## 2. Teil: Besondere Massnahmen zur Verbilligung der Mietzinse (Gemeinnütziger Wohnungsbau) 1. Titel: Grundsatz 
 
 ### Art. 35 <a id="art-35"></a>
 
@@ -379,7 +379,7 @@ Vorschüsse
 
 <sup>4</sup> Die Vorschüsse sind höchstens zum üblichen Satz der zweiten Hypothek zu verzinsen. Bei nicht termingerechter Rückzahlung der Vorschüsse oder Bezahlung der Zinsen wird zusätzlich ein marktüblicher Verzugszins berechnet.[^art_37-1]
 
-[^art_37-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
+[^art_37-1]: Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). 
 
 #### Art. 38 <a id="art-38"></a>
 
@@ -406,17 +406,14 @@ Mietzinsausfälle, Änderungen des Mietzinsplanes
 <sup>2</sup> Nach 30 Jahren noch geschuldete Vorschüsse und Zinsbetreffnisse werden vom Bund erlassen, soweit:
 
 - a. sie nach dem Finanzierungs- und Tilgungsplan bis zu diesem Zeitpunkt nicht zur Rückzahlung fällig geworden sind; und
-
-die fälligen Vorschüsse und Zinsbetreffnisse bezahlt sind.[^art_40-1]
-
-- b.
+- b. die fälligen Vorschüsse und Zinsbetreffnisse bezahlt sind.[^art_40-1]
 
 <sup>2bis</sup> Ein Erlass vor Ablauf von 30 Jahren ist möglich, wenn die Marktverhältnisse es erfordern und Verluste aus Bürgschafts- oder Schuldverpflichtungen verringert oder vermieden werden können, oder bei der Zwangsverwertung von Liegenschaften.[^art_40-2]
 
 <sup>3</sup> Der Bundesrat ordnet die Einzelheiten.
 
-[^art_40-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
-[^art_40-2]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
+[^art_40-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
+[^art_40-2]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
 
 #### Art. 41 <a id="art-41"></a>
 
@@ -428,7 +425,7 @@ Hauseigentümern, die zur weiteren Verbilligung der Mietzinse die Verzinsung des
 
 #### Art. 42 <a id="art-42"></a>
 
-<sup>1</sup> Die Zusatzverbilligung besteht in jährlich gleichbleibenden, nicht rückzahlbaren Zuschüssen des Bundes.
+<sup>1</sup> Die Zusatzverbilligung besteht in jährlich gleich bleibenden, nicht rückzahlbaren Zuschüssen des Bundes.
 
 <sup>2</sup> Sie setzt die Grundverbilligung voraus. Die Zusatzverbilligung kann auch Eigentümern gewährt werden, die alle Bedingungen der Grundverbilligung erfüllen, auf die Beanspruchung der Restfinanzierungshilfe jedoch verzichtet haben.
 
@@ -448,7 +445,7 @@ Der Bundesrat ordnet die Voraussetzungen, unter denen Bundeshilfe an die Erneuer
 
 Anforderungen an die Bauvorhaben
 
-Die Bauvorhaben müssen den Anforderungen der Landes-, Regional- und Ortsplanung, den Mindestvorschriften über Grösse und Ausstattung sowie den Anforderungen der Baurationalisierung entsprechen, sich in bezug auf Land- und Baukosten an die jeweils geltenden Grenzen halten und den in der betreffenden Region bestehenden Wohnbedürfnissen Rechnung tragen, insbesondere durch Einbezug von Wohnungen für Betagte, Invalide, kinderreiche Familien und Personen mit beschränkten Erwerbsmöglichkeiten.
+Die Bauvorhaben müssen den Anforderungen der Landes-, Regional- und Ortsplanung, den Mindestvorschriften über Grösse und Ausstattung sowie den Anforderungen der Baurationalisierung entsprechen, sich in Bezug auf Land- und Baukosten an die jeweils geltenden Grenzen halten und den in der betreffenden Region bestehenden Wohnbedürfnissen Rechnung tragen, insbesondere durch Einbezug von Wohnungen für Betagte, Invalide, kinderreiche Familien und Personen mit beschränkten Erwerbsmöglichkeiten.
 
 #### Art. 45[^art_45-1] <a id="art-45"></a>
 
@@ -458,7 +455,7 @@ Mietzinsüberwachung
 
 <sup>2</sup> Die von den zuständigen Behörden festgelegten Mietzinse dürfen während der Dauer der Mietzinsüberwachung nur im Rahmen der vom Bundesrat zu ordnenden Mietzinsanpassungen geändert werden.
 
-[^art_45-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
+[^art_45-1]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
 
 #### Art. 46 <a id="art-46"></a>
 
@@ -474,8 +471,8 @@ Zweckerhaltung
 
 <sup>5</sup> Die weiteren Einzelheiten ordnet der Bundesrat.
 
-[^art_46-1]: SR 843.1
-[^art_46-2]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
+[^art_46-1]: SR 843.1 
+[^art_46-2]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
 
 ## 3. Teil: Förderung des Erwerbs von Wohnungs- und Hauseigentum
 
@@ -489,7 +486,7 @@ Grundsatz
 
 <sup>3</sup> Die Förderung hat zur Voraussetzung, dass der Eigentümer die Verzinsung und Tilgung von Nachgangshypotheken angemessen sicherstellt.
 
-[^art_47-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
+[^art_47-1]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
 
 ### Art. 48 <a id="art-48"></a>
 
@@ -519,7 +516,7 @@ Sicherstellung
 
 <sup>4</sup> Die weiteren Einzelheiten ordnet der Bundesrat. Er umschreibt insbesondere die Voraussetzungen, unter denen die Zustimmung zur freihändigen Veräusserung zu erteilen ist.
 
-## 4. Teil: Förderung von Trägern und Organisationen des gemeinnützigen Wohnungsbaus
+## 4. Teil: Förderung von Trägern und Organisationen des gemeinnützigen Wohnungsbaus 
 
 ### Art. 51 <a id="art-51"></a>
 
@@ -549,10 +546,10 @@ Beschaffung der Mittel
 
 <sup>4</sup> Für die Ausrichtung der Vorschüsse der Grundverbilligung bewilligt die Bundesversammlung ab dem Jahr 2001 jährliche Zahlungskredite.[^art_53-4]
 
-[^art_53-1]: Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung dieses Abs.).
-[^art_53-2]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1).
-[^art_53-3]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
-[^art_53-4]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330).
+[^art_53-1]: Sollte «Verpflichtungskrediten» heissen (siehe die französische und italienische Fassung dieses Abs.). 
+[^art_53-2]: Fassung gemäss Anhang Ziff. 22 des Subventionsgesetzes vom 5. Okt. 1990, in Kraft seit 1. April 1991 (SR 616.1). 
+[^art_53-3]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). 
+[^art_53-4]: Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 15. März 2000 (AS 2000 618 619; BBl 1999 3330). 
 
 ### Art. 54 <a id="art-54"></a>
 
@@ -608,11 +605,7 @@ Ein Rechtsanspruch auf Bundeshilfe entsteht erst mit der rechtskräftigen Verfü
 
 ### Art. 59[^art_59-1] <a id="art-59"></a>
 
-Rechtsschutz
-
-Verfügungen des Bundesamtes unterliegen der Beschwerde an die Rekurskommission EVD; diese entscheidet endgültig, soweit die Verwaltungsgerichtsbeschwerde an das Bundesgericht unzulässig ist.
-
-[^art_59-1]: Fassung gemäss Anhang Ziff. 41 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994 (AS 1992 288; SR 173.110.01 Art. 2 Abs. 1; BBl 1991 II 465).
+[^art_59-1]: Aufgehoben durch Anhang Ziff. 117 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32). 
 
 ### Art. 60 <a id="art-60"></a>
 
@@ -620,8 +613,8 @@ Ergänzendes Recht
 
 Soweit dieses Gesetz oder die gestützt darauf zu erlassenden Ausführungsvorschriften Rechtsfragen hinsichtlich der Ordnung der vom Bund mit Gesuchstellern und Dritten einzugehenden Rechtsverhältnisse, wie Darlehen, Bürgschaften und Pfandbestellungen, offen lassen finden ergänzend die einschlägigen Bestimmungen des Zivilrechts (ZGB[^art_60-1]und OR[^art_60-2]) Anwendung.
 
-[^art_60-1]: SR 210
-[^art_60-2]: SR 220
+[^art_60-1]: SR 210 
+[^art_60-2]: SR 220 
 
 ## 6. Teil: Schlussbestimmungen
 
@@ -643,7 +636,7 @@ Auskunftspflicht
 
 <sup>4</sup> Artikel 292 des Strafgesetzbuches[^art_62-1] bleibt vorbehalten.
 
-[^art_62-1]: SR 311.0
+[^art_62-1]: SR 311.0 
 
 ### Art. 62a[^art_62a-1] <a id="art-62a"></a>
 
@@ -657,7 +650,7 @@ Datenbearbeitung
 
 <sup>4</sup> Der Bundesrat regelt insbesondere den Betrieb des Informationssystems, die Verantwortung für die Datenbearbeitung, die Kategorien der zu erfassenden Daten sowie deren Aufbewahrungsdauer, die Zugriffs- und Bearbeitungsberechtigung und die Datensicherheit.
 
-[^art_62a-1]: Eingefügt durch Ziff. VII 2 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+[^art_62a-1]: Eingefügt durch Ziff. VII 2 des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005). 
 
 ### Art. 63 <a id="art-63"></a>
 
@@ -691,11 +684,11 @@ Mietzinsfestsetzung bei früher verbilligten Wohnungen
 
 <sup>5</sup> Mit Inkrafttreten des Wohnraumförderungsgesetzes vom 21. März 2003[^art_65-4] wird Bundeshilfe nur noch nach neuem Recht zugesichert.[^art_65-5]
 
-[^art_65-1]: SR 842
-[^art_65-2]: SR 700
-[^art_65-3]: Abs. 3 ist aufgehoben.
-[^art_65-4]: SR 842
-[^art_65-5]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829).
+[^art_65-1]: [AS 1966 433, 1970 891, 1973 448 1116, 1977 2249 Ziff. I 622, 1991 362 Ziff. II 415, 1992 288 Anhang Ziff. 40. AS 2003 3083 Art 58 Ziff. 1]. Siehe heute das Wohnraumförderungsgesetz vom 21. März 2003 (SR 842). 
+[^art_65-2]: SR 700 
+[^art_65-3]: Abs. 3 ist aufgehoben. 
+[^art_65-4]: SR 842 
+[^art_65-5]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3098 3099; BBl 2002 2829). 
 
 ### Art. 66 <a id="art-66"></a>
 
@@ -705,7 +698,7 @@ Mitwirkung der Kantone
 
 <sup>2</sup> …[^art_66-1]
 
-[^art_66-1]: Aufgehoben durch Ziff. II 416 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
+[^art_66-1]: Aufgehoben durch Ziff. II 416 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). 
 
 ### Art. 67 <a id="art-67"></a>
 
