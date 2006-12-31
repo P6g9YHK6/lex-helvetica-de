@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [328.13](328.13%20Verordnung%20%C3%BCber%20die%20Begnadigung.md) | Verordnung über die Begnadigung |  | 1973-01-01 | 1973-01-01 |
+| [328.13](328.13%20Verordnung%20%C3%BCber%20die%20Begnadigung.md) | Verordnung über die Begnadigung |  | 1973-01-01 | 2007-01-01 |
