@@ -4,7 +4,7 @@ nr: "855"
 title: "Ruhetags- und Ladenschlussgesetz"
 short: "RLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/855"
-version_date: "2005-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1987-11-23"
 in_force_since: "2005-04-01"
@@ -23,7 +23,7 @@ source_format: "pdf"
 
 ## I. Allgemeine Bestimmungen 2
 
-§ 1 3            Gegenstand und Geltungsbereich 4
+§ 1 3                  Gegenstand und Geltungsbereich 4
 
 ### 1 Das Gesetz regelt die Ruhetage und die Ladenschlusszeiten.
 
@@ -65,7 +65,7 @@ source_format: "pdf"
 
 4
 
-§ 1a 6         Öffentliche Ruhetage
+§ 1a 6               Öffentliche Ruhetage
 
 ### 1 Öffentliche Ruhetage sind:
 
@@ -83,7 +83,7 @@ source_format: "pdf"
 
 ## Hohe Feiertage sind der Karfreitag, der Ostersonntag, der Pfingstsonntag, der Eidgenössische Bettag und der Weihnachtstag.
 
-§ 3 8        Verkaufsgeschäfte
+§ 3 8            Verkaufsgeschäfte
 
 ## Verkaufsgeschäfte sind vor allem Laden- und Etagengeschäfte, Warenhäuser, Magazine, Verkaufsareale, Ausleihen, Ablagen, Coiffeurgeschäfte, Banken, fahrende Läden und Geschäftsstellen jeder Art mit Waren- oder Dienstleistungsangeboten für Konsumentinnen und Konsumenten.
 
@@ -133,7 +133,7 @@ source_format: "pdf"
 
 ## § 7 11 <a id="art-7"></a>
 
-§ 8 12          Ausnahmebewilligungen der kantonalen Behörde
+§ 8 12                Ausnahmebewilligungen der kantonalen Behörde
 
 ### 1 Die Kantonspolizei kann ausnahmsweise bewilligen:
 
@@ -177,7 +177,7 @@ source_format: "pdf"
 
 ## § 12 16 <a id="art-12"></a>
 
-§ 13 17      Ausnahmebewilligungen
+§ 13 17            Ausnahmebewilligungen
 
 ### 1 Das Justiz- und Sicherheitsdepartement 18 kann in besonderen Fällen Ausnahmen bewilligen.
 
@@ -197,7 +197,7 @@ source_format: "pdf"
 
 ## Absatz 2 19
 
-§ 15 20      Besondere Schliessungszeiten
+§ 15 20            Besondere Schliessungszeiten
 
 ### 1 Der Gemeinderat kann zwei Abendverkäufe pro Woche bis spätestens 21 Uhr bewilligen, nicht aber am Vorabend eines öffentlichen Ruhetages.
 
@@ -211,7 +211,7 @@ source_format: "pdf"
 
 ### § 17 Strafbestimmungen <a id="art-17"></a>
 
-## Mit Haft oder Busse wird bestraft, wer
+## Mit Busse 21a wird bestraft, wer
 
 ## a. den Vorschriften der §§ 5 und 10 über die Gewährleistung der Ruhe an öffentlichen Ruhetagen und hohen Feiertagen zuwiderhandelt,
 
@@ -274,3 +274,82 @@ source_format: "pdf"
 ## Der Präsident: Walter Brun
 
 ## Der Staatsschreiber: Franz Schwegler
+
+\* K 1987 1863 und K 1987 2077; G 1988 93
+
+1 GR 1987 524
+
+2 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+3 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+4 Gemäss Änderung vom 24. Januar 2005, in Kraft seit dem 1. April 2005 (G 2005 67), wurde die Sachüberschrift neu gefasst und ein neuer Absatz 3 wurde eingefügt. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 4 und 5.
+
+5 Gemäss Änderung der Verordnung SRL Nr. 37 vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331), wurde in den §§ 1, 8 und 16 die Bezeichnung «Gewerbepolizei» durch «Kantonspolizei» ersetzt.
+
+6 Eingefügt durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+7 SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+9 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze c und d neu gefasst und Unterabsatz e aufgehoben.
+
+10 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze e und i sowie Absatz 2 aufgehoben.
+
+11 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+12 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+13 Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 76).
+
+14 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+15 Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die Unterabsätze b aufgehoben sowie c neu gefasst.
+
+16 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+17 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+18 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+19 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+20 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+21 Fassung gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+21a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+22 Aufgehoben durch Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133).
+
+23 SRL Nr. 40 24 SRL Nr. 260
+
+25 SRL Nr. 305
+
+26 G XII 277
+
+27 G 1975 11
+
+28 Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt auf § 41 der Staatsverfassung, nicht am 1. März 1988, sondern am 12. Juni 1988 mit der Annahme in der Volksabstimmung in Kraft.
+
+29 Gegen dieses Gesetz wurde das Referendum ergriffen. In der Volksabstimmung vom 12. Juni 1988 wurde das Gesetz angenommen (K 1988 773). Tabelle der Änderungen des Ruhetags- und Ladenschlussgesetzes vom 23. November 1987 (G 1988 93)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 27. 1. 97 | K 1997 287 | G 1997 133 | §§ 7, 12 | aufgehoben |
+| Titel vor § 1, §§ 1, 3, | geändert |
+
+5, 6, 8−10, 13−17
+
+### § 1a <a id="art-1a"></a>
+
+eingefügt
+
+| 2. | Änderung | 24. 1. 05 | K 2005 218 | G 2005 67 | § 1 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 17 | geändert |
+
+ordnung, Änderung

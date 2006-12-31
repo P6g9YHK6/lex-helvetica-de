@@ -4,7 +4,7 @@ nr: "575a"
 title: "Verordnung zum Stipendiengesetz"
 short: "Stipendienverordnung"
 link: "https://srl.lu.ch/app/de/texts_of_law/575a"
-version_date: "2003-08-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2014-05-20"
 in_force_since: "2003-08-01"
@@ -77,13 +77,19 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ### 1 Die jährlichen Höchstansätze der Stipendien betragen für
 
-## a. minderjährige Personen Fr. 10 000.– b. volljährige Personen Fr. 13 000.– c. verheiratete Personen Fr. 18 000.– d. verheiratete Personen, wenn beide Ehegatten Fr. 13 000.– Ausbildungsbeiträge beziehen
+## a. minderjährige Personen Fr. 10 000.– b. volljährige Personen Fr. 13 000.– c. verheiratete oder in eingetragener Partnerschaft Fr. 18 000.– lebende Personen 1a d. verheiratete oder in eingetragener Partnerschaft Fr. 13 000.–
+
+1a
+
+## lebende Personen, wenn beide Ehegatten oder Partner Ausbildungsbeiträge beziehen
 
 ### 2 Die jährlichen Höchstansätze erhöhen sich bei gesuchstellenden Personen, die gegenüber Kindern unterhaltspflichtig sind, um 3000 Franken pro Kind.
 
 ### 3 Die Höchstansätze für Stipendien können erhöht werden bei
 
-## a. besonders hohen Schulgeldern Fr. 5 000.– um höchstens b. einem Studium im Ausland Fr. 5 000.– um höchstens c. Weiterbildungen sowie Umschulungen Fr. 8 000.– um höchstens
+## a. besonders hohen Schulgeldern Fr. 5 000.– um höchstens
+
+## b. einem Studium im Ausland Fr. 5 000.– um höchstens c. Weiterbildungen sowie Umschulungen Fr. 8 000.– um höchstens
 
 ### 4 Der Höchstansatz für Darlehen soll in der Regel 20000 Franken pro Jahr nicht überschreiten. Für die gesamte Ausbildung können höchstens Darlehen im Betrag von 100000 Franken gewährt werden.
 
@@ -109,7 +115,9 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ## a. die effektiven Schulgelder und Gebühren Fr. 9 000.– bis höchstens b. die durchschnittlichen Kosten für Schulmaterial Fr. 2 500.– und Lehrmittel, Exkursionen usw. bis höchstens c. die Kosten für den günstigsten Fahrausweis für die Benützung eines öffentlichen Verkehrsmittels zwischen Wohn- und Ausbildungsort.
 
-### 2 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Ausbildungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
+### 2 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die
+
+## Ausbildungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
 
 ### 3 Bei Ausbildungen im Ausland werden die Ausbildungskosten angerechnet, die bei einer Ausbildung im Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere Ausbildungskosten einer Ausbildung im Ausland können berücksichtigt werden, wenn das angestrebte Ausbildungsziel nur im Ausland erreicht werden kann. In diesem Fall werden die Kosten für höchstens eine Hin- und Rückreise pro Jahr anerkannt.
 
@@ -119,7 +127,7 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ### 1 Als jährliche Lebenshaltungskosten werden anerkannt für
 
-## a. Unterkunft und Verpflegung bei den Eltern, nach Fr. 4 200.– Abschluss der Sekundarstufe II b. auswärtige Verpflegung, pro Wochentag Fr. 400.– c. auswärtige Unterkunft und Verpflegung, – bis 18-jährig Fr. 8 800.– – ab 18-jährig Fr. 10 800.– d. Kleider und Schuhe Fr. 950.– e. Gesundheitskosten, einschliesslich Kranken- und Fr. 1 400.– Unfallversicherungsprämien f. Taschengeld – bis 18-jährig Fr. 720.– – ab 18-jährig Fr. 1 200.– g. den Unterhalt jedes Kindes, für das die Fr. 6 200.– gesuchstellende Person unterhaltspflichtig ist h. den Unterhalt des nicht gesuchstellenden Fr. 8 300.– Ehegatten i. den alleinerziehenden Elternteil, solange die Fr. 7 000.– ordentliche Unterstützungspflicht andauert
+## a. Unterkunft und Verpflegung bei den Eltern, nach Fr. 4 200.– Abschluss der Sekundarstufe II b. auswärtige Verpflegung, pro Wochentag Fr. 400.– c. auswärtige Unterkunft und Verpflegung, – bis 18-jährig Fr. 8 800.– – ab 18-jährig Fr. 10 800.– d. Kleider und Schuhe Fr. 950.– e. Gesundheitskosten, einschliesslich Kranken- und Fr. 1 400.– Unfallversicherungsprämien f. Taschengeld – bis 18-jährig Fr. 720.– – ab 18-jährig Fr. 1 200.– g. den Unterhalt jedes Kindes, für das die Fr. 6 200.– gesuchstellende Person unterhaltspflichtig ist h. den Unterhalt des nicht gesuchstellenden Fr. 8 300.– Ehegatten oder eingetragenen Partners 2a i. den alleinerziehenden Elternteil, solange die Fr. 7 000.– ordentliche Unterstützungspflicht andauert
 
 ### 2 Lebt die gesuchstellende Person bei einem alleinerziehenden Elternteil, wird der Betrag gemäss Absatz 1a im Rahmen der ersten Ausbildung auch auf der Sekundarstufe II anerkannt.
 
@@ -127,9 +135,7 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ### 4 Erhält der gesuchstellende Elternteil Alimente für die Kinder, werden diese an die Unterhaltsbeiträge gemäss Absatz 1g angerechnet und nur noch eine allfällige Differenz anerkannt. Ist der gesuchstellende Elternteil zu Alimentenzahlungen für die Kinder verpflichtet, werden als Unterhaltsbeitrag gemäss Absatz 1g die effektiv geleisteten Alimente, höchstens jedoch 6200 Franken pro Kind anerkannt.
 
-### 5 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Lebenshaltungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen
-
-## Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
+### 5 Bei freiwilligem Besuch einer ausserkantonalen oder privaten Ausbildungsstätte werden höchstens die Lebenshaltungskosten anerkannt, die an einer gleichwertigen innerkantonalen oder öffentlichen Ausbildungsstätte gewährt würden. Die Regelung gilt nicht für Universitäten, Fachhochschulen und höhere Fachschulen, die aufgrund von interkantonalen Vereinbarungen Studierende aus dem Kanton Luzern aufnehmen.
 
 ### 6 Bei Ausbildungen im Ausland werden die Lebenshaltungskosten angerechnet, die bei einer Ausbildung im Kanton Luzern oder in der Schweiz erwachsen würden, sofern diese nicht höher sind. Höhere Lebenshaltungskosten im Ausland können berücksichtigt werden, wenn das angestrebte Ausbildungsziel nur im Ausland erreicht werden kann.
 
@@ -141,7 +147,7 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ## b. die gesuchstellende Person nach Abschluss der ersten Ausbildung während mindestens zwei Jahren durch eigene Erwerbstätigkeit finanziell elternunabhängig war,
 
-## c. die gesuchstellende Person verheiratet ist,
+## c. die gesuchstellende Person verheiratet ist oder in eingetragener Partnerschaft lebt, 2b
 
 ## d. gesundheitliche oder familiäre Gründe die Unterkunft bei den Eltern unzumutbar machen,
 
@@ -159,7 +165,9 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ### 4 Gesuchstellende Personen, die während der Ausbildung ohne Erwerbseinkommen sind, müssen sich folgenden jährlichen Eigenerwerb anrechnen lassen:
 
-## a. während der ersten Ausbildung auf der Fr. 600.– Sekundarstufe II b. während der übrigen Ausbildungen Fr. 3 500.–
+## a. während der ersten Ausbildung auf der Fr. 600.– Sekundarstufe II
+
+## b. während der übrigen Ausbildungen Fr. 3 500.–
 
 ### 5 Aus besonderen Gründen, die ein Erwerbseinkommen verhindern, kann auf die Anrechnung eines Eigenerwerbs ganz oder teilweise verzichtet werden. Ist bei Teilzeitausbildungen eine angemessene Erwerbstätigkeit, insbesondere wegen familiärer Verpflichtungen, nicht möglich, können höchstens die Ausbildungskosten gemäss § 8 als Ausbildungsbeiträge gewährt werden.
 
@@ -191,11 +199,11 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ## Die steuerrechtlich bedingten Vorteile beim Vermögen, die sich für Eigentümerinnen und Eigentümer von dauernd selbst bewohnten Liegenschaften ergeben, werden ausgeglichen. Als massgebender Vermögenswert gilt bei Liegenschaften im Kanton der Katasterwert, bei Liegenschaften ausserhalb des Kantons der für die interkantonale Steuerausscheidung massgebende Repartitionswert.
 
-### § 15 Anrechenbarer Ehegattenbeitrag <a id="art-15"></a>
+§ 15 2c         Anrechenbarer Ehegatten- oder Partnerbeitrag
 
-### 1 Ist die gesuchstellende Person verheiratet, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des Ehegatten als Ehegattenbeitrag angerechnet.
+### 1 Ist die gesuchstellende Person verheiratet oder lebt sie in eingetragener Partnerschaft, werden 50 Prozent des Erwerbs- oder Ersatzeinkommens des Ehegatten oder des Partners als Ehegattenbeitrag angerechnet. 
 
-### 2 Geht der Ehegatte keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar.
+### 2 Geht der Ehegatte oder der eingetragene Partner keiner oder ungenügender Erwerbstätigkeit nach, wird als Ehegattenbeitrag ein theoretisch erzielbares Einkommen berechnet, ausser die Erwerbstätigkeit sei wegen Kinderbetreuung oder aus andern wichtigen Gründen unzumutbar. 
 
 ## IV. Verfahren
 
@@ -225,7 +233,13 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 
 ## b. Verordnung über Ausbildungsbeiträge für Berufsschul- und Reallehrpersonen vom 9. September 1994 4 .
 
-### § 19 Inkrafttreten <a id="art-19"></a>
+### Anhang
+
+### Anrechenbares Einkommen und Vermögen 7 Kinder 8 Kinder
+
+### Anrechenbares Einkommen und Vermögen 7 Kinder 8 Kinder
+
+#### § 19 Inkrafttreten <a id="art-19"></a>
 
 ## Die Verordnung tritt am 1. August 2003 in Kraft. Sie ist zu veröffentlichen.
 
@@ -236,3 +250,129 @@ Verhältnis zwischen Stipendien und Darlehen gemäss § 12 Absatz 2 Stipendienge
 ## Schultheiss: Margrit Fischer-Willimann
 
 ## Staatsschreiber: Viktor Baumeler
+
+\* G 2003 46
+
+1 G 2002 501 (SRL Nr. 575)
+
+1a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2 SRL Nr. 575
+
+2a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2b Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+2c Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+3 G 1992 285 (SRL Nr. 575a)
+
+4 G 1994 217 (SRL Nr. 575b) Tabelle für Elternbeiträge gemäss § 13 Absatz 1
+
+Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht
+
+Anrechenbarer Elternbeitrag insgesamt bei:
+
+| 1 Kind | 2 Kinder | 3 Kinder | 4 Kinder | 5 Kinder | 6 Kinder |
+|---|---|---|---|---|---|
+| 30 000 | 400 |
+| 32 000 | 800 |
+| 34 000 | 1 200 | 400 |
+| 36 000 | 1 700 | 800 |
+| 38 000 | 2 200 | 1 200 |
+| 40 000 | 2 700 | 1 700 | 400 |
+| 42 000 | 3 200 | 2 200 | 800 |
+| 44 000 | 4 000 | 2 700 | 1 200 |
+| 46 000 | 4 800 | 3 200 | 1 700 | 400 |
+| 48 000 | 5 600 | 4 000 | 2 200 | 800 |
+| 50 000 | 6 400 | 4 800 | 2 700 | 1 200 |
+| 52 000 | 7 200 | 5 600 | 3 200 | 1 700 | 400 |
+| 54 000 | 8 000 | 6 400 | 4 000 | 2 200 | 800 |
+| 56 000 | 9 000 | 7 200 | 4 800 | 2 700 | 1 200 |
+| 58 000 | 10 000 | 8 000 | 5 600 | 3 200 | 1 700 | 400 |
+| 60 000 | 11 000 | 9 000 | 6 400 | 4 000 | 2 200 | 800 |
+| 62 000 | 12 000 | 10 000 | 7 200 | 4 800 | 2 700 | 1 200 |
+| 64 000 | 13 000 | 11 000 | 8 000 | 5 600 | 3 200 | 1 700 | 400 |
+| 66 000 | 14 000 | 12 000 | 9 000 | 6 400 | 4 000 | 2 200 | 800 |
+| 68 000 | 15 000 | 13 000 | 10 000 | 7 200 | 4 800 | 2 700 | 1 200 |
+| 70 000 | 16 000 | 14 000 | 11 000 | 8 000 | 5 600 | 3 200 | 1 700 | 400 |
+| 72 000 | 17 000 | 15 000 | 12 000 | 9 000 | 6 400 | 4 000 | 2 200 | 800 |
+| 74 000 | 18 200 | 16 000 | 13 000 | 10 000 | 7 200 | 4 800 | 2 700 | 1 200 |
+| 76 000 | 19 400 | 17 000 | 14 000 | 11 000 | 8 000 | 5 600 | 3 200 | 1 700 |
+| 78 000 | 20 600 | 18 200 | 15 000 | 12 000 | 9 000 | 6 400 | 4 000 | 2 200 |
+| 80 000 | 21 800 | 19 400 | 16 000 | 13 000 | 10 000 | 7 200 | 4 800 | 2 700 |
+| 82 000 | 23 000 | 20 600 | 17 000 | 14 000 | 11 000 | 8 000 | 5 600 | 3 200 |
+| 84 000 | 24 200 | 21 800 | 18 200 | 15 000 | 12 000 | 9 000 | 6 400 | 4 000 |
+| 86 000 | 25 400 | 23 000 | 19 400 | 16 000 | 13 000 | 10 000 | 7 200 | 4 800 |
+| 88 000 | 26 600 | 24 200 | 20 600 | 17 000 | 14 000 | 11 000 | 8 000 | 5 600 |
+| 90 000 | 27 800 | 25 400 | 21 800 | 18 200 | 15 000 | 12 000 | 9 000 | 6 400 |
+| 92 000 | 29 000 | 26 600 | 23 000 | 19 400 | 16 000 | 13 000 | 10 000 | 7 200 |
+| 94 000 | 30 400 | 27 800 | 24 200 | 20 600 | 17 000 | 14 000 | 11 000 | 8 000 |
+| 96 000 | 31 800 | 29 000 | 25 400 | 21 800 | 18 200 | 15 000 | 12 000 | 9 000 |
+| 98 000 | 33 200 | 30 400 | 26 600 | 23 000 | 19 400 | 16 000 | 13 000 | 10 000 |
+| 100 000 | 34 600 | 31 800 | 27 800 | 24 200 | 20 600 | 17 000 | 14 000 | 11 000 |
+| 102 000 | 36 000 | 33 200 | 29 000 | 25400 | 21 800 | 18 200 | 15 000 | 12 000 |
+| 104 000 | 37 400 | 34 600 | 30 400 | 26 600 | 23 000 | 19 400 | 16 000 | 13 000 |
+| 106 000 | 38 800 | 36 000 | 31 800 | 27 800 | 24 200 | 20 600 | 17 000 | 14 000 |
+| 108 000 | 40 200 | 37 400 | 33 200 | 29 000 | 25 400 | 21 800 | 18 200 | 15 000 |
+| 110 000 | 41 600 | 38 800 | 34 600 | 30 400 | 26 600 | 23 000 | 19 400 | 16 000 |
+| 112 000 | 43 000 | 40 200 | 36 000 | 31 800 | 27 800 | 24 200 | 20 600 | 17 000 |
+| 114 000 | 44 600 | 41 600 | 37 400 | 33 200 | 29 000 | 25 400 | 21 800 | 18 200 |
+| 116 000 | 46 200 | 43 000 | 38 800 | 34 600 | 30 400 | 26 600 | 23 000 | 19 400 |
+| 118 000 | 47 800 | 44 600 | 40 200 | 36 000 | 31 800 | 27 800 | 24 200 | 20 600 |
+| 120 000 | 49 400 | 46 200 | 41 600 | 37 400 | 33 200 | 29 000 | 25 400 | 21 800 |
+| 122 000 | 51 000 | 47 800 | 43 000 | 38 800 | 34 600 | 30 400 | 26 600 | 23 000 |
+| 124 000 | 52 600 | 49 400 | 44 600 | 40 200 | 36 000 | 31 800 | 27 800 | 24 200 |
+| 126 000 | 54 200 | 51 000 | 46 200 | 41 600 | 37 400 | 33 200 | 29 000 | 25 400 |
+| 128 000 | 55 800 | 52 600 | 47 800 | 43 000 | 38 800 | 34 600 | 30 400 | 26 600 |
+| 130 000 | 57 800 | 54 200 | 49 400 | 44 600 | 40 200 | 36 000 | 31 800 | 27 800 |
+| 132 000 | 59 800 | 55 800 | 51 000 | 46 200 | 41 600 | 37 400 | 33 200 | 29 000 |
+| 134 000 | 61 800 | 57 800 | 52 600 | 47 800 | 43 000 | 38 800 | 34 600 | 30 400 |
+| 136 000 | 63 800 | 59 800 | 54 200 | 49 400 | 44 600 | 40 200 | 36 000 | 31 800 |
+| 138 000 | 65 800 | 61 800 | 55 800 | 51 000 | 46 200 | 41 600 | 37 400 | 33 200 |
+| 140 000 | 67 800 | 63 800 | 57 800 | 52 600 | 47 800 | 43 000 | 38 800 | 34 600 |
+| 142 000 | 69 800 | 65 800 | 59 800 | 54 200 | 49 400 | 44 600 | 40 200 | 36 000 |
+| 144 000 | 71 800 | 67 800 | 61 800 | 55 800 | 51 000 | 46 200 | 41 600 | 37 400 |
+| 146 000 | 73 800 | 69 800 | 63 800 | 57 800 | 52 600 | 47 800 | 43 000 | 38 800 |
+| 148 000 | 75 800 | 71 800 | 65 800 | 59 800 | 54 200 | 49 400 | 44 600 | 40 200 |
+| 150 000 | 77 800 | 73 800 | 67 800 | 61 800 | 55 800 | 51 000 | 46 200 | 41 600 |
+
+Anzahl Kinder in Ausbildung nach Erfüllen der obligatorischen Schulpflicht
+
+Anrechenbarer Elternbeitrag insgesamt bei:
+
+| 1 Kind | 2 Kinder | 3 Kinder | 4 Kinder | 5 Kinder | 6 Kinder |
+|---|---|---|---|---|---|
+| 152 000 | 79 800 | 75 800 | 69 800 | 63 800 | 57 800 | 52 600 | 47 800 | 43 000 |
+| 154 000 | 81 800 | 77 800 | 71 800 | 65 800 | 59 800 | 54 600 | 49 400 | 44 600 |
+| 156 000 | 83 800 | 79 800 | 73 800 | 67 800 | 61 800 | 55 800 | 51 000 | 46 200 |
+| 158 000 | 85 800 | 81 800 | 75 800 | 69 800 | 63 800 | 57 800 | 52 600 | 47 800 |
+| 160 000 | 87 800 | 83 800 | 77 800 | 71 800 | 65 800 | 59 800 | 54 200 | 49 400 |
+| 162 000 | 89 800 | 85 800 | 79 800 | 73 800 | 67 800 | 61 800 | 55 800 | 51 000 |
+| 164 000 | 91 800 | 87 800 | 81 800 | 75 800 | 69 800 | 63 800 | 57 800 | 52 600 |
+| 166 000 | 93 800 | 89 800 | 83 800 | 77 800 | 71 800 | 65 800 | 59 800 | 54 200 |
+| 168 000 | 95 800 | 91 800 | 85 800 | 79 800 | 73 800 | 67 800 | 61 800 | 55 800 |
+| 170 000 | 97 800 | 93 800 | 87 800 | 81 800 | 75 800 | 69 800 | 63 800 | 57 800 |
+| 172 000 | 99 800 | 95 800 | 89 800 | 83 800 | 77 800 | 71 800 | 65 800 | 59 800 |
+| 174 000 | 101 800 | 97 800 | 91 800 | 85 800 | 79 800 | 73 800 | 67 800 | 61 800 |
+| 176 000 | 103 800 | 99 800 | 93 800 | 87 800 | 81 800 | 75 800 | 69 800 | 63 800 |
+| 178 000 | 105 800 | 101 800 | 95 800 | 89 800 | 83 800 | 77 800 | 71 800 | 65 800 |
+| 180 000 | 107 800 | 103 800 | 97 800 | 91 800 | 85 800 | 79 800 | 73 800 | 67 800 |
+| 182 000 | 109 800 | 105 800 | 99 800 | 93 800 | 87 800 | 81 800 | 75 800 | 69 800 |
+| 184 000 | 111 800 | 107 800 | 101 800 | 95 800 | 89 800 | 83 800 | 77 800 | 71 800 |
+| 186 000 | 113 800 | 109 800 | 103 800 | 97 800 | 91 800 | 85 800 | 79 800 | 73 800 |
+| 188 000 | 115 800 | 111 800 | 105 800 | 99 800 | 93 800 | 87 800 | 81 800 | 75 800 |
+| 190 000 | 117 800 | 113 800 | 107 800 | 101 800 | 95 800 | 89 800 | 83 800 | 77 800 |
+| 192 000 | 119 800 | 115 800 | 109 800 | 103 800 | 97 800 | 91 800 | 85 800 | 79 800 |
+| 194 000 | 121 800 | 117 800 | 111 800 | 105 800 | 99 800 | 93 800 | 87 800 | 81 800 |
+| 196 000 | 123 800 | 119 800 | 113 800 | 107 800 | 101 800 | 95 800 | 89 800 | 83 800 |
+| 198 000 | 125 800 | 121 800 | 115 800 | 109 800 | 103 800 | 97 800 | 91 800 | 85 800 |
+| 200 000 | 127 800 | 123 800 | 117 800 | 111 800 | 105 800 | 99 800 | 93 800 | 87 800 |
+
+Tabelle der Änderungen der Verordnung zum Stipendiengesetz vom 25. März 2003 (G 2003 46)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 1. 12. 06 | — | G 2006 377 | §§ 6, 9, 10, 15 | geändert |

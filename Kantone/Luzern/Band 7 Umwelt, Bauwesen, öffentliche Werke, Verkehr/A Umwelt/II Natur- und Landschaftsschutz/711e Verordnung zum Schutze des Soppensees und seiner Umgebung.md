@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711e"
 title: "Verordnung zum Schutze des Soppensees und seiner Umgebung"
 link: "https://srl.lu.ch/app/de/texts_of_law/711e"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1968-07-12"
 in_force_since: "2004-04-01"
@@ -12,280 +12,234 @@ source_format: "pdf"
 
 # Verordnung zum Schutze des Soppensees und seiner Umgebung
 
-\*
+## vom 12. Juli 1968*
 
-## vom 12. Juli 1968
+## Der Regierungsrat des Kantons Luzern,
 
-Der Regierungsrat des Kantons Luzern,
+## gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 1 ,
 
-1   , gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 199 0
+## auf Antrag des Justizdepartementes, 2
 
-2 auf Antrag des Justizdepartementes,
+## beschliesst:
 
-beschliesst:
+## I. Allgemeine Bestimmungen 3
 
-3
+§ 1 4            Zweck
 
-## I. Allgemeine Bestimmungen
+## Die Verordnung bezweckt den Schutz des Soppensees und seiner Umgebung. Diese See- und Uferlandschaft ist als Lebensraum für Tiere und Pflanzen zu erhalten.
 
-Zweck 4
+### § 2 Geschütztes Gebiet 5 <a id="art-2"></a>
 
-## § 1 <a id="art-1"></a>
+### 1 Das geschützte Gebiet wird eingeteilt in:
 
-Die Verordnung bezweckt den Schutz des Soppensees und seiner Umgebung. Diese See- und Uferlandschaft ist als Lebensraum für Tiere und Pflanzen zu erhalten.
+## a. eine Wasserzone (Seegrundstück Nr. 712 GB Buttisholz);
 
-5
+## b. eine Sperrzone, welche die Uferpartien umfasst;
 
-### § 2 Geschütztes Gebiet <a id="art-2"></a>
+## Absatz 1c 5
 
-## Das geschützte Gebiet wird eingeteilt in:
+## d. eine Landschaftsschutzzone, die das übrige geschützte Gebiet umfasst.
 
-<sup>1</sup>
+### 2 Die Zonen sind in einem Plan 1: 5000 vom 19. Dezember 2000 eingezeichnet. Der Plan ist Bestandteil dieser Verordnung. 5 
 
-a.    eine Wasserzone (Seegrundstück Nr. 712 GB Buttisholz);
+### 3 Der Plan liegt in den Kanzleien der Gemeinden Buttisholz, Menznau und Ruswil und bei der Dienststelle Umwelt und Energie 5a zur Einsicht auf. 5 
 
-b.   eine Sperrzone, welche die Uferpartien umfasst;
+## § 3 6 <a id="art-3"></a>
 
-5 Absatz 1c
-
-d.   eine Landschaftsschutzzone, die das übrige geschützte Gebiet umfasst.
-
-## Die Zonen sind in einem Plan 1: 5000 vom 19. Dezember 2000 eingezeichnet. Der Plan ist Bestandteil
-
-<sup>2</sup>
-
-## dieser Verordnung.
-
-5
-
-## Der Plan liegt in den Kanzleien der Gemeinden Buttisholz, Menznau und Ruswil und beim Amt für Natur-
-
-<sup>3</sup>
-
-## und Landschaftsschutz zur Einsicht auf.
-
-5
-
-6
-
-## § 3 <a id="art-3"></a>
-
-7 Zwischentitel
+## Zwischentitel 7
 
 ### § 4 Bauliche Anlagen; Begriff <a id="art-4"></a>
 
-## Als bauliche Anlagen im Sinne dieser Verordnung gelten alle Massnahmen, welche das Ufer-, Landschafts-
+### 1 Als bauliche Anlagen im Sinne dieser Verordnung gelten alle Massnahmen, welche das Ufer-, Landschafts- oder Ortsbild beeinflussen können, insbesondere provisorische und definitive Hochbauten, Freileitungen, Reklametafeln, feste Einfriedungen, Mauern, Strassen, Parkplätze sowie Terrainveränderungen durch
 
-<sup>1</sup>
+## Abgrabungen, Aufschüttungen, Verlegen und Eindolen von Bachläufen, Kiesgruben und ähnliche Anlagen.
 
-## oder Ortsbild beeinflussen können, insbesondere provisorische und definitive Hochbauten, Freileitungen, Reklametafeln, feste Einfriedungen, Mauern, Strassen, Parkplätze sowie Terrainveränderungen durch Abgrabungen, Aufschüttungen, Verlegen und Eindolen von Bachläufen, Kiesgruben und ähnliche Anlagen.
+### 2 Die Vorschriften dieser Verordnung gelten für die Errichtung neuer und die Abänderung bestehender Anlagen.
 
-## Die Vorschriften dieser Verordnung gelten für die Errichtung neuer und die Abänderung bestehender
-
-## Anlagen.
-
-8
-
-## II. Schutzbestimmungen
+## II. Schutzbestimmungen 8
 
 ### § 5 Wasser- und Sperrzone <a id="art-5"></a>
 
-## In der Wasserzone und in der Sperrzone dürfen keine baulichen Anlagen errichtet werden. Die natürliche
+### 1 In der Wasserzone und in der Sperrzone dürfen keine baulichen Anlagen errichtet werden. Die natürliche Ufervegetation, besonders der Schilfgürtel, muss erhalten bleiben; jede Beschädigung, namentlich durch Schlagen von Schneisen oder Einstellen von Booten, ist untersagt. 9 
 
-<sup>1</sup>
+### 2 Der Soppensee darf nicht mit Motorbooten befahren werden. 9
 
-## Ufervegetation, besonders der Schilfgürtel, muss erhalten bleiben; jede Beschädigung, namentlich durch Schlagen von Schneisen oder Einstellen von Booten, ist untersagt. 
+### 3 Das Einleiten von Abwässern in den Soppensee ist verboten. 9
 
-9
-
-## Der Soppensee darf nicht mit Motorbooten befahren werden.
-
-9
-
-<sup>2</sup>
-
-## Das Einleiten von Abwässern in den Soppensee ist verboten.
-
-9
-
-<sup>3</sup>
-
-10
-
-## § 6 <a id="art-6"></a>
+## § 6 10 <a id="art-6"></a>
 
 ### § 7 Landschaftsschutzzone <a id="art-7"></a>
 
-## In der Landschaftsschutzzone dürfen nur bauliche Anlagen für die ordentliche land- und forstwirtschaftliche
+### 1 In der Landschaftsschutzzone dürfen nur bauliche Anlagen für die ordentliche land- und forstwirtschaftliche Nutzung erstellt werden. Sie sind so anzulegen, dass sie das Landschafts- und Ortsbild weder verunstalten noch erheblich beeinträchtigen.
 
-<sup>1</sup>
+### 2 Der normale Unterhalt der bestehenden Bauten ist gewährleistet.
 
-## Nutzung erstellt werden. Sie sind so anzulegen, dass sie das Landschafts- und Ortsbild weder verunstalten noch erheblich beeinträchtigen.
+## Zwischentitel 11
 
-## Der normale Unterhalt der bestehenden Bauten ist gewährleistet.
-
-<sup>2</sup>
-
-11 Zwischentitel
-
-12
-
-## § 8 <a id="art-8"></a>
+## § 8 12 <a id="art-8"></a>
 
 ### § 9 Bedingungen und Auflagen <a id="art-9"></a>
 
-Die auf Grund dieser Verordnung erteilten Bewilligungen können von Bedingungen oder Auflagen abhängig gemacht werden, insbesondere im Hinblick auf die Gestaltung und Farbgebung der baulichen Anlagen, eine standortgerechte Bepflanzung des Grundstückes und alle weiteren Massnahmen zum Schutze des Landschafts- und Ortsbildes.
+## Die auf Grund dieser Verordnung erteilten Bewilligungen können von Bedingungen oder Auflagen abhängig gemacht werden, insbesondere im Hinblick auf die Gestaltung und Farbgebung der baulichen Anlagen, eine standortgerechte Bepflanzung des Grundstückes und alle weiteren Massnahmen zum Schutze des Landschafts- und Ortsbildes.
 
 ### § 10 Uferwege <a id="art-10"></a>
 
-## Bestehende Uferwege müssen erhalten und stets offen bleiben.
+### 1 Bestehende Uferwege müssen erhalten und stets offen bleiben.
 
-<sup>1</sup>
+### 2 Die Gemeinden fördern mit Unterstützung des Staates die Anlage neuer Uferwege, Park- und Rastplätze. Sie sorgen für eine regelmässige Abfallbeseitigung.
 
-## Die Gemeinden fördern mit Unterstützung des Staates die Anlage neuer Uferwege, Park- und Rastplätze.
+§ 11 13         Gehölze
 
-<sup>2</sup>
+### 1 Hecken, Feldgehölze, Uferbestockungen und markante Einzelbäume sind in ihrem Bestand geschützt.
 
-## Sie sorgen für eine regelmässige Abfallbeseitigung.
+### 2 Sie dürfen nur mit Bewilligung des Amtes für Natur- und Landschaftsschutz beseitigt werden. Vorbehalten bleiben Pflegemassnahmen gemäss der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 14 .
 
-Gehölze 13
+### 3 Die Bewilligung wird erteilt, wenn
 
-## § 11 <a id="art-11"></a>
+## a. die privaten Interessen des Gesuchstellers oder der Gesuchstellerin das öffentliche Interesse an der Erhaltung der Gehölze überwiegen oder 
 
-## Hecken, Feldgehölze, Uferbestockungen und markante Einzelbäume sind in ihrem Bestand geschützt.
+## b. überwiegende andere öffentliche Interessen dafür sprechen.
 
-<sup>1</sup>
+### 4 Wird die Bewilligung erteilt, kann vom Gesuchsteller oder der Gesuchstellerin eine Ersatzpflanzung verlangt werden.
 
-## Sie dürfen nur mit Bewilligung des Amtes für Natur- und Landschaftsschutz beseitigt werden. Vorbehalten bleiben Pflegemassnahmen gemäss der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 .
+#### § 12 Land- und forstwirtschaftliche Nutzung <a id="art-12"></a>
 
-## Die Bewilligung wird erteilt, wenn
-
-<sup>3</sup>
-
-a.    die privaten Interessen des Gesuchstellers oder der Gesuchstellerin das öffentliche Interesse an der Erhaltung der Gehölze überwiegen oder
-
-b.   überwiegende andere öffentliche Interessen dafür sprechen.
-
-## Wird die Bewilligung erteilt, kann vom Gesuchsteller oder der Gesuchstellerin eine Ersatzpflanzung
-
-<sup>4</sup>
-
-## verlangt werden.
-
-### § 12 Land- und forstwirtschaftliche Nutzung <a id="art-12"></a>
-
-Die für die Bestellung von Feld, Wald und Garten nötigen Vorkehren sind zulässig; die land- und forstwirtschaftliche Nutzung ist gewährleistet.
+## Die für die Bestellung von Feld, Wald und Garten nötigen Vorkehren sind zulässig; die land- und forstwirtschaftliche Nutzung ist gewährleistet.
 
 ### § 13 Camping, Wohnwagen <a id="art-13"></a>
 
-## Das Aufstellen von Wohnwagen, Zelten und dergleichen ist im ganzen Schutzgebiet verboten, ebenso das
+### 1 Das Aufstellen von Wohnwagen, Zelten und dergleichen ist im ganzen Schutzgebiet verboten, ebenso das Einrichten von Campingplätzen oder ähnlichen Anlagen.
 
-<sup>1</sup>
+### 2 Bereits aufgestellte Zelte, Wohnwagen und dergleichen sind mit dem Inkrafttreten dieser Verordnung zu entfernen.
 
-## Einrichten von Campingplätzen oder ähnlichen Anlagen.
+#### § 14 Ablagerungen <a id="art-14"></a>
 
-## Bereits aufgestellte Zelte, Wohnwagen und dergleichen sind mit dem Inkrafttreten dieser Verordnung zu
+## Auf dem geschützten Gebiet ist es untersagt, Ablagerungen irgendwelcher Art anzulegen oder weiterzuführen. Dies betrifft insbesondere Schutt, Kehricht, Motorfahrzeuge, Maschinen und andere Gegenstände, die das Landschaftsbild beeinträchtigen können.
 
-<sup>2</sup>
+§ 15 15         Ausnahmen
 
-## entfernen.
+### 1 Ausnahmen von den Zonenvorschriften können bewilligt werden,
 
-### § 14 Ablagerungen <a id="art-14"></a>
+## a. im Interesse der Schutzziele oder
 
-Auf dem geschützten Gebiet ist es untersagt, Ablagerungen irgendwelcher Art anzulegen oder weiterzuführen. Dies betrifft insbesondere Schutt, Kehricht, Motorfahrzeuge, Maschinen und andere Gegenstände, die das Landschaftsbild beeinträchtigen können.
+## b. wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden. 
 
-Ausnahmen 15
+### 2 Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung 16 und die Bestimmungen des Planungs- und Baugesetzes 17 .
 
-## § 15 <a id="art-15"></a>
+## Zwischentitel 18
 
-## Ausnahmen von den Zonenvorschriften können bewilligt werden,
+§ 16 19         Zuständigkeit
 
-<sup>1</sup>
+### 1 Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation 19a ist für die Ausnahmebewilligungen nach den Artikeln 24 ff. des Bundesgesetzes über die Raumplanung zuständig.
 
-a.    im Interesse der Schutzziele oder
+### 2 Die Dienststelle Umwelt und Energie ist für die anderen Ausnahmebewilligungen zuständig.
 
-b.   wenn ausserordentliche Verhältnisse vorliegen und die Anwendung der Schutzvorschriften nicht zumutbar ist; die Schutzziele dürfen nicht wesentlich beeinträchtigt werden.
+### 3 Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz 20 entscheidet die Dienststelle Umwelt und Energie.
 
-## Vorbehalten bleiben die Artikel 24 ff. des Bundesgesetzes über die Raumplanung und die Bestimmungen
-
-1 6
-
-<sup>2</sup>
-
-## des Planungs- und Baugesetzes .
-
-1 7
-
-18 Zwischentitel
-
-Zuständigkeit
-
-## § 16 19 <a id="art-16"></a>
-
-## Das Raumplanungsamt ist für die Ausnahmebewilligungen nach den Artikeln 24ff. des Bundesgesetzes
-
-<sup>1</sup>
-
-## über die Raumplanung zuständig.
-
-## Das Amt für Natur- und Landschaftsschutz ist für die anderen Ausnahmebewilligungen zuständig.
-
-<sup>2</sup>
-
-## Über ein Bewilligungsgesuch zur Beseitigung der Ufervegetation nach dem Bundesgesetz über den Natur- und Heimatschutz entscheidet das Amt für Natur- und Landschaftsschutz.
-
-21
-
-## §§ 17-18
+## §§ 17-18 21
 
 ## III. Widerhandlungen
 
-Strafbestimmungen 22
+§ 19 22         Strafbestimmungen
 
-## § 19 <a id="art-19"></a>
+### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-## Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. 22a 
 
-<sup>1</sup>
-
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen, oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
-
-## Wer gegen die Vorschriften der §§ 5, 7, 11, 13 Absatz 1 und 14 verstösst, ohne dabei geschütztes Gebiet zu
-
-<sup>2</sup>
-
-## zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
+### 2 Wer gegen die Vorschriften der §§ 5, 7, 11, 13 Absatz 1 und 14 verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
 ## IV. Übergangs- und Schlussbestimmungen
 
 ### § 20 Erteilte Bewilligungen <a id="art-20"></a>
 
-## sowie vom Regierungsrat, von
+## Die auf Grund der Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961 23 sowie vom Regierungsrat, von einem Departement oder vom Gemeinderat erteilten Bewilligungen bleiben bestehen.
 
-23 Die auf Grund der Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961
+### § 21 Aufhebung bisherigen Rechts <a id="art-21"></a>
 
-## einem Departement oder vom Gemeinderat erteilten Bewilligungen bleiben bestehen.
+## Durch diese Verordnung werden die Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961 24 und die vorsorgliche Verfügung zum erweiterten Schutze des Soppensees und seiner Umgebung vom 26. Mai 1966 25 aufgehoben.
 
-### 24
+### Art der Änderung
 
-#### § 21 Aufhebung bisherigen Rechts <a id="art-21"></a>
+#### § 22 Inkrafttreten <a id="art-22"></a>
 
-## und die
+## Die Verordnung tritt am 1. August 1968 in Kraft. Sie ist zu veröffentlichen.
 
-Durch diese Verordnung werden die Verordnung zum Schutze des Soppensees und seiner Ufer vom 18. August 1961
+## Luzern, 12. Juli 1968
 
-## vorsorgliche Verfügung zum erweiterten Schutze des Soppensees und seiner Umgebung vom 26. Mai 1966
+## Im Namen des Regierungsrates
 
-25    aufgehoben.
+## Der Schultheiss: Käch
 
-### § 22 Inkrafttreten <a id="art-22"></a>
+## Der Staatsschreiber: Krieger
 
-Die Verordnung tritt am 1. August 1968 in Kraft. Sie ist zu veröffentlichen.
+\* V XVII 541
 
-Luzern, 12. Juli 1968
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-Im Namen des Regierungsrates
+2 Fassung des Ingresses gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
-Der Schultheiss: Käch
+3 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
 
-Der Staatsschreiber: Krieger
+4 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+5 Gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464), wurden die Sachüberschrift und die Absätze 2 und 3 neu gefasst sowie Absatz 1c aufgehoben.
+
+5a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2 und 16 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+6 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+7 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+8 Eingefügt durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+9 Gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464), wurde Absatz 1 neu gefasst und Absatz 2 aufgehoben. Die bisherigen Absätze 3 und 4 wurden zu den Absätzen 2 und 3.
+
+10 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+11 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+12 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+13 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+14 SRL Nr. 717
+
+15 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+16 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+17 SRL Nr. 735
+
+18 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+19 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+19a Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+
+20 SR 451
+
+21 Aufgehoben durch Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+22 Fassung gemäss Änderung vom 19. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 464).
+
+22a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451). 23 V XVI 268
+
+24 V XVI 268
+
+25 K 1966 740 Tabelle der Änderungen der Verordnung zum Schutze des Soppensees und seiner Umgebung vom 12. Juli 1968 (V XVII 541)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen |
+|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang |
+| Seite | Seite |
+| 1. | Änderung | 4. 7. 83 | — | G 1983 129 | § 6 | geändert |
+
+Die Randtitel (Marginalien) werden zu Sachüberschriften
+
+| 2. | Änderung | 19. 12. 00 | — | G 2000 464 | § 3; Titel vor § 4; § 6; | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Titel vor § 8; § 8; Titel vor § 16, §§ 17, 18 Titel vor § 1; §§ 1, 2, 5, geändert 11, 15, 16, 19 Titel vor § 5 eingefügt
+
+| 3. | Änderung | 12. 12. 06 | — | G 2006 451 | § 19 | geändert |
+|---|---|---|---|---|---|---|

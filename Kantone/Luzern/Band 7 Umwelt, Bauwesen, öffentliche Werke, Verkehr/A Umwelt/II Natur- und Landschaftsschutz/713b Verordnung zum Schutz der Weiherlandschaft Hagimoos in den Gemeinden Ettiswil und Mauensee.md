@@ -1,16 +1,16 @@
 ---
 canton: "LU"
 nr: "713b"
-title: "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee"
+title: "Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee"
 link: "https://srl.lu.ch/app/de/texts_of_law/713b"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2003-06-10"
 in_force_since: "2004-04-01"
 source_format: "pdf"
 ---
 
-# Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee
+# Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee
 
 ## vom 10. Juni 2003*
 
@@ -28,7 +28,7 @@ source_format: "pdf"
 
 ### 1 Die Verordnung hat zum Zweck
 
-## a. die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Kottwil und Mauensee zu erhalten und
+## a. die Torfstichgebiete im Hagimoos und seiner Umgebung in den Gemeinden Ettiswil und Mauensee zu erhalten und
 
 ## b. die Renaturierung beeinträchtigter Teile des Schutzgebietes zu fördern.
 
@@ -42,7 +42,7 @@ source_format: "pdf"
 
 ### 2 Die Zonen sind in einem Plan 1:2000 vom 10. Juni 2003 eingezeichnet. Der Plan ist Bestandteil dieser Verordnung.
 
-### 3 Der Plan liegt auf den Gemeindekanzleien Kottwil und Mauensee sowie bei der Dienststelle Umwelt und Energie 2 zur Einsicht auf.
+### 3 Der Plan liegt auf den Gemeindekanzleien Ettiswil und Mauensee sowie bei der Dienststelle Umwelt und Energie 2 zur Einsicht auf.
 
 #### § 3 Bauten und Anlagen <a id="art-3"></a>
 
@@ -90,9 +90,7 @@ source_format: "pdf"
 
 ## c. Ackerbau zu betreiben,
 
-## d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und
-
-## Energie,
+## d. Vieh weiden zu lassen, unter Vorbehalt besonderer Vereinbarungen mit der Dienststelle Umwelt und Energie,
 
 ## e. Gartenbau zu betreiben,
 
@@ -174,7 +172,7 @@ source_format: "pdf"
 
 ### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 11 mit Gefängnis bis zu einem Jahr oder mit Busse bis 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken. 
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 11 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. 11a 
 
 ### 2 Wer gegen die Vorschriften der §§ 4, 5, 6 Absätze 2 und 3, 7, 8 und 10 Absatz 1 verstösst, wird gemäss §
 
@@ -197,3 +195,39 @@ source_format: "pdf"
 ## Schultheiss: Margrit Fischer-Willimann
 
 ## Staatsschreiber: Viktor Baumeler
+
+\* G 2003 225. Gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501), wurde im Titel und in den §§ 1 und 2 die Bezeichnung «Kottwil» durch «Ettiswil» ersetzt.
+
+1 SRL Nr. 709a
+
+2 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 6, 10 und 12 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+3 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+4 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5 SRL Nr. 717
+
+6 SR 101
+
+7 vgl. die eidgenössische Amphibienlaichgebieteverordnung vom 15. Juni 2001 (SR 451.34)
+
+8 SRL Nr. 735
+
+9 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+
+10 SRL Nr. 736
+
+11 SRL Nr. 709a
+
+11a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+12 G 1976 259 (SRL Nr. 713b) Tabelle der Änderungen der Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee vom 10. Juni 2003 (G 2003 225)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 23. 3. 04 | — | G 2004 176 | § 8 | geändert |
+| 2. | Änderung | 13. 12. 05 | — | G 2005 501 | Erlasstitel, §§ 1, 2 | geändert |
+| 3. | Änderung | 12. 12. 06 | — | G 2006 451 | § 13 | geändert |

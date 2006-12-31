@@ -4,7 +4,7 @@ nr: "770"
 title: "Wassernutzungs- und Wasserversorgungsgesetz"
 short: "WNVG"
 link: "https://srl.lu.ch/app/de/texts_of_law/770"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2003-01-20"
 in_force_since: "2005-01-01"
@@ -283,11 +283,9 @@ source_format: "pdf"
 
 ### 1 Die Nutzungsgebühr für Wasserentnahmen beträgt 30 Rappen bis 4 Franken pro Minutenliter der Leistung der Entnahmevorrichtung.
 
-### 2 Wasserentnahmen bis 50 Minutenliter oder maximal 15000 Kubikmeter im Jahr sind von der
+### 2 Wasserentnahmen bis 50 Minutenliter oder maximal 15000 Kubikmeter im Jahr sind von der Nutzungsgebühr befreit.
 
-## Nutzungsgebühr befreit.
-
-### § 28 Wasserzins für die Ausnützung der Wasserkraft <a id="art-28"></a>
+#### § 28 Wasserzins für die Ausnützung der Wasserkraft <a id="art-28"></a>
 
 ## Für die Ausnützung der Wasserkraft beträgt der Wasserzins 50 bis 100 Prozent des jeweils geltenden bundesrechtlichen Höchstansatzes. Vorbehalten bleibt die Befreiung nach dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte.
 
@@ -319,7 +317,9 @@ source_format: "pdf"
 
 ## § 30 <a id="art-30"></a>
 
-### 1 Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
+### 1 Die Nutzung des Wassers privater Gewässer bedarf der Bewilligung der zuständigen Behörde, wenn die
+
+## Nutzung das Ausmass des Gemeingebrauchs (§ 6) übersteigt.
 
 ### 2 Die Bewilligung wird erteilt, wenn die Wassernutzung den öffentlich-rechtlichen Vorschriften entspricht und die Interessen an den zu- und ableitenden öffentlichen Gewässern gewahrt bleiben.
 
@@ -429,6 +429,8 @@ source_format: "pdf"
 
 ### 6 Vorbehalten bleiben besondere Bestimmungen über die Zusammenarbeit der Gemeinden nach dem Gemeindegesetz vom 4. Mai 2004 7a und dem Gesetz über die Korporationsgemeinden vom 9. Oktober 1962
 
+7b  . 8
+
 ### 3. Aufgaben des Kantons
 
 #### § 41 Koordination <a id="art-41"></a>
@@ -507,7 +509,9 @@ source_format: "pdf"
 
 #### § 49 Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen <a id="art-49"></a>
 
-### 1 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
+### 1 Zum Vollzug dieses Gesetzes und der gestützt darauf erlassenen Bestimmungen kann die zuständige Behörde ihre Massnahmen, Auflagen und Bedingungen auf Kosten des oder der Berechtigten als öffentlich-
+
+## rechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
 
 ### 2 Die zuständige Behörde hat die öffentlich-rechtlichen Eigentumsbeschränkungen aufzuheben und im Grundbuch löschen zu lassen, wenn die Voraussetzungen weggefallen sind.
 
@@ -517,7 +521,7 @@ source_format: "pdf"
 
 ### § 51 Strafen <a id="art-51"></a>
 
-### 1 Mit Haft oder Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich
+### 1 Mit Busse bis zu 50000 Franken wird bestraft, wer vorsätzlich 10a
 
 ## a. Verfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -650,3 +654,60 @@ Ablauf unbefristeter Bewilligungen und Konzessionen für Wassernutzungen
 ## Der Präsident: Räto Camenisch
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 2003 177 und G 2003 163; Abkürzung WNVG
+
+1 GR 2002 1732
+
+2 SR 210
+
+3 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SR 814.20
+
+5 SR 721.80
+
+6 SR 700
+
+7 SRL Nr. 740
+
+7a G 2004 381 (SRL Nr. 150)
+
+7b G XVI 273 (SRL Nr. 150 bzw. 177)
+
+8 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+9 SRL Nr. 730
+
+10 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+10a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+11 SRL Nr. 680
+
+12 SRL Nr. 680
+
+13 G XVI 672 (SRL Nr. 769)
+
+14 G XVIII 112 (SRL Nr. 770)
+
+15 Die Erlassänderungen, die der Grosse Rat am 20. Januar 2003 zusammen mit dem Wassernutzungs- und Wasserversorgungsgesetz beschlossen hat, bilden gemäss § 61 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 21. Juni 2003 in der Gesetzessammlung veröffentlicht wurde (G 2003 181). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+16 SRL Nr. 40
+
+17 SRL Nr. 702
+
+18 SRL Nr. 760
+
+19 Der Regierungsrat setzte das Gesetz am 10. Juni 2003 auf den 1. Juli 2003 in Kraft (K 2003 1572).
+
+20 Die Referendumsfrist lief am 26. März 2003 unbenützt ab (K 2003 805). Tabelle der Änderungen des Wassernutzungs- und Wasserversorgungsgesetzes vom 20. Januar 2003 (G 2003 163)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | § 40 | geändert |
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 51 | geändert |
+
+ordnung, Änderung

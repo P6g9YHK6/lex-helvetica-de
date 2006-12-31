@@ -3,46 +3,47 @@ canton: "LU"
 nr: "426"
 title: "Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung"
 link: "https://www.lexfind.ch/fe/de/tol/10112"
-version_date: "2005-04-01"
+version_date: "2007-01-01"
 type: "Anderes"
 in_force_since: "2005-04-01"
 source_format: "pdf"
 ---
 
-# Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung
+# Nr. 426 Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung 
 
-## vom 22. März 2005*
+## vom 22. März 2005 * (Stand 1. Januar 2007)
 
-## Der Regierungsrat des Kantons Luzern,
+Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 sowie auf die §§ 8 und 78 der Vollzugsverordnung zum Bundesgesetz über die Berufsbildung vom 24. Mai 1982 2 ,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^vom_22_märz_2005_stand_1_januar_2007-1] sowie auf § 48 Absätze 5 und 6 des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 2005[^vom_22_märz_2005_stand_1_januar_2007-2],[^vom_22_märz_2005_stand_1_januar_2007-3] auf Antrag des Bildungs- und Kulturdepartementes,
 
-## auf Antrag des Bildungs- und Kulturdepartementes,
+beschliesst:
 
-## beschliesst:
+[^vom_22_märz_2005_stand_1_januar_2007-1]: SRL Nr. 680
+[^vom_22_märz_2005_stand_1_januar_2007-2]: SRL Nr. 430
+[^vom_22_märz_2005_stand_1_januar_2007-3]: Fassung des Ingresses gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471). 
 
 ### § 1 Grundsatz <a id="art-1"></a>
 
-### 1 Erwachsene haben für Informations- und Beratungsgespräche der Berufs- und Studienberatung Gebühren zu entrichten.
+<sup>1</sup> Erwachsene haben für Informations- und Beratungsgespräche der Berufs- und Studienberatung Gebühren zu entrichten.
 
-### 2 Für Kinder und Jugendliche, deren Erziehungsberechtigte, Bezügerinnen und Bezüger von Sozialhilfe sowie in weiteren begründeten Fällen sind die Angebote kostenlos.
+<sup>2</sup> Für Kinder und Jugendliche, deren Erziehungsberechtigte, Bezügerinnen und Bezüger von Sozialhilfe sowie in weiteren begründeten Fällen sind die Angebote kostenlos.
 
-#### § 2 Höhe der Gebühren <a id="art-2"></a>
+### § 2 Höhe der Gebühren <a id="art-2"></a>
 
-### 1 Die Gebühr für ein Informationsgespräch mit einer Beratungsperson in den Bildungsinformationszentren (BIZ) beträgt 20 Franken. Für Erwachsene in der Erst- oder einer Vollzeitausbildung ist das Informationsgespräch kostenlos.
+<sup>1</sup> Die Gebühr für ein Informationsgespräch mit einer Beratungsperson in den Bildungsinformationszentren (BIZ) beträgt 20 Franken. Für Erwachsene in der Erst- oder einer Vollzeitausbildung ist das Informationsgespräch kostenlos. 2
 
-### 2 Die Gebühren für ein Beratungsgespräch betragen:
+<sup>2</sup> Die Gebühren für ein Beratungsgespräch betragen pro Stunde:
 
-## – Normaltarif Fr. 100.– – erste Beratungssitzung nach vorgängigem Fr. 80.– Informationsgespräch im BIZ – Erwachsene in der Erst- oder einer Vollzeitausbildung Fr. 20.–
+- Normaltarif (inkl. MWSt.) Fr. 80.–
+- Erwachsene in der Erst- oder einer Vollzeitausbildung (inkl. MWSt.) Fr. 40.–[^art_2-1]
 
-### § 3 Inkrafttreten <a id="art-3"></a>
+[^art_2-1]: Fassung gemäss Änderung vom 19. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 471).
 
-## Der Beschluss tritt am 1. April 2005 in Kraft. Er ist zu veröffentlichen.
+### § 3 <a id="art-3"></a>
 
-## Luzern, 22. März 2005
+Inkrafttreten Der Beschluss tritt am 1. April 2005 in Kraft. Er ist zu veröffentlichen.
 
-## Im Namen des Regierungsrates
+Luzern, 22. März 2005
 
-## Der Schultheiss: Max Pfister
-
-## Der Staatsschreiber: Viktor Baumeler
+Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler

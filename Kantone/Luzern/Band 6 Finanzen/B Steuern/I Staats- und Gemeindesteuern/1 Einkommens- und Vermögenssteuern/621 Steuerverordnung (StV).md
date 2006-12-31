@@ -4,7 +4,7 @@ nr: "621"
 title: "Steuerverordnung"
 short: "StV"
 link: "https://srl.lu.ch/app/de/texts_of_law/621"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2000-12-12"
 in_force_since: "2005-01-01"
@@ -71,9 +71,9 @@ source_format: "pdf"
 
 ### 57 Absatz 2 StG.
 
-### 2 Jede steuerpflichtige Erbengemeinschaft hat gegenüber der Veranlagungsbehörde eine Vertretung zu bezeichnen. Unterlässt sie dies, gelten amtliche Mitteilungen an die Erbengemeinschaft als rechtsgültig
+### 2 Jede steuerpflichtige Erbengemeinschaft hat gegenüber der Veranlagungsbehörde eine Vertretung zu
 
-## eröffnet, wenn sie an einen handlungsfähigen Erben oder eine handlungsfähige Erbin zugestellt wurden.
+## bezeichnen. Unterlässt sie dies, gelten amtliche Mitteilungen an die Erbengemeinschaft als rechtsgültig eröffnet, wenn sie an einen handlungsfähigen Erben oder eine handlungsfähige Erbin zugestellt wurden.
 
 ### § 7 Besteuerung nach dem Aufwand <a id="art-7"></a>
 
@@ -113,7 +113,7 @@ source_format: "pdf"
 
 ### 2 Das Finanzdepartement berücksichtigt bei der Festlegung der Pauschalansätze die Pauschalansätze der direkten Bundessteuer.
 
-§ 12 6      Krankheits- und Unfallkosten
+§ 12 6          Krankheits- und Unfallkosten
 
 ### 1 Als Krankheits- und Unfallkosten gelten unter Vorbehalt von § 12a Aufwendungen für
 
@@ -135,7 +135,7 @@ source_format: "pdf"
 
 ### 3 Zur Berechnung des Abzugs sind die Kosten für den Aufenthalt in Heilstätten, Kur- und Pflegeanstalten um den Betrag zu kürzen, der im eigenen Haushalt für den Lebensunterhalt hätte aufgewendet werden müssen. Der für die Kürzung massgebende Satz wird aufgrund der für die Bewertung der Naturalbezüge geltenden Normen festgesetzt.
 
-§ 12a 7    Behinderungsbedingte Kosten
+§ 12a 7        Behinderungsbedingte Kosten
 
 ### 1 Als behinderungsbedingte Kosten gelten Auslagen für Mehraufwendungen, die steuerpflichtigen Personen oder von ihnen unterhaltenen Personen durch Behinderungen im Sinne des Behindertengleichstellungsgesetzes 8 entstehen, soweit sie nicht durch Dritte getragen werden.
 
@@ -149,7 +149,7 @@ source_format: "pdf"
 
 ### 2 Bei der Berechnung des Abzugs sind Ersatzeinkünfte wie zum Beispiel Taggelder der Erwerbsersatzordnung, Invaliden-, Kranken-, Unfall- und Arbeitslosenversicherung dem Erwerbseinkommen gleichgestellt.
 
-### 3 Liegt das kleinere der beiden Erwerbseinkommen der Ehegatten nach Abzug der Berufsauslagen und allfälliger Beiträge an die berufliche Vorsorge (2. Säule) und die anerkannten Formen der gebundenen Selbstvorsorge (Säule 3a) unter dem in § 40 Absatz 2 StG vorgesehenen Betrag, kann nur der verbleibende Betrag abgezogen werden.
+### 3 Liegt das kleinere der beiden Erwerbseinkommen der Ehegatten oder der eingetragenen Partner nach Abzug der Berufsauslagen und allfälliger Beiträge an die berufliche Vorsorge (2. Säule) und die anerkannten Formen der gebundenen Selbstvorsorge (Säule 3a) unter dem in § 40 Absatz 2 StG vorgesehenen Betrag, kann nur der verbleibende Betrag abgezogen werden. 8a 
 
 #### § 14 Stichtag <a id="art-14"></a>
 
@@ -185,39 +185,11 @@ Bemessung des Vermögens bei Aufnahme der selbständigen Erwerbstätigkeit
 
 ## Bei Aufnahme der selbständigen Erwerbstätigkeit im letzten Quartal der Steuerperiode bemisst sich das bewegliche Geschäftsvermögen für die Steuerperiode, in der die Erwerbstätigkeit aufgenommen wird, aufgrund der Eingangsbilanz.
 
-### § 19 Nachträgliche Vermögenssteuer <a id="art-19"></a>
-
-### 1 Auf das Veranlagungsverfahren sind die Vorschriften des Steuergesetzes, auf das Einsprache- und Beschwerdeverfahren die Vorschriften des Gesetzes über die Grundstückgewinnsteuer entsprechend anzuwenden.
-
-### 2 Die Besitzdauer erstreckt sich bei Steuerpflichtigen, die ihren Wohnsitz im Kanton Luzern haben, bis zum Ende der Steuerperiode, die der Steuerperiode, in der die Veräusserung oder die Zweckentfremdung stattfindet, vorangeht.
-
-### 3 Bei ausserhalb des Kantons Luzern wohnenden Steuerpflichtigen erstreckt sich die Besitzdauer bis zum Zeitpunkt, an dem das Grundstück veräussert wurde. Bei Zweckentfremdung durch eine steuerpflichtige Person mit ausserkantonalem Wohnsitz erstreckt sich die Besitzdauer bis zum Ende der Steuerperiode, die der Steuerperiode, in der die Zweckentfremdung stattfindet, vorangeht.
-
-#### § 20 <a id="art-20"></a>
-
-Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb des Kantons
-
-### 1 Die nachträgliche Vermögenssteuer wird aufgeschoben, wenn
-
-## a. die steuerpflichtige Person im Kanton Luzern wohnt und Eigentümerin eines selbstbewirtschafteten Landwirtschaftsbetriebs ist,
-
-## b. das veräusserte Grundstück Teil eines im Grenzgebiet zu einem Nachbarkanton gelegenen, vom Eigentümer oder von der Eigentümerin selbst bewirtschafteten Landwirtschaftsbetriebs ist,
-
-## c. der Veräusserungserlös ein Jahr vor oder zwei Jahre nach der Veräusserung zur Hauptsache für den Erwerb oder den Bau einer im Nachbarkanton gelegenen selbstbewirtschafteten Ersatzliegenschaft verwendet wird,
-
-## d. das Ersatzgrundstück in Luftlinie gemessen nicht mehr als 10 Kilometer vom Ökonomiegebäude des selbstbewirtschafteten Landwirtschaftsbetriebs entfernt liegt.
-
-### 2 Fällt eine der in Absatz 1 genannten Voraussetzungen für den Aufschub nachträglich weg, ist die nachträgliche Vermögenssteuer zu erheben. Die Besitzdauer erstreckt sich bis zum Ende der Steuerperiode, die der Steuerperiode, in der die Voraussetzung wegfällt, vorangeht.
-
-### 3 Bei Veräusserung der Ersatzliegenschaft durch Erbgang (Erbfolge, Erbteilung, Vermächtnis) oder
-
-## Erbvorbezug, bleibt die nachträgliche Vermögenssteuer aufgeschoben, sofern der Erwerber oder die Erwerberin den Landwirtschaftsbetrieb des Erblassers oder der Erblasserin zur Selbstbewirtschaftung übernimmt und gegenüber der Veranlagungsbehörde schriftlich erklärt, die nachträgliche Vermögenssteuer zu übernehmen und in die Rechtsstellung des Veräusserers oder der Veräusserin einzutreten.
-
-### 4 Die steuerpflichtige Person hat den Wegfall einer Voraussetzung für den Aufschub nach Absatz 1 zusammen mit der nächsten Steuererklärung oder bei Wegzug innert 30 Tagen der Veranlagungsbehörde zu melden. Bei Verletzung der Meldepflicht gelangen die Bestimmungen der §§ 208 ff. StG zur Anwendung.
+## §§ 19 und 20 8b
 
 ### 4. Steuerberechnung 9
 
-§ 20a 10   Ermässigung der Einkommenssteuer für ausgeschüttete Gewinne
+§ 20a 10       Ermässigung der Einkommenssteuer für ausgeschüttete Gewinne
 
 ### 1 Für die Berechnung des prozentualen Umfangs einer Beteiligung im Sinn von § 57 Absatz 6 StG ist der Zeitpunkt des Beschlusses über die Ausschüttung massgebend.
 
@@ -225,7 +197,7 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ### 3 Für die Ermittlung des Verkehrswertes einer Beteiligung wird auf die Verhältnisse an dem Bilanzstichtag abgestellt, welcher der Ausschüttung zugrunde liegt.
 
-§ 20b 11   Ermässigung der Vermögenssteuer für Beteiligungen
+§ 20b 11       Ermässigung der Vermögenssteuer für Beteiligungen
 
 ### 1 Ob die Voraussetzungen für eine Ermässigung der Vermögenssteuer im Sinn von § 60 Absatz 3 StG erfüllt sind, wird nach den Verhältnissen am Vermögensstichtag gemäss § 55 Absatz 1 StG beurteilt.
 
@@ -241,17 +213,15 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ### 1 Für die Bewertung der Beteiligungen nach § 82 Absatz 1 und § 85 Absatz 1 StG gilt § 47 StG sinngemäss.
 
-### 2 Für die Ermittlung der Quote von 20 Prozent gemäss § 83 Absatz 2b StG können mehrere Verkäufe in
+### 2 Für die Ermittlung der Quote von 20 Prozent gemäss § 83 Absatz 2b StG können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet werden.
 
-## einem Geschäftsjahr zusammengerechnet werden.
-
-### § 23 Verlegung des Geschäftsabschlusses <a id="art-23"></a>
+#### § 23 Verlegung des Geschäftsabschlusses <a id="art-23"></a>
 
 ### 1 Der Geschäftsabschluss von juristischen Personen kann ausnahmsweise aus sachlichen, wirtschaftlich vertretbaren Gründen verschoben werden.
 
 ### 2 Die Kapitalsteuer ist bei Verlegung des Geschäftsabschlusses anteilsmässig geschuldet.
 
-§ 24 12     Bemessung des Eigenkapitals
+§ 24 12         Bemessung des Eigenkapitals
 
 ### 1 Für die Bemessung des Eigenkapitals ist das Eigenkapital am Bilanzstichtag des Geschäftsabschlusses nach Gewinnverwendung massgebend.
 
@@ -267,19 +237,21 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ### 2 Stellt die Einwohnergemeinde ein Gesuch um Erteilung der Veranlagungskompetenz, hat sie nachzuweisen, dass sie personell und organisatorisch dauerhaft in der Lage ist, eine ordnungsgemässe Veranlagung der Staats- und Gemeindesteuern sowie der direkten Bundessteuer und die Durchführung der von den kantonalen Aufsichtsbehörden zuhanden der Veranlagungsbehörden getroffenen Weisungen und Anordnungen zu gewährleisten. Insbesondere müssen folgende Voraussetzungen erfüllt sein:
 
-## a. die Person, die das Gemeindesteueramt führt, und deren Stellvertretung weisen eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse und mehrjährige Erfahrung und Bewährung in der Steuerveranlagung vor, 
+## a. Wer Veranlagungen vornimmt, verfügt über eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse sowie mehrjährige Erfahrung und Bewährung in der Steuerveranlagung.
 
-## b. auf dem Gemeindesteueramt muss mindestens eine Person vollamtlich zur Hauptsache in der Veranlagung tätig sein,
+## b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann eine Einwohnergemeinde keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die kantonale Steuerverwaltung ist vor der Anstellung anzuhören. 
 
-## c. die Stellvertretung ist gemeindeintern oder vertraglich extern geregelt,
+## c. Die Stellvertretung ist gewährleistet.
 
-## d. für den Datenaustausch werden die von der kantonalen Steuerverwaltung definierten Anforderungen erfüllt.
+## d. Für den Datenaustausch und die Datenbearbeitung werden die von der kantonalen Steuerverwaltung definierten Anforderungen erfüllt. 12a 
 
-### 3 Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die kantonale Steuerverwaltung die Gemeinde als Veranlagungskreis und wählt mindestens eine Person und eine Stellvertretung zur Veranlagungsbehörde.
+### 3 Wird dem Gesuch der Einwohnergemeinde entsprochen, bezeichnet die kantonale Steuerverwaltung die Einwohnergemeinde als Veranlagungskreis und wählt mindestens eine Person zur Veranlagungsbehörde. 12a 
 
 ### 4 Die kantonale Steuerverwaltung bestimmt, inwieweit bestimmte Personenkategorien (Pauschalierte usw.) nicht von der Einwohnergemeinde veranlagt werden. Für die Einkünfte aus Land- und Forstwirtschaft ist ein Einschätzungsvorschlag gemäss § 125 Absatz 1 StG zuhanden der kantonalen Steuerverwaltung auszuarbeiten.
 
 ### 5 Wollen sich mehrere Einwohnergemeinden zu einem Veranlagungskreis zusammenschliessen, gelten die Bestimmungen der Absätze 1–4 sinngemäss.
+
+### 6 Für kleinere Gemeinden und für Stellvertretungen besteht ein Personalpool aus Personen, die durch die kantonale Steuerverwaltung als Veranlagungsbehörde gewählt werden. 12a 
 
 #### § 26 Steuerkommission <a id="art-26"></a>
 
@@ -365,7 +337,7 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ### 2 Verlegt die steuerpflichtige Person ihren Wohnsitz während der Steuerperiode in eine andere luzernische Gemeinde oder einen anderen Kanton mit Gegenwartsbesteuerung, werden ihr Vorauszahlungen, die der Wegzugsgemeinde entrichtet und der laufenden Steuerperiode gutgeschrieben worden sind, samt Zins zurückerstattet. Die Bezugsbehörde kann diese stattdessen direkt der Zuzugsgemeinde überweisen.
 
-### 3 Ergibt eine aufgrund des Todes eines Ehegatten erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten übertragen.
+### 3 Ergibt eine aufgrund des Todes eines Ehegatten oder eines eingetragenen Partners erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten oder zugunsten der eingetragenen Partner, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten oder des überlebenden eingetragenen Partners übertragen. 13a 
 
 #### § 38 Zahlungen bei Ausständen in mehreren Steuerperioden <a id="art-38"></a>
 
@@ -427,7 +399,9 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 #### § 45 Land- oder forstwirtschaftliche Grundstücke <a id="art-45"></a>
 
-## Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
+## Das Einkommen aus land- oder forstwirtschaftlichen Grundstücken, die sich in mehreren Gemeinden
+
+## befinden, ist im Verhältnis der Steuerwerte zu verteilen, sofern diese auf Ertragswertschatzungen beruhen.
 
 ### § 46 Einzelfirmen <a id="art-46"></a>
 
@@ -457,9 +431,11 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ### 1 Die Ausscheidung der Steueranteile an die anspruchsberechtigten Gemeinden ist Sache der Einwohnergemeinde am Wohnsitz der steuerpflichtigen Person.
 
-### 2 Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die Ausscheidung durch die Veranlagungsbehörde.
+### 2 Bei juristischen Personen und Selbständigerwerbenden ausserhalb der Land- und Forstwirtschaft erfolgt die
 
-#### § 50 Eröffnung <a id="art-50"></a>
+## Ausscheidung durch die Veranlagungsbehörde.
+
+### § 50 Eröffnung <a id="art-50"></a>
 
 ### 1 Der Entscheid über die Steuerausscheidung ist der steuerpflichtigen Person sowie den anteilsberechtigten Gemeinden unter Hinweis auf das Einspracherecht schriftlich zu eröffnen.
 
@@ -527,13 +503,9 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 
 ## i. Sozialhilfeverordnung vom 13. Juli 1990 30 .
 
-## II. Übergangsbestimmung
+## Zwischentitel 31
 
-### § 54 Selbständigerwerbende mit gebrochenen Geschäftsjahren <a id="art-54"></a>
-
-### 1 Bei Selbständigerwerbenden mit gebrochenen Geschäftsjahren, die das Geschäftsjahr unverändert beibehalten, wird das ordentliche Einkommen des Geschäftsjahres 2000/2001 von Amtes wegen nur anteilsmässig zur Bemessung der Steuer des Jahres 2001 herangezogen.
-
-### 2 Das ausserordentliche Einkommen des gebrochenen Geschäftsjahres 2000/2001 wird voll zusammen mit dem übrigen Einkommen zur Bemessung der Steuer des Jahres 2001 herangezogen.
+## § 54 31 <a id="art-54"></a>
 
 ## III. Inkrafttreten
 
@@ -548,3 +520,92 @@ Aufschub der nachträglichen Vermögenssteuer bei Ersatzbeschaffung ausserhalb d
 ## Der Schultheiss: Max Pfister
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* G 2000 430
+
+1 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 645
+
+3 SRL Nr. 647
+
+4 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+5 SR 642.118.3
+
+6 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+7 Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+8 SR 151.3
+
+8a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+8b Aufgehoben durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42).
+
+9 Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+10 Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+11 Eingefügt durch Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+12 Fassung gemäss Änderung vom 7. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 580).
+
+12a Gemäss Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), wurden die Absätze 2 und 3 neu gefasst und Absatz 6 eingefügt.
+
+13 SR 642.113
+
+13a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+14 G 1986 161 (SRL Nr. 620a)
+
+15 G 1990 508 (SRL Nr. 620b)
+
+16 G 1992 298 (SRL Nr. 620c)
+
+17 G 1975 58 (SRL Nr. 621)
+
+18 V XVI 140 (SRL Nr. 623)
+
+19 G 1986 154 (SRL Nr. 647a)
+
+20 V XIV 900 (SRL Nr. 661)
+
+21 Die Erlassänderungen, die der Regierungsrat am 12. Dezember 2000 zusammen mit der Steuerverordnung beschlossen hat, bilden gemäss § 53 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 30. Dezember 2000 in der Gesetzessammlung veröffentlicht wurde (G 2000 448). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Erlassänderungen verzichtet. 22 SRL Nr. 210
+
+23 SRL Nr. 575a
+
+24 SRL Nr. 627
+
+25 SRL Nr. 631
+
+26 SRL Nr. 665
+
+27 SRL Nr. 688
+
+28 SRL Nr. 866a
+
+29 SRL Nr. 875
+
+30 SRL Nr. 892a
+
+31 Der Zwischentitel «II. Übergangsbestimmung» und § 54 wurden durch Änderung vom 3. April 2007, in Kraft seit dem 1. Januar 2007 (G 2007 42), aufgehoben. Tabelle der Änderungen der Steuerverordnung vom 12. Dezember 2000 (G 2000 430)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 7. 12. 04 | — | G 2004 580 | §§ 1, 12, 24 | geändert |
+| § 12a, Titel nach § 20, | eingefügt |
+
+§§ 20a, 20b
+
+| 2. | Änderung | 1. 12. 06 | — | G 2006 377 | §§ 13, 37 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Änderung | 3. 4. 07 | — | G 2007 42 | §§ 19, 20, Titel vor § 54, | aufgehoben |
+
+§ 54
+
+### § 25 <a id="art-25-2"></a>
+
+geändert

@@ -4,7 +4,7 @@ nr: "40"
 title: "Gesetz über die Verwaltungsrechtspflege"
 short: "VRG"
 link: "https://srl.lu.ch/app/de/texts_of_law/40"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1972-07-03"
 in_force_since: "2006-01-01"
@@ -211,15 +211,15 @@ e. Rechtsvorkehren
 
 ### b. wenn jemand der folgenden Angehörigen Partei ist:
 
-#### 1. Ehegatte oder Verlobter;
+#### 1. Ehegatte, eingetragener Partner oder Verlobter;
 
-#### 2. Blutsverwandte in der geraden Linie; Stiefeltern oder Stiefkinder; Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+#### 2. Blutsverwandte in der geraden Linie; Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners; Schwiegereltern, Eltern des eingetragenen Partners, Schwiegersöhne oder Schwiegertöchter; 
 
 #### 3. Blutsverwandte oder Verschwägerte in der Seitenlinie bis zum Grade der Geschwisterkinder;
 
-#### 4. Ehegatten von Geschwistern des eigenen Ehegatten;
+#### 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eigenen eingetragenen Partners; 
 
-#### 5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder;
+#### 5. Adoptiveltern oder Adoptivkinder; Pflegeeltern oder Pflegekinder; 9a
 
 ### c. wenn er Gesellschafter einer als Partei beteiligten Kollektiv- oder Kommanditgesellschaft ist oder dem Verwaltungs- oder Kontrollorgan einer als Partei beteiligten juristischen Person des privaten Rechts angehört;
 
@@ -229,15 +229,15 @@ e. Rechtsvorkehren
 
 ### f. wenn jemand der folgenden Angehörigen Parteivertreter ist:
 
-#### 1. Ehegatte oder Verlobter;
+#### 1. Ehegatte, eingetragener Partner oder Verlobter;
 
-#### 2. Blutsverwandte in der geraden Linie; Stiefeltern oder Stiefkinder; Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+#### 2. Blutsverwandte in der geraden Linie; Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners; Schwiegereltern, Eltern eingetragener Partner, Schwiegersöhne oder Schwiegertöchter; 
 
-#### 3. Geschwister;
+#### 3. Geschwister; 9a
 
 ### g. wenn er aus einem andern sachlich vertretbaren Grund als befangen erscheint.
 
-#### 2 Der auf einer Ehe beruhende Ausstandsgrund bleibt auch nach ihrer Auflösung weiterbestehen.
+#### 2 Der auf einer Ehe oder einer eingetragenen Partnerschaft beruhende Ausstandsgrund bleibt auch nach deren Auflösung weiter bestehen. 9a 
 
 #### 3 Die Ausstandsgründe gelten auch für den Gerichtsschreiber, doch können die Parteien auf seinen Ausstand verzichten.
 
@@ -329,7 +329,9 @@ b. Parteivertreter
 
 #### 1 Der Parteivertreter muss unbeschränkte Handlungsfähigkeit besitzen.
 
-#### 2 Zur berufsmässigen Parteivertretung vor dem Verwaltungsgericht sind nur die nach dem Gesetz über das Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 10 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung betreffen. 11 
+#### 2 Zur berufsmässigen Parteivertretung vor dem Verwaltungsgericht sind nur die nach dem Gesetz über das
+
+### Anwaltspatent und die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 10 zur Parteivertretung zugelassenen Anwälte berechtigt, ausgenommen in Streitsachen, welche öffentlich-rechtliche Abgaben, Schatzungen oder die Sozialversicherung betreffen. 11 
 
 #### 3 Die Gemeinwesen können sich auch durch ihre Behördemitglieder, Beamten oder Angestellten vertreten lassen.
 
@@ -369,7 +371,9 @@ c. Vollmachtsurkunde
 
 <sup>3.</sup> Vorladungen
 
-#### 1 Die Behörde erlässt ihre Vorladungen schriftlich und, unter Vorbehalt dringlicher Fälle, spätestens 10 Tage vor dem angesetzten Termin.
+#### 1 Die Behörde erlässt ihre Vorladungen schriftlich und, unter Vorbehalt dringlicher Fälle, spätestens 10 Tage
+
+### vor dem angesetzten Termin.
 
 #### 2 Die Vorladung enthält folgende Angaben:
 
@@ -609,7 +613,9 @@ b. Ausnahme
 
 c. Berücksichtigung geheimgehaltener Akten
 
-### Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum Nachteil einer Partei nur berücksichtigen, soweit diese Kenntnis vom wesentlichen Inhalt und Gelegenheit erhalten hat, sich zu äussern und Gegenbeweise zu beantragen.
+### Wenn die Behörde ein Aktenstück geheimhält, darf sie es als Beweismittel zum Nachteil einer Partei nur berücksichtigen, soweit diese Kenntnis vom wesentlichen Inhalt und Gelegenheit erhalten hat, sich zu
+
+### äussern und Gegenbeweise zu beantragen.
 
 #### § 51 <a id="art-51"></a>
 
@@ -769,9 +775,7 @@ b. Öffentliche Urkunden
 
 <sup>9.</sup> Unberechtigte Editionsverweigerung
 
-### Wenn Parteien oder Dritte sich unberechtigterweise weigern, eine angeforderte Urkunde einzureichen, oder
-
-### wenn sie die Urkunde absichtlich beseitigen oder untauglich machen, kann die Behörde eine Ordnungsbusse verhängen (§ 51).
+### Wenn Parteien oder Dritte sich unberechtigterweise weigern, eine angeforderte Urkunde einzureichen, oder wenn sie die Urkunde absichtlich beseitigen oder untauglich machen, kann die Behörde eine Ordnungsbusse verhängen (§ 51).
 
 ### C. Amtsberichte und Beweisauskünfte
 
@@ -807,9 +811,11 @@ b. Öffentliche Urkunden
 
 #### 1 Zu Zeugeneinvernahmen sind berechtigt: der Regierungsrat, die Departementsvorsteher und Departementssekretäre, der Rechtskonsulent, die Regierungsstatthalter, das Verwaltungsgericht und die andern verwaltungsgerichtlichen Instanzen.
 
-#### 2 Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu Zeugeneinvernahmen ermächtigen.
+#### 2 Der Regierungsrat kann Personen ausserhalb der Verwaltung, die er mit Instruktionsaufgaben beauftragt, zu
 
-##### § 74 <a id="art-74"></a>
+### Zeugeneinvernahmen ermächtigen.
+
+#### § 74 <a id="art-74"></a>
 
 <sup>2.</sup> Kinder, Anormale
 
@@ -839,7 +845,7 @@ b. Öffentliche Urkunden
 
 ### b. sie unmittelbar am Vermögen schädigen würde.
 
-§ 78 18         b. Amts- und Berufsgeheimnis
+§ 78 18        b. Amts- und Berufsgeheimnis
 
 ### Behördenmitglieder, Beamte, Geistliche, Anwälte, Urkundspersonen, nach Obligationenrecht zur Verschwiegenheit verpflichtete Revisoren, Ärzte, Zahnärzte, Apotheker, Hebammen und ihre Hilfspersonen sind als Zeugen von der Aussagepflicht befreit, soweit sie nach dem Personalgesetz 19 , nach den Artikeln
 
@@ -985,7 +991,7 @@ e. Protokollgenehmigung
 
 #### 2 Der Sachverständige hat seine Aufgabe nach bestem Wissen und Gewissen zu erfüllen und strenge Unparteilichkeit zu wahren.
 
-§ 95 20         3. Ermahnung
+§ 95 20        3. Ermahnung
 
 ### Die Behörde belehrt den Sachverständigen über seine Pflichten und die Straffolgen eines falschen Gutachtens nach den Vorschriften des Schweizerischen Strafgesetzbuches oder des Übertretungsgesetzes.
 
@@ -1055,9 +1061,7 @@ e. Protokollgenehmigung
 
 #### 1 Die Parteien sind, unter Vorbehalt von Absatz 2 und 3, berechtigt, am Augenschein teilzunehmen und Erläuterungen zu geben. Die Behörde gibt ihnen Ort und Zeit rechtzeitig bekannt.
 
-#### 2 Die Behörde kann die Parteien von der Teilnahme ausschliessen, soweit die Wahrung berechtigter
-
-### Interessen von Gegenparteien und Dritten oder die Art des Augenscheins es erfordert.
+#### 2 Die Behörde kann die Parteien von der Teilnahme ausschliessen, soweit die Wahrung berechtigter Interessen von Gegenparteien und Dritten oder die Art des Augenscheins es erfordert.
 
 #### 3 Ist der Gegenstand des Augenscheins allgemein zugänglich, so kann ihn die Instruktionsinstanz zu ihrer Orientierung besichtigen, ohne die Parteien zu benachrichtigen.
 
@@ -1205,9 +1209,7 @@ b. durch öffentliche Mitteilung
 
 #### 1 Die Verwaltungsbehörde kann aus wichtigen Gründen ihre Entscheide ausserhalb eines Revisionsverfahrens von Amtes wegen oder auf Gesuch hin ändern oder aufheben, soweit nicht besondere Vorschriften, der Grundsatz von Treu und Glauben oder andere allgemein anerkannte Rechtsgrundsätze dies ausschliessen oder einschränken.
 
-#### 2 Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von Amtes wegen oder auf Gesuch hin verhalten, einen
-
-### Entscheid aufzuheben oder abzuändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nötigen Anordnungen.
+#### 2 Unter den gleichen Voraussetzungen kann die vorgesetzte Verwaltungsbehörde ausserhalb eines Rechtsmittelverfahrens die unterstellte Behörde von Amtes wegen oder auf Gesuch hin verhalten, einen Entscheid aufzuheben oder abzuändern. Im Weigerungsfall trifft die vorgesetzte Behörde die nötigen Anordnungen.
 
 #### 3 Begehren um Aufhebung oder Änderung von Verwaltungsentscheiden, die nicht durch Rechtsmittel gestellt werden, braucht die angerufene Behörde nicht durch Entscheid zu erledigen.
 
@@ -1401,9 +1403,7 @@ c. Mängel
 
 <sup>8.</sup> Vernehmlassungen
 
-#### 1 Die Behörde lässt die Rechtsmittelschrift den Gegenparteien und der Vorinstanz zustellen und setzt ihnen
-
-### eine angemessene Frist zur Beantwortung.
+#### 1 Die Behörde lässt die Rechtsmittelschrift den Gegenparteien und der Vorinstanz zustellen und setzt ihnen eine angemessene Frist zur Beantwortung.
 
 #### 2 Die Behörde kann nach Bedarf weitere Vernehmlassungen einholen.
 
@@ -1439,7 +1439,9 @@ c. Mängel
 
 <sup>12.</sup> Rechtsmittelentscheid
 
-#### 1 Wenn die Rechtsmittelinstanz einen vorinstanzlichen Entscheid aufhebt, entscheidet sie in der Regel selber über die Sache.
+#### 1 Wenn die Rechtsmittelinstanz einen vorinstanzlichen Entscheid aufhebt, entscheidet sie in der Regel selber
+
+### über die Sache.
 
 #### 2 Wenn besondere Gründe es erfordern, weist die Rechtsmittelinstanz die Sache mit verbindlichen Weisungen zum neuen Entscheid an die Vorinstanz zurück.
 
@@ -1637,7 +1639,9 @@ c. wegen Verfahrenskosten
 
 <sup>1.</sup> Klagefälle
 
-#### 1 Das Verwaltungsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlich-rechtliche Streitsachen:
+#### 1 Das Verwaltungsgericht beurteilt unter Vorbehalt von § 163 als Klageinstanz öffentlich-rechtliche
+
+### Streitsachen:
 
 ### a. aus öffentlich-rechtlichen Verträgen;
 
@@ -1645,9 +1649,7 @@ c. wegen Verfahrenskosten
 
 ### c. aus Konzessionen zwischen einem Gemeinwesen und dem Konzessionär oder zwischen Konzessionären unter sich;
 
-### d. wegen vermögensrechtlicher Ansprüche aus öffentlich-rechtlichen Dienstverhältnissen der Behördemitglieder, Ersatzmänner, Beamten und Lehrer. Vorbehalten bleibt die Zuständigkeit des
-
-### Bundesgerichts nach dem Behördengesetz;
+### d. wegen vermögensrechtlicher Ansprüche aus öffentlich-rechtlichen Dienstverhältnissen der Behördemitglieder, Ersatzmänner, Beamten und Lehrer. Vorbehalten bleibt die Zuständigkeit des Bundesgerichts nach dem Behördengesetz;
 
 ### e. für welche andere Erlasse die verwaltungsgerichtliche Klage zulassen.
 
@@ -1749,9 +1751,11 @@ c. wegen Verfahrenskosten
 
 #### 1 Das Verwaltungsgericht würdigt die Anträge der Parteien in tatsächlicher und rechtlicher Hinsicht frei.
 
-#### 2 Über die zur Sache gestellten Anträge der Parteien darf das Verwaltungsgericht weder zugunsten noch zuungunsten einer Partei hinausgehen.
+#### 2 Über die zur Sache gestellten Anträge der Parteien darf das Verwaltungsgericht weder zugunsten noch
 
-##### § 172 <a id="art-172"></a>
+### zuungunsten einer Partei hinausgehen.
+
+#### § 172 <a id="art-172"></a>
 
 <sup>11.</sup> Ergänzende Vorschriften
 
@@ -1761,9 +1765,7 @@ c. wegen Verfahrenskosten
 
 <sup>12.</sup> Klagen aus eidgenössischer Sozialversicherung
 
-#### 1 Das Verwaltungsgericht beurteilt als einzige kantonale Instanz (Versicherungsgericht) Klagen aus dem
-
-### Gebiet der eidgenössischen Sozialversicherung, für die das Bundesrecht eine kantonale Gerichtsinstanz vorschreibt.
+#### 1 Das Verwaltungsgericht beurteilt als einzige kantonale Instanz (Versicherungsgericht) Klagen aus dem Gebiet der eidgenössischen Sozialversicherung, für die das Bundesrecht eine kantonale Gerichtsinstanz vorschreibt.
 
 #### 2 Die Klagen werden, unter Vorbehalt abweichender und ergänzender Vorschriften des Bundesrechts, nach diesem Gesetz wie verwaltungsgerichtliche Klagen erledigt. Das Verwaltungsgericht ordnet das Verfahren in diesem Sinne durch Verordnung.
 
@@ -1799,7 +1801,9 @@ b. Neue Tatsachen und Beweismittel
 
 ### Das Revisionsgesuch ist innert folgender Fristen einzureichen:
 
-### a. im Falle von § 174 innert 90 Tagen, seit der Gesuchsteller vom Abschluss des Strafverfahrens Kenntnis erhalten hat, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides. Falls kein Strafverfahren möglich ist, beginnt die Frist von 90 Tagen zu laufen, sobald der Gesuchsteller in der Lage ist, das Revisionsgesuch zu begründen;
+### a. im Falle von § 174 innert 90 Tagen, seit der Gesuchsteller vom Abschluss des Strafverfahrens Kenntnis
+
+### erhalten hat, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides. Falls kein Strafverfahren möglich ist, beginnt die Frist von 90 Tagen zu laufen, sobald der Gesuchsteller in der Lage ist, das Revisionsgesuch zu begründen;
 
 ### b. im Falle von § 175 innert 90 Tagen seit Entdeckung des Revisionsgrundes, jedoch spätestens innert 10 Jahren seit Zustellung des Entscheides.
 
@@ -1849,7 +1853,9 @@ b. Neue Tatsachen und Beweismittel
 
 <sup>3.</sup> Beschwerderecht
 
-### Zur Aufsichtsbeschwerde ist berechtigt, wer dartut, dass das gerügte Verhalten seine persönlichen, schützenswerten Interessen beeinträchtigt.
+### Zur Aufsichtsbeschwerde ist berechtigt, wer dartut, dass das gerügte Verhalten seine persönlichen,
+
+### schützenswerten Interessen beeinträchtigt.
 
 #### § 183 <a id="art-183"></a>
 
@@ -2067,7 +2073,7 @@ c. Kostenfreiheit und -ermässigung
 
 #### 2 Die Behörde kann diese Befugnis an eine andere Instanz übertragen.
 
-§ 205a 36     11. Prozessführung des Kantons
+§ 205a 36    11. Prozessführung des Kantons
 
 #### 1 Die Inkassostelle kann mit Ermächtigung des Verwaltungsgerichts oder des zuständigen Departements die im Zusammenhang mit der Betreibung einer Kostenforderung erforderlichen Prozesse führen.
 
@@ -2127,7 +2133,7 @@ c. Kostenfreiheit und -ermässigung
 
 <sup>4.</sup> Strafverfolgung
 
-#### 1 Wird jemand durch einen Entscheid zu einem bestimmten Verhalten (Handeln, Dulden, Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Haft oder Busse androhen. Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
+#### 1 Wird jemand durch einen Entscheid zu einem bestimmten Verhalten (Handeln, Dulden, Unterlassen) verpflichtet, so kann ihm die entscheidende Behörde für den Fall des Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches Busse 37a androhen. Die gleiche Befugnis steht der Vollstreckungsbehörde zu.
 
 #### 2 Vorbehalten bleiben andere Strafbestimmungen, welche die Widerhandlung gegen den Entscheid mit Strafe bedrohen.
 
@@ -2171,7 +2177,9 @@ d. Kosten
 
 e. Andere Instanzen
 
-#### 1 Die Instanzen der kantonalen Verwaltung und der Stadtrat von Luzern können die Vollstreckung durch Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar.
+#### 1 Die Instanzen der kantonalen Verwaltung und der Stadtrat von Luzern können die Vollstreckung durch
+
+### Ersatzvornahme und unmittelbaren Zwang selbst vornehmen. Die §§ 213–215 sind sinngemäss anwendbar.
 
 #### 2 Der Stadtrat von Luzern kann die Stadtpolizei beiziehen.
 
@@ -2179,9 +2187,7 @@ e. Andere Instanzen
 
 <sup>6.</sup> Interkantonale und internationale Rechtshilfe
 
-#### 1 Soweit Staatsverträge oder Konkordate nichts anderes vorsehen, erfordert die Vollstreckung von Entscheiden ausserkantonaler Verwaltungsbehörden und Verwaltungsgerichte, die zu einem Verhalten
-
-### verpflichten, eine Bewilligung des zuständigen Departements.
+#### 1 Soweit Staatsverträge oder Konkordate nichts anderes vorsehen, erfordert die Vollstreckung von Entscheiden ausserkantonaler Verwaltungsbehörden und Verwaltungsgerichte, die zu einem Verhalten verpflichten, eine Bewilligung des zuständigen Departements.
 
 #### 2 Das Departement kann die Vollstreckung von einer Gegenrechtserklärung abhängig machen und einen angemessenen Kostenvorschuss verlangen.
 
@@ -2226,3 +2232,133 @@ b. Frühere Entscheide
 ### Der Präsident: Dr. Hans Frei
 
 ### Die Sekretäre: Peter Emmenegger, Kurt Stalder
+
+\* G XVIII 193; Abkürzung VRG
+
+1 SRL Nr. 1
+
+2 GR 1972 179
+
+3 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+4 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+5 SRL Nr. 730
+
+6 Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163).
+
+7 SRL Nr. 620
+
+8 SRL Nr. 51
+
+9 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+
+9a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+10 SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+11 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+
+12 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
+
+13 SR 220
+
+14 Fassung der Sachüberschrift sowie von Absatz 1 gemäss Ruhetags- und Ladenschlussgesetz vom 23. November 1987, in Kraft seit dem 12. Juni 1988 (G 1988 93).
+
+15 SRL Nr. 300. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+16 Fassung gemäss Übertretungsstrafgesetz vom 14. September 1976, in Kraft seit dem 1. Januar 1977 (G 1976 223).
+
+17 SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+18 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+
+19 SRL Nr. 51
+
+20 Fassung gemäss Übertretungsstrafgesetz vom 14. September 1976, in Kraft seit dem 1. Januar 1977 (G 1976 223).
+
+21 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+22 SR 173.110
+
+23 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+24 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+25 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169). 26 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+27 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+28 Fassung gemäss Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+29 Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163).
+
+30 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+31 Fassung gemäss Sozialhilfegesetz vom 24. Oktober 1989, in Kraft seit dem 1. Januar 1991 (G 1990 225).
+
+32 Aufgehoben durch Personalgesetz vom 13. September 1988, in Kraft seit dem 1. Januar 1990 (G 1988 163).
+
+33 Eingefügt durch Änderung vom 13. März 1995, in Kraft seit dem 1. Januar 1997 (G 1995 169).
+
+34 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+35 Fassung gemäss Anwaltsgesetz vom 4. März 2002, in Kraft seit dem 1. Juni 2002 (G 2002 129).
+
+36 Eingefügt durch Änderung vom 2. Mai 2005, in Kraft seit dem 1. Januar 2006 (G 2005 205).
+
+37 SR 281.1
+
+37a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+38 Die Gesetzesänderungen, die der Grosse Rat am 3. Juli 1972 zusammen mit dem Gesetz über die Verwaltungsrechtspflege beschlossen hat, bilden gemäss § 219 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 22. Juli 1972 im Luzerner Kantonsblatt (S. 1173–1214) und in der Gesetzessammlung des Kantons Luzern 1972 (G XVIII 251–292) veröffentlicht wurde. Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
+
+39 Das Gesetz wurde am 22. Juli 1972 im Kantonsblatt veröffentlicht (K 1972 1115). Die Referendumsfrist lief am 20. September 1972 unbenützt ab (K 1972 1110, 1592 und 1656). Tabelle der Änderungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 (G XVIII 193)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Übertretungs- | 14. 9. 76 | K 1976 1065 | G 1976 223 | §§ 71, 95 | geändert |
+
+strafgesetz
+
+| 2. | Ruhetags- und | 23. 11. 87 | K 1987 1863 | G 1988 93 | § 34 | geändert |
+|---|---|---|---|---|---|---|
+
+Ladenschlussgesetz
+
+| 3. | Personalgesetz | 13. 9. 88 | K 1988 1257 | G 1988 163 | §§ 158, 159 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 8, 10, 150 | geändert |
+| 4. | Sozialhilfegesetz | 24. 10. 89 | K 1989 2004 | G 1990 225 | § 150 | geändert |
+| 5. | Änderung | 13. 3. 95 | K 1995 769 | G 1995 169 | §§ 112, 129, 138, 142, | geändert |
+
+143, 148, 149
+
+#### § 161a <a id="art-161a"></a>
+
+eingefügt
+
+| 6. | Umwandlungs- | 8. 5. 00 | K 2000 1205 | G 2000 305 | § 1 | geändert |
+|---|---|---|---|---|---|---|
+
+gesetz
+
+| 7. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 183 | geändert |
+|---|---|---|---|---|---|---|
+| 8. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | §§ 10, 78 | geändert |
+| 9. | Anwaltsgesetz | 4. 3. 02 | K 2002 567 | G 2002 129 | §§ 23, 204 | geändert |
+| 10. | Wassernutzungs- | 20. 1. 03 | K 2003 177 | G 2003 163 | § 150 | geändert |
+
+und Wasserversorgungsgesetz
+
+| 11. | Gemeindegesetz | 4. 5. 04 | K 2004 1205 | G 2004 381 | §§ 1, 28 | geändert |
+|---|---|---|---|---|---|---|
+| 12. | Änderung | 2. 5. 05 | K 2005 1104 | G 2005 205 | § 205a | eingefügt |
+| 13. | G über die Straf- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 211 | geändert |
+
+prozessordnung, Änderung
+
+| 14. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 14 | geändert |
+|---|---|---|---|---|---|---|

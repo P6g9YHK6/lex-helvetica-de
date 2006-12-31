@@ -4,7 +4,7 @@ nr: "29a"
 title: "Geoinformationsverordnung"
 short: "GIV"
 link: "https://srl.lu.ch/app/de/texts_of_law/29a"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2004-02-13"
 in_force_since: "2004-04-01"
@@ -17,7 +17,7 @@ source_format: "pdf"
 
 ## Der Regierungsrat des Kantons Luzern,
 
-## gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003 1 ,
+## gestützt auf die §§ 4, 7 Absatz 2, 9 Absatz 4, 10 Absatz 2, 12 Absatz 4, 16 Absatz 3, 17 Absatz 3, 18 Absatz 4, 19 Absatz 2, 21 Absatz 2, 24 Absatz 3, 26 Absatz 5, 30 Absatz 4, 33 Absatz 2 und 34 Absatz 4 des Geoinformationsgesetzes vom 8. September 2003 1 , 1a 
 
 ## auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 
@@ -45,7 +45,9 @@ source_format: "pdf"
 
 ### § 4 Aufgaben im Bereich des kantonalen GIS <a id="art-4"></a>
 
-## Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation führt das kantonale geografische Informationssystem (kantonales GIS). Sie leitet, koordiniert und überwacht die Arbeiten betreffend Geoinformation, das heisst insbesondere, sie
+## Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation führt das kantonale geografische Informationssystem (kantonales GIS). Sie leitet, koordiniert und überwacht die Arbeiten
+
+## betreffend Geoinformation, das heisst insbesondere, sie
 
 ## a. stellt eine aktuelle, dokumentierte und standardisierte Verwaltung von kantonalen raumbezogenen Daten sicher,
 
@@ -85,9 +87,11 @@ source_format: "pdf"
 
 ### 1 Als öffentliches Interesse, das vorauszusetzen ist, um Verknüpfungen von Personendaten und raumbezogenen Daten im Sinn von § 9 Absatz 3 des Geoinformationsgesetzes verwenden zu können, gilt der Schutz der öffentlichen Sicherheit oder anderer Polizeigüter. Das öffentliche Interesse ist im Einzelfall gegen die Interessen des Persönlichkeitsschutzes und der Wahrung von Betriebsgeheimnissen abzuwägen.
 
-### 2 In jedem Fall dürfen Verknüpfungen von Personendaten und raumbezogenen Daten nur verwendet werden, wenn sich die notwendigen Informationen zum Schutz der gefährdeten Polizeigüter sonst nur mit unverhältnismässigem Aufwand beschaffen liessen.
+### 2 In jedem Fall dürfen Verknüpfungen von Personendaten und raumbezogenen Daten nur verwendet werden, wenn sich die notwendigen Informationen zum Schutz der gefährdeten Polizeigüter sonst nur mit
 
-#### § 7 Datenabgabe <a id="art-7"></a>
+## unverhältnismässigem Aufwand beschaffen liessen.
+
+### § 7 Datenabgabe <a id="art-7"></a>
 
 ### 1 Die Daten des kantonalen GIS werden durch die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation abgegeben. Weitere kantonale Verwaltungsorgane oder Dritte können von ihr zur Datenabgabe ermächtigt werden, wenn die Anforderungen an eine konsistente Datenverwaltung gewährleistet sind.
 
@@ -199,6 +203,12 @@ source_format: "pdf"
 
 ### 2 Sie teilen der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation laufend mit, welche Datensätze von ihnen verwaltet werden.
 
+§ 17a 3a      Raumdatenpool
+
+### 1 Der Kanton Luzern beteiligt sich mit seinen GIS-Datenbanken am Verein Raumdatenpool Kanton Luzern, welcher die Schaffung und Aufrechterhaltung einer Plattform für die Koordination, den Austausch und die Zugänglichkeit raumbezogener Daten auf dem Gebiet des Kantons Luzern bezweckt und auf eine wirtschaftliche Nutzung der Geoinformation hinzielt.
+
+### 2 Die Rechte und Interessen des Kantons im Verein nimmt das Bau-, Umwelt- und Wirtschaftsdepartement wahr.
+
 ## III. Amtliche Vermessung
 
 ### 1. Organisation und Aufgaben
@@ -217,9 +227,11 @@ source_format: "pdf"
 
 ### 1 Die Nachführungsgeometerinnen und -geometer sind zuständig für die laufende Nachführung des Inhalts der amtlichen Vermessung aufgrund der rechtlichen und tatsächlichen Veränderungen. Ausnahmen regelt der Dienstvertrag.
 
-### 2 Nach Abschluss der Nachführung übermitteln die Nachführungsgeometerinnen und -geometer die Änderungen ohne Verzug der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation. Diese bestimmt die Form der Zustellung der Änderungen und aktualisiert den kantonalen Datensatz.
+### 2 Nach Abschluss der Nachführung übermitteln die Nachführungsgeometerinnen und -geometer die Änderungen ohne Verzug der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation.
 
-#### § 21 Auftragskontrolle <a id="art-21"></a>
+## Diese bestimmt die Form der Zustellung der Änderungen und aktualisiert den kantonalen Datensatz.
+
+### § 21 Auftragskontrolle <a id="art-21"></a>
 
 ## Die Nachführungsgeometerin oder der Nachführungsgeometer führt ein Verzeichnis über die in Auftrag gegebenen, die gemeldeten und die ausgeführten Änderungen des Inhalts der amtlichen Vermessung (Mutationen). Darin werden insbesondere deren Zeitpunkte und Rechtszustände aufgeführt.
 
@@ -243,13 +255,15 @@ source_format: "pdf"
 
 ### § 25 Bodenverschiebungen <a id="art-25"></a>
 
-### 1 Die Gemeinden, die Nachführungsgeometerinnen und -geometer und die Grundeigentümerinnen und - eigentümer melden der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation Gebiete mit vermuteten Bodenverschiebungen im Sinn von Artikel 660ff. des Schweizerischen Zivilgesetzbuches 4 .
+### 1 Die Gemeinden, die Nachführungsgeometerinnen und -geometer und die Grundeigentümerinnen und - eigentümer melden der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation Gebiete mit vermuteten Bodenverschiebungen im Sinn von Artikel 660 ff. des Schweizerischen Zivilgesetzbuches 4 .
 
 ### 2 Die Dienststelle sorgt für die Bestandesaufnahme und lässt die entsprechenden Pläne erstellen.
 
-### 3 Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig.
+### 3 Sie führt eine Planauflage und ein Einspracheverfahren durch und setzt den Perimeter in einem Entscheid
 
-#### § 26 Aufbewahrung von Bestandteilen der amtlichen Vermessung <a id="art-26"></a>
+## fest. Gegen den Entscheid ist im Sinn von § 38 des Geoinformationsgesetzes die Verwaltungsgerichtsbeschwerde an das Obergericht zulässig.
+
+### § 26 Aufbewahrung von Bestandteilen der amtlichen Vermessung <a id="art-26"></a>
 
 ### 1 Die Nachführungsgeometerinnen und -geometer bewahren die Daten, Pläne und Dokumente der amtlichen Vermessung auf. Sie sorgen für deren Sicherung und Sicherheit.
 
@@ -257,9 +271,7 @@ source_format: "pdf"
 
 #### § 27 Durchführung der Vermessung durch eine Gemeinde <a id="art-27"></a>
 
-## Soweit eine Gemeinde die amtliche Vermessung selbst durchführt, stehen ihr die Rechte und Pflichten der
-
-## Nachführungsgeometerinnen und -geometer zu. Die Aufgaben sind nicht übertragbar.
+## Soweit eine Gemeinde die amtliche Vermessung selbst durchführt, stehen ihr die Rechte und Pflichten der Nachführungsgeometerinnen und -geometer zu. Die Aufgaben sind nicht übertragbar.
 
 ### § 28 Übertragung einzelner Aufgaben an eine Gemeinde <a id="art-28"></a>
 
@@ -291,7 +303,9 @@ source_format: "pdf"
 
 ## d. die jeweils zuständigen Behörden
 
-### 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der Bodenbedeckung,
+### 1. Änderungen an kulturtechnischen Bauten, Strassen, Wegen und anderen Objekten der
+
+## Bodenbedeckung,
 
 ### 2. Änderungen von Strassennamen und -nummerierungen,
 
@@ -301,9 +315,7 @@ source_format: "pdf"
 
 ## e. die Werkeigentümerinnen und -eigentümer Veränderungen von Starkstromfreileitungen und von Rohrleitungen im Sinn von Artikel 6 Absatz 2 VAV.
 
-### 3 Mit der Erteilung der Baubewilligung wird die zuständige Nachführungsgeometerin oder der zuständige Nachführungsgeometer mit der Nachführung beauftragt. Die Grundeigentümerinnen und -eigentümer tragen
-
-## die Kosten dafür.
+### 3 Mit der Erteilung der Baubewilligung wird die zuständige Nachführungsgeometerin oder der zuständige Nachführungsgeometer mit der Nachführung beauftragt. Die Grundeigentümerinnen und -eigentümer tragen die Kosten dafür.
 
 ### 4 Der Baubewilligung gleichgestellt werden andere Bewilligungen, die raumrelevante Vorhaben betreffen, namentlich Bewilligungen für Strassen- oder Wasserbauprojekte. Die Gesuchstellerinnen oder -steller tragen die Kosten dafür.
 
@@ -325,7 +337,9 @@ source_format: "pdf"
 
 #### § 33 Unterlassen der Meldepflicht <a id="art-33"></a>
 
-## Werden die Meldungen unterlassen, ordnet die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation die notwendigen Massnahmen an. Sie kann nötigenfalls die Ersatzvornahme verfügen.
+## Werden die Meldungen unterlassen, ordnet die Dienststelle Raumentwicklung, Wirtschaftsförderung und
+
+## Geoinformation die notwendigen Massnahmen an. Sie kann nötigenfalls die Ersatzvornahme verfügen.
 
 ### § 34 Grenz- und Vermessungszeichen <a id="art-34"></a>
 
@@ -365,11 +379,9 @@ source_format: "pdf"
 
 ## e. der Bezug von Auszügen der amtlichen Vermessung durch die Behörden des Bundes.
 
-### 3 In begründeten Fällen kann die zuständige Stelle die Bearbeitungsgebühren und die Dienststelle
+### 3 In begründeten Fällen kann die zuständige Stelle die Bearbeitungsgebühren und die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation die Datengebühren herabsetzen oder auf deren Erhebung verzichten.
 
-## Raumentwicklung, Wirtschaftsförderung und Geoinformation die Datengebühren herabsetzen oder auf deren Erhebung verzichten.
-
-### § 37 Verträge mit Gemeinden <a id="art-37"></a>
+#### § 37 Verträge mit Gemeinden <a id="art-37"></a>
 
 ## Verträge mit Gemeinden über die Abgeltung der Leistungen der amtlichen Vermessung und des kantonalen GIS berücksichtigen neben den Datengebühren insbesondere die Datenmenge, die Einwohnerzahl, die Fläche der Gemeinde sowie allfällige Gegenleistungen der Gemeinden.
 
@@ -399,15 +411,15 @@ source_format: "pdf"
 
 ### 4 Bei Rasterdaten (Orthofotos usw.) entspricht eine Hektare 10 Informationseinheiten.
 
-### 5 Beim Bezug eines Datensatzes über den ganzen Kanton wird ein Rabatt von 35 Prozent, beim Bezug eines
-
-## Datensatzes über 84000 Hektaren ein Rabatt von 20 Prozent und beim Bezug eines Datensatzes über 2 1000 Hektaren ein Rabatt von 10 Prozent gewährt.
+### 5 Beim Bezug eines Datensatzes über den ganzen Kanton wird ein Rabatt von 35 Prozent, beim Bezug eines Datensatzes über 84000 Hektaren ein Rabatt von 20 Prozent und beim Bezug eines Datensatzes über 2 1000 Hektaren ein Rabatt von 10 Prozent gewährt.
 
 ### 6 Die Datengebühren für Auszüge mit den vollständigen oder reduzierten Datensätzen in gedruckter Form betragen 30 Prozent der Gebühren nach den Absätzen 2–5. Bei gleichzeitigem Bezug von Auszügen in digitaler und gedruckter Form werden lediglich die Gebühren für den digitalen Datensatz erhoben.
 
 ### 7 Bei einer Veröffentlichung der Daten in elektronischer Form erhöhen sich die genannten Gebühren um einen Zuschlag von 10 Prozent.
 
 ### 8 Der Mindestbetrag pro Datenbezug beträgt 50 Franken.
+
+### 9 Für Mitglieder des Vereins Raumdatenpool Kanton Luzern, die sich gemäss den Statuten gegenseitig raumbezogene Daten zur Verfügung zu stellen haben (Mitgliedergruppen A und B), entfällt die Datengebühr für den Bezug dieser Daten. 5a 
 
 #### § 41 Datengebühren der amtlichen Vermessung <a id="art-41"></a>
 
@@ -417,9 +429,11 @@ source_format: "pdf"
 
 ## a. für den erstmaligen Bezug 100 Franken innerhalb und 4 Franken ausserhalb der Bauzonen,
 
-## b. für weitere Bezüge derselben Daten (Abonnement) jährlich 10 Franken innerhalb und 40 Rappen ausserhalb der Bauzonen.
+## b. für weitere Bezüge derselben Daten (Abonnement) jährlich 10 Franken innerhalb und 40 Rappen ausserhalb der Bauzonen, für Mitglieder der Mitgliedergruppen A und B des Vereins Raumdatenpool Kanton Luzern jährlich 5 Franken innerhalb und 20 Rappen ausserhalb der Bauzonen 5b .
 
-### 3 Die Datengebühren für reduzierte Datensätze in digitaler Form betragen in Prozenten der Gebühr nach Absatz 2:
+### 3 Die Datengebühren für reduzierte Datensätze in digitaler Form betragen in Prozenten der Gebühr nach
+
+## Absatz 2:
 
 ## a. 25 Prozent als Mindestgebühr, eingeschlossen der Bezug der Daten der Informationsebenen Fixpunkte, Nomenklatur sowie administrative und technische Einteilungen, und zusätzlich
 
@@ -563,7 +577,9 @@ source_format: "pdf"
 
 ### 1 Die Grundeigentümerinnen und -eigentümer bezahlen an die Gesamtkosten bei
 
-## a. Vermarkungen ausserhalb der laufenden Nachführung und ausserhalb von Güter- oder Waldzusammenlegungen 70 Prozent,
+## a. Vermarkungen ausserhalb der laufenden Nachführung und ausserhalb von Güter- oder
+
+## Waldzusammenlegungen 70 Prozent,
 
 ## b. Ersterhebungen und Zweitvermessungen 20 Prozent.
 
@@ -581,7 +597,7 @@ source_format: "pdf"
 
 ## b. Verordnung über die Gebühr für die Benützung der Grundbuchvermessungswerke vom 16. August 1988
 
-8  ,
+8 ,
 
 ## c. Verordnung über die Gebühren für den Bezug von Auszügen und Auswertungen der amtlichen Vermessung vom 6. Dezember 1994 9 ,
 
@@ -591,7 +607,7 @@ source_format: "pdf"
 
 ## f. Verordnung über die Einführungspläne vom 5. Januar 1968 12 ,
 
-## g. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 195 8 13 ,
+## g. Reglement über die Nachführung der Grundbuchvermessung im Kanton Luzern vom 12. Juni 1958 13 ,
 
 ## h. Regulativ für den Kantonsgeometer vom 21. Dezember 1911 14 ,
 
@@ -632,3 +648,136 @@ source_format: "pdf"
 ## Der Schultheiss: Kurt Meyer
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* G 2004 54
+
+1 SRL Nr. 29
+
+1a Fassung des Ingresses gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).
+
+2 SR 211.432.2. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+3 SRL Nr. 29. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3a Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).
+
+4 SR 210
+
+5 SRL Nr. 681
+
+5a Eingefügt durch Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).
+
+5b Fassung gemäss Änderung vom 28. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 354).
+
+6 SRL Nr. 732
+
+7 G 1995 378 (SRL Nr. 39a)
+
+8 G 1988 142 (SRL Nr. 229)
+
+9 G 1994 473 (SRL Nr. 229a)
+
+10 V X 168 (SRL Nr. 241)
+
+11 V XVI 770 (SRL Nr. 242)
+
+12 V XVII 441 (SRL Nr. 243)
+
+13 V XV 705 (SRL Nr. 244)
+
+14 V IX 48 (SRL Nr. 245)
+
+15 V XI 151 (SRL Nr. 246)
+
+16 G 2001 57 (SRL Nr. 247)
+
+17 SRL Nr. 736
+
+## Anhang
+
+## I. Nachführungskreise 1
+
+## a. Emmen, bestehend aus den Gemeinden Dierikon, Ebikon, Emmen, Eschenbach, Inwil, Rothenburg,
+
+## b. Hochdorf, bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Beromünster, Ermensee, Gelfingen, Gunzwil, Hämikon, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Mosen, Müswangen, Neudorf, Pfeffikon, Rain, Retschwil, Rickenbach, Römerswil, Schongau, Sulz,
+
+## c. Sursee, bestehend aus den Gemeinden Büron, Eich, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon, Schlierbach, Sempach, Sursee, Triengen, Wauwil, Winikon,
+
+## d. Dagmersellen, bestehend aus den Gemeinden Altbüron, Altishofen, Dagmersellen, Ebersecken, Egolzwil, Grossdietwil, Nebikon, Ohmstal, Pfaffnau, Reiden, Roggliswil, Schötz, Wikon,
+
+## e. Willisau, bestehend aus den Gemeinden Alberswil, Buttisholz, Ettiswil, Fischbach, Gettnau, Grosswangen, Hergiswil, Luthern, Menznau, Neuenkirch, Ruswil, Ufhusen, Willisau, Zell,
+
+## f. Entlebuch, bestehend aus den Gemeinden Doppleschwand, Entlebuch, Escholzmatt, Flühli, Hasle, Malters, Marbach, Romoos, Schüpfheim, Schwarzenberg, Werthenstein, Wolhusen,
+
+## g. Kriens, bestehend aus den Gemeinden Horw, Kriens, Littau,
+
+## h. Meggen, bestehend aus den Gemeinden Adligenswil, Buchrain, Gisikon, Greppen, Honau, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis,
+
+## i. Luzern, bestehend aus der Stadtgemeinde Luzern.
+
+## II. Bearbeitungsgebühren
+
+### 1. Bezug von Daten im Vektorformat
+
+## Die Bearbeitungsgebühr für den Bezug von Daten der amtlichen Vermessung im Vektorformat berechnet sich nach folgender Formel:
+
+## Fr. 150.– + Anzahl MB Interlis Files × Fr. 5.– für einmalige Bezüge,
+
+## Fr. 110.– + Anzahl MB Interlis Files × Fr. 5.– für periodische Bezüge bei Dauernutzung.
+
+## Die Bearbeitungsgebühr für den Bezug von kantonalen raumbezogenen Daten im Vektorformat im Online- Verfahren beträgt 140 Franken.
+
+### 2. Bezug von Daten in gedruckter Form
+
+## Die Bearbeitungsgebühr für den Bezug von kantonalen raumbezogenen Daten in gedruckter Form berechnet sich nach folgender Formel:
+
+## Fr. 40.– + √[Anzahl dm<sup>2</sup>] × Fr. 5.–
+
+## Für weitere gleiche Pläne entfällt der Grundpreis.
+
+## Der Einheitspreis von 5 Franken wird mit den folgenden Materialfaktoren multipliziert:
+
+## Faktor 1 bei Papierkopien, Faktor 1,5 bei transparenten Lichtpausen, Faktor 2 bei Polyesterpausen.
+
+### 3. Bezug von einzelnen Bestandteilen
+
+## Die Bearbeitungsgebühr für den Bezug einzelner Bestandteile der amtlichen Vermessung kommt bei Kopien und Auszügen von Koordinatenverzeichnissen, Grundstückverzeichnissen, Eigentümerverzeichnissen, Stationsprotokollen, Versicherungsprotokollen, Mutationstabellen, arealstatistischen Tabellen und dergleichen zur Anwendung.
+
+## Sie berechnet sich nach folgender Formel:
+
+## Fr. 40.– + √[Anzahl Elemente] × Fr. 5.–
+
+### 4. Bescheinigung der Richtigkeit
+
+## Die Preise für die Bescheinigung der Richtigkeit der Pläne der amtlichen Vermessung betragen 20 Franken bei Rechnungstellung mit der Datenlieferung, 50 Franken bei nachträglicher Rechnungstellung.
+
+## III. Reiseentschädigung der Nachführungs-geometerinnen und -geometer
+
+## Die Tagespauschalen für die einzelnen Nachführungskreise betragen:
+
+## a. Kriens, Luzern: 50 Franken,
+
+## b. Dagmersellen, Emmen, Sursee: 65 Franken,
+
+## c. Hochdorf, Meggen: 95 Franken,
+
+## d. Willisau: 125 Franken,
+
+## e. Entlebuch: 135 Franken.
+
+### 1 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+
+Tabelle der Änderungen der Geoinformationsverordnung vom 13. Februar 2004 (G 2004 54)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 28. 11. 06 | — | G 2006 354 | Ingress, §§ 40, 41 | geändert |
+
+#### § 17a <a id="art-17a"></a>
+
+eingefügt
+
+| 2. | Änderung | 12. 12. 06 | — | G 2006 404 | Anhang, Teil I | geändert |
+|---|---|---|---|---|---|---|

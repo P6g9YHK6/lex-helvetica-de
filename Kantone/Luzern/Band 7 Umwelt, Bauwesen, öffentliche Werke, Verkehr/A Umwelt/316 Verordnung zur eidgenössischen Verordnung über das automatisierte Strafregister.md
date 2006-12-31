@@ -3,88 +3,100 @@ canton: "LU"
 nr: "316"
 title: "Verordnung zur eidgenössischen Verordnung über das automatisierte Strafregister"
 link: "https://www.lexfind.ch/fe/de/tol/10274"
-version_date: "2003-07-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2003-07-01"
 source_format: "pdf"
 ---
 
-# Verordnung zur eidgenössischen Verordnung über das automatisierte Strafregister 
+SRL-Nummer 316
 
-\*
+Titel Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister
 
-## vom 18. April 2000
+Abkürzung
+
+Datum 18. April 2000
+
+Inkrafttreten 1. Mai 2000
+
+Fundstelle G 2000 188
+
+# Tabelle (14KB)
+
+Änderungen
+
+| Rechtstext | HTML | PDF (88KB) |
+|---|---|---|
+
+Tabelle der Änderungen der Kantonalen Verordnung zur eidgenössischen Verordnung über das Strafregister vom 18. April 2000 (G 2000 188)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 12. 12. 06 | — | G 2006 451 | § 6 | aufgehoben |
+| Erlasstitel, Ingress, | geändert |
+
+§§ 1, 2, 5
+
+## SRL Nr. 316
+
+## Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister 
+
+## vom 18. April 2000*
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die Artikel 6 und 15 der eidgenössischen Verordnung über das automatisierte Strafregister vom 1. Dezember 199 9 ,
-
-auf Antrag des Militär,- Polizei- und Umweltschutzdepartementes,
+gestützt auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^vom_18_april_2000-1] und Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra- Verordnung) vom 29. September 2006[^vom_18_april_2000-2],[^vom_18_april_2000-3] auf Antrag des Militär,- Polizei- und Umweltschutzdepartementes,
 
 beschliesst:
 
-### 1
+[^vom_18_april_2000-1]: SR 311.0
+[^vom_18_april_2000-2]: SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^vom_18_april_2000-3]: Fassung des Ingresses gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451). 
 
-#### § 1 Zweck <a id="art-1"></a>
+### § 1[^art_1-1] Zweck <a id="art-1"></a>
 
-Diese Verordnung regelt den Vollzug der eidgenössischen Verordnung über das automatisierte Strafregister vom 1. Dezember 199 9 (Verordnung) im Kanton Luzern.
+Diese kantonale Verordnung regelt den Vollzug der eidgenössischen Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006 (Verordnung) im Kanton Luzern.
 
-#### § 2 Beteiligte Behörden <a id="art-2"></a>
+[^art_1-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 
-Berechtigt zur Eintragung, zur Abfrage und zur Entfernung von Daten sowie zum Einholen von Registerauszügen sind die gemäss Artikel 3 der Verordnung am Register beteiligten Behörden.
+### § 2[^art_2-1] Berechtigung von Behörden <a id="art-2"></a>
 
-#### § 3 Kantonale Koordinationsstelle <a id="art-3"></a>
+Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von Daten sowie zum Einholen von Registerauszügen richtet sich nach der Verordnung.
 
-Kantonale Koordinationsstelle ist das Amtsstatthalteramt Luzern.
+[^art_2-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 
-#### § 4 Aufsicht <a id="art-4"></a>
+### § 3 Kantonale Koordinationsstelle <a id="art-3"></a>
 
-## .
+Kantonale Koordinationsstelle ist das Amtsstatthalteramt Luzern. 2 Nr. 316
 
-2 Die kantonale Koordinationsstelle steht unter der Aufsicht des Sicherheitsdepartementes
+### § 4 Aufsicht <a id="art-4"></a>
 
-### § 5 Aufgaben der kantonalen Koordinationsstelle <a id="art-5"></a>
+Die kantonale Koordinationsstelle steht unter der Aufsicht des Justiz- und Sicherheitsdepartementes[^art_4-1].
 
-Die kantonale Koordinationsstelle
+[^art_4-1]: Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89). 
 
-a.    trägt alle Verurteilungen und nachträglichen Entscheide von kantonalen Behörden, die nicht an das automatisierte Strafregister angeschlossen sind, in das Register ein,
+### § 5[^art_5-1] Aufgaben der kantonalen Koordinationsstelle <a id="art-5"></a>
 
-b.   erstellt Auszüge für nicht am Register angeschlossene Behörden,
+Die kantonale Koordinationsstelle a. trägt alle Verurteilungen und nachträglichen Entscheide von kantonalen Behörden, die nicht an das Strafregister-Informationssystem Vostra angeschlossen sind, in das Register ein, b. erstellt Auszüge für nicht am Register angeschlossene Behörden, c. ist kantonale Ansprechstelle des Bundesamtes bezüglich Einhaltung der Verordnung und der gestützt darauf erlassenen Weisungen, d. unterstützt die am Strafregister angeschlossenen Behörden bei der Handhabung des Registers.
 
-c.    ruft periodisch die Urteile mit Probezeiten nach den Artikeln 41 Ziffer 4, 49 Ziffer 4 und 96 Ziffer 4 des Schweizerischen
+[^art_5-1]: Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
 
-## (StGB) und nach den Artikeln 32 Ziffer 4 und 34 Ziffer 4 des
+### § 6[^art_6-1] <a id="art-6"></a>
 
-3 Strafgesetzbuches vom 21. Dezember 1937
+[^art_6-1]: Aufgehoben durch Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451). 
 
-## Militärstrafgesetzes (MStG) vom 13. Juni 1927 ab, veranlasst Entscheide über die Löschung und trägt sie
+### § 7 <a id="art-7"></a>
 
-4
+Aufhebung bisherigen Rechts Die Verordnung über das kantonale Strafregister vom 7. Dezember 1993[^art_7-1] wird aufgehoben.
 
-## ein,
+[^art_7-1]: G 1993 460 (SRL Nr. 316)
 
-d.   ist kantonale Ansprechstelle des Bundesamtes bezüglich der Einhaltung der Verordnung und der gestützt darauf erlassenen Weisungen,
+### § 8 Inkrafttreten <a id="art-8"></a>
 
-e.    unterstützt die am automatisierten Strafregister angeschlossenen Behörden bei der Handhabung des Registers.
-
-### § 6 Löschung ausländischer Urteile <a id="art-6"></a>
-
-Das Sicherheitsdepartement ist zuständig für die Löschung von Urteilen ausländischer Gerichte, welche Kantonsbürgerinnen und -bürger betreffen (Art. 15 Verordnung).
-
-### § 7 Aufhebung bisherigen Rechts <a id="art-7"></a>
-
-## wird aufgehoben.
-
-Die Verordnung über das kantonale Strafregister vom 7. Dezember 1993
-
-### § 8 <a id="art-8"></a>
-
-Inkrafttreten Die Verordnung tritt am 1. Mai 2000 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. Mai 2000 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 18. April 2000
 
-Im Namen des Regierungsrates
-
-Der Schultheiss: Max Pfister
-
-Der Staatsschreiber: Viktor Baumeler
+Im Namen des Regierungsrates Der Schultheiss: Max Pfister Der Staatsschreiber: Viktor Baumeler

@@ -4,7 +4,7 @@ nr: "52"
 title: "Verordnung zum Personalgesetz"
 short: "Personalverordnung, PVO"
 link: "https://srl.lu.ch/app/de/texts_of_law/52"
-version_date: "2006-08-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2002-09-24"
 in_force_since: "2006-08-01"
@@ -417,7 +417,7 @@ source_format: "pdf"
 
 ### 1 Die Angestellten haben bei folgenden Ereignissen Anspruch auf einen besoldeten Urlaub:
 
-## a. eigene zivile und kirchliche Trauung insgesamt 3 Arbeitstage
+## a. eigene zivile und kirchliche Trauung oder Eintragung der Partnerschaft insgesamt 3 Arbeitstage10a 
 
 ## b. Todesfall im eigenen Haushalt und in der Familie 3 Arbeitstage
 
@@ -425,7 +425,7 @@ source_format: "pdf"
 
 ### 2 Im Weiteren besteht bei folgenden Ereignissen, wenn diese in die Arbeitszeit fallen, Anspruch auf einen besoldeten Urlaub:
 
-## a. Trauung in der Familie oder bei naher Verwandtschaft 1 Arbeitstag
+## a. Trauung oder Eintragung einer Partnerschaft in der Familie oder bei naher Verwandtschaft 1 Arbeitstag10a 
 
 ## b. Tod von nahen Verwandten 1 Arbeitstag
 
@@ -958,3 +958,224 @@ Schutz vor sexueller Belästigung und Unterstützung in Konfliktsituationen
 ## Der Schultheiss: Ulrich Fässler
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* G 2002 342; Abkürzung PVO
+
+1 SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 38
+
+3 Fassung des Ingresses gemäss Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+
+4 Fassung gemäss Änderung vom 9. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 391).
+
+5 SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+
+6 Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+7 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
+
+8 Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412).
+
+9 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3–5 wurden eingefügt.
+
+10 SRL Nr. 73
+
+10a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+11 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).
+
+12 SR 834.1 (AS 2005 1429)
+
+13 SR 822.11
+
+14 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+
+15 SRL Nr. 39
+
+16 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+
+17 Eingefügt durch Änderung vom 18. Mai 2004, in Kraft seit dem 1. Juli 2004 (G 2004 318).
+
+18 SRL Nr. 36
+
+19 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+20 SRL Nr. 260a
+
+21 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+22 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+
+23 Gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 412), wurde Absatz 2 neu gefasst und die Absätze 3 und 4 wurden eingefügt.
+
+24 SRL Nr. 74 25 SRL Nr. 497
+
+26 SRL Nr. 854a
+
+27 K 1989 1378 und G 1990 77 (SRL Nr. 52)
+
+28 G 1995 344 (SRL Nr. 56)
+
+29 SRL Nr. 75
+
+30 Die Änderung der Personal- und Besoldungsverordnung für die Lehrpersonen, die der Regierungsrat am 24. September 2002 zusammen mit der Personalverordnung beschlossen hat, bildet gemäss § 86 einen Bestandteil dieser Verordnung. Sie wurde in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 375). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet. Anhang 1 <sup>1</sup>
+
+## Unterrichtsverpflichtungen (§ 77 Absatz 3)
+
+## A. Volksschulen
+
+## Die wöchentliche Unterrichtsverpflichtung beträgt für
+
+## – Lehrpersonen für den Kindergarten 29 Lektionen zu 45 Minuten – Lehrpersonen für die Primarstufe 29 Lektionen zu 45 (inkl. Lehrpersonen für die Minuten Kleinklassen und Sonderschulen) – Lehrpersonen für die Sekundarstufe 28 Lektionen zu 45 I (inkl. Lehrpersonen für die Werk- Minuten und Sonderschulen) – Lehrpersonen für das Fach Sport 29 Lektionen zu 45 Minuten – Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Minuten 2 Gruppen- und Einzelunterricht für die Fächer Technisches Gestalten und Hauswirtschaft – Lehrpersonen in Halbklassen-, 29 Lektionen zu 45 Gruppen- und Einzelunterricht Minuten – Lehrpersonen für Integrative 29 Lektionen zu 45 Förderung auf Primar- und Minuten Kindergartenstufe und auf Sekundarstufe I – Für Fachpersonen der schulischen Dienste beträgt der Zeitanteil für den Aufgabenbereich Kind und Bezugspersonen 75 Prozent der Normalarbeitszeit.
+
+## Entlastung für Klassenlehrpersonen 1 Lektion pro Woche
+
+## Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
+
+## B. Kantonale Schulen der Sekundarstufe I 3
+
+## Die wöchentliche Unterrichtsverpflichtung beträgt für
+
+## – Lehrpersonen für die Fächer 33<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang – Lehrpersonen für die Fächer 28<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Technisches Gestalten und Minuten Hauswirtschaft – Lehrpersonen für das Fach Sport 26<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Untergymnasien 25<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten
+
+## Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
+
+## C. Kantonale Schulen der Sekundarstufe II 4
+
+## Die wöchentliche Unterrichtsverpflichtung beträgt für
+
+## – Lehrpersonen in den Fächern 33<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Gymnasien – Lehrpersonen in den Fächern 31<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Instrumentalunterricht und Minuten Sologesang an Seminaren, an Gymnasien mit Schwerpunkt-, Ergänzungs- oder Grundlagenfach Musik im Hinblick auf die Musikmatura – Lehrpersonen für den Unterricht in 27<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Brückenangeboten Minuten – Lehrpersonen für das Fach Sport an 25<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Gymnasien, Fachmittelschulen und Minuten Berufsfachschulen – Lehrpersonen für die Fächer Sport 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 und Werken an Seminaren Minuten – Lehrpersonen an Berufsfachschulen 24<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Berufsmittelschulen Minuten – Lehrpersonen an Fachmittelschulen 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Gymnasien 23<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Minuten – Lehrpersonen an Seminaren für 22<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Primarlehrpersonen Minuten – Lehrpersonen an der 20<sup>1</sup>/<sup>2</sup> Lektionen zu 45 Maturitätsschule für Erwachsene Minuten
+
+## Die Schulleitung setzt die tatsächliche Lektionenzahl der Lehrpersonen innerhalb einer Bandbreite von plus/minus einer Lektion der entsprechenden Unterrichtsverpflichtung fest.
+
+## D. Kantonale Schulen der Tertiärstufe
+
+## Tertiärschulen im Nichthochschulbereich
+
+## Der Leistungsauftrag der Lehrpersonen umfasst die Elemente Unterricht, Betreuung der Studierenden, Wissenstransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Lehrpersonen wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 21–24 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
+
+## Fachhochschulen
+
+## Der Leistungsauftrag der Dozierenden umfasst die Elemente Lehre, Betreuung der Studierenden, angewandte Forschung und Entwicklung, Dienstleistungen, Wissens- und Technologietransfer sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung der einzelnen Dozierenden wird gemäss Weisung der zuständigen Behörde von der Schulleitung im Rahmen von 18–23 Lektionen, abzüglich der weiteren Elemente des Leistungsauftrags, festgelegt.
+
+## Pädagogische Hochschule Zentralschweiz
+
+## Dozierende in den Fächern 31 Lektionen zu 45 Instrumentalunterricht und Sologesang Minuten
+
+## Universität Luzern
+
+## Der Leistungsauftrag der Professorinnen und Professoren umfasst die Elemente Lehre und Forschung, Betreuung der Studierenden, Dienstleistungen sowie Führungsaufgaben. Die wöchentliche Lehrverpflichtung wird im Rahmen von 6–8 Semesterwochenstunden festgelegt.
+
+### 1 Fassung gemäss Änderung vom 17. Juni 2005 (G 2005 148). Die Änderung tritt für die Lehrpersonen der Höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft.
+
+### 2 Eingefügt durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+### 3 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+### 4 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+Anhang 2
+
+## Entlastungen an kantonalen Schulen (§ 80)
+
+## A. Kantonsschulen und Seminare
+
+## Schulleitungen an Kantonsschulen und Seminaren:
+
+## Die Basisentlastung beträgt
+
+## – am Untergymnasium mit bis zu 10 10 Lektionen Klassen – am Untergymnasium mit 11 bis 20 12 Lektionen Klassen – am Untergymnasium mit 21 bis 30 14 Lektionen Klassen – am Untergymnasium mit 31 und mehr 16 Lektionen Klassen – an Maturitätsschulen und Seminaren mit 18 Lektionen bis zu 20 Klassen – an Maturitätsschulen und Seminaren mit 20 Lektionen
+
+### 21 bis 30 Klassen – an Maturitätsschulen und Seminaren mit 22 Lektionen
+
+### 31 bis 40 Klassen – an Maturitätsschulen und Seminaren mit 24 Lektionen
+
+### 41 bis 50 Klassen – an Maturitätsschulen und Seminaren mit 26 Lektionen
+
+### 51 und mehr Klassen
+
+## Die Zusatzentlastung beträgt pro Klasse 1 Lektion
+
+## Sonderfunktionen an Kantonsschulen und Seminaren (Schulpool):
+
+## Die Basisentlastung beträgt
+
+## – am Untergymnasium mit bis zu 20 8 Lektionen Klassen – am Untergymnasium mit 21 bis 30 9 Lektionen Klassen – am Untergymnasium mit 31 und mehr 10 Lektionen Klassen – an Maturitätsschulen und Seminaren mit 11 Lektionen bis zu 20 Klassen
+
+## – an Maturitätsschulen und Seminaren mit 12 Lektionen
+
+### 21 bis 30 Klassen – an Maturitätsschulen und Seminaren mit 13 Lektionen
+
+### 31 bis 40 Klassen – an Maturitätsschulen und Seminaren mit 14 Lektionen
+
+### 41 bis 50 Klassen – an Maturitätsschulen und Seminaren mit 15 Lektionen
+
+### 51 und mehr Klassen
+
+## Die Zusatzentlastung beträgt pro Klasse <sup>1</sup>⁄<sup>3</sup>Lektion
+
+## Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
+
+## Abteilungsleiterinnen und -leiter, Fachvorstände:
+
+## – Abteilungsleiterin/-leiter bis 4 höchstens Lektionen – Fachvorstände bis 1 Lektion höchstens
+
+## Die Entlastung wird im Einzelfall von der Schulleitung festgelegt.
+
+## B. Berufsschulen
+
+## Entlastungspool an Berufsschulen:
+
+## Die Basisentlastung beträgt pro Vollzeitpensum
+
+## – an der Berufsschule mit bis zu 10 2 Lektionen Vollzeitpensen – an der Berufsschule mit 11 bis 20 1,8 Lektionen Vollzeitpensen – an der Berufsschule mit 21 bis 30 1,6 Lektionen Vollzeitpensen – an der Berufsschule mit 31 bis 40 1,5 Lektionen Vollzeitpensen – an der Berufsschule mit 41 bis 50 1,4 Lektionen Vollzeitpensen – an der Berufsschule mit über 50 Vollzeitpensen 1,3 Lektionen
+
+## Die Zusatzentlastung beträgt pro Lehrperson
+
+## – an der Berufsschule mit bis zu 30 Lehrpersonen 0,3 Lektionen – an der Berufsschule mit über 30 Lehrpersonen 0,25 Lektionen
+
+## Bei der Berechnung der Basisentlastung entspricht ein Vollzeitpensum 25 Pflichtlektionen.
+
+## Die Schulleitung ist für die Verwendung des Entlastungspools verantwortlich.
+
+## Entlastungen an Volksschulen (§ 80)
+
+## Schulleitung
+
+## – pro Klasse 1<sup>1</sup>⁄<sup>4</sup> Lektionen
+
+1
+
+## Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen.
+
+## Sonderfunktionen (Schulpool)
+
+## Lektion 2 – pro Klasse <sup>5</sup>⁄<sup>8</sup>
+
+## Integrative Förderung, schulische Dienste und Sonderschulen sind speziell zu berücksichtigen. Die Schulleitung ist für die Verwendung des Schulpools verantwortlich.
+
+### 1 Fassung gemäss Änderung vom 7. Juni 2005, in Kraft seit dem 1. Juli 2005 (G 2005 127).
+
+### 2 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
+
+Tabelle der Änderungen der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002 (G 2002 342)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 9. 12. 03 | — | G 2003 391 | § 5 | geändert |
+| 2. | Änderung | 18. 5. 04 | — | G 2004 318 | Ingress | geändert |
+| §§ 61a–c | eingefügt |
+| 3. | Änderung | 7. 6. 05 | — | G 2005 127 | § 44, Anhang 2 | geändert |
+| 4. | Änderung | 17. 6. 05 | — | G 2005 148 | § 77, Anhang 1 | geändert |
+| 5. | Änderung | 22. 11. 05 | — | G 2005 412 | §§ 12, 14, 15, 79 | geändert |
+| 6. | Änderung | 11. 4. 06 | — | G 2006 91 | § 75, Anhänge 1 und 2 | geändert |
+
+#### § 9a <a id="art-9a"></a>
+
+eingefügt
+
+| 7. | Änderung | 1. 12. 06 | — | G 2006 377 | § 41 | geändert |
+|---|---|---|---|---|---|---|

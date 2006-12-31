@@ -4,7 +4,7 @@ nr: "702"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 short: "EGGSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/702"
-version_date: "2003-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1997-01-27"
 in_force_since: "2003-07-01"
@@ -343,7 +343,7 @@ Abgaben bei Überschreitung des Tierbestandes in der Landwirtschaft oder in Betr
 
 ### 5 Die Abgaben sind zweckgebunden für den Gewässerschutz zu verwenden.
 
-§ 34a 10 Pfandrecht
+§ 34a 10       Pfandrecht
 
 ## Für die Abgaben und Gebühren gemäss den §§ 31 ff. besteht an den betreffenden Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch, und zwar für die Baukostenbeiträge für die Dauer von zehn Jahren und für jährlich wiederkehrende Gebühren für die Dauer von zwei Jahren sowie für die Kosten von Zwangsmassnahmen nach Artikel 53 des eidgenössischen Gewässerschutzgesetzes für die Dauer von zwei Jahren je seit Fälligkeit.
 
@@ -367,7 +367,7 @@ Abgaben bei Überschreitung des Tierbestandes in der Landwirtschaft oder in Betr
 
 #### § 38 Strafen <a id="art-38"></a>
 
-### 1 Mit Haft oder Busse bis zu 20000 Franken wird bestraft, wer
+### 1 Mit Busse bis zu 20000 Franken wird bestraft, wer 12a
 
 ## a. Einzelverfügungen, die gestützt auf dieses Gesetz erlassen werden, nicht befolgt,
 
@@ -428,3 +428,73 @@ Abgaben bei Überschreitung des Tierbestandes in der Landwirtschaft oder in Betr
 ## Der Präsident: Josef Wermelinger
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1997 294 und G 1997 297; Abkürzung EGGSchG
+
+1 SR 814.20
+
+2 GR 1996 404
+
+3 SR 814.20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+5 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+6 Aufgehoben durch Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+7 SRL Nr. 200
+
+8 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+9 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+10 Eingefügt durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+11 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+12 SRL Nr. 730
+
+12a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+13 SRL Nr. 40
+
+14 G XVIII 455 (SRL Nr. 702 alt)
+
+15 Die Erlassänderungen, die der Grosse Rat am 27. Januar 1997 zusammen mit dem Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer beschlossen hat, bilden gemäss § 42 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Oktober 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 309). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+16 SRL Nr. 200
+
+17 SRL Nr. 700a
+
+18 SRL Nr. 769
+
+19 SRL Nr. 760
+
+20 SRL Nr. 770
+
+21 G XVIII 455 (SRL Nr. 702)
+
+22 Die Referendumsfrist lief am 2. April 1997 unbenützt ab (K 1997 1081).
+
+23 Der Regierungsrat hat am 23. September 1997 beschlossen, das Gesetz auf den 1. Januar 1998 in Kraft zu setzen (K 1997 2613). Tabelle der Änderungen des Einführungsgesetzes zum Bundesgesetz über den Schutz der Gewässer vom 27. Januar 1997 (G 1997 297)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | EG zum Schwei- | 20. 11. 00 | K 2000 2916 | G 2001 1 | §§ 18, 36 | geändert |
+| zerischen Zivil- | § 34a | eingefügt |
+
+gesetzbuch
+
+| 2. | Wassernutzungs- | 20. 1. 03 | K 2003 177 | G 2003 163 | § 8 | aufgehoben |
+|---|---|---|---|---|---|---|
+| und Wasserver- | §§ 5, 7, 25 | geändert |
+
+sorgungsgesetz
+
+| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 38 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

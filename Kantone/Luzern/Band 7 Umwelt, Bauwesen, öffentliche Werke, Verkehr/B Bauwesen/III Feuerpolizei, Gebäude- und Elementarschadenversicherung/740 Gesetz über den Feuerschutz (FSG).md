@@ -4,7 +4,7 @@ nr: "740"
 title: "Gesetz über den Feuerschutz"
 short: "FSG"
 link: "https://srl.lu.ch/app/de/texts_of_law/740"
-version_date: "2006-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1957-11-05"
 in_force_since: "2006-07-01"
@@ -39,7 +39,7 @@ source_format: "pdf"
 
 ### 4 Der Regierungsrat regelt das Nähere in einer Verordnung. 3
 
-§ 2a 6          Begriffe
+§ 2a 6           Begriffe
 
 ## Unter den in diesem Gesetz verwendeten Personenbezeichnungen werden Männer und Frauen verstanden.
 
@@ -173,7 +173,7 @@ source_format: "pdf"
 
 ## §§ 45–55 28
 
-§ 56 29        Feuerlöscheinrichtungen
+§ 56 29         Feuerlöscheinrichtungen
 
 ## Auf dem Areal von industriellen Anlagen, gewerblichen Betrieben, Lagergebäuden und Lagerplätzen sind
 
@@ -211,9 +211,9 @@ source_format: "pdf"
 
 ### 2 Zum Meister oder Stellvertreter wählbar ist jeder Kaminfeger, der im Besitze des schweizerischen Meisterdiploms ist und sich bei der Gebäudeversicherung über ausreichende Kenntnis der Feuerschutzvorschriften ausgewiesen hat. Die Wahl des Meisters erfolgt für die Dauer von vier Jahren. Der Meister hat in seinem Kreise, in der Stadt Luzern auf Stadtgebiet, Wohnsitz zu nehmen.
 
-### 3 Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim Tod des Meisters kann der Witwe auf
+### 3 Die Ernennung eines Meisters oder Meister-Stellvertreters wird hinfällig bei wiederholten schweren Pflichtvernachlässigungen oder bleibender Dienstunfähigkeit. Beim Tod des Meisters kann der Witwe oder
 
-## Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters ist die Wahl eines Meister-Stellvertreters unerlässlich. 33 
+## dem Überlebenden einer eingetragenen Partnerschaft auf Antrag der Gebäudeversicherung durch das Justiz- und Sicherheitsdepartement für höchstens zwei Jahre die Fortführung des Geschäfts auf eigene Rechnung bewilligt werden. In diesem Fall und bei längerer dienstlicher Verhinderung des Meisters ist die Wahl eines Meister-Stellvertreters unerlässlich. 33a 
 
 ### § 71 Zuständigkeit <a id="art-71"></a>
 
@@ -321,11 +321,9 @@ source_format: "pdf"
 
 ## A. Organisation
 
-§ 90 45        Gemeinde
+§ 90 45         Gemeinde
 
-### 1 Die Gemeinden organisieren die Feuerwehr. Sie rüsten und bilden sie aus. Die gleiche Verpflichtung besteht
-
-## für grössere Industriebetriebe und Betriebe mit besonderer Brandgefährdung.
+### 1 Die Gemeinden organisieren die Feuerwehr. Sie rüsten und bilden sie aus. Die gleiche Verpflichtung besteht für grössere Industriebetriebe und Betriebe mit besonderer Brandgefährdung.
 
 ### 2 Der Regierungsrat kann zur Erfüllung besonderer Aufgaben der Feuerwehr Ortsfeuerwehren als regionale Stützpunkte ausgestalten.
 
@@ -363,7 +361,7 @@ source_format: "pdf"
 
 ### 3 Die Kostenanteile der Gemeinden für die Stützpunkte regelt der Regierungsrat durch Verordnung. Er setzt nach Anhören der Gemeinden die Kostenanteile fest. 46 
 
-§ 94a 47      Kostenpflicht Dritter
+§ 94a 47       Kostenpflicht Dritter
 
 ### 1 Wer vorsätzlich oder grobfahrlässig den Einsatz der Feuerwehr verursacht, hat die Kosten des Einsatzes zu bezahlen.
 
@@ -407,7 +405,7 @@ source_format: "pdf"
 
 ## C. Feuerwehrdienst
 
-§ 100 49      Zweck und Organisation
+§ 100 49       Zweck und Organisation
 
 ### 1 Die Feuerwehr ist allgemeine Schadenwehr, die durch einen zweckmässigen Alarm- und Pikettdienst einen raschen Einsatz und unverzügliche Hilfe gewährleistet bei
 
@@ -443,7 +441,7 @@ source_format: "pdf"
 
 ### 3 Der Regierungsrat kann zur Harmonisierung mit den Bestimmungen des eidgenössischen Zivilschutzrechts in einer Verordnung das Ende der Feuerwehrdienstpflicht bis zum 31. Dezember nach dem erfüllten 52. Altersjahr ausdehnen.
 
-§ 101a 51    Feuerwehrdienst
+§ 101a 51     Feuerwehrdienst
 
 ## Die Feuerwehrkommission bestimmt
 
@@ -473,9 +471,9 @@ source_format: "pdf"
 
 § 105 56                Bemessung der Ersatzabgabe
 
-### 1 Die Ersatzabgabe wird vom Gemeinderat veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe lebenden Ehegatten wird aufgrund des Familieneinkommens einmal erhoben.
+### 1 Die Ersatzabgabe wird vom Gemeinderat veranlagt. Sie beträgt im Rahmen der Mindest- und Höchstbeträge gemäss § 104 Absatz 1 drei Promille von dem im Kanton Luzern steuerbaren Einkommen. Die Abgabe von in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebenden Personen wird aufgrund des gemeinsamen Einkommens einmal erhoben. 56a 
 
-### 2 Leistet ein in ungetrennter Ehe lebender Ehepartner Feuerwehrdienst oder ist er nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze.
+### 2 Leistet eine in ungetrennter Ehe oder in ungetrennter eingetragener Partnerschaft lebende Person Feuerwehrdienst oder ist sie nicht feuerwehrpflichtig, beträgt die Ersatzabgabe ein Drittel der ordentlichen Ansätze. 56a 
 
 ### 3 Die Ansätze gemäss den Absätzen 1 und 2 können von der Einwohnergemeinde um höchstens die Hälfte erhöht oder herabgesetzt werden. Für die Herabsetzung ist die Genehmigung des Regierungsrates erforderlich.
 
@@ -489,7 +487,9 @@ source_format: "pdf"
 
 ### 2 Die Gemeinden können in ihren Feuerwehrreglementen aus dem aktiven Dienst ausgeschiedene Feuerwehrleute nach mindestens fünfzehn Dienstjahren von der Leistung einer Ersatzabgabe ganz oder teilweise befreien. 
 
-### 3 Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige Beweismittel sind dem Gesuch beizulegen. 
+### 3 Die Befreiung von der Ersatzabgabe erfolgt auf Gesuch hin. Das Gesuch um Befreiung von der Ersatzabgabe ist schriftlich und begründet bei der Veranlagungsbehörde einzureichen. Allfällige
+
+## Beweismittel sind dem Gesuch beizulegen.
 
 ### 4 Zu befreiende Personen haben auf Verlangen der Veranlagungsbehörde alle Stellen und Personen, namentlich die IV-Stelle Luzern und die im Kanton Luzern ansässigen Träger der obligatorischen Unfallversicherung nach dem Bundesgesetz über die Unfallversicherung vom 20. März 198159 , im Einzelfall schriftlich zu denjenigen Auskünften zu ermächtigen, welche für die Abklärung der Befreiung von der Ersatzabgabe erforderlich sind.
 
@@ -559,11 +559,11 @@ source_format: "pdf"
 
 #### § 118 Transportmittel <a id="art-118"></a>
 
-## Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im Bedarfsfall ist er berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise
+## Der Kommandant hat den Transport der Mannschaft und Geräte sicherzustellen. Im Bedarfsfall ist er
 
-## erwächst, aufzukommen.
+## berechtigt, die erforderlichen Fahrzeuge zu beanspruchen. Für die Benützung hat die Gemeinde eine angemessene Entschädigung zu leisten und für den Schaden, der dem Fahrzeugbesitzer unverschuldeterweise erwächst, aufzukommen.
 
-§ 119 72      Veränderung des Schadenplatzes
+§ 119 72       Veränderung des Schadenplatzes
 
 ## Jede Veränderung des Schadenplatzes, insbesondere das Nieder- oder Einreissen von Bauteilen, ist ohne ausdrückliche Bewilligung der Untersuchungsorgane oder der Gebäudeversicherung untersagt. Vorbehalten bleiben die notwendigen Arbeiten zur Schadenbegrenzung. Das Abräumen ist Sache des Gebäudeeigentümers.
 
@@ -571,27 +571,25 @@ source_format: "pdf"
 
 ## Nach dem Brand ist nötigenfalls die Brandstätte durch eine dazu befohlene Abteilung der Feuerwehr zu bewachen.
 
-§ 121 73      Einsatzbereitschaft
+§ 121 73       Einsatzbereitschaft
 
 ## Der Feuerwehrkommandant ist dafür verantwortlich, dass nach jedem Einsatz die Einsatzbereitschaft unverzüglich wiederhergestellt wird.
 
-§ 122 74      Einsatzbericht
+§ 122 74       Einsatzbericht
 
 ## Über die Dienst- und Hilfeleistungen orientiert der Feuerwehrkommandant das Feuerwehrinspektorat gemäss dessen Weisungen. In besondern Fällen ist innert zehn Tagen ein ausführlicher Einsatzbericht zu erstatten.
 
 ## X. Rechtsmittel
 
-§ 123 75      Verwaltungsbeschwerde
+§ 123 75       Verwaltungsbeschwerde
 
 ## Gegen Verfügungen der Direktion der Gebäudeversicherung 76 auf Grund dieses Gesetzes ist die Verwaltungsbeschwerde an den Regierungsrat zulässig, soweit sie nach § 84 Absatz 1 nicht endgültig sind.
 
 ## XI. Straf- und Disziplinarbestimmungen
 
-### § 124 Strafen <a id="art-124"></a>
+### § 124 Strafe <a id="art-124"></a>
 
-### 1 Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes sowie die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bis zu Fr. 500.– oder mit Haft bis zu 50 Tagen bestraft. 77 
-
-### 2 Bei schweren Widerhandlungen oder bei Rückfall können beide Strafen verbunden werden.
+## Die vorsätzliche oder grobfahrlässige Widerhandlung gegen die §§ 6, 22, 26, 33, 43, 56–59, 73, 76, 77, 79, 80, 95 Absatz 2, 98, 101, 115 und 119 dieses Gesetzes und die sich darauf stützenden Verordnungen des Regierungsrates wird durch die Strafbehörde mit Busse bestraft. 77 
 
 ## § 125 78 <a id="art-125"></a>
 
@@ -601,9 +599,7 @@ source_format: "pdf"
 
 ### § 127 Vollstreckbarkeit <a id="art-127"></a>
 
-## Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen
-
-## rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 79 gleich.
+## Die auf Grund dieses Gesetzes über Bussen, Kosten, Gebühren und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide stehen vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs 79 gleich.
 
 ## XII. Übergangs- und Schlussbestimmungen
 
@@ -630,3 +626,219 @@ source_format: "pdf"
 ## Der Präsident: Heinrich Tröndle
 
 ## Die Sekretäre: Anton M. Bucher, P. Brünisholz
+
+\* G XV 328. Nach § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurden die Ausdrücke «Brandversicherungsanstalt» und «kantonale Brandversicherungsanstalt» in den §§ 3, 4, 6, 8, 11, 18, 21, 23, 29, 32, 33, 35, 41, 43, 44, 46, 47, 50, 51, 57, 58, 60, 66, 70, 72, 74, 78, 80, 81, 84, 89, 90, 94, 95, 100, 111, 114, 116, 122 durch «Gebäudeversicherung» ersetzt.
+
+1 GR 1956 102
+
+2 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+3 Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde der Absatz 2 neu gefasst, und die Absätze 3 und 4 wurden eingefügt.
+
+4 vgl. http://bsvonline.vkf.ch
+
+5 SRL Nr. 949
+
+6 Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+7 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+8 Eingefügt durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+9 Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurde der Ausdruck «Aufsichtskommission der Brandversicherungsanstalt» durch «Verwaltungskommission der Gebäudeversicherung» ersetzt.
+
+10 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Sicherheitsdepartement» durch «Justiz- und Sicherheitsdepartement» ersetzt.
+
+11 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+12 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+13 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+14 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+15 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+16 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+17 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+18 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+19 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+20 Der Zwischentitel «V. Blitzschutzanlagen» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
+
+21 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+22 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+23 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+24 Der Zwischentitel «A. Landwirtschaftliche Betriebe» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben. 25 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+26 Der Zwischentitel «B. Einstellräume und Reparaturwerkstätten» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
+
+27 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+28 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+29 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+30 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+31 Der Zwischentitel «E. Besonders feuergefährliche Arbeiten» wurde durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), aufgehoben.
+
+32 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+33 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+33a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+34 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde der Ausdruck «Beschwerden» in der Marginalie und im Text durch «Beanstandungen» und «über Beanstandungen» ersetzt.
+
+35 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+36 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+37 Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
+
+38 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+39 Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
+
+40 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+41 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+42 Der Ausdruck «Brandversicherung» ist gemäss Gebäudeversicherungsgesetz vom 29. Juni 1976 (SRL Nr. 750) überholt; neue Bezeichnung: «Gebäudeversicherung».
+
+43 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+44 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde Absatz 2 aufgehoben und bei Absatz 4 der Ausdruck «Feuerschaukommission beziehungsweise» vor «Gebäudeversicherung» gestrichen.
+
+45 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+46 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+47 Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+48 SRL Nr. 40 49 Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3–5 wurden gleichzeitig zu den Absätzen 4–6.
+
+50 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8 und G 1993 145).
+
+51 Eingefügt durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8 und G 1993 145).
+
+52 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+53 Gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156), wurde ein neuer Absatz 1 eingefügt. Die bisherigen Absätze 1 und 2 wurden zu den Absätzen 2 und 3.
+
+54 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+55 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+56 Gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8), wurden die Absätze 1 und 2 neu gefasst und ein neuer Absatz 3 eingefügt; die bisherigen Absätze 3 und 4 wurden gleichzeitig zu den Absätzen 4 und 5.
+
+56a Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+57 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+58 Fassung gemäss Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+59 SR 832.20
+
+60 Fassung gemäss Änderung vom 4. Dezember 1984, in Kraft seit dem 1. Januar 1985 (G 1985 1).
+
+61 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+62 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+63 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+64 Aufgehoben durch Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+65 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+66 Fassung gemäss Personalgesetz vom 26. Juni 2001, in Kraft seit dem 1. Januar 2003 (G 2002 305).
+
+67 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+68 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+69 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+70 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+71 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+72 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+73 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8).
+
+74 Fassung gemäss Änderung vom 20. Oktober 1992, in Kraft seit dem 1. Januar 1993 (G 1993 8). 75 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+76 Gemäss § 45 des Gebäudeversicherungsgesetzes vom 29. Juni 1976, in Kraft seit dem 1. Januar 1977 (SRL Nr. 750), wurde der Ausdruck «Verwaltung der Brandversicherungsanstalt» durch «Direktion der Gebäudeversicherung» ersetzt.
+
+77 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+78 Aufgehoben durch Änderung vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 156).
+
+79 SR 281.1
+
+80 Das Gesetz über den Feuerschutz wurde am 9. November 1957 (K 1957 1225) veröffentlicht. Die Referendumsfrist lief am 19. Dezember 1957 unbenützt ab (K 1957 1422).
+
+81 G VIII 380
+
+82 G XI 296 Tabelle der Änderungen des Gesetzes über den Feuerschutz vom 5. November 1957 (G XV 328)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Band/Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | §§ 85–88 | aufgehoben |
+| Anhang | §§ 3, 30, 78, 81–84, | geändert |
+
+89, 107, 123
+
+| 2. | G über die Ab- | 18. 9. 73 | K 1973 1204 | G XVIII 381 | § 105 | geändert |
+|---|---|---|---|---|---|---|
+
+änderung des G über den Feuerschutz
+
+| 3. | Gebäudever- | 29. 6. 76 | K 1976 758 | G 1976 156 | §§ 3–6, 8, 11, 18, 21, | geändert |
+|---|---|---|---|---|---|---|
+| sicherungs- | 23, 29, 30, 32, 33, 35, |
+| gesetz | 41, 43, 44, 46, 47, 50, |
+
+51, 57, 58, 60, 66, 70, 72, 74, 78, 80–84, 89, 90, 94, 95, 100, 111, 114, 116, 122, 123
+
+| 4. | Änderung | 4. 12. 84 | K 1984 1250 | G 1985 1 | §§ 101, 104–107 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 20. 10. 92 | K 1992 2359 | G 1993 8 und | § 111 | aufgehoben |
+| G 1993 145 | §§ 90, 94, 100–109, | geändert |
+
+112, 114; Titel vor § 115; §§ 115–117, 119, 121, 122
+
+§§ 2a, 94a, 101a eingefügt
+
+| 6. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | § 105 | geändert |
+|---|---|---|---|---|---|---|
+| 7. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 83 | geändert |
+| 8. | Personalgesetz | 26. 6. 01 | K 2001 1707 | G 2002 305 | § 112 | geändert |
+
+§§ 7, 9−19, 20, 21, 23, 25,
+
+| 9. | Änderung | 13. 2. 06 | K 2006 354 | G 2006 156 | aufgehoben |
+|---|---|---|---|---|---|
+
+27−31; Titel vor § 31; §§ 32, 34, 35; Titel vor § 36; §§ 36− 42; Titel vor § 42; §§ 45−55, 60−69; Titel vor § 69; § 125
+
+§§ 2, 4; Titel vor § 6; §§ 6, geändert 24, 56, 70, 102, 106, 124
+
+| 10. | Gesetz über die | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 124 | geändert |
+|---|---|---|---|---|---|---|
+
+Strafprozessordnung, Änderung
+
+| 11. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | §§ 70, 105 | geändert |
+|---|---|---|---|---|---|---|

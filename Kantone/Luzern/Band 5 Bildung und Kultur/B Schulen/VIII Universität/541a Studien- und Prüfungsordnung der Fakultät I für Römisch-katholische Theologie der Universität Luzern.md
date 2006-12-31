@@ -3,7 +3,7 @@ canton: "LU"
 nr: "541a"
 title: "Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern"
 link: "https://srl.lu.ch/app/de/texts_of_law/541a"
-version_date: "2004-10-01"
+version_date: "2007-01-01"
 type: "Anderes"
 adopted: "2022-03-30"
 in_force_since: "2004-10-01"
@@ -34,7 +34,9 @@ source_format: "pdf"
 
 ## c. das Masterstudium in Theologie als Vollstudium,
 
-## d. das Masterstudium in Theologie als Hauptfach-Nebenfach-Studium.
+## d. das Masterstudium in Theologie als Hauptfach-Nebenfach-Studium,
+
+## e. das Masterstudium Höheres Lehramt in Religion (Secondary Education, Religion) 2 .
 
 ### § 2 Nebenfachangebote <a id="art-2"></a>
 
@@ -62,7 +64,7 @@ source_format: "pdf"
 
 ## Zur Ergänzung von Bachelor- und Masterstudiengängen anderer Fakultäten sowie zur Ergänzung gleichwertiger Abschlüsse können an der Fakultät Studien in einzelnen Fächern des gesamten Studienangebots absolviert werden.
 
-§ 5 1a       Verliehene Grade
+§ 5 3            Verliehene Grade
 
 ### 1 Die Fakultät verleiht die Grade
 
@@ -72,7 +74,7 @@ source_format: "pdf"
 
 ### 2 Das Masterdiplom wird auf Antrag zugleich als Lizenziat in Theologie (lic. theol.) ausgestellt.
 
-### 3 Gemäss der Studien- und Prüfungsordnung vom 4. Dezember 2002 1b ausgestellte Zeugnisse mit den Gradbezeichnungen Bachelor of Arts in Theologie bzw. Master of Arts in Theologie können auf Antrag in Bachelor bzw. Master of Theology umgewandelt werden.
+### 3 Gemäss der Studien- und Prüfungsordnung vom 4. Dezember 2002 4 ausgestellte Zeugnisse mit den Gradbezeichnungen Bachelor of Arts in Theologie bzw. Master of Arts in Theologie können auf Antrag in Bachelor bzw. Master of Theology umgewandelt werden.
 
 #### § 6 Fächergruppen <a id="art-6"></a>
 
@@ -80,9 +82,9 @@ source_format: "pdf"
 
 ## a. Fächergruppe 1 (Historischer Schwerpunkt): Exegese des Alten Testaments, Exegese des Neuen Testaments, Judaistik, Kirchengeschichte,
 
-## b. Fächergruppe 2 (Systematischer Schwerpunkt): Fundamentaltheologie, Dogmatik, Theologische Ethik/Sozialethik, Angewandte theologische Ethik/Bioethik, 1c 
+## b. Fächergruppe 2 (Systematischer Schwerpunkt): Fundamentaltheologie, Dogmatik, Theologische Ethik/Sozialethik, Angewandte theologische Ethik/Bioethik, 5 
 
-## c. Fächergruppe 3 (Praktischer Schwerpunkt): Kirchenrecht /Staatskirchenrecht, Liturgiewissenschaft, Pastoraltheologie /Homiletik, Religionspädagogik/Katechetik.
+## c. Fächergruppe 3 (Praktischer Schwerpunkt): Kirchenrecht/Staatskirchenrecht, Liturgiewissenschaft, Pastoraltheologie/Homiletik, Religionspädagogik/Katechetik.
 
 ### 2 Im Wahlbereich erweitern sich die Fächergruppen um folgende Fächer:
 
@@ -154,7 +156,7 @@ source_format: "pdf"
 
 ### 1 Für das Bachelorstudium der Theologie wird immatrikuliert, wer
 
-## a. die Bedingungen gemäss Universitätsstatut § 31 Unterabsatz a –d erfüllt,
+## a. die Bedingungen gemäss Universitätsstatut § 31 Unterabsatz a–d erfüllt,
 
 ## b. über ein von der Universität Luzern anerkanntes Hochschul-Propädeutikum (oder Äquivalent) verfügt,
 
@@ -172,7 +174,9 @@ source_format: "pdf"
 
 ### 2 Zum Nebenfachstudium Ethik sind alle immatrikulierten Studierenden von Universitäten und Fachhochschulen zugelassen.
 
-### 3 Zum Nebenfachstudium Judaistik sind die immatrikulierten Studierenden von Universitäten und Fachhochschulen zugelassen, deren Hauptfach nicht Judaistik ist.
+### 3 Zum Nebenfachstudium Judaistik sind die immatrikulierten Studierenden von Universitäten und
+
+## Fachhochschulen zugelassen, deren Hauptfach nicht Judaistik ist.
 
 ### 4 Werden die Nebenfachstudiengänge Theologie, Ethik oder Judaistik als eigenständige Ergänzungsstudien gewählt, gelten die Immatrikulationsbedingungen in § 16 Absatz 1.
 
@@ -324,7 +328,7 @@ source_format: "pdf"
 
 ### 4 Hauptseminare mit benoteter mündlicher Leistung gelten als gleichwertig mit Vorlesungen mit benoteter Prüfung.
 
-### 5 Wo nichts anderes festgelegt ist, ist die Art des Erwerbs von CP gemäss § 28 Absatz 2 b –h und k –l den Studierenden freigestellt.
+### 5 Wo nichts anderes festgelegt ist, ist die Art des Erwerbs von CP gemäss § 28 Absatz 2b–h und k–l den Studierenden freigestellt.
 
 ### 6 Aufgrund eines schriftlichen Antrags und der vorgelegten Unterlagen kann die Studienleiterin oder der Studienleiter auswärts erbrachte Studienleistungen als gleichwertig anerkennen und ganz oder teilweise anrechnen.
 
@@ -332,13 +336,13 @@ source_format: "pdf"
 
 ## Als Gesamtprädikat wird für den Abschluss des Bachelor- und des Masterstudiums verliehen bei einem Notendurchschnitt von
 
-## a. 4,00 –4,49 rite (genügend),
+## a. 4,00–4,49 rite (genügend),
 
-## b. 4,50 –4,99 cum laude (mit Erfolg),
+## b. 4,50–4,99 cum laude (mit Erfolg),
 
-## c. 5,00 –5,49 magna cum laude (mit grossem Erfolg),
+## c. 5,00–5,49 magna cum laude (mit grossem Erfolg),
 
-## d. 5,50 –6,00 summa cum laude (ausgezeichnet).
+## d. 5,50–6,00 summa cum laude (ausgezeichnet).
 
 ### § 31 Diplom und Diplomzusatz <a id="art-31"></a>
 
@@ -352,7 +356,9 @@ source_format: "pdf"
 
 ### 1 Studierende anderer Fakultäten erhalten beim erfolgreichen Abschluss eines Nebenfachstudiengangs ein Abschlusszeugnis.
 
-### 2 Das Abschlusszeugnis enthält die Bezeichnung des Nebenfachs und die Gesamtnote. Es wird von der Dekanin oder vom Dekan unterzeichnet.
+### 2 Das Abschlusszeugnis enthält die Bezeichnung des Nebenfachs und die Gesamtnote. Es wird von der
+
+## Dekanin oder vom Dekan unterzeichnet.
 
 ### 3 Mit dem Abschlusszeugnis wird der Absolventin oder dem Absolventen ein Zeugniszusatz ausgehändigt. Er enthält detaillierte Angaben zum absolvierten Studiengang sowie eine Liste der erworbenen CP und der Noten oder Leistungsbeurteilungen.
 
@@ -394,7 +400,7 @@ source_format: "pdf"
 
 ## f. durch die Einleitungsvorlesungen Fundamentaltheologie,
 
-## Dogmatik, Pastoraltheologie und Kirchenrecht /Staats-
+## Dogmatik, Pastoraltheologie und Kirchenrecht/Staats-
 
 ## kirchenrecht 6 CP
 
@@ -416,7 +422,7 @@ source_format: "pdf"
 
 #### § 37 Lehrveranstaltungen, Prüfungen und schriftliche Arbeiten <a id="art-37"></a>
 
-### 1 Die ersten angerechneten CP in allen Fächern gemäss § 6 Absatz 1 sowie in Philosophie müssen in einer Hauptvorlesung erworben werden. Die Einleitungsvorlesungen gemäss § 36 Absatz 1d –f werden mitberücksichtigt. Die Fachvertreterinnen oder Fachvertreter können eine Hauptvorlesung als verpflichtend benennen.
+### 1 Die ersten angerechneten CP in allen Fächern gemäss § 6 Absatz 1 sowie in Philosophie müssen in einer Hauptvorlesung erworben werden. Die Einleitungsvorlesungen gemäss § 36 Absatz 1d–f werden mitberücksichtigt. Die Fachvertreterinnen oder Fachvertreter können eine Hauptvorlesung als verpflichtend benennen.
 
 ### 2 Mindestens je eine benotete Prüfung ist zu bestehen
 
@@ -426,7 +432,7 @@ source_format: "pdf"
 
 ### 3 2 CP gemäss § 36 Absatz 1c können ohne Prüfung erworben werden.
 
-### 4 Über die in § 36 Absatz 1d –f genannten Einleitungsvorlesungen können keine benoteten Prüfungen abgelegt werden.
+### 4 Über die in § 36 Absatz 1d–f genannten Einleitungsvorlesungen können keine benoteten Prüfungen abgelegt werden.
 
 ### 5 Zwei Einleitungsvorlesungen gemäss § 36 Absatz 1f können ohne Prüfung abgeschlossen werden.
 
@@ -464,7 +470,7 @@ source_format: "pdf"
 
 ## f. durch die Einleitungsvorlesungen Fundamentaltheologie,
 
-## Dogmatik, Pastoraltheologie und Kirchenrecht /Staats-
+## Dogmatik, Pastoraltheologie und Kirchenrecht/Staats-
 
 ## kirchenrecht 6 CP
 
@@ -486,7 +492,7 @@ source_format: "pdf"
 
 #### § 41 Lehrveranstaltungen, Prüfungen und schriftliche Arbeiten <a id="art-41"></a>
 
-### 1 Die ersten angerechneten CP in allen Fächern gemäss § 6 Absatz 1 sowie in Philosophie müssen in einer Hauptvorlesung erworben werden. Die Einleitungsvorlesungen gemäss § 40 Absatz 1d –f werden mitberücksichtigt. Die Fachvertreterinnen oder Fachvertreter können eine Hauptvorlesung als verpflichtend benennen.
+### 1 Die ersten angerechneten CP in allen Fächern gemäss § 6 Absatz 1 sowie in Philosophie müssen in einer Hauptvorlesung erworben werden. Die Einleitungsvorlesungen gemäss § 40 Absatz 1d–f werden mitberücksichtigt. Die Fachvertreterinnen oder Fachvertreter können eine Hauptvorlesung als verpflichtend benennen.
 
 ### 2 Mindestens je eine benotete Prüfung ist zu bestehen
 
@@ -496,7 +502,7 @@ source_format: "pdf"
 
 ### 3 2 CP gemäss § 40 Absatz 1c können ohne Prüfung erworben werden.
 
-### 4 Über die in § 40 Absatz 1d –f genannten Einleitungsvorlesungen können keine benoteten Prüfungen abgelegt werden.
+### 4 Über die in § 40 Absatz 1d–f genannten Einleitungsvorlesungen können keine benoteten Prüfungen abgelegt werden.
 
 ### 5 Zwei Einleitungsvorlesungen gemäss § 40 Absatz 1f können ohne Prüfung abgeschlossen werden.
 
@@ -528,9 +534,11 @@ source_format: "pdf"
 
 ### 1 Mit dem bestandenen Masterabschluss weist die Kandidatin oder der Kandidat nach, dass sie oder er sich fortgeschrittene methodische und fachliche Qualifikationen angeeignet hat, welche für eine kompetente und verantwortungsvolle Tätigkeit im hauptamtlichen kirchlichen Dienst oder in Gesellschaft, Wirtschaft oder Verwaltung auf anspruchsvollem Niveau erforderlich sind und welche die Voraussetzungen für die theologische Weiterbildung und für die wissenschaftliche Forschung in der Theologie darstellen.
 
-### 2 Als wissenschaftliche Grundlage für eine spätere Tätigkeit als Theologin oder Theologe im kirchlichen Dienst ist das Masterstudium als Vollstudium zu absolvieren oder das Nebenfach Ergänzungstheologie als Nebenfach im Bachelorstudium oder im Masterstudium zu wählen.
+### 2 Als wissenschaftliche Grundlage für eine spätere Tätigkeit als Theologin oder Theologe im kirchlichen
 
-#### § 45 Umfang <a id="art-45"></a>
+## Dienst ist das Masterstudium als Vollstudium zu absolvieren oder das Nebenfach Ergänzungstheologie als Nebenfach im Bachelorstudium oder im Masterstudium zu wählen.
+
+### § 45 Umfang <a id="art-45"></a>
 
 ## Für den Erwerb des Masterdiploms sind 120 CP nachzuweisen.
 
@@ -580,7 +588,7 @@ source_format: "pdf"
 
 ### 1 Mindestens je eine benotete Prüfung ist in zwei verschiedenen Fächern in jeder Fächergruppe gemäss § 6 Absatz 1 zu bestehen. Verpflichtend ist eine benotete Prüfung in Dogmatik sowie wahlweise in Exegese des Alten Testaments oder in Exegese des Neuen Testaments.
 
-### 2 Die Lehrveranstaltungen gemäss § 47 Absatz 1b –e können ohne Prüfung abgeschlossen werden.
+### 2 Die Lehrveranstaltungen gemäss § 47 Absatz 1b–e können ohne Prüfung abgeschlossen werden.
 
 ### 3 Die schriftlichen Arbeiten gemäss § 47 Absatz 1h müssen in verschiedenen Fächergruppen gemäss § 6 verfasst werden. Zur Wahl stehen die Fächer gemäss § 6 Absatz 1 sowie Philosophie. Die Fächer, in denen im Bachelorstudium eine Hauptseminararbeit gemäss § 36 Absatz 1i angerechnet worden ist, sind nicht mehr wählbar.
 
@@ -634,11 +642,9 @@ source_format: "pdf"
 
 ### 2 Für Nebenfächer, die an einer anderen Fakultät oder Hochschule belegt und abgeschlossen werden, gelten die Anforderungen und die Studienordnung der jeweiligen Fakultät oder Hochschule.
 
-### 3 Abgeschlossene Hochschulstudien können angerechnet werden. Die Studienleiterin oder der Studienleiter
+### 3 Abgeschlossene Hochschulstudien können angerechnet werden. Die Studienleiterin oder der Studienleiter entscheidet über die Anrechnung aufgrund eines schriftlichen Antrags und der vorgelegten Unterlagen.
 
-## entscheidet über die Anrechnung aufgrund eines schriftlichen Antrags und der vorgelegten Unterlagen.
-
-### § 54 Abschluss <a id="art-54"></a>
+#### § 54 Abschluss <a id="art-54"></a>
 
 ### 1 Das Masterstudium kann abschliessen, wer im Hauptfach Theologie alle Anforderungen gemäss §§ 51–52 erfüllt hat, das Nebenfach erfolgreich abgeschlossen hat sowie im Abschlusssemester und während mindestens eines weiteren Semesters an der Fakultät immatrikuliert war.
 
@@ -696,7 +702,7 @@ source_format: "pdf"
 
 ## Wer Ethik im Nebenfach studiert hat, verfügt im Bereich theologischer und philosophischer Ethik über Fachkenntnisse und kennt den aktuellen Forschungsstand zu einigen wichtigen Fragen. Absolventinnen und Absolventen sind imstande, sich in diesen Teilbereichen mit ethischen Fragestellungen auseinander zu setzen und dabei gesellschaftliche, kirchliche und interreligiöse Zusammenhänge einzubeziehen.
 
-§ 62 1d     Fachbereich
+§ 62 6         Fachbereich
 
 ## Zum Fachbereich Ethik zählen Lehrveranstaltungen der Professur für Theologische Ethik, der oder des Lehrbeauftragten für Angewandte theologische Ethik mit Schwerpunkt Bioethik und der weiteren Lehrbeauftragten am Institut für Sozialethik an der Fakultät. Ebenfalls zum Fachbereich zählen Lehrveranstaltungen der Professuren für Philosophie an der Theologischen und an der Geisteswissenschaftlichen Fakultät sowie weitere Lehrveranstaltungen an der Universität Luzern, sofern sie von der Institutsleiterin oder dem Institutsleiter des Instituts für Sozialethik bestätigt werden.
 
@@ -762,25 +768,27 @@ source_format: "pdf"
 
 ### § 69 Gebühren <a id="art-69"></a>
 
-## Die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung) 2 .
+## Die Gebühren für Diplome und Abschlusszeugnisse richten sich nach der Verordnung über die Schul- und Studiengelder sowie die Gebühren an kantonalen Schulen und Berufsschulen (Schulgeldverordnung) 7 .
 
 ### § 70 Rechtsmittel <a id="art-70"></a>
 
-### 1 Gegen Entscheide der Studienleiterin oder des Studienleiters, der Examinatorinnen und Examinatoren, von Kommissionen, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer Universitätsorgane kann nach den Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
+### 1 Gegen Entscheide der Studienleiterin oder des Studienleiters, der Examinatorinnen und Examinatoren, von Kommissionen, der Dekanin oder des Dekans, der Fakultätsversammlung und weiterer Universitätsorgane kann nach den Bestimmungen des Universitätsgesetzes 8 und des Gesetzes über die Verwaltungsrechtspflege
+
+### 9 beim zuständigen Departement Verwaltungsbeschwerde geführt werden.
 
 ### 2 Beschwerden sind schriftlich einzureichen. Sie müssen einen bestimmten Antrag und dessen Begründung enthalten. Die Beschwerdefrist beträgt 20 Tage.
 
 #### § 71 Aufhebung bisherigen Rechts <a id="art-71"></a>
 
-## Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 23. Januar 2002 5 wird aufgehoben.
+## Die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 23. Januar 2002 10 wird aufgehoben.
 
 ### § 72 Übergangsbestimmungen <a id="art-72"></a>
 
-### 1 Studierende des Lizenziatsstudiums der Theologie, die vor dem Studienjahr 2001/2002 an der Universität Luzern immatrikuliert waren, können nach Inkrafttreten der vorliegenden Studien- und Prüfungsordnung noch bis im Studienjahr 2004 (Sommer- und Herbsttermin) Propädeutikums-, Lizenziats- und Nebenfachabschlussprüfungen nach der Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie an der Hochschule Luzern vom 4. Februar 1999 6 ablegen. Zwischenprüfungen können nur noch für die Anmeldung zum Propädeutikum oder zum Lizenziat abgelegt und angerechnet werden.
+### 1 Studierende des Lizenziatsstudiums der Theologie, die vor dem Studienjahr 2001/2002 an der Universität Luzern immatrikuliert waren, können nach Inkrafttreten der vorliegenden Studien- und Prüfungsordnung noch bis im Studienjahr 2004 (Sommer- und Herbsttermin) Propädeutikums-, Lizenziats- und
 
-### 2 Die Anrechnung von Studienleistungen, die gemäss Studien- und Prüfungsordnung vom 4. Februar 1999
+## Nebenfachabschlussprüfungen nach der Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie an der Hochschule Luzern vom 4. Februar 1999 11 ablegen. Zwischenprüfungen können nur noch für die Anmeldung zum Propädeutikum oder zum Lizenziat abgelegt und angerechnet werden.
 
-## erbracht wurden, richtet sich nach dem Anhang.
+### 2 Die Anrechnung von Studienleistungen, die gemäss Studien- und Prüfungsordnung vom 4. Februar 1999 erbracht wurden, richtet sich nach dem Anhang.
 
 ### 3 Teilzeitstudierenden gemäss § 11 Absatz 4 der Studien- und Prüfungsordnung vom 4. Februar 1999 kann die Studienleiterin oder der Studienleiter auf Antrag spezielle Konditionen für den Abschluss nach bisherigem Recht oder für den Übergang in die vorliegende Studien- und Prüfungsordnung gewähren. Entsprechende Anträge müssen vor dem 1. März 2003 gestellt werden.
 
@@ -799,3 +807,183 @@ source_format: "pdf"
 ## Der Präsident: Dr. Ulrich Fässler
 
 ## Der Rektor: Prof. Dr. Markus Ries
+
+\* G 2002 593
+
+1 SRL Nr. 539
+
+2 Eingefügt durch Änderung vom 6. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 420).
+
+3 Fassung gemäss Änderung vom 2. Februar 2004, in Kraft seit dem 1. April 2004 (G 2004 34).
+
+4 G 2002 593 (SRL Nr. 541a)
+
+5 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 445).
+
+6 Fassung gemäss Änderung vom 27. September 2004, in Kraft seit dem 1. Oktober 2004 (G 2004 445).
+
+7 SRL Nr. 544
+
+8 SRL Nr. 539
+
+9 SRL Nr. 40
+
+10 Dieser Erlass wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
+
+11 SRL Nr. 541a. Dieser Erlass wurde durch die Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 23. Januar 2002 aufgehoben. Die Studien- und Prüfungsordnung vom 23. Januar 2002 wurde weder im Luzerner Kantonsblatt noch in der Gesetzessammlung des Kantons Luzern publiziert.
+
+## Anhang
+
+## I. Allgemeine Bestimmungen
+
+### § 1 Anrechnung von Studien- und Prüfungsleistungen <a id="art-1-2"></a>
+
+### 1 Studien- und Prüfungsleistungen, die gemäss Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie an der Hochschule Luzern vom 4. Februar 1999 1 erbracht worden sind, werden anerkannt und gemäss den Bestimmungen dieses Anhangs für die Bachelor- und Masterstudiengänge angerechnet.
+
+### 2 Studien- und Prüfungsleistungen, die gemäss früheren Studien- und Prüfungsordnungen der Fakultät erbracht worden sind, werden anerkannt. Die Anrechnung erfolgt auf Antrag und analog den Bestimmungen dieses Anhangs.
+
+### 3 Ohne anders lautende Bestimmungen in diesem Anhang werden die Studien- und Prüfungsleistungen gemäss § 28 der vorliegenden Studien- und Prüfungsordnung angerechnet.
+
+### 4 Studien- und Prüfungsleistungen, die als Äquivalent zu Lehrveranstaltungen mit benoteten Prüfungen anerkannt werden, zählen für die Gesamtnote des Bachelor- oder des Masterabschlusses.
+
+## II. Bestimmungen für Studienleistungen gemäss Studien- und Prüfungsordnung vom 4. Februar 1 999
+
+### § 2 Allgemeine Regelungen <a id="art-2-2"></a>
+
+### 1 Vollumfänglich anerkannt werden Ergänzungsstudien. Zwischenprüfungen in Philosophie und Abschlussprüfungen in den alten Sprachen gelten als unbenotete Prüfungen.
+
+### 2 Vollumfänglich anerkannt werden
+
+## a. Sprachkurse II mit Abschlussprüfung,
+
+## b. Proseminare mit schriftlicher Arbeit,
+
+## c. Hauptseminare mit schriftlicher Arbeit,
+
+## d. Hauptseminare mit bestätigter Teilnahme,
+
+## e. Praktika,
+
+## f. Lizenziatsarbeiten (als Masterarbeiten).
+
+### 3 Proseminare mit bestätigter Teilnahme werden als Vorlesungen mit unbenoteter Prüfung gemäss § 28 Absatz 2b angerechnet.
+
+### 4 Lehrveranstaltungen mit Zwischenprüfung werden als Vorlesungen mit benoteter Prüfung gemäss § 28 Absatz 2c angerechnet.
+
+#### § 3 Regelungen für das Theologiestudium als Vollstudium <a id="art-3-2"></a>
+
+### 1 Der Besuch der Lehrveranstaltung «Einführung in das wissenschaftliche Arbeiten» (1 SWS) wird als vollständig erfüllte Studienleistung mit 4 CP für das Bachelorstudium angerechnet.
+
+### 2 Der Besuch des Pflichtpensums in «Human- und Sozialwissenschaften» (4 SWS) zählt als Studienleistung, die an der Geisteswissenschaftlichen Fakultät der Universität Luzern erbracht worden ist, und zwar in einem Umfang von 3 CP mit unbenoteter Prüfung.
+
+### 3 Für die im Grundstudium erbrachten Studien- und Prüfungsleistungen gilt im Speziellen:
+
+## a. Die Grundkurse Fundamentaltheologie und Fundamentalliturgik (ohne Prüfung) und die Fundamentaltraktate Dogmatik, Kirchenrecht und Pastoraltheologie (je mit Zwischenprüfung) werden als vollständig erfüllte Studienleistungen in den Einleitungsvorlesungen Fundamentaltheologie, Dogmatik, Pastoraltheologie und Kirchenrecht/Staatskirchenrecht (6 CP) für das Bachelorstudium angerechnet.
+
+## b. Die Vorlesungen in Patristik und Missionswissenschaft werden als vollständig erfüllte Studienleistungen im betreffenden Fach (je 1 CP) für das Masterstudium angerechnet.
+
+### 4 Am Propädeutikum abgeschlossene Fächer zählen wie folgt:
+
+## a. in Philosophie: 12 CP mit benoteter Prüfung und 6 CP mit unbenoteter Prüfung,
+
+## b. Einleitung in das Alte Testament: vollständig erfüllte Studienleistungen (4 CP) für das Bachelorstudium,
+
+## c. Einleitung in das Neue Testament: vollständig erfüllte Studienleistungen (4 CP) für das Bachelorstudium,
+
+## d. Einleitung in die Judaistik: 4 CP mit benoteter Prüfung,
+
+## e. Kirchengeschichte: 12 CP mit benoteter Prüfung und 4 CP mit unbenoteter Prüfung,
+
+## f. Propädeutikum insgesamt: 8 CP mit unbenoteter Prüfung in der Fächergruppe 1 gemäss § 6 Absatz 1 und 2.
+
+### 5 Vollumfänglich anerkannt werden
+
+## a. Methodik der Katechese und Praktische katechetische Übungen als praktische Katechese gemäss § 6 Absatz 2 (9 CP mit unbenoteter Prüfung),
+
+## b. Homiletik als praktische Homiletik gemäss § 6 Absatz 2 (6 CP mit unbenoteter Prüfung).
+
+### 6 An den Lizenziatsprüfungen abgeschlossene Fächer sind nach freier Wahl anrechenbar als benotet oder
+
+## unbenotet geprüft und ergeben:
+
+## a. Dogmatik, Liturgiewissenschaft: 18 CP in jedem Fach,
+
+## b. Kirchenrecht/Staatskirchenrecht: 14 CP,
+
+## c. Exegese des Alten Testaments, Exegese des Neuen Testaments, Sozialethik: 12 CP in jedem Fach,
+
+## d. Fundamentaltheologie, Theologische und philosophische Ethik: 8 CP in jedem Fach,
+
+## e. Religionspädagogik/Katechetik: 6 CP,
+
+## f. Pastoraltheologie: 4 CP.
+
+### § 4 Regelungen für das Theologiestudium als Hauptfach-Nebenfach-Studium <a id="art-4-2"></a>
+
+### 1 Abgeschlossene Nebenfächer werden vollumfänglich anerkannt.
+
+### 2 Im Bachelorstudium werden für das Hauptfach Theologie pauschal 11 CP angerechnet. Diese Gutschrift kann von den Studierenden frei eingesetzt werden. Ausgenommen sind Ergänzungsstudien gemäss § 19.
+
+### 3 Der Besuch der Lehrveranstaltung «Einführung in das wissenschaftliche Arbeiten» (1 SWS) wird als vollständig erfüllte Studienleistung mit 4 CP für das Bachelorstudium angerechnet.
+
+### 4 Die Studienleistungen in den Einleitungsvorlesungen Fundamentaltheologie, Dogmatik, Pastoraltheologie und Kirchenrecht/Staatskirchenrecht (6 CP) im Bachelorstudium
+
+## a. können ersetzt werden durch 2 CP mit unbenoteter Prüfung und 2 CP ohne Prüfung in drei verschiedenen Fächern,
+
+## b. gelten mit dem Bestehen des ersten Teils der Lizenziatsprüfungen im Hauptfach als vollständig erbracht.
+
+### 5 Am Propädeutikum abgeschlossene Fächer zählen wie folgt:
+
+## a. in Philosophie: 12 CP mit benoteter Prüfung und 6 CP mit unbenoteter Prüfung,
+
+## b. Einleitung in das Alte Testament: vollständig erfüllte Studienleistungen (4 CP) für das Bachelorstudium,
+
+## c. Einleitung in das Neue Testament: vollständig erfüllte Studienleistungen (4 CP) für das Bachelorstudium,
+
+## d. Propädeutikum insgesamt: 6 CP mit unbenoteter Prüfung in der Fächergruppe 1 gemäss § 6 Absatz 1 und 2.
+
+### 6 An den Lizenziatsprüfungen abgeschlossene Fächer sind nach freier Wahl anrechenbar als benotet oder unbenotet geprüft und ergeben:
+
+## a. Dogmatik, Liturgiewissenschaft: 18 CP in jedem Fach,
+
+## b. Kirchengeschichte, Kirchenrecht/Staatskirchenrecht: 14 CP in jedem Fach,
+
+## c. Exegese des Alten Testaments, Exegese des Neuen Testaments, Judaistik, Theologische und philosophische Ethik, Sozialethik: 12 CP in jedem Fach,
+
+## d. Fundamentaltheologie: 8 CP,
+
+## e. Religionspädagogik/Katechetik: 6 CP,
+
+## f. Pastoraltheologie: 4 CP.
+
+### § 5 Regelungen für das Nebenfachstudium Ergänzungstheologie <a id="art-5"></a>
+
+## Studierende, die das Nebenfach Ergänzungstheologie nach den Weisungen vom 3. November 1998 abschliessen,
+
+## a. müssen die Ergänzungsfächer gemäss Punkt 4 so wählen, dass alle drei Fächergruppen gemäss § 6 der vorliegenden Studien- und Prüfungsordnung vertreten sind. Wählbar sind alle Fächer gemäss § 6 Absatz 1 der vorliegenden Studien- und Prüfungsordnung,
+
+## b. sind von der Verpflichtung gemäss Punkt 5 befreit, Missionswissenschaft und Ökumenische Theologie zu hören,
+
+## c. sind von der vorgeschriebenen Hauptseminararbeit gemäss Punkt 6 dispensiert,
+
+## d. sind von allen Verpflichtungen gemäss Punkt 7 befreit, sofern sie ihre Ergänzungsstudien in Philosophie gemäss § 19 und § 37 Absatz 7 oder § 41 Absatz 7 erbracht haben oder erbringen.
+
+## III. Ausstellung eines Lizenziates oder Diploms als Master
+
+### § 6 Allgemeine Bestimmungen <a id="art-6-2"></a>
+
+### 1 Ein nach dem 1. Januar 1988 an der Fakultät erworbenes akademisches Diplom oder Lizenziat kann als Doppelabschluss Lizenziat/Master ausgestellt werden. In diesem Fall wird kein gesondertes Bachelordiplom ausgestellt.
+
+### 2 Die Note des ursprünglichen Abschlusses wird übernommen.
+
+### 1 SRL Nr. 541a. Dieser Erlass wurde durch die Studien- und Prüfungsordnung der Fakultät I für Römischkatholische Theologie der Universität Luzern vom 23. Januar 2002 aufgehoben.
+
+Tabelle der Änderungen der Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern vom 4. Dezember 2002 (G 2002 593)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 2. 2. 04 | — | G 2004 34 | § 5 | geändert |
+| 2. | Änderung | 27. 9. 04 | — | G 2004 445 | §§ 6, 62 | geändert |
+| 3. | Änderung | 6. 12. 06 | — | G 2006 420 | § 1 | geändert |

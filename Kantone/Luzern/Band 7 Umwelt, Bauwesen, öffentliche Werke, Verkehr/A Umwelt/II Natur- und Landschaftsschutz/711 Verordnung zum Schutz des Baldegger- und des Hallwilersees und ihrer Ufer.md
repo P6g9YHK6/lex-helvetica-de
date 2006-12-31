@@ -3,7 +3,7 @@ canton: "LU"
 nr: "711"
 title: "Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer"
 link: "https://srl.lu.ch/app/de/texts_of_law/711"
-version_date: "2005-05-23"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1992-01-24"
 in_force_since: "2005-05-23"
@@ -236,7 +236,9 @@ source_format: "pdf"
 
 ### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 12 mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz 12 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis
+
+### 40000 Franken. 12a
 
 ### 2 Wer die Vorschriften der §§ 6 Absatz 1, 7 Absatz 2, 8 Absätze 2 und 3, 12 Absatz 3 und 17 Absatz 2 verletzt, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz 12 mit Busse bis zu
 
@@ -265,3 +267,50 @@ source_format: "pdf"
 ## Schultheiss: Brigitte Mürner
 
 ## Staatsschreiber: Viktor Baumeler
+
+\* G 1992 43 und 97
+
+1 SRL Nr. 709a
+
+2 Fassung gemäss Änderung vom 10. Mai 2005, in Kraft seit dem 23. Mai 2005 (G 2005 114).
+
+3 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 3, 4, 7–12, 16, 17, 19 und 20 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+4 SR 814.013
+
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 15 und 19 die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+
+6 SRL Nr. 717
+
+7 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+
+9 SRL Nr. 736
+
+10 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+
+11 SR 451
+
+12 SRL Nr. 709a
+
+12a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+13 V XVI 190 (SRL Nr. 711)
+
+14 V XVI 454 (SRL Nr. 711a)
+
+15 G 1980 95 (SRL Nr. 712b) Tabelle der Änderungen der Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer vom 24. Januar 1992 (G 1992 43 und 97)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 29. 5. 01 | — | G 2001 149 | § 3 | geändert |
+| 2. | Planungs- und | 27. 11. 01 | — | G 2001 385 | §§ 18, 19 | geändert |
+
+Bauverordnung
+
+| 3. | Änderung | 10. 5. 05 | — | G 2005 114 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 12. 12. 06 | — | G 2006 451 | § 21 | geändert |

@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 90](https://img.shields.io/badge/Erlasse-90-A3261F)
+![Erlasse: 91](https://img.shields.io/badge/Erlasse-91-A3261F)
 
 ## Erlasse
 
@@ -28,16 +28,17 @@
 | [277](277%20Verordnung%20%C3%BCber%20die%20Berufsgruppen%20des%20Arbeitsgerichtes.md) | Verordnung über die Berufsgruppen des Arbeitsgerichtes |  | 1981-07-01 | 1981-07-01 |
 | [278](278%20Gesetz%20%C3%BCber%20die%20Schlichtungsstelle%20nach%20dem%20eidgen%C3%B6ssischen%20Gleichstellungsgesetz.md) | Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz |  | 2003-01-01 | 2003-01-01 |
 | [710](710%20Verordnung%20zum%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLV%29.md) | Verordnung zum Gesetz über den Natur- und Landschaftsschutz | NLV | 2004-04-01 | 2004-04-01 |
-| [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2005-05-23 |
-| [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2002-01-01 |
-| [713](713%20Verordnung%20zum%20Schutze%20der%20Weiherlandschaft%20Ostergau%20in%20den%20Gemeinden%20Willisau-Land%20und%20Grosswangen.md) | Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen |  | 2004-04-01 | 2004-04-01 |
-| [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2004-04-01 |
+| [711](711%20Verordnung%20zum%20Schutz%20des%20Baldegger-%20und%20des%20Hallwilersees%20und%20ihrer%20Ufer.md) | Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer |  | 2005-05-23 | 2007-01-01 |
+| [712](712%20Verordnung%20zum%20Schutz%20des%20Steinibachriedes%20in%20der%20Gemeinde%20Horw.md) | Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw |  | 2002-01-01 | 2007-01-01 |
+| [713](713%20Verordnung%20zum%20Schutze%20der%20Weiherlandschaft%20Ostergau%20in%20den%20Gemeinden%20Willisau-Land%20und%20Grosswangen.md) | Verordnung zum Schutze der Weiherlandschaft Ostergau in den Gemeinden Willisau-Land und Grosswangen |  | 2004-04-01 | 2007-01-01 |
+| [714](714%20Verordnung%20zum%20Schutze%20des%20Eigentals.md) | Verordnung zum Schutze des Eigentals |  | 2004-04-01 | 2007-01-01 |
 | [715](715%20Verordnung%20betreffend%20den%20Pflanzenschutz.md) | Verordnung betreffend den Pflanzenschutz |  | 2004-04-01 | 2004-04-01 ([LU 2004-32](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1134/pdf_file)) |
 | [716](716%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Pilatusgebiet.md) | Verordnung über den Pflanzenschutz im Pilatusgebiet |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
-| [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2004-04-01 |
+| [717](717%20Verordnung%20zum%20Schutz%20der%20Hecken%2C%20Feldgeh%C3%B6lze%20und%20Uferbestockungen.md) | Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen |  | 2004-04-01 | 2007-01-01 |
 | [157a](157a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Willisau-Land%20und%20Willisau-Stadt.md) | Gesetz über die Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt |  | 2006-01-01 | 2006-01-01 |
 | [157b](157b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Buchs%2C%20Dagmersellen%20und%20Uffikon.md) | Gesetz über die Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon |  | 2006-01-01 | 2006-01-01 |
 | [158a](158a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Langnau%2C%20Reiden%20und%20Richenthal.md) | Gesetz über die Vereinigung der Einwohnergemeinden Langnau, Reiden und Richenthal |  | 2006-01-01 | 2006-01-01 |
+| [158b](158b%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Hohenrain%20und%20Lieli.md) | Gesetz über die Vereinigung der Einwohnergemeinden Hohenrain und Lieli |  | 2007-01-01 | 2007-01-01 |
 | [159a](159a%20Gesetz%20%C3%BCber%20die%20Vereinigung%20der%20Einwohnergemeinden%20Ettiswil%20und%20Kottwil.md) | Gesetz über die Vereinigung der Einwohnergemeinden Ettiswil und Kottwil |  | 2006-01-01 | 2006-01-01 |
 | [160a](160a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Honau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Honau mit ihrer Einwohnergemeinde |  | 1988-01-26 | 1988-01-26 |
 | [160b](160b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinden%20Buchrain%2C%20Grosswangen%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinden Buchrain, Grosswangen, Gunzwil, Schlierbach, Triengen und Vitznau mit ihrer Einwohnergemeinde |  | 1989-07-03 | 1989-07-03 |
@@ -55,7 +56,6 @@
 | [160o](160o%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Littau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Littau mit ihrer Einwohnergemeinde |  | 1998-09-14 | 1998-09-14 |
 | [160p](160p%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Luzern%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Luzern mit ihrer Einwohnergemeinde |  | 1999-03-22 | 1999-03-22 |
 | [160q](160q%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Horw%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Horw mit ihrer Einwohnergemeinde |  | 2004-05-03 | 2004-05-03 |
-| [161b](161b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Lieli%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Lieli mit ihrer Einwohnergemeinde |  | 1991-09-10 | 1991-09-10 |
 | [161c](161c%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20H%C3%A4mikon%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Hämikon mit ihrer Einwohnergemeinde |  | 1996-11-26 | 1996-11-26 |
 | [162a](162a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Aesch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Aesch mit ihrer Einwohnergemeinde |  | 1987-09-15 | 1987-09-15 |
 | [162b](162b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Schongau%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Schongau mit ihrer Einwohnergemeinde |  | 1996-09-17 | 1996-09-17 |
@@ -78,23 +78,24 @@
 | [168b](168b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Oberkirch%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Oberkirch mit ihrer Einwohnergemeinde |  | 1992-09-08 | 1992-09-08 |
 | [169a](169a%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Rickenbach%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Rickenbach mit ihrer Einwohnergemeinde |  | 1988-03-15 | 1988-03-15 |
 | [169b](169b%20Grossratsbeschluss%20%C3%BCber%20die%20Genehmigung%20der%20Vereinigung%20der%20B%C3%BCrgergemeinde%20Buttisholz%20mit%20ihrer%E2%80%A6.md) | Grossratsbeschluss über die Genehmigung der Vereinigung der Bürgergemeinde Buttisholz mit ihrer Einwohnergemeinde |  | 1996-01-29 | 1996-01-29 |
-| [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2004-04-01 |
+| [5a](5a%20Verordnung%20zur%20Einf%C3%BChrung%20des%20am%2016.%20Dezember%202005%20ge%C3%A4nderten%20eidgen%C3%B6ssischen%20Asylrechtes.md) | Verordnung zur Einführung des am 16. Dezember 2005 geänderten eidgenössischen Asylrechtes |  | 2007-01-01 | 2007-01-01 |
+| [709a](709a%20Gesetz%20%C3%BCber%20den%20Natur-%20und%20Landschaftsschutz%20%28NLG%29.md) | Gesetz über den Natur- und Landschaftsschutz | NLG | 2004-04-01 | 2007-01-01 |
 | [710b](710b%20Reglement%20%C3%BCber%20die%20Ben%C3%BCtzung%20des%20Schlachtfeldes%20von%20Sempach%20--%20597a.md) | Reglement über die Benützung des Schlachtfeldes von Sempach --> 597a |  | 1974-02-15 | 1974-02-15 |
 | [711b](711b%20Verordnung%20zum%20Schutze%20des%20Mauensees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Mauensees und seiner Ufer |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
-| [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2004-04-01 |
+| [711c](711c%20Verordnung%20zum%20Schutz%20des%20Sempachersees%20und%20seiner%20Ufer.md) | Verordnung zum Schutz des Sempachersees und seiner Ufer |  | 2004-04-01 | 2007-01-01 |
 | [711d](711d%20Verordnung%20zum%20Schutze%20des%20Rotsees%20und%20seiner%20Ufer.md) | Verordnung zum Schutze des Rotsees und seiner Ufer |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
-| [711e](711e%20Verordnung%20zum%20Schutze%20des%20Soppensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutze des Soppensees und seiner Umgebung |  | 2004-04-01 | 2004-04-01 |
+| [711e](711e%20Verordnung%20zum%20Schutze%20des%20Soppensees%20und%20seiner%20Umgebung.md) | Verordnung zum Schutze des Soppensees und seiner Umgebung |  | 2004-04-01 | 2007-01-01 |
 | [711g](711g%20Verordnung%20zum%20Schutze%20des%20Tutensees%20und%20seiner%20Umgebung%20in%20der%20Gemeinde%20Menznau.md) | Verordnung zum Schutze des Tutensees und seiner Umgebung in der Gemeinde Menznau |  | 1970-12-01 | 2003-07-01 |
-| [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2004-04-01 |
+| [712a](712a%20Verordnung%20zum%20Schutze%20des%20Breitenacherriedes%20in%20der%20Gemeinde%20Greppen.md) | Verordnung zum Schutze des Breitenacherriedes in der Gemeinde Greppen |  | 2004-04-01 | 2007-01-01 |
 | [712b](712b%20Verordnung%20zum%20Schutz%20der%20W%C3%A4ssermatten%20an%20der%20Rot%20in%20den%20Gemeinden%20Grossdietwil%2C%20Altb%C3%BCron%E2%80%A6.md) | Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau |  | 2002-01-01 | 2004-04-01 |
-| [712c](712c%20Verordnung%20zum%20Schutz%20der%20Moore.md) | Verordnung zum Schutz der Moore |  | 2005-04-01 | 2005-04-01 |
-| [712d](712d%20Verordnung%20zum%20Schutz%20des%20Mettlenmooses%20in%20der%20Gemeinde%20Eschenbach.md) | Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach |  | 2002-01-01 | 2002-01-01 |
-| [713a](713a%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20im%20Uffikoner-Buchser%20Moos.md) | Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos |  | 2004-04-01 | 2004-04-01 |
-| [713b](713b%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Hagimoos%20in%20den%20Gemeinden%20Kottwil%20und%20Mauensee.md) | Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Kottwil und Mauensee |  | 2004-04-01 | 2004-04-01 |
-| [713c](713c%20Verordnung%20zum%20Schutze%20der%20Schrattenflue.md) | Verordnung zum Schutze der Schrattenflue |  | 2002-01-01 | 2002-01-01 |
-| [714a](714a%20Verordnung%20zum%20Schutze%20des%20Hangmoors%20im%20Gitzitobel%2C%20Gemeinde%20Schongau.md) | Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau |  | 2004-04-01 | 2004-04-01 |
-| [714b](714b%20Verordnung%20zum%20Schutze%20des%20Wauwilermooses.md) | Verordnung zum Schutze des Wauwilermooses |  | 2004-04-01 | 2004-04-01 |
-| [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2004-04-01 |
+| [712c](712c%20Verordnung%20zum%20Schutz%20der%20Moore.md) | Verordnung zum Schutz der Moore |  | 2005-04-01 | 2007-01-01 |
+| [712d](712d%20Verordnung%20zum%20Schutz%20des%20Mettlenmooses%20in%20der%20Gemeinde%20Eschenbach.md) | Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach |  | 2002-01-01 | 2007-01-01 |
+| [713a](713a%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20im%20Uffikoner-Buchser%20Moos.md) | Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos |  | 2004-04-01 | 2007-01-01 |
+| [713b](713b%20Verordnung%20zum%20Schutz%20der%20Weiherlandschaft%20Hagimoos%20in%20den%20Gemeinden%20Ettiswil%20und%20Mauensee.md) | Verordnung zum Schutz der Weiherlandschaft Hagimoos in den Gemeinden Ettiswil und Mauensee |  | 2004-04-01 | 2007-01-01 |
+| [713c](713c%20Verordnung%20zum%20Schutze%20der%20Schrattenflue.md) | Verordnung zum Schutze der Schrattenflue |  | 2002-01-01 | 2007-01-01 |
+| [714a](714a%20Verordnung%20zum%20Schutze%20des%20Hangmoors%20im%20Gitzitobel%2C%20Gemeinde%20Schongau.md) | Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau |  | 2004-04-01 | 2007-01-01 |
+| [714b](714b%20Verordnung%20zum%20Schutze%20des%20Wauwilermooses.md) | Verordnung zum Schutze des Wauwilermooses |  | 2004-04-01 | 2007-01-01 |
+| [714c](714c%20Verordnung%20zum%20Schutze%20der%20Chestenenweid%20in%20der%20Gemeinde%20Weggis.md) | Verordnung zum Schutze der Chestenenweid in der Gemeinde Weggis |  | 2004-04-01 | 2007-01-01 |
 | [715c](715c%20Verordnung%20zum%20Schutz%20der%20Pilze.md) | Verordnung zum Schutz der Pilze |  | 2004-04-01 | 2007-01-01 ([LU 2006-82](https://srl.lu.ch/api/de/change_documents/file_dictionaries/968/pdf_file)) |
-| [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2004-04-01 |
-| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2006-10-01 |
+| [716a](716a%20Verordnung%20%C3%BCber%20den%20Pflanzenschutz%20im%20Rigigebiet.md) | Verordnung über den Pflanzenschutz im Rigigebiet |  | 2004-04-01 | 2007-01-01 |
+| [777a](777a%20Beschluss%20%C3%BCber%20die%20Zust%C3%A4ndigkeit%20zum%20Erlass%20von%20Verkehrsanordnungen.md) | Beschluss über die Zuständigkeit zum Erlass von Verkehrsanordnungen |  | 2006-10-01 | 2007-01-01 |

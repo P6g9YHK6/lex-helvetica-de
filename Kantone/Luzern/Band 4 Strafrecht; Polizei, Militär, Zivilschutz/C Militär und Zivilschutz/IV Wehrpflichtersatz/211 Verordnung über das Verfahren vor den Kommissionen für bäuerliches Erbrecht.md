@@ -3,7 +3,7 @@ canton: "LU"
 nr: "211"
 title: "Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht"
 link: "https://www.lexfind.ch/fe/de/tol/10545"
-version_date: "2002-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -11,556 +11,355 @@ source_format: "pdf"
 
 # Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht
 
-\*
+## vom 3. Februar 1994*
 
-## vom 3. Februar 1994
+## Das Obergericht des Kantons Luzern,
 
-Das Obergericht des Kantons Luzern,
+## gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom
 
-## ,
+### 20. November 2000 1 , 2
 
-gestützt auf § 80 Absatz 1 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EGZGB) vom 20. November 200 0
-
-beschliesst:
+## beschliesst:
 
 ## I. Organisation und Zuständigkeit
 
-### 1 2
+### § 1 Organisation <a id="art-1"></a>
 
-#### § 1 Organisation <a id="art-1"></a>
+### 1 In jedem Amte besteht eine fünfköpfige Kommission für bäuerliches Erbrecht, die sich aus dem Präsidenten, einem ständigen und einem nichtständigen Mitglied sowie zwei Ersatzmitgliedern zusammensetzt. Sie verhandelt und entscheidet in Dreierbesetzung.
 
-## In jedem Amte besteht eine fünfköpfige Kommission für bäuerliches Erbrecht, die sich aus dem
+### 2 Das Obergericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges Mitglied und zwei Ersatzmitglieder.
 
-<sup>1</sup>
+### 3 Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde gewählt, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist.
 
-## Präsidenten, einem ständigen und einem nichtständigen Mitglied sowie zwei Ersatzmitgliedern zusammensetzt. Sie verhandelt und entscheidet in Dreierbesetzung.
+### 4 Die Kommission kann als weiteres Mitglied mit beratender Stimme einen Aktuaren beiziehen, der über juristische Kenntnisse verfügt. Sofern ein Amtsgerichtsschreiber als Aktuar beigezogen werden soll, ist dies mit dem zuständigen Amtsgerichtspräsidenten abzusprechen.
 
-## Das Obergericht wählt für die Amtsdauer der gerichtlichen Behörden den Präsidenten, ein ständiges
-
-<sup>2</sup>
-
-## Mitglied und zwei Ersatzmitglieder.
-
-## Das dritte Mitglied wird von Fall zu Fall vom Gemeinderat jener Gemeinde gewählt, in der das
-
-<sup>3</sup>
-
-## landwirtschaftliche Gewerbe oder Grundstück gelegen ist.
-
-## Die Kommission kann als weiteres Mitglied mit beratender Stimme einen Aktuaren beiziehen, der über
-
-<sup>4</sup>
-
-## juristische Kenntnisse verfügt. Sofern ein Amtsgerichtsschreiber als Aktuar beigezogen werden soll, ist dies mit dem zuständigen Amtsgerichtspräsidenten abzusprechen.
-
-## Der Aktuar führt bei Verhandlungen und Augenscheinen das Protokoll und motiviert die Entscheide der
-
-<sup>5</sup>
-
-## Kommission. Der Kommissionspräsident kann ihn mit weiteren Aufgaben betrauen.
-
-### 4
+### 5 Der Aktuar führt bei Verhandlungen und Augenscheinen das Protokoll und motiviert die Entscheide der Kommission. Der Kommissionspräsident kann ihn mit weiteren Aufgaben betrauen.
 
 #### § 2 Zuständigkeit <a id="art-2"></a>
 
-a. sachliche
+## a. sachliche
 
-## Die Kommission für bäuerliches Erbrecht hat laut § 78 EGZGB folgende Befugnisse:
+### 1 Die Kommission für bäuerliches Erbrecht hat laut § 78 EGZGB 3 folgende Befugnisse: 4
 
-3
+### 1. Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandsverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) 5 ,
 
-<sup>1</sup>
+### 2. Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
 
-1\.   Bestimmung des Übernehmers eines landwirtschaftlichen Gewerbes, eines Miteigentumsanteils oder einer Beteiligung an einem Gesamthandsverhältnis an einem solchen Gewerbe sowie eines landwirtschaftlichen Grundstücks gemäss Artikel 11 ff. und 21 des 5   , Bundesgesetzes über das bäuerliche Bodenrecht (BGBB)
+### 3. Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB, wobei vor Erlass des Entscheids die Genehmigung der Bewilligungsbehörde einzuholen ist.
 
-2\.   Zuweisung von Betriebsinventar oder von nichtlandwirtschaftlichen Nebengewerben gemäss Artikel 15 BGBB,
+## b. örtliche
 
-3\.   Teilung landwirtschaftlicher Gewerbe gemäss Artikel 16 BGBB, wobei vor Erlass des Entscheids die Genehmigung der Bewilligungsbehörde einzuholen ist.
+### 2 Zuständig ist die Kommission jenes Amtes, in dem der Erblasser seinen letzten Wohnsitz hatte.
 
-b. örtliche
+#### § 3 Ausstand <a id="art-3"></a>
 
-## Zuständig ist die Kommission jenes Amtes, in dem der Erblasser seinen letzten Wohnsitz hatte.
+## a. Bekanntgabe der mitwirkenden Kommissionsmitglieder
 
-### § 3 Ausstand <a id="art-3"></a>
+### 1 Auf Ersuchen einer Partei sind die Namen der am Verfahren mitwirkenden Kommissionsmitglieder bekanntzugeben.
 
-a. Bekanntgabe der mitwirkenden Kommissionsmitglieder
+### 2 Ändert die Zusammensetzung der urteilenden Kommission nach der Bekanntgabe, ist dies den Parteien mitzuteilen.
 
-## Auf Ersuchen einer Partei sind die Namen der am Verfahren mitwirkenden Kommissionsmitglieder
-
-<sup>1</sup>
-
-## bekanntzugeben.
-
-## Ändert die Zusammensetzung der urteilenden Kommission nach der Bekanntgabe, ist dies den Parteien
-
-<sup>2</sup>
-
-## mitzuteilen.
-
-### § 4 <a id="art-4"></a>
+#### § 4 <a id="art-4"></a>
 
 b. Ausstandsgründe
 
-## Ein Kommissionsmitglied darf sein Amt nicht ausüben, wenn
+### 1 Ein Kommissionsmitglied darf sein Amt nicht ausüben, wenn
 
-<sup>1</sup>
+## a. es Partei ist oder an der Sache sonstwie ein eigenes Interesse hat;
 
-a.    es Partei ist oder an der Sache sonstwie ein eigenes Interesse hat;
+## b. eine der folgenden Personen Partei ist:
 
-b.   eine der folgenden Personen Partei ist:
+### 1. Ehegatte, eingetragener Partner, Verlobter oder im gleichen Haushalt Lebende; 6
 
-1\.   Ehegatte, Verlobter oder im gleichen Haushalt Lebende;
+### 2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners, Schwiegereltern, Eltern des eingetragenen Partners, Schwiegersöhne oder Schwiegertöchter; 6 
 
-2\.   Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+### 3. Verwandte oder Verschwägerte in der Seitenlinie bis zum Grad der Geschwisterkinder;
 
-3\.   Verwandte oder Verschwägerte in der Seitenlinie bis zum Grad der Geschwisterkinder;
+### 4. Ehegatten oder eingetragene Partner von Geschwistern des eigenen Ehegatten oder des eingetragenen Partners; 6 
 
-4\.   Ehegatten von Geschwistern des eigenen Ehegatten;
+### 5. Pflegeeltern oder Pflegekinder;
 
-5\.   Pflegeeltern oder Pflegekinder;
+## c. es Vertreter, Beauftragter, Angestellter oder Organ einer Partei ist;
 
-c.    es Vertreter, Beauftragter, Angestellter oder Organ einer Partei ist;
+## d. es in der gleichen Sache bereits als Mitglied einer Behörde oder als Beamter mitgewirkt hat;
 
-d.   es in der gleichen Sache bereits als Mitglied einer Behörde oder als Beamter mitgewirkt hat;
+## e. eine der folgenden Personen Parteivertreter ist:
 
-e.    eine der folgenden Personen Parteivertreter ist:
+### 1. Ehegatte, eingetragener Partner, Verlobter oder im gleichen Haushalt Lebende; 6
 
-1\.   Ehegatte, Verlobter oder im gleichen Haushalt Lebende;
+### 2. Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder sowie eingetragene Partner der Eltern oder Kinder des eingetragenen Partners, Schwiegereltern, Eltern des eingetragenen Partners, Schwiegersöhne oder Schwiegertöchter; 6 
 
-2\.   Verwandte in der geraden Linie, Stiefeltern oder Stiefkinder, Schwiegereltern, Schwiegersöhne oder Schwiegertöchter;
+### 3. Geschwister;
 
-3\.   Geschwister;
+## f. es aus einem andern Grund als befangen erscheint.
 
-f.    es aus einem andern Grund als befangen erscheint.
+### 2 Die auf einer Ehe oder eingetragenen Partnerschaft beruhenden Ausstandsgründe bleiben auch nach der Auflösung der Ehe und nach der Auflösung der eingetragenen Partnerschaft bestehen. 6 
 
-## Die auf einer Ehe beruhenden Ausstandsgründe bleiben auch nach Auflösung der Ehe bestehen.
-
-<sup>2</sup>
-
-### § 5 <a id="art-5"></a>
+#### § 5 <a id="art-5"></a>
 
 c. Geltendmachung
 
-## Das Kommissionsmitglied, gegen das ein Ausstandsgrund besteht oder das um den Ausstand nachsuchen
+### 1 Das Kommissionsmitglied, gegen das ein Ausstandsgrund besteht oder das um den Ausstand nachsuchen will, hat dies ohne Verzug der nach § 6 zuständigen Instanz anzuzeigen.
 
-<sup>1</sup>
+### 2 Die Partei, welche einen Ausstandsgrund geltend machen will, hat der in der Sache zuständigen Kommission ohne Verzug ein begründetes Ausstandsbegehren einzureichen.
 
-## will, hat dies ohne Verzug der nach § 6 zuständigen Instanz anzuzeigen.
-
-## Die Partei, welche einen Ausstandsgrund geltend machen will, hat der in der Sache zuständigen
-
-<sup>2</sup>
-
-## Kommission ohne Verzug ein begründetes Ausstandsbegehren einzureichen.
-
-### § 6 <a id="art-6"></a>
+#### § 6 <a id="art-6"></a>
 
 d. Entscheid, Stellvertretung, weitere Ausstandspflichtige
 
-## Ist streitig, ob ein Ausstandsgrund besteht, entscheidet darüber die Kommission unter Ausschluss des betroffenen Mitgliedes. Ist die Kommission nicht mehr beschlussfähig, entscheidet das Obergericht.
+### 1 Ist streitig, ob ein Ausstandsgrund besteht, entscheidet darüber die Kommission unter Ausschluss des betroffenen Mitgliedes. Ist die Kommission nicht mehr beschlussfähig, entscheidet das Obergericht.
 
-## An die Stelle eines Kommissionsmitgliedes, das sich im Ausstand befindet oder sonst verhindert ist, tritt ein anderes Mitglied der Kommission. Fehlen solche, ergänzt die nach Absatz 1 zuständige Instanz die Kommission durch Mitglieder einer nicht mit der Sache befassten Kommission.
+### 2 An die Stelle eines Kommissionsmitgliedes, das sich im Ausstand befindet oder sonst verhindert ist, tritt ein anderes Mitglied der Kommission. Fehlen solche, ergänzt die nach Absatz 1 zuständige Instanz die Kommission durch Mitglieder einer nicht mit der Sache befassten Kommission.
 
-## Die Bestimmungen über den Ausstand gelten sinngemäss auch für die Aktuare und Sachverständigen.
-
-<sup>3</sup>
+### 3 Die Bestimmungen über den Ausstand gelten sinngemäss auch für die Aktuare und Sachverständigen.
 
 ## II. Verfahren
 
 ### § 7 Einleitung <a id="art-7"></a>
 
-## Jeder Erbe kann selbständig die Kommission um Entscheidung anrufen. Er reicht zu diesem Zwecke beim
+### 1 Jeder Erbe kann selbständig die Kommission um Entscheidung anrufen. Er reicht zu diesem Zwecke beim Präsidenten ein schriftliches Gesuch ein und legt ein von der Teilungsbehörde erstelltes Erbenverzeichnis bei.
 
-<sup>1</sup>
+### 2 Stellt sich im Verfahren vor der Teilungsbehörde heraus, dass eine Frage streitig ist, deren Entscheidung in den sachlichen Zuständigkeitsbereich der Kommission fällt (§ 2), unterbreitet sie den Fall von Amtes wegen der Kommission.
 
-## Präsidenten ein schriftliches Gesuch ein und legt ein von der Teilungsbehörde erstelltes Erbenverzeichnis bei.
+#### § 8 Eintretensvoraussetzung <a id="art-8"></a>
 
-## Stellt sich im Verfahren vor der Teilungsbehörde heraus, dass eine Frage streitig ist, deren Entscheidung in
+### 1 Die Behandlung einer Streitsache durch die Kommission setzt eine rechtskräftige Ertragswertschatzung durch das Schatzungsamt voraus.
 
-<sup>2</sup>
+### 2 Liegt bei Einleitung des Verfahrens die Schatzung nicht vor, so lehnt der Präsident die Durchführung des Verfahrens ab.
 
-## den sachlichen Zuständigkeitsbereich der Kommission fällt (§ 2), unterbreitet sie den Fall von Amtes wegen der Kommission.
+### 3 Das Gesuch kann, sobald der Mangel behoben ist, erneuert werden.
 
-### § 8 Eintretensvoraussetzung <a id="art-8"></a>
+#### § 9 Ernennung eines nichtständigen Mitgliedes <a id="art-9"></a>
 
-## Die Behandlung einer Streitsache durch die Kommission setzt eine rechtskräftige Ertragswertschatzung
-
-<sup>1</sup>
-
-## durch das Schatzungsamt voraus.
-
-## Liegt bei Einleitung des Verfahrens die Schatzung nicht vor, so lehnt der Präsident die Durchführung des
-
-<sup>2</sup>
-
-## Verfahrens ab.
-
-## Das Gesuch kann, sobald der Mangel behoben ist, erneuert werden.
-
-<sup>3</sup>
-
-### § 9 Ernennung eines nichtständigen Mitgliedes <a id="art-9"></a>
-
-Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat jener Gemeinde, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
+## Sind die Voraussetzungen zur Einleitung des Verfahrens gegeben, so ersucht der Präsident den Gemeinderat jener Gemeinde, in der das landwirtschaftliche Gewerbe oder Grundstück gelegen ist, um Ernennung des nichtständigen Kommissionsmitgliedes.
 
 ### § 10 Schriftliche Anträge <a id="art-10"></a>
 
-## Der Präsident setzt allen aus dem Erbenverzeichnis ersichtlichen Erben eine Frist von 20 Tagen zur
+### 1 Der Präsident setzt allen aus dem Erbenverzeichnis ersichtlichen Erben eine Frist von 20 Tagen zur Einreichung schriftlicher Anträge, die kurz begründet werden dürfen.
 
-<sup>1</sup>
+### 2 Die eingereichten Anträge sind allen andern Erben zusammen mit der Vorladung zur mündlichen Verhandlung orientierungshalber zuzustellen.
 
-## Einreichung schriftlicher Anträge, die kurz begründet werden dürfen.
+#### § 11 Vorladung zur mündlichen Verhandlung <a id="art-11"></a>
 
-## Die eingereichten Anträge sind allen andern Erben zusammen mit der Vorladung zur mündlichen
+### 1 Nach Ablauf der Frist für die schriftlichen Anträge lädt der Präsident sämtliche Erben zu einer mündlichen Verhandlung vor, die in der Regel am Orte stattfindet, wo der Erblasser seinen letzten Wohnsitz hatte.
 
-<sup>2</sup>
+### 2 Das Erscheinen ist den Erben freigestellt.
 
-## Verhandlung orientierungshalber zuzustellen.
+### 3 Die Vertretung durch einen Angehörigen, einen andern Erben oder einen Anwalt ist zulässig, setzt jedoch eine schriftliche Vollmacht voraus.
 
-### § 11 Vorladung zur mündlichen Verhandlung <a id="art-11"></a>
+#### § 12 Nichtteilnahme am Verfahren <a id="art-12"></a>
 
-## Nach Ablauf der Frist für die schriftlichen Anträge lädt der Präsident sämtliche Erben zu einer mündlichen
+### 1 Ein Erbe, der weder innert der Frist von 20 Tagen einen schriftlichen Antrag stellt noch an der Verhandlung persönlich oder durch einen Vertreter zugegen ist, nimmt am Verfahren nicht als Partei teil.
 
-<sup>1</sup>
+### 2 Diese Rechtsfolge wird den Erben bei der Aufforderung zur Einreichung schriftlicher Anträge und bei der Vorladung zur mündlichen Verhandlung angezeigt.
 
-## Verhandlung vor, die in der Regel am Orte stattfindet, wo der Erblasser seinen letzten Wohnsitz hatte.
+#### § 13 Mündliche Verhandlung <a id="art-13"></a>
 
-## Das Erscheinen ist den Erben freigestellt.
+### 1 An der Verhandlung stellt der Präsident vorerst fest, welche Erben am Verfahren als Partei teilnehmen.
 
-## Die Vertretung durch einen Angehörigen, einen andern Erben oder einen Anwalt ist zulässig, setzt jedoch
+### 2 Er eröffnet hierauf die von den Erben innert der Frist von 20 Tagen gestellten schriftlichen Anträge.
 
-<sup>3</sup>
+### 3 Er gibt den persönlich anwesenden und den vertretenen Erben Gelegenheit, Anträge zu stellen. Die schriftlichen Anträge können dabei ergänzt oder abgeändert werden.
 
-## eine schriftliche Vollmacht voraus.
+### 4 Die Erben sind berechtigt, ihre Anträge mündlich zu begründen und sich dabei auch zur Frage zu äussern, ob die Voraussetzungen zur Anwendung des bäuerlichen Erbrechts nach Artikel 11 ff. BGBB gegeben sind.
 
-### § 12 Nichtteilnahme am Verfahren <a id="art-12"></a>
+#### § 14 Erhebungen <a id="art-14"></a>
 
-## Ein Erbe, der weder innert der Frist von 20 Tagen einen schriftlichen Antrag stellt noch an der Verhandlung
+### 1 Die Kommission stellt die für ihren Entscheid erforderlichen Erhebungen an.
 
-<sup>1</sup>
+### 2 Sie kann zu diesem Zwecke mit den Beteiligten und Drittpersonen Rücksprache nehmen, Urkunden beiziehen, das Gutachten eines Sachverständigen einholen und einen Augenschein durchführen.
 
-## persönlich oder durch einen Vertreter zugegen ist, nimmt am Verfahren nicht als Partei teil.
+#### § 15 Aufschub des Entscheides <a id="art-15"></a>
 
-## Diese Rechtsfolge wird den Erben bei der Aufforderung zur Einreichung schriftlicher Anträge und bei der
+### 1 Verlangt ein Erbe die Teilung eines landwirtschaftlichen Gewerbes gemäss Artikel 16 BGBB und bedarf die Ertragswertschatzung (§ 8 Abs. 1) im Hinblick auf diese Massnahme einer Ergänzung, so kann die Kommission ihren Entscheid aussetzen und die Schatzung auf Kosten des die Teilung verlangenden Erben ergänzen lassen.
 
-<sup>2</sup>
+### 2 Der Erbe erhält, wenn die Schatzung ergänzt ist, Gelegenheit, innert zehn Tagen schriftlich seine endgültigen Anträge zu stellen.
 
-## Vorladung zur mündlichen Verhandlung angezeigt.
+### 3 Der Entscheid wird nicht ausgesetzt, wenn das Begehren auf Teilung des landwirtschaftlichen Gewerbes von vorneherein offensichtlich unbegründet ist.
 
-### § 13 Mündliche Verhandlung <a id="art-13"></a>
+#### § 16 Bereinigung der Streitfragen <a id="art-16"></a>
 
-## An der Verhandlung stellt der Präsident vorerst fest, welche Erben am Verfahren als Partei teilnehmen.
-
-<sup>1</sup>
-
-## Er eröffnet hierauf die von den Erben innert der Frist von 20 Tagen gestellten schriftlichen Anträge.
-
-<sup>2</sup>
-
-## Er gibt den persönlich anwesenden und den vertretenen Erben Gelegenheit, Anträge zu stellen. Die
-
-<sup>3</sup>
-
-## schriftlichen Anträge können dabei ergänzt oder abgeändert werden.
-
-## Die Erben sind berechtigt, ihre Anträge mündlich zu begründen und sich dabei auch zur Frage zu äussern,
-
-<sup>4</sup>
-
-## ob die Voraussetzungen zur Anwendung des bäuerlichen Erbrechts nach Artikel 11 ff. BGBB gegeben sind.
-
-### § 14 Erhebungen <a id="art-14"></a>
-
-## Die Kommission stellt die für ihren Entscheid erforderlichen Erhebungen an.
-
-<sup>1</sup>
-
-## Sie kann zu diesem Zwecke mit den Beteiligten und Drittpersonen Rücksprache nehmen, Urkunden
-
-<sup>2</sup>
-
-## beiziehen, das Gutachten eines Sachverständigen einholen und einen Augenschein durchführen.
-
-### § 15 Aufschub des Entscheides <a id="art-15"></a>
-
-## Verlangt ein Erbe die Teilung eines landwirtschaftlichen Gewerbes gemäss Artikel 16 BGBB und bedarf die
-
-<sup>1</sup>
-
-## Ertragswertschatzung (§ 8 Abs. 1) im Hinblick auf diese Massnahme einer Ergänzung, so kann die Kommission ihren Entscheid aussetzen und die Schatzung auf Kosten des die Teilung verlangenden Erben ergänzen lassen.
-
-## Der Erbe erhält, wenn die Schatzung ergänzt ist, Gelegenheit, innert zehn Tagen schriftlich seine
-
-<sup>2</sup>
-
-## endgültigen Anträge zu stellen.
-
-## Der Entscheid wird nicht ausgesetzt, wenn das Begehren auf Teilung des landwirtschaftlichen Gewerbes von vorneherein offensichtlich unbegründet ist.
-
-### § 16 <a id="art-16"></a>
-
-Bereinigung der Streitfragen Aufgrund der Ergebnisse der mündlichen Verhandlung wird festgestellt, welche Begehren von den einzelnen Erben geltend gemacht werden und streitig sind.
+## Aufgrund der Ergebnisse der mündlichen Verhandlung wird festgestellt, welche Begehren von den einzelnen Erben geltend gemacht werden und streitig sind.
 
 ### § 17 Entscheid <a id="art-17"></a>
 
-Die Kommission fällt ihren Entscheid in geheimer Beratung mit Stimmenmehrheit, wobei die Mitglieder zur Stimmabgabe verpflichtet sind.
+## Die Kommission fällt ihren Entscheid in geheimer Beratung mit Stimmenmehrheit, wobei die Mitglieder zur Stimmabgabe verpflichtet sind.
 
 ### § 18 Mitteilung <a id="art-18"></a>
 
-## Der Entscheid wird sämtlichen Erben und, sofern das Verfahren auf Begehren der Teilungsbehörde
+### 1 Der Entscheid wird sämtlichen Erben und, sofern das Verfahren auf Begehren der Teilungsbehörde eingeleitet wurde, dieser ohne Verzug schriftlich mitgeteilt.
 
-<sup>1</sup>
+### 2 Der Entscheid enthält:
 
-## eingeleitet wurde, dieser ohne Verzug schriftlich mitgeteilt.
+## a. die Bezeichnung der urteilenden Kommission, die Namen der mitwirkenden Kommissionsmitglieder und des Aktuars;
 
-## Der Entscheid enthält:
+## b. die Namen der Erben, die am Verfahren als Partei teilgenommen haben, sowie ihrer Vertreter;
 
-<sup>2</sup>
+## c. die Namen der übrigen Erben;
 
-a.    die Bezeichnung der urteilenden Kommission, die Namen der mitwirkenden Kommissionsmitglieder und des Aktuars;
+## d. die wesentlichen Angaben über das streitige landwirtschaftliche Gewerbe oder Grundstück;
 
-b.   die Namen der Erben, die am Verfahren als Partei teilgenommen haben, sowie ihrer Vertreter;
+## e. die aufgrund der mündlichen Verhandlung bereinigten streitigen Begehren (Streitfrage);
 
-c.    die Namen der übrigen Erben;
+## f. die kurz gefassten Entscheidsgründe (Motive);
 
-d.   die wesentlichen Angaben über das streitige landwirtschaftliche Gewerbe oder Grundstück;
+## g. den Rechtsspruch (Dispositiv);
 
-e.    die aufgrund der mündlichen Verhandlung bereinigten streitigen Begehren (Streitfrage);
+## h. die Rechtsmittelbelehrung nach § 19;
 
-f.    die kurz gefassten Entscheidsgründe (Motive);
-
-g.    den Rechtsspruch (Dispositiv);
-
-h.   die Rechtsmittelbelehrung nach § 19;
-
-k.   das Datum sowie die Unterschriften des präsidierenden Kommissionsmitgliedes und des Aktuars.
+## k. das Datum sowie die Unterschriften des präsidierenden Kommissionsmitgliedes und des Aktuars.
 
 ### § 19 Anfechtung <a id="art-19"></a>
 
-## Der Entscheid kann binnen 30 Tagen nach Zustellung durch Klage beim ordentlichen Richter angefochten
+### 1 Der Entscheid kann binnen 30 Tagen nach Zustellung durch Klage beim ordentlichen Richter angefochten werden. Ein Sühneversuch findet nicht statt.
 
-<sup>1</sup>
+### 2 Das Anfechtungsrecht steht nur jenen Erben zu, die am Verfahren als Partei teilgenommen haben (§ 12).
 
-## werden. Ein Sühneversuch findet nicht statt.
+### 3 Bei rechtzeitiger Anfechtung durch eine Partei wird die Wirkung des Entscheides gegenüber allen Erben aufgeschoben.
 
-## Das Anfechtungsrecht steht nur jenen Erben zu, die am Verfahren als Partei teilgenommen haben (§ 12).
+#### § 20 Rechtskraft <a id="art-20"></a>
 
-<sup>2</sup>
+### 1 Mit dem unbenützten Ablauf der Klagefrist oder mit dem Rückzug der Klage wird der Entscheid rechtskräftig.
 
-## Bei rechtzeitiger Anfechtung durch eine Partei wird die Wirkung des Entscheides gegenüber allen Erben
+### 2 Der rechtskräftige Entscheid ist für alle Erben rechtsverbindlich.
 
-<sup>3</sup>
+#### § 21 Gütliche Erledigung der Streitsache <a id="art-21"></a>
 
-## aufgeschoben.
+## Nehmen am Verfahren alle Erben teil und stimmen sie unterschriftlich einem Vergleich zu, so erklärt die Kommission die Streitsache für erledigt und entscheidet über die Kosten.
 
-### § 20 Rechtskraft <a id="art-20"></a>
+### § 22 Beschwerde <a id="art-22"></a>
 
-## Mit dem unbenützten Ablauf der Klagefrist oder mit dem Rückzug der Klage wird der Entscheid
+### 1 Gegen den Entscheid über Ausstand und Ablehnung von Kommissionsmitgliedern oder des Aktuars (§ 6 Abs. 1) kann bei Missachtung der Ausstands- und Ablehnungsgründe binnen 20 Tagen seit Zustellung beim Obergericht Beschwerde geführt werden.
 
-<sup>1</sup>
+### 2 Bei verweigerter oder verzögerter Rechtshilfe, rechtswidriger Begünstigung oder ungebührlicher Behandlung kann jederzeit beim Obergericht Beschwerde geführt werden.
 
-## rechtskräftig.
+### 3 Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung 7 .
 
-## Der rechtskräftige Entscheid ist für alle Erben rechtsverbindlich.
+#### § 23 Zustellungen <a id="art-23"></a>
 
-<sup>2</sup>
+### 1 Der Entscheid über Ausstand und Ablehnung (§ 6 Abs. 1), die Aufforderung zur Einreichung schriftlicher Anträge (§ 10), die Vorladung zur mündlichen Verhandlung (§ 11) und die Erledigterklärung der Streitsache (§ 21) werden eingeschrieben durch die Post zugestellt.
 
-### § 21 Gütliche Erledigung der Streitsache <a id="art-21"></a>
+### 2 Der Sachentscheid (§ 18) wird durch die Post gegen Empfangsbescheinigung des Empfängers (Rückschein) zugestellt.
 
-Nehmen am Verfahren alle Erben teil und stimmen sie unterschriftlich einem Vergleich zu, so erklärt die Kommission die Streitsache für erledigt und entscheidet über die Kosten.
+#### § 24 Protokoll <a id="art-24"></a>
 
-### 6
+### 1 Der Präsident führt über den Gang des Verfahrens ein Protokoll. Darin werden insbesondere festgehalten: der Eingang des Gesuches um Einleitung des Verfahrens, die Aufforderung zur Einreichung schriftlicher Anträge, der Eingang der schriftlichen Anträge, die Vorladung zur mündlichen Verhandlung und die an der mündlichen Verhandlung gestellten Anträge.
 
-#### § 22 Beschwerde <a id="art-22"></a>
+### 2 Die Führung des Protokolls kann einem anderen Kommissionsmitglied oder dem Aktuar übertragen werden.
 
-## Gegen den Entscheid über Ausstand und Ablehnung von Kommissionsmitgliedern oder des Aktuars (§ 6
+#### § 25 Archivierung der Akten <a id="art-25"></a>
 
-## Abs. 1) kann bei Missachtung der Ausstands- und Ablehnungsgründe binnen 20 Tagen seit Zustellung beim Obergericht Beschwerde geführt werden.
+### 1 Die Archivierung der Akten obliegt der Amtsgerichtskanzlei jenes Gerichtskreises, in welchem der Erblasser seinen letzten Wohnsitz hatte.
 
-## Bei verweigerter oder verzögerter Rechtshilfe, rechtswidriger Begünstigung oder ungebührlicher
+### 2 Wird der Entscheid der Kommission mit Klage angefochten, so leitet der Präsident alle Akten an das Amtsgericht weiter.
 
-<sup>2</sup>
-
-## Behandlung kann jederzeit beim Obergericht Beschwerde geführt werden.
-
-## Das Beschwerdeverfahren richtet sich nach den Vorschriften der Luzerner Zivilprozessordnung .
-
-<sup>3</sup>
-
-### § 23 Zustellungen <a id="art-23"></a>
-
-## Der Entscheid über Ausstand und Ablehnung (§ 6 Abs. 1), die Aufforderung zur Einreichung schriftlicher
-
-<sup>1</sup>
-
-## Anträge (§ 10), die Vorladung zur mündlichen Verhandlung (§ 11) und die Erledigterklärung der Streitsache (§ 21) werden eingeschrieben durch die Post zugestellt.
-
-## Der Sachentscheid (§ 18) wird durch die Post gegen Empfangsbescheinigung des Empfängers (Rückschein)
-
-<sup>2</sup>
-
-## zugestellt.
-
-### § 24 Protokoll <a id="art-24"></a>
-
-## Der Präsident führt über den Gang des Verfahrens ein Protokoll. Darin werden insbesondere festgehalten:
-
-<sup>1</sup>
-
-## der Eingang des Gesuches um Einleitung des Verfahrens, die Aufforderung zur Einreichung schriftlicher Anträge, der Eingang der schriftlichen Anträge, die Vorladung zur mündlichen Verhandlung und die an der mündlichen Verhandlung gestellten Anträge.
-
-## Die Führung des Protokolls kann einem anderen Kommissionsmitglied oder dem Aktuar übertragen werden.
-
-<sup>2</sup>
-
-### § 25 Archivierung der Akten <a id="art-25"></a>
-
-## Die Archivierung der Akten obliegt der Amtsgerichtskanzlei jenes Gerichtskreises, in welchem der
-
-<sup>1</sup>
-
-## Erblasser seinen letzten Wohnsitz hatte.
-
-## Wird der Entscheid der Kommission mit Klage angefochten, so leitet der Präsident alle Akten an das
-
-<sup>2</sup>
-
-## Amtsgericht weiter.
-
-## In den übrigen Fällen werden der Amtsgerichtskanzlei jene Akten samt einem Exemplar des Entscheides
-
-<sup>3</sup>
-
-## oder der Erledigterklärung übermittelt, die weder den Erben noch Drittpersonen noch andern Amtsstellen zurückzugeben sind.
+### 3 In den übrigen Fällen werden der Amtsgerichtskanzlei jene Akten samt einem Exemplar des Entscheides oder der Erledigterklärung übermittelt, die weder den Erben noch Drittpersonen noch andern Amtsstellen zurückzugeben sind.
 
 ## III. Kosten
 
 ### § 26 Kostenpflicht <a id="art-26"></a>
 
-## Die Kommission bestimmt, welche der als Partei am Verfahren beteiligten Erben die Kosten des Verfahrens
+### 1 Die Kommission bestimmt, welche der als Partei am Verfahren beteiligten Erben die Kosten des Verfahrens zu tragen haben.
 
-<sup>1</sup>
+### 2 In der Regel haben jene Parteien die Kosten zu tragen, die mit ihren Begehren unterlegen sind.
 
-## zu tragen haben.
+### 3 Mehrere Parteien haften für die ihnen gemeinsam auferlegten Verfahrenskosten solidarisch.
 
-## In der Regel haben jene Parteien die Kosten zu tragen, die mit ihren Begehren unter-legen sind.
+#### § 27 Verfahrenskosten <a id="art-27"></a>
 
-## Mehrere Parteien haften für die ihnen gemeinsam auferlegten Verfahrenskosten solidarisch.
+### 1 Die Verfahrenskosten bestehen aus der Entscheidsgebühr und den Auslagen.
 
-<sup>3</sup>
+### 2 Eine Vergütung für Partei- und Anwaltskosten wird nicht zugesprochen.
 
-### § 27 Verfahrenskosten <a id="art-27"></a>
+#### § 28 Entscheidsgebühr <a id="art-28"></a>
 
-## Die Verfahrenskosten bestehen aus der Entscheidsgebühr und den Auslagen.
-
-<sup>1</sup>
-
-## Eine Vergütung für Partei- und Anwaltskosten wird nicht zugesprochen.
-
-<sup>2</sup>
-
-### § 28 Entscheidsgebühr <a id="art-28"></a>
-
-## Die Entscheidsgebühr beträgt in den Streitsachen, die mit einem Entscheid (§ 18) erledigt werden, 1 bis 3
-
-<sup>1</sup>
+### 1 Die Entscheidsgebühr beträgt in den Streitsachen, die mit einem Entscheid (§ 18) erledigt werden, 1 bis 3
 
 ## Promille des Anrechnungswertes des streitigen Gewerbes oder Grundstücks, jedoch mindestens 500 Franken.
 
-## Wird eine Streitsache gütlich erledigt (§ 21), so beträgt die Entscheidsgebühr höchstens zwei Drittel dieser
+### 2 Wird eine Streitsache gütlich erledigt (§ 21), so beträgt die Entscheidsgebühr höchstens zwei Drittel dieser Ansätze.
 
-<sup>2</sup>
+#### § 29 Auslagen <a id="art-29"></a>
 
-## Ansätze.
+### 1 Neben den Gebühren sind von der Kommission die Auslagen für Augenscheine, Reisekosten, Porti, Telefongespräche und dergleichen zu erheben.
 
-### § 29 Auslagen <a id="art-29"></a>
+### 2 Es dürfen einer Partei nur solche Auslagen überbunden werden, die sachlich gerechtfertigt sind.
 
-## Neben den Gebühren sind von der Kommission die Auslagen für Augenscheine, Reisekosten, Porti,
+#### § 30 Vorschusspflicht <a id="art-30"></a>
 
-<sup>1</sup>
+### 1 Die am Verfahren beteiligten Erben haben die mutmasslichen Verfahrenskosten vorzuschiessen.
 
-## Telefongespräche und dergleichen zu erheben.
+### 2 Jede Partei kann während des Verfahrens verhalten werden, die Auslagen für diejenigen Erhebungen (§ 14) vorzuschiessen, die in ihrem Interesse liegen.
 
-## Es dürfen einer Partei nur solche Auslagen überbunden werden, die sachlich gerechtfertigt sind.
+### 3 Der Präsident bestimmt die Höhe des Vorschusses und die Zahlungsfrist unter Hinweis auf die Säumnisfolgen des § 31. Bei Vorliegen besonderer Gründe kann der Vorschuss ganz oder teilweise erlassen werden.
 
-<sup>2</sup>
+#### § 31 Säumnisfolgen <a id="art-31"></a>
 
-### § 30 Vorschusspflicht <a id="art-30"></a>
+### 1 Ist eine Partei mit der Leistung des auferlegten Kostenvorschusses säumig, so beendet der Präsident das Verfahren durch Erledigungsentscheid.
 
-## Die am Verfahren beteiligten Erben haben die mutmasslichen Verfahrenskosten vorzuschiessen.
+### 2 Wird der für eine Erhebung einverlangte Vorschuss nicht geleistet, wird diese nicht durchgeführt, soweit die Kommission die Erhebung nicht von Amtes wegen anordnet.
 
-<sup>1</sup>
+#### § 32 Inkasso <a id="art-32"></a>
 
-## Jede Partei kann während des Verfahrens verhalten werden, die Auslagen für diejenigen Erhebungen (§ 14)
-
-<sup>2</sup>
-
-## vorzuschiessen, die in ihrem Interesse liegen.
-
-## Der Präsident bestimmt die Höhe des Vorschusses und die Zahlungsfrist unter Hinweis auf die
-
-<sup>3</sup>
-
-## Säumnisfolgen des § 31. Bei Vorliegen besonderer Gründe kann der Vorschuss ganz oder teilweise erlassen werden.
-
-### § 31 Säumnisfolgen <a id="art-31"></a>
-
-## Ist eine Partei mit der Leistung des auferlegten Kostenvorschusses säumig, so beendet der Präsident das
-
-<sup>1</sup>
-
-## Verfahren durch Erledigungsentscheid.
-
-## Wird der für eine Erhebung einverlangte Vorschuss nicht geleistet, wird diese nicht durchgeführt, soweit die
-
-<sup>2</sup>
-
-## Kommission die Erhebung nicht von Amtes wegen anordnet.
-
-### § 32 Inkasso <a id="art-32"></a>
-
-Das Inkasso der Verfahrenskosten wird von der für die Archivierung der Akten zuständigen Amtsgerichtskanzlei besorgt.
+## Das Inkasso der Verfahrenskosten wird von der für die Archivierung der Akten zuständigen Amtsgerichtskanzlei besorgt.
 
 ### § 33 Entschädigung <a id="art-33"></a>
 
-Die den Kommissionsmitgliedern und dem Aktuar zustehende Entschädigung wird in einem besonderen Erlass geregelt.
+## Die den Kommissionsmitgliedern und dem Aktuar zustehende Entschädigung wird in einem besonderen Erlass geregelt.
 
 ## IV. Schlussbestimmungen
 
 ### § 34 Aufhebung der bisherigen Verordnung <a id="art-34"></a>
 
-a. Grundsatz
+## a. Grundsatz
 
-## wird aufgehoben.
-
-7 Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962
+## Die Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 22. Februar 1962 8 wird aufgehoben.
 
 ### § 35 <a id="art-35"></a>
 
 b. Ausnahme
 
-Für Zuweisungsbegehren, die noch nach altem bäuerlichem Erbrecht zu beurteilen sind, bleiben diejenigen Bestimmungen der Verordnung vom 22. Februar 1962 in Kraft, die altes Erbrecht zum Gegenstand haben, wie namentlich die §§ 2, 8 und 15.
+## Für Zuweisungsbegehren, die noch nach altem bäuerlichem Erbrecht zu beurteilen sind, bleiben diejenigen Bestimmungen der Verordnung vom 22. Februar 1962 in Kraft, die altes Erbrecht zum Gegenstand haben, wie namentlich die §§ 2, 8 und 15.
 
 ### § 36 Hängige Verfahren <a id="art-36"></a>
 
-## Diese Verordnung ist auf alle im Zeitpunkt des Inkrafttretens hängigen Streitsachen anzuwenden. § 35
+### 1 Diese Verordnung ist auf alle im Zeitpunkt des Inkrafttretens hängigen Streitsachen anzuwenden. § 35 bleibt vorbehalten.
 
-<sup>1</sup>
+### 2 Prozesshandlungen, die nach bisherigem Verfahrensrecht erfolgt sind, behalten ihre Wirkung.
 
-## bleibt vorbehalten.
+#### § 37 Inkrafttreten <a id="art-37"></a>
 
-## Prozesshandlungen, die nach bisherigem Verfahrensrecht erfolgt sind, behalten ihre Wirkung.
+## Diese Verordnung tritt am 1. Mai 1994 in Kraft. Sie ist im Kantonsblatt zu veröffentlichen.
 
-<sup>2</sup>
+## Luzern, 3. Februar 1994
 
-### § 37 Inkrafttreten <a id="art-37"></a>
+## Im Namen des Obergerichts
 
-Diese Verordnung tritt am 1. Mai 1994 in Kraft. Sie ist im Kantonsblatt zu veröffent-lichen.
+## Der Präsident: Ineichen
 
-Luzern, 3. Februar 1994
+## Der Gerichtsschreiber: Meier
 
-Im Namen des Obergerichts
+\* K 1994 1217 und G 1994 57
 
-Der Präsident: Ineichen
+1 SRL Nr. 200
 
-Der Gerichtsschreiber: Meier
+2 Fassung des Ingresses gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
+
+3 SRL Nr. 200
+
+4 Fassung des Einleitungssatzes gemäss Änderung vom 17. Mai 2001, in Kraft seit dem 1. Januar 2002 (G 2001 141).
+
+5 SR 211.412.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6 Fassung gemäss Änderung vom 5. Oktober 2006, in Kraft seit dem 1. Januar 2007 (G 2006 259).
+
+7 SRL Nr. 260a
+
+8 V XVI 400 (SRL Nr. 211) Tabelle der Änderungen der Verordnung über das Verfahren vor den Kommissionen für bäuerliches Erbrecht vom 3. Februar 1994 (G 1994 57)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 17. 5. 01 | — | G 2001 141 | Ingress, § 2 | geändert |
+| 2. | Änderung | 5. 10. 06 | — | G 2006 259 | § 4 | geändert |

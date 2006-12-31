@@ -3,7 +3,7 @@ canton: "LU"
 nr: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 link: "https://srl.lu.ch/app/de/texts_of_law/890a"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2002-11-05"
 in_force_since: "2006-01-01"
@@ -44,17 +44,9 @@ source_format: "pdf"
 
 ## Der Kanton ist in fünf Arbeitsvermittlungsregionen eingeteilt:
 
-## a. Arbeitsvermittlungsregion I: bestehend aus der Gemeinde Luzern, ohne Stellensuchende, deren Familienname mit dem Buchstaben A, B oder C beginnt 7 
+## a. Arbeitsvermittlungsregion bestehend aus der Gemeinde Luzern I: 7 
 
-## b. Arbeitsvermittlungsregion II a: bestehend aus den Gemeinden Aesch, Altwis, Ballwil, Emmen, Ermensee, Eschenbach, Gelfingen, Hämikon, Herlisberg, Hitzkirch, Hochdorf, Hohenrain, Inwil, Lieli, Littau, Mosen, Müswangen, Rain,
-
-## Retschwil, Römerswil, Rothenburg, Schongau, Sulz
-
-## c. Arbeitsvermittlungsregion II b: bestehend aus den Gemeinden Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kriens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis; zusätzlich Stellensuchende aus der Gemeinde Luzern, deren Familienname mit dem Buchstaben A, B oder C beginnt 7 
-
-## d. Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Altishofen, Beromünster, Buchs, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Gunzwil, Hildisrieden, Knutwil, Kottwil, Kulmerau, Langnau, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Richenthal, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Schwarzenbach, Sempach, Sursee, Triengen, Uffikon, Wauwil, Wilihof, Wikon, Winikon
-
-## e. Arbeitsvermittlungsregion IV: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau-Land, Willisau-Stadt, Zell
+## b. Arbeitsvermittlungsregion bestehend aus den Gemeinden II a: Aesch, Altwis, Ballwil, Emmen, Ermensee, Eschenbach, Gelfingen, Hämikon, Hitzkirch, Hochdorf, Hohenrain, Inwil, Littau, Mosen, Müswangen, Rain, Retschwil, Römerswil, Rothenburg, Schongau, Sulz 7a c. Arbeitsvermittlungsregion bestehend aus den Gemeinden II b: Adligenswil, Buchrain, Dierikon, Ebikon, Gisikon, Greppen, Honau, Horw, Kiens, Meggen, Meierskappel, Root, Udligenswil, Vitznau, Weggis 7 d. Arbeitsvermittlungsregion bestehend aus den Gemeinden III: Altishofen, Beromünster, Büron, Dagmersellen, Ebersecken, Egolzwil, Eich, Ettiswil, Geuensee, Gunzwil, Hildisrieden, Knutwil, Mauensee, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon, Winikon 7b e. Arbeitsvermittlungsregion bestehend aus den Gemeinden IV: Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt, Fischbach, Flühli, Gettnau, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Marbach, Menznau, Ohmstal, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Wolhusen, Willisau 7b
 
 ### § 3 Regionale Arbeitsvermittlungszentren <a id="art-3"></a>
 

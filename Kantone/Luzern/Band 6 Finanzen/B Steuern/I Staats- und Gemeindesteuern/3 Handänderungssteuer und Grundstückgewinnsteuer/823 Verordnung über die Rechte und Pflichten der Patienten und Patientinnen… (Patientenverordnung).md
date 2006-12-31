@@ -4,7 +4,7 @@ nr: "823"
 title: "Verordnung über die Rechte und Pflichten der Patienten und Patientinnen der kantonalen Spitäler"
 short: "Patientenverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/11139"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -50,7 +50,7 @@ source_format: "pdf"
 
 ### 2 Hat der Patient oder die Patientin keine Personen bezeichnet oder ist er oder sie nicht urteilsfähig, gelten als Angehörige
 
-## a. der Ehegatte oder die Ehegattin, wenn sie im gleichen Haushalt leben,
+## a. der Ehegatte oder die Ehegattin sowie der eingetragene Partner oder die eingetragene Partnerin, wenn sie im gleichen Haushalt leben, 2a 
 
 ## b. die mit ihm oder ihr in fester Partnerschaft lebende Person,
 
@@ -158,7 +158,9 @@ source_format: "pdf"
 
 #### § 14 Grundsätze <a id="art-14"></a>
 
-## Der Patient und die Patientin haben Anspruch auf Untersuchung, Behandlung und Pflege nach den anerkannten Grundsätzen der ärztlichen Wissenschaft, der Spitalpflege, der Humanität und der Wirtschaftlichkeit.
+## Der Patient und die Patientin haben Anspruch auf Untersuchung, Behandlung und Pflege nach den anerkannten Grundsätzen der ärztlichen Wissenschaft, der Spitalpflege, der Humanität und der
+
+## Wirtschaftlichkeit.
 
 ### § 15 Mitwirkungspflicht <a id="art-15"></a>
 
@@ -190,7 +192,9 @@ source_format: "pdf"
 
 ## d. die Folgen, wenn der Patient oder die Patientin Massnahmen gemäss den Unterabsätzen b und c ablehnt.
 
-### 2 Der Patient oder die Patientin ist in geeigneter und verständlicher Form sowie mit der gebotenen Sorgfalt aufzuklären. Klären Arzt oder Ärztin mündlich auf, haben sie darüber einen Vermerk in der Krankengeschichte zu machen.
+### 2 Der Patient oder die Patientin ist in geeigneter und verständlicher Form sowie mit der gebotenen Sorgfalt aufzuklären. Klären Arzt oder Ärztin mündlich auf, haben sie darüber einen Vermerk in der
+
+## Krankengeschichte zu machen.
 
 ### 3 Die Aufklärung kann eingeschränkt werden, wenn sie geeignet ist, den Patienten oder die Patientin übermässig zu belasten oder den Krankheitsverlauf ungünstig zu beeinflussen. Besteht der Patient oder die Patientin ausdrücklich auf einer umfassenden Aufklärung, ist sie zu erteilen.
 
@@ -224,9 +228,7 @@ source_format: "pdf"
 
 ### 1 Dritten darf Einsicht in die Behandlungsunterlagen nur mit dem Einverständnis des Patienten oder der Patientin gegeben werden. Dasselbe gilt für Auskünfte an Dritte. Das Einverständnis für Einsicht in die Behandlungsunterlagen und für Auskünfte an die nächsten Angehörigen bei urteilsunfähigen Patienten und Patientinnen wird vermutet.
 
-### 2 Vorbehalten bleiben besondere Bestimmungen über Melde- und Herausgabepflichten oder -befugnisse
-
-## sowie die Befreiung vom Berufs- oder Amtsgeheimnis durch die zuständige Behörde.
+### 2 Vorbehalten bleiben besondere Bestimmungen über Melde- und Herausgabepflichten oder -befugnisse sowie die Befreiung vom Berufs- oder Amtsgeheimnis durch die zuständige Behörde.
 
 ### 3 Ist der Patient oder die Patientin unmündig oder entmündigt, steht das Recht auf Einsicht und Auskunft auch dem gesetzlichen Vertreter zu, soweit der urteilsfähige Patient oder die urteilsfähige Patientin nicht vorgängig widerspricht.
 
@@ -254,11 +256,9 @@ source_format: "pdf"
 
 ### 3 Verweigert der gesetzliche Vertreter oder die gesetzliche Vertreterin die Zustimmung, ist diejenige der Vormundschaftsbehörde notwendig. In dringenden Fällen entscheidet der zuständige Arzt oder die zuständige Ärztin, ob die Verweigerung der Zustimmung missbräuchlich ist und nicht beachtet werden muss.
 
-### 4 Hat der nicht urteilsfähige Patient oder die nicht urteilsfähige Patientin keinen gesetzlichen Vertreter oder keine gesetzliche Vertreterin, entscheiden Arzt oder Ärztin nach pflichtgemässem Ermessen. Sie berücksichtigen dabei die objektiven Interessen und den mutmasslichen Willen des Patienten oder der
+### 4 Hat der nicht urteilsfähige Patient oder die nicht urteilsfähige Patientin keinen gesetzlichen Vertreter oder keine gesetzliche Vertreterin, entscheiden Arzt oder Ärztin nach pflichtgemässem Ermessen. Sie berücksichtigen dabei die objektiven Interessen und den mutmasslichen Willen des Patienten oder der Patientin. Vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen soll wenn möglich mit den nächsten Angehörigen des Patienten oder der Patientin Rücksprache genommen werden.
 
-## Patientin. Vor grösseren oder mit erheblichen Risiken verbundenen Eingriffen soll wenn möglich mit den nächsten Angehörigen des Patienten oder der Patientin Rücksprache genommen werden.
-
-### § 23 Benachrichtigung der Vormundschaftsbehörde <a id="art-23"></a>
+#### § 23 Benachrichtigung der Vormundschaftsbehörde <a id="art-23"></a>
 
 ## Die zuständige ärztliche Person benachrichtigt die Vormundschaftsbehörde, wenn die Interessen des Patienten oder der Patientin vormundschaftliche Massnahmen nahelegen.
 
@@ -288,7 +288,9 @@ source_format: "pdf"
 
 #### § 26 Krankengeschichte <a id="art-26"></a>
 
-## Die behandelnden Ärzte und Ärztinnen führen über jeden Patienten und jede Patientin eine Krankengeschichte.
+## Die behandelnden Ärzte und Ärztinnen führen über jeden Patienten und jede Patientin eine
+
+## Krankengeschichte.
 
 ### § 27 Aufbewahrungspflicht <a id="art-27"></a>
 
@@ -421,3 +423,53 @@ source_format: "pdf"
 ## Der Schultheiss: Huber
 
 ## Der Staatsschreiber: Baumeler
+
+\* G 1993 409. Fassung des Titels gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+1 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456), wurde in den §§ 2, 4, 5, 8–10, 29 und 35–37 die Bezeichnung «Heilanstalt» durch «Spital» ersetzt.
+
+2a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+3 SRL Nr. 824
+
+4 SRL Nr. 824a
+
+5 Gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456), wurden in den §§ 5, 28 und 37 die Bezeichnungen «Verwaltungsdirektion» und «Verwaltungsdirektor oder Verwaltungsdirektorin» durch «Spital- oder Verwaltungsdirektion» ersetzt.
+
+6 SR 210
+
+7 SR 220
+
+8 SRL Nr. 823a
+
+9 SRL Nr. 305
+
+10 SRL Nr. 200
+
+11 SRL Nr. 209
+
+12 SR 818.101
+
+13 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+14 Gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde in den §§ 10, 13, 16, 18 und 37 die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+
+15 SRL Nr. 200
+
+16 SRL Nr. 209
+
+17 SR 818.101
+
+18 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+19 SRL Nr. 820 Tabelle der Änderungen der Verordnung über die Rechte und Pflichten der Patienten und Patientinnen der kantonalen Spitäler (Patientenverordnung) vom 16. November 1993 (G 1993 409)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Spitalverordnung, | 26. 10. 04 | — | G 2004 456 | Titel, §§ 2, 4, 5, 8–10, 12, | geändert |
+| Änderung | 28, 29, 35–37 |
+| 2. | Änderung | 1. 12. 06 | — | G 2006 377 | § 3 | geändert |

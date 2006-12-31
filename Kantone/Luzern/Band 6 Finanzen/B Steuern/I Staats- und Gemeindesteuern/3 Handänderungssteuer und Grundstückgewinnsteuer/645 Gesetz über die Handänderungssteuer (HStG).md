@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -49,7 +49,7 @@ source_format: "pdf"
 
 ### 1. der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes 4 und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen 5 , des Gesetzes betreffend Güterzusammenlegungen und Siedlungen 6 und des Forstgesetzes 7 , 8 
 
-### 2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird,
+### 2. Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, 8a 
 
 ### 3. der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, 9 
 
@@ -109,15 +109,13 @@ source_format: "pdf"
 
 ## III. Steuerveranlagung
 
-§ 10 13          Veranlagung und Delegation
+§ 10 13                      Veranlagung und Delegation
 
 ### 1 Die Handänderungssteuer veranlagt der Gemeinderat jener Gemeinde, in der das Grundstück liegt.
 
 ### 2 Bilden Grundstücke, die in verschiedenen Gemeinden liegen, Gegenstand einer Handänderung, sind Veranlagung und Bezug der Steuer von der Veranlagungsbehörde jener Gemeinde vorzunehmen, in welcher der wertmässig grössere Teil liegt. Der Steuerertrag wird im Verhältnis der auf die einzelnen Grundstücke entfallenden Steuern verteilt. Die Verteilung des Steuerertrags kann von den übrigen Gemeinden innert 30 Tagen mittels Einsprache angefochten werden.
 
-### 3 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine
-
-## Verwaltungsstelle bezeichnen.
+### 3 Der Gemeinderat kann zur Erfüllung von Aufgaben, die den Gemeinden übertragen werden, eine Verwaltungsstelle bezeichnen.
 
 ### 4 Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 
@@ -139,13 +137,13 @@ Revision
 
 ## Für die Revision sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
-§ 12a 16     Berichtigung von Rechnungsfehlern und Schreibversehen
+§ 12a 16                 Berichtigung von Rechnungsfehlern und Schreibversehen
 
 ### 1 Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren nach der Eröffnung auf Antrag oder von Amtes wegen von der Behörde berichtigt werden, der sie unterlaufen sind.
 
 ### 2 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie gegen den Entscheid ergriffen werden.
 
-§ 12b 17    Nachsteuer
+§ 12b 17          Nachsteuer
 
 ### 1 Für die Nachsteuer sind die Bestimmungen des Steuergesetzes anzuwenden. Zuständig ist die Veranlagungsbehörde.
 
@@ -201,13 +199,13 @@ Steuerstrafrecht
 
 ### 3 Nach Ablauf der Einsprachefrist ist der Steuerbetrag nach einem vom Regierungsrat festzusetzenden Zinssatz zu verzinsen. Einsprache und Verwaltungsgerichtsbeschwerde hemmen den Zinsenlauf nicht. 24 
 
-§ 19a 25   Pfandrecht
+§ 19a 25         Pfandrecht
 
 ### 1 Für die Steuerforderung besteht ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht für die Dauer von zwei Jahren seit Fälligkeit.
 
 ### 2 Wer ein konkretes Kaufinteresse an einem Grundstück nachweist, kann von der Veranlagungsbehörde Auskunft über den Bestand und die mutmassliche Höhe der auf dem Grundstück haftenden Pfandrechte für Handänderungssteuerforderungen verlangen.
 
-§ 20 26      Verjährung
+§ 20 26            Verjährung
 
 ### 1 Die Steuerforderung verjährt fünf Jahre nach ihrer rechtskräftigen Veranlagung.
 
@@ -215,15 +213,13 @@ Steuerstrafrecht
 
 ### 3 Die Verjährung tritt in jedem Fall zehn Jahre, nachdem die Steuer rechtskräftig festgesetzt worden ist, ein.
 
-§ 21 27      Zahlungserleichterungen und Erlass
+§ 21 27            Zahlungserleichterungen und Erlass
 
 ### 1 Für Zahlungserleichterungen und Erlass sind die Bestimmungen des Steuergesetzes sinngemäss anzuwenden.
 
 ### 2 Gesuche um Zahlungserleichterungen oder Erlass sind beim Gemeinderat einzureichen. Er entscheidet endgültig über die Gewährung von Zahlungserleichterungen.
 
-### 3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat
-
-## festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
+### 3 Der Gemeinderat kann für den Gemeinde- und den Staatsanteil bis zu einem vom Regierungsrat festgesetzten Betrag teilweisen oder vollen Erlass gewähren. Der Regierungsrat regelt auch die Zuständigkeit in den übrigen Fällen.
 
 ## VII. Aufteilung des Steuerertrags
 
@@ -249,11 +245,13 @@ Steuerstrafrecht
 
 ## VIII. Aufsicht
 
-§ 26 29      Aufsicht über den Vollzug
+§ 26 29            Aufsicht über den Vollzug
 
 ### 1 Die kantonale Steuerverwaltung leitet den Vollzug dieses Gesetzes und übt die unmittelbare Aufsicht über das Handänderungssteuerwesen aus.
 
-### 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
+### 2 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren
+
+## Austausch mit den Gemeinden und den Steuerpflichtigen und bestimmt die Steuerformulare.
 
 ### 3 Sie kann für die Veranlagungsbehörde verbindliche Vorbescheide erlassen. Die Veranlagungsbehörde ist in der Regel vorher anzuhören.
 
@@ -285,11 +283,13 @@ Steuerstrafrecht
 
 ## b. § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni 1970 35 .
 
-§ 29a 36    Übergangsbestimmungen der Änderung vom 22. November 1999
+§ 29a 36                Übergangsbestimmungen der Änderung vom 22. November 1999
 
 ### 1 Die vor Inkrafttreten dieser Änderung erfolgten Handänderungen werden ohne Rücksicht auf den Zeitpunkt der Veranlagung nach dem bisherigen Recht besteuert. Stichtag ist der Tag der Anmeldung beim Grundbuch oder der Tag des jeweiligen Vertragsabschlusses, sofern kein Grundbucheintrag erfolgt. Für das Verfahren gelten die neuen Bestimmungen.
 
-### 2 Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
+### 2 Nachsteuern werden für Handänderungen, welche vor dem 1. Januar 2001 erfolgen, nach altem Recht
+
+## festgesetzt. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 nach altem Recht noch nicht eingetreten ist.
 
 ### 3 Bussen nach § 14 werden für Handänderungen, die vor dem 1. Januar 2001 erfolgen, nach altem Recht ausgesprochen, sofern das neue Recht für die betroffene Person nicht milder ist. Für das Verfahren gilt neues Recht, ebenso für die Verjährung, wenn sie am 1. Januar 2001 noch nicht eingetreten ist.
 
@@ -304,3 +304,131 @@ Steuerstrafrecht
 ## Der Präsident: Kurt J. Stalder
 
 ## Der Staatsschreiber: Franz Schwegler
+
+\* G 1983 151
+
+1 GR 1982 905
+
+2 SR 210
+
+3 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 64).
+
+4 SRL Nr. 735
+
+5 SRL Nr. 920
+
+6 SRL Nr. 922
+
+7 SRL Nr. 945
+
+8 Fassung von Ziffer 1 gemäss Planungs- und Baugesetz vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97).
+
+8a Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+9 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+10 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+
+11 Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+12 SR 210
+
+13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+16 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+17 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+18 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+19 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+20 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+21 SRL Nr. 40
+
+22 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+
+29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+30 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
+
+31 G VIII 22 und Z II 669
+
+32 VII 397 und Z II 672
+
+33 SRL Nr. 225
+
+34 SRL Nr. 730
+
+35 G XVII 638
+
+36 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+37 Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendumsfrist lief am 31. August 1983 unbenützt ab. Tabelle der Änderungen des Gesetzes über die Handänderungssteuer vom 28. Juni 1983 (G 1983 151)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Finanzhaushalt- | 22. 6. 87 | K 1987 1038 | G 1987 205 | 23 | geändert |
+
+gesetz, Änderung
+
+| 2. | Schatzungsgesetz, 21. 6. 88 | K 1988 811 | G 1988 125 | § 7, 27 | geändert |
+|---|---|---|---|---|---|
+
+Änderung
+
+| 3. | Planungs- und | 7. 3. 89 | K 1989 376 | G 1989 97 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Baugesetz
+
+| 4. | Änderung | 23. 1. 95 | K 1995 209 | G 1995 64 | §§ 2, 14, 15 | geändert |
+|---|---|---|---|---|---|---|
+
+### § 15a <a id="art-15a"></a>
+
+eingefügt
+
+| 5. | Grundbuch- | 14. 6. 99 | K 1999 1537 | G 1999 245 | § 19 | geändert |
+|---|---|---|---|---|---|---|
+| Gesetz, | § 19a | eingefügt |
+
+Änderung
+
+| 6. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | §§ 15–17 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 3, 10, 12–14, | geändert |
+
+18–21, 26 §§ 12a, 12b, 29a eingefügt
+
+| 7. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | § 23 | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Finanzausgleich
+
+| 8. | Steuergesetz, | 13. 9. 04 | K 2004 2397 | G 2004 513 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Änderung
+
+| 9. | Steuergesetz, | 11. 9. 06 | K 2006 2181 | G 2007 9 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Änderung

@@ -4,7 +4,7 @@ nr: "131"
 title: "Verordnung über die Luzerner Pensionskasse"
 short: "VoLUPK"
 link: "https://srl.lu.ch/app/de/texts_of_law/131"
-version_date: "2006-08-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1999-05-11"
 in_force_since: "2006-08-01"
@@ -27,7 +27,7 @@ source_format: "pdf"
 
 ### § 1 Begriffe <a id="art-1"></a>
 
-## Die folgenden Begriffe bedeuten:
+### 1 Die folgenden Begriffe bedeuten:
 
 ## a. Kasse Luzerner Pensionskasse
 
@@ -67,7 +67,9 @@ source_format: "pdf"
 
 ## q. IVG Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959 7 <sup>,</sup>3
 
-### § 2 Anschlussvertrag <a id="art-2"></a>
+### 2 Personen, die in einer eingetragenen Partnerschaft gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 7a leben, haben die gleichen Rechte und Pflichten wie Ehegatten. Begriffe wie Ehe, Ehegatten, Witwe und Witwer oder verheiratet gelten für die eingetragene Partnerschaft sinngemäss. 7b 
+
+#### § 2 Anschlussvertrag <a id="art-2"></a>
 
 ### 1 Der Arbeitgeber gemäss § 1 Untersatz c schliesst sich durch einen Anschlussvertrag mit Wirkung für sein gesamtes Personal der Kasse an. In Ausnahmefällen können im Anschlussvertrag
 
@@ -115,9 +117,7 @@ source_format: "pdf"
 
 ### 1 Das Mitglied kann die Risikoversicherung nach der Beendigung der obligatorischen Versicherung durch einen Vertrag mit der Kasse für längstens fünf Jahre weiterführen.
 
-### 2 Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss
-
-## Anwendung. Es gelten folgende Abweichungen:
+### 2 Die Bestimmungen dieser Verordnung finden auf die freiwillige Risikoversicherung sinngemäss Anwendung. Es gelten folgende Abweichungen:
 
 ## a. Das Altersguthaben bleibt bei der Kasse und wird verzinst. Es erfolgen keine Altersgutschriften.
 
@@ -151,13 +151,15 @@ source_format: "pdf"
 
 #### § 8 Anrechenbarer Jahresverdienst <a id="art-8"></a>
 
-### 1 Der anrechenbare Jahresverdienst ist der massgebende Lohn nach dem AHVG, vermindert um Lohnbestandteile, die nur gelegentlich anfallen. Er entspricht höchstens dem Lohn des Maximums der obersten Lohnklasse der Besoldungsordnung für das Staatspersonal. Bei Arbeitsverhältnissen unter 12 Monaten gilt die entsprechende Jahresbesoldung für eine ganzjährige Beschäftigung als anrechenbarer Jahresverdienst. Vorbehalten bleibt § 22 Absatz 2 der Chefärzteverordnung vom 18. Oktober 2005 17 . 18 
+### 1 Der anrechenbare Jahresverdienst ist der massgebende Lohn gemäss AHVG, vermindert um Lohnbestandteile, die nur gelegentlich anfallen. Der Vorstand umschreibt die nur gelegentlich anfallenden Lohnbestandteile in einer Weisung. 17 
 
-### 2 Die Kasse setzt den anrechenbaren Jahresverdienst aufgrund der Arbeitgebermeldung für ein Kalenderjahr zum Voraus fest. Änderungen der versicherten Besoldung werden grundsätzlich nur auf Beginn eines Kalenderjahres vorgenommen. Verändert sich der massgebende Lohn jedoch für die Zeitdauer von mindestens sechs Monaten oder wird ein Dienstverhältnis zu einem Arbeitgeber begründet oder beendet, wird der anrechenbare Jahresverdienst während des Kalenderjahres neu festgesetzt. Die Kasse kann mit angeschlossenen Arbeitgebern abweichende Regelungen vereinbaren. 19 
+### 2 Der anrechenbare Jahresverdienst entspricht höchstens dem maximalen Lohn gemäss Besoldungsordnung für das Staatspersonal. Bei Arbeitsverhältnissen von unter zwölf Monaten Dauer gilt die entsprechende Jahresbesoldung als anrechenbarer Jahresverdienst. Vorbehalten bleibt § 22 Absatz 2 der Chefärzteverordnung vom 18. Oktober 2005 18 . 18a 
 
-### 3 Fehlen genügende Anhaltspunkte über die Höhe des zukünftigen anrechenbaren Jahresverdienstes, entscheidet die Verwaltung nach Ermessen. Sie kann den Jahresverdienst pauschal nach dem Durchschnittsverdienst der jeweiligen Berufsgruppe festsetzen.
+### 3 Die Kasse setzt den anrechenbaren Jahresverdienst aufgrund der Arbeitgebermeldung für ein Kalenderjahr zum Voraus fest. Änderungen der versicherten Besoldung werden grundsätzlich nur auf Beginn eines Kalenderjahres vorgenommen. Verändert sich der massgebende Lohn jedoch für die Zeitdauer von mindestens sechs Monaten oder wird ein Dienstverhältnis zu einem Arbeitgeber begründet oder beendet, wird der anrechenbare Jahresverdienst während des Kalenderjahres neu festgesetzt. Die Kasse kann mit angeschlossenen Arbeitgebern abweichende Regelungen vereinbaren. 19 <sup>,</sup>17 
 
-### 4 Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn der Verordnung erworben wurde, kann nicht versichert werden.
+### 4 Fehlen genügende Anhaltspunkte über die Höhe des zukünftigen anrechenbaren Jahresverdienstes, entscheidet die Verwaltung nach Ermessen. Sie kann den Jahresverdienst pauschal nach dem Durchschnittsverdienst der jeweiligen Berufsgruppe festsetzen. 17 
+
+### 5 Erwerbseinkommen, das nicht bei einem Arbeitgeber im Sinn der Verordnung erworben wurde, kann nicht versichert werden. 17 
 
 #### § 9 Auskunfts- und Meldepflicht <a id="art-9"></a>
 
@@ -169,11 +171,11 @@ source_format: "pdf"
 
 ### 4 Die Kasse informiert die Mitglieder jährlich nach den bundesrechtlichen Vorschriften, insbesondere über die im Versicherungsfall zu erwartenden Leistungen. 21 
 
-§ 10 22         Geltung des eidgenössischen Sozialversicherungsrechts
+§ 10 22        Geltung des eidgenössischen Sozialversicherungsrechts
 
 ## Die zwingenden Bestimmungen des Bundesrechts gehen dieser Verordnung vor. Die Kasse weist die BVG- Mindestleistungen in einer Schattenrechnung aus. Die übrigen bundesrechtlichen Bestimmungen werden angewendet, soweit diese Verordnung keine eigenen Vorschriften enthält.
 
-§ 11 23         Entscheide der Organe der AHV/IV
+§ 11 23        Entscheide der Organe der AHV/IV
 
 ### 1 Die zuständigen Organe der Alters-, Hinterbliebenen- und Invalidenversicherung (AHV/IV) stellen der Kasse die Entscheide zu, welche die Hinterlassenen- oder Invalidenleistungen der ihnen gemeldeten Anspruchsberechtigten betreffen. Diese sind unter den im Bundesrecht geregelten Voraussetzungen für die Kasse verbindlich.
 
@@ -201,15 +203,15 @@ source_format: "pdf"
 
 #### § 14 Maximalbetrag zur Verfügung des Mitglieds <a id="art-14"></a>
 
-## Das Mitglied kann für die Kapitalabfindung gemäss § 15 und für die Finanzierung der AHV-Ersatzrente gemäss § 25 zusammen höchstens 50 Prozent seines für die Altersrentenberechnung massgebenden Altersguthabens, abzüglich 50 Prozent des Vorbezugs für Wohneigentum, verwenden.
+## Das Mitglied kann für die Kapitalabfindung gemäss § 15 und für die Finanzierung der AHV-Ersatzrente
+
+## gemäss § 25 zusammen höchstens 50 Prozent seines für die Altersrentenberechnung massgebenden Altersguthabens, abzüglich 50 Prozent des Vorbezugs für Wohneigentum, verwenden.
 
 ### § 15 Kapitalabfindung auf Gesuch des Mitglieds <a id="art-15"></a>
 
 ### 1 Das Mitglied kann verlangen, dass ihm ein Teil seiner Altersleistung in der Form einer Kapitalabfindung ausgerichtet wird.
 
-### 2 Das Mitglied darf höchstens soviel Kapitalabfindung beziehen, dass der Abzug gemäss Absatz 3 zusammen
-
-## mit jenem für die Finanzierung der AHV-Ersatzrente gemäss § 25 Absatz 2 den Maximalbetrag gemäss § 14 nicht übersteigt.
+### 2 Das Mitglied darf höchstens soviel Kapitalabfindung beziehen, dass der Abzug gemäss Absatz 3 zusammen mit jenem für die Finanzierung der AHV-Ersatzrente gemäss § 25 Absatz 2 den Maximalbetrag gemäss § 14 nicht übersteigt.
 
 ### 3 Der Betrag der Kapitalabfindung wird vom Altersguthaben in Abzug gebracht.
 
@@ -239,15 +241,13 @@ source_format: "pdf"
 
 ## Der Leistungsanspruch kann vor der Fälligkeit weder abgetreten noch verpfändet werden. Die §§ 41 und 42 bleiben vorbehalten.
 
-§ 20 25         Anpassung an die Preisentwicklung
+§ 20 25        Anpassung an die Preisentwicklung
 
 ## Die Renten werden im Rahmen der finanziellen Möglichkeiten der Kasse periodisch der Preisentwicklung angepasst. Der Vorstand prüft die Anpassungsmöglichkeiten jährlich und fällt den Entscheid.
 
-§ 20a 26       Massnahmen bei Unterdeckung
+§ 20a 26      Massnahmen bei Unterdeckung
 
-### 1 Die Kasse kann die Auszahlung des Vorbezugs für Wohneigentumsförderung während der Dauer einer
-
-## Unterdeckung zeitlich und betragsmässig einschränken oder ganz verweigern, wenn der Vorbezug der Rückzahlung von Hypothekardarlehen dient.
+### 1 Die Kasse kann die Auszahlung des Vorbezugs für Wohneigentumsförderung während der Dauer einer Unterdeckung zeitlich und betragsmässig einschränken oder ganz verweigern, wenn der Vorbezug der Rückzahlung von Hypothekardarlehen dient.
 
 ### 2 Solange die Kasse die Altersguthaben zu einem Zinssatz verzinst, der den Mindestzinssatz gemäss Artikel
 
@@ -261,21 +261,21 @@ source_format: "pdf"
 
 ### 1 Dem Mitglied werden für jedes Kalenderjahr, während dem Beiträge für die Altersleistungen entrichtet werden, folgende Altersgutschriften gutgeschrieben:
 
-Massgebendes Alter                   Prozente der versicherten Besoldung
+Massgebendes Alter                      Prozente der versicherten Besoldung
 
-## 25–29 10%
+## 25–29 10,7%
 
-## 30–32 12%
+## 30–32 12,8%
 
-## 33–41 14%
+## 33–41 14,9%
 
-## 42–44 18%
+## 42–44 19,2%
 
-## 45–59 19%
+## 45–59 20,2%
 
-## 60–62 17%
+## 60–62 18,1%
 
-## 63–65 10%
+## 63–65 10,7% 26a
 
 ### 2 Werden die Beiträge nicht während eines ganzen Kalenderjahres entrichtet, werden die Altersgutschriften anteilsmässig gutgeschrieben.
 
@@ -331,9 +331,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 1 Das Mitglied, das eine Altersrente der Kasse bezieht, hat bis zum Rentenalter Anspruch auf eine AHV- Ersatzrente in der Höhe von höchstens 80 Prozent der maximalen, vollen, ungekürzten AHV-Altersrente. Die AHV-Ersatzrente wird auf Gesuch ab Beginn der Altersrente ausgerichtet und bleibt bis zum vollendeten 62. Lebensjahr unverändert. 29 
 
-### 2 Das Mitglied trägt die Kosten der vor dem Rentenalter bezogenen AHV-Ersatzrenten in der Form einer
-
-## dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die Kasse zieht die Kosten der kapitalisierten AHV-Ersatzrenten, die bis zum Rentenalter bezogen werden können, vom Altersguthaben ab.
+### 2 Das Mitglied trägt die Kosten der vor dem Rentenalter bezogenen AHV-Ersatzrenten in der Form einer dauernden Kürzung der Alters- und der Hinterlassenenleistungen. Die Kasse zieht die Kosten der kapitalisierten AHV-Ersatzrenten, die bis zum Rentenalter bezogen werden können, vom Altersguthaben ab.
 
 ### 3 Das Mitglied darf vor dem Rentenalter höchstens so viel AHV-Ersatzrente beziehen, dass der Abzug gemäss Absatz 2 zusammen mit jenem für die Kapitalabfindung gemäss § 15 Absatz 3 den dem Mitglied zur Verfügung stehenden Maximalbetrag gemäss § 14 nicht übersteigt.
 
@@ -385,11 +383,13 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 5 Hat die verwitwete Person keinen Rentenanspruch gemäss Absatz 1 oder 2, wird ihr eine einmalige Abfindung in der Höhe von drei Jahresrenten gemäss Absatz 3 ausgerichtet. Beim Tod eines aktiven Mitglieds entspricht die Abfindung mindestens dem Todesfallkapital gemäss § 31. 31 
 
-§ 28a 32       Partnerrente
+§ 28a 32      Partnerrente
 
 ### 1 Die überlebende Lebenspartnerin oder der überlebende Lebenspartner des verstorbenen Mitglieds hat Anspruch auf eine Rente gemäss § 28 Absatz 3, wenn diese Person folgende Voraussetzungen gemeinsam erfüllt:
 
-## a. Sie hat mit dem verstorbenen Mitglied mindestens ein gemeinsames Kind mit Anspruch auf Waisenrente.
+## a. Sie hat mit dem verstorbenen Mitglied mindestens ein gemeinsames Kind mit Anspruch auf
+
+## Waisenrente.
 
 ## b. Sie und das Mitglied waren nicht verwandt und beim Tod des Mitglieds unverheiratet.
 
@@ -427,7 +427,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 4 Die Pflegekinder des Mitglieds haben den gleichen Anspruch, sofern das Mitglied für ihren Unterhalt aufkommen musste.
 
-§ 31 34         Todesfallkapital
+§ 31 34        Todesfallkapital
 
 ### 1 Die Kasse richtet ein Todesfallkapital in der Höhe von 25 Prozent des Altersguthabens aus, wenn folgende Bedingungen gemeinsam erfüllt sind:
 
@@ -453,11 +453,11 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 4 Kein Anspruch auf das Todesfallkapital gemäss Absatz 2a–d besteht, wenn die begünstigte Person andere Ansprüche auf Witwen- oder Witwerrente aus beruflicher Vorsorge hat.
 
-§ 32 35         Sterbegeld
+§ 32 35        Sterbegeld
 
 ## Beim Tod eines pensionierten Mitglieds richtet die Kasse ein Sterbegeld von 5000 Franken aus. Teilpensionierte Mitglieder haben einen anteilmässigen Anspruch.
 
-§ 33 36         Verweigerung der Hinterlassenenleistungen
+§ 33 36        Verweigerung der Hinterlassenenleistungen
 
 ## Die Kasse kürzt oder verweigert die Hinterlassenenleistungen im gleichen Umfang wie die AHV, sofern die anspruchsberechtigte Person den Tod des Mitglieds vorsätzlich oder in vorsätzlicher Ausübung eines Verbrechens oder Vergehens herbeigeführt hat.
 
@@ -501,7 +501,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ## Das Altersguthaben des Mitglieds, das eine Teilinvalidenrente bezieht, wird in zwei Teile geteilt. Der eine Teil des Altersguthabens entspricht anteilsmässig der Rentenberechtigung. Er wird (für den Fall der Wiedererlangung der Erwerbsfähigkeit) wie für ein vollinvalides Mitglied weitergeführt. Der andere Teil ist dem Altersguthaben eines voll erwerbstätigen Mitglieds gleichgestellt.
 
-§ 38 42         Kürzung oder Verweigerung der Invalidenrente
+§ 38 42        Kürzung oder Verweigerung der Invalidenrente
 
 ### 1 Die Kasse kürzt oder verweigert die Invalidenleistungen im gleichen Umfang wie die Invalidenversicherung, sofern die anspruchsberechtigte Person
 
@@ -561,7 +561,9 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ## c. Zahlung zur Deckung scheidungsrechtlicher Ansprüche.
 
-### 2 Die freizügigkeitsähnlichen Leistungen richten sich nach dem Bundesrecht, insbesondere die Sicherstellung des Vorsorgezwecks, die Rückzahlung und die Besteuerung.
+### 2 Die freizügigkeitsähnlichen Leistungen richten sich nach dem Bundesrecht, insbesondere die Sicherstellung
+
+## des Vorsorgezwecks, die Rückzahlung und die Besteuerung.
 
 ### 3 Bei einem Vorbezug im Rahmen der Wohneigentumsförderung oder bei der Übertragung von Mitteln infolge Ehescheidung wird das Altersguthaben (und anteilmässig das Altersguthaben gemäss BVG) um den überwiesenen Betrag herabgesetzt. Bei der Berechnung des Mindestbetrages gemäss Artikel 17 FZG (§ 39 Abs. 3a) wird der ausbezahlte Betrag wie eine negative Eintrittsleistung behandelt. 47 
 
@@ -591,17 +593,15 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 1 Die Kasse erhebt für die Risikoleistungen und für die Altersleistungen folgende Beiträge:
 
-| Massgebendes | Beiträge Mitglied | Beiträge Arbeitgeber |
+| Massgebendes | Beiträge Mitglied | Beiträge |
 |---|---|---|
-| Alter | Risiko | Alter | total |
-| 18–24 | 1% | – | 1% | 2% |
-| 25–29 | 2% | 5% | 7% | 7% |
-| 30–32 | 2% | 6% | 8% | 8% |
-| 33–41 | 2% | 7% | 9% | 9% |
-| 42–44 | 2% | 7% | 9% | 11% |
-| 45–59 | 2% | 7% | 9% | 12% |
-| 60–62 | 2% | 7% | 9% | 10% |
-| 63–65 | 2% | 5% | 7% | 7% |
+| Alter | Risiko | Alter | total | Arbeitgeber |
+
+## 18–24 1,00% – 1,00% 2,00% 25–29 2,00% 5,35% 7,35% 7,35% 30–32 2,00% 6,40% 8,40% 8,40% 33–41 2,00% 7,45% 9,45% 9,45% 42–44 2,00% 7,45% 9,45% 11,75% 45–59 2,00% 7,45% 9,45% 12,75%
+
+## 60–62 2,00% 7,45% 9,45% 10,65%
+
+## 63–65 2,00% 5,35% 7,35% 7,35% 48a
 
 ### 2 Der Arbeitgeber schuldet der Kasse die gesamten Beiträge. Er zieht den Anteil des Mitglieds bei der Lohnzahlung ab.
 
@@ -609,11 +609,9 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 1 Die Arbeitgeber bezahlen die Kosten der nach dem Rentenalter bezogenen AHV-Ersatzrenten gemäss § 26 Absätze 1–4.
 
-### 2 Die Kasse führt über die nach dem Rentenalter bezogenen AHV-Ersatzrenten eine Sonderrechnung. Sie bestimmt jährlich die von den Arbeitgebern zu tragenden Kosten aufgrund der durchschnittlichen
+### 2 Die Kasse führt über die nach dem Rentenalter bezogenen AHV-Ersatzrenten eine Sonderrechnung. Sie bestimmt jährlich die von den Arbeitgebern zu tragenden Kosten aufgrund der durchschnittlichen Aufwendungen und setzt die Beiträge in Prozenten der versicherten Besoldungen fest.
 
-## Aufwendungen und setzt die Beiträge in Prozenten der versicherten Besoldungen fest.
-
-### § 45 Eintrittsleistungen <a id="art-45"></a>
+#### § 45 Eintrittsleistungen <a id="art-45"></a>
 
 ### 1 Das Mitglied ist verpflichtet, der Kasse die Freizügigkeitsleistungen anderer Vorsorgeeinrichtungen zu übertragen.
 
@@ -703,7 +701,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ## Die Kasse informiert die Mitglieder über den Entscheid des Regierungsrates.
 
-§ 50 52        Zusammensetzung
+§ 50 52       Zusammensetzung
 
 ### 1 Der Vorstand besteht aus 13 Personen.
 
@@ -745,7 +743,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 3. Mitgliederversammlung
 
-§ 54 55         Aufgaben
+§ 54 55        Aufgaben
 
 ## Die Mitgliederversammlung hat folgende Aufgaben:
 
@@ -755,13 +753,15 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ## c. Antragstellung zuhanden des Vorstandes.
 
-§ 55 56         Mitgliederversammlung
+§ 55 56        Mitgliederversammlung
 
 ### 1 Die Mitgliederversammlung wird einberufen für Wahlen oder bei Änderungen der Verordnung gemäss § 54 Unterabsatz b.
 
-### 2 Die Mitgliederversammlung findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der Mitglieder statt.
+### 2 Die Mitgliederversammlung findet auf Beschluss des Vorstandes oder auf Verlangen von 5 Prozent der
 
-#### § 56 Einberufung und Durchführung <a id="art-56"></a>
+## Mitglieder statt.
+
+### § 56 Einberufung und Durchführung <a id="art-56"></a>
 
 ### 1 Die Mitgliederversammlung wird durch den Vorstand einberufen. Die Einladungen mit der Tagesordnung werden den Mitgliedern spätestens 20 Tage vor der Durchführung der Versammlung zugestellt. Ist eine Stellungnahme zu einer Änderung dieser Verordnung vorgesehen, wird der Entwurf der Einladung beigelegt.
 
@@ -777,7 +777,7 @@ Rücktrittsalter (Jahr)                    Umwandlungssatz
 
 ### 2 Die Kasse ist eine öffentlich-rechtliche Anstalt des Kantons Luzern mit eigener Rechtspersönlichkeit. Ihr Sitz ist Luzern.
 
-§ 58 57         Aufsichtsbehörden
+§ 58 57        Aufsichtsbehörden
 
 ## Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) übt gemäss dem Konkordat vom 19. April 2004 58 die Aufsicht im Sinne des BVG aus.
 
@@ -903,7 +903,7 @@ Fusion der Lehrerpensionskasse des Kantons Luzern und der Kantonalen Pensionskas
 
 ### 2 Das versicherte Einkommen aus der nichtschulischen Erwerbstätigkeit kann jedoch frankenmässig nicht erhöht werden.
 
-§ 72a 64       Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2005
+§ 72a 64      Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2005
 
 ### 1 Auf Invalidenrenten, die für einen Invaliditätsgrad von 40 oder mehr Prozent ausgerichtet werden, findet das neue Recht Anwendung. Sie werden gleich angepasst wie die Renten der eidgenössischen Invalidenversicherung. Ganze Invalidenrenten werden jedoch nur reduziert, wenn der Invaliditätsgrad unter 66,66 Prozent sinkt.
 
@@ -911,7 +911,7 @@ Fusion der Lehrerpensionskasse des Kantons Luzern und der Kantonalen Pensionskas
 
 ### 3 § 6 Absatz 3e findet auf die vor dem 1. Januar 2005 abgeschlossenen Versicherungsverträge keine Anwendung.
 
-§ 72b 65       Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2006
+§ 72b 65      Übergangsbestimmungen zu den Änderungen auf den 1. Januar 2006
 
 ### 1 Für die Mitglieder, die seit dem 31. Dezember 2005 ununterbrochen bei der Kasse versichert sind, gelten vom 1. Januar 2006 bis 31. Dezember 2007 die Umwandlungssätze für Altersrenten gemäss Anhang.
 
@@ -954,3 +954,187 @@ Massgebendes Alter                   Prozente der versicherten Besoldung
 ## Der Schultheiss: Kurt Meyer
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1999 2680 und G 1999 449; Abkürzung VoLUPK
+
+1 SRL Nr. 51
+
+2 Fassung des Ingresses gemäss Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82).
+
+3 Gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10), wurde ein neuer Unterabsatz f eingefügt. Die bisherigen Unterabsätze f–p wurden zu den Unterabsätzen g–q.
+
+4 SR 831.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+5 SR 831.42. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6 SR 831.10
+
+7 SR 831.20
+
+7a SR 211.231
+
+7b Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10).
+
+8 SR 831.441.1
+
+9 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+10 SRL Nr. 130
+
+11 Eingefügt durch Änderung vom 15. April 2003, in Kraft seit dem 1. Juli 2003 (G 2003 82).
+
+12 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+13 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+14 Fassung gemäss Änderung vom 14. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 349).
+
+15 Gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545), wurden die Unterabsätze c und d neu gefasst und Unterabsatz e eingefügt.
+
+16 Gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545), wurde Absatz 1 neu gefasst und Absatz 3 eingefügt.
+
+17 Gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10), wurde Absatz 1 neu gefasst und ein neuer Absatz 2 eingefügt. Die bisherigen Absätze 2–4 wurden zu den Absätzen 3–5.
+
+18 SRL Nr. 823a
+
+18a Fassung gemäss Chefärzteverordnung vom 18. Oktober 2005, in Kraft seit dem 1. Januar 2007 (G 2005 330).
+
+19 Fassung gemäss Änderung vom 14. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 349).
+
+20 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde die Bezeichnung «Erziehungs- und Kulturdepartement» bzw. «Bildungsdepartement» durch die Bezeichnung «Bildungs- und Kulturdepartement» ersetzt.
+
+21 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+22 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545). 23 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+24 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+25 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+26 Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+26a Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10).
+
+27 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+28 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+29 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+30 Fassung gemäss Änderung vom 14. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 349).
+
+31 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+32 Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+33 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+34 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+35 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+36 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+37 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+38 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+39 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+40 Fassung gemäss Änderung vom 14. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 349).
+
+41 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+42 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+43 Gemäss Änderung vom 14. Dezember 1999, in Kraft seit dem 1. Januar 2000, wurden die Absätze 1 und 3b neu gefasst (G 1999 349).
+
+44 Gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545), wurde Absatz 2 neu gefasst und Absatz 4 eingefügt.
+
+45 Gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10), wurde ein neuer Absatz 4 eingefügt. Der bisherige Absatz 4 wurde zu Absatz 5.
+
+46 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+47 Fassung gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+48 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+48a Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2007 (G 2006 10.) 49 Gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10), wurde der Absatz 4 neu gefasst und der Absatz 5 eingefügt.
+
+50 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+51 Gemäss Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545), wurde Unterabsatz g aufgehoben und die Unterabsätze l und m wurden eingefügt.
+
+52 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+53 Fassung gemäss Änderung vom 4. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 175).
+
+54 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+55 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+56 Fassung gemäss Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+57 Fassung gemäss Verordnung über die Stiftungsaufsicht, Änderung vom 29. November 2005, in Kraft seit dem 1. Januar 2006 (G 2005 404).
+
+58 SRL Nr. 200a
+
+59 G 1989 36 (SRL Nr. 140)
+
+60 G 1989 13 (SRL Nr. 132)
+
+61 SRL Nr. 73a
+
+62 SRL Nr. 132
+
+63 SRL Nr. 140
+
+63a Fassung gemäss Änderung vom 4. Juli 2006, in Kraft seit dem 1. August 2006 (G 2006 175).
+
+64 Eingefügt durch Änderung vom 26. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 545).
+
+65 Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+66 Diese Änderung des Personalgesetzes vom 25. Oktober 1999 (K 1999 2674) trat nach dem unbenützten Ablauf der Referendumsfrist (K 1999 3423) am 1. Januar 2000 in Kraft.
+
+67 Der Grosse Rat genehmigte diese Paragraphen am 25. Oktober 1999 (K 1999 2676). Umwandlungssätze für die Altersrenten Anhang[^der_staatsschreiber_viktor_baumeler-1] Übergangsbestimmung gemäss § 72b Absätze 1 und 2 VoLUPK Tabelle der Änderungen der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 (G 1999 449)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 14. 12. 99 | — | G 1999 349 | §§ 6, 8, 26, 31, 32, 35, 39 | geändert |
+| 2. | Verordnung über | 11. 12. 01 | — | G 2001 479 | § 58 | geändert |
+
+die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
+
+| 3. | Änderung | 15. 4. 03 | — | G 2003 82 | Ingress; § 4 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 16. 1. 04 | — | G 2004 19 | § 8 | geändert |
+| 5. | Änderung | 26. 11. 04 | — | G 2004 545 | §§ 4–7, 9–12, 23, 30, | geändert |
+
+33–36, 38–41, 48, 53
+
+[^der_staatsschreiber_viktor_baumeler-1]: Eingefügt durch Änderung vom 27. September 2005, in Kraft seit dem 1. Januar 2006 (G 2006 10).
+
+### § 72a <a id="art-72a"></a>
+
+eingefügt
+
+| 6. | Änderung | 27. 9. 05 | K 2005 2599 | G 2006 10 | §§ 1, 6, 8, 20, 21, 23, 25, | geändert |
+|---|---|---|---|---|---|---|
+
+28, 31, 32, 34, 35, 39, 42, 43, 45, 48, 50, 53–55 §§ 20a, 28a, 72b, Anhang eingefügt
+
+| 7. | Chefärzte- | 18. 10. 05 | — | G 2005 330 | § 8 | geändert |
+|---|---|---|---|---|---|---|
+
+verordnung
+
+| 8. | Verordnung über | 29. 11. 05 | — | G 2005 404 | § 58 | geändert |
+|---|---|---|---|---|---|---|
+
+die Stiftungsaufsicht, Änderung
+
+| 9. | Änderung | 4. 7. 06 | — | G 2006 175 | §§ 53, 68 | geändert |
+|---|---|---|---|---|---|---|

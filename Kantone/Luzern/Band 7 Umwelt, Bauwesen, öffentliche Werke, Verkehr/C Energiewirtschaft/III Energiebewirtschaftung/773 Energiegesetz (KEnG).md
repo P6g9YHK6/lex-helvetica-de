@@ -4,7 +4,7 @@ nr: "773"
 title: "Energiegesetz"
 short: "KEnG"
 link: "https://srl.lu.ch/app/de/texts_of_law/773"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2017-12-04"
 in_force_since: "2005-01-01"
@@ -43,17 +43,19 @@ source_format: "pdf"
 
 ## II. Zuständigkeiten
 
-§ 5 2         Regierungsrat
+§ 5 2             Regierungsrat
 
 ### 1 Der Regierungsrat kann Richtlinien des Bundes oder von Fachgremien, die den Zielsetzungen des Gesetzes entsprechen, für verbindlich erklären.
 
 ### 2 Er kann für einzelne Sachbereiche beratende Kommissionen einsetzen.
 
-§ 6 3         Zuständiges Departement
+§ 6 3             Zuständiges Departement
 
-## Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
+## Das zuständige Departement führt die Aufsicht über den Vollzug der Energiepolitik und trifft die
 
-§ 7 4         Zuständige Dienststellen
+## erforderlichen Massnahmen, soweit nicht die Einwohnergemeinden damit beauftragt sind.
+
+§ 7 4             Zuständige Dienststellen
 
 ## Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen bearbeiten energiewirtschaftliche und energietechnische Fragen innerhalb der kantonalen Verwaltung. Sie koordinieren die Tätigkeiten des Kantons im Bereich der Energie. Sie sind Kontaktstelle zu den für die Energie zuständigen Bundesstellen, zu den Gemeinden, Fachschulen, privaten Fachorganisationen und zu den Unternehmungen der Energiewirtschaft.
 
@@ -145,7 +147,7 @@ source_format: "pdf"
 
 ### 2 Kanton und Gemeinden erlassen Weisungen über die Raumtemperaturen in ihren öffentlichen Gebäuden. 9
 
-§ 20 10     Ausnahmen
+§ 20 10         Ausnahmen
 
 ## Die zuständigen Dienststellen können Ausnahmen zulassen, wenn die Einhaltung der Vorschriften dieses Gesetzes zu einer unzumutbaren Härte, einem unverhältnismässigen Erschwernis oder einem sinnwidrigen Ergebnis führt.
 
@@ -163,7 +165,7 @@ source_format: "pdf"
 
 ## Private, kleine und umweltschonende Energieerzeugungsanlagen, die dem eigenen Betrieb dienen, können auf Gesuch hin ganz oder teilweise von den Konzessionsgebühren und weiteren Abgaben befreit werden.
 
-§ 24 12     Energieforschung, Energienutzung
+§ 24 12         Energieforschung, Energienutzung
 
 ### 1 Der Kanton fördert im Rahmen der verfügbaren Mittel in Zusammenarbeit mit den Fachverbänden und der Fachhochschule Zentralschweiz die angewandte Energieforschung.
 
@@ -177,9 +179,7 @@ source_format: "pdf"
 
 ### § 25 Strafbestimmungen <a id="art-25"></a>
 
-### 1 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken oder mit Haft bestraft.
-
-13
+### 1 Wer vorsätzlich oder fahrlässig die Vorschriften der §§ 10 Absatz 1, 12 Absätze 1, 3 und 5, 13 Absätze 1 und 4, 14 Absatz 1, 15 Absatz 1, 16 Absatz 2, 17 Absatz 1 und 18 Absatz 3 dieses Gesetzes und die entsprechenden Vollzugsvorschriften übertritt, wird mit Busse bis zu 20000 Franken bestraft. 13 
 
 ### 2 Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -187,7 +187,7 @@ source_format: "pdf"
 
 ## Unabhängig von einer allfälligen Strafverfolgung hat die zuständige Instanz nach den Vorschriften des Verwaltungsrechtspflegegesetzes 14 für die Herstellung des rechtmässigen Zustandes zu sorgen.
 
-§ 27 15     Rechtsmittel
+§ 27 15         Rechtsmittel
 
 ## Alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse können innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden.
 
@@ -202,3 +202,62 @@ source_format: "pdf"
 ## Der Präsident: Martin Senn
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 1989 517 und G 1989 220
+
+1 GR 1987 507
+
+2 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+3 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+4 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+6 SRL Nr. 735
+
+7 Aufgehoben durch Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268).
+
+8 Gemäss Änderung vom 8. Mai 2000, in Kraft seit dem 1. August 2000 (G 2000 268), wurde Absatz 1 neu gefasst, Absatz 2 aufgehoben und der bisherige Absatz 3 wurde neu zu Absatz 2.
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+11 Aufgehoben durch Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+12 Fassung gemäss Steuergesetz vom 22. November 1999, in Kraft seit dem 1. Januar 2001 (G 2000 1).
+
+12a Aufgehoben durch Änderung vom 14. Juni 2004, in Kraft seit dem 1. Januar 2005 (G 2004 367).
+
+13 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+14 SRL Nr. 40
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 137).
+
+16 Dieses Gesetz wurde am 18. März 1989 im Kantonsblatt veröffentlicht (K 1989 517). Die Referendumsfrist lief am 1 7. Mai 1989 unbenützt ab. Tabelle der Änderungen des Energiegesetzes vom 7. März 1989 (G 1989 220)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | § 22 | aufgehoben |
+
+### § 24 <a id="art-24"></a>
+
+geändert
+
+| 2. | Änderung | 8. 5. 00 | K 2000 1210 | G 2000 268 | §§ 15, 16 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Organisations- | 5. 6. 00 | K 2000 1492 | G 2000 273 | §§ 6, 7, 19 | geändert |
+
+gesetz, Änderung
+
+| 4. | Änderung | 19. 1. 04 | K 2004 210 | G 2004 137 | §§ 5–8, 19, 20, 25, 27 | geändert |
+|---|---|---|---|---|---|---|
+| 5. | Änderung | 14. 6. 04 | K 2004 1644 | G 2004 367 | § 24 | geändert |
+| 6. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 25 | geändert |
+
+ordnung, Änderung

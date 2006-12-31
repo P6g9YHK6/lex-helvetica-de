@@ -4,7 +4,7 @@ nr: "760"
 title: "Wasserbaugesetz"
 short: "WBG"
 link: "https://srl.lu.ch/app/de/texts_of_law/760"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2019-06-17"
 in_force_since: "2004-04-01"
@@ -29,11 +29,11 @@ source_format: "pdf"
 
 ### 2 Die Vorschriften des Gesetzes sind auf die oberirdischen öffentlichen und privaten Gewässer anwendbar, sofern sie sich nicht ausdrücklich nur auf die eine oder die andere Gewässerkategorie beziehen.
 
-§ 2 3        Vorbehalt der eidgenössischen und kantonalen Vorschriften
+§ 2 3            Vorbehalt der eidgenössischen und kantonalen Vorschriften
 
 ## Vorbehalten bleiben die Vorschriften des eidgenössischen und kantonalen Rechts, insbesondere über den Wasserbau, die Wassernutzung und Wasserversorgung, den Gewässerschutz, die Schifffahrt, die Fischerei, die Quellen, den Natur-, Landschafts- und Heimatschutz, die Raumplanung, den Wald sowie die Vorschriften über die landwirtschaftlichen Strukturverbesserungen.
 
-§ 2a 4      Zuständige Behörden
+§ 2a 4          Zuständige Behörden
 
 ## Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen vollziehen die wasserbaurechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
 
@@ -47,7 +47,7 @@ source_format: "pdf"
 
 ### 4 Ist streitig, ob ein Gewässer öffentlicher oder privater Natur sei, entscheidet der Zivilrichter.
 
-§ 4 6        Gewässergrenze
+§ 4 6            Gewässergrenze
 
 ### 1 Als Gewässergrenze im Sinne dieses Gesetzes gilt bei den vermessenen Gewässern die Grenze gemäss Grundbuchplan.
 
@@ -81,7 +81,9 @@ source_format: "pdf"
 
 ## e. wenn die Bedeutung des Gewässers es rechtfertigt. 7
 
-### 5 Die Herabsetzung der Gewässerabstände setzt voraus, dass der Hochwasserabfluss, der Gewässerunterhalt, eine beabsichtigte Gewässerkorrektion, der Zugang zum Gewässer und die ungeschmälerte Erhaltung der bestehenden Bestockung gewährleistet sind. 7 
+### 5 Die Herabsetzung der Gewässerabstände setzt voraus, dass der Hochwasserabfluss, der Gewässerunterhalt,
+
+## eine beabsichtigte Gewässerkorrektion, der Zugang zum Gewässer und die ungeschmälerte Erhaltung der bestehenden Bestockung gewährleistet sind. 7 
 
 ### 6 Die zuständige Dienststelle kann nach Anhören des Gemeinderates Ausnahmen von den gesetzlichen Gewässerabständen bewilligen 8 
 
@@ -143,7 +145,7 @@ source_format: "pdf"
 
 ## Absatz 4 15
 
-§ 10 16     Schutz und Pflege der Uferbestockungen
+§ 10 16         Schutz und Pflege der Uferbestockungen
 
 ### 1 An den Gewässern bestehende Bestockungen sind geschützt. Sie sind von den Anstössern beziehungsweise Wuhrgenossenschaften zu erhalten, zu pflegen und zu nutzen. Als Bestockung gelten Bäume und Sträucher in gruppenweise geschlossenem Bestand sowie Einzelbäume.
 
@@ -169,7 +171,7 @@ source_format: "pdf"
 
 ### 1. Gemeinsame Vorschriften
 
-§ 11 18     Begriffsbestimmungen
+§ 11 18         Begriffsbestimmungen
 
 ### 1 Der Wasserbau umfasst die Anlage neuer und die Korrektion bestehender Gewässer.
 
@@ -189,7 +191,9 @@ source_format: "pdf"
 
 ## c. die Wiederbelebung der Uferlandschaften.
 
-### 4 Zum Gewässerunterhalt gehören die regelmässig erforderlichen Räumungs- und Reinigungsarbeiten (einschliesslich Beseitigung von angeschwemmtem Treibgut) sowie die Instandstellung der Uferverbauungen, die provisorischen Sicherungen und der Unterhalt der Wuhrwege. Für die Uferpflege gilt § 10.
+### 4 Zum Gewässerunterhalt gehören die regelmässig erforderlichen Räumungs- und Reinigungsarbeiten (einschliesslich Beseitigung von angeschwemmtem Treibgut) sowie die Instandstellung der
+
+## Uferverbauungen, die provisorischen Sicherungen und der Unterhalt der Wuhrwege. Für die Uferpflege gilt § 10.
 
 § 12 19   Ziele
 
@@ -219,7 +223,9 @@ source_format: "pdf"
 
 Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
-### 1 Längs den zu korrektionierenden Gewässern sind zu Lasten des Werkes die Böschungen in der Regel bis 2 m hinter die Böschungsoberkante mit standortgerechten Bäumen und Sträuchern locker zu bepflanzen, soweit es die örtlichen Verhältnisse zulassen. 20 
+### 1 Längs den zu korrektionierenden Gewässern sind zu Lasten des Werkes die Böschungen in der Regel bis 2 m hinter die Böschungsoberkante mit standortgerechten Bäumen und Sträuchern locker zu bepflanzen,
+
+## soweit es die örtlichen Verhältnisse zulassen. 20
 
 ### 2 Wo es notwendig ist, sind zu Lasten des Werkes die erforderlichen Wege für den künftigen Unterhalt anzulegen. Diese dürfen auch für die landwirtschaftliche Nutzung befahren werden. Überdies ist zu Lasten der betroffenen Grundstücke ein öffentliches Fusswegrecht im Grundbuch einzutragen.
 
@@ -229,7 +235,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 2 Besondere Vorkommnisse, insbesondere Schäden, sind der zuständigen Dienststelle zu melden. 21
 
-§ 17 22     Massnahmen bei Hochwasser
+§ 17 22         Massnahmen bei Hochwasser
 
 ## Bei Hochwasser bzw. Überschwemmungsgefahr hat der Gemeinderat die nötigen Schutzmassnahmen anzuordnen und unverzüglich die zuständige Dienststelle zu benachrichtigen.
 
@@ -239,11 +245,11 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 2. Wasserbau
 
-§ 19 23     Öffentliche Gewässer
+§ 19 23         Öffentliche Gewässer
 
 ## Planung, Projektierung und Ausführung des Wasserbaus an den öffentlichen Gewässern sind Sache des Staates. Bei Vorliegen besonderer Umstände und bei kleineren Gewässern kann die Projektbewilligungsbehörde diese Aufgaben den Gemeinden, Interessierten oder Wuhrgenossenschaften übertragen. Diese sind vorher anzuhören.
 
-§ 20 24     Kostentragung
+§ 20 24         Kostentragung
 
 ### 1 Die Projektbewilligungsbehörde teilt die Kosten des Wasserbaus nach Abzug allfälliger Bundesbeiträge unter dem Staat, den Gemeinden und den Interessierten oder Wuhrgenossenschaften auf. Die Gemeinden und die Wuhrgenossenschaften sind vorher anzuhören.
 
@@ -265,7 +271,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 3 Die Gemeinde haftet dem Staat für die nicht erhobenen Beiträge der Interessierten in ihrem Gebiet.
 
-§ 22 27     Projektauflage und Aussteckung
+§ 22 27         Projektauflage und Aussteckung
 
 ### 1 Das Wasserbauprojekt für ein öffentliches Gewässer ist durch die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz öffentlich bekannt zu machen und zusammen mit den Beilagen öffentlich aufzulegen. Ist das Projektbewilligungsverfahren (Leitverfahren gemäss § 192a des Planungs- und Baugesetzes) mit weiteren Verfahren zu koordinieren, sorgt die Instruktionsbehörde für eine gemeinsame öffentliche Auflage aller massgebenden Unterlagen.
 
@@ -275,15 +281,13 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 4 Spätestens mit Beginn der öffentlichen Auflage und bis zur rechtskräftigen Erledigung des Bewilligungsverfahrens ist das Projekt auf erkennbare Weise auszustecken oder zu markieren. Die Instruktions- oder, während des Beschwerdeverfahrens, die Beschwerdeinstanz kann die vorzeitige Beseitigung der Aussteckung oder Markierung verfügen, wenn es der Stand des Verfahrens erlaubt.
 
-§ 22a 28   Einsprachen
+§ 22a 28       Einsprachen
 
 ### 1 Einsprachen sind mit einem Antrag und dessen Begründung während der Auflagefrist schriftlich und im Doppel beim Gemeinderat einzureichen.
 
-### 2 Nach Ablauf der Einsprachefrist leitet der Gemeinderat die Einsprachen mit seiner Vernehmlassung an die
+### 2 Nach Ablauf der Einsprachefrist leitet der Gemeinderat die Einsprachen mit seiner Vernehmlassung an die vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz weiter. Diese prüft die Einsprachen und versucht sie gütlich zu erledigen.
 
-## vom Regierungsrat in der Verordnung bezeichnete Instruktionsinstanz weiter. Diese prüft die Einsprachen und versucht sie gütlich zu erledigen.
-
-§ 22b 29   Projektbewilligung
+§ 22b 29       Projektbewilligung
 
 ### 1 Der Regierungsrat entscheidet über das Wasserbauprojekt und die öffentlich-rechtlichen Einsprachen.
 
@@ -293,7 +297,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## b. die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
 
-§ 22c 30   Vereinfachtes Projektbewilligungsverfahren
+§ 22c 30       Vereinfachtes Projektbewilligungsverfahren
 
 ## Für die vom Regierungsrat in der Verordnung bezeichneten Projekte, über die in einem vereinfachten Projektbewilligungsverfahren entschieden werden kann, gilt abweichend von den Bestimmungen in den §§
 
@@ -309,7 +313,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## d. der Regierungsrat oder das zuständige Departement die Kosten des Wasserbauprojekts aufteilt und über das Projekt und die Einsprachen entscheidet.
 
-§ 23 31     Planungszone
+§ 23 31         Planungszone
 
 ### 1 Der Regierungsrat kann zur Sicherstellung des Wasserbaus für ein genau bezeichnetes Gebiet eine Planungszone bestimmen. Diese wird mit ihrer öffentlichen Auflage wirksam.
 
@@ -319,11 +323,13 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 4 Wasserbauprojekte gelten ab dem Zeitpunkt ihrer öffentlichen Auflage als Planungszone.
 
-§ 24 32     Landerwerb und Entschädigung
+§ 24 32         Landerwerb und Entschädigung
 
-## Land, das für Korrektionen, Unterhalts- und Uferwege sowie für andere feste Anlagen erworben werden muss, ist im Rahmen des Enteignungsrechts zu entschädigen. Dasselbe gilt für notwendige Durchgangsrechte.
+## Land, das für Korrektionen, Unterhalts- und Uferwege sowie für andere feste Anlagen erworben werden
 
-§ 25 33     Enteignung
+## muss, ist im Rahmen des Enteignungsrechts zu entschädigen. Dasselbe gilt für notwendige Durchgangsrechte.
+
+§ 25 33         Enteignung
 
 ### 1 Bei Korrektionen, auf die das Bundesgesetz über den Wasserbau 34 Anwendung findet, richtet sich die Enteignung nach dem Bundesgesetz über die Enteignung 35 .
 
@@ -351,11 +357,9 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 3 Wo der Unterhalt Aufgabe der Gemeinden ist, können diese die Pflicht den Interessierten überbinden.
 
-### 4 Der Gemeinderat hat darüber zu wachen, dass Wuhrgenossenschaften und Korporationen usw., Inhaber von Wassernutzungsrechten, privatrechtlich Pflichtige oder die Interessierten die Unterhaltspflicht
+### 4 Der Gemeinderat hat darüber zu wachen, dass Wuhrgenossenschaften und Korporationen usw., Inhaber von Wassernutzungsrechten, privatrechtlich Pflichtige oder die Interessierten die Unterhaltspflicht ordnungsgemäss erfüllen.
 
-## ordnungsgemäss erfüllen.
-
-§ 28 38     Interessiertenbeiträge
+§ 28 38         Interessiertenbeiträge
 
 ## Besorgt die Gemeinde den Unterhalt, kann der Gemeinderat die Unterhaltskosten den Interessierten nach den §§ 109–112 des Planungs- und Baugesetzes im Perimeterverfahren ganz oder teilweise überbinden. In die Beitragspflicht können auch die Eigentümer künstlicher Wassereinleitungen einbezogen werden.
 
@@ -385,7 +389,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 1. Öffentliche Gewässer
 
-§ 32 41     Bewilligungspflicht
+§ 32 41         Bewilligungspflicht
 
 ### 1 Wer eine Baute oder Anlage unter Inanspruchnahme eines öffentlichen Gewässers erstellen oder baulich oder in ihrer Nutzung ändern will, hat dafür eine Bewilligung der zuständigen Dienststelle einzuholen.
 
@@ -405,13 +409,13 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## § 33 42 <a id="art-33"></a>
 
-§ 34 43     Gesuch, Beilagen
+§ 34 43         Gesuch, Beilagen
 
 ### 1 Das Gesuch mit den für eine Prüfung und Beurteilung des Vorhabens erforderlichen, vom Regierungsrat in der Verordnung angeführten Beilagen ist in der jeweils notwendigen Anzahl, mindestens aber dreifach, bei der Bewilligungsbehörde einzureichen.
 
 ### 2 Es ist von der Bauherrschaft und gegebenenfalls den Eigentümern der durch das Vorhaben beanspruchten Ufergrundstücke zu unterzeichnen. Bei gemeinschaftlichem Eigentum bedarf es der nach Massgabe des Zivilrechts erforderlichen Zustimmung durch die Gesamt-, Mit- oder Stockwerkeigentümer.
 
-§ 35 44     Bewilligungsverfahren
+§ 35 44         Bewilligungsverfahren
 
 ### 1 Die Vorschriften in den §§ 191, 192 und 193–195 des Planungs- und Baugesetzes zum Baubewilligungsverfahren finden sinngemäss Anwendung.
 
@@ -421,9 +425,11 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## § 36 46 <a id="art-36"></a>
 
-§ 37 47     Bewilligung
+§ 37 47         Bewilligung
 
-### 1 Die Bewilligungsbehörde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Gesuch und die öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen und des Gemeinderates vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.
+### 1 Die Bewilligungsbehörde entscheidet nach Ablauf der Einsprachefrist ohne Verzug über das Gesuch und die
+
+## öffentlich-rechtlichen Einsprachen, sobald die Stellungnahmen der interessierten kantonalen Stellen und des Gemeinderates vorliegen oder die dafür gesetzte Frist unbenützt verstrichen ist.
 
 ### 2 Die Bewilligung kann mit Bedingungen und Auflagen verbunden, namentlich befristet oder als widerrufbar erklärt werden. Für die Erfüllung wichtiger Auflagen und Bedingungen kann die Leistung einer angemessenen Sicherheit verlangt werden.
 
@@ -439,7 +445,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 6 Der Regierungsrat oder die Behörde nach Absatz 5b erlassen in einem Entscheid zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen kantonaler Behörden und sorgen für die inhaltliche Abstimmung der notwendigen Auflagen und Bedingungen.
 
-§ 37a 48   Vereinfachtes Bewilligungsverfahren
+§ 37a 48       Vereinfachtes Bewilligungsverfahren
 
 ## Für die vom Regierungsrat in der Verordnung bezeichneten Gesuche, über die in einem vereinfachten Bewilligungsverfahren entschieden werden kann, gilt abweichend von den Bestimmungen in den §§ 34 ff., dass dem Gesuch nur ein Situationsplan und die weiteren erforderlichen Unterlagen beizulegen sind,
 
@@ -449,7 +455,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## c. das Baugesuch den betroffenen Grundeigentümern, die dem Bauvorhaben nicht durch Unterschrift zugestimmt haben, mit dem Hinweis bekannt zu geben ist, dass sie innert 10 Tagen Einsprache erheben können.
 
-§ 38 49     Ausführung
+§ 38 49         Ausführung
 
 ## Die Bauten und Anlagen sind nach den bewilligten Plänen und den in der Bewilligung enthaltenen Auflagen und Bedingungen zu erstellen.
 
@@ -479,7 +485,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ## Die Übertragung einer Bewilligung auf einen Dritten bedarf der Zustimmung der zuständigen Behörde. Sie darf nur verweigert werden, wenn Gründe des öffentlichen Interesses entgegenstehen oder der Dritte keine genügende Gewähr für die Erfüllung der mit der Bewilligung verbundenen Pflichten bietet.
 
-§ 44 51     Erneuerung der Bewilligung
+§ 44 51         Erneuerung der Bewilligung
 
 ### 1 Abgelaufene Bewilligungen dürfen erneuert werden, sofern die Voraussetzungen gemäss § 37 Absätze 3 und 4 erfüllt sind. Die Vorschriften des § 37 Absätze 5 und 6 zur Koordination finden sinngemäss Anwendung.
 
@@ -487,9 +493,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### 3 Bauten und Anlagen, deren Bewilligung nicht erneuert werden kann, werden auf Zusehen hin geduldet. Sie dürfen bloss unterhalten werden.
 
-### 4 Die zuständige Dienststelle kann die Beseitigung solcher Bauten und Anlagen verfügen, wenn wichtige
-
-## Anliegen der Raumplanung oder andere überwiegende öffentliche Interessen es erfordern.
+### 4 Die zuständige Dienststelle kann die Beseitigung solcher Bauten und Anlagen verfügen, wenn wichtige Anliegen der Raumplanung oder andere überwiegende öffentliche Interessen es erfordern.
 
 ### 5 Die Beseitigung von Bootshäusern, Bauten und Anlagen für Bootsstandplätze und dergleichen kann überdies verfügt werden, wenn die Ersatzbeschaffung in einer zentralen Bootsanlage möglich und zumutbar ist. Stege und Anlegevorrichtungen für die zeitlich begrenzte Landung von Wasserfahrzeugen sind davon ausgenommen.
 
@@ -525,11 +529,11 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### V. Pfandrecht, Wasserbaupolizei, Strafen und Rechtsmittel 55
 
-§ 68a 56   Pfandrecht
+§ 68a 56       Pfandrecht
 
 ### Für die Gebühren gemäss § 39 besteht an den betreffenden Grundstücken ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit.
 
-§ 69 57     Wasserbaupolizei
+§ 69 57         Wasserbaupolizei
 
 ### Vorbehältlich der Befugnisse des Bundes obliegt die Wasserbaupolizei der zuständigen Dienststelle. Diese hat insbesondere darüber zu wachen, dass die erforderlichen wasserbaulichen Massnahmen getroffen und die Gewässer ordnungsgemäss unterhalten werden.
 
@@ -543,7 +547,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 #### 4 Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde an der Liegenschaft ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch zu, und zwar für die Dauer von zwei Jahren seit Fälligkeit. 59 
 
-§ 71 60     Strafen
+§ 71 60         Strafen
 
 #### 1 Mit Busse bis zu 20000 Franken wird bestraft:
 
@@ -569,7 +573,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### k. wer Bauten und Anlagen, die ein öffentliches Gewässer in Anspruch nehmen, nicht nach den bewilligten Plänen erstellt oder die an eine Bewilligung geknüpften Auflagen und Bedingungen missachtet (§ 38).
 
-#### 2 In schweren Fällen und bei Rückfall kann auf Haft oder auf Busse bis zu 40000 Franken erkannt werden. Beide Strafen können miteinander verbunden werden.
+#### 2 In schweren Fällen und bei Rückfall kann auf Busse bis zu 40000 Franken erkannt werden. 60a
 
 #### 3 Ist mit der Übertretung ein finanzieller Vorteil verbunden, kann dies als Strafschärfungsgrund berücksichtigt werden. Handelt der Täter aus Gewinnsucht, muss die Höhe der Busse mindestens dem erzielten Vorteil gleichkommen.
 
@@ -577,19 +581,21 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 #### 5 Anstiftung und Gehilfenschaft sind strafbar.
 
-§ 72 61     Rechtsmittel
+§ 72 61         Rechtsmittel
 
 #### 1 Gegen Entscheide des Gemeinderates über Interessiertenbeiträge (§§ 21 und 28) ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig.
 
 #### 2 Im Übrigen können alle in Anwendung dieses Gesetzes erlassenen Entscheide und Beschlüsse innert 20 Tagen mit Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht angefochten werden, soweit dieses Gesetz nichts anderes bestimmt.
 
-§ 72a 62   Einsprache- und Beschwerdebefugnis
+§ 72a 62       Einsprache- und Beschwerdebefugnis
 
 #### 1 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
 
 ### a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
 
-### b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
+### b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der Beschluss ein Sachgebiet betrifft, das
+
+### nach den organisationsrechtlichen Bestimmungen für die kantonale Verwaltung zu ihrem Aufgabenbereich gehört,
 
 ### c. die nach dem Bundesrecht im Bereich des Umwelt-, Natur- und Heimatschutzes beschwerdeberechtigten Organisationen sowie ihre im Kanton Luzern tätigen Sektionen in den dort vorgesehenen Fällen,
 
@@ -605,7 +611,7 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### VI. Übergangsbestimmungen
 
-§ 73 63     Wohlerworbene Rechte
+§ 73 63         Wohlerworbene Rechte
 
 #### 1 Die Befugnis zur Inanspruchnahme öffentlicher Gewässer durch Bauten und Anlagen gilt als wohlerworbenes Recht, wenn
 
@@ -619,15 +625,13 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 #### 3 Werden Konzessionen nach Absatz 1b und c während 10 Jahren nicht ausgenützt, fallen sie dahin.
 
-§ 74 65     Anpassung der Gebühren
+§ 74 65         Anpassung der Gebühren
 
 ### Die Gebühren gemäss § 39 und gemäss dem entsprechenden Grossratsbeschluss sind auch für die vor dem Inkrafttreten dieses Gesetzes und des Grossratsbeschlusses erteilten Sondernutzungsbewilligungen zu erheben.
 
-§ 75 66      Aufhebung bisherigen Rechts
+§ 75 66            Aufhebung bisherigen Rechts
 
-### Die in Bau- und Zonenreglementen, Nutzungsplänen und Schutzverordnungen enthaltenen Vorschriften über
-
-### Gewässerabstände und Baulinien entlang Gewässern werden aufgehoben, soweit sie diesem Gesetz widersprechen.
+### Die in Bau- und Zonenreglementen, Nutzungsplänen und Schutzverordnungen enthaltenen Vorschriften über Gewässerabstände und Baulinien entlang Gewässern werden aufgehoben, soweit sie diesem Gesetz widersprechen.
 
 ## Teil VII 67
 
@@ -659,6 +663,205 @@ Bepflanzung und Unterhaltswege an öffentlichen korrektionierten Gewässern
 
 ### Der Staatsschreiber: Franz Schwegler
 
-Übergangsbestimmung 74
+### Übergangsbestimmung 74
 
 ### Auf die bei Inkrafttreten der Änderung des § 44 am 1. Januar 1993 hängigen Verfahren betreffend die Erneuerung von Bewilligungen für die Inanspruchnahme eines öffentlichen Gewässers durch Bauten und Anlagen ist das neue Recht anzuwenden.
+
+\* G 1979 61. Vom Bundesrat am 18. Mai 1979 genehmigt. Fassung des Titels gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+1 GR 1978 530
+
+2 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+3 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+4 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+5 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+6 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+7 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+8 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+9 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+10 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden der Einleitungssatz von Absatz 2 sowie Absatz 4 neu gefasst.
+
+11 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+12 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2); der bisherige Absatz 3 wurde zu Absatz 4 und der bisherige Absatz 4 wurde aufgehoben.
+
+13 Gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), wurde der Einleitungssatz neu gefasst.
+
+14 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+15 Gemäss Weggesetz vom 23. Oktober 1990, in Kraft seit dem 1. Januar 1991 (G 1991 3), wurden die Absätze 1 und 2 neu gefasst, der bisherige Absatz 2 wurde neu zu Absatz 3 und die bisherigen Absätze 3 und 4 wurden aufgehoben.
+
+16 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+17 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+18 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+19 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+20 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+22 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+23 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+25 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden die Sachüberschrift und Absatz 1 neu gefasst. 26 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+28 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+30 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+31 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+32 Fassung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+33 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+34 SR 721.100
+
+35 SR 711
+
+36 SRL Nr. 730
+
+37 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2); die bisherigen Absätze 2–4 wurden zu den Absätzen 3–5.
+
+38 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+39 SRL Nr. 200
+
+40 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+41 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+42 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+43 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+44 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+45 SRL Nr. 755
+
+46 Aufgehoben durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+47 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+48 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+49 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+50 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+51 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+52 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126), wurden der Einleitungssatz von Absatz 2 sowie der Absatz 3 neu gefasst. 53 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+54 Der Teil «IV. Die Ausnützung der Wasserkraft» wurde gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), aufgehoben.
+
+55 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+56 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+57 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+58 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+59 Fassung gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+60 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+60a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+61 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+62 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 126).
+
+63 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+64 G VI 123 und Z III 347
+
+65 Fassung gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163).
+
+66 Eingefügt durch Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1993 2).
+
+67 Der Teil «VII. Änderungen von Erlassen» wurde gemäss Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 163), aufgehoben.
+
+68 G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet: «<sup>1</sup> Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut.
+
+<sup>2</sup> Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen dem Regierungsrat zu.
+
+<sup>3</sup> Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.»
+
+69 V V 298 und Z III 369
+
+70 V VI 427 und Z III 375
+
+71 V IX 5
+
+72 V IX 320
+
+73 Dieses Gesetz wurde am 3. Februar 1979 im Kantonsblatt veröffentlicht (K 1979 142). Die Referendumsfrist lief am 4. April 1979 unbenützt ab.
+
+74 Übergangsbestimmung gemäss Änderung vom 23. Juni 1992, in Kraft seit dem 1. Januar 1993 (G 1992 267). Tabelle der Änderungen des Wasserbaugesetzes vom 30. Januar 1979 (G 1979 61)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | EGUSG | 6. 3. 89 | K 1989 494 | G 1989 197 | § 33 | geändert |
+| 2. | Planungs- und | 7. 3. 89 | K 1989 376 | G 1989 97 | § 28 | geändert |
+
+Baugesetz
+
+| 3. | Weggesetz | 23. 10. 90 | K 1990 2155 | G 1991 3 | § 9 | geändert |
+|---|---|---|---|---|---|---|
+| 4. | Änderung | 23. 6. 92 | K 1992 1425 | G 1992 267 | § 44 | geändert |
+| 5. | Änderung | 23. 6. 92 | K 1992 1415 | G 1993 2 | §§ 3–7, 10–12, | geändert |
+
+15, 20, 22, 24, 26, 32, 33, 55, 71 §§ 72a, 75 eingefügt
+
+| 6. | EG zum BG | 27. 1. 97 | K 1997 294 | G 1997 297 | § 37 | geändert |
+|---|---|---|---|---|---|---|
+
+über den Schutz der Gewässer
+
+| 7. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | § 31; Titel vor § 69; | geändert |
+|---|---|---|---|---|---|---|
+
+§ 70
+
+#### § 68a <a id="art-68a"></a>
+
+eingefügt
+
+| 8. | WNVG | 20. 1. 03 | K 2003 177 | G 2003 163 | Teile IV und VII | aufgehoben |
+|---|---|---|---|---|---|---|
+| Erlasstitel; §§ 1, 2, 7, 32, | geändert |
+
+68a, 71, 72, 73, 74
+
+| 9. | Änderung | 19. 1. 04 | K 2004 200 | G 2004 126 | §§ 33, 36 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 5, 6, 10, 16, 17, | geändert |
+
+19–22, 23, 25, 28, 32, 34, 35, 37, 38, 44–46, 69–72a §§ 2a, 22a–22c, 37a eingefügt
+
+| 10. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 71 | geändert |
+|---|---|---|---|---|---|---|
+
+ordnung, Änderung

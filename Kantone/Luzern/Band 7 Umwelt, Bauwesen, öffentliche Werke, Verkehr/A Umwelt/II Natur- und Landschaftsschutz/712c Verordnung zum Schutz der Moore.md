@@ -3,7 +3,7 @@ canton: "LU"
 nr: "712c"
 title: "Verordnung zum Schutz der Moore"
 link: "https://srl.lu.ch/app/de/texts_of_law/712c"
-version_date: "2005-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1999-11-02"
 in_force_since: "2005-04-01"
@@ -42,7 +42,7 @@ source_format: "pdf"
 
 ### 2 Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 
-### 3 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Kanzleien der Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Lieli, Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie 5 zur Einsicht auf.
+### 3 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Kanzleien der Gemeinden Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain 4a , Marbach, Root und Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden, und bei der Dienststelle Umwelt und Energie 5 zur Einsicht auf.
 
 #### § 3 Zoneneinteilung <a id="art-3"></a>
 
@@ -266,9 +266,9 @@ source_format: "pdf"
 
 ### 1 Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss §
 
-### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder mit Busse bis 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+### 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40 000 Franken. 18a 
 
-### 2 Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken bestraft.
+### 2 Wer gegen die Vorschriften der §§ 4, 6, 7, 8, 9 , 10 Absätze 1–3, 11, 12, 13, 14 und 19 verstösst, ohne dabei geschütztes Gebiet zu zerstören oder schwer zu beschädigen, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20 000 Franken, in leichten Fällen bis 5000 Franken bestraft.
 
 #### § 21 Aufhebung eines Erlasses <a id="art-21"></a>
 
@@ -285,3 +285,58 @@ source_format: "pdf"
 ## Der Schultheiss: Kurt Meyer
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* G 1999 309
+
+1 SRL Nr. 709a
+
+2 Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+
+3 Die Inventare über die Moore von regionaler Bedeutung liegen auf den Kanzleien der betroffenen Gemeinden und bei der Dienststelle Umwelt und Energie auf.
+
+4 Fassung gemäss Änderung vom 4. März 2005, in Kraft seit dem 1. April 2005 (G 2005 42).
+
+4a Gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404), wurde der Name «Lieli» durch «Hohenrain» ersetzt.
+
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 2, 5, 10, 11, 14 und 16–18 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+6 SR 814.013
+
+7 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 SR 210. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+9 SR 912.1
+
+10 SRL Nr. 710
+
+11 SR 101
+
+12 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+13 SRL Nr. 735
+
+14 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+
+15 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Raumplanungsamt» durch «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» ersetzt.
+
+16 Fassung gemäss Planungs- und Bauverordnung vom 27. November 2001, in Kraft seit dem 1. Januar 2002 (G 2001 385).
+
+17 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+18 Vgl. die eidgenössischen Verordnungen SR 451.32 und SR 451.33.
+
+18a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+19 G 1989 332 (SRL Nr. 712c) Tabelle der Änderungen der Verordnung zum Schutz der Moore vom 2. November 1999 (G 1999 309)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Änderung | 27. 11. 01 | — | G 2001 385 | §§ 16, 17 | geändert |
+| 2. | Änderung | 23. 3. 04 | — | G 2004 176 | § 18 | geändert |
+| 3. | Änderung | 30. 4. 04 | — | G 2004 315 | § 2 | geändert |
+| 4. | Änderung | 4. 3. 05 | — | G 2005 42 | § 2 | geändert |
+| 5. | Änderung | 12. 12. 06 | — | G 2006 404 | § 2 | geändert |
+| 6. | Änderung | 12. 12. 06 | — | G 2006 451 | § 20 | geändert |

@@ -4,7 +4,7 @@ nr: "351"
 title: "Verordnung über die Luzerner Polizei"
 short: "PolV"
 link: "https://srl.lu.ch/app/de/texts_of_law/351"
-version_date: "2006-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "2004-04-06"
 in_force_since: "2006-01-01"
@@ -29,11 +29,13 @@ source_format: "pdf"
 
 ## Zuständiges Departement gemäss dem Gesetz über die Kantonspolizei vom 27. Januar 1998 3 ist das Justiz- und Sicherheitsdepartement.
 
-§ 2 4         Zusätzliche Aufgaben
+§ 2 4            Zusätzliche Aufgaben
 
-## Zusätzlich zu den Aufgaben gemäss § 1 des Gesetzes über die Kantonspolizei nimmt die Kantonspolizei die Aufgaben im Bereich Gastgewerbe und Gewerbepolizei sowie zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei wahr.
+### 1 Zusätzlich zu den Aufgaben gemäss § 1 des Gesetzes über die Kantonspolizei nimmt die Kantonspolizei die Aufgaben im Bereich Gastgewerbe und Gewerbepolizei sowie zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der Gewässerschutz- und der Veterinärpolizei wahr.
 
-### § 3 Information <a id="art-3"></a>
+### 2 Die Kantonspolizei ist weiter zuständig für Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 5 . Sie erstattet dem Bundesamt die verlangten Meldungen. Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 6 angefochten werden. 7 
+
+#### § 3 Information <a id="art-3"></a>
 
 ## Der Regierungsrat kann Weisungen über die Informationsbefugnisse der Kantonspolizei erlassen.
 
@@ -71,7 +73,7 @@ source_format: "pdf"
 
 ## Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das Staatspersonal vom
 
-### 24. September 2002 5 .
+### 24. September 2002 8 .
 
 ## III. Organisation
 
@@ -85,7 +87,7 @@ source_format: "pdf"
 
 ## c. Sicherheitspolizei.
 
-### 2 Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren. 6 
+### 2 Daneben umfasst die Kantonspolizei die Abteilung Gastgewerbe und Gewerbepolizei sowie verschiedene Stabsstellen und Kompetenzzentren. 9 
 
 #### § 9 Polizeiregionen und Postenkreise <a id="art-9"></a>
 
@@ -145,8 +147,6 @@ source_format: "pdf"
 
 ## Hohenrain
 
-## Lieli
-
 ## Retschwil
 
 ## Römerswil
@@ -175,7 +175,7 @@ source_format: "pdf"
 
 ## Schongau
 
-## Sulz 6a
+## Sulz 10
 
 ## e. Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
@@ -223,23 +223,13 @@ source_format: "pdf"
 
 ## Altishofen
 
-## Buchs
-
-## Uffikon
-
 ## – Reiden Reiden
 
-## Langnau
-
-## Richenthal
-
-## Wikon 6b
+## Wikon 11
 
 ## f. Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
-## – Willisau Willisau-Stadt
-
-## Willisau-Land
+## – Willisau Willisau
 
 ## Gettnau
 
@@ -260,8 +250,6 @@ source_format: "pdf"
 ## Egolzwil
 
 ## Ettiswil
-
-## Kottwil
 
 ## Nebikon
 
@@ -289,7 +277,7 @@ source_format: "pdf"
 
 ## – Wolhusen Wolhusen
 
-## Werthenstein 6b
+## Werthenstein 11
 
 ## g. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
 
@@ -385,7 +373,9 @@ source_format: "pdf"
 
 ## § 13 <a id="art-13"></a>
 
-## Als Entschädigung gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei haben die Gemeinden dem Kanton jährlich einen Betrag von Fr. 8.35 je Einwohnerin und Einwohner zu vergüten; massgebend ist die Einwohnerzahl am Ende des Vorjahres.
+## Als Entschädigung gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei haben die Gemeinden dem Kanton jährlich einen Betrag von Fr. 8.35 je Einwohnerin und Einwohner zu vergüten; massgebend ist die
+
+## Einwohnerzahl am Ende des Vorjahres.
 
 ## VI. Gewerbsmässige Gefahrenabwehr
 
@@ -401,9 +391,9 @@ source_format: "pdf"
 
 ## Folgende Erlasse werden aufgehoben:
 
-## a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 7 ,
+## a. Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 1998 12 ,
 
-## b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003 8 .
+## b. Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über die Kantonspolizei vom 16. Dezember 2003 13 .
 
 ### § 16 Inkrafttreten <a id="art-16"></a>
 
@@ -416,3 +406,46 @@ source_format: "pdf"
 ## Der Schultheiss: Kurt Meyer
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* G 2004 293
+
+1 SRL Nr. 350
+
+2 SRL Nr. 51
+
+3 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+5 SR 120
+
+6 SRL Nr. 40
+
+7 Eingefügt durch Änderung vom 16. Januar 2007, in Kraft seit dem 1. Januar 2007 (G 2007 1).
+
+8 SRL Nr. 73a
+
+9 Fassung gemäss Änderung der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 331).
+
+10 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 404).
+
+11 Fassung gemäss Änderung vom 13. Dezember 2005, in Kraft seit dem 1. Januar 2006 (G 2005 501).
+
+12 G 1998 244 (SRL Nr. 351)
+
+13 G 2003 410 (SRL Nr. 352) Tabelle der Änderungen der Verordnung zum Gesetz über die Kantonspolizei vom 6. April 2004 (G 2004 293)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Verordnung über | 11. 6. 04 | — | G 2004 331 | §§ 2, 8 | geändert |
+
+die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, Änderung
+
+| 2. | Änderung | 24. 8. 04 | — | G 2004 376 | § 9 | geändert |
+|---|---|---|---|---|---|---|
+| 3. | Änderung | 21. 12. 04 | — | G 2004 641 | § 9 | geändert |
+| 4. | Änderung | 13. 12. 05 | — | G 2005 501 | § 9 | geändert |
+| 5. | Änderung | 12. 12. 06 | — | G 2006 404 | § 9 | geändert |
+| 6. | Änderung | 16. 1. 07 | K 2007 112 | G 2007 1 | § 2 | geändert |

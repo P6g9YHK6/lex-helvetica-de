@@ -4,7 +4,7 @@ nr: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 short: "Geoinformationsgesetz, GIG"
 link: "https://srl.lu.ch/app/de/texts_of_law/29"
-version_date: "2006-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2003-09-08"
 in_force_since: "2006-07-01"
@@ -49,7 +49,7 @@ source_format: "pdf"
 
 ## a. Daten verwalten heisst Daten erfassen, pflegen, aktualisieren, verfügbar machen und sichern.
 
-## b. Raumbezogene Daten beschreiben mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen. Sie werden in ihrer Gesamtheit als Geoinformation bezeichnet. Sie können rechtliche Wirkungen haben. 3 
+## b. Raumbezogene Daten beschreiben mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen. Sie werden in ihrer Gesamtheit als Geoinformation bezeichnet. Sie können rechtliche Wirkungen haben. 2a 
 
 ## c. Datensätze sind Daten, die einheitlich strukturiert sind und ein oder mehrere Themen betreffen.
 
@@ -155,7 +155,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 #### § 14 Vergabe öffentlicher Aufträge <a id="art-14"></a>
 
-## Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998 4 vergeben.
+## Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998 3 vergeben.
 
 ## II. Geografisches Informationssystem
 
@@ -325,7 +325,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### 1 Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-### 2 Im Übrigen gilt das Gebührengesetz vom 14. September 1993 5 .
+### 2 Im Übrigen gilt das Gebührengesetz vom 14. September 1993 4 .
 
 ### 3 Für Streitigkeiten über privatrechtliche Vergütungen gelten die Verfahrensvorschriften des Zivilprozessrechts.
 
@@ -333,7 +333,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### § 37 Verfahren <a id="art-37"></a>
 
-## Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 6 (VRG).
+## Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 5 (VRG).
 
 ### § 38 Rechtsmittel <a id="art-38"></a>
 
@@ -341,7 +341,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### § 39 Verletzung von Schutzrechten <a id="art-39"></a>
 
-### 1 Mit Haft oder mit Busse wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
+### 1 Mit Busse 5a wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
 
 ## a. unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet,
 
@@ -351,19 +351,19 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ## d. auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet.
 
-### 2 Mit Haft oder mit Busse wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
+### 2 Mit Busse 5a wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben.
 
 ## VI. Schlussbestimmungen
 
 ### § 40 Aufhebung bisherigen Rechts <a id="art-40"></a>
 
-## Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 7 wird aufgehoben.
+## Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 6 wird aufgehoben.
 
 ### § 41 Änderung von Erlassen <a id="art-41"></a>
 
 ## Folgende Erlasse werden geändert:
 
-## a. Enteignungsgesetz vom 29. Juni 1970 8
+## a. Enteignungsgesetz vom 29. Juni 1970 7
 
 ## § 88 Absatz 2d (neu) <a id="art-88"></a>
 
@@ -373,7 +373,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### 8. September 2003.
 
-## b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 9
+## b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 8
 
 ## § 107 Absatz 2 <a id="art-107"></a>
 
@@ -395,7 +395,7 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 
 ### § 44 Inkrafttreten <a id="art-44"></a>
 
-## Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 10 .
+## Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum 9 .
 
 ## Luzern, 8. September 2003
 
@@ -404,3 +404,36 @@ Duldung von Arbeiten zur Erhebung raumbezogener Daten; Grenz- und Vermessungszei
 ## Der Präsident: Räto Camenisch
 
 ## Der Staatsschreiber: Viktor Baumeler
+
+\* K 2003 2289 und G 2003 321; Abkürzung GIG
+
+1 SR 210
+
+2 GR 2006 65
+
+2a Fassung gemäss Statistikgesetz vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 66).
+
+3 SRL Nr. 733
+
+4 SRL Nr. 680
+
+5 SRL Nr. 40
+
+5a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+6 G XI 187 (SRL Nr. 240)
+
+7 SRL Nr. 730
+
+8 SRL Nr. 200
+
+9 Die Referendumsfrist lief am 12. November 2003 unbenützt ab (K 2003 2871). Tabelle der Änderungen des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 (G 2003 321)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Statistikgesetz | 13. 2. 06 | K 2006 343 | G 2006 66 | § 3 | geändert |
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 39 | geändert |
+
+ordnung, Änderung
