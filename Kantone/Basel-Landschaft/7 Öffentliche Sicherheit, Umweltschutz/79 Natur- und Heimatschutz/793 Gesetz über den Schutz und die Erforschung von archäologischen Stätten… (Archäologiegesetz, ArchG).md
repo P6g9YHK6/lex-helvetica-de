@@ -4,30 +4,32 @@ nr: "793"
 title: "Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten"
 short: "Archäologiegesetz, ArchG"
 link: "https://bl.clex.ch/app/de/texts_of_law/793"
-version_date: "2003-03-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2002-12-11"
 in_force_since: "2003-03-01"
-source_format: "pdf"
+source_format: "lexwork"
 ---
 
-1
+# Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten
 
-# Gesetz über den Schutz und die Erforschung von archäologischen Stätten und Objekten (Archäologiegesetz / ArchG)
+(Archäologiegesetz, ArchG)
 
-Vom 11. Dezember 2002
+Vom 11.12.2002 (Stand 01.01.2007)
 
-GS 34.0846
+Der Landrat des Kantons Basel-Landschaft,
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 102 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^gesetz-1], beschliesst:
+gestützt auf § 102 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^preamble-1],
 
-[^gesetz-1]: GS 29.276, SGS 100
+beschliesst:
 
-## A. Grundsätze
+[^preamble-1]: GS 29.276, SGS [100](https://bl.clex.ch/data/100/de/art102)
+
+## 1 Grundsätze
 
 ### § 1 Zweck <a id="art-1"></a>
 
-Dieses Gesetz bezweckt den Schutz und die Erforschung archäologischer Stätten, archäologischer Zonen und beweglicher archäologischer Objekte.
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz und die Erforschung archäologischer Stätten, archäologischer Zonen und beweglicher archäologischer Objekte.
 
 ### § 2 Aufgaben <a id="art-2"></a>
 
@@ -35,17 +37,15 @@ Dieses Gesetz bezweckt den Schutz und die Erforschung archäologischer Stätten,
 
 <sup>2</sup> Der Kanton fördert den fachgerechten Unterhalt der geschützten archäologischen Stätten und die wissenschaftliche Erforschung der archäologischen Stätten und Zonen sowie der beweglichen Objekte.
 
-## B. Schutzobjekte
+## 2 Schutzobjekte
 
 ### § 3 Im Allgemeinen <a id="art-3"></a>
 
 <sup>1</sup> Schutzobjekte sind ortsfeste archäologische Stätten und Zonen sowie bewegliche archäologische Objekte aus dem Kantonsgebiet, die aufgrund ihres wissenschaftlich-archäologischen Wertes als Bestandteile des kulturellen Erbes von Bedeutung sind.
 
-<sup>2</sup> Den archäologischen Schutzobjekten gleichgestellt sind geologische Erscheinungsformen, insbesondere Aufschlüsse, Höhlen, Mineralien- und Fossilienfundstellen, die bei Eingriffen in den Boden unvermutet zum Vorschein kommen. Eine 2
+<sup>2</sup> Den archäologischen Schutzobjekten gleichgestellt sind geologische Erscheinungsformen, insbesondere Aufschlüsse, Höhlen, Mineralien- und Fossilienfundstellen, die bei Eingriffen in den Boden unvermutet zum Vorschein kommen. Eine allfällige Aufnahme ins Inventar der geschützten Naturobjekte oder die Formulierung von Schutzmassnahmen sind im Gesetz vom 20. November 1991[^art_3-1] über den Natur- und Landschaftsschutz geregelt.
 
-allfällige Aufnahme ins Inventar der geschützten Naturobjekte oder die Formulierung von Schutzmassnahmen sind im Gesetz vom 20. November 1991[^art_3-1] über den Natur- und Landschaftsschutz geregelt.
-
-[^art_3-1]: GS 31.59, SGS 790
+[^art_3-1]: GS 31.59, SGS [790](https://bl.clex.ch/data/790/de)
 
 ### § 4 Archäologische Stätten und Zonen <a id="art-4"></a>
 
@@ -65,11 +65,17 @@ allfällige Aufnahme ins Inventar der geschützten Naturobjekte oder die Formuli
 
 <sup>4</sup> Die Bewilligung wird erteilt, wenn die Erhaltung der Substanz oder wesentlicher Bestandteile der Stätte oder Zone gewährleistet ist.
 
-## C. Schutzmassnahmen
+## 3 Schutzmassnahmen
 
 ### § 6 Schutz von archäologischen Stätten und Zonen <a id="art-6"></a>
 
-Der Schutz von archäologischen Stätten und Zonen kann erreicht werden durch: a. Aufnahme in das Inventar der geschützten archäologischen Stätten und Zonen, b. Ausscheidung und Bezeichnung in Zonenplänen, c. archäologische Untersuchung, d. Konservierung und Restaurierung, e. Erwerb durch den Kanton. 3
+<sup>1</sup> Der Schutz von archäologischen Stätten und Zonen kann erreicht werden durch:
+
+- a. Aufnahme in das Inventar der geschützten archäologischen Stätten und Zonen;
+- b. Ausscheidung und Bezeichnung in Zonenplänen;
+- c. archäologische Untersuchung;
+- d. Konservierung und Restaurierung;
+- e. Erwerb durch den Kanton.
 
 ### § 7 Inventar der geschützten archäologischen Stätten und Zonen <a id="art-7"></a>
 
@@ -89,7 +95,7 @@ Der Schutz von archäologischen Stätten und Zonen kann erreicht werden durch: a
 
 <sup>1</sup> Archäologische Untersuchungen sind Grabungen und Untersuchungen an Geländeteilen oder Gebäuden oder Gebäudeteilen oder -überresten, die dazu dienen, archäologische Befunde zu erfassen, zu dokumentieren und für die Geschichte wichtige Erkenntnisse zu gewinnen.
 
-<sup>2</sup> Als archäologische Untersuchung gelten auch das systematische Suchen nach sowie das Auflesen und Sammeln von beweglichen archäologischen Objekten, insbesondere mit elektronischen Hilfsmitteln wie z. B. Metalldetektoren.
+<sup>2</sup> Als archäologische Untersuchung gelten auch das systematische Suchen nach sowie das Auflesen und Sammeln von beweglichen archäologischen Objekten, insbesondere mit elektronischen Hilfsmitteln wie z.B. Metalldetektoren.
 
 <sup>3</sup> Archäologische Untersuchungen dürfen nur von der Fachstelle durchgeführt werden; diese kann Drittpersonen damit beauftragen.
 
@@ -101,13 +107,13 @@ Der Schutz von archäologischen Stätten und Zonen kann erreicht werden durch: a
 
 ### § 11 Meldepflicht <a id="art-11"></a>
 
-<sup>1</sup> Wer bewegliche archäologische Objekte, archäologische Stätten oder Zonen findet oder entdeckt, muss sie unverzüglich der Fachstelle melden. 4
+<sup>1</sup> Wer bewegliche archäologische Objekte, archäologische Stätten oder Zonen findet oder entdeckt, muss sie unverzüglich der Fachstelle melden.
 
 <sup>2</sup> Die beweglichen archäologischen Objekte und die archäologischen Stätten und Zonen dürfen vom Zeitpunkt der Auffindung oder Entdeckung bis zum Eintreffen der Mitarbeiterinnen oder Mitarbeiter der Fachstelle in keiner Weise verändert werden.
 
 ### § 12 Eigentum an beweglichen archäologischen Objekten <a id="art-12"></a>
 
-Archäologische Funde sind Eigentum des Kantons.
+<sup>1</sup> Archäologische Funde sind Eigentum des Kantons.
 
 ### § 13 Baueinsprachen <a id="art-13"></a>
 
@@ -121,7 +127,7 @@ Archäologische Funde sind Eigentum des Kantons.
 
 <sup>2</sup> Bei Enteignung von landwirtschaftlichen Grundstücken muss ein Realersatz in nützlicher Distanz geleistet werden. In Ausnahmefällen kann auf die Gewährung eines Realersatzes verzichtet werden.
 
-## D. Vollzug
+## 4 Vollzug
 
 ### § 15 Kantonale Fachstelle <a id="art-15"></a>
 
@@ -133,7 +139,7 @@ Archäologische Funde sind Eigentum des Kantons.
 
 <sup>4</sup> Sie beantragt dem Regierungsrat die Aufnahme von archäologischen Stätten und Zonen in das Inventar.
 
-<sup>5</sup> Sie sorgt für eine angemessene und fachgerechte Konservierung oder Restaurierung kantonseigener archäologischer Stätten. 5
+<sup>5</sup> Sie sorgt für eine angemessene und fachgerechte Konservierung oder Restaurierung kantonseigener archäologischer Stätten.
 
 <sup>6</sup> Sie unterstützt Bemühungen um eine fachgerechte Konservierung und Restaurierung von nicht kantonseigenen archäologischen Stätten durch Beratungen, Arbeitsleistungen oder die Gewährung von finanziellen Beiträgen.
 
@@ -141,13 +147,13 @@ Archäologische Funde sind Eigentum des Kantons.
 
 ### § 16 Direktion <a id="art-16"></a>
 
-Die zuständige Direktion erlässt die Verfügungen, die sich auf dieses Gesetz abstützen, soweit es nichts anderes bestimmt.
+<sup>1</sup> Die zuständige Direktion erlässt die Verfügungen, die sich auf dieses Gesetz abstützen, soweit es nichts anderes bestimmt.
 
 ### § 17 Provisorische Schutzmassnahmen <a id="art-17"></a>
 
 <sup>1</sup> Die kantonale Fachstelle kann für gefährdete archäologische Stätten und Zonen provisorische Schutzmassnahmen verfügen, wie Veränderungsverbote und die provisorische Eintragung im Inventar der geschützten archäologischen Stätten und Zonen.
 
-<sup>2</sup> Provisorische Schutzmassnahmen sind innert dreier Monate durch den Regierungsrat zu genehmigen. Sie fallen ein Jahr nach ihrer Genehmigung dahin. In Ausnahmefällen kann sie der Regierungsrat um ein Jahr verlängern.
+<sup>2</sup> Provisorische Schutzmassnahmen sind innert 3 Monate durch den Regierungsrat zu genehmigen. Sie fallen 1 Jahr nach ihrer Genehmigung dahin. In Ausnahmefällen kann sie der Regierungsrat um 1 Jahr verlängern.
 
 <sup>3</sup> Beschwerden gegen provisorische Schutzmassnahmen haben keine aufschiebende Wirkung.
 
@@ -165,27 +171,25 @@ Die zuständige Direktion erlässt die Verfügungen, die sich auf dieses Gesetz 
 
 ### § 20 Anmerkung im Grundbuch <a id="art-20"></a>
 
-<sup>1</sup> Für Grundstücke, auf denen sich geschützte archäologische Stätten oder Zonen 6
-
-befinden, ist gemäss Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öffentlichrechtliche Eigentumsbeschränkung "geschützte archäologische Stätte" oder "geschützte archäologische Zone" anzumerken.[^art_20-1]
+<sup>1</sup> Für Grundstücke, auf denen sich geschützte archäologische Stätten oder Zonen befinden, ist gemäss Artikel 962 des Schweizerischen Zivilgesetzbuches im Grundbuch die öffentlichrechtliche Eigentumsbeschränkung «geschützte archäologische Stätte» oder «geschützte archäologische Zone» anzumerken.[^art_20-1]
 
 <sup>2</sup> Die kantonale Fachstelle veranlasst Eintragung und Löschung solcher Anmerkungen.
 
 <sup>3</sup> Das Grundbuchamt teilt Handänderungen an Grundstücken, für die eine solche Anmerkung eingetragen ist, der kantonalen Fachstelle mit.
 
-[^art_20-1]: Diese Vorschrift bedarf der Genehmigung des Bundesrates (Art. 962 Abs. 2 ZGB; vgl. SR 172.068).
+[^art_20-1]: Vom Bundesrat genehmigt am 10. Februar 2010 (GS 37.28).
 
 ### § 21 Aufsicht <a id="art-21"></a>
 
-Der Gemeinderat und die kantonale Fachstelle wachen über die Einhaltung der Schutzvorschriften für die geschützten archäologischen Stätten und Zonen.
+<sup>1</sup> Der Gemeinderat und die kantonale Fachstelle wachen über die Einhaltung der Schutzvorschriften für die geschützten archäologischen Stätten und Zonen.
 
 ### § 22 Wiederherstellungspflicht <a id="art-22"></a>
 
-Werden geschützte archäologische Stätten, archäologische Zonen oder bewegliche archäologische Objekte beeinträchtigt oder zerstört, legt der Regierungsrat auf Antrag der kantonalen Fachstelle die erforderlichen Wiederherstellungsmassnahmen fest.
+<sup>1</sup> Werden geschützte archäologische Stätten, archäologische Zonen oder bewegliche archäologische Objekte beeinträchtigt oder zerstört, legt der Regierungsrat auf Antrag der kantonalen Fachstelle die erforderlichen Wiederherstellungsmassnahmen fest.
 
 ### § 23 Beiträge an archäologische Stätten und Zonen sowie bewegliche archäologische Objekte <a id="art-23"></a>
 
-Der Kanton kann an die Konservierung und die Restaurierung geschützter archäologischer Stätten und an diejenige beweglicher archäologischer Objekte Beiträge gewähren.
+<sup>1</sup> Der Kanton kann an die Konservierung und die Restaurierung geschützter archäologischer Stätten und an diejenige beweglicher archäologischer Objekte Beiträge gewähren.
 
 ### § 24 Urheberrechte <a id="art-24"></a>
 
@@ -193,26 +197,38 @@ Der Kanton kann an die Konservierung und die Restaurierung geschützter archäol
 
 <sup>2</sup> Werden andere Personen zur Durchführung und Auswertung von archäologischen Untersuchungen beigezogen, sind die Urheberrechte dem Kanton vertraglich zu sichern.
 
-## E. Straf- und Schlussbestimmungen
+## 5 Straf- und Schlussbestimmungen
 
 ### § 25 Übertretungen <a id="art-25"></a>
 
-<sup>1</sup> Wer ortsfeste archäologische Schutzobjekte oder bewegliche archäologische Objekte ohne Bewilligung verändert, zerstört, in ihrem Bestand gefährdet oder sie in ihrem Wert oder in ihrer Wirkung beeinträchtigt, wird mit Haft oder mit Busse 7
+<sup>1</sup> Wer ortsfeste archäologische Schutzobjekte oder bewegliche archäologische Objekte ohne Bewilligung verändert, zerstört, in ihrem Bestand gefährdet oder sie in ihrem Wert oder in ihrer Wirkung beeinträchtigt, wird mit Busse bestraft.
 
-bis 100'000 Franken bestraft.
-
-<sup>2</sup> Handelt der Täter oder die Täterin fahrlässig, ist die Strafe Busse.
+<sup>2</sup> In schweren Fällen kann die Busse auf CHF 100'000 erhöht werden.
 
 <sup>3</sup> Die Bussen sollen für die Archäologie Verwendung finden.
 
 ### § 26 Aufhebung bisherigen Rechts <a id="art-26"></a>
 
-Die Verordnung vom 10. Oktober 1921[^art_26-1] betreffend die Erhaltung von Altertümern wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 10. Oktober 1921[^art_26-1] betreffend die Erhaltung von Altertümern wird aufgehoben.
 
 [^art_26-1]: GS 16.1007, SGS 791.2
 
 ### § 27 Inkrafttreten <a id="art-27"></a>
 
-Dieses Gesetz tritt auf Beschluss des Regierungsrates in Kraft[^art_27-1].
+<sup>1</sup> Dieses Gesetz tritt auf Beschluss des Regierungsrates in Kraft[^art_27-1].
 
 [^art_27-1]: Vom Regierungsrat am 18. Februar 2003 auf den 1. März 2003 in Kraft gesetzt.
+
+Fundstelle: GS 34.0846
+
+## Anhänge
+
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/214)
+
+## Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 11.12.2002 | 01.03.2003 | Erlass | Erstfassung | GS 34.0846 |
+| 21.04.2005 | 01.01.2007 | § 25 Abs. 1 | geändert | GS 35.1089 |
+| 21.04.2005 | 01.01.2007 | § 25 Abs. 2 | geändert | GS 35.1089 |
