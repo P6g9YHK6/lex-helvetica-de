@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -12,6 +12,7 @@
 | [414.411.9](414.411.9%20Geb%C3%BChrenordnung%20f%C3%BCr%20die%20Ben%C3%BCtzung%20von%20R%C3%A4umen%20der%20P%C3%A4dagogischen%20Hochschule.md) | Gebührenordnung für die Benützung von Räumen der Pädagogischen Hochschule |  | 2003-01-01 | 2003-01-01 |
 | [414.412](414.412%20Reglement%20%C3%BCber%20die%20Zulassung%20f%C3%BCr%20das%20Studium%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Zulassung für das Studium an der Pädagogischen Hochschule Zürich |  | 2005-01-01 | 2006-10-23 |
 | [414.412.1](414.412.1%20Reglement%20zur%20Eignungsabkl%C3%A4rung%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement zur Eignungsabklärung an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
+| [414.412.2](414.412.2%20Reglement%20zum%20ausserschulischen%20Praktikum.md) | Reglement zum ausserschulischen Praktikum |  | 2007-01-01 | 2007-01-01 |
 | [414.413](414.413%20Verordnung%20%C3%BCber%20das%20besondere%20Aufnahmeverfahren%20an%20der%20P%C3%A4dagogischen%20Hochschule.md) | Verordnung über das besondere Aufnahmeverfahren an der Pädagogischen Hochschule |  | 2002-10-01 | 2002-10-01 |
 | [414.414](414.414%20Reglement%20%C3%BCber%20die%20Pr%C3%BCfungen%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement über die Prüfungen an der Pädagogischen Hochschule Zürich |  | 2005-06-01 | 2005-06-01 |
 | [414.414.5](414.414.5%20Reglement%20f%C3%BCr%20den%20Instrumentalunterricht%20an%20der%20P%C3%A4dagogischen%20Hochschule%20Z%C3%BCrich.md) | Reglement für den Instrumentalunterricht an der Pädagogischen Hochschule Zürich |  | 2006-10-23 | 2006-10-23 |

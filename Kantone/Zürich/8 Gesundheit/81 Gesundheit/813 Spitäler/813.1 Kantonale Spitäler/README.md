@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -18,3 +18,5 @@
 | [813.118](813.118%20Verf%C3%BCgung%20der%20Direktion%20des%20Gesundheitswesens%20%C3%BCber%20die%20Personalaussch%C3%BCsse%E2%80%A6%20%28Personalausschussverf%C3%BCgung%29.md) | Verfügung der Direktion des Gesundheitswesens über die Personalausschüsse in den kantonalen Krankenhäusern | Personalausschussverfügung | 1999-07-01 | 1999-07-01 |
 | [813.121](813.121%20Verordnung%20%C3%BCber%20die%20Pauschalierung%20von%20Staatsbeitr%C3%A4gen%20im%20Gesundheitswesen.md) | Verordnung über die Pauschalierung von Staatsbeiträgen im Gesundheitswesen |  | 2006-01-01 | 2006-01-01 |
 | [813.13](813.13%20Patientinnen-%20und%20Patientengesetz.md) | Patientinnen- und Patientengesetz |  | 2005-01-01 | 2005-01-01 |
+| [813.15](813.15%20Gesetz%20%C3%BCber%20das%20Universit%C3%A4tsspital%20Z%C3%BCrich%20%28USZG%29.md) | Gesetz über das Universitätsspital Zürich | USZG | 2007-01-01 | 2007-01-01 |
+| [813.16](813.16%20Gesetz%20%C3%BCber%20das%20Kantonsspital%20Winterthur%20%28KSWG%29.md) | Gesetz über das Kantonsspital Winterthur | KSWG | 2007-01-01 | 2007-01-01 |

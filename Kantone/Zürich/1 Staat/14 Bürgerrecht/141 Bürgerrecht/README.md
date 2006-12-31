@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [141.11](141.11%20Verordnung%20%C3%BCber%20das%20Gemeinde-%20und%20das%20Kantonsb%C3%BCrgerrecht%20%28Kantonale%20B%C3%BCrgerrechtsverordnung%29.md) | Verordnung über das Gemeinde- und das Kantonsbürgerrecht | Kantonale Bürgerrechtsverordnung | 2006-01-01 | 2006-01-01 |
+| [141.11](141.11%20B%C3%BCrgerrechtsverordnung%20%28B%C3%BCV%29.md) | Bürgerrechtsverordnung | BüV | 2006-01-01 | 2007-01-01 |
