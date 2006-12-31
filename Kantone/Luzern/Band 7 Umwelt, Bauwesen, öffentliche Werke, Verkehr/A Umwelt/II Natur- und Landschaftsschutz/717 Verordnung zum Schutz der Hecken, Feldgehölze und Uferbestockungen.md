@@ -3,7 +3,7 @@ canton: "LU"
 nr: "717"
 title: "Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen"
 link: "https://srl.lu.ch/app/de/texts_of_law/717"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1989-12-19"
 in_force_since: "2004-04-01"
@@ -112,7 +112,7 @@ III. Schlussbestimmungen
 
 ## § 12 <sup>19</sup> Strafbestimmungen <a id="art-12"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung ein Schutzobjekt zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Gefängnis bis zu einem Jahr oder Busse bis 100000 Franken bestraft. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung ein Schutzobjekt zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>19a</sup>
 
 <sup>2</sup> Wer gegen die Verbote der §§ 3 Absatz 2, 4 Absatz 3 und 5 Absatz 3 verstösst, wird gemäss § 53 Absatz 2b des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken, bestraft.
 
@@ -130,4 +130,53 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Bühler
 
-Der Staatsschreiber: Baumeler
+Der Staatsschreiber: Baumeler * G 1990 262. Fassung des Titels gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 SRL Nr. 760. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+4 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+5 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+6 SR 921.0
+
+7 Gemäss Anhang 4.3 und 4.5 der Verordnung des Bundesrates über umweltgefährdende Stoffe (Stoffverordnung) vom 9. Juni 1986 in der Fassung vom 16. September 1992 (SR 814.013) dürfen Pflanzenbehandlungsmittel, Dünger und diesen gleichgestellte Erzeugnisse in Hecken und Feldgehölzen (inkl. Uferbestockungen) nicht verwendet werden. Das Verbot gilt auch für einen Streifen von drei Metern Breite entlang von Hecken, Feldgehölzen und oberirdischen Gewässern.
+
+8 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+9 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+10 Eingefügt durch Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+11 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+12 Aufgehoben durch Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+13 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde in den §§ 8 und 9 die Bezeichnung «Amt für Natur- und Landschaftsschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+14 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+15 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+17 Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+18 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+19 Fassung gemäss Änderung vom 19. März 1993, in Kraft seit dem 1. April 1993 (G 1993 174).
+
+19a Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451).
+
+20 G 1987 93 (SRL Nr. 717) Tabelle der Änderungen der Verordnung zum Schutz der Hecken, Feldgehölze und Uferbestockungen vom 19. Dezember 1989 (G 1990 262)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 19. 3. 93 | K 1993 680 | G 1993 174 | § 6 Titel, Ingress, §§ 1–5, 8–12 | aufgehoben geändert |
+| 2.  Änderung | 23. 3. 04 | — | G 2004 176 | § 10 Ingress, § 9 | aufgehoben geändert |
+| 3.  Änderung | 12. 12. 06 | — | G 2006 451 | § 12 | geändert |
