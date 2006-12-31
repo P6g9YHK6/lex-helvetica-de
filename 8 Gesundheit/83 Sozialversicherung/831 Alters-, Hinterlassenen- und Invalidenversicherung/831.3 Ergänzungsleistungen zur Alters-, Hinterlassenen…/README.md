@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -19,6 +19,7 @@
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202004%20der%20Krankenpflegeversicherung%E2%80%A6%20%282003%29.md) | Verordnung des EDI vom 17. November 2003 über die kantonalen Durchschnittsprämien 2004 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2004-01-01 | 2004-01-01 ([AS 2003 4303](https://fedlex.data.admin.ch/eli/oc/2003/640)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202005%20der%20Krankenpflegeversicherung%E2%80%A6%20%282004%29.md) | Verordnung des EDI vom 20. Oktober 2004 über die kantonalen Durchschnittsprämien 2005 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2005-01-01 | 2005-01-01 ([AS 2004 4569](https://fedlex.data.admin.ch/eli/oc/2004/698)) |
 | [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202006%20der%20Krankenpflegeversicherung%E2%80%A6%20%282005%29.md) | Verordnung des EDI vom 25. Oktober 2005 über die kantonalen Durchschnittsprämien 2006 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2006-01-01 | 2006-01-01 ([AS 2005 5197](https://fedlex.data.admin.ch/eli/oc/2005/715)) |
+| [831.309.1](831.309.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202007%20der%20Krankenpflegeversicherung%E2%80%A6%20%282006%29.md) | Verordnung des EDI vom 24. Oktober 2006 über die kantonalen Durchschnittsprämien 2007 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2007-01-01 | 2007-01-01 ([AS 2006 4819](https://fedlex.data.admin.ch/eli/oc/2006/742)) |
 | [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%201999%20der%20Krankenpflegeversicherung%E2%80%A6%20%281998%29.md) | Verordnung vom 28. Oktober 1998 über die kantonalen Durchschnittsprämien 1999 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 1999-01-01 | 1999-01-01 ([AS 1998 2921](https://fedlex.data.admin.ch/eli/oc/1998/2921_2921_2921)) |
 | [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202000%20der%20Krankenpflegeversicherung%E2%80%A6%20%281999%29.md) | Verordnung vom 8. November 1999 über die kantonalen Durchschnittsprämien 2000 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2000-01-01 | 2000-01-01 ([AS 1999 3602](https://fedlex.data.admin.ch/eli/oc/1999/519)) |
 | [831.309.1](831.309.1%20Verordnung%20%C3%BCber%20die%20kantonalen%20Durchschnittspr%C3%A4mien%202001%20der%20Krankenpflegeversicherung%E2%80%A6%20%282000%29.md) | Verordnung vom 25. Oktober 2000 über die kantonalen Durchschnittsprämien 2001 der Krankenpflegeversicherung für die Berechnung der Ergänzungsleistungen |  | 2001-01-01 | 2001-01-01 ([AS 2000 2672](https://fedlex.data.admin.ch/eli/oc/2000/436)) |
