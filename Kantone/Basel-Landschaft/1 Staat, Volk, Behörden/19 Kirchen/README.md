@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [191](191%20Kirchengesetz.md) | Kirchengesetz |  | 2004-01-01 | 2007-01-01 |
-| [191.1](191.1%20Kirchendekret.md) | Kirchendekret |  | 2003-01-01 | 2003-01-01 |
+| [191.1](191.1%20Kirchendekret.md) | Kirchendekret |  | 2003-01-01 | 2007-01-01 |
 | [191.11](191.11%20Regierungsratsbeschluss%20betreffend%20die%20Zugeh%C3%B6rigkeit%20der%20Kantonseinwohner%20zu%20den%20drei%20Landeskirchen%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Zugehörigkeit der Kantonseinwohner zu den drei Landeskirchen des Kantons Basel-Landschaft |  | 1950-12-01 | 1950-12-01 |
 | [191.12](191.12%20Regierungsratsbeschluss%20betreffend%20die%20Wahl%20der%20Pfarrer%20in%20den%20drei%20Landeskirchen%20des%20Kantons%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Wahl der Pfarrer in den drei Landeskirchen des Kantons Basel-Landschaft |  | 1957-07-23 | 1957-07-23 |
 | [191.2](191.2%20Dekret%20%C3%BCber%20die%20Stiftung%20Kirchengut.md) | Dekret über die Stiftung Kirchengut |  | 2007-01-01 | 2007-01-01 |
