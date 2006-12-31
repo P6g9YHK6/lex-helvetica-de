@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
+![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
 
 ## Erlasse
 
@@ -51,6 +51,7 @@
 | [790.447](790.447%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABB%C3%BCrtenfluh-Arifluh%C2%BB%2C%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Bürtenfluh-Arifluh», Lauwil |  | 2007-01-01 | 2007-01-01 |
 | [790.449](790.449%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABZangenweidli%C2%BB%2C%20Gelterkinden.md) | Verordnung über das Naturschutzgebiet «Zangenweidli», Gelterkinden |  | 2007-01-01 | 2007-01-01 |
 | [790.450](790.450%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABH%C3%A4xenbl%C3%A4tz-Brangboden%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Häxenblätz-Brangboden», Bretzwil |  | 2007-01-01 | 2007-01-01 |
+| [790.451](790.451%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBinzenberg-Schweini%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Binzenberg-Schweini», Bretzwil |  | 2007-01-01 | 2007-01-01 ([BL 2014.114](https://bl.clex.ch/api/de/change_documents/file_dictionaries/123/pdf_file)) |
 | [790.452](790.452%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABBalsberg%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Balsberg», Bretzwil |  | 2007-01-01 | 2007-01-01 |
 | [790.453](790.453%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRamstein-Aleten%C2%BB%2C%20Bretzwil%20und%20Lauwil.md) | Verordnung über das Naturschutzgebiet «Ramstein-Aleten», Bretzwil und Lauwil |  | 2002-01-30 | 2002-01-30 |
 | [790.454](790.454%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABRiedberg-Stierenberg%C2%BB%2C%20Bretzwil.md) | Verordnung über das Naturschutzgebiet «Riedberg-Stierenberg», Bretzwil |  | 2007-01-01 | 2007-01-01 |
