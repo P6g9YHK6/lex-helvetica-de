@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 2. September 1999 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2001-01-01 | 2006-01-01 ([AS 2005 4545](https://fedlex.data.admin.ch/eli/oc/2005/591)) |
+| [641.20](641.20%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28Mehrwertsteuergesetz%2C%20MWSTG%29.md) | Bundesgesetz vom 2. September 1999 über die Mehrwertsteuer (Mehrwertsteuergesetz, MWSTG) | MWSTG | 2001-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [641.201](641.201%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Mehrwertsteuer%20%28MWSTGV%29.md) | Verordnung vom 29. März 2000 zum Bundesgesetz über die Mehrwertsteuer (MWSTGV) | MWSTGV | 2001-01-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [641.201.1](641.201.1%20Verordnung%20des%20EFD%20%C3%BCber%20elektronische%20Daten%20und%20Informationen%20%28ElDI-V%29.md) | Verordnung des EFD vom 30. Januar 2002 über elektronische Daten und Informationen (ElDI-V) | ElDI-V | 2002-03-01 | 2002-03-01 ([AS 2002 259](https://fedlex.data.admin.ch/eli/oc/2002/55)) |
 | [641.201.31](641.201.31%20Verordnung%20des%20EFD%20%C3%BCber%20die%20steuerbefreite%20Einfuhr%20von%20Gegenst%C3%A4nden%20in%20kleinen%20Mengen%E2%80%A6.md) | Verordnung des EFD vom 20. Juni 2000 über die steuerbefreite Einfuhr von Gegenständen in kleinen Mengen, von unbedeutendem Wert oder mit geringfügigem Steuerbetrag |  | 2001-01-01 | 2002-03-01 ([AS 2002 335](https://fedlex.data.admin.ch/eli/oc/2002/73)) |
