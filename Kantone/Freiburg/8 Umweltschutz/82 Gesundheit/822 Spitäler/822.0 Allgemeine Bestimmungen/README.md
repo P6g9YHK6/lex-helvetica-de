@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2003-01-01 |
+| [822.0.1](822.0.1%20Gesetz%20%C3%BCber%20das%20freiburger%20spital%20%28HFRG%29.md) | Gesetz über das freiburger spital | HFRG | 2003-01-01 | 2007-01-01 ([FR 2006_060](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1541/pdf_file)) |
 | [822.0.11](822.0.11%20Ausf%C3%BChrungsverordnung%20zum%20Spitalgesetz.md) | Ausführungsverordnung zum Spitalgesetz |  | 2005-01-01 | 2005-01-01 |
 | [822.0.21](822.0.21%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20und%20Geburtsh%C3%A4user.md) | Verordnung über die Liste der Spitäler und Geburtshäuser |  | 2005-08-01 | 2005-08-01 |
 | [822.0.22](822.0.22%20Verordnung%20%C3%BCber%20die%20Liste%20der%20Spit%C3%A4ler%20ausserhalb%20des%20Kantons%20Freiburg.md) | Verordnung über die Liste der Spitäler ausserhalb des Kantons Freiburg |  | 2005-01-01 | 2005-01-01 |
