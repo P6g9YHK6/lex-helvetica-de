@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [946.201](946.201%20Bundesgesetz%20%C3%BCber%20aussenwirtschaftliche%20Massnahmen.md) | Bundesgesetz vom 25. Juni 1982 über aussenwirtschaftliche Massnahmen |  | 1983-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [946.201.1](946.201.1%20Verordnung%20%C3%BCber%20die%20%C3%9Cberwachung%20der%20Einfuhr%20bestimmter%20Industrieg%C3%BCter.md) | Verordnung vom 11. September 2002 über die Überwachung der Einfuhr bestimmter Industriegüter |  | 2002-09-12 | 2002-09-12 ([AS 2002 3191](https://fedlex.data.admin.ch/eli/oc/2002/477)) |
 | [946.202](946.202%20Bundesgesetz%20%C3%BCber%20die%20Kontrolle%20zivil%20und%20milit%C3%A4risch%20verwendbarer%20G%C3%BCter%E2%80%A6%20%28G%C3%BCterkontrollgesetz%2C%20GKG%29.md) | Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG) | GKG | 1997-10-01 | 2004-08-01 ([AS 2004 3503](https://fedlex.data.admin.ch/eli/oc/2004/468)) |
 | [946.202.1](946.202.1%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Ein-%20und%20Durchfuhr%20zivil%20und%20milit%C3%A4risch%E2%80%A6%20%28G%C3%BCterkontrollverordnung%2C%20GKV%29%20%281997%29.md) | Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV) | GKV | 1997-10-01 | 2006-08-01 ([AS 2006 2747](https://fedlex.data.admin.ch/eli/oc/2006/427)) |
