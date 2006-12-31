@@ -3,118 +3,210 @@ canton: "GL"
 nr: "IX D/2/1"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 link: "https://www.lexfind.ch/fe/de/tol/7353"
-version_date: "2006-05-07"
+version_date: "2007-01-01"
 type: "Gesetz"
 in_force_since: "2004-05-02"
 source_format: "pdf"
 ---
 
-Kanton Glarus
-
 # IX D/2/1
-
-2004
 
 ## Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht
 
-(Erlassen von der Landsgemeinde am 1. Mai 1994)
+Vom 1. Mai 1994 (Stand 1. Januar 2007)
 
-(Genehmigt vom Eidgenössischen Justiz- und Polizeidepartement am 31. Oktober 1994)
+Die Landsgemeinde,
 
-## Die Landsgemeinde, gestützt auf die Artikel 5, 56, 58 Absatz 2, 90 und 91 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB), beschliesst:
+gestützt auf die Artikel 5, 56, 58 Absatz 2, 90 und 91 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB),
 
-## I. Zuständigkeiten
+beschliesst:
 
-### Art. 1* Zuständige kantonale Verwaltungsbehörde <a id="art-1"></a>
+### 1. Zuständigkeiten
 
-### 1 Der Regierungsrat bezeichnet die zuständige kantonale Verwaltungsbehörde nach Artikel 90 Buchstaben a, c, d und e BGBB.
+#### Art.
 
-### 2 Sie entscheidet insbesondere über: a. Ausnahmen vom Realteilungs- und Zerstückelungsverbot (Art. 60 BGBB); b. Bewilligungen für den Erwerb von landwirtschaftlichen Gewerben und Grundstücken (Art. 61–65 BGBB); c. Bewilligungen von Darlehen von Dritten, die durch ein die Belastungsgrenze übersteigendes Grundpfandrecht gesichert werden (Art. 76 Abs. 2 BGBB); d. Anmerkungen im Grundbuch bei landwirtschaftlichen Grundstücken in der Bauzone und bei nichtlandwirtschaftlichen Grundstücken ausserhalb der Bauzone (Art. 86 BGBB); e. Ertragswertschätzungen (Art. 87 BGBB) auf Antrag der Kantonalen Liegenschaften-Schätzungskommission.
+1 Zuständige kantonale Verwaltungsbehörde *
 
-### 3 Ausserdem trifft die zuständige kantonale Verwaltungsbehörde auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat, Feststellungsverfügungen im Rahmen ihrer Zuständigkeit (Art. 84 BGBB).
+<sup>1</sup> Der Regierungsrat bezeichnet die zuständige kantonale Verwaltungsbehörde nach Artikel 90 Buchstaben a, c, d und e BGBB. *
 
-#### Art. 2* Kantonale Liegenschaften-Schätzungskommission <a id="art-2"></a>
+<sup>2</sup> Sie entscheidet insbesondere über: a. Ausnahmen vom Realteilungs- und Zerstückelungsverbot (Art. 60 BGBB); b. Bewilligungen für den Erwerb von landwirtschaftlichen Gewerben und Grundstücken (Art. 61–65]] BGBB); c. Bewilligungen von Darlehen von Dritten, die durch ein die Belastungsgrenze übersteigendes Grundpfandrecht gesichert werden (Art. 76 Abs. 2 BGBB); d. Anmerkungen im Grundbuch bei landwirtschaftlichen Grundstücken in der Bauzone und bei nichtlandwirtschaftlichen Grundstücken ausserhalb der Bauzone (Art. 86 BGBB); e. Ertragswertschätzungen (Art. 87 BGBB) auf Antrag der Kantonalen Liegenschaften-Schätzungskommission.
 
-### 1 Die Kantonale Liegenschaften-Schätzungskommission amtet als Fachkommission für die zuständige kantonale Verwaltungsbehörde. Sie nimmt in deren Auftrag Ertragswertschätzungen vor und stellt ihr Antrag. Sie kann von der zuständigen kantonalen Verwaltungsbehörde auch zu anderweitigen Begutachtungen herangezogen werden.
+<sup>3</sup> Ausserdem trifft die zuständige kantonale Verwaltungsbehörde auf Antrag einer Partei, die daran ein schutzwürdiges Interesse hat, Feststellungsverfügungen im Rahmen ihrer Zuständigkeit (Art. 84 BGBB). *
 
-### 2 Die Kantonale Liegenschaften-Schätzungskommission besteht aus dem Präsidenten, vier Mitgliedern, von denen mindestens zwei dem Bauernstand
+#### Art.
 
-## IX D/2/1
+2 Kantonale Liegenschaften-Schätzungskommission
 
-## angehören müssen, und zwei Ersatzmitgliedern. Wahlbehörde ist der Regierungsrat. Die Kommission bestimmt ihren Sekretär.
+<sup>1</sup> Die Kantonale Liegenschaften-Schätzungskommission amtet als Fachkommission für die zuständige kantonale Verwaltungsbehörde. Sie nimmt in deren Auftrag Ertragswertschätzungen vor und stellt ihr Antrag. Sie kann von der zuständigen kantonalen Verwaltungsbehörde auch zu anderweitigen Begutachtungen herangezogen werden. *
 
-### 3 Die Schätzungen werden in der Regel vom Kommissionspräsidenten bzw. seinem Stellvertreter und einem Mitglied durchgeführt.
-
-### 4 Die Kostentragung für amtliche Ertragswertschätzungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^4_die_kostentragung_für_amtliche_ertrags-1]. In den übrigen Fällen stellt die zu-
-
-[^4_die_kostentragung_für_amtliche_ertrags-1]: GS III G/1; den Eigentümern werden 4 Promille des Ertragswertes, mindestens jedoch 150 Franken als Schätzungskosten verrechnet (B des RR vom 22. April 1996).
-
-## ständige kantonale Verwaltungsbehörde dem Auftraggeber nach Aufwand Rechnung.
-
-### Art. 3* Aufsichtsbehörde Beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b BGBB ist ein nicht der verfügenden Verwaltungsbehörde vorgesetztes Departement. <a id="art-3"></a>
-
-### Art. 4 Beschwerdeinstanz Beschwerdeinstanz im Sinne von Artikel 90 Buchstabe f BGBB ist das Verwaltungsgericht. <a id="art-4"></a>
-
-### Art. 5* Zivilgerichtliche Behörden <a id="art-5"></a>
-
-### 1 Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke, Kaufs- und Vorkaufsrechte sowie Gewinnansprüche an solchen (Art. 11– 57 BGBB) entscheidet im Streitfall die zuständige Kammer des Kantonsgerichtes.
-
-### 2 Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder der Person in eingetragener Partnerschaft zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der Einzelrichter in Zivilsachen des Kantonsgerichtes zuständig.
-
-## Il. Ergänzendes kantonales Recht
-
-### Art. 6* Kleine landwirtschaftliche Betriebe in den Bergzonen III und IV sowie Alpbetriebe (Art. 5 BGBB) Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen neben landwirtschaftlichen Gewerben im Sinne von Artikel 7 BGBB: a. kleine landwirtschaftliche Betriebe, zu deren Bewirtschaftung mindestens die Hälfte einer Standardarbeitskraft im Sinne des Bundesrechts erforderlich ist, sofern die betriebsnotwendigen Ökonomiegebäude und <a id="art-6"></a>
+<sup>2</sup> Die Kantonale Liegenschaften-Schätzungskommission besteht aus dem Präsidenten, vier Mitgliedern, von denen mindestens zwei dem Bauernstand angehören müssen, und zwei Ersatzmitgliedern. Wahlbehörde ist der Regierungsrat. Die Kommission bestimmt ihren Sekretär.
 
 ## IX D/2/1
 
-## mindestens 80 Prozent der landwirtschaftlichen Nutzfläche in den Bergzonen III und IV gemäss landwirtschaftlichen Produktionskataster liegen; b. Alpbetriebe mit über 30 Grossviehstössen nach Alpurbar.
+<sup>3</sup> Die Schätzungen werden in der Regel vom Kommissionspräsidenten bzw. seinem Stellvertreter und einem Mitglied durchgeführt.
 
-### Art. 7 Vorkaufsrechte (Art. 56 Abs. 1 BGBB) Es werden folgende Vorkaufsrechte eingeräumt: a. an landwirtschaftlichen Grundstücken für Bodenverbesserungs-Körperschaften, sofern das Grundstück in deren Beizugsgebiet liegt und der Erwerb dem Zweck der Körperschaft dient; b. an privaten Allmeinden, Alpen und Weiden für Ortsgemeinden und Tagwen, Allmeind- und Alpgenossenschaften sowie ähnliche Körperschaften; c. an Nutzungs- und Anteilsrechten an einer Allmeind, Alp oder Weide für Körperschaften wie Allmeind- oder Alpgenossenschaften, die Eigentümer dieser Allmeind, Alp oder Weide sind. <a id="art-7"></a>
+<sup>4</sup> Die Kostentragung für amtliche Ertragswertschätzungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^ix_d_2_1-1]. In den übrigen Fällen stellt die zuständige kantonale Verwaltungsbehörde dem Auftraggeber nach Aufwand Rechnung. *
 
-### Art. 8 Rangfolge der Berechtigten (Art. 56 Abs. 2 BGBB) <a id="art-8"></a>
+[^ix_d_2_1-1]: GS III G/1; den Eigentümern werden 4 Promille des Ertragswertes, mindestens jedoch 150 Franken als Schätzungskosten verrechnet (B des RR vom 22. April 1996).
 
-### 1 Die gesetzlichen Vorkaufsrechte des Bundesrechts gehen den kantonalen Vorkaufsrechten vor.
+### Art.
 
-### 2 Die kantonalen Vorkaufsrechte können in folgender Rangfolge ausgeübt werden: 1. Ortsgemeinden und Tagwen, 2. übrige Körperschaften im Sinne von Artikel 7.
+3 * Aufsichtsbehörde
 
-### 3 Machen mehrere Berechtigte im gleichen Rang ihr Vorkaufsrecht geltend, so erhält derjenige den Vorzug, der die Interessen der ortsansässigen Viehbesitzer vertritt.
+<sup>1</sup> Beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b BGBB ist ein nicht der verfügenden Verwaltungsbehörde vorgesetztes Departement.
 
-#### Art. 9 Realteilungs- und Zerstückelungsverbot (Art. 58 Abs. 2 BGBB) Die Zerstückelung von landwirtschaftlichen Grundstücken in kleinere Parzellen als 1 ha ist unzulässig. <a id="art-9"></a>
+### Art.
 
-## III. Verfahrensvorschriften; Strafbestimmung
+4 Beschwerdeinstanz
 
-### Art. 10 Grundsatz <a id="art-10"></a>
+<sup>1</sup> Beschwerdeinstanz im Sinne von Artikel 90 Buchstabe f BGBB ist das Verwaltungsgericht.
 
-### 1 Das Verfahren vor den Verwaltungsbehörden und dem Verwaltungsgericht richtet sich unter Vorbehalt des Bundesrechts und der nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
+### Art.
 
-### 2 Die zivilgerichtlichen Verfahren richten sich nach den einschlägigen zivilprozessualen Bestimmungen.
+5 Zivilgerichtliche Behörden
 
-## IX D/2/1
+<sup>1</sup> Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke, Kaufs- und Vorkaufsrechte sowie Gewinnansprüche an solchen (Art. 11–57 BGBB) entscheidet im Streitfall die zuständige Kammer des Kantonsgerichtes.
 
-### Art. 11* Ertragswertschätzung Geht es um die Bewilligung eines Kaufgeschäftes gemäss den Artikeln 61ff. BGBB, so ist dem Gesuch auch eine Ertragswertschätzung beizulegen. Die zuständige kantonale Verwaltungsbehörde entscheidet, ob eine bereits vorhandene Schätzung früheren Datums genügt. <a id="art-11"></a>
+<sup>2</sup> Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung des Ehegatten oder der Person in eingetragener Partnerschaft zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der Einzelrichter in Zivilsachen des Kantonsgerichtes zuständig. *
 
-### Art. 12** . . . . . . <a id="art-12"></a>
+### 2. Ergänzendes kantonales Recht
 
-### Art. 13 Auskunftspflicht der Behörden Die mit dem Vollzug des BGBB betrauten Behörden orientieren sich auf Anfrage gegenseitig über die von ihnen in diesem Zusammenhang erlassenen Entscheide. <a id="art-13"></a>
+#### Art.
 
-### Art. 14 Strafbestimmung <a id="art-14"></a>
+6 Kleine landwirtschaftliche Betriebe in den Bergzonen III und IV sowie Alpbetriebe (Art. 5 BGBB) *
 
-### 1 Wer im Bewilligungsverfahren vorsätzlich falsche Angaben macht oder erhebliche Tatsachen verschweigt, wird mit Haft oder Busse bestraft.
-
-### 2 Die Anwendung von Artikel 251 StGB über Urkundenfälschung oder von
-
-#### Artikel 253 StGB über Erschleichung einer falschen Beurkundung bleibt vorbehalten. <a id="art-253"></a>
-
-## IV. Schlussbestimmungen
-
-### Art. 15 Aufhebung bisherigen Rechts Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, namentlich das Einführungsgesetz vom <a id="art-15"></a>
-
-### 3. Mai 1953 zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes, das Gesetz vom 2. Mai 1948 betreffend die Einführung des Bundesgesetzes vom 12. Dezember 1940 über die Entschuldung landwirtschaftlicher Heimwesen sowie der Beschluss vom 6. Mai 1951 betreffend die Entschuldung landwirtschaftlicher Heimwesen.
-
-#### Art. 15<sup>a</sup> Übergangsbestimmungen zu Artikel 6 Auf die Änderung vom 2. Mai 2004 von Artikel 6 finden die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 BGBB sinngemäss Anwendung. <a id="art-15a"></a>
+<sup>1</sup> Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen neben landwirtschaftlichen Gewerben im Sinne von Artikel 7 BGBB: a. * kleine landwirtschaftliche Betriebe, zu deren Bewirtschaftung mindestens die Hälfte einer Standardarbeitskraft im Sinne des Bundesrechts erforderlich ist, sofern die betriebsnotwendigen Ökonomiegebäude und mindestens 80 Prozent der landwirtschaftlichen Nutzfläche in den Bergzonen III und IV gemäss landwirtschaftlichen Produktionskataster liegen; b. Alpbetriebe mit über 30 Grossviehstössen nach Alpurbar.
 
 ## IX D/2/1
 
-### Art. 16 Inkrafttreten Dieses Gesetz tritt nach seiner Genehmigung durch den Bund am 1. Juli <a id="art-16"></a>
+### Art.
 
-### 1994 in Kraft.
+7 Vorkaufsrechte (Art. 56 Abs. 1 BGBB)
+
+<sup>1</sup> Es werden folgende Vorkaufsrechte eingeräumt: a. an landwirtschaftlichen Grundstücken für Bodenverbesserungs-Körperschaften, sofern das Grundstück in deren Beizugsgebiet liegt und der Erwerb dem Zweck der Körperschaft dient; b. an privaten Allmeinden, Alpen und Weiden für Ortsgemeinden und Tagwen, Allmeind- und Alpgenossenschaften sowie ähnliche Körperschaften; c. an Nutzungs- und Anteilsrechten an einer Allmeind, Alp oder Weide für Körperschaften wie Allmeind- oder Alpgenossenschaften, die Eigentümer dieser Allmeind, Alp oder Weide sind.
+
+### Art.
+
+8 Rangfolge der Berechtigten (Art. 56 Abs. 2 BGBB)
+
+<sup>1</sup> Die gesetzlichen Vorkaufsrechte des Bundesrechts gehen den kantonalen Vorkaufsrechten vor.
+
+<sup>2</sup> Die kantonalen Vorkaufsrechte können in folgender Rangfolge ausgeübt werden: 1. Ortsgemeinden und Tagwen[^art-1], 2. übrige Körperschaften im Sinne von Artikel 7.
+
+<sup>3</sup> Machen mehrere Berechtigte im gleichen Rang ihr Vorkaufsrecht geltend, so erhält derjenige den Vorzug, der die Interessen der ortsansässigen Viehbesitzer vertritt.
+
+[^art-1]: Ab 1. Januar 2011 (Art. 2 Gemeindegesetz): «Gemeinden (Einheitsgemeinden)»
+
+### Art.
+
+9 Realteilungs- und Zerstückelungsverbot (Art. 58 Abs. 2 BGBB)
+
+<sup>1</sup> Die Zerstückelung von landwirtschaftlichen Grundstücken in kleinere Parzellen als 1 ha ist unzulässig.
+
+### 3. Verfahrensvorschriften; Strafbestimmung *
+
+#### Art.
+
+10 Grundsatz
+
+<sup>1</sup> Das Verfahren vor den Verwaltungsbehörden und dem Verwaltungsgericht richtet sich unter Vorbehalt des Bundesrechts und der nachfolgenden Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
+
+<sup>2</sup> Die zivilgerichtlichen Verfahren richten sich nach den einschlägigen zivilprozessualen Bestimmungen.
+
+#### Art.
+
+11 * Ertragswertschätzung
+
+<sup>1</sup> Geht es um die Bewilligung eines Kaufgeschäftes gemäss den Artikeln 61ff. BGBB, so ist dem Gesuch auch eine Ertragswertschätzung beizulegen. Die zuständige kantonale Verwaltungsbehörde entscheidet, ob eine bereits vorhandene Schätzung früheren Datums genügt.
+
+## IX D/2/1
+
+### Art.
+
+### 12 * ……
+
+#### Art.
+
+13 Auskunftspflicht der Behörden
+
+<sup>1</sup> Die mit dem Vollzug des BGBB betrauten Behörden orientieren sich auf Anfrage gegenseitig über die von ihnen in diesem Zusammenhang erlassenen Entscheide.
+
+#### Art.
+
+14 Strafbestimmung
+
+<sup>1</sup> Wer im Bewilligungsverfahren vorsätzlich falsche Angaben macht oder erhebliche Tatsachen verschweigt, wird mit Haft oder Busse bestraft.
+
+<sup>2</sup> Die Anwendung von Artikel 251 StGB über Urkundenfälschung oder von Artikel 253 StGB über Erschleichung einer falschen Beurkundung bleibt vorbehalten.
+
+### 4. Schlussbestimmungen
+
+#### Art.
+
+15 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, namentlich das Einführungsgesetz vom 3. Mai 1953 zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes, das Gesetz vom 2. Mai 1948 betreffend die Einführung des Bundesgesetzes vom 12. Dezember 1940 über die Entschuldung landwirtschaftlicher Heimwesen sowie der Beschluss vom 6. Mai 1951 betreffend die Entschuldung landwirtschaftlicher Heimwesen.
+
+#### Art.
+
+15a * Übergangsbestimmungen zu Artikel 6
+
+<sup>1</sup> Auf die Änderung vom 2. Mai 2004 von Artikel 6 finden die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 BGBB sinngemäss Anwendung.
+
+#### Art.
+
+16 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt nach seiner Genehmigung durch den Bund am 1. Juli 1994 in Kraft.
+
+## IX D/2/1
+
+Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 02.05.2004 | 02.05.2004 | Art. 6 | Sachüberschrift geänd. | SBE IX/2 99 |
+| 02.05.2004 | 02.05.2004 | Art. 6 Abs. 1, a. | geändert | SBE IX/2 99 |
+| 02.05.2004 | 02.05.2004 | Art. 15a | eingefügt | SBE IX/2 99 |
+| 07.05.2006 | 01.01.2007 | Art. 5 Abs. 2 | geändert | SBE X/1 6 |
+| 07.05.2006 | 07.05.2006 | Art. 1 | Sachüberschrift geänd. | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 1 Abs. 1 | geändert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 1 Abs. 3 | geändert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 2 Abs. 1 | geändert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 2 Abs. 4 | geändert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Titel 3. | geändert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 11 | totalrevidiert | SBE X/1 83 |
+| 07.05.2006 | 07.05.2006 | Art. 12 | aufgehoben | SBE X/1 83 |
+
+## IX D/2/1
+
+Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+
+### Art. 1 <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE X/1 83</sup> <a id="art-1"></a>
+
+| Art. 1 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 83 |
+|---|---|---|---|---|
+| Art. 1 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 83 |
+| Art. 2 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 83 |
+| Art. 2 Abs. 4 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 83 |
+
+### Art. 3 <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE X/1 83</sup> <a id="art-3"></a>
+
+| Art. 5 Abs. 2 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 6 |
+|---|---|---|---|---|
+
+### Art. 6 <sup>02.05.2004</sup> <sup>02.05.2004</sup> <sup>Sachüberschrift geänd.</sup> <sup>SBE IX/2 99</sup> <a id="art-6"></a>
+
+| Art. 6 Abs. 1, a. | 02.05.2004 | 02.05.2004 | geändert | SBE IX/2 99 |
+|---|---|---|---|---|
+| Titel 3. | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 83 |
+
+### Art. 11 <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>totalrevidiert</sup> <sup>SBE X/1 83</sup> <a id="art-11"></a>
+
+### Art. 12 <sup>07.05.2006</sup> <sup>07.05.2006</sup> <sup>aufgehoben</sup> <sup>SBE X/1 83</sup> <a id="art-12"></a>
+
+### Art. 15a <sup>02.05.2004</sup> <sup>02.05.2004</sup> <sup>eingefügt</sup> <sup>SBE IX/2 99</sup> <a id="art-15a"></a>
