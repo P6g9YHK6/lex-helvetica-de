@@ -2,26 +2,26 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%20und%20Studienberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung |  | 2005-04-01 | 2005-04-01 |
-| [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2005-01-01 |
+| [426](426%20Beschluss%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Angebote%20der%20Berufs-%20und%20Studienberatung.md) | Beschluss über die Gebühren für die Angebote der Berufs- und Studienberatung |  | 2005-04-01 | 2007-01-01 |
+| [625](625%20Mietwertverordnung.md) | Mietwertverordnung |  | 2005-01-01 | 2007-01-01 |
 | [626](626%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%20Verm%C3%B6gens%20%28Schatzungsgesetz%29.md) | Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsgesetz | 2001-01-01 | 2001-01-01 |
 | [627](627%20Vollziehungsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20amtliche%20Schatzung%20des%20unbeweglichen%E2%80%A6%20%28Schatzungsverordnung%29.md) | Vollziehungsverordnung zum Gesetz über die amtliche Schatzung des unbeweglichen Vermögens | Schatzungsverordnung | 2001-01-01 | 2004-01-01 |
 | [628](628%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1977-01-01 | 1977-01-01 |
 | [629](629%20Dekret%20%C3%BCber%20eine%20allgemeine%20Anpassung%20der%20Katasterwerte.md) | Dekret über eine allgemeine Anpassung der Katasterwerte |  | 1991-01-01 | 1991-01-01 |
-| [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2004-04-01 |
-| [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2004-04-01 |
+| [720](720%20Fischereigesetz%20%28FiG%29.md) | Fischereigesetz | FiG | 2004-04-01 | 2007-01-01 |
+| [721](721%20Fischereiverordnung%20%28FiV%29.md) | Fischereiverordnung | FiV | 2004-04-01 | 2007-01-01 |
 | [722](722%20Konkordat%20betreffend%20den%20Fischfang%20im%20Hallwyler-See.md) | Konkordat betreffend den Fischfang im Hallwyler-See |  | 1904-05-29 | 1904-05-29 |
 | [723](723%20Konkordat%20%C3%BCber%20die%20Fischerei%20im%20Zugersee.md) | Konkordat über die Fischerei im Zugersee |  | 1970-04-01 | 1970-04-01 |
 | [724](724%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Fischerei%20im%20Vierwaldst%C3%A4ttersee.md) | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee |  | 1979-12-12 | 1979-12-12 |
 | [801](801%20Verordnung%20%C3%BCber%20den%20Gesch%C3%A4ftskreis%20des%20Sanit%C3%A4tsrates%20und%20des%20Kantonsarztes.md) | Verordnung über den Geschäftskreis des Sanitätsrates und des Kantonsarztes |  | 1982-01-01 | 1995-07-01 |
 | [802](802%20Verordnung%20%C3%BCber%20die%20Gesundheitsbeh%C3%B6rden%20der%20Gemeinden.md) | Verordnung über die Gesundheitsbehörden der Gemeinden |  | 1993-07-01 | 2004-04-01 |
-| [809](809%20Psychotherapeutenverordnung.md) | Psychotherapeutenverordnung |  | 1986-01-01 | 1986-01-01 |
+| [809](809%20Psychotherapeutenverordnung%20--%20806a.md) | Psychotherapeutenverordnung --> 806a |  | 1986-01-01 | 2007-01-01 |
 | [810](810%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Biomedizinischen%20Analytikerin%20oder%20zum%20diplomierten%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Biomedizinischen Analytikerin oder zum diplomierten Biomedizinischen Analytiker am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2005-10-01 |
 | [895](895%20Verordnung%20%C3%BCber%20die%20Anerkennung%20und%20finanzielle%20F%C3%B6rderung%20sozialp%C3%A4dagogischer%20Pflegefamilien%20%28HFGV%29.md) | Verordnung über die Anerkennung und finanzielle Förderung sozialpädagogischer Pflegefamilien | HFGV | 2001-01-01 | 2001-01-01 |
 | [911](911%20Dekret%20%C3%BCber%20die%20Umwandlung%20der%20privatrechtlichen%20Genossenschaft%20%C2%ABLuzerner%20Bauernhilfskasse%C2%BB%20in%20eine%E2%80%A6.md) | Dekret über die Umwandlung der privatrechtlichen Genossenschaft «Luzerner Bauernhilfskasse» in eine Genossenschaft des kantonalen Rechts |  | 1953-12-26 | 1953-12-26 |
@@ -36,4 +36,5 @@
 | [800alt](800alt%20Gesetz%20%C3%BCber%20das%20Gesundheitswesen%20%28Gesundheitsgesetz%29.md) | Gesetz über das Gesundheitswesen | Gesundheitsgesetz | 2006-01-01 | 2006-01-01 |
 | [808c](808c%20Reglement%20%C3%BCber%20die%20Ausbildung%20zur%20diplomierten%20Pflegefachfrau%20oder%20zum%20diplomierten%20Pflegefachmann%E2%80%A6.md) | Reglement über die Ausbildung zur diplomierten Pflegefachfrau oder zum diplomierten Pflegefachmann am Ausbildungszentrum für Gesundheitsberufe des Kantons Luzern |  | 2005-10-01 | 2005-10-01 |
 | [865a](865a%20Verordnung%20%C3%BCber%20die%20Zulassung%20von%20Leistungserbringern%20zur%20T%C3%A4tigkeit%E2%80%A6%20%28Kantonale%20Zulassungsverordnung%29%20%282005%29.md) | Verordnung über die Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton Luzern | Kantonale Zulassungsverordnung | 2005-07-04 | - |
+| [865c](865c%20Verordnung%20zum%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Krankenversicherung%20--%20865a.md) | Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung --> 865a |  | 2007-01-01 | 2007-01-01 |
 | [894c](894c%20Verordnung%20zum%20Heimfinanzierungsgesetz%20%28Beitragsbeschluss%29.md) | Verordnung zum Heimfinanzierungsgesetz | Beitragsbeschluss | 1996-11-01 | 1996-11-01 |

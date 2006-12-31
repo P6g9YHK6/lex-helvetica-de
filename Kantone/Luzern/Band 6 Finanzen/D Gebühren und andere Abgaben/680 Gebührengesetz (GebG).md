@@ -4,7 +4,7 @@ nr: "680"
 title: "Gebührengesetz"
 short: "GebG"
 link: "https://srl.lu.ch/app/de/texts_of_law/680"
-version_date: "1994-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1993-09-14"
 in_force_since: "1994-01-01"
@@ -13,13 +13,11 @@ source_format: "pdf"
 
 # Gebührengesetz
 
-vom 14. September 1993 *
+vom 14. September 1993<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 29. Januar 1993 ,
-
-<sup>1</sup>
+nach Einsicht in die Botschaft des Regierungsrates vom 29. Januar 1993 <sup>1</sup>   ,
 
 beschliesst:
 
@@ -49,9 +47,7 @@ Benützungsgebühren sind Gebühren, die für die Inanspruchnahme öffentlicher 
 
 ## § 6 Auslagen <a id="art-6"></a>
 
-Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben erwachsen. Darunter fallen namentlich die Kosten für Beweiserhebungen (Augenscheine, Gutachten, Zeugengelder), Veröffentlichungen, Übersetzungen, Porti, Telefongespräche und dergleichen.
-
-II. Gebührenbemessung
+Auslagen sind Kosten, die der Behörde bei der Erfüllung ihrer Aufgaben erwachsen. Darunter fallen namentlich die Kosten für Beweiserhebungen (Augenscheine, Gutachten, Zeugengelder), Veröffentlichungen, Übersetzungen, Porti, Telefongespräche und dergleichen. II. Gebührenbemessung
 
 ## § 7 Allgemeine Grundsätze <a id="art-7"></a>
 
@@ -59,7 +55,9 @@ Die Gebühren bemessen sich nach den Grundsätzen der Rechtsgleichheit und der �
 
 ## § 8 Kostendeckungsprinzip bei Verwaltungs- und Kanzleigebühren <a id="art-8"></a>
 
-Die Verwaltungs- und Kanzleigebühren bemessen sich zusätzlich nach dem massgeblichen Aufwand. Der massgebliche Aufwand besteht aus der Summe der durch die Amtshandlung entstehenden unmittelbaren und mittelbaren Kosten.
+<sup>1</sup> Die Verwaltungs- und Kanzleigebühren bemessen sich zusätzlich nach dem massgeblichen Aufwand.
+
+<sup>2</sup> Der massgebliche Aufwand besteht aus der Summe der durch die Amtshandlung entstehenden unmittelbaren und mittelbaren Kosten.
 
 <sup>3</sup> Die zuständige Behörde regelt das Nähere.
 
@@ -87,19 +85,17 @@ b.   so zu staffeln sind, dass den öffentlichen Interessen und Zielen des Gemei
 
 <sup>2</sup> Sie kann regeln, dass für besonders umfangreiche und zeitraubende Geschäfte die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht wird.
 
-<sup>3</sup> Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden.
-
-III. Gebührenordnungen
+<sup>3</sup> Für Leistungen, zu denen das Gemeinwesen gesetzlich nicht verpflichtet ist, können die Gebühren nach den Honoraransätzen der Berufsverbände oder privater Fachleute bemessen werden. III. Gebührenordnungen
 
 ## § 12 Rechtsform <a id="art-12"></a>
 
 <sup>1</sup> Gebühren, die den Rahmen der Kostendeckung übersteigen, erfordern eine Rechtsgrundlage in einem formellen Gesetz, das die gebührenpflichtigen Personen, die Tatbestände, welche die Gebührenpflicht auslösen, und die Bemessungsgrundzüge festlegt.
 
-Gebühren, die sich im Rahmen der Kostendeckung halten, können in einer Verordnung geregelt werden, die die gebührenpflichtigen Personen, die Tatbestände, welche die Gebührenpflicht auslösen, und die Höhe der Gebühren festlegt.
+<sup>2</sup> Gebühren, die sich im Rahmen der Kostendeckung halten, können in einer Verordnung geregelt werden, die die gebührenpflichtigen Personen, die Tatbestände, welche die Gebührenpflicht auslösen, und die Höhe der Gebühren festlegt.
 
 ## § 13 Kompetenzen <a id="art-13"></a>
 
-Der Regierungsrat setzt die Gebühren für die Amtshandlungen der kantonalen und kommunalen Behörden und für die Benützung öffentlicher Einrichtungen des Kantons nach den Grundsätzen der §§ 7–11 durch Verordnungen fest.
+<sup>1</sup> Der Regierungsrat setzt die Gebühren für die Amtshandlungen der kantonalen und kommunalen Behörden und für die Benützung öffentlicher Einrichtungen des Kantons nach den Grundsätzen der §§ 7–11 durch Verordnungen fest.
 
 <sup>2</sup> Die zuständige Gemeindebehörde kann Gebühren für Amtshandlungen der kommunalen Behörden, soweit der Regierungsrat von seiner Kompetenz keinen Gebrauch macht, sowie für die Benützung öffentlicher Einrichtungen der Gemeinde festsetzen.
 
@@ -123,13 +119,17 @@ IV. Gebührenerhebung
 
 <sup>1</sup> Zur Zahlung der Gebühren und Auslagen ist verpflichtet, wer eine Amtshandlung veranlasst oder eine öffentliche Einrichtung benützt.
 
-<sup>2</sup> Mehrere Personen, die gemeinsam handeln, haften für Gebühren und Auslagen solidarisch, soweit keine andere Regelung besteht.
+<sup>2</sup> Mehrere Personen, die gemeinsam handeln,  haften für Gebühren und Auslagen solidarisch, soweit keine andere Regelung besteht.
 
 ## § 17 Vorschuss <a id="art-17"></a>
 
 <sup>1</sup> Wer eine Amtshandlung veranlassen oder eine öffentliche Einrichtung benützen will, kann zur Leistung eines angemessenen Kostenvorschusses verpflichtet werden, sofern nicht von Amtes wegen gehandelt werden muss.
 
-<sup>2</sup> Der Kostenvorschuss ist innert gesetzter Frist zu leisten, andernfalls wird das Geschäft nicht weiterbehandelt. Auf diese Folge ist mit der Aufforderung zur Leistung des Vorschusses hinzuweisen. Periodisch fällig werdende Gebühren können jeweils zu Beginn der Periode für mehrere Jahre gesamthaft oder kapitalisiert als einmalige Gebühr eingefordert werden.
+<sup>2</sup> Der Kostenvorschuss ist innert gesetzter Frist zu leisten, andernfalls wird das Geschäft nicht weiterbehandelt. Auf diese Folge ist mit der Aufforderung zur Leistung des Vorschusses hinzuweisen.
+
+## § 18 Erhebung periodisch fällig werdender Gebühren <a id="art-18"></a>
+
+<sup>1</sup> Periodisch fällig werdende Gebühren können jeweils zu Beginn der Periode für mehrere Jahre gesamthaft oder kapitalisiert als einmalige Gebühr eingefordert werden.
 
 <sup>2</sup> Bei der Kapitalisierung der Gebühren für Sondernutzungen ist von der bewilligten Dauer der Anlage auszugehen. Steht diese nicht fest, ist von einer Dauer von 50 Jahren auszugehen.
 
@@ -161,7 +161,15 @@ IV. Gebührenerhebung
 
 ## § 22 Stundung, Ermässigung und Erlass <a id="art-22"></a>
 
-<sup>1</sup> Die Behörde kann von Amtes wegen oder auf Gesuch hin Gebühren und Auslagen stunden oder auf ihre Erhebung ganz oder teilweise verzichten, wenn Unter den gleichen Voraussetzungen kann der Kostenvorschuss gestundet oder auf seine Einforderung ganz oder teilweise verzichtet werden.
+<sup>1</sup> Die Behörde kann von Amtes wegen oder auf Gesuch hin Gebühren und Auslagen stunden oder auf ihre Erhebung ganz oder teilweise verzichten, wenn
+
+a.    für die gebührenpflichtige Person ein Härtefall vorliegt oder
+
+b.   die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen verfolgt werden, oder
+
+c.    besondere Gründe vorliegen.
+
+<sup>2</sup> Unter den gleichen Voraussetzungen kann der Kostenvorschuss gestundet oder auf seine Einforderung ganz oder teilweise verzichtet werden.
 
 <sup>3</sup> Entscheide über Erlassgesuche sind endgültig.
 
@@ -179,9 +187,7 @@ b.   während eines Einsprache- oder Verwaltungsgerichtsbeschwerdeverfahrens,
 
 c.    solange eine Gebührenforderung gestundet ist.
 
-<sup>4</sup> Die Verjährung beginnt neu mit
-
-a.    jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird,
+<sup>4</sup> Die Verjährung beginnt neu mit a.    jeder auf Feststellung der Gebührenforderung gerichteten Amtshandlung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird,
 
 b.   jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person,
 
@@ -197,9 +203,11 @@ Die Gebühren fallen dem Gemeinwesen zu.
 
 <sup>1</sup> Werden Gebühren und Auslagen nach der Mahnung nicht bezahlt, betreibt die zuständige Behörde die säumige gebührenpflichtige Person.
 
-<sup>2</sup> Rechtskräftige Entscheide über Gebühren sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs<sup>2</sup>  gleichgestellt.
+<sup>2</sup> Rechtskräftige Entscheide über Gebühren sind vollstreckbaren gerichtlichen Urteilen nach Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs <sup>2</sup>    gleichgestellt.
 
-<sup>3</sup> Gebührenforderungen sind auch dann vollstreckbar, wenn sie zur Aufnahme in öffentliche Inventare und auf Rechnungsrufe hin nicht angemeldet werden. V. Rechtsschutz
+<sup>3</sup> Gebührenforderungen sind auch dann vollstreckbar, wenn sie zur Aufnahme in öffentliche Inventare und auf Rechnungsrufe hin nicht angemeldet werden.
+
+V. Rechtsschutz
 
 ## § 26 Beschwerdefähiger Entscheid <a id="art-26"></a>
 
@@ -219,7 +227,7 @@ VI. Strafbestimmungen
 
 <sup>1</sup> Wer als gebührenpflichtige Person vorsätzlich oder fahrlässig bewirkt, dass keine oder eine zu niedrige Gebühr erhoben wird, namentlich durch Verletzung der ihr obliegenden Mitwirkungspflichten, durch Verschweigen von Tatsachen oder durch unrichtige Angaben, hat nebst der Nachzahlung der vorenthaltenen Gebühr samt Zinsen eine Strafgebühr entsprechend dem Verschulden zu entrichten.
 
-<sup>2</sup> In der Regel beträgt die Strafgebühr das Einfache der hinterzogenen Gebühr. Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden. Im übrigen gelten für die Bemessung der Strafgebühr sinngemäss die Artikel 48 und 63 ff. des Strafgesetzbuchs<sup>3</sup> .
+<sup>2</sup> In der Regel beträgt die Strafgebühr das Einfache der hinterzogenen Gebühr. Sie kann bei leichtem Verschulden bis auf einen Drittel ermässigt, bei schwerem Verschulden bis auf das Dreifache erhöht werden. Im Übrigen gelten für die Bemessung der Strafgebühr sinngemäss die Artikel 34 f. und 103 ff. des Strafgesetzbuches <sup>3</sup>   . <sup>3a</sup>
 
 <sup>3</sup> Wurde die Gebührenhinterziehung durch eine juristische Person begangen, ist die Nach- und Strafgebühr dieser gegenüber auszusprechen. Die Höhe der Strafgebühr bemisst sich in analoger Anwendung von Absatz 2 nach dem Verschulden der Organe und der mit der Geschäftsführung betrauten Personen, die für die Hinterziehung verantwortlich sind.
 
@@ -229,42 +237,57 @@ VI. Strafbestimmungen
 
 <sup>1</sup> Das Verfahren wegen Hinterziehung kantonaler Gebühren ist durch das Finanzdepartement einzuleiten, das Verfahren wegen Hinterziehung kommunaler Gebühren durch den Gemeinderat.
 
-Die Einleitung des Verfahrens ist der betroffenen Person schriftlich zu eröffnen. Das rechtliche Gehör ist ihr einzuräumen. Die betroffene Person kann verlangen, dass sie zur Tat einvernommen wird.
+<sup>2</sup> Die Einleitung des Verfahrens ist der betroffenen Person schriftlich zu eröffnen. Das rechtliche Gehör ist ihr einzuräumen. Die betroffene Person kann verlangen, dass sie zur Tat einvernommen wird.
 
 <sup>3</sup> Die zuständige Behörde ordnet die erforderlichen Untersuchungsmassnahmen an. Die betroffene Person ist im Strafgebührverfahren nicht zur Mitwirkung verpflichtet.
 
 <sup>4</sup> Gegen den Entscheid kann die betroffene Person innert 30 Tagen seit der Eröffnung Verwaltungsgerichtsbeschwerde erheben. Dem Verwaltungsgericht steht die Ermessenskontrolle zu.
 
-<sup>5</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes<sup>4</sup> .
+<sup>5</sup> Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes <sup>4</sup>   .
 
 ## § 30 Verjährung <a id="art-30"></a>
 
 <sup>1</sup> Das Recht, ein Verfahren wegen Gebührenhinterziehung einzuleiten, erlischt zwei Jahre nach dem Zeitpunkt, in dem das zuständige Gemeinwesen Kenntnis von der Hinterziehung erhalten hat. Steht die Verjährung still oder wird sie unterbrochen, tritt sie in jedem Fall nach fünf Jahren ein.
 
-<sup>2</sup> Stillstand oder Unterbrechung der Verjährung richten sich nach § 23 Absätze 3 und 4.
-
-VII. Schlussbestimmungen
+<sup>2</sup> Stillstand oder Unterbrechung der Verjährung richten sich nach § 23 Absätze 3 und 4. VII. Schlussbestimmungen
 
 ## § 31 Aufhebung bisherigen Rechts <a id="art-31"></a>
 
-<sup>1</sup> Das Gesetz über den Gebührenbezug vom 15. Mai 1945<sup>5</sup>  wird aufgehoben.
+<sup>1</sup> Das Gesetz über den Gebührenbezug vom 15. Mai 1945 <sup>5</sup>    wird aufgehoben.
 
 <sup>2</sup> Bisher erlassene Gebührenordnungen des Kantons und der Gemeinden bleiben gültig, soweit sie den Bestimmungen dieses Gesetzes nicht widersprechen.
 
-§ 18 Erhebung periodisch fällig werdender Gebühren
+## § 32 Übergangsbestimmungen <a id="art-32"></a>
 
-a. für die gebührenpflichtige Person ein Härtefall vorliegt oder
+Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttretens noch nicht abgeschlossen sind. Ausgenommen sind hängige Verwaltungsgerichtsbeschwerden, die nach dem bisherigen Recht zu entscheiden sind.
 
-b. die Amtshandlung oder die Benützung von öffentlichen Einrichtungen im öffentlichen Interesse liegt und keine wirtschaftlichen Interessen
+## § 33 Inkrafttreten <a id="art-33"></a>
 
-verfolgt werden, oder
+Das Gesetz tritt am 1. Januar 1994 in Kraft. Es unterliegt dem fakultativen Referendum <sup>6</sup>   .
 
-c. besondere Gründe vorliegen.
+Luzern, 14. September 1993
 
-Das Gesetz ist auf alle Verfahren anzuwenden, die im Zeitpunkt des Inkrafttretens noch nicht abgeschlossen sind. Ausgenommen sind hängige
+Im Namen des Grossen Rates
 
-Verwaltungsgerichtsbeschwerden, die nach dem bisherigen Recht zu entscheiden sind.
+Der Präsident: Julius Schmid
 
-Das Gesetz tritt am 1. Januar 1994 in Kraft. Es unterliegt dem fakultativen Referendum .
+Der Staatsschreiber: Viktor Baumeler * K 1993 2211 und G 1993 394
 
-<sup>6</sup> Luzern, 14. September 1993 Im Namen des Grossen Rates Der Präsident: Julius Schmid Der Staatsschreiber: Viktor Baumeler
+1 GR 1993 403
+
+2 SR 281.1
+
+3 SR 311.0
+
+3a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+4 SRL Nr. 40
+
+5 G XIII 154 (SRL Nr. 680)
+
+6 Die Referendumsfrist ist am 19. November 1993 unbenützt abgelaufen (K 1993 2917). Tabelle der Änderungen des Gebührengesetzes vom 14. September 1993 (G 1993 394)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Strafprozess- 11. 9. 06 ordnung, Änderung | K 2006 2147 | G 2006 277 § 28 | geändert |

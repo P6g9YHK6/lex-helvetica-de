@@ -4,7 +4,7 @@ nr: "823"
 title: "Verordnung über die Rechte und Pflichten der Patienten und Patientinnen der kantonalen Spitäler"
 short: "Patientenverordnung"
 link: "https://www.lexfind.ch/fe/de/tol/11139"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -48,7 +48,7 @@ Patient oder Patientin ist, wer zur stationären oder ambulanten Untersuchung, B
 
 <sup>2</sup> Hat der Patient oder die Patientin keine Personen bezeichnet oder ist er oder sie nicht urteilsfähig, gelten als Angehörige
 
-a.    der Ehegatte oder die Ehegattin, wenn sie im gleichen Haushalt leben,
+a.    der Ehegatte oder die Ehegattin sowie der eingetragene Partner oder die eingetragene Partnerin, wenn sie im gleichen Haushalt leben, <sup>2a</sup>
 
 b.   die mit ihm oder ihr in fester Partnerschaft lebende Person,
 
@@ -88,9 +88,7 @@ II. Aufnahme
 
 a.    die medizinische Dringlichkeit der Untersuchung oder der Behandlung,
 
-b.   die betrieblichen Möglichkeiten,
-
-c.    die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der einweisenden Ärztin beziehungsweise der einweisenden Behörde.
+b.   die betrieblichen Möglichkeiten, c.    die Wünsche des Patienten oder der Patientin, des einweisenden Arztes oder der einweisenden Ärztin beziehungsweise der einweisenden Behörde.
 
 <sup>2</sup> Ein Anspruch auf die Unterbringung in einer Privatabteilung besteht nur im Rahmen der betrieblichen Möglichkeiten.
 
@@ -388,7 +386,9 @@ Die Verordnung über die kantonalen Heilanstalten vom 17. Dezember 1985 <sup>19<
 
 <sup>1</sup> Die Verordnung regelt die medizinische und betriebliche Organisation
 
-a.    des Kantonsspitals Luzern, b.   der kantonalen Spitäler Sursee und Wolhusen,
+a.    des Kantonsspitals Luzern,
+
+b.   der kantonalen Spitäler Sursee und Wolhusen,
 
 c.    der Kantonalen Psychiatrischen Klinik St. Urban,
 
@@ -412,4 +412,50 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Huber
 
-Der Staatsschreiber: Baumeler
+Der Staatsschreiber: Baumeler * G 1993 409. Fassung des Titels gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+1 SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456), wurde in den §§ 2, 4, 5, 8–10, 29 und 35–37 die Bezeichnung «Heilanstalt» durch «Spital» ersetzt.
+
+2a Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+
+3 SRL Nr. 824
+
+4 SRL Nr. 824a
+
+5 Gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456), wurden in den §§ 5, 28 und 37 die Bezeichnungen «Verwaltungsdirektion» und «Verwaltungsdirektor oder Verwaltungsdirektorin» durch «Spital- oder Verwaltungsdirektion» ersetzt.
+
+6 SR 210
+
+7 SR 220
+
+8 SRL Nr. 823a
+
+9 SRL Nr. 305
+
+10 SRL Nr. 200
+
+11 SRL Nr. 209
+
+12 SR 818.101
+
+13 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+14 Gemäss Organisationsgesetz vom 13. März 1995, in Kraft seit dem 1. Juli 1995 (G 1995 263), wurde in den §§ 10, 13, 16, 18 und 37 die Bezeichnung «Gesundheitsdepartement» durch «Gesundheits- und Sozialdepartement» ersetzt.
+
+15 SRL Nr. 200
+
+16 SRL Nr. 209
+
+17 SR 818.101
+
+18 Fassung gemäss Änderung der Spitalverordnung vom 26. Oktober 2004, in Kraft seit dem 1. Januar 2005 (G 2004 456).
+
+19 SRL Nr. 820 Tabelle der Änderungen der Verordnung über die Rechte und Pflichten der Patienten und Patientinnen der kantonalen Spitäler (Patientenverordnung) vom 16. November 1993 (G 1993 409)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Spitalverordnung, Änderung | 26. 10. 04 | — | G 2004 456 | Titel, §§ 2, 4, 5, 8–10, 12, 28, 29, 35–37 | geändert |
+| 2.  Änderung | 1. 12. 06 | — | G 2006 377 | § 3 | geändert |

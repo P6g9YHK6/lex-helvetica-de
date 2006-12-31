@@ -3,7 +3,7 @@ canton: "LU"
 nr: "714a"
 title: "Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau"
 link: "https://srl.lu.ch/app/de/texts_of_law/714a"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Verordnung"
 adopted: "1969-07-04"
 in_force_since: "2004-04-01"
@@ -90,7 +90,7 @@ III. Straf- und Schlussbestimmungen <sup>15</sup>
 
 ## § 7 <sup>16</sup> Strafbestimmungen <a id="art-7"></a>
 
-<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100000 Franken bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+<sup>1</sup> Wer vorsätzlich und ohne Berechtigung geschütztes Gebiet zerstört oder schwer beschädigt, wird gemäss § 53 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. In leichten Fällen oder wenn der Täter oder die Täterin fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>17</sup>
 
 <sup>2</sup> Wer gegen die Vorschriften in den §§ 3, 4 und 5 verstösst, wird gemäss § 53 Absatz 2 des Gesetzes über den Natur- und Landschaftsschutz mit Busse bis zu 20000 Franken, in leichten Fällen bis zu 5000 Franken bestraft.
 
@@ -104,4 +104,46 @@ Im Namen des Regierungsrates
 
 Der Schultheiss: Rogger
 
-Der Staatsschreiber: Krieger
+Der Staatsschreiber: Krieger * V XVII 727
+
+1 SRL Nr. 709a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+2 Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+3 Gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255), wurde § 1 neu gefasst, und die Randtitel (Marginalien) wurden zu Sachüberschriften. Bei den Sachüberschriften der folgenden Paragraphen wird auf diese Änderung nicht besonders hingewiesen.
+
+4 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+5 Gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176), wurde die Bezeichnung «Amtsstelle für Natur- und Heimatschutz» durch «Dienststelle Umwelt und Energie» ersetzt.
+
+6 Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
+
+7 Fassung gemäss Änderung vom 13. Dezember 1976, in Kraft seit dem 1. Januar 1977 (G 1976 255).
+
+8 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+9 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+10 SR 700. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+11 SRL Nr. 735
+
+12 Eingefügt durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+13 SRL Nr. 736
+
+14 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+15 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+16 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 176).
+
+17 Fassung gemäss Änderung vom 12. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 451). Tabelle der Änderungen der Verordnung zum Schutze des Hangmoors im Gitzitobel, Gemeinde Schongau, vom 4. Juli 1969 (V XVII 727)
+
+| Nr. der Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der | |
+|---|---|---|---|---|---|---|
+| Änderung |  | Jahrgang Seite | Jahrgang Seite |  | Änderung |
+| 1.  Änderung | 13. 12. 76 | — | G 1976 255 | §§ 1–6 Die Randtitel (Marginalien) werden zu Sachüberschriften | geändert |
+| 2.  Änderung | 23. 3. 04 | — | G 2004 176 | Ingress, §§ 2, 5, 6, Titel vor § 7, § 7 | geändert |
+| §§ 5a, 5b | eingefügt |
+| 3. | Änderung | 12. 12. 06 | — | G 2006 451 | § 7 | geändert |

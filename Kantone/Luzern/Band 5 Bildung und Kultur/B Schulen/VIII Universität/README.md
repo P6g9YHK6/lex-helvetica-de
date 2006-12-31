@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
+![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
 
 ## Erlasse
 
@@ -15,15 +15,16 @@
 | [545](545%20Verordnung%20%C3%BCber%20den%20schul%C3%A4rztlichen%20Dienst%20und%20die%20Gesundheitserziehung%20an%20den%20Schulen.md) | Verordnung über den schulärztlichen Dienst und die Gesundheitserziehung an den Schulen |  | 1993-08-01 | 2003-07-01 |
 | [546](546%20Gesetz%20%C3%BCber%20die%20Schulzahnpflege.md) | Gesetz über die Schulzahnpflege |  | 2005-01-01 | 2005-01-01 |
 | [539a](539a%20Personalverordnung%20der%20Universit%C3%A4t%20Luzern.md) | Personalverordnung der Universität Luzern |  | 2006-01-01 | 2006-01-01 |
-| [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2005-10-01 |
+| [539c](539c%20Statut%20der%20Universit%C3%A4t%20Luzern%20%28Universit%C3%A4tsstatut%29.md) | Statut der Universität Luzern | Universitätsstatut | 2005-10-01 | 2007-01-01 |
 | [539d](539d%20Berufungsreglement%20der%20Universit%C3%A4t%20Luzern.md) | Berufungsreglement der Universität Luzern |  | 2006-11-01 | 2006-11-01 ([LU 2006-50](https://srl.lu.ch/api/de/change_documents/file_dictionaries/935/pdf_file)) |
 | [539e](539e%20Rahmenreglement%20f%C3%BCr%20die%20Institute%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Institute der Universität Luzern |  | 2003-07-01 | 2006-10-01 ([LU 2006-78](https://srl.lu.ch/api/de/change_documents/file_dictionaries/964/pdf_file)) |
 | [539f](539f%20Habilitationsordnung%20der%20Universit%C3%A4t%20Luzern.md) | Habilitationsordnung der Universität Luzern |  | 2003-10-01 | 2003-10-01 |
 | [539g](539g%20Reglement%20%C3%BCber%20die%20Wissenschaftlichen%20Mitarbeiterinnen%20und%20Mitarbeiter%20an%20der%20Universit%C3%A4t%20Luzern.md) | Reglement über die Wissenschaftlichen Mitarbeiterinnen und Mitarbeiter an der Universität Luzern |  | 2005-08-01 | 2005-08-01 ([LU 2005-63](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1037/pdf_file)) |
 | [539h](539h%20Reglement%20%C3%BCber%20die%20Anstellung%20von%20Assistenzprofessorinnen%20und%20Assistenzprofessoren%20sowie%E2%80%A6.md) | Reglement über die Anstellung von Assistenzprofessorinnen und Assistenzprofessoren sowie SNF-Förderprofessorinnen und SNF-Förderprofessoren |  | 2006-06-01 | 2006-06-01 ([LU 2006-25](https://srl.lu.ch/api/de/change_documents/file_dictionaries/910/pdf_file)) |
+| [539i](539i%20Rahmenreglement%20f%C3%BCr%20die%20Weiterbildung%20an%20der%20Universit%C3%A4t%20Luzern.md) | Rahmenreglement für die Weiterbildung an der Universität Luzern |  | 2007-01-01 | 2007-01-01 |
 | [540a](540a%20Reglement%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern%20%28Fakult%C3%A4tsreglement%29.md) | Reglement der Fakultät III für Rechtswissenschaft der Universität Luzern | Fakultätsreglement | 2006-01-01 | 2006-01-01 |
 | [540b](540b%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20III%20f%C3%BCr%20Rechtswissenschaft%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät III für Rechtswissenschaft der Universität Luzern |  | 2006-10-01 | 2006-10-01 |
-| [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2004-10-01 |
+| [541a](541a%20Studien-%20und%20Pr%C3%BCfungsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Studien- und Prüfungsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2004-10-01 | 2007-01-01 |
 | [541b](541b%20Reglement%20%C3%BCber%20das%20Nachdiplomstudium%20Berufseinf%C3%BChrung%20an%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%E2%80%A6.md) | Reglement über das Nachdiplomstudium Berufseinführung an der Fakultät I für Römisch-katholische Theologie an der Hochschule Luzern |  | 1999-03-01 | 1999-03-01 |
 | [541c](541c%20Reglement%20f%C3%BCr%20das%20Institut%20f%C3%BCr%20Liturgiewissenschaft.md) | Reglement für das Institut für Liturgiewissenschaft |  | 2000-09-30 | 2000-09-30 ([LU 2000-60](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1711/pdf_file)) |
 | [541d](541d%20Promotionsordnung%20der%20Fakult%C3%A4t%20I%20f%C3%BCr%20R%C3%B6misch-katholische%20Theologie%20der%20Universit%C3%A4t%20Luzern.md) | Promotionsordnung der Fakultät I für Römisch-katholische Theologie der Universität Luzern |  | 2005-03-15 | 2005-03-15 |

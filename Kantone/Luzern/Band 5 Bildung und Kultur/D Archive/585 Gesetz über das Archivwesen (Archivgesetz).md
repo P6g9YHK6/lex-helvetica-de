@@ -4,26 +4,26 @@ nr: "585"
 title: "Gesetz über das Archivwesen"
 short: "Archivgesetz"
 link: "https://srl.lu.ch/app/de/texts_of_law/585"
-version_date: "2004-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2003-06-16"
 in_force_since: "2004-01-01"
 source_format: "pdf"
 ---
 
-Gesetz über das Archivwesen (Archivgesetz)
+# Gesetz über das Archivwesen (Archivgesetz)
 
-\* vom 16. Juni 2003
+vom 16. Juni 2003<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 2003<sup>1</sup> ,
+nach Einsicht in die Botschaft des Regierungsrates vom 28. Januar 2003 <sup>1</sup>   ,
 
 beschliesst:
 
 I. Allgemeine Bestimmungen
 
-# § 1 Geltungsbereich <a id="art-1"></a>
+## § 1 Geltungsbereich <a id="art-1"></a>
 
 <sup>1</sup> Dieses Gesetz gilt für die Verwaltung und Archivierung von Unterlagen
 
@@ -49,13 +49,13 @@ Die Archivierung leistet mit der dauernden Aufbewahrung und Aufbereitung von Unt
 
 <sup>3</sup> Archivwürdig sind Unterlagen, die
 
-a.    der Sicherung der Rechtsstaatlichkeit dienen,
+a.    der Sicherung der Rechtsstaatlichkeit dienen, b.   die Rechte des Einzelnen sichern,
 
-b.   die Rechte des Einzelnen sichern, c.    eine umfassende Darstellung der Geschichte des Kantons sowie eine Beschreibung der Aufgaben und Arbeitsweisen der öffentlichen Organe ermöglichen.
+c.    eine umfassende Darstellung der Geschichte des Kantons sowie eine Beschreibung der Aufgaben und Arbeitsweisen der öffentlichen Organe ermöglichen.
 
 <sup>4</sup> Archivgut sind Unterlagen, die das Staatsarchiv zwecks dauernder Aufbewahrung übernommen und für die amtliche und die private Nutzung aufbereitet hat.
 
-<sup>5</sup> Für die Begriffe «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990<sup>2</sup> .
+<sup>5</sup> Für die Begriffe «besonders schützenswerte Personendaten» und «betroffene Person» gelten die Definitionen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 2. Juli 1990 <sup>2</sup>   .
 
 <sup>6</sup> Deposita sind nichtstaatliche Unterlagen, die das Staatsarchiv zur Aufbewahrung und Nutzung entgegennimmt.
 
@@ -87,7 +87,9 @@ III. Sicherung der Unterlagen
 
 ## § 5 Verwaltung von Unterlagen <a id="art-5"></a>
 
-Die öffentlichen Organe bewahren ihre Unterlagen bis zur Ablieferung an das Staatsarchiv auf. Sie berücksichtigen bei der Beschaffung von Hilfsmitteln für die Unterlagenverwaltung, namentlich von elektronischen Datenverarbeitungssystemen und Geschäftskontrollen, die Bedürfnisse der Archivierung.
+<sup>1</sup> Die öffentlichen Organe bewahren ihre Unterlagen bis zur Ablieferung an das Staatsarchiv auf.
+
+<sup>2</sup> Sie berücksichtigen bei der Beschaffung von Hilfsmitteln für die Unterlagenverwaltung, namentlich von elektronischen Datenverarbeitungssystemen und Geschäftskontrollen, die Bedürfnisse der Archivierung.
 
 ## § 6 Anbietepflicht <a id="art-6"></a>
 
@@ -123,7 +125,7 @@ IV. Benutzung des Archivguts
 
 <sup>1</sup> Besonders schützenswerte Personendaten unterliegen einer Schutzfrist von 50 Jahren.
 
-Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
+<sup>2</sup> Die verlängerte Schutzfrist für besonders schützenswerte Personendaten endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der entsprechende Todesnachweis ist dem Staatsarchiv von derjenigen Person vorzulegen, die Einsicht in das Archivgut nehmen will.
 
 <sup>3</sup> Das Staatsarchiv kann bei überwiegenden schutzwürdigen öffentlichen oder privaten Interessen die Einsichtnahme für bestimmte Kategorien oder im Einzelfall nach Ablauf der Schutzfrist für höchstens weitere 20 Jahre beschränken oder untersagen. Es holt den Mitbericht der Stelle ein, welche die Unterlagen abgeliefert hat.
 
@@ -157,13 +159,15 @@ Die öffentlichen Organe können auch während der Schutzfristen in die von ihne
 
 ## § 17 Gebühren <a id="art-17"></a>
 
-Die Benutzung des Staatsarchivs ist unentgeltlich. Für besondere Leistungen können Gebühren erhoben werden.
+<sup>1</sup> Die Benutzung des Staatsarchivs ist unentgeltlich.
+
+<sup>2</sup> Für besondere Leistungen können Gebühren erhoben werden.
 
 V. Rechtsschutz und Strafen
 
 ## § 18 Rechtsschutz <a id="art-18"></a>
 
-Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972<sup>3</sup>  angefochten werden.
+Alle in Anwendung dieses Gesetzes getroffenen Entscheide können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>3</sup>    angefochten werden.
 
 ## § 19 Strafen <a id="art-19"></a>
 
@@ -173,9 +177,9 @@ a.    Informationen aus dem Archivgut, das einer Schutzfrist unterliegt oder auf
 
 b.   Archivgut beiseite schafft oder vernichtet,
 
-wird mit Haft oder Busse bestraft.
+wird mit Busse <sup>3a</sup>    bestraft.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches<sup>4</sup> .
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Schweizerischen Strafgesetzbuches <sup>4</sup>   .
 
 VI. Schlussbestimmungen
 
@@ -189,7 +193,7 @@ VI. Schlussbestimmungen
 
 ## § 21 Änderung eines Erlasses <a id="art-21"></a>
 
-Das Gesetz über die Zivilprozessordnung vom 27. Juni 1994<sup>5</sup>  wird wie folgt geändert:
+Das Gesetz über die Zivilprozessordnung vom 27. Juni 1994 <sup>5</sup>    wird wie folgt geändert:
 
 § 65 Absatz 4
 
@@ -197,7 +201,7 @@ wird aufgehoben.
 
 ## § 22 Inkrafttreten <a id="art-22"></a>
 
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum<sup>6</sup> .
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum <sup>6</sup>   .
 
 Luzern, 16. Juni 2003
 
@@ -205,4 +209,23 @@ Im Namen des Grossen Rates
 
 Der Präsident: Räto Camenisch
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 2003 1636 und G 2003 275
+
+1 GR 2003 516
+
+2 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 SRL Nr. 40
+
+3a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+4 SR 311.0
+
+5 SRL Nr. 260a
+
+6 Die Referendumsfrist lief am 20. August 2003 unbenützt ab (K 2003 2109). Tabelle der Änderungen des Gesetzes über das Archivwesen (Archivgesetz) vom 16. Juni 2003 (G 2003 275)
+
+| Nr. der Ändernder Erlass Datum | Kantonsblatt | Gesetzessammlung Geänderte Stellen | Art der |
+|---|---|---|---|
+| Änderung | Jahrgang Seite | Jahrgang Seite | Änderung |
+| 1.  Strafprozess- 11. 9. 06 ordnung, Änderung | K 2006 2147 | G 2006 277 §§ 13, 31 | geändert |
