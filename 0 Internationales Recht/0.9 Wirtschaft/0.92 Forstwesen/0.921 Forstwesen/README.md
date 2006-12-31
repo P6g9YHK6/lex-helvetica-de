@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.921.11](0.921.11%20Internationales%20Tropenholz-%C3%9Cbereinkommen%20von%201994%20%281994%29.md) | Internationales Tropenholz-Übereinkommen von 1994 vom 26. Januar 1994 (mit Anlagen) |  | 1997-01-01 | 2004-01-01 ([AS 2004 3297](https://fedlex.data.admin.ch/eli/oc/2004/425)) |
+| [0.921.11](0.921.11%20Internationales%20Tropenholz-%C3%9Cbereinkommen%20von%201994%20%281994%29.md) | Internationales Tropenholz-Übereinkommen von 1994 vom 26. Januar 1994 (mit Anlagen) |  | 1997-01-01 | 2007-01-01 ([AS 2006 5993](https://fedlex.data.admin.ch/eli/oc/2006/874)) |
