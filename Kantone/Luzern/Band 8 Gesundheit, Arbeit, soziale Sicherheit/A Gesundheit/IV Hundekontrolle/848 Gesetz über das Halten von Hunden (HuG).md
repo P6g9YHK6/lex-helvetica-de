@@ -4,237 +4,164 @@ nr: "848"
 title: "Gesetz über das Halten von Hunden"
 short: "HuG"
 link: "https://srl.lu.ch/app/de/texts_of_law/848"
-version_date: "1995-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1973-10-23"
 in_force_since: "1995-01-01"
 source_format: "pdf"
 ---
 
-# Gesetz über das Halten von Hunden
+## Nr. 848 Gesetz über das Halten von Hunden 
 
-\*
-
-## vom 23. Oktober 1973
+## vom 23. Oktober 1973 * (Stand 1. Januar 2007)
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf Artikel 30 des Bundesgesetzes über die Bekämpfung von Tierseuchen vom 1. Juli 1966  und Artikel 10.2 der 1
-
-## bundesrätlichen Verordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 15. Dezember
-
-### 1967 ,
-
-2
-
-nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1973 , 3
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966[^vom_23_oktober_1973_stand_1_januar_2007-1],[^vom_23_oktober_1973_stand_1_januar_2007-2] nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1973,
 
 beschliesst:
 
+[^vom_23_oktober_1973_stand_1_januar_2007-1]: SR 916.40
+[^vom_23_oktober_1973_stand_1_januar_2007-2]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337).
+
 ## I. Kontrolle
 
-### § 1 <a id="art-1"></a>
+### 3
 
-Grundsatz
+#### § 1 <a id="art-1"></a>
 
-Das Halten von Hunden unterliegt der Kontrolle und wird mit einer Abgabe belegt.
+Grundsatz Das Halten von Hunden unterliegt der Kontrolle und wird mit einer Abgabe belegt.
 
-### § 2 <a id="art-2"></a>
+#### § 2[^art_2-1] <a id="art-2"></a>
 
-Verzeichnis
+Kennzeichnung der Hunde
 
-Die Gemeinden haben jedes Jahr bis zum 30. Juni ein Verzeichnis der in ihrem Gebiet gehaltenen Hunde im Alter von über sechs Monaten zu erstellen. Hunde, welche zwischen dem 1. Juli und 31. Dezember sechs Monate alt werden, sind im Verzeichnis nachzutragen.
+<sup>1</sup> Wer einen Hund hält, hat diesen spätestens drei Monate nach dessen Geburt von einer Tierärztin oder einem Tierarzt mit einem Mikrochip kennzeichnen zu lassen.
 
-### § 3 <a id="art-3"></a>
+<sup>2</sup> Die Einzelheiten der Kennzeichnung richten sich nach der eidgenössischen Tierseuchengesetzgebung.
 
-Meldepflicht
+[^art_2-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337).
 
-## Die Halter haben ihre kontrollpflichtigen Hunde der vom Gemeinderat bezeichneten Stelle zur Aufnahme in
+#### § 3[^art_3-1] <a id="art-3"></a>
 
-<sup>1</sup>
+2
 
-## das Verzeichnis anzumelden.
+<sup>2</sup> Die Einzelheiten der Registrierung und der Einsichtnahme in die Datenbank richten sich nach der eidgenössischen Tierseuchengesetzgebung.
 
-## Diese Meldepflicht bezieht sich auf Hunde im Alter von über sechs Monaten.
+<sup>3</sup> Der Regierungsrat kann durch Verordnung vorsehen, dass weitere Daten zu erfassen sind, insbesondere die Änderungen von Name und Adresse der Halterin oder des Halters, und dass diese Daten der zuständigen Stelle zu melden sind.
 
-<sup>2</sup>
+<sup>4</sup> Die Gemeinden sind berechtigt, die Daten, welche sie zur Veranlagung der Hundesteuer benötigen, aus der Datenbank elektronisch abzurufen.
 
-### § 4 <a id="art-4"></a>
+[^art_3-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337).
 
-Kontrollmarke
+#### § 4[^art_4-1] <a id="art-4"></a>
 
-## Als Ausweis über die vollzogene Kontrolle dient eine Marke, welche am Halsband des Hundes zu
-
-<sup>1</sup>
-
-## befestigen ist.
-
-## Die Kontrollmarke ist nicht übertragbar.
-
-<sup>2</sup>
-
-## Hundehalter, deren Tier im Freien ohne gültige Kontrollmarke angetroffen wird, werden bestraft. Jagdhunde
-
-<sup>3</sup>
-
-## dürfen während der Ausübung der Jagd ohne Kontrollmarke gelassen werden; dasselbe gilt für Hunde während des Einsatzes im öffentlichen Dienst.
-
-## Die Gemeinden beziehen die Kontrollmarken gegen eine vom Regierungsrat festzusetzende Gebühr bei der
-
-<sup>4</sup>
-
-## zuständigen kantonalen Stelle.
+[^art_4-1]: Aufgehoben durch Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337). 
 
 ## II. Abgaben
 
-### § 5 <a id="art-5"></a>
+### § 5[^art_5-1] <a id="art-5"></a>
 
-Abgabepflicht
+Abgabepflicht Für jeden Hund im Alter von über sechs Monaten hat die Halterin oder der Halter der Einwohnergemeinde, in welcher der Hund gehalten wird, jährlich eine Steuer zu entrichten.
 
-Für jeden Hund im Alter von über sechs Monaten hat der Halter der Einwohnergemeinde seines Wohnsitzes jährlich eine Steuer sowie eine einmalige Gebühr für die Kontrollmarke zu entrichten.
+[^art_5-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337).
 
 ### § 6 <a id="art-6"></a>
 
 Steueransätze
 
-## Die Steuer beträgt für einen Hund 120 Franken. 4
+<sup>1</sup> Die Steuer beträgt für einen Hund 120 Franken.[^art_6-1]
 
-<sup>1</sup>
+<sup>2</sup> … [^art_6-2]
 
-4 Absatz 2
+<sup>3</sup> Erreicht ein Hund das Alter von sechs Monaten nach dem 30. Juni, so ist die halbe Jahressteuer zu entrichten.
 
-## Erreicht ein Hund das Alter von sechs Monaten nach dem 30. Juni, so ist die halbe Jahressteuer zu
+<sup>4</sup> Für Hofhunde auf Landwirtschaftsbetrieben beträgt die Steuer 40 Franken.[^art_6-3]
 
-<sup>3</sup>
-
-## entrichten.
-
-## Für Hofhunde auf Landwirtschaftsbetrieben beträgt die Steuer 40 Franken. 4
-
-<sup>4</sup>
+[^art_6-1]: Gemäss Änderung vom 24. Oktober 1994, in Kraft seit dem 1. Januar 1995 (G 1995 5), wurden die Absätze 1 und 4 neu gefasst und Absatz 2 aufgehoben. 
+[^art_6-2]: Gemäss Änderung vom 24. Oktober 1994, in Kraft seit dem 1. Januar 1995 (G 1995 5), wurden die Absätze 1 und 4 neu gefasst und Absatz 2 aufgehoben. 
+[^art_6-3]: Gemäss Änderung vom 24. Oktober 1994, in Kraft seit dem 1. Januar 1995 (G 1995 5), wurden die Absätze 1 und 4 neu gefasst und Absatz 2 aufgehoben. 
 
 ### § 7 <a id="art-7"></a>
 
-Zuständigkeit und Bezug
+3
 
-## Die Veranlagung und der Bezug der Steuer erfolgen durch die Gemeinden.
+<sup>2</sup> Die Steuer ist jeweils für das laufende Kalenderjahr bis spätestens Ende Juni zu entrichten.
 
-<sup>1</sup>
-
-## Die Steuer ist jeweils für das laufende Kalenderjahr bis spätestens Ende Juni zu entrichten.
-
-<sup>2</sup>
+<sup>3</sup> Die Gemeinden führen gestützt auf die Datenbank gemäss § 3 ein Verzeichnis der auf ihrem Gebiet gehaltenen Hunde, für welche eine Steuer zu entrichten ist.<sup>12</sup>
 
 ### § 8 <a id="art-8"></a>
 
 Steuerbefreiung
 
-## Von der Steuer befreit sind Halter von:
+<sup>1</sup> Von der Steuer befreit sind Halterinnen und Halter von:<sup>13</sup> a. Diensthunden, die von Polizeiorganen oder von andern öffentlichen Diensten benötigt werden; b. Militärhunden; c. ausgebildeten Schutz-, Sanitäts-, Katastrophen- und Lawinenhunden, soweit an ihrer Haltung ein öffentliches Interesse besteht; d. Schweisshunden, welche gemäss § 28 Absatz 4 des kantonalen Gesetzes über Jagd und Vogelschutz<sup>14</sup>  für jedes Jagdrevier vorgeschrieben sind und welche eine kantonale Schweisshundeprüfung bestanden haben; e. Blindenführhunden; f. Hunden, für welche die Steuer bereits in einer andern Gemeinde des Kantons entrichtet wurde; g. Hunden, für welche die Steuer bereits in einem andern Kanton entrichtet wurde; h. Hunden, die sich weniger als drei Monate im Kanton aufhalten.
 
-<sup>1</sup>
+<sup>2</sup> Der Regierungsrat bezeichnet die näheren Voraussetzungen der Steuerbefreiung in einer Verordnung.
 
-a.    Diensthunden, die von Polizeiorganen oder von andern öffentlichen Diensten benötigt werden;
+### § 9<sup>15</sup> <a id="art-915"></a>
 
-b.   Militärhunden;
+Ersatzhunde und Rückerstattung der Steuer
 
-c.    ausgebildeten Schutz-, Sanitäts-, Katastrophen- und Lawinenhunden, soweit an ihrer Haltung ein öffentliches Interesse besteht;
+<sup>1</sup> Geht ein Hund ein oder wird er getötet, ist für den Ersatzhund bis zum Ablauf des Steuerjahres keine Steuer zu entrichten.
 
-d.   Schweisshunden, welche gemäss § 28 Absatz 4 des kantonalen Gesetzes über Jagd und Vogelschutz  für jedes Jagdrevier 5
+<sup>2</sup> Wird kein Ersatzhund angeschafft, hat die Halterin oder der Halter des Hundes Anspruch auf Rückerstattung der halben Steuer, sofern der Hund vor dem 30. Juni eingegangen ist oder getötet wurde. Forderungen verjähren nach einem Jahr.
 
-## vorgeschrieben sind und welche eine kantonale Schweisshundeprüfung bestanden haben;
+<sup>12</sup> <sup>Gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337), wurde</sup> die Sachüberschrift neu gefasst und Absatz 3 eingefügt.
 
-e.    Blindenführhunden;
+<sup>13</sup> <sup>Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 337).
 
-f.    Hunden, für welche die Steuer bereits in einer andern Gemeinde des Kantons entrichtet wurde;
+<sup>14</sup> <sup>SRL Nr. 725</sup>
 
-g.    Hunden, für welche die Steuer bereits in einem andern Kanton entrichtet wurde;
+<sup>15</sup> <sup>Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007</sup> (G 2006 337). 4
 
-h.   Hunden, die sich weniger als drei Monate im Kanton aufhalten.
+### § 10[^art_10-1] <a id="art-10"></a>
 
-## Der Regierungsrat bezeichnet die näheren Voraussetzungen der Steuerbefreiung in einer Verordnung.
+Steuerermässigung und -erlass
 
-<sup>2</sup>
+<sup>1</sup> Die Gemeinde kann die Steuer gemäss § 6 Absätze 1 und 4 bis auf die Hälfte ermässigen, wenn ein Hund zum Schutz eines einsam gelegenen Gebäudes gehalten wird.
 
-### § 9 <a id="art-9"></a>
+<sup>2</sup> Sie kann in Härtefällen auf begründetes Gesuch hin die Steuer ganz oder teilweise erlassen.
 
-Ersatzhunde
+[^art_10-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337). 
 
-Geht ein Hund ein oder wird er abgetan, so ist für einen Ersatzhund bis zum Ablauf des Steuerjahres keine Steuer zu bezahlen.
+### § 11[^art_11-1] <a id="art-11"></a>
 
-### § 10 <a id="art-10"></a>
+Rechtsschutz
 
-Steuerermässigung
+<sup>1</sup> Gegen Entscheide über die Veranlagung der Steuer ist die Einsprache an den Gemeinderat und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
 
-## Der Gemeinderat kann die Steuer gemäss § 6 Absätze 1, 2 und 4 bis auf die Hälfte ermässigen, wenn ein
+<sup>2</sup> Die Anfechtungsfristen betragen 30 Tage.
 
-## Hund zum Schutz eines einsam gelegenen Gebäudes gehalten wird.
-
-## Der Gemeinderat kann in Härtefällen auf begründetes Gesuch die Steuer ganz oder teilweise erlassen.
-
-<sup>2</sup>
-
-### § 11 <a id="art-11"></a>
-
-Entscheide, Einsprache, Verwaltungsgerichtsbeschwerde
-
-## Streitfälle über die Veranlagung der Hundesteuer entscheidet der Gemeinderat.
-
-<sup>1</sup>
-
-## Gegen den Entscheid des Gemeinderates ist die Einsprache im Sinn des Verwaltungsrechtspflegegesetzes
-
-<sup>2</sup>
-
-## und gegen den Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
-
-## Die Rechtsmittelfristen betragen 30 Tage.
-
-<sup>3</sup>
+[^art_11-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337). 
 
 ## III. Hundehaltung
 
-### § 12 <a id="art-12"></a>
+### 5
 
-Grundsatz
-
-## Hunde sind so zu halten, dass der Schutz der Öffentlichkeit gewährleistet ist.
-
-<sup>1</sup>
-
-## Der Regierungsrat erlässt Vorschriften über die Hundehaltung, insbesondere über Hygiene, Wartung und
-
-<sup>2</sup>
-
-## Beaufsichtigung.
+#### § 12 <a id="art-12"></a>
 
 ## IV. Straf- und Schlussbestimmungen
 
-### § 13 <a id="art-13"></a>
+### § 13[^art_13-1] <a id="art-13"></a>
 
-Strafen
+Strafbestimmungen
 
-Übertretungen des § 3, § 4 Absätze 1 bis 3 und des § 12 dieses Gesetzes sowie der Vorschriften der Vollziehungsverordnung werden mit Haft oder Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen § 12 dieses Gesetzes sowie gegen Vorschriften der gestützt auf dieses Gesetz erlassenen Verordnung werden mit Busse bestraft.
 
-### § 14 <a id="art-14"></a>
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
-Aufhebung bisherigen Rechts
+[^art_13-1]: Fassung gemäss Änderung vom 15. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 337). 
 
-Mit diesem Gesetz wird das Gesetz betreffend die Hundetaxen vom 7. Juni 1869  aufgehoben. 6
+### auf-
 
-### § 15 <a id="art-15"></a>
+#### § 14 <a id="art-14"></a>
 
-Vollzug
+Aufhebung bisherigen Rechts Mit diesem Gesetz wird das Gesetz betreffend die Hundetaxen vom 7. Juni 1869[^art_14-1] gehoben.
 
-Der Regierungsrat erlässt eine Vollziehungsverordnung.
+[^art_14-1]: G V 95 und Z II 662
 
-### § 16 <a id="art-16"></a>
+#### § 15 <a id="art-15"></a>
 
-Inkrafttreten
+Vollzug Der Regierungsrat erlässt eine Vollziehungsverordnung.
 
-Das Gesetz tritt am 1. Januar 1974 in Kraft. Es unterliegt dem fakultativen Volksreferendum . 7
-
-Luzern, 23. Oktober 1973 Im Namen des Grossen Rates
-
-Der Präsident: Erwin Müller
-
-Die Sekretäre: Josef Stöckli, Kurt Stalder
+#### § 16 <a id="art-16"></a>
