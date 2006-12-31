@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [173.000](173.000%20Gesetz%20%C3%BCber%20die%20Geh%C3%A4lter%20und%20die%20berufliche%20Vorsorge%20der%20Mitglieder%20der%20kantonalen%20Gerichte%20%28GGVG%29.md) | Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte | GGVG | 2007-01-01 | 2007-01-01 |
+| [173.050](173.050%20Gesetz%20%C3%BCber%20die%20Geh%C3%A4lter%20und%20die%20berufliche%20Vorsorge%20der%20Mitglieder%20der%20kantonalen%20Gerichte%20%28GGVG%29.md) | Gesetz über die Gehälter und die berufliche Vorsorge der Mitglieder der kantonalen Gerichte | GGVG | 2007-01-01 | 2007-01-01 |
 | [173.110](173.110%20Verordnung%20%C3%BCber%20die%20Organisation%20und%20Gesch%C3%A4ftsf%C3%BChrung%20des%20Kantonsgerichtes.md) | Verordnung über die Organisation und Geschäftsführung des Kantonsgerichtes |  | 1979-01-01 | 1979-01-01 |
-| [173.140](173.140%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Pr%C3%A4sidenten%20und%20Richter%20des%20Kantonsgerichts%E2%80%A6.md) | Verordnung über die Besoldung der Präsidenten und Richter des Kantonsgerichts und des Verwaltungsgerichts |  | 1995-02-28 | 1995-02-28 |
-| [173.310](173.310%20Geb%C3%BChrenverordnung%20f%C3%BCr%20das%20Verwaltungsgericht.md) | Gebührenverordnung für das Verwaltungsgericht |  | 1997-12-23 | 1997-12-23 |
+| [173.300](173.300%20Verordnung%20%C3%BCber%20Organisation%2C%20Gesch%C3%A4ftsf%C3%BChrung%20und%20Geb%C3%BChren%20des%20Verwaltungsgerichtes%20%28VOG%29.md) | Verordnung über Organisation, Geschäftsführung und Gebühren des Verwaltungsgerichtes | VOG | 2007-01-01 | 2007-01-01 |
