@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [852.1](852.1%20Bundesgesetz%20%C3%BCber%20F%C3%BCrsorgeleistungen%20an%20Auslandschweizer.md) | Bundesgesetz über Fürsorgeleistungen an Auslandschweizer |  | 1974-01-01 | 2000-09-01 ([AS 2000 1915](https://fedlex.data.admin.ch/eli/oc/2000/294)) |
+| [852.1](852.1%20Bundesgesetz%20%C3%BCber%20F%C3%BCrsorgeleistungen%20an%20Auslandschweizer.md) | Bundesgesetz über Fürsorgeleistungen an Auslandschweizer |  | 1974-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
