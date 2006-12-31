@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 50](https://img.shields.io/badge/Erlasse-50-A3261F)
+![Erlasse: 51](https://img.shields.io/badge/Erlasse-51-A3261F)
 
 ## Erlasse
 
@@ -54,6 +54,7 @@
 | [271d](271d%20Grossratsbeschluss%20%C3%BCber%20die%20Vereinigung%20der%20Friedensrichterkreise%20Ermensee%2C%20H%C3%A4mikon-M%C3%BCswangen%E2%80%A6.md) | Grossratsbeschluss über die Vereinigung der Friedensrichterkreise Ermensee, Hämikon-Müswangen und Hitzkirch-Altwis zu einem Friedensrichterkreis |  | 2004-07-01 | 2004-07-01 |
 | [2a](2a%20Kantonale%20Verordnung%20betreffend%20Einb%C3%BCrgerungstaxen.md) | Kantonale Verordnung betreffend Einbürgerungstaxen |  | 2006-01-01 | 2006-01-01 |
 | [700a](700a%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Gr%C3%BCndung%20einer%20interkantonalen%20Umweltagentur.md) | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur |  | 2003-11-27 | 2003-11-27 ([LU 2004-49](https://srl.lu.ch/api/de/change_documents/file_dictionaries/1151/pdf_file)) |
+| [701a](701a%20Smog-Verordnung.md) | Smog-Verordnung |  | 2007-01-01 | 2007-01-01 ([LU 2006-76](https://srl.lu.ch/api/de/change_documents/file_dictionaries/961/pdf_file)) |
 | [701b](701b%20Verordnung%20zur%20kurzfristigen%20Bek%C3%A4mpfung%20%C3%BCberm%C3%A4ssiger%20Luftschadstoffimmissionen%E2%80%A6%20%28Smog-Verordnung%29.md) | Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoffimmissionen zufolge austauscharmer Wetterlagen | Smog-Verordnung | 2004-01-01 | 2004-01-01 |
 | [703a](703a%20Verordnung%20%C3%BCber%20die%20Verminderung%20der%20Phosphorbelastung%20der%20Mittellandseen%20durch%20die%20Landwirtschaft.md) | Verordnung über die Verminderung der Phosphorbelastung der Mittellandseen durch die Landwirtschaft |  | 2004-04-01 | 2004-04-01 |
 | [761a](761a%20Gesetz%20betreffend%20die%20Anstellung%20von%20Strassen-%20und%20Wuhraufsehern.md) | Gesetz betreffend die Anstellung von Strassen- und Wuhraufsehern |  | 1913-07-01 | 1913-07-01 |
