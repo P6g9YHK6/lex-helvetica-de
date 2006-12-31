@@ -15,4 +15,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [311](311%20Gesetz%20betreffend%20die%20Einf%C3%BChrung%20des%20Schweizerischen%20Strafgesetzbuches.md) | Gesetz betreffend die Einführung des Schweizerischen Strafgesetzbuches |  | 1994-04-01 | 1994-04-01 |
+| [311.1](311.1%20Einf%C3%BChrungsgesetz%20zum%20Schweizerischen%20Strafrecht%20%28EG%20StGB%29.md) | Einführungsgesetz zum Schweizerischen Strafrecht | EG StGB | 2007-01-01 | 2007-01-01 |
