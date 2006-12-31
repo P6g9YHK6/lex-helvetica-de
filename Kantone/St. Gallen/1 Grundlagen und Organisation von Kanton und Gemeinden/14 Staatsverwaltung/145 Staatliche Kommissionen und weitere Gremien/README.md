@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [145.1](145.1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtungen%20an%20Kommissionen%20und%20Experten%E2%80%A6%20%28Verg%C3%BCtungsverordnung%20KomEx%29.md) | Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung | Vergütungsverordnung KomEx | 2005-01-01 | 2005-01-01 |
+| [145.1](145.1%20Verordnung%20%C3%BCber%20die%20Verg%C3%BCtungen%20an%20Kommissionen%20und%20Experten%E2%80%A6%20%28Verg%C3%BCtungsverordnung%20KomEx%29.md) | Verordnung über die Vergütungen an Kommissionen und Experten der staatlichen Verwaltung | Vergütungsverordnung KomEx | 2005-01-01 | 2007-01-01 |
