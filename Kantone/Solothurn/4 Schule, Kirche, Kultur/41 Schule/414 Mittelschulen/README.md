@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
@@ -18,6 +18,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [414.11](414.11%20Mittelschulgesetz.md) | Mittelschulgesetz |  | 2007-01-01 | 2007-01-01 ([SO GS 100, 180](https://bgs.so.ch/api/de/change_documents/file_dictionaries/337/pdf_file)) |
 | [414.111](414.111%20Gesetz%20%C3%BCber%20die%20Kantonsschule%20Solothurn.md) | Gesetz über die Kantonsschule Solothurn |  | 2005-01-01 | 2005-01-01 |
 | [414.112](414.112%20Vollzugsverordnung%20zum%20Gesetz%20%C3%BCber%20die%20Kantonsschule%20Solothurn.md) | Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn |  | 2002-08-01 | 2002-08-01 |
 | [414.113](414.113%20Mittelschulverordnung.md) | Mittelschulverordnung |  | 2002-08-01 | 2002-08-01 |
