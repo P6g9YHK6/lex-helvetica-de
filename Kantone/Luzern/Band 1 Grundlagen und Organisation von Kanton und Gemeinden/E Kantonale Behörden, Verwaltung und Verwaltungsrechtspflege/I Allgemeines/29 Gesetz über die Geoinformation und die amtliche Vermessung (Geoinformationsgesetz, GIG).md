@@ -4,7 +4,7 @@ nr: "29"
 title: "Gesetz über die Geoinformation und die amtliche Vermessung"
 short: "Geoinformationsgesetz, GIG"
 link: "https://srl.lu.ch/app/de/texts_of_law/29"
-version_date: "2006-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2003-09-08"
 in_force_since: "2006-07-01"
@@ -47,7 +47,7 @@ I. Allgemeine Bestimmungen
 
 Im Anwendungsbereich dieses Gesetzes gelten folgende Begriffsbestimmungen:
 
-a.    Daten verwalten heisst Daten erfassen, pflegen, aktualisieren, verfügbar machen und sichern. b.   Raumbezogene Daten beschreiben mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen. Sie werden in ihrer Gesamtheit als Geoinformation bezeichnet. Sie können rechtliche Wirkungen haben. <sup>3</sup>
+a.    Daten verwalten heisst Daten erfassen, pflegen, aktualisieren, verfügbar machen und sichern. b.   Raumbezogene Daten beschreiben mit einem bestimmten Zeitbezug die Ausdehnung und die Eigenschaften bestimmter Räume und Objekte, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen. Sie werden in ihrer Gesamtheit als Geoinformation bezeichnet. Sie können rechtliche Wirkungen haben. <sup>2a</sup>
 
 c.    Datensätze sind Daten, die einheitlich strukturiert sind und ein oder mehrere Themen betreffen.
 
@@ -145,7 +145,7 @@ Wer kantonale raumbezogene Daten verwendet oder bearbeitet, hat die entsprechend
 
 ## § 14 <sup>Vergabe öffentlicher Aufträge</sup> <a id="art-14"></a>
 
-Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998 <sup>4</sup>  vergeben.
+Aufträge zur Beschaffung raumbezogener Daten werden nach dem Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998 <sup>3</sup>  vergeben.
 
 II. Geografisches Informationssystem
 
@@ -313,7 +313,7 @@ Der Kanton trägt die Kosten für das kantonale GIS und die amtliche Vermessung,
 
 <sup>1</sup> Die gebührenpflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen. Gegen den Entscheid kann innert 30 Tagen Einsprache erhoben werden.
 
-<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993 <sup>5</sup> .
+<sup>2</sup> Im Übrigen gilt das Gebührengesetz vom 14. September 1993 <sup>4</sup> .
 
 <sup>3</sup> Für Streitigkeiten über privatrechtliche Vergütungen gelten die Verfahrensvorschriften des Zivilprozessrechts.
 
@@ -321,7 +321,7 @@ V. Verfahren, Rechtsschutz und Strafen
 
 ## § 37 <sup>Verfahren</sup> <a id="art-37"></a>
 
-Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>6</sup>  (VRG).
+Soweit das Gesetz nichts anderes bestimmt, richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>5</sup>  (VRG).
 
 ## § 38 <sup>Rechtsmittel</sup> <a id="art-38"></a>
 
@@ -329,7 +329,7 @@ Gegen Entscheide nach den §§ 6 Absatz 5, 10, 12, 24 Absatz 2, 26 Absatz 4, 27 
 
 ## § 39 <sup>Verletzung von Schutzrechten</sup> <a id="art-39"></a>
 
-<sup>1</sup> Mit Haft oder mit Busse wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
+<sup>1</sup> Mit Busse <sup>5a</sup>  wird bestraft, wer geschützte GIS-Datenbanken ohne Berechtigung vorsätzlich oder fahrlässig
 
 a.    unter einer falschen oder einer andern als der vom Inhaber oder der Inhaberin der Daten bestimmten Bezeichnung verwendet,
 
@@ -339,17 +339,17 @@ c.    zur Schaffung einer GIS-Datenbank zweiter Hand verwendet,
 
 d.   auf irgendeine Weise herstellt, anbietet, veräussert oder sonst wie verbreitet.
 
-<sup>2</sup> Mit Haft oder mit Busse wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben. VI. Schlussbestimmungen
+<sup>2</sup> Mit Busse <sup>5a</sup>  wird bestraft, wer sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen, rechtswidrig hergestellten oder in Verkehr gebrachten GIS-Datenbanken anzugeben. VI. Schlussbestimmungen
 
 ## § 40 <sup>Aufhebung bisherigen Rechts</sup> <a id="art-40"></a>
 
-Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 <sup>7</sup>  wird aufgehoben.
+Das Dekret über die Grundbuchvermessung vom 18. Februar 1930 <sup>6</sup>  wird aufgehoben.
 
 ## § 41 <sup>Änderung von Erlassen</sup> <a id="art-41"></a>
 
 Folgende Erlasse werden geändert:
 
-a. Enteignungsgesetz vom 29. Juni 1970 <sup>8</sup>
+a. Enteignungsgesetz vom 29. Juni 1970 <sup>7</sup>
 
 § 88 Absatz 2d (neu)
 
@@ -357,7 +357,7 @@ a. Enteignungsgesetz vom 29. Juni 1970 <sup>8</sup>
 
 d.   § 13 des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003.
 
-b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 <sup>9</sup>
+b. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000 <sup>8</sup>
 
 § 107 Absatz 2
 
@@ -379,7 +379,7 @@ Insoweit und solange die neuen Anwendungs- und Ausführungsbestimmungen nicht er
 
 ## § 44 <sup>Inkrafttreten</sup> <a id="art-44"></a>
 
-Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum <sup>10</sup> .
+Das Gesetz tritt am 1. Januar 2004 in Kraft. Es unterliegt dem fakultativen Referendum <sup>9</sup> .
 
 Luzern, 8. September 2003
 
@@ -387,4 +387,35 @@ Im Namen des Grossen Rates
 
 Der Präsident: Räto Camenisch
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 2003 2289 und G 2003 321; Abkürzung GIG
+
+1 SR 210
+
+2 GR 2006 65
+
+2a Fassung gemäss Statistikgesetz vom 13. Februar 2006, in Kraft seit dem 1. Juli 2006 (G 2006 66).
+
+3 SRL Nr. 733
+
+4 SRL Nr. 680
+
+5 SRL Nr. 40
+
+5a Gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277), wurde der Ausdruck «Haft oder Busse» durch «Busse» ersetzt.
+
+6 G XI 187 (SRL Nr. 240)
+
+7 SRL Nr. 730
+
+8 SRL Nr. 200
+
+9 Die Referendumsfrist lief am 12. November 2003 unbenützt ab (K 2003 2871). Tabelle der Änderungen des Gesetzes über die Geoinformation und die amtliche Vermessung (Geoinformationsgesetz) vom 8. September 2003 (G 2003 321)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Statistikgesetz | 13. 2. 06 | K 2006 343 | G 2006 66 | § 3 | geändert |
+| 2. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 39 | geändert |
+
+ordnung, Änderung

@@ -4,7 +4,7 @@ nr: "709a"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 short: "NLG"
 link: "https://srl.lu.ch/app/de/texts_of_law/709a"
-version_date: "2004-04-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1990-09-18"
 in_force_since: "2004-04-01"
@@ -409,7 +409,7 @@ VIII. Verfahren und Rechtsschutz
 
 <sup>3</sup> Einsprachen sind während der Auflagefrist mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung und in der Zustellung an die Grundeigentümer angegebenen Behörde einzureichen.
 
-<sup>4</sup> Die Instruktionsinstanz prüft die Einsprachen bei kantonalen, der Gemeinderat bei kommunalen Schutzverordnungen. Diese Behörden oder die anstelle des Gemeinderates von diesem bestimmte Vertretung versuchen, die Einsprachen gütlich zu erledigen. § 45 <sup>28</sup>     <sup>Beschlussfassung, Genehmigung</sup>
+<sup>4</sup> Die Instruktionsinstanz prüft die Einsprachen bei kantonalen, der Gemeinderat bei kommunalen Schutzverordnungen. Diese Behörden oder die anstelle des Gemeinderates von diesem bestimmte Vertretung versuchen, die Einsprachen gütlich zu erledigen. § 45 <sup>28</sup>         <sup>Beschlussfassung, Genehmigung</sup>
 
 <sup>1</sup> Der Regierungsrat beschliesst kantonale Schutzverordnungen und entscheidet über allfällige dagegen gerichtete Einsprachen. Bei kommunalen Schutzverordnungen stehen diese Befugnisse der zuständigen Gemeindebehörde zu. Kommunale Schutzverordnungen können innert 20 Tagen seit dem Tag der Beschlussfassung mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
 
@@ -487,13 +487,17 @@ Die zuständigen Behörden können ihre öffentlich-rechtlichen Eigentumsbeschr�
 
 ## § 53 <sup>Strafbestimmungen</sup> <a id="art-53"></a>
 
-<sup>1</sup> Mit Gefängnis bis zu einem Jahr oder Busse bis 100000 Franken wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen, oder wenn der Täter fahrlässig handelt, ist die Strafe Haft oder Busse bis 40000 Franken.
+<sup>1</sup> Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich und ohne Berechtigung ein Objekt zerstört oder schwer beschädigt, das durch eine gestützt auf das Gesetz erlassene Verordnung oder Verfügung geschützt ist. In leichten Fällen oder wenn der Täter fahrlässig handelt, ist die Strafe Busse bis 40000 Franken. <sup>36a</sup>
 
 <sup>2</sup> Mit Busse bis 20000 Franken, in leichten Fällen bis 5000 Franken, wird bestraft, wer
 
 a.    eine Bedingung oder Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmungen an die Gewährung eines kantonalen oder kommunalen Beitrags geknüpft wurde,
 
 b.   einem Verbot zuwiderhandelt, das in einer gestützt auf dieses Gesetz erlassenen Verordnung oder einer Verfügung unter Hinweis auf diese Strafbestimmung erlassen wurde.
+
+## § 53a <sup>36b</sup> <sup>Bereinigung von Strafbestimmungen in Bau- und Zonenreglementen</sup> <a id="art-53a"></a>
+
+Soweit Strafbestimmungen in Bau- und Zonenreglementen als Strafe gemäss § 53 Absatz 1 dieses Gesetzes Gefängnis bis zu einem Jahr oder Busse bis zu 100000 Franken androhen, tritt an deren Stelle Freiheitsstrafe bis zu einem Jahr oder Geldstrafe. Soweit sie als Strafe Haft oder Busse androhen, tritt an deren Stelle Busse.
 
 X. Übergangs- und Schlussbestimmungen
 
@@ -515,4 +519,101 @@ Im Namen des Grossen Rates
 
 Der Präsident: Joseph Hardegger
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 1990 1866 und G 1990 572
+
+1 SR 101
+
+2 SR 451. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+3 Fassung des Ingresses gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+4 GR 1989 1070
+
+5 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+6 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+7 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+8 Gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), wurden der Absatz 1 und der Einleitungssatz von Absatz 4 neu gefasst.
+
+9 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+10 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+11 Gemäss den Artikeln 5 und 18a des Bundesgesetzes über den Natur- und Heimatschutz stellt der Bundesrat nach Anhören der Kantone ein Inventar der Objekte von nationaler Bedeutung auf.
+
+12 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+13 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+14 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+15 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+16 SRL Nr. 735. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+17 SR 910.1
+
+18 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+19 SRL Nr. 601
+
+20 Fassung gemäss Änderung vom 17. September 1996, in Kraft seit dem 1. Januar 1997 (G 1996 275).
+
+21 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+22 SRL Nr. 610
+
+23 Der Zwischentitel «VII. Organisation» und die §§ 39–42 wurden durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben.
+
+24 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+25 Die Sachüberschrift «Planungszonen» wurde durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85), aufgehoben. 26 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+27 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+28 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+29 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+30 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+31 SRL Nr. 40
+
+32 SRL Nr. 755
+
+33 SRL Nr. 758a
+
+34 SRL Nr. 760
+
+35 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+36 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 85).
+
+36a Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+36b Eingefügt durch Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 277).
+
+37 SRL Nr. 914
+
+38 Mit Anhang zum vorliegenden Gesetz wurden geändert: –   Gesetz über Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 30. November 1981 (SRL Nr. 914). –   Planungs- und Baugesetz vom 7. März 1989 (SRL Nr. 735).
+
+39 Das Gesetz über den Natur- und Landschaftsschutz vom 18. September 1990 wurde am 22. September 1990 im Kantonsblatt veröffentlicht (K 1990 1866). Die Referendumsfrist lief am 21. November 1990 unbenützt ab. Tabelle der Änderungen des Gesetzes über den Natur- und Landschaftsschutz vom 18. September 1990 (G 1990 572)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Staatsbeitrags- | 17. 9. 96 | K 1996 2542 | G 1996 275 | § 35 | geändert |
+
+gesetz
+
+| 2. | Änderung | 19. 1. 04 | K 2004 161 | G 2004 85 | Titel vor § 39, | aufgehoben |
+|---|---|---|---|---|---|---|
+
+§§ 39–42 Ingress, §§ 3, 5, 6, 10, 17, <sup>geändert</sup> 18, 27, 29, 32, 36, Titel vor § 43, §§ 43–45, 47, 48, 52 §§ 3a, 3b, Titel vor § 44, <sup>eingefügt</sup> § 45a
+
+| 3. | Strafprozess- | 11. 9. 06 | K 2006 2147 | G 2006 277 | § 53 | geändert |
+|---|---|---|---|---|---|---|
+| ordnung, Änderung | § 53a | eingefügt |

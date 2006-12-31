@@ -4,7 +4,7 @@ nr: "595"
 title: "Gesetz über den Schutz der Kulturdenkmäler"
 short: "DSchG"
 link: "https://srl.lu.ch/app/de/texts_of_law/595"
-version_date: "2003-07-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1960-03-08"
 in_force_since: "2003-07-01"
@@ -21,7 +21,7 @@ gestützt auf die Artikel 6, 702, 723 und 724 des Schweizerischen Zivilgesetzbuc
 
 <sup>1</sup> , <sup>2</sup>
 
-auf den Vorschlag des Regierungsrates <sup>3</sup>  und den Bericht einer Kommission,
+auf den Vorschlag des Regierungsrates <sup>3</sup>   und den Bericht einer Kommission,
 
 beschliesst:
 
@@ -49,11 +49,9 @@ bb. Bodenfunde, wie Waffen, Werkzeuge, Gefässe, Tonscherben, Schmucksachen, Mü
 
 ## § 2 <sup>B. Schutzbestimmungen</sup> <a id="art-2"></a>
 
-I. Im allgemeinen
+I. Im allgemeinen 1. Denkmalverzeichnis
 
-- 1. Denkmalverzeichnis
-
-<sup>1</sup> Kulturdenkmäler von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis eingetragen. Über die Eintragung entscheidet das Bildungs- und Kulturdepartement <sup>5</sup>  auf den Antrag der Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den Gemeinderäten steht das Recht zu, von sich aus beim Bildungs- und Kulturdepartement die Aufnahme von Kulturdenkmälern ins Denkmalverzeichnis zu beantragen.
+<sup>1</sup> Kulturdenkmäler von erheblichem wissenschaftlichem, künstlerischem, historischem oder heimatkundlichem Wert, die besonders schutzwürdig sind, werden in das kantonale Denkmalverzeichnis eingetragen. Über die Eintragung entscheidet das Bildungs- und Kulturdepartement <sup>5</sup>   auf den Antrag der Denkmalkommission und nach Anhörung der Gemeinden, auf deren Gebiet sich das Denkmal befindet. Den Gemeinderäten steht das Recht zu, von sich aus beim Bildungs- und Kulturdepartement die Aufnahme von Kulturdenkmälern ins Denkmalverzeichnis zu beantragen.
 
 <sup>2</sup> Der Eigentümer ist vor der Beschlussfassung über die Eintragung anzuhören. Er erhält Gelegenheit zur schriftlichen Vernehmlassung. Es wird ihm ein begründeter Entscheid zugestellt.
 
@@ -73,9 +71,7 @@ I. Im allgemeinen
 
 ## § 4 <sup>II. Immobilien</sup> <a id="art-4"></a>
 
-- 1. Anmerkung im Grundbuch; Anzeige von Handänderungen;
-
-Kennzeichnung
+- 1. Anmerkung im Grundbuch; Anzeige von Handänderungen; Kennzeichnung
 
 <sup>1</sup> Werden Grundstücke oder Bestandteile oder Zubehör von solchen ins Denkmalverzeichnis aufgenommen, so ist im Grundbuch eine öffentlich-rechtliche Eigentumsbeschränkung im Sinne von § 5 anzumerken.
 
@@ -101,11 +97,9 @@ Kennzeichnung
 
 <sup>3</sup> Die Beiträge nach Absatz 2 werden vom Regierungsrat nach Anhören des Eigentümers und der Denkmalkommission festgesetzt. <sup>6</sup>
 
-<sup>4</sup> Wenn der Eigentümer eine Entschädigung nach Absatz 1 fordert, unterbreitet ihm der Regierungsrat einen Vorschlag. Wenn keine Einigung zustande kommt, wird die Entschädigung unter Berücksichtigung der Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz <sup>7</sup>  festgesetzt. <sup>6</sup>
+<sup>4</sup> Wenn der Eigentümer eine Entschädigung nach Absatz 1 fordert, unterbreitet ihm der Regierungsrat einen Vorschlag. Wenn keine Einigung zustande kommt, wird die Entschädigung unter Berücksichtigung der Beiträge nach Absatz 2 im Schätzungsverfahren nach dem Enteignungsgesetz <sup>7</sup>   festgesetzt. <sup>6</sup>
 
-## § 7 <sup>4. Verteilung der Entschädigungen und Beiträge zwischen Staat</sup> <a id="art-7"></a>
-
-und Gemeinden
+## § 7 <sup>4. Verteilung der Entschädigungen und Beiträge zwischen Staat und Gemeinden</sup> <a id="art-7"></a>
 
 <sup>1</sup> Entschädigungen und Beiträge nach § 6 werden vom Staat und von der beteiligten Einwohnergemeinde nach Massgabe des Interesses am Schutze des Objektes getragen. Zu berücksichtigen ist ferner die Finanzkraft der beteiligten Gemeinde. <sup>8</sup>
 
@@ -117,7 +111,7 @@ Hat eine öffentlich-rechtliche Eigentumsbeschränkung gemäss § 5 eine Wertver
 
 ## § 9 <sup>III. Mobilien</sup> <a id="art-9"></a>
 
-- 1. Besondere Voraussetzungen für den Schutz
+<sup>1.</sup> Besondere Voraussetzungen für den Schutz
 
 <sup>1</sup> Bewegliche Kulturdenkmäler werden, sofern im übrigen die Voraussetzungen von § 2 erfüllt sind, nur dann ins kantonale Denkmalverzeichnis eingetragen, wenn ihre Herkunft aus dem Kanton Luzern feststeht oder mit grosser Wahrscheinlichkeit anzunehmen ist, oder wenn sie ein einheimischer Künstler geschaffen hat.
 
@@ -135,9 +129,9 @@ Hat eine öffentlich-rechtliche Eigentumsbeschränkung gemäss § 5 eine Wertver
 
 ## § 11 <sup>3. Erwerbsrecht des Staates oder der Gemeinden bei Veräusserungen</sup> <a id="art-11"></a>
 
-<sup>1</sup> Wird ein durch Eintrag im kantonalen Denkmalverzeichnis geschützter beweglicher Gegenstand veräussert (Verkauf, freiwillige Versteigerung, Tausch, Schenkung), so ist der Staat befugt, ihn zum Verkehrswert zu erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an einen Verwandten oder Verschwägerten des Veräusserers, sofern diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das Bildungs- und Kulturdepartement zu benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. <sup>9</sup>
+<sup>1</sup> Wird ein durch Eintrag im kantonalen Denkmalverzeichnis geschützter beweglicher Gegenstand veräussert (Verkauf, freiwillige Versteigerung, Tausch, Schenkung), so ist der Staat befugt, ihn zum Verkehrswert zu erwerben. Ausgenommen ist die Veräusserung an den Ehegatten oder an den eingetragenen Partner, an einen Verwandten, an Verschwägerte oder an Geschwister des eingetragenen Partners des Veräusserers, sofern diese im Kanton Luzern Wohnsitz haben. Der Veräusserer hat das Bildungs- und Kulturdepartement zu benachrichtigen. Kommt mit dem Veräusserer keine Einigung zustande, so wird die vom Staat zu leistende Entschädigung im Schätzungsverfahren nach dem Enteignungsgesetz festgesetzt. <sup>9</sup>
 
-<sup>2</sup> Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Ortsbürger-<sup>10</sup> , Korporations- oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung bietet. Das Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission.
+<sup>2</sup> Der Staat kann das in Absatz 1 umschriebene Erwerbsrecht einer Einwohner-, Ortsbürger-<sup>10</sup>  , Korporations- oder Kirchgemeinde abtreten. Er soll einer Gemeinde das Vorrecht dann einräumen, wenn diese am Gegenstand ein besonderes Interesse hat und Gewähr für zweckentsprechende Aufbewahrung und Erhaltung bietet. Das Bildungs- und Kulturdepartement beschliesst hierüber auf den Antrag der Denkmalkommission.
 
 <sup>3</sup> Machen die berechtigten Gemeinwesen, nachdem sie von der beabsichtigten Veräusserung Kenntnis erhielten, das Erwerbsrecht innerhalb eines Monates nicht geltend, so fällt es dahin.
 
@@ -149,9 +143,9 @@ Die Ausfuhr eines eingetragenen beweglichen Denkmals aus dem Kantonsgebiet ist i
 
 ## § 13 <sup>IV. Bodenaltertümer</sup> <a id="art-13"></a>
 
-- 1. Eigentum der Bodenfunde, Meldepflicht
+<sup>1.</sup> Eigentum der Bodenfunde, Meldepflicht
 
-<sup>1</sup> Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und 724 ZGB <sup>11</sup> .
+<sup>1</sup> Für Bodenfunde (Schätze und wissenschaftliche Gegenstände) gelten die Vorschriften der Artikel 723 und 724 ZGB <sup>11</sup>  .
 
 <sup>2</sup> Der Finder oder Entdecker hat den Fund unverzüglich dem Gemeinderat anzuzeigen, der den Kantonsarchäologen benachrichtigt.
 
@@ -179,7 +173,7 @@ Die Ausfuhr eines eingetragenen beweglichen Denkmals aus dem Kantonsgebiet ist i
 
 <sup>1</sup> Das Forschen und Graben nach Bodenaltertümern bedarf der Bewilligung des Bildungs- und Kulturdepartementes.
 
-<sup>2</sup> Eigentümer von Grundstücken, in denen sich Bodenaltertümer befinden, sind verpflichtet, Ausgrabungen unter Leitung des Kantonsarchäologen oder des kantonalen Denkmalpflegers gegen Ersatz des dadurch verursachten Schadens zu gestatten. Dabei finden die Artikel  723 und 724 ZGB <sup>12</sup>  sowie § 100 des Einführungsgesetzes zum ZGB <sup>13</sup>  Anwendung <sup>14</sup> .
+<sup>2</sup> Eigentümer von Grundstücken, in denen sich Bodenaltertümer befinden, sind verpflichtet, Ausgrabungen unter Leitung des Kantonsarchäologen oder des kantonalen Denkmalpflegers gegen Ersatz des dadurch verursachten Schadens zu gestatten. Dabei finden die Artikel  723 und 724 ZGB <sup>12</sup>   sowie § 100 des Einführungsgesetzes zum ZGB <sup>13</sup>   Anwendung <sup>14</sup>  .
 
 ## § 17 <sup>5. Aufbewahrung der Funde</sup> <a id="art-17"></a>
 
@@ -205,7 +199,9 @@ c.    die Gemeinderäte;
 
 d.   die Denkmalkommission;
 
-e.    der Kantonsarchäologe; f.    der kantonale Denkmalpfleger.
+e.    der Kantonsarchäologe;
+
+f.    der kantonale Denkmalpfleger.
 
 ## § 19 <sup>1. Gemeinderäte</sup> <a id="art-19"></a>
 
@@ -235,7 +231,7 @@ e.    Erwerb bedeutender schutzwürdiger Objekte, die sich ausserhalb des Kanton
 
 ## § 22 <sup>II. Finanzierung</sup> <a id="art-22"></a>
 
-- 1. Sachausgaben
+<sup>1.</sup> Sachausgaben
 
 <sup>1</sup> Nach Massgabe der vom Grossen Rat bewilligten Mittel unterstützt der Staat die Erhaltung und Pflege von Kulturdenkmälern und die Durchführung wissenschaftlicher Ausgrabungen.
 
@@ -257,7 +253,7 @@ Der Regierungsrat kann nach Anhörung der Denkmalkommission von der Durchführun
 
 ## § 26 <sup>V. Schlussbestimmung</sup> <a id="art-26"></a>
 
-Dieses Gesetz tritt am 1. Mai 1960 in Kraft und ist zu veröffentlichen <sup>16</sup> .
+Dieses Gesetz tritt am 1. Mai 1960 in Kraft und ist zu veröffentlichen <sup>16</sup>  .
 
 Luzern, 8. März 1960
 
@@ -265,4 +261,45 @@ Im Namen des Grossen Rates
 
 Der Präsident: Dr. Hans Studer
 
-Die Sekretäre: P. Brünisholz, F. Birrer
+Die Sekretäre: P. Brünisholz, F. Birrer * G XVI 1
+
+1 SR 210
+
+2 Fassung des Ingresses gemäss Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 20. November 2000, in Kraft seit dem 1. Januar 2002 (G 2001 1).
+
+3 GR 1958 376
+
+4 Die Randtitel (Marginalien) wurden aus drucktechnischen Gründen als Sachüberschriften gesetzt.
+
+5 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89), wurde in den §§ 2–5, 10– 13 und 16–21 die Bezeichnung «Justiz-, Gemeinde- und Kulturdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+
+6 Fassung gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+7 SRL Nr. 730
+
+8 Gemäss VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40), wurde beim Absatz 1 ein zweiter Satz eingefügt, und Absatz 2 wurde neu gefasst.
+
+9 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
+
+10 Gemäss Gemeindegesetz vom 9. Oktober 1962 (SRL Nr. 150) ist der Ausdruck «Ortsbürgergemeinde» überholt; neue Bezeichnung: «Bürgergemeinde».
+
+11 SR 210
+
+12 SR 210
+
+13 SRL Nr. 200
+
+14 Dieser Hinweis bezieht sich auf § 100 des EGZGB vom 21. März 1911, der am 20. November 2000 mit der Totalrevision des EGZGB auf den 1. Januar 2002 ersatzlos aufgehoben worden ist (vgl. GR 2000 1179).
+
+15 Aufgehoben durch VRG vom 3. Juli 1972, in Kraft seit dem 1. Januar 1973 (SRL Nr. 40).
+
+16 Dieses Gesetz wurde am 12. März 1960 im Kantonsblatt veröffentlicht (K 1960 236). Die Referendumsfrist lief am 21. April 1960 unbenützt ab (K 1960 430). Tabelle der Änderungen des Gesetzes über den Schutz der Kulturdenkmäler vom 8. März 1960 (G XVI 1)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Band/Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | VRG | 3. 7. 72 | K 1972 1115 | G XVIII 193, | § 24 | aufgehoben |
+| Anhang | §§ 6, 7, 11 | geändert |
+| 2. | EGZGB | 20. 11. 00 | K 2000 2916 | G 2001 1 | Ingress | geändert |
+| 3. | Änderung | 11. 9. 06 | K 2006 2196 | G 2006 316 | § 11 | geändert |

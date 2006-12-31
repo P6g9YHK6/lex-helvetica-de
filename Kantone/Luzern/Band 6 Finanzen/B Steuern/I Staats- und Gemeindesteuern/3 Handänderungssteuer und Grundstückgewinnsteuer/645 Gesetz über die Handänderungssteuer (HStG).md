@@ -4,7 +4,7 @@ nr: "645"
 title: "Gesetz über die Handänderungssteuer"
 short: "HStG"
 link: "https://srl.lu.ch/app/de/texts_of_law/645"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "1983-06-28"
 in_force_since: "2005-01-01"
@@ -47,7 +47,7 @@ Steuerfreie Handänderungen sind:
 
 <sup>1.</sup> der Übergang eines Grundstücks im Zusammenhang mit Landumlegungen und Grenzregulierungen nach den Bestimmungen des Planungs- und Baugesetzes <sup>4</sup>   und im Zusammenhang mit Güterzusammenlegungen nach den Bestimmungen des Gesetzes über die Unterstützung der Bodenverbesserungen <sup>5</sup>  , des Gesetzes betreffend Güterzusammenlegungen und Siedlungen <sup>6</sup>   und des Forstgesetzes <sup>7</sup>  , <sup>8</sup>
 
-2\.   Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, 3.   der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, <sup>9</sup>
+2\.   Rechtsgeschäfte zwischen Ehegatten, auch als Folge der güterrechtlichen Auseinandersetzung, zwischen eingetragenen Partnern sowie zwischen Verwandten in auf- und absteigender Linie, gleichgültig, ob das Grundstück unter Lebenden oder durch Erbschaft erworben wird, <sup>8a</sup> 3.   der Übergang eines Grundstücks vom Erblasser an die Erbengemeinschaft, ausgenommen bei Veräusserung eines Grundstücks durch die Erbengemeinschaft an einen Dritten sowie bei Übergang eines Grundstücks an einen Alleinerben. Vorbehalten bleibt die Steuerbefreiung nach Ziffer 2, <sup>9</sup>
 
 4\.   die Umwandlung von Gesamteigentum in Miteigentum und umgekehrt, soweit die Beteiligungsverhältnisse nicht ändern, sowie die Realteilung von Gemeinschaftsgut, soweit die zugeteilten Grundstücke den bisherigen Anteilen entsprechen. Vorbehalten bleiben die Fälle, wo die Umwandlung oder Realteilung im Rahmen einer Erbteilung erfolgt,
 
@@ -281,10 +281,136 @@ b.   § 1 Absatz 1d des Gesetzes über den direkten Finanzausgleich vom 29. Juni
 
 ## § 30 <sup>Inkrafttreten</sup> <a id="art-30"></a>
 
-Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum <sup>37</sup>  . Luzern, 28. Juni 1983
+Dieses Gesetz tritt am 1. Januar 1984 in Kraft. Es ist zu veröffentlichen und unterliegt dem fakultativen Referendum <sup>37</sup>  .
+
+Luzern, 28. Juni 1983
 
 Im Namen des Grossen Rates
 
 Der Präsident: Kurt J. Stalder
 
-Der Staatsschreiber: Franz Schwegler
+Der Staatsschreiber: Franz Schwegler * G 1983 151
+
+1 GR 1982 905
+
+2 SR 210
+
+3 Fassung gemäss Änderung vom 23. Januar 1995, in Kraft seit dem 1. Juli 1995 (G 1995 64).
+
+4 SRL Nr. 735
+
+5 SRL Nr. 920
+
+6 SRL Nr. 922
+
+7 SRL Nr. 945
+
+8 Fassung von Ziffer 1 gemäss Planungs- und Baugesetz vom 7. März 1989, in Kraft seit dem 1. Januar 1990 (G 1989 97).
+
+8a Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2007 9).
+
+9 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+10 Fassung gemäss Änderung des Steuergesetzes vom 13. September 2004, in Kraft seit dem 1. Januar 2005 (G 2004 513).
+
+11 Fassung gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125).
+
+12 SR 210
+
+13 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+14 SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+15 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+16 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+17 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+18 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+19 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+20 Aufgehoben durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+21 SRL Nr. 40
+
+22 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+23 Aufgehoben durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+24 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+25 Eingefügt durch Änderung des Grundbuch-Gesetzes vom 14. Juni 1999, in Kraft seit dem 1. September 1999 (G 1999 245).
+
+26 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001. 27 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+28 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+
+29 Fassung gemäss Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+30 Gemäss Änderung des Schatzungsgesetzes vom 21. Juni 1988, in Kraft seit dem 1. Januar 1989 (G 1988 125), wurde Absatz 2 eingefügt.
+
+31 G VIII 22 und Z II 669
+
+32 VII 397 und Z II 672
+
+33 SRL Nr. 225
+
+34 SRL Nr. 730
+
+35 G XVII 638
+
+36 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+37 Dieses Gesetz wurde am 2. Juli 1983 im Kantonsblatt veröffentlicht (K 1983 836). Die Referendumsfrist lief am 31. August 1983 unbenützt ab. Tabelle der Änderungen des Gesetzes über die Handänderungssteuer vom 28. Juni 1983 (G 1983 151)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Finanzhaushalt- | 22. 6. 87 | K 1987 1038 | G 1987 205 | 23 | geändert |
+
+gesetz, Änderung
+
+| 2. | Schatzungsgesetz, 21. 6. 88 | K 1988 811 | G 1988 125 | § 7, 27 | geändert |
+|---|---|---|---|---|---|
+
+Änderung
+
+| 3. | Planungs- und | 7. 3. 89 | K 1989 376 | G 1989 97 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Baugesetz
+
+| 4. | Änderung | 23. 1. 95 | K 1995 209 | G 1995 64 | §§ 2, 14, 15 | geändert |
+|---|---|---|---|---|---|---|
+
+## § 15a <sup>eingefügt</sup> <a id="art-15a"></a>
+
+| 5. | Grundbuch- | 14. 6. 99 | K 1999 1537 | G 1999 245 | § 19 | geändert |
+|---|---|---|---|---|---|---|
+| Gesetz, | § 19a | eingefügt |
+
+Änderung
+
+| 6. | Steuergesetz | 22. 11. 99 | K 1999 3078 | G 2000 1 | §§ 15–17 | aufgehoben |
+|---|---|---|---|---|---|---|
+| §§ 3, 10, 12–14, | geändert |
+
+18–21, 26 §§ 12a, 12b, 29a <sup>eingefügt</sup>
+
+| 7. | Gesetz über den | 5. 3. 02 | K 2002 549 | G 2002 257 | § 23 | aufgehoben |
+|---|---|---|---|---|---|---|
+
+Finanzausgleich
+
+| 8. | Steuergesetz, | 13. 9. 04 | K 2004 2397 | G 2004 513 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Änderung
+
+| 9. | Steuergesetz, | 11. 9. 06 | K 2006 2181 | G 2007 9 | § 3 | geändert |
+|---|---|---|---|---|---|---|
+
+Änderung

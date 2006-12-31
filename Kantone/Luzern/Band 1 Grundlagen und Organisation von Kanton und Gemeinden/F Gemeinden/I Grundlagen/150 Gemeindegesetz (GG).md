@@ -4,7 +4,7 @@ nr: "150"
 title: "Gemeindegesetz"
 short: "GG"
 link: "https://srl.lu.ch/app/de/texts_of_law/150"
-version_date: "2005-01-01"
+version_date: "2007-01-01"
 type: "Gesetz"
 adopted: "2004-05-04"
 in_force_since: "2005-01-01"
@@ -17,9 +17,9 @@ vom 4. Mai 2004<sup>*</sup>
 
 Der Grosse Rat des Kantons Luzern,
 
-gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 <sup>1</sup>  ,
+gestützt auf die §§ 87–89 der Staatsverfassung vom 29. Januar 1875 <sup>1</sup> ,
 
-nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>2</sup>  ,
+nach Einsicht in die Botschaft des Regierungsrates vom 14. Oktober 2003 <sup>2</sup> ,
 
 beschliesst:
 
@@ -113,7 +113,7 @@ d.   Kenntnisnahme von allfälligen Planungsberichten,
 
 e.    Kenntnisnahme von allfälligen Leitbildern.
 
-<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988 <sup>3</sup>   durchzuführen.
+<sup>2</sup> Der Gemeinderat kann die Planungsbeschlüsse gemäss Absatz 1b–e einer Konsultativabstimmung unterstellen, sofern dies in einem rechtsetzenden Erlass der Gemeinde vorgesehen ist. Konsultativabstimmungen sind nach den Bestimmungen über die Sachgeschäfte des Stimmrechtsgesetzes vom 25. Oktober 1988 <sup>3</sup>  durchzuführen.
 
 ## § 10 <sup>Wahlen und Sachgeschäfte</sup> <a id="art-10"></a>
 
@@ -258,7 +258,7 @@ Der Gemeinderat erstellt jährlich einen Finanz- und Aufgabenplan gemäss § 73 
 
 ## § 21 <sup>Aufgaben, Mitgliederzahl</sup> <a id="art-21"></a>
 
-<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 <sup>4</sup>  .
+<sup>1</sup> Die Schulpflege ist Verwaltungs- und Aufsichtsbehörde für die Volksschule nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 <sup>4</sup> .
 
 <sup>2</sup> Die Gemeinde bestimmt in einem rechtsetzenden Erlass die Mitgliederzahl der Schulpflege.
 
@@ -280,7 +280,7 @@ a. Rechnungsprüfungsorgan
 
 <sup>2</sup> Die Rechnungskommission amtet als Kollegialbehörde. Sie kann einzelne Prüfungsaufgaben Ausschüssen oder, gestützt auf einen Beschluss der Stimmberechtigten oder des Gemeinderates, Dritten übertragen.
 
-<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts <sup>5</sup>   über die Aktiengesellschaft.
+<sup>3</sup> Beauftragen die Stimmberechtigten eine externe Revisionsstelle mit der Rechnungsprüfung, gelten für diese sinngemäss die Bestimmungen des schweizerischen Obligationenrechts <sup>5</sup>  über die Aktiengesellschaft.
 
 ## § 24 <sup>Aufgaben</sup> <a id="art-24"></a>
 
@@ -360,7 +360,7 @@ c. Gemeindearchiv
 
 ## § 33 <sup>Sicherung und Benutzung des Archivguts</sup> <a id="art-33"></a>
 
-Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003 <sup>6</sup>  .
+Für die Sicherung und Benutzung des Archivguts sowie für den dabei zu gewährenden Rechtsschutz und die Strafen gelten die Bestimmungen des Gesetzes über das Archivwesen vom 16. Juni 2003 <sup>6</sup> .
 
 <sup>7.</sup> Gemeinsame Bestimmungen
 
@@ -394,7 +394,7 @@ d.   im Gemeindeparlament mit einem Amt im Gemeinderat.
 
 ## § 37 <sup>Ausstand</sup> <a id="art-37"></a>
 
-<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>   auch für
+<sup>1</sup> Bei Sachgeschäften, die bestimmte natürliche oder juristische Personen betreffen, gelten die Ausstandsgründe gemäss § 14 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>7</sup>  auch für
 
 a.    das Gemeindeparlament,
 
@@ -460,7 +460,7 @@ Ist es dem Gemeinderat nicht möglich, eine Gemeindeinitiative fristgemäss zu b
 
 ## § 43 <sup>Vorgehen in Gemeinden mit Gemeindeparlament</sup> <a id="art-43"></a>
 
-In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup>  .
+In Gemeinden mit Gemeindeparlament ist das Parlament für die Behandlung der Gemeindeinitiativen (Ungültigerklärung, Annahme, Ablehnung und Gegenentwurf) sowie für Fristerstreckungen zuständig. Das Verfahren richtet sich sinngemäss nach den Vorschriften gemäss § 41 dieses Gesetzes und des Grossratsgesetzes vom 28. Juni 1976 <sup>8</sup> .
 
 IV. Übertragung von Aufgaben, Zusammenarbeit
 
@@ -550,7 +550,7 @@ b.   die Befugnis des Gemeindeverbands, Entscheide im Sinn des Gesetzes über di
 
 <sup>3</sup> Sofern die Stimmberechtigten Organ sind, ist in den Statuten das Initiativ- und Referendumsrecht gegen Beschlüsse der Delegiertenversammlung vorzusehen und zu regeln.
 
-<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup>   über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
+<sup>4</sup> Enthalten die Statuten keine Regelung, sind die Artikel 60 ff. des Schweizerischen Zivilgesetzbuches <sup>9</sup>  über den Verein als kantonales öffentliches Recht subsidiär anwendbar.
 
 ## § 52 <sup>Gründung und nachträglicher Beitritt</sup> <a id="art-52"></a>
 
@@ -674,7 +674,7 @@ Die in der Verfassung vorgesehenen Mitwirkungsrechte des Kantons bleiben vorbeha
 
 ## § 67 <sup>Begriff</sup> <a id="art-67"></a>
 
-Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003 <sup>10</sup>  .
+Bei Veränderungen im Gemeindegebiet werden Gemeindegrenzen neu verlegt, ohne dass Gemeinden neu gegründet oder aufgelöst werden. Vorbehalten bleiben die Bestimmungen zur Grenzbereinigung gemäss Geoinformationsgesetz vom 8. September 2003 <sup>10</sup> .
 
 ## § 68 <sup>Verfahren</sup> <a id="art-68"></a>
 
@@ -1086,7 +1086,7 @@ VIII. Schlussbestimmungen
 
 <sup>2</sup> Kommt eine Gemeinde dieser Verpflichtung nicht nach, trifft der Regierungsrat an ihrer Stelle und auf ihre Kosten die erforderlichen Massnahmen und Regelungen. Der Gemeinderat ist vor entsprechenden Anordnungen anzuhören. Die Verwaltungsgerichtsbeschwerde gegen die Anordnungen des Regierungsrates ist unzulässig.
 
-<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 <sup>11</sup>  . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
+<sup>3</sup> Solange die Gemeindeordnung nicht in Kraft ist, gelten die Bestimmungen des Gemeindegesetzes vom 9. Oktober 1962 <sup>11</sup> . Die Bestimmungen über die Veränderungen im Gemeindebestand und im Gemeindegebiet sowie über den Finanzhaushalt treten sofort in Kraft. § 22 Absatz 3 sowie die Änderungen des Gesetzes über die Volksschulbildung gemäss § 116 Unterabsatz h treten im Hinblick auf die am 1. August 2008 beginnende Amtsperiode in Kraft.
 
 ## § 111 <sup>Landeskirchen</sup> <a id="art-111"></a>
 
@@ -1112,35 +1112,35 @@ Für die Einführung der Anlagebuchhaltung gemäss § 88 und des Kostenausweises
 
 ## § 115 <sup>Aufhebung eines Erlasses</sup> <a id="art-115"></a>
 
-Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 <sup>12</sup>   wird aufgehoben.
+Das Gesetz über die Amtsdauer von Behörden und weiteren Organen bei der Vereinigung oder Teilung von Einwohnergemeinden vom 16. Juni 2003 <sup>12</sup>  wird aufgehoben.
 
 ## § 116 <sup>Änderung von Erlassen</sup> <a id="art-116"></a>
 
-Folgende Erlasse werden gemäss Anhang 1 <sup>13</sup>   geändert:
+Folgende Erlasse werden gemäss Anhang 1 <sup>13</sup>  geändert:
 
-a.    Bürgerrechtsgesetz vom 21. November 1994 <sup>14</sup>  ,
+a.    Bürgerrechtsgesetz vom 21. November 1994 <sup>14</sup> ,
 
-b.   Stimmrechtsgesetz vom 25. Oktober 1988 <sup>15</sup>  ,
+b.   Stimmrechtsgesetz vom 25. Oktober 1988 <sup>15</sup> ,
 
-c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup>  ,
+c.    Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 <sup>16</sup> ,
 
-d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup>  ,
+d.   Gemeindegesetz vom 9. Oktober 1962 <sup>17</sup> ,
 
-e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup>  ,
+e.    Gesetz über die Kirchenverfassung (Einführung und Organisation kirchlicher Synoden) vom 21. Dezember 1964 <sup>18</sup> ,
 
-f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup>  ,
+f.    Beurkundungsgesetz vom 18. September 1973 <sup>19</sup> ,
 
-g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup>  ,
+g.    Gesetz über die Gerichtsorganisation vom 28. Januar 1913 <sup>20</sup> ,
 
-h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup>  ,
+h.   Gesetz über die Volksschulbildung vom 22. März 1999 <sup>21</sup> ,
 
-i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup>  ,
+i.    Gesetz über die Schulzahnpflege vom 15. Mai 1946 <sup>22</sup> ,
 
-j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup>  ,
+j.    Wassernutzungs- und Wasserversorgungsgesetz vom 20. Januar 2003 <sup>23</sup> ,
 
-k.   Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>24</sup>  ,
+k.   Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996 <sup>24</sup> ,
 
-l.    Sozialhilfegesetz vom 24. Oktober 1989 <sup>25</sup>  .
+l.    Sozialhilfegesetz vom 24. Oktober 1989 <sup>25</sup> .
 
 ## § 117 <sup>Inkrafttreten</sup> <a id="art-117"></a>
 
@@ -1154,6 +1154,141 @@ Im Namen des Grossen Rates
 
 Der Präsident: Hans Lustenberger
 
-Der Staatsschreiber: Viktor Baumeler
+Der Staatsschreiber: Viktor Baumeler * K 2004 1205 und G 2004 381
+
+1 SRL Nr. 1
+
+2 GR 2004 403
+
+3 SRL Nr. 10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+4 SRL Nr. 400a
+
+5 SR 220. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+6 SRL Nr. 585
+
+7 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8 SRL Nr. 30
+
+9 SR 210
+
+10 SRL Nr. 29
+
+11 G XVI 273 (SRL Nr. 150). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+12 G 2003 265 (SRL Nr. 156)
+
+13 Die Erlassänderungen, die der Grosse Rat am 4. Mai 2004 zusammen mit dem Gemeindegesetz beschlossen hat, bilden gemäss § 116 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang (Anhang 1) wiedergegeben, der am 4. September 2004 in der Gesetzessammlung veröffentlicht wurde (G 2004 416). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+
+14 SRL Nr. 2
+
+15 SRL Nr. 10
+
+16 SRL Nr. 40
+
+17 G XVI 273 (SRL Nr. 150)
+
+18 SRL Nr. 187
+
+19 SRL Nr. 255
+
+20 SRL Nr. 260
+
+21 SRL Nr. 400a
+
+22 SRL Nr. 546
+
+23 SRL Nr. 770
+
+24 SRL Nr. 775
+
+25 SRL Nr. 892
+
+26 Der Regierungsrat setzte das Gesetz am 24. August 2004 auf den 1. Januar 2005 in Kraft (K 2004 2202). 27 Die Referendumsfrist lief am 7. Juli 2004 unbenützt ab (K 2004 1859). Anhang <sup>1</sup>
+
+Die Einwohnergemeinden des Kantons Luzern (§ 3)
+
+Amt Luzern
+
+| Adligenswil | Greppen | Luzern | Schwarzenberg |
+|---|---|---|---|
+| Buchrain | Honau | Malters | Udligenswil |
+| Dierikon | Horw | Meggen | Vitznau |
+| Ebikon | Kriens | Meierskappel | Weggis |
+| Gisikon | Littau | Root |
+
+Amt Hochdorf
+
+| Aesch | Gelfingen | Mosen | Schongau |
+|---|---|---|---|
+| Altwis | Hämikon | Müswangen | Sulz |
+| Ballwil | Hitzkirch | Rain |
+| Emmen | Hochdorf | Retschwil |
+| Ermensee | Hohenrain | Römerswil |
+| Eschenbach | Inwil | Rothenburg |
+
+Amt Sursee
+
+| Beromünster | Gunzwil | Nottwil | Schlierbach |
+|---|---|---|---|
+| Büron | Hildisrieden | Oberkirch | Sempach |
+| Buttisholz | Knutwil | Pfeffikon | Sursee |
+| Eich | Mauensee | Rickenbach | Triengen |
+| Geuensee | Neudorf | Ruswil | Winikon |
+| Grosswangen | Neuenkirch | Schenkon | Wolhusen |
+
+Amt Willisau
+
+| Alberswil | Ettiswil | Menznau | Schötz |
+|---|---|---|---|
+| Altbüron | Fischbach | Nebikon | Ufhusen |
+| Altishofen | Gettnau | Ohmstal | Wauwil |
+| Dagmersellen | Grossdietwil | Pfaffnau | Wikon |
+| Ebersecken | Hergiswil | Reiden | Willisau |
+| Egolzwil | Luthern | Roggliswil | Zell |
+
+Amt Entlebuch
+
+| Doppleschwand | Flühli | Romoos |
+|---|---|---|
+| Entlebuch | Hasle | Schüpfheim |
+| Escholzmatt | Marbach | Werthenstein |
+
+<sup>1</sup> Fassung gemäss Änderung vom 15. Mai 2006, in Kraft seit dem 1. Januar 2007 (G 2006 225). Tabelle der Änderungen des Gemeindegesetzes vom 4. Mai 2004 (G 2004 381)
+
+| Nr. der | Ändernder Erlass | Datum | Kantonsblatt | Gesetzessammlung | Geänderte Stellen | Art der |
+|---|---|---|---|---|---|---|
+| Änderung | Jahrgang | Jahrgang | Änderung |
+| Seite | Seite |
+| 1. | Gesetz über die | 3. 5. 04 | K 2004 1197 | G 2004 341 | Anhang | geändert |
+
+Vereinigung der Einwohnergemeinden Kulmerau, Triengen und Wilihof
+
+| 2. | G über die | 3. 5. 04 | K 2004 1201 | G 2004 345 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Herlisberg und Römerswil
+
+| 3. | G über die | 24. 1. 05 | K 2005 200 | G 2005 81 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Willisau-Land und Willisau-Stadt
+
+| 4. | G über die | 2. 5. 05 | K 2005 1096 | G 2005 197 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Buchs, Dagmersellen und Uffikon
+
+| 5. | G über die | 2. 5. 05 | K 2005 1099 | G 2005 200 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Ettiswil und Kottwil
+
+| 6. | G über die | 15. 5. 06 | K 2006 1165 | G 2006 225 | Anhang | geändert |
+|---|---|---|---|---|---|---|
+
+Vereinigung der Einwohnergemeinden Hohenrain und Lieli
 
 3\. Gemeindeverband und Zweckverband
