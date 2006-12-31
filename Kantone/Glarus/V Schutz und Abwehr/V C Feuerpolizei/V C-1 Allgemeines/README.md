@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -12,3 +12,4 @@
 | [V C/1/2](V%20C-1-2%20Verordnung%20zum%20Brandschutzgesetz%20%28Brandschutzverordnung%29.md) | Verordnung zum Brandschutzgesetz | Brandschutzverordnung | 2004-01-01 | 2004-01-01 |
 | [V C/1/3](V%20C-1-3%20Vollzugsverordnung%20zum%20Brandschutzgesetz.md) | Vollzugsverordnung zum Brandschutzgesetz |  | 2004-01-01 | 2006-05-07 |
 | [V C/1/4](V%20C-1-4%20Kantonales%20Feuerwehrreglement.md) | Kantonales Feuerwehrreglement |  | 2004-01-01 | 2004-04-01 |
+| [V C/1/5](V%20C-1-5%20Tarif%20f%C3%BCr%20die%20Verrechnung%20von%20Feuerwehreinsatzkosten.md) | Tarif für die Verrechnung von Feuerwehreinsatzkosten |  | 2007-01-01 | 2007-01-01 |
