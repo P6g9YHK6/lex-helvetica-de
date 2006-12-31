@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [168.81](168.81%20Dekret%20%C3%BCber%20die%20Anwaltsgeb%C3%BChren.md) | Dekret über die Anwaltsgebühren |  | 1997-01-01 | 1997-01-01 |
+| [168.811](168.811%20Verordnung%20%C3%BCber%20die%20Bemessung%20des%20Parteikostenersatzes%20%28Parteikostenverordnung%2C%20PKV%29.md) | Verordnung über die Bemessung des Parteikostenersatzes | Parteikostenverordnung, PKV | 2007-01-01 | 2007-01-01 |
