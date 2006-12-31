@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [432.211](432.211%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Nationalbibliothek%20%28Nationalbibliotheksverordnung%2C%20NBibV%29.md) | Verordnung vom 14. Januar 1998 über die Schweizerische Nationalbibliothek (Nationalbibliotheksverordnung, NBibV) | NBibV | 1998-02-01 | 2000-03-01 ([AS 2000 268](https://fedlex.data.admin.ch/eli/oc/2000/51)) |
+| [432.219](432.219%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Schweizerischen%20Nationalbibliothek.md) | Verordnung vom 19. Juni 1995 über die Gebühren der Schweizerischen Nationalbibliothek |  | 1995-08-01 | 2007-01-01 ([AS 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [432.219.1](432.219.1%20Verordnung%20des%20EDI%20%C3%BCber%20die%20Geb%C3%BChren%20der%20Schweizerischen%20Landesbibliothek.md) | Verordnung des EDI vom 21. März 1997 über die Gebühren der Schweizerischen Landesbibliothek |  | 1997-05-01 | 2004-12-15 ([AS 2004 4875](https://fedlex.data.admin.ch/eli/oc/2004/732)) |
 | [432.28](432.28%20Bundesgesetz%20%C3%BCber%20die%20Ausrichtung%20von%20Finanzhilfen%20an%20die%20Stiftung%20Bibliomedia.md) | Bundesgesetz vom 19. Dezember 2003 über die Ausrichtung von Finanzhilfen an die Stiftung Bibliomedia |  | 2004-05-01 | 2004-05-01 ([AS 2004 2077](https://fedlex.data.admin.ch/eli/oc/2004/236)) |
