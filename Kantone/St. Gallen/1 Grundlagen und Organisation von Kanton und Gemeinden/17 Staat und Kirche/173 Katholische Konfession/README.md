@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
+![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
 
 ## Erlasse
 
@@ -20,7 +20,6 @@
 | [173.58](173.58%20Dekret%20%C3%BCber%20die%20Pensionskasse%20des%20Katholischen%20Konfessionsteils%20f%C3%BCr%20die%20Di%C3%B6zese%E2%80%A6%20%28Pensionskassenstatut%29.md) | Dekret über die Pensionskasse des Katholischen Konfessionsteils für die Diözese St.Gallen | Pensionskassenstatut | 2004-01-01 | 2007-01-01 |
 | [173.60](173.60%20Dekret%20%C3%BCber%20das%20Schweizerische%20Pastoralsoziologische%20Institut%20%28SPI-Statut%29.md) | Dekret über das Schweizerische Pastoralsoziologische Institut | SPI-Statut | 1988-10-01 | 1988-10-01 |
 | [173.71](173.71%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Thal SG über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinden Wolfhalden und Lutzenberg |  | 1966-01-01 | 1966-01-01 |
-| [173.72](173.72%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde Marbach über die Pastoration und die Steuerpflicht eines Teiles der Katholiken der ausserrhodischen Gemeinde Reute |  | 1966-01-01 | 1966-01-01 |
 | [173.73](173.73%20Vertrag%20zwischen%20dem%20Verband%20r%C3%B6misch-katholischer%20Kirchgemeinden%20des%20Kantons%20Appenzell%E2%80%A6.md) | Vertrag zwischen dem Verband römisch-katholischer Kirchgemeinden des Kantons Appenzell Ausser-Rhoden, Herisau, und der Katholischen Kirchgemeinde St.Peterzell über die Pastoration und die Steuerpflicht der Katholiken der ausserrhodischen Gemeinde Schönengrund |  | 1966-01-01 | 1966-01-01 |
 | [173.730](173.730%20Vereinbarung%20%C3%BCber%20die%20Pastoration%20und%20die%20Steuerpflicht%20der%20auf%20dem%20Gebiet%20des%20Hofes%20Ruggisberg%E2%80%A6.md) | Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Ruggisberg wohnhaften Katholiken |  | 1984-01-16 | 1984-01-16 |
 | [173.731](173.731%20Vereinbarung%20%C3%BCber%20die%20Pastoration%20und%20die%20Steuerpflicht%20der%20auf%20dem%20Gebiet%20des%20Hofes%20Raach%E2%80%A6.md) | Vereinbarung über die Pastoration und die Steuerpflicht der auf dem Gebiet des Hofes Raach wohnhaften Katholiken |  | 1984-01-16 | 1984-01-16 |
