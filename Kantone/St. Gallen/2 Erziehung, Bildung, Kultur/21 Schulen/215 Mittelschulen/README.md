@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 26](https://img.shields.io/badge/Erlasse-26-A3261F)
 
 ## Erlasse
 
@@ -23,22 +23,14 @@
 | [215.352](215.352%20Interkantonale%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20Kantonsschule%20Pf%C3%A4ffikon%20durch%20Sch%C3%BCler%20aus%20dem%20Kanton%E2%80%A6.md) | Interkantonale Vereinbarung über den Besuch der Kantonsschule Pfäffikon durch Schüler aus dem Kanton St.Gallen |  | 1989-05-02 | 1989-05-02 |
 | [215.353](215.353%20Vereinbarung%20betreffend%20%C3%9Cbernahme%20der%20st%C3%A4dtischen%20Mittelschule%20Talhof%20durch%20den%20Staat.md) | Vereinbarung betreffend Übernahme der städtischen Mittelschule Talhof durch den Staat |  | 1992-01-01 | 1992-01-01 |
 | [215.354](215.354%20Vereinbarung%20%C3%BCber%20die%20Beteiligung%20des%20Kantons%20Thurgau%20an%20der%20Kantonsschule%20Wil.md) | Vereinbarung über die Beteiligung des Kantons Thurgau an der Kantonsschule Wil |  | 2000-09-24 | 2000-09-24 |
-| [215.393.2](215.393.2%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Sportanlage%20Rietstein%20in%20Wattwil.md) | Grossratsbeschluss über den Neubau der Sportanlage Rietstein in Wattwil |  | 1982-01-07 | 1982-01-07 |
-| [215.393.3](215.393.3%20Grossratsbeschluss%20%C3%BCber%20die%20bauliche%20Erweiterung%20und%20Erneuerung%20der%20Kantonsschule%20Wattwil.md) | Grossratsbeschluss über die bauliche Erweiterung und Erneuerung der Kantonsschule Wattwil |  | 1988-05-26 | 1988-05-26 |
 | [215.394.1](215.394.1%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Turnanlagen%20der%20Kantonsschule%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an den Turnanlagen der Kantonsschule St.Gallen |  | 1994-06-16 | 1994-06-16 |
-| [215.394.2](215.394.2%20Grossratsbeschluss%20%C3%BCber%20die%20Erweiterung%20der%20Turnhalle%20der%20Kantonsschule%20Heerbrugg.md) | Grossratsbeschluss über die Erweiterung der Turnhalle der Kantonsschule Heerbrugg |  | 1982-05-06 | 1982-05-06 |
 | [215.395.1](215.395.1%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Kantonsschule%20Wil.md) | Grossratsbeschluss über den Neubau der Kantonsschule Wil |  | 2000-09-25 | 2000-09-25 |
 | [215.395.10](215.395.10%20Kantonsratsbeschluss%20%C3%BCber%20einen%20Nachtragskredit%20nach%20Ziff.%203%20des%20Grossratsbeschlusses%E2%80%A6.md) | Kantonsratsbeschluss über einen Nachtragskredit nach Ziff. 3 des Grossratsbeschlusses über den Neubau der Kantonsschule Wil |  | 2003-04-03 | 2003-04-03 |
 | [215.395.2](215.395.2%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20der%20Kantonsschule%20am%20Burggraben%20St.Gallen.md) | Grossratsbeschluss über bauliche Massnahmen an der Kantonsschule am Burggraben St.Gallen |  | 2000-09-25 | 2000-09-25 |
 | [215.41](215.41%20Aufnahmereglement%20der%20Wirtschaftsmittelschule%20und%20der%20Fachmittelschule.md) | Aufnahmereglement der Wirtschaftsmittelschule und der Fachmittelschule |  | 2005-02-01 | 2005-02-01 |
-| [215.491](215.491%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20der%20Turnhalle%20an%20der%20Volksbadstrasse%20in%20St.Gallen.md) | Grossratsbeschluss über den Neubau der Turnhalle an der Volksbadstrasse in St.Gallen |  | 1985-04-11 | 1985-04-11 |
 | [215.511](215.511%20Grossratsbeschluss%20%C3%BCber%20Erwerb%20und%20Umbau%20des%20Schulhauses%20Hadwig%20in%20St.Gallen%20f%C3%BCr%20die%20P%C3%A4dagogische%E2%80%A6.md) | Grossratsbeschluss über Erwerb und Umbau des Schulhauses Hadwig in St.Gallen für die Pädagogische Hochschule |  | 1990-04-01 | 1990-04-01 |
 | [215.513](215.513%20Vereinbarung%20%C3%BCber%20den%20Besuch%20der%20P%C3%A4dagogischen%20Hochschule%20durch%20Studenten%20aus%20dem%20Kanton%20Thurgau.md) | Vereinbarung über den Besuch der Pädagogischen Hochschule durch Studenten aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
 | [215.514](215.514%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1977-08-01 | 1977-08-01 |
 | [215.515](215.515%20Vereinbarung%20%C3%BCber%20die%20Ausbildung%20der%20Abschlussklassenlehrer.md) | Vereinbarung über die Ausbildung der Abschlussklassenlehrer |  | 1978-08-01 | 1978-08-01 |
-| [215.539.3](215.539.3%20Grossratsbeschluss%20%C3%BCber%20den%20Einbau%20einer%20Mensa%20und%20weitere%20Erg%C3%A4nzungs-%20und%20Restaurationsarbeiten%E2%80%A6.md) | Grossratsbeschluss über den Einbau einer Mensa und weitere Ergänzungs- und Restaurationsarbeiten im Lehrerseminar Mariaberg in Rorschach |  | 1975-04-03 | 1975-04-03 |
 | [215.539.4](215.539.4%20Grossratsbeschluss%20%C3%BCber%20bauliche%20Massnahmen%20an%20den%20Schulliegenschaften%20Mariaberg%20in%20Rorschach.md) | Grossratsbeschluss über bauliche Massnahmen an den Schulliegenschaften Mariaberg in Rorschach |  | 2002-01-10 | 2002-01-10 |
-| [215.552.2](215.552.2%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Vereinbarung über den Besuch des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars St.Gallen durch Schülerinnen aus dem Kanton Appenzell A.Rh. |  | 1973-01-01 | 1973-01-01 |
-| [215.552.3](215.552.3%20Vereinbarung%20%C3%BCber%20den%20Besuch%20des%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%20durch%20Sch%C3%BClerinnen%E2%80%A6.md) | Vereinbarung über den Besuch des Arbeits- und Hauswirtschaftslehrerinnenseminars durch Schülerinnen aus dem Kanton Thurgau |  | 1985-04-16 | 1985-04-16 |
-| [215.559](215.559%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20kantonalen%20Arbeits-%20und%20Hauswirtschaftslehrerinnenseminars%E2%80%A6.md) | Grossratsbeschluss über den Neubau des kantonalen Arbeits- und Hauswirtschaftslehrerinnenseminars in Gossau |  | 1981-01-01 | 1981-01-01 |
 | [215.65](215.65%20Vereinbarung%20%C3%BCber%20die%20Interstaatliche%20Maturit%C3%A4tsschule%20f%C3%BCr%20Erwachsene%20St.Gallen-Sargans.md) | Vereinbarung über die Interstaatliche Maturitätsschule für Erwachsene St.Gallen/Sargans |  | 1994-01-01 | 1994-01-01 |
