@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [330.11](330.11%20Verordnung%20%C3%BCber%20den%20Straf-%20und%20Massnahmenvollzug%20sowie%20die%20Bew%C3%A4hrungshilfe%20%28Strafvollzugsverordnung%29.md) | Verordnung über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe | Strafvollzugsverordnung | 2000-09-01 | 2007-01-01 |
 | [330.111](330.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20im%20Strafvollzug.md) | Ausführungsbestimmungen über die Bewährungshilfe im Strafvollzug |  | 2007-01-01 | 2007-01-01 |
-| [330.112](330.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bew%C3%A4hrungshilfe%20im%20Strafvollzug.md) | Ausführungsbestimmungen über die Bewährungshilfe im Strafvollzug |  | 2007-01-01 | 2007-01-01 |
 | [330.21](330.21%20Gef%C3%A4ngnisordnung.md) | Gefängnisordnung |  | 1985-04-01 | 2007-01-01 |
 | [330.211](330.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Aufenthalts-%20und%20Verpflegungskosten%20der%20Gef%C3%A4ngnisinsassen.md) | Ausführungsbestimmungen über die Aufenthalts- und Verpflegungskosten der Gefängnisinsassen |  | 2005-03-01 | 2005-03-01 |
 | [330.212](330.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Gef%C3%A4ngnisdisziplinarrecht.md) | Ausführungsbestimmungen über das Gefängnisdisziplinarrecht |  | 2007-01-01 | 2007-01-01 |
