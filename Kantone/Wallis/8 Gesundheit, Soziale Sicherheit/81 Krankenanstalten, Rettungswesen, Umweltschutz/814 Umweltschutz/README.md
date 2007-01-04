@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
 
 ## Erlasse
 
@@ -13,6 +13,7 @@
 | [814.101](814.101%20Beschluss%20%C3%BCber%20die%20Anwendung%20der%20Bundesverordnung%20%C3%BCber%20den%20Schutz%20vor%20St%C3%B6rf%C3%A4llen.md) | Beschluss über die Anwendung der Bundesverordnung über den Schutz vor Störfällen |  | 2005-09-09 | 2005-09-09 |
 | [814.103](814.103%20Beschluss%20%C3%BCber%20den%20Wintersmog.md) | Beschluss über den Wintersmog |  | 2006-12-22 | 2006-12-22 |
 | [814.104](814.104%20Beschluss%20%C3%BCber%20die%20Kosten%20und%20Geb%C3%BChren%20f%C3%BCr%20Verrichtungen%20im%20Umweltbereich.md) | Beschluss über die Kosten und Gebühren für Verrichtungen im Umweltbereich |  | 1991-04-01 | 1991-04-01 |
+| [814.105](814.105%20Reglement%20%C3%BCber%20die%20Bewirtschaftung%20des%20kantonalen%20Fonds%20f%C3%BCr%20Voruntersuchungen%20von%20voraussichtlich%E2%80%A6.md) | Reglement über die Bewirtschaftung des kantonalen Fonds für Voruntersuchungen von voraussichtlich belasteten Standorten |  | 2007-01-05 | 2007-01-05 |
 | [814.2](814.2%20Gesetz%20betreffend%20die%20Vollziehung%20des%20Bundesgesetzes%20%C3%BCber%20den%20Schutz%20der%20Gew%C3%A4sser%20gegen%E2%80%A6.md) | Gesetz betreffend die Vollziehung des Bundesgesetzes über den Schutz der Gewässer gegen die Verunreinigung |  | 2001-08-17 | 2001-08-17 |
 | [814.200](814.200%20Reglement%20betreffend%20das%20Verfahren%20%C3%BCber%20die%20Ausscheidung%20von%20Grundwasserschutzzonen%20und%20-arealen%E2%80%A6.md) | Reglement betreffend das Verfahren über die Ausscheidung von Grundwasserschutzzonen und -arealen sowie von oberirdischen Gewässerschutzbereichen |  | 1996-01-31 | 1996-01-31 |
 | [814.201](814.201%20Beschluss%20betreffend%20die%20Grundwasserschutzareale.md) | Beschluss betreffend die Grundwasserschutzareale |  | 1981-01-30 | 1981-01-30 |
