@@ -2,10 +2,10 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [RiE 153](RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/) | Gemeinderat und Gemeindeverwaltung · Verwaltungsgebühren | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/RiE%20153.100%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Gemeinderats%E2%80%A6%20%28Organisationsreglement%2C%20OgR%29.md">RiE 153.100</a> Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung<br>📄 <a href="RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/RiE%20153.840%20Reglement%20betreffend%20die%20Erhebung%20von%20Kanzleigeb%C3%BChren%20%28Geb%C3%BChrenreglement%20Einwohnerdienste%29.md">RiE 153.840</a> Reglement betreffend die Erhebung von Kanzleigebühren</details> |
+| [RiE 153](RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/) | Gemeinderat und Gemeindeverwaltung · Verwaltungsgebühren | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/RiE%20153.100%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Gemeinderats%E2%80%A6%20%28Organisationsreglement%2C%20OgR%29.md">RiE 153.100</a> Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung<br>📄 <a href="RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/RiE%20153.840%20Reglement%20betreffend%20die%20Erhebung%20von%20Kanzleigeb%C3%BChren%20%28Geb%C3%BChrenreglement%20Einwohnerdienste%29.md">RiE 153.840</a> Reglement betreffend die Erhebung von Kanzleigebühren<br>📄 <a href="RiE%20153%20Gemeinderat%20und%20Gemeindeverwaltung%20%C2%B7%20Verwaltungsgeb%C3%BChren/RiE%20153.900%20Reglement%20betreffend%20die%20Ben%C3%BCtzung%20der%20Dokumentationsstelle%E2%80%A6%20%28Ben%C3%BCtzungsreglement%20Dokumentationsstelle%29.md">RiE 153.900</a> Reglement betreffend die Benützung der Dokumentationsstelle Riehen (Benützungsreglement Dokumentationsstelle)</details> |

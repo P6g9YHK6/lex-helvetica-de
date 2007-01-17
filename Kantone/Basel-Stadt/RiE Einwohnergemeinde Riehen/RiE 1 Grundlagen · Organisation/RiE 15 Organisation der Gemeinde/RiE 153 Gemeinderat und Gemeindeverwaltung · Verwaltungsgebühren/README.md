@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 2](https://img.shields.io/badge/Erlasse-2-A3261F)
+![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
 
 ## Erlasse
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [RiE 153.100](RiE%20153.100%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Gemeinderats%E2%80%A6%20%28Organisationsreglement%2C%20OgR%29.md) | Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung | Organisationsreglement, OgR | 2003-04-01 | 2003-04-01 |
 | [RiE 153.840](RiE%20153.840%20Reglement%20betreffend%20die%20Erhebung%20von%20Kanzleigeb%C3%BChren%20%28Geb%C3%BChrenreglement%20Einwohnerdienste%29.md) | Reglement betreffend die Erhebung von Kanzleigebühren | Gebührenreglement Einwohnerdienste | 1994-11-13 | 1994-11-13 |
+| [RiE 153.900](RiE%20153.900%20Reglement%20betreffend%20die%20Ben%C3%BCtzung%20der%20Dokumentationsstelle%E2%80%A6%20%28Ben%C3%BCtzungsreglement%20Dokumentationsstelle%29.md) | Reglement betreffend die Benützung der Dokumentationsstelle Riehen (Benützungsreglement Dokumentationsstelle) | Benützungsreglement Dokumentationsstelle | 2007-01-18 | 2007-01-18 |
