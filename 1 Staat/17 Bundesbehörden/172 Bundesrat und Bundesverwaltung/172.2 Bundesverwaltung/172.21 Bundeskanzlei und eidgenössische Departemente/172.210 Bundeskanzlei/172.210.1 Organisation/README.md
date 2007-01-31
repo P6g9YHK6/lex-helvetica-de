@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [172.210.10](172.210.10%20Organisationsverordnung%20f%C3%BCr%20die%20Bundeskanzlei%20%28OV-BK%29.md) | Organisationsverordnung vom 5. Mai 1999 für die Bundeskanzlei (OV-BK) | OV-BK | 1999-06-01 | 2005-01-01 ([AS 2004 4521](https://fedlex.data.admin.ch/eli/oc/2004/684)) |
+| [172.210.10](172.210.10%20Organisationsverordnung%20f%C3%BCr%20die%20Bundeskanzlei%20%28OV-BK%29.md) | Organisationsverordnung vom 5. Mai 1999 für die Bundeskanzlei (OV-BK) | OV-BK | 1999-06-01 | 2007-02-01 ([AS 2007 349](https://fedlex.data.admin.ch/eli/oc/2007/67)) |
