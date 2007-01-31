@@ -14,4 +14,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [531.211](531.211%20Verordnung%20%C3%BCber%20die%20allgemeinen%20Grunds%C3%A4tze%20der%20Vorratshaltung%20%28Vorratshaltungsverordnung%29.md) | Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung) |  | 1983-09-01 | 2001-07-01 ([AS 2001 1448](https://fedlex.data.admin.ch/eli/oc/2001/207)) |
+| [531.211](531.211%20Verordnung%20%C3%BCber%20die%20allgemeinen%20Grunds%C3%A4tze%20der%20Vorratshaltung%20%28Vorratshaltungsverordnung%29.md) | Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung) |  | 1983-09-01 | 2007-02-01 ([AS 2006 5341](https://fedlex.data.admin.ch/eli/oc/2006/811)) |
