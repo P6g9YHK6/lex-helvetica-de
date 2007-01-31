@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 34](https://img.shields.io/badge/Erlasse-34-A3261F)
+![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [416.21](416.21%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20des%20freiwilligen%2010.%20Schuljahres%20als%20schulisches%20Br%C3%BCckenangebot%20am%E2%80%A6.md) | Vereinbarung über die Führung des freiwilligen 10. Schuljahres als schulisches Brückenangebot am Berufs- und Weiterbildungszentrum |  | 2005-08-01 | 2005-08-01 |
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2006-08-01 ([OW OGS 2006, 063 - ABl 2006, 1239](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2006-08-01 |
+| [416.213](416.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pr%C3%BCfungsfreie%20Aufnahme%20in%20lehrbegleitende%20Berufsmaturit%C3%A4tsschulen%E2%80%A6.md) | Ausführungsbestimmungen über die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätsschulen und in Fachmittelschulen/ Wirtschaftsmittelschulen |  | 2007-02-01 | 2007-02-01 |
 | [416.41](416.41%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20des%20Landwirts%20und%20der%20B%C3%A4uerin.md) | Verordnung über die Berufsbildung des Landwirts und der Bäuerin |  | 2001-03-01 | 2001-03-01 |
 | [416.411](416.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kostgelder%20an%20der%20landwirtschaftlichen%20Schule%20in%20Giswil.md) | Ausführungsbestimmungen über die Kostgelder an der landwirtschaftlichen Schule in Giswil |  | 1992-11-01 | 1992-11-01 |
 | [416.51](416.51%20Verordnung%20%C3%BCber%20die%20hauswirtschaftliche%20Weiterbildung.md) | Verordnung über die hauswirtschaftliche Weiterbildung |  | 1995-08-01 | 1995-08-01 |
