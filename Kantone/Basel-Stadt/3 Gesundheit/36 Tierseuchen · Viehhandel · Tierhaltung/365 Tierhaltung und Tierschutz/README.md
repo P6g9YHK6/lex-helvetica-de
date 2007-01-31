@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [365.100](365.100%20Gesetz%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundegesetz%29.md) | Gesetz betreffend das Halten von Hunden | Hundegesetz | 2000-12-31 | 2000-12-31 |
+| [365.100](365.100%20Gesetz%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundegesetz%29.md) | Gesetz betreffend das Halten von Hunden | Hundegesetz | 2000-12-31 | 2007-02-01 |
 | [365.110](365.110%20Verordnung%20betreffend%20das%20Halten%20von%20Hunden%20%28Hundeverordnung%29.md) | Verordnung betreffend das Halten von Hunden | Hundeverordnung | 2001-03-25 | 2006-12-14 |
 | [365.150](365.150%20Anordnungen%20betreffend%20das%20Halten%20von%20Hunden.md) | Anordnungen betreffend das Halten von Hunden |  | 1985-04-14 | 1985-04-14 |
 | [365.500](365.500%20Verordnung%20betreffend%20den%20Tierschutz%20und%20das%20Halten%20gef%C3%A4hrlicher%20Tiere%20%28Tierschutzverordnung%29.md) | Verordnung betreffend den Tierschutz und das Halten gefährlicher Tiere | Tierschutzverordnung | 2000-12-05 | 2000-12-05 |
