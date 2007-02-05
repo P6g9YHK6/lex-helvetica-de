@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 159](https://img.shields.io/badge/Erlasse-159-A3261F)
+![Erlasse: 160](https://img.shields.io/badge/Erlasse-160-A3261F)
 
 ## Bereiche
 
@@ -52,6 +52,7 @@
 | [0.142.112.142](0.142.112.142%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%282003%29.md) | Abkommen vom 30. Oktober 2003 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht (mit Anhang) |  | 2003-11-29 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.142.1](0.142.112.142.1%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20die%20gegenseitige%20Aufhebung%E2%80%A6%20%281994%29.md) | Abkommen vom 18. Juli 1994 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über die gegenseitige Aufhebung der Visumpflicht für Inhaber eines Diplomaten-, Dienst- oder Sonderpasses |  | 1994-09-01 | 2003-11-29 ([AS 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
 | [0.142.112.147](0.142.112.147%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Bulgarien%20%C3%BCber%20den%20Austausch%20von%20Stagiaires%20%281995%29.md) | Abkommen vom 5. April 1995 zwischen der Regierung der Schweizerischen Eidgenossenschaft und der Regierung der Republik Bulgarien über den Austausch von Stagiaires |  | 1995-07-10 | 2002-01-07 ([AS 2003 2500](https://fedlex.data.admin.ch/eli/oc/2003/376)) |
+| [0.142.112.327](0.142.112.327%20Vereinbarung%20zwischen%20dem%20Schweizerischen%20Bundesrat%20einerseits%20und%20dem%20Ministerium%E2%80%A6%20%282007%29.md) | Vereinbarung vom 6. Februar 2007 zwischen dem Schweizerischen Bundesrat einerseits und dem Ministerium für auswärtige Angelegenheiten und internationalen Handel von Kanada andererseits über den Austausch junger Leute |  | 2007-02-06 | 2007-02-06 ([AS 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20Briefwechsel%20mit%20Chile%20%C3%BCber%20die%20gegenseitige%20Aufhebung%20der%20Visumpflicht%20%281948%29.md) | Briefwechsel vom 17. November 1948 zwischen der Schweiz und Chile über die gegenseitige Aufhebung der Visumpflicht |  | 1949-01-01 | 1990-07-01 ([AS 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
 | [0.142.112.491](0.142.112.491%20Freundschaftsvertrag%20mit%20der%20Republik%20China%20%281918%29.md) | Freundschaftsvertrag vom 13. Juni 1918 zwischen der Schweiz und der Republik China |  | 1919-10-08 | 1919-10-08 ([AS 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20Notenaustausch%20%C3%BCber%20den%20Verzicht%20auf%20die%20Exterritorialit%C3%A4t%20in%20China%20%281946%29.md) | Notenaustausch vom 13. März 1946 über den Verzicht auf die Exterritorialität in China |  | 1946-03-13 | 1946-03-13 ([AS 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
