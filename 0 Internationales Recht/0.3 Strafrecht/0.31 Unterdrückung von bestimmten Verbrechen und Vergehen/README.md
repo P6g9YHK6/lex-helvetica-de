@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
+![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
 
 ## Erlasse
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.311.11](0.311.11%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Verh%C3%BCtung%20und%20Bestrafung%20des%20V%C3%B6lkermordes%20%281948%29.md) | Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes |  | 2000-12-06 | 2006-02-24 ([AS 2006 1853](https://fedlex.data.admin.ch/eli/oc/2006/289)) |
 | [0.311.21](0.311.21%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Bek%C3%A4mpfung%20der%20Bestechung%20ausl%C3%A4ndischer%20Amtstr%C3%A4ger%20im%20internationalen%E2%80%A6%20%281997%29.md) | Übereinkommen vom 17. Dezember 1997 über die Bekämpfung der Bestechung ausländischer Amtsträger im internationalen Geschäftsverkehr (mit Anhang) |  | 2000-07-30 | 2000-07-30 ([AS 2003 4243](https://fedlex.data.admin.ch/eli/oc/2003/629)) |
+| [0.311.31](0.311.31%20Internationales%20%C3%9Cbereinkommen%20zur%20Gew%C3%A4hrleistung%20eines%20wirksamen%E2%80%A6%20%28mit%20Unterzeichnungsprotokoll%29.md) | Internationales Übereinkommen vom 18. Mai 1904 zur Gewährleistung eines wirksamen Schutzes gegen das unter dem Namen «Mädchenhandel» bekannte verbrecherische Treiben (mit Unterzeichnungsprotokoll) |  | 1905-07-18 | 2007-02-06 ([AS 2007 1341](https://fedlex.data.admin.ch/eli/oc/2007/222)) |
 | [0.311.33](0.311.33%20Internationales%20%C3%9Cbereinkommen%20zur%20Unterdr%C3%BCckung%20des%20Frauen-%20und%20Kinderhandels%20%28mit%20Schlussakte%29.md) | Internationales Übereinkommen vom 30. September 1921 zur Unterdrückung des Frauen- und Kinderhandels (mit Schlussakte) |  | 1926-02-01 | 2007-01-31 ([AS 2007 593](https://fedlex.data.admin.ch/eli/oc/2007/119)) |
 | [0.311.34](0.311.34%20Internationales%20Abkommen%20%C3%BCber%20die%20Unterdr%C3%BCckung%20des%20Handels%20mit%20vollj%C3%A4hrigen%20Frauen%20%281933%29.md) | Internationales Abkommen vom 11. Oktober 1933 über die Unterdrückung des Handels mit volljährigen Frauen |  | 1934-09-15 | 2005-10-31 ([AS 2006 761](https://fedlex.data.admin.ch/eli/oc/2006/108)) |
 | [0.311.37](0.311.37%20Sklavereiabkommen%20%281926%29.md) | Sklavereiabkommen vom 25. September 1926 |  | 1930-11-01 | 2004-08-25 ([AS 2005 1145](https://fedlex.data.admin.ch/eli/oc/2005/152)) |
