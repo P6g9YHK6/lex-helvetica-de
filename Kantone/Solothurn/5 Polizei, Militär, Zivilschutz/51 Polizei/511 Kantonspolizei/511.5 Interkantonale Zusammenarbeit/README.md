@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -12,8 +12,6 @@
 | [511.512](511.512%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%20Polizeieins%C3%A4tze%20%28IKAPOL%29%3B%20Ratifikation%20durch%20die%20Kantone.md) | Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL); Ratifikation durch die Kantone |  | 1981-05-28 | 2006-11-09 ([SO GS 101, 115](https://bgs.so.ch/api/de/change_documents/file_dictionaries/415/pdf_file)) |
 | [511.513](511.513%20Vereinbarung%20zwischen%20dem%20Kanton%20Solothurn%20und%20dem%20Grenzwachtkorps%20I%20%C3%BCber%20die%20gegenseitige%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Solothurn und dem Grenzwachtkorps I über die gegenseitige Zusammenarbeit |  | 2001-12-14 | 2001-12-14 |
 | [511.516](511.516%20Konkordat%20%C3%BCber%20Errichtung%20und%20Betrieb%20einer%20interkantonalen%20Polizeischule%20Hitzkirch.md) | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |  | 2004-09-01 | 2004-09-01 |
-| [511.531](511.531%20Interkantonale%20%C3%9Cbereinkunft%20zur%20Verst%C3%A4rkung%20der%20polizeilichen%20Sicherheitsmassnahmen.md) | Interkantonale Übereinkunft zur Verstärkung der polizeilichen Sicherheitsmassnahmen |  | 1969-10-22 | 1969-10-22 |
-| [511.532](511.532%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20%C2%ABInterkantonale%20Mobile%20Polizei%C2%BB.md) | Beitritt zum Konkordat über die «Interkantonale Mobile Polizei» |  | 1969-10-22 | 1969-10-22 |
 | [511.541](511.541%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.541.1](511.541.1%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20polizeiliche%20Zusammenarbeit%20in%20der%20Nordwestschweiz.md) | Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Nordwestschweiz |  | 1996-11-18 | 1996-11-18 |
 | [511.551.1](511.551.1%20Vereinbarung%20zwischen%20den%20Kantonen%20Bern%20und%20Solothurn%20%C3%BCber%20die%20Autobahnpolizei%20auf%20der%20N1%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Bern und Solothurn über die Autobahnpolizei auf der N1 zwischen Koppigen (Kantonsgrenze) und Oensingen |  | 1966-05-01 | 1966-05-01 |
