@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 27](https://img.shields.io/badge/Erlasse-27-A3261F)
+![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
 
 ## Erlasse
 
@@ -12,17 +12,9 @@
 | [416.911.21](416.911.21%20Verordnung%20%C3%BCber%20das%20Studium%20an%20der%20Kantonalen%20Ingenieurschule%20HTL%20Oensingen%20%28Studienordnung%20HTL%29.md) | Verordnung über das Studium an der Kantonalen Ingenieurschule HTL Oensingen | Studienordnung HTL | 1995-08-01 | 1995-08-01 |
 | [416.911.22](416.911.22%20Schulordnung%20der%20Kantonalen%20Ingenieurschule%20HTL%20Oensingen%20%28Schulordnung%20HTL%29.md) | Schulordnung der Kantonalen Ingenieurschule HTL Oensingen | Schulordnung HTL | 1994-11-01 | 1994-11-01 |
 | [416.911.23](416.911.23%20Weisung%20%C3%BCber%20den%20Vollzug%20der%20HWV-Verordnung%20und%20der%20HTL-Verordnung.md) | Weisung über den Vollzug der HWV-Verordnung und der HTL-Verordnung |  | 1996-08-01 | 1996-08-01 |
-| [416.911.3](416.911.3%20Weisung%20%C3%BCber%20den%20Vollzug%20der%20HWV-Verordnung%20und%20der%20HTL-Verordnung.md) | Weisung über den Vollzug der HWV-Verordnung und der HTL-Verordnung |  | 1996-08-01 | 1996-08-01 |
 | [416.911.31](416.911.31%20Verordnung%20%C3%BCber%20den%20Vorkurs%20f%C3%BCr%20den%20Eintritt%20in%20die%20kantonale%20Ingenieurschule%20HTL%20Oensingen.md) | Verordnung über den Vorkurs für den Eintritt in die kantonale Ingenieurschule HTL Oensingen |  | 1993-10-01 | 1993-10-01 |
 | [416.915](416.915%20Technikerschule%20des%20Kantons%20Solothurn.md) | Technikerschule des Kantons Solothurn |  | 1996-04-16 | 1996-04-16 |
-| [416.915.1](416.915.1%20Festlegung%20der%20Studieng%C3%A4nge%20an%20der%20Technikerschule%20des%20Kantons%20Solothurn%20%28TS-SO%29.md) | Festlegung der Studiengänge an der Technikerschule des Kantons Solothurn (TS-SO) |  | 1996-04-16 | 1996-04-16 |
 | [416.915.2](416.915.2%20Organisation%20der%20kantonalen%20Technikerschule%20f%C3%BCr%20Informatik.md) | Organisation der kantonalen Technikerschule für Informatik |  | 1984-03-06 | 1984-03-06 |
-| [416.915.3](416.915.3%20Schulreglement%20der%20Technikerschule%20des%20Kantons%20Solothurn.md) | Schulreglement der Technikerschule des Kantons Solothurn |  | 1996-10-01 | 1996-10-01 |
-| [416.915.4](416.915.4%20Diplomreglement%20der%20Technikerschule%20des%20Kantons%20Solothurn.md) | Diplomreglement der Technikerschule des Kantons Solothurn |  | 1996-10-01 | 1996-10-01 |
-| [416.915.5](416.915.5%20Diplomreglement%20f%C3%BCr%20das%20Vollzeitstudium.md) | Diplomreglement für das Vollzeitstudium |  | 1997-10-01 | 1997-10-01 |
-| [416.915.6](416.915.6%20Diplomreglement%20f%C3%BCr%20das%20Vollzeitstudium.md) | Diplomreglement für das Vollzeitstudium |  | 1997-10-01 | 1997-10-01 |
-| [416.931](416.931%20Errichtung%20einer%20H%C3%B6heren%20Wirtschafts-%20und%20Verwaltungsschule.md) | Errichtung einer Höheren Wirtschafts- und Verwaltungsschule |  | 1972-05-31 | 1972-05-31 |
-| [416.932](416.932%20Abkommen%20zwischen%20den%20Kantonen%20Solothurn%20und%20Aargau%20%C3%BCber%20die%20gemeinsame%20F%C3%BChrung%20der%20H%C3%B6heren%E2%80%A6.md) | Abkommen zwischen den Kantonen Solothurn und Aargau über die gemeinsame Führung der Höheren Wirtschafts- und Verwaltungsschule (HWV) in Olten |  | 1972-10-16 | 1972-10-16 |
 | [416.932.1](416.932.1%20Verordnung%20%C3%BCber%20die%20H%C3%B6here%20Wirtschafts-%20und%20Verwaltungsschule%20%28HWV-Verordnung%29.md) | Verordnung über die Höhere Wirtschafts- und Verwaltungsschule | HWV-Verordnung | 1996-08-01 | 1996-08-01 |
 | [416.932.2](416.932.2%20Verordnung%20%C3%BCber%20das%20Schweizerische%20Nachdiplomstudium%20Personalwesen%20an%20der%20H%C3%B6heren%20Wirtschafts%E2%80%A6.md) | Verordnung über das Schweizerische Nachdiplomstudium Personalwesen an der Höheren Wirtschafts- und Verwaltungsschule Aargau-Solothurn in Olten |  | 1984-12-06 | 1984-12-06 |
 | [416.932.21](416.932.21%20Verordnung%20%C3%BCber%20das%20Nachdiplomstudium%20Logistik%20an%20der%20H%C3%B6heren%E2%80%A6%20%28Verordnung%20Nachdiplomstudium%20Logistik%29.md) | Verordnung über das Nachdiplomstudium Logistik an der Höheren Wirtschafts- und Verwaltungsschule in Olten | Verordnung Nachdiplomstudium Logistik | 1994-11-01 | 1994-11-01 |
