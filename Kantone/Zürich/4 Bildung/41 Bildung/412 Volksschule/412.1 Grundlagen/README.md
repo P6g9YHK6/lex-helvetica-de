@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 19](https://img.shields.io/badge/Erlasse-19-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -18,10 +18,6 @@
 | [412.121.2](412.121.2%20Reglement%20%C3%BCber%20die%20Organisation%20des%20Unterrichts%20und%20die%20Stundenpl%C3%A4ne%20%28Stundenplanreglement%29.md) | Reglement über die Organisation des Unterrichts und die Stundenpläne | Stundenplanreglement | 1998-01-01 | 1998-01-01 |
 | [412.121.3](412.121.3%20Reglement%20%C3%BCber%20das%20Promotionsverfahren%20an%20der%20Primarschule%20%28Promotionsreglement%29.md) | Reglement über das Promotionsverfahren an der Primarschule | Promotionsreglement | 1998-08-01 | 1998-08-01 |
 | [412.121.31](412.121.31%20Reglement%20%C3%BCber%20die%20Ausstellung%20der%20Schulzeugnisse%20an%20der%20Volksschule%20%28Zeugnisreglement%29.md) | Reglement über die Ausstellung der Schulzeugnisse an der Volksschule | Zeugnisreglement | 2005-08-15 | 2005-08-15 |
-| [412.121.4](412.121.4%20Reglement%20%C3%BCber%20die%20Klassenlager%20an%20der%20Volksschule.md) | Reglement über die Klassenlager an der Volksschule |  | 1998-01-01 | 1998-01-01 |
-| [412.121.5](412.121.5%20Reglement%20%C3%BCber%20Kurs-%20und%20Projektwochen%20an%20der%20Volksschule.md) | Reglement über Kurs- und Projektwochen an der Volksschule |  | 1998-01-01 | 1998-01-01 |
-| [412.121.6](412.121.6%20Reglement%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Kursen%20in%20heimatkundlicher%20Sprache%20und%20Kultur%20%28HSK%29.md) | Reglement über die Durchführung von Kursen in heimatkundlicher Sprache und Kultur (HSK) |  | 1992-06-11 | 1992-06-11 |
-| [412.121.7](412.121.7%20Reglement%20betreffend%20die%20Dispensation%20aus%20religi%C3%B6sen%20Gr%C3%BCnden.md) | Reglement betreffend die Dispensation aus religiösen Gründen |  | 1991-10-29 | 1991-10-29 |
 | [412.13](412.13%20Reglement%20%C3%BCber%20die%20Sonderklassen%2C%20die%20Sonderschulung%20und%20St%C3%BCtz%E2%80%A6%20%28Sonderklassenreglement%29.md) | Reglement über die Sonderklassen, die Sonderschulung und Stütz- und Fördermassnahmen | Sonderklassenreglement | 1986-09-02 | 1986-09-02 |
 | [412.138.1](412.138.1%20Reglement%20%C3%BCber%20den%20Abschluss%20Sekundarstufe%20I%20f%C3%BCr%20Erwachsene.md) | Reglement über den Abschluss Sekundarstufe I für Erwachsene |  | 2004-01-01 | 2004-01-01 |
 | [412.14](412.14%20Lehrmittelverordnung%20f%C3%BCr%20die%20Volksschule.md) | Lehrmittelverordnung für die Volksschule |  | 2003-08-18 | 2003-08-18 |
