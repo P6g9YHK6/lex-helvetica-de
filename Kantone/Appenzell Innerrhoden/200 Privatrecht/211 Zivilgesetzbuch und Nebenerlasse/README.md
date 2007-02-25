@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -27,4 +27,5 @@
 | [211.701](211.701%20Standeskommissionsbeschluss%20%C3%BCber%20die%20Stiftungsaufsicht%20%28StKB%20Stiftungsaufsicht%29.md) | Standeskommissionsbeschluss über die Stiftungsaufsicht | StKB Stiftungsaufsicht | 2003-07-01 | 2003-07-01 |
 | [211.901](211.901%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
 | [211.910](211.910%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28IVBSA%29.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht | IVBSA | 2007-02-26 | 2007-02-26 |
+| [211.911](211.911%20Grossratsbeschluss%20betreffend%20Beitritt%20zur%20Interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG%E2%80%A6.md) | Grossratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2007-02-26 | 2007-02-26 |
 | [211.920](211.920%20%C3%9Cbereinkommen%20zwischen%20den%20Regierungen%20der%20Kantone%20Appenzell%20A.%20Rh.%20und%20Appenzell%20I.%20Rh.%20betreffend%E2%80%A6.md) | Übereinkommen zwischen den Regierungen der Kantone Appenzell A. Rh. und Appenzell I. Rh. betreffend die Beurkundung und die grundbuchliche Behandlung von Rechtsgeschäften über dingliche Rechte an Grundstücken, die in beiden Kantonen liegen |  | 1941-03-24 | 1941-03-24 |
