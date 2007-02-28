@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 55](https://img.shields.io/badge/Erlasse-55-A3261F)
+![Erlasse: 56](https://img.shields.io/badge/Erlasse-56-A3261F)
 
 ## Bereiche
 
@@ -27,4 +27,5 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [000.000](000.000%20Konkordanztabelle.md) | Konkordanztabelle |  | 2007-03-01 | 2007-03-01 |
 | [105a](105a%20Grossratsbeschluss%20betreffend%20Genehmigung%20der%20Grenzverlegung%20zwischen%20den%20Schulgemeinden%20Appenzell%E2%80%A6.md) | Grossratsbeschluss betreffend Genehmigung der Grenzverlegung zwischen den Schulgemeinden Appenzell und Enggenhütten |  | 2002-11-18 | 2002-11-18 |
