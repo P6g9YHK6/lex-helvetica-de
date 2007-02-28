@@ -3,8 +3,8 @@ sr: "291"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070101/de"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20070301/de"
+version_date: "2007-03-01"
 type: "Bundesgesetz"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (IPRG)
 
-vom 18. Dezember 1987 (Stand am 18. April 2006)
+vom 18. Dezember 1987 (Stand am 20. Februar 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -275,7 +275,7 @@ Die Zuständigkeit ausländischer Behörden ist begründet:
 - b. dass die Entscheidung unter Verletzung wesentlicher Grundsätze des schweizerischen Verfahrensrechts zustande gekommen ist, insbesondere dass ihr das rechtliche Gehör verweigert worden ist;
 - c. dass ein Rechtsstreit zwischen denselben Parteien und über denselben Gegenstand zuerst in der Schweiz eingeleitet oder in der Schweiz entschieden worden ist oder dass er in einem Drittstaat früher entschieden worden ist und dieser Entscheid in der Schweiz anerkannt werden kann.
 
-<sup>3</sup> Im übrigen darf die Entscheidung in der Sache selbst nicht nachgeprüft werden.
+<sup>3</sup> Im Übrigen darf die Entscheidung in der Sache selbst nicht nachgeprüft werden.
 
 #### II. Vollstreckung
 
@@ -518,7 +518,7 @@ Für Klagen oder Massnahmen betreffend die güterrechtlichen Verhältnisse sind 
 
 ###### Art. 53 <a id="art-53"></a>
 
-<sup>1</sup> Die Rechtswahl muss schriftlich vereinbart sein oder sich eindeutig aus dem Ehevertrag ergeben. Im übrigen untersteht sie dem gewählten Recht.
+<sup>1</sup> Die Rechtswahl muss schriftlich vereinbart sein oder sich eindeutig aus dem Ehevertrag ergeben. Im Übrigen untersteht sie dem gewählten Recht.
 
 <sup>2</sup> Die Rechtswahl kann jederzeit getroffen oder geändert werden. Wird sie nach Abschluss der Ehe getroffen, so wirkt sie, wenn die Parteien nichts anderes vereinbaren, auf den Zeitpunkt der Eheschliessung zurück.
 
@@ -851,7 +851,7 @@ Die nach Artikel 79 und 80 zuständigen schweizerischen Gerichte entscheiden ebe
 
 ### Art. 85 <a id="art-85"></a>
 
-<sup>1</sup> Für den Schutz von Minderjährigen gilt in bezug auf die Zuständigkeit der schweizerischen Gerichte oder Behörden, das anwendbare Recht und die Anerkennung ausländischer Entscheidungen oder Massnahmen das Haager Übereinkommen vom 5. Oktober 1961[^art_85-1] über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen.
+<sup>1</sup> Für den Schutz von Minderjährigen gilt in Bezug auf die Zuständigkeit der schweizerischen Gerichte oder Behörden, das anwendbare Recht und die Anerkennung ausländischer Entscheidungen oder Massnahmen das Haager Übereinkommen vom 5. Oktober 1961[^art_85-1] über die Zuständigkeit der Behörden und das anzuwendende Recht auf dem Gebiet des Schutzes von Minderjährigen.
 
 <sup>2</sup> Das Übereinkommen gilt sinngemäss für Volljährige oder für Personen, die nur nach schweizerischem Recht minderjährig sind, sowie für Personen, die ihren gewöhnlichen Aufenthalt nicht in einem der Vertragsstaaten haben.
 
@@ -1162,7 +1162,7 @@ Hat der Beklagte weder Wohnsitz oder gewöhnlichen Aufenthalt, noch eine Niederl
 
 <sup>1</sup> Der Vertrag untersteht dem von den Parteien gewählten Recht.
 
-<sup>2</sup> Die Rechtswahl muss ausdrücklich sein oder sich eindeutig aus dem Vertrag oder aus den Umständen ergeben. Im übrigen untersteht sie dem gewählten Recht.
+<sup>2</sup> Die Rechtswahl muss ausdrücklich sein oder sich eindeutig aus dem Vertrag oder aus den Umständen ergeben. Im Übrigen untersteht sie dem gewählten Recht.
 
 <sup>3</sup> Die Rechtswahl kann jederzeit getroffen oder geändert werden. Wird sie nach Vertragsabschluss getroffen oder geändert, so wirkt sie auf den Zeitpunkt des Vertragsabschlusses zurück. Die Rechte Dritter sind vorbehalten.
 
@@ -1888,7 +1888,7 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 <sup>1</sup> Die Schiedsvereinbarung hat schriftlich, durch Telegramm, Telex, Telefax oder in einer anderen Form der Übermittlung zu erfolgen, die den Nachweis der Vereinbarung durch Text ermöglicht.
 
-<sup>2</sup> Die Schiedsvereinbarung ist im übrigen gültig, wenn sie dem von den Parteien gewählten, dem auf die Streitsache, insbesondere dem auf den Hauptvertrag anwendbaren oder dem schweizerischen Recht entspricht.
+<sup>2</sup> Die Schiedsvereinbarung ist im Übrigen gültig, wenn sie dem von den Parteien gewählten, dem auf die Streitsache, insbesondere dem auf den Hauptvertrag anwendbaren oder dem schweizerischen Recht entspricht.
 
 <sup>3</sup> Gegen eine Schiedsvereinbarung kann nicht eingewendet werden, der Hauptvertrag sei ungültig oder die Schiedsvereinbarung beziehe sich auf einen noch nicht entstandenen Streit.
 
@@ -1966,9 +1966,13 @@ Ist eine weitere Mitwirkung des staatlichen Richters erforderlich, so ist der Ri
 
 <sup>1</sup> Das Schiedsgericht entscheidet selbst über seine Zuständigkeit.
 
+<sup>1bis</sup> Es entscheidet über seine Zuständigkeit ungeachtet einer bereits vor einem staatlichen Gericht oder einem anderen Schiedsgericht hängigen Klage über denselben Gegenstand zwischen denselben Parteien, es sei denn, dass beachtenswerte Gründe ein Aussetzen des Verfahrens erfordern.[^art_186-1]
+
 <sup>2</sup> Die Einrede der Unzuständigkeit ist vor der Einlassung auf die Hauptsache zu erheben.
 
 <sup>3</sup> Das Schiedsgericht entscheidet über seine Zuständigkeit in der Regel durch Vorentscheid.
+
+[^art_186-1]: Eingefügt durch  Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit. Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387 388; BBl 2006 4677 4691). 
 
 ### VIII. Sachentscheid
 
@@ -2109,7 +2113,7 @@ Es werden aufgehoben:
 - d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^i_aufhebung_des_geltenden_bundesrechts-3];
 - e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^i_aufhebung_des_geltenden_bundesrechts-4] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
 - f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^i_aufhebung_des_geltenden_bundesrechts-5] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>59</sup> über den Schutz von Pflanzenzüchtungen.
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975<sup>60</sup> über den Schutz von Pflanzenzüchtungen.
 
 [^i_aufhebung_des_geltenden_bundesrechts-1]: [BS 2 737; AS 1972 2819 Ziff. II 1, 1977 237 Ziff. II 1, 1986 122 Ziff. II 1] 
 [^i_aufhebung_des_geltenden_bundesrechts-2]: SR 220 
@@ -2161,15 +2165,15 @@ Art. 85 Bst. c
 
 [^1_bundesrechtspflegegesetz_vom_16_dezemb-1]: [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450, 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff. II, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2, 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2 505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1] 
 
-##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195461_betref-1] betreffend die Erfindungspatente
+##### 2. Bundesgesetz vom 25. Juni 1954[^2_bundesgesetz_vom_25_juni_195462_betref-1] betreffend die Erfindungspatente
 
 Art. 75 Abs. 1 Bst. b
 
 …
 
-[^2_bundesgesetz_vom_25_juni_195461_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
+[^2_bundesgesetz_vom_25_juni_195462_betref-1]: SR 232.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. SR 273. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG. 
 
-##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>62</sup>
+##### 3. Bundeszivilprozess vom 4. Dezember 1947<sup>63</sup>
 
 Art. 2 Abs. 2
 
