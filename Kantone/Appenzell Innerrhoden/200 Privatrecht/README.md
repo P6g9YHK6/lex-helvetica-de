@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Bereiche
 
@@ -13,9 +13,3 @@
 | [270](270%20Zivilprozessrecht/) | Zivilprozessrecht | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="270%20Zivilprozessrecht/270.000%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md">270.000</a> Gesetz über die Zivilprozessordnung</details> |
 | [274](274%20Rechtshilfe%20in%20Zivilsachen/) | Rechtshilfe in Zivilsachen | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="274%20Rechtshilfe%20in%20Zivilsachen/274.000%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20in%20Zivilsachen.md">274.000</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen<br>📄 <a href="274%20Rechtshilfe%20in%20Zivilsachen/274.010%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%E2%80%A6.md">274.010</a> Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen</details> |
 | [280](280%20Schuldbetreibung%20und%20Konkurs/) | Schuldbetreibung und Konkurs | <details><summary>3 Erlasse, Inhalt anzeigen</summary>📄 <a href="280%20Schuldbetreibung%20und%20Konkurs/280.100%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20Schuldbetreibung%20und%20Konkurs%20%28EG%20SchKG%29.md">280.100</a> Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs<br>📄 <a href="280%20Schuldbetreibung%20und%20Konkurs/280.910%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%20Rechtshilfe%20zur%20Vollstreckung%20%C3%B6ffentlich-rechtlicher%E2%80%A6.md">280.910</a> Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche<br>📄 <a href="280%20Schuldbetreibung%20und%20Konkurs/280.911%20Grossratsbeschluss%20betreffend%20den%20Beitritt%20zum%20Konkordat%20%C3%BCber%20die%20Gew%C3%A4hrung%20gegenseitiger%E2%80%A6.md">280.911</a> Grossratsbeschluss betreffend den Beitritt zum Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche</details> |
-
-## Erlasse
-
-| SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
-|---|---|---|---|---|
-| [247](247%20Verordnung%20%C3%BCber%20die%20berufliche%20Vorsorge.md) | Verordnung über die berufliche Vorsorge |  | 2003-02-24 | 2003-02-24 |
