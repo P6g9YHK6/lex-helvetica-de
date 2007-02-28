@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -23,3 +23,4 @@
 | [428.84](428.84%20Krankenpflegeschule.md) | Krankenpflegeschule |  | 2006-05-11 | 2006-05-11 |
 | [428.9](428.9%20Gesetz%20%C3%BCber%20die%20Fachhochschule%20Freiburg%20f%C3%BCr%20Soziale%20Arbeit.md) | Gesetz über die Fachhochschule Freiburg für Soziale Arbeit |  | 2006-01-01 | 2006-01-01 |
 | [428.92](428.92%20Verordnung%20%C3%BCber%20die%20Einschreibe-%20und%20Studiengeb%C3%BChren%20an%20der%20Fachhochschule%20Freiburg%20f%C3%BCr%20Soziale%E2%80%A6.md) | Verordnung über die Einschreibe- und Studiengebühren an der Fachhochschule Freiburg für Soziale Arbeit |  | 2006-10-01 | 2006-10-01 |
+| [428.93](428.93%20Reglement%20%C3%BCber%20die%20Verwendung%20des%20Fonds%20f%C3%BCr%20anwendungsorientierte%20Forschung%20und%20Entwicklung%E2%80%A6.md) | Reglement über die Verwendung des Fonds für anwendungsorientierte Forschung und Entwicklung der Fachhochschule Freiburg für Soziale Arbeit |  | 2007-03-01 | 2007-03-01 |
