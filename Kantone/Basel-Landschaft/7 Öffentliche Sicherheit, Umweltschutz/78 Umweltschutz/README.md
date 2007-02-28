@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 28](https://img.shields.io/badge/Erlasse-28-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [780](780%20Umweltschutzgesetz%20Basel-Landschaft%20%28USG%20BL%29.md) | Umweltschutzgesetz Basel-Landschaft | USG BL | 2004-01-01 | 2007-01-01 |
 | [780.11](780.11%20Verordnung%20%C3%BCber%20den%20Umweltschutz%20%28USV%29.md) | Verordnung über den Umweltschutz | USV | 2004-03-01 | 2004-03-01 |
 | [781.11](781.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20den%20Vollzug%20der%20L%C3%A4rmschutz-Gesetzgebung.md) | Verordnung über die Gebühren für den Vollzug der Lärmschutz-Gesetzgebung |  | 1998-04-01 | 1998-04-01 |
+| [781.12](781.12%20Verordnung%20%C3%BCber%20die%20Massnahmen%20zur%20Reduktion%20der%20Feinstaubbelastung%20in%20der%20Luft%20bei%E2%80%A6%20%28SMOG-Verordnung%29.md) | Verordnung über die Massnahmen zur Reduktion der Feinstaubbelastung in der Luft bei austauscharmen Wetterlagen | SMOG-Verordnung | 2007-03-01 | 2007-03-01 |
 | [782](782%20Gesetz%20%C3%BCber%20den%20Gew%C3%A4sserschutz.md) | Gesetz über den Gewässerschutz |  | 2006-01-01 | 2007-01-01 |
 | [782.11](782.11%20Kantonale%20Gew%C3%A4sserschutzverordnung%20%28kGSchV%29.md) | Kantonale Gewässerschutzverordnung | kGSchV | 2006-01-01 | 2006-01-01 |
 | [782.2](782.2%20Dekret%20%C3%BCber%20den%20Generellen%20Entw%C3%A4sserungsplan%20%28GEP%29.md) | Dekret über den Generellen Entwässerungsplan | GEP | 1997-01-01 | 1997-01-01 |
