@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
+![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [910.1](910.1%20Landwirtschaftsgesetz%20%28LandwG%29.md) | Landwirtschaftsgesetz | LandwG | 2007-03-01 | 2007-03-01 ([FR 2006_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1735/pdf_file)) |
 | [910.21](910.21%20Ausf%C3%BChrungsbeschluss%20zur%20eidgen%C3%B6ssischen%20und%20kantonalen%20Gesetzgebung%20%C3%BCber%20die%20agrarpolitischen%E2%80%A6.md) | Ausführungsbeschluss zur eidgenössischen und kantonalen Gesetzgebung über die agrarpolitischen Massnahmen |  | 2003-01-01 | 2003-01-01 |
 | [910.28](910.28%20Lagerung%20von%20Hofd%C3%BCnger.md) | Lagerung von Hofdünger |  | 2006-05-11 | 2006-05-11 |
 | [910.3](910.3%20Gesetz%20%C3%BCber%20die%20%C3%B6rtlichen%20Landwirtschaftsverantwortlichen.md) | Gesetz über die örtlichen Landwirtschaftsverantwortlichen |  | 2003-01-01 | 2003-01-01 |
