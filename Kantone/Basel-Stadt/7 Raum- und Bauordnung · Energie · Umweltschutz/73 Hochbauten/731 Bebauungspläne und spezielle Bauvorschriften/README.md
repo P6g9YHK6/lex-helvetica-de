@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 52](https://img.shields.io/badge/Erlasse-52-A3261F)
+![Erlasse: 53](https://img.shields.io/badge/Erlasse-53-A3261F)
 
 ## Erlasse
 
@@ -58,5 +58,6 @@
 | [731.150.174](731.150.174%20Bebauungsplan%20174%20-%20Basel%20Flughafenstrasse-Neudorfstrasse-Im%E2%80%A6%20%28Areal%20Flughafenstrasse%2C%20BP%20174%29.md) | Bebauungsplan 174: Basel Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal Flughafenstrasse) | BP 174 | 2005-12-25 | 2005-12-25 |
 | [731.150.176](731.150.176%20Bebauungsplan%20176%20-%20Basel%20Lerchenstrasse-Unterer%20Batterieweg%20%28Areal%20Lerchenstrasse%2C%20BP%20176%29.md) | Bebauungsplan 176: Basel Lerchenstrasse / Unterer Batterieweg (Areal Lerchenstrasse) | BP 176 | 2006-06-04 | 2006-06-04 |
 | [731.150.177](731.150.177%20Bebauungsplan%20177%20-%20Basel%20Aeschenvorstadt-Henric%20Petri-Strasse-Elisabethenstrasse-Sternengasse%20%28BP%20177%29.md) | Bebauungsplan 177: Basel Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse / Sternengasse | BP 177 | 2006-12-10 | 2006-12-10 |
+| [731.150.178](731.150.178%20Bebauungsplan%20178%20-%20Basel%20Zwingerstrasse%2025%20%28BP%20178%29.md) | Bebauungsplan 178: Basel Zwingerstrasse 25 | BP 178 | 2007-03-04 | 2007-03-04 |
 | [731.150.097.a](731.150.097.a%20Bebauungsplan%2097a%20-%20Basel%20Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm%E2%80%A6%20%28BP%2097a%29.md) | Bebauungsplan 97a: Basel Wittlingerstrasse / Rankstrasse / Allmendstrasse / Bahndamm (DB) / Hirzbrunnenstrasse / Hersbergerweg / Zeglingerweg / Ormalingerstrasse / Hirzbrunnen-Promenade | BP 97a | 1990-08-30 | 1990-08-30 |
 | [731.150.098.a](731.150.098.a%20Bebauungsplan%2098a%20-%20Basel%20Stadttheater%20Basel-Theaterstrasse%20%28BP%2098a%29.md) | Bebauungsplan 98a: Basel Stadttheater Basel / Theaterstrasse | BP 98a | 1990-08-30 | 1990-08-30 |
