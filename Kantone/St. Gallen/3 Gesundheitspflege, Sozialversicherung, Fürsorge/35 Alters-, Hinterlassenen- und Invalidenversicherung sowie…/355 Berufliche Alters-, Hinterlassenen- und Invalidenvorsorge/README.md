@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 3](https://img.shields.io/badge/Erlasse-3-A3261F)
+![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
 
 ## Erlasse
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [355.0](355.0%20Kantonsratsbeschluss%20%C3%BCber%20die%20Genehmigung%20des%20Regierungsbeschlusses%20%C3%BCber%20den%20Beitritt%20des%20Kantons%E2%80%A6.md) | Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2006-05-30 | 2006-05-30 |
 | [355.00](355.00%20Regierungsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20St.Gallen%20zur%20Interkantonalen%20Vereinbarung%E2%80%A6.md) | Regierungsbeschluss über den Beitritt des Kantons St.Gallen zur Interkantonalen Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2005-11-08 | 2005-11-08 |
+| [355.01](355.01%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht |  | 2007-04-01 | 2007-04-01 |
 | [355.1](355.1%20Verordnung%20%C3%BCber%20die%20Aufsicht%20%C3%BCber%20Vorsorgeeinrichtungen%20und%20Stiftungen.md) | Verordnung über die Aufsicht über Vorsorgeeinrichtungen und Stiftungen |  | 2001-01-01 | 2001-01-01 |
