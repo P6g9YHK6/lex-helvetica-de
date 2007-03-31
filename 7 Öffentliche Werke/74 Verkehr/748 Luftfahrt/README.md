@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
+| [748.0](748.0%20Bundesgesetz%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtgesetz%2C%20LFG%29.md) | Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG) | LFG | 1950-06-15 | 2007-04-01 ([AS 2007 915](https://fedlex.data.admin.ch/eli/oc/2007/163)) |
 | [748.01](748.01%20Verordnung%20%C3%BCber%20die%20Luftfahrt%20%28Luftfahrtverordnung%2C%20LFV%29.md) | Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV) | LFV | 1974-01-01 | 2005-10-01 ([AS 2005 4425](https://fedlex.data.admin.ch/eli/oc/2005/570)) |
 | [748.111.1](748.111.1%20Verordnung%20%C3%BCber%20die%20Wahrung%20der%20Lufthoheit%20%28VWL%29.md) | Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit (VWL) | VWL | 2005-05-01 | 2005-05-01 ([AS 2005 1757](https://fedlex.data.admin.ch/eli/oc/2005/284)) |
 | [748.112.11](748.112.11%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Zivilluftfahrt%20%28VGZ%29%20%281989%29.md) | Verordnung vom 25. September 1989 über die Gebühren des Bundesamtes für Zivilluftfahrt (VGZ) | VGZ | 1990-01-01 | 2005-08-01 ([AS 2005 2695](https://fedlex.data.admin.ch/eli/oc/2005/464)) |
