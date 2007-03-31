@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [784.101.1](784.101.1%20Verordnung%20%C3%BCber%20Fernmeldedienste%20%28FDV%29.md) | Verordnung vom 9. März 2007 über Fernmeldedienste (FDV) | FDV | 2007-04-01 | 2007-04-01 ([AS 2007 945](https://fedlex.data.admin.ch/eli/oc/2007/166)) |
 | [784.101.112](784.101.112%20Verordnung%20der%20Eidgen%C3%B6ssischen%20Kommunikationskommission%20betreffend%20das%20Fernmeldegesetz.md) | Verordnung der Eidgenössischen Kommunikationskommission vom 17. November 1997 betreffend das Fernmeldegesetz |  | 1998-01-01 | 2007-04-01 ([AS 2007 987](https://fedlex.data.admin.ch/eli/oc/2007/167)) |
 | [784.101.113](784.101.113%20Verordnung%20des%20BAKOM%20%C3%BCber%20Fernmeldedienste%20und%20Adressierungselemente.md) | Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente |  | 1998-01-01 | 2007-04-01 ([AS 2007 989](https://fedlex.data.admin.ch/eli/oc/2007/168)) |
+| [784.101.115](784.101.115%20Gesch%C3%A4ftsreglement%20der%20ComCom.md) | Geschäftsreglement der ComCom vom 6. November 1997 |  | 1997-12-15 | 2007-04-01 ([AS 2007 993](https://fedlex.data.admin.ch/eli/oc/2007/169)) |
 | [784.101.12](784.101.12%20Verordnung%20des%20UVEK%20%C3%BCber%20Fernmeldeanschl%C3%BCsse%20ausserhalb%20des%20Siedlungsgebiets.md) | Verordnung des UVEK vom 15. Dezember 1997 über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets |  | 1998-01-01 | 2003-01-01 ([AS 2002 209](https://fedlex.data.admin.ch/eli/oc/2002/41)) |
 | [784.101.2](784.101.2%20Verordnung%20%C3%BCber%20Fernmeldeanlagen%20%28FAV%29.md) | Verordnung vom 14. Juni 2002 über Fernmeldeanlagen (FAV) | FAV | 2002-07-01 | 2005-02-01 ([AS 2005 677](https://fedlex.data.admin.ch/eli/oc/2005/72)) |
 | [784.101.21](784.101.21%20Verordnung%20des%20Bundesamtes%20f%C3%BCr%20Kommunikation%20%C3%BCber%20Fernmeldeanlagen.md) | Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen |  | 2002-07-01 | 2007-04-01 ([AS 2007 1001](https://fedlex.data.admin.ch/eli/oc/2007/171)) |
