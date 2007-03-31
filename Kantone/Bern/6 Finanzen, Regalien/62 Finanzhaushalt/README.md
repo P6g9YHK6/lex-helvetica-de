@@ -14,7 +14,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2005-01-01 |
+| [620.0](620.0%20Gesetz%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLG%29.md) | Gesetz über die Steuerung von Finanzen und Leistungen | FLG | 2005-01-01 | 2007-04-01 |
 | [620.01](620.01%20Dekret%20%C3%BCber%20die%20Besondere%20Rechnung%20der%20Gerichtsbeh%C3%B6rden.md) | Dekret über die Besondere Rechnung der Gerichtsbehörden |  | 2005-01-01 | 2005-01-01 |
 | [621.1](621.1%20Verordnung%20%C3%BCber%20die%20Steuerung%20von%20Finanzen%20und%20Leistungen%20%28FLV%29.md) | Verordnung über die Steuerung von Finanzen und Leistungen | FLV | 2006-01-01 | 2006-01-01 |
 | [621.11](621.11%20Verordnung%20%C3%BCber%20die%20Besondere%20Rechnung%20des%20Regierungsrates.md) | Verordnung über die Besondere Rechnung des Regierungsrates |  | 2005-01-01 | 2005-01-01 |
