@@ -12,4 +12,4 @@
 | [850.110](850.110%20Dekret%20%C3%BCber%20die%20Verteilung%20der%20Sozialhilfekosten%20zwischen%20Kanton%20und%20Gemeinden.md) | Dekret über die Verteilung der Sozialhilfekosten zwischen Kanton und Gemeinden |  | 1996-01-01 | 1996-01-01 |
 | [850.111](850.111%20Sozialhilfeverordnung%20%28SHEV%29.md) | Sozialhilfeverordnung | SHEV | 2003-03-01 | 2007-01-01 |
 | [850.300](850.300%20Beschluss%20%C3%BCber%20einen%20Staatsbeitrag%20an%20den%20Verein%20f%C3%BCr%20Jugendprobleme%20und%20Suchtmittelfragen%E2%80%A6.md) | Beschluss über einen Staatsbeitrag an den Verein für Jugendprobleme und Suchtmittelfragen für den Betrieb einer Auffangstelle |  | 1985-06-01 | 1985-06-01 |
-| [857.501](857.501%20Verordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Verordnung zum Bundesgesetz über die Schwangerschaftsberatungsstellen |  | 1987-01-01 | 1987-01-01 |
+| [857.501](857.501%20Verordnung%20%C3%BCber%20die%20Schwangerschaftsberatungsstellen.md) | Verordnung über die Schwangerschaftsberatungsstellen |  | 1987-01-01 | 2007-04-01 |
