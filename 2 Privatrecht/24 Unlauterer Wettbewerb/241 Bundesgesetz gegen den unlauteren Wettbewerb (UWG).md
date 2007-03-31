@@ -3,8 +3,8 @@ sr: "241"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/de"
-version_date: "2006-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20070401/de"
+version_date: "2007-04-01"
 type: "Bundesgesetz"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (UWG)
 
-vom 19. Dezember 1986 (Stand am 20. Juni 2006)
+vom 19. Dezember 1986 (Stand am 1. April 2007)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -69,13 +69,15 @@ k.[^art_3-2] es bei öffentlichen Auskündigungen über einen Konsumkredit unter
 
 l.[^art_3-3] es bei öffentlichen Auskündigungen über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen unterlässt, seine Firma eindeutig zu bezeichnen oder den Barzahlungspreis, den Preis, der im Rahmen des Kreditvertrags zu bezahlen ist, und den effektiven Jahreszins deutlich anzugeben; m.[^art_3-4] im Rahmen einer geschäftlichen Tätigkeit einen Konsumkreditvertrag oder einen Vorauszahlungskauf anbietet oder abschliesst und dabei Vertragsformulare verwendet, die unvollständige oder unrichtige Angaben über den Gegenstand des Vertrags, den Preis, die Zahlungsbedingungen, die Vertragsdauer, das Widerrufs- oder Kündigungsrecht des Kunden oder über sein Recht zu vorzeitiger Bezahlung der Restschuld enthalten;
 
-- n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt.
+- n.[^art_3-5] es bei öffentlichen Auskündigungen über einen Konsumkredit (Bst. k) oder über einen Konsumkredit zur Finanzierung von Waren oder Dienstleistungen (Bst. l) unterlässt, darauf hinzuweisen, dass die Kreditvergabe verboten ist, falls sie zur Überschuldung der Konsumentin oder des Konsumenten führt;
+- o.[^art_3-6] Massenwerbung ohne direkten Zusammenhang mit einem angeforderten Inhalt fernmeldetechnisch sendet oder solche Sendungen veranlasst und es dabei unterlässt, vorher die Einwilligung der Kunden einzuholen, den korrekten Absender anzugeben oder auf eine problemlose und kostenlose Ablehnungsmöglichkeit hinzuweisen; wer beim Verkauf von Waren, Werken oder Leistungen Kontaktinformationen von Kunden erhält und dabei auf die Ablehnungsmöglichkeit hinweist, handelt nicht unlauter, wenn er diesen Kunden ohne deren Einwilligung Massenwerbung für eigene ähnliche Waren, Werke oder Leistungen sendet.
 
 [^art_3-1]: Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Nov. 1995 (AS 1995 4086 4087; BBl 1994 III 442). 
 [^art_3-2]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1). 
 [^art_3-3]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1). 
 [^art_3-4]: Fassung gemäss Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1). 
-[^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1). 
+[^art_3-5]: Eingefügt durch Anhang 2 Ziff. II 2 des BG vom 23. März 2001 über den Konsumkredit, in Kraft seit 1. Jan. 2003 (SR 221.214.1). 
+[^art_3-6]: Eingefügt durch Anhang Ziff. 1 des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921 939; BBl 2003 7951). 
 
 #### Art. 4 Verleitung zu Vertragsverletzung oder -auflösung <a id="art-4"></a>
 
@@ -252,7 +254,9 @@ Es ist unzulässig, in irreführender Weise:
 
 [^art_21-1]: Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 4086; BBl 1994 III 442). 
 
-## 4. Kapitel: Strafbestimmungen
+## 4. Kapitel: Strafbestimmungen[^4_kapitel_strafbestimmungen24-1]
+
+[^4_kapitel_strafbestimmungen24-1]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen. 
 
 ### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -271,7 +275,8 @@ Unlauterer Wettbewerb
 - a. die Pflicht zur Preisbekanntgabe (Art. 16) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
 - c. in irreführender Weise Preise bekannt gibt (Art. 18);
-- d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt; e. den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe (Art. 16 und 20) zuwiderhandelt,
+- d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
+- e. den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe (Art. 16 und 20) zuwiderhandelt,
 
 wird mit Haft oder Busse bis zu 20 000 Franken bestraft.
 
