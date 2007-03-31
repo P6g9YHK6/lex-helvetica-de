@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [831.19](831.19%20Regierungsratsbeschluss%20betreffend%20die%20Leistung%20von%20Teilzahlungen%20an%20die%20Beitr%C3%A4ge%20der%20Gemeinden%E2%80%A6.md) | Regierungsratsbeschluss betreffend die Leistung von Teilzahlungen an die Beiträge der Gemeinden für die AHV/IV und EL |  | 1971-12-23 | 1971-12-23 |
 | [831.21](831.21%20Verordnung%20des%20Regierungsrates%20%C3%BCber%20die%20kantonale%20IV-Stelle.md) | Verordnung des Regierungsrates über die kantonale IV-Stelle |  | 2004-06-01 | 2004-06-01 |
 | [831.3](831.3%20Gesetz%20%C3%BCber%20Erg%C3%A4nzungsleistungen%20zur%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenversicherung.md) | Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung |  | 2005-01-01 | 2005-01-01 |
-| [831.41](831.41%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen%E2%80%A6.md) | Verordnung des Regierungsrates zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 |  | 1997-11-18 | 1997-11-18 |
+| [831.41](831.41%20Interkantonale%20Vereinbarung%20%C3%BCber%20die%20Ostschweizer%20BVG-%20und%20Stiftungsaufsicht%20%28IVBSA%29.md) | Interkantonale Vereinbarung über die Ostschweizer BVG- und Stiftungsaufsicht | IVBSA | 2007-04-01 | 2007-04-01 |
+| [831.41](831.41%20Verordnung%20des%20Regierungsrates%20zum%20Bundesgesetz%20%C3%BCber%20die%20berufliche%20Alters-%2C%20Hinterlassenen%E2%80%A6%20%281997%29.md) | Verordnung des Regierungsrates zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 |  | 1997-11-18 | - |
