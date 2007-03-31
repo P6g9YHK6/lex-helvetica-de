@@ -2,14 +2,15 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 13](https://img.shields.io/badge/Erlasse-13-A3261F)
+![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [916.40](916.40%20Tierseuchengesetz%20%28TSG%29.md) | Tierseuchengesetz vom 1. Juli 1966 (TSG) | TSG | 1967-01-01 | 2007-01-01 ([AS 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
-| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2007-01-01 ([AS 2005 5647](https://fedlex.data.admin.ch/eli/oc/2005/774)) |
+| [916.401](916.401%20Tierseuchenverordnung%20%28TSV%29.md) | Tierseuchenverordnung vom 27. Juni 1995 (TSV) | TSV | 1995-09-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
+| [916.402](916.402%20Verordnung%20%C3%BCber%20die%20Aus-%2C%20Weiter-%20und%20Fortbildung%20der%20Personen%20im%20%C3%B6ffentlichen%20Veterin%C3%A4rdienst%20%282007%29.md) | Verordnung vom 24. Januar 2007 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärdienst |  | 2007-04-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Massnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282006-601%29.md) | Verordnung vom 29. September 2006 über vorsorgliche Massnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2006-10-15 | 2006-10-15 ([AS 2006 4101](https://fedlex.data.admin.ch/eli/oc/2006/601)) |
 | [916.403.1](916.403.1%20Verordnung%20%C3%BCber%20vorsorgliche%20Sofortmassnahmen%20zur%20Verhinderung%20der%20Einschleppung%20der%20Klassischen%E2%80%A6%20%282005%29.md) | Verordnung vom 21. Oktober 2005 über vorsorgliche Sofortmassnahmen zur Verhinderung der Einschleppung der Klassischen Geflügelpest |  | 2005-10-25 | 2005-10-25 ([AS 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
 | [916.404](916.404%20Verordnung%20%C3%BCber%20die%20Tierverkehr-Datenbank%20%28TVD-Verordnung%29.md) | Verordnung vom 23. November 2005 über die Tierverkehr-Datenbank (TVD-Verordnung) |  | 2006-01-01 | 2006-01-01 ([AS 2005 5573](https://fedlex.data.admin.ch/eli/oc/2005/758)) |
@@ -20,4 +21,4 @@
 | [916.443.11](916.443.11%20Verordnung%20%C3%BCber%20die%20Ein-%2C%20Durch-%20und%20Ausfuhr%20von%20Tieren%20und%20Tierprodukten%20%28EDAV%29%20%281988%29.md) | Verordnung vom 20. April 1988 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV) | EDAV | 1988-06-01 | 2007-01-01 ([AS 2006 3951](https://fedlex.data.admin.ch/eli/oc/2006/595)) |
 | [916.443.40](916.443.40%20Verordnung%20des%20BVET%20%281-06%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20an%20der%20Grenze%20zur%20Bek%C3%A4mpfung%E2%80%A6.md) | Verordnung des BVET (1/06) vom 16. März 2006 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest |  | 2006-04-04 | 2007-03-06 ([AS 2007 583](https://fedlex.data.admin.ch/eli/oc/2007/114)) |
 | [916.443.41](916.443.41%20Verordnung%20des%20BVET%20%282-06%29%20%C3%BCber%20vor%C3%BCbergehende%20Massnahmen%20bei%20der%20Ein-%20und%20Durchfuhr%E2%80%A6.md) | Verordnung des BVET (2/06) vom 16. März 2006 über vorübergehende Massnahmen bei der Ein- und Durchfuhr von Nutzgeflügel und von diesem stammenden Produkten aus Frankreich und den Niederlanden |  | 2006-04-04 | 2006-04-04 ([AS 2006 1087](https://fedlex.data.admin.ch/eli/oc/2006/193)) |
-| [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2007-01-01 ([AS 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
+| [916.472](916.472%20Verordnung%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Bundesamtes%20f%C3%BCr%20Lebensmittelsicherheit%E2%80%A6%20%28Geb%C3%BChrenverordnung%20BLV%29.md) | Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV) |  | 1986-01-01 | 2007-04-01 ([AS 2007 561](https://fedlex.data.admin.ch/eli/oc/2007/113)) |
