@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
+![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
 
 ## Erlasse
 
@@ -13,3 +13,4 @@
 | [810.113](810.113%20Verordnung%20%C3%BCber%20die%20nationale%20Ethikkommission%20im%20Bereich%20der%20Humanmedizin%20%28VNEK%29.md) | Verordnung vom 4. Dezember 2000 über die nationale Ethikkommission im Bereich der Humanmedizin (VNEK) | VNEK | 2001-01-01 | 2007-04-01 ([AS 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
 | [810.12](810.12%20Bundesgesetz%20%C3%BCber%20genetische%20Untersuchungen%20beim%20Menschen%20%28GUMG%29.md) | Bundesgesetz vom 8. Oktober 2004 über genetische Untersuchungen beim Menschen (GUMG) | GUMG | 2007-04-01 | 2007-04-01 ([AS 2007 635](https://fedlex.data.admin.ch/eli/oc/2007/131)) |
 | [810.122.1](810.122.1%20Verordnung%20%C3%BCber%20genetische%20Untersuchungen%20beim%20Menschen%20%28GUMV%29.md) | Verordnung vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV) | GUMV | 2007-04-01 | 2007-04-01 ([AS 2007 651](https://fedlex.data.admin.ch/eli/oc/2007/132)) |
+| [810.122.122](810.122.122%20Verordnung%20des%20EDI%20%C3%BCber%20genetische%20Untersuchungen%20beim%20Menschen%20%28GUMV-EDI%29.md) | Verordnung des EDI vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV-EDI) | GUMV-EDI | 2007-04-01 | 2007-04-01 ([AS 2007 665](https://fedlex.data.admin.ch/eli/oc/2007/133)) |
