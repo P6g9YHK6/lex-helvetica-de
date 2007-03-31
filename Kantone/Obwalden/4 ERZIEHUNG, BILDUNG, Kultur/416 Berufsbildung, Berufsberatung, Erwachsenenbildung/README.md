@@ -2,24 +2,18 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 35](https://img.shields.io/badge/Erlasse-35-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [416.11](416.11%20Vollziehungsverordnung%20zur%20Bundesgesetzgebung%20%C3%BCber%20die%20Berufsbildung%20%28Berufsbildungsverordnung%29.md) | Vollziehungsverordnung zur Bundesgesetzgebung über die Berufsbildung | Berufsbildungsverordnung | 2002-01-01 | 2006-08-01 |
-| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Geb%C3%BChren%20und%20Entsch%C3%A4digungen%20im%20Berufsbildungsbereich.md) | Ausführungsbestimmungen über Gebühren und Entschädigungen im Berufsbildungsbereich |  | 2005-01-01 | 2005-01-01 |
+| [416.111](416.111%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Weiterbildung.md) | Ausführungsbestimmungen über die Berufsbildung und die Weiterbildung |  | 2005-01-01 | 2007-04-01 |
 | [416.112](416.112%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20das%20Arbeitsverh%C3%A4ltnis%20der%20Lehrer%20an%20der%20kantonalen%20Berufsschule.md) | Ausführungsbestimmungen über das Arbeitsverhältnis der Lehrer an der kantonalen Berufsschule |  | 2005-08-01 | 2005-08-01 |
-| [416.113](416.113%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsbildung%20%28%C3%BCbergangsrechtliche%20Bestimmungen%20%C3%BCber%20die%20Organe%E2%80%A6.md) | Ausführungsbestimmungen über die Berufsbildung (übergangsrechtliche Bestimmungen über die Organe der Berufsbildung und die Zuständigkeiten) |  | 2006-08-01 | 2006-08-01 |
 | [416.21](416.21%20Vereinbarung%20%C3%BCber%20die%20F%C3%BChrung%20des%20freiwilligen%2010.%20Schuljahres%20als%20schulisches%20Br%C3%BCckenangebot%20am%E2%80%A6.md) | Vereinbarung über die Führung des freiwilligen 10. Schuljahres als schulisches Brückenangebot am Berufs- und Weiterbildungszentrum |  | 2005-08-01 | 2005-08-01 |
 | [416.211](416.211%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Br%C3%BCckenangebote.md) | Ausführungsbestimmungen über die Brückenangebote |  | 2005-01-01 | 2006-08-01 ([OW OGS 2006, 063 - ABl 2006, 1239](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/901/pdf_file)) |
 | [416.212](416.212%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Berufsmaturit%C3%A4tsschule.md) | Ausführungsbestimmungen über die Berufsmaturitätsschule |  | 2004-10-01 | 2006-08-01 |
 | [416.213](416.213%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20pr%C3%BCfungsfreie%20Aufnahme%20in%20lehrbegleitende%20Berufsmaturit%C3%A4tsschulen%E2%80%A6.md) | Ausführungsbestimmungen über die prüfungsfreie Aufnahme in lehrbegleitende Berufsmaturitätsschulen und in Fachmittelschulen/ Wirtschaftsmittelschulen |  | 2007-02-01 | 2007-02-01 |
-| [416.41](416.41%20Verordnung%20%C3%BCber%20die%20Berufsbildung%20des%20Landwirts%20und%20der%20B%C3%A4uerin.md) | Verordnung über die Berufsbildung des Landwirts und der Bäuerin |  | 2001-03-01 | 2001-03-01 |
-| [416.411](416.411%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Kostgelder%20an%20der%20landwirtschaftlichen%20Schule%20in%20Giswil.md) | Ausführungsbestimmungen über die Kostgelder an der landwirtschaftlichen Schule in Giswil |  | 1992-11-01 | 1992-11-01 |
-| [416.51](416.51%20Verordnung%20%C3%BCber%20die%20hauswirtschaftliche%20Weiterbildung.md) | Verordnung über die hauswirtschaftliche Weiterbildung |  | 1995-08-01 | 1995-08-01 |
-| [416.511](416.511%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Kurs-%20und%20Schulgelder%20an%20der%20hauswirtschaftlichen%20Fachschule.md) | Ausführungsbestimmungen über Kurs- und Schulgelder an der hauswirtschaftlichen Fachschule |  | 1995-01-01 | 1995-01-01 |
 | [416.71](416.71%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-09-19 | 2002-09-19 |
 | [416.711](416.711%20Kantonsratsbeschluss%20%C3%BCber%20den%20Beitritt%20zur%20Interkantonalen%20Berufsfachschulvereinbarung.md) | Kantonsratsbeschluss über den Beitritt zur Interkantonalen Berufsfachschulvereinbarung |  | 2002-09-19 | 2002-09-19 |
 | [416.72](416.72%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 ([OW OGS 1971, 103 - LB XII, 290](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/3213/pdf_file)) |
