@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
 
 ## Bereiche
 
@@ -23,7 +23,6 @@
 | [313.12](313.12%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20Schul%E2%80%A6%20%28Berufsschulvereinbarung%29.md) | Interkantonale Vereinbarung über Beiträge der Kantone an Schul- und Ausbildungskosten in der Berufsbildung | Berufsschulvereinbarung | 2002-08-01 | 2002-08-01 |
 | [313.21](313.21%20Vereinbarung%20zwischen%20den%20Kantonen%20Obwalden%20und%20Nidwalden%20%C3%BCber%20den%20Austausch%20von%20Sch%C3%BClern%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Obwalden und Nidwalden über den Austausch von Schülern an den kantonalen Berufsschulen in Sarnen und Stans |  | 1971-01-22 | 1971-01-22 |
 | [313.264](313.264%20Interkantonale%20Vereinbarung%20%C3%BCber%20Beitr%C3%A4ge%20der%20Kantone%20an%20die%20Kosten%20des%20Unterrichtes%E2%80%A6.md) | Interkantonale Vereinbarung über Beiträge der Kantone an die Kosten des Unterrichtes in der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsbildung | Landwirtschaftliche Schulgeldvereinbarung | 1998-09-01 | 1998-09-01 |
-| [313.41](313.41%20Vertrag%20betreffend%20das%20Lehrerseminar%20Rickenbach.md) | Vertrag betreffend das Lehrerseminar Rickenbach |  | 1979-01-01 | 1979-01-01 |
 | [313.52](313.52%20Interkantonale%20Fachschulvereinbarung%20%28FSV%29.md) | Interkantonale Fachschulvereinbarung | FSV | 2001-06-06 | 2001-06-06 |
 | [313.72](313.72%20Vereinbarung%20%C3%BCber%20die%20Zusammenarbeit%20und%20Finanzierung%20der%20Hebammen-Grundausbildungen.md) | Vereinbarung über die Zusammenarbeit und Finanzierung der Hebammen-Grundausbildungen |  | 1999-02-03 | 1999-02-03 |
 | [313.75](313.75%20Konkordat%20zwischen%20den%20Kantonen%20Luzern%2C%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%20%C3%BCber%20den%20Betrieb%E2%80%A6.md) | Konkordat zwischen den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug über den Betrieb einer Schule für praktische Krankenpflege am Spital und Pflegezentrum Baar |  | 1995-03-22 | 1995-03-22 |
