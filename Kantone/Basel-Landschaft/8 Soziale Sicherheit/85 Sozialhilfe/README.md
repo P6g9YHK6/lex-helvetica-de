@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 18](https://img.shields.io/badge/Erlasse-18-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Bereiche
 
@@ -13,7 +13,6 @@
 | [854](854%20Alters-%20und%20Pflegeheime/) | Alters- und Pflegeheime | <details><summary>4 Erlasse, Inhalt anzeigen</summary>📄 <a href="854%20Alters-%20und%20Pflegeheime/854%20Gesetz%20%C3%BCber%20die%20Betreuung%20und%20Pflege%20im%20Alter%20%28GeBPA%29.md">854</a> Gesetz über die Betreuung und Pflege im Alter<br>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.11%20Verordnung%20zum%20Gesetz%20%C3%BCber%20die%20Betreuung%20und%20Pflege%20im%20Alter%20%28Investitionsverordnung%20APH%29.md">854.11</a> Verordnung zum Gesetz über die Betreuung und Pflege im Alter<br>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.13%20Verordnung%20%C3%BCber%20die%20Pflegeheimliste.md">854.13</a> Verordnung über die Pflegeheimliste<br>📄 <a href="854%20Alters-%20und%20Pflegeheime/854.14%20Vertrag%20betreffend%20Leistungen%20und%20Tarife%20bei%20Aufenthalt%20im%20Pflegeheim%20im%20Rahmen%20der%20obligatorischen%E2%80%A6.md">854.14</a> Vertrag betreffend Leistungen und Tarife bei Aufenthalt im Pflegeheim im Rahmen der obligatorischen Krankenpflegeversicherung KVG</details> |
 | [855](855%20Kinder-%20und%20Erziehungsheime/) | Kinder- und Erziehungsheime | <details><summary>1 Erlasse, Inhalt anzeigen</summary>📄 <a href="855%20Kinder-%20und%20Erziehungsheime/855.2%20Interkantonale%20Vereinbarung%20f%C3%BCr%20soziale%20Einrichtungen%20%28IVSE%29.md">855.2</a> Interkantonale Vereinbarung für soziale Einrichtungen</details> |
 | [856](856%20Frauenh%C3%A4user/) | Frauenhäuser | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="856%20Frauenh%C3%A4user/856%20Gesetz%20%C3%BCber%20Beitr%C3%A4ge%20an%20Frauenh%C3%A4user%20und%20%C3%A4hnliche%20Institutionen%20%28Frauenhausgesetz%29.md">856</a> Gesetz über Beiträge an Frauenhäuser und ähnliche Institutionen<br>📄 <a href="856%20Frauenh%C3%A4user/856.11%20Verordnung%20zum%20Frauenhausgesetz.md">856.11</a> Verordnung zum Frauenhausgesetz</details> |
-| [857](857%20Wehrlistiftung/) | Wehrlistiftung | <details><summary>2 Erlasse, Inhalt anzeigen</summary>📄 <a href="857%20Wehrlistiftung/857.11%20Beschluss%20betreffend%20die%20birseckische%20Steuer-Organisation.md">857.11</a> Beschluss betreffend die birseckische Steuer-Organisation<br>📄 <a href="857%20Wehrlistiftung/857.111%20Reglement%20f%C3%BCr%20die%20Verwaltung%20der%20Wehrli-Stiftung%20des%20Birsecks.md">857.111</a> Reglement für die Verwaltung der Wehrli-Stiftung des Birsecks</details> |
 
 ## Erlasse
 
