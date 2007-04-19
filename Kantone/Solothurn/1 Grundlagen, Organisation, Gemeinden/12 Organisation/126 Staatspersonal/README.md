@@ -2,13 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 98](https://img.shields.io/badge/Erlasse-98-A3261F)
+![Erlasse: 92](https://img.shields.io/badge/Erlasse-92-A3261F)
 
 ## Bereiche
 
 | SR | Bereich | Erlasse |
 |---|---|---|
-| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>82 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (68)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (3)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (8)</details> |
+| [126.5](126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/) | Staatliche Leistungen aus dem Anstellungsverhältnis | <details><summary>77 Erlasse, Inhalt anzeigen</summary>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.51%20Besoldungen/">126.51</a> Besoldungen (63)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.52%20Verpflegungskosten/">126.52</a> Verpflegungskosten (2)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.54%20Unfallf%C3%BCrsorge/">126.54</a> Unfallfürsorge (1)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.55%20Dienstalterszulagen/">126.55</a> Dienstalterszulagen (3)<br>📂 <a href="126.5%20Staatliche%20Leistungen%20aus%20dem%20Anstellungsverh%C3%A4ltnis/126.58%20Alters-%2C%20Hinterlassenen-%20und%20Invalidenvorsorge/">126.58</a> Alters-, Hinterlassenen- und Invalidenvorsorge (8)</details> |
 
 ## Erlasse
 
@@ -26,7 +26,6 @@
 | [126.371.2](126.371.2%20Verordnung%20%C3%BCber%20die%20Lernenden%20%28Lernendenverordnung%29.md) | Verordnung über die Lernenden | Lernendenverordnung | 2003-08-01 | 2005-08-01 ([SO GS 100, 56](https://bgs.so.ch/api/de/change_documents/file_dictionaries/304/pdf_file)) |
 | [126.372.1](126.372.1%20Verordnung%20%C3%BCber%20die%20Anstellungsbedingungen%20f%C3%BCr%20Raumpfleger%20und%20Raumpflegerinnen.md) | Verordnung über die Anstellungsbedingungen für Raumpfleger und Raumpflegerinnen |  | 1998-01-01 | 1998-01-01 |
 | [126.375.1](126.375.1%20Verordnung%20%C3%BCber%20die%20Aufnahme%20von%20Praktikanten%20in%20staatliche%20Amtsstellen%20%28Praktikantenverordnung%29.md) | Verordnung über die Aufnahme von Praktikanten in staatliche Amtsstellen | Praktikantenverordnung | 1991-07-01 | 1991-07-01 |
-| [126.375.31](126.375.31%20F%C3%BCrsprecherpraktikanten%20auf%20solothurnischen%20Amtsstellen.md) | Fürsprecherpraktikanten auf solothurnischen Amtsstellen |  | 1989-11-21 | 1989-11-21 |
 | [126.381](126.381%20Verordnung%20%C3%BCber%20die%20Festsetzung%20der%20Altersgrenze%20f%C3%BCr%20das%20Staatspersonal%20und%20die%20Lehrkr%C3%A4fte%E2%80%A6.md) | Verordnung über die Festsetzung der Altersgrenze für das Staatspersonal und die Lehrkräfte an den Kantons-, Berufs- und Volksschulen |  | 2002-02-01 | 2002-02-01 |
 | [126.385.4](126.385.4%20Verordnung%20%C3%BCber%20die%20Altersentlastung%20der%20Mittelschullehrer.md) | Verordnung über die Altersentlastung der Mittelschullehrer |  | 1991-08-01 | 1991-08-01 |
 | [126.385.5](126.385.5%20Altersentlastung%20f%C3%BCr%20die%20dem%20Gesetz%20%C3%BCber%20die%20Berufsbildung%20und%20die%20Erwachsenenbildung%20unterstehenden%E2%80%A6.md) | Altersentlastung für die dem Gesetz über die Berufsbildung und die Erwachsenenbildung vom 1. Dezember 1985 unterstehenden Lehrkräfte |  | 1987-10-16 | 1987-10-16 |
