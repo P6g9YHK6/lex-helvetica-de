@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,3 @@
 | [425.141](425.141%20Genehmigung%20der%20Kirchenordnung%20des%20Evangelisch-Reformierten%20Synodalverbandes%20Bern-Jura.md) | Genehmigung der Kirchenordnung des Evangelisch-Reformierten Synodalverbandes Bern-Jura |  | 1990-10-16 | 1990-10-16 |
 | [425.142](425.142%20Genehmigung%20des%20Reglementes%20%C3%BCber%20Abstimmungen%20in%20innerkirchlichen%E2%80%A6%20%28Abstimmungsreglement%29.md) | Genehmigung des Reglementes über Abstimmungen in innerkirchlichen Angelegenheiten des Evangelisch-Reformierten Synodalverbandes Bern-Jura | Abstimmungsreglement | 1990-09-03 | 1990-09-03 |
 | [425.151](425.151%20Verfassung%20der%20Evangelisch-Reformierten%20Kirche%20Kanton%20Solothurn.md) | Verfassung der Evangelisch-Reformierten Kirche Kanton Solothurn |  | 2005-07-12 | 2005-07-12 |
-| [425.152](425.152%20Verordnung%20betreffend%20die%20Abstimmung%20%C3%BCber%20die%20Kirchenverfassung%20%28Statuten%29%E2%80%A6.md) | Verordnung betreffend die Abstimmung über die Kirchenverfassung (Statuten) der Evangelisch-reformierten Kirche (Synode) des Kantons Solothurn |  | 2000-12-19 | 2000-12-19 |
