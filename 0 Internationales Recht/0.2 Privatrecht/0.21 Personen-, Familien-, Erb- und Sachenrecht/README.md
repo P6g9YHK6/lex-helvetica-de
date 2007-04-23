@@ -2,13 +2,12 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 30](https://img.shields.io/badge/Erlasse-30-A3261F)
+![Erlasse: 29](https://img.shields.io/badge/Erlasse-29-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [0.211.112.111](0.211.112.111%20Abkommen%20%C3%BCber%20die%20Ausstellung%20gewisser%20f%C3%BCr%20das%20Ausland%20bestimmter%20Ausz%C3%BCge%20aus%E2%80%A6%20%28mit%20Beilage%29.md) | Abkommen vom 27. September 1956 über die Ausstellung gewisser für das Ausland bestimmter Auszüge aus Zivilstandsregistern (mit Beilage) |  | 1958-11-12 | 2007-04-23 ([AS 2007 3671](https://fedlex.data.admin.ch/eli/oc/2007/459)) |
 | [0.211.112.112](0.211.112.112%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20mehrsprachiger%20Ausz%C3%BCge%20aus%20Zivilstandsregistern%20%281976%29.md) | Übereinkommen vom 8. September 1976 über die Ausstellung mehrsprachiger Auszüge aus Zivilstandsregistern |  | 1990-04-18 | 2004-09-13 ([AS 2005 995](https://fedlex.data.admin.ch/eli/oc/2005/113)) |
 | [0.211.112.13](0.211.112.13%20%C3%9Cbereinkommen%20betreffend%20die%20Erweiterung%20der%20Zust%C3%A4ndigkeit%20der%20Beh%C3%B6rden%2C%20die%20zur%20Entgegennahme%E2%80%A6%20%281961%29.md) | Übereinkommen vom 14. September 1961 betreffend die Erweiterung der Zuständigkeit der Behörden, die zur Entgegennahme von Anerkennungen ausserehelicher Kinder befugt sind |  | 1964-05-29 | 1990-04-01 ([AS 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.15](0.211.112.15%20%C3%9Cbereinkommen%20%C3%BCber%20die%20Ausstellung%20von%20Ehef%C3%A4higkeitszeugnissen%20%281980%29.md) | Übereinkommen vom 5. September 1980 über die Ausstellung von Ehefähigkeitszeugnissen (mit Anhang) |  | 1990-06-01 | 2004-09-13 ([AS 2005 997](https://fedlex.data.admin.ch/eli/oc/2005/114)) |
