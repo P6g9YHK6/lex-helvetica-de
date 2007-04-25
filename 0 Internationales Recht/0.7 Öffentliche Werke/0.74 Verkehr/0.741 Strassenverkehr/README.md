@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 86](https://img.shields.io/badge/Erlasse-86-A3261F)
+![Erlasse: 87](https://img.shields.io/badge/Erlasse-87-A3261F)
 
 ## Erlasse
 
@@ -40,6 +40,7 @@
 | [0.741.531.941.8](0.741.531.941.8%20Notenaustausch%20mit%20Ungarn%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Ausweise%20f%C3%BCr%20die%20F%C3%BChrung%E2%80%A6%20%281971%29.md) | Notenaustausch vom 10. September 1971 zwischen der Schweiz und Ungarn über die gegenseitige Anerkennung der Ausweise für die Führung von Motorfahrzeugen |  | 1971-09-30 | 1971-09-30 ([AS 1972 767](https://fedlex.data.admin.ch/eli/oc/1972/767_775_699)) |
 | [0.741.531.951.8](0.741.531.951.8%20Vereinbarung%20zwischen%20dem%20Ministerium%20f%C3%BCr%20Verkehr%20und%20Energiewirtschaft%20des%20Grossherzogtums%E2%80%A6%20%281973%29.md) | Vereinbarung vom 15. Februar 1973 zwischen dem Ministerium für Verkehr und Energiewirtschaft des Grossherzogtums Luxemburg und dem Eidgenössischen Justiz- und Polizeidepartement über die gegenseitige Anerkennung der nationalen Führerausweise |  | 1973-03-01 | 1973-03-01 ([AS 1973 638](https://fedlex.data.admin.ch/eli/oc/1973/638_638_638)) |
 | [0.741.531.971.4](0.741.531.971.4%20Briefwechsel%20mit%20Schweden%20%C3%BCber%20die%20gegenseitige%20Anerkennung%20der%20Fahrzeug-%20und%20F%C3%BChrerausweise%E2%80%A6%20%281958%29.md) | Briefwechsel vom 30. April 1958 zwischen der Schweiz und Schweden über die gegenseitige Anerkennung der Fahrzeug- und Führerausweise für den Motorfahrzeugverkehr |  | 1958-06-01 | 1958-06-01 ([AS 1972 771](https://fedlex.data.admin.ch/eli/oc/1972/771_779_703)) |
+| [0.741.583](0.741.583%20Abkommen%20%C3%BCber%20die%20Besteuerung%20der%20ausl%C3%A4ndischen%20Kraftfahrzeuge%20%28mit%20Zusatzprotokoll%20und%20Anlage%29.md) | Abkommen vom 30. März 1931 über die Besteuerung der ausländischen Kraftfahrzeuge (mit Zusatzprotokoll und Anlage) |  | 1935-04-19 | 2007-04-26 ([AS 2007 3759](https://fedlex.data.admin.ch/eli/oc/2007/483)) |
 | [0.741.583.913.6](0.741.583.913.6%20Vereinbarung%20mit%20Deutschland%20zur%20Beseitigung%20von%20Schwierigkeiten%20steuerlicher%E2%80%A6%20%28mit%20Prot.%29.md) | Vereinbarung vom 20. Juni 1928 zwischen der Schweiz und Deutschland zur Beseitigung von Schwierigkeiten steuerlicher und verkehrsrechtlicher Art auf dem Gebiete des Kraftfahrzeugverkehrs (mit Prot.) |  | 1928-07-15 | 1928-07-15 ([AS 13 596](https://fedlex.data.admin.ch/eli/oc/13/596_600_562)) |
 | [0.741.583.917.2](0.741.583.917.2%20%C3%9Cbereinkunft%20zwischen%20der%20schweizerischen%20und%20der%20belgischen%20Regierung%E2%80%A6%20%28mit%20Schlussprotokoll%29.md) | Übereinkunft vom 30. August 1935 zwischen der schweizerischen und der belgischen Regierung über die Besteuerung der Motorfahrzeuge (mit Schlussprotokoll) |  | 1935-10-01 | 1935-10-01 ([AS 13 594](https://fedlex.data.admin.ch/eli/oc/13/594_610_557)) |
 | [0.741.611](0.741.611%20%C3%9Cbereinkommen%20%C3%BCber%20den%20Bef%C3%B6rderungsvertrag%20im%20internationalen%E2%80%A6%20%28mit%20Unterzeichnungsprotokoll%29.md) | Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR) (mit Unterzeichnungsprotokoll) | CMR | 1970-05-28 | 2007-03-27 ([AS 2007 4403](https://fedlex.data.admin.ch/eli/oc/2007/604)) |
