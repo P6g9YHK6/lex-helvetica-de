@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [270.000](270.000%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2005-04-24 | 2007-01-01 |
+| [270.000](270.000%20Gesetz%20%C3%BCber%20die%20Zivilprozessordnung%20%28ZPO%29.md) | Gesetz über die Zivilprozessordnung | ZPO | 2005-04-24 | 2007-04-29 |
