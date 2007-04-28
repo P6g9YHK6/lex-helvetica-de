@@ -8,4 +8,4 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [312.000](312.000%20Gesetz%20%C3%BCber%20die%20Strafprozessordnung%20%28StPO%29.md) | Gesetz über die Strafprozessordnung | StPO | 2005-07-01 | 2007-01-01 |
+| [312.000](312.000%20Gesetz%20%C3%BCber%20die%20Strafprozessordnung%20%28StPO%29.md) | Gesetz über die Strafprozessordnung | StPO | 2005-07-01 | 2007-04-29 |
