@@ -2,14 +2,14 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 32](https://img.shields.io/badge/Erlasse-32-A3261F)
+![Erlasse: 33](https://img.shields.io/badge/Erlasse-33-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [172.220.1](172.220.1%20Bundespersonalgesetz%20%28BPG%29.md) | Bundespersonalgesetz vom 24. März 2000 (BPG) | BPG | 2001-01-01 | 2007-01-01 ([AS 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
-| [172.220.11](172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md) | Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG) |  | 2001-01-01 | 2007-01-01 ([AS 2005 4607](https://fedlex.data.admin.ch/eli/oc/2005/600)) |
+| [172.220.11](172.220.11%20Rahmenverordnung%20zum%20Bundespersonalgesetz%20%28Rahmenverordnung%20BPG%29.md) | Rahmenverordnung vom 20. Dezember 2000 zum Bundespersonalgesetz (Rahmenverordnung BPG) |  | 2001-01-01 | 2007-05-01 ([AS 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
 | [172.220.111.1](172.220.111.1%20Verordnung%20%C3%BCber%20die%20%C3%9Cberf%C3%BChrung%20der%20nach%20dem%20Beamtengesetz%E2%80%A6%20%28%C3%9Cberf%C3%BChrungsverordnung%20BtG%20-%20BPG%29.md) | Verordnung vom 3. Juli 2001 über die Überführung der nach dem Beamtengesetz begründeten Dienstverhältnisse in Arbeitsverhältnisse nach dem Bundespersonalgesetz (Überführungsverordnung BtG - BPG) |  | 2001-07-01 | 2001-07-01 ([AS 2001 1846](https://fedlex.data.admin.ch/eli/oc/2001/285)) |
 | [172.220.111.2](172.220.111.2%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Bundesverwaltung%E2%80%A6.md) | Verordnung vom 3. Juli 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Bundesverwaltung, das Bundesgericht und die Parlamentsdienste sowie über die Weitergeltung und Aufhebung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Bundesverwaltung) |  | 2002-01-01 | 2002-01-01 ([AS 2001 2197](https://fedlex.data.admin.ch/eli/oc/2001/318)) |
 | [172.220.111.3](172.220.111.3%20Bundespersonalverordnung%20%28BPV%29.md) | Bundespersonalverordnung vom 3. Juli 2001 (BPV) | BPV | 2002-01-01 | 2007-02-01 ([AS 2007 869](https://fedlex.data.admin.ch/eli/oc/2007/157)) |
@@ -40,3 +40,4 @@
 | [172.220.116](172.220.116%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Bundespersonalgesetzes%20f%C3%BCr%20die%20Post%E2%80%A6.md) | Verordnung vom 21. November 2001 über die Inkraftsetzung des Bundespersonalgesetzes für die Post und über die Weitergeltung von Bundesrecht (Inkraftsetzungsverordnung BPG für die Post) |  | 2002-01-01 | 2002-01-01 ([AS 2001 3292](https://fedlex.data.admin.ch/eli/oc/2001/489)) |
 | [172.220.117](172.220.117%20Verordnung%20%C3%BCber%20die%20Arbeitsverh%C3%A4ltnisse%20des%20Personals%20des%20Bundesstrafgerichts%E2%80%A6%20%28PVGer%29.md) | Verordnung vom 26. September 2003 über die Arbeitsverhältnisse des Personals des Bundesstrafgerichts, des Bundesverwaltungsgerichts und des Bundespatentgerichts (PVGer) | PVGer | 2003-11-01 | 2007-01-01 ([AS 2005 4595](https://fedlex.data.admin.ch/eli/oc/2005/598)) |
 | [172.220.12](172.220.12%20Verordnung%20%C3%BCber%20die%20Entl%C3%B6hnung%20und%20weitere%20Vertragsbedingungen%20der%20obersten%20Kader%E2%80%A6%20%28Kaderlohnverordnung%29.md) | Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung) |  | 2004-02-01 | 2007-01-01 ([AS 2006 4403](https://fedlex.data.admin.ch/eli/oc/2006/669)) |
+| [172.220.141](172.220.141%20Verordnung%20%C3%BCber%20das%20parit%C3%A4tische%20Organ%20des%20Vorsorgewerks%20Bund%20%28VPOB%29.md) | Verordnung vom 2. Mai 2007 über das paritätische Organ des Vorsorgewerks Bund (VPOB) | VPOB | 2007-05-01 | 2007-05-01 ([AS 2007 2235](https://fedlex.data.admin.ch/eli/oc/2007/312)) |
