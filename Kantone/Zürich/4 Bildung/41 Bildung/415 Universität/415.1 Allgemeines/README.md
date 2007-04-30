@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
+![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
 
 ## Erlasse
 
@@ -16,6 +16,7 @@
 | [415.111.7](415.111.7%20Verordnung%20%C3%BCber%20Organisation%20und%20Verfahren%20der%20Rekurskommission%20der%20Z%C3%BCrcher%20Hochschulen%20%28VoRK%29.md) | Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen | VoRK | 2004-01-01 | 2004-01-01 |
 | [415.112](415.112%20Finanzreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Finanzreglement der Universität Zürich |  | 2001-01-01 | 2001-01-01 |
 | [415.115](415.115%20Evaluationsreglement%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Evaluationsreglement der Universität Zürich |  | 2000-06-01 | 2000-06-01 |
+| [415.116](415.116%20Reglement%20zum%20Schutz%20vor%20sexueller%20Bel%C3%A4stigung%20an%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Reglement zum Schutz vor sexueller Belästigung an der Universität Zürich |  | 2007-05-01 | 2007-05-01 |
 | [415.119](415.119%20Verordnung%20%C3%BCber%20die%20Senioren-Universit%C3%A4t.md) | Verordnung über die Senioren-Universität |  | 1991-12-04 | 1991-12-04 |
 | [415.16](415.16%20Verordnung%20%C3%BCber%20die%20Forschung%20und%20Lehre%20der%20Universit%C3%A4t%20im%20Gesundheitsbereich%20%28V%C3%BCFL%29.md) | Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich | VüFL | 2004-01-01 | 2004-01-01 |
 | [415.165](415.165%20Richtlinien%20%C3%BCber%20die%20Verwendung%20des%20Forschungskredits%20der%20Universit%C3%A4t%20Z%C3%BCrich.md) | Richtlinien über die Verwendung des Forschungskredits der Universität Zürich |  | 2001-06-11 | 2001-06-11 |
