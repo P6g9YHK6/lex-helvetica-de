@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
+![Erlasse: 65](https://img.shields.io/badge/Erlasse-65-A3261F)
 
 ## Erlasse
 
@@ -20,6 +20,7 @@
 | [790.407](790.407%20Regierungsratsverordnung%20%C3%BCber%209%20Naturschutzgebiete%20in%20Bretzwil.md) | Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil |  | 1998-08-01 | 1998-08-01 |
 | [790.408](790.408%20Regierungsratsverordnung%20%C3%BCber%202%20Naturschutzgebiete%20in%20Buus.md) | Regierungsratsverordnung über 2 Naturschutzgebiete in Buus |  | 1980-04-01 | 1980-04-01 |
 | [790.409](790.409%20Regierungsratsverordnung%20%C3%BCber%20das%20Naturschutzgebiet%20Herzogenmatt%20in%20Binningen.md) | Regierungsratsverordnung über das Naturschutzgebiet Herzogenmatt in Binningen |  | 1981-02-17 | 1981-02-17 |
+| [790.410](790.410%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABTal%C2%BB%2C%20Anwil%20und%20Rothenfluh.md) | Verordnung über das Naturschutzgebiet «Tal», Anwil und Rothenfluh |  | 2007-05-01 | 2007-05-01 |
 | [790.411](790.411%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSulzgrube%C2%BB%20in%20Muttenz.md) | Verordnung über das Naturschutzgebiet «Sulzgrube» in Muttenz |  | 1993-02-01 | 1993-02-01 |
 | [790.412](790.412%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSteingruebe%C2%BB%2C%20Wittinsburg.md) | Verordnung über das Naturschutzgebiet «Steingruebe», Wittinsburg |  | 1994-02-01 | 1994-02-01 |
 | [790.413](790.413%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABSch%C3%B6ntal-Weiher%C2%BB%2C%20Langenbruck.md) | Verordnung über das Naturschutzgebiet «Schöntal-Weiher», Langenbruck |  | 1994-05-01 | 1994-05-01 |
