@@ -4,7 +4,7 @@ nr: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 short: "USG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/780"
-version_date: "2007-01-01"
+version_date: "2007-05-01"
 type: "Gesetz"
 adopted: "1991-02-27"
 in_force_since: "2004-01-01"
@@ -81,7 +81,7 @@ GS 29.276, SGS 100
 
 SR 814.01
 
-78 - 1.1.2007 3 4
+79 - 1.9.2007 3 4
 
 Gewerbliche und industrielle Anlagen, die Luftverunreinigungen verursachen, baut werden. Der Regierungsrat legt die Anforderungen an schadstoffarme Hei- sowie Feuerungsanlagen mit bedeutender Leistung müssen, sofern sie nicht in zungsanlagen fest. einem andern Bewilligungsverfahren gemeldet sind, der kantonalen Behörde gemeldet werden, bevor:
 
@@ -135,7 +135,7 @@ b. Kohle und Koks in Anlagen mit einer Feuerungswärmeleistung über 70
 
 <sup>3</sup> Die kantonale Behörde stimmt dem Verbund zu, wenn: Basel-Stadt ein Immissionsgrenzwert für Schwefeldioxid oder Stickstoffdioxid überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten und beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen einge-
 
-78 - 1.1.2007 5 6
+79 - 1.9.2007 5 6
 
 | a. | der gesamte Ausstoss der betreffenden Schadstoffe mindestens 15 Prozent | III. | Umweltbelastungen aus dem Verkehr |
 |---|---|---|---|
@@ -220,7 +220,7 @@ zukünftige Entwicklung der Lärmsituation berücksichtigt werden.
 
 Sie sorgen dafür, dass in der Nähe von dazu geeigneten Haltestellen öffent- GS 23.607, SGS 400
 
-78 - 1.1.2007 7 8
+79 - 1.9.2007 7 8
 
 die Gebühren nach Absatz 3.<sup>1</sup> licher Verkehrsmittel Parkplätze für das Park-and-ride-System erstellt werden.
 
@@ -296,7 +296,7 @@ Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.
 
 Fassung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004. <sup>Ergänzung vom 10. April 2003 (GS 34.1294), in Kraft seit 1. Januar 2004.</sup>
 
-78 - 1.1.2007 9 10
+79 - 1.9.2007 9 10
 
 Wer Baustellenabfälle produziert, muss sie sortieren und dafür sorgen, dass sie abfällen ist verpflichtet, der kantonalen Behörde jährlich über Herkunft, Menge, soweit als möglich wiederverwertet oder den vom Bundesrecht vorgesehenen Art und Zusammensetzung der behandelten Abfälle und über die Auswirkungen Abfallanlagen zugeführt werden. der Behandlung auf die Umwelt zu berichten. Die kantonale Behörde legt den Bericht zur Einsicht öffentlich auf.
 
@@ -352,7 +352,7 @@ d. Abfallverbrennungsanlagen;
 
 <sup>1</sup> <sup>Vom Bundesrat am 24. Oktober 1991 unter dem Vorbehalt genehmigt, "dass der Passus 'Bedürfnis in der Region' so</sup> ren oder Bürgschaften übernehmen. ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist".
 
-78 - 1.1.2007 12
+79 - 1.9.2007 11 12
 
 ### § 31 <a id="art-31"></a>
 
@@ -414,7 +414,7 @@ b. das Einbringen von Säuren und Säurebildnern;
 
 Boden, den sie bewirtschaften, regelmässig auf wesentliche Bodeneigenschaften
 
-78 - 1.1.2007 13 14
+79 - 1.9.2007 13 14
 
 Der Kanton kann weitere Untersuchungen über die Bodenbelastung geeignete Ausbildungsmöglichkeiten. durchführen oder in Auftrag geben. <sup>2</sup> Sie sorgen für die Aus-, Fort- und Weiterbildung der kantonalen und kommuna-
 
@@ -468,135 +468,118 @@ Umweltschutz widmet,
 
 <sup>1</sup> Der Kanton und die Gemeinden fördern das Wissen der Bevölkerung über b. die Verfügung in einem Verfahren erlassen wurde, das der Publikationspflicht Fragen der Umwelt und die Motivation zu umweltgerechtem Verhalten durch unterliegt, und
 
-78 - 1.1.2007 15 16
+79 - 1.9.2007 15 16
 
-| c. | die Umweltschutzorganisation schon in erster Instanz am Verfahren mit- | § 50 | Berichterstattung der Regierung |
+| c. | die Umweltschutzorganisation schon in erster Instanz am Verfahren mit- | d. | die Ergebnisse der getroffenen Massnahmen, |
 |---|---|---|---|
-| gewirkt hat. | 1 |
 
-Der Regierungsrat erstellt alle fünf Jahre einen Umwelt-Bericht, wenn möglich in Koordination mit dem Kanton Basel-Stadt. Er gibt darin Auskunft über:
+gewirkt hat. e. die mittel- und langfristigen Ziele der Umweltpolitik.
 
-- a. den Stand der Umweltbelastung im Kanton,
+<sup>2</sup> Der Regierungsrat berichtet in den Vorlagen an den Landrat jeweils auch über
 
-### § 47 Expertenkommission für Umwelttechnik <a id="art-47"></a>
+### § 47<sup>1</sup> <a id="art-47"></a>
 
-- b. die Probleme des Umweltschutzes im Kanton,
-
-<sup>1</sup> Hängt der Entscheid in einem Beschwerdeverfahren von der Beurteilung um-
-
-| welttechnischer Fragen ab, so können die kantonalen Beschwerdeinstanzen von | c. | die getroffenen und die beabsichtigten Massnahmen zur Verminderung der |
-|---|---|---|
-| sich aus oder auf Antrag einer Partei die Stellungnahme einer Expertenkommis- | Umweltbelastung, |
-
-sion einholen. d. die Ergebnisse der getroffenen Massnahmen,
-
-<sup>2</sup> Die Expertenkommission besteht aus höchstens fünf Mitgliedern, die spezielle e. die mittel- und langfristigen Ziele der Umweltpolitik. Kenntnisse auf dem Gebiet der Umweltschutztechnik haben und nicht der kan-
-
-<sup>2</sup> Der Regierungsrat berichtet in den Vorlagen an den Landrat jeweils auch über tonalen Verwaltung angehören. die Bedeutung eines Vorhabens für die Umwelt.
-
-<sup>3</sup> Der Regierungsrat wählt die Mitglieder der Expertenkommission und regelt deren Organisation.
-
-## G. Strafbestimmungen
+die Bedeutung eines Vorhabens für die Umwelt.
 
 ### § 48 Aufgaben der Gemeinden <a id="art-48"></a>
 
-<sup>1</sup> Die Gemeinden nehmen Meldungen entgegen betreffend:
+| 1  Die Gemeinden nehmen Meldungen entgegen betreffend: | G. | Strafbestimmungen |
+|---|---|---|
+| a. | übermässige Immissionen durch Geruch, Rauch, Lärm und Ähnliches; |
 
 ### § 51 <a id="art-51"></a>
 
-a. übermässige Immissionen durch Geruch, Rauch, Lärm und Ähnliches;
+b. Schädigungen des Bodens;
 
-<sup>1</sup> <sup>1</sup> Mit Busse wird bestraft : b. Schädigungen des Bodens; a. wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager verstösst c. unsachgemässe Abfallbeseitigung. oder wesentliche Veränderungen dieser Anlagen und Lager nicht umgehend
+<sup>1</sup> <sup>1</sup> Mit Busse wird bestraft : c. unsachgemässe Abfallbeseitigung.
 
-<sup>2</sup> Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die meldet (§ 5); Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichb. wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen sowie für keiten den Verursacher fest. Feuerungsanlagen mit bedeutender Leistung verstösst (§ 7);
+- a. wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager verstösst
 
-<sup>3</sup> Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In c. wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zu- Brennstoff einsetzt (§ 9); ständige kantonale Behörde weiter. d. wer verwertbare Abfälle oder Sonderabfälle wiederholt oder in schwerwiegender Weise mit dem Siedlungsabfall vermischt (§§ 20 und 23);
+<sup>2</sup> Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die oder wesentliche Veränderungen dieser Anlagen und Lager nicht umgehend Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichmeldet (§ 5); keiten den Verursacher fest. b. wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen sowie für
+
+<sup>3</sup> Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In Feuerungsanlagen mit bedeutender Leistung verstösst (§ 7); den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zuc. wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen ständige kantonale Behörde weiter. Brennstoff einsetzt (§ 9);
+
+- d. wer verwertbare Abfälle oder Sonderabfälle wiederholt oder in schwerwie-
 
 ### § 49 Selbstverpflichtung des Kantons und der Gemeinden <a id="art-49"></a>
 
-- e. wer als Verkäuferin oder Verkäufer Sonderabfälle nicht zurücknimmt (§ 23);
+gender Weise mit dem Siedlungsabfall vermischt (§§ 20 und 23);
 
-<sup>1</sup> Der Kanton und die Gemeinden sowie ihre Anstalten und Betriebe: f. wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht nach
+<sup>1</sup> Der Kanton und die Gemeinden sowie ihre Anstalten und Betriebe: e. wer als Verkäuferin oder Verkäufer Sonderabfälle nicht zurücknimmt (§ 23); a. achten bei der Projektierung, der Errichtung und dem Betrieb von Bauten und f. wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht nach Anlagen darauf, dass Emissionen soweit als möglich vermieden werden; diesem Gesetz wiederverwertet oder beseitigt (§ 24); b. beschaffen und benützen möglichst emissionsarme Maschinen, Fahrzeuge g. wer Baustellenabfälle oder Fahrzeuge nicht nach diesem Gesetz wieder- und Geräte; verwertet oder beseitigt (§ 25); c. verwenden möglichst keine umweltgefährdenden Stoffe; h. wer Abfälle auf eine verbotene Art beseitigt (§ 26); d. erwerben vor allem langlebige Maschinen, Fahrzeuge und Geräte; i. wer eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und e. ziehen Produkte aus wiederverwertbaren und wiederverwerteten Stoffen vor; seine Auswirkungen nicht ordentlich berichtet (§ 27); f. vermeiden unnötige Abfälle. k. wer Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfall-
 
-| a. | achten bei der Projektierung, der Errichtung und dem Betrieb von Bauten und | diesem Gesetz wiederverwertet oder beseitigt (§ 24); |
+<sup>2</sup> Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten anlage zuführt (§ 28); diese soweit möglich auf die gleichen Grundsätze. l. wer Böden wiederholt oder in schwerwiegender Weise schädigt (§ 33);
+
+- m. wer die vorgeschriebenen Bodenuntersuchungen nicht durchführt (§ 34);
+
+### 1
+
+#### § 50 Berichterstattung der Regierung <a id="art-50"></a>
+
+- n. wer flächenweise Ernterückstände auf landwirtschaftlichen Nutzflächen
+
+<sup>1</sup> Der Regierungsrat erstellt alle fünf Jahre einen Umwelt-Bericht, wenn möglich abbrennt und wer Hecken, Feldgehölze oder Böschungen abbrennt (§ 35); in Koordination mit dem Kanton Basel-Stadt. Er gibt darin Auskunft über: o. wer gegen die Bestimmungen über die Untersuchung, Meldung und Be-
+
+| a. | den Stand der Umweltbelastung im Kanton, | handlung von verunreinigtem Aushub verstösst (§ 36); |
 |---|---|---|
+| b. | die Probleme des Umweltschutzes im Kanton, | p. | wer vorschriftswidrig Auftaumittel verwendet (§ 38). |
+| c. | die getroffenen und die beabsichtigten Massnahmen zur Verminderung der |
 
-Anlagen darauf, dass Emissionen soweit als möglich vermieden werden; g. wer Baustellenabfälle oder Fahrzeuge nicht nach diesem Gesetz wieder-
+<sup>2</sup> Die Richterin oder der Richter ist an den gesetzlichen Bussenrahmen nicht Umweltbelastung, gebunden, wenn Gewinnsucht im Spiel ist. Fahrlässige Übertretungen werden mit
 
-| b. | beschaffen und benützen möglichst emissionsarme Maschinen, Fahrzeuge | verwertet oder beseitigt (§ 25); |
+Aufgehoben am 13. Dezember 2006 (GS 36.89), mit Wirkung ab 1. Mai 2007. <sup>Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.</sup>
+
+79 - 1.9.2007 17 18
+
+Busse bis zu 10'000 Franken bestraft.<sup>1</sup> Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
+
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>4</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht gelten
+
+<sup>2</sup>
+
+| für strafbare Handlungen nach diesem Gesetz. | § 57 | Inkrafttreten |
 |---|---|---|
-
-und Geräte; h. wer Abfälle auf eine verbotene Art beseitigt (§ 26); c. verwenden möglichst keine umweltgefährdenden Stoffe; i. wer eine Abfallanlage ohne Bewilligung betreibt oder über den Betrieb und
-
-| d. | erwerben vor allem langlebige Maschinen, Fahrzeuge und Geräte; | seine Auswirkungen nicht ordentlich berichtet (§ 27); |
-|---|---|---|
-| e. | ziehen Produkte aus wiederverwertbaren und wiederverwerteten Stoffen vor; | k. | wer Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfall- |
-
-anlage zuführt (§ 28); f. vermeiden unnötige Abfälle. l. wer Böden wiederholt oder in schwerwiegender Weise schädigt (§ 33);
-
-<sup>2</sup> Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten m. wer die vorgeschriebenen Bodenuntersuchungen nicht durchführt (§ 34); diese soweit möglich auf die gleichen Grundsätze.
-
-Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.
-
-78 - 1.1.2007 17 18
-
-| n. | wer flächenweise Ernterückstände auf landwirtschaftlichen Nutzflächen | b. | das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung |
-|---|---|---|---|
-| abbrennt und wer Hecken, Feldgehölze oder Böschungen abbrennt (§ 35); | von Abfällen (Abfallgesetz). |
-| o. | wer gegen die Bestimmungen über die Untersuchung, Meldung und Be- |
-
-handlung von verunreinigtem Aushub verstösst (§ 36);
-
-p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
-
-## I. Schlussbestimmungen
-
-<sup>2</sup> Die Richterin oder der Richter ist an den gesetzlichen Bussenrahmen nicht gebunden, wenn Gewinnsucht im Spiel ist. Fahrlässige Übertretungen werden mit
-
-### § 56 Übergangsbestimmungen <a id="art-56"></a>
-
-Busse bis zu 10'000 Franken bestraft.<sup>1</sup> Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes
-
-<sup>3</sup> Versuch und Gehilfenschaft sind strafbar. Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
-
-<sup>4</sup> <sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
-
-### 2
-
-#### § 57 Inkrafttreten <a id="art-57"></a>
 
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des Bun-
 
-<sup>3</sup>
+<sup>2</sup> desgesetzes vom 7. Oktober 1983 über den Umweltschutz der Genehmigung
 
-| H. | Änderung und Aufhebung bisherigen Rechts | desgesetzes vom 7. Oktober 1983 über den Umweltschutz der Genehmigung |
-|---|---|---|
+## H. Änderung und Aufhebung bisherigen Rechts
 
-unterliegen.<sup>4</sup>
+unterliegen.<sup>3</sup>
 
-#### § 52 Änderung des Steuer- und Finanzgesetzes <a id="art-52"></a>
+### § 52 Änderung des Steuer- und Finanzgesetzes <a id="art-52"></a>
 
 <sup>3</sup> Das Gesetz vom 7. Februar 1974 über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...<sup>4</sup>
 
 <sup>5</sup>
 
-#### § 53 Änderung des Baugesetzes <a id="art-53"></a>
+### § 53 Änderung des Baugesetzes <a id="art-53"></a>
 
 <sup>6</sup> <sup>7</sup> Das Baugesetz vom 15. Juni 1967 wird wie folgt geändert: ...
 
-#### § 54 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz <a id="art-54"></a>
+### § 54 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz <a id="art-54"></a>
 
-Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2.
+<sup>8</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...<sup>9</sup>
 
-<sup>8</sup>
-
-September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...<sup>9</sup>
-
-#### § 55 Aufhebung bisherigen Rechts <a id="art-55"></a>
+### § 55 Aufhebung bisherigen Rechts <a id="art-55"></a>
 
 Es werden aufgehoben:
 
-<sup>10</sup> a. das Gesetz vom 5. März 1973 über die Lufthygiene,
+a. das Gesetz vom 5. März 1973 über die Lufthygiene,
+
+<sup>10</sup>
+
+b. das Gesetz vom 5. Dezember 1974 über die Verwertung und Beseitigung
+
+<sup>11</sup>
+
+von Abfällen (Abfallgesetz).
+
+## I. Schlussbestimmungen
+
+### § 56 Übergangsbestimmungen <a id="art-56"></a>
 
 <sup>1</sup> <sup>Fassung vom 21. April 2005 (GS 35.1088), in Kraft seit 1. Januar 2007.</sup>
 
@@ -610,10 +593,13 @@ Es werden aufgehoben:
 
 <sup>6</sup> <sup>GS 23.607, SGS 400</sup>
 
-| 7 | GS 30.803 | 1 | GS 25.771, SGS 784 |
-|---|---|---|---|
-| 8 | GS 19.363, SGS 515 B | 2 | Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt. |
-| GS 30.803 | SR 814.01 |
-| 10 GS 25.127, SGS 786 | Vom Bundesrat am 24. Oktober 1991 genehmigt. |
+<sup>7</sup> <sup>GS 30.803</sup>
 
-78 - 1.1.2007
+<sup>8</sup> <sup>GS 19.363, SGS 515 B</sup>
+
+| 9 | GS 30.803 | 1 | Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt. |
+|---|---|---|---|
+| 10 GS 25.127, SGS 786 | SR 814.01 |
+| 11 GS 25.771, SGS 784 | Vom Bundesrat am 24. Oktober 1991 genehmigt. |
+
+79 - 1.9.2007
