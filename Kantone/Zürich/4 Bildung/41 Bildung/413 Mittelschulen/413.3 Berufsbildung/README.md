@@ -8,7 +8,7 @@
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
-| [413.30](413.30%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20der%20Berufsschulen.md) | Gesetz über die Trägerschaft der Berufsschulen |  | 1999-07-01 | 1999-07-01 |
+| [413.30](413.30%20Gesetz%20%C3%BCber%20die%20Tr%C3%A4gerschaft%20der%20Berufsschulen.md) | Gesetz über die Trägerschaft der Berufsschulen |  | 1999-07-01 | 2007-05-01 |
 | [413.301](413.301%20Verordnung%20%C3%BCber%20Staatsbeitr%C3%A4ge%20an%20die%20Berufsbildung.md) | Verordnung über Staatsbeiträge an die Berufsbildung |  | 1999-10-01 | 1999-10-01 |
 | [413.305](413.305%20Verordnung%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Lehrer%20an%20Berufsschulen%20%28Berufsschullehrerverordnung%29.md) | Verordnung über das Dienstverhältnis der Lehrer an Berufsschulen | Berufsschullehrerverordnung | 1997-09-01 | 1997-09-01 |
 | [413.31](413.31%20Einf%C3%BChrungsgesetz%20zum%20Bundesgesetz%20%C3%BCber%20die%20Berufsbildung%20%28EG%20zum%20Berufsbildungsgesetz%29.md) | Einführungsgesetz zum Bundesgesetz über die Berufsbildung | EG zum Berufsbildungsgesetz | 2005-05-01 | 2005-05-01 |
