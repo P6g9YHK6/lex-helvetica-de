@@ -20,4 +20,4 @@
 | [422.610](422.610%20Dekret%20%C3%BCber%20die%20land-%20und%20hauswirtschaftliche%20Berufsbildung%20und%20Beratung.md) | Dekret über die land- und hauswirtschaftliche Berufsbildung und Beratung |  | 2003-03-01 | 2006-08-01 |
 | [422.612](422.612%20Verordnung%20%C3%BCber%20die%20land-%20und%20hauswirtschaftliche%20Berufsbildung.md) | Verordnung über die land- und hauswirtschaftliche Berufsbildung |  | 2004-01-01 | 2004-01-01 |
 | [422.710](422.710%20Dekret%20%C3%BCber%20die%20Organisation%20der%20Schweizerischen%20Bauschule%20Aarau%20%28SBA%29.md) | Dekret über die Organisation der Schweizerischen Bauschule Aarau (SBA) |  | 2005-01-01 | 2005-01-01 |
-| [422.711](422.711%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Bauschule%20Aarau%20%28SBA%29.md) | Verordnung über die Schweizerische Bauschule Aarau (SBA) |  | 2005-01-01 | 2005-01-01 |
+| [422.711](422.711%20Verordnung%20%C3%BCber%20die%20Schweizerische%20Bauschule%20Aarau%20%28SBA%29.md) | Verordnung über die Schweizerische Bauschule Aarau (SBA) |  | 2005-01-01 | 2007-05-01 |
