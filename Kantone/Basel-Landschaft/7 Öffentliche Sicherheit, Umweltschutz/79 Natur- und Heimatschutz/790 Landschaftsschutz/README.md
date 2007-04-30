@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 64](https://img.shields.io/badge/Erlasse-64-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [790.401](790.401%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Hefleten%2C%20Zunzgen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Hefleten, Zunzgen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-20 | 1977-09-20 |
 | [790.402](790.402%20Regierungsratsverordnung%20%C3%BCber%20die%20Aufnahme%20des%20Feuchtbiotopes%20Eimatt%2C%20R%C3%BCmlingen%2C%20in%20das%20Inventar%E2%80%A6.md) | Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Eimatt, Rümlingen, in das Inventar der geschützten Naturdenkmäler |  | 1977-09-26 | 1977-09-26 |
 | [790.404](790.404%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABAndil%C2%BB%2C%20Liesberg.md) | Verordnung über das Naturschutzgebiet «Andil», Liesberg |  | 2007-01-01 | 2007-01-01 |
+| [790.405](790.405%20Verordnung%20%C3%BCber%20das%20Naturschutzgebiet%20%C2%ABChilpen%C2%BB%2C%20Diegten.md) | Verordnung über das Naturschutzgebiet «Chilpen», Diegten |  | 2007-05-01 | 2007-05-01 |
 | [790.406](790.406%20Regierungsratsverordnung%20%C3%BCber%20den%20Naturschutzweiher%20Brunnmatt%20in%20Bubendorf.md) | Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf |  | 1979-09-18 | 1979-09-18 |
 | [790.407](790.407%20Regierungsratsverordnung%20%C3%BCber%209%20Naturschutzgebiete%20in%20Bretzwil.md) | Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil |  | 1998-08-01 | 1998-08-01 |
 | [790.408](790.408%20Regierungsratsverordnung%20%C3%BCber%202%20Naturschutzgebiete%20in%20Buus.md) | Regierungsratsverordnung über 2 Naturschutzgebiete in Buus |  | 1980-04-01 | 1980-04-01 |
