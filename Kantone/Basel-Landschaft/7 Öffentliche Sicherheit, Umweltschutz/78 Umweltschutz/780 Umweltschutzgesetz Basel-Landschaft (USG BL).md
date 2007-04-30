@@ -4,7 +4,7 @@ nr: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 short: "USG BL"
 link: "https://bl.clex.ch/app/de/texts_of_law/780"
-version_date: "2007-01-01"
+version_date: "2007-05-01"
 type: "Gesetz"
 adopted: "1991-02-27"
 in_force_since: "2004-01-01"
@@ -505,13 +505,9 @@ b. die Verfügung in einem Verfahren erlassen wurde, das der Publikationspflicht
 
 c. die Umweltschutzorganisation schon in erster Instanz am Verfahren mitgewirkt hat.
 
-### § 47 Expertenkommission für Umwelttechnik <a id="art-47"></a>
+### § 47[^art_47-1] <a id="art-47"></a>
 
-<sup>1</sup> Hängt der Entscheid in einem Beschwerdeverfahren von der Beurteilung umwelttechnischer Fragen ab, so können die kantonalen Beschwerdeinstanzen von sich aus oder auf Antrag einer Partei die Stellungnahme einer Expertenkommission einholen.
-
-<sup>2</sup> Die Expertenkommission besteht aus höchstens fünf Mitgliedern, die spezielle Kenntnisse auf dem Gebiet der Umweltschutztechnik haben und nicht der kantonalen Verwaltung angehören.
-
-<sup>3</sup> Der Regierungsrat wählt die Mitglieder der Expertenkommission und regelt deren Organisation.
+[^art_47-1]: Aufgehoben am 13. Dezember 2006 (GS 36.89), mit Wirkung ab 1. Mai 2007.
 
 ### § 48 Aufgaben der Gemeinden <a id="art-48"></a>
 
@@ -543,7 +539,7 @@ e. ziehen Produkte aus wiederverwertbaren und wiederverwerteten Stoffen vor;
 
 f. vermeiden unnötige Abfälle.
 
-<sup>2</sup> Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten diese soweit möglich auf die gleichen Grundsätze. 16
+<sup>2</sup> Behörden, die Privaten Aufträge erteilen oder Beiträge gewähren, verpflichten diese soweit möglich auf die gleichen Grundsätze.
 
 ### § 50 Berichterstattung der Regierung <a id="art-50"></a>
 
@@ -553,7 +549,7 @@ a. den Stand der Umweltbelastung im Kanton,
 
 b. die Probleme des Umweltschutzes im Kanton,
 
-c. die getroffenen und die beabsichtigten Massnahmen zur Verminderung der Umweltbelastung,
+c. die getroffenen und die beabsichtigten Massnahmen zur Verminderung der Umweltbelastung, 16
 
 d. die Ergebnisse der getroffenen Massnahmen,
 
@@ -589,7 +585,7 @@ k. wer Abfälle nicht der von der kantonalen Behörde zugewiesenen Abfallanlage 
 
 l. wer Böden wiederholt oder in schwerwiegender Weise schädigt (§ 33);
 
-m. wer die vorgeschriebenen Bodenuntersuchungen nicht durchführt (§ 34); 17
+m. wer die vorgeschriebenen Bodenuntersuchungen nicht durchführt (§ 34);
 
 n. wer flächenweise Ernterückstände auf landwirtschaftlichen Nutzflächen abbrennt und wer Hecken, Feldgehölze oder Böschungen abbrennt (§ 35);
 
@@ -597,7 +593,9 @@ o. wer gegen die Bestimmungen über die Untersuchung, Meldung und Behandlung von
 
 p. wer vorschriftswidrig Auftaumittel verwendet (§ 38).
 
-<sup>2</sup> Die Richterin oder der Richter ist an den gesetzlichen Bussenrahmen nicht gebunden, wenn Gewinnsucht im Spiel ist. Fahrlässige Übertretungen werden mit Busse bis zu 10'000 Franken bestraft.[^art_51-2]
+<sup>2</sup> Die Richterin oder der Richter ist an den gesetzlichen Bussenrahmen nicht gebunden, wenn Gewinnsucht im Spiel ist. Fahrlässige Übertretungen werden mit 17
+
+Busse bis zu 10'000 Franken bestraft.[^art_51-2]
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
@@ -626,11 +624,7 @@ Das Baugesetz vom 15. Juni 1967[^art_53-2] wird wie folgt geändert: ...[^art_53
 
 ### § 54 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz <a id="art-54"></a>
 
-Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2.
-
-<sup>8</sup>
-
-September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
+<sup>8</sup> Das Gesetz vom 24. Januar 1946 über die Ergänzung des Gesetzes vom 2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...[^art_54-1]
 
 [^art_54-1]: GS 30.803
 
@@ -638,19 +632,22 @@ September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wi
 
 Es werden aufgehoben:
 
-a. das Gesetz vom 5. März 1973[^art_55-1] über die Lufthygiene, 18
+a. das Gesetz vom 5. März 1973[^art_55-1] über die Lufthygiene,
 
-b. das Gesetz vom 5. Dezember 1974<sup>11</sup> über die Verwertung und Beseitigung von Abfällen (Abfallgesetz).
+b. das Gesetz vom 5. Dezember 1974[^art_55-2] über die Verwertung und Beseitigung von Abfällen (Abfallgesetz).
 
 [^art_55-1]: GS 25.127, SGS 786
+[^art_55-2]: GS 25.771, SGS 784
 
 ## I. Schlussbestimmungen
 
 ### § 56 Übergangsbestimmungen <a id="art-56"></a>
 
+18
+
 Die Gemeinden müssen innert zwei Jahren nach Inkrafttreten dieses Gesetzes Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
 
-### 2
+### 1
 
 #### § 57 Inkrafttreten <a id="art-57"></a>
 
@@ -663,6 +660,4 @@ Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes , nachdem der Bunde
 
 <sup>8</sup> GS 19.363, SGS 515 B
 
-<sup>1</sup> GS 25.771, SGS 784
-
-<sup>2</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+<sup>1</sup> Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
