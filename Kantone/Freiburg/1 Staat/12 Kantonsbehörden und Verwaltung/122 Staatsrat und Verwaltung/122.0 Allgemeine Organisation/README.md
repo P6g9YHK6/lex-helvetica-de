@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
+![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
 
 ## Erlasse
 
@@ -19,3 +19,4 @@
 | [122.0.52](122.0.52%20Verordnung%20%C3%BCber%20die%20Websites%20des%20Staates.md) | Verordnung über die Websites des Staates |  | 2005-07-01 | 2005-07-01 |
 | [122.0.61](122.0.61%20Reglement%20%C3%BCber%20die%20Organisation%20und%20die%20Arbeitsweise%20der%20Kommissionen%20des%20Staates%20%28KomR%29.md) | Reglement über die Organisation und die Arbeitsweise der Kommissionen des Staates | KomR | 2006-01-01 | 2006-01-01 ([FR 2005_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2271/pdf_file)) |
 | [122.0.62](122.0.62%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Kommissionen%20der%20Staatsverwaltung.md) | Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung |  | 2006-05-12 | 2006-05-12 |
+| [122.0.81](122.0.81%20Verordnung%20%C3%BCber%20die%20Sicherheit%20und%20den%20Gesundheitsschutz%20am%20Arbeitsplatz%20in%20der%20Kantonsverwaltung.md) | Verordnung über die Sicherheit und den Gesundheitsschutz am Arbeitsplatz in der Kantonsverwaltung |  | 2007-05-01 | 2007-05-01 ([FR 2007_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/925/pdf_file)) |
