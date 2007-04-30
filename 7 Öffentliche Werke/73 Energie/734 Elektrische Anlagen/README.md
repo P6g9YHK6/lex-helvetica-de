@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -15,6 +15,7 @@
 | [734.26](734.26%20Verordnung%20%C3%BCber%20elektrische%20Niederspannungserzeugnisse%20%28NEV%29.md) | Verordnung vom 9. April 1997 über elektrische Niederspannungserzeugnisse (NEV) | NEV | 1997-05-01 | 2000-03-01 ([AS 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
 | [734.27](734.27%20Verordnung%20%C3%BCber%20elektrische%20Niederspannungsinstallationen%20%28Niederspannungs-Installationsverordnung%E2%80%A6.md) | Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV) | NIV | 2002-01-01 | 2002-01-01 ([AS 2002 128](https://fedlex.data.admin.ch/eli/oc/2002/22)) |
 | [734.272.3](734.272.3%20Verordnung%20des%20UVEK%20%C3%BCber%20elektrische%20Niederspannungsinstallationen.md) | Verordnung des UVEK vom 15. Mai 2002 über elektrische Niederspannungsinstallationen |  | 2002-06-01 | 2002-06-01 ([AS 2002 1367](https://fedlex.data.admin.ch/eli/oc/2002/207)) |
+| [734.31](734.31%20Verordnung%20%C3%BCber%20elektrische%20Leitungen%20%28Leitungsverordnung%2C%20LeV%29.md) | Verordnung vom 30. März 1994 über elektrische Leitungen (Leitungsverordnung, LeV) | LeV | 1994-06-01 | 2007-05-01 ([AS 2007 1823](https://fedlex.data.admin.ch/eli/oc/2007/266)) |
 | [734.42](734.42%20Verordnung%20%C3%BCber%20elektrische%20Anlagen%20von%20Bahnen%20%28VEAB%29.md) | Verordnung vom 5. Dezember 1994 über elektrische Anlagen von Bahnen (VEAB) | VEAB | 1995-01-01 | 2000-03-01 ([AS 2000 741](https://fedlex.data.admin.ch/eli/oc/2000/124)) |
 | [734.5](734.5%20Verordnung%20%C3%BCber%20die%20elektromagnetische%20Vertr%C3%A4glichkeit%20%28VEMV%29.md) | Verordnung vom 9. April 1997 über die elektromagnetische Verträglichkeit (VEMV) | VEMV | 1997-05-01 | 2001-01-01 ([AS 2000 3012](https://fedlex.data.admin.ch/eli/oc/2000/546)) |
 | [734.6](734.6%20Verordnung%20%C3%BCber%20Ger%C3%A4te%20und%20Schutzsysteme%20zur%20Verwendung%20in%20explosionsgef%C3%A4hrdeten%20Bereichen%20%28VGSEB%29.md) | Verordnung vom 2. März 1998 über Geräte und Schutzsysteme zur Verwendung in explosionsgefährdeten Bereichen (VGSEB) | VGSEB | 1998-04-01 | 2000-03-01 ([AS 2000 762](https://fedlex.data.admin.ch/eli/oc/2000/127)) |
