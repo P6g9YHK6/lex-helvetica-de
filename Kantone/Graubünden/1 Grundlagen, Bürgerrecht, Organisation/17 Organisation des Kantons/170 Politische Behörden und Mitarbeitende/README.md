@@ -9,7 +9,7 @@
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
 | [170.010](170.010%20Gesetz%20%C3%BCber%20die%20Unvereinbarkeit%20von%20%C3%84mtern%20im%20Kanton%20Graub%C3%BCnden%20%28Unvereinbarkeitsgesetz%29.md) | Gesetz über die Unvereinbarkeit von Ämtern im Kanton Graubünden | Unvereinbarkeitsgesetz | 2000-03-12 | 2007-01-01 |
-| [170.050](170.050%20Gesetz%20%C3%BCber%20die%20Verantwortlichkeit%20der%20Beh%C3%B6rden%20und%20Beamten%20und%20die%20Haftung%20der%20%C3%B6ffentlich%E2%80%A6%20%28SHG%29.md) | Gesetz über die Verantwortlichkeit der Behörden und Beamten und die Haftung der öffentlich- rechtlichen Körperschaften | SHG | 2005-05-01 | 2005-05-01 |
+| [170.050](170.050%20Gesetz%20%C3%BCber%20die%20Staatshaftung%20%28SHG%29.md) | Gesetz über die Staatshaftung | SHG | 2005-05-01 | 2007-05-01 |
 | [170.100](170.100%20Gesetz%20%C3%BCber%20den%20Grossen%20Rat%20%28Grossratsgesetz%3B%20GRG%29.md) | Gesetz über den Grossen Rat | Grossratsgesetz; GRG | 2006-06-01 | 2007-01-01 |
 | [170.140](170.140%20Gesch%C3%A4ftsordnung%20des%20Grossen%20Rates%20%28GGO%29.md) | Geschäftsordnung des Grossen Rates | GGO | 2006-06-01 | 2007-01-01 |
 | [170.300](170.300%20Regierungs-%20und%20Verwaltungsorganisationsgesetz%20%28RVOG%29.md) | Regierungs- und Verwaltungsorganisationsgesetz | RVOG | 2007-01-01 | 2007-01-01 |
