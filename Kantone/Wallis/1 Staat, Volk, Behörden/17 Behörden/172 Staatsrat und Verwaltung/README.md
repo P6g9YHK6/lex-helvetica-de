@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 23](https://img.shields.io/badge/Erlasse-23-A3261F)
+![Erlasse: 24](https://img.shields.io/badge/Erlasse-24-A3261F)
 
 ## Erlasse
 
@@ -22,6 +22,7 @@
 | [172.211](172.211%20Reglement%20%C3%BCber%20die%20Arbeitszeit%20in%20der%20kantonalen%20Verwaltung%20%28RAZ%29.md) | Reglement über die Arbeitszeit in der kantonalen Verwaltung | RAZ | 2002-01-01 | 2007-01-01 |
 | [172.214](172.214%20Reglement%20%C3%BCber%20das%20Dienstverh%C3%A4ltnis%20der%20Hilfsangestellten%20und%20der%20Angestellten%20mit%20unbefristetem%E2%80%A6.md) | Reglement über das Dienstverhältnis der Hilfsangestellten und der Angestellten mit unbefristetem Dienstverhältnis |  | 2005-08-01 | 2005-08-01 |
 | [172.216](172.216%20Reglement%20betreffend%20die%20Personen%20in%20der%20beruflichen%20Grundbildung%20der%20Kantonsverwaltung.md) | Reglement betreffend die Personen in der beruflichen Grundbildung der Kantonsverwaltung |  | 1982-05-19 | 1982-05-19 |
+| [172.218](172.218%20Reglement%20zur%20Festlegung%20der%20Entsch%C3%A4digungen%20und%20Honorare%20im%20Bereich%20Landwirtschaft%20%28REHBL%29.md) | Reglement zur Festlegung der Entschädigungen und Honorare im Bereich Landwirtschaft | REHBL | 2007-05-01 | 2007-05-01 |
 | [172.4](172.4%20Gesetz%20betreffend%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis.md) | Gesetz betreffend die Besoldung der Angestellten des Staates Wallis |  | 1999-01-01 | 2007-01-01 |
 | [172.410](172.410%20Verordnung%20%C3%BCber%20die%20Besoldung%20der%20Angestellten%20des%20Staates%20Wallis%20%28VBes%29.md) | Verordnung über die Besoldung der Angestellten des Staates Wallis | VBes | 2005-08-01 | 2007-01-01 |
 | [172.415](172.415%20Ausf%C3%BChrungsreglement%20betreffend%20die%20Einf%C3%BChrung%20und%20Anwendung%20des%20dreizehnten%20Monatslohnes.md) | Ausführungsreglement betreffend die Einführung und Anwendung des dreizehnten Monatslohnes |  | 1990-01-01 | 1990-01-01 |
