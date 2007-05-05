@@ -4,7 +4,7 @@ nr: "III A/2"
 title: "Gesetz über die Gerichtsorganisation des Kantons Glarus"
 short: "GOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.2"
-version_date: "2006-05-07"
+version_date: "2007-05-06"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2003-05-04"
@@ -599,7 +599,7 @@ Kanton Glarus
 
 ### 1 Der Staatsanwalt vertritt in den vom Gesetz vorgesehenen Fällen die Anklage vor Gericht und erfüllt die weiteren Aufgaben, welche ihm durch die Strafprozessordnung[^1_der_staatsanwalt_vertritt_in_den_vom_g-1] übertragen sind.
 
-[^1_der_staatsanwalt_vertritt_in_den_vom_g-1]: GS III F/1 7.5.2006–30/31
+[^1_der_staatsanwalt_vertritt_in_den_vom_g-1]: GS III F/1 1.7.2007–32
 
 ### 2 Er steht unter der Aufsicht der Strafkammer des Kantonsgerichtes, welche in Ausstands- und Verhinderungsfällen auch die Stellvertretung bezeichnet. In besonderen Fällen können für die Stellvertretung nicht stimmberechtigte Personen beigezogen werden.
 
@@ -623,21 +623,15 @@ Kanton Glarus
 
 ### Jugendanwaltschaft
 
-#### Art. 62* <a id="art-62"></a>
+#### Art. 62* Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie beurteilt zudem in erster Instanz die strafbaren Handlungen von Jugendlichen. <a id="art-62"></a>
 
-### 1 Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie beurteilt zudem in erster Instanz die strafbaren Handlungen von Kindern und Jugendlichen.
+### Strafgerichtskommission des Kantonsgerichtes
 
-### 2 In Ausstands- und Verhinderungsfällen sorgt der Regierungsrat für eine geeignete Stellvertretung der Jugendanwaltschaft.
+#### Art. 63* Die Strafgerichtskommission beurteilt Appellationen gegen Entscheide der Jugendanwaltschaft. <a id="art-63"></a>
 
-### 3 Die kantonale Verwaltung stellt der Jugendanwaltschaft die notwendige Infrastruktur zur Verfügung.
+### Aufsicht
 
-#### Strafgerichtskommission des Kantonsgerichtes
-
-##### Art. 63* Die Strafgerichtskommission beurteilt Appellationen gegen Entscheide der Jugendanwaltschaft. <a id="art-63"></a>
-
-#### Aufsicht
-
-##### Art. 64* Die Geschäftsführung der Jugendanwaltschaft untersteht der Aufsicht des Regierungsrates. <a id="art-64"></a>
+#### Art. 64* Die Geschäftsführung der Jugendanwaltschaft untersteht der Aufsicht des Regierungsrates. <a id="art-64"></a>
 
 ## O. Rechtsanwälte
 
@@ -743,7 +737,7 @@ Kanton Glarus
 
 ### 2. Mai 1965 über die Gebühren bleiben bis zur Neuordnung insoweit in Kraft, als sie nicht in Widerspruch zu diesem Gesetz stehen.[^2_mai_1965_über_die_gebühren_bleiben_bis-1]
 
-[^2_mai_1965_über_die_gebühren_bleiben_bis-1]: Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den 1. März 1992 7.5. 2006–30/31
+[^2_mai_1965_über_die_gebühren_bleiben_bis-1]: Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den 1. März 1992 1.7.2007–32
 
 ### 3 Im Übrigen wird das Gerichtsorganisationsgesetz vom 2. Mai
 
@@ -793,7 +787,7 @@ LG 4. Mai 2003 (SBE 8. Bd. Heft 8 S. 424)
 
 ### Art. 3 Abs. 1 und 3, 15, 16 Abs. 1 Bst. c und 2 (+), <a id="art-3-3"></a>
 
-24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, 62, 63, 64 in Kraft ab sofort (Änderung Strafprozessordnung)
+24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, (62), 63, 64 in Kraft ab sofort (Änderung Strafprozessordnung)
 
 LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 123)
 
@@ -801,8 +795,14 @@ LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 123)
 
 Abs. 2, 3, 4 (n) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
 
-LG 7. Mai 2006 (SBE 9. Bd. Heft 6 S. 000)
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 23)
 
 ### Art. 12 Abs. 2 Bst. a, 14 Abs. 2, 52 Abs. 1 in Kraft ab <a id="art-12-2"></a>
 
 sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 260)
+
+### Art. 62 in Kraft ab sofort (Ersatz dringlicher B LR <a id="art-62-2"></a>
+
+vom 24. Januar 2007)
