@@ -4,7 +4,7 @@ nr: "III A/2"
 title: "Gerichtsorganisationsgesetz"
 short: "GOG"
 link: "https://gesetze.gl.ch/app/de/texts_of_law/III-A.2"
-version_date: "2006-05-07"
+version_date: "2007-05-06"
 type: "Gesetz"
 adopted: "2021-09-05"
 in_force_since: "2003-05-04"
@@ -355,7 +355,7 @@ Kanton Glarus
 
 #### Art. 59* 1 Der Staatsanwalt vertritt in den vom Gesetz vorgesehenen Fällen die Anklage vor Gericht und erfüllt die weiteren Aufgaben, welche ihm durch die Strafprozessordnung[^art_59-1] übertragen sind. <a id="art-59"></a>
 
-[^art_59-1]: GS III F/1 7.5.2006–30/31
+[^art_59-1]: GS III F/1 1.7.2007–32
 
 ## 2 Er steht unter der Aufsicht der Strafkammer des Kantonsgerichtes, welche in Ausstands- und Verhinderungsfällen auch die Stellvertretung bezeichnet. In besonderen Fällen können für die Stellvertretung nicht stimmberechtigte Personen beigezogen werden.
 
@@ -375,7 +375,7 @@ Kanton Glarus
 
 ### Jugendanwaltschaft
 
-#### Art. 62* 1 Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie beurteilt zudem in erster Instanz die strafbaren Handlungen von Kindern und Jugendlichen. 2 In Ausstands- und Verhinderungsfällen sorgt der Regierungsrat für eine geeignete Stellvertretung der Jugendanwaltschaft. 3 Die kantonale Verwaltung stellt der Jugendanwaltschaft die notwendige Infrastruktur zur Verfügung. <a id="art-62"></a>
+#### Art. 62* Der Jugendanwaltschaft obliegt die Strafuntersuchung. Sie beurteilt zudem in erster Instanz die strafbaren Handlungen von Jugendlichen. <a id="art-62"></a>
 
 ### Strafgerichtskommission des Kantonsgerichtes
 
@@ -449,7 +449,7 @@ Kanton Glarus
 
 #### Art. 80 1 Durch dieses Gesetz werden die widersprechenden Bestimmungen früherer Erlasse aufgehoben, insbesondere sämtliche Vorschriften über das Augenscheingericht sowie über das augenscheingerichtliche Verfahren. 2 Die Bestimmungen des Gerichtsorganisationsgesetzes vom 2. Mai 1965 über die Gebühren bleiben bis zur Neuordnung insoweit in Kraft, als sie nicht in Widerspruch zu diesem Gesetz stehen.[^art_80-1] <a id="art-80"></a>
 
-[^art_80-1]: Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den 1. März 1992 7.5. 2006–30/31
+[^art_80-1]: Gebühren geregelt in: V vom 12. Februar 1992 über die amtlichen Kosten im Zivil- und Strafprozess; GS III A/5, in Kraft getreten auf den 1. März 1992 1.7.2007–32
 
 ## 3 Im Übrigen wird das Gerichtsorganisationsgesetz vom 2. Mai 1965 aufgehoben.
 
@@ -487,7 +487,7 @@ LG 4. Mai 2003 (SBE 8. Bd. Heft 8 S. 424)
 
 ### Art. 3 Abs. 1 und 3, 15, 16 Abs. 1 Bst. c und 2 (+), <a id="art-3"></a>
 
-24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, 62, 63, 64 in Kraft ab sofort (Änderung Strafprozessordnung)
+24 Abs. 2 (+), 39 Abs. 2, Titel N., Art. 61, (62), 63, 64 in Kraft ab sofort (Änderung Strafprozessordnung)
 
 LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 123)
 
@@ -495,8 +495,14 @@ LG 2. Mai 2004 (SBE 9. Bd. Heft 2 S. 123)
 
 Abs. 2, 3, 4 (n) und 5 (n), Titel M., Art. 59 Abs. 2, 60 in Kraft ab LG 2006 (Regierungs- und Verwaltungsorganisationsgesetz, GS II A/3/2, Art. 33 Bst. b)
 
-LG 7. Mai 2006 (SBE 9. Bd. Heft 6 S. 000)
+LG 7. Mai 2006 (SBE 10. Bd. Heft 1 S. 23)
 
 ### Art. 12 Abs. 2 Bst. a, 14 Abs. 2, 52 Abs. 1 in Kraft ab <a id="art-12"></a>
 
 sofort (RVO)
+
+LG 6. Mai 2007 (SBE 10. Bd. Heft 4 S. 260)
+
+### Art. 62 in Kraft ab sofort (Ersatz dringlicher B LR <a id="art-62"></a>
+
+vom 24. Januar 2007)
