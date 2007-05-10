@@ -2,12 +2,13 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 4](https://img.shields.io/badge/Erlasse-4-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
 | SR | Titel | Abkürzung | In Kraft seit | Letzte Änderung |
 |---|---|---|---|---|
+| [3.2101](3.2101%20Rahmenvereinbarung%20f%C3%BCr%20die%20interkantonale%20Zusammenarbeit%20mit%20Lastenausgleich%20%28Rahmenvereinbarung%2C%20IRV%29.md) | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | Rahmenvereinbarung, IRV | 2007-05-11 | 2007-05-11 |
 | [3.2111](3.2111%20Verordnung%20%C3%BCber%20den%20Finanzhaushalt%20des%20Kantons%20Uri%20%28FHV%29.md) | Verordnung über den Finanzhaushalt des Kantons Uri | FHV | 2005-08-01 | 2005-08-01 |
 | [3.2131](3.2131%20Gesetz%20%C3%BCber%20den%20Finanzausgleich%20%28FAG%29.md) | Gesetz über den Finanzausgleich | FAG | 1996-01-01 | 1996-01-01 |
 | [3.2134](3.2134%20Verordnung%20%C3%BCber%20den%20Finanzausgleich%20%28FAV%29.md) | Verordnung über den Finanzausgleich | FAV | 2002-08-01 | 2002-08-01 |
