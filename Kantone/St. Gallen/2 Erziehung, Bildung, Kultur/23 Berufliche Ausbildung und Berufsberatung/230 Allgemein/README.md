@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 9](https://img.shields.io/badge/Erlasse-9-A3261F)
+![Erlasse: 10](https://img.shields.io/badge/Erlasse-10-A3261F)
 
 ## Erlasse
 
@@ -16,4 +16,5 @@
 | [230.313](230.313%20Reglement%20%C3%BCber%20die%20Erg%C3%A4nzungspr%C3%BCfung%20f%C3%BCr%20die%20Zulassung%20von%20Inhaberinnen%20und%20Inhabern%20eines%E2%80%A6.md) | Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen |  | 2004-04-01 | 2004-04-01 |
 | [230.327](230.327%20Reglement%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Zusatzausbildungen%20f%C3%BCr%20den%20Lehrberuf.md) | Reglement über die Anerkennung der Abschlüsse von Zusatzausbildungen für den Lehrberuf |  | 2007-03-01 | 2007-03-01 |
 | [230.328](230.328%20Richtlinien%20f%C3%BCr%20Weiterbildungsmaster%20%28MAS%29%20in%20der%20Lehrerinnen-%20und%20Lehrerbildung.md) | Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und Lehrerbildung |  | 2007-03-01 | 2007-03-01 |
+| [230.329](230.329%20Reglement%20%C3%BCber%20die%20Anerkennung%20ausl%C3%A4ndischer%20Ausbildungsabschl%C3%BCsse.md) | Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse |  | 2007-05-11 | 2007-05-11 |
 | [230.330](230.330%20Richtlinien%20f%C3%BCr%20den%20Vollzug%20des%20Reglements%20%C3%BCber%20die%20Anerkennung%20der%20Abschl%C3%BCsse%20von%20Fachmittelschulen.md) | Richtlinien für den Vollzug des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen |  | 2004-01-22 | 2004-01-22 |
