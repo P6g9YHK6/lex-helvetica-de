@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 63](https://img.shields.io/badge/Erlasse-63-A3261F)
+![Erlasse: 62](https://img.shields.io/badge/Erlasse-62-A3261F)
 
 ## Bereiche
 
@@ -39,7 +39,6 @@
 | [439.182.4](439.182.4%20Reglement%20des%20Schweizerischen%20Roten%20Kreuzes%20%28SRK%29%20%C3%BCber%20die%20Anerkennung%20kantonaler%E2%80%A6%20%28RAKA%29.md) | Reglement des Schweizerischen Roten Kreuzes (SRK) über die Anerkennung kantonaler Ausbildungsabschlüsse | RAKA | 1999-07-01 | 1999-07-01 |
 | [439.182.5](439.182.5%20Geb%C3%BChrenverordnung%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%E2%80%A6%20%28GDK%29.md) | Gebührenverordnung der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) | GDK | 2007-01-01 | 2007-01-01 |
 | [439.182.6](439.182.6%20Reglement%20der%20Schweizerischen%20Konferenz%20der%20kantonalen%20Gesundheitsdirektorinnen%20und%20-direktoren%E2%80%A6.md) | Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) für die interkantonale Prüfung von Osteopathinnen und Osteopathen in der Schweiz |  | 2007-01-01 | 2007-01-01 |
-| [439.19](439.19%20Regierungsratsbeschluss%20betreffend%20den%20Beitritt%20zur%20interkantonalen%20Vereinbarung%20%C3%BCber%20die%20Ecole%E2%80%A6%20%28ERP%29.md) | Regierungsratsbeschluss betreffend den Beitritt zur interkantonalen Vereinbarung über die Ecole romande de psychomotricité (ERP) |  | 1995-08-01 | 1995-08-01 |
 | [439.20](439.20%20Grossratsbeschluss%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%20Universit%C3%A4tsvereinbarung.md) | Grossratsbeschluss Beitritt des Kantons Bern zur Interkantonalen Universitätsvereinbarung vom 20. Februar 1997 |  | 1998-01-01 | 1998-01-01 |
 | [439.21](439.21%20Grossratsbeschluss%20%C3%BCber%20den%20Beitritt%20des%20Kantons%20Bern%20zur%20Interkantonalen%E2%80%A6%20%28FHV%29.md) | Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003 | FHV | 2005-09-01 | 2005-09-01 |
 | [439.22](439.22%20Reglement%20%C3%BCber%20die%20Anerkennung%20von%20Hochschuldiplomen%20f%C3%BCr%20Lehrkr%C3%A4fte%20der%20Vorschulstufe%E2%80%A6.md) | Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe |  | 1999-08-01 | 1999-08-01 |
