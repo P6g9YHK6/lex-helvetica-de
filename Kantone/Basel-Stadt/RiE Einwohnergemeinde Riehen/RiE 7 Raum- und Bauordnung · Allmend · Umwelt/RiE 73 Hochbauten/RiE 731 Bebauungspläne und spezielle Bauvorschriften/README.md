@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 20](https://img.shields.io/badge/Erlasse-20-A3261F)
+![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
 
 ## Erlasse
 
@@ -28,3 +28,4 @@
 | [RiE 731.150.161](RiE%20731.150.161%20Bebauungsplan%20161%20-%20Riehen%20B%C3%A4umlihofareal%20%28Gebiet%29-%C3%84ussere%E2%80%A6%20%28BP%20161%29.md) | Bebauungsplan 161: Riehen Bäumlihofareal (Gebiet) / Äussere Baselstrasse / Bäumlihofstrasse / Kleinriehen-Promenade | BP 161 | 2001-11-26 | 2001-11-26 |
 | [RiE 731.150.163](RiE%20731.150.163%20Bebauungsplan%20163%20-%20Riehen%20%C2%ABHupfer-Areal%C2%BB-R%C3%BCchligweg%20%28BP%20163%29.md) | Bebauungsplan 163: Riehen «Hupfer-Areal» / Rüchligweg | BP 163 | 2002-05-27 | 2002-05-27 |
 | [RiE 731.150.166](RiE%20731.150.166%20Bebauungsplan%20166%20-%20Riehen%20Rudolf%20Wackernagel-Strasse%20%28BP%20166%29.md) | Bebauungsplan 166: Riehen Rudolf Wackernagel-Strasse | BP 166 | 2003-05-08 | 2003-05-08 |
+| [RiE 731.150.179](RiE%20731.150.179%20Bebauungsplan%20179%20-%20Riehen%20L%C3%B6rracherstrasse%20Nr.%20153%20-%20163%20%28BP%20179%29.md) | Bebauungsplan 179: Riehen Lörracherstrasse Nr. 153 - 163 | BP 179 | 2007-05-30 | 2007-05-30 |
