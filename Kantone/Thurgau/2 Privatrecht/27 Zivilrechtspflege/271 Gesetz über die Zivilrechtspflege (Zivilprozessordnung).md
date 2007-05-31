@@ -4,7 +4,7 @@ nr: "271"
 title: "Gesetz über die Zivilrechtspflege"
 short: "Zivilprozessordnung"
 link: "https://www.lexfind.ch/fe/de/tol/17945"
-version_date: "2003-01-01"
+version_date: "2007-06-01"
 type: "Gesetz"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -12,37 +12,49 @@ source_format: "pdf"
 
 # Gesetz über die Zivilrechtspflege (Zivilprozessordnung) 
 
-vom 6. Juli 1988<sup>1)</sup>
+vom 6. Juli 1988[^preamble-1]
+
+[^preamble-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 ## Allgemeiner Teil
 
 ### Geltungsbereich
 
-#### § 1<sup>2)</sup> <a id="art-1"></a>
+#### § 1[^art_1-1] <a id="art-1"></a>
 
 Die Bestimmungen dieses Gesetzes gelten für alle zivilrechtlichen Verfahren sowie für Ehrverletzungen, soweit nicht besondere Vorschriften eine Ausnahme begründen.
+
+[^art_1-1]: 2/2007 
 
 ### I. Örtliche Zuständigkeit
 
 #### Grundsatz
 
-##### § 2<sup>3)</sup> <a id="art-2"></a>
+##### § 2[^art_2-1] <a id="art-2"></a>
 
 <sup>1</sup> Die Vorschriften dieses Gesetzes über die örtliche Zuständigkeit haben Geltung, soweit das Bundesrecht nichts anderes vorschreibt.
 
-<sup>2</sup> Das Bundesgesetz über den Gerichtsstand in Zivilsachen (GestG)<sup>4)</sup> gilt auch für die örtliche Zuständigkeit von Streitigkeiten im Bereich des kantonalen Zivilrechts.
+<sup>2</sup> Das Bundesgesetz über den Gerichtsstand in Zivilsachen (GestG)[^art_2-2] gilt auch für die örtliche Zuständigkeit von Streitigkeiten im Bereich des kantonalen Zivilrechts.
+
+[^art_2-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_2-2]: 2/2007 
 
 #### Vorsorgliche Massnahmen des kantonalen Rechts
 
-##### § 2a<sup>3)</sup> <a id="art-2a"></a>
+##### § 2a[^art_2a-1] <a id="art-2a"></a>
 
-Für vorsorgliche Massnahmen des kantonalen Rechts ist der Richter nach Artikel 33 GestG<sup>4)</sup> örtlich zuständig.
+Für vorsorgliche Massnahmen des kantonalen Rechts ist der Richter nach Artikel 33 GestG[^art_2a-2] örtlich zuständig.
 
 1\) Vom Bundesrat gemäss Art. 52 SchlT ZGB und Art. 29 SchKG genehmigt am 22. Dezember 1988, in Kraft gesetzt auf den 1. Januar 1989. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 4) SR 272
 
-2/2004 1
+2/2007 1
 
-### §§ 3 – 15<sup>1)</sup>
+[^art_2a-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_2a-2]: 2/2007 
+
+### §§ 3 – 15[^3_15_1-1]
+
+[^3_15_1-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 #### Wechsel des Wohnsitzes
 
@@ -68,8 +80,6 @@ Eine Partei kann selbständige Prozesse führen, soweit sie handlungsfähig ist 
 
 #### Mängel der Pro-zessfähigkeit und der Vertretung
 
-#### 2/2004
-
 ##### § 19 <a id="art-19"></a>
 
 <sup>1</sup> Der Mangel der Prozessfähigkeit, der gesetzlichen Vertretung sowie der erforderlichen Prozessvollmacht ist in jeder Lage des Rechtsstreites von Amtes wegen zu berücksichtigen. Kann der Mangel beseitigt werden, hat das Gericht die dazu nötigen Verfügungen zu erlassen; an den Mangel darf nur dann eine Rechtsfolge geknüpft werden, wenn er nicht während der vom Gericht anzusetzenden Frist behoben wird. Drohen der prozessunfähigen Partei Nachteile, kann sie oder deren Vertreter unter der Bedingung, dass der Mangel nachträglich beseitigt wird, sofort zur Vornahme der notwendigen Prozesshandlung zugelassen werden.
@@ -77,10 +87,6 @@ Eine Partei kann selbständige Prozesse führen, soweit sie handlungsfähig ist 
 <sup>2</sup> Ein solcher Entscheid kann nicht gesondert weitergezogen werden.
 
 <sup>3</sup> Wird während eines Rechtsstreites das Entmündigungsverfahren gegen eine Partei eingeleitet, hat in der Regel die Einstellung des Prozesses zu erfolgen, bis über die Bevormundung entschieden worden ist.
-
-- 1) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2
 
 #### Notwendige Streitgenossenschaft
 
@@ -116,7 +122,7 @@ Richterliche Vereinigung und Trennung von Prozessen verändern die Zuständigkei
 
 <sup>3</sup> Der Erwerber nimmt den Prozess in der Lage auf, in der er ihn vorfindet.
 
-2/2004 3
+2/2007 3
 
 ### III. Beteiligung Dritter am Rechtsstreit
 
@@ -150,15 +156,11 @@ Richterliche Vereinigung und Trennung von Prozessen verändern die Zuständigkei
 
 #### Streitverkündung
 
-#### 2/2004
-
 ##### § 27 <a id="art-27"></a>
 
 <sup>1</sup> Eine Partei, die für den Fall des Unterliegens im Prozess ein Rückgriffsrecht auf einen Dritten zu haben glaubt oder den Anspruch eines Dritten befürchtet, kann diesem durch Vermittlung des Gerichtspräsidenten bis zur rechtskräftigen Erledigung des Prozesses den Streit verkünden.
 
 <sup>2</sup> Der Dritte (Litisdenunziat) ist zu weiterer Streitverkündung berechtigt.
-
-4
 
 #### Rechtsstellung des Litisdenunziaten
 
@@ -180,9 +182,12 @@ Richterliche Vereinigung und Trennung von Prozessen verändern die Zuständigkei
 
 #### Grundsatz
 
-##### § 30<sup>1)</sup> <a id="art-30"></a>
+##### § 30[^art_30-1] <a id="art-30"></a>
 
-Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Prozessführung oder Verbeiständung im Prozess dem Ehegatten, einem Verwandten der auf- oder absteigenden Linie, Geschwistern, den Schwiegereltern, Schwiegersohn oder Schwiegertochter, Schwager oder Schwägerin sowie einem nach dem Anwaltsgesetz des Bundes (BGFA)<sup>2)</sup> zugelassenen Anwalt übertragen; § 34 Absatz 2 bleibt vorbehalten. Juristische Personen, Einzelfirmen, Kollektiv- und Kommanditgesellschaften können sich ausserdem durch Angestellte vertreten lassen.
+Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Prozessführung oder Verbeiständung im Prozess dem Ehegatten, dem Partner in eingetragener Partnerschaft, einem Verwandten der auf- oder absteigenden Linie, Geschwistern, den Schwiegereltern, Schwiegersohn oder Schwiegertochter, Schwager oder Schwägerin sowie einem nach dem Anwaltsgesetz des Bundes (BGFA)[^art_30-2] zugelassenen Anwalt übertragen; § 34 Absatz 2 bleibt vorbehalten. Juristische Personen, Einzelfirmen, Kollektiv- und Kommanditgesellschaften können sich ausserdem durch Angestellte vertreten lassen.
+
+[^art_30-1]: Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002. 
+[^art_30-2]: SR 935.61
 
 #### Bevollmächtigung
 
@@ -192,9 +197,11 @@ Soweit das Gesetz es nicht ausdrücklich ausschliesst, kann eine Partei die Proz
 
 <sup>2</sup> Kann der Vollmachtgeber nicht schreiben, ist seine Willenserklärung amtlich zu beurkunden oder zu Protokoll zu geben.
 
-1\) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002. 2) SR 935.61
+1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 935.61
 
-2/2004 5 1)<sup>3</sup> Ein nach dem BGFA<sup>2)</sup> zugelassener Anwalt gilt als allgemein Bevollmächtigter der Partei, für die er handelt.
+2/2007 5 1)<sup>3</sup> Ein nach dem BGFA[^art_31-1] zugelassener Anwalt gilt als allgemein Bevollmächtigter der Partei, für die er handelt.
+
+[^art_31-1]: SR 935.61
 
 #### Umfang der Vollmacht
 
@@ -214,28 +221,27 @@ Eine allgemeine Prozessvollmacht berechtigt zu allen im Verfahren notwendigen od
 
 #### Berufsmässige Vertretung
 
-#### 2/2004
-
 ##### § 34 <a id="art-34"></a>
 
-- 1)<sup>1</sup> Die berufsmässige Vertretung und Verbeiständung vor den Gerichten im mündlichen und schriftlichen Verfahren steht in allen Streitigkeiten nur den nach dem BGFA<sup>2)</sup> zugelassenen Anwälten zu.
-- 3)<sup>2</sup> Ausgenommen sind Streitigkeiten nach Artikel 343 Absatz 2 OR<sup>4)</sup> und folgende Fälle des summarischen Verfahrens: Konkursbegehren gemäss Artikel 166, 188 und 190 SchKG<sup>5)</sup>;
-- 1.
-- 2. Arrestbewilligung gemäss Artikel 272 SchKG;
-- 3. Ausweisung von Mietern und Pächtern.
-- 1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
-- 2) SR 935.61
-- 3) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 4) SR 220
-- 5) SR 281.1
+1)<sup>1</sup> Die berufsmässige Vertretung und Verbeiständung vor den Gerichten im mündlichen und schriftlichen Verfahren steht in allen Streitigkeiten nur den nach dem BGFA[^art_34-1] zugelassenen Anwälten zu. 3)<sup>2</sup> Ausgenommen sind Streitigkeiten nach Artikel 343 Absatz 2 OR[^art_34-2] und folgende Fälle des summarischen Verfahrens:
 
-6
+<sup>1.</sup> Konkursbegehren gemäss Artikel 166, 188 und 190 SchKG[^art_34-3];
+
+<sup>2.</sup> Arrestbewilligung gemäss Artikel 272 SchKG;
+
+<sup>3.</sup> Ausweisung von Mietern und Pächtern.
+
+[^art_34-1]: SR 935.61
+[^art_34-2]: SR 220
+[^art_34-3]: SR 281.1
 
 #### Pflicht zum persönlichen Erscheinen
 
-##### § 35<sup>1)</sup> <a id="art-35"></a>
+##### § 35[^art_35-1] <a id="art-35"></a>
 
 Die Gerichte und deren Vorsitzende können auch in Fällen, wo die Vertretung zugelassen ist, das persönliche Erscheinen der Parteien zur Verhandlung anordnen. Diese Anordnung unterliegt keiner gesonderten Weiterziehung.
+
+[^art_35-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 ### V. Streitwert
 
@@ -263,7 +269,7 @@ Bei wiederkehrenden Leistungen ist, wenn sich der Streit auf die Leistungspflich
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2004 7
+2/2007 7
 
 #### Klagenhäufung, Widerklage
 
@@ -293,13 +299,9 @@ Für Dienstbarkeiten und Eigentumsbeschränkungen gilt in der Regel der Wert fü
 
 #### Sicherstellung, Pfandrechte
 
-#### 2/2004
-
 ##### § 42 <a id="art-42"></a>
 
 Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder ein Pfandrecht zum Gegenstand haben, ist der Betrag der Forderung und, wenn das Pfand einen geringeren Wert hat, dieser als Streitwert anzunehmen.
-
-8
 
 ### VI. Richterliche Behörden und Beamte
 
@@ -307,11 +309,11 @@ Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder ein Pfandrech
 
 #### Friedensrichter
 
-##### § 43<sup>1)</sup> <a id="art-43"></a>
+##### § 43[^art_43-1] <a id="art-43"></a>
 
 <sup>1</sup> Die Friedensrichter leiten die Vermittlung in zivilrechtlichen Streitigkeiten und in Ehrverletzungsangelegenheiten. Ein Vermittlungsvorstand findet nicht statt bei:
 
-<sup>1.</sup> Klagen über vormundschaftliche Massnahmen (§ 3 Ziffer 21 EG ZGB<sup>2)</sup>);
+<sup>1.</sup> Klagen über vormundschaftliche Massnahmen (§ 3 Ziffer 21 EG ZGB[^art_43-2];
 
 <sup>2.</sup> den im summarischen Verfahren zu erledigenden Geschäften;
 
@@ -319,73 +321,88 @@ Bei Streitigkeiten, welche die Sicherstellung einer Forderung oder ein Pfandrech
 
 <sup>4.</sup> Streitigkeiten aus Mietverhältnissen;
 
-<sup>5.<sup>3)</sup></sup> Streitigkeiten im Untersuchungsverfahren gemäss § 152 Ziffer 1;
+<sup>5.[^art_43-3]</sup> Streitigkeiten im Untersuchungsverfahren gemäss § 152 Ziffern 1 und 1a;
 
-<sup>6.<sup>3)</sup></sup> ...
+<sup>6.[^art_43-4]</sup> ...
 
-<sup>7.<sup>4)</sup></sup> Streitigkeiten über Diskriminierungen im Erwerbsleben bei privatrechtlichen Arbeitsverhältnissen gemäss Bundesgesetz über die Gleichstellung von Frau und Mann vom 24. März 1995<sup>5)</sup>;
+<sup>7.[^art_43-5]</sup> Streitigkeiten über Diskriminierungen im Erwerbsleben bei privatrechtlichen Arbeitsverhältnissen gemäss Bundesgesetz über die Gleichstellung von Frau und Mann vom 24. März 1995[^art_43-6];
 
-<sup>8.<sup>3)</sup></sup> Streitigkeiten im Sinne von § 49 Absatz 1 Ziffer 1.
+<sup>8.[^art_43-7]</sup> Streitigkeiten im Sinne von § 49 Absatz 1 Ziffer 1.
 
 <sup>2</sup> Die Friedensrichter entscheiden endgültig diejenigen zivilrechtlichen Streitigkeiten, deren Vermittlung sie geleitet haben und deren Streitwert den Betrag von Fr. 500.– nicht übersteigt.
 
 <sup>3</sup> In allen anderen durch das Vermittlungsverfahren anzuhebenden Prozessen steht ihnen der endgültige Entscheid über die Kostentragung zu, wenn sich die Parteien über die anderen Streitpunkte geeinigt haben.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) 210 3) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) SR 151.1
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) 210 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 4) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 5) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 6) SR 151.1
 
-2/2004 9
+2/2007 9
+
+[^art_43-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_43-2]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_43-3]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
+[^art_43-4]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_43-5]: SR 822.14
+[^art_43-6]: SR 221.213.2
+[^art_43-7]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
 #### Schlichtungsbehörde in Mietsachen
 
-##### § 44<sup>1)</sup> <a id="art-44"></a>
+##### § 44[^art_44-1] <a id="art-44"></a>
 
 <sup>1</sup> In allen Streitigkeiten aus dem Mietverhältnis, mit Ausnahme der Ausweisung, haben die Parteien zuerst die zuständige Schlichtungsbehörde anzurufen. Wo die Schlichtungsbehörde nach dem Bundesrecht nicht zum Entscheid berechtigt ist, stellt sie die Weisung an das zuständige Gericht aus, sofern sich die Parteien nicht einigen.
 
 <sup>2</sup> Für das Schlichtungsverfahren gelten die §§ 113 bis 130 sinngemäss.
 
+[^art_44-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Schlichtungsstelle gemäss Gleichstellungsgesetz
 
-##### § 44a<sup>2)</sup> <a id="art-44a"></a>
+##### § 44a[^art_44a-1] <a id="art-44a"></a>
 
 <sup>1</sup> In allen Streitigkeiten über Diskriminierungen im Erwerbsleben bei privatrechtlichen Arbeitsverhältnissen haben die Parteien zuerst die kantonale Schlichtungsstelle anzurufen. Kommt keine Einigung zustande, stellt die Schlichtungsstelle die Weisung an das zuständige Gericht aus.
 
 <sup>2</sup> Für das Schlichtungsverfahren gelten die §§ 113 bis 130 sinngemäss.
 
+[^art_44a-1]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Bezirksgerichtspräsident
 
-##### § 45<sup>1)</sup> <a id="art-45"></a>
+##### § 45[^art_45-1] <a id="art-45"></a>
 
 <sup>1</sup> Die Bezirksgerichtspräsidenten beurteilen sämtliche Mietrechtsstreitigkeiten sowie alle übrigen zivilrechtlichen Streitigkeiten, deren Streitwert den Betrag von Fr. 500.–, nicht aber Fr. 8000.– übersteigt. Bis zum Betrag von Fr. 2000.– sind ihre Entscheide endgültig.
 
-- 3)<sup>2</sup> Die Bezirksgerichtspräsidenten entscheiden über Ehescheidungen und Ehetrennungen auf gemeinsames Begehren bei umfassender Einigung.
+3)<sup>2</sup> Die Bezirksgerichtspräsidenten entscheiden über Ehescheidungen, Ehetrennungen und Auflösungen eingetragener Partnerschaften auf gemeinsames Begehren bei umfassender Einigung.
 
 <sup>3</sup> Die Bezirksgerichtspräsidenten treffen die im summarischen Verfahren zu erlassenden Verfügungen, erledigen die Rechtshilfesachen und entscheiden über Aufsichtsbeschwerden gegen die Friedensrichter und die Schlichtungsbehörden in Mietsachen.
 
+[^art_45-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Bezirksgerichtliche Kommission
 
-#### 2/2004
-
-##### § 46<sup>3)</sup> <a id="art-46"></a>
+##### § 46[^art_46-1] <a id="art-46"></a>
 
 <sup>1</sup> Die Bezirksgerichtlichen Kommissionen beurteilen alle zivilrechtlichen Streitigkeiten, deren Streitwert den Betrag von Fr. 8000.–, nicht aber Fr. 30 000.– übersteigt.
 
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 3) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
+| 1)2 Die | Bezirksgerichtlichen | Kommissionen | entscheiden | in | allen |
+|---|---|---|---|---|---|
 
-10 1)<sup>2</sup> Die Bezirksgerichtlichen Kommissionen entscheiden in allen familienrechtlichen Streitigkeiten, soweit sie nicht den Bezirksgerichtspräsidenten zugewiesen sind. Bei der Beurteilung müssen im Gericht auf Verlangen einer Partei beide Geschlechter vertreten sein.
+Streitigkeiten, für die das Untersuchungsverfahren zur Anwendung gelangt, soweit sie nicht den Bezirksgerichtspräsidenten zugewiesen sind. Bei der Beurteilung müssen im Gericht auf Verlangen einer Partei beide Geschlechter vertreten sein.
+
+[^art_46-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
 #### Bezirksgericht
 
-##### § 47<sup>2)</sup> <a id="art-47"></a>
+##### § 47[^art_47-1] <a id="art-47"></a>
 
 Die Bezirksgerichte beurteilen erstinstanzlich sämtliche zivilrechtlichen Streitigkeiten und nichtstreitigen Angelegenheiten, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
 
+[^art_47-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+
 #### Obergericht in Dreierbesetzung
 
-##### § 48<sup>2)</sup> <a id="art-48"></a>
+##### § 48[^art_48-1] <a id="art-48"></a>
 
-<sup>1</sup> Das Obergericht beurteilt in Dreierbesetzung:<sup>3)</sup> 1.<sup>4)</sup> Berufungen gegen Urteile der Bezirksgerichtspräsidenten, sofern es sich nicht um endgültige Entscheide gemäss § 45 Absatz 1 handelt;
+<sup>1</sup> Das Obergericht beurteilt in Dreierbesetzung:[^art_48-2] 1.[^art_48-3] Berufungen gegen Urteile der Bezirksgerichtspräsidenten, sofern es sich nicht um endgültige Entscheide gemäss § 45 Absatz 1 handelt;
 
 <sup>2.</sup> Berufungen gegen Urteile der Bezirksgerichtlichen Kommissionen;
 
@@ -395,48 +412,54 @@ Die Bezirksgerichte beurteilen erstinstanzlich sämtliche zivilrechtlichen Strei
 
 <sup>5.</sup> Aufsichtsbeschwerden gegen die Bezirksgerichtlichen Kommissionen oder gegen die Bezirksgerichtspräsidenten sowie Beschwerdeentscheide derselben;
 
-<sup>6.</sup> Berufungen gegen Entscheide des zuständigen Departementes des Regierungsrates bei Entziehung der elterlichen Gewalt gemäss § 48 EG ZGB<sup>5)</sup>;
+<sup>6.</sup> Berufungen gegen Entscheide des zuständigen Departementes des Regierungsrates bei Entziehung der elterlichen Gewalt gemäss § 48 EG ZGB[^art_48-4];
 
-<sup>7.</sup> Aufsichtsbeschwerden gegen die Schlichtungsstelle gemäss Gleichstellungsgesetz<sup>6)</sup>. 3)<sup>2</sup> ...
+<sup>7.</sup> Aufsichtsbeschwerden gegen die Schlichtungsstelle gemäss Gleichstellungsgesetz[^art_48-5]. 3)<sup>2</sup> ...
 
-1\) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) 210 6) SR 151.1
+1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) 210 6) SR 151.1
 
-2/2004 11
+2/2007 11
+
+[^art_48-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_48-2]: 279; SR 279
+[^art_48-3]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_48-4]: SR 822.14
+[^art_48-5]: SR 221.213.2
 
 #### Obergericht in Fünferbesetzung
 
 ##### § 49 <a id="art-49"></a>
 
-<sup>1</sup> Das Obergericht beurteilt in Fünferbesetzung:<sup>1)</sup>
+<sup>1</sup> Das Obergericht beurteilt in Fünferbesetzung:[^art_49-1]
 
-- 1. als einzige kantonale Instanz Streitigkeiten betreffend: a. Urheberrecht an Werken der Literatur und Kunst;
+1\. als einzige kantonale Instanz Streitigkeiten betreffend: a. Urheberrecht an Werken der Literatur und Kunst;
+
 - b. Erfindungspatente;
 - c. Muster und Modelle;
 - d. Fabrik- und Handelsmarken;
 - e. Geschäftsfirmen;
 - f. Wettbewerbsbehinderungen nach Kartellrecht;
 - g. weitere Zivilsachen, für welche das Bundesrecht die Beurteilung durch eine einzige kantonale Instanz vorschreibt, sofern nicht durch besondere Bestimmungen eine andere Zuständigkeit festgelegt ist;
-- 2. Berufungen gegen Urteile der Bezirksgerichte unter Vorbehalt von § 48 Absatz 1 Ziffer 3;
-- 3. Aufsichtsbeschwerden gegen die Bezirksgerichte.
-- 2)<sup>2</sup> Der Präsident des Obergerichtes entscheidet in Fällen nach Absatz 1 Ziffer 1 im summarischen Verfahren über vorsorgliche Massnahmen und beurteilt als Einzelrichter Streitigkeiten bis zu einem Streitwert von Fr. 8000.–.
+
+<sup>2.</sup> Berufungen gegen Urteile der Bezirksgerichte unter Vorbehalt von § 48 Absatz 1 Ziffer 3;
+
+<sup>3.</sup> Aufsichtsbeschwerden gegen die Bezirksgerichte.
+
+2)<sup>2</sup> Der Präsident des Obergerichtes entscheidet in Fällen nach Absatz 1 Ziffer 1 im summarischen Verfahren über vorsorgliche Massnahmen und beurteilt als Einzelrichter Streitigkeiten bis zu einem Streitwert von Fr. 8000.–.
 
 <sup>3</sup> In Streitigkeiten um vermögensrechtliche Ansprüche, welche der Berufung an das Bundesgericht unterliegen, können die Parteien vor Eintritt der Rechtshängigkeit der Klage schriftlich die Zuständigkeit des Obergerichtes anstelle derjenigen des Bezirksgerichtes vereinbaren.
 
-#### Schiedsgerichte
+[^art_49-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
-#### 2/2004
+#### Schiedsgerichte
 
 ##### § 50 <a id="art-50"></a>
 
 <sup>1</sup> Gegenstand eines Schiedsverfahrens kann jeder Anspruch sein, welcher der freien Verfügung der Parteien unterliegt, sofern nicht ein staatliches Gericht aufgrund einer zwingenden Gesetzesbestimmung in der Sache ausschliesslich zuständig ist.
 
-<sup>2</sup> Für die Schiedsgerichte gilt das Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969<sup>3)</sup>.
+<sup>2</sup> Für die Schiedsgerichte gilt das Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^art_50-1].
 
-- 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-- 3) 279; SR 279
-
-12
+[^art_50-1]: 279; SR 279
 
 ### B. Ausstand
 
@@ -446,13 +469,13 @@ Die Bezirksgerichte beurteilen erstinstanzlich sämtliche zivilrechtlichen Strei
 
 Ein Friedensrichter, Gerichtsschreiber oder Richter darf sein Amt nicht ausüben:
 
-<sup>1.</sup> in seinen eigenen Angelegenheiten sowie in denjenigen seines Ehegatten, seines Verlobten, seiner Verwandten und Verschwägerten bis und mit dem vierten Grad;
+<sup>1.[^art_51-1]</sup> In seinen eigenen Angelegenheiten sowie in denjenigen seines Ehegatten, seines Verlobten, seines Partners in eingetragener Partnerschaft, seiner Verwandten und Verschwägerten bis und mit dem vierten Grad;
 
 <sup>2.</sup> sofern er oder eine der in Ziffer 1 bezeichneten Personen mit einem Rückgriff bedroht ist;
 
 <sup>3.</sup> in den Angelegenheiten einer Person, die unter seiner Obhut steht oder deren Vormund, Beistand oder Beirat er ist;
 
-<sup>4.</sup> wenn er in der streitigen Angelegenheit als Richter oder Gerichtsschreiber einer unteren oder Mitarbeiter<sup>1)</sup> einer anderen Instanz, als Anwalt, Rechtsbeistand, Zeuge, Sachverständiger, Schiedsrichter, Geschäftsführer oder Bevollmächtigter selbst gehandelt oder zu Handlungen Auftrag gegeben hat;
+<sup>4.</sup> wenn er in der streitigen Angelegenheit als Richter oder Gerichtsschreiber einer unteren oder Mitarbeiter[^art_51-2] einer anderen Instanz, als Anwalt, Rechtsbeistand, Zeuge, Sachverständiger, Schiedsrichter, Geschäftsführer oder Bevollmächtigter selbst gehandelt oder zu Handlungen Auftrag gegeben hat;
 
 <sup>5.</sup> wenn zwischen ihm und einer Partei ein besonderes Abhängigkeits- oder Pflichtverhältnis besteht;
 
@@ -464,23 +487,28 @@ Ein Friedensrichter, Gerichtsschreiber oder Richter darf sein Amt nicht ausüben
 
 <sup>9.</sup> wenn er mit dem Vertreter einer Partei bis zum zweiten Grad verwandt oder verschwägert ist.
 
+[^art_51-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+[^art_51-2]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Parteiantrag
 
 ##### § 52 <a id="art-52"></a>
 
 Ein Friedensrichter, Gerichtsschreiber oder Richter kann abgelehnt werden, wenn andere als in § 51 genannte Umstände vorliegen, die ihn als befangen erscheinen lassen.
 
-1\) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
+1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss G betreffend die Abschaffung des Beamtenstatus vom 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 
-2/2004 13
+2/2007 13
 
 #### Behörden
 
-##### § 53<sup>1)</sup> <a id="art-53"></a>
+##### § 53[^art_53-1] <a id="art-53"></a>
 
 <sup>1</sup> Muss die Gesamtheit oder müssen so viele Mitglieder eines erstinstanzlichen Gerichtes den Ausstand beachten, dass auch unter Zuzug der Ersatzmitglieder die genügende Besetzung nicht möglich ist, bezeichnet das Obergericht eine unbeteiligte Gerichtsbehörde von gleichem Rang als zuständiges Gericht.
 
 <sup>2</sup> Kann das Obergericht durch die gewählten Ersatzmitglieder nicht ergänzt werden, werden unbeteiligte Gerichtspräsidenten und ihnen im Rang folgende Bezirksrichter zugezogen.
+
+[^art_53-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 #### Anzeigepflicht
 
@@ -494,21 +522,22 @@ Ein Friedensrichter, Gerichtsschreiber oder Richter kann abgelehnt werden, wenn 
 
 #### Entscheidende Behörde
 
-#### 2/2004
-
 ##### § 55 <a id="art-55"></a>
 
 Über ein bestrittenes Ausstandsbegehren entscheidet:
 
-- 1.<sup>2)</sup> wenn es gegen einen Friedensrichter oder gegen eine Schlichtungsbehörde in Mietsachen gerichtet ist, der Gerichtspräsident;
-- 2.<sup>1)</sup> wenn es den Gerichtspräsidenten als Einzelrichter betrifft, das Obergericht;
-- 3.<sup>2)</sup> wenn es sich auf ein Mitglied oder auf den Schreiber einer Gerichtsbehörde oder der Schlichtungsstelle gemäss Gleichstellungsgesetz<sup>3)</sup> bezieht, diese selbst;
-- 4. in den Fällen von § 53 die dort genannten Instanzen.
-- 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 3) SR 151.1
+<sup>1.[^art_55-1]</sup> wenn es gegen einen Friedensrichter oder gegen eine Schlichtungsbehörde in Mietsachen gerichtet ist, der Gerichtspräsident;
 
-14
+<sup>2.[^art_55-2]</sup> wenn es den Gerichtspräsidenten als Einzelrichter betrifft, das Obergericht;
+
+<sup>3.[^art_55-3]</sup> wenn es sich auf ein Mitglied oder auf den Schreiber einer Gerichtsbehörde oder der Schlichtungsstelle gemäss Gleichstellungsgesetz[^art_55-4] bezieht, diese selbst;
+
+<sup>4.</sup> in den Fällen von § 53 die dort genannten Instanzen.
+
+[^art_55-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_55-2]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+[^art_55-3]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_55-4]: SR 151.1
 
 #### Besetzung der Gerichte
 
@@ -544,7 +573,7 @@ Für Ausstandsentscheide nach § 55 Ziffer 3 sind wenigstens drei unangefochtene
 
 <sup>4</sup> Die Vorladungen erfolgen schriftlich unter Androhung der Säumnisfolgen. Ist der Wohn- oder Aufenthaltsort einer Partei unbekannt, erfolgt die Vorladung durch das Amtsblatt und, wenn es der Richter für angezeigt erachtet, durch die geeigneten öffentlichen Blätter.
 
-2/2004 15
+2/2007 15
 
 #### Vorladungsfrist
 
@@ -566,9 +595,7 @@ Prozessparteien und deren Bevollmächtigte haben jede während eines Rechtsstrei
 
 <sup>1</sup> Zur Vermeidung von Kollisionen der Sitzungen des Obergerichtes und der Bezirksgerichte sollen die Tagfahrten ordentlicherweise in einer vom Obergericht zu bestimmenden Reihenfolge der Sitzungstage, jedenfalls aber nur an Werktagen stattfinden.
 
-<sup>2</sup> Die Gerichtsferien dauern vom Montag vor Ostern bis Ostermontag, vom
-
-- 15. Juli bis 31. August und vom 21. Dezember bis 2. Januar. Während dieser Zeit sollen Gerichtssitzungen nur angeordnet werden, wenn ausserordentliche Verhältnisse es erfordern.
+<sup>2</sup> Die Gerichtsferien dauern vom Montag vor Ostern bis Ostermontag, vom 15. Juli bis 31. August und vom 21. Dezember bis 2. Januar. Während dieser Zeit sollen Gerichtssitzungen nur angeordnet werden, wenn ausserordentliche Verhältnisse es erfordern.
 
 #### Verspätetes Erscheinen
 
@@ -578,13 +605,9 @@ Erscheinen Parteien, Zeugen oder Prozessvertreter am Gerichtstag nicht pünktlic
 
 #### Ausbleiben
 
-#### 2/2004
-
 ##### § 63 <a id="art-63"></a>
 
 Wer eine Stunde nach dem in der Vorladung für die Verhandlung angesetzten Zeitpunkt noch nicht erschienen ist, ohne sich genügend zu entschuldigen, wird als weggeblieben betrachtet. Versäumen eine oder beide Parteien unentschuldigt den Rechtstag, sind sie zum Ersatz des hieraus der Gerichtskasse erwachsenden Schadens zu verpflichten. Bleibt nur eine Partei aus, hat sie auch die erschienene Gegenpartei angemessen zu entschädigen.
-
-16
 
 #### Peremtorisation
 
@@ -616,7 +639,7 @@ Wer eine Stunde nach dem in der Vorladung für die Verhandlung angesetzten Zeitp
 
 <sup>2</sup> Ist der letzte Tag der Frist ein Samstag oder ein öffentlicher Ruhetag, endigt sie am folgenden Werktag.
 
-2/2004 17
+2/2007 17
 
 #### Einfluss der Gerichtsferien
 
@@ -624,7 +647,9 @@ Wer eine Stunde nach dem in der Vorladung für die Verhandlung angesetzten Zeitp
 
 <sup>1</sup> Fällt der Ablauf einer gesetzlichen oder durch den Richter angesetzten Frist in die Gerichtsferien, gilt sie bis zum siebenten Tag nach deren Ende als verlängert.
 
-- 1)<sup>2</sup> Die Gerichtsferien sind ohne Einfluss auf die im summarischen und im beschleunigten Verfahren sowie im Vermittlungsverfahren geltenden Fristen. Ebenso werden die in § 92 Absatz 1 des Planungs- und Baugesetzes vom 16. August 1995<sup>2)</sup> genannten Fristen durch die Gerichtsferien nicht verlängert.
+1)<sup>2</sup> Die Gerichtsferien sind ohne Einfluss auf die im summarischen und im beschleunigten Verfahren sowie im Vermittlungsverfahren geltenden Fristen. Ebenso werden die in § 92 Absatz 1 des Planungs- und Baugesetzes vom 16. August 1995[^art_67-1] genannten Fristen durch die Gerichtsferien nicht verlängert.
+
+[^art_67-1]: 700
 
 #### Einhaltung der Fristen
 
@@ -640,8 +665,6 @@ Bei Fristansetzungen, die dem Gericht oder dem Präsidenten anheimgestellt sind,
 
 #### Säumnis, Wiederherstellung
 
-#### 2/2004
-
 ##### § 70 <a id="art-70"></a>
 
 <sup>1</sup> Bei Versäumnis der Frist tritt die durch das Gesetz oder den Richter angedrohte Folge ein.
@@ -649,11 +672,6 @@ Bei Fristansetzungen, die dem Gericht oder dem Präsidenten anheimgestellt sind,
 <sup>2</sup> Das Gericht kann auf Antrag der säumigen Partei eine Frist wiederherstellen oder eine Verhandlung neu ansetzen, falls kein Verschulden vorliegt. Mit Zustimmung der Gegenpartei ist die Wiederherstellung in allen Fällen zu bewilligen.
 
 <sup>3</sup> Das Wiederherstellungsgesuch ist spätestens zehn Tage nach dem Wegfall des Hindernisses zu stellen.
-
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) 700
-
-18
 
 ### D. Verschiebungen und Fristerstreckungen
 
@@ -695,9 +713,9 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 <sup>2</sup> Soweit das Verfahren nicht vollständig zugunsten einer Partei ausgeht oder eine Partei unnötige Kosten verursacht hat, werden die Kosten in der Regel anteilsmässig verlegt.
 
-<sup>3</sup> In Streitigkeiten aus Familienrecht oder unter nahen Verwandten kann das Gericht die Kosten anders verlegen.
+2/2007 19
 
-2/2004 19
+<sup>3</sup> In Streitigkeiten aus Familienrecht oder unter nahen Verwandten kann das Gericht die Kosten anders verlegen.
 
 ### B. Sicherstellung
 
@@ -705,7 +723,7 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 ##### § 76 <a id="art-76"></a>
 
-- 1)<sup>1</sup> Im erstinstanzlichen Untersuchungsverfahren, im Eheschutzverfahren, bei Forderungsprozessen mit einem Streitwert von über Fr. 50 000.–, im Aberkennungsprozess und im Verfahren nach § 49 Absatz 1 Ziffer 1 und Absatz 2 haben Kläger und Widerkläger sowie in den zweitinstanzlichen Verfahren Rechtsmittelkläger einen Kostenvorschuss bis zur Höhe der mutmasslichen Gerichtskosten zu leisten.
+1)<sup>1</sup> Im erstinstanzlichen Untersuchungsverfahren, im Eheschutzverfahren, bei Forderungsprozessen mit einem Streitwert von über Fr. 50 000.–, im Aberkennungsprozess und im Verfahren nach § 49 Absatz 1 Ziffer 1 und Absatz 2 haben Kläger und Widerkläger sowie in den zweitinstanzlichen Verfahren Rechtsmittelkläger einen Kostenvorschuss bis zur Höhe der mutmasslichen Gerichtskosten zu leisten.
 
 <sup>2</sup> Die Kosten von Beweisabnahmen sind in allen Verfahren von der beweispflichtigen Partei vorzuschiessen.
 
@@ -713,24 +731,18 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 #### Kautionspflicht
 
-#### 2/2004
-
 ##### § 77 <a id="art-77"></a>
 
-<sup>1</sup> Die Partei, welche als Kläger oder Widerkläger auftritt oder die gegen einen erstinstanzlichen Entscheid ein Rechtsmittel ergreift, hat in allen Verfahren mit Ausnahme von Vaterschafts- und Ehescheidungsprozessen sowie bei der Anordnung oder Aufhebung vormundschaftlicher Massnahmen (§ 3 Ziffer 21 EG ZGB<sup>2)</sup>) für die mutmasslichen Kosten (amtliche Kosten und Prozessentschädigung) eine Kaution zu leisten, wenn<sup>3)</sup>
+<sup>1</sup> Die Partei, welche als Kläger oder Widerkläger auftritt oder die gegen einen erstinstanzlichen Entscheid ein Rechtsmittel ergreift, hat in allen Verfahren mit Ausnahme von Vaterschafts- und Ehescheidungsprozessen sowie bei der Anordnung oder Aufhebung vormundschaftlicher Massnahmen (§ 3 Ziffer 21 EG ZGB[^art_77-1] für die mutmasslichen Kosten (amtliche Kosten und Prozessentschädigung) eine Kaution zu leisten, wenn[^art_77-2]
 
-- 1. sie in der Schweiz keinen Wohnsitz hat, vorbehältlich abweichender Bestimmungen in Staatsverträgen,
-- 2. sie während der letzten zehn Jahre in der Schweiz oder im Ausland in Konkurs gefallen ist, erfolglos betrieben wurde oder gerichtliche Nachlassstundung verlangt hat, es sei denn, dass ihre Gläubiger nachträglich befriedigt wurden,
-- 3. sie sonst als zahlungsunfähig erscheint oder sie mit rechtskräftigen Kosten oder Entschädigungen aus einem Gerichts- oder Verwaltungsverfahren im Rückstand ist,
-- 4. sie als Verein oder Stiftung auftritt und nicht im Handelsregister eingetragen ist,
-- 5. sie eine juristische Person oder Handelsgesellschaft ist, die sich in Liquidation befindet oder der Aufschub der Konkurseröffnung bewilligt wurde.
-- 1) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-- 2) 210
-- 3) Fassung gemäss § 85 EG ZGB vom 3. Juli 1991; 210.
+1\. sie in der Schweiz keinen Wohnsitz hat, vorbehältlich abweichender Bestimmungen in Staatsverträgen, 2. sie während der letzten zehn Jahre in der Schweiz oder im Ausland in Konkurs gefallen ist, erfolglos betrieben wurde oder gerichtliche Nachlassstundung verlangt hat, es sei denn, dass ihre Gläubiger nachträglich befriedigt wurden, 3. sie sonst als zahlungsunfähig erscheint oder sie mit rechtskräftigen Kosten oder Entschädigungen aus einem Gerichts- oder Verwaltungsverfahren im Rückstand ist, sie als Verein oder Stiftung auftritt und nicht im Handelsregister eingetragen ist, 5. sie eine juristische Person oder Handelsgesellschaft ist, die sich in Liquidation befindet oder der Aufschub der Konkurseröffnung bewilligt wurde.
 
-20 1)<sup>2</sup> Der Beklagte ist sicherstellungspflichtig, wenn er durch eine gerichtliche Verfügung den Kläger zur Klage veranlasst hat und bei ihm die Voraussetzungen zutreffen, unter denen ein Kläger sicherstellungspflichtig ist.
+1)<sup>2</sup> Der Beklagte ist sicherstellungspflichtig, wenn er durch eine gerichtliche Verfügung den Kläger zur Klage veranlasst hat und bei ihm die Voraussetzungen zutreffen, unter denen ein Kläger sicherstellungspflichtig ist.
 
 <sup>3</sup> Kautionsverfügungen können in jeder Lage des Rechtsstreites durch die Gerichtspräsidenten oder die Gerichte und für das Vermittlungsverfahren durch die Friedensrichter erlassen werden.
+
+[^art_77-1]: 210
+[^art_77-2]: Fassung gemäss § 85 EG ZGB vom 3. Juli 1991; 210.
 
 #### Höhe und Form der Sicherstellung
 
@@ -752,19 +764,21 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 <sup>4</sup> In allen Sicherstellungsentscheiden ist auf die Folgen der Säumnis aufmerksam zu machen.
 
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
+
+2/2007 21
+
 ### C. Unentgeltliche Prozessführung
 
 #### Voraussetzungen
 
-##### § 80<sup>1)</sup> <a id="art-80"></a>
+##### § 80[^art_80-1] <a id="art-80"></a>
 
 <sup>1</sup> Natürlichen Personen, denen die Mittel fehlen, um neben dem Lebensunterhalt für sich und ihre Familie die Gerichtskosten aufzubringen, kann der Gerichtspräsident auf Gesuch hin die unentgeltliche Prozessführung bewilligen, sofern der Prozess nicht als aussichtslos erscheint.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-2/2004 21
-
 <sup>2</sup> Der Gerichtspräsident kann vom Gesuchsteller Unterlagen verlangen, ihn einvernehmen und den Prozessgegner anhören. Er kann amtliche Auskünfte einholen.
+
+[^art_80-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Befreiung von amtlichen Kosten und Sicherstellungen
 
@@ -778,7 +792,7 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 ##### § 82 <a id="art-82"></a>
 
-- 1)<sup>1</sup> Wenn eine Partei, deren Prozess nicht als aussichtslos erscheint, einen Anwalt beizuziehen wünscht, aber nicht imstande ist, dessen Kosten zu tragen, ist ihr ein solcher aus den im kantonalen Anwaltsregister eingetragenen Anwälten zu bestellen, falls das zur Wahrung ihrer Interessen angezeigt ist.
+2)<sup>1</sup> Wenn eine Partei, deren Prozess nicht als aussichtslos erscheint, einen Anwalt beizuziehen wünscht, aber nicht imstande ist, dessen Kosten zu tragen, ist ihr ein solcher aus den im kantonalen Anwaltsregister eingetragenen Anwälten zu bestellen, falls das zur Wahrung ihrer Interessen angezeigt ist.
 
 <sup>2</sup> Obsiegt die unentgeltlich vertretene Partei, wird die Prozessentschädigung dem Rechtsvertreter zugesprochen.
 
@@ -794,23 +808,23 @@ Die Gerichtsgebühren sind im Rahmen der Gebührenordnung nach dem Streitwert un
 
 #### Entzug der Bewilligung
 
-#### 2/2004
-
 ##### § 84 <a id="art-84"></a>
 
 Fallen die Voraussetzungen für die Bewilligung der unentgeltlichen Prozessführung im Laufe des Prozesses dahin, hat das Gericht dieselbe zurückzuziehen und den amtlich bezeichneten Anwalt abzustellen.
 
-- 1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
-
-22
-
 #### Rückerstattung
 
-##### § 85<sup>1)</sup> <a id="art-85"></a>
+##### § 85[^art_85-1] <a id="art-85"></a>
 
 <sup>1</sup> Gelangt die Partei, der die unentgeltliche Prozessführung und -vertretung bewilligt worden ist, durch den Ausgang des Prozesses selbst oder innerhalb von zehn Jahren nach rechtskräftigem Abschluss des Verfahrens auf andere Weise in finanzielle Verhältnisse, die eine Bewilligung gemäss § 80 und § 81 ausgeschlossen hätten, ist sie verpflichtet, dem Staat die an ihrer Stelle getragenen amtlichen Kosten und Entschädigungen zu ersetzen.
 
-<sup>2</sup> Zuständig für den Entscheid über die Geltendmachung der Rückerstattung ist das mit der Sache befasste Gerichtspräsidium auf Antrag der Finanzverwaltung. Der Vollzug obliegt der Finanzverwaltung. 2)<sup>3</sup> Wird einer Partei die unentgeltliche Prozessführung und -vertretung bewilligt, gehen ihre Ansprüche auf nicht erhältliche Prozessentschädigungen auf den Staat über, soweit dieser Leistungen erbracht hat. 2)<sup>4</sup> Parteientschädigungen können nicht dem Staat auferlegt werden.
+<sup>2</sup> Zuständig für den Entscheid über die Geltendmachung der Rückerstattung ist das mit der Sache befasste Gerichtspräsidium auf Antrag der Finanzverwaltung. Der Vollzug obliegt der Finanzverwaltung.
+
+2)<sup>3</sup> Wird einer Partei die unentgeltliche Prozessführung und -vertretung bewilligt, gehen ihre Ansprüche auf nicht erhältliche Prozessentschädigungen auf den Staat über, soweit dieser Leistungen erbracht hat.
+
+2)<sup>4</sup> Parteientschädigungen können nicht dem Staat auferlegt werden.
+
+[^art_85-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 ### IX. Allgemeine Grundsätze des gerichtlichen Verfahrens
 
@@ -820,27 +834,29 @@ Fallen die Voraussetzungen für die Bewilligung der unentgeltlichen Prozessführ
 
 <sup>1</sup> Die Parteien sollen wissentlich keine ungerechten Prozesse anheben und sich zur Verfolgung ihrer Ansprüche nur erlaubter Mittel bedienen. Dem Richter gegenüber sind sie zur Wahrheit verpflichtet. Jede böswillige, mutwillige oder verzögernde Prozessführung ist von Amtes wegen disziplinarisch zu ahnden.
 
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
+
+2/2007 23
+
 <sup>2</sup> Die Parteien und ihre Vertreter haben sich in ihren Vorbringen möglichster Kürze zu befleissen und Abschweifungen, Wiederholungen und Ungebühr gegen Richter, Prozessgegner, Zeugen oder Sachverständige zu vermeiden.
 
 <sup>3</sup> Die Parteien und ihre Vertreter haben in ordentlicher Kleidung vor Gericht zu erscheinen.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2/2004 23
-
 #### Missachtung der Parteipflicht
 
-##### § 87<sup>1)</sup> <a id="art-87"></a>
+##### § 87[^art_87-1] <a id="art-87"></a>
 
 <sup>1</sup> Der Richter ermahnt die Parteien, wenn sie das rechtliche Gehör missbrauchen oder sich ungebührlich verhalten. Die Gerichte sind befugt, jede trölerhafte Prozessführung, die Verletzung der dem Richter schuldigen Achtung sowie jeden Ungehorsam und jedes ungebührliche Betragen durch Ordnungsbusse bis zu Fr. 500.– zu ahnden.
 
 <sup>2</sup> Der Richter kann störende Personen wegweisen. Nötigenfalls kann auch die Verhandlung sistiert oder die Räumung des Gerichtssaals angeordnet werden.
 
+[^art_87-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Objektive Klagenhäufung
 
 ##### § 88 <a id="art-88"></a>
 
-- 2)<sup>1</sup> Der Kläger kann im nämlichen Verfahren gleichzeitig mehrere Ansprüche gegen den Beklagten geltend machen, sofern für sie die gleiche Verfahrensart vorgesehen ist.
+2)<sup>1</sup> Der Kläger kann im nämlichen Verfahren gleichzeitig mehrere Ansprüche gegen den Beklagten geltend machen, sofern für sie die gleiche Verfahrensart vorgesehen ist.
 
 <sup>2</sup> Das Gericht kann aber jederzeit die Trennung des Rechtsstreites in mehrere Prozesse anordnen, wenn sich aus der gemeinsamen Behandlung Nachteile ergeben. Es kann getrennt eingereichte Klagen vereinigen, wenn sich daraus Vorteile ergeben.
 
@@ -848,22 +864,15 @@ Fallen die Voraussetzungen für die Bewilligung der unentgeltlichen Prozessführ
 
 ##### § 89 <a id="art-89"></a>
 
-- 2)<sup>1</sup> Widerklage ist zulässig, wenn für sie die gleiche Verfahrensart wie für die Hauptklage vorgesehen ist. Verändert eine Widerklage infolge des Streitwerts die sachliche Zuständigkeit, wird der Prozess dem zuständigen Gericht zur Weiterführung überwiesen. Vorbehalten bleibt entgegenstehendes Bundesrecht.
+2)<sup>1</sup> Widerklage ist zulässig, wenn für sie die gleiche Verfahrensart wie für die Hauptklage vorgesehen ist. Verändert eine Widerklage infolge des Streitwerts die sachliche Zuständigkeit, wird der Prozess dem zuständigen Gericht zur Weiterführung überwiesen. Vorbehalten bleibt entgegenstehendes Bundesrecht.
 
 <sup>2</sup> Eine Widerklage kann nur bis zum Schluss des Vermittlungsvorstandes über die Hauptklage erhoben werden.
 
 #### Rechtshängigkeit
 
-#### 2/2004
-
 ##### § 90 <a id="art-90"></a>
 
 <sup>1</sup> Klage und Widerklage werden mit der Einlassung in den Rechtsstreit und, wo kein Vermittlungsvorstand stattfindet, mit dem Eintreffen der erforderlichen Eingabe beim Gericht rechtshängig.
-
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-24
 
 <sup>2</sup> Die Rechtshängigkeit hat folgende Wirkungen:
 
@@ -895,29 +904,36 @@ Soweit das Gesetz nichts anderes vorschreibt, ist das Verfahren vor den richterl
 
 #### Berichterstattung durch die Medien
 
-##### § 92a<sup>1)</sup> <a id="art-92a"></a>
+##### § 92a[^art_92a-1] <a id="art-92a"></a>
 
 <sup>1</sup> Berichterstattungen über Gerichtsverhandlungen durch die Medien müssen sachgerecht und ausgewogen sein.
 
-<sup>2</sup> Die Namen von Verfahrensbeteiligten oder andere individualisierende Kennzeichnungen dürfen in der Berichterstattung nur verwendet werden, wenn dies ausnahmsweise im Sinne von Artikel 28 Absatz 2 ZGB<sup>2)</sup> gerechtfertigt ist. Eine Einwilligung der betroffenen Person muss schriftlich vorliegen.
+<sup>2</sup> Die Namen von Verfahrensbeteiligten oder andere individualisierende Kennzeichnungen dürfen in der Berichterstattung nur verwendet werden, wenn dies ausnahmsweise im Sinne von Artikel 28 Absatz 2 ZGB[^art_92a-2] gerechtfertigt ist. Eine Einwilligung der betroffenen Person muss schriftlich vorliegen.
 
 1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) SR 210
 
-2/2004 25
+2/2007 25
+
+[^art_92a-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+[^art_92a-2]: SR 935.61
 
 #### Zulassung
 
-##### § 92b<sup>1)</sup> <a id="art-92b"></a>
+##### § 92b[^art_92b-1] <a id="art-92b"></a>
 
 <sup>1</sup> Vertrauenswürdige, regelmässig für die Medien tätige Personen werden auf Gesuch als Gerichtsberichterstatter zugelassen.
 
 <sup>2</sup> Zuständig für die Zulassung ist das Obergericht. Es erlässt die nötigen Bestimmungen über das Zulassungsverfahren und über die Rechte und Pflichten der Gerichtsberichterstatter.
 
+[^art_92b-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+
 #### Entzug der Zulassung
 
-##### § 92c<sup>1)</sup> <a id="art-92c"></a>
+##### § 92c[^art_92c-1] <a id="art-92c"></a>
 
 Gerichtsberichterstattern, die in schwerwiegender Weise gegen die für die Berichterstattung geltenden Bestimmungen verstossen, kann das Obergericht die Zulassung entziehen.
+
+[^art_92c-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 #### Eröffnung der Verhandlung, Aktenzirkulation
 
@@ -935,17 +951,11 @@ Die Gerichte haben von Amtes wegen die Prozessvoraussetzungen, namentlich ihre Z
 
 #### Feststellung des Tatbestandes, richterliche Fragepflicht
 
-#### 2/2004
-
 ##### § 95 <a id="art-95"></a>
 
 <sup>1</sup> Besondere Bestimmungen vorbehalten, ist der Richter bei der Feststellung des streitigen Tatbestandes an die Behauptungen und Anträge der Parteien gebunden.
 
 <sup>2</sup> Bleibt das Vorbringen einer Partei unklar, unvollständig oder unbestimmt, kann ihr, insbesondere durch Befragung, Gelegenheit zur Behebung des Mangels gegeben werden.
-
-- 1) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-
-26
 
 #### Rechtsanwendung
 
@@ -985,7 +995,7 @@ Der Richter darf einer Partei weder mehr noch anderes zusprechen, als sie selbst
 
 <sup>1</sup> Über die gerichtlichen Verhandlungen führt die Kanzlei in chronologischer Ordnung ein schriftliches Protokoll. Über die zusätzliche Verwendung von technischen Hilfsmitteln entscheidet das Gericht.
 
-2/2004 27
+2/2007 27
 
 <sup>2</sup> Im Protokoll sind Ort und Zeit der Gerichtsverhandlung, die dabei mitwirkenden Personen, die Parteien, die von ihnen gestellten Rechtsbegehren, die vorgebrachten erheblichen Tatsachen, die Beweisanträge, die Bestreitungen sowie alle Beschlüsse und Urteile aufzunehmen und die von den Parteien ergriffenen Rechtsmittel vorzumerken.
 
@@ -1005,20 +1015,15 @@ Der Richter darf einer Partei weder mehr noch anderes zusprechen, als sie selbst
 
 <sup>1</sup> Die Parteien sind jederzeit befugt, die Protokolle und Akten an einem vom Gerichtspräsidenten oder von der Gerichtskanzlei bezeichneten Ort unter deren Aufsicht einzusehen und gegen Entrichtung der vorgeschriebenen Gebühren Abschriften oder Auszüge von denselben zu verlangen.
 
-- 1)<sup>2</sup> Während der Dauer des Rechtsstreites dürfen Akten nur den nach dem BGFA<sup>2)</sup> zugelassenen Anwälten ausgehändigt werden. Diesen ist auch die Zustellung der Akten von Hand zu Hand gestattet.
+1)<sup>2</sup> Während der Dauer des Rechtsstreites dürfen Akten nur den nach dem BGFA[^art_102-1] zugelassenen Anwälten ausgehändigt werden. Diesen ist auch die Zustellung der Akten von Hand zu Hand gestattet.
+
+[^art_102-1]: SR 935.61
 
 #### Kassaführung
-
-#### 2/2004
 
 ##### § 103 <a id="art-103"></a>
 
 Die Kassaführung liegt dem Gerichtsschreiber und in den ohne dessen Beiziehung von den Gerichtspräsidenten zu besorgenden Angelegenheiten diesen ob.
-
-- 1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
-- 2) SR 935.61
-
-28
 
 ### XI. Richterliche Erkenntnisse
 
@@ -1054,7 +1059,7 @@ Für die Gültigkeit eines Urteils oder Beschlusses ist die absolute Mehrheit de
 
 <sup>2</sup> Soweit nicht die Voraussetzungen mündlicher Eröffnung mit Rechtswirksamkeit erfüllt sind, ist jedes Erkenntnis schriftlich zu eröffnen. Schriftlich eröffnete Erkenntnisse sind mit der Unterschrift des Präsidenten und des Gerichtsschreibers, soweit dieser mitzuwirken hat, und mit dem Amtsstempel zu versehen.
 
-2/2004 29
+2/2007 29
 
 <sup>3</sup> Kann einer Partei ein Erkenntnis nicht auf dem ordentlichen Weg bekanntgegeben werden, ist der Inhalt des Rechtsspruches im kantonalen Amtsblatt und nach Bedarf in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1064,19 +1069,23 @@ Für die Gültigkeit eines Urteils oder Beschlusses ist die absolute Mehrheit de
 
 <sup>1</sup> Jedes schriftlich eröffnete Urteil muss enthalten:
 
-- 1. das urteilende Gericht und dessen Zusammensetzung;
-- 2. den Tag der Ausfällung und des Versandes des Entscheides;
-- 3. Namen und Wohnort der Parteien (in Ehe-, Vaterschafts- und Vormundschaftssachen auch Heimatort und Geburtsdatum), Parteistellung und Vertreter;
-- 4. die Rechtsbegehren, über welche im Urteil entschieden wird;
-- 5. den Rechtsspruch (Dispositiv) unter Einschluss des Entscheides über die Kostentragung;
-- 6. die Entscheidungsgründe;
-- 7. die Rechtsmittelbelehrung.
+<sup>1.</sup> das urteilende Gericht und dessen Zusammensetzung;
+
+<sup>2.</sup> den Tag der Ausfällung und des Versandes des Entscheides;
+
+<sup>3.</sup> Namen und Wohnort der Parteien (in Ehe-, Vaterschafts- und Vormundschaftssachen auch Heimatort und Geburtsdatum), Parteistellung und Vertreter;
+
+<sup>4.</sup> die Rechtsbegehren, über welche im Urteil entschieden wird;
+
+<sup>5.</sup> den Rechtsspruch (Dispositiv) unter Einschluss des Entscheides über die Kostentragung;
+
+<sup>6.</sup> die Entscheidungsgründe;
+
+<sup>7.</sup> die Rechtsmittelbelehrung.
 
 <sup>2</sup> Bei mündlicher Bekanntgabe nach § 107 Absatz 1 genügt zur rechtswirksamen Eröffnung der in Ziffern 4 bis 7 aufgeführte Urteilsinhalt. Die Urteilsgründe sind sinngemäss und summarisch zu protokollieren.
 
 #### Begründung
-
-#### 2/2004
 
 ##### § 109 <a id="art-109"></a>
 
@@ -1084,10 +1093,7 @@ Für die Gültigkeit eines Urteils oder Beschlusses ist die absolute Mehrheit de
 
 <sup>2</sup> Verlangt eine Partei eine Begründung, ist das vollständige Urteil gemäss § 108 Absatz 1 den Parteien schriftlich zu eröffnen. Die Rechtsmittelfristen beginnen für alle Beteiligten mit der Zustellung dieses Urteils zu laufen.
 
-- 1)<sup>3</sup> Diese Grundsätze gelten auch für die im summarischen Verfahren erlassenen Verfügungen.
-- 1) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-30
+1)<sup>3</sup> Diese Grundsätze gelten auch für die im summarischen Verfahren erlassenen Verfügungen.
 
 #### Vorentscheide, Teilurteile
 
@@ -1107,9 +1113,11 @@ Für die Gültigkeit eines Urteils oder Beschlusses ist die absolute Mehrheit de
 
 #### Abschreibungsverfügungen
 
-##### § 111a<sup>1)</sup> <a id="art-111a"></a>
+##### § 111a[^art_111a-1] <a id="art-111a"></a>
 
 Die eine Streitsache erledigenden Entscheide aufgrund von Abstand vom Prozess, Vergleich oder Gegenstandslosigkeit können durch Verfügung des Gerichtspräsidenten getroffen werden.
+
+[^art_111a-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Rechtskraft
 
@@ -1123,7 +1131,7 @@ Die eine Streitsache erledigenden Entscheide aufgrund von Abstand vom Prozess, V
 
 1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2004 31
+2/2007 31
 
 ## Besonderer Teil
 
@@ -1145,18 +1153,13 @@ Der Friedensrichter erlässt unverzüglich die Vorladungen zum Vermittlungsvorst
 
 #### Vertretung
 
-#### 2/2004
-
 ##### § 115 <a id="art-115"></a>
 
-- 1)<sup>1</sup> Zum Vermittlungsvorstand müssen die Parteien persönlich erscheinen, sofern sie im Kanton wohnhaft sind. Vertretung oder Verbeiständung ist nicht zulässig.
-- 1)<sup>2</sup> Aus zureichenden Gründen kann der Friedensrichter eine Partei vom persönlichen Erscheinen dispensieren oder ihr die Verbeiständung gestatten.
+1)<sup>1</sup> Zum Vermittlungsvorstand müssen die Parteien persönlich erscheinen, sofern sie im Kanton wohnhaft sind. Vertretung oder Verbeiständung ist nicht zulässig.
+
+1)<sup>2</sup> Aus zureichenden Gründen kann der Friedensrichter eine Partei vom persönlichen Erscheinen dispensieren oder ihr die Verbeiständung gestatten.
 
 <sup>3</sup> Für die Vertretung gelten die Regeln des gerichtlichen Verfahrens. Überträgt eine Partei die Vertretung einem Anwalt oder einem anderen zugelassenen berufsmässigen Vertreter, hat sie die Gegenpartei so rechtzeitig zu orientieren, dass sich auch diese vertreten lassen kann.
-
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-32
 
 #### Art der Verhandlung
 
@@ -1188,7 +1191,7 @@ Einer Partei, die zum Vermittlungsvorstand nicht pünktlich erscheint oder die s
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2004 33
+2/2007 33
 
 #### Vergleich
 
@@ -1198,15 +1201,15 @@ Bei einer Einigung der Parteien nimmt der Friedensrichter den Vergleich in allen
 
 #### Einlassung in den Rechtsstreit
 
-##### § 121<sup>1)</sup> <a id="art-121"></a>
+##### § 121[^art_121-1] <a id="art-121"></a>
 
 <sup>1</sup> Die Einlassung in den Rechtsstreit ist als vollendet zu betrachten, wenn der Kläger sein Rechtsbegehren eröffnet, der Beklagte darauf seine Erklärung abgegeben und der Friedensrichter den Ausgleichsversuch ohne Erfolg abgeschlossen hat.
 
 <sup>2</sup> Die Einrede der örtlichen Unzuständigkeit muss spätestens mit der Klageantwort erhoben werden.
 
-#### Weisung
+[^art_121-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
-#### 2/2004
+#### Weisung
 
 ##### § 122 <a id="art-122"></a>
 
@@ -1214,25 +1217,29 @@ Bei einer Einigung der Parteien nimmt der Friedensrichter den Vergleich in allen
 
 <sup>2</sup> Sie soll enthalten:
 
-- 1. den Ort und die Zeit des Vorstandes;
-- 2. die Bezeichnung der Parteien mit Namen oder Firma und Adresse, bei natürlichen Personen zudem mit Vornamen, Geburtsdatum und Beruf. In familienrechtlichen Streitigkeiten sind auch Heimatort und Konfession anzugeben;
-- 3. den Namen und die Adresse allfälliger Vertreter;
-- 4. die Angabe des Streitgegenstandes und die Erklärungen der Parteien über dessen Wert;
-- 5. das Gericht, an welches die Streitsache gewiesen wird, sei es von Gesetzes wegen oder auf Grund einer Parteivereinbarung gemäss § 49 Absatz 3;
-- 6. die Unterschrift und den Amtsstempel des Friedensrichters;
-- 7. den Tag der Anbringung des Vorstandsbegehrens und die Frist, innert der die Weisung beim Gerichtspräsidenten eingereicht werden muss.
+<sup>1.</sup> den Ort und die Zeit des Vorstandes;
+
+<sup>2.</sup> die Bezeichnung der Parteien mit Namen oder Firma und Adresse, bei natürlichen Personen zudem mit Vornamen, Geburtsdatum und Beruf. In familienrechtlichen Streitigkeiten sind auch Heimatort und Konfession anzugeben;
+
+<sup>3.</sup> den Namen und die Adresse allfälliger Vertreter;
+
+<sup>4.</sup> die Angabe des Streitgegenstandes und die Erklärungen der Parteien über dessen Wert;
+
+<sup>5.</sup> das Gericht, an welches die Streitsache gewiesen wird, sei es von Gesetzes wegen oder auf Grund einer Parteivereinbarung gemäss § 49 Absatz 3;
+
+<sup>6.</sup> die Unterschrift und den Amtsstempel des Friedensrichters;
+
+<sup>7.</sup> den Tag der Anbringung des Vorstandsbegehrens und die Frist, innert der die Weisung beim Gerichtspräsidenten eingereicht werden muss.
 
 <sup>3</sup> Für die Widerklage ist eine besondere Weisung auszustellen, für welche die gleichen Vorschriften gelten.
 
-- 1) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-34
-
 #### Zweifel über die Kompetenz
 
-##### § 123<sup>1)</sup> <a id="art-123"></a>
+##### § 123[^art_123-1] <a id="art-123"></a>
 
 Ist zweifelhaft, an welche Gerichtsbehörde die Weisung auszustellen ist, kann das Obergericht um massgebende Wegleitung angegangen werden. Nach Eingang derselben wird die Weisung ohne neuen Vorstand ausgefertigt und dem Kläger unter gleichzeitiger Mitteilung an den Beteiligten zugestellt.
+
+[^art_123-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
 #### Säumnisweisung
 
@@ -1242,9 +1249,11 @@ Bleibt die beklagte Partei ohne ausreichende Entschuldigung an zwei Vermittlungs
 
 #### Verfall der Weisung
 
-##### § 125<sup>2)</sup> <a id="art-125"></a>
+##### § 125[^art_125-1] <a id="art-125"></a>
 
 Eine vom Friedensrichter ausgefertigte Weisung muss im Original bei Folge der Nichtigkeit innert 30 Tagen vom Tage des abschliessenden Vermittlungsvorstandes oder in den Fällen von § 123 von der endgültigen Ausfertigung an gerechnet beim zuständigen Gericht eingereicht werden.
+
+[^art_125-1]: SR 210
 
 #### Abstandserklärung
 
@@ -1262,7 +1271,7 @@ Nimmt ein Kläger vom Vermittlungsverfahren Abstand, hat der Friedensrichter hie
 
 1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2004 35
+2/2007 35
 
 #### Protokollführung
 
@@ -1296,20 +1305,25 @@ Durch Einreichung der Weisung beim Präsidenten des zuständigen Gerichtes wird 
 
 #### Einreichen von Weisungssurrogaten
 
-#### 2/2004
-
 ##### § 132 <a id="art-132"></a>
 
 An Stelle der Weisung tritt:
 
-- 1.<sup>1)</sup> bei den ohne Vermittlungsvorstand anhängig zu machenden Streitigkeiten grundsätzlich eine schriftliche Eingabe, welche die für die Weisung erforderlichen Angaben sinngemäss enthalten soll;
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
+<sup>1.[^art_132-1]</sup> bei den ohne Vermittlungsvorstand anhängig zu machenden Streitigkeiten grundsätzlich eine schriftliche Eingabe, welche die für die Weisung erforderlichen Angaben sinngemäss enthalten soll;
 
-36 2.<sup>1)</sup> bei vormundschaftlichen Massnahmen Bericht und Antrag der Vormundschaftsbehörde (§ 3 Ziffer 21 EG ZGB<sup>2)</sup>);
+<sup>2.[^art_132-2]</sup> bei vormundschaftlichen Massnahmen Bericht und Antrag der Vormundschaftsbehörde (§ 3 Ziffer 21 EG ZGB[^art_132-3];
 
-<sup>3.<sup>1)</sup></sup> bei Ehescheidungen und Ehetrennungen auf gemeinsames Begehren eine von beiden Parteien unterzeichnete schriftliche Eingabe, welche zusätzlich zu den Angaben gemäss Ziffer 1 eine Erklärung über den gemeinsamen Scheidungs- oder Trennungswillen, eine vollständige oder teilweise Vereinbarung über die Scheidungs- oder Trennungsfolgen mit den nötigen Belegen und allfällige gemeinsame Anträge hinsichtlich der Kinder sowie bei Teileinigung die durch das Gericht zu beurteilenden Scheidungs- oder Trennungsfolgen enthalten soll;
+<sup>3.[^art_132-4]</sup> bei Ehescheidungen und Ehetrennungen auf gemeinsames Begehren eine von beiden Parteien unterzeichnete schriftliche Eingabe, welche zusätzlich zu den Angaben gemäss Ziffer 1 eine Erklärung über den gemeinsamen Scheidungs- oder Trennungswillen, eine vollständige oder teilweise Vereinbarung über die Scheidungs- oder Trennungsfolgen mit den nötigen Belegen und allfällige gemeinsame Anträge hinsichtlich der Kinder sowie bei Teileinigung die durch das Gericht zu beurteilenden Scheidungs- oder Trennungsfolgen enthalten soll;
+
+<sup>3a.[^art_132-5]bei</sup> Auflösung einer eingetragenen Partnerschaft auf gemeinsames Begehren eine von beiden Parteien unterzeichnete schriftliche Eingabe, welche sinngemäss die Angaben gemäss Ziffer 3 enthält;
 
 <sup>4.</sup> bei Hauptinterventionen die in § 24 vorgesehene schriftliche Eingabe.
+
+[^art_132-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_132-2]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_132-3]: SR 210
+[^art_132-4]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_132-5]: SR 220
 
 #### Andere Begehren
 
@@ -1335,15 +1349,17 @@ An Stelle der Weisung tritt:
 
 <sup>3</sup> Im übrigen werden die anhängig gemachten Fälle in der Reihenfolge und unter dem Datum ihres Eingangs im Einschreibungsmanual vorgemerkt.
 
-1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) 210
+1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) 210 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007.
 
-2/2004 37
+2/2007 37
 
 #### Behebung von Mängeln
 
-##### § 135<sup>1)</sup> <a id="art-135"></a>
+##### § 135[^art_135-1] <a id="art-135"></a>
 
 Entspricht der Inhalt einer Weisung oder der an die Stelle der Weisung tretenden schriftlichen Eingabe den gesetzlichen Anforderungen nicht, ist das Rechtsbegehren oder die Bezeichnung des Streitwertes undeutlich oder mangelhaft oder sind die vorgeschriebenen Belege nicht beigefügt, setzt der Gerichtspräsident dem Kläger oder den Parteien eine kurze Frist an, um den Fehler zu verbessern beziehungsweise vom Friedensrichter verbessern zu lassen.
+
+[^art_135-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
 #### Vorbereitung der Verhandlung
 
@@ -1365,21 +1381,19 @@ Nach Einschreibung des Rechtsstreites hat der Gerichtspräsident alle Massnahmen
 
 #### Klageschrift
 
-#### 2/2004
-
 ##### § 138 <a id="art-138"></a>
 
 <sup>1</sup> Wird eine dem ordentlichen Verfahren unterliegende Streitsache mit einem Streitwert über Fr. 8000.– anhängig gemacht, ist mit der Weisung eine Klageschrift einzureichen.
 
 <sup>2</sup> Die Klageschrift soll enthalten:
 
-- 1. die Namen und den Wohnort der Parteien, ihre Eigenschaft als Kläger oder Beklagte sowie die Bezeichnung allfälliger Nebenpersonen zum Beispiel der Anwälte und anderer Bevollmächtigter;
-- 2. das Rechtsbegehren;
-- 3. die Angabe des Streitwertes;
-- 4. eine ausreichende Darstellung der Klagegründe;
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
+<sup>1.</sup> die Namen und den Wohnort der Parteien, ihre Eigenschaft als Kläger oder Beklagte sowie die Bezeichnung allfälliger Nebenpersonen zum Beispiel der Anwälte und anderer Bevollmächtigter;
 
-38 die Bezeichnung allfälliger Beweismittel;
+<sup>2.</sup> das Rechtsbegehren;
+
+<sup>3.</sup> die Angabe des Streitwertes; eine ausreichende Darstellung der Klagegründe;
+
+<sup>5.</sup> die Bezeichnung allfälliger Beweismittel;
 
 <sup>6.</sup> das Datum und die Unterschrift des Klägers oder dessen Bevollmächtigten.
 
@@ -1409,7 +1423,7 @@ Ist die Klageantwort nicht rechtzeitig eingereicht worden, ist der beklagten Par
 
 Tatsachen und Anträge, die nicht in den Prozessschriften enthalten sind, können zwar in der Hauptverhandlung noch geltend gemacht werden, doch werden unentschuldbare Unvollständigkeiten mit Ordnungsbusse bestraft; zudem kann das Gericht Verschiebung der Tagfahrt und Zustellung eines Protollauszuges auf Kosten der fehlbaren Partei beschliessen.
 
-2/2004 39
+2/2007 39
 
 #### Referentenaudienz
 
@@ -1441,13 +1455,9 @@ Steht der Anhandnahme einer Klage nichts im Weg und ist der Schriftenwechsel, wo
 
 #### Dauer
 
-#### 2/2004
-
 ##### § 145 <a id="art-145"></a>
 
 Die Hauptverhandlung soll in der Regel in einer Gerichtssitzung beendigt werden. Wenn durch pflichtwidriges Verhalten einer Partei wesentlicher prozessualer Mehraufwand entsteht, sind ihr die verursachten Kosten zu überbinden. Gegebenenfalls ist sie zu einer angemessenen Entschädigung an die Gegenpartei zu verpflichten. Das Gericht kann überdies die Ausfällung einer Ordnungsbusse und die peremtorische Vorladung für die nächste Tagfahrt beschliessen.
-
-40
 
 #### Eventualmaxime
 
@@ -1487,7 +1497,7 @@ Das Gericht kann das Verfahren zunächst auf einzelne Fragen beschränken, wenn 
 
 <sup>1</sup> Wenn nach der Hauptverhandlung ein Beweisverfahren notwendig geworden ist, muss zur Abnahme der Beweise, soweit sie vor dem urteilenden Gericht selbst stattfindet, sowie zur Würdigung der Beweisergebnisse und zur Urteilsfällung eine Verhandlung angeordnet werden. Jeder Partei steht in der Regel nur ein Vortrag zu.
 
-2/2004 41
+2/2007 41
 
 <sup>2</sup> Die Beweiswürdigung findet mündlich im Anschluss an die Beweisabnahme statt. Das Gericht kann nach Anhören der Parteien schriftliche Beweiswürdigung beschliessen. Die Parteien können auf eine Beweiswürdigung verzichten.
 
@@ -1495,45 +1505,63 @@ Das Gericht kann das Verfahren zunächst auf einzelne Fragen beschränken, wenn 
 
 #### Anwendungsbereich
 
-#### 2/2004
-
 ##### § 150 <a id="art-150"></a>
 
 Im beschleunigten Verfahren werden behandelt:
 
-- 01. Streitigkeiten aus Verträgen zwischen Letztverbrauchern und Anbietern (Artikel 31<sup>sexies</sup> Absatz 3 BV<sup>1)</sup>);
-- 02. Klagen betreffend das Recht auf Gegendarstellung (Artikel 28l ZGB<sup>2)</sup>);
-- 03. Streitigkeiten über die Unterhaltspflicht (Artikel 279 ZGB);
-- 04. Klagen auf Gewährleistung im Viehhandel (Artikel 202 OR<sup>3)</sup>);
-- 05.<sup>4)</sup>sämtliche Streitigkeiten aus dem Mietverhältnis gemäss Artikel 253 bis 274g OR);
-- 06.<sup>4)</sup>Streitigkeiten aus dem Arbeitsverhältnis gemäss Artikel 343 Absatz 2 OR sowie die Streitigkeiten gemäss Bundesgesetz über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben vom 17. Dezember 1993<sup>5)</sup>;
-- 07.<sup>4)</sup>die Erstreckung landwirtschaftlicher Pachtverhältnisse (Artikel 26 LPG<sup>6)</sup>);
+<sup>01.</sup> Streitigkeiten aus Verträgen zwischen Letztverbrauchern und Anbietern (Artikel 31<sup>sexies</sup> Absatz 3 BV[^art_150-1];
 
-07a.<sup>7)</sup>Klagen zur Durchsetzung des Auskunftsrechts (Artikel 15 Absatz 4 DSG<sup>8)</sup>);
+<sup>02.</sup> Klagen betreffend das Recht auf Gegendarstellung (Artikel 28l ZGB[^art_150-2];
 
-- 08.<sup>4)</sup>die Aufhebung oder Einstellung der Betreibung (Artikel 85a SchKG<sup>9)</sup>);
-- 09.<sup>4)</sup>Widerspruchsklagen (Artikel 107 Absatz 5 und 108 Absatz 1 SchKG);
-- 1) Jetzt Art. 97 Abs. 3 BV; SR 101.
-- 2) SR 210
-- 3) SR 220
-- 4) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 5) SR 822.14
-- 6) SR 221.213.2
-- 7) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-- 8) SR 235.1
-- 9) SR 281.1
+<sup>03.</sup> Streitigkeiten über die Unterhaltspflicht (Artikel 279 ZGB);
 
-42 10.<sup>1)</sup>Klagen über den Anschluss von Ehegatten, Kindern, Grosskindern, Mündeln, Verbeiständeten und Pfründern an eine Pfändung (Artikel 111 SchKG, Artikel 529 OR);
+<sup>04.</sup> Klagen auf Gewährleistung im Viehhandel (Artikel 202 OR[^art_150-3];
 
-<sup>11.<sup>1)</sup>Klagen</sup> auf Lastenbereinigung (Artikel 140 Absatz 2 SchKG);
+<sup>05.[^art_150-4]sämtliche</sup> Streitigkeiten aus dem Mietverhältnis gemäss Artikel 253 bis 274g OR);
 
-<sup>12.<sup>1)</sup>Klagen</sup> über die Anfechtung des Kollokationsplans (Artikel 148, 157 und 250 SchKG);
+<sup>06.[^art_150-5]Streitigkeiten</sup> aus dem Arbeitsverhältnis gemäss Artikel 343 Absatz 2 OR sowie die Streitigkeiten gemäss Bundesgesetz über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben vom 17. Dezember 1993[^art_150-6];
 
-<sup>13.<sup>1)</sup>Aussonderungsklagen</sup> (Artikel 242 SchKG);
+<sup>07.[^art_150-7]die</sup> Erstreckung landwirtschaftlicher Pachtverhältnisse (Artikel 26 LPG[^art_150-8];
 
-<sup>14.<sup>1)</sup>Klagen</sup> auf Rückschaffung von Retentionsgegenständen (Artikel 284 SchKG).
+<sup>07a.[^art_150-9]Klagen</sup> zur Durchsetzung des Auskunftsrechts (Artikel 15 Absatz 4 DSG[^art_150-10];
 
-<sup>15.<sup>2)</sup>Klagen</sup> gemäss § 92 des Planungs- und Baugesetzes vom 16. August 1995<sup>3)</sup>.
+<sup>08.[^art_150-11]die</sup> Aufhebung oder Einstellung der Betreibung (Artikel 85a SchKG[^art_150-12];
+
+<sup>09.[^art_150-13]Widerspruchsklagen</sup> (Artikel 107 Absatz 5 und 108 Absatz 1 SchKG);
+
+<sup>10.[^art_150-14]Klagen</sup> über den Anschluss von Ehegatten, eingetragenen Partnern, Kindern, Grosskindern, Mündeln, Verbeiständeten und Pfründern an eine Pfändung (Artikel 111 SchKG[^art_150-15], Artikel 529 OR[^art_150-16];
+
+<sup>11.[^art_150-17]Klagen</sup> auf Lastenbereinigung (Artikel 140 Absatz 2 SchKG);
+
+<sup>12.[^art_150-18]Klagen</sup> über die Anfechtung des Kollokationsplans (Artikel 148, 157 und 250 SchKG);
+
+<sup>13.[^art_150-19]Aussonderungsklagen</sup> (Artikel 242 SchKG);
+
+<sup>14.[^art_150-20]Klagen</sup> auf Rückschaffung von Retentionsgegenständen (Artikel 284 SchKG).
+
+<sup>15.[^art_150-21]Klagen</sup> gemäss § 92 des Planungs- und Baugesetzes vom 16. August 1995<sup>6)</sup>.
+
+[^art_150-1]: Jetzt Art. 97 Abs. 3 BV; SR 101.
+[^art_150-2]: SR 210
+[^art_150-3]: SR 220
+[^art_150-4]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_150-5]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_150-6]: SR 822.14
+[^art_150-7]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_150-8]: SR 221.213.2
+[^art_150-9]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_150-10]: SR 235.1
+[^art_150-11]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_150-12]: SR 281.1
+[^art_150-13]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_150-14]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_150-15]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
+[^art_150-16]: Fassung gemäss § 85 EG ZGB vom 3. Juli 1991; 210.
+[^art_150-17]: 210
+[^art_150-18]: 210
+[^art_150-19]: 210
+[^art_150-20]: 210
+[^art_150-21]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Verfahrensvorschriften
 
@@ -1543,7 +1571,7 @@ Es gelten folgende besondere Vorschriften:
 
 <sup>1.</sup> jede Vorladung ist peremtorisch, sie muss als solche bezeichnet sein;
 
-<sup>2.<sup>1)</sup></sup> sämtliche Fristen dieses Gesetzes mit Ausnahmen der Frist für die Berufungserklärung und der Rekursfrist sind auf die Hälfte herabgesetzt;
+<sup>2.[^art_151-1]</sup> sämtliche Fristen dieses Gesetzes mit Ausnahmen der Frist für die Berufungserklärung und der Rekursfrist sind auf die Hälfte herabgesetzt;
 
 <sup>3.</sup> die Erstreckung einer vom Richter angesetzten Frist ist nur aus triftigen Gründen und höchstens im Ausmass der ursprünglichen Dauer zulässig;
 
@@ -1551,9 +1579,11 @@ Es gelten folgende besondere Vorschriften:
 
 <sup>5.</sup> die Fälle geniessen vor den übrigen Geschäften grundsätzlich Vorrang.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 3) 700
+1\) Fassung gemäss G vom 20. Dezember 2006, vom Bund genehmigt am 20. April 2007, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 281.1 3) SR 220 4) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 5) Fassung gemäss G betreffend die Umsetzung des Projektes Brevi vom 21. November 2001, in Kraft gesetzt auf den 1. April 2002. 6) 700
 
-2/2004 43
+2/2007 43
+
+[^art_151-1]: 210
 
 ### V. Untersuchungsverfahren
 
@@ -1563,39 +1593,40 @@ Es gelten folgende besondere Vorschriften:
 
 Das Untersuchungsverfahren greift Platz:
 
-- 1.<sup>1)</sup> in allen Streitigkeiten über das Ehe- oder Kindesverhältnis;
-- 2.<sup>2)</sup> bei der Anordnung oder Aufhebung vormundschaftlicher Massnahmen (§ 3 Ziffer 21 EG ZGB<sup>3)</sup>).
+<sup>1.[^art_152-1]</sup> in allen Streitigkeiten über das Ehe- oder Kindesverhältnis;
+
+<sup>1a.[^art_152-2]in</sup> allen Streitigkeiten über das Verhältnis in eingetragener Partnerschaft;
+
+<sup>2.[^art_152-3]</sup> bei der Anordnung oder Aufhebung vormundschaftlicher Massnahmen (§ 3 Ziffer 21 EG ZGB[^art_152-4].
+
+[^art_152-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_152-2]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
+[^art_152-3]: Fassung gemäss § 85 EG ZGB vom 3. Juli 1991; 210.
+[^art_152-4]: 210
 
 #### Abklärung des Sachverhalts
 
-##### § 153<sup>4)</sup> <a id="art-153"></a>
+##### § 153[^art_153-1] <a id="art-153"></a>
 
-- 1)<sup>1</sup> Nach Eingang der Weisung oder der an die Stelle der Weisung tretenden schriftlichen Eingabe lädt der Gerichtspräsident die Parteien zu einer persönlichen Einvernahme vor und ordnet von Amtes wegen alles an, was zur Abklärung des Sachverhalts nötig ist. Er kann Zeugen einvernehmen, Berichte und Urkunden von Amtsstellen oder Behörden einfordern und Gutachten einholen. Dabei soll er die Sammlung des Beweismaterials soweit fördern, dass die Beweiswürdigung und die Urteilsfällung in Verbindung mit der Hauptverhandlung vor sich gehen können.
+1)<sup>1</sup> Nach Eingang der Weisung oder der an die Stelle der Weisung tretenden schriftlichen Eingabe lädt der Gerichtspräsident die Parteien zu einer persönlichen Einvernahme vor und ordnet von Amtes wegen alles an, was zur Abklärung des Sachverhalts nötig ist. Er kann Zeugen einvernehmen, Berichte und Urkunden von Amtsstellen oder Behörden einfordern und Gutachten einholen. Dabei soll er die Sammlung des Beweismaterials soweit fördern, dass die Beweiswürdigung und die Urteilsfällung in Verbindung mit der Hauptverhandlung vor sich gehen können.
 
 <sup>2</sup> Die Einvernahme der Parteien und der Zeugen erfolgt in Abwesenheit von Dritten und insbesondere von Rechtsvertretern. Eine Konfrontation von Parteien oder Zeugen ist zulässig.
 
 <sup>3</sup> In Ehesachen sind amtliche Bescheinigungen über die Zivilstandsverhältnisse der Parteien, in Vaterschaftssachen ein amtlicher Geburtsschein einzuholen.
 
-#### Partei- und Zeugeneinvernahmen
+[^art_153-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
-#### 2/2004
+#### Partei- und Zeugenein-
 
 ##### § 154 <a id="art-154"></a>
 
 <sup>1</sup> Die Vorschriften der §§ 65 und 219 bis 222 finden im Untersuchungsverfahren keine Anwendung.
 
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Fassung gemäss § 85 EG ZGB vom 3. Juli 1991; 210.
-- 3) 210
-- 4) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-44
-
 <sup>2</sup> Eine Partei, die sich trotz gehöriger Vorladung zur persönlichen Einvernahme vor dem Gerichtspräsidenten nicht stellt, wird, wenn sie ihr Ausbleiben nicht zu entschuldigen vermag, in eine Ordnungsbusse verfällt. Bei zweimaligem Ungehorsam des Klägers wird die Klage abgeschrieben. Erscheint der Beklagte zweimal nicht, ist er zum persönlichen Erscheinen an der Hauptverhandlung peremtorisch vorzuladen; liegt eine Säumnisweisung vor, tritt diese Rechtsfolge schon bei einmaligem Ausbleiben ein.
 
 #### Akteneinsicht, Aktenvervollständigung
 
-##### § 155<sup>1)</sup> <a id="art-155"></a>
+##### § 155[^art_155-1] <a id="art-155"></a>
 
 <sup>1</sup> Sobald nach Ansicht des Gerichtspräsidenten der Sachverhalt genügend abgeklärt ist, macht er den Parteien hievon Mitteilung unter Ansetzung einer Frist, innert welcher sie Einsicht in die Akten nehmen und allfällige Aktenergänzungsbegehren einreichen können.
 
@@ -1603,17 +1634,21 @@ Das Untersuchungsverfahren greift Platz:
 
 <sup>3</sup> Wird ein Gesuch um Aktenergänzung nicht rechtzeitig eingereicht, finden die Vorschriften des § 145 entsprechende Anwendung.
 
+[^art_155-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+
 #### Weiteres Verfahren im allgemeinen
 
-##### § 156<sup>1)</sup> <a id="art-156"></a>
+##### § 156[^art_156-1] <a id="art-156"></a>
 
 <sup>1</sup> Im übrigen gelten die Bestimmungen über das ordentliche Verfahren. Eine Klageschrift ist nicht zulässig.
 
 <sup>2</sup> Auf Antrag der Parteien kann, namentlich wenn die Tragweite des Prozessgegenstandes beschränkt ist, ohne Parteiverhandlung aufgrund der Akten geurteilt werden. Jede Partei kann ihr Einverständnis bis zur Urteilsfällung ohne Angabe von Gründen widerrufen.
 
+[^art_156-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+
 #### Weiteres Verfahren in Ehescheidungs- und Ehetrennungssachen auf gemeinsames Begehren
 
-##### § 157<sup>1)</sup> <a id="art-157"></a>
+##### § 157[^art_157-1] <a id="art-157"></a>
 
 <sup>1</sup> Bei Ehescheidungen oder Ehetrennungen auf gemeinsames Begehren mit umfassender Einigung der Parteien entscheidet der Gerichtspräsident als Einzelrichter.
 
@@ -1621,48 +1656,57 @@ Das Untersuchungsverfahren greift Platz:
 
 1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-2/2004 45
+2/2007 45
+
+[^art_157-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
 
 #### Weiteres Verfahren in Ehescheidungs- und Ehetrennungssachen bei Wechsel zur Klage
 
-##### § 157a<sup>1)</sup> <a id="art-157a"></a>
+##### § 157a[^art_157a-1] <a id="art-157a"></a>
 
 <sup>1</sup> Gelangt der Gerichtspräsident zum Schluss, dass die Voraussetzungen für eine Ehescheidung oder Ehetrennung auf gemeinsames Begehren nicht erfüllt sind, setzt er den Ehegatten eine Frist, innert welcher sie die Erklärung abgeben müssen, dass sie den Prozess im Sinne einer Klage weiterführen wollen.
 
 <sup>2</sup> Nach Durchführung der ergänzenden Sachverhaltsabklärung überweist der Gerichtspräsident die Streitsache der Bezirksgerichtlichen Kommission zum Entscheid.
 
+[^art_157a-1]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+
+#### Auflösung einer eingetragenen Partnerschaft
+
+##### § 157b[^art_157b-1] <a id="art-157b"></a>
+
+Die Bestimmungen der §§ 157 und 157a finden sinngemäss auch Anwendung auf die Auflösung einer eingetragenen Partnerschaft auf gemeinsames Begehren oder durch Klage.
+
+[^art_157b-1]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
+
 ### VI. Ordentliches Verfahren vor dem Einzelrichter
 
 #### Friedensrichter
 
-##### § 158<sup>2)</sup> <a id="art-158"></a>
+##### § 158[^art_158-1] <a id="art-158"></a>
 
 <sup>1</sup> Bleibt der Vermittlungsversuch in einer den Betrag von Fr. 500.– nicht übersteigenden Streitigkeit erfolglos, geht der Friedensrichter soweit möglich sofort zur richterlichen Beurteilung über.
 
 <sup>2</sup> Bei der Abklärung des Sachverhalts ist der Friedensrichter nicht an die strengen Regeln des Zivilprozesses gebunden. Den Parteien stehen alle Beweismittel von § 186 offen.
 
+[^art_158-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Gerichtspräsident
 
-##### § 159<sup>2)</sup> <a id="art-159"></a>
+##### § 159[^art_159-1] <a id="art-159"></a>
 
 <sup>1</sup> Soweit der Gerichtspräsident endgültig entscheidet, hat er in der Hauptverhandlung dahin zu wirken, dass sich die Parteien über alle erheblichen Tatsachen vollständig erklären und die sachdienlichen Anträge stellen.
 
 <sup>2</sup> Wird eine zweite Verhandlung notwendig, setzt er den nächsten Verhandlungstag mit einer möglichst kurzen Verwirkungsfrist fest und trifft von Amtes wegen die zur Durchführung des allfällig erforderlichen Beweisverfahrens nötigen Anordnungen.
 
-#### Protokollierung
+[^art_159-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
-#### 2/2004
+#### Protokollierung
 
 ##### § 160 <a id="art-160"></a>
 
-- 2)<sup>1</sup> Der Friedensrichter führt sein Protokoll selbst. Die Einzelrichter ziehen zur Protokollführung über die Verhandlungen den Gerichtsschreiber bei.
+1)<sup>1</sup> Der Friedensrichter führt sein Protokoll selbst. Die Einzelrichter ziehen zur Protokollführung über die Verhandlungen den Gerichtsschreiber bei.
 
 <sup>2</sup> Die Sachdarstellung der Parteien sowie die Aussagen von Zeugen und Sachverständigen sind nur nach ihrem wesentlichen Inhalt in das Protokoll aufzunehmen.
-
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-46
 
 ### VII. Summarisches Verfahren
 
@@ -1680,29 +1724,35 @@ Das summarische Verfahren greift Platz:
 
 <sup>3.</sup> bei Verfügungen gemäss Bundesprivatrecht (§§ 172 bis 174);
 
-<sup>4.</sup> bei Verfügungen gemäss SchKG<sup>1)</sup> (§ 175);
+<sup>4.</sup> bei Verfügungen gemäss SchKG[^art_161-1] (§ 175);
 
 <sup>5.</sup> für vorsorgliche Massnahmen in hängigen Prozessen.
 
+[^art_161-1]: SR 210
+
 #### Verfahren
 
-##### § 162<sup>2)</sup> <a id="art-162"></a>
+##### § 162[^art_162-1] <a id="art-162"></a>
 
 <sup>1</sup> Im summarischen Verfahren wird in der Regel ein Schriftenwechsel durchgeführt, ein zweiter Schriftenwechsel nur, wenn triftige Gründe bestehen.
 
 <sup>2</sup> Der Gerichtspräsident kann von Amtes wegen oder auf Antrag der Parteien eine mündliche Verhandlung durchführen.
 
-<sup>3</sup> Der Gerichtspräsident kann den Sachverhalt in der Regel durch das Einholen von Urkunden, Amtsberichten oder Gutachten, durch Augenschein oder Befragung der Parteien abklären. 3)<sup>4</sup> Im Eheschutzverfahren sind die Parteien persönlich anzuhören. Zudem kann der Gerichtspräsident die Kinder befragen und Zeugen einvernehmen. Die Anhörungen und Zeugeneinvernahmen erfolgen in Abwesenheit von Dritten und insbesondere von Rechtsvertretern. Die Parteien haben Gelegenheit, die vom Gerichtspräsidenten gesammelten Beweise mündlich oder schriftlich zu würdigen. 3)<sup>5</sup> Der Gerichtspräsident kann den Gerichtsschreiber beiziehen.
+<sup>3</sup> Der Gerichtspräsident kann den Sachverhalt in der Regel durch das Einholen von Urkunden, Amtsberichten oder Gutachten, durch Augenschein oder Befragung der Parteien abklären.
+
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) SR 281.1
+
+2/2007 47 1)<sup>4</sup> Im Eheschutzverfahren sind die Parteien persönlich anzuhören. Zudem kann der Gerichtspräsident die Kinder befragen und Zeugen einvernehmen. Die Anhörungen und Zeugeneinvernahmen erfolgen in Abwesenheit von Dritten und insbesondere von Rechtsvertretern. Die Parteien haben Gelegenheit, die vom Gerichtspräsidenten gesammelten Beweise mündlich oder schriftlich zu würdigen.
+
+1)<sup>5</sup> Der Gerichtspräsident kann den Gerichtsschreiber beiziehen.
+
+[^art_162-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 #### Vorläufige Verfügung
 
 ##### § 163 <a id="art-163"></a>
 
 Liegt Gefahr im Verzug, kann der Richter auf Antrag vorläufige Verfügungen treffen.
-
-1\) SR 281.1 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2/2004 47
 
 ### B. Befehlsverfahren
 
@@ -1712,10 +1762,13 @@ Liegt Gefahr im Verzug, kann der Richter auf Antrag vorläufige Verfügungen tre
 
 Es liegt in der Aufgabe des Bezirksgerichtspräsidenten, auf Begehren einer Partei und, sofern dessen Berechtigung glaubhaft gemacht ist, diejenigen Verfügungen zu treffen, die dazu dienen:
 
-- 1. den bestehenden Zustand gegen unerlaubte Selbsthilfe oder eigenmächtige Eingriffe und Störungen zu schützen;
-- 2. den redlichen Besitz, sei er bereits verloren gegangen oder werde er erst bedroht, aufrechtzuerhalten;
-- 3. klare Ansprüche bei nichtstreitigen oder sofort beweisbaren tatsächlichen Verhältnissen, insbesondere zur Ausweisung von Mietern und Pächtern, durchzusetzen;
-- 4. rechtskräftige gerichtliche Entscheide gemäss § 260 zu vollstrecken.
+<sup>1.</sup> den bestehenden Zustand gegen unerlaubte Selbsthilfe oder eigenmächtige Eingriffe und Störungen zu schützen;
+
+<sup>2.</sup> den redlichen Besitz, sei er bereits verloren gegangen oder werde er erst bedroht, aufrechtzuerhalten;
+
+<sup>3.</sup> klare Ansprüche bei nichtstreitigen oder sofort beweisbaren tatsächlichen Verhältnissen, insbesondere zur Ausweisung von Mietern und Pächtern, durchzusetzen;
+
+<sup>4.</sup> rechtskräftige gerichtliche Entscheide gemäss § 260 zu vollstrecken.
 
 #### Anordnungen
 
@@ -1723,20 +1776,17 @@ Es liegt in der Aufgabe des Bezirksgerichtspräsidenten, auf Begehren einer Part
 
 Die Verfügungen im Befehlsverfahren können bestehen:
 
-- 1. in Befehlen oder Verboten gegen bestimmte Personen unter Androhung von Ordnungsbussen oder anderer durch die Verhältnisse gerechtfertigter Nachteile wie der Überweisung an den Strafrichter wegen Ungehorsams;
-- 2. in Massnahmen, die den Beklagten an der Verfügung über bestimmte Gegenstände hindern wie Beschlagnahme, Sperrung öffentlicher Register oder Beauftragung eines Dritten mit der Wahrung von Parteiinteressen. Verfügungsbeschränkungen sind im Grundbuch anzumerken.
+<sup>1.</sup> in Befehlen oder Verboten gegen bestimmte Personen unter Androhung von Ordnungsbussen oder anderer durch die Verhältnisse gerechtfertigter Nachteile wie der Überweisung an den Strafrichter wegen Ungehorsams;
+
+<sup>2.</sup> in Massnahmen, die den Beklagten an der Verfügung über bestimmte Gegenstände hindern wie Beschlagnahme, Sperrung öffentlicher Register oder Beauftragung eines Dritten mit der Wahrung von Parteiinteressen. Verfügungsbeschränkungen sind im Grundbuch anzumerken.
 
 #### Allgemeine Verbote
-
-#### 2/2004
 
 ##### § 166 <a id="art-166"></a>
 
 <sup>1</sup> Verbote, die sich gegen einen unbestimmten Personenkreis richten, namentlich zum Schutz dinglicher Rechte werden erlassen, wenn der Kläger sein Recht nachweist und die Störung glaubhaft macht.
 
 <sup>2</sup> Mit dem Verbot wird für Ungehorsame, die kein besseres Recht nachzuweisen vermögen, Überweisung an das Bezirksamt und Busse bis zu Fr. 500.– angedroht. Der Richter lässt Verbot und Androhung soweit nötig öffentlich bekanntmachen. Er kann den Berechtigten ermächtigen, an Ort und Stelle Verbotstafeln anzubringen.
-
-48
 
 #### Klagefrist
 
@@ -1758,6 +1808,8 @@ Bedürfen die Verhältnisse, mit Rücksicht auf welche eine Verfügung nachgesuc
 
 Könnte der Gegenpartei aus der vorsorglichen Verfügung ein Schaden erwachsen, hat der Gerichtspräsident den Erlass derselben davon abhängig zu machen, dass der Gesuchsteller innert bestimmter kurzer Frist für die mutmassliche Schädigung Sicherheit leistet.
 
+2/2007 49
+
 ### C. Beweissicherung
 
 #### Voraussetzungen
@@ -1768,54 +1820,55 @@ Der Bezirksgerichtspräsident nimmt vor Eintritt der Rechtshängigkeit eines Pro
 
 #### Abnahme von Miet- oder Pachtobjekten
 
-##### § 171<sup>1)</sup> <a id="art-171"></a>
+##### § 171[^art_171-1] <a id="art-171"></a>
 
 Die Abnahme von Miet- oder Pachtobjekten erfolgt durch die Politische Gemeinde.
 
-1\) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2/2004 49
+[^art_171-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 ### D. Verfügungen gemäss Bundesprivatrecht und Schuldbetreibungs- und Konkursgesetz 
 
 #### Zivilgesetzbuch
 
-#### 2/2004
-
-#### 2/2004
-
 ##### § 172 <a id="art-172"></a>
 
-Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Zivilgesetzbuch<sup>1)</sup> vorgesehenen Fällen:
+Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Zivilgesetzbuch[^art_172-1] vorgesehenen Fällen:
 
-- 01. vorsorgliche Massnahmen im Bereich des Persönlichkeitsschutzes (Artikel 28c bis f);
+<sup>01.</sup> vorsorgliche Massnahmen im Bereich des Persönlichkeitsschutzes (Artikel 28c bis f);
 
-01a.<sup>2)</sup>Verschollenerklärung (Artikel 35); 01b.<sup>3)</sup>Begehren auf Bereinigung des Zivilstandsregisters (Artikel 42 ZGB); 01c.<sup>3)</sup>Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eheschliessung (Artikel 94 Absatz 2 ZGB);
+<sup>01a.[^art_172-2]Verschollenerklärung</sup> (Artikel 35);
 
-- 02.<sup>3)</sup>Verpflichtung zur Sicherstellung der Entschädigung (Artikel 124 Absatz 2 ZGB);
+<sup>01b.[^art_172-3]Begehren</sup> auf Bereinigung des Zivilstandsregisters (Artikel 42 ZGB);
 
-02a.<sup>3)</sup>Anweisung an die Schuldner (Artikel 132 Absatz 1 ZGB);
+<sup>01c.[^art_172-4]Verweigerung</sup> der Zustimmung des gesetzlichen Vertreters zur Eheschliessung (Artikel 94 Absatz 2 ZGB);
 
-- 03.<sup>3)</sup>Verpflichtung zur Sicherstellung künftiger Unterhaltsbeiträge (Artikel 132 Absatz 2 ZGB);
+<sup>02.[^art_172-5]Verpflichtung</sup> zur Sicherstellung der Entschädigung (Artikel 124 Absatz 2 ZGB);
 
-03a.<sup>3)</sup>vorsorgliche Massnahmen für die Dauer des Ehescheidungsverfahrens (Artikel 137 ZGB);
+<sup>02a.[^art_172-6]Anweisung</sup> an die Schuldner (Artikel 132 Absatz 1 ZGB);
 
-- 04.<sup>3)</sup>Anordnung der Vertretung des Kindes im Scheidungs- oder Trennungsprozess (Artikel 146 ZGB);
-- 05. Ermächtigung eines Ehegatten zur ausserordentlichen Vertretung der ehelichen Gemeinschaft (Artikel 166 Absatz 2 Ziffer 1);
-- 06. Ermächtigung eines Ehegatten zur Kündigung oder Veräusserung der Familienwohnung (Artikel 169 Absatz 2);
-- 07. Verpflichtung eines Ehegatten oder Dritter zur Auskunfterteilung und Vorlegung von Urkunden (Artikel 170 Absatz 2);
-- 08. Massnahmen zum Schutz der ehelichen Gemeinschaft (Artikel 172 bis 179);
+<sup>03.[^art_172-7]Verpflichtung</sup> zur Sicherstellung künftiger Unterhaltsbeiträge (Artikel 132 Absatz 2 ZGB);
 
-08a.<sup>2)</sup>Streitigkeiten unter Eheleuten über die Barauszahlung von Austrittsleistungen der Vorsorgeeinrichtungen gemäss Artikel 5 des Freizügigkeitsgesetzes vom 17. Dezember 1993<sup>4)</sup>); 0
+<sup>03a.[^art_172-8]vorsorgliche</sup> Massnahmen für die Dauer des Ehescheidungsverfahrens (Artikel 137 ZGB);
 
-- 1) SR 210
-- 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 3) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 4) SR 831.42
+<sup>04.[^art_172-9]Anordnung</sup> der Vertretung des Kindes im Scheidungs- oder Trennungsprozess (Artikel 146 ZGB);
 
-50 8b.<sup>1)</sup>Streitigkeiten unter Eheleuten über den Vorbezug oder die Verpfändung der Freizügigkeitsleistungen für Wohneigentum gemäss Artikel 331c Absatz 5 und Artikel 331e Absatz 5 OR<sup>2)</sup>);
+<sup>05.</sup> Ermächtigung eines Ehegatten zur ausserordentlichen Vertretung der ehelichen Gemeinschaft (Artikel 166 Absatz 2 Ziffer 1);
 
-<sup>08c.<sup>1)</sup>Streitigkeiten</sup> unter Eheleuten über die Veräusserung eines landwirtschaftlichen Gewerbes gemäss Artikel 40 des Bundesgesetzes über das bäuerliche Bodenrecht vom 4. Oktober 1991<sup>3)</sup>);
+<sup>06.</sup> Ermächtigung eines Ehegatten zur Kündigung oder Veräusserung der Familienwohnung (Artikel 169 Absatz 2);
+
+<sup>07.</sup> Verpflichtung eines Ehegatten oder Dritter zur Auskunfterteilung und Vorlegung von Urkunden (Artikel 170 Absatz 2);
+
+<sup>08.</sup> Massnahmen zum Schutz der ehelichen Gemeinschaft (Artikel 172 bis 179);
+
+<sup>08a.</sup> [^art_172-10]Streitigkeiten unter Eheleuten oder unter eingetragenen Partnern über die Barauszahlung von Austrittsleistungen der Vorsorgeeinrichtungen gemäss Artikel 5 des Freizügigkeitsgesetzes vom
+
+- 17. Dezember 1993[^art_172-11];
+
+<sup>08b.</sup> [^art_172-12]Streitigkeiten unter Eheleuten oder unter eingetragenen Partnern über den Vorbezug oder die Verpfändung der Freizügigkeitsleistungen für Wohneigentum gemäss Artikel 331c Absatz 5 und Artikel 331e Absatz 5 OR[^art_172-13];
+
+<sup>08c.</sup> [^art_172-14]Streitigkeiten unter Eheleuten oder unter eingetragenen Partnern über die Veräusserung eines landwirtschaftlichen Gewerbes gemäss Artikel 40 des Bundesgesetzes über das bäuerliche Bodenrecht vom
+
+- 4. Oktober 1991[^art_172-15];
 
 <sup>09.</sup> Anordnung und Aufhebung der Gütertrennung (Artikel 185, 187 Absatz 2, 189, 191 Absatz 1 sowie alt Artikel 185);
 
@@ -1829,7 +1882,9 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>14.</sup> Hinterlegung und vorläufige Zahlung in Vaterschaftsprozessen (Artikel 282 bis 284);
 
-<sup>14a.<sup>4)</sup>Verpflichtung</sup> zur Leistung von besonderen Beiträgen (Artikel 286 Absatz 3 ZGB);
+1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 3) SR 831.42 4) SR 220 5) SR 211.412.11
+
+2/2007 51 14a.[^art_172-16]Verpflichtung zur Leistung von besonderen Beiträgen (Artikel 286 Absatz 3 ZGB);
 
 <sup>15.</sup> Massnahmen zur Sicherung von Unterhaltsansprüchen (Artikel 291/292);
 
@@ -1839,7 +1894,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>18.</sup> Entgegennahme mündlicher letztwilliger Verfügungen (Artikel 507);
 
-<sup>18a.<sup>5)</sup>Aufsicht</sup> über den Willensvollstrecker und den Erbschaftsverwalter (Artikel 518 Absatz 2, 554, 555 und 595 ZGB);
+<sup>18a.[^art_172-17]Aufsicht</sup> über den Willensvollstrecker und den Erbschaftsverwalter (Artikel 518 Absatz 2, 554, 555 und 595 ZGB);
 
 <sup>19.</sup> Entgegennahme von Erbschaftsausschlagungen und Anordnung von Massnahmen (Artikel 570, 574 bis 576);
 
@@ -1849,47 +1904,116 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>22.</sup> vorsorgliche Massregeln bei der Erbschaftsklage (Artikel 598);
 
-<sup>22a.<sup>1)</sup>Anordnung</sup> der amtlichen Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1);
+<sup>22a.[^art_172-18]Anordnung</sup> der amtlichen Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1);
 
-1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) SR 220 3) SR 211.412.11 4) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 5) Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+<sup>23.[^art_172-19]Bestellung</sup> eines Erbenvertreters und dessen Beaufsichtigung (Artikel 602 Absatz 3 ZGB);
 
-2/2004 51 23.<sup>1)</sup>Bestellung eines Erbenvertreters und dessen Beaufsichtigung (Artikel 602 Absatz 3 ZGB);
+<sup>24.</sup> Verschiebung der Teilung und Sicherung der Ansprüche von Miterben (Artikel 604 Absätze 2 und 3);
 
-- 24. Verschiebung der Teilung und Sicherung der Ansprüche von Miterben (Artikel 604 Absätze 2 und 3);
-- 25. Bildung von Losen aus Erbschaftssachen (Artikel 611 Absatz 2);
-- 26. Anordnung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3);
-- 27. Veräusserung oder Zuweisung besonderer Gegenstände bei der Erbteilung (Artikel 613 Absatz 3);
+<sup>25.</sup> Bildung von Losen aus Erbschaftssachen (Artikel 611 Absatz 2);
 
-27a.<sup>1)</sup>Bestellung von Sachverständigen (Artikel 618 ZGB);
+<sup>26.</sup> Anordnung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3);
 
-- 28. Anordnung unerlässlicher Verwaltungshandlungen bei Miteigentum (Artikel 647);
-- 29. Aufhebung von Miteigentum und Gesamteigentum (Artikel 651 und 654);
-- 30. Eintragung ins Grundbuch bei ausserordentlicher Ersitzung (Artikel 662 Absatz 3);
-- 31. Einsprachen gegen die Verfügung über ein Stockwerk (Artikel 712c);
-- 32. Ermächtigung von Stockwerkeigentümern zur Eintragung des gesetzlichen Pfandrechtes (Artikel 712i Absatz 2);
-- 33. Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Artikel 712q und r);
-- 34. Genehmigung der Versteigerung gefundener Sachen (Artikel 721);
-- 35. Sicherstellung bei Nutzniessung (Artikel 760);
-- 36. Entzug des Nutzniessungsgegenstandes und Anordnung einer Beistandschaft (Artikel 762);
-- 37. Anordnung eines Inventars (Artikel 763);
-- 38. Befreiung von der Zinspflicht bei Nutzniessung an einem Vermögen (Artikel 766);
-- 39. Massregeln zur Sicherung des Grundpfandgläubigers (Artikel 808 bis 811);
-- 40. Verteilung der Pfandhaft (Artikel 833 und 852);
-- 41. Eintragung gesetzlicher Grundpfandrechte (Artikel 837);
-- 42. Anordnung betreffend Stellvertretung bei Schuldbrief und Gült (Artikel 860 Absatz 3);
-- 43. Kraftloserklärung von Grundpfandtiteln (Artikel 870 und 871);
-- 44. Verfügungsbeschränkung und Anordnung vorläufiger Grundbucheinträge (Artikel 960, 961 und 966).
-- 1) Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+<sup>27.</sup> Veräusserung oder Zuweisung besonderer Gegenstände bei der Erbteilung (Artikel 613 Absatz 3);
 
-52
+<sup>27a.[^art_172-20]Bestellung</sup> von Sachverständigen (Artikel 618 ZGB);
+
+<sup>28.</sup> Anordnung unerlässlicher Verwaltungshandlungen bei Miteigentum (Artikel 647);
+
+<sup>29.</sup> Aufhebung von Miteigentum und Gesamteigentum (Artikel 651 und 654);
+
+<sup>30.</sup> Eintragung ins Grundbuch bei ausserordentlicher Ersitzung (Artikel 662 Absatz 3);
+
+<sup>31.</sup> Einsprachen gegen die Verfügung über ein Stockwerk (Artikel 712c);
+
+<sup>32.</sup> Ermächtigung von Stockwerkeigentümern zur Eintragung des gesetzlichen Pfandrechtes (Artikel 712i Absatz 2);
+
+<sup>33.</sup> Ernennung und Abberufung des Verwalters bei Stockwerkeigentum (Artikel 712q und r);
+
+<sup>34.</sup> Genehmigung der Versteigerung gefundener Sachen (Artikel 721);
+
+<sup>35.</sup> Sicherstellung bei Nutzniessung (Artikel 760);
+
+<sup>36.</sup> Entzug des Nutzniessungsgegenstandes und Anordnung einer Beistandschaft (Artikel 762);
+
+<sup>37.</sup> Anordnung eines Inventars (Artikel 763);
+
+<sup>38.</sup> Befreiung von der Zinspflicht bei Nutzniessung an einem Vermögen (Artikel 766);
+
+<sup>39.</sup> Massregeln zur Sicherung des Grundpfandgläubigers (Artikel 808 bis 811);
+
+<sup>40.</sup> Verteilung der Pfandhaft (Artikel 833 und 852);
+
+<sup>41.</sup> Eintragung gesetzlicher Grundpfandrechte (Artikel 837);
+
+<sup>42.</sup> Anordnung betreffend Stellvertretung bei Schuldbrief und Gült (Artikel 860 Absatz 3);
+
+<sup>43.</sup> Kraftloserklärung von Grundpfandtiteln (Artikel 870 und 871);
+
+<sup>44.</sup> Verfügungsbeschränkung und Anordnung vorläufiger Grundbucheinträge (Artikel 960, 961 und 966).
+
+[^art_172-1]: SR 210
+[^art_172-2]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_172-3]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-4]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-5]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-6]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-7]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-8]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-9]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-10]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+[^art_172-11]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_172-12]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+[^art_172-13]: Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_172-14]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+[^art_172-15]: SR 291
+[^art_172-16]: Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 
+[^art_172-17]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+[^art_172-18]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_172-19]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+[^art_172-20]: Fassung gemäss G vom 10. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001.
+
+#### Partnerschaftsgesetz
+
+##### § 172a[^art_172a-1] <a id="art-172a"></a>
+
+Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG[^art_172a-2] vorgesehenen Fällen:
+
+<sup>1.</sup> Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eintragung einer Partnerschaft (Artikel 3 Absatz 2);
+
+<sup>2.</sup> Ermächtigung eines eingetragenen Partners zur Kündigung oder Veräusserung der gemeinsamen Wohnung (Artikel 14 Absatz 2);
+
+<sup>3.</sup> Ermächtigung eines eingetragenen Partners zur ausserordentlichen Vertretung der Gemeinschaft (Artikel 15 Absatz 2 Buchstabe a);
+
+<sup>4.</sup> Verpflichtung eines eingetragenen Partners oder Dritter zur Auskunftserteilung und Vorlegung von Urkunden (Artikel 16 Absatz 2);
+
+<sup>5.</sup> Massnahmen zum Schutz der Gemeinschaft (Artikel 13 Absätze 2 und 3, 15 Absatz 4 und 17);
+
+<sup>6.</sup> Mitwirkung bei der Inventaraufnahme (Artikel 20 Absatz 1);
+
+<sup>7.</sup> Beschränkung der Verfügungsbefugnis eines eingetragenen Partners (Artikel 22);
+
+1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) SR 211.231
+
+2/2007 53 8. Ansetzung von Zahlungsfristen an einen eingetragenen Partner und Anordnung der Sicherstellung (Artikel 23);
+
+<sup>9.</sup> Anordnungen betreffend die güterrechtlichen Verhältnisse in einer eingetragenen Partnerschaft, soweit das Partnerschaftsgesetz[^art_172a-3] auf die
+
+| Bestimmungen | über | das | Güterrecht | der | Ehegatten | im |
+|---|---|---|---|---|---|---|
+
+Zivilgesetzbuch[^art_172a-4] verweist und diesbezüglich das summarische Verfahren nach diesem Gesetz Anwendung findet (Artikel 24 und 25).
+
+[^art_172a-1]: SR 211.231
+[^art_172a-2]: SR 210
+[^art_172a-3]: SR 211.231
+[^art_172a-4]: SR 210
 
 #### Obligationenrecht
 
-#### 2/2004
-
 ##### § 173 <a id="art-173"></a>
 
-Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Obligationenrecht<sup>1)</sup> vorgesehenen Fällen:
+Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Obligationenrecht[^art_173-1] vorgesehenen Fällen:
 
 <sup>01.</sup> Hinterlegung und Verkauf geschuldeter Sachen (Artikel 92 und 93);
 
@@ -1903,7 +2027,7 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>06.</sup> Gewährung von Zahlungserleichterungen und Verweigerung der Rücknahme der Kaufsache beim Abzahlungs- und Vorauszahlungsvertrag (Artikel 226k und 228);
 
-<sup>07.<sup>2)</sup>...</sup> 08. Bezeichnung eines Sachverständigen zur Ermittlung des Anteils am Geschäftsergebnis und zur Nachprüfung der Provisionsabrechnung (Artikel 322a und 322c);
+<sup>07.[^art_173-2]...</sup> 08. Bezeichnung eines Sachverständigen zur Ermittlung des Anteils am Geschäftsergebnis und zur Nachprüfung der Provisionsabrechnung (Artikel 322a und 322c);
 
 <sup>09.</sup> Fristansetzung bei vertragswidriger Ausführung eines Werkes und Anordnung einer Prüfung des Werkes durch Sachverständige unter Beurkundung des Befundes (Artikel 366 Absatz 2 und 367 Absatz 2);
 
@@ -1917,55 +2041,77 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>14.</sup> vorläufige Einstellung der Betreibung gegen den Bürgen (Artikel 501 Absatz 2);
 
-<sup>15.<sup>3)</sup>vorläufige</sup> Entziehung der Vertretungsbefugnis eines Gesellschafters (Artikel 565 Absatz 2, 603, 767 und 814 Absatz 2);
+<sup>15.[^art_173-3]vorläufige</sup> Entziehung der Vertretungsbefugnis eines Gesellschafters (Artikel 565 Absatz 2, 603, 767 und 814 Absatz 2);
 
 <sup>16.</sup> Ernennung und Abberufung von Liquidatoren (Artikel 583 Absatz 2 und 619 Absatz 1);
 
-1\) SR 220 2) Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
+<sup>17.</sup> Entscheid bei Widerspruch eines Gesellschafters gegen einen von den Liquidatoren beschlossenen Verkauf zu einem Gesamtübernahmepreis, gegen die Ablehnung eines solchen Verkaufs oder gegen die beschlossene Art der Veräusserung von Grundstücken (Artikel 585 Absatz 3 und 619 Absatz 1);
 
-2/2004 53 17. Entscheid bei Widerspruch eines Gesellschafters gegen einen von den Liquidatoren beschlossenen Verkauf zu einem Gesamtübernahmepreis, gegen die Ablehnung eines solchen Verkaufs oder gegen die beschlossene Art der Veräusserung von Grundstücken (Artikel 585 Absatz 3 und 619 Absatz 1);
+<sup>18.</sup> Wahrung der Prüfungsrechte des Kommanditärs (Artikel 600 Absatz 3);
 
-- 18. Wahrung der Prüfungsrechte des Kommanditärs (Artikel 600 Absatz 3);
-- 19.<sup>1)</sup>Anordnung der Auskunft oder Einsicht (Artikel 697 Absatz 4); 19a.<sup>2)</sup>Einsetzung eines Sonderprüfers (Artikel 697a Absatz 2 und 697b Absatz 1);
+<sup>19.[^art_173-4]Anordnung</sup> der Auskunft oder Einsicht (Artikel 697 Absatz 4);
 
-19b.<sup>2)</sup>Offenlegung von Jahresrechnung und Konzernrechnung (Artikel 697h Absatz 2);
+<sup>19a.[^art_173-5]Einsetzung</sup> eines Sonderprüfers (Artikel 697a Absatz 2 und 697b Absatz 1);
 
-- 20. Einberufung der Generalversammlung auf Begehren von Aktionären (Artikel 699 Absatz 4);
-- 21.<sup>1)</sup>Bestellung eines Vertreters der Aktiengesellschaft oder Genossenschaft bei der Anfechtung von Generalversammlungsbeschlüssen (Artikel 706a Absatz 2, 808 Absatz 5 und 891 Absatz 1);
+<sup>19b.[^art_173-6]Offenlegung</sup> von Jahresrechnung und Konzernrechnung (Artikel 697h Absatz 2);
 
-21a.<sup>2)</sup>Abberufung oder Ernennung und Einsetzung von Revisoren bei der Aktiengesellschaft (Artikel 727e Absatz 3 und 727f);
+<sup>20.</sup> Einberufung der Generalversammlung auf Begehren von Aktionären (Artikel 699 Absatz 4);
 
-- 22.<sup>1)</sup>Bestellung oder Abberufung von Liquidatoren der Aktiengesellschaft, der Gesellschaft mit beschränkter Haftung oder der Genossenschaft (Artikel 740, 741, 823 und 913 Absatz 1);
+<sup>21.[^art_173-7]Bestellung</sup> eines Vertreters der Aktiengesellschaft oder Genossenschaft bei der Anfechtung von Generalversammlungsbeschlüssen (Artikel 706a Absatz 2, 808 Absatz 5 und 891 Absatz 1);
 
-22a.<sup>2)</sup>Hinterlegung von Forderungsbeträgen bei der Liquidation (Artikel 744, 770, 823 und 913);
+<sup>21a.[^art_173-8]Abberufung</sup> oder Ernennung und Einsetzung von Revisoren bei der Aktiengesellschaft (Artikel 727e Absatz 3 und 727f);
 
-- 23. Einberufung der Gesellschafterversammlung auf Begehren von Gesellschaftern bei der Gesellschaft mit beschränkter Haftung (Artikel 809 Absatz 3);
-- 24.<sup>1)</sup>Anordnung der Auskunftserteilung an Mitglieder einer Gesellschaft mit beschränkter Haftung oder Genossenschafter (Artikel 819 Absatz 2 und 857 Absatz 3);
-- 25. Einberufung der Generalversammlung auf Begehren von Genossenschaftern (Artikel 881 Absatz 3);
+<sup>22.[^art_173-9]Bestellung</sup> oder Abberufung von Liquidatoren der Aktiengesellschaft, der Gesellschaft mit beschränkter Haftung oder der Genossenschaft (Artikel 740, 741, 823 und 913 Absatz 1);
 
-25a.<sup>2)</sup>Abberufung von Mitgliedern der Verwaltung oder der Kontrollstelle der Genossenschaft sowie anderer von der Generalversammlung gewählter Bevollmächtigter oder Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Artikel 890 Absatz 2);
+<sup>22a.[^art_173-10]Hinterlegung</sup> von Forderungsbeträgen bei der Liquidation (Artikel 744, 770, 823 und 913);
 
-- 26. Kraftloserklärung von Wertpapieren (Artikel 971, 972, 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziffer 19);
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
+<sup>23.</sup> Einberufung der Gesellschafterversammlung auf Begehren von Gesellschaftern bei der Gesellschaft mit beschränkter Haftung (Artikel 809 Absatz 3);
 
-54 26a.<sup>1)</sup>Hinterlegung der Wechselsumme (Artikel 1032);
+<sup>24.[^art_173-11]Anordnung</sup> der Auskunftserteilung an Mitglieder einer Gesellschaft mit beschränkter Haftung oder Genossenschafter (Artikel 819 Absatz 2 und 857 Absatz 3);
 
-<sup>26b.<sup>1)</sup>Dahinfallen</sup> der Vollmacht (Artikel 1162 Absätze 2 und 3);
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-<sup>27.<sup>2)</sup>Einberufung</sup> der Gläubigerversammlung bei Anleihensobligationen auf Begehren von Gläubigern (Artikel 1165 Absatz 3).
+2/2007 55 25. Einberufung der Generalversammlung auf Begehren von Genossenschaftern (Artikel 881 Absatz 3);
+
+<sup>25a.[^art_173-12]Abberufung</sup> von Mitgliedern der Verwaltung oder der Kontrollstelle der Genossenschaft sowie anderer von der Generalversammlung gewählter Bevollmächtigter oder Beauftragter, die Durchführung einer Neuwahl und die danach erforderlichen Massnahmen (Artikel 890 Absatz 2);
+
+<sup>26.</sup> Kraftloserklärung von Wertpapieren (Artikel 971, 972, 977, 981 bis 988, 1072 bis 1080, 1098, 1143 Ziffer 19);
+
+<sup>26a.[^art_173-13]Hinterlegung</sup> der Wechselsumme (Artikel 1032);
+
+<sup>26b.[^art_173-14]Dahinfallen</sup> der Vollmacht (Artikel 1162 Absätze 2 und 3);
+
+<sup>27.[^art_173-15]Einberufung</sup> der Gläubigerversammlung bei Anleihensobligationen auf Begehren von Gläubigern (Artikel 1165 Absatz 3).
+
+[^art_173-1]: SR 220
+[^art_173-2]: Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-3]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-4]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-5]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_173-6]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_173-7]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-8]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_173-9]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-10]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+[^art_173-11]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-12]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-13]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-14]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_173-15]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 #### Weitere privatrechtliche Erlasse
 
-##### § 174<sup>3)</sup> <a id="art-174"></a>
+##### § 174[^art_174-1] <a id="art-174"></a>
 
 Der Bezirksgerichtspräsident ist unter Vorbehalt von § 49 Absatz 2 und § 178 Absatz 3 in allen Fällen zuständig, in denen das Bundesrecht den Erlass vorsorglicher Massnahmen vorsieht.
+
+[^art_174-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Bundesgesetz über Schuldbetreibung und Konkurs
 
 ##### § 175 <a id="art-175"></a>
 
-Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Bundesgesetz über Schuldbetreibung und Konkurs<sup>4)</sup> vorgesehenen Fällen:
+Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durch das Bundesgesetz über Schuldbetreibung und Konkurs[^art_175-1] vorgesehenen Fällen:
 
 <sup>01.</sup> Anordnung der Gütertrennung auf Begehren der Aufsichtsbehörde in Schuldbetreibungssachen (Artikel 68b Absatz 5);
 
@@ -1973,19 +2119,19 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>03.</sup> Bewilligung der Rechtsöffnung (Artikel 80 bis 82);
 
-<sup>04.<sup>3)</sup>Aufhebung</sup> und Einstellung der Betreibung (Artikel 85);
+<sup>04.[^art_175-2]Aufhebung</sup> und Einstellung der Betreibung (Artikel 85);
 
-<sup>05.<sup>3)</sup>Aufnahme</sup> eines Güterverzeichnisses und vorsorgliche Massnahmen in der Konkurs- und Wechselbetreibung (Artikel 83, 162, 169, 170 und 183);
+<sup>05.[^art_175-3]Aufnahme</sup> eines Güterverzeichnisses und vorsorgliche Massnahmen in der Konkurs- und Wechselbetreibung (Artikel 83, 162, 169, 170 und 183);
 
-<sup>06.<sup>3)</sup>Konkurseröffnung</sup> (Artikel 166, 171, 172, 188 bis 192 und 309);
+<sup>06.[^art_175-4]Konkurseröffnung</sup> (Artikel 166, 171, 172, 188 bis 192 und 309);
 
-<sup>06a.<sup>1)</sup>Anerkennung</sup> eines ausländischen Konkursdekrets und Anordnung sichernder Massnahmen (Artikel 167 Absatz 1 und 168 IPRG<sup>5)</sup>);
+<sup>06a.[^art_175-5]Anerkennung</sup> eines ausländischen Konkursdekrets und Anordnung sichernder Massnahmen (Artikel 167 Absatz 1 und 168 IPRG[^art_175-6];
 
-<sup>06b.<sup>1)</sup>Anerkennung</sup> eines ausländischen Kollokationsplanes (Artikel 173 Absatz 2 IPRG);
+<sup>06b.[^art_175-7]Anerkennung</sup> eines ausländischen Kollokationsplanes (Artikel 173 Absatz 2 IPRG);
 
 <sup>07.</sup> Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Artikel 181 und 182);
 
-<sup>07a.<sup>1)</sup>Anordnung</sup> und Einstellung der Liquidation einer ausgeschlagenen Erbschaft (Artikel 193 und 196);
+<sup>07a.[^art_175-8]Anordnung</sup> und Einstellung der Liquidation einer ausgeschlagenen Erbschaft (Artikel 193 und 196);
 
 <sup>08.</sup> Widerruf des Konkurses (Artikel 195);
 
@@ -1993,20 +2139,34 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>10.</sup> Anordnung des summarischen Konkursverfahrens (Artikel 231);
 
-1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 3) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 4) SR 281.1 5) SR 291
+<sup>11.[^art_175-9]Entscheid</sup> über das Vorliegen neuen Vermögens (Artikel 265a Absätze 1 bis 3);
 
-2/2004 55 11.<sup>1)</sup>Entscheid über das Vorliegen neuen Vermögens (Artikel 265a Absätze 1 bis 3);
+<sup>12.[^art_175-10]Schlusserklärung</sup> im Konkurs (Artikel 268);
 
-- 12.<sup>1)</sup>Schlusserklärung im Konkurs (Artikel 268);
-- 13.<sup>1)</sup>Arrestbewilligung, Auferlegung oder Änderung einer Arrestkaution und Einsprache gegen den Arrestbefehl (Artikel 272, 273 und 278);
-- 14.<sup>2)</sup>Entscheide im Nachlassverfahren (Artikel 293 ff.);
-- 15.<sup>2)</sup>Anerkennung eines von einer ausländischen Behörde genehmigten Nachlassverfahrens oder eines ähnlichen Verfahrens (Artikel 175 IPRG<sup>3)</sup>).
+<sup>13.[^art_175-11]Arrestbewilligung,</sup> Auferlegung oder Änderung einer Arrestkaution und Einsprache gegen den Arrestbefehl (Artikel 272, 273 und 278);
+
+<sup>14.[^art_175-12]Entscheide</sup> im Nachlassverfahren (Artikel 293 ff.);
+
+<sup>15.[^art_175-13]Anerkennung</sup> eines von einer ausländischen Behörde genehmigten Nachlassverfahrens oder eines ähnlichen Verfahrens (Artikel 175 IPRG[^art_175-14].
+
+[^art_175-1]: SR 281.1
+[^art_175-2]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_175-3]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_175-4]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_175-5]: Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_175-6]: SR 291
+[^art_175-7]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
+[^art_175-8]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
+[^art_175-9]: 279, SR 279
+[^art_175-10]: 279, SR 279
+[^art_175-11]: 279, SR 279
+[^art_175-12]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
+[^art_175-13]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
+[^art_175-14]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 ### E. Vorsorgliche Massnahmen in hängigen Prozessen
 
 #### Voraussetzungen
-
-#### 2/2004
 
 ##### § 176 <a id="art-176"></a>
 
@@ -2016,15 +2176,17 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 <sup>3</sup> Für die Sicherstellung gilt § 169.
 
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 3) SR 291
+1\) Eingefügt durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 3) SR 291
 
-56
+2/2007 57
 
-### VIII.<sup>1)</sup>
+### VIII.[^viii_1-1]
 
-#### § 177<sup>1)</sup> <a id="art-177"></a>
+[^viii_1-1]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
+
+#### § 177[^art_177-1] <a id="art-177"></a>
+
+[^art_177-1]: Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 
 
 ### IX. Verfahren vor Schiedsgericht und zu geschlossenen Handen 
 
@@ -2032,7 +2194,13 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 
 ##### § 178 <a id="art-178"></a>
 
-<sup>1</sup> Das Verfahren richtet sich nach dem Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969<sup>2)</sup>. 3)<sup>2</sup> Zuständige richterliche Behörde gemäss Artikel 3 des Konkordates ist das Obergericht. 3)<sup>3</sup> Der Präsident des Obergerichtes ist zuständig für vorsorgliche Massnahmen gemäss Artikel 26 Absatz 1 des Konkordates.
+<sup>1</sup> Das Verfahren richtet sich nach dem Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^art_178-1].
+
+3)<sup>2</sup> Zuständige richterliche Behörde gemäss Artikel 3 des Konkordates ist das Obergericht.
+
+3)<sup>3</sup> Der Präsident des Obergerichtes ist zuständig für vorsorgliche Massnahmen gemäss Artikel 26 Absatz 1 des Konkordates.
+
+[^art_178-1]: 279, SR 279
 
 #### Verfahren zu geschlossenen Handen
 
@@ -2045,10 +2213,6 @@ Der Bezirksgerichtspräsident ist zuständig für Verfügungen in folgenden durc
 <sup>3</sup> Es steht dem Gericht frei, den Parteien die Urteilserwägungen summarisch mündlich mitzuteilen oder das Urteil wie im ordentlichen Verfahren schriftlich zu begründen. Im Einverständnis der Parteien kann auf eine Begründung verzichtet werden.
 
 <sup>4</sup> Gegen das Urteil besteht nur das Rechtsmittel der Revision.
-
-1\) Aufgehoben durch G betreffend die Änderung des G über die Verwaltungsrechtspflege vom 18. August 1993, in Kraft gesetzt auf den 1. Januar 1994. 2) 279, SR 279 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-
-2/2004 57
 
 ### X. Beweis und Beweismittel
 
@@ -2084,17 +2248,19 @@ Geht ein Beweismittel verloren, trifft der Nachteil in der Regel die beweispflic
 
 #### Beweisbeschluss
 
-#### 2/2004
-
 ##### § 184 <a id="art-184"></a>
 
 <sup>1</sup> Muss ein Beweisverfahren angeordnet werden, hat das durch Beschluss zu geschehen. Er soll enthalten:
 
-- 1. die zu beweisenden Tatsachen, Rechtssätze und Übungen;
-- 2. die Partei, welcher der Beweis obliegt, und allenfalls die Beweismittel, mit denen er geführt werden soll;
-- 3. die Fristen, innert welcher die einzelnen Beweismittel einzureichen oder anzumelden sind;
+<sup>1.</sup> die zu beweisenden Tatsachen, Rechtssätze und Übungen;
 
-58 4. die zu leistenden Kostenvorschüsse; die Folgen der Säumnis.
+<sup>2.</sup> die Partei, welcher der Beweis obliegt, und allenfalls die Beweismittel, mit denen er geführt werden soll;
+
+2/2007 59 die Fristen, innert welcher die einzelnen Beweismittel einzureichen oder anzumelden sind;
+
+<sup>4.</sup> die zu leistenden Kostenvorschüsse;
+
+<sup>5.</sup> die Folgen der Säumnis.
 
 <sup>2</sup> Die nachträgliche Bezeichnung oder Beibringung von Beweismitteln ist nur unter den Voraussetzungen des § 146 Absatz 2 zulässig.
 
@@ -2136,8 +2302,6 @@ Das Gericht würdigt die Beweise nach freier Überzeugung.
 
 <sup>1</sup> Urkunden sind in der Regel im Original einzureichen.
 
-2/2004 59
-
 <sup>2</sup> Zu fremdsprachigen Urkunden hat der Beweisführer auf Anordnung des Gerichtes oder auf Verlangen der Gegenpartei eine Übersetzung einzureichen.
 
 #### Vollständigkeit
@@ -2172,15 +2336,13 @@ Ein Augenschein wird von Amtes wegen oder auf Antrag einer Partei angeordnet, we
 
 <sup>2</sup> Der Augenschein wird vorgenommen, auch wenn eine Partei an dem dafür angesetzten Tag ohne genügende Entschuldigung ausbleibt.
 
-#### Zuziehung von Sachverständigen und Zeugen
+2/2007 61
 
-#### 2/2004
+#### Zuziehung von Sachverständigen und Zeugen
 
 ##### § 194 <a id="art-194"></a>
 
 Zum Augenschein können Sachverständige und Zeugen zugezogen und an Ort und Stelle einvernommen werden.
-
-60
 
 #### Duldungspflicht
 
@@ -2222,8 +2384,6 @@ Die Sachverständigen haben nach bestem Wissen und Gewissen zu amten und sind zu
 
 <sup>3</sup> Wenn die Ernennung Rechtskraft erlangt hat, ist sie den Sachverständigen schriftlich mitzuteilen.
 
-2/2004 61
-
 #### Instruktion
 
 ##### § 200 <a id="art-200"></a>
@@ -2254,17 +2414,15 @@ Die Sachverständigen haben nach bestem Wissen und Gewissen zu amten und sind zu
 
 #### Erstattung des Gutachtens
 
-#### 2/2004
-
 ##### § 203 <a id="art-203"></a>
 
 <sup>1</sup> Das Gericht bestimmt, ob das Gutachten mündlich oder schriftlich abzugeben sei. Das Gutachten ist zu begründen.
 
 <sup>2</sup> Sind mehrere Sachverständige bestellt und sind sie sich nicht einig, erstattet jeder von ihnen ein Gutachten.
 
-<sup>3</sup> Der Gerichtspräsident sorgt für den beförderlichen Eingang des Gutachtens; er kann den Sachverständigen Fristen setzen, gegen Säumige mit Ordnungsbusse einschreiten und ihnen den Auftrag entziehen.
+2/2007 63
 
-62
+<sup>3</sup> Der Gerichtspräsident sorgt für den beförderlichen Eingang des Gutachtens; er kann den Sachverständigen Fristen setzen, gegen Säumige mit Ordnungsbusse einschreiten und ihnen den Auftrag entziehen.
 
 #### Behebung von Mängeln
 
@@ -2294,9 +2452,11 @@ Das Gericht bestellt andere Sachverständige, sofern ein Gutachten unzureichend 
 
 #### Honorar der Sachverständigen
 
-##### § 207a<sup>1)</sup> <a id="art-207a"></a>
+##### § 207a[^art_207a-1] <a id="art-207a"></a>
 
 Das Gericht setzt die Entschädigung der Sachverständigen nach Ermessen fest.
+
+[^art_207a-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 ### E. Zeugen
 
@@ -2312,22 +2472,15 @@ Die Abhörung von Zeugen in einem Rechtsstreit hat zum Zweck, diejenigen vom Ric
 
 <sup>1</sup> Als Zeuge darf nicht einvernommen werden,
 
-1\. wer die zur richtigen Wahrnehmung eines Vorganges oder Gegenstandes erforderlichen Sinnes- und Geisteskräfte im Zeitpunkt, da die Wahrnehmung gemacht worden sein muss, nicht besass,
-
-1\) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2/2004 63 2. wer der Fähigkeit, früher gemachte Wahrnehmungen richtig wiederzugeben, ermangelt,
-
-- 3.<sup>1)</sup> wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten tätig gewesen ist.
+1\. wer die zur richtigen Wahrnehmung eines Vorganges oder Gegenstandes erforderlichen Sinnes- und Geisteskräfte im Zeitpunkt, da die Wahrnehmung gemacht worden sein muss, nicht besass, 2. wer der Fähigkeit, früher gemachte Wahrnehmungen richtig wiederzugeben, ermangelt, 3.[^art_209-1] wer bei einer Ehe- oder Familienberatung oder bei einer Stelle für Familienmediation für die Ehegatten oder die eingetragenen Partner tätig gewesen ist.
 
 <sup>2</sup> Das Gericht entscheidet nach Ermessen, ob Personen als Zeugen einvernommen werden, die
 
-- 1. noch nicht 18 Jahre alt sind,
-- 2. in einer engen Beziehung zu einer Prozesspartei stehen.
+1\. noch nicht 18 Jahre alt sind, 2. in einer engen Beziehung zu einer Prozesspartei stehen.
+
+[^art_209-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Zeugnispflicht
-
-#### 2/2004
 
 ##### § 210 <a id="art-210"></a>
 
@@ -2335,17 +2488,20 @@ Die Abhörung von Zeugen in einem Rechtsstreit hat zum Zweck, diejenigen vom Ric
 
 <sup>2</sup> Das Zeugnis können verweigern:
 
-- 1. Verwandte (Bluts-, Adoptiv- und Stiefverwandte) und Verschwägerte beider Parteien in auf- und absteigender Linie, Geschwister, Schwäger und Schwägerinnen, Verlobte, Ehegatten und geschiedene Ehegatten, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht, Konkubinatspartner, Pflegeeltern und -kinder, Vormünder, Beiräte und Beistände der Parteien;
-- 2.<sup>2)</sup> Seelsorger, Ärzte, Anwälte und berufsmässige Eheberater sowie deren Hilfspersonen hinsichtlich derjenigen Geheimnisse, die ihnen wegen ihres Berufes anvertraut wurden. Das Recht der Zeugnisverweigerung fällt weg, sofern der Zeuge von der Geheimhaltungspflicht entbunden wird. Anwälte, die von der Geheimhaltungspflicht entbunden werden, sind nicht zur Preisgabe von Anvertrautem verpflichtet;
-- 3. Träger eines Amtsgeheimnisses, solange sie nicht von diesem entbunden worden sind, mit Bezug auf Wahrnehmungen, die unter das Amtsgeheimnis fallen. Der entsprechende Entscheid wird vom Gericht eingeholt, sofern dieses nicht den Zeugen dazu verhält;
-- 4. Personen, die zur Schande oder zum unmittelbaren Nachteil für sich selber oder nächste Angehörige aussagen müssten.
+<sup>1.[^art_210-1]</sup> Verwandte (Bluts-, Adoptiv- und Stiefverwandte) und Verschwägerte beider Parteien in auf- und absteigender Linie, Geschwister, Schwäger und Schwägerinnen, Verlobte, Ehegatten und geschiedene Ehegatten, sofern sich das Zeugnis auf die Zeit vor der Scheidung bezieht, eingetragene Partner und Partner nach gerichtlicher Auflösung der eingetragenen Partnerschaft, sofern sich das Zeugnis auf die Zeit vor der Auflösung bezieht, Konkubinatspartner, Pflegeeltern und -kinder, Vormünder, Beiräte und Beistände der Parteien;
+
+<sup>2.[^art_210-2]</sup> Seelsorger, Ärzte, Anwälte und berufsmässige Eheberater sowie deren Hilfspersonen hinsichtlich derjenigen Geheimnisse, die ihnen wegen ihres Berufes anvertraut wurden. Das Recht der Zeugnisverweigerung fällt weg, sofern der Zeuge von der Geheimhaltungspflicht entbunden wird. Anwälte, die von der Geheimhaltungspflicht entbunden werden, sind nicht zur Preisgabe von Anvertrautem verpflichtet;
+
+1\) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 2) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
+
+2/2007 65 Träger eines Amtsgeheimnisses, solange sie nicht von diesem entbunden worden sind, mit Bezug auf Wahrnehmungen, die unter das Amtsgeheimnis fallen. Der entsprechende Entscheid wird vom Gericht eingeholt, sofern dieses nicht den Zeugen dazu verhält;
+
+<sup>4.</sup> Personen, die zur Schande oder zum unmittelbaren Nachteil für sich selber oder nächste Angehörige aussagen müssten.
 
 <sup>3</sup> In der an die Zeugen spätestens acht Tage vor der Einvernahme zu erlassenden schriftlichen Vorladung soll ihnen vom Inhalt der §§ 210 Absätze 1 und 2 sowie 211 Kenntnis gegeben werden.
 
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf den 1. August 2002.
-
-64
+[^art_210-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_210-2]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
 
 #### Unentschuldigtes Ausbleiben
 
@@ -2387,10 +2543,6 @@ Vor ihrer Einvernahme werden die Zeugen unter Hinweis auf die Folgen des falsche
 
 <sup>3.</sup> über seine Wahrnehmungen zur Sache; ist er sachkundig, kann er auch als Sachverständiger befragt werden.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-2/2004 65
-
 <sup>2</sup> Die Mitglieder des Gerichtes und die Parteien sind befugt, Ergänzungs- und Erläuterungsfragen stellen zu lassen. Ist die Zulässigkeit einer Frage umstritten, entscheidet der Vorsitzende, wenn nicht eine Partei auf den Entscheid des Gesamtgerichtes abstellt. Solche Beschlüsse unterliegen keiner gesonderten Weiterziehung.
 
 #### Zurückkommen, Gegenüberstellung
@@ -2413,19 +2565,17 @@ Das Gericht kann von Amtsstellen und ausnahmsweise auch von Privatpersonen schri
 
 Die Aussagen der Zeugen werden schriftlich festgehalten. Die Aufzeichnungen sind vorzulesen. Der Zeuge hat die Richtigkeit des Protokolls unterschriftlich zu bestätigen.
 
+2/2007 67
+
 ### F. Persönliche Befragung
 
 #### Zweck
-
-#### 2/2004
 
 ##### § 219 <a id="art-219"></a>
 
 <sup>1</sup> Zur Feststellung erheblicher tatsächlicher Verhältnisse kann das Gericht auf Antrag einer Partei oder von Amtes wegen die persönliche Befragung der Parteien oder am Rechtsstreit beteiligter Dritter anordnen. Für das Verfahren gelten vorbehältlich besonderer Bestimmungen die Vorschriften bei Zeugeneinvernahmen.
 
 <sup>2</sup> Ergeben sich in den Aussagen Widersprüche, können die befragten Personen einander gegenübergestellt und nochmals angehört werden. Dieselbe Möglichkeit besteht im Verhältnis von Zeugen und Personen, die persönlich befragt worden sind.
-
-66
 
 <sup>3</sup> Anstelle einer handlungsunfähigen Partei wird deren gesetzlicher Vertreter befragt. Ist jedoch der Handlungsunfähige urteilsfähig und bezieht sich die Einvernahme auf seine eigene Handlung, Unterlassung oder Wahrnehmung, muss er selbst einvernommen werden.
 
@@ -2455,8 +2605,6 @@ Der Gerichtspräsident leitet die persönliche Befragung. Er hat die zu befragen
 
 Bleibt eine zur persönlichen Befragung gehörig vorgeladene Person unentschuldigt aus, gelten die Vorschriften für das unentschuldigte Ausbleiben von Zeugen mit Ausnahme der polizeilichen Vorführung. In diesem Fall unterbleibt die Befragung.
 
-2/2004 67
-
 ### XI. Rechtsmittel
 
 ### A. Berufung
@@ -2483,47 +2631,49 @@ Die Berufung hemmt Rechtskraft und Vollstreckbarkeit des Urteils, nach Stellung 
 
 <sup>1</sup> Die Berufung ist innert zehn Tagen seit Eröffnung des Urteils bei der erstinstanzlichen Gerichtskanzlei schriftlich zu erklären.
 
-<sup>2</sup> Diese stellt der Gegenpartei sogleich eine Kopie der Berufungserklärung
+<sup>2</sup> Diese stellt der Gegenpartei sogleich eine Kopie der Berufungserklärung zu.
 
-- zu.
+2/2007 69
 
 #### Überweisung an die Berufungsinstanz
 
-##### § 226<sup>1)</sup> <a id="art-226"></a>
+##### § 226[^art_226-1] <a id="art-226"></a>
 
 Die Gerichtskanzlei überweist der Berufungsinstanz innert zwanzig Tagen sämtliche Prozessakten, zusammen mit einem Bericht über die Wahrung der Berufungsfrist, den für die Berufung massgebenden Streitwert und die Kautionspflicht.
 
+[^art_226-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Nichteintreten
 
-#### 2/2004
-
-##### § 227<sup>1)</sup> <a id="art-227"></a>
+##### § 227[^art_227-1] <a id="art-227"></a>
 
 Ist die Berufung verspätet oder offensichtlich nicht zulässig, tritt die Berufungsinstanz ohne weiteres Verfahren darauf nicht ein. Ebenso wird auf die Berufung nicht eingetreten, wenn weder in der Berufungserklärung noch in der Berufungseingabe bestimmte Anträge gestellt werden.
 
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-68
+[^art_227-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Berufungseingaben
 
-##### § 228<sup>1)</sup> <a id="art-228"></a>
+##### § 228[^art_228-1] <a id="art-228"></a>
 
-<sup>1</sup> Die Berufungsinstanz setzt dem Berufungskläger eine nicht erstreckbare Verwirkungsfrist von 20 Tagen an, um schriftlich die Berufungsanträge zu stellen und allfällige Noven geltend zu machen oder die Durchführung eines schriftlichen Verfahrens zu verlangen.
+<sup>1</sup> Die Berufungsinstanz setzt dem Berufungskläger eine nicht erstreckbare Verwirkungsfrist von 20 Tagen an, um schriftlich die Berufungsanträge zu stellen und allfällige Noven geltend zu machen.
 
-<sup>2</sup> Die Berufungseingabe wird dem Berufungsbeklagten zugestellt. Es wird ihm eine nicht erstreckbare Verwirkungsfrist von 20 Tagen angesetzt, um schriftliche Anträge zu stellen und allfällige Noven geltend zu machen oder die Durchführung eines schriftlichen Verfahrens zu verlangen.
+<sup>2</sup> Die Berufungseingabe wird dem Berufungsbeklagten zugestellt. Es wird ihm eine nicht erstreckbare Verwirkungsfrist von 20 Tagen angesetzt, um schriftliche Anträge zu stellen und allfällige Noven geltend zu machen.
+
+[^art_228-1]: Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007. 
 
 #### Anschlussberufung
 
-##### § 229<sup>2)</sup> <a id="art-229"></a>
+##### § 229[^art_229-1] <a id="art-229"></a>
 
-1)<sup>1</sup> Der Berufungsbeklagte kann mit seiner Eingabe Anschlussberufung erklären, wobei gleichzeitig die entsprechenden Anträge zu stellen sind. Werden keine Anträge gestellt, wird auf die Anschlussberufung nicht eingetreten. Dem Berufungskläger wird eine nicht erstreckbare Verwirkungsfrist von 20 Tagen angesetzt, um zur Anschlussberufung seinerseits Anträge zu stellen und allfällige Noven geltend zu machen.
+3)<sup>1</sup> Der Berufungsbeklagte kann mit seiner Eingabe Anschlussberufung erklären, wobei gleichzeitig die entsprechenden Anträge zu stellen sind. Werden keine Anträge gestellt, wird auf die Anschlussberufung nicht eingetreten. Dem Berufungskläger wird eine nicht erstreckbare Verwirkungsfrist von 20 Tagen angesetzt, um zur Anschlussberufung seinerseits Anträge zu stellen und allfällige Noven geltend zu machen.
 
 <sup>2</sup> Wird die Hauptberufung zurückgezogen, wird darauf nicht eingetreten oder ist sie aus einem anderen Grund materiell nicht zu beurteilen, fällt die Anschlussberufung dahin.
 
+[^art_229-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+
 #### Novenrecht
 
-##### § 230<sup>2)</sup> <a id="art-230"></a>
+##### § 230[^art_230-1] <a id="art-230"></a>
 
 <sup>1</sup> In den Berufungseingaben können neue Tatsachen behauptet, Bestreitungen oder Einreden erhoben und neue Beweismittel bezeichnet werden. Die Kosten- und Entschädigungsfolgen richten sich nach § 145.
 
@@ -2531,35 +2681,25 @@ Ist die Berufung verspätet oder offensichtlich nicht zulässig, tritt die Beruf
 
 <sup>3</sup> Unter den Voraussetzungen von § 146 Absatz 2 sind neue Vorbringen in allen Fällen zulässig.
 
-1\) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 2) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-2/2004 69
+[^art_230-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Verfahren vor Obergericht
 
-##### § 231<sup>1)</sup> <a id="art-231"></a>
+##### § 231[^art_231-1] <a id="art-231"></a>
 
-- 2)<sup>1</sup> Nach Ablauf der Fristen für die Berufungseingaben werden die Parteien zur mündlichen Berufungsverhandlung vorgeladen. Dem Berufungskläger stehen Berufungsbegründung und Replik, dem Berufungsbeklagten Berufungsantwort und Duplik zu. Haben beide Parteien Berufung erklärt, steht der erste Vortrag dem Kläger zu.
+2)<sup>1</sup> Nach Ablauf der Fristen für die Berufungseingaben werden die Parteien zur mündlichen Berufungsverhandlung vorgeladen. Dem Berufungskläger stehen Berufungsbegründung und Replik, dem Berufungsbeklagten Berufungsantwort und Duplik zu. Haben beide Parteien Berufung erklärt, steht der erste Vortrag dem Kläger zu.
 
-<sup>2</sup> Verlangt eine Partei innert der ihr angesetzten Frist gemäss § 228 ZPO die Durchführung eines Schriftenwechsels, treten für Berufungsbegründung und Berufungsantwort an die Stelle der Berufungseingabe Rechtsschriften mit Antrag und Begründung.
-
-<sup>3</sup> Das Obergericht kann in geeigneten Fällen auch für Replik und Duplik ein schriftliches Verfahren durchführen, sofern die Parteien einverstanden sind und auf eine mündliche Berufungsverhandlung verzichten.
+3)<sup>2</sup> ... 3)<sup>3</sup> Das Obergericht kann in begründeten Ausnahmefällen für Berufungsbegründung und Berufungsantwort ein schriftliches Verfahren durchführen. Für die schriftlichen Eingaben werden jeweils nicht erstreckbare Verwirkungsfristen von 20 Tagen angesetzt.
 
 <sup>4</sup> Bleibt eine Partei der Verhandlung fern oder versäumt sie die Frist zur schriftlichen Eingabe, ist sie mit ihrem Vortrag ausgeschlossen.
 
-#### Vereinfachtes Verfahren
+[^art_231-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
-##### § 232<sup>1)</sup> <a id="art-232"></a>
+##### § 232[^art_232-1] <a id="art-232"></a>
 
-- 3)<sup>1</sup> Bei Berufungen gegen Urteile der Bezirksgerichtlichen Kommissionen und der Einzelrichter wird eine schriftliche Berufungsbegründung und eine schriftliche Berufungsantwort eingeholt. Ausnahmsweise, insbesondere wenn die Berufungsanwort wesentliche neue Gesichtspunkte enthält, kann ein doppelter Schriftenwechsel durchgeführt werden.
-
-<sup>2</sup> Versäumt eine Partei die Frist zur schriftlichen Eingabe, ist sie mit ihrer Rechtsschrift ausgeschlossen.
-
-- 3)<sup>3</sup> Auf Verlangen einer Partei führt das Obergericht eine mündliche Berufungsverhandlung durch.
+[^art_232-1]: 274; SR 274
 
 #### Umfang der Überprüfung, Entscheid
-
-#### 2/2004
 
 ##### § 233 <a id="art-233"></a>
 
@@ -2567,11 +2707,9 @@ Ist die Berufung verspätet oder offensichtlich nicht zulässig, tritt die Beruf
 
 <sup>2</sup> Sie kann das erstinstanzliche Urteil aber auch aufheben und den Prozess zur Durchführung eines Beweisverfahrens, nötigenfalls auch zur Wiederholung und Ergänzung des Hauptverfahrens, und zur Neubeurteilung an die erste Instanz zurückweisen.
 
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-- 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-- 3) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 3) Fassung gemäss G vom 20. Dezember 2006, in Kraft gesetzt auf den 1. Juni 2007.
 
-70
+2/2007 71
 
 ### B. Rekurs
 
@@ -2581,17 +2719,20 @@ Ist die Berufung verspätet oder offensichtlich nicht zulässig, tritt die Beruf
 
 Der Rekurs ist zulässig gegen:
 
-<sup>1.<sup>1)</sup></sup> Erledigungsbeschlüsse der Bezirksgerichte oder der Bezirksgerichtlichen Kommissionenen sowie Erledigungsverfügungen der Einzelrichter oder der Gerichtsvorsitzenden;
+<sup>1.[^art_234-1]</sup> Erledigungsbeschlüsse der Bezirksgerichte oder der Bezirksgerichtlichen Kommissionenen sowie Erledigungsverfügungen der Einzelrichter oder der Gerichtsvorsitzenden;
 
 <sup>2.</sup> Urteile der Bezirksgerichte, der Bezirksgerichtlichen Kommissionen und der Einzelrichter, sofern sie der Berufung unterliegen, jedoch nur in bezug auf die Kosten- und Entschädigungsfolgen angefochten werden;
 
-<sup>3.<sup>2)</sup></sup> prozessleitende Entscheide der Bezirksgerichte, der Bezirksgerichtlichen Kommissionen und der Einzelrichter, mit welchen eine Unzuständigkeitseinrede verworfen, die Trennung oder Vereinigung von Prozessen verfügt oder die unentgeltliche Prozessführung verweigert wird, oder welche Prozesskautionen, die Höhe von Beweiskostenvorschüssen und Sachverständigenhonoraren oder vorsorgliche Massnahmen betreffen;
+<sup>3.[^art_234-2]</sup> prozessleitende Entscheide der Bezirksgerichte, der Bezirksgerichtlichen Kommissionen und der Einzelrichter, mit welchen eine Unzuständigkeitseinrede verworfen, die Trennung oder Vereinigung von Prozessen verfügt oder die unentgeltliche Prozessführung verweigert wird, oder welche Prozesskautionen, die Höhe von Beweiskostenvorschüssen und Sachverständigenhonoraren oder vorsorgliche Massnahmen betreffen;
 
 <sup>4.</sup> Beschlüsse über Protokollberichtigungsbegehren;
 
 <sup>5.</sup> Ordnungsstrafen und Peremtorisationen;
 
 <sup>6.</sup> erstinstanzliche Entscheide über Ausstandsbegehren.
+
+[^art_234-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
+[^art_234-2]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 #### Zulässigkeit im summarischen Verfahren
 
@@ -2605,13 +2746,11 @@ Der Rekurs ist zulässig gegen:
 
 <sup>2.</sup> betreffend Beweissicherung;
 
-<sup>3.<sup>2)</sup></sup> ...
+<sup>3.[^art_235-1]</sup> ...
 
 <sup>4.</sup> betreffend Konkurseröffnung in der Wechselbetreibung.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 2) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003.
-
-2/2004 71
+[^art_235-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 #### Berechtigung Dritter
 
@@ -2631,11 +2770,9 @@ Der Rekurs hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides
 
 <sup>1</sup> Der Rekurs ist innert zwanzig Tagen seit der Eröffnung des Entscheides bei der Rekursinstanz schriftlich einzureichen, Die erste Instanz kann im summarischen Verfahren in dringenden Fällen die Rekursfrist bis auf einen Tag verkürzen.
 
-- 1)<sup>2</sup> In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Der angefochtene Entscheid und die bei der ersten Instanz eingereichten Akten sollen beigelegt werden. Werden keine Anträge gestellt, wird auf den Rekurs nicht eingetreten; fehlt die Begründung, wird aufgrund der Akten entschieden.
+1)<sup>2</sup> In der Rekursschrift sind die Rekursanträge zu stellen und zu begründen. Der angefochtene Entscheid und die bei der ersten Instanz eingereichten Akten sollen beigelegt werden. Werden keine Anträge gestellt, wird auf den Rekurs nicht eingetreten; fehlt die Begründung, wird aufgrund der Akten entschieden.
 
 #### Rekursantwort
-
-#### 2/2004
 
 ##### § 239 <a id="art-239"></a>
 
@@ -2645,15 +2782,17 @@ Der Rekurs hemmt Rechtskraft und Vollstreckbarkeit des angefochtenen Entscheides
 
 <sup>3</sup> Unterbleibt die Rekursantwort, wird aufgrund der Akten entschieden.
 
-- 1) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
+1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-72
+2/2007 73
 
 #### Anschlussrekurs, Novenrecht
 
-##### § 240<sup>1)</sup> <a id="art-240"></a>
+##### § 240[^art_240-1] <a id="art-240"></a>
 
 Für den Anschlussrekurs und das Novenrecht gelten die Vorschriften der §§ 229 und 230 sinngemäss.
+
+[^art_240-1]: Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997. 
 
 #### Umfang der Überprüfung
 
@@ -2689,22 +2828,24 @@ Für Form, Instruktion und Erledigung der Beschwerde sind die Vorschriften über
 
 Durch die Revision (Wiederherstellung) kann die Änderung aller rechtskräftigen Endentscheide durch neue Beurteilung des Streitfalles nachgesucht werden.
 
-1\) Fassung gemäss G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
-
-2/2004 73
-
 #### Revisionsgründe
 
 ##### § 246 <a id="art-246"></a>
 
 Die Revision ist zulässig:
 
-- 1. innerhalb von dreissig Tagen seit der Eröffnung des Erkentnisses, a. wenn das Gericht vorgebrachte erhebliche Tatsachen aus Versehen gar nicht oder in irrtümlicher Weise gewürdigt hat,
+<sup>1.</sup> innerhalb von dreissig Tagen seit der Eröffnung des Erkenntnisses, a. wenn das Gericht vorgebrachte erhebliche Tatsachen aus Versehen gar nicht oder in irrtümlicher Weise gewürdigt hat,
+
 - b. wenn einzelne streitige Punkte unbeurteilt geblieben sind;
-- 2. innerhalb von zehn Jahren seit der Eröffnung des Erkenntnisses und binnen drei Monaten seit Bekanntwerden des Revisionsgrundes,
+
+<sup>2.</sup> innerhalb von zehn Jahren seit der Eröffnung des Erkenntnisses und binnen drei Monaten seit Bekanntwerden des Revisionsgrundes,
+
 - a. wenn der Gesuchsteller erhebliche Tatsachen oder Beweismittel entdeckt hat, deren Geltendmachung vor Eintritt der Rechtskraft des angefochtenen Erkenntnisses selbst unter Aufwendung der erforderlichen Sorgfalt nicht möglich gewesen wäre,
-- b.<sup>1)</sup> wenn bei einem Erkenntnis, das aufgrund von Klageanerkennung, Klagerückzug, Vergleich oder einer eherechtlichen Vereinbarung ergangen ist, nachgewiesen wird, dass die Parteierklärung zivilrechtlich unwirksam ist;
-- 3. ohne zeitliche Beschränkung, jedoch binnen drei Monaten seit Bekanntwerden des Revisionsgrundes, wenn nachgewiesen wird, dass durch eine strafbare Handlung zum Nachteil des Gesuchstellers auf den Entscheid eingewirkt wurde. Der Nachweis ist in der Regel durch die Ergebnisse eines Strafverfahrens zu erbringen. Die Verurteilung durch den Strafrichter ist nicht erforderlich. Bei Unmöglichkeit des Strafverfahrens kann der Beweis auf andere Weise erbracht werden.
+- b.[^art_246-1] wenn bei einem Erkenntnis, das aufgrund von Klageanerkennung, Klagerückzug, Vergleich oder einer eherechtlichen Vereinbarung ergangen ist, nachgewiesen wird, dass die Parteierklärung zivilrechtlich unwirksam ist;
+
+<sup>3.</sup> ohne zeitliche Beschränkung, jedoch binnen drei Monaten seit Bekanntwerden des Revisionsgrundes, wenn nachgewiesen wird, dass durch eine strafbare Handlung zum Nachteil des Gesuchstellers auf den Entscheid eingewirkt wurde. Der Nachweis ist in der Regel durch die Ergebnisse eines Strafverfahrens zu erbringen. Die Verurteilung durch den Strafrichter ist nicht erforderlich. Bei Unmöglichkeit des Strafverfahrens kann der Beweis auf andere Weise erbracht werden.
+
+[^art_246-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 #### Revisionsgesuch
 
@@ -2712,20 +2853,17 @@ Die Revision ist zulässig:
 
 <sup>1</sup> Das Revisionsgesuch ist schriftlich und im Doppel beim Präsidenten desjenigen Gerichtes einzureichen, welches in letzter Instanz entschieden hat. Es muss die vom Revisionskläger geltend gemachten Revisionsgründe und die Bezeichnung der für die Rechtfertigung des Begehrens erforderlichen Beweise enthalten.
 
-- 2)<sup>2</sup> ...
+2)<sup>2</sup> ...
 
 #### Vorbereitende Handlungen
-
-#### 2/2004
 
 ##### § 248 <a id="art-248"></a>
 
 <sup>1</sup> Der Gerichtspräsident überweist ein Doppel des Revisionsgesuches der Gegenpartei zur Kenntnisnahme.
 
-- 1) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000.
-- 2) Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
+1\) Fassung gemäss G vom 9. Juni 1999, vom Bund genehmigt am 13. Juli 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) Aufgehoben durch G vom 18. Dezember 1996, in Kraft gesetzt auf den 1. September 1997.
 
-74
+2/2007 75
 
 <sup>2</sup> Er trifft die der Sachlage entsprechenden provisorischen Verfügungen und hemmt nötigenfalls die Vollstreckbarkeit des Erkenntnisses, wenn es noch nicht vollzogen ist.
 
@@ -2743,7 +2881,9 @@ Die Revision ist zulässig:
 
 ##### § 250 <a id="art-250"></a>
 
-<sup>1</sup> Wird die Revision ausgesprochen und das angefochtene Erkenntnis aufgehoben, tritt das Gericht sofort auf die neue Beurteilung der Streitsache ein. Erfordert sie besondere Vorbereitungen, wird dafür eine besondere Verhandlung angesetzt. 1)<sup>2</sup> War die letztinstanzlich urteilende Behörde das Obergericht, kann der Rechtsstreit an den erstinstanzlichen Richter zurückgewiesen werden. Gegen seinen Entscheid sind diejenigen Rechtsmittel zulässig, die gegenüber dem ersten Erkenntnis zu Gebote gestanden haben.
+<sup>1</sup> Wird die Revision ausgesprochen und das angefochtene Erkenntnis aufgehoben, tritt das Gericht sofort auf die neue Beurteilung der Streitsache ein. Erfordert sie besondere Vorbereitungen, wird dafür eine besondere Verhandlung angesetzt.
+
+1)<sup>2</sup> War die letztinstanzlich urteilende Behörde das Obergericht, kann der Rechtsstreit an den erstinstanzlichen Richter zurückgewiesen werden. Gegen seinen Entscheid sind diejenigen Rechtsmittel zulässig, die gegenüber dem ersten Erkenntnis zu Gebote gestanden haben.
 
 ### E. Erläuterung
 
@@ -2758,10 +2898,6 @@ Wenn ein Entscheid unvollständig, unklar oder widersprüchlich ist, kann bei de
 ##### § 252 <a id="art-252"></a>
 
 <sup>1</sup> Das Gesuch um Erläuterung muss innert dreissig Tagen seit der Urteilseröffnung in doppelter schriftlicher Eingabe beim Gerichtspräsidenten angebracht werden.
-
-1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
-
-2/2004 75
 
 <sup>2</sup> Es soll die mangelhaften Stellen des Entscheides bezeichnen und einen Antrag enthalten, in welcher Weise die Erläuterung zu erteilen sei.
 
@@ -2793,15 +2929,13 @@ Die Abstandserklärung hat zur Folge, dass der Prozess am Protokoll abgeschriebe
 
 #### Vergleich
 
-#### 2/2004
-
 ##### § 256 <a id="art-256"></a>
 
 <sup>1</sup> Wird der Abstand im Hinblick auf einen Vergleich erklärt, ist dieser auf Begehren einer Partei in den Erledigungsbeschluss aufzunehmen.
 
 <sup>2</sup> Mangels Vereinbarung der Parteien haben sie die Gerichtskosten in der Regel zu gleichen Teilen zu tragen.
 
-76
+2/2007 77
 
 ### XIII. Vollstreckung
 
@@ -2815,15 +2949,19 @@ Vollstreckbar sind rechtskräftige Erkenntnisse. Vorbehalten bleiben Anordnungen
 
 #### Vollstreckungsort
 
-##### § 257a<sup>1)</sup> <a id="art-257a"></a>
+##### § 257a[^art_257a-1] <a id="art-257a"></a>
 
 Zuständig für die Vollstreckung ist das Gericht am Ort, an dem die Zuständigkeit für die Hauptsache gegeben war oder am Ort, an dem das Urteil vollstreckt werden soll.
 
+[^art_257a-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
+
 #### Ausländische Entscheide
 
-##### § 258<sup>1)</sup> <a id="art-258"></a>
+##### § 258[^art_258-1] <a id="art-258"></a>
 
 Unter Vorbehalt staatsvertraglicher Vereinbarungen ist auf Begehren einer Partei über die Frage der Vollstreckbarkeit eines ausländischen Gerichtsentscheides im Befehlsverfahren zu entscheiden, soweit es sich nicht um Verpflichtungen auf Geldzahlung oder Sicherheitsleistung handelt.
+
+[^art_258-1]: Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 
 
 ### B. Verfahren
 
@@ -2831,7 +2969,9 @@ Unter Vorbehalt staatsvertraglicher Vereinbarungen ist auf Begehren einer Partei
 
 ##### § 259 <a id="art-259"></a>
 
-Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über Schuldbetreibung und Konkurs<sup>2)</sup>.
+Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistung richtet sich nach dem Bundesgesetz über Schuldbetreibung und Konkurs[^art_259-1].
+
+[^art_259-1]: SR 281.1
 
 #### Andere Verpflichtungen
 
@@ -2841,10 +2981,6 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 <sup>2</sup> Macht der Entscheid die Pflichten einer Partei von einer Bedingung oder Gegenleistung abhängig, wird gleichzeitig entschieden, ob diese Voraussetzung der Vollstreckung erfüllt sei.
 
-1\) Fassung gemäss G vom 3. Juli 2002, vom Bund genehmigt am 4. September 2002, in Kraft gesetzt auf den 1. Januar 2003. 2) SR 281.1
-
-2/2004 77
-
 <sup>3</sup> Über die Einsprache eines Dritten, welcher behauptet, die Vollstreckung verletze seine Rechte, wird im Befehlsverfahren entschieden. Der Richter kann die vorläufige Einstellung der Vollstreckung anordnen.
 
 ### C. Vollstreckungsmittel
@@ -2853,9 +2989,11 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 ##### § 261 <a id="art-261"></a>
 
-<sup>1</sup> Eine Partei kann unter Androhung von Ordnungsbusse bis zu Fr. 1000.– oder Bestrafung wegen Ungehorsams gemäss Artikel 292 des Strafgesetzbuches<sup>1)</sup> zur Erfüllung ihrer Pflichten angehalten werden.
+<sup>1</sup> Eine Partei kann unter Androhung von Ordnungsbusse bis zu Fr. 1000.– oder Bestrafung wegen Ungehorsams gemäss Artikel 292 des Strafgesetzbuches[^art_261-1] zur Erfüllung ihrer Pflichten angehalten werden.
 
 <sup>2</sup> Ordnungsbusse kann für jeden Tag der Nichterfüllung angeordnet werden.
+
+[^art_261-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 #### Ersatzvornahme, Zwangsvollzug
 
@@ -2863,8 +3001,9 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 <sup>1</sup> Verweigert eine Partei die Erfüllung, kann der Richter:
 
-- 1. Dritte damit beauftragen oder eine Partei zur Auftragserteilung auf Kosten des Pflichtigen ermächtigen;
-- 2. die Anwendung von Zwang gegen den Pflichtigen oder gegen Sachen anordnen, die sich in dessen Gewahrsam befinden.
+<sup>1.</sup> Dritte damit beauftragen oder eine Partei zur Auftragserteilung auf Kosten des Pflichtigen ermächtigen;
+
+<sup>2.</sup> die Anwendung von Zwang gegen den Pflichtigen oder gegen Sachen anordnen, die sich in dessen Gewahrsam befinden.
 
 <sup>2</sup> Für die Ersatzvornahme oder die Anwendung von Zwang kann der Richter oder der Berechtigte die Hilfe des Bezirksamtes jenes Bezirkes beanspruchen, wo die Massnahmen zu treffen sind. Geht es um Elternrechte, kann der Richter auch das Waisenamt am Aufenthaltsort der Kinder mit dem Vollzug beauftragen.
 
@@ -2872,45 +3011,53 @@ Die Vollstreckung einer Verpflichtung auf Geldzahlung oder auf Sicherheitsleistu
 
 #### Umwandlung in Schadenersatz
 
-#### 2/2004
-
 ##### § 263 <a id="art-263"></a>
 
 <sup>1</sup> Führen die Vollstreckungsmittel gemäss §§ 261 und 262 nicht zur Erfüllung der Pflicht, kann der Kläger Schadenersatz wegen Nichterfüllung verlangen.
 
 <sup>2</sup> Der Schadenersatz wird, soweit nicht schon durch das erkennende Gericht bestimmt, im Befehlsverfahren festgesetzt.
 
-- 1) SR 311.0
+1\) SR 311.0
 
-78
+2/2007 79
 
 ### Übergangs- und Schlussbestimmungen
 
 #### Hängige Verfahren
 
-##### § 264<sup>1)</sup> <a id="art-264"></a>
+##### § 264[^art_264-1] <a id="art-264"></a>
 
 Zuständigkeit und Verfahren richten sich nach neuem Recht.
+
+[^art_264-1]: Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000.
 
 #### Schiedsgerichtsbarkeit
 
 ##### § 265 <a id="art-265"></a>
 
-Der Kanton Thurgau tritt dem Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969<sup>2)</sup> bei.
+Der Kanton Thurgau tritt dem Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^art_265-1] bei.
+
+[^art_265-1]: 279; SR 279
 
 #### Rechtshilfe
 
 ##### § 266 <a id="art-266"></a>
 
-Der Kanton Thurgau tritt dem Konkordat über die Gewährung gegenseitiger Rechtshilfe vom 15. April 1975<sup>3)</sup> bei.
+Der Kanton Thurgau tritt dem Konkordat über die Gewährung gegenseitiger Rechtshilfe vom 15. April 1975[^art_266-1] bei.
+
+[^art_266-1]: 274; SR 274
 
 #### Vollstreckung
 
 ##### § 267 <a id="art-267"></a>
 
-Der Kanton Thurgau tritt dem Konkordat über die Vollstreckung von Zivilurteilen vom 20. Juni 1977<sup>4)</sup> bei.
+Der Kanton Thurgau tritt dem Konkordat über die Vollstreckung von Zivilurteilen vom 20. Juni 1977[^art_267-1] bei.
 
-### §§ 268 – 269<sup>5)</sup>
+[^art_267-1]: 276; SR 276
+
+### §§ 268 – 269[^268_269_5-1]
+
+[^268_269_5-1]: Aufhebung und Änderung bisherigen Rechtes, ABl. 1988, Seite 1134.
 
 #### Vollzug
 
@@ -2923,7 +3070,3 @@ Das Obergericht erlässt durch Verordnung die nötigen Ausführungsvorschriften.
 ##### § 271 <a id="art-271"></a>
 
 Dieses Gesetz tritt nach seiner Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
-
-1\) Fassung gemäss G vom 9. Juni 1999, in Kraft gesetzt auf den 1. Januar 2000. 2) 279; SR 279 3) 274; SR 274 4) 276; SR 276 5) Aufhebung und Änderung bisherigen Rechtes, ABl. 1988, Seite 1134.
-
-2/2004 79
