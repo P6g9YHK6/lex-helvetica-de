@@ -17,4 +17,4 @@
 | [830.511](830.511%20Regierungsratsbeschluss%20%C3%BCber%20den%20Erlass%20der%20Spitalliste.md) | Regierungsratsbeschluss über den Erlass der Spitalliste |  | 2005-01-01 | 2005-01-01 |
 | [830.611](830.611%20Taxordnung%20des%20Kantonsspitals.md) | Taxordnung des Kantonsspitals |  | 2005-07-01 | 2005-07-01 |
 | [830.612](830.612%20Tarif%20des%20Kantonsspitals%20f%C3%BCr%20den%20Rettungsdienst.md) | Tarif des Kantonsspitals für den Rettungsdienst |  | 2005-09-01 | 2005-09-01 |
-| [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 1999-01-01 | 1999-01-01 |
+| [830.711](830.711%20Reglement%20%C3%BCber%20den%20Fonds%20f%C3%BCr%20Personen%20in%20wirtschaftlicher%20Notlage.md) | Reglement über den Fonds für Personen in wirtschaftlicher Notlage |  | 1999-01-01 | 2007-06-01 |
