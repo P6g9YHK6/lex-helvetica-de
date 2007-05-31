@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 12](https://img.shields.io/badge/Erlasse-12-A3261F)
+![Erlasse: 11](https://img.shields.io/badge/Erlasse-11-A3261F)
 
 ## Erlasse
 
@@ -11,7 +11,6 @@
 | [632.10](632.10%20Zolltarifgesetz%20%28ZTG%29.md) | Zolltarifgesetz  vom 9. Oktober 1986 (ZTG) | ZTG | 1988-01-01 | 2007-01-01 ([AS 2006 2995](https://fedlex.data.admin.ch/eli/oc/2006/464)) |
 | [632.101](632.101%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20des%20Zolltarifgesetzes.md) | Verordnung vom 4. November 1987 über die Inkraftsetzung des Zolltarifgesetzes |  | 1988-01-01 | 2007-05-01 ([AS 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [632.104](632.104%20Verordnung%20%C3%BCber%20die%20Inkraftsetzung%20der%20im%20Rahmen%20der%20WTO%20vereinbarten%20Zollans%C3%A4tze%20des%20Generaltarifs.md) | Verordnung vom 7. Dezember 1998 über die Inkraftsetzung der im Rahmen der WTO vereinbarten Zollansätze des Generaltarifs |  | 1999-01-01 | 2002-01-01 ([AS 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
-| [632.110.411](632.110.411%20Verordnung%20%C3%BCber%20die%20Ein-%20und%20Ausfuhr%20von%20K%C3%A4se%20mit%20der%20Europ%C3%A4ischen%20Gemeinschaft%20%28Verordnung%E2%80%A6.md) | Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG) |  | 2002-06-01 | 2006-06-01 ([AS 2006 1131](https://fedlex.data.admin.ch/eli/oc/2006/198)) |
 | [632.111.72](632.111.72%20Bundesgesetz%20%C3%BCber%20die%20Ein-%20und%20Ausfuhr%20von%20Erzeugnissen%20aus%20Landwirtschaftsprodukten.md) | Bundesgesetz vom 13. Dezember 1974 über die Ein- und Ausfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 1976-06-01 | 2007-01-01 ([AS 2006 4097](https://fedlex.data.admin.ch/eli/oc/2006/599)) |
 | [632.111.722](632.111.722%20Verordnung%20%C3%BCber%20die%20Industrieschutzelemente%20und%20die%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%E2%80%A6.md) | Verordnung vom 22. Dezember 2004 über die Industrieschutzelemente und die beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2005-02-01 | 2006-08-01 ([AS 2006 2861](https://fedlex.data.admin.ch/eli/oc/2006/438)) |
 | [632.111.722.1](632.111.722.1%20Verordnung%20des%20EFD%20%C3%BCber%20die%20anwendbaren%20beweglichen%20Teilbetr%C3%A4ge%20bei%20der%20Einfuhr%20von%20Erzeugnissen%20aus%E2%80%A6.md) | Verordnung des EFD vom 27. Januar 2005 über die anwendbaren beweglichen Teilbeträge bei der Einfuhr von Erzeugnissen aus Landwirtschaftsprodukten |  | 2005-02-01 | 2007-03-01 ([AS 2007 487](https://fedlex.data.admin.ch/eli/oc/2007/98)) |
