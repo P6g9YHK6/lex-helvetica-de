@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 21](https://img.shields.io/badge/Erlasse-21-A3261F)
+![Erlasse: 22](https://img.shields.io/badge/Erlasse-22-A3261F)
 
 ## Erlasse
 
@@ -27,5 +27,6 @@
 | [551.173](551.173%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20St.%20Gallen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Autobahnpolizei%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und St. Gallen über die Ausübung der Autobahnpolizei auf der N 3 von der Kantonsgrenze Schwyz–St. Gallen beim Wildbachkanal bis zum Autobahnkreuz Reichenburg |  | 1975-03-25 | 1975-03-25 |
 | [551.174](551.174%20Vereinbarung%20zwischen%20den%20Kantonen%20Z%C3%BCrich%20und%20Schaffhausen%20%C3%BCber%20die%20Aus%C3%BCbung%20der%20Polizeidienste%20auf%E2%80%A6.md) | Vereinbarung zwischen den Kantonen Zürich und Schaffhausen über die Ausübung der Polizeidienste auf der Nationalstrasse 4 (N 4), Schaffhausen–Winterthur, Abschnitt Flurlingen |  | 1995-02-08 | 1995-02-08 |
 | [551.18](551.18%20Beschluss%20des%20Regierungsrates%20%C3%BCber%20den%20Beitritt%20zur%20Vereinbarung%20%C3%BCber%20die%20interkantonalen%E2%80%A6%20%28IKAPOL%29.md) | Beschluss des Regierungsrates über den Beitritt zur Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) | IKAPOL | 2006-11-09 | 2006-11-09 |
+| [551.19](551.19%20Einf%C3%BChrungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20Massnahmen%20zur%20Wahrung%20der%20inneren%20Sicherheit%E2%80%A6%20%28EV%20BWIS%29.md) | Einführungsverordnung zum Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen) | EV BWIS | 2007-06-01 | 2007-06-01 |
 | [551.4](551.4%20Gesetz%20f%C3%BCr%20ein%20Polizei-%20und%20Justizzentrum%20Z%C3%BCrich.md) | Gesetz für ein Polizei- und Justizzentrum Zürich |  | 2004-04-01 | 2004-04-01 |
 | [551.5](551.5%20Verordnung%20%C3%BCber%20die%20kantonalen%20Polizeigef%C3%A4ngnisse.md) | Verordnung über die kantonalen Polizeigefängnisse |  | 2006-05-01 | 2006-05-01 |
