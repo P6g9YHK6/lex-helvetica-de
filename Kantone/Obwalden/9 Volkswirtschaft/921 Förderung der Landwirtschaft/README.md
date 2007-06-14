@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 7](https://img.shields.io/badge/Erlasse-7-A3261F)
+![Erlasse: 8](https://img.shields.io/badge/Erlasse-8-A3261F)
 
 ## Erlasse
 
@@ -14,4 +14,5 @@
 | [921.113](921.113%20Ausf%C3%BChrungsbestimmungen%20zur%20F%C3%B6rderung%20besonders%20umweltfreundlicher%20und%20nachhaltiger%E2%80%A6.md) | Ausführungsbestimmungen zur Förderung besonders umweltfreundlicher und nachhaltiger Bewirtschaftungsformen |  | 2005-11-01 | 2005-11-01 |
 | [921.114](921.114%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20Starthilfebeitr%C3%A4ge%20zur%20Absatzf%C3%B6rderung%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über Starthilfebeiträge zur Absatzförderung in der Landwirtschaft |  | 2001-09-24 | 2001-09-24 |
 | [921.115](921.115%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20den%20Gew%C3%A4sserschutz%20in%20der%20Landwirtschaft.md) | Ausführungsbestimmungen über den Gewässerschutz in der Landwirtschaft |  | 2002-03-26 | 2006-05-01 ([OW OGS 2006, 041 - ABl 2006, 734](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/879/pdf_file)) |
+| [921.116](921.116%20Ausf%C3%BChrungsbestimmungen%20%C3%BCber%20die%20Bek%C3%A4mpfung%20des%20Feuerbrands.md) | Ausführungsbestimmungen über die Bekämpfung des Feuerbrands |  | 2007-06-15 | 2007-06-15 ([OW OGS 2007, 041 - ABl 2007, 1129](http://gdb.ow.ch/api/de/change_documents/file_dictionaries/974/pdf_file)) |
 | [921.41](921.41%20Vollziehungsverordnung%20zum%20Bundesgesetz%20%C3%BCber%20die%20Familienzulagen%20f%C3%BCr%20landwirtschaftliche%E2%80%A6.md) | Vollziehungsverordnung zum Bundesgesetz über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern |  | 2002-01-01 | 2002-01-01 |
