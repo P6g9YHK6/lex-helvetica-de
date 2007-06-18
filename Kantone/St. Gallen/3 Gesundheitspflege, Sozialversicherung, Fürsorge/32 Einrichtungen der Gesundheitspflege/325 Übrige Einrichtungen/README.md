@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 14](https://img.shields.io/badge/Erlasse-14-A3261F)
+![Erlasse: 15](https://img.shields.io/badge/Erlasse-15-A3261F)
 
 ## Erlasse
 
@@ -22,3 +22,4 @@
 | [325.917](325.917%20Grossratsbeschluss%20%C3%BCber%20die%20Errichtung%20der%20Stiftung%20Klinik%20Valens%20und%20die%20Staatsbeitr%C3%A4ge%20an%20Ausbau%E2%80%A6.md) | Grossratsbeschluss über die Errichtung der Stiftung Klinik Valens und die Staatsbeiträge an Ausbau und Betrieb der Klinik Valens |  | 1991-12-09 | 1991-12-09 |
 | [325.918](325.918%20Grossratsbeschluss%20%C3%BCber%20den%20Neubau%20des%20Kantonalen%20Laboratoriums.md) | Grossratsbeschluss über den Neubau des Kantonalen Laboratoriums |  | 1996-06-10 | 1996-06-10 |
 | [325.919](325.919%20Grossratsbeschluss%20%C3%BCber%20den%20Staatsbeitrag%20an%20das%20Kinderschutzzentrum%20St.Gallen.md) | Grossratsbeschluss über den Staatsbeitrag an das Kinderschutzzentrum St.Gallen |  | 2002-01-01 | 2002-01-01 |
+| [325.920](325.920%20Kantonsratsbeschluss%20%C3%BCber%20den%20Kantonsbeitrag%20an%20den%20Neubau%20des%20Kinder-%20und%20Jugendpsychiatrischen%E2%80%A6.md) | Kantonsratsbeschluss über den Kantonsbeitrag an den Neubau des Kinder- und Jugendpsychiatrischen Zentrums Sonnenhof in Ganterschwil |  | 2007-06-19 | 2007-06-19 |
