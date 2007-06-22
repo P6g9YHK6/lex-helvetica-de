@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 6](https://img.shields.io/badge/Erlasse-6-A3261F)
+![Erlasse: 5](https://img.shields.io/badge/Erlasse-5-A3261F)
 
 ## Erlasse
 
@@ -13,4 +13,3 @@
 | [10.1216](10.1216%20Reglement%20zur%20Intensivfortbildung%20von%20Lehrpersonen%20des%20Kindergartens%2C%20der%20Volksschule%E2%80%A6.md) | Reglement zur Intensivfortbildung von Lehrpersonen des Kindergartens, der Volksschule und der Mittelschule |  | 1995-08-01 | 1995-08-01 |
 | [10.1222](10.1222%20Verordnung%20%C3%BCber%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Volksschulen%20%28Schulische%20Beitragsverordnung%2C%20VBV%29.md) | Verordnung über Beiträge des Kantons an die Volksschulen | Schulische Beitragsverordnung, VBV | 2005-08-01 | 2007-01-01 |
 | [10.1223](10.1223%20Reglement%20%C3%BCber%20allgemeine%20Beitr%C3%A4ge%20des%20Kantons%20an%20die%20Volksschulen%20%28Beitragsreglement%29.md) | Reglement über allgemeine Beiträge des Kantons an die Volksschulen | Beitragsreglement | 2001-08-01 | 2001-08-01 |
-| [10.1225](10.1225%20Vereinbarung%20zwischen%20dem%20Kanton%20Luzern%20und%20den%20Kantonen%20Uri%2C%20Schwyz%2C%20Obwalden%2C%20Nidwalden%20und%20Zug%E2%80%A6.md) | Vereinbarung zwischen dem Kanton Luzern und den Kantonen Uri, Schwyz, Obwalden, Nidwalden und Zug betreffend die Ausbildung der Reallehrer |  | 1983-04-20 | 1983-04-20 |
