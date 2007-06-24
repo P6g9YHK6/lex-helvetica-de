@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 84](https://img.shields.io/badge/Erlasse-84-A3261F)
+![Erlasse: 85](https://img.shields.io/badge/Erlasse-85-A3261F)
 
 ## Erlasse
 
@@ -14,6 +14,7 @@
 | [0.975.212.7](0.975.212.7%20Abkommen%20mit%20der%20Regierung%20der%20Demokratischen%20Volksrepublik%20Algerien%20%C3%BCber%20die%20F%C3%B6rderung%E2%80%A6%20%282004%29.md) | Abkommen vom 30. November 2004 zwischen dem Schweizerischen Bundesrat und der Regierung der Demokratischen Volksrepublik Algerien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2005-08-15 | 2005-08-15 ([AS 2006 1911](https://fedlex.data.admin.ch/eli/oc/2006/298)) |
 | [0.975.215.4](0.975.215.4%20Abkommen%20mit%20der%20Republik%20Argentinien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281991%29.md) | Abkommen vom 12. April 1991 zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1992-11-06 | 1992-11-06 ([AS 1999 1598](https://fedlex.data.admin.ch/eli/oc/1999/240)) |
 | [0.975.215.6](0.975.215.6%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Armenien%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281998%29.md) | Abkommen vom 19. November 1998 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Armenien über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2002-11-04 | 2002-11-04 ([AS 2003 2453](https://fedlex.data.admin.ch/eli/oc/2003/359)) |
+| [0.975.216.4](0.975.216.4%20Abkommen%20mit%20der%20Regierung%20der%20Republik%20Aserbaidschan%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%E2%80%A6%20%282006%29.md) | Abkommen vom 23. Februar 2006 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Aserbaidschan über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2007-06-25 | 2007-06-25 ([AS 2007 4371](https://fedlex.data.admin.ch/eli/oc/2007/590)) |
 | [0.975.216.7](0.975.216.7%20Abkommen%20mit%20der%20Volksrepublik%20Bangladesch%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%282000%29.md) | Abkommen vom 14. Oktober 2000 zwischen der Schweizerischen Eidgenossenschaft und der Volksrepublik Bangladesch über die Förderung und den gegenseitigen Schutz von Investitionen |  | 2001-09-03 | 2001-09-03 ([AS 2003 1629](https://fedlex.data.admin.ch/eli/oc/2003/254)) |
 | [0.975.216.8](0.975.216.8%20Abkommen%20mit%20Barbados%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%20von%20Investitionen%20%281995%29.md) | Abkommen vom 29. März 1995 zwischen der Schweizerischen Eidgenossenschaft und Barbados über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1995-12-22 | 1995-12-22 ([AS 1999 637](https://fedlex.data.admin.ch/eli/oc/1999/94)) |
 | [0.975.216.9](0.975.216.9%20Abkommen%20mit%20der%20Republik%20Belarus%20%C3%BCber%20die%20F%C3%B6rderung%20und%20den%20gegenseitigen%20Schutz%E2%80%A6%20%281993%29.md) | Abkommen vom 28. Mai 1993 zwischen der Schweizerischen Eidgenossenschaft und der Republik Belarus über die Förderung und den gegenseitigen Schutz von Investitionen |  | 1994-07-13 | 1994-07-13 ([AS 1999 2067](https://fedlex.data.admin.ch/eli/oc/1999/322)) |
