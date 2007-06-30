@@ -2,7 +2,7 @@
 
 [⬆️ Übergeordneter Ordner](../README.md)
 
-![Erlasse: 16](https://img.shields.io/badge/Erlasse-16-A3261F)
+![Erlasse: 17](https://img.shields.io/badge/Erlasse-17-A3261F)
 
 ## Erlasse
 
@@ -11,6 +11,7 @@
 | [131.0.1](131.0.1%20Gesetz%20%C3%BCber%20die%20Gerichtsorganisation.md) | Gesetz über die Gerichtsorganisation |  | 2005-09-01 | 2007-01-01 |
 | [131.0.12](131.0.12%20Gesch%C3%A4ftsordnung%20des%20Wahlkollegiums.md) | Geschäftsordnung des Wahlkollegiums |  | 2003-01-01 | 2003-01-01 |
 | [131.0.16](131.0.16%20Beschluss%20betreffend%20die%20Festsetzung%20der%20Entsch%C3%A4digungen%20der%20Mitglieder%20der%20Gerichtsbeh%C3%B6rden.md) | Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden |  | 2003-01-01 | 2003-01-01 |
+| [131.0.2](131.0.2%20Gesetz%20%C3%BCber%20die%20Wahl%20der%20Richterinnen%20und%20Richter%20und%20die%20Aufsicht%20%C3%BCber%20sie%20%28RWAG%29.md) | Gesetz über die Wahl der Richterinnen und Richter und die Aufsicht über sie | RWAG | 2007-07-01 | 2007-07-01 |
 | [131.0.421](131.0.421%20Richtlinien%20%C3%BCber%20die%20Vorarchivierung%20von%20Gerichtsakten%20und%20deren%20Ablieferung%20an%20das%20Staatsarchiv.md) | Richtlinien über die Vorarchivierung von Gerichtsakten und deren Ablieferung an das Staatsarchiv |  | 2001-01-01 | 2001-01-01 |
 | [131.0.5](131.0.5%20Gesetz%20betreffend%20die%20Richter%2C%20die%20sich%20in%20der%20Unm%C3%B6glichkeit%20befinden%2C%20ihre%20Amtspflichten%E2%80%A6.md) | Gesetz betreffend die Richter, die sich in der Unmöglichkeit befinden, ihre Amtspflichten zu erfüllen |  | 2003-01-01 | 2003-01-01 |
 | [131.1.11](131.1.11%20Provisorisches%20Reglement%20des%20Kantonsgerichts.md) | Provisorisches Reglement des Kantonsgerichts |  | 2003-01-01 | 2003-01-01 |
