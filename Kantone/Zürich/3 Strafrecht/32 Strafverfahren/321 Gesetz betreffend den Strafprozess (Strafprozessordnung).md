@@ -4,7 +4,7 @@ nr: "321"
 title: "Gesetz betreffend den Strafprozess"
 short: "Strafprozessordnung"
 link: "https://www.lexfind.ch/fe/de/tol/23098"
-version_date: "2007-01-01"
+version_date: "2007-07-01"
 type: "Gesetz"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -260,6 +260,28 @@ Die Zuständigkeit im Rechtshilfeverfahren wird durch Verordnung des Regierungsr
 
 <sup>2</sup> Der Regierungsrat kann durch Verordnung die Einrichtung und die Modalitäten des elektronischen Zugriffes näher regeln.
 
+##### § 34 c.[^n49] <a id="art-34c"></a>
+
+<sup>1</sup> Die Untersuchungsbehörde kann eine Stelle der für das Justizwesen zuständigen Direktion mit einer Strafmediation betrauen, wenn
+
+1\. begründete Aussicht besteht, dass eine Strafmediation zwischen dem Angeschuldigten und dem Geschädigten zu einem Ausgleich des bewirkten Unrechts durch Wiedergutmachung führt;
+
+<sup>2.</sup> das schriftliche Einverständnis des Angeschuldigten und des Geschädigten vorliegt und
+
+3\. die Untersuchung ausschliesslich Antragsdelikte zum Gegenstand hat oder eine Einstellung der Untersuchung im Sinne von § 39 a Ziff. 5 in Frage kommt.
+
+<sup>2</sup> Die Untersuchungsbehörde kann an Stelle einer Strafmediation den Angeschuldigten und den Geschädigten zu einer Verhandlung einladen mit dem Ziel, eine Wiedergutmachung zu erreichen.
+
+<sup>3</sup> Für die Strafmediation wird eine Pauschalgebühr erhoben. Die Untersuchungsbehörde verlangt dafür vom Angeschuldigten die Leistung eines angemessenen Kostenvorschusses. Sie kann dem mittellosen Angeschuldigten auf Gesuch hin den Vorschuss erlassen. Über die Kostenauflage wird bei Abschluss des Strafverfahrens befunden.
+
+<sup>4</sup> Der Regierungsrat regelt durch Verordnung namentlich
+
+1\. wann begründete Aussicht im Sinne von Abs. 1 Ziff. 1 besteht;
+
+<sup>2.</sup> das Mediationsverfahren;
+
+<sup>3.</sup> die Ansätze der Pauschalgebühr für das Mediationsverfahren, die den Zeitaufwand und die Auslagen berücksichtigen.
+
 #### 3. Beendigung der Untersuchung[^n26]
 
 ##### § 35. <a id="art-35"></a>
@@ -282,7 +304,7 @@ Die Staatsanwaltschaft kann auf die weitere Verfolgung einer Straftat verzichten
 
 <sup>3.</sup> gestützt auf materielles Recht bei einer Verurteilung von Strafe abzusehen oder von einer solchen Umgang zu nehmen wäre;
 
-<sup>4.</sup> eine im Ausland verbüsste Strafe anzurechnen wäre, welche der für die untersuchte Straftat zu erwartenden Strafe mindestens gleichkommt.
+<sup>4.</sup> eine im Ausland verbüsste Strafe anzurechnen wäre, welche der für die untersuchte Straftat zu erwartenden Strafe mindestens gleichkommt; 5.[^n49] eine Strafmediation zwischen dem Angeschuldigten und dem Geschädigten oder eine Vermittlungsverhandlung zu einem Ausgleich des bewirkten Unrechts durch Wiedergutmachung geführt hat, die Voraussetzungen für eine bedingte Strafe erfüllt sind und der Geschädigte ausdrücklich erklärt, an der weiteren Strafverfolgung nicht interessiert zu sein.
 
 ##### § 40.[^n41] <a id="art-40"></a>
 
@@ -1341,7 +1363,8 @@ b. zur Erklärung, ob der eingeklagte Sachverhalt und dessen rechtliche Würdigu
 
 <sup>3.</sup> Der Angeklagte hat die Wahl zwischen Geschworenengericht oder Obergericht,
 
-- a. wenn er lediglich die rechtliche Würdigung des anerkannten eingeklagten Sachverhaltes bestreitet oder b. wenn er den eingeklagten Straftatbestand zwar anerkennt, jedoch eine Qualifikation dieses Straftatbestandes, die im Rahmen des gleichen Artikels des Schweizerischen Strafgesetzbuches einen besonderen Strafrahmen begründet, bestreitet.
+- a. wenn er lediglich die rechtliche Würdigung des anerkannten eingeklagten Sachverhaltes bestreitet oder
+- b. wenn er den eingeklagten Straftatbestand zwar anerkennt, jedoch eine Qualifikation dieses Straftatbestandes, die im Rahmen des gleichen Artikels des Schweizerischen Strafgesetzbuches einen besonderen Strafrahmen begründet, bestreitet.
 - c. oder wenn er die eingeklagten strafbaren Handlungen vor der Vollendung des 25. Altersjahres begangen hat.
 
 <sup>2</sup> Die Wahl des Gerichts gemäss Ziff. 3 ist unwiderruflich. Die einmal begründete Zuständigkeit des Geschworenengerichts ist endgültig.
@@ -2350,6 +2373,8 @@ Die Anordnungen nach § 380 werden sinngemäss an die Dauer der Strafen und Sch
 
 <sup>2</sup> Die Einstellungsverfügung des Jugendanwalts bedarf der Genehmigung durch die Jugendstaatsanwaltschaft.
 
+<sup>3</sup> Der Regierungsrat regelt das Mediationsverfahren gemäss Art. 8 JStG[^n8] durch Verordnung.[^n49]
+
 ##### § 384.[^n44] <a id="art-384"></a>
 
 <sup>1</sup> Der Jugendanwalt schliesst die Untersuchung mit einer Erziehungsverfügung
@@ -2362,7 +2387,9 @@ Die Anordnungen nach § 380 werden sinngemäss an die Dauer der Strafen und Sch
 - b. eine Schutzmassnahme nach Art. 12–14 JStG[^n8] anordnen will;
 - c. eine Strafbefreiung nach Art. 21 JStG[^n8] anordnen will, wofür die Genehmigung der Jugendstaatsanwaltschaft erforderlich ist.
 
-<sup>2</sup> In den Fällen von § 367 Abs. 2 gegenüber Angeschuldigten ab dem vollendeten 18. Altersjahr, die den Sachverhalt eingestanden haben, schliesst er die Untersuchung mit einer Strafverfügung, wenn er 1. allein oder in Verbindung mit einer Schutzmassnahme nach Art. 12–14 JStG[^n8] eine Freiheitsstrafe von höchstens drei Monaten, eine Geldstrafe von höchstens 90 Tagessätzen, die Leistung gemeinnütziger Arbeit von höchstens 360 Stunden oder eine Busse anordnen will;
+<sup>2</sup> In den Fällen von § 367 Abs. 2 gegenüber Angeschuldigten ab dem vollendeten 18. Altersjahr, die den Sachverhalt eingestanden haben, schliesst er die Untersuchung mit einer Strafverfügung, wenn er
+
+1\. allein oder in Verbindung mit einer Schutzmassnahme nach Art. 12–14 JStG[^n8] eine Freiheitsstrafe von höchstens drei Monaten, eine Geldstrafe von höchstens 90 Tagessätzen, die Leistung gemeinnütziger Arbeit von höchstens 360 Stunden oder eine Busse anordnen will;
 
 <sup>2.</sup> eine Schutzmassnahme nach Art. 12–14 JStG[^n30] anordnen will.
 
@@ -2966,6 +2993,8 @@ Durch dieses Gesetz werden die widersprechenden Bestimmungen früherer Gesetze a
 [^n47]: Fassung gemäss G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
 
 [^n48]: Aufgehoben durch G über Änderungen im Strafverfahren vom 19. Juni 2006 (OS 61, 421; ABl 2005, 1036). In Kraft seit 1. Januar 2007.
+
+[^n49]: Eingefügt durch G vom 12. Februar 2007 (OS 62, 144; ABl 2005, 1036). In Kraft seit 1. Juli 2007.
 
 Entscheidung nicht die Beschwerde in Strafsachen an das Bundesgericht
 
